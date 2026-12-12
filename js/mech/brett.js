@@ -1,0 +1,72 @@
+/* Mechanik 1 Sortieren – Form B Indizienbrett; dazu "wahl": kurze Wahl ohne Wertung (mechaniken-v0.1, Abschn. 1 und 12). */
+(function () {
+  'use strict';
+  const { $ } = Spiel.hilfen;
+
+  class Indizienbrett {
+    constructor(feld, sd, ctx) {
+      this.sd = sd; this.ctx = ctx;
+      this.hand = ctx.mischen(sd.karten); this.gewaehlt = null; this.gelegt = new Map(); // tafelId -> [karten]
+      this.elTafeln = $('div', { class: 'tafeln' });
+      this.tafeln = {};
+      for (const t of sd.tafeln) {
+        const el = $('div', { class: 'tafel', 'data-tafel': t.id, role: 'button', tabindex: '0', 'aria-label': `Hypothese ${t.name}`,
+          onclick: () => this.gewaehlt && this.legen(this.gewaehlt, t.id) });
+        this.tafeln[t.id] = el; this.elTafeln.append(el);
+      }
+      this.elHand = $('div', { class: 'hand' });
+      feld.append(this.elTafeln, this.elHand);
+      this.zeichnen();
+    }
+    gestrichen(tid) {
+      const noetig = this.sd.karten.filter(k => k.tafel === tid && k.art === 'widerlegt');
+      return noetig.length > 0 && noetig.every(k => (this.gelegt.get(tid) || []).includes(k));
+    }
+    zeichnen() {
+      for (const t of this.sd.tafeln) {
+        const el = this.tafeln[t.id], liste = this.gelegt.get(t.id) || [];
+        el.classList.toggle('gestrichen', this.gestrichen(t.id));
+        el.replaceChildren($('div', { class: 'tafel-name', text: t.name + (this.gestrichen(t.id) ? ' – widerlegt' : '') }),
+          ...liste.map(k => $('div', { class: 'beleg ' + k.art, text: (k.art === 'widerlegt' ? '✗ ' : '✓ ') + k.text })));
+      }
+      this.elHand.replaceChildren(...this.hand.map(k => {
+        const el = $('div', { class: 'karte' + (this.gewaehlt === k ? ' gewaehlt' : ''), role: 'button', tabindex: '0', text: k.text });
+        Spiel.hilfen.ziehbar(el, { zielSelektor: '.tafel', beiAblage: z => this.legen(k, z.dataset.tafel),
+          beiTippen: () => { this.gewaehlt = this.gewaehlt === k ? null : k; this.zeichnen(); } });
+        return el;
+      }));
+    }
+    legen(k, tid, perTipp = false) {
+      if (this.ctx.pausiert) return;
+      if (!perTipp) this.ctx.zug();
+      this.gewaehlt = null;
+      if (k.tafel === tid) {
+        this.hand = this.hand.filter(x => x !== k);
+        this.gelegt.set(tid, [...(this.gelegt.get(tid) || []), k]);
+        this.zeichnen();
+        if (this.gestrichen(tid)) this.ctx.meldung(`Federstrich: ${this.sd.tafeln.find(t => t.id === tid).name}`);
+        if (!this.hand.length) setTimeout(() => this.ctx.fertig(), 700);
+      } else {
+        this.zeichnen();
+        this.ctx.fehler('Dieser Befund passt nicht zu dieser Tafel');
+      }
+    }
+    tipp2() { const k = this.hand[0]; if (k) this.legen(k, k.tafel, true); }
+  }
+
+  class Wahl {
+    constructor(feld, sd, ctx) {
+      this.ctx = ctx;
+      const box = $('div', { class: 'rad-aufgabe wahl' }, $('p', { text: sd.frage }),
+        sd.optionen.map(o => $('button', { text: o.text, onclick: () => {
+          box.replaceChildren($('p', { class: 'hinweis-klein', text: o.text }), $('p', { text: o.folge }),
+            $('button', { class: 'haupt', text: 'Weiter', onclick: () => ctx.fertig() }));
+        } })),
+        $('p', { class: 'hinweis-klein', text: 'Hier gibt es kein Richtig oder Falsch.' }));
+      feld.append(box);
+    }
+  }
+
+  Spiel.mechaniken['sortieren-b'] = Indizienbrett;
+  Spiel.mechaniken['wahl'] = Wahl;
+})();

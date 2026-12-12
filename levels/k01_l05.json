@@ -1,0 +1,93 @@
+{
+ "id": "k01_l05",
+ "kapitel": 1,
+ "kapitelTitel": "Das Seeungeheuer",
+ "level": 5,
+ "titel": "Um Kap Hoorn",
+ "buch": "Bd. 1, Kap. 5 (erster Teil)",
+ "bild": "bilder/kap01/k01_05_kap-hoorn.webp",
+ "szene": "Lange verläuft die Fahrt ohne Zwischenfall. Bei den Falklandinseln bittet der amerikanische Walfänger Kapitän Monroe um Ned Lands Hilfe; mit einem Doppelwurf trifft Ned zwei Wale. Seitdem zweifelt niemand mehr an seinem Geschick. Am 3. Juli erreicht die Fregatte die Einfahrt der Magellanstraße. Farragut will die gewundene Meerenge jedoch nicht nehmen, weil dort der Narwal kaum zu erwarten ist. Er umfährt stattdessen Kap Hoorn, den verlorenen Felsen am Ende des amerikanischen Kontinents. Am 6. Juli läuft die Abraham Lincoln in den Stillen Ozean ein. „Jetzt Achtung! Augen auf!“, rufen die Matrosen, und Tag und Nacht wird das Meer beobachtet. Conseil bemerkt trocken, sein Herr würde mehr sehen, wenn er die Augen weniger aufrisse. Nur Ned verbringt die meiste Zeit lesend oder schlafend in seiner Kabine: Das Tier sei längst weitergezogen. Farragut hält sich von Inseln fern und sucht das tiefe Wasser.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Zeichne Farraguts Kurs mit dem Finger von Wegpunkt zu Wegpunkt. Meide die Sperrzonen. Zurückziehen nimmt Felder zurück.",
+   "breite": 7,
+   "hoehe": 11,
+   "wegpunkte": [
+    {
+     "x": 6,
+     "y": 8,
+     "name": "Falklands"
+    },
+    {
+     "x": 5,
+     "y": 10,
+     "name": "Kap Hoorn"
+    },
+    {
+     "x": 4,
+     "y": 6,
+     "name": "Wendekreis des Steinbocks, 105°"
+    },
+    {
+     "x": 4,
+     "y": 3,
+     "name": "Äquator, 110°"
+    },
+    {
+     "x": 4,
+     "y": 1,
+     "name": "Wendekreis des Krebses, 132°"
+    },
+    {
+     "x": 0,
+     "y": 1,
+     "name": "Chinesische Meere"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 5,
+     "y": 9,
+     "kurz": "Mg",
+     "name": "Magellanstraße"
+    },
+    {
+     "x": 3,
+     "y": 5,
+     "kurz": "Po",
+     "name": "Pomotu-Inseln"
+    },
+    {
+     "x": 3,
+     "y": 4,
+     "kurz": "Mq",
+     "name": "Marquesas-Inseln"
+    },
+    {
+     "x": 3,
+     "y": 1,
+     "kurz": "Sw",
+     "name": "Sandwich-Inseln"
+    }
+   ],
+   "minZuege": 19,
+   "zuglimitPuffer": 4,
+   "rasterHinweis": "† Lage der Felder vereinfacht (Raster ca. 30° × 9°)",
+   "tipps": [
+    "† Farragut meidet die Magellanstraße und fährt außen um Kap Hoorn. Inseln umfährt er weiträumig."
+   ]
+  }
+ ],
+ "aufloesung": "Endlich ist die Fregatte dort, wo das Ungeheuer zuletzt gesehen wurde. Die Mannschaft vergisst Essen und Schlaf; zwanzigmal am Tag löst eine Täuschung Schrecken aus. Drei Monate lang kreuzt die Abraham Lincoln von Japan bis zur amerikanischen Küste. Sie findet nichts als das öde Meer. Die Stimmung an Bord besteht aus drei Zehnteln Scham und sieben Zehnteln Zorn. Am 2. November bittet Farragut, wie einst Kolumbus, um drei Tage Geduld. Danach will er umkehren.",
+ "belohnung": {
+  "ep": 80,
+  "perlen": 10,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Kap Hoorn",
+  "text": "Im Buch tragen holländische Matrosen den Namen ihrer Heimatstadt Horn dorthin. Sachinfo†: Schouten und Le Maire benannten es 1616 nach der Stadt Hoorn."
+ }
+}

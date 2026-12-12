@@ -1,0 +1,168 @@
+/* Geschichten-Spiel – Grundstil (Papier, Tinte, 19. Jh.) */
+:root {
+  --papier: #efe4cc;
+  --papier-dunkel: #d9c9a6;
+  --tinte: #2a2118;
+  --tinte-hell: #5a4a38;
+  --meer: #1d2a33;
+  --gut: #3d6b45;
+  --schlecht: #8c2f24;
+  --gold: #b08a2e;
+  --ziel: 48px;
+  font-family: Georgia, "Times New Roman", serif;
+}
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+html, body { margin: 0; height: 100%; background: #111; color: var(--tinte); overscroll-behavior: none; }
+body { display: flex; justify-content: center; }
+.rahmen { position: relative; width: 100%; max-width: calc(100vh * 9 / 16); height: 100vh; height: 100dvh; overflow: hidden; background: var(--meer); user-select: none; -webkit-user-select: none; }
+button { font: inherit; min-height: var(--ziel); min-width: var(--ziel); border: 2px solid var(--tinte); border-radius: 6px; background: var(--papier); color: var(--tinte); padding: 6px 14px; cursor: pointer; }
+button:active { transform: translateY(1px); }
+button:disabled { opacity: .45; cursor: default; }
+button.haupt { background: var(--tinte); color: var(--papier); font-weight: bold; }
+.bild { position: absolute; inset: 0; background-size: cover; background-position: center; }
+.bild.dunkel::after { content: ""; position: absolute; inset: 0; background: rgba(10, 14, 18, .55); }
+.schirm { position: absolute; inset: 0; display: flex; flex-direction: column; }
+
+/* Übersicht */
+.uebersicht { background: var(--papier); overflow-y: auto; padding: 18px 16px 30px; }
+.uebersicht h1 { font-size: 1.45rem; margin: 6px 0 2px; text-align: center; }
+.uebersicht .unter { text-align: center; color: var(--tinte-hell); margin: 0 0 12px; font-style: italic; }
+.konto { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 14px; }
+.konto .werte { font-size: 1.05rem; }
+.kapitel { border-top: 1px solid var(--tinte-hell); padding-top: 10px; margin-top: 10px; }
+.kapitel h2 { font-size: 1.1rem; margin: 0 0 8px; }
+.levelliste { display: grid; gap: 8px; }
+.levelknopf { display: flex; justify-content: space-between; align-items: center; text-align: left; width: 100%; }
+.levelknopf .sterne { letter-spacing: 2px; color: var(--gold); white-space: nowrap; }
+.levelknopf.gesperrt { border-style: dashed; }
+.schalter { display: flex; align-items: center; gap: 10px; margin: 14px 0 0; }
+.schalter input { width: 26px; height: 26px; }
+.hinweis-klein { font-size: .85rem; color: var(--tinte-hell); }
+
+/* Szene / Auflösung */
+.textfeld { position: absolute; left: 0; right: 0; bottom: 0; max-height: 62%; display: flex; flex-direction: column; background: rgba(239, 228, 204, .96); border-top: 3px double var(--tinte); }
+.textfeld .text { overflow-y: auto; padding: 14px 16px 6px; line-height: 1.45; font-size: 1.02rem; }
+.textfeld h2 { margin: 0 0 6px; font-size: 1.15rem; }
+.textfeld .quelle { font-size: .8rem; color: var(--tinte-hell); margin-bottom: 8px; }
+.knopfreihe { display: flex; gap: 8px; padding: 10px 16px 14px; justify-content: space-between; }
+.knopfreihe .haupt { flex: 1; }
+.logbuch { margin-top: 12px; padding: 10px; border: 1px solid var(--tinte-hell); background: var(--papier-dunkel); font-size: .95rem; }
+.logbuch b { display: block; margin-bottom: 4px; }
+
+/* Leiste */
+.leiste { position: relative; z-index: 2; display: flex; align-items: center; gap: 6px; padding: 8px 10px; background: rgba(239, 228, 204, .95); border-bottom: 2px solid var(--tinte); }
+.leiste .fassung { display: flex; gap: 2px; }
+.leiste .fassung svg { width: 26px; height: 26px; }
+.leiste .fassung .weg { opacity: .2; }
+.leiste .anzeige { flex: 1; text-align: center; font-variant-numeric: tabular-nums; font-size: .95rem; }
+.leiste button { padding: 4px 8px; font-size: .9rem; }
+.aufgabe { position: relative; z-index: 2; color: var(--papier); padding: 10px 14px; font-size: 1rem; text-shadow: 0 1px 3px #000; }
+.feld { position: relative; z-index: 2; flex: 1; display: flex; flex-direction: column; padding: 0 10px 12px; min-height: 0; }
+
+/* Karten */
+.karte { background: var(--papier); border: 2px solid var(--tinte); border-radius: 6px; padding: 8px 10px; min-height: var(--ziel); box-shadow: 0 2px 6px rgba(0,0,0,.4); font-size: .95rem; line-height: 1.25; touch-action: none; }
+.karte.gewaehlt { outline: 3px solid var(--gold); }
+.karte.fest { border-color: var(--gut); background: #dfe8d6; }
+.karte.wackeln { animation: wackeln .35s; border-color: var(--schlecht); }
+@keyframes wackeln { 0%,100% { transform: translateX(0); } 25% { transform: translateX(-8px); } 75% { transform: translateX(8px); } }
+
+/* Sortieren A – Strömung */
+.stroemung { flex: 1; display: grid; grid-template-columns: 74px 1fr 74px; grid-template-rows: auto 1fr auto; gap: 6px; min-height: 0; }
+.fach { display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; font-size: .8rem; line-height: 1.15; padding: 4px; border: 2px solid var(--tinte); border-radius: 6px; background: rgba(239,228,204,.92); }
+.fach .sym { font-size: 1.5rem; }
+.fach.oben { grid-column: 1 / 4; grid-row: 1; flex-direction: row; gap: 8px; }
+.fach.unten { grid-column: 1 / 4; grid-row: 3; flex-direction: row; gap: 8px; }
+.fach.links { grid-column: 1; grid-row: 2; }
+.fach.rechts { grid-column: 3; grid-row: 2; }
+.fach.blinken { background: #dfe8d6; }
+.fach.falsch { background: #e9c9c2; }
+.bahn { grid-column: 2; grid-row: 2; position: relative; border: 1px dashed rgba(239,228,204,.5); border-radius: 6px; overflow: hidden; }
+.bahn .karte { position: absolute; left: 6px; right: 6px; text-align: center; }
+.combo { position: absolute; right: 8px; bottom: 6px; color: var(--gold); font-weight: bold; text-shadow: 0 1px 2px #000; }
+
+/* Sortieren C – Leiste */
+.plaetze { display: flex; flex-direction: column; gap: 6px; overflow-y: auto; min-height: 0; flex: 1; }
+.platz { display: flex; align-items: stretch; gap: 6px; }
+.platz .marke { flex: 0 0 34%; display: flex; align-items: center; padding: 4px 8px; font-size: .85rem; color: var(--papier); border-left: 3px solid var(--papier); text-shadow: 0 1px 2px #000; }
+.platz .ablage { flex: 1; min-height: var(--ziel); border: 2px dashed rgba(239,228,204,.7); border-radius: 6px; display: flex; }
+.platz .ablage.ziel { border-color: var(--gold); background: rgba(176,138,46,.2); }
+.platz .ablage .karte { flex: 1; }
+.hand { display: flex; flex-wrap: wrap; gap: 6px; padding: 8px 0; min-height: 60px; }
+.hand .karte { flex: 1 1 45%; }
+.feld .pruefen { margin-top: 4px; }
+.geist { position: fixed; pointer-events: none; z-index: 50; opacity: .9; }
+
+/* Zahlenrad */
+.rad-aufgabe { background: rgba(239,228,204,.95); border: 2px solid var(--tinte); border-radius: 6px; padding: 12px; margin-top: 8px; }
+.rad-zeile { display: flex; justify-content: center; align-items: center; gap: 8px; font-size: 1.3rem; margin: 12px 0; flex-wrap: wrap; }
+.raeder { display: flex; gap: 4px; }
+.rad { display: flex; flex-direction: column; align-items: center; }
+.rad button { min-width: 48px; padding: 0; }
+.rad .ziffer { font-size: 1.9rem; width: 48px; text-align: center; border: 2px solid var(--tinte); background: #fff8e8; font-variant-numeric: tabular-nums; }
+.rad-meldung { text-align: center; min-height: 1.4em; font-style: italic; }
+
+/* Overlays */
+.overlay { position: absolute; inset: 0; z-index: 20; background: rgba(0,0,0,.6); display: flex; align-items: center; justify-content: center; padding: 20px; }
+.overlay .karton { background: var(--papier); border: 3px double var(--tinte); border-radius: 8px; padding: 18px; width: 100%; max-width: 380px; display: flex; flex-direction: column; gap: 10px; }
+.overlay h2 { margin: 0; text-align: center; }
+.overlay p { margin: 0; line-height: 1.4; }
+.grosse-sterne { text-align: center; font-size: 2.6rem; color: var(--gold); letter-spacing: 6px; }
+.meldung { position: absolute; left: 50%; top: 70px; transform: translateX(-50%); z-index: 30; background: var(--tinte); color: var(--papier); padding: 8px 14px; border-radius: 6px; font-size: .95rem; pointer-events: none; max-width: 90%; text-align: center; }
+
+/* Sortieren B – Indizienbrett */
+.tafeln { display: grid; align-content: start; grid-template-columns: 1fr 1fr; gap: 6px; flex: 1; min-height: 0; overflow-y: auto; }
+.tafel { background: rgba(239,228,204,.94); border: 2px solid var(--tinte); border-radius: 6px; padding: 6px; min-height: 90px; display: flex; flex-direction: column; gap: 4px; }
+.tafel.ziel { outline: 3px solid var(--gold); }
+.tafel-name { font-weight: bold; font-size: .9rem; }
+.tafel.gestrichen .tafel-name { text-decoration: line-through; text-decoration-thickness: 3px; color: var(--schlecht); }
+.beleg { font-size: .78rem; line-height: 1.2; padding: 3px 5px; border-radius: 4px; background: var(--papier-dunkel); }
+.beleg.widerlegt { border-left: 4px solid var(--schlecht); }
+.beleg.stuetzt { border-left: 4px solid var(--gut); }
+.wahl { display: flex; flex-direction: column; gap: 10px; }
+
+/* Überzeugen */
+.duell-leiste { background: rgba(239,228,204,.94); border: 2px solid var(--tinte); border-radius: 6px; padding: 6px 8px; }
+.duell-titel { font-size: .8rem; color: var(--tinte-hell); }
+.stufen { display: flex; justify-content: space-between; font-size: .85rem; }
+.stufen .aktiv { font-weight: bold; text-decoration: underline; }
+.balken { height: 8px; background: var(--papier-dunkel); border-radius: 4px; margin-top: 4px; overflow: hidden; }
+.balken div { height: 100%; background: var(--gold); transition: width .4s; }
+.blase { margin: 10px 0; background: #fff8e8; border: 2px solid var(--tinte); border-radius: 14px; padding: 10px 12px; line-height: 1.35; min-height: 70px; }
+.duell-karten { display: flex; flex-direction: column; gap: 8px; overflow-y: auto; }
+.karte.antwort { text-align: left; font: inherit; font-size: .95rem; }
+.karte.gesperrt { opacity: .8; border-style: dashed; }
+.rechnung .rad-aufgabe { margin-top: 0; }
+.rechnung .rad .ziffer { width: 38px; font-size: 1.5rem; }
+.rechnung .rad button { min-width: 38px; }
+
+/* Kurs */
+.kurs-rahmen { flex: 1; min-height: 0; display: flex; justify-content: center; align-items: flex-start; }
+.kurs { position: relative; display: grid; height: 100%; max-width: 100%; background: rgba(214,201,166,.92); border: 2px solid var(--tinte); touch-action: none; }
+.zelle { border: 1px solid rgba(42,33,24,.18); display: flex; align-items: center; justify-content: center; font-size: .8rem; font-weight: bold; }
+.zelle.sperre { background: repeating-linear-gradient(45deg, rgba(140,47,36,.35) 0 4px, transparent 4px 8px); color: var(--schlecht); }
+.zelle.wegpunkt { background: radial-gradient(circle, #fff8e8 55%, transparent 56%); color: var(--tinte); }
+.zelle.erreicht { background: radial-gradient(circle, var(--gold) 55%, transparent 56%); }
+.zelle.naechster { animation: blinken 1s infinite; }
+.zelle.blitz { background: var(--schlecht); }
+@keyframes blinken { 50% { background: rgba(176,138,46,.5); } }
+.kurs-linie { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.kurs-linie polyline { fill: none; stroke: var(--meer); stroke-width: .28; stroke-linecap: round; stroke-linejoin: round; }
+.legende { background: rgba(239,228,204,.92); border-radius: 6px; padding: 4px 8px; margin-top: 6px; font-size: .75rem; line-height: 1.4; }
+.legende span { display: inline-block; margin-right: 8px; white-space: nowrap; }
+.legende .ls { color: var(--schlecht); }
+
+/* Abfolge */
+.abfolge-status { color: var(--papier); text-shadow: 0 1px 2px #000; margin-bottom: 8px; min-height: 2.6em; }
+.abfolge { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; overflow-y: auto; }
+.karte.bewegung { font: inherit; font-size: .88rem; text-align: center; }
+.karte.leuchten { background: #fff3b0; box-shadow: 0 0 18px 6px rgba(255,240,150,.9); border-color: var(--gold); }
+
+/* Weichen */
+.schacht { position: relative; flex: 0 0 34%; border: 1px dashed rgba(239,228,204,.5); border-radius: 6px; margin-bottom: 8px; }
+.schacht .fallend { position: absolute; left: 50%; transform: translateX(-50%); width: 60%; text-align: center; font-weight: bold; }
+.weichen-pfad { position: absolute; left: 6px; top: 6px; display: flex; flex-direction: column; gap: 2px; font-size: .75rem; color: var(--papier); text-shadow: 0 1px 2px #000; }
+.weiche { background: rgba(239,228,204,.95); border: 2px solid var(--tinte); border-radius: 6px; padding: 8px; display: flex; flex-direction: column; gap: 8px; overflow-y: auto; }
+.weiche-name { font-weight: bold; }
+.beleg-karte { box-shadow: none; font-size: .9rem; }
+.ausgaenge { display: flex; flex-wrap: wrap; gap: 6px; }
+.ausgaenge button { flex: 1 1 40%; }

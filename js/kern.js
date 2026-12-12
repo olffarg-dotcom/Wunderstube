@@ -1,0 +1,335 @@
+/* Geschichten-Spiel – Kern: Speicherstand, Übersicht, Szene, Level-Rahmen, Wertung, Auflösung.
+   Regeln: konzept-v0.1 Abschn. 3a, mechaniken-v0.1 Abschn. 0. Zahlen mit † sind Startwerte ohne Buchgrundlage. */
+(function () {
+  'use strict';
+
+  const REGELN = {
+    fassung: 3,            // Fassungspunkte je Level
+    startPerlen: 10,       // † Startguthaben
+    tippPreis: [2, 4],     // † Perlen für Tipp Stufe 1 / Stufe 2
+    perlenProExtraStern: 2 // † Zusatzperlen je Stern über 1
+  };
+  const SPEICHER = 'geschichten-spiel.stand.v1';
+
+  // ---------- Hilfen ----------
+  // † markiert in den Leveldaten Inhalte ohne Buchgrundlage; im Spiel wird das Zeichen nicht angezeigt
+  // (sonst verriete es z. B. falsche Antwortkarten).
+  const ohneDolch = t => String(t).replace(/^† ?/, '').replace(/ ?†/g, '');
+  const $ = (tag, attrs = {}, ...kinder) => {
+    const el = document.createElement(tag);
+    for (const [k, v] of Object.entries(attrs)) {
+      if (k === 'class') el.className = v;
+      else if (k === 'text') el.textContent = ohneDolch(v);
+      else if (k.startsWith('on')) el.addEventListener(k.slice(2), v);
+      else if (v !== false && v != null) el.setAttribute(k, v === true ? '' : v);
+    }
+    for (const k of kinder.flat()) if (k != null) el.append(k.nodeType ? k : document.createTextNode(ohneDolch(k)));
+    return el;
+  };
+  const mischen = (arr) => { const a = arr.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+  const zeit = (s) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}`;
+  const sterneText = (n, max = 3) => '★'.repeat(n) + '☆'.repeat(max - n);
+  // Ziehen mit Finger/Maus; ohne Bewegung zählt es als Antippen. ziel(e) liefert das Zielelement unter dem Finger.
+  function ziehbar(el, { zielSelektor, beiAblage, beiTippen }) {
+    let start = null, geist = null, letztesZiel = null;
+    const unter = e => { const x = document.elementFromPoint(e.clientX, e.clientY); return x && x.closest ? x.closest(zielSelektor) : null; };
+    el.addEventListener('pointerdown', e => { start = { x: e.clientX, y: e.clientY }; try { el.setPointerCapture(e.pointerId); } catch (_) {} });
+    el.addEventListener('pointermove', e => {
+      if (!start) return;
+      if (!geist && Math.hypot(e.clientX - start.x, e.clientY - start.y) > 10) {
+        geist = el.cloneNode(true); geist.classList.add('geist'); geist.style.width = el.offsetWidth + 'px'; document.body.append(geist);
+      }
+      if (geist) {
+        geist.style.left = (e.clientX - el.offsetWidth / 2) + 'px'; geist.style.top = (e.clientY - 24) + 'px';
+        const z = unter(e);
+        if (z !== letztesZiel) { letztesZiel && letztesZiel.classList.remove('ziel'); z && z.classList.add('ziel'); letztesZiel = z; }
+      }
+    });
+    const ende = (e, abbruch) => {
+      if (!start) return; start = null;
+      letztesZiel && letztesZiel.classList.remove('ziel'); letztesZiel = null;
+      if (geist) { geist.remove(); geist = null; const z = !abbruch && unter(e); if (z) beiAblage(z); }
+      else if (!abbruch) beiTippen();
+    };
+    el.addEventListener('pointerup', e => ende(e, false));
+    el.addEventListener('pointercancel', e => ende(e, true));
+  }
+  const warte = ms => new Promise(r => setTimeout(r, ms));
+  const KOMPASS = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M12 2.5 14 12 12 21.5 10 12Z" fill="currentColor"/><path d="M2.5 12 12 10 21.5 12 12 14Z" fill="currentColor" opacity=".6"/></svg>';
+
+  // ---------- Speicherstand ----------
+  let stand = laden();
+  function laden() {
+    try { const s = JSON.parse(localStorage.getItem(SPEICHER)); if (s && s.version === 1) return s; } catch (e) { /* neu */ }
+    return { version: 1, perlen: REGELN.startPerlen, ep: 0, sterne: {}, ruhig: false };
+  }
+  function speichern() { try { localStorage.setItem(SPEICHER, JSON.stringify(stand)); } catch (e) { /* voll/privat */ } }
+
+  // ---------- Vorlesen (Geräte-Sprachausgabe) ----------
+  const Vorlesen = {
+    an: false,
+    sprechen(text) {
+      if (!('speechSynthesis' in window)) return false;
+      speechSynthesis.cancel();
+      const u = new SpeechSynthesisUtterance(text);
+      u.lang = 'de-DE'; u.rate = 0.95;
+      const stimme = speechSynthesis.getVoices().find(v => v.lang && v.lang.startsWith('de'));
+      if (stimme) u.voice = stimme;
+      speechSynthesis.speak(u);
+      return true;
+    },
+    stopp() { if ('speechSynthesis' in window) speechSynthesis.cancel(); }
+  };
+
+  // ---------- Level-Verwaltung ----------
+  const levels = () => (window.LEVELS || []).slice().sort((a, b) => a.kapitel - b.kapitel || a.level - b.level);
+  function freigeschaltet(lv) {
+    const alle = levels(); const i = alle.findIndex(l => l.id === lv.id);
+    return i === 0 || (stand.sterne[alle[i - 1].id] || 0) >= 1; // kein Überspringen
+  }
+  function naechstes(lv) { const alle = levels(); return alle[alle.findIndex(l => l.id === lv.id) + 1] || null; }
+
+  let wurzel, aktuellerLauf = null;
+  function zeige(el) { Vorlesen.stopp(); wurzel.replaceChildren(el); }
+  function meldung(text, ms = 1800) {
+    const m = $('div', { class: 'meldung', role: 'status', text });
+    wurzel.append(m); setTimeout(() => m.remove(), ms);
+  }
+
+  // ---------- Übersicht ----------
+  function uebersicht() {
+    if (aktuellerLauf) { aktuellerLauf.beenden(); aktuellerLauf = null; }
+    const kapitel = {};
+    for (const l of levels()) (kapitel[l.kapitel] = kapitel[l.kapitel] || { titel: l.kapitelTitel, liste: [] }).liste.push(l);
+    const ruhig = $('input', { type: 'checkbox', id: 'ruhig', checked: stand.ruhig || false,
+      onchange: e => { stand.ruhig = e.target.checked; speichern(); } });
+    zeige($('div', { class: 'schirm uebersicht' },
+      $('h1', { text: 'Zwanzigtausend Meilen unter dem Meer' }),
+      $('p', { class: 'unter', text: 'nach Jules Verne' }),
+      $('div', { class: 'konto' },
+        $('span', { class: 'werte', text: `◉ ${stand.perlen} Perlen · ${stand.ep} EP` })),
+      Object.entries(kapitel).map(([nr, k]) => $('section', { class: 'kapitel' },
+        $('h2', { text: `Kapitel ${nr}: ${k.titel}` }),
+        $('div', { class: 'levelliste' }, k.liste.map(l => {
+          const offen = freigeschaltet(l), s = stand.sterne[l.id] || 0;
+          return $('button', { class: 'levelknopf' + (offen ? '' : ' gesperrt'), disabled: !offen,
+            'aria-label': `Level ${l.level}: ${l.titel}${offen ? '' : ', gesperrt'}`,
+            onclick: () => szene(l) },
+            $('span', { text: `${l.level}. ${l.titel}` }),
+            $('span', { class: 'sterne', text: offen ? sterneText(s) : '🔒' }));
+        })))),
+      $('label', { class: 'schalter', for: 'ruhig' }, ruhig,
+        $('span', {}, 'Ruhige Fahrt ', $('span', { class: 'hinweis-klein', text: '(ohne Zeitdruck, 3 Sterne bleiben möglich)' }))),
+      $('p', { class: 'hinweis-klein', text: 'Prototyp – Inhalte aus den Drehbüchern. Werte ohne Buchgrundlage (Perlen, Zeiten) sind Startwerte.' })
+    ));
+  }
+
+  // ---------- Szene ----------
+  function textSchirm(lv, { titel, text, quelle, extra, knopfText, weiter }) {
+    const vorlesen = $('button', { 'aria-label': 'Vorlesen', text: '🔊 Vorlesen',
+      onclick: () => { if (!Vorlesen.sprechen(text)) meldung('Sprachausgabe auf diesem Gerät nicht verfügbar'); } });
+    return $('div', { class: 'schirm' },
+      $('div', { class: 'bild', style: `background-image:url('${lv.bild}')`, role: 'img', 'aria-label': lv.bildBeschreibung || '' }),
+      $('div', { class: 'textfeld' },
+        $('div', { class: 'text' },
+          $('h2', { text: titel }),
+          quelle ? $('div', { class: 'quelle', text: quelle }) : null,
+          text.split(/\n\n+/).map(p => $('p', { text: p })),
+          extra || null),
+        $('div', { class: 'knopfreihe' },
+          $('button', { 'aria-label': 'Zur Übersicht', text: '☰', onclick: uebersicht }),
+          vorlesen,
+          $('button', { class: 'haupt', text: knopfText, onclick: weiter }))));
+  }
+  function szene(lv) {
+    zeige(textSchirm(lv, { titel: `${lv.level}. ${lv.titel}`, text: lv.szene, quelle: lv.buch,
+      knopfText: 'Zur Aufgabe', weiter: () => spielen(lv) }));
+  }
+
+  // ---------- Level-Rahmen ----------
+  function spielen(lv) {
+    if (aktuellerLauf) aktuellerLauf.beenden();
+    aktuellerLauf = new Lauf(lv);
+  }
+
+  class Lauf {
+    constructor(lv) {
+      this.lv = lv;
+      this.wiederholung = (stand.sterne[lv.id] || 0) > 0;
+      this.ruhig = !!stand.ruhig;
+      this.fassung = REGELN.fassung; this.fehler = 0; this.tippGenutzt = false;
+      this.bonusPerlen = 0; this.zuegeUeber = false; this.zeitUeber = false;
+      this.schrittNr = 0; this.pausiert = false; this.vorbei = false;
+      this.zeitGesamt = 0; this.letzterTick = performance.now();
+      this.baueSchirm();
+      this.takt = setInterval(() => this.tick(), 250);
+      this.schritt();
+    }
+    baueSchirm() {
+      this.elFassung = $('div', { class: 'fassung', 'aria-label': 'Fassungspunkte' });
+      this.elAnzeige = $('div', { class: 'anzeige', 'aria-live': 'polite' });
+      this.elTipp = $('button', { 'aria-label': 'Tipp', text: '💡', onclick: () => this.tippMenue() });
+      this.elAufgabe = $('div', { class: 'aufgabe' });
+      this.elFeld = $('div', { class: 'feld' });
+      this.el = $('div', { class: 'schirm' },
+        $('div', { class: 'bild dunkel', style: `background-image:url('${this.lv.bild}')` }),
+        $('div', { class: 'leiste' }, this.elFassung, this.elAnzeige, this.elTipp,
+          $('button', { 'aria-label': 'Pause', text: '⏸', onclick: () => this.pause() })),
+        this.elAufgabe, this.elFeld);
+      zeige(this.el);
+      this.zeichneFassung();
+    }
+    zeichneFassung() {
+      this.elFassung.innerHTML = '';
+      for (let i = 0; i < REGELN.fassung; i++) {
+        const s = $('span', { class: i < this.fassung ? '' : 'weg' }); s.innerHTML = KOMPASS; this.elFassung.append(s);
+      }
+      this.elFassung.setAttribute('aria-label', `Fassung ${this.fassung} von ${REGELN.fassung}`);
+    }
+    get aktSchritt() { return this.lv.schritte[this.schrittNr]; }
+    schritt() {
+      const sd = this.aktSchritt;
+      const Mech = Spiel.mechaniken[sd.mechanik];
+      if (!Mech) throw new Error('Unbekannte Mechanik: ' + sd.mechanik);
+      this.elAufgabe.textContent = sd.aufgabe || '';
+      this.elFeld.replaceChildren();
+      this.zuege = 0; this.zuglimit = null;
+      if (sd.zuglimitPuffer != null && (!sd.zuglimitNurWiederholung || this.wiederholung))
+        this.zuglimit = (sd.minZuege || (sd.karten ? sd.karten.length : 0)) + sd.zuglimitPuffer;
+      this.mech = new Mech(this.elFeld, sd, this.kontext());
+      this.anzeigen();
+    }
+    kontext() {
+      const lauf = this;
+      return {
+        ruhig: lauf.ruhig, mischen, $, meldung,
+        bonus: !!lauf.aktSchritt.bonus,
+        get pausiert() { return lauf.pausiert || lauf.vorbei; },
+        boni: (stand.boni || {}), // Avatar-Eigenschaften folgen später
+        fehler(text) { lauf.fehlerMachen(text); },
+        setzeZuege(n) { lauf.zuege = n; lauf.zuegeUeber = lauf.zuglimit != null && n > lauf.zuglimit; lauf.anzeigen(); },
+        zug() { lauf.zuege++; if (lauf.zuglimit != null && lauf.zuege > lauf.zuglimit) lauf.zuegeUeber = true; lauf.anzeigen(); },
+        perle(n = 1, text) { lauf.bonusPerlen += n; meldung(text || `+${n} Bonusperle`); },
+        fertig() { lauf.schrittFertig(); },
+        auslassen() { lauf.schrittFertig(true); },
+        anzeigen() { lauf.anzeigen(); }
+      };
+    }
+    tick() {
+      const jetzt = performance.now();
+      if (!this.pausiert && !this.vorbei) this.zeitGesamt += (jetzt - this.letzterTick) / 1000;
+      this.letzterTick = jetzt;
+      this.anzeigen();
+    }
+    anzeigen() {
+      const sz = this.lv.sternzeit, teile = [];
+      if (sz && !this.ruhig) { teile.push(`⏱ ${zeit(this.zeitGesamt)} / ${zeit(sz)}`); if (this.zeitGesamt > sz) this.zeitUeber = true; }
+      else teile.push(`⏱ ${zeit(this.zeitGesamt)}`);
+      if (this.zuglimit != null) teile.push(`Züge ${this.zuege}/${this.zuglimit}`);
+      if (this.lv.schritte.length > 1) teile.push(`Teil ${this.schrittNr + 1}/${this.lv.schritte.length}`);
+      this.elAnzeige.textContent = teile.join(' · ');
+      this.elTipp.disabled = stand.perlen < REGELN.tippPreis[0] || !!this.aktSchritt.bonus || !!this.aktSchritt.keinTipp;
+    }
+    fehlerMachen(text) {
+      if (this.vorbei) return;
+      if (this.aktSchritt.bonus) { if (text) meldung(text); return; } // Bonusschritte kosten keine Fassung
+      this.fehler++; this.fassung--; this.zeichneFassung();
+      if (navigator.vibrate) navigator.vibrate(80);
+      if (text) meldung(text);
+      if (this.fassung <= 0) this.verloren();
+    }
+    verloren() {
+      this.vorbei = true; this.mech.stopp && this.mech.stopp();
+      this.overlay('Die Fassung verloren', [
+        $('p', { text: 'Das Level beginnt neu. Wiederholen kostet keine Reisepunkte.' })
+      ], [['Neu beginnen', () => spielen(this.lv), true], ['Zur Übersicht', uebersicht]]);
+    }
+    schrittFertig() {
+      this.mech.stopp && this.mech.stopp();
+      if (this.schrittNr + 1 < this.lv.schritte.length) { this.schrittNr++; this.schritt(); }
+      else this.geschafft();
+    }
+    geschafft() {
+      this.vorbei = true; clearInterval(this.takt);
+      let s = 1;
+      if (this.fehler <= 1) s = 2;
+      if (this.fehler === 0 && !this.tippGenutzt && !this.zuegeUeber && (this.ruhig || !this.zeitUeber)) s = 3;
+      if (this.tippGenutzt) s = Math.min(s, 2);
+      const alt = stand.sterne[this.lv.id] || 0;
+      let perlen = this.bonusPerlen, ep = 0;
+      if (alt === 0) { perlen += this.lv.belohnung.perlen + (s - 1) * REGELN.perlenProExtraStern; ep = this.lv.belohnung.ep; }
+      else if (s > alt) perlen += (s - alt) * REGELN.perlenProExtraStern;
+      stand.sterne[this.lv.id] = Math.max(alt, s); stand.perlen += perlen; stand.ep += ep;
+      const gg = this.lv.belohnung.gegenstand; let neuGG = null;
+      if (gg) { stand.gegenstaende = stand.gegenstaende || []; if (!stand.gegenstaende.includes(gg)) { stand.gegenstaende.push(gg); neuGG = gg; } }
+      speichern();
+      const grund = [];
+      if (this.fehler) grund.push(`${this.fehler} Fehler`);
+      if (this.tippGenutzt) grund.push('Tipp genutzt');
+      if (this.zeitUeber && !this.ruhig) grund.push('Sternzeit überschritten');
+      if (this.zuegeUeber) grund.push('Zuglimit überschritten');
+      this.overlay('Gelöst', [
+        $('div', { class: 'grosse-sterne', 'aria-label': `${s} von 3 Sternen`, text: sterneText(s) }),
+        $('p', { text: grund.length ? grund.join(' · ') : (this.ruhig ? 'Fehlerfrei (Ruhige Fahrt).' : 'Fehlerfrei und in der Zeit.') }),
+        $('p', { text: `+${perlen} Perlen${ep ? ` · +${ep} EP` : ''}` }),
+        neuGG ? $('p', { text: `Neuer Gegenstand: ${neuGG}` }) : null
+      ], [['Weiter', () => aufloesung(this.lv), true], ['Nochmal', () => spielen(this.lv)]]);
+    }
+    overlay(titel, inhalt, knoepfe) {
+      const o = $('div', { class: 'overlay', role: 'dialog', 'aria-label': titel },
+        $('div', { class: 'karton' }, $('h2', { text: titel }), inhalt,
+          knoepfe.map(([t, f, haupt]) => $('button', { class: haupt ? 'haupt' : '', text: t, onclick: () => { o.remove(); f(); } }))));
+      this.el.append(o); return o;
+    }
+    pause() {
+      if (this.vorbei) return;
+      this.pausiert = true;
+      this.overlay('Pause', [
+        $('p', { class: 'hinweis-klein', text: this.ruhig ? 'Ruhige Fahrt ist an.' : 'Die Zeit ist angehalten.' })
+      ], [['Fortsetzen', () => { this.pausiert = false; }, true],
+          ['Neu beginnen', () => spielen(this.lv)],
+          ['Szene nochmal lesen', () => szene(this.lv)],
+          ['Zur Übersicht', uebersicht]]);
+    }
+    tippMenue() {
+      if (this.vorbei) return;
+      this.pausiert = true;
+      const sd = this.aktSchritt, hinweis = (sd.tipps && sd.tipps[0]) || 'Lies die Szene noch einmal genau.';
+      const kann2 = this.mech.tipp2 && this.mech.kannTipp2 !== false;
+      const o = this.overlay('Tipp', [
+        $('p', { text: `Du hast ${stand.perlen} Perlen. Mit Tipp sind höchstens 2 Sterne möglich.` }),
+        $('button', { text: `Hinweis – ${REGELN.tippPreis[0]} Perlen`, disabled: stand.perlen < REGELN.tippPreis[0],
+          onclick: () => { o.remove(); this.zahlen(0); this.overlay('Hinweis', [$('p', { text: hinweis })], [['Weiter', () => { this.pausiert = false; }, true]]); } }),
+        $('button', { text: `Einen Schritt lösen – ${REGELN.tippPreis[1]} Perlen`, disabled: !kann2 || stand.perlen < REGELN.tippPreis[1],
+          onclick: () => { o.remove(); this.zahlen(1); this.pausiert = false; this.mech.tipp2(); } })
+      ], [['Abbrechen', () => { this.pausiert = false; }]]);
+    }
+    zahlen(stufe) { stand.perlen -= REGELN.tippPreis[stufe]; this.tippGenutzt = true; speichern(); this.anzeigen(); }
+    beenden() { this.vorbei = true; clearInterval(this.takt); this.mech && this.mech.stopp && this.mech.stopp(); }
+  }
+
+  // ---------- Auflösung ----------
+  function aufloesung(lv) {
+    aktuellerLauf = null;
+    const nxt = naechstes(lv);
+    const lb = lv.logbuch ? $('div', { class: 'logbuch' }, $('b', { text: `Logbuch: ${lv.logbuch.titel}` }), lv.logbuch.text) : null;
+    zeige(textSchirm(lv, { titel: 'Wie es weitergeht', text: lv.aufloesung, extra: lb,
+      knopfText: nxt ? 'Nächstes Level' : 'Zur Übersicht',
+      weiter: () => nxt ? szene(nxt) : uebersicht() }));
+  }
+
+  // ---------- öffentlich ----------
+  window.Spiel = {
+    mechaniken: {},
+    hilfen: { $, mischen, zeit, ziehbar, warte },
+    start() {
+      wurzel = document.getElementById('spiel');
+      if ('speechSynthesis' in window) speechSynthesis.getVoices();
+      if (!levels().length) { wurzel.textContent = 'Keine Level gefunden (js/levels.js fehlt?).'; return; }
+      uebersicht();
+    },
+    _stand: () => stand, // für Tests
+    _lauf: () => aktuellerLauf,
+    _zuruecksetzen() { localStorage.removeItem(SPEICHER); stand = laden(); uebersicht(); }
+  };
+})();

@@ -1,0 +1,127 @@
+{
+ "id": "k01_l04",
+ "kapitel": 1,
+ "kapitelTitel": "Das Seeungeheuer",
+ "level": 4,
+ "titel": "Ned Land zweifelt",
+ "buch": "Bd. 1, Kap. 4",
+ "bild": "bilder/kap01/k01_04_ned-land-achterdeck.webp",
+ "szene": "Kommandant Farragut zweifelt keinen Augenblick an dem Ungeheuer; an Bord darf darüber nicht einmal gestritten werden. Wer das Tier als Erster meldet, ob Schiffsjunge oder Offizier, erhält zweitausend Dollar. Seitdem sind die Masten voller Matrosen. Die Fregatte führt alles mit, womit man ein solches Tier jagen kann, von der Handharpune bis zum Geschütz. Außerdem hat sie Ned Land an Bord, den König der Harpuniere: ein Kanadier aus Quebec, etwa vierzig, über sechs Fuß groß, ernst und wortkarg, aufbrausend, wenn man ihn reizt. Ned schließt sich Arronax an, der seine alte Sprache spricht. Doch ausgerechnet er glaubt als Einziger an Bord nicht an das Einhorn. An einem prachtvollen Abend vor der patagonischen Küste sitzen die beiden auf dem Achterdeck, und Arronax fragt ihn geradeheraus nach dem Grund. Ned schlägt sich an die Stirn, schließt die Augen und antwortet: Kein Wal, den er je gejagt hat, hätte den Eisenplatten eines Dampfers etwas anhaben können.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "ueberzeugen",
+   "aufgabe": "Überzeuge Ned Land – so weit, wie es das Buch erlaubt. Antwortkarte antippen oder nach oben wischen.",
+   "gegenueber": "Ned Land",
+   "anzeige": "Neds Haltung",
+   "stufen": [
+    "ungläubig†",
+    "nachdenklich†",
+    "wankend"
+   ],
+   "reaktion": "Ned schüttelt den Kopf.†",
+   "runden": [
+    {
+     "einwand": "Kein Wal, den ich gejagt habe, hätte den Eisenplatten eines Dampfers etwas anhaben können.",
+     "karten": [
+      {
+       "text": "Man kennt doch Schiffe, die der Narwal mit seinem Zahn durch und durch gebohrt hat.",
+       "richtig": true
+      },
+      {
+       "text": "† Sie haben eben noch nie einen großen genug gesehen."
+      },
+      {
+       "text": "† Eisenplatten rosten im Meerwasser schnell durch."
+      }
+     ],
+     "antwort": "Hölzerne, wohl möglich. Und dazu hab’ ich solche nie gesehen."
+    },
+    {
+     "einwand": "Ein Riesenpolyp vielleicht …?",
+     "karten": [
+      {
+       "text": "Noch weniger. Der Polyp ist ein Weichtier mit wenig festem Fleisch. Selbst fünfhundert Fuß lang wäre er für Schiffe wie die Scotia ungefährlich.",
+       "richtig": true
+      },
+      {
+       "text": "† Ja, ein Polyp könnte das Schiff mit seinen Armen zerdrücken."
+      },
+      {
+       "text": "† Ein Polyp wäre zu langsam für so weite Reisen."
+      }
+     ],
+     "antwort": "Sie beharren also bei einem enormen Seesäugetier …?"
+    },
+    {
+     "einwand": "Und weshalb dieser starke Organismus?",
+     "karten": [
+      {
+       "text": "Weil das Tier in der Tiefe einem ungeheuren Druck widerstehen muss. Einige Zahlen beweisen es.",
+       "richtig": true
+      },
+      {
+       "text": "† Weil es im Kampf gegen andere Wale bestehen muss."
+      },
+      {
+       "text": "† Weil es so schnell schwimmt, dass es sonst zerfiele."
+      }
+     ],
+     "rechnung": [
+      {
+       "vorText": "320 Fuß : 32 Fuß =",
+       "nachText": "Atmosphären",
+       "loesung": 10,
+       "stellen": 2,
+       "frage": "Eine Atmosphäre entspricht einer Wassersäule von 32 Fuß. Wie viele Atmosphären lasten in 320 Fuß Tiefe auf Ned?"
+      },
+      {
+       "vorText": "17.568 kg × 10 =",
+       "nachText": "kg",
+       "loesung": 175680,
+       "stellen": 6,
+       "frage": "Neds Körper (ca. 17.000 cm²) trägt an der Oberfläche 17.568 kg. In 320 Fuß Tiefe ist der Druck zehnfach."
+      },
+      {
+       "vorText": "17.568 kg × 1.000 =",
+       "nachText": "kg",
+       "loesung": 17568000,
+       "stellen": 8,
+       "frage": "In 32.000 Fuß Tiefe ist der Druck tausendfach."
+      }
+     ],
+     "antwort": "Teufel!"
+    },
+    {
+     "einwand": "Sie müssten wohl mit acht Zoll dickem Eisenblech beschlagen sein, wie die Panzerfregatten.",
+     "karten": [
+      {
+       "text": "So ist’s. Und nun denken Sie, was eine solche Masse mit der Schnelligkeit eines Eilzugs an einem Schiffsrumpf anrichten kann.",
+       "richtig": true
+      },
+      {
+       "text": "† Nein, einen Panzer bräuchte ein solches Tier nicht."
+      },
+      {
+       "text": "† Eisenblech würde es auf den Grund ziehen."
+      }
+     ],
+     "antwort": "Ja … wirklich … vielleicht."
+    }
+   ],
+   "tipps": [
+    "† Arronax argumentiert wie ein Naturforscher: mit Belegen über Narwale, über Weichtiere und mit dem Wasserdruck. 1 Atmosphäre = 32 Fuß Wasser."
+   ]
+  }
+ ],
+ "aufloesung": "„Sie haben mich überzeugt“, sagt Ned, „dass solche Tiere, wenn es sie gibt, so stark sein müssen, wie Sie sagen.“ Und das Loch in der Scotia? „Weil … es nicht wahr ist!“ Arronax drängt ihn nicht weiter. Für ihn gehört das Tier zu den Wirbeltieren, zu den Säugetieren, zu den fischförmigen, zu den Walartigen. Welche Familie es ist, kann man erst klären, wenn man es fängt. Und dazu muss man ihm erst einmal begegnen, was Sache des Zufalls ist.",
+ "belohnung": {
+  "ep": 80,
+  "perlen": 10,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Wasserdruck",
+  "text": "Nach dem Buch entspricht 1 Atmosphäre etwa 32 Fuß Wassersäule. Sachinfo†: Das sind rund 9,75 m; heute rechnet man mit ca. 10 m Meerwasser je bar. 1,7 m² Körperoberfläche sind für Erwachsene realistisch."
+ }
+}

@@ -1,0 +1,13 @@
+// Fasst alle levels/*.json zu js/levels.js zusammen (damit das Spiel auch per Doppelklick ohne Server läuft).
+// Aufruf: node tools/bundle.mjs
+import { readdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { join, dirname } from 'node:path';
+import { fileURLToPath } from 'node:url';
+const root = join(dirname(fileURLToPath(import.meta.url)), '..');
+const dir = join(root, 'levels');
+const levels = readdirSync(dir).filter(f => f.endsWith('.json')).sort()
+  .map(f => { const l = JSON.parse(readFileSync(join(dir, f), 'utf8')); l.datei = f; return l; });
+writeFileSync(join(root, 'js', 'levels.js'),
+  '// AUTOMATISCH ERZEUGT aus levels/*.json – nicht von Hand ändern (node tools/bundle.mjs)\nwindow.LEVELS = ' +
+  JSON.stringify(levels, null, 1) + ';\n');
+console.log(levels.length + ' Level gebündelt: ' + levels.map(l => l.id).join(', '));

@@ -1,0 +1,93 @@
+{
+ "id": "k01_l02",
+ "kapitel": 1,
+ "kapitelTitel": "Das Seeungeheuer",
+ "level": 2,
+ "titel": "Für und Wider",
+ "buch": "Bd. 1, Kap. 2",
+ "bild": "bilder/kap01/k01_02_fuer-und-wider.webp",
+ "szene": "Zu dieser Zeit kehrt Pierre Arronax, Professor der Naturgeschichte am Museum zu Paris, von einer sechsmonatigen Forschungsreise durch Nebraska zurück. Ende März trifft er mit kostbaren Sammlungen in New York ein; Anfang Mai soll es nach Frankreich gehen. Er ordnet gerade seine Mineralien, Pflanzen und Tiere, als das Unglück der Scotia geschieht. Arronax hat alle Zeitungen gelesen und schwankt von einem Extrem zum anderen. In New York ist die Frage brennend. Man hält vier Erklärungen für möglich: eine schwimmende Insel oder Klippe, ein treibendes Wrack, ein unterseeisches Fahrzeug oder ein Ungeheuer von gewaltiger Kraft. Arronax hat ein zweibändiges Werk über „Die Geheimnisse der großen unterseeischen Tiefen“ geschrieben und gilt deshalb als Fachmann. Der New York Herald fordert ihn öffentlich auf, sich zu äußern. Arronax kann nicht länger schweigen und prüft eine Erklärung nach der anderen.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Prüfe die Erklärungen wie Arronax: Lege jeden Befund auf die Hypothese, die er widerlegt oder stützt.",
+   "tafeln": [
+    {
+     "id": "insel",
+     "name": "Insel/Klippe oder Wrack"
+    },
+    {
+     "id": "privat",
+     "name": "Fahrzeug eines Privatmanns"
+    },
+    {
+     "id": "staat",
+     "name": "Kriegsmaschine eines Staates"
+    },
+    {
+     "id": "ungeheuer",
+     "name": "Ungeheuer"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Es wechselt viel zu schnell die Stelle",
+     "tafel": "insel",
+     "art": "widerlegt"
+    },
+    {
+     "text": "Der Bau eines solchen Fahrzeugs bliebe nicht geheim",
+     "tafel": "privat",
+     "art": "widerlegt"
+    },
+    {
+     "text": "Die Regierungen dementieren, Rivalen überwachen sich gegenseitig",
+     "tafel": "staat",
+     "art": "widerlegt"
+    },
+    {
+     "text": "Narwalzahn von 2,25 m im Pariser Museum",
+     "tafel": "ungeheuer",
+     "art": "stuetzt"
+    },
+    {
+     "text": "Loch in der Scotia: hartes Werkzeug, das sich selbst herauszog",
+     "tafel": "ungeheuer",
+     "art": "stuetzt"
+    }
+   ],
+   "zuglimitPuffer": 3,
+   "tipps": [
+    "† Eine Insel oder ein Wrack kann sich nicht schnell bewegen. Ein Privatmann kann so etwas nicht heimlich bauen."
+   ]
+  },
+  {
+   "mechanik": "wahl",
+   "keinTipp": true,
+   "aufgabe": "Arronax steht vor einem Dilemma.",
+   "frage": "Kennen wir alle Arten von Geschöpfen, die unseren Planeten bevölkern?",
+   "optionen": [
+    {
+     "text": "Nein – es ist eine unbekannte Art aus der Tiefe",
+     "folge": "Wenn wir nicht alle kennen, dürfen wir neue Arten von Fischen oder Seesäugetieren annehmen. Sie bewohnen die Schichten, die keine Sonde erreicht, und kommen nur in langen Abständen durch irgendein Ereignis an die Oberfläche."
+    },
+    {
+     "text": "Ja – es muss eine bekannte Art sein",
+     "folge": "Kennen wir alle Arten, muss man das Tier unter den bekannten Seegeschöpfen suchen. Dann neigt Arronax zu einem Riesen-Narwal."
+    }
+   ]
+  }
+ ],
+ "aufloesung": "Arronax folgert: Gehört das Wesen zu einer bekannten Art, dann ist es wohl ein Riesen-Narwal, ein See-Einhorn mit einem Zahn so hart wie Stahl. Das Pariser Museum besitzt einen solchen Zahn von 2,25 Meter Länge. Zehnmal stärker und sehr schnell könnte ein solches Tier die Scotia durchbohren. Eine Hintertür hält Arronax sich offen: Vielleicht ist an allem nichts dran. Die Vereinigten Staaten rüsten die Fregatte Abraham Lincoln unter Kommandant Farragut aus. Zwei Monate lang zeigt sich das Ungeheuer nicht. Dann meldet ein Dampfer es im nördlichen Stillen Ozean. Drei Stunden vor der Abfahrt erhält Arronax einen Brief von Marinesekretär J. B. Hobson: Eine Kabine an Bord steht für ihn bereit.",
+ "belohnung": {
+  "ep": 60,
+  "perlen": 5,
+  "gegenstand": "Brief von J. B. Hobson",
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Narwal (See-Einhorn)",
+  "text": "Nach dem Buch oft 60 Fuß lang, sein Zahn hart wie Stahl. Sachinfo†: Heute misst man einen Körper von ca. 4–5,5 m und einen Stoßzahn bis ca. 3 m; die Buchangabe ist zu hoch."
+ }
+}

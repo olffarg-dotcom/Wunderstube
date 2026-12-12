@@ -1,0 +1,46 @@
+{
+ "id": "k01_l06",
+ "kapitel": 1,
+ "kapitelTitel": "Das Seeungeheuer",
+ "level": 6,
+ "titel": "Der fragliche Gegenstand",
+ "buch": "Bd. 1, Kap. 5 Ende, Kap. 6 Nacht",
+ "bild": "bilder/kap01/k01_06_licht-auf-dem-meer.webp",
+ "szene": "Zwei Tage lang lockt man das Tier mit Speck, und Boote suchen in alle Richtungen, vergeblich. Am 5. November läuft die Frist ab. Es ist acht Uhr abends, Japan liegt kaum zweihundert Meilen entfernt, der Mond ist von Wolken verschleiert. Arronax lehnt vorn an der Steuerbordreling, Conseil steht neben ihm. „Zum letzten Mal Gelegenheit, zweitausend Dollar einzustreichen“, sagt Arronax. Conseil hat nie mit dem Preis gerechnet. Man werde sich über den Herrn lustig machen, meint er ruhig, „es widerfährt meinem Herrn nur, was er verdient!“ Da ruft Ned Land: „Oho! Der fragliche Gegenstand unter dem Wind, quer vor uns!“ Zwei Kabellängen entfernt leuchtet das Meer: ein riesiges, langes Oval mit einem Brennpunkt von unerträglichem Glanz in der Mitte. „Nur phosphoreszierende Teilchen“, ruft ein Offizier. „Nein“, widerspricht Arronax, „dieser Glanz ist elektrisch!“ Dann bewegt sich das Licht.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "abfolge",
+   "aufgabe": "Wie bewegt sich das Licht? Merke dir die Abfolge.",
+   "bewegungen": [
+    "Nähert sich doppelt so schnell wie die Fregatte",
+    "Umkreist die Fregatte",
+    "Entfernt sich 2–3 Meilen, leuchtender Streifen",
+    "Schießt auf die Fregatte zu",
+    "Stoppt 20 Fuß vor dem Schiff",
+    "Erlischt",
+    "Erscheint auf der anderen Seite"
+   ],
+   "runden": [
+    3,
+    5,
+    7
+   ],
+   "anzeigeMs": 1400,
+   "tipps": [
+    "† Erst kommt das Licht näher und kreist, dann entfernt es sich und greift an."
+   ]
+  }
+ ],
+ "aufloesung": "Farragut will sein Schiff nicht in der Dunkelheit aufs Spiel setzen: „Warten wir den Tag ab, dann sollen die Rollen wechseln.“ Für ihn ist es ein Riesen-Narwal, „und dazu ein elektrischer“. Niemand schläft. Um Mitternacht erlischt das Licht. Sieben Minuten vor eins ertönt ein betäubendes Zischen wie von einem Wasserstrahl. „Ganz dasselbe wie bei den Walen“, sagt Ned, „nur ohne Vergleich stärker.“ Gegen zwei Uhr leuchtet es wieder, fünf Meilen entfernt, und man hört sogar sein keuchendes Atmen. Die Mannschaft macht Harpunen und Geschütze bereit. Mit dem ersten Morgenlicht verschwindet der Glanz.",
+ "belohnung": {
+  "ep": 100,
+  "perlen": 10,
+  "gegenstand": "Nacht-Lorgnette",
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Meeresleuchten",
+  "text": "Arronax hält das Licht nicht für das Leuchten von Pholaden oder Salpen. Sachinfo†: Pholaden sind Bohrmuscheln, die Art Pholas dactylus leuchtet nachweislich; Salpen sind frei schwimmende Manteltiere."
+ }
+}

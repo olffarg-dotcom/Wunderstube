@@ -1,0 +1,109 @@
+{
+ "id": "k01_l07",
+ "kapitel": 1,
+ "kapitelTitel": "Das Seeungeheuer",
+ "level": 7,
+ "titel": "Mit vollem Dampf",
+ "buch": "Bd. 1, Kap. 6",
+ "bild": "bilder/kap01/k01_07_mit-vollem-dampf.webp",
+ "szene": "Am Morgen hält dichter Nebel den Horizont verschlossen. Arronax klettert auf den hinteren Mast, wo schon Offiziere sitzen. Um acht Uhr hebt sich der Nebel, und wieder ruft Ned Land: „Der fragliche Gegenstand hinten links!“ Anderthalb Meilen entfernt ragt ein langer, schwärzlicher Körper einen Meter aus den Wellen. Sein Schwanz wirbelt das Wasser auf, ein blendend weißes Kielwasser zieht eine lange Kurve. Die Fregatte kommt näher, und Arronax kann das Wesen genau beobachten. Die früheren Berichte waren übertrieben: Er schätzt die Länge auf zweihundertfünfzig Fuß, gut proportioniert in allen drei Maßen. Da stößt es aus zwei Luftlöchern zwei Strahlen aus Dampf und Wasser, vierzig Meter hoch. Damit weiß Arronax, wie es atmet. Nun kann er es einordnen, Stufe für Stufe.",
+ "sternzeit": 45,
+ "schritte": [
+  {
+   "mechanik": "weichen",
+   "aufgabe": "Ordne das Wesen ein wie Arronax: Stelle jede Weiche, bevor die Karte sie erreicht.",
+   "karte": "Das Ungeheuer",
+   "tempo": 4,
+   "weichen": [
+    {
+     "name": "Abteilung",
+     "beleg": "Ein fester Körper, um dem Druck der Tiefe zu widerstehen. Der Polyp „gehört nicht zu den Wirbeltieren“ und hat weiches Fleisch. (Kap. 4)",
+     "ausgaenge": [
+      {
+       "text": "Wirbeltiere",
+       "richtig": true
+      },
+      {
+       "text": "Weichtiere"
+      }
+     ]
+    },
+    {
+     "name": "Klasse",
+     "beleg": "Zwei Luftlöcher stoßen Strahlen von Dampf und Wasser aus, vierzig Meter hoch: „die Art seines Atmens“. (Kap. 6)",
+     "ausgaenge": [
+      {
+       "text": "Säugetiere",
+       "richtig": true
+      },
+      {
+       "text": "Fische†"
+      },
+      {
+       "text": "Reptilien†"
+      }
+     ]
+    },
+    {
+     "name": "Gruppe",
+     "beleg": "„Aus allen vorhin angeführten Gründen.“ (Kap. 4)",
+     "ausgaenge": [
+      {
+       "text": "fischförmige",
+       "richtig": true
+      },
+      {
+       "text": "andere†"
+      }
+     ]
+    },
+    {
+     "name": "Ordnung",
+     "beleg": "„Aus allen vorhin angeführten Gründen.“ (Kap. 4)",
+     "ausgaenge": [
+      {
+       "text": "walartige",
+       "richtig": true
+      },
+      {
+       "text": "andere†"
+      }
+     ]
+    },
+    {
+     "name": "Familie",
+     "beleg": "„Über die Familie konnte ich mich noch nicht aussprechen.“",
+     "ausgaenge": [
+      {
+       "text": "Wal"
+      },
+      {
+       "text": "Pottwal"
+      },
+      {
+       "text": "Delphin"
+      },
+      {
+       "text": "? – noch offen",
+       "richtig": true
+      }
+     ]
+    }
+   ],
+   "tipps": [
+    "† Atmen durch Luftlöcher verrät ein Säugetier. Bei der Familie legt sich Arronax im Buch nicht fest."
+   ]
+  }
+ ],
+ "aufloesung": "Volle Dampfkraft! Die Fregatte jagt dem Tier nach, doch es hält spielend Abstand. Achtzehn, dann neunzehn Meilen in der Stunde; die Ventile stehen auf zehn Atmosphären, die Masten zittern. Das Tier entwischt mit dreißig Meilen. Selbst eine Kanonenkugel gleitet an seiner gewölbten Oberfläche ab. „Der ist sechs Zoll dick gepanzert!“, ruft der Kanonier. Die Jagd dauert den ganzen 6. November, mindestens fünfhundert Kilometer. In der Nacht leuchtet das Tier wieder und liegt still auf den Wellen. Schläft es? Lautlos nähert sich die Fregatte. Ned Land schleudert vom Bugspriet aus zwanzig Fuß Entfernung seine Harpune. Arronax hört sie aufprallen, als träfe sie einen harten Körper. Das Licht erlischt, zwei gewaltige Wassermassen stürzen aufs Deck und werfen die Mannschaft zu Boden. Ein furchtbarer Stoß schleudert Arronax über Bord ins Meer.",
+ "belohnung": {
+  "ep": 150,
+  "perlen": 20,
+  "gegenstand": "Log (Fahrtmesser)",
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Walartige",
+  "text": "Die Einordnung folgt dem Buch. Sachinfo†: Den Narwal ordnet man heute nicht den Delphinen zu, sondern den Gründelwalen (Monodontidae)."
+ }
+}
