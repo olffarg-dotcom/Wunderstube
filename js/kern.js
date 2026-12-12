@@ -16,7 +16,7 @@
   // (sonst verriete es z. B. falsche Antwortkarten).
   const ohneDolch = t => String(t).replace(/^† ?/, '').replace(/ ?†/g, '');
   const $ = (tag, attrs = {}, ...kinder) => {
-    const el = document.createElement(tag);
+    const el = tag.nodeType ? tag : document.createElement(tag);
     for (const [k, v] of Object.entries(attrs)) {
       if (k === 'class') el.className = v;
       else if (k === 'text') el.textContent = ohneDolch(v);
@@ -128,9 +128,13 @@
   function textSchirm(lv, { titel, text, quelle, extra, knopfText, weiter }) {
     const vorlesen = $('button', { 'aria-label': 'Vorlesen', text: '🔊 Vorlesen',
       onclick: () => { if (!Vorlesen.sprechen(text)) meldung('Sprachausgabe auf diesem Gerät nicht verfügbar'); } });
+    // Text einklappbar: Antippen des Bildes oder des Griffs blendet den Text aus/ein (jede Szene beginnt aufgeklappt).
+    const feld = $('div', { class: 'textfeld' });
+    const umschalten = () => { const zu = feld.classList.toggle('zu'); griff.textContent = zu ? '▲ Text zeigen' : '▼ Bild ansehen'; };
+    const griff = $('button', { class: 'griff', 'aria-label': 'Text ein- oder ausblenden', text: '▼ Bild ansehen', onclick: () => umschalten() });
     return $('div', { class: 'schirm' },
-      $('div', { class: 'bild', style: `background-image:url('${lv.bild}')`, role: 'img', 'aria-label': lv.bildBeschreibung || '' }),
-      $('div', { class: 'textfeld' },
+      $('div', { class: 'bild', style: `background-image:url('${lv.bild}')`, role: 'img', 'aria-label': lv.bildBeschreibung || '', onclick: () => umschalten() }),
+      $(feld, {}, griff,
         $('div', { class: 'text' },
           $('h2', { text: titel }),
           quelle ? $('div', { class: 'quelle', text: quelle }) : null,
@@ -173,7 +177,8 @@
       this.elFeld = $('div', { class: 'feld' });
       this.el = $('div', { class: 'schirm' },
         $('div', { class: 'bild dunkel', style: `background-image:url('${this.lv.bild}')` }),
-        $('div', { class: 'leiste' }, this.elFassung, this.elAnzeige, this.elTipp,
+        $('div', { class: 'leiste' }, this.elFassung, this.elAnzeige,
+          $('button', { 'aria-label': 'Szene nachlesen', text: '📜', onclick: () => this.nachlesen() }), this.elTipp,
           $('button', { 'aria-label': 'Pause', text: '⏸', onclick: () => this.pause() })),
         this.elAufgabe, this.elFeld);
       zeige(this.el);
@@ -280,6 +285,15 @@
         $('div', { class: 'karton' }, $('h2', { text: titel }), inhalt,
           knoepfe.map(([t, f, haupt]) => $('button', { class: haupt ? 'haupt' : '', text: t, onclick: () => { o.remove(); f(); } }))));
       this.el.append(o); return o;
+    }
+    nachlesen() { // Szene nachlesen; die Uhr steht so lange
+      if (this.vorbei) return;
+      this.pausiert = true;
+      const o = this.overlay('Szene nachlesen', [
+        $('div', { class: 'nachlesen' }, this.lv.szene.split(/\n\n+/).map(p => $('p', { text: p }))),
+        $('button', { text: '🔊 Vorlesen', onclick: () => Vorlesen.sprechen(this.lv.szene) })
+      ], [['Zurück zum Rätsel', () => { Vorlesen.stopp(); this.pausiert = false; }, true]]);
+      o.classList.add('lesen');
     }
     pause() {
       if (this.vorbei) return;

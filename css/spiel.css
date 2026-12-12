@@ -166,3 +166,14 @@ button.haupt { background: var(--tinte); color: var(--papier); font-weight: bold
 .beleg-karte { box-shadow: none; font-size: .9rem; }
 .ausgaenge { display: flex; flex-wrap: wrap; gap: 6px; }
 .ausgaenge button { flex: 1 1 40%; }
+
+/* Text einklappbar (Szene/Auflösung) */
+.textfeld { max-height: 46%; transition: max-height .25s; }
+.textfeld.zu { max-height: none; }
+.textfeld.zu .text { display: none; }
+.griff { min-height: 36px; border: none; border-bottom: 1px solid var(--tinte-hell); border-radius: 0; background: transparent; font-size: .85rem; color: var(--tinte-hell); padding: 4px; }
+.bild { cursor: pointer; }
+/* Nachlesen im Rätsel */
+.overlay.lesen .karton { max-height: 88%; }
+.nachlesen { overflow-y: auto; line-height: 1.45; max-height: 55vh; padding-right: 4px; }
+.nachlesen p { margin: 0 0 8px; }
