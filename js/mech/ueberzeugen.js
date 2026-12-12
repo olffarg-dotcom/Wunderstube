@@ -21,7 +21,8 @@
       this.elLeiste.replaceChildren(
         $('div', { class: 'duell-titel', text: this.sd.anzeige || 'Überzeugung' }),
         $('div', { class: 'stufen' }, st.map((n, i) => $('span', { class: i === idx ? 'aktiv' : '', text: (i === st.length - 1 ? '⚓ ' : '') + n }))),
-        $('div', { class: 'balken' }, $('div', { style: `width:${this.wert / max * 100}%` })));
+        $('div', { class: 'balken' }, $('div', { style: `width:${this.wert / max * 100}%` })),
+        this.sd.festeHaltung ? $('div', { class: 'feste-haltung', text: this.sd.festeHaltung }) : null);
     }
     starteRunde() {
       const r = this.sd.runden[this.runde];
@@ -29,6 +30,21 @@
       this.elBlase.replaceChildren($('b', { text: this.sd.gegenueber + ': ' }), $('span', { text: `„${r.einwand}“` }));
       this.karten = this.ctx.mischen(r.karten);
       this.zeigeKarten();
+      this.bedenkzeit(r);
+    }
+    bedenkzeit(r) { // Bedenkzeit (in Ruhiger Fahrt aus): Ablauf kostet keinen Fassungspunkt, nur den dritten Stern
+      clearInterval(this.uhr);
+      if (!r.bedenkzeit || this.ctx.ruhig) return;
+      let ms = r.bedenkzeit * 1000;
+      const el = $('div', { class: 'bedenkzeit', role: 'timer' }); this.elBlase.append(el);
+      const zeigen = () => { el.textContent = ms > 0 ? `Bedenkzeit ${Math.ceil(ms / 1000)} s` : 'Bedenkzeit abgelaufen'; };
+      zeigen();
+      this.uhr = setInterval(() => {
+        if (this.ctx.pausiert) return;
+        if (this.gespielt) { clearInterval(this.uhr); return; }
+        ms -= 200; zeigen();
+        if (ms <= 0) { clearInterval(this.uhr); this.ctx.sternVerlust('Bedenkzeit abgelaufen'); }
+      }, 200);
     }
     zeigeKarten() {
       this.elKarten.replaceChildren(...this.karten.map(k => {
@@ -61,16 +77,20 @@
       this.gespielt = true; this.rad = null;
       const r = this.sd.runden[this.runde], richtig = r.karten.find(x => x.richtig);
       this.elKarten.replaceChildren();
+      clearInterval(this.uhr);
+      const arronax = t => this.elBlase.replaceChildren($('b', { text: 'Arronax: ' }),
+        richtig.stumm ? $('i', { text: richtig.stumm }) : $('span', { text: `„${t}“` }));
       if (k.richtig) {
         this.wert++; this.zeichneLeiste();
-        this.elBlase.replaceChildren($('b', { text: 'Arronax: ' }), $('span', { text: `„${k.text}“` }));
+        arronax(k.text);
       } else {
         this.wert = Math.max(0, this.wert - 1); this.zeichneLeiste();
         this.elBlase.replaceChildren($('b', { text: this.sd.gegenueber + ': ' }), $('span', { text: k.reaktion || this.sd.reaktion || '…' }));
         this.ctx.fehler();
         if (this.ctx.pausiert) return;
         await warte(1600);
-        this.elBlase.replaceChildren($('b', { text: 'Arronax (wie im Buch): ' }), $('span', { text: `„${richtig.text}“` }));
+        this.elBlase.replaceChildren($('b', { text: 'Arronax (wie im Buch): ' }),
+          richtig.stumm ? $('i', { text: richtig.stumm }) : $('span', { text: `„${richtig.text}“` }));
       }
       await warte(1800);
       if (r.antwort) { this.elBlase.replaceChildren($('b', { text: this.sd.gegenueber + ': ' }), $('span', { text: `„${r.antwort}“` })); await warte(1800); }
@@ -80,6 +100,7 @@
       else this.ctx.fertig();
     }
     get kannTipp2() { return !this.gespielt; }
+    stopp() { clearInterval(this.uhr); }
     tipp2() {
       if (this.rad) { this.rad.tipp2(); return; } // in der Rechnung: eine Ziffer richtig stellen
       const r = this.sd.runden[this.runde]; this.gesperrt = false;

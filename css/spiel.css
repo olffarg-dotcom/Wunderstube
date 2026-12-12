@@ -177,3 +177,48 @@ button.haupt { background: var(--tinte); color: var(--papier); font-weight: bold
 .overlay.lesen .karton { max-height: 88%; }
 .nachlesen { overflow-y: auto; line-height: 1.45; max-height: 55vh; padding-right: 4px; }
 .nachlesen p { margin: 0 0 8px; }
+
+/* Beobachten B – Blitzbild */
+.blitzbild { flex: 1; min-height: 0; display: flex; flex-direction: column; gap: 6px; }
+.blitz-bild { flex: 1 1 30%; min-height: 90px; background-size: cover; background-position: center; border: 2px solid var(--papier); border-radius: 6px; }
+.steckbriefe { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; overflow-y: auto; }
+.steckbrief { background: rgba(239,228,204,.96); border: 2px solid var(--tinte); border-radius: 6px; padding: 6px 8px; font-size: .82rem; line-height: 1.25; }
+.steckbrief ul { margin: 4px 0 0; padding-left: 16px; }
+.steckbrief li { margin-bottom: 2px; }
+.blitz-uhr { align-self: center; color: var(--papier); font-variant-numeric: tabular-nums; min-width: 60px; }
+.blitz-karte { text-align: center; font-size: 1.1rem; margin: 10px 0 14px; padding: 16px 10px; }
+.blitz-faecher { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.blitz-faecher button.blinken { background: #dfe8d6; border-color: var(--gut); }
+.blitz-faecher button.falsch { background: #e9c9c2; border-color: var(--schlecht); }
+
+/* Beobachten C – Suchbild */
+.such-liste { display: flex; flex-wrap: wrap; gap: 4px; margin-bottom: 6px; }
+.such-chip { background: rgba(239,228,204,.95); border: 1px solid var(--tinte); border-radius: 12px; padding: 3px 9px; font-size: .8rem; }
+.such-chip.fertig { background: #dfe8d6; border-color: var(--gut); }
+.such-rahmen { flex: 1; min-height: 0; display: flex; justify-content: center; align-items: flex-start; }
+.such-bild { position: relative; background-size: 100% 100%; border: 2px solid var(--papier); touch-action: manipulation; }
+.such-marke { position: absolute; width: 34px; height: 34px; margin: -17px 0 0 -17px; border-radius: 50%; pointer-events: none; }
+.such-marke.fund { border: 3px solid var(--gold); box-shadow: 0 0 8px var(--gold); }
+.such-marke.fehl { border: 3px solid var(--schlecht); animation: verblassen .7s forwards; }
+@keyframes verblassen { to { opacity: 0; transform: scale(1.5); } }
+.such-befund { min-height: 2.6em; color: var(--papier); text-shadow: 0 1px 2px #000; font-size: .9rem; padding-top: 4px; }
+
+/* Bahnenplan (Sortieren C mit zwei Bahnen) */
+.bahnen { display: grid; gap: 4px; overflow-y: auto; min-height: 0; }
+.bahnen-kopf { color: var(--papier); font-weight: bold; text-align: center; text-shadow: 0 1px 2px #000; }
+.bahnen-zeit { color: var(--papier); font-size: .85rem; display: flex; align-items: center; text-shadow: 0 1px 2px #000; }
+.schicht { min-height: 44px; border: 2px dashed rgba(239,228,204,.7); border-radius: 6px; display: flex; align-items: center; justify-content: center; font-size: .85rem; text-align: center; color: var(--tinte); }
+.schicht.belegt { border-style: solid; border-color: var(--tinte); background: var(--papier); }
+.schicht.schwimmt { background: #d8e2e6; }
+.schicht.falsch { border-color: var(--schlecht); background: #e9c9c2; }
+.schicht.ziel { outline: 3px solid var(--gold); }
+.rollen { display: flex; gap: 6px; padding: 8px 0 4px; }
+.rollen .karte { flex: 1; font-size: .82rem; text-align: center; }
+
+/* Überzeugen: feste Haltung, Bedenkzeit */
+.feste-haltung { font-size: .8rem; margin-top: 4px; color: var(--schlecht); }
+.bedenkzeit { font-size: .8rem; color: var(--tinte-hell); margin-top: 6px; font-variant-numeric: tabular-nums; }
+/* Wahl mit Einblendung */
+.einblendung { text-align: center; padding: 6px 0 4px; }
+.devise { font-size: 1.5rem; letter-spacing: 3px; font-weight: bold; }
+.logbuch { white-space: pre-line; }

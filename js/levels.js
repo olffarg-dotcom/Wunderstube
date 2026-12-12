@@ -732,5 +732,1037 @@ window.LEVELS = [
    "text": "Die Einordnung folgt dem Buch. Sachinfo†: Den Narwal ordnet man heute nicht den Delphinen zu, sondern den Gründelwalen (Monodontidae)."
   },
   "datei": "k01_l07.json"
+ },
+ {
+  "id": "k02_l01",
+  "kapitel": 2,
+  "kapitelTitel": "Gefangen im Nautilus",
+  "level": 1,
+  "titel": "„Wenn mein Herr die große Güte haben will“",
+  "buch": "Bd. 1, Kap. 7 (erster Teil)",
+  "bild": "bilder/kap02/k02_01_conseil-im-meer.svg",
+  "szene": "Der Stoß zieht Arronax etwa zwanzig Fuß tief hinab. Er ist ein guter Schwimmer, zwei kräftige Stöße mit den Fersen bringen ihn wieder nach oben. Ringsum herrscht tiefe Dunkelheit. Im Osten verschwindet eine schwarze Masse, ihre Lichter erlöschen in der Ferne: die Fregatte. „Hilfe!“, ruft er und schwimmt ihr nach. Doch die nassen Kleider kleben wie Blei an ihm, er sinkt. Da packt ihn eine kräftige Hand und zieht ihn empor. „Wenn mein Herr die große Güte haben will, sich auf meine Schultern zu stützen, wird er viel bequemer schwimmen.“ Es ist Conseil. Er wurde nicht ins Meer geschleudert, er ist seinem Herrn nachgesprungen. Von der Fregatte erwartet er wenig: Am Steuer hat er rufen hören, Schraube und Steuer seien zerbrochen. Mit seinem Messer schneidet Conseil die Kleider seines Herrn auf, Arronax erweist ihm denselben Dienst. Der Zusammenstoß war gegen elf Uhr abends, bis Sonnenaufgang bleiben acht Stunden. Arronax fasst einen Plan.",
+  "sternzeit": null,
+  "schritte": [
+   {
+    "mechanik": "zahlenrad",
+    "aufgabe": "Arronax’ Plan: Einer liegt mit gekreuzten Händen und gestreckten Beinen auf dem Rücken, der andere schwimmt und schleppt ihn. In dieser Rolle bleibt jeder nur zehn Minuten.",
+    "frage": "Der Zusammenstoß war gegen 23 Uhr, bis Sonnenaufgang bleiben acht Stunden. Wie viele Minuten sind das?",
+    "vorText": "8 h × 60 =",
+    "nachText": "min",
+    "loesung": 480,
+    "stellen": 3,
+    "tipps": [
+     "Eine Stunde hat 60 Minuten."
+    ],
+    "notiz": "Arronax’ Plan (Kap. 7): Während der eine mit gekreuzten Händen und gestreckten Beinen unbeweglich auf dem Rücken liegt, schwimmt der andere und schleppt ihn. In dieser Rolle darf jeder nur zehn Minuten bleiben. So wollen sie es bis zum Tagesanbruch aushalten."
+   },
+   {
+    "mechanik": "zahlenrad",
+    "aufgabe": "Arronax’ Plan: Einer liegt mit gekreuzten Händen und gestreckten Beinen auf dem Rücken, der andere schwimmt und schleppt ihn. In dieser Rolle bleibt jeder nur zehn Minuten.",
+    "frage": "Jeder bleibt nur zehn Minuten in einer Rolle. In wie viele Abschnitte zerfällt die Nacht?",
+    "vorText": "480 min : 10 min =",
+    "nachText": "Abschnitte",
+    "loesung": 48,
+    "stellen": 2,
+    "tipps": [
+     "Teile die Minuten durch 10."
+    ]
+   },
+   {
+    "mechanik": "zahlenrad",
+    "aufgabe": "Arronax’ Plan: Einer liegt mit gekreuzten Händen und gestreckten Beinen auf dem Rücken, der andere schwimmt und schleppt ihn. In dieser Rolle bleibt jeder nur zehn Minuten.",
+    "frage": "Die beiden wechseln sich ab. Wie viele Abschnitte muss jeder schwimmen? (Das sind vier Stunden.)",
+    "vorText": "48 : 2 =",
+    "nachText": "Abschnitte je Person",
+    "loesung": 24,
+    "stellen": 2,
+    "tipps": [
+     "Zwei Personen teilen sich die Abschnitte."
+    ]
+   },
+   {
+    "mechanik": "bahnenplan",
+    "aufgabe": "Plane die erste Stunde: Wähle eine Rolle und tippe die Felder an (oder ziehe die Karte). In jedem Block schwimmt genau einer, keiner bleibt länger als zehn Minuten in einer Rolle.",
+    "bahnen": [
+     {
+      "id": "arronax",
+      "name": "Arronax"
+     },
+     {
+      "id": "conseil",
+      "name": "Conseil"
+     }
+    ],
+    "bloecke": [
+     "23:00",
+     "23:10",
+     "23:20",
+     "23:30",
+     "23:40",
+     "23:50"
+    ],
+    "rollen": [
+     {
+      "id": "schwimmt",
+      "kurz": "🏊 schwimmt",
+      "text": "schwimmt und schleppt"
+     },
+     {
+      "id": "liegt",
+      "kurz": "〰 liegt",
+      "text": "liegt auf dem Rücken, Hände gekreuzt, Beine gestreckt"
+     }
+    ],
+    "minZuege": 12,
+    "zuglimitPuffer": 4,
+    "abschluss": "Richtig! Nach diesem Muster geht es weiter bis Sonnenaufgang: 48 Abschnitte, 24 für jeden.",
+    "tipps": [
+     "† Wer in einem Block schwimmt, liegt im nächsten auf dem Rücken – und umgekehrt."
+    ]
+   }
+  ],
+  "aufloesung": "Das Meer ist ruhig. Doch gegen ein Uhr morgens erfassen Arronax heftige Krämpfe, und Conseil muss ihn allein tragen. Bald keucht auch er. „Lass mich!“ – „Meinen Herrn im Stich lassen! Niemals!“ Da tritt der Mond zwischen den Wolken hervor. Arronax sieht die Fregatte, etwa fünf Meilen entfernt, aber kein Boot. Conseil ruft um Hilfe, und eine Menschenstimme antwortet. Conseil richtet sich halb auf, blickt umher und sinkt erschöpft zurück. Was er gesehen hat, sagt er nicht. Mit letzter Kraft schleppt er seinen Herrn der Stimme entgegen. Arronax versinkt, stößt gegen einen Körper, klammert sich daran – und wird ohnmächtig.",
+  "belohnung": {
+   "ep": 60,
+   "perlen": 5,
+   "hinweis": "† Platzhalter"
+  },
+  "logbuch": {
+   "titel": "Rückenlage",
+   "text": "Im Buch ruht der eine mit gekreuzten Händen und gestreckten Beinen auf dem Rücken, während der andere ihn schleppt. Sachinfo†: Die Rückenlage spart Kraft, weil der Auftrieb den Körper trägt."
+  },
+  "datei": "k02_l01.json"
+ },
+ {
+  "id": "k02_l02",
+  "kapitel": 2,
+  "kapitelTitel": "Gefangen im Nautilus",
+  "level": 2,
+  "titel": "„Von Eisenblech gemacht!“",
+  "buch": "Bd. 1, Kap. 7 (zweiter Teil)",
+  "bild": "bilder/kap02/k02_02_von-eisenblech.svg",
+  "szene": "Kräftiges Reiben weckt Arronax. „Conseil!“ – „Mein Herr hat mir gerufen?“ Im letzten Mondlicht erkennt er eine zweite Gestalt: Ned Land. Auch ihn hat der Stoß ins Meer geschleudert, doch er fand sofort festen Fuß auf einem schwimmenden Inselchen, „oder vielmehr auf unserm Riesen-Narwal“. Seine Harpune konnte nicht eindringen und wurde stumpf. „Weil dies Tier, Herr Professor, von Eisenblech gemacht ist!“ Arronax klettert auf den halb untergetauchten Körper, der ihnen als Zuflucht dient. Er prüft ihn mit dem Fuß, klopft darauf und betrachtet ihn genau. Seit drei Stunden, berichtet Ned, liegt der Körper still und gibt kein Lebenszeichen; er lässt sich nur von den Wellen schaukeln. Arronax muss seine Gedanken sammeln, seine Erinnerungen wiederbeleben und jede Aussage selbst prüfen. Ist es ein Wal mit weichem Leib? Eine knochenartige Schilddecke wie bei urweltlichen Tieren? Oder etwas, das niemand für möglich gehalten hat? Die Einordnung, die er auf der Fregatte Stufe für Stufe begründet hat, muss sich jetzt bewähren.",
+  "sternzeit": null,
+  "schritte": [
+   {
+    "mechanik": "suchbild",
+    "aufgabe": "Prüfe den Rumpf wie Arronax: Tippe die drei Stellen an. Ein Tipp ins Meer oder auf eine Person kostet Fassung.",
+    "ziele": [
+     {
+      "id": "fuss",
+      "name": "Mit dem Fuß probieren",
+      "x": 25,
+      "y": 58,
+      "r": 9,
+      "befund": "hart, undurchdringlich – nicht der weiche Stoff der großen Seesäugetiere"
+     },
+     {
+      "id": "glanz",
+      "name": "Genau ansehen",
+      "x": 50,
+      "y": 65.5,
+      "r": 9,
+      "befund": "glatt, poliert, nicht schuppig"
+     },
+     {
+      "id": "bolzen",
+      "name": "Anklopfen",
+      "x": 72,
+      "y": 64,
+      "r": 10,
+      "befund": "ein Metallton – der Rücken scheint aus eingebolzten Platten"
+     }
+    ],
+    "stoerer": [
+     {
+      "name": "Arronax",
+      "x": 20,
+      "y": 46,
+      "r": 7
+     },
+     {
+      "name": "Conseil",
+      "x": 47,
+      "y": 50,
+      "r": 7
+     },
+     {
+      "name": "Ned Land",
+      "x": 80,
+      "y": 42,
+      "r": 8
+     }
+    ],
+    "freiflaechen": [
+     {
+      "x": 3,
+      "y": 55.5,
+      "w": 94,
+      "h": 17
+     }
+    ],
+    "freiText": "Hier verrät der Rumpf nichts Neues.",
+    "fehlText": "Das ist das Meer.",
+    "tipps": [
+     "† Gesucht sind: der vorgestreckte Fuß, die glänzende Stelle und die Reihe Bolzen."
+    ],
+    "notiz": "Arronax prüft den Rumpf (Kap. 7): Mit dem Fuß spürt er einen harten, undurchdringlichen Körper, nicht den weichen Stoff der großen Seesäugetiere. Hart könnte auch eine knochenartige Schilddecke sein wie bei den Reptilamphibien (Schildkröten, Alligatoren). Doch der Rücken ist glatt, poliert, nicht schuppig. Klopft man an, hört man einen Metallton; er scheint aus eingebolzten Platten gemacht.\n\nArronax’ Schluss: Das Fahrzeug hat eine große Geschwindigkeit. Dazu braucht es eine Maschine und einen Maschinisten, der sie leitet – also sind sie gerettet. Ned dagegen meint, es lasse sich nur von den Wellen schaukeln."
+   },
+   {
+    "mechanik": "sortieren-b",
+    "aufgabe": "Was ist der Körper? Lege jeden Befund auf die Erklärung, die er widerlegt oder stützt.",
+    "tafeln": [
+     {
+      "id": "wal",
+      "name": "Walartige (Riesen-Narwal)"
+     },
+     {
+      "id": "reptil",
+      "name": "Reptilamphibien (Schildkröte, Alligator)"
+     },
+     {
+      "id": "fahrzeug",
+      "name": "Fahrzeug von Menschenhand"
+     }
+    ],
+    "karten": [
+     {
+      "text": "Hart, undurchdringlich – nicht der weiche Stoff der großen Seesäugetiere",
+      "tafel": "wal",
+      "art": "widerlegt"
+     },
+     {
+      "text": "Neds Harpune „nicht eindringen konnte, und stumpf ward“",
+      "tafel": "wal",
+      "art": "widerlegt"
+     },
+     {
+      "text": "Glatt, poliert, nicht schuppig – keine knochenartige Schilddecke",
+      "tafel": "reptil",
+      "art": "widerlegt"
+     },
+     {
+      "text": "Metallton beim Anklopfen, eingebolzte Platten",
+      "tafel": "fahrzeug",
+      "art": "stuetzt"
+     }
+    ],
+    "zuglimitPuffer": 3,
+    "tipps": [
+     "† Ein Wal ist weich, eine Schildkröte hat einen schuppigen oder knochigen Panzer."
+    ]
+   },
+   {
+    "mechanik": "sortieren-c",
+    "aufgabe": "Ordne Arronax’ Schlusskette. Eine Karte gehört nicht hinein und bleibt liegen.",
+    "plaetze": [
+     {
+      "id": "g1",
+      "label": "1."
+     },
+     {
+      "id": "g2",
+      "label": "2."
+     },
+     {
+      "id": "g3",
+      "label": "3."
+     },
+     {
+      "id": "g4",
+      "label": "Schluss"
+     }
+    ],
+    "karten": [
+     {
+      "id": "tempo",
+      "platz": "g1",
+      "text": "Das Fahrzeug hat eine große Geschwindigkeit."
+     },
+     {
+      "id": "maschine",
+      "platz": "g2",
+      "text": "Also muss es eine Maschine haben …"
+     },
+     {
+      "id": "maschinist",
+      "platz": "g3",
+      "text": "… und einen Maschinisten, der sie leitet."
+     },
+     {
+      "id": "gerettet",
+      "platz": "g4",
+      "text": "Daraus schließe ich: Wir sind gerettet."
+     },
+     {
+      "id": "stoer",
+      "platz": null,
+      "text": "„Es läßt sich von den Wellen schaukeln, ohne selbst sich zu bewegen.“"
+     }
+    ],
+    "minZuege": 4,
+    "zuglimitPuffer": 2,
+    "tipps": [
+     "† Neds Beobachtung, dass es still liegt, beweist nichts über seine Maschine."
+    ]
+   }
+  ],
+  "aufloesung": "Kein Zweifel ist mehr möglich: Sie stehen auf dem Rücken eines unterseeischen Fahrzeugs in Gestalt eines ungeheuren Fisches aus Stahl. „Hm!“, sagt Ned nur. Da braust am hinteren Teil eine Schraube auf, und das Fahrzeug setzt sich in Bewegung. Die drei klammern sich an den oberen Teil, der etwa achtzig Zentimeter aus dem Wasser ragt. „Wenn es ihm einfällt unterzutauchen“, brummt Ned, „gäb' ich keine zwei Dollars für mein Leben!“ Eine Luke finden sie nicht, die Platten sind wie aus einem Stück. Gegen vier Uhr wird die Fahrt schneller; Ned findet einen eingelassenen Ring zum Festhalten. Manchmal glaubt Arronax ferne Akkorde zu hören. Am Morgen senkt sich die Plattform. Ned tritt gegen die hallende Platte: „So öffnet doch, ungastliche Leute!“ Eisen rasselt, eine Platte öffnet sich, ein Mann stößt einen Schrei aus und verschwindet. Dann ziehen acht starke Männer mit verhüllten Gesichtern die drei schweigend ins Innere.",
+  "belohnung": {
+   "ep": 80,
+   "perlen": 10,
+   "hinweis": "† Platzhalter"
+  },
+  "logbuch": {
+   "titel": "Reptilamphibien",
+   "text": "Arronax' Sammelbegriff für Schildkröten und Alligatoren. Sachinfo†: Heute zählen Schildkröten und Krokodile zu den Reptilien; Amphibien (Frösche, Molche) bilden eine eigene Klasse."
+  },
+  "datei": "k02_l02.json"
+ },
+ {
+  "id": "k02_l03",
+  "kapitel": 2,
+  "kapitelTitel": "Gefangen im Nautilus",
+  "level": 3,
+  "titel": "Zwei Unbekannte",
+  "buch": "Bd. 1, Kap. 8 (erster Teil)",
+  "bild": "bilder/kap02/k02_03_zwei-unbekannte.svg",
+  "szene": "Die Platte schließt sich über ihnen, und tiefe Dunkelheit umgibt Arronax. Mit nackten Füßen fühlt er die Sprossen einer eisernen Leiter; unten öffnet sich rasselnd eine Tür und schließt sich wieder. Ned Land tobt: Es fehle nur noch, dass man sie auffresse. „Wir sind noch nicht am Bratspieß“, sagt Conseil gelassen. Arronax tastet sich voran: eine eiserne Wand aus zusammengefügtem Blech, ein hölzerner Tisch mit Schemeln, auf dem Boden eine dichte Matte aus neuseeländischem Flachs. Nirgends eine Spur von Tür oder Fenster. Die Zelle ist zwanzig Fuß lang und zehn breit; die Höhe kann selbst der große Ned nicht messen. Nach einer halben Stunde wird es plötzlich grell hell: Elektrisches Licht strahlt aus einer glatten Halbkugel an der Decke. Kein Geräusch dringt herein. Dann rasseln die Riegel, und zwei Männer treten ein. Sie mustern die Gefangenen schweigend und sprechen in einer unbekannten, wohlklingenden Sprache miteinander. Verstehen kann Arronax kein Wort. Also prägt er sich jede Einzelheit ein.",
+  "sternzeit": null,
+  "schritte": [
+   {
+    "mechanik": "blitzbild",
+    "aufgabe": "Die beiden Männer stehen kurz im Licht. Präge dir ein, wer wie aussieht.",
+    "steckbriefe": [
+     {
+      "titel": "Der Größere",
+      "faecher": [
+       "anf",
+       "beide"
+      ]
+     },
+     {
+      "titel": "Sein Begleiter",
+      "faecher": [
+       "beg",
+       "beide"
+      ]
+     }
+    ],
+    "faecher": [
+     {
+      "id": "anf",
+      "name": "Der Größere"
+     },
+     {
+      "id": "beg",
+      "name": "Sein Begleiter"
+     },
+     {
+      "id": "beide",
+      "name": "beide"
+     },
+     {
+      "id": "keiner",
+      "name": "keiner von beiden"
+     }
+    ],
+    "karten": [
+     {
+      "text": "hohe Statur",
+      "fach": "anf"
+     },
+     {
+      "text": "weite Stirn",
+      "fach": "anf"
+     },
+     {
+      "text": "gerade Nase",
+      "fach": "anf"
+     },
+     {
+      "text": "klar gezeichneter Mund",
+      "fach": "anf"
+     },
+     {
+      "text": "schwarze, etwas weit auseinanderstehende Augen",
+      "fach": "anf"
+     },
+     {
+      "text": "feine, lange Hände",
+      "fach": "anf"
+     },
+     {
+      "text": "Alter zwischen 35 und 50",
+      "fach": "anf"
+     },
+     {
+      "text": "kleine Statur",
+      "fach": "beg"
+     },
+     {
+      "text": "kräftige Muskeln, breite Schultern",
+      "fach": "beg"
+     },
+     {
+      "text": "dicker Kopf",
+      "fach": "beg"
+     },
+     {
+      "text": "reichliches schwarzes Haar",
+      "fach": "beg"
+     },
+     {
+      "text": "dichter Schnurrbart",
+      "fach": "beg"
+     },
+     {
+      "text": "lebhafter, durchdringender Blick",
+      "fach": "beg"
+     },
+     {
+      "text": "Mütze aus Seeotterfell",
+      "fach": "beide"
+     },
+     {
+      "text": "Seestiefel aus Robbenfell",
+      "fach": "beide"
+     },
+     {
+      "text": "Kleider aus einem besonderen Gewebe",
+      "fach": "beide"
+     },
+     {
+      "text": "barfuß",
+      "fach": "keiner",
+      "distraktor": true
+     },
+     {
+      "text": "ein Messer in der Hand",
+      "fach": "keiner",
+      "distraktor": true
+     }
+    ],
+    "durchgaenge": [
+     4,
+     6,
+     8
+    ],
+    "anzeigeMs": 10000,
+    "tipps": [
+     "† Was beide tragen: Mütze, Stiefel und Kleider. Gesicht und Hände gehören zum Größeren."
+    ],
+    "notiz": "Die Gefangenen sind barfuß, Ned Land hält ein Messer in der Hand (Kap. 8). Die beiden Fremden zeigt das Blitzbild mit ihren Steckbriefen."
+   },
+   {
+    "mechanik": "abfolge",
+    "aufgabe": "Vergeblich erzählen die drei ihre Geschichte in vier Sprachen. Merke dir, wer wann spricht.",
+    "bewegungen": [
+     "Arronax – Französisch",
+     "Ned Land – Englisch",
+     "Conseil – Deutsch",
+     "Arronax – Latein"
+    ],
+    "runden": [
+     3,
+     4
+    ],
+    "anzeigeMs": 1400,
+    "tipps": [
+     "† Arronax beginnt und endet; dazwischen Ned, dann Conseil."
+    ]
+   }
+  ],
+  "aufloesung": "Arronax erzählt ihre Geschichte in gutem Französisch, Silbe für Silbe, und stellt alle vor: Professor Arronax, seinen Diener Conseil, den Harpunier Meister Ned Land. Der Größere hört höflich zu, sagt aber kein Wort. Ned versucht es auf Englisch, laut und lebhaft. Er beruft sich auf das Völkerrecht und die Habeas-Corpus-Akte und macht klar, dass sie Hungers sterben werden. Conseil erzählt alles zum dritten Mal, auf Deutsch, Arronax zuletzt auf Lateinisch. Vergeblich. Die Unbekannten wechseln einige Worte und gehen. „Infam!“, schreit Ned. Arronax vermutet, dass die beiden aus südlichen Breiten stammen. Mehr lässt sich nicht sagen.",
+  "belohnung": {
+   "ep": 80,
+   "perlen": 10,
+   "hinweis": "† Platzhalter"
+  },
+  "logbuch": {
+   "titel": "Habeas-Corpus-Akte",
+   "text": "Ned beruft sich darauf gegen seine Gefangennahme. Sachinfo†: englisches Gesetz von 1679, das vor Haft ohne richterliche Prüfung schützt."
+  },
+  "datei": "k02_l03.json"
+ },
+ {
+  "id": "k02_l04",
+  "kapitel": 2,
+  "kapitelTitel": "Gefangen im Nautilus",
+  "level": 4,
+  "titel": "Mobilis in Mobile",
+  "buch": "Bd. 1, Kap. 8 (zweiter Teil)",
+  "bild": "bilder/kap02/k02_04_mobilis-in-mobile.svg",
+  "szene": "„Wackerer Ned“, sagt Arronax, „dieses Schurkenland ist auf den Karten noch nicht genügend bestimmt.“ Ned ist überzeugt, dass die Fremden eine eigene Sprache erfunden haben, nur um hungrige Leute zur Verzweiflung zu bringen. Da öffnet sich die Tür. Ein Steward, stumm, vielleicht auch taub, bringt Hosen und Westen aus einem unbekannten Stoff. Die drei ziehen sie sofort an. Unterdessen deckt der Steward wortlos den Tisch für drei. „Das hat etwas Gutes zu bedeuten“, meint Conseil. Ned erwartet Schildkrötenleber, Haifischlende und Seehundsteak. Doch die Gerichte stehen unter silbernen Glocken, symmetrisch angeordnet wie im Grand-Hotel zu Paris. Gewiss haben sie es mit Leuten von Bildung zu tun. Brot und Wein fehlen, das Wasser ist frisch und klar, was Ned nicht behagt. Einige Fische erkennt Arronax; bei anderen Speisen weiß er nicht einmal, ob sie aus dem Pflanzen- oder dem Tierreich stammen. Das Tafelgerät ist elegant und geschmackvoll. Auf jedem Löffel, jeder Gabel, jedem Messer und jedem Teller steht dieselbe Aufschrift.",
+  "sternzeit": 45,
+  "schritte": [
+   {
+    "mechanik": "suchbild",
+    "aufgabe": "Auf jedem Löffel, jeder Gabel, jedem Messer und jedem Teller steht dieselbe Aufschrift. Tippe alle zwölf an.",
+    "ziele": [
+     {
+      "id": "gabel1",
+      "gruppe": "gabel",
+      "name": "Gabel",
+      "x": 15,
+      "y": 39,
+      "r": 6.5
+     },
+     {
+      "id": "teller1",
+      "gruppe": "teller",
+      "name": "Teller",
+      "x": 39,
+      "y": 39,
+      "r": 11
+     },
+     {
+      "id": "messer1",
+      "gruppe": "messer",
+      "name": "Messer",
+      "x": 63,
+      "y": 39,
+      "r": 6.5
+     },
+     {
+      "id": "loeffel1",
+      "gruppe": "loeffel",
+      "name": "Löffel",
+      "x": 79,
+      "y": 39,
+      "r": 6.5
+     },
+     {
+      "id": "gabel2",
+      "gruppe": "gabel",
+      "name": "Gabel",
+      "x": 15,
+      "y": 61,
+      "r": 6.5
+     },
+     {
+      "id": "teller2",
+      "gruppe": "teller",
+      "name": "Teller",
+      "x": 39,
+      "y": 61,
+      "r": 11
+     },
+     {
+      "id": "messer2",
+      "gruppe": "messer",
+      "name": "Messer",
+      "x": 63,
+      "y": 61,
+      "r": 6.5
+     },
+     {
+      "id": "loeffel2",
+      "gruppe": "loeffel",
+      "name": "Löffel",
+      "x": 79,
+      "y": 61,
+      "r": 6.5
+     },
+     {
+      "id": "gabel3",
+      "gruppe": "gabel",
+      "name": "Gabel",
+      "x": 15,
+      "y": 83,
+      "r": 6.5
+     },
+     {
+      "id": "teller3",
+      "gruppe": "teller",
+      "name": "Teller",
+      "x": 39,
+      "y": 83,
+      "r": 11
+     },
+     {
+      "id": "messer3",
+      "gruppe": "messer",
+      "name": "Messer",
+      "x": 63,
+      "y": 83,
+      "r": 6.5
+     },
+     {
+      "id": "loeffel3",
+      "gruppe": "loeffel",
+      "name": "Löffel",
+      "x": 79,
+      "y": 83,
+      "r": 6.5
+     }
+    ],
+    "stoerer": [
+     {
+      "name": "eine Glocke",
+      "x": 18,
+      "y": 21,
+      "r": 9
+     },
+     {
+      "name": "eine Glocke",
+      "x": 42,
+      "y": 21,
+      "r": 9
+     },
+     {
+      "name": "eine Glocke",
+      "x": 66,
+      "y": 21,
+      "r": 9
+     },
+     {
+      "name": "die Wasserkaraffe",
+      "x": 88,
+      "y": 20,
+      "r": 6
+     }
+    ],
+    "fehlText": "Das ist das Tischtuch.",
+    "gruppen": [
+     {
+      "id": "loeffel",
+      "name": "Löffel"
+     },
+     {
+      "id": "gabel",
+      "name": "Gabeln"
+     },
+     {
+      "id": "messer",
+      "name": "Messer"
+     },
+     {
+      "id": "teller",
+      "name": "Teller"
+     }
+    ],
+    "tipps": [
+     "† Drei Gedecke, je ein Teller mit Gabel, Messer und Löffel. Glocken und Karaffe tragen die Aufschrift nicht."
+    ],
+    "notiz": "Auf jedem Löffel, jeder Gabel, jedem Messer und jedem Teller steht dieselbe Aufschrift (Kap. 8). Die Speisen stehen unter silbernen Glocken; dazu gibt es frisches Wasser."
+   },
+   {
+    "mechanik": "wahl",
+    "ohneZeit": true,
+    "keinTipp": true,
+    "aufgabe": "Die Aufschrift auf dem Tafelgerät:",
+    "einblendung": {
+     "gross": "MOBILIS IN MOBILE · N",
+     "klein": "„Beweglich im beweglichen Element“"
+    },
+    "frage": "Wofür steht das N?",
+    "hinweis": "Jede Antwort wird angenommen.",
+    "optionen": [
+     {
+      "text": "Für den Namen des Fahrzeugs†",
+      "folge": "Arronax vermutet: Das N ist der Anfangsbuchstabe des rätselhaften Mannes, der auf dem Meeresgrund herrscht."
+     },
+     {
+      "text": "Für den Namen seines Herrn",
+      "folge": "Arronax vermutet: Das N ist der Anfangsbuchstabe des rätselhaften Mannes, der auf dem Meeresgrund herrscht."
+     },
+     {
+      "text": "Für den Norden†",
+      "folge": "Arronax vermutet: Das N ist der Anfangsbuchstabe des rätselhaften Mannes, der auf dem Meeresgrund herrscht."
+     }
+    ]
+   }
+  ],
+  "aufloesung": "Beweglich im beweglichen Element! Die Devise passt genau auf das unterseeische Fahrzeug. Das N, vermutet Arronax, ist der Anfangsbuchstabe des rätselhaften Mannes, der auf dem Meeresgrund herrscht. Ned und Conseil verschlingen das Essen, Arronax folgt bald ihrem Beispiel. Seit vierzehn Stunden haben sie nichts gegessen. Nun ist er beruhigt: Man wird sie nicht Hungers sterben lassen. Danach strecken sich Ned und Conseil auf der Matte aus und schlafen sofort ein. Arronax findet keine Ruhe. Wo sind sie? Er glaubt zu spüren, wie das Fahrzeug in die Tiefe sinkt. Endlich verschwimmen seine Gedanken, und auch er schläft ein.",
+  "belohnung": {
+   "ep": 80,
+   "perlen": 10,
+   "gegenstand": "Löffel mit Devise",
+   "hinweis": "† Platzhalter"
+  },
+  "logbuch": {
+   "titel": "Mobilis in mobili",
+   "text": "Die Hartleben-Ausgabe druckt MOBILIS IN MOBILE. Sachinfo†: Im französischen Original lautet die Devise „Mobilis in mobili“; lateinisch korrekt steht nach „in“ der Ablativ."
+  },
+  "datei": "k02_l04.json"
+ },
+ {
+  "id": "k02_l05",
+  "kapitel": 2,
+  "kapitelTitel": "Gefangen im Nautilus",
+  "level": 5,
+  "titel": "Seeluft",
+  "buch": "Bd. 1, Kap. 9 (erster Teil)",
+  "bild": "bilder/kap02/k02_05_seeluft.svg",
+  "szene": "Arronax erwacht als Erster; seine Gefährten liegen noch regungslos auf der Matte. Sein Kopf ist klar, doch die Brust ist ihm beklommen, er atmet schwer. Die Zelle ist unverändert, nur die Tafel hat der Steward abgeräumt. Arronax fragt sich ernstlich, ob sie für immer in diesem Käfig leben sollen. Die schwüle Luft genügt seinen Lungen nicht mehr: Die drei haben einen großen Teil ihres Sauerstoffs verbraucht. Jeder Mensch, so weiß Arronax, verbraucht in einer Stunde den Sauerstoff aus hundert Litern Luft. Danach ist diese Luft mit fast ebenso viel Kohlensäure beladen und zum Atmen untauglich. Die Luft der Zelle muss erneuert werden, und ohne Zweifel auch die des ganzen Fahrzeugs. Doch wie macht das der Kommandant dieser schwimmenden Wohnung? Arronax wägt drei Verfahren gegeneinander ab, und jedes hätte Folgen, die sich prüfen lassen. Schon muss er schneller atmen, um den geringen Rest an Sauerstoff herauszuziehen. Da erfrischt ihn plötzlich ein Strom reiner Luft, und zugleich spürt er ein regelmäßiges, mäßiges Schwanken.",
+  "sternzeit": 40,
+  "schritte": [
+   {
+    "mechanik": "sortieren-a",
+    "aufgabe": "Wie erneuert der Kommandant die Luft? Wische jedes Merkmal zu seinem Verfahren – oder tippe das Fach an.",
+    "tempo": 2.5,
+    "faecher": [
+     {
+      "id": "chemie",
+      "name": "(a) chemisch",
+      "symbol": "⚗",
+      "richtung": "links"
+     },
+     {
+      "id": "druck",
+      "name": "(b) Behälter mit Druckluft",
+      "symbol": "🛢",
+      "richtung": "rechts"
+     },
+     {
+      "id": "wal",
+      "name": "(c) wie ein Wal auftauchen",
+      "symbol": "🐋",
+      "richtung": "oben"
+     }
+    ],
+    "karten": [
+     {
+      "text": "Sauerstoff aus chlorsaurem Kali, mit Wärme",
+      "fach": "chemie"
+     },
+     {
+      "text": "Kaustisches Kali verzehrt die Kohlensäure",
+      "fach": "chemie"
+     },
+     {
+      "text": "Braucht Verbindung zum Festland für die Stoffe",
+      "fach": "chemie"
+     },
+     {
+      "text": "Luft unter Hochdruck in Behältern sammeln",
+      "fach": "druck"
+     },
+     {
+      "text": "Nach Bedarf der Bemannung zuteilen",
+      "fach": "druck"
+     },
+     {
+      "text": "An die Oberfläche kommen",
+      "fach": "wal"
+     },
+     {
+      "text": "Atmosphäre für 24 Stunden erneuern",
+      "fach": "wal"
+     },
+     {
+      "text": "Bequemer, sparsamer, folglich wahrscheinlicher",
+      "fach": "wal"
+     }
+    ],
+    "tipps": [
+     "† Chemie braucht Stoffe vom Festland, Behälter speichern Luft, der Wal holt sie oben."
+    ],
+    "notiz": "Die drei Verfahren, die Arronax abwägt (Kap. 9):\n\n(a) Chemisch: Mit Wärme den Sauerstoff aus chlorsaurem Kali entwickeln und mit kaustischem Kali die Kohlensäure verzehren. Dafür bräuchte der Kommandant Verbindung zum Festland, um die Stoffe zu beschaffen.\n\n(b) Die Luft unter Hochdruck in Behältern sammeln und nach Bedarf der Bemannung zuteilen.\n\n(c) Wie ein Wal an die Oberfläche kommen und die Atmosphäre für 24 Stunden erneuern. Das ist bequemer, sparsamer, folglich wahrscheinlicher.\n\nWas Arronax dann bemerkt: einen Strom salziger, jodhaltiger Seeluft und ein regelmäßiges Schwanken von mäßigem Umfang – so schwankt ein Fahrzeug nur an der Oberfläche. Ned erinnert sich an das zischende Brausen beim Abraham Lincoln: Es war das Atmen des Fahrzeugs. Das Luftloch über der Tür findet Arronax erst danach; es zeigt nur, wo die Luft hereinkommt, nicht wie sie erneuert wird."
+   },
+   {
+    "mechanik": "sortieren-a",
+    "aufgabe": "Welches Verfahren belegen die Befunde? Was nichts über das Verfahren verrät, kommt zu „nicht belegt“.",
+    "tempo": 2.5,
+    "faecher": [
+     {
+      "id": "chemie",
+      "name": "(a) chemisch",
+      "symbol": "⚗",
+      "richtung": "links"
+     },
+     {
+      "id": "druck",
+      "name": "(b) Behälter mit Druckluft",
+      "symbol": "🛢",
+      "richtung": "rechts"
+     },
+     {
+      "id": "wal",
+      "name": "(c) wie ein Wal auftauchen",
+      "symbol": "🐋",
+      "richtung": "oben"
+     },
+     {
+      "id": "nicht",
+      "name": "nicht belegt",
+      "symbol": "?",
+      "richtung": "unten"
+     }
+    ],
+    "karten": [
+     {
+      "text": "Ein Strom salziger, jodhaltiger Seeluft",
+      "fach": "wal"
+     },
+     {
+      "text": "Ein regelmäßiges Schwanken von mäßigem Umfang",
+      "fach": "wal"
+     },
+     {
+      "text": "Ned erinnert sich an das zischende Brausen beim Abraham Lincoln",
+      "fach": "wal"
+     },
+     {
+      "text": "Ein Luftloch über der Tür",
+      "fach": "nicht"
+     }
+    ],
+    "tipps": [
+     "† Schwanken kommt von Wellen, also von der Oberfläche. Das Luftloch zeigt nur, wo die Luft hereinkommt."
+    ]
+   },
+   {
+    "mechanik": "zahlenrad",
+    "ohneZeit": true,
+    "aufgabe": "Conseil schätzt, dass sie vierundzwanzig Stunden geschlafen haben.",
+    "frage": "Jeder Mensch verbraucht in einer Stunde den Sauerstoff aus hundert Litern Luft. Wie viel Luft verbrauchen die drei in einer Stunde?",
+    "vorText": "3 × 100 l =",
+    "nachText": "l pro Stunde",
+    "loesung": 300,
+    "stellen": 3,
+    "tipps": [
+     "Drei Personen, je 100 Liter."
+    ]
+   },
+   {
+    "mechanik": "zahlenrad",
+    "ohneZeit": true,
+    "aufgabe": "Conseil schätzt, dass sie vierundzwanzig Stunden geschlafen haben.",
+    "frage": "Und in vierundzwanzig Stunden?",
+    "vorText": "300 l × 24 =",
+    "nachText": "l",
+    "loesung": 7200,
+    "stellen": 4,
+    "tipps": [
+     "300 × 24 = 300 × 20 + 300 × 4."
+    ]
+   }
+  ],
+  "aufloesung": "Es ist die belebende, jodhaltige Seeluft! Das Ungeheuer aus Eisenblech ist an die Oberfläche gestiegen, um nach Art der Wale zu atmen. Über der Tür entdeckt Arronax ein Luftloch, durch das die frische Strömung hereinkommt. Davon erwachen auch Ned und Conseil. Ned erkennt die Seeluft sofort: „Das erklärt das zischende Brausen, das wir hörten, als der vermeintliche Narwal dem Abraham Lincoln in Sicht war.“ – „Vollständig, Meister Ned, es war sein Atmen!“ Conseil schließt, dass sie vierundzwanzig Stunden geschlafen haben. Für Ned ist es Zeit fürs Mittagessen, für Arronax fürs Frühstück. „Das eine und das andere“, meint Conseil.",
+  "belohnung": {
+   "ep": 100,
+   "perlen": 10,
+   "hinweis": "† Platzhalter"
+  },
+  "logbuch": {
+   "titel": "Atemluft",
+   "text": "Nach dem Buch verbraucht ein Mensch stündlich den Sauerstoff aus 100 Litern Luft. Sachinfo†: 100 l Luft enthalten rund 21 l Sauerstoff; ein ruhender Erwachsener verbraucht etwa 15–20 l pro Stunde, die Buchangabe liegt also in der richtigen Größenordnung. Chlorat-Sauerstoffgeneratoren gibt es noch heute, z. B. für die Notsauerstoffmasken in Flugzeugen."
+  },
+  "datei": "k02_l05.json"
+ },
+ {
+  "id": "k02_l06",
+  "kapitel": 2,
+  "kapitelTitel": "Gefangen im Nautilus",
+  "level": 6,
+  "titel": "Ned Lands Zorn",
+  "buch": "Bd. 1, Kap. 9 (zweiter Teil)",
+  "bild": "bilder/kap02/k02_06_ned-lands-zorn.svg",
+  "szene": "Die Mahlzeit bleibt aus. Ned fragt Arronax geradeheraus, wie lange man sie in diesem eisernen Käfig festhalten werde. Arronax weiß es nicht. Er vermutet, dass ihnen das Schicksal ein wichtiges Geheimnis in die Hand gegeben hat. Wiegt dieses Geheimnis für die Mannschaft schwerer als drei Menschenleben, dann ist ihr Leben in Gefahr; andernfalls wird man sie bei erster Gelegenheit freilassen. Conseil hält es auch für möglich, dass man sie an Bord behalten will. Arronax rät abzuwarten, denn es sei nichts zu tun. „Im Gegenteil“, widerspricht Ned, „es muss etwas getan werden: uns retten.“ Wer aus seinem Kerker nicht entkommen könne, müsse eben bleiben. „Besser noch drinnen als darunter oder darüber!“, meint Conseil. Aber erst, ergänzt Ned, nachdem man Kerkermeister, Schließer und Hüter hinausgeworfen habe. Ned denkt ernsthaft daran, sich des Fahrzeugs zu bemächtigen. Seien nicht mehr als zwanzig Mann an Bord, würden sie ihnen nicht weichen. Arronax muss ihn beruhigen, bevor sein Zorn alles verdirbt.",
+  "sternzeit": null,
+  "schritte": [
+   {
+    "mechanik": "ueberzeugen",
+    "aufgabe": "Beruhige Ned Land, bevor sein Zorn alles verdirbt. Antwortkarte antippen oder nach oben wischen.",
+    "gegenueber": "Ned Land",
+    "anzeige": "Neds Haltung",
+    "stufen": [
+     "trotzig†",
+     "wankend†",
+     "Versprechen"
+    ],
+    "reaktion": "Ned schnaubt und ballt die Fäuste.†",
+    "runden": [
+     {
+      "einwand": "Reden Sie offen heraus. Glauben Sie, dass sie uns lange in diesem eisernen Käfig einbehalten werden?",
+      "karten": [
+       {
+        "text": "Die Wahrheit zu sagen, weiß ich die Dauer so wenig wie Sie. Ich vermute, dass uns das Schicksal ein wichtiges Geheimnis in die Hand gegeben hat.",
+        "richtig": true
+       },
+       {
+        "text": "† Nur bis zum nächsten Hafen, so will es das Seerecht."
+       },
+       {
+        "text": "† Höchstens ein paar Tage, dann lässt man uns gewiss frei."
+       }
+      ]
+     },
+     {
+      "einwand": "Es muss etwas getan werden: uns retten.",
+      "karten": [
+       {
+        "text": "Aus einem Kerker zu Lande entkommen ist oft schwierig, aber aus einem unterseeischen scheint mir durchaus unausführbar.",
+        "richtig": true
+       },
+       {
+        "text": "† Gut, beim nächsten Auftauchen schwimmen wir davon."
+       },
+       {
+        "text": "† Wir bitten den Steward, uns hinauszulassen."
+       }
+      ],
+      "antwort": "Dann müssen sie sich bequemen zu bleiben. Aber nachdem man Kerkermeister, Schließer und Hüter hinausgeworfen!"
+     },
+     {
+      "einwand": "Wenn nicht mehr als zwanzig Mann an Bord sind, werden zwei Franzosen und ein Canadier ihnen nicht weichen!",
+      "karten": [
+       {
+        "text": "Lassen wir die Umstände herankommen. Man kann nur mit List zum Handeln schreiten, und durch Erzürnen bewirken Sie nicht, dass sich günstige Gelegenheiten ergeben.",
+        "richtig": true
+       },
+       {
+        "text": "† Recht so, Ned. Beim nächsten Besuch handeln wir."
+       },
+       {
+        "text": "† Zwanzig Mann sind zu viele. Geben Sie jeden Gedanken daran auf."
+       }
+      ]
+     }
+    ],
+    "tipps": [
+     "† Arronax weiß nichts Sicheres, hält Flucht für unmöglich und rät zu Geduld und List."
+    ],
+    "notiz": "Arronax’ Haltung (Kap. 9): Wie lange man sie festhält, weiß er so wenig wie Ned; er vermutet, dass sie ein wichtiges Geheimnis kennen. Aus einem Kerker zu Lande zu entkommen ist schwierig, aus einem unterseeischen hält er es für unausführbar. Er rät, die Umstände abzuwarten: Handeln könne man nur mit List, und Zorn schaffe keine günstige Gelegenheit."
+   }
+  ],
+  "aufloesung": "„Ich verspreche es Ihnen, Herr Professor“, sagt Ned, doch sein Ton beruhigt wenig. Die Zeit verrinnt, der Steward lässt auf sich warten, der Hunger quält. Ned flucht, läuft wie ein wildes Tier im Käfig umher und schlägt mit der Faust auf den Boden. Zwei Stunden lang wächst sein Zorn. Die eisernen Wände sind taub, kein Geräusch dringt herein, das Fahrzeug liegt still in der Tiefe. Arronax' Hoffnung schwindet; er fürchtet, der rätselhafte Mann wolle sie Hungers sterben lassen. Conseil bleibt gelassen. Endlich hallen Schritte, die Tür öffnet sich, der Steward tritt ein. Ehe Arronax ihn zurückhalten kann, stürzt Ned sich auf den Mann und wirft ihn zu Boden. Conseil will ihn aus Neds Händen befreien, Arronax eilt hinzu. Da lässt ihn eine Stimme erstarren, auf Französisch: „Beruhigen Sie sich, Meister Land, und Sie, Herr Professor, wollen mich anhören!“",
+  "belohnung": {
+   "ep": 100,
+   "perlen": 10,
+   "hinweis": "† Platzhalter"
+  },
+  "logbuch": {
+   "titel": "Ein halber Franzose",
+   "text": "Arronax nennt einen Kanadier einen halben Franzosen; Ned spricht Arronax' alte Sprache (Kap. 4). Sachinfo†: In der Provinz Québec ist Französisch bis heute die einzige Amtssprache."
+  },
+  "datei": "k02_l06.json"
+ },
+ {
+  "id": "k02_l07",
+  "kapitel": 2,
+  "kapitelTitel": "Gefangen im Nautilus",
+  "level": 7,
+  "titel": "Der Mann des Meeres",
+  "buch": "Bd. 1, Kap. 10",
+  "bild": "bilder/kap02/k02_07_der-mann-des-meeres.svg",
+  "szene": "Es ist der Kommandant. Auf seinen Wink verlässt der Steward wankend die Zelle; keine Geste verrät Groll gegen Ned. Der Kommandant lehnt an einer Ecke des Tisches, die Arme gekreuzt, und beobachtet die drei mit gespannter Aufmerksamkeit. Nach einer Pause spricht er ruhig und eindringlich: „Meine Herren, ich spreche Französisch, Englisch, Deutsch und Latein.“ Er hätte ihnen gleich antworten können, doch er habe sie erst kennenlernen und dann überlegen wollen. Ihre vierfache, übereinstimmende Erzählung habe ihn über ihre Personen versichert. Er nennt Arronax mit Namen und Amt, dazu Conseil und Ned Land, Harpunier der Fregatte Abraham Lincoln. Lange habe er geschwankt, was er mit ihnen anfangen solle. Sehr bedauerliche Umstände hätten sie in die Nähe eines Mannes gebracht, der mit der Menschheit gebrochen hat. „Sie stören durch Ihre Anwesenheit meine Existenz.“ Arronax spürt, dass nun viel von seinen Antworten abhängt. Das Interesse, mit dem er den Unbekannten betrachtet, ist mit Schrecken gemischt.",
+  "sternzeit": null,
+  "schritte": [
+   {
+    "mechanik": "ueberzeugen",
+    "aufgabe": "Antworte dem Kommandanten gefasst und so, wie Arronax es tut. Antwortkarte antippen oder nach oben wischen.",
+    "gegenueber": "Der Kommandant",
+    "anzeige": "Arronax’ Fassung†",
+    "stufen": [
+     "erschrocken†",
+     "gefasst†",
+     "standhaft†"
+    ],
+    "festeHaltung": "Der Kommandant: unerbittlich",
+    "reaktion": "Der Kommandant sieht ihn kalt an.†",
+    "runden": [
+     {
+      "einwand": "Sehr bedauerliche Umstände haben Sie in die Nähe eines Mannes gebracht, der mit der Menschheit gebrochen hat. Sie stören durch Ihre Anwesenheit meine Existenz.",
+      "karten": [
+       {
+        "text": "Ohne es zu wollen.",
+        "richtig": true
+       },
+       {
+        "text": "† Dann setzen Sie uns an Land, und wir stören nicht länger."
+       },
+       {
+        "text": "† Wir haben Sie gesucht, um Sie kennenzulernen."
+       }
+      ]
+     },
+     {
+      "einwand": "Ohne zu wollen? Verfolgt mich der Abraham Lincoln wider Willen auf allen Meeren? Hat mich Meister Ned Land wider Willen mit seiner Harpune getroffen?",
+      "karten": [
+       {
+        "text": "Der Abraham Lincoln meinte, ein starkes Seeungeheuer zu verfolgen, von welchem der Ozean um jeden Preis befreit werden müsse.",
+        "richtig": true
+       },
+       {
+        "text": "† Der Abraham Lincoln wollte Ihr Fahrzeug unversehrt erbeuten."
+       },
+       {
+        "text": "† Meister Land hat ohne Befehl geworfen."
+       }
+      ]
+     },
+     {
+      "einwand": "Ihre Fregatte hätte ebenso wohl ein unterseeisches Boot verfolgt und kanoniert. Sie begreifen also, dass ich Sie als Feinde zu behandeln berechtigt bin.",
+      "karten": [
+       {
+        "text": "Schweigen – die Antwort schuldig bleiben",
+        "richtig": true,
+        "stumm": "(Arronax bleibt die Antwort schuldig.)"
+       },
+       {
+        "text": "† Nein, ein Fahrzeug hätte Kommandant Farragut verschont."
+       },
+       {
+        "text": "† Wir sind nicht Ihre Feinde, nur Gelehrte."
+       }
+      ]
+     },
+     {
+      "einwand": "Ich ließ Sie wieder auf die Plattform bringen, tauchte in die Tiefe und vergaß Ihr Dasein. War ich nicht dazu berechtigt?",
+      "bedenkzeit": 15,
+      "karten": [
+       {
+        "text": "Es war vielleicht die Berechtigung eines Wilden, aber nicht eines zivilisierten Menschen.",
+        "richtig": true
+       },
+       {
+        "text": "† Es war vielleicht die Berechtigung eines Kapitäns, aber nicht eines Gelehrten."
+       },
+       {
+        "text": "† Es war Ihr gutes Recht, mein Herr."
+       }
+      ],
+      "antwort": "Ich gehöre nicht zu denen, welche Sie zivilisiert nennen!"
+     },
+     {
+      "einwand": "Sie sollen frei sein: die Freiheit, hin und her zu gehen, zu sehen, selbst alles, was hier vorgeht, zu beobachten.",
+      "bedenkzeit": 15,
+      "karten": [
+       {
+        "text": "Diese Freiheit besteht nur in derjenigen, welche jeder Gefangene hat, in seinem Kerker hin- und herzugehen! Diese kann uns nicht genügen.",
+        "richtig": true
+       },
+       {
+        "text": "† Diese Freiheit nehmen wir dankbar an."
+       },
+       {
+        "text": "† Diese Freiheit genügt uns, wenn wir an Land dürfen."
+       }
+      ],
+      "antwort": "Doch muss sie Ihnen genügen!"
+     }
+    ],
+    "tipps": [
+     "† Arronax bleibt höflich, gibt aber nichts zu, was ihn bindet. Auf den Vorwurf der Feindschaft weiß er nichts zu sagen."
+    ],
+    "notiz": "So antwortet Arronax dem Kommandanten (Kap. 10): Er stört ihn ohne es zu wollen. Der Abraham Lincoln glaubte, ein Seeungeheuer zu jagen, von dem der Ozean befreit werden müsse. Auf den Vorwurf, die Fregatte hätte ebenso ein Boot beschossen, bleibt er die Antwort schuldig, denn Farragut hätte es getan. Die Gefangenen einfach auf dem Meer zurückzulassen, nennt er die Berechtigung eines Wilden, nicht eines zivilisierten Menschen. Eine Freiheit, wie sie jeder Gefangene in seinem Kerker hat, kann ihm nicht genügen."
+   }
+  ],
+  "aufloesung": "„Sie geben uns also nur die Wahl zwischen Leben und Tod?“ – „Ganz einfach.“ Arronax nimmt die Bedingung an: Wenn es nötig ist, lassen sie sich für Stunden oder Tage in ihre Kabine einschließen. Doch kein Wort bindet sie. Ned erklärt, er werde niemals versprechen, sich nicht zu retten. „Ich fordere Ihnen nicht Ihr Wort ab“, erwidert der Kommandant kalt. Dann wird sein Ton sanfter. Er kennt Arronax' Buch über die großen Tiefen des Meeres; auf einer Reise um die Welt soll Arronax sehen, was noch kein Mensch gesehen hat. „Ich bin für Sie nur der Kapitän Nemo, und Sie nebst Ihren Gefährten sind für mich nur die Passagiere des Nautilus.“ Ned und Conseil erhalten ein Mahl, Arronax frühstückt mit Nemo im Speisesaal. Alles stammt aus dem Meer: Meerschildkröte, Delphinleber, Holothurien, Zucker vom großen Fucus des Nordmeers. „Im Meeresschoß allein ist Unabhängigkeit!“, ruft Nemo und verstummt plötzlich. Dann: „Jetzt, Herr Professor, wenn Sie den Nautilus besichtigen wollen, stehe ich zu Ihren Diensten.“",
+  "belohnung": {
+   "ep": 150,
+   "perlen": 20,
+   "hinweis": "† Platzhalter",
+   "titel": "Passagier des Nautilus"
+  },
+  "logbuch": {
+   "titel": "Holothurien",
+   "text": "Nemo serviert eine Konserve davon, die ein Malaie für das beste Gericht der Welt halten würde. Sachinfo†: Holothurien sind Seegurken (Stachelhäuter); getrocknet sind sie in Ost- und Südostasien bis heute eine gesuchte Speise."
+  },
+  "datei": "k02_l07.json"
  }
 ];

@@ -57,12 +57,15 @@
   class Wahl {
     constructor(feld, sd, ctx) {
       this.ctx = ctx;
-      const box = $('div', { class: 'rad-aufgabe wahl' }, $('p', { text: sd.frage }),
+      const box = $('div', { class: 'rad-aufgabe wahl' },
+        sd.einblendung ? $('div', { class: 'einblendung' }, $('div', { class: 'devise', text: sd.einblendung.gross }),
+          sd.einblendung.klein ? $('div', { class: 'hinweis-klein', text: sd.einblendung.klein }) : null) : null,
+        $('p', { text: sd.frage }),
         sd.optionen.map(o => $('button', { text: o.text, onclick: () => {
           box.replaceChildren($('p', { class: 'hinweis-klein', text: o.text }), $('p', { text: o.folge }),
             $('button', { class: 'haupt', text: 'Weiter', onclick: () => ctx.fertig() }));
         } })),
-        $('p', { class: 'hinweis-klein', text: 'Hier gibt es kein Richtig oder Falsch.' }));
+        $('p', { class: 'hinweis-klein', text: sd.hinweis || 'Hier gibt es kein Richtig oder Falsch.' }));
       feld.append(box);
     }
   }

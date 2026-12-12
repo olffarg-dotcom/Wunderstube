@@ -1,0 +1,164 @@
+{
+ "id": "k02_l05",
+ "kapitel": 2,
+ "kapitelTitel": "Gefangen im Nautilus",
+ "level": 5,
+ "titel": "Seeluft",
+ "buch": "Bd. 1, Kap. 9 (erster Teil)",
+ "bild": "bilder/kap02/k02_05_seeluft.svg",
+ "szene": "Arronax erwacht als Erster; seine Gefährten liegen noch regungslos auf der Matte. Sein Kopf ist klar, doch die Brust ist ihm beklommen, er atmet schwer. Die Zelle ist unverändert, nur die Tafel hat der Steward abgeräumt. Arronax fragt sich ernstlich, ob sie für immer in diesem Käfig leben sollen. Die schwüle Luft genügt seinen Lungen nicht mehr: Die drei haben einen großen Teil ihres Sauerstoffs verbraucht. Jeder Mensch, so weiß Arronax, verbraucht in einer Stunde den Sauerstoff aus hundert Litern Luft. Danach ist diese Luft mit fast ebenso viel Kohlensäure beladen und zum Atmen untauglich. Die Luft der Zelle muss erneuert werden, und ohne Zweifel auch die des ganzen Fahrzeugs. Doch wie macht das der Kommandant dieser schwimmenden Wohnung? Arronax wägt drei Verfahren gegeneinander ab, und jedes hätte Folgen, die sich prüfen lassen. Schon muss er schneller atmen, um den geringen Rest an Sauerstoff herauszuziehen. Da erfrischt ihn plötzlich ein Strom reiner Luft, und zugleich spürt er ein regelmäßiges, mäßiges Schwanken.",
+ "sternzeit": 40,
+ "schritte": [
+  {
+   "mechanik": "sortieren-a",
+   "aufgabe": "Wie erneuert der Kommandant die Luft? Wische jedes Merkmal zu seinem Verfahren – oder tippe das Fach an.",
+   "tempo": 2.5,
+   "faecher": [
+    {
+     "id": "chemie",
+     "name": "(a) chemisch",
+     "symbol": "⚗",
+     "richtung": "links"
+    },
+    {
+     "id": "druck",
+     "name": "(b) Behälter mit Druckluft",
+     "symbol": "🛢",
+     "richtung": "rechts"
+    },
+    {
+     "id": "wal",
+     "name": "(c) wie ein Wal auftauchen",
+     "symbol": "🐋",
+     "richtung": "oben"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Sauerstoff aus chlorsaurem Kali, mit Wärme",
+     "fach": "chemie"
+    },
+    {
+     "text": "Kaustisches Kali verzehrt die Kohlensäure",
+     "fach": "chemie"
+    },
+    {
+     "text": "Braucht Verbindung zum Festland für die Stoffe",
+     "fach": "chemie"
+    },
+    {
+     "text": "Luft unter Hochdruck in Behältern sammeln",
+     "fach": "druck"
+    },
+    {
+     "text": "Nach Bedarf der Bemannung zuteilen",
+     "fach": "druck"
+    },
+    {
+     "text": "An die Oberfläche kommen",
+     "fach": "wal"
+    },
+    {
+     "text": "Atmosphäre für 24 Stunden erneuern",
+     "fach": "wal"
+    },
+    {
+     "text": "Bequemer, sparsamer, folglich wahrscheinlicher",
+     "fach": "wal"
+    }
+   ],
+   "tipps": [
+    "† Chemie braucht Stoffe vom Festland, Behälter speichern Luft, der Wal holt sie oben."
+   ],
+   "notiz": "Die drei Verfahren, die Arronax abwägt (Kap. 9):\n\n(a) Chemisch: Mit Wärme den Sauerstoff aus chlorsaurem Kali entwickeln und mit kaustischem Kali die Kohlensäure verzehren. Dafür bräuchte der Kommandant Verbindung zum Festland, um die Stoffe zu beschaffen.\n\n(b) Die Luft unter Hochdruck in Behältern sammeln und nach Bedarf der Bemannung zuteilen.\n\n(c) Wie ein Wal an die Oberfläche kommen und die Atmosphäre für 24 Stunden erneuern. Das ist bequemer, sparsamer, folglich wahrscheinlicher.\n\nWas Arronax dann bemerkt: einen Strom salziger, jodhaltiger Seeluft und ein regelmäßiges Schwanken von mäßigem Umfang – so schwankt ein Fahrzeug nur an der Oberfläche. Ned erinnert sich an das zischende Brausen beim Abraham Lincoln: Es war das Atmen des Fahrzeugs. Das Luftloch über der Tür findet Arronax erst danach; es zeigt nur, wo die Luft hereinkommt, nicht wie sie erneuert wird."
+  },
+  {
+   "mechanik": "sortieren-a",
+   "aufgabe": "Welches Verfahren belegen die Befunde? Was nichts über das Verfahren verrät, kommt zu „nicht belegt“.",
+   "tempo": 2.5,
+   "faecher": [
+    {
+     "id": "chemie",
+     "name": "(a) chemisch",
+     "symbol": "⚗",
+     "richtung": "links"
+    },
+    {
+     "id": "druck",
+     "name": "(b) Behälter mit Druckluft",
+     "symbol": "🛢",
+     "richtung": "rechts"
+    },
+    {
+     "id": "wal",
+     "name": "(c) wie ein Wal auftauchen",
+     "symbol": "🐋",
+     "richtung": "oben"
+    },
+    {
+     "id": "nicht",
+     "name": "nicht belegt",
+     "symbol": "?",
+     "richtung": "unten"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Ein Strom salziger, jodhaltiger Seeluft",
+     "fach": "wal"
+    },
+    {
+     "text": "Ein regelmäßiges Schwanken von mäßigem Umfang",
+     "fach": "wal"
+    },
+    {
+     "text": "Ned erinnert sich an das zischende Brausen beim Abraham Lincoln",
+     "fach": "wal"
+    },
+    {
+     "text": "Ein Luftloch über der Tür",
+     "fach": "nicht"
+    }
+   ],
+   "tipps": [
+    "† Schwanken kommt von Wellen, also von der Oberfläche. Das Luftloch zeigt nur, wo die Luft hereinkommt."
+   ]
+  },
+  {
+   "mechanik": "zahlenrad",
+   "ohneZeit": true,
+   "aufgabe": "Conseil schätzt, dass sie vierundzwanzig Stunden geschlafen haben.",
+   "frage": "Jeder Mensch verbraucht in einer Stunde den Sauerstoff aus hundert Litern Luft. Wie viel Luft verbrauchen die drei in einer Stunde?",
+   "vorText": "3 × 100 l =",
+   "nachText": "l pro Stunde",
+   "loesung": 300,
+   "stellen": 3,
+   "tipps": [
+    "Drei Personen, je 100 Liter."
+   ]
+  },
+  {
+   "mechanik": "zahlenrad",
+   "ohneZeit": true,
+   "aufgabe": "Conseil schätzt, dass sie vierundzwanzig Stunden geschlafen haben.",
+   "frage": "Und in vierundzwanzig Stunden?",
+   "vorText": "300 l × 24 =",
+   "nachText": "l",
+   "loesung": 7200,
+   "stellen": 4,
+   "tipps": [
+    "300 × 24 = 300 × 20 + 300 × 4."
+   ]
+  }
+ ],
+ "aufloesung": "Es ist die belebende, jodhaltige Seeluft! Das Ungeheuer aus Eisenblech ist an die Oberfläche gestiegen, um nach Art der Wale zu atmen. Über der Tür entdeckt Arronax ein Luftloch, durch das die frische Strömung hereinkommt. Davon erwachen auch Ned und Conseil. Ned erkennt die Seeluft sofort: „Das erklärt das zischende Brausen, das wir hörten, als der vermeintliche Narwal dem Abraham Lincoln in Sicht war.“ – „Vollständig, Meister Ned, es war sein Atmen!“ Conseil schließt, dass sie vierundzwanzig Stunden geschlafen haben. Für Ned ist es Zeit fürs Mittagessen, für Arronax fürs Frühstück. „Das eine und das andere“, meint Conseil.",
+ "belohnung": {
+  "ep": 100,
+  "perlen": 10,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Atemluft",
+  "text": "Nach dem Buch verbraucht ein Mensch stündlich den Sauerstoff aus 100 Litern Luft. Sachinfo†: 100 l Luft enthalten rund 21 l Sauerstoff; ein ruhender Erwachsener verbraucht etwa 15–20 l pro Stunde, die Buchangabe liegt also in der richtigen Größenordnung. Chlorat-Sauerstoffgeneratoren gibt es noch heute, z. B. für die Notsauerstoffmasken in Flugzeugen."
+ }
+}

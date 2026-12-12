@@ -1,5 +1,5 @@
 /* Mechanik 1 Sortieren – Form A Strömung, Form C Leiste (mechaniken-v0.1, Abschn. 1).
-   Form B Indizienbrett folgt. */
+   Form B Indizienbrett steht in brett.js. Bahnenplan = Leiste mit zwei Bahnen (K2 L1). */
 (function () {
   'use strict';
   const { $ } = Spiel.hilfen;
@@ -225,7 +225,77 @@
     stopp() { cancelAnimationFrame(this.schleife); }
   }
 
+  // ---------- Form C als Bahnen-Plan (K2 L1 Musterstunde) ----------
+  // sd: bahnen [{id, name}], bloecke [Beschriftung], rollen [{id, text, kurz}], regel: in jedem Block genau eine Bahn mit rolle "aktiv",
+  //     keine Bahn zwei Blöcke hintereinander in derselben Rolle. abschluss: Text nach richtiger Lösung.
+  class Bahnenplan {
+    constructor(feld, sd, ctx) {
+      this.sd = sd; this.ctx = ctx; this.plan = {}; this.gewaehlt = sd.rollen[0].id; this.fertig = false;
+      this.tabelle = $('div', { class: 'bahnen', style: `grid-template-columns: 62px repeat(${sd.bahnen.length}, 1fr)` });
+      this.elRollen = $('div', { class: 'rollen' });
+      this.elPruefen = $('button', { class: 'haupt pruefen', text: 'Prüfen', onclick: () => this.pruefen() });
+      feld.append(this.tabelle, this.elRollen, this.elPruefen);
+      this.zeichnen();
+    }
+    schluessel(b, i) { return `${b}|${i}`; }
+    zeichnen(falsch = new Set()) {
+      const sd = this.sd, kz = id => sd.rollen.find(r => r.id === id);
+      const kopf = [$('div', { class: 'bahnen-kopf' }), ...sd.bahnen.map(b => $('div', { class: 'bahnen-kopf', text: b.name }))];
+      const zeilen = sd.bloecke.flatMap((bl, i) => [$('div', { class: 'bahnen-zeit', text: bl }),
+        ...sd.bahnen.map(b => {
+          const k = this.schluessel(b.id, i), r = this.plan[k];
+          return $('div', { class: 'schicht' + (r ? ' belegt ' + r : '') + (falsch.has(k) ? ' falsch' : ''), 'data-zelle': k,
+            role: 'button', tabindex: '0', 'aria-label': `${b.name} ${bl}: ${r ? kz(r).text : 'leer'}`,
+            text: r ? kz(r).kurz : '', onclick: () => this.setzen(k) });
+        })]);
+      this.tabelle.replaceChildren(...kopf, ...zeilen);
+      this.elRollen.replaceChildren(...sd.rollen.map(r => {
+        const el = $('div', { class: 'karte rolle' + (this.gewaehlt === r.id ? ' gewaehlt' : ''), role: 'button', tabindex: '0', text: `${r.kurz} – ${r.text}` });
+        Spiel.hilfen.ziehbar(el, { zielSelektor: '.schicht', beiAblage: z => { this.gewaehlt = r.id; this.setzen(z.dataset.zelle, true); },
+          beiTippen: () => { this.gewaehlt = r.id; this.zeichnen(); } });
+        return el;
+      }));
+      this.elPruefen.disabled = this.fertig || Object.keys(this.plan).length < sd.bloecke.length * sd.bahnen.length;
+    }
+    setzen(k, gezogen) {
+      if (this.ctx.pausiert || this.fertig) return;
+      if (this.plan[k] === this.gewaehlt && !gezogen) delete this.plan[k]; // gleiche Rolle nochmal antippen = leeren
+      else { this.plan[k] = this.gewaehlt; this.ctx.zug(); }
+      this.zeichnen();
+    }
+    fehlerliste() {
+      const sd = this.sd, akt = sd.rollen[0].id, falsch = new Set(), gruende = [];
+      sd.bloecke.forEach((bl, i) => {
+        const aktive = sd.bahnen.filter(b => this.plan[this.schluessel(b.id, i)] === akt);
+        if (aktive.length !== 1) { sd.bahnen.forEach(b => falsch.add(this.schluessel(b.id, i))); gruende.push(aktive.length ? `${bl}: beide schwimmen` : `${bl}: keiner schwimmt`); }
+      });
+      for (const b of sd.bahnen) for (let i = 1; i < sd.bloecke.length; i++) {
+        const a = this.schluessel(b.id, i - 1), c = this.schluessel(b.id, i);
+        if (this.plan[a] && this.plan[a] === this.plan[c]) { falsch.add(a); falsch.add(c); gruende.push(`${b.name} bleibt länger als zehn Minuten in einer Rolle`); }
+      }
+      return { falsch, gruende };
+    }
+    pruefen() {
+      if (this.ctx.pausiert || this.fertig) return;
+      const { falsch, gruende } = this.fehlerliste();
+      if (falsch.size) { this.zeichnen(falsch); this.ctx.fehler(gruende[0] + (gruende.length > 1 ? ` (+${gruende.length - 1})` : '')); return; }
+      this.fertig = true; this.zeichnen();
+      this.ctx.meldung(this.sd.abschluss || 'Richtig!', 3200);
+      setTimeout(() => this.ctx.fertig(), 3200);
+    }
+    tipp2() { // eine leere oder falsche Zelle passend zur ersten Zeile setzen
+      const sd = this.sd, akt = sd.rollen[0].id, ruhe = sd.rollen[1].id;
+      const erster = sd.bahnen.find(b => this.plan[this.schluessel(b.id, 0)] === akt) || sd.bahnen[sd.bahnen.length - 1];
+      const ei = sd.bahnen.indexOf(erster);
+      for (let i = 0; i < sd.bloecke.length; i++) for (let j = 0; j < sd.bahnen.length; j++) {
+        const soll = ((i % 2 === 0) === (j === ei)) ? akt : ruhe, k = this.schluessel(sd.bahnen[j].id, i);
+        if (this.plan[k] !== soll) { this.plan[k] = soll; this.zeichnen(); if (!this.fehlerliste().falsch.size && Object.keys(this.plan).length === sd.bloecke.length * sd.bahnen.length) this.pruefen(); return; }
+      }
+    }
+  }
+
   Spiel.mechaniken['sortieren-a'] = Stroemung;
   Spiel.mechaniken['sortieren-c'] = Leiste;
   Spiel.mechaniken['weichen'] = Weichen;
+  Spiel.mechaniken['bahnenplan'] = Bahnenplan;
 })();

@@ -1,0 +1,165 @@
+{
+ "id": "k02_l03",
+ "kapitel": 2,
+ "kapitelTitel": "Gefangen im Nautilus",
+ "level": 3,
+ "titel": "Zwei Unbekannte",
+ "buch": "Bd. 1, Kap. 8 (erster Teil)",
+ "bild": "bilder/kap02/k02_03_zwei-unbekannte.svg",
+ "szene": "Die Platte schließt sich über ihnen, und tiefe Dunkelheit umgibt Arronax. Mit nackten Füßen fühlt er die Sprossen einer eisernen Leiter; unten öffnet sich rasselnd eine Tür und schließt sich wieder. Ned Land tobt: Es fehle nur noch, dass man sie auffresse. „Wir sind noch nicht am Bratspieß“, sagt Conseil gelassen. Arronax tastet sich voran: eine eiserne Wand aus zusammengefügtem Blech, ein hölzerner Tisch mit Schemeln, auf dem Boden eine dichte Matte aus neuseeländischem Flachs. Nirgends eine Spur von Tür oder Fenster. Die Zelle ist zwanzig Fuß lang und zehn breit; die Höhe kann selbst der große Ned nicht messen. Nach einer halben Stunde wird es plötzlich grell hell: Elektrisches Licht strahlt aus einer glatten Halbkugel an der Decke. Kein Geräusch dringt herein. Dann rasseln die Riegel, und zwei Männer treten ein. Sie mustern die Gefangenen schweigend und sprechen in einer unbekannten, wohlklingenden Sprache miteinander. Verstehen kann Arronax kein Wort. Also prägt er sich jede Einzelheit ein.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "blitzbild",
+   "aufgabe": "Die beiden Männer stehen kurz im Licht. Präge dir ein, wer wie aussieht.",
+   "steckbriefe": [
+    {
+     "titel": "Der Größere",
+     "faecher": [
+      "anf",
+      "beide"
+     ]
+    },
+    {
+     "titel": "Sein Begleiter",
+     "faecher": [
+      "beg",
+      "beide"
+     ]
+    }
+   ],
+   "faecher": [
+    {
+     "id": "anf",
+     "name": "Der Größere"
+    },
+    {
+     "id": "beg",
+     "name": "Sein Begleiter"
+    },
+    {
+     "id": "beide",
+     "name": "beide"
+    },
+    {
+     "id": "keiner",
+     "name": "keiner von beiden"
+    }
+   ],
+   "karten": [
+    {
+     "text": "hohe Statur",
+     "fach": "anf"
+    },
+    {
+     "text": "weite Stirn",
+     "fach": "anf"
+    },
+    {
+     "text": "gerade Nase",
+     "fach": "anf"
+    },
+    {
+     "text": "klar gezeichneter Mund",
+     "fach": "anf"
+    },
+    {
+     "text": "schwarze, etwas weit auseinanderstehende Augen",
+     "fach": "anf"
+    },
+    {
+     "text": "feine, lange Hände",
+     "fach": "anf"
+    },
+    {
+     "text": "Alter zwischen 35 und 50",
+     "fach": "anf"
+    },
+    {
+     "text": "kleine Statur",
+     "fach": "beg"
+    },
+    {
+     "text": "kräftige Muskeln, breite Schultern",
+     "fach": "beg"
+    },
+    {
+     "text": "dicker Kopf",
+     "fach": "beg"
+    },
+    {
+     "text": "reichliches schwarzes Haar",
+     "fach": "beg"
+    },
+    {
+     "text": "dichter Schnurrbart",
+     "fach": "beg"
+    },
+    {
+     "text": "lebhafter, durchdringender Blick",
+     "fach": "beg"
+    },
+    {
+     "text": "Mütze aus Seeotterfell",
+     "fach": "beide"
+    },
+    {
+     "text": "Seestiefel aus Robbenfell",
+     "fach": "beide"
+    },
+    {
+     "text": "Kleider aus einem besonderen Gewebe",
+     "fach": "beide"
+    },
+    {
+     "text": "barfuß",
+     "fach": "keiner",
+     "distraktor": true
+    },
+    {
+     "text": "ein Messer in der Hand",
+     "fach": "keiner",
+     "distraktor": true
+    }
+   ],
+   "durchgaenge": [
+    4,
+    6,
+    8
+   ],
+   "anzeigeMs": 10000,
+   "tipps": [
+    "† Was beide tragen: Mütze, Stiefel und Kleider. Gesicht und Hände gehören zum Größeren."
+   ],
+   "notiz": "Die Gefangenen sind barfuß, Ned Land hält ein Messer in der Hand (Kap. 8). Die beiden Fremden zeigt das Blitzbild mit ihren Steckbriefen."
+  },
+  {
+   "mechanik": "abfolge",
+   "aufgabe": "Vergeblich erzählen die drei ihre Geschichte in vier Sprachen. Merke dir, wer wann spricht.",
+   "bewegungen": [
+    "Arronax – Französisch",
+    "Ned Land – Englisch",
+    "Conseil – Deutsch",
+    "Arronax – Latein"
+   ],
+   "runden": [
+    3,
+    4
+   ],
+   "anzeigeMs": 1400,
+   "tipps": [
+    "† Arronax beginnt und endet; dazwischen Ned, dann Conseil."
+   ]
+  }
+ ],
+ "aufloesung": "Arronax erzählt ihre Geschichte in gutem Französisch, Silbe für Silbe, und stellt alle vor: Professor Arronax, seinen Diener Conseil, den Harpunier Meister Ned Land. Der Größere hört höflich zu, sagt aber kein Wort. Ned versucht es auf Englisch, laut und lebhaft. Er beruft sich auf das Völkerrecht und die Habeas-Corpus-Akte und macht klar, dass sie Hungers sterben werden. Conseil erzählt alles zum dritten Mal, auf Deutsch, Arronax zuletzt auf Lateinisch. Vergeblich. Die Unbekannten wechseln einige Worte und gehen. „Infam!“, schreit Ned. Arronax vermutet, dass die beiden aus südlichen Breiten stammen. Mehr lässt sich nicht sagen.",
+ "belohnung": {
+  "ep": 80,
+  "perlen": 10,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Habeas-Corpus-Akte",
+  "text": "Ned beruft sich darauf gegen seine Gefangennahme. Sachinfo†: englisches Gesetz von 1679, das vor Haft ohne richterliche Prüfung schützt."
+ }
+}
