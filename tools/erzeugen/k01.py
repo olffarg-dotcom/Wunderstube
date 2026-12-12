@@ -1,8 +1,8 @@
 import json, sys, re
 sys.path.insert(0, '/home/user/tools')
 from drehbuch import lies
-D = lies('/mnt/project-files/knowledge/claude/drehbuch-kapitel-1.md')
-ZIEL = '/home/user/app/levels/'
+D = lies('/mnt/project-files/knowledge/claude/drehbuch-kapitel-1.md')  # Pfad im Claude-Projekt
+ZIEL = '/home/user/wunderstube/levels/'
 BILD = {2:'k01_02_fuer-und-wider',4:'k01_04_ned-land-achterdeck',5:'k01_05_kap-hoorn',6:'k01_06_licht-auf-dem-meer',7:'k01_07_mit-vollem-dampf'}
 BUCH = {2:'Bd. 1, Kap. 2',4:'Bd. 1, Kap. 4',5:'Bd. 1, Kap. 5 (erster Teil)',6:'Bd. 1, Kap. 5 Ende, Kap. 6 Nacht',7:'Bd. 1, Kap. 6'}
 NED_FALSCH = 'Ned schüttelt den Kopf.†'
@@ -61,8 +61,8 @@ S[7] = dict(sternzeit=45, schritte=[dict(mechanik='weichen', aufgabe='Ordne das 
   karte='Das Ungeheuer', tempo=4,
   weichen=[dict(name='Abteilung',beleg='Ein fester Körper, um dem Druck der Tiefe zu widerstehen. Der Polyp „gehört nicht zu den Wirbeltieren“ und hat weiches Fleisch. (Kap. 4)',ausgaenge=[dict(text='Wirbeltiere',richtig=True),dict(text='Weichtiere')]),
            dict(name='Klasse',beleg='Zwei Luftlöcher stoßen Strahlen von Dampf und Wasser aus, vierzig Meter hoch: „die Art seines Atmens“. (Kap. 6)',ausgaenge=[dict(text='Säugetiere',richtig=True),dict(text='Fische†'),dict(text='Reptilien†')]),
-           dict(name='Gruppe',beleg='„Aus allen vorhin angeführten Gründen.“ (Kap. 4)',ausgaenge=[dict(text='fischförmige',richtig=True),dict(text='andere†')]),
-           dict(name='Ordnung',beleg='„Aus allen vorhin angeführten Gründen.“ (Kap. 4)',ausgaenge=[dict(text='walartige',richtig=True),dict(text='andere†')]),
+           dict(name='Gruppe',beleg='Arronax zu Ned (Kap. 4): ein Seesäugetier „wie der Wallfisch, Pottfisch und Delphin“ – „aus allen vorhin angeführten Gründen“.',ausgaenge=[dict(text='fischförmige',richtig=True),dict(text='andere†')]),
+           dict(name='Ordnung',beleg='Wie Wallfisch, Pottfisch und Delphin (Kap. 4) – „aus allen vorhin angeführten Gründen“.',ausgaenge=[dict(text='walartige',richtig=True),dict(text='andere†')]),
            dict(name='Familie',beleg='„Über die Familie konnte ich mich noch nicht aussprechen.“',ausgaenge=[dict(text='Wal'),dict(text='Pottwal'),dict(text='Delphin'),dict(text='? – noch offen',richtig=True)])],
   tipps=['† Atmen durch Luftlöcher verrät ein Säugetier. Bei der Familie legt sich Arronax im Buch nicht fest.'])])
 for nr, extra in S.items():

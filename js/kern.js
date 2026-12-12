@@ -145,8 +145,11 @@
           vorlesen,
           $('button', { class: 'haupt', text: knopfText, onclick: weiter }))));
   }
+  // Notizen der Rätselschritte: was man zum Lösen braucht und nicht in der Szene steht (immer aus dem Buch).
+  const notizen = lv => lv.schritte.filter(s => s.notiz).map(s => $('div', { class: 'logbuch', text: s.notiz }));
   function szene(lv) {
-    zeige(textSchirm(lv, { titel: `${lv.level}. ${lv.titel}`, text: lv.szene, quelle: lv.buch,
+    const n = notizen(lv);
+    zeige(textSchirm(lv, { titel: `${lv.level}. ${lv.titel}`, text: lv.szene, quelle: lv.buch, extra: n.length ? $('div', {}, n) : null,
       knopfText: 'Zur Aufgabe', weiter: () => spielen(lv) }));
   }
 
@@ -295,7 +298,7 @@
       if (this.vorbei) return;
       this.pausiert = true;
       const o = this.overlay('Szene nachlesen', [
-        $('div', { class: 'nachlesen' }, this.lv.szene.split(/\n\n+/).map(p => $('p', { text: p }))),
+        $('div', { class: 'nachlesen' }, this.lv.szene.split(/\n\n+/).map(p => $('p', { text: p })), notizen(this.lv)),
         $('button', { text: '🔊 Vorlesen', onclick: () => Vorlesen.sprechen(this.lv.szene) })
       ], [['Zurück zum Rätsel', () => { Vorlesen.stopp(); this.pausiert = false; }, true]]);
       o.classList.add('lesen');

@@ -1,40 +1,108 @@
 {
-  "id": "k01_l03",
-  "kapitel": 1, "kapitelTitel": "Das Seeungeheuer", "level": 3,
-  "titel": "Wie es meinem Herrn beliebt",
-  "buch": "Bd. 1, Kap. 3",
-  "bild": "bilder/kap01/k01_03_abreise-brooklyn.webp",
-  "szene": "Drei Sekunden nachdem er den Brief gelesen hat, steht für Arronax fest: Das Ungeheuer zu verfolgen ist sein wahrer Beruf. Dabei sehnt er sich nach Ruhe, nach seiner kleinen Wohnung im Jardin des Plantes und nach seinen Sammlungen. Doch nichts hält ihn zurück, denn jeder Weg führt schließlich nach Europa. „Conseil!“, ruft er. Conseil ist sein Diener, ein Flame von dreißig Jahren, der ihn seit zehn Jahren auf allen Reisen begleitet. Er ist ruhig von Natur, regelmäßig aus Grundsatz, kräftig und nie krank. Im Ordnen ist er ein Meister: Er kennt die ganze Stufenleiter von Klassen, Ordnungen, Familien und Arten. In der Praxis könnte er allerdings kaum einen Pottwal von einem Wal unterscheiden. Seinen Herrn spricht er nur in der dritten Person an. „In zwei Stunden reisen wir ab.“ – „Wie es dem Herrn beliebt.“ Auch die Warnung, dass von dieser Reise nicht jeder zurückkommt, ändert nichts: „Was mein Herr tut, das tue ich auch.“",
-  "sternzeit": 60,
-  "schritte": [
+ "id": "k01_l03",
+ "kapitel": 1,
+ "kapitelTitel": "Das Seeungeheuer",
+ "level": 3,
+ "titel": "Wie es meinem Herrn beliebt",
+ "buch": "Bd. 1, Kap. 3",
+ "bild": "bilder/kap01/k01_03_abreise-brooklyn.webp",
+ "szene": "Drei Sekunden nachdem er den Brief gelesen hat, steht für Arronax fest: Das Ungeheuer zu verfolgen ist sein wahrer Beruf. Dabei sehnt er sich nach Ruhe, nach seiner kleinen Wohnung im Jardin des Plantes und nach seinen Sammlungen. Doch nichts hält ihn zurück, denn jeder Weg führt schließlich nach Europa. „Conseil!“, ruft er. Conseil ist sein Diener, ein Flame von dreißig Jahren, der ihn seit zehn Jahren auf allen Reisen begleitet. Er ist ruhig von Natur, regelmäßig aus Grundsatz, kräftig und nie krank. Im Ordnen ist er ein Meister: Er kennt die ganze Stufenleiter von Klassen, Ordnungen, Familien und Arten. In der Praxis könnte er allerdings kaum einen Pottwal von einem Wal unterscheiden. Seinen Herrn spricht er nur in der dritten Person an. „In zwei Stunden reisen wir ab.“ – „Wie es dem Herrn beliebt.“ Auch die Warnung, dass von dieser Reise nicht jeder zurückkommt, ändert nichts: „Was mein Herr tut, das tue ich auch.“",
+ "sternzeit": 60,
+ "schritte": [
+  {
+   "mechanik": "sortieren-a",
+   "aufgabe": "Hilf Conseil beim Packen: Wische jeden Gegenstand in sein Fach, bevor er unten ankommt – oder tippe das Fach an.",
+   "tempo": 3,
+   "faecher": [
     {
-      "mechanik": "sortieren-a",
-      "aufgabe": "Hilf Conseil beim Packen: Wische jeden Gegenstand in sein Fach, bevor er unten ankommt – oder tippe das Fach an.",
-      "tempo": 3,
-      "faecher": [
-        { "id": "koffer", "name": "In den Koffer", "symbol": "🧳", "richtung": "oben" },
-        { "id": "hotel", "name": "Im Hotel aufbewahren", "symbol": "🏛", "richtung": "links" },
-        { "id": "paris", "name": "Nach Paris schicken", "symbol": "📦", "richtung": "rechts" },
-        { "id": "babirussa", "name": "Für den Babirussa", "symbol": "🐗", "richtung": "unten" }
-      ],
-      "karten": [
-        { "text": "Reisegerät", "fach": "koffer" },
-        { "text": "Kleider", "fach": "koffer" },
-        { "text": "Hemden", "fach": "koffer" },
-        { "text": "Strümpfe", "fach": "koffer" },
-        { "text": "Gerippe des Archiotherium", "fach": "hotel" },
-        { "text": "Gerippe des Hyracotherium", "fach": "hotel" },
-        { "text": "Gerippe des Oreodon", "fach": "hotel" },
-        { "text": "Gerippe des Cheropotamus", "fach": "hotel" },
-        { "text": "Kisten mit ausgebalgten Tieren", "fach": "paris" },
-        { "text": "Kisten mit getrockneten Pflanzen", "fach": "paris" },
-        { "text": "Füttern lassen", "fach": "babirussa" },
-        { "text": "Kredit eröffnen", "fach": "babirussa" }
-      ],
-      "tipps": ["† Was Arronax unterwegs braucht, kommt in den Koffer. Die Gerippe bleiben in New York, die Sammlungskisten gehen nach Paris."]
+     "id": "koffer",
+     "name": "In den Koffer",
+     "symbol": "🧳",
+     "richtung": "oben"
+    },
+    {
+     "id": "hotel",
+     "name": "Im Hotel aufbewahren",
+     "symbol": "🏛",
+     "richtung": "links"
+    },
+    {
+     "id": "paris",
+     "name": "Nach Paris schicken",
+     "symbol": "📦",
+     "richtung": "rechts"
+    },
+    {
+     "id": "babirussa",
+     "name": "Für den Babirussa",
+     "symbol": "🐗",
+     "richtung": "unten"
     }
-  ],
-  "aufloesung": "Nach einer Viertelstunde sind die Koffer fertig. Ein Wagen fährt die beiden über den Broadway zum Pier, eine Fähre bringt sie nach Brooklyn. Dort stößt die Abraham Lincoln schwarze Rauchsäulen aus ihren zwei Schornsteinen. Kommandant Farragut begrüßt den Professor: „Ihre Kabine wartet schon auf Sie.“ Conseil fühlt sich darin so wohl „wie der Einsiedlerkrebs in der Muschelschale“. Kaum ist Arronax an Deck, lässt Farragut die Leinen lösen. Eine Viertelstunde später, und die Fregatte wäre ohne ihn gefahren. Hundert Fähren und Tender geleiten sie, eine halbe Million Menschen jubelt, die Forts grüßen. Um acht Uhr abends läuft sie mit voller Dampfkraft in den dunklen Atlantik.",
-  "belohnung": { "ep": 60, "perlen": 5, "hinweis": "† Platzhalter" },
-  "logbuch": { "titel": "Babirussa", "text": "Arronax' lebender Babirussa. Sachinfo†: Ein Hirscheber aus Sulawesi und Nachbarinseln; beim Eber wachsen die oberen Hauer durch die Schnauze." }
+   ],
+   "karten": [
+    {
+     "text": "Reisegerät",
+     "fach": "koffer"
+    },
+    {
+     "text": "Kleider",
+     "fach": "koffer"
+    },
+    {
+     "text": "Hemden",
+     "fach": "koffer"
+    },
+    {
+     "text": "Strümpfe",
+     "fach": "koffer"
+    },
+    {
+     "text": "Gerippe des Archiotherium",
+     "fach": "hotel"
+    },
+    {
+     "text": "Gerippe des Hyracotherium",
+     "fach": "hotel"
+    },
+    {
+     "text": "Gerippe des Oreodon",
+     "fach": "hotel"
+    },
+    {
+     "text": "Gerippe des Cheropotamus",
+     "fach": "hotel"
+    },
+    {
+     "text": "Kisten mit ausgebalgten Tieren",
+     "fach": "paris"
+    },
+    {
+     "text": "Kisten mit getrockneten Pflanzen",
+     "fach": "paris"
+    },
+    {
+     "text": "Füttern lassen",
+     "fach": "babirussa"
+    },
+    {
+     "text": "Kredit eröffnen",
+     "fach": "babirussa"
+    }
+   ],
+   "tipps": [
+    "† Was Arronax unterwegs braucht, kommt in den Koffer. Die Gerippe bleiben in New York, die Sammlungskisten gehen nach Paris."
+   ],
+   "notiz": "Arronax’ Anweisungen (Kap. 3): „Packe in meinen Koffer all mein Reisegerät, Kleider, Hemden, Strümpfe!“ – Die Gerippe von Archiotherium, Hyracotherium, Oreodon und Cheropotamus? „Man wird sie im Hotel aufheben.“ – Die Kisten mit ausgebalgten Tieren und getrockneten Pflanzen lässt er nach Paris schicken, und für den Babirussa sorgt er mit Futter und einem Kredit."
+  }
+ ],
+ "aufloesung": "Nach einer Viertelstunde sind die Koffer fertig. Ein Wagen fährt die beiden über den Broadway zum Pier, eine Fähre bringt sie nach Brooklyn. Dort stößt die Abraham Lincoln schwarze Rauchsäulen aus ihren zwei Schornsteinen. Kommandant Farragut begrüßt den Professor: „Ihre Kabine wartet schon auf Sie.“ Conseil fühlt sich darin so wohl „wie der Einsiedlerkrebs in der Muschelschale“. Kaum ist Arronax an Deck, lässt Farragut die Leinen lösen. Eine Viertelstunde später, und die Fregatte wäre ohne ihn gefahren. Hundert Fähren und Tender geleiten sie, eine halbe Million Menschen jubelt, die Forts grüßen. Um acht Uhr abends läuft sie mit voller Dampfkraft in den dunklen Atlantik.",
+ "belohnung": {
+  "ep": 60,
+  "perlen": 5,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Babirussa",
+  "text": "Arronax' lebender Babirussa. Sachinfo†: Ein Hirscheber aus Sulawesi und Nachbarinseln; beim Eber wachsen die oberen Hauer durch die Schnauze."
+ }
 }

@@ -71,8 +71,8 @@ window.LEVELS = [
    },
    {
     "mechanik": "sortieren-c",
-    "aufgabe": "Hefte jede Meldung an ihren Fundort.",
-    "hinweisPlatzhalter": "† Platzhalter: Ort-Tafeln statt Weltkarte, bis die Weltkarte gezeichnet ist.",
+    "aufgabe": "Hefte jede Meldung an das Meer, das der Text nennt.",
+    "hinweisPlatzhalter": "† Platzhalter bis zur Weltkarte. Nur Orte, die der Szenentext nennt (Moravian und Scotia nennt er ohne Ort, daher nicht dabei).",
     "plaetze": [
      {
       "id": "australien",
@@ -83,16 +83,8 @@ window.LEVELS = [
       "label": "Stiller Ozean"
      },
      {
-      "id": "atl1",
-      "label": "42° 15' N / 60° 35' W"
-     },
-     {
-      "id": "atl2",
-      "label": "27° 30' / 72° 15'"
-     },
-     {
-      "id": "atl3",
-      "label": "45° 37' / 15° 12'"
+      "id": "atlantik",
+      "label": "Atlantik"
      }
     ],
     "karten": [
@@ -108,24 +100,14 @@ window.LEVELS = [
      },
      {
       "id": "helvetia",
-      "platz": "atl1",
+      "platz": "atlantik",
       "text": "Helvetia und Shannon"
-     },
-     {
-      "id": "moravian",
-      "platz": "atl2",
-      "text": "Moravian"
-     },
-     {
-      "id": "scotia",
-      "platz": "atl3",
-      "text": "Scotia"
      }
     ],
     "zuglimitPuffer": 2,
     "zuglimitNurWiederholung": true,
     "tipps": [
-     "† Higginson und Colon begegnen dem Wesen im Osten der Welt, die übrigen Schiffe im Atlantik. Der Moravian liegt am weitesten südlich."
+     "† Lies nach (📜): Jedes dieser drei Schiffe wird im Text zusammen mit einem Meer genannt."
     ]
    },
    {
@@ -339,7 +321,8 @@ window.LEVELS = [
     ],
     "tipps": [
      "† Was Arronax unterwegs braucht, kommt in den Koffer. Die Gerippe bleiben in New York, die Sammlungskisten gehen nach Paris."
-    ]
+    ],
+    "notiz": "Arronax’ Anweisungen (Kap. 3): „Packe in meinen Koffer all mein Reisegerät, Kleider, Hemden, Strümpfe!“ – Die Gerippe von Archiotherium, Hyracotherium, Oreodon und Cheropotamus? „Man wird sie im Hotel aufheben.“ – Die Kisten mit ausgebalgten Tieren und getrockneten Pflanzen lässt er nach Paris schicken, und für den Babirussa sorgt er mit Futter und einem Kredit."
    }
   ],
   "aufloesung": "Nach einer Viertelstunde sind die Koffer fertig. Ein Wagen fährt die beiden über den Broadway zum Pier, eine Fähre bringt sie nach Brooklyn. Dort stößt die Abraham Lincoln schwarze Rauchsäulen aus ihren zwei Schornsteinen. Kommandant Farragut begrüßt den Professor: „Ihre Kabine wartet schon auf Sie.“ Conseil fühlt sich darin so wohl „wie der Einsiedlerkrebs in der Muschelschale“. Kaum ist Arronax an Deck, lässt Farragut die Leinen lösen. Eine Viertelstunde später, und die Fregatte wäre ohne ihn gefahren. Hundert Fähren und Tender geleiten sie, eine halbe Million Menschen jubelt, die Forts grüßen. Um acht Uhr abends läuft sie mit voller Dampfkraft in den dunklen Atlantik.",
@@ -671,7 +654,7 @@ window.LEVELS = [
      },
      {
       "name": "Gruppe",
-      "beleg": "„Aus allen vorhin angeführten Gründen.“ (Kap. 4)",
+      "beleg": "Arronax zu Ned (Kap. 4): ein Seesäugetier „wie der Wallfisch, Pottfisch und Delphin“ – „aus allen vorhin angeführten Gründen“.",
       "ausgaenge": [
        {
         "text": "fischförmige",
@@ -684,7 +667,7 @@ window.LEVELS = [
      },
      {
       "name": "Ordnung",
-      "beleg": "„Aus allen vorhin angeführten Gründen.“ (Kap. 4)",
+      "beleg": "Wie Wallfisch, Pottfisch und Delphin (Kap. 4) – „aus allen vorhin angeführten Gründen“.",
       "ausgaenge": [
        {
         "text": "walartige",

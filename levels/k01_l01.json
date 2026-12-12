@@ -1,62 +1,133 @@
 {
-  "id": "k01_l01",
-  "kapitel": 1, "kapitelTitel": "Das Seeungeheuer", "level": 1,
-  "titel": "Die schweifende Klippe",
-  "buch": "Bd. 1, Kap. 1",
-  "bild": "bilder/kap01/k01_01_schweifende-klippe.webp",
-  "szene": "Im Jahr 1866 beunruhigt ein rätselhaftes Ereignis die Welt. Schiffe begegnen auf hoher See einem gewaltigen Gegenstand: lang, spindelförmig, manchmal leuchtend, viel größer und schneller als ein Wal. Am 20. Juli 1866 hält Kapitän Baker vom Dampfer Governor Higginson ihn fünf Meilen vor Australien zunächst für eine unbekannte Klippe. Dann schießen zwei Wasserstrahlen zischend hundertfünfzig Fuß hoch empor. Drei Tage später sichtet die Christobal Colon das Wesen im Stillen Ozean, über siebenhundert Seemeilen entfernt. Zwei Wochen danach melden Helvetia und Shannon es im Atlantik. Sie schätzen seine Länge auf rund 106 Meter, fast doppelt so viel wie beim größten bekannten Wal. Zeitungen spotten, Gelehrte streiten. Im Frühjahr 1867 wird daraus eine Gefahr: Der Moravian stößt nachts gegen einen Felsen, den keine Karte verzeichnet. Am 13. April reißt etwas ein zwei Meter großes Loch in den Rumpf der Scotia.",
-  "sternzeit": null,
-  "schritte": [
+ "id": "k01_l01",
+ "kapitel": 1,
+ "kapitelTitel": "Das Seeungeheuer",
+ "level": 1,
+ "titel": "Die schweifende Klippe",
+ "buch": "Bd. 1, Kap. 1",
+ "bild": "bilder/kap01/k01_01_schweifende-klippe.webp",
+ "szene": "Im Jahr 1866 beunruhigt ein rätselhaftes Ereignis die Welt. Schiffe begegnen auf hoher See einem gewaltigen Gegenstand: lang, spindelförmig, manchmal leuchtend, viel größer und schneller als ein Wal. Am 20. Juli 1866 hält Kapitän Baker vom Dampfer Governor Higginson ihn fünf Meilen vor Australien zunächst für eine unbekannte Klippe. Dann schießen zwei Wasserstrahlen zischend hundertfünfzig Fuß hoch empor. Drei Tage später sichtet die Christobal Colon das Wesen im Stillen Ozean, über siebenhundert Seemeilen entfernt. Zwei Wochen danach melden Helvetia und Shannon es im Atlantik. Sie schätzen seine Länge auf rund 106 Meter, fast doppelt so viel wie beim größten bekannten Wal. Zeitungen spotten, Gelehrte streiten. Im Frühjahr 1867 wird daraus eine Gefahr: Der Moravian stößt nachts gegen einen Felsen, den keine Karte verzeichnet. Am 13. April reißt etwas ein zwei Meter großes Loch in den Rumpf der Scotia.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Lege die Logbuchseiten in zeitlicher Reihenfolge auf die Zeitleiste. Karte antippen, dann Platz antippen – oder ziehen.",
+   "plaetze": [
     {
-      "mechanik": "sortieren-c",
-      "aufgabe": "Lege die Logbuchseiten in zeitlicher Reihenfolge auf die Zeitleiste. Karte antippen, dann Platz antippen – oder ziehen.",
-      "plaetze": [
-        { "id": "p1", "label": "1. Meldung" },
-        { "id": "p2", "label": "2. Meldung" },
-        { "id": "p3", "label": "3. Meldung" },
-        { "id": "p4", "label": "4. Meldung" },
-        { "id": "p5", "label": "5. Meldung" }
-      ],
-      "karten": [
-        { "id": "higginson", "platz": "p1", "text": "Governor Higginson, 20.07.1866, vor Australien – zwei Wasserstrahlen" },
-        { "id": "colon", "platz": "p2", "text": "Christobal Colon, 23.07.1866, Stiller Ozean – über 700 Seemeilen entfernt" },
-        { "id": "helvetia", "platz": "p3", "text": "Helvetia und Shannon, 14 Tage später, Atlantik – Länge ca. 106 m" },
-        { "id": "moravian", "platz": "p4", "text": "Moravian, 05.03.1867 – Stoß gegen unbekannten Felsen, Kiel gebrochen" },
-        { "id": "scotia", "platz": "p5", "text": "Scotia, 13.04.1867 – Loch von 2 m, gleichschenkliges Dreieck" }
-      ],
-      "zuglimitPuffer": 2, "zuglimitNurWiederholung": true,
-      "tipps": ["† Achte auf die Daten: Was 1866 geschah, kommt vor 1867. „14 Tage später“ bezieht sich auf die Christobal Colon."]
+     "id": "p1",
+     "label": "1. Meldung"
     },
     {
-      "mechanik": "sortieren-c",
-      "aufgabe": "Hefte jede Meldung an ihren Fundort.",
-      "hinweisPlatzhalter": "† Platzhalter: Ort-Tafeln statt Weltkarte, bis die Weltkarte gezeichnet ist.",
-      "plaetze": [
-        { "id": "australien", "label": "vor Australien" },
-        { "id": "stiller", "label": "Stiller Ozean" },
-        { "id": "atl1", "label": "42° 15' N / 60° 35' W" },
-        { "id": "atl2", "label": "27° 30' / 72° 15'" },
-        { "id": "atl3", "label": "45° 37' / 15° 12'" }
-      ],
-      "karten": [
-        { "id": "higginson", "platz": "australien", "text": "Governor Higginson" },
-        { "id": "colon", "platz": "stiller", "text": "Christobal Colon" },
-        { "id": "helvetia", "platz": "atl1", "text": "Helvetia und Shannon" },
-        { "id": "moravian", "platz": "atl2", "text": "Moravian" },
-        { "id": "scotia", "platz": "atl3", "text": "Scotia" }
-      ],
-      "zuglimitPuffer": 2, "zuglimitNurWiederholung": true,
-      "tipps": ["† Higginson und Colon begegnen dem Wesen im Osten der Welt, die übrigen Schiffe im Atlantik. Der Moravian liegt am weitesten südlich."]
+     "id": "p2",
+     "label": "2. Meldung"
     },
     {
-      "mechanik": "zahlenrad", "bonus": true, "perlen": 1,
-      "aufgabe": "Bonus†: Wie schnell muss das Wesen mindestens gewesen sein?",
-      "frage": "Zwischen Higginson (20. Juli) und Colon (23. Juli) liegen drei Tage und über 700 Seemeilen. Wie viele Seemeilen sind das mindestens pro Tag (gerundet)?",
-      "vorText": "700 : 3 ≈", "nachText": "sm/Tag",
-      "loesung": 233, "stellen": 3
+     "id": "p3",
+     "label": "3. Meldung"
+    },
+    {
+     "id": "p4",
+     "label": "4. Meldung"
+    },
+    {
+     "id": "p5",
+     "label": "5. Meldung"
     }
-  ],
-  "aufloesung": "Das Loch in der Scotia hat die Form eines gleichschenkligen Dreiecks. Das Werkzeug muss außerordentlich hart gewesen sein und hat sich von selbst wieder herausgezogen. Von nun an werden alle ungeklärten Unglücke auf See dem Ungeheuer zugeschrieben. Die Öffentlichkeit verlangt, die Meere um jeden Preis von ihm zu befreien.",
-  "belohnung": { "ep": 50, "perlen": 5, "hinweis": "† Platzhalter" },
-  "logbuch": { "titel": "Wasserdichte Abteilungen", "text": "Die Scotia war in sieben Abteilungen geteilt; das Wasser drang ins fünfte Fach, nicht in den Kesselraum. Sachinfo†: Diese Bauweise mit Schotten ist bis heute Standard." }
+   ],
+   "karten": [
+    {
+     "id": "higginson",
+     "platz": "p1",
+     "text": "Governor Higginson, 20.07.1866, vor Australien – zwei Wasserstrahlen"
+    },
+    {
+     "id": "colon",
+     "platz": "p2",
+     "text": "Christobal Colon, 23.07.1866, Stiller Ozean – über 700 Seemeilen entfernt"
+    },
+    {
+     "id": "helvetia",
+     "platz": "p3",
+     "text": "Helvetia und Shannon, 14 Tage später, Atlantik – Länge ca. 106 m"
+    },
+    {
+     "id": "moravian",
+     "platz": "p4",
+     "text": "Moravian, 05.03.1867 – Stoß gegen unbekannten Felsen, Kiel gebrochen"
+    },
+    {
+     "id": "scotia",
+     "platz": "p5",
+     "text": "Scotia, 13.04.1867 – Loch von 2 m, gleichschenkliges Dreieck"
+    }
+   ],
+   "zuglimitPuffer": 2,
+   "zuglimitNurWiederholung": true,
+   "tipps": [
+    "† Achte auf die Daten: Was 1866 geschah, kommt vor 1867. „14 Tage später“ bezieht sich auf die Christobal Colon."
+   ]
+  },
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Hefte jede Meldung an das Meer, das der Text nennt.",
+   "hinweisPlatzhalter": "† Platzhalter bis zur Weltkarte. Nur Orte, die der Szenentext nennt (Moravian und Scotia nennt er ohne Ort, daher nicht dabei).",
+   "plaetze": [
+    {
+     "id": "australien",
+     "label": "vor Australien"
+    },
+    {
+     "id": "stiller",
+     "label": "Stiller Ozean"
+    },
+    {
+     "id": "atlantik",
+     "label": "Atlantik"
+    }
+   ],
+   "karten": [
+    {
+     "id": "higginson",
+     "platz": "australien",
+     "text": "Governor Higginson"
+    },
+    {
+     "id": "colon",
+     "platz": "stiller",
+     "text": "Christobal Colon"
+    },
+    {
+     "id": "helvetia",
+     "platz": "atlantik",
+     "text": "Helvetia und Shannon"
+    }
+   ],
+   "zuglimitPuffer": 2,
+   "zuglimitNurWiederholung": true,
+   "tipps": [
+    "† Lies nach (📜): Jedes dieser drei Schiffe wird im Text zusammen mit einem Meer genannt."
+   ]
+  },
+  {
+   "mechanik": "zahlenrad",
+   "bonus": true,
+   "perlen": 1,
+   "aufgabe": "Bonus†: Wie schnell muss das Wesen mindestens gewesen sein?",
+   "frage": "Zwischen Higginson (20. Juli) und Colon (23. Juli) liegen drei Tage und über 700 Seemeilen. Wie viele Seemeilen sind das mindestens pro Tag (gerundet)?",
+   "vorText": "700 : 3 ≈",
+   "nachText": "sm/Tag",
+   "loesung": 233,
+   "stellen": 3
+  }
+ ],
+ "aufloesung": "Das Loch in der Scotia hat die Form eines gleichschenkligen Dreiecks. Das Werkzeug muss außerordentlich hart gewesen sein und hat sich von selbst wieder herausgezogen. Von nun an werden alle ungeklärten Unglücke auf See dem Ungeheuer zugeschrieben. Die Öffentlichkeit verlangt, die Meere um jeden Preis von ihm zu befreien.",
+ "belohnung": {
+  "ep": 50,
+  "perlen": 5,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Wasserdichte Abteilungen",
+  "text": "Die Scotia war in sieben Abteilungen geteilt; das Wasser drang ins fünfte Fach, nicht in den Kesselraum. Sachinfo†: Diese Bauweise mit Schotten ist bis heute Standard."
+ }
 }
