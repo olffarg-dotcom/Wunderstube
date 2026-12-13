@@ -105,3 +105,60 @@
 .pz-fund.ziel.fertig { background: #dfe8d6; }
 .pz-feld.igel { background: #cbbfa6; }
 .wd-stein.joker { color: #f3e2a9; text-shadow: 0 0 6px #f3e2a9; }
+
+/* Burghof */
+.bh-rahmen { position: relative; width: min(92%, calc(100dvh - 230px)); aspect-ratio: 1; margin-top: 10px; }
+.bh-hof { position: absolute; inset: 0; background: repeating-linear-gradient(0deg, transparent 0 calc(100%/6 - 1px), rgba(42,33,24,.25) calc(100%/6 - 1px) calc(100%/6)),
+  repeating-linear-gradient(90deg, transparent 0 calc(100%/6 - 1px), rgba(42,33,24,.25) calc(100%/6 - 1px) calc(100%/6)), #b9a987; border: 6px solid #6f665a; border-radius: 6px; box-sizing: content-box; margin: -6px; }
+.bh-tor { position: absolute; right: -14px; width: 14px; background: #2a2118; border-radius: 0 6px 6px 0; }
+.bh-tor::after { content: '⇥'; position: absolute; left: 0; top: 50%; transform: translateY(-50%); color: var(--gold); font-size: .8rem; }
+.bh-wagen { position: absolute; padding: 3px; box-sizing: border-box; transition: left .12s, top .12s; cursor: grab; }
+.bh-wagen.greifen { transition: none; z-index: 3; }
+.bh-wagen::before { content: ''; position: absolute; inset: 3px; border-radius: 8px; background: var(--f, #8a6a4a); border: 2px solid var(--tinte); box-shadow: inset 0 -4px 0 rgba(0,0,0,.25), 0 2px 4px rgba(0,0,0,.4); }
+.bh-wagen.quer::after { content: ''; position: absolute; left: 18%; right: 18%; top: 50%; border-top: 2px dashed rgba(42,33,24,.5); }
+.bh-wagen.laengs::after { content: ''; position: absolute; top: 18%; bottom: 18%; left: 50%; border-left: 2px dashed rgba(42,33,24,.5); }
+.bh-wagen.kutsche::before { background: #e3b740; }
+.bh-wagen span { position: relative; display: flex; height: 100%; align-items: center; justify-content: center; font-size: 1.2rem; }
+.bh-wagen.hinaus { transition: left .6s ease-in; left: 110% !important; }
+.bh-mauer { position: absolute; display: flex; align-items: center; justify-content: center; font-size: 1.6rem; background: rgba(111,102,90,.6); border-radius: 50%; }
+
+/* Brunnenleitung */
+.br-netz { display: grid; width: min(100%, calc((100dvh - 200px) * var(--q, .8))); max-height: calc(100dvh - 200px); background: #6f8a4a; border: 4px solid #4b5e32; border-radius: 6px; gap: 0; }
+.br-feld { min-width: 0; min-height: 0; padding: 0; border: none; border-radius: 0; background: rgba(239,228,204,.15); outline: 1px solid rgba(42,33,24,.15); }
+.br-feld svg { width: 100%; height: 100%; display: block; transition: transform .12s; }
+.br-feld.nass { background: rgba(74,143,192,.18); }
+.br-feld.fels { background: rgba(60,50,40,.35); }
+
+/* Reisetruhe */
+.tt-truhe { display: grid; gap: 2px; width: min(92%, calc(100dvh - 330px)); max-height: 48dvh; padding: 4px; background: #4a3220; border: 5px solid #8a6a4a; border-radius: 10px 10px 6px 6px; box-shadow: inset 0 0 0 2px #2a2118; }
+.tt-zelle { background: rgba(239,228,204,.18); border-radius: 2px; aspect-ratio: 1; }
+.tt-zelle.sperr { background: repeating-linear-gradient(45deg, #2a2118 0 4px, #3a2a1c 4px 8px); }
+.tt-zelle.voll { box-shadow: inset 0 0 0 2px rgba(0,0,0,.3), inset 0 2px 0 rgba(255,255,255,.2); cursor: pointer; }
+.tt-ablage { display: flex; flex-wrap: wrap; justify-content: center; align-content: flex-start; gap: 10px; width: 100%; flex: 1; overflow-y: auto; padding-top: 6px; }
+.tt-fach { padding: 6px; border: 1px dashed rgba(239,228,204,.35); border-radius: 8px; }
+.tt-teil { display: grid; gap: 2px; touch-action: none; cursor: grab; }
+.tt-teil span { border-radius: 2px; box-shadow: inset 0 0 0 2px rgba(0,0,0,.3); }
+.tt-geist { position: fixed; z-index: 60; pointer-events: none; opacity: .85; }
+.tt-geist.passt { opacity: 1; filter: drop-shadow(0 0 6px #f3e2a9); }
+
+/* Schatzkammer */
+.sk-kammer { position: relative; width: min(94%, calc((100dvh - 290px) * .9)); margin-top: 8px; }
+.sk-kachel { position: absolute; min-width: 0; min-height: 0; padding: 0; border: 2px solid var(--tinte); border-radius: 6px; background: linear-gradient(#f3ead3, #d9c9a6); box-shadow: 0 3px 0 #8a7a5a, 0 4px 6px rgba(0,0,0,.4); display: flex; align-items: center; justify-content: center; }
+.sk-kachel span { font-size: min(6vw, 1.6rem); }
+.sk-kachel.bedeckt { filter: brightness(.6); }
+.sk-kachel:disabled { opacity: 1; }
+.sk-leiste { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; width: 100%; max-width: 420px; padding: 6px; margin-top: auto; background: #4a3220; border: 3px solid #8a6a4a; border-radius: 8px; }
+.sk-platz { aspect-ratio: 1; border-radius: 5px; background: rgba(239,228,204,.15); display: flex; align-items: center; justify-content: center; font-size: 1.4rem; }
+.sk-platz span { width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; background: #f3ead3; border-radius: 5px; border: 2px solid var(--tinte); }
+
+/* Zauberspiegel */
+.sp-kab { position: relative; width: min(96%, calc((100dvh - 200px) * .78)); margin-top: 6px; background: #2b2230; border: 5px solid #8a6a4a; border-radius: 8px; }
+.sp-gitter { position: absolute; inset: 0; display: grid; }
+.sp-zelle { min-width: 0; min-height: 0; padding: 0; border: none; border-radius: 0; background: transparent; outline: 1px solid rgba(239,228,204,.08); }
+.sp-zelle svg { width: 100%; height: 100%; display: block; }
+.sp-zelle.mauer { background: repeating-linear-gradient(0deg, #6f665a 0 6px, #5e5548 6px 7px); }
+.sp-zelle.spiegel { cursor: pointer; }
+.sp-zelle.fest { cursor: default; }
+.sp-zelle.kristall.an { filter: drop-shadow(0 0 6px #fff8c0); }
+.sp-strahlen { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.sp-strahlen polyline { fill: none; stroke-width: .12; stroke-linecap: round; stroke-linejoin: round; opacity: .9; filter: drop-shadow(0 0 .1px #fff); }
