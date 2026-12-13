@@ -25,7 +25,7 @@
       let griffe = 0, vorbei = false;
       ctx.aufgabe(`Alle Kristalle zum Leuchten bringen. Richtwert: ${grenze3} Handgriffe.`);
       const kabinett = $('div', { class: 'sp-kab', style: `aspect-ratio:${B}/${H}` });
-      const gitter = $('div', { class: 'sp-gitter', style: `grid-template-columns:repeat(${B},1fr)` });
+      const gitter = $('div', { class: 'sp-gitter', style: `grid-template-columns:repeat(${B},1fr);grid-template-rows:repeat(${H},1fr)` });
       const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
       svg.setAttribute('class', 'sp-strahlen'); svg.setAttribute('viewBox', `0 0 ${B} ${H}`); svg.setAttribute('preserveAspectRatio', 'none');
       kabinett.append(gitter, svg); feld.append(kabinett);
