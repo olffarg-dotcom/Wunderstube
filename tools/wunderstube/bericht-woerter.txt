@@ -1,0 +1,101 @@
+Nr | Thema | Größe | Wörter | Richtungen
+1 | Im Stall | 7 | 4 | rs
+2 | Musik am Hof | 7 | 4 | rs
+3 | Bücher und Schrift | 7 | 4 | rs
+4 | Handwerk | 7 | 4 | rs
+5 | Zauberei | 7 | 5 | rs
+6 | Hexenküche | 7 | 5 | rs
+7 | Jahreszeiten | 7 | 5 | rs
+8 | Auf dem Markt | 7 | 5 | rs
+9 | Schatzsuche | 7 | 5 | rs
+10 | Sterne und Himmel | 7 | 5 | rs
+11 | Am Fluss | 8 | 5 | rs
+12 | Wüste und Oase | 8 | 5 | rs
+13 | Auf dem Schloss | 8 | 5 | rs
+14 | Vögel | 8 | 5 | rs
+15 | Auf Reisen | 8 | 6 | rs
+16 | Die Nacht | 8 | 6 | rs
+17 | Abenteuer | 8 | 6 | rs
+18 | Fabeltiere | 8 | 6 | rs
+19 | Edelsteine | 8 | 6 | rs
+20 | Auf der Burg | 8 | 6 | rs
+21 | Das Fest | 8 | 6 | rsd
+22 | Drachen und Ritter | 8 | 6 | rsd
+23 | In der Werkstatt | 8 | 6 | rsd
+24 | Im Garten | 8 | 6 | rsd
+25 | Eis und Schnee | 8 | 7 | rsd
+26 | Auf hoher See | 8 | 7 | rsd
+27 | Wind und Wetter | 8 | 7 | rsd
+28 | Im Gebirge | 8 | 7 | rsd
+29 | Die Insel | 8 | 7 | rsd
+30 | Im Märchenwald | 8 | 7 | rsd
+31 | Im Stall | 9 | 6 | rsd
+32 | Musik am Hof | 9 | 6 | rsd
+33 | Bücher und Schrift | 9 | 7 | rsd
+34 | Handwerk | 9 | 7 | rsd
+35 | Zauberei | 9 | 7 | rsd
+36 | Hexenküche | 9 | 7 | rsd
+37 | Jahreszeiten | 9 | 8 | rsd
+38 | Auf dem Markt | 9 | 8 | rsd
+39 | Schatzsuche | 9 | 8 | rsd
+40 | Sterne und Himmel | 9 | 8 | rsd
+41 | Am Fluss | 9 | 7 | rsdr
+42 | Wüste und Oase | 9 | 7 | rsdr
+43 | Auf dem Schloss | 9 | 7 | rsdr
+44 | Vögel | 9 | 7 | rsdr
+45 | Auf Reisen | 9 | 8 | rsdr
+46 | Die Nacht | 9 | 8 | rsdr
+47 | Abenteuer | 9 | 8 | rsdr
+48 | Fabeltiere | 9 | 8 | rsdr
+49 | Edelsteine | 9 | 8 | rsdr
+50 | Auf der Burg | 9 | 8 | rsdr
+51 | Das Fest | 10 | 7 | rsdr
+52 | Drachen und Ritter | 10 | 7 | rsdr
+53 | In der Werkstatt | 10 | 8 | rsdr
+54 | Im Garten | 10 | 8 | rsdr
+55 | Eis und Schnee | 10 | 8 | rsdr
+56 | Auf hoher See | 10 | 8 | rsdr
+57 | Wind und Wetter | 10 | 9 | rsdr
+58 | Im Gebirge | 10 | 9 | rsdr
+59 | Die Insel | 10 | 9 | rsdr
+60 | Im Märchenwald | 10 | 9 | rsdr
+61 | Im Stall | 10 | 8 | a
+62 | Musik am Hof | 10 | 8 | a
+63 | Bücher und Schrift | 10 | 9 | a
+64 | Handwerk | 10 | 9 | a
+65 | Zauberei | 10 | 9 | a
+66 | Hexenküche | 10 | 9 | a
+67 | Jahreszeiten | 10 | 10 | a
+68 | Auf dem Markt | 10 | 10 | a
+69 | Schatzsuche | 10 | 10 | a
+70 | Sterne und Himmel | 10 | 10 | a
+71 | Am Fluss | 10 | 9 | a
+72 | Wüste und Oase | 10 | 9 | a
+73 | Auf dem Schloss | 10 | 10 | a
+74 | Vögel | 10 | 10 | a
+75 | Auf Reisen | 10 | 10 | a
+76 | Die Nacht | 10 | 10 | a
+77 | Abenteuer | 10 | 11 | a
+78 | Fabeltiere | 10 | 11 | a
+79 | Edelsteine | 10 | 11 | a
+80 | Auf der Burg | 10 | 11 | a
+81 | Das Fest | 11 | 10 | a
+82 | Drachen und Ritter | 11 | 10 | a
+83 | In der Werkstatt | 11 | 11 | a
+84 | Im Garten | 11 | 11 | a
+85 | Eis und Schnee | 11 | 11 | a
+86 | Auf hoher See | 11 | 11 | a
+87 | Wind und Wetter | 11 | 12 | a
+88 | Im Gebirge | 11 | 12 | a
+89 | Die Insel | 11 | 12 | a
+90 | Im Märchenwald | 11 | 12 | a
+91 | Im Stall | 11 | 12 | a
+92 | Musik am Hof | 11 | 12 | a
+93 | Bücher und Schrift | 11 | 13 | a
+94 | Handwerk | 11 | 13 | a
+95 | Zauberei | 11 | 13 | a
+96 | Hexenküche | 11 | 13 | a
+97 | Jahreszeiten | 11 | 14 | a
+98 | Auf dem Markt | 11 | 14 | a
+99 | Schatzsuche | 11 | 14 | a
+100 | Sterne und Himmel | 11 | 14 | a
