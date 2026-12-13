@@ -165,7 +165,7 @@
       this.wiederholung = (stand.sterne[lv.id] || 0) > 0;
       this.ruhig = !!stand.ruhig;
       this.fassung = REGELN.fassung; this.fehler = 0; this.tippGenutzt = false;
-      this.bonusPerlen = 0; this.zuegeUeber = false; this.zeitUeber = false;
+      this.bonusPerlen = 0; this.zuegeUeber = false; this.zeitUeber = false; this.verluste = new Set();
       this.schrittNr = 0; this.pausiert = false; this.vorbei = false;
       this.zeitGesamt = 0; this.letzterTick = performance.now();
       this.baueSchirm();
@@ -210,11 +210,12 @@
     kontext() {
       const lauf = this;
       return {
-        ruhig: lauf.ruhig, mischen, $, meldung,
+        ruhig: lauf.ruhig, mischen, $, meldung, bild: lauf.lv.bild,
         bonus: !!lauf.aktSchritt.bonus,
         get pausiert() { return lauf.pausiert || lauf.vorbei; },
         boni: (stand.boni || {}), // Avatar-Eigenschaften folgen später
         fehler(text) { lauf.fehlerMachen(text); },
+        sternVerlust(grund) { if (!lauf.verluste.has(grund)) { lauf.verluste.add(grund); meldung(grund + ' – 3 Sterne nicht mehr möglich'); } },
         setzeZuege(n) { lauf.zuege = n; lauf.zuegeUeber = lauf.zuglimit != null && n > lauf.zuglimit; lauf.anzeigen(); },
         zug() { lauf.zuege++; if (lauf.zuglimit != null && lauf.zuege > lauf.zuglimit) lauf.zuegeUeber = true; lauf.anzeigen(); },
         perle(n = 1, text) { lauf.bonusPerlen += n; meldung(text || `+${n} Bonusperle`); },
@@ -225,7 +226,7 @@
     }
     tick() {
       const jetzt = performance.now();
-      if (!this.pausiert && !this.vorbei) this.zeitGesamt += (jetzt - this.letzterTick) / 1000;
+      if (!this.pausiert && !this.vorbei && !this.aktSchritt.ohneZeit) this.zeitGesamt += (jetzt - this.letzterTick) / 1000;
       this.letzterTick = jetzt;
       this.anzeigen();
     }
@@ -261,7 +262,7 @@
       this.vorbei = true; clearInterval(this.takt);
       let s = 1;
       if (this.fehler <= 1) s = 2;
-      if (this.fehler === 0 && !this.tippGenutzt && !this.zuegeUeber && (this.ruhig || !this.zeitUeber)) s = 3;
+      if (this.fehler === 0 && !this.tippGenutzt && !this.zuegeUeber && !this.verluste.size && (this.ruhig || !this.zeitUeber)) s = 3;
       if (this.tippGenutzt) s = Math.min(s, 2);
       const alt = stand.sterne[this.lv.id] || 0;
       let perlen = this.bonusPerlen, ep = 0;
@@ -276,11 +277,15 @@
       if (this.tippGenutzt) grund.push('Tipp genutzt');
       if (this.zeitUeber && !this.ruhig) grund.push('Sternzeit überschritten');
       if (this.zuegeUeber) grund.push('Zuglimit überschritten');
+      grund.push(...this.verluste);
+      const ti = this.lv.belohnung.titel; let neuTi = null;
+      if (ti && !(stand.titel || []).includes(ti)) { stand.titel = [...(stand.titel || []), ti]; neuTi = ti; speichern(); }
       this.overlay('Gelöst', [
         $('div', { class: 'grosse-sterne', 'aria-label': `${s} von 3 Sternen`, text: sterneText(s) }),
         $('p', { text: grund.length ? grund.join(' · ') : (this.ruhig ? 'Fehlerfrei (Ruhige Fahrt).' : 'Fehlerfrei und in der Zeit.') }),
         $('p', { text: `+${perlen} Perlen${ep ? ` · +${ep} EP` : ''}` }),
-        neuGG ? $('p', { text: `Neuer Gegenstand: ${neuGG}` }) : null
+        neuGG ? $('p', { text: `Neuer Gegenstand: ${neuGG}` }) : null,
+        neuTi ? $('p', { text: `Neuer Titel: ${neuTi}` }) : null
       ], [['Weiter', () => aufloesung(this.lv), true], ['Nochmal', () => spielen(this.lv)]]);
     }
     overlay(titel, inhalt, knoepfe) {

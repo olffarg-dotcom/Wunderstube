@@ -1,0 +1,201 @@
+{
+ "id": "k02_l04",
+ "kapitel": 2,
+ "kapitelTitel": "Gefangen im Nautilus",
+ "level": 4,
+ "titel": "Mobilis in Mobile",
+ "buch": "Bd. 1, Kap. 8 (zweiter Teil)",
+ "bild": "bilder/kap02/k02_04_mobilis-in-mobile.svg",
+ "szene": "„Wackerer Ned“, sagt Arronax, „dieses Schurkenland ist auf den Karten noch nicht genügend bestimmt.“ Ned ist überzeugt, dass die Fremden eine eigene Sprache erfunden haben, nur um hungrige Leute zur Verzweiflung zu bringen. Da öffnet sich die Tür. Ein Steward, stumm, vielleicht auch taub, bringt Hosen und Westen aus einem unbekannten Stoff. Die drei ziehen sie sofort an. Unterdessen deckt der Steward wortlos den Tisch für drei. „Das hat etwas Gutes zu bedeuten“, meint Conseil. Ned erwartet Schildkrötenleber, Haifischlende und Seehundsteak. Doch die Gerichte stehen unter silbernen Glocken, symmetrisch angeordnet wie im Grand-Hotel zu Paris. Gewiss haben sie es mit Leuten von Bildung zu tun. Brot und Wein fehlen, das Wasser ist frisch und klar, was Ned nicht behagt. Einige Fische erkennt Arronax; bei anderen Speisen weiß er nicht einmal, ob sie aus dem Pflanzen- oder dem Tierreich stammen. Das Tafelgerät ist elegant und geschmackvoll. Auf jedem Löffel, jeder Gabel, jedem Messer und jedem Teller steht dieselbe Aufschrift.",
+ "sternzeit": 45,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Auf jedem Löffel, jeder Gabel, jedem Messer und jedem Teller steht dieselbe Aufschrift. Tippe alle zwölf an.",
+   "ziele": [
+    {
+     "id": "gabel1",
+     "gruppe": "gabel",
+     "name": "Gabel",
+     "x": 15,
+     "y": 39,
+     "r": 6.5
+    },
+    {
+     "id": "teller1",
+     "gruppe": "teller",
+     "name": "Teller",
+     "x": 39,
+     "y": 39,
+     "r": 11
+    },
+    {
+     "id": "messer1",
+     "gruppe": "messer",
+     "name": "Messer",
+     "x": 63,
+     "y": 39,
+     "r": 6.5
+    },
+    {
+     "id": "loeffel1",
+     "gruppe": "loeffel",
+     "name": "Löffel",
+     "x": 79,
+     "y": 39,
+     "r": 6.5
+    },
+    {
+     "id": "gabel2",
+     "gruppe": "gabel",
+     "name": "Gabel",
+     "x": 15,
+     "y": 61,
+     "r": 6.5
+    },
+    {
+     "id": "teller2",
+     "gruppe": "teller",
+     "name": "Teller",
+     "x": 39,
+     "y": 61,
+     "r": 11
+    },
+    {
+     "id": "messer2",
+     "gruppe": "messer",
+     "name": "Messer",
+     "x": 63,
+     "y": 61,
+     "r": 6.5
+    },
+    {
+     "id": "loeffel2",
+     "gruppe": "loeffel",
+     "name": "Löffel",
+     "x": 79,
+     "y": 61,
+     "r": 6.5
+    },
+    {
+     "id": "gabel3",
+     "gruppe": "gabel",
+     "name": "Gabel",
+     "x": 15,
+     "y": 83,
+     "r": 6.5
+    },
+    {
+     "id": "teller3",
+     "gruppe": "teller",
+     "name": "Teller",
+     "x": 39,
+     "y": 83,
+     "r": 11
+    },
+    {
+     "id": "messer3",
+     "gruppe": "messer",
+     "name": "Messer",
+     "x": 63,
+     "y": 83,
+     "r": 6.5
+    },
+    {
+     "id": "loeffel3",
+     "gruppe": "loeffel",
+     "name": "Löffel",
+     "x": 79,
+     "y": 83,
+     "r": 6.5
+    }
+   ],
+   "stoerer": [
+    {
+     "name": "eine Glocke",
+     "x": 18,
+     "y": 21,
+     "r": 9
+    },
+    {
+     "name": "eine Glocke",
+     "x": 42,
+     "y": 21,
+     "r": 9
+    },
+    {
+     "name": "eine Glocke",
+     "x": 66,
+     "y": 21,
+     "r": 9
+    },
+    {
+     "name": "die Wasserkaraffe",
+     "x": 88,
+     "y": 20,
+     "r": 6
+    }
+   ],
+   "fehlText": "Das ist das Tischtuch.",
+   "gruppen": [
+    {
+     "id": "loeffel",
+     "name": "Löffel"
+    },
+    {
+     "id": "gabel",
+     "name": "Gabeln"
+    },
+    {
+     "id": "messer",
+     "name": "Messer"
+    },
+    {
+     "id": "teller",
+     "name": "Teller"
+    }
+   ],
+   "tipps": [
+    "† Drei Gedecke, je ein Teller mit Gabel, Messer und Löffel. Glocken und Karaffe tragen die Aufschrift nicht."
+   ],
+   "notiz": "Auf jedem Löffel, jeder Gabel, jedem Messer und jedem Teller steht dieselbe Aufschrift (Kap. 8). Die Speisen stehen unter silbernen Glocken; dazu gibt es frisches Wasser."
+  },
+  {
+   "mechanik": "wahl",
+   "ohneZeit": true,
+   "keinTipp": true,
+   "aufgabe": "Die Aufschrift auf dem Tafelgerät:",
+   "einblendung": {
+    "gross": "MOBILIS IN MOBILE · N",
+    "klein": "„Beweglich im beweglichen Element“"
+   },
+   "frage": "Wofür steht das N?",
+   "hinweis": "Jede Antwort wird angenommen.",
+   "optionen": [
+    {
+     "text": "Für den Namen des Fahrzeugs†",
+     "folge": "Arronax vermutet: Das N ist der Anfangsbuchstabe des rätselhaften Mannes, der auf dem Meeresgrund herrscht."
+    },
+    {
+     "text": "Für den Namen seines Herrn",
+     "folge": "Arronax vermutet: Das N ist der Anfangsbuchstabe des rätselhaften Mannes, der auf dem Meeresgrund herrscht."
+    },
+    {
+     "text": "Für den Norden†",
+     "folge": "Arronax vermutet: Das N ist der Anfangsbuchstabe des rätselhaften Mannes, der auf dem Meeresgrund herrscht."
+    }
+   ]
+  }
+ ],
+ "aufloesung": "Beweglich im beweglichen Element! Die Devise passt genau auf das unterseeische Fahrzeug. Das N, vermutet Arronax, ist der Anfangsbuchstabe des rätselhaften Mannes, der auf dem Meeresgrund herrscht. Ned und Conseil verschlingen das Essen, Arronax folgt bald ihrem Beispiel. Seit vierzehn Stunden haben sie nichts gegessen. Nun ist er beruhigt: Man wird sie nicht Hungers sterben lassen. Danach strecken sich Ned und Conseil auf der Matte aus und schlafen sofort ein. Arronax findet keine Ruhe. Wo sind sie? Er glaubt zu spüren, wie das Fahrzeug in die Tiefe sinkt. Endlich verschwimmen seine Gedanken, und auch er schläft ein.",
+ "belohnung": {
+  "ep": 80,
+  "perlen": 10,
+  "gegenstand": "Löffel mit Devise",
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Mobilis in mobili",
+  "text": "Die Hartleben-Ausgabe druckt MOBILIS IN MOBILE. Sachinfo†: Im französischen Original lautet die Devise „Mobilis in mobili“; lateinisch korrekt steht nach „in“ der Ablativ."
+ }
+}

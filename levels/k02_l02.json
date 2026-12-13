@@ -1,0 +1,185 @@
+{
+ "id": "k02_l02",
+ "kapitel": 2,
+ "kapitelTitel": "Gefangen im Nautilus",
+ "level": 2,
+ "titel": "„Von Eisenblech gemacht!“",
+ "buch": "Bd. 1, Kap. 7 (zweiter Teil)",
+ "bild": "bilder/kap02/k02_02_von-eisenblech.svg",
+ "szene": "Kräftiges Reiben weckt Arronax. „Conseil!“ – „Mein Herr hat mir gerufen?“ Im letzten Mondlicht erkennt er eine zweite Gestalt: Ned Land. Auch ihn hat der Stoß ins Meer geschleudert, doch er fand sofort festen Fuß auf einem schwimmenden Inselchen, „oder vielmehr auf unserm Riesen-Narwal“. Seine Harpune konnte nicht eindringen und wurde stumpf. „Weil dies Tier, Herr Professor, von Eisenblech gemacht ist!“ Arronax klettert auf den halb untergetauchten Körper, der ihnen als Zuflucht dient. Er prüft ihn mit dem Fuß, klopft darauf und betrachtet ihn genau. Seit drei Stunden, berichtet Ned, liegt der Körper still und gibt kein Lebenszeichen; er lässt sich nur von den Wellen schaukeln. Arronax muss seine Gedanken sammeln, seine Erinnerungen wiederbeleben und jede Aussage selbst prüfen. Ist es ein Wal mit weichem Leib? Eine knochenartige Schilddecke wie bei urweltlichen Tieren? Oder etwas, das niemand für möglich gehalten hat? Die Einordnung, die er auf der Fregatte Stufe für Stufe begründet hat, muss sich jetzt bewähren.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Prüfe den Rumpf wie Arronax: Tippe die drei Stellen an. Ein Tipp ins Meer oder auf eine Person kostet Fassung.",
+   "ziele": [
+    {
+     "id": "fuss",
+     "name": "Mit dem Fuß probieren",
+     "x": 25,
+     "y": 58,
+     "r": 9,
+     "befund": "hart, undurchdringlich – nicht der weiche Stoff der großen Seesäugetiere"
+    },
+    {
+     "id": "glanz",
+     "name": "Genau ansehen",
+     "x": 50,
+     "y": 65.5,
+     "r": 9,
+     "befund": "glatt, poliert, nicht schuppig"
+    },
+    {
+     "id": "bolzen",
+     "name": "Anklopfen",
+     "x": 72,
+     "y": 64,
+     "r": 10,
+     "befund": "ein Metallton – der Rücken scheint aus eingebolzten Platten"
+    }
+   ],
+   "stoerer": [
+    {
+     "name": "Arronax",
+     "x": 20,
+     "y": 46,
+     "r": 7
+    },
+    {
+     "name": "Conseil",
+     "x": 47,
+     "y": 50,
+     "r": 7
+    },
+    {
+     "name": "Ned Land",
+     "x": 80,
+     "y": 42,
+     "r": 8
+    }
+   ],
+   "freiflaechen": [
+    {
+     "x": 3,
+     "y": 55.5,
+     "w": 94,
+     "h": 17
+    }
+   ],
+   "freiText": "Hier verrät der Rumpf nichts Neues.",
+   "fehlText": "Das ist das Meer.",
+   "tipps": [
+    "† Gesucht sind: der vorgestreckte Fuß, die glänzende Stelle und die Reihe Bolzen."
+   ],
+   "notiz": "Arronax prüft den Rumpf (Kap. 7): Mit dem Fuß spürt er einen harten, undurchdringlichen Körper, nicht den weichen Stoff der großen Seesäugetiere. Hart könnte auch eine knochenartige Schilddecke sein wie bei den Reptilamphibien (Schildkröten, Alligatoren). Doch der Rücken ist glatt, poliert, nicht schuppig. Klopft man an, hört man einen Metallton; er scheint aus eingebolzten Platten gemacht.\n\nArronax’ Schluss: Das Fahrzeug hat eine große Geschwindigkeit. Dazu braucht es eine Maschine und einen Maschinisten, der sie leitet – also sind sie gerettet. Ned dagegen meint, es lasse sich nur von den Wellen schaukeln."
+  },
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Was ist der Körper? Lege jeden Befund auf die Erklärung, die er widerlegt oder stützt.",
+   "tafeln": [
+    {
+     "id": "wal",
+     "name": "Walartige (Riesen-Narwal)"
+    },
+    {
+     "id": "reptil",
+     "name": "Reptilamphibien (Schildkröte, Alligator)"
+    },
+    {
+     "id": "fahrzeug",
+     "name": "Fahrzeug von Menschenhand"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Hart, undurchdringlich – nicht der weiche Stoff der großen Seesäugetiere",
+     "tafel": "wal",
+     "art": "widerlegt"
+    },
+    {
+     "text": "Neds Harpune „nicht eindringen konnte, und stumpf ward“",
+     "tafel": "wal",
+     "art": "widerlegt"
+    },
+    {
+     "text": "Glatt, poliert, nicht schuppig – keine knochenartige Schilddecke",
+     "tafel": "reptil",
+     "art": "widerlegt"
+    },
+    {
+     "text": "Metallton beim Anklopfen, eingebolzte Platten",
+     "tafel": "fahrzeug",
+     "art": "stuetzt"
+    }
+   ],
+   "zuglimitPuffer": 3,
+   "tipps": [
+    "† Ein Wal ist weich, eine Schildkröte hat einen schuppigen oder knochigen Panzer."
+   ]
+  },
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Ordne Arronax’ Schlusskette. Eine Karte gehört nicht hinein und bleibt liegen.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "Schluss"
+    }
+   ],
+   "karten": [
+    {
+     "id": "tempo",
+     "platz": "g1",
+     "text": "Das Fahrzeug hat eine große Geschwindigkeit."
+    },
+    {
+     "id": "maschine",
+     "platz": "g2",
+     "text": "Also muss es eine Maschine haben …"
+    },
+    {
+     "id": "maschinist",
+     "platz": "g3",
+     "text": "… und einen Maschinisten, der sie leitet."
+    },
+    {
+     "id": "gerettet",
+     "platz": "g4",
+     "text": "Daraus schließe ich: Wir sind gerettet."
+    },
+    {
+     "id": "stoer",
+     "platz": null,
+     "text": "„Es läßt sich von den Wellen schaukeln, ohne selbst sich zu bewegen.“"
+    }
+   ],
+   "minZuege": 4,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Neds Beobachtung, dass es still liegt, beweist nichts über seine Maschine."
+   ]
+  }
+ ],
+ "aufloesung": "Kein Zweifel ist mehr möglich: Sie stehen auf dem Rücken eines unterseeischen Fahrzeugs in Gestalt eines ungeheuren Fisches aus Stahl. „Hm!“, sagt Ned nur. Da braust am hinteren Teil eine Schraube auf, und das Fahrzeug setzt sich in Bewegung. Die drei klammern sich an den oberen Teil, der etwa achtzig Zentimeter aus dem Wasser ragt. „Wenn es ihm einfällt unterzutauchen“, brummt Ned, „gäb' ich keine zwei Dollars für mein Leben!“ Eine Luke finden sie nicht, die Platten sind wie aus einem Stück. Gegen vier Uhr wird die Fahrt schneller; Ned findet einen eingelassenen Ring zum Festhalten. Manchmal glaubt Arronax ferne Akkorde zu hören. Am Morgen senkt sich die Plattform. Ned tritt gegen die hallende Platte: „So öffnet doch, ungastliche Leute!“ Eisen rasselt, eine Platte öffnet sich, ein Mann stößt einen Schrei aus und verschwindet. Dann ziehen acht starke Männer mit verhüllten Gesichtern die drei schweigend ins Innere.",
+ "belohnung": {
+  "ep": 80,
+  "perlen": 10,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Reptilamphibien",
+  "text": "Arronax' Sammelbegriff für Schildkröten und Alligatoren. Sachinfo†: Heute zählen Schildkröten und Krokodile zu den Reptilien; Amphibien (Frösche, Molche) bilden eine eigene Klasse."
+ }
+}

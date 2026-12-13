@@ -1,0 +1,87 @@
+{
+ "id": "k02_l06",
+ "kapitel": 2,
+ "kapitelTitel": "Gefangen im Nautilus",
+ "level": 6,
+ "titel": "Ned Lands Zorn",
+ "buch": "Bd. 1, Kap. 9 (zweiter Teil)",
+ "bild": "bilder/kap02/k02_06_ned-lands-zorn.svg",
+ "szene": "Die Mahlzeit bleibt aus. Ned fragt Arronax geradeheraus, wie lange man sie in diesem eisernen Käfig festhalten werde. Arronax weiß es nicht. Er vermutet, dass ihnen das Schicksal ein wichtiges Geheimnis in die Hand gegeben hat. Wiegt dieses Geheimnis für die Mannschaft schwerer als drei Menschenleben, dann ist ihr Leben in Gefahr; andernfalls wird man sie bei erster Gelegenheit freilassen. Conseil hält es auch für möglich, dass man sie an Bord behalten will. Arronax rät abzuwarten, denn es sei nichts zu tun. „Im Gegenteil“, widerspricht Ned, „es muss etwas getan werden: uns retten.“ Wer aus seinem Kerker nicht entkommen könne, müsse eben bleiben. „Besser noch drinnen als darunter oder darüber!“, meint Conseil. Aber erst, ergänzt Ned, nachdem man Kerkermeister, Schließer und Hüter hinausgeworfen habe. Ned denkt ernsthaft daran, sich des Fahrzeugs zu bemächtigen. Seien nicht mehr als zwanzig Mann an Bord, würden sie ihnen nicht weichen. Arronax muss ihn beruhigen, bevor sein Zorn alles verdirbt.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "ueberzeugen",
+   "aufgabe": "Beruhige Ned Land, bevor sein Zorn alles verdirbt. Antwortkarte antippen oder nach oben wischen.",
+   "gegenueber": "Ned Land",
+   "anzeige": "Neds Haltung",
+   "stufen": [
+    "trotzig†",
+    "wankend†",
+    "Versprechen"
+   ],
+   "reaktion": "Ned schnaubt und ballt die Fäuste.†",
+   "runden": [
+    {
+     "einwand": "Reden Sie offen heraus. Glauben Sie, dass sie uns lange in diesem eisernen Käfig einbehalten werden?",
+     "karten": [
+      {
+       "text": "Die Wahrheit zu sagen, weiß ich die Dauer so wenig wie Sie. Ich vermute, dass uns das Schicksal ein wichtiges Geheimnis in die Hand gegeben hat.",
+       "richtig": true
+      },
+      {
+       "text": "† Nur bis zum nächsten Hafen, so will es das Seerecht."
+      },
+      {
+       "text": "† Höchstens ein paar Tage, dann lässt man uns gewiss frei."
+      }
+     ]
+    },
+    {
+     "einwand": "Es muss etwas getan werden: uns retten.",
+     "karten": [
+      {
+       "text": "Aus einem Kerker zu Lande entkommen ist oft schwierig, aber aus einem unterseeischen scheint mir durchaus unausführbar.",
+       "richtig": true
+      },
+      {
+       "text": "† Gut, beim nächsten Auftauchen schwimmen wir davon."
+      },
+      {
+       "text": "† Wir bitten den Steward, uns hinauszulassen."
+      }
+     ],
+     "antwort": "Dann müssen sie sich bequemen zu bleiben. Aber nachdem man Kerkermeister, Schließer und Hüter hinausgeworfen!"
+    },
+    {
+     "einwand": "Wenn nicht mehr als zwanzig Mann an Bord sind, werden zwei Franzosen und ein Canadier ihnen nicht weichen!",
+     "karten": [
+      {
+       "text": "Lassen wir die Umstände herankommen. Man kann nur mit List zum Handeln schreiten, und durch Erzürnen bewirken Sie nicht, dass sich günstige Gelegenheiten ergeben.",
+       "richtig": true
+      },
+      {
+       "text": "† Recht so, Ned. Beim nächsten Besuch handeln wir."
+      },
+      {
+       "text": "† Zwanzig Mann sind zu viele. Geben Sie jeden Gedanken daran auf."
+      }
+     ]
+    }
+   ],
+   "tipps": [
+    "† Arronax weiß nichts Sicheres, hält Flucht für unmöglich und rät zu Geduld und List."
+   ],
+   "notiz": "Arronax’ Haltung (Kap. 9): Wie lange man sie festhält, weiß er so wenig wie Ned; er vermutet, dass sie ein wichtiges Geheimnis kennen. Aus einem Kerker zu Lande zu entkommen ist schwierig, aus einem unterseeischen hält er es für unausführbar. Er rät, die Umstände abzuwarten: Handeln könne man nur mit List, und Zorn schaffe keine günstige Gelegenheit."
+  }
+ ],
+ "aufloesung": "„Ich verspreche es Ihnen, Herr Professor“, sagt Ned, doch sein Ton beruhigt wenig. Die Zeit verrinnt, der Steward lässt auf sich warten, der Hunger quält. Ned flucht, läuft wie ein wildes Tier im Käfig umher und schlägt mit der Faust auf den Boden. Zwei Stunden lang wächst sein Zorn. Die eisernen Wände sind taub, kein Geräusch dringt herein, das Fahrzeug liegt still in der Tiefe. Arronax' Hoffnung schwindet; er fürchtet, der rätselhafte Mann wolle sie Hungers sterben lassen. Conseil bleibt gelassen. Endlich hallen Schritte, die Tür öffnet sich, der Steward tritt ein. Ehe Arronax ihn zurückhalten kann, stürzt Ned sich auf den Mann und wirft ihn zu Boden. Conseil will ihn aus Neds Händen befreien, Arronax eilt hinzu. Da lässt ihn eine Stimme erstarren, auf Französisch: „Beruhigen Sie sich, Meister Land, und Sie, Herr Professor, wollen mich anhören!“",
+ "belohnung": {
+  "ep": 100,
+  "perlen": 10,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Ein halber Franzose",
+  "text": "Arronax nennt einen Kanadier einen halben Franzosen; Ned spricht Arronax' alte Sprache (Kap. 4). Sachinfo†: In der Provinz Québec ist Französisch bis heute die einzige Amtssprache."
+ }
+}

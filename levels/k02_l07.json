@@ -1,0 +1,123 @@
+{
+ "id": "k02_l07",
+ "kapitel": 2,
+ "kapitelTitel": "Gefangen im Nautilus",
+ "level": 7,
+ "titel": "Der Mann des Meeres",
+ "buch": "Bd. 1, Kap. 10",
+ "bild": "bilder/kap02/k02_07_der-mann-des-meeres.svg",
+ "szene": "Es ist der Kommandant. Auf seinen Wink verlässt der Steward wankend die Zelle; keine Geste verrät Groll gegen Ned. Der Kommandant lehnt an einer Ecke des Tisches, die Arme gekreuzt, und beobachtet die drei mit gespannter Aufmerksamkeit. Nach einer Pause spricht er ruhig und eindringlich: „Meine Herren, ich spreche Französisch, Englisch, Deutsch und Latein.“ Er hätte ihnen gleich antworten können, doch er habe sie erst kennenlernen und dann überlegen wollen. Ihre vierfache, übereinstimmende Erzählung habe ihn über ihre Personen versichert. Er nennt Arronax mit Namen und Amt, dazu Conseil und Ned Land, Harpunier der Fregatte Abraham Lincoln. Lange habe er geschwankt, was er mit ihnen anfangen solle. Sehr bedauerliche Umstände hätten sie in die Nähe eines Mannes gebracht, der mit der Menschheit gebrochen hat. „Sie stören durch Ihre Anwesenheit meine Existenz.“ Arronax spürt, dass nun viel von seinen Antworten abhängt. Das Interesse, mit dem er den Unbekannten betrachtet, ist mit Schrecken gemischt.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "ueberzeugen",
+   "aufgabe": "Antworte dem Kommandanten gefasst und so, wie Arronax es tut. Antwortkarte antippen oder nach oben wischen.",
+   "gegenueber": "Der Kommandant",
+   "anzeige": "Arronax’ Fassung†",
+   "stufen": [
+    "erschrocken†",
+    "gefasst†",
+    "standhaft†"
+   ],
+   "festeHaltung": "Der Kommandant: unerbittlich",
+   "reaktion": "Der Kommandant sieht ihn kalt an.†",
+   "runden": [
+    {
+     "einwand": "Sehr bedauerliche Umstände haben Sie in die Nähe eines Mannes gebracht, der mit der Menschheit gebrochen hat. Sie stören durch Ihre Anwesenheit meine Existenz.",
+     "karten": [
+      {
+       "text": "Ohne es zu wollen.",
+       "richtig": true
+      },
+      {
+       "text": "† Dann setzen Sie uns an Land, und wir stören nicht länger."
+      },
+      {
+       "text": "† Wir haben Sie gesucht, um Sie kennenzulernen."
+      }
+     ]
+    },
+    {
+     "einwand": "Ohne zu wollen? Verfolgt mich der Abraham Lincoln wider Willen auf allen Meeren? Hat mich Meister Ned Land wider Willen mit seiner Harpune getroffen?",
+     "karten": [
+      {
+       "text": "Der Abraham Lincoln meinte, ein starkes Seeungeheuer zu verfolgen, von welchem der Ozean um jeden Preis befreit werden müsse.",
+       "richtig": true
+      },
+      {
+       "text": "† Der Abraham Lincoln wollte Ihr Fahrzeug unversehrt erbeuten."
+      },
+      {
+       "text": "† Meister Land hat ohne Befehl geworfen."
+      }
+     ]
+    },
+    {
+     "einwand": "Ihre Fregatte hätte ebenso wohl ein unterseeisches Boot verfolgt und kanoniert. Sie begreifen also, dass ich Sie als Feinde zu behandeln berechtigt bin.",
+     "karten": [
+      {
+       "text": "Schweigen – die Antwort schuldig bleiben",
+       "richtig": true,
+       "stumm": "(Arronax bleibt die Antwort schuldig.)"
+      },
+      {
+       "text": "† Nein, ein Fahrzeug hätte Kommandant Farragut verschont."
+      },
+      {
+       "text": "† Wir sind nicht Ihre Feinde, nur Gelehrte."
+      }
+     ]
+    },
+    {
+     "einwand": "Ich ließ Sie wieder auf die Plattform bringen, tauchte in die Tiefe und vergaß Ihr Dasein. War ich nicht dazu berechtigt?",
+     "bedenkzeit": 15,
+     "karten": [
+      {
+       "text": "Es war vielleicht die Berechtigung eines Wilden, aber nicht eines zivilisierten Menschen.",
+       "richtig": true
+      },
+      {
+       "text": "† Es war vielleicht die Berechtigung eines Kapitäns, aber nicht eines Gelehrten."
+      },
+      {
+       "text": "† Es war Ihr gutes Recht, mein Herr."
+      }
+     ],
+     "antwort": "Ich gehöre nicht zu denen, welche Sie zivilisiert nennen!"
+    },
+    {
+     "einwand": "Sie sollen frei sein: die Freiheit, hin und her zu gehen, zu sehen, selbst alles, was hier vorgeht, zu beobachten.",
+     "bedenkzeit": 15,
+     "karten": [
+      {
+       "text": "Diese Freiheit besteht nur in derjenigen, welche jeder Gefangene hat, in seinem Kerker hin- und herzugehen! Diese kann uns nicht genügen.",
+       "richtig": true
+      },
+      {
+       "text": "† Diese Freiheit nehmen wir dankbar an."
+      },
+      {
+       "text": "† Diese Freiheit genügt uns, wenn wir an Land dürfen."
+      }
+     ],
+     "antwort": "Doch muss sie Ihnen genügen!"
+    }
+   ],
+   "tipps": [
+    "† Arronax bleibt höflich, gibt aber nichts zu, was ihn bindet. Auf den Vorwurf der Feindschaft weiß er nichts zu sagen."
+   ],
+   "notiz": "So antwortet Arronax dem Kommandanten (Kap. 10): Er stört ihn ohne es zu wollen. Der Abraham Lincoln glaubte, ein Seeungeheuer zu jagen, von dem der Ozean befreit werden müsse. Auf den Vorwurf, die Fregatte hätte ebenso ein Boot beschossen, bleibt er die Antwort schuldig, denn Farragut hätte es getan. Die Gefangenen einfach auf dem Meer zurückzulassen, nennt er die Berechtigung eines Wilden, nicht eines zivilisierten Menschen. Eine Freiheit, wie sie jeder Gefangene in seinem Kerker hat, kann ihm nicht genügen."
+  }
+ ],
+ "aufloesung": "„Sie geben uns also nur die Wahl zwischen Leben und Tod?“ – „Ganz einfach.“ Arronax nimmt die Bedingung an: Wenn es nötig ist, lassen sie sich für Stunden oder Tage in ihre Kabine einschließen. Doch kein Wort bindet sie. Ned erklärt, er werde niemals versprechen, sich nicht zu retten. „Ich fordere Ihnen nicht Ihr Wort ab“, erwidert der Kommandant kalt. Dann wird sein Ton sanfter. Er kennt Arronax' Buch über die großen Tiefen des Meeres; auf einer Reise um die Welt soll Arronax sehen, was noch kein Mensch gesehen hat. „Ich bin für Sie nur der Kapitän Nemo, und Sie nebst Ihren Gefährten sind für mich nur die Passagiere des Nautilus.“ Ned und Conseil erhalten ein Mahl, Arronax frühstückt mit Nemo im Speisesaal. Alles stammt aus dem Meer: Meerschildkröte, Delphinleber, Holothurien, Zucker vom großen Fucus des Nordmeers. „Im Meeresschoß allein ist Unabhängigkeit!“, ruft Nemo und verstummt plötzlich. Dann: „Jetzt, Herr Professor, wenn Sie den Nautilus besichtigen wollen, stehe ich zu Ihren Diensten.“",
+ "belohnung": {
+  "ep": 150,
+  "perlen": 20,
+  "hinweis": "† Platzhalter",
+  "titel": "Passagier des Nautilus"
+ },
+ "logbuch": {
+  "titel": "Holothurien",
+  "text": "Nemo serviert eine Konserve davon, die ein Malaie für das beste Gericht der Welt halten würde. Sachinfo†: Holothurien sind Seegurken (Stachelhäuter); getrocknet sind sie in Ost- und Südostasien bis heute eine gesuchte Speise."
+ }
+}

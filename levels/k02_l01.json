@@ -1,0 +1,100 @@
+{
+ "id": "k02_l01",
+ "kapitel": 2,
+ "kapitelTitel": "Gefangen im Nautilus",
+ "level": 1,
+ "titel": "„Wenn mein Herr die große Güte haben will“",
+ "buch": "Bd. 1, Kap. 7 (erster Teil)",
+ "bild": "bilder/kap02/k02_01_conseil-im-meer.svg",
+ "szene": "Der Stoß zieht Arronax etwa zwanzig Fuß tief hinab. Er ist ein guter Schwimmer, zwei kräftige Stöße mit den Fersen bringen ihn wieder nach oben. Ringsum herrscht tiefe Dunkelheit. Im Osten verschwindet eine schwarze Masse, ihre Lichter erlöschen in der Ferne: die Fregatte. „Hilfe!“, ruft er und schwimmt ihr nach. Doch die nassen Kleider kleben wie Blei an ihm, er sinkt. Da packt ihn eine kräftige Hand und zieht ihn empor. „Wenn mein Herr die große Güte haben will, sich auf meine Schultern zu stützen, wird er viel bequemer schwimmen.“ Es ist Conseil. Er wurde nicht ins Meer geschleudert, er ist seinem Herrn nachgesprungen. Von der Fregatte erwartet er wenig: Am Steuer hat er rufen hören, Schraube und Steuer seien zerbrochen. Mit seinem Messer schneidet Conseil die Kleider seines Herrn auf, Arronax erweist ihm denselben Dienst. Der Zusammenstoß war gegen elf Uhr abends, bis Sonnenaufgang bleiben acht Stunden. Arronax fasst einen Plan.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "zahlenrad",
+   "aufgabe": "Arronax’ Plan: Einer liegt mit gekreuzten Händen und gestreckten Beinen auf dem Rücken, der andere schwimmt und schleppt ihn. In dieser Rolle bleibt jeder nur zehn Minuten.",
+   "frage": "Der Zusammenstoß war gegen 23 Uhr, bis Sonnenaufgang bleiben acht Stunden. Wie viele Minuten sind das?",
+   "vorText": "8 h × 60 =",
+   "nachText": "min",
+   "loesung": 480,
+   "stellen": 3,
+   "tipps": [
+    "Eine Stunde hat 60 Minuten."
+   ],
+   "notiz": "Arronax’ Plan (Kap. 7): Während der eine mit gekreuzten Händen und gestreckten Beinen unbeweglich auf dem Rücken liegt, schwimmt der andere und schleppt ihn. In dieser Rolle darf jeder nur zehn Minuten bleiben. So wollen sie es bis zum Tagesanbruch aushalten."
+  },
+  {
+   "mechanik": "zahlenrad",
+   "aufgabe": "Arronax’ Plan: Einer liegt mit gekreuzten Händen und gestreckten Beinen auf dem Rücken, der andere schwimmt und schleppt ihn. In dieser Rolle bleibt jeder nur zehn Minuten.",
+   "frage": "Jeder bleibt nur zehn Minuten in einer Rolle. In wie viele Abschnitte zerfällt die Nacht?",
+   "vorText": "480 min : 10 min =",
+   "nachText": "Abschnitte",
+   "loesung": 48,
+   "stellen": 2,
+   "tipps": [
+    "Teile die Minuten durch 10."
+   ]
+  },
+  {
+   "mechanik": "zahlenrad",
+   "aufgabe": "Arronax’ Plan: Einer liegt mit gekreuzten Händen und gestreckten Beinen auf dem Rücken, der andere schwimmt und schleppt ihn. In dieser Rolle bleibt jeder nur zehn Minuten.",
+   "frage": "Die beiden wechseln sich ab. Wie viele Abschnitte muss jeder schwimmen? (Das sind vier Stunden.)",
+   "vorText": "48 : 2 =",
+   "nachText": "Abschnitte je Person",
+   "loesung": 24,
+   "stellen": 2,
+   "tipps": [
+    "Zwei Personen teilen sich die Abschnitte."
+   ]
+  },
+  {
+   "mechanik": "bahnenplan",
+   "aufgabe": "Plane die erste Stunde: Wähle eine Rolle und tippe die Felder an (oder ziehe die Karte). In jedem Block schwimmt genau einer, keiner bleibt länger als zehn Minuten in einer Rolle.",
+   "bahnen": [
+    {
+     "id": "arronax",
+     "name": "Arronax"
+    },
+    {
+     "id": "conseil",
+     "name": "Conseil"
+    }
+   ],
+   "bloecke": [
+    "23:00",
+    "23:10",
+    "23:20",
+    "23:30",
+    "23:40",
+    "23:50"
+   ],
+   "rollen": [
+    {
+     "id": "schwimmt",
+     "kurz": "🏊 schwimmt",
+     "text": "schwimmt und schleppt"
+    },
+    {
+     "id": "liegt",
+     "kurz": "〰 liegt",
+     "text": "liegt auf dem Rücken, Hände gekreuzt, Beine gestreckt"
+    }
+   ],
+   "minZuege": 12,
+   "zuglimitPuffer": 4,
+   "abschluss": "Richtig! Nach diesem Muster geht es weiter bis Sonnenaufgang: 48 Abschnitte, 24 für jeden.",
+   "tipps": [
+    "† Wer in einem Block schwimmt, liegt im nächsten auf dem Rücken – und umgekehrt."
+   ]
+  }
+ ],
+ "aufloesung": "Das Meer ist ruhig. Doch gegen ein Uhr morgens erfassen Arronax heftige Krämpfe, und Conseil muss ihn allein tragen. Bald keucht auch er. „Lass mich!“ – „Meinen Herrn im Stich lassen! Niemals!“ Da tritt der Mond zwischen den Wolken hervor. Arronax sieht die Fregatte, etwa fünf Meilen entfernt, aber kein Boot. Conseil ruft um Hilfe, und eine Menschenstimme antwortet. Conseil richtet sich halb auf, blickt umher und sinkt erschöpft zurück. Was er gesehen hat, sagt er nicht. Mit letzter Kraft schleppt er seinen Herrn der Stimme entgegen. Arronax versinkt, stößt gegen einen Körper, klammert sich daran – und wird ohnmächtig.",
+ "belohnung": {
+  "ep": 60,
+  "perlen": 5,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Rückenlage",
+  "text": "Im Buch ruht der eine mit gekreuzten Händen und gestreckten Beinen auf dem Rücken, während der andere ihn schleppt. Sachinfo†: Die Rückenlage spart Kraft, weil der Auftrieb den Körper trägt."
+ }
+}
