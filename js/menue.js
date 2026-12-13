@@ -154,9 +154,53 @@
         wahl('tempo', [[0.8, 'Langsam'], [0.95, 'Normal'], [1.15, 'Schnell']].map(([w, t]) => [String(w), t]), String(einst.vorleseTempo),
           v => Einst.setzen('vorleseTempo', +v)),
         $('button', { text: '🔊 Probe', onclick: () => { if (!Spiel.vorlesen.sprechen('Arronax stand am Achterdeck und blickte auf das Meer.')) Spiel.meldung('Sprachausgabe auf diesem Gerät nicht verfügbar'); } })),
+      sek('App installieren', installBereich(() => einstellungen(zurueck))),
       sek('Spielstand', window.Sync ? Sync.bereich(() => einstellungen(zurueck)) : null),
       sek('Über das Spiel', $('button', { text: 'ⓘ Quellen, Datenschutz, Version', onclick: () => ueber(() => einstellungen(zurueck)) }))
     ));
+  }
+
+  // ---------- App installieren (Startbildschirm / Desktop) ----------
+  // Chrome/Edge/Samsung liefern ein Installations-Angebot (beforeinstallprompt, in index.html aufgefangen);
+  // iPhone/iPad und Safari kennen das nicht, dort zeigen wir die Handgriffe.
+  const SPIEL_URL = 'https://olffarg-dotcom.github.io/Wunderstube/';
+  window.addEventListener('appinstalled', () => { window.__installAngebot = null; window.__installiertJetzt = true; Spiel.meldung('Wunderstube ist installiert', 3000); });
+  function installBereich(neu) {
+    const ua = navigator.userAgent || '';
+    const ios = /iPhone|iPad|iPod/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+    const installiert = (window.matchMedia && matchMedia('(display-mode: standalone)').matches) || navigator.standalone === true;
+    const p = t => $('p', { class: 'hinweis-klein', text: t });
+    let inhalt;
+    if (installiert) inhalt = [p('Das Spiel läuft bereits als installierte App.')];
+    else if (window.__installiertJetzt) inhalt = [p('Installiert – du findest die Wunderstube jetzt auf dem Startbildschirm bzw. Desktop.')];
+    else if (location.protocol === 'file:') inhalt = [p(`Installieren geht nur über die Internetadresse: ${SPIEL_URL}`)];
+    else if (window.__installAngebot) inhalt = [
+      p('Legt die Wunderstube als App auf den Startbildschirm bzw. den Desktop. Sie startet dann ohne Browserleiste und läuft auch offline.'),
+      $('button', { class: 'haupt', text: '⤓ Wunderstube installieren', onclick: async () => {
+        const a = window.__installAngebot; if (!a) return neu();
+        a.prompt(); try { const w = await a.userChoice; if (w && w.outcome === 'accepted') window.__installiertJetzt = true; } catch (e) { /* egal */ }
+        window.__installAngebot = null; neu();
+      } })];
+    else if (ios) inhalt = [
+      p('Auf iPhone und iPad in Safari:'),
+      $('ol', { class: 'anleitung' },
+        $('li', { text: 'Unten (iPad: oben) auf das Teilen-Symbol tippen: das Quadrat mit dem Pfeil nach oben.' }),
+        $('li', { text: '„Zum Home-Bildschirm“ wählen (eventuell erst nach unten scrollen).' }),
+        $('li', { text: 'Oben rechts „Hinzufügen“ tippen.' }))];
+    else inhalt = [
+      p('Dein Browser bietet die Installation gerade nicht direkt an. So geht es von Hand:'),
+      $('ul', { class: 'anleitung' },
+        $('li', { text: 'Chrome / Edge am PC: rechts in der Adressleiste das Symbol „Installieren“ anklicken, oder Menü ⋮ → „Streamen, speichern und teilen“ → „Seite als App installieren“ (Edge: „Apps“ → „Diese Website als App installieren“).' }),
+        $('li', { text: 'Chrome auf Android: Menü ⋮ → „Zum Startbildschirm hinzufügen“ → „Installieren“.' }),
+        $('li', { text: 'Safari am Mac: Menü „Ablage“ → „Zum Dock hinzufügen“.' }),
+        $('li', { text: 'Firefox am PC kann keine Apps installieren – bitte Chrome oder Edge nehmen.' }))];
+    const teilen = $('button', { text: '🔗 Link für Tester teilen', onclick: async () => {
+      const daten = { title: 'Wunderstube', text: 'Alte Geschichten und kleine Spiele – zum Ausprobieren:', url: SPIEL_URL };
+      try { if (navigator.share) return await navigator.share(daten); } catch (e) { if (e && e.name === 'AbortError') return; }
+      try { await navigator.clipboard.writeText(SPIEL_URL); Spiel.meldung('Link kopiert', 2500); }
+      catch (e) { Spiel.meldung(SPIEL_URL, 6000); }
+    } });
+    return $('div', { class: 'sync' }, inhalt, teilen);
   }
 
   // ---------- Über das Spiel ----------
