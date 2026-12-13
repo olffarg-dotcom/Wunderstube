@@ -9,7 +9,7 @@
     tippPreis: [2, 4],     // † Perlen für Tipp Stufe 1 / Stufe 2
     perlenProExtraStern: 2, // † Zusatzperlen je Stern über 1
     // Reisepunkte (konzept-v0.1 Abschn. 8): Energie, lädt sich auf; der erste Start eines Story-Levels kostet sie.
-    rpMax: 10,             // † Maximum durch Aufladen
+    rpMax: 10,             // † (Grundwert; Ausdauer erhöht ihn) Maximum durch Aufladen
     rpMinuten: 30,         // † +1 Reisepunkt je 30 Minuten (nur bis zum Maximum)
     rpLevel: 1,            // † Kosten für den ersten Start eines Story-Levels (Wiederholen frei)
     rpTagZeitvertreib: 10  // † höchstens so viele Reisepunkte am Tag aus dem Zeitvertreib
@@ -86,17 +86,21 @@
     try { const s = JSON.parse(localStorage.getItem(SPEICHER)); if (s && s.version === 1) return s; } catch (e) { /* neu */ }
     return { version: 1, perlen: REGELN.startPerlen, ep: 0, sterne: {}, ruhig: false };
   }
+  // Avatar-Eigenschaften (konzept-v0.1 Abschn. 7, Stufen 0–3 †): stand.avatar.eig = { scharfsinn, beobachtung, geschick, ueberzeugung, wissen, ausdauer }
+  const eig = k => ((stand.avatar && stand.avatar.eig) || {})[k] || 0;
+  const rpMax = () => REGELN.rpMax + eig('ausdauer');               // Ausdauer: +1 Reisepunkt-Maximum je Stufe
+  const tippPreis = i => Math.max(0, REGELN.tippPreis[i] - (i === 0 ? eig('wissen') : 0)); // Wissen: Hinweis günstiger
   // Reisepunkte: Aufladen nachrechnen (nur bis rpMax; Gewinne aus dem Zeitvertreib dürfen darüber liegen).
   function reisepunkte() {
     const jetzt = Date.now(), takt = REGELN.rpMinuten * 60000;
-    if (stand.rp == null) { stand.rp = REGELN.rpMax; stand.rpZeit = jetzt; stand.bezahlt = stand.bezahlt || {}; }
-    if (stand.rp >= REGELN.rpMax) stand.rpZeit = jetzt;
+    if (stand.rp == null) { stand.rp = rpMax(); stand.rpZeit = jetzt; stand.bezahlt = stand.bezahlt || {}; }
+    if (stand.rp >= rpMax()) stand.rpZeit = jetzt;
     else {
       const n = Math.floor((jetzt - stand.rpZeit) / takt);
-      if (n > 0) { stand.rp = Math.min(REGELN.rpMax, stand.rp + n); stand.rpZeit += n * takt; if (stand.rp >= REGELN.rpMax) stand.rpZeit = jetzt; }
+      if (n > 0) { stand.rp = Math.min(rpMax(), stand.rp + n); stand.rpZeit += n * takt; if (stand.rp >= rpMax()) stand.rpZeit = jetzt; }
     }
-    const naechster = stand.rp >= REGELN.rpMax ? null : Math.max(0, stand.rpZeit + takt - jetzt);
-    return { rp: stand.rp, max: REGELN.rpMax, naechster };
+    const naechster = stand.rp >= rpMax() ? null : Math.max(0, stand.rpZeit + takt - jetzt);
+    return { rp: stand.rp, max: rpMax(), naechster };
   }
   const heute = () => new Date().toLocaleDateString('sv'); // lokales Datum JJJJ-MM-TT
   // Gutschrift aus dem Zeitvertreib; Reisepunkte mit Tagesgrenze. Gibt die tatsächlich gutgeschriebenen Werte zurück.
@@ -190,7 +194,7 @@
     zeige($('div', { class: 'schirm uebersicht' },
       $('div', { class: 'kopfzeile' },
         $('button', { 'aria-label': 'Zur Startseite', text: '←', onclick: () => window.Menue ? Menue.start() : null }),
-        $('span'),
+        window.Weltkarte ? $('button', { class: 'karte-knopf', text: '🗺 Karte', onclick: () => Weltkarte.zeigen(uebersicht) }) : $('span'),
         $('button', { 'aria-label': 'Einstellungen', class: 'zahnrad', text: '⚙', onclick: einst })),
       $('h1', { text: 'Zwanzigtausend Meilen unter dem Meer' }),
       $('p', { class: 'unter', text: 'nach Jules Verne' }),
@@ -271,6 +275,7 @@
       this.baueSchirm();
       this.takt = setInterval(() => this.tick(), 250);
       this.schritt();
+      if (!stand.leisteErklaert) { stand.leisteErklaert = true; speichern(); this.leisteErklaeren(); }
     }
     baueSchirm() {
       this.elFassung = $('div', { class: 'fassung', 'aria-label': 'Fassungspunkte' });
@@ -313,7 +318,7 @@
         ruhig: lauf.ruhig, mischen, $, meldung, bild: lauf.lv.bild,
         bonus: !!lauf.aktSchritt.bonus,
         get pausiert() { return lauf.pausiert || lauf.vorbei; },
-        boni: (stand.boni || {}), // Avatar-Eigenschaften folgen später
+        boni: { scharfsinn: eig('scharfsinn'), beobachtung: eig('beobachtung'), geschick: eig('geschick'), ueberzeugung: eig('ueberzeugung'), wissen: eig('wissen') },
         fehler(text) { lauf.fehlerMachen(text); },
         sternVerlust(grund) { if (!lauf.verluste.has(grund)) { lauf.verluste.add(grund); meldung(grund + ' – 3 Sterne nicht mehr möglich'); } },
         setzeZuege(n) { lauf.zuege = n; lauf.zuegeUeber = lauf.zuglimit != null && n > lauf.zuglimit; lauf.anzeigen(); },
@@ -332,17 +337,24 @@
       this.anzeigen();
     }
     anzeigen() {
-      const sz = this.lv.sternzeit, teile = [];
+      const sz = this.lv.sternzeit ? Math.round(this.lv.sternzeit * (1 + 0.1 * eig('geschick'))) : 0, teile = []; // Geschick: +10 % Sternzeit je Stufe
       if (sz && !this.ruhig) { teile.push(`⏱ ${zeit(this.zeitGesamt)} / ${zeit(sz)}`); if (this.zeitGesamt > sz) this.zeitUeber = true; }
       else teile.push(`⏱ ${zeit(this.zeitGesamt)}`);
       if (this.zuglimit != null) teile.push(`Züge ${this.zuege}/${this.zuglimit}`);
       if (this.lv.schritte.length > 1) teile.push(`Teil ${this.schrittNr + 1}/${this.lv.schritte.length}`);
       this.elAnzeige.textContent = teile.join(' · ');
-      this.elTipp.disabled = stand.perlen < REGELN.tippPreis[0] || !!this.aktSchritt.bonus || !!this.aktSchritt.keinTipp;
+      this.elTipp.disabled = stand.perlen < tippPreis(0) || !!this.aktSchritt.bonus || !!this.aktSchritt.keinTipp;
     }
     fehlerMachen(text) {
       if (this.vorbei) return;
       if (this.aktSchritt.bonus) { if (text) meldung(text); return; } // Bonusschritte kosten keine Fassung
+      // Avatar: Scharfsinn (Logikrätsel) bzw. Überzeugungskraft (Wortduell) nehmen den ersten Fehler des Levels zurück
+      const m = this.aktSchritt.mechanik, gabe = m === 'ueberzeugen' ? 'ueberzeugung' : (/^(brett|wahl|kurs|weichenkurs|zahlenrad|sortierenC|leiste|bahnenplan)/.test(m) ? 'scharfsinn' : null);
+      if (gabe && eig(gabe) && !this.gabeGenutzt) {
+        this.gabeGenutzt = true;
+        meldung(`${gabe === 'scharfsinn' ? '✦ Scharfsinn' : '✦ Überzeugungskraft'}: ${text ? text + ' – ' : ''}dieser Fehler zählt nicht`, 2600);
+        return;
+      }
       this.fehler++; this.fassung--; this.zeichneFassung();
       vibrieren(80);
       if (window.Klang) Klang.ereignis('fehler');
@@ -397,6 +409,18 @@
           knoepfe.map(([t, f, haupt]) => $('button', { class: haupt ? 'haupt' : '', text: t, onclick: () => { o.remove(); f(); } }))));
       this.el.append(o); return o;
     }
+    leisteErklaeren() { // Einführung beim ersten Rätsel: was die Leiste oben bedeutet
+      this.pausiert = true;
+      const z = (sym, t) => $('div', { class: 'erkl-zeile' }, $('span', { class: 'erkl-sym', text: sym }), $('span', { text: t }));
+      const kompass = $('span', { class: 'erkl-sym' }); kompass.innerHTML = KOMPASS;
+      this.overlay('So funktioniert ein Rätsel', [
+        $('div', { class: 'erkl-zeile' }, kompass, $('span', { text: 'Fassung: Jeder Fehler kostet eine Kompassrose. Sind alle weg, beginnt das Level neu – ohne Kosten.' })),
+        z('⏱', 'Sternzeit: Wer fehlerfrei und in der Zeit löst, bekommt 3 Sterne. Ohne Zeitdruck spielen: Einstellungen → Ruhige Fahrt.'),
+        z('📜', 'Szene nachlesen: Alles, was du zum Lösen brauchst, steht in der Szene. Die Uhr steht beim Lesen.'),
+        z('💡', 'Tipp: kostet Perlen. Mit Tipp sind höchstens 2 Sterne möglich.'),
+        z('⏸', 'Pause: anhalten, neu beginnen, Musik und Töne schalten.')
+      ], [['Los geht’s', () => { this.pausiert = false; }, true]]);
+    }
     nachlesen() { // Szene nachlesen; die Uhr steht so lange
       if (this.vorbei) return;
       this.pausiert = true;
@@ -428,13 +452,13 @@
       const kann2 = this.mech.tipp2 && this.mech.kannTipp2 !== false;
       const o = this.overlay('Tipp', [
         $('p', { text: `Du hast ${stand.perlen} Perlen. Mit Tipp sind höchstens 2 Sterne möglich.` }),
-        $('button', { text: `Hinweis – ${REGELN.tippPreis[0]} Perlen`, disabled: stand.perlen < REGELN.tippPreis[0],
+        $('button', { text: `Hinweis – ${tippPreis(0)} Perlen`, disabled: stand.perlen < tippPreis(0),
           onclick: () => { o.remove(); this.zahlen(0); this.overlay('Hinweis', [$('p', { text: hinweis })], [['Weiter', () => { this.pausiert = false; }, true]]); } }),
-        $('button', { text: `Einen Schritt lösen – ${REGELN.tippPreis[1]} Perlen`, disabled: !kann2 || stand.perlen < REGELN.tippPreis[1],
+        $('button', { text: `Einen Schritt lösen – ${tippPreis(1)} Perlen`, disabled: !kann2 || stand.perlen < tippPreis(1),
           onclick: () => { o.remove(); this.zahlen(1); this.pausiert = false; this.mech.tipp2(); } })
       ], [['Abbrechen', () => { this.pausiert = false; }]]);
     }
-    zahlen(stufe) { stand.perlen -= REGELN.tippPreis[stufe]; this.tippGenutzt = true; speichern(); this.anzeigen(); }
+    zahlen(stufe) { stand.perlen -= tippPreis(stufe); this.tippGenutzt = true; speichern(); this.anzeigen(); }
     beenden() { this.vorbei = true; clearInterval(this.takt); this.mech && this.mech.stopp && this.mech.stopp(); }
   }
 
