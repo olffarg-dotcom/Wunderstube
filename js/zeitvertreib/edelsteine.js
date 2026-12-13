@@ -36,7 +36,7 @@
         const gr = EK.goldRest(z);
         kopf.replaceChildren(...z.ziele.map(o => $('span', { class: 'wd-ziel' + (o.n <= 0 ? ' fertig' : ''), style: `--f:${STEINE[o.farbe][0]}` },
           $('b', { text: STEINE[o.farbe][1] }), ` ${Math.max(0, o.n)}`)),
-          ...(L.funde ? [$('span', { class: 'wd-ziel' + (z.fundeRest <= 0 ? ' fertig' : '') }, '🧰 ', String(Math.max(0, z.fundeRest)))] : []),
+          ...(L.funde ? [$('span', { class: 'wd-ziel' + (z.fundeRest <= 0 ? ' fertig' : '') }, (() => { const e = $('span', { class: 'wd-mini' }); e.innerHTML = WS_SYMBOL.svg('truhe'); return e; })(), ' ' + Math.max(0, z.fundeRest))] : []),
           ...(L.gold && L.gold.length ? [$('span', { class: 'wd-ziel' + (gr <= 0 ? ' fertig' : '') }, '▦ ', String(gr))] : []));
         brett.replaceChildren();
         for (let y = 0; y < ZE; y++) for (let x = 0; x < SP; x++) {
@@ -45,7 +45,7 @@
           if (s) {
             const el = $('span', { class: 'wd-stein' + (inK ? ' aktiv' : '') + (s.kruste ? ' kruste k' + s.kruste : '') + (s.f === EK.FUND ? ' fund' : '') + (s.f === EK.JOKER ? ' joker' : '') });
             if (s.f >= 0) { el.style.background = STEINE[s.f][0]; el.textContent = STEINE[s.f][1]; }
-            else el.textContent = s.f === EK.JOKER ? '✧' : '🧰';
+            else el.innerHTML = WS_SYMBOL.svg(s.f === EK.JOKER ? 'funke' : 'truhe');
             zelle.append(el);
           }
           brett.append(zelle);
@@ -78,7 +78,7 @@
         if (vorbei) return;
         const r = EK.loesen(z, k); kette = [];
         if (r.funke) ctx.meldung('✧ Funkenstein!', 1000);
-        else if (r.eingesammelt) ctx.meldung('🧰 Truhe eingesammelt', 900);
+        else if (r.eingesammelt) ctx.meldung('Truhe eingesammelt', 900);
         zeichnen();
         if (EK.geschafft(z)) {
           vorbei = true;

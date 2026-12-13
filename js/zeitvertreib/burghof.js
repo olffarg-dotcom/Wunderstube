@@ -33,12 +33,12 @@
         ctx.anzeige(`Züge ${zuege} / ${L.min}`);
         ctx.rueck(zurueck, verlauf.length > 0);
         hof.replaceChildren(
-          ...L.mauern.map(([x, y]) => $('div', { class: 'bh-mauer', style: `left:${x / N * 100}%;top:${y / N * 100}%;width:${100 / N}%;height:${100 / N}%`, text: '⛲' })),
+          ...L.mauern.map(([x, y]) => $('div', { class: 'bh-mauer', style: `left:${x / N * 100}%;top:${y / N * 100}%;width:${100 / N}%;height:${100 / N}%`, }, (() => { const e = $('span'); e.innerHTML = WS_SYMBOL.svg('brunnen'); return e; })())),
           ...wagen.map((w, i) => {
             const el = $('div', { class: 'bh-wagen' + (i === 0 ? ' kutsche' : '') + (w.h ? ' quer' : ' laengs'),
               'aria-label': i === 0 ? 'Kutsche' : `Wagen ${i}`,
               style: `left:${w.x / N * 100}%;top:${w.y / N * 100}%;width:${(w.h ? w.l : 1) / N * 100}%;height:${(w.h ? 1 : w.l) / N * 100}%;${i ? `--f:${FARBEN[i % FARBEN.length]}` : ''}` },
-              $('span', { text: i === 0 ? '👑' : '' }));
+              (() => { const e = $('span'); if (i === 0) e.innerHTML = WS_SYMBOL.svg('goldschmied'); return e; })());
             ziehbar(el, i); return el;
           }));
       }
