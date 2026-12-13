@@ -353,3 +353,5 @@ a.link { color: var(--gold); }
 .hb-knoepfe .hb-klein { font-size: .9rem; }
 .hoerbuch.kapitelkarte .hb-titel { font-size: 1.5rem; text-align: center; font-family: Georgia, serif; }
 .hoerbuch.kapitelkarte .hb-text { text-align: center; }
+.anleitung { margin: 4px 0 6px; padding-left: 22px; font-size: .9rem; line-height: 1.4; }
+.anleitung li { margin: 3px 0; }
