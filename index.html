@@ -9,6 +9,8 @@
 try { var e = JSON.parse(localStorage.getItem('geschichten-spiel.einst.v1')) || {}, t = e.thema || 'system';
   document.documentElement.dataset.thema = (t === 'dunkel' || (t === 'system' && matchMedia('(prefers-color-scheme: dark)').matches)) ? 'dunkel' : 'hell';
   document.documentElement.dataset.schrift = e.schrift || 'normal'; } catch (x) {}
+/* Installations-Angebot des Browsers früh auffangen (Einstellungen → App installieren) */
+window.addEventListener('beforeinstallprompt', function (ev) { ev.preventDefault(); window.__installAngebot = ev; });
 window.SPIEL_VERSION = '2026-12-13';</script>
 <link rel="stylesheet" href="css/spiel.css">
 <link rel="stylesheet" href="css/zeitvertreib.css">
