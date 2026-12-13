@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Ein Apparat für zwei",
  "buch": "Bd. 2, Kap. 16 (dritter Teil)",
- "bild": "bilder/kap12/k12_05_ein-apparat-fuer-zwei.svg",
+ "bild": "bilder/kap12/k12_05_ein-apparat-fuer-zwei.webp",
  "szene": "Am 27. März sind sechs Meter geschafft, vier bleiben, achtundvierzig Stunden Arbeit. Die Luft im Nautilus lässt sich nicht mehr erneuern. Um drei Uhr nachmittags liegt Arronax kraftlos da. Conseil weicht nicht von seiner Seite: „Könnte ich doch aufhören zu atmen, um meinem Herrn mehr Luft zu lassen!“ Draußen bei der Arbeit kann man wenigstens atmen. Doch niemand bleibt länger als seine Zeit: Bei der Ablösung gibt jeder dem Keuchenden den lebenspendenden Ranzen ab. Nemo geht mit dem Beispiel voran.",
  "sternzeit": null,
  "schritte": [
@@ -65,5 +65,6 @@
  "logbuch": {
   "titel": "Kohlensäure",
   "text": "Alter Name für Kohlendioxid, das Gas, das wir ausatmen. Ohne frische Luft sammelt es sich im Nautilus an; der Sauerstoff hilft dann wenig."
- }
+ },
+ "bildLoesung": "bilder/kap12/k12_05b_conseil-wacht.webp"
 }

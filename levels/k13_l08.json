@@ -5,7 +5,7 @@
  "level": 8,
  "titel": "Die Frage",
  "buch": "Bd. 2, Kap. 19 (zweiter Teil)",
- "bild": "bilder/kap13/k13_08_die-frage.svg",
+ "bild": "bilder/kap13/k13_08_die-frage.webp",
  "szene": "Arronax hört Nemo in seinem Zimmer auf und ab gehen. Er klopft, keine Antwort; er klopft noch einmal und tritt ein. Nemo sitzt über seinem Arbeitstisch und fährt auf.",
  "sternzeit": null,
  "schritte": [
@@ -99,5 +99,6 @@
  "logbuch": {
   "titel": "Nemos Manuskript",
   "text": "Nemos Studien über das Meer in mehreren Sprachen, mit seiner Lebensgeschichte. Wer an Bord alle überlebt, soll es in einem unversenkbaren Gerät dem Meer übergeben."
- }
+ },
+ "bildLoesung": "bilder/kap13/k13_08b_das-manuskript.webp"
 }

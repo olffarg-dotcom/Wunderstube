@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Die Seekühe",
  "buch": "Bd. 2, Kap. 17 (Schluss)",
- "bild": "bilder/kap13/k13_04_die-seekuehe.svg",
+ "bild": "bilder/kap13/k13_04_die-seekuehe.webp",
  "szene": "Am 12. April kommt der Nautilus an der Mündung des Maroni vorbei. Dort leben Trupps von Seekühen, Manati, sechs bis sieben Meter groß und an die viertausend Kilogramm schwer: schöne, friedliche, harmlose Tiere, wie der Dugong aus der Ordnung der Sirenen. Arronax erklärt den Freunden, welche wichtige Rolle die Natur ihnen gegeben hat.",
  "sternzeit": null,
  "schritte": [
@@ -83,5 +83,6 @@
  "logbuch": {
   "titel": "Manati",
   "text": "Seekuh der warmen amerikanischen Küsten, wie der Dugong ein Pflanzenfresser aus der Ordnung der Sirenen."
- }
+ },
+ "bildLoesung": "bilder/kap13/k13_04b_der-schiffshalter.webp"
 }

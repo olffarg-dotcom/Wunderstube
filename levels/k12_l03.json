@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Zwei Arten zu sterben",
  "buch": "Bd. 2, Kap. 16 (erster Teil)",
- "bild": "bilder/kap12/k12_03_zwei-arten-zu-sterben.svg",
+ "bild": "bilder/kap12/k12_03_zwei-arten-zu-sterben.webp",
  "szene": "Ned schlägt mit der Faust auf den Tisch. Nemo kreuzt die Arme und spricht ruhig, wie ein Professor der Mathematik: „In unserer Lage gibt es zwei Arten zu sterben: das Erdrücken und das Ersticken.“ Die Behälter reichen nur noch für achtundvierzig Stunden; seit sechsunddreißig Stunden ist der Nautilus unter Wasser. Nemo lässt ihn auf den Eisboden sinken, dreihundertfünfzig Meter tief. Die Lote zeigen: Die Seitenwände sind über fünfzehn Meter dick, unter dem Nautilus sind es zehn. Ned bietet an: „Ich führe die Hacke so gut wie die Harpune.“",
  "sternzeit": 45,
  "schritte": [
@@ -85,5 +85,6 @@
  "logbuch": {
   "titel": "Rouquayrol-Apparat",
   "text": "Der Luftbehälter, den die Taucher auf dem Rücken tragen. Gefüllt aus den Behältern des Nautilus, gibt er den Arbeitern reine Luft."
- }
+ },
+ "bildLoesung": "bilder/kap12/k12_03b_die-grube.webp"
 }

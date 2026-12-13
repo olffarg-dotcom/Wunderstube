@@ -5,7 +5,7 @@
  "level": 7,
  "titel": "Darunter her",
  "buch": "Bd. 2, Kap. 13 (Schluss)",
- "bild": "bilder/kap11/k11_07_darunter-her.svg",
+ "bild": "bilder/kap11/k11_07_darunter-her.webp",
  "szene": "„Wir stecken fest“, sagt Arronax. „Sie sehen nur Hindernisse!“, erwidert Nemo. „Der Nautilus wird sich nicht nur befreien, er wird weiter dringen: nach dem Südpol.“ – „Dann sprengen wir die Eisdecke oder fahren darüber hinaus!“, spottet Arronax. „Nicht darüber“, sagt Nemo ruhig, „aber darunter her.“ Damit Arronax ihm keine Verwegenheit vorwirft, legt Nemo zuerst alle Einwände vor.",
  "sternzeit": null,
  "schritte": [
@@ -94,5 +94,6 @@
  "logbuch": {
   "titel": "Eisberg",
   "text": "Schwimmender Eisberg: Der größere Teil liegt unter Wasser. Nemo rechnet mit einem Teil darüber und drei Teilen darunter."
- }
+ },
+ "bildLoesung": "bilder/kap11/k11_07b_das-freie-meer.webp"
 }

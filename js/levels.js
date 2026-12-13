@@ -9926,6 +9926,7 @@ window.LEVELS = [
    "titel": "Negativ",
    "text": "Bei der alten Photographie das erste Bild mit vertauschtem Hell und Dunkel; davon wird das „Positiv“ abgezogen."
   },
+  "bildLoesung": "bilder/kap11/k11_03b_das-positiv.webp",
   "datei": "k11_l03.json"
  },
  {
@@ -9935,7 +9936,7 @@ window.LEVELS = [
   "level": 4,
   "titel": "Wie viele Mann?",
   "buch": "Bd. 2, Kap. 12 (erster Teil)",
-  "bild": "bilder/kap11/k11_04_wie-viele-mann.svg",
+  "bild": "bilder/kap11/k11_04_wie-viele-mann.webp",
   "szene": "Der Nautilus fährt weiter nach Süden. Will Nemo etwa zum Pol? Ned spricht kaum noch; wenn er Nemo trifft, funkeln seine Augen. Am 14. März kommt er mit Conseil zu Arronax: „Wie viele Mann sind an Bord?“ Zum Steuern genügen wohl zehn, meint Arronax. Aber vielleicht ist der Nautilus eine Zuflucht für alle, die mit der Erde gebrochen haben. „Mein Herr könnte es ausrechnen“, sagt Conseil, „aus der Luft, die der Nautilus fasst.“",
   "sternzeit": null,
   "schritte": [
@@ -9977,6 +9978,7 @@ window.LEVELS = [
    "titel": "Tonne",
    "text": "Hier ein Raummaß: Eine Tonne fasst tausend Liter. Der Nautilus fasst fünfzehnhundert Tonnen."
   },
+  "bildLoesung": "bilder/kap11/k11_04b_ned-geht.webp",
   "datei": "k11_l04.json"
  },
  {
@@ -9986,7 +9988,7 @@ window.LEVELS = [
   "level": 5,
   "titel": "Die Südwale",
   "buch": "Bd. 2, Kap. 12 (zweiter Teil)",
-  "bild": "bilder/kap11/k11_05_die-suedwale.svg",
+  "bild": "bilder/kap11/k11_05_die-suedwale.webp",
   "szene": "Gegen elf Uhr gerät der Nautilus an der Oberfläche unter einen Trupp Wale. Ned erinnert sich an seine Tage als Harpunier. „Sind die hier ebenso groß wie im Norden?“ Er erzählt von Pottfischen, die man für Inseln hält, und vom Wal mit der Harpune aus der Beringstraße, den er bei Grönland fand. Dann eilt er zu Nemo und bittet um eine Jagd, „sei’s auch nur, um mein Handwerk nicht zu vergessen“.",
   "sternzeit": null,
   "schritte": [
@@ -10112,6 +10114,7 @@ window.LEVELS = [
    "titel": "Pottfisch",
    "text": "Alter Name des Pottwals: bis fünfundzwanzig Meter lang, der riesige Kopf ein Drittel des Körpers, kräftige Zähne. Im Kopf trägt er das kostbare Walrat."
   },
+  "bildLoesung": "bilder/kap11/k11_05b_die-wale-in-ruhe.webp",
   "datei": "k11_l05.json"
  },
  {
@@ -10121,7 +10124,7 @@ window.LEVELS = [
   "level": 6,
   "titel": "Ins Packeis",
   "buch": "Bd. 2, Kap. 13 (erster Teil)",
-  "bild": "bilder/kap11/k11_06_ins-packeis.svg",
+  "bild": "bilder/kap11/k11_06_ins-packeis.webp",
   "szene": "Am 14. März zeigt sich unter dem 55. Breitengrad das erste Treibeis. Ein blendend weißer Streifen am Himmel kündigt eine Eisbank an. Die Blöcke werden größer: manche mit grünen Adern, andere wie riesige Amethyste, auf denen Tausende Polarvögel nisten. Nemo steht oft auf der Plattform, schweigend; dann übernimmt er selbst das Manöver. Am 16. März um acht Uhr früh kreuzt der Nautilus den südlichen Polarkreis. „Wohin fährt er denn?“ – „Vorwärts“, sagt Conseil.",
   "sternzeit": null,
   "schritte": [
@@ -10286,6 +10289,7 @@ window.LEVELS = [
    "titel": "Südlicher Polarkreis",
    "text": "Breitenkreis bei etwa 66,5° südlicher Breite; südlich davon geht die Sonne im Winter tagelang nicht auf."
   },
+  "bildLoesung": "bilder/kap11/k11_06b_die-eisdecke.webp",
   "datei": "k11_l06.json"
  },
  {
@@ -10295,7 +10299,7 @@ window.LEVELS = [
   "level": 7,
   "titel": "Darunter her",
   "buch": "Bd. 2, Kap. 13 (Schluss)",
-  "bild": "bilder/kap11/k11_07_darunter-her.svg",
+  "bild": "bilder/kap11/k11_07_darunter-her.webp",
   "szene": "„Wir stecken fest“, sagt Arronax. „Sie sehen nur Hindernisse!“, erwidert Nemo. „Der Nautilus wird sich nicht nur befreien, er wird weiter dringen: nach dem Südpol.“ – „Dann sprengen wir die Eisdecke oder fahren darüber hinaus!“, spottet Arronax. „Nicht darüber“, sagt Nemo ruhig, „aber darunter her.“ Damit Arronax ihm keine Verwegenheit vorwirft, legt Nemo zuerst alle Einwände vor.",
   "sternzeit": null,
   "schritte": [
@@ -10385,6 +10389,7 @@ window.LEVELS = [
    "titel": "Eisberg",
    "text": "Schwimmender Eisberg: Der größere Teil liegt unter Wasser. Nemo rechnet mit einem Teil darüber und drei Teilen darunter."
   },
+  "bildLoesung": "bilder/kap11/k11_07b_das-freie-meer.webp",
   "datei": "k11_l07.json"
  },
  {
@@ -10394,7 +10399,7 @@ window.LEVELS = [
   "level": 8,
   "titel": "Das Land am Pol",
   "buch": "Bd. 2, Kap. 14 (erster Teil)",
-  "bild": "bilder/kap11/k11_08_das-land-am-pol.svg",
+  "bild": "bilder/kap11/k11_08_das-land-am-pol.webp",
   "szene": "Drei Grad über Null, beinahe Frühling. „Sind wir am Pol?“ – „Ich weiß es nicht. Zu Mittag nehmen wir die Höhe.“ Vor einer Insel hält der Nautilus; das Boot bringt Nemo, Arronax, Conseil und zwei Matrosen an Land. Ned bleibt an Bord. „Ihnen gehört die Ehre, zuerst dieses Land zu betreten“, sagt Arronax. Nemo springt auf den Sand, steigt auf einen Felsen und steht fünf Minuten mit gekreuzten Armen, stumm. Der Boden ist rötlicher Tuff, voller Lava und Schlacke. Mittags bleibt die Sonne hinter Nebel: „Auf morgen.“ Am nächsten Tag geht Arronax mit Conseil die Küste entlang.",
   "sternzeit": 40,
   "schritte": [
@@ -10463,6 +10468,7 @@ window.LEVELS = [
    "titel": "Pinguinei",
    "text": "Arronax findet ein riesiges Pinguinei, isabellfarben, mit Zeichen wie Hieroglyphen. Conseil trägt es wie chinesisches Porzellan an Bord; es kommt in einen Glaskasten des Museums."
   },
+  "bildLoesung": "bilder/kap11/k11_08b_die-walrosse.webp",
   "datei": "k11_l08.json"
  },
  {
@@ -10472,7 +10478,7 @@ window.LEVELS = [
   "level": 9,
   "titel": "Zwölf Uhr",
   "buch": "Bd. 2, Kap. 14 (Schluss)",
-  "bild": "bilder/kap11/k11_09_zwoelf-uhr.svg",
+  "bild": "bilder/kap11/k11_09_zwoelf-uhr.webp",
   "szene": "Am 21. März klart es auf. Nemo steigt mit Chronometer, Fernrohr und Barometer auf einen fünfhundert Meter hohen Gipfel aus Porphyr und Basalt, so leicht, dass ein Gämsenjäger ihn beneiden würde. Im Norden steht die Sonne wie eine Feuerkugel, der Horizont schneidet sie schon an. „Wenn die Sonnenscheibe am 21. März um zwölf Uhr genau vom Horizont halbiert wird, bin ich am Südpol.“ Arronax hält das Chronometer mit klopfendem Herzen. „Zwölf Uhr!“ – „Der Südpol“, sagt Nemo ernst und lässt ihn durchs Fernrohr sehen. Dann zählt er auf, wer vor ihm am weitesten kam.",
   "sternzeit": null,
   "schritte": [
@@ -10574,6 +10580,7 @@ window.LEVELS = [
    "titel": "Äquinoktium",
    "text": "Tagundnachtgleiche um den 21. März und 23. September. Am Südpol geht die Sonne im März für ein halbes Jahr unter und im September wieder auf."
   },
+  "bildLoesung": "bilder/kap11/k11_09b_die-schwarze-flagge.webp",
   "datei": "k11_l09.json"
  },
  {
@@ -10583,7 +10590,7 @@ window.LEVELS = [
   "level": 1,
   "titel": "Ein Unfall",
   "buch": "Bd. 2, Kap. 15 (erster Teil)",
-  "bild": "bilder/kap12/k12_01_ein-unfall.svg",
+  "bild": "bilder/kap12/k12_01_ein-unfall.webp",
   "szene": "Am 22. März um sechs Uhr früh beginnt die Abfahrt. Zwölf Grad unter Null, das Südkreuz strahlt im Zenit, das Meer beginnt zu gefrieren. Der Nautilus taucht auf tausend Fuß und fährt nach Norden, unter die Eisdecke. Um drei Uhr nachts wird Arronax durch einen heftigen Stoß aus dem Bett geschleudert. Im Salon sind die Möbel umgestürzt. Die Bilder der rechten Wand liegen fest an der Tapete, die der linken stehen unten einen Fuß ab: Der Nautilus liegt auf der rechten Seite, unbeweglich. Das Manometer zeigt dreihundertsechzig Meter. Nach zwanzig Minuten kommt Nemo. „Ein Zwischenfall, Kapitän?“ – „Nein. Diesmal ein Unfall.“",
   "sternzeit": null,
   "schritte": [
@@ -10680,6 +10687,7 @@ window.LEVELS = [
    "titel": "Schwerpunkt",
    "text": "Der Punkt, um den sich ein Körper im Gleichgewicht hält. Wird ein Eisberg unten weggeschmolzen, wandert sein Schwerpunkt, und er kippt."
   },
+  "bildLoesung": "bilder/kap12/k12_01b_der-umgestuerzte-berg.webp",
   "datei": "k12_l01.json"
  },
  {
@@ -10689,7 +10697,7 @@ window.LEVELS = [
   "level": 2,
   "titel": "Der Eistunnel",
   "buch": "Bd. 2, Kap. 15 (Schluss)",
-  "bild": "bilder/kap12/k12_02_der-eistunnel.svg",
+  "bild": "bilder/kap12/k12_02_der-eistunnel.webp",
   "szene": "Die Läden öffnen sich. Der Nautilus schwimmt frei, doch zehn Meter zu beiden Seiten ragt eine glänzende Eiswand. Das Licht der Leuchte bricht sich im Eis wie in einer Mine von Edelsteinen, Saphir und Smaragd. „Wie herrlich!“, ruft Conseil. „Prachtvoll“, gibt Ned zu, „ich bin entrüstet, dass ich nicht nein sagen kann.“ Dann nimmt der Nautilus Fahrt auf, und Conseil hält sich die Augen zu: „Schaue nicht, mein Herr!“ Die Eiswände blitzen wie eine Scheide von Blitzen.",
   "sternzeit": null,
   "schritte": [
@@ -10806,6 +10814,7 @@ window.LEVELS = [
    "titel": "Saphir und Smaragd",
    "text": "Edelsteine: Der Saphir leuchtet blau, der Smaragd grün. So schimmern die Eiswände im Licht der Leuchte."
   },
+  "bildLoesung": "bilder/kap12/k12_02b_der-kerker.webp",
   "datei": "k12_l02.json"
  },
  {
@@ -10815,7 +10824,7 @@ window.LEVELS = [
   "level": 3,
   "titel": "Zwei Arten zu sterben",
   "buch": "Bd. 2, Kap. 16 (erster Teil)",
-  "bild": "bilder/kap12/k12_03_zwei-arten-zu-sterben.svg",
+  "bild": "bilder/kap12/k12_03_zwei-arten-zu-sterben.webp",
   "szene": "Ned schlägt mit der Faust auf den Tisch. Nemo kreuzt die Arme und spricht ruhig, wie ein Professor der Mathematik: „In unserer Lage gibt es zwei Arten zu sterben: das Erdrücken und das Ersticken.“ Die Behälter reichen nur noch für achtundvierzig Stunden; seit sechsunddreißig Stunden ist der Nautilus unter Wasser. Nemo lässt ihn auf den Eisboden sinken, dreihundertfünfzig Meter tief. Die Lote zeigen: Die Seitenwände sind über fünfzehn Meter dick, unter dem Nautilus sind es zehn. Ned bietet an: „Ich führe die Hacke so gut wie die Harpune.“",
   "sternzeit": 45,
   "schritte": [
@@ -10896,6 +10905,7 @@ window.LEVELS = [
    "titel": "Rouquayrol-Apparat",
    "text": "Der Luftbehälter, den die Taucher auf dem Rücken tragen. Gefüllt aus den Behältern des Nautilus, gibt er den Arbeitern reine Luft."
   },
+  "bildLoesung": "bilder/kap12/k12_03b_die-grube.webp",
   "datei": "k12_l03.json"
  },
  {
@@ -10905,7 +10915,7 @@ window.LEVELS = [
   "level": 4,
   "titel": "Siedendes Wasser",
   "buch": "Bd. 2, Kap. 16 (zweiter Teil)",
-  "bild": "bilder/kap12/k12_04_siedendes-wasser.svg",
+  "bild": "bilder/kap12/k12_04_siedendes-wasser.webp",
   "szene": "Am Morgen merkt Arronax beim Arbeiten: Die Seitenwände rücken näher. Das stille Wasser ringsum gefriert. Am 26. März, beim fünften Meter, ist die linke Wand schon fast vier Meter herangekommen. Die Hacke fällt ihm aus der Hand. Nemo führt ihn in den Salon. „Wäre mein Nautilus stark genug, dann käme uns das Gefrieren zu Hilfe: Es würde das Eis sprengen, wie es Steine sprengt!“ – „Er würde platt wie ein Stück Blech.“ – „Ich weiß.“ Übermorgen sind die Behälter leer. Da entfährt es Nemo: „Siedendes Wasser!“",
   "sternzeit": null,
   "schritte": [
@@ -10991,6 +11001,7 @@ window.LEVELS = [
    "titel": "Destillation",
    "text": "Wasser wird verdampft und wieder abgekühlt; so entsteht aus Meerwasser Trinkwasser. Nemo nutzt die Apparate jetzt, um Wasser zum Sieden zu bringen."
   },
+  "bildLoesung": "bilder/kap12/k12_04b_dampf-im-eis.webp",
   "datei": "k12_l04.json"
  },
  {
@@ -11000,7 +11011,7 @@ window.LEVELS = [
   "level": 5,
   "titel": "Ein Apparat für zwei",
   "buch": "Bd. 2, Kap. 16 (dritter Teil)",
-  "bild": "bilder/kap12/k12_05_ein-apparat-fuer-zwei.svg",
+  "bild": "bilder/kap12/k12_05_ein-apparat-fuer-zwei.webp",
   "szene": "Am 27. März sind sechs Meter geschafft, vier bleiben, achtundvierzig Stunden Arbeit. Die Luft im Nautilus lässt sich nicht mehr erneuern. Um drei Uhr nachmittags liegt Arronax kraftlos da. Conseil weicht nicht von seiner Seite: „Könnte ich doch aufhören zu atmen, um meinem Herrn mehr Luft zu lassen!“ Draußen bei der Arbeit kann man wenigstens atmen. Doch niemand bleibt länger als seine Zeit: Bei der Ablösung gibt jeder dem Keuchenden den lebenspendenden Ranzen ab. Nemo geht mit dem Beispiel voran.",
   "sternzeit": null,
   "schritte": [
@@ -11061,6 +11072,7 @@ window.LEVELS = [
    "titel": "Kohlensäure",
    "text": "Alter Name für Kohlendioxid, das Gas, das wir ausatmen. Ohne frische Luft sammelt es sich im Nautilus an; der Sauerstoff hilft dann wenig."
   },
+  "bildLoesung": "bilder/kap12/k12_05b_conseil-wacht.webp",
   "datei": "k12_l05.json"
  },
  {
@@ -11070,7 +11082,7 @@ window.LEVELS = [
   "level": 6,
   "titel": "Durchbruch",
   "buch": "Bd. 2, Kap. 16 (Schluss)",
-  "bild": "bilder/kap12/k12_06_durchbruch.svg",
+  "bild": "bilder/kap12/k12_06_durchbruch.webp",
   "szene": "Nemo bewahrt seine Kaltblütigkeit. Er denkt, er handelt. Die Männer kommen an Bord, die doppelte Pforte schließt sich. „Ein letzter Wurf im Spiel um unsere Rettung.“",
   "sternzeit": 60,
   "schritte": [
@@ -11244,6 +11256,7 @@ window.LEVELS = [
    "titel": "Ned und Conseil",
    "text": "Im Eis haben die beiden Gefährten Arronax ihre letzte Luft gegeben. Arronax vergisst ihnen das nie."
   },
+  "bildLoesung": "bilder/kap12/k12_06b_die-reine-luft.webp",
   "datei": "k12_l06.json"
  },
  {
@@ -11253,7 +11266,7 @@ window.LEVELS = [
   "level": 1,
   "titel": "Luft!",
   "buch": "Bd. 2, Kap. 17 (Anfang)",
-  "bild": "bilder/kap13/k13_01_luft.svg",
+  "bild": "bilder/kap13/k13_01_luft.webp",
   "szene": "Wie Arronax auf die Plattform kam, weiß er nicht; vielleicht hat Ned ihn hinaufgetragen. Er atmet, die drei trinken die Seeluft in vollen Zügen. „Jetzt braucht mein Herr nicht mehr mit Angst zu atmen“, sagt Conseil, „es ist genug da für jedermann!“ Arronax dankt den beiden. „Es war nur ein Rechenexempel“, wehrt Ned ab. „Ihr Dasein ist mehr wert als das unsrige.“ – „Nein, Ned. Über einen edlen und guten Menschen geht nichts, und das seid ihr!“",
   "sternzeit": 40,
   "schritte": [
@@ -11317,6 +11330,7 @@ window.LEVELS = [
    "titel": "Kap Horn",
    "text": "Die Südspitze Amerikas. Der Nautilus passiert sie am 31. März um sieben Uhr abends."
   },
+  "bildLoesung": "bilder/kap13/k13_01b_der-sarmiento.webp",
   "datei": "k13_l01.json"
  },
  {
@@ -11326,7 +11340,7 @@ window.LEVELS = [
   "level": 2,
   "titel": "An Südamerika entlang",
   "buch": "Bd. 2, Kap. 17 (erster Teil)",
-  "bild": "bilder/kap13/k13_02_an-suedamerika-entlang.svg",
+  "bild": "bilder/kap13/k13_02_an-suedamerika-entlang.webp",
   "szene": "Am 1. April zeigt sich im Westen Feuerland. Ned glaubt den Berg Sarmiento zu sehen: „Ist sein Gipfel von Dünsten frei, gibt es gutes Wetter. Ein natürliches Barometer, das mich nie getäuscht hat.“ Der Gipfel ist klar. Durch die Fenster sieht Arronax Riesentang, bis dreihundert Meter lang, zäh wie Taue. Dann geht es mit äußerster Schnelligkeit nach Norden, an Patagonien vorbei. Nemo meidet die bewohnten Küsten Brasiliens.",
   "sternzeit": null,
   "schritte": [
@@ -11573,6 +11587,7 @@ window.LEVELS = [
    "titel": "Falkland-Inseln",
    "text": "Inselgruppe vor Südamerika; sie gehört den Engländern und hieß früher, als sie französisch war, Malouinen."
   },
+  "bildLoesung": "bilder/kap13/k13_02b_der-amazonas.webp",
   "datei": "k13_l02.json"
  },
  {
@@ -11582,7 +11597,7 @@ window.LEVELS = [
   "level": 3,
   "titel": "Der Zitterrochen",
   "buch": "Bd. 2, Kap. 17 (zweiter Teil)",
-  "bild": "bilder/kap13/k13_03_der-zitterrochen.svg",
+  "bild": "bilder/kap13/k13_03_der-zitterrochen.webp",
   "szene": "Am 11. und 12. April bleibt der Nautilus an der Oberfläche, und das Netz bringt einen reichen Fang. Darunter ein ganz flacher, kreisrunder Rochen von zwanzig Kilogramm, oben weiß, unten rötlich mit blauen Flecken. Er zappelt und will mit einem Satz zurück ins Meer. Da stürzt sich Conseil auf ihn und packt ihn mit beiden Händen. Im nächsten Augenblick liegt er am Boden, halb gelähmt: „Zu Hilfe, mein Herr!“ Arronax und Ned reiben ihn kräftig. Als er wieder zu sich kommt, murmelt er seine Einordnung.",
   "sternzeit": null,
   "schritte": [
@@ -11661,6 +11676,7 @@ window.LEVELS = [
    "titel": "Zitterrochen",
    "text": "Rochen mit einem elektrischen Organ, das Schläge austeilt. Conseil hat es am eigenen Leib erfahren."
   },
+  "bildLoesung": "bilder/kap13/k13_03b_conseils-rache.webp",
   "datei": "k13_l03.json"
  },
  {
@@ -11670,7 +11686,7 @@ window.LEVELS = [
   "level": 4,
   "titel": "Die Seekühe",
   "buch": "Bd. 2, Kap. 17 (Schluss)",
-  "bild": "bilder/kap13/k13_04_die-seekuehe.svg",
+  "bild": "bilder/kap13/k13_04_die-seekuehe.webp",
   "szene": "Am 12. April kommt der Nautilus an der Mündung des Maroni vorbei. Dort leben Trupps von Seekühen, Manati, sechs bis sieben Meter groß und an die viertausend Kilogramm schwer: schöne, friedliche, harmlose Tiere, wie der Dugong aus der Ordnung der Sirenen. Arronax erklärt den Freunden, welche wichtige Rolle die Natur ihnen gegeben hat.",
   "sternzeit": null,
   "schritte": [
@@ -11749,6 +11765,7 @@ window.LEVELS = [
    "titel": "Manati",
    "text": "Seekuh der warmen amerikanischen Küsten, wie der Dugong ein Pflanzenfresser aus der Ordnung der Sirenen."
   },
+  "bildLoesung": "bilder/kap13/k13_04b_der-schiffshalter.webp",
   "datei": "k13_l04.json"
  },
  {
@@ -11758,7 +11775,7 @@ window.LEVELS = [
   "level": 5,
   "titel": "Kraken",
   "buch": "Bd. 2, Kap. 18 (erster Teil)",
-  "bild": "bilder/kap13/k13_05_kraken.svg",
+  "bild": "bilder/kap13/k13_05_kraken.webp",
   "szene": "Nemo meidet den Golf von Mexiko und die Antillen. Ned hatte dort auf eine Flucht gehofft; seit sechs Monaten sind sie gefangen. Am 20. April, bei den Lucayischen Inseln, ragen steile Felswände mit schwarzen Löchern und Riesentang auf. Ned bemerkt ein Wimmeln im Tang. „Polypenhöhlen“, sagt Arronax. „Kraken!“, ruft Conseil. „Niemand überzeugt mich, dass es solche Tiere gibt“, sagt Ned. Conseil: „Ich habe mit eigenen Augen gesehen, wie ein Polyp ein Schiff hinabzog.“ – „Wo denn?“ – „In St. Malo.“ – „Im Hafen?“ – „Nein, in einer Kirche. Auf einem Gemälde.“",
   "sternzeit": 40,
   "schritte": [
@@ -11831,6 +11848,7 @@ window.LEVELS = [
    "titel": "Kalmar Bouguer",
    "text": "So wollte man den Riesenkalmar nennen, den Kommandant Bouguer von der „Alecton“ 1861 bei Teneriffa sah. Ein Teil seines Schwanzes blieb in der Schlinge der Mannschaft zurück."
   },
+  "bildLoesung": "bilder/kap13/k13_05b_das-bild-in-st-malo.webp",
   "datei": "k13_l05.json"
  },
  {
@@ -11840,7 +11858,7 @@ window.LEVELS = [
   "level": 6,
   "titel": "Der Kalmar",
   "buch": "Bd. 2, Kap. 18 (Schluss)",
-  "bild": "bilder/kap13/k13_06_der-kalmar.svg",
+  "bild": "bilder/kap13/k13_06_der-kalmar.webp",
   "szene": "Vor dem Fenster bewegt sich ein Kalmar von kolossaler Größe, acht Meter lang. Er schwimmt rückwärts auf den Nautilus zu, mit starrem Blick aus riesigen graugrünen Augen. Seine Arme sitzen am Kopf, daher der Name Kopffüßler. Arronax überwindet seinen Widerwillen, nimmt einen Bleistift und zeichnet ihn ab. Bald zählt er sieben solcher Tiere; sie geleiten den Nautilus und kratzen mit den Schnäbeln am Rumpf.",
   "sternzeit": 45,
   "schritte": [
@@ -11921,6 +11939,7 @@ window.LEVELS = [
    "titel": "Kopffüßler",
    "text": "Weichtiere wie Kalmar, Krake und Sepia: Ihre Arme sitzen am Kopf. Der Kalmar hat einen hornigen Schnabel und drei Herzen."
   },
+  "bildLoesung": "bilder/kap13/k13_06b_nemos-traenen.webp",
   "datei": "k13_l06.json"
  },
  {
@@ -11930,7 +11949,7 @@ window.LEVELS = [
   "level": 7,
   "titel": "Der Golfstrom",
   "buch": "Bd. 2, Kap. 19 (erster Teil)",
-  "bild": "bilder/kap13/k13_07_der-golfstrom.svg",
+  "bild": "bilder/kap13/k13_07_der-golfstrom.webp",
   "szene": "Nemos Schmerz ist unermesslich; er hat den zweiten Gefährten verloren. Zehn Tage treibt der Nautilus ziellos. Erst am 1. Mai fährt er entschlossen nach Norden, in den Golfstrom, den größten Fluss im Meer: mit eigenen Ufern, eigener Wärme, eigenen Fischen. Zu Mittag lädt Arronax Conseil ein, die Hände ins Wasser zu tauchen. Conseil spürt weder Wärme noch Kälte: Das Wasser ist beinahe blutwarm.",
   "sternzeit": null,
   "schritte": [
@@ -12075,6 +12094,7 @@ window.LEVELS = [
    "titel": "Golfstrom",
    "text": "Warme Meeresströmung im Atlantik: im Mittel dreitausend Fuß tief und sechzig Meilen breit. Sie bringt Wärme bis an die Küsten Europas."
   },
+  "bildLoesung": "bilder/kap13/k13_07b_die-zwei-wasser.webp",
   "datei": "k13_l07.json"
  },
  {
@@ -12084,7 +12104,7 @@ window.LEVELS = [
   "level": 8,
   "titel": "Die Frage",
   "buch": "Bd. 2, Kap. 19 (zweiter Teil)",
-  "bild": "bilder/kap13/k13_08_die-frage.svg",
+  "bild": "bilder/kap13/k13_08_die-frage.webp",
   "szene": "Arronax hört Nemo in seinem Zimmer auf und ab gehen. Er klopft, keine Antwort; er klopft noch einmal und tritt ein. Nemo sitzt über seinem Arbeitstisch und fährt auf.",
   "sternzeit": null,
   "schritte": [
@@ -12179,6 +12199,7 @@ window.LEVELS = [
    "titel": "Nemos Manuskript",
    "text": "Nemos Studien über das Meer in mehreren Sprachen, mit seiner Lebensgeschichte. Wer an Bord alle überlebt, soll es in einem unversenkbaren Gerät dem Meer übergeben."
   },
+  "bildLoesung": "bilder/kap13/k13_08b_das-manuskript.webp",
   "datei": "k13_l08.json"
  },
  {
@@ -12188,7 +12209,7 @@ window.LEVELS = [
   "level": 9,
   "titel": "Der Orkan",
   "buch": "Bd. 2, Kap. 19 (Schluss)",
-  "bild": "bilder/kap13/k13_09_der-orkan.svg",
+  "bild": "bilder/kap13/k13_09_der-orkan.webp",
   "szene": "Der Himmel wird milchig weiß, Wolken türmen sich, das Barometer fällt. Am 18. Mai, vor Long Island, wenige Meilen vor New York, bricht das Gewitter los. Statt in die Tiefe zu tauchen, bleibt Nemo an der Oberfläche. Er bindet sich auf der Plattform fest; Arronax tut es ihm nach, um den Sturm zu bewundern und den Mann, der ihm trotzt.",
   "sternzeit": null,
   "schritte": [
@@ -12285,6 +12306,7 @@ window.LEVELS = [
    "titel": "König der Stürme",
    "text": "So nennt Arronax den Golfstrom: Die verschiedenen Temperaturen der Luft über ihm erzeugen gewaltige Wirbelstürme."
   },
+  "bildLoesung": "bilder/kap13/k13_09b_die-stille-tiefe.webp",
   "datei": "k13_l09.json"
  },
  {
@@ -12294,7 +12316,7 @@ window.LEVELS = [
   "level": 1,
   "titel": "Über den Atlantik",
   "buch": "Bd. 2, Kap. 20 (erster Teil)",
-  "bild": "bilder/kap14/k14_01_ueber-den-atlantik.svg",
+  "bild": "bilder/kap14/k14_01_ueber-den-atlantik.webp",
   "szene": "Der Sturm hat den Nautilus nach Osten geworfen; jede Hoffnung auf New York oder den St. Lorenz ist dahin. Ned zieht sich zurück wie Nemo. Durch Nebel fährt der Nautilus über einen Meeresgrund voller Wracks. Auf der Neufundlandbank wimmelt es von Kabeljau. „Ich dachte, sie wären platt wie Seezungen“, sagt Conseil. „Platt sind sie beim Krämer“, sagt Arronax, „im Wasser sind sie rund. Weißt du, wie viele Eier man in einem einzigen Weibchen gezählt hat?“ – „Fünfhunderttausend.“ – „Elf Millionen.“",
   "sternzeit": null,
   "schritte": [
@@ -12390,6 +12412,7 @@ window.LEVELS = [
    "titel": "Neufundlandbank",
    "text": "Flache Stelle im Atlantik vor Neufundland, angeschwemmt von Golfstrom und kalter Gegenströmung. Lieblingsort des Kabeljaus."
   },
+  "bildLoesung": "bilder/kap14/k14_01b_hier.webp",
   "datei": "k14_l01.json"
  },
  {
@@ -12399,7 +12422,7 @@ window.LEVELS = [
   "level": 2,
   "titel": "Das Kabel",
   "buch": "Bd. 2, Kap. 20 (zweiter Teil)",
-  "bild": "bilder/kap14/k14_02_das-kabel.svg",
+  "bild": "bilder/kap14/k14_02_das-kabel.webp",
   "szene": "Am 17. Mai liegt auf dem Grund, in 2800 Meter Tiefe, eine lange Schlange. Conseil hält sie für eine Riesenschlange. Es ist das Kabel über den Atlantik, mit Muschelresten und einer steinigen Schicht bedeckt, die es schützt. Arronax erzählt seine Geschichte.",
   "sternzeit": null,
   "schritte": [
@@ -12478,6 +12501,7 @@ window.LEVELS = [
    "titel": "Great Eastern",
    "text": "Riesiger Dampfer, der 1866 das Kabel durch den Atlantik legte. Im Buch Bd. 1 kreuzt der Nautilus schon einmal ihren Weg."
   },
+  "bildLoesung": "bilder/kap14/k14_02b_die-great-eastern.webp",
   "datei": "k14_l02.json"
  },
  {
@@ -12487,7 +12511,7 @@ window.LEVELS = [
   "level": 3,
   "titel": "Der Vengeur",
   "buch": "Bd. 2, Kap. 20 (Schluss)",
-  "bild": "bilder/kap14/k14_03_der-vengeur.svg",
+  "bild": "bilder/kap14/k14_03_der-vengeur.webp",
   "szene": "Der Nautilus sinkt senkrecht auf 833 Meter und ruht auf dem Grund. Die Läden öffnen sich. Links liegt unter einer Decke weißer Muscheln wie unter Schnee eine große Masse: ein Schiff ohne Masten, längst versunken. Neben Arronax spricht Nemo langsam.",
   "sternzeit": null,
   "schritte": [
@@ -12579,6 +12603,7 @@ window.LEVELS = [
    "titel": "Vengeur",
    "text": "Französisches Linienschiff, gesunken am 1. Juni 1794 (13. Prairial des Jahres II) im Atlantik. Der Name bedeutet „der Rächer“."
   },
+  "bildLoesung": "bilder/kap14/k14_03b_das-wrack-im-schnee.webp",
   "datei": "k14_l03.json"
  },
  {
@@ -12588,7 +12613,7 @@ window.LEVELS = [
   "level": 4,
   "titel": "Das Kriegsschiff",
   "buch": "Bd. 2, Kap. 21 (erster Teil)",
-  "bild": "bilder/kap14/k14_04_das-kriegsschiff.svg",
+  "bild": "bilder/kap14/k14_04_das-kriegsschiff.webp",
   "szene": "Der Nautilus steigt auf. Ein dumpfer Knall. „Ein Kanonenschuss“, sagt Ned. Das Dampfschiff kommt mit verstärkter Kraft näher. „Wenn es nur eine Meile entfernt fährt, stürze ich mich ins Meer“, sagt Ned. „Ich bugsiere meinen Herrn hinüber“, sagt Conseil. Da steigt vorn am Kriegsschiff eine weiße Dampfwolke auf, ein Körper spritzt ins Meer. „Sie schießen auf uns!“",
   "sternzeit": 45,
   "schritte": [
@@ -12709,6 +12734,7 @@ window.LEVELS = [
    "titel": "Zweidecker",
    "text": "Kriegsschiff mit zwei Reihen Kanonen übereinander. Dieses ist gepanzert und hat einen Sporn am Bug."
   },
+  "bildLoesung": "bilder/kap14/k14_04b_die-schwarze-flagge.webp",
   "datei": "k14_l04.json"
  },
  {
@@ -12718,7 +12744,7 @@ window.LEVELS = [
   "level": 5,
   "titel": "Gehen Sie hinab!",
   "buch": "Bd. 2, Kap. 21 (Schluss)",
-  "bild": "bilder/kap14/k14_05_gehen-sie-hinab.svg",
+  "bild": "bilder/kap14/k14_05_gehen-sie-hinab.webp",
   "szene": "Nemo zuckt die Achseln, als eine Kugel vom Rumpf abprallt. Fünfzehn seiner Männer umgeben ihn. Arronax versucht, ihn aufzuhalten.",
   "sternzeit": null,
   "schritte": [
@@ -12814,6 +12840,7 @@ window.LEVELS = [
    "titel": "Hekatombe",
    "text": "Altgriechisch: ein großes Opfer von hundert Tieren. Das Buch nennt so den Untergang des Kriegsschiffs."
   },
+  "bildLoesung": "bilder/kap14/k14_05b_das-bild-an-der-wand.webp",
   "datei": "k14_l05.json"
  },
  {
@@ -12823,7 +12850,7 @@ window.LEVELS = [
   "level": 6,
   "titel": "Die letzte Fahrt",
   "buch": "Bd. 2, Kap. 22 (erster Teil)",
-  "bild": "bilder/kap14/k14_06_die-letzte-fahrt.svg",
+  "bild": "bilder/kap14/k14_06_die-letzte-fahrt.webp",
   "szene": "Im Nautilus herrschen Dunkel und Schweigen. Arronax empfindet unüberwindliches Grauen: Was immer Nemo von den Menschen erlitten hat, so zu strafen war er nicht befugt. Der Nautilus flieht nach Norden, fünfundzwanzig Meilen in der Stunde, in Nebel hinein. Die Uhren stehen, die Lage wird nicht mehr eingetragen. Vierzehn bis zwanzig Tage, schätzt Arronax. Niemand von der Mannschaft zeigt sich mehr. Eines Morgens beugt sich Ned über ihn: „Wir wollen fliehen! Heute Nacht.“",
   "sternzeit": null,
   "schritte": [
@@ -12906,6 +12933,7 @@ window.LEVELS = [
    "titel": "Meerkleidung",
    "text": "Die feste, warme Kleidung aus Byssus und Robbenfell, die Arronax für die Flucht anzieht."
   },
+  "bildLoesung": "bilder/kap14/k14_06b_die-notizen.webp",
   "datei": "k14_l06.json"
  },
  {
@@ -12915,7 +12943,7 @@ window.LEVELS = [
   "level": 7,
   "titel": "Genug!",
   "buch": "Bd. 2, Kap. 22 (zweiter Teil)",
-  "bild": "bilder/kap14/k14_07_genug.svg",
+  "bild": "bilder/kap14/k14_07_genug.webp",
   "szene": "Zehn Uhr. Arronax öffnet behutsam seine Tür; sie scheint in den Angeln zu knarren. Er schleicht durch die dunklen Gänge, bleibt bei jedem Schritt stehen.",
   "sternzeit": null,
   "schritte": [
@@ -12955,6 +12983,7 @@ window.LEVELS = [
    "titel": "Nemos letzte Worte",
    "text": "„Allmächtiger Gott! Genug! Genug!“ Ob es Gewissensbisse waren, lässt das Buch offen."
   },
+  "bildLoesung": "bilder/kap14/k14_07b_das-boot.webp",
   "datei": "k14_l07.json"
  },
  {
@@ -12964,7 +12993,7 @@ window.LEVELS = [
   "level": 8,
   "titel": "Der Maelstrom",
   "buch": "Bd. 2, Kap. 22 (Schluss) und Kap. 23",
-  "bild": "bilder/kap14/k14_08_der-maelstrom.svg",
+  "bild": "bilder/kap14/k14_08_der-maelstrom.webp",
   "szene": "Die Öffnung im Rumpf wird geschlossen und zugeschraubt, ebenso die des Bootes. Ned beginnt die Schrauben zu lösen, die das Boot noch am Nautilus halten. Da drinnen Stimmen, lebhafter Wortwechsel. Hat man die Flucht bemerkt? Ein Wort, zwanzigmal wiederholt: „Maelstrom! Maelstrom!“",
   "sternzeit": 60,
   "schritte": [
@@ -13114,6 +13143,7 @@ window.LEVELS = [
    "titel": "Maelstrom",
    "text": "Gefährlicher Gezeitenstrudel vor der norwegischen Küste bei den Lofoten. Im Buch reißt er Schiffe, Wale und Eisbären mit."
   },
+  "bildLoesung": "bilder/kap14/k14_08b_die-fischerhuette.webp",
   "datei": "k14_l08.json"
  }
 ];

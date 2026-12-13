@@ -5,7 +5,7 @@
  "level": 9,
  "titel": "Zwölf Uhr",
  "buch": "Bd. 2, Kap. 14 (Schluss)",
- "bild": "bilder/kap11/k11_09_zwoelf-uhr.svg",
+ "bild": "bilder/kap11/k11_09_zwoelf-uhr.webp",
  "szene": "Am 21. März klart es auf. Nemo steigt mit Chronometer, Fernrohr und Barometer auf einen fünfhundert Meter hohen Gipfel aus Porphyr und Basalt, so leicht, dass ein Gämsenjäger ihn beneiden würde. Im Norden steht die Sonne wie eine Feuerkugel, der Horizont schneidet sie schon an. „Wenn die Sonnenscheibe am 21. März um zwölf Uhr genau vom Horizont halbiert wird, bin ich am Südpol.“ Arronax hält das Chronometer mit klopfendem Herzen. „Zwölf Uhr!“ – „Der Südpol“, sagt Nemo ernst und lässt ihn durchs Fernrohr sehen. Dann zählt er auf, wer vor ihm am weitesten kam.",
  "sternzeit": null,
  "schritte": [
@@ -106,5 +106,6 @@
  "logbuch": {
   "titel": "Äquinoktium",
   "text": "Tagundnachtgleiche um den 21. März und 23. September. Am Südpol geht die Sonne im März für ein halbes Jahr unter und im September wieder auf."
- }
+ },
+ "bildLoesung": "bilder/kap11/k11_09b_die-schwarze-flagge.webp"
 }

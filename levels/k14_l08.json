@@ -5,7 +5,7 @@
  "level": 8,
  "titel": "Der Maelstrom",
  "buch": "Bd. 2, Kap. 22 (Schluss) und Kap. 23",
- "bild": "bilder/kap14/k14_08_der-maelstrom.svg",
+ "bild": "bilder/kap14/k14_08_der-maelstrom.webp",
  "szene": "Die Öffnung im Rumpf wird geschlossen und zugeschraubt, ebenso die des Bootes. Ned beginnt die Schrauben zu lösen, die das Boot noch am Nautilus halten. Da drinnen Stimmen, lebhafter Wortwechsel. Hat man die Flucht bemerkt? Ein Wort, zwanzigmal wiederholt: „Maelstrom! Maelstrom!“",
  "sternzeit": 60,
  "schritte": [
@@ -154,5 +154,6 @@
  "logbuch": {
   "titel": "Maelstrom",
   "text": "Gefährlicher Gezeitenstrudel vor der norwegischen Küste bei den Lofoten. Im Buch reißt er Schiffe, Wale und Eisbären mit."
- }
+ },
+ "bildLoesung": "bilder/kap14/k14_08b_die-fischerhuette.webp"
 }

@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Der Zitterrochen",
  "buch": "Bd. 2, Kap. 17 (zweiter Teil)",
- "bild": "bilder/kap13/k13_03_der-zitterrochen.svg",
+ "bild": "bilder/kap13/k13_03_der-zitterrochen.webp",
  "szene": "Am 11. und 12. April bleibt der Nautilus an der Oberfläche, und das Netz bringt einen reichen Fang. Darunter ein ganz flacher, kreisrunder Rochen von zwanzig Kilogramm, oben weiß, unten rötlich mit blauen Flecken. Er zappelt und will mit einem Satz zurück ins Meer. Da stürzt sich Conseil auf ihn und packt ihn mit beiden Händen. Im nächsten Augenblick liegt er am Boden, halb gelähmt: „Zu Hilfe, mein Herr!“ Arronax und Ned reiben ihn kräftig. Als er wieder zu sich kommt, murmelt er seine Einordnung.",
  "sternzeit": null,
  "schritte": [
@@ -83,5 +83,6 @@
  "logbuch": {
   "titel": "Zitterrochen",
   "text": "Rochen mit einem elektrischen Organ, das Schläge austeilt. Conseil hat es am eigenen Leib erfahren."
- }
+ },
+ "bildLoesung": "bilder/kap13/k13_03b_conseils-rache.webp"
 }

@@ -5,7 +5,7 @@
  "level": 8,
  "titel": "Das Land am Pol",
  "buch": "Bd. 2, Kap. 14 (erster Teil)",
- "bild": "bilder/kap11/k11_08_das-land-am-pol.svg",
+ "bild": "bilder/kap11/k11_08_das-land-am-pol.webp",
  "szene": "Drei Grad über Null, beinahe Frühling. „Sind wir am Pol?“ – „Ich weiß es nicht. Zu Mittag nehmen wir die Höhe.“ Vor einer Insel hält der Nautilus; das Boot bringt Nemo, Arronax, Conseil und zwei Matrosen an Land. Ned bleibt an Bord. „Ihnen gehört die Ehre, zuerst dieses Land zu betreten“, sagt Arronax. Nemo springt auf den Sand, steigt auf einen Felsen und steht fünf Minuten mit gekreuzten Armen, stumm. Der Boden ist rötlicher Tuff, voller Lava und Schlacke. Mittags bleibt die Sonne hinter Nebel: „Auf morgen.“ Am nächsten Tag geht Arronax mit Conseil die Küste entlang.",
  "sternzeit": 40,
  "schritte": [
@@ -73,5 +73,6 @@
  "logbuch": {
   "titel": "Pinguinei",
   "text": "Arronax findet ein riesiges Pinguinei, isabellfarben, mit Zeichen wie Hieroglyphen. Conseil trägt es wie chinesisches Porzellan an Bord; es kommt in einen Glaskasten des Museums."
- }
+ },
+ "bildLoesung": "bilder/kap11/k11_08b_die-walrosse.webp"
 }

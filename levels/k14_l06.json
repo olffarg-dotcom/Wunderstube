@@ -5,7 +5,7 @@
  "level": 6,
  "titel": "Die letzte Fahrt",
  "buch": "Bd. 2, Kap. 22 (erster Teil)",
- "bild": "bilder/kap14/k14_06_die-letzte-fahrt.svg",
+ "bild": "bilder/kap14/k14_06_die-letzte-fahrt.webp",
  "szene": "Im Nautilus herrschen Dunkel und Schweigen. Arronax empfindet unüberwindliches Grauen: Was immer Nemo von den Menschen erlitten hat, so zu strafen war er nicht befugt. Der Nautilus flieht nach Norden, fünfundzwanzig Meilen in der Stunde, in Nebel hinein. Die Uhren stehen, die Lage wird nicht mehr eingetragen. Vierzehn bis zwanzig Tage, schätzt Arronax. Niemand von der Mannschaft zeigt sich mehr. Eines Morgens beugt sich Ned über ihn: „Wir wollen fliehen! Heute Nacht.“",
  "sternzeit": null,
  "schritte": [
@@ -87,5 +87,6 @@
  "logbuch": {
   "titel": "Meerkleidung",
   "text": "Die feste, warme Kleidung aus Byssus und Robbenfell, die Arronax für die Flucht anzieht."
- }
+ },
+ "bildLoesung": "bilder/kap14/k14_06b_die-notizen.webp"
 }
