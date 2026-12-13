@@ -7,7 +7,12 @@
     fassung: 3,            // Fassungspunkte je Level
     startPerlen: 10,       // † Startguthaben
     tippPreis: [2, 4],     // † Perlen für Tipp Stufe 1 / Stufe 2
-    perlenProExtraStern: 2 // † Zusatzperlen je Stern über 1
+    perlenProExtraStern: 2, // † Zusatzperlen je Stern über 1
+    // Reisepunkte (konzept-v0.1 Abschn. 8): Energie, lädt sich auf; der erste Start eines Story-Levels kostet sie.
+    rpMax: 10,             // † Maximum durch Aufladen
+    rpMinuten: 30,         // † +1 Reisepunkt je 30 Minuten (nur bis zum Maximum)
+    rpLevel: 1,            // † Kosten für den ersten Start eines Story-Levels (Wiederholen frei)
+    rpTagZeitvertreib: 10  // † höchstens so viele Reisepunkte am Tag aus dem Zeitvertreib
   };
   const SPEICHER = 'geschichten-spiel.stand.v1';
 
@@ -63,6 +68,28 @@
     try { const s = JSON.parse(localStorage.getItem(SPEICHER)); if (s && s.version === 1) return s; } catch (e) { /* neu */ }
     return { version: 1, perlen: REGELN.startPerlen, ep: 0, sterne: {}, ruhig: false };
   }
+  // Reisepunkte: Aufladen nachrechnen (nur bis rpMax; Gewinne aus dem Zeitvertreib dürfen darüber liegen).
+  function reisepunkte() {
+    const jetzt = Date.now(), takt = REGELN.rpMinuten * 60000;
+    if (stand.rp == null) { stand.rp = REGELN.rpMax; stand.rpZeit = jetzt; stand.bezahlt = stand.bezahlt || {}; }
+    if (stand.rp >= REGELN.rpMax) stand.rpZeit = jetzt;
+    else {
+      const n = Math.floor((jetzt - stand.rpZeit) / takt);
+      if (n > 0) { stand.rp = Math.min(REGELN.rpMax, stand.rp + n); stand.rpZeit += n * takt; if (stand.rp >= REGELN.rpMax) stand.rpZeit = jetzt; }
+    }
+    const naechster = stand.rp >= REGELN.rpMax ? null : Math.max(0, stand.rpZeit + takt - jetzt);
+    return { rp: stand.rp, max: REGELN.rpMax, naechster };
+  }
+  const heute = () => new Date().toLocaleDateString('sv'); // lokales Datum JJJJ-MM-TT
+  // Gutschrift aus dem Zeitvertreib; Reisepunkte mit Tagesgrenze. Gibt die tatsächlich gutgeschriebenen Werte zurück.
+  function gutschrift({ rp = 0, perlen = 0 }) {
+    reisepunkte();
+    if (!stand.rpTag || stand.rpTag.datum !== heute()) stand.rpTag = { datum: heute(), n: 0 };
+    const rpEcht = Math.max(0, Math.min(rp, REGELN.rpTagZeitvertreib - stand.rpTag.n));
+    stand.rpTag.n += rpEcht; stand.rp += rpEcht; stand.perlen += perlen;
+    speichern();
+    return { rp: rpEcht, perlen, tagRest: REGELN.rpTagZeitvertreib - stand.rpTag.n };
+  }
   function speichern() { try { localStorage.setItem(SPEICHER, JSON.stringify(stand)); } catch (e) { /* voll/privat */ } }
 
   // ---------- Vorlesen (Geräte-Sprachausgabe) ----------
@@ -96,6 +123,27 @@
     wurzel.append(m); setTimeout(() => m.remove(), ms);
   }
 
+  // ---------- Reise zum Level (kostet beim ersten Start Reisepunkte) ----------
+  function rpText() {
+    const r = reisepunkte();
+    return `⛵ ${r.rp}/${r.max} Reisepunkte` + (r.naechster != null ? ` · +1 in ${Math.ceil(r.naechster / 60000)} Min.` : '');
+  }
+  function reise(lv) {
+    reisepunkte(); stand.bezahlt = stand.bezahlt || {};
+    if ((stand.sterne[lv.id] || 0) > 0 || stand.bezahlt[lv.id]) return szene(lv);
+    if (stand.rp >= REGELN.rpLevel) {
+      stand.rp -= REGELN.rpLevel; stand.bezahlt[lv.id] = true; speichern();
+      meldung(`⛵ −${REGELN.rpLevel} Reisepunkt`); return szene(lv);
+    }
+    const o = $('div', { class: 'overlay', role: 'dialog', 'aria-label': 'Zu wenig Reisepunkte' },
+      $('div', { class: 'karton' }, $('h2', { text: 'Zu wenig Reisepunkte' }),
+        $('p', { text: `Die Reise zu „${lv.titel}“ kostet ${REGELN.rpLevel} Reisepunkt.` }), $('p', { text: rpText() }),
+        $('p', { text: 'Im Zeitvertreib an Bord kannst du Reisepunkte verdienen.' }),
+        window.Zeitvertreib ? $('button', { class: 'haupt', text: '⚓ Zum Zeitvertreib', onclick: () => Zeitvertreib.sammlung() }) : null,
+        $('button', { text: 'Zur Übersicht', onclick: uebersicht })));
+    wurzel.append(o);
+  }
+
   // ---------- Übersicht ----------
   function uebersicht() {
     if (aktuellerLauf) { aktuellerLauf.beenden(); aktuellerLauf = null; }
@@ -107,14 +155,16 @@
       $('h1', { text: 'Zwanzigtausend Meilen unter dem Meer' }),
       $('p', { class: 'unter', text: 'nach Jules Verne' }),
       $('div', { class: 'konto' },
-        $('span', { class: 'werte', text: `◉ ${stand.perlen} Perlen · ${stand.ep} EP` })),
+        $('span', { class: 'werte', text: `◉ ${stand.perlen} Perlen · ${stand.ep} EP` }),
+        $('span', { class: 'werte rp', text: rpText() })),
+      window.Zeitvertreib ? $('button', { class: 'zv-knopf haupt', text: '⚓ Zeitvertreib an Bord – Reisepunkte verdienen', onclick: () => Zeitvertreib.sammlung() }) : null,
       Object.entries(kapitel).map(([nr, k]) => $('section', { class: 'kapitel' },
         $('h2', { text: `Kapitel ${nr}: ${k.titel}` }),
         $('div', { class: 'levelliste' }, k.liste.map(l => {
           const offen = freigeschaltet(l), s = stand.sterne[l.id] || 0;
           return $('button', { class: 'levelknopf' + (offen ? '' : ' gesperrt'), disabled: !offen,
             'aria-label': `Level ${l.level}: ${l.titel}${offen ? '' : ', gesperrt'}`,
-            onclick: () => szene(l) },
+            onclick: () => reise(l) },
             $('span', { text: `${l.level}. ${l.titel}` }),
             $('span', { class: 'sterne', text: offen ? sterneText(s) : '🔒' }));
         })))),
@@ -337,19 +387,22 @@
     const lb = lv.logbuch ? $('div', { class: 'logbuch' }, $('b', { text: `Logbuch: ${lv.logbuch.titel}` }), lv.logbuch.text) : null;
     zeige(textSchirm(lv, { titel: 'Wie es weitergeht', text: lv.aufloesung, extra: lb,
       knopfText: nxt ? 'Nächstes Level' : 'Zur Übersicht',
-      weiter: () => nxt ? szene(nxt) : uebersicht() }));
+      weiter: () => nxt ? reise(nxt) : uebersicht() }));
   }
 
   // ---------- öffentlich ----------
   window.Spiel = {
     mechaniken: {},
-    hilfen: { $, mischen, zeit, ziehbar, warte },
+    hilfen: { $, mischen, zeit, ziehbar, warte, sterneText },
     start() {
       wurzel = document.getElementById('spiel');
       if ('speechSynthesis' in window) speechSynthesis.getVoices();
       if (!levels().length) { wurzel.textContent = 'Keine Level gefunden (js/levels.js fehlt?).'; return; }
       uebersicht();
     },
+    // für den Zeitvertreib (js/zeitvertreib/*.js)
+    konto: { stand: () => stand, speichern, gutschrift, reisepunkte, rpText, regeln: REGELN },
+    zeige: el => zeige(el), meldung: (t, ms) => meldung(t, ms), uebersicht: () => uebersicht(),
     _stand: () => stand, // für Tests
     _lauf: () => aktuellerLauf,
     _zuruecksetzen() { localStorage.removeItem(SPEICHER); stand = laden(); uebersicht(); }

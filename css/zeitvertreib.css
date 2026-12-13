@@ -1,0 +1,72 @@
+/* Zeitvertreib an Bord – Spielesammlung */
+.zv-knopf { width: 100%; margin: 0 0 6px; }
+.konto { flex-wrap: wrap; }
+.zv-kacheln { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 12px 0 16px; }
+.zv-kachel { display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 12px 8px; text-align: center; min-height: 150px; }
+.zv-sym { font-size: 2.2rem; }
+.zv-titel { font-weight: bold; }
+.zv-kurz { font-size: .8rem; color: var(--tinte-hell); line-height: 1.2; }
+.zv-stand { font-size: .8rem; color: var(--gold); margin-top: auto; }
+.zv { background: radial-gradient(ellipse at top, #2a4150, var(--meer) 70%); }
+.zv .leiste .zv-name { font-weight: bold; font-size: .9rem; white-space: nowrap; }
+.zv .leiste .anzeige { font-size: .9rem; }
+.zv-feld { justify-content: flex-start; align-items: center; gap: 10px; }
+
+/* Probenflaschen */
+.fl-regal { display: flex; flex-wrap: wrap; justify-content: center; align-content: center; gap: 14px 10px; flex: 1; width: 100%; max-width: 420px; }
+.fl-flasche { width: 52px; min-width: 0; height: 172px; padding: 6px 5px 5px; display: flex; flex-direction: column-reverse; gap: 2px;
+  border: 2px solid #d8e2e6; border-top: none; border-radius: 0 0 22px 22px; background: rgba(216,226,230,.12); transition: transform .15s; }
+.fl-flasche.gewaehlt { transform: translateY(-14px); border-color: var(--gold); box-shadow: 0 0 12px var(--gold); }
+.fl-flasche.fertig { border-color: #9fd39a; }
+.fl-schicht { flex: 1; border-radius: 4px; }
+.fl-schicht:first-child { border-radius: 4px 4px 16px 16px; }
+.fl-schicht.leer { background: transparent; }
+.fl-schicht.trueb { background: repeating-linear-gradient(45deg, #55616a 0 5px, #4a555d 5px 10px); color: #d8e2e6; font-weight: bold; display: flex; align-items: center; justify-content: center; }
+
+/* Korallenwand */
+.wd-ziele { display: flex; gap: 8px; flex-wrap: wrap; justify-content: center; }
+.wd-ziel { background: var(--papier); border: 2px solid var(--tinte); border-radius: 14px; padding: 2px 10px; font-weight: bold; }
+.wd-ziel b { color: var(--f); text-shadow: 0 0 1px #000; }
+.wd-ziel.fertig { background: #dfe8d6; border-color: var(--gut); }
+.wd-rahmen { position: relative; width: min(100%, calc((100dvh - 210px) * 7 / 8)); }
+.wd-brett { display: grid; aspect-ratio: 7 / 8; background: rgba(239,228,204,.1); border: 2px solid rgba(239,228,204,.5); border-radius: 8px; }
+.wd-zelle { display: flex; align-items: center; justify-content: center; }
+.wd-stein { width: 78%; aspect-ratio: 1; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1rem; color: rgba(0,0,0,.45); box-shadow: inset 0 -3px 0 rgba(0,0,0,.25); transition: transform .1s; }
+.wd-stein.aktiv { transform: scale(1.18); box-shadow: 0 0 0 3px #fff; }
+.wd-stein.kalk { box-shadow: inset 0 0 0 5px #e6dfcf, inset 0 0 0 7px #b9ae96; filter: saturate(.4); }
+.wd-stein.muschel, .wd-stein.joker { background: transparent; box-shadow: none; font-size: 1.6rem; }
+.wd-linie { position: absolute; inset: 2px; width: calc(100% - 4px); height: calc(100% - 4px); pointer-events: none; }
+.wd-linie polyline { fill: none; stroke-width: .16; stroke-linecap: round; stroke-linejoin: round; opacity: .85; }
+
+/* Perlenzucht */
+.pz-kopf { display: flex; gap: 10px; align-items: stretch; }
+.pz-box { display: flex; flex-direction: column; align-items: center; color: var(--papier); font-size: .75rem; gap: 2px; }
+.pz-fund, .pz-vorrat { width: 60px; height: 60px; display: flex; align-items: center; justify-content: center; font-size: 2rem; background: var(--papier); border: 2px solid var(--gold); border-radius: 10px; padding: 0; }
+.pz-vorrat { border-style: dashed; border-color: var(--papier-dunkel); }
+.pz-riff { display: grid; gap: 4px; width: min(100%, calc(100dvh - 250px)); aspect-ratio: 1; }
+.pz-feld { min-width: 0; min-height: 0; padding: 0; aspect-ratio: 1; font-size: 1.7rem; border: 1px solid rgba(239,228,204,.35); background: rgba(239,228,204,.1); border-radius: 8px; color: var(--papier); }
+.pz-feld:not(.frei) { background: rgba(239,228,204,.88); border-color: var(--tinte); }
+.pz-feld.t0 { font-size: 1rem; }
+.pz-feld.t4, .pz-feld.t5 { background: #f3ecdd; box-shadow: 0 0 8px rgba(255,255,255,.6); }
+.pz-feld.t6, .pz-feld.t7 { background: #f5e3a8; box-shadow: 0 0 12px var(--gold); }
+.pz-feld.igel { background: #4a3c48; }
+.pz-feld.treffer { border: 2px dashed var(--gold); background: rgba(176,138,46,.25); }
+.pz-feld.neu { animation: pz-plopp .35s; }
+.pz-fund.t0 { font-size: 1.3rem; }
+@keyframes pz-plopp { 0% { transform: scale(.4); } 70% { transform: scale(1.15); } 100% { transform: scale(1); } }
+
+/* Laderaum */
+.lr-raum { display: grid; gap: 2px; width: min(100%, calc(100dvh - 300px)); aspect-ratio: 1; background: rgba(30,20,12,.6); padding: 3px; border: 3px solid #6b4a2a; border-radius: 6px; }
+.lr-zelle { background: rgba(239,228,204,.1); border-radius: 2px; }
+.lr-zelle.voll { box-shadow: inset 0 0 0 2px rgba(0,0,0,.25), inset 0 2px 0 rgba(255,255,255,.2); }
+.lr-zelle.vorschau { background: rgba(176,138,46,.6); }
+.lr-hand { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; width: 100%; max-width: 420px; min-height: 110px; }
+.lr-fach { display: flex; align-items: center; justify-content: center; border: 1px dashed rgba(239,228,204,.35); border-radius: 8px; }
+.lr-stueck { display: grid; gap: 2px; touch-action: none; cursor: grab; }
+.lr-stueck span { border-radius: 2px; box-shadow: inset 0 0 0 2px rgba(0,0,0,.25); }
+.lr-stueck.passt-nicht { opacity: .35; }
+.lr-geist { position: fixed; z-index: 60; pointer-events: none; opacity: .9; }
+.zv .leiste { gap: 4px; padding: 6px 6px; }
+.zv .leiste button { min-width: 40px; padding: 4px 6px; }
+.zv .leiste .anzeige { white-space: nowrap; }
+.zv .leiste .zv-name { overflow: hidden; text-overflow: ellipsis; }

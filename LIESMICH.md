@@ -8,12 +8,14 @@ Stand: 12.12.2026
 - `levels/*.json` – ein Level pro Datei (Inhalt aus den Drehbüchern). Nach Änderungen `node tools/bundle.mjs` ausführen → erzeugt `js/levels.js`.
 - `js/kern.js` – Übersicht, Szene, Level-Rahmen (Fassungspunkte, Sterne, Tipps, Ruhige Fahrt, Vorlesen), Speicherstand im Browser.
 - `js/mech/` – Mechaniken: `sortieren.js` (A Strömung, A mit Weichen, C Leiste), `brett.js` (B Indizienbrett, Wahl ohne Wertung), `ueberzeugen.js`, `kurs.js`, `beobachten.js` (A Abfolge, B Blitzbild, C Suchbild), Bahnenplan in `sortieren.js` (K2 L1), `zahlenrad.js`.
+- `js/zeitvertreib/` – **Zeitvertreib an Bord** (Spielesammlung neben der Geschichte, verdient Reisepunkte und Perlen): `sammlung.js` (Menü, Rahmen, Belohnung), `flaschen.js` (Probenflaschen/Umfüllen, Level per Löser geprüft), `wand.js` (Korallenwand/Verbinden, Level mit Zielen und Zuglimit), `perlen.js` (Perlenzucht/Merge aus 3 gleichen, endlos), `laderaum.js` (Block-Puzzle, endlos). Stil in `css/zeitvertreib.css`. Alle Spiele sind Eigenentwürfe ohne Buchgrundlage †.
+- **Reisepunkte** (in `kern.js`, Werte †): max. 10, +1 je 30 Min.; erster Start eines Story-Levels kostet 1, Wiederholen frei. Zeitvertreib: 1–2 Sterne = +1, 3 Sterne = +2 Reisepunkte (höchstens 10 am Tag), Perlen = Sterne.
 - `tools/erzeugen/` – Python-Skripte, die Szene/Auflösung/Logbuch aus den Drehbüchern übernehmen.
 - † in den Leveldaten = ohne Buchgrundlage; im Spiel wird das Zeichen ausgeblendet.
 - `bilder/kapXX/` – Szenenbilder als WebP (aus den Originalen in `..\Bilder` verkleinert).
 
 ## Stand
-Spielbar: Kapitel 1 und 2 komplett (je 7 Level). Es fehlen: Weltkarte/Reisepunkte, Avatar, Bilder K2.
+Spielbar: Kapitel 1 und 2 komplett (je 7 Level). Zeitvertreib an Bord mit 4 Spielen und Reisepunkten. Es fehlen: Weltkarte, Avatar, Bilder K2.
 
 ## Kapitel 2 – Bilder nachtragen
 - Bis die Bilder da sind, zeigt das Spiel Platzhalter (`bilder/kap02/*.svg`, erzeugt mit `tools/erzeugen/platzhalter_k02.py`).
