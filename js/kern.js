@@ -190,8 +190,9 @@
     zeige($('div', { class: 'schirm uebersicht' },
       $('div', { class: 'kopfzeile' },
         $('button', { 'aria-label': 'Zur Startseite', text: '←', onclick: () => window.Menue ? Menue.start() : null }),
-        $('span'),
-        $('button', { 'aria-label': 'Einstellungen', class: 'zahnrad', text: '⚙', onclick: einst })),
+        $('span', { class: 'kopf-rechts' },
+          window.Hoerbuch ? Hoerbuch.kopfknopf() : null,
+          $('button', { 'aria-label': 'Einstellungen', class: 'zahnrad', text: '⚙', onclick: einst }))),
       $('h1', { text: 'Zwanzigtausend Meilen unter dem Meer' }),
       $('p', { class: 'unter', text: 'nach Jules Verne' }),
       $('div', { class: 'konto' },
@@ -206,7 +207,7 @@
           $('summary', {},
             $('span', { class: 'kap-titel', text: `Kapitel ${nr}: ${k.titel}` }),
             $('span', { class: 'kap-stand', text: gesperrt ? '🔒' : `${fertig}/${k.liste.length} · ★ ${s}` })),
-          $('div', { class: 'levelliste' }, window.Hoerbuch ? Hoerbuch.knopf(nr, k.liste) : null, k.liste.map(l => {
+          $('div', { class: 'levelliste' }, k.liste.map(l => {
             const frei = freigeschaltet(l), st = stand.sterne[l.id] || 0;
             return $('button', { class: 'levelknopf' + (frei ? '' : ' gesperrt') + (l === akt && frei ? ' jetzt' : ''), disabled: !frei,
               'aria-label': `Level ${l.level}: ${l.titel}${frei ? '' : ', gesperrt'}`,

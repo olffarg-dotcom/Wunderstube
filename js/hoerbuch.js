@@ -1,7 +1,7 @@
 /* Hörbuch-Modus: freigespielte Level als Bildfolge mit vorgelesenem Text, läuft von selbst weiter.
    Je Level zwei Abschnitte: Szene (Szenenbild) und Auflösung (Lösungsbild). Text aus window.HOERTEXTE[id] (literarische
    Hörfassung, js/hoertexte.js), sonst Szene/Auflösung des Levels. Vorlesen satzweise über die Sprachausgabe des Geräts;
-   ohne Sprachausgabe läuft die Folge nach Lesezeit weiter. Öffentlich: Hoerbuch.knopf(kapitelNr, levelListe), Hoerbuch.abspielen(lv). */
+   ohne Sprachausgabe läuft die Folge nach Lesezeit weiter. Öffentlich: Hoerbuch.kopfknopf() (Knopf neben ⚙), Hoerbuch.auswahl(), Hoerbuch.abspielen(lv). */
 (function () {
   'use strict';
   const $ = (...a) => Spiel.hilfen.$(...a);
@@ -142,14 +142,30 @@
     Hoerbuch._lauf = { schirm, abschnitte: liste, index: () => i, pause, weiter, springe };
   }
 
-  // Knopf in der Kapitelliste: ab dem ersten Level dieses Kapitels, sobald eines gelöst ist.
-  function knopf(nr, liste) {
-    const n = liste.filter(geloest).length;
-    if (!n) return null;
-    return $('button', { class: 'hb-start', 'aria-label': `Kapitel ${nr} als Hörbuch anhören`,
-      onclick: () => abspielen(liste.find(geloest)) },
-      $('span', { text: '🎧 Als Hörbuch anhören' }), $('span', { class: 'sterne', text: `${n} von ${liste.length}` }));
+  // Knopf neben den Einstellungen: wählt das Kapitel, ab dem gehört wird (nur Kapitel mit gelösten Leveln).
+  function kopfknopf() {
+    return $('button', { class: 'hb-kopf', 'aria-label': 'Als Hörbuch anhören', text: '🎧', onclick: auswahl });
+  }
+  function auswahl() {
+    const kapitel = {};
+    for (const l of Spiel.levels()) (kapitel[l.kapitel] = kapitel[l.kapitel] || { titel: l.kapitelTitel, liste: [] }).liste.push(l);
+    const o = $('div', { class: 'overlay', role: 'dialog', 'aria-label': 'Hörbuch' });
+    const zu = () => o.remove();
+    const eintraege = Object.entries(kapitel).map(([nr, k]) => {
+      const n = k.liste.filter(geloest).length;
+      return $('button', { class: 'levelknopf' + (n ? '' : ' gesperrt'), disabled: !n,
+        'aria-label': `Ab Kapitel ${nr} hören${n ? '' : ', noch nicht freigespielt'}`,
+        onclick: () => { zu(); abspielen(k.liste.find(geloest)); } },
+        $('span', { text: `${nr}. ${k.titel}` }), $('span', { class: 'sterne', text: n ? `${n}/${k.liste.length}` : '🔒' }));
+    });
+    o.append($('div', { class: 'karton hb-auswahl' },
+      $('h2', { text: '🎧 Hörbuch' }),
+      $('p', { text: 'Ab welchem Kapitel? Es läuft danach von selbst weiter, so weit du gespielt hast.' }),
+      $('div', { class: 'hb-liste' }, eintraege),
+      $('button', { text: 'Abbrechen', onclick: zu })));
+    o.addEventListener('click', e => { if (e.target === o) zu(); });
+    document.getElementById('spiel').append(o);
   }
 
-  window.Hoerbuch = { knopf, abspielen, saetze, _lauf: null };
+  window.Hoerbuch = { kopfknopf, auswahl, abspielen, saetze, _lauf: null };
 })();
