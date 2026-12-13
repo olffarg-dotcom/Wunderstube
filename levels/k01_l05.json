@@ -10,8 +10,8 @@
  "sternzeit": null,
  "schritte": [
   {
-   "mechanik": "kurs",
-   "aufgabe": "Zeichne Farraguts Kurs mit dem Finger von Wegpunkt zu Wegpunkt. Meide die Sperrzonen. Zurückziehen nimmt Felder zurück.",
+   "mechanik": "weichenkurs",
+   "aufgabe": "Stelle die Weichen für Farraguts Kurs: Tippe ein Feld an, um es zu drehen. Der Kurs muss von 1 bis 6 durch alle Wegpunkte führen und die Sperrzonen meiden. Dann „Volle Fahrt!“.",
    "breite": 7,
    "hoehe": 11,
    "wegpunkte": [
@@ -72,11 +72,11 @@
      "name": "Sandwich-Inseln"
     }
    ],
-   "minZuege": 19,
-   "zuglimitPuffer": 4,
+   "zuglimitPuffer": 6,
+   "samen": 11,
    "rasterHinweis": "† Lage der Felder vereinfacht (Raster ca. 30° × 9°)",
    "tipps": [
-    "† Farragut meidet die Magellanstraße und fährt außen um Kap Hoorn. Inseln umfährt er weiträumig."
+    "† Folge dem blauen Kurs vom Start: Wo er abbricht, muss das nächste Feld gedreht werden. Farragut fährt außen um Kap Hoorn, nicht durch die Magellanstraße."
    ]
   }
  ],

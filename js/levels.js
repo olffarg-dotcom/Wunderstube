@@ -147,7 +147,7 @@ window.LEVELS = [
   "schritte": [
    {
     "mechanik": "sortieren-b",
-    "aufgabe": "Prüfe die Erklärungen wie Arronax: Lege jeden Befund auf die Hypothese, die er widerlegt oder stützt.",
+    "aufgabe": "Prüfe die Erklärungen wie Arronax: Lege jeden Befund auf eine Erklärung, gegen die (✗) oder für die (✓) er spricht. Oft passen mehrere.",
     "tafeln": [
      {
       "id": "insel",
@@ -169,28 +169,68 @@ window.LEVELS = [
     "karten": [
      {
       "text": "Es wechselt viel zu schnell die Stelle",
-      "tafel": "insel",
-      "art": "widerlegt"
+      "passt": [
+       {
+        "tafel": "insel",
+        "art": "widerlegt"
+       },
+       {
+        "tafel": "privat",
+        "art": "stuetzt"
+       },
+       {
+        "tafel": "staat",
+        "art": "stuetzt"
+       },
+       {
+        "tafel": "ungeheuer",
+        "art": "stuetzt"
+       }
+      ]
      },
      {
       "text": "Der Bau eines solchen Fahrzeugs bliebe nicht geheim",
-      "tafel": "privat",
-      "art": "widerlegt"
+      "passt": [
+       {
+        "tafel": "privat",
+        "art": "widerlegt"
+       }
+      ]
      },
      {
-      "text": "Die Regierungen dementieren, Rivalen überwachen sich gegenseitig",
-      "tafel": "staat",
-      "art": "widerlegt"
+      "text": "Die Regierungen bestreiten es, und die Staaten überwachen sich gegenseitig",
+      "passt": [
+       {
+        "tafel": "staat",
+        "art": "widerlegt"
+       }
+      ]
      },
      {
-      "text": "Narwalzahn von 2,25 m im Pariser Museum",
-      "tafel": "ungeheuer",
-      "art": "stuetzt"
+      "text": "Ein Narwalzahn von 2,25 m im Pariser Museum",
+      "passt": [
+       {
+        "tafel": "ungeheuer",
+        "art": "stuetzt"
+       }
+      ]
      },
      {
-      "text": "Loch in der Scotia: hartes Werkzeug, das sich selbst herauszog",
-      "tafel": "ungeheuer",
-      "art": "stuetzt"
+      "text": "Loch im Dampfschiff Scotia: ein hartes Werkzeug, das sich selbst wieder herauszog",
+      "passt": [
+       {
+        "tafel": "ungeheuer",
+        "art": "stuetzt"
+       },
+       {
+        "tafel": "privat",
+        "art": "stuetzt"
+       },
+       {
+        "tafel": "staat",
+        "art": "stuetzt"
+       }
+      ]
      }
     ],
     "zuglimitPuffer": 3,
@@ -264,7 +304,7 @@ window.LEVELS = [
      },
      {
       "id": "babirussa",
-      "name": "Für den Babirussa",
+      "name": "Für den Babirussa (Hirscheber†)",
       "symbol": "🐗",
       "richtung": "unten"
      }
@@ -287,23 +327,23 @@ window.LEVELS = [
       "fach": "koffer"
      },
      {
-      "text": "Gerippe des Archiotherium",
+      "text": "Gerippe des Urzeittiers† Archiotherium",
       "fach": "hotel"
      },
      {
-      "text": "Gerippe des Hyracotherium",
+      "text": "Gerippe des Urzeittiers† Hyracotherium",
       "fach": "hotel"
      },
      {
-      "text": "Gerippe des Oreodon",
+      "text": "Gerippe des Urzeittiers† Oreodon",
       "fach": "hotel"
      },
      {
-      "text": "Gerippe des Cheropotamus",
+      "text": "Gerippe des Urzeittiers† Cheropotamus",
       "fach": "hotel"
      },
      {
-      "text": "Kisten mit ausgebalgten Tieren",
+      "text": "Kisten mit ausgebalgten (ausgestopften†) Tieren",
       "fach": "paris"
      },
      {
@@ -380,7 +420,7 @@ window.LEVELS = [
       "einwand": "Ein Riesenpolyp vielleicht …?",
       "karten": [
        {
-        "text": "Noch weniger. Der Polyp ist ein Weichtier mit wenig festem Fleisch. Selbst fünfhundert Fuß lang wäre er für Schiffe wie die Scotia ungefährlich.",
+        "text": "Noch weniger. Der Polyp (ein Krake†) ist ein Weichtier mit wenig festem Fleisch. Selbst fünfhundert Fuß lang wäre er für Schiffe wie die Scotia ungefährlich.",
         "richtig": true
        },
        {
@@ -432,7 +472,7 @@ window.LEVELS = [
       "antwort": "Teufel!"
      },
      {
-      "einwand": "Sie müssten wohl mit acht Zoll dickem Eisenblech beschlagen sein, wie die Panzerfregatten.",
+      "einwand": "Sie müssten wohl mit acht Zoll dickem Eisenblech beschlagen sein, wie die Panzerfregatten (gepanzerte Kriegsschiffe†).",
       "karten": [
        {
         "text": "So ist’s. Und nun denken Sie, was eine solche Masse mit der Schnelligkeit eines Eilzugs an einem Schiffsrumpf anrichten kann.",
@@ -477,8 +517,8 @@ window.LEVELS = [
   "sternzeit": null,
   "schritte": [
    {
-    "mechanik": "kurs",
-    "aufgabe": "Zeichne Farraguts Kurs mit dem Finger von Wegpunkt zu Wegpunkt. Meide die Sperrzonen. Zurückziehen nimmt Felder zurück.",
+    "mechanik": "weichenkurs",
+    "aufgabe": "Stelle die Weichen für Farraguts Kurs: Tippe ein Feld an, um es zu drehen. Der Kurs muss von 1 bis 6 durch alle Wegpunkte führen und die Sperrzonen meiden. Dann „Volle Fahrt!“.",
     "breite": 7,
     "hoehe": 11,
     "wegpunkte": [
@@ -539,11 +579,11 @@ window.LEVELS = [
       "name": "Sandwich-Inseln"
      }
     ],
-    "minZuege": 19,
-    "zuglimitPuffer": 4,
+    "zuglimitPuffer": 6,
+    "samen": 11,
     "rasterHinweis": "† Lage der Felder vereinfacht (Raster ca. 30° × 9°)",
     "tipps": [
-     "† Farragut meidet die Magellanstraße und fährt außen um Kap Hoorn. Inseln umfährt er weiträumig."
+     "† Folge dem blauen Kurs vom Start: Wo er abbricht, muss das nächste Feld gedreht werden. Farragut fährt außen um Kap Hoorn, nicht durch die Magellanstraße."
     ]
    }
   ],
@@ -625,7 +665,7 @@ window.LEVELS = [
     "weichen": [
      {
       "name": "Abteilung",
-      "beleg": "Ein fester Körper, um dem Druck der Tiefe zu widerstehen. Der Polyp „gehört nicht zu den Wirbeltieren“ und hat weiches Fleisch. (Kap. 4)",
+      "beleg": "Ein fester Körper, um dem Druck der Tiefe zu widerstehen. Der Polyp (Krake†) „gehört nicht zu den Wirbeltieren“ und hat weiches Fleisch. (Kap. 4)",
       "ausgaenge": [
        {
         "text": "Wirbeltiere",
@@ -894,7 +934,7 @@ window.LEVELS = [
    },
    {
     "mechanik": "sortieren-b",
-    "aufgabe": "Was ist der Körper? Lege jeden Befund auf die Erklärung, die er widerlegt oder stützt.",
+    "aufgabe": "Was ist der Körper? Lege jeden Befund auf eine Erklärung, gegen die (✗) oder für die (✓) er spricht. Oft passen mehrere.",
     "tafeln": [
      {
       "id": "wal",
@@ -912,23 +952,67 @@ window.LEVELS = [
     "karten": [
      {
       "text": "Hart, undurchdringlich – nicht der weiche Stoff der großen Seesäugetiere",
-      "tafel": "wal",
-      "art": "widerlegt"
+      "passt": [
+       {
+        "tafel": "wal",
+        "art": "widerlegt"
+       },
+       {
+        "tafel": "reptil",
+        "art": "stuetzt"
+       },
+       {
+        "tafel": "fahrzeug",
+        "art": "stuetzt"
+       }
+      ]
      },
      {
       "text": "Neds Harpune „nicht eindringen konnte, und stumpf ward“",
-      "tafel": "wal",
-      "art": "widerlegt"
+      "passt": [
+       {
+        "tafel": "wal",
+        "art": "widerlegt"
+       },
+       {
+        "tafel": "reptil",
+        "art": "stuetzt"
+       },
+       {
+        "tafel": "fahrzeug",
+        "art": "stuetzt"
+       }
+      ]
      },
      {
       "text": "Glatt, poliert, nicht schuppig – keine knochenartige Schilddecke",
-      "tafel": "reptil",
-      "art": "widerlegt"
+      "passt": [
+       {
+        "tafel": "reptil",
+        "art": "widerlegt"
+       },
+       {
+        "tafel": "fahrzeug",
+        "art": "stuetzt"
+       }
+      ]
      },
      {
       "text": "Metallton beim Anklopfen, eingebolzte Platten",
-      "tafel": "fahrzeug",
-      "art": "stuetzt"
+      "passt": [
+       {
+        "tafel": "fahrzeug",
+        "art": "stuetzt"
+       },
+       {
+        "tafel": "wal",
+        "art": "widerlegt"
+       },
+       {
+        "tafel": "reptil",
+        "art": "widerlegt"
+       }
+      ]
      }
     ],
     "zuglimitPuffer": 3,
@@ -1408,11 +1492,11 @@ window.LEVELS = [
     ],
     "karten": [
      {
-      "text": "Sauerstoff aus chlorsaurem Kali, mit Wärme",
+      "text": "Sauerstoff aus chlorsaurem Kali (Kaliumchlorat†), mit Wärme",
       "fach": "chemie"
      },
      {
-      "text": "Kaustisches Kali verzehrt die Kohlensäure",
+      "text": "Kaustisches Kali (Ätzkali†) verzehrt die Kohlensäure",
       "fach": "chemie"
      },
      {

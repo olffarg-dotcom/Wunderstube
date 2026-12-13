@@ -15,6 +15,10 @@ Stand: 12.12.2026
 ## Stand
 Spielbar: Kapitel 1 und 2 komplett (je 7 Level). Es fehlen: Weltkarte/Reisepunkte, Avatar, Bilder K2.
 
+## Bilder
+- Szenenbild: `bilder/kapKK/kKK_NN_name.webp`. Lösungsbild (Auflösung nach dem Rätsel): `bilder/kapKK/kKK_NNb_name.webp` – der Generator (`tools/erzeugen/k01.py`, `k02.py`) findet es automatisch; fehlt es, bleibt das Szenenbild.
+- Begriffe mit Erklärung (antippbar im Text): `js/begriffe.js`.
+
 ## Kapitel 2 – Bilder nachtragen
 - Bis die Bilder da sind, zeigt das Spiel Platzhalter (`bilder/kap02/*.svg`, erzeugt mit `tools/erzeugen/platzhalter_k02.py`).
 - Echtes Bild als `bilder/kap02/k02_NN_name.webp` ablegen, dann `python3 tools/erzeugen/k02.py` und `node tools/bundle.mjs` – der Generator nimmt automatisch das WebP.

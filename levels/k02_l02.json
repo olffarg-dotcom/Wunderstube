@@ -75,7 +75,7 @@
   },
   {
    "mechanik": "sortieren-b",
-   "aufgabe": "Was ist der Körper? Lege jeden Befund auf die Erklärung, die er widerlegt oder stützt.",
+   "aufgabe": "Was ist der Körper? Lege jeden Befund auf eine Erklärung, gegen die (✗) oder für die (✓) er spricht. Oft passen mehrere.",
    "tafeln": [
     {
      "id": "wal",
@@ -93,23 +93,67 @@
    "karten": [
     {
      "text": "Hart, undurchdringlich – nicht der weiche Stoff der großen Seesäugetiere",
-     "tafel": "wal",
-     "art": "widerlegt"
+     "passt": [
+      {
+       "tafel": "wal",
+       "art": "widerlegt"
+      },
+      {
+       "tafel": "reptil",
+       "art": "stuetzt"
+      },
+      {
+       "tafel": "fahrzeug",
+       "art": "stuetzt"
+      }
+     ]
     },
     {
      "text": "Neds Harpune „nicht eindringen konnte, und stumpf ward“",
-     "tafel": "wal",
-     "art": "widerlegt"
+     "passt": [
+      {
+       "tafel": "wal",
+       "art": "widerlegt"
+      },
+      {
+       "tafel": "reptil",
+       "art": "stuetzt"
+      },
+      {
+       "tafel": "fahrzeug",
+       "art": "stuetzt"
+      }
+     ]
     },
     {
      "text": "Glatt, poliert, nicht schuppig – keine knochenartige Schilddecke",
-     "tafel": "reptil",
-     "art": "widerlegt"
+     "passt": [
+      {
+       "tafel": "reptil",
+       "art": "widerlegt"
+      },
+      {
+       "tafel": "fahrzeug",
+       "art": "stuetzt"
+      }
+     ]
     },
     {
      "text": "Metallton beim Anklopfen, eingebolzte Platten",
-     "tafel": "fahrzeug",
-     "art": "stuetzt"
+     "passt": [
+      {
+       "tafel": "fahrzeug",
+       "art": "stuetzt"
+      },
+      {
+       "tafel": "wal",
+       "art": "widerlegt"
+      },
+      {
+       "tafel": "reptil",
+       "art": "widerlegt"
+      }
+     ]
     }
    ],
    "zuglimitPuffer": 3,
