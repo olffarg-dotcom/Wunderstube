@@ -80,7 +80,7 @@
       $('div', { class: 'karton' }, $('h2', { text: f ? f.titel : `Seite ${i + 1}` }),
         f ? $('div', { class: 'quelle', text: `${f.autor} · ${f.quelle}` }) : null,
         $('div', { class: 'nachlesen' }, text.split(/\n\n+/).map(p => $('p', { text: p }))),
-        f && 'speechSynthesis' in window ? $('button', { text: '🔊 Vorlesen', onclick: () => { speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(f.text); u.lang = 'de-DE'; speechSynthesis.speak(u); } }) : null,
+        f && 'speechSynthesis' in window ? $('button', { text: '🔊 Vorlesen', onclick: () => { speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(f.titel + '. ' + f.text.replace(/\* \* \*/g, '')); u.lang = 'de-DE'; speechSynthesis.speak(u); } }) : null,
         $('button', { class: 'haupt', text: 'Schließen', onclick: () => { if ('speechSynthesis' in window) speechSynthesis.cancel(); o.remove(); } })));
     el.append(o);
   }

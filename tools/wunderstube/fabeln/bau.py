@@ -1,0 +1,64 @@
+import json,re,sys
+import os
+Q=os.path.join(os.path.dirname(os.path.abspath(__file__)),'quellen')+'/'
+pg=Q; gr=Q
+def entdashes(t): return t.replace('--','—')
+def prosa(t):
+    ps=[re.sub(r'\s*\n\s*',' ',p.strip()) for p in re.split(r'\n\s*\n',t) if p.strip()]
+    ps=[re.sub(r' {2,}',' ',p) for p in ps]
+    return entdashes('\n\n'.join(ps))
+def vers(t):
+    t=re.sub(r'\n-{4}\n','\n* * *\n',t)
+    ls=[re.sub(r' {2,}',' ',l.rstrip()) for l in t.split('\n')]
+    return entdashes(re.sub(r'\n{3,}','\n\n','\n'.join(ls)).strip())
+# Lessing
+L={o['titel']:o for o in json.load(open(pg+'lessing.json',encoding='utf-8'))}
+raus={'Die Geschichte des alten Wolfs','Der Esel und der Wolf'}
+fix={'"Un du,':'"Und du,','antworibete':'antwortete'}
+lessing=[]
+for t,o in L.items():
+    if t in raus: continue
+    x=o['text']
+    for a,b in fix.items(): x=x.replace(a,b)
+    lessing.append({'titel':t,'autor':'Gotthold Ephraim Lessing','quelle':'Fabeln. Drei Bücher, 1759 · Text: Projekt Gutenberg Nr. 9375','text':prosa(x)})
+# Gellert
+G={o['titel']:o for o in json.load(open(pg+'gellert.json',encoding='utf-8'))}
+gw=['Der Tanzbär','Das Pferd und die Bremse','Der Blinde und der Lahme','Das Heupferd, oder der Grashüpfer','Das Pferd und der Esel','Der Kuckuck','Die Nachtigall und der Kuckuck','Das Kutschpferd','Die junge Ente','Der Zeisig','Das Land der Hinkenden','Das Kartenhaus']
+gellert=[{'titel':t,'autor':'Christian Fürchtegott Gellert','quelle':'Fabeln und Erzählungen, 1746–48 · Text: Projekt Gutenberg Nr. 9335','text':vers(G[t]['text'])} for t in gw]
+# Grimm
+grimm=[]
+for o in json.load(open(gr+'grimm2.json',encoding='utf-8')):
+    if o['titel'] in ('Die Brosamen auf dem Tisch','Lieb und Leid theilen'): continue
+    grimm.append({'titel':o['titel'],'autor':'Brüder Grimm','quelle':f"Kinder- und Haus-Märchen, {o['band']}, 7. Aufl. 1857, S. {o['seiten']} · Text: Wikisource",'text':o['text']})
+# Max und Moritz
+s=open(pg+'max-und-moritz-pg17161.txt',encoding='utf-8').read().replace('\r','')
+s=s.split('_VORWORT._')[1].split('*** END OF')[0]
+s=s.replace('Alles fliegt in [im] Pulverblitz.','Alles fliegt im Pulverblitz.')
+s=s.replace("»Danke, wohl bekomm' es euch!« --\n[»Danke,« - »wohl bekomm' es euch!« --]","»Danke,« - »wohl bekomm' es euch!« --")
+s=re.sub(r'\n\[Illustration:[^\]]*\]\n','\n',s)
+assert '[' not in s, re.findall(r'.*\[.*',s)
+teile=re.split(r'\n_([^_\n]+)_\n',s)
+namen=['Vorwort']+teile[1::2]; texte=teile[0::2]
+mm=[]
+for n,t in zip(namen,texte):
+    n=n.strip().rstrip('.')
+    n={'SCHLUSS':'Schluß'}.get(n,n)
+    mm.append({'titel':'Max und Moritz – '+n,'autor':'Wilhelm Busch','quelle':'Max und Moritz. Eine Bubengeschichte in sieben Streichen, 1865 · 53. Aufl. München 1906 · Text: Projekt Gutenberg Nr. 17161','text':vers(t)})
+print(len(lessing),len(gellert),len(grimm),len(mm),[m['titel'] for m in mm])
+# Reihenfolge: kurze zuerst, Autoren abwechselnd; Max und Moritz zusammenhängend ab Seite 41
+k=lambda e:len(e['text'])
+lessing.sort(key=k); grimm.sort(key=k); gellert.sort(key=k)
+n_l=80-len(mm)-len(grimm)-len(gellert)
+lessing=lessing[:n_l]
+pools=[lessing,grimm,lessing,gellert]
+rest=[];i=0
+while any(pools):
+    p=pools[i%4]
+    if p: rest.append(p.pop(0))
+    i+=1
+alle=rest[:40]+mm+rest[40:]
+assert len(alle)==80,len(alle)
+js='/* Fabelbuch der Wunderstube: 80 gemeinfreie Texte im Originalwortlaut.\n   Erzeugt mit tools/wunderstube/fabeln/bau.py – nicht von Hand bearbeiten.\n   Eingriffe: Zeilenumbrüche der Vorlagen zusammengeführt, „--“ als Gedankenstrich, Kopfzeilen und\n   Bildhinweise entfernt, offensichtliche Satzfehler der Vorlagen berichtigt (siehe bau.py). */\nwindow.WUNDERSTUBE_FABELN = '+json.dumps(alle,ensure_ascii=False,indent=1)+';\n'
+open(sys.argv[1] if len(sys.argv)>1 else os.path.join(os.path.dirname(os.path.abspath(__file__)),'../../../js/zeitvertreib/daten/fabeln.js'),'w',encoding='utf-8').write(js)
+from collections import Counter
+print(Counter(e['autor'] for e in alle), max(map(k,alle)))
