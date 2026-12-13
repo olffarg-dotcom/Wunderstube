@@ -46,9 +46,41 @@
           $('span', { class: 'zv-kurz', text: sp.kurz }),
           $('span', { class: 'zv-stand', text: stand }));
       })),
+      $('button', { class: 'ws-fabelknopf', text: `📜 Fabelbuch – ${siegelGesamt()} von ${spiele.filter(sp => sp.art === 'level').length * 10} Seiten`, onclick: fabelbuch }),
       $('button', { text: '← Zur Geschichte', onclick: () => Spiel.uebersicht() }),
       $('p', { class: 'hinweis-klein', text: 'Die Spiele sind eigene Entwürfe, nicht aus den Büchern. Werte (Punkte, Belohnungen) sind Startwerte.' })
     ));
+  }
+
+  // Fabelbuch: jede Seite wird durch ein Siegel (Meisterstück) freigeschaltet
+  function siegelGesamt() {
+    let n = 0; for (const sp of spiele) { if (sp.art !== 'level') continue; const d = daten(sp.id); for (let b = 10; b <= 100; b += 10) if (d.sterne[b]) n++; }
+    return n;
+  }
+  function fabelbuch() {
+    anhalten();
+    const fab = window.WUNDERSTUBE_FABELN || [], offen = siegelGesamt(), gesamt = spiele.filter(sp => sp.art === 'level').length * 10;
+    const seite = $('div', { class: 'schirm uebersicht ws-fabelbuch' });
+    $(seite, {},
+      $('div', { class: 'ws-kopf' }, $('button', { 'aria-label': 'Zur Wunderstube', text: '←', onclick: sammlung }), $('h1', { text: '📜 Fabelbuch' }), $('span')),
+      $('p', { class: 'unter', text: `Jedes Siegel aus einem Meisterstück öffnet eine Seite. ${offen} von ${gesamt} Seiten offen.` }),
+      $('div', { class: 'ws-seiten' }, Array.from({ length: gesamt }, (_, i) => {
+        const f = fab[i], frei = i < offen;
+        return $('button', { class: 'ws-seite' + (frei ? '' : ' zu'), disabled: !frei, onclick: () => lesen(seite, f, i) },
+          $('span', { class: 'nr', text: String(i + 1) }),
+          $('span', { text: frei ? (f ? f.titel : 'Text folgt') : '🔒' }));
+      })));
+    Spiel.zeige(seite);
+  }
+  function lesen(el, f, i) {
+    const text = f ? f.text : 'Diese Seite ist freigeschaltet. Der Text (eine gemeinfreie Fabel oder ein Märchen im Originalwortlaut) wird noch eingetragen.';
+    const o = $('div', { class: 'overlay lesen', role: 'dialog', 'aria-label': f ? f.titel : `Seite ${i + 1}` },
+      $('div', { class: 'karton' }, $('h2', { text: f ? f.titel : `Seite ${i + 1}` }),
+        f ? $('div', { class: 'quelle', text: `${f.autor} · ${f.quelle}` }) : null,
+        $('div', { class: 'nachlesen' }, text.split(/\n\n+/).map(p => $('p', { text: p }))),
+        f && 'speechSynthesis' in window ? $('button', { text: '🔊 Vorlesen', onclick: () => { speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(f.text); u.lang = 'de-DE'; speechSynthesis.speak(u); } }) : null,
+        $('button', { class: 'haupt', text: 'Schließen', onclick: () => { if ('speechSynthesis' in window) speechSynthesis.cancel(); o.remove(); } })));
+    el.append(o);
   }
 
   // Levelpfad: Blöcke à 10 Level, Meisterstück am Blockende
@@ -145,7 +177,7 @@
         d.sterne[level] = Math.max(d.sterne[level] || 0, s);
         if (level === d.level) d.level++;
         K.speichern();
-        const siegel = meister && erstesMal ? $('p', { class: 'ws-siegel-text' }, $('span', { class: 'ws-siegel', text: '❦' }), ` Siegel für Block ${level / 10}!`) : null;
+        const siegel = meister && erstesMal ? $('p', { class: 'ws-siegel-text' }, $('span', { class: 'ws-siegel', text: '❦' }), ` Siegel für Block ${level / 10}! Neue Seite im Fabelbuch.`) : null;
         const weiter = level < alle.length ? [['Nächstes Level', () => starten(sp, level + 1), true]] : [];
         abschluss(s, [text, s < 3 && sp.dreiSterne ? `3 Sterne: ${sp.dreiSterne}` : ''], [...weiter, ['Levelpfad', () => pfad(sp), !weiter.length]], siegel);
       },
@@ -171,7 +203,7 @@
 
   window.Zeitvertreib = {
     registrieren(sp) { spiele.push(sp); },
-    sammlung, pfad: id => pfad(spiele.find(s => s.id === id)),
+    sammlung, fabelbuch, pfad: id => pfad(spiele.find(s => s.id === id)),
     starten: (id, n) => starten(spiele.find(s => s.id === id), n), _zufall: zufall, spiele, _laufend: () => laufend
   };
 })();

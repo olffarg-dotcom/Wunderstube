@@ -144,7 +144,9 @@
 /* Schatzkammer */
 .sk-kammer { position: relative; width: min(94%, calc((100dvh - 290px) * .9)); margin-top: 8px; }
 .sk-kachel { position: absolute; min-width: 0; min-height: 0; padding: 0; border: 2px solid var(--tinte); border-radius: 6px; background: linear-gradient(#f3ead3, #d9c9a6); box-shadow: 0 3px 0 #8a7a5a, 0 4px 6px rgba(0,0,0,.4); display: flex; align-items: center; justify-content: center; }
-.sk-kachel span { font-size: min(6vw, 1.6rem); }
+.sk-kachel span { width: 88%; height: 88%; display: flex; }
+.sk-kachel svg, .sk-platz svg { width: 100%; height: 100%; }
+.sk-kachel .sk-zu { align-items: center; justify-content: center; font-weight: bold; font-size: 1.3rem; color: var(--tinte-hell); }
 .sk-kachel.bedeckt { filter: brightness(.6); }
 .sk-kachel:disabled { opacity: 1; }
 .sk-leiste { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; width: 100%; max-width: 420px; padding: 6px; margin-top: auto; background: #4a3220; border: 3px solid #8a6a4a; border-radius: 8px; }
@@ -162,3 +164,10 @@
 .sp-zelle.kristall.an { filter: drop-shadow(0 0 6px #fff8c0); }
 .sp-strahlen { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
 .sp-strahlen polyline { fill: none; stroke-width: .12; stroke-linecap: round; stroke-linejoin: round; opacity: .9; filter: drop-shadow(0 0 .1px #fff); }
+
+/* Fabelbuch */
+.ws-fabelknopf { width: 100%; margin-bottom: 8px; background: #f3e2a9; }
+.ws-seiten { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin-top: 10px; }
+.ws-seite { display: flex; gap: 8px; align-items: center; text-align: left; font-size: .85rem; }
+.ws-seite .nr { font-weight: bold; color: var(--gold); min-width: 1.6em; }
+.ws-seite.zu { border-style: dashed; }
