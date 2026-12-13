@@ -1,6 +1,7 @@
 {
   "name": "Wunderstube – Geschichten und Spiele",
   "short_name": "Wunderstube",
+  "id": "./",
   "lang": "de",
   "start_url": "./",
   "display": "standalone",
