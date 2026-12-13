@@ -12,7 +12,8 @@ NOWAFFE = 'guns, rifles, harpoons, bows, arrows, slings, axes, knives, hunting, 
 HUELLE = 'the long cigar-shaped hull with blackish iron plates overlapping like roof tiles, a low railing, a low housing with thick lens-shaped glass'
 SALON = 'the great salon of the submarine with gilt-framed paintings, glass cases of shells and an organ, electric light from the ceiling'
 def taucher(n, rest=''):
-    prompts.FIG[f'taucher{n}'] = f"{n} divers, all in identical gear: {TAUCHER}" + (f'; {rest}' if rest else '')
+    zeug = TAUCHER if not any(w in rest for w in ('carr', 'hold', 'pick', 'harpoon', 'staff')) else TAUCHER.replace(', empty hands', '')
+    prompts.FIG[f'taucher{n}'] = f"{n} divers, all in identical gear: {zeug}" + (f'; {rest}' if rest else '')
     prompts.REF[f'taucher{n}'] = ''
     return f'taucher{n}'
 def kopf(kap, titel, quelle, fest):
