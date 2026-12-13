@@ -1,0 +1,86 @@
+{
+ "id": "k07_l04",
+ "kapitel": 7,
+ "kapitelTitel": "Indischer Ozean und die Perle",
+ "level": 4,
+ "titel": "Ein neuer Vorschlag",
+ "buch": "Bd. 2, Kap. 2 (erster Teil)",
+ "bild": "bilder/kap07/k07_04_ein-neuer-vorschlag.svg",
+ "szene": "Am 28. Januar taucht der Nautilus mittags auf, acht Meilen vor einem Land mit zweitausend Fuß hohen Bergen: Ceylon, die Perle an der Spitze Indiens. Nemo tritt mit dem Lieutenant in den Salon. „Die Insel Ceylon ist durch ihre Perlenfischereien berühmt. Würde es Ihnen angenehm sein, eine solche zu besuchen?“ Die Fischer sind noch nicht da; sie kommen erst im März in den Golf von Manaar. Dann arbeiten dreihundert Boote dreißig Tage lang, jedes mit zehn Ruderern und zehn Fischern. Die Taucher steigen auf zwölf Meter hinab, einen Stein zwischen den Füßen, und reißen mit einem kleinen Netz alle Muscheln los, die sie fassen können. „Ein trauriges Gewerbe“, sagt Arronax. Für eine Muschel mit Perle bekommen sie meist nur einen Sou.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "zahlenrad",
+   "ohneZeit": true,
+   "aufgabe": "Im März kommen die Perlenfischer in den Golf von Manaar.",
+   "frage": "Dreihundert Boote, jedes mit zehn Ruderern und zehn Fischern. Wie viele Männer sind es zusammen?",
+   "vorText": "300 × 20 =",
+   "nachText": "Männer",
+   "loesung": 6000,
+   "stellen": 4,
+   "tipps": [
+    "Jedes Boot trägt zwanzig Männer."
+   ],
+   "notiz": "Die Perlenfischer von Ceylon (Bd. 2, Kap. 2): Im März kommen dreihundert Boote in den Golf von Manaar; jedes ist mit zehn Ruderern und zehn Fischern besetzt. Wie lange halten Taucher aus? Im Durchschnitt nach Nemo nur dreißig Sekunden. Manche Taucher bringen es auf siebenundfünfzig Sekunden, sehr geschickte auf siebenundachtzig, doch die sind selten. Der Engländer Parceval berichtet von einem Taucher, der fünf Minuten unter Wasser blieb; das hält Nemo für wenig glaubhaft."
+  },
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Wie lange halten die Taucher unter Wasser aus? Lege jede Zeit zu ihrer Gruppe.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "Im Durchschnitt"
+    },
+    {
+     "id": "g2",
+     "label": "Manche Taucher"
+    },
+    {
+     "id": "g3",
+     "label": "Sehr geschickte, aber selten"
+    },
+    {
+     "id": "g4",
+     "label": "Parcevals Bericht (wenig glaubhaft)"
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "30 Sekunden"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "57 Sekunden"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "87 Sekunden"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "5 Minuten"
+    }
+   ],
+   "minZuege": 4,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Durchschnitt am kürzesten, Parcevals Bericht am längsten (und wenig glaubhaft)."
+   ]
+  }
+ ],
+ "aufloesung": "„Sie fürchten sich doch nicht vor den Haifischen?“, fragt Nemo beiläufig. „Wir können unterwegs vielleicht einen erlegen; es ist eine recht interessante Jagd. Also auf morgen, in aller Frühe.“ Arronax spürt kalten Schweiß auf der Stirn. Einen Bären in den Bergen jagen, gern; aber Haie in ihrem eigenen Element? Er hofft, Conseil werde nicht mitgehen wollen, damit er sich entschuldigen kann. Doch Ned und Conseil kommen heiter herein: Nemo hat sie eingeladen, ganz wie ein Gentleman, und von Haien nichts gesagt.",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 12,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Golf von Manaar",
+  "text": "Meeresbucht im Nordwesten Ceylons, gebildet durch die Insel Manaar. Hier liegt eine Perlmuschelbank, die sich über zwanzig Meilen erstreckt. Die Fischereien gehören seit dem Vertrag von Amiens (1802) den Engländern."
+ }
+}

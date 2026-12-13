@@ -1,0 +1,143 @@
+{
+ "id": "k07_l05",
+ "kapitel": 7,
+ "kapitelTitel": "Indischer Ozean und die Perle",
+ "level": 5,
+ "titel": "Was ist eine Perle?",
+ "buch": "Bd. 2, Kap. 2 (zweiter Teil)",
+ "bild": "bilder/kap07/k07_05_was-ist-eine-perle.svg",
+ "szene": "Ned und Conseil setzen sich auf den Divan. „Mein Herr, was ist denn eigentlich eine Perle?“, fragt Ned. Arronax hat gerade das Buch eines Engländers über Ceylon gelesen und erklärt: Jeder sieht die Perle anders. Die schönste bildet die Perlenauster, deren Inneres mit Perlmutter ausgekleidet ist. Zum Kern hat jede Perle ein kleines hartes Körperchen, um das sich in einigen Jahren Schicht um Schicht Perlmutter legt. Und sortiert werden die Perlen mit elf Sieben, die verschieden viele Löcher haben.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Was ist eine Perle? Lege jede Antwort zu dem, der die Perle so sieht.",
+   "tafeln": [
+    {
+     "id": "dichter",
+     "name": "Dichter"
+    },
+    {
+     "id": "orient",
+     "name": "Orientalen"
+    },
+    {
+     "id": "frauen",
+     "name": "Frauen"
+    },
+    {
+     "id": "chemiker",
+     "name": "Chemiker"
+    },
+    {
+     "id": "natur",
+     "name": "Naturkundige"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Eine Träne des Meeres",
+     "passt": [
+      {
+       "tafel": "dichter",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Ein fest gewordener Tautropfen",
+     "passt": [
+      {
+       "tafel": "orient",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Ein Kleinod für Finger, Hals oder Ohr",
+     "passt": [
+      {
+       "tafel": "frauen",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Phosphorsaures und kohlensaures Salz mit etwas Leim",
+     "passt": [
+      {
+       "tafel": "chemiker",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Eine krankhafte Ausscheidung des Perlmutter-Organs",
+     "passt": [
+      {
+       "tafel": "natur",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 5,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Träne: Dichter. Tautropfen: Orient. Schmuck: Frauen. Salze: Chemiker. Ausscheidung: Naturkundige."
+   ],
+   "notiz": "Was ist eine Perle? (Bd. 2, Kap. 2): Für den Dichter eine Träne des Meeres; für die Orientalen ein fest gewordener Tautropfen; für die Frauen ein Kleinod, das sie am Finger, am Hals oder am Ohr tragen; für den Chemiker eine Mischung von phosphorsaurem und kohlensaurem Salz mit ein wenig Leim; für den Naturkundigen eine krankhafte Ausscheidung des Organs, das bei einigen Muscheln die Perlmutter erzeugt.\n\nDie Siebe: Perlen, die in den Sieben mit zwanzig bis achtzig Löchern zurückbleiben, sind ersten Ranges; die bei hundert bis achthundert Löchern nicht durchfallen, bilden die zweite Sorte; für die dritte Sorte, die Saatperlen, braucht man Siebe mit neunhundert bis tausend Löchern."
+  },
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Die Siebe: Welche Perlen bleiben in welchem Sieb? Lege jedes Sieb zu seiner Sorte.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "Erste Sorte"
+    },
+    {
+     "id": "g2",
+     "label": "Zweite Sorte"
+    },
+    {
+     "id": "g3",
+     "label": "Saatperlen"
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Sieb mit 20 bis 80 Löchern"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Sieb mit 100 bis 800 Löchern"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Sieb mit 900 bis 1000 Löchern"
+    }
+   ],
+   "minZuege": 3,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Je weniger Löcher, desto größer die Löcher, desto größer die Perlen, die zurückbleiben."
+   ]
+  }
+ ],
+ "aufloesung": "Ned hat seiner Braut Kat Tender einmal ein Perlenhalsband für anderthalb Dollar gekauft. „Unechte Perlen“, lacht Arronax, „Glaskugeln, innen mit Fischschuppen-Essenz bestrichen.“ – „Vielleicht hat Kat Tender deshalb einen anderen geheiratet“, sagt Ned nachdenklich. Die schönste Perle aber, meint Arronax, besitzt Nemo selbst, im Glaskasten des Salons: gut zwei Millionen Franken wert. „Könnten wir morgen nicht eine gleiche finden?“, fragt Ned. Dann wagt Arronax die Frage: „Fürchten Sie sich vor den Haifischen?“ – „Ich, ein Harpunier von Profession?“ Und Conseil: „Wenn mein Herr den Haien trotzt, warum nicht auch sein treuer Diener?“",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 12,
+  "gegenstand": "Perlensieb",
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Perle",
+  "text": "Perlmutter, die Kugelform annimmt, entweder an der Schale festsitzend oder frei im Fleisch der Muschel. Kern ist ein kleines hartes Körperchen, um das sich der Perlmutterstoff in konzentrischen Ringen legt. Der Preis richtet sich nach Größe, Form, Wasser, Farbe und „Orient“, dem schillernden Glanz."
+ }
+}

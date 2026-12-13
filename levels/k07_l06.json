@@ -1,0 +1,154 @@
+{
+ "id": "k07_l06",
+ "kapitel": 7,
+ "kapitelTitel": "Indischer Ozean und die Perle",
+ "level": 6,
+ "titel": "Die Riesenmuschel",
+ "buch": "Bd. 2, Kap. 3 (erster Teil)",
+ "bild": "bilder/kap07/k07_06_die-riesenmuschel.svg",
+ "szene": "Um vier Uhr morgens weckt der Steward Arronax. Fünf Matrosen rudern die vier im Boot in der Dunkelheit nach Süden; nur alle zehn Sekunden fallen die Ruderschläge. Um sechs Uhr wird es plötzlich Tag, wie in den Tropen ohne Dämmerung. Das Meer ist leer, kein Fischer weit und breit. Über einem der höchsten Punkte der Perlenbank, nur einen Meter tief, fällt der Anker. Sie ziehen die Anzüge an, doch ohne Lampen: Ihr Licht könnte einen gefährlichen Bewohner anlocken, sagt Nemo. Statt Gewehren gibt er jedem eine Klinge für den Gürtel; Ned nimmt seine Harpune mit. Dann steigen sie auf ebenen Sand, anderthalb Meter tief, und folgen Nemo auf Pfaden, die nur er zu kennen scheint.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Über die Perlenbank: Ziehe den Weg der Taucher vom Boot durch alle Wegpunkte bis zur Grotte. Felsen und festsitzende Muscheln versperren den Weg.",
+   "breite": 6,
+   "hoehe": 10,
+   "wegpunkte": [
+    {
+     "x": 0,
+     "y": 0,
+     "name": "Vom Boot auf ebenen Sand (1,5 m)"
+    },
+    {
+     "x": 3,
+     "y": 2,
+     "name": "Fast ebener Boden (5 m)"
+    },
+    {
+     "x": 1,
+     "y": 4,
+     "name": "Straße aus runden Felsstücken"
+    },
+    {
+     "x": 4,
+     "y": 5,
+     "name": "Die Perlmuschelbank"
+    },
+    {
+     "x": 5,
+     "y": 7,
+     "name": "Hoher Punkt: der Arm reicht über das Wasser"
+    },
+    {
+     "x": 2,
+     "y": 9,
+     "name": "Die Grotte"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 1,
+     "y": 1,
+     "kurz": "▲",
+     "name": "zugespitzte Felsen"
+    },
+    {
+     "x": 2,
+     "y": 1,
+     "kurz": "▲",
+     "name": "zugespitzte Felsen"
+    },
+    {
+     "x": 4,
+     "y": 1,
+     "kurz": "▲",
+     "name": "zugespitzte Felsen"
+    },
+    {
+     "x": 2,
+     "y": 3,
+     "kurz": "▲",
+     "name": "zugespitzte Felsen"
+    },
+    {
+     "x": 3,
+     "y": 3,
+     "kurz": "▲",
+     "name": "zugespitzte Felsen"
+    },
+    {
+     "x": 0,
+     "y": 5,
+     "kurz": "▲",
+     "name": "zugespitzte Felsen"
+    },
+    {
+     "x": 2,
+     "y": 6,
+     "kurz": "▲",
+     "name": "zugespitzte Felsen"
+    },
+    {
+     "x": 3,
+     "y": 6,
+     "kurz": "▲",
+     "name": "zugespitzte Felsen"
+    },
+    {
+     "x": 4,
+     "y": 8,
+     "kurz": "▲",
+     "name": "zugespitzte Felsen"
+    },
+    {
+     "x": 1,
+     "y": 8,
+     "kurz": "▲",
+     "name": "zugespitzte Felsen"
+    },
+    {
+     "x": 3,
+     "y": 5,
+     "kurz": "◍",
+     "name": "Perlmuscheln, fest angeheftet"
+    },
+    {
+     "x": 4,
+     "y": 6,
+     "kurz": "◍",
+     "name": "Perlmuscheln, fest angeheftet"
+    },
+    {
+     "x": 1,
+     "y": 9,
+     "kurz": "▒",
+     "name": "Felsen der Grotte"
+    },
+    {
+     "x": 3,
+     "y": 9,
+     "kurz": "▒",
+     "name": "Felsen der Grotte"
+    }
+   ],
+   "zuglimitPuffer": 4,
+   "minZuege": 21,
+   "rasterHinweis": "† Raster vereinfacht; das Buch nennt nur die Folge der Wegstücke.",
+   "tipps": [
+    "† Erst nach rechts auf den ebenen Boden, dann links zur Felsstraße, rechts zur Bank, rechts hinauf zum hohen Punkt, dann links hinab zur Grotte."
+   ],
+   "notiz": "Der Weg (Bd. 2, Kap. 3): Vom Boot aus fassen sie anderthalb Meter tief Grund auf ebenem Sand. Nach zehn Minuten sind sie fünf Meter tief, der Boden wird fast eben. Dann wird aus dem Sand eine Straße mit runden Felsstücken. Gegen sieben Uhr betreten sie die Perlmuschelbank; die Muscheln sind mit braunem Byssus fest angeheftet. Danach steigt der Boden, bis Arronax’ Arm über den Meeresspiegel reicht. Zuletzt stoßen sie auf hohe, zugespitzte Felsen, und eine ungeheure Grotte öffnet sich."
+  }
+ ],
+ "aufloesung": "Unter einem Gewölbe auf Säulen wie aus toskanischer Baukunst führt ein steiler Abhang in einen runden Schacht. Dort zeigt Nemo auf eine Riesen-Tridacne, eine Muschel von mehr als zwei Metern, größer als das Becken im Salon, schätzungsweise dreihundert Kilogramm schwer. Ihre Schalen stehen ein wenig offen. Nemo schiebt seinen Dolch dazwischen und hebt den Mantel des Tieres: Darunter liegt frei eine Perle so groß wie eine Kokosnuss, kugelrund, klar, von unschätzbarem Wert. Arronax streckt die Hand aus; Nemo hält ihn zurück und lässt die Schalen sich wieder schließen. Er lässt die Perle wachsen, Jahr um Jahr, eine Schicht nach der anderen, bis sie eines Tages in sein Museum kommt.",
+ "belohnung": {
+  "ep": 150,
+  "perlen": 15,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Tridacne",
+  "text": "Riesenmuschel; die in der Grotte misst über zwei Meter und wiegt nach Arronax' Schätzung dreihundert Kilogramm. Eine solche Muschel enthält fünfzehn Kilo Fleisch. Mit ihrem Byssus ist sie an eine Granitplatte geheftet."
+ }
+}

@@ -5835,5 +5835,881 @@ window.LEVELS = [
    "text": "Kolonien kleiner Polypen in einem zerbrechlichen, steinigen Gehäuse; alle stammen durch Sprossen von einem Erzeuger ab, leben getrennt und doch gemeinsam. Lange zählte man sie zu den Mineralien oder Pflanzen; erst 1694 wies ihnen Peyssonnel (im Buch „Prysonnet“) ihren Platz im Tierreich zu."
   },
   "datei": "k06_l06.json"
+ },
+ {
+  "id": "k07_l01",
+  "kapitel": 7,
+  "kapitelTitel": "Indischer Ozean und die Perle",
+  "level": 1,
+  "titel": "Der Indische Ozean",
+  "buch": "Bd. 2, Kap. 1 (erster Teil)",
+  "bild": "bilder/kap07/k07_01_der-indische-ozean.svg",
+  "szene": "Nemo und seine Toten ruhen dort, wo kein Ungeheuer und kein Mensch sie stört. Immer dasselbe unversöhnliche Misstrauen gegen die menschliche Gesellschaft! Conseil hält Nemo für einen verkannten Gelehrten, ein unverstandenes Genie, das sich der Täuschungen der Welt müde ins Meer geflüchtet hat. Arronax genügt das nicht. Die Nacht im Gefängnis, das weggerissene Fernrohr, die tödliche Wunde des Mannes, die von einem „Stoß des Nautilus“ kommen soll: Vielleicht dient das furchtbare Fahrzeug nicht nur Nemos Freiheit, sondern auch fürchterlichen Vergeltungen. Am 21. Januar sieht Arronax auf der Plattform, wie ein Matrose die Fenster der Leuchte putzt: Linsenförmige Ringe wie bei Leuchttürmen verstärken das Licht hundertfach. Dann geht es westwärts, fünf Tage lang, hundert bis zweihundert Meter tief durch den Indischen Ozean.",
+  "sternzeit": null,
+  "schritte": [
+   {
+    "mechanik": "sortieren-b",
+    "aufgabe": "Wer ist Kapitän Nemo? Lege jedes Zeichen zu der Meinung, die es stützt.",
+    "tafeln": [
+     {
+      "id": "conseil",
+      "name": "Conseil: ein verkanntes Genie"
+     },
+     {
+      "id": "arronax",
+      "name": "Arronax: Er plant Vergeltung"
+     }
+    ],
+    "karten": [
+     {
+      "text": "Er erwidert die Gleichgültigkeit der Menschen mit Verachtung",
+      "passt": [
+       {
+        "tafel": "conseil",
+        "art": "stuetzt"
+       }
+      ]
+     },
+     {
+      "text": "Er ist der Täuschungen der Welt müde",
+      "passt": [
+       {
+        "tafel": "conseil",
+        "art": "stuetzt"
+       }
+      ]
+     },
+     {
+      "text": "Im Meer hat sein Geist freies Wirken",
+      "passt": [
+       {
+        "tafel": "conseil",
+        "art": "stuetzt"
+       }
+      ]
+     },
+     {
+      "text": "Die Nacht im Gefängnis, betäubt durch Schlaf",
+      "passt": [
+       {
+        "tafel": "arronax",
+        "art": "stuetzt"
+       }
+      ]
+     },
+     {
+      "text": "Das Fernrohr, gewaltsam weggerissen",
+      "passt": [
+       {
+        "tafel": "arronax",
+        "art": "stuetzt"
+       }
+      ]
+     },
+     {
+      "text": "Die tödliche Wunde, angeblich von einem Stoß des Nautilus",
+      "passt": [
+       {
+        "tafel": "arronax",
+        "art": "stuetzt"
+       }
+      ]
+     }
+    ],
+    "minZuege": 6,
+    "zuglimitPuffer": 2,
+    "tipps": [
+     "† Was nach Flucht vor den Menschen klingt, passt zu Conseil; die rätselhaften Ereignisse der letzten Tage zu Arronax."
+    ],
+    "notiz": "Zwei Meinungen (Bd. 2, Kap. 1): Conseil hält Nemo für einen verkannten Gelehrten, der den Menschen ihre Gleichgültigkeit mit Verachtung erwidert, für ein unverstandenes Genie, das der Täuschungen der Welt müde ist und sich ins Meer geflüchtet hat, wo sein Geist frei wirken kann. Arronax denkt an das Geheimnis der letzten Nacht, als sie gefangen und durch Schlaf gefesselt waren, an das gewaltsam weggerissene Fernrohr und an die tödliche Wunde des Mannes, die von einem Stoß des Nautilus herrühren sollte. Er vermutet „fürchterliche Repressalien“, also Vergeltung.\n\nVom 21. bis 23. Januar fährt der Nautilus 250 Lieues in 24 Stunden, also 540 Meilen."
+   },
+   {
+    "mechanik": "zahlenrad",
+    "ohneZeit": true,
+    "aufgabe": "Vom 21. bis 23. Januar fährt der Nautilus 540 Meilen in 24 Stunden.",
+    "frage": "Wie viele ganze Meilen sind das in einer Stunde (abgerundet)?",
+    "vorText": "540 : 24 ≈",
+    "nachText": "Meilen",
+    "loesung": 22,
+    "stellen": 2,
+    "tipps": [
+     "24 × 20 = 480; es bleiben 60, das reicht für zwei weitere Stunden-Portionen."
+    ]
+   }
+  ],
+  "aufloesung": "Gebunden sind sie an Nemo durch nichts, kein Ehrenwort hält sie. Sie sind Gefangene, höflich „Gäste“ genannt. Ned wird die erste Gelegenheit zur Flucht nutzen, und Arronax wird mitgehen, wenn auch mit Bedauern: Der Gefangene sehnt sich nach Freiheit, der Gelehrte fürchtet sie. Am 24. Januar fährt der Nautilus dicht an der Insel Keeling vorbei, die Darwin besucht hat: Korallen, prachtvolle Kokospalmen, menschenleer. Dann geht es nordwestlich auf die Spitze Indiens zu. „Zivilisierte Länder!“, sagt Ned. „Ist da nicht der rechte Zeitpunkt?“ – „Nein, Ned. Er kommt nach Europa zurück, mag er uns dahin führen.“",
+  "belohnung": {
+   "ep": 120,
+   "perlen": 12,
+   "hinweis": "† Platzhalter"
+  },
+  "logbuch": {
+   "titel": "Leuchte des Nautilus",
+   "text": "Linsenförmige Ringe wie bei Leuchttürmen verstärken ihr Licht hundertfach und halten es in der richtigen Ebene. Das Licht entsteht im luftleeren Raum, daher ist es gleichmäßig und stark."
+  },
+  "datei": "k07_l01.json"
+ },
+ {
+  "id": "k07_l02",
+  "kapitel": 7,
+  "kapitelTitel": "Indischer Ozean und die Perle",
+  "level": 2,
+  "titel": "Die Argonauten",
+  "buch": "Bd. 2, Kap. 1 (zweiter Teil)",
+  "bild": "bilder/kap07/k07_02_die-argonauten.svg",
+  "szene": "Die Tage vergehen mit Spaziergängen auf der Plattform, mit Lesen und dem Tagebuch. Über dem Meer ziehen Seevögel: Albatrosse, die schreien wie ein Esel, Fregattvögel, die im reißenden Flug Fische von der Oberfläche holen, rotgesprenkelte Phaëtons. In den Netzen finden sich Karettschildkröten, vor den Fenstern Kofferfische mit Panzern aus echtem Knochen. Am 25. Januar bleibt der Nautilus den ganzen Tag an der Oberfläche. Gegen fünf Uhr abends begegnen Arronax und Conseil einer Flotte von mehreren hundert Argonauten. Die Alten hielten das zierliche Tierchen für ein Glückszeichen und nannten es Nautilus.",
+  "sternzeit": 40,
+  "schritte": [
+   {
+    "mechanik": "sortieren-a",
+    "aufgabe": "Über und unter dem Wasser: Wische jede Karte zu den Seevögeln oder zu den Meerestieren – oder tippe das Fach an.",
+    "tempo": 2,
+    "faecher": [
+     {
+      "id": "voegel",
+      "name": "Seevögel",
+      "symbol": "🕊",
+      "richtung": "links"
+     },
+     {
+      "id": "meer",
+      "name": "Meerestiere",
+      "symbol": "🐢",
+      "richtung": "rechts"
+     }
+    ],
+    "karten": [
+     {
+      "text": "Albatros",
+      "fach": "voegel"
+     },
+     {
+      "text": "Fregattvogel",
+      "fach": "voegel"
+     },
+     {
+      "text": "Phaëton",
+      "fach": "voegel"
+     },
+     {
+      "text": "Meerschwalbe",
+      "fach": "voegel"
+     },
+     {
+      "text": "Karettschildkröte",
+      "fach": "meer"
+     },
+     {
+      "text": "Kofferfisch",
+      "fach": "meer"
+     },
+     {
+      "text": "Trigone",
+      "fach": "meer"
+     },
+     {
+      "text": "Argonaut",
+      "fach": "meer"
+     }
+    ],
+    "tipps": [
+     "† Was fliegt und schreit, ist ein Vogel; Schildkröte, Fische und Argonaut leben im Wasser."
+    ],
+    "notiz": "Tiere des Indischen Ozeans (Bd. 2, Kap. 1): Über dem Meer: Albatrosse, die schreien wie ein Esel, Fregattvögel, die Fische von der Oberfläche fangen, Phaëtons und Meerschwalben. Im Meer: Karettschildkröten, Kofferfische mit Knochenpanzer, Trigonen mit Stacheln, und am 25. Januar eine Schar von mehreren hundert Argonauten.\n\nDie Argonauten: Von ihren acht Fühlfäden schwimmen sechs oben auf dem Wasser, zwei sind wie ein Segel aufgespannt. Dann befällt sie ein plötzlicher Schrecken. Wie auf ein Signal verschwinden alle Segel, die Arme ziehen sich ein, die Körper schrumpfen, die Muscheln ändern durch Umkehren ihren Schwerpunkt, und die ganze Flottille sinkt unter, alle in einem Augenblick."
+   },
+   {
+    "mechanik": "sortieren-c",
+    "aufgabe": "Das Manöver der Argonauten: Ordne, was in einem Augenblick geschieht. Eine Karte stimmt nicht.",
+    "plaetze": [
+     {
+      "id": "g1",
+      "label": "1."
+     },
+     {
+      "id": "g2",
+      "label": "2."
+     },
+     {
+      "id": "g3",
+      "label": "3."
+     },
+     {
+      "id": "g4",
+      "label": "4."
+     },
+     {
+      "id": "g5",
+      "label": "5."
+     },
+     {
+      "id": "g6",
+      "label": "Schluss"
+     }
+    ],
+    "karten": [
+     {
+      "id": "k1",
+      "platz": "g1",
+      "text": "Sechs Fühlfäden schwimmen auf dem Wasser, zwei sind wie Segel aufgespannt."
+     },
+     {
+      "id": "k2",
+      "platz": "g2",
+      "text": "Plötzlicher Schrecken, wie auf ein Signal."
+     },
+     {
+      "id": "k3",
+      "platz": "g3",
+      "text": "Alle Segel verschwinden."
+     },
+     {
+      "id": "k4",
+      "platz": "g4",
+      "text": "Die Arme ziehen sich ein, die Körper schrumpfen."
+     },
+     {
+      "id": "k5",
+      "platz": "g5",
+      "text": "Die Muscheln kehren sich um und ändern ihren Schwerpunkt."
+     },
+     {
+      "id": "k6",
+      "platz": "g6",
+      "text": "Die ganze Flottille sinkt unter."
+     },
+     {
+      "id": "s1",
+      "platz": null,
+      "text": "Die Argonauten tauchen der Größe nach unter."
+     }
+    ],
+    "minZuege": 6,
+    "zuglimitPuffer": 2,
+    "tipps": [
+     "† Erst segeln, dann der Schrecken; Segel weg, Arme ein, Muschel umdrehen, sinken. Alle zugleich, nicht nach Größe."
+    ]
+   }
+  ],
+  "aufloesung": "Alles geschieht in einem Augenblick und so gemeinsam, wie es noch kein Schiffsgeschwader fertiggebracht hat. Cuvier vergleicht die gefältelte Spiralschale mit einer eleganten Schaluppe: ein Boot, das das Tier selbst gebaut hat und in dem es fährt, ohne daran festzuhängen. Am 26. Januar überquert der Nautilus unter dem 82. Meridian den Äquator. Den ganzen Tag folgt ihm eine Schar Haie und stößt gegen die Salonfenster; Ned möchte hinauf, doch der Nautilus hängt sie mit größerer Geschwindigkeit einfach ab.",
+  "belohnung": {
+   "ep": 120,
+   "perlen": 12,
+   "hinweis": "† Platzhalter"
+  },
+  "logbuch": {
+   "titel": "Argonaut",
+   "text": "Ein Weichtier aus der Familie von Kalmar und Tintenfisch. Es bewegt sich rückwärts, indem es Wasser durch eine Röhre ausstößt; zwei seiner acht Arme spannt es wie Segel. Die Alten nannten es Nautilus und hielten es für ein Glückszeichen. Sachinfo†: Die Schale bildet nur das Weibchen; das Segel-Bild ist eine alte Vorstellung."
+  },
+  "datei": "k07_l02.json"
+ },
+ {
+  "id": "k07_l03",
+  "kapitel": 7,
+  "kapitelTitel": "Indischer Ozean und die Perle",
+  "level": 3,
+  "titel": "Das Milchmeer",
+  "buch": "Bd. 2, Kap. 1 (Schluss)",
+  "bild": "bilder/kap07/k07_03_das-milchmeer.svg",
+  "szene": "Am 27. Januar fährt der Nautilus in den ungeheuren Golf von Bengalen. Gegen sieben Uhr abends gleitet er halb unter Wasser durch ein Meer, das bis zum Horizont aus Milch zu bestehen scheint. Der Sternenhimmel wirkt schwarz gegen das weiße Wasser. Conseil traut seinen Augen nicht. „Das Wasser hat sich doch nicht in Milch verwandelt?“ Ist es das Mondlicht? Doch der Mond ist erst seit zwei Tagen im Wachsen und steht noch unter dem Horizont.",
+  "sternzeit": null,
+  "schritte": [
+   {
+    "mechanik": "sortieren-b",
+    "aufgabe": "Woher kommt das Weiß? Lege jede Beobachtung auf die Erklärung, die sie widerlegt oder stützt.",
+    "tafeln": [
+     {
+      "id": "mond",
+      "name": "Mondlicht"
+     },
+     {
+      "id": "milch",
+      "name": "Milch"
+     },
+     {
+      "id": "tiere",
+      "name": "Winzige Tierchen"
+     }
+    ],
+    "karten": [
+     {
+      "text": "Der Mond steht noch unter dem Horizont",
+      "passt": [
+       {
+        "tafel": "mond",
+        "art": "widerlegt"
+       }
+      ]
+     },
+     {
+      "text": "Der Mond ist erst seit zwei Tagen im Wachsen",
+      "passt": [
+       {
+        "tafel": "mond",
+        "art": "widerlegt"
+       }
+      ]
+     },
+     {
+      "text": "Das Wasser hat sich nicht in Milch verwandelt",
+      "passt": [
+       {
+        "tafel": "milch",
+        "art": "widerlegt"
+       }
+      ]
+     },
+     {
+      "text": "Myriaden farbloser Tierchen, wie Gallerte",
+      "passt": [
+       {
+        "tafel": "tiere",
+        "art": "stuetzt"
+       }
+      ]
+     },
+     {
+      "text": "Haardünn und nicht länger als ein Fünftel Millimeter",
+      "passt": [
+       {
+        "tafel": "tiere",
+        "art": "stuetzt"
+       }
+      ]
+     },
+     {
+      "text": "Manche hängen meilenweit zusammen",
+      "passt": [
+       {
+        "tafel": "tiere",
+        "art": "stuetzt"
+       }
+      ]
+     }
+    ],
+    "minZuege": 6,
+    "zuglimitPuffer": 2,
+    "tipps": [
+     "† Mondkarten gegen das Mondlicht, Conseils Satz gegen die Milch, alles über Tierchen für die Tierchen."
+    ],
+    "notiz": "Das Milchmeer (Bd. 2, Kap. 1): Mondlicht kann es nicht sein, denn der Mond ist erst seit zwei Tagen im Wachsen und steht noch unter dem Horizont. Conseil sagt selbst: Das Wasser hat sich nicht in Milch verwandelt. Arronax erklärt: Die weiße Farbe kommt von Myriaden Infusionstierchen, farblos, wie Gallerte, haardünn und nicht länger als ein Fünftel Millimeter. Manche hängen meilenweit zusammen."
+   },
+   {
+    "mechanik": "zahlenrad",
+    "ohneZeit": true,
+    "aufgabe": "Arronax erklärt Conseil die Tierchen des Milchmeers.",
+    "frage": "Ein Tierchen ist ein Fünftel Millimeter lang. Wie viele liegen hintereinander auf einem Zentimeter (10 mm)?",
+    "vorText": "10 × 5 =",
+    "nachText": "Tierchen",
+    "loesung": 50,
+    "stellen": 2,
+    "tipps": [
+     "Auf einen Millimeter passen fünf."
+    ]
+   }
+  ],
+  "aufloesung": "„Man nennt das ein Milchmeer“, erklärt Arronax, „wie man es oft an den Küsten von Amboina sieht.“ Manche Seefahrer sind mehr als vierzig Meilen weit über solche Milchmeere gefahren. Conseil versinkt in Gedanken; er rechnet wohl aus, wie viele Fünftel Millimeter in vierzig Quadratmeilen stecken. Lautlos gleitet der Nautilus durch das seifenartige Wasser. Gegen Mitternacht wird das Meer wieder dunkel, doch hinter ihnen leuchtet der Himmel noch lange wie von einem Nordlicht.",
+  "belohnung": {
+   "ep": 120,
+   "perlen": 12,
+   "hinweis": "† Platzhalter"
+  },
+  "logbuch": {
+   "titel": "Milchmeer",
+   "text": "Weite Flächen weißen Wassers, verursacht durch Myriaden farbloser, gallertartiger Tierchen, haardünn und höchstens ein Fünftel Millimeter lang. Sachinfo†: Das Phänomen ist heute durch Satellitenbilder belegt; man vermutet leuchtende Bakterien."
+  },
+  "datei": "k07_l03.json"
+ },
+ {
+  "id": "k07_l04",
+  "kapitel": 7,
+  "kapitelTitel": "Indischer Ozean und die Perle",
+  "level": 4,
+  "titel": "Ein neuer Vorschlag",
+  "buch": "Bd. 2, Kap. 2 (erster Teil)",
+  "bild": "bilder/kap07/k07_04_ein-neuer-vorschlag.svg",
+  "szene": "Am 28. Januar taucht der Nautilus mittags auf, acht Meilen vor einem Land mit zweitausend Fuß hohen Bergen: Ceylon, die Perle an der Spitze Indiens. Nemo tritt mit dem Lieutenant in den Salon. „Die Insel Ceylon ist durch ihre Perlenfischereien berühmt. Würde es Ihnen angenehm sein, eine solche zu besuchen?“ Die Fischer sind noch nicht da; sie kommen erst im März in den Golf von Manaar. Dann arbeiten dreihundert Boote dreißig Tage lang, jedes mit zehn Ruderern und zehn Fischern. Die Taucher steigen auf zwölf Meter hinab, einen Stein zwischen den Füßen, und reißen mit einem kleinen Netz alle Muscheln los, die sie fassen können. „Ein trauriges Gewerbe“, sagt Arronax. Für eine Muschel mit Perle bekommen sie meist nur einen Sou.",
+  "sternzeit": null,
+  "schritte": [
+   {
+    "mechanik": "zahlenrad",
+    "ohneZeit": true,
+    "aufgabe": "Im März kommen die Perlenfischer in den Golf von Manaar.",
+    "frage": "Dreihundert Boote, jedes mit zehn Ruderern und zehn Fischern. Wie viele Männer sind es zusammen?",
+    "vorText": "300 × 20 =",
+    "nachText": "Männer",
+    "loesung": 6000,
+    "stellen": 4,
+    "tipps": [
+     "Jedes Boot trägt zwanzig Männer."
+    ],
+    "notiz": "Die Perlenfischer von Ceylon (Bd. 2, Kap. 2): Im März kommen dreihundert Boote in den Golf von Manaar; jedes ist mit zehn Ruderern und zehn Fischern besetzt. Wie lange halten Taucher aus? Im Durchschnitt nach Nemo nur dreißig Sekunden. Manche Taucher bringen es auf siebenundfünfzig Sekunden, sehr geschickte auf siebenundachtzig, doch die sind selten. Der Engländer Parceval berichtet von einem Taucher, der fünf Minuten unter Wasser blieb; das hält Nemo für wenig glaubhaft."
+   },
+   {
+    "mechanik": "sortieren-c",
+    "aufgabe": "Wie lange halten die Taucher unter Wasser aus? Lege jede Zeit zu ihrer Gruppe.",
+    "plaetze": [
+     {
+      "id": "g1",
+      "label": "Im Durchschnitt"
+     },
+     {
+      "id": "g2",
+      "label": "Manche Taucher"
+     },
+     {
+      "id": "g3",
+      "label": "Sehr geschickte, aber selten"
+     },
+     {
+      "id": "g4",
+      "label": "Parcevals Bericht (wenig glaubhaft)"
+     }
+    ],
+    "karten": [
+     {
+      "id": "k1",
+      "platz": "g1",
+      "text": "30 Sekunden"
+     },
+     {
+      "id": "k2",
+      "platz": "g2",
+      "text": "57 Sekunden"
+     },
+     {
+      "id": "k3",
+      "platz": "g3",
+      "text": "87 Sekunden"
+     },
+     {
+      "id": "k4",
+      "platz": "g4",
+      "text": "5 Minuten"
+     }
+    ],
+    "minZuege": 4,
+    "zuglimitPuffer": 2,
+    "tipps": [
+     "† Durchschnitt am kürzesten, Parcevals Bericht am längsten (und wenig glaubhaft)."
+    ]
+   }
+  ],
+  "aufloesung": "„Sie fürchten sich doch nicht vor den Haifischen?“, fragt Nemo beiläufig. „Wir können unterwegs vielleicht einen erlegen; es ist eine recht interessante Jagd. Also auf morgen, in aller Frühe.“ Arronax spürt kalten Schweiß auf der Stirn. Einen Bären in den Bergen jagen, gern; aber Haie in ihrem eigenen Element? Er hofft, Conseil werde nicht mitgehen wollen, damit er sich entschuldigen kann. Doch Ned und Conseil kommen heiter herein: Nemo hat sie eingeladen, ganz wie ein Gentleman, und von Haien nichts gesagt.",
+  "belohnung": {
+   "ep": 120,
+   "perlen": 12,
+   "hinweis": "† Platzhalter"
+  },
+  "logbuch": {
+   "titel": "Golf von Manaar",
+   "text": "Meeresbucht im Nordwesten Ceylons, gebildet durch die Insel Manaar. Hier liegt eine Perlmuschelbank, die sich über zwanzig Meilen erstreckt. Die Fischereien gehören seit dem Vertrag von Amiens (1802) den Engländern."
+  },
+  "datei": "k07_l04.json"
+ },
+ {
+  "id": "k07_l05",
+  "kapitel": 7,
+  "kapitelTitel": "Indischer Ozean und die Perle",
+  "level": 5,
+  "titel": "Was ist eine Perle?",
+  "buch": "Bd. 2, Kap. 2 (zweiter Teil)",
+  "bild": "bilder/kap07/k07_05_was-ist-eine-perle.svg",
+  "szene": "Ned und Conseil setzen sich auf den Divan. „Mein Herr, was ist denn eigentlich eine Perle?“, fragt Ned. Arronax hat gerade das Buch eines Engländers über Ceylon gelesen und erklärt: Jeder sieht die Perle anders. Die schönste bildet die Perlenauster, deren Inneres mit Perlmutter ausgekleidet ist. Zum Kern hat jede Perle ein kleines hartes Körperchen, um das sich in einigen Jahren Schicht um Schicht Perlmutter legt. Und sortiert werden die Perlen mit elf Sieben, die verschieden viele Löcher haben.",
+  "sternzeit": null,
+  "schritte": [
+   {
+    "mechanik": "sortieren-b",
+    "aufgabe": "Was ist eine Perle? Lege jede Antwort zu dem, der die Perle so sieht.",
+    "tafeln": [
+     {
+      "id": "dichter",
+      "name": "Dichter"
+     },
+     {
+      "id": "orient",
+      "name": "Orientalen"
+     },
+     {
+      "id": "frauen",
+      "name": "Frauen"
+     },
+     {
+      "id": "chemiker",
+      "name": "Chemiker"
+     },
+     {
+      "id": "natur",
+      "name": "Naturkundige"
+     }
+    ],
+    "karten": [
+     {
+      "text": "Eine Träne des Meeres",
+      "passt": [
+       {
+        "tafel": "dichter",
+        "art": "stuetzt"
+       }
+      ]
+     },
+     {
+      "text": "Ein fest gewordener Tautropfen",
+      "passt": [
+       {
+        "tafel": "orient",
+        "art": "stuetzt"
+       }
+      ]
+     },
+     {
+      "text": "Ein Kleinod für Finger, Hals oder Ohr",
+      "passt": [
+       {
+        "tafel": "frauen",
+        "art": "stuetzt"
+       }
+      ]
+     },
+     {
+      "text": "Phosphorsaures und kohlensaures Salz mit etwas Leim",
+      "passt": [
+       {
+        "tafel": "chemiker",
+        "art": "stuetzt"
+       }
+      ]
+     },
+     {
+      "text": "Eine krankhafte Ausscheidung des Perlmutter-Organs",
+      "passt": [
+       {
+        "tafel": "natur",
+        "art": "stuetzt"
+       }
+      ]
+     }
+    ],
+    "minZuege": 5,
+    "zuglimitPuffer": 2,
+    "tipps": [
+     "† Träne: Dichter. Tautropfen: Orient. Schmuck: Frauen. Salze: Chemiker. Ausscheidung: Naturkundige."
+    ],
+    "notiz": "Was ist eine Perle? (Bd. 2, Kap. 2): Für den Dichter eine Träne des Meeres; für die Orientalen ein fest gewordener Tautropfen; für die Frauen ein Kleinod, das sie am Finger, am Hals oder am Ohr tragen; für den Chemiker eine Mischung von phosphorsaurem und kohlensaurem Salz mit ein wenig Leim; für den Naturkundigen eine krankhafte Ausscheidung des Organs, das bei einigen Muscheln die Perlmutter erzeugt.\n\nDie Siebe: Perlen, die in den Sieben mit zwanzig bis achtzig Löchern zurückbleiben, sind ersten Ranges; die bei hundert bis achthundert Löchern nicht durchfallen, bilden die zweite Sorte; für die dritte Sorte, die Saatperlen, braucht man Siebe mit neunhundert bis tausend Löchern."
+   },
+   {
+    "mechanik": "sortieren-c",
+    "aufgabe": "Die Siebe: Welche Perlen bleiben in welchem Sieb? Lege jedes Sieb zu seiner Sorte.",
+    "plaetze": [
+     {
+      "id": "g1",
+      "label": "Erste Sorte"
+     },
+     {
+      "id": "g2",
+      "label": "Zweite Sorte"
+     },
+     {
+      "id": "g3",
+      "label": "Saatperlen"
+     }
+    ],
+    "karten": [
+     {
+      "id": "k1",
+      "platz": "g1",
+      "text": "Sieb mit 20 bis 80 Löchern"
+     },
+     {
+      "id": "k2",
+      "platz": "g2",
+      "text": "Sieb mit 100 bis 800 Löchern"
+     },
+     {
+      "id": "k3",
+      "platz": "g3",
+      "text": "Sieb mit 900 bis 1000 Löchern"
+     }
+    ],
+    "minZuege": 3,
+    "zuglimitPuffer": 2,
+    "tipps": [
+     "† Je weniger Löcher, desto größer die Löcher, desto größer die Perlen, die zurückbleiben."
+    ]
+   }
+  ],
+  "aufloesung": "Ned hat seiner Braut Kat Tender einmal ein Perlenhalsband für anderthalb Dollar gekauft. „Unechte Perlen“, lacht Arronax, „Glaskugeln, innen mit Fischschuppen-Essenz bestrichen.“ – „Vielleicht hat Kat Tender deshalb einen anderen geheiratet“, sagt Ned nachdenklich. Die schönste Perle aber, meint Arronax, besitzt Nemo selbst, im Glaskasten des Salons: gut zwei Millionen Franken wert. „Könnten wir morgen nicht eine gleiche finden?“, fragt Ned. Dann wagt Arronax die Frage: „Fürchten Sie sich vor den Haifischen?“ – „Ich, ein Harpunier von Profession?“ Und Conseil: „Wenn mein Herr den Haien trotzt, warum nicht auch sein treuer Diener?“",
+  "belohnung": {
+   "ep": 120,
+   "perlen": 12,
+   "gegenstand": "Perlensieb",
+   "hinweis": "† Platzhalter"
+  },
+  "logbuch": {
+   "titel": "Perle",
+   "text": "Perlmutter, die Kugelform annimmt, entweder an der Schale festsitzend oder frei im Fleisch der Muschel. Kern ist ein kleines hartes Körperchen, um das sich der Perlmutterstoff in konzentrischen Ringen legt. Der Preis richtet sich nach Größe, Form, Wasser, Farbe und „Orient“, dem schillernden Glanz."
+  },
+  "datei": "k07_l05.json"
+ },
+ {
+  "id": "k07_l06",
+  "kapitel": 7,
+  "kapitelTitel": "Indischer Ozean und die Perle",
+  "level": 6,
+  "titel": "Die Riesenmuschel",
+  "buch": "Bd. 2, Kap. 3 (erster Teil)",
+  "bild": "bilder/kap07/k07_06_die-riesenmuschel.svg",
+  "szene": "Um vier Uhr morgens weckt der Steward Arronax. Fünf Matrosen rudern die vier im Boot in der Dunkelheit nach Süden; nur alle zehn Sekunden fallen die Ruderschläge. Um sechs Uhr wird es plötzlich Tag, wie in den Tropen ohne Dämmerung. Das Meer ist leer, kein Fischer weit und breit. Über einem der höchsten Punkte der Perlenbank, nur einen Meter tief, fällt der Anker. Sie ziehen die Anzüge an, doch ohne Lampen: Ihr Licht könnte einen gefährlichen Bewohner anlocken, sagt Nemo. Statt Gewehren gibt er jedem eine Klinge für den Gürtel; Ned nimmt seine Harpune mit. Dann steigen sie auf ebenen Sand, anderthalb Meter tief, und folgen Nemo auf Pfaden, die nur er zu kennen scheint.",
+  "sternzeit": null,
+  "schritte": [
+   {
+    "mechanik": "kurs",
+    "aufgabe": "Über die Perlenbank: Ziehe den Weg der Taucher vom Boot durch alle Wegpunkte bis zur Grotte. Felsen und festsitzende Muscheln versperren den Weg.",
+    "breite": 6,
+    "hoehe": 10,
+    "wegpunkte": [
+     {
+      "x": 0,
+      "y": 0,
+      "name": "Vom Boot auf ebenen Sand (1,5 m)"
+     },
+     {
+      "x": 3,
+      "y": 2,
+      "name": "Fast ebener Boden (5 m)"
+     },
+     {
+      "x": 1,
+      "y": 4,
+      "name": "Straße aus runden Felsstücken"
+     },
+     {
+      "x": 4,
+      "y": 5,
+      "name": "Die Perlmuschelbank"
+     },
+     {
+      "x": 5,
+      "y": 7,
+      "name": "Hoher Punkt: der Arm reicht über das Wasser"
+     },
+     {
+      "x": 2,
+      "y": 9,
+      "name": "Die Grotte"
+     }
+    ],
+    "sperren": [
+     {
+      "x": 1,
+      "y": 1,
+      "kurz": "▲",
+      "name": "zugespitzte Felsen"
+     },
+     {
+      "x": 2,
+      "y": 1,
+      "kurz": "▲",
+      "name": "zugespitzte Felsen"
+     },
+     {
+      "x": 4,
+      "y": 1,
+      "kurz": "▲",
+      "name": "zugespitzte Felsen"
+     },
+     {
+      "x": 2,
+      "y": 3,
+      "kurz": "▲",
+      "name": "zugespitzte Felsen"
+     },
+     {
+      "x": 3,
+      "y": 3,
+      "kurz": "▲",
+      "name": "zugespitzte Felsen"
+     },
+     {
+      "x": 0,
+      "y": 5,
+      "kurz": "▲",
+      "name": "zugespitzte Felsen"
+     },
+     {
+      "x": 2,
+      "y": 6,
+      "kurz": "▲",
+      "name": "zugespitzte Felsen"
+     },
+     {
+      "x": 3,
+      "y": 6,
+      "kurz": "▲",
+      "name": "zugespitzte Felsen"
+     },
+     {
+      "x": 4,
+      "y": 8,
+      "kurz": "▲",
+      "name": "zugespitzte Felsen"
+     },
+     {
+      "x": 1,
+      "y": 8,
+      "kurz": "▲",
+      "name": "zugespitzte Felsen"
+     },
+     {
+      "x": 3,
+      "y": 5,
+      "kurz": "◍",
+      "name": "Perlmuscheln, fest angeheftet"
+     },
+     {
+      "x": 4,
+      "y": 6,
+      "kurz": "◍",
+      "name": "Perlmuscheln, fest angeheftet"
+     },
+     {
+      "x": 1,
+      "y": 9,
+      "kurz": "▒",
+      "name": "Felsen der Grotte"
+     },
+     {
+      "x": 3,
+      "y": 9,
+      "kurz": "▒",
+      "name": "Felsen der Grotte"
+     }
+    ],
+    "zuglimitPuffer": 4,
+    "minZuege": 21,
+    "rasterHinweis": "† Raster vereinfacht; das Buch nennt nur die Folge der Wegstücke.",
+    "tipps": [
+     "† Erst nach rechts auf den ebenen Boden, dann links zur Felsstraße, rechts zur Bank, rechts hinauf zum hohen Punkt, dann links hinab zur Grotte."
+    ],
+    "notiz": "Der Weg (Bd. 2, Kap. 3): Vom Boot aus fassen sie anderthalb Meter tief Grund auf ebenem Sand. Nach zehn Minuten sind sie fünf Meter tief, der Boden wird fast eben. Dann wird aus dem Sand eine Straße mit runden Felsstücken. Gegen sieben Uhr betreten sie die Perlmuschelbank; die Muscheln sind mit braunem Byssus fest angeheftet. Danach steigt der Boden, bis Arronax’ Arm über den Meeresspiegel reicht. Zuletzt stoßen sie auf hohe, zugespitzte Felsen, und eine ungeheure Grotte öffnet sich."
+   }
+  ],
+  "aufloesung": "Unter einem Gewölbe auf Säulen wie aus toskanischer Baukunst führt ein steiler Abhang in einen runden Schacht. Dort zeigt Nemo auf eine Riesen-Tridacne, eine Muschel von mehr als zwei Metern, größer als das Becken im Salon, schätzungsweise dreihundert Kilogramm schwer. Ihre Schalen stehen ein wenig offen. Nemo schiebt seinen Dolch dazwischen und hebt den Mantel des Tieres: Darunter liegt frei eine Perle so groß wie eine Kokosnuss, kugelrund, klar, von unschätzbarem Wert. Arronax streckt die Hand aus; Nemo hält ihn zurück und lässt die Schalen sich wieder schließen. Er lässt die Perle wachsen, Jahr um Jahr, eine Schicht nach der anderen, bis sie eines Tages in sein Museum kommt.",
+  "belohnung": {
+   "ep": 150,
+   "perlen": 15,
+   "hinweis": "† Platzhalter"
+  },
+  "logbuch": {
+   "titel": "Tridacne",
+   "text": "Riesenmuschel; die in der Grotte misst über zwei Meter und wiegt nach Arronax' Schätzung dreihundert Kilogramm. Eine solche Muschel enthält fünfzehn Kilo Fleisch. Mit ihrem Byssus ist sie an eine Granitplatte geheftet."
+  },
+  "datei": "k07_l06.json"
+ },
+ {
+  "id": "k07_l07",
+  "kapitel": 7,
+  "kapitelTitel": "Indischer Ozean und die Perle",
+  "level": 7,
+  "titel": "Der Perlentaucher",
+  "buch": "Bd. 2, Kap. 3 (zweiter Teil)",
+  "bild": "bilder/kap07/k07_07_der-perlentaucher.svg",
+  "szene": "Zurück auf der Bank geht jeder, wie er will; Conseil hält grüßend seinen Helm an den von Arronax. Plötzlich bedeutet Nemo ihnen, sich zu ducken. Fünf Meter entfernt kommt ein Schatten herab: ein Mensch, ein armer Taucher aus Ceylon, der vor der großen Ernte eine kleine Nachlese halten will. Sein Kanu liegt über ihm vor Anker. Ein zugespitzter Stein, den er mit dem Fuß festhält, zieht ihn rasch hinab. Unten fällt er auf die Knie und füllt seinen Sack. Kaum ein Dutzend Muscheln schafft er bei einem Tauchgang, und wie viele davon sind ohne Perle! Eine halbe Stunde geht alles gut. Dann springt er entsetzt auf: Über ihm erscheint ein riesiger Schatten, ein Hai.",
+  "sternzeit": null,
+  "schritte": [
+   {
+    "mechanik": "sortieren-c",
+    "aufgabe": "Ordne die Rettung des Perlentauchers. Eine Karte geschieht nicht.",
+    "plaetze": [
+     {
+      "id": "g1",
+      "label": "1."
+     },
+     {
+      "id": "g2",
+      "label": "2."
+     },
+     {
+      "id": "g3",
+      "label": "3."
+     },
+     {
+      "id": "g4",
+      "label": "4."
+     },
+     {
+      "id": "g5",
+      "label": "5."
+     },
+     {
+      "id": "g6",
+      "label": "6."
+     },
+     {
+      "id": "g7",
+      "label": "Schluss"
+     }
+    ],
+    "karten": [
+     {
+      "id": "k1",
+      "platz": "g1",
+      "text": "Der Schwanz des Hais trifft den Taucher, er fällt zu Boden."
+     },
+     {
+      "id": "k2",
+      "platz": "g2",
+      "text": "Nemo stellt sich dem Hai entgegen."
+     },
+     {
+      "id": "k3",
+      "platz": "g3",
+      "text": "Ned Land kommt Nemo mit der Harpune zu Hilfe."
+     },
+     {
+      "id": "k4",
+      "platz": "g4",
+      "text": "Nemo schneidet den Strick zum Stein durch."
+     },
+     {
+      "id": "k5",
+      "platz": "g5",
+      "text": "Ein Tritt mit der Ferse trägt beide zur Oberfläche."
+     },
+     {
+      "id": "k6",
+      "platz": "g6",
+      "text": "Nemo und Conseil reiben den Taucher, bis er die Augen aufschlägt."
+     },
+     {
+      "id": "k7",
+      "platz": "g7",
+      "text": "Nemo drückt ihm ein Säckchen voll Perlen in die Hand."
+     },
+     {
+      "id": "s1",
+      "platz": null,
+      "text": "Nemo schenkt ihm die große Perle aus der Grotte."
+     }
+    ],
+    "minZuege": 7,
+    "zuglimitPuffer": 2,
+    "tipps": [
+     "† Erst die Gefahr, dann Nemo, dann Ned; danach der Strick, der Aufstieg, das Reiben und das Geschenk. Die große Perle bleibt in der Grotte."
+    ],
+    "notiz": "Die Rettung (Bd. 2, Kap. 3): Ein großer Hai stürzt auf den Taucher; der weicht dem Biss aus, wird aber vom Schwanz auf die Brust getroffen und fällt zu Boden. Nemo springt auf und stellt sich dem Hai entgegen. Als Nemo unter dem Tier zu Boden gedrückt wird, kommt Ned Land mit seiner Harpune zu Hilfe. Nemo steht unverletzt auf, schneidet den Strick durch, mit dem der Taucher an seinen Stein gebunden ist, nimmt ihn in die Arme, und ein Tritt mit der Ferse bringt beide zur Oberfläche. Im Kanu reiben Conseil und Nemo den Taucher kräftig, bis er die Augen aufschlägt. Dann zieht Nemo ein Säckchen voll Perlen aus der Tasche und drückt es ihm in die Hand. Die große Perle aus der Grotte lässt Nemo weiter wachsen."
+   }
+  ],
+  "aufloesung": "Mit zitternder Hand nimmt der Taucher das Geschenk; er weiß nicht, welchen Wesen mit Kupferköpfen er Leben und Glück verdankt. Im Boot sagt Nemo als Erstes: „Dank, Meister Land.“ – „Es ist eine Vergeltung gewesen, Kapitän, und meine Schuldigkeit.“ Ein bleiches Lächeln, das ist alles. Der Hai war ein Schwarzflosser, über fünfundzwanzig Fuß lang. Arronax denkt an Nemos Kühnheit und an seine Hingabe für einen Menschen, gerade einen von denen, vor denen er sich unter das Meer geflüchtet hat. „Dieser Inder, Herr Professor“, antwortet Nemo bewegt, „ist Bewohner eines Landes von Unterdrückten, und ich bin noch, und werde es bis zu meinem letzten Atemzug sein, diesem Lande angehörig.“",
+  "belohnung": {
+   "ep": 200,
+   "perlen": 20,
+   "hinweis": "† Platzhalter",
+   "titel": "Freund der Perlentaucher"
+  },
+  "logbuch": {
+   "titel": "Perlentaucher",
+   "text": "Ohne Anzug steigen sie mit einem zugespitzten Stein hinab, den sie mit dem Fuß halten und der mit einem Strick am Boot befestigt ist. Im Durchschnitt halten sie nach Nemo nur dreißig Sekunden aus und reißen in dieser Zeit die Muscheln los."
+  },
+  "datei": "k07_l07.json"
  }
 ];
