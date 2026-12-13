@@ -3939,5 +3939,1106 @@ window.LEVELS = [
    "text": "Nach Nemo Milliarden winziger Geschöpfe, achthunderttausend wiegen ein Milligramm; sie verzehren die Meersalze und bauen Korallen. Sachinfo†: „Infusorien“ ist ein alter Sammelbegriff für Kleinstlebewesen; Korallenriffe bauen tatsächlich kleine Polypen aus Kalk, den sie aus dem Meerwasser gewinnen."
   },
   "datei": "k04_l07.json"
+ },
+ {
+  "id": "k05_l01",
+  "kapitel": 5,
+  "kapitelTitel": "Vanikoro und die Torres-Straße",
+  "level": 1,
+  "titel": "Die Baumeister der Inseln",
+  "buch": "Bd. 1, Kap. 19 (erster Teil)",
+  "bild": "bilder/kap05/k05_01_die-baumeister-der-inseln.svg",
+  "szene": "Am 11. Dezember erreicht der Nautilus den Pomotou-Archipel, Bougainvilles „gefährliche Gruppe“: etwa sechzig Inselgruppen, alle aus Korallen entstanden. Eines Tages, sagt Arronax, werden die Polypen sie zu einem neuen Kontinent verbinden. „Nicht neuer Kontinente bedarf's auf der Erde“, antwortet Nemo kalt, „sondern neuer Menschen!“ Vor der Insel Clermont-Tonnère sieht Arronax die Felswände aus der Nähe: Madreporen, nicht mit Korallen zu verwechseln, Milleporen, Poriten, Mäandrinen. Milliarden kleiner Tierchen setzen Kalk ab, und daraus werden Felsen, Riffe, Inseln. Die Sonde misst an der senkrechten Wand mehr als dreihundert Meter Tiefe. Als der Nautilus auftaucht, liegt die Insel niedrig und bewaldet vor ihnen. Wie wurde aus nacktem Kalk ein grünes Land?",
+  "sternzeit": null,
+  "schritte": [
+   {
+    "mechanik": "sortieren-c",
+    "aufgabe": "Wie wurde aus nacktem Kalk eine grüne Insel? Ordne, was nacheinander geschah. Eine Karte gehört zu der Theorie, die Arronax ablehnt.",
+    "plaetze": [
+     {
+      "id": "g1",
+      "label": "1."
+     },
+     {
+      "id": "g2",
+      "label": "2."
+     },
+     {
+      "id": "g3",
+      "label": "3."
+     },
+     {
+      "id": "g4",
+      "label": "4."
+     },
+     {
+      "id": "g5",
+      "label": "5."
+     },
+     {
+      "id": "g6",
+      "label": "6."
+     },
+     {
+      "id": "g7",
+      "label": "Schluss"
+     }
+    ],
+    "karten": [
+     {
+      "id": "k1",
+      "platz": "g1",
+      "text": "Ein Samenkorn fällt auf Kalkgrund mit Humus aus Fischen und Seepflanzen."
+     },
+     {
+      "id": "k2",
+      "platz": "g2",
+      "text": "Eine Kokosnuss treibt an die Küste, der Keim wurzelt."
+     },
+     {
+      "id": "k3",
+      "platz": "g3",
+      "text": "Der Baum hemmt die Verdunstung, ein Bach entsteht."
+     },
+     {
+      "id": "k4",
+      "platz": "g4",
+      "text": "Würmer und Insekten kommen auf Baumstämmen."
+     },
+     {
+      "id": "k5",
+      "platz": "g5",
+      "text": "Schildkröten brüten ihre Eier aus."
+     },
+     {
+      "id": "k6",
+      "platz": "g6",
+      "text": "Vögel nisten im jungen Wald."
+     },
+     {
+      "id": "k7",
+      "platz": "g7",
+      "text": "Der Mensch erscheint."
+     },
+     {
+      "id": "s1",
+      "platz": null,
+      "text": "Ein Vulkangipfel unter dem Meer trägt den Bau."
+     }
+    ],
+    "minZuege": 7,
+    "zuglimitPuffer": 2,
+    "tipps": [
+     "† Erst Boden und Pflanzen, dann Wasser, dann die Tiere vom kleinsten bis zu den Vögeln, zuletzt der Mensch."
+    ],
+    "notiz": "Wie die Inseln entstehen (Kap. 19): Ein Samenkorn, vom Sturm hergetragen, fällt auf Kalkgrund, vermischt mit verwesten Fischen und Seepflanzen (Humus). Eine Kokosnuss treibt an die neue Küste; der Keim wurzelt. Der wachsende Baum hemmt die Verdunstung; es entsteht ein Bach. Die Pflanzen nehmen zu. Würmer und Insekten kommen auf Baumstämmen, die der Wind von anderen Inseln wegtrieb. Schildkröten brüten ihre Eier aus. Vögel nisten im jungen Wald. Zuletzt erscheint der Mensch.\n\nDie andere Theorie, die Arronax ablehnt: Grundlage der Bauten seien Gipfel von Bergen oder Vulkanen dicht unter dem Meeresspiegel.\n\nZuwachs der Felswände nach den Gelehrten: ein Achtel Zoll in hundert Jahren."
+   },
+   {
+    "mechanik": "zahlenrad",
+    "ohneZeit": true,
+    "aufgabe": "Conseil fragt, wie lange die Felswände gewachsen sind.",
+    "frage": "Die Gelehrten schätzen den Zuwachs auf ein Achtel Zoll in hundert Jahren. Wie viele Jahre braucht ein ganzer Zoll?",
+    "vorText": "8 × 100 =",
+    "nachText": "Jahre",
+    "loesung": 800,
+    "stellen": 3,
+    "tipps": [
+     "Ein Zoll sind acht Achtel."
+    ]
+   }
+  ],
+  "aufloesung": "So entstehen diese Inseln, unermessliche Werke mikroskopischer Tiere. Conseil staunt über die Zeit: Für die Felswände, rechnet Arronax, brauchte es hundertzweiundneunzigtausend Jahre. Die Polypen bauen von oben, in den bewegten Schichten nahe der Oberfläche, und der Bau sinkt allmählich tiefer, so erklärt Darwin die Atolle. Gegen Abend schwindet Clermont-Tonnère aus dem Blick. Am 15. Dezember liegt Tahiti östlich, am 25. Dezember fährt der Nautilus durch die Neuen Hebriden. Es ist Weihnachten, und Ned vermisst das Fest sehr.",
+  "belohnung": {
+   "ep": 120,
+   "perlen": 12,
+   "hinweis": "† Platzhalter"
+  },
+  "logbuch": {
+   "titel": "Atoll",
+   "text": "Ein Ring aus Korallenkalk um einen Binnensee, der durch Lücken mit dem Meer verbunden ist. Nach Darwins Theorie, die Arronax vorzieht, bauen die Polypen nahe der Oberfläche und der Bau sinkt langsam. Sachinfo†: Darwins Erklärung der Atolle gilt heute im Kern als bestätigt."
+  },
+  "datei": "k05_l01.json"
+ },
+ {
+  "id": "k05_l02",
+  "kapitel": 5,
+  "kapitelTitel": "Vanikoro und die Torres-Straße",
+  "level": 2,
+  "titel": "Vanikoro",
+  "buch": "Bd. 1, Kap. 19 (zweiter Teil)",
+  "bild": "bilder/kap05/k05_02_vanikoro.svg",
+  "szene": "Am 27. Dezember tritt Nemo in den Salon, legt einen Finger auf die Karte und sagt nur ein Wort: „Vanikoro.“ Hier gingen einst die Schiffe von La Pérouse verloren. „Wann werden wir dort sein?“ – „Wir sind schon da.“ Vor ihnen liegen zwei vulkanische Inseln, umgeben von einem Korallenriff, und der kleine Hafen Vanou. Was weiß Arronax vom Schiffbruch? Er erzählt, was jeder weiß: La Pérouse fuhr mit den Korvetten Boussole und Astrolabe ab und kehrte nie zurück. D'Entrecasteaux suchte vergeblich und fuhr sogar an Vanikoro vorbei. Kapitän Dillon kaufte auf Tikopia einen silbernen Degengriff und fand später im Hafen Vanou Anker, eine achtzehnpfündige Kugel und eine Glocke mit der Inschrift „Bazin hat mich verfertigt“. Dumont d'Urville holte einen Anker von achtzehn Zentnern herauf und errichtete ein Denkmal. „Man weiß also noch nicht, wo das dritte Schiff unterging?“, fragt Nemo.",
+  "sternzeit": null,
+  "schritte": [
+   {
+    "mechanik": "sortieren-c",
+    "aufgabe": "Was jeder weiß: Lege jedes Ereignis der Suche nach La Pérouse auf sein Jahr.",
+    "plaetze": [
+     {
+      "id": "g1",
+      "label": "1785"
+     },
+     {
+      "id": "g2",
+      "label": "1791"
+     },
+     {
+      "id": "g3",
+      "label": "1824"
+     },
+     {
+      "id": "g4",
+      "label": "1827"
+     },
+     {
+      "id": "g5",
+      "label": "1828"
+     }
+    ],
+    "karten": [
+     {
+      "id": "k1",
+      "platz": "g1",
+      "text": "La Pérouse fährt mit Boussole und Astrolabe ab."
+     },
+     {
+      "id": "k2",
+      "platz": "g2",
+      "text": "D’Entrecasteaux sucht vergeblich und fährt an Vanikoro vorbei."
+     },
+     {
+      "id": "k3",
+      "platz": "g3",
+      "text": "Dillon kauft auf Tikopia einen silbernen Degengriff."
+     },
+     {
+      "id": "k4",
+      "platz": "g4",
+      "text": "Dillon findet im Hafen Vanou die Glocke von Brest."
+     },
+     {
+      "id": "k5",
+      "platz": "g5",
+      "text": "Dumont d’Urville errichtet ein Denkmal."
+     }
+    ],
+    "minZuege": 5,
+    "zuglimitPuffer": 2,
+    "tipps": [
+     "† Nach Nemo fuhr La Pérouse 1785 ab; Dillon kam zweimal, erst nach Tikopia, dann nach Vanikoro."
+    ],
+    "notiz": "Die Suche nach La Pérouse (Kap. 19): Nach Nemo fuhr La Pérouse am 7. Dezember 1785 mit den Korvetten Boussole und Astrolabe ab. 1791 suchte d’Entrecasteaux mit Recherche und Espérance vergeblich und fuhr sogar an Vanikoro vorbei. 1824 kaufte Kapitän Dillon auf der Insel Tikopia einen silbernen Degengriff mit Inschrift. 1827 ankerte Dillon im Hafen Vanou auf Vanikoro und fand eiserne Geräte, Anker, eine achtzehnpfündige Kugel und eine bronzene Glocke mit der Inschrift „Bazin hat mich verfertigt“. 1828 holte Dumont d’Urville einen Anker von achtzehn Zentnern, eine Kanone, Bleiblöcke und zwei kupferne Steinmörser herauf und errichtete ein Denkmal. Nemo fand an der Stelle des zweiten Schiffbruchs eine blecherne Büchse mit dem Wappen Frankreichs; darin die Instruktionen des Marineministers mit Randbemerkungen Ludwigs XVI."
+   },
+   {
+    "mechanik": "sortieren-b",
+    "aufgabe": "Wer fand was? Lege jeden Fund zu dem, der ihn fand.",
+    "tafeln": [
+     {
+      "id": "dillon",
+      "name": "Kapitän Dillon"
+     },
+     {
+      "id": "durville",
+      "name": "Dumont d’Urville"
+     },
+     {
+      "id": "nemo",
+      "name": "Kapitän Nemo"
+     }
+    ],
+    "karten": [
+     {
+      "text": "Silberner Degengriff mit Inschrift",
+      "passt": [
+       {
+        "tafel": "dillon",
+        "art": "stuetzt"
+       }
+      ]
+     },
+     {
+      "text": "Bronzene Glocke: „Bazin hat mich verfertigt“",
+      "passt": [
+       {
+        "tafel": "dillon",
+        "art": "stuetzt"
+       }
+      ]
+     },
+     {
+      "text": "Eine achtzehnpfündige Kugel",
+      "passt": [
+       {
+        "tafel": "dillon",
+        "art": "stuetzt"
+       }
+      ]
+     },
+     {
+      "text": "Ein Anker von achtzehn Zentnern",
+      "passt": [
+       {
+        "tafel": "durville",
+        "art": "stuetzt"
+       }
+      ]
+     },
+     {
+      "text": "Zwei kupferne Steinmörser",
+      "passt": [
+       {
+        "tafel": "durville",
+        "art": "stuetzt"
+       }
+      ]
+     },
+     {
+      "text": "Blechbüchse mit dem Wappen Frankreichs",
+      "passt": [
+       {
+        "tafel": "nemo",
+        "art": "stuetzt"
+       }
+      ]
+     },
+     {
+      "text": "Instruktionen mit Randbemerkungen Ludwigs XVI.",
+      "passt": [
+       {
+        "tafel": "nemo",
+        "art": "stuetzt"
+       }
+      ]
+     }
+    ],
+    "minZuege": 7,
+    "zuglimitPuffer": 2,
+    "tipps": [
+     "† Dillon: Degengriff, Glocke, Kugel. D’Urville: Anker und Mörser. Nemo: die Büchse mit den Papieren."
+    ]
+   }
+  ],
+  "aufloesung": "Nemo öffnet die Fensterläden. Unter Korallen, mit Seepflanzen bedeckt, liegen Trümmer, die die Suchmaschinen nicht fassen konnten. Mit ernster Stimme erzählt er: Die Boussole blieb an der Südküste stecken, die Astrolabe kam ihr zu Hilfe und scheiterte ebenfalls. Die Schiffbrüchigen bauten aus den Trümmern ein kleineres Schiff. Einige Matrosen blieben freiwillig auf Vanikoro, die anderen fuhren mit La Pérouse zu den Salomon-Inseln und gingen alle an der Ostküste der Hauptinsel unter, zwischen Kap Deception und Kap Satisfaction. „Woher wissen Sie das?“ Nemo zeigt eine blecherne Büchse mit dem Wappen Frankreichs, zerfressen vom Salzwasser: darin die Original-Instruktionen des Marineministers, mit Randbemerkungen von der Hand Ludwigs XVI. „Ein schöner Tod für einen Seemann! Dieses Korallengrab ist eine ruhige Gruft, und gebe der Himmel, dass ich mit meinen Gefährten nie ein anderes bekomme!“",
+  "belohnung": {
+   "ep": 120,
+   "perlen": 12,
+   "hinweis": "† Platzhalter"
+  },
+  "logbuch": {
+   "titel": "La Pérouse",
+   "text": "Französischer Seefahrer; brach am 7. Dezember 1785 mit Boussole und Astrolabe zu einer Weltumsegelung auf. Beide Schiffe scheiterten an den Riffen von Vanikoro. Sachinfo†: Erst Funde des 20. Jahrhunderts bestätigten die Schiffbruchstellen vor Vanikoro."
+  },
+  "datei": "k05_l02.json"
+ },
+ {
+  "id": "k05_l03",
+  "kapitel": 5,
+  "kapitelTitel": "Vanikoro und die Torres-Straße",
+  "level": 3,
+  "titel": "Ein glückliches Neues Jahr",
+  "buch": "Bd. 1, Kap. 20 (erster Teil)",
+  "bild": "bilder/kap05/k05_03_ein-glueckliches-neues-jahr.svg",
+  "szene": "In drei Tagen legt der Nautilus die siebenhundertfünfzig Lieues von Vanikoro bis zur Südostspitze Papuasiens zurück. Am 1. Januar 1863 kommt Conseil früh auf die Plattform. „Darf man Ihnen ein glückliches Neues Jahr wünschen?“ Was aber heißt glücklich, fragt Arronax, für Gefangene? Conseil und Ned sind, sagt Conseil, genau entgegengesetzter Meinung. Er selbst denkt so eifrig ans Hierbleiben wie Ned ans Entfliehen. „Wenn das Jahr nicht glücklich für mich ist, wird es gut für ihn sein, und umgekehrt. Dann ist stets einer befriedigt.“ Ein Neujahrsgeschenk hat Arronax nicht bei sich, nur einen herzlichen Handschlag. „Mein Herr ist nie so freigebig gewesen“, sagt Conseil.",
+  "sternzeit": 40,
+  "schritte": [
+   {
+    "mechanik": "sortieren-a",
+    "aufgabe": "Neujahr an Bord: Wer denkt so? Wische jede Aussage zu Conseil oder zu Ned – oder tippe das Fach an.",
+    "tempo": 2,
+    "faecher": [
+     {
+      "id": "conseil",
+      "name": "Conseil",
+      "symbol": "🙂",
+      "richtung": "links"
+     },
+     {
+      "id": "ned",
+      "name": "Ned Land",
+      "symbol": "⚓",
+      "richtung": "rechts"
+     }
+    ],
+    "karten": [
+     {
+      "text": "Ein gutes Jahr ließe uns alles sehen",
+      "fach": "conseil"
+     },
+     {
+      "text": "Eine solche Gelegenheit bekommen wir nie wieder",
+      "fach": "conseil"
+     },
+     {
+      "text": "Denkt eifrig ans Hierbleiben",
+      "fach": "conseil"
+     },
+     {
+      "text": "Richtet sich gern nach der Regel an Bord",
+      "fach": "conseil"
+     },
+     {
+      "text": "Positiver Geist und gebieterischer Magen",
+      "fach": "ned"
+     },
+     {
+      "text": "Vermisst Wein, Brot und Fleisch",
+      "fach": "ned"
+     },
+     {
+      "text": "Denkt ans Entfliehen",
+      "fach": "ned"
+     },
+     {
+      "text": "Fische betrachten und essen genügt ihm nicht",
+      "fach": "ned"
+     }
+    ],
+    "tipps": [
+     "† Conseil will sehen und bleiben, Ned will essen und fliehen."
+    ],
+    "notiz": "Neujahr 1863 (Kap. 20): Conseil meint, ein gutes Jahr wäre eines, das sie alles sehen lässt; eine solche Gelegenheit bekämen sie nie wieder. Er richtet sich gern nach der Regel an Bord und denkt so eifrig ans Hierbleiben wie Ned ans Entfliehen. Ned ist nach Conseil ein positiver Geist mit gebieterischem Magen: Fische betrachten und stets Fische essen genügt ihm nicht, ihm fehlen Wein, Brot und Fleisch.\n\nVon Vanikoro bis zur Südostspitze Papuasiens legt der Nautilus in drei Tagen 750 Lieues zurück."
+   },
+   {
+    "mechanik": "zahlenrad",
+    "ohneZeit": true,
+    "aufgabe": "Von Vanikoro bis zur Südostspitze Papuasiens fährt der Nautilus sehr schnell.",
+    "frage": "Er legt 750 Lieues in drei Tagen zurück. Wie viele Lieues sind das an einem Tag?",
+    "vorText": "750 : 3 =",
+    "nachText": "Lieues",
+    "loesung": 250,
+    "stellen": 3,
+    "tipps": [
+     "Teile 750 durch 3."
+    ]
+   }
+  ],
+  "aufloesung": "Am 2. Januar zeigt das Log elftausenddreihundertvierzig Meilen seit Japan. Vor dem Bug liegt das Korallenmeer an der Nordostküste Australiens. Hier wäre Cook am 10. Juni 1770 beinahe gescheitert: Sein Schiff stieß auf einen Felsen und sank nur deshalb nicht, weil das abgebrochene Korallenstück im Leck stecken blieb. Arronax hätte das dreihundertsechzig Lieues lange Riff gern gesehen, doch der Nautilus taucht tief hinab. Am 4. Januar ist Papuasien in Sicht, und Nemo lässt wissen: Er will durch die Torres-Straße in den Indischen Ozean.",
+  "belohnung": {
+   "ep": 120,
+   "perlen": 12,
+   "hinweis": "† Platzhalter"
+  },
+  "logbuch": {
+   "titel": "Lieue",
+   "text": "Altes französisches Längenmaß, im Buch neben der Seemeile gebraucht. Sachinfo†: Eine Seemeile misst 1852 m; eine französische See-Lieue entspricht etwa drei Seemeilen."
+  },
+  "datei": "k05_l03.json"
+ },
+ {
+  "id": "k05_l04",
+  "kapitel": 5,
+  "kapitelTitel": "Vanikoro und die Torres-Straße",
+  "level": 4,
+  "titel": "Die Torres-Straße",
+  "buch": "Bd. 1, Kap. 20 (zweiter Teil)",
+  "bild": "bilder/kap05/k05_04_die-torres-strasse.svg",
+  "szene": "Die Torres-Straße trennt Neu-Holland von Papuasien und gilt als die gefährlichste Enge der Welt. Hier scheiterten 1840 beinahe die Korvetten Dumont d'Urvilles. Sie ist etwa dreißig Lieues breit, aber voller Inseln, Eilande, Klippen und Felsen. Der Nautilus fährt langsam an der Oberfläche, Nemo steuert vermutlich selbst. Die Strömung treibt mit zweieinhalb Meilen von Südost nach Nordwest und bricht sich an den Korallenspitzen. „Ein schlimmes Meer!“, sagt Ned. Doch der Nautilus gleitet wie durch Zauber durch die Klippen: nördlich an der Insel Murray vorbei, dann südwestlich zur Cumberland-Straße, dann nordwestlich durch viele Eilande auf die Insel Tound und den Schlimmen Kanal zu, und schließlich gerade westlich auf die Insel Queboroar.",
+  "sternzeit": null,
+  "schritte": [
+   {
+    "mechanik": "kurs",
+    "aufgabe": "Durch die Torres-Straße: Ziehe den Weg des Nautilus von der Einfahrt durch alle Wegpunkte. Inseln und Korallenspitzen versperren den Weg.",
+    "breite": 8,
+    "hoehe": 9,
+    "wegpunkte": [
+     {
+      "x": 7,
+      "y": 5,
+      "name": "Einfahrt im Osten"
+     },
+     {
+      "x": 5,
+      "y": 1,
+      "name": "Nördlich an der Insel Murray vorbei"
+     },
+     {
+      "x": 3,
+      "y": 7,
+      "name": "Vor der Cumberland-Straße"
+     },
+     {
+      "x": 2,
+      "y": 3,
+      "name": "Vor Tound und dem Schlimmen Kanal"
+     },
+     {
+      "x": 0,
+      "y": 3,
+      "name": "Vor der Insel Queboroar"
+     }
+    ],
+    "sperren": [
+     {
+      "x": 5,
+      "y": 2,
+      "kurz": "M",
+      "name": "Insel Murray"
+     },
+     {
+      "x": 5,
+      "y": 3,
+      "kurz": "M",
+      "name": "Insel Murray"
+     },
+     {
+      "x": 2,
+      "y": 2,
+      "kurz": "T",
+      "name": "Insel Tound"
+     },
+     {
+      "x": 0,
+      "y": 1,
+      "kurz": "Q",
+      "name": "Insel Queboroar"
+     },
+     {
+      "x": 1,
+      "y": 1,
+      "kurz": "Q",
+      "name": "Insel Queboroar"
+     },
+     {
+      "x": 0,
+      "y": 2,
+      "kurz": "Q",
+      "name": "Insel Queboroar"
+     },
+     {
+      "x": 6,
+      "y": 4,
+      "kurz": "✳",
+      "name": "Korallenspitzen"
+     },
+     {
+      "x": 6,
+      "y": 6,
+      "kurz": "✳",
+      "name": "Korallenspitzen"
+     },
+     {
+      "x": 3,
+      "y": 3,
+      "kurz": "✳",
+      "name": "Korallenspitzen"
+     },
+     {
+      "x": 3,
+      "y": 4,
+      "kurz": "✳",
+      "name": "Korallenspitzen"
+     },
+     {
+      "x": 5,
+      "y": 6,
+      "kurz": "✳",
+      "name": "Korallenspitzen"
+     },
+     {
+      "x": 0,
+      "y": 6,
+      "kurz": "✳",
+      "name": "Korallenspitzen"
+     },
+     {
+      "x": 1,
+      "y": 7,
+      "kurz": "✳",
+      "name": "Korallenspitzen"
+     },
+     {
+      "x": 3,
+      "y": 5,
+      "kurz": "✳",
+      "name": "Korallenspitzen"
+     },
+     {
+      "x": 1,
+      "y": 4,
+      "kurz": "✳",
+      "name": "Korallenspitzen"
+     },
+     {
+      "x": 1,
+      "y": 2,
+      "kurz": "✳",
+      "name": "Korallenspitzen"
+     },
+     {
+      "x": 6,
+      "y": 0,
+      "kurz": "✳",
+      "name": "Korallenspitzen"
+     },
+     {
+      "x": 3,
+      "y": 1,
+      "kurz": "✳",
+      "name": "Korallenspitzen"
+     }
+    ],
+    "zuglimitPuffer": 4,
+    "rasterHinweis": "† Seekarte vereinfacht, Norden oben; das Buch nennt nur die Folge der Richtungen.",
+    "tipps": [
+     "† Erst nach Norden um Murray herum, dann nach Südwesten, dann nach Nordwesten, zuletzt gerade nach Westen."
+    ],
+    "minZuege": 21,
+    "notiz": "Der Weg durch die Torres-Straße (Kap. 20): Der Nautilus hält sich nördlich, an der Insel Murray vorbei, dann wieder südwestlich auf die Cumberland-Straße zu. Dann fährt er nordwestlich durch viele Eilande auf die Insel Tound und den Schlimmen Kanal zu. Mit abermals veränderter Richtung fährt er schließlich gerade westlich auf die Insel Queboroar zu."
+   }
+  ],
+  "aufloesung": "Es ist drei Uhr nachmittags, die Flut fast voll. Plötzlich wirft ein Stoß Arronax zu Boden: Der Nautilus sitzt auf einer Klippe fest, leicht nach links geneigt. „Ein Unfall?“ – „Nein, ein Zwischenfall.“ Der Rumpf ist unbeschädigt. In der Torres-Straße, erklärt Nemo, steigt das Wasser zwischen Ebbe und Flut noch um anderthalb Meter, und in fünf Tagen ist Vollmond. Der „gefällige Trabant“ wird den Nautilus heben. Ned glaubt nicht daran: „Dies Stück Eisen wird nimmer fahren. Man wird's nur nach dem Pfund verkaufen.“ Zu Arronax' Erstaunen erlaubt Nemo einen Landgang auf Queboroar, ohne auch nur ein Versprechen der Rückkehr zu verlangen.",
+  "belohnung": {
+   "ep": 150,
+   "perlen": 15,
+   "hinweis": "† Platzhalter"
+  },
+  "logbuch": {
+   "titel": "Gezeiten",
+   "text": "Ebbe und Flut, vom Mond verursacht. Im Stillen Ozean sind sie mäßig; in der Torres-Straße beträgt der Unterschied nach Nemo noch anderthalb Meter. Bei Vollmond steigt die Flut höher. Sachinfo†: Bei Voll- und Neumond wirken Mond und Sonne zusammen (Springflut)."
+  },
+  "datei": "k05_l04.json"
+ },
+ {
+  "id": "k05_l05",
+  "kapitel": 5,
+  "kapitelTitel": "Vanikoro und die Torres-Straße",
+  "level": 5,
+  "titel": "Einige Tage auf dem Lande",
+  "buch": "Bd. 1, Kap. 21 (erster Teil)",
+  "bild": "bilder/kap05/k05_05_einige-tage-auf-dem-lande.svg",
+  "szene": "Am 5. Januar rudern Conseil und Arronax, Ned steuert das kleine Boot durch die Riffe. Um halb neun läuft es auf den Sand von Queboroar. Ned prüft den Boden mit dem Fuß, als wolle er ihn in Besitz nehmen. Bis zu zweihundert Fuß hohe Bäume, verbunden durch Girlanden von Lianen. Ned schlägt Kokosnüsse ab, sie trinken die Milch. Conseil schlägt vor, im Boot drei Plätze freizuhalten: einen für Obst, einen für Gemüse und einen für Wildbret, von dem er noch kein Pröbchen gesehen hat. Dann finden sie den Brotfruchtbaum. Ned kennt die Frucht und weiß, wie man sie zubereitet.",
+  "sternzeit": 45,
+  "schritte": [
+   {
+    "mechanik": "sortieren-a",
+    "aufgabe": "Conseil hält im Boot Plätze frei. Wische jede Ernte auf ihren Platz – oder tippe das Fach an.",
+    "tempo": 2,
+    "faecher": [
+     {
+      "id": "brot",
+      "name": "Brot und Mehl",
+      "symbol": "🍞",
+      "richtung": "links"
+     },
+     {
+      "id": "obst",
+      "name": "Obst",
+      "symbol": "🍌",
+      "richtung": "rechts"
+     },
+     {
+      "id": "gemuese",
+      "name": "Gemüse",
+      "symbol": "🥬",
+      "richtung": "oben"
+     }
+    ],
+    "karten": [
+     {
+      "text": "Brotfrucht",
+      "fach": "brot"
+     },
+     {
+      "text": "Sago",
+      "fach": "brot"
+     },
+     {
+      "text": "Bananen",
+      "fach": "obst"
+     },
+     {
+      "text": "Jacks",
+      "fach": "obst"
+     },
+     {
+      "text": "Mangos",
+      "fach": "obst"
+     },
+     {
+      "text": "Ananas",
+      "fach": "obst"
+     },
+     {
+      "text": "Palmkohl",
+      "fach": "gemuese"
+     },
+     {
+      "text": "Kleine Bohnen",
+      "fach": "gemuese"
+     },
+     {
+      "text": "Yams",
+      "fach": "gemuese"
+     }
+    ],
+    "tipps": [
+     "† Brotfrucht und Sago geben Brot und Mehl; Bananen, Jacks, Mangos, Ananas sind Obst; Palmkohl, Bohnen und Yams sind Gemüse."
+    ],
+    "notiz": "Die Ernte auf Queboroar (Kap. 21): Conseil will drei Plätze im Boot freihalten: für Obst, für Gemüse und für Wildbret. Brot liefert der Brotfruchtbaum; Mehl, der Sago, kommt aus dem Stamm der Sagopalme. Als Obst sammeln sie Bananen, riesige Jacks, Mangos und Ananas. Auf dem Heimweg holen sie Palmkohl, kleine Bohnen und Yams (Gemüse).\n\nNeds Brotfrucht: Er zündet mit einem Brennglas ein Feuer an. Conseil bringt ihm ein Dutzend Früchte. Ned zerlegt sie in dicke Schnitten und setzt sie über das Kohlenfeuer. Nach einigen Minuten sind sie völlig von Kohle umgeben; darin ein weißer Teig, eine zarte Krume wie Artischocke.\n\nDen Sago will Ned später aus dem Stamm klauben, durchsieben, an der Sonne trocknen und in Formen hart werden lassen."
+   },
+   {
+    "mechanik": "sortieren-c",
+    "aufgabe": "Neds Brotpastete: Ordne die Zubereitung. Eine Karte gehört zum Sago.",
+    "plaetze": [
+     {
+      "id": "g1",
+      "label": "1."
+     },
+     {
+      "id": "g2",
+      "label": "2."
+     },
+     {
+      "id": "g3",
+      "label": "3."
+     },
+     {
+      "id": "g4",
+      "label": "4."
+     },
+     {
+      "id": "g5",
+      "label": "5."
+     },
+     {
+      "id": "g6",
+      "label": "Schluss"
+     }
+    ],
+    "karten": [
+     {
+      "id": "k1",
+      "platz": "g1",
+      "text": "Ned zündet mit einem Brennglas ein Feuer an."
+     },
+     {
+      "id": "k2",
+      "platz": "g2",
+      "text": "Conseil bringt ein Dutzend Früchte."
+     },
+     {
+      "id": "k3",
+      "platz": "g3",
+      "text": "Ned schneidet sie in dicke Schnitten."
+     },
+     {
+      "id": "k4",
+      "platz": "g4",
+      "text": "Die Schnitten kommen über das Kohlenfeuer."
+     },
+     {
+      "id": "k5",
+      "platz": "g5",
+      "text": "Sie sind ganz von Kohle umgeben."
+     },
+     {
+      "id": "k6",
+      "platz": "g6",
+      "text": "Darin: weißer Teig, zarte Krume wie Artischocke."
+     },
+     {
+      "id": "s1",
+      "platz": null,
+      "text": "Mehl durchsieben und in Formen hart werden lassen."
+     }
+    ],
+    "minZuege": 6,
+    "zuglimitPuffer": 2,
+    "tipps": [
+     "† Erst Feuer, dann Früchte holen, schneiden, rösten. Sieben und Formen gehören zum Sagomehl."
+    ]
+   }
+  ],
+  "aufloesung": "Das Brot ist vortrefflich. Frisch halten lässt es sich nicht, aber Ned will aus dem Fruchtfleisch einen gegorenen Teig machen, der lange hält. Um Mittag haben sie Bananen, die die Malaien „Pisang“ nennen, riesige Jacks, Mangos und Ananas. Auf dem Rückweg holen sie Palmkohl von den Baumgipfeln, kleine Bohnen und Yams. Am Boot fällt Ned mit dem Beil zwei, drei Sagopalmen; ihre Reife erkennt man am weißen Staub auf den Blättern. Das Mehl will er später herausklauben, durchsieben, an der Sonne trocknen und in Formen hart werden lassen. Um fünf Uhr fahren sie, beladen mit ihren Schätzen, zurück. Der Nautilus scheint verlassen.",
+  "belohnung": {
+   "ep": 120,
+   "perlen": 12,
+   "hinweis": "† Platzhalter"
+  },
+  "logbuch": {
+   "titel": "Brotfruchtbaum",
+   "text": "Artocarpus; gerader, vierzig Fuß hoher Stamm, große gezackte Blätter, kugelrunde Früchte von einem Dezimeter Durchmesser mit sechseckig gemusterter Schale; trägt ohne Pflege acht Monate im Jahr. Die Sorte ohne Kerne heißt malaiisch „Rima“."
+  },
+  "datei": "k05_l05.json"
+ },
+ {
+  "id": "k05_l06",
+  "kapitel": 5,
+  "kapitelTitel": "Vanikoro und die Torres-Straße",
+  "level": 6,
+  "titel": "Der Sonnenvogel",
+  "buch": "Bd. 1, Kap. 21 (zweiter Teil)",
+  "bild": "bilder/kap05/k05_06_der-sonnenvogel.svg",
+  "szene": "Am 6. Januar gehen sie noch einmal an Land. Ned führt sie westwärts an der Küste entlang, durch Bäche, auf eine Hochebene. Eisvögel lassen sie nicht nahe kommen: Die Insel ist zwar nicht bewohnt, schließt Arronax, aber sie wird von Menschen besucht. In einem Gehölz schwatzen Papageien, Kakadus, Loris und lasurblaue Papuas. Auf einer Ebene fliegen prachtvolle Vögel auf, die wegen ihrer langen Federn gegen den Wind fliegen müssen. „Paradiesvögel!“ Treffen kann im Flug keiner. Dann bückt sich Conseil unter einem Muskatbaum und kommt mit einem Paradiesvogel in der Hand zurück, lebend. „Mein Verdienst ist nicht groß. Der Vogel ist betrunken, von den Nüssen des Muskatbaums.“",
+  "sternzeit": null,
+  "schritte": [
+   {
+    "mechanik": "sortieren-c",
+    "aufgabe": "Der große Smaragdvogel: Lege jede Farbe auf ihren Körperteil.",
+    "plaetze": [
+     {
+      "id": "g1",
+      "label": "Schnabel"
+     },
+     {
+      "id": "g2",
+      "label": "Füße und Krallen"
+     },
+     {
+      "id": "g3",
+      "label": "Flügel"
+     },
+     {
+      "id": "g4",
+      "label": "Kopf und Hinterhals"
+     },
+     {
+      "id": "g5",
+      "label": "Kehle"
+     },
+     {
+      "id": "g6",
+      "label": "Bauch und Brust"
+     }
+    ],
+    "karten": [
+     {
+      "id": "k1",
+      "platz": "g1",
+      "text": "gelb"
+     },
+     {
+      "id": "k2",
+      "platz": "g2",
+      "text": "braun"
+     },
+     {
+      "id": "k3",
+      "platz": "g3",
+      "text": "nussfarbig mit purpurnen Spitzen"
+     },
+     {
+      "id": "k4",
+      "platz": "g4",
+      "text": "blassgelb"
+     },
+     {
+      "id": "k5",
+      "platz": "g5",
+      "text": "smaragden"
+     },
+     {
+      "id": "k6",
+      "platz": "g6",
+      "text": "kastanienbraun"
+     }
+    ],
+    "minZuege": 6,
+    "zuglimitPuffer": 2,
+    "tipps": [
+     "† Gelb und blassgelb nicht verwechseln: blass ist der Kopf. Kastanienbraun sind Bauch und Brust."
+    ],
+    "notiz": "Der große Smaragdvogel (Kap. 21): Der Schnabel ist gelb, Füße und Krallen braun, die Flügel nussfarbig mit purpurfarbenen Spitzen, Kopf und Hinterhals blassgelb, die Kehle smaragden, Bauch und Brust kastanienbraun.\n\nFalsche Paradiesvögel: Zur Zeit der Ostpassatwinde verlieren die Paradiesvögel ihre Schwanzfedern. Die Fälscher sammeln sie und passen sie einem zugestutzten Papagei geschickt an. Dann färben sie die Anfügung, firnissen den Vogel und schicken ihn an Museen und Liebhaber in Europa.\n\nGefangen werden Paradiesvögel dagegen mit Schlingen oder mit Leim."
+   },
+   {
+    "mechanik": "sortieren-c",
+    "aufgabe": "Wie man Paradiesvögel fälscht: Ordne, was die Fälscher tun. Eine Karte gehört zum Fang.",
+    "plaetze": [
+     {
+      "id": "g1",
+      "label": "1."
+     },
+     {
+      "id": "g2",
+      "label": "2."
+     },
+     {
+      "id": "g3",
+      "label": "3."
+     },
+     {
+      "id": "g4",
+      "label": "4."
+     },
+     {
+      "id": "g5",
+      "label": "5."
+     },
+     {
+      "id": "g6",
+      "label": "Schluss"
+     }
+    ],
+    "karten": [
+     {
+      "id": "k1",
+      "platz": "g1",
+      "text": "Zur Zeit der Ostpassatwinde verlieren die Vögel ihre Schwanzfedern."
+     },
+     {
+      "id": "k2",
+      "platz": "g2",
+      "text": "Fälscher sammeln die Federn."
+     },
+     {
+      "id": "k3",
+      "platz": "g3",
+      "text": "Sie passen sie einem zugestutzten Papagei an."
+     },
+     {
+      "id": "k4",
+      "platz": "g4",
+      "text": "Sie färben die Anfügung."
+     },
+     {
+      "id": "k5",
+      "platz": "g5",
+      "text": "Sie firnissen den Vogel."
+     },
+     {
+      "id": "k6",
+      "platz": "g6",
+      "text": "Versand an Museen und Liebhaber in Europa."
+     },
+     {
+      "id": "s1",
+      "platz": null,
+      "text": "Sie fangen den Vogel mit Leim."
+     }
+    ],
+    "minZuege": 6,
+    "zuglimitPuffer": 2,
+    "tipps": [
+     "† Federn sammeln, anpassen, färben, firnissen, verschicken. Mit Leim wird gefangen, nicht gefälscht."
+    ]
+   }
+  ],
+  "aufloesung": "Arronax lässt den Vogel seinen Rausch ausschlafen. Er ist drei Dezimeter lang, mit zwei langen, sehr leichten Federn am Schwanz; die Eingeborenen nennen ihn „Sonnenvogel“. Arronax möchte ihn lebend nach Paris bringen, denn der Jardin des Plantes besitzt keinen lebendigen. Ned ist erst zufrieden, als er gegen zwei Uhr ein Waldschwein erlegt, das die Eingeborenen „Bari-Outang“ nennen; später erlegen er und Conseil noch ein Dutzend Känguru-Kaninchen. Um sechs Uhr abends sind sie am Ufer, und Ned bereitet ein Festmahl: Koteletts vom Rost, Sagopastete, Brotfrucht, Mangos, Ananas und gegorener Kokostrank. „Wenn wir nie wieder dahin zurückkehrten?“, sagt Ned. In diesem Augenblick fällt ein Stein vor ihre Füße.",
+  "belohnung": {
+   "ep": 120,
+   "perlen": 12,
+   "gegenstand": "Feder des Sonnenvogels",
+   "hinweis": "† Platzhalter"
+  },
+  "logbuch": {
+   "titel": "Paradiesvogel",
+   "text": "Acht Arten auf Papuasien und den Nachbarinseln; der „große Smaragdvogel“ gehört zu den seltensten. Wegen der langen Federn fliegen sie gegen den Wind, in Wellenlinien. Sachinfo†: Paradiesvögel stehen heute unter Schutz; der Handel mit ihren Federn ist verboten."
+  },
+  "datei": "k05_l06.json"
+ },
+ {
+  "id": "k05_l07",
+  "kapitel": 5,
+  "kapitelTitel": "Vanikoro und die Torres-Straße",
+  "level": 7,
+  "titel": "Steine aus dem Wald",
+  "buch": "Bd. 1, Kap. 22 (erster Teil)",
+  "bild": "bilder/kap05/k05_07_steine-aus-dem-wald.svg",
+  "szene": "Ein zweiter, sorgfältig gerundeter Stein schlägt Conseil einen Taubenschenkel aus der Hand. Am Waldrand zeigen sich etwa zwanzig Eingeborene mit Bogen und Schleudern. „Zum Boot!“ Ned lässt seine Vorräte nicht zurück. In zwei Minuten sind sie am Strand, das Boot im Wasser; hinter ihnen dringen hundert Männer bis zum Gürtel ins Meer. Nach zwanzig Minuten sind sie an Bord. Im Salon spielt Nemo Orgel, ganz versunken. „Haben Sie Glück auf der Jagd gehabt?“ – „Wir haben einen Trupp Eingeborene herbeigezogen.“ – „Wo gibt's denn nicht Wilde?“, fragt Nemo. „Und sind die, welche Sie Wilde nennen, schlimmer als die anderen?“ Er spielt weiter, nur auf den schwarzen Tasten. Am nächsten Morgen umringen zwanzig Piroguen den Nautilus, Pfeile hageln auf das Deck. Arronax klopft an Nemos Tür, voller Sorgen.",
+  "sternzeit": null,
+  "schritte": [
+   {
+    "mechanik": "sortieren-b",
+    "aufgabe": "Arronax ist voller Sorgen. Lege jede Antwort auf die Sorge, die sie widerlegt.",
+    "tafeln": [
+     {
+      "id": "viele",
+      "name": "Es sind sehr viele"
+     },
+     {
+      "id": "kaehne",
+      "name": "Sie kommen mit Kähnen heran"
+     },
+     {
+      "id": "luft",
+      "name": "Die Luft wird schlecht"
+     },
+     {
+      "id": "strand",
+      "name": "Der Nautilus ist gestrandet"
+     }
+    ],
+    "karten": [
+     {
+      "text": "Wären alle Bewohner Papuasiens am Ufer, hätte der Nautilus nichts zu fürchten",
+      "passt": [
+       {
+        "tafel": "viele",
+        "art": "widerlegt"
+       }
+      ]
+     },
+     {
+      "text": "Ein Druck auf einen elektrischen Knopf: Boot geborgen, Luken geschlossen",
+      "passt": [
+       {
+        "tafel": "kaehne",
+        "art": "widerlegt"
+       }
+      ]
+     },
+     {
+      "text": "Eisenwände, denen die Kugeln der Fregatte nichts anhaben konnten",
+      "passt": [
+       {
+        "tafel": "kaehne",
+        "art": "widerlegt"
+       }
+      ]
+     },
+     {
+      "text": "Gefüllte Behälter geben einige Kubikmeter Sauerstoff ab",
+      "passt": [
+       {
+        "tafel": "luft",
+        "art": "widerlegt"
+       }
+      ]
+     },
+     {
+      "text": "Morgen um zwei Uhr vierzig hebt die Flut den Nautilus",
+      "passt": [
+       {
+        "tafel": "strand",
+        "art": "widerlegt"
+       }
+      ]
+     },
+     {
+      "text": "Gebaut für den Meeresgrund, ohne d’Urvilles mühsame Manöver",
+      "passt": [
+       {
+        "tafel": "strand",
+        "art": "widerlegt"
+       }
+      ]
+     }
+    ],
+    "minZuege": 6,
+    "zuglimitPuffer": 2,
+    "tipps": [
+     "† Zahl: Nemos Satz über ganz Papuasien. Kähne: Knopf und Eisenwände. Luft: die Behälter. Strandung: Flut und Bauweise."
+    ],
+    "notiz": "Arronax’ Sorgen und die Antworten (Kap. 22): Zur Zahl der Eingeborenen sagt Nemo: Wären alle Bewohner Papuasiens am Ufer beisammen, hätte der Nautilus nichts von ihren Angriffen zu fürchten. Als die Kähne kommen, drückt er auf einen elektrischen Knopf: Das Boot ist geborgen, die Luken sind geschlossen; die Eisenwände hielten schon den Kugeln der Fregatte stand. Weil die Luken geschlossen bleiben, wird die Luft nicht erneuert; aber die für alle Fälle gefüllten Behälter geben einige Kubikmeter Sauerstoff ab. Zur Strandung sagt Nemo: Der Nautilus ist für den Meeresgrund gebaut und braucht keine mühseligen Manöver wie d’Urvilles Korvetten; morgen um zwei Uhr vierzig nachmittags hebt ihn die Flut."
+   }
+  ],
+  "aufloesung": "„Nun denn, so mögen sie kommen“, sagt Nemo. „Im Grund sind diese Papuas arme Teufel, und ich will nicht, dass mein Besuch der Insel Queboroar nur einem Einzigen dieser Unglücklichen das Leben koste!“ Dann bittet er Arronax, Platz zu nehmen, und spricht bewegt von Dumont d'Urville, der die Eisbänke des Südpols und die Korallen Ozeaniens bestand und dann auf einer Eisenbahn verunglückte. „Was Ihr d'Urville auf der Oberfläche tat, habe ich in der Tiefe ausgeführt.“ In der Nacht hört Arronax Stampfen und Geschrei auf der Plattform. Die Mannschaft kümmert sich darum so wenig wie Soldaten einer Festung um Ameisen auf den Mauern.",
+  "belohnung": {
+   "ep": 120,
+   "perlen": 12,
+   "hinweis": "† Platzhalter"
+  },
+  "logbuch": {
+   "titel": "Piroge",
+   "text": "Ein langer, schmaler Kahn, aus einem einzigen Baumstamm gefertigt, von geschickten Ruderern gelenkt."
+  },
+  "datei": "k05_l07.json"
+ },
+ {
+  "id": "k05_l08",
+  "kapitel": 5,
+  "kapitelTitel": "Vanikoro und die Torres-Straße",
+  "level": 8,
+  "titel": "Nemos Blitzstrahl",
+  "buch": "Bd. 1, Kap. 22 (zweiter Teil)",
+  "bild": "bilder/kap05/k05_08_nemos-blitzstrahl.svg",
+  "szene": "Am Morgen sind die Luken noch geschlossen. Arronax arbeitet bis Mittag, ohne Nemo zu sehen; an Bord wird nichts zur Abfahrt vorbereitet. Im Salon zeigt die Wanduhr zwei Uhr dreißig. In zehn Minuten ist die Flut am höchsten. Hat Nemo zu viel versprochen? Doch schon spürt man ein Zittern im Rumpf, und der raue Kalkstein der Korallen kratzt an der Verkleidung. „Wir sind im Begriff abzufahren. Ich habe befohlen, die Luken zu öffnen.“ – „Und die Papuas?“ – „Man dringt nicht so durch die Luken in den Nautilus, selbst wenn sie offen sind. Kommen Sie, und Sie werden's sehen.“",
+  "sternzeit": null,
+  "schritte": [
+   {
+    "mechanik": "sortieren-c",
+    "aufgabe": "Der Nachmittag des Aufbruchs: Ordne, was geschieht. Eine Karte geschieht nicht.",
+    "plaetze": [
+     {
+      "id": "g1",
+      "label": "1."
+     },
+     {
+      "id": "g2",
+      "label": "2."
+     },
+     {
+      "id": "g3",
+      "label": "3."
+     },
+     {
+      "id": "g4",
+      "label": "4."
+     },
+     {
+      "id": "g5",
+      "label": "5."
+     },
+     {
+      "id": "g6",
+      "label": "6."
+     },
+     {
+      "id": "g7",
+      "label": "Schluss"
+     }
+    ],
+    "karten": [
+     {
+      "id": "k1",
+      "platz": "g1",
+      "text": "Die Wanduhr zeigt zwei Uhr dreißig."
+     },
+     {
+      "id": "k2",
+      "platz": "g2",
+      "text": "Ein Zittern im Rumpf, Kalkstein kratzt an der Verkleidung."
+     },
+     {
+      "id": "k3",
+      "platz": "g3",
+      "text": "Zwei Uhr fünfunddreißig: Nemo erscheint im Salon."
+     },
+     {
+      "id": "k4",
+      "platz": "g4",
+      "text": "Männer öffnen die Luken, draußen tobt Geschrei."
+     },
+     {
+      "id": "k5",
+      "platz": "g5",
+      "text": "Der erste Eingeborene fasst das Geländer und wird zurückgeworfen."
+     },
+     {
+      "id": "k6",
+      "platz": "g6",
+      "text": "Ned packt das Geländer: „Ich bin vom Blitz getroffen!“"
+     },
+     {
+      "id": "k7",
+      "platz": "g7",
+      "text": "Genau um zwei Uhr vierzig hebt die Flut den Nautilus."
+     },
+     {
+      "id": "s1",
+      "platz": null,
+      "text": "Die Mannschaft treibt die Papuas mit Waffen zurück."
+     }
+    ],
+    "minZuege": 7,
+    "zuglimitPuffer": 2,
+    "tipps": [
+     "† Nach der Uhrzeit ordnen; Ned fasst das Geländer erst, nachdem er die anderen gesehen hat. Niemand greift zu Waffen."
+    ],
+    "notiz": "Der Nachmittag (Kap. 22): Um zwei Uhr dreißig zeigt die Wanduhr im Salon die Zeit; in zehn Minuten ist die Flut am höchsten. Schon spürt man eine Erschütterung im Rumpf, der Kalkstein der Korallen kratzt an der Verkleidung. Um zwei Uhr fünfunddreißig erscheint Nemo im Salon und lässt die Luken öffnen. An der Treppe sehen Ned und Conseil Männer die Luken öffnen, draußen tobt Geschrei. Der erste Eingeborene, der die Hand an das Geländer legt, wird zurückgeworfen, zehn weitere ebenso. Dann stürzt Ned auf die Treppe, packt das Geländer und wird zurückgeschleudert: „Ich bin vom Blitz getroffen!“ In diesem Moment, genau in der vierzigsten Minute, hebt die Flut den Nautilus. Die Mannschaft greift nicht zu Waffen."
+   }
+  ],
+  "aufloesung": "Jetzt versteht Arronax: Das Geländer ist ein Kabel aus Metall, mit Elektrizität geladen. Wer es anfasst, erhält einen fürchterlichen Stoß; tödlich wäre er nur, wenn Nemo die ganze Kraft hineinleitete, die ihm zur Verfügung steht. Zwischen sich und die Angreifer hat Nemo ein elektrisches Netz gespannt. Die Papuas ziehen sich voll Entsetzen zurück, niemand ist verletzt. Ned flucht wie ein Besessener, und die anderen reiben ihn halb lachend. In diesem Augenblick verlässt der Nautilus, von der Flut gehoben, sein Korallenlager, genau in der vierzigsten Minute, wie Nemo gesagt hatte. Majestätisch langsam schlägt die Schraube das Wasser, und unversehrt fährt er aus der Torres-Straße.",
+  "belohnung": {
+   "ep": 200,
+   "perlen": 20,
+   "hinweis": "† Platzhalter",
+   "titel": "Durch die Torres-Straße"
+  },
+  "logbuch": {
+   "titel": "Elektrisches Geländer",
+   "text": "Ein Kabel aus Metall, bis zur Mündung an der Plattform mit Elektrizität geladen. Nemo stellt die Stärke ein: ein Stoß, der zurückwirft, kein tödlicher Schlag."
+  },
+  "datei": "k05_l08.json"
  }
 ];

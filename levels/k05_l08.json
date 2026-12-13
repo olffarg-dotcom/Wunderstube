@@ -1,0 +1,106 @@
+{
+ "id": "k05_l08",
+ "kapitel": 5,
+ "kapitelTitel": "Vanikoro und die Torres-Straße",
+ "level": 8,
+ "titel": "Nemos Blitzstrahl",
+ "buch": "Bd. 1, Kap. 22 (zweiter Teil)",
+ "bild": "bilder/kap05/k05_08_nemos-blitzstrahl.svg",
+ "szene": "Am Morgen sind die Luken noch geschlossen. Arronax arbeitet bis Mittag, ohne Nemo zu sehen; an Bord wird nichts zur Abfahrt vorbereitet. Im Salon zeigt die Wanduhr zwei Uhr dreißig. In zehn Minuten ist die Flut am höchsten. Hat Nemo zu viel versprochen? Doch schon spürt man ein Zittern im Rumpf, und der raue Kalkstein der Korallen kratzt an der Verkleidung. „Wir sind im Begriff abzufahren. Ich habe befohlen, die Luken zu öffnen.“ – „Und die Papuas?“ – „Man dringt nicht so durch die Luken in den Nautilus, selbst wenn sie offen sind. Kommen Sie, und Sie werden's sehen.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Der Nachmittag des Aufbruchs: Ordne, was geschieht. Eine Karte geschieht nicht.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    },
+    {
+     "id": "g7",
+     "label": "Schluss"
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Die Wanduhr zeigt zwei Uhr dreißig."
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Ein Zittern im Rumpf, Kalkstein kratzt an der Verkleidung."
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Zwei Uhr fünfunddreißig: Nemo erscheint im Salon."
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Männer öffnen die Luken, draußen tobt Geschrei."
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Der erste Eingeborene fasst das Geländer und wird zurückgeworfen."
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Ned packt das Geländer: „Ich bin vom Blitz getroffen!“"
+    },
+    {
+     "id": "k7",
+     "platz": "g7",
+     "text": "Genau um zwei Uhr vierzig hebt die Flut den Nautilus."
+    },
+    {
+     "id": "s1",
+     "platz": null,
+     "text": "Die Mannschaft treibt die Papuas mit Waffen zurück."
+    }
+   ],
+   "minZuege": 7,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Nach der Uhrzeit ordnen; Ned fasst das Geländer erst, nachdem er die anderen gesehen hat. Niemand greift zu Waffen."
+   ],
+   "notiz": "Der Nachmittag (Kap. 22): Um zwei Uhr dreißig zeigt die Wanduhr im Salon die Zeit; in zehn Minuten ist die Flut am höchsten. Schon spürt man eine Erschütterung im Rumpf, der Kalkstein der Korallen kratzt an der Verkleidung. Um zwei Uhr fünfunddreißig erscheint Nemo im Salon und lässt die Luken öffnen. An der Treppe sehen Ned und Conseil Männer die Luken öffnen, draußen tobt Geschrei. Der erste Eingeborene, der die Hand an das Geländer legt, wird zurückgeworfen, zehn weitere ebenso. Dann stürzt Ned auf die Treppe, packt das Geländer und wird zurückgeschleudert: „Ich bin vom Blitz getroffen!“ In diesem Moment, genau in der vierzigsten Minute, hebt die Flut den Nautilus. Die Mannschaft greift nicht zu Waffen."
+  }
+ ],
+ "aufloesung": "Jetzt versteht Arronax: Das Geländer ist ein Kabel aus Metall, mit Elektrizität geladen. Wer es anfasst, erhält einen fürchterlichen Stoß; tödlich wäre er nur, wenn Nemo die ganze Kraft hineinleitete, die ihm zur Verfügung steht. Zwischen sich und die Angreifer hat Nemo ein elektrisches Netz gespannt. Die Papuas ziehen sich voll Entsetzen zurück, niemand ist verletzt. Ned flucht wie ein Besessener, und die anderen reiben ihn halb lachend. In diesem Augenblick verlässt der Nautilus, von der Flut gehoben, sein Korallenlager, genau in der vierzigsten Minute, wie Nemo gesagt hatte. Majestätisch langsam schlägt die Schraube das Wasser, und unversehrt fährt er aus der Torres-Straße.",
+ "belohnung": {
+  "ep": 200,
+  "perlen": 20,
+  "hinweis": "† Platzhalter",
+  "titel": "Durch die Torres-Straße"
+ },
+ "logbuch": {
+  "titel": "Elektrisches Geländer",
+  "text": "Ein Kabel aus Metall, bis zur Mündung an der Plattform mit Elektrizität geladen. Nemo stellt die Stärke ein: ein Stoß, der zurückwirft, kein tödlicher Schlag."
+ }
+}
