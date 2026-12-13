@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1d2a33">
+<meta name="robots" content="noindex">
+<title>Bilder-Werkstatt – fehlende Bilder</title>
+<script>try { var e = JSON.parse(localStorage.getItem('geschichten-spiel.einst.v1')) || {}, t = e.thema || 'system';
+  document.documentElement.dataset.thema = (t === 'dunkel' || (t === 'system' && matchMedia('(prefers-color-scheme: dark)').matches)) ? 'dunkel' : 'hell'; } catch (x) {}</script>
+<style>
+:root { --flaeche: #efe4cc; --karte: #fff8e8; --schrift: #2a2118; --hell: #6a5a46; --rand: #cbb98f; --haupt: #2a2118; --haupt-fg: #efe4cc;
+  --gut: #3d6b45; --gut-bg: #dfe8d6; --gold: #8a6a1e; --gold-bg: #f3e2a9; --rot: #8c2f24; --rot-bg: #f0d6cf; font-family: Georgia, "Times New Roman", serif; }
+[data-thema="dunkel"] { --flaeche: #151c22; --karte: #1f2a33; --schrift: #eadfc8; --hell: #a99a82; --rand: #3a4a56; --haupt: #eadfc8; --haupt-fg: #151c22;
+  --gut: #9fd0a6; --gut-bg: #23392a; --gold: #e3c56d; --gold-bg: #3b3220; --rot: #f0a597; --rot-bg: #43251f; }
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+body { margin: 0; background: var(--flaeche); color: var(--schrift); }
+main { max-width: 760px; margin: 0 auto; padding: 14px 12px 60px; }
+h1 { font-size: 1.35rem; margin: 4px 0 2px; }
+.unter { color: var(--hell); font-size: .9rem; margin: 0 0 10px; }
+.zahlen { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 10px; }
+.zahl { padding: 4px 10px; border-radius: 999px; font-size: .9rem; background: var(--karte); border: 1px solid var(--rand); }
+.leiste { background: var(--flaeche); padding: 8px 0; border-bottom: 1px solid var(--rand); display: grid; gap: 6px; }
+.reihe { display: flex; gap: 6px; flex-wrap: wrap; }
+button { font: inherit; min-height: 44px; padding: 6px 12px; border-radius: 8px; border: 2px solid var(--haupt); background: var(--karte); color: var(--schrift); cursor: pointer; }
+button:active { transform: translateY(1px); }
+.wahl button { min-height: 36px; padding: 3px 11px; border-width: 1px; border-color: var(--rand); font-size: .92rem; }
+.wahl button[aria-pressed="true"] { background: var(--haupt); color: var(--haupt-fg); border-color: var(--haupt); }
+.karte { background: var(--karte); border: 1px solid var(--rand); border-radius: 10px; padding: 10px 12px; margin: 10px 0; }
+.karte.weg { opacity: .55; }
+.kopf { display: flex; gap: 8px; align-items: baseline; flex-wrap: wrap; }
+.name { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: .98rem; font-weight: bold; word-break: break-all; }
+.marke { font-size: .78rem; padding: 1px 8px; border-radius: 999px; border: 1px solid var(--rand); white-space: nowrap; }
+.marke.spiel { background: var(--gut-bg); color: var(--gut); border-color: transparent; }
+.marke.erledigt, .marke.lokal { background: var(--gold-bg); color: var(--gold); border-color: transparent; }
+.marke.fehlt { background: var(--rot-bg); color: var(--rot); border-color: transparent; }
+.info { color: var(--hell); font-size: .88rem; margin: 4px 0; }
+.notiz { font-size: .92rem; margin: 4px 0; }
+details { margin: 6px 0; }
+summary { cursor: pointer; color: var(--hell); font-size: .88rem; min-height: 32px; }
+pre { white-space: pre-wrap; word-break: break-word; font-size: .8rem; line-height: 1.35; background: var(--flaeche); padding: 8px; border-radius: 6px; margin: 4px 0 0; max-height: 40vh; overflow: auto; }
+.knoepfe { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 8px; }
+.knoepfe .haken { grid-column: 1 / -1; border-width: 1px; border-color: var(--rand); }
+.knoepfe .ok { background: var(--gut-bg); color: var(--gut); border-color: var(--gut); }
+.leer { text-align: center; color: var(--hell); padding: 30px 10px; }
+.kapitel { margin: 18px 0 0; font-size: 1.05rem; border-bottom: 1px solid var(--rand); padding-bottom: 3px; }
+footer { color: var(--hell); font-size: .82rem; margin-top: 24px; }
+a { color: inherit; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Bilder-Werkstatt</h1>
+  <p class="unter">Prompt kopieren → Bild erzeugen → Dateiname kopieren → speichern. Dann abhaken.</p>
+  <div class="zahlen" id="zahlen"></div>
+  <div class="leiste">
+    <div class="reihe wahl" id="filterStatus"></div>
+    <div class="reihe wahl" id="filterKapitel"></div>
+  </div>
+  <div id="liste"></div>
+  <footer id="fuss"></footer>
+</main>
+<script src="js/bilderliste.js"></script>
+<script>
+(() => {
+  const SPEICHER = 'geschichten-spiel.bilder.v1';
+  const daten = window.BILDERLISTE || { bilder: [], quellen: [] };
+  let merk = {};
+  try { merk = JSON.parse(localStorage.getItem(SPEICHER)) || {}; } catch (x) {}
+  merk.erledigt = merk.erledigt || {};
+  merk.filter = merk.filter || 'offen';
+  merk.kapitel = merk.kapitel ?? 'alle';
+  const sichern = () => { try { localStorage.setItem(SPEICHER, JSON.stringify(merk)); } catch (x) {} };
+  const bilder = daten.bilder;
+  const imSpiel = b => b.status === 'spiel';
+  const erzeugt = b => !imSpiel(b) && (b.status === 'lokal' || !!merk.erledigt[b.name]);
+  const offen = b => !imSpiel(b) && !erzeugt(b);
+  const $ = (tag, attr = {}, ...kinder) => { const e = document.createElement(tag);
+    for (const [k, v] of Object.entries(attr)) k === 'text' ? (e.textContent = v) : k.startsWith('on') ? e.addEventListener(k.slice(2), v) : e.setAttribute(k, v);
+    for (const k of kinder) if (k) e.append(k); return e; };
+
+  async function kopieren(text, knopf, etikett) {
+    let ok = false;
+    try { await navigator.clipboard.writeText(text); ok = true; } catch (x) {
+      const t = $('textarea'); t.value = text; t.style.position = 'fixed'; t.style.opacity = '0'; document.body.append(t);
+      t.select(); try { ok = document.execCommand('copy'); } catch (y) {} t.remove();
+    }
+    knopf.textContent = ok ? '✓ kopiert' : 'Kopieren ging nicht';
+    knopf.classList.toggle('ok', ok);
+    setTimeout(() => { knopf.textContent = etikett; knopf.classList.remove('ok'); }, 1600);
+  }
+
+  function marke(b) {
+    if (imSpiel(b)) return $('span', { class: 'marke spiel', text: 'im Spiel' });
+    if (merk.erledigt[b.name]) return $('span', { class: 'marke erledigt', text: 'erzeugt ✓' });
+    if (b.status === 'lokal') return $('span', { class: 'marke lokal', text: 'Original da' });
+    return $('span', { class: 'marke fehlt', text: 'fehlt' });
+  }
+
+  function karte(b) {
+    const k1 = $('button', { text: 'Prompt kopieren', onclick: e => kopieren(b.prompt, e.currentTarget, 'Prompt kopieren') });
+    const k2 = $('button', { text: 'Dateiname kopieren', onclick: e => kopieren(b.name, e.currentTarget, 'Dateiname kopieren') });
+    const fertig = !!merk.erledigt[b.name];
+    const haken = imSpiel(b) || b.status === 'lokal' ? null : $('button', { class: 'haken', text: fertig ? '↺ Doch noch offen' : '✓ Erledigt – Bild ist gespeichert',
+      onclick: () => { fertig ? delete merk.erledigt[b.name] : (merk.erledigt[b.name] = new Date().toISOString().slice(0, 10)); sichern(); zeichnen(); } });
+    return $('div', { class: 'karte' + (offen(b) ? '' : ' weg') },
+      $('div', { class: 'kopf' }, $('span', { class: 'name', text: b.name }), $('span', { class: 'marke', text: b.art }), marke(b)),
+      b.info ? $('div', { class: 'info', text: b.info }) : null,
+      b.notiz ? $('div', { class: 'notiz', text: b.notiz }) : null,
+      $('details', {}, $('summary', { text: 'Prompt ansehen (' + b.quelle + ')' }), $('pre', { text: b.prompt })),
+      $('div', { class: 'knoepfe' }, k1, k2, haken));
+  }
+
+  function wahl(ziel, optionen, aktuell, setzen) {
+    ziel.replaceChildren(...optionen.map(([wert, text]) => $('button', { 'aria-pressed': String(wert === aktuell), text,
+      onclick: () => { setzen(wert); sichern(); zeichnen(); } })));
+  }
+
+  const kapName = k => k === 0 ? 'Referenzen' : 'Kapitel ' + k;
+  function zeichnen() {
+    const n = f => bilder.filter(f).length;
+    document.getElementById('zahlen').replaceChildren(
+      $('span', { class: 'zahl', text: 'offen ' + n(offen) }),
+      $('span', { class: 'zahl', text: 'erzeugt ' + n(erzeugt) }),
+      $('span', { class: 'zahl', text: 'im Spiel ' + n(imSpiel) }));
+    wahl(document.getElementById('filterStatus'), [['offen', 'Noch offen'], ['erzeugt', 'Erzeugt, nicht im Spiel'], ['alle', 'Alle']],
+      merk.filter, w => merk.filter = w);
+    const kaps = [...new Set(bilder.map(b => b.kapitel))].sort((a, b) => a - b);
+    wahl(document.getElementById('filterKapitel'), [['alle', 'Alle Kapitel'], ...kaps.map(k => [k, k === 0 ? 'Ref.' : 'K' + k])],
+      merk.kapitel, w => merk.kapitel = w);
+    const sicht = bilder.filter(b => (merk.kapitel === 'alle' || b.kapitel === merk.kapitel) &&
+      (merk.filter === 'alle' || (merk.filter === 'offen' ? offen(b) : erzeugt(b))));
+    const liste = document.getElementById('liste'), teile = [];
+    let kap = null;
+    for (const b of sicht) { if (b.kapitel !== kap) { kap = b.kapitel; teile.push($('h2', { class: 'kapitel', text: kapName(kap) })); } teile.push(karte(b)); }
+    if (!teile.length) teile.push($('p', { class: 'leer', text: merk.filter === 'offen' ? 'Hier fehlt kein Bild mehr.' : 'Nichts in dieser Auswahl.' }));
+    liste.replaceChildren(...teile);
+  }
+
+  document.getElementById('fuss').replaceChildren(
+    $('div', { text: 'Stand der Liste: ' + (daten.erzeugt || '–') + ' · Quellen: ' + daten.quellen.join(', ') }),
+    $('div', { text: '„Erledigt“ merkt sich nur dieses Gerät. „Original da“: liegt im Bilder-Ordner auf dem PC. „Im Spiel“: die .webp liegt im Spiel unter bilder/.' }),
+    $('a', { href: './', text: '← zum Spiel' }));
+  zeichnen();
+
+  // Nachsehen, ob inzwischen weitere Bilder im Spiel liegen (z. B. nach einem Merge, ohne neue Liste).
+  if (location.protocol.startsWith('http')) Promise.all(bilder.filter(b => !imSpiel(b) && b.kapitel > 0).map(b =>
+    fetch('bilder/kap' + String(b.kapitel).padStart(2, '0') + '/' + b.name + '.webp', { method: 'HEAD', cache: 'no-store' })
+      .then(r => { if (r.ok) { b.status = 'spiel'; return true; } }).catch(() => {})))
+    .then(r => { if (r.some(Boolean)) zeichnen(); });
+})();
+</script>
+</body>
+</html>

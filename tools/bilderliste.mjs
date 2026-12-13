@@ -1,0 +1,103 @@
+// Erzeugt js/bilderliste.js für bilder.html: alle Bild-Prompts aus den Prompt-Dokumenten
+// und welche Bilder schon im Spiel liegen.
+// Aufruf: node tools/bilderliste.mjs [Ordner …] [--lokal namen.txt]
+//   Ordner: wo die Prompt-Dokumente liegen. Ohne Angabe: ../../entwuerfe und ../../knowledge/claude
+//           (Projektordner, falls das Spiel unter spiel/app liegt). Gelesen werden bildprompts-*.md und bildstil-v*.md.
+//   --lokal: Textdatei mit Dateinamen (eine je Zeile), die schon als Original vorliegen (z. B. C:\Claude\spiel\Bilder).
+// Läuft auch automatisch am Ende von tools/bundle.mjs.
+import { readdirSync, readFileSync, writeFileSync, existsSync, statSync } from 'node:fs';
+import { join, dirname, basename } from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const root = join(dirname(fileURLToPath(import.meta.url)), '..');
+const NAME = /\b((?:k\d\d_\d\d[a-z]?|ref)_[a-z0-9-]+|ref_[a-z0-9_-]+)\.(?:png|jpe?g|webp)\b/i;
+
+function dokumente(ordner) {
+  const liste = [];
+  for (const o of ordner) {
+    if (!existsSync(o)) continue;
+    const dateien = readdirSync(o).filter(f => /^bildprompts-.*\.md$/i.test(f)).sort();
+    // vom Bildstil nur die neueste Fassung (dort steht z. B. der Prompt für ref_lieutenant)
+    const stil = readdirSync(o).filter(f => /^bildstil-v[\d.]+\.md$/i.test(f))
+      .sort((a, b) => a.localeCompare(b, 'de', { numeric: true })).pop();
+    if (stil) dateien.push(stil);
+    for (const f of dateien) liste.push(join(o, f));
+  }
+  return liste;
+}
+
+function lesen(pfad) {
+  const zeilen = readFileSync(pfad, 'utf8').split(/\r?\n/);
+  const stand = (zeilen.find(z => /^Stand:/.test(z)) || '').replace(/^Stand:\s*/, '').split('·')[0].trim();
+  const bilder = [];
+  let kopf = null, abschnitt = '';
+  for (let i = 0; i < zeilen.length; i++) {
+    const z = zeilen[i];
+    if (/^##\s/.test(z)) { abschnitt = z.replace(/^##\s*/, ''); kopf = null; continue; }
+    const m = z.match(NAME);
+    if (m && (/^###\s/.test(z) || /^Dateiname:/i.test(z))) {
+      kopf = { name: m[1].toLowerCase(), info: z.replace(/^###\s*|^Dateiname:\s*/i, '').replace(/`/g, '').replace(m[0], '').replace(/^\s*[·–-]\s*/, '').trim(), notiz: [] };
+      continue;
+    }
+    if (/^###\s/.test(z)) { kopf = null; continue; }
+    if (!kopf) continue;
+    if (/^```/.test(z)) {
+      const text = [];
+      for (i++; i < zeilen.length && !/^```/.test(zeilen[i]); i++) text.push(zeilen[i]);
+      bilder.push({ name: kopf.name, info: kopf.info, notiz: kopf.notiz.join(' ').trim(), prompt: text.join('\n').trim(),
+                    quelle: basename(pfad), stand, abschnitt });
+      kopf = null;
+    } else if (z.trim()) kopf.notiz.push(z.trim());
+  }
+  return bilder;
+}
+
+function art(name) {
+  if (name.startsWith('ref_')) return 'Referenz';
+  return /^k\d\d_\d\db_/.test(name) ? 'Lösung' : 'Szene';
+}
+
+function imSpiel() {
+  const da = new Set(), dir = join(root, 'bilder');
+  const lauf = d => { for (const f of readdirSync(d)) {
+    const p = join(d, f);
+    if (statSync(p).isDirectory()) lauf(p);
+    else if (/\.(webp|png|jpe?g)$/i.test(f)) da.add(f.replace(/\.[^.]+$/, '').toLowerCase());
+  } };
+  lauf(dir);
+  return da;
+}
+
+export function bilderliste(args = []) {
+  let lokalDatei = null; const ordner = [];
+  for (let i = 0; i < args.length; i++) args[i] === '--lokal' ? (lokalDatei = args[++i]) : ordner.push(args[i]);
+  if (!ordner.length) ordner.push(join(root, '..', '..', 'knowledge', 'claude'), join(root, '..', '..', 'entwuerfe'));
+  const dateien = dokumente(ordner);
+  if (!dateien.length) { console.log('Bilderliste: keine Prompt-Dokumente gefunden in ' + ordner.join(', ') + ' – js/bilderliste.js bleibt unverändert.'); return null; }
+
+  // Gleicher Dateiname in mehreren Dokumenten: bildprompts-* vor bildstil, freigegebene (knowledge) vor Entwürfen.
+  const rang = p => (/bildstil-/i.test(p) ? 10 : 0) + (/entwuerfe/i.test(p) ? 1 : 0);
+  const alle = new Map();
+  for (const p of dateien.sort((a, b) => rang(a) - rang(b))) for (const b of lesen(p)) if (!alle.has(b.name)) alle.set(b.name, b);
+
+  const spiel = imSpiel();
+  const lokal = new Set();
+  if (lokalDatei && existsSync(lokalDatei)) for (const z of readFileSync(lokalDatei, 'utf8').split(/\r?\n/))
+    if (z.trim()) lokal.add(basename(z.trim().replace(/\\/g, '/')).replace(/\.[^.]+$/, '').toLowerCase());
+
+  const liste = [...alle.values()].map(b => ({
+    ...b, art: art(b.name),
+    kapitel: b.name.startsWith('ref_') ? 0 : +b.name.slice(1, 3),
+    status: spiel.has(b.name) ? 'spiel' : lokal.has(b.name) ? 'lokal' : 'fehlt'
+  })).sort((a, b) => a.kapitel - b.kapitel || (a.art === 'Lösung') - (b.art === 'Lösung') || a.name.localeCompare(b.name));
+
+  writeFileSync(join(root, 'js', 'bilderliste.js'),
+    '// AUTOMATISCH ERZEUGT von tools/bilderliste.mjs – nicht von Hand ändern\n' +
+    'window.BILDERLISTE = ' + JSON.stringify({ erzeugt: new Date().toISOString().slice(0, 16).replace('T', ' '),
+      quellen: dateien.map(p => basename(p)), bilder: liste }, null, 1) + ';\n');
+  const z = s => liste.filter(b => b.status === s).length;
+  console.log(`Bilderliste: ${liste.length} Prompts aus ${dateien.length} Dokumenten – fehlen ${z('fehlt')}, Original da ${z('lokal')}, im Spiel ${z('spiel')}.`);
+  return liste;
+}
+
+if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) bilderliste(process.argv.slice(2));
