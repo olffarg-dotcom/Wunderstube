@@ -30,8 +30,8 @@ S[1] = dict(schritte=[
       tipps=['† Wer in einem Block schwimmt, liegt im nächsten auf dem Rücken – und umgekehrt.'])])
 # ---------- L2 Suchbild → Indizienbrett → Schlusskette ----------
 S[2] = dict(schritte=[
- dict(mechanik='suchbild', aufgabe='Prüfe den Rumpf wie Arronax: Tippe die drei Stellen an. Ein Tipp ins Meer oder auf eine Person kostet Fassung.', **SUCH2,
-      tipps=['† Gesucht sind: der vorgestreckte Fuß, die glänzende Stelle und die Reihe Bolzen.']),
+ dict(mechanik='suchbild', aufgabe='Prüfe den Rumpf wie Arronax: Tippe die drei Stellen an, an denen er ihn prüft. Ein Tipp ins Meer oder auf eine Person kostet Fassung.', **SUCH2,
+      tipps=['† Gesucht sind: Arronax’ Schuh auf dem Rumpf, seine anklopfende Hand und die glatte, glänzende Fläche vor ihm.']),
  dict(mechanik='sortieren-b', aufgabe='Was ist der Körper? Lege jeden Befund auf eine Erklärung, gegen die (✗) oder für die (✓) er spricht. Oft passen mehrere.',
       tafeln=[dict(id='wal', name='Walartige (Riesen-Narwal)'), dict(id='reptil', name='Reptilamphibien (Schildkröte, Alligator)'), dict(id='fahrzeug', name='Fahrzeug von Menschenhand')],
       # passt: jede sinnvolle Zuordnung zählt (Florian, 13.12.2026)
@@ -69,9 +69,9 @@ S[3] = dict(schritte=[
       runden=[3, 4], anzeigeMs=1400, tipps=['† Arronax beginnt und endet; dazwischen Ned, dann Conseil.'])])
 # ---------- L4 Suchbild + Einblendung ----------
 S[4] = dict(sternzeit=45, schritte=[
- dict(mechanik='suchbild', aufgabe='Auf jedem Löffel, jeder Gabel, jedem Messer und jedem Teller steht dieselbe Aufschrift. Tippe alle zwölf an.', **SUCH4,
+ dict(mechanik='suchbild', aufgabe='Auf jedem Löffel, jeder Gabel, jedem Messer und jedem Teller steht dieselbe Aufschrift. Tippe alle an, auch das Besteck in den Händen.', **SUCH4,
       gruppen=[dict(id='loeffel', name='Löffel'), dict(id='gabel', name='Gabeln'), dict(id='messer', name='Messer'), dict(id='teller', name='Teller')],
-      tipps=['† Drei Gedecke, je ein Teller mit Gabel, Messer und Löffel. Glocken und Karaffe tragen die Aufschrift nicht.']),
+      tipps=['† Drei Teller, vier Gabeln (drei davon in den Händen), zwei Messer und ein Löffel. Glocken und Karaffe tragen keine Aufschrift.']),
  dict(mechanik='wahl', ohneZeit=True, keinTipp=True, aufgabe='Die Aufschrift auf dem Tafelgerät:',
       einblendung=dict(gross='MOBILIS IN MOBILE · N', klein='„Beweglich im beweglichen Element“'),
       frage='Wofür steht das N?', hinweis='Jede Antwort wird angenommen.',

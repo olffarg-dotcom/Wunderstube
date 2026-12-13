@@ -763,7 +763,7 @@ window.LEVELS = [
   "level": 1,
   "titel": "„Wenn mein Herr die große Güte haben will“",
   "buch": "Bd. 1, Kap. 7 (erster Teil)",
-  "bild": "bilder/kap02/k02_01_conseil-im-meer.svg",
+  "bild": "bilder/kap02/k02_01_conseil-im-meer.webp",
   "szene": "Der Stoß zieht Arronax etwa zwanzig Fuß tief hinab. Er ist ein guter Schwimmer, zwei kräftige Stöße mit den Fersen bringen ihn wieder nach oben. Ringsum herrscht tiefe Dunkelheit. Im Osten verschwindet eine schwarze Masse, ihre Lichter erlöschen in der Ferne: die Fregatte. „Hilfe!“, ruft er und schwimmt ihr nach. Doch die nassen Kleider kleben wie Blei an ihm, er sinkt. Da packt ihn eine kräftige Hand und zieht ihn empor. „Wenn mein Herr die große Güte haben will, sich auf meine Schultern zu stützen, wird er viel bequemer schwimmen.“ Es ist Conseil. Er wurde nicht ins Meer geschleudert, er ist seinem Herrn nachgesprungen. Von der Fregatte erwartet er wenig: Am Steuer hat er rufen hören, Schraube und Steuer seien zerbrochen. Mit seinem Messer schneidet Conseil die Kleider seines Herrn auf, Arronax erweist ihm denselben Dienst. Der Zusammenstoß war gegen elf Uhr abends, bis Sonnenaufgang bleiben acht Stunden. Arronax fasst einen Plan.",
   "sternzeit": null,
   "schritte": [
@@ -864,71 +864,95 @@ window.LEVELS = [
   "level": 2,
   "titel": "„Von Eisenblech gemacht!“",
   "buch": "Bd. 1, Kap. 7 (zweiter Teil)",
-  "bild": "bilder/kap02/k02_02_von-eisenblech.svg",
+  "bild": "bilder/kap02/k02_02_von-eisenblech.webp",
   "szene": "Kräftiges Reiben weckt Arronax. „Conseil!“ – „Mein Herr hat mir gerufen?“ Im letzten Mondlicht erkennt er eine zweite Gestalt: Ned Land. Auch ihn hat der Stoß ins Meer geschleudert, doch er fand sofort festen Fuß auf einem schwimmenden Inselchen, „oder vielmehr auf unserm Riesen-Narwal“. Seine Harpune konnte nicht eindringen und wurde stumpf. „Weil dies Tier, Herr Professor, von Eisenblech gemacht ist!“ Arronax klettert auf den halb untergetauchten Körper, der ihnen als Zuflucht dient. Er prüft ihn mit dem Fuß, klopft darauf und betrachtet ihn genau. Seit drei Stunden, berichtet Ned, liegt der Körper still und gibt kein Lebenszeichen; er lässt sich nur von den Wellen schaukeln. Arronax muss seine Gedanken sammeln, seine Erinnerungen wiederbeleben und jede Aussage selbst prüfen. Ist es ein Wal mit weichem Leib? Eine knochenartige Schilddecke wie bei urweltlichen Tieren? Oder etwas, das niemand für möglich gehalten hat? Die Einordnung, die er auf der Fregatte Stufe für Stufe begründet hat, muss sich jetzt bewähren.",
   "sternzeit": null,
   "schritte": [
    {
     "mechanik": "suchbild",
-    "aufgabe": "Prüfe den Rumpf wie Arronax: Tippe die drei Stellen an. Ein Tipp ins Meer oder auf eine Person kostet Fassung.",
+    "aufgabe": "Prüfe den Rumpf wie Arronax: Tippe die drei Stellen an, an denen er ihn prüft. Ein Tipp ins Meer oder auf eine Person kostet Fassung.",
     "ziele": [
      {
       "id": "fuss",
       "name": "Mit dem Fuß probieren",
-      "x": 25,
-      "y": 58,
-      "r": 9,
+      "x": 31.1,
+      "y": 62.1,
+      "r": 6.5,
       "befund": "hart, undurchdringlich – nicht der weiche Stoff der großen Seesäugetiere"
      },
      {
       "id": "glanz",
       "name": "Genau ansehen",
-      "x": 50,
-      "y": 65.5,
-      "r": 9,
+      "x": 52.9,
+      "y": 71.4,
+      "r": 10,
       "befund": "glatt, poliert, nicht schuppig"
      },
      {
       "id": "bolzen",
       "name": "Anklopfen",
-      "x": 72,
-      "y": 64,
-      "r": 10,
+      "x": 58.2,
+      "y": 65.1,
+      "r": 6.5,
       "befund": "ein Metallton – der Rücken scheint aus eingebolzten Platten"
      }
     ],
     "stoerer": [
      {
-      "name": "Arronax",
-      "x": 20,
-      "y": 46,
+      "name": "Ned Land",
+      "x": 31.7,
+      "y": 33.5,
+      "r": 13
+     },
+     {
+      "name": "Ned Land",
+      "x": 23,
+      "y": 59.5,
+      "r": 5
+     },
+     {
+      "name": "Ned Land",
+      "x": 30,
+      "y": 48,
       "r": 7
      },
      {
       "name": "Conseil",
-      "x": 47,
-      "y": 50,
-      "r": 7
+      "x": 76,
+      "y": 44.6,
+      "r": 10
      },
      {
-      "name": "Ned Land",
-      "x": 80,
-      "y": 42,
-      "r": 8
+      "name": "Conseil",
+      "x": 82,
+      "y": 58,
+      "r": 5
+     },
+     {
+      "name": "Arronax",
+      "x": 51.6,
+      "y": 47.6,
+      "r": 7
      }
     ],
     "freiflaechen": [
      {
-      "x": 3,
-      "y": 55.5,
-      "w": 94,
-      "h": 17
+      "x": 0,
+      "y": 63,
+      "w": 100,
+      "h": 27
      }
     ],
     "freiText": "Hier verrät der Rumpf nichts Neues.",
     "fehlText": "Das ist das Meer.",
+    "ausschnitt": {
+     "x": 0,
+     "y": 25,
+     "w": 100,
+     "h": 70
+    },
     "tipps": [
-     "† Gesucht sind: der vorgestreckte Fuß, die glänzende Stelle und die Reihe Bolzen."
+     "† Gesucht sind: Arronax’ Schuh auf dem Rumpf, seine anklopfende Hand und die glatte, glänzende Fläche vor ihm."
     ],
     "notiz": "Arronax prüft den Rumpf (Kap. 7): Mit dem Fuß spürt er einen harten, undurchdringlichen Körper, nicht den weichen Stoff der großen Seesäugetiere. Hart könnte auch eine knochenartige Schilddecke sein wie bei den Reptilamphibien (Schildkröten, Alligatoren). Doch der Rücken ist glatt, poliert, nicht schuppig. Klopft man an, hört man einen Metallton; er scheint aus eingebolzten Platten gemacht.\n\nArronax’ Schluss: Das Fahrzeug hat eine große Geschwindigkeit. Dazu braucht es eine Maschine und einen Maschinisten, der sie leitet – also sind sie gerettet. Ned dagegen meint, es lasse sich nur von den Wellen schaukeln."
    },
@@ -1094,7 +1118,7 @@ window.LEVELS = [
   "level": 3,
   "titel": "Zwei Unbekannte",
   "buch": "Bd. 1, Kap. 8 (erster Teil)",
-  "bild": "bilder/kap02/k02_03_zwei-unbekannte.svg",
+  "bild": "bilder/kap02/k02_03_zwei-unbekannte.webp",
   "szene": "Die Platte schließt sich über ihnen, und tiefe Dunkelheit umgibt Arronax. Mit nackten Füßen fühlt er die Sprossen einer eisernen Leiter; unten öffnet sich rasselnd eine Tür und schließt sich wieder. Ned Land tobt: Es fehle nur noch, dass man sie auffresse. „Wir sind noch nicht am Bratspieß“, sagt Conseil gelassen. Arronax tastet sich voran: eine eiserne Wand aus zusammengefügtem Blech, ein hölzerner Tisch mit Schemeln, auf dem Boden eine dichte Matte aus neuseeländischem Flachs. Nirgends eine Spur von Tür oder Fenster. Die Zelle ist zwanzig Fuß lang und zehn breit; die Höhe kann selbst der große Ned nicht messen. Nach einer halben Stunde wird es plötzlich grell hell: Elektrisches Licht strahlt aus einer glatten Halbkugel an der Decke. Kein Geräusch dringt herein. Dann rasseln die Riegel, und zwei Männer treten ein. Sie mustern die Gefangenen schweigend und sprechen in einer unbekannten, wohlklingenden Sprache miteinander. Verstehen kann Arronax kein Wort. Also prägt er sich jede Einzelheit ein.",
   "sternzeit": null,
   "schritte": [
@@ -1260,138 +1284,131 @@ window.LEVELS = [
   "level": 4,
   "titel": "Mobilis in Mobile",
   "buch": "Bd. 1, Kap. 8 (zweiter Teil)",
-  "bild": "bilder/kap02/k02_04_mobilis-in-mobile.svg",
+  "bild": "bilder/kap02/k02_04_mobilis-in-mobile.webp",
   "szene": "„Wackerer Ned“, sagt Arronax, „dieses Schurkenland ist auf den Karten noch nicht genügend bestimmt.“ Ned ist überzeugt, dass die Fremden eine eigene Sprache erfunden haben, nur um hungrige Leute zur Verzweiflung zu bringen. Da öffnet sich die Tür. Ein Steward, stumm, vielleicht auch taub, bringt Hosen und Westen aus einem unbekannten Stoff. Die drei ziehen sie sofort an. Unterdessen deckt der Steward wortlos den Tisch für drei. „Das hat etwas Gutes zu bedeuten“, meint Conseil. Ned erwartet Schildkrötenleber, Haifischlende und Seehundsteak. Doch die Gerichte stehen unter silbernen Glocken, symmetrisch angeordnet wie im Grand-Hotel zu Paris. Gewiss haben sie es mit Leuten von Bildung zu tun. Brot und Wein fehlen, das Wasser ist frisch und klar, was Ned nicht behagt. Einige Fische erkennt Arronax; bei anderen Speisen weiß er nicht einmal, ob sie aus dem Pflanzen- oder dem Tierreich stammen. Das Tafelgerät ist elegant und geschmackvoll. Auf jedem Löffel, jeder Gabel, jedem Messer und jedem Teller steht dieselbe Aufschrift.",
   "sternzeit": 45,
   "schritte": [
    {
     "mechanik": "suchbild",
-    "aufgabe": "Auf jedem Löffel, jeder Gabel, jedem Messer und jedem Teller steht dieselbe Aufschrift. Tippe alle zwölf an.",
+    "aufgabe": "Auf jedem Löffel, jeder Gabel, jedem Messer und jedem Teller steht dieselbe Aufschrift. Tippe alle an, auch das Besteck in den Händen.",
     "ziele": [
-     {
-      "id": "gabel1",
-      "gruppe": "gabel",
-      "name": "Gabel",
-      "x": 15,
-      "y": 39,
-      "r": 6.5
-     },
      {
       "id": "teller1",
       "gruppe": "teller",
       "name": "Teller",
-      "x": 39,
-      "y": 39,
-      "r": 11
-     },
-     {
-      "id": "messer1",
-      "gruppe": "messer",
-      "name": "Messer",
-      "x": 63,
-      "y": 39,
-      "r": 6.5
-     },
-     {
-      "id": "loeffel1",
-      "gruppe": "loeffel",
-      "name": "Löffel",
-      "x": 79,
-      "y": 39,
-      "r": 6.5
-     },
-     {
-      "id": "gabel2",
-      "gruppe": "gabel",
-      "name": "Gabel",
-      "x": 15,
-      "y": 61,
-      "r": 6.5
+      "r": 6.5,
+      "x": 27.8,
+      "y": 57.4
      },
      {
       "id": "teller2",
       "gruppe": "teller",
       "name": "Teller",
-      "x": 39,
-      "y": 61,
-      "r": 11
-     },
-     {
-      "id": "messer2",
-      "gruppe": "messer",
-      "name": "Messer",
-      "x": 63,
-      "y": 61,
-      "r": 6.5
-     },
-     {
-      "id": "loeffel2",
-      "gruppe": "loeffel",
-      "name": "Löffel",
-      "x": 79,
-      "y": 61,
-      "r": 6.5
-     },
-     {
-      "id": "gabel3",
-      "gruppe": "gabel",
-      "name": "Gabel",
-      "x": 15,
-      "y": 83,
-      "r": 6.5
+      "r": 6,
+      "x": 52.9,
+      "y": 53.7
      },
      {
       "id": "teller3",
       "gruppe": "teller",
       "name": "Teller",
-      "x": 39,
-      "y": 83,
-      "r": 11
+      "r": 6,
+      "x": 67.7,
+      "y": 58
      },
      {
-      "id": "messer3",
+      "id": "gabel4",
+      "gruppe": "gabel",
+      "name": "Gabel",
+      "r": 4.5,
+      "x": 27.1,
+      "y": 54.8
+     },
+     {
+      "id": "gabel5",
+      "gruppe": "gabel",
+      "name": "Gabel",
+      "r": 4.5,
+      "x": 49.6,
+      "y": 52.1
+     },
+     {
+      "id": "gabel6",
+      "gruppe": "gabel",
+      "name": "Gabel",
+      "r": 4.5,
+      "x": 69.4,
+      "y": 55.1
+     },
+     {
+      "id": "gabel7",
+      "gruppe": "gabel",
+      "name": "Gabel",
+      "r": 5,
+      "x": 62.8,
+      "y": 59.9
+     },
+     {
+      "id": "messer8",
       "gruppe": "messer",
       "name": "Messer",
-      "x": 63,
-      "y": 83,
-      "r": 6.5
+      "r": 5,
+      "x": 22.5,
+      "y": 59.3
      },
      {
-      "id": "loeffel3",
+      "id": "messer9",
+      "gruppe": "messer",
+      "name": "Messer",
+      "r": 4.5,
+      "x": 44.3,
+      "y": 54.8
+     },
+     {
+      "id": "loeffel10",
       "gruppe": "loeffel",
       "name": "Löffel",
-      "x": 79,
-      "y": 83,
-      "r": 6.5
+      "r": 5,
+      "x": 19.2,
+      "y": 60.4
      }
     ],
     "stoerer": [
      {
       "name": "eine Glocke",
-      "x": 18,
-      "y": 21,
-      "r": 9
+      "x": 38.4,
+      "y": 59.9,
+      "r": 8
      },
      {
       "name": "eine Glocke",
-      "x": 42,
-      "y": 21,
-      "r": 9
-     },
-     {
-      "name": "eine Glocke",
-      "x": 66,
-      "y": 21,
-      "r": 9
+      "x": 75.7,
+      "y": 50.7,
+      "r": 6.5
      },
      {
       "name": "die Wasserkaraffe",
-      "x": 88,
-      "y": 20,
-      "r": 6
+      "x": 65.7,
+      "y": 51.1,
+      "r": 5
      }
     ],
-    "fehlText": "Das ist das Tischtuch.",
+    "freiflaechen": [
+     {
+      "x": 46,
+      "y": 55.5,
+      "w": 13,
+      "h": 2.8
+     }
+    ],
+    "freiText": "Die Fischplatte.",
+    "fehlText": "Darauf steht keine Aufschrift.",
+    "ausschnitt": {
+     "x": 12,
+     "y": 47,
+     "w": 68,
+     "h": 17
+    },
     "gruppen": [
      {
       "id": "loeffel",
@@ -1411,7 +1428,7 @@ window.LEVELS = [
      }
     ],
     "tipps": [
-     "† Drei Gedecke, je ein Teller mit Gabel, Messer und Löffel. Glocken und Karaffe tragen die Aufschrift nicht."
+     "† Drei Teller, vier Gabeln (drei davon in den Händen), zwei Messer und ein Löffel. Glocken und Karaffe tragen keine Aufschrift."
     ],
     "notiz": "Auf jedem Löffel, jeder Gabel, jedem Messer und jedem Teller steht dieselbe Aufschrift (Kap. 8). Die Speisen stehen unter silbernen Glocken; dazu gibt es frisches Wasser."
    },
@@ -1462,7 +1479,7 @@ window.LEVELS = [
   "level": 5,
   "titel": "Seeluft",
   "buch": "Bd. 1, Kap. 9 (erster Teil)",
-  "bild": "bilder/kap02/k02_05_seeluft.svg",
+  "bild": "bilder/kap02/k02_05_seeluft.webp",
   "szene": "Arronax erwacht als Erster; seine Gefährten liegen noch regungslos auf der Matte. Sein Kopf ist klar, doch die Brust ist ihm beklommen, er atmet schwer. Die Zelle ist unverändert, nur die Tafel hat der Steward abgeräumt. Arronax fragt sich ernstlich, ob sie für immer in diesem Käfig leben sollen. Die schwüle Luft genügt seinen Lungen nicht mehr: Die drei haben einen großen Teil ihres Sauerstoffs verbraucht. Jeder Mensch, so weiß Arronax, verbraucht in einer Stunde den Sauerstoff aus hundert Litern Luft. Danach ist diese Luft mit fast ebenso viel Kohlensäure beladen und zum Atmen untauglich. Die Luft der Zelle muss erneuert werden, und ohne Zweifel auch die des ganzen Fahrzeugs. Doch wie macht das der Kommandant dieser schwimmenden Wohnung? Arronax wägt drei Verfahren gegeneinander ab, und jedes hätte Folgen, die sich prüfen lassen. Schon muss er schneller atmen, um den geringen Rest an Sauerstoff herauszuziehen. Da erfrischt ihn plötzlich ein Strom reiner Luft, und zugleich spürt er ein regelmäßiges, mäßiges Schwanken.",
   "sternzeit": 40,
   "schritte": [
@@ -1627,7 +1644,7 @@ window.LEVELS = [
   "level": 6,
   "titel": "Ned Lands Zorn",
   "buch": "Bd. 1, Kap. 9 (zweiter Teil)",
-  "bild": "bilder/kap02/k02_06_ned-lands-zorn.svg",
+  "bild": "bilder/kap02/k02_06_ned-lands-zorn.webp",
   "szene": "Die Mahlzeit bleibt aus. Ned fragt Arronax geradeheraus, wie lange man sie in diesem eisernen Käfig festhalten werde. Arronax weiß es nicht. Er vermutet, dass ihnen das Schicksal ein wichtiges Geheimnis in die Hand gegeben hat. Wiegt dieses Geheimnis für die Mannschaft schwerer als drei Menschenleben, dann ist ihr Leben in Gefahr; andernfalls wird man sie bei erster Gelegenheit freilassen. Conseil hält es auch für möglich, dass man sie an Bord behalten will. Arronax rät abzuwarten, denn es sei nichts zu tun. „Im Gegenteil“, widerspricht Ned, „es muss etwas getan werden: uns retten.“ Wer aus seinem Kerker nicht entkommen könne, müsse eben bleiben. „Besser noch drinnen als darunter oder darüber!“, meint Conseil. Aber erst, ergänzt Ned, nachdem man Kerkermeister, Schließer und Hüter hinausgeworfen habe. Ned denkt ernsthaft daran, sich des Fahrzeugs zu bemächtigen. Seien nicht mehr als zwanzig Mann an Bord, würden sie ihnen nicht weichen. Arronax muss ihn beruhigen, bevor sein Zorn alles verdirbt.",
   "sternzeit": null,
   "schritte": [
@@ -1715,7 +1732,7 @@ window.LEVELS = [
   "level": 7,
   "titel": "Der Mann des Meeres",
   "buch": "Bd. 1, Kap. 10",
-  "bild": "bilder/kap02/k02_07_der-mann-des-meeres.svg",
+  "bild": "bilder/kap02/k02_07_der-mann-des-meeres.webp",
   "szene": "Es ist der Kommandant. Auf seinen Wink verlässt der Steward wankend die Zelle; keine Geste verrät Groll gegen Ned. Der Kommandant lehnt an einer Ecke des Tisches, die Arme gekreuzt, und beobachtet die drei mit gespannter Aufmerksamkeit. Nach einer Pause spricht er ruhig und eindringlich: „Meine Herren, ich spreche Französisch, Englisch, Deutsch und Latein.“ Er hätte ihnen gleich antworten können, doch er habe sie erst kennenlernen und dann überlegen wollen. Ihre vierfache, übereinstimmende Erzählung habe ihn über ihre Personen versichert. Er nennt Arronax mit Namen und Amt, dazu Conseil und Ned Land, Harpunier der Fregatte Abraham Lincoln. Lange habe er geschwankt, was er mit ihnen anfangen solle. Sehr bedauerliche Umstände hätten sie in die Nähe eines Mannes gebracht, der mit der Menschheit gebrochen hat. „Sie stören durch Ihre Anwesenheit meine Existenz.“ Arronax spürt, dass nun viel von seinen Antworten abhängt. Das Interesse, mit dem er den Unbekannten betrachtet, ist mit Schrecken gemischt.",
   "sternzeit": null,
   "schritte": [
