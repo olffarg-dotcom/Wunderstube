@@ -132,6 +132,7 @@ window.LEVELS = [
    "titel": "Wasserdichte Abteilungen",
    "text": "Die Scotia war in sieben Abteilungen geteilt; das Wasser drang ins fünfte Fach, nicht in den Kesselraum. Sachinfo†: Diese Bauweise mit Schotten ist bis heute Standard."
   },
+  "bildLoesung": "bilder/kap01/k01_01b_loch-der-scotia.webp",
   "datei": "k01_l01.json"
  },
  {
@@ -266,6 +267,7 @@ window.LEVELS = [
    "titel": "Narwal (See-Einhorn)",
    "text": "Nach dem Buch oft 60 Fuß lang, sein Zahn hart wie Stahl. Sachinfo†: Heute misst man einen Körper von ca. 4–5,5 m und einen Stoßzahn bis ca. 3 m; die Buchangabe ist zu hoch."
   },
+  "bildLoesung": "bilder/kap01/k01_02b_riesen-narwal.webp",
   "datei": "k01_l02.json"
  },
  {
@@ -375,6 +377,7 @@ window.LEVELS = [
    "titel": "Babirussa",
    "text": "Arronax' lebender Babirussa. Sachinfo†: Ein Hirscheber aus Sulawesi und Nachbarinseln; beim Eber wachsen die oberen Hauer durch die Schnauze."
   },
+  "bildLoesung": "bilder/kap01/k01_03b_hundert-faehren.webp",
   "datei": "k01_l03.json"
  },
  {
@@ -503,6 +506,7 @@ window.LEVELS = [
    "titel": "Wasserdruck",
    "text": "Nach dem Buch entspricht 1 Atmosphäre etwa 32 Fuß Wassersäule. Sachinfo†: Das sind rund 9,75 m; heute rechnet man mit ca. 10 m Meerwasser je bar. 1,7 m² Körperoberfläche sind für Erwachsene realistisch."
   },
+  "bildLoesung": "bilder/kap01/k01_04b_welche-familie.webp",
   "datei": "k01_l04.json"
  },
  {
@@ -597,6 +601,7 @@ window.LEVELS = [
    "titel": "Kap Hoorn",
    "text": "Im Buch tragen holländische Matrosen den Namen ihrer Heimatstadt Horn dorthin. Sachinfo†: Schouten und Le Maire benannten es 1616 nach der Stadt Hoorn."
   },
+  "bildLoesung": "bilder/kap01/k01_05b_drei-tage-geduld.webp",
   "datei": "k01_l05.json"
  },
  {
@@ -644,6 +649,7 @@ window.LEVELS = [
    "titel": "Meeresleuchten",
    "text": "Arronax hält das Licht nicht für das Leuchten von Pholaden oder Salpen. Sachinfo†: Pholaden sind Bohrmuscheln, die Art Pholas dactylus leuchtet nachweislich; Salpen sind frei schwimmende Manteltiere."
   },
+  "bildLoesung": "bilder/kap01/k01_06b_bis-zum-morgen.webp",
   "datei": "k01_l06.json"
  },
  {
@@ -754,6 +760,7 @@ window.LEVELS = [
    "titel": "Walartige",
    "text": "Die Einordnung folgt dem Buch. Sachinfo†: Den Narwal ordnet man heute nicht den Delphinen zu, sondern den Gründelwalen (Monodontidae)."
   },
+  "bildLoesung": "bilder/kap01/k01_07b_zwei-wassermassen.webp",
   "datei": "k01_l07.json"
  },
  {
@@ -855,6 +862,7 @@ window.LEVELS = [
    "titel": "Rückenlage",
    "text": "Im Buch ruht der eine mit gekreuzten Händen und gestreckten Beinen auf dem Rücken, während der andere ihn schleppt. Sachinfo†: Die Rückenlage spart Kraft, weil der Auftrieb den Körper trägt."
   },
+  "bildLoesung": "bilder/kap02/k02_01b_der-koerper.webp",
   "datei": "k02_l01.json"
  },
  {
@@ -1109,6 +1117,7 @@ window.LEVELS = [
    "titel": "Reptilamphibien",
    "text": "Arronax' Sammelbegriff für Schildkröten und Alligatoren. Sachinfo†: Heute zählen Schildkröten und Krokodile zu den Reptilien; Amphibien (Frösche, Molche) bilden eine eigene Klasse."
   },
+  "bildLoesung": "bilder/kap02/k02_02b_acht-verhuellte.webp",
   "datei": "k02_l02.json"
  },
  {
@@ -1275,6 +1284,7 @@ window.LEVELS = [
    "titel": "Habeas-Corpus-Akte",
    "text": "Ned beruft sich darauf gegen seine Gefangennahme. Sachinfo†: englisches Gesetz von 1679, das vor Haft ohne richterliche Prüfung schützt."
   },
+  "bildLoesung": "bilder/kap02/k02_03b_vier-sprachen.webp",
   "datei": "k02_l03.json"
  },
  {
@@ -1470,6 +1480,7 @@ window.LEVELS = [
    "titel": "Mobilis in mobili",
    "text": "Die Hartleben-Ausgabe druckt MOBILIS IN MOBILE. Sachinfo†: Im französischen Original lautet die Devise „Mobilis in mobili“; lateinisch korrekt steht nach „in“ der Ablativ."
   },
+  "bildLoesung": "bilder/kap02/k02_04b_schlaflos.webp",
   "datei": "k02_l04.json"
  },
  {

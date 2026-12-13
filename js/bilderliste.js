@@ -1,6 +1,6 @@
 // AUTOMATISCH ERZEUGT von tools/bilderliste.mjs – nicht von Hand ändern
 window.BILDERLISTE = {
- "erzeugt": "2026-12-13 15:10",
+ "erzeugt": "2026-12-13 15:11",
  "quellen": [
   "bildprompts-k01-k02.md",
   "bildprompts-k03.md",
@@ -76,7 +76,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 1",
    "art": "Lösung",
    "kapitel": 1,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k01_02b_riesen-narwal",
@@ -88,7 +88,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 1",
    "art": "Lösung",
    "kapitel": 1,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k01_03b_hundert-faehren",
@@ -100,7 +100,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 1",
    "art": "Lösung",
    "kapitel": 1,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k01_04b_welche-familie",
@@ -112,7 +112,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 1",
    "art": "Lösung",
    "kapitel": 1,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k01_05b_drei-tage-geduld",
@@ -124,7 +124,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 1",
    "art": "Lösung",
    "kapitel": 1,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k01_06b_bis-zum-morgen",
@@ -136,7 +136,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 1",
    "art": "Lösung",
    "kapitel": 1,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k01_07b_zwei-wassermassen",
@@ -148,7 +148,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 1",
    "art": "Lösung",
    "kapitel": 1,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k02_01_conseil-im-meer",
@@ -244,7 +244,7 @@ window.BILDERLISTE = {
    "abschnitt": "3. Lösungsbilder Kapitel 2",
    "art": "Lösung",
    "kapitel": 2,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k02_02b_acht-verhuellte",
@@ -256,7 +256,7 @@ window.BILDERLISTE = {
    "abschnitt": "3. Lösungsbilder Kapitel 2",
    "art": "Lösung",
    "kapitel": 2,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k02_03b_vier-sprachen",
@@ -268,7 +268,7 @@ window.BILDERLISTE = {
    "abschnitt": "3. Lösungsbilder Kapitel 2",
    "art": "Lösung",
    "kapitel": 2,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k02_04b_schlaflos",
@@ -280,7 +280,7 @@ window.BILDERLISTE = {
    "abschnitt": "3. Lösungsbilder Kapitel 2",
    "art": "Lösung",
    "kapitel": 2,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k02_05b_auftauchen",
