@@ -1,10 +1,11 @@
 // AUTOMATISCH ERZEUGT von tools/bilderliste.mjs – nicht von Hand ändern
 window.BILDERLISTE = {
- "erzeugt": "2026-12-13 14:15",
+ "erzeugt": "2026-12-13 14:23",
  "quellen": [
   "bildprompts-k01-k02.md",
   "bildprompts-k03.md",
   "bildprompts-k04.md",
+  "bildprompts-k05.md",
   "bildstil-v0.2.md"
  ],
  "bilder": [
@@ -666,6 +667,198 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 4",
    "art": "Lösung",
    "kapitel": 4,
+   "status": "fehlt"
+  },
+  {
+   "name": "k05_01_die-baumeister-der-inseln",
+   "info": "Referenzbilder: ref_arronax, ref_conseil · Bd. 1, Kap. 19",
+   "notiz": "",
+   "prompt": "19th-century wood engraving illustration in the style of the original 1870s Jules Verne editions (Alphonse de Neuville, Édouard Riou), delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (sea blues, grey-greens, ochre, faded brick red), warm aged-paper tone in the highlights, period-accurate 1860s ships and clothing. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Use the uploaded images as references for the characters' faces only; clothing as described below. Characters: (1) a French naturalist professor, about 40, slim, greying hair, neatly trimmed full beard, attentive, curious expression, wearing trousers and waistcoat of an unusual shining, silky fibrous fabric in a muted dark antique purple-red, plain light shirt underneath, no coat, no cap; (2) his Flemish manservant, 30, strong muscular build, clean-shaven, short light-brown hair, calm formal posture, wearing trousers and waistcoat of an unusual shining, silky fibrous fabric in a muted dark antique purple-red, plain light shirt underneath, no coat, no cap. Scene: the great salon of the submarine with gilt-framed paintings, glass cases of shells and an organ, electric light from the ceiling; the two large side windows are open onto the sea: outside, lit by the vessel's searchlight, rises a vertical wall of white coral limestone, built of madrepores, porous lumps and meandering brain-like corals, gleaming and dropping away into bottomless blue darkness. The professor points at the wall and explains; his servant listens and counts on his fingers. Camera: medium-wide shot from inside the salon towards the window. Lighting: cool electric searchlight beam outside, warm lamplight inside. Composition: the two men as silhouettes against the glowing coral wall. All four corners show only dark salon wall or deep blue water: no initials, no signatures, no marks. Avoid: text, letters, numbers, ship names, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, weapons in use, horror, deformed hands, extra fingers, distorted faces, cluttered composition, feet and shoes, bare feet, fish swarms covering the wall, divers, readable text.",
+   "quelle": "bildprompts-k05.md",
+   "stand": "13.12.2026 (Entwurf)",
+   "abschnitt": "1. Szenenbilder Kapitel 5",
+   "art": "Szene",
+   "kapitel": 5,
+   "status": "fehlt"
+  },
+  {
+   "name": "k05_02_vanikoro",
+   "info": "Referenzbilder: ref_nemo, ref_arronax · Bd. 1, Kap. 19",
+   "notiz": "",
+   "prompt": "19th-century wood engraving illustration in the style of the original 1870s Jules Verne editions (Alphonse de Neuville, Édouard Riou), delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (sea blues, grey-greens, ochre, faded brick red), warm aged-paper tone in the highlights, period-accurate 1860s ships and clothing. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Use the uploaded images as references for the characters' faces only; clothing as described below. Characters: (1) a tall man of uncertain age (between 35 and 50), broad forehead, straight nose, clearly defined mouth, long slender hands, black eyes set somewhat wide apart, calm, proud, self-assured gaze, short black beard, upright commanding posture, close-fitting clean dark blue-grey clothes of an unusual fabric, sea boots of sealskin; (2) a French naturalist professor, about 40, slim, greying hair, neatly trimmed full beard, attentive, curious expression, wearing trousers and waistcoat of an unusual shining, silky fibrous fabric in a muted dark antique purple-red, plain light shirt underneath, no coat, no cap. Scene: the great salon of the submarine with gilt-framed paintings, glass cases of shells and an organ, electric light from the ceiling. A large sea chart of the Pacific lies spread on a table. The captain, who has just entered, lays one finger on a small point of the chart without a word; the professor, who was sitting at the chart, has leapt to his feet, astonished and eager. Camera: medium shot at table height. Lighting: warm electric light. Composition: the captain's pointing finger and the professor's surprised face as the two poles. All four corners show only salon floor or chart edge: no initials, no signatures, no marks. Avoid: text, letters, numbers, ship names, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, weapons in use, horror, deformed hands, extra fingers, distorted faces, cluttered composition, feet and shoes, bare feet, readable place names, letters on the map, windows.",
+   "quelle": "bildprompts-k05.md",
+   "stand": "13.12.2026 (Entwurf)",
+   "abschnitt": "1. Szenenbilder Kapitel 5",
+   "art": "Szene",
+   "kapitel": 5,
+   "status": "fehlt"
+  },
+  {
+   "name": "k05_03_ein-glueckliches-neues-jahr",
+   "info": "Referenzbilder: ref_arronax, ref_conseil · Bd. 1, Kap. 20",
+   "notiz": "",
+   "prompt": "19th-century wood engraving illustration in the style of the original 1870s Jules Verne editions (Alphonse de Neuville, Édouard Riou), delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (sea blues, grey-greens, ochre, faded brick red), warm aged-paper tone in the highlights, period-accurate 1860s ships and clothing. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Use the uploaded images as references for the characters' faces only; clothing as described below. Characters: (1) a French naturalist professor, about 40, slim, greying hair, neatly trimmed full beard, attentive, curious expression, wearing trousers and waistcoat of an unusual shining, silky fibrous fabric in a muted dark antique purple-red, plain light shirt underneath, no coat, no cap; (2) his Flemish manservant, 30, strong muscular build, clean-shaven, short light-brown hair, calm formal posture, wearing trousers and waistcoat of an unusual shining, silky fibrous fabric in a muted dark antique purple-red, plain light shirt underneath, no coat, no cap. Scene: early morning on the low platform of the submarine at the surface of a calm tropical sea; the long cigar-shaped hull with blackish iron plates overlapping like roof tiles, a low railing, a low housing with thick lens-shaped glass. The servant has come up to wish his master a happy New Year; the professor shakes his hand warmly with a slight smile. Soft pink dawn sky. Camera: medium shot at eye level. Lighting: soft pink morning light. Composition: the handshake in the centre. All four corners show only sky or sea: no initials, no signatures, no marks. Avoid: text, letters, numbers, ship names, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, weapons in use, horror, deformed hands, extra fingers, distorted faces, cluttered composition, feet and shoes, bare feet, gifts, bottles, land, other ships, masts, smoke.",
+   "quelle": "bildprompts-k05.md",
+   "stand": "13.12.2026 (Entwurf)",
+   "abschnitt": "1. Szenenbilder Kapitel 5",
+   "art": "Szene",
+   "kapitel": 5,
+   "status": "fehlt"
+  },
+  {
+   "name": "k05_04_die-torres-strasse",
+   "info": "Referenzbilder: ref_ned-land, ref_arronax, ref_conseil · Bd. 1, Kap. 20",
+   "notiz": "",
+   "prompt": "19th-century wood engraving illustration in the style of the original 1870s Jules Verne editions (Alphonse de Neuville, Édouard Riou), delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (sea blues, grey-greens, ochre, faded brick red), warm aged-paper tone in the highlights, period-accurate 1860s ships and clothing. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Use the uploaded images as references for the characters' faces only; clothing as described below. Characters: (1) a French-Canadian harpooner, about 40, very tall, powerfully built, serious face, short dark beard, bareheaded, wearing trousers and waistcoat of an unusual shining, silky fibrous fabric in a muted dark antique purple-red, plain light shirt underneath, no coat, no cap; (2) a French naturalist professor, about 40, slim, greying hair, neatly trimmed full beard, attentive, curious expression, wearing trousers and waistcoat of an unusual shining, silky fibrous fabric in a muted dark antique purple-red, plain light shirt underneath, no coat, no cap; (3) his Flemish manservant, 30, strong muscular build, clean-shaven, short light-brown hair, calm formal posture, wearing trousers and waistcoat of an unusual shining, silky fibrous fabric in a muted dark antique purple-red, plain light shirt underneath, no coat, no cap. Scene: a dangerous strait full of small islands, rocks and reefs: the submarine moves slowly at the surface; the long cigar-shaped hull with blackish iron plates overlapping like roof tiles, a low railing, a low housing with thick lens-shaped glass. The sea foams furiously around the hull, the current breaks on coral heads that rise here and there above the water. On the platform the tall harpooner points at a coral head close to the hull; the professor and his servant hold on to the railing. Camera: medium-wide shot from the stern of the platform. Lighting: harsh bright tropical light, foam glittering. Composition: the three men in the foreground, coral heads and surf around. All four corners show only sea foam or sky: no initials, no signatures, no marks. Avoid: text, letters, numbers, ship names, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, weapons in use, horror, deformed hands, extra fingers, distorted faces, cluttered composition, feet and shoes, bare feet, masts, sails, funnels, smoke, people on the islands, text.",
+   "quelle": "bildprompts-k05.md",
+   "stand": "13.12.2026 (Entwurf)",
+   "abschnitt": "1. Szenenbilder Kapitel 5",
+   "art": "Szene",
+   "kapitel": 5,
+   "status": "fehlt"
+  },
+  {
+   "name": "k05_05_einige-tage-auf-dem-lande",
+   "info": "Referenzbilder: ref_ned-land, ref_conseil, ref_arronax · Bd. 1, Kap. 21",
+   "notiz": "",
+   "prompt": "19th-century wood engraving illustration in the style of the original 1870s Jules Verne editions (Alphonse de Neuville, Édouard Riou), delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (sea blues, grey-greens, ochre, faded brick red), warm aged-paper tone in the highlights, period-accurate 1860s ships and clothing. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Use the uploaded images as references for the characters' faces only; clothing as described below. Characters: (1) a French-Canadian harpooner, about 40, very tall, powerfully built, serious face, short dark beard, bareheaded, wearing trousers and waistcoat of an unusual shining, silky fibrous fabric in a muted dark antique purple-red, plain light shirt underneath, no coat, no cap; (2) his Flemish manservant, 30, strong muscular build, clean-shaven, short light-brown hair, calm formal posture, wearing trousers and waistcoat of an unusual shining, silky fibrous fabric in a muted dark antique purple-red, plain light shirt underneath, no coat, no cap; (3) a French naturalist professor, about 40, slim, greying hair, neatly trimmed full beard, attentive, curious expression, wearing trousers and waistcoat of an unusual shining, silky fibrous fabric in a muted dark antique purple-red, plain light shirt underneath, no coat, no cap. Scene: a clearing at the edge of a tropical forest of trees up to 200 feet high linked by garlands of lianas, with palms, hibiscus and ferns. The tall harpooner kneels at a small fire and roasts thick slices of large round green fruits with a rough, hexagonally patterned skin in the embers; the servant brings an armful of these breadfruits; the professor stands under the lianas and looks up at a breadfruit tree with large deeply lobed leaves. Camera: medium-wide shot at eye level. Lighting: warm green-gold light through the leaves, glow of the fire. Composition: the fire and the harpooner in the foreground, the forest wall behind. All four corners show only forest floor or foliage: no initials, no signatures, no marks. Avoid: text, letters, numbers, ship names, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, weapons in use, horror, deformed hands, extra fingers, distorted faces, cluttered composition, feet and shoes, bare feet, guns, rifles, harpoons, bows, arrows, slings, axes, knives, hunting, dead animals, blood, game, meat, native people, huts, text.",
+   "quelle": "bildprompts-k05.md",
+   "stand": "13.12.2026 (Entwurf)",
+   "abschnitt": "1. Szenenbilder Kapitel 5",
+   "art": "Szene",
+   "kapitel": 5,
+   "status": "fehlt"
+  },
+  {
+   "name": "k05_06_der-sonnenvogel",
+   "info": "Referenzbilder: ref_conseil, ref_arronax, ref_ned-land · Bd. 1, Kap. 21",
+   "notiz": "",
+   "prompt": "19th-century wood engraving illustration in the style of the original 1870s Jules Verne editions (Alphonse de Neuville, Édouard Riou), delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (sea blues, grey-greens, ochre, faded brick red), warm aged-paper tone in the highlights, period-accurate 1860s ships and clothing. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Use the uploaded images as references for the characters' faces only; clothing as described below. Characters: (1) his Flemish manservant, 30, strong muscular build, clean-shaven, short light-brown hair, calm formal posture, wearing trousers and waistcoat of an unusual shining, silky fibrous fabric in a muted dark antique purple-red, plain light shirt underneath, no coat, no cap; (2) a French naturalist professor, about 40, slim, greying hair, neatly trimmed full beard, attentive, curious expression, wearing trousers and waistcoat of an unusual shining, silky fibrous fabric in a muted dark antique purple-red, plain light shirt underneath, no coat, no cap; (3) a French-Canadian harpooner, about 40, very tall, powerfully built, serious face, short dark beard, bareheaded, wearing trousers and waistcoat of an unusual shining, silky fibrous fabric in a muted dark antique purple-red, plain light shirt underneath, no coat, no cap. Scene: in a sunny grove under a nutmeg tree the servant holds in both hands, gently and proudly, a living but drowsy bird of paradise: about 30 cm long, small head, yellow beak, brown feet, nut-brown wings with purple tips, pale yellow head and nape, emerald-green throat, chestnut-brown breast and belly, and two very long, light tail feathers with fine down. The professor bends over it in delight; the tall harpooner looks on, unimpressed, arms crossed. Camera: medium shot at eye level. Lighting: warm dappled tropical sunlight. Composition: the bird in the servant's hands as the bright centre. All four corners show only foliage or grass: no initials, no signatures, no marks. Avoid: text, letters, numbers, ship names, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, weapons in use, horror, deformed hands, extra fingers, distorted faces, cluttered composition, feet and shoes, bare feet, guns, rifles, harpoons, bows, arrows, slings, axes, knives, hunting, dead animals, blood, cages, text.",
+   "quelle": "bildprompts-k05.md",
+   "stand": "13.12.2026 (Entwurf)",
+   "abschnitt": "1. Szenenbilder Kapitel 5",
+   "art": "Szene",
+   "kapitel": 5,
+   "status": "fehlt"
+  },
+  {
+   "name": "k05_07_steine-aus-dem-wald",
+   "info": "Referenzbilder: ref_nemo, ref_arronax · Bd. 1, Kap. 22",
+   "notiz": "",
+   "prompt": "19th-century wood engraving illustration in the style of the original 1870s Jules Verne editions (Alphonse de Neuville, Édouard Riou), delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (sea blues, grey-greens, ochre, faded brick red), warm aged-paper tone in the highlights, period-accurate 1860s ships and clothing. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Use the uploaded images as references for the characters' faces only; clothing as described below. Characters: (1) a tall man of uncertain age (between 35 and 50), broad forehead, straight nose, clearly defined mouth, long slender hands, black eyes set somewhat wide apart, calm, proud, self-assured gaze, short black beard, upright commanding posture, close-fitting clean dark blue-grey clothes of an unusual fabric, sea boots of sealskin; (2) a French naturalist professor, about 40, slim, greying hair, neatly trimmed full beard, attentive, curious expression, wearing trousers and waistcoat of an unusual shining, silky fibrous fabric in a muted dark antique purple-red, plain light shirt underneath, no coat, no cap. Scene: the great salon of the submarine with gilt-framed paintings, glass cases of shells and an organ, electric light from the ceiling. The captain sits bent over the organ, completely absorbed in his music, his fingers on the black keys; behind him the professor has just come in and touches his shoulder, worried and still out of breath. Camera: medium shot from the side of the organ. Lighting: warm lamplight, deep shadows. Composition: the captain at the organ, the professor behind him. All four corners show only salon wall or organ wood: no initials, no signatures, no marks. Avoid: text, letters, numbers, ship names, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, weapons in use, horror, deformed hands, extra fingers, distorted faces, cluttered composition, feet and shoes, bare feet, guns, rifles, harpoons, bows, arrows, slings, axes, knives, hunting, dead animals, blood, readable sheet music, windows.",
+   "quelle": "bildprompts-k05.md",
+   "stand": "13.12.2026 (Entwurf)",
+   "abschnitt": "1. Szenenbilder Kapitel 5",
+   "art": "Szene",
+   "kapitel": 5,
+   "status": "fehlt"
+  },
+  {
+   "name": "k05_08_nemos-blitzstrahl",
+   "info": "Referenzbilder: ref_ned-land, ref_conseil, ref_arronax · Bd. 1, Kap. 22",
+   "notiz": "",
+   "prompt": "19th-century wood engraving illustration in the style of the original 1870s Jules Verne editions (Alphonse de Neuville, Édouard Riou), delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (sea blues, grey-greens, ochre, faded brick red), warm aged-paper tone in the highlights, period-accurate 1860s ships and clothing. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Use the uploaded images as references for the characters' faces only; clothing as described below. Characters: (1) a French-Canadian harpooner, about 40, very tall, powerfully built, serious face, short dark beard, bareheaded, wearing trousers and waistcoat of an unusual shining, silky fibrous fabric in a muted dark antique purple-red, plain light shirt underneath, no coat, no cap; (2) his Flemish manservant, 30, strong muscular build, clean-shaven, short light-brown hair, calm formal posture, wearing trousers and waistcoat of an unusual shining, silky fibrous fabric in a muted dark antique purple-red, plain light shirt underneath, no coat, no cap; (3) a French naturalist professor, about 40, slim, greying hair, neatly trimmed full beard, attentive, curious expression, wearing trousers and waistcoat of an unusual shining, silky fibrous fabric in a muted dark antique purple-red, plain light shirt underneath, no coat, no cap. Scene: inside the submarine at the foot of the main staircase, looking up through the open hatch to bright sky. The tall harpooner has seized the metal handrail of the staircase with both hands and is flung back by an invisible force, small blue sparks at his hands, his face full of surprise and anger; the servant and the professor behind him, half startled, half laughing. Camera: medium shot from below the staircase. Lighting: bright daylight through the hatch, small blue electric sparks. Composition: the harpooner thrown back in the centre, the open hatch above. All four corners show only iron wall or sky: no initials, no signatures, no marks. Avoid: text, letters, numbers, ship names, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, weapons in use, horror, deformed hands, extra fingers, distorted faces, cluttered composition, feet and shoes, bare feet, guns, rifles, harpoons, bows, arrows, slings, axes, knives, hunting, dead animals, blood, people outside the hatch, lightning bolts, injuries, text.",
+   "quelle": "bildprompts-k05.md",
+   "stand": "13.12.2026 (Entwurf)",
+   "abschnitt": "1. Szenenbilder Kapitel 5",
+   "art": "Szene",
+   "kapitel": 5,
+   "status": "fehlt"
+  },
+  {
+   "name": "k05_01b_clermont-tonnere",
+   "info": "Referenzbilder: keine · Bd. 1, Kap. 19",
+   "notiz": "Motiv: Die Insel Clermont-Tonnère, niedrig und bewaldet (Auflösung L1).",
+   "prompt": "19th-century wood engraving illustration in the style of the original 1870s Jules Verne editions (Alphonse de Neuville, Édouard Riou), delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (sea blues, grey-greens, ochre, faded brick red), warm aged-paper tone in the highlights, period-accurate 1860s ships and clothing. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Scene: a low, flat coral island seen from the sea at evening: a narrow white beach of coral sand, behind it a dense green wood with coconut palms; surf breaks white on the encircling reef; seabirds over the trees; wide calm Pacific under a soft sky. Camera: wide shot from sea level. Lighting: warm evening light from the side. Composition: the island as a long low band across the middle. All four corners show only sky or sea: no initials, no signatures, no marks. Avoid: text, letters, numbers, ship names, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, weapons in use, horror, deformed hands, extra fingers, distorted faces, cluttered composition, people, ships, houses, text.",
+   "quelle": "bildprompts-k05.md",
+   "stand": "13.12.2026 (Entwurf)",
+   "abschnitt": "2. Lösungsbilder Kapitel 5",
+   "art": "Lösung",
+   "kapitel": 5,
+   "status": "fehlt"
+  },
+  {
+   "name": "k05_02b_die-blecherne-buechse",
+   "info": "Referenzbilder: keine · Bd. 1, Kap. 19",
+   "notiz": "Motiv: Nemos Fund: die Instruktionen für La Pérouse (Auflösung L2). Schrift unlesbar.",
+   "prompt": "19th-century wood engraving illustration in the style of the original 1870s Jules Verne editions (Alphonse de Neuville, Édouard Riou), delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (sea blues, grey-greens, ochre, faded brick red), warm aged-paper tone in the highlights, period-accurate 1860s ships and clothing. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Scene: close view of an old tin box, heavily corroded by salt water, stamped with a faded royal French coat of arms (three lilies, only suggested), lying open on the edge of a salon window sill; inside a bundle of yellowed papers with only suggested, illegible old handwriting and marginal notes. Behind the glass, blurred, the dim sea with coral-covered ship debris: an anchor, a cannon barrel overgrown with weed. Camera: close-up, slightly from above. Lighting: soft warm lamplight on the box, cool blue from the window. Composition: the open box in the foreground, the debris as a blurred background. All four corners show only window frame or dark water: no initials, no signatures, no marks. Avoid: text, letters, numbers, ship names, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, weapons in use, horror, deformed hands, extra fingers, distorted faces, cluttered composition, readable text, letters, numbers, people, skeletons, bones.",
+   "quelle": "bildprompts-k05.md",
+   "stand": "13.12.2026 (Entwurf)",
+   "abschnitt": "2. Lösungsbilder Kapitel 5",
+   "art": "Lösung",
+   "kapitel": 5,
+   "status": "fehlt"
+  },
+  {
+   "name": "k05_03b_das-korallenmeer",
+   "info": "Referenzbilder: keine · Bd. 1, Kap. 20",
+   "notiz": "Motiv: Das große Riff an der Nordostküste Australiens (Auflösung L3).",
+   "prompt": "19th-century wood engraving illustration in the style of the original 1870s Jules Verne editions (Alphonse de Neuville, Édouard Riou), delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (sea blues, grey-greens, ochre, faded brick red), warm aged-paper tone in the highlights, period-accurate 1860s ships and clothing. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Scene: a long coral barrier reef stretching to the horizon; the restless ocean breaks against it with tremendous force in high white walls of spray; in the foreground deep blue water. No ships. Camera: wide shot from sea level. Lighting: bright tropical daylight, spray glittering. Composition: the white line of breakers across the frame. All four corners show only sea or sky: no initials, no signatures, no marks. Avoid: text, letters, numbers, ship names, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, weapons in use, horror, deformed hands, extra fingers, distorted faces, cluttered composition, ships, people, text, land.",
+   "quelle": "bildprompts-k05.md",
+   "stand": "13.12.2026 (Entwurf)",
+   "abschnitt": "2. Lösungsbilder Kapitel 5",
+   "art": "Lösung",
+   "kapitel": 5,
+   "status": "fehlt"
+  },
+  {
+   "name": "k05_04b_festgefahren",
+   "info": "Referenzbilder: keine · Bd. 1, Kap. 20",
+   "notiz": "Motiv: Der Nautilus sitzt vor Queboroar fest (Auflösung L4).",
+   "prompt": "19th-century wood engraving illustration in the style of the original 1870s Jules Verne editions (Alphonse de Neuville, Édouard Riou), delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (sea blues, grey-greens, ochre, faded brick red), warm aged-paper tone in the highlights, period-accurate 1860s ships and clothing. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Scene: the long dark submarine lies stranded and slightly heeled to the left on a coral reef in calm shallow water; the long cigar-shaped hull with blackish iron plates overlapping like roof tiles, a low railing, a low housing with thick lens-shaped glass. Two miles beyond, a wooded island whose coast curves like a huge arm. Coral points show above the water to the south and east. Quiet afternoon. Camera: wide shot from slightly above. Lighting: calm afternoon light. Composition: the heeled hull across the lower middle, the island behind. All four corners show only sea or sky: no initials, no signatures, no marks. Avoid: text, letters, numbers, ship names, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, weapons in use, horror, deformed hands, extra fingers, distorted faces, cluttered composition, people, boats, smoke, damage, text.",
+   "quelle": "bildprompts-k05.md",
+   "stand": "13.12.2026 (Entwurf)",
+   "abschnitt": "2. Lösungsbilder Kapitel 5",
+   "art": "Lösung",
+   "kapitel": 5,
+   "status": "fehlt"
+  },
+  {
+   "name": "k05_05b_das-beladene-boot",
+   "info": "Referenzbilder: keine · Bd. 1, Kap. 21",
+   "notiz": "Motiv: Das Boot mit der Ernte (Auflösung L5). Ohne Jagdbeute.",
+   "prompt": "19th-century wood engraving illustration in the style of the original 1870s Jules Verne editions (Alphonse de Neuville, Édouard Riou), delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (sea blues, grey-greens, ochre, faded brick red), warm aged-paper tone in the highlights, period-accurate 1860s ships and clothing. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Scene: a small open rowing boat pulled up on a sandbank of a tropical island at late afternoon, heavily laden: coconuts, breadfruits, bunches of bananas, huge jackfruits, mangoes, pineapples, palm cabbage, beans, yams and chopped pieces of sago palm trunk. Oars lie across the seats. Behind it the green forest, in front the lagoon. Camera: medium shot from the beach. Lighting: warm late-afternoon light. Composition: the laden boat in the centre. All four corners show only sand or water: no initials, no signatures, no marks. Avoid: text, letters, numbers, ship names, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, weapons in use, horror, deformed hands, extra fingers, distorted faces, cluttered composition, people, guns, rifles, harpoons, bows, arrows, slings, axes, knives, hunting, dead animals, blood, game, meat, text.",
+   "quelle": "bildprompts-k05.md",
+   "stand": "13.12.2026 (Entwurf)",
+   "abschnitt": "2. Lösungsbilder Kapitel 5",
+   "art": "Lösung",
+   "kapitel": 5,
+   "status": "fehlt"
+  },
+  {
+   "name": "k05_06b_paradiesvoegel-im-flug",
+   "info": "Referenzbilder: keine · Bd. 1, Kap. 21",
+   "notiz": "Motiv: Paradiesvögel fliegen gegen den Wind (Auflösung L6).",
+   "prompt": "19th-century wood engraving illustration in the style of the original 1870s Jules Verne editions (Alphonse de Neuville, Édouard Riou), delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (sea blues, grey-greens, ochre, faded brick red), warm aged-paper tone in the highlights, period-accurate 1860s ships and clothing. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Scene: several birds of paradise fly up from a bushy plain, flying against the wind in graceful wave-like lines, their long light tail feathers trailing; iridescent colours, yellow, emerald and chestnut; behind them the edge of a tropical forest and hills. Camera: wide shot, slightly from below. Lighting: bright tropical light. Composition: the curving flight lines across the upper half. All four corners show only sky or bushes: no initials, no signatures, no marks. Avoid: text, letters, numbers, ship names, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, weapons in use, horror, deformed hands, extra fingers, distorted faces, cluttered composition, people, guns, rifles, harpoons, bows, arrows, slings, axes, knives, hunting, dead animals, blood, text.",
+   "quelle": "bildprompts-k05.md",
+   "stand": "13.12.2026 (Entwurf)",
+   "abschnitt": "2. Lösungsbilder Kapitel 5",
+   "art": "Lösung",
+   "kapitel": 5,
+   "status": "fehlt"
+  },
+  {
+   "name": "k05_07b_pirogen-um-den-nautilus",
+   "info": "Referenzbilder: keine · Bd. 1, Kap. 22",
+   "notiz": "Motiv: Pirogen um den Nautilus (Auflösung L7). Nur aus der Ferne, würdevoll.",
+   "prompt": "19th-century wood engraving illustration in the style of the original 1870s Jules Verne editions (Alphonse de Neuville, Édouard Riou), delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (sea blues, grey-greens, ochre, faded brick red), warm aged-paper tone in the highlights, period-accurate 1860s ships and clothing. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Scene: evening in a quiet bay: about twenty long narrow dugout canoes, each carved from a single tree trunk, rowed by skilful paddlers, keep a respectful distance around the low dark hull of the stranded submarine (the long cigar-shaped hull with blackish iron plates overlapping like roof tiles, a low railing, a low housing with thick lens-shaped glass); on the shore of the wooded island many small fires glow. The paddlers are Papuan islanders of athletic build, dignified, with broad high foreheads and woolly reddish hair, dark glossy skin, lead ear pendants, some chiefs with a crescent ornament at the neck; shown respectfully, naturalistic, as in a careful 19th-century ethnographic engraving, never caricatured; seen only from afar as small figures. Camera: wide shot from slightly above. Lighting: warm sunset fading into dusk, glowing fires. Composition: the dark hull in the centre, the canoes in a loose ring. All four corners show only water or sky: no initials, no signatures, no marks. Avoid: text, letters, numbers, ship names, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, weapons in use, horror, deformed hands, extra fingers, distorted faces, cluttered composition, guns, rifles, harpoons, bows, arrows, slings, axes, knives, hunting, dead animals, blood, caricature, grotesque faces, exaggerated lips, savage stereotypes, cannibal clichés, bones, skulls, war paint, violence, close-up faces, text.",
+   "quelle": "bildprompts-k05.md",
+   "stand": "13.12.2026 (Entwurf)",
+   "abschnitt": "2. Lösungsbilder Kapitel 5",
+   "art": "Lösung",
+   "kapitel": 5,
+   "status": "fehlt"
+  },
+  {
+   "name": "k05_08b_aus-der-torres-strasse",
+   "info": "Referenzbilder: keine · Bd. 1, Kap. 22",
+   "notiz": "Motiv: Der Nautilus kommt frei (Auflösung L8).",
+   "prompt": "19th-century wood engraving illustration in the style of the original 1870s Jules Verne editions (Alphonse de Neuville, Édouard Riou), delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (sea blues, grey-greens, ochre, faded brick red), warm aged-paper tone in the highlights, period-accurate 1860s ships and clothing. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Scene: the long dark submarine leaves a reef-strewn strait at the surface, majestically slowly at first, a white wake behind the stern; the long cigar-shaped hull with blackish iron plates overlapping like roof tiles, a low railing, a low housing with thick lens-shaped glass; the wooded island small on the horizon behind; coral heads left behind. Camera: wide shot from behind and slightly above. Lighting: bright afternoon light. Composition: the vessel moving out of frame towards open sea. All four corners show only sea or sky: no initials, no signatures, no marks. Avoid: text, letters, numbers, ship names, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, weapons in use, horror, deformed hands, extra fingers, distorted faces, cluttered composition, people, boats, smoke, masts, sails, text.",
+   "quelle": "bildprompts-k05.md",
+   "stand": "13.12.2026 (Entwurf)",
+   "abschnitt": "2. Lösungsbilder Kapitel 5",
+   "art": "Lösung",
+   "kapitel": 5,
    "status": "fehlt"
   }
  ]
