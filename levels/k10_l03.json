@@ -1,0 +1,196 @@
+{
+ "id": "k10_l03",
+ "kapitel": 10,
+ "kapitelTitel": "Atlantis und die Kohlenminen",
+ "level": 3,
+ "titel": "Der versteinerte Wald",
+ "buch": "Bd. 2, Kap. 9 (zweiter Teil)",
+ "bild": "bilder/kap10/k10_03_der-versteinerte-wald.svg",
+ "szene": "Um ein Uhr früh erreichen sie die ersten Aufgänge des Berges. Davor liegt ein Wald aus abgestorbenen, blattlosen Bäumen, vom Wasser zu Stein geworden; hier und da ragen riesige Fichten auf. Ein versunkener Harzwald, unten düster, oben rot vom Schein. Felsen stürzen hinter ihnen mit dumpfem Getöse zusammen. Ein Fehltritt wäre verderblich – doch Arronax steigt trotz Kupferhelm und Bleisohlen fast so leicht wie eine Gämse.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Hinauf auf den Berg: Ziehe den Weg vom Nautilus durch alle Wegpunkte bis zur Hochfläche. Abgrund, steinerne Bäume und Felsen versperren den Weg.",
+   "breite": 6,
+   "hoehe": 10,
+   "wegpunkte": [
+    {
+     "x": 4,
+     "y": 9,
+     "name": "Der Nautilus"
+    },
+    {
+     "x": 0,
+     "y": 8,
+     "name": "Steinfelder mit leuchtenden Medusen"
+    },
+    {
+     "x": 0,
+     "y": 6,
+     "name": "Die ersten Aufgänge (ein Uhr früh)"
+    },
+    {
+     "x": 3,
+     "y": 4,
+     "name": "Der wankende Baumstamm über der Kluft"
+    },
+    {
+     "x": 4,
+     "y": 2,
+     "name": "Über der Baumgrenze"
+    },
+    {
+     "x": 1,
+     "y": 0,
+     "name": "Die Hochfläche mit den Ruinen"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 0,
+     "y": 4,
+     "kurz": "▼",
+     "name": "Abgrund"
+    },
+    {
+     "x": 1,
+     "y": 4,
+     "kurz": "▼",
+     "name": "Abgrund"
+    },
+    {
+     "x": 2,
+     "y": 4,
+     "kurz": "▼",
+     "name": "Abgrund"
+    },
+    {
+     "x": 4,
+     "y": 4,
+     "kurz": "▼",
+     "name": "Abgrund"
+    },
+    {
+     "x": 5,
+     "y": 4,
+     "kurz": "▼",
+     "name": "Abgrund"
+    },
+    {
+     "x": 0,
+     "y": 5,
+     "kurz": "♣",
+     "name": "Versteinerte Bäume"
+    },
+    {
+     "x": 2,
+     "y": 5,
+     "kurz": "♣",
+     "name": "Versteinerte Bäume"
+    },
+    {
+     "x": 4,
+     "y": 5,
+     "kurz": "♣",
+     "name": "Versteinerte Bäume"
+    },
+    {
+     "x": 5,
+     "y": 5,
+     "kurz": "♣",
+     "name": "Versteinerte Bäume"
+    },
+    {
+     "x": 2,
+     "y": 6,
+     "kurz": "♣",
+     "name": "Versteinerte Bäume"
+    },
+    {
+     "x": 4,
+     "y": 6,
+     "kurz": "♣",
+     "name": "Versteinerte Bäume"
+    },
+    {
+     "x": 5,
+     "y": 3,
+     "kurz": "♣",
+     "name": "Versteinerte Bäume"
+    },
+    {
+     "x": 1,
+     "y": 3,
+     "kurz": "♣",
+     "name": "Versteinerte Bäume"
+    },
+    {
+     "x": 2,
+     "y": 8,
+     "kurz": "▒",
+     "name": "Felsen"
+    },
+    {
+     "x": 3,
+     "y": 8,
+     "kurz": "▒",
+     "name": "Felsen"
+    },
+    {
+     "x": 5,
+     "y": 7,
+     "kurz": "▒",
+     "name": "Felsen"
+    },
+    {
+     "x": 2,
+     "y": 1,
+     "kurz": "▒",
+     "name": "Felsen"
+    },
+    {
+     "x": 3,
+     "y": 1,
+     "kurz": "▒",
+     "name": "Felsen"
+    },
+    {
+     "x": 5,
+     "y": 1,
+     "kurz": "▒",
+     "name": "Felsen"
+    },
+    {
+     "x": 3,
+     "y": 0,
+     "kurz": "▒",
+     "name": "Felsen"
+    },
+    {
+     "x": 0,
+     "y": 2,
+     "kurz": "▒",
+     "name": "Felsen"
+    }
+   ],
+   "zuglimitPuffer": 4,
+   "rasterHinweis": "Über die Kluft führt nur der wankende Baumstamm.",
+   "tipps": [
+    "† Erst nach links zu den Steinfeldern, hinauf zu den Aufgängen, dann zum Baumstamm über der Kluft."
+   ],
+   "minZuege": 22,
+   "notiz": "Der Aufstieg (Bd. 2, Kap. 9): Erst der schlammige Grund, dann Steinfelder, die Medusen schwach beleuchten. Um ein Uhr früh erreichen sie die ersten Aufgänge, durch einen Wald versteinerter Bäume. Arronax springt über einen tiefen Spalt und wagt sich über einen wankenden Baumstamm, der über eine Kluft führt. Zwei Stunden nach dem Aufbruch sind sie über der Baumgrenze, dann auf einer Hochfläche mit Ruinen."
+  }
+ ],
+ "aufloesung": "Zwei Stunden nach dem Aufbruch sind sie über der Baumgrenze. Fische fliehen vor ihren Tritten wie Vögel im Gesträuch. Aus Spalten und Grotten leuchten tausend Punkte: die Augen riesiger Krebse, Hummer, die sich wie Hellebardiere recken, Krabben wie Kanonen auf ihren Lafetten. Nemo achtet nicht darauf. Auf einer Hochfläche liegen Steintrümmer, die Menschenhand verraten: Formen von Schlössern und Tempeln, von Tang überwachsen wie von Efeu. Arronax fasst Nemo am Arm. Der schüttelt den Kopf und zeigt zum Gipfel: Weiter!",
+ "belohnung": {
+  "ep": 150,
+  "perlen": 15,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Versteinerter Wald",
+  "text": "Bäume, die vom Wasser „aus dem Pflanzen- ins Mineralreich“ übergegangen sind; Arronax nennt ihn einen aufrecht stehenden Kohlenschatz."
+ }
+}

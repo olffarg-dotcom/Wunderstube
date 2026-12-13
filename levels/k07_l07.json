@@ -1,0 +1,106 @@
+{
+ "id": "k07_l07",
+ "kapitel": 7,
+ "kapitelTitel": "Indischer Ozean und die Perle",
+ "level": 7,
+ "titel": "Der Perlentaucher",
+ "buch": "Bd. 2, Kap. 3 (zweiter Teil)",
+ "bild": "bilder/kap07/k07_07_der-perlentaucher.svg",
+ "szene": "Zurück auf der Bank geht jeder, wie er will; Conseil hält grüßend seinen Helm an den von Arronax. Plötzlich bedeutet Nemo ihnen, sich zu ducken. Fünf Meter entfernt kommt ein Schatten herab: ein Mensch, ein armer Taucher aus Ceylon, der vor der großen Ernte eine kleine Nachlese halten will. Sein Kanu liegt über ihm vor Anker. Ein zugespitzter Stein, den er mit dem Fuß festhält, zieht ihn rasch hinab. Unten fällt er auf die Knie und füllt seinen Sack. Kaum ein Dutzend Muscheln schafft er bei einem Tauchgang, und wie viele davon sind ohne Perle! Eine halbe Stunde geht alles gut. Dann springt er entsetzt auf: Über ihm erscheint ein riesiger Schatten, ein Hai.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Ordne die Rettung des Perlentauchers. Eine Karte geschieht nicht.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    },
+    {
+     "id": "g7",
+     "label": "Schluss"
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Der Schwanz des Hais trifft den Taucher, er fällt zu Boden."
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Nemo stellt sich dem Hai entgegen."
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Ned Land kommt Nemo mit der Harpune zu Hilfe."
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Nemo schneidet den Strick zum Stein durch."
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Ein Tritt mit der Ferse trägt beide zur Oberfläche."
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Nemo und Conseil reiben den Taucher, bis er die Augen aufschlägt."
+    },
+    {
+     "id": "k7",
+     "platz": "g7",
+     "text": "Nemo drückt ihm ein Säckchen voll Perlen in die Hand."
+    },
+    {
+     "id": "s1",
+     "platz": null,
+     "text": "Nemo schenkt ihm die große Perle aus der Grotte."
+    }
+   ],
+   "minZuege": 7,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Erst die Gefahr, dann Nemo, dann Ned; danach der Strick, der Aufstieg, das Reiben und das Geschenk. Die große Perle bleibt in der Grotte."
+   ],
+   "notiz": "Die Rettung (Bd. 2, Kap. 3): Ein großer Hai stürzt auf den Taucher; der weicht dem Biss aus, wird aber vom Schwanz auf die Brust getroffen und fällt zu Boden. Nemo springt auf und stellt sich dem Hai entgegen. Als Nemo unter dem Tier zu Boden gedrückt wird, kommt Ned Land mit seiner Harpune zu Hilfe. Nemo steht unverletzt auf, schneidet den Strick durch, mit dem der Taucher an seinen Stein gebunden ist, nimmt ihn in die Arme, und ein Tritt mit der Ferse bringt beide zur Oberfläche. Im Kanu reiben Conseil und Nemo den Taucher kräftig, bis er die Augen aufschlägt. Dann zieht Nemo ein Säckchen voll Perlen aus der Tasche und drückt es ihm in die Hand. Die große Perle aus der Grotte lässt Nemo weiter wachsen."
+  }
+ ],
+ "aufloesung": "Mit zitternder Hand nimmt der Taucher das Geschenk; er weiß nicht, welchen Wesen mit Kupferköpfen er Leben und Glück verdankt. Im Boot sagt Nemo als Erstes: „Dank, Meister Land.“ – „Es ist eine Vergeltung gewesen, Kapitän, und meine Schuldigkeit.“ Ein bleiches Lächeln, das ist alles. Der Hai war ein Schwarzflosser, über fünfundzwanzig Fuß lang. Arronax denkt an Nemos Kühnheit und an seine Hingabe für einen Menschen, gerade einen von denen, vor denen er sich unter das Meer geflüchtet hat. „Dieser Inder, Herr Professor“, antwortet Nemo bewegt, „ist Bewohner eines Landes von Unterdrückten, und ich bin noch, und werde es bis zu meinem letzten Atemzug sein, diesem Lande angehörig.“",
+ "belohnung": {
+  "ep": 200,
+  "perlen": 20,
+  "hinweis": "† Platzhalter",
+  "titel": "Freund der Perlentaucher"
+ },
+ "logbuch": {
+  "titel": "Perlentaucher",
+  "text": "Ohne Anzug steigen sie mit einem zugespitzten Stein hinab, den sie mit dem Fuß halten und der mit einem Strick am Boot befestigt ist. Im Durchschnitt halten sie nach Nemo nur dreißig Sekunden aus und reißen in dieser Zeit die Muscheln los."
+ }
+}

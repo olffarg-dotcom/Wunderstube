@@ -1,0 +1,162 @@
+{
+ "id": "k05_l05",
+ "kapitel": 5,
+ "kapitelTitel": "Vanikoro und die Torres-Straße",
+ "level": 5,
+ "titel": "Einige Tage auf dem Lande",
+ "buch": "Bd. 1, Kap. 21 (erster Teil)",
+ "bild": "bilder/kap05/k05_05_einige-tage-auf-dem-lande.svg",
+ "szene": "Am 5. Januar rudern Conseil und Arronax, Ned steuert das kleine Boot durch die Riffe. Um halb neun läuft es auf den Sand von Queboroar. Ned prüft den Boden mit dem Fuß, als wolle er ihn in Besitz nehmen. Bis zu zweihundert Fuß hohe Bäume, verbunden durch Girlanden von Lianen. Ned schlägt Kokosnüsse ab, sie trinken die Milch. Conseil schlägt vor, im Boot drei Plätze freizuhalten: einen für Obst, einen für Gemüse und einen für Wildbret, von dem er noch kein Pröbchen gesehen hat. Dann finden sie den Brotfruchtbaum. Ned kennt die Frucht und weiß, wie man sie zubereitet.",
+ "sternzeit": 45,
+ "schritte": [
+  {
+   "mechanik": "sortieren-a",
+   "aufgabe": "Conseil hält im Boot Plätze frei. Wische jede Ernte auf ihren Platz – oder tippe das Fach an.",
+   "tempo": 2,
+   "faecher": [
+    {
+     "id": "brot",
+     "name": "Brot und Mehl",
+     "symbol": "🍞",
+     "richtung": "links"
+    },
+    {
+     "id": "obst",
+     "name": "Obst",
+     "symbol": "🍌",
+     "richtung": "rechts"
+    },
+    {
+     "id": "gemuese",
+     "name": "Gemüse",
+     "symbol": "🥬",
+     "richtung": "oben"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Brotfrucht",
+     "fach": "brot"
+    },
+    {
+     "text": "Sago",
+     "fach": "brot"
+    },
+    {
+     "text": "Bananen",
+     "fach": "obst"
+    },
+    {
+     "text": "Jacks",
+     "fach": "obst"
+    },
+    {
+     "text": "Mangos",
+     "fach": "obst"
+    },
+    {
+     "text": "Ananas",
+     "fach": "obst"
+    },
+    {
+     "text": "Palmkohl",
+     "fach": "gemuese"
+    },
+    {
+     "text": "Kleine Bohnen",
+     "fach": "gemuese"
+    },
+    {
+     "text": "Yams",
+     "fach": "gemuese"
+    }
+   ],
+   "tipps": [
+    "† Brotfrucht und Sago geben Brot und Mehl; Bananen, Jacks, Mangos, Ananas sind Obst; Palmkohl, Bohnen und Yams sind Gemüse."
+   ],
+   "notiz": "Die Ernte auf Queboroar (Kap. 21): Conseil will drei Plätze im Boot freihalten: für Obst, für Gemüse und für Wildbret. Brot liefert der Brotfruchtbaum; Mehl, der Sago, kommt aus dem Stamm der Sagopalme. Als Obst sammeln sie Bananen, riesige Jacks, Mangos und Ananas. Auf dem Heimweg holen sie Palmkohl, kleine Bohnen und Yams (Gemüse).\n\nNeds Brotfrucht: Er zündet mit einem Brennglas ein Feuer an. Conseil bringt ihm ein Dutzend Früchte. Ned zerlegt sie in dicke Schnitten und setzt sie über das Kohlenfeuer. Nach einigen Minuten sind sie völlig von Kohle umgeben; darin ein weißer Teig, eine zarte Krume wie Artischocke.\n\nDen Sago will Ned später aus dem Stamm klauben, durchsieben, an der Sonne trocknen und in Formen hart werden lassen."
+  },
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Neds Brotpastete: Ordne die Zubereitung. Eine Karte gehört zum Sago.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "Schluss"
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Ned zündet mit einem Brennglas ein Feuer an."
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Conseil bringt ein Dutzend Früchte."
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Ned schneidet sie in dicke Schnitten."
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Die Schnitten kommen über das Kohlenfeuer."
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Sie sind ganz von Kohle umgeben."
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Darin: weißer Teig, zarte Krume wie Artischocke."
+    },
+    {
+     "id": "s1",
+     "platz": null,
+     "text": "Mehl durchsieben und in Formen hart werden lassen."
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Erst Feuer, dann Früchte holen, schneiden, rösten. Sieben und Formen gehören zum Sagomehl."
+   ]
+  }
+ ],
+ "aufloesung": "Das Brot ist vortrefflich. Frisch halten lässt es sich nicht, aber Ned will aus dem Fruchtfleisch einen gegorenen Teig machen, der lange hält. Um Mittag haben sie Bananen, die die Malaien „Pisang“ nennen, riesige Jacks, Mangos und Ananas. Auf dem Rückweg holen sie Palmkohl von den Baumgipfeln, kleine Bohnen und Yams. Am Boot fällt Ned mit dem Beil zwei, drei Sagopalmen; ihre Reife erkennt man am weißen Staub auf den Blättern. Das Mehl will er später herausklauben, durchsieben, an der Sonne trocknen und in Formen hart werden lassen. Um fünf Uhr fahren sie, beladen mit ihren Schätzen, zurück. Der Nautilus scheint verlassen.",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 12,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Brotfruchtbaum",
+  "text": "Artocarpus; gerader, vierzig Fuß hoher Stamm, große gezackte Blätter, kugelrunde Früchte von einem Dezimeter Durchmesser mit sechseckig gemusterter Schale; trägt ohne Pflege acht Monate im Jahr. Die Sorte ohne Kerne heißt malaiisch „Rima“."
+ }
+}

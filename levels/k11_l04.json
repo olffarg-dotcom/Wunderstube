@@ -1,0 +1,50 @@
+{
+ "id": "k11_l04",
+ "kapitel": 11,
+ "kapitelTitel": "Tangmeer und Südpol",
+ "level": 4,
+ "titel": "Wie viele Mann?",
+ "buch": "Bd. 2, Kap. 12 (erster Teil)",
+ "bild": "bilder/kap11/k11_04_wie-viele-mann.svg",
+ "szene": "Der Nautilus fährt weiter nach Süden. Will Nemo etwa zum Pol? Ned spricht kaum noch; wenn er Nemo trifft, funkeln seine Augen. Am 14. März kommt er mit Conseil zu Arronax: „Wie viele Mann sind an Bord?“ Zum Steuern genügen wohl zehn, meint Arronax. Aber vielleicht ist der Nautilus eine Zuflucht für alle, die mit der Erde gebrochen haben. „Mein Herr könnte es ausrechnen“, sagt Conseil, „aus der Luft, die der Nautilus fasst.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "zahlenrad",
+   "ohneZeit": true,
+   "aufgabe": "Conseils Idee: aus der Luft die Zahl der Männer berechnen.",
+   "frage": "Ein Mensch braucht in einer Stunde den Sauerstoff von 100 Litern Luft. Wie viele Liter in 24 Stunden?",
+   "vorText": "100 × 24 =",
+   "nachText": "Liter",
+   "loesung": 2400,
+   "stellen": 4,
+   "tipps": [
+    "Hänge an 24 zwei Nullen an."
+   ],
+   "notiz": "Die Rechnung (Bd. 2, Kap. 12): Jeder Mensch verbraucht in einer Stunde den Sauerstoff von hundert Litern Luft, in vierundzwanzig Stunden also so viel wie zweitausendvierhundert Liter. Der Nautilus fasst fünfzehnhundert Tonnen, die Tonne zu tausend Litern, also fünfzehnhunderttausend Liter Luft. Diese Zahl ist durch zweitausendvierhundert zu teilen."
+  },
+  {
+   "mechanik": "zahlenrad",
+   "ohneZeit": true,
+   "aufgabe": "Der Nautilus fasst 1500 Tonnen zu je 1000 Litern: 1 500 000 Liter Luft.",
+   "frage": "Jeder Mann braucht 2400 Liter am Tag. Für wie viele Männer reicht die Luft einen Tag lang?",
+   "vorText": "1 500 000 : 2400 =",
+   "nachText": "Mann",
+   "loesung": 625,
+   "stellen": 3,
+   "tipps": [
+    "Streiche zwei Nullen: 15 000 : 24. Probiere 600 × 24 = 14 400, dann den Rest."
+   ]
+  }
+ ],
+ "aufloesung": "„Sechshundertfünfundzwanzig“, wiederholt Ned. „Aber wir alle, Passagiere, Matrosen und Offiziere, machen nicht den zehnten Teil davon aus“, sagt Arronax. „Ich kann Ihnen nur Geduld raten.“ – „Und mehr noch Ergebung“, sagt Conseil. Ned schüttelt den Kopf und geht wortlos. „Er sehnt sich nach allem, was ihm verboten ist“, meint Conseil. „Er würde alles geben, um einmal eine Schenke seines Landes zu besuchen.“",
+ "belohnung": {
+  "ep": 150,
+  "perlen": 15,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Tonne",
+  "text": "Hier ein Raummaß: Eine Tonne fasst tausend Liter. Der Nautilus fasst fünfzehnhundert Tonnen."
+ }
+}

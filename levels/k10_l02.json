@@ -1,0 +1,82 @@
+{
+ "id": "k10_l02",
+ "kapitel": 10,
+ "kapitelTitel": "Atlantis und die Kohlenminen",
+ "level": 2,
+ "titel": "Der rote Schein",
+ "buch": "Bd. 2, Kap. 9 (erster Teil)",
+ "bild": "bilder/kap10/k10_02_der-rote-schein.svg",
+ "szene": "„Dieser Spaziergang wird ermüdend sein“, warnt Nemo. „Man muss weit gehen und einen Berg hinauf.“ Im Ankleidezimmer merkt Arronax: Niemand sonst kommt mit, nicht einmal Ned oder Conseil. Man gibt ihnen Luftbehälter und eisenbeschlagene Stöcke, aber keine Lampen. „Sie würden uns unnütz sein“, sagt Nemo. Gegen Mitternacht stehen sie in dreihundert Meter Tiefe auf dem Grund des Atlantischen Meeres. In der Ferne glänzt ein rötlicher Punkt, etwa zwei Meilen weit. Darauf gehen sie zu.",
+ "sternzeit": 45,
+ "schritte": [
+  {
+   "mechanik": "sortieren-a",
+   "aufgabe": "Die Nacht auf dem Meeresgrund: Sieht, hört oder fühlt Arronax es? Wische jede Karte – oder tippe das Fach an.",
+   "tempo": 2,
+   "faecher": [
+    {
+     "id": "sehen",
+     "name": "Sehen",
+     "symbol": "👁",
+     "richtung": "links"
+    },
+    {
+     "id": "hoeren",
+     "name": "Hören",
+     "symbol": "👂",
+     "richtung": "rechts"
+    },
+    {
+     "id": "fuehlen",
+     "name": "Fühlen",
+     "symbol": "✋",
+     "richtung": "oben"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Der rötliche Schein in der Ferne",
+     "fach": "sehen"
+    },
+    {
+     "text": "Medusen und Seefedern leuchten schwach",
+     "fach": "sehen"
+    },
+    {
+     "text": "Die weißliche Leuchte des Nautilus, immer kleiner",
+     "fach": "sehen"
+    },
+    {
+     "text": "Über dem Kopf ein Nieseln und Knistern",
+     "fach": "hoeren"
+    },
+    {
+     "text": "Unter den Sohlen kracht es trocken wie Gebein",
+     "fach": "hoeren"
+    },
+    {
+     "text": "Die Füße bleiben im Schlamm stecken",
+     "fach": "fuehlen"
+    },
+    {
+     "text": "Der Fuß gleitet auf klebrigem Tang aus",
+     "fach": "fuehlen"
+    }
+   ],
+   "tipps": [
+    "† Licht und Schein: sehen. Nieseln und Krachen: hören. Schlamm und Tang unter den Füßen: fühlen."
+   ],
+   "notiz": "Der Weg zum Schein (Bd. 2, Kap. 9): In der Ferne leuchtet ein rötlicher Punkt. Die Füße bleiben oft in Schlamm stecken, der mit Algen durchknetet ist. Über dem Kopf hört Arronax ein Nieseln, das zu einem Knistern wird: Regen auf der Meeresoberfläche. Medusen und Seefedern beleuchten den Boden mit schwachem Schimmer. Der Fuß gleitet auf klebrigem Tang aus. Wendet er sich um, sieht er die weißliche Leuchte des Nautilus, die in der Ferne erblasst. Unter seinen Bleisohlen kracht es trocken, als zerträte er Gebein."
+  }
+ ],
+ "aufloesung": "Das Nieseln ist Regen, der auf die Meeresoberfläche prasselt. Arronax fühlt sich für einen Augenblick durchnässt – vom Wasser mitten im Wasser – und muss über den närrischen Gedanken lachen. Der Schein wächst und setzt den Horizont in Flammen. Ist es eine elektrische Erscheinung? Oder hat gar ein Mensch hier die Hand im Spiel? Nemo geht sicher voran; er kennt diese dunklen Pfade.",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 12,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Rühmkorff’scher Apparat",
+  "text": "Die elektrische Lampe der Taucher. In dieser Nacht bleibt sie an Bord: Der rote Schein leuchtet genug."
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "id": "k07_l01",
+ "kapitel": 7,
+ "kapitelTitel": "Indischer Ozean und die Perle",
+ "level": 1,
+ "titel": "Der Indische Ozean",
+ "buch": "Bd. 2, Kap. 1 (erster Teil)",
+ "bild": "bilder/kap07/k07_01_der-indische-ozean.svg",
+ "szene": "Nemo und seine Toten ruhen dort, wo kein Ungeheuer und kein Mensch sie stört. Immer dasselbe unversöhnliche Misstrauen gegen die menschliche Gesellschaft! Conseil hält Nemo für einen verkannten Gelehrten, ein unverstandenes Genie, das sich der Täuschungen der Welt müde ins Meer geflüchtet hat. Arronax genügt das nicht. Die Nacht im Gefängnis, das weggerissene Fernrohr, die tödliche Wunde des Mannes, die von einem „Stoß des Nautilus“ kommen soll: Vielleicht dient das furchtbare Fahrzeug nicht nur Nemos Freiheit, sondern auch fürchterlichen Vergeltungen. Am 21. Januar sieht Arronax auf der Plattform, wie ein Matrose die Fenster der Leuchte putzt: Linsenförmige Ringe wie bei Leuchttürmen verstärken das Licht hundertfach. Dann geht es westwärts, fünf Tage lang, hundert bis zweihundert Meter tief durch den Indischen Ozean.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Wer ist Kapitän Nemo? Lege jedes Zeichen zu der Meinung, die es stützt.",
+   "tafeln": [
+    {
+     "id": "conseil",
+     "name": "Conseil: ein verkanntes Genie"
+    },
+    {
+     "id": "arronax",
+     "name": "Arronax: Er plant Vergeltung"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Er erwidert die Gleichgültigkeit der Menschen mit Verachtung",
+     "passt": [
+      {
+       "tafel": "conseil",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Er ist der Täuschungen der Welt müde",
+     "passt": [
+      {
+       "tafel": "conseil",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Im Meer hat sein Geist freies Wirken",
+     "passt": [
+      {
+       "tafel": "conseil",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Die Nacht im Gefängnis, betäubt durch Schlaf",
+     "passt": [
+      {
+       "tafel": "arronax",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Das Fernrohr, gewaltsam weggerissen",
+     "passt": [
+      {
+       "tafel": "arronax",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Die tödliche Wunde, angeblich von einem Stoß des Nautilus",
+     "passt": [
+      {
+       "tafel": "arronax",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Was nach Flucht vor den Menschen klingt, passt zu Conseil; die rätselhaften Ereignisse der letzten Tage zu Arronax."
+   ],
+   "notiz": "Zwei Meinungen (Bd. 2, Kap. 1): Conseil hält Nemo für einen verkannten Gelehrten, der den Menschen ihre Gleichgültigkeit mit Verachtung erwidert, für ein unverstandenes Genie, das der Täuschungen der Welt müde ist und sich ins Meer geflüchtet hat, wo sein Geist frei wirken kann. Arronax denkt an das Geheimnis der letzten Nacht, als sie gefangen und durch Schlaf gefesselt waren, an das gewaltsam weggerissene Fernrohr und an die tödliche Wunde des Mannes, die von einem Stoß des Nautilus herrühren sollte. Er vermutet „fürchterliche Repressalien“, also Vergeltung.\n\nVom 21. bis 23. Januar fährt der Nautilus 250 Lieues in 24 Stunden, also 540 Meilen."
+  },
+  {
+   "mechanik": "zahlenrad",
+   "ohneZeit": true,
+   "aufgabe": "Vom 21. bis 23. Januar fährt der Nautilus 540 Meilen in 24 Stunden.",
+   "frage": "Wie viele ganze Meilen sind das in einer Stunde (abgerundet)?",
+   "vorText": "540 : 24 ≈",
+   "nachText": "Meilen",
+   "loesung": 22,
+   "stellen": 2,
+   "tipps": [
+    "24 × 20 = 480; es bleiben 60, das reicht für zwei weitere Stunden-Portionen."
+   ]
+  }
+ ],
+ "aufloesung": "Gebunden sind sie an Nemo durch nichts, kein Ehrenwort hält sie. Sie sind Gefangene, höflich „Gäste“ genannt. Ned wird die erste Gelegenheit zur Flucht nutzen, und Arronax wird mitgehen, wenn auch mit Bedauern: Der Gefangene sehnt sich nach Freiheit, der Gelehrte fürchtet sie. Am 24. Januar fährt der Nautilus dicht an der Insel Keeling vorbei, die Darwin besucht hat: Korallen, prachtvolle Kokospalmen, menschenleer. Dann geht es nordwestlich auf die Spitze Indiens zu. „Zivilisierte Länder!“, sagt Ned. „Ist da nicht der rechte Zeitpunkt?“ – „Nein, Ned. Er kommt nach Europa zurück, mag er uns dahin führen.“",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 12,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Leuchte des Nautilus",
+  "text": "Linsenförmige Ringe wie bei Leuchttürmen verstärken ihr Licht hundertfach und halten es in der richtigen Ebene. Das Licht entsteht im luftleeren Raum, daher ist es gleichmäßig und stark."
+ }
+}

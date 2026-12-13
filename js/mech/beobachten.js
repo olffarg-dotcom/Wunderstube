@@ -34,7 +34,7 @@
       }
       if (this.weg) return;
       this.sperre = false;
-      this.elStatus.textContent = `Jetzt du: Tippe die ${this.laenge} Bewegungen in derselben Reihenfolge an.`;
+      this.elStatus.textContent = `Jetzt du: Tippe die ${this.laenge} ${this.sd.wort || 'Bewegungen'} in derselben Reihenfolge an.`;
     }
     tippen(i) {
       if (this.sperre || this.ctx.pausiert) return;
@@ -57,7 +57,8 @@
   }
 
   // ---------- Form B: Blitzbild ----------
-  // sd: steckbriefe [{titel, faecher[]}], faecher [{id, name}], karten [{text, fach, distraktor?}], durchgaenge [4,6,8], anzeigeMs
+  // sd: steckbriefe [{titel, faecher[]}], faecher [{id, name}], karten [{text, fach, distraktor?}], durchgaenge [4,6,8], anzeigeMs,
+  //     merkText / kartenWort / frageText (optional, Standard: die beiden Männer aus K2 L3)
   class Blitzbild {
     constructor(feld, sd, ctx) {
       this.sd = sd; this.ctx = ctx; this.feld = feld; this.runde = 0;
@@ -82,7 +83,7 @@
           $('b', { text: sb.titel }), $('ul', {}, this.zeilen(sb).map(z => $('li', { text: z })))))),
         $('div', { class: 'knopfreihe' }, rest,
           $('button', { class: 'haupt', text: 'Gemerkt', onclick: () => this.fragen() })));
-      this.feld.replaceChildren($('div', { class: 'abfolge-status', text: `Durchgang ${this.runde + 1}/${this.sd.durchgaenge.length}: Präge dir die beiden Männer ein.` }), box);
+      this.feld.replaceChildren($('div', { class: 'abfolge-status', text: `Durchgang ${this.runde + 1}/${this.sd.durchgaenge.length}: ${this.sd.merkText || 'Präge dir die beiden Männer ein.'}` }), box);
       if (this.ctx.ruhig) { rest.textContent = 'ohne Zeit'; return; }
       let ms = this.dauer;
       rest.textContent = `${Math.ceil(ms / 1000)} s`;
@@ -106,7 +107,7 @@
     naechste() {
       this.sperre = false;
       const k = this.karten[this.nr];
-      this.elStatus.textContent = `Durchgang ${this.runde + 1}/${this.sd.durchgaenge.length} · Merkmal ${this.nr + 1}/${this.karten.length}: Zu wem gehört es?`;
+      this.elStatus.textContent = `Durchgang ${this.runde + 1}/${this.sd.durchgaenge.length} · ${this.sd.kartenWort || 'Merkmal'} ${this.nr + 1}/${this.karten.length}: ${this.sd.frageText || 'Zu wem gehört es?'}`;
       this.elKarte.textContent = k.text;
     }
     async zuordnen(fach, perTipp) {
@@ -131,8 +132,8 @@
       this.ctx.meldung('Nächster Durchgang', 1200);
       await warte(900); if (!this.weg) this.zeigen();
     }
-    get kannTipp2() { return this.phase === 'fragen' && !this.sperre; }
-    tipp2() { this.zuordnen(this.karten[this.nr].fach, true); }
+    get kannTipp2() { return this.phase === 'fragen' && !this.sperre && !!this.karten[this.nr]; }
+    tipp2() { if (this.kannTipp2) this.zuordnen(this.karten[this.nr].fach, true); }
     stopp() { this.weg = true; clearInterval(this.uhr); }
   }
 

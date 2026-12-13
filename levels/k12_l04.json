@@ -1,0 +1,94 @@
+{
+ "id": "k12_l04",
+ "kapitel": 12,
+ "kapitelTitel": "Gefangen im Eis",
+ "level": 4,
+ "titel": "Siedendes Wasser",
+ "buch": "Bd. 2, Kap. 16 (zweiter Teil)",
+ "bild": "bilder/kap12/k12_04_siedendes-wasser.svg",
+ "szene": "Am Morgen merkt Arronax beim Arbeiten: Die Seitenwände rücken näher. Das stille Wasser ringsum gefriert. Am 26. März, beim fünften Meter, ist die linke Wand schon fast vier Meter herangekommen. Die Hacke fällt ihm aus der Hand. Nemo führt ihn in den Salon. „Wäre mein Nautilus stark genug, dann käme uns das Gefrieren zu Hilfe: Es würde das Eis sprengen, wie es Steine sprengt!“ – „Er würde platt wie ein Stück Blech.“ – „Ich weiß.“ Übermorgen sind die Behälter leer. Da entfährt es Nemo: „Siedendes Wasser!“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Zwei Gedanken: Lege jede Karte auf den Plan, den sie widerlegt.",
+   "tafeln": [
+    {
+     "id": "frost",
+     "name": "Den Frost für sich arbeiten lassen"
+    },
+    {
+     "id": "gefriert",
+     "name": "Das Wasser ringsum gefriert"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Der Nautilus würde platt wie ein Stück Blech",
+     "passt": [
+      {
+       "tafel": "frost",
+       "art": "widerlegt"
+      }
+     ]
+    },
+    {
+     "text": "Siedende Wasserstrahlen aus den Pumpen",
+     "passt": [
+      {
+       "tafel": "gefriert",
+       "art": "widerlegt"
+      }
+     ]
+    },
+    {
+     "text": "Die Destillierapparate der Küche erhitzen das Wasser auf hundert Grad",
+     "passt": [
+      {
+       "tafel": "gefriert",
+       "art": "widerlegt"
+      }
+     ]
+    },
+    {
+     "text": "Die Hitze der elektrischen Säulen läuft durch die Schlangenrohre",
+     "passt": [
+      {
+       "tafel": "gefriert",
+       "art": "widerlegt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 4,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Der Druck des Frostes würde den Nautilus zerquetschen. Alles Heiße wirkt gegen das Gefrieren."
+   ],
+   "notiz": "Zwei Gedanken (Bd. 2, Kap. 16): Nemo: Wäre der Nautilus stark genug, würde das Gefrieren das Eis sprengen. Arronax: Der Nautilus würde platt wie ein Stück Blech. Dann Nemos Idee: siedendes Wasser! Die Destillierapparate der Küche werden gefüllt, die Hitze der elektrischen Säulen läuft durch die Schlangenrohre, in Minuten hat das Wasser hundert Grad. Die Pumpen spritzen es siedend hinaus.\n\nAußen zeigt das Thermometer sieben Grad unter Null. Nach drei Stunden sechs, zwei Stunden später vier, in der Nacht ein Grad unter Null. Das Meerwasser gefriert erst bei zwei Grad unter Null."
+  },
+  {
+   "mechanik": "zahlenrad",
+   "ohneZeit": true,
+   "aufgabe": "Die Pumpen arbeiten die ganze Nacht.",
+   "frage": "Außen waren es sieben Grad unter Null, in der Nacht steigt das Wasser auf einen Grad unter Null. Um wie viele Grad ist es gestiegen?",
+   "vorText": "7 − 1 =",
+   "nachText": "Grad",
+   "loesung": 6,
+   "stellen": 1,
+   "tipps": [
+    "Von minus sieben bis minus eins."
+   ]
+  }
+ ],
+ "aufloesung": "Nach drei Stunden zeigt das Thermometer sechs Grad unter Null, zwei Stunden später vier, in der Nacht einen. Das Meerwasser gefriert erst bei zwei Grad unter Null: Sie werden nicht einfrieren. „Wir werden nicht erdrückt“, sagt Nemo. „Nur das Ersticken ist noch zu fürchten.“",
+ "belohnung": {
+  "ep": 180,
+  "perlen": 18,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Destillation",
+  "text": "Wasser wird verdampft und wieder abgekühlt; so entsteht aus Meerwasser Trinkwasser. Nemo nutzt die Apparate jetzt, um Wasser zum Sieden zu bringen."
+ }
+}

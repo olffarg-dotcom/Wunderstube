@@ -1,0 +1,268 @@
+{
+ "id": "k03_l04",
+ "kapitel": 3,
+ "kapitelTitel": "Das Wunderschiff",
+ "level": 4,
+ "titel": "Rundgang durch den Nautilus",
+ "buch": "Bd. 1, Kap. 12 (zweiter Teil)",
+ "bild": "bilder/kap03/k03_04_rundgang.svg",
+ "szene": "Den Vorderteil kennt Arronax nun. Von der Mitte nach vorn folgen der Speisesaal, fünf Meter lang, die Bibliothek, fünf Meter, der große Salon, zehn Meter, Nemos Zimmer, fünf Meter, sein eigenes, zweieinhalb Meter, und bis zum Bug ein Luftbehälter von siebeneinhalb Metern. Wasserdichte Scheidewände trennen die Räume; springt ein Leck, bleibt der Rest sicher. Nun führt Nemo ihn durch die Gänge zur Mitte des Schiffs. Zwischen zwei Scheidewänden steigt eine eiserne Leiter in einem Schacht empor. „Sie endigt beim Boot.“ Ein leichtes, wasserdichtes Boot sitzt in einer Aushöhlung des Rumpfes; durch eine doppelte Öffnung steigt man hinein, löst die Bolzen und schießt zur Oberfläche. Zurück kommt nicht das Boot: Der Nautilus holt es, auf ein Telegramm durch einen elektrischen Draht. Dann geht es weiter nach hinten: vorbei an der Leiter zur Plattform, an der Kabine von Ned und Conseil, durch Küche und Badesaal, an der verschlossenen Tür der Mannschaft vorbei bis ins Maschinenzimmer.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "zahlenrad",
+   "ohneZeit": true,
+   "aufgabe": "Arronax rechnet den Vorderteil zusammen.",
+   "frage": "Speisesaal 5 m, Bibliothek 5 m, Salon 10 m, Nemos Zimmer 5 m, Arronax’ Zimmer 2,5 m, Luftbehälter 7,5 m. Wie lang ist der Vorderteil?",
+   "vorText": "5 + 5 + 10 + 5 + 2,5 + 7,5 =",
+   "nachText": "m",
+   "loesung": 35,
+   "stellen": 2,
+   "tipps": [
+    "2,5 + 7,5 ergibt eine glatte Zahl."
+   ],
+   "notiz": "Der Vorderteil von der Mitte zum Bug (Kap. 12): Speisesaal 5 m, Bibliothek 5 m, Salon 10 m, Nemos Zimmer 5 m, Arronax’ Zimmer 2,5 m, Luftbehälter 7,5 m. Wasserdichte Scheidewände trennen die Abschnitte.\n\nNemos Rundgang nach hinten: von seinem Zimmer durch die Gänge zur Mitte, zum Schacht mit der Leiter zum Boot, vorbei an der Leiter zur Plattform, zur Kabine von Ned und Conseil, in die Küche, in den Badesaal daneben. Die Tür zum Posten der Mannschaft bleibt verschlossen. Dahinter liegt das Maschinenzimmer."
+  },
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Folge Nemo auf dem Rundgang: Ziehe den Weg von 1 bis 7 durch die Wegpunkte. Durch die Scheidewände kommt man nur an den Türen; die Tür der Mannschaft bleibt verschlossen.",
+   "breite": 7,
+   "hoehe": 13,
+   "wegpunkte": [
+    {
+     "x": 1,
+     "y": 0,
+     "name": "Nemos Zimmer"
+    },
+    {
+     "x": 3,
+     "y": 7,
+     "name": "Schacht zum Boot"
+    },
+    {
+     "x": 1,
+     "y": 8,
+     "name": "Leiter zur Plattform"
+    },
+    {
+     "x": 2,
+     "y": 10,
+     "name": "Kabine von Ned und Conseil"
+    },
+    {
+     "x": 4,
+     "y": 10,
+     "name": "Küche"
+    },
+    {
+     "x": 6,
+     "y": 10,
+     "name": "Badesaal"
+    },
+    {
+     "x": 3,
+     "y": 12,
+     "name": "Maschinenzimmer"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 0,
+     "y": 1,
+     "kurz": "▬",
+     "name": "wasserdichte Scheidewand"
+    },
+    {
+     "x": 1,
+     "y": 1,
+     "kurz": "▬",
+     "name": "wasserdichte Scheidewand"
+    },
+    {
+     "x": 2,
+     "y": 1,
+     "kurz": "▬",
+     "name": "wasserdichte Scheidewand"
+    },
+    {
+     "x": 3,
+     "y": 1,
+     "kurz": "▬",
+     "name": "wasserdichte Scheidewand"
+    },
+    {
+     "x": 4,
+     "y": 1,
+     "kurz": "▬",
+     "name": "wasserdichte Scheidewand"
+    },
+    {
+     "x": 6,
+     "y": 1,
+     "kurz": "▬",
+     "name": "wasserdichte Scheidewand"
+    },
+    {
+     "x": 0,
+     "y": 4,
+     "kurz": "▬",
+     "name": "wasserdichte Scheidewand"
+    },
+    {
+     "x": 2,
+     "y": 4,
+     "kurz": "▬",
+     "name": "wasserdichte Scheidewand"
+    },
+    {
+     "x": 3,
+     "y": 4,
+     "kurz": "▬",
+     "name": "wasserdichte Scheidewand"
+    },
+    {
+     "x": 4,
+     "y": 4,
+     "kurz": "▬",
+     "name": "wasserdichte Scheidewand"
+    },
+    {
+     "x": 5,
+     "y": 4,
+     "kurz": "▬",
+     "name": "wasserdichte Scheidewand"
+    },
+    {
+     "x": 6,
+     "y": 4,
+     "kurz": "▬",
+     "name": "wasserdichte Scheidewand"
+    },
+    {
+     "x": 0,
+     "y": 6,
+     "kurz": "▬",
+     "name": "wasserdichte Scheidewand"
+    },
+    {
+     "x": 1,
+     "y": 6,
+     "kurz": "▬",
+     "name": "wasserdichte Scheidewand"
+    },
+    {
+     "x": 2,
+     "y": 6,
+     "kurz": "▬",
+     "name": "wasserdichte Scheidewand"
+    },
+    {
+     "x": 3,
+     "y": 6,
+     "kurz": "▬",
+     "name": "wasserdichte Scheidewand"
+    },
+    {
+     "x": 4,
+     "y": 6,
+     "kurz": "▬",
+     "name": "wasserdichte Scheidewand"
+    },
+    {
+     "x": 6,
+     "y": 6,
+     "kurz": "▬",
+     "name": "wasserdichte Scheidewand"
+    },
+    {
+     "x": 1,
+     "y": 9,
+     "kurz": "▬",
+     "name": "wasserdichte Scheidewand"
+    },
+    {
+     "x": 2,
+     "y": 9,
+     "kurz": "▬",
+     "name": "wasserdichte Scheidewand"
+    },
+    {
+     "x": 3,
+     "y": 9,
+     "kurz": "▬",
+     "name": "wasserdichte Scheidewand"
+    },
+    {
+     "x": 4,
+     "y": 9,
+     "kurz": "▬",
+     "name": "wasserdichte Scheidewand"
+    },
+    {
+     "x": 5,
+     "y": 9,
+     "kurz": "▬",
+     "name": "wasserdichte Scheidewand"
+    },
+    {
+     "x": 6,
+     "y": 9,
+     "kurz": "▬",
+     "name": "wasserdichte Scheidewand"
+    },
+    {
+     "x": 0,
+     "y": 11,
+     "kurz": "M",
+     "name": "Mannschaftsposten (Tür verschlossen)"
+    },
+    {
+     "x": 1,
+     "y": 11,
+     "kurz": "M",
+     "name": "Mannschaftsposten (Tür verschlossen)"
+    },
+    {
+     "x": 2,
+     "y": 11,
+     "kurz": "M",
+     "name": "Mannschaftsposten (Tür verschlossen)"
+    },
+    {
+     "x": 3,
+     "y": 11,
+     "kurz": "M",
+     "name": "Mannschaftsposten (Tür verschlossen)"
+    },
+    {
+     "x": 4,
+     "y": 11,
+     "kurz": "M",
+     "name": "Mannschaftsposten (Tür verschlossen)"
+    },
+    {
+     "x": 5,
+     "y": 11,
+     "kurz": "M",
+     "name": "Mannschaftsposten (Tür verschlossen)"
+    }
+   ],
+   "zuglimitPuffer": 6,
+   "rasterHinweis": "† Grundriss vereinfacht; das Buch nennt nur Reihenfolge und Längen der Räume.",
+   "tipps": [
+    "† Suche in jeder Scheidewand die Lücke. Am Mannschaftsposten führt nur der Gang am Rand vorbei."
+   ],
+   "minZuege": 38
+  }
+ ],
+ "aufloesung": "In der Küche verrichtet die Elektrizität alles Kochen; sie heizt auch Destillierapparate, die durch Verdunstung vortreffliches Trinkwasser liefern. Im Badesaal spenden Hähne kaltes und warmes Wasser. Hinter der verschlossenen Tür der Mannschaft und einer vierten Scheidewand liegt das Maschinenzimmer, zwanzig Meter lang. Ein eigentümlicher Geruch: etwas Gas aus dem Sodium, die Luft wird täglich erneuert. „Ich verwende Bunsen'sche Elemente, wenige, aber stark und groß.“ Riesige Elektromagnete treiben Hebel und Räder, die die Welle der Schraube drehen. Die Schraube hat sechs Meter Durchmesser und macht bis zu hundertzwanzig Umdrehungen in der Sekunde: „Eine Geschwindigkeit von fünfzig Meilen in der Stunde.“ Wie man in die Tiefe kommt und wieder hinauf? „Kommen Sie in den Salon. Da sollen Sie alles vernehmen, was Sie wissen dürfen.“",
+ "belohnung": {
+  "ep": 100,
+  "perlen": 10,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Wasserdichte Scheidewand",
+  "text": "Wände mit hermetischem Verschluss teilen den Nautilus in Abschnitte; „im Fall ein Leck sich ergab“, bleibt der Rest trocken. Sachinfo†: Solche Schotten sind bis heute Pflicht im Schiffbau."
+ }
+}

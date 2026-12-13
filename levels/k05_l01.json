@@ -1,0 +1,118 @@
+{
+ "id": "k05_l01",
+ "kapitel": 5,
+ "kapitelTitel": "Vanikoro und die Torres-Straße",
+ "level": 1,
+ "titel": "Die Baumeister der Inseln",
+ "buch": "Bd. 1, Kap. 19 (erster Teil)",
+ "bild": "bilder/kap05/k05_01_die-baumeister-der-inseln.svg",
+ "szene": "Am 11. Dezember erreicht der Nautilus den Pomotou-Archipel, Bougainvilles „gefährliche Gruppe“: etwa sechzig Inselgruppen, alle aus Korallen entstanden. Eines Tages, sagt Arronax, werden die Polypen sie zu einem neuen Kontinent verbinden. „Nicht neuer Kontinente bedarf's auf der Erde“, antwortet Nemo kalt, „sondern neuer Menschen!“ Vor der Insel Clermont-Tonnère sieht Arronax die Felswände aus der Nähe: Madreporen, nicht mit Korallen zu verwechseln, Milleporen, Poriten, Mäandrinen. Milliarden kleiner Tierchen setzen Kalk ab, und daraus werden Felsen, Riffe, Inseln. Die Sonde misst an der senkrechten Wand mehr als dreihundert Meter Tiefe. Als der Nautilus auftaucht, liegt die Insel niedrig und bewaldet vor ihnen. Wie wurde aus nacktem Kalk ein grünes Land?",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Wie wurde aus nacktem Kalk eine grüne Insel? Ordne, was nacheinander geschah. Eine Karte gehört zu der Theorie, die Arronax ablehnt.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    },
+    {
+     "id": "g7",
+     "label": "Schluss"
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Ein Samenkorn fällt auf Kalkgrund mit Humus aus Fischen und Seepflanzen."
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Eine Kokosnuss treibt an die Küste, der Keim wurzelt."
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Der Baum hemmt die Verdunstung, ein Bach entsteht."
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Würmer und Insekten kommen auf Baumstämmen."
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Schildkröten brüten ihre Eier aus."
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Vögel nisten im jungen Wald."
+    },
+    {
+     "id": "k7",
+     "platz": "g7",
+     "text": "Der Mensch erscheint."
+    },
+    {
+     "id": "s1",
+     "platz": null,
+     "text": "Ein Vulkangipfel unter dem Meer trägt den Bau."
+    }
+   ],
+   "minZuege": 7,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Erst Boden und Pflanzen, dann Wasser, dann die Tiere vom kleinsten bis zu den Vögeln, zuletzt der Mensch."
+   ],
+   "notiz": "Wie die Inseln entstehen (Kap. 19): Ein Samenkorn, vom Sturm hergetragen, fällt auf Kalkgrund, vermischt mit verwesten Fischen und Seepflanzen (Humus). Eine Kokosnuss treibt an die neue Küste; der Keim wurzelt. Der wachsende Baum hemmt die Verdunstung; es entsteht ein Bach. Die Pflanzen nehmen zu. Würmer und Insekten kommen auf Baumstämmen, die der Wind von anderen Inseln wegtrieb. Schildkröten brüten ihre Eier aus. Vögel nisten im jungen Wald. Zuletzt erscheint der Mensch.\n\nDie andere Theorie, die Arronax ablehnt: Grundlage der Bauten seien Gipfel von Bergen oder Vulkanen dicht unter dem Meeresspiegel.\n\nZuwachs der Felswände nach den Gelehrten: ein Achtel Zoll in hundert Jahren."
+  },
+  {
+   "mechanik": "zahlenrad",
+   "ohneZeit": true,
+   "aufgabe": "Conseil fragt, wie lange die Felswände gewachsen sind.",
+   "frage": "Die Gelehrten schätzen den Zuwachs auf ein Achtel Zoll in hundert Jahren. Wie viele Jahre braucht ein ganzer Zoll?",
+   "vorText": "8 × 100 =",
+   "nachText": "Jahre",
+   "loesung": 800,
+   "stellen": 3,
+   "tipps": [
+    "Ein Zoll sind acht Achtel."
+   ]
+  }
+ ],
+ "aufloesung": "So entstehen diese Inseln, unermessliche Werke mikroskopischer Tiere. Conseil staunt über die Zeit: Für die Felswände, rechnet Arronax, brauchte es hundertzweiundneunzigtausend Jahre. Die Polypen bauen von oben, in den bewegten Schichten nahe der Oberfläche, und der Bau sinkt allmählich tiefer, so erklärt Darwin die Atolle. Gegen Abend schwindet Clermont-Tonnère aus dem Blick. Am 15. Dezember liegt Tahiti östlich, am 25. Dezember fährt der Nautilus durch die Neuen Hebriden. Es ist Weihnachten, und Ned vermisst das Fest sehr.",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 12,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Atoll",
+  "text": "Ein Ring aus Korallenkalk um einen Binnensee, der durch Lücken mit dem Meer verbunden ist. Nach Darwins Theorie, die Arronax vorzieht, bauen die Polypen nahe der Oberfläche und der Bau sinkt langsam. Sachinfo†: Darwins Erklärung der Atolle gilt heute im Kern als bestätigt."
+ }
+}

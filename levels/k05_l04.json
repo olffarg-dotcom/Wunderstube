@@ -1,0 +1,173 @@
+{
+ "id": "k05_l04",
+ "kapitel": 5,
+ "kapitelTitel": "Vanikoro und die Torres-Straße",
+ "level": 4,
+ "titel": "Die Torres-Straße",
+ "buch": "Bd. 1, Kap. 20 (zweiter Teil)",
+ "bild": "bilder/kap05/k05_04_die-torres-strasse.svg",
+ "szene": "Die Torres-Straße trennt Neu-Holland von Papuasien und gilt als die gefährlichste Enge der Welt. Hier scheiterten 1840 beinahe die Korvetten Dumont d'Urvilles. Sie ist etwa dreißig Lieues breit, aber voller Inseln, Eilande, Klippen und Felsen. Der Nautilus fährt langsam an der Oberfläche, Nemo steuert vermutlich selbst. Die Strömung treibt mit zweieinhalb Meilen von Südost nach Nordwest und bricht sich an den Korallenspitzen. „Ein schlimmes Meer!“, sagt Ned. Doch der Nautilus gleitet wie durch Zauber durch die Klippen: nördlich an der Insel Murray vorbei, dann südwestlich zur Cumberland-Straße, dann nordwestlich durch viele Eilande auf die Insel Tound und den Schlimmen Kanal zu, und schließlich gerade westlich auf die Insel Queboroar.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Durch die Torres-Straße: Ziehe den Weg des Nautilus von der Einfahrt durch alle Wegpunkte. Inseln und Korallenspitzen versperren den Weg.",
+   "breite": 8,
+   "hoehe": 9,
+   "wegpunkte": [
+    {
+     "x": 7,
+     "y": 5,
+     "name": "Einfahrt im Osten"
+    },
+    {
+     "x": 5,
+     "y": 1,
+     "name": "Nördlich an der Insel Murray vorbei"
+    },
+    {
+     "x": 3,
+     "y": 7,
+     "name": "Vor der Cumberland-Straße"
+    },
+    {
+     "x": 2,
+     "y": 3,
+     "name": "Vor Tound und dem Schlimmen Kanal"
+    },
+    {
+     "x": 0,
+     "y": 3,
+     "name": "Vor der Insel Queboroar"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 5,
+     "y": 2,
+     "kurz": "M",
+     "name": "Insel Murray"
+    },
+    {
+     "x": 5,
+     "y": 3,
+     "kurz": "M",
+     "name": "Insel Murray"
+    },
+    {
+     "x": 2,
+     "y": 2,
+     "kurz": "T",
+     "name": "Insel Tound"
+    },
+    {
+     "x": 0,
+     "y": 1,
+     "kurz": "Q",
+     "name": "Insel Queboroar"
+    },
+    {
+     "x": 1,
+     "y": 1,
+     "kurz": "Q",
+     "name": "Insel Queboroar"
+    },
+    {
+     "x": 0,
+     "y": 2,
+     "kurz": "Q",
+     "name": "Insel Queboroar"
+    },
+    {
+     "x": 6,
+     "y": 4,
+     "kurz": "✳",
+     "name": "Korallenspitzen"
+    },
+    {
+     "x": 6,
+     "y": 6,
+     "kurz": "✳",
+     "name": "Korallenspitzen"
+    },
+    {
+     "x": 3,
+     "y": 3,
+     "kurz": "✳",
+     "name": "Korallenspitzen"
+    },
+    {
+     "x": 3,
+     "y": 4,
+     "kurz": "✳",
+     "name": "Korallenspitzen"
+    },
+    {
+     "x": 5,
+     "y": 6,
+     "kurz": "✳",
+     "name": "Korallenspitzen"
+    },
+    {
+     "x": 0,
+     "y": 6,
+     "kurz": "✳",
+     "name": "Korallenspitzen"
+    },
+    {
+     "x": 1,
+     "y": 7,
+     "kurz": "✳",
+     "name": "Korallenspitzen"
+    },
+    {
+     "x": 3,
+     "y": 5,
+     "kurz": "✳",
+     "name": "Korallenspitzen"
+    },
+    {
+     "x": 1,
+     "y": 4,
+     "kurz": "✳",
+     "name": "Korallenspitzen"
+    },
+    {
+     "x": 1,
+     "y": 2,
+     "kurz": "✳",
+     "name": "Korallenspitzen"
+    },
+    {
+     "x": 6,
+     "y": 0,
+     "kurz": "✳",
+     "name": "Korallenspitzen"
+    },
+    {
+     "x": 3,
+     "y": 1,
+     "kurz": "✳",
+     "name": "Korallenspitzen"
+    }
+   ],
+   "zuglimitPuffer": 4,
+   "rasterHinweis": "† Seekarte vereinfacht, Norden oben; das Buch nennt nur die Folge der Richtungen.",
+   "tipps": [
+    "† Erst nach Norden um Murray herum, dann nach Südwesten, dann nach Nordwesten, zuletzt gerade nach Westen."
+   ],
+   "minZuege": 21,
+   "notiz": "Der Weg durch die Torres-Straße (Kap. 20): Der Nautilus hält sich nördlich, an der Insel Murray vorbei, dann wieder südwestlich auf die Cumberland-Straße zu. Dann fährt er nordwestlich durch viele Eilande auf die Insel Tound und den Schlimmen Kanal zu. Mit abermals veränderter Richtung fährt er schließlich gerade westlich auf die Insel Queboroar zu."
+  }
+ ],
+ "aufloesung": "Es ist drei Uhr nachmittags, die Flut fast voll. Plötzlich wirft ein Stoß Arronax zu Boden: Der Nautilus sitzt auf einer Klippe fest, leicht nach links geneigt. „Ein Unfall?“ – „Nein, ein Zwischenfall.“ Der Rumpf ist unbeschädigt. In der Torres-Straße, erklärt Nemo, steigt das Wasser zwischen Ebbe und Flut noch um anderthalb Meter, und in fünf Tagen ist Vollmond. Der „gefällige Trabant“ wird den Nautilus heben. Ned glaubt nicht daran: „Dies Stück Eisen wird nimmer fahren. Man wird's nur nach dem Pfund verkaufen.“ Zu Arronax' Erstaunen erlaubt Nemo einen Landgang auf Queboroar, ohne auch nur ein Versprechen der Rückkehr zu verlangen.",
+ "belohnung": {
+  "ep": 150,
+  "perlen": 15,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Gezeiten",
+  "text": "Ebbe und Flut, vom Mond verursacht. Im Stillen Ozean sind sie mäßig; in der Torres-Straße beträgt der Unterschied nach Nemo noch anderthalb Meter. Bei Vollmond steigt die Flut höher. Sachinfo†: Bei Voll- und Neumond wirken Mond und Sonne zusammen (Springflut)."
+ }
+}

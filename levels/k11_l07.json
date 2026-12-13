@@ -1,0 +1,98 @@
+{
+ "id": "k11_l07",
+ "kapitel": 11,
+ "kapitelTitel": "Tangmeer und Südpol",
+ "level": 7,
+ "titel": "Darunter her",
+ "buch": "Bd. 2, Kap. 13 (Schluss)",
+ "bild": "bilder/kap11/k11_07_darunter-her.svg",
+ "szene": "„Wir stecken fest“, sagt Arronax. „Sie sehen nur Hindernisse!“, erwidert Nemo. „Der Nautilus wird sich nicht nur befreien, er wird weiter dringen: nach dem Südpol.“ – „Dann sprengen wir die Eisdecke oder fahren darüber hinaus!“, spottet Arronax. „Nicht darüber“, sagt Nemo ruhig, „aber darunter her.“ Damit Arronax ihm keine Verwegenheit vorwirft, legt Nemo zuerst alle Einwände vor.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Nemos Einwände: Lege jede Antwort auf den Einwand, den sie widerlegt.",
+   "tafeln": [
+    {
+     "id": "tief",
+     "name": "Das Eis reicht tief hinab"
+    },
+    {
+     "id": "luft",
+     "name": "Mehrere Tage ohne frische Luft"
+    },
+    {
+     "id": "zu",
+     "name": "Das Meer am Pol könnte zugefroren sein"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Eisberge reichen höchstens dreihundert Meter tief – nichts für den Nautilus",
+     "passt": [
+      {
+       "tafel": "tief",
+       "art": "widerlegt"
+      }
+     ]
+    },
+    {
+     "text": "Die großen Behälter mit Luft füllen",
+     "passt": [
+      {
+       "tafel": "luft",
+       "art": "widerlegt"
+      }
+     ]
+    },
+    {
+     "text": "Mit dem Sporn das Eis schräg durchbohren",
+     "passt": [
+      {
+       "tafel": "zu",
+       "art": "widerlegt"
+      }
+     ]
+    },
+    {
+     "text": "Kältepol und Erdpol fallen nicht zusammen: Freies Meer ist möglich",
+     "passt": [
+      {
+       "tafel": "zu",
+       "art": "widerlegt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 4,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Tiefe gegen Tiefe, Luft gegen Luft; Sporn und freies Meer gegen das Zufrieren."
+   ],
+   "notiz": "Einwände und Antworten (Bd. 2, Kap. 13): Auf einen Fuß Eis über dem Meer kommen drei darunter. Die Eisberge sind nicht über hundert Meter hoch, reichen also nicht über dreihundert Meter tief – nichts für den Nautilus. Für mehrere Tage ohne frische Luft schlägt Arronax vor, die großen Behälter mit Luft zu füllen. Wäre das Meer am Pol zugefroren, könnte der Nautilus mit seinem Sporn die Eisdecke schräg durchbohren. Außerdem fallen Kältepol und Erdpol nicht zusammen; dort kann freies Meer sein."
+  },
+  {
+   "mechanik": "zahlenrad",
+   "ohneZeit": true,
+   "aufgabe": "Auf einen Fuß Eis über dem Wasser kommen drei Fuß darunter.",
+   "frage": "Die Eisberge sind höchstens 100 Meter hoch. Wie tief reichen sie?",
+   "vorText": "100 × 3 =",
+   "nachText": "Meter",
+   "loesung": 300,
+   "stellen": 3,
+   "tipps": [
+    "Dreimal so tief wie hoch."
+   ]
+  }
+ ],
+ "aufloesung": "„Sie haben so viele Einwände gehabt und überwältigen mich nun mit Ihren Gründen“, sagt Nemo. Arronax übertrifft ihn schon an Kühnheit. Conseil: „Wie es meinem Herrn gefällt.“ Ned zuckt die Achseln: „Zum Pol vielleicht, aber zurück kommen Sie nicht!“ Die Pumpen pressen Luft in die Behälter, zehn Mann hauen mit Beilen das Eis um den Rumpf auf, und der Nautilus taucht. In achthundert Meter Tiefe geht es den 52. Meridian entlang nach Süden. Wieder und wieder stößt er von unten an das Eis: Es ist noch dick. Am Morgen des 19. März tritt Nemo in den Salon: „Das freie Meer!“",
+ "belohnung": {
+  "ep": 180,
+  "perlen": 18,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Eisberg",
+  "text": "Schwimmender Eisberg: Der größere Teil liegt unter Wasser. Nemo rechnet mit einem Teil darüber und drei Teilen darunter."
+ }
+}

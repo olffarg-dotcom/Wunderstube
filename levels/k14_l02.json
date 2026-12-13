@@ -1,0 +1,87 @@
+{
+ "id": "k14_l02",
+ "kapitel": 14,
+ "kapitelTitel": "Der Vengeur, die Flucht und der Maelstrom",
+ "level": 2,
+ "titel": "Das Kabel",
+ "buch": "Bd. 2, Kap. 20 (zweiter Teil)",
+ "bild": "bilder/kap14/k14_02_das-kabel.svg",
+ "szene": "Am 17. Mai liegt auf dem Grund, in 2800 Meter Tiefe, eine lange Schlange. Conseil hält sie für eine Riesenschlange. Es ist das Kabel über den Atlantik, mit Muschelresten und einer steinigen Schicht bedeckt, die es schützt. Arronax erzählt seine Geschichte.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Die Geschichte des Kabels: Lege jedes Ereignis auf sein Datum. Eine Karte stimmt nicht.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1857/58"
+    },
+    {
+     "id": "g2",
+     "label": "1863"
+    },
+    {
+     "id": "g3",
+     "label": "13. Juli 1866"
+    },
+    {
+     "id": "g4",
+     "label": "23. Juli 1866"
+    },
+    {
+     "id": "g5",
+     "label": "27. Juli 1866"
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Das erste Kabel: nach etwa vierhundert Telegrammen verstummt es"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Ein neues Kabel auf der Great Eastern reißt 638 Meilen vor Irland"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Die Great Eastern sticht mit einem verbesserten Kabel erneut in See"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Von Irland kommt die Nachricht vom Waffenstillstand von Sadowa"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "In Heart’s Content: die erste Depesche Amerikas an Europa"
+    },
+    {
+     "id": "s1",
+     "platz": null,
+     "text": "Das Kabel wird aus Seetang geflochten"
+    }
+   ],
+   "minZuege": 5,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Erst das verstummte Kabel, dann das gerissene, dann die neue Fahrt der Great Eastern und ihre Ankunft. Das Kabel ist mit Guttapercha umhüllt."
+   ],
+   "notiz": "Das Kabel (Bd. 2, Kap. 20): Das erste Kabel, 1857 und 1858 gelegt, verstummte nach etwa vierhundert Telegrammen. 1863 wurde ein neues Kabel auf die Great Eastern geladen; es riss 638 Meilen vor Irland. Am 13. Juli 1866 stach die Great Eastern mit einem verbesserten Kabel erneut in See. Am 23. Juli kam von Irland die Nachricht vom Waffenstillstand nach der Schlacht von Sadowa. Am 27. Juli kam sie in Heart’s Content an: die erste Depesche Amerikas an Europa. Das Kabel ist mit Guttapercha umhüllt, einem Pflanzensaft, der hart wird und im Meerwasser noch besser hält."
+  }
+ ],
+ "aufloesung": "Die erste Depesche lautete: „Ehre sei Gott im Himmel, und Friede den gut gesinnten Menschen auf Erden!“ Hinter Cyrus Field, der sein ganzes Vermögen einsetzte, stand der Mut der Amerikaner. Der elektrische Funke läuft in zweiunddreißig Hundertstel einer Sekunde von Amerika nach Europa. Und das Kabel, sagt Arronax, hält wohl ewig: Die Guttapercha-Hülle wird im Meerwasser sogar besser.",
+ "belohnung": {
+  "ep": 150,
+  "perlen": 15,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Great Eastern",
+  "text": "Riesiger Dampfer, der 1866 das Kabel durch den Atlantik legte. Im Buch Bd. 1 kreuzt der Nautilus schon einmal ihren Weg."
+ }
+}

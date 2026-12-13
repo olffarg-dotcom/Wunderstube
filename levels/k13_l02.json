@@ -1,0 +1,255 @@
+{
+ "id": "k13_l02",
+ "kapitel": 13,
+ "kapitelTitel": "Riesenpolypen und Golfstrom",
+ "level": 2,
+ "titel": "An Südamerika entlang",
+ "buch": "Bd. 2, Kap. 17 (erster Teil)",
+ "bild": "bilder/kap13/k13_02_an-suedamerika-entlang.svg",
+ "szene": "Am 1. April zeigt sich im Westen Feuerland. Ned glaubt den Berg Sarmiento zu sehen: „Ist sein Gipfel von Dünsten frei, gibt es gutes Wetter. Ein natürliches Barometer, das mich nie getäuscht hat.“ Der Gipfel ist klar. Durch die Fenster sieht Arronax Riesentang, bis dreihundert Meter lang, zäh wie Taue. Dann geht es mit äußerster Schnelligkeit nach Norden, an Patagonien vorbei. Nemo meidet die bewohnten Küsten Brasiliens.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "kurs",
+   "aufgabe": "An Südamerika entlang: Ziehe den Weg des Nautilus vom Kap Horn durch alle Wegpunkte bis zum Amazonas. Land und Inseln versperren den Weg.",
+   "breite": 6,
+   "hoehe": 11,
+   "wegpunkte": [
+    {
+     "x": 1,
+     "y": 10,
+     "name": "Kap Horn (31. März)"
+    },
+    {
+     "x": 2,
+     "y": 9,
+     "name": "Feuerland in Sicht (1. April)"
+    },
+    {
+     "x": 3,
+     "y": 8,
+     "name": "Bei den Falkland-Inseln"
+    },
+    {
+     "x": 2,
+     "y": 6,
+     "name": "Vor dem La Plata, Uruguay gegenüber"
+    },
+    {
+     "x": 4,
+     "y": 5,
+     "name": "Wendekreis des Steinbocks bei Kap Frio"
+    },
+    {
+     "x": 5,
+     "y": 3,
+     "name": "Kap San Roque in Sicht"
+    },
+    {
+     "x": 2,
+     "y": 0,
+     "name": "Mündung des Amazonas (11. April)"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 0,
+     "y": 0,
+     "kurz": "▒",
+     "name": "Südamerika"
+    },
+    {
+     "x": 0,
+     "y": 1,
+     "kurz": "▒",
+     "name": "Südamerika"
+    },
+    {
+     "x": 0,
+     "y": 2,
+     "kurz": "▒",
+     "name": "Südamerika"
+    },
+    {
+     "x": 0,
+     "y": 3,
+     "kurz": "▒",
+     "name": "Südamerika"
+    },
+    {
+     "x": 0,
+     "y": 4,
+     "kurz": "▒",
+     "name": "Südamerika"
+    },
+    {
+     "x": 0,
+     "y": 5,
+     "kurz": "▒",
+     "name": "Südamerika"
+    },
+    {
+     "x": 0,
+     "y": 6,
+     "kurz": "▒",
+     "name": "Südamerika"
+    },
+    {
+     "x": 0,
+     "y": 7,
+     "kurz": "▒",
+     "name": "Südamerika"
+    },
+    {
+     "x": 0,
+     "y": 8,
+     "kurz": "▒",
+     "name": "Südamerika"
+    },
+    {
+     "x": 0,
+     "y": 9,
+     "kurz": "▒",
+     "name": "Südamerika"
+    },
+    {
+     "x": 1,
+     "y": 0,
+     "kurz": "▒",
+     "name": "Südamerika"
+    },
+    {
+     "x": 1,
+     "y": 1,
+     "kurz": "▒",
+     "name": "Südamerika"
+    },
+    {
+     "x": 2,
+     "y": 1,
+     "kurz": "▒",
+     "name": "Südamerika"
+    },
+    {
+     "x": 1,
+     "y": 2,
+     "kurz": "▒",
+     "name": "Südamerika"
+    },
+    {
+     "x": 2,
+     "y": 2,
+     "kurz": "▒",
+     "name": "Südamerika"
+    },
+    {
+     "x": 3,
+     "y": 2,
+     "kurz": "▒",
+     "name": "Südamerika"
+    },
+    {
+     "x": 1,
+     "y": 3,
+     "kurz": "▒",
+     "name": "Südamerika"
+    },
+    {
+     "x": 2,
+     "y": 3,
+     "kurz": "▒",
+     "name": "Südamerika"
+    },
+    {
+     "x": 3,
+     "y": 3,
+     "kurz": "▒",
+     "name": "Südamerika"
+    },
+    {
+     "x": 4,
+     "y": 3,
+     "kurz": "▒",
+     "name": "Südamerika"
+    },
+    {
+     "x": 1,
+     "y": 4,
+     "kurz": "▒",
+     "name": "Südamerika"
+    },
+    {
+     "x": 2,
+     "y": 4,
+     "kurz": "▒",
+     "name": "Südamerika"
+    },
+    {
+     "x": 3,
+     "y": 4,
+     "kurz": "▒",
+     "name": "Südamerika"
+    },
+    {
+     "x": 1,
+     "y": 5,
+     "kurz": "▒",
+     "name": "Südamerika"
+    },
+    {
+     "x": 2,
+     "y": 5,
+     "kurz": "▒",
+     "name": "Südamerika"
+    },
+    {
+     "x": 1,
+     "y": 6,
+     "kurz": "▒",
+     "name": "Südamerika"
+    },
+    {
+     "x": 1,
+     "y": 7,
+     "kurz": "▒",
+     "name": "Südamerika"
+    },
+    {
+     "x": 1,
+     "y": 8,
+     "kurz": "▒",
+     "name": "Südamerika"
+    },
+    {
+     "x": 4,
+     "y": 8,
+     "kurz": "✳",
+     "name": "Falkland-Inseln"
+    },
+    {
+     "x": 4,
+     "y": 9,
+     "kurz": "✳",
+     "name": "Falkland-Inseln"
+    }
+   ],
+   "zuglimitPuffer": 4,
+   "rasterHinweis": "Links Südamerika. Kap San Roque ist die östlichste Spitze.",
+   "tipps": [
+    "† Um die Falklands außen herum, dann nah an der Küste nach Norden und um Kap San Roque herum."
+   ],
+   "minZuege": 19,
+   "notiz": "Die Route (Bd. 2, Kap. 17): 31. März Kap Horn. 1. April Feuerland im Westen in Sicht. Gegen Abend die Falkland-Inseln. Bis 3. April an Patagonien entlang, über die Untiefe des La Plata; am 4. April Uruguay gegenüber. Dann der Wendekreis des Steinbocks bei Kap Frio. Am Abend Kap San Roque, die östlichste Spitze Südamerikas, in Sicht. Am 11. April die Mündung des Amazonas."
+  }
+ ],
+ "aufloesung": "Am 11. April taucht der Nautilus vor der Mündung des Amazonas auf; das Meer verliert hier auf Meilen seinen Salzgehalt. Zwanzig Meilen westlich liegt das französische Cayenne, eine leichte Zuflucht. Aber Wind und Wellen sind zu stark für ein Boot. Ned sieht es selbst ein und sagt kein Wort.",
+ "belohnung": {
+  "ep": 180,
+  "perlen": 18,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Falkland-Inseln",
+  "text": "Inselgruppe vor Südamerika; sie gehört den Engländern und hieß früher, als sie französisch war, Malouinen."
+ }
+}

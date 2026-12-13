@@ -1,0 +1,152 @@
+{
+ "id": "k07_l02",
+ "kapitel": 7,
+ "kapitelTitel": "Indischer Ozean und die Perle",
+ "level": 2,
+ "titel": "Die Argonauten",
+ "buch": "Bd. 2, Kap. 1 (zweiter Teil)",
+ "bild": "bilder/kap07/k07_02_die-argonauten.svg",
+ "szene": "Die Tage vergehen mit Spaziergängen auf der Plattform, mit Lesen und dem Tagebuch. Über dem Meer ziehen Seevögel: Albatrosse, die schreien wie ein Esel, Fregattvögel, die im reißenden Flug Fische von der Oberfläche holen, rotgesprenkelte Phaëtons. In den Netzen finden sich Karettschildkröten, vor den Fenstern Kofferfische mit Panzern aus echtem Knochen. Am 25. Januar bleibt der Nautilus den ganzen Tag an der Oberfläche. Gegen fünf Uhr abends begegnen Arronax und Conseil einer Flotte von mehreren hundert Argonauten. Die Alten hielten das zierliche Tierchen für ein Glückszeichen und nannten es Nautilus.",
+ "sternzeit": 40,
+ "schritte": [
+  {
+   "mechanik": "sortieren-a",
+   "aufgabe": "Über und unter dem Wasser: Wische jede Karte zu den Seevögeln oder zu den Meerestieren – oder tippe das Fach an.",
+   "tempo": 2,
+   "faecher": [
+    {
+     "id": "voegel",
+     "name": "Seevögel",
+     "symbol": "🕊",
+     "richtung": "links"
+    },
+    {
+     "id": "meer",
+     "name": "Meerestiere",
+     "symbol": "🐢",
+     "richtung": "rechts"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Albatros",
+     "fach": "voegel"
+    },
+    {
+     "text": "Fregattvogel",
+     "fach": "voegel"
+    },
+    {
+     "text": "Phaëton",
+     "fach": "voegel"
+    },
+    {
+     "text": "Meerschwalbe",
+     "fach": "voegel"
+    },
+    {
+     "text": "Karettschildkröte",
+     "fach": "meer"
+    },
+    {
+     "text": "Kofferfisch",
+     "fach": "meer"
+    },
+    {
+     "text": "Trigone",
+     "fach": "meer"
+    },
+    {
+     "text": "Argonaut",
+     "fach": "meer"
+    }
+   ],
+   "tipps": [
+    "† Was fliegt und schreit, ist ein Vogel; Schildkröte, Fische und Argonaut leben im Wasser."
+   ],
+   "notiz": "Tiere des Indischen Ozeans (Bd. 2, Kap. 1): Über dem Meer: Albatrosse, die schreien wie ein Esel, Fregattvögel, die Fische von der Oberfläche fangen, Phaëtons und Meerschwalben. Im Meer: Karettschildkröten, Kofferfische mit Knochenpanzer, Trigonen mit Stacheln, und am 25. Januar eine Schar von mehreren hundert Argonauten.\n\nDie Argonauten: Von ihren acht Fühlfäden schwimmen sechs oben auf dem Wasser, zwei sind wie ein Segel aufgespannt. Dann befällt sie ein plötzlicher Schrecken. Wie auf ein Signal verschwinden alle Segel, die Arme ziehen sich ein, die Körper schrumpfen, die Muscheln ändern durch Umkehren ihren Schwerpunkt, und die ganze Flottille sinkt unter, alle in einem Augenblick."
+  },
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Das Manöver der Argonauten: Ordne, was in einem Augenblick geschieht. Eine Karte stimmt nicht.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "Schluss"
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Sechs Fühlfäden schwimmen auf dem Wasser, zwei sind wie Segel aufgespannt."
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Plötzlicher Schrecken, wie auf ein Signal."
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Alle Segel verschwinden."
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Die Arme ziehen sich ein, die Körper schrumpfen."
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Die Muscheln kehren sich um und ändern ihren Schwerpunkt."
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Die ganze Flottille sinkt unter."
+    },
+    {
+     "id": "s1",
+     "platz": null,
+     "text": "Die Argonauten tauchen der Größe nach unter."
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Erst segeln, dann der Schrecken; Segel weg, Arme ein, Muschel umdrehen, sinken. Alle zugleich, nicht nach Größe."
+   ]
+  }
+ ],
+ "aufloesung": "Alles geschieht in einem Augenblick und so gemeinsam, wie es noch kein Schiffsgeschwader fertiggebracht hat. Cuvier vergleicht die gefältelte Spiralschale mit einer eleganten Schaluppe: ein Boot, das das Tier selbst gebaut hat und in dem es fährt, ohne daran festzuhängen. Am 26. Januar überquert der Nautilus unter dem 82. Meridian den Äquator. Den ganzen Tag folgt ihm eine Schar Haie und stößt gegen die Salonfenster; Ned möchte hinauf, doch der Nautilus hängt sie mit größerer Geschwindigkeit einfach ab.",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 12,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Argonaut",
+  "text": "Ein Weichtier aus der Familie von Kalmar und Tintenfisch. Es bewegt sich rückwärts, indem es Wasser durch eine Röhre ausstößt; zwei seiner acht Arme spannt es wie Segel. Die Alten nannten es Nautilus und hielten es für ein Glückszeichen. Sachinfo†: Die Schale bildet nur das Weibchen; das Segel-Bild ist eine alte Vorstellung."
+ }
+}

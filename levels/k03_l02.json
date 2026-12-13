@@ -1,0 +1,149 @@
+{
+ "id": "k03_l02",
+ "kapitel": 3,
+ "kapitelTitel": "Das Wunderschiff",
+ "level": 2,
+ "titel": "Das Museum",
+ "buch": "Bd. 1, Kap. 11 (zweiter Teil)",
+ "bild": "bilder/kap03/k03_02_das-museum.svg",
+ "szene": "Hinter der Tür liegt ein sehr großer, glänzend erleuchteter Saal, vierseitig mit abgestumpften Ecken, zehn Meter lang, sechs breit, fünf hoch. Eine leuchtende Decke mit leichten Arabesken spendet helles, mildes Licht. Es ist ein Museum, in dem eine freigebige Hand alle Schätze der Natur und der Kunst vereinigt hat. Dreißig Meisterwerke in gleichen Rahmen schmücken die Wände, in den Ecken stehen Statuen aus Marmor und Bronze, Nachbildungen antiker Vorbilder. Auf einem Orgel-Piano liegen Partituren von Weber, Rossini, Mozart, Beethoven, Haydn, Meyerbeer, Wagner und anderen. „Einen Kunstliebhaber höchstens“, sagt Nemo. „Dies sind meine letzten Erinnerungen an die Erde, die nun für mich tot ist.“ In der Mitte des Saals plätschert ein Springbrunnen. Sein Becken ist eine einzige riesige Muschel, deren Rand sechs Meter Umfang hat. Ringsum liegen in Glaskästen mit Kupferbeschlag die kostbarsten Meereserzeugnisse, mit Schildern geordnet, und in eigenen Fächern Perlenschnüre, manche Perle so groß wie ein Taubenei. „Sie haben für mich den besonderen Reiz“, sagt Nemo, „dass ich sie alle eigenhändig gesammelt habe.“",
+ "sternzeit": 40,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Tippe alle Schätze an, die Nemo eigenhändig aus dem Meer geholt hat. Werke der Menschenhand kosten Fassung.",
+   "ziele": [
+    {
+     "id": "muschel",
+     "gruppe": "muschel",
+     "name": "Muschelbecken",
+     "x": 50,
+     "y": 63,
+     "r": 13,
+     "befund": "eine einzige riesige Muschel, der Rand misst sechs Meter"
+    },
+    {
+     "id": "glas1",
+     "gruppe": "glas",
+     "name": "Glaskasten",
+     "x": 20,
+     "y": 78,
+     "r": 9,
+     "befund": "Polypen und Echinodermen, mit Schildern geordnet"
+    },
+    {
+     "id": "glas2",
+     "gruppe": "glas",
+     "name": "Glaskasten",
+     "x": 50,
+     "y": 85,
+     "r": 9,
+     "befund": "Mollusken, so kostbar, dass sie einen Muschelkenner außer sich bringen"
+    },
+    {
+     "id": "glas3",
+     "gruppe": "glas",
+     "name": "Glaskasten",
+     "x": 80,
+     "y": 78,
+     "r": 9,
+     "befund": "seltene Meereserzeugnisse mit Kupferbeschlag"
+    },
+    {
+     "id": "perlen1",
+     "gruppe": "perlen",
+     "name": "Perlenschnüre",
+     "x": 27,
+     "y": 52,
+     "r": 7,
+     "befund": "rosenfarbene, grüne, gelbe Perlen"
+    },
+    {
+     "id": "perlen2",
+     "gruppe": "perlen",
+     "name": "Perlenschnüre",
+     "x": 73,
+     "y": 52,
+     "r": 7,
+     "befund": "schwarze und blaue Perlen, manche so groß wie ein Taubenei"
+    }
+   ],
+   "gruppen": [
+    {
+     "id": "muschel",
+     "name": "Muschelbecken"
+    },
+    {
+     "id": "glas",
+     "name": "Glaskästen"
+    },
+    {
+     "id": "perlen",
+     "name": "Perlenschnüre"
+    }
+   ],
+   "stoerer": [
+    {
+     "name": "ein Werk der Menschenhand – eine Erinnerung an die Erde",
+     "x": 20,
+     "y": 22,
+     "r": 11
+    },
+    {
+     "name": "ein Werk der Menschenhand – eine Erinnerung an die Erde",
+     "x": 50,
+     "y": 19,
+     "r": 11
+    },
+    {
+     "name": "ein Werk der Menschenhand – eine Erinnerung an die Erde",
+     "x": 80,
+     "y": 22,
+     "r": 11
+    },
+    {
+     "name": "ein Werk der Menschenhand – eine Erinnerung an die Erde",
+     "x": 9,
+     "y": 58,
+     "r": 8
+    },
+    {
+     "name": "ein Werk der Menschenhand – eine Erinnerung an die Erde",
+     "x": 91,
+     "y": 58,
+     "r": 8
+    },
+    {
+     "name": "ein Werk der Menschenhand – eine Erinnerung an die Erde",
+     "x": 50,
+     "y": 39,
+     "r": 12
+    }
+   ],
+   "freiflaechen": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 100,
+     "h": 100
+    }
+   ],
+   "freiText": "Hier liegt nichts aus dem Meer.",
+   "fehlText": "Daneben.",
+   "tipps": [
+    "† Gesucht: das Becken des Springbrunnens, drei Glaskästen und zwei Perlenschnüre. Bilder, Statuen und das Orgel-Piano sind Kunst."
+   ],
+   "notiz": "Kunst und Natur im Salon (Kap. 11): Gemälde, Statuen aus Marmor und Bronze und die Partituren auf dem Orgel-Piano sind Werke der Menschenhand. Nemo sammelte sie früher – „meine letzten Erinnerungen an die Erde“.\n\nDie Schätze aus dem Meer hat er dagegen „alle eigenhändig gesammelt“: das Becken des Springbrunnens, eine einzige riesige Muschel; die Glaskästen mit Kupferbeschlag voller Meereserzeugnisse; die Perlenschnüre in eigenen Fächern."
+  }
+ ],
+ "aufloesung": "„Eine solche Sammlung findet sich in keinem Museum Europas“, sagt Arronax. Doch mehr noch reizt ihn das Schiff selbst: die bewegende Kraft, die Vorrichtungen zum Lenken, die Instrumente an den Wänden. „Sie sind an Bord frei“, antwortet Nemo, „kein Teil des Nautilus ist Ihnen untersagt. Ich mache mir ein Vergnügen daraus, Ihr Cicerone zu sein.“ Zuerst führt er Arronax in dessen eigenes Zimmer im Vorderteil, elegant, mit Bett und Waschtisch. Gleich daneben liegt Nemos Zimmer. Es sieht ernst aus, fast wie eine Mönchszelle: ein eisernes Bett, ein Arbeitstisch, im Halbdunkel. Nur das streng Notwendige. „Belieben Sie, Platz zu nehmen.“",
+ "belohnung": {
+  "ep": 90,
+  "perlen": 10,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Zoophyten",
+  "text": "In Nemos Glaskästen liegen Musterstücke aus den Gruppen der Polypen und Echinodermen. Sachinfo†: „Zoophyten“ (Pflanzentiere) ist ein alter Sammelbegriff für Tiere, die wie Pflanzen wirken, etwa Korallen; Echinodermen sind Stachelhäuter wie Seesterne und Seeigel."
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "id": "k09_l01",
+ "kapitel": 9,
+ "kapitelTitel": "Griechenland, Mittelmeer, Vigo",
+ "level": 1,
+ "titel": "Neds Plan",
+ "buch": "Bd. 2, Kap. 6 (erster Teil)",
+ "bild": "bilder/kap09/k09_01_neds-plan.svg",
+ "szene": "Am 12. Februar taucht der Nautilus bei Tagesanbruch auf; drei Meilen südlich liegt Pelusium. „Das glaub' ich nicht“, sagt Ned. Doch mit seinen scharfen Augen erkennt er die Dämme von Port Said. „Ihr Kapitän ist ein Mann, wie es keinen mehr gibt. Wir sind im Mittelmeer. So wollen wir von unseren Angelegenheiten plaudern, aber so, dass niemand uns hört.“ Die drei setzen sich neben die Leuchte. „Wir sind in Europa“, sagt Ned, „und ich verlange, den Nautilus zu verlassen.“ Arronax will den Gefährten nicht im Weg stehen, und doch fällt es ihm schwer: Nirgends könnte er seine Meeresstudien so fortsetzen. „Würden Sie die Freiheit annehmen, wenn Nemo sie Ihnen heute anböte?“ – „Ich weiß nicht.“ Conseil hat keine Meinung: Er denkt wie sein Herr.",
+ "sternzeit": 35,
+ "schritte": [
+  {
+   "mechanik": "sortieren-a",
+   "aufgabe": "Neds Plan: Wann schwimmen, wann das Boot? Wische jede Bedingung – oder tippe das Fach an.",
+   "tempo": 2,
+   "faecher": [
+    {
+     "id": "schwimmen",
+     "name": "Schwimmen",
+     "symbol": "🏊",
+     "richtung": "links"
+    },
+    {
+     "id": "boot",
+     "name": "Mit dem Boot",
+     "symbol": "⛵",
+     "richtung": "rechts"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Das Ufer ist nahe genug",
+     "fach": "schwimmen"
+    },
+    {
+     "text": "Der Nautilus fährt an der Oberfläche",
+     "fach": "schwimmen"
+    },
+    {
+     "text": "Das Ufer ist zu fern",
+     "fach": "boot"
+    },
+    {
+     "text": "Der Nautilus fährt unter Wasser",
+     "fach": "boot"
+    },
+    {
+     "text": "Ned kann das Boot führen",
+     "fach": "boot"
+    },
+    {
+     "text": "Die Zapfen lösen, ohne dass der Steuermann es merkt",
+     "fach": "boot"
+    }
+   ],
+   "tipps": [
+    "† Nah und oben: schwimmen. Fern oder unten: das Boot."
+   ],
+   "notiz": "Neds Plan (Bd. 2, Kap. 6): Eine günstige Gelegenheit wäre eine dunkle Nacht nahe einer europäischen Küste. Schwimmen will Ned, wenn sie einem Ufer nahe genug sind und der Nautilus an der Oberfläche fährt. Sind sie zu fern oder fährt der Nautilus unter Wasser, will er das Boot nehmen; er versteht es zu führen. Sie würden sich hineinschleichen, die Zapfen lösen und auftauchen, ohne dass der Steuermann vorne es bemerkt."
+  }
+ ],
+ "aufloesung": "„Auf den guten Willen des Kapitäns darf man nicht rechnen“, gibt Arronax zu. „Die Klugheit rät, die erste Gelegenheit zu nutzen. Nur muss sie ernsthaft sein: Unser erster Versuch muss glücken.“ Eine günstige Gelegenheit, sagt Ned, wäre eine dunkle Nacht nahe einer europäischen Küste. „Ich denke“, sagt Arronax, „ich sage nicht hoffe, dass sich diese Gelegenheit nicht ergeben wird.“ Und so ist es: Der Nautilus bleibt meist tief und weit vom Land.",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 12,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Port Said",
+  "text": "Hafenstadt am Nordende des Suezkanals; Ned erkennt vom Meer aus ihre langen Dämme."
+ }
+}

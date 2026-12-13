@@ -1,0 +1,150 @@
+{
+ "id": "k06_l06",
+ "kapitel": 6,
+ "kapitelTitel": "Das Korallenreich",
+ "level": 6,
+ "titel": "Der Korallenfriedhof",
+ "buch": "Bd. 1, Kap. 24 (zweiter Teil)",
+ "bild": "bilder/kap06/k06_06_der-korallenfriedhof.svg",
+ "szene": "Um acht Uhr stehen sie in Taucheranzügen auf festem Grund, zehn Meter tief: Nemo, zwölf Männer der Besatzung, Arronax, Conseil und diesmal auch Ned. Ein sanfter Abhang führt auf unebenen Grund, fünfzehn Klafter tief. Kein Sand, keine Wiesen, kein Wald: Es ist das Korallenreich. Korallen sind Tiere, Kolonien kleiner Polypen in einem steinigen Gehäuse. Am Weg wachsen Gebüsche mit weißen Sternblumen, alle von oben nach unten. Nähert sich Arronax' Hand, ziehen sich die Blüten in ihre roten Gehäuse zurück. Durch eine dunkle Galerie geht es hinab, hundert Meter tief, dann nach zwei Stunden bis dreihundert Meter: ein Wald aus versteinerten Bäumen. Hier hält Nemo an. Vier seiner Männer tragen einen länglichen Gegenstand auf den Schultern.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Der Weg in die Tiefe: Ziehe den Weg der Taucher vom Nautilus durch alle Wegpunkte bis zur Lichtung.",
+   "breite": 6,
+   "hoehe": 10,
+   "wegpunkte": [
+    {
+     "x": 2,
+     "y": 0,
+     "name": "Nautilus auf festem Grund (10 m)"
+    },
+    {
+     "x": 4,
+     "y": 2,
+     "name": "Fuß des sanften Abhangs (15 Klafter)"
+    },
+    {
+     "x": 1,
+     "y": 4,
+     "name": "An der Korallenbank entlang"
+    },
+    {
+     "x": 3,
+     "y": 7,
+     "name": "Durch die dunkle Galerie (100 m)"
+    },
+    {
+     "x": 2,
+     "y": 9,
+     "name": "Lichtung mit dem Korallenkreuz (300 m)"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 3,
+     "y": 1,
+     "kurz": "✳",
+     "name": "Korallengebüsch"
+    },
+    {
+     "x": 3,
+     "y": 2,
+     "kurz": "✳",
+     "name": "Korallengebüsch"
+    },
+    {
+     "x": 2,
+     "y": 3,
+     "kurz": "✳",
+     "name": "Korallengebüsch"
+    },
+    {
+     "x": 4,
+     "y": 4,
+     "kurz": "✳",
+     "name": "Korallengebüsch"
+    },
+    {
+     "x": 0,
+     "y": 6,
+     "kurz": "✳",
+     "name": "Korallengebüsch"
+    },
+    {
+     "x": 1,
+     "y": 6,
+     "kurz": "✳",
+     "name": "Korallengebüsch"
+    },
+    {
+     "x": 2,
+     "y": 6,
+     "kurz": "✳",
+     "name": "Korallengebüsch"
+    },
+    {
+     "x": 4,
+     "y": 6,
+     "kurz": "✳",
+     "name": "Korallengebüsch"
+    },
+    {
+     "x": 5,
+     "y": 7,
+     "kurz": "✳",
+     "name": "Korallengebüsch"
+    },
+    {
+     "x": 1,
+     "y": 8,
+     "kurz": "✳",
+     "name": "Korallengebüsch"
+    },
+    {
+     "x": 4,
+     "y": 9,
+     "kurz": "✳",
+     "name": "Korallengebüsch"
+    },
+    {
+     "x": 2,
+     "y": 7,
+     "kurz": "▒",
+     "name": "Felswand der Galerie"
+    },
+    {
+     "x": 4,
+     "y": 7,
+     "kurz": "▒",
+     "name": "Felswand der Galerie"
+    },
+    {
+     "x": 4,
+     "y": 8,
+     "kurz": "▒",
+     "name": "Felswand der Galerie"
+    }
+   ],
+   "zuglimitPuffer": 4,
+   "rasterHinweis": "† Raster vereinfacht, oben flach, unten tief; das Buch nennt nur die Folge der Wegstücke.",
+   "tipps": [
+    "† Erst rechts den Abhang hinunter, dann links zur Korallenbank, dann in die Galerie und hinab zur Lichtung."
+   ],
+   "minZuege": 17,
+   "notiz": "Der Weg (Kap. 24): Sie verlassen den Nautilus, der in zehn Metern Tiefe auf festem Grund liegt. Ein sanfter Abhang endet an unebenem Grund, fünfzehn Klafter tief. Sie gehen an einer Korallenbank entlang, die sich gerade bildet. Dann führt Nemo sie durch eine dunkle Galerie hundert Meter tief hinab. Nach zwei Stunden erreichen sie dreihundert Meter Tiefe, einen Wald aus versteinerten Bäumen mit einer Lichtung; in ihrer Mitte steht ein Kreuz aus Korallen."
+  }
+ ],
+ "aufloesung": "Die Lichtung hat leichte, mit Kalk überzogene Erhöhungen in regelmäßiger Ordnung, wie von Menschenhand. In der Mitte steht auf rohen Steinblöcken ein Kreuz aus Korallen. Einer der Männer gräbt ein Loch. Jetzt begreift Arronax: Die Lichtung ist ein Friedhof, der längliche Gegenstand der Tote, in weißen Byssus gehüllt. Nemo und seine Männer knien nieder wie Betende; die drei Gäste neigen sich in Ehrfurcht. Wieder an Bord fragt Arronax: „Und nun ruht er bei seinen Genossen auf dem Korallenfriedhof?“ – „Ja, vergessen von der Welt, außer von uns! Wir graben das Grab, und die Polypen bestatten unsere Toten für ewig!“ Nemo verbirgt sein Gesicht in den Händen. „Dort ruhen sie friedlich, unangefochten von den Haifischen.“ – „Ja“, sagt Nemo ernst, „von den Haifischen und den Menschen!“ *Ende des ersten Bandes.*",
+ "belohnung": {
+  "ep": 200,
+  "perlen": 20,
+  "hinweis": "† Platzhalter",
+  "titel": "Leser des ersten Bandes"
+ },
+ "logbuch": {
+  "titel": "Korallen",
+  "text": "Kolonien kleiner Polypen in einem zerbrechlichen, steinigen Gehäuse; alle stammen durch Sprossen von einem Erzeuger ab, leben getrennt und doch gemeinsam. Lange zählte man sie zu den Mineralien oder Pflanzen; erst 1694 wies ihnen Peyssonnel (im Buch „Prysonnet“) ihren Platz im Tierreich zu."
+ }
+}

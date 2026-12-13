@@ -1,0 +1,173 @@
+{
+ "id": "k11_l06",
+ "kapitel": 11,
+ "kapitelTitel": "Tangmeer und Südpol",
+ "level": 6,
+ "titel": "Ins Packeis",
+ "buch": "Bd. 2, Kap. 13 (erster Teil)",
+ "bild": "bilder/kap11/k11_06_ins-packeis.svg",
+ "szene": "Am 14. März zeigt sich unter dem 55. Breitengrad das erste Treibeis. Ein blendend weißer Streifen am Himmel kündigt eine Eisbank an. Die Blöcke werden größer: manche mit grünen Adern, andere wie riesige Amethyste, auf denen Tausende Polarvögel nisten. Nemo steht oft auf der Plattform, schweigend; dann übernimmt er selbst das Manöver. Am 16. März um acht Uhr früh kreuzt der Nautilus den südlichen Polarkreis. „Wohin fährt er denn?“ – „Vorwärts“, sagt Conseil.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Durchs Packeis: Ziehe den Weg des Nautilus vom Treibeis durch alle Wegpunkte bis vor die Eisdecke. Eisberge versperren den Weg.",
+   "breite": 6,
+   "hoehe": 10,
+   "wegpunkte": [
+    {
+     "x": 1,
+     "y": 9,
+     "name": "Treibeis unter dem 55. Breitengrad (14. März)"
+    },
+    {
+     "x": 4,
+     "y": 8,
+     "name": "Breite der Süd-Orkney-Inseln (15. März)"
+    },
+    {
+     "x": 5,
+     "y": 5,
+     "name": "Der südliche Polarkreis (16. März, acht Uhr)"
+    },
+    {
+     "x": 2,
+     "y": 4,
+     "name": "Ein Eisfeld: der Nautilus spaltet es wie ein Keil"
+    },
+    {
+     "x": 3,
+     "y": 1,
+     "name": "Vor der Eisdecke (18. März)"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 0,
+     "y": 8,
+     "kurz": "▲",
+     "name": "Eisberg"
+    },
+    {
+     "x": 3,
+     "y": 8,
+     "kurz": "▲",
+     "name": "Eisberg"
+    },
+    {
+     "x": 2,
+     "y": 7,
+     "kurz": "▲",
+     "name": "Eisberg"
+    },
+    {
+     "x": 5,
+     "y": 7,
+     "kurz": "▲",
+     "name": "Eisberg"
+    },
+    {
+     "x": 0,
+     "y": 6,
+     "kurz": "▲",
+     "name": "Eisberg"
+    },
+    {
+     "x": 3,
+     "y": 6,
+     "kurz": "▲",
+     "name": "Eisberg"
+    },
+    {
+     "x": 4,
+     "y": 5,
+     "kurz": "▲",
+     "name": "Eisberg"
+    },
+    {
+     "x": 1,
+     "y": 4,
+     "kurz": "▲",
+     "name": "Eisberg"
+    },
+    {
+     "x": 4,
+     "y": 3,
+     "kurz": "▲",
+     "name": "Eisberg"
+    },
+    {
+     "x": 5,
+     "y": 3,
+     "kurz": "▲",
+     "name": "Eisberg"
+    },
+    {
+     "x": 1,
+     "y": 2,
+     "kurz": "▲",
+     "name": "Eisberg"
+    },
+    {
+     "x": 0,
+     "y": 1,
+     "kurz": "▲",
+     "name": "Eisberg"
+    },
+    {
+     "x": 0,
+     "y": 0,
+     "kurz": "▬",
+     "name": "Die Eisdecke"
+    },
+    {
+     "x": 1,
+     "y": 0,
+     "kurz": "▬",
+     "name": "Die Eisdecke"
+    },
+    {
+     "x": 2,
+     "y": 0,
+     "kurz": "▬",
+     "name": "Die Eisdecke"
+    },
+    {
+     "x": 3,
+     "y": 0,
+     "kurz": "▬",
+     "name": "Die Eisdecke"
+    },
+    {
+     "x": 4,
+     "y": 0,
+     "kurz": "▬",
+     "name": "Die Eisdecke"
+    },
+    {
+     "x": 5,
+     "y": 0,
+     "kurz": "▬",
+     "name": "Die Eisdecke"
+    }
+   ],
+   "zuglimitPuffer": 4,
+   "rasterHinweis": "Oben Süden: die Eisdecke. Nemo findet immer eine Lücke.",
+   "tipps": [
+    "† Erst nach rechts zu den Süd-Orkneys, hinauf zum Polarkreis, nach links zum Eisfeld, dann zur Eisdecke."
+   ],
+   "minZuege": 16,
+   "notiz": "Ins Eis (Bd. 2, Kap. 13): 14. März: Treibeis unter dem 55. Breitengrad. 15. März: Die Breite der Süd-Shetland- und Süd-Orkney-Inseln liegt hinter ihnen. 16. März, acht Uhr früh: Der Nautilus kreuzt den südlichen Polarkreis. Am 16. März spaltet er ein Eisfeld wie ein Keil. 18. März: Eine endlose Schranke von Eisbergen, die Eisdecke, versperrt den Weg."
+  }
+ ],
+ "aufloesung": "Schneestürme, Nebel, der Schnee so hart, dass man ihn mit dem Beil zerhauen muss. Der Kompass irrt, weil der magnetische Südpol nahe ist. Am 18. März versperrt eine endlose Mauer aus Eisbergen den Weg: 67° 39' südlicher Breite. „Die Eisdecke“, sagt Ned. „Was dahinter ist? Eis, nichts als Eis! Zurück in den Norden muss er.“ Doch auch rückwärts geht es nicht mehr; die Wege haben sich geschlossen, und um zwei Uhr ist der Nautilus eingefroren.",
+ "belohnung": {
+  "ep": 180,
+  "perlen": 18,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Südlicher Polarkreis",
+  "text": "Breitenkreis bei etwa 66,5° südlicher Breite; südlich davon geht die Sonne im Winter tagelang nicht auf."
+ }
+}
