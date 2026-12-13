@@ -1,0 +1,105 @@
+{
+ "id": "k12_l01",
+ "kapitel": 12,
+ "kapitelTitel": "Gefangen im Eis",
+ "level": 1,
+ "titel": "Ein Unfall",
+ "buch": "Bd. 2, Kap. 15 (erster Teil)",
+ "bild": "bilder/kap12/k12_01_ein-unfall.svg",
+ "szene": "Am 22. März um sechs Uhr früh beginnt die Abfahrt. Zwölf Grad unter Null, das Südkreuz strahlt im Zenit, das Meer beginnt zu gefrieren. Der Nautilus taucht auf tausend Fuß und fährt nach Norden, unter die Eisdecke. Um drei Uhr nachts wird Arronax durch einen heftigen Stoß aus dem Bett geschleudert. Im Salon sind die Möbel umgestürzt. Die Bilder der rechten Wand liegen fest an der Tapete, die der linken stehen unten einen Fuß ab: Der Nautilus liegt auf der rechten Seite, unbeweglich. Das Manometer zeigt dreihundertsechzig Meter. Nach zwanzig Minuten kommt Nemo. „Ein Zwischenfall, Kapitän?“ – „Nein. Diesmal ein Unfall.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Ein Unfall: Lege Nemos Erklärung in die richtige Reihenfolge. Eine Karte stimmt nicht.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    },
+    {
+     "id": "g7",
+     "label": "Schluss"
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Wärmeres Wasser und Stöße untergraben die Basis des Eisbergs"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Sein Schwerpunkt verändert sich"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Der ganze Berg stürzt um"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Er fällt gegen den Nautilus"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Er gleitet darunter"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Er hebt ihn in weniger dichte Schichten"
+    },
+    {
+     "id": "k7",
+     "platz": "g7",
+     "text": "Dort liegt der Nautilus auf der Seite fest"
+    },
+    {
+     "id": "s1",
+     "platz": null,
+     "text": "Der Steuermann hat einen Fehler gemacht"
+    }
+   ],
+   "minZuege": 7,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Erst unten weggeschmolzen, dann kippt der Berg, trifft, gleitet unter den Nautilus und hebt ihn. Ein Fehler der Menschen war es nicht."
+   ],
+   "notiz": "Nemos Erklärung (Bd. 2, Kap. 15): „Ein ungeheurer Eisblock, ein ganzer Berg, hat sich umgewendet. Wenn die Eisberge durch wärmeres Wasser oder wiederholte Stöße an ihrer Basis untergraben sind, verändert sich ihr Schwerpunkt. Dann stürzen sie um. Ein solcher Block ist beim Umstürzen gegen den Nautilus gefallen. Dann glitt er darunter, hob ihn in minder dichte Schichten, wo er jetzt auf der Seite festliegt.“ Bei den Manövern ist kein Versehen vorgekommen: eine Laune der Natur, nicht die Unerfahrenheit der Menschen."
+  }
+ ],
+ "aufloesung": "„Eine Laune der Natur, nicht die Unerfahrenheit der Menschen“, sagt Nemo. „Menschlichen Gesetzen kann man trotzen, Naturgesetzen nicht.“ Die Pumpen leeren die Behälter, doch der Block steigt mit. Dann eine leichte Bewegung: Der Boden wird wieder waagrecht. „Endlich aufrecht!“ Nemo lässt den Aufstieg anhalten, ehe der Nautilus gegen die Eisdecke stößt.",
+ "belohnung": {
+  "ep": 150,
+  "perlen": 15,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Schwerpunkt",
+  "text": "Der Punkt, um den sich ein Körper im Gleichgewicht hält. Wird ein Eisberg unten weggeschmolzen, wandert sein Schwerpunkt, und er kippt."
+ }
+}

@@ -1,0 +1,89 @@
+{
+ "id": "k12_l03",
+ "kapitel": 12,
+ "kapitelTitel": "Gefangen im Eis",
+ "level": 3,
+ "titel": "Zwei Arten zu sterben",
+ "buch": "Bd. 2, Kap. 16 (erster Teil)",
+ "bild": "bilder/kap12/k12_03_zwei-arten-zu-sterben.svg",
+ "szene": "Ned schlägt mit der Faust auf den Tisch. Nemo kreuzt die Arme und spricht ruhig, wie ein Professor der Mathematik: „In unserer Lage gibt es zwei Arten zu sterben: das Erdrücken und das Ersticken.“ Die Behälter reichen nur noch für achtundvierzig Stunden; seit sechsunddreißig Stunden ist der Nautilus unter Wasser. Nemo lässt ihn auf den Eisboden sinken, dreihundertfünfzig Meter tief. Die Lote zeigen: Die Seitenwände sind über fünfzehn Meter dick, unter dem Nautilus sind es zehn. Ned bietet an: „Ich führe die Hacke so gut wie die Harpune.“",
+ "sternzeit": 45,
+ "schritte": [
+  {
+   "mechanik": "sortieren-a",
+   "aufgabe": "Gefahr oder Hilfe? Wische jede Karte – oder tippe das Fach an.",
+   "tempo": 2,
+   "faecher": [
+    {
+     "id": "gefahr",
+     "name": "Gefahr",
+     "symbol": "⚠",
+     "richtung": "links"
+    },
+    {
+     "id": "hilfe",
+     "name": "Hilfe",
+     "symbol": "⛏",
+     "richtung": "rechts"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Erdrücken durch das Eis",
+     "fach": "gefahr"
+    },
+    {
+     "text": "Ersticken, wenn die Luft verbraucht ist",
+     "fach": "gefahr"
+    },
+    {
+     "text": "Das Wasser ringsum beginnt zu gefrieren",
+     "fach": "gefahr"
+    },
+    {
+     "text": "Kohlensäure in der Luft des Nautilus",
+     "fach": "gefahr"
+    },
+    {
+     "text": "Die Luftapparate mit reiner Luft aus den Behältern",
+     "fach": "hilfe"
+    },
+    {
+     "text": "Hacke und Schaufel",
+     "fach": "hilfe"
+    },
+    {
+     "text": "Ned bietet seine Hilfe an",
+     "fach": "hilfe"
+    }
+   ],
+   "tipps": [
+    "† Was bedroht, ist Gefahr; was beim Graben und Atmen hilft, ist Hilfe."
+   ],
+   "notiz": "Die Lage (Bd. 2, Kap. 16): Nemo nennt zwei Arten zu sterben: das Erdrücken und das Ersticken. Die Behälter reichen nur noch zwei Tage. Die Arbeiter tragen Rouquayrol-Apparate mit reiner Luft aus den Behältern und führen Hacke und Schaufel. Ned bietet an, die Hacke zu führen. Später beginnt das Wasser ringsum zu gefrieren, und die Luft an Bord ist voll Kohlensäure.\n\nUnter dem Nautilus sind es zehn Meter Eis. Nach zwölf Stunden Arbeit ist ein Meter weggeschafft."
+  },
+  {
+   "mechanik": "zahlenrad",
+   "ohneZeit": true,
+   "aufgabe": "Unter dem Nautilus liegen zehn Meter Eis.",
+   "frage": "In zwölf Stunden schaffen sie einen Meter. Wie viele Stunden für alle zehn Meter?",
+   "vorText": "10 × 12 =",
+   "nachText": "Stunden",
+   "loesung": 120,
+   "stellen": 3,
+   "tipps": [
+    "Zehnmal zwölf Stunden."
+   ]
+  }
+ ],
+ "aufloesung": "Ein Dutzend Männer steht auf der Eisbank, unter ihnen Ned, an seinem Wuchs kenntlich, und Nemo. Links vom Nautilus wird eine Grube abgesteckt, so groß wie der Rumpf. Die abgeschlagenen Blöcke sind leichter als Wasser und fliegen zur Decke des Tunnels empor. Nach zwölf Stunden ist ein Meter geschafft. „Fünf Nächte und vier Tage“, rechnet Arronax, „und wir haben nur für zwei Tage Luft.“ – „Und dann stecken wir immer noch unter der Eisdecke“, sagt Ned.",
+ "belohnung": {
+  "ep": 180,
+  "perlen": 18,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Rouquayrol-Apparat",
+  "text": "Der Luftbehälter, den die Taucher auf dem Rücken tragen. Gefüllt aus den Behältern des Nautilus, gibt er den Arbeitern reine Luft."
+ }
+}

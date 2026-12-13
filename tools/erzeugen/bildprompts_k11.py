@@ -24,7 +24,7 @@ sz('k11_03_die-photographie', ['nemo', 'arronax'],
  f'{SALON}; before the large open window stands a big brass-and-wood photographic camera on a tripod; the captain adjusts it; the professor watches in astonishment; outside, brightly lit, black smooth rocks and grottoes without shadows.',
  'medium shot from the side', 'bright even electric light from outside', 'the camera in the centre aimed at the window', 'salon wall', f'{FUSS}, modern cameras, text', quelle=Q)
 lo('k11_03b_das-positiv', [],
- 'an old photograph print in black and white with silvery tones: primeval smooth black shining rocks, deep grottoes, sand in the foreground, and a wavy line of mountains on the horizon; slightly aged paper edges are NOT shown, the photograph fills the frame.',
+ 'an old photograph print in black and white with silvery tones: primeval smooth black shining rocks, deep grottoes, sand in the foreground, and a wavy line of mountains on the horizon.',
  'flat frontal view of the image content', 'monochrome silver tones', 'the mountain line across the upper third', 'dark rock', 'people, fish, plants, colour, text, frames', motiv='Das Photo aus 16 000 m Tiefe (Auflösung L3).', quelle=Q)
 Q = 'Bd. 2, Kap. 12'
 sz('k11_04_wie-viele-mann', ['arronax', 'conseil', 'ned'],
