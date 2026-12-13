@@ -1,0 +1,129 @@
+{
+ "id": "k14_l04",
+ "kapitel": 14,
+ "kapitelTitel": "Der Vengeur, die Flucht und der Maelstrom",
+ "level": 4,
+ "titel": "Das Kriegsschiff",
+ "buch": "Bd. 2, Kap. 21 (erster Teil)",
+ "bild": "bilder/kap14/k14_04_das-kriegsschiff.svg",
+ "szene": "Der Nautilus steigt auf. Ein dumpfer Knall. „Ein Kanonenschuss“, sagt Ned. Das Dampfschiff kommt mit verstärkter Kraft näher. „Wenn es nur eine Meile entfernt fährt, stürze ich mich ins Meer“, sagt Ned. „Ich bugsiere meinen Herrn hinüber“, sagt Conseil. Da steigt vorn am Kriegsschiff eine weiße Dampfwolke auf, ein Körper spritzt ins Meer. „Sie schießen auf uns!“",
+ "sternzeit": 45,
+ "schritte": [
+  {
+   "mechanik": "sortieren-a",
+   "aufgabe": "Was erkennt Ned an dem Schiff? Wische jede Karte – oder tippe das Fach an.",
+   "tempo": 2,
+   "faecher": [
+    {
+     "id": "ja",
+     "name": "Erkennt er",
+     "symbol": "👁",
+     "richtung": "links"
+    },
+    {
+     "id": "nein",
+     "name": "Erkennt er nicht",
+     "symbol": "?",
+     "richtung": "rechts"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Ein Kriegsschiff: ein langer Wimpel am Hauptmast",
+     "fach": "ja"
+    },
+    {
+     "text": "Ein gepanzerter Zweidecker mit Sporn",
+     "fach": "ja"
+    },
+    {
+     "text": "Zwei Schornsteine mit dichtem Rauch",
+     "fach": "ja"
+    },
+    {
+     "text": "Die Segel sind eingerollt",
+     "fach": "ja"
+    },
+    {
+     "text": "Welcher Nation es angehört",
+     "fach": "nein"
+    },
+    {
+     "text": "Die Farben seiner Wimpel",
+     "fach": "nein"
+    }
+   ],
+   "tipps": [
+    "† Form, Panzer, Schornsteine und Segel sieht Ned. Nation und Farben bleiben ihm verborgen."
+   ],
+   "notiz": "Das Schiff (Bd. 2, Kap. 21): Ned sieht einen langen Wimpel am Hauptmast: ein Kriegsschiff. Es ist ein gepanzerter Zweidecker mit Sporn, aus zwei Schornsteinen quillt dichter Rauch, die Segel sind eingerollt. Welcher Nation es angehört und welche Farben seine Wimpel haben, kann Ned nicht erkennen.\n\nDann eine weiße Wolke am Bug: „Sie schießen auf uns!“ Arronax überlegt: Kommandant Farragut hat beim Harpunenwurf gemerkt, dass der Narwal ein Fahrzeug ist. Jetzt verfolgt man auf allen Meeren dieses Zerstörungswerkzeug. Conseil: „Sie haben den Narwal erkannt und schießen auf den Narwal.“"
+  },
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Warum schießen sie? Lege jede Karte an die Vermutung, zu der sie passt.",
+   "tafeln": [
+    {
+     "id": "schiffbruch",
+     "name": "Sie halten uns für Schiffbrüchige"
+    },
+    {
+     "id": "jagd",
+     "name": "Sie jagen ein gefährliches Unterseeboot"
+    }
+   ],
+   "karten": [
+    {
+     "text": "„Sie schießen auf uns!“",
+     "passt": [
+      {
+       "tafel": "schiffbruch",
+       "art": "widerlegt"
+      }
+     ]
+    },
+    {
+     "text": "Farragut hat beim Harpunenwurf erkannt, dass der Narwal ein Fahrzeug ist",
+     "passt": [
+      {
+       "tafel": "jagd",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Man verfolgt jetzt auf allen Meeren das Zerstörungswerkzeug",
+     "passt": [
+      {
+       "tafel": "jagd",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Conseil: „Sie haben den Narwal erkannt und schießen auf den Narwal.“",
+     "passt": [
+      {
+       "tafel": "jagd",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 4,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Auf Schiffbrüchige schießt man nicht. Alles andere spricht für die Jagd."
+   ]
+  }
+ ],
+ "aufloesung": "Kugeln fallen ringsum, keine trifft. Ned schwenkt sein Taschentuch, um Zeichen zu geben. Da reißt ihn eine eiserne Hand zu Boden: Nemo, bleich vor innerem Kampf. Dann wendet er sich dem Kriegsschiff zu: „Du weißt, wer ich bin, Schiff einer verfluchten Nation! Hier zeige ich dir meine Farbe!“ Und er entfaltet die schwarze Flagge vom Südpol.",
+ "belohnung": {
+  "ep": 180,
+  "perlen": 18,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Zweidecker",
+  "text": "Kriegsschiff mit zwei Reihen Kanonen übereinander. Dieses ist gepanzert und hat einen Sporn am Bug."
+ }
+}

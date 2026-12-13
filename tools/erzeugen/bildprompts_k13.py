@@ -44,7 +44,7 @@ sz('k13_06_der-kalmar', ['arronax', 'ned', 'conseil'],
  f'{SALON}; the professor sits drawing with a pencil on a sketch pad; outside the large window a gigantic squid, eight metres long, with huge grey-green eyes and long snake-like arms with suction cups, swims close to the glass; the harpooner and the servant step back in disgust.',
  'medium-wide shot from inside the salon', 'electric light outside, lamp inside', 'the squid\'s eye at the window, the drawing professor in front', 'water or salon wall', f'{FUSS}, {KAMPF}, text', quelle=Q)
 lo('k13_06b_nemos-traenen', ['nemo'],
- f'after a storm of events: at dusk the captain stands alone beside the searchlight housing on the platform of the submarine, looking out to sea, motionless, grief on his face; {HUELLE}; the platform clean and empty.',
+ f'at dusk the captain stands alone beside the searchlight housing on the platform of the submarine, looking out to sea, motionless, grief on his face; {HUELLE}; the platform clean and empty.',
  'medium shot from the side', 'grey dusk light', 'the lonely captain against the sea', 'sea or sky', f'{FUSS}, {KAMPF}, text', motiv='Nemo trauert (Auflösung L6). Keine Spuren des Kampfes.', quelle=Q)
 Q = 'Bd. 2, Kap. 19'
 sz('k13_07_der-golfstrom', ['conseil', 'arronax'],

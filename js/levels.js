@@ -12190,5 +12190,834 @@ window.LEVELS = [
    "text": "So nennt Arronax den Golfstrom: Die verschiedenen Temperaturen der Luft über ihm erzeugen gewaltige Wirbelstürme."
   },
   "datei": "k13_l09.json"
+ },
+ {
+  "id": "k14_l01",
+  "kapitel": 14,
+  "kapitelTitel": "Der Vengeur, die Flucht und der Maelstrom",
+  "level": 1,
+  "titel": "Über den Atlantik",
+  "buch": "Bd. 2, Kap. 20 (erster Teil)",
+  "bild": "bilder/kap14/k14_01_ueber-den-atlantik.svg",
+  "szene": "Der Sturm hat den Nautilus nach Osten geworfen; jede Hoffnung auf New York oder den St. Lorenz ist dahin. Ned zieht sich zurück wie Nemo. Durch Nebel fährt der Nautilus über einen Meeresgrund voller Wracks. Auf der Neufundlandbank wimmelt es von Kabeljau. „Ich dachte, sie wären platt wie Seezungen“, sagt Conseil. „Platt sind sie beim Krämer“, sagt Arronax, „im Wasser sind sie rund. Weißt du, wie viele Eier man in einem einzigen Weibchen gezählt hat?“ – „Fünfhunderttausend.“ – „Elf Millionen.“",
+  "sternzeit": null,
+  "schritte": [
+   {
+    "mechanik": "sortieren-c",
+    "aufgabe": "Über den Atlantik: Lege jedes Ereignis auf seinen Tag.",
+    "plaetze": [
+     {
+      "id": "g1",
+      "label": "15. Mai"
+     },
+     {
+      "id": "g2",
+      "label": "17. Mai"
+     },
+     {
+      "id": "g3",
+      "label": "28. Mai"
+     },
+     {
+      "id": "g4",
+      "label": "30. Mai"
+     },
+     {
+      "id": "g5",
+      "label": "31. Mai"
+     },
+     {
+      "id": "g6",
+      "label": "1. Juni"
+     }
+    ],
+    "karten": [
+     {
+      "id": "k1",
+      "platz": "g1",
+      "text": "Am Südende der Neufundlandbank"
+     },
+     {
+      "id": "k2",
+      "platz": "g2",
+      "text": "Das Kabel liegt in 2800 Meter Tiefe"
+     },
+     {
+      "id": "k3",
+      "platz": "g3",
+      "text": "Nur noch 150 Kilometer vor Irland"
+     },
+     {
+      "id": "k4",
+      "platz": "g4",
+      "text": "Land’s End und die Scilly-Inseln"
+     },
+     {
+      "id": "k5",
+      "platz": "g5",
+      "text": "Den ganzen Tag Kreise, als suche er einen Ort"
+     },
+     {
+      "id": "k6",
+      "platz": "g6",
+      "text": "Nemo misst die Sonnenhöhe: „Hier!“"
+     }
+    ],
+    "minZuege": 6,
+    "zuglimitPuffer": 2,
+    "tipps": [
+     "† Erst die Bank vor Neufundland, dann das Kabel, dann Irland und England, zuletzt die Kreise und Nemos Messung."
+    ],
+    "notiz": "Über den Atlantik (Bd. 2, Kap. 20): Am 15. Mai ist der Nautilus am Südende der Neufundlandbank. Am 17. Mai sieht Arronax in 2800 Meter Tiefe das Kabel über den Atlantik. Am 28. Mai ist der Nautilus nur noch 150 Kilometer von Irland entfernt; am 30. Mai fährt er an Land’s End und den Scilly-Inseln vorbei. Den ganzen 31. Mai beschreibt er Kreise, als suche er einen Ort. Am 1. Juni misst Nemo die Sonnenhöhe und sagt: „Hier!“\n\nKabeljau: Conseil rät, ein Weibchen trage fünfhunderttausend Eier. Arronax: „Elf Millionen.“"
+   },
+   {
+    "mechanik": "zahlenrad",
+    "ohneZeit": true,
+    "aufgabe": "Kabeljau-Eier",
+    "frage": "Conseil rät 500 000 Eier in einem Weibchen; gezählt hat man 11 000 000. Wievielmal so viele sind es?",
+    "vorText": "11 000 000 : 500 000 =",
+    "nachText": "mal",
+    "loesung": 22,
+    "stellen": 2,
+    "tipps": [
+     "Streiche bei beiden Zahlen fünf Nullen: 110 : 5."
+    ]
+   }
+  ],
+  "aufloesung": "„Wenn alle diese Eier ausschlüpften“, meint Conseil, „wären vier Kabeljauweibchen genug, um England, Amerika und Norwegen zu versorgen.“ Bei Irland erwartet Arronax, dass der Nautilus in den Kanal einfährt, nach Frankreich. Doch er fährt nach Süden und beschreibt Kreise. Nemo ist düsterer als je. Am 1. Juni steht acht Meilen östlich ein großes Dampfschiff ohne Flagge. Nemo misst mit dem Sextanten und sagt nur ein Wort: „Hier!“",
+  "belohnung": {
+   "ep": 180,
+   "perlen": 18,
+   "hinweis": "† Platzhalter"
+  },
+  "logbuch": {
+   "titel": "Neufundlandbank",
+   "text": "Flache Stelle im Atlantik vor Neufundland, angeschwemmt von Golfstrom und kalter Gegenströmung. Lieblingsort des Kabeljaus."
+  },
+  "datei": "k14_l01.json"
+ },
+ {
+  "id": "k14_l02",
+  "kapitel": 14,
+  "kapitelTitel": "Der Vengeur, die Flucht und der Maelstrom",
+  "level": 2,
+  "titel": "Das Kabel",
+  "buch": "Bd. 2, Kap. 20 (zweiter Teil)",
+  "bild": "bilder/kap14/k14_02_das-kabel.svg",
+  "szene": "Am 17. Mai liegt auf dem Grund, in 2800 Meter Tiefe, eine lange Schlange. Conseil hält sie für eine Riesenschlange. Es ist das Kabel über den Atlantik, mit Muschelresten und einer steinigen Schicht bedeckt, die es schützt. Arronax erzählt seine Geschichte.",
+  "sternzeit": null,
+  "schritte": [
+   {
+    "mechanik": "sortieren-c",
+    "aufgabe": "Die Geschichte des Kabels: Lege jedes Ereignis auf sein Datum. Eine Karte stimmt nicht.",
+    "plaetze": [
+     {
+      "id": "g1",
+      "label": "1857/58"
+     },
+     {
+      "id": "g2",
+      "label": "1863"
+     },
+     {
+      "id": "g3",
+      "label": "13. Juli 1866"
+     },
+     {
+      "id": "g4",
+      "label": "23. Juli 1866"
+     },
+     {
+      "id": "g5",
+      "label": "27. Juli 1866"
+     }
+    ],
+    "karten": [
+     {
+      "id": "k1",
+      "platz": "g1",
+      "text": "Das erste Kabel: nach etwa vierhundert Telegrammen verstummt es"
+     },
+     {
+      "id": "k2",
+      "platz": "g2",
+      "text": "Ein neues Kabel auf der Great Eastern reißt 638 Meilen vor Irland"
+     },
+     {
+      "id": "k3",
+      "platz": "g3",
+      "text": "Die Great Eastern sticht mit einem verbesserten Kabel erneut in See"
+     },
+     {
+      "id": "k4",
+      "platz": "g4",
+      "text": "Von Irland kommt die Nachricht vom Waffenstillstand von Sadowa"
+     },
+     {
+      "id": "k5",
+      "platz": "g5",
+      "text": "In Heart’s Content: die erste Depesche Amerikas an Europa"
+     },
+     {
+      "id": "s1",
+      "platz": null,
+      "text": "Das Kabel wird aus Seetang geflochten"
+     }
+    ],
+    "minZuege": 5,
+    "zuglimitPuffer": 2,
+    "tipps": [
+     "† Erst das verstummte Kabel, dann das gerissene, dann die neue Fahrt der Great Eastern und ihre Ankunft. Das Kabel ist mit Guttapercha umhüllt."
+    ],
+    "notiz": "Das Kabel (Bd. 2, Kap. 20): Das erste Kabel, 1857 und 1858 gelegt, verstummte nach etwa vierhundert Telegrammen. 1863 wurde ein neues Kabel auf die Great Eastern geladen; es riss 638 Meilen vor Irland. Am 13. Juli 1866 stach die Great Eastern mit einem verbesserten Kabel erneut in See. Am 23. Juli kam von Irland die Nachricht vom Waffenstillstand nach der Schlacht von Sadowa. Am 27. Juli kam sie in Heart’s Content an: die erste Depesche Amerikas an Europa. Das Kabel ist mit Guttapercha umhüllt, einem Pflanzensaft, der hart wird und im Meerwasser noch besser hält."
+   }
+  ],
+  "aufloesung": "Die erste Depesche lautete: „Ehre sei Gott im Himmel, und Friede den gut gesinnten Menschen auf Erden!“ Hinter Cyrus Field, der sein ganzes Vermögen einsetzte, stand der Mut der Amerikaner. Der elektrische Funke läuft in zweiunddreißig Hundertstel einer Sekunde von Amerika nach Europa. Und das Kabel, sagt Arronax, hält wohl ewig: Die Guttapercha-Hülle wird im Meerwasser sogar besser.",
+  "belohnung": {
+   "ep": 150,
+   "perlen": 15,
+   "hinweis": "† Platzhalter"
+  },
+  "logbuch": {
+   "titel": "Great Eastern",
+   "text": "Riesiger Dampfer, der 1866 das Kabel durch den Atlantik legte. Im Buch Bd. 1 kreuzt der Nautilus schon einmal ihren Weg."
+  },
+  "datei": "k14_l02.json"
+ },
+ {
+  "id": "k14_l03",
+  "kapitel": 14,
+  "kapitelTitel": "Der Vengeur, die Flucht und der Maelstrom",
+  "level": 3,
+  "titel": "Der Vengeur",
+  "buch": "Bd. 2, Kap. 20 (Schluss)",
+  "bild": "bilder/kap14/k14_03_der-vengeur.svg",
+  "szene": "Der Nautilus sinkt senkrecht auf 833 Meter und ruht auf dem Grund. Die Läden öffnen sich. Links liegt unter einer Decke weißer Muscheln wie unter Schnee eine große Masse: ein Schiff ohne Masten, längst versunken. Neben Arronax spricht Nemo langsam.",
+  "sternzeit": null,
+  "schritte": [
+   {
+    "mechanik": "sortieren-c",
+    "aufgabe": "Was Nemo erzählt: Lege jedes Ereignis auf sein Jahr. Eine Karte stimmt nicht.",
+    "plaetze": [
+     {
+      "id": "g1",
+      "label": "1762"
+     },
+     {
+      "id": "g2",
+      "label": "1778"
+     },
+     {
+      "id": "g3",
+      "label": "1779"
+     },
+     {
+      "id": "g4",
+      "label": "1781"
+     },
+     {
+      "id": "g5",
+      "label": "1794"
+     }
+    ],
+    "karten": [
+     {
+      "id": "k1",
+      "platz": "g1",
+      "text": "Gebaut als „Le Marseillais“, mit vierundsiebzig Kanonen"
+     },
+     {
+      "id": "k2",
+      "platz": "g2",
+      "text": "Kampf gegen den „Preston“"
+     },
+     {
+      "id": "k3",
+      "platz": "g3",
+      "text": "Bei der Eroberung Granadas mit Admiral d’Estaing"
+     },
+     {
+      "id": "k4",
+      "platz": "g4",
+      "text": "In der Bucht von Chesapeake mit dem Grafen de Grasse"
+     },
+     {
+      "id": "k5",
+      "platz": "g5",
+      "text": "Die Republik gibt ihm einen neuen Namen; Geleit für Getreide aus Amerika"
+     },
+     {
+      "id": "s1",
+      "platz": null,
+      "text": "Es ergibt sich den Engländern"
+     }
+    ],
+    "minZuege": 5,
+    "zuglimitPuffer": 2,
+    "tipps": [
+     "† Gebaut, dann drei Kämpfe in Amerika, zuletzt der neue Name. Das Schiff ergab sich nie."
+    ],
+    "notiz": "Nemos Erzählung (Bd. 2, Kap. 20): Das Schiff wurde 1762 gebaut, hieß „Le Marseillais“ und trug vierundsiebzig Kanonen. 1778 kämpfte es gegen den „Preston“, 1779 half es mit Admiral d’Estaing, Granada zu erobern, 1781 war es mit dem Grafen de Grasse in der Bucht von Chesapeake. 1794 gab ihm die Republik einen neuen Namen und schickte es als Geleit für Getreide aus Amerika. Am 1. Juni 1794 sank es hier, lieber als sich zu ergeben. Heute ist der 1. Juni 1868."
+   },
+   {
+    "mechanik": "zahlenrad",
+    "ohneZeit": true,
+    "aufgabe": "Ein Jahrestag",
+    "frage": "Heute ist der 1. Juni 1868. Das Schiff sank am 1. Juni 1794. Wie viele Jahre ist das her?",
+    "vorText": "1868 − 1794 =",
+    "nachText": "Jahre",
+    "loesung": 74,
+    "stellen": 2,
+    "tipps": [
+     "Von 1794 bis 1800 sind es 6 Jahre, dann noch 68."
+    ]
+   }
+  ],
+  "aufloesung": "„Heute sind es gerade vierundsiebzig Jahre, dass an dieser Stelle, unter 47° 24' Breite und 17° 28' Länge, dieses Schiff nach heldenhaftem Kampf, seine drei Masten verloren, mit seinen dreihundertsechsundfünfzig Mann lieber sank, als sich zu ergeben, mit der Flagge oben und dem Ruf: Es lebe die Republik!“ – „Der Vengeur!“, ruft Arronax. „Ja, der Vengeur. Ein schöner Name“, murmelt Nemo mit gekreuzten Armen. Vengeur heißt „der Rächer“. Arronax begreift: Nicht gewöhnlicher Menschenhass hält Nemo von der Welt fern, sondern ein ungeheurer Hass, den die Zeit nicht abschwächen konnte.",
+  "belohnung": {
+   "ep": 180,
+   "perlen": 18,
+   "hinweis": "† Platzhalter"
+  },
+  "logbuch": {
+   "titel": "Vengeur",
+   "text": "Französisches Linienschiff, gesunken am 1. Juni 1794 (13. Prairial des Jahres II) im Atlantik. Der Name bedeutet „der Rächer“."
+  },
+  "datei": "k14_l03.json"
+ },
+ {
+  "id": "k14_l04",
+  "kapitel": 14,
+  "kapitelTitel": "Der Vengeur, die Flucht und der Maelstrom",
+  "level": 4,
+  "titel": "Das Kriegsschiff",
+  "buch": "Bd. 2, Kap. 21 (erster Teil)",
+  "bild": "bilder/kap14/k14_04_das-kriegsschiff.svg",
+  "szene": "Der Nautilus steigt auf. Ein dumpfer Knall. „Ein Kanonenschuss“, sagt Ned. Das Dampfschiff kommt mit verstärkter Kraft näher. „Wenn es nur eine Meile entfernt fährt, stürze ich mich ins Meer“, sagt Ned. „Ich bugsiere meinen Herrn hinüber“, sagt Conseil. Da steigt vorn am Kriegsschiff eine weiße Dampfwolke auf, ein Körper spritzt ins Meer. „Sie schießen auf uns!“",
+  "sternzeit": 45,
+  "schritte": [
+   {
+    "mechanik": "sortieren-a",
+    "aufgabe": "Was erkennt Ned an dem Schiff? Wische jede Karte – oder tippe das Fach an.",
+    "tempo": 2,
+    "faecher": [
+     {
+      "id": "ja",
+      "name": "Erkennt er",
+      "symbol": "👁",
+      "richtung": "links"
+     },
+     {
+      "id": "nein",
+      "name": "Erkennt er nicht",
+      "symbol": "?",
+      "richtung": "rechts"
+     }
+    ],
+    "karten": [
+     {
+      "text": "Ein Kriegsschiff: ein langer Wimpel am Hauptmast",
+      "fach": "ja"
+     },
+     {
+      "text": "Ein gepanzerter Zweidecker mit Sporn",
+      "fach": "ja"
+     },
+     {
+      "text": "Zwei Schornsteine mit dichtem Rauch",
+      "fach": "ja"
+     },
+     {
+      "text": "Die Segel sind eingerollt",
+      "fach": "ja"
+     },
+     {
+      "text": "Welcher Nation es angehört",
+      "fach": "nein"
+     },
+     {
+      "text": "Die Farben seiner Wimpel",
+      "fach": "nein"
+     }
+    ],
+    "tipps": [
+     "† Form, Panzer, Schornsteine und Segel sieht Ned. Nation und Farben bleiben ihm verborgen."
+    ],
+    "notiz": "Das Schiff (Bd. 2, Kap. 21): Ned sieht einen langen Wimpel am Hauptmast: ein Kriegsschiff. Es ist ein gepanzerter Zweidecker mit Sporn, aus zwei Schornsteinen quillt dichter Rauch, die Segel sind eingerollt. Welcher Nation es angehört und welche Farben seine Wimpel haben, kann Ned nicht erkennen.\n\nDann eine weiße Wolke am Bug: „Sie schießen auf uns!“ Arronax überlegt: Kommandant Farragut hat beim Harpunenwurf gemerkt, dass der Narwal ein Fahrzeug ist. Jetzt verfolgt man auf allen Meeren dieses Zerstörungswerkzeug. Conseil: „Sie haben den Narwal erkannt und schießen auf den Narwal.“"
+   },
+   {
+    "mechanik": "sortieren-b",
+    "aufgabe": "Warum schießen sie? Lege jede Karte an die Vermutung, zu der sie passt.",
+    "tafeln": [
+     {
+      "id": "schiffbruch",
+      "name": "Sie halten uns für Schiffbrüchige"
+     },
+     {
+      "id": "jagd",
+      "name": "Sie jagen ein gefährliches Unterseeboot"
+     }
+    ],
+    "karten": [
+     {
+      "text": "„Sie schießen auf uns!“",
+      "passt": [
+       {
+        "tafel": "schiffbruch",
+        "art": "widerlegt"
+       }
+      ]
+     },
+     {
+      "text": "Farragut hat beim Harpunenwurf erkannt, dass der Narwal ein Fahrzeug ist",
+      "passt": [
+       {
+        "tafel": "jagd",
+        "art": "stuetzt"
+       }
+      ]
+     },
+     {
+      "text": "Man verfolgt jetzt auf allen Meeren das Zerstörungswerkzeug",
+      "passt": [
+       {
+        "tafel": "jagd",
+        "art": "stuetzt"
+       }
+      ]
+     },
+     {
+      "text": "Conseil: „Sie haben den Narwal erkannt und schießen auf den Narwal.“",
+      "passt": [
+       {
+        "tafel": "jagd",
+        "art": "stuetzt"
+       }
+      ]
+     }
+    ],
+    "minZuege": 4,
+    "zuglimitPuffer": 2,
+    "tipps": [
+     "† Auf Schiffbrüchige schießt man nicht. Alles andere spricht für die Jagd."
+    ]
+   }
+  ],
+  "aufloesung": "Kugeln fallen ringsum, keine trifft. Ned schwenkt sein Taschentuch, um Zeichen zu geben. Da reißt ihn eine eiserne Hand zu Boden: Nemo, bleich vor innerem Kampf. Dann wendet er sich dem Kriegsschiff zu: „Du weißt, wer ich bin, Schiff einer verfluchten Nation! Hier zeige ich dir meine Farbe!“ Und er entfaltet die schwarze Flagge vom Südpol.",
+  "belohnung": {
+   "ep": 180,
+   "perlen": 18,
+   "hinweis": "† Platzhalter"
+  },
+  "logbuch": {
+   "titel": "Zweidecker",
+   "text": "Kriegsschiff mit zwei Reihen Kanonen übereinander. Dieses ist gepanzert und hat einen Sporn am Bug."
+  },
+  "datei": "k14_l04.json"
+ },
+ {
+  "id": "k14_l05",
+  "kapitel": 14,
+  "kapitelTitel": "Der Vengeur, die Flucht und der Maelstrom",
+  "level": 5,
+  "titel": "Gehen Sie hinab!",
+  "buch": "Bd. 2, Kap. 21 (Schluss)",
+  "bild": "bilder/kap14/k14_05_gehen-sie-hinab.svg",
+  "szene": "Nemo zuckt die Achseln, als eine Kugel vom Rumpf abprallt. Fünfzehn seiner Männer umgeben ihn. Arronax versucht, ihn aufzuhalten.",
+  "sternzeit": null,
+  "schritte": [
+   {
+    "mechanik": "ueberzeugen",
+    "aufgabe": "Arronax versucht, Nemo aufzuhalten. Antwortkarte antippen oder nach oben wischen.",
+    "gegenueber": "Kapitän Nemo",
+    "anzeige": "Arronax’ Mut†",
+    "stufen": [
+     "erschrocken†",
+     "gefasst†",
+     "standhaft†"
+    ],
+    "festeHaltung": "Kapitän Nemo: unerbittlich",
+    "reaktion": "Nemo wendet sich ab.†",
+    "runden": [
+     {
+      "einwand": "Gehen Sie hinab samt Ihren Genossen!",
+      "karten": [
+       {
+        "text": "Wollen Sie denn dieses Schiff angreifen?",
+        "richtig": true
+       },
+       {
+        "text": "† Gern, Kapitän, wir gehen sofort."
+       },
+       {
+        "text": "† Wir bleiben hier und geben Zeichen."
+       }
+      ]
+     },
+     {
+      "einwand": "Ich werde es in den Grund bohren.",
+      "karten": [
+       {
+        "text": "Tun Sie das nicht!",
+        "richtig": true
+       },
+       {
+        "text": "† Dann helfen wir Ihnen dabei."
+       },
+       {
+        "text": "† Es wird Ihnen nicht gelingen."
+       }
+      ]
+     },
+     {
+      "einwand": "Lassen Sie sich nicht einfallen, mein Richter zu sein. Der Zufall hat Sie sehen lassen, was Sie nicht sehen durften. Gehen Sie.",
+      "karten": [
+       {
+        "text": "Was ist es für ein Schiff?",
+        "richtig": true
+       },
+       {
+        "text": "† Ich bin Ihr Richter, ob Sie wollen oder nicht."
+       },
+       {
+        "text": "† Gut, dann sehe ich nichts mehr."
+       }
+      ]
+     },
+     {
+      "einwand": "Ich bin im Recht, ich übe Gerechtigkeit! Ich bin unterdrückt, und hier ist der Unterdrücker! Durch ihn habe ich alles verloren: Vaterland, Frau, Kinder, Vater, Mutter. Schweigen Sie!",
+      "bedenkzeit": 15,
+      "karten": [
+       {
+        "text": "Schweigen",
+        "richtig": true,
+        "stumm": "(Arronax schweigt.)"
+       },
+       {
+        "text": "† Dann rächen Sie sich eben."
+       },
+       {
+        "text": "† Das gibt Ihnen kein Recht, verstehen Sie?"
+       }
+      ]
+     }
+    ],
+    "tipps": [
+     "† Arronax fragt, bittet, fragt nach dem Schiff – und als Nemo „Schweigen Sie!“ ruft, schweigt er."
+    ],
+    "notiz": "Auf der Plattform (Bd. 2, Kap. 21): Nemo: „Gehen Sie hinab samt Ihren Genossen!“ Arronax: „Wollen Sie denn dieses Schiff angreifen?“ Nemo: „Ich werde es in den Grund bohren.“ Arronax: „Tun Sie das nicht!“ Nemo: „Lassen Sie sich nicht einfallen, mein Richter zu sein … Gehen Sie.“ Arronax: „Was ist es für ein Schiff?“ Um vier Uhr nachmittags: Nemo: „Ich bin im Recht, ich übe Gerechtigkeit! … Schweigen Sie!“ Arronax schweigt."
+   }
+  ],
+  "aufloesung": "„Wir wollen fliehen“, sagt Arronax zu den Freunden. „Besser mit dem Schiff untergehen, als an einer Rache teilzuhaben, deren Gerechtigkeit man nicht ermessen kann.“ Sie warten die Nacht ab. Am Morgen des 2. Juni legt die Mannschaft das Geländer nieder und zieht die Gehäuse ein. Als die drei zur Treppe wollen, schließt sich die Luke, und der Nautilus taucht. Er trifft das Kriegsschiff unter der Wasserlinie, wo es keinen Panzer hat, und es sinkt mit seiner ganzen Mannschaft. Arronax steht starr vor Entsetzen. Nemo sieht stumm zu. Dann geht er in sein Zimmer. Über den Bildnissen seiner Helden hängt das Bild einer jungen Frau mit zwei kleinen Kindern. Nemo breitet die Arme nach ihnen aus und kniet schluchzend nieder.",
+  "belohnung": {
+   "ep": 200,
+   "perlen": 20,
+   "hinweis": "† Platzhalter"
+  },
+  "logbuch": {
+   "titel": "Hekatombe",
+   "text": "Altgriechisch: ein großes Opfer von hundert Tieren. Das Buch nennt so den Untergang des Kriegsschiffs."
+  },
+  "datei": "k14_l05.json"
+ },
+ {
+  "id": "k14_l06",
+  "kapitel": 14,
+  "kapitelTitel": "Der Vengeur, die Flucht und der Maelstrom",
+  "level": 6,
+  "titel": "Die letzte Fahrt",
+  "buch": "Bd. 2, Kap. 22 (erster Teil)",
+  "bild": "bilder/kap14/k14_06_die-letzte-fahrt.svg",
+  "szene": "Im Nautilus herrschen Dunkel und Schweigen. Arronax empfindet unüberwindliches Grauen: Was immer Nemo von den Menschen erlitten hat, so zu strafen war er nicht befugt. Der Nautilus flieht nach Norden, fünfundzwanzig Meilen in der Stunde, in Nebel hinein. Die Uhren stehen, die Lage wird nicht mehr eingetragen. Vierzehn bis zwanzig Tage, schätzt Arronax. Niemand von der Mannschaft zeigt sich mehr. Eines Morgens beugt sich Ned über ihn: „Wir wollen fliehen! Heute Nacht.“",
+  "sternzeit": null,
+  "schritte": [
+   {
+    "mechanik": "sortieren-c",
+    "aufgabe": "Der Tag der Flucht: Lege jedes Ereignis auf seine Zeit.",
+    "plaetze": [
+     {
+      "id": "g1",
+      "label": "Am Morgen"
+     },
+     {
+      "id": "g2",
+      "label": "Im Lauf des Tages"
+     },
+     {
+      "id": "g3",
+      "label": "6 Uhr"
+     },
+     {
+      "id": "g4",
+      "label": "Halb sieben"
+     },
+     {
+      "id": "g5",
+      "label": "Danach"
+     },
+     {
+      "id": "g6",
+      "label": "Halb zehn"
+     }
+    ],
+    "karten": [
+     {
+      "id": "k1",
+      "platz": "g1",
+      "text": "Ned sieht im Nebel Land, zwanzig Meilen östlich"
+     },
+     {
+      "id": "k2",
+      "platz": "g2",
+      "text": "Ned bringt heimlich Lebensmittel und Wasser ins Boot"
+     },
+     {
+      "id": "k3",
+      "platz": "g3",
+      "text": "Arronax isst ohne Hunger, um bei Kräften zu bleiben"
+     },
+     {
+      "id": "k4",
+      "platz": "g4",
+      "text": "Ned: „Um zehn Uhr ist der Mond noch nicht auf. Kommen Sie zum Boot.“"
+     },
+     {
+      "id": "k5",
+      "platz": "g5",
+      "text": "Eine Stunde im Salon: der letzte Blick auf die Sammlung"
+     },
+     {
+      "id": "k6",
+      "platz": "g6",
+      "text": "Die Orgel beginnt zu spielen"
+     }
+    ],
+    "minZuege": 6,
+    "zuglimitPuffer": 2,
+    "tipps": [
+     "† Morgens sieht Ned Land, tagsüber füllt er das Boot, um sechs das Essen, um halb sieben Neds Plan, dann der Salon, zuletzt die Orgel."
+    ],
+    "notiz": "Der Tag der Flucht (Bd. 2, Kap. 22): Am Morgen sieht Ned im Nebel Land, zwanzig Meilen östlich. Im Lauf des Tages bringt er heimlich Lebensmittel und Wasser ins Boot. Um sechs Uhr isst Arronax ohne Hunger, um bei Kräften zu bleiben. Um halb sieben sagt Ned: „Um zehn Uhr ist der Mond noch nicht auf. Kommen Sie zum Boot.“ Danach geht Arronax eine Stunde in den Salon und wirft den letzten Blick auf die Sammlung. Um halb zehn beginnt die Orgel zu spielen."
+   }
+  ],
+  "aufloesung": "Arronax zieht feste Meerkleidung an und steckt seine Notizen ein wie Kostbarkeiten. Er hört Nemo in seinem Zimmer auf und ab gehen. Noch eine halbe Stunde. Er liegt auf dem Bett und sieht sein ganzes Leben an Bord vor sich, vom Abraham Lincoln bis heute. Nemo erscheint ihm übermenschlich groß. Da klingt die Orgel: eine traurige, klagende Melodie. Und Arronax erschrickt: Nemo ist im Salon, durch den er hindurch muss.",
+  "belohnung": {
+   "ep": 180,
+   "perlen": 18,
+   "hinweis": "† Platzhalter"
+  },
+  "logbuch": {
+   "titel": "Meerkleidung",
+   "text": "Die feste, warme Kleidung aus Byssus und Robbenfell, die Arronax für die Flucht anzieht."
+  },
+  "datei": "k14_l06.json"
+ },
+ {
+  "id": "k14_l07",
+  "kapitel": 14,
+  "kapitelTitel": "Der Vengeur, die Flucht und der Maelstrom",
+  "level": 7,
+  "titel": "Genug!",
+  "buch": "Bd. 2, Kap. 22 (zweiter Teil)",
+  "bild": "bilder/kap14/k14_07_genug.svg",
+  "szene": "Zehn Uhr. Arronax öffnet behutsam seine Tür; sie scheint in den Angeln zu knarren. Er schleicht durch die dunklen Gänge, bleibt bei jedem Schritt stehen.",
+  "sternzeit": null,
+  "schritte": [
+   {
+    "mechanik": "abfolge",
+    "aufgabe": "Der Weg zum Boot: Merke dir Arronax’ Weg in seiner Reihenfolge.",
+    "wort": "Stationen",
+    "bewegungen": [
+     "Die eigene Tür",
+     "Die dunklen Gänge",
+     "Die Ecktür des Salons",
+     "Über den Teppich, fünf Minuten lang",
+     "Die Tür zur Bibliothek",
+     "Die Mitteltreppe hinauf",
+     "Der obere Gang",
+     "Die Öffnung zum Boot"
+    ],
+    "runden": [
+     4,
+     6,
+     8
+    ],
+    "anzeigeMs": 1100,
+    "tipps": [
+     "† Tür, Gänge, Salon, Teppich, Bibliothek, Treppe, oberer Gang, Boot."
+    ],
+    "notiz": "Der Weg zum Boot (Bd. 2, Kap. 22): Arronax öffnet seine eigene Tür, schleicht durch die dunklen Gänge zur Ecktür des Salons, geht fünf Minuten lang über den Teppich zur Tür der Bibliothek, dann die Mitteltreppe hinauf und den oberen Gang entlang zur Öffnung, durch die man ins Boot steigt."
+   }
+  ],
+  "aufloesung": "Der Salon liegt in tiefem Dunkel, die Orgel klingt schwach. Nemo sieht ihn nicht. Arronax ist schon an der Tür zur Bibliothek, da hält ihn ein Seufzer fest. Nemo steht auf, kommt mit gekreuzten Armen auf ihn zu, schweigend, wie ein Gespenst. Er schluchzt, und Arronax hört die letzten Worte aus seinem Mund: „Allmächtiger Gott! Genug! Genug!“ War es Reue? Arronax eilt hinaus und steigt durch die Öffnung ins Boot. „Fort! Fort!“",
+  "belohnung": {
+   "ep": 200,
+   "perlen": 20,
+   "hinweis": "† Platzhalter"
+  },
+  "logbuch": {
+   "titel": "Nemos letzte Worte",
+   "text": "„Allmächtiger Gott! Genug! Genug!“ Ob es Gewissensbisse waren, lässt das Buch offen."
+  },
+  "datei": "k14_l07.json"
+ },
+ {
+  "id": "k14_l08",
+  "kapitel": 14,
+  "kapitelTitel": "Der Vengeur, die Flucht und der Maelstrom",
+  "level": 8,
+  "titel": "Der Maelstrom",
+  "buch": "Bd. 2, Kap. 22 (Schluss) und Kap. 23",
+  "bild": "bilder/kap14/k14_08_der-maelstrom.svg",
+  "szene": "Die Öffnung im Rumpf wird geschlossen und zugeschraubt, ebenso die des Bootes. Ned beginnt die Schrauben zu lösen, die das Boot noch am Nautilus halten. Da drinnen Stimmen, lebhafter Wortwechsel. Hat man die Flucht bemerkt? Ein Wort, zwanzigmal wiederholt: „Maelstrom! Maelstrom!“",
+  "sternzeit": 60,
+  "schritte": [
+   {
+    "mechanik": "sortieren-c",
+    "aufgabe": "Losmachen: Ordne, was in der Nacht geschieht. Eine Karte stimmt nicht.",
+    "plaetze": [
+     {
+      "id": "g1",
+      "label": "1."
+     },
+     {
+      "id": "g2",
+      "label": "2."
+     },
+     {
+      "id": "g3",
+      "label": "3."
+     },
+     {
+      "id": "g4",
+      "label": "4."
+     },
+     {
+      "id": "g5",
+      "label": "5."
+     },
+     {
+      "id": "g6",
+      "label": "Schluss"
+     }
+    ],
+    "karten": [
+     {
+      "id": "k1",
+      "platz": "g1",
+      "text": "Die Öffnung im Rumpf wird zugeschraubt"
+     },
+     {
+      "id": "k2",
+      "platz": "g2",
+      "text": "Die Öffnung des Bootes wird zugeschraubt"
+     },
+     {
+      "id": "k3",
+      "platz": "g3",
+      "text": "Ned löst die Schrauben am Nautilus"
+     },
+     {
+      "id": "k4",
+      "platz": "g4",
+      "text": "Drinnen ruft es: „Maelstrom!“"
+     },
+     {
+      "id": "k5",
+      "platz": "g5",
+      "text": "Ned will die Schrauben wieder festmachen"
+     },
+     {
+      "id": "k6",
+      "platz": "g6",
+      "text": "Es kracht: Das Boot wird in den Strudel geschleudert"
+     },
+     {
+      "id": "s1",
+      "platz": null,
+      "text": "Sie rudern ruhig an Land"
+     }
+    ],
+    "minZuege": 6,
+    "zuglimitPuffer": 2,
+    "tipps": [
+     "† Erst beide Öffnungen schließen, dann losschrauben; der Ruf „Maelstrom!“ ändert alles."
+    ],
+    "notiz": "Die Nacht (Bd. 2, Kap. 22 und 23): Im Boot wird die Öffnung im Rumpf zugeschraubt, dann die des Bootes. Ned löst die Schrauben, die das Boot am Nautilus halten. Drinnen ruft es: „Maelstrom!“ Ned will die Schrauben wieder festmachen. Da kracht es: Das Boot wird in den Strudel geschleudert. Der Sog des Maelstroms reicht fünfzehn Kilometer weit.\n\nArronax erwacht in einer Fischerhütte auf den Lofoten, Ned und Conseil gesund bei ihm. Er war zehn Monate unter dem Meer und hat zwanzigtausend Meilen zurückgelegt. Wie das Boot dem Strudel entkam, weiß er nicht. Ob der Nautilus den Maelstrom überstand, weiß er nicht. Nemos wahren Namen erfährt er nie."
+   },
+   {
+    "mechanik": "zahlenrad",
+    "ohneZeit": true,
+    "aufgabe": "Der Sog",
+    "frage": "Der Sog des Maelstroms reicht fünfzehn Kilometer weit. Wie viele Meter sind das?",
+    "vorText": "15 × 1000 =",
+    "nachText": "Meter",
+    "loesung": 15000,
+    "stellen": 5,
+    "tipps": [
+     "Ein Kilometer hat tausend Meter."
+    ]
+   },
+   {
+    "mechanik": "sortieren-a",
+    "aufgabe": "Weiß Arronax es – oder nicht? Wische jede Karte – oder tippe das Fach an.",
+    "tempo": 2,
+    "faecher": [
+     {
+      "id": "ja",
+      "name": "Weiß er",
+      "symbol": "✔",
+      "richtung": "links"
+     },
+     {
+      "id": "nein",
+      "name": "Weiß er nicht",
+      "symbol": "?",
+      "richtung": "rechts"
+     }
+    ],
+    "karten": [
+     {
+      "text": "Er ist mit Ned und Conseil gerettet",
+      "fach": "ja"
+     },
+     {
+      "text": "Er war zehn Monate unter dem Meer",
+      "fach": "ja"
+     },
+     {
+      "text": "Er hat zwanzigtausend Meilen zurückgelegt",
+      "fach": "ja"
+     },
+     {
+      "text": "Wie das Boot dem Strudel entkam",
+      "fach": "nein"
+     },
+     {
+      "text": "Ob der Nautilus den Maelstrom überstand",
+      "fach": "nein"
+     },
+     {
+      "text": "Nemos wahren Namen",
+      "fach": "nein"
+     }
+    ],
+    "tipps": [
+     "† Was er selbst erlebt hat, weiß er. Wie die Rettung geschah und was aus Nemo wurde, bleibt offen."
+    ]
+   }
+  ],
+  "aufloesung": "Arronax’ Kopf schlägt gegen einen Eisenrahmen, und er verliert die Besinnung. Als er erwacht, liegt er in einer Fischerhütte auf den Lofoten, Ned und Conseil gesund an seiner Seite. Sie umarmen sich. Hier schreibt er die Geschichte auf: zehn Monate, zwanzigtausend Meilen unter dem Meer. Was ist aus dem Nautilus geworden? Arronax hofft, dass er dem Strudel widerstand, dass der Hass in Nemo sich beschwichtigt und der Gelehrte die friedliche Erforschung des Meeres fortsetzt. „Wer hat je die Tiefen des Abgrunds zu erforschen vermocht?“ Zwei Männer können darauf antworten: Kapitän Nemo – und Arronax.",
+  "belohnung": {
+   "ep": 500,
+   "perlen": 50,
+   "hinweis": "† Platzhalter",
+   "titel": "Zwanzigtausend Meilen"
+  },
+  "logbuch": {
+   "titel": "Maelstrom",
+   "text": "Gefährlicher Gezeitenstrudel vor der norwegischen Küste bei den Lofoten. Im Buch reißt er Schiffe, Wale und Eisbären mit."
+  },
+  "datei": "k14_l08.json"
  }
 ];

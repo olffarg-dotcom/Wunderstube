@@ -1,0 +1,104 @@
+{
+ "id": "k14_l05",
+ "kapitel": 14,
+ "kapitelTitel": "Der Vengeur, die Flucht und der Maelstrom",
+ "level": 5,
+ "titel": "Gehen Sie hinab!",
+ "buch": "Bd. 2, Kap. 21 (Schluss)",
+ "bild": "bilder/kap14/k14_05_gehen-sie-hinab.svg",
+ "szene": "Nemo zuckt die Achseln, als eine Kugel vom Rumpf abprallt. Fünfzehn seiner Männer umgeben ihn. Arronax versucht, ihn aufzuhalten.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "ueberzeugen",
+   "aufgabe": "Arronax versucht, Nemo aufzuhalten. Antwortkarte antippen oder nach oben wischen.",
+   "gegenueber": "Kapitän Nemo",
+   "anzeige": "Arronax’ Mut†",
+   "stufen": [
+    "erschrocken†",
+    "gefasst†",
+    "standhaft†"
+   ],
+   "festeHaltung": "Kapitän Nemo: unerbittlich",
+   "reaktion": "Nemo wendet sich ab.†",
+   "runden": [
+    {
+     "einwand": "Gehen Sie hinab samt Ihren Genossen!",
+     "karten": [
+      {
+       "text": "Wollen Sie denn dieses Schiff angreifen?",
+       "richtig": true
+      },
+      {
+       "text": "† Gern, Kapitän, wir gehen sofort."
+      },
+      {
+       "text": "† Wir bleiben hier und geben Zeichen."
+      }
+     ]
+    },
+    {
+     "einwand": "Ich werde es in den Grund bohren.",
+     "karten": [
+      {
+       "text": "Tun Sie das nicht!",
+       "richtig": true
+      },
+      {
+       "text": "† Dann helfen wir Ihnen dabei."
+      },
+      {
+       "text": "† Es wird Ihnen nicht gelingen."
+      }
+     ]
+    },
+    {
+     "einwand": "Lassen Sie sich nicht einfallen, mein Richter zu sein. Der Zufall hat Sie sehen lassen, was Sie nicht sehen durften. Gehen Sie.",
+     "karten": [
+      {
+       "text": "Was ist es für ein Schiff?",
+       "richtig": true
+      },
+      {
+       "text": "† Ich bin Ihr Richter, ob Sie wollen oder nicht."
+      },
+      {
+       "text": "† Gut, dann sehe ich nichts mehr."
+      }
+     ]
+    },
+    {
+     "einwand": "Ich bin im Recht, ich übe Gerechtigkeit! Ich bin unterdrückt, und hier ist der Unterdrücker! Durch ihn habe ich alles verloren: Vaterland, Frau, Kinder, Vater, Mutter. Schweigen Sie!",
+     "bedenkzeit": 15,
+     "karten": [
+      {
+       "text": "Schweigen",
+       "richtig": true,
+       "stumm": "(Arronax schweigt.)"
+      },
+      {
+       "text": "† Dann rächen Sie sich eben."
+      },
+      {
+       "text": "† Das gibt Ihnen kein Recht, verstehen Sie?"
+      }
+     ]
+    }
+   ],
+   "tipps": [
+    "† Arronax fragt, bittet, fragt nach dem Schiff – und als Nemo „Schweigen Sie!“ ruft, schweigt er."
+   ],
+   "notiz": "Auf der Plattform (Bd. 2, Kap. 21): Nemo: „Gehen Sie hinab samt Ihren Genossen!“ Arronax: „Wollen Sie denn dieses Schiff angreifen?“ Nemo: „Ich werde es in den Grund bohren.“ Arronax: „Tun Sie das nicht!“ Nemo: „Lassen Sie sich nicht einfallen, mein Richter zu sein … Gehen Sie.“ Arronax: „Was ist es für ein Schiff?“ Um vier Uhr nachmittags: Nemo: „Ich bin im Recht, ich übe Gerechtigkeit! … Schweigen Sie!“ Arronax schweigt."
+  }
+ ],
+ "aufloesung": "„Wir wollen fliehen“, sagt Arronax zu den Freunden. „Besser mit dem Schiff untergehen, als an einer Rache teilzuhaben, deren Gerechtigkeit man nicht ermessen kann.“ Sie warten die Nacht ab. Am Morgen des 2. Juni legt die Mannschaft das Geländer nieder und zieht die Gehäuse ein. Als die drei zur Treppe wollen, schließt sich die Luke, und der Nautilus taucht. Er trifft das Kriegsschiff unter der Wasserlinie, wo es keinen Panzer hat, und es sinkt mit seiner ganzen Mannschaft. Arronax steht starr vor Entsetzen. Nemo sieht stumm zu. Dann geht er in sein Zimmer. Über den Bildnissen seiner Helden hängt das Bild einer jungen Frau mit zwei kleinen Kindern. Nemo breitet die Arme nach ihnen aus und kniet schluchzend nieder.",
+ "belohnung": {
+  "ep": 200,
+  "perlen": 20,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Hekatombe",
+  "text": "Altgriechisch: ein großes Opfer von hundert Tieren. Das Buch nennt so den Untergang des Kriegsschiffs."
+ }
+}

@@ -1,0 +1,158 @@
+{
+ "id": "k14_l08",
+ "kapitel": 14,
+ "kapitelTitel": "Der Vengeur, die Flucht und der Maelstrom",
+ "level": 8,
+ "titel": "Der Maelstrom",
+ "buch": "Bd. 2, Kap. 22 (Schluss) und Kap. 23",
+ "bild": "bilder/kap14/k14_08_der-maelstrom.svg",
+ "szene": "Die Öffnung im Rumpf wird geschlossen und zugeschraubt, ebenso die des Bootes. Ned beginnt die Schrauben zu lösen, die das Boot noch am Nautilus halten. Da drinnen Stimmen, lebhafter Wortwechsel. Hat man die Flucht bemerkt? Ein Wort, zwanzigmal wiederholt: „Maelstrom! Maelstrom!“",
+ "sternzeit": 60,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Losmachen: Ordne, was in der Nacht geschieht. Eine Karte stimmt nicht.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "Schluss"
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Die Öffnung im Rumpf wird zugeschraubt"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Die Öffnung des Bootes wird zugeschraubt"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Ned löst die Schrauben am Nautilus"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Drinnen ruft es: „Maelstrom!“"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Ned will die Schrauben wieder festmachen"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Es kracht: Das Boot wird in den Strudel geschleudert"
+    },
+    {
+     "id": "s1",
+     "platz": null,
+     "text": "Sie rudern ruhig an Land"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Erst beide Öffnungen schließen, dann losschrauben; der Ruf „Maelstrom!“ ändert alles."
+   ],
+   "notiz": "Die Nacht (Bd. 2, Kap. 22 und 23): Im Boot wird die Öffnung im Rumpf zugeschraubt, dann die des Bootes. Ned löst die Schrauben, die das Boot am Nautilus halten. Drinnen ruft es: „Maelstrom!“ Ned will die Schrauben wieder festmachen. Da kracht es: Das Boot wird in den Strudel geschleudert. Der Sog des Maelstroms reicht fünfzehn Kilometer weit.\n\nArronax erwacht in einer Fischerhütte auf den Lofoten, Ned und Conseil gesund bei ihm. Er war zehn Monate unter dem Meer und hat zwanzigtausend Meilen zurückgelegt. Wie das Boot dem Strudel entkam, weiß er nicht. Ob der Nautilus den Maelstrom überstand, weiß er nicht. Nemos wahren Namen erfährt er nie."
+  },
+  {
+   "mechanik": "zahlenrad",
+   "ohneZeit": true,
+   "aufgabe": "Der Sog",
+   "frage": "Der Sog des Maelstroms reicht fünfzehn Kilometer weit. Wie viele Meter sind das?",
+   "vorText": "15 × 1000 =",
+   "nachText": "Meter",
+   "loesung": 15000,
+   "stellen": 5,
+   "tipps": [
+    "Ein Kilometer hat tausend Meter."
+   ]
+  },
+  {
+   "mechanik": "sortieren-a",
+   "aufgabe": "Weiß Arronax es – oder nicht? Wische jede Karte – oder tippe das Fach an.",
+   "tempo": 2,
+   "faecher": [
+    {
+     "id": "ja",
+     "name": "Weiß er",
+     "symbol": "✔",
+     "richtung": "links"
+    },
+    {
+     "id": "nein",
+     "name": "Weiß er nicht",
+     "symbol": "?",
+     "richtung": "rechts"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Er ist mit Ned und Conseil gerettet",
+     "fach": "ja"
+    },
+    {
+     "text": "Er war zehn Monate unter dem Meer",
+     "fach": "ja"
+    },
+    {
+     "text": "Er hat zwanzigtausend Meilen zurückgelegt",
+     "fach": "ja"
+    },
+    {
+     "text": "Wie das Boot dem Strudel entkam",
+     "fach": "nein"
+    },
+    {
+     "text": "Ob der Nautilus den Maelstrom überstand",
+     "fach": "nein"
+    },
+    {
+     "text": "Nemos wahren Namen",
+     "fach": "nein"
+    }
+   ],
+   "tipps": [
+    "† Was er selbst erlebt hat, weiß er. Wie die Rettung geschah und was aus Nemo wurde, bleibt offen."
+   ]
+  }
+ ],
+ "aufloesung": "Arronax’ Kopf schlägt gegen einen Eisenrahmen, und er verliert die Besinnung. Als er erwacht, liegt er in einer Fischerhütte auf den Lofoten, Ned und Conseil gesund an seiner Seite. Sie umarmen sich. Hier schreibt er die Geschichte auf: zehn Monate, zwanzigtausend Meilen unter dem Meer. Was ist aus dem Nautilus geworden? Arronax hofft, dass er dem Strudel widerstand, dass der Hass in Nemo sich beschwichtigt und der Gelehrte die friedliche Erforschung des Meeres fortsetzt. „Wer hat je die Tiefen des Abgrunds zu erforschen vermocht?“ Zwei Männer können darauf antworten: Kapitän Nemo – und Arronax.",
+ "belohnung": {
+  "ep": 500,
+  "perlen": 50,
+  "hinweis": "† Platzhalter",
+  "titel": "Zwanzigtausend Meilen"
+ },
+ "logbuch": {
+  "titel": "Maelstrom",
+  "text": "Gefährlicher Gezeitenstrudel vor der norwegischen Küste bei den Lofoten. Im Buch reißt er Schiffe, Wale und Eisbären mit."
+ }
+}
