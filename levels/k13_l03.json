@@ -1,0 +1,87 @@
+{
+ "id": "k13_l03",
+ "kapitel": 13,
+ "kapitelTitel": "Riesenpolypen und Golfstrom",
+ "level": 3,
+ "titel": "Der Zitterrochen",
+ "buch": "Bd. 2, Kap. 17 (zweiter Teil)",
+ "bild": "bilder/kap13/k13_03_der-zitterrochen.svg",
+ "szene": "Am 11. und 12. April bleibt der Nautilus an der Oberfläche, und das Netz bringt einen reichen Fang. Darunter ein ganz flacher, kreisrunder Rochen von zwanzig Kilogramm, oben weiß, unten rötlich mit blauen Flecken. Er zappelt und will mit einem Satz zurück ins Meer. Da stürzt sich Conseil auf ihn und packt ihn mit beiden Händen. Im nächsten Augenblick liegt er am Boden, halb gelähmt: „Zu Hilfe, mein Herr!“ Arronax und Ned reiben ihn kräftig. Als er wieder zu sich kommt, murmelt er seine Einordnung.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Conseils Einordnung: Lege jede Stufe auf ihren Platz. Eine Karte gehört nicht dazu.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "Klasse"
+    },
+    {
+     "id": "g2",
+     "label": "Ordnung"
+    },
+    {
+     "id": "g3",
+     "label": "Unterordnung"
+    },
+    {
+     "id": "g4",
+     "label": "Familie"
+    },
+    {
+     "id": "g5",
+     "label": "Gattung"
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Knorpelfische"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Knorpelflosser mit festen Kiemen"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Die Phosphoreszierenden"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Rochen"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Zitterfische"
+    },
+    {
+     "id": "s1",
+     "platz": null,
+     "text": "Säugetiere"
+    }
+   ],
+   "minZuege": 5,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Von groß nach klein: Klasse, Ordnung, Unterordnung, Familie, Gattung. Ein Rochen ist kein Säugetier."
+   ],
+   "notiz": "Conseils Einordnung (Bd. 2, Kap. 17): „Klasse der Knorpelfische, Ordnung der Knorpelflosser mit festen Kiemen, Unterordnung der Phosphoreszierenden, Familie der Rochen, Gattung der Zitterfische!“ In der Naturkunde geht die Einteilung von groß nach klein: Klasse, Ordnung, Unterordnung, Familie, Gattung."
+  }
+ ],
+ "aufloesung": "„Ein Zitterfisch hat dich in diesen jämmerlichen Zustand versetzt.“ – „Ich werde mich an diesem Tier rächen“, sagt Conseil. „Und wie?“ – „Ich werde es aufessen.“ Das tut er noch am selben Abend, nur aus Rache; das Tier ist zäh wie Leder. Es war ein Zitterrochen der schlimmsten Art: Sein elektrisches Organ trifft Fische im Wasser auf mehrere Meter.",
+ "belohnung": {
+  "ep": 150,
+  "perlen": 15,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Zitterrochen",
+  "text": "Rochen mit einem elektrischen Organ, das Schläge austeilt. Conseil hat es am eigenen Leib erfahren."
+ }
+}

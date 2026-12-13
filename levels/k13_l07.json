@@ -1,0 +1,153 @@
+{
+ "id": "k13_l07",
+ "kapitel": 13,
+ "kapitelTitel": "Riesenpolypen und Golfstrom",
+ "level": 7,
+ "titel": "Der Golfstrom",
+ "buch": "Bd. 2, Kap. 19 (erster Teil)",
+ "bild": "bilder/kap13/k13_07_der-golfstrom.svg",
+ "szene": "Nemos Schmerz ist unermesslich; er hat den zweiten Gefährten verloren. Zehn Tage treibt der Nautilus ziellos. Erst am 1. Mai fährt er entschlossen nach Norden, in den Golfstrom, den größten Fluss im Meer: mit eigenen Ufern, eigener Wärme, eigenen Fischen. Zu Mittag lädt Arronax Conseil ein, die Hände ins Wasser zu tauchen. Conseil spürt weder Wärme noch Kälte: Das Wasser ist beinahe blutwarm.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Der Weg des Golfstroms nach Maury: Ordne die Stationen. Eine Karte stimmt nicht.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    },
+    {
+     "id": "g7",
+     "label": "Schluss"
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Golf von Gascogne, die Quelle"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Südwärts an der afrikanischen Küste"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "In der heißen Zone erwärmt"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Quer durch den Atlantik zum Kap San Roque"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Teilung: ein Arm ins Antillenmeer"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Aus dem Golf von Mexiko nordwärts bis Neufundland"
+    },
+    {
+     "id": "k7",
+     "platz": "g7",
+     "text": "Teilung unter dem 43. Grad: zu den Azoren und nach Spitzbergen"
+    },
+    {
+     "id": "s1",
+     "platz": null,
+     "text": "Er versiegt im Pazifik"
+    }
+   ],
+   "minZuege": 7,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Ein großer Kreis: von Europa nach Süden, quer hinüber nach Amerika, hinauf nach Norden und zurück."
+   ],
+   "notiz": "Der Golfstrom (Bd. 2, Kap. 19): Nach Maury liegt seine Quelle im Golf von Gascogne. Er fließt südwärts an der afrikanischen Küste, erwärmt sich in der heißen Zone, quert den Atlantik bis Kap San Roque und teilt sich; ein Arm geht ins Antillenmeer. Aus dem Golf von Mexiko zieht er nordwärts bis Neufundland, teilt sich unter dem 43. Grad: Ein Arm kehrt zum Golf von Gascogne und den Azoren zurück, der andere zieht an Island und Norwegen vorbei bis über Spitzbergen.\n\nSein Wasser ist salziger als das Meer ringsum, rein indigoblau statt grün, nachts stark leuchtend, und ragt über das kalte Wasser hinaus. Es ist fast blutwarm."
+  },
+  {
+   "mechanik": "sortieren-a",
+   "aufgabe": "Golfstrom oder umgebendes Meer? Wische jede Eigenschaft – oder tippe das Fach an.",
+   "tempo": 2,
+   "faecher": [
+    {
+     "id": "golf",
+     "name": "Golfstrom",
+     "symbol": "🌊",
+     "richtung": "links"
+    },
+    {
+     "id": "meer",
+     "name": "Umgebendes Meer",
+     "symbol": "〰",
+     "richtung": "rechts"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Rein indigoblau",
+     "fach": "golf"
+    },
+    {
+     "text": "Salziger",
+     "fach": "golf"
+    },
+    {
+     "text": "Nachts stark leuchtend",
+     "fach": "golf"
+    },
+    {
+     "text": "Ragt über das kalte Wasser hinaus",
+     "fach": "golf"
+    },
+    {
+     "text": "Grün",
+     "fach": "meer"
+    },
+    {
+     "text": "Kälter",
+     "fach": "meer"
+    }
+   ],
+   "tipps": [
+    "† Der Golfstrom ist blau, salzig, warm und leuchtet; das Meer ringsum ist grün und kälter."
+   ]
+  }
+ ],
+ "aufloesung": "„Der Golfstrom ist ein großer Wärmeleiter“, sagt Arronax. „Er schmückt die Küsten Europas mit ewigem Grün.“ Am 8. Mai sind sie vor Kap Hatteras. Der Nautilus fährt unstet, die Küste ist voller Dampfer. Doch Gewitter und Wasserhosen machen jede Flucht im Boot unmöglich. Ned hält es kaum noch aus: „Bald sind wir vor Neuschottland, wo der St. Lorenz mündet, mein heimatlicher Fluss. Ich stürze mich lieber ins Meer! Fragen Sie den Kapitän. Heute noch.“",
+ "belohnung": {
+  "ep": 180,
+  "perlen": 18,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Golfstrom",
+  "text": "Warme Meeresströmung im Atlantik: im Mittel dreitausend Fuß tief und sechzig Meilen breit. Sie bringt Wärme bis an die Küsten Europas."
+ }
+}

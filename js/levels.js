@@ -11149,5 +11149,1046 @@ window.LEVELS = [
    "text": "Im Eis haben die beiden Gefährten Arronax ihre letzte Luft gegeben. Arronax vergisst ihnen das nie."
   },
   "datei": "k12_l06.json"
+ },
+ {
+  "id": "k13_l01",
+  "kapitel": 13,
+  "kapitelTitel": "Riesenpolypen und Golfstrom",
+  "level": 1,
+  "titel": "Luft!",
+  "buch": "Bd. 2, Kap. 17 (Anfang)",
+  "bild": "bilder/kap13/k13_01_luft.svg",
+  "szene": "Wie Arronax auf die Plattform kam, weiß er nicht; vielleicht hat Ned ihn hinaufgetragen. Er atmet, die drei trinken die Seeluft in vollen Zügen. „Jetzt braucht mein Herr nicht mehr mit Angst zu atmen“, sagt Conseil, „es ist genug da für jedermann!“ Arronax dankt den beiden. „Es war nur ein Rechenexempel“, wehrt Ned ab. „Ihr Dasein ist mehr wert als das unsrige.“ – „Nein, Ned. Über einen edlen und guten Menschen geht nichts, und das seid ihr!“",
+  "sternzeit": 40,
+  "schritte": [
+   {
+    "mechanik": "sortieren-a",
+    "aufgabe": "Wohin fährt der Nautilus? Wische jede Karte – oder tippe das Fach an.",
+    "tempo": 2,
+    "faecher": [
+     {
+      "id": "nord",
+      "name": "Nach Norden",
+      "symbol": "⬆",
+      "richtung": "links"
+     },
+     {
+      "id": "unklar",
+      "name": "Unklar",
+      "symbol": "?",
+      "richtung": "rechts"
+     }
+    ],
+    "karten": [
+     {
+      "text": "Sie fahren der Sonne zu, und hier steht die Sonne im Norden",
+      "fach": "nord"
+     },
+     {
+      "text": "Der Polarkreis liegt bald hinter ihnen",
+      "fach": "nord"
+     },
+     {
+      "text": "Am 31. März sind sie der Spitze Amerikas gegenüber",
+      "fach": "nord"
+     },
+     {
+      "text": "Der Lieutenant trägt die Lage ein: durch den Atlantik nach Norden",
+      "fach": "nord"
+     },
+     {
+      "text": "Ob es in den Stillen oder den Atlantischen Ozean geht (am ersten Tag)",
+      "fach": "unklar"
+     },
+     {
+      "text": "Wohin der Nautilus am Ende fährt",
+      "fach": "unklar"
+     }
+    ],
+    "tipps": [
+     "† Was Arronax beobachtet, zeigt nach Norden. Was er nicht beantworten kann, bleibt unklar."
+    ],
+    "notiz": "Die Richtung (Bd. 2, Kap. 17): „Fahren wir in guter Richtung?“, fragt Conseil. „Ja, weil wir der Sonne zufahren, und hier ist die Sonne im Norden.“ Ob es in den Stillen oder den Atlantischen Ozean geht, weiß Arronax zuerst nicht. Bald ist der Polarkreis überschritten. Am 31. März um sieben Uhr abends sind sie der Spitze Amerikas gegenüber. Weil der Lieutenant täglich die Lage auf die Karte einträgt, sieht Arronax: Es geht durch den Atlantik nach Norden. Wohin der Nautilus fährt, kann er nicht sagen."
+   }
+  ],
+  "aufloesung": "„Wir sind auf ewig miteinander verbunden“, sagt Arronax gerührt. „Ich werde das missbrauchen“, sagt Ned: „Das Recht, Sie mitzunehmen, wenn ich diesen höllischen Nautilus verlasse.“ Nemo zeigt sich nicht mehr. „Dieser Kapitän ist ein ganzer Mann“, meint Conseil, „wir werden nicht bedauern, ihn gekannt zu haben.“ – „Besonders, wenn wir von ihm fort sind!“",
+  "belohnung": {
+   "ep": 150,
+   "perlen": 15,
+   "hinweis": "† Platzhalter"
+  },
+  "logbuch": {
+   "titel": "Kap Horn",
+   "text": "Die Südspitze Amerikas. Der Nautilus passiert sie am 31. März um sieben Uhr abends."
+  },
+  "datei": "k13_l01.json"
+ },
+ {
+  "id": "k13_l02",
+  "kapitel": 13,
+  "kapitelTitel": "Riesenpolypen und Golfstrom",
+  "level": 2,
+  "titel": "An Südamerika entlang",
+  "buch": "Bd. 2, Kap. 17 (erster Teil)",
+  "bild": "bilder/kap13/k13_02_an-suedamerika-entlang.svg",
+  "szene": "Am 1. April zeigt sich im Westen Feuerland. Ned glaubt den Berg Sarmiento zu sehen: „Ist sein Gipfel von Dünsten frei, gibt es gutes Wetter. Ein natürliches Barometer, das mich nie getäuscht hat.“ Der Gipfel ist klar. Durch die Fenster sieht Arronax Riesentang, bis dreihundert Meter lang, zäh wie Taue. Dann geht es mit äußerster Schnelligkeit nach Norden, an Patagonien vorbei. Nemo meidet die bewohnten Küsten Brasiliens.",
+  "sternzeit": null,
+  "schritte": [
+   {
+    "mechanik": "kurs",
+    "aufgabe": "An Südamerika entlang: Ziehe den Weg des Nautilus vom Kap Horn durch alle Wegpunkte bis zum Amazonas. Land und Inseln versperren den Weg.",
+    "breite": 6,
+    "hoehe": 11,
+    "wegpunkte": [
+     {
+      "x": 1,
+      "y": 10,
+      "name": "Kap Horn (31. März)"
+     },
+     {
+      "x": 2,
+      "y": 9,
+      "name": "Feuerland in Sicht (1. April)"
+     },
+     {
+      "x": 3,
+      "y": 8,
+      "name": "Bei den Falkland-Inseln"
+     },
+     {
+      "x": 2,
+      "y": 6,
+      "name": "Vor dem La Plata, Uruguay gegenüber"
+     },
+     {
+      "x": 4,
+      "y": 5,
+      "name": "Wendekreis des Steinbocks bei Kap Frio"
+     },
+     {
+      "x": 5,
+      "y": 3,
+      "name": "Kap San Roque in Sicht"
+     },
+     {
+      "x": 2,
+      "y": 0,
+      "name": "Mündung des Amazonas (11. April)"
+     }
+    ],
+    "sperren": [
+     {
+      "x": 0,
+      "y": 0,
+      "kurz": "▒",
+      "name": "Südamerika"
+     },
+     {
+      "x": 0,
+      "y": 1,
+      "kurz": "▒",
+      "name": "Südamerika"
+     },
+     {
+      "x": 0,
+      "y": 2,
+      "kurz": "▒",
+      "name": "Südamerika"
+     },
+     {
+      "x": 0,
+      "y": 3,
+      "kurz": "▒",
+      "name": "Südamerika"
+     },
+     {
+      "x": 0,
+      "y": 4,
+      "kurz": "▒",
+      "name": "Südamerika"
+     },
+     {
+      "x": 0,
+      "y": 5,
+      "kurz": "▒",
+      "name": "Südamerika"
+     },
+     {
+      "x": 0,
+      "y": 6,
+      "kurz": "▒",
+      "name": "Südamerika"
+     },
+     {
+      "x": 0,
+      "y": 7,
+      "kurz": "▒",
+      "name": "Südamerika"
+     },
+     {
+      "x": 0,
+      "y": 8,
+      "kurz": "▒",
+      "name": "Südamerika"
+     },
+     {
+      "x": 0,
+      "y": 9,
+      "kurz": "▒",
+      "name": "Südamerika"
+     },
+     {
+      "x": 1,
+      "y": 0,
+      "kurz": "▒",
+      "name": "Südamerika"
+     },
+     {
+      "x": 1,
+      "y": 1,
+      "kurz": "▒",
+      "name": "Südamerika"
+     },
+     {
+      "x": 2,
+      "y": 1,
+      "kurz": "▒",
+      "name": "Südamerika"
+     },
+     {
+      "x": 1,
+      "y": 2,
+      "kurz": "▒",
+      "name": "Südamerika"
+     },
+     {
+      "x": 2,
+      "y": 2,
+      "kurz": "▒",
+      "name": "Südamerika"
+     },
+     {
+      "x": 3,
+      "y": 2,
+      "kurz": "▒",
+      "name": "Südamerika"
+     },
+     {
+      "x": 1,
+      "y": 3,
+      "kurz": "▒",
+      "name": "Südamerika"
+     },
+     {
+      "x": 2,
+      "y": 3,
+      "kurz": "▒",
+      "name": "Südamerika"
+     },
+     {
+      "x": 3,
+      "y": 3,
+      "kurz": "▒",
+      "name": "Südamerika"
+     },
+     {
+      "x": 4,
+      "y": 3,
+      "kurz": "▒",
+      "name": "Südamerika"
+     },
+     {
+      "x": 1,
+      "y": 4,
+      "kurz": "▒",
+      "name": "Südamerika"
+     },
+     {
+      "x": 2,
+      "y": 4,
+      "kurz": "▒",
+      "name": "Südamerika"
+     },
+     {
+      "x": 3,
+      "y": 4,
+      "kurz": "▒",
+      "name": "Südamerika"
+     },
+     {
+      "x": 1,
+      "y": 5,
+      "kurz": "▒",
+      "name": "Südamerika"
+     },
+     {
+      "x": 2,
+      "y": 5,
+      "kurz": "▒",
+      "name": "Südamerika"
+     },
+     {
+      "x": 1,
+      "y": 6,
+      "kurz": "▒",
+      "name": "Südamerika"
+     },
+     {
+      "x": 1,
+      "y": 7,
+      "kurz": "▒",
+      "name": "Südamerika"
+     },
+     {
+      "x": 1,
+      "y": 8,
+      "kurz": "▒",
+      "name": "Südamerika"
+     },
+     {
+      "x": 4,
+      "y": 8,
+      "kurz": "✳",
+      "name": "Falkland-Inseln"
+     },
+     {
+      "x": 4,
+      "y": 9,
+      "kurz": "✳",
+      "name": "Falkland-Inseln"
+     }
+    ],
+    "zuglimitPuffer": 4,
+    "rasterHinweis": "Links Südamerika. Kap San Roque ist die östlichste Spitze.",
+    "tipps": [
+     "† Um die Falklands außen herum, dann nah an der Küste nach Norden und um Kap San Roque herum."
+    ],
+    "minZuege": 19,
+    "notiz": "Die Route (Bd. 2, Kap. 17): 31. März Kap Horn. 1. April Feuerland im Westen in Sicht. Gegen Abend die Falkland-Inseln. Bis 3. April an Patagonien entlang, über die Untiefe des La Plata; am 4. April Uruguay gegenüber. Dann der Wendekreis des Steinbocks bei Kap Frio. Am Abend Kap San Roque, die östlichste Spitze Südamerikas, in Sicht. Am 11. April die Mündung des Amazonas."
+   }
+  ],
+  "aufloesung": "Am 11. April taucht der Nautilus vor der Mündung des Amazonas auf; das Meer verliert hier auf Meilen seinen Salzgehalt. Zwanzig Meilen westlich liegt das französische Cayenne, eine leichte Zuflucht. Aber Wind und Wellen sind zu stark für ein Boot. Ned sieht es selbst ein und sagt kein Wort.",
+  "belohnung": {
+   "ep": 180,
+   "perlen": 18,
+   "hinweis": "† Platzhalter"
+  },
+  "logbuch": {
+   "titel": "Falkland-Inseln",
+   "text": "Inselgruppe vor Südamerika; sie gehört den Engländern und hieß früher, als sie französisch war, Malouinen."
+  },
+  "datei": "k13_l02.json"
+ },
+ {
+  "id": "k13_l03",
+  "kapitel": 13,
+  "kapitelTitel": "Riesenpolypen und Golfstrom",
+  "level": 3,
+  "titel": "Der Zitterrochen",
+  "buch": "Bd. 2, Kap. 17 (zweiter Teil)",
+  "bild": "bilder/kap13/k13_03_der-zitterrochen.svg",
+  "szene": "Am 11. und 12. April bleibt der Nautilus an der Oberfläche, und das Netz bringt einen reichen Fang. Darunter ein ganz flacher, kreisrunder Rochen von zwanzig Kilogramm, oben weiß, unten rötlich mit blauen Flecken. Er zappelt und will mit einem Satz zurück ins Meer. Da stürzt sich Conseil auf ihn und packt ihn mit beiden Händen. Im nächsten Augenblick liegt er am Boden, halb gelähmt: „Zu Hilfe, mein Herr!“ Arronax und Ned reiben ihn kräftig. Als er wieder zu sich kommt, murmelt er seine Einordnung.",
+  "sternzeit": null,
+  "schritte": [
+   {
+    "mechanik": "sortieren-c",
+    "aufgabe": "Conseils Einordnung: Lege jede Stufe auf ihren Platz. Eine Karte gehört nicht dazu.",
+    "plaetze": [
+     {
+      "id": "g1",
+      "label": "Klasse"
+     },
+     {
+      "id": "g2",
+      "label": "Ordnung"
+     },
+     {
+      "id": "g3",
+      "label": "Unterordnung"
+     },
+     {
+      "id": "g4",
+      "label": "Familie"
+     },
+     {
+      "id": "g5",
+      "label": "Gattung"
+     }
+    ],
+    "karten": [
+     {
+      "id": "k1",
+      "platz": "g1",
+      "text": "Knorpelfische"
+     },
+     {
+      "id": "k2",
+      "platz": "g2",
+      "text": "Knorpelflosser mit festen Kiemen"
+     },
+     {
+      "id": "k3",
+      "platz": "g3",
+      "text": "Die Phosphoreszierenden"
+     },
+     {
+      "id": "k4",
+      "platz": "g4",
+      "text": "Rochen"
+     },
+     {
+      "id": "k5",
+      "platz": "g5",
+      "text": "Zitterfische"
+     },
+     {
+      "id": "s1",
+      "platz": null,
+      "text": "Säugetiere"
+     }
+    ],
+    "minZuege": 5,
+    "zuglimitPuffer": 2,
+    "tipps": [
+     "† Von groß nach klein: Klasse, Ordnung, Unterordnung, Familie, Gattung. Ein Rochen ist kein Säugetier."
+    ],
+    "notiz": "Conseils Einordnung (Bd. 2, Kap. 17): „Klasse der Knorpelfische, Ordnung der Knorpelflosser mit festen Kiemen, Unterordnung der Phosphoreszierenden, Familie der Rochen, Gattung der Zitterfische!“ In der Naturkunde geht die Einteilung von groß nach klein: Klasse, Ordnung, Unterordnung, Familie, Gattung."
+   }
+  ],
+  "aufloesung": "„Ein Zitterfisch hat dich in diesen jämmerlichen Zustand versetzt.“ – „Ich werde mich an diesem Tier rächen“, sagt Conseil. „Und wie?“ – „Ich werde es aufessen.“ Das tut er noch am selben Abend, nur aus Rache; das Tier ist zäh wie Leder. Es war ein Zitterrochen der schlimmsten Art: Sein elektrisches Organ trifft Fische im Wasser auf mehrere Meter.",
+  "belohnung": {
+   "ep": 150,
+   "perlen": 15,
+   "hinweis": "† Platzhalter"
+  },
+  "logbuch": {
+   "titel": "Zitterrochen",
+   "text": "Rochen mit einem elektrischen Organ, das Schläge austeilt. Conseil hat es am eigenen Leib erfahren."
+  },
+  "datei": "k13_l03.json"
+ },
+ {
+  "id": "k13_l04",
+  "kapitel": 13,
+  "kapitelTitel": "Riesenpolypen und Golfstrom",
+  "level": 4,
+  "titel": "Die Seekühe",
+  "buch": "Bd. 2, Kap. 17 (Schluss)",
+  "bild": "bilder/kap13/k13_04_die-seekuehe.svg",
+  "szene": "Am 12. April kommt der Nautilus an der Mündung des Maroni vorbei. Dort leben Trupps von Seekühen, Manati, sechs bis sieben Meter groß und an die viertausend Kilogramm schwer: schöne, friedliche, harmlose Tiere, wie der Dugong aus der Ordnung der Sirenen. Arronax erklärt den Freunden, welche wichtige Rolle die Natur ihnen gegeben hat.",
+  "sternzeit": null,
+  "schritte": [
+   {
+    "mechanik": "sortieren-c",
+    "aufgabe": "Was die Seekühe leisten: Lege Arronax’ Kette in die richtige Reihenfolge. Eine Karte stimmt nicht.",
+    "plaetze": [
+     {
+      "id": "g1",
+      "label": "1."
+     },
+     {
+      "id": "g2",
+      "label": "2."
+     },
+     {
+      "id": "g3",
+      "label": "3."
+     },
+     {
+      "id": "g4",
+      "label": "4."
+     },
+     {
+      "id": "g5",
+      "label": "Schluss"
+     }
+    ],
+    "karten": [
+     {
+      "id": "k1",
+      "platz": "g1",
+      "text": "Die Manati weiden die Wiesen unter dem Meer ab"
+     },
+     {
+      "id": "k2",
+      "platz": "g2",
+      "text": "Die Menschen vernichten diese nützlichen Tiere fast ganz"
+     },
+     {
+      "id": "k3",
+      "platz": "g3",
+      "text": "Die Gewächse werden nicht mehr abgeweidet und verfaulen"
+     },
+     {
+      "id": "k4",
+      "platz": "g4",
+      "text": "Die verfaulten Gewächse verpesten die Luft"
+     },
+     {
+      "id": "k5",
+      "platz": "g5",
+      "text": "Das gelbe Fieber verödet die herrlichen Küsten"
+     },
+     {
+      "id": "s1",
+      "platz": null,
+      "text": "Die Manati fressen die Fische weg"
+     }
+    ],
+    "minZuege": 5,
+    "zuglimitPuffer": 2,
+    "tipps": [
+     "† Erst ihre Aufgabe, dann ihr Verschwinden und was daraus folgt. Manati fressen Pflanzen."
+    ],
+    "notiz": "Arronax über die Manati (Bd. 2, Kap. 17): Die Natur hat ihnen die Aufgabe gegeben, wie die Robben die Wiesen unter dem Meer abzuweiden. Seit die Menschen diese nützlichen Tiere fast ganz vernichtet haben, verfaulen die Gewächse, verpesten die Luft und erzeugen das gelbe Fieber, das die herrlichen Gegenden verödet. Manati sind Pflanzenfresser."
+   }
+  ],
+  "aufloesung": "„Und nach Toussenel wird es noch schlimmer, wenn erst die Wale und Robben vertilgt sind“, sagt Arronax. „Dann füllen sich die Meere mit Polypen, Quallen und Kalmaren, weil es die großen Mägen nicht mehr gibt, die das Meer abschäumen.“ Die Mannschaft füllt trotzdem ihre Vorratskammer mit Fleisch und fängt Schildkröten mit Schiffshaltern an der Leine. Dann verlässt der Nautilus den Amazonas.",
+  "belohnung": {
+   "ep": 150,
+   "perlen": 15,
+   "hinweis": "† Platzhalter"
+  },
+  "logbuch": {
+   "titel": "Manati",
+   "text": "Seekuh der warmen amerikanischen Küsten, wie der Dugong ein Pflanzenfresser aus der Ordnung der Sirenen."
+  },
+  "datei": "k13_l04.json"
+ },
+ {
+  "id": "k13_l05",
+  "kapitel": 13,
+  "kapitelTitel": "Riesenpolypen und Golfstrom",
+  "level": 5,
+  "titel": "Kraken",
+  "buch": "Bd. 2, Kap. 18 (erster Teil)",
+  "bild": "bilder/kap13/k13_05_kraken.svg",
+  "szene": "Nemo meidet den Golf von Mexiko und die Antillen. Ned hatte dort auf eine Flucht gehofft; seit sechs Monaten sind sie gefangen. Am 20. April, bei den Lucayischen Inseln, ragen steile Felswände mit schwarzen Löchern und Riesentang auf. Ned bemerkt ein Wimmeln im Tang. „Polypenhöhlen“, sagt Arronax. „Kraken!“, ruft Conseil. „Niemand überzeugt mich, dass es solche Tiere gibt“, sagt Ned. Conseil: „Ich habe mit eigenen Augen gesehen, wie ein Polyp ein Schiff hinabzog.“ – „Wo denn?“ – „In St. Malo.“ – „Im Hafen?“ – „Nein, in einer Kirche. Auf einem Gemälde.“",
+  "sternzeit": 40,
+  "schritte": [
+   {
+    "mechanik": "sortieren-a",
+    "aufgabe": "Legende oder Tatsache? Wische jede Karte – oder tippe das Fach an.",
+    "tempo": 2,
+    "faecher": [
+     {
+      "id": "legende",
+      "name": "Legende",
+      "symbol": "📜",
+      "richtung": "links"
+     },
+     {
+      "id": "tatsache",
+      "name": "Tatsache",
+      "symbol": "✔",
+      "richtung": "rechts"
+     }
+    ],
+    "karten": [
+     {
+      "text": "Ein Polyp zieht ein großes Schiff in die Tiefe",
+      "fach": "legende"
+     },
+     {
+      "text": "Kraken so groß wie Wale",
+      "fach": "legende"
+     },
+     {
+      "text": "Fischer sehen oft fast zwei Meter lange Polypen",
+      "fach": "tatsache"
+     },
+     {
+      "text": "Die Museen in Triest und Montpellier haben zwei Meter große Polypen",
+      "fach": "tatsache"
+     },
+     {
+      "text": "1861 sieht die Mannschaft der „Alecton“ einen riesigen Kalmar",
+      "fach": "tatsache"
+     }
+    ],
+    "tipps": [
+     "† Das Kirchenbild und Wal-große Kraken sind Legende. Was Fischer, Museen und die Alecton gesehen haben, ist Tatsache."
+    ],
+    "notiz": "Polypen (Bd. 2, Kap. 18): Arronax: Das Gemälde in St. Malo, auf dem ein Polyp ein Schiff hinabzieht, stammt aus einer Legende. Riesige Polypen und Kalmare gibt es, doch sind sie nicht so groß wie Wale. Fischer sehen oft welche von fast zwei Metern; die Museen in Triest und Montpellier haben zwei Meter große. 1861 sah die Mannschaft der „Alecton“ bei Teneriffa einen riesigen Kalmar. Seither, sagt Arronax später, sind sieben Jahre vergangen."
+   },
+   {
+    "mechanik": "zahlenrad",
+    "ohneZeit": true,
+    "aufgabe": "Ist der Kalmar vor dem Fenster der von der Alecton?",
+    "frage": "Die Alecton begegnete ihm 1861; seitdem sind sieben Jahre vergangen. Welches Jahr ist jetzt?",
+    "vorText": "1861 + 7 =",
+    "nachText": "",
+    "loesung": 1868,
+    "stellen": 4,
+    "tipps": [
+     "Zähle sieben Jahre weiter."
+    ]
+   }
+  ],
+  "aufloesung": "„War er nicht etwa sechs Meter lang?“, fragt Conseil, der am Fenster steht. „Hatte er nicht acht Arme, die sich wie Schlangen bewegten? Große, vorstehende Augen? Ein Maul wie ein Papageienschnabel?“ – „Gerade so.“ – „Nun, wenn es meinem Herrn beliebt: Ist das da nicht der Kalmar Bouguer, so ist es doch sein Bruder.“ Ned stürzt ans Fenster.",
+  "belohnung": {
+   "ep": 150,
+   "perlen": 15,
+   "hinweis": "† Platzhalter"
+  },
+  "logbuch": {
+   "titel": "Kalmar Bouguer",
+   "text": "So wollte man den Riesenkalmar nennen, den Kommandant Bouguer von der „Alecton“ 1861 bei Teneriffa sah. Ein Teil seines Schwanzes blieb in der Schlinge der Mannschaft zurück."
+  },
+  "datei": "k13_l05.json"
+ },
+ {
+  "id": "k13_l06",
+  "kapitel": 13,
+  "kapitelTitel": "Riesenpolypen und Golfstrom",
+  "level": 6,
+  "titel": "Der Kalmar",
+  "buch": "Bd. 2, Kap. 18 (Schluss)",
+  "bild": "bilder/kap13/k13_06_der-kalmar.svg",
+  "szene": "Vor dem Fenster bewegt sich ein Kalmar von kolossaler Größe, acht Meter lang. Er schwimmt rückwärts auf den Nautilus zu, mit starrem Blick aus riesigen graugrünen Augen. Seine Arme sitzen am Kopf, daher der Name Kopffüßler. Arronax überwindet seinen Widerwillen, nimmt einen Bleistift und zeichnet ihn ab. Bald zählt er sieben solcher Tiere; sie geleiten den Nautilus und kratzen mit den Schnäbeln am Rumpf.",
+  "sternzeit": 45,
+  "schritte": [
+   {
+    "mechanik": "sortieren-a",
+    "aufgabe": "Stimmt Arronax’ Zeichnung? Wische jede Karte – oder tippe das Fach an.",
+    "tempo": 2,
+    "faecher": [
+     {
+      "id": "ja",
+      "name": "Stimmt",
+      "symbol": "✔",
+      "richtung": "links"
+     },
+     {
+      "id": "nein",
+      "name": "Stimmt nicht",
+      "symbol": "✘",
+      "richtung": "rechts"
+     }
+    ],
+    "karten": [
+     {
+      "text": "Acht Arme am Kopf",
+      "fach": "ja"
+     },
+     {
+      "text": "Graugrüne, sehr große Augen",
+      "fach": "ja"
+     },
+     {
+      "text": "Saugnäpfe an der Innenseite der Arme",
+      "fach": "ja"
+     },
+     {
+      "text": "Ein Schnabel wie ein Papageienschnabel",
+      "fach": "ja"
+     },
+     {
+      "text": "Drei Herzen",
+      "fach": "ja"
+     },
+     {
+      "text": "Die Arme sind kürzer als der Leib",
+      "fach": "nein"
+     },
+     {
+      "text": "Zehn Meter lang",
+      "fach": "nein"
+     }
+    ],
+    "tipps": [
+     "† Die Arme sind doppelt so lang wie der Leib, und der Kalmar misst acht Meter."
+    ],
+    "notiz": "Der Kalmar (Bd. 2, Kap. 18): acht Meter lang, mit riesigen graugrünen Augen. Seine acht Arme sitzen am Kopf und sind doppelt so lang wie der Leib. An ihrer Innenseite sitzen zweihundert Saugnäpfe. Sein Maul ist ein horniger Schnabel wie bei einem Papagei. Er hat drei Herzen."
+   },
+   {
+    "mechanik": "zahlenrad",
+    "ohneZeit": true,
+    "aufgabe": "Arronax zählt die Saugnäpfe.",
+    "frage": "Zweihundert Saugnäpfe an acht Armen. Wie viele an jedem Arm, wenn alle gleich viele haben?",
+    "vorText": "200 : 8 =",
+    "nachText": "Saugnäpfe",
+    "loesung": 25,
+    "stellen": 2,
+    "tipps": [
+     "8 × 25 = 200."
+    ]
+   }
+  ],
+  "aufloesung": "Plötzlich steht der Nautilus still: Ein Kalmarschnabel hat sich in der Schraube verklemmt. Nemo kommt mit dem Lieutenant, finster. Die elektrischen Kugeln sind gegen das weiche Fleisch unwirksam; die Mannschaft steigt mit Beilen hinauf, Ned mit seiner Harpune. Der Kampf auf der Plattform dauert eine Viertelstunde. Ein Arm reißt einen Matrosen fort; er ruft auf Französisch um Hilfe, und Arronax erkennt einen Landsmann. Er ist nicht zu retten. Als Ned zu Boden geworfen wird, rettet ihn Nemo. „Diese Revanche war ich mir schuldig.“ Ned verbeugt sich ohne Antwort. Dann steht Nemo allein an der Leuchte und blickt aufs Meer, und Tränen laufen ihm über das Gesicht.",
+  "belohnung": {
+   "ep": 180,
+   "perlen": 18,
+   "hinweis": "† Platzhalter"
+  },
+  "logbuch": {
+   "titel": "Kopffüßler",
+   "text": "Weichtiere wie Kalmar, Krake und Sepia: Ihre Arme sitzen am Kopf. Der Kalmar hat einen hornigen Schnabel und drei Herzen."
+  },
+  "datei": "k13_l06.json"
+ },
+ {
+  "id": "k13_l07",
+  "kapitel": 13,
+  "kapitelTitel": "Riesenpolypen und Golfstrom",
+  "level": 7,
+  "titel": "Der Golfstrom",
+  "buch": "Bd. 2, Kap. 19 (erster Teil)",
+  "bild": "bilder/kap13/k13_07_der-golfstrom.svg",
+  "szene": "Nemos Schmerz ist unermesslich; er hat den zweiten Gefährten verloren. Zehn Tage treibt der Nautilus ziellos. Erst am 1. Mai fährt er entschlossen nach Norden, in den Golfstrom, den größten Fluss im Meer: mit eigenen Ufern, eigener Wärme, eigenen Fischen. Zu Mittag lädt Arronax Conseil ein, die Hände ins Wasser zu tauchen. Conseil spürt weder Wärme noch Kälte: Das Wasser ist beinahe blutwarm.",
+  "sternzeit": null,
+  "schritte": [
+   {
+    "mechanik": "sortieren-c",
+    "aufgabe": "Der Weg des Golfstroms nach Maury: Ordne die Stationen. Eine Karte stimmt nicht.",
+    "plaetze": [
+     {
+      "id": "g1",
+      "label": "1."
+     },
+     {
+      "id": "g2",
+      "label": "2."
+     },
+     {
+      "id": "g3",
+      "label": "3."
+     },
+     {
+      "id": "g4",
+      "label": "4."
+     },
+     {
+      "id": "g5",
+      "label": "5."
+     },
+     {
+      "id": "g6",
+      "label": "6."
+     },
+     {
+      "id": "g7",
+      "label": "Schluss"
+     }
+    ],
+    "karten": [
+     {
+      "id": "k1",
+      "platz": "g1",
+      "text": "Golf von Gascogne, die Quelle"
+     },
+     {
+      "id": "k2",
+      "platz": "g2",
+      "text": "Südwärts an der afrikanischen Küste"
+     },
+     {
+      "id": "k3",
+      "platz": "g3",
+      "text": "In der heißen Zone erwärmt"
+     },
+     {
+      "id": "k4",
+      "platz": "g4",
+      "text": "Quer durch den Atlantik zum Kap San Roque"
+     },
+     {
+      "id": "k5",
+      "platz": "g5",
+      "text": "Teilung: ein Arm ins Antillenmeer"
+     },
+     {
+      "id": "k6",
+      "platz": "g6",
+      "text": "Aus dem Golf von Mexiko nordwärts bis Neufundland"
+     },
+     {
+      "id": "k7",
+      "platz": "g7",
+      "text": "Teilung unter dem 43. Grad: zu den Azoren und nach Spitzbergen"
+     },
+     {
+      "id": "s1",
+      "platz": null,
+      "text": "Er versiegt im Pazifik"
+     }
+    ],
+    "minZuege": 7,
+    "zuglimitPuffer": 2,
+    "tipps": [
+     "† Ein großer Kreis: von Europa nach Süden, quer hinüber nach Amerika, hinauf nach Norden und zurück."
+    ],
+    "notiz": "Der Golfstrom (Bd. 2, Kap. 19): Nach Maury liegt seine Quelle im Golf von Gascogne. Er fließt südwärts an der afrikanischen Küste, erwärmt sich in der heißen Zone, quert den Atlantik bis Kap San Roque und teilt sich; ein Arm geht ins Antillenmeer. Aus dem Golf von Mexiko zieht er nordwärts bis Neufundland, teilt sich unter dem 43. Grad: Ein Arm kehrt zum Golf von Gascogne und den Azoren zurück, der andere zieht an Island und Norwegen vorbei bis über Spitzbergen.\n\nSein Wasser ist salziger als das Meer ringsum, rein indigoblau statt grün, nachts stark leuchtend, und ragt über das kalte Wasser hinaus. Es ist fast blutwarm."
+   },
+   {
+    "mechanik": "sortieren-a",
+    "aufgabe": "Golfstrom oder umgebendes Meer? Wische jede Eigenschaft – oder tippe das Fach an.",
+    "tempo": 2,
+    "faecher": [
+     {
+      "id": "golf",
+      "name": "Golfstrom",
+      "symbol": "🌊",
+      "richtung": "links"
+     },
+     {
+      "id": "meer",
+      "name": "Umgebendes Meer",
+      "symbol": "〰",
+      "richtung": "rechts"
+     }
+    ],
+    "karten": [
+     {
+      "text": "Rein indigoblau",
+      "fach": "golf"
+     },
+     {
+      "text": "Salziger",
+      "fach": "golf"
+     },
+     {
+      "text": "Nachts stark leuchtend",
+      "fach": "golf"
+     },
+     {
+      "text": "Ragt über das kalte Wasser hinaus",
+      "fach": "golf"
+     },
+     {
+      "text": "Grün",
+      "fach": "meer"
+     },
+     {
+      "text": "Kälter",
+      "fach": "meer"
+     }
+    ],
+    "tipps": [
+     "† Der Golfstrom ist blau, salzig, warm und leuchtet; das Meer ringsum ist grün und kälter."
+    ]
+   }
+  ],
+  "aufloesung": "„Der Golfstrom ist ein großer Wärmeleiter“, sagt Arronax. „Er schmückt die Küsten Europas mit ewigem Grün.“ Am 8. Mai sind sie vor Kap Hatteras. Der Nautilus fährt unstet, die Küste ist voller Dampfer. Doch Gewitter und Wasserhosen machen jede Flucht im Boot unmöglich. Ned hält es kaum noch aus: „Bald sind wir vor Neuschottland, wo der St. Lorenz mündet, mein heimatlicher Fluss. Ich stürze mich lieber ins Meer! Fragen Sie den Kapitän. Heute noch.“",
+  "belohnung": {
+   "ep": 180,
+   "perlen": 18,
+   "hinweis": "† Platzhalter"
+  },
+  "logbuch": {
+   "titel": "Golfstrom",
+   "text": "Warme Meeresströmung im Atlantik: im Mittel dreitausend Fuß tief und sechzig Meilen breit. Sie bringt Wärme bis an die Küsten Europas."
+  },
+  "datei": "k13_l07.json"
+ },
+ {
+  "id": "k13_l08",
+  "kapitel": 13,
+  "kapitelTitel": "Riesenpolypen und Golfstrom",
+  "level": 8,
+  "titel": "Die Frage",
+  "buch": "Bd. 2, Kap. 19 (zweiter Teil)",
+  "bild": "bilder/kap13/k13_08_die-frage.svg",
+  "szene": "Arronax hört Nemo in seinem Zimmer auf und ab gehen. Er klopft, keine Antwort; er klopft noch einmal und tritt ein. Nemo sitzt über seinem Arbeitstisch und fährt auf.",
+  "sternzeit": null,
+  "schritte": [
+   {
+    "mechanik": "ueberzeugen",
+    "aufgabe": "Stelle Nemo die Frage, so wie Arronax es tut. Antwortkarte antippen oder nach oben wischen.",
+    "gegenueber": "Kapitän Nemo",
+    "anzeige": "Arronax’ Entschlossenheit†",
+    "stufen": [
+     "zögernd†",
+     "entschlossen†",
+     "standhaft†"
+    ],
+    "festeHaltung": "Kapitän Nemo: unerbittlich",
+    "reaktion": "Nemo runzelt die Stirn.†",
+    "runden": [
+     {
+      "einwand": "Sie hier! Was wollen Sie von mir? Gönnen Sie mir doch die Freiheit, allein zu sein, die ich Ihnen lasse.",
+      "karten": [
+       {
+        "text": "Ich habe mit Ihnen etwas zu reden, was sich nicht aufschieben lässt.",
+        "richtig": true
+       },
+       {
+        "text": "† Verzeihung, ich komme ein andermal wieder."
+       },
+       {
+        "text": "† Ich wollte nur ein Buch aus der Bibliothek holen."
+       }
+      ]
+     },
+     {
+      "einwand": "Hier ein Manuskript mit meinen Studien über das Meer. In einem unversenkbaren Gerät soll es ins Meer geworfen werden, von dem, der uns alle überlebt.",
+      "karten": [
+       {
+        "text": "Das Mittel scheint mir naiv. Wer weiß, in welche Hände es gerät? Wir sind bereit, es aufzubewahren, wenn Sie uns die Freiheit geben.",
+        "richtig": true
+       },
+       {
+        "text": "† Ein vortrefflicher Gedanke, Kapitän. So soll es sein."
+       },
+       {
+        "text": "† Werfen Sie es lieber heute noch ins Meer."
+       }
+      ]
+     },
+     {
+      "einwand": "Ich antworte Ihnen heute wie vor sieben Monaten: Wer in den Nautilus hineinkommt, darf ihn nicht wieder verlassen.",
+      "karten": [
+       {
+        "text": "Überall bleibt dem Sklaven das Recht, sich seine Freiheit wieder zu verschaffen.",
+        "richtig": true
+       },
+       {
+        "text": "† Dann füge ich mich und schweige für immer."
+       },
+       {
+        "text": "† Dann zwingen wir Sie mit Gewalt."
+       }
+      ]
+     },
+     {
+      "einwand": "Wer versagt Ihnen dieses Recht? Habe ich je daran gedacht, Sie durch einen Eid zu binden?",
+      "karten": [
+       {
+        "text": "Wir fühlen uns hier fremd in allem, was Sie betrifft. Das macht unsere Lage unerträglich, selbst für mich, geschweige für Ned Land.",
+        "richtig": true
+       },
+       {
+        "text": "† Dann versprechen Sie uns, uns in Neuschottland abzusetzen."
+       },
+       {
+        "text": "† Ned Land wird Ihnen verzeihen, wenn Sie ihn gehen lassen."
+       }
+      ],
+      "antwort": "Lassen Sie dieses erste Wort, das Sie darüber sagten, auch das letzte sein."
+     }
+    ],
+    "tipps": [
+     "† Arronax bleibt höflich, aber fest: Er will reden, bietet an, das Manuskript zu bewahren, beruft sich auf das Recht auf Freiheit und sagt, wie fremd sie sich fühlen."
+    ],
+    "notiz": "Das Gespräch (Bd. 2, Kap. 19): Nemo: „Gönnen Sie mir die Freiheit, allein zu sein.“ Arronax: „Ich habe mit Ihnen etwas zu reden, was sich nicht aufschieben lässt.“ Nemo zeigt sein Manuskript, das in einem unversenkbaren Gerät ins Meer soll. Arronax nennt das Mittel naiv und bietet an, es aufzubewahren, wenn Nemo ihnen die Freiheit gibt. Nemo: „Wer in den Nautilus hineinkommt, darf ihn nicht wieder verlassen.“ Arronax: „Überall bleibt dem Sklaven das Recht, sich seine Freiheit wieder zu verschaffen.“ Nemo: „Habe ich Sie je durch einen Eid gebunden?“ Arronax: „Wir fühlen uns hier fremd in allem, was Sie betrifft; das macht unsere Lage unerträglich, selbst für mich, geschweige für Ned Land.“"
+   }
+  ],
+  "aufloesung": "„Ned Land mag denken, planen, versuchen, was er will“, sagt Nemo. „Ich habe ihn nicht aufgesucht. Sie, Herr Arronax, können alles begreifen, selbst das Schweigen. Lassen Sie dieses erste Wort darüber auch das letzte sein.“ Von nun an ist die Lage gespannt. „Wir wissen jetzt, dass wir von diesem Mann nichts zu erwarten haben“, sagt Ned. „Bei Long Island fliehen wir, trotz allem Unwetter.“",
+  "belohnung": {
+   "ep": 200,
+   "perlen": 20,
+   "hinweis": "† Platzhalter"
+  },
+  "logbuch": {
+   "titel": "Nemos Manuskript",
+   "text": "Nemos Studien über das Meer in mehreren Sprachen, mit seiner Lebensgeschichte. Wer an Bord alle überlebt, soll es in einem unversenkbaren Gerät dem Meer übergeben."
+  },
+  "datei": "k13_l08.json"
+ },
+ {
+  "id": "k13_l09",
+  "kapitel": 13,
+  "kapitelTitel": "Riesenpolypen und Golfstrom",
+  "level": 9,
+  "titel": "Der Orkan",
+  "buch": "Bd. 2, Kap. 19 (Schluss)",
+  "bild": "bilder/kap13/k13_09_der-orkan.svg",
+  "szene": "Der Himmel wird milchig weiß, Wolken türmen sich, das Barometer fällt. Am 18. Mai, vor Long Island, wenige Meilen vor New York, bricht das Gewitter los. Statt in die Tiefe zu tauchen, bleibt Nemo an der Oberfläche. Er bindet sich auf der Plattform fest; Arronax tut es ihm nach, um den Sturm zu bewundern und den Mann, der ihm trotzt.",
+  "sternzeit": null,
+  "schritte": [
+   {
+    "mechanik": "sortieren-c",
+    "aufgabe": "Der Orkan am 18. Mai: Lege jedes Ereignis auf seine Zeit.",
+    "plaetze": [
+     {
+      "id": "g1",
+      "label": "Anfangs"
+     },
+     {
+      "id": "g2",
+      "label": "3 Uhr"
+     },
+     {
+      "id": "g3",
+      "label": "5 Uhr"
+     },
+     {
+      "id": "g4",
+      "label": "Nacht"
+     },
+     {
+      "id": "g5",
+      "label": "10 Uhr"
+     },
+     {
+      "id": "g6",
+      "label": "Mitternacht"
+     }
+    ],
+    "karten": [
+     {
+      "id": "k1",
+      "platz": "g1",
+      "text": "Wind aus Südwest, 15 Meter in der Sekunde"
+     },
+     {
+      "id": "k2",
+      "platz": "g2",
+      "text": "25 Meter in der Sekunde: Sturm"
+     },
+     {
+      "id": "k3",
+      "platz": "g3",
+      "text": "Regen wie ein Bergstrom, der Orkan bricht los"
+     },
+     {
+      "id": "k4",
+      "platz": "g4",
+      "text": "Das Barometer fällt auf 710 Millimeter, ein Dampfer kämpft am Horizont"
+     },
+     {
+      "id": "k5",
+      "platz": "g5",
+      "text": "Der Himmel in Feuer, Blitze, Funken am Sporn"
+     },
+     {
+      "id": "k6",
+      "platz": "g6",
+      "text": "Der Nautilus taucht, in fünfzig Meter Tiefe ist Ruhe"
+     }
+    ],
+    "minZuege": 6,
+    "zuglimitPuffer": 2,
+    "tipps": [
+     "† Der Wind wird stärker, dann Regen, die Nacht mit dem Dampfer, um zehn die Blitze, um Mitternacht das Tauchen."
+    ],
+    "notiz": "Der Orkan (Bd. 2, Kap. 19): Der Wind aus Südwest weht anfangs fünfzehn Meter in der Sekunde und steigt gegen drei Uhr auf fünfundzwanzig: Sturm. Gegen fünf Uhr fällt Regen wie ein Bergstrom, der Orkan bricht los mit fünfundvierzig Meter in der Sekunde. Mit der Nacht sinkt das Barometer auf 710 Millimeter, am Horizont kämpft ein großer Dampfer. Um zehn Uhr steht der Himmel in Feuer, Funken sprühen vom Sporn. Gegen Mitternacht taucht der Nautilus; erst in fünfzig Meter Tiefe ist Ruhe."
+   },
+   {
+    "mechanik": "zahlenrad",
+    "ohneZeit": true,
+    "aufgabe": "Der Orkan bricht los.",
+    "frage": "Er weht 45 Meter in der Sekunde. Wie viele Meter in einer Minute?",
+    "vorText": "45 × 60 =",
+    "nachText": "Meter",
+    "loesung": 2700,
+    "stellen": 4,
+    "tipps": [
+     "Eine Minute hat sechzig Sekunden: 45 × 6, dann eine Null."
+    ]
+   }
+  ],
+  "aufloesung": "Die Wogen sind bis fünfzehn Meter hoch. Der Nautilus liegt bald auf der Seite, bäumt sich bald wie ein Mast. Nemo scheint die Seele des Sturms einzuatmen; fast scheint es, als suche er einen Tod, der seiner würdig wäre. Erschöpft rutscht Arronax zur Luke und steigt hinab. Gegen Mitternacht taucht der Nautilus. In fünfzehn Meter Tiefe ist das Wasser noch aufgewühlt, erst in fünfzig Meter Tiefe herrscht Ruhe. Wer hätte gedacht, dass oben ein Orkan tobt?",
+  "belohnung": {
+   "ep": 220,
+   "perlen": 22,
+   "hinweis": "† Platzhalter",
+   "titel": "Sturmfest"
+  },
+  "logbuch": {
+   "titel": "König der Stürme",
+   "text": "So nennt Arronax den Golfstrom: Die verschiedenen Temperaturen der Luft über ihm erzeugen gewaltige Wirbelstürme."
+  },
+  "datei": "k13_l09.json"
  }
 ];

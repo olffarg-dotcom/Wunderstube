@@ -1,0 +1,105 @@
+{
+ "id": "k13_l09",
+ "kapitel": 13,
+ "kapitelTitel": "Riesenpolypen und Golfstrom",
+ "level": 9,
+ "titel": "Der Orkan",
+ "buch": "Bd. 2, Kap. 19 (Schluss)",
+ "bild": "bilder/kap13/k13_09_der-orkan.svg",
+ "szene": "Der Himmel wird milchig weiß, Wolken türmen sich, das Barometer fällt. Am 18. Mai, vor Long Island, wenige Meilen vor New York, bricht das Gewitter los. Statt in die Tiefe zu tauchen, bleibt Nemo an der Oberfläche. Er bindet sich auf der Plattform fest; Arronax tut es ihm nach, um den Sturm zu bewundern und den Mann, der ihm trotzt.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Der Orkan am 18. Mai: Lege jedes Ereignis auf seine Zeit.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "Anfangs"
+    },
+    {
+     "id": "g2",
+     "label": "3 Uhr"
+    },
+    {
+     "id": "g3",
+     "label": "5 Uhr"
+    },
+    {
+     "id": "g4",
+     "label": "Nacht"
+    },
+    {
+     "id": "g5",
+     "label": "10 Uhr"
+    },
+    {
+     "id": "g6",
+     "label": "Mitternacht"
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Wind aus Südwest, 15 Meter in der Sekunde"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "25 Meter in der Sekunde: Sturm"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Regen wie ein Bergstrom, der Orkan bricht los"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Das Barometer fällt auf 710 Millimeter, ein Dampfer kämpft am Horizont"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Der Himmel in Feuer, Blitze, Funken am Sporn"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Der Nautilus taucht, in fünfzig Meter Tiefe ist Ruhe"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Der Wind wird stärker, dann Regen, die Nacht mit dem Dampfer, um zehn die Blitze, um Mitternacht das Tauchen."
+   ],
+   "notiz": "Der Orkan (Bd. 2, Kap. 19): Der Wind aus Südwest weht anfangs fünfzehn Meter in der Sekunde und steigt gegen drei Uhr auf fünfundzwanzig: Sturm. Gegen fünf Uhr fällt Regen wie ein Bergstrom, der Orkan bricht los mit fünfundvierzig Meter in der Sekunde. Mit der Nacht sinkt das Barometer auf 710 Millimeter, am Horizont kämpft ein großer Dampfer. Um zehn Uhr steht der Himmel in Feuer, Funken sprühen vom Sporn. Gegen Mitternacht taucht der Nautilus; erst in fünfzig Meter Tiefe ist Ruhe."
+  },
+  {
+   "mechanik": "zahlenrad",
+   "ohneZeit": true,
+   "aufgabe": "Der Orkan bricht los.",
+   "frage": "Er weht 45 Meter in der Sekunde. Wie viele Meter in einer Minute?",
+   "vorText": "45 × 60 =",
+   "nachText": "Meter",
+   "loesung": 2700,
+   "stellen": 4,
+   "tipps": [
+    "Eine Minute hat sechzig Sekunden: 45 × 6, dann eine Null."
+   ]
+  }
+ ],
+ "aufloesung": "Die Wogen sind bis fünfzehn Meter hoch. Der Nautilus liegt bald auf der Seite, bäumt sich bald wie ein Mast. Nemo scheint die Seele des Sturms einzuatmen; fast scheint es, als suche er einen Tod, der seiner würdig wäre. Erschöpft rutscht Arronax zur Luke und steigt hinab. Gegen Mitternacht taucht der Nautilus. In fünfzehn Meter Tiefe ist das Wasser noch aufgewühlt, erst in fünfzig Meter Tiefe herrscht Ruhe. Wer hätte gedacht, dass oben ein Orkan tobt?",
+ "belohnung": {
+  "ep": 220,
+  "perlen": 22,
+  "hinweis": "† Platzhalter",
+  "titel": "Sturmfest"
+ },
+ "logbuch": {
+  "titel": "König der Stürme",
+  "text": "So nennt Arronax den Golfstrom: Die verschiedenen Temperaturen der Luft über ihm erzeugen gewaltige Wirbelstürme."
+ }
+}
