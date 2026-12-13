@@ -77,6 +77,7 @@
   }
   const absaetze = (text, schon = new Set()) => String(text).split(/\n\n+/).map(p => $('p', {}, mitBegriffen(p, schon)));
   const warte = ms => new Promise(r => setTimeout(r, ms));
+  const vibrieren = ms => { if (navigator.vibrate && !(window.Einst && Einst.wert('vibration') === false)) navigator.vibrate(ms); };
   const KOMPASS = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M12 2.5 14 12 12 21.5 10 12Z" fill="currentColor"/><path d="M2.5 12 12 10 21.5 12 12 14Z" fill="currentColor" opacity=".6"/></svg>';
 
   // ---------- Speicherstand ----------
@@ -107,7 +108,18 @@
     speichern();
     return { rp: rpEcht, perlen, tagRest: REGELN.rpTagZeitvertreib - stand.rpTag.n };
   }
-  function speichern() { try { localStorage.setItem(SPEICHER, JSON.stringify(stand)); } catch (e) { /* voll/privat */ } }
+  function speichern() {
+    stand.geaendert = Date.now(); // für den Abgleich zwischen Geräten (js/sync.js)
+    try { localStorage.setItem(SPEICHER, JSON.stringify(stand)); } catch (e) { /* voll/privat */ }
+    if (window.Sync) Sync.geaendert();
+  }
+  // Ganzen Spielstand ersetzen (Datei laden, Google-Abgleich). Gibt false zurück, wenn der Stand ungültig ist.
+  function ersetzen(neu) {
+    if (!neu || neu.version !== 1 || typeof neu.sterne !== 'object') return false;
+    stand = neu;
+    try { localStorage.setItem(SPEICHER, JSON.stringify(stand)); } catch (e) { /* voll/privat */ }
+    return true;
+  }
 
   // ---------- Vorlesen (Geräte-Sprachausgabe) ----------
   const Vorlesen = {
@@ -116,13 +128,15 @@
       if (!('speechSynthesis' in window)) return false;
       speechSynthesis.cancel();
       const u = new SpeechSynthesisUtterance(text);
-      u.lang = 'de-DE'; u.rate = 0.95;
+      u.lang = 'de-DE'; u.rate = (window.Einst && Einst.wert('vorleseTempo')) || 0.95;
+      // Musik leiser, solange vorgelesen wird
+      if (window.Klang) { Klang.ducken(true); u.onend = u.onerror = () => Klang.ducken(false); }
       const stimme = speechSynthesis.getVoices().find(v => v.lang && v.lang.startsWith('de'));
       if (stimme) u.voice = stimme;
       speechSynthesis.speak(u);
       return true;
     },
-    stopp() { if ('speechSynthesis' in window) speechSynthesis.cancel(); }
+    stopp() { if ('speechSynthesis' in window) speechSynthesis.cancel(); if (window.Klang) Klang.ducken(false); }
   };
 
   // ---------- Level-Verwaltung ----------
@@ -157,38 +171,56 @@
         $('p', { text: `Die Reise zu „${lv.titel}“ kostet ${REGELN.rpLevel} Reisepunkt.` }), $('p', { text: rpText() }),
         $('p', { text: 'In der Wunderstube kannst du mit kleinen Spielen Reisepunkte verdienen.' }),
         window.Zeitvertreib ? $('button', { class: 'haupt', text: '📖 Zur Wunderstube', onclick: () => Zeitvertreib.sammlung() }) : null,
-        $('button', { text: 'Zur Übersicht', onclick: uebersicht })));
+        $('button', { text: 'Zur Kapitelübersicht', onclick: uebersicht })));
     wurzel.append(o);
   }
 
-  // ---------- Übersicht ----------
+  // ---------- Übersicht (Kapitel der Geschichte) ----------
+  // Kapitel sind aufklappbar; offen ist anfangs das Kapitel, in dem es weitergeht. Der Zustand bleibt gespeichert.
+  function aktuellesLevel() { const alle = levels(); return alle.find(l => freigeschaltet(l) && !(stand.sterne[l.id] > 0)) || alle[alle.length - 1]; }
   function uebersicht() {
     if (aktuellerLauf) { aktuellerLauf.beenden(); aktuellerLauf = null; }
+    if (window.Klang) Klang.ort('geschichte');
     const kapitel = {};
     for (const l of levels()) (kapitel[l.kapitel] = kapitel[l.kapitel] || { titel: l.kapitelTitel, liste: [] }).liste.push(l);
-    const ruhig = $('input', { type: 'checkbox', id: 'ruhig', checked: stand.ruhig || false,
-      onchange: e => { stand.ruhig = e.target.checked; speichern(); } });
+    const akt = aktuellesLevel();
+    stand.kapitelOffen = stand.kapitelOffen || {};
+    const sterneGesamt = levels().reduce((a, l) => a + (stand.sterne[l.id] || 0), 0);
+    const einst = () => window.Menue && Menue.einstellungen(uebersicht);
     zeige($('div', { class: 'schirm uebersicht' },
+      $('div', { class: 'kopfzeile' },
+        $('button', { 'aria-label': 'Zur Startseite', text: '←', onclick: () => window.Menue ? Menue.start() : null }),
+        $('span'),
+        $('button', { 'aria-label': 'Einstellungen', class: 'zahnrad', text: '⚙', onclick: einst })),
       $('h1', { text: 'Zwanzigtausend Meilen unter dem Meer' }),
       $('p', { class: 'unter', text: 'nach Jules Verne' }),
       $('div', { class: 'konto' },
-        $('span', { class: 'werte', text: `◉ ${stand.perlen} Perlen · ${stand.ep} EP` }),
+        $('span', { class: 'werte', text: `◉ ${stand.perlen} Perlen · ${stand.ep} EP · ★ ${sterneGesamt}` }),
         $('span', { class: 'werte rp', text: rpText() })),
-      window.Zeitvertreib ? $('button', { class: 'zv-knopf haupt', text: '📖 Wunderstube – Spiele für Reisepunkte', onclick: () => Zeitvertreib.sammlung() }) : null,
-      Object.entries(kapitel).map(([nr, k]) => $('section', { class: 'kapitel' },
-        $('h2', { text: `Kapitel ${nr}: ${k.titel}` }),
-        $('div', { class: 'levelliste' }, k.liste.map(l => {
-          const offen = freigeschaltet(l), s = stand.sterne[l.id] || 0;
-          return $('button', { class: 'levelknopf' + (offen ? '' : ' gesperrt'), disabled: !offen,
-            'aria-label': `Level ${l.level}: ${l.titel}${offen ? '' : ', gesperrt'}`,
-            onclick: () => reise(l) },
-            $('span', { text: `${l.level}. ${l.titel}` }),
-            $('span', { class: 'sterne', text: offen ? sterneText(s) : '🔒' }));
-        })))),
-      $('label', { class: 'schalter', for: 'ruhig' }, ruhig,
-        $('span', {}, 'Ruhige Fahrt ', $('span', { class: 'hinweis-klein', text: '(ohne Zeitdruck, 3 Sterne bleiben möglich)' }))),
+      stand.ruhig ? $('p', { class: 'hinweis-klein ruhig-an', text: 'Ruhige Fahrt ist an (ohne Zeitdruck). Ändern unter ⚙ Einstellungen.' }) : null,
+      Object.entries(kapitel).map(([nr, k]) => {
+        const s = k.liste.reduce((a, l) => a + (stand.sterne[l.id] || 0), 0), fertig = k.liste.filter(l => stand.sterne[l.id] > 0).length;
+        const offen = stand.kapitelOffen[nr] != null ? stand.kapitelOffen[nr] : (akt && akt.kapitel == nr);
+        const gesperrt = !freigeschaltet(k.liste[0]);
+        const det = $('details', { class: 'kapitel' + (gesperrt ? ' gesperrt' : ''), open: !!offen },
+          $('summary', {},
+            $('span', { class: 'kap-titel', text: `Kapitel ${nr}: ${k.titel}` }),
+            $('span', { class: 'kap-stand', text: gesperrt ? '🔒' : `${fertig}/${k.liste.length} · ★ ${s}` })),
+          $('div', { class: 'levelliste' }, k.liste.map(l => {
+            const frei = freigeschaltet(l), st = stand.sterne[l.id] || 0;
+            return $('button', { class: 'levelknopf' + (frei ? '' : ' gesperrt') + (l === akt && frei ? ' jetzt' : ''), disabled: !frei,
+              'aria-label': `Level ${l.level}: ${l.titel}${frei ? '' : ', gesperrt'}`,
+              onclick: () => reise(l) },
+              $('span', { text: `${l.level}. ${l.titel}` }),
+              $('span', { class: 'sterne', text: frei ? sterneText(st) : '🔒' }));
+          })));
+        det.addEventListener('toggle', () => { stand.kapitelOffen[nr] = det.open; speichern(); });
+        return det;
+      }),
+      window.Zeitvertreib ? $('button', { class: 'zv-knopf', text: '📖 Wunderstube – Spiele für Reisepunkte', onclick: () => Zeitvertreib.sammlung() }) : null,
       $('p', { class: 'hinweis-klein', text: 'Prototyp – Inhalte aus den Drehbüchern. Werte ohne Buchgrundlage (Perlen, Zeiten) sind Startwerte.' })
     ));
+    const j = wurzel.querySelector('.levelknopf.jetzt'); if (j && j.scrollIntoView) j.scrollIntoView({ block: 'center' });
   }
 
   // ---------- Szene ----------
@@ -215,6 +247,7 @@
   // Notizen der Rätselschritte: was man zum Lösen braucht und nicht in der Szene steht (immer aus dem Buch).
   const notizen = lv => lv.schritte.filter(s => s.notiz).map(s => $('div', { class: 'logbuch notiz' }, absaetze(s.notiz)));
   function szene(lv) {
+    if (window.Klang) Klang.ort('geschichte');
     const n = notizen(lv);
     zeige(textSchirm(lv, { titel: `${lv.level}. ${lv.titel}`, text: lv.szene, quelle: lv.buch, extra: n.length ? $('div', {}, n) : null,
       knopfText: 'Zur Aufgabe', weiter: () => spielen(lv) }));
@@ -311,7 +344,8 @@
       if (this.vorbei) return;
       if (this.aktSchritt.bonus) { if (text) meldung(text); return; } // Bonusschritte kosten keine Fassung
       this.fehler++; this.fassung--; this.zeichneFassung();
-      if (navigator.vibrate) navigator.vibrate(80);
+      vibrieren(80);
+      if (window.Klang) Klang.ereignis('fehler');
       if (text) meldung(text);
       if (this.fassung <= 0) this.verloren();
     }
@@ -337,6 +371,7 @@
       if (alt === 0) { perlen += this.lv.belohnung.perlen + (s - 1) * REGELN.perlenProExtraStern; ep = this.lv.belohnung.ep; }
       else if (s > alt) perlen += (s - alt) * REGELN.perlenProExtraStern;
       stand.sterne[this.lv.id] = Math.max(alt, s); stand.perlen += perlen; stand.ep += ep;
+      if (window.Klang) Klang.ereignis('erfolg');
       const gg = this.lv.belohnung.gegenstand; let neuGG = null;
       if (gg) { stand.gegenstaende = stand.gegenstaende || []; if (!stand.gegenstaende.includes(gg)) { stand.gegenstaende.push(gg); neuGG = gg; } }
       speichern();
@@ -374,8 +409,13 @@
     pause() {
       if (this.vorbei) return;
       this.pausiert = true;
+      const musikAn = window.Einst && Einst.wert('musik') !== 'aus', tonAn = window.Einst && Einst.wert('ton') !== 'aus';
+      const umschalten = (k, an) => { if (an) { Einst.setzen(k + 'Vorher', Einst.wert(k)); Einst.setzen(k, 'aus'); } else Einst.setzen(k, Einst.wert(k + 'Vorher') || (k === 'musik' ? 'ort' : 'holz')); };
       this.overlay('Pause', [
-        $('p', { class: 'hinweis-klein', text: this.ruhig ? 'Ruhige Fahrt ist an.' : 'Die Zeit ist angehalten.' })
+        $('p', { class: 'hinweis-klein', text: this.ruhig ? 'Ruhige Fahrt ist an.' : 'Die Zeit ist angehalten.' }),
+        window.Einst ? $('div', { class: 'knopf-zeile' },
+          $('button', { text: musikAn ? '♪ Musik aus' : '♪ Musik an', onclick: e => { umschalten('musik', musikAn); e.target.closest('.overlay').remove(); this.pausiert = false; this.pause(); } }),
+          $('button', { text: tonAn ? 'Töne aus' : 'Töne an', onclick: e => { umschalten('ton', tonAn); e.target.closest('.overlay').remove(); this.pausiert = false; this.pause(); } })) : null
       ], [['Fortsetzen', () => { this.pausiert = false; }, true],
           ['Neu beginnen', () => spielen(this.lv)],
           ['Szene nochmal lesen', () => szene(this.lv)],
@@ -411,18 +451,19 @@
   // ---------- öffentlich ----------
   window.Spiel = {
     mechaniken: {},
-    hilfen: { $, mischen, zeit, ziehbar, warte, sterneText },
+    hilfen: { $, mischen, zeit, ziehbar, warte, sterneText, vibrieren },
     start() {
       wurzel = document.getElementById('spiel');
       if ('speechSynthesis' in window) speechSynthesis.getVoices();
       if (!levels().length) { wurzel.textContent = 'Keine Level gefunden (js/levels.js fehlt?).'; return; }
-      uebersicht();
+      if (window.Menue) Menue.start(); else uebersicht();
     },
     // für den Zeitvertreib (js/zeitvertreib/*.js)
-    konto: { stand: () => stand, speichern, gutschrift, reisepunkte, rpText, regeln: REGELN },
+    konto: { stand: () => stand, speichern, gutschrift, reisepunkte, rpText, regeln: REGELN, ersetzen },
+    levels, freigeschaltet, aktuellesLevel, reise: lv => reise(lv), vorlesen: Vorlesen,
     zeige: el => zeige(el), meldung: (t, ms) => meldung(t, ms), uebersicht: () => uebersicht(),
     _stand: () => stand, // für Tests
     _lauf: () => aktuellerLauf,
-    _zuruecksetzen() { localStorage.removeItem(SPEICHER); stand = laden(); uebersicht(); }
+    _zuruecksetzen() { localStorage.removeItem(SPEICHER); stand = laden(); if (window.Menue) Menue.start(); else uebersicht(); }
   };
 })();

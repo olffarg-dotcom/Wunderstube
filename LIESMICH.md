@@ -1,12 +1,17 @@
 # Geschichten-Spiel – Prototyp (Kapitel 1–2)
-Stand: 12.12.2026
+Stand: 13.12.2026
 
 **Spielen am PC:** `index.html` doppelklicken (Chrome/Edge). Läuft ohne Server.
 **Spielen am Handy:** https://olffarg-dotcom.github.io/Wunderstube/, dann im Browser „Zum Startbildschirm hinzufügen“.
 
 ## Aufbau
 - `levels/*.json` – ein Level pro Datei (Inhalt aus den Drehbüchern). Nach Änderungen `node tools/bundle.mjs` ausführen → erzeugt `js/levels.js`.
-- `js/kern.js` – Übersicht, Szene, Level-Rahmen (Fassungspunkte, Sterne, Tipps, Ruhige Fahrt, Vorlesen), Speicherstand im Browser.
+- `js/menue.js` – Startseite (Wunderstube, Geschichten, „Weiterlesen“), Bücherregal, Einstellungen, „Über das Spiel“. Geräte-Einstellungen in `localStorage` `geschichten-spiel.einst.v1` (nicht abgeglichen); „Ruhige Fahrt“ steht im Spielstand.
+- `js/klang.js` – Tippgeräusche (Holz, Tropfen, Glas, Feder, aus) und drei Musikstücke (Tiefsee, Salon der Nautilus, Spieluhr; „Passend zum Ort“ wählt je Bereich), alles per Web Audio im Gerät erzeugt, keine Audiodateien. Eigenentwürfe †.
+- `js/sync.js` – Spielstand als Datei sichern/laden; Google-Synchronisation (siehe unten).
+- `sw.js` – Offline-Spielen (Netz zuerst, sonst letzte geladene Fassung). `datenschutz.html` – Datenschutzerklärung (Kontakt noch eintragen).
+- Hell/Dunkel: Farben über CSS-Variablen in `css/spiel.css` (`--flaeche`, `--schrift`, `--rand` …), dunkle Werte unter `:root[data-thema="dunkel"]`. Spielbretter der Wunderstube behalten ihre Farben.
+- `js/kern.js` – Kapitelübersicht (aufklappbar), Szene, Level-Rahmen (Fassungspunkte, Sterne, Tipps, Ruhige Fahrt, Vorlesen), Speicherstand im Browser.
 - `js/mech/` – Mechaniken: `sortieren.js` (A Strömung, A mit Weichen, C Leiste), `brett.js` (B Indizienbrett, Wahl ohne Wertung), `ueberzeugen.js`, `kurs.js`, `beobachten.js` (A Abfolge, B Blitzbild, C Suchbild), Bahnenplan in `sortieren.js` (K2 L1), `zahlenrad.js`.
 - `js/zeitvertreib/` – **Wunderstube** (Spielesammlung neben der Geschichte, Konzept: `claude/minispiele-v0.1.md`): `sammlung.js` (Menü, Levelpfad mit 10er-Blöcken, Meisterstück, Belohnung, Fabelbuch), je Spiel eine Datei (`traenke`, `edelsteine`, `goldschmied`, `burghof`, `brunnen`, `truhe`, `schatzkammer`, `spiegel`; Bonus `laderaum` ohne Level), Spiellogik für Erzeuger in `*-kern.js`. Feste Level in `js/zeitvertreib/daten/*.js`, Fabeltexte in `daten/fabeln.js` (nur gemeinfreier Originalwortlaut). Stil in `css/zeitvertreib.css`. Alle Spiele sind Eigenentwürfe ohne Buchgrundlage †.
 - `tools/wunderstube/*.mjs` – Level-Erzeuger mit Löser bzw. Test-Bot (je 100 Level, Bericht `bericht-*.txt`). Neu erzeugen: `node tools/wunderstube/<spiel>.mjs`.
@@ -16,7 +21,7 @@ Stand: 12.12.2026
 - `bilder/kapXX/` – Szenenbilder als WebP (aus den Originalen in `..\Bilder` verkleinert).
 
 ## Stand
-Spielbar: Kapitel 1 und 2 komplett (je 7 Level). Wunderstube mit 8 Spielen × 100 Level, Bonusspiel Laderaum, Reisepunkte. Es fehlen: Weltkarte, Avatar, Bilder K2.
+Spielbar: Kapitel 1 und 2 komplett (je 7 Level). Wunderstube mit 8 Spielen × 100 Level, Bonusspiel Laderaum, Reisepunkte. Neu: Startseite, Einstellungen, Töne, Musik, Hell/Dunkel, Offline, Spielstand sichern. Es fehlen: Weltkarte, Avatar.
 
 ## Bilder
 - Szenenbild: `bilder/kapKK/kKK_NN_name.webp`. Lösungsbild (Auflösung nach dem Rätsel): `bilder/kapKK/kKK_NNb_name.webp` – der Generator (`tools/erzeugen/k01.py`, `k02.py`) findet es automatisch; fehlt es, bleibt das Szenenbild.
@@ -27,3 +32,14 @@ Spielbar: Kapitel 1 und 2 komplett (je 7 Level). Wunderstube mit 8 Spielen × 10
 - Echtes Bild als `bilder/kap02/k02_NN_name.webp` ablegen, dann `python3 tools/erzeugen/k02.py` und `node tools/bundle.mjs` – der Generator nimmt automatisch das WebP.
 - Suchbilder L2 und L4: Die Tippflächen (`tools/erzeugen/k02_daten.py`, in % des Bildes) passen nur zum Platzhalter und müssen für das echte Bild neu eingetragen werden.
 Mit † markierte Werte (Perlen, Tipp-Preise, Tipp-Texte) sind Startwerte ohne Buchgrundlage.
+
+## Google-Synchronisation einrichten
+Spielstand über den versteckten App-Ordner in Google Drive (Berechtigung `drive.appdata`, von Google als „nicht sensibel“ eingestuft). Kein eigener Server nötig.
+1. https://console.cloud.google.com → neues Projekt „Wunderstube“ (eigenes Projekt, nicht das von Wohlzeit).
+2. APIs & Dienste → Bibliothek → **Google Drive API** aktivieren.
+3. Google Auth Platform (früher „OAuth-Zustimmungsbildschirm“): Branding = App-Name „Wunderstube“ + Support-E-Mail; Zielgruppe = **Extern**, eigene Gmail-Adresse als **Testnutzer**; Datenzugriff → Bereich `https://www.googleapis.com/auth/drive.appdata` hinzufügen.
+4. Clients → Client erstellen → **Webanwendung** → Autorisierte JavaScript-Quellen: `https://olffarg-dotcom.github.io` (zum Testen am PC zusätzlich `http://localhost:8000`). Weiterleitungs-URIs: keine.
+5. Die **Client-ID** (endet auf `.apps.googleusercontent.com`) in `js/sync.js` bei `GOOGLE_CLIENT_ID` eintragen. Sie ist nicht geheim. Das Client-Secret wird nicht gebraucht.
+6. Für alle Spieler später: Zielgruppe „In Produktion“ veröffentlichen; Datenschutz-Link `https://olffarg-dotcom.github.io/Wunderstube/datenschutz.html`.
+Regel: Es gilt der zuletzt geänderte Stand; haben sich seit dem letzten Abgleich beide Seiten geändert, fragt das Spiel. Abgleich beim ersten Antippen nach dem Start, danach 8 s nach jeder Änderung und beim Verlassen der App.
+Hinweis Capacitor (App-Store-Fassung): In einer eingebetteten WebView blockiert Google diese Anmeldung; dort braucht es ein natives Anmelde-Plugin und einen Android-/iOS-Client.

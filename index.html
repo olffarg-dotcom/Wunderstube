@@ -4,7 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
 <meta name="theme-color" content="#1d2a33">
-<title>Zwanzigtausend Meilen unter dem Meer</title>
+<title>Wunderstube – Geschichten und Spiele</title>
+<script>/* Darstellung vor dem ersten Bild setzen (kein Aufblitzen) */
+try { var e = JSON.parse(localStorage.getItem('geschichten-spiel.einst.v1')) || {}, t = e.thema || 'system';
+  document.documentElement.dataset.thema = (t === 'dunkel' || (t === 'system' && matchMedia('(prefers-color-scheme: dark)').matches)) ? 'dunkel' : 'hell';
+  document.documentElement.dataset.schrift = e.schrift || 'normal'; } catch (x) {}
+window.SPIEL_VERSION = '2026-12-13';</script>
 <link rel="stylesheet" href="css/spiel.css">
 <link rel="stylesheet" href="css/zeitvertreib.css">
 <link rel="manifest" href="manifest.webmanifest">
@@ -16,6 +21,7 @@
 <div id="spiel" class="rahmen"></div>
 <script src="js/levels.js"></script>
 <script src="js/begriffe.js"></script>
+<script src="js/klang.js"></script>
 <script src="js/kern.js"></script>
 <script src="js/mech/sortieren.js"></script>
 <script src="js/mech/zahlenrad.js"></script>
@@ -45,6 +51,10 @@
 <script src="js/zeitvertreib/daten/spiegel.js"></script>
 <script src="js/zeitvertreib/spiegel.js"></script>
 <script src="js/zeitvertreib/laderaum.js"></script>
-<script>Spiel.start();</script>
+<script src="js/menue.js"></script>
+<script src="js/sync.js"></script>
+<script>Spiel.start();
+// Offline spielen: Service Worker (nur über https/localhost, nicht beim Öffnen als Datei)
+if ('serviceWorker' in navigator && location.protocol !== 'file:') navigator.serviceWorker.register('sw.js').catch(function () {});</script>
 </body>
 </html>
