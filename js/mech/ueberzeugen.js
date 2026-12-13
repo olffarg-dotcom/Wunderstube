@@ -22,7 +22,7 @@
         $('div', { class: 'duell-titel', text: this.sd.anzeige || 'Überzeugung' }),
         $('div', { class: 'stufen' }, st.map((n, i) => $('span', { class: i === idx ? 'aktiv' : '', text: (i === st.length - 1 ? '⚓ ' : '') + n }))),
         $('div', { class: 'balken' }, $('div', { style: `width:${this.wert / max * 100}%` })),
-        this.sd.festeHaltung ? $('div', { class: 'feste-haltung', text: this.sd.festeHaltung }) : null);
+        this.sd.festeHaltung ? $('div', { class: 'feste-haltung', text: this.sd.festeHaltung }) : '');
     }
     starteRunde() {
       const r = this.sd.runden[this.runde];
