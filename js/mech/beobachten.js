@@ -142,10 +142,14 @@
   class Suchbild {
     constructor(feld, sd, ctx) {
       this.sd = sd; this.ctx = ctx; this.gefunden = new Set();
-      this.ar = sd.seitenverhaeltnis || 9 / 16;
+      // Ausschnitt {x, y, w, h} in % des Bildes: nur dieser Teil wird gezeigt (größer, z. B. der Tisch mit dem Besteck).
+      this.bildAr = sd.seitenverhaeltnis || 9 / 16;
+      this.a = sd.ausschnitt || { x: 0, y: 0, w: 100, h: 100 };
+      this.ar = this.bildAr * this.a.w / this.a.h;
       this.elListe = $('div', { class: 'such-liste' });
       this.elBefund = $('div', { class: 'such-befund', role: 'status' });
-      this.elBild = $('div', { class: 'such-bild', style: `background-image:url('${sd.bild || ctx.bild}')` });
+      const a = this.a, pos = (o, g) => g >= 100 ? 0 : o / (100 - g) * 100;
+      this.elBild = $('div', { class: 'such-bild', style: `background-image:url('${sd.bild || ctx.bild}');background-size:${10000 / a.w}% ${10000 / a.h}%;background-position:${pos(a.x, a.w)}% ${pos(a.y, a.h)}%` });
       this.elRahmen = $('div', { class: 'such-rahmen' }, this.elBild);
       feld.append(this.elListe, this.elRahmen, this.elBefund);
       this.elBild.addEventListener('pointerdown', e => this.tippen(e));
@@ -170,9 +174,10 @@
     tippen(e) {
       if (this.ctx.pausiert || this.fertig) return;
       const r = this.elBild.getBoundingClientRect();
-      const px = (e.clientX - r.left) / r.width * 100, py = (e.clientY - r.top) / r.height * 100;
+      const a = this.a; // Tipp in Bild-% umrechnen
+      const px = a.x + (e.clientX - r.left) / r.width * a.w, py = a.y + (e.clientY - r.top) / r.height * a.h;
       // Abstand in Prozent der Bildbreite: y-Anteil auf Breite umrechnen
-      const d = o => Math.hypot(px - o.x, (py - o.y) * r.height / r.width);
+      const d = o => Math.hypot(px - o.x, (py - o.y) / this.bildAr);
       const treffer = this.sd.ziele.filter(z => !this.gefunden.has(z.id) && d(z) <= z.r).sort((a, b) => d(a) - d(b))[0];
       if (treffer) return this.finden(treffer);
       if (this.sd.ziele.some(z => this.gefunden.has(z.id) && d(z) <= z.r)) return; // schon gefunden
@@ -185,7 +190,7 @@
       this.ctx.fehler(st ? `Das ist ${st.name}.` : (this.sd.fehlText || 'Daneben.'));
     }
     markieren(x, y, art) {
-      const m = $('div', { class: 'such-marke ' + art, style: `left:${x}%;top:${y}%` });
+      const a = this.a, m = $('div', { class: 'such-marke ' + art, style: `left:${(x - a.x) / a.w * 100}%;top:${(y - a.y) / a.h * 100}%` });
       this.elBild.append(m);
       if (art === 'fehl') setTimeout(() => m.remove(), 700);
     }

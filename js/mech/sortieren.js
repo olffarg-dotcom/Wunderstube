@@ -221,7 +221,7 @@
         this.ctx.fehler('Falsche Weiche – die Karte springt zurück');
       }
     }
-    tipp2() { this.waehlen(this.sd.weichen[this.nr].ausgaenge.find(a => a.richtig), true); }
+    tipp2() { if (!this.fertig) this.waehlen(this.sd.weichen[this.nr].ausgaenge.find(a => a.richtig), true); }
     stopp() { cancelAnimationFrame(this.schleife); }
   }
 

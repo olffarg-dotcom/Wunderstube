@@ -5,6 +5,7 @@ import json, os, re, sys
 HIER = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HIER)
 from drehbuch import lies
 from k02_daten import BILD, SUCH2, SUCH4
+from bildpfade import loesungsbild
 QUELLE = sys.argv[1] if len(sys.argv) > 1 else '/mnt/project-files/knowledge/claude/drehbuch-kapitel-2.md'
 APP = os.path.join(HIER, '..', '..'); ZIEL = os.path.join(APP, 'levels')
 D = lies(QUELLE)
@@ -29,14 +30,19 @@ S[1] = dict(schritte=[
       tipps=['† Wer in einem Block schwimmt, liegt im nächsten auf dem Rücken – und umgekehrt.'])])
 # ---------- L2 Suchbild → Indizienbrett → Schlusskette ----------
 S[2] = dict(schritte=[
- dict(mechanik='suchbild', aufgabe='Prüfe den Rumpf wie Arronax: Tippe die drei Stellen an. Ein Tipp ins Meer oder auf eine Person kostet Fassung.', **SUCH2,
-      tipps=['† Gesucht sind: der vorgestreckte Fuß, die glänzende Stelle und die Reihe Bolzen.']),
- dict(mechanik='sortieren-b', aufgabe='Was ist der Körper? Lege jeden Befund auf die Erklärung, die er widerlegt oder stützt.',
+ dict(mechanik='suchbild', aufgabe='Prüfe den Rumpf wie Arronax: Tippe die drei Stellen an, an denen er ihn prüft. Ein Tipp ins Meer oder auf eine Person kostet Fassung.', **SUCH2,
+      tipps=['† Gesucht sind: Arronax’ Schuh auf dem Rumpf, seine anklopfende Hand und die glatte, glänzende Fläche vor ihm.']),
+ dict(mechanik='sortieren-b', aufgabe='Was ist der Körper? Lege jeden Befund auf eine Erklärung, gegen die (✗) oder für die (✓) er spricht. Oft passen mehrere.',
       tafeln=[dict(id='wal', name='Walartige (Riesen-Narwal)'), dict(id='reptil', name='Reptilamphibien (Schildkröte, Alligator)'), dict(id='fahrzeug', name='Fahrzeug von Menschenhand')],
-      karten=[dict(text='Hart, undurchdringlich – nicht der weiche Stoff der großen Seesäugetiere', tafel='wal', art='widerlegt'),
-              dict(text='Neds Harpune „nicht eindringen konnte, und stumpf ward“', tafel='wal', art='widerlegt'),
-              dict(text='Glatt, poliert, nicht schuppig – keine knochenartige Schilddecke', tafel='reptil', art='widerlegt'),
-              dict(text='Metallton beim Anklopfen, eingebolzte Platten', tafel='fahrzeug', art='stuetzt')],
+      # passt: jede sinnvolle Zuordnung zählt (Florian, 13.12.2026)
+      karten=[dict(text='Hart, undurchdringlich – nicht der weiche Stoff der großen Seesäugetiere',
+                   passt=[dict(tafel='wal', art='widerlegt'), dict(tafel='reptil', art='stuetzt'), dict(tafel='fahrzeug', art='stuetzt')]),
+              dict(text='Neds Harpune „nicht eindringen konnte, und stumpf ward“',
+                   passt=[dict(tafel='wal', art='widerlegt'), dict(tafel='reptil', art='stuetzt'), dict(tafel='fahrzeug', art='stuetzt')]),
+              dict(text='Glatt, poliert, nicht schuppig – keine knochenartige Schilddecke',
+                   passt=[dict(tafel='reptil', art='widerlegt'), dict(tafel='fahrzeug', art='stuetzt')]),
+              dict(text='Metallton beim Anklopfen, eingebolzte Platten',
+                   passt=[dict(tafel='fahrzeug', art='stuetzt'), dict(tafel='wal', art='widerlegt'), dict(tafel='reptil', art='widerlegt')])],
       zuglimitPuffer=3, tipps=['† Ein Wal ist weich, eine Schildkröte hat einen schuppigen oder knochigen Panzer.']),
  dict(mechanik='sortieren-c', aufgabe='Ordne Arronax’ Schlusskette. Eine Karte gehört nicht hinein und bleibt liegen.',
       plaetze=[dict(id='g1', label='1.'), dict(id='g2', label='2.'), dict(id='g3', label='3.'), dict(id='g4', label='Schluss')],
@@ -63,9 +69,9 @@ S[3] = dict(schritte=[
       runden=[3, 4], anzeigeMs=1400, tipps=['† Arronax beginnt und endet; dazwischen Ned, dann Conseil.'])])
 # ---------- L4 Suchbild + Einblendung ----------
 S[4] = dict(sternzeit=45, schritte=[
- dict(mechanik='suchbild', aufgabe='Auf jedem Löffel, jeder Gabel, jedem Messer und jedem Teller steht dieselbe Aufschrift. Tippe alle zwölf an.', **SUCH4,
+ dict(mechanik='suchbild', aufgabe='Auf jedem Löffel, jeder Gabel, jedem Messer und jedem Teller steht dieselbe Aufschrift. Tippe alle an, auch das Besteck in den Händen.', **SUCH4,
       gruppen=[dict(id='loeffel', name='Löffel'), dict(id='gabel', name='Gabeln'), dict(id='messer', name='Messer'), dict(id='teller', name='Teller')],
-      tipps=['† Drei Gedecke, je ein Teller mit Gabel, Messer und Löffel. Glocken und Karaffe tragen die Aufschrift nicht.']),
+      tipps=['† Drei Teller, vier Gabeln (drei davon in den Händen), zwei Messer und ein Löffel. Glocken und Karaffe tragen keine Aufschrift.']),
  dict(mechanik='wahl', ohneZeit=True, keinTipp=True, aufgabe='Die Aufschrift auf dem Tafelgerät:',
       einblendung=dict(gross='MOBILIS IN MOBILE · N', klein='„Beweglich im beweglichen Element“'),
       frage='Wofür steht das N?', hinweis='Jede Antwort wird angenommen.',
@@ -76,7 +82,7 @@ FA = [dict(id='chemie', name='(a) chemisch', symbol='⚗', richtung='links'), di
       dict(id='wal', name='(c) wie ein Wal auftauchen', symbol='🐋', richtung='oben')]
 S[5] = dict(sternzeit=40, schritte=[
  dict(mechanik='sortieren-a', aufgabe='Wie erneuert der Kommandant die Luft? Wische jedes Merkmal zu seinem Verfahren – oder tippe das Fach an.', tempo=2.5, faecher=FA,
-      karten=[dict(text='Sauerstoff aus chlorsaurem Kali, mit Wärme', fach='chemie'), dict(text='Kaustisches Kali verzehrt die Kohlensäure', fach='chemie'),
+      karten=[dict(text='Sauerstoff aus chlorsaurem Kali (Kaliumchlorat†), mit Wärme', fach='chemie'), dict(text='Kaustisches Kali (Ätzkali†) verzehrt die Kohlensäure', fach='chemie'),
               dict(text='Braucht Verbindung zum Festland für die Stoffe', fach='chemie'),
               dict(text='Luft unter Hochdruck in Behältern sammeln', fach='druck'), dict(text='Nach Bedarf der Bemannung zuteilen', fach='druck'),
               dict(text='An die Oberfläche kommen', fach='wal'), dict(text='Atmosphäre für 24 Stunden erneuern', fach='wal'),
@@ -155,6 +161,8 @@ for nr, extra in S.items():
               titel=re.sub(r'\s*\(Kap\..*\)$', '', d['titel']), buch=BUCH[nr], bild=bild,
               szene=d['szene'], **{'sternzeit': None, **extra}, aufloesung=d['aufloesung'], belohnung=d['belohnung'], logbuch=d['logbuch'])
     if not lv['belohnung']['gegenstand']: del lv['belohnung']['gegenstand']
+    lb = loesungsbild(2, nr)
+    if lb: lv['bildLoesung'] = lb
     lv['schritte'][0]['notiz'] = WISSEN[nr]  # Kern zeigt 'notiz' in Szene und beim Nachlesen (📜)
     if nr == 7: lv['belohnung']['titel'] = 'Passagier des Nautilus'
     json.dump(lv, open(os.path.join(ZIEL, lv['id'] + '.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)

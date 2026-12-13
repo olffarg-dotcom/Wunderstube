@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Seeluft",
  "buch": "Bd. 1, Kap. 9 (erster Teil)",
- "bild": "bilder/kap02/k02_05_seeluft.svg",
+ "bild": "bilder/kap02/k02_05_seeluft.webp",
  "szene": "Arronax erwacht als Erster; seine Gefährten liegen noch regungslos auf der Matte. Sein Kopf ist klar, doch die Brust ist ihm beklommen, er atmet schwer. Die Zelle ist unverändert, nur die Tafel hat der Steward abgeräumt. Arronax fragt sich ernstlich, ob sie für immer in diesem Käfig leben sollen. Die schwüle Luft genügt seinen Lungen nicht mehr: Die drei haben einen großen Teil ihres Sauerstoffs verbraucht. Jeder Mensch, so weiß Arronax, verbraucht in einer Stunde den Sauerstoff aus hundert Litern Luft. Danach ist diese Luft mit fast ebenso viel Kohlensäure beladen und zum Atmen untauglich. Die Luft der Zelle muss erneuert werden, und ohne Zweifel auch die des ganzen Fahrzeugs. Doch wie macht das der Kommandant dieser schwimmenden Wohnung? Arronax wägt drei Verfahren gegeneinander ab, und jedes hätte Folgen, die sich prüfen lassen. Schon muss er schneller atmen, um den geringen Rest an Sauerstoff herauszuziehen. Da erfrischt ihn plötzlich ein Strom reiner Luft, und zugleich spürt er ein regelmäßiges, mäßiges Schwanken.",
  "sternzeit": 40,
  "schritte": [
@@ -35,11 +35,11 @@
    ],
    "karten": [
     {
-     "text": "Sauerstoff aus chlorsaurem Kali, mit Wärme",
+     "text": "Sauerstoff aus chlorsaurem Kali (Kaliumchlorat†), mit Wärme",
      "fach": "chemie"
     },
     {
-     "text": "Kaustisches Kali verzehrt die Kohlensäure",
+     "text": "Kaustisches Kali (Ätzkali†) verzehrt die Kohlensäure",
      "fach": "chemie"
     },
     {

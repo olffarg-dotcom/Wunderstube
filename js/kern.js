@@ -59,6 +59,23 @@
     el.addEventListener('pointerup', e => ende(e, false));
     el.addEventListener('pointercancel', e => ende(e, true));
   }
+  // Begriffe im Text antippbar machen (js/begriffe.js). Gibt Knoten zurück; jeder Begriff einmal je Aufruf.
+  function mitBegriffen(text, schon = new Set()) {
+    const B = window.BEGRIFFE || {}, namen = Object.keys(B).filter(n => !schon.has(n)).sort((a, b) => b.length - a.length);
+    const t = ohneDolch(text); if (!namen.length) return [t];
+    // nur ganze Wörter (Endungen wie -n, -en, -s, -es erlaubt)
+    const re = new RegExp('(?<!\\p{L})(' + namen.map(n => n.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|') + ')(?=(?:e?n|e?s|e)?(?!\\p{L}))', 'gu');
+    const out = []; let i = 0, m;
+    while ((m = re.exec(t))) {
+      if (schon.has(m[1])) continue;
+      schon.add(m[1]); out.push(t.slice(i, m.index));
+      const n = m[1];
+      out.push($('button', { class: 'begriff', 'aria-label': `${n}: Erklärung`, text: n, onclick: e => { e.stopPropagation(); meldung(`${n}: ${B[n]}`, 4500); } }));
+      i = m.index + n.length;
+    }
+    out.push(t.slice(i)); return out;
+  }
+  const absaetze = (text, schon = new Set()) => String(text).split(/\n\n+/).map(p => $('p', {}, mitBegriffen(p, schon)));
   const warte = ms => new Promise(r => setTimeout(r, ms));
   const KOMPASS = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M12 2.5 14 12 12 21.5 10 12Z" fill="currentColor"/><path d="M2.5 12 12 10 21.5 12 12 14Z" fill="currentColor" opacity=".6"/></svg>';
 
@@ -175,7 +192,7 @@
   }
 
   // ---------- Szene ----------
-  function textSchirm(lv, { titel, text, quelle, extra, knopfText, weiter }) {
+  function textSchirm(lv, { titel, text, quelle, extra, knopfText, weiter, bild }) {
     const vorlesen = $('button', { 'aria-label': 'Vorlesen', text: '🔊 Vorlesen',
       onclick: () => { if (!Vorlesen.sprechen(text)) meldung('Sprachausgabe auf diesem Gerät nicht verfügbar'); } });
     // Text einklappbar: Antippen des Bildes oder des Griffs blendet den Text aus/ein (jede Szene beginnt aufgeklappt).
@@ -183,12 +200,12 @@
     const umschalten = () => { const zu = feld.classList.toggle('zu'); griff.textContent = zu ? '▲ Text zeigen' : '▼ Bild ansehen'; };
     const griff = $('button', { class: 'griff', 'aria-label': 'Text ein- oder ausblenden', text: '▼ Bild ansehen', onclick: () => umschalten() });
     return $('div', { class: 'schirm' },
-      $('div', { class: 'bild', style: `background-image:url('${lv.bild}')`, role: 'img', 'aria-label': lv.bildBeschreibung || '', onclick: () => umschalten() }),
+      $('div', { class: 'bild', style: `background-image:url('${bild || lv.bild}')`, role: 'img', 'aria-label': lv.bildBeschreibung || '', onclick: () => umschalten() }),
       $(feld, {}, griff,
         $('div', { class: 'text' },
           $('h2', { text: titel }),
           quelle ? $('div', { class: 'quelle', text: quelle }) : null,
-          text.split(/\n\n+/).map(p => $('p', { text: p })),
+          absaetze(text),
           extra || null),
         $('div', { class: 'knopfreihe' },
           $('button', { 'aria-label': 'Zur Übersicht', text: '☰', onclick: uebersicht }),
@@ -196,7 +213,7 @@
           $('button', { class: 'haupt', text: knopfText, onclick: weiter }))));
   }
   // Notizen der Rätselschritte: was man zum Lösen braucht und nicht in der Szene steht (immer aus dem Buch).
-  const notizen = lv => lv.schritte.filter(s => s.notiz).map(s => $('div', { class: 'logbuch', text: s.notiz }));
+  const notizen = lv => lv.schritte.filter(s => s.notiz).map(s => $('div', { class: 'logbuch notiz' }, absaetze(s.notiz)));
   function szene(lv) {
     const n = notizen(lv);
     zeige(textSchirm(lv, { titel: `${lv.level}. ${lv.titel}`, text: lv.szene, quelle: lv.buch, extra: n.length ? $('div', {}, n) : null,
@@ -267,6 +284,7 @@
         fehler(text) { lauf.fehlerMachen(text); },
         sternVerlust(grund) { if (!lauf.verluste.has(grund)) { lauf.verluste.add(grund); meldung(grund + ' – 3 Sterne nicht mehr möglich'); } },
         setzeZuege(n) { lauf.zuege = n; lauf.zuegeUeber = lauf.zuglimit != null && n > lauf.zuglimit; lauf.anzeigen(); },
+        setzeZuglimit(n) { lauf.zuglimit = n; lauf.anzeigen(); },
         zug() { lauf.zuege++; if (lauf.zuglimit != null && lauf.zuege > lauf.zuglimit) lauf.zuegeUeber = true; lauf.anzeigen(); },
         perle(n = 1, text) { lauf.bonusPerlen += n; meldung(text || `+${n} Bonusperle`); },
         fertig() { lauf.schrittFertig(); },
@@ -348,7 +366,7 @@
       if (this.vorbei) return;
       this.pausiert = true;
       const o = this.overlay('Szene nachlesen', [
-        $('div', { class: 'nachlesen' }, this.lv.szene.split(/\n\n+/).map(p => $('p', { text: p })), notizen(this.lv)),
+        $('div', { class: 'nachlesen' }, absaetze(this.lv.szene), notizen(this.lv)),
         $('button', { text: '🔊 Vorlesen', onclick: () => Vorlesen.sprechen(this.lv.szene) })
       ], [['Zurück zum Rätsel', () => { Vorlesen.stopp(); this.pausiert = false; }, true]]);
       o.classList.add('lesen');
@@ -385,7 +403,7 @@
     aktuellerLauf = null;
     const nxt = naechstes(lv);
     const lb = lv.logbuch ? $('div', { class: 'logbuch' }, $('b', { text: `Logbuch: ${lv.logbuch.titel}` }), lv.logbuch.text) : null;
-    zeige(textSchirm(lv, { titel: 'Wie es weitergeht', text: lv.aufloesung, extra: lb,
+    zeige(textSchirm(lv, { titel: 'Wie es weitergeht', text: lv.aufloesung, extra: lb, bild: lv.bildLoesung, // eigenes Lösungsbild, sonst Szenenbild
       knopfText: nxt ? 'Nächstes Level' : 'Zur Übersicht',
       weiter: () => nxt ? reise(nxt) : uebersicht() }));
   }

@@ -106,5 +106,137 @@
     stopp() { this.abbrechen && this.abbrechen(); }
   }
 
+  // ---------- Weichen-Kurs (Rohrleitungs-Rätsel) ----------
+  // Jedes Feld trägt ein Kursstück (gerade/Kurve). Antippen dreht es um 90°. Der Kurs fließt vom ersten Wegpunkt
+  // durch die verbundenen Stücke. „Volle Fahrt!“ prüft: Kurs bis zum Ziel, alle Wegpunkte in Buchreihenfolge, keine Sperrzone.
+  // Ein falscher Start kostet einen Fassungspunkt. Zuglimit = nötige Drehungen + Puffer. Zufall ist fest (Samen), damit jeder Lauf gleich schwer ist.
+  const RICHT = [[0, -1], [1, 0], [0, 1], [-1, 0]]; // N O S W
+  const BASIS = { gerade: [0, 2], kurve: [0, 1], ende: [0] };
+  class WeichenKurs {
+    constructor(feld, sd, ctx) {
+      this.sd = sd; this.ctx = ctx; this.w = sd.breite; this.h = sd.hoehe;
+      this.sperren = new Map(sd.sperren.map(s => [key(s.x, s.y), s]));
+      this.wp = new Map(sd.wegpunkte.map((p, i) => [key(p.x, p.y), i]));
+      let samen = sd.samen || 7; const zufall = () => (samen = (samen * 16807) % 2147483647) / 2147483647;
+      this.loesung = this.loesungsweg();
+      this.kacheln = {};
+      const aufWeg = new Map(this.loesung.map((c, i) => [key(c.x, c.y), i]));
+      let noetig = 0;
+      for (let y = 0; y < this.h; y++) for (let x = 0; x < this.w; x++) {
+        const k = key(x, y); if (this.sperren.has(k)) continue;
+        const i = aufWeg.get(k);
+        if (i == null) { this.kacheln[k] = { typ: zufall() < .5 ? 'gerade' : 'kurve', rot: Math.floor(zufall() * 4) }; continue; }
+        const offen = [];
+        if (i > 0) offen.push(this.richtung(this.loesung[i], this.loesung[i - 1]));
+        if (i < this.loesung.length - 1) offen.push(this.richtung(this.loesung[i], this.loesung[i + 1]));
+        const typ = offen.length === 1 ? 'ende' : ((offen[0] + 2) % 4 === offen[1] ? 'gerade' : 'kurve');
+        const soll = this.sollRot(typ, offen), fest = i === 0 || i === this.loesung.length - 1;
+        let rot = soll;
+        if (!fest) { rot = (soll + 1 + Math.floor(zufall() * 3)) % 4; noetig += typ === 'gerade' ? (rot - soll + 4) % 2 : (soll - rot + 4) % 4; }
+        this.kacheln[k] = { typ, rot, soll, fest };
+      }
+      ctx.setzeZuglimit && ctx.setzeZuglimit(noetig + (sd.zuglimitPuffer || 0));
+      this.elRaster = $('div', { class: 'kurs weichenkurs', style: `grid-template-columns:repeat(${this.w},1fr);aspect-ratio:${this.w}/${this.h}` });
+      this.zellen = {};
+      for (let y = 0; y < this.h; y++) for (let x = 0; x < this.w; x++) {
+        const k = key(x, y), s = this.sperren.get(k), wi = this.wp.get(k);
+        const z = $('div', { class: 'zelle' + (s ? ' sperre' : '') + (wi != null ? ' wp' : ''), title: s ? s.name : (wi != null ? this.sd.wegpunkte[wi].name : '') });
+        if (s) z.textContent = s.kurz;
+        else {
+          z.innerHTML = '<svg viewBox="0 0 10 10" class="stueck"><path/></svg>';
+          if (wi != null) z.append($('span', { class: 'wp-nr', text: String(wi + 1) }));
+          z.addEventListener('click', () => this.drehen(k));
+        }
+        this.zellen[k] = z; this.elRaster.append(z);
+      }
+      const legende = $('div', { class: 'legende' },
+        $('div', {}, sd.wegpunkte.map((p, i) => $('span', { class: 'lw', text: `${i + 1} ${p.name}` }))),
+        $('div', {}, 'Sperrzonen: ', sd.sperren.map(s => $('span', { class: 'ls', text: `${s.kurz} ${s.name}` }))));
+      this.elFahrt = $('button', { class: 'haupt', text: 'Volle Fahrt!', onclick: () => this.fahrt() });
+      feld.append($('div', { class: 'kurs-rahmen' }, this.elRaster), legende, this.elFahrt);
+      this.zeichnen();
+    }
+    richtung(a, b) { return RICHT.findIndex(([dx, dy]) => a.x + dx === b.x && a.y + dy === b.y); }
+    sollRot(typ, offen) {
+      if (typ === 'ende') return offen[0];
+      if (typ === 'gerade') return offen[0] % 2;
+      const [a, b] = offen; return (b - a + 4) % 4 === 1 ? a : b;
+    }
+    oeffnungen(t) { return BASIS[t.typ].map(d => (d + t.rot) % 4); }
+    loesungsweg() { // kürzeste Wege zwischen den Wegpunkten, ohne Sperren und ohne sich zu kreuzen
+      const pfad = [this.sd.wegpunkte[0]], belegt = new Set([key(pfad[0].x, pfad[0].y)]);
+      for (const ziel of this.sd.wegpunkte.slice(1)) {
+        const von = pfad[pfad.length - 1], q = [[von]], gesehen = new Set([key(von.x, von.y)]); let weg = null;
+        while (q.length && !weg) {
+          const w = q.shift(), e = w[w.length - 1];
+          if (e.x === ziel.x && e.y === ziel.y) { weg = w; break; }
+          for (const [dx, dy] of RICHT) {
+            const n = { x: e.x + dx, y: e.y + dy }, k = key(n.x, n.y);
+            if (n.x < 0 || n.y < 0 || n.x >= this.w || n.y >= this.h || gesehen.has(k) || this.sperren.has(k) || belegt.has(k)) continue;
+            const wi = this.wp.get(k); if (wi != null && !(n.x === ziel.x && n.y === ziel.y)) continue;
+            gesehen.add(k); q.push([...w, n]);
+          }
+        }
+        if (!weg) throw new Error('Kein Weg zu ' + ziel.name);
+        for (const c of weg.slice(1)) { pfad.push(c); belegt.add(key(c.x, c.y)); }
+      }
+      return pfad.map(c => ({ x: c.x, y: c.y }));
+    }
+    fluss() { // folgt dem Kurs vom Start; liefert Felder und Abbruchgrund
+      const start = this.sd.wegpunkte[0], felder = [key(start.x, start.y)];
+      let c = { x: start.x, y: start.y }, d = this.oeffnungen(this.kacheln[felder[0]])[0];
+      for (let n = 0; n < this.w * this.h; n++) {
+        const nx = c.x + RICHT[d][0], ny = c.y + RICHT[d][1], k = key(nx, ny);
+        if (nx < 0 || ny < 0 || nx >= this.w || ny >= this.h) return { felder, grund: 'Der Kurs läuft aus der Karte.' };
+        const s = this.sperren.get(k); if (s) return { felder, grund: `Der Kurs führt in die Sperrzone: ${s.name}.`, sperre: k };
+        if (felder.includes(k)) return { felder, grund: 'Der Kurs kreuzt sich selbst.' };
+        const t = this.kacheln[k], o = this.oeffnungen(t), zurueck = (d + 2) % 4;
+        if (!o.includes(zurueck)) return { felder, grund: 'Hier bricht der Kurs ab.', bruch: k };
+        felder.push(k); c = { x: nx, y: ny };
+        const weiter = o.filter(x => x !== zurueck);
+        if (!weiter.length) return { felder, ziel: t.typ === 'ende' && k === key(...this.zielXY()) };
+        d = weiter[0];
+      }
+      return { felder, grund: 'Der Kurs dreht sich im Kreis.' };
+    }
+    zielXY() { const z = this.sd.wegpunkte[this.sd.wegpunkte.length - 1]; return [z.x, z.y]; }
+    drehen(k) {
+      const t = this.kacheln[k];
+      if (this.ctx.pausiert || this.fertig || t.fest) return;
+      t.rot = (t.rot + 1) % 4; this.ctx.zug(); this.zeichnen();
+    }
+    zeichnen(markiert) {
+      const f = this.fluss(), imFluss = new Set(f.felder);
+      for (const [k, t] of Object.entries(this.kacheln)) {
+        const z = this.zellen[k], p = z.querySelector('path');
+        p.setAttribute('d', BASIS[t.typ].map(d => `M5 5L${5 + RICHT[d][0] * 5} ${5 + RICHT[d][1] * 5}`).join('') + (t.typ === 'ende' ? 'M5 5m-2 0a2 2 0 1 0 4 0a2 2 0 1 0-4 0' : ''));
+        z.querySelector('svg').style.transform = `rotate(${t.rot * 90}deg)`;
+        z.classList.toggle('fliesst', imFluss.has(k)); z.classList.toggle('fest', !!t.fest);
+        z.classList.toggle('bruch', markiert === k);
+      }
+      return f;
+    }
+    fahrt() {
+      if (this.ctx.pausiert || this.fertig) return;
+      const f = this.fluss();
+      const reihe = f.felder.map(k => this.wp.get(k)).filter(i => i != null);
+      const alle = reihe.length === this.sd.wegpunkte.length && reihe.every((v, i) => v === i);
+      if (f.ziel && alle) { this.fertig = true; this.elFahrt.disabled = true; this.ctx.meldung('Volle Fahrt voraus!'); setTimeout(() => this.ctx.fertig(), 900); return; }
+      let grund = f.grund;
+      if (f.ziel && !alle) { const fehlt = this.sd.wegpunkte.find((p, i) => reihe[i] !== i); grund = `Der Kurs lässt aus: ${fehlt.name}.`; }
+      const k = f.sperre || f.bruch;
+      if (k) { this.zeichnen(k); setTimeout(() => this.zeichnen(), 900); }
+      this.ctx.fehler(grund);
+    }
+    tipp2() { // ein falsch gedrehtes Stück des Lösungswegs richtig stellen
+      for (const c of this.loesung) {
+        const k = key(c.x, c.y), t = this.kacheln[k];
+        const ok = t.typ === 'gerade' ? t.rot % 2 === t.soll % 2 : t.rot === t.soll;
+        if (!ok) { t.rot = t.soll; this.zeichnen(); return; }
+      }
+    }
+  }
+
   Spiel.mechaniken['kurs'] = Kurs;
+  Spiel.mechaniken['weichenkurs'] = WeichenKurs;
 })();
