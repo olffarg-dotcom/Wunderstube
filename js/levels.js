@@ -1646,6 +1646,7 @@ window.LEVELS = [
    "titel": "Atemluft",
    "text": "Nach dem Buch verbraucht ein Mensch stündlich den Sauerstoff aus 100 Litern Luft. Sachinfo†: 100 l Luft enthalten rund 21 l Sauerstoff; ein ruhender Erwachsener verbraucht etwa 15–20 l pro Stunde, die Buchangabe liegt also in der richtigen Größenordnung. Chlorat-Sauerstoffgeneratoren gibt es noch heute, z. B. für die Notsauerstoffmasken in Flugzeugen."
   },
+  "bildLoesung": "bilder/kap02/k02_05b_auftauchen.webp",
   "datei": "k02_l05.json"
  },
  {
@@ -1734,6 +1735,7 @@ window.LEVELS = [
    "titel": "Ein halber Franzose",
    "text": "Arronax nennt einen Kanadier einen halben Franzosen; Ned spricht Arronax' alte Sprache (Kap. 4). Sachinfo†: In der Provinz Québec ist Französisch bis heute die einzige Amtssprache."
   },
+  "bildLoesung": "bilder/kap02/k02_06b_beruhigen-sie-sich.webp",
   "datei": "k02_l06.json"
  },
  {
@@ -1858,6 +1860,7 @@ window.LEVELS = [
    "titel": "Holothurien",
    "text": "Nemo serviert eine Konserve davon, die ein Malaie für das beste Gericht der Welt halten würde. Sachinfo†: Holothurien sind Seegurken (Stachelhäuter); getrocknet sind sie in Ost- und Südostasien bis heute eine gesuchte Speise."
   },
+  "bildLoesung": "bilder/kap02/k02_07b_speisesaal.webp",
   "datei": "k02_l07.json"
  }
 ];
