@@ -36,8 +36,9 @@
       const passt = (form, ox, oy) => form.every(([x, y]) => { const a = ox + x, b = oy + y; return a >= 0 && b >= 0 && a < N && b < N && !g[b * N + a]; });
       const irgendwo = form => { for (let y = 0; y < N; y++) for (let x = 0; x < N; x++) if (passt(form, x, y)) return true; return false; };
 
+      let laeuft = false;
       function setzen(i, ox, oy) {
-        const st = hand[i]; if (!st || !passt(st.form, ox, oy)) return false;
+        const st = hand[i]; if (laeuft || !st || !passt(st.form, ox, oy)) return false;
         for (const [x, y] of st.form) g[(oy + y) * N + ox + x] = st.farbe;
         punkte += st.form.length; hand[i] = null;
         // volle Reihen/Spalten
@@ -45,18 +46,38 @@
         for (let y = 0; y < N; y++) if ([...Array(N).keys()].every(x => g[y * N + x])) reihen.push(y);
         for (let x = 0; x < N; x++) if ([...Array(N).keys()].every(y => g[y * N + x])) spalten.push(x);
         const n = reihen.length + spalten.length;
-        if (n) {
-          serie++;
-          for (const y of reihen) for (let x = 0; x < N; x++) g[y * N + x] = null;
-          for (const x of spalten) for (let y = 0; y < N; y++) g[y * N + x] = null;
-          const plus = 10 * n * n + (serie > 1 ? 10 * (serie - 1) : 0);
-          punkte += plus;
-          ctx.meldung(`${n > 1 ? n + ' Reihen' : 'Reihe'} geräumt +${plus}${serie > 1 ? ` · Serie ${serie}` : ''}`, 1100);
-        } else serie = 0;
         if (hand.every(h => !h)) neueHand();
         zeichnen();
-        if (!hand.some(h => h && irgendwo(h.form))) { vorbei = true; setTimeout(() => ctx.runde(punkte, 'Kein Frachtstück passt mehr.'), 500); }
+        WsFx.ton('einrasten');
+        st.form.forEach(([x, y], j) => { const c = raum.children[(oy + y) * N + ox + x]; if (c.animate) c.animate([{ transform: 'scale(.8)', filter: 'brightness(1.4)' }, { transform: 'scale(1)', filter: 'none' }], { duration: WsFx.ruhig ? 60 : 220, delay: WsFx.ruhig ? 0 : j * 20, easing: 'cubic-bezier(.3,1.6,.5,1)', fill: 'backwards' }); });
+        if (n) {
+          serie++;
+          const plus = 10 * n * n + (serie > 1 ? 10 * (serie - 1) : 0);
+          punkte += plus;
+          const zellen = new Set();
+          for (const y of reihen) for (let x = 0; x < N; x++) zellen.add(y * N + x);
+          for (const x of spalten) for (let y = 0; y < N; y++) zellen.add(y * N + x);
+          laeuft = true;
+          (async () => {
+            await WsFx.warte(140);
+            WsFx.ton('reihe', n + serie - 1);
+            // Welle: Zellen leuchten der Reihe nach auf und lösen sich auf
+            const els = [...zellen].map(q => raum.children[q]);
+            els.forEach((el, j) => { const x = [...zellen][j] % N, y = Math.floor([...zellen][j] / N); const d = (reihen.length ? x : y) * 35;
+              if (el.animate) el.animate([{ transform: 'scale(1)', filter: 'none', opacity: 1 }, { transform: 'scale(1.15)', filter: 'brightness(1.8)', opacity: 1, offset: 0.4 }, { transform: 'scale(0)', filter: 'brightness(2)', opacity: 0 }],
+                { duration: WsFx.ruhig ? 120 : 380, delay: WsFx.ruhig ? 0 : d, easing: 'ease-in', fill: 'forwards' });
+              setTimeout(() => WsFx.funkenAn(el, '#e3b740', 2, 22), WsFx.ruhig ? 0 : d + 120); });
+            WsFx.text(els[Math.floor(els.length / 2)], `+${plus}${serie > 1 ? ` · Serie ${serie}` : ''}`, '#f3e2a9');
+            await WsFx.warte(380 + N * 35);
+            for (const q of zellen) g[q] = null;
+            laeuft = false;
+            zeichnen(); pruefe();
+          })();
+        } else { serie = 0; pruefe(); }
         return true;
+      }
+      function pruefe() {
+        if (!hand.some(h => h && irgendwo(h.form))) { vorbei = true; setTimeout(() => ctx.runde(punkte, 'Kein Frachtstück passt mehr.'), 500); }
       }
 
       function stueckEl(st, gr) {
@@ -79,7 +100,7 @@
         el.style.touchAction = 'none';
         el.addEventListener('pointerdown', e => {
           if (vorbei) return;
-          const st = hand[i]; const zelle = raum.getBoundingClientRect().width / N;
+          const st = hand[i]; if (laeuft) return; if (window.Klang) Klang.tipp(); const zelle = raum.getBoundingClientRect().width / N;
           const geist = stueckEl(st, zelle - 2); geist.classList.add('lr-geist'); document.body.append(geist);
           const h = Math.max(...st.form.map(c => c[1])) + 1, w = Math.max(...st.form.map(c => c[0])) + 1;
           let ziel = null;

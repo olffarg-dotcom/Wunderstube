@@ -25,7 +25,7 @@
       let griffe = 0, vorbei = false;
       ctx.aufgabe(`Alle Kristalle zum Leuchten bringen. Richtwert: ${grenze3} Handgriffe.`);
       const kabinett = $('div', { class: 'sp-kab', style: `aspect-ratio:${B}/${H}` });
-      const gitter = $('div', { class: 'sp-gitter', style: `grid-template-columns:repeat(${B},1fr)` });
+      const gitter = $('div', { class: 'sp-gitter', style: `grid-template-columns:repeat(${B},1fr);grid-template-rows:repeat(${H},1fr)` });
       const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
       svg.setAttribute('class', 'sp-strahlen'); svg.setAttribute('viewBox', `0 0 ${B} ${H}`); svg.setAttribute('preserveAspectRatio', 'none');
       kabinett.append(gitter, svg); feld.append(kabinett);
@@ -45,7 +45,10 @@
         }
         return { zuege, an };
       }
-      function zeichnen() {
+      let vorherZuege = null, vorherAn = null;
+      const NS = 'http://www.w3.org/2000/svg';
+      const linie = (pkte, f) => { const pl = document.createElementNS(NS, 'polyline'); pl.setAttribute('points', pkte.map(p => p.join(',')).join(' ')); pl.style.stroke = FARBE[f]; return pl; };
+      function zeichnen(gekippt = -1) {
         ctx.anzeige(`Handgriffe ${griffe} / ${grenze3}`);
         const { zuege, an } = strahlen();
         gitter.replaceChildren(...Array.from({ length: B * H }, (_, p) => {
@@ -60,16 +63,29 @@
             z.setAttribute('aria-label', s.fest ? 'fester Spiegel' : 'Spiegel'); z.onclick = () => kippen(p); }
           return z;
         }));
-        svg.replaceChildren(...zuege.map(zg => { const pl = document.createElementNS('http://www.w3.org/2000/svg', 'polyline');
-          pl.setAttribute('points', zg.punkte.map(p => p.join(',')).join(' ')); pl.style.stroke = FARBE[zg.f]; return pl; }));
+        // Strahlen: gleicher Anfang bleibt stehen, der neue Teil läuft vom Knick aus los
+        const teile = [];
+        zuege.forEach((zg, i) => {
+          const alt = vorherZuege && vorherZuege[i] ? vorherZuege[i].punkte : null;
+          let k = 0; if (alt) while (k < zg.punkte.length && k < alt.length && zg.punkte[k][0] === alt[k][0] && zg.punkte[k][1] === alt[k][1]) k++;
+          if (!alt || k >= zg.punkte.length) { teile.push(linie(zg.punkte, zg.f)); return; }
+          if (k >= 2) teile.push(linie(zg.punkte.slice(0, k), zg.f));
+          const neu = linie(zg.punkte.slice(Math.max(0, k - 1)), zg.f); teile.push(neu);
+          if (!WsFx.ruhig && neu.animate) { neu.setAttribute('pathLength', '1'); neu.style.strokeDasharray = '1'; neu.animate([{ strokeDashoffset: 1 }, { strokeDashoffset: 0 }], { duration: 260, easing: 'ease-out', fill: 'backwards' }); }
+        });
+        svg.replaceChildren(...teile);
+        vorherZuege = zuege;
+        if (gekippt >= 0) { const el = gitter.children[gekippt].firstChild; if (el && el.animate && !WsFx.ruhig) el.animate([{ transform: `rotate(${sp.get(gekippt).s === 0 ? 90 : -90}deg) scale(.85)` }, { transform: 'rotate(0) scale(1)' }], { duration: 220, easing: 'cubic-bezier(.3,1.5,.5,1)' }); }
+        if (vorherAn) { const neuAn = [...an].filter(q => !vorherAn.has(q)); if (neuAn.length) { WsFx.ton('licht'); neuAn.forEach(q => { const el = gitter.children[q]; WsFx.auftauchen(el.firstChild, 340, 160); setTimeout(() => WsFx.funkenAn(el, FARBE[ziele.get(q).f], 8, 30), 200); }); } }
+        vorherAn = an;
         return an;
       }
       function kippen(p) {
         const s = sp.get(p); if (vorbei || !s || s.fest) return;
-        s.s = 1 - s.s; griffe++;
-        const an = zeichnen();
+        s.s = 1 - s.s; griffe++; WsFx.ton('drehen');
+        const an = zeichnen(p);
         if (an.size === ziele.size) {
-          vorbei = true; const st = griffe <= grenze3 ? 3 : griffe <= grenze2 ? 2 : 1;
+          vorbei = true; WsFx.ton('fertig'); const st = griffe <= grenze3 ? 3 : griffe <= grenze2 ? 2 : 1;
           setTimeout(() => ctx.gewonnen(st, `${griffe} Handgriffe (Richtwert ${grenze3}).`), 500);
         }
       }

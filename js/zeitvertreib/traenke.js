@@ -55,28 +55,56 @@
       }
       const oben = f => f[f.length - 1];
       const kann = (a, b) => a !== b && fl[a].length && fl[b].length < H && !gesperrt(a) && !gesperrt(b) && (!fl[b].length || oben(fl[b]) === oben(fl[a]));
-      function tippen(i) {
+      async function tippen(i) {
         if (ctx.vorbei) return;
-        if (gesperrt(i)) { ctx.meldung('Versiegelt – erst einen Trank fertig mischen', 1400); return; }
-        if (gewaehlt === null) { if (fl[i].length) gewaehlt = i; zeichnen(); return; }
+        if (gesperrt(i)) { WsFx.ton('nein'); WsFx.wackeln(regal.children[i]); ctx.meldung('Versiegelt – erst einen Trank fertig mischen', 1400); return; }
+        if (gewaehlt === null) { if (fl[i].length) { gewaehlt = i; WsFx.ton('plopp'); } zeichnen(); return; }
         if (gewaehlt === i) { gewaehlt = null; zeichnen(); return; }
         const a = gewaehlt; gewaehlt = null;
-        if (!kann(a, i)) { if (fl[i].length) gewaehlt = i; zeichnen(); if (fl[i].length >= H || (fl[i].length && oben(fl[i]) !== oben(fl[a]))) ctx.meldung('Passt nicht', 900); return; }
+        if (!kann(a, i)) {
+          const falsch = fl[i].length >= H || (fl[i].length && oben(fl[i]) !== oben(fl[a]));
+          if (fl[i].length) gewaehlt = i; zeichnen();
+          if (falsch) { WsFx.ton('nein'); WsFx.wackeln(regal.children[i]); ctx.meldung('Passt nicht', 900); }
+          return;
+        }
         verlauf.push({ fl: fl.map(f => f.slice()), sichtbar: sichtbar.map(s => s.slice()) });
-        const c = oben(fl[a]);
-        while (fl[a].length && oben(fl[a]) === c && fl[i].length < H) { fl[i].push(fl[a].pop()); sichtbar[a].pop(); sichtbar[i].push(true); }
+        const c = oben(fl[a]), vonLaenge = fl[a].length, zuLaenge = fl[i].length;
+        let k = 0; while (fl[a].length - k > 0 && fl[a][fl[a].length - 1 - k] === c && zuLaenge + k < H) k++;
+        // Zustand sofort ändern (Zählung und weitere Antipper bleiben exakt), die Bewegung läuft nur als Bild hinterher
+        const quelle = regal.children[a], ziel = regal.children[i];
+        const qs = quelle.querySelector('.tr-koerper').children;
+        const raus = Array.from({ length: k }, (_, j) => qs[vonLaenge - 1 - j]).filter(Boolean);
+        for (let j = 0; j < k; j++) { fl[i].push(fl[a].pop()); sichtbar[a].pop(); sichtbar[i].push(true); }
         fl.forEach((f, j) => { if (f.length) sichtbar[j][f.length - 1] = true; });
-        zuege++; zeichnen();
+        zuege++;
+        const stand = zuege;
+        // Gießen: Quellflasche neigt sich zur Zielflasche, oberste Schichten laufen aus
+        const [qx] = WsFx.mitte(quelle), [zx] = WsFx.mitte(ziel), rechts = zx > qx;
+        if (quelle.animate && !WsFx.ruhig) quelle.animate([{ transform: 'translateY(-14px) rotate(0)' }, { transform: `translateY(-22px) rotate(${rechts ? 28 : -28}deg)` }, { transform: 'translateY(0) rotate(0)' }], { duration: 160 + k * 90, easing: 'ease-in-out' });
+        WsFx.ton('giessen', k);
+        raus.forEach((el, j) => { if (!el.animate) return; el.style.transformOrigin = 'top'; el.animate([{ transform: 'scaleY(1)', opacity: 1 }, { transform: 'scaleY(0)', opacity: 0 }], { duration: WsFx.ruhig ? 50 : 110, delay: WsFx.ruhig ? 0 : j * 70, easing: 'ease-in', fill: 'forwards' }); });
+        await WsFx.warte(90 + k * 70);
+        if (stand !== zuege) return; // schon weitergespielt: das nächste Bild übernimmt
+        zeichnen();
+        const zs = regal.children[i].querySelector('.tr-koerper').children;
+        for (let j = 0; j < k; j++) { const el = zs[zuLaenge + j]; if (el && el.animate) { el.style.transformOrigin = 'bottom'; el.animate([{ transform: 'scaleY(0)', filter: 'brightness(1.6)' }, { transform: 'scaleY(1)', filter: 'brightness(1)' }], { duration: WsFx.ruhig ? 60 : 150, delay: WsFx.ruhig ? 0 : j * 70, easing: 'ease-out', fill: 'backwards' }); } }
+        // aufgedeckte trübe Schicht kurz zeigen
+        const neuSicht = regal.children[a].querySelector('.tr-koerper').children[fl[a].length - 1];
+        if (L.trueb && neuSicht && fl[a].length) WsFx.auftauchen(neuSicht, 300);
+        if (fl[i].length === H && einfarbig(fl[i])) {
+          WsFx.ton('fertig'); WsFx.funkenAn(regal.children[i], FARBEN[fl[i][0]][0], 14, 46); WsFx.federn(regal.children[i], 300);
+          if (fertig() === 1 && L.siegel != null && L.siegel >= 0) ctx.meldung('Das Siegel ist gebrochen', 1200);
+        }
         if (fl.every(f => !f.length || (f.length === H && einfarbig(f)))) {
           const s = zuege <= grenze3 ? 3 : zuege <= grenze2 ? 2 : 1;
-          setTimeout(() => ctx.gewonnen(s, `${zuege} Züge (Richtwert ${grenze3}).`), 350);
+          setTimeout(() => ctx.gewonnen(s, `${zuege} Züge (Richtwert ${grenze3}).`), 450);
         } else if (!hatZug()) ctx.meldung('Kein Zug mehr möglich – ↶ oder ↺', 2500);
       }
       function hatZug() { for (let a = 0; a < fl.length; a++) for (let b = 0; b < fl.length; b++) if (kann(a, b)) return true; return false; }
       function zurueck() {
         const v = verlauf.pop(); if (!v) return;
         fl.splice(0, fl.length, ...v.fl); sichtbar.splice(0, sichtbar.length, ...v.sichtbar);
-        zuege++; gewaehlt = null; zeichnen();
+        zuege++; gewaehlt = null; WsFx.ton('zurueck'); zeichnen();
       }
       zeichnen();
       return { stopp() {}, _test: { fl: () => fl, tippen } };
