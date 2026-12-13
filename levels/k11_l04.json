@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Wie viele Mann?",
  "buch": "Bd. 2, Kap. 12 (erster Teil)",
- "bild": "bilder/kap11/k11_04_wie-viele-mann.svg",
+ "bild": "bilder/kap11/k11_04_wie-viele-mann.webp",
  "szene": "Der Nautilus fährt weiter nach Süden. Will Nemo etwa zum Pol? Ned spricht kaum noch; wenn er Nemo trifft, funkeln seine Augen. Am 14. März kommt er mit Conseil zu Arronax: „Wie viele Mann sind an Bord?“ Zum Steuern genügen wohl zehn, meint Arronax. Aber vielleicht ist der Nautilus eine Zuflucht für alle, die mit der Erde gebrochen haben. „Mein Herr könnte es ausrechnen“, sagt Conseil, „aus der Luft, die der Nautilus fasst.“",
  "sternzeit": null,
  "schritte": [
@@ -46,5 +46,6 @@
  "logbuch": {
   "titel": "Tonne",
   "text": "Hier ein Raummaß: Eine Tonne fasst tausend Liter. Der Nautilus fasst fünfzehnhundert Tonnen."
- }
+ },
+ "bildLoesung": "bilder/kap11/k11_04b_ned-geht.webp"
 }

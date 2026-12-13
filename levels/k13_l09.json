@@ -5,7 +5,7 @@
  "level": 9,
  "titel": "Der Orkan",
  "buch": "Bd. 2, Kap. 19 (Schluss)",
- "bild": "bilder/kap13/k13_09_der-orkan.svg",
+ "bild": "bilder/kap13/k13_09_der-orkan.webp",
  "szene": "Der Himmel wird milchig weiß, Wolken türmen sich, das Barometer fällt. Am 18. Mai, vor Long Island, wenige Meilen vor New York, bricht das Gewitter los. Statt in die Tiefe zu tauchen, bleibt Nemo an der Oberfläche. Er bindet sich auf der Plattform fest; Arronax tut es ihm nach, um den Sturm zu bewundern und den Mann, der ihm trotzt.",
  "sternzeit": null,
  "schritte": [
@@ -101,5 +101,6 @@
  "logbuch": {
   "titel": "König der Stürme",
   "text": "So nennt Arronax den Golfstrom: Die verschiedenen Temperaturen der Luft über ihm erzeugen gewaltige Wirbelstürme."
- }
+ },
+ "bildLoesung": "bilder/kap13/k13_09b_die-stille-tiefe.webp"
 }

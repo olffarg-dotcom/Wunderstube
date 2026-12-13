@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "An Südamerika entlang",
  "buch": "Bd. 2, Kap. 17 (erster Teil)",
- "bild": "bilder/kap13/k13_02_an-suedamerika-entlang.svg",
+ "bild": "bilder/kap13/k13_02_an-suedamerika-entlang.webp",
  "szene": "Am 1. April zeigt sich im Westen Feuerland. Ned glaubt den Berg Sarmiento zu sehen: „Ist sein Gipfel von Dünsten frei, gibt es gutes Wetter. Ein natürliches Barometer, das mich nie getäuscht hat.“ Der Gipfel ist klar. Durch die Fenster sieht Arronax Riesentang, bis dreihundert Meter lang, zäh wie Taue. Dann geht es mit äußerster Schnelligkeit nach Norden, an Patagonien vorbei. Nemo meidet die bewohnten Küsten Brasiliens.",
  "sternzeit": null,
  "schritte": [
@@ -251,5 +251,6 @@
  "logbuch": {
   "titel": "Falkland-Inseln",
   "text": "Inselgruppe vor Südamerika; sie gehört den Engländern und hieß früher, als sie französisch war, Malouinen."
- }
+ },
+ "bildLoesung": "bilder/kap13/k13_02b_der-amazonas.webp"
 }

@@ -5,7 +5,7 @@
  "level": 6,
  "titel": "Ins Packeis",
  "buch": "Bd. 2, Kap. 13 (erster Teil)",
- "bild": "bilder/kap11/k11_06_ins-packeis.svg",
+ "bild": "bilder/kap11/k11_06_ins-packeis.webp",
  "szene": "Am 14. März zeigt sich unter dem 55. Breitengrad das erste Treibeis. Ein blendend weißer Streifen am Himmel kündigt eine Eisbank an. Die Blöcke werden größer: manche mit grünen Adern, andere wie riesige Amethyste, auf denen Tausende Polarvögel nisten. Nemo steht oft auf der Plattform, schweigend; dann übernimmt er selbst das Manöver. Am 16. März um acht Uhr früh kreuzt der Nautilus den südlichen Polarkreis. „Wohin fährt er denn?“ – „Vorwärts“, sagt Conseil.",
  "sternzeit": null,
  "schritte": [
@@ -169,5 +169,6 @@
  "logbuch": {
   "titel": "Südlicher Polarkreis",
   "text": "Breitenkreis bei etwa 66,5° südlicher Breite; südlich davon geht die Sonne im Winter tagelang nicht auf."
- }
+ },
+ "bildLoesung": "bilder/kap11/k11_06b_die-eisdecke.webp"
 }

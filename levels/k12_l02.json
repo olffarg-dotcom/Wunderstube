@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Der Eistunnel",
  "buch": "Bd. 2, Kap. 15 (Schluss)",
- "bild": "bilder/kap12/k12_02_der-eistunnel.svg",
+ "bild": "bilder/kap12/k12_02_der-eistunnel.webp",
  "szene": "Die Läden öffnen sich. Der Nautilus schwimmt frei, doch zehn Meter zu beiden Seiten ragt eine glänzende Eiswand. Das Licht der Leuchte bricht sich im Eis wie in einer Mine von Edelsteinen, Saphir und Smaragd. „Wie herrlich!“, ruft Conseil. „Prachtvoll“, gibt Ned zu, „ich bin entrüstet, dass ich nicht nein sagen kann.“ Dann nimmt der Nautilus Fahrt auf, und Conseil hält sich die Augen zu: „Schaue nicht, mein Herr!“ Die Eiswände blitzen wie eine Scheide von Blitzen.",
  "sternzeit": null,
  "schritte": [
@@ -121,5 +121,6 @@
  "logbuch": {
   "titel": "Saphir und Smaragd",
   "text": "Edelsteine: Der Saphir leuchtet blau, der Smaragd grün. So schimmern die Eiswände im Licht der Leuchte."
- }
+ },
+ "bildLoesung": "bilder/kap12/k12_02b_der-kerker.webp"
 }

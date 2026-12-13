@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Luft!",
  "buch": "Bd. 2, Kap. 17 (Anfang)",
- "bild": "bilder/kap13/k13_01_luft.svg",
+ "bild": "bilder/kap13/k13_01_luft.webp",
  "szene": "Wie Arronax auf die Plattform kam, weiß er nicht; vielleicht hat Ned ihn hinaufgetragen. Er atmet, die drei trinken die Seeluft in vollen Zügen. „Jetzt braucht mein Herr nicht mehr mit Angst zu atmen“, sagt Conseil, „es ist genug da für jedermann!“ Arronax dankt den beiden. „Es war nur ein Rechenexempel“, wehrt Ned ab. „Ihr Dasein ist mehr wert als das unsrige.“ – „Nein, Ned. Über einen edlen und guten Menschen geht nichts, und das seid ihr!“",
  "sternzeit": 40,
  "schritte": [
@@ -68,5 +68,6 @@
  "logbuch": {
   "titel": "Kap Horn",
   "text": "Die Südspitze Amerikas. Der Nautilus passiert sie am 31. März um sieben Uhr abends."
- }
+ },
+ "bildLoesung": "bilder/kap13/k13_01b_der-sarmiento.webp"
 }

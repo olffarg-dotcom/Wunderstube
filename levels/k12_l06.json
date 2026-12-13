@@ -5,7 +5,7 @@
  "level": 6,
  "titel": "Durchbruch",
  "buch": "Bd. 2, Kap. 16 (Schluss)",
- "bild": "bilder/kap12/k12_06_durchbruch.svg",
+ "bild": "bilder/kap12/k12_06_durchbruch.webp",
  "szene": "Nemo bewahrt seine Kaltblütigkeit. Er denkt, er handelt. Die Männer kommen an Bord, die doppelte Pforte schließt sich. „Ein letzter Wurf im Spiel um unsere Rettung.“",
  "sternzeit": 60,
  "schritte": [
@@ -178,5 +178,6 @@
  "logbuch": {
   "titel": "Ned und Conseil",
   "text": "Im Eis haben die beiden Gefährten Arronax ihre letzte Luft gegeben. Arronax vergisst ihnen das nie."
- }
+ },
+ "bildLoesung": "bilder/kap12/k12_06b_die-reine-luft.webp"
 }

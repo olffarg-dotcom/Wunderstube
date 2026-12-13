@@ -5,7 +5,7 @@
  "level": 7,
  "titel": "Genug!",
  "buch": "Bd. 2, Kap. 22 (zweiter Teil)",
- "bild": "bilder/kap14/k14_07_genug.svg",
+ "bild": "bilder/kap14/k14_07_genug.webp",
  "szene": "Zehn Uhr. Arronax öffnet behutsam seine Tür; sie scheint in den Angeln zu knarren. Er schleicht durch die dunklen Gänge, bleibt bei jedem Schritt stehen.",
  "sternzeit": null,
  "schritte": [
@@ -44,5 +44,6 @@
  "logbuch": {
   "titel": "Nemos letzte Worte",
   "text": "„Allmächtiger Gott! Genug! Genug!“ Ob es Gewissensbisse waren, lässt das Buch offen."
- }
+ },
+ "bildLoesung": "bilder/kap14/k14_07b_das-boot.webp"
 }

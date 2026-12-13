@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Die Südwale",
  "buch": "Bd. 2, Kap. 12 (zweiter Teil)",
- "bild": "bilder/kap11/k11_05_die-suedwale.svg",
+ "bild": "bilder/kap11/k11_05_die-suedwale.webp",
  "szene": "Gegen elf Uhr gerät der Nautilus an der Oberfläche unter einen Trupp Wale. Ned erinnert sich an seine Tage als Harpunier. „Sind die hier ebenso groß wie im Norden?“ Er erzählt von Pottfischen, die man für Inseln hält, und vom Wal mit der Harpune aus der Beringstraße, den er bei Grönland fand. Dann eilt er zu Nemo und bittet um eine Jagd, „sei’s auch nur, um mein Handwerk nicht zu vergessen“.",
  "sternzeit": null,
  "schritte": [
@@ -130,5 +130,6 @@
  "logbuch": {
   "titel": "Pottfisch",
   "text": "Alter Name des Pottwals: bis fünfundzwanzig Meter lang, der riesige Kopf ein Drittel des Körpers, kräftige Zähne. Im Kopf trägt er das kostbare Walrat."
- }
+ },
+ "bildLoesung": "bilder/kap11/k11_05b_die-wale-in-ruhe.webp"
 }

@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Das Kriegsschiff",
  "buch": "Bd. 2, Kap. 21 (erster Teil)",
- "bild": "bilder/kap14/k14_04_das-kriegsschiff.svg",
+ "bild": "bilder/kap14/k14_04_das-kriegsschiff.webp",
  "szene": "Der Nautilus steigt auf. Ein dumpfer Knall. „Ein Kanonenschuss“, sagt Ned. Das Dampfschiff kommt mit verstärkter Kraft näher. „Wenn es nur eine Meile entfernt fährt, stürze ich mich ins Meer“, sagt Ned. „Ich bugsiere meinen Herrn hinüber“, sagt Conseil. Da steigt vorn am Kriegsschiff eine weiße Dampfwolke auf, ein Körper spritzt ins Meer. „Sie schießen auf uns!“",
  "sternzeit": 45,
  "schritte": [
@@ -125,5 +125,6 @@
  "logbuch": {
   "titel": "Zweidecker",
   "text": "Kriegsschiff mit zwei Reihen Kanonen übereinander. Dieses ist gepanzert und hat einen Sporn am Bug."
- }
+ },
+ "bildLoesung": "bilder/kap14/k14_04b_die-schwarze-flagge.webp"
 }

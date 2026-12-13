@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Über den Atlantik",
  "buch": "Bd. 2, Kap. 20 (erster Teil)",
- "bild": "bilder/kap14/k14_01_ueber-den-atlantik.svg",
+ "bild": "bilder/kap14/k14_01_ueber-den-atlantik.webp",
  "szene": "Der Sturm hat den Nautilus nach Osten geworfen; jede Hoffnung auf New York oder den St. Lorenz ist dahin. Ned zieht sich zurück wie Nemo. Durch Nebel fährt der Nautilus über einen Meeresgrund voller Wracks. Auf der Neufundlandbank wimmelt es von Kabeljau. „Ich dachte, sie wären platt wie Seezungen“, sagt Conseil. „Platt sind sie beim Krämer“, sagt Arronax, „im Wasser sind sie rund. Weißt du, wie viele Eier man in einem einzigen Weibchen gezählt hat?“ – „Fünfhunderttausend.“ – „Elf Millionen.“",
  "sternzeit": null,
  "schritte": [
@@ -100,5 +100,6 @@
  "logbuch": {
   "titel": "Neufundlandbank",
   "text": "Flache Stelle im Atlantik vor Neufundland, angeschwemmt von Golfstrom und kalter Gegenströmung. Lieblingsort des Kabeljaus."
- }
+ },
+ "bildLoesung": "bilder/kap14/k14_01b_hier.webp"
 }

@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Kraken",
  "buch": "Bd. 2, Kap. 18 (erster Teil)",
- "bild": "bilder/kap13/k13_05_kraken.svg",
+ "bild": "bilder/kap13/k13_05_kraken.webp",
  "szene": "Nemo meidet den Golf von Mexiko und die Antillen. Ned hatte dort auf eine Flucht gehofft; seit sechs Monaten sind sie gefangen. Am 20. April, bei den Lucayischen Inseln, ragen steile Felswände mit schwarzen Löchern und Riesentang auf. Ned bemerkt ein Wimmeln im Tang. „Polypenhöhlen“, sagt Arronax. „Kraken!“, ruft Conseil. „Niemand überzeugt mich, dass es solche Tiere gibt“, sagt Ned. Conseil: „Ich habe mit eigenen Augen gesehen, wie ein Polyp ein Schiff hinabzog.“ – „Wo denn?“ – „In St. Malo.“ – „Im Hafen?“ – „Nein, in einer Kirche. Auf einem Gemälde.“",
  "sternzeit": 40,
  "schritte": [
@@ -77,5 +77,6 @@
  "logbuch": {
   "titel": "Kalmar Bouguer",
   "text": "So wollte man den Riesenkalmar nennen, den Kommandant Bouguer von der „Alecton“ 1861 bei Teneriffa sah. Ein Teil seines Schwanzes blieb in der Schlinge der Mannschaft zurück."
- }
+ },
+ "bildLoesung": "bilder/kap13/k13_05b_das-bild-in-st-malo.webp"
 }

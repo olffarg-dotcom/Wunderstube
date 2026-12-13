@@ -5,7 +5,7 @@
  "level": 7,
  "titel": "Der Golfstrom",
  "buch": "Bd. 2, Kap. 19 (erster Teil)",
- "bild": "bilder/kap13/k13_07_der-golfstrom.svg",
+ "bild": "bilder/kap13/k13_07_der-golfstrom.webp",
  "szene": "Nemos Schmerz ist unermesslich; er hat den zweiten Gefährten verloren. Zehn Tage treibt der Nautilus ziellos. Erst am 1. Mai fährt er entschlossen nach Norden, in den Golfstrom, den größten Fluss im Meer: mit eigenen Ufern, eigener Wärme, eigenen Fischen. Zu Mittag lädt Arronax Conseil ein, die Hände ins Wasser zu tauchen. Conseil spürt weder Wärme noch Kälte: Das Wasser ist beinahe blutwarm.",
  "sternzeit": null,
  "schritte": [
@@ -149,5 +149,6 @@
  "logbuch": {
   "titel": "Golfstrom",
   "text": "Warme Meeresströmung im Atlantik: im Mittel dreitausend Fuß tief und sechzig Meilen breit. Sie bringt Wärme bis an die Küsten Europas."
- }
+ },
+ "bildLoesung": "bilder/kap13/k13_07b_die-zwei-wasser.webp"
 }

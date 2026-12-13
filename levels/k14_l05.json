@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Gehen Sie hinab!",
  "buch": "Bd. 2, Kap. 21 (Schluss)",
- "bild": "bilder/kap14/k14_05_gehen-sie-hinab.svg",
+ "bild": "bilder/kap14/k14_05_gehen-sie-hinab.webp",
  "szene": "Nemo zuckt die Achseln, als eine Kugel vom Rumpf abprallt. Fünfzehn seiner Männer umgeben ihn. Arronax versucht, ihn aufzuhalten.",
  "sternzeit": null,
  "schritte": [
@@ -100,5 +100,6 @@
  "logbuch": {
   "titel": "Hekatombe",
   "text": "Altgriechisch: ein großes Opfer von hundert Tieren. Das Buch nennt so den Untergang des Kriegsschiffs."
- }
+ },
+ "bildLoesung": "bilder/kap14/k14_05b_das-bild-an-der-wand.webp"
 }

@@ -5,7 +5,7 @@
  "level": 6,
  "titel": "Der Kalmar",
  "buch": "Bd. 2, Kap. 18 (Schluss)",
- "bild": "bilder/kap13/k13_06_der-kalmar.svg",
+ "bild": "bilder/kap13/k13_06_der-kalmar.webp",
  "szene": "Vor dem Fenster bewegt sich ein Kalmar von kolossaler Größe, acht Meter lang. Er schwimmt rückwärts auf den Nautilus zu, mit starrem Blick aus riesigen graugrünen Augen. Seine Arme sitzen am Kopf, daher der Name Kopffüßler. Arronax überwindet seinen Widerwillen, nimmt einen Bleistift und zeichnet ihn ab. Bald zählt er sieben solcher Tiere; sie geleiten den Nautilus und kratzen mit den Schnäbeln am Rumpf.",
  "sternzeit": 45,
  "schritte": [
@@ -85,5 +85,6 @@
  "logbuch": {
   "titel": "Kopffüßler",
   "text": "Weichtiere wie Kalmar, Krake und Sepia: Ihre Arme sitzen am Kopf. Der Kalmar hat einen hornigen Schnabel und drei Herzen."
- }
+ },
+ "bildLoesung": "bilder/kap13/k13_06b_nemos-traenen.webp"
 }

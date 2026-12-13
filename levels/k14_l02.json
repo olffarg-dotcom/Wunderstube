@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Das Kabel",
  "buch": "Bd. 2, Kap. 20 (zweiter Teil)",
- "bild": "bilder/kap14/k14_02_das-kabel.svg",
+ "bild": "bilder/kap14/k14_02_das-kabel.webp",
  "szene": "Am 17. Mai liegt auf dem Grund, in 2800 Meter Tiefe, eine lange Schlange. Conseil hält sie für eine Riesenschlange. Es ist das Kabel über den Atlantik, mit Muschelresten und einer steinigen Schicht bedeckt, die es schützt. Arronax erzählt seine Geschichte.",
  "sternzeit": null,
  "schritte": [
@@ -83,5 +83,6 @@
  "logbuch": {
   "titel": "Great Eastern",
   "text": "Riesiger Dampfer, der 1866 das Kabel durch den Atlantik legte. Im Buch Bd. 1 kreuzt der Nautilus schon einmal ihren Weg."
- }
+ },
+ "bildLoesung": "bilder/kap14/k14_02b_die-great-eastern.webp"
 }

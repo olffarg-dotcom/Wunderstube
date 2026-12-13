@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Siedendes Wasser",
  "buch": "Bd. 2, Kap. 16 (zweiter Teil)",
- "bild": "bilder/kap12/k12_04_siedendes-wasser.svg",
+ "bild": "bilder/kap12/k12_04_siedendes-wasser.webp",
  "szene": "Am Morgen merkt Arronax beim Arbeiten: Die Seitenwände rücken näher. Das stille Wasser ringsum gefriert. Am 26. März, beim fünften Meter, ist die linke Wand schon fast vier Meter herangekommen. Die Hacke fällt ihm aus der Hand. Nemo führt ihn in den Salon. „Wäre mein Nautilus stark genug, dann käme uns das Gefrieren zu Hilfe: Es würde das Eis sprengen, wie es Steine sprengt!“ – „Er würde platt wie ein Stück Blech.“ – „Ich weiß.“ Übermorgen sind die Behälter leer. Da entfährt es Nemo: „Siedendes Wasser!“",
  "sternzeit": null,
  "schritte": [
@@ -90,5 +90,6 @@
  "logbuch": {
   "titel": "Destillation",
   "text": "Wasser wird verdampft und wieder abgekühlt; so entsteht aus Meerwasser Trinkwasser. Nemo nutzt die Apparate jetzt, um Wasser zum Sieden zu bringen."
- }
+ },
+ "bildLoesung": "bilder/kap12/k12_04b_dampf-im-eis.webp"
 }

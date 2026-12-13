@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Der Vengeur",
  "buch": "Bd. 2, Kap. 20 (Schluss)",
- "bild": "bilder/kap14/k14_03_der-vengeur.svg",
+ "bild": "bilder/kap14/k14_03_der-vengeur.webp",
  "szene": "Der Nautilus sinkt senkrecht auf 833 Meter und ruht auf dem Grund. Die Läden öffnen sich. Links liegt unter einer Decke weißer Muscheln wie unter Schnee eine große Masse: ein Schiff ohne Masten, längst versunken. Neben Arronax spricht Nemo langsam.",
  "sternzeit": null,
  "schritte": [
@@ -96,5 +96,6 @@
  "logbuch": {
   "titel": "Vengeur",
   "text": "Französisches Linienschiff, gesunken am 1. Juni 1794 (13. Prairial des Jahres II) im Atlantik. Der Name bedeutet „der Rächer“."
- }
+ },
+ "bildLoesung": "bilder/kap14/k14_03b_das-wrack-im-schnee.webp"
 }

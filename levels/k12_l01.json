@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Ein Unfall",
  "buch": "Bd. 2, Kap. 15 (erster Teil)",
- "bild": "bilder/kap12/k12_01_ein-unfall.svg",
+ "bild": "bilder/kap12/k12_01_ein-unfall.webp",
  "szene": "Am 22. März um sechs Uhr früh beginnt die Abfahrt. Zwölf Grad unter Null, das Südkreuz strahlt im Zenit, das Meer beginnt zu gefrieren. Der Nautilus taucht auf tausend Fuß und fährt nach Norden, unter die Eisdecke. Um drei Uhr nachts wird Arronax durch einen heftigen Stoß aus dem Bett geschleudert. Im Salon sind die Möbel umgestürzt. Die Bilder der rechten Wand liegen fest an der Tapete, die der linken stehen unten einen Fuß ab: Der Nautilus liegt auf der rechten Seite, unbeweglich. Das Manometer zeigt dreihundertsechzig Meter. Nach zwanzig Minuten kommt Nemo. „Ein Zwischenfall, Kapitän?“ – „Nein. Diesmal ein Unfall.“",
  "sternzeit": null,
  "schritte": [
@@ -101,5 +101,6 @@
  "logbuch": {
   "titel": "Schwerpunkt",
   "text": "Der Punkt, um den sich ein Körper im Gleichgewicht hält. Wird ein Eisberg unten weggeschmolzen, wandert sein Schwerpunkt, und er kippt."
- }
+ },
+ "bildLoesung": "bilder/kap12/k12_01b_der-umgestuerzte-berg.webp"
 }
