@@ -1,0 +1,182 @@
+{
+ "id": "k12_l06",
+ "kapitel": 12,
+ "kapitelTitel": "Gefangen im Eis",
+ "level": 6,
+ "titel": "Durchbruch",
+ "buch": "Bd. 2, Kap. 16 (Schluss)",
+ "bild": "bilder/kap12/k12_06_durchbruch.svg",
+ "szene": "Nemo bewahrt seine Kaltblütigkeit. Er denkt, er handelt. Die Männer kommen an Bord, die doppelte Pforte schließt sich. „Ein letzter Wurf im Spiel um unsere Rettung.“",
+ "sternzeit": 60,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Nemos Plan: Ordne die Schritte. Eine Karte gehört nicht dazu.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "Schluss"
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Der Nautilus wird leichter gemacht und hebt sich vom Eisboden"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Man zieht ihn über die ausgehauene Grube"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Die Behälter füllen sich, er senkt sich in die Grube"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Alle Männer an Bord, die Pforte geschlossen"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Die Hähne weit offen: hundert Kubikmeter Wasser stürzen ein"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Das Eis kracht und zerreißt wie Papier"
+    },
+    {
+     "id": "s1",
+     "platz": null,
+     "text": "Ned sprengt das Eis mit Pulver"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Erst leicht, dann über die Grube, hinein, Männer an Bord, dann das schwere Wasser – und das Eis bricht."
+   ],
+   "notiz": "Nemos Plan (Bd. 2, Kap. 16): Der Nautilus wird leichter gemacht und hebt sich vom Eisboden. Man zieht ihn über die ausgehauene Grube. Seine Behälter werden gefüllt, er senkt sich in die Grube. Die ganze Mannschaft kommt an Bord, die doppelte Pforte wird geschlossen. Die Hähne werden weit geöffnet: hundert Kubikmeter Wasser stürzen ein und machen ihn um hunderttausend Kilogramm schwerer. Das Eis kracht und zerreißt wie Papier.\n\nDann treiben die Pumpen das Wasser hinaus, die Schraube treibt nach Norden. Zwanzig Fuß unter der Oberfläche trennt nur noch ein Eisfeld sie von der Luft. Mit Wasser im Heck senkt sich das Hinterteil, der Bug zeigt nach oben. Wie ein Widder greift der Nautilus das Eis an, zieht sich zurück, stößt wieder und gelangt mit einem letzten Stoß auf das Eis hinauf."
+  },
+  {
+   "mechanik": "zahlenrad",
+   "ohneZeit": true,
+   "aufgabe": "Ein letzter Wurf im Spiel um die Rettung.",
+   "frage": "Hundert Kubikmeter Wasser machen den Nautilus um 100 000 Kilogramm schwerer. Wie viele Kilogramm wiegt ein Kubikmeter Wasser?",
+   "vorText": "100 000 : 100 =",
+   "nachText": "Kilogramm",
+   "loesung": 1000,
+   "stellen": 4,
+   "tipps": [
+    "Streiche zwei Nullen."
+   ]
+  },
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Hinauf! Ordne, wie der Nautilus die letzte Eisschicht durchbricht. Eine Karte stimmt nicht.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "Schluss"
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Die Pumpen leeren die Behälter"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Die Schraube treibt nach Norden"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Zwanzig Fuß unter der Oberfläche: nur noch ein Eisfeld"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Wasser hinten hinein: Heck gesenkt, Bug nach oben"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Wie ein Widder gegen das Eis, zurück und wieder dagegen"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Mit einem letzten Stoß auf das Eis hinauf"
+    },
+    {
+     "id": "s1",
+     "platz": null,
+     "text": "Der Nautilus wartet, bis das Eis schmilzt"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Erst steigen und fahren, dann schräg stellen und rammen, bis er durch ist. Warten kann niemand mehr."
+   ]
+  }
+ ],
+ "aufloesung": "Wie eine Kugel sinkt der Nautilus durch das zersprengte Eis. Die Pumpen bremsen den Fall, die Schraube treibt ihn mit höchster Geschwindigkeit nach Norden. Arronax liegt auf dem Divan der Bibliothek und hört und sieht nichts mehr. Da dringen einige Tropfen Luft in seine Lungen. Ned und Conseil haben in einem Apparat einen Rest Luft aufgespart und geben ihn ihm, statt selbst zu atmen. Er will den Apparat zurückschieben; sie halten ihm die Hände. Es ist elf Uhr, der 28. März. Mit einem letzten Stoß bricht der Nautilus durch das Eis. Die Luke springt auf, und die reine Luft strömt in alle Räume.",
+ "belohnung": {
+  "ep": 300,
+  "perlen": 30,
+  "hinweis": "† Platzhalter",
+  "titel": "Durch das Eis"
+ },
+ "logbuch": {
+  "titel": "Ned und Conseil",
+  "text": "Im Eis haben die beiden Gefährten Arronax ihre letzte Luft gegeben. Arronax vergisst ihnen das nie."
+ }
+}

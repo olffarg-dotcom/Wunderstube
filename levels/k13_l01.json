@@ -1,0 +1,72 @@
+{
+ "id": "k13_l01",
+ "kapitel": 13,
+ "kapitelTitel": "Riesenpolypen und Golfstrom",
+ "level": 1,
+ "titel": "Luft!",
+ "buch": "Bd. 2, Kap. 17 (Anfang)",
+ "bild": "bilder/kap13/k13_01_luft.svg",
+ "szene": "Wie Arronax auf die Plattform kam, weiß er nicht; vielleicht hat Ned ihn hinaufgetragen. Er atmet, die drei trinken die Seeluft in vollen Zügen. „Jetzt braucht mein Herr nicht mehr mit Angst zu atmen“, sagt Conseil, „es ist genug da für jedermann!“ Arronax dankt den beiden. „Es war nur ein Rechenexempel“, wehrt Ned ab. „Ihr Dasein ist mehr wert als das unsrige.“ – „Nein, Ned. Über einen edlen und guten Menschen geht nichts, und das seid ihr!“",
+ "sternzeit": 40,
+ "schritte": [
+  {
+   "mechanik": "sortieren-a",
+   "aufgabe": "Wohin fährt der Nautilus? Wische jede Karte – oder tippe das Fach an.",
+   "tempo": 2,
+   "faecher": [
+    {
+     "id": "nord",
+     "name": "Nach Norden",
+     "symbol": "⬆",
+     "richtung": "links"
+    },
+    {
+     "id": "unklar",
+     "name": "Unklar",
+     "symbol": "?",
+     "richtung": "rechts"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Sie fahren der Sonne zu, und hier steht die Sonne im Norden",
+     "fach": "nord"
+    },
+    {
+     "text": "Der Polarkreis liegt bald hinter ihnen",
+     "fach": "nord"
+    },
+    {
+     "text": "Am 31. März sind sie der Spitze Amerikas gegenüber",
+     "fach": "nord"
+    },
+    {
+     "text": "Der Lieutenant trägt die Lage ein: durch den Atlantik nach Norden",
+     "fach": "nord"
+    },
+    {
+     "text": "Ob es in den Stillen oder den Atlantischen Ozean geht (am ersten Tag)",
+     "fach": "unklar"
+    },
+    {
+     "text": "Wohin der Nautilus am Ende fährt",
+     "fach": "unklar"
+    }
+   ],
+   "tipps": [
+    "† Was Arronax beobachtet, zeigt nach Norden. Was er nicht beantworten kann, bleibt unklar."
+   ],
+   "notiz": "Die Richtung (Bd. 2, Kap. 17): „Fahren wir in guter Richtung?“, fragt Conseil. „Ja, weil wir der Sonne zufahren, und hier ist die Sonne im Norden.“ Ob es in den Stillen oder den Atlantischen Ozean geht, weiß Arronax zuerst nicht. Bald ist der Polarkreis überschritten. Am 31. März um sieben Uhr abends sind sie der Spitze Amerikas gegenüber. Weil der Lieutenant täglich die Lage auf die Karte einträgt, sieht Arronax: Es geht durch den Atlantik nach Norden. Wohin der Nautilus fährt, kann er nicht sagen."
+  }
+ ],
+ "aufloesung": "„Wir sind auf ewig miteinander verbunden“, sagt Arronax gerührt. „Ich werde das missbrauchen“, sagt Ned: „Das Recht, Sie mitzunehmen, wenn ich diesen höllischen Nautilus verlasse.“ Nemo zeigt sich nicht mehr. „Dieser Kapitän ist ein ganzer Mann“, meint Conseil, „wir werden nicht bedauern, ihn gekannt zu haben.“ – „Besonders, wenn wir von ihm fort sind!“",
+ "belohnung": {
+  "ep": 150,
+  "perlen": 15,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Kap Horn",
+  "text": "Die Südspitze Amerikas. Der Nautilus passiert sie am 31. März um sieben Uhr abends."
+ }
+}

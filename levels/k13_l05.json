@@ -1,0 +1,81 @@
+{
+ "id": "k13_l05",
+ "kapitel": 13,
+ "kapitelTitel": "Riesenpolypen und Golfstrom",
+ "level": 5,
+ "titel": "Kraken",
+ "buch": "Bd. 2, Kap. 18 (erster Teil)",
+ "bild": "bilder/kap13/k13_05_kraken.svg",
+ "szene": "Nemo meidet den Golf von Mexiko und die Antillen. Ned hatte dort auf eine Flucht gehofft; seit sechs Monaten sind sie gefangen. Am 20. April, bei den Lucayischen Inseln, ragen steile Felswände mit schwarzen Löchern und Riesentang auf. Ned bemerkt ein Wimmeln im Tang. „Polypenhöhlen“, sagt Arronax. „Kraken!“, ruft Conseil. „Niemand überzeugt mich, dass es solche Tiere gibt“, sagt Ned. Conseil: „Ich habe mit eigenen Augen gesehen, wie ein Polyp ein Schiff hinabzog.“ – „Wo denn?“ – „In St. Malo.“ – „Im Hafen?“ – „Nein, in einer Kirche. Auf einem Gemälde.“",
+ "sternzeit": 40,
+ "schritte": [
+  {
+   "mechanik": "sortieren-a",
+   "aufgabe": "Legende oder Tatsache? Wische jede Karte – oder tippe das Fach an.",
+   "tempo": 2,
+   "faecher": [
+    {
+     "id": "legende",
+     "name": "Legende",
+     "symbol": "📜",
+     "richtung": "links"
+    },
+    {
+     "id": "tatsache",
+     "name": "Tatsache",
+     "symbol": "✔",
+     "richtung": "rechts"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Ein Polyp zieht ein großes Schiff in die Tiefe",
+     "fach": "legende"
+    },
+    {
+     "text": "Kraken so groß wie Wale",
+     "fach": "legende"
+    },
+    {
+     "text": "Fischer sehen oft fast zwei Meter lange Polypen",
+     "fach": "tatsache"
+    },
+    {
+     "text": "Die Museen in Triest und Montpellier haben zwei Meter große Polypen",
+     "fach": "tatsache"
+    },
+    {
+     "text": "1861 sieht die Mannschaft der „Alecton“ einen riesigen Kalmar",
+     "fach": "tatsache"
+    }
+   ],
+   "tipps": [
+    "† Das Kirchenbild und Wal-große Kraken sind Legende. Was Fischer, Museen und die Alecton gesehen haben, ist Tatsache."
+   ],
+   "notiz": "Polypen (Bd. 2, Kap. 18): Arronax: Das Gemälde in St. Malo, auf dem ein Polyp ein Schiff hinabzieht, stammt aus einer Legende. Riesige Polypen und Kalmare gibt es, doch sind sie nicht so groß wie Wale. Fischer sehen oft welche von fast zwei Metern; die Museen in Triest und Montpellier haben zwei Meter große. 1861 sah die Mannschaft der „Alecton“ bei Teneriffa einen riesigen Kalmar. Seither, sagt Arronax später, sind sieben Jahre vergangen."
+  },
+  {
+   "mechanik": "zahlenrad",
+   "ohneZeit": true,
+   "aufgabe": "Ist der Kalmar vor dem Fenster der von der Alecton?",
+   "frage": "Die Alecton begegnete ihm 1861; seitdem sind sieben Jahre vergangen. Welches Jahr ist jetzt?",
+   "vorText": "1861 + 7 =",
+   "nachText": "",
+   "loesung": 1868,
+   "stellen": 4,
+   "tipps": [
+    "Zähle sieben Jahre weiter."
+   ]
+  }
+ ],
+ "aufloesung": "„War er nicht etwa sechs Meter lang?“, fragt Conseil, der am Fenster steht. „Hatte er nicht acht Arme, die sich wie Schlangen bewegten? Große, vorstehende Augen? Ein Maul wie ein Papageienschnabel?“ – „Gerade so.“ – „Nun, wenn es meinem Herrn beliebt: Ist das da nicht der Kalmar Bouguer, so ist es doch sein Bruder.“ Ned stürzt ans Fenster.",
+ "belohnung": {
+  "ep": 150,
+  "perlen": 15,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Kalmar Bouguer",
+  "text": "So wollte man den Riesenkalmar nennen, den Kommandant Bouguer von der „Alecton“ 1861 bei Teneriffa sah. Ein Teil seines Schwanzes blieb in der Schlinge der Mannschaft zurück."
+ }
+}

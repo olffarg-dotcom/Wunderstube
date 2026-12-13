@@ -1,0 +1,96 @@
+{
+ "id": "k09_l03",
+ "kapitel": 9,
+ "kapitelTitel": "Griechenland, Mittelmeer, Vigo",
+ "level": 3,
+ "titel": "Siedendes Wasser",
+ "buch": "Bd. 2, Kap. 6 (Schluss)",
+ "bild": "bilder/kap09/k09_03_siedendes-wasser.webp",
+ "szene": "Am nächsten Nachmittag wird es im Salon unerträglich heiß. Arronax muss sein Byssuskleid ablegen. Das Manometer zeigt sechzig Fuß Tiefe; ein Brand an Bord? Nemo tritt ans Thermometer: „Zweiundvierzig Grad. Die Hitze kommt von außen. Wir fahren in siedendem Wasser.“ Die Läden öffnen sich: Das Meer ist weiß, Schwefeldämpfe wirbeln, das Wasser sprudelt wie in einem Kessel. „Nächst der Insel Santorin“, sagt Nemo, „im Kanal zwischen Nea Kamenni und Palea Kamenni. In vulkanischen Gegenden ist nie etwas fertig.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Inseln aus Feuer: Lege jedes Ereignis bei Santorin auf seine Zeit.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "Jahr 19"
+    },
+    {
+     "id": "g2",
+     "label": "Jahr 69"
+    },
+    {
+     "id": "g3",
+     "label": "3. Februar 1866"
+    },
+    {
+     "id": "g4",
+     "label": "6. Februar 1866"
+    },
+    {
+     "id": "g5",
+     "label": "10. März 1866"
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Die Insel Theia taucht auf."
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Theia erscheint wieder."
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Die Georgsinsel taucht aus den Schwefeldämpfen."
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Sie vereinigt sich mit Nea Kamenni."
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Das Inselchen Reka erscheint."
+    }
+   ],
+   "minZuege": 5,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Theia zweimal in alter Zeit; 1866 erst die Georgsinsel, drei Tage später ihre Vereinigung, im März Reka."
+   ],
+   "notiz": "Santorin (Bd. 2, Kap. 6): Im Jahr 19 unserer Zeitrechnung zeigte sich die neue Insel Theia; sie versank und erschien im Jahr 69 wieder. Am 3. Februar 1866 tauchte die Georgsinsel aus den Schwefeldämpfen auf und vereinigte sich am 6. Februar mit Nea Kamenni. Sieben Tage danach erschien das Inselchen Aphroessa. Am 10. März zeigte sich noch das kleinere Inselchen Reka."
+  },
+  {
+   "mechanik": "zahlenrad",
+   "ohneZeit": true,
+   "aufgabe": "Nemo hat 1866 alles selbst beobachtet.",
+   "frage": "Sieben Tage nach dem 6. Februar erscheint das Inselchen Aphroessa. An welchem Februartag?",
+   "vorText": "6 + 7 =",
+   "nachText": ". Februar",
+   "loesung": 13,
+   "stellen": 2,
+   "tipps": [
+    "Zähle vom 6. sieben Tage weiter."
+   ]
+  }
+ ],
+ "aufloesung": "Aphroessa war rund, dreihundert Fuß im Durchmesser und dreißig Fuß hoch, aus schwarzer, glasartiger Lava. Nemo war damals selbst in diesen Meeren und hat alles beobachtet. Seit 1866 sind acht kleine Lava-Eilande vor Palea Kamenni aufgetaucht; bald werden Nea und Palea eins sein. Das weiße Meer färbt sich rot von Eisensalz, scharlachrote Flammen überstrahlen das elektrische Licht. „Man kann es nicht länger aushalten.“ – „Nein, das wäre nicht klug“, sagt Nemo gelassen. Nach einer Viertelstunde atmen sie an der Oberfläche wieder auf.",
+ "belohnung": {
+  "ep": 150,
+  "perlen": 15,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Santorin",
+  "text": "Vulkaninsel im griechischen Archipel. Zwischen Nea Kamenni und Palea Kamenni entstehen nach Nemo immer neue Lava-Eilande. Sachinfo†: Der Ausbruch von 1866 ist historisch belegt."
+ },
+ "bildLoesung": "bilder/kap09/k09_03b_feuer-unter-dem-meer.webp"
+}

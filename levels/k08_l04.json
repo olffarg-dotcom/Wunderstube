@@ -1,0 +1,145 @@
+{
+ "id": "k08_l04",
+ "kapitel": 8,
+ "kapitelTitel": "Rotes Meer und Arabischer Tunnel",
+ "level": 4,
+ "titel": "Die beringten Fische",
+ "buch": "Bd. 2, Kap. 4 (Schluss)",
+ "bild": "bilder/kap08/k08_04_die-beringten-fische.webp",
+ "szene": "„Es gibt eine Durchfahrt?“ – „Eine unterirdische, die ich den Arabischen Tunnel genannt habe. Sie beginnt unterhalb von Suez und endet im Golf von Pelusium.“ – „Aber auf dem Isthmus ist nur Flugsand!“ – „Bis zu einer gewissen Tiefe. Fünfzig Meter tief liegt eine unerschütterlich feste Felsschicht.“ Gefunden hat Nemo sie, sagt er, mehr durch Überlegung als durch Zufall. Und weil zwischen Menschen, die sich nicht mehr trennen dürfen, kein Geheimnis besteht, erzählt er, wie.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-a",
+   "aufgabe": "Wo leben sie? Wische jede Art zu „In beiden Meeren“ oder „Nur Rotes und Indisches Meer“ – oder tippe das Fach an.",
+   "tempo": 2,
+   "faecher": [
+    {
+     "id": "beide",
+     "name": "In beiden Meeren",
+     "symbol": "⇄",
+     "richtung": "links"
+    },
+    {
+     "id": "rot",
+     "name": "Nur Rotes und Indisches Meer",
+     "symbol": "🔴",
+     "richtung": "rechts"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Streifdecken",
+     "fach": "beide"
+    },
+    {
+     "text": "Schlangenfische",
+     "fach": "beide"
+    },
+    {
+     "text": "Meeradler",
+     "fach": "beide"
+    },
+    {
+     "text": "Barsche",
+     "fach": "beide"
+    },
+    {
+     "text": "Kalmar nach d’Orbigny",
+     "fach": "rot"
+    },
+    {
+     "text": "Kofferfische",
+     "fach": "rot"
+    }
+   ],
+   "tipps": [
+    "† Nemos Beweisfische leben in beiden Meeren; Kalmar und Kofferfische nennt das Buch eigentümlich für Rotes und Indisches Meer."
+   ],
+   "notiz": "Nemos Beweis (Bd. 2, Kap. 4): Nemo hatte bemerkt, dass es im Roten und im Mittelländischen Meer gewisse völlig gleiche Fischarten gibt: Streifdecken, Schlangenfische, Meeradler, Barsche. Daraus folgte die Frage, ob eine Verbindung bestehe. Wenn ja, musste die Strömung wegen der verschiedenen Höhe des Meeresspiegels vom Roten zum Mittelmeer gehen. Er fing bei Suez viele Fische, legte ihnen einen kupfernen Ring an den Schwanz und warf sie wieder ins Meer. Einige Monate später fing er an der syrischen Küste etliche beringte Fische wieder. Dann suchte er die Durchfahrt mit dem Nautilus.\n\nNach dem Buch sind der Kalmar nach d’Orbigny dem Roten Meer und die Kofferfische dem Roten und Indischen Meer eigentümlich."
+  },
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Nemos Beweis: Ordne, wie er die Durchfahrt fand. Eine Karte stimmt nicht.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "Schluss"
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Gleiche Fischarten im Roten Meer und im Mittelmeer bemerkt."
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Frage: Gibt es eine Verbindung?"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Die Strömung müsste vom Roten zum Mittelmeer gehen, wegen der Höhe des Meeresspiegels."
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Fische bei Suez gefangen, mit einem Kupferring am Schwanz wieder freigelassen."
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Monate später beringte Fische an der Küste Syriens gefangen."
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Mit dem Nautilus die Durchfahrt gesucht."
+    },
+    {
+     "id": "s1",
+     "platz": null,
+     "text": "Er fragt die Fischer von Suez nach dem Weg."
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Beobachten, fragen, überlegen, beringen, wiederfinden, suchen. Gefragt hat Nemo niemanden."
+   ]
+  }
+ ],
+ "aufloesung": "„Damit war die Verbindung der beiden Meere bewiesen“, sagt Nemo. „Ich suchte sie mit meinem Nautilus, wagte mich hinein, und bald werden Sie ebenfalls durch meinen Arabischen Tunnel fahren!“ Am Abend erzählt Arronax den Gefährten davon. Conseil klatscht in die Hände, Ned zuckt die Achseln: „Ein Tunnel unter dem Meer! Wer hat so etwas je gehört?“ – „Hatten Sie jemals vom Nautilus gehört?“, fragt Conseil. „Nein, und doch existiert er.“",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 12,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Beringen",
+  "text": "Nemo markiert Fische mit einem Kupferring am Schwanz, lässt sie frei und fängt sie Monate später anderswo wieder. Sachinfo†: So erforschen Biologen bis heute die Wanderungen von Fischen und Vögeln."
+ },
+ "bildLoesung": "bilder/kap08/k08_04b_der-kupferring.webp"
+}

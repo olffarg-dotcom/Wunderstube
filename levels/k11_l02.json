@@ -1,0 +1,86 @@
+{
+ "id": "k11_l02",
+ "kapitel": 11,
+ "kapitelTitel": "Tangmeer und Südpol",
+ "level": 2,
+ "titel": "Sechzehntausend Meter",
+ "buch": "Bd. 2, Kap. 11 (zweiter Teil)",
+ "bild": "bilder/kap11/k11_02_sechzehntausend-meter.webp",
+ "szene": "Am 13. März, unter 45° 37' südlicher Breite, will Nemo die tiefste Stelle aufsuchen: Hier fanden andere mit vierzehn- und fünfzehntausend Meter Lot keinen Grund. Die Behälter zu füllen, ginge nicht; die Pumpen könnten das Wasser in der Tiefe nicht wieder hinausdrücken. Also stellt Nemo die geneigten Flächen auf fünfundvierzig Grad und gibt der Schraube volle Kraft. Der Rumpf dröhnt wie eine tönende Saite. „Wie erklären Sie, dass Geschöpfe in solchen Tiefen leben?“, fragt Nemo.",
+ "sternzeit": 40,
+ "schritte": [
+  {
+   "mechanik": "sortieren-a",
+   "aufgabe": "Was weiß man über das Leben in der Tiefe? Wische jede Aussage – oder tippe das Fach an.",
+   "tempo": 2,
+   "faecher": [
+    {
+     "id": "ja",
+     "name": "Stimmt",
+     "symbol": "✔",
+     "richtung": "links"
+    },
+    {
+     "id": "nein",
+     "name": "Stimmt nicht",
+     "symbol": "✘",
+     "richtung": "rechts"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Senkrechte Strömungen halten das Wasser in Bewegung",
+     "fach": "ja"
+    },
+    {
+     "text": "Der Sauerstoff im Meerwasser nimmt mit der Tiefe zu",
+     "fach": "ja"
+    },
+    {
+     "text": "Fische aus großer Tiefe haben mehr Sauerstoff in der Schwimmblase",
+     "fach": "ja"
+    },
+    {
+     "text": "Austern leben noch in zweitausend Meter Tiefe",
+     "fach": "ja"
+    },
+    {
+     "text": "Der Sauerstoff nimmt mit der Tiefe ab",
+     "fach": "nein"
+    },
+    {
+     "text": "Wo noch Tiere leben, wachsen auch Wasserpflanzen",
+     "fach": "nein"
+    }
+   ],
+   "tipps": [
+    "† Der Sauerstoff nimmt zu, nicht ab. Pflanzen verschwinden in der Tiefe vor den Tieren."
+   ],
+   "notiz": "Leben in der Tiefe (Bd. 2, Kap. 11): Arronax sagt: Man weiß, dass in der Tiefe die Pflanzen schneller verschwinden als die Tiere; wo noch Tiere leben, wächst keine Wasserpflanze mehr. Austern leben in zweitausend Meter Tiefe. Leben ist dort möglich, erstens weil senkrechte Strömungen das Wasser bewegen, zweitens weil der Sauerstoff im Meerwasser mit der Tiefe zunimmt statt abzunehmen. Nemo fügt hinzu: Fische aus großer Tiefe haben mehr Sauerstoff als Stickstoff in der Schwimmblase.\n\nIn sechzehntausend Meter Tiefe trägt der Rumpf sechzehnhundert Atmosphären."
+  },
+  {
+   "mechanik": "zahlenrad",
+   "ohneZeit": true,
+   "aufgabe": "Vier Lieues unter dem Meer.",
+   "frage": "16 000 Meter Tiefe, 1600 Atmosphären Druck. Wie viele Meter Wasser ergeben eine Atmosphäre?",
+   "vorText": "16 000 : 1600 =",
+   "nachText": "Meter",
+   "loesung": 10,
+   "stellen": 2,
+   "tipps": [
+    "Streiche bei beiden Zahlen zwei Nullen: 160 : 16."
+   ]
+  }
+ ],
+ "aufloesung": "„So, man weiß das?“, sagt Nemo überrascht. „Man hat Grund, es zu wissen, denn es ist wirklich so.“ Nach einer Stunde zeigt das Manometer sechstausend Meter, nach zwei Stunden dreizehntausend, und noch kein Grund. Bei vierzehntausend Meter ragen schwarze Spitzen auf. Die Eisenplatten zittern, die Scheiben scheinen nachzugeben. Bei sechzehntausend Meter, vier Lieues tief, ist alles Leben zurückgeblieben.",
+ "belohnung": {
+  "ep": 150,
+  "perlen": 15,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Atmosphäre",
+  "text": "Maß für Druck. Im Buch: sechzehnhundert Atmosphären, das heißt sechzehnhundert Kilogramm auf jeden Quadratzentimeter."
+ },
+ "bildLoesung": "bilder/kap11/k11_02b_schwarze-spitzen.webp"
+}

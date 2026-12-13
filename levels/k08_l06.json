@@ -1,0 +1,97 @@
+{
+ "id": "k08_l06",
+ "kapitel": 8,
+ "kapitelTitel": "Rotes Meer und Arabischer Tunnel",
+ "level": 6,
+ "titel": "Der schwimmende Leuchtturm",
+ "buch": "Bd. 2, Kap. 5 (zweiter Teil)",
+ "bild": "bilder/kap08/k08_06_der-schwimmende-leuchtturm.webp",
+ "szene": "Am 11. Februar lässt sich ein Schwarm ägyptischer Seeschwalben auf dem Nautilus nieder. Das Wasser wird weniger salzig, je näher Suez kommt. Gegen fünf Uhr abends liegt Kap Ras Mohammed im Norden, das Ende des peträischen Arabiens. Der Nautilus fährt durch die Enge von Jubal in den Golf von Suez. Um sechs Uhr zieht er an Tor vorbei, dessen Bucht rot schimmert. Die Nacht bricht an, still, nur Pelikane rufen. Arronax hält es vor Ungeduld nicht mehr aus.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Der Abend vor Suez: Ordne, was geschieht. Eine Karte geschieht nicht.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "Schluss"
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Gegen fünf Uhr: Kap Ras Mohammed im Norden."
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Durch die Enge von Jubal in den Golf von Suez."
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Sechs Uhr: an Tor vorbei, die Bucht schimmert rot."
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Acht bis neun Uhr: einige Meter unter Wasser, die Enge wird schmaler."
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Viertel nach neun: auftauchen, ein blasses Licht im Nebel."
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Nemo: „Der schwimmende Leuchtturm von Suez.“"
+    },
+    {
+     "id": "s1",
+     "platz": null,
+     "text": "Der Nautilus legt im Hafen von Suez an."
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Nach der Uhrzeit ordnen. Anlegen will Nemo nirgends."
+   ],
+   "notiz": "Der Abend (Bd. 2, Kap. 5): Gegen fünf Uhr abends liegt Kap Ras Mohammed im Norden. Der Nautilus fährt durch die Enge von Jubal in den Golf von Suez. Um sechs Uhr fährt er bei Tor vorbei, dessen Bucht rot gefärbt erscheint. Von acht bis neun Uhr bleibt er einige Meter unter Wasser; die Enge wird immer schmaler. Um Viertel nach neun taucht er auf; eine Meile entfernt ein blasses Licht im Nebel. Nemo: „Der schwimmende Pharus von Suez.“ Anlegen tut der Nautilus nicht; er taucht zehn Meter tief."
+  }
+ ],
+ "aufloesung": "„Wir werden gleich zur Mündung des Tunnels gelangen“, sagt Nemo. „Die Fahrt ist schwierig; darum übernehme ich selbst die Leitung.“ Die Luke schließt sich, die Wasserbehälter füllen sich, der Nautilus taucht zehn Meter hinab. „Wäre es Ihnen gefällig, mich ins Steuerhaus zu begleiten?“ – „Ich wagte nicht, Sie darum zu bitten.“",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 12,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Pharus",
+  "text": "Altes Wort für Leuchtturm, nach dem Leuchtturm auf der Insel Pharos vor Alexandria. Vor Suez lag ein schwimmender Pharus, ein Leuchtschiff."
+ },
+ "bildLoesung": "bilder/kap08/k08_06b_das-steuerhaus.webp"
+}

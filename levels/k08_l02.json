@@ -1,0 +1,102 @@
+{
+ "id": "k08_l02",
+ "kapitel": 8,
+ "kapitelTitel": "Rotes Meer und Arabischer Tunnel",
+ "level": 2,
+ "titel": "Die Schwämme",
+ "buch": "Bd. 2, Kap. 4 (zweiter Teil)",
+ "bild": "bilder/kap08/k08_02_die-schwaemme.webp",
+ "szene": "Kein Regen erfrischt das Rote Meer, kein großer Fluss speist es; die Verdunstung pumpt es jedes Jahr um anderthalb Meter Wasser aus. Am 8. Februar sieht Arronax die verfallene Stadt Mokka. Dann nähert sich der Nautilus der afrikanischen Küste. Bei geöffneten Läden ziehen Korallengebüsche und Felswände voller Tang vorbei, und überall wachsen Schwämme. Ein Schwamm, erklärt Arronax Conseil, ist keine Pflanze, sondern ein Tier der untersten Ordnung. Die Fischer geben den Formen Namen: Körbe, Kelche, Spindeln, Elendshorn, Löwenfuß, Pfauenschweif, Neptunshandschuhe.",
+ "sternzeit": 45,
+ "schritte": [
+  {
+   "mechanik": "sortieren-a",
+   "aufgabe": "Schwamm oder Fisch? Wische jede Karte – oder tippe das Fach an.",
+   "tempo": 2,
+   "faecher": [
+    {
+     "id": "schwamm",
+     "name": "Schwämme",
+     "symbol": "🧽",
+     "richtung": "links"
+    },
+    {
+     "id": "fisch",
+     "name": "Fische",
+     "symbol": "🐟",
+     "richtung": "rechts"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Körbe",
+     "fach": "schwamm"
+    },
+    {
+     "text": "Kelche",
+     "fach": "schwamm"
+    },
+    {
+     "text": "Spindeln",
+     "fach": "schwamm"
+    },
+    {
+     "text": "Löwenfuß",
+     "fach": "schwamm"
+    },
+    {
+     "text": "Pfauenschweif",
+     "fach": "schwamm"
+    },
+    {
+     "text": "Neptunshandschuhe",
+     "fach": "schwamm"
+    },
+    {
+     "text": "Stechrochen",
+     "fach": "fisch"
+    },
+    {
+     "text": "Muräne",
+     "fach": "fisch"
+    },
+    {
+     "text": "Streifdecke",
+     "fach": "fisch"
+    },
+    {
+     "text": "Dromedar-Kofferfisch",
+     "fach": "fisch"
+    }
+   ],
+   "tipps": [
+    "† Die Fischer benennen Schwämme nach Dingen: Korb, Kelch, Spindel, Löwenfuß, Pfauenschweif, Handschuh."
+   ],
+   "notiz": "Schwämme (Bd. 2, Kap. 4): Die Fischer geben den Schwämmen Namen nach ihrer Form: Körbe, Kelche, Spindeln, Elendshorn, Löwenfuß, Pfauenschweif, Neptunshandschuhe. In den Netzen fängt der Nautilus Fische wie Stechrochen, Muränen, Streifdecken und Dromedar-Kofferfische.\n\nDas Rote Meer wird durch keinen Regen erfrischt; durch die Verdunstung verliert es jährlich eine Schicht Wasser von anderthalb Metern."
+  },
+  {
+   "mechanik": "zahlenrad",
+   "ohneZeit": true,
+   "aufgabe": "Das Rote Meer wird durch keinen Regen erfrischt.",
+   "frage": "Die Verdunstung nimmt ihm jedes Jahr anderthalb Meter Wasser. Wie viele Meter wären das in zehn Jahren?",
+   "vorText": "1,5 × 10 =",
+   "nachText": "Meter",
+   "loesung": 15,
+   "stellen": 2,
+   "tipps": [
+    "Zehnmal anderthalb."
+   ]
+  }
+ ],
+ "aufloesung": "Aus dem faserigen Gewebe der Schwämme träufeln unablässig kleine Wassertröpfchen. Gefischt werden sie mit dem Kratznetz oder von Hand; Taucher sind besser, denn ein unversehrt gewachsener Schwamm ist viel mehr wert. Ausgetrocknet wäre das Rote Meer längst, wäre es ein geschlossener See. Am 9. Februar fährt der Nautilus an seiner breitesten Stelle, hundertneunzig Meilen zwischen Suakin und Quonfodah. Mittags kommt Nemo auf die Plattform und bietet Arronax eine Zigarre an.",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 12,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Schwamm",
+  "text": "Nach Arronax ein Tier der untersten Ordnung, noch tiefer als die Koralle, kein Übergang zwischen Pflanze und Tier. Etwa dreihundert Arten; die feinsten wachsen im Mittelmeer, im griechischen Archipel, an Syriens Küsten und im Roten Meer."
+ },
+ "bildLoesung": "bilder/kap08/k08_02b_schwaemme-der-fischer.webp"
+}

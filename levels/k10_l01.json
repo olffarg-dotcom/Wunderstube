@@ -1,0 +1,106 @@
+{
+ "id": "k10_l01",
+ "kapitel": 10,
+ "kapitelTitel": "Atlantis und die Kohlenminen",
+ "level": 1,
+ "titel": "Kein Land in Sicht",
+ "buch": "Bd. 2, Kap. 9 (Anfang)",
+ "bild": "bilder/kap10/k10_01_kein-land-in-sicht.webp",
+ "szene": "Am Morgen des 19. Februar kommt Ned niedergeschlagen zu Arronax. „Der Kapitän musste gerade zu der Stunde anhalten, da wir entweichen wollten!“ – „Er hatte Geschäfte bei seinem Bankhaus“, sagt Arronax: dem Ozean, wo seine Schätze sicherer liegen als in den Staatskassen. Ned bedauert nur, dass er nicht selbst einen Ausflug nach Vigo machen konnte. „Es ist noch nicht aller Tage Abend.“ Im Salon zeigt der Kompass Süd-Süd-West: Der Nautilus kehrt Europa den Rücken.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Der 19. Februar: Ordne, was geschieht. Eine Karte geschieht nicht.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    },
+    {
+     "id": "g7",
+     "label": "Schluss"
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Der Kompass zeigt Süd-Süd-West."
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Gegen halb zwölf steigt der Nautilus auf."
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Ned ist schon auf der Plattform."
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Nur einige Segel am Horizont, kein Land."
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Um zwölf scheint kurz die Sonne, der Lieutenant nimmt die Höhe."
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Das Meer wird unruhig, die Luke schließt sich."
+    },
+    {
+     "id": "k7",
+     "platz": "g7",
+     "text": "Eine Stunde später steht die Lage auf der Karte."
+    },
+    {
+     "id": "s1",
+     "platz": null,
+     "text": "Im Nebel zeigt sich eine Küste."
+    }
+   ],
+   "minZuege": 7,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Nach der Uhr: Kompass am Morgen, halb zwölf auftauchen, zwölf Uhr Sonne, dann hinab und eine Stunde später die Karte. Land zeigt sich nicht."
+   ],
+   "notiz": "Der 19. Februar (Bd. 2, Kap. 9): Am Morgen zeigt der Kompass Süd-Süd-West. Gegen halb zwölf steigt der Nautilus auf; Ned ist schon auf der Plattform. Kein Land ist in Sicht, nur einige Segel am Horizont. Um zwölf scheint die Sonne einen Augenblick durch, und der Lieutenant nimmt die Höhe. Als das Meer unruhiger wird, steigen sie hinab und die Luke wird geschlossen. Eine Stunde danach ist die Lage auf der Karte eingetragen."
+  }
+ ],
+ "aufloesung": "Die Karte zeigt 16° 17' Länge und 33° 22' Breite, hundertfünfzig Lieues von der nächsten Küste. An Flucht ist nicht mehr zu denken; Ned ist zornig. Arronax dagegen fühlt sich, als wäre ihm eine Last abgenommen, und kehrt in Ruhe zu seinen Studien zurück. Am Abend um elf klopft unerwartet Kapitän Nemo: „Würde es Ihnen gefallen, den Meeresgrund in dunkler Nacht zu sehen?“",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 12,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Lieue",
+  "text": "Altes französisches Wegmaß, die „Meile“ der Seefahrer im Buch; hundertfünfzig Lieues trennen den Nautilus hier von der nächsten Küste."
+ },
+ "bildLoesung": "bilder/kap10/k10_01b_die-karte.webp"
+}

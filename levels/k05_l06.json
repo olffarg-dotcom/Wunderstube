@@ -1,0 +1,165 @@
+{
+ "id": "k05_l06",
+ "kapitel": 5,
+ "kapitelTitel": "Vanikoro und die Torres-Straße",
+ "level": 6,
+ "titel": "Der Sonnenvogel",
+ "buch": "Bd. 1, Kap. 21 (zweiter Teil)",
+ "bild": "bilder/kap05/k05_06_der-sonnenvogel.webp",
+ "szene": "Am 6. Januar gehen sie noch einmal an Land. Ned führt sie westwärts an der Küste entlang, durch Bäche, auf eine Hochebene. Eisvögel lassen sie nicht nahe kommen: Die Insel ist zwar nicht bewohnt, schließt Arronax, aber sie wird von Menschen besucht. In einem Gehölz schwatzen Papageien, Kakadus, Loris und lasurblaue Papuas. Auf einer Ebene fliegen prachtvolle Vögel auf, die wegen ihrer langen Federn gegen den Wind fliegen müssen. „Paradiesvögel!“ Treffen kann im Flug keiner. Dann bückt sich Conseil unter einem Muskatbaum und kommt mit einem Paradiesvogel in der Hand zurück, lebend. „Mein Verdienst ist nicht groß. Der Vogel ist betrunken, von den Nüssen des Muskatbaums.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Der große Smaragdvogel: Lege jede Farbe auf ihren Körperteil.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "Schnabel"
+    },
+    {
+     "id": "g2",
+     "label": "Füße und Krallen"
+    },
+    {
+     "id": "g3",
+     "label": "Flügel"
+    },
+    {
+     "id": "g4",
+     "label": "Kopf und Hinterhals"
+    },
+    {
+     "id": "g5",
+     "label": "Kehle"
+    },
+    {
+     "id": "g6",
+     "label": "Bauch und Brust"
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "gelb"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "braun"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "nussfarbig mit purpurnen Spitzen"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "blassgelb"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "smaragden"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "kastanienbraun"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Gelb und blassgelb nicht verwechseln: blass ist der Kopf. Kastanienbraun sind Bauch und Brust."
+   ],
+   "notiz": "Der große Smaragdvogel (Kap. 21): Der Schnabel ist gelb, Füße und Krallen braun, die Flügel nussfarbig mit purpurfarbenen Spitzen, Kopf und Hinterhals blassgelb, die Kehle smaragden, Bauch und Brust kastanienbraun.\n\nFalsche Paradiesvögel: Zur Zeit der Ostpassatwinde verlieren die Paradiesvögel ihre Schwanzfedern. Die Fälscher sammeln sie und passen sie einem zugestutzten Papagei geschickt an. Dann färben sie die Anfügung, firnissen den Vogel und schicken ihn an Museen und Liebhaber in Europa.\n\nGefangen werden Paradiesvögel dagegen mit Schlingen oder mit Leim."
+  },
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Wie man Paradiesvögel fälscht: Ordne, was die Fälscher tun. Eine Karte gehört zum Fang.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "Schluss"
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Zur Zeit der Ostpassatwinde verlieren die Vögel ihre Schwanzfedern."
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Fälscher sammeln die Federn."
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Sie passen sie einem zugestutzten Papagei an."
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Sie färben die Anfügung."
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Sie firnissen den Vogel."
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Versand an Museen und Liebhaber in Europa."
+    },
+    {
+     "id": "s1",
+     "platz": null,
+     "text": "Sie fangen den Vogel mit Leim."
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Federn sammeln, anpassen, färben, firnissen, verschicken. Mit Leim wird gefangen, nicht gefälscht."
+   ]
+  }
+ ],
+ "aufloesung": "Arronax lässt den Vogel seinen Rausch ausschlafen. Er ist drei Dezimeter lang, mit zwei langen, sehr leichten Federn am Schwanz; die Eingeborenen nennen ihn „Sonnenvogel“. Arronax möchte ihn lebend nach Paris bringen, denn der Jardin des Plantes besitzt keinen lebendigen. Ned ist erst zufrieden, als er gegen zwei Uhr ein Waldschwein erlegt, das die Eingeborenen „Bari-Outang“ nennen; später erlegen er und Conseil noch ein Dutzend Känguru-Kaninchen. Um sechs Uhr abends sind sie am Ufer, und Ned bereitet ein Festmahl: Koteletts vom Rost, Sagopastete, Brotfrucht, Mangos, Ananas und gegorener Kokostrank. „Wenn wir nie wieder dahin zurückkehrten?“, sagt Ned. In diesem Augenblick fällt ein Stein vor ihre Füße.",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 12,
+  "gegenstand": "Feder des Sonnenvogels",
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Paradiesvogel",
+  "text": "Acht Arten auf Papuasien und den Nachbarinseln; der „große Smaragdvogel“ gehört zu den seltensten. Wegen der langen Federn fliegen sie gegen den Wind, in Wellenlinien. Sachinfo†: Paradiesvögel stehen heute unter Schutz; der Handel mit ihren Federn ist verboten."
+ },
+ "bildLoesung": "bilder/kap05/k05_06b_paradiesvoegel-im-flug.webp"
+}

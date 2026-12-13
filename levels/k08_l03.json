@@ -1,0 +1,115 @@
+{
+ "id": "k08_l03",
+ "kapitel": 8,
+ "kapitelTitel": "Rotes Meer und Arabischer Tunnel",
+ "level": 3,
+ "titel": "Der Kanal der Alten",
+ "buch": "Bd. 2, Kap. 4 (dritter Teil)",
+ "bild": "bilder/kap08/k08_03_der-kanal-der-alten.webp",
+ "szene": "„Gefällt Ihnen dieses Rote Meer?“, fragt Nemo. Die Geschichtsschreiber der Alten, erzählt er, nannten es abscheulich: Sandbänke, Stürme, ungastliche Inseln. Für ihre Barken aus Brettern, mit Stricken zusammengebunden, war es gefährlich; für ein modernes Schiff nicht mehr. Woher der Name? Nemo meint: vom hebräischen Wort „Edrom“ und von der besonderen Färbung des Wassers. In der Bucht von Tor hat er es rot wie einen Blutsee gesehen: ein purpurfarbener Stoff von winzigen Pflänzchen, Trichodesmion genannt. Und schon die Alten wollten Rotes Meer und Mittelmeer verbinden, freilich über den Nil.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Der Kanal der Alten: Ordne die Geschichte des Kanals vom Nil zum Roten Meer. Eine Karte gehört nicht dazu.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    },
+    {
+     "id": "g7",
+     "label": "7."
+    },
+    {
+     "id": "g8",
+     "label": "Schluss"
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Der Sage nach unter Sesostris begonnen."
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Necho beginnt 615 vor Christus einen Kanal vom Nil durch die Ebene."
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Darius führt ihn fort."
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Ptolemäus II. vollendet ihn wahrscheinlich."
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Bis zu den Antoninen dient er dem Handel."
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Kalif Omar stellt ihn wieder her."
+    },
+    {
+     "id": "k7",
+     "platz": "g7",
+     "text": "Kalif Almansor lässt ihn 761 oder 762 verschütten."
+    },
+    {
+     "id": "k8",
+     "platz": "g8",
+     "text": "Bonaparte findet in der Wüste seine Spuren."
+    },
+    {
+     "id": "s1",
+     "platz": null,
+     "text": "Herr Lesseps gräbt den Nil-Kanal wieder aus."
+    }
+   ],
+   "minZuege": 8,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Erst die Pharaonen, dann Perser und Griechen, dann Römer, dann die Kalifen, zuletzt Bonaparte. Lesseps baut einen neuen Kanal ohne Nil."
+   ],
+   "notiz": "Der Kanal der Alten (Bd. 2, Kap. 4): Der Sage nach wurde der Kanal vom Nil zum Roten Meer unter Sesostris begonnen. Sicher ist, dass Necho 615 vor Christus einen Kanal begann, der, vom Nil gespeist, durch die Ebene führte. Darius führte ihn fort, wahrscheinlich vollendete ihn Ptolemäus II. Bis zur Zeit der Antonine diente er dem Handel, versandete dann und wurde vom Kalifen Omar wiederhergestellt; 761 oder 762 ließ ihn der Kalif Almansor verschütten. Bonaparte fand in der Wüste von Suez seine Spuren. Herr Lesseps baut einen ganz neuen Kanal, der die beiden Meere direkt verbindet."
+  }
+ ],
+ "aufloesung": "Was die Alten nicht vermochten, vollendet Herr Lesseps: einen Kanal, der den Weg von Cadix nach Indien um neuntausend Kilometer abkürzt. „Sie dürfen stolz auf Ihren Landsmann sein“, sagt Nemo mit überraschender Wärme. „Solch ein Mann gereicht einer Nation mehr zum Ruhm als die größten Feldherren.“ Leider könne er nicht durch den Kanal fahren. „Aber übermorgen, wenn wir im Mittelmeer sind, sehen Sie die langen Dämme von Port Said.“ – „Im Mittelmeer? Übermorgen? Um Afrika herum?“ – „Wer sagt, dass wir um das Kap der Guten Hoffnung fahren? Nicht über den Isthmus, sondern unter ihm hindurch.“",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 12,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Suezkanal",
+  "text": "Durch Ferdinand de Lesseps gebaut; verbindet Rotes Meer und Mittelmeer und kürzt den Seeweg von Cadix nach Indien nach dem Buch um neuntausend Kilometer. Sachinfo†: eröffnet 1869, ein Jahr nach der Reise."
+ },
+ "bildLoesung": "bilder/kap08/k08_03b_die-rote-bucht.webp"
+}

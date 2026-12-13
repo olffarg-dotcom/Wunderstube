@@ -1,0 +1,101 @@
+{
+ "id": "k04_l05",
+ "kapitel": 4,
+ "kapitelTitel": "Spaziergang unter Wasser",
+ "level": 5,
+ "titel": "Der unterseeische Wald",
+ "buch": "Bd. 1, Kap. 17 (erster Teil)",
+ "bild": "bilder/kap04/k04_05_der-unterseeische-wald.webp",
+ "szene": "Der Wald besteht aus großen, baumartigen Pflanzen. Keine wächst waagerecht oder rankt: Alle Stängel steigen senkrecht dem Meeresspiegel zu, die dünnsten Bänder stehen aufrecht, als wären sie aus Eisen. Schiebt Arronax sie auseinander, kehren sie sofort in ihre Lage zurück. Die Pflanzen haben keine Wurzeln; sie haften nur in einer dünnen Schicht am Boden und nehmen ihre Nahrung aus dem Wasser. Statt Blättern tragen sie Bänder mit schmalen Farbsäumen, rosa, karmin, grün, olivfarben, falb und braun. Blüten haben viele nicht. „Seltsames Element, wo das Tierreich Blüten treibt, das Pflanzenreich nicht!“ Ein paar Minuten lang verwechselt Arronax unwillkürlich Tierreich und Pflanzenreich, Pflanzentiere und Wasserpflanzen. Fauna und Flora stehen hier dicht nebeneinander. Zwischen den Büschen leben Hecken aus Pflanzentieren, und kleine Fische fliegen wie Kolibris von Zweig zu Zweig. Gegen ein Uhr gibt Nemo das Zeichen zur Rast.",
+ "sternzeit": 40,
+ "schritte": [
+  {
+   "mechanik": "sortieren-a",
+   "aufgabe": "Tier oder Pflanze? Arronax verwechselt sie selbst. Wische jede Karte ins richtige Reich – oder tippe das Fach an.",
+   "tempo": 2,
+   "faecher": [
+    {
+     "id": "tier",
+     "name": "Tierreich",
+     "symbol": "🐚",
+     "richtung": "links"
+    },
+    {
+     "id": "pflanze",
+     "name": "Pflanzenreich",
+     "symbol": "🌿",
+     "richtung": "rechts"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Korallen",
+     "fach": "tier"
+    },
+    {
+     "text": "Fongiten",
+     "fach": "tier"
+    },
+    {
+     "text": "Anemonen",
+     "fach": "tier"
+    },
+    {
+     "text": "Porpiten",
+     "fach": "tier"
+    },
+    {
+     "text": "Seesterne",
+     "fach": "tier"
+    },
+    {
+     "text": "Physalien",
+     "fach": "tier"
+    },
+    {
+     "text": "Medusen",
+     "fach": "tier"
+    },
+    {
+     "text": "Mückenfische",
+     "fach": "tier"
+    },
+    {
+     "text": "Algen",
+     "fach": "pflanze"
+    },
+    {
+     "text": "Fucus",
+     "fach": "pflanze"
+    },
+    {
+     "text": "Bänder mit Farbsaum",
+     "fach": "pflanze"
+    },
+    {
+     "text": "Meergräser",
+     "fach": "pflanze"
+    },
+    {
+     "text": "Schlingpflanzen",
+     "fach": "pflanze"
+    }
+   ],
+   "tipps": [
+    "† Alles, was Polyp, Stern, Qualle oder Fisch ist, gehört zum Tierreich – auch wenn es wie eine Blume aussieht."
+   ],
+   "notiz": "Tierreich und Pflanzenreich (Kap. 16–17): Zu den Pflanzentieren und Tieren gehören Korallen, die pilzförmigen Fongiten, Anemonen, Porpiten, Seesterne, die Physalien mit ihren blauen Fäden, die Medusen mit ihren Schirmen und die Mückenfische, die wie Kolibris von Zweig zu Zweig fliegen. Zum Pflanzenreich gehören die Algen, der riesige Fucus, die Bänder mit Farbsaum statt Blättern, Meergräser und Schlingpflanzen."
+  }
+ ],
+ "aufloesung": "Die vier strecken sich aus. Reden kann man in den Kupferkugeln nicht; Arronax nähert seinen Kopf dem Conseils und sieht dessen Augen vor Vergnügen glänzen. Hunger hat er nach vier Stunden nicht, wohl aber eine unwiderstehliche Lust zu schlafen, wie alle Taucher. Als er erwacht, steht die Sonne schon tief. Wenige Schritte entfernt starrt ihn eine riesige, einen Meter hohe Meeresspinne an. Nemos Gefährte streckt sie mit einem Schlag des Gewehrkolbens nieder. Arronax denkt an gefährlichere Tiere, gegen die ihn der Anzug nicht schützen würde. Doch Nemo setzt den Ausflug fort, tiefer hinab.",
+ "belohnung": {
+  "ep": 110,
+  "perlen": 10,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Pflanzentiere",
+  "text": "Tiere, die wie Pflanzen aussehen und festsitzen, z. B. Korallen und Anemonen; Arronax verwechselt sie im Wald kurz mit Wasserpflanzen. Sachinfo†: Die Algen des Buchs sind keine Landpflanzen; sie haben keine echten Wurzeln, nur Haftorgane."
+ },
+ "bildLoesung": "bilder/kap04/k04_05b_rast-im-wald.webp"
+}

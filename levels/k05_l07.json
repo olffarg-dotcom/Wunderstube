@@ -1,0 +1,108 @@
+{
+ "id": "k05_l07",
+ "kapitel": 5,
+ "kapitelTitel": "Vanikoro und die Torres-Straße",
+ "level": 7,
+ "titel": "Steine aus dem Wald",
+ "buch": "Bd. 1, Kap. 22 (erster Teil)",
+ "bild": "bilder/kap05/k05_07_steine-aus-dem-wald.webp",
+ "szene": "Ein zweiter, sorgfältig gerundeter Stein schlägt Conseil einen Taubenschenkel aus der Hand. Am Waldrand zeigen sich etwa zwanzig Eingeborene mit Bogen und Schleudern. „Zum Boot!“ Ned lässt seine Vorräte nicht zurück. In zwei Minuten sind sie am Strand, das Boot im Wasser; hinter ihnen dringen hundert Männer bis zum Gürtel ins Meer. Nach zwanzig Minuten sind sie an Bord. Im Salon spielt Nemo Orgel, ganz versunken. „Haben Sie Glück auf der Jagd gehabt?“ – „Wir haben einen Trupp Eingeborene herbeigezogen.“ – „Wo gibt's denn nicht Wilde?“, fragt Nemo. „Und sind die, welche Sie Wilde nennen, schlimmer als die anderen?“ Er spielt weiter, nur auf den schwarzen Tasten. Am nächsten Morgen umringen zwanzig Piroguen den Nautilus, Pfeile hageln auf das Deck. Arronax klopft an Nemos Tür, voller Sorgen.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Arronax ist voller Sorgen. Lege jede Antwort auf die Sorge, die sie widerlegt.",
+   "tafeln": [
+    {
+     "id": "viele",
+     "name": "Es sind sehr viele"
+    },
+    {
+     "id": "kaehne",
+     "name": "Sie kommen mit Kähnen heran"
+    },
+    {
+     "id": "luft",
+     "name": "Die Luft wird schlecht"
+    },
+    {
+     "id": "strand",
+     "name": "Der Nautilus ist gestrandet"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Wären alle Bewohner Papuasiens am Ufer, hätte der Nautilus nichts zu fürchten",
+     "passt": [
+      {
+       "tafel": "viele",
+       "art": "widerlegt"
+      }
+     ]
+    },
+    {
+     "text": "Ein Druck auf einen elektrischen Knopf: Boot geborgen, Luken geschlossen",
+     "passt": [
+      {
+       "tafel": "kaehne",
+       "art": "widerlegt"
+      }
+     ]
+    },
+    {
+     "text": "Eisenwände, denen die Kugeln der Fregatte nichts anhaben konnten",
+     "passt": [
+      {
+       "tafel": "kaehne",
+       "art": "widerlegt"
+      }
+     ]
+    },
+    {
+     "text": "Gefüllte Behälter geben einige Kubikmeter Sauerstoff ab",
+     "passt": [
+      {
+       "tafel": "luft",
+       "art": "widerlegt"
+      }
+     ]
+    },
+    {
+     "text": "Morgen um zwei Uhr vierzig hebt die Flut den Nautilus",
+     "passt": [
+      {
+       "tafel": "strand",
+       "art": "widerlegt"
+      }
+     ]
+    },
+    {
+     "text": "Gebaut für den Meeresgrund, ohne d’Urvilles mühsame Manöver",
+     "passt": [
+      {
+       "tafel": "strand",
+       "art": "widerlegt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Zahl: Nemos Satz über ganz Papuasien. Kähne: Knopf und Eisenwände. Luft: die Behälter. Strandung: Flut und Bauweise."
+   ],
+   "notiz": "Arronax’ Sorgen und die Antworten (Kap. 22): Zur Zahl der Eingeborenen sagt Nemo: Wären alle Bewohner Papuasiens am Ufer beisammen, hätte der Nautilus nichts von ihren Angriffen zu fürchten. Als die Kähne kommen, drückt er auf einen elektrischen Knopf: Das Boot ist geborgen, die Luken sind geschlossen; die Eisenwände hielten schon den Kugeln der Fregatte stand. Weil die Luken geschlossen bleiben, wird die Luft nicht erneuert; aber die für alle Fälle gefüllten Behälter geben einige Kubikmeter Sauerstoff ab. Zur Strandung sagt Nemo: Der Nautilus ist für den Meeresgrund gebaut und braucht keine mühseligen Manöver wie d’Urvilles Korvetten; morgen um zwei Uhr vierzig nachmittags hebt ihn die Flut."
+  }
+ ],
+ "aufloesung": "„Nun denn, so mögen sie kommen“, sagt Nemo. „Im Grund sind diese Papuas arme Teufel, und ich will nicht, dass mein Besuch der Insel Queboroar nur einem Einzigen dieser Unglücklichen das Leben koste!“ Dann bittet er Arronax, Platz zu nehmen, und spricht bewegt von Dumont d'Urville, der die Eisbänke des Südpols und die Korallen Ozeaniens bestand und dann auf einer Eisenbahn verunglückte. „Was Ihr d'Urville auf der Oberfläche tat, habe ich in der Tiefe ausgeführt.“ In der Nacht hört Arronax Stampfen und Geschrei auf der Plattform. Die Mannschaft kümmert sich darum so wenig wie Soldaten einer Festung um Ameisen auf den Mauern.",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 12,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Piroge",
+  "text": "Ein langer, schmaler Kahn, aus einem einzigen Baumstamm gefertigt, von geschickten Ruderern gelenkt."
+ },
+ "bildLoesung": "bilder/kap05/k05_07b_pirogen-um-den-nautilus.webp"
+}

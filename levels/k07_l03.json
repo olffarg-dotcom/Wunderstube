@@ -1,0 +1,117 @@
+{
+ "id": "k07_l03",
+ "kapitel": 7,
+ "kapitelTitel": "Indischer Ozean und die Perle",
+ "level": 3,
+ "titel": "Das Milchmeer",
+ "buch": "Bd. 2, Kap. 1 (Schluss)",
+ "bild": "bilder/kap07/k07_03_das-milchmeer.webp",
+ "szene": "Am 27. Januar fährt der Nautilus in den ungeheuren Golf von Bengalen. Gegen sieben Uhr abends gleitet er halb unter Wasser durch ein Meer, das bis zum Horizont aus Milch zu bestehen scheint. Der Sternenhimmel wirkt schwarz gegen das weiße Wasser. Conseil traut seinen Augen nicht. „Das Wasser hat sich doch nicht in Milch verwandelt?“ Ist es das Mondlicht? Doch der Mond ist erst seit zwei Tagen im Wachsen und steht noch unter dem Horizont.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Woher kommt das Weiß? Lege jede Beobachtung auf die Erklärung, die sie widerlegt oder stützt.",
+   "tafeln": [
+    {
+     "id": "mond",
+     "name": "Mondlicht"
+    },
+    {
+     "id": "milch",
+     "name": "Milch"
+    },
+    {
+     "id": "tiere",
+     "name": "Winzige Tierchen"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Der Mond steht noch unter dem Horizont",
+     "passt": [
+      {
+       "tafel": "mond",
+       "art": "widerlegt"
+      }
+     ]
+    },
+    {
+     "text": "Der Mond ist erst seit zwei Tagen im Wachsen",
+     "passt": [
+      {
+       "tafel": "mond",
+       "art": "widerlegt"
+      }
+     ]
+    },
+    {
+     "text": "Das Wasser hat sich nicht in Milch verwandelt",
+     "passt": [
+      {
+       "tafel": "milch",
+       "art": "widerlegt"
+      }
+     ]
+    },
+    {
+     "text": "Myriaden farbloser Tierchen, wie Gallerte",
+     "passt": [
+      {
+       "tafel": "tiere",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Haardünn und nicht länger als ein Fünftel Millimeter",
+     "passt": [
+      {
+       "tafel": "tiere",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Manche hängen meilenweit zusammen",
+     "passt": [
+      {
+       "tafel": "tiere",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Mondkarten gegen das Mondlicht, Conseils Satz gegen die Milch, alles über Tierchen für die Tierchen."
+   ],
+   "notiz": "Das Milchmeer (Bd. 2, Kap. 1): Mondlicht kann es nicht sein, denn der Mond ist erst seit zwei Tagen im Wachsen und steht noch unter dem Horizont. Conseil sagt selbst: Das Wasser hat sich nicht in Milch verwandelt. Arronax erklärt: Die weiße Farbe kommt von Myriaden Infusionstierchen, farblos, wie Gallerte, haardünn und nicht länger als ein Fünftel Millimeter. Manche hängen meilenweit zusammen."
+  },
+  {
+   "mechanik": "zahlenrad",
+   "ohneZeit": true,
+   "aufgabe": "Arronax erklärt Conseil die Tierchen des Milchmeers.",
+   "frage": "Ein Tierchen ist ein Fünftel Millimeter lang. Wie viele liegen hintereinander auf einem Zentimeter (10 mm)?",
+   "vorText": "10 × 5 =",
+   "nachText": "Tierchen",
+   "loesung": 50,
+   "stellen": 2,
+   "tipps": [
+    "Auf einen Millimeter passen fünf."
+   ]
+  }
+ ],
+ "aufloesung": "„Man nennt das ein Milchmeer“, erklärt Arronax, „wie man es oft an den Küsten von Amboina sieht.“ Manche Seefahrer sind mehr als vierzig Meilen weit über solche Milchmeere gefahren. Conseil versinkt in Gedanken; er rechnet wohl aus, wie viele Fünftel Millimeter in vierzig Quadratmeilen stecken. Lautlos gleitet der Nautilus durch das seifenartige Wasser. Gegen Mitternacht wird das Meer wieder dunkel, doch hinter ihnen leuchtet der Himmel noch lange wie von einem Nordlicht.",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 12,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Milchmeer",
+  "text": "Weite Flächen weißen Wassers, verursacht durch Myriaden farbloser, gallertartiger Tierchen, haardünn und höchstens ein Fünftel Millimeter lang. Sachinfo†: Das Phänomen ist heute durch Satellitenbilder belegt; man vermutet leuchtende Bakterien."
+ },
+ "bildLoesung": "bilder/kap07/k07_03b_nordlichtschimmer.webp"
+}

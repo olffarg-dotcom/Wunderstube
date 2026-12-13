@@ -1,0 +1,94 @@
+{
+ "id": "k05_l03",
+ "kapitel": 5,
+ "kapitelTitel": "Vanikoro und die Torres-Straße",
+ "level": 3,
+ "titel": "Ein glückliches Neues Jahr",
+ "buch": "Bd. 1, Kap. 20 (erster Teil)",
+ "bild": "bilder/kap05/k05_03_ein-glueckliches-neues-jahr.webp",
+ "szene": "In drei Tagen legt der Nautilus die siebenhundertfünfzig Lieues von Vanikoro bis zur Südostspitze Papuasiens zurück. Am 1. Januar 1868 kommt Conseil früh auf die Plattform. „Darf man Ihnen ein glückliches Neues Jahr wünschen?“ Was aber heißt glücklich, fragt Arronax, für Gefangene? Conseil und Ned sind, sagt Conseil, genau entgegengesetzter Meinung. Er selbst denkt so eifrig ans Hierbleiben wie Ned ans Entfliehen. „Wenn das Jahr nicht glücklich für mich ist, wird es gut für ihn sein, und umgekehrt. Dann ist stets einer befriedigt.“ Ein Neujahrsgeschenk hat Arronax nicht bei sich, nur einen herzlichen Handschlag. „Mein Herr ist nie so freigebig gewesen“, sagt Conseil.",
+ "sternzeit": 40,
+ "schritte": [
+  {
+   "mechanik": "sortieren-a",
+   "aufgabe": "Neujahr an Bord: Wer denkt so? Wische jede Aussage zu Conseil oder zu Ned – oder tippe das Fach an.",
+   "tempo": 2,
+   "faecher": [
+    {
+     "id": "conseil",
+     "name": "Conseil",
+     "symbol": "🙂",
+     "richtung": "links"
+    },
+    {
+     "id": "ned",
+     "name": "Ned Land",
+     "symbol": "⚓",
+     "richtung": "rechts"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Ein gutes Jahr ließe uns alles sehen",
+     "fach": "conseil"
+    },
+    {
+     "text": "Eine solche Gelegenheit bekommen wir nie wieder",
+     "fach": "conseil"
+    },
+    {
+     "text": "Denkt eifrig ans Hierbleiben",
+     "fach": "conseil"
+    },
+    {
+     "text": "Richtet sich gern nach der Regel an Bord",
+     "fach": "conseil"
+    },
+    {
+     "text": "Positiver Geist und gebieterischer Magen",
+     "fach": "ned"
+    },
+    {
+     "text": "Vermisst Wein, Brot und Fleisch",
+     "fach": "ned"
+    },
+    {
+     "text": "Denkt ans Entfliehen",
+     "fach": "ned"
+    },
+    {
+     "text": "Fische betrachten und essen genügt ihm nicht",
+     "fach": "ned"
+    }
+   ],
+   "tipps": [
+    "† Conseil will sehen und bleiben, Ned will essen und fliehen."
+   ],
+   "notiz": "Neujahr 1863 (Kap. 20): Conseil meint, ein gutes Jahr wäre eines, das sie alles sehen lässt; eine solche Gelegenheit bekämen sie nie wieder. Er richtet sich gern nach der Regel an Bord und denkt so eifrig ans Hierbleiben wie Ned ans Entfliehen. Ned ist nach Conseil ein positiver Geist mit gebieterischem Magen: Fische betrachten und stets Fische essen genügt ihm nicht, ihm fehlen Wein, Brot und Fleisch.\n\nVon Vanikoro bis zur Südostspitze Papuasiens legt der Nautilus in drei Tagen 750 Lieues zurück."
+  },
+  {
+   "mechanik": "zahlenrad",
+   "ohneZeit": true,
+   "aufgabe": "Von Vanikoro bis zur Südostspitze Papuasiens fährt der Nautilus sehr schnell.",
+   "frage": "Er legt 750 Lieues in drei Tagen zurück. Wie viele Lieues sind das an einem Tag?",
+   "vorText": "750 : 3 =",
+   "nachText": "Lieues",
+   "loesung": 250,
+   "stellen": 3,
+   "tipps": [
+    "Teile 750 durch 3."
+   ]
+  }
+ ],
+ "aufloesung": "Am 2. Januar zeigt das Log elftausenddreihundertvierzig Meilen seit Japan. Vor dem Bug liegt das Korallenmeer an der Nordostküste Australiens. Hier wäre Cook am 10. Juni 1770 beinahe gescheitert: Sein Schiff stieß auf einen Felsen und sank nur deshalb nicht, weil das abgebrochene Korallenstück im Leck stecken blieb. Arronax hätte das dreihundertsechzig Lieues lange Riff gern gesehen, doch der Nautilus taucht tief hinab. Am 4. Januar ist Papuasien in Sicht, und Nemo lässt wissen: Er will durch die Torres-Straße in den Indischen Ozean.",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 12,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Lieue",
+  "text": "Altes französisches Längenmaß, im Buch neben der Seemeile gebraucht. Sachinfo†: Eine Seemeile misst 1852 m; eine französische See-Lieue entspricht etwa drei Seemeilen."
+ },
+ "bildLoesung": "bilder/kap05/k05_03b_das-korallenmeer.webp"
+}

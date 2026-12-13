@@ -31,37 +31,62 @@
       'Das Vorratsfach: Antippen tauscht den Fund mit dem Fach.',
     starten(feld, ctx) {
       const { $ } = ctx, L = ctx.lv, z = GK.neu(L), n = z.n;
-      let vorbei = false;
+      let vorbei = false, laeuft = false;
       const name = s => !s ? 'frei' : s.rabe ? 'Rabe' : s.fels ? 'Felsen' : GK.STUFEN[s.t];
       const bild = s => !s ? '' : s.rabe ? svg(RABE) : s.fels ? svg(FELS) : svg(SVG[s.t]);
-      const elFund = $('div', { class: 'pz-fund' }), elVorrat = $('button', { class: 'pz-vorrat', 'aria-label': 'Vorratsfach – tauschen', onclick: () => { if (!vorbei) { GK.tauschen(z); zeichnen(); } } });
+      const elFund = $('div', { class: 'pz-fund' }), elVorrat = $('button', { class: 'pz-vorrat', 'aria-label': 'Vorratsfach – tauschen', onclick: () => { if (!vorbei && !laeuft) { GK.tauschen(z); WsFx.ton('plopp'); zeichnen(); WsFx.federn(elFund); WsFx.federn(elVorrat); } } });
       const elZiel = $('div', { class: 'pz-box' });
       const riff = $('div', { class: 'pz-riff', style: `grid-template-columns:repeat(${n},1fr)` });
       feld.append($('div', { class: 'pz-kopf' },
         $('div', { class: 'pz-box' }, $('small', { text: 'Fund' }), elFund),
         $('div', { class: 'pz-box' }, $('small', { text: 'Vorrat' }), elVorrat), elZiel), riff);
-      function zeichnen() {
+      function zeichnen(g = z.g) {
         ctx.anzeige(`Funde ${z.rest}`);
         ctx.aufgabe(`Ziel: ${L.ziel.anzahl > 1 ? L.ziel.anzahl + '× ' : ''}${GK.STUFEN[L.ziel.t]} · jetzt: ${name(z.fund)}`);
         elFund.innerHTML = bild(z.fund); elVorrat.innerHTML = z.vorrat ? bild(z.vorrat) : '–';
         elZiel.replaceChildren($('small', { text: 'Ziel' }), $('div', { class: 'pz-fund ziel' + (GK.geschafft(z) ? ' fertig' : '') }));
         elZiel.lastChild.innerHTML = svg(SVG[L.ziel.t]) + `<b>${z.erreicht}/${L.ziel.anzahl}</b>`;
-        riff.replaceChildren(...z.g.map((s, p) => {
+        riff.replaceChildren(...g.map((s, p) => {
           const b = $('button', { class: 'pz-feld' + (s ? (s.rabe ? ' igel' : s.fels ? ' fels' : ` t${s.t}`) : ' frei') + (s && s.neu ? ' neu' : ''),
             'aria-label': name(s), disabled: !!(s && s.fels), onclick: () => setzen(p) });
           b.innerHTML = bild(s);
           if (s) delete s.neu;
-          if (!s && !z.fund.rabe) { const pr = GK.probe(z, p); if (pr && pr.stufen.length) b.classList.add('treffer'); }
+          if (g === z.g && !s && !z.fund.rabe) { const pr = GK.probe(z, p); if (pr && pr.stufen.length) b.classList.add('treffer'); }
           return b;
         }));
       }
-      function setzen(p) {
-        if (vorbei || z.g[p]) return;
+      const FARBE = ['#a39a8a', '#c07a4a', '#e8e8e2', '#e3b740', '#e3b740', '#f0c850', '#e3b740'];
+      async function setzen(p) {
+        if (vorbei || laeuft || z.g[p]) return;
+        const fund = z.fund, vorher = z.g.slice();
         const e = GK.setzen(z, p); if (!e) return;
-        if (e.stufen.length) ctx.meldung(GK.STUFEN[e.stufen[e.stufen.length - 1]] + (e.stufen.length > 1 ? ` (Kette ×${e.stufen.length})` : '') + (e.raben ? ' · Rabe verscheucht' : ''), 1000);
+        laeuft = true;
+        // 1. Fund landet auf dem Feld
+        const g = vorher.slice(); g[p] = fund.rabe ? { rabe: true } : { t: fund.t };
+        zeichnen(g); WsFx.ton('plopp'); WsFx.auftauchen(riff.children[p], 260);
+        await WsFx.warte(e.schritte.length ? 200 : 120);
+        // 2. jede Verschmelzung: Gruppe leuchtet, fliegt zur Mitte, neue Stufe erscheint
+        for (let i = 0; i < e.schritte.length; i++) {
+          const st = e.schritte[i], els = st.gruppe.map(q => riff.children[q]);
+          await WsFx.leuchten(els, 170);
+          WsFx.ton('verschmelzen', i + st.t - 1);
+          await WsFx.hinzu(els.filter((_, j) => st.gruppe[j] !== p), riff.children[p], 220);
+          for (const q of st.gruppe) g[q] = null;
+          for (const q of st.raben) g[q] = null;
+          g[p] = { t: st.t };
+          const rabenEls = st.raben.map(q => riff.children[q]);
+          if (rabenEls.length) { WsFx.platzen(rabenEls, 200); rabenEls.forEach(el => WsFx.funkenAn(el, '#4a4038', 6, 30)); await WsFx.warte(160); }
+          zeichnen(g);
+          const el = riff.children[p];
+          WsFx.auftauchen(el, 360); WsFx.funkenAn(el, FARBE[st.t], 8 + st.t * 2, 34 + st.t * 4);
+          WsFx.text(el, GK.STUFEN[st.t] + (i ? ` · Kette ×${i + 1}` : ''), FARBE[st.t]);
+          await WsFx.warte(260);
+        }
+        if (e.raben) ctx.meldung('Rabe verscheucht', 900);
         zeichnen();
+        laeuft = false;
         if (GK.geschafft(z)) {
-          vorbei = true; const s = z.rest >= Math.ceil(L.funde / 5) ? 3 : z.rest >= Math.ceil(L.funde / 12) ? 2 : 1;
+          vorbei = true; WsFx.ton('fertig'); const s = z.rest >= Math.ceil(L.funde / 5) ? 3 : z.rest >= Math.ceil(L.funde / 12) ? 2 : 1;
           setTimeout(() => ctx.gewonnen(s, `${z.rest} von ${L.funde} Funden übrig.`), 450);
         } else if (z.rest <= 0 || GK.voll(z)) {
           vorbei = true;

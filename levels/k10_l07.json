@@ -1,0 +1,88 @@
+{
+ "id": "k10_l07",
+ "kapitel": 10,
+ "kapitelTitel": "Atlantis und die Kohlenminen",
+ "level": 7,
+ "titel": "Unter der Erde",
+ "buch": "Bd. 2, Kap. 10 (zweiter Teil)",
+ "bild": "bilder/kap10/k10_07_unter-der-erde.webp",
+ "szene": "„Sind Sie’s, Herr Professor?“ ruft eine Stimme im Dunkel. „Wo sind wir?“ – „Unter der Erde.“ Über Arronax schimmert ein rundes Loch, dann flammt die Leuchte auf. Der Nautilus liegt still neben einer Uferwand wie an einem Kai. Ringsum ein See, von Felswänden umschlossen, zwei Meilen im Durchmesser, sechs Meilen im Umfang. „Mitten im Inneren eines erloschenen Vulkans“, sagt Nemo. „Während Sie schliefen, ist der Nautilus durch einen natürlichen Kanal, zehn Meter unter dem Meeresspiegel, hereingefahren. Hier ist sein Haupthafen.“ – „Aber der Nautilus bedarf doch keines Hafens?“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Wozu ein Hafen? Lege Nemos Kette in die richtige Reihenfolge. Eine Karte gehört nicht dazu.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "Der Nautilus braucht …"
+    },
+    {
+     "id": "g2",
+     "label": "… dafür …"
+    },
+    {
+     "id": "g3",
+     "label": "… dafür …"
+    },
+    {
+     "id": "g4",
+     "label": "… dafür …"
+    },
+    {
+     "id": "g5",
+     "label": "… dafür …"
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Elektrizität, um sich zu bewegen"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Elemente, um Elektrizität zu erzeugen"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Natrium (Sodium), um die Elemente zu nähren"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Kohle, um das Natrium zu bereiten"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Kohlenminen, um die Kohle zu gewinnen"
+    },
+    {
+     "id": "s1",
+     "platz": null,
+     "text": "Segel, um bei Windstille zu fahren"
+    }
+   ],
+   "minZuege": 5,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Jede Karte erklärt die vorige: Strom braucht Elemente, Elemente brauchen Natrium, Natrium braucht Kohle, Kohle braucht Minen."
+   ],
+   "notiz": "Nemos Kette (Bd. 2, Kap. 10): „Der Nautilus bedarf Elektrizität, um sich zu bewegen, Elemente zur Erzeugung seiner Elektrizität, Sodium, um die Elemente zu nähren, Kohle, um sein Sodium zu bereiten, und Kohlenminen, um seine Kohlen zu gewinnen.“ Sodium ist der alte Name für Natrium. Segel hat der Nautilus nicht."
+  }
+ ],
+ "aufloesung": "Hier bedeckt das Meer ganze Wälder der Urzeit, die zu Steinkohle geworden sind. Nemos Leute holen sie in ihren Taucheranzügen mit Hacke und Schaufel, wie in den Gruben von Newcastle. Wenn er die Kohle verbrennt, steigt Dampf aus dem Krater, und der Berg sieht aus wie ein tätiger Vulkan. Heute hat Nemo Eile: nur einen Tag, um Natrium an Bord zu laden. Arronax darf inzwischen die Höhle durchwandern.",
+ "belohnung": {
+  "ep": 150,
+  "perlen": 15,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Sodium",
+  "text": "Alter Name für Natrium. Nemo gewinnt es mit Kohle und nährt damit die Elemente, die den Strom des Nautilus erzeugen."
+ },
+ "bildLoesung": "bilder/kap10/k10_07b_der-kohlenschacht.webp"
+}

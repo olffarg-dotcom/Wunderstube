@@ -1,0 +1,153 @@
+{
+ "id": "k03_l01",
+ "kapitel": 3,
+ "kapitelTitel": "Das Wunderschiff",
+ "level": 1,
+ "titel": "Zwölftausend Bände",
+ "buch": "Bd. 1, Kap. 11 (erster Teil)",
+ "bild": "bilder/kap03/k03_01_zwoelftausend-baende.webp",
+ "szene": "Kapitän Nemo steht auf. Eine Doppeltür öffnet sich, und Arronax tritt in einen Saal von gleicher Größe: eine Bibliothek. Hohe Gestelle aus schwarzem Palisander, mit Kupfer ausgelegt, laufen um alle Wände; darauf stehen unzählige, gleich gebundene Bücher. Unten schließen sich Diwane aus dunkelbraunem Leder an, leichte Pulte lassen sich zum Lesen heranrücken. Auf dem großen Tisch in der Mitte liegen Broschüren und einige alte Zeitschriften. Vier polierte Halbkugeln an der Decke spenden elektrisches Licht. „Wo fände man einen stilleren Aufenthalt?“, fragt Nemo. Arronax schätzt sechs- bis siebentausend Bände. „Zwölftausend, Herr Arronax. Diese einzigen Bande fesseln mich noch an die Erde.“ An dem Tag, an dem sein Nautilus zum ersten Mal tauchte, hat Nemo seine letzten Bücher, Broschüren und Zeitschriften gekauft. Seitdem lebt er in dem Gedanken, die Menschheit habe nichts mehr gedacht und geschrieben. Die Bücher stehen Arronax zur Verfügung. Er tritt näher: Schriften aus allen Sprachen, nach Sachgebieten geordnet, ohne Unterschied der Sprache. Und mittendrin ein Werk des Mathematikers Joseph Bertrand, von dem Arronax weiß, dass es 1865 erschienen ist.",
+ "sternzeit": 50,
+ "schritte": [
+  {
+   "mechanik": "sortieren-a",
+   "aufgabe": "Stelle die Bände in Nemos Regale: Wische jeden Band zu seinem Sachgebiet – oder tippe das Fach an.",
+   "tempo": 3,
+   "faecher": [
+    {
+     "id": "lit",
+     "name": "Literatur und Moral",
+     "symbol": "📜",
+     "richtung": "links"
+    },
+    {
+     "id": "wiss",
+     "name": "Wissenschaften",
+     "symbol": "⚙",
+     "richtung": "rechts"
+    },
+    {
+     "id": "nicht",
+     "name": "kein einziger Band",
+     "symbol": "∅",
+     "richtung": "unten"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Homer",
+     "fach": "lit"
+    },
+    {
+     "text": "Meisterwerke der neueren Dichter",
+     "fach": "lit"
+    },
+    {
+     "text": "Schriften zur Moral",
+     "fach": "lit"
+    },
+    {
+     "text": "Mechanik",
+     "fach": "wiss"
+    },
+    {
+     "text": "Ballistik",
+     "fach": "wiss"
+    },
+    {
+     "text": "Meteorologie",
+     "fach": "wiss"
+    },
+    {
+     "text": "Geographie",
+     "fach": "wiss"
+    },
+    {
+     "text": "Geologie",
+     "fach": "wiss"
+    },
+    {
+     "text": "Naturgeschichte",
+     "fach": "wiss"
+    },
+    {
+     "text": "Arronax’ zwei Bände über die großen Meerestiefen",
+     "fach": "wiss"
+    },
+    {
+     "text": "Staatswirtschaft",
+     "fach": "nicht"
+    }
+   ],
+   "tipps": [
+    "† Dichter und Moral links, alles, was die Natur und die Technik erklärt, rechts. Eines fehlt an Bord ganz."
+   ],
+   "notiz": "Die Bibliothek (Kap. 11): Schriften aus der Moral und Literatur und aus den exakten Wissenschaften, aus allen Sprachen. Die Meisterwerke alter und neuer Literatur, von Homer bis zu den lebenden Dichtern. Vor allem aber wissenschaftliche Werke: Mechanik, Ballistik, Meteorologie, Geographie, Geologie und die gesamte Naturgeschichte; darunter Arronax’ eigene zwei Bände über die großen Meerestiefen. Aus der Staatswirtschaft dagegen kein einziges Buch; sie scheint an Bord streng geächtet.\n\nAlle Bücher stehen nach Sachgebieten, ohne Unterschied der Sprache – ein Beweis, dass Nemo sie alle geläufig liest.\n\nNemo kaufte seine letzten Bücher an dem Tag, an dem der Nautilus zum ersten Mal tauchte. Ein Werk von Joseph Bertrand ist, wie Arronax weiß, 1865 erschienen. Daraus schließt er: Nemo führt sein Leben unter dem Meer seit höchstens drei Jahren."
+  },
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Wie lange lebt Nemo schon unter dem Meer? Ordne Arronax’ Schlusskette. Eine Karte gehört nicht hinein und bleibt liegen.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "Schluss"
+    }
+   ],
+   "karten": [
+    {
+     "id": "kauf",
+     "platz": "g1",
+     "text": "Nemo kaufte seine letzten Bücher an dem Tag, an dem der Nautilus zum ersten Mal tauchte."
+    },
+    {
+     "id": "bertrand",
+     "platz": "g2",
+     "text": "Unter ihnen steht ein Werk von Joseph Bertrand, erschienen 1865."
+    },
+    {
+     "id": "nichtvor",
+     "platz": "g3",
+     "text": "Also tauchte der Nautilus nicht vor 1865 zum ersten Mal."
+    },
+    {
+     "id": "schluss",
+     "platz": "g4",
+     "text": "Nemo lebt höchstens seit drei Jahren unter dem Meer."
+    },
+    {
+     "id": "stoer",
+     "platz": null,
+     "text": "Die Bücher stehen nach Sachgebieten, ohne Unterschied der Sprache."
+    }
+   ],
+   "minZuege": 4,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Die Ordnung nach Sachgebieten zeigt nur, dass Nemo alle Sprachen liest – über die Zeit sagt sie nichts."
+   ]
+  }
+ ],
+ "aufloesung": "„Dieser Saal ist nicht bloß eine Bibliothek, sondern auch ein Rauchzimmer“, sagt Nemo. „Also raucht man an Bord? Dann stehen Sie wohl noch in Verbindung mit Havanna?“ – „Durchaus nicht.“ Nemo reicht ihm eine Zigarre, geformt wie eine Londres, aber scheinbar aus Goldblättern. Arronax zündet sie an einem kleinen Kohlenbecken mit Bronzefuß an und raucht mit dem Wohlgefühl eines Mannes, der zwei Tage entbehren musste. „Vortrefflich, aber Tabak ist es nicht.“ Es ist ein nikotinhaltiges Seegras, das ihm das Meer liefert, etwas sparsam. „Kapitän, von jetzt an mag ich die Londres nicht mehr.“ Da öffnet Nemo eine zweite Tür, gegenüber der ersten.",
+ "belohnung": {
+  "ep": 90,
+  "perlen": 10,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Joseph Bertrand",
+  "text": "Aus einem Werk Bertrands von 1865 schließt Arronax, dass Nemo höchstens seit drei Jahren unter dem Meer lebt. Sachinfo†: Joseph Bertrand (1822–1900) war ein französischer Mathematiker."
+ },
+ "bildLoesung": "bilder/kap03/k03_01b_seegras-zigarre.webp"
+}

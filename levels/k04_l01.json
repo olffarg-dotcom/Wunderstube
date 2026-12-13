@@ -1,0 +1,103 @@
+{
+ "id": "k04_l01",
+ "kapitel": 4,
+ "kapitelTitel": "Spaziergang unter Wasser",
+ "level": 1,
+ "titel": "„Nautron respoc lorni virch“",
+ "buch": "Bd. 1, Kap. 15 (erster Teil)",
+ "bild": "bilder/kap04/k04_01_nautron-respoc.webp",
+ "szene": "Am 9. November erwacht Arronax erst nach zwölf Stunden Schlaf. Er zieht seine Kleider aus Byssus an, den glänzenden, seidenartigen Fasern, mit denen sich eine Muschel des Mittelmeers an die Felsen heftet. Der Salon ist leer. Kapitän Nemo lässt sich nicht sehen, den ganzen Tag nicht, auch nicht am nächsten. Die Fensterläden bleiben geschlossen. Ist der seltsame Mann krank? Will er seine Absicht ändern? Doch es fehlt den dreien an nichts, und Nemo hält sich an ihren Vertrag. Am 10. November beginnt Arronax sein Tagebuch, auf Papier aus Seegras. Am 11. November verrät ihm frische Luft, dass der Nautilus aufgetaucht ist. Um sechs Uhr steigt er auf die Plattform. Die Sonne zerstreut den Nebel, das Meer gerät in Flammen wie ein Lauffeuer. Da kommt jemand die Treppe herauf: nicht Nemo, sondern sein Lieutenant. Er sucht mit dem Fernrohr den Horizont ab, tritt an die Luke und spricht einen Satz, den Arronax sich Silbe für Silbe merkt. Jeden Morgen derselbe Mann, derselbe Satz.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "abfolge",
+   "aufgabe": "Jeden Morgen spricht der Lieutenant denselben Satz. Merke ihn dir Silbe für Silbe wie Arronax.",
+   "wort": "Wörter",
+   "bewegungen": [
+    "Nautron",
+    "respoc",
+    "lorni",
+    "virch"
+   ],
+   "runden": [
+    2,
+    3,
+    4
+   ],
+   "anzeigeMs": 1200,
+   "tipps": [
+    "† Der Satz lautet: Nautron respoc lorni virch."
+   ],
+   "notiz": "Arronax’ Tage (Kap. 15): Am 9. November erwacht er spät; der Salon ist leer, Nemo erscheint den ganzen Tag nicht. Am 10. November beginnt er sein Tagebuch auf Papier aus Seegras. Am 11. November steigt er zum ersten Mal morgens auf die Plattform; der Lieutenant spricht den Satz „Nautron respoc lorni virch“. Fünf Tage geht es so. Am 16. November findet er einen Brief auf seinem Tisch. Am 17. November liegt der Nautilus still, und Nemo erwartet ihn im Salon."
+  },
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Arronax’ Tagebuch: Lege jedes Ereignis auf seinen Tag.",
+   "plaetze": [
+    {
+     "id": "d9",
+     "label": "9. Nov."
+    },
+    {
+     "id": "d10",
+     "label": "10. Nov."
+    },
+    {
+     "id": "d11",
+     "label": "11. Nov."
+    },
+    {
+     "id": "d16",
+     "label": "16. Nov."
+    },
+    {
+     "id": "d17",
+     "label": "17. Nov."
+    }
+   ],
+   "karten": [
+    {
+     "id": "a",
+     "platz": "d9",
+     "text": "Der Salon ist leer, Nemo erscheint nicht."
+    },
+    {
+     "id": "b",
+     "platz": "d10",
+     "text": "Arronax beginnt sein Tagebuch auf Seegraspapier."
+    },
+    {
+     "id": "c",
+     "platz": "d11",
+     "text": "Der Lieutenant spricht zum ersten Mal seinen Satz."
+    },
+    {
+     "id": "d",
+     "platz": "d16",
+     "text": "Ein Brief liegt auf Arronax’ Tisch."
+    },
+    {
+     "id": "e",
+     "platz": "d17",
+     "text": "Der Nautilus liegt still, Nemo wartet im Salon."
+    }
+   ],
+   "minZuege": 5,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Der Brief kommt am Abend vor dem Ausflug, das Tagebuch beginnt am zweiten Tag."
+   ]
+  }
+ ],
+ "aufloesung": "Was der Satz bedeutet, kann Arronax nicht sagen. Fünf Tage vergehen so. Am 16. November findet er auf seinem Tisch ein Billett, in freier, klarer, etwas gotischer Schrift, die an deutsche Schrift erinnert: „Der Kapitän Nemo ladet den Herrn Professor Arronax zu einer Jagdpartie ein, welche morgen früh in den Wäldern der Insel Crespo stattfinden soll.“ Seine Gefährten seien willkommen. „Eine Jagd!“, ruft Ned. „Da wird der Sonderling doch an Land gehen?“ Ned hofft auf frisches Wildbret, und auf festem Boden, meint er, werde man schon wissen, was zu tun sei.",
+ "belohnung": {
+  "ep": 100,
+  "perlen": 10,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Byssus",
+  "text": "Die glänzenden, seidenartigen Fasern, mit denen sich eine im Mittelmeer häufige Muschel an die Felsen heftet. Früher machte man daraus Stoffe, Strümpfe und Handschuhe. Sachinfo†: Die Muschel ist die Edle Steckmuschel; aus ihren Fäden wurde die „Muschelseide“ gewebt."
+ },
+ "bildLoesung": "bilder/kap04/k04_01b_billett.webp"
+}

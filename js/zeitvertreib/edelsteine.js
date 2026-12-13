@@ -22,7 +22,7 @@
     starten(feld, ctx) {
       const { $ } = ctx, L = ctx.lv;
       const z = EK.neu(L);
-      let kette = [], vorbei = false;
+      let kette = [], vorbei = false, laeuft = false;
       const kopf = $('div', { class: 'wd-ziele' });
       const brett = $('div', { class: 'wd-brett', style: `grid-template-columns:repeat(${SP},1fr)` });
       const linie = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
@@ -46,6 +46,7 @@
             const el = $('span', { class: 'wd-stein' + (inK ? ' aktiv' : '') + (s.kruste ? ' kruste k' + s.kruste : '') + (s.f === EK.FUND ? ' fund' : '') + (s.f === EK.JOKER ? ' joker' : '') });
             if (s.f >= 0) { el.style.background = STEINE[s.f][0]; el.textContent = STEINE[s.f][1]; }
             else el.innerHTML = WS_SYMBOL.svg(s.f === EK.JOKER ? 'funke' : 'truhe');
+            el._obj = s; el._k = s.kruste || 0;
             zelle.append(el);
           }
           brett.append(zelle);
@@ -65,28 +66,48 @@
         if (!c) return;
         const i = kette.findIndex(([a, b]) => a === c[0] && b === c[1]);
         if (i >= 0) { if (i === kette.length - 2) { kette.pop(); zeichnen(); } return; }
-        if (EK.anhaengbar(z, kette, c)) { kette.push(c); zeichnen(); }
+        if (EK.anhaengbar(z, kette, c)) {
+          kette.push(c); zeichnen();
+          WsFx.ton('treffer', kette.length - 1);
+          const el = brett.children[c[1] * SP + c[0]].firstChild; if (el) WsFx.federn(el, 180);
+        }
       }
       let zieht = false;
       brett.style.touchAction = 'none';
-      brett.addEventListener('pointerdown', e => { if (vorbei) return; zieht = true; kette = []; try { brett.setPointerCapture(e.pointerId); } catch (_) {} erweitern(zelleAus(e)); });
+      brett.addEventListener('pointerdown', e => { if (vorbei || laeuft) return; zieht = true; kette = []; try { brett.setPointerCapture(e.pointerId); } catch (_) {} erweitern(zelleAus(e)); });
       brett.addEventListener('pointermove', e => { if (zieht) erweitern(zelleAus(e)); });
-      brett.addEventListener('pointerup', () => { if (!zieht) return; zieht = false; if (kette.length >= 3) loesen(kette); else { kette = []; zeichnen(); } });
+      brett.addEventListener('pointerup', () => { if (!zieht) return; zieht = false; if (kette.length >= 3) loesen(kette); else { if (kette.length) WsFx.ton('nein'); kette = []; zeichnen(); } });
       brett.addEventListener('pointercancel', () => { zieht = false; kette = []; zeichnen(); });
 
-      function loesen(k) {
-        if (vorbei) return;
-        const r = EK.loesen(z, k); kette = [];
-        if (r.funke) ctx.meldung('✧ Funkenstein!', 1000);
-        else if (r.eingesammelt) ctx.meldung('Truhe eingesammelt', 900);
+      async function loesen(k) {
+        if (vorbei || laeuft) return;
+        laeuft = true;
+        const farbe = EK.ketteFarbe(z, k), hell = farbe >= 0 ? STEINE[farbe][0] : '#f3e2a9';
+        const r = EK.loesen(z, k); kette = []; poly.setAttribute('points', '');
+        // Was ist weg? Alle Steine im alten Bild, deren Objekt nicht mehr auf dem Brett liegt
+        const jetzt = new Set(z.g.flat().filter(Boolean));
+        const alle = [...brett.querySelectorAll('.wd-stein')];
+        const weg = alle.filter(el => !jetzt.has(el._obj)), bleibt = alle.filter(el => jetzt.has(el._obj));
+        bleibt.filter(el => (el._obj.kruste || 0) < el._k).forEach(el => { WsFx.wackeln(el); WsFx.funkenAn(el, '#cfc4ad', 5, 22); });
+        WsFx.ton('kette', k.length);
+        await WsFx.leuchten(weg, 190);
+        weg.forEach((el, i) => WsFx.funkenAn(el, el._obj.f >= 0 ? STEINE[el._obj.f][0] : hell, 6, 32));
+        await WsFx.platzen(weg, 170);
+        if (r.funke) WsFx.ton('funkeln');
+        const mitteEl = weg[Math.floor(weg.length / 2)];
+        if (mitteEl && k.length >= 4) WsFx.text(mitteEl, k.length >= 6 ? '✧ Funkenstein!' : `${k.length} Steine`, hell);
+        const alt = WsFx.merken(bleibt);
         zeichnen();
+        await WsFx.gleiten([...brett.querySelectorAll('.wd-stein')], alt, { ms: 260 });
+        if (r.eingesammelt) { WsFx.ton('fertig'); ctx.meldung('Truhe eingesammelt', 900); }
+        laeuft = false;
         if (EK.geschafft(z)) {
           vorbei = true;
           const s = z.zuege >= Math.ceil(L.zuege / 5) ? 3 : z.zuege >= Math.ceil(L.zuege / 12) ? 2 : 1;
-          setTimeout(() => ctx.gewonnen(s, `${z.zuege} von ${L.zuege} Zügen übrig.`), 400);
+          setTimeout(() => ctx.gewonnen(s, `${z.zuege} von ${L.zuege} Zügen übrig.`), 300);
         } else if (z.zuege <= 0) {
           vorbei = true;
-          setTimeout(() => ctx.verloren('Die Züge sind aufgebraucht.', 'Es fehlten nur noch ' + EK.rest(z).join(', ') + '.'), 400);
+          setTimeout(() => ctx.verloren('Die Züge sind aufgebraucht.', 'Es fehlten nur noch ' + EK.rest(z).join(', ') + '.'), 300);
         }
       }
       zeichnen();

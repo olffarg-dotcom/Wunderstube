@@ -1,0 +1,118 @@
+{
+ "id": "k11_l03",
+ "kapitel": 11,
+ "kapitelTitel": "Tangmeer und Südpol",
+ "level": 3,
+ "titel": "Die Photographie",
+ "buch": "Bd. 2, Kap. 11 (Schluss)",
+ "bild": "bilder/kap11/k11_03_die-photographie.webp",
+ "szene": "„Diese tiefen Regionen, wohin der Mensch noch nie gedrungen ist!“, ruft Arronax. „Und wir sollen nur die Erinnerung mitnehmen?“ – „Wäre es Ihnen angenehm, mehr mitzunehmen?“, fragt Nemo. „Es ist ganz leicht, eine photographische Ansicht aufzunehmen.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Die Photographie und der Aufstieg: Ordne, was geschieht. Eine Karte geschieht nicht.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    },
+    {
+     "id": "g7",
+     "label": "Schluss"
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Ein Objektiv wird in den Salon gebracht."
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Die Läden stehen weit offen, das Wasser ist elektrisch erleuchtet."
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Der Nautilus hält sich unbeweglich."
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "In wenigen Sekunden entsteht ein reines Negativ."
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "„Halten Sie sich fest!“"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Schraube gehemmt, Flächen senkrecht."
+    },
+    {
+     "id": "k7",
+     "platz": "g7",
+     "text": "Wie ein fliegender Fisch springt der Nautilus über die Oberfläche."
+    },
+    {
+     "id": "s1",
+     "platz": null,
+     "text": "Die Behälter werden gefüllt, um tiefer zu sinken."
+    }
+   ],
+   "minZuege": 7,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Erst das Bild in Ruhe, dann der Aufstieg. Mit den Behältern taucht Nemo hier nicht."
+   ],
+   "notiz": "Photographie und Aufstieg (Bd. 2, Kap. 11): Nemo lässt ein Objektiv in den Salon bringen. Die Läden sind weit geöffnet, das Wasser ist elektrisch beleuchtet. Der Nautilus hält sich unbeweglich. In wenigen Sekunden entsteht ein reines Negativ. Dann: „Halten Sie sich fest.“ Die Schraube wird gehemmt, die Flächen senkrecht gestellt, und der Nautilus steigt wie ein Ballon. In vier Minuten legt er die vier Lieues (16 000 Meter) zurück und springt wie ein fliegender Fisch über die Oberfläche. Durch Füllen der Behälter zu tauchen, wäre hier nicht gegangen."
+  },
+  {
+   "mechanik": "zahlenrad",
+   "ohneZeit": true,
+   "aufgabe": "Der Aufstieg dauert nur vier Minuten.",
+   "frage": "In vier Minuten steigt der Nautilus 16 000 Meter auf. Wie viele Meter in einer Minute?",
+   "vorText": "16 000 : 4 =",
+   "nachText": "Meter",
+   "loesung": 4000,
+   "stellen": 4,
+   "tipps": [
+    "16 geteilt durch 4, dann drei Nullen."
+   ]
+  }
+ ],
+ "aufloesung": "Das Bild zeigt Felsen, die nie das Himmelslicht gesehen haben, den Granitkern der Erde, tiefe Grotten, dahinter eine Wellenlinie von Bergen: glatt, schwarz, glänzend, ohne ein Moospflänzchen. Kaum ist die Aufnahme fertig, wird Arronax zu Boden geworfen. Mit lautem Zischen schießt der Nautilus aufwärts und fällt so heftig zurück, dass die Wogen hoch aufspritzen.",
+ "belohnung": {
+  "ep": 150,
+  "perlen": 15,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Negativ",
+  "text": "Bei der alten Photographie das erste Bild mit vertauschtem Hell und Dunkel; davon wird das „Positiv“ abgezogen."
+ }
+}

@@ -1,0 +1,87 @@
+{
+ "id": "k13_l04",
+ "kapitel": 13,
+ "kapitelTitel": "Riesenpolypen und Golfstrom",
+ "level": 4,
+ "titel": "Die Seekühe",
+ "buch": "Bd. 2, Kap. 17 (Schluss)",
+ "bild": "bilder/kap13/k13_04_die-seekuehe.svg",
+ "szene": "Am 12. April kommt der Nautilus an der Mündung des Maroni vorbei. Dort leben Trupps von Seekühen, Manati, sechs bis sieben Meter groß und an die viertausend Kilogramm schwer: schöne, friedliche, harmlose Tiere, wie der Dugong aus der Ordnung der Sirenen. Arronax erklärt den Freunden, welche wichtige Rolle die Natur ihnen gegeben hat.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Was die Seekühe leisten: Lege Arronax’ Kette in die richtige Reihenfolge. Eine Karte stimmt nicht.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "Schluss"
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Die Manati weiden die Wiesen unter dem Meer ab"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Die Menschen vernichten diese nützlichen Tiere fast ganz"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Die Gewächse werden nicht mehr abgeweidet und verfaulen"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Die verfaulten Gewächse verpesten die Luft"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Das gelbe Fieber verödet die herrlichen Küsten"
+    },
+    {
+     "id": "s1",
+     "platz": null,
+     "text": "Die Manati fressen die Fische weg"
+    }
+   ],
+   "minZuege": 5,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Erst ihre Aufgabe, dann ihr Verschwinden und was daraus folgt. Manati fressen Pflanzen."
+   ],
+   "notiz": "Arronax über die Manati (Bd. 2, Kap. 17): Die Natur hat ihnen die Aufgabe gegeben, wie die Robben die Wiesen unter dem Meer abzuweiden. Seit die Menschen diese nützlichen Tiere fast ganz vernichtet haben, verfaulen die Gewächse, verpesten die Luft und erzeugen das gelbe Fieber, das die herrlichen Gegenden verödet. Manati sind Pflanzenfresser."
+  }
+ ],
+ "aufloesung": "„Und nach Toussenel wird es noch schlimmer, wenn erst die Wale und Robben vertilgt sind“, sagt Arronax. „Dann füllen sich die Meere mit Polypen, Quallen und Kalmaren, weil es die großen Mägen nicht mehr gibt, die das Meer abschäumen.“ Die Mannschaft füllt trotzdem ihre Vorratskammer mit Fleisch und fängt Schildkröten mit Schiffshaltern an der Leine. Dann verlässt der Nautilus den Amazonas.",
+ "belohnung": {
+  "ep": 150,
+  "perlen": 15,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Manati",
+  "text": "Seekuh der warmen amerikanischen Küsten, wie der Dugong ein Pflanzenfresser aus der Ordnung der Sirenen."
+ }
+}

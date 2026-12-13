@@ -1,0 +1,163 @@
+{
+ "id": "k03_l03",
+ "kapitel": 3,
+ "kapitelTitel": "Das Wunderschiff",
+ "level": 3,
+ "titel": "Alles durch Elektrizität",
+ "buch": "Bd. 1, Kap. 12 (erster Teil)",
+ "bild": "bilder/kap03/k03_03_alles-durch-elektrizitaet.webp",
+ "szene": "An den Wänden von Nemos Zimmer hängen dieselben Instrumente wie im Salon. „Sie zeigen mir genau, wo ich mich befinde und in welcher Richtung ich fahre.“ Einige kennt Arronax: Thermometer und Barometer für Wärme und Gewicht der Luft, das Hygrometer für ihre Trockenheit, das Wetterglas, das Stürme ankündigt, den Kompass für die Richtung, den Sextanten, der aus der Sonnenhöhe die Breite zeigt, das Chronometer, um die Länge zu berechnen, und Fernrohre für Tag und Nacht. Andere dienen dem Nautilus allein: das Manometer, das den Druck des Wassers und damit die Tiefe anzeigt, und thermometrische Sonden für die Wärme der Wasserschichten. „Es gibt einen starken, folgsamen, raschen Agenten, der an meinem Bord herrscht: die Elektrizität.“ Doch woher, fragt Arronax, nimmt Nemo das Zink für seine Elemente, ohne Verbindung mit dem Land? Nemo hat von den Metallen der Erde nichts entliehen. Er gewinnt alles aus dem Meer: Meerwasser enthält Chlorsodium. Daraus zieht er das Sodium, vermischt es mit Merkur zu einem Amalgam und ersetzt damit das Zink in den Bunsen-Elementen.",
+ "sternzeit": 45,
+ "schritte": [
+  {
+   "mechanik": "sortieren-a",
+   "aufgabe": "Wozu dient jedes Instrument an Nemos Wand? Wische es zu seinem Zweck – oder tippe das Fach an.",
+   "tempo": 2.5,
+   "faecher": [
+    {
+     "id": "wetter",
+     "name": "Wetter und Luft",
+     "symbol": "☁",
+     "richtung": "links"
+    },
+    {
+     "id": "ort",
+     "name": "Ort und Kurs",
+     "symbol": "🧭",
+     "richtung": "rechts"
+    },
+    {
+     "id": "tiefe",
+     "name": "Tiefe und Wasser",
+     "symbol": "⚓",
+     "richtung": "unten"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Thermometer",
+     "fach": "wetter"
+    },
+    {
+     "text": "Barometer",
+     "fach": "wetter"
+    },
+    {
+     "text": "Hygrometer",
+     "fach": "wetter"
+    },
+    {
+     "text": "Wetterglas",
+     "fach": "wetter"
+    },
+    {
+     "text": "Kompass",
+     "fach": "ort"
+    },
+    {
+     "text": "Sextant",
+     "fach": "ort"
+    },
+    {
+     "text": "Chronometer",
+     "fach": "ort"
+    },
+    {
+     "text": "Fernrohre für Tag und Nacht",
+     "fach": "ort"
+    },
+    {
+     "text": "Manometer",
+     "fach": "tiefe"
+    },
+    {
+     "text": "Thermometrische Sonden",
+     "fach": "tiefe"
+    }
+   ],
+   "tipps": [
+    "† Was Wärme, Gewicht, Trockenheit der Luft und Stürme misst, gehört zum Wetter. Richtung, Breite, Länge und Horizont zum Kurs."
+   ],
+   "notiz": "Die Instrumente an Nemos Wand (Kap. 12):\n\nThermometer und Barometer zeigen Wärme und Gewicht der Luft, das Hygrometer ihre Trockenheit, das Wetterglas kündigt Stürme an.\n\nDer Kompass zeigt die Richtung der Fahrt, der Sextant aus der Sonnenhöhe den Breitengrad, mit dem Chronometer berechnet Nemo die Länge, mit den Fernrohren für Tag und Nacht durchforscht er den Horizont.\n\nNur der Nautilus braucht das Manometer (es zeigt den Druck des Wassers und damit die Tiefe) und die thermometrischen Sonden (Wärme der Wasserschichten).\n\nNemos Kraft: Meerwasser enthält Chlorsodium. Daraus zieht er das Sodium, und zwar mit der Wärme der Meerkohle. Mit Merkur vermischt, bildet es ein Amalgam, das in den Bunsen-Elementen das Zink ersetzt. Von den Metallen der Erde, auch von Zink aus Minen am Meeresgrund, hat er nichts entliehen. Arronax’ Einwand: Das Sodium mit den Säulen selbst herzustellen, würde mehr verbrauchen, als es erzeugt."
+  },
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Woher nimmt Nemo seine Kraft? Ordne die Kette vom Meer bis zur Elektrizität. Zwei Karten gehören nicht hinein.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "Ergebnis"
+    }
+   ],
+   "karten": [
+    {
+     "id": "meer",
+     "platz": "g1",
+     "text": "Meerwasser enthält Chlorsodium."
+    },
+    {
+     "id": "kohle",
+     "platz": "g2",
+     "text": "Mit der Wärme der Meerkohle zieht Nemo daraus das Sodium."
+    },
+    {
+     "id": "merkur",
+     "platz": "g3",
+     "text": "Mit Merkur vermischt, bildet das Sodium ein Amalgam."
+    },
+    {
+     "id": "bunsen",
+     "platz": "g4",
+     "text": "Das Amalgam ersetzt das Zink in den Bunsen-Elementen."
+    },
+    {
+     "id": "kraft",
+     "platz": "g5",
+     "text": "Die Elektrizität gibt dem Nautilus Wärme, Licht und Bewegung."
+    },
+    {
+     "id": "zink",
+     "platz": null,
+     "text": "Zink aus den Minen auf dem Meeresgrund."
+    },
+    {
+     "id": "saeule",
+     "platz": null,
+     "text": "Das Sodium mit den Säulen selbst herstellen."
+    }
+   ],
+   "minZuege": 5,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Nemo entleiht nichts von den Metallen der Erde, und mit den Säulen würde er mehr verbrauchen, als er gewinnt."
+   ]
+  }
+ ],
+ "aufloesung": "„Dem Meer verdanke ich alles“, sagt Nemo. „Es verschafft die Elektrizität, und diese gibt dem Nautilus Wärme, Licht, Bewegung, kurz sein Leben.“ – „Aber doch nicht die Luft?“ Die könnte er herstellen, doch er steigt ja nach Belieben an die Oberfläche. Immerhin treibt die Elektrizität gewaltige Pumpen, die Luft in besondere Behälter pressen. So kann er länger in der Tiefe bleiben. Nemo zeigt auf eine elektrische Uhr, in vierundzwanzig Stunden geteilt wie die italienischen Uhren: „Für mich gibt es weder Nacht noch Tag. Jetzt ist es zehn Uhr vormittags.“ Ein anderes Zifferblatt, durch einen Draht mit der Schraube des Logs verbunden, zeigt die Geschwindigkeit: fünfzehn Meilen in der Stunde. „Wir sind noch nicht fertig, Herr Arronax.“",
+ "belohnung": {
+  "ep": 100,
+  "perlen": 10,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Bunsen-Element",
+  "text": "Nemo ersetzt darin das Zink durch ein Amalgam aus Sodium und Merkur. Sachinfo†: Das Bunsen-Element ist eine galvanische Zelle, die Robert Bunsen 1841 entwickelte, mit Zink und Kohle; Sodium heißt heute Natrium, Merkur ist Quecksilber."
+ },
+ "bildLoesung": "bilder/kap03/k03_03b_elektrische-uhr.webp"
+}

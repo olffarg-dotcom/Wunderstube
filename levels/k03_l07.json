@@ -1,0 +1,132 @@
+{
+ "id": "k03_l07",
+ "kapitel": 3,
+ "kapitelTitel": "Das Wunderschiff",
+ "level": 7,
+ "titel": "Der schwarze Strom",
+ "buch": "Bd. 1, Kap. 14 (erster Teil)",
+ "bild": "bilder/kap03/k03_07_der-schwarze-strom.webp",
+ "szene": "„Es ist drei Viertel auf zwölf. Ich will zur Oberfläche aufsteigen.“ Die Pumpen treiben das Wasser aus den Behältern, der Zeiger des Manometers fällt und steht still. Arronax steigt die Leiter hinauf auf die Plattform. Sie ragt nur achtzig Zentimeter aus dem Wasser. Der Nautilus gleicht einer langen Zigarre; seine Eisenplatten liegen wie Dachziegel übereinander, wie der Schuppenpanzer großer Reptilien. Kein Wunder, dass man ihn für ein Seetier hielt. In der Mitte wölbt sich das halb eingelassene Boot, vorn und hinten stehen zwei Gehäuse mit dicken Linsengläsern. Das Meer ist prachtvoll, kein Schiff, keine Insel in Sicht. Nemo misst mit dem Sextanten die Höhe der Sonne, so ruhig, als wäre seine Hand aus Marmor. „Zwölf Uhr mittags.“ Im Salon berechnet er die Länge: Sie sind etwa dreihundert Meilen vor der Küste Japans. „Heute ist der 8. November. Unsere unterseeische Forschungsreise beginnt.“ Arronax bleibt mit der Seekarte allein. An dieser Stelle fließt einer der großen Ströme des Meeres: der Schwarze Fluss, den die Japaner Kuro-Scivo nennen.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Verfolge den Schwarzen Fluss auf der Seekarte, wie Arronax es mit dem Finger tut: Ziehe den Strom von 1 bis 5 durch die Wegpunkte, ohne über Land zu fahren.",
+   "breite": 7,
+   "hoehe": 11,
+   "wegpunkte": [
+    {
+     "x": 0,
+     "y": 8,
+     "name": "Bengalischer Golf"
+    },
+    {
+     "x": 1,
+     "y": 10,
+     "name": "Enge von Malakka"
+    },
+    {
+     "x": 3,
+     "y": 7,
+     "name": "Küste Asiens"
+    },
+    {
+     "x": 4,
+     "y": 5,
+     "name": "Nautilus vor Japan"
+    },
+    {
+     "x": 6,
+     "y": 1,
+     "name": "Aleuten"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 1,
+     "y": 7,
+     "kurz": "M",
+     "name": "Malaiische Halbinsel"
+    },
+    {
+     "x": 1,
+     "y": 8,
+     "kurz": "M",
+     "name": "Malaiische Halbinsel"
+    },
+    {
+     "x": 1,
+     "y": 9,
+     "kurz": "M",
+     "name": "Malaiische Halbinsel"
+    },
+    {
+     "x": 2,
+     "y": 6,
+     "kurz": "A",
+     "name": "Festland Asien"
+    },
+    {
+     "x": 2,
+     "y": 5,
+     "kurz": "A",
+     "name": "Festland Asien"
+    },
+    {
+     "x": 2,
+     "y": 4,
+     "kurz": "A",
+     "name": "Festland Asien"
+    },
+    {
+     "x": 3,
+     "y": 4,
+     "kurz": "A",
+     "name": "Festland Asien"
+    },
+    {
+     "x": 3,
+     "y": 3,
+     "kurz": "A",
+     "name": "Festland Asien"
+    },
+    {
+     "x": 3,
+     "y": 2,
+     "kurz": "A",
+     "name": "Festland Asien"
+    },
+    {
+     "x": 4,
+     "y": 3,
+     "kurz": "J",
+     "name": "Japan"
+    },
+    {
+     "x": 4,
+     "y": 4,
+     "kurz": "J",
+     "name": "Japan"
+    }
+   ],
+   "zuglimitPuffer": 4,
+   "rasterHinweis": "† Seekarte vereinfacht (ein Feld etwa 13 Längen- und 5 Breitengrade).",
+   "tipps": [
+    "† Um die Malaiische Halbinsel geht es unten herum durch die Enge, dann an der Küste entlang nach Norden."
+   ],
+   "minZuege": 17,
+   "notiz": "Der Schwarze Fluss (Kap. 14): Er kommt vom Bengalischen Golf, zieht durch die Enge von Malakka, läuft längs der Küste Asiens, an der Stelle vorbei, wo der Nautilus etwa dreihundert Meilen vor Japan liegt, und dann im Norden des Stillen Ozeans in runder Krümmung bis zu den Aleuten."
+  }
+ ],
+ "aufloesung": "Allein am Kartentisch denkt Arronax an den Kommandanten. Welcher Nation gehört der Mann an, der sich keiner zuzugehören rühmt? Woher sein Hass auf die menschliche Gesellschaft? Ein verkannter Gelehrter, ein moderner Galilei? Nemo hat ihn kalt, aber gastlich aufgenommen. Nur ergriff er nie die Hand, die Arronax ihm reichte. Der Kuro-Scivo kommt vom Bengalischen Golf, wo ihn die tropische Sonne wärmt, und trägt Stämme von Kampferbäumen mit sich. Mit dem reinen Indigo seiner warmen Wasser sticht er vom Ozean ab. Mit diesem Strom wird der Nautilus fahren. Da erscheinen Ned Land und Conseil an der Tür des Salons.",
+ "belohnung": {
+  "ep": 100,
+  "perlen": 10,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Kuro-Scivo",
+  "text": "Der Schwarze Fluss, ein warmer Meeresstrom; das Buch lässt ihn vom Bengalischen Golf durch die Enge von Malakka bis zu den Aleuten laufen. Sachinfo†: Heute heißt er Kuroshio. Er entsteht östlich der Philippinen und fließt an Japan vorbei nach Nordosten; mit dem Indischen Ozean ist er nicht verbunden."
+ },
+ "bildLoesung": "bilder/kap03/k03_07b_seekarte.webp"
+}

@@ -1,0 +1,90 @@
+{
+ "id": "k09_l04",
+ "kapitel": 9,
+ "kapitelTitel": "Griechenland, Mittelmeer, Vigo",
+ "level": 4,
+ "titel": "Das blaue Meer",
+ "buch": "Bd. 2, Kap. 7 (erster Teil)",
+ "bild": "bilder/kap09/k09_04_das-blaue-meer.webp",
+ "szene": "Das Mittelmeer, das „große Meer“ der Hebräer, das „unser Meer“ der Römer: Orangen, Aloe, Pinien an den Ufern, reine Luft. Doch Arronax sieht es nur wie ein Reisender im Eilzug, der den Horizont sieht, nicht die Dinge vorn. Nemo zeigt sich während der ganzen Eilfahrt nicht ein einziges Mal; zwischen den allzu nahen Küsten Europas und Afrikas ist es ihm zu eng. Im Licht der Leuchte halten sich nur die kräftigsten Tiere einige Augenblicke neben dem Nautilus.",
+ "sternzeit": 40,
+ "schritte": [
+  {
+   "mechanik": "sortieren-a",
+   "aufgabe": "Fisch oder Säugetier? Wische jedes Tier des Mittelmeers in sein Fach – oder tippe das Fach an.",
+   "tempo": 2,
+   "faecher": [
+    {
+     "id": "fisch",
+     "name": "Fische",
+     "symbol": "🐟",
+     "richtung": "links"
+    },
+    {
+     "id": "saeuger",
+     "name": "Seesäugetiere",
+     "symbol": "🐬",
+     "richtung": "rechts"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Lampreten",
+     "fach": "fisch"
+    },
+    {
+     "text": "Rochen",
+     "fach": "fisch"
+    },
+    {
+     "text": "Seefüchse",
+     "fach": "fisch"
+    },
+    {
+     "text": "Goldbrassen",
+     "fach": "fisch"
+    },
+    {
+     "text": "Pottwale",
+     "fach": "saeuger"
+    },
+    {
+     "text": "Kugelkopf-Delphine",
+     "fach": "saeuger"
+    },
+    {
+     "text": "Mönchsrobben",
+     "fach": "saeuger"
+    }
+   ],
+   "tipps": [
+    "† Wale, Delphine und Robben sind Säugetiere; Lampreten, Rochen, Seefüchse und Brassen sind Fische."
+   ],
+   "notiz": "Tiere des Mittelmeers (Bd. 2, Kap. 7): Im Licht der Leuchte sieht Arronax Fische: Lampreten, Rochen, Seefüchse, Goldbrassen. Von Seesäugetieren bemerkt er Pottwale, Delphine mit kugeligem Kopf und Mönchsrobben.\n\nZwischen Kap Bon und der Straße von Messina erhebt sich der Grund zu einem Kamm, über dem nur siebzehn Meter Wasser stehen; auf beiden Seiten fällt er bis hundertsiebzig Meter ab."
+  },
+  {
+   "mechanik": "zahlenrad",
+   "ohneZeit": true,
+   "aufgabe": "Zwischen Sizilien und Tunis muss der Nautilus vorsichtig fahren.",
+   "frage": "Über dem Kamm stehen nur 17 m Wasser, zu beiden Seiten ist es 170 m tief. Um wie viele Meter ragt der Kamm auf?",
+   "vorText": "170 − 17 =",
+   "nachText": "Meter",
+   "loesung": 153,
+   "stellen": 3,
+   "tipps": [
+    "Ziehe die geringe Tiefe von der großen ab."
+   ]
+  }
+ ],
+ "aufloesung": "„Das ist ja ein wahrer Isthmus zwischen Europa und Afrika“, sagt Conseil. „Ja“, sagt Arronax, „einst hingen die Kontinente hier zusammen, und eine ähnliche Sperre schloss zwischen Gibraltar und Ceuta das Mittelmeer.“ Was, wenn ein Vulkan sie wieder hebt? „Das wäre Herrn Lesseps recht unangenehm!“ Doch die Kraft der Vulkane nimmt ab, die Erde kühlt aus. „In wie vielen Jahrhunderten?“ – „In einigen hunderttausend Jahren.“ – „Dann haben wir noch Zeit, unsere Reise zu vollenden, sofern Ned sich nicht hineinmischt!“",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 12,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Mönchsrobbe",
+  "text": "Robbe des Mittelmeers mit weißem Bauch und schwarzem Fell; man nennt sie „Mönche“, weil sie wie Dominikaner aussehen. Sachinfo†: Heute eine der seltensten Robben der Welt."
+ },
+ "bildLoesung": "bilder/kap09/k09_04b_der-kamm.webp"
+}

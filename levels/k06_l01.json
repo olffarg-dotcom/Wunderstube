@@ -1,0 +1,169 @@
+{
+ "id": "k06_l01",
+ "kapitel": 6,
+ "kapitelTitel": "Das Korallenreich",
+ "level": 1,
+ "titel": "Westwärts",
+ "buch": "Bd. 1, Kap. 23 (erster Teil)",
+ "bild": "bilder/kap06/k06_01_westwaerts.webp",
+ "szene": "Am 10. Januar fährt der Nautilus mit fünfunddreißig Meilen in der Stunde weiter, so schnell, dass Arronax die Umdrehungen der Schraube nicht mehr sehen kann. Die elektrische Kraft gibt dem Schiff Bewegung, Wärme und Licht, und sie schützt es gegen Angriffe wie eine heilige Arche, die kein Fremder berühren kann, ohne vom Blitz getroffen zu werden. Arronax' Bewunderung kennt keine Grenzen. Es geht gerade nach Westen. Am 11. Januar fährt der Nautilus am Kap Wassel vorbei, der Westspitze des Golfs von Carpentaria. Die Riffe sind noch zahlreich, aber genau auf der Karte verzeichnet: links die Klippen von Morny, rechts die Riffe Victoria. Am 13. Januar ist die Insel Timor in Sicht, kurz darauf die kleine Insel Rotti. Wohin will Nemo? Nach Asien, nach Europa, zum Südpol?",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Westwärts: Ziehe den Weg des Nautilus vom Kap Wassel durch alle Wegpunkte. Morny liegt links, Victoria rechts.",
+   "breite": 8,
+   "hoehe": 7,
+   "wegpunkte": [
+    {
+     "x": 7,
+     "y": 3,
+     "name": "Kap Wassel (11. Jan.)"
+    },
+    {
+     "x": 5,
+     "y": 3,
+     "name": "Zwischen Morny-Klippen und Victoria-Riffen"
+    },
+    {
+     "x": 3,
+     "y": 2,
+     "name": "Timor in Sicht (13. Jan.)"
+    },
+    {
+     "x": 1,
+     "y": 3,
+     "name": "Vorbei an den Klippen Cartier, Hibernia, Seringapatam, Scott"
+    },
+    {
+     "x": 0,
+     "y": 6,
+     "name": "Über alle Länder hinaus (14. Jan.)"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 5,
+     "y": 1,
+     "kurz": "V",
+     "name": "Riffe Victoria (rechts)"
+    },
+    {
+     "x": 5,
+     "y": 2,
+     "kurz": "V",
+     "name": "Riffe Victoria (rechts)"
+    },
+    {
+     "x": 5,
+     "y": 4,
+     "kurz": "M",
+     "name": "Klippen von Morny (links)"
+    },
+    {
+     "x": 5,
+     "y": 5,
+     "kurz": "M",
+     "name": "Klippen von Morny (links)"
+    },
+    {
+     "x": 2,
+     "y": 0,
+     "kurz": "T",
+     "name": "Insel Timor"
+    },
+    {
+     "x": 3,
+     "y": 0,
+     "kurz": "T",
+     "name": "Insel Timor"
+    },
+    {
+     "x": 4,
+     "y": 0,
+     "kurz": "T",
+     "name": "Insel Timor"
+    },
+    {
+     "x": 1,
+     "y": 1,
+     "kurz": "R",
+     "name": "Insel Rotti"
+    },
+    {
+     "x": 2,
+     "y": 3,
+     "kurz": "✳",
+     "name": "Klippen"
+    },
+    {
+     "x": 1,
+     "y": 4,
+     "kurz": "✳",
+     "name": "Klippen"
+    },
+    {
+     "x": 2,
+     "y": 5,
+     "kurz": "✳",
+     "name": "Klippen"
+    },
+    {
+     "x": 0,
+     "y": 2,
+     "kurz": "✳",
+     "name": "Klippen"
+    },
+    {
+     "x": 6,
+     "y": 2,
+     "kurz": "✳",
+     "name": "Klippen"
+    },
+    {
+     "x": 6,
+     "y": 4,
+     "kurz": "✳",
+     "name": "Klippen"
+    },
+    {
+     "x": 3,
+     "y": 4,
+     "kurz": "✳",
+     "name": "Klippen"
+    }
+   ],
+   "zuglimitPuffer": 4,
+   "rasterHinweis": "† Seekarte vereinfacht, Norden oben; das Buch nennt nur die Folge der Orte.",
+   "tipps": [
+    "† Mitten zwischen Morny und Victoria hindurch, nördlich hoch Richtung Timor, dann an den Klippen vorbei nach Südwesten ins offene Meer."
+   ],
+   "minZuege": 12,
+   "notiz": "Die Fahrt (Kap. 23): Am 10. Januar fährt der Nautilus mit fünfunddreißig Meilen in der Stunde gerade nach Westen. Am 11. Januar fährt er am Kap Wassel vorbei. Er vermeidet die Klippen von Morny links und die Riffe Victoria rechts. Am 13. Januar ist die Insel Timor in Sicht, dann die kleine Insel Rotti. Danach fährt er an den Klippen Cartier, Hibernia, Seringapatam und Scott vorüber; am 14. Januar ist er über alle Länder hinaus."
+  },
+  {
+   "mechanik": "zahlenrad",
+   "ohneZeit": true,
+   "aufgabe": "Der Nautilus fährt mit fünfunddreißig Meilen in der Stunde.",
+   "frage": "Wie viele Meilen legt er so an einem ganzen Tag von 24 Stunden zurück?",
+   "vorText": "35 × 24 =",
+   "nachText": "Meilen",
+   "loesung": 840,
+   "stellen": 3,
+   "tipps": [
+    "30 × 24 = 720, dazu 5 × 24 = 120."
+   ]
+  }
+ ],
+ "aufloesung": "Am 14. Januar liegt alles Land hinter ihnen. Der Nautilus fährt nun auffallend langsamer und launisch, bald mitten im Wasser, bald an der Oberfläche. Nemo nutzt die Zeit für Versuche: Er misst die Temperatur des Meeres in seinen verschiedenen Schichten, und zwar nicht mit unsicheren Instrumenten von der Oberfläche aus, sondern indem er selbst hinabfährt.",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 12,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Golf von Carpentaria",
+  "text": "Große Meeresbucht im Norden Australiens (im Buch „Neu-Holland“). Kap Wassel bildet nach dem Buch ihre Westspitze."
+ },
+ "bildLoesung": "bilder/kap06/k06_01b_timor-in-sicht.webp"
+}

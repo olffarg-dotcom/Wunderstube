@@ -1,0 +1,209 @@
+{
+ "id": "k08_l01",
+ "kapitel": 8,
+ "kapitelTitel": "Rotes Meer und Arabischer Tunnel",
+ "level": 1,
+ "titel": "Ins Rote Meer",
+ "buch": "Bd. 2, Kap. 4 (erster Teil)",
+ "bild": "bilder/kap08/k08_01_ins-rote-meer.webp",
+ "szene": "Am 29. Januar verschwindet Ceylon am Horizont. Mit zwanzig Meilen in der Stunde schlängelt sich der Nautilus durch die Kanäle zwischen Malediven und Lakkadiven, an der Insel Kittan vorbei. Sechzehntausendzweihundertzwanzig Meilen seit Japan! Dann geht es nordnordwestlich ins Meer von Oman. „Der Persische Golf hat keinen Ausgang“, sagt Ned, „und das Rote Meer ist ebenso geschlossen; der Isthmus von Suez ist noch nicht durchstochen.“ – „Ich habe nicht gesagt, dass wir nach Europa fahren“, antwortet Arronax. „Wissen Sie, dass wir seit beinahe drei Monaten Gefangene sind?“ – „Ich zähle weder Tage noch Stunden.“ Ned brummt: „Wo Zwang ist, hört das Vergnügen auf.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Ins Rote Meer: Ziehe den Weg des Nautilus von den Lakkadiven durch alle Wegpunkte. Land und Riffe versperren den Weg.",
+   "breite": 7,
+   "hoehe": 9,
+   "wegpunkte": [
+    {
+     "x": 6,
+     "y": 8,
+     "name": "Lakkadiven, Insel Kittan"
+    },
+    {
+     "x": 6,
+     "y": 3,
+     "name": "Meer von Oman"
+    },
+    {
+     "x": 6,
+     "y": 1,
+     "name": "Maskat in Sicht"
+    },
+    {
+     "x": 3,
+     "y": 3,
+     "name": "Küste von Mahra und Hadramaut"
+    },
+    {
+     "x": 2,
+     "y": 5,
+     "name": "Vor Aden"
+    },
+    {
+     "x": 0,
+     "y": 3,
+     "name": "Durch Bab-el-Mandeb ins Rote Meer"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 0,
+     "y": 0,
+     "kurz": "A",
+     "name": "Arabien"
+    },
+    {
+     "x": 1,
+     "y": 0,
+     "kurz": "A",
+     "name": "Arabien"
+    },
+    {
+     "x": 2,
+     "y": 0,
+     "kurz": "A",
+     "name": "Arabien"
+    },
+    {
+     "x": 3,
+     "y": 0,
+     "kurz": "A",
+     "name": "Arabien"
+    },
+    {
+     "x": 4,
+     "y": 0,
+     "kurz": "A",
+     "name": "Arabien"
+    },
+    {
+     "x": 2,
+     "y": 1,
+     "kurz": "A",
+     "name": "Arabien"
+    },
+    {
+     "x": 3,
+     "y": 1,
+     "kurz": "A",
+     "name": "Arabien"
+    },
+    {
+     "x": 4,
+     "y": 1,
+     "kurz": "A",
+     "name": "Arabien"
+    },
+    {
+     "x": 6,
+     "y": 0,
+     "kurz": "A",
+     "name": "Arabien"
+    },
+    {
+     "x": 2,
+     "y": 2,
+     "kurz": "A",
+     "name": "Arabien"
+    },
+    {
+     "x": 3,
+     "y": 2,
+     "kurz": "A",
+     "name": "Arabien"
+    },
+    {
+     "x": 1,
+     "y": 2,
+     "kurz": "A",
+     "name": "Arabien"
+    },
+    {
+     "x": 1,
+     "y": 3,
+     "kurz": "A",
+     "name": "Arabien"
+    },
+    {
+     "x": 0,
+     "y": 5,
+     "kurz": "Af",
+     "name": "Afrika"
+    },
+    {
+     "x": 0,
+     "y": 6,
+     "kurz": "Af",
+     "name": "Afrika"
+    },
+    {
+     "x": 1,
+     "y": 6,
+     "kurz": "Af",
+     "name": "Afrika"
+    },
+    {
+     "x": 0,
+     "y": 7,
+     "kurz": "Af",
+     "name": "Afrika"
+    },
+    {
+     "x": 0,
+     "y": 8,
+     "kurz": "Af",
+     "name": "Afrika"
+    },
+    {
+     "x": 1,
+     "y": 8,
+     "kurz": "Af",
+     "name": "Afrika"
+    },
+    {
+     "x": 5,
+     "y": 7,
+     "kurz": "✳",
+     "name": "Inselchen und Riffe"
+    },
+    {
+     "x": 6,
+     "y": 6,
+     "kurz": "✳",
+     "name": "Inselchen und Riffe"
+    },
+    {
+     "x": 4,
+     "y": 5,
+     "kurz": "✳",
+     "name": "Inselchen und Riffe"
+    },
+    {
+     "x": 4,
+     "y": 4,
+     "kurz": "✳",
+     "name": "Inselchen und Riffe"
+    }
+   ],
+   "zuglimitPuffer": 4,
+   "rasterHinweis": "† Seekarte vereinfacht, Norden oben; das Buch nennt nur die Folge der Orte.",
+   "tipps": [
+    "† Erst nach Norden ins Meer von Oman bis Maskat, dann an der arabischen Küste nach Westen, hinunter nach Aden und durch die Enge nach Norden."
+   ],
+   "minZuege": 23,
+   "notiz": "Die Fahrt (Bd. 2, Kap. 4): Vom Archipel der Lakkadiven, an der Insel Kittan vorbei, fährt der Nautilus nordnordwestlich ins Meer von Oman. Beim Verlassen dieses Meeres ist einen Augenblick Maskat zu sehen. Dann fährt er sechs Meilen entfernt an den arabischen Küsten von Mahra und Hadramaut entlang, in den Golf von Aden, am 6. Februar vor Aden, und am 7. Februar durch die Straße Bab-el-Mandeb ins Rote Meer."
+  }
+ ],
+ "aufloesung": "Maskat zeigt sich nur einen Augenblick: weiße Häuser und Festungswerke zwischen schwarzen Felsen, Kuppeln und schlanke Minarette. Am 6. Februar liegt Aden vor ihnen, auf einem Vorgebirge, eine Art unzugängliches Gibraltar. Arronax glaubt, Nemo werde nun umkehren. Doch am 7. Februar fährt der Nautilus in die Straße Bab-el-Mandeb, zwanzig Meilen breit und nur zweiundfünfzig Kilometer lang, in einer Stunde hindurch, unter Wasser, denn zu viele Dampfer befahren sie. Zu Mittag schwimmt er auf dem Roten Meer.",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 12,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Bab-el-Mandeb",
+  "text": "Die Meerenge zwischen Arabien und Afrika, die den Golf von Aden mit dem Roten Meer verbindet; nach dem Buch zwanzig Meilen breit und zweiundfünfzig Kilometer lang."
+ },
+ "bildLoesung": "bilder/kap08/k08_01b_maskat.webp"
+}

@@ -1,0 +1,171 @@
+{
+ "id": "k05_l02",
+ "kapitel": 5,
+ "kapitelTitel": "Vanikoro und die Torres-Straße",
+ "level": 2,
+ "titel": "Vanikoro",
+ "buch": "Bd. 1, Kap. 19 (zweiter Teil)",
+ "bild": "bilder/kap05/k05_02_vanikoro.webp",
+ "szene": "Am 27. Dezember tritt Nemo in den Salon, legt einen Finger auf die Karte und sagt nur ein Wort: „Vanikoro.“ Hier gingen einst die Schiffe von La Pérouse verloren. „Wann werden wir dort sein?“ – „Wir sind schon da.“ Vor ihnen liegen zwei vulkanische Inseln, umgeben von einem Korallenriff, und der kleine Hafen Vanou. Was weiß Arronax vom Schiffbruch? Er erzählt, was jeder weiß: La Pérouse fuhr mit den Korvetten Boussole und Astrolabe ab und kehrte nie zurück. D'Entrecasteaux suchte vergeblich und fuhr sogar an Vanikoro vorbei. Kapitän Dillon kaufte auf Tikopia einen silbernen Degengriff und fand später im Hafen Vanou Anker, eine achtzehnpfündige Kugel und eine Glocke mit der Inschrift „Bazin hat mich verfertigt“. Dumont d'Urville holte einen Anker von achtzehn Zentnern herauf und errichtete ein Denkmal. „Man weiß also noch nicht, wo das dritte Schiff unterging?“, fragt Nemo.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Was jeder weiß: Lege jedes Ereignis der Suche nach La Pérouse auf sein Jahr.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1785"
+    },
+    {
+     "id": "g2",
+     "label": "1791"
+    },
+    {
+     "id": "g3",
+     "label": "1824"
+    },
+    {
+     "id": "g4",
+     "label": "1827"
+    },
+    {
+     "id": "g5",
+     "label": "1828"
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "La Pérouse fährt mit Boussole und Astrolabe ab."
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "D’Entrecasteaux sucht vergeblich und fährt an Vanikoro vorbei."
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Dillon kauft auf Tikopia einen silbernen Degengriff."
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Dillon findet im Hafen Vanou die Glocke von Brest."
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Dumont d’Urville errichtet ein Denkmal."
+    }
+   ],
+   "minZuege": 5,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Nach Nemo fuhr La Pérouse 1785 ab; Dillon kam zweimal, erst nach Tikopia, dann nach Vanikoro."
+   ],
+   "notiz": "Die Suche nach La Pérouse (Kap. 19): Nach Nemo fuhr La Pérouse am 7. Dezember 1785 mit den Korvetten Boussole und Astrolabe ab. 1791 suchte d’Entrecasteaux mit Recherche und Espérance vergeblich und fuhr sogar an Vanikoro vorbei. 1824 kaufte Kapitän Dillon auf der Insel Tikopia einen silbernen Degengriff mit Inschrift. 1827 ankerte Dillon im Hafen Vanou auf Vanikoro und fand eiserne Geräte, Anker, eine achtzehnpfündige Kugel und eine bronzene Glocke mit der Inschrift „Bazin hat mich verfertigt“. 1828 holte Dumont d’Urville einen Anker von achtzehn Zentnern, eine Kanone, Bleiblöcke und zwei kupferne Steinmörser herauf und errichtete ein Denkmal. Nemo fand an der Stelle des zweiten Schiffbruchs eine blecherne Büchse mit dem Wappen Frankreichs; darin die Instruktionen des Marineministers mit Randbemerkungen Ludwigs XVI."
+  },
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Wer fand was? Lege jeden Fund zu dem, der ihn fand.",
+   "tafeln": [
+    {
+     "id": "dillon",
+     "name": "Kapitän Dillon"
+    },
+    {
+     "id": "durville",
+     "name": "Dumont d’Urville"
+    },
+    {
+     "id": "nemo",
+     "name": "Kapitän Nemo"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Silberner Degengriff mit Inschrift",
+     "passt": [
+      {
+       "tafel": "dillon",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Bronzene Glocke: „Bazin hat mich verfertigt“",
+     "passt": [
+      {
+       "tafel": "dillon",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Eine achtzehnpfündige Kugel",
+     "passt": [
+      {
+       "tafel": "dillon",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Ein Anker von achtzehn Zentnern",
+     "passt": [
+      {
+       "tafel": "durville",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Zwei kupferne Steinmörser",
+     "passt": [
+      {
+       "tafel": "durville",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Blechbüchse mit dem Wappen Frankreichs",
+     "passt": [
+      {
+       "tafel": "nemo",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Instruktionen mit Randbemerkungen Ludwigs XVI.",
+     "passt": [
+      {
+       "tafel": "nemo",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 7,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Dillon: Degengriff, Glocke, Kugel. D’Urville: Anker und Mörser. Nemo: die Büchse mit den Papieren."
+   ]
+  }
+ ],
+ "aufloesung": "Nemo öffnet die Fensterläden. Unter Korallen, mit Seepflanzen bedeckt, liegen Trümmer, die die Suchmaschinen nicht fassen konnten. Mit ernster Stimme erzählt er: Die Boussole blieb an der Südküste stecken, die Astrolabe kam ihr zu Hilfe und scheiterte ebenfalls. Die Schiffbrüchigen bauten aus den Trümmern ein kleineres Schiff. Einige Matrosen blieben freiwillig auf Vanikoro, die anderen fuhren mit La Pérouse zu den Salomon-Inseln und gingen alle an der Ostküste der Hauptinsel unter, zwischen Kap Deception und Kap Satisfaction. „Woher wissen Sie das?“ Nemo zeigt eine blecherne Büchse mit dem Wappen Frankreichs, zerfressen vom Salzwasser: darin die Original-Instruktionen des Marineministers, mit Randbemerkungen von der Hand Ludwigs XVI. „Ein schöner Tod für einen Seemann! Dieses Korallengrab ist eine ruhige Gruft, und gebe der Himmel, dass ich mit meinen Gefährten nie ein anderes bekomme!“",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 12,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "La Pérouse",
+  "text": "Französischer Seefahrer; brach am 7. Dezember 1785 mit Boussole und Astrolabe zu einer Weltumsegelung auf. Beide Schiffe scheiterten an den Riffen von Vanikoro. Sachinfo†: Erst Funde des 20. Jahrhunderts bestätigten die Schiffbruchstellen vor Vanikoro."
+ },
+ "bildLoesung": "bilder/kap05/k05_02b_die-blecherne-buechse.webp"
+}

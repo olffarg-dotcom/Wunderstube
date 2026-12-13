@@ -14,3 +14,7 @@ console.log(levels.length + ' Level gebündelt: ' + levels.map(l => l.id).join('
 // Danach die Bilderliste für bilder.html auffrischen (liest bildprompts-*.md aus dem Projektordner, falls vorhanden).
 const { bilderliste } = await import('./bilderliste.mjs');
 bilderliste();
+// Hörtexte für den Hörbuch-Modus (js/hoertexte.js); ohne Projektordner bleibt die Datei unverändert.
+try { const { execFileSync } = await import('node:child_process');
+  process.stdout.write(execFileSync('python3', [join(root, 'tools', 'erzeugen', 'hoertexte.py')], { encoding: 'utf-8' }));
+} catch (e) { console.log('Hörtexte übersprungen: ' + (e.stdout || e.message).trim()); }

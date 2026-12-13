@@ -1,0 +1,146 @@
+{
+ "id": "k03_l06",
+ "kapitel": 3,
+ "kapitelTitel": "Das Wunderschiff",
+ "level": 6,
+ "titel": "Kapitän, Erbauer und Ingenieur",
+ "buch": "Bd. 1, Kap. 13 (zweiter Teil)",
+ "bild": "bilder/kap03/k03_06_kapitaen-erbauer-ingenieur.webp",
+ "szene": "„Wenn der Ingenieur mehr Vertrauen in das Schiff setzt als der Erbauer, und der Erbauer mehr als der Kapitän“, sagt Nemo, „dann begreifen Sie mein Vertrauen. Ich bin Kapitän, Erbauer und Ingenieur in einer Person.“ – „Sie sind also Ingenieur?“ – „Ich habe in London, Paris und New York studiert, als ich noch auf dem Festland wohnte.“ Doch wie konnte er ein solches Schiff im Stillen bauen? Jedes Stück, erklärt Nemo, hat er von einem anderen Ort bezogen, unter falscher Angabe des Zwecks. Den Kiel schmiedete man in Creuzot, die Welle der Schraube lieferten Pen & Cie. in London, die Platten des Rumpfes Leard in Liverpool, die Schraube Scott in Glasgow. Die Behälter baute Cail & Cie. in Paris, die Maschine Krupp in Preußen, den Schnabel Motala in Schweden, die Instrumente die Gebrüder Hart in New York. Jeder Lieferant erhielt die Pläne unter einem anderen Namen. Zusammengesetzt wurde alles in Werkstätten auf einer einsamen Insel im Ozean, mit seinen Gefährten. Danach zerstörte das Feuer jede Spur.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "blitzbild",
+   "aufgabe": "Nemos Lieferliste ist kurz zu sehen. Merke dir, woher jedes Bauteil kam.",
+   "merkText": "Präge dir die Lieferliste ein.",
+   "kartenWort": "Bauteil",
+   "frageText": "Aus welchem Land kam es?",
+   "steckbriefe": [
+    {
+     "titel": "Frankreich",
+     "faecher": [
+      "fr"
+     ]
+    },
+    {
+     "titel": "Großbritannien",
+     "faecher": [
+      "gb"
+     ]
+    },
+    {
+     "titel": "Preußen und Schweden",
+     "faecher": [
+      "ps"
+     ]
+    },
+    {
+     "titel": "Amerika",
+     "faecher": [
+      "am"
+     ]
+    }
+   ],
+   "faecher": [
+    {
+     "id": "fr",
+     "name": "Frankreich"
+    },
+    {
+     "id": "gb",
+     "name": "Großbritannien"
+    },
+    {
+     "id": "ps",
+     "name": "Preußen und Schweden"
+    },
+    {
+     "id": "am",
+     "name": "Amerika"
+    },
+    {
+     "id": "keiner",
+     "name": "nennt Nemo nicht"
+    }
+   ],
+   "karten": [
+    {
+     "text": "der Kiel",
+     "fach": "fr"
+    },
+    {
+     "text": "die Behälter",
+     "fach": "fr"
+    },
+    {
+     "text": "die Welle der Schraube",
+     "fach": "gb"
+    },
+    {
+     "text": "die Platten des Rumpfes",
+     "fach": "gb"
+    },
+    {
+     "text": "die Schraube",
+     "fach": "gb"
+    },
+    {
+     "text": "die Maschine",
+     "fach": "ps"
+    },
+    {
+     "text": "der Schnabel",
+     "fach": "ps"
+    },
+    {
+     "text": "die Instrumente",
+     "fach": "am"
+    },
+    {
+     "text": "das Boot",
+     "fach": "keiner",
+     "distraktor": true
+    },
+    {
+     "text": "die Gemälde",
+     "fach": "keiner",
+     "distraktor": true
+    }
+   ],
+   "durchgaenge": [
+    4,
+    6
+   ],
+   "anzeigeMs": 12000,
+   "tipps": [
+    "† Frankreich: Kiel und Behälter. Großbritannien: Welle, Platten, Schraube. Preußen und Schweden: Maschine und Schnabel. Amerika: Instrumente."
+   ],
+   "notiz": "Nemos Lieferliste (Kap. 13): Kiel aus Creuzot, Behälter von Cail & Cie. in Paris (Frankreich). Welle der Schraube von Pen & Cie. in London, Platten des Rumpfes von Leard in Liverpool, Schraube von Scott in Glasgow (Großbritannien). Maschine von Krupp in Preußen, Schnabel aus Motala in Schweden. Instrumente von den Gebrüdern Hart in New York (Amerika). Woher Boot und Gemälde stammen, sagt Nemo nicht.\n\nEin eisernes Schiff kostet 1125 Francs je Tonne; der Nautilus wiegt 1500 Tonnen."
+  },
+  {
+   "mechanik": "zahlenrad",
+   "ohneZeit": true,
+   "aufgabe": "„Ein eisernes Schiff kostet elfhundertfünfundzwanzig Francs die Tonne.“",
+   "frage": "Der Nautilus wiegt 1500 Tonnen. Was kostet er ohne Einrichtung?",
+   "vorText": "1125 Fr. × 1500 =",
+   "nachText": "Francs",
+   "loesung": 1687500,
+   "stellen": 7,
+   "tipps": [
+    "1125 × 1000 = 1.125.000, dazu die Hälfte davon."
+   ]
+  }
+ ],
+ "aufloesung": "Mit Einrichtung kostet der Nautilus zwei Millionen, mit den Kunstwerken und Sammlungen vier bis fünf Millionen. „Noch eine Frage, die letzte: Sie sind also reich?“ – „Unendlich reich, mein Herr. Ich könnte, ohne mir wehzutun, die zehn Milliarden Schulden Frankreichs übernehmen!“ Arronax blickt den seltsamen Mann starr an. Macht er sich über seine Leichtgläubigkeit lustig? Die Zukunft wird es ihn lehren.",
+ "belohnung": {
+  "ep": 100,
+  "perlen": 10,
+  "gegenstand": "Grundriss des Nautilus",
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Creuzot",
+  "text": "Dort ließ Nemo den Kiel des Nautilus schmieden. Sachinfo†: heute Le Creusot in Burgund, im 19. Jahrhundert Sitz großer Eisen- und Stahlwerke."
+ },
+ "bildLoesung": "bilder/kap03/k03_06b_unendlich-reich.webp"
+}

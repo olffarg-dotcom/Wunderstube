@@ -1,0 +1,106 @@
+{
+ "id": "k09_l07",
+ "kapitel": 9,
+ "kapitelTitel": "Griechenland, Mittelmeer, Vigo",
+ "level": 7,
+ "titel": "Die Galionen",
+ "buch": "Bd. 2, Kap. 8 (zweiter Teil)",
+ "bild": "bilder/kap09/k09_07_die-galionen.webp",
+ "szene": "Nemo legt sich auf einen Divan, Arronax setzt sich daneben ins Halbdunkel. „Gehen wir zurück bis 1702.“ Ludwig XIV. hatte seinen Enkel, den Herzog von Anjou, den Spaniern als König Philipp V. gegeben. Holland, Österreich und England verbündeten sich gegen ihn. Spanien hatte kaum Soldaten und Seeleute, aber Gold, sofern seine Galionen aus Amerika ankamen. Ende 1702 erwartete es eine reiche Sendung unter dem Schutz einer französischen Flotte von dreiundzwanzig Schiffen, befehligt von Admiral Château-Renaud.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Nemos Geschichte von 1702: Ordne, was geschah. Eine Karte stimmt nicht.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    },
+    {
+     "id": "g7",
+     "label": "Schluss"
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Ludwig XIV. macht seinen Enkel zum König Philipp V. von Spanien."
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Holland, Österreich und England verbünden sich gegen ihn."
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Die Galionen kommen unter französischem Schutz aus Amerika."
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Weil die Engländer vor Cadix kreuzen, laufen sie in die Bucht von Vigo."
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Die Kaufleute von Cadix pochen auf ihr Vorrecht: nicht ausladen!"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Am 22. Oktober 1702 erscheint die englische Flotte."
+    },
+    {
+     "id": "k7",
+     "platz": "g7",
+     "text": "Château-Renaud versenkt die Galionen samt ihrer Ladung."
+    },
+    {
+     "id": "s1",
+     "platz": null,
+     "text": "Die Engländer erbeuten das ganze Gold."
+    }
+   ],
+   "minZuege": 7,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Erst der neue König und seine Feinde, dann die Galionen, der Umweg nach Vigo, der Streit, die Flotte, das Versenken. Das Gold blieb im Meer."
+   ],
+   "notiz": "Nemos Geschichte (Bd. 2, Kap. 8): 1702 hatte Ludwig XIV. seinen Enkel, den Herzog von Anjou, den Spaniern als König Philipp V. gegeben. Holland, Österreich und England schlossen im Haag ein Bündnis gegen ihn. Spanien erwartete eine reiche Sendung Gold aus Amerika unter dem Schutz einer französischen Flotte. Weil die englische Flotte vor Cadix kreuzte, liefen die Galionen in die Bucht von Vigo. Die Kaufleute von Cadix bestanden auf ihrem Vorrecht, also wurde das Gold nicht ausgeladen. Am 22. Oktober 1702 erschien die englische Flotte. Als Admiral Château-Renaud sah, dass die Schätze in die Hände der Feinde fallen mussten, versenkte er die Galionen samt ihrer reichen Ladung."
+  }
+ ],
+ "aufloesung": "„Nun?“, fragt Arronax. „Nun, Herr Arronax, wir befinden uns in eben dieser Bucht von Vigo, und es steht bei uns, in ihre Geheimnisse zu dringen.“ Nemo führt ihn ans Fenster. Eine halbe Meile weit ist das Wasser elektrisch erleuchtet. Männer der Besatzung in Taucheranzügen räumen halb verfaulte Fässer und Kisten aus; Gold- und Silberbarren, Piaster und Edelsteine quellen hervor wie aus Springbrunnen. Hier holt Nemo seine Millionen.",
+ "belohnung": {
+  "ep": 150,
+  "perlen": 15,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Galione",
+  "text": "Großes Segelschiff, mit dem Spanien Gold und Silber aus Amerika holte. In der Bucht von Vigo wurden 1702 die Galionen samt ihrer Ladung versenkt."
+ },
+ "bildLoesung": "bilder/kap09/k09_07b_vor-dem-fenster.webp"
+}

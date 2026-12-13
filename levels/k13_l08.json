@@ -1,0 +1,103 @@
+{
+ "id": "k13_l08",
+ "kapitel": 13,
+ "kapitelTitel": "Riesenpolypen und Golfstrom",
+ "level": 8,
+ "titel": "Die Frage",
+ "buch": "Bd. 2, Kap. 19 (zweiter Teil)",
+ "bild": "bilder/kap13/k13_08_die-frage.svg",
+ "szene": "Arronax hört Nemo in seinem Zimmer auf und ab gehen. Er klopft, keine Antwort; er klopft noch einmal und tritt ein. Nemo sitzt über seinem Arbeitstisch und fährt auf.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "ueberzeugen",
+   "aufgabe": "Stelle Nemo die Frage, so wie Arronax es tut. Antwortkarte antippen oder nach oben wischen.",
+   "gegenueber": "Kapitän Nemo",
+   "anzeige": "Arronax’ Entschlossenheit†",
+   "stufen": [
+    "zögernd†",
+    "entschlossen†",
+    "standhaft†"
+   ],
+   "festeHaltung": "Kapitän Nemo: unerbittlich",
+   "reaktion": "Nemo runzelt die Stirn.†",
+   "runden": [
+    {
+     "einwand": "Sie hier! Was wollen Sie von mir? Gönnen Sie mir doch die Freiheit, allein zu sein, die ich Ihnen lasse.",
+     "karten": [
+      {
+       "text": "Ich habe mit Ihnen etwas zu reden, was sich nicht aufschieben lässt.",
+       "richtig": true
+      },
+      {
+       "text": "† Verzeihung, ich komme ein andermal wieder."
+      },
+      {
+       "text": "† Ich wollte nur ein Buch aus der Bibliothek holen."
+      }
+     ]
+    },
+    {
+     "einwand": "Hier ein Manuskript mit meinen Studien über das Meer. In einem unversenkbaren Gerät soll es ins Meer geworfen werden, von dem, der uns alle überlebt.",
+     "karten": [
+      {
+       "text": "Das Mittel scheint mir naiv. Wer weiß, in welche Hände es gerät? Wir sind bereit, es aufzubewahren, wenn Sie uns die Freiheit geben.",
+       "richtig": true
+      },
+      {
+       "text": "† Ein vortrefflicher Gedanke, Kapitän. So soll es sein."
+      },
+      {
+       "text": "† Werfen Sie es lieber heute noch ins Meer."
+      }
+     ]
+    },
+    {
+     "einwand": "Ich antworte Ihnen heute wie vor sieben Monaten: Wer in den Nautilus hineinkommt, darf ihn nicht wieder verlassen.",
+     "karten": [
+      {
+       "text": "Überall bleibt dem Sklaven das Recht, sich seine Freiheit wieder zu verschaffen.",
+       "richtig": true
+      },
+      {
+       "text": "† Dann füge ich mich und schweige für immer."
+      },
+      {
+       "text": "† Dann zwingen wir Sie mit Gewalt."
+      }
+     ]
+    },
+    {
+     "einwand": "Wer versagt Ihnen dieses Recht? Habe ich je daran gedacht, Sie durch einen Eid zu binden?",
+     "karten": [
+      {
+       "text": "Wir fühlen uns hier fremd in allem, was Sie betrifft. Das macht unsere Lage unerträglich, selbst für mich, geschweige für Ned Land.",
+       "richtig": true
+      },
+      {
+       "text": "† Dann versprechen Sie uns, uns in Neuschottland abzusetzen."
+      },
+      {
+       "text": "† Ned Land wird Ihnen verzeihen, wenn Sie ihn gehen lassen."
+      }
+     ],
+     "antwort": "Lassen Sie dieses erste Wort, das Sie darüber sagten, auch das letzte sein."
+    }
+   ],
+   "tipps": [
+    "† Arronax bleibt höflich, aber fest: Er will reden, bietet an, das Manuskript zu bewahren, beruft sich auf das Recht auf Freiheit und sagt, wie fremd sie sich fühlen."
+   ],
+   "notiz": "Das Gespräch (Bd. 2, Kap. 19): Nemo: „Gönnen Sie mir die Freiheit, allein zu sein.“ Arronax: „Ich habe mit Ihnen etwas zu reden, was sich nicht aufschieben lässt.“ Nemo zeigt sein Manuskript, das in einem unversenkbaren Gerät ins Meer soll. Arronax nennt das Mittel naiv und bietet an, es aufzubewahren, wenn Nemo ihnen die Freiheit gibt. Nemo: „Wer in den Nautilus hineinkommt, darf ihn nicht wieder verlassen.“ Arronax: „Überall bleibt dem Sklaven das Recht, sich seine Freiheit wieder zu verschaffen.“ Nemo: „Habe ich Sie je durch einen Eid gebunden?“ Arronax: „Wir fühlen uns hier fremd in allem, was Sie betrifft; das macht unsere Lage unerträglich, selbst für mich, geschweige für Ned Land.“"
+  }
+ ],
+ "aufloesung": "„Ned Land mag denken, planen, versuchen, was er will“, sagt Nemo. „Ich habe ihn nicht aufgesucht. Sie, Herr Arronax, können alles begreifen, selbst das Schweigen. Lassen Sie dieses erste Wort darüber auch das letzte sein.“ Von nun an ist die Lage gespannt. „Wir wissen jetzt, dass wir von diesem Mann nichts zu erwarten haben“, sagt Ned. „Bei Long Island fliehen wir, trotz allem Unwetter.“",
+ "belohnung": {
+  "ep": 200,
+  "perlen": 20,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Nemos Manuskript",
+  "text": "Nemos Studien über das Meer in mehreren Sprachen, mit seiner Lebensgeschichte. Wer an Bord alle überlebt, soll es in einem unversenkbaren Gerät dem Meer übergeben."
+ }
+}

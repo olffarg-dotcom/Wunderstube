@@ -1,0 +1,163 @@
+{
+ "id": "k03_l08",
+ "kapitel": 3,
+ "kapitelTitel": "Das Wunderschiff",
+ "level": 8,
+ "titel": "Vor den Fenstern",
+ "buch": "Bd. 1, Kap. 14 (zweiter Teil)",
+ "bild": "bilder/kap03/k03_08_vor-den-fenstern.webp",
+ "szene": "„Wo sind wir?“, ruft Ned. „Im Museum zu Quebec?“ – „Eher im Hôtel Sommerard“, meint Conseil. „Weder noch“, sagt Arronax, „an Bord des Nautilus, fünfzig Meter unter dem Meer.“ Conseil beugt sich schon über die Glaskästen und murmelt Klassen und Familien. Ned will wissen, wie viele Mann an Bord sind. Arronax weiß es nicht und rät ihm, den Gedanken an Flucht aufzugeben: Dieses Schiff ist ein Meisterwerk. „Man sieht ja nichts in diesem eisernen Gefängnis!“, ruft Ned. Da wird es plötzlich stockfinster. Die Wandfüllungen gleiten zur Seite, und durch zwei längliche Fenster strahlt das elektrisch erleuchtete Meer herein. Nur zwei Glasplatten trennen sie vom Ozean: kein erleuchtetes Wasser, sondern flüssiges Licht. „Aber die Fische?“, fragt Ned. „Ich sehe keine Fische!“ – „Sie kennen sie ja nicht“, sagt Conseil. Ned teilt die Fische in solche, die man isst, und solche, die man nicht isst. Conseil dagegen erklärt ihm geduldig die Knochenfische und die Knorpelfische mit ihren Ordnungen, und Ned gibt zu jedem Beispiel sein Urteil ab.",
+ "sternzeit": 60,
+ "schritte": [
+  {
+   "mechanik": "sortieren-a",
+   "aufgabe": "Conseil ordnet: Wische jeden Fisch zu seiner Abteilung – oder tippe das Fach an.",
+   "tempo": 2.5,
+   "faecher": [
+    {
+     "id": "knochen",
+     "name": "Knochenfische",
+     "symbol": "🦴",
+     "richtung": "links"
+    },
+    {
+     "id": "knorpel",
+     "name": "Knorpelfische",
+     "symbol": "◌",
+     "richtung": "rechts"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Barsch",
+     "fach": "knochen"
+    },
+    {
+     "text": "Karpfen",
+     "fach": "knochen"
+    },
+    {
+     "text": "Hecht",
+     "fach": "knochen"
+    },
+    {
+     "text": "Butte",
+     "fach": "knochen"
+    },
+    {
+     "text": "Meerzunge",
+     "fach": "knochen"
+    },
+    {
+     "text": "Aal",
+     "fach": "knochen"
+    },
+    {
+     "text": "Seepferd",
+     "fach": "knochen"
+    },
+    {
+     "text": "Mondfisch",
+     "fach": "knochen"
+    },
+    {
+     "text": "Lamprete",
+     "fach": "knorpel"
+    },
+    {
+     "text": "Rochen",
+     "fach": "knorpel"
+    },
+    {
+     "text": "Hai",
+     "fach": "knorpel"
+    },
+    {
+     "text": "Stör",
+     "fach": "knorpel"
+    }
+   ],
+   "tipps": [
+    "† Zu den Knorpelfischen zählt Conseil nur vier Beispiele: Lamprete, Rochen, Hai und Stör."
+   ],
+   "notiz": "Conseils Einteilung (Kap. 14): Knochenfische (Rückgrat aus knochigen Wirbeln) in sechs Ordnungen, z. B. Barsch; Karpfen und Hecht; Butten, Plattfische, Meerzungen; Aal; Seepferd; Mondfisch. Knorpelfische in drei Ordnungen: Lampreten; Rochen und Hai; Stör.\n\nNeds Urteile: Barsch „schmeckt ziemlich gut“. Karpfen und Hecht: „Pfui, Süßwasserfische!“ Butten und Meerzungen: „Vortrefflich!“ Aal: „Mittelmäßig!“ Seepferd: „Nicht gut!“ Mondfisch: „Schande für eine Pfanne!“ Lampreten: „Die sind zu schätzen.“ Stör: „Das Beste bis zuletzt aufgehoben.“"
+  },
+  {
+   "mechanik": "sortieren-a",
+   "aufgabe": "Ned urteilt: Wische jeden Fisch zu Neds Urteil über ihn.",
+   "tempo": 2.5,
+   "faecher": [
+    {
+     "id": "gut",
+     "name": "schmeckt",
+     "symbol": "😋",
+     "richtung": "links"
+    },
+    {
+     "id": "mittel",
+     "name": "mittelmäßig",
+     "symbol": "😐",
+     "richtung": "unten"
+    },
+    {
+     "id": "pfui",
+     "name": "pfui",
+     "symbol": "🤢",
+     "richtung": "rechts"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Barsch",
+     "fach": "gut"
+    },
+    {
+     "text": "Butte",
+     "fach": "gut"
+    },
+    {
+     "text": "Meerzunge",
+     "fach": "gut"
+    },
+    {
+     "text": "Lamprete",
+     "fach": "gut"
+    },
+    {
+     "text": "Stör",
+     "fach": "gut"
+    },
+    {
+     "text": "Aal",
+     "fach": "mittel"
+    },
+    {
+     "text": "Karpfen",
+     "fach": "pfui"
+    },
+    {
+     "text": "Seepferd",
+     "fach": "pfui"
+    },
+    {
+     "text": "Mondfisch",
+     "fach": "pfui"
+    }
+   ],
+   "tipps": [
+    "† Süßwasserfische mag Ned nicht. Den Stör hebt er sich als das Beste auf, der Aal ist ihm nur mittelmäßig."
+   ]
+  }
+ ],
+ "aufloesung": "„Nennen Sie sie doch beim Namen!“, sagt Ned. „Das verstehe ich nicht“, gesteht Conseil, „das ist Sache meines Herrn.“ Conseil ordnet, kann aber einen Thunfisch nicht von einem Bonito unterscheiden; Ned kennt alle beim Namen. „Ein chinesischer Hornfisch!“ Zusammen hätten die beiden einen ausgezeichneten Naturforscher abgegeben. Zwei Stunden lang begleitet ein ganzes Heer von Meerestieren den Nautilus, angelockt vom elektrischen Licht, „frei wie die Vögel in der Luft“. Dann wird es hell im Salon, die eisernen Tafeln schieben sich zurück. Kompass Nord-Nord-Ost, fünf Atmosphären, also fünfzig Meter Tiefe, fünfzehn Meilen in der Stunde. Nemo erscheint nicht mehr. Arronax isst in seinem Zimmer Suppe von der Karettschildkröte, liest, schreibt und schläft auf seinem Seegraslager ein, während der Nautilus durch den Schwarzen Fluss fährt.",
+ "belohnung": {
+  "ep": 150,
+  "perlen": 20,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Knorpelfische",
+  "text": "Conseil zählt Lampreten, Rochen, Haie und Störe dazu. Sachinfo†: Heute gelten Haie und Rochen als Knorpelfische; Neunaugen (Lampreten) gehören zu den kieferlosen Rundmäulern, und der Stör ist ein Knochenfisch mit weitgehend knorpeligem Skelett."
+ },
+ "bildLoesung": "bilder/kap03/k03_08b_hornfische.webp"
+}

@@ -1,7 +1,7 @@
 /* Klang – Tippgeräusche und ruhige Hintergrundmusik, vollständig im Browser erzeugt (Web Audio, keine Audiodateien).
    Alle Klänge und Stücke sind Eigenentwürfe ohne Buchgrundlage †. Bezug „Salon“: Kapitän Nemo spielt im Salon die Orgel
    (Bd. 1, Kap. 11 „Orgel-Piano“; Bd. 2: „melancholische Töne seiner Orgel … nur bei Nacht“) – das Stück selbst ist erfunden.
-   Öffentlich: Klang.tipp(), Klang.ereignis('erfolg'|'fehler'|'stern'), Klang.ort('start'|'geschichte'|'wunderstube'),
+   Öffentlich: Klang.tipp(), Klang.ereignis('erfolg'|'fehler'|'stern'), Klang.spiel(art, n) für Spielgeräusche, Klang.ort('start'|'geschichte'|'wunderstube'),
    Klang.einstellen({ ton, tonLaut, musik, musikLaut }), Klang.ducken(an), Klang.probe(ton), Klang.TOENE, Klang.STUECKE. */
 (function () {
   'use strict';
@@ -123,6 +123,36 @@
     else if (was === 'fehler') { note({ f: mtof(57), t, a: 0.01, d: 0.25, g: 0.14, typ: 'triangle', ziel: z }); note({ f: mtof(53), t: t + 0.12, a: 0.01, d: 0.35, g: 0.12, typ: 'triangle', ziel: z }); }
   }
 
+
+  // ---------- Spielgeräusche (Wunderstube) † ----------
+  // Leise, kurze Klänge; Tonhöhe steigt bei Ketten und Serien (wie in bekannten Legespielen üblich).
+  const PENTA = [0, 2, 4, 7, 9, 12, 14, 16, 19, 21, 24, 26, 28];
+  const SPIEL = {
+    treffer(t, z, n) { const m = 72 + PENTA[Math.min(n, PENTA.length - 1)]; note({ f: mtof(m), t, a: 0.003, d: 0.32, g: 0.11, ziel: z }); note({ f: mtof(m + 12), t: t + 0.02, a: 0.003, d: 0.16, g: 0.035, ziel: z }); },
+    kette(t, z, n) { for (let i = 0; i < Math.min(n, 7); i++) SPIEL.treffer(t + i * 0.045, z, i); },
+    verschmelzen(t, z, n) {
+      const m = 64 + PENTA[Math.min(n * 2, PENTA.length - 1)];
+      note({ f: mtof(m - 12), t, a: 0.01, d: 0.18, g: 0.12, typ: 'triangle', ziel: z, gleit: mtof(m) });
+      [0, 4, 7, 12].forEach((k, i) => note({ f: mtof(m + k), t: t + 0.12 + i * 0.05, a: 0.003, d: 0.45, g: 0.07, ziel: z }));
+    },
+    plopp(t, z) { note({ f: streu(330), t, a: 0.002, d: 0.08, g: 0.22, ziel: z, gleit: 180 }); rauschStoss({ t, d: 0.02, g: 0.08, f: 1200, q: 2, ziel: z }); },
+    einrasten(t, z) { note({ f: streu(220), t, a: 0.002, d: 0.05, g: 0.28, ziel: z, gleit: 140 }); rauschStoss({ t, d: 0.03, g: 0.22, f: streu(1500, .1), q: 4, ziel: z }); },
+    schieben(t, z) { rauschStoss({ t, d: 0.16, g: 0.18, filter: 'lowpass', f: 700, q: 0.7, ziel: z }); note({ f: 160, t: t + 0.12, a: 0.002, d: 0.05, g: 0.18, ziel: z, gleit: 110 }); },
+    drehen(t, z) { rauschStoss({ t, d: 0.03, g: 0.3, f: streu(2600, .1), q: 5, ziel: z }); note({ f: streu(520), t, a: 0.002, d: 0.05, g: 0.06, ziel: z }); },
+    giessen(t, z, n) { const k = Math.max(1, Math.min(n, 4)); for (let i = 0; i < k * 3; i++) { const f = streu(380 + i * 35, .1); note({ f, t: t + i * 0.055, a: 0.004, d: 0.07, g: 0.09, ziel: z, gleit: f * 1.6 }); } },
+    wasser(t, z) { for (let i = 0; i < 3; i++) { const f = streu(600 + i * 140, .08); note({ f, t: t + i * 0.07, a: 0.002, d: 0.09, g: 0.12, ziel: z, gleit: f * 2 }); } },
+    licht(t, z) { [84, 91].forEach((m, i) => note({ f: mtof(m), t: t + i * 0.06, a: 0.004, d: 0.5, g: 0.05, ziel: z })); },
+    funkeln(t, z) { for (let i = 0; i < 6; i++) note({ f: mtof(84 + PENTA[Math.floor(Math.random() * 6)]), t: t + i * 0.04, a: 0.002, d: 0.25, g: 0.04, ziel: z }); },
+    reihe(t, z, n) { const k = 3 + Math.min(n, 4); for (let i = 0; i < k; i++) note({ f: mtof(67 + PENTA[i]), t: t + i * 0.05, a: 0.003, d: 0.35, g: 0.08, ziel: z }); },
+    fertig(t, z) { [79, 84, 88].forEach((m, i) => note({ f: mtof(m), t: t + i * 0.07, a: 0.003, d: 0.6, g: 0.07, ziel: z })); },
+    nein(t, z) { note({ f: 196, t, a: 0.005, d: 0.12, g: 0.1, typ: 'triangle', ziel: z }); note({ f: 175, t: t + 0.08, a: 0.005, d: 0.16, g: 0.09, typ: 'triangle', ziel: z }); },
+    zurueck(t, z) { note({ f: 440, t, a: 0.004, d: 0.12, g: 0.07, ziel: z, gleit: 300 }); }
+  };
+  function spiel(art, n = 0) {
+    if (e.ton === 'aus' || !SPIEL[art] || !wecken()) return;
+    SPIEL[art](ctx.currentTime + 0.005, tonBus, n);
+  }
+
   // ---------- Musik ----------
   // Jedes Stück: starten(ausgang) → { stopp() }; plant mit Vorlauf über einen Takt-Zeitgeber.
   function planer(schritt, intervall = 0.25, vorlauf = 1.2) {
@@ -241,7 +271,7 @@
 
   window.Klang = {
     TOENE, STUECKE,
-    tipp, ereignis,
+    tipp, ereignis, spiel,
     probe(art) { tipp(art); },
     ort(o) { ort = o; musikPruefen(); },
     einstellen(neu) { Object.assign(e, neu); lautAnwenden(); musikPruefen(); },

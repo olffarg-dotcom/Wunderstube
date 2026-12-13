@@ -46,14 +46,16 @@
   }
   function setzen(z, p) {
     if (z.g[p] || z.rest <= 0) return null;
-    const fund = z.fund, erg = { stufen: [], raben: 0 };
+    const fund = z.fund, erg = { stufen: [], raben: 0, schritte: [] };
     z.g[p] = fund.rabe ? { rabe: true } : { t: fund.t };
     if (!fund.rabe) {
       while (z.g[p].t < STUFEN.length - 1) {
         const gr = gruppe(z, p); if (gr.length < 3) break;
         const neuT = z.g[p].t + 1;
         for (const q of gr) z.g[q] = null;
-        for (const q of gr) for (const b of nb(z, q)) if (z.g[b] && z.g[b].rabe) { z.g[b] = null; erg.raben++; }
+        const raben = [];
+        for (const q of gr) for (const b of nb(z, q)) if (z.g[b] && z.g[b].rabe) { z.g[b] = null; erg.raben++; raben.push(b); }
+        erg.schritte.push({ gruppe: gr, t: neuT, raben });
         z.g[p] = { t: neuT, neu: true };
         erg.stufen.push(neuT);
         z.punkte += 10 * Math.pow(3, neuT - 1) * erg.stufen.length;

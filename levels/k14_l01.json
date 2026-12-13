@@ -1,0 +1,104 @@
+{
+ "id": "k14_l01",
+ "kapitel": 14,
+ "kapitelTitel": "Der Vengeur, die Flucht und der Maelstrom",
+ "level": 1,
+ "titel": "Über den Atlantik",
+ "buch": "Bd. 2, Kap. 20 (erster Teil)",
+ "bild": "bilder/kap14/k14_01_ueber-den-atlantik.svg",
+ "szene": "Der Sturm hat den Nautilus nach Osten geworfen; jede Hoffnung auf New York oder den St. Lorenz ist dahin. Ned zieht sich zurück wie Nemo. Durch Nebel fährt der Nautilus über einen Meeresgrund voller Wracks. Auf der Neufundlandbank wimmelt es von Kabeljau. „Ich dachte, sie wären platt wie Seezungen“, sagt Conseil. „Platt sind sie beim Krämer“, sagt Arronax, „im Wasser sind sie rund. Weißt du, wie viele Eier man in einem einzigen Weibchen gezählt hat?“ – „Fünfhunderttausend.“ – „Elf Millionen.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Über den Atlantik: Lege jedes Ereignis auf seinen Tag.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "15. Mai"
+    },
+    {
+     "id": "g2",
+     "label": "17. Mai"
+    },
+    {
+     "id": "g3",
+     "label": "28. Mai"
+    },
+    {
+     "id": "g4",
+     "label": "30. Mai"
+    },
+    {
+     "id": "g5",
+     "label": "31. Mai"
+    },
+    {
+     "id": "g6",
+     "label": "1. Juni"
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Am Südende der Neufundlandbank"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Das Kabel liegt in 2800 Meter Tiefe"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Nur noch 150 Kilometer vor Irland"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Land’s End und die Scilly-Inseln"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Den ganzen Tag Kreise, als suche er einen Ort"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Nemo misst die Sonnenhöhe: „Hier!“"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Erst die Bank vor Neufundland, dann das Kabel, dann Irland und England, zuletzt die Kreise und Nemos Messung."
+   ],
+   "notiz": "Über den Atlantik (Bd. 2, Kap. 20): Am 15. Mai ist der Nautilus am Südende der Neufundlandbank. Am 17. Mai sieht Arronax in 2800 Meter Tiefe das Kabel über den Atlantik. Am 28. Mai ist der Nautilus nur noch 150 Kilometer von Irland entfernt; am 30. Mai fährt er an Land’s End und den Scilly-Inseln vorbei. Den ganzen 31. Mai beschreibt er Kreise, als suche er einen Ort. Am 1. Juni misst Nemo die Sonnenhöhe und sagt: „Hier!“\n\nKabeljau: Conseil rät, ein Weibchen trage fünfhunderttausend Eier. Arronax: „Elf Millionen.“"
+  },
+  {
+   "mechanik": "zahlenrad",
+   "ohneZeit": true,
+   "aufgabe": "Kabeljau-Eier",
+   "frage": "Conseil rät 500 000 Eier in einem Weibchen; gezählt hat man 11 000 000. Wievielmal so viele sind es?",
+   "vorText": "11 000 000 : 500 000 =",
+   "nachText": "mal",
+   "loesung": 22,
+   "stellen": 2,
+   "tipps": [
+    "Streiche bei beiden Zahlen fünf Nullen: 110 : 5."
+   ]
+  }
+ ],
+ "aufloesung": "„Wenn alle diese Eier ausschlüpften“, meint Conseil, „wären vier Kabeljauweibchen genug, um England, Amerika und Norwegen zu versorgen.“ Bei Irland erwartet Arronax, dass der Nautilus in den Kanal einfährt, nach Frankreich. Doch er fährt nach Süden und beschreibt Kreise. Nemo ist düsterer als je. Am 1. Juni steht acht Meilen östlich ein großes Dampfschiff ohne Flagge. Nemo misst mit dem Sextanten und sagt nur ein Wort: „Hier!“",
+ "belohnung": {
+  "ep": 180,
+  "perlen": 18,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Neufundlandbank",
+  "text": "Flache Stelle im Atlantik vor Neufundland, angeschwemmt von Golfstrom und kalter Gegenströmung. Lieblingsort des Kabeljaus."
+ }
+}

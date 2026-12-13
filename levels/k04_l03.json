@@ -1,0 +1,97 @@
+{
+ "id": "k04_l03",
+ "kapitel": 4,
+ "kapitelTitel": "Spaziergang unter Wasser",
+ "level": 3,
+ "titel": "Die Taucherkammer",
+ "buch": "Bd. 1, Kap. 16 (erster Teil)",
+ "bild": "bilder/kap04/k04_03_die-taucherkammer.webp",
+ "szene": "Die Zelle ist Arsenal und Kleiderkammer des Nautilus. Ein Dutzend Taucheranzüge hängt an der Wand. Ned zeigt offenen Widerwillen: Unterseeische Wälder, kein frisches Fleisch! Er wird einen solchen Anzug niemals anziehen, es sei denn mit Gewalt. „Man wird Sie nicht nötigen, Meister Ned“, sagt Nemo. Conseil dagegen ist überall dabei, wo sein Herr hingeht. Zwei Männer der Besatzung helfen beim Anziehen: Hose und Weste aus Kautschuk, die großen Druck aushalten, die Füße in dichten Schuhen mit schweren Bleisohlen, auf der Brust Kupferplättchen als Panzer, an den Ärmeln geschmeidige Handschuhe. Nemo, ein Gefährte von herkulischer Gestalt, Conseil und Arronax sind bald fertig. Der Nautilus liegt in sechs Metern Tiefe fest. „Aber wie gelangen wir hinaus?“ – „Sie werden es gleich sehen.“ Nun fehlt nur noch die kupferne Kugel für den Kopf. Ned wünscht ihnen ironisch „Glück zur Jagd“.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Wie kommt man hinaus? Ordne die Schritte vom Anziehen bis zum Meeresgrund. Eine Karte gehört erst zum Rückweg.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "Draußen"
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Anzug aus Kautschuk mit Bleisohlen anziehen"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Kopf in die Kugel, Helm auf das kupferne Halsband geschraubt"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Der Apparat Rouquayrol arbeitet, Arronax atmet leicht"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "In eine kleine Kammer geschoben, die Tür schließt sich, tiefes Dunkel"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Zischen: Wasser strömt ein, Kälte steigt von den Füßen zur Brust"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Eine Tür in der Seitenwand öffnet sich: Meeresgrund unter den Füßen"
+    },
+    {
+     "id": "s1",
+     "platz": null,
+     "text": "Pumpen leeren die Kammer, das Wasser sinkt"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Erst muss die Kammer voll Wasser sein, bevor sich die äußere Tür öffnen kann."
+   ],
+   "notiz": "So steigen sie aus (Kap. 16): Anzug aus Kautschuk mit Bleisohlen anziehen. Kopf in die Kugel; der Helm wird auf das kupferne Halsband geschraubt. Sofort arbeitet der Apparat Rouquayrol, und Arronax atmet leicht. Man schiebt sie in eine kleine Kammer; eine Tür schließt sich über ihnen, tiefes Dunkel. Ein Zischen: Wasser strömt ein, Kälte steigt von den Füßen zur Brust. Dann öffnet sich eine zweite Tür in der Seitenwand, und sie stehen auf dem Meeresgrund. (Erst beim Rückweg leeren Pumpen die Kammer.)"
+  }
+ ],
+ "aufloesung": "Dämmerlicht umgibt sie, unter den Füßen ist feiner Sand. Die Schwere der Kleidung spürt Arronax nicht mehr: Im Wasser verliert jeder Körper so viel Gewicht, wie das Wasser wiegt, das er verdrängt, das Gesetz des Archimedes. In der Kugel schlottert sein Kopf wie ein Mandelkern in der Schale. Dreißig Fuß tief ist es hell wie am Tag, auf hundert Meter erkennt er alles deutlich, dahinter verliert sich das Blau im Dunkel. Hinter ihm fällt das Wasser wie ein Vorhang zusammen und verwischt seine Fußstapfen. Der Nautilus bleibt wie eine lange Klippe zurück.",
+ "belohnung": {
+  "ep": 100,
+  "perlen": 10,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Gesetz des Archimedes",
+  "text": "Im Wasser verliert ein Körper so viel Gewicht, wie das von ihm verdrängte Wasser wiegt; deshalb spürt Arronax die schwere Ausrüstung nicht mehr. Sachinfo†: Diese Kraft heißt Auftrieb."
+ },
+ "bildLoesung": "bilder/kap04/k04_03b_auf-dem-meeresgrund.webp"
+}

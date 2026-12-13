@@ -1,0 +1,48 @@
+{
+ "id": "k14_l07",
+ "kapitel": 14,
+ "kapitelTitel": "Der Vengeur, die Flucht und der Maelstrom",
+ "level": 7,
+ "titel": "Genug!",
+ "buch": "Bd. 2, Kap. 22 (zweiter Teil)",
+ "bild": "bilder/kap14/k14_07_genug.svg",
+ "szene": "Zehn Uhr. Arronax öffnet behutsam seine Tür; sie scheint in den Angeln zu knarren. Er schleicht durch die dunklen Gänge, bleibt bei jedem Schritt stehen.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "abfolge",
+   "aufgabe": "Der Weg zum Boot: Merke dir Arronax’ Weg in seiner Reihenfolge.",
+   "wort": "Stationen",
+   "bewegungen": [
+    "Die eigene Tür",
+    "Die dunklen Gänge",
+    "Die Ecktür des Salons",
+    "Über den Teppich, fünf Minuten lang",
+    "Die Tür zur Bibliothek",
+    "Die Mitteltreppe hinauf",
+    "Der obere Gang",
+    "Die Öffnung zum Boot"
+   ],
+   "runden": [
+    4,
+    6,
+    8
+   ],
+   "anzeigeMs": 1100,
+   "tipps": [
+    "† Tür, Gänge, Salon, Teppich, Bibliothek, Treppe, oberer Gang, Boot."
+   ],
+   "notiz": "Der Weg zum Boot (Bd. 2, Kap. 22): Arronax öffnet seine eigene Tür, schleicht durch die dunklen Gänge zur Ecktür des Salons, geht fünf Minuten lang über den Teppich zur Tür der Bibliothek, dann die Mitteltreppe hinauf und den oberen Gang entlang zur Öffnung, durch die man ins Boot steigt."
+  }
+ ],
+ "aufloesung": "Der Salon liegt in tiefem Dunkel, die Orgel klingt schwach. Nemo sieht ihn nicht. Arronax ist schon an der Tür zur Bibliothek, da hält ihn ein Seufzer fest. Nemo steht auf, kommt mit gekreuzten Armen auf ihn zu, schweigend, wie ein Gespenst. Er schluchzt, und Arronax hört die letzten Worte aus seinem Mund: „Allmächtiger Gott! Genug! Genug!“ War es Reue? Arronax eilt hinaus und steigt durch die Öffnung ins Boot. „Fort! Fort!“",
+ "belohnung": {
+  "ep": 200,
+  "perlen": 20,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Nemos letzte Worte",
+  "text": "„Allmächtiger Gott! Genug! Genug!“ Ob es Gewissensbisse waren, lässt das Buch offen."
+ }
+}

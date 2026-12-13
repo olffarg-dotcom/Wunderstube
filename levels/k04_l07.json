@@ -1,0 +1,153 @@
+{
+ "id": "k04_l07",
+ "kapitel": 4,
+ "kapitelTitel": "Spaziergang unter Wasser",
+ "level": 7,
+ "titel": "Viertausend Meilen unter dem Stillen Ozean",
+ "buch": "Bd. 1, Kap. 18",
+ "bild": "bilder/kap04/k04_07_viertausend-meilen.webp",
+ "szene": "Am 18. November spricht der Lieutenant wieder seinen Satz; Arronax vermutet jetzt, er bedeute: „Wir haben nichts in Sicht.“ Etwa zwanzig Matrosen holen die Netze ein, Iren, Franzosen, Slawen, ein Grieche, ein Kreter, alle wortkarg. Der Fang wiegt an die tausend Pfund. Dann spricht Nemo, mehr zu sich selbst als zu Arronax: Der Ozean lebt. Die Wärme schafft verschiedene Dichte und damit Ströme. Ein Wassertropfen an der Oberfläche nimmt das Salz auf, das die Verdunstung zurücklässt, wird schwer und sinkt. In der Tiefe verzehren winzige Infusionstierchen die Meersalze und bauen daraus Korallen und Madreporen. Ohne seine Salze wird der Tropfen leichter, steigt wieder auf und holt neues Salz. „Daraus entsteht eine doppelte Strömung, aufwärts und abwärts, stets Bewegung, stets Leben!“ Wasser, sagt Nemo, erreicht bei zwei Grad unter Null seine größte Dichte; deshalb gefriert es nur an der Oberfläche. Dann geht er hinunter. Der Nautilus fährt mit zwanzig Meilen nach Südosten.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Nemos Kreislauf des Meeres: Ordne, was mit dem Wassertropfen geschieht. Eine Karte widerspricht Nemo.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "Schluss"
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Ein Tropfen an der Oberfläche nimmt das Salz auf, das die Verdunstung zurücklässt."
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Er wird schwer und sinkt in die Tiefe."
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Infusionstierchen verzehren seine Salze und bauen daraus Korallen."
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Leichter geworden, steigt der Tropfen wieder auf."
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Doppelte Strömung, aufwärts und abwärts: stets Bewegung, stets Leben."
+    },
+    {
+     "id": "s1",
+     "platz": null,
+     "text": "Das Meer gefriert vom Grund her."
+    }
+   ],
+   "minZuege": 5,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Salz macht schwer, ohne Salz wird der Tropfen leicht. Gefrieren kann das Meer nach Nemo nur an der Oberfläche."
+   ],
+   "notiz": "Nemos Kreislauf (Kap. 18): Ein Wassertropfen an der Oberfläche verschlingt das Salz, das die Verdunstung zurücklässt, und wird schwer; er sinkt hinab. Dort verzehren Infusionstierchen die Meersalze und bauen Korallen und Madreporen. Ohne seine Salze wird der Tropfen leichter und steigt wieder zur Oberfläche: eine doppelte Strömung, stets Bewegung, stets Leben. Das Gefrieren kann nach Nemo nur an der Oberfläche vorgehen.\n\nDie Fahrt: von der Insel Crespo nach Südosten. 26. November über den Wendekreis des Krebses, 27. November die Sandwich-Inseln (Hawaii) in Sicht, 1. Dezember über den Äquator, 4. Dezember die Marquesas in Sicht (Nukahiva). Nemo will dem Land nicht näher kommen."
+  },
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Nach Südosten: Ziehe die Fahrt des Nautilus von der Insel Crespo durch die Wegpunkte bis zu den Marquesas. Ans Land will Nemo nicht.",
+   "breite": 6,
+   "hoehe": 11,
+   "wegpunkte": [
+    {
+     "x": 1,
+     "y": 0,
+     "name": "Insel Crespo"
+    },
+    {
+     "x": 0,
+     "y": 3,
+     "name": "Wendekreis des Krebses (26. Nov.)"
+    },
+    {
+     "x": 3,
+     "y": 5,
+     "name": "Sandwich-Inseln in Sicht (27. Nov.)"
+    },
+    {
+     "x": 4,
+     "y": 8,
+     "name": "Äquator (1. Dez.)"
+    },
+    {
+     "x": 4,
+     "y": 10,
+     "name": "Marquesas in Sicht (4. Dez.)"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 3,
+     "y": 4,
+     "kurz": "H",
+     "name": "Hawaii"
+    },
+    {
+     "x": 4,
+     "y": 4,
+     "kurz": "H",
+     "name": "Hawaii"
+    },
+    {
+     "x": 5,
+     "y": 9,
+     "kurz": "N",
+     "name": "Nukahiva"
+    },
+    {
+     "x": 5,
+     "y": 10,
+     "kurz": "N",
+     "name": "Nukahiva"
+    }
+   ],
+   "zuglimitPuffer": 4,
+   "rasterHinweis": "† Seekarte vereinfacht (ein Feld etwa 8 Längen- und 4,5 Breitengrade).",
+   "tipps": [
+    "† Erst nach Südwesten zum Wendekreis, dann südlich an Hawaii vorbei, über den Äquator zu den Marquesas."
+   ],
+   "minZuege": 15
+  }
+ ],
+ "aufloesung": "Vom 4. bis 11. Dezember legt der Nautilus etwa zweitausend Meilen zurück. In einer Nacht fährt er stundenlang durch ein Heer von Millionen Kalmaren. Am 11. Dezember liest Arronax im Salon, der Nautilus schwebt still in tausend Metern Tiefe. „Kommen Sie doch einen Augenblick“, sagt Conseil mit sonderbarer Stimme. Im elektrischen Licht schwebt eine große schwärzliche Masse: ein gesunkenes Schiff, erst vor wenigen Stunden untergegangen, die Masten zwei Fuß über dem Deck abgehauen. Auf dem Deck liegen Tote, im Tauwerk verfangen, darunter eine junge Frau, die ihr Kind über den Kopf hebt; der Steuermann steht noch am Ruder. Stumm, mit klopfendem Herzen sehen die drei hinüber. Der Nautilus umfährt das Wrack, und Arronax liest auf einem Schild: Florida, Sunderland.",
+ "belohnung": {
+  "ep": 150,
+  "perlen": 20,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Infusionstierchen",
+  "text": "Nach Nemo Milliarden winziger Geschöpfe, achthunderttausend wiegen ein Milligramm; sie verzehren die Meersalze und bauen Korallen. Sachinfo†: „Infusorien“ ist ein alter Sammelbegriff für Kleinstlebewesen; Korallenriffe bauen tatsächlich kleine Polypen aus Kalk, den sie aus dem Meerwasser gewinnen."
+ },
+ "bildLoesung": "bilder/kap04/k04_07b_florida-sunderland.webp"
+}

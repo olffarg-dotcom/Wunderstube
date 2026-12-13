@@ -1,0 +1,218 @@
+{
+ "id": "k08_l07",
+ "kapitel": 8,
+ "kapitelTitel": "Rotes Meer und Arabischer Tunnel",
+ "level": 7,
+ "titel": "Der Arabische Tunnel",
+ "buch": "Bd. 2, Kap. 5 (Schluss)",
+ "bild": "bilder/kap08/k08_07_der-arabische-tunnel.webp",
+ "szene": "Das Steuerhaus misst sechs Fuß im Geviert. In der Mitte dreht sich ein senkrechtes Rad, vier Fenster mit Linsengläsern blicken in alle Richtungen. Elektrische Drähte verbinden es mit dem Maschinenraum; ein Knopfdruck, und die Schraube wird langsamer. Eine Stunde lang fährt der Nautilus wenige Meter entfernt an einer hohen, steilen Felswand entlang. Nemo lässt den Kompass nicht aus den Augen; auf einen Wink ändert der Steuermann die Richtung. Um Viertel nach zehn nimmt Nemo selbst das Rad. Vor ihnen öffnet sich eine breite, finstere, tiefe Galerie.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Der Arabische Tunnel: Ziehe den Weg des Nautilus vom Leuchtturm durch alle Wegpunkte ins Mittelmeer.",
+   "breite": 5,
+   "hoehe": 10,
+   "wegpunkte": [
+    {
+     "x": 3,
+     "y": 9,
+     "name": "Schwimmender Leuchtturm von Suez"
+    },
+    {
+     "x": 0,
+     "y": 7,
+     "name": "An der steilen Felswand entlang"
+    },
+    {
+     "x": 2,
+     "y": 4,
+     "name": "Eingang der Galerie: Nemo nimmt das Steuer"
+    },
+    {
+     "x": 2,
+     "y": 0,
+     "name": "Golf von Pelusium: das Mittelmeer"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 0,
+     "y": 0,
+     "kurz": "▒",
+     "name": "Felsen"
+    },
+    {
+     "x": 1,
+     "y": 0,
+     "kurz": "▒",
+     "name": "Felsen"
+    },
+    {
+     "x": 3,
+     "y": 0,
+     "kurz": "▒",
+     "name": "Felsen"
+    },
+    {
+     "x": 4,
+     "y": 0,
+     "kurz": "▒",
+     "name": "Felsen"
+    },
+    {
+     "x": 0,
+     "y": 1,
+     "kurz": "▒",
+     "name": "Felsen"
+    },
+    {
+     "x": 1,
+     "y": 1,
+     "kurz": "▒",
+     "name": "Felsen"
+    },
+    {
+     "x": 3,
+     "y": 1,
+     "kurz": "▒",
+     "name": "Felsen"
+    },
+    {
+     "x": 4,
+     "y": 1,
+     "kurz": "▒",
+     "name": "Felsen"
+    },
+    {
+     "x": 0,
+     "y": 2,
+     "kurz": "▒",
+     "name": "Felsen"
+    },
+    {
+     "x": 1,
+     "y": 2,
+     "kurz": "▒",
+     "name": "Felsen"
+    },
+    {
+     "x": 3,
+     "y": 2,
+     "kurz": "▒",
+     "name": "Felsen"
+    },
+    {
+     "x": 4,
+     "y": 2,
+     "kurz": "▒",
+     "name": "Felsen"
+    },
+    {
+     "x": 0,
+     "y": 3,
+     "kurz": "▒",
+     "name": "Felsen"
+    },
+    {
+     "x": 1,
+     "y": 3,
+     "kurz": "▒",
+     "name": "Felsen"
+    },
+    {
+     "x": 3,
+     "y": 3,
+     "kurz": "▒",
+     "name": "Felsen"
+    },
+    {
+     "x": 4,
+     "y": 3,
+     "kurz": "▒",
+     "name": "Felsen"
+    },
+    {
+     "x": 0,
+     "y": 4,
+     "kurz": "▒",
+     "name": "Felsen"
+    },
+    {
+     "x": 4,
+     "y": 4,
+     "kurz": "▒",
+     "name": "Felsen"
+    },
+    {
+     "x": 4,
+     "y": 5,
+     "kurz": "▒",
+     "name": "Felsen"
+    },
+    {
+     "x": 4,
+     "y": 6,
+     "kurz": "▒",
+     "name": "Felsen"
+    },
+    {
+     "x": 2,
+     "y": 6,
+     "kurz": "▒",
+     "name": "Felsen"
+    },
+    {
+     "x": 2,
+     "y": 7,
+     "kurz": "▒",
+     "name": "Felsen"
+    },
+    {
+     "x": 1,
+     "y": 9,
+     "kurz": "▒",
+     "name": "Felsen"
+    },
+    {
+     "x": 0,
+     "y": 9,
+     "kurz": "▒",
+     "name": "Felsen"
+    },
+    {
+     "x": 3,
+     "y": 7,
+     "kurz": "✳",
+     "name": "Korallengerüste"
+    },
+    {
+     "x": 4,
+     "y": 8,
+     "kurz": "✳",
+     "name": "Korallengerüste"
+    }
+   ],
+   "zuglimitPuffer": 3,
+   "rasterHinweis": "† Raster vereinfacht, unten Suez, oben das Mittelmeer.",
+   "tipps": [
+    "† Erst nach links zur Felswand, dann hinauf zum Eingang der Galerie und geradeaus hindurch."
+   ],
+   "minZuege": 14,
+   "notiz": "Im Tunnel (Bd. 2, Kap. 5): Eine Stunde lang fährt der Nautilus wenige Meter entfernt an einer hohen, sehr steilen Felswand entlang. Um Viertel nach zehn nimmt Nemo selbst das Steuer; eine breite, finstere, tiefe Galerie öffnet sich, und der Nautilus fährt hinein. Die Strömung reißt ihn ins Mittelländische Meer; der Tunnel endet im Golf von Pelusium."
+  }
+ ],
+ "aufloesung": "Zu beiden Seiten braust es: Das Wasser des Roten Meeres stürzt durch den abfallenden Tunnel ins Mittelmeer, und der Nautilus fliegt pfeilschnell mit der Strömung, so sehr die Maschine auch bremst. An den Wänden sieht Arronax nur noch leuchtende Striche, Feuerstreifen im elektrischen Licht. Sein Herz klopft so, dass er die Hand darauflegen muss. Um zehn Uhr fünfunddreißig tritt Nemo vom Rad zurück: „Das Mittelländische Meer.“ In weniger als zehn Minuten hat die Strömung den Nautilus unter dem Isthmus von Suez hindurchgetragen.",
+ "belohnung": {
+  "ep": 200,
+  "perlen": 20,
+  "hinweis": "† Platzhalter",
+  "titel": "Durch den Arabischen Tunnel"
+ },
+ "logbuch": {
+  "titel": "Arabischer Tunnel",
+  "text": "Nemos Name für eine natürliche Durchfahrt unter dem Isthmus von Suez, von unterhalb Suez bis zum Golf von Pelusium, in fünfzig Metern Tiefe im festen Fels. Sachinfo†: Einen solchen Tunnel gibt es in Wirklichkeit nicht; er ist Vernes Erfindung."
+ },
+ "bildLoesung": "bilder/kap08/k08_07b_das-mittelmeer.webp"
+}

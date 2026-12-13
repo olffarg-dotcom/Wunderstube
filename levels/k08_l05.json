@@ -1,0 +1,112 @@
+{
+ "id": "k08_l05",
+ "kapitel": 8,
+ "kapitelTitel": "Rotes Meer und Arabischer Tunnel",
+ "level": 5,
+ "titel": "Der Dugong",
+ "buch": "Bd. 2, Kap. 5 (erster Teil)",
+ "bild": "bilder/kap08/k08_05_der-dugong.webp",
+ "szene": "Am Abend zieht Dschidda vorbei, das große Handelshaus Arabiens. Am 10. Februar mittags sitzen die drei auf der Plattform. „Sehen Sie da etwas?“, fragt Ned. Eine Masse bewegt sich auf dem Wasser, lang und schwärzlich, wie eine Klippe. „Noch ein Nautilus?“, fragt Conseil. „Es schwimmt! Es taucht unter!“, ruft Ned. „Es hat nicht den gespaltenen Schwanz der Wale, und seine Flossen sehen aus wie verstümmelte Glieder. Es liegt auf dem Rücken!“ – „Eine Sirene“, ruft Conseil, „eine echte Sirene!“ Was ist es?",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Was schwimmt da? Lege jede Beobachtung auf die Erklärung, die sie widerlegt oder stützt.",
+   "tafeln": [
+    {
+     "id": "wal",
+     "name": "Ein Wal"
+    },
+    {
+     "id": "sirene",
+     "name": "Eine Sirene"
+    },
+    {
+     "id": "manati",
+     "name": "Ein Manati"
+    },
+    {
+     "id": "dugong",
+     "name": "Ein Dugong"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Es hat nicht den gespaltenen Schwanz der Wale",
+     "passt": [
+      {
+       "tafel": "wal",
+       "art": "widerlegt"
+      }
+     ]
+    },
+    {
+     "text": "Ned kennt die Bewegungen der Wale – diese sind es nicht",
+     "passt": [
+      {
+       "tafel": "wal",
+       "art": "widerlegt"
+      }
+     ]
+    },
+    {
+     "text": "„Eine Sirene ist’s nicht“, sagt Arronax",
+     "passt": [
+      {
+       "tafel": "sirene",
+       "art": "widerlegt"
+      }
+     ]
+    },
+    {
+     "text": "Zwei lange, spitze Zähne im Oberkiefer",
+     "passt": [
+      {
+       "tafel": "manati",
+       "art": "widerlegt"
+      },
+      {
+       "tafel": "dugong",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Die Seitenflossen enden in wirklichen Fingern",
+     "passt": [
+      {
+       "tafel": "dugong",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Im Roten Meer gibt es kaum noch Tiere dieser Art",
+     "passt": [
+      {
+       "tafel": "dugong",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Schwanz und Bewegung gegen den Wal, Arronax’ Satz gegen die Sirene, die Zähne gegen den Manati; Finger und Seltenheit für den Dugong."
+   ],
+   "notiz": "Was ist es? (Bd. 2, Kap. 5): Ned: Es hat nicht den zweispaltigen Schwanz der Wale; er kennt die Bewegungen der Wale gut, und dies sind sie nicht. Conseil ruft „eine Sirene“; Arronax: „Eine Sirene ist’s nicht, aber ein merkwürdiges Geschöpf, von dem es kaum noch einige Exemplare im Roten Meer gibt: ein Dugong.“ Der Dugong ähnelt dem Manati; seine Seitenflossen enden in wirklichen Fingern. Vom Manati unterscheidet er sich durch zwei lange, spitze Zähne im Oberkiefer."
+  }
+ ],
+ "aufloesung": "„Ein Dugong“, sagt Arronax, das Tier, aus dem die Fabel Sirenen gemacht hat. Neds Augen glänzen. Nemo erlaubt ihm die Jagd. Conseil fragt ernst: „Wenn dies das Letzte seiner Art wäre, wäre es nicht besser, es zu schonen, im Interesse der Wissenschaft?“ – „Vielleicht“, sagt Ned, „aber im Interesse der Küche ist's besser, es zu erlegen.“ Eine Stunde dauert die Verfolgung; einmal stürzt sich der sieben Meter lange Dugong auf das Boot und hebt es fast aus dem Wasser, doch der Bootsführer verhindert das Kentern. Am Ende bringt Ned das Tier zur Strecke; es wiegt fünftausend Kilogramm. Abends steht sein Fleisch auf dem Tisch.",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 12,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Dugong",
+  "text": "Ein Meeressäugetier aus der Ordnung der Sirenen, verwandt mit dem Manati; länglicher Leib, sehr langer Schwanz, Seitenflossen mit wirklichen Fingern, zwei lange spitze Zähne im Oberkiefer. Schon nach dem Buch selten. Sachinfo†: Der Dugong steht heute weltweit unter Schutz."
+ },
+ "bildLoesung": "bilder/kap08/k08_05b_conseils-einwand.webp"
+}

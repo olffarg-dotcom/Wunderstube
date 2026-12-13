@@ -1,0 +1,119 @@
+{
+ "id": "k09_l02",
+ "kapitel": 9,
+ "kapitelTitel": "Griechenland, Mittelmeer, Vigo",
+ "level": 2,
+ "titel": "Der Taucher Nicolas",
+ "buch": "Bd. 2, Kap. 6 (zweiter Teil)",
+ "bild": "bilder/kap09/k09_02_der-taucher-nicolas.webp",
+ "szene": "Am 14. Februar fährt der Nautilus Richtung Kreta. Die Insel war, als Arronax sich einschiffte, in vollem Aufstand gegen die türkische Herrschaft. Abends ist er mit Nemo allein im Salon. Nemo lässt die Läden öffnen und beobachtet aufmerksam das Wasser. Da erscheint mitten im Meer ein Mann mit einem Ledergurt um die Hüfte, kein Toter, sondern ein lebendiger Schwimmer. „Ein Schiffbrüchiger! Den müssen wir retten!“ Nemo antwortet nicht, sondern winkt dem Mann. Der winkt zurück und taucht auf. „Beunruhigen Sie sich nicht. Es ist der kühne Taucher Nicolas vom Kap Matapan, auf allen Kykladen bekannt.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Die Nacht vor Kreta: Ordne, was Arronax sieht und hört. Eine Karte geschieht nicht.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    },
+    {
+     "id": "g7",
+     "label": "Schluss"
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Nicolas erscheint vor dem Fenster."
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Nemo winkt, der Taucher erwidert."
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Nemo füllt einen eisenbeschlagenen Koffer mit Goldstangen."
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Er schreibt eine Adresse in neugriechischer Schrift auf den Deckel."
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Vier Männer schieben den Koffer hinaus."
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Das Boot wird ins Meer gelassen."
+    },
+    {
+     "id": "k7",
+     "platz": "g7",
+     "text": "Zwei Stunden später wird es wieder heraufgezogen."
+    },
+    {
+     "id": "s1",
+     "platz": null,
+     "text": "Nemo erklärt Arronax, wohin das Gold geht."
+    }
+   ],
+   "minZuege": 7,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Erst der Taucher, dann das Gold, die Adresse, die Männer, das Boot hinab und wieder herauf. Erklären tut Nemo nichts."
+   ],
+   "notiz": "Die Nacht vor Kreta (Bd. 2, Kap. 6): Mitten im Wasser erscheint der Taucher Nicolas vom Kap Matapan. Nemo winkt ihm, der Taucher erwidert und taucht auf. Dann öffnet Nemo einen eisenbeschlagenen Koffer mit der Kupferplatte „Mobilis in mobili“ und füllt ihn mit Goldstangen: mehr als tausend Kilogramm Gold, fast fünf Millionen Franken. Er schreibt eine Adresse in neugriechischer Schrift auf den Deckel. Vier Männer schieben den Koffer mühsam aus dem Salon. Nemo erklärt nichts und wünscht gute Nacht. Später wird das Boot ins Meer gelassen und zwei Stunden danach wieder heraufgezogen."
+  },
+  {
+   "mechanik": "zahlenrad",
+   "ohneZeit": true,
+   "aufgabe": "Arronax schätzt den Inhalt des Koffers.",
+   "frage": "Tausend Kilogramm Gold, fast fünf Millionen Franken. Wie viele Franken sind das für ein Kilogramm?",
+   "vorText": "5 000 000 : 1000 =",
+   "nachText": "Franken",
+   "loesung": 5000,
+   "stellen": 4,
+   "tipps": [
+    "Streiche bei fünf Millionen drei Nullen."
+   ]
+  }
+ ],
+ "aufloesung": "„Und Sie sagten, Herr Professor?“ – „Ich habe nichts gesagt, Kapitän.“ – „Dann erlauben Sie mir, Ihnen gute Nacht zu wünschen.“ Arronax findet keinen Schlaf. Welche Verbindung besteht zwischen dem Taucher und dem Gold? Wohin gingen die Millionen? Am Morgen fragt Ned nur: „Aber woher bekommt er diese Millionen?“ Darauf weiß niemand eine Antwort.",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 12,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Mobilis in mobili",
+  "text": "Der Wahlspruch des Nautilus, auf einer Kupferplatte am Koffer: „Beweglich im Beweglichen“."
+ },
+ "bildLoesung": "bilder/kap09/k09_02b_der-goldkoffer.webp"
+}

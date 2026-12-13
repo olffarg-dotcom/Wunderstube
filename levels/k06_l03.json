@@ -1,0 +1,81 @@
+{
+ "id": "k06_l03",
+ "kapitel": 6,
+ "kapitelTitel": "Das Korallenreich",
+ "level": 3,
+ "titel": "Das lebendige Licht",
+ "buch": "Bd. 1, Kap. 23 (dritter Teil)",
+ "bild": "bilder/kap06/k06_03_das-lebendige-licht.webp",
+ "szene": "Am 16. Januar scheint der Nautilus einzuschlafen, wenige Meter unter der Oberfläche. Die Maschine steht, die Schraube ruht, er treibt mit der Strömung. Die Läden des Salons sind offen, die Leuchte ist aus, der stürmische Himmel lässt kaum Licht ins Wasser. Die größten Fische sind nur noch Schatten. Plötzlich steht der Nautilus in voller Helligkeit. Ist die Leuchte wieder an? Nein: Er schwimmt in einer leuchtenden Schicht. Myriaden kleiner Tierchen funkeln, heller noch, wenn sie den Rumpf streifen, wie flüssiges Blei im Glühofen. Kein ruhiges Licht, sondern ein lebendiges!",
+ "sternzeit": 40,
+ "schritte": [
+  {
+   "mechanik": "sortieren-a",
+   "aufgabe": "Das lebendige Licht: Wer leuchtet selbst, wer spielt nur im Licht? Wische jede Karte – oder tippe das Fach an.",
+   "tempo": 2,
+   "faecher": [
+    {
+     "id": "leuchten",
+     "name": "Leuchten selbst",
+     "symbol": "✨",
+     "richtung": "links"
+    },
+    {
+     "id": "spielen",
+     "name": "Spielen im Licht",
+     "symbol": "🐬",
+     "richtung": "rechts"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Infusionstierchen",
+     "fach": "leuchten"
+    },
+    {
+     "text": "Medusen",
+     "fach": "leuchten"
+    },
+    {
+     "text": "Asterien",
+     "fach": "leuchten"
+    },
+    {
+     "text": "Aurelien",
+     "fach": "leuchten"
+    },
+    {
+     "text": "Delphine",
+     "fach": "spielen"
+    },
+    {
+     "text": "Fächerfische",
+     "fach": "spielen"
+    },
+    {
+     "text": "Hornfische",
+     "fach": "spielen"
+    },
+    {
+     "text": "Klippfische",
+     "fach": "spielen"
+    }
+   ],
+   "tipps": [
+    "† Kleine Tierchen, Quallen und Sterne leuchten; Delphine und Fische tummeln sich darin."
+   ],
+   "notiz": "Das Meeresleuchten (Kap. 23): Das Licht kommt von Myriaden leuchtender Tierchen, See-Infusionstierchen, durchsichtigen Gallertkügelchen mit fadenförmigen Fühlern. Ihr Leuchten wird verdoppelt durch den Schimmer der Medusen, Asterien, Aurelien und anderer leuchtender Pflanzentiere. Darin tummeln sich wie Salamander Delphine, drei Meter lange Fächerfische, bunte Hornfische, Klippfische und tausend andere."
+  }
+ ],
+ "aufloesung": "Bis zu fünfundzwanzigtausend dieser durchsichtigen Gallertkügelchen hat man in dreißig Kubikzentimetern Wasser gezählt. Stundenlang fährt der Nautilus durch die glänzenden Wogen, und die großen Tiere tummeln sich darin wie Salamander im Feuer, das nicht brennt: Delphine, drei Meter lange Fächerfische, die Vorboten der Stürme, bunte Hornfische und Klippfische. Conseil ordnet seine Funde, Ned sucht Abwechslung. „Wahrhafte Schnecken waren wir, an unser Gehäuse gebannt.“ Die Tage fließen dahin, Arronax zählt sie nicht mehr.",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 12,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Meeresleuchten",
+  "text": "Leuchtende Meerestiere, im Buch Infusionstierchen, durchsichtige Gallertkügelchen mit fadenförmigen Fühlern; ihr Licht verstärken Medusen, Asterien und Aurelien. Sachinfo†: Heute nennt man die häufigste Ursache Biolumineszenz, etwa des Einzellers Noctiluca („Meerleuchttierchen“)."
+ },
+ "bildLoesung": "bilder/kap06/k06_03b_salamander-im-feuer.webp"
+}

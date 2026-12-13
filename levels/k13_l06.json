@@ -1,0 +1,89 @@
+{
+ "id": "k13_l06",
+ "kapitel": 13,
+ "kapitelTitel": "Riesenpolypen und Golfstrom",
+ "level": 6,
+ "titel": "Der Kalmar",
+ "buch": "Bd. 2, Kap. 18 (Schluss)",
+ "bild": "bilder/kap13/k13_06_der-kalmar.svg",
+ "szene": "Vor dem Fenster bewegt sich ein Kalmar von kolossaler Größe, acht Meter lang. Er schwimmt rückwärts auf den Nautilus zu, mit starrem Blick aus riesigen graugrünen Augen. Seine Arme sitzen am Kopf, daher der Name Kopffüßler. Arronax überwindet seinen Widerwillen, nimmt einen Bleistift und zeichnet ihn ab. Bald zählt er sieben solcher Tiere; sie geleiten den Nautilus und kratzen mit den Schnäbeln am Rumpf.",
+ "sternzeit": 45,
+ "schritte": [
+  {
+   "mechanik": "sortieren-a",
+   "aufgabe": "Stimmt Arronax’ Zeichnung? Wische jede Karte – oder tippe das Fach an.",
+   "tempo": 2,
+   "faecher": [
+    {
+     "id": "ja",
+     "name": "Stimmt",
+     "symbol": "✔",
+     "richtung": "links"
+    },
+    {
+     "id": "nein",
+     "name": "Stimmt nicht",
+     "symbol": "✘",
+     "richtung": "rechts"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Acht Arme am Kopf",
+     "fach": "ja"
+    },
+    {
+     "text": "Graugrüne, sehr große Augen",
+     "fach": "ja"
+    },
+    {
+     "text": "Saugnäpfe an der Innenseite der Arme",
+     "fach": "ja"
+    },
+    {
+     "text": "Ein Schnabel wie ein Papageienschnabel",
+     "fach": "ja"
+    },
+    {
+     "text": "Drei Herzen",
+     "fach": "ja"
+    },
+    {
+     "text": "Die Arme sind kürzer als der Leib",
+     "fach": "nein"
+    },
+    {
+     "text": "Zehn Meter lang",
+     "fach": "nein"
+    }
+   ],
+   "tipps": [
+    "† Die Arme sind doppelt so lang wie der Leib, und der Kalmar misst acht Meter."
+   ],
+   "notiz": "Der Kalmar (Bd. 2, Kap. 18): acht Meter lang, mit riesigen graugrünen Augen. Seine acht Arme sitzen am Kopf und sind doppelt so lang wie der Leib. An ihrer Innenseite sitzen zweihundert Saugnäpfe. Sein Maul ist ein horniger Schnabel wie bei einem Papagei. Er hat drei Herzen."
+  },
+  {
+   "mechanik": "zahlenrad",
+   "ohneZeit": true,
+   "aufgabe": "Arronax zählt die Saugnäpfe.",
+   "frage": "Zweihundert Saugnäpfe an acht Armen. Wie viele an jedem Arm, wenn alle gleich viele haben?",
+   "vorText": "200 : 8 =",
+   "nachText": "Saugnäpfe",
+   "loesung": 25,
+   "stellen": 2,
+   "tipps": [
+    "8 × 25 = 200."
+   ]
+  }
+ ],
+ "aufloesung": "Plötzlich steht der Nautilus still: Ein Kalmarschnabel hat sich in der Schraube verklemmt. Nemo kommt mit dem Lieutenant, finster. Die elektrischen Kugeln sind gegen das weiche Fleisch unwirksam; die Mannschaft steigt mit Beilen hinauf, Ned mit seiner Harpune. Der Kampf auf der Plattform dauert eine Viertelstunde. Ein Arm reißt einen Matrosen fort; er ruft auf Französisch um Hilfe, und Arronax erkennt einen Landsmann. Er ist nicht zu retten. Als Ned zu Boden geworfen wird, rettet ihn Nemo. „Diese Revanche war ich mir schuldig.“ Ned verbeugt sich ohne Antwort. Dann steht Nemo allein an der Leuchte und blickt aufs Meer, und Tränen laufen ihm über das Gesicht.",
+ "belohnung": {
+  "ep": 180,
+  "perlen": 18,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Kopffüßler",
+  "text": "Weichtiere wie Kalmar, Krake und Sepia: Ihre Arme sitzen am Kopf. Der Kalmar hat einen hornigen Schnabel und drei Herzen."
+ }
+}

@@ -1,0 +1,155 @@
+/* Hörbuch-Modus: freigespielte Level als Bildfolge mit vorgelesenem Text, läuft von selbst weiter.
+   Je Level zwei Abschnitte: Szene (Szenenbild) und Auflösung (Lösungsbild). Text aus window.HOERTEXTE[id] (literarische
+   Hörfassung, js/hoertexte.js), sonst Szene/Auflösung des Levels. Vorlesen satzweise über die Sprachausgabe des Geräts;
+   ohne Sprachausgabe läuft die Folge nach Lesezeit weiter. Öffentlich: Hoerbuch.knopf(kapitelNr, levelListe), Hoerbuch.abspielen(lv). */
+(function () {
+  'use strict';
+  const $ = (...a) => Spiel.hilfen.$(...a);
+  const geloest = lv => (Spiel.konto.stand().sterne[lv.id] || 0) > 0;
+  const PAUSE_ABSCHNITT = 1200, PAUSE_SATZ = 250;
+  const MODI = ['untertitel', 'ganz', 'aus'], MODI_NAME = ['Untertitel', 'Ganzer Text', 'Ohne Text'];
+
+  function abschnitte(abLevel) {
+    const alle = Spiel.levels().filter(geloest), liste = [];
+    const start = Math.max(0, alle.findIndex(l => l.id === abLevel.id));
+    let kap = null;
+    for (const lv of alle.slice(start)) {
+      const h = (window.HOERTEXTE || {})[lv.id] || {};
+      if (lv.kapitel !== kap) {
+        kap = lv.kapitel;
+        liste.push({ lv, art: 'kapitel', bild: lv.bild, titel: `Kapitel ${lv.kapitel}`, text: `Kapitel ${lv.kapitel}. ${lv.kapitelTitel}.` });
+      }
+      liste.push({ lv, art: 'szene', bild: lv.bild, titel: lv.titel, text: h.szene || lv.szene });
+      liste.push({ lv, art: 'aufloesung', bild: lv.bildLoesung || lv.bild, titel: lv.titel, text: h.aufloesung || lv.aufloesung });
+    }
+    return liste;
+  }
+
+  // Text in Sätze teilen (Satzzeichen, auch vor schließenden Anführungszeichen).
+  function saetze(text) {
+    const roh = (String(text).replace(/\s+/g, ' ').match(/[^.!?…]+(?:[.!?…]+[“”"‘’»«)]*|$)/g) || []).map(s => s.trim()).filter(Boolean);
+    // Abkürzungen und Initialen („J. B. Hobson“, „St. Malo“, „z. B.“, „17. Mai“) nicht als Satzende werten.
+    const abk = /(?:^|\s)(?:[A-ZÄÖÜa-zäöü]|Dr|St|Kap|Bd|Nr|ca|usw|bzw|vgl|Mr|Mrs|Hr|\d{1,2})\.$/;
+    const aus = [];
+    for (const t of roh) {
+      if (aus.length && (abk.test(aus[aus.length - 1]) || /^[a-zäöüß0-9]/.test(t))) aus[aus.length - 1] += ' ' + t; else aus.push(t);
+    }
+    return aus;
+  }
+
+  function abspielen(abLevel) {
+    const liste = abschnitte(abLevel);
+    if (!liste.length) { Spiel.meldung('Noch kein Level gelöst'); return; }
+    const tts = 'speechSynthesis' in window;
+    let modus = 0, i = 0, satz = 0, laeuft = true, marke = 0, uhr = null, sperre = null, wechsel = 0;
+
+    const bildA = $('div', { class: 'hb-bild sichtbar' }), bildB = $('div', { class: 'hb-bild' });
+    const titel = $('div', { class: 'hb-titel' }), text = $('div', { class: 'hb-text' }), stand = $('div', { class: 'hb-stand' });
+    const knopfPause = $('button', { class: 'hb-gross', 'aria-label': 'Pause', text: '❚❚', onclick: () => laeuft ? pause() : weiter() });
+    const schirm = $('div', { class: 'schirm hoerbuch', role: 'region', 'aria-label': 'Hörbuch' },
+      bildA, bildB,
+      $('div', { class: 'hb-oben' },
+        $('button', { 'aria-label': 'Hörbuch schließen', text: '✕', onclick: schliessen }), stand),
+      $('div', { class: 'hb-unten' }, titel, text,
+        $('div', { class: 'hb-knoepfe' },
+          $('button', { 'aria-label': 'Zurück', text: '⏮', onclick: () => springe(i - 1) }),
+          knopfPause,
+          $('button', { 'aria-label': 'Weiter', text: '⏭', onclick: () => springe(i + 1) }),
+          $('button', { 'aria-label': 'Text ein- oder ausblenden', class: 'hb-klein', text: 'Aa',
+            onclick: () => { modus = (modus + 1) % MODI.length; schirm.dataset.text = MODI[modus]; Spiel.meldung(MODI_NAME[modus], 1000); markiere(); } }))));
+    schirm.dataset.text = MODI[modus];
+
+    function zeigeBild(url) {
+      const alt = wechsel % 2 ? bildB : bildA, neu = wechsel % 2 ? bildA : bildB;
+      if (alt.dataset.url === url) return;
+      wechsel++;
+      neu.dataset.url = url; neu.style.backgroundImage = `url('${url}')`;
+      neu.classList.toggle('links', wechsel % 2 === 0);
+      neu.classList.remove('zoom'); void neu.offsetWidth; neu.classList.add('zoom'); // Kamerafahrt neu starten
+      neu.classList.add('sichtbar'); alt.classList.remove('sichtbar');
+    }
+
+    function zeigeAbschnitt() {
+      const a = liste[i];
+      zeigeBild(a.bild);
+      schirm.classList.toggle('kapitelkarte', a.art === 'kapitel');
+      titel.textContent = a.art === 'kapitel' ? a.lv.kapitelTitel : a.titel;
+      const teile = saetze(a.text);
+      text.replaceChildren(...teile.map(s => $('span', { class: 'hb-satz', text: s + ' ' })));
+      stand.textContent = `Kapitel ${a.lv.kapitel} · ${a.art === 'kapitel' ? 'Beginn' : a.lv.level + '. ' + a.lv.titel}`;
+      return teile;
+    }
+
+    let teile = [];
+    function starte(n) {
+      halt();
+      i = n; satz = 0; teile = zeigeAbschnitt(); markiere();
+      if (laeuft) sprich();
+    }
+    function springe(n) { if (n < 0) n = 0; if (n >= liste.length) return ende(); starte(n); }
+
+    function halt() {
+      marke++; clearTimeout(uhr);
+      if (tts) speechSynthesis.cancel();
+    }
+    function markiere() {
+      text.querySelectorAll('.hb-satz').forEach((s, k) => s.classList.toggle('jetzt', k === satz));
+      const s = text.children[satz]; if (s && s.scrollIntoView) s.scrollIntoView({ block: 'nearest' });
+    }
+    function sprich() {
+      if (satz >= teile.length) { uhr = setTimeout(() => springe(i + 1), PAUSE_ABSCHNITT); return; }
+      markiere();
+      const m = ++marke, t = teile[satz];
+      const fertig = () => { if (m !== marke) return; clearTimeout(uhr); satz++; uhr = setTimeout(sprich, PAUSE_SATZ); };
+      const lesezeit = 1500 + t.length * 75;
+      if (!tts) { uhr = setTimeout(fertig, lesezeit); return; }
+      const u = new SpeechSynthesisUtterance(t);
+      u.lang = 'de-DE'; u.rate = (window.Einst && Einst.wert('vorleseTempo')) || 0.95;
+      const stimme = speechSynthesis.getVoices().find(v => v.lang && v.lang.startsWith('de'));
+      if (stimme) u.voice = stimme;
+      let begonnen = false;
+      u.onstart = () => { begonnen = true; clearTimeout(uhr); uhr = setTimeout(fertig, 4000 + t.length * 250); };
+      u.onend = u.onerror = fertig;
+      speechSynthesis.speak(u);
+      // Spricht das Gerät nicht (keine Stimme), läuft die Folge nach Lesezeit weiter.
+      uhr = setTimeout(() => { if (!begonnen) { speechSynthesis.cancel(); fertig(); } }, lesezeit);
+    }
+
+    function pause() { laeuft = false; halt(); knopfPause.textContent = '▶'; knopfPause.setAttribute('aria-label', 'Abspielen'); schirm.classList.add('pausiert'); }
+    function weiter() { laeuft = true; knopfPause.textContent = '❚❚'; knopfPause.setAttribute('aria-label', 'Pause'); schirm.classList.remove('pausiert'); sprich(); }
+    function ende() {
+      halt(); laeuft = false;
+      text.replaceChildren($('p', { text: 'Ende der freigespielten Geschichte.' }),
+        $('button', { class: 'haupt', text: 'Zur Kapitelübersicht', onclick: schliessen }));
+      titel.textContent = ''; knopfPause.textContent = '▶';
+    }
+    function schliessen() {
+      halt(); laeuft = false;
+      if (sperre) { sperre.release().catch(() => {}); sperre = null; }
+      if (window.Klang) Klang.ducken(false);
+      document.removeEventListener('visibilitychange', sichtbar);
+      Spiel.uebersicht();
+    }
+    // Bildschirm anlassen, solange das Hörbuch läuft (wo der Browser das kann).
+    function wachHalten() { if (navigator.wakeLock && document.visibilityState === 'visible') navigator.wakeLock.request('screen').then(s => { sperre = s; }).catch(() => {}); }
+    function sichtbar() { if (document.visibilityState === 'visible' && !sperre) wachHalten(); }
+
+    Spiel.zeige(schirm);
+    if (window.Klang) Klang.ducken(true);
+    wachHalten(); document.addEventListener('visibilitychange', sichtbar);
+    if (tts) speechSynthesis.getVoices();
+    starte(0);
+    Hoerbuch._lauf = { schirm, abschnitte: liste, index: () => i, pause, weiter, springe };
+  }
+
+  // Knopf in der Kapitelliste: ab dem ersten Level dieses Kapitels, sobald eines gelöst ist.
+  function knopf(nr, liste) {
+    const n = liste.filter(geloest).length;
+    if (!n) return null;
+    return $('button', { class: 'hb-start', 'aria-label': `Kapitel ${nr} als Hörbuch anhören`,
+      onclick: () => abspielen(liste.find(geloest)) },
+      $('span', { text: '🎧 Als Hörbuch anhören' }), $('span', { class: 'sterne', text: `${n} von ${liste.length}` }));
+  }
+
+  window.Hoerbuch = { knopf, abspielen, saetze, _lauf: null };
+})();

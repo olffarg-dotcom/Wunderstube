@@ -228,6 +228,7 @@
   // ---------- Form C als Bahnen-Plan (K2 L1 Musterstunde) ----------
   // sd: bahnen [{id, name}], bloecke [Beschriftung], rollen [{id, text, kurz}], regel: in jedem Block genau eine Bahn mit rolle "aktiv",
   //     keine Bahn zwei Blöcke hintereinander in derselben Rolle. abschluss: Text nach richtiger Lösung.
+  //     meldungen {beide, keiner, laenger} (optional, Platzhalter {b} Block, {n} Name).
   class Bahnenplan {
     constructor(feld, sd, ctx) {
       this.sd = sd; this.ctx = ctx; this.plan = {}; this.gewaehlt = sd.rollen[0].id; this.fertig = false;
@@ -265,13 +266,14 @@
     }
     fehlerliste() {
       const sd = this.sd, akt = sd.rollen[0].id, falsch = new Set(), gruende = [];
+      const m = Object.assign({ beide: '{b}: beide schwimmen', keiner: '{b}: keiner schwimmt', laenger: '{n} bleibt länger als zehn Minuten in einer Rolle' }, sd.meldungen || {});
       sd.bloecke.forEach((bl, i) => {
         const aktive = sd.bahnen.filter(b => this.plan[this.schluessel(b.id, i)] === akt);
-        if (aktive.length !== 1) { sd.bahnen.forEach(b => falsch.add(this.schluessel(b.id, i))); gruende.push(aktive.length ? `${bl}: beide schwimmen` : `${bl}: keiner schwimmt`); }
+        if (aktive.length !== 1) { sd.bahnen.forEach(b => falsch.add(this.schluessel(b.id, i))); gruende.push((aktive.length ? m.beide : m.keiner).replace('{b}', bl)); }
       });
       for (const b of sd.bahnen) for (let i = 1; i < sd.bloecke.length; i++) {
         const a = this.schluessel(b.id, i - 1), c = this.schluessel(b.id, i);
-        if (this.plan[a] && this.plan[a] === this.plan[c]) { falsch.add(a); falsch.add(c); gruende.push(`${b.name} bleibt länger als zehn Minuten in einer Rolle`); }
+        if (this.plan[a] && this.plan[a] === this.plan[c]) { falsch.add(a); falsch.add(c); gruende.push(m.laenger.replace('{n}', b.name)); }
       }
       return { falsch, gruende };
     }

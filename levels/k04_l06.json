@@ -1,0 +1,180 @@
+{
+ "id": "k04_l06",
+ "kapitel": 4,
+ "kapitelTitel": "Spaziergang unter Wasser",
+ "level": 6,
+ "titel": "Im Licht der Lampen",
+ "buch": "Bd. 1, Kap. 17 (zweiter Teil)",
+ "bild": "bilder/kap04/k04_06_im-licht-der-lampen.webp",
+ "szene": "Gegen drei Uhr erreichen sie ein enges Tal zwischen steilen Wänden, etwa hundertfünfzig Meter tief, neunzig Meter tiefer, als die Natur bisher den Tauchern erlaubt zu haben schien. Es wird völlig dunkel, auf zehn Schritte ist nichts mehr zu erkennen. Da leuchtet ein weißes Licht auf: Nemo hat seinen Rühmkorff-Apparat eingeschaltet. Sein Gefährte und dann Conseil und Arronax tun es ihm nach; Arronax dreht eine Schraube, und die vier Laternen erhellen das Meer auf fünfundzwanzig Meter im Umkreis. Die Pflanzen werden seltener, die Tiere zahlreicher. Gegen vier Uhr ragt eine Wand aus gewaltigen Granitblöcken mit dunklen Grotten vor ihnen auf, ohne Aufstieg. Hier enden Nemos Besitzungen. Darüber hinaus will er nicht. Der Rückweg beginnt, auf einem anderen, steilen Weg rasch nach oben, doch langsam genug, dass der Druck nicht schadet. Bei zehn Metern Tiefe schwimmen Schwärme kleiner Fische um sie. Dann folgt eine Sandebene, oft nur zwei Meter unter dem Wasserspiegel, wo Arronax ihr Spiegelbild umgekehrt über sich sieht. Danach Seegraswiesen, auf denen man schwer vorankommt.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Der Rückweg: Ziehe den Weg von der Granitwand bis zur Leuchte des Nautilus durch alle Wegpunkte. Spitze Blöcke und dichtes Seegras versperren den Weg.",
+   "breite": 7,
+   "hoehe": 12,
+   "wegpunkte": [
+    {
+     "x": 3,
+     "y": 11,
+     "name": "Granitwand"
+    },
+    {
+     "x": 6,
+     "y": 8,
+     "name": "Steiler Weg nach oben"
+    },
+    {
+     "x": 1,
+     "y": 6,
+     "name": "Sandebene, 2 m unter dem Spiegel"
+    },
+    {
+     "x": 5,
+     "y": 3,
+     "name": "Seegraswiese"
+    },
+    {
+     "x": 3,
+     "y": 0,
+     "name": "Leuchte des Nautilus"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 0,
+     "y": 11,
+     "kurz": "G",
+     "name": "Granitwand und Grotten"
+    },
+    {
+     "x": 1,
+     "y": 11,
+     "kurz": "G",
+     "name": "Granitwand und Grotten"
+    },
+    {
+     "x": 2,
+     "y": 11,
+     "kurz": "G",
+     "name": "Granitwand und Grotten"
+    },
+    {
+     "x": 4,
+     "y": 11,
+     "kurz": "G",
+     "name": "Granitwand und Grotten"
+    },
+    {
+     "x": 5,
+     "y": 11,
+     "kurz": "G",
+     "name": "Granitwand und Grotten"
+    },
+    {
+     "x": 6,
+     "y": 11,
+     "kurz": "G",
+     "name": "Granitwand und Grotten"
+    },
+    {
+     "x": 2,
+     "y": 9,
+     "kurz": "▲",
+     "name": "spitze Blöcke"
+    },
+    {
+     "x": 3,
+     "y": 9,
+     "kurz": "▲",
+     "name": "spitze Blöcke"
+    },
+    {
+     "x": 4,
+     "y": 9,
+     "kurz": "▲",
+     "name": "spitze Blöcke"
+    },
+    {
+     "x": 5,
+     "y": 9,
+     "kurz": "▲",
+     "name": "spitze Blöcke"
+    },
+    {
+     "x": 2,
+     "y": 8,
+     "kurz": "▲",
+     "name": "spitze Blöcke"
+    },
+    {
+     "x": 4,
+     "y": 7,
+     "kurz": "▲",
+     "name": "spitze Blöcke"
+    },
+    {
+     "x": 3,
+     "y": 6,
+     "kurz": "▲",
+     "name": "spitze Blöcke"
+    },
+    {
+     "x": 3,
+     "y": 5,
+     "kurz": "▲",
+     "name": "spitze Blöcke"
+    },
+    {
+     "x": 2,
+     "y": 3,
+     "kurz": "≋",
+     "name": "dichtes Seegras"
+    },
+    {
+     "x": 3,
+     "y": 3,
+     "kurz": "≋",
+     "name": "dichtes Seegras"
+    },
+    {
+     "x": 2,
+     "y": 2,
+     "kurz": "≋",
+     "name": "dichtes Seegras"
+    },
+    {
+     "x": 3,
+     "y": 2,
+     "kurz": "≋",
+     "name": "dichtes Seegras"
+    },
+    {
+     "x": 4,
+     "y": 1,
+     "kurz": "≋",
+     "name": "dichtes Seegras"
+    }
+   ],
+   "zuglimitPuffer": 5,
+   "rasterHinweis": "† Karte vereinfacht; das Buch nennt nur die Abfolge der Wegstücke.",
+   "tipps": [
+    "† Vom steilen Weg aus geht es links an den Blöcken vorbei zur Sandebene, dann rechts herum um das Seegras."
+   ],
+   "minZuege": 25,
+   "notiz": "Der Rückweg (Kap. 17): Von der Granitwand mit ihren Grotten führt ein steiler Weg rasch nach oben. Dann folgt eine Sandebene, oft nur zwei Meter unter dem Wasserspiegel, danach Wiesen aus Seegras, auf denen man schwer vorankommt. Schließlich ist die Leuchte des Nautilus zu sehen. Der Waldboden ist mit spitzen Blöcken bedeckt."
+  }
+ ],
+ "aufloesung": "Unterwegs erlegt Nemo einen Seeotter, das einzige vierfüßige Tier, das nur im Meer lebt; sein Fell gilt auf den Pelzmärkten mindestens zweitausend Francs. Sein Gefährte holt einen Albatros vom Himmel, als er dicht über den Wellen streicht. Arronax ist erschöpft und seine Luft wird knapp, als ein schwacher Lichtschein auftaucht: die Leuchte des Nautilus, eine halbe Meile entfernt. Da stürzt Nemo auf ihn zu und drückt ihn zu Boden, sein Gefährte ebenso Conseil. Unter einem Büschel Seegras liegen sie still. Über ihnen ziehen riesige Haifische mit phosphoreszierenden Augen vorbei, streifen sie fast mit ihren Flossen und sehen sie nicht. Eine halbe Stunde später sind sie an Bord, die Pumpen leeren die Kammer.",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 15,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Seeotter",
+  "text": "Nach dem Buch das einzige vierfüßige Tier, das nur im Meer lebt, von Fischern verjagt und selten geworden. Sachinfo†: Der Seeotter wurde bis 1911 fast ausgerottet; heute ist er geschützt."
+ },
+ "bildLoesung": "bilder/kap04/k04_06b_spiegelbild.webp"
+}

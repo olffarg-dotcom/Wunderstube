@@ -1,0 +1,112 @@
+{
+ "id": "k11_l01",
+ "kapitel": 11,
+ "kapitelTitel": "Tangmeer und Südpol",
+ "level": 1,
+ "titel": "Das Tangmeer",
+ "buch": "Bd. 2, Kap. 11 (Anfang)",
+ "bild": "bilder/kap11/k11_01_das-tangmeer.webp",
+ "szene": "Der Nautilus fährt weiter nach Süden; die Hoffnung auf Europa ist dahin. Ein Arm des Golfstroms umschließt mit warmem Wasser einen kalten, ruhigen Teil des Atlantiks: das Tangmeer. So dicht ist hier das Geflecht aus Algen und Meergras, dass ein Kiel kaum hindurchdringt; Nemo hält sich einige Meter tief, damit sich die Schraube nicht verfängt. Schon Kolumbus schöpfte hier den Verdacht, es gebe eine neue Welt. Warum sammelt sich all das Kraut gerade hier? Der Gelehrte Maury erklärt es mit einem Versuch.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Maurys Versuch: Was entspricht im Atlantik dem Gefäß, der Kreisbewegung, der Mitte und den Korkstückchen?",
+   "tafeln": [
+    {
+     "id": "gefaess",
+     "name": "Das Gefäß"
+    },
+    {
+     "id": "kreis",
+     "name": "Die Kreisbewegung"
+    },
+    {
+     "id": "mitte",
+     "name": "Der ruhigste Punkt in der Mitte"
+    },
+    {
+     "id": "kork",
+     "name": "Die Korkstückchen"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Das Atlantische Meer",
+     "passt": [
+      {
+       "tafel": "gefaess",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Der Golfstrom",
+     "passt": [
+      {
+       "tafel": "kreis",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Das Tangmeer",
+     "passt": [
+      {
+       "tafel": "mitte",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Algen und Meergras",
+     "passt": [
+      {
+       "tafel": "kork",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Baumstämme und Strandgut",
+     "passt": [
+      {
+       "tafel": "kork",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 5,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Das Meer ist das Gefäß, der Strom dreht es, in der ruhigen Mitte sammelt sich alles Schwimmende."
+   ],
+   "notiz": "Maurys Erklärung (Bd. 2, Kap. 11): Tut man Korkstückchen in ein Gefäß und setzt das Wasser in Kreisbewegung, sammeln sie sich in der Mitte, am ruhigsten Punkt. Das Atlantische Meer ist das Gefäß, der Golfstrom die Kreisbewegung, das Tangmeer der Mittelpunkt, zu dem die schwimmenden Körper ziehen. Dort treiben Algen und Meergras, Baumstämme und Strandgut.\n\nVom 23. Februar bis 12. März, neunzehn Tage lang, fährt der Nautilus hundert Lieues in vierundzwanzig Stunden."
+  },
+  {
+   "mechanik": "zahlenrad",
+   "ohneZeit": true,
+   "aufgabe": "Nach dem Tangmeer fährt der Nautilus ohne Pause.",
+   "frage": "Neunzehn Tage lang je hundert Lieues. Wie viele Lieues insgesamt?",
+   "vorText": "19 × 100 =",
+   "nachText": "Lieues",
+   "loesung": 1900,
+   "stellen": 4,
+   "tipps": [
+    "Hänge an 19 zwei Nullen an."
+   ]
+  }
+ ],
+ "aufloesung": "Über ihnen schwimmen Baumstämme aus den Anden und den Felsengebirgen, vom Amazonas oder Mississippi herabgetragen, Kielstücke und Bretter, so schwer von Muscheln, dass sie nicht mehr aufsteigen. Dann wird das Meer wieder gewöhnlich. Neunzehn Tage lang geschieht wenig. Nemo arbeitet; in Arronax’ Buch über den Meeresgrund stehen am Rand seine Anmerkungen. Nachts klingt manchmal die Orgel. Einmal halten Walfänger den Nautilus für einen kostbaren Wal; Nemo taucht unter, um den wackeren Leuten keine Mühe zu machen.",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 12,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Sargassosee",
+  "text": "Heutiger Name des Tangmeers im Atlantik, benannt nach dem Beerentang (Sargassum)."
+ },
+ "bildLoesung": "bilder/kap11/k11_01b_maurys-gefaess.webp"
+}

@@ -1,0 +1,91 @@
+{
+ "id": "k14_l06",
+ "kapitel": 14,
+ "kapitelTitel": "Der Vengeur, die Flucht und der Maelstrom",
+ "level": 6,
+ "titel": "Die letzte Fahrt",
+ "buch": "Bd. 2, Kap. 22 (erster Teil)",
+ "bild": "bilder/kap14/k14_06_die-letzte-fahrt.svg",
+ "szene": "Im Nautilus herrschen Dunkel und Schweigen. Arronax empfindet unüberwindliches Grauen: Was immer Nemo von den Menschen erlitten hat, so zu strafen war er nicht befugt. Der Nautilus flieht nach Norden, fünfundzwanzig Meilen in der Stunde, in Nebel hinein. Die Uhren stehen, die Lage wird nicht mehr eingetragen. Vierzehn bis zwanzig Tage, schätzt Arronax. Niemand von der Mannschaft zeigt sich mehr. Eines Morgens beugt sich Ned über ihn: „Wir wollen fliehen! Heute Nacht.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Der Tag der Flucht: Lege jedes Ereignis auf seine Zeit.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "Am Morgen"
+    },
+    {
+     "id": "g2",
+     "label": "Im Lauf des Tages"
+    },
+    {
+     "id": "g3",
+     "label": "6 Uhr"
+    },
+    {
+     "id": "g4",
+     "label": "Halb sieben"
+    },
+    {
+     "id": "g5",
+     "label": "Danach"
+    },
+    {
+     "id": "g6",
+     "label": "Halb zehn"
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Ned sieht im Nebel Land, zwanzig Meilen östlich"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Ned bringt heimlich Lebensmittel und Wasser ins Boot"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Arronax isst ohne Hunger, um bei Kräften zu bleiben"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Ned: „Um zehn Uhr ist der Mond noch nicht auf. Kommen Sie zum Boot.“"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Eine Stunde im Salon: der letzte Blick auf die Sammlung"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Die Orgel beginnt zu spielen"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Morgens sieht Ned Land, tagsüber füllt er das Boot, um sechs das Essen, um halb sieben Neds Plan, dann der Salon, zuletzt die Orgel."
+   ],
+   "notiz": "Der Tag der Flucht (Bd. 2, Kap. 22): Am Morgen sieht Ned im Nebel Land, zwanzig Meilen östlich. Im Lauf des Tages bringt er heimlich Lebensmittel und Wasser ins Boot. Um sechs Uhr isst Arronax ohne Hunger, um bei Kräften zu bleiben. Um halb sieben sagt Ned: „Um zehn Uhr ist der Mond noch nicht auf. Kommen Sie zum Boot.“ Danach geht Arronax eine Stunde in den Salon und wirft den letzten Blick auf die Sammlung. Um halb zehn beginnt die Orgel zu spielen."
+  }
+ ],
+ "aufloesung": "Arronax zieht feste Meerkleidung an und steckt seine Notizen ein wie Kostbarkeiten. Er hört Nemo in seinem Zimmer auf und ab gehen. Noch eine halbe Stunde. Er liegt auf dem Bett und sieht sein ganzes Leben an Bord vor sich, vom Abraham Lincoln bis heute. Nemo erscheint ihm übermenschlich groß. Da klingt die Orgel: eine traurige, klagende Melodie. Und Arronax erschrickt: Nemo ist im Salon, durch den er hindurch muss.",
+ "belohnung": {
+  "ep": 180,
+  "perlen": 18,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Meerkleidung",
+  "text": "Die feste, warme Kleidung aus Byssus und Robbenfell, die Arronax für die Flucht anzieht."
+ }
+}

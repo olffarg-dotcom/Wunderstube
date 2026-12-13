@@ -1,0 +1,59 @@
+{
+ "id": "k04_l04",
+ "kapitel": 4,
+ "kapitelTitel": "Spaziergang unter Wasser",
+ "level": 4,
+ "titel": "Spaziergang im Freien",
+ "buch": "Bd. 1, Kap. 16 (zweiter Teil)",
+ "bild": "bilder/kap04/k04_04_spaziergang-im-freien.webp",
+ "szene": "Nemo schreitet voran, sein Gefährte folgt einige Schritte hinter Arronax und Conseil. Eine Viertelstunde gehen sie über feinen, heißen Sand, bestreut mit Muschelstaub. Dann tauchen Felsen auf, wie mit einem Teppich aus Pflanzentieren bedeckt. Es ist zehn Uhr vormittags. Die Sonnenstrahlen fallen schräg auf das Meer und brechen sich wie in einem Prisma: Blumen, Felsen, Muscheln und Polypen tragen am Rand die Farben des Regenbogens, eine kaleidoskopartige Mischung, grüngelb, orange, violett, indigo, hellblau. Korallen, pilzförmige Fongiten, Anemonen, Seesterne bedecken den Boden; über ihren Köpfen treiben Physalien mit ultramarinblauen Fäden und Medusen mit opal- und rosenfarbenen Schirmen. Dann folgt klebriger Schlamm aus Muscheln, danach eine Wiese aus Algen, so dicht wie gewebte Teppiche. Gegen Mittag erlischt das Farbenspiel; die Sonne steht senkrecht. Jeder Schritt hallt laut wider, denn das Wasser leitet den Schall viermal so schnell wie die Luft. Dann senkt sich der Boden steil.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "abfolge",
+   "aufgabe": "Um zehn Uhr bricht sich das Licht wie in einem Prisma. Merke dir die Farben in ihrer Reihenfolge.",
+   "wort": "Farben",
+   "bewegungen": [
+    "grüngelb",
+    "orange",
+    "violett",
+    "indigo",
+    "hellblau"
+   ],
+   "runden": [
+    3,
+    4,
+    5
+   ],
+   "anzeigeMs": 1100,
+   "tipps": [
+    "† grüngelb, orange, violett, indigo, hellblau."
+   ],
+   "notiz": "Um zehn Uhr bricht sich das Licht wie in einem Prisma (Kap. 16); die Ränder leuchten in den Farben grüngelb, orange, violett, indigo, hellblau. Am Abhang erreichen sie hundert Meter Tiefe. Nach dem Buch kommt je dreißig Fuß, also rund zehn Meter, eine Atmosphäre hinzu."
+  },
+  {
+   "mechanik": "zahlenrad",
+   "ohneZeit": true,
+   "aufgabe": "Der Boden senkt sich steil. Sie erreichen hundert Meter Tiefe.",
+   "frage": "Je zehn Meter Wasser kommt eine Atmosphäre Druck hinzu. Wie viele Atmosphären drücken auf den Anzug?",
+   "vorText": "100 m : 10 m =",
+   "nachText": "Atmosphären",
+   "loesung": 10,
+   "stellen": 2,
+   "tipps": [
+    "Wie oft passen zehn Meter in hundert?"
+   ]
+  }
+ ],
+ "aufloesung": "Zehn Atmosphären drücken auf den Anzug, doch Arronax spürt nur ein wenig Unbehagen in den Fingergelenken. Nach zwei Stunden ist er nicht im mindesten müde. In dreihundert Fuß Tiefe dringt das Sonnenlicht kaum noch herab, ein rötliches Dämmerlicht folgt. Die Lampen müssen noch nicht brennen. Da bleibt Nemo stehen, wartet auf Arronax und zeigt auf einige dunkle Massen, die nicht weit entfernt aus dem Schatten treten. Das ist der Wald der Insel Crespo.",
+ "belohnung": {
+  "ep": 100,
+  "perlen": 10,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Schall unter Wasser",
+  "text": "Nach dem Buch pflanzt sich der Schall im Wasser viermal so schnell fort wie in der Luft. Sachinfo†: In Meerwasser sind es etwa 1500 m in der Sekunde, in Luft etwa 340 m, also gut viermal so schnell."
+ },
+ "bildLoesung": "bilder/kap04/k04_04b_wald-am-abhang.webp"
+}

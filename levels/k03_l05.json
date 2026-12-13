@@ -1,0 +1,123 @@
+{
+ "id": "k03_l05",
+ "kapitel": 3,
+ "kapitelTitel": "Das Wunderschiff",
+ "level": 5,
+ "titel": "Wie der Nautilus taucht",
+ "buch": "Bd. 1, Kap. 13 (erster Teil)",
+ "bild": "bilder/kap03/k03_05_wie-der-nautilus-taucht.webp",
+ "szene": "Auf einem Diwan im Salon, die Zigarre im Mund, legt Nemo Grundriss, Durchschnitt und Aufriss des Nautilus vor. Das Boot ist ein langer Zylinder mit zugespitzten Enden, siebzig Meter lang, acht Meter breit. Ganz untergetaucht verdrängt es fünfzehnhundert Kubikmeter Wasser, also fünfzehnhundert Tonnen. Nemo hat es so gebaut, dass es im Gleichgewicht nur mit einem Zehntel aus dem Wasser ragt. Zwei Rümpfe aus Stahlplatten, durch eiserne Klammern in T-Form verbunden, halten wie ein Block. Für das Zehntel gibt es Wasserbehälter im Vorderteil: Er dreht die Hähne, sie füllen sich, und das Schiff sinkt bis zum Meeresspiegel. Arronax wendet ein: Tiefer unten drückt das Wasser; je dreißig Fuß kommt eine Atmosphäre hinzu, etwa ein Kilogramm auf den Quadratzentimeter. Nemo erklärt: Ergänzungsbehälter von hundert Tonnen bringen ihn in Tiefen von fünfzehnhundert bis zweitausend Metern, und die Pumpen sind stark genug, sie gegen den Druck zu leeren. Gelenkt wird mit einem Steuerruder am Hintersteven und mit zwei geneigten Flächen an den Seiten. Hemmt er die Schraube, treibt ihn das Wasser senkrecht empor wie einen Ballon.",
+ "sternzeit": 45,
+ "schritte": [
+  {
+   "mechanik": "zahlenrad",
+   "ohneZeit": true,
+   "aufgabe": "Wie viel Wasser braucht der Nautilus zum Untertauchen?",
+   "frage": "Ganz untergetaucht verdrängt er 1500 Tonnen. Aufgetaucht ragt ein Zehntel heraus. Wie viele Tonnen Wasser müssen die Behälter fassen, damit er ganz untertaucht?",
+   "vorText": "1500 t : 10 =",
+   "nachText": "t (gerundet)",
+   "loesung": 150,
+   "stellen": 3,
+   "tipps": [
+    "Ein Zehntel: durch 10 teilen."
+   ],
+   "notiz": "Nemos Zahlen (Kap. 13): Ganz untergetaucht verdrängt der Nautilus 1500 Tonnen; aufgetaucht ragt er mit einem Zehntel heraus. Je dreißig Fuß Wasser kommt eine Atmosphäre Druck hinzu; in tausend Metern Tiefe sind es hundert Atmosphären.\n\nSo lenkt Nemo: Nach rechts und links schwenkt er mit dem Steuerruder am Hintersteven (Rad und Taue). Mit zwei geneigten Flächen an den Seiten fährt er schräg abwärts oder aufwärts; stehen sie parallel zum Boot, fährt es waagerecht. Füllt er die Wasserbehälter, sinkt das Schiff bis zum Meeresspiegel; mit den Ergänzungsbehältern gelangt er in 1500 bis 2000 m Tiefe; pumpt er sie leer, ragt wieder ein Zehntel hervor. Hemmt er die Schraube, treibt ihn das Wasser senkrecht empor wie einen Ballon."
+  },
+  {
+   "mechanik": "zahlenrad",
+   "ohneZeit": true,
+   "aufgabe": "Arronax’ Einwand: der Druck der Tiefe.",
+   "frage": "Je dreißig Fuß, also rund zehn Meter Wasser, kommt eine Atmosphäre Druck hinzu. Wie viele Atmosphären drücken in tausend Metern Tiefe?",
+   "vorText": "1000 m : 10 m =",
+   "nachText": "Atmosphären",
+   "loesung": 100,
+   "stellen": 3,
+   "tipps": [
+    "Wie oft passen zehn Meter in tausend?"
+   ]
+  },
+  {
+   "mechanik": "sortieren-a",
+   "aufgabe": "Am Steuerstand: Wische jedes Manöver zu der Vorrichtung, die es bewirkt – oder tippe das Fach an.",
+   "tempo": 2.5,
+   "faecher": [
+    {
+     "id": "ruder",
+     "name": "Steuerruder",
+     "symbol": "⎈",
+     "richtung": "links"
+    },
+    {
+     "id": "flaechen",
+     "name": "geneigte Seitenflächen",
+     "symbol": "⟋",
+     "richtung": "rechts"
+    },
+    {
+     "id": "behaelter",
+     "name": "Wasserbehälter",
+     "symbol": "▤",
+     "richtung": "unten"
+    },
+    {
+     "id": "schraube",
+     "name": "Schraube hemmen",
+     "symbol": "✋",
+     "richtung": "oben"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Nach rechts schwenken",
+     "fach": "ruder"
+    },
+    {
+     "text": "Nach links schwenken",
+     "fach": "ruder"
+    },
+    {
+     "text": "Schräg abwärts gleiten",
+     "fach": "flaechen"
+    },
+    {
+     "text": "Schräg aufwärts steigen",
+     "fach": "flaechen"
+    },
+    {
+     "text": "Flächen parallel: waagerecht fahren",
+     "fach": "flaechen"
+    },
+    {
+     "text": "Bis zum Meeresspiegel sinken",
+     "fach": "behaelter"
+    },
+    {
+     "text": "In 1500 bis 2000 m Tiefe gelangen",
+     "fach": "behaelter"
+    },
+    {
+     "text": "Leer gepumpt: ein Zehntel ragt hervor",
+     "fach": "behaelter"
+    },
+    {
+     "text": "Rasch senkrecht emporsteigen wie ein Ballon",
+     "fach": "schraube"
+    }
+   ],
+   "tipps": [
+    "† Rechts und links: Ruder. Schräg: Flächen. Sinken und Steigen durch Gewicht: Behälter. Senkrecht wie ein Ballon: Schraube anhalten."
+   ]
+  }
+ ],
+ "aufloesung": "Doch wie sieht der Steuerer im dunklen Wasser? Er sitzt in einem Gehäuse, das oben auf dem Rumpf vorspringt, mit linsenförmigen Gläsern, in der Mitte einundzwanzig Zentimeter dick. Dahinter steht ein elektrischer Reflektor, der das Meer eine halbe Meile weit erleuchtet. „Bravo, dreimal Bravo! Jetzt ist mir die Phosphoreszenz des vermeintlichen Narwals erklärlich.“ Der Stoß gegen die Scotia war reiner Zufall. Und der Abraham Lincoln? „Ich wurde angegriffen und musste mich verteidigen. Ich habe die Fregatte nur außerstande gesetzt, mir zu schaden.“ Mit wahrer Rührung spricht Nemo von seinem Schiff: Kein Leck, kein Sturm, kein Kohlenmangel ist zu fürchten. „Ich liebe ihn wie mein Fleisch und Blut!“",
+ "belohnung": {
+  "ep": 100,
+  "perlen": 10,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Atmosphäre (Druck)",
+  "text": "Nach dem Buch drückt je dreißig Fuß Wasser eine Atmosphäre mehr, etwa ein Kilogramm auf den Quadratzentimeter; in tausend Metern Tiefe sind es hundert Atmosphären. Sachinfo†: In Meerwasser kommt etwa alle zehn Meter ein bar hinzu."
+ },
+ "bildLoesung": "bilder/kap03/k03_05b_steuergehaeuse.webp"
+}
