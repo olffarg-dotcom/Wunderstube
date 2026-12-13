@@ -18,16 +18,16 @@
       feld.append(this.elTafeln, this.elHand);
       this.zeichnen();
     }
-    gestrichen(tid) {
-      const noetig = this.sd.karten.filter(k => k.tafel === tid && k.art === 'widerlegt');
-      return noetig.length > 0 && noetig.every(k => (this.gelegt.get(tid) || []).includes(k));
-    }
+    // Eine Karte darf auf jede Tafel, zu der sie passt (k.passt: [{tafel, art}]; alt: k.tafel/k.art).
+    // So zählt jede sinnvolle Zuordnung, nicht nur eine. Eine Tafel ist gestrichen, sobald ein widerlegender Befund darauf liegt.
+    passt(k) { return k.passt || [{ tafel: k.tafel, art: k.art }]; }
+    gestrichen(tid) { return (this.gelegt.get(tid) || []).some(e => e.art === 'widerlegt'); }
     zeichnen() {
       for (const t of this.sd.tafeln) {
         const el = this.tafeln[t.id], liste = this.gelegt.get(t.id) || [];
         el.classList.toggle('gestrichen', this.gestrichen(t.id));
         el.replaceChildren($('div', { class: 'tafel-name', text: t.name + (this.gestrichen(t.id) ? ' – widerlegt' : '') }),
-          ...liste.map(k => $('div', { class: 'beleg ' + k.art, text: (k.art === 'widerlegt' ? '✗ ' : '✓ ') + k.text })));
+          ...liste.map(e => $('div', { class: 'beleg ' + e.art, text: (e.art === 'widerlegt' ? '✗ ' : '✓ ') + e.k.text })));
       }
       this.elHand.replaceChildren(...this.hand.map(k => {
         const el = $('div', { class: 'karte' + (this.gewaehlt === k ? ' gewaehlt' : ''), role: 'button', tabindex: '0', text: k.text });
@@ -40,18 +40,22 @@
       if (this.ctx.pausiert) return;
       if (!perTipp) this.ctx.zug();
       this.gewaehlt = null;
-      if (k.tafel === tid) {
+      const treffer = this.passt(k).find(p => p.tafel === tid);
+      if (treffer) {
+        const warGestrichen = this.gestrichen(tid);
         this.hand = this.hand.filter(x => x !== k);
-        this.gelegt.set(tid, [...(this.gelegt.get(tid) || []), k]);
+        this.gelegt.set(tid, [...(this.gelegt.get(tid) || []), { k, art: treffer.art }]);
         this.zeichnen();
-        if (this.gestrichen(tid)) this.ctx.meldung(`Federstrich: ${this.sd.tafeln.find(t => t.id === tid).name}`);
+        const name = this.sd.tafeln.find(t => t.id === tid).name;
+        if (!warGestrichen && this.gestrichen(tid)) this.ctx.meldung(`Widerlegt: ${name}`);
+        else this.ctx.meldung(treffer.art === 'widerlegt' ? `✗ spricht gegen: ${name}` : `✓ spricht für: ${name}`, 1200);
         if (!this.hand.length) setTimeout(() => this.ctx.fertig(), 700);
       } else {
         this.zeichnen();
-        this.ctx.fehler('Dieser Befund passt nicht zu dieser Tafel');
+        this.ctx.fehler('Dieser Befund sagt über diese Erklärung nichts');
       }
     }
-    tipp2() { const k = this.hand[0]; if (k) this.legen(k, k.tafel, true); }
+    tipp2() { const k = this.hand[0]; if (k) this.legen(k, this.passt(k)[0].tafel, true); }
   }
 
   class Wahl {

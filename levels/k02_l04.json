@@ -5,138 +5,131 @@
  "level": 4,
  "titel": "Mobilis in Mobile",
  "buch": "Bd. 1, Kap. 8 (zweiter Teil)",
- "bild": "bilder/kap02/k02_04_mobilis-in-mobile.svg",
+ "bild": "bilder/kap02/k02_04_mobilis-in-mobile.webp",
  "szene": "„Wackerer Ned“, sagt Arronax, „dieses Schurkenland ist auf den Karten noch nicht genügend bestimmt.“ Ned ist überzeugt, dass die Fremden eine eigene Sprache erfunden haben, nur um hungrige Leute zur Verzweiflung zu bringen. Da öffnet sich die Tür. Ein Steward, stumm, vielleicht auch taub, bringt Hosen und Westen aus einem unbekannten Stoff. Die drei ziehen sie sofort an. Unterdessen deckt der Steward wortlos den Tisch für drei. „Das hat etwas Gutes zu bedeuten“, meint Conseil. Ned erwartet Schildkrötenleber, Haifischlende und Seehundsteak. Doch die Gerichte stehen unter silbernen Glocken, symmetrisch angeordnet wie im Grand-Hotel zu Paris. Gewiss haben sie es mit Leuten von Bildung zu tun. Brot und Wein fehlen, das Wasser ist frisch und klar, was Ned nicht behagt. Einige Fische erkennt Arronax; bei anderen Speisen weiß er nicht einmal, ob sie aus dem Pflanzen- oder dem Tierreich stammen. Das Tafelgerät ist elegant und geschmackvoll. Auf jedem Löffel, jeder Gabel, jedem Messer und jedem Teller steht dieselbe Aufschrift.",
  "sternzeit": 45,
  "schritte": [
   {
    "mechanik": "suchbild",
-   "aufgabe": "Auf jedem Löffel, jeder Gabel, jedem Messer und jedem Teller steht dieselbe Aufschrift. Tippe alle zwölf an.",
+   "aufgabe": "Auf jedem Löffel, jeder Gabel, jedem Messer und jedem Teller steht dieselbe Aufschrift. Tippe alle an, auch das Besteck in den Händen.",
    "ziele": [
-    {
-     "id": "gabel1",
-     "gruppe": "gabel",
-     "name": "Gabel",
-     "x": 15,
-     "y": 39,
-     "r": 6.5
-    },
     {
      "id": "teller1",
      "gruppe": "teller",
      "name": "Teller",
-     "x": 39,
-     "y": 39,
-     "r": 11
-    },
-    {
-     "id": "messer1",
-     "gruppe": "messer",
-     "name": "Messer",
-     "x": 63,
-     "y": 39,
-     "r": 6.5
-    },
-    {
-     "id": "loeffel1",
-     "gruppe": "loeffel",
-     "name": "Löffel",
-     "x": 79,
-     "y": 39,
-     "r": 6.5
-    },
-    {
-     "id": "gabel2",
-     "gruppe": "gabel",
-     "name": "Gabel",
-     "x": 15,
-     "y": 61,
-     "r": 6.5
+     "r": 6.5,
+     "x": 27.8,
+     "y": 57.4
     },
     {
      "id": "teller2",
      "gruppe": "teller",
      "name": "Teller",
-     "x": 39,
-     "y": 61,
-     "r": 11
-    },
-    {
-     "id": "messer2",
-     "gruppe": "messer",
-     "name": "Messer",
-     "x": 63,
-     "y": 61,
-     "r": 6.5
-    },
-    {
-     "id": "loeffel2",
-     "gruppe": "loeffel",
-     "name": "Löffel",
-     "x": 79,
-     "y": 61,
-     "r": 6.5
-    },
-    {
-     "id": "gabel3",
-     "gruppe": "gabel",
-     "name": "Gabel",
-     "x": 15,
-     "y": 83,
-     "r": 6.5
+     "r": 6,
+     "x": 52.9,
+     "y": 53.7
     },
     {
      "id": "teller3",
      "gruppe": "teller",
      "name": "Teller",
-     "x": 39,
-     "y": 83,
-     "r": 11
+     "r": 6,
+     "x": 67.7,
+     "y": 58.0
     },
     {
-     "id": "messer3",
+     "id": "gabel4",
+     "gruppe": "gabel",
+     "name": "Gabel",
+     "r": 4.5,
+     "x": 27.1,
+     "y": 54.8
+    },
+    {
+     "id": "gabel5",
+     "gruppe": "gabel",
+     "name": "Gabel",
+     "r": 4.5,
+     "x": 49.6,
+     "y": 52.1
+    },
+    {
+     "id": "gabel6",
+     "gruppe": "gabel",
+     "name": "Gabel",
+     "r": 4.5,
+     "x": 69.4,
+     "y": 55.1
+    },
+    {
+     "id": "gabel7",
+     "gruppe": "gabel",
+     "name": "Gabel",
+     "r": 5,
+     "x": 62.8,
+     "y": 59.9
+    },
+    {
+     "id": "messer8",
      "gruppe": "messer",
      "name": "Messer",
-     "x": 63,
-     "y": 83,
-     "r": 6.5
+     "r": 5,
+     "x": 22.5,
+     "y": 59.3
     },
     {
-     "id": "loeffel3",
+     "id": "messer9",
+     "gruppe": "messer",
+     "name": "Messer",
+     "r": 4.5,
+     "x": 44.3,
+     "y": 54.8
+    },
+    {
+     "id": "loeffel10",
      "gruppe": "loeffel",
      "name": "Löffel",
-     "x": 79,
-     "y": 83,
-     "r": 6.5
+     "r": 5,
+     "x": 19.2,
+     "y": 60.4
     }
    ],
    "stoerer": [
     {
      "name": "eine Glocke",
-     "x": 18,
-     "y": 21,
-     "r": 9
+     "x": 38.4,
+     "y": 59.9,
+     "r": 8
     },
     {
      "name": "eine Glocke",
-     "x": 42,
-     "y": 21,
-     "r": 9
-    },
-    {
-     "name": "eine Glocke",
-     "x": 66,
-     "y": 21,
-     "r": 9
+     "x": 75.7,
+     "y": 50.7,
+     "r": 6.5
     },
     {
      "name": "die Wasserkaraffe",
-     "x": 88,
-     "y": 20,
-     "r": 6
+     "x": 65.7,
+     "y": 51.1,
+     "r": 5
     }
    ],
-   "fehlText": "Das ist das Tischtuch.",
+   "freiflaechen": [
+    {
+     "x": 46,
+     "y": 55.5,
+     "w": 13,
+     "h": 2.8
+    }
+   ],
+   "freiText": "Die Fischplatte.",
+   "fehlText": "Darauf steht keine Aufschrift.",
+   "ausschnitt": {
+    "x": 12,
+    "y": 47,
+    "w": 68,
+    "h": 17
+   },
    "gruppen": [
     {
      "id": "loeffel",
@@ -156,7 +149,7 @@
     }
    ],
    "tipps": [
-    "† Drei Gedecke, je ein Teller mit Gabel, Messer und Löffel. Glocken und Karaffe tragen die Aufschrift nicht."
+    "† Drei Teller, vier Gabeln (drei davon in den Händen), zwei Messer und ein Löffel. Glocken und Karaffe tragen keine Aufschrift."
    ],
    "notiz": "Auf jedem Löffel, jeder Gabel, jedem Messer und jedem Teller steht dieselbe Aufschrift (Kap. 8). Die Speisen stehen unter silbernen Glocken; dazu gibt es frisches Wasser."
   },

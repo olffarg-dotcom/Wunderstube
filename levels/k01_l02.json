@@ -11,7 +11,7 @@
  "schritte": [
   {
    "mechanik": "sortieren-b",
-   "aufgabe": "Prüfe die Erklärungen wie Arronax: Lege jeden Befund auf die Hypothese, die er widerlegt oder stützt.",
+   "aufgabe": "Prüfe die Erklärungen wie Arronax: Lege jeden Befund auf eine Erklärung, gegen die (✗) oder für die (✓) er spricht. Oft passen mehrere.",
    "tafeln": [
     {
      "id": "insel",
@@ -33,28 +33,68 @@
    "karten": [
     {
      "text": "Es wechselt viel zu schnell die Stelle",
-     "tafel": "insel",
-     "art": "widerlegt"
+     "passt": [
+      {
+       "tafel": "insel",
+       "art": "widerlegt"
+      },
+      {
+       "tafel": "privat",
+       "art": "stuetzt"
+      },
+      {
+       "tafel": "staat",
+       "art": "stuetzt"
+      },
+      {
+       "tafel": "ungeheuer",
+       "art": "stuetzt"
+      }
+     ]
     },
     {
      "text": "Der Bau eines solchen Fahrzeugs bliebe nicht geheim",
-     "tafel": "privat",
-     "art": "widerlegt"
+     "passt": [
+      {
+       "tafel": "privat",
+       "art": "widerlegt"
+      }
+     ]
     },
     {
-     "text": "Die Regierungen dementieren, Rivalen überwachen sich gegenseitig",
-     "tafel": "staat",
-     "art": "widerlegt"
+     "text": "Die Regierungen bestreiten es, und die Staaten überwachen sich gegenseitig",
+     "passt": [
+      {
+       "tafel": "staat",
+       "art": "widerlegt"
+      }
+     ]
     },
     {
-     "text": "Narwalzahn von 2,25 m im Pariser Museum",
-     "tafel": "ungeheuer",
-     "art": "stuetzt"
+     "text": "Ein Narwalzahn von 2,25 m im Pariser Museum",
+     "passt": [
+      {
+       "tafel": "ungeheuer",
+       "art": "stuetzt"
+      }
+     ]
     },
     {
-     "text": "Loch in der Scotia: hartes Werkzeug, das sich selbst herauszog",
-     "tafel": "ungeheuer",
-     "art": "stuetzt"
+     "text": "Loch im Dampfschiff Scotia: ein hartes Werkzeug, das sich selbst wieder herauszog",
+     "passt": [
+      {
+       "tafel": "ungeheuer",
+       "art": "stuetzt"
+      },
+      {
+       "tafel": "privat",
+       "art": "stuetzt"
+      },
+      {
+       "tafel": "staat",
+       "art": "stuetzt"
+      }
+     ]
     }
    ],
    "zuglimitPuffer": 3,
