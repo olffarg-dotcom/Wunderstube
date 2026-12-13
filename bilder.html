@@ -73,7 +73,8 @@ a { color: inherit; }
   const sichern = () => { try { localStorage.setItem(SPEICHER, JSON.stringify(merk)); } catch (x) {} };
   const bilder = daten.bilder;
   const imSpiel = b => b.status === 'spiel';
-  const offen = b => !imSpiel(b) && !merk.erledigt[b.name];
+  const erzeugt = b => !imSpiel(b) && (b.status === 'lokal' || !!merk.erledigt[b.name]);
+  const offen = b => !imSpiel(b) && !erzeugt(b);
   const $ = (tag, attr = {}, ...kinder) => { const e = document.createElement(tag);
     for (const [k, v] of Object.entries(attr)) k === 'text' ? (e.textContent = v) : k.startsWith('on') ? e.addEventListener(k.slice(2), v) : e.setAttribute(k, v);
     for (const k of kinder) if (k) e.append(k); return e; };
@@ -100,7 +101,7 @@ a { color: inherit; }
     const k1 = $('button', { text: 'Prompt kopieren', onclick: e => kopieren(b.prompt, e.currentTarget, 'Prompt kopieren') });
     const k2 = $('button', { text: 'Dateiname kopieren', onclick: e => kopieren(b.name, e.currentTarget, 'Dateiname kopieren') });
     const fertig = !!merk.erledigt[b.name];
-    const haken = imSpiel(b) ? null : $('button', { class: 'haken', text: fertig ? '↺ Doch noch offen' : '✓ Erledigt – Bild ist gespeichert',
+    const haken = imSpiel(b) || b.status === 'lokal' ? null : $('button', { class: 'haken', text: fertig ? '↺ Doch noch offen' : '✓ Erledigt – Bild ist gespeichert',
       onclick: () => { fertig ? delete merk.erledigt[b.name] : (merk.erledigt[b.name] = new Date().toISOString().slice(0, 10)); sichern(); zeichnen(); } });
     return $('div', { class: 'karte' + (offen(b) ? '' : ' weg') },
       $('div', { class: 'kopf' }, $('span', { class: 'name', text: b.name }), $('span', { class: 'marke', text: b.art }), marke(b)),
@@ -120,7 +121,7 @@ a { color: inherit; }
     const n = f => bilder.filter(f).length;
     document.getElementById('zahlen').replaceChildren(
       $('span', { class: 'zahl', text: 'offen ' + n(offen) }),
-      $('span', { class: 'zahl', text: 'erzeugt ' + n(b => !imSpiel(b) && merk.erledigt[b.name]) }),
+      $('span', { class: 'zahl', text: 'erzeugt ' + n(erzeugt) }),
       $('span', { class: 'zahl', text: 'im Spiel ' + n(imSpiel) }));
     wahl(document.getElementById('filterStatus'), [['offen', 'Noch offen'], ['erzeugt', 'Erzeugt, nicht im Spiel'], ['alle', 'Alle']],
       merk.filter, w => merk.filter = w);
@@ -128,7 +129,7 @@ a { color: inherit; }
     wahl(document.getElementById('filterKapitel'), [['alle', 'Alle Kapitel'], ...kaps.map(k => [k, k === 0 ? 'Ref.' : 'K' + k])],
       merk.kapitel, w => merk.kapitel = w);
     const sicht = bilder.filter(b => (merk.kapitel === 'alle' || b.kapitel === merk.kapitel) &&
-      (merk.filter === 'alle' || (merk.filter === 'offen' ? offen(b) : !imSpiel(b) && merk.erledigt[b.name])));
+      (merk.filter === 'alle' || (merk.filter === 'offen' ? offen(b) : erzeugt(b))));
     const liste = document.getElementById('liste'), teile = [];
     let kap = null;
     for (const b of sicht) { if (b.kapitel !== kap) { kap = b.kapitel; teile.push($('h2', { class: 'kapitel', text: kapName(kap) })); } teile.push(karte(b)); }
@@ -138,7 +139,7 @@ a { color: inherit; }
 
   document.getElementById('fuss').replaceChildren(
     $('div', { text: 'Stand der Liste: ' + (daten.erzeugt || '–') + ' · Quellen: ' + daten.quellen.join(', ') }),
-    $('div', { text: '„Erledigt“ merkt sich nur dieses Gerät. „Im Spiel“ heißt: die .webp liegt im Spiel unter bilder/.' }),
+    $('div', { text: '„Erledigt“ merkt sich nur dieses Gerät. „Original da“: liegt im Bilder-Ordner auf dem PC. „Im Spiel“: die .webp liegt im Spiel unter bilder/.' }),
     $('a', { href: './', text: '← zum Spiel' }));
   zeichnen();
 
