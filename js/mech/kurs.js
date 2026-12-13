@@ -26,7 +26,8 @@
       this.elRaster.append(this.svg);
       const legende = $('div', { class: 'legende' },
         $('div', {}, sd.wegpunkte.map((p, i) => $('span', { class: 'lw', text: `${i + 1} ${p.name}` }))),
-        $('div', {}, 'Sperrzonen: ', sd.sperren.map(s => $('span', { class: 'ls', text: `${s.kurz} ${s.name}` }))));
+        $('div', {}, 'Sperrzonen: ', [...new Map(sd.sperren.map(s => [s.kurz + s.name, s])).values()] // gleiche Sperrzone nur einmal
+          .map(s => $('span', { class: 'ls', text: `${s.kurz} ${s.name}` }))));
       feld.append($('div', { class: 'kurs-rahmen' }, this.elRaster), legende);
       this.bedienen();
       this.zeichnen();
@@ -151,7 +152,8 @@
       }
       const legende = $('div', { class: 'legende' },
         $('div', {}, sd.wegpunkte.map((p, i) => $('span', { class: 'lw', text: `${i + 1} ${p.name}` }))),
-        $('div', {}, 'Sperrzonen: ', sd.sperren.map(s => $('span', { class: 'ls', text: `${s.kurz} ${s.name}` }))));
+        $('div', {}, 'Sperrzonen: ', [...new Map(sd.sperren.map(s => [s.kurz + s.name, s])).values()] // gleiche Sperrzone nur einmal
+          .map(s => $('span', { class: 'ls', text: `${s.kurz} ${s.name}` }))));
       this.elFahrt = $('button', { class: 'haupt', text: 'Volle Fahrt!', onclick: () => this.fahrt() });
       feld.append($('div', { class: 'kurs-rahmen' }, this.elRaster), legende, this.elFahrt);
       this.zeichnen();
