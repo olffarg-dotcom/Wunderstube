@@ -5,7 +5,7 @@
 .zv-kachel { display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 12px 8px; text-align: center; min-height: 150px; }
 .zv-sym { font-size: 2.2rem; }
 .zv-titel { font-weight: bold; }
-.zv-kurz { font-size: .8rem; color: var(--tinte-hell); line-height: 1.2; }
+.zv-kurz { font-size: .8rem; color: var(--schrift-hell); line-height: 1.2; }
 .zv-stand { font-size: .8rem; color: var(--gold); margin-top: auto; }
 .zv { background: radial-gradient(ellipse at top, #4a3826, #23190f 75%); } /* Wunderstube: Studierzimmer, Holz und Kerzenlicht */
 .zv-kachel.bonus { border-style: dashed; }
@@ -66,15 +66,15 @@
 /* Wunderstube: Levelpfad */
 .ws-pfad .ws-kopf { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
 .ws-pfad h1 { margin: 0; font-size: 1.3rem; }
-.ws-block { border-top: 3px double var(--tinte); margin-top: 14px; padding-top: 8px; }
+.ws-block { border-top: 3px double var(--rand); margin-top: 14px; padding-top: 8px; }
 .ws-block h2 { font-size: 1.05rem; margin: 0 0 2px; font-variant: small-caps; letter-spacing: 1px; }
 .ws-block.zu { opacity: .55; }
-.ws-regel { margin: 0 0 8px; font-size: .85rem; font-style: italic; color: var(--tinte-hell); }
+.ws-regel { margin: 0 0 8px; font-size: .85rem; font-style: italic; color: var(--schrift-hell); }
 .ws-level { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; }
 .ws-lv { display: flex; flex-direction: column; align-items: center; padding: 4px 0; min-width: 0; }
 .ws-lv .nr { font-weight: bold; font-size: 1.05rem; }
 .ws-lv .st { font-size: .7rem; color: var(--gold); letter-spacing: 1px; min-height: 1em; }
-.ws-lv.meister { background: #f3e2a9; border-color: var(--gold); }
+.ws-lv.meister { background: var(--gold-flaeche); border-color: var(--gold); }
 .ws-lv.jetzt { outline: 3px solid var(--gold); }
 .ws-siegel { color: #8c2f24; font-size: 1.3em; }
 .ws-siegel-text { text-align: center; font-weight: bold; }
@@ -166,7 +166,7 @@
 .sp-strahlen polyline { fill: none; stroke-width: .12; stroke-linecap: round; stroke-linejoin: round; opacity: .9; filter: drop-shadow(0 0 .1px #fff); }
 
 /* Fabelbuch */
-.ws-fabelknopf { width: 100%; margin-bottom: 8px; background: #f3e2a9; }
+.ws-fabelknopf { width: 100%; margin-bottom: 8px; background: var(--gold-flaeche); }
 .ws-seiten { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin-top: 10px; }
 .ws-seite { display: flex; gap: 8px; align-items: center; text-align: left; font-size: .85rem; }
 .ws-seite .nr { font-weight: bold; color: var(--gold); min-width: 1.6em; }

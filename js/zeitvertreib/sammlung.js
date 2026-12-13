@@ -30,9 +30,14 @@
 
   function sammlung() {
     anhalten();
+    if (window.Klang) Klang.ort('wunderstube');
     const st = K.stand();
     const tag = st.rpTag && st.rpTag.datum === heute() ? st.rpTag.n : 0;
     Spiel.zeige($('div', { class: 'schirm uebersicht ws-sammlung' },
+      $('div', { class: 'kopfzeile' },
+        $('button', { 'aria-label': 'Zur Startseite', text: '←', onclick: () => window.Menue ? Menue.start() : Spiel.uebersicht() }),
+        $('span'),
+        window.Menue ? $('button', { 'aria-label': 'Einstellungen', class: 'zahnrad', text: '⚙', onclick: () => Menue.einstellungen(sammlung) }) : $('span')),
       $('h1', { text: 'Die Wunderstube' }),
       $('p', { class: 'unter', text: 'Kleine Spiele aus Märchen und Abenteuern – sie bringen Reisepunkte und Perlen' }),
       $('div', { class: 'konto' },
@@ -49,7 +54,6 @@
           $('span', { class: 'zv-stand', text: stand }));
       })),
       $('button', { class: 'ws-fabelknopf', text: `Fabelbuch – ${siegelGesamt()} von ${spiele.filter(sp => sp.art === 'level').length * 10} Seiten`, onclick: fabelbuch }),
-      $('button', { text: '← Zur Geschichte', onclick: () => Spiel.uebersicht() }),
       $('p', { class: 'hinweis-klein', text: 'Die Spiele sind eigene Entwürfe, nicht aus den Büchern. Werte (Punkte, Belohnungen) sind Startwerte.' })
     ));
   }
@@ -156,6 +160,7 @@
     function abschluss(s, zeilen, knoepfe, extra) {
       vorbei = true; inst && inst.stopp && inst.stopp();
       const soll = belohnung(s, meister);
+      if (window.Klang) Klang.ereignis(s > 0 ? 'erfolg' : 'fehler');
       const b = s > 0 ? K.gutschrift(soll) : null;
       const lohn = b ? [`+${b.perlen} Perlen`, b.rp ? `+${b.rp} Reisepunkte` : (soll.rp ? 'Tagesgrenze für Reisepunkte erreicht' : null)].filter(Boolean).join(' · ') : null;
       overlay(s > 0 ? (meister ? 'Meisterstück!' : 'Geschafft') : 'Knapp daneben', [
@@ -206,6 +211,6 @@
   window.Zeitvertreib = {
     registrieren(sp) { spiele.push(sp); },
     sammlung, fabelbuch, pfad: id => pfad(spiele.find(s => s.id === id)),
-    starten: (id, n) => starten(spiele.find(s => s.id === id), n), _zufall: zufall, spiele, _laufend: () => laufend
+    starten: (id, n) => starten(spiele.find(s => s.id === id), n), _zufall: zufall, spiele, _laufend: () => laufend, _anhalten: anhalten
   };
 })();
