@@ -7,7 +7,7 @@
    Regel beim Abgleich: Es gilt der zuletzt geänderte Stand. Haben sich seit dem letzten Abgleich beide Seiten geändert, wird gefragt. */
 (function () {
   'use strict';
-  const GOOGLE_CLIENT_ID = ''; // z. B. '1234567890-abc123.apps.googleusercontent.com'
+  const GOOGLE_CLIENT_ID = '139908957964-rqs745e4decp1bn578blkm16qvf9j6b2.apps.googleusercontent.com'; // z. B. '1234567890-abc123.apps.googleusercontent.com'
   const SCOPE = 'https://www.googleapis.com/auth/drive.appdata';
   const DATEI = 'spielstand.json';
   const META = 'geschichten-spiel.sync.v1'; // { an, letzter (Zeitpunkt), stand (geaendert beim letzten Abgleich), dateiId }
