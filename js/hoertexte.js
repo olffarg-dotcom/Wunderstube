@@ -902,6 +902,903 @@ window.HOERTEXTE = {
 }
 ]
 },
+"k12_l01": {
+"szene": "Am zweiundzwanzigsten März um sechs Uhr früh begann die Rückfahrt. Zwölf Grad unter Null. Das Kreuz des Südens strahlte am Himmel, und das Meer begann zu gefrieren. Der Nautilus tauchte und fuhr nach Norden, unter die Eisdecke. Um drei Uhr nachts schleuderte ein heftiger Stoß Arronax aus dem Bett. Im Salon waren die Möbel umgestürzt. Die Bilder an der rechten Wand lagen flach an, die an der linken standen unten einen Fuß ab. Der Nautilus lag auf der Seite, und er rührte sich nicht. Dreihundertsechzig Meter tief. Nach zwanzig Minuten kam Nemo. Arronax fragte: „Ein Zwischenfall, Kapitän?“ Nemo antwortete: „Nein. Diesmal ein Unfall.“",
+"szeneTeile": [
+{
+"s": "Erzähler",
+"t": "Am zweiundzwanzigsten März um sechs Uhr früh begann die Rückfahrt. Zwölf Grad unter Null. Das Kreuz des Südens strahlte am Himmel, und das Meer begann zu gefrieren. Der Nautilus tauchte und fuhr nach Norden, unter die Eisdecke. Um drei Uhr nachts schleuderte ein heftiger Stoß Arronax aus dem Bett. Im Salon waren die Möbel umgestürzt. Die Bilder an der rechten Wand lagen flach an, die an der linken standen unten einen Fuß ab. Der Nautilus lag auf der Seite, und er rührte sich nicht. Dreihundertsechzig Meter tief. Nach zwanzig Minuten kam Nemo. Arronax fragte:"
+},
+{
+"s": "Arronax",
+"t": "Ein Zwischenfall, Kapitän?"
+},
+{
+"s": "Erzähler",
+"t": "Nemo antwortete:"
+},
+{
+"s": "Nemo",
+"t": "Nein. Diesmal ein Unfall.",
+"stil": "ernst"
+}
+],
+"aufloesung": "Ein ganzer Eisberg hatte sich umgedreht, erklärte Nemo. Wärmeres Wasser hatte ihn unten ausgehöhlt, sein Schwerpunkt hatte sich verschoben. Beim Umstürzen war er auf den Nautilus gefallen, dann darunter geglitten und hatte ihn emporgehoben. Nun lag das Schiff auf der Seite fest. Nemo sagte: „Eine Laune der Natur, nicht die Unerfahrenheit der Menschen. Menschlichen Gesetzen kann man trotzen, Naturgesetzen nicht.“ Die Pumpen leerten die Behälter. Doch der Eisblock stieg mit. Dann eine leichte Bewegung, und der Boden wurde wieder waagrecht. Arronax atmete auf: „Endlich aufrecht!“ Nemo ließ den Aufstieg anhalten, bevor der Nautilus gegen die Eisdecke stieß.",
+"aufloesungTeile": [
+{
+"s": "Erzähler",
+"t": "Ein ganzer Eisberg hatte sich umgedreht, erklärte Nemo. Wärmeres Wasser hatte ihn unten ausgehöhlt, sein Schwerpunkt hatte sich verschoben. Beim Umstürzen war er auf den Nautilus gefallen, dann darunter geglitten und hatte ihn emporgehoben. Nun lag das Schiff auf der Seite fest. Nemo sagte:"
+},
+{
+"s": "Nemo",
+"t": "Eine Laune der Natur, nicht die Unerfahrenheit der Menschen. Menschlichen Gesetzen kann man trotzen, Naturgesetzen nicht."
+},
+{
+"s": "Erzähler",
+"t": "Die Pumpen leerten die Behälter. Doch der Eisblock stieg mit. Dann eine leichte Bewegung, und der Boden wurde wieder waagrecht. Arronax atmete auf:"
+},
+{
+"s": "Arronax",
+"t": "Endlich aufrecht!"
+},
+{
+"s": "Erzähler",
+"t": "Nemo ließ den Aufstieg anhalten, bevor der Nautilus gegen die Eisdecke stieß."
+}
+]
+},
+"k12_l02": {
+"szene": "Die Fenster öffneten sich. Der Nautilus schwamm frei. Doch zehn Meter zu beiden Seiten ragte eine glänzende Wand aus Eis. Darüber die Eisdecke, wie die Decke eines Saales. Darunter der umgestürzte Berg. Das Licht der Leuchte brach sich im Eis wie in einer Mine voller Edelsteine, Saphir und Smaragd. Conseil rief: „Wie herrlich!“ Ned gab zu: „Prachtvoll. Ich bin entrüstet, dass ich nicht nein sagen kann.“ Dann nahm der Nautilus Fahrt auf. Die Eiswände blitzten vorüber wie lauter Blitze, und Conseil hielt sich die Augen zu.",
+"szeneTeile": [
+{
+"s": "Erzähler",
+"t": "Die Fenster öffneten sich. Der Nautilus schwamm frei. Doch zehn Meter zu beiden Seiten ragte eine glänzende Wand aus Eis. Darüber die Eisdecke, wie die Decke eines Saales. Darunter der umgestürzte Berg. Das Licht der Leuchte brach sich im Eis wie in einer Mine voller Edelsteine, Saphir und Smaragd. Conseil rief:"
+},
+{
+"s": "Conseil",
+"t": "Wie herrlich!",
+"stil": "staunend"
+},
+{
+"s": "Erzähler",
+"t": "Ned gab zu:"
+},
+{
+"s": "Ned",
+"t": "Prachtvoll. Ich bin entrüstet, dass ich nicht nein sagen kann.",
+"stil": "widerwillig"
+},
+{
+"s": "Erzähler",
+"t": "Dann nahm der Nautilus Fahrt auf. Die Eiswände blitzten vorüber wie lauter Blitze, und Conseil hielt sich die Augen zu."
+}
+],
+"aufloesung": "Um fünf Uhr stieß der Bug an. Nach Norden gab es keinen Ausgang. Der Nautilus fuhr rückwärts nach Süden. Arronax nahm mechanisch ein Buch zur Hand. Es war sein eigenes Werk über die Tiefen des Meeres. Er bat die Freunde: „Bleiben wir beisammen.“ Um acht Uhr fünfundzwanzig ein Stoß am Heck. Arronax fragte: „Der Weg ist auch im Süden versperrt?“ Nemo antwortete: „Ja. Der Eisberg hat jeden Ausweg abgeschnitten.“",
+"aufloesungTeile": [
+{
+"s": "Erzähler",
+"t": "Um fünf Uhr stieß der Bug an. Nach Norden gab es keinen Ausgang. Der Nautilus fuhr rückwärts nach Süden. Arronax nahm mechanisch ein Buch zur Hand. Es war sein eigenes Werk über die Tiefen des Meeres. Er bat die Freunde:"
+},
+{
+"s": "Arronax",
+"t": "Bleiben wir beisammen.",
+"stil": "leise"
+},
+{
+"s": "Erzähler",
+"t": "Um acht Uhr fünfundzwanzig ein Stoß am Heck. Arronax fragte:"
+},
+{
+"s": "Arronax",
+"t": "Der Weg ist auch im Süden versperrt?"
+},
+{
+"s": "Erzähler",
+"t": "Nemo antwortete:"
+},
+{
+"s": "Nemo",
+"t": "Ja. Der Eisberg hat jeden Ausweg abgeschnitten."
+}
+]
+},
+"k12_l03": {
+"szene": "Ned schlug mit der Faust auf den Tisch. Nemo kreuzte die Arme und sprach ruhig, wie ein Professor der Mathematik: „In unserer Lage gibt es zwei Arten zu sterben: das Erdrücken und das Ersticken.“ Die Luft in den Behältern reichte noch für zwei Tage. Seit sechsunddreißig Stunden war der Nautilus unter Wasser. Nemo ließ ihn auf den Eisboden sinken. Die Messungen zeigten: Die Wände links und rechts waren über fünfzehn Meter dick. Unter dem Nautilus waren es nur zehn. Dort musste man durch. Ned bot an: „Ich führe die Hacke so gut wie die Harpune.“",
+"szeneTeile": [
+{
+"s": "Erzähler",
+"t": "Ned schlug mit der Faust auf den Tisch. Nemo kreuzte die Arme und sprach ruhig, wie ein Professor der Mathematik:"
+},
+{
+"s": "Nemo",
+"t": "In unserer Lage gibt es zwei Arten zu sterben: das Erdrücken und das Ersticken.",
+"stil": "ruhig"
+},
+{
+"s": "Erzähler",
+"t": "Die Luft in den Behältern reichte noch für zwei Tage. Seit sechsunddreißig Stunden war der Nautilus unter Wasser. Nemo ließ ihn auf den Eisboden sinken. Die Messungen zeigten: Die Wände links und rechts waren über fünfzehn Meter dick. Unter dem Nautilus waren es nur zehn. Dort musste man durch. Ned bot an:"
+},
+{
+"s": "Ned",
+"t": "Ich führe die Hacke so gut wie die Harpune."
+}
+],
+"aufloesung": "Ein Dutzend Männer stand in Taucheranzügen auf dem Eis, unter ihnen Ned, an seinem Wuchs zu erkennen, und Nemo. Neben dem Nautilus steckten sie eine Grube ab, so groß wie der Rumpf. Die losgeschlagenen Blöcke waren leichter als Wasser und schwebten zur Decke empor. Nach zwölf Stunden war ein Meter geschafft. Arronax rechnete: „Fünf Nächte und vier Tage. Und wir haben nur für zwei Tage Luft.“ Ned fügte hinzu: „Und dann stecken wir immer noch unter der Eisdecke.“",
+"aufloesungTeile": [
+{
+"s": "Erzähler",
+"t": "Ein Dutzend Männer stand in Taucheranzügen auf dem Eis, unter ihnen Ned, an seinem Wuchs zu erkennen, und Nemo. Neben dem Nautilus steckten sie eine Grube ab, so groß wie der Rumpf. Die losgeschlagenen Blöcke waren leichter als Wasser und schwebten zur Decke empor. Nach zwölf Stunden war ein Meter geschafft. Arronax rechnete:"
+},
+{
+"s": "Arronax",
+"t": "Fünf Nächte und vier Tage. Und wir haben nur für zwei Tage Luft."
+},
+{
+"s": "Erzähler",
+"t": "Ned fügte hinzu:"
+},
+{
+"s": "Ned",
+"t": "Und dann stecken wir immer noch unter der Eisdecke.",
+"stil": "düster"
+}
+]
+},
+"k12_l04": {
+"szene": "Am Morgen merkte Arronax bei der Arbeit: Die Wände kamen näher. Das stille Wasser ringsum gefror. Beim fünften Meter war die linke Wand schon fast vier Meter herangerückt. Die Hacke fiel ihm aus der Hand. Nemo führte ihn in den Salon und sagte: „Wäre mein Nautilus stark genug, dann käme uns das Gefrieren zu Hilfe. Es würde das Eis sprengen, wie es Steine sprengt!“ Arronax antwortete: „Er würde platt wie ein Stück Blech.“ „Ich weiß.“ Übermorgen waren die Behälter leer. Da entfuhr es Nemo: „Siedendes Wasser!“",
+"szeneTeile": [
+{
+"s": "Erzähler",
+"t": "Am Morgen merkte Arronax bei der Arbeit: Die Wände kamen näher. Das stille Wasser ringsum gefror. Beim fünften Meter war die linke Wand schon fast vier Meter herangerückt. Die Hacke fiel ihm aus der Hand. Nemo führte ihn in den Salon und sagte:"
+},
+{
+"s": "Nemo",
+"t": "Wäre mein Nautilus stark genug, dann käme uns das Gefrieren zu Hilfe. Es würde das Eis sprengen, wie es Steine sprengt!"
+},
+{
+"s": "Erzähler",
+"t": "Arronax antwortete:"
+},
+{
+"s": "Arronax",
+"t": "Er würde platt wie ein Stück Blech."
+},
+{
+"s": "Nemo",
+"t": "Ich weiß."
+},
+{
+"s": "Erzähler",
+"t": "Übermorgen waren die Behälter leer. Da entfuhr es Nemo:"
+},
+{
+"s": "Nemo",
+"t": "Siedendes Wasser!",
+"stil": "plötzlich"
+}
+],
+"aufloesung": "In der Küche wurden die großen Kessel gefüllt. Die Hitze der Batterien brachte das Wasser in Minuten zum Kochen, und die Pumpen spritzten es siedend hinaus ins Eis. Draußen zeigte das Thermometer sieben Grad unter Null. Nach drei Stunden sechs. Zwei Stunden später vier. In der Nacht nur noch einen. Meerwasser gefriert erst bei zwei Grad unter Null. Nemo sagte: „Wir werden nicht erdrückt. Nur das Ersticken ist noch zu fürchten.“",
+"aufloesungTeile": [
+{
+"s": "Erzähler",
+"t": "In der Küche wurden die großen Kessel gefüllt. Die Hitze der Batterien brachte das Wasser in Minuten zum Kochen, und die Pumpen spritzten es siedend hinaus ins Eis. Draußen zeigte das Thermometer sieben Grad unter Null. Nach drei Stunden sechs. Zwei Stunden später vier. In der Nacht nur noch einen. Meerwasser gefriert erst bei zwei Grad unter Null. Nemo sagte:"
+},
+{
+"s": "Nemo",
+"t": "Wir werden nicht erdrückt. Nur das Ersticken ist noch zu fürchten."
+}
+]
+},
+"k12_l05": {
+"szene": "Am siebenundzwanzigsten März waren sechs Meter geschafft. Vier blieben, achtundvierzig Stunden Arbeit. Doch die Luft im Nautilus ließ sich nicht mehr erneuern. Am Nachmittag lag Arronax kraftlos da. Conseil wich nicht von seiner Seite und sagte: „Könnte ich doch aufhören zu atmen, um meinem Herrn mehr Luft zu lassen!“ Draußen bei der Arbeit konnte man wenigstens atmen. Doch niemand blieb länger als seine Zeit. Bei der Ablösung gab jeder dem Nächsten den Luftbehälter, der ihm das Leben schenkte. Nemo ging mit gutem Beispiel voran.",
+"szeneTeile": [
+{
+"s": "Erzähler",
+"t": "Am siebenundzwanzigsten März waren sechs Meter geschafft. Vier blieben, achtundvierzig Stunden Arbeit. Doch die Luft im Nautilus ließ sich nicht mehr erneuern. Am Nachmittag lag Arronax kraftlos da. Conseil wich nicht von seiner Seite und sagte:"
+},
+{
+"s": "Conseil",
+"t": "Könnte ich doch aufhören zu atmen, um meinem Herrn mehr Luft zu lassen!",
+"stil": "leise"
+},
+{
+"s": "Erzähler",
+"t": "Draußen bei der Arbeit konnte man wenigstens atmen. Doch niemand blieb länger als seine Zeit. Bei der Ablösung gab jeder dem Nächsten den Luftbehälter, der ihm das Leben schenkte. Nemo ging mit gutem Beispiel voran."
+}
+],
+"aufloesung": "Am Abend blieben nur noch zwei Meter. Aber die Behälter waren fast leer, und was übrig war, brauchten die Arbeiter. Die Luft an Bord wurde immer schwerer. Am sechsten Tag beschloss Nemo: Hacke und Schaufel waren zu langsam."
+},
+"k12_l06": {
+"szene": "Nemo blieb kaltblütig. Er dachte, und er handelte. Der Nautilus wurde leichter gemacht und hob sich vom Eis. Man zog ihn über die Grube. Dann füllten sich seine Behälter, und er senkte sich hinein. Alle Männer kamen an Bord, die doppelte Pforte schloss sich. Nemo sagte: „Ein letzter Wurf im Spiel um unsere Rettung.“ Er ließ die Hähne weit öffnen. Hundert Kubikmeter Wasser stürzten herein und machten den Nautilus um hunderttausend Kilo schwerer. Das Eis krachte und zerriss wie Papier.",
+"szeneTeile": [
+{
+"s": "Erzähler",
+"t": "Nemo blieb kaltblütig. Er dachte, und er handelte. Der Nautilus wurde leichter gemacht und hob sich vom Eis. Man zog ihn über die Grube. Dann füllten sich seine Behälter, und er senkte sich hinein. Alle Männer kamen an Bord, die doppelte Pforte schloss sich. Nemo sagte:"
+},
+{
+"s": "Nemo",
+"t": "Ein letzter Wurf im Spiel um unsere Rettung."
+},
+{
+"s": "Erzähler",
+"t": "Er ließ die Hähne weit öffnen. Hundert Kubikmeter Wasser stürzten herein und machten den Nautilus um hunderttausend Kilo schwerer. Das Eis krachte und zerriss wie Papier."
+}
+],
+"aufloesung": "Wie eine Kugel sank der Nautilus durch das zersprengte Eis. Die Pumpen bremsten den Fall, die Schraube trieb ihn mit voller Kraft nach Norden. Arronax lag auf dem Diwan der Bibliothek. Er hörte und sah nichts mehr. Da drangen ein paar Atemzüge Luft in seine Lungen. Ned und Conseil hatten in einem Apparat einen letzten Rest aufgespart. Sie gaben ihn ihm, statt selbst zu atmen. Er wollte ihn zurückschieben. Sie hielten seine Hände fest. Nur noch ein Eisfeld trennte sie von der Luft. Der Nautilus senkte das Heck und richtete den Bug nach oben. Wie ein Widder stieß er gegen das Eis, zog sich zurück, stieß wieder. Es war elf Uhr, am achtundzwanzigsten März. Mit einem letzten Stoß brach der Nautilus durch. Die Luke sprang auf, und reine Luft strömte in alle Räume."
+},
+"k13_l01": {
+"szene": "Wie Arronax auf die Plattform gekommen war, wusste er nicht. Vielleicht hatte Ned ihn hinaufgetragen. Er atmete. Die drei tranken die Seeluft in vollen Zügen. Conseil sagte: „Jetzt braucht mein Herr nicht mehr mit Angst zu atmen. Es ist genug da für jedermann!“ Arronax dankte den beiden. Ned wehrte ab: „Es war nur ein Rechenexempel. Ihr Dasein ist mehr wert als das unsrige.“ Arronax widersprach: „Nein, Ned. Über einen edlen und guten Menschen geht nichts, und das seid ihr!“ Wohin fuhr der Nautilus jetzt? Sie fuhren der Sonne zu, und hier stand die Sonne im Norden. Am einunddreißigsten März lag die Spitze Amerikas vor ihnen. Es ging durch den Atlantik nach Norden.",
+"szeneTeile": [
+{
+"s": "Erzähler",
+"t": "Wie Arronax auf die Plattform gekommen war, wusste er nicht. Vielleicht hatte Ned ihn hinaufgetragen. Er atmete. Die drei tranken die Seeluft in vollen Zügen. Conseil sagte:"
+},
+{
+"s": "Conseil",
+"t": "Jetzt braucht mein Herr nicht mehr mit Angst zu atmen. Es ist genug da für jedermann!",
+"stil": "glücklich"
+},
+{
+"s": "Erzähler",
+"t": "Arronax dankte den beiden. Ned wehrte ab:"
+},
+{
+"s": "Ned",
+"t": "Es war nur ein Rechenexempel. Ihr Dasein ist mehr wert als das unsrige."
+},
+{
+"s": "Erzähler",
+"t": "Arronax widersprach:"
+},
+{
+"s": "Arronax",
+"t": "Nein, Ned. Über einen edlen und guten Menschen geht nichts, und das seid ihr!",
+"stil": "bewegt"
+},
+{
+"s": "Erzähler",
+"t": "Wohin fuhr der Nautilus jetzt? Sie fuhren der Sonne zu, und hier stand die Sonne im Norden. Am einunddreißigsten März lag die Spitze Amerikas vor ihnen. Es ging durch den Atlantik nach Norden."
+}
+],
+"aufloesung": "Arronax sagte gerührt: „Wir sind auf ewig miteinander verbunden.“ Ned antwortete: „Ich werde das missbrauchen. Das Recht, Sie mitzunehmen, wenn ich diesen höllischen Nautilus verlasse.“ Nemo zeigte sich nicht mehr. Conseil meinte: „Dieser Kapitän ist ein ganzer Mann. Wir werden nicht bedauern, ihn gekannt zu haben.“ Ned fügte hinzu: „Besonders, wenn wir von ihm fort sind!“",
+"aufloesungTeile": [
+{
+"s": "Erzähler",
+"t": "Arronax sagte gerührt:"
+},
+{
+"s": "Arronax",
+"t": "Wir sind auf ewig miteinander verbunden."
+},
+{
+"s": "Erzähler",
+"t": "Ned antwortete:"
+},
+{
+"s": "Ned",
+"t": "Ich werde das missbrauchen. Das Recht, Sie mitzunehmen, wenn ich diesen höllischen Nautilus verlasse."
+},
+{
+"s": "Erzähler",
+"t": "Nemo zeigte sich nicht mehr. Conseil meinte:"
+},
+{
+"s": "Conseil",
+"t": "Dieser Kapitän ist ein ganzer Mann. Wir werden nicht bedauern, ihn gekannt zu haben."
+},
+{
+"s": "Erzähler",
+"t": "Ned fügte hinzu:"
+},
+{
+"s": "Ned",
+"t": "Besonders, wenn wir von ihm fort sind!"
+}
+]
+},
+"k13_l02": {
+"szene": "Am ersten April zeigte sich im Westen Feuerland. Ned glaubte, den Berg Sarmiento zu erkennen, und sagte: „Ist sein Gipfel von Dünsten frei, gibt es gutes Wetter. Ein natürliches Barometer, das mich nie getäuscht hat.“ Der Gipfel war klar. Durch die Fenster sah Arronax Riesentang, dreihundert Meter lang, zäh wie Taue. Dann ging es mit großer Schnelligkeit nach Norden. An den Falklandinseln vorbei, an Patagonien und Uruguay. Um Kap San Roque, die östlichste Spitze Südamerikas. Die bewohnten Küsten Brasiliens mied Nemo.",
+"szeneTeile": [
+{
+"s": "Erzähler",
+"t": "Am ersten April zeigte sich im Westen Feuerland. Ned glaubte, den Berg Sarmiento zu erkennen, und sagte:"
+},
+{
+"s": "Ned",
+"t": "Ist sein Gipfel von Dünsten frei, gibt es gutes Wetter. Ein natürliches Barometer, das mich nie getäuscht hat."
+},
+{
+"s": "Erzähler",
+"t": "Der Gipfel war klar. Durch die Fenster sah Arronax Riesentang, dreihundert Meter lang, zäh wie Taue. Dann ging es mit großer Schnelligkeit nach Norden. An den Falklandinseln vorbei, an Patagonien und Uruguay. Um Kap San Roque, die östlichste Spitze Südamerikas. Die bewohnten Küsten Brasiliens mied Nemo."
+}
+],
+"aufloesung": "Am elften April tauchte der Nautilus vor der Mündung des Amazonas auf. Das Meer war hier auf viele Meilen beinahe süß. Zwanzig Meilen westlich lag das französische Cayenne. Eine leichte Zuflucht. Doch Wind und Wellen waren zu stark für ein kleines Boot. Ned sah es selbst ein und sagte kein Wort."
+},
+"k13_l03": {
+"szene": "Am elften und zwölften April blieb der Nautilus an der Oberfläche, und das Netz brachte einen reichen Fang. Darunter ein ganz flacher, kreisrunder Rochen, oben weiß, unten rötlich mit blauen Flecken. Er zappelte und wollte mit einem Satz zurück ins Meer. Da stürzte sich Conseil auf ihn und packte ihn mit beiden Händen. Im nächsten Augenblick lag er am Boden, halb gelähmt, und rief: „Zu Hilfe, mein Herr!“ Arronax und Ned rieben ihn kräftig. Als er wieder zu sich kam, murmelte er schon seine Einordnung. Klasse der Knorpelfische, Ordnung, Unterordnung, Familie der Rochen, Gattung der Zitterfische.",
+"szeneTeile": [
+{
+"s": "Erzähler",
+"t": "Am elften und zwölften April blieb der Nautilus an der Oberfläche, und das Netz brachte einen reichen Fang. Darunter ein ganz flacher, kreisrunder Rochen, oben weiß, unten rötlich mit blauen Flecken. Er zappelte und wollte mit einem Satz zurück ins Meer. Da stürzte sich Conseil auf ihn und packte ihn mit beiden Händen. Im nächsten Augenblick lag er am Boden, halb gelähmt, und rief:"
+},
+{
+"s": "Conseil",
+"t": "Zu Hilfe, mein Herr!",
+"stil": "schwach"
+},
+{
+"s": "Erzähler",
+"t": "Arronax und Ned rieben ihn kräftig. Als er wieder zu sich kam, murmelte er schon seine Einordnung. Klasse der Knorpelfische, Ordnung, Unterordnung, Familie der Rochen, Gattung der Zitterfische."
+}
+],
+"aufloesung": "Arronax sagte: „Ein Zitterfisch hat dich in diesen jämmerlichen Zustand versetzt.“ Conseil schwor: „Ich werde mich an diesem Tier rächen.“ „Und wie?“ „Ich werde es aufessen.“ Das tat er noch am selben Abend, nur aus Rache. Das Tier war zäh wie Leder.",
+"aufloesungTeile": [
+{
+"s": "Erzähler",
+"t": "Arronax sagte:"
+},
+{
+"s": "Arronax",
+"t": "Ein Zitterfisch hat dich in diesen jämmerlichen Zustand versetzt."
+},
+{
+"s": "Erzähler",
+"t": "Conseil schwor:"
+},
+{
+"s": "Conseil",
+"t": "Ich werde mich an diesem Tier rächen.",
+"stil": "grimmig"
+},
+{
+"s": "Arronax",
+"t": "Und wie?"
+},
+{
+"s": "Conseil",
+"t": "Ich werde es aufessen."
+},
+{
+"s": "Erzähler",
+"t": "Das tat er noch am selben Abend, nur aus Rache. Das Tier war zäh wie Leder."
+}
+]
+},
+"k13_l04": {
+"szene": "Am zwölften April kam der Nautilus an der Mündung des Maroni vorbei. Dort lebten Seekühe, Manati, sechs bis sieben Meter lang und viertausend Kilo schwer. Schöne, friedliche, harmlose Tiere, verwandt mit dem Dugong. Arronax erklärte den Freunden, welche Aufgabe die Natur ihnen gegeben hatte. Sie weideten die Wiesen unter dem Meer ab. Doch die Menschen hatten diese nützlichen Tiere fast ausgerottet. Nun verfaulten die Pflanzen, verpesteten die Luft, und das gelbe Fieber verödete die herrlichen Küsten.",
+"aufloesung": "Und nach dem Gelehrten Toussenel, sagte Arronax, werde es noch schlimmer, wenn erst die Wale und Robben verschwunden seien: „Dann füllen sich die Meere mit Polypen, Quallen und Kalmaren, weil es die großen Mägen nicht mehr gibt, die das Meer abschäumen.“ Dann verließ der Nautilus den Amazonas.",
+"aufloesungTeile": [
+{
+"s": "Erzähler",
+"t": "Und nach dem Gelehrten Toussenel, sagte Arronax, werde es noch schlimmer, wenn erst die Wale und Robben verschwunden seien:"
+},
+{
+"s": "Arronax",
+"t": "Dann füllen sich die Meere mit Polypen, Quallen und Kalmaren, weil es die großen Mägen nicht mehr gibt, die das Meer abschäumen."
+},
+{
+"s": "Erzähler",
+"t": "Dann verließ der Nautilus den Amazonas."
+}
+]
+},
+"k13_l05": {
+"szene": "Nemo mied den Golf von Mexiko und die Antillen. Ned hatte dort auf eine Flucht gehofft. Seit sechs Monaten waren sie nun gefangen. Am zwanzigsten April ragten steile Felswände auf, voller schwarzer Löcher und Riesentang. Ned bemerkte ein Wimmeln im Tang. Arronax sagte: „Polypenhöhlen.“ Conseil rief: „Kraken!“ Ned spottete: „Niemand überzeugt mich, dass es solche Tiere gibt.“ Conseil sagte ernst: „Ich habe mit eigenen Augen gesehen, wie ein Polyp ein Schiff hinabzog.“ „Wo denn?“ „In St. Malo.“ „Im Hafen?“ „Nein, in einer Kirche. Auf einem Gemälde.“ Arronax lachte. Das Bild war eine Legende. Riesige Polypen gab es wohl, Fischer sahen manche von zwei Metern. Und achtzehnhunderteinundsechzig hatte Kommandant Bouguer mit seinem Schiff Alecton einen gewaltigen Kalmar gesehen.",
+"szeneTeile": [
+{
+"s": "Erzähler",
+"t": "Nemo mied den Golf von Mexiko und die Antillen. Ned hatte dort auf eine Flucht gehofft. Seit sechs Monaten waren sie nun gefangen. Am zwanzigsten April ragten steile Felswände auf, voller schwarzer Löcher und Riesentang. Ned bemerkte ein Wimmeln im Tang. Arronax sagte:"
+},
+{
+"s": "Arronax",
+"t": "Polypenhöhlen."
+},
+{
+"s": "Erzähler",
+"t": "Conseil rief:"
+},
+{
+"s": "Conseil",
+"t": "Kraken!"
+},
+{
+"s": "Erzähler",
+"t": "Ned spottete:"
+},
+{
+"s": "Ned",
+"t": "Niemand überzeugt mich, dass es solche Tiere gibt."
+},
+{
+"s": "Erzähler",
+"t": "Conseil sagte ernst:"
+},
+{
+"s": "Conseil",
+"t": "Ich habe mit eigenen Augen gesehen, wie ein Polyp ein Schiff hinabzog."
+},
+{
+"s": "Ned",
+"t": "Wo denn?"
+},
+{
+"s": "Conseil",
+"t": "In St. Malo."
+},
+{
+"s": "Ned",
+"t": "Im Hafen?"
+},
+{
+"s": "Conseil",
+"t": "Nein, in einer Kirche. Auf einem Gemälde."
+},
+{
+"s": "Erzähler",
+"t": "Arronax lachte. Das Bild war eine Legende. Riesige Polypen gab es wohl, Fischer sahen manche von zwei Metern. Und achtzehnhunderteinundsechzig hatte Kommandant Bouguer mit seinem Schiff Alecton einen gewaltigen Kalmar gesehen."
+}
+],
+"aufloesung": "Conseil stand am Fenster und fragte: „War er nicht etwa sechs Meter lang? Hatte er nicht acht Arme, die sich wie Schlangen bewegten? Große, vorstehende Augen? Ein Maul wie ein Papageienschnabel?“ Arronax bestätigte: „Gerade so.“ Conseil sagte ruhig: „Nun, wenn es meinem Herrn beliebt: Ist das da nicht der Kalmar Bouguer, so ist es doch sein Bruder.“ Ned stürzte ans Fenster.",
+"aufloesungTeile": [
+{
+"s": "Erzähler",
+"t": "Conseil stand am Fenster und fragte:"
+},
+{
+"s": "Conseil",
+"t": "War er nicht etwa sechs Meter lang? Hatte er nicht acht Arme, die sich wie Schlangen bewegten? Große, vorstehende Augen? Ein Maul wie ein Papageienschnabel?"
+},
+{
+"s": "Erzähler",
+"t": "Arronax bestätigte:"
+},
+{
+"s": "Arronax",
+"t": "Gerade so."
+},
+{
+"s": "Erzähler",
+"t": "Conseil sagte ruhig:"
+},
+{
+"s": "Conseil",
+"t": "Nun, wenn es meinem Herrn beliebt: Ist das da nicht der Kalmar Bouguer, so ist es doch sein Bruder.",
+"stil": "ruhig"
+},
+{
+"s": "Erzähler",
+"t": "Ned stürzte ans Fenster."
+}
+]
+},
+"k13_l06": {
+"szene": "Vor dem Fenster schwamm ein Kalmar von kolossaler Größe, acht Meter lang. Er kam rückwärts auf den Nautilus zu, mit starrem Blick aus riesigen graugrünen Augen. Acht Arme saßen an seinem Kopf, doppelt so lang wie sein Leib, mit zweihundert Saugnäpfen. Sein Maul war ein horniger Schnabel. Arronax überwand seinen Widerwillen, nahm einen Bleistift und zeichnete ihn ab. Bald zählte er sieben solcher Tiere. Sie begleiteten den Nautilus und kratzten mit ihren Schnäbeln am Rumpf.",
+"aufloesung": "Plötzlich stand der Nautilus still. Ein Kalmar hatte sich in der Schraube verfangen. Nemo kam mit dem Lieutenant, finster. Die Mannschaft stieg mit Beilen hinauf, Ned mit seiner Harpune. Eine Viertelstunde dauerte der Kampf auf der Plattform. Ein Matrose wurde fortgerissen. Er rief auf Französisch um Hilfe, und Arronax erkannte einen Landsmann. Niemand konnte ihn retten. Als Ned zu Boden geworfen wurde, war es Nemo, der ihn befreite. Nemo sagte: „Diese Revanche war ich mir schuldig.“ Ned verbeugte sich, ohne zu antworten. Dann stand Nemo allein an der Leuchte und blickte aufs Meer. Und Tränen liefen ihm über das Gesicht.",
+"aufloesungTeile": [
+{
+"s": "Erzähler",
+"t": "Plötzlich stand der Nautilus still. Ein Kalmar hatte sich in der Schraube verfangen. Nemo kam mit dem Lieutenant, finster. Die Mannschaft stieg mit Beilen hinauf, Ned mit seiner Harpune. Eine Viertelstunde dauerte der Kampf auf der Plattform. Ein Matrose wurde fortgerissen. Er rief auf Französisch um Hilfe, und Arronax erkannte einen Landsmann. Niemand konnte ihn retten. Als Ned zu Boden geworfen wurde, war es Nemo, der ihn befreite. Nemo sagte:"
+},
+{
+"s": "Nemo",
+"t": "Diese Revanche war ich mir schuldig."
+},
+{
+"s": "Erzähler",
+"t": "Ned verbeugte sich, ohne zu antworten. Dann stand Nemo allein an der Leuchte und blickte aufs Meer. Und Tränen liefen ihm über das Gesicht."
+}
+]
+},
+"k13_l07": {
+"szene": "Nemos Schmerz war unermesslich. Er hatte den zweiten Gefährten verloren. Zehn Tage trieb der Nautilus ziellos dahin. Erst am ersten Mai fuhr er entschlossen nach Norden, in den Golfstrom. Den größten Fluss im Meer, mit eigenen Ufern, eigener Wärme, eigenen Fischen. Er beginnt im Golf von Mexiko und zieht nach Norden bis Neufundland, dann teilt er sich. Ein Arm kehrt nach Europa zurück, der andere zieht hinauf bis Spitzbergen. Zu Mittag lud Arronax Conseil ein, die Hände ins Wasser zu tauchen. Neben dem Rumpf war es tiefblau wie Indigo, weiter draußen grün. Conseil spürte weder Wärme noch Kälte. Das Wasser war beinahe so warm wie Blut.",
+"aufloesung": "Arronax sagte: „Der Golfstrom ist ein großer Wärmeleiter. Er schmückt die Küsten Europas mit ewigem Grün.“ Am achten Mai waren sie vor Kap Hatteras. Die Küste war voller Dampfer. Doch Gewitter und Wasserhosen machten jede Flucht im Boot unmöglich. Ned hielt es kaum noch aus. Er sagte: „Bald sind wir vor Neuschottland, wo der Sankt Lorenz mündet, mein heimatlicher Fluss. Ich stürze mich lieber ins Meer! Fragen Sie den Kapitän. Heute noch.“",
+"aufloesungTeile": [
+{
+"s": "Erzähler",
+"t": "Arronax sagte:"
+},
+{
+"s": "Arronax",
+"t": "Der Golfstrom ist ein großer Wärmeleiter. Er schmückt die Küsten Europas mit ewigem Grün."
+},
+{
+"s": "Erzähler",
+"t": "Am achten Mai waren sie vor Kap Hatteras. Die Küste war voller Dampfer. Doch Gewitter und Wasserhosen machten jede Flucht im Boot unmöglich. Ned hielt es kaum noch aus. Er sagte:"
+},
+{
+"s": "Ned",
+"t": "Bald sind wir vor Neuschottland, wo der Sankt Lorenz mündet, mein heimatlicher Fluss. Ich stürze mich lieber ins Meer! Fragen Sie den Kapitän. Heute noch.",
+"stil": "verzweifelt"
+}
+]
+},
+"k13_l08": {
+"szene": "Arronax hörte Nemo in seinem Zimmer auf und ab gehen. Er klopfte. Keine Antwort. Er klopfte noch einmal und trat ein. Nemo saß über seinem Tisch und fuhr auf: „Sie hier! Was wollen Sie von mir? Gönnen Sie mir doch die Freiheit, allein zu sein, die ich Ihnen lasse.“ Arronax antwortete: „Ich habe mit Ihnen etwas zu reden, was sich nicht aufschieben lässt.“ Nemo zeigte ihm ein Manuskript, seine Studien über das Meer. Es sollte in einem Behälter, der nicht sinken konnte, ins Meer geworfen werden, von dem, der sie alle überleben würde. Arronax nannte das Mittel naiv und bot an, es aufzubewahren, wenn Nemo ihnen die Freiheit gäbe. Nemo sagte kalt: „Ich antworte Ihnen heute wie vor sieben Monaten: Wer in den Nautilus hineinkommt, darf ihn nicht wieder verlassen.“ Arronax erwiderte: „Überall bleibt dem Sklaven das Recht, sich seine Freiheit wieder zu verschaffen.“",
+"szeneTeile": [
+{
+"s": "Erzähler",
+"t": "Arronax hörte Nemo in seinem Zimmer auf und ab gehen. Er klopfte. Keine Antwort. Er klopfte noch einmal und trat ein. Nemo saß über seinem Tisch und fuhr auf:"
+},
+{
+"s": "Nemo",
+"t": "Sie hier! Was wollen Sie von mir? Gönnen Sie mir doch die Freiheit, allein zu sein, die ich Ihnen lasse.",
+"stil": "unwillig"
+},
+{
+"s": "Erzähler",
+"t": "Arronax antwortete:"
+},
+{
+"s": "Arronax",
+"t": "Ich habe mit Ihnen etwas zu reden, was sich nicht aufschieben lässt."
+},
+{
+"s": "Erzähler",
+"t": "Nemo zeigte ihm ein Manuskript, seine Studien über das Meer. Es sollte in einem Behälter, der nicht sinken konnte, ins Meer geworfen werden, von dem, der sie alle überleben würde. Arronax nannte das Mittel naiv und bot an, es aufzubewahren, wenn Nemo ihnen die Freiheit gäbe. Nemo sagte kalt:"
+},
+{
+"s": "Nemo",
+"t": "Ich antworte Ihnen heute wie vor sieben Monaten: Wer in den Nautilus hineinkommt, darf ihn nicht wieder verlassen.",
+"stil": "kalt"
+},
+{
+"s": "Erzähler",
+"t": "Arronax erwiderte:"
+},
+{
+"s": "Arronax",
+"t": "Überall bleibt dem Sklaven das Recht, sich seine Freiheit wieder zu verschaffen.",
+"stil": "fest"
+}
+],
+"aufloesung": "Nemo sagte: „Ned Land mag denken, planen, versuchen, was er will. Ich habe ihn nicht aufgesucht. Sie, Herr Arronax, können alles begreifen, selbst das Schweigen. Lassen Sie dieses erste Wort darüber auch das letzte sein.“ Von nun an war die Lage gespannt. Ned sagte: „Wir wissen jetzt, dass wir von diesem Mann nichts zu erwarten haben. Bei Long Island fliehen wir, trotz allem Unwetter.“",
+"aufloesungTeile": [
+{
+"s": "Erzähler",
+"t": "Nemo sagte:"
+},
+{
+"s": "Nemo",
+"t": "Ned Land mag denken, planen, versuchen, was er will. Ich habe ihn nicht aufgesucht. Sie, Herr Arronax, können alles begreifen, selbst das Schweigen. Lassen Sie dieses erste Wort darüber auch das letzte sein."
+},
+{
+"s": "Erzähler",
+"t": "Von nun an war die Lage gespannt. Ned sagte:"
+},
+{
+"s": "Ned",
+"t": "Wir wissen jetzt, dass wir von diesem Mann nichts zu erwarten haben. Bei Long Island fliehen wir, trotz allem Unwetter."
+}
+]
+},
+"k13_l09": {
+"szene": "Der Himmel wurde milchig weiß. Wolken türmten sich, das Barometer fiel. Am achtzehnten Mai, vor Long Island, wenige Meilen vor New York, brach das Unwetter los. Erst Wind, dann Sturm, dann Regen wie ein Bergstrom. Der Orkan warf sich mit fünfundvierzig Metern in der Sekunde über das Meer. Statt zu tauchen, blieb Nemo an der Oberfläche. Er band sich auf der Plattform fest. Arronax tat es ihm nach, um den Sturm zu bewundern und den Mann, der ihm trotzte.",
+"aufloesung": "Die Wogen stiegen fünfzehn Meter hoch. Bald lag der Nautilus auf der Seite, bald bäumte er sich auf wie ein Mast. In der Nacht kämpfte am Horizont ein großer Dampfer. Um zehn Uhr stand der Himmel in Flammen, und vom Sporn sprühten Funken. Nemo schien die Seele des Sturms einzuatmen. Fast schien es, als suche er einen Tod, der seiner würdig war. Erschöpft schob sich Arronax zur Luke und stieg hinab. Gegen Mitternacht tauchte der Nautilus. In fünfzehn Metern Tiefe war das Wasser noch aufgewühlt. Erst in fünfzig Metern herrschte Ruhe. Wer hätte gedacht, dass oben ein Orkan tobte?"
+},
+"k14_l01": {
+"szene": "Der Sturm hatte den Nautilus nach Osten geworfen. Jede Hoffnung auf New York oder den Sankt Lorenz war dahin. Ned zog sich zurück, so wie Nemo. Durch Nebel fuhr der Nautilus über einen Meeresgrund voller Wracks. Auf der Neufundlandbank wimmelte es von Kabeljau. Conseil staunte: „Ich dachte, sie wären platt wie Seezungen.“ Arronax lachte: „Platt sind sie beim Krämer. Im Wasser sind sie rund. Weißt du, wie viele Eier man in einem einzigen Weibchen gezählt hat?“ „Fünfhunderttausend.“ „Elf Millionen.“ Zweiundzwanzigmal so viele, wie Conseil geschätzt hatte.",
+"szeneTeile": [
+{
+"s": "Erzähler",
+"t": "Der Sturm hatte den Nautilus nach Osten geworfen. Jede Hoffnung auf New York oder den Sankt Lorenz war dahin. Ned zog sich zurück, so wie Nemo. Durch Nebel fuhr der Nautilus über einen Meeresgrund voller Wracks. Auf der Neufundlandbank wimmelte es von Kabeljau. Conseil staunte:"
+},
+{
+"s": "Conseil",
+"t": "Ich dachte, sie wären platt wie Seezungen."
+},
+{
+"s": "Erzähler",
+"t": "Arronax lachte:"
+},
+{
+"s": "Arronax",
+"t": "Platt sind sie beim Krämer. Im Wasser sind sie rund. Weißt du, wie viele Eier man in einem einzigen Weibchen gezählt hat?"
+},
+{
+"s": "Conseil",
+"t": "Fünfhunderttausend."
+},
+{
+"s": "Arronax",
+"t": "Elf Millionen."
+},
+{
+"s": "Erzähler",
+"t": "Zweiundzwanzigmal so viele, wie Conseil geschätzt hatte."
+}
+],
+"aufloesung": "Conseil meinte: „Wenn alle diese Eier ausschlüpften, wären vier Kabeljauweibchen genug, um England, Amerika und Norwegen zu versorgen.“ Am siebzehnten Mai sah Arronax auf dem Meeresgrund das Kabel über den Atlantik. Am achtundzwanzigsten war Irland nur noch hundertfünfzig Kilometer entfernt. Arronax hoffte, der Nautilus werde in den Kanal einfahren, nach Frankreich. Doch er fuhr nach Süden und beschrieb Kreise, als suche er einen Ort. Nemo war düsterer als je. Am ersten Juni stand acht Meilen östlich ein großes Dampfschiff, ohne Flagge. Nemo maß mit dem Sextanten die Sonne und sagte nur ein Wort: „Hier!“",
+"aufloesungTeile": [
+{
+"s": "Erzähler",
+"t": "Conseil meinte:"
+},
+{
+"s": "Conseil",
+"t": "Wenn alle diese Eier ausschlüpften, wären vier Kabeljauweibchen genug, um England, Amerika und Norwegen zu versorgen."
+},
+{
+"s": "Erzähler",
+"t": "Am siebzehnten Mai sah Arronax auf dem Meeresgrund das Kabel über den Atlantik. Am achtundzwanzigsten war Irland nur noch hundertfünfzig Kilometer entfernt. Arronax hoffte, der Nautilus werde in den Kanal einfahren, nach Frankreich. Doch er fuhr nach Süden und beschrieb Kreise, als suche er einen Ort. Nemo war düsterer als je. Am ersten Juni stand acht Meilen östlich ein großes Dampfschiff, ohne Flagge. Nemo maß mit dem Sextanten die Sonne und sagte nur ein Wort:"
+},
+{
+"s": "Nemo",
+"t": "Hier!",
+"stil": "leise"
+}
+]
+},
+"k14_l02": {
+"szene": "Am siebzehnten Mai lag auf dem Grund, zweitausendachthundert Meter tief, eine lange Schlange. Conseil hielt sie für eine Riesenschlange. Es war das Kabel über den Atlantik, bedeckt mit Muscheln und einer steinigen Kruste, die es schützte. Arronax erzählte seine Geschichte. Das erste Kabel, achtzehnhundertsiebenundfünfzig gelegt, verstummte nach etwa vierhundert Telegrammen. Achtzehnhundertdreiundsechzig riss ein neues, mitten im Meer. Achtzehnhundertsechsundsechzig stach das Riesenschiff Great Eastern noch einmal in See, mit einem besseren Kabel. Unterwegs kam von Irland die Nachricht vom Waffenstillstand von Sadowa. Und am siebenundzwanzigsten Juli erreichte das Kabel Amerika.",
+"aufloesung": "Die erste Nachricht lautete: „Ehre sei Gott im Himmel, und Friede den gut gesinnten Menschen auf Erden!“ Hinter dem Werk stand der Mut der Amerikaner, und ein Mann, Cyrus Field, der sein ganzes Vermögen einsetzte. Der elektrische Funke lief in einem Drittel einer Sekunde von Amerika nach Europa. Und das Kabel, sagte Arronax, hält wohl ewig. Seine Hülle aus Guttapercha wird im Meerwasser sogar besser.",
+"aufloesungTeile": [
+{
+"s": "Erzähler",
+"t": "Die erste Nachricht lautete:"
+},
+{
+"s": "Arronax",
+"t": "Ehre sei Gott im Himmel, und Friede den gut gesinnten Menschen auf Erden!",
+"stil": "feierlich"
+},
+{
+"s": "Erzähler",
+"t": "Hinter dem Werk stand der Mut der Amerikaner, und ein Mann, Cyrus Field, der sein ganzes Vermögen einsetzte. Der elektrische Funke lief in einem Drittel einer Sekunde von Amerika nach Europa. Und das Kabel, sagte Arronax, hält wohl ewig. Seine Hülle aus Guttapercha wird im Meerwasser sogar besser."
+}
+]
+},
+"k14_l03": {
+"szene": "Der Nautilus sank senkrecht hinab, achthundert Meter tief, und ruhte auf dem Grund. Die Fenster öffneten sich. Links lag unter einer Decke weißer Muscheln, wie unter Schnee, eine große Masse. Ein Schiff ohne Masten, längst versunken. Neben Arronax sprach Nemo, langsam. Das Schiff war siebzehnhundertzweiundsechzig gebaut worden und hatte vierundsiebzig Kanonen getragen. Es hatte gegen die Engländer gekämpft, in der Karibik und vor Amerika. Siebzehnhundertvierundneunzig gab ihm die Republik einen neuen Namen und schickte es aus, um Getreideschiffe aus Amerika zu geleiten. Nemo sagte: „Heute ist der erste Juni achtzehnhundertachtundsechzig.“",
+"szeneTeile": [
+{
+"s": "Erzähler",
+"t": "Der Nautilus sank senkrecht hinab, achthundert Meter tief, und ruhte auf dem Grund. Die Fenster öffneten sich. Links lag unter einer Decke weißer Muscheln, wie unter Schnee, eine große Masse. Ein Schiff ohne Masten, längst versunken. Neben Arronax sprach Nemo, langsam. Das Schiff war siebzehnhundertzweiundsechzig gebaut worden und hatte vierundsiebzig Kanonen getragen. Es hatte gegen die Engländer gekämpft, in der Karibik und vor Amerika. Siebzehnhundertvierundneunzig gab ihm die Republik einen neuen Namen und schickte es aus, um Getreideschiffe aus Amerika zu geleiten. Nemo sagte:"
+},
+{
+"s": "Nemo",
+"t": "Heute ist der erste Juni achtzehnhundertachtundsechzig.",
+"stil": "langsam"
+}
+],
+"aufloesung": "Nemo fuhr fort: „Heute sind es gerade vierundsiebzig Jahre, dass an dieser Stelle dieses Schiff nach heldenhaftem Kampf, seine drei Masten verloren, mit seinen dreihundertsechsundfünfzig Mann lieber sank, als sich zu ergeben, mit der Flagge oben und dem Ruf: Es lebe die Republik!“ Arronax rief: „Der Vengeur!“ Nemo murmelte, mit gekreuzten Armen: „Ja, der Vengeur. Ein schöner Name.“ Vengeur heißt: der Rächer. Und Arronax begriff. Es war nicht gewöhnlicher Menschenhass, der Nemo von der Welt fernhielt. Es war ein ungeheurer Hass, den die Zeit nicht hatte abschwächen können.",
+"aufloesungTeile": [
+{
+"s": "Erzähler",
+"t": "Nemo fuhr fort:"
+},
+{
+"s": "Nemo",
+"t": "Heute sind es gerade vierundsiebzig Jahre, dass an dieser Stelle dieses Schiff nach heldenhaftem Kampf, seine drei Masten verloren, mit seinen dreihundertsechsundfünfzig Mann lieber sank, als sich zu ergeben, mit der Flagge oben und dem Ruf: Es lebe die Republik!"
+},
+{
+"s": "Erzähler",
+"t": "Arronax rief:"
+},
+{
+"s": "Arronax",
+"t": "Der Vengeur!"
+},
+{
+"s": "Erzähler",
+"t": "Nemo murmelte, mit gekreuzten Armen:"
+},
+{
+"s": "Nemo",
+"t": "Ja, der Vengeur. Ein schöner Name.",
+"stil": "leise"
+},
+{
+"s": "Erzähler",
+"t": "Vengeur heißt: der Rächer. Und Arronax begriff. Es war nicht gewöhnlicher Menschenhass, der Nemo von der Welt fernhielt. Es war ein ungeheurer Hass, den die Zeit nicht hatte abschwächen können."
+}
+]
+},
+"k14_l04": {
+"szene": "Der Nautilus stieg auf. Ein dumpfer Knall. Ned sagte: „Ein Kanonenschuss.“ Das Dampfschiff kam näher. Ned erkannte einen langen Wimpel am Hauptmast. Ein Kriegsschiff, gepanzert, mit zwei Reihen Kanonen, einem Sporn am Bug und zwei rauchenden Schornsteinen. Welchem Land es gehörte, konnte er nicht sehen. Ned sagte: „Wenn es nur eine Meile entfernt fährt, stürze ich mich ins Meer.“ Conseil sagte: „Ich bugsiere meinen Herrn hinüber.“ Da stieg vorn am Kriegsschiff eine weiße Wolke auf, und etwas spritzte ins Meer. Ned rief: „Sie schießen auf uns!“ Arronax begriff. Man wusste längst, dass der Narwal ein Fahrzeug war. Nun jagte man es auf allen Meeren. Conseil sagte: „Sie haben den Narwal erkannt und schießen auf den Narwal.“",
+"szeneTeile": [
+{
+"s": "Erzähler",
+"t": "Der Nautilus stieg auf. Ein dumpfer Knall. Ned sagte:"
+},
+{
+"s": "Ned",
+"t": "Ein Kanonenschuss."
+},
+{
+"s": "Erzähler",
+"t": "Das Dampfschiff kam näher. Ned erkannte einen langen Wimpel am Hauptmast. Ein Kriegsschiff, gepanzert, mit zwei Reihen Kanonen, einem Sporn am Bug und zwei rauchenden Schornsteinen. Welchem Land es gehörte, konnte er nicht sehen. Ned sagte:"
+},
+{
+"s": "Ned",
+"t": "Wenn es nur eine Meile entfernt fährt, stürze ich mich ins Meer.",
+"stil": "entschlossen"
+},
+{
+"s": "Erzähler",
+"t": "Conseil sagte:"
+},
+{
+"s": "Conseil",
+"t": "Ich bugsiere meinen Herrn hinüber."
+},
+{
+"s": "Erzähler",
+"t": "Da stieg vorn am Kriegsschiff eine weiße Wolke auf, und etwas spritzte ins Meer. Ned rief:"
+},
+{
+"s": "Ned",
+"t": "Sie schießen auf uns!"
+},
+{
+"s": "Erzähler",
+"t": "Arronax begriff. Man wusste längst, dass der Narwal ein Fahrzeug war. Nun jagte man es auf allen Meeren. Conseil sagte:"
+},
+{
+"s": "Conseil",
+"t": "Sie haben den Narwal erkannt und schießen auf den Narwal."
+}
+],
+"aufloesung": "Kugeln fielen ringsum. Keine traf. Ned schwenkte sein Taschentuch, um Zeichen zu geben. Da riss ihn eine eiserne Hand zurück. Nemo, bleich vor innerem Kampf. Dann wandte er sich dem Kriegsschiff zu und rief: „Du weißt, wer ich bin, Schiff einer verfluchten Nation! Hier zeige ich dir meine Farbe!“ Und er entfaltete die schwarze Flagge vom Südpol.",
+"aufloesungTeile": [
+{
+"s": "Erzähler",
+"t": "Kugeln fielen ringsum. Keine traf. Ned schwenkte sein Taschentuch, um Zeichen zu geben. Da riss ihn eine eiserne Hand zurück. Nemo, bleich vor innerem Kampf. Dann wandte er sich dem Kriegsschiff zu und rief:"
+},
+{
+"s": "Nemo",
+"t": "Du weißt, wer ich bin, Schiff einer verfluchten Nation! Hier zeige ich dir meine Farbe!",
+"stil": "zornig"
+},
+{
+"s": "Erzähler",
+"t": "Und er entfaltete die schwarze Flagge vom Südpol."
+}
+]
+},
+"k14_l05": {
+"szene": "Eine Kugel prallte vom Rumpf ab. Nemo zuckte nur die Achseln. Fünfzehn seiner Männer umgaben ihn. Er befahl: „Gehen Sie hinab samt Ihren Genossen!“ Arronax fragte: „Wollen Sie denn dieses Schiff angreifen?“ „Ich werde es in den Grund bohren.“ „Tun Sie das nicht!“ Nemo antwortete: „Lassen Sie sich nicht einfallen, mein Richter zu sein. Der Zufall hat Sie sehen lassen, was Sie nicht sehen durften. Gehen Sie.“ Arronax fragte: „Was ist es für ein Schiff?“ Er bekam keine Antwort. Am Nachmittag sprach Nemo noch einmal, und seine Stimme bebte: „Ich bin im Recht, ich übe Gerechtigkeit! Ich bin unterdrückt, und hier ist der Unterdrücker! Durch ihn habe ich alles verloren: Vaterland, Frau, Kinder, Vater, Mutter. Schweigen Sie!“ Und Arronax schwieg.",
+"szeneTeile": [
+{
+"s": "Erzähler",
+"t": "Eine Kugel prallte vom Rumpf ab. Nemo zuckte nur die Achseln. Fünfzehn seiner Männer umgaben ihn. Er befahl:"
+},
+{
+"s": "Nemo",
+"t": "Gehen Sie hinab samt Ihren Genossen!",
+"stil": "hart"
+},
+{
+"s": "Erzähler",
+"t": "Arronax fragte:"
+},
+{
+"s": "Arronax",
+"t": "Wollen Sie denn dieses Schiff angreifen?",
+"stil": "erschrocken"
+},
+{
+"s": "Nemo",
+"t": "Ich werde es in den Grund bohren."
+},
+{
+"s": "Arronax",
+"t": "Tun Sie das nicht!",
+"stil": "flehend"
+},
+{
+"s": "Erzähler",
+"t": "Nemo antwortete:"
+},
+{
+"s": "Nemo",
+"t": "Lassen Sie sich nicht einfallen, mein Richter zu sein. Der Zufall hat Sie sehen lassen, was Sie nicht sehen durften. Gehen Sie."
+},
+{
+"s": "Erzähler",
+"t": "Arronax fragte:"
+},
+{
+"s": "Arronax",
+"t": "Was ist es für ein Schiff?"
+},
+{
+"s": "Erzähler",
+"t": "Er bekam keine Antwort. Am Nachmittag sprach Nemo noch einmal, und seine Stimme bebte:"
+},
+{
+"s": "Nemo",
+"t": "Ich bin im Recht, ich übe Gerechtigkeit! Ich bin unterdrückt, und hier ist der Unterdrücker! Durch ihn habe ich alles verloren: Vaterland, Frau, Kinder, Vater, Mutter. Schweigen Sie!",
+"stil": "bebend"
+},
+{
+"s": "Erzähler",
+"t": "Und Arronax schwieg."
+}
+],
+"aufloesung": "Arronax sagte zu den Freunden: „Wir wollen fliehen. Besser mit dem Schiff untergehen, als an einer Rache teilzuhaben, deren Gerechtigkeit man nicht ermessen kann.“ Doch die Luke schloss sich, und der Nautilus tauchte. Er traf das Kriegsschiff unter der Wasserlinie, wo es keinen Panzer hatte. Und das Schiff sank, mit seiner ganzen Mannschaft. Arronax stand starr vor Entsetzen. Nemo sah stumm zu. Dann ging er in sein Zimmer. Über den Bildnissen seiner Helden hing das Bild einer jungen Frau mit zwei kleinen Kindern. Nemo breitete die Arme nach ihnen aus, kniete nieder und schluchzte.",
+"aufloesungTeile": [
+{
+"s": "Erzähler",
+"t": "Arronax sagte zu den Freunden:"
+},
+{
+"s": "Arronax",
+"t": "Wir wollen fliehen. Besser mit dem Schiff untergehen, als an einer Rache teilzuhaben, deren Gerechtigkeit man nicht ermessen kann.",
+"stil": "leise"
+},
+{
+"s": "Erzähler",
+"t": "Doch die Luke schloss sich, und der Nautilus tauchte. Er traf das Kriegsschiff unter der Wasserlinie, wo es keinen Panzer hatte. Und das Schiff sank, mit seiner ganzen Mannschaft. Arronax stand starr vor Entsetzen. Nemo sah stumm zu. Dann ging er in sein Zimmer. Über den Bildnissen seiner Helden hing das Bild einer jungen Frau mit zwei kleinen Kindern. Nemo breitete die Arme nach ihnen aus, kniete nieder und schluchzte."
+}
+]
+},
+"k14_l06": {
+"szene": "Im Nautilus herrschten Dunkel und Schweigen. Arronax empfand ein Grauen, das er nicht überwinden konnte. Was immer Nemo von den Menschen erlitten hatte, so zu strafen, stand ihm nicht zu. Der Nautilus floh nach Norden, fünfundzwanzig Meilen in der Stunde, in den Nebel hinein. Die Uhren standen still, niemand trug mehr die Lage ein. Niemand von der Mannschaft ließ sich sehen. Eines Morgens beugte sich Ned über Arronax und flüsterte: „Wir wollen fliehen! Heute Nacht.“ Ned hatte im Nebel Land gesehen, zwanzig Meilen östlich. Den Tag über brachte er heimlich Lebensmittel und Wasser ins Boot. Um halb sieben sagte er: „Um zehn Uhr ist der Mond noch nicht auf. Kommen Sie zum Boot.“",
+"szeneTeile": [
+{
+"s": "Erzähler",
+"t": "Im Nautilus herrschten Dunkel und Schweigen. Arronax empfand ein Grauen, das er nicht überwinden konnte. Was immer Nemo von den Menschen erlitten hatte, so zu strafen, stand ihm nicht zu. Der Nautilus floh nach Norden, fünfundzwanzig Meilen in der Stunde, in den Nebel hinein. Die Uhren standen still, niemand trug mehr die Lage ein. Niemand von der Mannschaft ließ sich sehen. Eines Morgens beugte sich Ned über Arronax und flüsterte:"
+},
+{
+"s": "Ned",
+"t": "Wir wollen fliehen! Heute Nacht.",
+"stil": "flüsternd"
+},
+{
+"s": "Erzähler",
+"t": "Ned hatte im Nebel Land gesehen, zwanzig Meilen östlich. Den Tag über brachte er heimlich Lebensmittel und Wasser ins Boot. Um halb sieben sagte er:"
+},
+{
+"s": "Ned",
+"t": "Um zehn Uhr ist der Mond noch nicht auf. Kommen Sie zum Boot.",
+"stil": "leise"
+}
+],
+"aufloesung": "Arronax zog feste Kleidung an und steckte seine Notizen ein, wie Kostbarkeiten. Eine Stunde lang ging er durch den Salon und nahm Abschied von der Sammlung. Dann lag er auf dem Bett und sah sein ganzes Leben an Bord vor sich, von der Fregatte bis heute. Nemo erschien ihm übermenschlich groß. Da klang die Orgel. Eine traurige, klagende Melodie. Und Arronax erschrak. Nemo war im Salon. Und durch den Salon musste er hindurch."
+},
+"k14_l07": {
+"szene": "Zehn Uhr. Arronax öffnete behutsam seine Tür. Sie schien in den Angeln zu knarren. Er schlich durch die dunklen Gänge und blieb bei jedem Schritt stehen. Die Ecktür des Salons. Fünf Minuten über den Teppich, Schritt für Schritt. Die Orgel klang nur noch schwach. Nemo sah ihn nicht. Arronax war schon an der Tür zur Bibliothek. Da hielt ihn ein Seufzer fest.",
+"aufloesung": "Nemo stand auf und kam mit gekreuzten Armen auf ihn zu, schweigend, wie ein Gespenst. Er schluchzte. Und Arronax hörte die letzten Worte aus seinem Mund: „Allmächtiger Gott! Genug! Genug!“ War es Reue? Arronax eilte hinaus, die Treppe hinauf, den Gang entlang, und stieg durch die Öffnung ins Boot. Er flüsterte: „Fort! Fort!“",
+"aufloesungTeile": [
+{
+"s": "Erzähler",
+"t": "Nemo stand auf und kam mit gekreuzten Armen auf ihn zu, schweigend, wie ein Gespenst. Er schluchzte. Und Arronax hörte die letzten Worte aus seinem Mund:"
+},
+{
+"s": "Nemo",
+"t": "Allmächtiger Gott! Genug! Genug!",
+"stil": "gebrochen"
+},
+{
+"s": "Erzähler",
+"t": "War es Reue? Arronax eilte hinaus, die Treppe hinauf, den Gang entlang, und stieg durch die Öffnung ins Boot. Er flüsterte:"
+},
+{
+"s": "Arronax",
+"t": "Fort! Fort!",
+"stil": "flüsternd"
+}
+]
+},
+"k14_l08": {
+"szene": "Die Öffnung im Rumpf wurde geschlossen und zugeschraubt, dann die des Bootes. Ned begann, die Schrauben zu lösen, die das Boot noch am Nautilus hielten. Da drinnen Stimmen, lebhaftes Rufen. Hatte man die Flucht bemerkt? Ein Wort, zwanzigmal wiederholt: „Maelstrom! Maelstrom!“ Der Maelstrom. Der gefährlichste Strudel der Welt, vor der Küste Norwegens. Sein Sog reicht fünfzehn Kilometer weit. Ned wollte die Schrauben wieder festziehen. Zu spät. Mit einem Krachen wurde das Boot losgerissen und in den Strudel geschleudert.",
+"szeneTeile": [
+{
+"s": "Erzähler",
+"t": "Die Öffnung im Rumpf wurde geschlossen und zugeschraubt, dann die des Bootes. Ned begann, die Schrauben zu lösen, die das Boot noch am Nautilus hielten. Da drinnen Stimmen, lebhaftes Rufen. Hatte man die Flucht bemerkt? Ein Wort, zwanzigmal wiederholt:"
+},
+{
+"s": "Neben",
+"t": "Maelstrom! Maelstrom!",
+"stil": "entsetzt"
+},
+{
+"s": "Erzähler",
+"t": "Der Maelstrom. Der gefährlichste Strudel der Welt, vor der Küste Norwegens. Sein Sog reicht fünfzehn Kilometer weit. Ned wollte die Schrauben wieder festziehen. Zu spät. Mit einem Krachen wurde das Boot losgerissen und in den Strudel geschleudert."
+}
+],
+"aufloesung": "Arronax’ Kopf schlug gegen einen Eisenrahmen, und er verlor die Besinnung. Als er erwachte, lag er in einer Fischerhütte auf den Lofoten. Ned und Conseil saßen gesund an seiner Seite. Sie umarmten sich. Wie das Boot dem Strudel entkam, weiß Arronax nicht. Hier schrieb er die Geschichte auf. Zehn Monate, zwanzigtausend Meilen unter dem Meer. Was ist aus dem Nautilus geworden? Arronax hofft, dass er dem Strudel widerstand. Dass der Hass in Nemo sich beruhigt hat. Und dass der Gelehrte in ihm die friedliche Erforschung des Meeres fortsetzt. Im Buch des Predigers heißt es: Wer hat je die Tiefen des Abgrunds zu erforschen vermocht? Zwei Männer auf der Erde können darauf antworten. Kapitän Nemo. Und Arronax."
+},
 "k02_l01": {
 "szene": "Der Stoß riss Arronax zwanzig Fuß tief hinab. Er war ein guter Schwimmer. Zwei kräftige Stöße mit den Fersen, und er war wieder oben. Ringsum war tiefe Nacht. Im Osten verschwand eine schwarze Masse, ihre Lichter erloschen in der Ferne. Die Fregatte. Er rief: „Hilfe! Hilfe!“ Er schwamm ihr nach. Doch die nassen Kleider klebten wie Blei an seinem Körper. Er sank. Da packte ihn eine kräftige Hand und zog ihn empor. Und eine vertraute Stimme sagte ihm ins Ohr: „Wenn mein Herr die große Güte haben will, sich auf meine Schultern zu stützen, wird er viel bequemer schwimmen.“ Es war Conseil. Er war nicht über Bord geschleudert worden. Er war seinem Herrn nachgesprungen. Viel erwartete er von der Fregatte nicht. Am Steuer hatte er rufen hören, Schraube und Steuer seien zerbrochen. Mit seinem Messer schnitt Conseil die Kleider seines Herrn auf, und Arronax erwies ihm denselben Dienst. Es war gegen elf Uhr abends. Acht Stunden bis Sonnenaufgang. Arronax fasste einen Plan. Einer sollte still auf dem Rücken liegen, die Hände gekreuzt, die Beine gestreckt. Der andere schwamm und schleppte ihn. Alle zehn Minuten wollten sie wechseln. So mussten sie es bis zum Morgen aushalten.",
 "szeneTeile": [
