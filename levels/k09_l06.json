@@ -1,0 +1,128 @@
+{
+ "id": "k09_l06",
+ "kapitel": 9,
+ "kapitelTitel": "Griechenland, Mittelmeer, Vigo",
+ "level": 6,
+ "titel": "Diesen Abend um neun",
+ "buch": "Bd. 2, Kap. 8 (erster Teil)",
+ "bild": "bilder/kap09/k09_06_diesen-abend-um-neun.svg",
+ "szene": "Vor Kap St. Vincent geht hohe See. In Arronax' Zimmer setzt sich Ned und schweigt lange. Dann: „Diesen Abend soll's sein. Um neun Uhr. Wir sind nur einige Meilen von der spanischen Küste, die Nacht ist dunkel, der Wind günstig. Ich habe Ihr Wort.“ Conseil und er warten an der Mittelleiter, Arronax in der Bibliothek auf ein Zeichen. Ruder, Mast und Segel liegen schon im Boot. Den ganzen Tag schwankt Arronax zwischen Freiheit und Bedauern. Kurz vor acht schleicht er ein letztes Mal durch den Salon. Nemos Tür steht halb offen, das Zimmer ist leer. An den Wänden hängen Bildnisse großer Männer, die er früher übersehen hat.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "abfolge",
+   "aufgabe": "Die Bildnisse in Nemos Zimmer: Merke dir die Namen in ihrer Reihenfolge.",
+   "wort": "Namen",
+   "bewegungen": [
+    "Kosciuszko",
+    "Botzaris",
+    "O’Connell",
+    "Washington",
+    "Manin",
+    "Lincoln",
+    "John Brown"
+   ],
+   "runden": [
+    3,
+    5,
+    7
+   ],
+   "anzeigeMs": 1100,
+   "tipps": [
+    "† Kosciuszko, Botzaris, O’Connell, Washington, Manin, Lincoln, John Brown."
+   ],
+   "notiz": "Die Bildnisse (Bd. 2, Kap. 8): In Nemos Zimmer hängen Kupferstiche: Kosciuszko, Botzaris, O’Connell, Washington, Manin, Lincoln und John Brown.\n\nDer Abend: Zweimal sieht Arronax nach dem Kompass; die Richtung bleibt nördlich. Um sieben Uhr steht er vom Essen auf. Er geht durch den Salon und findet Nemos Zimmer leer, mit den Bildnissen. Es schlägt acht Uhr; er stürzt hinaus. Er zieht Seestiefel, Ottermütze und den mit Robbenfell gefütterten Byssusrock an. Kurz vor neun stellt er sich in der dunklen Bibliothek an die Tür zur Mittelstiege. Die Schraube wird schwächer und steht still; ein leichter Stoß: Der Nautilus liegt auf dem Meeresgrund. Ein Zeichen von Ned kommt nicht."
+  },
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Der Abend der Flucht: Ordne, was geschieht. Eine Karte geschieht nicht.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    },
+    {
+     "id": "g7",
+     "label": "Schluss"
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Zweimal prüft Arronax den Kompass: immer nördlich."
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Um sieben steht er vom Essen auf."
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Im leeren Zimmer Nemos sieht er die Bildnisse."
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Acht Uhr schlägt es, er stürzt hinaus."
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Seestiefel, Ottermütze, Byssusrock mit Robbenfell."
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "In der dunklen Bibliothek wartet er auf das Zeichen."
+    },
+    {
+     "id": "k7",
+     "platz": "g7",
+     "text": "Die Schraube steht still, ein leichter Stoß: Der Nautilus liegt auf dem Grund."
+    },
+    {
+     "id": "s1",
+     "platz": null,
+     "text": "Ned gibt das Zeichen zur Flucht."
+    }
+   ],
+   "minZuege": 7,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Nach der Uhrzeit: Kompass, sieben Uhr, Bildnisse, acht Uhr, Kleidung, Warten, Stillstand. Ein Zeichen kommt nie."
+   ]
+  }
+ ],
+ "aufloesung": "Kein Zeichen kommt. Stattdessen öffnet sich die Tür des Salons, und Nemo tritt ein. „Ah, Herr Professor, ich suchte Sie. Kennen Sie die Geschichte Spaniens?“ – „Sehr wenig.“ – „Das sind rechte Gelehrte, die nichts wissen. Setzen Sie sich, ich will Ihnen eine merkwürdige Geschichte erzählen. Sie wird auf eine Frage antworten, die Sie wohl noch nicht lösen konnten.“ Was verbindet diese Bildnisse mit Nemo, denkt Arronax? Ist er ein Kämpfer für unterdrückte Völker?",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 12,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Die Bildnisse",
+  "text": "In Nemos Zimmer hängen Kupferstiche von Männern, deren Leben der Hingabe an eine große menschliche Idee galt: Kosciuszko, Botzaris, O'Connell, Washington, Manin, Lincoln und John Brown, der für die Befreiung der Sklaven starb."
+ }
+}

@@ -7709,5 +7709,881 @@ window.LEVELS = [
    "text": "Nemos Name für eine natürliche Durchfahrt unter dem Isthmus von Suez, von unterhalb Suez bis zum Golf von Pelusium, in fünfzig Metern Tiefe im festen Fels. Sachinfo†: Einen solchen Tunnel gibt es in Wirklichkeit nicht; er ist Vernes Erfindung."
   },
   "datei": "k08_l07.json"
+ },
+ {
+  "id": "k09_l01",
+  "kapitel": 9,
+  "kapitelTitel": "Griechenland, Mittelmeer, Vigo",
+  "level": 1,
+  "titel": "Neds Plan",
+  "buch": "Bd. 2, Kap. 6 (erster Teil)",
+  "bild": "bilder/kap09/k09_01_neds-plan.svg",
+  "szene": "Am 12. Februar taucht der Nautilus bei Tagesanbruch auf; drei Meilen südlich liegt Pelusium. „Das glaub' ich nicht“, sagt Ned. Doch mit seinen scharfen Augen erkennt er die Dämme von Port Said. „Ihr Kapitän ist ein Mann, wie es keinen mehr gibt. Wir sind im Mittelmeer. So wollen wir von unseren Angelegenheiten plaudern, aber so, dass niemand uns hört.“ Die drei setzen sich neben die Leuchte. „Wir sind in Europa“, sagt Ned, „und ich verlange, den Nautilus zu verlassen.“ Arronax will den Gefährten nicht im Weg stehen, und doch fällt es ihm schwer: Nirgends könnte er seine Meeresstudien so fortsetzen. „Würden Sie die Freiheit annehmen, wenn Nemo sie Ihnen heute anböte?“ – „Ich weiß nicht.“ Conseil hat keine Meinung: Er denkt wie sein Herr.",
+  "sternzeit": 35,
+  "schritte": [
+   {
+    "mechanik": "sortieren-a",
+    "aufgabe": "Neds Plan: Wann schwimmen, wann das Boot? Wische jede Bedingung – oder tippe das Fach an.",
+    "tempo": 2,
+    "faecher": [
+     {
+      "id": "schwimmen",
+      "name": "Schwimmen",
+      "symbol": "🏊",
+      "richtung": "links"
+     },
+     {
+      "id": "boot",
+      "name": "Mit dem Boot",
+      "symbol": "⛵",
+      "richtung": "rechts"
+     }
+    ],
+    "karten": [
+     {
+      "text": "Das Ufer ist nahe genug",
+      "fach": "schwimmen"
+     },
+     {
+      "text": "Der Nautilus fährt an der Oberfläche",
+      "fach": "schwimmen"
+     },
+     {
+      "text": "Das Ufer ist zu fern",
+      "fach": "boot"
+     },
+     {
+      "text": "Der Nautilus fährt unter Wasser",
+      "fach": "boot"
+     },
+     {
+      "text": "Ned kann das Boot führen",
+      "fach": "boot"
+     },
+     {
+      "text": "Die Zapfen lösen, ohne dass der Steuermann es merkt",
+      "fach": "boot"
+     }
+    ],
+    "tipps": [
+     "† Nah und oben: schwimmen. Fern oder unten: das Boot."
+    ],
+    "notiz": "Neds Plan (Bd. 2, Kap. 6): Eine günstige Gelegenheit wäre eine dunkle Nacht nahe einer europäischen Küste. Schwimmen will Ned, wenn sie einem Ufer nahe genug sind und der Nautilus an der Oberfläche fährt. Sind sie zu fern oder fährt der Nautilus unter Wasser, will er das Boot nehmen; er versteht es zu führen. Sie würden sich hineinschleichen, die Zapfen lösen und auftauchen, ohne dass der Steuermann vorne es bemerkt."
+   }
+  ],
+  "aufloesung": "„Auf den guten Willen des Kapitäns darf man nicht rechnen“, gibt Arronax zu. „Die Klugheit rät, die erste Gelegenheit zu nutzen. Nur muss sie ernsthaft sein: Unser erster Versuch muss glücken.“ Eine günstige Gelegenheit, sagt Ned, wäre eine dunkle Nacht nahe einer europäischen Küste. „Ich denke“, sagt Arronax, „ich sage nicht hoffe, dass sich diese Gelegenheit nicht ergeben wird.“ Und so ist es: Der Nautilus bleibt meist tief und weit vom Land.",
+  "belohnung": {
+   "ep": 120,
+   "perlen": 12,
+   "hinweis": "† Platzhalter"
+  },
+  "logbuch": {
+   "titel": "Port Said",
+   "text": "Hafenstadt am Nordende des Suezkanals; Ned erkennt vom Meer aus ihre langen Dämme."
+  },
+  "datei": "k09_l01.json"
+ },
+ {
+  "id": "k09_l02",
+  "kapitel": 9,
+  "kapitelTitel": "Griechenland, Mittelmeer, Vigo",
+  "level": 2,
+  "titel": "Der Taucher Nicolas",
+  "buch": "Bd. 2, Kap. 6 (zweiter Teil)",
+  "bild": "bilder/kap09/k09_02_der-taucher-nicolas.svg",
+  "szene": "Am 14. Februar fährt der Nautilus Richtung Kreta. Die Insel war, als Arronax sich einschiffte, in vollem Aufstand gegen die türkische Herrschaft. Abends ist er mit Nemo allein im Salon. Nemo lässt die Läden öffnen und beobachtet aufmerksam das Wasser. Da erscheint mitten im Meer ein Mann mit einem Ledergurt um die Hüfte, kein Toter, sondern ein lebendiger Schwimmer. „Ein Schiffbrüchiger! Den müssen wir retten!“ Nemo antwortet nicht, sondern winkt dem Mann. Der winkt zurück und taucht auf. „Beunruhigen Sie sich nicht. Es ist der kühne Taucher Nicolas vom Kap Matapan, auf allen Kykladen bekannt.“",
+  "sternzeit": null,
+  "schritte": [
+   {
+    "mechanik": "sortieren-c",
+    "aufgabe": "Die Nacht vor Kreta: Ordne, was Arronax sieht und hört. Eine Karte geschieht nicht.",
+    "plaetze": [
+     {
+      "id": "g1",
+      "label": "1."
+     },
+     {
+      "id": "g2",
+      "label": "2."
+     },
+     {
+      "id": "g3",
+      "label": "3."
+     },
+     {
+      "id": "g4",
+      "label": "4."
+     },
+     {
+      "id": "g5",
+      "label": "5."
+     },
+     {
+      "id": "g6",
+      "label": "6."
+     },
+     {
+      "id": "g7",
+      "label": "Schluss"
+     }
+    ],
+    "karten": [
+     {
+      "id": "k1",
+      "platz": "g1",
+      "text": "Nicolas erscheint vor dem Fenster."
+     },
+     {
+      "id": "k2",
+      "platz": "g2",
+      "text": "Nemo winkt, der Taucher erwidert."
+     },
+     {
+      "id": "k3",
+      "platz": "g3",
+      "text": "Nemo füllt einen eisenbeschlagenen Koffer mit Goldstangen."
+     },
+     {
+      "id": "k4",
+      "platz": "g4",
+      "text": "Er schreibt eine Adresse in neugriechischer Schrift auf den Deckel."
+     },
+     {
+      "id": "k5",
+      "platz": "g5",
+      "text": "Vier Männer schieben den Koffer hinaus."
+     },
+     {
+      "id": "k6",
+      "platz": "g6",
+      "text": "Das Boot wird ins Meer gelassen."
+     },
+     {
+      "id": "k7",
+      "platz": "g7",
+      "text": "Zwei Stunden später wird es wieder heraufgezogen."
+     },
+     {
+      "id": "s1",
+      "platz": null,
+      "text": "Nemo erklärt Arronax, wohin das Gold geht."
+     }
+    ],
+    "minZuege": 7,
+    "zuglimitPuffer": 2,
+    "tipps": [
+     "† Erst der Taucher, dann das Gold, die Adresse, die Männer, das Boot hinab und wieder herauf. Erklären tut Nemo nichts."
+    ],
+    "notiz": "Die Nacht vor Kreta (Bd. 2, Kap. 6): Mitten im Wasser erscheint der Taucher Nicolas vom Kap Matapan. Nemo winkt ihm, der Taucher erwidert und taucht auf. Dann öffnet Nemo einen eisenbeschlagenen Koffer mit der Kupferplatte „Mobilis in mobili“ und füllt ihn mit Goldstangen: mehr als tausend Kilogramm Gold, fast fünf Millionen Franken. Er schreibt eine Adresse in neugriechischer Schrift auf den Deckel. Vier Männer schieben den Koffer mühsam aus dem Salon. Nemo erklärt nichts und wünscht gute Nacht. Später wird das Boot ins Meer gelassen und zwei Stunden danach wieder heraufgezogen."
+   },
+   {
+    "mechanik": "zahlenrad",
+    "ohneZeit": true,
+    "aufgabe": "Arronax schätzt den Inhalt des Koffers.",
+    "frage": "Tausend Kilogramm Gold, fast fünf Millionen Franken. Wie viele Franken sind das für ein Kilogramm?",
+    "vorText": "5 000 000 : 1000 =",
+    "nachText": "Franken",
+    "loesung": 5000,
+    "stellen": 4,
+    "tipps": [
+     "Streiche bei fünf Millionen drei Nullen."
+    ]
+   }
+  ],
+  "aufloesung": "„Und Sie sagten, Herr Professor?“ – „Ich habe nichts gesagt, Kapitän.“ – „Dann erlauben Sie mir, Ihnen gute Nacht zu wünschen.“ Arronax findet keinen Schlaf. Welche Verbindung besteht zwischen dem Taucher und dem Gold? Wohin gingen die Millionen? Am Morgen fragt Ned nur: „Aber woher bekommt er diese Millionen?“ Darauf weiß niemand eine Antwort.",
+  "belohnung": {
+   "ep": 120,
+   "perlen": 12,
+   "hinweis": "† Platzhalter"
+  },
+  "logbuch": {
+   "titel": "Mobilis in mobili",
+   "text": "Der Wahlspruch des Nautilus, auf einer Kupferplatte am Koffer: „Beweglich im Beweglichen“."
+  },
+  "datei": "k09_l02.json"
+ },
+ {
+  "id": "k09_l03",
+  "kapitel": 9,
+  "kapitelTitel": "Griechenland, Mittelmeer, Vigo",
+  "level": 3,
+  "titel": "Siedendes Wasser",
+  "buch": "Bd. 2, Kap. 6 (Schluss)",
+  "bild": "bilder/kap09/k09_03_siedendes-wasser.svg",
+  "szene": "Am nächsten Nachmittag wird es im Salon unerträglich heiß. Arronax muss sein Byssuskleid ablegen. Das Manometer zeigt sechzig Fuß Tiefe; ein Brand an Bord? Nemo tritt ans Thermometer: „Zweiundvierzig Grad. Die Hitze kommt von außen. Wir fahren in siedendem Wasser.“ Die Läden öffnen sich: Das Meer ist weiß, Schwefeldämpfe wirbeln, das Wasser sprudelt wie in einem Kessel. „Nächst der Insel Santorin“, sagt Nemo, „im Kanal zwischen Nea Kamenni und Palea Kamenni. In vulkanischen Gegenden ist nie etwas fertig.“",
+  "sternzeit": null,
+  "schritte": [
+   {
+    "mechanik": "sortieren-c",
+    "aufgabe": "Inseln aus Feuer: Lege jedes Ereignis bei Santorin auf seine Zeit.",
+    "plaetze": [
+     {
+      "id": "g1",
+      "label": "Jahr 19"
+     },
+     {
+      "id": "g2",
+      "label": "Jahr 69"
+     },
+     {
+      "id": "g3",
+      "label": "3. Februar 1866"
+     },
+     {
+      "id": "g4",
+      "label": "6. Februar 1866"
+     },
+     {
+      "id": "g5",
+      "label": "10. März 1866"
+     }
+    ],
+    "karten": [
+     {
+      "id": "k1",
+      "platz": "g1",
+      "text": "Die Insel Theia taucht auf."
+     },
+     {
+      "id": "k2",
+      "platz": "g2",
+      "text": "Theia erscheint wieder."
+     },
+     {
+      "id": "k3",
+      "platz": "g3",
+      "text": "Die Georgsinsel taucht aus den Schwefeldämpfen."
+     },
+     {
+      "id": "k4",
+      "platz": "g4",
+      "text": "Sie vereinigt sich mit Nea Kamenni."
+     },
+     {
+      "id": "k5",
+      "platz": "g5",
+      "text": "Das Inselchen Reka erscheint."
+     }
+    ],
+    "minZuege": 5,
+    "zuglimitPuffer": 2,
+    "tipps": [
+     "† Theia zweimal in alter Zeit; 1866 erst die Georgsinsel, drei Tage später ihre Vereinigung, im März Reka."
+    ],
+    "notiz": "Santorin (Bd. 2, Kap. 6): Im Jahr 19 unserer Zeitrechnung zeigte sich die neue Insel Theia; sie versank und erschien im Jahr 69 wieder. Am 3. Februar 1866 tauchte die Georgsinsel aus den Schwefeldämpfen auf und vereinigte sich am 6. Februar mit Nea Kamenni. Sieben Tage danach erschien das Inselchen Aphroessa. Am 10. März zeigte sich noch das kleinere Inselchen Reka."
+   },
+   {
+    "mechanik": "zahlenrad",
+    "ohneZeit": true,
+    "aufgabe": "Nemo hat 1866 alles selbst beobachtet.",
+    "frage": "Sieben Tage nach dem 6. Februar erscheint das Inselchen Aphroessa. An welchem Februartag?",
+    "vorText": "6 + 7 =",
+    "nachText": ". Februar",
+    "loesung": 13,
+    "stellen": 2,
+    "tipps": [
+     "Zähle vom 6. sieben Tage weiter."
+    ]
+   }
+  ],
+  "aufloesung": "Aphroessa war rund, dreihundert Fuß im Durchmesser und dreißig Fuß hoch, aus schwarzer, glasartiger Lava. Nemo war damals selbst in diesen Meeren und hat alles beobachtet. Seit 1866 sind acht kleine Lava-Eilande vor Palea Kamenni aufgetaucht; bald werden Nea und Palea eins sein. Das weiße Meer färbt sich rot von Eisensalz, scharlachrote Flammen überstrahlen das elektrische Licht. „Man kann es nicht länger aushalten.“ – „Nein, das wäre nicht klug“, sagt Nemo gelassen. Nach einer Viertelstunde atmen sie an der Oberfläche wieder auf.",
+  "belohnung": {
+   "ep": 150,
+   "perlen": 15,
+   "hinweis": "† Platzhalter"
+  },
+  "logbuch": {
+   "titel": "Santorin",
+   "text": "Vulkaninsel im griechischen Archipel. Zwischen Nea Kamenni und Palea Kamenni entstehen nach Nemo immer neue Lava-Eilande. Sachinfo†: Der Ausbruch von 1866 ist historisch belegt."
+  },
+  "datei": "k09_l03.json"
+ },
+ {
+  "id": "k09_l04",
+  "kapitel": 9,
+  "kapitelTitel": "Griechenland, Mittelmeer, Vigo",
+  "level": 4,
+  "titel": "Das blaue Meer",
+  "buch": "Bd. 2, Kap. 7 (erster Teil)",
+  "bild": "bilder/kap09/k09_04_das-blaue-meer.svg",
+  "szene": "Das Mittelmeer, das „große Meer“ der Hebräer, das „unser Meer“ der Römer: Orangen, Aloe, Pinien an den Ufern, reine Luft. Doch Arronax sieht es nur wie ein Reisender im Eilzug, der den Horizont sieht, nicht die Dinge vorn. Nemo zeigt sich während der ganzen Eilfahrt nicht ein einziges Mal; zwischen den allzu nahen Küsten Europas und Afrikas ist es ihm zu eng. Im Licht der Leuchte halten sich nur die kräftigsten Tiere einige Augenblicke neben dem Nautilus.",
+  "sternzeit": 40,
+  "schritte": [
+   {
+    "mechanik": "sortieren-a",
+    "aufgabe": "Fisch oder Säugetier? Wische jedes Tier des Mittelmeers in sein Fach – oder tippe das Fach an.",
+    "tempo": 2,
+    "faecher": [
+     {
+      "id": "fisch",
+      "name": "Fische",
+      "symbol": "🐟",
+      "richtung": "links"
+     },
+     {
+      "id": "saeuger",
+      "name": "Seesäugetiere",
+      "symbol": "🐬",
+      "richtung": "rechts"
+     }
+    ],
+    "karten": [
+     {
+      "text": "Lampreten",
+      "fach": "fisch"
+     },
+     {
+      "text": "Rochen",
+      "fach": "fisch"
+     },
+     {
+      "text": "Seefüchse",
+      "fach": "fisch"
+     },
+     {
+      "text": "Goldbrassen",
+      "fach": "fisch"
+     },
+     {
+      "text": "Pottwale",
+      "fach": "saeuger"
+     },
+     {
+      "text": "Kugelkopf-Delphine",
+      "fach": "saeuger"
+     },
+     {
+      "text": "Mönchsrobben",
+      "fach": "saeuger"
+     }
+    ],
+    "tipps": [
+     "† Wale, Delphine und Robben sind Säugetiere; Lampreten, Rochen, Seefüchse und Brassen sind Fische."
+    ],
+    "notiz": "Tiere des Mittelmeers (Bd. 2, Kap. 7): Im Licht der Leuchte sieht Arronax Fische: Lampreten, Rochen, Seefüchse, Goldbrassen. Von Seesäugetieren bemerkt er Pottwale, Delphine mit kugeligem Kopf und Mönchsrobben.\n\nZwischen Kap Bon und der Straße von Messina erhebt sich der Grund zu einem Kamm, über dem nur siebzehn Meter Wasser stehen; auf beiden Seiten fällt er bis hundertsiebzig Meter ab."
+   },
+   {
+    "mechanik": "zahlenrad",
+    "ohneZeit": true,
+    "aufgabe": "Zwischen Sizilien und Tunis muss der Nautilus vorsichtig fahren.",
+    "frage": "Über dem Kamm stehen nur 17 m Wasser, zu beiden Seiten ist es 170 m tief. Um wie viele Meter ragt der Kamm auf?",
+    "vorText": "170 − 17 =",
+    "nachText": "Meter",
+    "loesung": 153,
+    "stellen": 3,
+    "tipps": [
+     "Ziehe die geringe Tiefe von der großen ab."
+    ]
+   }
+  ],
+  "aufloesung": "„Das ist ja ein wahrer Isthmus zwischen Europa und Afrika“, sagt Conseil. „Ja“, sagt Arronax, „einst hingen die Kontinente hier zusammen, und eine ähnliche Sperre schloss zwischen Gibraltar und Ceuta das Mittelmeer.“ Was, wenn ein Vulkan sie wieder hebt? „Das wäre Herrn Lesseps recht unangenehm!“ Doch die Kraft der Vulkane nimmt ab, die Erde kühlt aus. „In wie vielen Jahrhunderten?“ – „In einigen hunderttausend Jahren.“ – „Dann haben wir noch Zeit, unsere Reise zu vollenden, sofern Ned sich nicht hineinmischt!“",
+  "belohnung": {
+   "ep": 120,
+   "perlen": 12,
+   "hinweis": "† Platzhalter"
+  },
+  "logbuch": {
+   "titel": "Mönchsrobbe",
+   "text": "Robbe des Mittelmeers mit weißem Bauch und schwarzem Fell; man nennt sie „Mönche“, weil sie wie Dominikaner aussehen. Sachinfo†: Heute eine der seltensten Robben der Welt."
+  },
+  "datei": "k09_l04.json"
+ },
+ {
+  "id": "k09_l05",
+  "kapitel": 9,
+  "kapitelTitel": "Griechenland, Mittelmeer, Vigo",
+  "level": 5,
+  "titel": "Achtundvierzig Stunden",
+  "buch": "Bd. 2, Kap. 7 (zweiter Teil)",
+  "bild": "bilder/kap09/k09_05_achtundvierzig-stunden.svg",
+  "szene": "In der Nacht vom 16. auf den 17. Februar taucht der Nautilus ins zweite Becken des Mittelmeers, dreitausend Meter tief. Hier liegen mehr Wracks als irgendwo sonst; je näher Gibraltar kommt, desto zahlreicher. Am 18. Februar um drei Uhr früh ist der Eingang der Meerenge erreicht. Dort gibt es zwei Strömungen. Welche trägt den Nautilus hinaus?",
+  "sternzeit": null,
+  "schritte": [
+   {
+    "mechanik": "sortieren-c",
+    "aufgabe": "Die Eilfahrt durch das Mittelmeer: Ordne die Stationen.",
+    "plaetze": [
+     {
+      "id": "g1",
+      "label": "1."
+     },
+     {
+      "id": "g2",
+      "label": "2."
+     },
+     {
+      "id": "g3",
+      "label": "3."
+     },
+     {
+      "id": "g4",
+      "label": "4."
+     },
+     {
+      "id": "g5",
+      "label": "5."
+     },
+     {
+      "id": "g6",
+      "label": "Schluss"
+     }
+    ],
+    "karten": [
+     {
+      "id": "k1",
+      "platz": "g1",
+      "text": "Von Kap Matapan aus nach Westen."
+     },
+     {
+      "id": "k2",
+      "platz": "g2",
+      "text": "Am Abend des 16. zwischen Sizilien und Tunis."
+     },
+     {
+      "id": "k3",
+      "platz": "g3",
+      "text": "In der Nacht ins zweite Becken, 3000 m tief."
+     },
+     {
+      "id": "k4",
+      "platz": "g4",
+      "text": "Wracks, zahlreicher gegen Gibraltar."
+     },
+     {
+      "id": "k5",
+      "platz": "g5",
+      "text": "18. Februar, drei Uhr früh: Eingang der Meerenge."
+     },
+     {
+      "id": "k6",
+      "platz": "g6",
+      "text": "Ruinen des Herkulestempels, dann der Atlantik."
+     }
+    ],
+    "minZuege": 6,
+    "zuglimitPuffer": 2,
+    "tipps": [
+     "† Von Osten nach Westen: Griechenland, Sizilien, das tiefe Becken, Gibraltar."
+    ],
+    "notiz": "Die Eilfahrt (Bd. 2, Kap. 6–7): Nach Kap Matapan geht es westwärts. Am Abend des 16. Februar fährt der Nautilus zwischen Sizilien und Tunis. In der Nacht vom 16. zum 17. erreicht er das zweite Becken mit Tiefen bis dreitausend Meter. Wracks werden zahlreicher, je näher Gibraltar kommt. Am 18. Februar um drei Uhr früh ist der Eingang der Meerenge erreicht; Arronax sieht die Ruinen des Herkulestempels, dann den Atlantik.\n\nDie Strömungen: Die obere, längst bekannte führt Wasser aus dem Ozean ins Mittelmeer. Eine tiefere fließt in entgegengesetzter Richtung; ihr Dasein ist durch Folgerungen bewiesen. Mit ihr fährt der Nautilus hinaus."
+   },
+   {
+    "mechanik": "sortieren-b",
+    "aufgabe": "Zwei Strömungen bei Gibraltar: Lege jede Eigenschaft zu ihrer Strömung.",
+    "tafeln": [
+     {
+      "id": "oben",
+      "name": "Obere Strömung"
+     },
+     {
+      "id": "unten",
+      "name": "Untere Strömung"
+     }
+    ],
+    "karten": [
+     {
+      "text": "Führt Wasser aus dem Ozean ins Mittelmeer",
+      "passt": [
+       {
+        "tafel": "oben",
+        "art": "stuetzt"
+       }
+      ]
+     },
+     {
+      "text": "Längst bekannt",
+      "passt": [
+       {
+        "tafel": "oben",
+        "art": "stuetzt"
+       }
+      ]
+     },
+     {
+      "text": "Fließt in entgegengesetzter Richtung",
+      "passt": [
+       {
+        "tafel": "unten",
+        "art": "stuetzt"
+       }
+      ]
+     },
+     {
+      "text": "Durch Folgerungen bewiesen",
+      "passt": [
+       {
+        "tafel": "unten",
+        "art": "stuetzt"
+       }
+      ]
+     },
+     {
+      "text": "Trägt den Nautilus in den Atlantik",
+      "passt": [
+       {
+        "tafel": "unten",
+        "art": "stuetzt"
+       }
+      ]
+     }
+    ],
+    "minZuege": 5,
+    "zuglimitPuffer": 2,
+    "tipps": [
+     "† Oben herein und bekannt; unten hinaus und erschlossen. Der Nautilus fährt tief."
+    ]
+   }
+  ],
+  "aufloesung": "Ohne die untere Strömung, erklärt Arronax, müsste das Mittelmeer, das vom Atlantik und den Flüssen ständig Wasser bekommt, jedes Jahr steigen. Mit ihr fährt der Nautilus rasch durch die Enge. Einen Augenblick sieht Arronax die Ruinen des Herkulestempels, der mit seiner Insel versunken ist. Wenige Minuten später schwimmen sie auf dem Atlantischen Ozean: fast zehntausend Lieues in dreieinhalb Monaten, mehr als der Umfang der Erde.",
+  "belohnung": {
+   "ep": 150,
+   "perlen": 15,
+   "hinweis": "† Platzhalter"
+  },
+  "logbuch": {
+   "titel": "Straße von Gibraltar",
+   "text": "Oben strömt Atlantikwasser ins Mittelmeer, unten fließt Mittelmeerwasser in den Atlantik zurück. Sachinfo†: Das schwerere, salzigere Mittelmeerwasser sinkt nach unten; so ist die Doppelströmung heute erklärt."
+  },
+  "datei": "k09_l05.json"
+ },
+ {
+  "id": "k09_l06",
+  "kapitel": 9,
+  "kapitelTitel": "Griechenland, Mittelmeer, Vigo",
+  "level": 6,
+  "titel": "Diesen Abend um neun",
+  "buch": "Bd. 2, Kap. 8 (erster Teil)",
+  "bild": "bilder/kap09/k09_06_diesen-abend-um-neun.svg",
+  "szene": "Vor Kap St. Vincent geht hohe See. In Arronax' Zimmer setzt sich Ned und schweigt lange. Dann: „Diesen Abend soll's sein. Um neun Uhr. Wir sind nur einige Meilen von der spanischen Küste, die Nacht ist dunkel, der Wind günstig. Ich habe Ihr Wort.“ Conseil und er warten an der Mittelleiter, Arronax in der Bibliothek auf ein Zeichen. Ruder, Mast und Segel liegen schon im Boot. Den ganzen Tag schwankt Arronax zwischen Freiheit und Bedauern. Kurz vor acht schleicht er ein letztes Mal durch den Salon. Nemos Tür steht halb offen, das Zimmer ist leer. An den Wänden hängen Bildnisse großer Männer, die er früher übersehen hat.",
+  "sternzeit": null,
+  "schritte": [
+   {
+    "mechanik": "abfolge",
+    "aufgabe": "Die Bildnisse in Nemos Zimmer: Merke dir die Namen in ihrer Reihenfolge.",
+    "wort": "Namen",
+    "bewegungen": [
+     "Kosciuszko",
+     "Botzaris",
+     "O’Connell",
+     "Washington",
+     "Manin",
+     "Lincoln",
+     "John Brown"
+    ],
+    "runden": [
+     3,
+     5,
+     7
+    ],
+    "anzeigeMs": 1100,
+    "tipps": [
+     "† Kosciuszko, Botzaris, O’Connell, Washington, Manin, Lincoln, John Brown."
+    ],
+    "notiz": "Die Bildnisse (Bd. 2, Kap. 8): In Nemos Zimmer hängen Kupferstiche: Kosciuszko, Botzaris, O’Connell, Washington, Manin, Lincoln und John Brown.\n\nDer Abend: Zweimal sieht Arronax nach dem Kompass; die Richtung bleibt nördlich. Um sieben Uhr steht er vom Essen auf. Er geht durch den Salon und findet Nemos Zimmer leer, mit den Bildnissen. Es schlägt acht Uhr; er stürzt hinaus. Er zieht Seestiefel, Ottermütze und den mit Robbenfell gefütterten Byssusrock an. Kurz vor neun stellt er sich in der dunklen Bibliothek an die Tür zur Mittelstiege. Die Schraube wird schwächer und steht still; ein leichter Stoß: Der Nautilus liegt auf dem Meeresgrund. Ein Zeichen von Ned kommt nicht."
+   },
+   {
+    "mechanik": "sortieren-c",
+    "aufgabe": "Der Abend der Flucht: Ordne, was geschieht. Eine Karte geschieht nicht.",
+    "plaetze": [
+     {
+      "id": "g1",
+      "label": "1."
+     },
+     {
+      "id": "g2",
+      "label": "2."
+     },
+     {
+      "id": "g3",
+      "label": "3."
+     },
+     {
+      "id": "g4",
+      "label": "4."
+     },
+     {
+      "id": "g5",
+      "label": "5."
+     },
+     {
+      "id": "g6",
+      "label": "6."
+     },
+     {
+      "id": "g7",
+      "label": "Schluss"
+     }
+    ],
+    "karten": [
+     {
+      "id": "k1",
+      "platz": "g1",
+      "text": "Zweimal prüft Arronax den Kompass: immer nördlich."
+     },
+     {
+      "id": "k2",
+      "platz": "g2",
+      "text": "Um sieben steht er vom Essen auf."
+     },
+     {
+      "id": "k3",
+      "platz": "g3",
+      "text": "Im leeren Zimmer Nemos sieht er die Bildnisse."
+     },
+     {
+      "id": "k4",
+      "platz": "g4",
+      "text": "Acht Uhr schlägt es, er stürzt hinaus."
+     },
+     {
+      "id": "k5",
+      "platz": "g5",
+      "text": "Seestiefel, Ottermütze, Byssusrock mit Robbenfell."
+     },
+     {
+      "id": "k6",
+      "platz": "g6",
+      "text": "In der dunklen Bibliothek wartet er auf das Zeichen."
+     },
+     {
+      "id": "k7",
+      "platz": "g7",
+      "text": "Die Schraube steht still, ein leichter Stoß: Der Nautilus liegt auf dem Grund."
+     },
+     {
+      "id": "s1",
+      "platz": null,
+      "text": "Ned gibt das Zeichen zur Flucht."
+     }
+    ],
+    "minZuege": 7,
+    "zuglimitPuffer": 2,
+    "tipps": [
+     "† Nach der Uhrzeit: Kompass, sieben Uhr, Bildnisse, acht Uhr, Kleidung, Warten, Stillstand. Ein Zeichen kommt nie."
+    ]
+   }
+  ],
+  "aufloesung": "Kein Zeichen kommt. Stattdessen öffnet sich die Tür des Salons, und Nemo tritt ein. „Ah, Herr Professor, ich suchte Sie. Kennen Sie die Geschichte Spaniens?“ – „Sehr wenig.“ – „Das sind rechte Gelehrte, die nichts wissen. Setzen Sie sich, ich will Ihnen eine merkwürdige Geschichte erzählen. Sie wird auf eine Frage antworten, die Sie wohl noch nicht lösen konnten.“ Was verbindet diese Bildnisse mit Nemo, denkt Arronax? Ist er ein Kämpfer für unterdrückte Völker?",
+  "belohnung": {
+   "ep": 120,
+   "perlen": 12,
+   "hinweis": "† Platzhalter"
+  },
+  "logbuch": {
+   "titel": "Die Bildnisse",
+   "text": "In Nemos Zimmer hängen Kupferstiche von Männern, deren Leben der Hingabe an eine große menschliche Idee galt: Kosciuszko, Botzaris, O'Connell, Washington, Manin, Lincoln und John Brown, der für die Befreiung der Sklaven starb."
+  },
+  "datei": "k09_l06.json"
+ },
+ {
+  "id": "k09_l07",
+  "kapitel": 9,
+  "kapitelTitel": "Griechenland, Mittelmeer, Vigo",
+  "level": 7,
+  "titel": "Die Galionen",
+  "buch": "Bd. 2, Kap. 8 (zweiter Teil)",
+  "bild": "bilder/kap09/k09_07_die-galionen.svg",
+  "szene": "Nemo legt sich auf einen Divan, Arronax setzt sich daneben ins Halbdunkel. „Gehen wir zurück bis 1702.“ Ludwig XIV. hatte seinen Enkel, den Herzog von Anjou, den Spaniern als König Philipp V. gegeben. Holland, Österreich und England verbündeten sich gegen ihn. Spanien hatte kaum Soldaten und Seeleute, aber Gold, sofern seine Galionen aus Amerika ankamen. Ende 1702 erwartete es eine reiche Sendung unter dem Schutz einer französischen Flotte von dreiundzwanzig Schiffen, befehligt von Admiral Château-Renaud.",
+  "sternzeit": null,
+  "schritte": [
+   {
+    "mechanik": "sortieren-c",
+    "aufgabe": "Nemos Geschichte von 1702: Ordne, was geschah. Eine Karte stimmt nicht.",
+    "plaetze": [
+     {
+      "id": "g1",
+      "label": "1."
+     },
+     {
+      "id": "g2",
+      "label": "2."
+     },
+     {
+      "id": "g3",
+      "label": "3."
+     },
+     {
+      "id": "g4",
+      "label": "4."
+     },
+     {
+      "id": "g5",
+      "label": "5."
+     },
+     {
+      "id": "g6",
+      "label": "6."
+     },
+     {
+      "id": "g7",
+      "label": "Schluss"
+     }
+    ],
+    "karten": [
+     {
+      "id": "k1",
+      "platz": "g1",
+      "text": "Ludwig XIV. macht seinen Enkel zum König Philipp V. von Spanien."
+     },
+     {
+      "id": "k2",
+      "platz": "g2",
+      "text": "Holland, Österreich und England verbünden sich gegen ihn."
+     },
+     {
+      "id": "k3",
+      "platz": "g3",
+      "text": "Die Galionen kommen unter französischem Schutz aus Amerika."
+     },
+     {
+      "id": "k4",
+      "platz": "g4",
+      "text": "Weil die Engländer vor Cadix kreuzen, laufen sie in die Bucht von Vigo."
+     },
+     {
+      "id": "k5",
+      "platz": "g5",
+      "text": "Die Kaufleute von Cadix pochen auf ihr Vorrecht: nicht ausladen!"
+     },
+     {
+      "id": "k6",
+      "platz": "g6",
+      "text": "Am 22. Oktober 1702 erscheint die englische Flotte."
+     },
+     {
+      "id": "k7",
+      "platz": "g7",
+      "text": "Château-Renaud versenkt die Galionen samt ihrer Ladung."
+     },
+     {
+      "id": "s1",
+      "platz": null,
+      "text": "Die Engländer erbeuten das ganze Gold."
+     }
+    ],
+    "minZuege": 7,
+    "zuglimitPuffer": 2,
+    "tipps": [
+     "† Erst der neue König und seine Feinde, dann die Galionen, der Umweg nach Vigo, der Streit, die Flotte, das Versenken. Das Gold blieb im Meer."
+    ],
+    "notiz": "Nemos Geschichte (Bd. 2, Kap. 8): 1702 hatte Ludwig XIV. seinen Enkel, den Herzog von Anjou, den Spaniern als König Philipp V. gegeben. Holland, Österreich und England schlossen im Haag ein Bündnis gegen ihn. Spanien erwartete eine reiche Sendung Gold aus Amerika unter dem Schutz einer französischen Flotte. Weil die englische Flotte vor Cadix kreuzte, liefen die Galionen in die Bucht von Vigo. Die Kaufleute von Cadix bestanden auf ihrem Vorrecht, also wurde das Gold nicht ausgeladen. Am 22. Oktober 1702 erschien die englische Flotte. Als Admiral Château-Renaud sah, dass die Schätze in die Hände der Feinde fallen mussten, versenkte er die Galionen samt ihrer reichen Ladung."
+   }
+  ],
+  "aufloesung": "„Nun?“, fragt Arronax. „Nun, Herr Arronax, wir befinden uns in eben dieser Bucht von Vigo, und es steht bei uns, in ihre Geheimnisse zu dringen.“ Nemo führt ihn ans Fenster. Eine halbe Meile weit ist das Wasser elektrisch erleuchtet. Männer der Besatzung in Taucheranzügen räumen halb verfaulte Fässer und Kisten aus; Gold- und Silberbarren, Piaster und Edelsteine quellen hervor wie aus Springbrunnen. Hier holt Nemo seine Millionen.",
+  "belohnung": {
+   "ep": 150,
+   "perlen": 15,
+   "hinweis": "† Platzhalter"
+  },
+  "logbuch": {
+   "titel": "Galione",
+   "text": "Großes Segelschiff, mit dem Spanien Gold und Silber aus Amerika holte. In der Bucht von Vigo wurden 1702 die Galionen samt ihrer Ladung versenkt."
+  },
+  "datei": "k09_l07.json"
+ },
+ {
+  "id": "k09_l08",
+  "kapitel": 9,
+  "kapitelTitel": "Griechenland, Mittelmeer, Vigo",
+  "level": 8,
+  "titel": "Der Schatz von Vigo",
+  "buch": "Bd. 2, Kap. 8 (Schluss)",
+  "bild": "bilder/kap09/k09_08_der-schatz-von-vigo.svg",
+  "szene": "„Wussten Sie, dass das Meer solche Schätze birgt?“, fragt Nemo lächelnd. Er rafft nur zusammen, was die Menschen verloren haben, in Vigo und an unzähligen anderen Schiffbruchstellen seiner Karte. „Begreifen Sie jetzt, dass ich einen Reichtum von Milliarden habe?“ Eine Gesellschaft, sagt Arronax, hat von Spanien das Recht erhalten, nach den Galionen zu suchen; man schätzt den Schatz auf fünfhundert Millionen. „Sie waren vorhanden, sind's aber nicht mehr.“ Arronax bedauert die Tausende Unglücklichen, denen diese Schätze hätten nützen können und für die sie nun unfruchtbar sind. Da wird Nemo lebhaft.",
+  "sternzeit": null,
+  "schritte": [
+   {
+    "mechanik": "sortieren-b",
+    "aufgabe": "Unfruchtbar? Lege jede Karte auf die Tafel, zu der sie gehört.",
+    "tafeln": [
+     {
+      "id": "vorwurf",
+      "name": "Arronax’ Vorwurf: Die Schätze sind für alle verloren"
+     },
+     {
+      "id": "aktionaere",
+      "name": "Die Aktionäre der Suchgesellschaft"
+     }
+    ],
+    "karten": [
+     {
+      "text": "„Nicht für mich selbst gab ich mir die Mühe.“",
+      "passt": [
+       {
+        "tafel": "vorwurf",
+        "art": "widerlegt"
+       }
+      ]
+     },
+     {
+      "text": "„Woher wissen Sie, dass ich keinen guten Gebrauch davon mache?“",
+      "passt": [
+       {
+        "tafel": "vorwurf",
+        "art": "widerlegt"
+       }
+      ]
+     },
+     {
+      "text": "„Es gibt leidende Geschöpfe, unterdrückte Völker, Unglückliche zu unterstützen.“",
+      "passt": [
+       {
+        "tafel": "vorwurf",
+        "art": "widerlegt"
+       }
+      ]
+     },
+     {
+      "text": "Der Goldkoffer vor der aufständischen Insel Kreta",
+      "passt": [
+       {
+        "tafel": "vorwurf",
+        "art": "widerlegt"
+       }
+      ]
+     },
+     {
+      "text": "Sie bedauern meist mehr ihre törichten Hoffnungen als das Geld",
+      "passt": [
+       {
+        "tafel": "aktionaere",
+        "art": "stuetzt"
+       }
+      ]
+     }
+    ],
+    "minZuege": 5,
+    "zuglimitPuffer": 2,
+    "tipps": [
+     "† Alles, was Nemo sagt oder tut, widerlegt den Vorwurf; nur die törichten Hoffnungen gehören zu den Aktionären."
+    ],
+    "notiz": "Wofür das Gold? (Bd. 2, Kap. 8): Arronax bedauert die Unglücklichen, denen die Schätze hätten nützen können, die nun aber unfruchtbar seien. Nemo antwortet lebhaft: „Glauben Sie, dass diese Schätze verloren sind, wenn ich sie hole? Nicht für mich selbst gab ich mir die Mühe. Woher wissen Sie, dass ich nicht einen guten Gebrauch davon mache? Glauben Sie, ich wisse nicht, dass es leidende Geschöpfe gibt, unterdrückte Völker, Unglückliche zu unterstützen?“ Arronax begreift nun, wofür die Millionen bestimmt waren, die vor der aufständischen Insel Kreta ausgeschifft wurden. Über die Aktionäre der Suchgesellschaft sagt Arronax: Sie bedauern meist weniger das Geld als ihre törichten Hoffnungen.\n\nDer Schatz wird auf fünfhundert Millionen Franken geschätzt; der Koffer vor Kreta enthielt fast fünf Millionen."
+   },
+   {
+    "mechanik": "zahlenrad",
+    "ohneZeit": true,
+    "aufgabe": "Eine Gesellschaft schätzt den Schatz von Vigo auf fünfhundert Millionen Franken.",
+    "frage": "Der Koffer vor Kreta hatte fast fünf Millionen. Wie viele solcher Koffer ergäbe der Schatz?",
+    "vorText": "500 : 5 =",
+    "nachText": "Koffer",
+    "loesung": 100,
+    "stellen": 3,
+    "tipps": [
+     "Rechne in Millionen: 500 geteilt durch 5."
+    ]
+   }
+  ],
+  "aufloesung": "Nemo bricht ab, als bedaure er, zu viel gesagt zu haben. Doch Arronax hat es geahnt: Was immer ihn unter das Meer trieb, er ist Mensch geblieben. Sein Herz schlägt noch für die Leiden der Menschheit, für unterdrückte Völker wie für den Einzelnen. Jetzt begreift Arronax auch, für wen die Millionen bestimmt waren, die der Nautilus vor der aufständischen Insel Kreta an Land brachte. Und Neds Flucht? Sie ist in dieser Nacht unmöglich geworden.",
+  "belohnung": {
+   "ep": 200,
+   "perlen": 20,
+   "hinweis": "† Platzhalter",
+   "titel": "Mitwisser von Vigo"
+  },
+  "logbuch": {
+   "titel": "Bucht von Vigo",
+   "text": "Bucht an der Nordwestküste Spaniens. Am 22. Oktober 1702 wurden hier die spanischen Galionen mit ihrer Ladung aus Amerika versenkt. Nemo holt dort nach Bedarf Gold und Silber herauf."
+  },
+  "datei": "k09_l08.json"
  }
 ];

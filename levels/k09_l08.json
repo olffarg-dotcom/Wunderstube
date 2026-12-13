@@ -1,0 +1,104 @@
+{
+ "id": "k09_l08",
+ "kapitel": 9,
+ "kapitelTitel": "Griechenland, Mittelmeer, Vigo",
+ "level": 8,
+ "titel": "Der Schatz von Vigo",
+ "buch": "Bd. 2, Kap. 8 (Schluss)",
+ "bild": "bilder/kap09/k09_08_der-schatz-von-vigo.svg",
+ "szene": "„Wussten Sie, dass das Meer solche Schätze birgt?“, fragt Nemo lächelnd. Er rafft nur zusammen, was die Menschen verloren haben, in Vigo und an unzähligen anderen Schiffbruchstellen seiner Karte. „Begreifen Sie jetzt, dass ich einen Reichtum von Milliarden habe?“ Eine Gesellschaft, sagt Arronax, hat von Spanien das Recht erhalten, nach den Galionen zu suchen; man schätzt den Schatz auf fünfhundert Millionen. „Sie waren vorhanden, sind's aber nicht mehr.“ Arronax bedauert die Tausende Unglücklichen, denen diese Schätze hätten nützen können und für die sie nun unfruchtbar sind. Da wird Nemo lebhaft.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Unfruchtbar? Lege jede Karte auf die Tafel, zu der sie gehört.",
+   "tafeln": [
+    {
+     "id": "vorwurf",
+     "name": "Arronax’ Vorwurf: Die Schätze sind für alle verloren"
+    },
+    {
+     "id": "aktionaere",
+     "name": "Die Aktionäre der Suchgesellschaft"
+    }
+   ],
+   "karten": [
+    {
+     "text": "„Nicht für mich selbst gab ich mir die Mühe.“",
+     "passt": [
+      {
+       "tafel": "vorwurf",
+       "art": "widerlegt"
+      }
+     ]
+    },
+    {
+     "text": "„Woher wissen Sie, dass ich keinen guten Gebrauch davon mache?“",
+     "passt": [
+      {
+       "tafel": "vorwurf",
+       "art": "widerlegt"
+      }
+     ]
+    },
+    {
+     "text": "„Es gibt leidende Geschöpfe, unterdrückte Völker, Unglückliche zu unterstützen.“",
+     "passt": [
+      {
+       "tafel": "vorwurf",
+       "art": "widerlegt"
+      }
+     ]
+    },
+    {
+     "text": "Der Goldkoffer vor der aufständischen Insel Kreta",
+     "passt": [
+      {
+       "tafel": "vorwurf",
+       "art": "widerlegt"
+      }
+     ]
+    },
+    {
+     "text": "Sie bedauern meist mehr ihre törichten Hoffnungen als das Geld",
+     "passt": [
+      {
+       "tafel": "aktionaere",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 5,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Alles, was Nemo sagt oder tut, widerlegt den Vorwurf; nur die törichten Hoffnungen gehören zu den Aktionären."
+   ],
+   "notiz": "Wofür das Gold? (Bd. 2, Kap. 8): Arronax bedauert die Unglücklichen, denen die Schätze hätten nützen können, die nun aber unfruchtbar seien. Nemo antwortet lebhaft: „Glauben Sie, dass diese Schätze verloren sind, wenn ich sie hole? Nicht für mich selbst gab ich mir die Mühe. Woher wissen Sie, dass ich nicht einen guten Gebrauch davon mache? Glauben Sie, ich wisse nicht, dass es leidende Geschöpfe gibt, unterdrückte Völker, Unglückliche zu unterstützen?“ Arronax begreift nun, wofür die Millionen bestimmt waren, die vor der aufständischen Insel Kreta ausgeschifft wurden. Über die Aktionäre der Suchgesellschaft sagt Arronax: Sie bedauern meist weniger das Geld als ihre törichten Hoffnungen.\n\nDer Schatz wird auf fünfhundert Millionen Franken geschätzt; der Koffer vor Kreta enthielt fast fünf Millionen."
+  },
+  {
+   "mechanik": "zahlenrad",
+   "ohneZeit": true,
+   "aufgabe": "Eine Gesellschaft schätzt den Schatz von Vigo auf fünfhundert Millionen Franken.",
+   "frage": "Der Koffer vor Kreta hatte fast fünf Millionen. Wie viele solcher Koffer ergäbe der Schatz?",
+   "vorText": "500 : 5 =",
+   "nachText": "Koffer",
+   "loesung": 100,
+   "stellen": 3,
+   "tipps": [
+    "Rechne in Millionen: 500 geteilt durch 5."
+   ]
+  }
+ ],
+ "aufloesung": "Nemo bricht ab, als bedaure er, zu viel gesagt zu haben. Doch Arronax hat es geahnt: Was immer ihn unter das Meer trieb, er ist Mensch geblieben. Sein Herz schlägt noch für die Leiden der Menschheit, für unterdrückte Völker wie für den Einzelnen. Jetzt begreift Arronax auch, für wen die Millionen bestimmt waren, die der Nautilus vor der aufständischen Insel Kreta an Land brachte. Und Neds Flucht? Sie ist in dieser Nacht unmöglich geworden.",
+ "belohnung": {
+  "ep": 200,
+  "perlen": 20,
+  "hinweis": "† Platzhalter",
+  "titel": "Mitwisser von Vigo"
+ },
+ "logbuch": {
+  "titel": "Bucht von Vigo",
+  "text": "Bucht an der Nordwestküste Spaniens. Am 22. Oktober 1702 wurden hier die spanischen Galionen mit ihrer Ladung aus Amerika versenkt. Nemo holt dort nach Bedarf Gold und Silber herauf."
+ }
+}

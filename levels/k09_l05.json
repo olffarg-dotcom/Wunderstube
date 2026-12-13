@@ -1,0 +1,157 @@
+{
+ "id": "k09_l05",
+ "kapitel": 9,
+ "kapitelTitel": "Griechenland, Mittelmeer, Vigo",
+ "level": 5,
+ "titel": "Achtundvierzig Stunden",
+ "buch": "Bd. 2, Kap. 7 (zweiter Teil)",
+ "bild": "bilder/kap09/k09_05_achtundvierzig-stunden.svg",
+ "szene": "In der Nacht vom 16. auf den 17. Februar taucht der Nautilus ins zweite Becken des Mittelmeers, dreitausend Meter tief. Hier liegen mehr Wracks als irgendwo sonst; je näher Gibraltar kommt, desto zahlreicher. Am 18. Februar um drei Uhr früh ist der Eingang der Meerenge erreicht. Dort gibt es zwei Strömungen. Welche trägt den Nautilus hinaus?",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Die Eilfahrt durch das Mittelmeer: Ordne die Stationen.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "Schluss"
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Von Kap Matapan aus nach Westen."
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Am Abend des 16. zwischen Sizilien und Tunis."
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "In der Nacht ins zweite Becken, 3000 m tief."
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Wracks, zahlreicher gegen Gibraltar."
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "18. Februar, drei Uhr früh: Eingang der Meerenge."
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Ruinen des Herkulestempels, dann der Atlantik."
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Von Osten nach Westen: Griechenland, Sizilien, das tiefe Becken, Gibraltar."
+   ],
+   "notiz": "Die Eilfahrt (Bd. 2, Kap. 6–7): Nach Kap Matapan geht es westwärts. Am Abend des 16. Februar fährt der Nautilus zwischen Sizilien und Tunis. In der Nacht vom 16. zum 17. erreicht er das zweite Becken mit Tiefen bis dreitausend Meter. Wracks werden zahlreicher, je näher Gibraltar kommt. Am 18. Februar um drei Uhr früh ist der Eingang der Meerenge erreicht; Arronax sieht die Ruinen des Herkulestempels, dann den Atlantik.\n\nDie Strömungen: Die obere, längst bekannte führt Wasser aus dem Ozean ins Mittelmeer. Eine tiefere fließt in entgegengesetzter Richtung; ihr Dasein ist durch Folgerungen bewiesen. Mit ihr fährt der Nautilus hinaus."
+  },
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Zwei Strömungen bei Gibraltar: Lege jede Eigenschaft zu ihrer Strömung.",
+   "tafeln": [
+    {
+     "id": "oben",
+     "name": "Obere Strömung"
+    },
+    {
+     "id": "unten",
+     "name": "Untere Strömung"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Führt Wasser aus dem Ozean ins Mittelmeer",
+     "passt": [
+      {
+       "tafel": "oben",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Längst bekannt",
+     "passt": [
+      {
+       "tafel": "oben",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Fließt in entgegengesetzter Richtung",
+     "passt": [
+      {
+       "tafel": "unten",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Durch Folgerungen bewiesen",
+     "passt": [
+      {
+       "tafel": "unten",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Trägt den Nautilus in den Atlantik",
+     "passt": [
+      {
+       "tafel": "unten",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 5,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Oben herein und bekannt; unten hinaus und erschlossen. Der Nautilus fährt tief."
+   ]
+  }
+ ],
+ "aufloesung": "Ohne die untere Strömung, erklärt Arronax, müsste das Mittelmeer, das vom Atlantik und den Flüssen ständig Wasser bekommt, jedes Jahr steigen. Mit ihr fährt der Nautilus rasch durch die Enge. Einen Augenblick sieht Arronax die Ruinen des Herkulestempels, der mit seiner Insel versunken ist. Wenige Minuten später schwimmen sie auf dem Atlantischen Ozean: fast zehntausend Lieues in dreieinhalb Monaten, mehr als der Umfang der Erde.",
+ "belohnung": {
+  "ep": 150,
+  "perlen": 15,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Straße von Gibraltar",
+  "text": "Oben strömt Atlantikwasser ins Mittelmeer, unten fließt Mittelmeerwasser in den Atlantik zurück. Sachinfo†: Das schwerere, salzigere Mittelmeerwasser sinkt nach unten; so ist die Doppelströmung heute erklärt."
+ }
+}
