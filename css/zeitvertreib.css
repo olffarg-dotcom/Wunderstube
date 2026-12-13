@@ -7,21 +7,11 @@
 .zv-titel { font-weight: bold; }
 .zv-kurz { font-size: .8rem; color: var(--tinte-hell); line-height: 1.2; }
 .zv-stand { font-size: .8rem; color: var(--gold); margin-top: auto; }
-.zv { background: radial-gradient(ellipse at top, #2a4150, var(--meer) 70%); }
+.zv { background: radial-gradient(ellipse at top, #4a3826, #23190f 75%); } /* Wunderstube: Studierzimmer, Holz und Kerzenlicht */
+.zv-kachel.bonus { border-style: dashed; }
 .zv .leiste .zv-name { font-weight: bold; font-size: .9rem; white-space: nowrap; }
 .zv .leiste .anzeige { font-size: .9rem; }
 .zv-feld { justify-content: flex-start; align-items: center; gap: 10px; }
-
-/* Probenflaschen */
-.fl-regal { display: flex; flex-wrap: wrap; justify-content: center; align-content: center; gap: 14px 10px; flex: 1; width: 100%; max-width: 420px; }
-.fl-flasche { width: 52px; min-width: 0; height: 172px; padding: 6px 5px 5px; display: flex; flex-direction: column-reverse; gap: 2px;
-  border: 2px solid #d8e2e6; border-top: none; border-radius: 0 0 22px 22px; background: rgba(216,226,230,.12); transition: transform .15s; }
-.fl-flasche.gewaehlt { transform: translateY(-14px); border-color: var(--gold); box-shadow: 0 0 12px var(--gold); }
-.fl-flasche.fertig { border-color: #9fd39a; }
-.fl-schicht { flex: 1; border-radius: 4px; }
-.fl-schicht:first-child { border-radius: 4px 4px 16px 16px; }
-.fl-schicht.leer { background: transparent; }
-.fl-schicht.trueb { background: repeating-linear-gradient(45deg, #55616a 0 5px, #4a555d 5px 10px); color: #d8e2e6; font-weight: bold; display: flex; align-items: center; justify-content: center; }
 
 /* Korallenwand */
 .wd-ziele { display: flex; gap: 8px; flex-wrap: wrap; justify-content: center; }
@@ -33,12 +23,14 @@
 .wd-zelle { display: flex; align-items: center; justify-content: center; }
 .wd-stein { width: 78%; aspect-ratio: 1; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1rem; color: rgba(0,0,0,.45); box-shadow: inset 0 -3px 0 rgba(0,0,0,.25); transition: transform .1s; }
 .wd-stein.aktiv { transform: scale(1.18); box-shadow: 0 0 0 3px #fff; }
-.wd-stein.kalk { box-shadow: inset 0 0 0 5px #e6dfcf, inset 0 0 0 7px #b9ae96; filter: saturate(.4); }
-.wd-stein.muschel, .wd-stein.joker { background: transparent; box-shadow: none; font-size: 1.6rem; }
+.wd-stein.kruste { box-shadow: inset 0 0 0 5px #b9ae96, inset 0 0 0 7px #7d725c; filter: saturate(.35) brightness(.9); }
+.wd-stein.kruste.k2 { box-shadow: inset 0 0 0 9px #8f846c, inset 0 0 0 11px #5e5444; filter: saturate(.2) brightness(.8); }
+.wd-zelle.gold { background: radial-gradient(circle, rgba(217,180,74,.55) 60%, rgba(217,180,74,.25) 61%); }
+.wd-stein.fund, .wd-stein.joker { background: transparent; box-shadow: none; font-size: 1.6rem; }
 .wd-linie { position: absolute; inset: 2px; width: calc(100% - 4px); height: calc(100% - 4px); pointer-events: none; }
 .wd-linie polyline { fill: none; stroke-width: .16; stroke-linecap: round; stroke-linejoin: round; opacity: .85; }
 
-/* Perlenzucht */
+/* Goldschmied (Klassen pz-*) */
 .pz-kopf { display: flex; gap: 10px; align-items: stretch; }
 .pz-box { display: flex; flex-direction: column; align-items: center; color: var(--papier); font-size: .75rem; gap: 2px; }
 .pz-fund, .pz-vorrat { width: 60px; height: 60px; display: flex; align-items: center; justify-content: center; font-size: 2rem; background: var(--papier); border: 2px solid var(--gold); border-radius: 10px; padding: 0; }
@@ -70,3 +62,46 @@
 .zv .leiste button { min-width: 40px; padding: 4px 6px; }
 .zv .leiste .anzeige { white-space: nowrap; }
 .zv .leiste .zv-name { overflow: hidden; text-overflow: ellipsis; }
+
+/* Wunderstube: Levelpfad */
+.ws-pfad .ws-kopf { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.ws-pfad h1 { margin: 0; font-size: 1.3rem; }
+.ws-block { border-top: 3px double var(--tinte); margin-top: 14px; padding-top: 8px; }
+.ws-block h2 { font-size: 1.05rem; margin: 0 0 2px; font-variant: small-caps; letter-spacing: 1px; }
+.ws-block.zu { opacity: .55; }
+.ws-regel { margin: 0 0 8px; font-size: .85rem; font-style: italic; color: var(--tinte-hell); }
+.ws-level { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; }
+.ws-lv { display: flex; flex-direction: column; align-items: center; padding: 4px 0; min-width: 0; }
+.ws-lv .nr { font-weight: bold; font-size: 1.05rem; }
+.ws-lv .st { font-size: .7rem; color: var(--gold); letter-spacing: 1px; min-height: 1em; }
+.ws-lv.meister { background: #f3e2a9; border-color: var(--gold); }
+.ws-lv.jetzt { outline: 3px solid var(--gold); }
+.ws-siegel { color: #8c2f24; font-size: 1.3em; }
+.ws-siegel-text { text-align: center; font-weight: bold; }
+.ws-lohn { text-align: center; font-weight: bold; }
+
+/* Zaubertränke */
+.tr-regal { display: flex; flex-wrap: wrap; justify-content: center; align-content: center; gap: 16px 8px; flex: 1; width: 100%; max-width: 440px; }
+.tr-flasche { position: relative; width: 50px; min-width: 0; min-height: 0; padding: 0; border: none; background: none; display: flex; flex-direction: column; align-items: center; transition: transform .15s; }
+.tr-korken { width: 22px; height: 10px; background: #8a6a4a; border: 2px solid var(--tinte); border-radius: 3px 3px 0 0; }
+.tr-koerper { width: 50px; height: calc(var(--h) * 34px + 10px); padding: 4px; display: flex; flex-direction: column-reverse; gap: 2px;
+  border: 2px solid #e8dcc0; border-radius: 6px 6px 22px 22px; background: rgba(232,220,192,.1); box-shadow: inset 4px 0 0 rgba(255,255,255,.12); }
+.tr-flasche.gewaehlt { transform: translateY(-14px); }
+.tr-flasche.gewaehlt .tr-koerper { border-color: var(--gold); box-shadow: 0 0 12px var(--gold); }
+.tr-flasche.fertig .tr-koerper { border-color: #c9e3a5; }
+.tr-flasche.fertig .tr-korken { background: var(--gold); }
+.tr-schicht { flex: 1; border-radius: 3px; display: flex; align-items: center; justify-content: center; font-size: .85rem; color: rgba(255,255,255,.75); }
+.tr-schicht.hell { color: rgba(0,0,0,.5); }
+.tr-schicht:first-child { border-radius: 3px 3px 16px 16px; }
+.tr-schicht.leer { background: transparent; }
+.tr-schicht.trueb { background: repeating-linear-gradient(45deg, #5a5048 0 5px, #4c433c 5px 10px); color: #e8dcc0; font-weight: bold; }
+.tr-flasche.siegel .tr-koerper { filter: grayscale(.6) brightness(.8); }
+.tr-siegel { position: absolute; top: 45%; left: 50%; transform: translate(-50%, -50%); width: 34px; height: 34px; border-radius: 50%; background: #8c2f24; color: #f3e2a9; display: flex; align-items: center; justify-content: center; font-size: 1.2rem; box-shadow: 0 2px 4px #000; }
+
+.pz-feld svg, .pz-fund svg, .pz-vorrat svg { width: 80%; height: 80%; }
+.pz-feld.fels { background: rgba(60,50,40,.6); border-color: #5e5444; }
+.pz-fund.ziel { position: relative; border-color: #c9e3a5; }
+.pz-fund.ziel b { position: absolute; bottom: -2px; right: 2px; font-size: .75rem; color: var(--tinte); }
+.pz-fund.ziel.fertig { background: #dfe8d6; }
+.pz-feld.igel { background: #cbbfa6; }
+.wd-stein.joker { color: #f3e2a9; text-shadow: 0 0 6px #f3e2a9; }

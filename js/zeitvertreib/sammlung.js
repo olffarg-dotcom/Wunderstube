@@ -1,64 +1,112 @@
-/* Zeitvertreib an Bord – Spielesammlung neben dem Story-Modus (konzept-v0.1 Abschn. 6).
-   Frei spielbar, verdient Reisepunkte (Tagesgrenze) und Perlen. Alle Spiele sind thematische Eigenentwürfe ohne Buchgrundlage †.
-   Ein Spiel meldet sich mit Zeitvertreib.registrieren({ id, titel, sym, kurz, regeln, art: 'level'|'endlos', sternPunkte?, starten(feld, ctx) }) an.
-   starten() gibt ein Objekt zurück, das stopp() haben darf. */
+/* Wunderstube – Spielesammlung neben dem Story-Modus (minispiele-v0.1, konzept-v0.1 Abschn. 6).
+   Frei spielbar, verdient Reisepunkte (Tagesgrenze) und Perlen. Alle Spiele sind Eigenentwürfe ohne Buchgrundlage †.
+   Level-Spiele haben feste, vorab erzeugte und per Löser geprüfte Level (window.WUNDERSTUBE_LEVEL[id], tools/wunderstube/).
+   Je 10 Level ein Block: Level 1 führt eine Regel ein, Level 10 ist das Meisterstück (doppelte Belohnung, Siegel).
+   Anmeldung: Zeitvertreib.registrieren({ id, titel, sym, kurz, regeln, art: 'level'|'endlos', bloecke?: [Text je Block],
+   dreiSterne?: Text, sternPunkte? (endlos), starten(feld, ctx) → { stopp() } }). */
 (function () {
   'use strict';
   const { $, sterneText } = Spiel.hilfen;
   const K = Spiel.konto;
   const spiele = [];
+  const LEVEL = () => window.WUNDERSTUBE_LEVEL || {};
 
-  // Belohnung je Ergebnis († Startwerte): 1–2 Sterne = 1 Reisepunkt, 3 Sterne = 2; Perlen = Sterne.
-  const belohnung = s => ({ rp: s >= 3 ? 2 : s >= 1 ? 1 : 0, perlen: s });
+  // Belohnung († Startwerte): 1–2 Sterne = 1 Reisepunkt, 3 Sterne = 2; Perlen = Sterne. Meisterstück doppelt.
+  const belohnung = (s, meister) => { const f = meister ? 2 : 1; return { rp: (s >= 3 ? 2 : s >= 1 ? 1 : 0) * f, perlen: s * f }; };
 
-  // Zufallszahlen mit Startwert: Level n ist für alle Spieler gleich.
   function zufall(seed) {
     let a = seed >>> 0;
     return function () { a |= 0; a = a + 0x6D2B79F5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; };
   }
   const daten = id => { const st = K.stand(); st.zv = st.zv || {}; return (st.zv[id] = st.zv[id] || { level: 1, rekord: 0, sterne: {} }); };
+  const anzahl = sp => (LEVEL()[sp.id] || []).length;
+  const sterneSumme = d => Object.values(d.sterne || {}).reduce((a, b) => a + b, 0);
+  const heute = () => new Date().toLocaleDateString('sv');
+
+  let laufend = null;
+  const anhalten = () => { if (laufend) { laufend.stopp && laufend.stopp(); laufend = null; } };
 
   function sammlung() {
-    if (laufend) { laufend.stopp && laufend.stopp(); laufend = null; }
+    anhalten();
     const st = K.stand();
-    const tag = st.rpTag && st.rpTag.datum === new Date().toLocaleDateString('sv') ? st.rpTag.n : 0;
-    Spiel.zeige($('div', { class: 'schirm uebersicht zv-sammlung' },
-      $('h1', { text: 'Zeitvertreib an Bord' }),
-      $('p', { class: 'unter', text: 'Spiele für zwischendurch – sie bringen Reisepunkte und Perlen' }),
+    const tag = st.rpTag && st.rpTag.datum === heute() ? st.rpTag.n : 0;
+    Spiel.zeige($('div', { class: 'schirm uebersicht ws-sammlung' },
+      $('h1', { text: 'Die Wunderstube' }),
+      $('p', { class: 'unter', text: 'Kleine Spiele aus Märchen und Abenteuern – sie bringen Reisepunkte und Perlen' }),
       $('div', { class: 'konto' },
         $('span', { class: 'werte', text: `◉ ${st.perlen} Perlen` }),
         $('span', { class: 'werte rp', text: K.rpText() })),
       $('p', { class: 'hinweis-klein', text: `Heute verdient: ${tag}/${K.regeln.rpTagZeitvertreib} Reisepunkte. Perlen gibt es ohne Grenze.` }),
       $('div', { class: 'zv-kacheln' }, spiele.map(sp => {
-        const d = daten(sp.id);
-        return $('button', { class: 'zv-kachel', onclick: () => starten(sp) },
+        const d = daten(sp.id), n = anzahl(sp);
+        const stand = sp.art === 'level' ? `Level ${Math.min(d.level, n)} von ${n} · ${sterneSumme(d)} ★` : (d.rekord ? `Rekord ${d.rekord}` : 'Bonusspiel ohne Ende');
+        return $('button', { class: 'zv-kachel' + (sp.art === 'endlos' ? ' bonus' : ''), onclick: () => sp.art === 'level' ? pfad(sp) : starten(sp) },
           $('span', { class: 'zv-sym', text: sp.sym }),
           $('span', { class: 'zv-titel', text: sp.titel }),
           $('span', { class: 'zv-kurz', text: sp.kurz }),
-          $('span', { class: 'zv-stand', text: sp.art === 'level' ? `Level ${d.level}` : (d.rekord ? `Rekord ${d.rekord}` : 'noch kein Rekord') }));
+          $('span', { class: 'zv-stand', text: stand }));
       })),
       $('button', { text: '← Zur Geschichte', onclick: () => Spiel.uebersicht() }),
-      $('p', { class: 'hinweis-klein', text: 'Die Spiele sind eigene Entwürfe im Meeres-Thema, nicht aus dem Buch. Werte (Punkte, Belohnungen) sind Startwerte.' })
+      $('p', { class: 'hinweis-klein', text: 'Die Spiele sind eigene Entwürfe, nicht aus den Büchern. Werte (Punkte, Belohnungen) sind Startwerte.' })
     ));
   }
 
-  let laufend = null;
+  // Levelpfad: Blöcke à 10 Level, Meisterstück am Blockende
+  function pfad(sp) {
+    anhalten();
+    const d = daten(sp.id), n = anzahl(sp), bloecke = Math.ceil(n / 10);
+    const aktBlock = Math.floor((Math.min(d.level, n) - 1) / 10);
+    const seite = $('div', { class: 'schirm uebersicht ws-pfad' });
+    $(seite, {},
+      $('div', { class: 'ws-kopf' },
+        $('button', { 'aria-label': 'Zur Wunderstube', text: '←', onclick: sammlung }),
+        $('h1', { text: sp.sym + ' ' + sp.titel }),
+        $('button', { 'aria-label': 'Spielregeln', text: '?', onclick: () => regelnZeigen(sp, seite) })),
+      $('p', { class: 'unter', text: `${sterneSumme(d)} von ${n * 3} Sternen` }),
+      Array.from({ length: bloecke }, (_, b) => {
+        const von = b * 10 + 1, offen = von <= d.level, siegel = (d.sterne[von + 9] || 0) > 0;
+        return $('section', { class: 'ws-block' + (offen ? '' : ' zu') + (b === aktBlock ? ' aktuell' : '') },
+          $('h2', {}, `Block ${b + 1}`, siegel ? $('span', { class: 'ws-siegel', 'aria-label': 'Siegel', text: ' ❦' }) : null),
+          sp.bloecke && sp.bloecke[b] ? $('p', { class: 'ws-regel', text: sp.bloecke[b] }) : null,
+          $('div', { class: 'ws-level' }, Array.from({ length: Math.min(10, n - b * 10) }, (_, i) => {
+            const nr = von + i, frei = nr <= d.level, s = d.sterne[nr] || 0, meister = nr % 10 === 0;
+            return $('button', { class: 'ws-lv' + (meister ? ' meister' : '') + (nr === d.level ? ' jetzt' : ''), disabled: !frei,
+              'aria-label': `Level ${nr}${meister ? ', Meisterstück' : ''}${frei ? `, ${s} Sterne` : ', gesperrt'}`,
+              onclick: () => starten(sp, nr) },
+              $('span', { class: 'nr', text: meister ? '♛' : String(nr) }),
+              $('span', { class: 'st', text: frei ? (s ? '★'.repeat(s) : '·') : '🔒' }));
+          })));
+      }));
+    Spiel.zeige(seite);
+    const akt = seite.querySelector('.ws-block.aktuell'); if (akt && akt.scrollIntoView) akt.scrollIntoView({ block: 'center' });
+  }
+
+  function regelnZeigen(sp, el, weiter) {
+    const o = $('div', { class: 'overlay', role: 'dialog', 'aria-label': sp.titel },
+      $('div', { class: 'karton' }, $('h2', { text: sp.titel }), sp.regeln.split('\n').map(z => $('p', { text: z })),
+        $('button', { class: 'haupt', text: 'Verstanden', onclick: () => { o.remove(); weiter && weiter(); } })));
+    el.append(o);
+  }
+
   function starten(sp, levelNr) {
-    if (laufend) { laufend.stopp && laufend.stopp(); laufend = null; }
-    const d = daten(sp.id);
-    const level = sp.art === 'level' ? (levelNr || d.level) : null;
+    anhalten();
+    const d = daten(sp.id), alle = LEVEL()[sp.id] || [];
+    const level = sp.art === 'level' ? Math.min(levelNr || d.level, alle.length) : null;
+    const lv = level ? alle[level - 1] : null;
+    const meister = !!level && level % 10 === 0;
     let vorbei = false;
     const elAnzeige = $('div', { class: 'anzeige', 'aria-live': 'polite' });
     const elRueck = $('button', { 'aria-label': 'Zug zurücknehmen', text: '↶', disabled: true, hidden: true });
     const elAufgabe = $('div', { class: 'aufgabe zv-aufgabe' });
     const feld = $('div', { class: 'feld zv-feld' });
-    const el = $('div', { class: `schirm zv zv-${sp.id}` },
+    const zurueck = () => level ? pfad(sp) : sammlung();
+    const el = $('div', { class: `schirm zv ws zv-${sp.id}` },
       $('div', { class: 'leiste' },
-        $('button', { 'aria-label': 'Zur Sammlung', text: '☰', onclick: () => sammlung() }),
-        $('span', { class: 'zv-name', text: sp.sym + ' ' + sp.titel + (level ? ` · ${level}` : '') }),
+        $('button', { 'aria-label': level ? 'Zum Levelpfad' : 'Zur Wunderstube', text: '☰', onclick: zurueck }),
+        $('span', { class: 'zv-name', text: sp.sym + (level ? ` ${level}${meister ? ' ♛' : ''}` : ' ' + sp.titel) }),
         elAnzeige, elRueck,
         $('button', { 'aria-label': 'Neu beginnen', text: '↺', onclick: () => starten(sp, level) }),
-        $('button', { 'aria-label': 'Spielregeln', text: '?', onclick: () => regeln() })),
+        $('button', { 'aria-label': 'Spielregeln', text: '?', onclick: () => regelnZeigen(sp, el) })),
       elAufgabe, feld);
     Spiel.zeige(el);
     let rueckFn = null;
@@ -70,54 +118,60 @@
           knoepfe.map(([t, f, haupt]) => $('button', { class: haupt ? 'haupt' : '', text: t, onclick: () => { o.remove(); f && f(); } }))));
       el.append(o); return o;
     }
-    function regeln() { overlay(sp.titel, sp.regeln.split('\n').map(z => $('p', { text: z })), [['Verstanden', null, true]]); }
-    function abschluss(s, zeilen, knoepfe) {
+    let inst = null;
+    function abschluss(s, zeilen, knoepfe, extra) {
       vorbei = true; inst && inst.stopp && inst.stopp();
-      const b = s > 0 ? K.gutschrift(belohnung(s)) : null;
-      const lohn = b ? [`+${b.perlen} Perlen`, b.rp ? `+${b.rp} Reisepunkte` : (belohnung(s).rp ? 'Tagesgrenze für Reisepunkte erreicht' : null)].filter(Boolean).join(' · ') : null;
-      overlay(s > 0 ? 'Geschafft' : 'Vorbei', [
+      const soll = belohnung(s, meister);
+      const b = s > 0 ? K.gutschrift(soll) : null;
+      const lohn = b ? [`+${b.perlen} Perlen`, b.rp ? `+${b.rp} Reisepunkte` : (soll.rp ? 'Tagesgrenze für Reisepunkte erreicht' : null)].filter(Boolean).join(' · ') : null;
+      overlay(s > 0 ? (meister ? 'Meisterstück!' : 'Geschafft') : 'Knapp daneben', [
         s > 0 ? $('div', { class: 'grosse-sterne', 'aria-label': `${s} von 3 Sternen`, text: sterneText(s) }) : null,
-        ...zeilen.map(z => $('p', { text: z })),
-        lohn ? $('p', { text: lohn }) : null
+        ...zeilen.filter(Boolean).map(z => $('p', { text: z })),
+        lohn ? $('p', { class: 'ws-lohn', text: lohn }) : null,
+        extra || null
       ], knoepfe);
     }
     const ctx = {
-      $, level, zufall: zufall((level || Date.now()) * 7919 + sp.id.length),
+      $, level, lv, meister, zufall: zufall((level || Date.now()) * 7919 + sp.id.length),
       daten: d,
       get vorbei() { return vorbei; },
       anzeige(t) { elAnzeige.textContent = t; },
       aufgabe(t) { elAufgabe.textContent = t; },
       rueck(fn, an) { rueckFn = fn; elRueck.hidden = !fn; elRueck.disabled = !fn || !an; },
       meldung: (t, ms) => Spiel.meldung(t, ms),
-      // Level-Spiele: gewonnen mit Sternen, verloren ohne Belohnung (neu versuchen ist frei)
       gewonnen(s, text) {
         if (vorbei) return;
+        const erstesMal = !d.sterne[level];
         d.sterne[level] = Math.max(d.sterne[level] || 0, s);
         if (level === d.level) d.level++;
         K.speichern();
-        abschluss(s, [text || ''], [['Nächstes Level', () => starten(sp, level + 1), true], ['Zur Sammlung', sammlung]]);
+        const siegel = meister && erstesMal ? $('p', { class: 'ws-siegel-text' }, $('span', { class: 'ws-siegel', text: '❦' }), ` Siegel für Block ${level / 10}!`) : null;
+        const weiter = level < alle.length ? [['Nächstes Level', () => starten(sp, level + 1), true]] : [];
+        abschluss(s, [text, s < 3 && sp.dreiSterne ? `3 Sterne: ${sp.dreiSterne}` : ''], [...weiter, ['Levelpfad', () => pfad(sp), !weiter.length]], siegel);
       },
-      verloren(text) {
+      // knapp: wie wenig gefehlt hat (z. B. „Nur noch 2 Steine!“)
+      verloren(text, knapp) {
         if (vorbei) return;
-        abschluss(0, [text || 'Nicht geschafft.', 'Neu versuchen kostet nichts.'], [['Nochmal', () => starten(sp, level), true], ['Zur Sammlung', sammlung]]);
+        abschluss(0, [knapp, text || 'Nicht geschafft.', 'Neu versuchen kostet nichts.'], [['Nochmal', () => starten(sp, level), true], ['Levelpfad', () => pfad(sp)]]);
       },
-      // Endlos-Spiele: Runde vorbei mit Punktzahl; Sterne nach sp.sternPunkte
       runde(punkte, text) {
         if (vorbei) return;
         const g = sp.sternPunkte, s = punkte >= g[2] ? 3 : punkte >= g[1] ? 2 : punkte >= g[0] ? 1 : 0;
         const neu = punkte > (d.rekord || 0); if (neu) d.rekord = punkte; K.speichern();
         abschluss(s, [text || '', `${punkte} Punkte${neu ? ' – neuer Rekord!' : ` (Rekord ${d.rekord})`}`,
-          s < 3 ? `Nächster Stern ab ${g[s]} Punkten.` : ''], [['Neue Runde', () => starten(sp), true], ['Zur Sammlung', sammlung]]);
+          s < 3 ? `Nächster Stern ab ${g[s]} Punkten.` : ''], [['Neue Runde', () => starten(sp), true], ['Zur Wunderstube', sammlung]]);
       },
       overlay
     };
-    const inst = sp.starten(feld, ctx);
+    inst = sp.starten(feld, ctx);
     laufend = inst;
-    if (!d.gesehen) { d.gesehen = true; K.speichern(); regeln(); }
+    if (!d.gesehen) { d.gesehen = true; K.speichern(); regelnZeigen(sp, el); }
+    else if (lv && lv.neu) overlay('Neu in diesem Block', [$('p', { text: lv.neu })], [['Los', null, true]]);
   }
 
   window.Zeitvertreib = {
     registrieren(sp) { spiele.push(sp); },
-    sammlung, starten: (id, n) => starten(spiele.find(s => s.id === id), n), _zufall: zufall, spiele, _laufend: () => laufend
+    sammlung, pfad: id => pfad(spiele.find(s => s.id === id)),
+    starten: (id, n) => starten(spiele.find(s => s.id === id), n), _zufall: zufall, spiele, _laufend: () => laufend
   };
 })();

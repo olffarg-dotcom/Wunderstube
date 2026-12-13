@@ -155,8 +155,8 @@
     const o = $('div', { class: 'overlay', role: 'dialog', 'aria-label': 'Zu wenig Reisepunkte' },
       $('div', { class: 'karton' }, $('h2', { text: 'Zu wenig Reisepunkte' }),
         $('p', { text: `Die Reise zu „${lv.titel}“ kostet ${REGELN.rpLevel} Reisepunkt.` }), $('p', { text: rpText() }),
-        $('p', { text: 'Im Zeitvertreib an Bord kannst du Reisepunkte verdienen.' }),
-        window.Zeitvertreib ? $('button', { class: 'haupt', text: '⚓ Zum Zeitvertreib', onclick: () => Zeitvertreib.sammlung() }) : null,
+        $('p', { text: 'In der Wunderstube kannst du mit kleinen Spielen Reisepunkte verdienen.' }),
+        window.Zeitvertreib ? $('button', { class: 'haupt', text: '📖 Zur Wunderstube', onclick: () => Zeitvertreib.sammlung() }) : null,
         $('button', { text: 'Zur Übersicht', onclick: uebersicht })));
     wurzel.append(o);
   }
@@ -174,7 +174,7 @@
       $('div', { class: 'konto' },
         $('span', { class: 'werte', text: `◉ ${stand.perlen} Perlen · ${stand.ep} EP` }),
         $('span', { class: 'werte rp', text: rpText() })),
-      window.Zeitvertreib ? $('button', { class: 'zv-knopf haupt', text: '⚓ Zeitvertreib an Bord – Reisepunkte verdienen', onclick: () => Zeitvertreib.sammlung() }) : null,
+      window.Zeitvertreib ? $('button', { class: 'zv-knopf haupt', text: '📖 Wunderstube – Spiele für Reisepunkte', onclick: () => Zeitvertreib.sammlung() }) : null,
       Object.entries(kapitel).map(([nr, k]) => $('section', { class: 'kapitel' },
         $('h2', { text: `Kapitel ${nr}: ${k.titel}` }),
         $('div', { class: 'levelliste' }, k.liste.map(l => {
