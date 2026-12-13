@@ -27,6 +27,10 @@ Spielbar: Kapitel 1 und 2 komplett (je 7 Level). Wunderstube mit 8 Spielen × 10
 - Szenenbild: `bilder/kapKK/kKK_NN_name.webp`. Lösungsbild (Auflösung nach dem Rätsel): `bilder/kapKK/kKK_NNb_name.webp` – der Generator (`tools/erzeugen/k01.py`, `k02.py`) findet es automatisch; fehlt es, bleibt das Szenenbild.
 - Begriffe mit Erklärung (antippbar im Text): `js/begriffe.js`.
 
+## Bilder-Werkstatt (bilder.html)
+`bilder.html` zeigt alle Bild-Prompts und welche Bilder noch fehlen; je Bild Knöpfe „Prompt kopieren“ und „Dateiname kopieren“ (ohne Endung), dazu „Erledigt“ (merkt sich das Gerät). Auf dem Handy: https://olffarg-dotcom.github.io/Wunderstube/bilder.html
+Die Liste steht in `js/bilderliste.js` und wird von `node tools/bilderliste.mjs [Ordner …]` erzeugt (läuft auch am Ende von `node tools/bundle.mjs`). Gelesen werden alle `bildprompts-*.md` und das neueste `bildstil-v*.md` aus `../../knowledge/claude` und `../../entwuerfe` (Projektordner). Neue Prompt-Dokumente kommen so automatisch hinein. Ob ein Bild im Spiel liegt, prüft die Seite zusätzlich beim Öffnen (`bilder/kapKK/<name>.webp`).
+
 ## Kapitel 2 – Bilder nachtragen
 - Bis die Bilder da sind, zeigt das Spiel Platzhalter (`bilder/kap02/*.svg`, erzeugt mit `tools/erzeugen/platzhalter_k02.py`).
 - Echtes Bild als `bilder/kap02/k02_NN_name.webp` ablegen, dann `python3 tools/erzeugen/k02.py` und `node tools/bundle.mjs` – der Generator nimmt automatisch das WebP.
