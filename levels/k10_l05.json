@@ -1,0 +1,118 @@
+{
+ "id": "k10_l05",
+ "kapitel": 10,
+ "kapitelTitel": "Atlantis und die Kohlenminen",
+ "level": 5,
+ "titel": "Platons Bericht",
+ "buch": "Bd. 2, Kap. 9 (Schluss)",
+ "bild": "bilder/kap10/k10_05_platons-bericht.svg",
+ "szene": "Platon hat die Geschichte im „Timaios“ und „Kritias“ aufgeschrieben, wie Solon sie gehört hatte. Arronax erinnert sich, während er auf dem Gipfel steht und die Trümmer der Urzeit beinahe mit Händen greifen kann. Nemo lehnt an einer bemoosten Säule, in stummes Träumen versunken.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Platons Bericht: Ordne die Geschichte. Eine Karte stimmt nicht.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    },
+    {
+     "id": "g7",
+     "label": "Schluss"
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Solon spricht mit weisen Greisen aus Saïs."
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Ein Greis erzählt von einer viel älteren Stadt Athen."
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Die Atlanten herrschen über ein riesiges Festland."
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Ihre Herrschaft reicht bis Ägypten."
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Sie wollen auch Griechenland beherrschen."
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Sie weichen vor den Hellenen zurück."
+    },
+    {
+     "id": "k7",
+     "platz": "g7",
+     "text": "Überschwemmung und Erdbeben: In einer Nacht und einem Tag verschwindet die Atlantis."
+    },
+    {
+     "id": "s1",
+     "platz": null,
+     "text": "Die Hellenen erobern die Atlantis."
+    }
+   ],
+   "minZuege": 7,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Erst Solon und der Greis, dann Größe und Macht der Atlanten, ihr Rückzug und zuletzt der Untergang. Erobert hat die Atlantis niemand."
+   ],
+   "notiz": "Platons Bericht (Bd. 2, Kap. 9): Solon unterhielt sich mit weisen Greisen aus Saïs. Einer erzählte von einer viel älteren Stadt Athen, die von den Atlanten angegriffen worden war. Die Atlanten besaßen ein Festland, größer als Afrika und Asien zusammen, vom zwölften bis zum vierzigsten Grad nördlicher Breite. Ihre Herrschaft reichte bis Ägypten. Sie wollten sie auch über Griechenland ausdehnen, mussten aber vor dem Widerstand der Hellenen zurückweichen. Jahrhunderte vergingen. Dann kamen Überschwemmung und Erdbeben, und in einer Nacht und einem Tag verschwand die Atlantis."
+  },
+  {
+   "mechanik": "zahlenrad",
+   "ohneZeit": true,
+   "aufgabe": "Das Festland der Atlanten war größer als Afrika und Asien zusammen.",
+   "frage": "Es reichte vom 12. bis zum 40. Grad nördlicher Breite. Über wie viele Breitengrade?",
+   "vorText": "40 − 12 =",
+   "nachText": "Grad",
+   "loesung": 28,
+   "stellen": 2,
+   "tipps": [
+    "Ziehe den südlichsten Grad vom nördlichsten ab."
+   ]
+  }
+ ],
+ "aufloesung": "Ihre höchsten Gipfel ragen noch heute aus dem Meer: Madeira, die Azoren, die Kanarischen und die Kapverdischen Inseln. Eine volle Stunde bleiben die beiden auf dem Gipfel. Aus der Tiefe dringt Getöse herauf. Da scheint der Mond durch das Wasser und wirft bleiche Strahlen auf den versunkenen Kontinent. Nemo erhebt sich, wirft einen letzten Blick hinab und winkt. Als sie wieder an Bord sind, trifft das erste Morgenrot die Oberfläche.",
+ "belohnung": {
+  "ep": 150,
+  "perlen": 15,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Solon",
+  "text": "Athenischer Gesetzgeber; nach Platon hörte er die Geschichte der Atlantis von Greisen in der ägyptischen Stadt Saïs."
+ }
+}

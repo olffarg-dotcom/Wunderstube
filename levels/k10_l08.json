@@ -1,0 +1,158 @@
+{
+ "id": "k10_l08",
+ "kapitel": 10,
+ "kapitelTitel": "Atlantis und die Kohlenminen",
+ "level": 8,
+ "titel": "Honig und Flut",
+ "buch": "Bd. 2, Kap. 10 (Schluss)",
+ "bild": "bilder/kap10/k10_08_der-bienenstock.svg",
+ "szene": "Conseil wundert sich über nichts mehr; Ned sucht nur einen Ausgang. „Wieder auf dem Lande“, sagt Conseil. – „Das nenn’ ich nicht Land. Wir sind nicht auf, sondern unter demselben.“ Am Fuß der Wände zieht sich ein sandiger Uferrand um den See. Sie steigen auf glasigen Trachyten, über Schluchten, auf Knien und auf dem Bauch. „Schade“, meint Ned, „dass die Öffnung nicht über dem Meeresspiegel liegt.“ – „Dann“, sagt Conseil, „hätte der Nautilus nicht hereinkommen können.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Der Rundgang im Vulkan: Ordne, was geschieht. Eine Karte geschieht nicht.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    },
+    {
+     "id": "g7",
+     "label": "Schluss"
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Am sandigen Ufer entlang"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Steiler Aufstieg über glasige Trachyte"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "In dreißig Meter Höhe: schwarze Basaltsäulen wie eine Kolonnade"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Bei zweihundertfünfzig Fuß ist kein Weiterkommen"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Ned findet einen Bienenstock"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Hinab zum Ufer: Meerfenchel und Muscheln"
+    },
+    {
+     "id": "k7",
+     "platz": "g7",
+     "text": "Schlaf in einer glitzernden Grotte"
+    },
+    {
+     "id": "s1",
+     "platz": null,
+     "text": "Ned klettert durch den Krater ins Freie"
+    }
+   ],
+   "minZuege": 7,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Erst unten am Ufer, dann hinauf bis zur Grenze, seitwärts zu den Bienen, wieder hinab und in die Grotte. Durch den Krater kommt niemand."
+   ],
+   "notiz": "Der Rundgang (Bd. 2, Kap. 10): Zuerst der sandige Uferrand. Dann steigen sie über glasige Trachyte auf. In etwa dreißig Meter Höhe treten schwarze Basalte als Säulen wie eine Kolonnade auf. Bei etwa zweihundertfünfzig Fuß hängt die Wölbung über; sie müssen seitwärts gehen. Dort wachsen Euphorbien und Heliotropien, und Ned findet in einem hohlen Baum einen Bienenstock. Sperber und Weihen fliegen im Dunkel. Wieder am Ufer wachsen Meerfenchel; Hummer, Krabben und Muscheln leben dort. Dann ruhen sie in einer glitzernden Grotte und schlafen ein. Über den Krater kann niemand hinaus: Oberhalb von hundert Fuß hängen die Wände über."
+  },
+  {
+   "mechanik": "sortieren-a",
+   "aufgabe": "Pflanze oder Tier? Wische, was im Vulkan lebt – oder tippe das Fach an.",
+   "tempo": 2,
+   "faecher": [
+    {
+     "id": "pflanze",
+     "name": "Pflanzen",
+     "symbol": "🌿",
+     "richtung": "links"
+    },
+    {
+     "id": "tier",
+     "name": "Tiere",
+     "symbol": "🐝",
+     "richtung": "rechts"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Euphorbien",
+     "fach": "pflanze"
+    },
+    {
+     "text": "Heliotropien",
+     "fach": "pflanze"
+    },
+    {
+     "text": "Meerfenchel",
+     "fach": "pflanze"
+    },
+    {
+     "text": "Bienen",
+     "fach": "tier"
+    },
+    {
+     "text": "Sperber",
+     "fach": "tier"
+    },
+    {
+     "text": "Hummer",
+     "fach": "tier"
+    },
+    {
+     "text": "Krabben",
+     "fach": "tier"
+    }
+   ],
+   "tipps": [
+    "† Euphorbien, Heliotropien und Meerfenchel wachsen; Bienen, Sperber, Hummer und Krabben sind Tiere."
+   ]
+  }
+ ],
+ "aufloesung": "Ned räuchert den Stock mit Schwefel und Blättern aus und gewinnt einige Pfund duftenden Honig: „Mit dem Teig vom Brotfruchtbaum gibt das einen Kuchen.“ – „Lebkuchen!“, ruft Conseil. In der Grotte, deren Wände vom Feuer glatt und mit Glimmer bestreut sind, schläft Arronax ein und träumt, er sei eine Muschel. „Auf! Das Wasser dringt ein!“ Sie retten sich auf den höchsten Punkt. „Es ist die Flut“, sagt Arronax. „Der Ozean steigt draußen, also steigt auch der See.“ Am nächsten Morgen fährt der Nautilus wieder auf hoher See.",
+ "belohnung": {
+  "ep": 200,
+  "perlen": 20,
+  "hinweis": "† Platzhalter",
+  "titel": "Wanderer von Atlantis"
+ },
+ "logbuch": {
+  "titel": "Gezeiten",
+  "text": "Das regelmäßige Steigen (Flut) und Fallen (Ebbe) des Meeres. Weil der Kratersee durch einen Kanal mit dem Ozean verbunden ist, steigt er mit."
+ }
+}

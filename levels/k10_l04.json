@@ -1,0 +1,60 @@
+{
+ "id": "k10_l04",
+ "kapitel": 10,
+ "kapitelTitel": "Atlantis und die Kohlenminen",
+ "level": 4,
+ "titel": "Atlantis",
+ "buch": "Bd. 2, Kap. 9 (dritter Teil)",
+ "bild": "bilder/kap10/k10_04_atlantis.svg",
+ "szene": "Auf dem Gipfel blickt Arronax hinab. Der Berg ist ein Vulkan: Fünfzig Fuß unter der Spitze wirft ein Krater Lavaströme aus, keine Flammen, denn dafür fehlt unter Wasser der Sauerstoff der Luft. Wie eine ungeheure Fackel erleuchtet er die Ebene. Und dort liegt eine versunkene Stadt in Trümmern, ein ganzes versunkenes Pompeji. Arronax will reden, die Kupferkugel abreißen. Nemo hält ihn zurück, hebt ein Stück kreideartigen Gesteins auf und schreibt auf einen schwarzen Basaltfelsen ein einziges Wort.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "abfolge",
+   "aufgabe": "Die versunkene Stadt: Merke dir, was Arronax sieht, in seiner Reihenfolge.",
+   "wort": "Trümmer",
+   "bewegungen": [
+    "Eingestürzte Dächer",
+    "Zerfallene Tempel",
+    "Umgestürzte Säulen",
+    "Ein riesiger Aquädukt",
+    "Eine Akropolis wie ein Parthenon",
+    "Spuren eines Hafenkais",
+    "Mauern und Straßen"
+   ],
+   "runden": [
+    3,
+    5,
+    7
+   ],
+   "anzeigeMs": 1100,
+   "tipps": [
+    "† Dächer, Tempel, Säulen, Aquädukt, Akropolis, Hafenkai, Mauern und Straßen."
+   ],
+   "notiz": "Die versunkene Stadt (Bd. 2, Kap. 9): Arronax sieht eine Stadt in Trümmern: eingestürzte Dächer, zerfallene Tempel, umgestürzte Säulen, weiter hinaus einen riesigen Aquädukt, eine Akropolis mit den Formen eines Parthenon, die Spuren eines Hafenkais und lange Reihen zerfallener Mauern und verödeter Straßen.\n\nDer Berg erhebt sich nur sieben- bis achthundert Fuß über die Ebene, von der sie kamen; auf der anderen Seite aber aus doppelter Höhe."
+  },
+  {
+   "mechanik": "zahlenrad",
+   "ohneZeit": true,
+   "aufgabe": "Vom Gipfel blickt Arronax nach beiden Seiten.",
+   "frage": "Über die Ebene, von der sie kamen, erhebt sich der Berg etwa 800 Fuß. Auf der anderen Seite aus doppelter Höhe. Wie hoch dort?",
+   "vorText": "800 × 2 =",
+   "nachText": "Fuß",
+   "loesung": 1600,
+   "stellen": 4,
+   "tipps": [
+    "Doppelt heißt: mal zwei."
+   ]
+  }
+ ],
+ "aufloesung": "Das Wort heißt: **Atlantis**. Wie ein Blitz fährt es Arronax durch den Kopf. Platons Atlantis, das versunkene Festland! Viele Gelehrte, von Origenes bis Humboldt, hielten es für ein Märchen; andere, von Plinius bis Buffon, glaubten daran. Hier liegt es vor ihm, draußen vor den Säulen des Herkules, wo das mächtige Volk der Atlanten lebte.",
+ "belohnung": {
+  "ep": 180,
+  "perlen": 18,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Atlantis",
+  "text": "Sagenhaftes Festland, von dem Platon in seinen Dialogen „Timaios“ und „Kritias“ erzählt. Im Buch liegt es im Atlantik vor der Meerenge von Gibraltar."
+ }
+}

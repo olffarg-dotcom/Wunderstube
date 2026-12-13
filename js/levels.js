@@ -8585,5 +8585,934 @@ window.LEVELS = [
    "text": "Bucht an der Nordwestküste Spaniens. Am 22. Oktober 1702 wurden hier die spanischen Galionen mit ihrer Ladung aus Amerika versenkt. Nemo holt dort nach Bedarf Gold und Silber herauf."
   },
   "datei": "k09_l08.json"
+ },
+ {
+  "id": "k10_l01",
+  "kapitel": 10,
+  "kapitelTitel": "Atlantis und die Kohlenminen",
+  "level": 1,
+  "titel": "Kein Land in Sicht",
+  "buch": "Bd. 2, Kap. 9 (Anfang)",
+  "bild": "bilder/kap10/k10_01_kein-land-in-sicht.svg",
+  "szene": "Am Morgen des 19. Februar kommt Ned niedergeschlagen zu Arronax. „Der Kapitän musste gerade zu der Stunde anhalten, da wir entweichen wollten!“ – „Er hatte Geschäfte bei seinem Bankhaus“, sagt Arronax: dem Ozean, wo seine Schätze sicherer liegen als in den Staatskassen. Ned bedauert nur, dass er nicht selbst einen Ausflug nach Vigo machen konnte. „Es ist noch nicht aller Tage Abend.“ Im Salon zeigt der Kompass Süd-Süd-West: Der Nautilus kehrt Europa den Rücken.",
+  "sternzeit": null,
+  "schritte": [
+   {
+    "mechanik": "sortieren-c",
+    "aufgabe": "Der 19. Februar: Ordne, was geschieht. Eine Karte geschieht nicht.",
+    "plaetze": [
+     {
+      "id": "g1",
+      "label": "1."
+     },
+     {
+      "id": "g2",
+      "label": "2."
+     },
+     {
+      "id": "g3",
+      "label": "3."
+     },
+     {
+      "id": "g4",
+      "label": "4."
+     },
+     {
+      "id": "g5",
+      "label": "5."
+     },
+     {
+      "id": "g6",
+      "label": "6."
+     },
+     {
+      "id": "g7",
+      "label": "Schluss"
+     }
+    ],
+    "karten": [
+     {
+      "id": "k1",
+      "platz": "g1",
+      "text": "Der Kompass zeigt Süd-Süd-West."
+     },
+     {
+      "id": "k2",
+      "platz": "g2",
+      "text": "Gegen halb zwölf steigt der Nautilus auf."
+     },
+     {
+      "id": "k3",
+      "platz": "g3",
+      "text": "Ned ist schon auf der Plattform."
+     },
+     {
+      "id": "k4",
+      "platz": "g4",
+      "text": "Nur einige Segel am Horizont, kein Land."
+     },
+     {
+      "id": "k5",
+      "platz": "g5",
+      "text": "Um zwölf scheint kurz die Sonne, der Lieutenant nimmt die Höhe."
+     },
+     {
+      "id": "k6",
+      "platz": "g6",
+      "text": "Das Meer wird unruhig, die Luke schließt sich."
+     },
+     {
+      "id": "k7",
+      "platz": "g7",
+      "text": "Eine Stunde später steht die Lage auf der Karte."
+     },
+     {
+      "id": "s1",
+      "platz": null,
+      "text": "Im Nebel zeigt sich eine Küste."
+     }
+    ],
+    "minZuege": 7,
+    "zuglimitPuffer": 2,
+    "tipps": [
+     "† Nach der Uhr: Kompass am Morgen, halb zwölf auftauchen, zwölf Uhr Sonne, dann hinab und eine Stunde später die Karte. Land zeigt sich nicht."
+    ],
+    "notiz": "Der 19. Februar (Bd. 2, Kap. 9): Am Morgen zeigt der Kompass Süd-Süd-West. Gegen halb zwölf steigt der Nautilus auf; Ned ist schon auf der Plattform. Kein Land ist in Sicht, nur einige Segel am Horizont. Um zwölf scheint die Sonne einen Augenblick durch, und der Lieutenant nimmt die Höhe. Als das Meer unruhiger wird, steigen sie hinab und die Luke wird geschlossen. Eine Stunde danach ist die Lage auf der Karte eingetragen."
+   }
+  ],
+  "aufloesung": "Die Karte zeigt 16° 17' Länge und 33° 22' Breite, hundertfünfzig Lieues von der nächsten Küste. An Flucht ist nicht mehr zu denken; Ned ist zornig. Arronax dagegen fühlt sich, als wäre ihm eine Last abgenommen, und kehrt in Ruhe zu seinen Studien zurück. Am Abend um elf klopft unerwartet Kapitän Nemo: „Würde es Ihnen gefallen, den Meeresgrund in dunkler Nacht zu sehen?“",
+  "belohnung": {
+   "ep": 120,
+   "perlen": 12,
+   "hinweis": "† Platzhalter"
+  },
+  "logbuch": {
+   "titel": "Lieue",
+   "text": "Altes französisches Wegmaß, die „Meile“ der Seefahrer im Buch; hundertfünfzig Lieues trennen den Nautilus hier von der nächsten Küste."
+  },
+  "datei": "k10_l01.json"
+ },
+ {
+  "id": "k10_l02",
+  "kapitel": 10,
+  "kapitelTitel": "Atlantis und die Kohlenminen",
+  "level": 2,
+  "titel": "Der rote Schein",
+  "buch": "Bd. 2, Kap. 9 (erster Teil)",
+  "bild": "bilder/kap10/k10_02_der-rote-schein.svg",
+  "szene": "„Dieser Spaziergang wird ermüdend sein“, warnt Nemo. „Man muss weit gehen und einen Berg hinauf.“ Im Ankleidezimmer merkt Arronax: Niemand sonst kommt mit, nicht einmal Ned oder Conseil. Man gibt ihnen Luftbehälter und eisenbeschlagene Stöcke, aber keine Lampen. „Sie würden uns unnütz sein“, sagt Nemo. Gegen Mitternacht stehen sie in dreihundert Meter Tiefe auf dem Grund des Atlantischen Meeres. In der Ferne glänzt ein rötlicher Punkt, etwa zwei Meilen weit. Darauf gehen sie zu.",
+  "sternzeit": 45,
+  "schritte": [
+   {
+    "mechanik": "sortieren-a",
+    "aufgabe": "Die Nacht auf dem Meeresgrund: Sieht, hört oder fühlt Arronax es? Wische jede Karte – oder tippe das Fach an.",
+    "tempo": 2,
+    "faecher": [
+     {
+      "id": "sehen",
+      "name": "Sehen",
+      "symbol": "👁",
+      "richtung": "links"
+     },
+     {
+      "id": "hoeren",
+      "name": "Hören",
+      "symbol": "👂",
+      "richtung": "rechts"
+     },
+     {
+      "id": "fuehlen",
+      "name": "Fühlen",
+      "symbol": "✋",
+      "richtung": "oben"
+     }
+    ],
+    "karten": [
+     {
+      "text": "Der rötliche Schein in der Ferne",
+      "fach": "sehen"
+     },
+     {
+      "text": "Medusen und Seefedern leuchten schwach",
+      "fach": "sehen"
+     },
+     {
+      "text": "Die weißliche Leuchte des Nautilus, immer kleiner",
+      "fach": "sehen"
+     },
+     {
+      "text": "Über dem Kopf ein Nieseln und Knistern",
+      "fach": "hoeren"
+     },
+     {
+      "text": "Unter den Sohlen kracht es trocken wie Gebein",
+      "fach": "hoeren"
+     },
+     {
+      "text": "Die Füße bleiben im Schlamm stecken",
+      "fach": "fuehlen"
+     },
+     {
+      "text": "Der Fuß gleitet auf klebrigem Tang aus",
+      "fach": "fuehlen"
+     }
+    ],
+    "tipps": [
+     "† Licht und Schein: sehen. Nieseln und Krachen: hören. Schlamm und Tang unter den Füßen: fühlen."
+    ],
+    "notiz": "Der Weg zum Schein (Bd. 2, Kap. 9): In der Ferne leuchtet ein rötlicher Punkt. Die Füße bleiben oft in Schlamm stecken, der mit Algen durchknetet ist. Über dem Kopf hört Arronax ein Nieseln, das zu einem Knistern wird: Regen auf der Meeresoberfläche. Medusen und Seefedern beleuchten den Boden mit schwachem Schimmer. Der Fuß gleitet auf klebrigem Tang aus. Wendet er sich um, sieht er die weißliche Leuchte des Nautilus, die in der Ferne erblasst. Unter seinen Bleisohlen kracht es trocken, als zerträte er Gebein."
+   }
+  ],
+  "aufloesung": "Das Nieseln ist Regen, der auf die Meeresoberfläche prasselt. Arronax fühlt sich für einen Augenblick durchnässt – vom Wasser mitten im Wasser – und muss über den närrischen Gedanken lachen. Der Schein wächst und setzt den Horizont in Flammen. Ist es eine elektrische Erscheinung? Oder hat gar ein Mensch hier die Hand im Spiel? Nemo geht sicher voran; er kennt diese dunklen Pfade.",
+  "belohnung": {
+   "ep": 120,
+   "perlen": 12,
+   "hinweis": "† Platzhalter"
+  },
+  "logbuch": {
+   "titel": "Rühmkorff’scher Apparat",
+   "text": "Die elektrische Lampe der Taucher. In dieser Nacht bleibt sie an Bord: Der rote Schein leuchtet genug."
+  },
+  "datei": "k10_l02.json"
+ },
+ {
+  "id": "k10_l03",
+  "kapitel": 10,
+  "kapitelTitel": "Atlantis und die Kohlenminen",
+  "level": 3,
+  "titel": "Der versteinerte Wald",
+  "buch": "Bd. 2, Kap. 9 (zweiter Teil)",
+  "bild": "bilder/kap10/k10_03_der-versteinerte-wald.svg",
+  "szene": "Um ein Uhr früh erreichen sie die ersten Aufgänge des Berges. Davor liegt ein Wald aus abgestorbenen, blattlosen Bäumen, vom Wasser zu Stein geworden; hier und da ragen riesige Fichten auf. Ein versunkener Harzwald, unten düster, oben rot vom Schein. Felsen stürzen hinter ihnen mit dumpfem Getöse zusammen. Ein Fehltritt wäre verderblich – doch Arronax steigt trotz Kupferhelm und Bleisohlen fast so leicht wie eine Gämse.",
+  "sternzeit": null,
+  "schritte": [
+   {
+    "mechanik": "kurs",
+    "aufgabe": "Hinauf auf den Berg: Ziehe den Weg vom Nautilus durch alle Wegpunkte bis zur Hochfläche. Abgrund, steinerne Bäume und Felsen versperren den Weg.",
+    "breite": 6,
+    "hoehe": 10,
+    "wegpunkte": [
+     {
+      "x": 4,
+      "y": 9,
+      "name": "Der Nautilus"
+     },
+     {
+      "x": 0,
+      "y": 8,
+      "name": "Steinfelder mit leuchtenden Medusen"
+     },
+     {
+      "x": 0,
+      "y": 6,
+      "name": "Die ersten Aufgänge (ein Uhr früh)"
+     },
+     {
+      "x": 3,
+      "y": 4,
+      "name": "Der wankende Baumstamm über der Kluft"
+     },
+     {
+      "x": 4,
+      "y": 2,
+      "name": "Über der Baumgrenze"
+     },
+     {
+      "x": 1,
+      "y": 0,
+      "name": "Die Hochfläche mit den Ruinen"
+     }
+    ],
+    "sperren": [
+     {
+      "x": 0,
+      "y": 4,
+      "kurz": "▼",
+      "name": "Abgrund"
+     },
+     {
+      "x": 1,
+      "y": 4,
+      "kurz": "▼",
+      "name": "Abgrund"
+     },
+     {
+      "x": 2,
+      "y": 4,
+      "kurz": "▼",
+      "name": "Abgrund"
+     },
+     {
+      "x": 4,
+      "y": 4,
+      "kurz": "▼",
+      "name": "Abgrund"
+     },
+     {
+      "x": 5,
+      "y": 4,
+      "kurz": "▼",
+      "name": "Abgrund"
+     },
+     {
+      "x": 0,
+      "y": 5,
+      "kurz": "♣",
+      "name": "Versteinerte Bäume"
+     },
+     {
+      "x": 2,
+      "y": 5,
+      "kurz": "♣",
+      "name": "Versteinerte Bäume"
+     },
+     {
+      "x": 4,
+      "y": 5,
+      "kurz": "♣",
+      "name": "Versteinerte Bäume"
+     },
+     {
+      "x": 5,
+      "y": 5,
+      "kurz": "♣",
+      "name": "Versteinerte Bäume"
+     },
+     {
+      "x": 2,
+      "y": 6,
+      "kurz": "♣",
+      "name": "Versteinerte Bäume"
+     },
+     {
+      "x": 4,
+      "y": 6,
+      "kurz": "♣",
+      "name": "Versteinerte Bäume"
+     },
+     {
+      "x": 5,
+      "y": 3,
+      "kurz": "♣",
+      "name": "Versteinerte Bäume"
+     },
+     {
+      "x": 1,
+      "y": 3,
+      "kurz": "♣",
+      "name": "Versteinerte Bäume"
+     },
+     {
+      "x": 2,
+      "y": 8,
+      "kurz": "▒",
+      "name": "Felsen"
+     },
+     {
+      "x": 3,
+      "y": 8,
+      "kurz": "▒",
+      "name": "Felsen"
+     },
+     {
+      "x": 5,
+      "y": 7,
+      "kurz": "▒",
+      "name": "Felsen"
+     },
+     {
+      "x": 2,
+      "y": 1,
+      "kurz": "▒",
+      "name": "Felsen"
+     },
+     {
+      "x": 3,
+      "y": 1,
+      "kurz": "▒",
+      "name": "Felsen"
+     },
+     {
+      "x": 5,
+      "y": 1,
+      "kurz": "▒",
+      "name": "Felsen"
+     },
+     {
+      "x": 3,
+      "y": 0,
+      "kurz": "▒",
+      "name": "Felsen"
+     },
+     {
+      "x": 0,
+      "y": 2,
+      "kurz": "▒",
+      "name": "Felsen"
+     }
+    ],
+    "zuglimitPuffer": 4,
+    "rasterHinweis": "Über die Kluft führt nur der wankende Baumstamm.",
+    "tipps": [
+     "† Erst nach links zu den Steinfeldern, hinauf zu den Aufgängen, dann zum Baumstamm über der Kluft."
+    ],
+    "minZuege": 22,
+    "notiz": "Der Aufstieg (Bd. 2, Kap. 9): Erst der schlammige Grund, dann Steinfelder, die Medusen schwach beleuchten. Um ein Uhr früh erreichen sie die ersten Aufgänge, durch einen Wald versteinerter Bäume. Arronax springt über einen tiefen Spalt und wagt sich über einen wankenden Baumstamm, der über eine Kluft führt. Zwei Stunden nach dem Aufbruch sind sie über der Baumgrenze, dann auf einer Hochfläche mit Ruinen."
+   }
+  ],
+  "aufloesung": "Zwei Stunden nach dem Aufbruch sind sie über der Baumgrenze. Fische fliehen vor ihren Tritten wie Vögel im Gesträuch. Aus Spalten und Grotten leuchten tausend Punkte: die Augen riesiger Krebse, Hummer, die sich wie Hellebardiere recken, Krabben wie Kanonen auf ihren Lafetten. Nemo achtet nicht darauf. Auf einer Hochfläche liegen Steintrümmer, die Menschenhand verraten: Formen von Schlössern und Tempeln, von Tang überwachsen wie von Efeu. Arronax fasst Nemo am Arm. Der schüttelt den Kopf und zeigt zum Gipfel: Weiter!",
+  "belohnung": {
+   "ep": 150,
+   "perlen": 15,
+   "hinweis": "† Platzhalter"
+  },
+  "logbuch": {
+   "titel": "Versteinerter Wald",
+   "text": "Bäume, die vom Wasser „aus dem Pflanzen- ins Mineralreich“ übergegangen sind; Arronax nennt ihn einen aufrecht stehenden Kohlenschatz."
+  },
+  "datei": "k10_l03.json"
+ },
+ {
+  "id": "k10_l04",
+  "kapitel": 10,
+  "kapitelTitel": "Atlantis und die Kohlenminen",
+  "level": 4,
+  "titel": "Atlantis",
+  "buch": "Bd. 2, Kap. 9 (dritter Teil)",
+  "bild": "bilder/kap10/k10_04_atlantis.svg",
+  "szene": "Auf dem Gipfel blickt Arronax hinab. Der Berg ist ein Vulkan: Fünfzig Fuß unter der Spitze wirft ein Krater Lavaströme aus, keine Flammen, denn dafür fehlt unter Wasser der Sauerstoff der Luft. Wie eine ungeheure Fackel erleuchtet er die Ebene. Und dort liegt eine versunkene Stadt in Trümmern, ein ganzes versunkenes Pompeji. Arronax will reden, die Kupferkugel abreißen. Nemo hält ihn zurück, hebt ein Stück kreideartigen Gesteins auf und schreibt auf einen schwarzen Basaltfelsen ein einziges Wort.",
+  "sternzeit": null,
+  "schritte": [
+   {
+    "mechanik": "abfolge",
+    "aufgabe": "Die versunkene Stadt: Merke dir, was Arronax sieht, in seiner Reihenfolge.",
+    "wort": "Trümmer",
+    "bewegungen": [
+     "Eingestürzte Dächer",
+     "Zerfallene Tempel",
+     "Umgestürzte Säulen",
+     "Ein riesiger Aquädukt",
+     "Eine Akropolis wie ein Parthenon",
+     "Spuren eines Hafenkais",
+     "Mauern und Straßen"
+    ],
+    "runden": [
+     3,
+     5,
+     7
+    ],
+    "anzeigeMs": 1100,
+    "tipps": [
+     "† Dächer, Tempel, Säulen, Aquädukt, Akropolis, Hafenkai, Mauern und Straßen."
+    ],
+    "notiz": "Die versunkene Stadt (Bd. 2, Kap. 9): Arronax sieht eine Stadt in Trümmern: eingestürzte Dächer, zerfallene Tempel, umgestürzte Säulen, weiter hinaus einen riesigen Aquädukt, eine Akropolis mit den Formen eines Parthenon, die Spuren eines Hafenkais und lange Reihen zerfallener Mauern und verödeter Straßen.\n\nDer Berg erhebt sich nur sieben- bis achthundert Fuß über die Ebene, von der sie kamen; auf der anderen Seite aber aus doppelter Höhe."
+   },
+   {
+    "mechanik": "zahlenrad",
+    "ohneZeit": true,
+    "aufgabe": "Vom Gipfel blickt Arronax nach beiden Seiten.",
+    "frage": "Über die Ebene, von der sie kamen, erhebt sich der Berg etwa 800 Fuß. Auf der anderen Seite aus doppelter Höhe. Wie hoch dort?",
+    "vorText": "800 × 2 =",
+    "nachText": "Fuß",
+    "loesung": 1600,
+    "stellen": 4,
+    "tipps": [
+     "Doppelt heißt: mal zwei."
+    ]
+   }
+  ],
+  "aufloesung": "Das Wort heißt: **Atlantis**. Wie ein Blitz fährt es Arronax durch den Kopf. Platons Atlantis, das versunkene Festland! Viele Gelehrte, von Origenes bis Humboldt, hielten es für ein Märchen; andere, von Plinius bis Buffon, glaubten daran. Hier liegt es vor ihm, draußen vor den Säulen des Herkules, wo das mächtige Volk der Atlanten lebte.",
+  "belohnung": {
+   "ep": 180,
+   "perlen": 18,
+   "hinweis": "† Platzhalter"
+  },
+  "logbuch": {
+   "titel": "Atlantis",
+   "text": "Sagenhaftes Festland, von dem Platon in seinen Dialogen „Timaios“ und „Kritias“ erzählt. Im Buch liegt es im Atlantik vor der Meerenge von Gibraltar."
+  },
+  "datei": "k10_l04.json"
+ },
+ {
+  "id": "k10_l05",
+  "kapitel": 10,
+  "kapitelTitel": "Atlantis und die Kohlenminen",
+  "level": 5,
+  "titel": "Platons Bericht",
+  "buch": "Bd. 2, Kap. 9 (Schluss)",
+  "bild": "bilder/kap10/k10_05_platons-bericht.svg",
+  "szene": "Platon hat die Geschichte im „Timaios“ und „Kritias“ aufgeschrieben, wie Solon sie gehört hatte. Arronax erinnert sich, während er auf dem Gipfel steht und die Trümmer der Urzeit beinahe mit Händen greifen kann. Nemo lehnt an einer bemoosten Säule, in stummes Träumen versunken.",
+  "sternzeit": null,
+  "schritte": [
+   {
+    "mechanik": "sortieren-c",
+    "aufgabe": "Platons Bericht: Ordne die Geschichte. Eine Karte stimmt nicht.",
+    "plaetze": [
+     {
+      "id": "g1",
+      "label": "1."
+     },
+     {
+      "id": "g2",
+      "label": "2."
+     },
+     {
+      "id": "g3",
+      "label": "3."
+     },
+     {
+      "id": "g4",
+      "label": "4."
+     },
+     {
+      "id": "g5",
+      "label": "5."
+     },
+     {
+      "id": "g6",
+      "label": "6."
+     },
+     {
+      "id": "g7",
+      "label": "Schluss"
+     }
+    ],
+    "karten": [
+     {
+      "id": "k1",
+      "platz": "g1",
+      "text": "Solon spricht mit weisen Greisen aus Saïs."
+     },
+     {
+      "id": "k2",
+      "platz": "g2",
+      "text": "Ein Greis erzählt von einer viel älteren Stadt Athen."
+     },
+     {
+      "id": "k3",
+      "platz": "g3",
+      "text": "Die Atlanten herrschen über ein riesiges Festland."
+     },
+     {
+      "id": "k4",
+      "platz": "g4",
+      "text": "Ihre Herrschaft reicht bis Ägypten."
+     },
+     {
+      "id": "k5",
+      "platz": "g5",
+      "text": "Sie wollen auch Griechenland beherrschen."
+     },
+     {
+      "id": "k6",
+      "platz": "g6",
+      "text": "Sie weichen vor den Hellenen zurück."
+     },
+     {
+      "id": "k7",
+      "platz": "g7",
+      "text": "Überschwemmung und Erdbeben: In einer Nacht und einem Tag verschwindet die Atlantis."
+     },
+     {
+      "id": "s1",
+      "platz": null,
+      "text": "Die Hellenen erobern die Atlantis."
+     }
+    ],
+    "minZuege": 7,
+    "zuglimitPuffer": 2,
+    "tipps": [
+     "† Erst Solon und der Greis, dann Größe und Macht der Atlanten, ihr Rückzug und zuletzt der Untergang. Erobert hat die Atlantis niemand."
+    ],
+    "notiz": "Platons Bericht (Bd. 2, Kap. 9): Solon unterhielt sich mit weisen Greisen aus Saïs. Einer erzählte von einer viel älteren Stadt Athen, die von den Atlanten angegriffen worden war. Die Atlanten besaßen ein Festland, größer als Afrika und Asien zusammen, vom zwölften bis zum vierzigsten Grad nördlicher Breite. Ihre Herrschaft reichte bis Ägypten. Sie wollten sie auch über Griechenland ausdehnen, mussten aber vor dem Widerstand der Hellenen zurückweichen. Jahrhunderte vergingen. Dann kamen Überschwemmung und Erdbeben, und in einer Nacht und einem Tag verschwand die Atlantis."
+   },
+   {
+    "mechanik": "zahlenrad",
+    "ohneZeit": true,
+    "aufgabe": "Das Festland der Atlanten war größer als Afrika und Asien zusammen.",
+    "frage": "Es reichte vom 12. bis zum 40. Grad nördlicher Breite. Über wie viele Breitengrade?",
+    "vorText": "40 − 12 =",
+    "nachText": "Grad",
+    "loesung": 28,
+    "stellen": 2,
+    "tipps": [
+     "Ziehe den südlichsten Grad vom nördlichsten ab."
+    ]
+   }
+  ],
+  "aufloesung": "Ihre höchsten Gipfel ragen noch heute aus dem Meer: Madeira, die Azoren, die Kanarischen und die Kapverdischen Inseln. Eine volle Stunde bleiben die beiden auf dem Gipfel. Aus der Tiefe dringt Getöse herauf. Da scheint der Mond durch das Wasser und wirft bleiche Strahlen auf den versunkenen Kontinent. Nemo erhebt sich, wirft einen letzten Blick hinab und winkt. Als sie wieder an Bord sind, trifft das erste Morgenrot die Oberfläche.",
+  "belohnung": {
+   "ep": 150,
+   "perlen": 15,
+   "hinweis": "† Platzhalter"
+  },
+  "logbuch": {
+   "titel": "Solon",
+   "text": "Athenischer Gesetzgeber; nach Platon hörte er die Geschichte der Atlantis von Greisen in der ägyptischen Stadt Saïs."
+  },
+  "datei": "k10_l05.json"
+ },
+ {
+  "id": "k10_l06",
+  "kapitel": 10,
+  "kapitelTitel": "Atlantis und die Kohlenminen",
+  "level": 6,
+  "titel": "Über der Atlantis",
+  "buch": "Bd. 2, Kap. 10 (erster Teil)",
+  "bild": "bilder/kap10/k10_06_ueber-der-atlantis.svg",
+  "szene": "Am 20. Februar steht Arronax erst um elf Uhr auf. Der Nautilus fährt südwärts, zwanzig Meilen in der Stunde, in hundert Meter Tiefe. Durch die offenen Läden sieht Conseil noch einen Teil des versunkenen Kontinents: Der Nautilus gleitet nur zehn Meter über dem Boden, wie im Wagen eines Eilzuges. Arronax erzählt von den Atlanten, doch Conseil hört kaum zu. Zahlreiche Fische ziehen seine Blicke an, und er versinkt in der Klassifikation.",
+  "sternzeit": null,
+  "schritte": [
+   {
+    "mechanik": "sortieren-b",
+    "aufgabe": "Conseils Notizen: Lege jede Beschreibung zu ihrem Fisch.",
+    "tafeln": [
+     {
+      "id": "rochen",
+      "name": "Riesenrochen"
+     },
+     {
+      "id": "hai",
+      "name": "Blaugrüner Hai"
+     },
+     {
+      "id": "makaira",
+      "name": "Makaira"
+     },
+     {
+      "id": "schwert",
+      "name": "Schwertfisch"
+     },
+     {
+      "id": "trompete",
+      "name": "Trompetenfisch"
+     }
+    ],
+    "karten": [
+     {
+      "text": "Fünf Meter lang, schnellt sich über die Wasserfläche",
+      "passt": [
+       {
+        "tafel": "rochen",
+        "art": "stuetzt"
+       }
+      ]
+     },
+     {
+      "text": "Im Wasser fast unsichtbar durch seine Durchsichtigkeit",
+      "passt": [
+       {
+        "tafel": "hai",
+        "art": "stuetzt"
+       }
+      ]
+     },
+     {
+      "text": "Schwärzlich, drei Meter, ein scharfer Degen am Oberkiefer",
+      "passt": [
+       {
+        "tafel": "makaira",
+        "art": "stuetzt"
+       }
+      ]
+     },
+     {
+      "text": "Acht Meter lang, zieht truppweise, gehorcht seinem Weibchen auf einen Wink",
+      "passt": [
+       {
+        "tafel": "schwert",
+        "art": "stuetzt"
+       }
+      ]
+     },
+     {
+      "text": "Anderthalb Fuß lang, ohne Zähne noch Zunge",
+      "passt": [
+       {
+        "tafel": "trompete",
+        "art": "stuetzt"
+       }
+      ]
+     }
+    ],
+    "minZuege": 5,
+    "zuglimitPuffer": 2,
+    "tipps": [
+     "† Groß und springend: Rochen. Unsichtbar: Hai. Drei Meter mit Degen: Makaira. Acht Meter im Trupp: Schwertfisch. Ohne Zähne: Trompetenfisch."
+    ],
+    "notiz": "Conseils Fische (Bd. 2, Kap. 10): Rochen von riesenhafter Größe, fünf Meter lang, die sich über die Wasserfläche emporschnellen; ein blaugrüner Hai, wegen seiner Durchsichtigkeit im Wasser fast unsichtbar; Trompetenfische, anderthalb Fuß lang, ohne Zähne noch Zunge; schwärzliche Makaira, drei Meter lang, mit einem scharfen Degen am Oberkiefer; acht Meter lange Schwertfische, die truppweise ziehen und ihren Weibchen auf einen Wink gehorchen.\n\nUm elf Uhr fährt der Nautilus zwanzig Meilen in der Stunde nach Süden; um vier Uhr nachmittags wird der Boden steinig. † Angenommen: Er fährt die ganze Zeit gleich schnell."
+   },
+   {
+    "mechanik": "zahlenrad",
+    "ohneZeit": true,
+    "aufgabe": "Der Nautilus fährt über der Atlantis nach Süden.",
+    "frage": "Von elf Uhr bis vier Uhr nachmittags, zwanzig Meilen in der Stunde. Wie viele Meilen?",
+    "vorText": "5 × 20 =",
+    "nachText": "Meilen",
+    "loesung": 100,
+    "stellen": 3,
+    "tipps": [
+     "Von elf bis vier sind es fünf Stunden."
+    ]
+   }
+  ],
+  "aufloesung": "Um vier Uhr wird der Boden steinig: Basalttuff, Lava, schwefliger Obsidian. Im Süden versperrt eine hohe Wand jeden Ausweg; sie ragt wohl über den Meeresspiegel, eine der Kanarischen oder Kapverdischen Inseln. In der Nacht sieht Arronax durchs Wasser die Sterne im Schweif des Orion. Dann schließen sich die Läden. Am Morgen schwimmt der Nautilus an der Oberfläche, doch kein Schwanken verrät Wellen. Die Luke ist geschlossen, und ringsum ist es stockfinster.",
+  "belohnung": {
+   "ep": 150,
+   "perlen": 15,
+   "hinweis": "† Platzhalter"
+  },
+  "logbuch": {
+   "titel": "Schwertfisch",
+   "text": "Großer Fisch mit schwertförmig verlängertem Oberkiefer. Im Buch ziehen sie truppweise, acht Meter lang, mit sechs Fuß langen Schwertern."
+  },
+  "datei": "k10_l06.json"
+ },
+ {
+  "id": "k10_l07",
+  "kapitel": 10,
+  "kapitelTitel": "Atlantis und die Kohlenminen",
+  "level": 7,
+  "titel": "Unter der Erde",
+  "buch": "Bd. 2, Kap. 10 (zweiter Teil)",
+  "bild": "bilder/kap10/k10_07_unter-der-erde.svg",
+  "szene": "„Sind Sie’s, Herr Professor?“ ruft eine Stimme im Dunkel. „Wo sind wir?“ – „Unter der Erde.“ Über Arronax schimmert ein rundes Loch, dann flammt die Leuchte auf. Der Nautilus liegt still neben einer Uferwand wie an einem Kai. Ringsum ein See, von Felswänden umschlossen, zwei Meilen im Durchmesser, sechs Meilen im Umfang. „Mitten im Inneren eines erloschenen Vulkans“, sagt Nemo. „Während Sie schliefen, ist der Nautilus durch einen natürlichen Kanal, zehn Meter unter dem Meeresspiegel, hereingefahren. Hier ist sein Haupthafen.“ – „Aber der Nautilus bedarf doch keines Hafens?“",
+  "sternzeit": null,
+  "schritte": [
+   {
+    "mechanik": "sortieren-c",
+    "aufgabe": "Wozu ein Hafen? Lege Nemos Kette in die richtige Reihenfolge. Eine Karte gehört nicht dazu.",
+    "plaetze": [
+     {
+      "id": "g1",
+      "label": "Der Nautilus braucht …"
+     },
+     {
+      "id": "g2",
+      "label": "… dafür …"
+     },
+     {
+      "id": "g3",
+      "label": "… dafür …"
+     },
+     {
+      "id": "g4",
+      "label": "… dafür …"
+     },
+     {
+      "id": "g5",
+      "label": "… dafür …"
+     }
+    ],
+    "karten": [
+     {
+      "id": "k1",
+      "platz": "g1",
+      "text": "Elektrizität, um sich zu bewegen"
+     },
+     {
+      "id": "k2",
+      "platz": "g2",
+      "text": "Elemente, um Elektrizität zu erzeugen"
+     },
+     {
+      "id": "k3",
+      "platz": "g3",
+      "text": "Natrium (Sodium), um die Elemente zu nähren"
+     },
+     {
+      "id": "k4",
+      "platz": "g4",
+      "text": "Kohle, um das Natrium zu bereiten"
+     },
+     {
+      "id": "k5",
+      "platz": "g5",
+      "text": "Kohlenminen, um die Kohle zu gewinnen"
+     },
+     {
+      "id": "s1",
+      "platz": null,
+      "text": "Segel, um bei Windstille zu fahren"
+     }
+    ],
+    "minZuege": 5,
+    "zuglimitPuffer": 2,
+    "tipps": [
+     "† Jede Karte erklärt die vorige: Strom braucht Elemente, Elemente brauchen Natrium, Natrium braucht Kohle, Kohle braucht Minen."
+    ],
+    "notiz": "Nemos Kette (Bd. 2, Kap. 10): „Der Nautilus bedarf Elektrizität, um sich zu bewegen, Elemente zur Erzeugung seiner Elektrizität, Sodium, um die Elemente zu nähren, Kohle, um sein Sodium zu bereiten, und Kohlenminen, um seine Kohlen zu gewinnen.“ Sodium ist der alte Name für Natrium. Segel hat der Nautilus nicht."
+   }
+  ],
+  "aufloesung": "Hier bedeckt das Meer ganze Wälder der Urzeit, die zu Steinkohle geworden sind. Nemos Leute holen sie in ihren Taucheranzügen mit Hacke und Schaufel, wie in den Gruben von Newcastle. Wenn er die Kohle verbrennt, steigt Dampf aus dem Krater, und der Berg sieht aus wie ein tätiger Vulkan. Heute hat Nemo Eile: nur einen Tag, um Natrium an Bord zu laden. Arronax darf inzwischen die Höhle durchwandern.",
+  "belohnung": {
+   "ep": 150,
+   "perlen": 15,
+   "hinweis": "† Platzhalter"
+  },
+  "logbuch": {
+   "titel": "Sodium",
+   "text": "Alter Name für Natrium. Nemo gewinnt es mit Kohle und nährt damit die Elemente, die den Strom des Nautilus erzeugen."
+  },
+  "datei": "k10_l07.json"
+ },
+ {
+  "id": "k10_l08",
+  "kapitel": 10,
+  "kapitelTitel": "Atlantis und die Kohlenminen",
+  "level": 8,
+  "titel": "Honig und Flut",
+  "buch": "Bd. 2, Kap. 10 (Schluss)",
+  "bild": "bilder/kap10/k10_08_der-bienenstock.svg",
+  "szene": "Conseil wundert sich über nichts mehr; Ned sucht nur einen Ausgang. „Wieder auf dem Lande“, sagt Conseil. – „Das nenn’ ich nicht Land. Wir sind nicht auf, sondern unter demselben.“ Am Fuß der Wände zieht sich ein sandiger Uferrand um den See. Sie steigen auf glasigen Trachyten, über Schluchten, auf Knien und auf dem Bauch. „Schade“, meint Ned, „dass die Öffnung nicht über dem Meeresspiegel liegt.“ – „Dann“, sagt Conseil, „hätte der Nautilus nicht hereinkommen können.“",
+  "sternzeit": null,
+  "schritte": [
+   {
+    "mechanik": "sortieren-c",
+    "aufgabe": "Der Rundgang im Vulkan: Ordne, was geschieht. Eine Karte geschieht nicht.",
+    "plaetze": [
+     {
+      "id": "g1",
+      "label": "1."
+     },
+     {
+      "id": "g2",
+      "label": "2."
+     },
+     {
+      "id": "g3",
+      "label": "3."
+     },
+     {
+      "id": "g4",
+      "label": "4."
+     },
+     {
+      "id": "g5",
+      "label": "5."
+     },
+     {
+      "id": "g6",
+      "label": "6."
+     },
+     {
+      "id": "g7",
+      "label": "Schluss"
+     }
+    ],
+    "karten": [
+     {
+      "id": "k1",
+      "platz": "g1",
+      "text": "Am sandigen Ufer entlang"
+     },
+     {
+      "id": "k2",
+      "platz": "g2",
+      "text": "Steiler Aufstieg über glasige Trachyte"
+     },
+     {
+      "id": "k3",
+      "platz": "g3",
+      "text": "In dreißig Meter Höhe: schwarze Basaltsäulen wie eine Kolonnade"
+     },
+     {
+      "id": "k4",
+      "platz": "g4",
+      "text": "Bei zweihundertfünfzig Fuß ist kein Weiterkommen"
+     },
+     {
+      "id": "k5",
+      "platz": "g5",
+      "text": "Ned findet einen Bienenstock"
+     },
+     {
+      "id": "k6",
+      "platz": "g6",
+      "text": "Hinab zum Ufer: Meerfenchel und Muscheln"
+     },
+     {
+      "id": "k7",
+      "platz": "g7",
+      "text": "Schlaf in einer glitzernden Grotte"
+     },
+     {
+      "id": "s1",
+      "platz": null,
+      "text": "Ned klettert durch den Krater ins Freie"
+     }
+    ],
+    "minZuege": 7,
+    "zuglimitPuffer": 2,
+    "tipps": [
+     "† Erst unten am Ufer, dann hinauf bis zur Grenze, seitwärts zu den Bienen, wieder hinab und in die Grotte. Durch den Krater kommt niemand."
+    ],
+    "notiz": "Der Rundgang (Bd. 2, Kap. 10): Zuerst der sandige Uferrand. Dann steigen sie über glasige Trachyte auf. In etwa dreißig Meter Höhe treten schwarze Basalte als Säulen wie eine Kolonnade auf. Bei etwa zweihundertfünfzig Fuß hängt die Wölbung über; sie müssen seitwärts gehen. Dort wachsen Euphorbien und Heliotropien, und Ned findet in einem hohlen Baum einen Bienenstock. Sperber und Weihen fliegen im Dunkel. Wieder am Ufer wachsen Meerfenchel; Hummer, Krabben und Muscheln leben dort. Dann ruhen sie in einer glitzernden Grotte und schlafen ein. Über den Krater kann niemand hinaus: Oberhalb von hundert Fuß hängen die Wände über."
+   },
+   {
+    "mechanik": "sortieren-a",
+    "aufgabe": "Pflanze oder Tier? Wische, was im Vulkan lebt – oder tippe das Fach an.",
+    "tempo": 2,
+    "faecher": [
+     {
+      "id": "pflanze",
+      "name": "Pflanzen",
+      "symbol": "🌿",
+      "richtung": "links"
+     },
+     {
+      "id": "tier",
+      "name": "Tiere",
+      "symbol": "🐝",
+      "richtung": "rechts"
+     }
+    ],
+    "karten": [
+     {
+      "text": "Euphorbien",
+      "fach": "pflanze"
+     },
+     {
+      "text": "Heliotropien",
+      "fach": "pflanze"
+     },
+     {
+      "text": "Meerfenchel",
+      "fach": "pflanze"
+     },
+     {
+      "text": "Bienen",
+      "fach": "tier"
+     },
+     {
+      "text": "Sperber",
+      "fach": "tier"
+     },
+     {
+      "text": "Hummer",
+      "fach": "tier"
+     },
+     {
+      "text": "Krabben",
+      "fach": "tier"
+     }
+    ],
+    "tipps": [
+     "† Euphorbien, Heliotropien und Meerfenchel wachsen; Bienen, Sperber, Hummer und Krabben sind Tiere."
+    ]
+   }
+  ],
+  "aufloesung": "Ned räuchert den Stock mit Schwefel und Blättern aus und gewinnt einige Pfund duftenden Honig: „Mit dem Teig vom Brotfruchtbaum gibt das einen Kuchen.“ – „Lebkuchen!“, ruft Conseil. In der Grotte, deren Wände vom Feuer glatt und mit Glimmer bestreut sind, schläft Arronax ein und träumt, er sei eine Muschel. „Auf! Das Wasser dringt ein!“ Sie retten sich auf den höchsten Punkt. „Es ist die Flut“, sagt Arronax. „Der Ozean steigt draußen, also steigt auch der See.“ Am nächsten Morgen fährt der Nautilus wieder auf hoher See.",
+  "belohnung": {
+   "ep": 200,
+   "perlen": 20,
+   "hinweis": "† Platzhalter",
+   "titel": "Wanderer von Atlantis"
+  },
+  "logbuch": {
+   "titel": "Gezeiten",
+   "text": "Das regelmäßige Steigen (Flut) und Fallen (Ebbe) des Meeres. Weil der Kratersee durch einen Kanal mit dem Ozean verbunden ist, steigt er mit."
+  },
+  "datei": "k10_l08.json"
  }
 ];
