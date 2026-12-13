@@ -26,7 +26,7 @@
   function symbol(sp, klasse = 'zv-sym') { const e = $('span', { class: klasse }); const s = window.WS_SYMBOL && WS_SYMBOL.svg(sp.id); if (s) e.innerHTML = s; else e.textContent = sp.sym; return e; }
 
   let laufend = null;
-  const anhalten = () => { if (laufend) { laufend.stopp && laufend.stopp(); laufend = null; } };
+  const anhalten = () => { vorlesenStopp(); if (laufend) { laufend.stopp && laufend.stopp(); laufend = null; } };
 
   function sammlung() {
     anhalten();
@@ -78,14 +78,40 @@
       })));
     Spiel.zeige(seite);
   }
+  // Vorlesen: vertonte Hörfassung (audio/fabeln/*.mp3, siehe tools/hoerfassung/fabeln.py), sonst Sprachausgabe des Geräts
+  let vorleser = null;
+  function vorlesenStopp() {
+    if (vorleser) { vorleser.pause(); vorleser = null; }
+    if ('speechSynthesis' in window) speechSynthesis.cancel();
+  }
+  function vorleseKnopf(f) {
+    const a = (window.WUNDERSTUBE_FABEL_AUDIO || {})[f.titel];
+    if (!a && !('speechSynthesis' in window)) return null;
+    const knopf = $('button', { text: '🔊 Vorlesen' });
+    knopf.onclick = () => {
+      if (vorleser || ('speechSynthesis' in window && speechSynthesis.speaking)) { vorlesenStopp(); knopf.textContent = '🔊 Vorlesen'; return; }
+      knopf.textContent = '⏹ Anhalten';
+      const fertig = () => { vorleser = null; knopf.textContent = '🔊 Vorlesen'; };
+      const geraet = () => {
+        if (!('speechSynthesis' in window)) return fertig();
+        const u = new SpeechSynthesisUtterance(f.titel + '. ' + f.text.replace(/\* \* \*/g, ''));
+        u.lang = 'de-DE'; u.onend = fertig; speechSynthesis.speak(u);
+      };
+      if (!a) return geraet();
+      vorleser = new Audio(a.datei);
+      vorleser.onended = fertig;
+      vorleser.play().catch(() => { vorleser = null; geraet(); }); // offline oder blockiert: Gerätestimme
+    };
+    return knopf;
+  }
   function lesen(el, f, i) {
     const text = f ? f.text : 'Diese Seite ist freigeschaltet. Der Text (eine gemeinfreie Fabel oder ein Märchen im Originalwortlaut) wird noch eingetragen.';
     const o = $('div', { class: 'overlay lesen', role: 'dialog', 'aria-label': f ? f.titel : `Seite ${i + 1}` },
       $('div', { class: 'karton' }, $('h2', { text: f ? f.titel : `Seite ${i + 1}` }),
         f ? $('div', { class: 'quelle', text: `${f.autor} · ${f.quelle}` }) : null,
         $('div', { class: 'nachlesen' }, text.split(/\n\n+/).map(p => $('p', { text: p }))),
-        f && 'speechSynthesis' in window ? $('button', { text: '🔊 Vorlesen', onclick: () => { speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(f.titel + '. ' + f.text.replace(/\* \* \*/g, '')); u.lang = 'de-DE'; speechSynthesis.speak(u); } }) : null,
-        $('button', { class: 'haupt', text: 'Schließen', onclick: () => { if ('speechSynthesis' in window) speechSynthesis.cancel(); o.remove(); } })));
+        f ? vorleseKnopf(f) : null,
+        $('button', { class: 'haupt', text: 'Schließen', onclick: () => { vorlesenStopp(); o.remove(); } })));
     el.append(o);
   }
 

@@ -7,6 +7,7 @@ self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(k => Pro
 self.addEventListener('fetch', e => {
   const r = e.request, url = new URL(r.url);
   if (r.method !== 'GET' || url.origin !== location.origin) return; // Google-Anmeldung und Drive nie zwischenspeichern
+  if (url.pathname.includes('/audio/')) return; // Hörfassungen direkt laden (Teil-Anfragen, große Dateien)
   e.respondWith((async () => {
     const cache = await caches.open(CACHE);
     try {
