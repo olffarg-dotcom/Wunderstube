@@ -5,7 +5,7 @@
  "level": 6,
  "titel": "Im Licht der Lampen",
  "buch": "Bd. 1, Kap. 17 (zweiter Teil)",
- "bild": "bilder/kap04/k04_06_im-licht-der-lampen.svg",
+ "bild": "bilder/kap04/k04_06_im-licht-der-lampen.webp",
  "szene": "Gegen drei Uhr erreichen sie ein enges Tal zwischen steilen Wänden, etwa hundertfünfzig Meter tief, neunzig Meter tiefer, als die Natur bisher den Tauchern erlaubt zu haben schien. Es wird völlig dunkel, auf zehn Schritte ist nichts mehr zu erkennen. Da leuchtet ein weißes Licht auf: Nemo hat seinen Rühmkorff-Apparat eingeschaltet. Sein Gefährte und dann Conseil und Arronax tun es ihm nach; Arronax dreht eine Schraube, und die vier Laternen erhellen das Meer auf fünfundzwanzig Meter im Umkreis. Die Pflanzen werden seltener, die Tiere zahlreicher. Gegen vier Uhr ragt eine Wand aus gewaltigen Granitblöcken mit dunklen Grotten vor ihnen auf, ohne Aufstieg. Hier enden Nemos Besitzungen. Darüber hinaus will er nicht. Der Rückweg beginnt, auf einem anderen, steilen Weg rasch nach oben, doch langsam genug, dass der Druck nicht schadet. Bei zehn Metern Tiefe schwimmen Schwärme kleiner Fische um sie. Dann folgt eine Sandebene, oft nur zwei Meter unter dem Wasserspiegel, wo Arronax ihr Spiegelbild umgekehrt über sich sieht. Danach Seegraswiesen, auf denen man schwer vorankommt.",
  "sternzeit": null,
  "schritte": [
@@ -175,5 +175,6 @@
  "logbuch": {
   "titel": "Seeotter",
   "text": "Nach dem Buch das einzige vierfüßige Tier, das nur im Meer lebt, von Fischern verjagt und selten geworden. Sachinfo†: Der Seeotter wurde bis 1911 fast ausgerottet; heute ist er geschützt."
- }
+ },
+ "bildLoesung": "bilder/kap04/k04_06b_spiegelbild.webp"
 }

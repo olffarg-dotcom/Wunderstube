@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Sechzehntausend Meter",
  "buch": "Bd. 2, Kap. 11 (zweiter Teil)",
- "bild": "bilder/kap11/k11_02_sechzehntausend-meter.svg",
+ "bild": "bilder/kap11/k11_02_sechzehntausend-meter.webp",
  "szene": "Am 13. März, unter 45° 37' südlicher Breite, will Nemo die tiefste Stelle aufsuchen: Hier fanden andere mit vierzehn- und fünfzehntausend Meter Lot keinen Grund. Die Behälter zu füllen, ginge nicht; die Pumpen könnten das Wasser in der Tiefe nicht wieder hinausdrücken. Also stellt Nemo die geneigten Flächen auf fünfundvierzig Grad und gibt der Schraube volle Kraft. Der Rumpf dröhnt wie eine tönende Saite. „Wie erklären Sie, dass Geschöpfe in solchen Tiefen leben?“, fragt Nemo.",
  "sternzeit": 40,
  "schritte": [
@@ -81,5 +81,6 @@
  "logbuch": {
   "titel": "Atmosphäre",
   "text": "Maß für Druck. Im Buch: sechzehnhundert Atmosphären, das heißt sechzehnhundert Kilogramm auf jeden Quadratzentimeter."
- }
+ },
+ "bildLoesung": "bilder/kap11/k11_02b_schwarze-spitzen.webp"
 }

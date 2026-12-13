@@ -5,7 +5,7 @@
  "level": 8,
  "titel": "Vor den Fenstern",
  "buch": "Bd. 1, Kap. 14 (zweiter Teil)",
- "bild": "bilder/kap03/k03_08_vor-den-fenstern.svg",
+ "bild": "bilder/kap03/k03_08_vor-den-fenstern.webp",
  "szene": "„Wo sind wir?“, ruft Ned. „Im Museum zu Quebec?“ – „Eher im Hôtel Sommerard“, meint Conseil. „Weder noch“, sagt Arronax, „an Bord des Nautilus, fünfzig Meter unter dem Meer.“ Conseil beugt sich schon über die Glaskästen und murmelt Klassen und Familien. Ned will wissen, wie viele Mann an Bord sind. Arronax weiß es nicht und rät ihm, den Gedanken an Flucht aufzugeben: Dieses Schiff ist ein Meisterwerk. „Man sieht ja nichts in diesem eisernen Gefängnis!“, ruft Ned. Da wird es plötzlich stockfinster. Die Wandfüllungen gleiten zur Seite, und durch zwei längliche Fenster strahlt das elektrisch erleuchtete Meer herein. Nur zwei Glasplatten trennen sie vom Ozean: kein erleuchtetes Wasser, sondern flüssiges Licht. „Aber die Fische?“, fragt Ned. „Ich sehe keine Fische!“ – „Sie kennen sie ja nicht“, sagt Conseil. Ned teilt die Fische in solche, die man isst, und solche, die man nicht isst. Conseil dagegen erklärt ihm geduldig die Knochenfische und die Knorpelfische mit ihren Ordnungen, und Ned gibt zu jedem Beispiel sein Urteil ab.",
  "sternzeit": 60,
  "schritte": [
@@ -158,5 +158,6 @@
  "logbuch": {
   "titel": "Knorpelfische",
   "text": "Conseil zählt Lampreten, Rochen, Haie und Störe dazu. Sachinfo†: Heute gelten Haie und Rochen als Knorpelfische; Neunaugen (Lampreten) gehören zu den kieferlosen Rundmäulern, und der Stör ist ein Knochenfisch mit weitgehend knorpeligem Skelett."
- }
+ },
+ "bildLoesung": "bilder/kap03/k03_08b_hornfische.webp"
 }

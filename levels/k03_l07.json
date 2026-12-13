@@ -5,7 +5,7 @@
  "level": 7,
  "titel": "Der schwarze Strom",
  "buch": "Bd. 1, Kap. 14 (erster Teil)",
- "bild": "bilder/kap03/k03_07_der-schwarze-strom.svg",
+ "bild": "bilder/kap03/k03_07_der-schwarze-strom.webp",
  "szene": "„Es ist drei Viertel auf zwölf. Ich will zur Oberfläche aufsteigen.“ Die Pumpen treiben das Wasser aus den Behältern, der Zeiger des Manometers fällt und steht still. Arronax steigt die Leiter hinauf auf die Plattform. Sie ragt nur achtzig Zentimeter aus dem Wasser. Der Nautilus gleicht einer langen Zigarre; seine Eisenplatten liegen wie Dachziegel übereinander, wie der Schuppenpanzer großer Reptilien. Kein Wunder, dass man ihn für ein Seetier hielt. In der Mitte wölbt sich das halb eingelassene Boot, vorn und hinten stehen zwei Gehäuse mit dicken Linsengläsern. Das Meer ist prachtvoll, kein Schiff, keine Insel in Sicht. Nemo misst mit dem Sextanten die Höhe der Sonne, so ruhig, als wäre seine Hand aus Marmor. „Zwölf Uhr mittags.“ Im Salon berechnet er die Länge: Sie sind etwa dreihundert Meilen vor der Küste Japans. „Heute ist der 8. November. Unsere unterseeische Forschungsreise beginnt.“ Arronax bleibt mit der Seekarte allein. An dieser Stelle fließt einer der großen Ströme des Meeres: der Schwarze Fluss, den die Japaner Kuro-Scivo nennen.",
  "sternzeit": null,
  "schritte": [
@@ -127,5 +127,6 @@
  "logbuch": {
   "titel": "Kuro-Scivo",
   "text": "Der Schwarze Fluss, ein warmer Meeresstrom; das Buch lässt ihn vom Bengalischen Golf durch die Enge von Malakka bis zu den Aleuten laufen. Sachinfo†: Heute heißt er Kuroshio. Er entsteht östlich der Philippinen und fließt an Japan vorbei nach Nordosten; mit dem Indischen Ozean ist er nicht verbunden."
- }
+ },
+ "bildLoesung": "bilder/kap03/k03_07b_seekarte.webp"
 }

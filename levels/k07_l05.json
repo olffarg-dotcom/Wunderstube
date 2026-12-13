@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Was ist eine Perle?",
  "buch": "Bd. 2, Kap. 2 (zweiter Teil)",
- "bild": "bilder/kap07/k07_05_was-ist-eine-perle.svg",
+ "bild": "bilder/kap07/k07_05_was-ist-eine-perle.webp",
  "szene": "Ned und Conseil setzen sich auf den Divan. „Mein Herr, was ist denn eigentlich eine Perle?“, fragt Ned. Arronax hat gerade das Buch eines Engländers über Ceylon gelesen und erklärt: Jeder sieht die Perle anders. Die schönste bildet die Perlenauster, deren Inneres mit Perlmutter ausgekleidet ist. Zum Kern hat jede Perle ein kleines hartes Körperchen, um das sich in einigen Jahren Schicht um Schicht Perlmutter legt. Und sortiert werden die Perlen mit elf Sieben, die verschieden viele Löcher haben.",
  "sternzeit": null,
  "schritte": [
@@ -139,5 +139,6 @@
  "logbuch": {
   "titel": "Perle",
   "text": "Perlmutter, die Kugelform annimmt, entweder an der Schale festsitzend oder frei im Fleisch der Muschel. Kern ist ein kleines hartes Körperchen, um das sich der Perlmutterstoff in konzentrischen Ringen legt. Der Preis richtet sich nach Größe, Form, Wasser, Farbe und „Orient“, dem schillernden Glanz."
- }
+ },
+ "bildLoesung": "bilder/kap07/k07_05b_die-elf-siebe.webp"
 }

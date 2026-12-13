@@ -5,7 +5,7 @@
  "level": 8,
  "titel": "Der Schatz von Vigo",
  "buch": "Bd. 2, Kap. 8 (Schluss)",
- "bild": "bilder/kap09/k09_08_der-schatz-von-vigo.svg",
+ "bild": "bilder/kap09/k09_08_der-schatz-von-vigo.webp",
  "szene": "„Wussten Sie, dass das Meer solche Schätze birgt?“, fragt Nemo lächelnd. Er rafft nur zusammen, was die Menschen verloren haben, in Vigo und an unzähligen anderen Schiffbruchstellen seiner Karte. „Begreifen Sie jetzt, dass ich einen Reichtum von Milliarden habe?“ Eine Gesellschaft, sagt Arronax, hat von Spanien das Recht erhalten, nach den Galionen zu suchen; man schätzt den Schatz auf fünfhundert Millionen. „Sie waren vorhanden, sind's aber nicht mehr.“ Arronax bedauert die Tausende Unglücklichen, denen diese Schätze hätten nützen können und für die sie nun unfruchtbar sind. Da wird Nemo lebhaft.",
  "sternzeit": null,
  "schritte": [
@@ -100,5 +100,6 @@
  "logbuch": {
   "titel": "Bucht von Vigo",
   "text": "Bucht an der Nordwestküste Spaniens. Am 22. Oktober 1702 wurden hier die spanischen Galionen mit ihrer Ladung aus Amerika versenkt. Nemo holt dort nach Bedarf Gold und Silber herauf."
- }
+ },
+ "bildLoesung": "bilder/kap09/k09_08b_gold-im-sand.webp"
 }

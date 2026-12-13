@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Sind Sie Arzt?",
  "buch": "Bd. 1, Kap. 24 (erster Teil)",
- "bild": "bilder/kap06/k06_05_sind-sie-arzt.svg",
+ "bild": "bilder/kap06/k06_05_sind-sie-arzt.webp",
  "szene": "Am Morgen erwacht Arronax mit freiem Kopf in seinem eigenen Zimmer. Er ist frei, die Luken sind offen, auf der Plattform warten Ned und Conseil; auch sie wissen nichts. Das Meer ist leer. Den ganzen Tag taucht der Nautilus öfter als sonst auf, der Lieutenant spricht wieder seinen gewohnten Satz. Gegen zwei Uhr tritt Nemo in den Salon. Er grüßt kaum. Seine Augen sind gerötet und nicht vom Schlaf erquickt, seine Züge zeigen tiefe Traurigkeit. Er nimmt ein Buch und legt es gleich wieder hin, befragt seine Instrumente, ohne Notizen zu machen. Endlich fragt er: „Sind Sie Arzt, Herr Arronax?“",
  "sternzeit": null,
  "schritte": [
@@ -117,5 +117,6 @@
  "logbuch": {
   "titel": "Arronax als Arzt",
   "text": "Arronax ist Doktor der Medizin und hat einige Jahre praktiziert, bevor er am Pariser Museum angestellt wurde."
- }
+ },
+ "bildLoesung": "bilder/kap06/k06_05b_nemos-traenen.webp"
 }

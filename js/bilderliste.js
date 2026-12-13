@@ -1,6 +1,6 @@
 // AUTOMATISCH ERZEUGT von tools/bilderliste.mjs – nicht von Hand ändern
 window.BILDERLISTE = {
- "erzeugt": "2026-12-13 18:28",
+ "erzeugt": "2026-12-13 18:45",
  "quellen": [
   "bildprompts-k01-k02.md",
   "bildprompts-k03.md",
@@ -292,7 +292,7 @@ window.BILDERLISTE = {
    "abschnitt": "3. Lösungsbilder Kapitel 2",
    "art": "Lösung",
    "kapitel": 2,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k02_06b_beruhigen-sie-sich",
@@ -304,7 +304,7 @@ window.BILDERLISTE = {
    "abschnitt": "3. Lösungsbilder Kapitel 2",
    "art": "Lösung",
    "kapitel": 2,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k02_07b_speisesaal",
@@ -316,7 +316,7 @@ window.BILDERLISTE = {
    "abschnitt": "3. Lösungsbilder Kapitel 2",
    "art": "Lösung",
    "kapitel": 2,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k03_01_zwoelftausend-baende",
@@ -328,7 +328,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 3 (ersetzen die Platzhalter)",
    "art": "Szene",
    "kapitel": 3,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k03_02_das-museum",
@@ -340,7 +340,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 3 (ersetzen die Platzhalter)",
    "art": "Szene",
    "kapitel": 3,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k03_03_alles-durch-elektrizitaet",
@@ -352,7 +352,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 3 (ersetzen die Platzhalter)",
    "art": "Szene",
    "kapitel": 3,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k03_04_rundgang",
@@ -364,7 +364,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 3 (ersetzen die Platzhalter)",
    "art": "Szene",
    "kapitel": 3,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k03_05_wie-der-nautilus-taucht",
@@ -376,7 +376,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 3 (ersetzen die Platzhalter)",
    "art": "Szene",
    "kapitel": 3,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k03_06_kapitaen-erbauer-ingenieur",
@@ -388,7 +388,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 3 (ersetzen die Platzhalter)",
    "art": "Szene",
    "kapitel": 3,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k03_07_der-schwarze-strom",
@@ -400,7 +400,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 3 (ersetzen die Platzhalter)",
    "art": "Szene",
    "kapitel": 3,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k03_08_vor-den-fenstern",
@@ -412,7 +412,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 3 (ersetzen die Platzhalter)",
    "art": "Szene",
    "kapitel": 3,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k03_01b_seegras-zigarre",
@@ -424,7 +424,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 3",
    "art": "Lösung",
    "kapitel": 3,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k03_02b_nemos-zimmer",
@@ -436,7 +436,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 3",
    "art": "Lösung",
    "kapitel": 3,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k03_03b_elektrische-uhr",
@@ -448,7 +448,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 3",
    "art": "Lösung",
    "kapitel": 3,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k03_04b_maschinenzimmer",
@@ -460,7 +460,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 3",
    "art": "Lösung",
    "kapitel": 3,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k03_05b_steuergehaeuse",
@@ -472,7 +472,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 3",
    "art": "Lösung",
    "kapitel": 3,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k03_06b_unendlich-reich",
@@ -484,7 +484,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 3",
    "art": "Lösung",
    "kapitel": 3,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k03_07b_seekarte",
@@ -496,7 +496,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 3",
    "art": "Lösung",
    "kapitel": 3,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k03_08b_hornfische",
@@ -508,7 +508,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 3",
    "art": "Lösung",
    "kapitel": 3,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k04_01_nautron-respoc",
@@ -520,7 +520,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 4",
    "art": "Szene",
    "kapitel": 4,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k04_02_eine-briefliche-einladung",
@@ -532,7 +532,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 4",
    "art": "Szene",
    "kapitel": 4,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k04_03_die-taucherkammer",
@@ -544,7 +544,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 4",
    "art": "Szene",
    "kapitel": 4,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k04_04_spaziergang-im-freien",
@@ -556,7 +556,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 4",
    "art": "Szene",
    "kapitel": 4,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k04_05_der-unterseeische-wald",
@@ -568,7 +568,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 4",
    "art": "Szene",
    "kapitel": 4,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k04_06_im-licht-der-lampen",
@@ -580,7 +580,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 4",
    "art": "Szene",
    "kapitel": 4,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k04_07_viertausend-meilen",
@@ -592,7 +592,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 4",
    "art": "Szene",
    "kapitel": 4,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k04_01b_billett",
@@ -604,7 +604,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 4",
    "art": "Lösung",
    "kapitel": 4,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k04_02b_kleiderkammer",
@@ -616,7 +616,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 4",
    "art": "Lösung",
    "kapitel": 4,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k04_03b_auf-dem-meeresgrund",
@@ -628,7 +628,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 4",
    "art": "Lösung",
    "kapitel": 4,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k04_04b_wald-am-abhang",
@@ -640,7 +640,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 4",
    "art": "Lösung",
    "kapitel": 4,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k04_05b_rast-im-wald",
@@ -652,7 +652,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 4",
    "art": "Lösung",
    "kapitel": 4,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k04_06b_spiegelbild",
@@ -664,7 +664,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 4",
    "art": "Lösung",
    "kapitel": 4,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k04_07b_florida-sunderland",
@@ -676,7 +676,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 4",
    "art": "Lösung",
    "kapitel": 4,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k05_01_die-baumeister-der-inseln",
@@ -688,7 +688,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 5",
    "art": "Szene",
    "kapitel": 5,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k05_02_vanikoro",
@@ -700,7 +700,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 5",
    "art": "Szene",
    "kapitel": 5,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k05_03_ein-glueckliches-neues-jahr",
@@ -712,7 +712,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 5",
    "art": "Szene",
    "kapitel": 5,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k05_04_die-torres-strasse",
@@ -724,7 +724,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 5",
    "art": "Szene",
    "kapitel": 5,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k05_05_einige-tage-auf-dem-lande",
@@ -736,7 +736,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 5",
    "art": "Szene",
    "kapitel": 5,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k05_06_der-sonnenvogel",
@@ -748,7 +748,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 5",
    "art": "Szene",
    "kapitel": 5,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k05_07_steine-aus-dem-wald",
@@ -760,7 +760,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 5",
    "art": "Szene",
    "kapitel": 5,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k05_08_nemos-blitzstrahl",
@@ -772,7 +772,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 5",
    "art": "Szene",
    "kapitel": 5,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k05_01b_clermont-tonnere",
@@ -784,7 +784,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 5",
    "art": "Lösung",
    "kapitel": 5,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k05_02b_die-blecherne-buechse",
@@ -796,7 +796,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 5",
    "art": "Lösung",
    "kapitel": 5,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k05_03b_das-korallenmeer",
@@ -808,7 +808,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 5",
    "art": "Lösung",
    "kapitel": 5,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k05_04b_festgefahren",
@@ -820,7 +820,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 5",
    "art": "Lösung",
    "kapitel": 5,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k05_05b_das-beladene-boot",
@@ -832,7 +832,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 5",
    "art": "Lösung",
    "kapitel": 5,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k05_06b_paradiesvoegel-im-flug",
@@ -844,7 +844,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 5",
    "art": "Lösung",
    "kapitel": 5,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k05_07b_pirogen-um-den-nautilus",
@@ -856,7 +856,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 5",
    "art": "Lösung",
    "kapitel": 5,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k05_08b_aus-der-torres-strasse",
@@ -868,7 +868,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 5",
    "art": "Lösung",
    "kapitel": 5,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k06_01_westwaerts",
@@ -880,7 +880,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 6",
    "art": "Szene",
    "kapitel": 6,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k06_02_nemos-messungen",
@@ -892,7 +892,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 6",
    "art": "Szene",
    "kapitel": 6,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k06_03_das-lebendige-licht",
@@ -904,7 +904,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 6",
    "art": "Szene",
    "kapitel": 6,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k06_04_das-fernrohr",
@@ -916,7 +916,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 6",
    "art": "Szene",
    "kapitel": 6,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k06_05_sind-sie-arzt",
@@ -928,7 +928,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 6",
    "art": "Szene",
    "kapitel": 6,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k06_06_der-korallenfriedhof",
@@ -940,7 +940,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 6",
    "art": "Szene",
    "kapitel": 6,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k06_01b_timor-in-sicht",
@@ -952,7 +952,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 6",
    "art": "Lösung",
    "kapitel": 6,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k06_02b_das-thermometer",
@@ -964,7 +964,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 6",
    "art": "Lösung",
    "kapitel": 6,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k06_03b_salamander-im-feuer",
@@ -976,7 +976,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 6",
    "art": "Lösung",
    "kapitel": 6,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k06_04b_die-dunkle-zelle",
@@ -988,7 +988,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 6",
    "art": "Lösung",
    "kapitel": 6,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k06_05b_nemos-traenen",
@@ -1000,7 +1000,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 6",
    "art": "Lösung",
    "kapitel": 6,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k06_06b_das-korallenkreuz",
@@ -1012,7 +1012,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 6",
    "art": "Lösung",
    "kapitel": 6,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k07_01_der-indische-ozean",
@@ -1024,7 +1024,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 7",
    "art": "Szene",
    "kapitel": 7,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k07_02_die-argonauten",
@@ -1036,7 +1036,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 7",
    "art": "Szene",
    "kapitel": 7,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k07_03_das-milchmeer",
@@ -1048,7 +1048,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 7",
    "art": "Szene",
    "kapitel": 7,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k07_04_ein-neuer-vorschlag",
@@ -1060,7 +1060,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 7",
    "art": "Szene",
    "kapitel": 7,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k07_05_was-ist-eine-perle",
@@ -1072,7 +1072,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 7",
    "art": "Szene",
    "kapitel": 7,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k07_06_die-riesenmuschel",
@@ -1084,7 +1084,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 7",
    "art": "Szene",
    "kapitel": 7,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k07_07_der-perlentaucher",
@@ -1096,7 +1096,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 7",
    "art": "Szene",
    "kapitel": 7,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k07_01b_die-insel-keeling",
@@ -1108,7 +1108,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 7",
    "art": "Lösung",
    "kapitel": 7,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k07_02b_die-flottille-sinkt",
@@ -1120,7 +1120,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 7",
    "art": "Lösung",
    "kapitel": 7,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k07_03b_nordlichtschimmer",
@@ -1132,7 +1132,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 7",
    "art": "Lösung",
    "kapitel": 7,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k07_04b_ceylon-in-sicht",
@@ -1144,7 +1144,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 7",
    "art": "Lösung",
    "kapitel": 7,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k07_05b_die-elf-siebe",
@@ -1156,7 +1156,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 7",
    "art": "Lösung",
    "kapitel": 7,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k07_06b_die-perle-in-der-grotte",
@@ -1168,7 +1168,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 7",
    "art": "Lösung",
    "kapitel": 7,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k07_07b_das-saeckchen-perlen",
@@ -1180,7 +1180,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 7",
    "art": "Lösung",
    "kapitel": 7,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k08_01_ins-rote-meer",
@@ -1192,7 +1192,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 8",
    "art": "Szene",
    "kapitel": 8,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k08_02_die-schwaemme",
@@ -1204,7 +1204,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 8",
    "art": "Szene",
    "kapitel": 8,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k08_03_der-kanal-der-alten",
@@ -1216,7 +1216,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 8",
    "art": "Szene",
    "kapitel": 8,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k08_04_die-beringten-fische",
@@ -1228,7 +1228,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 8",
    "art": "Szene",
    "kapitel": 8,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k08_05_der-dugong",
@@ -1240,7 +1240,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 8",
    "art": "Szene",
    "kapitel": 8,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k08_06_der-schwimmende-leuchtturm",
@@ -1252,7 +1252,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 8",
    "art": "Szene",
    "kapitel": 8,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k08_07_der-arabische-tunnel",
@@ -1264,7 +1264,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 8",
    "art": "Szene",
    "kapitel": 8,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k08_01b_maskat",
@@ -1276,7 +1276,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 8",
    "art": "Lösung",
    "kapitel": 8,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k08_02b_schwaemme-der-fischer",
@@ -1288,7 +1288,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 8",
    "art": "Lösung",
    "kapitel": 8,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k08_03b_die-rote-bucht",
@@ -1300,7 +1300,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 8",
    "art": "Lösung",
    "kapitel": 8,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k08_04b_der-kupferring",
@@ -1312,7 +1312,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 8",
    "art": "Lösung",
    "kapitel": 8,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k08_05b_conseils-einwand",
@@ -1324,7 +1324,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 8",
    "art": "Lösung",
    "kapitel": 8,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k08_06b_das-steuerhaus",
@@ -1336,7 +1336,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 8",
    "art": "Lösung",
    "kapitel": 8,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k08_07b_das-mittelmeer",
@@ -1348,7 +1348,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 8",
    "art": "Lösung",
    "kapitel": 8,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k09_01_neds-plan",
@@ -1360,7 +1360,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 9",
    "art": "Szene",
    "kapitel": 9,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k09_02_der-taucher-nicolas",
@@ -1372,7 +1372,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 9",
    "art": "Szene",
    "kapitel": 9,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k09_03_siedendes-wasser",
@@ -1384,7 +1384,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 9",
    "art": "Szene",
    "kapitel": 9,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k09_04_das-blaue-meer",
@@ -1396,7 +1396,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 9",
    "art": "Szene",
    "kapitel": 9,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k09_05_achtundvierzig-stunden",
@@ -1408,7 +1408,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 9",
    "art": "Szene",
    "kapitel": 9,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k09_06_diesen-abend-um-neun",
@@ -1420,7 +1420,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 9",
    "art": "Szene",
    "kapitel": 9,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k09_07_die-galionen",
@@ -1432,7 +1432,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 9",
    "art": "Szene",
    "kapitel": 9,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k09_08_der-schatz-von-vigo",
@@ -1444,7 +1444,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 9",
    "art": "Szene",
    "kapitel": 9,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k09_01b_die-daemme-von-port-said",
@@ -1456,7 +1456,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 9",
    "art": "Lösung",
    "kapitel": 9,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k09_02b_der-goldkoffer",
@@ -1468,7 +1468,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 9",
    "art": "Lösung",
    "kapitel": 9,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k09_03b_feuer-unter-dem-meer",
@@ -1480,7 +1480,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 9",
    "art": "Lösung",
    "kapitel": 9,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k09_04b_der-kamm",
@@ -1492,7 +1492,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 9",
    "art": "Lösung",
    "kapitel": 9,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k09_05b_der-herkulestempel",
@@ -1504,7 +1504,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 9",
    "art": "Lösung",
    "kapitel": 9,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k09_06b_nemo-in-der-tuer",
@@ -1516,7 +1516,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 9",
    "art": "Lösung",
    "kapitel": 9,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k09_07b_vor-dem-fenster",
@@ -1528,7 +1528,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 9",
    "art": "Lösung",
    "kapitel": 9,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k09_08b_gold-im-sand",
@@ -1540,7 +1540,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 9",
    "art": "Lösung",
    "kapitel": 9,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k10_01_kein-land-in-sicht",
@@ -1552,7 +1552,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 10",
    "art": "Szene",
    "kapitel": 10,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k10_02_der-rote-schein",
@@ -1564,7 +1564,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 10",
    "art": "Szene",
    "kapitel": 10,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k10_03_der-versteinerte-wald",
@@ -1576,7 +1576,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 10",
    "art": "Szene",
    "kapitel": 10,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k10_04_atlantis",
@@ -1588,7 +1588,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 10",
    "art": "Szene",
    "kapitel": 10,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k10_05_platons-bericht",
@@ -1600,7 +1600,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 10",
    "art": "Szene",
    "kapitel": 10,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k10_06_ueber-der-atlantis",
@@ -1612,7 +1612,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 10",
    "art": "Szene",
    "kapitel": 10,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k10_07_unter-der-erde",
@@ -1624,7 +1624,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 10",
    "art": "Szene",
    "kapitel": 10,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k10_08_der-bienenstock",
@@ -1636,7 +1636,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 10",
    "art": "Szene",
    "kapitel": 10,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k10_01b_die-karte",
@@ -1648,7 +1648,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 10",
    "art": "Lösung",
    "kapitel": 10,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k10_02b_regen-ueber-dem-meer",
@@ -1660,7 +1660,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 10",
    "art": "Lösung",
    "kapitel": 10,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k10_03b_die-augen-im-fels",
@@ -1672,7 +1672,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 10",
    "art": "Lösung",
    "kapitel": 10,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k10_04b_die-versunkene-stadt",
@@ -1684,7 +1684,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 10",
    "art": "Lösung",
    "kapitel": 10,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k10_05b_die-gipfel-der-atlantis",
@@ -1696,7 +1696,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 10",
    "art": "Lösung",
    "kapitel": 10,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k10_06b_die-schwertfische",
@@ -1708,7 +1708,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 10",
    "art": "Lösung",
    "kapitel": 10,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k10_07b_der-kohlenschacht",
@@ -1720,7 +1720,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 10",
    "art": "Lösung",
    "kapitel": 10,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k10_08b_die-flut",
@@ -1732,7 +1732,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 10",
    "art": "Lösung",
    "kapitel": 10,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k11_01_das-tangmeer",
@@ -1744,7 +1744,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 11",
    "art": "Szene",
    "kapitel": 11,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k11_02_sechzehntausend-meter",
@@ -1756,7 +1756,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 11",
    "art": "Szene",
    "kapitel": 11,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k11_03_die-photographie",
@@ -1768,7 +1768,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 11",
    "art": "Szene",
    "kapitel": 11,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k11_04_wie-viele-mann",
@@ -1852,7 +1852,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 11",
    "art": "Lösung",
    "kapitel": 11,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k11_02b_schwarze-spitzen",
@@ -1864,7 +1864,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 11",
    "art": "Lösung",
    "kapitel": 11,
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "k11_03b_das-positiv",

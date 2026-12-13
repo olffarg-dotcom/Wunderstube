@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Die beringten Fische",
  "buch": "Bd. 2, Kap. 4 (Schluss)",
- "bild": "bilder/kap08/k08_04_die-beringten-fische.svg",
+ "bild": "bilder/kap08/k08_04_die-beringten-fische.webp",
  "szene": "„Es gibt eine Durchfahrt?“ – „Eine unterirdische, die ich den Arabischen Tunnel genannt habe. Sie beginnt unterhalb von Suez und endet im Golf von Pelusium.“ – „Aber auf dem Isthmus ist nur Flugsand!“ – „Bis zu einer gewissen Tiefe. Fünfzig Meter tief liegt eine unerschütterlich feste Felsschicht.“ Gefunden hat Nemo sie, sagt er, mehr durch Überlegung als durch Zufall. Und weil zwischen Menschen, die sich nicht mehr trennen dürfen, kein Geheimnis besteht, erzählt er, wie.",
  "sternzeit": null,
  "schritte": [
@@ -140,5 +140,6 @@
  "logbuch": {
   "titel": "Beringen",
   "text": "Nemo markiert Fische mit einem Kupferring am Schwanz, lässt sie frei und fängt sie Monate später anderswo wieder. Sachinfo†: So erforschen Biologen bis heute die Wanderungen von Fischen und Vögeln."
- }
+ },
+ "bildLoesung": "bilder/kap08/k08_04b_der-kupferring.webp"
 }

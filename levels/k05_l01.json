@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Die Baumeister der Inseln",
  "buch": "Bd. 1, Kap. 19 (erster Teil)",
- "bild": "bilder/kap05/k05_01_die-baumeister-der-inseln.svg",
+ "bild": "bilder/kap05/k05_01_die-baumeister-der-inseln.webp",
  "szene": "Am 11. Dezember erreicht der Nautilus den Pomotou-Archipel, Bougainvilles „gefährliche Gruppe“: etwa sechzig Inselgruppen, alle aus Korallen entstanden. Eines Tages, sagt Arronax, werden die Polypen sie zu einem neuen Kontinent verbinden. „Nicht neuer Kontinente bedarf's auf der Erde“, antwortet Nemo kalt, „sondern neuer Menschen!“ Vor der Insel Clermont-Tonnère sieht Arronax die Felswände aus der Nähe: Madreporen, nicht mit Korallen zu verwechseln, Milleporen, Poriten, Mäandrinen. Milliarden kleiner Tierchen setzen Kalk ab, und daraus werden Felsen, Riffe, Inseln. Die Sonde misst an der senkrechten Wand mehr als dreihundert Meter Tiefe. Als der Nautilus auftaucht, liegt die Insel niedrig und bewaldet vor ihnen. Wie wurde aus nacktem Kalk ein grünes Land?",
  "sternzeit": null,
  "schritte": [
@@ -114,5 +114,6 @@
  "logbuch": {
   "titel": "Atoll",
   "text": "Ein Ring aus Korallenkalk um einen Binnensee, der durch Lücken mit dem Meer verbunden ist. Nach Darwins Theorie, die Arronax vorzieht, bauen die Polypen nahe der Oberfläche und der Bau sinkt langsam. Sachinfo†: Darwins Erklärung der Atolle gilt heute im Kern als bestätigt."
- }
+ },
+ "bildLoesung": "bilder/kap05/k05_01b_clermont-tonnere.webp"
 }

@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Westwärts",
  "buch": "Bd. 1, Kap. 23 (erster Teil)",
- "bild": "bilder/kap06/k06_01_westwaerts.svg",
+ "bild": "bilder/kap06/k06_01_westwaerts.webp",
  "szene": "Am 10. Januar fährt der Nautilus mit fünfunddreißig Meilen in der Stunde weiter, so schnell, dass Arronax die Umdrehungen der Schraube nicht mehr sehen kann. Die elektrische Kraft gibt dem Schiff Bewegung, Wärme und Licht, und sie schützt es gegen Angriffe wie eine heilige Arche, die kein Fremder berühren kann, ohne vom Blitz getroffen zu werden. Arronax' Bewunderung kennt keine Grenzen. Es geht gerade nach Westen. Am 11. Januar fährt der Nautilus am Kap Wassel vorbei, der Westspitze des Golfs von Carpentaria. Die Riffe sind noch zahlreich, aber genau auf der Karte verzeichnet: links die Klippen von Morny, rechts die Riffe Victoria. Am 13. Januar ist die Insel Timor in Sicht, kurz darauf die kleine Insel Rotti. Wohin will Nemo? Nach Asien, nach Europa, zum Südpol?",
  "sternzeit": null,
  "schritte": [
@@ -164,5 +164,6 @@
  "logbuch": {
   "titel": "Golf von Carpentaria",
   "text": "Große Meeresbucht im Norden Australiens (im Buch „Neu-Holland“). Kap Wassel bildet nach dem Buch ihre Westspitze."
- }
+ },
+ "bildLoesung": "bilder/kap06/k06_01b_timor-in-sicht.webp"
 }

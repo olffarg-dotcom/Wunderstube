@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Einige Tage auf dem Lande",
  "buch": "Bd. 1, Kap. 21 (erster Teil)",
- "bild": "bilder/kap05/k05_05_einige-tage-auf-dem-lande.svg",
+ "bild": "bilder/kap05/k05_05_einige-tage-auf-dem-lande.webp",
  "szene": "Am 5. Januar rudern Conseil und Arronax, Ned steuert das kleine Boot durch die Riffe. Um halb neun läuft es auf den Sand von Queboroar. Ned prüft den Boden mit dem Fuß, als wolle er ihn in Besitz nehmen. Bis zu zweihundert Fuß hohe Bäume, verbunden durch Girlanden von Lianen. Ned schlägt Kokosnüsse ab, sie trinken die Milch. Conseil schlägt vor, im Boot drei Plätze freizuhalten: einen für Obst, einen für Gemüse und einen für Wildbret, von dem er noch kein Pröbchen gesehen hat. Dann finden sie den Brotfruchtbaum. Ned kennt die Frucht und weiß, wie man sie zubereitet.",
  "sternzeit": 45,
  "schritte": [
@@ -158,5 +158,6 @@
  "logbuch": {
   "titel": "Brotfruchtbaum",
   "text": "Artocarpus; gerader, vierzig Fuß hoher Stamm, große gezackte Blätter, kugelrunde Früchte von einem Dezimeter Durchmesser mit sechseckig gemusterter Schale; trägt ohne Pflege acht Monate im Jahr. Die Sorte ohne Kerne heißt malaiisch „Rima“."
- }
+ },
+ "bildLoesung": "bilder/kap05/k05_05b_das-beladene-boot.webp"
 }

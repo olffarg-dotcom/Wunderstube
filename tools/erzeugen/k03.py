@@ -35,7 +35,7 @@ S[1] = dict(sternzeit=50, schritte=[
 # ---------- L2 Suchbild ----------
 S[2] = dict(sternzeit=40, schritte=[
  dict(mechanik='suchbild', aufgabe='Tippe alle Schätze an, die Nemo eigenhändig aus dem Meer geholt hat. Werke der Menschenhand kosten Fassung.', **SUCH2,
-      fehlText='Daneben.', tipps=['† Gesucht: das Becken des Springbrunnens, drei Glaskästen und zwei Perlenschnüre. Bilder, Statuen und das Orgel-Piano sind Kunst.'])])
+      fehlText='Daneben.', tipps=['† Gesucht: das Becken des Springbrunnens, zwei Glaskästen und zwei Perlenschnüre. Bilder, Statuen und das Orgel-Piano sind Kunst.'])])
 # ---------- L3 Instrumente + Energiekette ----------
 S[3] = dict(sternzeit=45, schritte=[
  dict(mechanik='sortieren-a', aufgabe='Wozu dient jedes Instrument an Nemos Wand? Wische es zu seinem Zweck – oder tippe das Fach an.', tempo=2.5,

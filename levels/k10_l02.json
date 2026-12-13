@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Der rote Schein",
  "buch": "Bd. 2, Kap. 9 (erster Teil)",
- "bild": "bilder/kap10/k10_02_der-rote-schein.svg",
+ "bild": "bilder/kap10/k10_02_der-rote-schein.webp",
  "szene": "„Dieser Spaziergang wird ermüdend sein“, warnt Nemo. „Man muss weit gehen und einen Berg hinauf.“ Im Ankleidezimmer merkt Arronax: Niemand sonst kommt mit, nicht einmal Ned oder Conseil. Man gibt ihnen Luftbehälter und eisenbeschlagene Stöcke, aber keine Lampen. „Sie würden uns unnütz sein“, sagt Nemo. Gegen Mitternacht stehen sie in dreihundert Meter Tiefe auf dem Grund des Atlantischen Meeres. In der Ferne glänzt ein rötlicher Punkt, etwa zwei Meilen weit. Darauf gehen sie zu.",
  "sternzeit": 45,
  "schritte": [
@@ -78,5 +78,6 @@
  "logbuch": {
   "titel": "Rühmkorff’scher Apparat",
   "text": "Die elektrische Lampe der Taucher. In dieser Nacht bleibt sie an Bord: Der rote Schein leuchtet genug."
- }
+ },
+ "bildLoesung": "bilder/kap10/k10_02b_regen-ueber-dem-meer.webp"
 }

@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Der Indische Ozean",
  "buch": "Bd. 2, Kap. 1 (erster Teil)",
- "bild": "bilder/kap07/k07_01_der-indische-ozean.svg",
+ "bild": "bilder/kap07/k07_01_der-indische-ozean.webp",
  "szene": "Nemo und seine Toten ruhen dort, wo kein Ungeheuer und kein Mensch sie stört. Immer dasselbe unversöhnliche Misstrauen gegen die menschliche Gesellschaft! Conseil hält Nemo für einen verkannten Gelehrten, ein unverstandenes Genie, das sich der Täuschungen der Welt müde ins Meer geflüchtet hat. Arronax genügt das nicht. Die Nacht im Gefängnis, das weggerissene Fernrohr, die tödliche Wunde des Mannes, die von einem „Stoß des Nautilus“ kommen soll: Vielleicht dient das furchtbare Fahrzeug nicht nur Nemos Freiheit, sondern auch fürchterlichen Vergeltungen. Am 21. Januar sieht Arronax auf der Plattform, wie ein Matrose die Fenster der Leuchte putzt: Linsenförmige Ringe wie bei Leuchttürmen verstärken das Licht hundertfach. Dann geht es westwärts, fünf Tage lang, hundert bis zweihundert Meter tief durch den Indischen Ozean.",
  "sternzeit": null,
  "schritte": [
@@ -108,5 +108,6 @@
  "logbuch": {
   "titel": "Leuchte des Nautilus",
   "text": "Linsenförmige Ringe wie bei Leuchttürmen verstärken ihr Licht hundertfach und halten es in der richtigen Ebene. Das Licht entsteht im luftleeren Raum, daher ist es gleichmäßig und stark."
- }
+ },
+ "bildLoesung": "bilder/kap07/k07_01b_die-insel-keeling.webp"
 }

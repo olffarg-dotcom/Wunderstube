@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Ein neuer Vorschlag",
  "buch": "Bd. 2, Kap. 2 (erster Teil)",
- "bild": "bilder/kap07/k07_04_ein-neuer-vorschlag.svg",
+ "bild": "bilder/kap07/k07_04_ein-neuer-vorschlag.webp",
  "szene": "Am 28. Januar taucht der Nautilus mittags auf, acht Meilen vor einem Land mit zweitausend Fuß hohen Bergen: Ceylon, die Perle an der Spitze Indiens. Nemo tritt mit dem Lieutenant in den Salon. „Die Insel Ceylon ist durch ihre Perlenfischereien berühmt. Würde es Ihnen angenehm sein, eine solche zu besuchen?“ Die Fischer sind noch nicht da; sie kommen erst im März in den Golf von Manaar. Dann arbeiten dreihundert Boote dreißig Tage lang, jedes mit zehn Ruderern und zehn Fischern. Die Taucher steigen auf zwölf Meter hinab, einen Stein zwischen den Füßen, und reißen mit einem kleinen Netz alle Muscheln los, die sie fassen können. „Ein trauriges Gewerbe“, sagt Arronax. Für eine Muschel mit Perle bekommen sie meist nur einen Sou.",
  "sternzeit": null,
  "schritte": [
@@ -82,5 +82,6 @@
  "logbuch": {
   "titel": "Golf von Manaar",
   "text": "Meeresbucht im Nordwesten Ceylons, gebildet durch die Insel Manaar. Hier liegt eine Perlmuschelbank, die sich über zwanzig Meilen erstreckt. Die Fischereien gehören seit dem Vertrag von Amiens (1802) den Engländern."
- }
+ },
+ "bildLoesung": "bilder/kap07/k07_04b_ceylon-in-sicht.webp"
 }

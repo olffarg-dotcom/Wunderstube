@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Die Schwämme",
  "buch": "Bd. 2, Kap. 4 (zweiter Teil)",
- "bild": "bilder/kap08/k08_02_die-schwaemme.svg",
+ "bild": "bilder/kap08/k08_02_die-schwaemme.webp",
  "szene": "Kein Regen erfrischt das Rote Meer, kein großer Fluss speist es; die Verdunstung pumpt es jedes Jahr um anderthalb Meter Wasser aus. Am 8. Februar sieht Arronax die verfallene Stadt Mokka. Dann nähert sich der Nautilus der afrikanischen Küste. Bei geöffneten Läden ziehen Korallengebüsche und Felswände voller Tang vorbei, und überall wachsen Schwämme. Ein Schwamm, erklärt Arronax Conseil, ist keine Pflanze, sondern ein Tier der untersten Ordnung. Die Fischer geben den Formen Namen: Körbe, Kelche, Spindeln, Elendshorn, Löwenfuß, Pfauenschweif, Neptunshandschuhe.",
  "sternzeit": 45,
  "schritte": [
@@ -97,5 +97,6 @@
  "logbuch": {
   "titel": "Schwamm",
   "text": "Nach Arronax ein Tier der untersten Ordnung, noch tiefer als die Koralle, kein Übergang zwischen Pflanze und Tier. Etwa dreihundert Arten; die feinsten wachsen im Mittelmeer, im griechischen Archipel, an Syriens Küsten und im Roten Meer."
- }
+ },
+ "bildLoesung": "bilder/kap08/k08_02b_schwaemme-der-fischer.webp"
 }

@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Das Tangmeer",
  "buch": "Bd. 2, Kap. 11 (Anfang)",
- "bild": "bilder/kap11/k11_01_das-tangmeer.svg",
+ "bild": "bilder/kap11/k11_01_das-tangmeer.webp",
  "szene": "Der Nautilus fährt weiter nach Süden; die Hoffnung auf Europa ist dahin. Ein Arm des Golfstroms umschließt mit warmem Wasser einen kalten, ruhigen Teil des Atlantiks: das Tangmeer. So dicht ist hier das Geflecht aus Algen und Meergras, dass ein Kiel kaum hindurchdringt; Nemo hält sich einige Meter tief, damit sich die Schraube nicht verfängt. Schon Kolumbus schöpfte hier den Verdacht, es gebe eine neue Welt. Warum sammelt sich all das Kraut gerade hier? Der Gelehrte Maury erklärt es mit einem Versuch.",
  "sternzeit": null,
  "schritte": [
@@ -107,5 +107,6 @@
  "logbuch": {
   "titel": "Sargassosee",
   "text": "Heutiger Name des Tangmeers im Atlantik, benannt nach dem Beerentang (Sargassum)."
- }
+ },
+ "bildLoesung": "bilder/kap11/k11_01b_maurys-gefaess.webp"
 }

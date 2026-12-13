@@ -5,7 +5,7 @@
  "level": 7,
  "titel": "Unter der Erde",
  "buch": "Bd. 2, Kap. 10 (zweiter Teil)",
- "bild": "bilder/kap10/k10_07_unter-der-erde.svg",
+ "bild": "bilder/kap10/k10_07_unter-der-erde.webp",
  "szene": "„Sind Sie’s, Herr Professor?“ ruft eine Stimme im Dunkel. „Wo sind wir?“ – „Unter der Erde.“ Über Arronax schimmert ein rundes Loch, dann flammt die Leuchte auf. Der Nautilus liegt still neben einer Uferwand wie an einem Kai. Ringsum ein See, von Felswänden umschlossen, zwei Meilen im Durchmesser, sechs Meilen im Umfang. „Mitten im Inneren eines erloschenen Vulkans“, sagt Nemo. „Während Sie schliefen, ist der Nautilus durch einen natürlichen Kanal, zehn Meter unter dem Meeresspiegel, hereingefahren. Hier ist sein Haupthafen.“ – „Aber der Nautilus bedarf doch keines Hafens?“",
  "sternzeit": null,
  "schritte": [
@@ -83,5 +83,6 @@
  "logbuch": {
   "titel": "Sodium",
   "text": "Alter Name für Natrium. Nemo gewinnt es mit Kohle und nährt damit die Elemente, die den Strom des Nautilus erzeugen."
- }
+ },
+ "bildLoesung": "bilder/kap10/k10_07b_der-kohlenschacht.webp"
 }

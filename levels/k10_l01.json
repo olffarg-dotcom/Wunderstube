@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Kein Land in Sicht",
  "buch": "Bd. 2, Kap. 9 (Anfang)",
- "bild": "bilder/kap10/k10_01_kein-land-in-sicht.svg",
+ "bild": "bilder/kap10/k10_01_kein-land-in-sicht.webp",
  "szene": "Am Morgen des 19. Februar kommt Ned niedergeschlagen zu Arronax. „Der Kapitän musste gerade zu der Stunde anhalten, da wir entweichen wollten!“ – „Er hatte Geschäfte bei seinem Bankhaus“, sagt Arronax: dem Ozean, wo seine Schätze sicherer liegen als in den Staatskassen. Ned bedauert nur, dass er nicht selbst einen Ausflug nach Vigo machen konnte. „Es ist noch nicht aller Tage Abend.“ Im Salon zeigt der Kompass Süd-Süd-West: Der Nautilus kehrt Europa den Rücken.",
  "sternzeit": null,
  "schritte": [
@@ -101,5 +101,6 @@
  "logbuch": {
   "titel": "Lieue",
   "text": "Altes französisches Wegmaß, die „Meile“ der Seefahrer im Buch; hundertfünfzig Lieues trennen den Nautilus hier von der nächsten Küste."
- }
+ },
+ "bildLoesung": "bilder/kap10/k10_01b_die-karte.webp"
 }

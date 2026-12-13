@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Siedendes Wasser",
  "buch": "Bd. 2, Kap. 6 (Schluss)",
- "bild": "bilder/kap09/k09_03_siedendes-wasser.svg",
+ "bild": "bilder/kap09/k09_03_siedendes-wasser.webp",
  "szene": "Am nächsten Nachmittag wird es im Salon unerträglich heiß. Arronax muss sein Byssuskleid ablegen. Das Manometer zeigt sechzig Fuß Tiefe; ein Brand an Bord? Nemo tritt ans Thermometer: „Zweiundvierzig Grad. Die Hitze kommt von außen. Wir fahren in siedendem Wasser.“ Die Läden öffnen sich: Das Meer ist weiß, Schwefeldämpfe wirbeln, das Wasser sprudelt wie in einem Kessel. „Nächst der Insel Santorin“, sagt Nemo, „im Kanal zwischen Nea Kamenni und Palea Kamenni. In vulkanischen Gegenden ist nie etwas fertig.“",
  "sternzeit": null,
  "schritte": [
@@ -91,5 +91,6 @@
  "logbuch": {
   "titel": "Santorin",
   "text": "Vulkaninsel im griechischen Archipel. Zwischen Nea Kamenni und Palea Kamenni entstehen nach Nemo immer neue Lava-Eilande. Sachinfo†: Der Ausbruch von 1866 ist historisch belegt."
- }
+ },
+ "bildLoesung": "bilder/kap09/k09_03b_feuer-unter-dem-meer.webp"
 }

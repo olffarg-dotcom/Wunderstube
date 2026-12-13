@@ -5,7 +5,7 @@
  "level": 7,
  "titel": "Steine aus dem Wald",
  "buch": "Bd. 1, Kap. 22 (erster Teil)",
- "bild": "bilder/kap05/k05_07_steine-aus-dem-wald.svg",
+ "bild": "bilder/kap05/k05_07_steine-aus-dem-wald.webp",
  "szene": "Ein zweiter, sorgfältig gerundeter Stein schlägt Conseil einen Taubenschenkel aus der Hand. Am Waldrand zeigen sich etwa zwanzig Eingeborene mit Bogen und Schleudern. „Zum Boot!“ Ned lässt seine Vorräte nicht zurück. In zwei Minuten sind sie am Strand, das Boot im Wasser; hinter ihnen dringen hundert Männer bis zum Gürtel ins Meer. Nach zwanzig Minuten sind sie an Bord. Im Salon spielt Nemo Orgel, ganz versunken. „Haben Sie Glück auf der Jagd gehabt?“ – „Wir haben einen Trupp Eingeborene herbeigezogen.“ – „Wo gibt's denn nicht Wilde?“, fragt Nemo. „Und sind die, welche Sie Wilde nennen, schlimmer als die anderen?“ Er spielt weiter, nur auf den schwarzen Tasten. Am nächsten Morgen umringen zwanzig Piroguen den Nautilus, Pfeile hageln auf das Deck. Arronax klopft an Nemos Tür, voller Sorgen.",
  "sternzeit": null,
  "schritte": [
@@ -103,5 +103,6 @@
  "logbuch": {
   "titel": "Piroge",
   "text": "Ein langer, schmaler Kahn, aus einem einzigen Baumstamm gefertigt, von geschickten Ruderern gelenkt."
- }
+ },
+ "bildLoesung": "bilder/kap05/k05_07b_pirogen-um-den-nautilus.webp"
 }

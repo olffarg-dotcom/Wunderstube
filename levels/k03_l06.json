@@ -5,7 +5,7 @@
  "level": 6,
  "titel": "Kapitän, Erbauer und Ingenieur",
  "buch": "Bd. 1, Kap. 13 (zweiter Teil)",
- "bild": "bilder/kap03/k03_06_kapitaen-erbauer-ingenieur.svg",
+ "bild": "bilder/kap03/k03_06_kapitaen-erbauer-ingenieur.webp",
  "szene": "„Wenn der Ingenieur mehr Vertrauen in das Schiff setzt als der Erbauer, und der Erbauer mehr als der Kapitän“, sagt Nemo, „dann begreifen Sie mein Vertrauen. Ich bin Kapitän, Erbauer und Ingenieur in einer Person.“ – „Sie sind also Ingenieur?“ – „Ich habe in London, Paris und New York studiert, als ich noch auf dem Festland wohnte.“ Doch wie konnte er ein solches Schiff im Stillen bauen? Jedes Stück, erklärt Nemo, hat er von einem anderen Ort bezogen, unter falscher Angabe des Zwecks. Den Kiel schmiedete man in Creuzot, die Welle der Schraube lieferten Pen & Cie. in London, die Platten des Rumpfes Leard in Liverpool, die Schraube Scott in Glasgow. Die Behälter baute Cail & Cie. in Paris, die Maschine Krupp in Preußen, den Schnabel Motala in Schweden, die Instrumente die Gebrüder Hart in New York. Jeder Lieferant erhielt die Pläne unter einem anderen Namen. Zusammengesetzt wurde alles in Werkstätten auf einer einsamen Insel im Ozean, mit seinen Gefährten. Danach zerstörte das Feuer jede Spur.",
  "sternzeit": null,
  "schritte": [
@@ -141,5 +141,6 @@
  "logbuch": {
   "titel": "Creuzot",
   "text": "Dort ließ Nemo den Kiel des Nautilus schmieden. Sachinfo†: heute Le Creusot in Burgund, im 19. Jahrhundert Sitz großer Eisen- und Stahlwerke."
- }
+ },
+ "bildLoesung": "bilder/kap03/k03_06b_unendlich-reich.webp"
 }

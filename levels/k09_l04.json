@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Das blaue Meer",
  "buch": "Bd. 2, Kap. 7 (erster Teil)",
- "bild": "bilder/kap09/k09_04_das-blaue-meer.svg",
+ "bild": "bilder/kap09/k09_04_das-blaue-meer.webp",
  "szene": "Das Mittelmeer, das „große Meer“ der Hebräer, das „unser Meer“ der Römer: Orangen, Aloe, Pinien an den Ufern, reine Luft. Doch Arronax sieht es nur wie ein Reisender im Eilzug, der den Horizont sieht, nicht die Dinge vorn. Nemo zeigt sich während der ganzen Eilfahrt nicht ein einziges Mal; zwischen den allzu nahen Küsten Europas und Afrikas ist es ihm zu eng. Im Licht der Leuchte halten sich nur die kräftigsten Tiere einige Augenblicke neben dem Nautilus.",
  "sternzeit": 40,
  "schritte": [
@@ -85,5 +85,6 @@
  "logbuch": {
   "titel": "Mönchsrobbe",
   "text": "Robbe des Mittelmeers mit weißem Bauch und schwarzem Fell; man nennt sie „Mönche“, weil sie wie Dominikaner aussehen. Sachinfo†: Heute eine der seltensten Robben der Welt."
- }
+ },
+ "bildLoesung": "bilder/kap09/k09_04b_der-kamm.webp"
 }

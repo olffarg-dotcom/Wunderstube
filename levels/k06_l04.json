@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Das Fernrohr",
  "buch": "Bd. 1, Kap. 23 (Schluss)",
- "bild": "bilder/kap06/k06_04_das-fernrohr.svg",
+ "bild": "bilder/kap06/k06_04_das-fernrohr.webp",
  "szene": "Am 18. Januar ist das Wetter drohend, ein starker Ostwind treibt hohle Wogen. Auf der Plattform misst der Lieutenant die Stundenwinkel. Doch statt des gewohnten Satzes spricht er einen anderen, ebenso unverständlichen. Sofort kommt Nemo herauf und richtet sein Fernrohr auf den Horizont. Lange bleibt er unbeweglich, dann spricht er mit dem Lieutenant, der seine Aufregung kaum beherrschen kann. Arronax sieht nichts: Himmel und Wasser fließen am Horizont zusammen. Der Nautilus ist einige hundert Meilen von der nächsten Küste entfernt. Was ist dort?",
  "sternzeit": null,
  "schritte": [
@@ -110,5 +110,6 @@
  "logbuch": {
   "titel": "Stundenwinkel",
   "text": "Mit dem Stundenwinkel der Sonne bestimmt der Seefahrer die Ortszeit und daraus die geographische Länge. Sachinfo† (das Buch nennt nur das Messen)."
- }
+ },
+ "bildLoesung": "bilder/kap06/k06_04b_die-dunkle-zelle.webp"
 }

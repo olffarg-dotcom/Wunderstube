@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Ins Rote Meer",
  "buch": "Bd. 2, Kap. 4 (erster Teil)",
- "bild": "bilder/kap08/k08_01_ins-rote-meer.svg",
+ "bild": "bilder/kap08/k08_01_ins-rote-meer.webp",
  "szene": "Am 29. Januar verschwindet Ceylon am Horizont. Mit zwanzig Meilen in der Stunde schlängelt sich der Nautilus durch die Kanäle zwischen Malediven und Lakkadiven, an der Insel Kittan vorbei. Sechzehntausendzweihundertzwanzig Meilen seit Japan! Dann geht es nordnordwestlich ins Meer von Oman. „Der Persische Golf hat keinen Ausgang“, sagt Ned, „und das Rote Meer ist ebenso geschlossen; der Isthmus von Suez ist noch nicht durchstochen.“ – „Ich habe nicht gesagt, dass wir nach Europa fahren“, antwortet Arronax. „Wissen Sie, dass wir seit beinahe drei Monaten Gefangene sind?“ – „Ich zähle weder Tage noch Stunden.“ Ned brummt: „Wo Zwang ist, hört das Vergnügen auf.“",
  "sternzeit": null,
  "schritte": [
@@ -204,5 +204,6 @@
  "logbuch": {
   "titel": "Bab-el-Mandeb",
   "text": "Die Meerenge zwischen Arabien und Afrika, die den Golf von Aden mit dem Roten Meer verbindet; nach dem Buch zwanzig Meilen breit und zweiundfünfzig Kilometer lang."
- }
+ },
+ "bildLoesung": "bilder/kap08/k08_01b_maskat.webp"
 }

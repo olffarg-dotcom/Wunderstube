@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Atlantis",
  "buch": "Bd. 2, Kap. 9 (dritter Teil)",
- "bild": "bilder/kap10/k10_04_atlantis.svg",
+ "bild": "bilder/kap10/k10_04_atlantis.webp",
  "szene": "Auf dem Gipfel blickt Arronax hinab. Der Berg ist ein Vulkan: Fünfzig Fuß unter der Spitze wirft ein Krater Lavaströme aus, keine Flammen, denn dafür fehlt unter Wasser der Sauerstoff der Luft. Wie eine ungeheure Fackel erleuchtet er die Ebene. Und dort liegt eine versunkene Stadt in Trümmern, ein ganzes versunkenes Pompeji. Arronax will reden, die Kupferkugel abreißen. Nemo hält ihn zurück, hebt ein Stück kreideartigen Gesteins auf und schreibt auf einen schwarzen Basaltfelsen ein einziges Wort.",
  "sternzeit": null,
  "schritte": [
@@ -56,5 +56,6 @@
  "logbuch": {
   "titel": "Atlantis",
   "text": "Sagenhaftes Festland, von dem Platon in seinen Dialogen „Timaios“ und „Kritias“ erzählt. Im Buch liegt es im Atlantik vor der Meerenge von Gibraltar."
- }
+ },
+ "bildLoesung": "bilder/kap10/k10_04b_die-versunkene-stadt.webp"
 }

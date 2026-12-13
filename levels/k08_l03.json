@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Der Kanal der Alten",
  "buch": "Bd. 2, Kap. 4 (dritter Teil)",
- "bild": "bilder/kap08/k08_03_der-kanal-der-alten.svg",
+ "bild": "bilder/kap08/k08_03_der-kanal-der-alten.webp",
  "szene": "„Gefällt Ihnen dieses Rote Meer?“, fragt Nemo. Die Geschichtsschreiber der Alten, erzählt er, nannten es abscheulich: Sandbänke, Stürme, ungastliche Inseln. Für ihre Barken aus Brettern, mit Stricken zusammengebunden, war es gefährlich; für ein modernes Schiff nicht mehr. Woher der Name? Nemo meint: vom hebräischen Wort „Edrom“ und von der besonderen Färbung des Wassers. In der Bucht von Tor hat er es rot wie einen Blutsee gesehen: ein purpurfarbener Stoff von winzigen Pflänzchen, Trichodesmion genannt. Und schon die Alten wollten Rotes Meer und Mittelmeer verbinden, freilich über den Nil.",
  "sternzeit": null,
  "schritte": [
@@ -110,5 +110,6 @@
  "logbuch": {
   "titel": "Suezkanal",
   "text": "Durch Ferdinand de Lesseps gebaut; verbindet Rotes Meer und Mittelmeer und kürzt den Seeweg von Cadix nach Indien nach dem Buch um neuntausend Kilometer. Sachinfo†: eröffnet 1869, ein Jahr nach der Reise."
- }
+ },
+ "bildLoesung": "bilder/kap08/k08_03b_die-rote-bucht.webp"
 }

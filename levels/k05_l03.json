@@ -5,8 +5,8 @@
  "level": 3,
  "titel": "Ein glückliches Neues Jahr",
  "buch": "Bd. 1, Kap. 20 (erster Teil)",
- "bild": "bilder/kap05/k05_03_ein-glueckliches-neues-jahr.svg",
- "szene": "In drei Tagen legt der Nautilus die siebenhundertfünfzig Lieues von Vanikoro bis zur Südostspitze Papuasiens zurück. Am 1. Januar 1863 kommt Conseil früh auf die Plattform. „Darf man Ihnen ein glückliches Neues Jahr wünschen?“ Was aber heißt glücklich, fragt Arronax, für Gefangene? Conseil und Ned sind, sagt Conseil, genau entgegengesetzter Meinung. Er selbst denkt so eifrig ans Hierbleiben wie Ned ans Entfliehen. „Wenn das Jahr nicht glücklich für mich ist, wird es gut für ihn sein, und umgekehrt. Dann ist stets einer befriedigt.“ Ein Neujahrsgeschenk hat Arronax nicht bei sich, nur einen herzlichen Handschlag. „Mein Herr ist nie so freigebig gewesen“, sagt Conseil.",
+ "bild": "bilder/kap05/k05_03_ein-glueckliches-neues-jahr.webp",
+ "szene": "In drei Tagen legt der Nautilus die siebenhundertfünfzig Lieues von Vanikoro bis zur Südostspitze Papuasiens zurück. Am 1. Januar 1868 kommt Conseil früh auf die Plattform. „Darf man Ihnen ein glückliches Neues Jahr wünschen?“ Was aber heißt glücklich, fragt Arronax, für Gefangene? Conseil und Ned sind, sagt Conseil, genau entgegengesetzter Meinung. Er selbst denkt so eifrig ans Hierbleiben wie Ned ans Entfliehen. „Wenn das Jahr nicht glücklich für mich ist, wird es gut für ihn sein, und umgekehrt. Dann ist stets einer befriedigt.“ Ein Neujahrsgeschenk hat Arronax nicht bei sich, nur einen herzlichen Handschlag. „Mein Herr ist nie so freigebig gewesen“, sagt Conseil.",
  "sternzeit": 40,
  "schritte": [
   {
@@ -89,5 +89,6 @@
  "logbuch": {
   "titel": "Lieue",
   "text": "Altes französisches Längenmaß, im Buch neben der Seemeile gebraucht. Sachinfo†: Eine Seemeile misst 1852 m; eine französische See-Lieue entspricht etwa drei Seemeilen."
- }
+ },
+ "bildLoesung": "bilder/kap05/k05_03b_das-korallenmeer.webp"
 }

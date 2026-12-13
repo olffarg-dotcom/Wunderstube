@@ -5,7 +5,7 @@
  "level": 7,
  "titel": "Der Perlentaucher",
  "buch": "Bd. 2, Kap. 3 (zweiter Teil)",
- "bild": "bilder/kap07/k07_07_der-perlentaucher.svg",
+ "bild": "bilder/kap07/k07_07_der-perlentaucher.webp",
  "szene": "Zurück auf der Bank geht jeder, wie er will; Conseil hält grüßend seinen Helm an den von Arronax. Plötzlich bedeutet Nemo ihnen, sich zu ducken. Fünf Meter entfernt kommt ein Schatten herab: ein Mensch, ein armer Taucher aus Ceylon, der vor der großen Ernte eine kleine Nachlese halten will. Sein Kanu liegt über ihm vor Anker. Ein zugespitzter Stein, den er mit dem Fuß festhält, zieht ihn rasch hinab. Unten fällt er auf die Knie und füllt seinen Sack. Kaum ein Dutzend Muscheln schafft er bei einem Tauchgang, und wie viele davon sind ohne Perle! Eine halbe Stunde geht alles gut. Dann springt er entsetzt auf: Über ihm erscheint ein riesiger Schatten, ein Hai.",
  "sternzeit": null,
  "schritte": [
@@ -102,5 +102,6 @@
  "logbuch": {
   "titel": "Perlentaucher",
   "text": "Ohne Anzug steigen sie mit einem zugespitzten Stein hinab, den sie mit dem Fuß halten und der mit einem Strick am Boot befestigt ist. Im Durchschnitt halten sie nach Nemo nur dreißig Sekunden aus und reißen in dieser Zeit die Muscheln los."
- }
+ },
+ "bildLoesung": "bilder/kap07/k07_07b_das-saeckchen-perlen.webp"
 }

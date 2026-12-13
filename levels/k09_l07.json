@@ -5,7 +5,7 @@
  "level": 7,
  "titel": "Die Galionen",
  "buch": "Bd. 2, Kap. 8 (zweiter Teil)",
- "bild": "bilder/kap09/k09_07_die-galionen.svg",
+ "bild": "bilder/kap09/k09_07_die-galionen.webp",
  "szene": "Nemo legt sich auf einen Divan, Arronax setzt sich daneben ins Halbdunkel. „Gehen wir zurück bis 1702.“ Ludwig XIV. hatte seinen Enkel, den Herzog von Anjou, den Spaniern als König Philipp V. gegeben. Holland, Österreich und England verbündeten sich gegen ihn. Spanien hatte kaum Soldaten und Seeleute, aber Gold, sofern seine Galionen aus Amerika ankamen. Ende 1702 erwartete es eine reiche Sendung unter dem Schutz einer französischen Flotte von dreiundzwanzig Schiffen, befehligt von Admiral Château-Renaud.",
  "sternzeit": null,
  "schritte": [
@@ -101,5 +101,6 @@
  "logbuch": {
   "titel": "Galione",
   "text": "Großes Segelschiff, mit dem Spanien Gold und Silber aus Amerika holte. In der Bucht von Vigo wurden 1702 die Galionen samt ihrer Ladung versenkt."
- }
+ },
+ "bildLoesung": "bilder/kap09/k09_07b_vor-dem-fenster.webp"
 }

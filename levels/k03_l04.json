@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Rundgang durch den Nautilus",
  "buch": "Bd. 1, Kap. 12 (zweiter Teil)",
- "bild": "bilder/kap03/k03_04_rundgang.svg",
+ "bild": "bilder/kap03/k03_04_rundgang.webp",
  "szene": "Den Vorderteil kennt Arronax nun. Von der Mitte nach vorn folgen der Speisesaal, fünf Meter lang, die Bibliothek, fünf Meter, der große Salon, zehn Meter, Nemos Zimmer, fünf Meter, sein eigenes, zweieinhalb Meter, und bis zum Bug ein Luftbehälter von siebeneinhalb Metern. Wasserdichte Scheidewände trennen die Räume; springt ein Leck, bleibt der Rest sicher. Nun führt Nemo ihn durch die Gänge zur Mitte des Schiffs. Zwischen zwei Scheidewänden steigt eine eiserne Leiter in einem Schacht empor. „Sie endigt beim Boot.“ Ein leichtes, wasserdichtes Boot sitzt in einer Aushöhlung des Rumpfes; durch eine doppelte Öffnung steigt man hinein, löst die Bolzen und schießt zur Oberfläche. Zurück kommt nicht das Boot: Der Nautilus holt es, auf ein Telegramm durch einen elektrischen Draht. Dann geht es weiter nach hinten: vorbei an der Leiter zur Plattform, an der Kabine von Ned und Conseil, durch Küche und Badesaal, an der verschlossenen Tür der Mannschaft vorbei bis ins Maschinenzimmer.",
  "sternzeit": null,
  "schritte": [
@@ -264,5 +264,6 @@
  "logbuch": {
   "titel": "Wasserdichte Scheidewand",
   "text": "Wände mit hermetischem Verschluss teilen den Nautilus in Abschnitte; „im Fall ein Leck sich ergab“, bleibt der Rest trocken. Sachinfo†: Solche Schotten sind bis heute Pflicht im Schiffbau."
- }
+ },
+ "bildLoesung": "bilder/kap03/k03_04b_maschinenzimmer.webp"
 }

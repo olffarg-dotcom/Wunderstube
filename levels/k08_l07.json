@@ -5,7 +5,7 @@
  "level": 7,
  "titel": "Der Arabische Tunnel",
  "buch": "Bd. 2, Kap. 5 (Schluss)",
- "bild": "bilder/kap08/k08_07_der-arabische-tunnel.svg",
+ "bild": "bilder/kap08/k08_07_der-arabische-tunnel.webp",
  "szene": "Das Steuerhaus misst sechs Fuß im Geviert. In der Mitte dreht sich ein senkrechtes Rad, vier Fenster mit Linsengläsern blicken in alle Richtungen. Elektrische Drähte verbinden es mit dem Maschinenraum; ein Knopfdruck, und die Schraube wird langsamer. Eine Stunde lang fährt der Nautilus wenige Meter entfernt an einer hohen, steilen Felswand entlang. Nemo lässt den Kompass nicht aus den Augen; auf einen Wink ändert der Steuermann die Richtung. Um Viertel nach zehn nimmt Nemo selbst das Rad. Vor ihnen öffnet sich eine breite, finstere, tiefe Galerie.",
  "sternzeit": null,
  "schritte": [
@@ -213,5 +213,6 @@
  "logbuch": {
   "titel": "Arabischer Tunnel",
   "text": "Nemos Name für eine natürliche Durchfahrt unter dem Isthmus von Suez, von unterhalb Suez bis zum Golf von Pelusium, in fünfzig Metern Tiefe im festen Fels. Sachinfo†: Einen solchen Tunnel gibt es in Wirklichkeit nicht; er ist Vernes Erfindung."
- }
+ },
+ "bildLoesung": "bilder/kap08/k08_07b_das-mittelmeer.webp"
 }

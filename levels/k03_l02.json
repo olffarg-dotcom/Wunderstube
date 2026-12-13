@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Das Museum",
  "buch": "Bd. 1, Kap. 11 (zweiter Teil)",
- "bild": "bilder/kap03/k03_02_das-museum.svg",
+ "bild": "bilder/kap03/k03_02_das-museum.webp",
  "szene": "Hinter der Tür liegt ein sehr großer, glänzend erleuchteter Saal, vierseitig mit abgestumpften Ecken, zehn Meter lang, sechs breit, fünf hoch. Eine leuchtende Decke mit leichten Arabesken spendet helles, mildes Licht. Es ist ein Museum, in dem eine freigebige Hand alle Schätze der Natur und der Kunst vereinigt hat. Dreißig Meisterwerke in gleichen Rahmen schmücken die Wände, in den Ecken stehen Statuen aus Marmor und Bronze, Nachbildungen antiker Vorbilder. Auf einem Orgel-Piano liegen Partituren von Weber, Rossini, Mozart, Beethoven, Haydn, Meyerbeer, Wagner und anderen. „Einen Kunstliebhaber höchstens“, sagt Nemo. „Dies sind meine letzten Erinnerungen an die Erde, die nun für mich tot ist.“ In der Mitte des Saals plätschert ein Springbrunnen. Sein Becken ist eine einzige riesige Muschel, deren Rand sechs Meter Umfang hat. Ringsum liegen in Glaskästen mit Kupferbeschlag die kostbarsten Meereserzeugnisse, mit Schildern geordnet, und in eigenen Fächern Perlenschnüre, manche Perle so groß wie ein Taubenei. „Sie haben für mich den besonderen Reiz“, sagt Nemo, „dass ich sie alle eigenhändig gesammelt habe.“",
  "sternzeit": 40,
  "schritte": [
@@ -18,17 +18,17 @@
      "gruppe": "muschel",
      "name": "Muschelbecken",
      "x": 50,
-     "y": 63,
-     "r": 13,
+     "y": 70,
+     "r": 15,
      "befund": "eine einzige riesige Muschel, der Rand misst sechs Meter"
     },
     {
      "id": "glas1",
      "gruppe": "glas",
      "name": "Glaskasten",
-     "x": 20,
-     "y": 78,
-     "r": 9,
+     "x": 50,
+     "y": 59,
+     "r": 10,
      "befund": "Polypen und Echinodermen, mit Schildern geordnet"
     },
     {
@@ -36,35 +36,26 @@
      "gruppe": "glas",
      "name": "Glaskasten",
      "x": 50,
-     "y": 85,
-     "r": 9,
+     "y": 87,
+     "r": 13,
      "befund": "Mollusken, so kostbar, dass sie einen Muschelkenner außer sich bringen"
-    },
-    {
-     "id": "glas3",
-     "gruppe": "glas",
-     "name": "Glaskasten",
-     "x": 80,
-     "y": 78,
-     "r": 9,
-     "befund": "seltene Meereserzeugnisse mit Kupferbeschlag"
     },
     {
      "id": "perlen1",
      "gruppe": "perlen",
      "name": "Perlenschnüre",
-     "x": 27,
-     "y": 52,
-     "r": 7,
+     "x": 8,
+     "y": 67,
+     "r": 8,
      "befund": "rosenfarbene, grüne, gelbe Perlen"
     },
     {
      "id": "perlen2",
      "gruppe": "perlen",
      "name": "Perlenschnüre",
-     "x": 73,
-     "y": 52,
-     "r": 7,
+     "x": 92,
+     "y": 67,
+     "r": 8,
      "befund": "schwarze und blaue Perlen, manche so groß wie ein Taubenei"
     }
    ],
@@ -85,39 +76,69 @@
    "stoerer": [
     {
      "name": "ein Werk der Menschenhand – eine Erinnerung an die Erde",
-     "x": 20,
-     "y": 22,
-     "r": 11
+     "x": 6,
+     "y": 36,
+     "r": 5
+    },
+    {
+     "name": "ein Werk der Menschenhand – eine Erinnerung an die Erde",
+     "x": 17,
+     "y": 36,
+     "r": 6
+    },
+    {
+     "name": "ein Werk der Menschenhand – eine Erinnerung an die Erde",
+     "x": 32,
+     "y": 36,
+     "r": 7
     },
     {
      "name": "ein Werk der Menschenhand – eine Erinnerung an die Erde",
      "x": 50,
-     "y": 19,
-     "r": 11
-    },
-    {
-     "name": "ein Werk der Menschenhand – eine Erinnerung an die Erde",
-     "x": 80,
-     "y": 22,
-     "r": 11
-    },
-    {
-     "name": "ein Werk der Menschenhand – eine Erinnerung an die Erde",
-     "x": 9,
-     "y": 58,
+     "y": 36,
      "r": 8
     },
     {
      "name": "ein Werk der Menschenhand – eine Erinnerung an die Erde",
-     "x": 91,
-     "y": 58,
-     "r": 8
+     "x": 68,
+     "y": 36,
+     "r": 7
+    },
+    {
+     "name": "ein Werk der Menschenhand – eine Erinnerung an die Erde",
+     "x": 83,
+     "y": 36,
+     "r": 6
+    },
+    {
+     "name": "ein Werk der Menschenhand – eine Erinnerung an die Erde",
+     "x": 94,
+     "y": 35,
+     "r": 5
+    },
+    {
+     "name": "ein Werk der Menschenhand – eine Erinnerung an die Erde",
+     "x": 5,
+     "y": 52,
+     "r": 5
+    },
+    {
+     "name": "ein Werk der Menschenhand – eine Erinnerung an die Erde",
+     "x": 94,
+     "y": 52,
+     "r": 5
+    },
+    {
+     "name": "ein Werk der Menschenhand – eine Erinnerung an die Erde",
+     "x": 18,
+     "y": 46,
+     "r": 4
     },
     {
      "name": "ein Werk der Menschenhand – eine Erinnerung an die Erde",
      "x": 50,
-     "y": 39,
-     "r": 12
+     "y": 48,
+     "r": 10
     }
    ],
    "freiflaechen": [
@@ -131,7 +152,7 @@
    "freiText": "Hier liegt nichts aus dem Meer.",
    "fehlText": "Daneben.",
    "tipps": [
-    "† Gesucht: das Becken des Springbrunnens, drei Glaskästen und zwei Perlenschnüre. Bilder, Statuen und das Orgel-Piano sind Kunst."
+    "† Gesucht: das Becken des Springbrunnens, zwei Glaskästen und zwei Perlenschnüre. Bilder, Statuen und das Orgel-Piano sind Kunst."
    ],
    "notiz": "Kunst und Natur im Salon (Kap. 11): Gemälde, Statuen aus Marmor und Bronze und die Partituren auf dem Orgel-Piano sind Werke der Menschenhand. Nemo sammelte sie früher – „meine letzten Erinnerungen an die Erde“.\n\nDie Schätze aus dem Meer hat er dagegen „alle eigenhändig gesammelt“: das Becken des Springbrunnens, eine einzige riesige Muschel; die Glaskästen mit Kupferbeschlag voller Meereserzeugnisse; die Perlenschnüre in eigenen Fächern."
   }
@@ -145,5 +166,6 @@
  "logbuch": {
   "titel": "Zoophyten",
   "text": "In Nemos Glaskästen liegen Musterstücke aus den Gruppen der Polypen und Echinodermen. Sachinfo†: „Zoophyten“ (Pflanzentiere) ist ein alter Sammelbegriff für Tiere, die wie Pflanzen wirken, etwa Korallen; Echinodermen sind Stachelhäuter wie Seesterne und Seeigel."
- }
+ },
+ "bildLoesung": "bilder/kap03/k03_02b_nemos-zimmer.webp"
 }

@@ -5,7 +5,7 @@
  "level": 6,
  "titel": "Über der Atlantis",
  "buch": "Bd. 2, Kap. 10 (erster Teil)",
- "bild": "bilder/kap10/k10_06_ueber-der-atlantis.svg",
+ "bild": "bilder/kap10/k10_06_ueber-der-atlantis.webp",
  "szene": "Am 20. Februar steht Arronax erst um elf Uhr auf. Der Nautilus fährt südwärts, zwanzig Meilen in der Stunde, in hundert Meter Tiefe. Durch die offenen Läden sieht Conseil noch einen Teil des versunkenen Kontinents: Der Nautilus gleitet nur zehn Meter über dem Boden, wie im Wagen eines Eilzuges. Arronax erzählt von den Atlanten, doch Conseil hört kaum zu. Zahlreiche Fische ziehen seine Blicke an, und er versinkt in der Klassifikation.",
  "sternzeit": null,
  "schritte": [
@@ -111,5 +111,6 @@
  "logbuch": {
   "titel": "Schwertfisch",
   "text": "Großer Fisch mit schwertförmig verlängertem Oberkiefer. Im Buch ziehen sie truppweise, acht Meter lang, mit sechs Fuß langen Schwertern."
- }
+ },
+ "bildLoesung": "bilder/kap10/k10_06b_die-schwertfische.webp"
 }

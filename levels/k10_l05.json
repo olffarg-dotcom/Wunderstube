@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Platons Bericht",
  "buch": "Bd. 2, Kap. 9 (Schluss)",
- "bild": "bilder/kap10/k10_05_platons-bericht.svg",
+ "bild": "bilder/kap10/k10_05_platons-bericht.webp",
  "szene": "Platon hat die Geschichte im „Timaios“ und „Kritias“ aufgeschrieben, wie Solon sie gehört hatte. Arronax erinnert sich, während er auf dem Gipfel steht und die Trümmer der Urzeit beinahe mit Händen greifen kann. Nemo lehnt an einer bemoosten Säule, in stummes Träumen versunken.",
  "sternzeit": null,
  "schritte": [
@@ -114,5 +114,6 @@
  "logbuch": {
   "titel": "Solon",
   "text": "Athenischer Gesetzgeber; nach Platon hörte er die Geschichte der Atlantis von Greisen in der ägyptischen Stadt Saïs."
- }
+ },
+ "bildLoesung": "bilder/kap10/k10_05b_die-gipfel-der-atlantis.webp"
 }

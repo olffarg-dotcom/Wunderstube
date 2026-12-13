@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Wie der Nautilus taucht",
  "buch": "Bd. 1, Kap. 13 (erster Teil)",
- "bild": "bilder/kap03/k03_05_wie-der-nautilus-taucht.svg",
+ "bild": "bilder/kap03/k03_05_wie-der-nautilus-taucht.webp",
  "szene": "Auf einem Diwan im Salon, die Zigarre im Mund, legt Nemo Grundriss, Durchschnitt und Aufriss des Nautilus vor. Das Boot ist ein langer Zylinder mit zugespitzten Enden, siebzig Meter lang, acht Meter breit. Ganz untergetaucht verdrängt es fünfzehnhundert Kubikmeter Wasser, also fünfzehnhundert Tonnen. Nemo hat es so gebaut, dass es im Gleichgewicht nur mit einem Zehntel aus dem Wasser ragt. Zwei Rümpfe aus Stahlplatten, durch eiserne Klammern in T-Form verbunden, halten wie ein Block. Für das Zehntel gibt es Wasserbehälter im Vorderteil: Er dreht die Hähne, sie füllen sich, und das Schiff sinkt bis zum Meeresspiegel. Arronax wendet ein: Tiefer unten drückt das Wasser; je dreißig Fuß kommt eine Atmosphäre hinzu, etwa ein Kilogramm auf den Quadratzentimeter. Nemo erklärt: Ergänzungsbehälter von hundert Tonnen bringen ihn in Tiefen von fünfzehnhundert bis zweitausend Metern, und die Pumpen sind stark genug, sie gegen den Druck zu leeren. Gelenkt wird mit einem Steuerruder am Hintersteven und mit zwei geneigten Flächen an den Seiten. Hemmt er die Schraube, treibt ihn das Wasser senkrecht empor wie einen Ballon.",
  "sternzeit": 45,
  "schritte": [
@@ -118,5 +118,6 @@
  "logbuch": {
   "titel": "Atmosphäre (Druck)",
   "text": "Nach dem Buch drückt je dreißig Fuß Wasser eine Atmosphäre mehr, etwa ein Kilogramm auf den Quadratzentimeter; in tausend Metern Tiefe sind es hundert Atmosphären. Sachinfo†: In Meerwasser kommt etwa alle zehn Meter ein bar hinzu."
- }
+ },
+ "bildLoesung": "bilder/kap03/k03_05b_steuergehaeuse.webp"
 }

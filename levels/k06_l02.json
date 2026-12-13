@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Nemos Messungen",
  "buch": "Bd. 1, Kap. 23 (zweiter Teil)",
- "bild": "bilder/kap06/k06_02_nemos-messungen.svg",
+ "bild": "bilder/kap06/k06_02_nemos-messungen.webp",
  "szene": "Gewöhnlich misst man die Temperatur der Tiefe mit thermometrischen Sonden, deren Gläser oft unter dem Druck zerbrechen, oder mit Apparaten, die sich auf den Widerstand der Metalle gegen elektrische Ströme stützen. Beides lässt sich nicht genug kontrollieren. Nemo dagegen fährt selbst in die Tiefen von drei-, vier-, fünf-, sieben-, neun- und zehntausend Metern, und sein Thermometer zeigt dort unmittelbar und sicher den Grad. Sein Ergebnis: In tausend Metern Tiefe hat das Meer unter allen Breiten gleichmäßig viereinhalb Grad. Am 15. Januar fragt er Arronax auf der Plattform, ob er die Dichte der verschiedenen Meere kenne. „Der Nautilus ist eine Welt für sich“, sagt Arronax, „seine Geheimnisse gelangen nicht auf die Erde.“ – „Er ist der Erde so fremd wie die Planeten. Indessen, da der Zufall unser Dasein aneinander geknüpft hat, kann ich Ihnen meine Ergebnisse mitteilen.“",
  "sternzeit": null,
  "schritte": [
@@ -152,5 +152,6 @@
  "logbuch": {
   "titel": "Tiefentemperatur",
   "text": "Nach Nemos Messungen hat das Meer in tausend Metern Tiefe unter allen Breiten gleichmäßig viereinhalb Grad. Sachinfo†: Heute misst man in der Tiefsee meist etwa 2 bis 4 Grad; Nemos Zahl ist eine Annahme des 19. Jahrhunderts."
- }
+ },
+ "bildLoesung": "bilder/kap06/k06_02b_das-thermometer.webp"
 }

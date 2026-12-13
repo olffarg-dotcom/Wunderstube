@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Achtundvierzig Stunden",
  "buch": "Bd. 2, Kap. 7 (zweiter Teil)",
- "bild": "bilder/kap09/k09_05_achtundvierzig-stunden.svg",
+ "bild": "bilder/kap09/k09_05_achtundvierzig-stunden.webp",
  "szene": "In der Nacht vom 16. auf den 17. Februar taucht der Nautilus ins zweite Becken des Mittelmeers, dreitausend Meter tief. Hier liegen mehr Wracks als irgendwo sonst; je näher Gibraltar kommt, desto zahlreicher. Am 18. Februar um drei Uhr früh ist der Eingang der Meerenge erreicht. Dort gibt es zwei Strömungen. Welche trägt den Nautilus hinaus?",
  "sternzeit": null,
  "schritte": [
@@ -153,5 +153,6 @@
  "logbuch": {
   "titel": "Straße von Gibraltar",
   "text": "Oben strömt Atlantikwasser ins Mittelmeer, unten fließt Mittelmeerwasser in den Atlantik zurück. Sachinfo†: Das schwerere, salzigere Mittelmeerwasser sinkt nach unten; so ist die Doppelströmung heute erklärt."
- }
+ },
+ "bildLoesung": "bilder/kap09/k09_05b_der-herkulestempel.webp"
 }

@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Die Torres-Straße",
  "buch": "Bd. 1, Kap. 20 (zweiter Teil)",
- "bild": "bilder/kap05/k05_04_die-torres-strasse.svg",
+ "bild": "bilder/kap05/k05_04_die-torres-strasse.webp",
  "szene": "Die Torres-Straße trennt Neu-Holland von Papuasien und gilt als die gefährlichste Enge der Welt. Hier scheiterten 1840 beinahe die Korvetten Dumont d'Urvilles. Sie ist etwa dreißig Lieues breit, aber voller Inseln, Eilande, Klippen und Felsen. Der Nautilus fährt langsam an der Oberfläche, Nemo steuert vermutlich selbst. Die Strömung treibt mit zweieinhalb Meilen von Südost nach Nordwest und bricht sich an den Korallenspitzen. „Ein schlimmes Meer!“, sagt Ned. Doch der Nautilus gleitet wie durch Zauber durch die Klippen: nördlich an der Insel Murray vorbei, dann südwestlich zur Cumberland-Straße, dann nordwestlich durch viele Eilande auf die Insel Tound und den Schlimmen Kanal zu, und schließlich gerade westlich auf die Insel Queboroar.",
  "sternzeit": null,
  "schritte": [
@@ -169,5 +169,6 @@
  "logbuch": {
   "titel": "Gezeiten",
   "text": "Ebbe und Flut, vom Mond verursacht. Im Stillen Ozean sind sie mäßig; in der Torres-Straße beträgt der Unterschied nach Nemo noch anderthalb Meter. Bei Vollmond steigt die Flut höher. Sachinfo†: Bei Voll- und Neumond wirken Mond und Sonne zusammen (Springflut)."
- }
+ },
+ "bildLoesung": "bilder/kap05/k05_04b_festgefahren.webp"
 }

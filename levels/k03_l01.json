@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Zwölftausend Bände",
  "buch": "Bd. 1, Kap. 11 (erster Teil)",
- "bild": "bilder/kap03/k03_01_zwoelftausend-baende.svg",
+ "bild": "bilder/kap03/k03_01_zwoelftausend-baende.webp",
  "szene": "Kapitän Nemo steht auf. Eine Doppeltür öffnet sich, und Arronax tritt in einen Saal von gleicher Größe: eine Bibliothek. Hohe Gestelle aus schwarzem Palisander, mit Kupfer ausgelegt, laufen um alle Wände; darauf stehen unzählige, gleich gebundene Bücher. Unten schließen sich Diwane aus dunkelbraunem Leder an, leichte Pulte lassen sich zum Lesen heranrücken. Auf dem großen Tisch in der Mitte liegen Broschüren und einige alte Zeitschriften. Vier polierte Halbkugeln an der Decke spenden elektrisches Licht. „Wo fände man einen stilleren Aufenthalt?“, fragt Nemo. Arronax schätzt sechs- bis siebentausend Bände. „Zwölftausend, Herr Arronax. Diese einzigen Bande fesseln mich noch an die Erde.“ An dem Tag, an dem sein Nautilus zum ersten Mal tauchte, hat Nemo seine letzten Bücher, Broschüren und Zeitschriften gekauft. Seitdem lebt er in dem Gedanken, die Menschheit habe nichts mehr gedacht und geschrieben. Die Bücher stehen Arronax zur Verfügung. Er tritt näher: Schriften aus allen Sprachen, nach Sachgebieten geordnet, ohne Unterschied der Sprache. Und mittendrin ein Werk des Mathematikers Joseph Bertrand, von dem Arronax weiß, dass es 1865 erschienen ist.",
  "sternzeit": 50,
  "schritte": [
@@ -148,5 +148,6 @@
  "logbuch": {
   "titel": "Joseph Bertrand",
   "text": "Aus einem Werk Bertrands von 1865 schließt Arronax, dass Nemo höchstens seit drei Jahren unter dem Meer lebt. Sachinfo†: Joseph Bertrand (1822–1900) war ein französischer Mathematiker."
- }
+ },
+ "bildLoesung": "bilder/kap03/k03_01b_seegras-zigarre.webp"
 }

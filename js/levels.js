@@ -1646,6 +1646,7 @@ window.LEVELS = [
    "titel": "Atemluft",
    "text": "Nach dem Buch verbraucht ein Mensch stündlich den Sauerstoff aus 100 Litern Luft. Sachinfo†: 100 l Luft enthalten rund 21 l Sauerstoff; ein ruhender Erwachsener verbraucht etwa 15–20 l pro Stunde, die Buchangabe liegt also in der richtigen Größenordnung. Chlorat-Sauerstoffgeneratoren gibt es noch heute, z. B. für die Notsauerstoffmasken in Flugzeugen."
   },
+  "bildLoesung": "bilder/kap02/k02_05b_auftauchen.webp",
   "datei": "k02_l05.json"
  },
  {
@@ -1734,6 +1735,7 @@ window.LEVELS = [
    "titel": "Ein halber Franzose",
    "text": "Arronax nennt einen Kanadier einen halben Franzosen; Ned spricht Arronax' alte Sprache (Kap. 4). Sachinfo†: In der Provinz Québec ist Französisch bis heute die einzige Amtssprache."
   },
+  "bildLoesung": "bilder/kap02/k02_06b_beruhigen-sie-sich.webp",
   "datei": "k02_l06.json"
  },
  {
@@ -1858,6 +1860,7 @@ window.LEVELS = [
    "titel": "Holothurien",
    "text": "Nemo serviert eine Konserve davon, die ein Malaie für das beste Gericht der Welt halten würde. Sachinfo†: Holothurien sind Seegurken (Stachelhäuter); getrocknet sind sie in Ost- und Südostasien bis heute eine gesuchte Speise."
   },
+  "bildLoesung": "bilder/kap02/k02_07b_speisesaal.webp",
   "datei": "k02_l07.json"
  },
  {
@@ -1867,7 +1870,7 @@ window.LEVELS = [
   "level": 1,
   "titel": "Zwölftausend Bände",
   "buch": "Bd. 1, Kap. 11 (erster Teil)",
-  "bild": "bilder/kap03/k03_01_zwoelftausend-baende.svg",
+  "bild": "bilder/kap03/k03_01_zwoelftausend-baende.webp",
   "szene": "Kapitän Nemo steht auf. Eine Doppeltür öffnet sich, und Arronax tritt in einen Saal von gleicher Größe: eine Bibliothek. Hohe Gestelle aus schwarzem Palisander, mit Kupfer ausgelegt, laufen um alle Wände; darauf stehen unzählige, gleich gebundene Bücher. Unten schließen sich Diwane aus dunkelbraunem Leder an, leichte Pulte lassen sich zum Lesen heranrücken. Auf dem großen Tisch in der Mitte liegen Broschüren und einige alte Zeitschriften. Vier polierte Halbkugeln an der Decke spenden elektrisches Licht. „Wo fände man einen stilleren Aufenthalt?“, fragt Nemo. Arronax schätzt sechs- bis siebentausend Bände. „Zwölftausend, Herr Arronax. Diese einzigen Bande fesseln mich noch an die Erde.“ An dem Tag, an dem sein Nautilus zum ersten Mal tauchte, hat Nemo seine letzten Bücher, Broschüren und Zeitschriften gekauft. Seitdem lebt er in dem Gedanken, die Menschheit habe nichts mehr gedacht und geschrieben. Die Bücher stehen Arronax zur Verfügung. Er tritt näher: Schriften aus allen Sprachen, nach Sachgebieten geordnet, ohne Unterschied der Sprache. Und mittendrin ein Werk des Mathematikers Joseph Bertrand, von dem Arronax weiß, dass es 1865 erschienen ist.",
   "sternzeit": 50,
   "schritte": [
@@ -2011,6 +2014,7 @@ window.LEVELS = [
    "titel": "Joseph Bertrand",
    "text": "Aus einem Werk Bertrands von 1865 schließt Arronax, dass Nemo höchstens seit drei Jahren unter dem Meer lebt. Sachinfo†: Joseph Bertrand (1822–1900) war ein französischer Mathematiker."
   },
+  "bildLoesung": "bilder/kap03/k03_01b_seegras-zigarre.webp",
   "datei": "k03_l01.json"
  },
  {
@@ -2020,7 +2024,7 @@ window.LEVELS = [
   "level": 2,
   "titel": "Das Museum",
   "buch": "Bd. 1, Kap. 11 (zweiter Teil)",
-  "bild": "bilder/kap03/k03_02_das-museum.svg",
+  "bild": "bilder/kap03/k03_02_das-museum.webp",
   "szene": "Hinter der Tür liegt ein sehr großer, glänzend erleuchteter Saal, vierseitig mit abgestumpften Ecken, zehn Meter lang, sechs breit, fünf hoch. Eine leuchtende Decke mit leichten Arabesken spendet helles, mildes Licht. Es ist ein Museum, in dem eine freigebige Hand alle Schätze der Natur und der Kunst vereinigt hat. Dreißig Meisterwerke in gleichen Rahmen schmücken die Wände, in den Ecken stehen Statuen aus Marmor und Bronze, Nachbildungen antiker Vorbilder. Auf einem Orgel-Piano liegen Partituren von Weber, Rossini, Mozart, Beethoven, Haydn, Meyerbeer, Wagner und anderen. „Einen Kunstliebhaber höchstens“, sagt Nemo. „Dies sind meine letzten Erinnerungen an die Erde, die nun für mich tot ist.“ In der Mitte des Saals plätschert ein Springbrunnen. Sein Becken ist eine einzige riesige Muschel, deren Rand sechs Meter Umfang hat. Ringsum liegen in Glaskästen mit Kupferbeschlag die kostbarsten Meereserzeugnisse, mit Schildern geordnet, und in eigenen Fächern Perlenschnüre, manche Perle so groß wie ein Taubenei. „Sie haben für mich den besonderen Reiz“, sagt Nemo, „dass ich sie alle eigenhändig gesammelt habe.“",
   "sternzeit": 40,
   "schritte": [
@@ -2033,17 +2037,17 @@ window.LEVELS = [
       "gruppe": "muschel",
       "name": "Muschelbecken",
       "x": 50,
-      "y": 63,
-      "r": 13,
+      "y": 70,
+      "r": 15,
       "befund": "eine einzige riesige Muschel, der Rand misst sechs Meter"
      },
      {
       "id": "glas1",
       "gruppe": "glas",
       "name": "Glaskasten",
-      "x": 20,
-      "y": 78,
-      "r": 9,
+      "x": 50,
+      "y": 59,
+      "r": 10,
       "befund": "Polypen und Echinodermen, mit Schildern geordnet"
      },
      {
@@ -2051,35 +2055,26 @@ window.LEVELS = [
       "gruppe": "glas",
       "name": "Glaskasten",
       "x": 50,
-      "y": 85,
-      "r": 9,
+      "y": 87,
+      "r": 13,
       "befund": "Mollusken, so kostbar, dass sie einen Muschelkenner außer sich bringen"
-     },
-     {
-      "id": "glas3",
-      "gruppe": "glas",
-      "name": "Glaskasten",
-      "x": 80,
-      "y": 78,
-      "r": 9,
-      "befund": "seltene Meereserzeugnisse mit Kupferbeschlag"
      },
      {
       "id": "perlen1",
       "gruppe": "perlen",
       "name": "Perlenschnüre",
-      "x": 27,
-      "y": 52,
-      "r": 7,
+      "x": 8,
+      "y": 67,
+      "r": 8,
       "befund": "rosenfarbene, grüne, gelbe Perlen"
      },
      {
       "id": "perlen2",
       "gruppe": "perlen",
       "name": "Perlenschnüre",
-      "x": 73,
-      "y": 52,
-      "r": 7,
+      "x": 92,
+      "y": 67,
+      "r": 8,
       "befund": "schwarze und blaue Perlen, manche so groß wie ein Taubenei"
      }
     ],
@@ -2100,39 +2095,69 @@ window.LEVELS = [
     "stoerer": [
      {
       "name": "ein Werk der Menschenhand – eine Erinnerung an die Erde",
-      "x": 20,
-      "y": 22,
-      "r": 11
+      "x": 6,
+      "y": 36,
+      "r": 5
+     },
+     {
+      "name": "ein Werk der Menschenhand – eine Erinnerung an die Erde",
+      "x": 17,
+      "y": 36,
+      "r": 6
+     },
+     {
+      "name": "ein Werk der Menschenhand – eine Erinnerung an die Erde",
+      "x": 32,
+      "y": 36,
+      "r": 7
      },
      {
       "name": "ein Werk der Menschenhand – eine Erinnerung an die Erde",
       "x": 50,
-      "y": 19,
-      "r": 11
-     },
-     {
-      "name": "ein Werk der Menschenhand – eine Erinnerung an die Erde",
-      "x": 80,
-      "y": 22,
-      "r": 11
-     },
-     {
-      "name": "ein Werk der Menschenhand – eine Erinnerung an die Erde",
-      "x": 9,
-      "y": 58,
+      "y": 36,
       "r": 8
      },
      {
       "name": "ein Werk der Menschenhand – eine Erinnerung an die Erde",
-      "x": 91,
-      "y": 58,
-      "r": 8
+      "x": 68,
+      "y": 36,
+      "r": 7
+     },
+     {
+      "name": "ein Werk der Menschenhand – eine Erinnerung an die Erde",
+      "x": 83,
+      "y": 36,
+      "r": 6
+     },
+     {
+      "name": "ein Werk der Menschenhand – eine Erinnerung an die Erde",
+      "x": 94,
+      "y": 35,
+      "r": 5
+     },
+     {
+      "name": "ein Werk der Menschenhand – eine Erinnerung an die Erde",
+      "x": 5,
+      "y": 52,
+      "r": 5
+     },
+     {
+      "name": "ein Werk der Menschenhand – eine Erinnerung an die Erde",
+      "x": 94,
+      "y": 52,
+      "r": 5
+     },
+     {
+      "name": "ein Werk der Menschenhand – eine Erinnerung an die Erde",
+      "x": 18,
+      "y": 46,
+      "r": 4
      },
      {
       "name": "ein Werk der Menschenhand – eine Erinnerung an die Erde",
       "x": 50,
-      "y": 39,
-      "r": 12
+      "y": 48,
+      "r": 10
      }
     ],
     "freiflaechen": [
@@ -2146,7 +2171,7 @@ window.LEVELS = [
     "freiText": "Hier liegt nichts aus dem Meer.",
     "fehlText": "Daneben.",
     "tipps": [
-     "† Gesucht: das Becken des Springbrunnens, drei Glaskästen und zwei Perlenschnüre. Bilder, Statuen und das Orgel-Piano sind Kunst."
+     "† Gesucht: das Becken des Springbrunnens, zwei Glaskästen und zwei Perlenschnüre. Bilder, Statuen und das Orgel-Piano sind Kunst."
     ],
     "notiz": "Kunst und Natur im Salon (Kap. 11): Gemälde, Statuen aus Marmor und Bronze und die Partituren auf dem Orgel-Piano sind Werke der Menschenhand. Nemo sammelte sie früher – „meine letzten Erinnerungen an die Erde“.\n\nDie Schätze aus dem Meer hat er dagegen „alle eigenhändig gesammelt“: das Becken des Springbrunnens, eine einzige riesige Muschel; die Glaskästen mit Kupferbeschlag voller Meereserzeugnisse; die Perlenschnüre in eigenen Fächern."
    }
@@ -2161,6 +2186,7 @@ window.LEVELS = [
    "titel": "Zoophyten",
    "text": "In Nemos Glaskästen liegen Musterstücke aus den Gruppen der Polypen und Echinodermen. Sachinfo†: „Zoophyten“ (Pflanzentiere) ist ein alter Sammelbegriff für Tiere, die wie Pflanzen wirken, etwa Korallen; Echinodermen sind Stachelhäuter wie Seesterne und Seeigel."
   },
+  "bildLoesung": "bilder/kap03/k03_02b_nemos-zimmer.webp",
   "datei": "k03_l02.json"
  },
  {
@@ -2170,7 +2196,7 @@ window.LEVELS = [
   "level": 3,
   "titel": "Alles durch Elektrizität",
   "buch": "Bd. 1, Kap. 12 (erster Teil)",
-  "bild": "bilder/kap03/k03_03_alles-durch-elektrizitaet.svg",
+  "bild": "bilder/kap03/k03_03_alles-durch-elektrizitaet.webp",
   "szene": "An den Wänden von Nemos Zimmer hängen dieselben Instrumente wie im Salon. „Sie zeigen mir genau, wo ich mich befinde und in welcher Richtung ich fahre.“ Einige kennt Arronax: Thermometer und Barometer für Wärme und Gewicht der Luft, das Hygrometer für ihre Trockenheit, das Wetterglas, das Stürme ankündigt, den Kompass für die Richtung, den Sextanten, der aus der Sonnenhöhe die Breite zeigt, das Chronometer, um die Länge zu berechnen, und Fernrohre für Tag und Nacht. Andere dienen dem Nautilus allein: das Manometer, das den Druck des Wassers und damit die Tiefe anzeigt, und thermometrische Sonden für die Wärme der Wasserschichten. „Es gibt einen starken, folgsamen, raschen Agenten, der an meinem Bord herrscht: die Elektrizität.“ Doch woher, fragt Arronax, nimmt Nemo das Zink für seine Elemente, ohne Verbindung mit dem Land? Nemo hat von den Metallen der Erde nichts entliehen. Er gewinnt alles aus dem Meer: Meerwasser enthält Chlorsodium. Daraus zieht er das Sodium, vermischt es mit Merkur zu einem Amalgam und ersetzt damit das Zink in den Bunsen-Elementen.",
   "sternzeit": 45,
   "schritte": [
@@ -2324,6 +2350,7 @@ window.LEVELS = [
    "titel": "Bunsen-Element",
    "text": "Nemo ersetzt darin das Zink durch ein Amalgam aus Sodium und Merkur. Sachinfo†: Das Bunsen-Element ist eine galvanische Zelle, die Robert Bunsen 1841 entwickelte, mit Zink und Kohle; Sodium heißt heute Natrium, Merkur ist Quecksilber."
   },
+  "bildLoesung": "bilder/kap03/k03_03b_elektrische-uhr.webp",
   "datei": "k03_l03.json"
  },
  {
@@ -2333,7 +2360,7 @@ window.LEVELS = [
   "level": 4,
   "titel": "Rundgang durch den Nautilus",
   "buch": "Bd. 1, Kap. 12 (zweiter Teil)",
-  "bild": "bilder/kap03/k03_04_rundgang.svg",
+  "bild": "bilder/kap03/k03_04_rundgang.webp",
   "szene": "Den Vorderteil kennt Arronax nun. Von der Mitte nach vorn folgen der Speisesaal, fünf Meter lang, die Bibliothek, fünf Meter, der große Salon, zehn Meter, Nemos Zimmer, fünf Meter, sein eigenes, zweieinhalb Meter, und bis zum Bug ein Luftbehälter von siebeneinhalb Metern. Wasserdichte Scheidewände trennen die Räume; springt ein Leck, bleibt der Rest sicher. Nun führt Nemo ihn durch die Gänge zur Mitte des Schiffs. Zwischen zwei Scheidewänden steigt eine eiserne Leiter in einem Schacht empor. „Sie endigt beim Boot.“ Ein leichtes, wasserdichtes Boot sitzt in einer Aushöhlung des Rumpfes; durch eine doppelte Öffnung steigt man hinein, löst die Bolzen und schießt zur Oberfläche. Zurück kommt nicht das Boot: Der Nautilus holt es, auf ein Telegramm durch einen elektrischen Draht. Dann geht es weiter nach hinten: vorbei an der Leiter zur Plattform, an der Kabine von Ned und Conseil, durch Küche und Badesaal, an der verschlossenen Tür der Mannschaft vorbei bis ins Maschinenzimmer.",
   "sternzeit": null,
   "schritte": [
@@ -2593,6 +2620,7 @@ window.LEVELS = [
    "titel": "Wasserdichte Scheidewand",
    "text": "Wände mit hermetischem Verschluss teilen den Nautilus in Abschnitte; „im Fall ein Leck sich ergab“, bleibt der Rest trocken. Sachinfo†: Solche Schotten sind bis heute Pflicht im Schiffbau."
   },
+  "bildLoesung": "bilder/kap03/k03_04b_maschinenzimmer.webp",
   "datei": "k03_l04.json"
  },
  {
@@ -2602,7 +2630,7 @@ window.LEVELS = [
   "level": 5,
   "titel": "Wie der Nautilus taucht",
   "buch": "Bd. 1, Kap. 13 (erster Teil)",
-  "bild": "bilder/kap03/k03_05_wie-der-nautilus-taucht.svg",
+  "bild": "bilder/kap03/k03_05_wie-der-nautilus-taucht.webp",
   "szene": "Auf einem Diwan im Salon, die Zigarre im Mund, legt Nemo Grundriss, Durchschnitt und Aufriss des Nautilus vor. Das Boot ist ein langer Zylinder mit zugespitzten Enden, siebzig Meter lang, acht Meter breit. Ganz untergetaucht verdrängt es fünfzehnhundert Kubikmeter Wasser, also fünfzehnhundert Tonnen. Nemo hat es so gebaut, dass es im Gleichgewicht nur mit einem Zehntel aus dem Wasser ragt. Zwei Rümpfe aus Stahlplatten, durch eiserne Klammern in T-Form verbunden, halten wie ein Block. Für das Zehntel gibt es Wasserbehälter im Vorderteil: Er dreht die Hähne, sie füllen sich, und das Schiff sinkt bis zum Meeresspiegel. Arronax wendet ein: Tiefer unten drückt das Wasser; je dreißig Fuß kommt eine Atmosphäre hinzu, etwa ein Kilogramm auf den Quadratzentimeter. Nemo erklärt: Ergänzungsbehälter von hundert Tonnen bringen ihn in Tiefen von fünfzehnhundert bis zweitausend Metern, und die Pumpen sind stark genug, sie gegen den Druck zu leeren. Gelenkt wird mit einem Steuerruder am Hintersteven und mit zwei geneigten Flächen an den Seiten. Hemmt er die Schraube, treibt ihn das Wasser senkrecht empor wie einen Ballon.",
   "sternzeit": 45,
   "schritte": [
@@ -2716,6 +2744,7 @@ window.LEVELS = [
    "titel": "Atmosphäre (Druck)",
    "text": "Nach dem Buch drückt je dreißig Fuß Wasser eine Atmosphäre mehr, etwa ein Kilogramm auf den Quadratzentimeter; in tausend Metern Tiefe sind es hundert Atmosphären. Sachinfo†: In Meerwasser kommt etwa alle zehn Meter ein bar hinzu."
   },
+  "bildLoesung": "bilder/kap03/k03_05b_steuergehaeuse.webp",
   "datei": "k03_l05.json"
  },
  {
@@ -2725,7 +2754,7 @@ window.LEVELS = [
   "level": 6,
   "titel": "Kapitän, Erbauer und Ingenieur",
   "buch": "Bd. 1, Kap. 13 (zweiter Teil)",
-  "bild": "bilder/kap03/k03_06_kapitaen-erbauer-ingenieur.svg",
+  "bild": "bilder/kap03/k03_06_kapitaen-erbauer-ingenieur.webp",
   "szene": "„Wenn der Ingenieur mehr Vertrauen in das Schiff setzt als der Erbauer, und der Erbauer mehr als der Kapitän“, sagt Nemo, „dann begreifen Sie mein Vertrauen. Ich bin Kapitän, Erbauer und Ingenieur in einer Person.“ – „Sie sind also Ingenieur?“ – „Ich habe in London, Paris und New York studiert, als ich noch auf dem Festland wohnte.“ Doch wie konnte er ein solches Schiff im Stillen bauen? Jedes Stück, erklärt Nemo, hat er von einem anderen Ort bezogen, unter falscher Angabe des Zwecks. Den Kiel schmiedete man in Creuzot, die Welle der Schraube lieferten Pen & Cie. in London, die Platten des Rumpfes Leard in Liverpool, die Schraube Scott in Glasgow. Die Behälter baute Cail & Cie. in Paris, die Maschine Krupp in Preußen, den Schnabel Motala in Schweden, die Instrumente die Gebrüder Hart in New York. Jeder Lieferant erhielt die Pläne unter einem anderen Namen. Zusammengesetzt wurde alles in Werkstätten auf einer einsamen Insel im Ozean, mit seinen Gefährten. Danach zerstörte das Feuer jede Spur.",
   "sternzeit": null,
   "schritte": [
@@ -2862,6 +2891,7 @@ window.LEVELS = [
    "titel": "Creuzot",
    "text": "Dort ließ Nemo den Kiel des Nautilus schmieden. Sachinfo†: heute Le Creusot in Burgund, im 19. Jahrhundert Sitz großer Eisen- und Stahlwerke."
   },
+  "bildLoesung": "bilder/kap03/k03_06b_unendlich-reich.webp",
   "datei": "k03_l06.json"
  },
  {
@@ -2871,7 +2901,7 @@ window.LEVELS = [
   "level": 7,
   "titel": "Der schwarze Strom",
   "buch": "Bd. 1, Kap. 14 (erster Teil)",
-  "bild": "bilder/kap03/k03_07_der-schwarze-strom.svg",
+  "bild": "bilder/kap03/k03_07_der-schwarze-strom.webp",
   "szene": "„Es ist drei Viertel auf zwölf. Ich will zur Oberfläche aufsteigen.“ Die Pumpen treiben das Wasser aus den Behältern, der Zeiger des Manometers fällt und steht still. Arronax steigt die Leiter hinauf auf die Plattform. Sie ragt nur achtzig Zentimeter aus dem Wasser. Der Nautilus gleicht einer langen Zigarre; seine Eisenplatten liegen wie Dachziegel übereinander, wie der Schuppenpanzer großer Reptilien. Kein Wunder, dass man ihn für ein Seetier hielt. In der Mitte wölbt sich das halb eingelassene Boot, vorn und hinten stehen zwei Gehäuse mit dicken Linsengläsern. Das Meer ist prachtvoll, kein Schiff, keine Insel in Sicht. Nemo misst mit dem Sextanten die Höhe der Sonne, so ruhig, als wäre seine Hand aus Marmor. „Zwölf Uhr mittags.“ Im Salon berechnet er die Länge: Sie sind etwa dreihundert Meilen vor der Küste Japans. „Heute ist der 8. November. Unsere unterseeische Forschungsreise beginnt.“ Arronax bleibt mit der Seekarte allein. An dieser Stelle fließt einer der großen Ströme des Meeres: der Schwarze Fluss, den die Japaner Kuro-Scivo nennen.",
   "sternzeit": null,
   "schritte": [
@@ -2994,6 +3024,7 @@ window.LEVELS = [
    "titel": "Kuro-Scivo",
    "text": "Der Schwarze Fluss, ein warmer Meeresstrom; das Buch lässt ihn vom Bengalischen Golf durch die Enge von Malakka bis zu den Aleuten laufen. Sachinfo†: Heute heißt er Kuroshio. Er entsteht östlich der Philippinen und fließt an Japan vorbei nach Nordosten; mit dem Indischen Ozean ist er nicht verbunden."
   },
+  "bildLoesung": "bilder/kap03/k03_07b_seekarte.webp",
   "datei": "k03_l07.json"
  },
  {
@@ -3003,7 +3034,7 @@ window.LEVELS = [
   "level": 8,
   "titel": "Vor den Fenstern",
   "buch": "Bd. 1, Kap. 14 (zweiter Teil)",
-  "bild": "bilder/kap03/k03_08_vor-den-fenstern.svg",
+  "bild": "bilder/kap03/k03_08_vor-den-fenstern.webp",
   "szene": "„Wo sind wir?“, ruft Ned. „Im Museum zu Quebec?“ – „Eher im Hôtel Sommerard“, meint Conseil. „Weder noch“, sagt Arronax, „an Bord des Nautilus, fünfzig Meter unter dem Meer.“ Conseil beugt sich schon über die Glaskästen und murmelt Klassen und Familien. Ned will wissen, wie viele Mann an Bord sind. Arronax weiß es nicht und rät ihm, den Gedanken an Flucht aufzugeben: Dieses Schiff ist ein Meisterwerk. „Man sieht ja nichts in diesem eisernen Gefängnis!“, ruft Ned. Da wird es plötzlich stockfinster. Die Wandfüllungen gleiten zur Seite, und durch zwei längliche Fenster strahlt das elektrisch erleuchtete Meer herein. Nur zwei Glasplatten trennen sie vom Ozean: kein erleuchtetes Wasser, sondern flüssiges Licht. „Aber die Fische?“, fragt Ned. „Ich sehe keine Fische!“ – „Sie kennen sie ja nicht“, sagt Conseil. Ned teilt die Fische in solche, die man isst, und solche, die man nicht isst. Conseil dagegen erklärt ihm geduldig die Knochenfische und die Knorpelfische mit ihren Ordnungen, und Ned gibt zu jedem Beispiel sein Urteil ab.",
   "sternzeit": 60,
   "schritte": [
@@ -3157,6 +3188,7 @@ window.LEVELS = [
    "titel": "Knorpelfische",
    "text": "Conseil zählt Lampreten, Rochen, Haie und Störe dazu. Sachinfo†: Heute gelten Haie und Rochen als Knorpelfische; Neunaugen (Lampreten) gehören zu den kieferlosen Rundmäulern, und der Stör ist ein Knochenfisch mit weitgehend knorpeligem Skelett."
   },
+  "bildLoesung": "bilder/kap03/k03_08b_hornfische.webp",
   "datei": "k03_l08.json"
  },
  {
@@ -3166,7 +3198,7 @@ window.LEVELS = [
   "level": 1,
   "titel": "„Nautron respoc lorni virch“",
   "buch": "Bd. 1, Kap. 15 (erster Teil)",
-  "bild": "bilder/kap04/k04_01_nautron-respoc.svg",
+  "bild": "bilder/kap04/k04_01_nautron-respoc.webp",
   "szene": "Am 9. November erwacht Arronax erst nach zwölf Stunden Schlaf. Er zieht seine Kleider aus Byssus an, den glänzenden, seidenartigen Fasern, mit denen sich eine Muschel des Mittelmeers an die Felsen heftet. Der Salon ist leer. Kapitän Nemo lässt sich nicht sehen, den ganzen Tag nicht, auch nicht am nächsten. Die Fensterläden bleiben geschlossen. Ist der seltsame Mann krank? Will er seine Absicht ändern? Doch es fehlt den dreien an nichts, und Nemo hält sich an ihren Vertrag. Am 10. November beginnt Arronax sein Tagebuch, auf Papier aus Seegras. Am 11. November verrät ihm frische Luft, dass der Nautilus aufgetaucht ist. Um sechs Uhr steigt er auf die Plattform. Die Sonne zerstreut den Nebel, das Meer gerät in Flammen wie ein Lauffeuer. Da kommt jemand die Treppe herauf: nicht Nemo, sondern sein Lieutenant. Er sucht mit dem Fernrohr den Horizont ab, tritt an die Luke und spricht einen Satz, den Arronax sich Silbe für Silbe merkt. Jeden Morgen derselbe Mann, derselbe Satz.",
   "sternzeit": null,
   "schritte": [
@@ -3260,6 +3292,7 @@ window.LEVELS = [
    "titel": "Byssus",
    "text": "Die glänzenden, seidenartigen Fasern, mit denen sich eine im Mittelmeer häufige Muschel an die Felsen heftet. Früher machte man daraus Stoffe, Strümpfe und Handschuhe. Sachinfo†: Die Muschel ist die Edle Steckmuschel; aus ihren Fäden wurde die „Muschelseide“ gewebt."
   },
+  "bildLoesung": "bilder/kap04/k04_01b_billett.webp",
   "datei": "k04_l01.json"
  },
  {
@@ -3269,7 +3302,7 @@ window.LEVELS = [
   "level": 2,
   "titel": "Eine briefliche Einladung",
   "buch": "Bd. 1, Kap. 15 (zweiter Teil)",
-  "bild": "bilder/kap04/k04_02_eine-briefliche-einladung.svg",
+  "bild": "bilder/kap04/k04_02_eine-briefliche-einladung.webp",
   "szene": "Auf der Karte findet Arronax die Insel Crespo: ein Felsen mitten im nördlichen Stillen Ozean, 1801 von Kapitän Crespo entdeckt, auf alten spanischen Karten „Rocca de la Plata“, Silberfelsen. „Wenn Nemo an Land geht, wählt er wenigstens gänzlich verlassene Inseln.“ Am 17. November liegt der Nautilus völlig still. Nemo erwartet ihn im Salon und erwähnt seine achttägige Abwesenheit mit keinem Wort. Wie kann ein Mann, der mit der Erde gebrochen hat, Wälder auf einer Insel besitzen? „Meine Wälder brauchen weder Licht noch Wärme der Sonne. Es hausen dort weder Löwen noch Tiger noch sonst ein vierfüßiges Tier. Ich allein kenne sie. Es sind keine Landforsten, sondern unterseeische.“ Zu Fuß, sagt Nemo, und sogar trockenen Fußes. Arronax hält ihn für verrückt. Beim Frühstück erklärt Nemo: Der Taucher im Skaphander ist an die Pumpe gebunden, der Schlauch ist eine Kette. Arronax bringt Einwand auf Einwand vor: Die Luft verbraucht sich, ab fünfzehn Prozent Sauerstoff wird sie unbrauchbar. Auf dem Meeresgrund ist der Druck gewaltig. Und wie soll man in der Tiefe etwas sehen?",
   "sternzeit": null,
   "schritte": [
@@ -3359,6 +3392,7 @@ window.LEVELS = [
    "titel": "Apparat Rouquayrol-Denayrouze",
    "text": "Nach dem Buch von zwei Franzosen ersonnen, von Nemo verbessert: ein Luftbehälter auf dem Rücken statt eines Schlauchs zur Pumpe. Sachinfo†: Benoît Rouquayrol und Auguste Denayrouze stellten 1864 ein Tauchgerät mit Druckluftbehälter und Atemregler vor, einen frühen Vorläufer heutiger Atemregler."
   },
+  "bildLoesung": "bilder/kap04/k04_02b_kleiderkammer.webp",
   "datei": "k04_l02.json"
  },
  {
@@ -3368,7 +3402,7 @@ window.LEVELS = [
   "level": 3,
   "titel": "Die Taucherkammer",
   "buch": "Bd. 1, Kap. 16 (erster Teil)",
-  "bild": "bilder/kap04/k04_03_die-taucherkammer.svg",
+  "bild": "bilder/kap04/k04_03_die-taucherkammer.webp",
   "szene": "Die Zelle ist Arsenal und Kleiderkammer des Nautilus. Ein Dutzend Taucheranzüge hängt an der Wand. Ned zeigt offenen Widerwillen: Unterseeische Wälder, kein frisches Fleisch! Er wird einen solchen Anzug niemals anziehen, es sei denn mit Gewalt. „Man wird Sie nicht nötigen, Meister Ned“, sagt Nemo. Conseil dagegen ist überall dabei, wo sein Herr hingeht. Zwei Männer der Besatzung helfen beim Anziehen: Hose und Weste aus Kautschuk, die großen Druck aushalten, die Füße in dichten Schuhen mit schweren Bleisohlen, auf der Brust Kupferplättchen als Panzer, an den Ärmeln geschmeidige Handschuhe. Nemo, ein Gefährte von herkulischer Gestalt, Conseil und Arronax sind bald fertig. Der Nautilus liegt in sechs Metern Tiefe fest. „Aber wie gelangen wir hinaus?“ – „Sie werden es gleich sehen.“ Nun fehlt nur noch die kupferne Kugel für den Kopf. Ned wünscht ihnen ironisch „Glück zur Jagd“.",
   "sternzeit": null,
   "schritte": [
@@ -3456,6 +3490,7 @@ window.LEVELS = [
    "titel": "Gesetz des Archimedes",
    "text": "Im Wasser verliert ein Körper so viel Gewicht, wie das von ihm verdrängte Wasser wiegt; deshalb spürt Arronax die schwere Ausrüstung nicht mehr. Sachinfo†: Diese Kraft heißt Auftrieb."
   },
+  "bildLoesung": "bilder/kap04/k04_03b_auf-dem-meeresgrund.webp",
   "datei": "k04_l03.json"
  },
  {
@@ -3465,7 +3500,7 @@ window.LEVELS = [
   "level": 4,
   "titel": "Spaziergang im Freien",
   "buch": "Bd. 1, Kap. 16 (zweiter Teil)",
-  "bild": "bilder/kap04/k04_04_spaziergang-im-freien.svg",
+  "bild": "bilder/kap04/k04_04_spaziergang-im-freien.webp",
   "szene": "Nemo schreitet voran, sein Gefährte folgt einige Schritte hinter Arronax und Conseil. Eine Viertelstunde gehen sie über feinen, heißen Sand, bestreut mit Muschelstaub. Dann tauchen Felsen auf, wie mit einem Teppich aus Pflanzentieren bedeckt. Es ist zehn Uhr vormittags. Die Sonnenstrahlen fallen schräg auf das Meer und brechen sich wie in einem Prisma: Blumen, Felsen, Muscheln und Polypen tragen am Rand die Farben des Regenbogens, eine kaleidoskopartige Mischung, grüngelb, orange, violett, indigo, hellblau. Korallen, pilzförmige Fongiten, Anemonen, Seesterne bedecken den Boden; über ihren Köpfen treiben Physalien mit ultramarinblauen Fäden und Medusen mit opal- und rosenfarbenen Schirmen. Dann folgt klebriger Schlamm aus Muscheln, danach eine Wiese aus Algen, so dicht wie gewebte Teppiche. Gegen Mittag erlischt das Farbenspiel; die Sonne steht senkrecht. Jeder Schritt hallt laut wider, denn das Wasser leitet den Schall viermal so schnell wie die Luft. Dann senkt sich der Boden steil.",
   "sternzeit": null,
   "schritte": [
@@ -3515,6 +3550,7 @@ window.LEVELS = [
    "titel": "Schall unter Wasser",
    "text": "Nach dem Buch pflanzt sich der Schall im Wasser viermal so schnell fort wie in der Luft. Sachinfo†: In Meerwasser sind es etwa 1500 m in der Sekunde, in Luft etwa 340 m, also gut viermal so schnell."
   },
+  "bildLoesung": "bilder/kap04/k04_04b_wald-am-abhang.webp",
   "datei": "k04_l04.json"
  },
  {
@@ -3524,7 +3560,7 @@ window.LEVELS = [
   "level": 5,
   "titel": "Der unterseeische Wald",
   "buch": "Bd. 1, Kap. 17 (erster Teil)",
-  "bild": "bilder/kap04/k04_05_der-unterseeische-wald.svg",
+  "bild": "bilder/kap04/k04_05_der-unterseeische-wald.webp",
   "szene": "Der Wald besteht aus großen, baumartigen Pflanzen. Keine wächst waagerecht oder rankt: Alle Stängel steigen senkrecht dem Meeresspiegel zu, die dünnsten Bänder stehen aufrecht, als wären sie aus Eisen. Schiebt Arronax sie auseinander, kehren sie sofort in ihre Lage zurück. Die Pflanzen haben keine Wurzeln; sie haften nur in einer dünnen Schicht am Boden und nehmen ihre Nahrung aus dem Wasser. Statt Blättern tragen sie Bänder mit schmalen Farbsäumen, rosa, karmin, grün, olivfarben, falb und braun. Blüten haben viele nicht. „Seltsames Element, wo das Tierreich Blüten treibt, das Pflanzenreich nicht!“ Ein paar Minuten lang verwechselt Arronax unwillkürlich Tierreich und Pflanzenreich, Pflanzentiere und Wasserpflanzen. Fauna und Flora stehen hier dicht nebeneinander. Zwischen den Büschen leben Hecken aus Pflanzentieren, und kleine Fische fliegen wie Kolibris von Zweig zu Zweig. Gegen ein Uhr gibt Nemo das Zeichen zur Rast.",
   "sternzeit": 40,
   "schritte": [
@@ -3616,6 +3652,7 @@ window.LEVELS = [
    "titel": "Pflanzentiere",
    "text": "Tiere, die wie Pflanzen aussehen und festsitzen, z. B. Korallen und Anemonen; Arronax verwechselt sie im Wald kurz mit Wasserpflanzen. Sachinfo†: Die Algen des Buchs sind keine Landpflanzen; sie haben keine echten Wurzeln, nur Haftorgane."
   },
+  "bildLoesung": "bilder/kap04/k04_05b_rast-im-wald.webp",
   "datei": "k04_l05.json"
  },
  {
@@ -3625,7 +3662,7 @@ window.LEVELS = [
   "level": 6,
   "titel": "Im Licht der Lampen",
   "buch": "Bd. 1, Kap. 17 (zweiter Teil)",
-  "bild": "bilder/kap04/k04_06_im-licht-der-lampen.svg",
+  "bild": "bilder/kap04/k04_06_im-licht-der-lampen.webp",
   "szene": "Gegen drei Uhr erreichen sie ein enges Tal zwischen steilen Wänden, etwa hundertfünfzig Meter tief, neunzig Meter tiefer, als die Natur bisher den Tauchern erlaubt zu haben schien. Es wird völlig dunkel, auf zehn Schritte ist nichts mehr zu erkennen. Da leuchtet ein weißes Licht auf: Nemo hat seinen Rühmkorff-Apparat eingeschaltet. Sein Gefährte und dann Conseil und Arronax tun es ihm nach; Arronax dreht eine Schraube, und die vier Laternen erhellen das Meer auf fünfundzwanzig Meter im Umkreis. Die Pflanzen werden seltener, die Tiere zahlreicher. Gegen vier Uhr ragt eine Wand aus gewaltigen Granitblöcken mit dunklen Grotten vor ihnen auf, ohne Aufstieg. Hier enden Nemos Besitzungen. Darüber hinaus will er nicht. Der Rückweg beginnt, auf einem anderen, steilen Weg rasch nach oben, doch langsam genug, dass der Druck nicht schadet. Bei zehn Metern Tiefe schwimmen Schwärme kleiner Fische um sie. Dann folgt eine Sandebene, oft nur zwei Meter unter dem Wasserspiegel, wo Arronax ihr Spiegelbild umgekehrt über sich sieht. Danach Seegraswiesen, auf denen man schwer vorankommt.",
   "sternzeit": null,
   "schritte": [
@@ -3796,6 +3833,7 @@ window.LEVELS = [
    "titel": "Seeotter",
    "text": "Nach dem Buch das einzige vierfüßige Tier, das nur im Meer lebt, von Fischern verjagt und selten geworden. Sachinfo†: Der Seeotter wurde bis 1911 fast ausgerottet; heute ist er geschützt."
   },
+  "bildLoesung": "bilder/kap04/k04_06b_spiegelbild.webp",
   "datei": "k04_l06.json"
  },
  {
@@ -3805,7 +3843,7 @@ window.LEVELS = [
   "level": 7,
   "titel": "Viertausend Meilen unter dem Stillen Ozean",
   "buch": "Bd. 1, Kap. 18",
-  "bild": "bilder/kap04/k04_07_viertausend-meilen.svg",
+  "bild": "bilder/kap04/k04_07_viertausend-meilen.webp",
   "szene": "Am 18. November spricht der Lieutenant wieder seinen Satz; Arronax vermutet jetzt, er bedeute: „Wir haben nichts in Sicht.“ Etwa zwanzig Matrosen holen die Netze ein, Iren, Franzosen, Slawen, ein Grieche, ein Kreter, alle wortkarg. Der Fang wiegt an die tausend Pfund. Dann spricht Nemo, mehr zu sich selbst als zu Arronax: Der Ozean lebt. Die Wärme schafft verschiedene Dichte und damit Ströme. Ein Wassertropfen an der Oberfläche nimmt das Salz auf, das die Verdunstung zurücklässt, wird schwer und sinkt. In der Tiefe verzehren winzige Infusionstierchen die Meersalze und bauen daraus Korallen und Madreporen. Ohne seine Salze wird der Tropfen leichter, steigt wieder auf und holt neues Salz. „Daraus entsteht eine doppelte Strömung, aufwärts und abwärts, stets Bewegung, stets Leben!“ Wasser, sagt Nemo, erreicht bei zwei Grad unter Null seine größte Dichte; deshalb gefriert es nur an der Oberfläche. Dann geht er hinunter. Der Nautilus fährt mit zwanzig Meilen nach Südosten.",
   "sternzeit": null,
   "schritte": [
@@ -3949,6 +3987,7 @@ window.LEVELS = [
    "titel": "Infusionstierchen",
    "text": "Nach Nemo Milliarden winziger Geschöpfe, achthunderttausend wiegen ein Milligramm; sie verzehren die Meersalze und bauen Korallen. Sachinfo†: „Infusorien“ ist ein alter Sammelbegriff für Kleinstlebewesen; Korallenriffe bauen tatsächlich kleine Polypen aus Kalk, den sie aus dem Meerwasser gewinnen."
   },
+  "bildLoesung": "bilder/kap04/k04_07b_florida-sunderland.webp",
   "datei": "k04_l07.json"
  },
  {
@@ -3958,7 +3997,7 @@ window.LEVELS = [
   "level": 1,
   "titel": "Die Baumeister der Inseln",
   "buch": "Bd. 1, Kap. 19 (erster Teil)",
-  "bild": "bilder/kap05/k05_01_die-baumeister-der-inseln.svg",
+  "bild": "bilder/kap05/k05_01_die-baumeister-der-inseln.webp",
   "szene": "Am 11. Dezember erreicht der Nautilus den Pomotou-Archipel, Bougainvilles „gefährliche Gruppe“: etwa sechzig Inselgruppen, alle aus Korallen entstanden. Eines Tages, sagt Arronax, werden die Polypen sie zu einem neuen Kontinent verbinden. „Nicht neuer Kontinente bedarf's auf der Erde“, antwortet Nemo kalt, „sondern neuer Menschen!“ Vor der Insel Clermont-Tonnère sieht Arronax die Felswände aus der Nähe: Madreporen, nicht mit Korallen zu verwechseln, Milleporen, Poriten, Mäandrinen. Milliarden kleiner Tierchen setzen Kalk ab, und daraus werden Felsen, Riffe, Inseln. Die Sonde misst an der senkrechten Wand mehr als dreihundert Meter Tiefe. Als der Nautilus auftaucht, liegt die Insel niedrig und bewaldet vor ihnen. Wie wurde aus nacktem Kalk ein grünes Land?",
   "sternzeit": null,
   "schritte": [
@@ -4068,6 +4107,7 @@ window.LEVELS = [
    "titel": "Atoll",
    "text": "Ein Ring aus Korallenkalk um einen Binnensee, der durch Lücken mit dem Meer verbunden ist. Nach Darwins Theorie, die Arronax vorzieht, bauen die Polypen nahe der Oberfläche und der Bau sinkt langsam. Sachinfo†: Darwins Erklärung der Atolle gilt heute im Kern als bestätigt."
   },
+  "bildLoesung": "bilder/kap05/k05_01b_clermont-tonnere.webp",
   "datei": "k05_l01.json"
  },
  {
@@ -4077,7 +4117,7 @@ window.LEVELS = [
   "level": 2,
   "titel": "Vanikoro",
   "buch": "Bd. 1, Kap. 19 (zweiter Teil)",
-  "bild": "bilder/kap05/k05_02_vanikoro.svg",
+  "bild": "bilder/kap05/k05_02_vanikoro.webp",
   "szene": "Am 27. Dezember tritt Nemo in den Salon, legt einen Finger auf die Karte und sagt nur ein Wort: „Vanikoro.“ Hier gingen einst die Schiffe von La Pérouse verloren. „Wann werden wir dort sein?“ – „Wir sind schon da.“ Vor ihnen liegen zwei vulkanische Inseln, umgeben von einem Korallenriff, und der kleine Hafen Vanou. Was weiß Arronax vom Schiffbruch? Er erzählt, was jeder weiß: La Pérouse fuhr mit den Korvetten Boussole und Astrolabe ab und kehrte nie zurück. D'Entrecasteaux suchte vergeblich und fuhr sogar an Vanikoro vorbei. Kapitän Dillon kaufte auf Tikopia einen silbernen Degengriff und fand später im Hafen Vanou Anker, eine achtzehnpfündige Kugel und eine Glocke mit der Inschrift „Bazin hat mich verfertigt“. Dumont d'Urville holte einen Anker von achtzehn Zentnern herauf und errichtete ein Denkmal. „Man weiß also noch nicht, wo das dritte Schiff unterging?“, fragt Nemo.",
   "sternzeit": null,
   "schritte": [
@@ -4239,6 +4279,7 @@ window.LEVELS = [
    "titel": "La Pérouse",
    "text": "Französischer Seefahrer; brach am 7. Dezember 1785 mit Boussole und Astrolabe zu einer Weltumsegelung auf. Beide Schiffe scheiterten an den Riffen von Vanikoro. Sachinfo†: Erst Funde des 20. Jahrhunderts bestätigten die Schiffbruchstellen vor Vanikoro."
   },
+  "bildLoesung": "bilder/kap05/k05_02b_die-blecherne-buechse.webp",
   "datei": "k05_l02.json"
  },
  {
@@ -4248,8 +4289,8 @@ window.LEVELS = [
   "level": 3,
   "titel": "Ein glückliches Neues Jahr",
   "buch": "Bd. 1, Kap. 20 (erster Teil)",
-  "bild": "bilder/kap05/k05_03_ein-glueckliches-neues-jahr.svg",
-  "szene": "In drei Tagen legt der Nautilus die siebenhundertfünfzig Lieues von Vanikoro bis zur Südostspitze Papuasiens zurück. Am 1. Januar 1863 kommt Conseil früh auf die Plattform. „Darf man Ihnen ein glückliches Neues Jahr wünschen?“ Was aber heißt glücklich, fragt Arronax, für Gefangene? Conseil und Ned sind, sagt Conseil, genau entgegengesetzter Meinung. Er selbst denkt so eifrig ans Hierbleiben wie Ned ans Entfliehen. „Wenn das Jahr nicht glücklich für mich ist, wird es gut für ihn sein, und umgekehrt. Dann ist stets einer befriedigt.“ Ein Neujahrsgeschenk hat Arronax nicht bei sich, nur einen herzlichen Handschlag. „Mein Herr ist nie so freigebig gewesen“, sagt Conseil.",
+  "bild": "bilder/kap05/k05_03_ein-glueckliches-neues-jahr.webp",
+  "szene": "In drei Tagen legt der Nautilus die siebenhundertfünfzig Lieues von Vanikoro bis zur Südostspitze Papuasiens zurück. Am 1. Januar 1868 kommt Conseil früh auf die Plattform. „Darf man Ihnen ein glückliches Neues Jahr wünschen?“ Was aber heißt glücklich, fragt Arronax, für Gefangene? Conseil und Ned sind, sagt Conseil, genau entgegengesetzter Meinung. Er selbst denkt so eifrig ans Hierbleiben wie Ned ans Entfliehen. „Wenn das Jahr nicht glücklich für mich ist, wird es gut für ihn sein, und umgekehrt. Dann ist stets einer befriedigt.“ Ein Neujahrsgeschenk hat Arronax nicht bei sich, nur einen herzlichen Handschlag. „Mein Herr ist nie so freigebig gewesen“, sagt Conseil.",
   "sternzeit": 40,
   "schritte": [
    {
@@ -4333,6 +4374,7 @@ window.LEVELS = [
    "titel": "Lieue",
    "text": "Altes französisches Längenmaß, im Buch neben der Seemeile gebraucht. Sachinfo†: Eine Seemeile misst 1852 m; eine französische See-Lieue entspricht etwa drei Seemeilen."
   },
+  "bildLoesung": "bilder/kap05/k05_03b_das-korallenmeer.webp",
   "datei": "k05_l03.json"
  },
  {
@@ -4342,7 +4384,7 @@ window.LEVELS = [
   "level": 4,
   "titel": "Die Torres-Straße",
   "buch": "Bd. 1, Kap. 20 (zweiter Teil)",
-  "bild": "bilder/kap05/k05_04_die-torres-strasse.svg",
+  "bild": "bilder/kap05/k05_04_die-torres-strasse.webp",
   "szene": "Die Torres-Straße trennt Neu-Holland von Papuasien und gilt als die gefährlichste Enge der Welt. Hier scheiterten 1840 beinahe die Korvetten Dumont d'Urvilles. Sie ist etwa dreißig Lieues breit, aber voller Inseln, Eilande, Klippen und Felsen. Der Nautilus fährt langsam an der Oberfläche, Nemo steuert vermutlich selbst. Die Strömung treibt mit zweieinhalb Meilen von Südost nach Nordwest und bricht sich an den Korallenspitzen. „Ein schlimmes Meer!“, sagt Ned. Doch der Nautilus gleitet wie durch Zauber durch die Klippen: nördlich an der Insel Murray vorbei, dann südwestlich zur Cumberland-Straße, dann nordwestlich durch viele Eilande auf die Insel Tound und den Schlimmen Kanal zu, und schließlich gerade westlich auf die Insel Queboroar.",
   "sternzeit": null,
   "schritte": [
@@ -4507,6 +4549,7 @@ window.LEVELS = [
    "titel": "Gezeiten",
    "text": "Ebbe und Flut, vom Mond verursacht. Im Stillen Ozean sind sie mäßig; in der Torres-Straße beträgt der Unterschied nach Nemo noch anderthalb Meter. Bei Vollmond steigt die Flut höher. Sachinfo†: Bei Voll- und Neumond wirken Mond und Sonne zusammen (Springflut)."
   },
+  "bildLoesung": "bilder/kap05/k05_04b_festgefahren.webp",
   "datei": "k05_l04.json"
  },
  {
@@ -4516,7 +4559,7 @@ window.LEVELS = [
   "level": 5,
   "titel": "Einige Tage auf dem Lande",
   "buch": "Bd. 1, Kap. 21 (erster Teil)",
-  "bild": "bilder/kap05/k05_05_einige-tage-auf-dem-lande.svg",
+  "bild": "bilder/kap05/k05_05_einige-tage-auf-dem-lande.webp",
   "szene": "Am 5. Januar rudern Conseil und Arronax, Ned steuert das kleine Boot durch die Riffe. Um halb neun läuft es auf den Sand von Queboroar. Ned prüft den Boden mit dem Fuß, als wolle er ihn in Besitz nehmen. Bis zu zweihundert Fuß hohe Bäume, verbunden durch Girlanden von Lianen. Ned schlägt Kokosnüsse ab, sie trinken die Milch. Conseil schlägt vor, im Boot drei Plätze freizuhalten: einen für Obst, einen für Gemüse und einen für Wildbret, von dem er noch kein Pröbchen gesehen hat. Dann finden sie den Brotfruchtbaum. Ned kennt die Frucht und weiß, wie man sie zubereitet.",
   "sternzeit": 45,
   "schritte": [
@@ -4670,6 +4713,7 @@ window.LEVELS = [
    "titel": "Brotfruchtbaum",
    "text": "Artocarpus; gerader, vierzig Fuß hoher Stamm, große gezackte Blätter, kugelrunde Früchte von einem Dezimeter Durchmesser mit sechseckig gemusterter Schale; trägt ohne Pflege acht Monate im Jahr. Die Sorte ohne Kerne heißt malaiisch „Rima“."
   },
+  "bildLoesung": "bilder/kap05/k05_05b_das-beladene-boot.webp",
   "datei": "k05_l05.json"
  },
  {
@@ -4679,7 +4723,7 @@ window.LEVELS = [
   "level": 6,
   "titel": "Der Sonnenvogel",
   "buch": "Bd. 1, Kap. 21 (zweiter Teil)",
-  "bild": "bilder/kap05/k05_06_der-sonnenvogel.svg",
+  "bild": "bilder/kap05/k05_06_der-sonnenvogel.webp",
   "szene": "Am 6. Januar gehen sie noch einmal an Land. Ned führt sie westwärts an der Küste entlang, durch Bäche, auf eine Hochebene. Eisvögel lassen sie nicht nahe kommen: Die Insel ist zwar nicht bewohnt, schließt Arronax, aber sie wird von Menschen besucht. In einem Gehölz schwatzen Papageien, Kakadus, Loris und lasurblaue Papuas. Auf einer Ebene fliegen prachtvolle Vögel auf, die wegen ihrer langen Federn gegen den Wind fliegen müssen. „Paradiesvögel!“ Treffen kann im Flug keiner. Dann bückt sich Conseil unter einem Muskatbaum und kommt mit einem Paradiesvogel in der Hand zurück, lebend. „Mein Verdienst ist nicht groß. Der Vogel ist betrunken, von den Nüssen des Muskatbaums.“",
   "sternzeit": null,
   "schritte": [
@@ -4835,6 +4879,7 @@ window.LEVELS = [
    "titel": "Paradiesvogel",
    "text": "Acht Arten auf Papuasien und den Nachbarinseln; der „große Smaragdvogel“ gehört zu den seltensten. Wegen der langen Federn fliegen sie gegen den Wind, in Wellenlinien. Sachinfo†: Paradiesvögel stehen heute unter Schutz; der Handel mit ihren Federn ist verboten."
   },
+  "bildLoesung": "bilder/kap05/k05_06b_paradiesvoegel-im-flug.webp",
   "datei": "k05_l06.json"
  },
  {
@@ -4844,7 +4889,7 @@ window.LEVELS = [
   "level": 7,
   "titel": "Steine aus dem Wald",
   "buch": "Bd. 1, Kap. 22 (erster Teil)",
-  "bild": "bilder/kap05/k05_07_steine-aus-dem-wald.svg",
+  "bild": "bilder/kap05/k05_07_steine-aus-dem-wald.webp",
   "szene": "Ein zweiter, sorgfältig gerundeter Stein schlägt Conseil einen Taubenschenkel aus der Hand. Am Waldrand zeigen sich etwa zwanzig Eingeborene mit Bogen und Schleudern. „Zum Boot!“ Ned lässt seine Vorräte nicht zurück. In zwei Minuten sind sie am Strand, das Boot im Wasser; hinter ihnen dringen hundert Männer bis zum Gürtel ins Meer. Nach zwanzig Minuten sind sie an Bord. Im Salon spielt Nemo Orgel, ganz versunken. „Haben Sie Glück auf der Jagd gehabt?“ – „Wir haben einen Trupp Eingeborene herbeigezogen.“ – „Wo gibt's denn nicht Wilde?“, fragt Nemo. „Und sind die, welche Sie Wilde nennen, schlimmer als die anderen?“ Er spielt weiter, nur auf den schwarzen Tasten. Am nächsten Morgen umringen zwanzig Piroguen den Nautilus, Pfeile hageln auf das Deck. Arronax klopft an Nemos Tür, voller Sorgen.",
   "sternzeit": null,
   "schritte": [
@@ -4943,6 +4988,7 @@ window.LEVELS = [
    "titel": "Piroge",
    "text": "Ein langer, schmaler Kahn, aus einem einzigen Baumstamm gefertigt, von geschickten Ruderern gelenkt."
   },
+  "bildLoesung": "bilder/kap05/k05_07b_pirogen-um-den-nautilus.webp",
   "datei": "k05_l07.json"
  },
  {
@@ -4952,7 +4998,7 @@ window.LEVELS = [
   "level": 8,
   "titel": "Nemos Blitzstrahl",
   "buch": "Bd. 1, Kap. 22 (zweiter Teil)",
-  "bild": "bilder/kap05/k05_08_nemos-blitzstrahl.svg",
+  "bild": "bilder/kap05/k05_08_nemos-blitzstrahl.webp",
   "szene": "Am Morgen sind die Luken noch geschlossen. Arronax arbeitet bis Mittag, ohne Nemo zu sehen; an Bord wird nichts zur Abfahrt vorbereitet. Im Salon zeigt die Wanduhr zwei Uhr dreißig. In zehn Minuten ist die Flut am höchsten. Hat Nemo zu viel versprochen? Doch schon spürt man ein Zittern im Rumpf, und der raue Kalkstein der Korallen kratzt an der Verkleidung. „Wir sind im Begriff abzufahren. Ich habe befohlen, die Luken zu öffnen.“ – „Und die Papuas?“ – „Man dringt nicht so durch die Luken in den Nautilus, selbst wenn sie offen sind. Kommen Sie, und Sie werden's sehen.“",
   "sternzeit": null,
   "schritte": [
@@ -5050,6 +5096,7 @@ window.LEVELS = [
    "titel": "Elektrisches Geländer",
    "text": "Ein Kabel aus Metall, bis zur Mündung an der Plattform mit Elektrizität geladen. Nemo stellt die Stärke ein: ein Stoß, der zurückwirft, kein tödlicher Schlag."
   },
+  "bildLoesung": "bilder/kap05/k05_08b_aus-der-torres-strasse.webp",
   "datei": "k05_l08.json"
  },
  {
@@ -5059,7 +5106,7 @@ window.LEVELS = [
   "level": 1,
   "titel": "Westwärts",
   "buch": "Bd. 1, Kap. 23 (erster Teil)",
-  "bild": "bilder/kap06/k06_01_westwaerts.svg",
+  "bild": "bilder/kap06/k06_01_westwaerts.webp",
   "szene": "Am 10. Januar fährt der Nautilus mit fünfunddreißig Meilen in der Stunde weiter, so schnell, dass Arronax die Umdrehungen der Schraube nicht mehr sehen kann. Die elektrische Kraft gibt dem Schiff Bewegung, Wärme und Licht, und sie schützt es gegen Angriffe wie eine heilige Arche, die kein Fremder berühren kann, ohne vom Blitz getroffen zu werden. Arronax' Bewunderung kennt keine Grenzen. Es geht gerade nach Westen. Am 11. Januar fährt der Nautilus am Kap Wassel vorbei, der Westspitze des Golfs von Carpentaria. Die Riffe sind noch zahlreich, aber genau auf der Karte verzeichnet: links die Klippen von Morny, rechts die Riffe Victoria. Am 13. Januar ist die Insel Timor in Sicht, kurz darauf die kleine Insel Rotti. Wohin will Nemo? Nach Asien, nach Europa, zum Südpol?",
   "sternzeit": null,
   "schritte": [
@@ -5219,6 +5266,7 @@ window.LEVELS = [
    "titel": "Golf von Carpentaria",
    "text": "Große Meeresbucht im Norden Australiens (im Buch „Neu-Holland“). Kap Wassel bildet nach dem Buch ihre Westspitze."
   },
+  "bildLoesung": "bilder/kap06/k06_01b_timor-in-sicht.webp",
   "datei": "k06_l01.json"
  },
  {
@@ -5228,7 +5276,7 @@ window.LEVELS = [
   "level": 2,
   "titel": "Nemos Messungen",
   "buch": "Bd. 1, Kap. 23 (zweiter Teil)",
-  "bild": "bilder/kap06/k06_02_nemos-messungen.svg",
+  "bild": "bilder/kap06/k06_02_nemos-messungen.webp",
   "szene": "Gewöhnlich misst man die Temperatur der Tiefe mit thermometrischen Sonden, deren Gläser oft unter dem Druck zerbrechen, oder mit Apparaten, die sich auf den Widerstand der Metalle gegen elektrische Ströme stützen. Beides lässt sich nicht genug kontrollieren. Nemo dagegen fährt selbst in die Tiefen von drei-, vier-, fünf-, sieben-, neun- und zehntausend Metern, und sein Thermometer zeigt dort unmittelbar und sicher den Grad. Sein Ergebnis: In tausend Metern Tiefe hat das Meer unter allen Breiten gleichmäßig viereinhalb Grad. Am 15. Januar fragt er Arronax auf der Plattform, ob er die Dichte der verschiedenen Meere kenne. „Der Nautilus ist eine Welt für sich“, sagt Arronax, „seine Geheimnisse gelangen nicht auf die Erde.“ – „Er ist der Erde so fremd wie die Planeten. Indessen, da der Zufall unser Dasein aneinander geknüpft hat, kann ich Ihnen meine Ergebnisse mitteilen.“",
   "sternzeit": null,
   "schritte": [
@@ -5376,6 +5424,7 @@ window.LEVELS = [
    "titel": "Tiefentemperatur",
    "text": "Nach Nemos Messungen hat das Meer in tausend Metern Tiefe unter allen Breiten gleichmäßig viereinhalb Grad. Sachinfo†: Heute misst man in der Tiefsee meist etwa 2 bis 4 Grad; Nemos Zahl ist eine Annahme des 19. Jahrhunderts."
   },
+  "bildLoesung": "bilder/kap06/k06_02b_das-thermometer.webp",
   "datei": "k06_l02.json"
  },
  {
@@ -5385,7 +5434,7 @@ window.LEVELS = [
   "level": 3,
   "titel": "Das lebendige Licht",
   "buch": "Bd. 1, Kap. 23 (dritter Teil)",
-  "bild": "bilder/kap06/k06_03_das-lebendige-licht.svg",
+  "bild": "bilder/kap06/k06_03_das-lebendige-licht.webp",
   "szene": "Am 16. Januar scheint der Nautilus einzuschlafen, wenige Meter unter der Oberfläche. Die Maschine steht, die Schraube ruht, er treibt mit der Strömung. Die Läden des Salons sind offen, die Leuchte ist aus, der stürmische Himmel lässt kaum Licht ins Wasser. Die größten Fische sind nur noch Schatten. Plötzlich steht der Nautilus in voller Helligkeit. Ist die Leuchte wieder an? Nein: Er schwimmt in einer leuchtenden Schicht. Myriaden kleiner Tierchen funkeln, heller noch, wenn sie den Rumpf streifen, wie flüssiges Blei im Glühofen. Kein ruhiges Licht, sondern ein lebendiges!",
   "sternzeit": 40,
   "schritte": [
@@ -5457,6 +5506,7 @@ window.LEVELS = [
    "titel": "Meeresleuchten",
    "text": "Leuchtende Meerestiere, im Buch Infusionstierchen, durchsichtige Gallertkügelchen mit fadenförmigen Fühlern; ihr Licht verstärken Medusen, Asterien und Aurelien. Sachinfo†: Heute nennt man die häufigste Ursache Biolumineszenz, etwa des Einzellers Noctiluca („Meerleuchttierchen“)."
   },
+  "bildLoesung": "bilder/kap06/k06_03b_salamander-im-feuer.webp",
   "datei": "k06_l03.json"
  },
  {
@@ -5466,7 +5516,7 @@ window.LEVELS = [
   "level": 4,
   "titel": "Das Fernrohr",
   "buch": "Bd. 1, Kap. 23 (Schluss)",
-  "bild": "bilder/kap06/k06_04_das-fernrohr.svg",
+  "bild": "bilder/kap06/k06_04_das-fernrohr.webp",
   "szene": "Am 18. Januar ist das Wetter drohend, ein starker Ostwind treibt hohle Wogen. Auf der Plattform misst der Lieutenant die Stundenwinkel. Doch statt des gewohnten Satzes spricht er einen anderen, ebenso unverständlichen. Sofort kommt Nemo herauf und richtet sein Fernrohr auf den Horizont. Lange bleibt er unbeweglich, dann spricht er mit dem Lieutenant, der seine Aufregung kaum beherrschen kann. Arronax sieht nichts: Himmel und Wasser fließen am Horizont zusammen. Der Nautilus ist einige hundert Meilen von der nächsten Küste entfernt. Was ist dort?",
   "sternzeit": null,
   "schritte": [
@@ -5572,6 +5622,7 @@ window.LEVELS = [
    "titel": "Stundenwinkel",
    "text": "Mit dem Stundenwinkel der Sonne bestimmt der Seefahrer die Ortszeit und daraus die geographische Länge. Sachinfo† (das Buch nennt nur das Messen)."
   },
+  "bildLoesung": "bilder/kap06/k06_04b_die-dunkle-zelle.webp",
   "datei": "k06_l04.json"
  },
  {
@@ -5581,7 +5632,7 @@ window.LEVELS = [
   "level": 5,
   "titel": "Sind Sie Arzt?",
   "buch": "Bd. 1, Kap. 24 (erster Teil)",
-  "bild": "bilder/kap06/k06_05_sind-sie-arzt.svg",
+  "bild": "bilder/kap06/k06_05_sind-sie-arzt.webp",
   "szene": "Am Morgen erwacht Arronax mit freiem Kopf in seinem eigenen Zimmer. Er ist frei, die Luken sind offen, auf der Plattform warten Ned und Conseil; auch sie wissen nichts. Das Meer ist leer. Den ganzen Tag taucht der Nautilus öfter als sonst auf, der Lieutenant spricht wieder seinen gewohnten Satz. Gegen zwei Uhr tritt Nemo in den Salon. Er grüßt kaum. Seine Augen sind gerötet und nicht vom Schlaf erquickt, seine Züge zeigen tiefe Traurigkeit. Er nimmt ein Buch und legt es gleich wieder hin, befragt seine Instrumente, ohne Notizen zu machen. Endlich fragt er: „Sind Sie Arzt, Herr Arronax?“",
   "sternzeit": null,
   "schritte": [
@@ -5694,6 +5745,7 @@ window.LEVELS = [
    "titel": "Arronax als Arzt",
    "text": "Arronax ist Doktor der Medizin und hat einige Jahre praktiziert, bevor er am Pariser Museum angestellt wurde."
   },
+  "bildLoesung": "bilder/kap06/k06_05b_nemos-traenen.webp",
   "datei": "k06_l05.json"
  },
  {
@@ -5703,7 +5755,7 @@ window.LEVELS = [
   "level": 6,
   "titel": "Der Korallenfriedhof",
   "buch": "Bd. 1, Kap. 24 (zweiter Teil)",
-  "bild": "bilder/kap06/k06_06_der-korallenfriedhof.svg",
+  "bild": "bilder/kap06/k06_06_der-korallenfriedhof.webp",
   "szene": "Um acht Uhr stehen sie in Taucheranzügen auf festem Grund, zehn Meter tief: Nemo, zwölf Männer der Besatzung, Arronax, Conseil und diesmal auch Ned. Ein sanfter Abhang führt auf unebenen Grund, fünfzehn Klafter tief. Kein Sand, keine Wiesen, kein Wald: Es ist das Korallenreich. Korallen sind Tiere, Kolonien kleiner Polypen in einem steinigen Gehäuse. Am Weg wachsen Gebüsche mit weißen Sternblumen, alle von oben nach unten. Nähert sich Arronax' Hand, ziehen sich die Blüten in ihre roten Gehäuse zurück. Durch eine dunkle Galerie geht es hinab, hundert Meter tief, dann nach zwei Stunden bis dreihundert Meter: ein Wald aus versteinerten Bäumen. Hier hält Nemo an. Vier seiner Männer tragen einen länglichen Gegenstand auf den Schultern.",
   "sternzeit": null,
   "schritte": [
@@ -5845,6 +5897,7 @@ window.LEVELS = [
    "titel": "Korallen",
    "text": "Kolonien kleiner Polypen in einem zerbrechlichen, steinigen Gehäuse; alle stammen durch Sprossen von einem Erzeuger ab, leben getrennt und doch gemeinsam. Lange zählte man sie zu den Mineralien oder Pflanzen; erst 1694 wies ihnen Peyssonnel (im Buch „Prysonnet“) ihren Platz im Tierreich zu."
   },
+  "bildLoesung": "bilder/kap06/k06_06b_das-korallenkreuz.webp",
   "datei": "k06_l06.json"
  },
  {
@@ -5854,7 +5907,7 @@ window.LEVELS = [
   "level": 1,
   "titel": "Der Indische Ozean",
   "buch": "Bd. 2, Kap. 1 (erster Teil)",
-  "bild": "bilder/kap07/k07_01_der-indische-ozean.svg",
+  "bild": "bilder/kap07/k07_01_der-indische-ozean.webp",
   "szene": "Nemo und seine Toten ruhen dort, wo kein Ungeheuer und kein Mensch sie stört. Immer dasselbe unversöhnliche Misstrauen gegen die menschliche Gesellschaft! Conseil hält Nemo für einen verkannten Gelehrten, ein unverstandenes Genie, das sich der Täuschungen der Welt müde ins Meer geflüchtet hat. Arronax genügt das nicht. Die Nacht im Gefängnis, das weggerissene Fernrohr, die tödliche Wunde des Mannes, die von einem „Stoß des Nautilus“ kommen soll: Vielleicht dient das furchtbare Fahrzeug nicht nur Nemos Freiheit, sondern auch fürchterlichen Vergeltungen. Am 21. Januar sieht Arronax auf der Plattform, wie ein Matrose die Fenster der Leuchte putzt: Linsenförmige Ringe wie bei Leuchttürmen verstärken das Licht hundertfach. Dann geht es westwärts, fünf Tage lang, hundert bis zweihundert Meter tief durch den Indischen Ozean.",
   "sternzeit": null,
   "schritte": [
@@ -5958,6 +6011,7 @@ window.LEVELS = [
    "titel": "Leuchte des Nautilus",
    "text": "Linsenförmige Ringe wie bei Leuchttürmen verstärken ihr Licht hundertfach und halten es in der richtigen Ebene. Das Licht entsteht im luftleeren Raum, daher ist es gleichmäßig und stark."
   },
+  "bildLoesung": "bilder/kap07/k07_01b_die-insel-keeling.webp",
   "datei": "k07_l01.json"
  },
  {
@@ -5967,7 +6021,7 @@ window.LEVELS = [
   "level": 2,
   "titel": "Die Argonauten",
   "buch": "Bd. 2, Kap. 1 (zweiter Teil)",
-  "bild": "bilder/kap07/k07_02_die-argonauten.svg",
+  "bild": "bilder/kap07/k07_02_die-argonauten.webp",
   "szene": "Die Tage vergehen mit Spaziergängen auf der Plattform, mit Lesen und dem Tagebuch. Über dem Meer ziehen Seevögel: Albatrosse, die schreien wie ein Esel, Fregattvögel, die im reißenden Flug Fische von der Oberfläche holen, rotgesprenkelte Phaëtons. In den Netzen finden sich Karettschildkröten, vor den Fenstern Kofferfische mit Panzern aus echtem Knochen. Am 25. Januar bleibt der Nautilus den ganzen Tag an der Oberfläche. Gegen fünf Uhr abends begegnen Arronax und Conseil einer Flotte von mehreren hundert Argonauten. Die Alten hielten das zierliche Tierchen für ein Glückszeichen und nannten es Nautilus.",
   "sternzeit": 40,
   "schritte": [
@@ -6111,6 +6165,7 @@ window.LEVELS = [
    "titel": "Argonaut",
    "text": "Ein Weichtier aus der Familie von Kalmar und Tintenfisch. Es bewegt sich rückwärts, indem es Wasser durch eine Röhre ausstößt; zwei seiner acht Arme spannt es wie Segel. Die Alten nannten es Nautilus und hielten es für ein Glückszeichen. Sachinfo†: Die Schale bildet nur das Weibchen; das Segel-Bild ist eine alte Vorstellung."
   },
+  "bildLoesung": "bilder/kap07/k07_02b_die-flottille-sinkt.webp",
   "datei": "k07_l02.json"
  },
  {
@@ -6120,7 +6175,7 @@ window.LEVELS = [
   "level": 3,
   "titel": "Das Milchmeer",
   "buch": "Bd. 2, Kap. 1 (Schluss)",
-  "bild": "bilder/kap07/k07_03_das-milchmeer.svg",
+  "bild": "bilder/kap07/k07_03_das-milchmeer.webp",
   "szene": "Am 27. Januar fährt der Nautilus in den ungeheuren Golf von Bengalen. Gegen sieben Uhr abends gleitet er halb unter Wasser durch ein Meer, das bis zum Horizont aus Milch zu bestehen scheint. Der Sternenhimmel wirkt schwarz gegen das weiße Wasser. Conseil traut seinen Augen nicht. „Das Wasser hat sich doch nicht in Milch verwandelt?“ Ist es das Mondlicht? Doch der Mond ist erst seit zwei Tagen im Wachsen und steht noch unter dem Horizont.",
   "sternzeit": null,
   "schritte": [
@@ -6228,6 +6283,7 @@ window.LEVELS = [
    "titel": "Milchmeer",
    "text": "Weite Flächen weißen Wassers, verursacht durch Myriaden farbloser, gallertartiger Tierchen, haardünn und höchstens ein Fünftel Millimeter lang. Sachinfo†: Das Phänomen ist heute durch Satellitenbilder belegt; man vermutet leuchtende Bakterien."
   },
+  "bildLoesung": "bilder/kap07/k07_03b_nordlichtschimmer.webp",
   "datei": "k07_l03.json"
  },
  {
@@ -6237,7 +6293,7 @@ window.LEVELS = [
   "level": 4,
   "titel": "Ein neuer Vorschlag",
   "buch": "Bd. 2, Kap. 2 (erster Teil)",
-  "bild": "bilder/kap07/k07_04_ein-neuer-vorschlag.svg",
+  "bild": "bilder/kap07/k07_04_ein-neuer-vorschlag.webp",
   "szene": "Am 28. Januar taucht der Nautilus mittags auf, acht Meilen vor einem Land mit zweitausend Fuß hohen Bergen: Ceylon, die Perle an der Spitze Indiens. Nemo tritt mit dem Lieutenant in den Salon. „Die Insel Ceylon ist durch ihre Perlenfischereien berühmt. Würde es Ihnen angenehm sein, eine solche zu besuchen?“ Die Fischer sind noch nicht da; sie kommen erst im März in den Golf von Manaar. Dann arbeiten dreihundert Boote dreißig Tage lang, jedes mit zehn Ruderern und zehn Fischern. Die Taucher steigen auf zwölf Meter hinab, einen Stein zwischen den Füßen, und reißen mit einem kleinen Netz alle Muscheln los, die sie fassen können. „Ein trauriges Gewerbe“, sagt Arronax. Für eine Muschel mit Perle bekommen sie meist nur einen Sou.",
   "sternzeit": null,
   "schritte": [
@@ -6315,6 +6371,7 @@ window.LEVELS = [
    "titel": "Golf von Manaar",
    "text": "Meeresbucht im Nordwesten Ceylons, gebildet durch die Insel Manaar. Hier liegt eine Perlmuschelbank, die sich über zwanzig Meilen erstreckt. Die Fischereien gehören seit dem Vertrag von Amiens (1802) den Engländern."
   },
+  "bildLoesung": "bilder/kap07/k07_04b_ceylon-in-sicht.webp",
   "datei": "k07_l04.json"
  },
  {
@@ -6324,7 +6381,7 @@ window.LEVELS = [
   "level": 5,
   "titel": "Was ist eine Perle?",
   "buch": "Bd. 2, Kap. 2 (zweiter Teil)",
-  "bild": "bilder/kap07/k07_05_was-ist-eine-perle.svg",
+  "bild": "bilder/kap07/k07_05_was-ist-eine-perle.webp",
   "szene": "Ned und Conseil setzen sich auf den Divan. „Mein Herr, was ist denn eigentlich eine Perle?“, fragt Ned. Arronax hat gerade das Buch eines Engländers über Ceylon gelesen und erklärt: Jeder sieht die Perle anders. Die schönste bildet die Perlenauster, deren Inneres mit Perlmutter ausgekleidet ist. Zum Kern hat jede Perle ein kleines hartes Körperchen, um das sich in einigen Jahren Schicht um Schicht Perlmutter legt. Und sortiert werden die Perlen mit elf Sieben, die verschieden viele Löcher haben.",
   "sternzeit": null,
   "schritte": [
@@ -6459,6 +6516,7 @@ window.LEVELS = [
    "titel": "Perle",
    "text": "Perlmutter, die Kugelform annimmt, entweder an der Schale festsitzend oder frei im Fleisch der Muschel. Kern ist ein kleines hartes Körperchen, um das sich der Perlmutterstoff in konzentrischen Ringen legt. Der Preis richtet sich nach Größe, Form, Wasser, Farbe und „Orient“, dem schillernden Glanz."
   },
+  "bildLoesung": "bilder/kap07/k07_05b_die-elf-siebe.webp",
   "datei": "k07_l05.json"
  },
  {
@@ -6468,7 +6526,7 @@ window.LEVELS = [
   "level": 6,
   "titel": "Die Riesenmuschel",
   "buch": "Bd. 2, Kap. 3 (erster Teil)",
-  "bild": "bilder/kap07/k07_06_die-riesenmuschel.svg",
+  "bild": "bilder/kap07/k07_06_die-riesenmuschel.webp",
   "szene": "Um vier Uhr morgens weckt der Steward Arronax. Fünf Matrosen rudern die vier im Boot in der Dunkelheit nach Süden; nur alle zehn Sekunden fallen die Ruderschläge. Um sechs Uhr wird es plötzlich Tag, wie in den Tropen ohne Dämmerung. Das Meer ist leer, kein Fischer weit und breit. Über einem der höchsten Punkte der Perlenbank, nur einen Meter tief, fällt der Anker. Sie ziehen die Anzüge an, doch ohne Lampen: Ihr Licht könnte einen gefährlichen Bewohner anlocken, sagt Nemo. Statt Gewehren gibt er jedem eine Klinge für den Gürtel; Ned nimmt seine Harpune mit. Dann steigen sie auf ebenen Sand, anderthalb Meter tief, und folgen Nemo auf Pfaden, die nur er zu kennen scheint.",
   "sternzeit": null,
   "schritte": [
@@ -6614,6 +6672,7 @@ window.LEVELS = [
    "titel": "Tridacne",
    "text": "Riesenmuschel; die in der Grotte misst über zwei Meter und wiegt nach Arronax' Schätzung dreihundert Kilogramm. Eine solche Muschel enthält fünfzehn Kilo Fleisch. Mit ihrem Byssus ist sie an eine Granitplatte geheftet."
   },
+  "bildLoesung": "bilder/kap07/k07_06b_die-perle-in-der-grotte.webp",
   "datei": "k07_l06.json"
  },
  {
@@ -6623,7 +6682,7 @@ window.LEVELS = [
   "level": 7,
   "titel": "Der Perlentaucher",
   "buch": "Bd. 2, Kap. 3 (zweiter Teil)",
-  "bild": "bilder/kap07/k07_07_der-perlentaucher.svg",
+  "bild": "bilder/kap07/k07_07_der-perlentaucher.webp",
   "szene": "Zurück auf der Bank geht jeder, wie er will; Conseil hält grüßend seinen Helm an den von Arronax. Plötzlich bedeutet Nemo ihnen, sich zu ducken. Fünf Meter entfernt kommt ein Schatten herab: ein Mensch, ein armer Taucher aus Ceylon, der vor der großen Ernte eine kleine Nachlese halten will. Sein Kanu liegt über ihm vor Anker. Ein zugespitzter Stein, den er mit dem Fuß festhält, zieht ihn rasch hinab. Unten fällt er auf die Knie und füllt seinen Sack. Kaum ein Dutzend Muscheln schafft er bei einem Tauchgang, und wie viele davon sind ohne Perle! Eine halbe Stunde geht alles gut. Dann springt er entsetzt auf: Über ihm erscheint ein riesiger Schatten, ein Hai.",
   "sternzeit": null,
   "schritte": [
@@ -6721,6 +6780,7 @@ window.LEVELS = [
    "titel": "Perlentaucher",
    "text": "Ohne Anzug steigen sie mit einem zugespitzten Stein hinab, den sie mit dem Fuß halten und der mit einem Strick am Boot befestigt ist. Im Durchschnitt halten sie nach Nemo nur dreißig Sekunden aus und reißen in dieser Zeit die Muscheln los."
   },
+  "bildLoesung": "bilder/kap07/k07_07b_das-saeckchen-perlen.webp",
   "datei": "k07_l07.json"
  },
  {
@@ -6730,7 +6790,7 @@ window.LEVELS = [
   "level": 1,
   "titel": "Ins Rote Meer",
   "buch": "Bd. 2, Kap. 4 (erster Teil)",
-  "bild": "bilder/kap08/k08_01_ins-rote-meer.svg",
+  "bild": "bilder/kap08/k08_01_ins-rote-meer.webp",
   "szene": "Am 29. Januar verschwindet Ceylon am Horizont. Mit zwanzig Meilen in der Stunde schlängelt sich der Nautilus durch die Kanäle zwischen Malediven und Lakkadiven, an der Insel Kittan vorbei. Sechzehntausendzweihundertzwanzig Meilen seit Japan! Dann geht es nordnordwestlich ins Meer von Oman. „Der Persische Golf hat keinen Ausgang“, sagt Ned, „und das Rote Meer ist ebenso geschlossen; der Isthmus von Suez ist noch nicht durchstochen.“ – „Ich habe nicht gesagt, dass wir nach Europa fahren“, antwortet Arronax. „Wissen Sie, dass wir seit beinahe drei Monaten Gefangene sind?“ – „Ich zähle weder Tage noch Stunden.“ Ned brummt: „Wo Zwang ist, hört das Vergnügen auf.“",
   "sternzeit": null,
   "schritte": [
@@ -6930,6 +6990,7 @@ window.LEVELS = [
    "titel": "Bab-el-Mandeb",
    "text": "Die Meerenge zwischen Arabien und Afrika, die den Golf von Aden mit dem Roten Meer verbindet; nach dem Buch zwanzig Meilen breit und zweiundfünfzig Kilometer lang."
   },
+  "bildLoesung": "bilder/kap08/k08_01b_maskat.webp",
   "datei": "k08_l01.json"
  },
  {
@@ -6939,7 +7000,7 @@ window.LEVELS = [
   "level": 2,
   "titel": "Die Schwämme",
   "buch": "Bd. 2, Kap. 4 (zweiter Teil)",
-  "bild": "bilder/kap08/k08_02_die-schwaemme.svg",
+  "bild": "bilder/kap08/k08_02_die-schwaemme.webp",
   "szene": "Kein Regen erfrischt das Rote Meer, kein großer Fluss speist es; die Verdunstung pumpt es jedes Jahr um anderthalb Meter Wasser aus. Am 8. Februar sieht Arronax die verfallene Stadt Mokka. Dann nähert sich der Nautilus der afrikanischen Küste. Bei geöffneten Läden ziehen Korallengebüsche und Felswände voller Tang vorbei, und überall wachsen Schwämme. Ein Schwamm, erklärt Arronax Conseil, ist keine Pflanze, sondern ein Tier der untersten Ordnung. Die Fischer geben den Formen Namen: Körbe, Kelche, Spindeln, Elendshorn, Löwenfuß, Pfauenschweif, Neptunshandschuhe.",
   "sternzeit": 45,
   "schritte": [
@@ -7032,6 +7093,7 @@ window.LEVELS = [
    "titel": "Schwamm",
    "text": "Nach Arronax ein Tier der untersten Ordnung, noch tiefer als die Koralle, kein Übergang zwischen Pflanze und Tier. Etwa dreihundert Arten; die feinsten wachsen im Mittelmeer, im griechischen Archipel, an Syriens Küsten und im Roten Meer."
   },
+  "bildLoesung": "bilder/kap08/k08_02b_schwaemme-der-fischer.webp",
   "datei": "k08_l02.json"
  },
  {
@@ -7041,7 +7103,7 @@ window.LEVELS = [
   "level": 3,
   "titel": "Der Kanal der Alten",
   "buch": "Bd. 2, Kap. 4 (dritter Teil)",
-  "bild": "bilder/kap08/k08_03_der-kanal-der-alten.svg",
+  "bild": "bilder/kap08/k08_03_der-kanal-der-alten.webp",
   "szene": "„Gefällt Ihnen dieses Rote Meer?“, fragt Nemo. Die Geschichtsschreiber der Alten, erzählt er, nannten es abscheulich: Sandbänke, Stürme, ungastliche Inseln. Für ihre Barken aus Brettern, mit Stricken zusammengebunden, war es gefährlich; für ein modernes Schiff nicht mehr. Woher der Name? Nemo meint: vom hebräischen Wort „Edrom“ und von der besonderen Färbung des Wassers. In der Bucht von Tor hat er es rot wie einen Blutsee gesehen: ein purpurfarbener Stoff von winzigen Pflänzchen, Trichodesmion genannt. Und schon die Alten wollten Rotes Meer und Mittelmeer verbinden, freilich über den Nil.",
   "sternzeit": null,
   "schritte": [
@@ -7147,6 +7209,7 @@ window.LEVELS = [
    "titel": "Suezkanal",
    "text": "Durch Ferdinand de Lesseps gebaut; verbindet Rotes Meer und Mittelmeer und kürzt den Seeweg von Cadix nach Indien nach dem Buch um neuntausend Kilometer. Sachinfo†: eröffnet 1869, ein Jahr nach der Reise."
   },
+  "bildLoesung": "bilder/kap08/k08_03b_die-rote-bucht.webp",
   "datei": "k08_l03.json"
  },
  {
@@ -7156,7 +7219,7 @@ window.LEVELS = [
   "level": 4,
   "titel": "Die beringten Fische",
   "buch": "Bd. 2, Kap. 4 (Schluss)",
-  "bild": "bilder/kap08/k08_04_die-beringten-fische.svg",
+  "bild": "bilder/kap08/k08_04_die-beringten-fische.webp",
   "szene": "„Es gibt eine Durchfahrt?“ – „Eine unterirdische, die ich den Arabischen Tunnel genannt habe. Sie beginnt unterhalb von Suez und endet im Golf von Pelusium.“ – „Aber auf dem Isthmus ist nur Flugsand!“ – „Bis zu einer gewissen Tiefe. Fünfzig Meter tief liegt eine unerschütterlich feste Felsschicht.“ Gefunden hat Nemo sie, sagt er, mehr durch Überlegung als durch Zufall. Und weil zwischen Menschen, die sich nicht mehr trennen dürfen, kein Geheimnis besteht, erzählt er, wie.",
   "sternzeit": null,
   "schritte": [
@@ -7292,6 +7355,7 @@ window.LEVELS = [
    "titel": "Beringen",
    "text": "Nemo markiert Fische mit einem Kupferring am Schwanz, lässt sie frei und fängt sie Monate später anderswo wieder. Sachinfo†: So erforschen Biologen bis heute die Wanderungen von Fischen und Vögeln."
   },
+  "bildLoesung": "bilder/kap08/k08_04b_der-kupferring.webp",
   "datei": "k08_l04.json"
  },
  {
@@ -7301,7 +7365,7 @@ window.LEVELS = [
   "level": 5,
   "titel": "Der Dugong",
   "buch": "Bd. 2, Kap. 5 (erster Teil)",
-  "bild": "bilder/kap08/k08_05_der-dugong.svg",
+  "bild": "bilder/kap08/k08_05_der-dugong.webp",
   "szene": "Am Abend zieht Dschidda vorbei, das große Handelshaus Arabiens. Am 10. Februar mittags sitzen die drei auf der Plattform. „Sehen Sie da etwas?“, fragt Ned. Eine Masse bewegt sich auf dem Wasser, lang und schwärzlich, wie eine Klippe. „Noch ein Nautilus?“, fragt Conseil. „Es schwimmt! Es taucht unter!“, ruft Ned. „Es hat nicht den gespaltenen Schwanz der Wale, und seine Flossen sehen aus wie verstümmelte Glieder. Es liegt auf dem Rücken!“ – „Eine Sirene“, ruft Conseil, „eine echte Sirene!“ Was ist es?",
   "sternzeit": null,
   "schritte": [
@@ -7404,6 +7468,7 @@ window.LEVELS = [
    "titel": "Dugong",
    "text": "Ein Meeressäugetier aus der Ordnung der Sirenen, verwandt mit dem Manati; länglicher Leib, sehr langer Schwanz, Seitenflossen mit wirklichen Fingern, zwei lange spitze Zähne im Oberkiefer. Schon nach dem Buch selten. Sachinfo†: Der Dugong steht heute weltweit unter Schutz."
   },
+  "bildLoesung": "bilder/kap08/k08_05b_conseils-einwand.webp",
   "datei": "k08_l05.json"
  },
  {
@@ -7413,7 +7478,7 @@ window.LEVELS = [
   "level": 6,
   "titel": "Der schwimmende Leuchtturm",
   "buch": "Bd. 2, Kap. 5 (zweiter Teil)",
-  "bild": "bilder/kap08/k08_06_der-schwimmende-leuchtturm.svg",
+  "bild": "bilder/kap08/k08_06_der-schwimmende-leuchtturm.webp",
   "szene": "Am 11. Februar lässt sich ein Schwarm ägyptischer Seeschwalben auf dem Nautilus nieder. Das Wasser wird weniger salzig, je näher Suez kommt. Gegen fünf Uhr abends liegt Kap Ras Mohammed im Norden, das Ende des peträischen Arabiens. Der Nautilus fährt durch die Enge von Jubal in den Golf von Suez. Um sechs Uhr zieht er an Tor vorbei, dessen Bucht rot schimmert. Die Nacht bricht an, still, nur Pelikane rufen. Arronax hält es vor Ungeduld nicht mehr aus.",
   "sternzeit": null,
   "schritte": [
@@ -7501,6 +7566,7 @@ window.LEVELS = [
    "titel": "Pharus",
    "text": "Altes Wort für Leuchtturm, nach dem Leuchtturm auf der Insel Pharos vor Alexandria. Vor Suez lag ein schwimmender Pharus, ein Leuchtschiff."
   },
+  "bildLoesung": "bilder/kap08/k08_06b_das-steuerhaus.webp",
   "datei": "k08_l06.json"
  },
  {
@@ -7510,7 +7576,7 @@ window.LEVELS = [
   "level": 7,
   "titel": "Der Arabische Tunnel",
   "buch": "Bd. 2, Kap. 5 (Schluss)",
-  "bild": "bilder/kap08/k08_07_der-arabische-tunnel.svg",
+  "bild": "bilder/kap08/k08_07_der-arabische-tunnel.webp",
   "szene": "Das Steuerhaus misst sechs Fuß im Geviert. In der Mitte dreht sich ein senkrechtes Rad, vier Fenster mit Linsengläsern blicken in alle Richtungen. Elektrische Drähte verbinden es mit dem Maschinenraum; ein Knopfdruck, und die Schraube wird langsamer. Eine Stunde lang fährt der Nautilus wenige Meter entfernt an einer hohen, steilen Felswand entlang. Nemo lässt den Kompass nicht aus den Augen; auf einen Wink ändert der Steuermann die Richtung. Um Viertel nach zehn nimmt Nemo selbst das Rad. Vor ihnen öffnet sich eine breite, finstere, tiefe Galerie.",
   "sternzeit": null,
   "schritte": [
@@ -7719,6 +7785,7 @@ window.LEVELS = [
    "titel": "Arabischer Tunnel",
    "text": "Nemos Name für eine natürliche Durchfahrt unter dem Isthmus von Suez, von unterhalb Suez bis zum Golf von Pelusium, in fünfzig Metern Tiefe im festen Fels. Sachinfo†: Einen solchen Tunnel gibt es in Wirklichkeit nicht; er ist Vernes Erfindung."
   },
+  "bildLoesung": "bilder/kap08/k08_07b_das-mittelmeer.webp",
   "datei": "k08_l07.json"
  },
  {
@@ -7728,7 +7795,7 @@ window.LEVELS = [
   "level": 1,
   "titel": "Neds Plan",
   "buch": "Bd. 2, Kap. 6 (erster Teil)",
-  "bild": "bilder/kap09/k09_01_neds-plan.svg",
+  "bild": "bilder/kap09/k09_01_neds-plan.webp",
   "szene": "Am 12. Februar taucht der Nautilus bei Tagesanbruch auf; drei Meilen südlich liegt Pelusium. „Das glaub' ich nicht“, sagt Ned. Doch mit seinen scharfen Augen erkennt er die Dämme von Port Said. „Ihr Kapitän ist ein Mann, wie es keinen mehr gibt. Wir sind im Mittelmeer. So wollen wir von unseren Angelegenheiten plaudern, aber so, dass niemand uns hört.“ Die drei setzen sich neben die Leuchte. „Wir sind in Europa“, sagt Ned, „und ich verlange, den Nautilus zu verlassen.“ Arronax will den Gefährten nicht im Weg stehen, und doch fällt es ihm schwer: Nirgends könnte er seine Meeresstudien so fortsetzen. „Würden Sie die Freiheit annehmen, wenn Nemo sie Ihnen heute anböte?“ – „Ich weiß nicht.“ Conseil hat keine Meinung: Er denkt wie sein Herr.",
   "sternzeit": 35,
   "schritte": [
@@ -7792,6 +7859,7 @@ window.LEVELS = [
    "titel": "Port Said",
    "text": "Hafenstadt am Nordende des Suezkanals; Ned erkennt vom Meer aus ihre langen Dämme."
   },
+  "bildLoesung": "bilder/kap09/k09_01b_die-daemme-von-port-said.webp",
   "datei": "k09_l01.json"
  },
  {
@@ -7801,7 +7869,7 @@ window.LEVELS = [
   "level": 2,
   "titel": "Der Taucher Nicolas",
   "buch": "Bd. 2, Kap. 6 (zweiter Teil)",
-  "bild": "bilder/kap09/k09_02_der-taucher-nicolas.svg",
+  "bild": "bilder/kap09/k09_02_der-taucher-nicolas.webp",
   "szene": "Am 14. Februar fährt der Nautilus Richtung Kreta. Die Insel war, als Arronax sich einschiffte, in vollem Aufstand gegen die türkische Herrschaft. Abends ist er mit Nemo allein im Salon. Nemo lässt die Läden öffnen und beobachtet aufmerksam das Wasser. Da erscheint mitten im Meer ein Mann mit einem Ledergurt um die Hüfte, kein Toter, sondern ein lebendiger Schwimmer. „Ein Schiffbrüchiger! Den müssen wir retten!“ Nemo antwortet nicht, sondern winkt dem Mann. Der winkt zurück und taucht auf. „Beunruhigen Sie sich nicht. Es ist der kühne Taucher Nicolas vom Kap Matapan, auf allen Kykladen bekannt.“",
   "sternzeit": null,
   "schritte": [
@@ -7911,6 +7979,7 @@ window.LEVELS = [
    "titel": "Mobilis in mobili",
    "text": "Der Wahlspruch des Nautilus, auf einer Kupferplatte am Koffer: „Beweglich im Beweglichen“."
   },
+  "bildLoesung": "bilder/kap09/k09_02b_der-goldkoffer.webp",
   "datei": "k09_l02.json"
  },
  {
@@ -7920,7 +7989,7 @@ window.LEVELS = [
   "level": 3,
   "titel": "Siedendes Wasser",
   "buch": "Bd. 2, Kap. 6 (Schluss)",
-  "bild": "bilder/kap09/k09_03_siedendes-wasser.svg",
+  "bild": "bilder/kap09/k09_03_siedendes-wasser.webp",
   "szene": "Am nächsten Nachmittag wird es im Salon unerträglich heiß. Arronax muss sein Byssuskleid ablegen. Das Manometer zeigt sechzig Fuß Tiefe; ein Brand an Bord? Nemo tritt ans Thermometer: „Zweiundvierzig Grad. Die Hitze kommt von außen. Wir fahren in siedendem Wasser.“ Die Läden öffnen sich: Das Meer ist weiß, Schwefeldämpfe wirbeln, das Wasser sprudelt wie in einem Kessel. „Nächst der Insel Santorin“, sagt Nemo, „im Kanal zwischen Nea Kamenni und Palea Kamenni. In vulkanischen Gegenden ist nie etwas fertig.“",
   "sternzeit": null,
   "schritte": [
@@ -8007,6 +8076,7 @@ window.LEVELS = [
    "titel": "Santorin",
    "text": "Vulkaninsel im griechischen Archipel. Zwischen Nea Kamenni und Palea Kamenni entstehen nach Nemo immer neue Lava-Eilande. Sachinfo†: Der Ausbruch von 1866 ist historisch belegt."
   },
+  "bildLoesung": "bilder/kap09/k09_03b_feuer-unter-dem-meer.webp",
   "datei": "k09_l03.json"
  },
  {
@@ -8016,7 +8086,7 @@ window.LEVELS = [
   "level": 4,
   "titel": "Das blaue Meer",
   "buch": "Bd. 2, Kap. 7 (erster Teil)",
-  "bild": "bilder/kap09/k09_04_das-blaue-meer.svg",
+  "bild": "bilder/kap09/k09_04_das-blaue-meer.webp",
   "szene": "Das Mittelmeer, das „große Meer“ der Hebräer, das „unser Meer“ der Römer: Orangen, Aloe, Pinien an den Ufern, reine Luft. Doch Arronax sieht es nur wie ein Reisender im Eilzug, der den Horizont sieht, nicht die Dinge vorn. Nemo zeigt sich während der ganzen Eilfahrt nicht ein einziges Mal; zwischen den allzu nahen Küsten Europas und Afrikas ist es ihm zu eng. Im Licht der Leuchte halten sich nur die kräftigsten Tiere einige Augenblicke neben dem Nautilus.",
   "sternzeit": 40,
   "schritte": [
@@ -8097,6 +8167,7 @@ window.LEVELS = [
    "titel": "Mönchsrobbe",
    "text": "Robbe des Mittelmeers mit weißem Bauch und schwarzem Fell; man nennt sie „Mönche“, weil sie wie Dominikaner aussehen. Sachinfo†: Heute eine der seltensten Robben der Welt."
   },
+  "bildLoesung": "bilder/kap09/k09_04b_der-kamm.webp",
   "datei": "k09_l04.json"
  },
  {
@@ -8106,7 +8177,7 @@ window.LEVELS = [
   "level": 5,
   "titel": "Achtundvierzig Stunden",
   "buch": "Bd. 2, Kap. 7 (zweiter Teil)",
-  "bild": "bilder/kap09/k09_05_achtundvierzig-stunden.svg",
+  "bild": "bilder/kap09/k09_05_achtundvierzig-stunden.webp",
   "szene": "In der Nacht vom 16. auf den 17. Februar taucht der Nautilus ins zweite Becken des Mittelmeers, dreitausend Meter tief. Hier liegen mehr Wracks als irgendwo sonst; je näher Gibraltar kommt, desto zahlreicher. Am 18. Februar um drei Uhr früh ist der Eingang der Meerenge erreicht. Dort gibt es zwei Strömungen. Welche trägt den Nautilus hinaus?",
   "sternzeit": null,
   "schritte": [
@@ -8255,6 +8326,7 @@ window.LEVELS = [
    "titel": "Straße von Gibraltar",
    "text": "Oben strömt Atlantikwasser ins Mittelmeer, unten fließt Mittelmeerwasser in den Atlantik zurück. Sachinfo†: Das schwerere, salzigere Mittelmeerwasser sinkt nach unten; so ist die Doppelströmung heute erklärt."
   },
+  "bildLoesung": "bilder/kap09/k09_05b_der-herkulestempel.webp",
   "datei": "k09_l05.json"
  },
  {
@@ -8264,7 +8336,7 @@ window.LEVELS = [
   "level": 6,
   "titel": "Diesen Abend um neun",
   "buch": "Bd. 2, Kap. 8 (erster Teil)",
-  "bild": "bilder/kap09/k09_06_diesen-abend-um-neun.svg",
+  "bild": "bilder/kap09/k09_06_diesen-abend-um-neun.webp",
   "szene": "Vor Kap St. Vincent geht hohe See. In Arronax' Zimmer setzt sich Ned und schweigt lange. Dann: „Diesen Abend soll's sein. Um neun Uhr. Wir sind nur einige Meilen von der spanischen Küste, die Nacht ist dunkel, der Wind günstig. Ich habe Ihr Wort.“ Conseil und er warten an der Mittelleiter, Arronax in der Bibliothek auf ein Zeichen. Ruder, Mast und Segel liegen schon im Boot. Den ganzen Tag schwankt Arronax zwischen Freiheit und Bedauern. Kurz vor acht schleicht er ein letztes Mal durch den Salon. Nemos Tür steht halb offen, das Zimmer ist leer. An den Wänden hängen Bildnisse großer Männer, die er früher übersehen hat.",
   "sternzeit": null,
   "schritte": [
@@ -8384,6 +8456,7 @@ window.LEVELS = [
    "titel": "Die Bildnisse",
    "text": "In Nemos Zimmer hängen Kupferstiche von Männern, deren Leben der Hingabe an eine große menschliche Idee galt: Kosciuszko, Botzaris, O'Connell, Washington, Manin, Lincoln und John Brown, der für die Befreiung der Sklaven starb."
   },
+  "bildLoesung": "bilder/kap09/k09_06b_nemo-in-der-tuer.webp",
   "datei": "k09_l06.json"
  },
  {
@@ -8393,7 +8466,7 @@ window.LEVELS = [
   "level": 7,
   "titel": "Die Galionen",
   "buch": "Bd. 2, Kap. 8 (zweiter Teil)",
-  "bild": "bilder/kap09/k09_07_die-galionen.svg",
+  "bild": "bilder/kap09/k09_07_die-galionen.webp",
   "szene": "Nemo legt sich auf einen Divan, Arronax setzt sich daneben ins Halbdunkel. „Gehen wir zurück bis 1702.“ Ludwig XIV. hatte seinen Enkel, den Herzog von Anjou, den Spaniern als König Philipp V. gegeben. Holland, Österreich und England verbündeten sich gegen ihn. Spanien hatte kaum Soldaten und Seeleute, aber Gold, sofern seine Galionen aus Amerika ankamen. Ende 1702 erwartete es eine reiche Sendung unter dem Schutz einer französischen Flotte von dreiundzwanzig Schiffen, befehligt von Admiral Château-Renaud.",
   "sternzeit": null,
   "schritte": [
@@ -8490,6 +8563,7 @@ window.LEVELS = [
    "titel": "Galione",
    "text": "Großes Segelschiff, mit dem Spanien Gold und Silber aus Amerika holte. In der Bucht von Vigo wurden 1702 die Galionen samt ihrer Ladung versenkt."
   },
+  "bildLoesung": "bilder/kap09/k09_07b_vor-dem-fenster.webp",
   "datei": "k09_l07.json"
  },
  {
@@ -8499,7 +8573,7 @@ window.LEVELS = [
   "level": 8,
   "titel": "Der Schatz von Vigo",
   "buch": "Bd. 2, Kap. 8 (Schluss)",
-  "bild": "bilder/kap09/k09_08_der-schatz-von-vigo.svg",
+  "bild": "bilder/kap09/k09_08_der-schatz-von-vigo.webp",
   "szene": "„Wussten Sie, dass das Meer solche Schätze birgt?“, fragt Nemo lächelnd. Er rafft nur zusammen, was die Menschen verloren haben, in Vigo und an unzähligen anderen Schiffbruchstellen seiner Karte. „Begreifen Sie jetzt, dass ich einen Reichtum von Milliarden habe?“ Eine Gesellschaft, sagt Arronax, hat von Spanien das Recht erhalten, nach den Galionen zu suchen; man schätzt den Schatz auf fünfhundert Millionen. „Sie waren vorhanden, sind's aber nicht mehr.“ Arronax bedauert die Tausende Unglücklichen, denen diese Schätze hätten nützen können und für die sie nun unfruchtbar sind. Da wird Nemo lebhaft.",
   "sternzeit": null,
   "schritte": [
@@ -8595,6 +8669,7 @@ window.LEVELS = [
    "titel": "Bucht von Vigo",
    "text": "Bucht an der Nordwestküste Spaniens. Am 22. Oktober 1702 wurden hier die spanischen Galionen mit ihrer Ladung aus Amerika versenkt. Nemo holt dort nach Bedarf Gold und Silber herauf."
   },
+  "bildLoesung": "bilder/kap09/k09_08b_gold-im-sand.webp",
   "datei": "k09_l08.json"
  },
  {
@@ -8604,7 +8679,7 @@ window.LEVELS = [
   "level": 1,
   "titel": "Kein Land in Sicht",
   "buch": "Bd. 2, Kap. 9 (Anfang)",
-  "bild": "bilder/kap10/k10_01_kein-land-in-sicht.svg",
+  "bild": "bilder/kap10/k10_01_kein-land-in-sicht.webp",
   "szene": "Am Morgen des 19. Februar kommt Ned niedergeschlagen zu Arronax. „Der Kapitän musste gerade zu der Stunde anhalten, da wir entweichen wollten!“ – „Er hatte Geschäfte bei seinem Bankhaus“, sagt Arronax: dem Ozean, wo seine Schätze sicherer liegen als in den Staatskassen. Ned bedauert nur, dass er nicht selbst einen Ausflug nach Vigo machen konnte. „Es ist noch nicht aller Tage Abend.“ Im Salon zeigt der Kompass Süd-Süd-West: Der Nautilus kehrt Europa den Rücken.",
   "sternzeit": null,
   "schritte": [
@@ -8701,6 +8776,7 @@ window.LEVELS = [
    "titel": "Lieue",
    "text": "Altes französisches Wegmaß, die „Meile“ der Seefahrer im Buch; hundertfünfzig Lieues trennen den Nautilus hier von der nächsten Küste."
   },
+  "bildLoesung": "bilder/kap10/k10_01b_die-karte.webp",
   "datei": "k10_l01.json"
  },
  {
@@ -8710,7 +8786,7 @@ window.LEVELS = [
   "level": 2,
   "titel": "Der rote Schein",
   "buch": "Bd. 2, Kap. 9 (erster Teil)",
-  "bild": "bilder/kap10/k10_02_der-rote-schein.svg",
+  "bild": "bilder/kap10/k10_02_der-rote-schein.webp",
   "szene": "„Dieser Spaziergang wird ermüdend sein“, warnt Nemo. „Man muss weit gehen und einen Berg hinauf.“ Im Ankleidezimmer merkt Arronax: Niemand sonst kommt mit, nicht einmal Ned oder Conseil. Man gibt ihnen Luftbehälter und eisenbeschlagene Stöcke, aber keine Lampen. „Sie würden uns unnütz sein“, sagt Nemo. Gegen Mitternacht stehen sie in dreihundert Meter Tiefe auf dem Grund des Atlantischen Meeres. In der Ferne glänzt ein rötlicher Punkt, etwa zwei Meilen weit. Darauf gehen sie zu.",
   "sternzeit": 45,
   "schritte": [
@@ -8784,6 +8860,7 @@ window.LEVELS = [
    "titel": "Rühmkorff’scher Apparat",
    "text": "Die elektrische Lampe der Taucher. In dieser Nacht bleibt sie an Bord: Der rote Schein leuchtet genug."
   },
+  "bildLoesung": "bilder/kap10/k10_02b_regen-ueber-dem-meer.webp",
   "datei": "k10_l02.json"
  },
  {
@@ -8793,7 +8870,7 @@ window.LEVELS = [
   "level": 3,
   "titel": "Der versteinerte Wald",
   "buch": "Bd. 2, Kap. 9 (zweiter Teil)",
-  "bild": "bilder/kap10/k10_03_der-versteinerte-wald.svg",
+  "bild": "bilder/kap10/k10_03_der-versteinerte-wald.webp",
   "szene": "Um ein Uhr früh erreichen sie die ersten Aufgänge des Berges. Davor liegt ein Wald aus abgestorbenen, blattlosen Bäumen, vom Wasser zu Stein geworden; hier und da ragen riesige Fichten auf. Ein versunkener Harzwald, unten düster, oben rot vom Schein. Felsen stürzen hinter ihnen mit dumpfem Getöse zusammen. Ein Fehltritt wäre verderblich – doch Arronax steigt trotz Kupferhelm und Bleisohlen fast so leicht wie eine Gämse.",
   "sternzeit": null,
   "schritte": [
@@ -8981,6 +9058,7 @@ window.LEVELS = [
    "titel": "Versteinerter Wald",
    "text": "Bäume, die vom Wasser „aus dem Pflanzen- ins Mineralreich“ übergegangen sind; Arronax nennt ihn einen aufrecht stehenden Kohlenschatz."
   },
+  "bildLoesung": "bilder/kap10/k10_03b_die-augen-im-fels.webp",
   "datei": "k10_l03.json"
  },
  {
@@ -8990,7 +9068,7 @@ window.LEVELS = [
   "level": 4,
   "titel": "Atlantis",
   "buch": "Bd. 2, Kap. 9 (dritter Teil)",
-  "bild": "bilder/kap10/k10_04_atlantis.svg",
+  "bild": "bilder/kap10/k10_04_atlantis.webp",
   "szene": "Auf dem Gipfel blickt Arronax hinab. Der Berg ist ein Vulkan: Fünfzig Fuß unter der Spitze wirft ein Krater Lavaströme aus, keine Flammen, denn dafür fehlt unter Wasser der Sauerstoff der Luft. Wie eine ungeheure Fackel erleuchtet er die Ebene. Und dort liegt eine versunkene Stadt in Trümmern, ein ganzes versunkenes Pompeji. Arronax will reden, die Kupferkugel abreißen. Nemo hält ihn zurück, hebt ein Stück kreideartigen Gesteins auf und schreibt auf einen schwarzen Basaltfelsen ein einziges Wort.",
   "sternzeit": null,
   "schritte": [
@@ -9042,6 +9120,7 @@ window.LEVELS = [
    "titel": "Atlantis",
    "text": "Sagenhaftes Festland, von dem Platon in seinen Dialogen „Timaios“ und „Kritias“ erzählt. Im Buch liegt es im Atlantik vor der Meerenge von Gibraltar."
   },
+  "bildLoesung": "bilder/kap10/k10_04b_die-versunkene-stadt.webp",
   "datei": "k10_l04.json"
  },
  {
@@ -9051,7 +9130,7 @@ window.LEVELS = [
   "level": 5,
   "titel": "Platons Bericht",
   "buch": "Bd. 2, Kap. 9 (Schluss)",
-  "bild": "bilder/kap10/k10_05_platons-bericht.svg",
+  "bild": "bilder/kap10/k10_05_platons-bericht.webp",
   "szene": "Platon hat die Geschichte im „Timaios“ und „Kritias“ aufgeschrieben, wie Solon sie gehört hatte. Arronax erinnert sich, während er auf dem Gipfel steht und die Trümmer der Urzeit beinahe mit Händen greifen kann. Nemo lehnt an einer bemoosten Säule, in stummes Träumen versunken.",
   "sternzeit": null,
   "schritte": [
@@ -9161,6 +9240,7 @@ window.LEVELS = [
    "titel": "Solon",
    "text": "Athenischer Gesetzgeber; nach Platon hörte er die Geschichte der Atlantis von Greisen in der ägyptischen Stadt Saïs."
   },
+  "bildLoesung": "bilder/kap10/k10_05b_die-gipfel-der-atlantis.webp",
   "datei": "k10_l05.json"
  },
  {
@@ -9170,7 +9250,7 @@ window.LEVELS = [
   "level": 6,
   "titel": "Über der Atlantis",
   "buch": "Bd. 2, Kap. 10 (erster Teil)",
-  "bild": "bilder/kap10/k10_06_ueber-der-atlantis.svg",
+  "bild": "bilder/kap10/k10_06_ueber-der-atlantis.webp",
   "szene": "Am 20. Februar steht Arronax erst um elf Uhr auf. Der Nautilus fährt südwärts, zwanzig Meilen in der Stunde, in hundert Meter Tiefe. Durch die offenen Läden sieht Conseil noch einen Teil des versunkenen Kontinents: Der Nautilus gleitet nur zehn Meter über dem Boden, wie im Wagen eines Eilzuges. Arronax erzählt von den Atlanten, doch Conseil hört kaum zu. Zahlreiche Fische ziehen seine Blicke an, und er versinkt in der Klassifikation.",
   "sternzeit": null,
   "schritte": [
@@ -9277,6 +9357,7 @@ window.LEVELS = [
    "titel": "Schwertfisch",
    "text": "Großer Fisch mit schwertförmig verlängertem Oberkiefer. Im Buch ziehen sie truppweise, acht Meter lang, mit sechs Fuß langen Schwertern."
   },
+  "bildLoesung": "bilder/kap10/k10_06b_die-schwertfische.webp",
   "datei": "k10_l06.json"
  },
  {
@@ -9286,7 +9367,7 @@ window.LEVELS = [
   "level": 7,
   "titel": "Unter der Erde",
   "buch": "Bd. 2, Kap. 10 (zweiter Teil)",
-  "bild": "bilder/kap10/k10_07_unter-der-erde.svg",
+  "bild": "bilder/kap10/k10_07_unter-der-erde.webp",
   "szene": "„Sind Sie’s, Herr Professor?“ ruft eine Stimme im Dunkel. „Wo sind wir?“ – „Unter der Erde.“ Über Arronax schimmert ein rundes Loch, dann flammt die Leuchte auf. Der Nautilus liegt still neben einer Uferwand wie an einem Kai. Ringsum ein See, von Felswänden umschlossen, zwei Meilen im Durchmesser, sechs Meilen im Umfang. „Mitten im Inneren eines erloschenen Vulkans“, sagt Nemo. „Während Sie schliefen, ist der Nautilus durch einen natürlichen Kanal, zehn Meter unter dem Meeresspiegel, hereingefahren. Hier ist sein Haupthafen.“ – „Aber der Nautilus bedarf doch keines Hafens?“",
   "sternzeit": null,
   "schritte": [
@@ -9365,6 +9446,7 @@ window.LEVELS = [
    "titel": "Sodium",
    "text": "Alter Name für Natrium. Nemo gewinnt es mit Kohle und nährt damit die Elemente, die den Strom des Nautilus erzeugen."
   },
+  "bildLoesung": "bilder/kap10/k10_07b_der-kohlenschacht.webp",
   "datei": "k10_l07.json"
  },
  {
@@ -9374,7 +9456,7 @@ window.LEVELS = [
   "level": 8,
   "titel": "Honig und Flut",
   "buch": "Bd. 2, Kap. 10 (Schluss)",
-  "bild": "bilder/kap10/k10_08_der-bienenstock.svg",
+  "bild": "bilder/kap10/k10_08_der-bienenstock.webp",
   "szene": "Conseil wundert sich über nichts mehr; Ned sucht nur einen Ausgang. „Wieder auf dem Lande“, sagt Conseil. – „Das nenn’ ich nicht Land. Wir sind nicht auf, sondern unter demselben.“ Am Fuß der Wände zieht sich ein sandiger Uferrand um den See. Sie steigen auf glasigen Trachyten, über Schluchten, auf Knien und auf dem Bauch. „Schade“, meint Ned, „dass die Öffnung nicht über dem Meeresspiegel liegt.“ – „Dann“, sagt Conseil, „hätte der Nautilus nicht hereinkommen können.“",
   "sternzeit": null,
   "schritte": [
@@ -9524,6 +9606,7 @@ window.LEVELS = [
    "titel": "Gezeiten",
    "text": "Das regelmäßige Steigen (Flut) und Fallen (Ebbe) des Meeres. Weil der Kratersee durch einen Kanal mit dem Ozean verbunden ist, steigt er mit."
   },
+  "bildLoesung": "bilder/kap10/k10_08b_die-flut.webp",
   "datei": "k10_l08.json"
  },
  {
@@ -9533,7 +9616,7 @@ window.LEVELS = [
   "level": 1,
   "titel": "Das Tangmeer",
   "buch": "Bd. 2, Kap. 11 (Anfang)",
-  "bild": "bilder/kap11/k11_01_das-tangmeer.svg",
+  "bild": "bilder/kap11/k11_01_das-tangmeer.webp",
   "szene": "Der Nautilus fährt weiter nach Süden; die Hoffnung auf Europa ist dahin. Ein Arm des Golfstroms umschließt mit warmem Wasser einen kalten, ruhigen Teil des Atlantiks: das Tangmeer. So dicht ist hier das Geflecht aus Algen und Meergras, dass ein Kiel kaum hindurchdringt; Nemo hält sich einige Meter tief, damit sich die Schraube nicht verfängt. Schon Kolumbus schöpfte hier den Verdacht, es gebe eine neue Welt. Warum sammelt sich all das Kraut gerade hier? Der Gelehrte Maury erklärt es mit einem Versuch.",
   "sternzeit": null,
   "schritte": [
@@ -9636,6 +9719,7 @@ window.LEVELS = [
    "titel": "Sargassosee",
    "text": "Heutiger Name des Tangmeers im Atlantik, benannt nach dem Beerentang (Sargassum)."
   },
+  "bildLoesung": "bilder/kap11/k11_01b_maurys-gefaess.webp",
   "datei": "k11_l01.json"
  },
  {
@@ -9645,7 +9729,7 @@ window.LEVELS = [
   "level": 2,
   "titel": "Sechzehntausend Meter",
   "buch": "Bd. 2, Kap. 11 (zweiter Teil)",
-  "bild": "bilder/kap11/k11_02_sechzehntausend-meter.svg",
+  "bild": "bilder/kap11/k11_02_sechzehntausend-meter.webp",
   "szene": "Am 13. März, unter 45° 37' südlicher Breite, will Nemo die tiefste Stelle aufsuchen: Hier fanden andere mit vierzehn- und fünfzehntausend Meter Lot keinen Grund. Die Behälter zu füllen, ginge nicht; die Pumpen könnten das Wasser in der Tiefe nicht wieder hinausdrücken. Also stellt Nemo die geneigten Flächen auf fünfundvierzig Grad und gibt der Schraube volle Kraft. Der Rumpf dröhnt wie eine tönende Saite. „Wie erklären Sie, dass Geschöpfe in solchen Tiefen leben?“, fragt Nemo.",
   "sternzeit": 40,
   "schritte": [
@@ -9722,6 +9806,7 @@ window.LEVELS = [
    "titel": "Atmosphäre",
    "text": "Maß für Druck. Im Buch: sechzehnhundert Atmosphären, das heißt sechzehnhundert Kilogramm auf jeden Quadratzentimeter."
   },
+  "bildLoesung": "bilder/kap11/k11_02b_schwarze-spitzen.webp",
   "datei": "k11_l02.json"
  },
  {
@@ -9731,7 +9816,7 @@ window.LEVELS = [
   "level": 3,
   "titel": "Die Photographie",
   "buch": "Bd. 2, Kap. 11 (Schluss)",
-  "bild": "bilder/kap11/k11_03_die-photographie.svg",
+  "bild": "bilder/kap11/k11_03_die-photographie.webp",
   "szene": "„Diese tiefen Regionen, wohin der Mensch noch nie gedrungen ist!“, ruft Arronax. „Und wir sollen nur die Erinnerung mitnehmen?“ – „Wäre es Ihnen angenehm, mehr mitzunehmen?“, fragt Nemo. „Es ist ganz leicht, eine photographische Ansicht aufzunehmen.“",
   "sternzeit": null,
   "schritte": [

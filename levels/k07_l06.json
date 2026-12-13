@@ -5,7 +5,7 @@
  "level": 6,
  "titel": "Die Riesenmuschel",
  "buch": "Bd. 2, Kap. 3 (erster Teil)",
- "bild": "bilder/kap07/k07_06_die-riesenmuschel.svg",
+ "bild": "bilder/kap07/k07_06_die-riesenmuschel.webp",
  "szene": "Um vier Uhr morgens weckt der Steward Arronax. Fünf Matrosen rudern die vier im Boot in der Dunkelheit nach Süden; nur alle zehn Sekunden fallen die Ruderschläge. Um sechs Uhr wird es plötzlich Tag, wie in den Tropen ohne Dämmerung. Das Meer ist leer, kein Fischer weit und breit. Über einem der höchsten Punkte der Perlenbank, nur einen Meter tief, fällt der Anker. Sie ziehen die Anzüge an, doch ohne Lampen: Ihr Licht könnte einen gefährlichen Bewohner anlocken, sagt Nemo. Statt Gewehren gibt er jedem eine Klinge für den Gürtel; Ned nimmt seine Harpune mit. Dann steigen sie auf ebenen Sand, anderthalb Meter tief, und folgen Nemo auf Pfaden, die nur er zu kennen scheint.",
  "sternzeit": null,
  "schritte": [
@@ -150,5 +150,6 @@
  "logbuch": {
   "titel": "Tridacne",
   "text": "Riesenmuschel; die in der Grotte misst über zwei Meter und wiegt nach Arronax' Schätzung dreihundert Kilogramm. Eine solche Muschel enthält fünfzehn Kilo Fleisch. Mit ihrem Byssus ist sie an eine Granitplatte geheftet."
- }
+ },
+ "bildLoesung": "bilder/kap07/k07_06b_die-perle-in-der-grotte.webp"
 }

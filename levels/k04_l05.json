@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Der unterseeische Wald",
  "buch": "Bd. 1, Kap. 17 (erster Teil)",
- "bild": "bilder/kap04/k04_05_der-unterseeische-wald.svg",
+ "bild": "bilder/kap04/k04_05_der-unterseeische-wald.webp",
  "szene": "Der Wald besteht aus großen, baumartigen Pflanzen. Keine wächst waagerecht oder rankt: Alle Stängel steigen senkrecht dem Meeresspiegel zu, die dünnsten Bänder stehen aufrecht, als wären sie aus Eisen. Schiebt Arronax sie auseinander, kehren sie sofort in ihre Lage zurück. Die Pflanzen haben keine Wurzeln; sie haften nur in einer dünnen Schicht am Boden und nehmen ihre Nahrung aus dem Wasser. Statt Blättern tragen sie Bänder mit schmalen Farbsäumen, rosa, karmin, grün, olivfarben, falb und braun. Blüten haben viele nicht. „Seltsames Element, wo das Tierreich Blüten treibt, das Pflanzenreich nicht!“ Ein paar Minuten lang verwechselt Arronax unwillkürlich Tierreich und Pflanzenreich, Pflanzentiere und Wasserpflanzen. Fauna und Flora stehen hier dicht nebeneinander. Zwischen den Büschen leben Hecken aus Pflanzentieren, und kleine Fische fliegen wie Kolibris von Zweig zu Zweig. Gegen ein Uhr gibt Nemo das Zeichen zur Rast.",
  "sternzeit": 40,
  "schritte": [
@@ -96,5 +96,6 @@
  "logbuch": {
   "titel": "Pflanzentiere",
   "text": "Tiere, die wie Pflanzen aussehen und festsitzen, z. B. Korallen und Anemonen; Arronax verwechselt sie im Wald kurz mit Wasserpflanzen. Sachinfo†: Die Algen des Buchs sind keine Landpflanzen; sie haben keine echten Wurzeln, nur Haftorgane."
- }
+ },
+ "bildLoesung": "bilder/kap04/k04_05b_rast-im-wald.webp"
 }

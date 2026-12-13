@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Spaziergang im Freien",
  "buch": "Bd. 1, Kap. 16 (zweiter Teil)",
- "bild": "bilder/kap04/k04_04_spaziergang-im-freien.svg",
+ "bild": "bilder/kap04/k04_04_spaziergang-im-freien.webp",
  "szene": "Nemo schreitet voran, sein Gefährte folgt einige Schritte hinter Arronax und Conseil. Eine Viertelstunde gehen sie über feinen, heißen Sand, bestreut mit Muschelstaub. Dann tauchen Felsen auf, wie mit einem Teppich aus Pflanzentieren bedeckt. Es ist zehn Uhr vormittags. Die Sonnenstrahlen fallen schräg auf das Meer und brechen sich wie in einem Prisma: Blumen, Felsen, Muscheln und Polypen tragen am Rand die Farben des Regenbogens, eine kaleidoskopartige Mischung, grüngelb, orange, violett, indigo, hellblau. Korallen, pilzförmige Fongiten, Anemonen, Seesterne bedecken den Boden; über ihren Köpfen treiben Physalien mit ultramarinblauen Fäden und Medusen mit opal- und rosenfarbenen Schirmen. Dann folgt klebriger Schlamm aus Muscheln, danach eine Wiese aus Algen, so dicht wie gewebte Teppiche. Gegen Mittag erlischt das Farbenspiel; die Sonne steht senkrecht. Jeder Schritt hallt laut wider, denn das Wasser leitet den Schall viermal so schnell wie die Luft. Dann senkt sich der Boden steil.",
  "sternzeit": null,
  "schritte": [
@@ -54,5 +54,6 @@
  "logbuch": {
   "titel": "Schall unter Wasser",
   "text": "Nach dem Buch pflanzt sich der Schall im Wasser viermal so schnell fort wie in der Luft. Sachinfo†: In Meerwasser sind es etwa 1500 m in der Sekunde, in Luft etwa 340 m, also gut viermal so schnell."
- }
+ },
+ "bildLoesung": "bilder/kap04/k04_04b_wald-am-abhang.webp"
 }

@@ -5,7 +5,7 @@
  "level": 6,
  "titel": "Der Korallenfriedhof",
  "buch": "Bd. 1, Kap. 24 (zweiter Teil)",
- "bild": "bilder/kap06/k06_06_der-korallenfriedhof.svg",
+ "bild": "bilder/kap06/k06_06_der-korallenfriedhof.webp",
  "szene": "Um acht Uhr stehen sie in Taucheranzügen auf festem Grund, zehn Meter tief: Nemo, zwölf Männer der Besatzung, Arronax, Conseil und diesmal auch Ned. Ein sanfter Abhang führt auf unebenen Grund, fünfzehn Klafter tief. Kein Sand, keine Wiesen, kein Wald: Es ist das Korallenreich. Korallen sind Tiere, Kolonien kleiner Polypen in einem steinigen Gehäuse. Am Weg wachsen Gebüsche mit weißen Sternblumen, alle von oben nach unten. Nähert sich Arronax' Hand, ziehen sich die Blüten in ihre roten Gehäuse zurück. Durch eine dunkle Galerie geht es hinab, hundert Meter tief, dann nach zwei Stunden bis dreihundert Meter: ein Wald aus versteinerten Bäumen. Hier hält Nemo an. Vier seiner Männer tragen einen länglichen Gegenstand auf den Schultern.",
  "sternzeit": null,
  "schritte": [
@@ -146,5 +146,6 @@
  "logbuch": {
   "titel": "Korallen",
   "text": "Kolonien kleiner Polypen in einem zerbrechlichen, steinigen Gehäuse; alle stammen durch Sprossen von einem Erzeuger ab, leben getrennt und doch gemeinsam. Lange zählte man sie zu den Mineralien oder Pflanzen; erst 1694 wies ihnen Peyssonnel (im Buch „Prysonnet“) ihren Platz im Tierreich zu."
- }
+ },
+ "bildLoesung": "bilder/kap06/k06_06b_das-korallenkreuz.webp"
 }

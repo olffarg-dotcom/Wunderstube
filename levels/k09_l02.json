@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Der Taucher Nicolas",
  "buch": "Bd. 2, Kap. 6 (zweiter Teil)",
- "bild": "bilder/kap09/k09_02_der-taucher-nicolas.svg",
+ "bild": "bilder/kap09/k09_02_der-taucher-nicolas.webp",
  "szene": "Am 14. Februar fährt der Nautilus Richtung Kreta. Die Insel war, als Arronax sich einschiffte, in vollem Aufstand gegen die türkische Herrschaft. Abends ist er mit Nemo allein im Salon. Nemo lässt die Läden öffnen und beobachtet aufmerksam das Wasser. Da erscheint mitten im Meer ein Mann mit einem Ledergurt um die Hüfte, kein Toter, sondern ein lebendiger Schwimmer. „Ein Schiffbrüchiger! Den müssen wir retten!“ Nemo antwortet nicht, sondern winkt dem Mann. Der winkt zurück und taucht auf. „Beunruhigen Sie sich nicht. Es ist der kühne Taucher Nicolas vom Kap Matapan, auf allen Kykladen bekannt.“",
  "sternzeit": null,
  "schritte": [
@@ -114,5 +114,6 @@
  "logbuch": {
   "titel": "Mobilis in mobili",
   "text": "Der Wahlspruch des Nautilus, auf einer Kupferplatte am Koffer: „Beweglich im Beweglichen“."
- }
+ },
+ "bildLoesung": "bilder/kap09/k09_02b_der-goldkoffer.webp"
 }

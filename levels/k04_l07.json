@@ -5,7 +5,7 @@
  "level": 7,
  "titel": "Viertausend Meilen unter dem Stillen Ozean",
  "buch": "Bd. 1, Kap. 18",
- "bild": "bilder/kap04/k04_07_viertausend-meilen.svg",
+ "bild": "bilder/kap04/k04_07_viertausend-meilen.webp",
  "szene": "Am 18. November spricht der Lieutenant wieder seinen Satz; Arronax vermutet jetzt, er bedeute: „Wir haben nichts in Sicht.“ Etwa zwanzig Matrosen holen die Netze ein, Iren, Franzosen, Slawen, ein Grieche, ein Kreter, alle wortkarg. Der Fang wiegt an die tausend Pfund. Dann spricht Nemo, mehr zu sich selbst als zu Arronax: Der Ozean lebt. Die Wärme schafft verschiedene Dichte und damit Ströme. Ein Wassertropfen an der Oberfläche nimmt das Salz auf, das die Verdunstung zurücklässt, wird schwer und sinkt. In der Tiefe verzehren winzige Infusionstierchen die Meersalze und bauen daraus Korallen und Madreporen. Ohne seine Salze wird der Tropfen leichter, steigt wieder auf und holt neues Salz. „Daraus entsteht eine doppelte Strömung, aufwärts und abwärts, stets Bewegung, stets Leben!“ Wasser, sagt Nemo, erreicht bei zwei Grad unter Null seine größte Dichte; deshalb gefriert es nur an der Oberfläche. Dann geht er hinunter. Der Nautilus fährt mit zwanzig Meilen nach Südosten.",
  "sternzeit": null,
  "schritte": [
@@ -148,5 +148,6 @@
  "logbuch": {
   "titel": "Infusionstierchen",
   "text": "Nach Nemo Milliarden winziger Geschöpfe, achthunderttausend wiegen ein Milligramm; sie verzehren die Meersalze und bauen Korallen. Sachinfo†: „Infusorien“ ist ein alter Sammelbegriff für Kleinstlebewesen; Korallenriffe bauen tatsächlich kleine Polypen aus Kalk, den sie aus dem Meerwasser gewinnen."
- }
+ },
+ "bildLoesung": "bilder/kap04/k04_07b_florida-sunderland.webp"
 }

@@ -5,7 +5,7 @@
  "level": 6,
  "titel": "Der Sonnenvogel",
  "buch": "Bd. 1, Kap. 21 (zweiter Teil)",
- "bild": "bilder/kap05/k05_06_der-sonnenvogel.svg",
+ "bild": "bilder/kap05/k05_06_der-sonnenvogel.webp",
  "szene": "Am 6. Januar gehen sie noch einmal an Land. Ned führt sie westwärts an der Küste entlang, durch Bäche, auf eine Hochebene. Eisvögel lassen sie nicht nahe kommen: Die Insel ist zwar nicht bewohnt, schließt Arronax, aber sie wird von Menschen besucht. In einem Gehölz schwatzen Papageien, Kakadus, Loris und lasurblaue Papuas. Auf einer Ebene fliegen prachtvolle Vögel auf, die wegen ihrer langen Federn gegen den Wind fliegen müssen. „Paradiesvögel!“ Treffen kann im Flug keiner. Dann bückt sich Conseil unter einem Muskatbaum und kommt mit einem Paradiesvogel in der Hand zurück, lebend. „Mein Verdienst ist nicht groß. Der Vogel ist betrunken, von den Nüssen des Muskatbaums.“",
  "sternzeit": null,
  "schritte": [
@@ -160,5 +160,6 @@
  "logbuch": {
   "titel": "Paradiesvogel",
   "text": "Acht Arten auf Papuasien und den Nachbarinseln; der „große Smaragdvogel“ gehört zu den seltensten. Wegen der langen Federn fliegen sie gegen den Wind, in Wellenlinien. Sachinfo†: Paradiesvögel stehen heute unter Schutz; der Handel mit ihren Federn ist verboten."
- }
+ },
+ "bildLoesung": "bilder/kap05/k05_06b_paradiesvoegel-im-flug.webp"
 }

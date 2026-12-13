@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Die Argonauten",
  "buch": "Bd. 2, Kap. 1 (zweiter Teil)",
- "bild": "bilder/kap07/k07_02_die-argonauten.svg",
+ "bild": "bilder/kap07/k07_02_die-argonauten.webp",
  "szene": "Die Tage vergehen mit Spaziergängen auf der Plattform, mit Lesen und dem Tagebuch. Über dem Meer ziehen Seevögel: Albatrosse, die schreien wie ein Esel, Fregattvögel, die im reißenden Flug Fische von der Oberfläche holen, rotgesprenkelte Phaëtons. In den Netzen finden sich Karettschildkröten, vor den Fenstern Kofferfische mit Panzern aus echtem Knochen. Am 25. Januar bleibt der Nautilus den ganzen Tag an der Oberfläche. Gegen fünf Uhr abends begegnen Arronax und Conseil einer Flotte von mehreren hundert Argonauten. Die Alten hielten das zierliche Tierchen für ein Glückszeichen und nannten es Nautilus.",
  "sternzeit": 40,
  "schritte": [
@@ -148,5 +148,6 @@
  "logbuch": {
   "titel": "Argonaut",
   "text": "Ein Weichtier aus der Familie von Kalmar und Tintenfisch. Es bewegt sich rückwärts, indem es Wasser durch eine Röhre ausstößt; zwei seiner acht Arme spannt es wie Segel. Die Alten nannten es Nautilus und hielten es für ein Glückszeichen. Sachinfo†: Die Schale bildet nur das Weibchen; das Segel-Bild ist eine alte Vorstellung."
- }
+ },
+ "bildLoesung": "bilder/kap07/k07_02b_die-flottille-sinkt.webp"
 }

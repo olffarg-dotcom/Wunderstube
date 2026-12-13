@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Der Dugong",
  "buch": "Bd. 2, Kap. 5 (erster Teil)",
- "bild": "bilder/kap08/k08_05_der-dugong.svg",
+ "bild": "bilder/kap08/k08_05_der-dugong.webp",
  "szene": "Am Abend zieht Dschidda vorbei, das große Handelshaus Arabiens. Am 10. Februar mittags sitzen die drei auf der Plattform. „Sehen Sie da etwas?“, fragt Ned. Eine Masse bewegt sich auf dem Wasser, lang und schwärzlich, wie eine Klippe. „Noch ein Nautilus?“, fragt Conseil. „Es schwimmt! Es taucht unter!“, ruft Ned. „Es hat nicht den gespaltenen Schwanz der Wale, und seine Flossen sehen aus wie verstümmelte Glieder. Es liegt auf dem Rücken!“ – „Eine Sirene“, ruft Conseil, „eine echte Sirene!“ Was ist es?",
  "sternzeit": null,
  "schritte": [
@@ -107,5 +107,6 @@
  "logbuch": {
   "titel": "Dugong",
   "text": "Ein Meeressäugetier aus der Ordnung der Sirenen, verwandt mit dem Manati; länglicher Leib, sehr langer Schwanz, Seitenflossen mit wirklichen Fingern, zwei lange spitze Zähne im Oberkiefer. Schon nach dem Buch selten. Sachinfo†: Der Dugong steht heute weltweit unter Schutz."
- }
+ },
+ "bildLoesung": "bilder/kap08/k08_05b_conseils-einwand.webp"
 }

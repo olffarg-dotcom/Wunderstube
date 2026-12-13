@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Das lebendige Licht",
  "buch": "Bd. 1, Kap. 23 (dritter Teil)",
- "bild": "bilder/kap06/k06_03_das-lebendige-licht.svg",
+ "bild": "bilder/kap06/k06_03_das-lebendige-licht.webp",
  "szene": "Am 16. Januar scheint der Nautilus einzuschlafen, wenige Meter unter der Oberfläche. Die Maschine steht, die Schraube ruht, er treibt mit der Strömung. Die Läden des Salons sind offen, die Leuchte ist aus, der stürmische Himmel lässt kaum Licht ins Wasser. Die größten Fische sind nur noch Schatten. Plötzlich steht der Nautilus in voller Helligkeit. Ist die Leuchte wieder an? Nein: Er schwimmt in einer leuchtenden Schicht. Myriaden kleiner Tierchen funkeln, heller noch, wenn sie den Rumpf streifen, wie flüssiges Blei im Glühofen. Kein ruhiges Licht, sondern ein lebendiges!",
  "sternzeit": 40,
  "schritte": [
@@ -76,5 +76,6 @@
  "logbuch": {
   "titel": "Meeresleuchten",
   "text": "Leuchtende Meerestiere, im Buch Infusionstierchen, durchsichtige Gallertkügelchen mit fadenförmigen Fühlern; ihr Licht verstärken Medusen, Asterien und Aurelien. Sachinfo†: Heute nennt man die häufigste Ursache Biolumineszenz, etwa des Einzellers Noctiluca („Meerleuchttierchen“)."
- }
+ },
+ "bildLoesung": "bilder/kap06/k06_03b_salamander-im-feuer.webp"
 }

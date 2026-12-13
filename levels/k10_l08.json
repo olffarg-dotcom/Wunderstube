@@ -5,7 +5,7 @@
  "level": 8,
  "titel": "Honig und Flut",
  "buch": "Bd. 2, Kap. 10 (Schluss)",
- "bild": "bilder/kap10/k10_08_der-bienenstock.svg",
+ "bild": "bilder/kap10/k10_08_der-bienenstock.webp",
  "szene": "Conseil wundert sich über nichts mehr; Ned sucht nur einen Ausgang. „Wieder auf dem Lande“, sagt Conseil. – „Das nenn’ ich nicht Land. Wir sind nicht auf, sondern unter demselben.“ Am Fuß der Wände zieht sich ein sandiger Uferrand um den See. Sie steigen auf glasigen Trachyten, über Schluchten, auf Knien und auf dem Bauch. „Schade“, meint Ned, „dass die Öffnung nicht über dem Meeresspiegel liegt.“ – „Dann“, sagt Conseil, „hätte der Nautilus nicht hereinkommen können.“",
  "sternzeit": null,
  "schritte": [
@@ -154,5 +154,6 @@
  "logbuch": {
   "titel": "Gezeiten",
   "text": "Das regelmäßige Steigen (Flut) und Fallen (Ebbe) des Meeres. Weil der Kratersee durch einen Kanal mit dem Ozean verbunden ist, steigt er mit."
- }
+ },
+ "bildLoesung": "bilder/kap10/k10_08b_die-flut.webp"
 }

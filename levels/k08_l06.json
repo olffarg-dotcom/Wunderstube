@@ -5,7 +5,7 @@
  "level": 6,
  "titel": "Der schwimmende Leuchtturm",
  "buch": "Bd. 2, Kap. 5 (zweiter Teil)",
- "bild": "bilder/kap08/k08_06_der-schwimmende-leuchtturm.svg",
+ "bild": "bilder/kap08/k08_06_der-schwimmende-leuchtturm.webp",
  "szene": "Am 11. Februar lässt sich ein Schwarm ägyptischer Seeschwalben auf dem Nautilus nieder. Das Wasser wird weniger salzig, je näher Suez kommt. Gegen fünf Uhr abends liegt Kap Ras Mohammed im Norden, das Ende des peträischen Arabiens. Der Nautilus fährt durch die Enge von Jubal in den Golf von Suez. Um sechs Uhr zieht er an Tor vorbei, dessen Bucht rot schimmert. Die Nacht bricht an, still, nur Pelikane rufen. Arronax hält es vor Ungeduld nicht mehr aus.",
  "sternzeit": null,
  "schritte": [
@@ -92,5 +92,6 @@
  "logbuch": {
   "titel": "Pharus",
   "text": "Altes Wort für Leuchtturm, nach dem Leuchtturm auf der Insel Pharos vor Alexandria. Vor Suez lag ein schwimmender Pharus, ein Leuchtschiff."
- }
+ },
+ "bildLoesung": "bilder/kap08/k08_06b_das-steuerhaus.webp"
 }

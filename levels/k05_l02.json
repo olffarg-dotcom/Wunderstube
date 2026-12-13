@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Vanikoro",
  "buch": "Bd. 1, Kap. 19 (zweiter Teil)",
- "bild": "bilder/kap05/k05_02_vanikoro.svg",
+ "bild": "bilder/kap05/k05_02_vanikoro.webp",
  "szene": "Am 27. Dezember tritt Nemo in den Salon, legt einen Finger auf die Karte und sagt nur ein Wort: „Vanikoro.“ Hier gingen einst die Schiffe von La Pérouse verloren. „Wann werden wir dort sein?“ – „Wir sind schon da.“ Vor ihnen liegen zwei vulkanische Inseln, umgeben von einem Korallenriff, und der kleine Hafen Vanou. Was weiß Arronax vom Schiffbruch? Er erzählt, was jeder weiß: La Pérouse fuhr mit den Korvetten Boussole und Astrolabe ab und kehrte nie zurück. D'Entrecasteaux suchte vergeblich und fuhr sogar an Vanikoro vorbei. Kapitän Dillon kaufte auf Tikopia einen silbernen Degengriff und fand später im Hafen Vanou Anker, eine achtzehnpfündige Kugel und eine Glocke mit der Inschrift „Bazin hat mich verfertigt“. Dumont d'Urville holte einen Anker von achtzehn Zentnern herauf und errichtete ein Denkmal. „Man weiß also noch nicht, wo das dritte Schiff unterging?“, fragt Nemo.",
  "sternzeit": null,
  "schritte": [
@@ -166,5 +166,6 @@
  "logbuch": {
   "titel": "La Pérouse",
   "text": "Französischer Seefahrer; brach am 7. Dezember 1785 mit Boussole und Astrolabe zu einer Weltumsegelung auf. Beide Schiffe scheiterten an den Riffen von Vanikoro. Sachinfo†: Erst Funde des 20. Jahrhunderts bestätigten die Schiffbruchstellen vor Vanikoro."
- }
+ },
+ "bildLoesung": "bilder/kap05/k05_02b_die-blecherne-buechse.webp"
 }

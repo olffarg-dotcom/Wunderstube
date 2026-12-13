@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Eine briefliche Einladung",
  "buch": "Bd. 1, Kap. 15 (zweiter Teil)",
- "bild": "bilder/kap04/k04_02_eine-briefliche-einladung.svg",
+ "bild": "bilder/kap04/k04_02_eine-briefliche-einladung.webp",
  "szene": "Auf der Karte findet Arronax die Insel Crespo: ein Felsen mitten im nördlichen Stillen Ozean, 1801 von Kapitän Crespo entdeckt, auf alten spanischen Karten „Rocca de la Plata“, Silberfelsen. „Wenn Nemo an Land geht, wählt er wenigstens gänzlich verlassene Inseln.“ Am 17. November liegt der Nautilus völlig still. Nemo erwartet ihn im Salon und erwähnt seine achttägige Abwesenheit mit keinem Wort. Wie kann ein Mann, der mit der Erde gebrochen hat, Wälder auf einer Insel besitzen? „Meine Wälder brauchen weder Licht noch Wärme der Sonne. Es hausen dort weder Löwen noch Tiger noch sonst ein vierfüßiges Tier. Ich allein kenne sie. Es sind keine Landforsten, sondern unterseeische.“ Zu Fuß, sagt Nemo, und sogar trockenen Fußes. Arronax hält ihn für verrückt. Beim Frühstück erklärt Nemo: Der Taucher im Skaphander ist an die Pumpe gebunden, der Schlauch ist eine Kette. Arronax bringt Einwand auf Einwand vor: Die Luft verbraucht sich, ab fünfzehn Prozent Sauerstoff wird sie unbrauchbar. Auf dem Meeresgrund ist der Druck gewaltig. Und wie soll man in der Tiefe etwas sehen?",
  "sternzeit": null,
  "schritte": [
@@ -94,5 +94,6 @@
  "logbuch": {
   "titel": "Apparat Rouquayrol-Denayrouze",
   "text": "Nach dem Buch von zwei Franzosen ersonnen, von Nemo verbessert: ein Luftbehälter auf dem Rücken statt eines Schlauchs zur Pumpe. Sachinfo†: Benoît Rouquayrol und Auguste Denayrouze stellten 1864 ein Tauchgerät mit Druckluftbehälter und Atemregler vor, einen frühen Vorläufer heutiger Atemregler."
- }
+ },
+ "bildLoesung": "bilder/kap04/k04_02b_kleiderkammer.webp"
 }

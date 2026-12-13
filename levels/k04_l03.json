@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Die Taucherkammer",
  "buch": "Bd. 1, Kap. 16 (erster Teil)",
- "bild": "bilder/kap04/k04_03_die-taucherkammer.svg",
+ "bild": "bilder/kap04/k04_03_die-taucherkammer.webp",
  "szene": "Die Zelle ist Arsenal und Kleiderkammer des Nautilus. Ein Dutzend Taucheranzüge hängt an der Wand. Ned zeigt offenen Widerwillen: Unterseeische Wälder, kein frisches Fleisch! Er wird einen solchen Anzug niemals anziehen, es sei denn mit Gewalt. „Man wird Sie nicht nötigen, Meister Ned“, sagt Nemo. Conseil dagegen ist überall dabei, wo sein Herr hingeht. Zwei Männer der Besatzung helfen beim Anziehen: Hose und Weste aus Kautschuk, die großen Druck aushalten, die Füße in dichten Schuhen mit schweren Bleisohlen, auf der Brust Kupferplättchen als Panzer, an den Ärmeln geschmeidige Handschuhe. Nemo, ein Gefährte von herkulischer Gestalt, Conseil und Arronax sind bald fertig. Der Nautilus liegt in sechs Metern Tiefe fest. „Aber wie gelangen wir hinaus?“ – „Sie werden es gleich sehen.“ Nun fehlt nur noch die kupferne Kugel für den Kopf. Ned wünscht ihnen ironisch „Glück zur Jagd“.",
  "sternzeit": null,
  "schritte": [
@@ -92,5 +92,6 @@
  "logbuch": {
   "titel": "Gesetz des Archimedes",
   "text": "Im Wasser verliert ein Körper so viel Gewicht, wie das von ihm verdrängte Wasser wiegt; deshalb spürt Arronax die schwere Ausrüstung nicht mehr. Sachinfo†: Diese Kraft heißt Auftrieb."
- }
+ },
+ "bildLoesung": "bilder/kap04/k04_03b_auf-dem-meeresgrund.webp"
 }

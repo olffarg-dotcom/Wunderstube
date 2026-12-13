@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Das Milchmeer",
  "buch": "Bd. 2, Kap. 1 (Schluss)",
- "bild": "bilder/kap07/k07_03_das-milchmeer.svg",
+ "bild": "bilder/kap07/k07_03_das-milchmeer.webp",
  "szene": "Am 27. Januar fährt der Nautilus in den ungeheuren Golf von Bengalen. Gegen sieben Uhr abends gleitet er halb unter Wasser durch ein Meer, das bis zum Horizont aus Milch zu bestehen scheint. Der Sternenhimmel wirkt schwarz gegen das weiße Wasser. Conseil traut seinen Augen nicht. „Das Wasser hat sich doch nicht in Milch verwandelt?“ Ist es das Mondlicht? Doch der Mond ist erst seit zwei Tagen im Wachsen und steht noch unter dem Horizont.",
  "sternzeit": null,
  "schritte": [
@@ -112,5 +112,6 @@
  "logbuch": {
   "titel": "Milchmeer",
   "text": "Weite Flächen weißen Wassers, verursacht durch Myriaden farbloser, gallertartiger Tierchen, haardünn und höchstens ein Fünftel Millimeter lang. Sachinfo†: Das Phänomen ist heute durch Satellitenbilder belegt; man vermutet leuchtende Bakterien."
- }
+ },
+ "bildLoesung": "bilder/kap07/k07_03b_nordlichtschimmer.webp"
 }

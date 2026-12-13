@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Der versteinerte Wald",
  "buch": "Bd. 2, Kap. 9 (zweiter Teil)",
- "bild": "bilder/kap10/k10_03_der-versteinerte-wald.svg",
+ "bild": "bilder/kap10/k10_03_der-versteinerte-wald.webp",
  "szene": "Um ein Uhr früh erreichen sie die ersten Aufgänge des Berges. Davor liegt ein Wald aus abgestorbenen, blattlosen Bäumen, vom Wasser zu Stein geworden; hier und da ragen riesige Fichten auf. Ein versunkener Harzwald, unten düster, oben rot vom Schein. Felsen stürzen hinter ihnen mit dumpfem Getöse zusammen. Ein Fehltritt wäre verderblich – doch Arronax steigt trotz Kupferhelm und Bleisohlen fast so leicht wie eine Gämse.",
  "sternzeit": null,
  "schritte": [
@@ -192,5 +192,6 @@
  "logbuch": {
   "titel": "Versteinerter Wald",
   "text": "Bäume, die vom Wasser „aus dem Pflanzen- ins Mineralreich“ übergegangen sind; Arronax nennt ihn einen aufrecht stehenden Kohlenschatz."
- }
+ },
+ "bildLoesung": "bilder/kap10/k10_03b_die-augen-im-fels.webp"
 }
