@@ -1,0 +1,156 @@
+{
+ "id": "k06_l02",
+ "kapitel": 6,
+ "kapitelTitel": "Das Korallenreich",
+ "level": 2,
+ "titel": "Nemos Messungen",
+ "buch": "Bd. 1, Kap. 23 (zweiter Teil)",
+ "bild": "bilder/kap06/k06_02_nemos-messungen.svg",
+ "szene": "Gewöhnlich misst man die Temperatur der Tiefe mit thermometrischen Sonden, deren Gläser oft unter dem Druck zerbrechen, oder mit Apparaten, die sich auf den Widerstand der Metalle gegen elektrische Ströme stützen. Beides lässt sich nicht genug kontrollieren. Nemo dagegen fährt selbst in die Tiefen von drei-, vier-, fünf-, sieben-, neun- und zehntausend Metern, und sein Thermometer zeigt dort unmittelbar und sicher den Grad. Sein Ergebnis: In tausend Metern Tiefe hat das Meer unter allen Breiten gleichmäßig viereinhalb Grad. Am 15. Januar fragt er Arronax auf der Plattform, ob er die Dichte der verschiedenen Meere kenne. „Der Nautilus ist eine Welt für sich“, sagt Arronax, „seine Geheimnisse gelangen nicht auf die Erde.“ – „Er ist der Erde so fremd wie die Planeten. Indessen, da der Zufall unser Dasein aneinander geknüpft hat, kann ich Ihnen meine Ergebnisse mitteilen.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Wie misst man die Wärme der Tiefe? Lege jede Eigenschaft zu ihrer Methode. Eine Karte passt zu zwei Methoden.",
+   "tafeln": [
+    {
+     "id": "sonde",
+     "name": "Thermometrische Sonden"
+    },
+    {
+     "id": "widerstand",
+     "name": "Widerstands-Apparate"
+    },
+    {
+     "id": "nemo",
+     "name": "Nemos Weg"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Die Gläser zerbrechen oft unter dem Druck",
+     "passt": [
+      {
+       "tafel": "sonde",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Stützt sich auf den Widerstand der Metalle gegen elektrische Ströme",
+     "passt": [
+      {
+       "tafel": "widerstand",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Die Ergebnisse lassen sich nicht genug kontrollieren",
+     "passt": [
+      {
+       "tafel": "sonde",
+       "art": "stuetzt"
+      },
+      {
+       "tafel": "widerstand",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Er fährt selbst in die Tiefe hinab",
+     "passt": [
+      {
+       "tafel": "nemo",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Das Thermometer zeigt unmittelbar und sicher den Grad",
+     "passt": [
+      {
+       "tafel": "nemo",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 5,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Glas: Sonde. Metall und Strom: Widerstand. Selbst hinab und sicher: Nemo."
+   ],
+   "notiz": "Messen in der Tiefe (Kap. 23): Gewöhnlich nimmt man thermometrische Sonden, deren Gläser oft unter dem Druck zerbrechen, oder Apparate, die sich auf den Widerstand der Metalle gegen elektrische Ströme stützen. Die so gewonnenen Ergebnisse lassen sich nicht hinreichend kontrollieren. Nemo dagegen fährt selbst in die Tiefe; sein Thermometer zeigt ihm unmittelbar und sicher den Grad.\n\nNemos Dichtezahlen (Süßwasser = 1; so viel dichter ist das Meer): Atlantisches Meer ein Achtundzwanzigtausendstel, Stiller Ozean ein Sechsundzwanzigtausendstel, Mittelländisches Meer ein Dreißigtausendstel, Ionisches Meer ein Achtzehntausendstel, Adriatisches Meer ein Neunundzwanzigtausendstel."
+  },
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Nemos Zahlen: Um wie viel ist jedes Meer dichter als Süßwasser? Lege jeden Wert zu seinem Meer.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "Atlantisches Meer"
+    },
+    {
+     "id": "g2",
+     "label": "Stiller Ozean"
+    },
+    {
+     "id": "g3",
+     "label": "Mittelländisches Meer"
+    },
+    {
+     "id": "g4",
+     "label": "Ionisches Meer"
+    },
+    {
+     "id": "g5",
+     "label": "Adriatisches Meer"
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "1/28 000"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "1/26 000"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "1/30 000"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "1/18 000"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "1/29 000"
+    }
+   ],
+   "minZuege": 5,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Atlantik 28, Stiller Ozean 26, Mittelmeer 30, Ionisches Meer 18, Adria 29 (jeweils Tausendstel)."
+   ]
+  }
+ ],
+ "aufloesung": "„Er wagt sich ins Mittelländische?“, denkt Arronax. Der Nautilus meidet also die viel befahrenen Meere Europas nicht; vielleicht führt er sie bald den zivilisierten Kontinenten zu. Ned wird das gern hören. Einige Tage vergehen mit Versuchen aller Art: Salzgehalt in verschiedenen Tiefen, Elektrisierung, Färbung, Durchsichtigkeit. Nemo zeigt dabei einen Scharfsinn, dem nur sein Wohlwollen gegen Arronax gleichkommt. Dann sieht Arronax ihn einige Tage nicht mehr.",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 12,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Tiefentemperatur",
+  "text": "Nach Nemos Messungen hat das Meer in tausend Metern Tiefe unter allen Breiten gleichmäßig viereinhalb Grad. Sachinfo†: Heute misst man in der Tiefsee meist etwa 2 bis 4 Grad; Nemos Zahl ist eine Annahme des 19. Jahrhunderts."
+ }
+}

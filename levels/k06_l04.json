@@ -1,0 +1,114 @@
+{
+ "id": "k06_l04",
+ "kapitel": 6,
+ "kapitelTitel": "Das Korallenreich",
+ "level": 4,
+ "titel": "Das Fernrohr",
+ "buch": "Bd. 1, Kap. 23 (Schluss)",
+ "bild": "bilder/kap06/k06_04_das-fernrohr.svg",
+ "szene": "Am 18. Januar ist das Wetter drohend, ein starker Ostwind treibt hohle Wogen. Auf der Plattform misst der Lieutenant die Stundenwinkel. Doch statt des gewohnten Satzes spricht er einen anderen, ebenso unverständlichen. Sofort kommt Nemo herauf und richtet sein Fernrohr auf den Horizont. Lange bleibt er unbeweglich, dann spricht er mit dem Lieutenant, der seine Aufregung kaum beherrschen kann. Arronax sieht nichts: Himmel und Wasser fließen am Horizont zusammen. Der Nautilus ist einige hundert Meilen von der nächsten Küste entfernt. Was ist dort?",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Der Morgen des 18. Januar: Ordne, was geschieht. Eine Karte geschieht nicht.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    },
+    {
+     "id": "g7",
+     "label": "7."
+    },
+    {
+     "id": "g8",
+     "label": "Schluss"
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Der Lieutenant spricht einen anderen Satz."
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Nemo sucht mit dem Fernrohr den Horizont ab."
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Die Maschine verstärkt ihre Kraft, die Schraube dreht reißend schnell."
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Arronax holt sein eigenes Fernrohr aus dem Salon."
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Nemo reißt es ihm aus der Hand."
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "„Sie müssen sich einsperren lassen.“"
+    },
+    {
+     "id": "k7",
+     "platz": "g7",
+     "text": "In der Zelle steht das Frühstück bereit."
+    },
+    {
+     "id": "k8",
+     "platz": "g8",
+     "text": "Das Licht erlischt, alle schlafen ein."
+    },
+    {
+     "id": "s1",
+     "platz": null,
+     "text": "Nemo erklärt, was er am Horizont gesehen hat."
+    }
+   ],
+   "minZuege": 8,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Erst der fremde Satz, dann Nemos Blick, dann die Maschine. Erklären tut Nemo nichts."
+   ],
+   "notiz": "Der 18. Januar (Kap. 23): Auf der Plattform spricht der Lieutenant statt des gewohnten Satzes einen anderen. Sofort kommt Nemo herauf und richtet sein Fernrohr auf den Horizont. Auf seinen Befehl verstärkt die Maschine ihre Kraft, die Schraube dreht sich reißend schnell. Arronax holt sein eigenes Fernrohr aus dem Salon; ehe er hindurchsehen kann, reißt Nemo es ihm aus der Hand. Nemo verlangt: „Sie müssen sich nebst Ihren Gefährten einsperren lassen.“ Eine Frage erlaubt er nicht, erklärt nichts. In der Zelle ist der Tisch zum Frühstück gedeckt. Nach dem Essen erlischt die Lichtkugel, und alle drei schlafen ein; den Speisen war ein Schlafmittel beigemischt."
+  }
+ ],
+ "aufloesung": "Arronax erkennt Nemo kaum wieder: Die Augen sprühen düsteres Feuer, die Fäuste sind geballt, der ganze Körper atmet Hass. Doch der Blick gilt nicht ihm, sondern dem Punkt am Horizont. „Ich nehme eine der Verbindlichkeiten in Anspruch, die Sie gegen mich eingegangen sind. Sie müssen sich einsperren lassen.“ – „Darf ich eine Frage stellen?“ – „Keine, mein Herr.“ Vier Männer bringen die drei in die Zelle ihrer ersten Nacht. „Mein Herr möge speisen“, rät Conseil, „wir wissen nicht, was sich ereignen kann.“ Dann erlischt das Licht. Ned schläft sofort, auch Conseil; Arronax spürt, wie sich seine Lider wie Blei senken. Den Speisen war ein Schlafmittel beigemischt. Er hört noch die Luken sich schließen, dann nichts mehr.",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 12,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Stundenwinkel",
+  "text": "Mit dem Stundenwinkel der Sonne bestimmt der Seefahrer die Ortszeit und daraus die geographische Länge. Sachinfo† (das Buch nennt nur das Messen)."
+ }
+}

@@ -5040,5 +5040,800 @@ window.LEVELS = [
    "text": "Ein Kabel aus Metall, bis zur Mündung an der Plattform mit Elektrizität geladen. Nemo stellt die Stärke ein: ein Stoß, der zurückwirft, kein tödlicher Schlag."
   },
   "datei": "k05_l08.json"
+ },
+ {
+  "id": "k06_l01",
+  "kapitel": 6,
+  "kapitelTitel": "Das Korallenreich",
+  "level": 1,
+  "titel": "Westwärts",
+  "buch": "Bd. 1, Kap. 23 (erster Teil)",
+  "bild": "bilder/kap06/k06_01_westwaerts.svg",
+  "szene": "Am 10. Januar fährt der Nautilus mit fünfunddreißig Meilen in der Stunde weiter, so schnell, dass Arronax die Umdrehungen der Schraube nicht mehr sehen kann. Die elektrische Kraft gibt dem Schiff Bewegung, Wärme und Licht, und sie schützt es gegen Angriffe wie eine heilige Arche, die kein Fremder berühren kann, ohne vom Blitz getroffen zu werden. Arronax' Bewunderung kennt keine Grenzen. Es geht gerade nach Westen. Am 11. Januar fährt der Nautilus am Kap Wassel vorbei, der Westspitze des Golfs von Carpentaria. Die Riffe sind noch zahlreich, aber genau auf der Karte verzeichnet: links die Klippen von Morny, rechts die Riffe Victoria. Am 13. Januar ist die Insel Timor in Sicht, kurz darauf die kleine Insel Rotti. Wohin will Nemo? Nach Asien, nach Europa, zum Südpol?",
+  "sternzeit": null,
+  "schritte": [
+   {
+    "mechanik": "kurs",
+    "aufgabe": "Westwärts: Ziehe den Weg des Nautilus vom Kap Wassel durch alle Wegpunkte. Morny liegt links, Victoria rechts.",
+    "breite": 8,
+    "hoehe": 7,
+    "wegpunkte": [
+     {
+      "x": 7,
+      "y": 3,
+      "name": "Kap Wassel (11. Jan.)"
+     },
+     {
+      "x": 5,
+      "y": 3,
+      "name": "Zwischen Morny-Klippen und Victoria-Riffen"
+     },
+     {
+      "x": 3,
+      "y": 2,
+      "name": "Timor in Sicht (13. Jan.)"
+     },
+     {
+      "x": 1,
+      "y": 3,
+      "name": "Vorbei an den Klippen Cartier, Hibernia, Seringapatam, Scott"
+     },
+     {
+      "x": 0,
+      "y": 6,
+      "name": "Über alle Länder hinaus (14. Jan.)"
+     }
+    ],
+    "sperren": [
+     {
+      "x": 5,
+      "y": 1,
+      "kurz": "V",
+      "name": "Riffe Victoria (rechts)"
+     },
+     {
+      "x": 5,
+      "y": 2,
+      "kurz": "V",
+      "name": "Riffe Victoria (rechts)"
+     },
+     {
+      "x": 5,
+      "y": 4,
+      "kurz": "M",
+      "name": "Klippen von Morny (links)"
+     },
+     {
+      "x": 5,
+      "y": 5,
+      "kurz": "M",
+      "name": "Klippen von Morny (links)"
+     },
+     {
+      "x": 2,
+      "y": 0,
+      "kurz": "T",
+      "name": "Insel Timor"
+     },
+     {
+      "x": 3,
+      "y": 0,
+      "kurz": "T",
+      "name": "Insel Timor"
+     },
+     {
+      "x": 4,
+      "y": 0,
+      "kurz": "T",
+      "name": "Insel Timor"
+     },
+     {
+      "x": 1,
+      "y": 1,
+      "kurz": "R",
+      "name": "Insel Rotti"
+     },
+     {
+      "x": 2,
+      "y": 3,
+      "kurz": "✳",
+      "name": "Klippen"
+     },
+     {
+      "x": 1,
+      "y": 4,
+      "kurz": "✳",
+      "name": "Klippen"
+     },
+     {
+      "x": 2,
+      "y": 5,
+      "kurz": "✳",
+      "name": "Klippen"
+     },
+     {
+      "x": 0,
+      "y": 2,
+      "kurz": "✳",
+      "name": "Klippen"
+     },
+     {
+      "x": 6,
+      "y": 2,
+      "kurz": "✳",
+      "name": "Klippen"
+     },
+     {
+      "x": 6,
+      "y": 4,
+      "kurz": "✳",
+      "name": "Klippen"
+     },
+     {
+      "x": 3,
+      "y": 4,
+      "kurz": "✳",
+      "name": "Klippen"
+     }
+    ],
+    "zuglimitPuffer": 4,
+    "rasterHinweis": "† Seekarte vereinfacht, Norden oben; das Buch nennt nur die Folge der Orte.",
+    "tipps": [
+     "† Mitten zwischen Morny und Victoria hindurch, nördlich hoch Richtung Timor, dann an den Klippen vorbei nach Südwesten ins offene Meer."
+    ],
+    "minZuege": 12,
+    "notiz": "Die Fahrt (Kap. 23): Am 10. Januar fährt der Nautilus mit fünfunddreißig Meilen in der Stunde gerade nach Westen. Am 11. Januar fährt er am Kap Wassel vorbei. Er vermeidet die Klippen von Morny links und die Riffe Victoria rechts. Am 13. Januar ist die Insel Timor in Sicht, dann die kleine Insel Rotti. Danach fährt er an den Klippen Cartier, Hibernia, Seringapatam und Scott vorüber; am 14. Januar ist er über alle Länder hinaus."
+   },
+   {
+    "mechanik": "zahlenrad",
+    "ohneZeit": true,
+    "aufgabe": "Der Nautilus fährt mit fünfunddreißig Meilen in der Stunde.",
+    "frage": "Wie viele Meilen legt er so an einem ganzen Tag von 24 Stunden zurück?",
+    "vorText": "35 × 24 =",
+    "nachText": "Meilen",
+    "loesung": 840,
+    "stellen": 3,
+    "tipps": [
+     "30 × 24 = 720, dazu 5 × 24 = 120."
+    ]
+   }
+  ],
+  "aufloesung": "Am 14. Januar liegt alles Land hinter ihnen. Der Nautilus fährt nun auffallend langsamer und launisch, bald mitten im Wasser, bald an der Oberfläche. Nemo nutzt die Zeit für Versuche: Er misst die Temperatur des Meeres in seinen verschiedenen Schichten, und zwar nicht mit unsicheren Instrumenten von der Oberfläche aus, sondern indem er selbst hinabfährt.",
+  "belohnung": {
+   "ep": 120,
+   "perlen": 12,
+   "hinweis": "† Platzhalter"
+  },
+  "logbuch": {
+   "titel": "Golf von Carpentaria",
+   "text": "Große Meeresbucht im Norden Australiens (im Buch „Neu-Holland“). Kap Wassel bildet nach dem Buch ihre Westspitze."
+  },
+  "datei": "k06_l01.json"
+ },
+ {
+  "id": "k06_l02",
+  "kapitel": 6,
+  "kapitelTitel": "Das Korallenreich",
+  "level": 2,
+  "titel": "Nemos Messungen",
+  "buch": "Bd. 1, Kap. 23 (zweiter Teil)",
+  "bild": "bilder/kap06/k06_02_nemos-messungen.svg",
+  "szene": "Gewöhnlich misst man die Temperatur der Tiefe mit thermometrischen Sonden, deren Gläser oft unter dem Druck zerbrechen, oder mit Apparaten, die sich auf den Widerstand der Metalle gegen elektrische Ströme stützen. Beides lässt sich nicht genug kontrollieren. Nemo dagegen fährt selbst in die Tiefen von drei-, vier-, fünf-, sieben-, neun- und zehntausend Metern, und sein Thermometer zeigt dort unmittelbar und sicher den Grad. Sein Ergebnis: In tausend Metern Tiefe hat das Meer unter allen Breiten gleichmäßig viereinhalb Grad. Am 15. Januar fragt er Arronax auf der Plattform, ob er die Dichte der verschiedenen Meere kenne. „Der Nautilus ist eine Welt für sich“, sagt Arronax, „seine Geheimnisse gelangen nicht auf die Erde.“ – „Er ist der Erde so fremd wie die Planeten. Indessen, da der Zufall unser Dasein aneinander geknüpft hat, kann ich Ihnen meine Ergebnisse mitteilen.“",
+  "sternzeit": null,
+  "schritte": [
+   {
+    "mechanik": "sortieren-b",
+    "aufgabe": "Wie misst man die Wärme der Tiefe? Lege jede Eigenschaft zu ihrer Methode. Eine Karte passt zu zwei Methoden.",
+    "tafeln": [
+     {
+      "id": "sonde",
+      "name": "Thermometrische Sonden"
+     },
+     {
+      "id": "widerstand",
+      "name": "Widerstands-Apparate"
+     },
+     {
+      "id": "nemo",
+      "name": "Nemos Weg"
+     }
+    ],
+    "karten": [
+     {
+      "text": "Die Gläser zerbrechen oft unter dem Druck",
+      "passt": [
+       {
+        "tafel": "sonde",
+        "art": "stuetzt"
+       }
+      ]
+     },
+     {
+      "text": "Stützt sich auf den Widerstand der Metalle gegen elektrische Ströme",
+      "passt": [
+       {
+        "tafel": "widerstand",
+        "art": "stuetzt"
+       }
+      ]
+     },
+     {
+      "text": "Die Ergebnisse lassen sich nicht genug kontrollieren",
+      "passt": [
+       {
+        "tafel": "sonde",
+        "art": "stuetzt"
+       },
+       {
+        "tafel": "widerstand",
+        "art": "stuetzt"
+       }
+      ]
+     },
+     {
+      "text": "Er fährt selbst in die Tiefe hinab",
+      "passt": [
+       {
+        "tafel": "nemo",
+        "art": "stuetzt"
+       }
+      ]
+     },
+     {
+      "text": "Das Thermometer zeigt unmittelbar und sicher den Grad",
+      "passt": [
+       {
+        "tafel": "nemo",
+        "art": "stuetzt"
+       }
+      ]
+     }
+    ],
+    "minZuege": 5,
+    "zuglimitPuffer": 2,
+    "tipps": [
+     "† Glas: Sonde. Metall und Strom: Widerstand. Selbst hinab und sicher: Nemo."
+    ],
+    "notiz": "Messen in der Tiefe (Kap. 23): Gewöhnlich nimmt man thermometrische Sonden, deren Gläser oft unter dem Druck zerbrechen, oder Apparate, die sich auf den Widerstand der Metalle gegen elektrische Ströme stützen. Die so gewonnenen Ergebnisse lassen sich nicht hinreichend kontrollieren. Nemo dagegen fährt selbst in die Tiefe; sein Thermometer zeigt ihm unmittelbar und sicher den Grad.\n\nNemos Dichtezahlen (Süßwasser = 1; so viel dichter ist das Meer): Atlantisches Meer ein Achtundzwanzigtausendstel, Stiller Ozean ein Sechsundzwanzigtausendstel, Mittelländisches Meer ein Dreißigtausendstel, Ionisches Meer ein Achtzehntausendstel, Adriatisches Meer ein Neunundzwanzigtausendstel."
+   },
+   {
+    "mechanik": "sortieren-c",
+    "aufgabe": "Nemos Zahlen: Um wie viel ist jedes Meer dichter als Süßwasser? Lege jeden Wert zu seinem Meer.",
+    "plaetze": [
+     {
+      "id": "g1",
+      "label": "Atlantisches Meer"
+     },
+     {
+      "id": "g2",
+      "label": "Stiller Ozean"
+     },
+     {
+      "id": "g3",
+      "label": "Mittelländisches Meer"
+     },
+     {
+      "id": "g4",
+      "label": "Ionisches Meer"
+     },
+     {
+      "id": "g5",
+      "label": "Adriatisches Meer"
+     }
+    ],
+    "karten": [
+     {
+      "id": "k1",
+      "platz": "g1",
+      "text": "1/28 000"
+     },
+     {
+      "id": "k2",
+      "platz": "g2",
+      "text": "1/26 000"
+     },
+     {
+      "id": "k3",
+      "platz": "g3",
+      "text": "1/30 000"
+     },
+     {
+      "id": "k4",
+      "platz": "g4",
+      "text": "1/18 000"
+     },
+     {
+      "id": "k5",
+      "platz": "g5",
+      "text": "1/29 000"
+     }
+    ],
+    "minZuege": 5,
+    "zuglimitPuffer": 2,
+    "tipps": [
+     "† Atlantik 28, Stiller Ozean 26, Mittelmeer 30, Ionisches Meer 18, Adria 29 (jeweils Tausendstel)."
+    ]
+   }
+  ],
+  "aufloesung": "„Er wagt sich ins Mittelländische?“, denkt Arronax. Der Nautilus meidet also die viel befahrenen Meere Europas nicht; vielleicht führt er sie bald den zivilisierten Kontinenten zu. Ned wird das gern hören. Einige Tage vergehen mit Versuchen aller Art: Salzgehalt in verschiedenen Tiefen, Elektrisierung, Färbung, Durchsichtigkeit. Nemo zeigt dabei einen Scharfsinn, dem nur sein Wohlwollen gegen Arronax gleichkommt. Dann sieht Arronax ihn einige Tage nicht mehr.",
+  "belohnung": {
+   "ep": 120,
+   "perlen": 12,
+   "hinweis": "† Platzhalter"
+  },
+  "logbuch": {
+   "titel": "Tiefentemperatur",
+   "text": "Nach Nemos Messungen hat das Meer in tausend Metern Tiefe unter allen Breiten gleichmäßig viereinhalb Grad. Sachinfo†: Heute misst man in der Tiefsee meist etwa 2 bis 4 Grad; Nemos Zahl ist eine Annahme des 19. Jahrhunderts."
+  },
+  "datei": "k06_l02.json"
+ },
+ {
+  "id": "k06_l03",
+  "kapitel": 6,
+  "kapitelTitel": "Das Korallenreich",
+  "level": 3,
+  "titel": "Das lebendige Licht",
+  "buch": "Bd. 1, Kap. 23 (dritter Teil)",
+  "bild": "bilder/kap06/k06_03_das-lebendige-licht.svg",
+  "szene": "Am 16. Januar scheint der Nautilus einzuschlafen, wenige Meter unter der Oberfläche. Die Maschine steht, die Schraube ruht, er treibt mit der Strömung. Die Läden des Salons sind offen, die Leuchte ist aus, der stürmische Himmel lässt kaum Licht ins Wasser. Die größten Fische sind nur noch Schatten. Plötzlich steht der Nautilus in voller Helligkeit. Ist die Leuchte wieder an? Nein: Er schwimmt in einer leuchtenden Schicht. Myriaden kleiner Tierchen funkeln, heller noch, wenn sie den Rumpf streifen, wie flüssiges Blei im Glühofen. Kein ruhiges Licht, sondern ein lebendiges!",
+  "sternzeit": 40,
+  "schritte": [
+   {
+    "mechanik": "sortieren-a",
+    "aufgabe": "Das lebendige Licht: Wer leuchtet selbst, wer spielt nur im Licht? Wische jede Karte – oder tippe das Fach an.",
+    "tempo": 2,
+    "faecher": [
+     {
+      "id": "leuchten",
+      "name": "Leuchten selbst",
+      "symbol": "✨",
+      "richtung": "links"
+     },
+     {
+      "id": "spielen",
+      "name": "Spielen im Licht",
+      "symbol": "🐬",
+      "richtung": "rechts"
+     }
+    ],
+    "karten": [
+     {
+      "text": "Infusionstierchen",
+      "fach": "leuchten"
+     },
+     {
+      "text": "Medusen",
+      "fach": "leuchten"
+     },
+     {
+      "text": "Asterien",
+      "fach": "leuchten"
+     },
+     {
+      "text": "Aurelien",
+      "fach": "leuchten"
+     },
+     {
+      "text": "Delphine",
+      "fach": "spielen"
+     },
+     {
+      "text": "Fächerfische",
+      "fach": "spielen"
+     },
+     {
+      "text": "Hornfische",
+      "fach": "spielen"
+     },
+     {
+      "text": "Klippfische",
+      "fach": "spielen"
+     }
+    ],
+    "tipps": [
+     "† Kleine Tierchen, Quallen und Sterne leuchten; Delphine und Fische tummeln sich darin."
+    ],
+    "notiz": "Das Meeresleuchten (Kap. 23): Das Licht kommt von Myriaden leuchtender Tierchen, See-Infusionstierchen, durchsichtigen Gallertkügelchen mit fadenförmigen Fühlern. Ihr Leuchten wird verdoppelt durch den Schimmer der Medusen, Asterien, Aurelien und anderer leuchtender Pflanzentiere. Darin tummeln sich wie Salamander Delphine, drei Meter lange Fächerfische, bunte Hornfische, Klippfische und tausend andere."
+   }
+  ],
+  "aufloesung": "Bis zu fünfundzwanzigtausend dieser durchsichtigen Gallertkügelchen hat man in dreißig Kubikzentimetern Wasser gezählt. Stundenlang fährt der Nautilus durch die glänzenden Wogen, und die großen Tiere tummeln sich darin wie Salamander im Feuer, das nicht brennt: Delphine, drei Meter lange Fächerfische, die Vorboten der Stürme, bunte Hornfische und Klippfische. Conseil ordnet seine Funde, Ned sucht Abwechslung. „Wahrhafte Schnecken waren wir, an unser Gehäuse gebannt.“ Die Tage fließen dahin, Arronax zählt sie nicht mehr.",
+  "belohnung": {
+   "ep": 120,
+   "perlen": 12,
+   "hinweis": "† Platzhalter"
+  },
+  "logbuch": {
+   "titel": "Meeresleuchten",
+   "text": "Leuchtende Meerestiere, im Buch Infusionstierchen, durchsichtige Gallertkügelchen mit fadenförmigen Fühlern; ihr Licht verstärken Medusen, Asterien und Aurelien. Sachinfo†: Heute nennt man die häufigste Ursache Biolumineszenz, etwa des Einzellers Noctiluca („Meerleuchttierchen“)."
+  },
+  "datei": "k06_l03.json"
+ },
+ {
+  "id": "k06_l04",
+  "kapitel": 6,
+  "kapitelTitel": "Das Korallenreich",
+  "level": 4,
+  "titel": "Das Fernrohr",
+  "buch": "Bd. 1, Kap. 23 (Schluss)",
+  "bild": "bilder/kap06/k06_04_das-fernrohr.svg",
+  "szene": "Am 18. Januar ist das Wetter drohend, ein starker Ostwind treibt hohle Wogen. Auf der Plattform misst der Lieutenant die Stundenwinkel. Doch statt des gewohnten Satzes spricht er einen anderen, ebenso unverständlichen. Sofort kommt Nemo herauf und richtet sein Fernrohr auf den Horizont. Lange bleibt er unbeweglich, dann spricht er mit dem Lieutenant, der seine Aufregung kaum beherrschen kann. Arronax sieht nichts: Himmel und Wasser fließen am Horizont zusammen. Der Nautilus ist einige hundert Meilen von der nächsten Küste entfernt. Was ist dort?",
+  "sternzeit": null,
+  "schritte": [
+   {
+    "mechanik": "sortieren-c",
+    "aufgabe": "Der Morgen des 18. Januar: Ordne, was geschieht. Eine Karte geschieht nicht.",
+    "plaetze": [
+     {
+      "id": "g1",
+      "label": "1."
+     },
+     {
+      "id": "g2",
+      "label": "2."
+     },
+     {
+      "id": "g3",
+      "label": "3."
+     },
+     {
+      "id": "g4",
+      "label": "4."
+     },
+     {
+      "id": "g5",
+      "label": "5."
+     },
+     {
+      "id": "g6",
+      "label": "6."
+     },
+     {
+      "id": "g7",
+      "label": "7."
+     },
+     {
+      "id": "g8",
+      "label": "Schluss"
+     }
+    ],
+    "karten": [
+     {
+      "id": "k1",
+      "platz": "g1",
+      "text": "Der Lieutenant spricht einen anderen Satz."
+     },
+     {
+      "id": "k2",
+      "platz": "g2",
+      "text": "Nemo sucht mit dem Fernrohr den Horizont ab."
+     },
+     {
+      "id": "k3",
+      "platz": "g3",
+      "text": "Die Maschine verstärkt ihre Kraft, die Schraube dreht reißend schnell."
+     },
+     {
+      "id": "k4",
+      "platz": "g4",
+      "text": "Arronax holt sein eigenes Fernrohr aus dem Salon."
+     },
+     {
+      "id": "k5",
+      "platz": "g5",
+      "text": "Nemo reißt es ihm aus der Hand."
+     },
+     {
+      "id": "k6",
+      "platz": "g6",
+      "text": "„Sie müssen sich einsperren lassen.“"
+     },
+     {
+      "id": "k7",
+      "platz": "g7",
+      "text": "In der Zelle steht das Frühstück bereit."
+     },
+     {
+      "id": "k8",
+      "platz": "g8",
+      "text": "Das Licht erlischt, alle schlafen ein."
+     },
+     {
+      "id": "s1",
+      "platz": null,
+      "text": "Nemo erklärt, was er am Horizont gesehen hat."
+     }
+    ],
+    "minZuege": 8,
+    "zuglimitPuffer": 2,
+    "tipps": [
+     "† Erst der fremde Satz, dann Nemos Blick, dann die Maschine. Erklären tut Nemo nichts."
+    ],
+    "notiz": "Der 18. Januar (Kap. 23): Auf der Plattform spricht der Lieutenant statt des gewohnten Satzes einen anderen. Sofort kommt Nemo herauf und richtet sein Fernrohr auf den Horizont. Auf seinen Befehl verstärkt die Maschine ihre Kraft, die Schraube dreht sich reißend schnell. Arronax holt sein eigenes Fernrohr aus dem Salon; ehe er hindurchsehen kann, reißt Nemo es ihm aus der Hand. Nemo verlangt: „Sie müssen sich nebst Ihren Gefährten einsperren lassen.“ Eine Frage erlaubt er nicht, erklärt nichts. In der Zelle ist der Tisch zum Frühstück gedeckt. Nach dem Essen erlischt die Lichtkugel, und alle drei schlafen ein; den Speisen war ein Schlafmittel beigemischt."
+   }
+  ],
+  "aufloesung": "Arronax erkennt Nemo kaum wieder: Die Augen sprühen düsteres Feuer, die Fäuste sind geballt, der ganze Körper atmet Hass. Doch der Blick gilt nicht ihm, sondern dem Punkt am Horizont. „Ich nehme eine der Verbindlichkeiten in Anspruch, die Sie gegen mich eingegangen sind. Sie müssen sich einsperren lassen.“ – „Darf ich eine Frage stellen?“ – „Keine, mein Herr.“ Vier Männer bringen die drei in die Zelle ihrer ersten Nacht. „Mein Herr möge speisen“, rät Conseil, „wir wissen nicht, was sich ereignen kann.“ Dann erlischt das Licht. Ned schläft sofort, auch Conseil; Arronax spürt, wie sich seine Lider wie Blei senken. Den Speisen war ein Schlafmittel beigemischt. Er hört noch die Luken sich schließen, dann nichts mehr.",
+  "belohnung": {
+   "ep": 120,
+   "perlen": 12,
+   "hinweis": "† Platzhalter"
+  },
+  "logbuch": {
+   "titel": "Stundenwinkel",
+   "text": "Mit dem Stundenwinkel der Sonne bestimmt der Seefahrer die Ortszeit und daraus die geographische Länge. Sachinfo† (das Buch nennt nur das Messen)."
+  },
+  "datei": "k06_l04.json"
+ },
+ {
+  "id": "k06_l05",
+  "kapitel": 6,
+  "kapitelTitel": "Das Korallenreich",
+  "level": 5,
+  "titel": "Sind Sie Arzt?",
+  "buch": "Bd. 1, Kap. 24 (erster Teil)",
+  "bild": "bilder/kap06/k06_05_sind-sie-arzt.svg",
+  "szene": "Am Morgen erwacht Arronax mit freiem Kopf in seinem eigenen Zimmer. Er ist frei, die Luken sind offen, auf der Plattform warten Ned und Conseil; auch sie wissen nichts. Das Meer ist leer. Den ganzen Tag taucht der Nautilus öfter als sonst auf, der Lieutenant spricht wieder seinen gewohnten Satz. Gegen zwei Uhr tritt Nemo in den Salon. Er grüßt kaum. Seine Augen sind gerötet und nicht vom Schlaf erquickt, seine Züge zeigen tiefe Traurigkeit. Er nimmt ein Buch und legt es gleich wieder hin, befragt seine Instrumente, ohne Notizen zu machen. Endlich fragt er: „Sind Sie Arzt, Herr Arronax?“",
+  "sternzeit": null,
+  "schritte": [
+   {
+    "mechanik": "sortieren-b",
+    "aufgabe": "Was bemerkt Arronax wo? Lege jede Beobachtung zu ihrem Ort.",
+    "tafeln": [
+     {
+      "id": "morgen",
+      "name": "Am Morgen"
+     },
+     {
+      "id": "salon",
+      "name": "Nemo im Salon"
+     },
+     {
+      "id": "kranker",
+      "name": "Beim Kranken"
+     }
+    ],
+    "karten": [
+     {
+      "text": "Er erwacht in seinem eigenen Zimmer",
+      "passt": [
+       {
+        "tafel": "morgen",
+        "art": "stuetzt"
+       }
+      ]
+     },
+     {
+      "text": "Die Luken sind wieder offen",
+      "passt": [
+       {
+        "tafel": "morgen",
+        "art": "stuetzt"
+       }
+      ]
+     },
+     {
+      "text": "Der Lieutenant spricht wieder den gewohnten Satz",
+      "passt": [
+       {
+        "tafel": "morgen",
+        "art": "stuetzt"
+       }
+      ]
+     },
+     {
+      "text": "Gerötete Augen, nicht vom Schlaf erquickt",
+      "passt": [
+       {
+        "tafel": "salon",
+        "art": "stuetzt"
+       }
+      ]
+     },
+     {
+      "text": "Nimmt ein Buch und legt es gleich wieder hin",
+      "passt": [
+       {
+        "tafel": "salon",
+        "art": "stuetzt"
+       }
+      ]
+     },
+     {
+      "text": "Befragt die Instrumente, ohne Notizen zu machen",
+      "passt": [
+       {
+        "tafel": "salon",
+        "art": "stuetzt"
+       }
+      ]
+     },
+     {
+      "text": "Ein Mann von etwa vierzig Jahren, energische Züge",
+      "passt": [
+       {
+        "tafel": "kranker",
+        "art": "stuetzt"
+       }
+      ]
+     },
+     {
+      "text": "Er versteht kein Französisch",
+      "passt": [
+       {
+        "tafel": "kranker",
+        "art": "stuetzt"
+       }
+      ]
+     }
+    ],
+    "minZuege": 8,
+    "zuglimitPuffer": 2,
+    "tipps": [
+     "† Morgen: Zimmer, Luken, Satz. Salon: Augen, Buch, Instrumente. Kranker: Alter und Sprache."
+    ],
+    "notiz": "Der 19. Januar (Kap. 24): Am Morgen erwacht Arronax in seinem eigenen Zimmer; die am Abend geschlossenen Luken sind offen. Der Lieutenant spricht auf der Plattform wieder den gewohnten Satz. Gegen zwei Uhr kommt Nemo in den Salon: Seine geröteten Augen sind nicht vom Schlaf erquickt; er nimmt ein Buch und legt es gleich wieder hin, befragt seine Instrumente, ohne wie gewöhnlich Notizen zu machen. Der Kranke ist ein Mann von etwa vierzig Jahren mit energischen Zügen. Nemo sagt: „Dieser Mann versteht nicht Französisch.“"
+   }
+  ],
+  "aufloesung": "Arronax ist Doktor und hat einige Jahre in Spitälern gearbeitet, bevor er ans Museum kam. Nemo führt ihn in eine Kabine neben dem Raum der Matrosen. Dort liegt ein Mann von etwa vierzig Jahren, schwer am Kopf verwundet. Er lässt sich ohne einen Klagelaut untersuchen. „Woher kommt die Verwundung?“ – „Was liegt daran? Ein Stoß des Nautilus hat einen Hebel der Maschine zerbrochen, und der hat den Mann getroffen.“ Arronax verbindet ihn. „Binnen zwei Stunden wird der Mann sterben.“ – „Ist er nicht zu retten?“ – „Nein.“ Nemos Hand zuckt, und einige Tränen rinnen aus seinen Augen. Am nächsten Morgen lädt Nemo die drei zu einem Ausflug unter dem Meer ein. Vom Kranken ist nicht die Rede.",
+  "belohnung": {
+   "ep": 120,
+   "perlen": 12,
+   "hinweis": "† Platzhalter"
+  },
+  "logbuch": {
+   "titel": "Arronax als Arzt",
+   "text": "Arronax ist Doktor der Medizin und hat einige Jahre praktiziert, bevor er am Pariser Museum angestellt wurde."
+  },
+  "datei": "k06_l05.json"
+ },
+ {
+  "id": "k06_l06",
+  "kapitel": 6,
+  "kapitelTitel": "Das Korallenreich",
+  "level": 6,
+  "titel": "Der Korallenfriedhof",
+  "buch": "Bd. 1, Kap. 24 (zweiter Teil)",
+  "bild": "bilder/kap06/k06_06_der-korallenfriedhof.svg",
+  "szene": "Um acht Uhr stehen sie in Taucheranzügen auf festem Grund, zehn Meter tief: Nemo, zwölf Männer der Besatzung, Arronax, Conseil und diesmal auch Ned. Ein sanfter Abhang führt auf unebenen Grund, fünfzehn Klafter tief. Kein Sand, keine Wiesen, kein Wald: Es ist das Korallenreich. Korallen sind Tiere, Kolonien kleiner Polypen in einem steinigen Gehäuse. Am Weg wachsen Gebüsche mit weißen Sternblumen, alle von oben nach unten. Nähert sich Arronax' Hand, ziehen sich die Blüten in ihre roten Gehäuse zurück. Durch eine dunkle Galerie geht es hinab, hundert Meter tief, dann nach zwei Stunden bis dreihundert Meter: ein Wald aus versteinerten Bäumen. Hier hält Nemo an. Vier seiner Männer tragen einen länglichen Gegenstand auf den Schultern.",
+  "sternzeit": null,
+  "schritte": [
+   {
+    "mechanik": "kurs",
+    "aufgabe": "Der Weg in die Tiefe: Ziehe den Weg der Taucher vom Nautilus durch alle Wegpunkte bis zur Lichtung.",
+    "breite": 6,
+    "hoehe": 10,
+    "wegpunkte": [
+     {
+      "x": 2,
+      "y": 0,
+      "name": "Nautilus auf festem Grund (10 m)"
+     },
+     {
+      "x": 4,
+      "y": 2,
+      "name": "Fuß des sanften Abhangs (15 Klafter)"
+     },
+     {
+      "x": 1,
+      "y": 4,
+      "name": "An der Korallenbank entlang"
+     },
+     {
+      "x": 3,
+      "y": 7,
+      "name": "Durch die dunkle Galerie (100 m)"
+     },
+     {
+      "x": 2,
+      "y": 9,
+      "name": "Lichtung mit dem Korallenkreuz (300 m)"
+     }
+    ],
+    "sperren": [
+     {
+      "x": 3,
+      "y": 1,
+      "kurz": "✳",
+      "name": "Korallengebüsch"
+     },
+     {
+      "x": 3,
+      "y": 2,
+      "kurz": "✳",
+      "name": "Korallengebüsch"
+     },
+     {
+      "x": 2,
+      "y": 3,
+      "kurz": "✳",
+      "name": "Korallengebüsch"
+     },
+     {
+      "x": 4,
+      "y": 4,
+      "kurz": "✳",
+      "name": "Korallengebüsch"
+     },
+     {
+      "x": 0,
+      "y": 6,
+      "kurz": "✳",
+      "name": "Korallengebüsch"
+     },
+     {
+      "x": 1,
+      "y": 6,
+      "kurz": "✳",
+      "name": "Korallengebüsch"
+     },
+     {
+      "x": 2,
+      "y": 6,
+      "kurz": "✳",
+      "name": "Korallengebüsch"
+     },
+     {
+      "x": 4,
+      "y": 6,
+      "kurz": "✳",
+      "name": "Korallengebüsch"
+     },
+     {
+      "x": 5,
+      "y": 7,
+      "kurz": "✳",
+      "name": "Korallengebüsch"
+     },
+     {
+      "x": 1,
+      "y": 8,
+      "kurz": "✳",
+      "name": "Korallengebüsch"
+     },
+     {
+      "x": 4,
+      "y": 9,
+      "kurz": "✳",
+      "name": "Korallengebüsch"
+     },
+     {
+      "x": 2,
+      "y": 7,
+      "kurz": "▒",
+      "name": "Felswand der Galerie"
+     },
+     {
+      "x": 4,
+      "y": 7,
+      "kurz": "▒",
+      "name": "Felswand der Galerie"
+     },
+     {
+      "x": 4,
+      "y": 8,
+      "kurz": "▒",
+      "name": "Felswand der Galerie"
+     }
+    ],
+    "zuglimitPuffer": 4,
+    "rasterHinweis": "† Raster vereinfacht, oben flach, unten tief; das Buch nennt nur die Folge der Wegstücke.",
+    "tipps": [
+     "† Erst rechts den Abhang hinunter, dann links zur Korallenbank, dann in die Galerie und hinab zur Lichtung."
+    ],
+    "minZuege": 17,
+    "notiz": "Der Weg (Kap. 24): Sie verlassen den Nautilus, der in zehn Metern Tiefe auf festem Grund liegt. Ein sanfter Abhang endet an unebenem Grund, fünfzehn Klafter tief. Sie gehen an einer Korallenbank entlang, die sich gerade bildet. Dann führt Nemo sie durch eine dunkle Galerie hundert Meter tief hinab. Nach zwei Stunden erreichen sie dreihundert Meter Tiefe, einen Wald aus versteinerten Bäumen mit einer Lichtung; in ihrer Mitte steht ein Kreuz aus Korallen."
+   }
+  ],
+  "aufloesung": "Die Lichtung hat leichte, mit Kalk überzogene Erhöhungen in regelmäßiger Ordnung, wie von Menschenhand. In der Mitte steht auf rohen Steinblöcken ein Kreuz aus Korallen. Einer der Männer gräbt ein Loch. Jetzt begreift Arronax: Die Lichtung ist ein Friedhof, der längliche Gegenstand der Tote, in weißen Byssus gehüllt. Nemo und seine Männer knien nieder wie Betende; die drei Gäste neigen sich in Ehrfurcht. Wieder an Bord fragt Arronax: „Und nun ruht er bei seinen Genossen auf dem Korallenfriedhof?“ – „Ja, vergessen von der Welt, außer von uns! Wir graben das Grab, und die Polypen bestatten unsere Toten für ewig!“ Nemo verbirgt sein Gesicht in den Händen. „Dort ruhen sie friedlich, unangefochten von den Haifischen.“ – „Ja“, sagt Nemo ernst, „von den Haifischen und den Menschen!“ *Ende des ersten Bandes.*",
+  "belohnung": {
+   "ep": 200,
+   "perlen": 20,
+   "hinweis": "† Platzhalter",
+   "titel": "Leser des ersten Bandes"
+  },
+  "logbuch": {
+   "titel": "Korallen",
+   "text": "Kolonien kleiner Polypen in einem zerbrechlichen, steinigen Gehäuse; alle stammen durch Sprossen von einem Erzeuger ab, leben getrennt und doch gemeinsam. Lange zählte man sie zu den Mineralien oder Pflanzen; erst 1694 wies ihnen Peyssonnel (im Buch „Prysonnet“) ihren Platz im Tierreich zu."
+  },
+  "datei": "k06_l06.json"
  }
 ];

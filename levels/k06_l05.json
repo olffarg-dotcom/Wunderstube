@@ -1,0 +1,121 @@
+{
+ "id": "k06_l05",
+ "kapitel": 6,
+ "kapitelTitel": "Das Korallenreich",
+ "level": 5,
+ "titel": "Sind Sie Arzt?",
+ "buch": "Bd. 1, Kap. 24 (erster Teil)",
+ "bild": "bilder/kap06/k06_05_sind-sie-arzt.svg",
+ "szene": "Am Morgen erwacht Arronax mit freiem Kopf in seinem eigenen Zimmer. Er ist frei, die Luken sind offen, auf der Plattform warten Ned und Conseil; auch sie wissen nichts. Das Meer ist leer. Den ganzen Tag taucht der Nautilus öfter als sonst auf, der Lieutenant spricht wieder seinen gewohnten Satz. Gegen zwei Uhr tritt Nemo in den Salon. Er grüßt kaum. Seine Augen sind gerötet und nicht vom Schlaf erquickt, seine Züge zeigen tiefe Traurigkeit. Er nimmt ein Buch und legt es gleich wieder hin, befragt seine Instrumente, ohne Notizen zu machen. Endlich fragt er: „Sind Sie Arzt, Herr Arronax?“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Was bemerkt Arronax wo? Lege jede Beobachtung zu ihrem Ort.",
+   "tafeln": [
+    {
+     "id": "morgen",
+     "name": "Am Morgen"
+    },
+    {
+     "id": "salon",
+     "name": "Nemo im Salon"
+    },
+    {
+     "id": "kranker",
+     "name": "Beim Kranken"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Er erwacht in seinem eigenen Zimmer",
+     "passt": [
+      {
+       "tafel": "morgen",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Die Luken sind wieder offen",
+     "passt": [
+      {
+       "tafel": "morgen",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Der Lieutenant spricht wieder den gewohnten Satz",
+     "passt": [
+      {
+       "tafel": "morgen",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Gerötete Augen, nicht vom Schlaf erquickt",
+     "passt": [
+      {
+       "tafel": "salon",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Nimmt ein Buch und legt es gleich wieder hin",
+     "passt": [
+      {
+       "tafel": "salon",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Befragt die Instrumente, ohne Notizen zu machen",
+     "passt": [
+      {
+       "tafel": "salon",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Ein Mann von etwa vierzig Jahren, energische Züge",
+     "passt": [
+      {
+       "tafel": "kranker",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Er versteht kein Französisch",
+     "passt": [
+      {
+       "tafel": "kranker",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 8,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Morgen: Zimmer, Luken, Satz. Salon: Augen, Buch, Instrumente. Kranker: Alter und Sprache."
+   ],
+   "notiz": "Der 19. Januar (Kap. 24): Am Morgen erwacht Arronax in seinem eigenen Zimmer; die am Abend geschlossenen Luken sind offen. Der Lieutenant spricht auf der Plattform wieder den gewohnten Satz. Gegen zwei Uhr kommt Nemo in den Salon: Seine geröteten Augen sind nicht vom Schlaf erquickt; er nimmt ein Buch und legt es gleich wieder hin, befragt seine Instrumente, ohne wie gewöhnlich Notizen zu machen. Der Kranke ist ein Mann von etwa vierzig Jahren mit energischen Zügen. Nemo sagt: „Dieser Mann versteht nicht Französisch.“"
+  }
+ ],
+ "aufloesung": "Arronax ist Doktor und hat einige Jahre in Spitälern gearbeitet, bevor er ans Museum kam. Nemo führt ihn in eine Kabine neben dem Raum der Matrosen. Dort liegt ein Mann von etwa vierzig Jahren, schwer am Kopf verwundet. Er lässt sich ohne einen Klagelaut untersuchen. „Woher kommt die Verwundung?“ – „Was liegt daran? Ein Stoß des Nautilus hat einen Hebel der Maschine zerbrochen, und der hat den Mann getroffen.“ Arronax verbindet ihn. „Binnen zwei Stunden wird der Mann sterben.“ – „Ist er nicht zu retten?“ – „Nein.“ Nemos Hand zuckt, und einige Tränen rinnen aus seinen Augen. Am nächsten Morgen lädt Nemo die drei zu einem Ausflug unter dem Meer ein. Vom Kranken ist nicht die Rede.",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 12,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Arronax als Arzt",
+  "text": "Arronax ist Doktor der Medizin und hat einige Jahre praktiziert, bevor er am Pariser Museum angestellt wurde."
+ }
+}

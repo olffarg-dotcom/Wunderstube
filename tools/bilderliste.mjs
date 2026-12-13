@@ -72,6 +72,8 @@ export function bilderliste(args = []) {
   let lokalDatei = null; const ordner = [];
   for (let i = 0; i < args.length; i++) args[i] === '--lokal' ? (lokalDatei = args[++i]) : ordner.push(args[i]);
   if (!ordner.length) ordner.push(join(root, '..', '..', 'knowledge', 'claude'), join(root, '..', '..', 'entwuerfe'));
+  // Repo-Klon außerhalb des Projektordners: dann die festen Projektpfade versuchen.
+  if (!args.length && !dokumente(ordner).length) ordner.splice(0, 2, '/mnt/project-files/knowledge/claude', '/mnt/project-files/entwuerfe');
   const dateien = dokumente(ordner);
   if (!dateien.length) { console.log('Bilderliste: keine Prompt-Dokumente gefunden in ' + ordner.join(', ') + ' – js/bilderliste.js bleibt unverändert.'); return null; }
 
