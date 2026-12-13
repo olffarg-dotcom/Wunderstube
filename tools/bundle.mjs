@@ -11,3 +11,6 @@ writeFileSync(join(root, 'js', 'levels.js'),
   '// AUTOMATISCH ERZEUGT aus levels/*.json – nicht von Hand ändern (node tools/bundle.mjs)\nwindow.LEVELS = ' +
   JSON.stringify(levels, null, 1) + ';\n');
 console.log(levels.length + ' Level gebündelt: ' + levels.map(l => l.id).join(', '));
+// Danach die Bilderliste für bilder.html auffrischen (liest bildprompts-*.md aus dem Projektordner, falls vorhanden).
+const { bilderliste } = await import('./bilderliste.mjs');
+bilderliste();
