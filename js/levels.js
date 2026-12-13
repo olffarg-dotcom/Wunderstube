@@ -3147,5 +3147,797 @@ window.LEVELS = [
    "text": "Conseil zählt Lampreten, Rochen, Haie und Störe dazu. Sachinfo†: Heute gelten Haie und Rochen als Knorpelfische; Neunaugen (Lampreten) gehören zu den kieferlosen Rundmäulern, und der Stör ist ein Knochenfisch mit weitgehend knorpeligem Skelett."
   },
   "datei": "k03_l08.json"
+ },
+ {
+  "id": "k04_l01",
+  "kapitel": 4,
+  "kapitelTitel": "Spaziergang unter Wasser",
+  "level": 1,
+  "titel": "„Nautron respoc lorni virch“",
+  "buch": "Bd. 1, Kap. 15 (erster Teil)",
+  "bild": "bilder/kap04/k04_01_nautron-respoc.svg",
+  "szene": "Am 9. November erwacht Arronax erst nach zwölf Stunden Schlaf. Er zieht seine Kleider aus Byssus an, den glänzenden, seidenartigen Fasern, mit denen sich eine Muschel des Mittelmeers an die Felsen heftet. Der Salon ist leer. Kapitän Nemo lässt sich nicht sehen, den ganzen Tag nicht, auch nicht am nächsten. Die Fensterläden bleiben geschlossen. Ist der seltsame Mann krank? Will er seine Absicht ändern? Doch es fehlt den dreien an nichts, und Nemo hält sich an ihren Vertrag. Am 10. November beginnt Arronax sein Tagebuch, auf Papier aus Seegras. Am 11. November verrät ihm frische Luft, dass der Nautilus aufgetaucht ist. Um sechs Uhr steigt er auf die Plattform. Die Sonne zerstreut den Nebel, das Meer gerät in Flammen wie ein Lauffeuer. Da kommt jemand die Treppe herauf: nicht Nemo, sondern sein Lieutenant. Er sucht mit dem Fernrohr den Horizont ab, tritt an die Luke und spricht einen Satz, den Arronax sich Silbe für Silbe merkt. Jeden Morgen derselbe Mann, derselbe Satz.",
+  "sternzeit": null,
+  "schritte": [
+   {
+    "mechanik": "abfolge",
+    "aufgabe": "Jeden Morgen spricht der Lieutenant denselben Satz. Merke ihn dir Silbe für Silbe wie Arronax.",
+    "wort": "Wörter",
+    "bewegungen": [
+     "Nautron",
+     "respoc",
+     "lorni",
+     "virch"
+    ],
+    "runden": [
+     2,
+     3,
+     4
+    ],
+    "anzeigeMs": 1200,
+    "tipps": [
+     "† Der Satz lautet: Nautron respoc lorni virch."
+    ],
+    "notiz": "Arronax’ Tage (Kap. 15): Am 9. November erwacht er spät; der Salon ist leer, Nemo erscheint den ganzen Tag nicht. Am 10. November beginnt er sein Tagebuch auf Papier aus Seegras. Am 11. November steigt er zum ersten Mal morgens auf die Plattform; der Lieutenant spricht den Satz „Nautron respoc lorni virch“. Fünf Tage geht es so. Am 16. November findet er einen Brief auf seinem Tisch. Am 17. November liegt der Nautilus still, und Nemo erwartet ihn im Salon."
+   },
+   {
+    "mechanik": "sortieren-c",
+    "aufgabe": "Arronax’ Tagebuch: Lege jedes Ereignis auf seinen Tag.",
+    "plaetze": [
+     {
+      "id": "d9",
+      "label": "9. Nov."
+     },
+     {
+      "id": "d10",
+      "label": "10. Nov."
+     },
+     {
+      "id": "d11",
+      "label": "11. Nov."
+     },
+     {
+      "id": "d16",
+      "label": "16. Nov."
+     },
+     {
+      "id": "d17",
+      "label": "17. Nov."
+     }
+    ],
+    "karten": [
+     {
+      "id": "a",
+      "platz": "d9",
+      "text": "Der Salon ist leer, Nemo erscheint nicht."
+     },
+     {
+      "id": "b",
+      "platz": "d10",
+      "text": "Arronax beginnt sein Tagebuch auf Seegraspapier."
+     },
+     {
+      "id": "c",
+      "platz": "d11",
+      "text": "Der Lieutenant spricht zum ersten Mal seinen Satz."
+     },
+     {
+      "id": "d",
+      "platz": "d16",
+      "text": "Ein Brief liegt auf Arronax’ Tisch."
+     },
+     {
+      "id": "e",
+      "platz": "d17",
+      "text": "Der Nautilus liegt still, Nemo wartet im Salon."
+     }
+    ],
+    "minZuege": 5,
+    "zuglimitPuffer": 2,
+    "tipps": [
+     "† Der Brief kommt am Abend vor dem Ausflug, das Tagebuch beginnt am zweiten Tag."
+    ]
+   }
+  ],
+  "aufloesung": "Was der Satz bedeutet, kann Arronax nicht sagen. Fünf Tage vergehen so. Am 16. November findet er auf seinem Tisch ein Billett, in freier, klarer, etwas gotischer Schrift, die an deutsche Schrift erinnert: „Der Kapitän Nemo ladet den Herrn Professor Arronax zu einer Jagdpartie ein, welche morgen früh in den Wäldern der Insel Crespo stattfinden soll.“ Seine Gefährten seien willkommen. „Eine Jagd!“, ruft Ned. „Da wird der Sonderling doch an Land gehen?“ Ned hofft auf frisches Wildbret, und auf festem Boden, meint er, werde man schon wissen, was zu tun sei.",
+  "belohnung": {
+   "ep": 100,
+   "perlen": 10,
+   "hinweis": "† Platzhalter"
+  },
+  "logbuch": {
+   "titel": "Byssus",
+   "text": "Die glänzenden, seidenartigen Fasern, mit denen sich eine im Mittelmeer häufige Muschel an die Felsen heftet. Früher machte man daraus Stoffe, Strümpfe und Handschuhe. Sachinfo†: Die Muschel ist die Edle Steckmuschel; aus ihren Fäden wurde die „Muschelseide“ gewebt."
+  },
+  "datei": "k04_l01.json"
+ },
+ {
+  "id": "k04_l02",
+  "kapitel": 4,
+  "kapitelTitel": "Spaziergang unter Wasser",
+  "level": 2,
+  "titel": "Eine briefliche Einladung",
+  "buch": "Bd. 1, Kap. 15 (zweiter Teil)",
+  "bild": "bilder/kap04/k04_02_eine-briefliche-einladung.svg",
+  "szene": "Auf der Karte findet Arronax die Insel Crespo: ein Felsen mitten im nördlichen Stillen Ozean, 1801 von Kapitän Crespo entdeckt, auf alten spanischen Karten „Rocca de la Plata“, Silberfelsen. „Wenn Nemo an Land geht, wählt er wenigstens gänzlich verlassene Inseln.“ Am 17. November liegt der Nautilus völlig still. Nemo erwartet ihn im Salon und erwähnt seine achttägige Abwesenheit mit keinem Wort. Wie kann ein Mann, der mit der Erde gebrochen hat, Wälder auf einer Insel besitzen? „Meine Wälder brauchen weder Licht noch Wärme der Sonne. Es hausen dort weder Löwen noch Tiger noch sonst ein vierfüßiges Tier. Ich allein kenne sie. Es sind keine Landforsten, sondern unterseeische.“ Zu Fuß, sagt Nemo, und sogar trockenen Fußes. Arronax hält ihn für verrückt. Beim Frühstück erklärt Nemo: Der Taucher im Skaphander ist an die Pumpe gebunden, der Schlauch ist eine Kette. Arronax bringt Einwand auf Einwand vor: Die Luft verbraucht sich, ab fünfzehn Prozent Sauerstoff wird sie unbrauchbar. Auf dem Meeresgrund ist der Druck gewaltig. Und wie soll man in der Tiefe etwas sehen?",
+  "sternzeit": null,
+  "schritte": [
+   {
+    "mechanik": "sortieren-b",
+    "aufgabe": "Streiche Arronax’ Einwände: Lege jede Antwort Nemos auf den Einwand, den sie widerlegt.",
+    "tafeln": [
+     {
+      "id": "pumpe",
+      "name": "An die Pumpe gefesselt"
+     },
+     {
+      "id": "luft",
+      "name": "Die Luft verbraucht sich"
+     },
+     {
+      "id": "druck",
+      "name": "Der Druck auf dem Meeresgrund"
+     },
+     {
+      "id": "licht",
+      "name": "Dunkel in der Tiefe"
+     }
+    ],
+    "karten": [
+     {
+      "text": "Ein Behälter aus dickem Blech, mit Tragriemen wie ein Tornister auf dem Rücken",
+      "passt": [
+       {
+        "tafel": "pumpe",
+        "art": "widerlegt"
+       }
+      ]
+     },
+     {
+      "text": "Luft unter fünfzig Atmosphären, mit den Pumpen noch stärker gepresst: reicht neun bis zehn Stunden",
+      "passt": [
+       {
+        "tafel": "luft",
+        "art": "widerlegt"
+       }
+      ]
+     },
+     {
+      "text": "Der Kopf steckt in einer Hohlkugel aus Kupfer, darin enden die Röhren",
+      "passt": [
+       {
+        "tafel": "druck",
+        "art": "widerlegt"
+       }
+      ]
+     },
+     {
+      "text": "Rühmkorff-Apparat am Gürtel: eine Bunsen-Säule mit Sodium",
+      "passt": [
+       {
+        "tafel": "licht",
+        "art": "widerlegt"
+       }
+      ]
+     },
+     {
+      "text": "Eine gläserne Serpentine mit einem Rest Kohlensäure leuchtet weißlich",
+      "passt": [
+       {
+        "tafel": "licht",
+        "art": "widerlegt"
+       }
+      ]
+     }
+    ],
+    "minZuege": 5,
+    "zuglimitPuffer": 2,
+    "tipps": [
+     "† Tornister: frei von der Pumpe. Stark gepresste Luft: reicht lange. Kupferkugel: gegen den Druck. Lampe und Serpentine: Licht."
+    ],
+    "notiz": "Nemos Antworten (Kap. 15): Der Apparat Rouquayrol-Denayrouze ist ein Behälter aus dickem Blech, mit Tragriemen wie ein Tornister auf dem Rücken – kein Schlauch zur Pumpe. Darin ist die Luft unter fünfzig Atmosphären gepresst; mit den Pumpen des Nautilus presst Nemo sie noch stärker, sodass sie neun bis zehn Stunden reicht. Wegen des großen Drucks auf dem Meeresgrund steckt der Kopf in einer Hohlkugel aus Kupfer, in der die Atemröhren enden. Licht gibt der Rühmkorff-Apparat am Gürtel: eine Bunsen-Säule mit Sodium; ihre Elektrizität bringt eine gläserne Serpentine mit einem Rest Kohlensäure zum weißlichen Leuchten."
+   }
+  ],
+  "aufloesung": "„Auf alle meine Einwendungen haben Sie so überwältigende Antworten, dass ich nicht mehr zu zweifeln wage.“ Bleibt die Büchse: Es ist eine Windbüchse, erklärt Nemo, denn Pulver kann er an Bord nicht herstellen; statt Pulver treibt Pressluft aus den Pumpen. Arronax streitet nicht weiter. „Wo Sie hingehen, gehe ich mit!“ Nemo führt ihn nach hinten. Im Vorbeigehen ruft Arronax Ned und Conseil aus ihrer Kabine. Neben dem Maschinenzimmer liegt eine kleine Zelle, in der sie die Kleidung für den Spaziergang anlegen sollen.",
+  "belohnung": {
+   "ep": 100,
+   "perlen": 10,
+   "hinweis": "† Platzhalter"
+  },
+  "logbuch": {
+   "titel": "Apparat Rouquayrol-Denayrouze",
+   "text": "Nach dem Buch von zwei Franzosen ersonnen, von Nemo verbessert: ein Luftbehälter auf dem Rücken statt eines Schlauchs zur Pumpe. Sachinfo†: Benoît Rouquayrol und Auguste Denayrouze stellten 1864 ein Tauchgerät mit Druckluftbehälter und Atemregler vor, einen frühen Vorläufer heutiger Atemregler."
+  },
+  "datei": "k04_l02.json"
+ },
+ {
+  "id": "k04_l03",
+  "kapitel": 4,
+  "kapitelTitel": "Spaziergang unter Wasser",
+  "level": 3,
+  "titel": "Die Taucherkammer",
+  "buch": "Bd. 1, Kap. 16 (erster Teil)",
+  "bild": "bilder/kap04/k04_03_die-taucherkammer.svg",
+  "szene": "Die Zelle ist Arsenal und Kleiderkammer des Nautilus. Ein Dutzend Taucheranzüge hängt an der Wand. Ned zeigt offenen Widerwillen: Unterseeische Wälder, kein frisches Fleisch! Er wird einen solchen Anzug niemals anziehen, es sei denn mit Gewalt. „Man wird Sie nicht nötigen, Meister Ned“, sagt Nemo. Conseil dagegen ist überall dabei, wo sein Herr hingeht. Zwei Männer der Besatzung helfen beim Anziehen: Hose und Weste aus Kautschuk, die großen Druck aushalten, die Füße in dichten Schuhen mit schweren Bleisohlen, auf der Brust Kupferplättchen als Panzer, an den Ärmeln geschmeidige Handschuhe. Nemo, ein Gefährte von herkulischer Gestalt, Conseil und Arronax sind bald fertig. Der Nautilus liegt in sechs Metern Tiefe fest. „Aber wie gelangen wir hinaus?“ – „Sie werden es gleich sehen.“ Nun fehlt nur noch die kupferne Kugel für den Kopf. Ned wünscht ihnen ironisch „Glück zur Jagd“.",
+  "sternzeit": null,
+  "schritte": [
+   {
+    "mechanik": "sortieren-c",
+    "aufgabe": "Wie kommt man hinaus? Ordne die Schritte vom Anziehen bis zum Meeresgrund. Eine Karte gehört erst zum Rückweg.",
+    "plaetze": [
+     {
+      "id": "g1",
+      "label": "1."
+     },
+     {
+      "id": "g2",
+      "label": "2."
+     },
+     {
+      "id": "g3",
+      "label": "3."
+     },
+     {
+      "id": "g4",
+      "label": "4."
+     },
+     {
+      "id": "g5",
+      "label": "5."
+     },
+     {
+      "id": "g6",
+      "label": "Draußen"
+     }
+    ],
+    "karten": [
+     {
+      "id": "k1",
+      "platz": "g1",
+      "text": "Anzug aus Kautschuk mit Bleisohlen anziehen"
+     },
+     {
+      "id": "k2",
+      "platz": "g2",
+      "text": "Kopf in die Kugel, Helm auf das kupferne Halsband geschraubt"
+     },
+     {
+      "id": "k3",
+      "platz": "g3",
+      "text": "Der Apparat Rouquayrol arbeitet, Arronax atmet leicht"
+     },
+     {
+      "id": "k4",
+      "platz": "g4",
+      "text": "In eine kleine Kammer geschoben, die Tür schließt sich, tiefes Dunkel"
+     },
+     {
+      "id": "k5",
+      "platz": "g5",
+      "text": "Zischen: Wasser strömt ein, Kälte steigt von den Füßen zur Brust"
+     },
+     {
+      "id": "k6",
+      "platz": "g6",
+      "text": "Eine Tür in der Seitenwand öffnet sich: Meeresgrund unter den Füßen"
+     },
+     {
+      "id": "s1",
+      "platz": null,
+      "text": "Pumpen leeren die Kammer, das Wasser sinkt"
+     }
+    ],
+    "minZuege": 6,
+    "zuglimitPuffer": 2,
+    "tipps": [
+     "† Erst muss die Kammer voll Wasser sein, bevor sich die äußere Tür öffnen kann."
+    ],
+    "notiz": "So steigen sie aus (Kap. 16): Anzug aus Kautschuk mit Bleisohlen anziehen. Kopf in die Kugel; der Helm wird auf das kupferne Halsband geschraubt. Sofort arbeitet der Apparat Rouquayrol, und Arronax atmet leicht. Man schiebt sie in eine kleine Kammer; eine Tür schließt sich über ihnen, tiefes Dunkel. Ein Zischen: Wasser strömt ein, Kälte steigt von den Füßen zur Brust. Dann öffnet sich eine zweite Tür in der Seitenwand, und sie stehen auf dem Meeresgrund. (Erst beim Rückweg leeren Pumpen die Kammer.)"
+   }
+  ],
+  "aufloesung": "Dämmerlicht umgibt sie, unter den Füßen ist feiner Sand. Die Schwere der Kleidung spürt Arronax nicht mehr: Im Wasser verliert jeder Körper so viel Gewicht, wie das Wasser wiegt, das er verdrängt, das Gesetz des Archimedes. In der Kugel schlottert sein Kopf wie ein Mandelkern in der Schale. Dreißig Fuß tief ist es hell wie am Tag, auf hundert Meter erkennt er alles deutlich, dahinter verliert sich das Blau im Dunkel. Hinter ihm fällt das Wasser wie ein Vorhang zusammen und verwischt seine Fußstapfen. Der Nautilus bleibt wie eine lange Klippe zurück.",
+  "belohnung": {
+   "ep": 100,
+   "perlen": 10,
+   "hinweis": "† Platzhalter"
+  },
+  "logbuch": {
+   "titel": "Gesetz des Archimedes",
+   "text": "Im Wasser verliert ein Körper so viel Gewicht, wie das von ihm verdrängte Wasser wiegt; deshalb spürt Arronax die schwere Ausrüstung nicht mehr. Sachinfo†: Diese Kraft heißt Auftrieb."
+  },
+  "datei": "k04_l03.json"
+ },
+ {
+  "id": "k04_l04",
+  "kapitel": 4,
+  "kapitelTitel": "Spaziergang unter Wasser",
+  "level": 4,
+  "titel": "Spaziergang im Freien",
+  "buch": "Bd. 1, Kap. 16 (zweiter Teil)",
+  "bild": "bilder/kap04/k04_04_spaziergang-im-freien.svg",
+  "szene": "Nemo schreitet voran, sein Gefährte folgt einige Schritte hinter Arronax und Conseil. Eine Viertelstunde gehen sie über feinen, heißen Sand, bestreut mit Muschelstaub. Dann tauchen Felsen auf, wie mit einem Teppich aus Pflanzentieren bedeckt. Es ist zehn Uhr vormittags. Die Sonnenstrahlen fallen schräg auf das Meer und brechen sich wie in einem Prisma: Blumen, Felsen, Muscheln und Polypen tragen am Rand die Farben des Regenbogens, eine kaleidoskopartige Mischung, grüngelb, orange, violett, indigo, hellblau. Korallen, pilzförmige Fongiten, Anemonen, Seesterne bedecken den Boden; über ihren Köpfen treiben Physalien mit ultramarinblauen Fäden und Medusen mit opal- und rosenfarbenen Schirmen. Dann folgt klebriger Schlamm aus Muscheln, danach eine Wiese aus Algen, so dicht wie gewebte Teppiche. Gegen Mittag erlischt das Farbenspiel; die Sonne steht senkrecht. Jeder Schritt hallt laut wider, denn das Wasser leitet den Schall viermal so schnell wie die Luft. Dann senkt sich der Boden steil.",
+  "sternzeit": null,
+  "schritte": [
+   {
+    "mechanik": "abfolge",
+    "aufgabe": "Um zehn Uhr bricht sich das Licht wie in einem Prisma. Merke dir die Farben in ihrer Reihenfolge.",
+    "wort": "Farben",
+    "bewegungen": [
+     "grüngelb",
+     "orange",
+     "violett",
+     "indigo",
+     "hellblau"
+    ],
+    "runden": [
+     3,
+     4,
+     5
+    ],
+    "anzeigeMs": 1100,
+    "tipps": [
+     "† grüngelb, orange, violett, indigo, hellblau."
+    ],
+    "notiz": "Um zehn Uhr bricht sich das Licht wie in einem Prisma (Kap. 16); die Ränder leuchten in den Farben grüngelb, orange, violett, indigo, hellblau. Am Abhang erreichen sie hundert Meter Tiefe. Nach dem Buch kommt je dreißig Fuß, also rund zehn Meter, eine Atmosphäre hinzu."
+   },
+   {
+    "mechanik": "zahlenrad",
+    "ohneZeit": true,
+    "aufgabe": "Der Boden senkt sich steil. Sie erreichen hundert Meter Tiefe.",
+    "frage": "Je zehn Meter Wasser kommt eine Atmosphäre Druck hinzu. Wie viele Atmosphären drücken auf den Anzug?",
+    "vorText": "100 m : 10 m =",
+    "nachText": "Atmosphären",
+    "loesung": 10,
+    "stellen": 2,
+    "tipps": [
+     "Wie oft passen zehn Meter in hundert?"
+    ]
+   }
+  ],
+  "aufloesung": "Zehn Atmosphären drücken auf den Anzug, doch Arronax spürt nur ein wenig Unbehagen in den Fingergelenken. Nach zwei Stunden ist er nicht im mindesten müde. In dreihundert Fuß Tiefe dringt das Sonnenlicht kaum noch herab, ein rötliches Dämmerlicht folgt. Die Lampen müssen noch nicht brennen. Da bleibt Nemo stehen, wartet auf Arronax und zeigt auf einige dunkle Massen, die nicht weit entfernt aus dem Schatten treten. Das ist der Wald der Insel Crespo.",
+  "belohnung": {
+   "ep": 100,
+   "perlen": 10,
+   "hinweis": "† Platzhalter"
+  },
+  "logbuch": {
+   "titel": "Schall unter Wasser",
+   "text": "Nach dem Buch pflanzt sich der Schall im Wasser viermal so schnell fort wie in der Luft. Sachinfo†: In Meerwasser sind es etwa 1500 m in der Sekunde, in Luft etwa 340 m, also gut viermal so schnell."
+  },
+  "datei": "k04_l04.json"
+ },
+ {
+  "id": "k04_l05",
+  "kapitel": 4,
+  "kapitelTitel": "Spaziergang unter Wasser",
+  "level": 5,
+  "titel": "Der unterseeische Wald",
+  "buch": "Bd. 1, Kap. 17 (erster Teil)",
+  "bild": "bilder/kap04/k04_05_der-unterseeische-wald.svg",
+  "szene": "Der Wald besteht aus großen, baumartigen Pflanzen. Keine wächst waagerecht oder rankt: Alle Stängel steigen senkrecht dem Meeresspiegel zu, die dünnsten Bänder stehen aufrecht, als wären sie aus Eisen. Schiebt Arronax sie auseinander, kehren sie sofort in ihre Lage zurück. Die Pflanzen haben keine Wurzeln; sie haften nur in einer dünnen Schicht am Boden und nehmen ihre Nahrung aus dem Wasser. Statt Blättern tragen sie Bänder mit schmalen Farbsäumen, rosa, karmin, grün, olivfarben, falb und braun. Blüten haben viele nicht. „Seltsames Element, wo das Tierreich Blüten treibt, das Pflanzenreich nicht!“ Ein paar Minuten lang verwechselt Arronax unwillkürlich Tierreich und Pflanzenreich, Pflanzentiere und Wasserpflanzen. Fauna und Flora stehen hier dicht nebeneinander. Zwischen den Büschen leben Hecken aus Pflanzentieren, und kleine Fische fliegen wie Kolibris von Zweig zu Zweig. Gegen ein Uhr gibt Nemo das Zeichen zur Rast.",
+  "sternzeit": 40,
+  "schritte": [
+   {
+    "mechanik": "sortieren-a",
+    "aufgabe": "Tier oder Pflanze? Arronax verwechselt sie selbst. Wische jede Karte ins richtige Reich – oder tippe das Fach an.",
+    "tempo": 2,
+    "faecher": [
+     {
+      "id": "tier",
+      "name": "Tierreich",
+      "symbol": "🐚",
+      "richtung": "links"
+     },
+     {
+      "id": "pflanze",
+      "name": "Pflanzenreich",
+      "symbol": "🌿",
+      "richtung": "rechts"
+     }
+    ],
+    "karten": [
+     {
+      "text": "Korallen",
+      "fach": "tier"
+     },
+     {
+      "text": "Fongiten",
+      "fach": "tier"
+     },
+     {
+      "text": "Anemonen",
+      "fach": "tier"
+     },
+     {
+      "text": "Porpiten",
+      "fach": "tier"
+     },
+     {
+      "text": "Seesterne",
+      "fach": "tier"
+     },
+     {
+      "text": "Physalien",
+      "fach": "tier"
+     },
+     {
+      "text": "Medusen",
+      "fach": "tier"
+     },
+     {
+      "text": "Mückenfische",
+      "fach": "tier"
+     },
+     {
+      "text": "Algen",
+      "fach": "pflanze"
+     },
+     {
+      "text": "Fucus",
+      "fach": "pflanze"
+     },
+     {
+      "text": "Bänder mit Farbsaum",
+      "fach": "pflanze"
+     },
+     {
+      "text": "Meergräser",
+      "fach": "pflanze"
+     },
+     {
+      "text": "Schlingpflanzen",
+      "fach": "pflanze"
+     }
+    ],
+    "tipps": [
+     "† Alles, was Polyp, Stern, Qualle oder Fisch ist, gehört zum Tierreich – auch wenn es wie eine Blume aussieht."
+    ],
+    "notiz": "Tierreich und Pflanzenreich (Kap. 16–17): Zu den Pflanzentieren und Tieren gehören Korallen, die pilzförmigen Fongiten, Anemonen, Porpiten, Seesterne, die Physalien mit ihren blauen Fäden, die Medusen mit ihren Schirmen und die Mückenfische, die wie Kolibris von Zweig zu Zweig fliegen. Zum Pflanzenreich gehören die Algen, der riesige Fucus, die Bänder mit Farbsaum statt Blättern, Meergräser und Schlingpflanzen."
+   }
+  ],
+  "aufloesung": "Die vier strecken sich aus. Reden kann man in den Kupferkugeln nicht; Arronax nähert seinen Kopf dem Conseils und sieht dessen Augen vor Vergnügen glänzen. Hunger hat er nach vier Stunden nicht, wohl aber eine unwiderstehliche Lust zu schlafen, wie alle Taucher. Als er erwacht, steht die Sonne schon tief. Wenige Schritte entfernt starrt ihn eine riesige, einen Meter hohe Meeresspinne an. Nemos Gefährte streckt sie mit einem Schlag des Gewehrkolbens nieder. Arronax denkt an gefährlichere Tiere, gegen die ihn der Anzug nicht schützen würde. Doch Nemo setzt den Ausflug fort, tiefer hinab.",
+  "belohnung": {
+   "ep": 110,
+   "perlen": 10,
+   "hinweis": "† Platzhalter"
+  },
+  "logbuch": {
+   "titel": "Pflanzentiere",
+   "text": "Tiere, die wie Pflanzen aussehen und festsitzen, z. B. Korallen und Anemonen; Arronax verwechselt sie im Wald kurz mit Wasserpflanzen. Sachinfo†: Die Algen des Buchs sind keine Landpflanzen; sie haben keine echten Wurzeln, nur Haftorgane."
+  },
+  "datei": "k04_l05.json"
+ },
+ {
+  "id": "k04_l06",
+  "kapitel": 4,
+  "kapitelTitel": "Spaziergang unter Wasser",
+  "level": 6,
+  "titel": "Im Licht der Lampen",
+  "buch": "Bd. 1, Kap. 17 (zweiter Teil)",
+  "bild": "bilder/kap04/k04_06_im-licht-der-lampen.svg",
+  "szene": "Gegen drei Uhr erreichen sie ein enges Tal zwischen steilen Wänden, etwa hundertfünfzig Meter tief, neunzig Meter tiefer, als die Natur bisher den Tauchern erlaubt zu haben schien. Es wird völlig dunkel, auf zehn Schritte ist nichts mehr zu erkennen. Da leuchtet ein weißes Licht auf: Nemo hat seinen Rühmkorff-Apparat eingeschaltet. Sein Gefährte und dann Conseil und Arronax tun es ihm nach; Arronax dreht eine Schraube, und die vier Laternen erhellen das Meer auf fünfundzwanzig Meter im Umkreis. Die Pflanzen werden seltener, die Tiere zahlreicher. Gegen vier Uhr ragt eine Wand aus gewaltigen Granitblöcken mit dunklen Grotten vor ihnen auf, ohne Aufstieg. Hier enden Nemos Besitzungen. Darüber hinaus will er nicht. Der Rückweg beginnt, auf einem anderen, steilen Weg rasch nach oben, doch langsam genug, dass der Druck nicht schadet. Bei zehn Metern Tiefe schwimmen Schwärme kleiner Fische um sie. Dann folgt eine Sandebene, oft nur zwei Meter unter dem Wasserspiegel, wo Arronax ihr Spiegelbild umgekehrt über sich sieht. Danach Seegraswiesen, auf denen man schwer vorankommt.",
+  "sternzeit": null,
+  "schritte": [
+   {
+    "mechanik": "kurs",
+    "aufgabe": "Der Rückweg: Ziehe den Weg von der Granitwand bis zur Leuchte des Nautilus durch alle Wegpunkte. Spitze Blöcke und dichtes Seegras versperren den Weg.",
+    "breite": 7,
+    "hoehe": 12,
+    "wegpunkte": [
+     {
+      "x": 3,
+      "y": 11,
+      "name": "Granitwand"
+     },
+     {
+      "x": 6,
+      "y": 8,
+      "name": "Steiler Weg nach oben"
+     },
+     {
+      "x": 1,
+      "y": 6,
+      "name": "Sandebene, 2 m unter dem Spiegel"
+     },
+     {
+      "x": 5,
+      "y": 3,
+      "name": "Seegraswiese"
+     },
+     {
+      "x": 3,
+      "y": 0,
+      "name": "Leuchte des Nautilus"
+     }
+    ],
+    "sperren": [
+     {
+      "x": 0,
+      "y": 11,
+      "kurz": "G",
+      "name": "Granitwand und Grotten"
+     },
+     {
+      "x": 1,
+      "y": 11,
+      "kurz": "G",
+      "name": "Granitwand und Grotten"
+     },
+     {
+      "x": 2,
+      "y": 11,
+      "kurz": "G",
+      "name": "Granitwand und Grotten"
+     },
+     {
+      "x": 4,
+      "y": 11,
+      "kurz": "G",
+      "name": "Granitwand und Grotten"
+     },
+     {
+      "x": 5,
+      "y": 11,
+      "kurz": "G",
+      "name": "Granitwand und Grotten"
+     },
+     {
+      "x": 6,
+      "y": 11,
+      "kurz": "G",
+      "name": "Granitwand und Grotten"
+     },
+     {
+      "x": 2,
+      "y": 9,
+      "kurz": "▲",
+      "name": "spitze Blöcke"
+     },
+     {
+      "x": 3,
+      "y": 9,
+      "kurz": "▲",
+      "name": "spitze Blöcke"
+     },
+     {
+      "x": 4,
+      "y": 9,
+      "kurz": "▲",
+      "name": "spitze Blöcke"
+     },
+     {
+      "x": 5,
+      "y": 9,
+      "kurz": "▲",
+      "name": "spitze Blöcke"
+     },
+     {
+      "x": 2,
+      "y": 8,
+      "kurz": "▲",
+      "name": "spitze Blöcke"
+     },
+     {
+      "x": 4,
+      "y": 7,
+      "kurz": "▲",
+      "name": "spitze Blöcke"
+     },
+     {
+      "x": 3,
+      "y": 6,
+      "kurz": "▲",
+      "name": "spitze Blöcke"
+     },
+     {
+      "x": 3,
+      "y": 5,
+      "kurz": "▲",
+      "name": "spitze Blöcke"
+     },
+     {
+      "x": 2,
+      "y": 3,
+      "kurz": "≋",
+      "name": "dichtes Seegras"
+     },
+     {
+      "x": 3,
+      "y": 3,
+      "kurz": "≋",
+      "name": "dichtes Seegras"
+     },
+     {
+      "x": 2,
+      "y": 2,
+      "kurz": "≋",
+      "name": "dichtes Seegras"
+     },
+     {
+      "x": 3,
+      "y": 2,
+      "kurz": "≋",
+      "name": "dichtes Seegras"
+     },
+     {
+      "x": 4,
+      "y": 1,
+      "kurz": "≋",
+      "name": "dichtes Seegras"
+     }
+    ],
+    "zuglimitPuffer": 5,
+    "rasterHinweis": "† Karte vereinfacht; das Buch nennt nur die Abfolge der Wegstücke.",
+    "tipps": [
+     "† Vom steilen Weg aus geht es links an den Blöcken vorbei zur Sandebene, dann rechts herum um das Seegras."
+    ],
+    "minZuege": 25,
+    "notiz": "Der Rückweg (Kap. 17): Von der Granitwand mit ihren Grotten führt ein steiler Weg rasch nach oben. Dann folgt eine Sandebene, oft nur zwei Meter unter dem Wasserspiegel, danach Wiesen aus Seegras, auf denen man schwer vorankommt. Schließlich ist die Leuchte des Nautilus zu sehen. Der Waldboden ist mit spitzen Blöcken bedeckt."
+   }
+  ],
+  "aufloesung": "Unterwegs erlegt Nemo einen Seeotter, das einzige vierfüßige Tier, das nur im Meer lebt; sein Fell gilt auf den Pelzmärkten mindestens zweitausend Francs. Sein Gefährte holt einen Albatros vom Himmel, als er dicht über den Wellen streicht. Arronax ist erschöpft und seine Luft wird knapp, als ein schwacher Lichtschein auftaucht: die Leuchte des Nautilus, eine halbe Meile entfernt. Da stürzt Nemo auf ihn zu und drückt ihn zu Boden, sein Gefährte ebenso Conseil. Unter einem Büschel Seegras liegen sie still. Über ihnen ziehen riesige Haifische mit phosphoreszierenden Augen vorbei, streifen sie fast mit ihren Flossen und sehen sie nicht. Eine halbe Stunde später sind sie an Bord, die Pumpen leeren die Kammer.",
+  "belohnung": {
+   "ep": 120,
+   "perlen": 15,
+   "hinweis": "† Platzhalter"
+  },
+  "logbuch": {
+   "titel": "Seeotter",
+   "text": "Nach dem Buch das einzige vierfüßige Tier, das nur im Meer lebt, von Fischern verjagt und selten geworden. Sachinfo†: Der Seeotter wurde bis 1911 fast ausgerottet; heute ist er geschützt."
+  },
+  "datei": "k04_l06.json"
+ },
+ {
+  "id": "k04_l07",
+  "kapitel": 4,
+  "kapitelTitel": "Spaziergang unter Wasser",
+  "level": 7,
+  "titel": "Viertausend Meilen unter dem Stillen Ozean",
+  "buch": "Bd. 1, Kap. 18",
+  "bild": "bilder/kap04/k04_07_viertausend-meilen.svg",
+  "szene": "Am 18. November spricht der Lieutenant wieder seinen Satz; Arronax vermutet jetzt, er bedeute: „Wir haben nichts in Sicht.“ Etwa zwanzig Matrosen holen die Netze ein, Iren, Franzosen, Slawen, ein Grieche, ein Kreter, alle wortkarg. Der Fang wiegt an die tausend Pfund. Dann spricht Nemo, mehr zu sich selbst als zu Arronax: Der Ozean lebt. Die Wärme schafft verschiedene Dichte und damit Ströme. Ein Wassertropfen an der Oberfläche nimmt das Salz auf, das die Verdunstung zurücklässt, wird schwer und sinkt. In der Tiefe verzehren winzige Infusionstierchen die Meersalze und bauen daraus Korallen und Madreporen. Ohne seine Salze wird der Tropfen leichter, steigt wieder auf und holt neues Salz. „Daraus entsteht eine doppelte Strömung, aufwärts und abwärts, stets Bewegung, stets Leben!“ Wasser, sagt Nemo, erreicht bei zwei Grad unter Null seine größte Dichte; deshalb gefriert es nur an der Oberfläche. Dann geht er hinunter. Der Nautilus fährt mit zwanzig Meilen nach Südosten.",
+  "sternzeit": null,
+  "schritte": [
+   {
+    "mechanik": "sortieren-c",
+    "aufgabe": "Nemos Kreislauf des Meeres: Ordne, was mit dem Wassertropfen geschieht. Eine Karte widerspricht Nemo.",
+    "plaetze": [
+     {
+      "id": "g1",
+      "label": "1."
+     },
+     {
+      "id": "g2",
+      "label": "2."
+     },
+     {
+      "id": "g3",
+      "label": "3."
+     },
+     {
+      "id": "g4",
+      "label": "4."
+     },
+     {
+      "id": "g5",
+      "label": "Schluss"
+     }
+    ],
+    "karten": [
+     {
+      "id": "k1",
+      "platz": "g1",
+      "text": "Ein Tropfen an der Oberfläche nimmt das Salz auf, das die Verdunstung zurücklässt."
+     },
+     {
+      "id": "k2",
+      "platz": "g2",
+      "text": "Er wird schwer und sinkt in die Tiefe."
+     },
+     {
+      "id": "k3",
+      "platz": "g3",
+      "text": "Infusionstierchen verzehren seine Salze und bauen daraus Korallen."
+     },
+     {
+      "id": "k4",
+      "platz": "g4",
+      "text": "Leichter geworden, steigt der Tropfen wieder auf."
+     },
+     {
+      "id": "k5",
+      "platz": "g5",
+      "text": "Doppelte Strömung, aufwärts und abwärts: stets Bewegung, stets Leben."
+     },
+     {
+      "id": "s1",
+      "platz": null,
+      "text": "Das Meer gefriert vom Grund her."
+     }
+    ],
+    "minZuege": 5,
+    "zuglimitPuffer": 2,
+    "tipps": [
+     "† Salz macht schwer, ohne Salz wird der Tropfen leicht. Gefrieren kann das Meer nach Nemo nur an der Oberfläche."
+    ],
+    "notiz": "Nemos Kreislauf (Kap. 18): Ein Wassertropfen an der Oberfläche verschlingt das Salz, das die Verdunstung zurücklässt, und wird schwer; er sinkt hinab. Dort verzehren Infusionstierchen die Meersalze und bauen Korallen und Madreporen. Ohne seine Salze wird der Tropfen leichter und steigt wieder zur Oberfläche: eine doppelte Strömung, stets Bewegung, stets Leben. Das Gefrieren kann nach Nemo nur an der Oberfläche vorgehen.\n\nDie Fahrt: von der Insel Crespo nach Südosten. 26. November über den Wendekreis des Krebses, 27. November die Sandwich-Inseln (Hawaii) in Sicht, 1. Dezember über den Äquator, 4. Dezember die Marquesas in Sicht (Nukahiva). Nemo will dem Land nicht näher kommen."
+   },
+   {
+    "mechanik": "kurs",
+    "aufgabe": "Nach Südosten: Ziehe die Fahrt des Nautilus von der Insel Crespo durch die Wegpunkte bis zu den Marquesas. Ans Land will Nemo nicht.",
+    "breite": 6,
+    "hoehe": 11,
+    "wegpunkte": [
+     {
+      "x": 1,
+      "y": 0,
+      "name": "Insel Crespo"
+     },
+     {
+      "x": 0,
+      "y": 3,
+      "name": "Wendekreis des Krebses (26. Nov.)"
+     },
+     {
+      "x": 3,
+      "y": 5,
+      "name": "Sandwich-Inseln in Sicht (27. Nov.)"
+     },
+     {
+      "x": 4,
+      "y": 8,
+      "name": "Äquator (1. Dez.)"
+     },
+     {
+      "x": 4,
+      "y": 10,
+      "name": "Marquesas in Sicht (4. Dez.)"
+     }
+    ],
+    "sperren": [
+     {
+      "x": 3,
+      "y": 4,
+      "kurz": "H",
+      "name": "Hawaii"
+     },
+     {
+      "x": 4,
+      "y": 4,
+      "kurz": "H",
+      "name": "Hawaii"
+     },
+     {
+      "x": 5,
+      "y": 9,
+      "kurz": "N",
+      "name": "Nukahiva"
+     },
+     {
+      "x": 5,
+      "y": 10,
+      "kurz": "N",
+      "name": "Nukahiva"
+     }
+    ],
+    "zuglimitPuffer": 4,
+    "rasterHinweis": "† Seekarte vereinfacht (ein Feld etwa 8 Längen- und 4,5 Breitengrade).",
+    "tipps": [
+     "† Erst nach Südwesten zum Wendekreis, dann südlich an Hawaii vorbei, über den Äquator zu den Marquesas."
+    ],
+    "minZuege": 15
+   }
+  ],
+  "aufloesung": "Vom 4. bis 11. Dezember legt der Nautilus etwa zweitausend Meilen zurück. In einer Nacht fährt er stundenlang durch ein Heer von Millionen Kalmaren. Am 11. Dezember liest Arronax im Salon, der Nautilus schwebt still in tausend Metern Tiefe. „Kommen Sie doch einen Augenblick“, sagt Conseil mit sonderbarer Stimme. Im elektrischen Licht schwebt eine große schwärzliche Masse: ein gesunkenes Schiff, erst vor wenigen Stunden untergegangen, die Masten zwei Fuß über dem Deck abgehauen. Auf dem Deck liegen Tote, im Tauwerk verfangen, darunter eine junge Frau, die ihr Kind über den Kopf hebt; der Steuermann steht noch am Ruder. Stumm, mit klopfendem Herzen sehen die drei hinüber. Der Nautilus umfährt das Wrack, und Arronax liest auf einem Schild: Florida, Sunderland.",
+  "belohnung": {
+   "ep": 150,
+   "perlen": 20,
+   "hinweis": "† Platzhalter"
+  },
+  "logbuch": {
+   "titel": "Infusionstierchen",
+   "text": "Nach Nemo Milliarden winziger Geschöpfe, achthunderttausend wiegen ein Milligramm; sie verzehren die Meersalze und bauen Korallen. Sachinfo†: „Infusorien“ ist ein alter Sammelbegriff für Kleinstlebewesen; Korallenriffe bauen tatsächlich kleine Polypen aus Kalk, den sie aus dem Meerwasser gewinnen."
+  },
+  "datei": "k04_l07.json"
  }
 ];

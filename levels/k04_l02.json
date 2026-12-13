@@ -1,0 +1,98 @@
+{
+ "id": "k04_l02",
+ "kapitel": 4,
+ "kapitelTitel": "Spaziergang unter Wasser",
+ "level": 2,
+ "titel": "Eine briefliche Einladung",
+ "buch": "Bd. 1, Kap. 15 (zweiter Teil)",
+ "bild": "bilder/kap04/k04_02_eine-briefliche-einladung.svg",
+ "szene": "Auf der Karte findet Arronax die Insel Crespo: ein Felsen mitten im nördlichen Stillen Ozean, 1801 von Kapitän Crespo entdeckt, auf alten spanischen Karten „Rocca de la Plata“, Silberfelsen. „Wenn Nemo an Land geht, wählt er wenigstens gänzlich verlassene Inseln.“ Am 17. November liegt der Nautilus völlig still. Nemo erwartet ihn im Salon und erwähnt seine achttägige Abwesenheit mit keinem Wort. Wie kann ein Mann, der mit der Erde gebrochen hat, Wälder auf einer Insel besitzen? „Meine Wälder brauchen weder Licht noch Wärme der Sonne. Es hausen dort weder Löwen noch Tiger noch sonst ein vierfüßiges Tier. Ich allein kenne sie. Es sind keine Landforsten, sondern unterseeische.“ Zu Fuß, sagt Nemo, und sogar trockenen Fußes. Arronax hält ihn für verrückt. Beim Frühstück erklärt Nemo: Der Taucher im Skaphander ist an die Pumpe gebunden, der Schlauch ist eine Kette. Arronax bringt Einwand auf Einwand vor: Die Luft verbraucht sich, ab fünfzehn Prozent Sauerstoff wird sie unbrauchbar. Auf dem Meeresgrund ist der Druck gewaltig. Und wie soll man in der Tiefe etwas sehen?",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Streiche Arronax’ Einwände: Lege jede Antwort Nemos auf den Einwand, den sie widerlegt.",
+   "tafeln": [
+    {
+     "id": "pumpe",
+     "name": "An die Pumpe gefesselt"
+    },
+    {
+     "id": "luft",
+     "name": "Die Luft verbraucht sich"
+    },
+    {
+     "id": "druck",
+     "name": "Der Druck auf dem Meeresgrund"
+    },
+    {
+     "id": "licht",
+     "name": "Dunkel in der Tiefe"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Ein Behälter aus dickem Blech, mit Tragriemen wie ein Tornister auf dem Rücken",
+     "passt": [
+      {
+       "tafel": "pumpe",
+       "art": "widerlegt"
+      }
+     ]
+    },
+    {
+     "text": "Luft unter fünfzig Atmosphären, mit den Pumpen noch stärker gepresst: reicht neun bis zehn Stunden",
+     "passt": [
+      {
+       "tafel": "luft",
+       "art": "widerlegt"
+      }
+     ]
+    },
+    {
+     "text": "Der Kopf steckt in einer Hohlkugel aus Kupfer, darin enden die Röhren",
+     "passt": [
+      {
+       "tafel": "druck",
+       "art": "widerlegt"
+      }
+     ]
+    },
+    {
+     "text": "Rühmkorff-Apparat am Gürtel: eine Bunsen-Säule mit Sodium",
+     "passt": [
+      {
+       "tafel": "licht",
+       "art": "widerlegt"
+      }
+     ]
+    },
+    {
+     "text": "Eine gläserne Serpentine mit einem Rest Kohlensäure leuchtet weißlich",
+     "passt": [
+      {
+       "tafel": "licht",
+       "art": "widerlegt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 5,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Tornister: frei von der Pumpe. Stark gepresste Luft: reicht lange. Kupferkugel: gegen den Druck. Lampe und Serpentine: Licht."
+   ],
+   "notiz": "Nemos Antworten (Kap. 15): Der Apparat Rouquayrol-Denayrouze ist ein Behälter aus dickem Blech, mit Tragriemen wie ein Tornister auf dem Rücken – kein Schlauch zur Pumpe. Darin ist die Luft unter fünfzig Atmosphären gepresst; mit den Pumpen des Nautilus presst Nemo sie noch stärker, sodass sie neun bis zehn Stunden reicht. Wegen des großen Drucks auf dem Meeresgrund steckt der Kopf in einer Hohlkugel aus Kupfer, in der die Atemröhren enden. Licht gibt der Rühmkorff-Apparat am Gürtel: eine Bunsen-Säule mit Sodium; ihre Elektrizität bringt eine gläserne Serpentine mit einem Rest Kohlensäure zum weißlichen Leuchten."
+  }
+ ],
+ "aufloesung": "„Auf alle meine Einwendungen haben Sie so überwältigende Antworten, dass ich nicht mehr zu zweifeln wage.“ Bleibt die Büchse: Es ist eine Windbüchse, erklärt Nemo, denn Pulver kann er an Bord nicht herstellen; statt Pulver treibt Pressluft aus den Pumpen. Arronax streitet nicht weiter. „Wo Sie hingehen, gehe ich mit!“ Nemo führt ihn nach hinten. Im Vorbeigehen ruft Arronax Ned und Conseil aus ihrer Kabine. Neben dem Maschinenzimmer liegt eine kleine Zelle, in der sie die Kleidung für den Spaziergang anlegen sollen.",
+ "belohnung": {
+  "ep": 100,
+  "perlen": 10,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Apparat Rouquayrol-Denayrouze",
+  "text": "Nach dem Buch von zwei Franzosen ersonnen, von Nemo verbessert: ein Luftbehälter auf dem Rücken statt eines Schlauchs zur Pumpe. Sachinfo†: Benoît Rouquayrol und Auguste Denayrouze stellten 1864 ein Tauchgerät mit Druckluftbehälter und Atemregler vor, einen frühen Vorläufer heutiger Atemregler."
+ }
+}

@@ -34,7 +34,7 @@
       }
       if (this.weg) return;
       this.sperre = false;
-      this.elStatus.textContent = `Jetzt du: Tippe die ${this.laenge} Bewegungen in derselben Reihenfolge an.`;
+      this.elStatus.textContent = `Jetzt du: Tippe die ${this.laenge} ${this.sd.wort || 'Bewegungen'} in derselben Reihenfolge an.`;
     }
     tippen(i) {
       if (this.sperre || this.ctx.pausiert) return;

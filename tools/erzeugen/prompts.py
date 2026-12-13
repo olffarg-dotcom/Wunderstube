@@ -19,9 +19,10 @@ FIG = {
 REF = {'arronax': 'ref_arronax', 'conseil': 'ref_conseil', 'ned': 'ref_ned-land', 'nemo': 'ref_nemo'}
 def prompt(name, figuren, szene, kamera, licht, komposition, ecken, extra_neg, refs_extra=(), motiv='', quelle='', mutze=None):
     teile = [STIL]
-    refs = [REF[f] for f in figuren] + list(refs_extra)
-    if figuren:
+    refs = [REF[f] for f in figuren if REF.get(f)] + list(refs_extra)
+    if any(REF.get(f) for f in figuren):
         teile.append("Use the uploaded images as references for the characters' faces only; clothing as described below.")
+    if figuren:
         teile.append('Characters: ' + '; '.join(f'({i}) {FIG[f]}' for i, f in enumerate(figuren, 1)) + '.')
     teile += [f'Scene: {szene}', f'Camera: {kamera}. Lighting: {licht}. Composition: {komposition}.',
               f'All four corners show only {ecken}: no initials, no signatures, no marks.', f'Avoid: {NEG}, {extra_neg}.']
