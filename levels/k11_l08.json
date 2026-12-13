@@ -1,0 +1,77 @@
+{
+ "id": "k11_l08",
+ "kapitel": 11,
+ "kapitelTitel": "Tangmeer und Südpol",
+ "level": 8,
+ "titel": "Das Land am Pol",
+ "buch": "Bd. 2, Kap. 14 (erster Teil)",
+ "bild": "bilder/kap11/k11_08_das-land-am-pol.svg",
+ "szene": "Drei Grad über Null, beinahe Frühling. „Sind wir am Pol?“ – „Ich weiß es nicht. Zu Mittag nehmen wir die Höhe.“ Vor einer Insel hält der Nautilus; das Boot bringt Nemo, Arronax, Conseil und zwei Matrosen an Land. Ned bleibt an Bord. „Ihnen gehört die Ehre, zuerst dieses Land zu betreten“, sagt Arronax. Nemo springt auf den Sand, steigt auf einen Felsen und steht fünf Minuten mit gekreuzten Armen, stumm. Der Boden ist rötlicher Tuff, voller Lava und Schlacke. Mittags bleibt die Sonne hinter Nebel: „Auf morgen.“ Am nächsten Tag geht Arronax mit Conseil die Küste entlang.",
+ "sternzeit": 40,
+ "schritte": [
+  {
+   "mechanik": "sortieren-a",
+   "aufgabe": "Am Land des Pols: Vogel oder Robbe? Wische jedes Tier – oder tippe das Fach an.",
+   "tempo": 2,
+   "faecher": [
+    {
+     "id": "vogel",
+     "name": "Vögel",
+     "symbol": "🐧",
+     "richtung": "links"
+    },
+    {
+     "id": "robbe",
+     "name": "Robben und Walrosse",
+     "symbol": "🦭",
+     "richtung": "rechts"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Pinguine",
+     "fach": "vogel"
+    },
+    {
+     "text": "Weiße Strandläufer mit rotem Augenring",
+     "fach": "vogel"
+    },
+    {
+     "text": "Rußfarbige Albatrosse",
+     "fach": "vogel"
+    },
+    {
+     "text": "Riesige Sturmvögel",
+     "fach": "vogel"
+    },
+    {
+     "text": "See-Elefanten mit kurzem Rüssel",
+     "fach": "robbe"
+    },
+    {
+     "text": "Robben mit Bullenbeißerkopf",
+     "fach": "robbe"
+    },
+    {
+     "text": "Walrosse mit langen Hauern",
+     "fach": "robbe"
+    }
+   ],
+   "tipps": [
+    "† Was fliegt oder watschelt und Federn hat, ist ein Vogel – auch der Pinguin."
+   ],
+   "notiz": "Tiere am Pol (Bd. 2, Kap. 14): Vögel: Pinguine, im Wasser flink, an Land schwerfällig; weiße Strandläufer mit kurzem Schnabel und rotem Ring ums Auge; rußfarbige Albatrosse mit vier Meter Flügelweite; riesige Sturmvögel. Robbenartige: Robben mit weißen Haaren und Bullenbeißerkopf; See-Elefanten mit kurzem, beweglichem Rüssel; Walrosse mit langen Hauern aus Elfenbein."
+  }
+ ],
+ "aufloesung": "„Es ist ein Glück, dass Ned nicht bei uns ist“, sagt Conseil, und Arronax stimmt zu: Nemo will nicht unnütz das Blut harmloser Tiere vergossen sehen. Die Robben lassen sich nicht stören; hinter einem Vorgebirge jauchzen Walrosse im Spiel. Auf dem Glatteis fällt Arronax hin. „Wenn mein Herr die Beine auseinanderspreizen wollte, hielte er besser das Gleichgewicht.“ Auch am 20. März zeigt sich die Sonne nicht. Morgen, am 21. März, verschwindet sie für sechs Monate. Morgen ist die letzte Gelegenheit.",
+ "belohnung": {
+  "ep": 150,
+  "perlen": 15,
+  "gegenstand": "Pinguinei",
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Pinguinei",
+  "text": "Arronax findet ein riesiges Pinguinei, isabellfarben, mit Zeichen wie Hieroglyphen. Conseil trägt es wie chinesisches Porzellan an Bord; es kommt in einen Glaskasten des Museums."
+ }
+}

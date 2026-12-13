@@ -9514,5 +9514,970 @@ window.LEVELS = [
    "text": "Das regelmäßige Steigen (Flut) und Fallen (Ebbe) des Meeres. Weil der Kratersee durch einen Kanal mit dem Ozean verbunden ist, steigt er mit."
   },
   "datei": "k10_l08.json"
+ },
+ {
+  "id": "k11_l01",
+  "kapitel": 11,
+  "kapitelTitel": "Tangmeer und Südpol",
+  "level": 1,
+  "titel": "Das Tangmeer",
+  "buch": "Bd. 2, Kap. 11 (Anfang)",
+  "bild": "bilder/kap11/k11_01_das-tangmeer.svg",
+  "szene": "Der Nautilus fährt weiter nach Süden; die Hoffnung auf Europa ist dahin. Ein Arm des Golfstroms umschließt mit warmem Wasser einen kalten, ruhigen Teil des Atlantiks: das Tangmeer. So dicht ist hier das Geflecht aus Algen und Meergras, dass ein Kiel kaum hindurchdringt; Nemo hält sich einige Meter tief, damit sich die Schraube nicht verfängt. Schon Kolumbus schöpfte hier den Verdacht, es gebe eine neue Welt. Warum sammelt sich all das Kraut gerade hier? Der Gelehrte Maury erklärt es mit einem Versuch.",
+  "sternzeit": null,
+  "schritte": [
+   {
+    "mechanik": "sortieren-b",
+    "aufgabe": "Maurys Versuch: Was entspricht im Atlantik dem Gefäß, der Kreisbewegung, der Mitte und den Korkstückchen?",
+    "tafeln": [
+     {
+      "id": "gefaess",
+      "name": "Das Gefäß"
+     },
+     {
+      "id": "kreis",
+      "name": "Die Kreisbewegung"
+     },
+     {
+      "id": "mitte",
+      "name": "Der ruhigste Punkt in der Mitte"
+     },
+     {
+      "id": "kork",
+      "name": "Die Korkstückchen"
+     }
+    ],
+    "karten": [
+     {
+      "text": "Das Atlantische Meer",
+      "passt": [
+       {
+        "tafel": "gefaess",
+        "art": "stuetzt"
+       }
+      ]
+     },
+     {
+      "text": "Der Golfstrom",
+      "passt": [
+       {
+        "tafel": "kreis",
+        "art": "stuetzt"
+       }
+      ]
+     },
+     {
+      "text": "Das Tangmeer",
+      "passt": [
+       {
+        "tafel": "mitte",
+        "art": "stuetzt"
+       }
+      ]
+     },
+     {
+      "text": "Algen und Meergras",
+      "passt": [
+       {
+        "tafel": "kork",
+        "art": "stuetzt"
+       }
+      ]
+     },
+     {
+      "text": "Baumstämme und Strandgut",
+      "passt": [
+       {
+        "tafel": "kork",
+        "art": "stuetzt"
+       }
+      ]
+     }
+    ],
+    "minZuege": 5,
+    "zuglimitPuffer": 2,
+    "tipps": [
+     "† Das Meer ist das Gefäß, der Strom dreht es, in der ruhigen Mitte sammelt sich alles Schwimmende."
+    ],
+    "notiz": "Maurys Erklärung (Bd. 2, Kap. 11): Tut man Korkstückchen in ein Gefäß und setzt das Wasser in Kreisbewegung, sammeln sie sich in der Mitte, am ruhigsten Punkt. Das Atlantische Meer ist das Gefäß, der Golfstrom die Kreisbewegung, das Tangmeer der Mittelpunkt, zu dem die schwimmenden Körper ziehen. Dort treiben Algen und Meergras, Baumstämme und Strandgut.\n\nVom 23. Februar bis 12. März, neunzehn Tage lang, fährt der Nautilus hundert Lieues in vierundzwanzig Stunden."
+   },
+   {
+    "mechanik": "zahlenrad",
+    "ohneZeit": true,
+    "aufgabe": "Nach dem Tangmeer fährt der Nautilus ohne Pause.",
+    "frage": "Neunzehn Tage lang je hundert Lieues. Wie viele Lieues insgesamt?",
+    "vorText": "19 × 100 =",
+    "nachText": "Lieues",
+    "loesung": 1900,
+    "stellen": 4,
+    "tipps": [
+     "Hänge an 19 zwei Nullen an."
+    ]
+   }
+  ],
+  "aufloesung": "Über ihnen schwimmen Baumstämme aus den Anden und den Felsengebirgen, vom Amazonas oder Mississippi herabgetragen, Kielstücke und Bretter, so schwer von Muscheln, dass sie nicht mehr aufsteigen. Dann wird das Meer wieder gewöhnlich. Neunzehn Tage lang geschieht wenig. Nemo arbeitet; in Arronax’ Buch über den Meeresgrund stehen am Rand seine Anmerkungen. Nachts klingt manchmal die Orgel. Einmal halten Walfänger den Nautilus für einen kostbaren Wal; Nemo taucht unter, um den wackeren Leuten keine Mühe zu machen.",
+  "belohnung": {
+   "ep": 120,
+   "perlen": 12,
+   "hinweis": "† Platzhalter"
+  },
+  "logbuch": {
+   "titel": "Sargassosee",
+   "text": "Heutiger Name des Tangmeers im Atlantik, benannt nach dem Beerentang (Sargassum)."
+  },
+  "datei": "k11_l01.json"
+ },
+ {
+  "id": "k11_l02",
+  "kapitel": 11,
+  "kapitelTitel": "Tangmeer und Südpol",
+  "level": 2,
+  "titel": "Sechzehntausend Meter",
+  "buch": "Bd. 2, Kap. 11 (zweiter Teil)",
+  "bild": "bilder/kap11/k11_02_sechzehntausend-meter.svg",
+  "szene": "Am 13. März, unter 45° 37' südlicher Breite, will Nemo die tiefste Stelle aufsuchen: Hier fanden andere mit vierzehn- und fünfzehntausend Meter Lot keinen Grund. Die Behälter zu füllen, ginge nicht; die Pumpen könnten das Wasser in der Tiefe nicht wieder hinausdrücken. Also stellt Nemo die geneigten Flächen auf fünfundvierzig Grad und gibt der Schraube volle Kraft. Der Rumpf dröhnt wie eine tönende Saite. „Wie erklären Sie, dass Geschöpfe in solchen Tiefen leben?“, fragt Nemo.",
+  "sternzeit": 40,
+  "schritte": [
+   {
+    "mechanik": "sortieren-a",
+    "aufgabe": "Was weiß man über das Leben in der Tiefe? Wische jede Aussage – oder tippe das Fach an.",
+    "tempo": 2,
+    "faecher": [
+     {
+      "id": "ja",
+      "name": "Stimmt",
+      "symbol": "✔",
+      "richtung": "links"
+     },
+     {
+      "id": "nein",
+      "name": "Stimmt nicht",
+      "symbol": "✘",
+      "richtung": "rechts"
+     }
+    ],
+    "karten": [
+     {
+      "text": "Senkrechte Strömungen halten das Wasser in Bewegung",
+      "fach": "ja"
+     },
+     {
+      "text": "Der Sauerstoff im Meerwasser nimmt mit der Tiefe zu",
+      "fach": "ja"
+     },
+     {
+      "text": "Fische aus großer Tiefe haben mehr Sauerstoff in der Schwimmblase",
+      "fach": "ja"
+     },
+     {
+      "text": "Austern leben noch in zweitausend Meter Tiefe",
+      "fach": "ja"
+     },
+     {
+      "text": "Der Sauerstoff nimmt mit der Tiefe ab",
+      "fach": "nein"
+     },
+     {
+      "text": "Wo noch Tiere leben, wachsen auch Wasserpflanzen",
+      "fach": "nein"
+     }
+    ],
+    "tipps": [
+     "† Der Sauerstoff nimmt zu, nicht ab. Pflanzen verschwinden in der Tiefe vor den Tieren."
+    ],
+    "notiz": "Leben in der Tiefe (Bd. 2, Kap. 11): Arronax sagt: Man weiß, dass in der Tiefe die Pflanzen schneller verschwinden als die Tiere; wo noch Tiere leben, wächst keine Wasserpflanze mehr. Austern leben in zweitausend Meter Tiefe. Leben ist dort möglich, erstens weil senkrechte Strömungen das Wasser bewegen, zweitens weil der Sauerstoff im Meerwasser mit der Tiefe zunimmt statt abzunehmen. Nemo fügt hinzu: Fische aus großer Tiefe haben mehr Sauerstoff als Stickstoff in der Schwimmblase.\n\nIn sechzehntausend Meter Tiefe trägt der Rumpf sechzehnhundert Atmosphären."
+   },
+   {
+    "mechanik": "zahlenrad",
+    "ohneZeit": true,
+    "aufgabe": "Vier Lieues unter dem Meer.",
+    "frage": "16 000 Meter Tiefe, 1600 Atmosphären Druck. Wie viele Meter Wasser ergeben eine Atmosphäre?",
+    "vorText": "16 000 : 1600 =",
+    "nachText": "Meter",
+    "loesung": 10,
+    "stellen": 2,
+    "tipps": [
+     "Streiche bei beiden Zahlen zwei Nullen: 160 : 16."
+    ]
+   }
+  ],
+  "aufloesung": "„So, man weiß das?“, sagt Nemo überrascht. „Man hat Grund, es zu wissen, denn es ist wirklich so.“ Nach einer Stunde zeigt das Manometer sechstausend Meter, nach zwei Stunden dreizehntausend, und noch kein Grund. Bei vierzehntausend Meter ragen schwarze Spitzen auf. Die Eisenplatten zittern, die Scheiben scheinen nachzugeben. Bei sechzehntausend Meter, vier Lieues tief, ist alles Leben zurückgeblieben.",
+  "belohnung": {
+   "ep": 150,
+   "perlen": 15,
+   "hinweis": "† Platzhalter"
+  },
+  "logbuch": {
+   "titel": "Atmosphäre",
+   "text": "Maß für Druck. Im Buch: sechzehnhundert Atmosphären, das heißt sechzehnhundert Kilogramm auf jeden Quadratzentimeter."
+  },
+  "datei": "k11_l02.json"
+ },
+ {
+  "id": "k11_l03",
+  "kapitel": 11,
+  "kapitelTitel": "Tangmeer und Südpol",
+  "level": 3,
+  "titel": "Die Photographie",
+  "buch": "Bd. 2, Kap. 11 (Schluss)",
+  "bild": "bilder/kap11/k11_03_die-photographie.svg",
+  "szene": "„Diese tiefen Regionen, wohin der Mensch noch nie gedrungen ist!“, ruft Arronax. „Und wir sollen nur die Erinnerung mitnehmen?“ – „Wäre es Ihnen angenehm, mehr mitzunehmen?“, fragt Nemo. „Es ist ganz leicht, eine photographische Ansicht aufzunehmen.“",
+  "sternzeit": null,
+  "schritte": [
+   {
+    "mechanik": "sortieren-c",
+    "aufgabe": "Die Photographie und der Aufstieg: Ordne, was geschieht. Eine Karte geschieht nicht.",
+    "plaetze": [
+     {
+      "id": "g1",
+      "label": "1."
+     },
+     {
+      "id": "g2",
+      "label": "2."
+     },
+     {
+      "id": "g3",
+      "label": "3."
+     },
+     {
+      "id": "g4",
+      "label": "4."
+     },
+     {
+      "id": "g5",
+      "label": "5."
+     },
+     {
+      "id": "g6",
+      "label": "6."
+     },
+     {
+      "id": "g7",
+      "label": "Schluss"
+     }
+    ],
+    "karten": [
+     {
+      "id": "k1",
+      "platz": "g1",
+      "text": "Ein Objektiv wird in den Salon gebracht."
+     },
+     {
+      "id": "k2",
+      "platz": "g2",
+      "text": "Die Läden stehen weit offen, das Wasser ist elektrisch erleuchtet."
+     },
+     {
+      "id": "k3",
+      "platz": "g3",
+      "text": "Der Nautilus hält sich unbeweglich."
+     },
+     {
+      "id": "k4",
+      "platz": "g4",
+      "text": "In wenigen Sekunden entsteht ein reines Negativ."
+     },
+     {
+      "id": "k5",
+      "platz": "g5",
+      "text": "„Halten Sie sich fest!“"
+     },
+     {
+      "id": "k6",
+      "platz": "g6",
+      "text": "Schraube gehemmt, Flächen senkrecht."
+     },
+     {
+      "id": "k7",
+      "platz": "g7",
+      "text": "Wie ein fliegender Fisch springt der Nautilus über die Oberfläche."
+     },
+     {
+      "id": "s1",
+      "platz": null,
+      "text": "Die Behälter werden gefüllt, um tiefer zu sinken."
+     }
+    ],
+    "minZuege": 7,
+    "zuglimitPuffer": 2,
+    "tipps": [
+     "† Erst das Bild in Ruhe, dann der Aufstieg. Mit den Behältern taucht Nemo hier nicht."
+    ],
+    "notiz": "Photographie und Aufstieg (Bd. 2, Kap. 11): Nemo lässt ein Objektiv in den Salon bringen. Die Läden sind weit geöffnet, das Wasser ist elektrisch beleuchtet. Der Nautilus hält sich unbeweglich. In wenigen Sekunden entsteht ein reines Negativ. Dann: „Halten Sie sich fest.“ Die Schraube wird gehemmt, die Flächen senkrecht gestellt, und der Nautilus steigt wie ein Ballon. In vier Minuten legt er die vier Lieues (16 000 Meter) zurück und springt wie ein fliegender Fisch über die Oberfläche. Durch Füllen der Behälter zu tauchen, wäre hier nicht gegangen."
+   },
+   {
+    "mechanik": "zahlenrad",
+    "ohneZeit": true,
+    "aufgabe": "Der Aufstieg dauert nur vier Minuten.",
+    "frage": "In vier Minuten steigt der Nautilus 16 000 Meter auf. Wie viele Meter in einer Minute?",
+    "vorText": "16 000 : 4 =",
+    "nachText": "Meter",
+    "loesung": 4000,
+    "stellen": 4,
+    "tipps": [
+     "16 geteilt durch 4, dann drei Nullen."
+    ]
+   }
+  ],
+  "aufloesung": "Das Bild zeigt Felsen, die nie das Himmelslicht gesehen haben, den Granitkern der Erde, tiefe Grotten, dahinter eine Wellenlinie von Bergen: glatt, schwarz, glänzend, ohne ein Moospflänzchen. Kaum ist die Aufnahme fertig, wird Arronax zu Boden geworfen. Mit lautem Zischen schießt der Nautilus aufwärts und fällt so heftig zurück, dass die Wogen hoch aufspritzen.",
+  "belohnung": {
+   "ep": 150,
+   "perlen": 15,
+   "hinweis": "† Platzhalter"
+  },
+  "logbuch": {
+   "titel": "Negativ",
+   "text": "Bei der alten Photographie das erste Bild mit vertauschtem Hell und Dunkel; davon wird das „Positiv“ abgezogen."
+  },
+  "datei": "k11_l03.json"
+ },
+ {
+  "id": "k11_l04",
+  "kapitel": 11,
+  "kapitelTitel": "Tangmeer und Südpol",
+  "level": 4,
+  "titel": "Wie viele Mann?",
+  "buch": "Bd. 2, Kap. 12 (erster Teil)",
+  "bild": "bilder/kap11/k11_04_wie-viele-mann.svg",
+  "szene": "Der Nautilus fährt weiter nach Süden. Will Nemo etwa zum Pol? Ned spricht kaum noch; wenn er Nemo trifft, funkeln seine Augen. Am 14. März kommt er mit Conseil zu Arronax: „Wie viele Mann sind an Bord?“ Zum Steuern genügen wohl zehn, meint Arronax. Aber vielleicht ist der Nautilus eine Zuflucht für alle, die mit der Erde gebrochen haben. „Mein Herr könnte es ausrechnen“, sagt Conseil, „aus der Luft, die der Nautilus fasst.“",
+  "sternzeit": null,
+  "schritte": [
+   {
+    "mechanik": "zahlenrad",
+    "ohneZeit": true,
+    "aufgabe": "Conseils Idee: aus der Luft die Zahl der Männer berechnen.",
+    "frage": "Ein Mensch braucht in einer Stunde den Sauerstoff von 100 Litern Luft. Wie viele Liter in 24 Stunden?",
+    "vorText": "100 × 24 =",
+    "nachText": "Liter",
+    "loesung": 2400,
+    "stellen": 4,
+    "tipps": [
+     "Hänge an 24 zwei Nullen an."
+    ],
+    "notiz": "Die Rechnung (Bd. 2, Kap. 12): Jeder Mensch verbraucht in einer Stunde den Sauerstoff von hundert Litern Luft, in vierundzwanzig Stunden also so viel wie zweitausendvierhundert Liter. Der Nautilus fasst fünfzehnhundert Tonnen, die Tonne zu tausend Litern, also fünfzehnhunderttausend Liter Luft. Diese Zahl ist durch zweitausendvierhundert zu teilen."
+   },
+   {
+    "mechanik": "zahlenrad",
+    "ohneZeit": true,
+    "aufgabe": "Der Nautilus fasst 1500 Tonnen zu je 1000 Litern: 1 500 000 Liter Luft.",
+    "frage": "Jeder Mann braucht 2400 Liter am Tag. Für wie viele Männer reicht die Luft einen Tag lang?",
+    "vorText": "1 500 000 : 2400 =",
+    "nachText": "Mann",
+    "loesung": 625,
+    "stellen": 3,
+    "tipps": [
+     "Streiche zwei Nullen: 15 000 : 24. Probiere 600 × 24 = 14 400, dann den Rest."
+    ]
+   }
+  ],
+  "aufloesung": "„Sechshundertfünfundzwanzig“, wiederholt Ned. „Aber wir alle, Passagiere, Matrosen und Offiziere, machen nicht den zehnten Teil davon aus“, sagt Arronax. „Ich kann Ihnen nur Geduld raten.“ – „Und mehr noch Ergebung“, sagt Conseil. Ned schüttelt den Kopf und geht wortlos. „Er sehnt sich nach allem, was ihm verboten ist“, meint Conseil. „Er würde alles geben, um einmal eine Schenke seines Landes zu besuchen.“",
+  "belohnung": {
+   "ep": 150,
+   "perlen": 15,
+   "hinweis": "† Platzhalter"
+  },
+  "logbuch": {
+   "titel": "Tonne",
+   "text": "Hier ein Raummaß: Eine Tonne fasst tausend Liter. Der Nautilus fasst fünfzehnhundert Tonnen."
+  },
+  "datei": "k11_l04.json"
+ },
+ {
+  "id": "k11_l05",
+  "kapitel": 11,
+  "kapitelTitel": "Tangmeer und Südpol",
+  "level": 5,
+  "titel": "Die Südwale",
+  "buch": "Bd. 2, Kap. 12 (zweiter Teil)",
+  "bild": "bilder/kap11/k11_05_die-suedwale.svg",
+  "szene": "Gegen elf Uhr gerät der Nautilus an der Oberfläche unter einen Trupp Wale. Ned erinnert sich an seine Tage als Harpunier. „Sind die hier ebenso groß wie im Norden?“ Er erzählt von Pottfischen, die man für Inseln hält, und vom Wal mit der Harpune aus der Beringstraße, den er bei Grönland fand. Dann eilt er zu Nemo und bittet um eine Jagd, „sei’s auch nur, um mein Handwerk nicht zu vergessen“.",
+  "sternzeit": null,
+  "schritte": [
+   {
+    "mechanik": "sortieren-a",
+    "aufgabe": "Ned erzählt von Walen. Seemannsgarn oder wahr? Wische jede Karte – oder tippe das Fach an.",
+    "tempo": 2,
+    "faecher": [
+     {
+      "id": "garn",
+      "name": "Seemannsgarn",
+      "symbol": "🧶",
+      "richtung": "links"
+     },
+     {
+      "id": "wahr",
+      "name": "Wahr",
+      "symbol": "✔",
+      "richtung": "rechts"
+     }
+    ],
+    "karten": [
+     {
+      "text": "Pottfische, die man für Inseln hält und auf denen man Feuer macht",
+      "fach": "garn"
+     },
+     {
+      "text": "Wale, die in vierzehn Tagen um die ganze Erde schwimmen",
+      "fach": "garn"
+     },
+     {
+      "text": "Wale von dreihundert Fuß Länge",
+      "fach": "garn"
+     },
+     {
+      "text": "Die Südwale sind fast ebenso groß wie die im Norden",
+      "fach": "wahr"
+     },
+     {
+      "text": "Der Nordwal wagt sich nicht in die warmen Gewässer am Äquator",
+      "fach": "wahr"
+     }
+    ],
+    "tipps": [
+     "† Was Arronax übertrieben nennt, ist Seemannsgarn. Was er selbst sagt, ist wahr."
+    ],
+    "notiz": "Wale (Bd. 2, Kap. 12): Arronax sagt, die Südwale seien fast ebenso groß wie die nördlichen; der Nordwal wage sich nicht in die warmen Gewässer des Äquators. Ned erzählt, man halte Pottfische für Inseln und mache Feuer auf ihnen; Wale könnten in vierzehn Tagen um die Erde schwimmen; es gebe dreihundert Fuß lange Wale. Arronax nennt solches übertrieben, Ned selbst glaubt „nicht allzuviel“ daran.\n\nNemo zu Neds Bitte: „Wir brauchen an Bord keinen Tran. Hier wäre es töten, nur um zu töten. So hat man bereits die ganze Baffinsbai verödet. Lasst die armen Wale in Ruhe, die an Pottfischen, Schwert- und Sägefischen schon genug Feinde haben.“ Den Dugong im Roten Meer erlaubte er, um der Mannschaft frisches Fleisch zu verschaffen."
+   },
+   {
+    "mechanik": "sortieren-b",
+    "aufgabe": "Ned bittet um eine Jagd. Lege jede Antwort Nemos auf die Tafel, zu der sie gehört.",
+    "tafeln": [
+     {
+      "id": "bitte",
+      "name": "Neds Bitte: eine Jagd auf die Wale"
+     },
+     {
+      "id": "dugong",
+      "name": "Der Dugong im Roten Meer"
+     }
+    ],
+    "karten": [
+     {
+      "text": "„Wir brauchen an Bord keinen Tran.“",
+      "passt": [
+       {
+        "tafel": "bitte",
+        "art": "widerlegt"
+       }
+      ]
+     },
+     {
+      "text": "„Hier wäre es töten, nur um zu töten.“",
+      "passt": [
+       {
+        "tafel": "bitte",
+        "art": "widerlegt"
+       }
+      ]
+     },
+     {
+      "text": "„So hat man bereits die ganze Baffinsbai verödet.“",
+      "passt": [
+       {
+        "tafel": "bitte",
+        "art": "widerlegt"
+       }
+      ]
+     },
+     {
+      "text": "„Die Wale haben an Pottfischen, Schwert- und Sägefischen Feinde genug.“",
+      "passt": [
+       {
+        "tafel": "bitte",
+        "art": "widerlegt"
+       }
+      ]
+     },
+     {
+      "text": "„Frisches Fleisch für die Mannschaft.“",
+      "passt": [
+       {
+        "tafel": "dugong",
+        "art": "stuetzt"
+       }
+      ]
+     }
+    ],
+    "minZuege": 5,
+    "zuglimitPuffer": 2,
+    "tipps": [
+     "† Alles spricht gegen die Waljagd; nur das frische Fleisch erklärt den Dugong."
+    ]
+   }
+  ],
+  "aufloesung": "Ned pfeift halblaut seinen Yankee Doodle, steckt die Hände in die Taschen und dreht sich um. Doch Nemo hat Recht: Der Eifer der Walfänger wird diese Tiere einmal ausrotten. Acht Meilen entfernt nähern sich Pottfische, die Feinde der Wale. Eine Stunde lang wirft sich der Nautilus mit seinem Sporn zwischen sie und die Wale. Danach ist Neds Begeisterung verflogen: „Ich bin kein Metzger, sondern ein Jäger, und das ist eine Metzelei.“ – „Jeder hat seine Waffe“, sagt Nemo und blickt ihn scharf an. Von nun an wird Neds Stimmung gegen Nemo immer übler.",
+  "belohnung": {
+   "ep": 180,
+   "perlen": 18,
+   "hinweis": "† Platzhalter"
+  },
+  "logbuch": {
+   "titel": "Pottfisch",
+   "text": "Alter Name des Pottwals: bis fünfundzwanzig Meter lang, der riesige Kopf ein Drittel des Körpers, kräftige Zähne. Im Kopf trägt er das kostbare Walrat."
+  },
+  "datei": "k11_l05.json"
+ },
+ {
+  "id": "k11_l06",
+  "kapitel": 11,
+  "kapitelTitel": "Tangmeer und Südpol",
+  "level": 6,
+  "titel": "Ins Packeis",
+  "buch": "Bd. 2, Kap. 13 (erster Teil)",
+  "bild": "bilder/kap11/k11_06_ins-packeis.svg",
+  "szene": "Am 14. März zeigt sich unter dem 55. Breitengrad das erste Treibeis. Ein blendend weißer Streifen am Himmel kündigt eine Eisbank an. Die Blöcke werden größer: manche mit grünen Adern, andere wie riesige Amethyste, auf denen Tausende Polarvögel nisten. Nemo steht oft auf der Plattform, schweigend; dann übernimmt er selbst das Manöver. Am 16. März um acht Uhr früh kreuzt der Nautilus den südlichen Polarkreis. „Wohin fährt er denn?“ – „Vorwärts“, sagt Conseil.",
+  "sternzeit": null,
+  "schritte": [
+   {
+    "mechanik": "kurs",
+    "aufgabe": "Durchs Packeis: Ziehe den Weg des Nautilus vom Treibeis durch alle Wegpunkte bis vor die Eisdecke. Eisberge versperren den Weg.",
+    "breite": 6,
+    "hoehe": 10,
+    "wegpunkte": [
+     {
+      "x": 1,
+      "y": 9,
+      "name": "Treibeis unter dem 55. Breitengrad (14. März)"
+     },
+     {
+      "x": 4,
+      "y": 8,
+      "name": "Breite der Süd-Orkney-Inseln (15. März)"
+     },
+     {
+      "x": 5,
+      "y": 5,
+      "name": "Der südliche Polarkreis (16. März, acht Uhr)"
+     },
+     {
+      "x": 2,
+      "y": 4,
+      "name": "Ein Eisfeld: der Nautilus spaltet es wie ein Keil"
+     },
+     {
+      "x": 3,
+      "y": 1,
+      "name": "Vor der Eisdecke (18. März)"
+     }
+    ],
+    "sperren": [
+     {
+      "x": 0,
+      "y": 8,
+      "kurz": "▲",
+      "name": "Eisberg"
+     },
+     {
+      "x": 3,
+      "y": 8,
+      "kurz": "▲",
+      "name": "Eisberg"
+     },
+     {
+      "x": 2,
+      "y": 7,
+      "kurz": "▲",
+      "name": "Eisberg"
+     },
+     {
+      "x": 5,
+      "y": 7,
+      "kurz": "▲",
+      "name": "Eisberg"
+     },
+     {
+      "x": 0,
+      "y": 6,
+      "kurz": "▲",
+      "name": "Eisberg"
+     },
+     {
+      "x": 3,
+      "y": 6,
+      "kurz": "▲",
+      "name": "Eisberg"
+     },
+     {
+      "x": 4,
+      "y": 5,
+      "kurz": "▲",
+      "name": "Eisberg"
+     },
+     {
+      "x": 1,
+      "y": 4,
+      "kurz": "▲",
+      "name": "Eisberg"
+     },
+     {
+      "x": 4,
+      "y": 3,
+      "kurz": "▲",
+      "name": "Eisberg"
+     },
+     {
+      "x": 5,
+      "y": 3,
+      "kurz": "▲",
+      "name": "Eisberg"
+     },
+     {
+      "x": 1,
+      "y": 2,
+      "kurz": "▲",
+      "name": "Eisberg"
+     },
+     {
+      "x": 0,
+      "y": 1,
+      "kurz": "▲",
+      "name": "Eisberg"
+     },
+     {
+      "x": 0,
+      "y": 0,
+      "kurz": "▬",
+      "name": "Die Eisdecke"
+     },
+     {
+      "x": 1,
+      "y": 0,
+      "kurz": "▬",
+      "name": "Die Eisdecke"
+     },
+     {
+      "x": 2,
+      "y": 0,
+      "kurz": "▬",
+      "name": "Die Eisdecke"
+     },
+     {
+      "x": 3,
+      "y": 0,
+      "kurz": "▬",
+      "name": "Die Eisdecke"
+     },
+     {
+      "x": 4,
+      "y": 0,
+      "kurz": "▬",
+      "name": "Die Eisdecke"
+     },
+     {
+      "x": 5,
+      "y": 0,
+      "kurz": "▬",
+      "name": "Die Eisdecke"
+     }
+    ],
+    "zuglimitPuffer": 4,
+    "rasterHinweis": "Oben Süden: die Eisdecke. Nemo findet immer eine Lücke.",
+    "tipps": [
+     "† Erst nach rechts zu den Süd-Orkneys, hinauf zum Polarkreis, nach links zum Eisfeld, dann zur Eisdecke."
+    ],
+    "minZuege": 16,
+    "notiz": "Ins Eis (Bd. 2, Kap. 13): 14. März: Treibeis unter dem 55. Breitengrad. 15. März: Die Breite der Süd-Shetland- und Süd-Orkney-Inseln liegt hinter ihnen. 16. März, acht Uhr früh: Der Nautilus kreuzt den südlichen Polarkreis. Am 16. März spaltet er ein Eisfeld wie ein Keil. 18. März: Eine endlose Schranke von Eisbergen, die Eisdecke, versperrt den Weg."
+   }
+  ],
+  "aufloesung": "Schneestürme, Nebel, der Schnee so hart, dass man ihn mit dem Beil zerhauen muss. Der Kompass irrt, weil der magnetische Südpol nahe ist. Am 18. März versperrt eine endlose Mauer aus Eisbergen den Weg: 67° 39' südlicher Breite. „Die Eisdecke“, sagt Ned. „Was dahinter ist? Eis, nichts als Eis! Zurück in den Norden muss er.“ Doch auch rückwärts geht es nicht mehr; die Wege haben sich geschlossen, und um zwei Uhr ist der Nautilus eingefroren.",
+  "belohnung": {
+   "ep": 180,
+   "perlen": 18,
+   "hinweis": "† Platzhalter"
+  },
+  "logbuch": {
+   "titel": "Südlicher Polarkreis",
+   "text": "Breitenkreis bei etwa 66,5° südlicher Breite; südlich davon geht die Sonne im Winter tagelang nicht auf."
+  },
+  "datei": "k11_l06.json"
+ },
+ {
+  "id": "k11_l07",
+  "kapitel": 11,
+  "kapitelTitel": "Tangmeer und Südpol",
+  "level": 7,
+  "titel": "Darunter her",
+  "buch": "Bd. 2, Kap. 13 (Schluss)",
+  "bild": "bilder/kap11/k11_07_darunter-her.svg",
+  "szene": "„Wir stecken fest“, sagt Arronax. „Sie sehen nur Hindernisse!“, erwidert Nemo. „Der Nautilus wird sich nicht nur befreien, er wird weiter dringen: nach dem Südpol.“ – „Dann sprengen wir die Eisdecke oder fahren darüber hinaus!“, spottet Arronax. „Nicht darüber“, sagt Nemo ruhig, „aber darunter her.“ Damit Arronax ihm keine Verwegenheit vorwirft, legt Nemo zuerst alle Einwände vor.",
+  "sternzeit": null,
+  "schritte": [
+   {
+    "mechanik": "sortieren-b",
+    "aufgabe": "Nemos Einwände: Lege jede Antwort auf den Einwand, den sie widerlegt.",
+    "tafeln": [
+     {
+      "id": "tief",
+      "name": "Das Eis reicht tief hinab"
+     },
+     {
+      "id": "luft",
+      "name": "Mehrere Tage ohne frische Luft"
+     },
+     {
+      "id": "zu",
+      "name": "Das Meer am Pol könnte zugefroren sein"
+     }
+    ],
+    "karten": [
+     {
+      "text": "Eisberge reichen höchstens dreihundert Meter tief – nichts für den Nautilus",
+      "passt": [
+       {
+        "tafel": "tief",
+        "art": "widerlegt"
+       }
+      ]
+     },
+     {
+      "text": "Die großen Behälter mit Luft füllen",
+      "passt": [
+       {
+        "tafel": "luft",
+        "art": "widerlegt"
+       }
+      ]
+     },
+     {
+      "text": "Mit dem Sporn das Eis schräg durchbohren",
+      "passt": [
+       {
+        "tafel": "zu",
+        "art": "widerlegt"
+       }
+      ]
+     },
+     {
+      "text": "Kältepol und Erdpol fallen nicht zusammen: Freies Meer ist möglich",
+      "passt": [
+       {
+        "tafel": "zu",
+        "art": "widerlegt"
+       }
+      ]
+     }
+    ],
+    "minZuege": 4,
+    "zuglimitPuffer": 2,
+    "tipps": [
+     "† Tiefe gegen Tiefe, Luft gegen Luft; Sporn und freies Meer gegen das Zufrieren."
+    ],
+    "notiz": "Einwände und Antworten (Bd. 2, Kap. 13): Auf einen Fuß Eis über dem Meer kommen drei darunter. Die Eisberge sind nicht über hundert Meter hoch, reichen also nicht über dreihundert Meter tief – nichts für den Nautilus. Für mehrere Tage ohne frische Luft schlägt Arronax vor, die großen Behälter mit Luft zu füllen. Wäre das Meer am Pol zugefroren, könnte der Nautilus mit seinem Sporn die Eisdecke schräg durchbohren. Außerdem fallen Kältepol und Erdpol nicht zusammen; dort kann freies Meer sein."
+   },
+   {
+    "mechanik": "zahlenrad",
+    "ohneZeit": true,
+    "aufgabe": "Auf einen Fuß Eis über dem Wasser kommen drei Fuß darunter.",
+    "frage": "Die Eisberge sind höchstens 100 Meter hoch. Wie tief reichen sie?",
+    "vorText": "100 × 3 =",
+    "nachText": "Meter",
+    "loesung": 300,
+    "stellen": 3,
+    "tipps": [
+     "Dreimal so tief wie hoch."
+    ]
+   }
+  ],
+  "aufloesung": "„Sie haben so viele Einwände gehabt und überwältigen mich nun mit Ihren Gründen“, sagt Nemo. Arronax übertrifft ihn schon an Kühnheit. Conseil: „Wie es meinem Herrn gefällt.“ Ned zuckt die Achseln: „Zum Pol vielleicht, aber zurück kommen Sie nicht!“ Die Pumpen pressen Luft in die Behälter, zehn Mann hauen mit Beilen das Eis um den Rumpf auf, und der Nautilus taucht. In achthundert Meter Tiefe geht es den 52. Meridian entlang nach Süden. Wieder und wieder stößt er von unten an das Eis: Es ist noch dick. Am Morgen des 19. März tritt Nemo in den Salon: „Das freie Meer!“",
+  "belohnung": {
+   "ep": 180,
+   "perlen": 18,
+   "hinweis": "† Platzhalter"
+  },
+  "logbuch": {
+   "titel": "Eisberg",
+   "text": "Schwimmender Eisberg: Der größere Teil liegt unter Wasser. Nemo rechnet mit einem Teil darüber und drei Teilen darunter."
+  },
+  "datei": "k11_l07.json"
+ },
+ {
+  "id": "k11_l08",
+  "kapitel": 11,
+  "kapitelTitel": "Tangmeer und Südpol",
+  "level": 8,
+  "titel": "Das Land am Pol",
+  "buch": "Bd. 2, Kap. 14 (erster Teil)",
+  "bild": "bilder/kap11/k11_08_das-land-am-pol.svg",
+  "szene": "Drei Grad über Null, beinahe Frühling. „Sind wir am Pol?“ – „Ich weiß es nicht. Zu Mittag nehmen wir die Höhe.“ Vor einer Insel hält der Nautilus; das Boot bringt Nemo, Arronax, Conseil und zwei Matrosen an Land. Ned bleibt an Bord. „Ihnen gehört die Ehre, zuerst dieses Land zu betreten“, sagt Arronax. Nemo springt auf den Sand, steigt auf einen Felsen und steht fünf Minuten mit gekreuzten Armen, stumm. Der Boden ist rötlicher Tuff, voller Lava und Schlacke. Mittags bleibt die Sonne hinter Nebel: „Auf morgen.“ Am nächsten Tag geht Arronax mit Conseil die Küste entlang.",
+  "sternzeit": 40,
+  "schritte": [
+   {
+    "mechanik": "sortieren-a",
+    "aufgabe": "Am Land des Pols: Vogel oder Robbe? Wische jedes Tier – oder tippe das Fach an.",
+    "tempo": 2,
+    "faecher": [
+     {
+      "id": "vogel",
+      "name": "Vögel",
+      "symbol": "🐧",
+      "richtung": "links"
+     },
+     {
+      "id": "robbe",
+      "name": "Robben und Walrosse",
+      "symbol": "🦭",
+      "richtung": "rechts"
+     }
+    ],
+    "karten": [
+     {
+      "text": "Pinguine",
+      "fach": "vogel"
+     },
+     {
+      "text": "Weiße Strandläufer mit rotem Augenring",
+      "fach": "vogel"
+     },
+     {
+      "text": "Rußfarbige Albatrosse",
+      "fach": "vogel"
+     },
+     {
+      "text": "Riesige Sturmvögel",
+      "fach": "vogel"
+     },
+     {
+      "text": "See-Elefanten mit kurzem Rüssel",
+      "fach": "robbe"
+     },
+     {
+      "text": "Robben mit Bullenbeißerkopf",
+      "fach": "robbe"
+     },
+     {
+      "text": "Walrosse mit langen Hauern",
+      "fach": "robbe"
+     }
+    ],
+    "tipps": [
+     "† Was fliegt oder watschelt und Federn hat, ist ein Vogel – auch der Pinguin."
+    ],
+    "notiz": "Tiere am Pol (Bd. 2, Kap. 14): Vögel: Pinguine, im Wasser flink, an Land schwerfällig; weiße Strandläufer mit kurzem Schnabel und rotem Ring ums Auge; rußfarbige Albatrosse mit vier Meter Flügelweite; riesige Sturmvögel. Robbenartige: Robben mit weißen Haaren und Bullenbeißerkopf; See-Elefanten mit kurzem, beweglichem Rüssel; Walrosse mit langen Hauern aus Elfenbein."
+   }
+  ],
+  "aufloesung": "„Es ist ein Glück, dass Ned nicht bei uns ist“, sagt Conseil, und Arronax stimmt zu: Nemo will nicht unnütz das Blut harmloser Tiere vergossen sehen. Die Robben lassen sich nicht stören; hinter einem Vorgebirge jauchzen Walrosse im Spiel. Auf dem Glatteis fällt Arronax hin. „Wenn mein Herr die Beine auseinanderspreizen wollte, hielte er besser das Gleichgewicht.“ Auch am 20. März zeigt sich die Sonne nicht. Morgen, am 21. März, verschwindet sie für sechs Monate. Morgen ist die letzte Gelegenheit.",
+  "belohnung": {
+   "ep": 150,
+   "perlen": 15,
+   "gegenstand": "Pinguinei",
+   "hinweis": "† Platzhalter"
+  },
+  "logbuch": {
+   "titel": "Pinguinei",
+   "text": "Arronax findet ein riesiges Pinguinei, isabellfarben, mit Zeichen wie Hieroglyphen. Conseil trägt es wie chinesisches Porzellan an Bord; es kommt in einen Glaskasten des Museums."
+  },
+  "datei": "k11_l08.json"
+ },
+ {
+  "id": "k11_l09",
+  "kapitel": 11,
+  "kapitelTitel": "Tangmeer und Südpol",
+  "level": 9,
+  "titel": "Zwölf Uhr",
+  "buch": "Bd. 2, Kap. 14 (Schluss)",
+  "bild": "bilder/kap11/k11_09_zwoelf-uhr.svg",
+  "szene": "Am 21. März klart es auf. Nemo steigt mit Chronometer, Fernrohr und Barometer auf einen fünfhundert Meter hohen Gipfel aus Porphyr und Basalt, so leicht, dass ein Gämsenjäger ihn beneiden würde. Im Norden steht die Sonne wie eine Feuerkugel, der Horizont schneidet sie schon an. „Wenn die Sonnenscheibe am 21. März um zwölf Uhr genau vom Horizont halbiert wird, bin ich am Südpol.“ Arronax hält das Chronometer mit klopfendem Herzen. „Zwölf Uhr!“ – „Der Südpol“, sagt Nemo ernst und lässt ihn durchs Fernrohr sehen. Dann zählt er auf, wer vor ihm am weitesten kam.",
+  "sternzeit": null,
+  "schritte": [
+   {
+    "mechanik": "sortieren-c",
+    "aufgabe": "Wer kam wie weit nach Süden? Ordne von Nord nach Süd. Eine Karte stimmt nicht.",
+    "plaetze": [
+     {
+      "id": "g1",
+      "label": "1."
+     },
+     {
+      "id": "g2",
+      "label": "2."
+     },
+     {
+      "id": "g3",
+      "label": "3."
+     },
+     {
+      "id": "g4",
+      "label": "4."
+     },
+     {
+      "id": "g5",
+      "label": "5."
+     },
+     {
+      "id": "g6",
+      "label": "Schluss"
+     }
+    ],
+    "karten": [
+     {
+      "id": "k1",
+      "platz": "g1",
+      "text": "Gherrick 1600: 64°"
+     },
+     {
+      "id": "k2",
+      "platz": "g2",
+      "text": "Cook 1773: 67° 30'"
+     },
+     {
+      "id": "k3",
+      "platz": "g3",
+      "text": "Cook 1774: 71° 15'"
+     },
+     {
+      "id": "k4",
+      "platz": "g4",
+      "text": "Weddell 1825: 74° 15'"
+     },
+     {
+      "id": "k5",
+      "platz": "g5",
+      "text": "James Ross: 78° 4'"
+     },
+     {
+      "id": "k6",
+      "platz": "g6",
+      "text": "Kapitän Nemo, 21. März 1868: 90°"
+     },
+     {
+      "id": "s1",
+      "platz": null,
+      "text": "Dumont d’Urville 1838: 80°"
+     }
+    ],
+    "minZuege": 6,
+    "zuglimitPuffer": 2,
+    "tipps": [
+     "† Je größer der Breitengrad, desto weiter südlich. Dumont d’Urville musste schon bei 62° 57' umkehren."
+    ],
+    "notiz": "Nemos Liste (Bd. 2, Kap. 14): 1600 erreichte der Holländer Gherrick 64° südlicher Breite. 1773 kam Cook bis 67° 30', 1774 bis 71° 15'. 1825 drang Weddell bis 74° 15'. 1838 musste Dumont d’Urville bei 62° 57' vor der Eisdecke halten. James Ross kam zuletzt bis 78° 4'. „Nun aber habe ich, Kapitän Nemo, am 21. März 1868 den Südpol unter dem 90. Grad erreicht.“\n\nAm 21. März verschwindet die Sonne am Pol für sechs Monate; die lange Polarnacht beginnt."
+   },
+   {
+    "mechanik": "zahlenrad",
+    "ohneZeit": true,
+    "aufgabe": "„Lebe wohl, Sonne!“",
+    "frage": "Am 21. März (3. Monat) verschwindet die Sonne für sechs Monate. In welchem Monat kehrt sie zurück?",
+    "vorText": "3 + 6 =",
+    "nachText": ". Monat",
+    "loesung": 9,
+    "stellen": 1,
+    "tipps": [
+     "Zähle vom März sechs Monate weiter."
+    ]
+   }
+  ],
+  "aufloesung": "„Nun aber habe ich, Kapitän Nemo, am 21. März 1868 den Südpol unter dem 90. Grad erreicht, und ich nehme von diesem Teil des Erdkreises Besitz.“ – „In wessen Namen, Kapitän?“ – „In meinem eigenen!“ Nemo entfaltet eine schwarze Flagge mit einem goldenen N. Dann wendet er sich zur Sonne, deren letzte Strahlen das Meer berühren: „Lebe wohl, Sonne, und lass eine sechsmonatige Nacht ihre Schatten über mein neues Reich breiten!“",
+  "belohnung": {
+   "ep": 250,
+   "perlen": 25,
+   "hinweis": "† Platzhalter",
+   "titel": "Zeuge am Südpol"
+  },
+  "logbuch": {
+   "titel": "Äquinoktium",
+   "text": "Tagundnachtgleiche um den 21. März und 23. September. Am Südpol geht die Sonne im März für ein halbes Jahr unter und im September wieder auf."
+  },
+  "datei": "k11_l09.json"
  }
 ];

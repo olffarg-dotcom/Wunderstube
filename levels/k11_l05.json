@@ -1,0 +1,134 @@
+{
+ "id": "k11_l05",
+ "kapitel": 11,
+ "kapitelTitel": "Tangmeer und Südpol",
+ "level": 5,
+ "titel": "Die Südwale",
+ "buch": "Bd. 2, Kap. 12 (zweiter Teil)",
+ "bild": "bilder/kap11/k11_05_die-suedwale.svg",
+ "szene": "Gegen elf Uhr gerät der Nautilus an der Oberfläche unter einen Trupp Wale. Ned erinnert sich an seine Tage als Harpunier. „Sind die hier ebenso groß wie im Norden?“ Er erzählt von Pottfischen, die man für Inseln hält, und vom Wal mit der Harpune aus der Beringstraße, den er bei Grönland fand. Dann eilt er zu Nemo und bittet um eine Jagd, „sei’s auch nur, um mein Handwerk nicht zu vergessen“.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-a",
+   "aufgabe": "Ned erzählt von Walen. Seemannsgarn oder wahr? Wische jede Karte – oder tippe das Fach an.",
+   "tempo": 2,
+   "faecher": [
+    {
+     "id": "garn",
+     "name": "Seemannsgarn",
+     "symbol": "🧶",
+     "richtung": "links"
+    },
+    {
+     "id": "wahr",
+     "name": "Wahr",
+     "symbol": "✔",
+     "richtung": "rechts"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Pottfische, die man für Inseln hält und auf denen man Feuer macht",
+     "fach": "garn"
+    },
+    {
+     "text": "Wale, die in vierzehn Tagen um die ganze Erde schwimmen",
+     "fach": "garn"
+    },
+    {
+     "text": "Wale von dreihundert Fuß Länge",
+     "fach": "garn"
+    },
+    {
+     "text": "Die Südwale sind fast ebenso groß wie die im Norden",
+     "fach": "wahr"
+    },
+    {
+     "text": "Der Nordwal wagt sich nicht in die warmen Gewässer am Äquator",
+     "fach": "wahr"
+    }
+   ],
+   "tipps": [
+    "† Was Arronax übertrieben nennt, ist Seemannsgarn. Was er selbst sagt, ist wahr."
+   ],
+   "notiz": "Wale (Bd. 2, Kap. 12): Arronax sagt, die Südwale seien fast ebenso groß wie die nördlichen; der Nordwal wage sich nicht in die warmen Gewässer des Äquators. Ned erzählt, man halte Pottfische für Inseln und mache Feuer auf ihnen; Wale könnten in vierzehn Tagen um die Erde schwimmen; es gebe dreihundert Fuß lange Wale. Arronax nennt solches übertrieben, Ned selbst glaubt „nicht allzuviel“ daran.\n\nNemo zu Neds Bitte: „Wir brauchen an Bord keinen Tran. Hier wäre es töten, nur um zu töten. So hat man bereits die ganze Baffinsbai verödet. Lasst die armen Wale in Ruhe, die an Pottfischen, Schwert- und Sägefischen schon genug Feinde haben.“ Den Dugong im Roten Meer erlaubte er, um der Mannschaft frisches Fleisch zu verschaffen."
+  },
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Ned bittet um eine Jagd. Lege jede Antwort Nemos auf die Tafel, zu der sie gehört.",
+   "tafeln": [
+    {
+     "id": "bitte",
+     "name": "Neds Bitte: eine Jagd auf die Wale"
+    },
+    {
+     "id": "dugong",
+     "name": "Der Dugong im Roten Meer"
+    }
+   ],
+   "karten": [
+    {
+     "text": "„Wir brauchen an Bord keinen Tran.“",
+     "passt": [
+      {
+       "tafel": "bitte",
+       "art": "widerlegt"
+      }
+     ]
+    },
+    {
+     "text": "„Hier wäre es töten, nur um zu töten.“",
+     "passt": [
+      {
+       "tafel": "bitte",
+       "art": "widerlegt"
+      }
+     ]
+    },
+    {
+     "text": "„So hat man bereits die ganze Baffinsbai verödet.“",
+     "passt": [
+      {
+       "tafel": "bitte",
+       "art": "widerlegt"
+      }
+     ]
+    },
+    {
+     "text": "„Die Wale haben an Pottfischen, Schwert- und Sägefischen Feinde genug.“",
+     "passt": [
+      {
+       "tafel": "bitte",
+       "art": "widerlegt"
+      }
+     ]
+    },
+    {
+     "text": "„Frisches Fleisch für die Mannschaft.“",
+     "passt": [
+      {
+       "tafel": "dugong",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 5,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Alles spricht gegen die Waljagd; nur das frische Fleisch erklärt den Dugong."
+   ]
+  }
+ ],
+ "aufloesung": "Ned pfeift halblaut seinen Yankee Doodle, steckt die Hände in die Taschen und dreht sich um. Doch Nemo hat Recht: Der Eifer der Walfänger wird diese Tiere einmal ausrotten. Acht Meilen entfernt nähern sich Pottfische, die Feinde der Wale. Eine Stunde lang wirft sich der Nautilus mit seinem Sporn zwischen sie und die Wale. Danach ist Neds Begeisterung verflogen: „Ich bin kein Metzger, sondern ein Jäger, und das ist eine Metzelei.“ – „Jeder hat seine Waffe“, sagt Nemo und blickt ihn scharf an. Von nun an wird Neds Stimmung gegen Nemo immer übler.",
+ "belohnung": {
+  "ep": 180,
+  "perlen": 18,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Pottfisch",
+  "text": "Alter Name des Pottwals: bis fünfundzwanzig Meter lang, der riesige Kopf ein Drittel des Körpers, kräftige Zähne. Im Kopf trägt er das kostbare Walrat."
+ }
+}
