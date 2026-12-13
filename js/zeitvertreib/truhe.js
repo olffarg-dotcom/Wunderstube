@@ -38,7 +38,7 @@
         truhe.replaceChildren(...g.map((v, p) => $('div', {
           class: 'tt-zelle' + (sperr.has(p) ? ' sperr' : '') + (v >= 0 ? ' voll' : ''),
           style: v >= 0 ? `background:${FARBEN[v % FARBEN.length]}` : '',
-          onclick: () => { if (v >= 0 && !vorbei) { teile[v].ort = null; raus++; zeichnen(); } } })));
+          onclick: () => { if (v >= 0 && !vorbei) { teile[v].ort = null; raus++; WsFx.ton('plopp'); zeichnen(); const f = ablage.lastChild; if (f) WsFx.auftauchen(f.firstChild, 260); } } })));
         const gr = Math.min(22, Math.floor(truhe.getBoundingClientRect().width / Math.max(B, 6) * 0.55)) || 18;
         ablage.replaceChildren(...teile.filter(t => !t.ort).map(t => { const el = teilEl(t, gr); ziehbar(el, t); return $('div', { class: 'tt-fach' }, el); }));
       }
@@ -51,7 +51,7 @@
           const w = Math.max(...t.c.map(p => p[0])) + 1, h = Math.max(...t.c.map(p => p[1])) + 1;
           const bewegen = ev => {
             if (!geist && Math.hypot(ev.clientX - sx, ev.clientY - sy) < 8) return;
-            if (!geist) { geist = teilEl(t, zelle - 2); geist.classList.add('tt-geist'); document.body.append(geist); el.style.opacity = '.3'; }
+            if (!geist) { if (window.Klang) Klang.tipp(); geist = teilEl(t, zelle - 2); geist.classList.add('tt-geist'); document.body.append(geist); el.style.opacity = '.3'; }
             const gx = ev.clientX - w * zelle / 2, gy = ev.clientY - h * zelle - 30;
             const r = truhe.getBoundingClientRect(), ox = Math.round((gx - r.left) / zelle), oy = Math.round((gy - r.top) / zelle);
             ziel = passt(t, ox, oy) ? [ox, oy] : null;
@@ -60,9 +60,13 @@
           };
           const ende = () => {
             document.removeEventListener('pointermove', bewegen); document.removeEventListener('pointerup', ende); document.removeEventListener('pointercancel', ende);
-            if (!geist) { if (L.drehen) { t.c = rot(t.c); zeichnen(); } return; } // Antippen = drehen
+            if (!geist) { if (L.drehen) { t.c = rot(t.c); WsFx.ton('drehen'); zeichnen(); } return; } // Antippen = drehen
             geist.remove();
-            if (ziel) { t.ort = ziel; zeichnen(); pruefen(); } else zeichnen();
+            if (ziel) {
+              t.ort = ziel; WsFx.ton('einrasten'); zeichnen();
+              t.c.forEach(([x, y], j) => { const c = truhe.children[(ziel[1] + y) * B + ziel[0] + x]; if (c && c.animate) c.animate([{ filter: 'brightness(1.5)', transform: 'scale(.85)' }, { filter: 'none', transform: 'scale(1)' }], { duration: WsFx.ruhig ? 80 : 260, delay: WsFx.ruhig ? 0 : j * 25, easing: 'cubic-bezier(.3,1.6,.5,1)', fill: 'backwards' }); });
+              pruefen();
+            } else { WsFx.ton('nein'); zeichnen(); }
           };
           document.addEventListener('pointermove', bewegen); document.addEventListener('pointerup', ende); document.addEventListener('pointercancel', ende);
         });
@@ -70,6 +74,7 @@
       function pruefen() {
         if (teile.every(t => t.ort)) {
           vorbei = true; const s = raus === 0 ? 3 : raus <= 3 ? 2 : 1;
+          WsFx.ton('fertig'); [...truhe.children].forEach((c, i) => setTimeout(() => WsFx.funkenAn(c, '#e3b740', 2, 18), WsFx.ruhig ? 0 : 200 + i * 10));
           setTimeout(() => ctx.gewonnen(s, raus ? `${raus}-mal herausgenommen.` : 'Ohne ein Teil herauszunehmen!'), 400);
         }
       }

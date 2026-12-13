@@ -27,10 +27,11 @@
         const z = $('button', { class: 'br-feld' + (fels.has(p) ? ' fels' : '') + (quellen.has(p) ? ' quelle' : ''), disabled: fels.has(p), 'aria-label': fels.has(p) ? 'Felsen' : 'Rinne', onclick: () => drehen(p) });
         netz.append(z); return z;
       });
-      function nass() {
+      let warNass = null;
+      function nass() { // Breitensuche: Reihenfolge = Fließweg des Wassers
         const w = new Set(), q = [...quellen]; q.forEach(p => w.add(p));
         while (q.length) {
-          const p = q.pop(), x = p % B, y = Math.floor(p / B);
+          const p = q.shift(), x = p % B, y = Math.floor(p / B);
           DIR.forEach(([dx, dy, bit, gegen]) => {
             if (!(m[p] & bit)) return; const a = x + dx, b = y + dy; if (a < 0 || b < 0 || a >= B || b >= H) return;
             const n = b * B + a; if (fels.has(n) || w.has(n) || !(m[n] & gegen)) return; w.add(n); q.push(n);
@@ -46,7 +47,8 @@
       }
       function zeichnen() {
         ctx.anzeige(`Drehungen ${drehungen} / ${grenze3}`);
-        const w = nass();
+        const w = nass(), neu = warNass ? [...w].filter(p => !warNass.has(p)) : [];
+        warNass = w;
         zellen.forEach((z, p) => {
           if (fels.has(p)) { z.innerHTML = '<svg viewBox="0 0 48 48"><path d="M8 38 12 16 24 9 37 14 42 32 34 40Z" fill="#6f665a" stroke="#2a2118" stroke-width="2"/></svg>'; return; }
           // Grundform in Ausgangslage zeichnen, Drehung per CSS (animiert)
@@ -58,16 +60,22 @@
             (quellen.has(p) ? '<circle cx="24" cy="24" r="10" fill="#2f5d8a" stroke="#2a2118" stroke-width="2.5"/><circle cx="24" cy="24" r="4" fill="#e8f2f8"/>' :
               [1, 2, 4, 8].filter(b => basis & b).length === 1 ? `<circle cx="24" cy="24" r="8" fill="${nassJa ? '#4a8fc0' : '#a39a8a'}" stroke="#2a2118" stroke-width="2.5"/>` : '') + '</svg>';
         });
+        // neu benetzte Rinnen leuchten nacheinander auf – das Wasser fließt sichtbar weiter
+        if (neu.length) {
+          WsFx.ton('wasser');
+          neu.forEach((p, i) => { const el = zellen[p]; if (el.animate) el.animate([{ filter: 'brightness(1.7) drop-shadow(0 0 6px #9fd0f0)' }, { filter: 'none' }], { duration: WsFx.ruhig ? 120 : 420, delay: WsFx.ruhig ? 0 : i * 55, easing: 'ease-out', fill: 'backwards' }); });
+        }
       }
       function drehen(p) {
         if (vorbei || fels.has(p)) return;
-        m[p] = dreh(m[p]); winkel[p]++; drehungen++;
+        m[p] = dreh(m[p]); winkel[p]++; drehungen++; WsFx.ton('drehen');
         const svg = zellen[p].querySelector('svg'); if (svg) svg.style.transform = `rotate(${winkel[p] * 90}deg)`;
-        setTimeout(() => { if (!vorbei) { zeichnen(); pruefen(); } }, 130);
+        setTimeout(() => { if (!vorbei) { zeichnen(); pruefen(); } }, WsFx.ruhig ? 60 : 190);
       }
       function pruefen() {
         if (nass().size + fels.size === B * H && !offen()) {
-          vorbei = true;
+          vorbei = true; WsFx.ton('fertig');
+          zellen.forEach((z, i) => setTimeout(() => WsFx.funkenAn(z, '#9fd0f0', 3, 20), WsFx.ruhig ? 0 : i * 12));
           const s = drehungen <= grenze3 ? 3 : drehungen <= grenze2 ? 2 : 1;
           setTimeout(() => ctx.gewonnen(s, `${drehungen} Drehungen (Richtwert ${grenze3}).`), 450);
         }

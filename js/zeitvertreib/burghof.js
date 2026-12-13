@@ -39,7 +39,7 @@
               'aria-label': i === 0 ? 'Kutsche' : `Wagen ${i}`,
               style: `left:${w.x / N * 100}%;top:${w.y / N * 100}%;width:${(w.h ? w.l : 1) / N * 100}%;height:${(w.h ? 1 : w.l) / N * 100}%;${i ? `--f:${FARBEN[i % FARBEN.length]}` : ''}` },
               (() => { const e = $('span'); if (i === 0) e.innerHTML = WS_SYMBOL.svg('goldschmied'); return e; })());
-            ziehbar(el, i); return el;
+            el._obj = w; ziehbar(el, i); return el;
           }));
       }
       function ziehbar(el, i) {
@@ -49,7 +49,7 @@
           const w = wagen[i], start = w.h ? w.x : w.y, [lo, hi] = grenzen(i);
           const zelle = hof.getBoundingClientRect().width / N, s0 = w.h ? e.clientX : e.clientY;
           try { el.setPointerCapture(e.pointerId); } catch (_) {}
-          el.classList.add('greifen');
+          el.classList.add('greifen'); if (window.Klang) Klang.tipp();
           const bewegen = ev => {
             const d = ((w.h ? ev.clientX : ev.clientY) - s0) / zelle;
             const p = Math.max(lo, Math.min(hi, start + d));
@@ -60,8 +60,9 @@
             el.removeEventListener('pointermove', bewegen); el.removeEventListener('pointerup', ende); el.removeEventListener('pointercancel', ende);
             el.classList.remove('greifen');
             const p = el._p != null ? el._p : start; el._p = null;
-            if (p !== start) { verlauf.push(wagen.map(v => ({ ...v }))); if (w.h) w.x = p; else w.y = p; zuege++; }
-            zeichnen(); pruefen();
+            if (p !== start) { verlauf.push(wagen.map(v => ({ ...v }))); if (w.h) w.x = p; else w.y = p; zuege++; WsFx.ton('schieben'); }
+            const alt = WsFx.merken([el]);
+            zeichnen(); WsFx.gleiten([...hof.querySelectorAll('.bh-wagen')], alt, { ms: 140, feder: false }); pruefen();
           };
           el.addEventListener('pointermove', bewegen); el.addEventListener('pointerup', ende); el.addEventListener('pointercancel', ende);
         });
@@ -70,11 +71,12 @@
         if (wagen[0].x === N - 2 && !vorbei) {
           vorbei = true;
           const s = zuege <= L.min ? 3 : zuege <= Math.ceil(L.min * 1.5) + 2 ? 2 : 1;
-          hof.querySelector('.kutsche').classList.add('hinaus');
+          const k = hof.querySelector('.kutsche'); k.classList.add('hinaus');
+          WsFx.ton('fertig'); WsFx.funkenAn(k, '#e3b740', 14, 50);
           setTimeout(() => ctx.gewonnen(s, `${zuege} Züge (kleinstmöglich ${L.min}).`), 700);
         }
       }
-      function zurueck() { const v = verlauf.pop(); if (!v) return; v.forEach((w, i) => Object.assign(wagen[i], w)); zuege++; zeichnen(); }
+      function zurueck() { const v = verlauf.pop(); if (!v) return; const alt = WsFx.merken([...hof.querySelectorAll('.bh-wagen')]); v.forEach((w, i) => Object.assign(wagen[i], w)); zuege++; WsFx.ton('zurueck'); zeichnen(); WsFx.gleiten([...hof.querySelectorAll('.bh-wagen')], alt, { ms: 220, feder: false }); }
       zeichnen();
       return { stopp() { vorbei = true; }, _test: { wagen, schiebe(i, p) { verlauf.push(wagen.map(v => ({ ...v }))); if (wagen[i].h) wagen[i].x = p; else wagen[i].y = p; zuege++; zeichnen(); pruefen(); }, grenzen } };
     }

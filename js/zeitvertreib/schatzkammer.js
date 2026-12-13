@@ -35,7 +35,7 @@
     starten(feld, ctx) {
       const { $ } = ctx, L = ctx.lv;
       const k = L.kacheln.map(([x, y, l, s], i) => ({ i, x, y, l, s, weg: false }));
-      const leiste = []; let rueckholer = 2, benutzt = 0, vorbei = false; const verlauf = [];
+      const leiste = []; let rueckholer = 2, benutzt = 0, vorbei = false, laeuft = false; const verlauf = [];
       ctx.aufgabe('Freie Kacheln antippen – drei gleiche verschwinden.');
       const minX = Math.min(...k.map(o => o.x)), maxX = Math.max(...k.map(o => o.x)) + 2, minY = Math.min(...k.map(o => o.y)), maxY = Math.max(...k.map(o => o.y)) + 2;
       const kammer = $('div', { class: 'sk-kammer', style: `aspect-ratio:${maxX - minX}/${(maxY - minY) * 1.15}` });
@@ -43,30 +43,47 @@
       feld.append(kammer, elLeiste);
       const frei = o => !k.some(p => !p.weg && deckt(o, p));
       const svgEl = (html, tag = 'span') => { const e = document.createElement(tag); e.innerHTML = html; return e; };
-      function zeichnen() {
+      function zeichnen(lst = leiste) {
         ctx.anzeige(`Rest ${k.filter(o => !o.weg).length}`);
         ctx.rueck(zurueck, verlauf.length > 0 && rueckholer > 0);
         kammer.replaceChildren(...k.filter(o => !o.weg).sort((a, b) => a.l - b.l).map(o => {
           const f = frei(o), zeig = f || !L.verdeckt;
           return $('button', { class: 'sk-kachel' + (f ? ' frei' : ' bedeckt'), disabled: !f,
             style: `left:${(o.x - minX) / (maxX - minX) * 100}%;top:${(o.y - minY) / (maxY - minY) * 100}%;width:${200 / (maxX - minX)}%;height:${200 / (maxY - minY)}%;z-index:${o.l + 1};--l:${o.l}`,
-            'aria-label': zeig ? SYM[o.s][0] : 'verdeckt', onclick: () => nehmen(o) }, zeig ? svgEl(bild(o.s)) : $('span', { class: 'sk-zu', text: '?' }));
+            'aria-label': zeig ? SYM[o.s][0] : 'verdeckt', onclick: () => nehmen(o) }, zeig ? (() => { const e = svgEl(bild(o.s)); e._obj = o; return e; })() : $('span', { class: 'sk-zu', text: '?' }));
         }));
-        elLeiste.replaceChildren(...Array.from({ length: L.leiste }, (_, j) => $('div', { class: 'sk-platz' }, leiste[j] != null ? svgEl(bild(leiste[j].s), 'span') : null)));
+        elLeiste.replaceChildren(...Array.from({ length: L.leiste }, (_, j) => $('div', { class: 'sk-platz' }, lst[j] != null ? (() => { const e = svgEl(bild(lst[j].s), 'span'); e._obj = lst[j]; return e; })() : null)));
       }
-      function nehmen(o) {
-        if (vorbei || o.weg || !frei(o)) return;
+      async function nehmen(o) {
+        if (vorbei || laeuft || o.weg || !frei(o)) return;
+        laeuft = true;
         verlauf.push({ o, leiste: leiste.slice() });
+        const alt = WsFx.merken([...kammer.querySelectorAll('span'), ...elLeiste.querySelectorAll('span')]);
         o.weg = true;
         // gleiche Symbole in der Leiste zusammenstellen
         const pos = leiste.map(x => x.s).lastIndexOf(o.s); leiste.splice(pos >= 0 ? pos + 1 : leiste.length, 0, o);
-        const gleiche = leiste.filter(x => x.s === o.s);
-        if (gleiche.length >= 3) { for (const g of gleiche.slice(0, 3)) leiste.splice(leiste.indexOf(g), 1); verlauf.length = 0; }
+        WsFx.ton('plopp');
         zeichnen();
+        // Kachel fliegt in die Leiste, Nachbarn rücken weich zur Seite; frei gewordene Kacheln tauchen auf
+        await WsFx.gleiten([...elLeiste.querySelectorAll('span')], alt, { ms: 230, feder: true, neu: 'auftauchen' });
+        const gleiche = leiste.filter(x => x.s === o.s);
+        if (gleiche.length >= 3) {
+          const drei = gleiche.slice(0, 3), els = [...elLeiste.querySelectorAll('span')].filter(e => drei.includes(e._obj));
+          WsFx.ton('kette', 3);
+          await WsFx.leuchten(els, 170);
+          els.forEach(e => WsFx.funkenAn(e, '#e3b740', 7, 30));
+          await WsFx.platzen(els, 170);
+          const alt2 = WsFx.merken([...elLeiste.querySelectorAll('span')]);
+          for (const g of drei) leiste.splice(leiste.indexOf(g), 1); verlauf.length = 0;
+          zeichnen();
+          await WsFx.gleiten([...elLeiste.querySelectorAll('span')], alt2, { ms: 200, feder: false });
+        }
+        laeuft = false;
         if (k.every(x => x.weg) && !leiste.length) {
-          vorbei = true; const s = benutzt === 0 ? 3 : benutzt === 1 ? 2 : 1;
+          vorbei = true; WsFx.ton('fertig'); const s = benutzt === 0 ? 3 : benutzt === 1 ? 2 : 1;
           setTimeout(() => ctx.gewonnen(s, benutzt ? `Rückholer ${benutzt}-mal benutzt.` : 'Ohne Rückholer!'), 400);
         } else if (leiste.length >= L.leiste) {
+          WsFx.ton('nein'); WsFx.wackeln(elLeiste);
           if (rueckholer > 0) ctx.meldung('Leiste voll – Rückholer ↶ benutzen?', 2200);
           else { vorbei = true; setTimeout(() => ctx.verloren('Die Leiste ist voll.', `Nur noch ${k.filter(x => !x.weg).length} Kacheln übrig.`), 400); }
         }
@@ -74,8 +91,11 @@
       function zurueck() {
         if (rueckholer <= 0) return;
         const v = verlauf.pop(); if (!v) return;
+        if (laeuft) { verlauf.push(v); return; }
+        const alt = WsFx.merken([...kammer.querySelectorAll('span'), ...elLeiste.querySelectorAll('span')]);
         v.o.weg = false; leiste.splice(0, leiste.length, ...v.leiste); rueckholer--; benutzt++;
-        zeichnen();
+        WsFx.ton('zurueck'); zeichnen();
+        WsFx.gleiten([...kammer.querySelectorAll('span'), ...elLeiste.querySelectorAll('span')], alt, { ms: 240, feder: false, neu: null });
       }
       zeichnen();
       return { stopp() { vorbei = true; }, _test: { k, frei, nehmen } };

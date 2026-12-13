@@ -136,7 +136,7 @@
     const elAnzeige = $('div', { class: 'anzeige', 'aria-live': 'polite' });
     const elRueck = $('button', { 'aria-label': 'Zug zurücknehmen', text: '↶', disabled: true, hidden: true });
     const elAufgabe = $('div', { class: 'aufgabe zv-aufgabe' });
-    const feld = $('div', { class: 'feld zv-feld' });
+    const feld = $('div', { class: 'feld zv-feld', 'data-still': true }); // Spiele spielen ihre eigenen Geräusche (Klang.spiel)
     const zurueck = () => level ? pfad(sp) : sammlung();
     const el = $('div', { class: `schirm zv ws zv-${sp.id}` },
       $('div', { class: 'leiste' },
@@ -154,7 +154,7 @@
       const o = $('div', { class: 'overlay', role: 'dialog', 'aria-label': titel },
         $('div', { class: 'karton' }, $('h2', { text: titel }), inhalt,
           knoepfe.map(([t, f, haupt]) => $('button', { class: haupt ? 'haupt' : '', text: t, onclick: () => { o.remove(); f && f(); } }))));
-      el.append(o); return o;
+      el.append(o); if (window.WsFx) WsFx.auftauchen(o.firstChild, 340); return o;
     }
     let inst = null;
     function abschluss(s, zeilen, knoepfe, extra) {
@@ -164,11 +164,22 @@
       const b = s > 0 ? K.gutschrift(soll) : null;
       const lohn = b ? [`+${b.perlen} Perlen`, b.rp ? `+${b.rp} Reisepunkte` : (soll.rp ? 'Tagesgrenze für Reisepunkte erreicht' : null)].filter(Boolean).join(' · ') : null;
       overlay(s > 0 ? (meister ? 'Meisterstück!' : 'Geschafft') : 'Knapp daneben', [
-        s > 0 ? $('div', { class: 'grosse-sterne', 'aria-label': `${s} von 3 Sternen`, text: sterneText(s) }) : null,
+        s > 0 ? sterneZeigen(s) : null,
         ...zeilen.filter(Boolean).map(z => $('p', { text: z })),
         lohn ? $('p', { class: 'ws-lohn', text: lohn }) : null,
         extra || null
       ], knoepfe);
+    }
+    // Sterne nacheinander aufleuchten lassen, mit Funken und Glockenton
+    function sterneZeigen(s) {
+      const box = $('div', { class: 'grosse-sterne', 'aria-label': `${s} von 3 Sternen` });
+      for (let i = 0; i < 3; i++) box.append($('span', { class: 'ws-stern' + (i < s ? ' an' : ''), text: i < s ? '★' : '☆' }));
+      if (window.WsFx) setTimeout(() => [...box.children].forEach((st, i) => {
+        if (i >= s) return;
+        WsFx.auftauchen(st, 420, 150 + i * 260);
+        setTimeout(() => { if (window.Klang) Klang.ereignis('stern'); WsFx.funkenAn(st, '#e3b740', 10, 46); }, (WsFx.ruhig ? 60 : 330) + i * (WsFx.ruhig ? 90 : 260));
+      }), 0);
+      return box;
     }
     const ctx = {
       $, level, lv, meister, zufall: zufall((level || Date.now()) * 7919 + sp.id.length),
