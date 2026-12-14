@@ -1,0 +1,91 @@
+{
+ "id": "ss03_l01",
+ "kapitel": 3,
+ "kapitelTitel": "Nächtliche Kämpfe",
+ "level": 1,
+ "titel": "Am Black-bear-Fluss",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss03_01_das-rafterlager.svg",
+ "szene": "Am hohen Ufer des Black-bear-Flusses brannte ein großes Feuer. Es beleuchtete ein seltsames Blockhaus: Von vier Bäumen hatte man die Wipfel abgesägt und auf die Stümpfe ein Dach aus gespaltenen Brettern gelegt. Um das Feuer saßen etwa zwanzig wilde Gestalten mit wettergegerbten Gesichtern. Über der Flamme hing ein Kessel voll Fleisch, daneben standen zwei ausgehöhlte Riesenkürbisse mit Met. An der Hauswand lehnten Äxte, Beile und große Sägen. Das waren die Rafters, zu denen der schwarze Tom gehörte.",
+ "sternzeit": 50,
+ "schritte": [
+  {
+   "mechanik": "sortieren-a",
+   "aufgabe": "Farmer, Rafter oder Trapper? Wische jede Karte in ihr Fach – oder tippe das Fach an.",
+   "tempo": 3,
+   "faecher": [
+    {
+     "id": "farmer",
+     "name": "Farmer",
+     "symbol": "🌾",
+     "richtung": "links"
+    },
+    {
+     "id": "rafter",
+     "name": "Rafter",
+     "symbol": "🪓",
+     "richtung": "rechts"
+    },
+    {
+     "id": "trapper",
+     "name": "Trapper",
+     "symbol": "🪤",
+     "richtung": "oben"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Ist sesshaft",
+     "fach": "farmer"
+    },
+    {
+     "text": "Steht der Zivilisation am nächsten",
+     "fach": "farmer"
+    },
+    {
+     "text": "Rodet und sät",
+     "fach": "farmer"
+    },
+    {
+     "text": "Schlägt Holz auf Land, das ihm nicht gehört",
+     "fach": "rafter"
+    },
+    {
+     "text": "Nimmt nur die besten Stämme und lässt die Kronen liegen",
+     "fach": "rafter"
+    },
+    {
+     "text": "Verbindet die Stämme zu Flößen und verkauft sie flussabwärts",
+     "fach": "rafter"
+    },
+    {
+     "text": "Stellt Fallen",
+     "fach": "trapper"
+    },
+    {
+     "text": "Führt ein fast ganz wildes Leben",
+     "fach": "trapper"
+    },
+    {
+     "text": "Zieht allein durch die Wildnis†",
+     "fach": "trapper"
+    }
+   ],
+   "tipps": [
+    "† Der Farmer bleibt, der Rafter fällt Bäume, der Trapper jagt mit Fallen."
+   ],
+   "notiz": "Allein kann ein Rafter nicht arbeiten; meist tun sich vier bis zehn zusammen. Er fällt die Bäume, schneidet die Stämme zu und schwimmt auf den Flößen abwärts, um das Holz irgendwo zu verkaufen. Der Farmer dagegen gehört zu den sesshaften Leuten. Der Trapper, der Fallensteller, führt ein beinahe wildes Leben."
+  }
+ ],
+ "aufloesung": "Der Rafter stand zwischen Farmer und Fallensteller. Er zog von einem Staat in den andern und fragte selten, wem das Land gehörte, auf dem er Holz schlug. Gern gesehen war er nicht, denn wo er gewesen war, wuchs aus den liegen gelassenen Wipfeln ein Dickicht, gegen das selbst Axt und Feuer wenig vermochten. Aber er war kräftig und kühn, und mit zwanzig Rafters wagte niemand Streit. Einige von ihnen gingen nicht in den Wald, sondern auf die Jagd: Sie »machten Fleisch« für die anderen.",
+ "belohnung": {
+  "ep": 100,
+  "perlen": 10,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Met",
+  "text": "Gegorenes Honigwasser, eines der ältesten Getränke der Welt. Die Rafters tranken es aus ausgehöhlten Kürbissen. Sachinfo†."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss03_01b_das-floss.svg"
+}

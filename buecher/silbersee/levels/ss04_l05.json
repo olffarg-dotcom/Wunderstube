@@ -1,0 +1,112 @@
+{
+ "id": "ss04_l05",
+ "kapitel": 4,
+ "kapitelTitel": "Der Vergeltung entronnen",
+ "level": 5,
+ "titel": "Die Spur im Wasser",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss04_05_die-spur-im-wasser.svg",
+ "szene": "»Man wird morgen früh unsere Spur suchen«, sagte der Cornel zu den drei Tramps. »Wir dürfen keine Fährte machen.« – »Das geht nur im Wasser.« – »So fahren wir.« Neben dem Blockhaus führte eine steile Rutschbahn zum Fluss hinab. Unten lagen drei Kanus aus Baumrinde, mit Harz gedichtet. Einer der Tramps wollte flussaufwärts rudern. »Falsch!«, sagte der Cornel.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Entscheide wie die Westmänner.",
+   "frage": "Der Cornel will nach Norden ins Kansas. Wohin rudert er zuerst?",
+   "optionen": [
+    {
+     "text": "Flussabwärts",
+     "richtig": true
+    },
+    {
+     "text": "Flussaufwärts"
+    },
+    {
+     "text": "Ans andere Ufer"
+    }
+   ],
+   "tipps": [
+    "† Er will Old Firehand irreführen."
+   ],
+   "notiz": "Der Cornel: »Allerdings wollen wir zum großen Tramp-Meeting. Aber das wird dieser Old Firehand erfahren, denn er presst es den Gefangenen sicher aus. Er wird uns also morgen flussaufwärts suchen; wir müssen deshalb abwärts, um ihn irrezuführen.« – »Wir fahren bis zur nächsten Prairie, versenken die Boote und holen uns Pferde. Dann geht es rasch nach Norden.« Jede Raftergesellschaft braucht Boote für ihre Arbeit."
+  },
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Der Plan des Cornel: Lege die Schritte in die richtige Reihenfolge.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "Schluss"
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Alle drei Kanus mitnehmen, damit niemand folgen kann"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Im Schatten des Ufers am Feuerschein vorbei"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Flussabwärts bis zur nächsten Prairie"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Die Boote versenken"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Bei den Indianern dort Pferde stehlen"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Rasch nach Norden zum Tramp-Meeting"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Erst die Boote, dann der Fluss, dann Pferde – und zuletzt nach Norden."
+   ]
+  }
+ ],
+ "aufloesung": "Als die Rafters mit den Pferden und Gefangenen oben ankamen, war von ihrem Haus nur noch Glut übrig. Werkzeuge, Waffen und Pulver waren verbrannt. Hundert Flüche flogen in die Nacht. »Ich habe gedacht, dass der Cornel so etwas tun wird«, sagte Old Firehand. »Aber lasst es euch nicht zu Herzen gehen. Wenn ihr meinen Vorschlag annehmt, bekommt ihr bald mehr als vollen Ersatz.« Draußen auf der Mitte des Flusses glitten die Kanus des Cornel unbemerkt davon.",
+ "belohnung": {
+  "ep": 140,
+  "perlen": 14,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Rindenkanu",
+  "text": "Ein leichtes Boot, nach indianischer Weise aus Baumrinde gebaut und mit Harz abgedichtet. Jedes Kanu der Rafters fasste vier Personen."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss04_05b_die-rutschbahn.svg"
+}

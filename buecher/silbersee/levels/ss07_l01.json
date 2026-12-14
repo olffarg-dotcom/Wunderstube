@@ -1,0 +1,131 @@
+{
+ "id": "ss07_l01",
+ "kapitel": 7,
+ "kapitelTitel": "Im Kampf um Butlers Farm",
+ "level": 1,
+ "titel": "Eine Farm wie eine Festung",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss07_01_eine-farm-wie-eine-festung.svg",
+ "szene": "Am frühen Morgen führte Old Firehand die Gefährten auf das flache Dach des Farmhauses. Im Morgenlicht sah das Gebäude ganz anders aus als in der düsteren Nacht. Nach Osten und Norden reichte der Blick weit über die wellige Grasprairie, nach Süden und Westen über Maisfelder. »Wenn die Tramps draußen stehen, können wir doch nicht zum Fluss, um Wasser zu schöpfen!«, sagte Droll. Old Firehand lächelte. »Hier ist alles für den Kriegsfall angelegt.«",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Eine Farm wie eine Festung: Lege jede Karte auf ihre Tafel.",
+   "tafeln": [
+    {
+     "id": "schutz",
+     "name": "Schutz gegen den Angriff"
+    },
+    {
+     "id": "vorrat",
+     "name": "Wasser und Vorräte"
+    },
+    {
+     "id": "geheim",
+     "name": "Das Geheimnis hinter dem Haus"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Hohe Adobemauer mit Schießscharten",
+     "passt": [
+      {
+       "tafel": "schutz",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Breite Mauerbänke zum Hinüberschießen",
+     "passt": [
+      {
+       "tafel": "schutz",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Die Furt mit Verhauen gesperrt",
+     "passt": [
+      {
+       "tafel": "schutz",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Die Herden zum Nachbarn getrieben",
+     "passt": [
+      {
+       "tafel": "vorrat",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Große Vorräte in den Kellern",
+     "passt": [
+      {
+       "tafel": "vorrat",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Ein Brunnenloch im Keller für die Menschen",
+     "passt": [
+      {
+       "tafel": "vorrat",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Eine hölzerne Falltür hinter dem Haus",
+     "passt": [
+      {
+       "tafel": "geheim",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Ein überwölbter Kanal zum Fluss, das Wasser reicht bis an die Brust",
+     "passt": [
+      {
+       "tafel": "geheim",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Die Mündung mit Büschen und Schlinggewächsen versteckt",
+     "passt": [
+      {
+       "tafel": "geheim",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 9,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Mauer und Furt schützen, der Keller versorgt – und die Falltür führt heimlich zum Fluss."
+   ],
+   "notiz": "Old Firehand: »In einem der Keller ist ein Brunnenloch, das gutes Trinkwasser für die Menschen liefert, und für die Tiere ist durch den Kanal gesorgt. Hinter dem Hause könnt Ihr eine hölzerne Falltür bemerken. Öffnet man sie, so sieht man Treppenstufen, die zum überwölbten Kanal führen, der draußen mit dem Flusse in Verbindung steht.« – »Ist er tief?« – »Mannestief. Das Wasser reicht einem fast bis an die Brust.« – »Und seine Mündung ist offen?« – »O nein. Der Feind darf sie nicht bemerken; darum ist das Ufer dort dicht mit Büschen und Schlinggewächsen bepflanzt.« Die Furt war in der Nacht durch Verhaue unzugänglich gemacht, die Herden zum nächsten Nachbarn getrieben worden."
+  }
+ ],
+ "aufloesung": "»Gibt es denn einen Kanal?«, fragte Droll und ließ sich alles ganz genau beschreiben. Eine bestimmte Absicht hatte er dabei noch nicht. Aber später sollte ihm dieses Wissen außerordentlich zustattenkommen. Gegen Mittag zog eine lange Reihe von Cheyenne und Arapaho im Gänsemarsch durch das Tor, über zweihundert Mann, an der Spitze der Häuptling der Osagen. Old Firehand teilte sie in zwei Trupps: Einer blieb auf der Farm, der andere bewachte unter der guten Sonne die Herden beim Nachbarn.",
+ "belohnung": {
+  "ep": 100,
+  "perlen": 10,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Adobe",
+  "text": "Luftgetrocknete Ziegel aus Lehm, Sand und Stroh, im Südwesten Nordamerikas seit Jahrhunderten gebräuchlich. Mauern daraus sind dick und halten im Sommer kühl. Sachinfo†."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss07_01b_die-falltuer.svg"
+}

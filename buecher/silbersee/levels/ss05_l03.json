@@ -1,0 +1,105 @@
+{
+ "id": "ss05_l03",
+ "kapitel": 5,
+ "kapitelTitel": "Indianisches Meisterstück",
+ "level": 3,
+ "titel": "Uncle dichtet",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss05_03_uncle-dichtet.svg",
+ "szene": "»Könnt ihr schießen?«, fragte der Lord. »Holt die Geier von da oben herunter!« Humply-Bill traf den ersten Geier. Dann stellte sich Gunstick-Uncle in Positur, hob die Hand wie ein Schauspieler und sprach: »Wandelt der Aar in Gefilden der Lüfte – blickt er herab auf die Grüfte und Schlüfte – denket mit Sehnsucht des Aases voll Düfte – ich aber schieße ihn tot in die Hüfte!« Doch während er dichtete, flog der zweite Geier davon.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Ergänze den Reim des Uncle.",
+   "frage": "»Es tragen ihn die Flügel – fort über Thal und …«",
+   "optionen": [
+    {
+     "text": "Hügel",
+     "richtig": true
+    },
+    {
+     "text": "Berge"
+    },
+    {
+     "text": "Wiesen"
+    }
+   ],
+   "tipps": [
+    "† Es muss sich auf „Flügel“ reimen."
+   ],
+   "notiz": "Humply-Bill: »Er spricht blutwenig, aber wenn er einmal den Mund auftut, so redet er nur in Engelszungen, das heißt in Reimen.« Der Lord: »Ob er in Reimen oder in Gurkensalat redet, das ist nicht meine, sondern seine Sache.« Uncles Reime: »Es tragen ihn die Flügel – fort über Thal und Hügel.« – »Sei gegrüßt im Erdenthale – viele, viele tausendmale.« – »Getroffen ist der Geier – der Schuss war ungeheuer – ich muss auf Ruhm verzichten –« und der Lord: »Und höre auf, zu dichten!«"
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Ergänze den Reim.",
+   "frage": "»Getroffen ist der Geier – der Schuss war ungeheuer – ich muss auf Ruhm verzichten –« Was ruft der Lord dazwischen?",
+   "optionen": [
+    {
+     "text": "»Und höre auf, zu dichten!«",
+     "richtig": true
+    },
+    {
+     "text": "»Und gehe jetzt zu Bett!«"
+    },
+    {
+     "text": "»Und schieße noch einmal!«"
+    }
+   ],
+   "tipps": [
+    "† Es muss sich auf „verzichten“ reimen."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Ergänze den Reim des Uncle.",
+   "frage": "»Sei gegrüßt im Erdenthale – viele, viele tausend…«",
+   "optionen": [
+    {
+     "text": "…male",
+     "richtig": true
+    },
+    {
+     "text": "…Grüße"
+    },
+    {
+     "text": "…Jahre"
+    }
+   ],
+   "tipps": [
+    "† Es muss sich auf „Erdenthale“ reimen."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Ergänze den Reim des Uncle.",
+   "frage": "Uncle prahlt: »Jawohl, sie werden eingeschlossen – und miteinander …«",
+   "optionen": [
+    {
+     "text": "totgeschossen",
+     "richtig": true
+    },
+    {
+     "text": "eingefangen"
+    },
+    {
+     "text": "fortgeschickt"
+    }
+   ],
+   "tipps": [
+    "† Es muss sich auf „eingeschlossen“ reimen. Es ist nur Prahlerei."
+   ]
+  }
+ ],
+ "aufloesung": "»Kein Old Firehand, kein Winnetou und kein Old Shatterhand vermöchte ihn jetzt noch herunterzuholen«, sagte Humply. Da nahm der Lord ein Gewehr vom Sattel, zielte nur einen Augenblick und schoss. Dann setzte er sich wieder hin und schnitt sich ein Stück Braten ab, ohne sich umzusehen. Der Geier fiel. »Meine Kugel geht nie fehl.« Nun machte er sein Angebot: Für jedes Abenteuer fünfzig Dollar, und für jeden der drei berühmten Jäger, dem sie begegnen, hundert Dollar, auszuzahlen bei seinem Bankier in Frisco. In sein Notizbuch zeichnete er die Köpfe der beiden und schrieb ihre Namen darunter.",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 12,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Frisco",
+  "text": "Kurzname für San Francisco an der Pazifikküste. Dorthin will der Lord am Ende seiner Reise."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss05_03b_das-notizbuch.svg"
+}

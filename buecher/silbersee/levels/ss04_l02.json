@@ -1,0 +1,138 @@
+{
+ "id": "ss04_l02",
+ "kapitel": 4,
+ "kapitelTitel": "Der Vergeltung entronnen",
+ "level": 2,
+ "titel": "Schwarz oder rot?",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss04_02_schwarz-oder-rot.svg",
+ "szene": "Der Cornel wurde ans Feuer gebracht. Kaum fiel das Licht auf sein Gesicht, schrie Fred laut auf und sprang zu ihm hin. »Er ist's, der Mörder! Ich erkenne ihn!« Droll zweifelte. »Du hast mir den Täter als schwarz und lockenhaarig beschrieben. Der hier hat kurzes, rotes Haar.« – »Er trägt eine Perücke«, sagte Blenter und riss an den Haaren. Aber das Haar hielt fest; es war sein eigenes. »Nun, du Lügner, wo ist die Perücke?«, höhnte der Cornel. Da holte Old Firehand den Lederbeutel des Cornel.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Ist er der Gesuchte? Lege jede Karte auf ihre Tafel.",
+   "tafeln": [
+    {
+     "id": "dafuer",
+     "name": "Spricht dafür"
+    },
+    {
+     "id": "dagegen",
+     "name": "Spricht dagegen"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Fred erkennt das Gesicht",
+     "passt": [
+      {
+       "tafel": "dafuer",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Blenter erkennt das Gesicht",
+     "passt": [
+      {
+       "tafel": "dafuer",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Der Cornel sagte selbst, er kenne Blenter",
+     "passt": [
+      {
+       "tafel": "dafuer",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Ein Fläschchen mit Raspelspänen in Spiritus",
+     "passt": [
+      {
+       "tafel": "dafuer",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Eine winzige Raspel",
+     "passt": [
+      {
+       "tafel": "dafuer",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Ein Aststück vom Zürgelbaum mit Rinde",
+     "passt": [
+      {
+       "tafel": "dafuer",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Das Haar ist rot und schlicht statt schwarz und lockig",
+     "passt": [
+      {
+       "tafel": "dagegen",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Das Haar ist echt, keine Perücke",
+     "passt": [
+      {
+       "tafel": "dagegen",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 8,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Nur die Haare sprechen dagegen – und die kann man färben."
+   ],
+   "notiz": "Fred: »Er muss auf dem Steamer stets so gesessen haben, dass die andern ihn verbargen.« Blenter: »Man kann sich dunkle Haare abrasieren und eine rote Perücke tragen.« Droll: »Habt ihr nicht gesehen, wie der Indianer ihn beim Schopf nahm? Trüge der Kerl eine falsche Haartour, so wäre sie ihm vom Kopf gezogen worden.« Der Cornel erklärte, das Fläschchen sei Medizin, die Raspel brauche jeder Westmann, und das Holz sei zufällig in den Beutel gekommen."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Entscheide wie die Westmänner.",
+   "frage": "Womit kann man schwarzes Haar rot färben?",
+   "optionen": [
+    {
+     "text": "Mit geraspeltem Zürgelholz in Spiritus",
+     "richtig": true
+    },
+    {
+     "text": "Mit Ruß"
+    },
+    {
+     "text": "Mit Rotwein"
+    }
+   ],
+   "tipps": [
+    "† Schau, was in der Tasche des Cornel war."
+   ]
+  }
+ ],
+ "aufloesung": "»Ein Tramp braucht keine so winzige Raspel«, sagte Old Firehand. »Dieses Fläschchen enthält Raspelspäne in Spiritus, und dieses Holz ist vom Zürgelbaum. Mit geraspeltem Zürgelholz, das in Spiritus gestanden hat, kann man selbst das dunkelste Haar rot färben.« Der Cornel wurde blass. »Möchte den Menschen sehen, der sein schönes schwarzes Haar fuchsrot färbt!« – »Ein Mensch, der wegen schwerer Verbrechen verfolgt wird, tut das gern«, sagte Old Firehand. »Morgen früh untersuche ich deinen Kopf.«",
+ "belohnung": {
+  "ep": 110,
+  "perlen": 11,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Zürgelbaum",
+  "text": "Ein Baum aus der Familie der Hanfgewächse, in Nordamerika verbreitet. Dass man damit Haare rot färben kann, sagt das Buch; ob das stimmt, ist ungeprüft. Sachinfo†."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss04_02b_zuergelholz.svg"
+}

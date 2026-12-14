@@ -1,0 +1,131 @@
+{
+ "id": "ss04_l01",
+ "kapitel": 4,
+ "kapitelTitel": "Der Vergeltung entronnen",
+ "level": 1,
+ "titel": "Das Savannengericht",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss04_01_das-savannengericht.svg",
+ "szene": "Als die Rafters unten ankamen, saßen Old Firehand, Tom, Droll, Fred und der alte Blenter ruhig am Feuer. Drei Männer und ein Junge hatten zwanzig Tramps besiegt. Der Cornel lag gefesselt bei den Gefangenen; Old Firehands Kolbenhieb hatte ihn nur betäubt. Da zog der große Bär sein Messer. »Er hat mich geschlagen. Nun nehme ich sein Blut.« – »Halt!«, rief Blenter und fiel ihm in den Arm. »Dieser Mann gehört nicht dir, sondern mir.«",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Das Savannengericht: Lege jede Karte auf ihre Tafel.",
+   "tafeln": [
+    {
+     "id": "baer",
+     "name": "Der große Bär"
+    },
+    {
+     "id": "blenter",
+     "name": "Blenter"
+    },
+    {
+     "id": "tramps",
+     "name": "Die übrigen Tramps"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Wurde vom Cornel ins Gesicht geschlagen",
+     "passt": [
+      {
+       "tafel": "baer",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Verlangt Blut",
+     "passt": [
+      {
+       "tafel": "baer",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Muss zurücktreten, wenn ein anderer ältere Rache hat",
+     "passt": [
+      {
+       "tafel": "baer",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Familie vor vielen Jahren getötet",
+     "passt": [
+      {
+       "tafel": "blenter",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Verlangt Leben",
+     "passt": [
+      {
+       "tafel": "blenter",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Erkennt das Gesicht sicher wieder",
+     "passt": [
+      {
+       "tafel": "blenter",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Niemandem ein Leid nachzuweisen",
+     "passt": [
+      {
+       "tafel": "tramps",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Strafe: ihre Wunden und der Verlust von Pferden und Waffen",
+     "passt": [
+      {
+       "tafel": "tramps",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Werden morgen früh freigelassen",
+     "passt": [
+      {
+       "tafel": "tramps",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 9,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Der Schlag gehört zum großen Bären, die alte Rache zu Blenter, die Freilassung zu den übrigen Tramps."
+   ],
+   "notiz": "Der große Bär: »Du auch Rache gegen ihn? – Blut? – Seit wann?« Blenter: »Blut und Leben. Seit vielen, vielen Jahren.« Der große Bär: »Dann ich zurücktreten, aber nicht ganz. Er mir geben Blut und dir geben Leben.« Über die gewöhnlichen Tramps: Es war ihnen nicht nachzuweisen, dass einer von ihnen einem anderen ein Leid zugefügt hatte. Ihre Wunden und der Verlust ihrer Pferde und Waffen galten als Strafe. In der Nacht sollten sie bewacht und am Morgen entlassen werden."
+  }
+ ],
+ "aufloesung": "Der große Bär trat zurück, aber nicht ganz. Er bestand auf einer Strafe und nahm dem Cornel beide Ohren. In der Brieftasche des Cornel fand Droll die ganzen neuntausend Dollar des Ingenieurs; er hatte noch nicht mit seinen Leuten geteilt. Dann verabschiedete sich der große Bär. »Der Tonkawa hat viele Tage verloren. Nun reitet er Tag und Nacht zu seinem Wigwam. Er ist ein großer Freund und Bruder von Old Firehand. Howgh!« Mit seinem Sohn verschwand er in der Waldnacht.",
+ "belohnung": {
+  "ep": 100,
+  "perlen": 10,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Gesetz der Prairie",
+  "text": "So nennt das Buch die ungeschriebenen Regeln im Westen, wo es oft weit und breit keinen Richter gab. Die Westmänner hielten dann selbst Gericht. Sachinfo†."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss04_01b_abschied-der-baeren.svg"
+}

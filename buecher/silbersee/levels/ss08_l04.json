@@ -1,0 +1,103 @@
+{
+ "id": "ss08_l04",
+ "kapitel": 8,
+ "kapitelTitel": "Ein Drama auf der Prairie",
+ "level": 4,
+ "titel": "Fünf Patienten und ein Fallensteller",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss08_04_fuenf-patienten.svg",
+ "szene": "Vor dem hölzernen Farmhaus waren drei Pferde angebunden. In der Stube tranken drei Fremde selbstgebrautes Bier. Einer erkannte Hartley sofort: »Das ist der Musikant mit der Harmonika! Dem habe ich einmal nachts die Taschen geleert. Wie gut, dass ich meine roten Haare gestern schwarz gefärbt habe! Nennt mich ja nicht Brinkley und nicht Cornel!« Hartley erkannte ihn nicht. Der Fremde gab sich als Fallensteller aus, der in die Berge wolle. Nach dem Essen fragte der Farmer: »Ich habe eine kranke Kuh im Stall.«",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Hartley verteilt seine Wässer. Lege jedes Wasser zu dem, der es bekommt.",
+   "tafeln": [
+    {
+     "id": "kuh",
+     "name": "Die Kuh, die Bilsenkraut gefressen haben soll"
+    },
+    {
+     "id": "frau",
+     "name": "Die Frau mit beginnendem Kropf"
+    },
+    {
+     "id": "farmer",
+     "name": "Der Farmer mit Rheumatismus"
+    },
+    {
+     "id": "tochter",
+     "name": "Die gesunde Tochter mit Sommersprossen"
+    },
+    {
+     "id": "knecht",
+     "name": "Der Knecht, der seit Kindertagen hinkt"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Aqua sylvestropolia",
+     "passt": [
+      {
+       "tafel": "kuh",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Aqua sumatralia",
+     "passt": [
+      {
+       "tafel": "frau",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Aqua sensationia",
+     "passt": [
+      {
+       "tafel": "farmer",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Aqua furonia",
+     "passt": [
+      {
+       "tafel": "tochter",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Aqua ministerialia",
+     "passt": [
+      {
+       "tafel": "knecht",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 5,
+   "zuglimitPuffer": 1,
+   "tipps": [
+    "† Die Namen klingen gelehrt, sind aber erfunden. Lies im Text nach, wer was bekam."
+   ],
+   "notiz": "»Die Frau hatte einen beginnenden Kropf und erhielt Aqua sumatralia. Der Farmer litt an Rheumatismus und bekam Aqua sensationia. Die Tochter war kerngesund, doch wurde sie leicht veranlasst, gegen einige Sommersprossen Aqua furonia zu nehmen. Der Knecht hinkte ein wenig, schon seit seinen Knabenjahren, ergriff aber die Gelegenheit, diesen Umstand durch Aqua ministerialia zu beseitigen.« Die Kuh hatte nach Hartley Bilsenkraut gefressen und bekam Aqua sylvestropolia, dreistündlich eine halbe Gallone. Der Fremde hatte Hartley früher als »Musikanten mit der Harmonika« bestohlen."
+  }
+ ],
+ "aufloesung": "»Und Ihr?«, fragte Hartley die Fremden. »Danke«, sagte der Fallensteller. »Wenn ich mich unwohl fühle, helfe ich mir auf schwedische Weise: Ich lasse mir auf der Ziehharmonika einen flotten Reel vorspielen und tanze, bis ich schwitze. Verstanden?« Hartley schwieg betroffen. Für zehn Tropfen gefärbtes Wasser nahm er fünf Dollar. Draußen bog er heimlich nach Norden ab, denn die Kuh würde wohl bald sterben. »Ein Mittagessen und fünf Dollar, ist das nicht einladend?« Haller gab ihm den Kasten zurück. »Ich bin ein ehrlicher Mann und will es bleiben. Mein Gewissen verbietet es mir.« Sie gingen trotzdem gemeinsam weiter, fünfzehn Meilen nach Norden.",
+ "belohnung": {
+  "ep": 130,
+  "perlen": 13,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Reel",
+  "text": "Ein schneller Tanz aus Schottland und Irland, beliebt bei den Siedlern. Mit dem Wort zeigte der Fremde Hartley, dass er ihn als Musikanten kannte."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss08_04b_das-gewissen.svg"
+}

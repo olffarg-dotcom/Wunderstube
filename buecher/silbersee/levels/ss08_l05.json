@@ -1,0 +1,78 @@
+{
+ "id": "ss08_l05",
+ "kapitel": 8,
+ "kapitelTitel": "Ein Drama auf der Prairie",
+ "level": 5,
+ "titel": "Der doppelte Boden",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss08_05_der-doppelte-boden.svg",
+ "szene": "Hinter ihnen erklang Hufschlag. Es waren die drei »Fallensteller«, die doch angeblich nach Westen in die Berge wollten. Der schwarzhaarige verlangte drei Fünftel von allem, was Hartley je verdient habe; die beiden anderen richteten die Gewehre auf ihn. Er durchsuchte alle Taschen und fand fast nichts. Dann sah er den Kasten an. »Diese samtene Apotheke ist so tief, dass die Fächer nicht bis auf den Boden reichen.«",
+ "sternzeit": 30,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Der Fremde schaut in den offenen Kasten. Was fällt ihm auf? Tippe die drei Stellen an.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "Der Fachboden",
+     "x": 50,
+     "y": 55,
+     "r": 8
+    },
+    {
+     "id": "z2",
+     "name": "Die Kastenseite – höher als die Fächer",
+     "x": 15,
+     "y": 60,
+     "r": 7
+    },
+    {
+     "id": "z3",
+     "name": "Die Zwischenwände zum Herausheben",
+     "x": 50,
+     "y": 40,
+     "r": 8
+    }
+   ],
+   "stoerer": [
+    {
+     "name": "Die Fläschchen",
+     "x": 35,
+     "y": 45,
+     "r": 6
+    },
+    {
+     "name": "Der Deckel",
+     "x": 50,
+     "y": 15,
+     "r": 9
+    },
+    {
+     "name": "Der Riemen",
+     "x": 85,
+     "y": 25,
+     "r": 6
+    }
+   ],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Das ist nicht verdächtig.",
+   "tipps": [
+    "† Der Kasten ist tiefer als die Fächer. Wo ist der Rest?"
+   ],
+   "notiz": "Der Fremde: »Diese samtene Apotheke ist so tief, dass die Fächer nicht bis auf den Boden reichen. Wollen doch einmal versuchen, ob sie sich nicht herausnehmen lassen.« Er fasste mit beiden Händen die Zwischenwände der Fächer und zog: Die Apotheke ließ sich aus dem Kasten heben, und unter ihr lagen mehrere Papierumschläge mit Banknoten. Hartley hatte sein Geld sehr gut versteckt geglaubt."
+  }
+ ],
+ "aufloesung": "Der Fremde hob die ganze Apotheke heraus. Darunter lagen Umschläge voller Banknoten. Als Hartley sich auf ihn warf, traf ihn ein Schuss in den Oberarm.† Haller zeigte zitternd seinen Brief: »Ich bin nur ein armer Schreiber.« – »Ich glaube Euch. Lauft!« Die drei ritten nach Norden davon, nicht nach Westen, und teilten das Geld. Da sagte einer: »Was stand in dem Brief?« – »Ein Empfehlungsschreiben an den Ingenieur Charoy in Sheridan.« – »Und das hast du ihm wiedergegeben!«",
+ "belohnung": {
+  "ep": 140,
+  "perlen": 14,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Doppelter Boden",
+  "text": "Ein verborgener Raum unter einem scheinbaren Boden. Verrät sich oft dadurch, dass ein Behälter innen flacher ist als außen."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss08_05b_die-umschlaege.svg"
+}

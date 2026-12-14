@@ -1,0 +1,116 @@
+{
+ "id": "ss05_l05",
+ "kapitel": 5,
+ "kapitelTitel": "Indianisches Meisterstück",
+ "level": 5,
+ "titel": "Zwischen vier Hügeln",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss05_05_zwischen-vier-huegeln.svg",
+ "szene": "»Ich schlage vor, uns so aufzustellen, dass die Verfolger von allen Seiten eingeschlossen sind«, sagte der Lord. Humply-Bill staunte. »Ihr sprecht wie ein alter, erfahrener Jäger. Seid Ihr wirklich zum ersten Mal in der Prairie?« Der Lord nickte. Er war an Orten gewesen, wo man nicht weniger vorsichtig sein musste.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Zwischen vier Hügeln: Wer liegt auf welchem Hügel? Lege jede Karte auf ihre Tafel.",
+   "tafeln": [
+    {
+     "id": "anruf",
+     "name": "Hügel, von dem man den Lord angerufen hatte"
+    },
+    {
+     "id": "rechts",
+     "name": "Hügel rechts"
+    },
+    {
+     "id": "links",
+     "name": "Hügel links"
+    },
+    {
+     "id": "vor",
+     "name": "Vorstehender Hügel"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Humply-Bill",
+     "passt": [
+      {
+       "tafel": "anruf",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Lord Castlepool",
+     "passt": [
+      {
+       "tafel": "rechts",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Gunstick-Uncle",
+     "passt": [
+      {
+       "tafel": "links",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Die gute Sonne",
+     "passt": [
+      {
+       "tafel": "vor",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "»Er redet die Verfolger an«",
+     "passt": [
+      {
+       "tafel": "anruf",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "»Wir gehen einen Bogen, damit man unsere Spuren nicht sieht«",
+     "passt": [
+      {
+       "tafel": "rechts",
+       "art": "stuetzt"
+      },
+      {
+       "tafel": "links",
+       "art": "stuetzt"
+      },
+      {
+       "tafel": "vor",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 1,
+   "tipps": [
+    "† Bill bleibt und redet; der Lord geht rechts, der Uncle links, der Häuptling nach vorn."
+   ],
+   "notiz": "Humply-Bill: »Gut, so bleibe ich hier, um sie, sobald sie kommen, anzureden. Der Mylord geht nach rechts; du wendest dich links, und der Häuptling postiert sich auf den vorstehenden Hügel.« Die drei anderen gingen einen Bogen, damit ihre Spuren nicht zu sehen waren. Die Pferde blieben, wo sie standen. Der Lord nahm sein Fernrohr mit."
+  }
+ ],
+ "aufloesung": "Nach einer Viertelstunde rief der Lord leise: »Aufgepasst, sie kommen!« Fünf gut bewaffnete Reiter folgten der Spur des Häuptlings ins Wellental. Als sie mitten zwischen den vier Hügeln waren, rief Humply-Bill: »Stop, Mesch'schurs!« Einer der Tramps erkannte ihn und schoss sofort auf ihn. Bill warf sich ins Gras, und im nächsten Augenblick war der Kampf vorbei; keiner der fünf Tramps überlebte. Der Häuptling bekam ein Pferd und Waffen. Er bot dem Lord zweihundert Biberfelle und sogar das beste Reitpferd der Osagen für sein kleines Gewehr. »Lord Castlepool tauscht und verkauft nie«, sagte der Lord.",
+ "belohnung": {
+  "ep": 140,
+  "perlen": 14,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Biberfelle",
+  "text": "Im Westen waren Biberfelle so wertvoll, dass man mit ihnen wie mit Geld bezahlte. Ein Angebot von zweihundert Fellen war ein Vermögen."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss05_05b_der-tausch.svg"
+}

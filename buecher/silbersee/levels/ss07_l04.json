@@ -1,0 +1,132 @@
+{
+ "id": "ss07_l04",
+ "kapitel": 7,
+ "kapitelTitel": "Im Kampf um Butlers Farm",
+ "level": 4,
+ "titel": "Von Busch zu Busch",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss07_04_von-busch-zu-busch.svg",
+ "szene": "Mittags ritten die Tramps nach Westen davon und ließen ihre Verwundeten unter den Bäumen liegen. »Ob sie abziehen?«, fragte Bill. »Fällt ihnen gar nicht ein«, sagte Droll. »Gäben sie ihre Absicht wirklich auf, würden sie die Verwundeten mitnehmen. Jetzt denken sie an die Herden.« Da rief Old Firehand vom Dach: »Schnell die Pferde satteln! Sie wenden sich südwärts und werden auf die gute Sonne und seine Leute treffen.«",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Von Busch zu Busch: Führe den Trupp über das Weideland bis zur breiten Strauchgruppe im Rücken der Tramps. Wo die Tramps hinsehen, darfst du nicht hin.",
+   "breite": 7,
+   "hoehe": 9,
+   "wegpunkte": [
+    {
+     "x": 0,
+     "y": 8,
+     "name": "Aufbruch"
+    },
+    {
+     "x": 2,
+     "y": 6,
+     "name": "Buschinsel"
+    },
+    {
+     "x": 1,
+     "y": 3,
+     "name": "Buschinsel"
+    },
+    {
+     "x": 4,
+     "y": 2,
+     "name": "Buschinsel"
+    },
+    {
+     "x": 6,
+     "y": 0,
+     "name": "Breite Strauchgruppe"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 4,
+     "y": 7,
+     "kurz": "S",
+     "name": "Sichtweite der Tramps"
+    },
+    {
+     "x": 5,
+     "y": 7,
+     "kurz": "S",
+     "name": "Sichtweite der Tramps"
+    },
+    {
+     "x": 6,
+     "y": 7,
+     "kurz": "S",
+     "name": "Sichtweite der Tramps"
+    },
+    {
+     "x": 4,
+     "y": 6,
+     "kurz": "S",
+     "name": "Sichtweite der Tramps"
+    },
+    {
+     "x": 5,
+     "y": 6,
+     "kurz": "S",
+     "name": "Sichtweite der Tramps"
+    },
+    {
+     "x": 6,
+     "y": 6,
+     "kurz": "S",
+     "name": "Sichtweite der Tramps"
+    },
+    {
+     "x": 3,
+     "y": 4,
+     "kurz": "O",
+     "name": "Offenes Grasland"
+    },
+    {
+     "x": 2,
+     "y": 4,
+     "kurz": "O",
+     "name": "Offenes Grasland"
+    },
+    {
+     "x": 5,
+     "y": 4,
+     "kurz": "S",
+     "name": "Sichtweite der Tramps"
+    },
+    {
+     "x": 6,
+     "y": 4,
+     "kurz": "S",
+     "name": "Sichtweite der Tramps"
+    },
+    {
+     "x": 1,
+     "y": 1,
+     "kurz": "O",
+     "name": "Offenes Grasland"
+    }
+   ],
+   "zuglimitPuffer": 3,
+   "rasterHinweis": "† Weideland frei gezeichnet",
+   "tipps": [
+    "† Bleib links, weit weg von den Tramps, und spring von Buschinsel zu Buschinsel."
+   ],
+   "minZuege": 16,
+   "notiz": "Droll: »Gäben sie wirklich ihre Absicht auf, so würden sie die Verwundeten mitnehmen. Ich meine, dass sie jetzt an die Herden denken werden, die zur Farm gehören.« Die Tramps waren mit bloßem Auge nicht mehr zu erkennen; aber Old Firehand beobachtete sie durch das Fernrohr. So konnte er ihnen stets parallel und unsichtbar bleiben. Er musterte die Buschinseln des Graslandes und suchte sich die aus, die ihm Deckung gaben. Dann verließen sie die Pferde und schlichen gebückt weiter bis zu einer breiten Strauchgruppe."
+  }
+ ],
+ "aufloesung": "Die Tramps stutzten, als sie so viele Indianer bei den Herden fanden. Dann griffen sie an. Doch die gute Sonne ließ seine Leute auseinanderlaufen, so dass niemand niedergeritten werden konnte, und als die Tramps den rechten Flügel umgehen wollten, drehte er seine ganze Front. Da traten Old Firehands Leute hinter den Büschen hervor, im Rücken der Feinde. »Wir sind umzingelt!«, brüllte eine Stimme. »Brecht durch die Linie der Indianer!« – »Die Stimme kennt man«, sagte Tom. »Das war der rote Cornel.«",
+ "belohnung": {
+  "ep": 130,
+  "perlen": 13,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Fernrohr",
+  "text": "Ein ausziehbares Rohr mit Linsen. Damit sah Old Firehand die Tramps, als sie für alle anderen schon hinter der Prairie verschwunden waren."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss07_04b_die-gute-sonne.svg"
+}

@@ -1,0 +1,86 @@
+{
+ "id": "ss05_l07",
+ "kapitel": 5,
+ "kapitelTitel": "Indianisches Meisterstück",
+ "level": 7,
+ "titel": "Indianisches Meisterstück (Boss)",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss05_07_meisterstueck.svg",
+ "szene": "Der Häuptling glitt wie eine Schlange davon. Der Lord strengte seine Augen an, doch er sah ihn nicht. Er sah nur, wie die Wächter sich einer nach dem anderen bewegten und dann still lagen. Kein Laut war zu hören. Plötzlich lag der Häuptling wieder neben ihm. »Fertig.« – »Aber deine Osagen sind ja noch gefesselt!« – »Nein. Sie warten nur, bis ich mit euch gesprochen habe. Wir holen jetzt auch unsere Pferde. Howgh!«",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "abfolge",
+   "aufgabe": "Indianisches Meisterstück: Merke dir, was nacheinander geschah.",
+   "bewegungen": [
+    "Die Osagen verschwinden von den Bäumen",
+    "Schreckensruf auf der anderen Seite des Lagers",
+    "Schreie der Osagen",
+    "Stampfen und Wiehern der Pferde",
+    "Der Cornel findet die Wächter",
+    "»Indianer, Indianer! Zu den Pferden!«"
+   ],
+   "runden": [
+    3,
+    6
+   ],
+   "anzeigeMs": 1600,
+   "tipps": [
+    "† Erst verschwinden die Osagen, dann kommt der Lärm, zuletzt der Alarm."
+   ],
+   "notiz": "Der Häuptling: »Sobald ihr die Osagen von ihren Bäumen verschwinden seht, könnt ihr euch fortbegeben. Bald werdet ihr das Stampfen der Pferde hören und das Geschrei der Tramps.« Die vier Wächter waren tot. Der Cornel: »Ein wahres Glück ist es, dass sie von unserer Absicht auf den Eagle-tail nichts wissen, denn davon sprachen wir nicht hier, sondern vorher drüben beim andern Feuer. Aber was wir mit Butlers Farm vorhaben, das wissen sie.« – »Sie werden es ihm melden, um uns einen warmen Empfang zu bereiten.«"
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Entscheide wie die Westmänner.",
+   "frage": "Warum muss der Cornel nun schon früh am Morgen aufbrechen?",
+   "optionen": [
+    {
+     "text": "Weil die Osagen den Plan für Butlers Farm gehört haben",
+     "richtig": true
+    },
+    {
+     "text": "Weil es regnet"
+    },
+    {
+     "text": "Weil die fünf Verfolger fehlen"
+    }
+   ],
+   "tipps": [
+    "† Sie werden Butler warnen."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Entscheide wie die Westmänner.",
+   "frage": "Was wissen die Osagen nicht?",
+   "optionen": [
+    {
+     "text": "Vom Eagle-tail",
+     "richtig": true
+    },
+    {
+     "text": "Vom Überfall auf Butlers Farm"
+    },
+    {
+     "text": "Von den vierhundert Tramps"
+    }
+   ],
+   "tipps": [
+    "† Davon sprach der Cornel an einem anderen Feuer."
+   ]
+  }
+ ],
+ "aufloesung": "Alles rannte durcheinander, doch kein Feind war zu sehen. Am Ende fehlten nur die erbeuteten Pferde der Osagen. Die Tramps glaubten, viele Indianer hätten sie überfallen. Dass ein einziger Mann das alles getan hatte, ahnten sie nicht. »Die Osagen haben gehört, was wir über Butlers Farm sprachen«, sagte der Cornel. »Zum Glück wissen sie nichts vom Eagle-tail, davon sprachen wir am anderen Feuer. Wir müssen sehr früh aufbrechen.« Er wunderte sich nur, wo die fünf Verfolger blieben. Ihre Spur würde er nicht mehr finden: In der Nacht fiel stundenlang leiser Regen und verwischte alle Huf- und Fußspuren.",
+ "belohnung": {
+  "ep": 220,
+  "perlen": 22,
+  "hinweis": "† Platzhalter",
+  "titel": "Freund der Osagen"
+ },
+ "logbuch": {
+  "titel": "Howgh",
+  "text": "Mit diesem Wort bekräftigt ein Sprecher bei Karl May, dass er alles gesagt hat und kein Einwand mehr hilft."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss05_07b_regen.svg"
+}

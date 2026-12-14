@@ -1,0 +1,169 @@
+{
+ "id": "ss06_l06",
+ "kapitel": 6,
+ "kapitelTitel": "Ein Parforceritt im Finstern",
+ "level": 6,
+ "titel": "Die Tante und der Lord (Boss)",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss06_06_die-tante-und-der-lord.svg",
+ "szene": "Am Tisch wollte der Lord wieder wetten. »Wer stärker ist, ich oder Ihr, Tante?« – »Warum nicht?«, sagte Droll. Endlich einer, der nicht ablehnte! Der Lord legte fünfzig Dollar in Banknoten auf den Tisch. Droll zog einen Beutel aus seinem Ärmel und legte fünf haselnussgroße Nuggets daneben. »Die Tante Droll macht nur in echtem Gold.«",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Die Wette: Lege die Schritte in die richtige Reihenfolge.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "Schluss"
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Der Lord packt Droll an den Hüften"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Droll rührt sich keinen Zoll"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Droll springt auf den Tisch"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Er hebt den Lord an den Achseln hoch"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Der Lord hängt mit dem Gürtel am Eisenhaken der Decke"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Droll hebt ihn wieder herunter"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Erst versucht es der Lord, dann ist Droll dran."
+   ],
+   "notiz": "Droll: »Mein Vater war Hochzeits-, Kindtaufs- und Leichenbitter, Glöckner, Kirchner, Kellner und Totengräber, Sensenschleifer, Obsthüter und zugleich Bürgergardenfeldwebel. Wenn ich es kürzer fassen will, so war er ein braver Mann.« – »Man sagt, dass ein jeder Mensch unsichtbar einen Engel und einen Teufel neben sich habe; nun, mein Teufel ist der Altenburger Dialekt gewesen. Er hat mich aus einem Ort in den andern und endlich gar über das Meer getrieben. Hier, wo englisch gesprochen wird, ist er mir abhanden gekommen.«"
+  },
+  {
+   "mechanik": "sortieren-a",
+   "aufgabe": "Was war Drolls Vater? Wische jede Karte in ihr Fach.",
+   "tempo": 3,
+   "faecher": [
+    {
+     "id": "ja",
+     "name": "Stimmt",
+     "symbol": "✓",
+     "richtung": "links"
+    },
+    {
+     "id": "nein",
+     "name": "Stimmt nicht",
+     "symbol": "✗",
+     "richtung": "rechts"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Hochzeits-, Kindtaufs- und Leichenbitter",
+     "fach": "ja"
+    },
+    {
+     "text": "Glöckner und Kirchner",
+     "fach": "ja"
+    },
+    {
+     "text": "Totengräber",
+     "fach": "ja"
+    },
+    {
+     "text": "Sensenschleifer und Obsthüter",
+     "fach": "ja"
+    },
+    {
+     "text": "Bürgergardenfeldwebel",
+     "fach": "ja"
+    },
+    {
+     "text": "Lord†",
+     "fach": "nein"
+    },
+    {
+     "text": "Kapitän†",
+     "fach": "nein"
+    },
+    {
+     "text": "Pfarrer†",
+     "fach": "nein"
+    }
+   ],
+   "tipps": [
+    "† Drolls Vater hatte viele kleine Ämter in seinem Ort – aber kein hohes."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Entscheide wie die Westmänner.",
+   "frage": "Warum kann Droll nicht nach Deutschland zurück?",
+   "optionen": [
+    {
+     "text": "Sein Dialekt würde ihn wieder einholen",
+     "richtig": true
+    },
+    {
+     "text": "Er hat kein Geld"
+    },
+    {
+     "text": "Er hat dort Feinde"
+    }
+   ],
+   "tipps": [
+    "† Er nennt ihn seinen Teufel."
+   ]
+  }
+ ],
+ "aufloesung": "»Himmel, wo bin ich! Nehmt mich herab!«, rief der Lord oben am Haken. »Sagt erst, wer gewonnen hat!« – »Ihr natürlich, Ihr!« Als er wieder unten stand, betastete er seine Arme und Beine, ob eine Schraube locker sei. Dann lachte er und gab Droll die Hand. »Herrliche Wette! Prächtige Kerls, diese Westmänner!« Droll erzählte, dass er aus Altenburg stamme und keine Verwandten mehr habe. Er hätte genug Geld, um sich daheim zur Ruhe zu setzen. »Aber in Hamburg oder Bremerhaven steht mein Teufel schon seit Jahren, um sich mir nach der Landung wieder beizugesellen: der Altenburger Dialekt.« Dann gingen alle schlafen, auf Häuten, die in Holzrahmen gespannt waren.",
+ "belohnung": {
+  "ep": 200,
+  "perlen": 20,
+  "hinweis": "† Platzhalter",
+  "titel": "Wettkönig von Butlers Farm"
+ },
+ "logbuch": {
+  "titel": "Leichenbitter",
+  "text": "Ein Mann, der im Auftrag der Familie von Haus zu Haus ging, um zu einer Beerdigung einzuladen. Hochzeits- und Kindtaufbitter luden zu Festen ein. Sachinfo†."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss06_06b_gold-und-papier.svg"
+}

@@ -1,0 +1,81 @@
+{
+ "id": "ss03_l03",
+ "kapitel": 3,
+ "kapitelTitel": "Nächtliche Kämpfe",
+ "level": 3,
+ "titel": "Feuer klein machen",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss03_03_feuer-klein-machen.svg",
+ "szene": "Da traten zwei Gestalten in bunten Decken aus dem Dunkel: ein alter und ein junger Indianer. »Habt keine Sorge, wir sind keine Feinde«, sagte der Alte. »Arbeiten hier Rafters, die den schwarzen Tom kennen?« – »Ja.« Ohne zu fragen, riss er die Brände auseinander und löschte sie bis auf wenige. »Macht das Feuer klein, sonst sieht man es weit. Und sprecht leise.«",
+ "sternzeit": 45,
+ "schritte": [
+  {
+   "mechanik": "sortieren-a",
+   "aufgabe": "Wie man im Wald lagert: Wische jede Karte in ihr Fach – oder tippe das Fach an.",
+   "tempo": 4,
+   "faecher": [
+    {
+     "id": "rafters",
+     "name": "Wie die Rafters es machten",
+     "symbol": "🔥",
+     "richtung": "links"
+    },
+    {
+     "id": "baer",
+     "name": "Wie der große Bär es macht",
+     "symbol": "🪶",
+     "richtung": "rechts"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Großes Feuer",
+     "fach": "rafters"
+    },
+    {
+     "text": "Laut reden",
+     "fach": "rafters"
+    },
+    {
+     "text": "Man sieht das Feuer weit und riecht es noch weiter",
+     "fach": "rafters"
+    },
+    {
+     "text": "Sich ganz sicher fühlen",
+     "fach": "rafters"
+    },
+    {
+     "text": "Nur eine kleine Flamme mit wenig Rauch",
+     "fach": "baer"
+    },
+    {
+     "text": "Leise sprechen",
+     "fach": "baer"
+    },
+    {
+     "text": "Erst lange hinter einem Baum stehen und zuhören",
+     "fach": "baer"
+    },
+    {
+     "text": "Die Pferde ein Stück entfernt lassen",
+     "fach": "baer"
+    }
+   ],
+   "tipps": [
+    "† Groß und laut verrät; klein und leise schützt."
+   ],
+   "notiz": "Der große Bär: »Ein Tonkawa hat Augen und Ohren. Er weiß, dass Rafters stets am Wasser wohnen. Ihr redet sehr laut und brennt ein großes Feuer, das wir sehr weit sehen und noch weiter riechen.« – »Ich habe lange dort hinter dem Baum gestanden und gehört, was ihr sprecht. Ich habe auch deinen Namen gehört, Missouri-Blenter.« Die Pferde hatte er ein Stück entfernt zurückgelassen."
+  }
+ ],
+ "aufloesung": "»Ich bin Tonkawahäuptling, heiße ›der große Bär‹, und dies ist mein Sohn.« Da waren die beiden willkommen. Der große Bär aß zuerst in aller Ruhe, sein Sohn holte die Pferde. Dann erzählte er, was auf dem Dogfish geschehen war, doch über die Tat seines Sohnes sagte er kein Wort, dazu war er zu stolz. »Der schwarze Tom hat viel Geld. Die Tramps kommen, um ihm aufzulauern.« Plötzlich hielt er inne. An der Ecke des Hauses hatte sich etwas bewegt. Er kroch hin, nach zehn Minuten hörte man einen kurzen Schrei. Ein Kundschafter der Tramps hatte gelauscht; der große Bär hatte ihn getötet. »Vielleicht ist noch ein zweiter da«, sagte er.",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 12,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Fleisch machen",
+  "text": "So nannten Westmänner das Jagen für die Verpflegung. Ein guter Jäger musste für zwanzig Rafters jeden Tag genug Wild bringen."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss03_03b_kleine-flamme.svg"
+}

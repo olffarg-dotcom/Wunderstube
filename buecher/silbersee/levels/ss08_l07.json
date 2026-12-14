@@ -1,0 +1,108 @@
+{
+ "id": "ss08_l07",
+ "kapitel": 8,
+ "kapitelTitel": "Ein Drama auf der Prairie",
+ "level": 7,
+ "titel": "Allein in die Prairie",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss08_07_allein-in-die-prairie.svg",
+ "szene": "An einem Wasser zwischen Büschen goss Hartley alle seine gefärbten Tropfen weg und füllte die Phiolen mit reinem Wasser für seinen Verband. Später sah er weit hinter ihnen drei Reiter. Reiter sehen weiter als Fußgänger; noch waren sie nicht entdeckt. Hartley sagte nichts. Am Rand eines langen Gehölzes blieb er stehen: »Ihr geht weiter, und ich kehre zur ersten Farm zurück. Die Frau dort ist die Schwester des Sheriffs von Kinsley; der wird nach Euch fragen.« Haller ging allein hinaus in die offene Prairie.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Allein in die Prairie: Führe Hartley durch das Gebüsch, ohne eine Fährte zu hinterlassen. Weiche Erde nimmt Fußeindrücke auf.",
+   "breite": 6,
+   "hoehe": 8,
+   "wegpunkte": [
+    {
+     "x": 0,
+     "y": 7,
+     "name": "Rand des Gebüschs"
+    },
+    {
+     "x": 2,
+     "y": 5,
+     "name": "Laub"
+    },
+    {
+     "x": 4,
+     "y": 4,
+     "name": "Wurzeln"
+    },
+    {
+     "x": 3,
+     "y": 1,
+     "name": "Stein"
+    },
+    {
+     "x": 5,
+     "y": 0,
+     "name": "Versteck im Dickicht"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 1,
+     "y": 6,
+     "kurz": "E",
+     "name": "Weiche Erde"
+    },
+    {
+     "x": 1,
+     "y": 5,
+     "kurz": "E",
+     "name": "Weiche Erde"
+    },
+    {
+     "x": 3,
+     "y": 5,
+     "kurz": "E",
+     "name": "Weiche Erde"
+    },
+    {
+     "x": 3,
+     "y": 4,
+     "kurz": "E",
+     "name": "Weiche Erde"
+    },
+    {
+     "x": 4,
+     "y": 2,
+     "kurz": "E",
+     "name": "Weiche Erde"
+    },
+    {
+     "x": 2,
+     "y": 2,
+     "kurz": "E",
+     "name": "Weiche Erde"
+    },
+    {
+     "x": 1,
+     "y": 1,
+     "kurz": "E",
+     "name": "Weiche Erde"
+    }
+   ],
+   "zuglimitPuffer": 2,
+   "rasterHinweis": "† Gebüsch frei gezeichnet",
+   "tipps": [
+    "† Tritt nur auf Laub, Wurzeln, Stein und festes Gras."
+   ],
+   "minZuege": 18,
+   "notiz": "»Er war kein Jäger oder Fallensteller, aber er wusste, dass er keine Fährte zurücklassen dürfe, und hatte auch zuweilen gehört, wie man es machen müsse, um eine Spur zu verwischen. Indem er in die Büsche eindrang, suchte er sich solche Stellen aus, die keine Fußeindrücke aufnahmen. War ja ein solcher zu bemerken, so glich er ihn hinter sich mit der Hand wieder aus.« Haller »deutete ostwärts; jedenfalls sagte er ihnen, dass der Yankee in dieser Richtung nach der Farm zurückgekehrt sei«."
+  }
+ ],
+ "aufloesung": "Durch die Zweige sah Hartley hinaus. Die Reiter holten Haller ein. Haller zeigte nach Osten, also in die falsche Richtung, damit sie Hartley nicht fanden. Dann fiel ein Schuss, und Haller stürzte.† Zwei Reiter ritten nach Norden weiter. Der dritte, der Cornel, brachte den Toten ins Gebüsch, ganz nah bei Hartleys Versteck, und jagte dann nach Osten davon. Hartley wagte sich lange nicht zu rühren. Fast bereute er, Haller nicht gewarnt zu haben.",
+ "belohnung": {
+  "ep": 160,
+  "perlen": 16,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Spur verwischen",
+  "text": "Wer verfolgt wird, tritt auf harten Boden, Laub oder Steine und glättet weiche Abdrücke. Ein erfahrener Fährtenleser findet trotzdem oft geknickte Zweige oder verschobene Halme."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss08_07b_im-versteck.svg"
+}

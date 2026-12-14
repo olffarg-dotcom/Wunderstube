@@ -1,0 +1,131 @@
+{
+ "id": "ss05_l04",
+ "kapitel": 5,
+ "kapitelTitel": "Indianisches Meisterstück",
+ "level": 4,
+ "titel": "Die gute Sonne",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss05_04_die-gute-sonne.svg",
+ "szene": "Die Pferde wedelten mit den Ohren. Auf einem Hügel lag ein Indianer im Gras und spähte nach Osten. Humply-Bill sah ihn durch das Fernrohr des Lords, sprang auf und rief: »Menaka schecha! Mein Bruder mag zu seinem weißen Freund kommen!« Es war ein Häuptling der Osagen, mit dem Bill und Uncle die Pfeife der Bruderschaft geraucht hatten. Seine Kleidung war zerrissen, seine Handgelenke wund, Waffen hatte er keine. Er war auf der Flucht.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Was die gute Sonne erzählt: Lege jede Karte auf ihre Tafel.",
+   "tafeln": [
+    {
+     "id": "warum",
+     "name": "Warum die Osagen dort waren"
+    },
+    {
+     "id": "was",
+     "name": "Was geschah"
+    },
+    {
+     "id": "vor",
+     "name": "Was er jetzt vorhat"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Im Osage-nook, der „Ecke des Mordes“, liegen ihre gefallenen Helden",
+     "passt": [
+      {
+       "tafel": "warum",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Alle dreizehn Monde tanzen dort einige Krieger den Tanz des Todes",
+     "passt": [
+      {
+       "tafel": "warum",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Er kam mit zwölf Kriegern",
+     "passt": [
+      {
+       "tafel": "warum",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Mehrere hundert Tramps überfielen sie beim Tanz",
+     "passt": [
+      {
+       "tafel": "was",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Acht Osagen fielen, vier sind gefangen",
+     "passt": [
+      {
+       "tafel": "was",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Sie sollen heute Abend verbrannt werden",
+     "passt": [
+      {
+       "tafel": "was",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Er zerriss den Riemen und schlich davon",
+     "passt": [
+      {
+       "tafel": "vor",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Er will nach Butlers Farm, wo ein Freund wohnt",
+     "passt": [
+      {
+       "tafel": "vor",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Von dort will er Hilfe holen",
+     "passt": [
+      {
+       "tafel": "vor",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 9,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Erst der Grund, dann der Überfall, dann seine Flucht und sein Ziel."
+   ],
+   "notiz": "Die gute Sonne: »Die Füße der guten Sonne sind so schnell und ausdauernd wie die Läufe des Hirsches. Ich bin viele Bögen gegangen, auch habe ich mich oft rückwärts bewegt, mit den Fersen voran, um sie irrezuführen.« – »Meine Flucht wird die Folge haben, dass man die Hinrichtung aufschiebt und mich wieder einzufangen sucht.« Menaka schecha bedeutet in der Sprache der Osagen »die gute Sonne« oder »die große Sonne«. Auf jede seiner Wangen war eine Sonne tätowiert."
+  }
+ ],
+ "aufloesung": "»Bis Butlers Farm sind es gute sechs Stunden«, sagte Humply-Bill. »Gut, dass du uns getroffen hast. Wir gehen mit dir und befreien deine Gefährten.« – »Aber es sind so viele, und wir haben nur acht Arme!« – »Pshaw! Vier listige Köpfe können es wagen, sich an eine Horde Tramps zu schleichen.« Der Uncle reimte begeistert, und der Lord rief: »Natürlich reite ich mit; es ist ja ein Abenteuer! Da zahle ich zehn Dollar mehr.« Dann machte er einen Vorschlag: Ein Pferd für die gute Sonne würden ihnen die Verfolger bringen.",
+ "belohnung": {
+  "ep": 130,
+  "perlen": 13,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Osage",
+  "text": "Ein Volk, das im 19. Jahrhundert im Gebiet von Kansas und Missouri lebte und später ins heutige Oklahoma umgesiedelt wurde. Sachinfo†."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss05_04b_osage-nook.svg"
+}

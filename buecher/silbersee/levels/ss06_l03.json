@@ -1,0 +1,131 @@
+{
+ "id": "ss06_l03",
+ "kapitel": 6,
+ "kapitelTitel": "Ein Parforceritt im Finstern",
+ "level": 3,
+ "titel": "Das Land ohne Gesetz",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss06_03_das-land-ohne-gesetz.svg",
+ "szene": "»Woher wisst Ihr, dass die Toten Tramps waren?«, fragte Bill. Old Firehand zog ein Stück Zeitung hervor, das in der Tasche eines der Männer gesteckt hatte, und las es im Feuerschein vor. Es handelte von einem Land mitten in den Vereinigten Staaten, das keinem Staat gehörte.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Das Land ohne Gesetz: Lege jede Karte auf ihre Tafel.",
+   "tafeln": [
+    {
+     "id": "groesse",
+     "name": "Größe und Lage"
+    },
+    {
+     "id": "warum",
+     "name": "Warum es so ist"
+    },
+    {
+     "id": "wer",
+     "name": "Wer dort lebt"
+    }
+   ],
+   "karten": [
+    {
+     "text": "40 Meilen breit und 150 Meilen lang",
+     "passt": [
+      {
+       "tafel": "groesse",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Beinahe 4 Millionen Acres",
+     "passt": [
+      {
+       "tafel": "groesse",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Zwischen Indianerterritorium und New Mexiko, nördlich von Texas, südlich von Kansas und Colorado",
+     "passt": [
+      {
+       "tafel": "groesse",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Bei der Vermessung übersehen",
+     "passt": [
+      {
+       "tafel": "warum",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Ein Fehler bei den Grenzlinien",
+     "passt": [
+      {
+       "tafel": "warum",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Keinem Gericht unterworfen, Gesetz und Steuern unbekannt",
+     "passt": [
+      {
+       "tafel": "warum",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Sehr fruchtbar, gut für Viehzucht und Ackerbau",
+     "passt": [
+      {
+       "tafel": "wer",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Banden von Pferdedieben und flüchtigen Verbrechern",
+     "passt": [
+      {
+       "tafel": "wer",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Schrecken der Viehzüchter in der Nachbarschaft",
+     "passt": [
+      {
+       "tafel": "wer",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 9,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Zahlen und Grenzen gehören zur Lage; der Vermessungsfehler zum Grund; die Banden zu den Bewohnern."
+   ],
+   "notiz": "Aus dem Bericht: »Dieses merkwürdige Stück Land ist ein ungeheures Viereck von 40 Meilen Breite und 150 Meilen Länge. Es liegt zwischen dem Indianerterritorium und New Mexiko, nördlich von Texas und südlich von Kansas und Colorado. Es ist bei der öffentlichen Vermessung übersehen worden und verdankt den erwähnten Vorzug einem Fehler in der Bestimmung der Grenzlinien. Gesetz, Recht und Steuern sind dort unbekannte Dinge. Die wenigen Tausend Bewohner bilden Banden von Strolchen, Pferdedieben, Desperados und flüchtigen Verbrechern.«"
+  }
+ ],
+ "aufloesung": "»Ist das wahr? Ist das möglich?«, fragte der Lord. »Ich halte es für wahr«, sagte Old Firehand. »Ob dieser Bericht lügt oder nicht, ist hier Nebensache. Hauptsache ist, dass nur ein Tramp so ein Blatt so lange und so weit mit sich herumschleppt.« Dann erklärte er, warum er Bill und den Häuptling gepackt hatte: Er hatte Wachen ausgestellt, weil er fürchtete, die Tramps würden den fünf Toten Hilfe nachschicken. Der Wind wehte vom Osage-nook her, so hatte er die Reiter früh bemerkt.",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 12,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Niemandsland",
+  "text": "Diesen Streifen gab es wirklich: Er hieß »No Man's Land« und gehörte von 1850 bis 1890 zu keinem Staat. Heute ist er der schmale »Pfannenstiel« ganz im Westen von Oklahoma. Sachinfo†."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss06_03b_die-karte.svg"
+}

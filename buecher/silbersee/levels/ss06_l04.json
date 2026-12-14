@@ -1,0 +1,107 @@
+{
+ "id": "ss06_l04",
+ "kapitel": 6,
+ "kapitelTitel": "Ein Parforceritt im Finstern",
+ "level": 4,
+ "titel": "Früher als gedacht",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss06_04_frueher-als-gedacht.svg",
+ "szene": "Bill erzählte alles, was am Osage-nook geschehen war. »Ihr werdet gern sofort mit uns nach der Farm reiten. Die Tramps brechen erst morgen Nachmittag auf.« – »Nein«, sagte Old Firehand. »Sie werden den Ritt schon am frühen Morgen beginnen.« – »Der Cornel hat es aber doch gesagt!« – »Er hat sich inzwischen anders besonnen.«",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "ueberzeugen",
+   "aufgabe": "Zieh Old Firehands Schluss.",
+   "gegenueber": "Der Lord",
+   "anzeige": "Haltung†",
+   "stufen": [
+    "ablehnend†",
+    "zögernd†",
+    "überzeugt†"
+   ],
+   "reaktion": "† Er hört zu.",
+   "runden": [
+    {
+     "einwand": "Wo waren die gefangenen Osagen angebunden?",
+     "karten": [
+      {
+       "text": "Nahe beim Feuer des Cornel.",
+       "richtig": true
+      },
+      {
+       "text": "† Weit draußen bei den Pferden."
+      },
+      {
+       "text": "† Im Wald, wo niemand sprach."
+      }
+     ],
+     "antwort": "Und weiter?"
+    },
+    {
+     "einwand": "Haben sie gehört, was gesprochen wurde?",
+     "karten": [
+      {
+       "text": "Ja, auch vom Überfall auf die Farm.",
+       "richtig": true
+      },
+      {
+       "text": "† Nein, sie schliefen."
+      },
+      {
+       "text": "† Nur vom Wetter."
+      }
+     ],
+     "antwort": "Und was ist nun geschehen?"
+    },
+    {
+     "einwand": "Was ist nun geschehen?",
+     "karten": [
+      {
+       "text": "Sie sind entflohen.",
+       "richtig": true
+      },
+      {
+       "text": "† Sie wurden verbrannt."
+      },
+      {
+       "text": "† Sie sind Tramps geworden."
+      }
+     ],
+     "antwort": "Und was folgt daraus?"
+    },
+    {
+     "einwand": "Was muss der Cornel daraus schließen?",
+     "karten": [
+      {
+       "text": "Dass sie Butler warnen. Also bricht er früher auf.",
+       "richtig": true
+      },
+      {
+       "text": "† Dass es morgen regnet."
+      },
+      {
+       "text": "† Dass seine Leute zu müde sind."
+      }
+     ],
+     "antwort": "Der Lord will wetten."
+    }
+   ],
+   "tipps": [
+    "† Die Osagen haben alles gehört und sind fort. Also eilt der Cornel."
+   ],
+   "festeHaltung": "Old Firehand: ernst",
+   "notiz": "Old Firehand: »Um den Schaden möglichst zu verringern, werden sie also zeitiger aufbrechen. Ich wette, dass sie schon jetzt entschlossen sind, mit Tagesgrauen zu Pferde zu steigen.« Das »ich wette« war nur eine Redensart. Der Häuptling: »Er hatte den Besuch seines fernen Bruders und dessen Tochter erhalten und war mit ihnen nach Fort Dodge geritten, um Kleider für die weiße Tochter einzukaufen.« Die Cheyenne und Arapaho wohnten jenseits des Flusses, vier Stunden entfernt; die Osagen hatten mit ihnen Frieden."
+  }
+ ],
+ "aufloesung": "Der Lord wollte sofort wetten, fünfzig Dollar. »Es kann mir nicht einfallen, das Wort vom Wetten im Ernst zu nehmen«, sagte Old Firehand. »Es steht das Eigentum und Leben vieler Menschen auf dem Spiel.« Der Lord ärgerte sich: »Ihr sitzt da, als ob Ihr soeben aus einem Klub kämet!« Old Firehand lächelte nur. Dann erfuhr er vom Häuptling: Butler war gar nicht auf seiner Farm, sondern mit seinem Bruder, dem Ingenieur, und dessen Tochter nach Fort Dodge geritten. »So muss ich hin, unbedingt hin!« Er bat den Häuptling, zu den Cheyenne und Arapaho zu reiten und sie zu bitten, mit je hundert Mann zur Farm zu kommen. Der Häuptling sagte kein Wort, stieg auf und verschwand in der Nacht.",
+ "belohnung": {
+  "ep": 130,
+  "perlen": 13,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Fort Dodge",
+  "text": "Ein Armeeposten in Kansas am Arkansas River, gegründet 1865. Daneben entstand später die Stadt Dodge City. Sachinfo†."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss06_04b_der-bote.svg"
+}

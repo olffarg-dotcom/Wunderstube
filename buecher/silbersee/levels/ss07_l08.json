@@ -1,0 +1,188 @@
+{
+ "id": "ss07_l08",
+ "kapitel": 7,
+ "kapitelTitel": "Im Kampf um Butlers Farm",
+ "level": 8,
+ "titel": "Durch den Kanal (Boss)",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss07_08_durch-den-kanal.svg",
+ "szene": "»Ins Wasser mit ihnen!«, kicherte Droll. »Hihihihi, das ist der schönste Streich, den es geben kann!« Alle sahen ihn verwundert an. »Denkt doch mal an den Kanal hinter dem Haus! Die Tramps haben keine Ahnung davon. Wir holen die Gefangenen heraus, noch bevor der Kampf beginnt.« Die Knechte sagten: Der Kanal sei frei von Schlamm, und an der Mündung liege ein kleines Boot für drei Männer versteckt. Droll, Bill und der Uncle zogen die Oberkleider aus, banden sich Messer und Munition an den Hals und stiegen mit einer Laterne hinab.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Durch den Kanal: Ziehe den Weg zum Boot, dann hart am Ufer entlang zum Lager der Gefangenen. Das offene Wasser und der Feuerschein verraten dich.",
+   "breite": 6,
+   "hoehe": 8,
+   "wegpunkte": [
+    {
+     "x": 0,
+     "y": 7,
+     "name": "Falltür"
+    },
+    {
+     "x": 0,
+     "y": 4,
+     "name": "Kanalmündung an den großen Steinen"
+    },
+    {
+     "x": 2,
+     "y": 4,
+     "name": "Boot – Laterne löschen"
+    },
+    {
+     "x": 5,
+     "y": 1,
+     "name": "Ufer beim Lager der Gefangenen"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 1,
+     "y": 6,
+     "kurz": "M",
+     "name": "Mauer"
+    },
+    {
+     "x": 2,
+     "y": 6,
+     "kurz": "M",
+     "name": "Mauer"
+    },
+    {
+     "x": 3,
+     "y": 3,
+     "kurz": "W",
+     "name": "Offenes Wasser"
+    },
+    {
+     "x": 4,
+     "y": 3,
+     "kurz": "W",
+     "name": "Offenes Wasser"
+    },
+    {
+     "x": 2,
+     "y": 2,
+     "kurz": "W",
+     "name": "Offenes Wasser"
+    },
+    {
+     "x": 3,
+     "y": 2,
+     "kurz": "W",
+     "name": "Offenes Wasser"
+    },
+    {
+     "x": 5,
+     "y": 3,
+     "kurz": "F",
+     "name": "Feuerschein der Tramps"
+    }
+   ],
+   "zuglimitPuffer": 2,
+   "rasterHinweis": "† Flussufer frei gezeichnet",
+   "tipps": [
+    "† Bleib unter den Bäumen am Ufer – dort ist das trübe Wasser nicht vom Boden zu unterscheiden."
+   ],
+   "minZuege": 13,
+   "notiz": "Droll: »Ich habe mich bis an den Fluss geschlichen und den Ort erkannt, an dem der Kanal mündet, an den großen Steinen im Wasser.« – »Von dem gestrigen Regen ist das Wasser so getrübt, dass es unter den Bäumen am Ufer gar nicht vom festen Erdboden zu unterscheiden ist. Wir schaffen das Boot hin; ich gehe allein an Land, löse den Gefangenen die Bande und bringe sie zu euch.« Zum Farmer: »Ihr kennt mich vom Arkansas her. Droll, den sie die Tante nennen. Old Firehand ist auch da, und der schwarze Tom. Wenn Ihr mir noch nicht traut, so will ich Euch losbinden.« Das Zeichen zum Angriff war der Geierschrei."
+  },
+  {
+   "mechanik": "ueberzeugen",
+   "aufgabe": "Der Farmer glaubt Droll nicht. Wähle, was Droll flüstert.",
+   "gegenueber": "Farmer Butler",
+   "anzeige": "Haltung†",
+   "stufen": [
+    "ablehnend†",
+    "zögernd†",
+    "überzeugt†"
+   ],
+   "reaktion": "† Er hört zu.",
+   "runden": [
+    {
+     "einwand": "»Ihr seid der Wächter selbst!«",
+     "karten": [
+      {
+       "text": "»Ihr kennt mich vom Arkansas her. Droll, den sie die Tante nennen.«",
+       "richtig": true
+      },
+      {
+       "text": "† Laut rufen: „Ich bin es!“"
+      },
+      {
+       "text": "† Den Wächter holen, damit er es bezeugt."
+      }
+     ],
+     "antwort": "Der Farmer zögert."
+    },
+    {
+     "einwand": "»Und wer soll Euch geschickt haben?«",
+     "karten": [
+      {
+       "text": "»Old Firehand ist auch da, und der schwarze Tom.«",
+       "richtig": true
+      },
+      {
+       "text": "† »Die Tramps schicken mich.«"
+      },
+      {
+       "text": "† »Das darf ich nicht sagen.«"
+      }
+     ],
+     "antwort": "Der Farmer ist noch misstrauisch."
+    },
+    {
+     "einwand": "»Wie soll ich Euch trauen?«",
+     "karten": [
+      {
+       "text": "Droll schneidet die Fesseln durch.",
+       "richtig": true
+      },
+      {
+       "text": "† Droll ruft laut nach Old Firehand."
+      },
+      {
+       "text": "† Droll geht wieder fort."
+      }
+     ],
+     "antwort": "Nun glaubt er ihm."
+    }
+   ],
+   "tipps": [
+    "† Leise, mit Namen, die der Farmer kennt – und mit einer Tat."
+   ],
+   "festeHaltung": "Droll: flüstert"
+  },
+  {
+   "mechanik": "abfolge",
+   "aufgabe": "Drolls Plan: Merke dir die Schritte.",
+   "bewegungen": [
+    "Ellen ins Boot und zum Kanal",
+    "Die Butlers nehmen die Waffen der Tramps",
+    "Alle fünf suchen Deckung hinter Bäumen am Ufer",
+    "Droll gibt den Geierschrei",
+    "Rechts die Rafters, links die Osagen"
+   ],
+   "runden": [
+    5
+   ],
+   "anzeigeMs": 1600,
+   "tipps": [
+    "† Erst Ellen in Sicherheit, dann Waffen und Deckung, dann das Zeichen."
+   ]
+  }
+ ],
+ "aufloesung": "Droll schlich bis hinter den Wächter, und der gab keinen Laut mehr von sich.† Auch einen Anführer, der nachsah, ob alles in Ordnung sei, machte Droll lautlos unschädlich. Die Butlers wollten nicht fliehen: »Glaubt Ihr, mein Bruder und ich sind solche Memmen?« Bill und der Uncle brachten Ellen im Boot in den Kanal. Dann ließ Droll ein müdes Krächzen hören wie ein Raubvogel. Von rechts und links brachen Rafters und Osagen herein; die Tramps flohen in die Nacht. Der rote Cornel aber war im Gebüsch verschwunden. Ellen hatte sich nicht gefürchtet. »Nun habe ich nichts mehr dagegen, dass sie mit zum Silbersee kommt«, sagte Old Firehand.",
+ "belohnung": {
+  "ep": 300,
+  "perlen": 30,
+  "hinweis": "† Platzhalter",
+  "titel": "Verteidiger von Butlers Farm"
+ },
+ "logbuch": {
+  "titel": "Altenburger Sprichwort",
+  "text": "Droll stammt aus Altenburg und spricht Sächsisch. Sein Spruch »Mache könne mersch, denn habe thune mersch« heißt nach seiner eigenen Erklärung: Wer es im Kopf hat, dem misslingt auch die Ausführung nicht."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss07_08b_ellen-in-sicherheit.svg"
+}

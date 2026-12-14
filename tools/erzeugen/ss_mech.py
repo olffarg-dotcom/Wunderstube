@@ -14,3 +14,9 @@ def blitz(aufgabe, merktext, fragen, tipp, ms=9000):
 
 def ue(aufgabe, wer, runden, tipp, feste=None, anzeige='Haltung†', stufen=('ablehnend†', 'zögernd†', 'überzeugt†'), reaktion='† Er hört zu.'):
     return ueberzeugen(aufgabe, wer, anzeige, list(stufen), reaktion, runden, tipp, feste=feste)
+
+def mehrfach(schritt, text, *tafeln, art=St):
+    """Brett: eine Karte passt auf mehrere Tafeln (jede genannte Zuordnung zählt)."""
+    schritt['karten'].append(dict(text=text, passt=[dict(tafel=t, art=art) for t in tafeln]))
+    schritt['minZuege'] = len(schritt['karten'])
+    return schritt

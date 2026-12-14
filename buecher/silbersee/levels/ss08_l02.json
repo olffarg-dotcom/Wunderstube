@@ -1,0 +1,131 @@
+{
+ "id": "ss08_l02",
+ "kapitel": 8,
+ "kapitelTitel": "Ein Drama auf der Prairie",
+ "level": 2,
+ "titel": "Der Brief an Charoy",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss08_02_der-brief-an-charoy.svg",
+ "szene": "»Bei Euch ist irgendetwas nicht in Ordnung«, sagte der Mann im Frack. »Ihr scheint auf der Flucht zu sein und seid doch höchst ungefährlich. Sagt mir, wo Euch der Schuh drückt.« Der Hungrige erzählte. Sein Name war Haller. Dann zog er einen Brief aus der Tasche.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Der Brief an Charoy: Lege jede Karte auf ihre Tafel.",
+   "tafeln": [
+    {
+     "id": "wer",
+     "name": "Wer Haller ist"
+    },
+    {
+     "id": "warum",
+     "name": "Warum er fliehen muss"
+    },
+    {
+     "id": "wohin",
+     "name": "Wohin er will"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Seine Eltern waren Deutsche",
+     "passt": [
+      {
+       "tafel": "wer",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Seit zwei Jahren Bahnschreiber",
+     "passt": [
+      {
+       "tafel": "wer",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Acht Dollar die Woche",
+     "passt": [
+      {
+       "tafel": "wer",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Ein Streit mit dem Redakteur in Kinsley",
+     "passt": [
+      {
+       "tafel": "warum",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Ein Duell mit Flinten auf dreißig Schritt",
+     "passt": [
+      {
+       "tafel": "warum",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Der Redakteur hatte viele einflussreiche Freunde",
+     "passt": [
+      {
+       "tafel": "warum",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Nach Sheridan an der Eisenbahn",
+     "passt": [
+      {
+       "tafel": "wohin",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Zum Ingenieur Charoy",
+     "passt": [
+      {
+       "tafel": "wohin",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Ein offener Empfehlungsbrief von Bent Norton",
+     "passt": [
+      {
+       "tafel": "wohin",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 9,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Herkunft und Arbeit, dann das Duell, dann das Ziel mit dem Brief."
+   ],
+   "notiz": "Haller: »Ich heiße Haller; meine Eltern waren Deutsche. Ich habe mancherlei gemacht und gearbeitet, bis ich vor zwei Jahren Bahnschreiber wurde. Zuletzt war ich in Kinsley angestellt. Ich bekam mit dem dortigen Redakteur einen Streit, auf den ein Duell folgte, ein Duell auf Flinten, dreißig Schritt Distanz. Der Redakteur hatte einen zahl- und einflussreichen Anhang. Ich musste fliehen. Mein Vorgesetzter gab mir den Rat, nach Sheridan zu gehen, und einen offenen Empfehlungsbrief an den dortigen Ingenieur.« Der Brief: »Liebster Charoy, hier sende ich Dir Master Joseph Haller, meinen bisherigen Schreiber. Dein Bent Norton.« Haller verdiente wöchentlich acht Dollar."
+  }
+ ],
+ "aufloesung": "Haller hatte beim Duell absichtlich ellenweit danebengezielt, weil er kein Mörder sein wollte. Doch die geliehene Flinte schoss krumm, und der Redakteur fiel.† (zusammengefasst) Der Mann im Frack las den Brief und lächelte halb spöttisch, halb mitleidig. »Ich glaube Euch auch ohne Brief. Wer Euch sieht und sprechen hört, weiß, dass er einen grundehrlichen Menschen vor sich hat. Ich weiß eine Stelle mit sechzehn Dollar und freier Station.« – »Bei wem?« – »Bei mir.«",
+ "belohnung": {
+  "ep": 110,
+  "perlen": 11,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Empfehlungsbrief",
+  "text": "Ein Brief, mit dem jemand einen anderen bei einem Bekannten vorstellt und für ihn bürgt. Wer ihn vorzeigt, wird ohne weitere Prüfung aufgenommen. Das wird in diesem Kapitel noch wichtig."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss08_02b_sechzehn-dollar.svg"
+}

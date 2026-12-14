@@ -1,0 +1,91 @@
+{
+ "id": "ss04_l04",
+ "kapitel": 4,
+ "kapitelTitel": "Der Vergeltung entronnen",
+ "level": 4,
+ "titel": "Stehen bleiben, Droll!",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss04_04_stehen-bleiben.svg",
+ "szene": "Nach einer Weile kam Droll langsam zurück. Er hatte im Dunkeln mit dem Gesicht ein paar Bäume getroffen und vom Cornel nichts mehr gehört. Old Firehand wollte ihn vor den Rafters nicht bloßstellen und fragte ihn auf Deutsch: »Haben Sie denn nicht gehört, was ich Ihnen zurief?« – »Hab' ich wohl gehört. Aber ich hab' den Kerl fange wolle!«",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "ueberzeugen",
+   "aufgabe": "Erkläre Droll wie Old Firehand, warum er hätte stehen bleiben sollen.",
+   "gegenueber": "Tante Droll",
+   "anzeige": "Haltung†",
+   "stufen": [
+    "ablehnend†",
+    "zögernd†",
+    "überzeugt†"
+   ],
+   "reaktion": "† Er hört zu.",
+   "runden": [
+    {
+     "einwand": "Warum soll ich nicht hinterherlaufen?",
+     "karten": [
+      {
+       "text": "Wer selbst läuft, hört die Schritte des anderen nicht.",
+       "richtig": true
+      },
+      {
+       "text": "† Du hättest ins Dunkle schießen sollen."
+      },
+      {
+       "text": "† Lauf schneller, dann holst du ihn ein."
+      }
+     ],
+     "antwort": "Und wo war er?"
+    },
+    {
+     "einwand": "Wo ist der Cornel denn hin?",
+     "karten": [
+      {
+       "text": "Sicher nicht weit, nur hinter einen Baum.",
+       "richtig": true
+      },
+      {
+       "text": "† Längst über alle Berge."
+      },
+      {
+       "text": "† Zurück auf den Dampfer."
+      }
+     ],
+     "antwort": "Und was hätte ich tun sollen?"
+    },
+    {
+     "einwand": "Was hätte ich tun sollen?",
+     "karten": [
+      {
+       "text": "Sich hinlegen, mit dem Ohr an der Erde lauschen und ihn dann beschleichen.",
+       "richtig": true
+      },
+      {
+       "text": "† Laut rufen, damit er sich ergibt."
+      },
+      {
+       "text": "† Aufgeben, im Dunkeln findet man niemanden."
+      }
+     ],
+     "antwort": "Droll kratzt sich am Kopf."
+    }
+   ],
+   "tipps": [
+    "† Stehen bleiben, lauschen, beschleichen."
+   ],
+   "festeHaltung": "Old Firehand: geduldig",
+   "notiz": "Old Firehand: »Um einen Menschen im Walde zu ergreifen, muss man ihn sehen oder wenigstens hören, wenn es des Nachts ist. Indem Sie selbst laufen, wird für Sie das Geräusch seiner Schritte unhörbar.« – »Ich wette, er ist nur ein kleines Stück in den Wald hinein und hat sich hinter einen Baum gesteckt.« – »Mit den Ohren an der Erde hätten wir seine Schritte gehört und die Richtung beurteilen können. Wäre er stehen geblieben, so hätten wir ihn beschlichen.«"
+  }
+ ],
+ "aufloesung": "»Herrjemerschneeh!«, rief Droll. »Wenn ich drebber nachdenke, so hätte Se vollschtändig recht. Ich bin da e bissel sehre dumm gewese.« Old Firehand hatte richtig vermutet: Der Cornel hatte sich hinter einen Baum gestellt und Droll vorbeilaufen lassen. Nun ging er leise den Hang hinauf zur Blockhütte der Rafters. Dort warteten drei geflohene Tramps, unter ihnen Woodward, der Unteranführer. Sie nahmen sich Gewehre, Pulver und Vorräte und steckten die Hütte in Brand.",
+ "belohnung": {
+  "ep": 130,
+  "perlen": 13,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Beschleichen",
+  "text": "Westmännerwort für das lautlose Heranschleichen an einen Menschen oder ein Tier. Im Beschleichen, sagt Old Firehand, leiste Droll etwas Ordentliches."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss04_04b_die-huette-brennt.svg"
+}

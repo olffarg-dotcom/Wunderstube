@@ -1,0 +1,107 @@
+{
+ "id": "ss07_l05",
+ "kapitel": 7,
+ "kapitelTitel": "Im Kampf um Butlers Farm",
+ "level": 5,
+ "titel": "Drei Reiter im Fernrohr",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss07_05_drei-reiter-im-fernrohr.svg",
+ "szene": "Zurück auf der Farm fragte Mrs. Butler: »So sind wir wohl gerettet?« – »Vielleicht«, sagte Old Firehand. Die Tramps kamen zu ihren Verwundeten zurück. Dann richtete er das Fernrohr nach Norden und machte ein bedenkliches Gesicht. Er schickte Mrs. Butler hinunter. Als der Lord mit seinem Riesenteleskop aufs Dach kam, sagte er: »Schaut nach Norden. Vielleicht seht Ihr dann, weshalb die Kerle angehalten haben.«",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Das Bild im Fernrohr ist nur kurz zu sehen. Merke dir, was du siehst.",
+   "frage": "Wie viele Reiter kommen?",
+   "optionen": [
+    {
+     "text": "Drei",
+     "richtig": true
+    },
+    {
+     "text": "Zwei"
+    },
+    {
+     "text": "Fünf"
+    }
+   ],
+   "tipps": [
+    "† Der Lord beschreibt es so: das lange Reitkleid und den wehenden Schleier."
+   ],
+   "merktext": "Drei Reiter kommen über die Prairie. Einer davon ist eine Dame: langes Reitkleid, wehender Schleier. Die drei bemerken die Tramps nicht.",
+   "merkMs": 6000,
+   "notiz": "Der Lord: »Dort kommen drei Reiter, ohne die Tramps zu bemerken. Doch nein, es scheint eine Lady dabei zu sein. Ich sehe das lange Reitkleid und den wehenden Schleier.« Old Firehand: »Welchen Gewinn könnten sie vom Tod dieser drei haben? Gar keinen. Lassen sie sie aber leben, um sie als Geiseln zu benutzen, so können sie uns Zugeständnisse erpressen.« – »Ich ersuche Euch, Mrs. Butler nicht wissen zu lassen, was geschehen ist.«"
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was hast du gesehen?",
+   "frage": "Wer ist darunter?",
+   "optionen": [
+    {
+     "text": "Eine Dame",
+     "richtig": true
+    },
+    {
+     "text": "Ein Indianer"
+    },
+    {
+     "text": "Ein Kind"
+    }
+   ],
+   "tipps": [
+    "† Der Lord beschreibt es so: das lange Reitkleid und den wehenden Schleier."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was hast du gesehen?",
+   "frage": "Woran erkennt man sie?",
+   "optionen": [
+    {
+     "text": "Langes Reitkleid und wehender Schleier",
+     "richtig": true
+    },
+    {
+     "text": "Ein großer Federhut"
+    },
+    {
+     "text": "Ein roter Mantel"
+    }
+   ],
+   "tipps": [
+    "† Der Lord beschreibt es so: das lange Reitkleid und den wehenden Schleier."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was hast du gesehen?",
+   "frage": "Bemerken die drei die Tramps?",
+   "optionen": [
+    {
+     "text": "Nein",
+     "richtig": true
+    },
+    {
+     "text": "Ja"
+    },
+    {
+     "text": "Nur die Dame"
+    }
+   ],
+   "tipps": [
+    "† Der Lord beschreibt es so: das lange Reitkleid und den wehenden Schleier."
+   ]
+  }
+ ],
+ "aufloesung": "»Sie sind es«, nickte Old Firehand ernst, »der Farmer, sein Bruder und dessen Tochter. Der Bote, den wir ihnen entgegenschickten, hat sie nicht getroffen.« Der Lord wollte hinaus, doch es war zu spät; die Tramps ritten im Galopp auf die drei zu und umringten sie. »Sie werden sie umbringen!« – »Fällt ihnen gar nicht ein. Sie wollen sie als Geiseln.« Droll meinte: »Nischt wird zugeschtande. Warte mer nur de Nacht ab.« Mrs. Butler sollte nichts davon erfahren.",
+ "belohnung": {
+  "ep": 140,
+  "perlen": 14,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Geisel",
+  "text": "Ein Gefangener, mit dem man etwas erzwingen will. Old Firehand wusste: Eine Geisel ist nur lebend etwas wert."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss07_05b_umringt.svg"
+}

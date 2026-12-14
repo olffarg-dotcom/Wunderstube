@@ -1,0 +1,157 @@
+{
+ "id": "ss06_l05",
+ "kapitel": 6,
+ "kapitelTitel": "Ein Parforceritt im Finstern",
+ "level": 5,
+ "titel": "Vor dem Tor der Farm",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss06_05_old-firehand-im-jaegeranzug.svg",
+ "szene": "Old Firehand ritt voran wie der Teufel, die anderen hinterher. Es war finster wie in einem Tunnel, man sah weder Hügel noch Boden. Und doch strauchelte kein Pferd. »Aufgepasst! Es geht abwärts und dann durch eine Furt.« Dann läutete eine Glocke, Hunde bellten. Sie standen vor dem Tor von Butlers Farm. Der Häuptling war auf seinem Weg vorbeigeritten und hatte sie schon angemeldet. Drinnen wartete ein gedeckter Tisch. Und Old Firehand kam verwandelt aus dem Haus: Er trug nun seinen Jägeranzug.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Old Firehand steht kurz vor dem Tor. Merke dir, wie er aussieht.",
+   "frage": "Was hängt an Old Firehands Biberhut herab?",
+   "optionen": [
+    {
+     "text": "Ein Biberschwanz",
+     "richtig": true
+    },
+    {
+     "text": "Eine Adlerfeder"
+    },
+    {
+     "text": "Ein Fuchsschwanz"
+    }
+   ],
+   "tipps": [
+    "† Er schützt den Nacken."
+   ],
+   "merktext": "Biberhut mit breiter Krempe und herabhängendem Biberschwanz. Weste aus weißgegerbtem Rehleder, kurze Jagdjacke aus Hirschleder, Rock aus Büffelbauch mit Grislykrallen an den Nähten, breiter Ledergürtel mit den kurzen Waffen. Bestickte Leggins bis ans Knie, hohe Aufschlagstiefel. Um den Hals eine Kette aus Bärenzähnen und eine Friedenspfeife aus heiligem Ton.",
+   "merkMs": 9000,
+   "notiz": "Der Biberschwanz am Hut sollte weniger abenteuerlich aussehen, sondern den Nacken gegen den Hieb eines hinterlistigen Feindes schützen. Die Grislykrallen an den Nähten und die Kette aus Bärenzähnen zeigten, wie viele Grislybären Old Firehand schon besiegt hatte, denn ein Mann wie er trug keine fremde Beute. Seinen Jägeranzug hatte er auf der Farm bereitliegen gehabt."
+  },
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Old Firehands Jägeranzug: Lege jede Karte auf ihre Tafel.",
+   "tafeln": [
+    {
+     "id": "kopf",
+     "name": "Kopf"
+    },
+    {
+     "id": "ober",
+     "name": "Oberkörper"
+    },
+    {
+     "id": "beine",
+     "name": "Beine"
+    },
+    {
+     "id": "hals",
+     "name": "Um den Hals"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Biberhut mit breiter Krempe und Biberschwanz",
+     "passt": [
+      {
+       "tafel": "kopf",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Weste aus weißgegerbtem Rehleder",
+     "passt": [
+      {
+       "tafel": "ober",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Kurze Jagdjacke aus Hirschleder",
+     "passt": [
+      {
+       "tafel": "ober",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Rock aus Büffelbauch, die Nähte mit Grislykrallen besetzt",
+     "passt": [
+      {
+       "tafel": "ober",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Breiter Ledergürtel mit den kurzen Waffen",
+     "passt": [
+      {
+       "tafel": "ober",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Ausgefranste, bestickte Leggins bis ans Knie",
+     "passt": [
+      {
+       "tafel": "beine",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Hohe Aufschlagstiefel",
+     "passt": [
+      {
+       "tafel": "beine",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Kette aus Bärenzähnen",
+     "passt": [
+      {
+       "tafel": "hals",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Friedenspfeife aus heiligem Ton",
+     "passt": [
+      {
+       "tafel": "hals",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 9,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Von oben nach unten: Hut, Leder am Körper, Leggins und Stiefel – Kette und Pfeife am Hals."
+   ]
+  }
+ ],
+ "aufloesung": "Der Lord konnte den Blick nicht von ihm wenden. »Nun glaube ich gern alles, was man von ihm erzählt. Dieser Mann ist ja der richtige Gigant!« – »Pshaw!«, sagte Droll. »Nicht nach der Gestalt allein will ein Westmann beurteilt sein; der Geist hat weit höheren Wert. Old Shatterhand ist nicht so lang und breit, und Winnetou ist noch weit schmächtiger. Aber beide stehen ihm in jeder Beziehung gleich.« Die Frau des Hauses bot dem Lord ein eigenes Zimmer an. Er lehnte ab: Er sei jetzt nichts anderes als ein Westmann. Dafür jubelten ihm alle zu.",
+ "belohnung": {
+  "ep": 140,
+  "perlen": 14,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Grisly",
+  "text": "Der Grislybär oder Graue Bär, der große Braunbär Nordamerikas. Im Westen galt er als das gefährlichste Tier."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss06_05b_das-tor.svg"
+}

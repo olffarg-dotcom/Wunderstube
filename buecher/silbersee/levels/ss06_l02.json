@@ -1,0 +1,47 @@
+{
+ "id": "ss06_l02",
+ "kapitel": 6,
+ "kapitelTitel": "Ein Parforceritt im Finstern",
+ "level": 2,
+ "titel": "Was die Spuren erzählen",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss06_02_was-die-spuren-erzaehlen.svg",
+ "szene": "Noch keine zehn Schritte waren Bill und der Häuptling gegangen, da packten zwei starke Hände den Häuptling am Hals, zwei andere Bill. Sie wurden lautlos hinter den Hügel geschleppt. »Herrje, er scheint hinten eenen Buckel zu habe«, flüsterte eine Stimme auf Deutsch. »Es wird doch nich etwa mein guter Freund Humply-Bill sein!« Hinter dem Hügel brannte ein kleines Feuer. Über zwanzig Männer lagen mit angelegten Gewehren bereit. Es waren Old Firehand, Droll und die Rafters. »Alle Wetter, das ist ja Menaka schecha!«, rief Old Firehand.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "abfolge",
+   "aufgabe": "Was die Spuren erzählen: Merke dir, was Old Firehand gelesen hat.",
+   "bewegungen": [
+    "Zwei Weiße lagerten hier, ein langer und ein kleiner",
+    "Ein dritter Weißer kam dazu und aß den Rest ihres Mahles",
+    "Ein Probeschießen, zwei Geier fielen",
+    "Der dritte wurde in die Gesellschaft aufgenommen",
+    "Ein Indianer kam in eiligem Lauf vom Osage-nook",
+    "Fünf Verfolger wurden aufgehalten",
+    "Die drei Weißen und der Indianer ritten auf einem Umweg zum Osage-nook"
+   ],
+   "runden": [
+    3,
+    5,
+    7
+   ],
+   "anzeigeMs": 1600,
+   "tipps": [
+    "† Erst zwei, dann drei, dann der Indianer – und zuletzt der Umweg."
+   ],
+   "notiz": "Old Firehand: »Wir untersuchten die Leichen und alle vorhandenen Spuren und stellten uns folgende Tatsachen zusammen: Zwei Weiße kampierten hier, ein langer und ein kleiner. Dann kam ein dritter Weißer, der sich zu ihnen gesellte und den Rest ihres Mahles verspeiste. Es wurde ein Probeschießen abgehalten, bei welchem man zwei Geier tötete. Der dritte bewies, dass er ein guter Schütze sei, und wurde aufgenommen. Dann näherte sich ihnen ein Indianer in eiligem Laufe. Er befand sich auf der Flucht, vom Osage-nook her.« Weil es Nacht wurde, hatte Old Firehand dort gelagert; im Dunkeln konnte er keiner Spur folgen."
+  }
+ ],
+ "aufloesung": "Droll hatte mehr Angst als der Gewürgte. »Bruderherz, konnste mer denn das nich sage! Ich hab' dich wirklich nich erwürge wolle!« Bill schnappte nach Luft: »Ist's möglich! Tante Droll!« Der Häuptling kam zu sich und sprang mit dem Messer auf. Dann sah er Old Firehand. »Von Old Firehand besiegt zu sein, ist keine Schande.« Old Firehand begrüßte den Lord. »Ihr seid in der Türkei, in Indien, vielleicht auch in Afrika gewesen? Ihr tragt noch den Rest der Aleppobeule an Eurer Nase.«",
+ "belohnung": {
+  "ep": 110,
+  "perlen": 11,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Aleppobeule",
+  "text": "Bouton d'Alep, eine Hautkrankheit aus warmen Ländern, die Narben hinterlässt. Daher die seltsame Nase des Lords. Sachinfo†."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss06_02b_bruderherz.svg"
+}

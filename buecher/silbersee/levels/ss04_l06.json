@@ -1,0 +1,188 @@
+{
+ "id": "ss04_l06",
+ "kapitel": 4,
+ "kapitelTitel": "Der Vergeltung entronnen",
+ "level": 6,
+ "titel": "Der Silbersee (Boss)",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss04_06_der-vorschlag.svg",
+ "szene": "Beim Schein der Glut setzten sich alle um Old Firehand. »Gebt mir euer Ehrenwort, dass ihr nicht verratet, was ich euch sage.« Dann fragte er: »Kennt jemand von euch das große Felsenwasser droben im Gebirge, das man den Silbersee nennt?« Nur einer war schon oben gewesen: Tante Droll. Dann holte Old Firehand einen jungen Gefangenen ans Feuer. Er hieß Nolley, war kaum über zwanzig und nur seinem Bruder zuliebe zu den Tramps gegangen. Sein Bruder war im Kampf gestorben. Nolley wollte ein braver Westmann werden. Und er wusste, was der Cornel vorhatte.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Was Old Firehand plant und was Nolley verrät: Lege jede Karte auf ihre Tafel.",
+   "tafeln": [
+    {
+     "id": "plan",
+     "name": "Old Firehands Plan"
+    },
+    {
+     "id": "nolley",
+     "name": "Was Nolley über den Cornel weiß"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Alte Minen aus der Zeit vor den Indianern",
+     "passt": [
+      {
+       "tafel": "plan",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Reiche Erzgänge, nie abgebaut",
+     "passt": [
+      {
+       "tafel": "plan",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Ein tüchtiger Bergingenieur soll sie prüfen",
+     "passt": [
+      {
+       "tafel": "plan",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Wasserkraft aus dem See",
+     "passt": [
+      {
+       "tafel": "plan",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Eine Schar erfahrener Westmänner, gut bezahlt",
+     "passt": [
+      {
+       "tafel": "plan",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Tramp-Meeting in Osage-nook hinter Harper",
+     "passt": [
+      {
+       "tafel": "nolley",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Überfall auf die Bahnkasse am Eagle-tail",
+     "passt": [
+      {
+       "tafel": "nolley",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Ein Schatz am Silbersee, von alten Völkern versenkt",
+     "passt": [
+      {
+       "tafel": "nolley",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Ein genauer Plan des Ortes, vielleicht vergraben",
+     "passt": [
+      {
+       "tafel": "nolley",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 9,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Minen und Ingenieur gehören zu Old Firehand; Meeting, Bahnkasse und Schatz zum Cornel."
+   ],
+   "notiz": "Old Firehand: »Ich weiß, dass es da oben reiche, sehr reiche Minen gibt, alte Minen aus den Zeiten der Vorindianer, und Erzgänge, die niemals in Angriff genommen worden sind. Ich will mit einem tüchtigen Bergingenieur hinauf, ob wir die nötige Wasserkraft dem See entnehmen können.« Nolley: »Er will zunächst nach dem großen Tramp-Meeting. Der Ort liegt hinter Harper und wird Osage-nook genannt. Danach will er nach dem Eagle-tail, um den Bahnleuten die Kasse abzunehmen. Und entgeht er euch auch da, so könnt ihr ihn später am Silbersee ergreifen. Einen Schatz will er heben. Er hat einen genauen Plan des Ortes, zeigt ihn aber keinem Menschen. Ich glaube, er hat ihn irgendwo vergraben.« Old Firehands nächstes Ziel war Butlers Farm, in der Nähe von Osage-nook."
+  },
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Die Stationen des Cornel: Lege sie in die richtige Reihenfolge.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "Schluss"
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Osage-nook"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Eagle-tail"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Silbersee"
+    }
+   ],
+   "minZuege": 3,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Erst das Meeting, dann die Bahnkasse, zuletzt der Schatz."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Entscheide wie die Westmänner.",
+   "frage": "Wem gehörte der Plan, sagt Fred?",
+   "optionen": [
+    {
+     "text": "Freds Vater",
+     "richtig": true
+    },
+    {
+     "text": "Dem Cornel"
+    },
+    {
+     "text": "Old Firehand"
+    }
+   ],
+   "tipps": [
+    "† Fred erkennt den Cornel wieder."
+   ]
+  }
+ ],
+ "aufloesung": "»Der Cornel ist's, er ist's!«, rief Fred. »Dieser Plan hat meinem Vater gehört!« Alle bestürmten ihn mit Fragen, doch Droll wehrte ab. »Jetzt nichts davon. Ihr werdet es später erfahren. Ich stehe mit Fred auf alle Fälle Old Firehand zu Diensten.« – »Ich auch!«, rief Blenter. Und alle Rafters riefen: »Ja, ja, natürlich ja!« Old Firehand versprach Nolley, dass er morgen früh seinen Bruder begraben dürfe. »Wir brauchen die Fährte des Cornel nicht zu suchen«, sagte er. »Wir kennen den Ort, an dem er zu finden ist. Und wenn es sein muss, jagen wir ihn bis hinauf zum Silbersee. Lasst uns gute Kameraden sein!«",
+ "belohnung": {
+  "ep": 220,
+  "perlen": 22,
+  "hinweis": "† Platzhalter",
+  "titel": "Gefährte Old Firehands"
+ },
+ "logbuch": {
+  "titel": "Silbersee",
+  "text": "Ein großer See hoch im Felsengebirge. Den See hat Karl May erfunden; es gibt ihn auf keiner Karte. Sachinfo†."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss04_06b_freds-ruf.svg"
+}
