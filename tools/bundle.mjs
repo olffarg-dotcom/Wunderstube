@@ -35,8 +35,14 @@ for (const id of readdirSync(join(root, 'buecher'))) {
     writeFileSync(join(kdir, `k${String(n).padStart(2, '0')}.js`), inhalt);
     groessen[n] = Buffer.byteLength(inhalt);
   }
+  // Vertonte Spieltexte: buecher/<id>/hoerbuch/kNN_lMM_szene|aufloesung.(m4a|mp3|ogg) → buch.audio[id][teil] = Pfad
+  const audio = {}, adir = join(root, 'buecher', id, 'hoerbuch');
+  if (existsSync(adir)) for (const f of readdirSync(adir).sort()) {
+    const m = f.match(/^(.+)_(szene|aufloesung)\.(m4a|mp3|ogg|opus)$/); if (!m) continue;
+    (audio[m[1]] = audio[m[1]] || {})[m[2]] = `buecher/${id}/hoerbuch/${f}`;
+  }
   const buch = Object.assign({}, meta, {
-    kapitelGroesse: groessen,
+    kapitelGroesse: groessen, audio,
     levels: levels.map(l => Object.fromEntries(UEBERSICHT.filter(k => l[k] != null).map(k => [k, l[k]])))
   });
   delete buch.levelQuelle;

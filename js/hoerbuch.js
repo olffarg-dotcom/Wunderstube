@@ -19,8 +19,9 @@
         kap = lv.kapitel;
         liste.push({ lv, art: 'kapitel', bild: lv.bild, titel: `Kapitel ${lv.kapitel}`, text: `Kapitel ${lv.kapitel}. ${lv.kapitelTitel}.` });
       }
-      liste.push({ lv, art: 'szene', bild: lv.bild, titel: lv.titel, text: h.szene || lv.szene });
-      liste.push({ lv, art: 'aufloesung', bild: lv.bildLoesung || lv.bild, titel: lv.titel, text: h.aufloesung || lv.aufloesung });
+      const au = ((Buecher.get(lv.buchId) || {}).audio || {})[lv.id] || {}; // vertonte Fassung, falls vorhanden
+      liste.push({ lv, art: 'szene', bild: lv.bild, titel: lv.titel, text: h.szene || lv.szene, audio: au.szene });
+      liste.push({ lv, art: 'aufloesung', bild: lv.bildLoesung || lv.bild, titel: lv.titel, text: h.aufloesung || lv.aufloesung, audio: au.aufloesung });
     }
     return liste;
   }
@@ -48,6 +49,11 @@
     const liste = abschnitte(alle, abLevel);
     if (!liste.length) { Spiel.meldung('Noch kein Level gelöst'); return; }
     const tts = 'speechSynthesis' in window;
+    // Vertonte Abschnitte laufen über ein Audio-Element: spielt auch bei ausgeschaltetem Bildschirm weiter und
+    // erscheint mit Knöpfen auf dem Sperrbildschirm (Media Session). Ohne Datei: Gerätestimme (nur bei Bildschirm an).
+    const mitAudio = liste.some(a => a.audio);
+    const ton = new Audio(); ton.preload = 'auto';
+    const ms = navigator.mediaSession;
     let modus = 0, i = 0, satz = 0, laeuft = true, marke = 0, uhr = null, sperre = null, wechsel = 0;
 
     const bildA = $('div', { class: 'hb-bild sichtbar' }), bildB = $('div', { class: 'hb-bild' });
@@ -87,23 +93,57 @@
       return teile;
     }
 
-    let teile = [];
+    let teile = [], tonGeladen = null;
     function starte(n) {
       halt();
-      i = n; satz = 0; teile = zeigeAbschnitt(); markiere();
+      i = n; satz = 0; teile = zeigeAbschnitt(); markiere(); sperrbild();
       if (laeuft) sprich();
     }
+    // Sperrbildschirm / Benachrichtigung: Titel, Bild, Knöpfe
+    function sperrbild() {
+      if (!ms || typeof MediaMetadata === 'undefined') return;
+      const a = liste[i], buch = Buecher.get(a.lv.buchId) || {};
+      try {
+        ms.metadata = new MediaMetadata({ title: a.art === 'kapitel' ? `Kapitel ${a.lv.kapitel}: ${a.lv.kapitelTitel}` : `${a.lv.level}. ${a.titel}`,
+          artist: buch.titel || '', album: `Kapitel ${a.lv.kapitel}`,
+          artwork: a.bild && !/\.svg$/.test(a.bild) ? [{ src: new URL(a.bild, location.href).href, sizes: '756x1344', type: 'image/webp' }] : [] });
+      } catch (e) { /* ältere Browser */ }
+    }
+    if (ms) {
+      const setze = (art, f) => { try { ms.setActionHandler(art, f); } catch (e) { /* nicht unterstützt */ } };
+      setze('play', () => weiter()); setze('pause', () => pause());
+      setze('previoustrack', () => springe(i - 1)); setze('nexttrack', () => springe(i + 1));
+    }
+    ton.addEventListener('ended', () => { if (laeuft && liste[i] && liste[i].audio === tonGeladen) springe(i + 1); });
+    ton.addEventListener('error', () => { if (liste[i] && liste[i].audio === tonGeladen && tonGeladen) { tonGeladen = null; liste[i].audio = null; if (laeuft) sprich(); } });
+    // Satzmarkierung beim Audio: grob nach Zeichenanteil
+    ton.addEventListener('timeupdate', () => {
+      if (!ton.duration || !teile.length) return;
+      const ziel = ton.currentTime / ton.duration * teile.reduce((s, t) => s + t.length, 0);
+      let n = 0, s = 0; while (n < teile.length - 1 && s + teile[n].length < ziel) s += teile[n++].length;
+      if (n !== satz) { satz = n; markiere(); }
+    });
     function springe(n) { if (n < 0) n = 0; if (n >= liste.length) return ende(); starte(n); }
 
     function halt() {
       marke++; clearTimeout(uhr);
       if (tts) speechSynthesis.cancel();
+      ton.pause();
     }
     function markiere() {
       text.querySelectorAll('.hb-satz').forEach((s, k) => s.classList.toggle('jetzt', k === satz));
       const s = text.children[satz]; if (s && s.scrollIntoView) s.scrollIntoView({ block: 'nearest' });
     }
     function sprich() {
+      const a = liste[i];
+      if (a.audio) {
+        if (tonGeladen !== a.audio) { tonGeladen = a.audio; ton.src = a.audio; }
+        if (ms) ms.playbackState = 'playing';
+        ton.play().catch(() => { tonGeladen = null; a.audio = null; sprich(); });
+        return;
+      }
+      // Kapitelkarte ohne Ton: bei dunklem Bildschirm gleich weiter, sonst kurz zeigen
+      if (a.art === 'kapitel' && mitAudio) { uhr = setTimeout(() => springe(i + 1), document.hidden ? 0 : 2500); return; }
       if (satz >= teile.length) { uhr = setTimeout(() => springe(i + 1), PAUSE_ABSCHNITT); return; }
       markiere();
       const m = ++marke, t = teile[satz];
@@ -122,7 +162,7 @@
       uhr = setTimeout(() => { if (!begonnen) { speechSynthesis.cancel(); fertig(); } }, lesezeit);
     }
 
-    function pause() { laeuft = false; halt(); knopfPause.textContent = '▶'; knopfPause.setAttribute('aria-label', 'Abspielen'); schirm.classList.add('pausiert'); }
+    function pause() { laeuft = false; halt(); if (ms) ms.playbackState = 'paused'; knopfPause.textContent = '▶'; knopfPause.setAttribute('aria-label', 'Abspielen'); schirm.classList.add('pausiert'); }
     function weiter() { laeuft = true; knopfPause.textContent = '❚❚'; knopfPause.setAttribute('aria-label', 'Pause'); schirm.classList.remove('pausiert'); sprich(); }
     function ende() {
       halt(); laeuft = false;
@@ -131,7 +171,8 @@
       titel.textContent = ''; knopfPause.textContent = '▶';
     }
     function schliessen() {
-      halt(); laeuft = false;
+      halt(); laeuft = false; ton.removeAttribute('src'); ton.load();
+      if (ms) { ms.metadata = null; ['play', 'pause', 'previoustrack', 'nexttrack'].forEach(a => { try { ms.setActionHandler(a, null); } catch (e) { /* egal */ } }); }
       if (sperre) { sperre.release().catch(() => {}); sperre = null; }
       if (window.Klang) Klang.ducken(false);
       document.removeEventListener('visibilitychange', sichtbar);
@@ -143,10 +184,11 @@
 
     Spiel.zeige(schirm);
     if (window.Klang) Klang.ducken(true);
-    wachHalten(); document.addEventListener('visibilitychange', sichtbar);
+    // Mit Gerätestimme Bildschirm anlassen (die Stimme verstummt sonst); mit Audio darf er ausgehen.
+    if (!mitAudio) { wachHalten(); document.addEventListener('visibilitychange', sichtbar); Spiel.meldung('Tipp: Bei ausgeschaltetem Bildschirm liest nur das vertonte Hörbuch weiter.', 3500); }
     if (tts) speechSynthesis.getVoices();
     starte(0);
-    Hoerbuch._lauf = { schirm, abschnitte: liste, index: () => i, pause, weiter, springe };
+    Hoerbuch._lauf = { schirm, abschnitte: liste, index: () => i, pause, weiter, springe, ton };
   }
 
   // Knopf neben den Einstellungen: wählt das Kapitel, ab dem gehört wird (nur Kapitel mit gelösten Leveln).

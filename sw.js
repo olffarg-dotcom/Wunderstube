@@ -17,7 +17,7 @@ self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(k => Pro
 self.addEventListener('fetch', e => {
   const r = e.request, url = new URL(r.url);
   if (r.method !== 'GET' || url.origin !== location.origin) return; // Google-Anmeldung und Drive nie zwischenspeichern
-  if (r.headers.has('range')) return; // Audio-Teilabrufe direkt (Browser regelt das selbst)
+  if (r.headers.has('range')) { e.respondWith(teilabruf(r)); return; } // Audio: Spulen, auch offline aus dem Zwischenspeicher
   e.respondWith((async () => {
     const cache = await caches.open(SpeicherTeil.von(r.url).cache);
     try {
@@ -31,3 +31,14 @@ self.addEventListener('fetch', e => {
     }
   })());
 });
+
+// Audio-Teilabruf (Range): liegt die Datei im Zwischenspeicher, den gewünschten Ausschnitt daraus liefern, sonst Netz.
+async function teilabruf(r) {
+  const alt = await caches.match(r.url, { ignoreSearch: true });
+  if (!alt) return fetch(r);
+  const blob = await alt.blob(), m = /bytes=(\d*)-(\d*)/.exec(r.headers.get('range') || '');
+  const von = m && m[1] ? +m[1] : 0, bis = m && m[2] ? Math.min(+m[2], blob.size - 1) : blob.size - 1;
+  return new Response(blob.slice(von, bis + 1), { status: 206, headers: {
+    'Content-Type': alt.headers.get('content-type') || 'audio/mpeg', 'Content-Range': `bytes ${von}-${bis}/${blob.size}`,
+    'Content-Length': String(bis - von + 1), 'Accept-Ranges': 'bytes' } });
+}

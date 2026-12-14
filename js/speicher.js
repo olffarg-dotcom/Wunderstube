@@ -33,9 +33,10 @@
     }
     return [...s];
   }
-  async function laden(buch, status) {
+  const hoerDateien = buch => Object.values(buch.audio || {}).flatMap(a => Object.values(a));
+  async function laden(liste, status) {
     if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {});
-    const liste = dateienFuerUnterwegs(buch); let n = 0, fehler = 0;
+    let n = 0, fehler = 0;
     for (const u of liste) {
       try {
         const c = await caches.open(SpeicherTeil.von(u).cache);
@@ -84,13 +85,19 @@
         zeilen.append($('div', { class: 'speicher-zeile summe' }, $('b', { text: `Zusammen: ${mb(summe)}` })));
       })().catch(() => {});
       const laden1 = $('button', { class: 'haupt', text: '⤓ Für unterwegs laden', onclick: async () => {
-        laden1.disabled = true; const f = await laden(buch, status);
+        laden1.disabled = true; const f = await laden(dateienFuerUnterwegs(buch), status);
         status.textContent = f ? `Fertig, aber ${f} Dateien fehlen (Internet prüfen und erneut tippen).` : 'Fertig: Das Buch ist komplett auf dem Gerät.';
         laden1.disabled = false; if (window.Klang && !f) Klang.ereignis('erfolg'); setTimeout(neu, 1500);
       } });
       const weg = $('button', { text: 'Buch vom Gerät entfernen', onclick: () => frage(`Bilder, Texte und Hörbücher von „${buch.titel}“ vom Gerät löschen? Kapitel 1 und dein Spielstand bleiben.`,
         () => Promise.all(SpeicherTeil.TEILE.map(t => loeschen(SpeicherTeil.cacheName(buch.id, t)))).then(neu)) });
-      karte.append(p(`Komplett ca. ${mb(Object.values(buch.kapitelGroesse || {}).reduce((a, b) => a + b, 0) + dateienFuerUnterwegs(buch).filter(u => !/buecher\//.test(u)).length * 360 * 1024)} (geschätzt, ohne Hörbücher)`), laden1, weg, status);
+      const hd = hoerDateien(buch);
+      const laden2 = hd.length ? $('button', { text: `⤓ Hörbuch laden (${hd.length} Teile)`, onclick: async () => {
+        laden2.disabled = true; const f = await laden(hd, status);
+        status.textContent = f ? `Fertig, aber ${f} Teile fehlen (Internet prüfen und erneut tippen).` : 'Fertig: Das Hörbuch ist auf dem Gerät und läuft auch ohne Internet.';
+        laden2.disabled = false; setTimeout(neu, 1500);
+      } }) : null;
+      karte.append(p(`Komplett ca. ${mb(Object.values(buch.kapitelGroesse || {}).reduce((a, b) => a + b, 0) + dateienFuerUnterwegs(buch).filter(u => !/buecher\//.test(u)).length * 360 * 1024)} (geschätzt, ohne Hörbücher)`), laden1, laden2, weg, status);
       box.append(karte);
     }
     return box;
