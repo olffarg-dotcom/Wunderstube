@@ -196,10 +196,16 @@
   const regler = (id, text, wert, bei) => $('label', { class: 'regler', for: id }, $('span', { text }),
     $('input', { type: 'range', id, min: 0, max: 1, step: 0.05, value: wert, 'data-still': true, oninput: e => bei(+e.target.value) }));
 
+  const offeneAbschnitte = new Set();
   function einstellungen(zurueck) {
     zurueck = zurueck || start;
     const st = K.stand();
-    const sek = (titel, ...inhalt) => $('section', { class: 'einst-sek' }, $('h2', { text: titel }), inhalt);
+    // Jeder Abschnitt klappt auf und zu; offene Abschnitte bleiben beim Neuzeichnen (z. B. nach Löschen) offen.
+    const sek = (titel, ...inhalt) => {
+      const d = $('details', { class: 'einst-sek', open: offeneAbschnitte.has(titel) }, $('summary', {}, $('h2', { text: titel })), inhalt);
+      d.addEventListener('toggle', () => { if (d.open) offeneAbschnitte.add(titel); else offeneAbschnitte.delete(titel); });
+      return d;
+    };
     Spiel.zeige($('div', { class: 'schirm uebersicht einstellungen' },
       kopf(zurueck, 'Einstellungen'),
       sek('Spielen',

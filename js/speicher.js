@@ -54,6 +54,7 @@
     document.getElementById('spiel').append(o);
   }
 
+  const offeneBuecher = new Set();
   // neu(): Einstellungen neu zeichnen (nach Löschen/Laden)
   function bereich(neu) {
     const p = (t, k = 'hinweis-klein') => $('p', { class: k, text: t });
@@ -77,7 +78,11 @@
       p('Nach dem Wechsel werden Bilder in der neuen Größe geladen; die alten kannst du unter „Bilder löschen“ entfernen.')));
     for (const buch of Buecher.alle()) {
       const zeilen = $('div', { class: 'speicher-teile' }), status = p('');
-      const karte = $('div', { class: 'speicher-buch' }, $('h3', { text: buch.titel }), zeilen);
+      // Jedes Buch klappt einzeln auf; Größe steht schon in der Kopfzeile. Offen bleibt offen nach dem Neuzeichnen.
+      const kopfGroesse = $('span', { class: 'hinweis-klein' });
+      const karte = $('details', { class: 'speicher-buch', open: offeneBuecher.has(buch.id) },
+        $('summary', {}, $('h3', { text: buch.titel }), kopfGroesse), zeilen);
+      karte.addEventListener('toggle', () => { if (karte.open) offeneBuecher.add(buch.id); else offeneBuecher.delete(buch.id); });
       (async () => {
         let summe = 0;
         for (const teil of SpeicherTeil.TEILE) {
@@ -89,6 +94,7 @@
             g.n && teil !== 'daten' ? $('button', { class: 'klein', text: 'Löschen', onclick: () => frage(`${NAMEN[teil]} von „${buch.titel}“ löschen?`, () => loeschen(name).then(neu)) }) : null));
         }
         zeilen.append($('div', { class: 'speicher-zeile summe' }, $('b', { text: `Zusammen: ${mb(summe)}` })));
+        kopfGroesse.textContent = `${mb(summe)} auf dem Gerät`;
       })().catch(() => {});
       const laden1 = $('button', { class: 'haupt', text: '⤓ Für unterwegs laden', onclick: async () => {
         laden1.disabled = true; const f = await laden(dateienFuerUnterwegs(buch), status);
