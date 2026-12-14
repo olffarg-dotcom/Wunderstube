@@ -6,7 +6,7 @@
    Level-IDs sind über alle Bücher eindeutig (20.000 Meilen: kNN_lMM, weitere Bücher mit eigenem Präfix). */
 (function () {
   'use strict';
-  const buecher = {}, verzeichnis = [], kapitelDaten = {}, ladend = {};
+  const buecher = {}, verzeichnis = [], kapitelDaten = {}, ladend = {}, originalDaten = {};
   let aktivId = null;
 
   // Bildgröße: „klein“ (540×960, Handy, ca. ein Drittel des Platzes) oder „gross“ (756×1344, Tablet).
@@ -41,6 +41,13 @@
       buecher[b.id] = b; if (!aktivId) aktivId = b.id;
     },
     // aus buecher/<id>/kapitel/kNN.js
+    // aus buecher/<id>/original/bXkNN.js (Original-Hörbuch, Text wörtlich)
+    original(id, kap) { for (const t of kap.teile) if (t.bild) t.bild = bilderAnpassen({ bild: t.bild }, buecher[id]).bild; originalDaten[id + ':' + kap.id] = kap; },
+    async ladeOriginal(id, kapId) {
+      const k = id + ':' + kapId;
+      if (!originalDaten[k]) await skript(`buecher/${id}/original/${kapId}.js`);
+      return originalDaten[k];
+    },
     kapitel(id, n, levels) { for (const l of levels) kapitelDaten[l.id] = bilderAnpassen(l, buecher[id]); ladend[id + ':' + n] = Promise.resolve(); },
 
     liste: () => verzeichnis.map(e => Object.assign({}, e, buecher[e.id] ? { aktiv: true, titel: buecher[e.id].titel } : {})),

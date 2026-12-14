@@ -1,6 +1,8 @@
 """Hörfassung des Fabelbuchs (Wunderstube).
   python3 tools/hoerfassung/fabeln.py pruefen          – Auszeichnung prüfen, Liste schreiben
-  python3 tools/hoerfassung/fabeln.py vertonen [N]     – fehlende/geänderte Texte vertonen (höchstens N), Liste schreiben
+  python3 tools/hoerfassung/fabeln.py vertonen [N]     – fehlende/geänderte Texte einzeln vertonen (höchstens N; Tageslimit 100 Anfragen)
+  python3 tools/hoerfassung/fabeln.py batch [STATUS]   – alle fehlenden im Batch-Verfahren (halber Preis, ohne Tageslimit, ohne Stilangaben);
+                                                         wartet auf das Ergebnis, Fortsetzen über die Statusdatei
 Quellen: js/zeitvertreib/daten/fabeln.js (Wortlaut), tools/wunderstube/fabeln/sprecher.json (Sprecherauszeichnung).
 Ausgabe: audio/fabeln/<kennung>.mp3, js/zeitvertreib/daten/fabeln-audio.js (für die App), tools/hoerfassung/fabeln-liste.md.
 Der Wortlaut wird nie verändert: die Abschnitte werden aus dem Originaltext geschnitten und zeichengleich geprüft."""
@@ -170,9 +172,60 @@ def vertonen(maximal):
     return schreibe(eintraege, index)
 
 
+def batch(statusdatei='/tmp/fabeln-batch.json', zeichen_je_batch=15000):
+    import time
+    eintraege, index = plan()
+    status = json.load(open(statusdatei)) if os.path.exists(statusdatei) else {'batches': [], 'jobs': {}}
+    if not status['batches']:
+        offen = [e for e in eintraege if not e['fehler'] and not e['vertont']]
+        print(f'{len(offen)} Texte im Batch')
+        jobs, gruppe, laenge = [], [], 0
+        for e in offen:
+            f = e['fabel']; stimmen, _ = besetzung(e['ausz'])
+            von = {'Brüder Grimm': 'den Brüdern Grimm'}.get(f['autor'], f['autor'])
+            j = {'id': str(e['nr']), 'turns': [(ERZAEHLER, f"{f['titel']}. Von {von}.")] + e['teile'], 'stimmen': stimmen}
+            status['jobs'][j['id']] = {'titel': f['titel'], 'hash': e['hash'], 'datei': f"audio/fabeln/{kennung(f['titel'])}.mp3",
+                                       'schluessel': [k for k, _ in tts.batch_auftraege([j])]}
+            gruppe.append(j); laenge += len(f['text'])
+            if laenge > zeichen_je_batch:
+                jobs.append(gruppe); gruppe, laenge = [], 0
+        if gruppe: jobs.append(gruppe)
+        for i, g in enumerate(jobs):
+            status['batches'].append({'name': tts.batch_senden(tts.batch_auftraege(g), f'fabeln-{i}'), 'fertig': False})
+        json.dump(status, open(statusdatei, 'w'), ensure_ascii=False)
+        print('gesendet:', [b['name'] for b in status['batches']])
+    tokens, puffer = 0, {}
+    while not all(b['fertig'] for b in status['batches']):
+        for b in status['batches']:
+            if b['fertig']: continue
+            r, zustand, stat = tts.batch_status(b['name'])
+            if zustand in ('BATCH_STATE_SUCCEEDED', 'BATCH_STATE_FAILED', 'BATCH_STATE_CANCELLED', 'BATCH_STATE_EXPIRED'):
+                ok, fehler, tok = tts.batch_ergebnisse(r); tokens += tok
+                print(b['name'], zustand, len(ok), 'ok', len(fehler), 'Fehler', list(fehler.items())[:2])
+                puffer.update(ok); b['fertig'] = True
+                # fertige Texte zusammensetzen
+                for jid, j in status['jobs'].items():
+                    if j.get('erledigt') or not all(k in puffer for k in j['schluessel']): continue
+                    teile = [(k.split('|')[2], puffer[k]) for k in j['schluessel']]
+                    sek = tts.zusammenfuegen(teile, os.path.join(APP, j['datei']))
+                    index[j['titel']] = {'datei': j['datei'], 'hash': j['hash'], 'sek': sek}; j['erledigt'] = True
+                    print('✓', j['titel'], sek, 's')
+                json.dump(status, open(statusdatei, 'w'), ensure_ascii=False)
+                e2, _ = plan(); 
+                for e in e2:
+                    if e['titel'] in index and index[e['titel']]['hash'] == e['hash']: e['vertont'], e['alt'] = True, index[e['titel']]
+                schreibe(e2, index)
+        time.sleep(60)
+    print(f'Tokens: {tokens} ≈ {tokens * 4.5 / 1e6:.2f} $ (Batch, bis 31.12.2026)')
+    offen = [j['titel'] for j in status['jobs'].values() if not j.get('erledigt')]
+    print('nicht fertig:', offen)
+
+
 if __name__ == '__main__':
     befehl = sys.argv[1] if len(sys.argv) > 1 else 'pruefen'
-    if befehl == 'vertonen':
+    if befehl == 'batch':
+        batch(*sys.argv[2:3])
+    elif befehl == 'vertonen':
         print(vertonen(int(sys.argv[2]) if len(sys.argv) > 2 else 10 ** 6))
     else:
         e, i = plan()

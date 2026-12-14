@@ -1060,5 +1060,535 @@
    "Hahn",
    "Räuber"
   ]
+ },
+ "Der Rabe und der Fuchs": {
+  "rollen": {
+   "Fuchs": "mh",
+   "Rabe": "mt"
+  },
+  "rede": [
+   "Fuchs",
+   "Rabe",
+   "Fuchs",
+   "Fuchs"
+  ]
+ },
+ "Die alte Bettelfrau": {
+  "rollen": {
+   "Bettelfrau": "wa",
+   "Knabe": "k"
+  },
+  "rede": [
+   "Bettelfrau",
+   "Knabe"
+  ]
+ },
+ "Die Guttat": {
+  "rollen": {
+   "Witwe": "wn"
+  },
+  "rede": [
+   "Witwe",
+   "Witwe"
+  ]
+ },
+ "Die Furien": {
+  "rollen": {
+   "Pluto": "mt",
+   "Juno": "wn",
+   "Iris": "wh"
+  },
+  "rede": [
+   "Pluto",
+   "Pluto",
+   "Juno",
+   "Juno",
+   "Iris",
+   "Iris",
+   "Juno",
+   "Juno",
+   "Iris",
+   "Juno",
+   "Iris"
+  ]
+ },
+ "Der Fuchs und die Gänse": {
+  "rollen": {
+   "Fuchs": "mn",
+   "Gans": "wh",
+   "Gänse": "wn"
+  },
+  "rede": [
+   "Fuchs",
+   "Fuchs",
+   "Gans",
+   "Fuchs",
+   "Fuchs",
+   "Gänse",
+   "Gänse"
+  ]
+ },
+ "Der gütige Besuch": {
+  "rollen": {
+   "Schwätzer": "mh",
+   "Poet": "ma"
+  },
+  "rede": [
+   "Schwätzer",
+   "Schwätzer",
+   "Poet",
+   "Poet"
+  ]
+ },
+ "Die Erscheinung": {
+  "rollen": {
+   "Muse": "wh",
+   "Leser": "mn"
+  },
+  "rede": [
+   "Muse",
+   "Leser",
+   "Leser"
+  ]
+ },
+ "Der Hahnenbalken": {
+  "rollen": {
+   "Mädchen": "wh",
+   "Zauberer": "ma"
+  },
+  "rede": [
+   "Mädchen",
+   "Zauberer",
+   "Zauberer"
+  ]
+ },
+ "Der junge Prinz": {
+  "rollen": {
+   "Prinz": "mh",
+   "Oheim": "ma"
+  },
+  "rede": [
+   "Prinz",
+   "Prinz",
+   "Oheim",
+   "Oheim"
+  ]
+ },
+ "Der Knabe und die Schlange": {
+  "rollen": {
+   "Knabe": "k",
+   "Schlange": "wa",
+   "Vater": "mn"
+  },
+  "rede": [
+   "Knabe",
+   "Knabe",
+   "Schlange",
+   "Schlange",
+   "Knabe",
+   "Knabe",
+   "Vater",
+   "Vater"
+  ]
+ },
+ "Der Fuchs und die Katze": {
+  "rollen": {
+   "Katze": "wn",
+   "Fuchs": "mt"
+  },
+  "rede": [
+   "Katze",
+   "Katze",
+   "Fuchs",
+   "Katze",
+   "Fuchs",
+   "Katze",
+   "Fuchs",
+   "Fuchs",
+   "Katze",
+   "Katze",
+   "Katze"
+  ]
+ },
+ "Der Tod der Fliege und der Mücke": {
+  "rollen": {
+   "Mücke": "wh"
+  },
+  "rede": [
+   "Mücke",
+   "Mücke"
+  ]
+ },
+ "Des Herrn und des Teufels Gethier": {
+  "rollen": {
+   "Teufel": "mt",
+   "Herr": "ma"
+  },
+  "rede": [
+   "Teufel",
+   "Herr",
+   "Teufel",
+   "Herr",
+   "Herr"
+  ]
+ },
+ "Der Knabe": {
+  "rollen": {
+   "Knabe": "k"
+  },
+  "rede": [
+   "Knabe",
+   "Knabe"
+  ]
+ },
+ "Der Rangstreit der Tiere": {
+  "rollen": {
+   "Pferd": "mn",
+   "Maulwurf": "mh",
+   "Hamster": "ma",
+   "Igel": "k",
+   "Löwe": "mt",
+   "Mensch": "mn"
+  },
+  "rede": [
+   "Pferd",
+   "Maulwurf",
+   "Maulwurf",
+   "Hamster",
+   "Igel",
+   "Igel",
+   "Pferd",
+   "Pferd",
+   "Löwe",
+   "Löwe",
+   "Mensch",
+   "Mensch",
+   "Löwe",
+   "Löwe",
+   "Maulwurf",
+   "Maulwurf",
+   "Löwe",
+   "Löwe"
+  ]
+ },
+ "Der Fuchs und das Pferd": {
+  "rollen": {
+   "Bauer": "ma",
+   "Fuchs": "mh",
+   "Pferd": "mn",
+   "Löwe": "mt"
+  },
+  "rede": [
+   "Bauer",
+   "Fuchs",
+   "Pferd",
+   "Pferd",
+   "Fuchs",
+   "Pferd",
+   "Fuchs",
+   "Fuchs",
+   "Fuchs",
+   "Fuchs",
+   "Bauer"
+  ]
+ },
+ "Der Bettler": {
+  "rollen": {
+   "Bettler": "ma"
+  },
+  "rede": [
+   "Bettler",
+   "Bettler"
+  ]
+ },
+ "Jupiter und das Schaf": {
+  "rollen": {
+   "Jupiter": "ma",
+   "Schaf": "wh"
+  },
+  "rede": [
+   "Jupiter",
+   "Jupiter",
+   "Schaf",
+   "Jupiter",
+   "Schaf",
+   "Jupiter",
+   "Jupiter",
+   "Schaf",
+   "Schaf",
+   "Jupiter",
+   "Jupiter",
+   "Schaf",
+   "Schaf"
+  ]
+ },
+ "Der Herr Gevatter": {
+  "rollen": {
+   "Fremder": "ma",
+   "Mann": "mn",
+   "Besen": "mh",
+   "Finger": "k",
+   "Fische": "wn",
+   "Gevatter": "mt"
+  },
+  "rede": [
+   "Fremder",
+   "Mann",
+   "Besen",
+   "Mann",
+   "Finger",
+   "Fische",
+   "Mann",
+   "Gevatter",
+   "Gevatter",
+   "Mann",
+   "Gevatter",
+   "Mann",
+   "Gevatter",
+   "Mann",
+   "Mann",
+   "Gevatter"
+  ]
+ },
+ "Der Wuchrer": {
+  "rollen": {
+   "Freund": "mn"
+  },
+  "rede": [
+   "Freund",
+   "Freund"
+  ]
+ },
+ "Der Wolf und der Fuchs": {
+  "rollen": {
+   "Wolf": "mt",
+   "Fuchs": "mh"
+  },
+  "rede": [
+   "Wolf",
+   "Fuchs",
+   "Wolf",
+   "Wolf",
+   "Fuchs",
+   "Wolf",
+   "Fuchs",
+   "Fuchs",
+   "Wolf",
+   "Wolf",
+   "Wolf",
+   "Fuchs",
+   "Wolf",
+   "Fuchs",
+   "Wolf",
+   "Fuchs",
+   "Wolf",
+   "Wolf",
+   "Fuchs",
+   "Fuchs",
+   "Wolf"
+  ]
+ },
+ "Der junge Gelehrte": {
+  "rollen": {
+   "Jüngling": "mh",
+   "Gelehrter": "ma"
+  },
+  "rede": [
+   "Jüngling",
+   "Jüngling",
+   "Gelehrter",
+   "Gelehrter"
+  ]
+ },
+ "Das Lumpengesindel": {
+  "rollen": {
+   "Hähnchen": "mh",
+   "Hühnchen": "wh",
+   "Ente": "wa",
+   "Nadeln": "k",
+   "Wirt": "mt"
+  },
+  "rede": [
+   "Hähnchen",
+   "Hühnchen",
+   "Hühnchen",
+   "Hühnchen",
+   "Hähnchen",
+   "Hähnchen",
+   "Ente",
+   "Hähnchen",
+   "Nadeln",
+   "Wirt",
+   "Wirt"
+  ]
+ },
+ "Die Ente": {
+  "rollen": {
+   "Gans": "wa",
+   "Ente": "wh"
+  },
+  "rede": [
+   "Gans",
+   "Gans",
+   "Ente",
+   "Gans",
+   "Gans"
+  ]
+ },
+ "Die drei Spinnerinnen": {
+  "rollen": {
+   "Mutter": "wa",
+   "Königin": "wn",
+   "Spinnerinnen": "ma",
+   "Mädchen": "wh",
+   "Bräutigam": "mh",
+   "Erste Base": "mt",
+   "Zweite Base": "mn",
+   "Dritte Base": "ma"
+  },
+  "rede": [
+   "Mutter",
+   "Königin",
+   "Königin",
+   "Königin",
+   "Königin",
+   "Spinnerinnen",
+   "Mädchen",
+   "Mädchen",
+   "Spinnerinnen",
+   "Mädchen",
+   "Mädchen",
+   "Königin",
+   "Mädchen",
+   "Bräutigam",
+   "Bräutigam",
+   "Bräutigam",
+   "Erste Base",
+   "Erste Base",
+   "Bräutigam",
+   "Zweite Base",
+   "Zweite Base",
+   "Bräutigam",
+   "Dritte Base",
+   "Dritte Base",
+   "Bräutigam"
+  ]
+ },
+ "Der Lügner": {
+  "rollen": {
+   "Delinquent": "mh"
+  },
+  "rede": [
+   "Delinquent",
+   "Delinquent",
+   "Delinquent"
+  ]
+ },
+ "Der Affe": {
+  "rollen": {
+   "Knabe": "k"
+  },
+  "rede": [
+   "Knabe",
+   "Knabe"
+  ]
+ },
+ "Die Spinne": {
+  "rollen": {
+   "Seidenwurm": "mh",
+   "Spinne": "wa"
+  },
+  "rede": [
+   "Seidenwurm",
+   "Spinne",
+   "Spinne"
+  ]
+ },
+ "Der Reisende": {
+  "rollen": {
+   "Zeus": "mt"
+  },
+  "rede": [
+   "Zeus",
+   "Zeus"
+  ]
+ },
+ "Der gute Rat": {
+  "rollen": {
+   "Greis": "ma",
+   "Junger Mensch": "mh"
+  },
+  "rede": [
+   "Greis",
+   "Greis",
+   "Junger Mensch",
+   "Junger Mensch",
+   "Greis",
+   "Greis"
+  ]
+ },
+ "Der Maler": {
+  "rollen": {
+   "Geck": "mh",
+   "Maler": "ma"
+  },
+  "rede": [
+   "Geck",
+   "Geck",
+   "Maler",
+   "Maler"
+  ]
+ },
+ "Schneemann": {
+  "rollen": {},
+  "rede": []
+ },
+ "Rabe": {
+  "rollen": {},
+  "rede": []
+ },
+ "Täubchen": {
+  "rollen": {},
+  "rede": []
+ },
+ "Eichhorn und Wind": {
+  "rollen": {},
+  "rede": []
+ },
+ "Hund und Katze": {
+  "rollen": {},
+  "rede": []
+ },
+ "Pferd und Füllen": {
+  "rollen": {},
+  "rede": []
+ },
+ "Hirsch": {
+  "rollen": {},
+  "rede": []
+ },
+ "Fuchs und Ente": {
+  "rollen": {},
+  "rede": []
+ },
+ "Zeus und das Pferd": {
+  "rollen": {
+   "Pferd": "mh",
+   "Zeus": "mt"
+  },
+  "rede": [
+   "Pferd",
+   "Pferd",
+   "Zeus",
+   "Pferd",
+   "Pferd",
+   "Zeus",
+   "Zeus",
+   "Zeus",
+   "Zeus",
+   "Zeus",
+   "Zeus",
+   "Zeus"
+  ]
  }
 }
