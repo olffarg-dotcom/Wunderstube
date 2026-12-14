@@ -87,7 +87,10 @@
   const ERSTES_BUCH = 'nautilus'; // der Stand vor der Aufteilung gehört zu 20.000 Meilen
   let stand = laden();
   function laden() {
-    try { const s = JSON.parse(localStorage.getItem(SPEICHER)); if (s && s.version === 1) return umziehen(s); } catch (e) { /* neu */ }
+    let roh = null;
+    try { roh = localStorage.getItem(SPEICHER); const s = JSON.parse(roh); if (s && s.version === 1) return umziehen(s); } catch (e) { /* neu */ }
+    // Unlesbarer Stand: Rohfassung aufheben, bevor der neue Stand ihn überschreibt
+    if (roh) try { localStorage.setItem(SPEICHER + '.defekt', roh); } catch (e) { /* voll */ }
     return { version: 1, perlen: REGELN.startPerlen, sterne: {}, ruhig: false, buecher: {} };
   }
   // Alter Stand (ep/avatar/kapitelOffen oben) → stand.buecher.nautilus. Einmalig; gilt auch für Stände aus Datei/Google.
@@ -395,7 +398,7 @@
     }
     tick() {
       const jetzt = performance.now();
-      if (!this.pausiert && !this.vorbei && !this.aktSchritt.ohneZeit) this.zeitGesamt += (jetzt - this.letzterTick) / 1000;
+      if (!this.pausiert && !this.vorbei && !this.aktSchritt.ohneZeit) this.zeitGesamt += Math.min(1, (jetzt - this.letzterTick) / 1000); // Hintergrundzeit (App-Wechsel) zählt nicht
       this.letzterTick = jetzt;
       this.anzeigen();
     }
