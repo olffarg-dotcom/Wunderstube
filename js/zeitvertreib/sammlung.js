@@ -44,6 +44,7 @@
         $('span', { class: 'werte', text: `◉ ${st.perlen} Perlen` }),
         $('span', { class: 'werte rp', text: K.rpText() })),
       $('p', { class: 'hinweis-klein', text: `Heute verdient: ${tag}/${K.regeln.rpTagZeitvertreib} Reisepunkte. Perlen gibt es ohne Grenze.` }),
+      tagesKachel(),
       $('div', { class: 'zv-kacheln' }, spiele.map(sp => {
         const d = daten(sp.id), n = anzahl(sp);
         const stand = sp.art === 'level' ? `Level ${Math.min(d.level, n)} von ${n} · ${sterneSumme(d)} ★` : (d.rekord ? `Rekord ${d.rekord}` : 'Bonusspiel ohne Ende');
@@ -126,24 +127,45 @@
     el.append(o);
   }
 
-  function starten(sp, levelNr) {
+  // Tagesrätsel †: jeden Tag ein festes Level aus einem der Spiele (für alle gleich), doppelte Belohnung beim ersten Lösen am Tag.
+  // Es zählt nicht für den Levelpfad, kann also auch ein noch gesperrtes Level sein.
+  function tagesRaetsel() {
+    const lv = spiele.filter(sp => sp.art === 'level' && anzahl(sp) > 0);
+    if (!lv.length) return null;
+    const t = heute(); let h = 2166136261; for (const c of t) h = Math.imul(h ^ c.charCodeAt(0), 16777619) >>> 0;
+    const sp = lv[h % lv.length], nr = Math.min(anzahl(sp), 4 + ((h >>> 8) % 36)); // Level 4–39: mittlere Schwierigkeit
+    const st = K.stand(), geloest = !!(st.tages && st.tages.datum === t);
+    return { sp, nr, geloest };
+  }
+  function tagesKachel() {
+    const tr = tagesRaetsel(); if (!tr) return null;
+    return $('button', { class: 'zv-tages' + (tr.geloest ? ' geloest' : ''), onclick: () => starten(tr.sp, tr.nr, { tages: true }) },
+      symbol(tr.sp, 'ws-l-sym'),
+      $('span', { class: 'zv-tages-text' },
+        $('b', { text: 'Tagesrätsel' }),
+        $('span', { text: `${tr.sp.titel}, Level ${tr.nr}` })),
+      $('span', { class: 'zv-tages-lohn', text: tr.geloest ? '✓ heute gelöst' : 'doppelte Belohnung' }));
+  }
+
+  function starten(sp, levelNr, opt = {}) {
     anhalten();
     const d = daten(sp.id), alle = LEVEL()[sp.id] || [];
     const level = sp.art === 'level' ? Math.min(levelNr || d.level, alle.length) : null;
     const lv = level ? alle[level - 1] : null;
-    const meister = !!level && level % 10 === 0;
+    const meister = !!level && level % 10 === 0 && !opt.tages;
+    const tagesNeu = !!opt.tages && !(K.stand().tages && K.stand().tages.datum === heute());
     let vorbei = false;
     const elAnzeige = $('div', { class: 'anzeige', 'aria-live': 'polite' });
     const elRueck = $('button', { 'aria-label': 'Zug zurücknehmen', text: '↶', disabled: true, hidden: true });
     const elAufgabe = $('div', { class: 'aufgabe zv-aufgabe' });
     const feld = $('div', { class: 'feld zv-feld', 'data-still': true }); // Spiele spielen ihre eigenen Geräusche (Klang.spiel)
-    const zurueck = () => level ? pfad(sp) : sammlung();
+    const zurueck = () => level && !opt.tages ? pfad(sp) : sammlung();
     const el = $('div', { class: `schirm zv ws zv-${sp.id}` },
       $('div', { class: 'leiste' },
         $('button', { 'aria-label': level ? 'Zum Levelpfad' : 'Zur Wunderstube', text: '☰', onclick: zurueck }),
         $('span', { class: 'zv-name' }, symbol(sp, 'ws-l-sym'), level ? ` ${level}${meister ? ' ♛' : ''}` : ' ' + sp.titel),
         elAnzeige, elRueck,
-        $('button', { 'aria-label': 'Neu beginnen', text: '↺', onclick: () => starten(sp, level) }),
+        $('button', { 'aria-label': 'Neu beginnen', text: '↺', onclick: () => starten(sp, level, opt) }),
         $('button', { 'aria-label': 'Spielregeln', text: '?', onclick: () => regelnZeigen(sp, el) })),
       elAufgabe, feld);
     Spiel.zeige(el);
@@ -159,7 +181,7 @@
     let inst = null;
     function abschluss(s, zeilen, knoepfe, extra) {
       vorbei = true; inst && inst.stopp && inst.stopp();
-      const soll = belohnung(s, meister);
+      const soll = belohnung(s, meister || (tagesNeu && s > 0));
       if (window.Klang) Klang.ereignis(s > 0 ? 'erfolg' : 'fehler');
       const b = s > 0 ? K.gutschrift(soll) : null;
       const lohn = b ? [`+${b.perlen} Perlen`, b.rp ? `+${b.rp} Reisepunkte` : (soll.rp ? 'Tagesgrenze für Reisepunkte erreicht' : null)].filter(Boolean).join(' · ') : null;
@@ -191,6 +213,10 @@
       meldung: (t, ms) => Spiel.meldung(t, ms),
       gewonnen(s, text) {
         if (vorbei) return;
+        if (opt.tages) { // Tagesrätsel: Levelpfad bleibt unverändert
+          if (tagesNeu) { const st = K.stand(); st.tages = { datum: heute(), anzahl: ((st.tages && st.tages.anzahl) || 0) + 1 }; K.speichern(); }
+          return abschluss(s, [tagesNeu ? 'Tagesrätsel gelöst – doppelte Belohnung!' : 'Tagesrätsel noch einmal gelöst.', text], [['Zur Wunderstube', sammlung, true]]);
+        }
         const erstesMal = !d.sterne[level];
         d.sterne[level] = Math.max(d.sterne[level] || 0, s);
         if (level === d.level) d.level++;
@@ -202,7 +228,7 @@
       // knapp: wie wenig gefehlt hat (z. B. „Nur noch 2 Steine!“)
       verloren(text, knapp) {
         if (vorbei) return;
-        abschluss(0, [knapp, text || 'Nicht geschafft.', 'Neu versuchen kostet nichts.'], [['Nochmal', () => starten(sp, level), true], ['Levelpfad', () => pfad(sp)]]);
+        abschluss(0, [knapp, text || 'Nicht geschafft.', 'Neu versuchen kostet nichts.'], [['Nochmal', () => starten(sp, level, opt), true], opt.tages ? ['Zur Wunderstube', sammlung] : ['Levelpfad', () => pfad(sp)]]);
       },
       runde(punkte, text) {
         if (vorbei) return;
@@ -222,6 +248,6 @@
   window.Zeitvertreib = {
     registrieren(sp) { spiele.push(sp); },
     sammlung, fabelbuch, pfad: id => pfad(spiele.find(s => s.id === id)),
-    starten: (id, n) => starten(spiele.find(s => s.id === id), n), _zufall: zufall, spiele, _laufend: () => laufend, _anhalten: anhalten
+    starten: (id, n, opt) => starten(spiele.find(s => s.id === id), n, opt), tagesRaetsel, _zufall: zufall, spiele, _laufend: () => laufend, _anhalten: anhalten
   };
 })();
