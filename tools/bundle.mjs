@@ -12,6 +12,10 @@ const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 try { process.stdout.write(execFileSync('python3', [join(root, 'tools', 'erzeugen', 'hoertexte.py')], { encoding: 'utf-8' })); }
 catch (e) { console.log('Hörtexte übersprungen: ' + (e.stdout || e.message).trim()); }
 
+// Handy-Fassungen der Bilder (bilder/kapNN/klein/), falls Pillow da ist
+try { process.stdout.write(execFileSync('python3', [join(root, 'tools', 'bilder', 'klein.py')], { encoding: 'utf-8' })); }
+catch (e) { console.log('Handy-Bilder übersprungen: ' + (e.stdout || e.message).trim()); }
+
 // Felder für die Übersicht (alles andere nur in den Kapiteldateien)
 const UEBERSICHT = ['id', 'kapitel', 'level', 'titel', 'kapitelTitel', 'bild', 'bildLoesung', 'logbuch', 'sternzeit', 'buch'];
 const kopf = '// AUTOMATISCH ERZEUGT von tools/bundle.mjs – nicht von Hand ändern\n';
@@ -41,8 +45,11 @@ for (const id of readdirSync(join(root, 'buecher'))) {
     const m = f.match(/^(.+)_(szene|aufloesung)\.(m4a|mp3|ogg|opus)$/); if (!m) continue;
     (audio[m[1]] = audio[m[1]] || {})[m[2]] = `buecher/${id}/hoerbuch/${f}`;
   }
+  // Handy-Bilder nur einschalten, wenn es zu jedem WebP-Bild eine kleine Fassung gibt
+  const webp = new Set(levels.flatMap(l => [l.bild, l.bildLoesung, ...(l.schritte || []).map(s => s.bild)]).filter(b => typeof b === 'string' && /^bilder\/kap\d+\/[^/]+\.webp$/.test(b)));
+  const bilderKlein = webp.size > 0 && [...webp].every(b => existsSync(join(root, b.replace(/\/([^/]+)$/, '/klein/$1'))));
   const buch = Object.assign({}, meta, {
-    kapitelGroesse: groessen, audio,
+    kapitelGroesse: groessen, audio, bilderKlein,
     levels: levels.map(l => Object.fromEntries(UEBERSICHT.filter(k => l[k] != null).map(k => [k, l[k]])))
   });
   delete buch.levelQuelle;

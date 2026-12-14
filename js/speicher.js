@@ -69,6 +69,12 @@
       const k = await groesse(SpeicherTeil.KERN); kern.textContent = `Programm und Wunderstube-Spiele: ${mb(k.bytes)}`;
     })().catch(() => { gesamt.textContent = ''; });
     box.append(kern);
+    // Bildgröße wählen (gilt für alle Bücher mit Handy-Bildern)
+    const g = Buecher.bildGroesse(), wahl = (wert, text) => $('label', { class: 'einst-wahl' },
+      $('input', { type: 'radio', name: 'bildgroesse', checked: g === wert, onchange: () => Buecher.setzeBildGroesse(wert) }), $('span', { text }));
+    box.append($('div', { class: 'speicher-wahl' }, $('b', { text: 'Bildgröße' }),
+      wahl('klein', 'Sparsam – Handy (ca. 25 MB je Buch)'), wahl('gross', 'Hoch – Tablet (ca. 75 MB je Buch)'),
+      p('Nach dem Wechsel werden Bilder in der neuen Größe geladen; die alten kannst du unter „Bilder löschen“ entfernen.')));
     for (const buch of Buecher.alle()) {
       const zeilen = $('div', { class: 'speicher-teile' }), status = p('');
       const karte = $('div', { class: 'speicher-buch' }, $('h3', { text: buch.titel }), zeilen);
@@ -97,7 +103,7 @@
         status.textContent = f ? `Fertig, aber ${f} Teile fehlen (Internet prüfen und erneut tippen).` : 'Fertig: Das Hörbuch ist auf dem Gerät und läuft auch ohne Internet.';
         laden2.disabled = false; setTimeout(neu, 1500);
       } }) : null;
-      karte.append(p(`Komplett ca. ${mb(Object.values(buch.kapitelGroesse || {}).reduce((a, b) => a + b, 0) + dateienFuerUnterwegs(buch).filter(u => !/buecher\//.test(u)).length * 360 * 1024)} (geschätzt, ohne Hörbücher)`), laden1, laden2, weg, status);
+      karte.append(p(`Komplett ca. ${mb(Object.values(buch.kapitelGroesse || {}).reduce((a, b) => a + b, 0) + dateienFuerUnterwegs(buch).filter(u => !/buecher\//.test(u)).length * (Buecher.bildGroesse() === 'klein' && buch.bilderKlein ? 125 : 360) * 1024)} (geschätzt, ohne Hörbücher)`), ...[laden1, laden2, weg, status].filter(Boolean));
       box.append(karte);
     }
     return box;
