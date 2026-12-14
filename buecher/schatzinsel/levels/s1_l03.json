@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Der Schwarze Hund",
  "buch": "Die Schatzinsel (Übers. Heinrich Conrad)",
- "bild": "buecher/schatzinsel/bilder/s1_03_der-schwarze-hund.svg",
+ "bild": "buecher/schatzinsel/bilder/s1_03_der-schwarze-hund.webp",
  "szene": "Es war ein bitterkalter Januarmorgen. Der Kaptein war früh zum Strand gegangen, Jim deckte den Frühstückstisch. Da trat ein Fremder herein, mit blassem, käsigem Gesicht. An der linken Hand fehlten ihm zwei Finger. »Ist der Tisch hier für meinen Maat Bill gedeckt?«, fragte er lauernd. »Er hat einen Schmiss auf der rechten Backe.« Er zog Jim hinter die offene Tür. Als der Kaptein hereinkam, rief der Fremde: »Bill!« Der Kaptein drehte sich um, alle Farbe wich aus seinem Gesicht. »Der Schwarze Hund!«",
  "sternzeit": null,
  "schritte": [
@@ -44,5 +44,5 @@
   "titel": "Maat",
   "text": "Seemannswort für Kamerad oder Gehilfe an Bord."
  },
- "bildLoesung": "buecher/schatzinsel/bilder/s1_03b_das-schild.svg"
+ "bildLoesung": "buecher/schatzinsel/bilder/s1_03b_das-schild.webp"
 }

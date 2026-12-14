@@ -5,7 +5,7 @@
  "level": 8,
  "titel": "Die Verteidigung",
  "buch": "Die Schatzinsel (Übers. Heinrich Conrad)",
- "bild": "buecher/schatzinsel/bilder/s4_08_die-verteidigung.svg",
+ "bild": "buecher/schatzinsel/bilder/s4_08_die-verteidigung.webp",
  "szene": "»Auf eure Posten!« Zum ersten Mal sahen sie den Kapitän zornig. Nur Gray war auf seinem Posten geblieben, und der Kapitän lobte ihn. »Bevor eine Stunde um ist, werden sie angreifen. Wir sind weniger, aber wir haben Deckung.« Er löschte das Feuer, damit kein Rauch in die Augen kam, und verteilte die Posten. Das Brennholz lag in vier Haufen vor den Wänden. Die Sonne stieg, der Sand wurde glühend heiß, das Harz im Holz schmolz. Eine Stunde verging.",
  "sternzeit": null,
  "schritte": [
@@ -151,5 +151,5 @@
   "titel": "Schießscharte",
   "text": "Eine schmale Öffnung in einer Wand, durch die die Verteidiger hinaussehen können."
  },
- "bildLoesung": "buecher/schatzinsel/bilder/s4_08b_vier-gegen-neun.svg"
+ "bildLoesung": "buecher/schatzinsel/bilder/s4_08b_vier-gegen-neun.webp"
 }

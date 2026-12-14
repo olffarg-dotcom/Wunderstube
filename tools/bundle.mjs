@@ -50,7 +50,7 @@ for (const id of readdirSync(join(root, 'buecher'))) {
     (audio[m[1]] = audio[m[1]] || {})[m[2]] = `buecher/${id}/hoerbuch/${f}`;
   }
   // Handy-Bilder nur einschalten, wenn es zu jedem WebP-Bild eine kleine Fassung gibt
-  const webp = new Set(levels.flatMap(l => [l.bild, l.bildLoesung, ...(l.schritte || []).map(s => s.bild)]).filter(b => typeof b === 'string' && /^bilder\/kap\d+\/[^/]+\.webp$/.test(b)));
+  const webp = new Set(levels.flatMap(l => [l.bild, l.bildLoesung, ...(l.schritte || []).map(s => s.bild)]).filter(b => typeof b === 'string' && /^(bilder\/kap\d+|buecher\/[a-z0-9-]+\/bilder)\/[^/]+\.webp$/.test(b)));
   const bilderKlein = webp.size > 0 && [...webp].every(b => existsSync(join(root, b.replace(/\/([^/]+)$/, '/klein/$1'))));
   // Original-Hörbuch: Kapitelliste aus original/index.json (tools/erzeugen/original.py), vertonte Teile original/<teilId>.(m4a|mp3|…)
   const odir = join(root, 'buecher', id, 'original'), oPfad = join(odir, 'index.json');

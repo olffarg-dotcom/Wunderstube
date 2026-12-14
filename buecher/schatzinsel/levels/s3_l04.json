@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Der ehrliche Tom",
  "buch": "Die Schatzinsel (Übers. Heinrich Conrad)",
- "bild": "buecher/schatzinsel/bilder/s3_04_der-ehrliche-tom.svg",
+ "bild": "buecher/schatzinsel/bilder/s3_04_der-ehrliche-tom.webp",
  "szene": "Jim lag still wie eine Maus. Er erkannte die Stimme des langen John. Die beiden Männer schienen über ernste Dinge zu streiten. Jim sagte sich: Wenn er schon so waghalsig war, mit an Land zu gehen, dann musste er wenigstens herausfinden, was sie vorhatten.",
  "sternzeit": null,
  "schritte": [
@@ -88,5 +88,5 @@
   "titel": "Fenne",
   "text": "Ein flaches, sumpfiges Gelände mit Schilf."
  },
- "bildLoesung": "buecher/schatzinsel/bilder/s3_04b_flucht.svg"
+ "bildLoesung": "buecher/schatzinsel/bilder/s3_04b_flucht.webp"
 }

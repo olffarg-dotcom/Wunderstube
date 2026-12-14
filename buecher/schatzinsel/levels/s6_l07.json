@@ -5,7 +5,7 @@
  "level": 7,
  "titel": "Die leere Grube",
  "buch": "Die Schatzinsel (Übers. Heinrich Conrad)",
- "bild": "buecher/schatzinsel/bilder/s6_07_die-leere-grube.svg",
+ "bild": "buecher/schatzinsel/bilder/s6_07_die-leere-grube.webp",
  "szene": "Der erste große Baum war nach dem Kompass der falsche, der zweite auch. Der dritte war ein Riese, fast zweihundert Fuß hoch, mit einem roten Stamm so dick wie eine kleine Hütte. Bei dem Gedanken an das Gold vergaßen die Piraten ihre Angst. Silver zerrte an Jims Leine, und Jim sah es in seinen Augen: Wenn er das Gold hatte, würde er jedes Versprechen vergessen. »Hurra, Maate!«, rief Merry und sprang voran. Nach zehn Schritten blieben alle stehen.",
  "sternzeit": 50,
  "schritte": [
@@ -16,57 +16,57 @@
     {
      "id": "z1",
      "name": "Der zerbrochene Pickenschaft",
-     "x": 40,
-     "y": 62,
+     "x": 70,
+     "y": 86,
      "r": 6
     },
     {
      "id": "z2",
      "name": "Bretter zerschlagener Kisten",
-     "x": 58,
-     "y": 66,
-     "r": 7
+     "x": 20,
+     "y": 88,
+     "r": 8
     },
     {
      "id": "z3",
      "name": "Das Brett mit „Walroß“",
-     "x": 50,
-     "y": 74,
-     "r": 6
+     "x": 79,
+     "y": 81,
+     "r": 7
     },
     {
      "id": "z4",
      "name": "Gras auf dem Grund",
-     "x": 46,
-     "y": 80,
-     "r": 6
+     "x": 52,
+     "y": 76,
+     "r": 5
     },
     {
      "id": "z5",
      "name": "Die eingesunkenen Ränder",
-     "x": 24,
-     "y": 56,
-     "r": 7
+     "x": 30,
+     "y": 71,
+     "r": 6
     },
     {
      "id": "z6",
      "name": "Die doppelte Guinee",
-     "x": 70,
-     "y": 52,
+     "x": 66,
+     "y": 91,
      "r": 4
     }
    ],
    "stoerer": [
     {
      "name": "Die Wurzeln der Fichte",
-     "x": 14,
-     "y": 40,
-     "r": 8
+     "x": 88,
+     "y": 49,
+     "r": 7
     },
     {
      "name": "Ein Spaten der Piraten",
-     "x": 82,
-     "y": 64,
+     "x": 87,
+     "y": 65,
      "r": 6
     }
    ],
@@ -89,5 +89,5 @@
   "titel": "Guinee",
   "text": "Eine englische Goldmünze. Eine doppelte Guinee war zwei Guineen wert."
  },
- "bildLoesung": "buecher/schatzinsel/bilder/s6_07b_walross.svg"
+ "bildLoesung": "buecher/schatzinsel/bilder/s6_07b_walross.webp"
 }

@@ -5,7 +5,7 @@
  "level": 8,
  "titel": "In der Nordbucht",
  "buch": "Die Schatzinsel (Übers. Heinrich Conrad)",
- "bild": "buecher/schatzinsel/bilder/s5_08_in-der-nordbucht.svg",
+ "bild": "buecher/schatzinsel/bilder/s5_08_in-der-nordbucht.webp",
  "szene": "»Das Wasser ist jetzt hoch genug«, sagte Hands. »Führ nur meine Befehle aus, Käpp'n Hawkins.« Die Einfahrt zur Nordbucht war schmal und seicht und lief von Osten nach Westen. Hands war ein ausgezeichneter Lotse. Am Südende der Bucht lag das Wrack eines alten Dreimasters, mit Seetang behangen, auf seinem Deck blühten Blumen wie in einem Garten. »Hier ist schöner flacher Sand«, sagte Hands. »Steuerbord ein bisschen – so – Backbord ein bisschen – gut so!«",
  "sternzeit": null,
  "schritte": [
@@ -158,5 +158,5 @@
   "titel": "Wanten",
   "text": "Die Taue, die einen Mast seitlich halten. Man kann an ihnen hinaufklettern wie auf einer Strickleiter."
  },
- "bildLoesung": "buecher/schatzinsel/bilder/s5_08b_piaster.svg"
+ "bildLoesung": "buecher/schatzinsel/bilder/s5_08b_piaster.webp"
 }

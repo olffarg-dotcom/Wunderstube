@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Der Inselmann",
  "buch": "Die Schatzinsel (Übers. Heinrich Conrad)",
- "bild": "buecher/schatzinsel/bilder/s3_05_der-inselmann.svg",
+ "bild": "buecher/schatzinsel/bilder/s3_05_der-inselmann.webp",
  "szene": "Am Fuß des Berges mit den zwei Gipfeln fiel ein Kiesel durch die Bäume. Eine dunkle, zottige Gestalt sprang hinter eine Fichte, schnell wie ein Hirsch. Sie schnitt Jim den Weg ab. Dann warf sie sich auf die Knie und streckte ihm flehend die Hände entgegen. »Ben Gunn«, sagte die heisere Stimme, wie ein Schlüssel in einem rostigen Schloss. »Ich bin der arme Ben Gunn und habe seit drei Jahren mit keinem Christenmenschen gesprochen.« Seine Haut war sonnenverbrannt, die Lippen schwarz, die Augen blau. Er trug Fetzen von alten Segeln, zusammengehalten mit Messingknöpfen, Bindfaden und Zweigen. »Hast du nicht zufällig ein Stück Käse bei dir?«",
  "sternzeit": null,
  "schritte": [
@@ -118,5 +118,5 @@
   "titel": "Marunieren",
   "text": "Einen Seemann zur Strafe allein auf einer einsamen Insel aussetzen."
  },
- "bildLoesung": "buecher/schatzinsel/bilder/s3_05b_die-flagge.svg"
+ "bildLoesung": "buecher/schatzinsel/bilder/s3_05b_die-flagge.webp"
 }

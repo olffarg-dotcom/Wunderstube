@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Der Gast, der nicht zahlte",
  "buch": "Die Schatzinsel (Übers. Heinrich Conrad)",
- "bild": "buecher/schatzinsel/bilder/s2_03_im-fernrohr.svg",
+ "bild": "buecher/schatzinsel/bilder/s2_03_im-fernrohr.webp",
  "szene": "»Herr Silver?« Jim hielt ihm den Zettel hin. Als Silver den Brief des Squire sah, schien es ihm einen Ruck zu geben. »Aha! Du bist unser neuer Kajütsjunge!« In diesem Augenblick stand einer der Gäste auf und lief zur Tür hinaus. Jim erkannte ihn sofort.",
  "sternzeit": 30,
  "schritte": [
@@ -16,29 +16,29 @@
     {
      "id": "z1",
      "name": "Der Schwarze Hund (blass, zwei Finger fehlen)",
-     "x": 82,
-     "y": 40,
+     "x": 9,
+     "y": 46,
      "r": 9
     }
    ],
    "stoerer": [
     {
      "name": "Long John an der Krücke",
-     "x": 40,
-     "y": 46,
-     "r": 10
+     "x": 60,
+     "y": 45,
+     "r": 12
     },
     {
-     "name": "Der alte Morgan",
-     "x": 20,
-     "y": 58,
-     "r": 8
+     "name": "Ein Seemann am Tisch",
+     "x": 39,
+     "y": 44,
+     "r": 5
     },
     {
-     "name": "Harry an der Tür",
-     "x": 70,
-     "y": 60,
-     "r": 7
+     "name": "Ein Seemann mit Pfeife",
+     "x": 96,
+     "y": 47,
+     "r": 5
     }
    ],
    "freiflaechen": [],
@@ -80,5 +80,5 @@
   "titel": "Zeche",
   "text": "Die Rechnung für Essen und Trinken im Wirtshaus."
  },
- "bildLoesung": "buecher/schatzinsel/bilder/s2_03b_silver-lacht.svg"
+ "bildLoesung": "buecher/schatzinsel/bilder/s2_03b_silver-lacht.webp"
 }

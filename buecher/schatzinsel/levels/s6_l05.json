@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Flints Wegweiser",
  "buch": "Die Schatzinsel (Übers. Heinrich Conrad)",
- "bild": "buecher/schatzinsel/bilder/s6_05_flints-wegweiser.svg",
+ "bild": "buecher/schatzinsel/bilder/s6_05_flints-wegweiser.webp",
  "szene": "Die Schatzsucher brachen auf, alle bis an die Zähne bewaffnet, nur Jim nicht. Er ging an einer Leine, deren Ende Silver bald in der Hand, bald zwischen den Zähnen hielt. In zwei Booten fuhren sie über den Ankerplatz. Auf der Rückseite von Flints Karte stand: »Großer Baum, Staffel des Fernrohrs, Nord-Nordost bei Nord. Skelettinsel, Ost-Südost bei Ost. Zehn Fuß.« Am Hang über der Bucht schrie plötzlich einer der Männer auf. Am Fuß einer gewaltigen Fichte lag ein Gerippe, von grünen Ranken umsponnen. Der Mann lag schnurgerade ausgestreckt, die Füße in die eine Richtung, die Hände wie ein Taucher über dem Kopf zusammengelegt in die andere.",
  "sternzeit": null,
  "schritte": [
@@ -90,5 +90,5 @@
   "titel": "Peilen",
   "text": "Mit dem Kompass die Richtung zu einem Ziel bestimmen."
  },
- "bildLoesung": "buecher/schatzinsel/bilder/s6_05b_die-skelettinsel.svg"
+ "bildLoesung": "buecher/schatzinsel/bilder/s6_05b_die-skelettinsel.webp"
 }

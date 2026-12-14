@@ -47,3 +47,7 @@ T[8] = dict(schritte=[
  leiste('Flottmachen: Wie bekommt man den Schoner später wieder vom Strand?',
   ['Bei Niedrigwasser mit einer Leine an Land', 'Die Leine um eine große Fichte legen', 'Zurück an Bord, um die Ankerwinde', 'Auf die Flut warten', 'Bei Hochwasser ziehen alle'], [],
   '† Die Leine geht vom Baum zur Ankerwinde. Gezogen wird erst, wenn das Wasser hoch ist.')])
+
+# Tippflächen nach dem echten Bild s5_01 (Gemini, 14.12.2026): Silver und die rote Mütze sind im Boot zu klein, darum nur die Gig
+tippflaechen(T[1], [('Die Hispaniola', 70, 50, 10), ('Der Jolly Roger am Mast', 60, 29, 5), ('Die Gig an der Schiffsseite', 56, 63, 6), ('Der Papagei', 86, 74, 6),
+  ('Die weiße Klippe', 20, 25, 12)], [('Nebelschwaden', 8, 45, 7), ('Das Fernrohr', 32, 77, 7)])

@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Hinaus aus dem Pfahlwerk",
  "buch": "Die Schatzinsel (Übers. Heinrich Conrad)",
- "bild": "buecher/schatzinsel/bilder/s5_01_hinaus.svg",
+ "bild": "buecher/schatzinsel/bilder/s5_01_hinaus.webp",
  "szene": "Die Meuterer kamen nicht wieder. Hunter starb in der Nacht, ohne noch einmal zu sich zu kommen. Der Kapitän war schwer verwundet und durfte wochenlang weder gehen noch den Arm bewegen. Mittags nahm der Doktor Hut, Pistolen und die Karte und ging mit schnellen Schritten in den Wald. »Er will Ben Gunn treffen«, dachte Jim. Im Blockhaus war es heiß zum Ersticken. Jim beneidete den Doktor um den kühlen Wald. Er stopfte sich die Taschen voll Zwieback, und als der Squire und Gray den Kapitän verbanden, kletterte er heimlich über die Pfähle. Es war seine zweite Torheit, und doch half auch sie, alle zu retten.",
  "sternzeit": 50,
  "schritte": [
@@ -16,65 +16,51 @@
     {
      "id": "z1",
      "name": "Die Hispaniola",
-     "x": 50,
+     "x": 70,
      "y": 50,
      "r": 10
     },
     {
      "id": "z2",
      "name": "Der Jolly Roger am Mast",
-     "x": 52,
-     "y": 30,
-     "r": 6
+     "x": 60,
+     "y": 29,
+     "r": 5
     },
     {
      "id": "z3",
      "name": "Die Gig an der Schiffsseite",
-     "x": 30,
-     "y": 60,
-     "r": 7
+     "x": 56,
+     "y": 63,
+     "r": 6
     },
     {
      "id": "z4",
-     "name": "Silver auf der Heckbank",
-     "x": 26,
-     "y": 58,
-     "r": 5
+     "name": "Der Papagei",
+     "x": 86,
+     "y": 74,
+     "r": 6
     },
     {
      "id": "z5",
-     "name": "Der Mann mit der roten Mütze",
-     "x": 60,
-     "y": 52,
-     "r": 5
-    },
-    {
-     "id": "z6",
-     "name": "Der Papagei",
-     "x": 22,
-     "y": 54,
-     "r": 4
-    },
-    {
-     "id": "z7",
      "name": "Die weiße Klippe",
-     "x": 82,
-     "y": 76,
-     "r": 7
+     "x": 20,
+     "y": 25,
+     "r": 12
     }
    ],
    "stoerer": [
     {
      "name": "Nebelschwaden",
-     "x": 14,
-     "y": 22,
-     "r": 8
+     "x": 8,
+     "y": 45,
+     "r": 7
     },
     {
      "name": "Das Fernrohr",
-     "x": 70,
-     "y": 12,
-     "r": 8
+     "x": 32,
+     "y": 77,
+     "r": 7
     }
    ],
    "freiflaechen": [],
@@ -96,5 +82,5 @@
   "titel": "Landzunge",
   "text": "Ein schmaler Streifen Land, der ins Wasser hinausreicht. Diese schließt den Ankerplatz nach Osten ab."
  },
- "bildLoesung": "buecher/schatzinsel/bilder/s5_01b_die-landzunge.svg"
+ "bildLoesung": "buecher/schatzinsel/bilder/s5_01b_die-landzunge.webp"
 }

@@ -5,7 +5,7 @@
  "level": 7,
  "titel": "Pfiffe in der Nacht",
  "buch": "Die Schatzinsel (Übers. Heinrich Conrad)",
- "bild": "buecher/schatzinsel/bilder/s1_07_pfiffe-in-der-nacht.svg",
+ "bild": "buecher/schatzinsel/bilder/s1_07_pfiffe-in-der-nacht.webp",
  "szene": "Die Mutter wollte ihr Recht und keinen Heller weniger. Da kam ein leiser Pfiff vom Berg her. »Ich nehme, was ich habe!«, rief sie. Jim griff nach dem Wachstuchpaket. Im Mondlicht flohen sie. An der kleinen Brücke wurde der Mutter schwach. Jim zog sie unter den Brückenbogen, kroch selbst die Böschung hinauf und versteckte sich hinter einem Heidebusch. Sieben oder acht Männer liefen auf den Gasthof zu. In der Mitte, an den Händen geführt, der Blinde.",
  "sternzeit": null,
  "schritte": [
@@ -106,5 +106,5 @@
   "titel": "Zollbeamte",
   "text": "Sie bewachten die Küste gegen Schmuggler. Inspektor Dance war hinter einem verdächtigen Schiff in der Bucht Kittshole her."
  },
- "bildLoesung": "buecher/schatzinsel/bilder/s1_07b_die-reiter.svg"
+ "bildLoesung": "buecher/schatzinsel/bilder/s1_07b_die-reiter.webp"
 }

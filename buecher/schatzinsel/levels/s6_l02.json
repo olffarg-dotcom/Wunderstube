@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Rücken gegen Rücken",
  "buch": "Die Schatzinsel (Übers. Heinrich Conrad)",
- "bild": "buecher/schatzinsel/bilder/s6_02_ruecken-gegen-ruecken.svg",
+ "bild": "buecher/schatzinsel/bilder/s6_02_ruecken-gegen-ruecken.webp",
  "szene": "Mit einer Matrosenverbeugung gingen die Piraten einer nach dem anderen hinaus zur Beratung. Kaum war Silver mit Jim allein, nahm er die Pfeife aus dem Mund und flüsterte: »Du bist einen halben Fuß vom Tod entfernt, Jim. Sie werden mich absetzen. Aber ich halte zu dir. Rette du deinen Zeugen, und er rettet dir deinen Hals.« Silver hatte erkannt, dass für ihn alles verloren war: das Schiff weg, und am Ende der Galgen. Darum wollte er nun auf der Seite des Squires stehen.",
  "sternzeit": null,
  "schritte": [
@@ -91,5 +91,5 @@
   "titel": "Galgen",
   "text": "Ein Holzgerüst, an dem früher Verurteilte gehängt wurden. Seeräubern drohte in England der Galgen."
  },
- "bildLoesung": "buecher/schatzinsel/bilder/s6_02b_abgemacht.svg"
+ "bildLoesung": "buecher/schatzinsel/bilder/s6_02b_abgemacht.webp"
 }

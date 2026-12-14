@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Im feindlichen Lager",
  "buch": "Die Schatzinsel (Übers. Heinrich Conrad)",
- "bild": "buecher/schatzinsel/bilder/s6_01_im-feindlichen-lager.svg",
+ "bild": "buecher/schatzinsel/bilder/s6_01_im-feindlichen-lager.webp",
  "szene": "Im roten Schein der Fackel sah Jim, dass seine schlimmste Befürchtung wahr geworden war: Die Piraten hatten das Blockhaus und die Vorräte, und von seinen Freunden war keine Spur. Sechs Piraten waren noch am Leben, einer davon mit einer blutigen Binde um den Kopf. Auf Long Johns Schulter saß der Papagei. Silver setzte sich auf das Branntweinfass und stopfte seine Pfeife. »Da ist ja Jim Hawkins«, sagte er. »Zu deinen eigenen Leuten kannst du nicht zurück, die wollen dich nicht haben. Also, tritt bei mir ein!« Jim stand an der Wand und verlangte zu wissen, was geschehen war. Silver erzählte: Gestern früh war der Doktor mit einer weißen Flagge gekommen. »Das Schiff ist weg«, hatte er gesagt. Dann hatten sie einen Tausch gemacht. Die Piraten bekamen das Blockhaus, das Essen, den Branntwein und das Brennholz, und die vier anderen zogen ab, wohin, wusste Silver nicht.",
  "sternzeit": null,
  "schritte": [
@@ -118,5 +118,5 @@
   "titel": "Parlamentär",
   "text": "Ein Unterhändler, der unter einer weißen Flagge zum Gegner geht, um zu verhandeln."
  },
- "bildLoesung": "buecher/schatzinsel/bilder/s6_01b_jims-rede.svg"
+ "bildLoesung": "buecher/schatzinsel/bilder/s6_01b_jims-rede.webp"
 }

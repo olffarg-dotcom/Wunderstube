@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Das Ankertau",
  "buch": "Die Schatzinsel (Übers. Heinrich Conrad)",
- "bild": "buecher/schatzinsel/bilder/s5_03_das-ankertau.svg",
+ "bild": "buecher/schatzinsel/bilder/s5_03_das-ankertau.webp",
  "szene": "Nur zwei Lichter waren in der Nacht zu sehen: das große Feuer am Strand, wo die Piraten zechten, und ein Lichtfünkchen im Heckfenster der Hispaniola. Jim watete durch den Schlick und setzte das Korakel aufs Wasser. Es war ein eigensinniges Boot. Es trieb immer nach Lee und drehte sich am liebsten im Kreis. Doch die Ebbe trug ihn genau zum Schiff. Er bekam das Ankertau zu fassen. Es war straff wie eine Bogensehne, so stark zog die Hispaniola an ihrem Anker.",
  "sternzeit": null,
  "schritte": [
@@ -97,5 +97,5 @@
   "titel": "Lee",
   "text": "Die Seite, die vom Wind abgewandt ist. Ein Boot, das nach Lee treibt, wird vom Wind fortgeschoben."
  },
- "bildLoesung": "buecher/schatzinsel/bilder/s5_03b_hinaus-aufs-meer.svg"
+ "bildLoesung": "buecher/schatzinsel/bilder/s5_03b_hinaus-aufs-meer.webp"
 }

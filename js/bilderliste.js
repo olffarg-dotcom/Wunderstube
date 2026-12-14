@@ -1,6 +1,6 @@
 // AUTOMATISCH ERZEUGT von tools/bilderliste.mjs – nicht von Hand ändern
 window.BILDERLISTE = {
- "erzeugt": "2026-12-14 17:08",
+ "erzeugt": "2026-12-14 17:22",
  "quellen": [
   "bildprompts-poe.md",
   "bildprompts-schatzinsel.md",
@@ -3556,7 +3556,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 201,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s1_01b_ausguck",
@@ -3569,7 +3569,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 201,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s1_02_stille-da-unter-deck",
@@ -3582,7 +3582,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 201,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s1_02b_der-doktor",
@@ -3595,7 +3595,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 201,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s1_03_der-schwarze-hund",
@@ -3608,7 +3608,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 201,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s1_03b_das-schild",
@@ -3621,7 +3621,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 201,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s1_04_flints-steuermann",
@@ -3634,7 +3634,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 201,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s1_04b_trauer",
@@ -3647,7 +3647,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 201,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s1_05_der-blinde",
@@ -3660,7 +3660,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 201,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s1_05b_der-schwarze-fleck",
@@ -3673,7 +3673,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 201,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s1_06_die-schifferkiste",
@@ -3686,7 +3686,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 201,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s1_06b_das-wachstuchpaket",
@@ -3699,7 +3699,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 201,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s1_07_pfiffe-in-der-nacht",
@@ -3712,7 +3712,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 201,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s1_07b_die-reiter",
@@ -3725,7 +3725,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 201,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s1_08_flints-karte",
@@ -3738,7 +3738,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 201,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s1_08b_die-insel",
@@ -3751,7 +3751,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 201,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s2_01_der-brief",
@@ -3764,7 +3764,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 202,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s2_01b_abschied",
@@ -3777,7 +3777,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 202,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s2_02_am-hafen",
@@ -3790,7 +3790,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 202,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s2_02b_zum-fernrohr",
@@ -3803,7 +3803,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 202,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s2_03_im-fernrohr",
@@ -3816,7 +3816,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 202,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s2_03b_silver-lacht",
@@ -3829,7 +3829,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 202,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s2_04_kapitaen-smollett",
@@ -3842,7 +3842,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 202,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s2_04b_die-hispaniola",
@@ -3855,7 +3855,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 202,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s2_05_barbecue",
@@ -3868,7 +3868,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 202,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s2_05b_der-papagei",
@@ -3881,7 +3881,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 202,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s2_06_die-apfeltonne",
@@ -3894,7 +3894,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 202,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s2_06b_land",
@@ -3907,7 +3907,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 202,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s2_07_land-in-sicht",
@@ -3920,7 +3920,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 202,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s2_07b_die-abschrift",
@@ -3933,7 +3933,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 202,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s2_08_kriegsrat",
@@ -3946,7 +3946,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 202,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s2_08b_sieben-gegen-neunzehn",
@@ -3959,7 +3959,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 202,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s3_01_der-ankerplatz",
@@ -3972,7 +3972,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 203,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s3_01b_die-voegel",
@@ -3985,7 +3985,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 203,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s3_02_landgang",
@@ -3998,7 +3998,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 203,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s3_02b_ins-dickicht",
@@ -4011,7 +4011,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 203,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s3_03_auf-entdeckung",
@@ -4024,7 +4024,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 203,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s3_03b_die-fenne",
@@ -4037,7 +4037,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 203,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s3_04_der-ehrliche-tom",
@@ -4050,7 +4050,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 203,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s3_04b_flucht",
@@ -4063,7 +4063,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 203,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s3_05_der-inselmann",
@@ -4076,7 +4076,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 203,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s3_05b_die-flagge",
@@ -4089,7 +4089,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 203,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s4_01_das-pfahlwerk",
@@ -4102,7 +4102,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 204,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s4_01b_die-quelle",
@@ -4115,7 +4115,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 204,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s4_02_dreissig-sekunden",
@@ -4128,7 +4128,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 204,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s4_02b_gray",
@@ -4141,7 +4141,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 204,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s4_03_gegen-den-strom",
@@ -4154,7 +4154,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 204,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s4_03b_im-flachen-wasser",
@@ -4167,7 +4167,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 204,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s4_04_die-flagge",
@@ -4180,7 +4180,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 204,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s4_04b_das-logbuch",
@@ -4193,7 +4193,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 204,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s4_05_bens-bedingungen",
@@ -4206,7 +4206,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 204,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s4_05b_die-weisse-klippe",
@@ -4219,7 +4219,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 204,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s4_06_wachen-im-blockhaus",
@@ -4232,7 +4232,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 204,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s4_06b_die-schnupftabaksdose",
@@ -4245,7 +4245,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 204,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s4_07_silver-als-parlamentaer",
@@ -4258,7 +4258,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 204,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s4_07b_der-nebel",
@@ -4271,7 +4271,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 204,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s4_08_die-verteidigung",
@@ -4284,7 +4284,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 204,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s4_08b_vier-gegen-neun",
@@ -4297,7 +4297,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 204,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s5_01_hinaus",
@@ -4310,7 +4310,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 205,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s5_01b_die-landzunge",
@@ -4323,7 +4323,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 205,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s5_02_ben-gunns-boot",
@@ -4336,7 +4336,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 205,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s5_02b_das-korakel",
@@ -4349,7 +4349,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 205,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s5_03_das-ankertau",
@@ -4362,7 +4362,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 205,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s5_03b_hinaus-aufs-meer",
@@ -4375,7 +4375,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 205,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s5_04_die-irrfahrt",
@@ -4388,7 +4388,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 205,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s5_04b_das-waldkap",
@@ -4401,7 +4401,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 205,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s5_05_ohne-steuermann",
@@ -4414,7 +4414,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 205,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s5_05b_am-klueverbaum",
@@ -4427,7 +4427,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 205,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s5_06_kaeppn-hawkins",
@@ -4440,7 +4440,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 205,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s5_06b_vor-dem-wind",
@@ -4453,7 +4453,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 205,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s5_07_ein-glas-wein",
@@ -4466,7 +4466,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 205,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s5_07b_die-vorderluke",
@@ -4479,7 +4479,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 205,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s5_08_in-der-nordbucht",
@@ -4492,7 +4492,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 205,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s5_08b_piaster",
@@ -4505,7 +4505,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 205,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s6_01_im-feindlichen-lager",
@@ -4518,7 +4518,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 206,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s6_01b_jims-rede",
@@ -4531,7 +4531,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 206,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s6_02_ruecken-gegen-ruecken",
@@ -4544,7 +4544,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 206,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s6_02b_abgemacht",
@@ -4557,7 +4557,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 206,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s6_03_der-schwarze-fleck",
@@ -4570,7 +4570,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 206,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s6_03b_flints-karte",
@@ -4583,7 +4583,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 206,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s6_04_auf-mein-ehrenwort",
@@ -4596,7 +4596,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 206,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s6_04b_der-handschlag",
@@ -4609,7 +4609,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 206,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s6_05_flints-wegweiser",
@@ -4622,7 +4622,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 206,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s6_05b_die-skelettinsel",
@@ -4635,7 +4635,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 206,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s6_06_die-stimme",
@@ -4648,7 +4648,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 206,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s6_06b_ben-gunn",
@@ -4661,7 +4661,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 206,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s6_07_die-leere-grube",
@@ -4674,7 +4674,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 206,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s6_07b_walross",
@@ -4687,7 +4687,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 206,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s6_08_flints-schatz",
@@ -4700,7 +4700,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 206,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s6_08b_heimkehr",
@@ -4713,7 +4713,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 206,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   }
  ]
 };

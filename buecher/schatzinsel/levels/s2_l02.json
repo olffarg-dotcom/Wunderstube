@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Am Hafen von Bristol",
  "buch": "Die Schatzinsel (Übers. Heinrich Conrad)",
- "bild": "buecher/schatzinsel/bilder/s2_02_am-hafen.svg",
+ "bild": "buecher/schatzinsel/bilder/s2_02_am-hafen.webp",
  "szene": "Am Morgen hielt die Kutsche in Bristol. Der Weg führte an den Kais entlang, wo Schiffe aller Größen und Nationen lagen. Matrosen sangen bei der Arbeit, andere hingen hoch oben an Tauen, dünn wie Spinnfäden. Es roch nach Teer und Salzwasser. Der Squire, ganz wie ein Seeoffizier in blaues Tuch gekleidet, kam ihnen entgegen. »Morgen segeln wir!« Nach dem Frühstück gab er Jim einen Zettel für »John Silver, Gastwirtschaft zum Fernrohr«. Jim sollte nur an den Docks entlanggehen und nach einer kleinen Taverne mit einem großen Messingfernrohr als Zeichen suchen.",
  "sternzeit": null,
  "schritte": [
@@ -94,5 +94,5 @@
   "titel": "Bristol",
   "text": "Große Hafenstadt im Westen Englands. Von hier fuhren im 18. Jahrhundert viele Schiffe über den Atlantik. Sachinfo†."
  },
- "bildLoesung": "buecher/schatzinsel/bilder/s2_02b_zum-fernrohr.svg"
+ "bildLoesung": "buecher/schatzinsel/bilder/s2_02b_zum-fernrohr.webp"
 }
