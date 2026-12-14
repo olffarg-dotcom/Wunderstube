@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Das Schiff ohne Steuermann",
  "buch": "Die Schatzinsel (Übers. Heinrich Conrad)",
- "bild": "buecher/schatzinsel/bilder/s5_05_ohne-steuermann.svg",
+ "bild": "buecher/schatzinsel/bilder/s5_05_ohne-steuermann.webp",
  "szene": "Die Hispaniola fuhr unter dem Großsegel und zwei Klüversegeln, die Leinwand glänzte in der Sonne wie Silber. Doch plötzlich fiel sie nach Westen ab, dann drehte sie in den Wind und stand still, die Segel klatschten gegen den Mast. Dann füllten sich die Segel wieder, sie lief ein paar Minuten schnell und stand wieder still. Immer und immer wieder. Jim wurde klar: Niemand steuerte. Wenn er an Bord käme, könnte er das Schiff dem Kapitän zurückbringen. Und an Bord gab es Wasser.",
  "sternzeit": null,
  "schritte": [
@@ -43,5 +43,5 @@
   "titel": "Klüver",
   "text": "Ein dreieckiges Vorsegel. Es wird am Klüverbaum gesetzt, der vorn über den Bug hinausragt."
  },
- "bildLoesung": "buecher/schatzinsel/bilder/s5_05b_am-klueverbaum.svg"
+ "bildLoesung": "buecher/schatzinsel/bilder/s5_05b_am-klueverbaum.webp"
 }

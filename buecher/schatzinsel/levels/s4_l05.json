@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Bens Bedingungen",
  "buch": "Die Schatzinsel (Übers. Heinrich Conrad)",
- "bild": "buecher/schatzinsel/bilder/s4_05_bens-bedingungen.svg",
+ "bild": "buecher/schatzinsel/bilder/s4_05_bens-bedingungen.webp",
  "szene": "Als Ben Gunn die britische Flagge sah, setzte er sich hin. »Da sind deine Freunde. Silver würde den Jolly Roger hissen. Aber Ben Gunn ist pfiffig. Erst muss ich deinen Gentleman sehen und sein Ehrenwort haben.« Er zwickte Jim in den Arm und erklärte ihm genau, wie ein Treffen gehen sollte. Dann schlug eine Kanonenkugel keine hundert Schritte von ihnen in den Sand, und beide liefen in verschiedene Richtungen davon.",
  "sternzeit": null,
  "schritte": [
@@ -99,5 +99,5 @@
   "titel": "Jolly Roger",
   "text": "Die schwarze Flagge der Seeräuber."
  },
- "bildLoesung": "buecher/schatzinsel/bilder/s4_05b_die-weisse-klippe.svg"
+ "bildLoesung": "buecher/schatzinsel/bilder/s4_05b_die-weisse-klippe.webp"
 }

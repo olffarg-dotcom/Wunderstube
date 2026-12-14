@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Ben Gunns Boot",
  "buch": "Die Schatzinsel (Übers. Heinrich Conrad)",
- "bild": "buecher/schatzinsel/bilder/s5_02_ben-gunns-boot.svg",
+ "bild": "buecher/schatzinsel/bilder/s5_02_ben-gunns-boot.webp",
  "szene": "Es war fast Nacht, als Jims Hände den rauen Fels berührten. Darunter lag eine kleine Rasenmulde, und in der Mitte stand ein Zelt aus Ziegenfellen. Jim hob die Seitenwand hoch: Da lag Ben Gunns Boot, eine richtige Hausarbeit.",
  "sternzeit": 45,
  "schritte": [
@@ -85,5 +85,5 @@
   "titel": "Korakel",
   "text": "Ein kleines rundes Boot aus Flechtwerk oder Holz, mit Fell oder Leder bespannt. Schon die alten Briten bauten solche Boote."
  },
- "bildLoesung": "buecher/schatzinsel/bilder/s5_02b_das-korakel.svg"
+ "bildLoesung": "buecher/schatzinsel/bilder/s5_02b_das-korakel.webp"
 }

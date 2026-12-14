@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Die Flagge",
  "buch": "Die Schatzinsel (Übers. Heinrich Conrad)",
- "bild": "buecher/schatzinsel/bilder/s4_04_die-flagge.svg",
+ "bild": "buecher/schatzinsel/bilder/s4_04_die-flagge.webp",
  "szene": "Sie liefen durch den Wald zum Pfahlwerk. An der Südseite kamen gerade sieben Meuterer um die Ecke, unter dem Bootsmann Anderson. Schüsse fielen, die Meuterer wichen in den Wald zurück. Doch aus dem Gebüsch traf ein Schuss den alten Redruth. Sie trugen ihn ins Blockhaus. Der Squire kniete neben ihm und weinte wie ein Kind. »Tom, sagt mir, dass Ihr mir vergebt.« – »So sei es, Amen.« Bald darauf starb der treue alte Förster. Der Kapitän leerte seine merkwürdig ausgebeulten Taschen.",
  "sternzeit": 50,
  "schritte": [
@@ -16,65 +16,65 @@
     {
      "id": "z1",
      "name": "Britische Flagge",
-     "x": 30,
-     "y": 30,
-     "r": 9
+     "x": 50,
+     "y": 17,
+     "r": 12
     },
     {
      "id": "z2",
      "name": "Bibel",
-     "x": 64,
-     "y": 34,
+     "x": 70,
+     "y": 62,
      "r": 6
     },
     {
      "id": "z3",
      "name": "Knäuel Bindfaden",
-     "x": 20,
-     "y": 56,
+     "x": 21,
+     "y": 73,
      "r": 6
     },
     {
      "id": "z4",
      "name": "Tinte",
-     "x": 50,
-     "y": 52,
-     "r": 5
+     "x": 37,
+     "y": 81,
+     "r": 4
     },
     {
      "id": "z5",
      "name": "Federn",
-     "x": 58,
-     "y": 58,
-     "r": 5
+     "x": 44,
+     "y": 84,
+     "r": 4
     },
     {
      "id": "z6",
      "name": "Logbuch",
-     "x": 76,
-     "y": 56,
-     "r": 7
+     "x": 56,
+     "y": 79,
+     "r": 6
     },
     {
      "id": "z7",
      "name": "Tabakpakete",
-     "x": 42,
-     "y": 72,
+     "x": 78,
+     "y": 77,
      "r": 7
     }
    ],
    "stoerer": [
     {
      "name": "Musketen an der Wand",
-     "x": 88,
-     "y": 30,
+     "x": 85,
+     "y": 60,
      "r": 7
     },
     {
      "name": "Brennholz",
-     "x": 80,
-     "y": 80,
-     "r": 8
+     "x": 11,
+     "y": 65,
+     "r": 7
     }
    ],
    "freiflaechen": [],
@@ -116,5 +116,5 @@
   "titel": "Union Jack",
   "text": "Die britische Flagge."
  },
- "bildLoesung": "buecher/schatzinsel/bilder/s4_04b_das-logbuch.svg"
+ "bildLoesung": "buecher/schatzinsel/bilder/s4_04b_das-logbuch.webp"
 }

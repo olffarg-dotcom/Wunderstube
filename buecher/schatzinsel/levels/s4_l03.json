@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Gegen den Strom",
  "buch": "Die Schatzinsel (Übers. Heinrich Conrad)",
- "bild": "buecher/schatzinsel/bilder/s4_03_gegen-den-strom.svg",
+ "bild": "buecher/schatzinsel/bilder/s4_03_gegen-den-strom.webp",
  "szene": "Die fünfte Fahrt der Jolle war die gefährlichste. Fünf Männer saßen in dem kleinen Boot, dazu Pulver, Fleisch und Zwieback. Das Wasser reichte bis an den Bootsrand. Der Ebbstrom wurde stärker und zog nach Westen und dann nach Süden zum Sund. Steuerte der Doktor nicht genau nach Osten, riss die Strömung sie über den Landeplatz hinaus, dorthin, wo die Boote der Meuterer lagen. »Wenn es der einzige Kurs ist, müssen wir ihn steuern«, sagte der Kapitän. »Halten Sie gegen den Strom. Er wird schwächer, und dann fahren wir dicht am Strand zurück.«",
  "sternzeit": null,
  "schritte": [
@@ -105,5 +105,5 @@
   "titel": "Ebbstrom",
   "text": "Wenn das Wasser bei Ebbe abfließt, entsteht in Buchten und Sunden eine starke Strömung."
  },
- "bildLoesung": "buecher/schatzinsel/bilder/s4_03b_im-flachen-wasser.svg"
+ "bildLoesung": "buecher/schatzinsel/bilder/s4_03b_im-flachen-wasser.webp"
 }

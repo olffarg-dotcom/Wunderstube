@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Auf mein Ehrenwort",
  "buch": "Die Schatzinsel (Übers. Heinrich Conrad)",
- "bild": "buecher/schatzinsel/bilder/s6_04_auf-mein-ehrenwort.svg",
+ "bild": "buecher/schatzinsel/bilder/s6_04_auf-mein-ehrenwort.webp",
  "szene": "Am Morgen rief eine helle Stimme vom Waldrand: »Blockhaus ahoi! Hier ist der Doktor!« Doktor Livesey behandelte auch die kranken Piraten. Als er hörte, dass Jim da war, blieb er stehen und sagte eine Weile nichts. Dann sah er nach den Kranken, als besuche er eine ruhige Familie in England. »Dick hat Fieber«, sagte er. »Das kommt davon, dass ihr mitten im Sumpf lagert.« Danach wollte er mit Jim sprechen. Silver erlaubte es, aber Jim musste ihm sein Ehrenwort geben, nicht davonzulaufen. Durch die Pfähle des Zauns sprachen Jim und der Doktor miteinander.",
  "sternzeit": null,
  "schritte": [
@@ -87,5 +87,5 @@
   "titel": "Ehrenwort",
   "text": "Ein feierliches Versprechen, für das man mit seiner Ehre einsteht."
  },
- "bildLoesung": "buecher/schatzinsel/bilder/s6_04b_der-handschlag.svg"
+ "bildLoesung": "buecher/schatzinsel/bilder/s6_04b_der-handschlag.webp"
 }

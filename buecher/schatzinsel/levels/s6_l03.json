@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Noch einmal der schwarze Fleck",
  "buch": "Die Schatzinsel (Übers. Heinrich Conrad)",
- "bild": "buecher/schatzinsel/bilder/s6_03_der-schwarze-fleck.svg",
+ "bild": "buecher/schatzinsel/bilder/s6_03_der-schwarze-fleck.webp",
  "szene": "Draußen kniete einer der Piraten im Fackelschein. Er hatte ein Messer in der einen und ein Buch in der anderen Hand. Dann kamen die fünf zurück und schoben einen vor. Zögernd drückte er Silver etwas in die Hand. »Der schwarze Fleck«, sagte Silver. »Aus einer Bibel ausgeschnitten! Wer ist so ein Narr?« – »Das war Dick«, sagte einer. Auf der weißen Seite stand mit Holzkohle: »Abbgesetzt!« Der lange George Merry mit den gelben Augen trat vor und zählte auf, was die Mannschaft Silver vorwarf.",
  "sternzeit": null,
  "schritte": [
@@ -101,5 +101,5 @@
   "titel": "Abgesetzt",
   "text": "Seines Amtes enthoben. Bei den Piraten konnte die Mannschaft ihren Kapitän durch eine Abstimmung absetzen."
  },
- "bildLoesung": "buecher/schatzinsel/bilder/s6_03b_flints-karte.svg"
+ "bildLoesung": "buecher/schatzinsel/bilder/s6_03b_flints-karte.webp"
 }

@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Dreißig Sekunden",
  "buch": "Die Schatzinsel (Übers. Heinrich Conrad)",
- "bild": "buecher/schatzinsel/bilder/s4_02_dreissig-sekunden.svg",
+ "bild": "buecher/schatzinsel/bilder/s4_02_dreissig-sekunden.webp",
  "szene": "Wieder an Bord, fanden sie alle erschüttert. Der Squire saß weiß wie ein Bettlaken da. Der Plan war schnell gefasst. Redruth hielt mit Musketen und einer Matratze den schmalen Gang zum Vorderdeck. Der Doktor und Joyce beluden die Jolle mit Pulver, Pökelfleisch, Zwieback und dem Medizinkasten und brachten alles zum Blockhaus. Die übrigen Waffen und das restliche Pulver warfen sie über Bord. Zuletzt stand der Kapitän an der Luke und rief ins Vorderschiff hinunter: »Ich meine dich, Abraham Gray!«",
  "sternzeit": null,
  "schritte": [
@@ -87,5 +87,5 @@
   "titel": "Jolle",
   "text": "Das kleinste Beiboot eines Schiffes."
  },
- "bildLoesung": "buecher/schatzinsel/bilder/s4_02b_gray.svg"
+ "bildLoesung": "buecher/schatzinsel/bilder/s4_02b_gray.webp"
 }

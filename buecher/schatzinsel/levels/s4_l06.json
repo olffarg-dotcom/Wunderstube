@@ -5,7 +5,7 @@
  "level": 6,
  "titel": "Wachen im Blockhaus",
  "buch": "Die Schatzinsel (Übers. Heinrich Conrad)",
- "bild": "buecher/schatzinsel/bilder/s4_06_wachen-im-blockhaus.svg",
+ "bild": "buecher/schatzinsel/bilder/s4_06_wachen-im-blockhaus.webp",
  "szene": "Das Blockhaus war aus unbehauenen Fichtenstämmen gebaut. An der Tür sprudelte die Quelle in einen alten Schiffskessel, dessen Boden herausgeschlagen war. Der Abendwind blies Sand durch jede Ritze: Sand in den Augen, in den Zähnen, im Abendessen. Rauch füllte das Haus. An der Wand lag Redruth unter der Flagge. Doch Kapitän Smollett ließ niemanden verzagen. Er teilte alle in Wachen ein, schickte zwei nach Brennholz, zwei an Redruths Grab, machte den Doktor zum Koch und Jim zur Schildwache an der Tür.",
  "sternzeit": null,
  "schritte": [
@@ -116,5 +116,5 @@
   "titel": "Parmesan",
   "text": "Ein harter, lange haltbarer Käse aus Italien. Sachinfo†."
  },
- "bildLoesung": "buecher/schatzinsel/bilder/s4_06b_die-schnupftabaksdose.svg"
+ "bildLoesung": "buecher/schatzinsel/bilder/s4_06b_die-schnupftabaksdose.webp"
 }

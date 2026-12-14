@@ -37,3 +37,9 @@ def nirgends(schritt, *texte):
 def bonus(schritt, perlen=1):
     schritt.update(bonus=True, perlen=perlen)
     return schritt
+
+def tippflaechen(lvl, ziele, stoerer):
+    """Setzt die Suchbild-Tippflächen eines Levels nach dem echten Bild (x, y, r in Prozent)."""
+    s = next(s for s in lvl['schritte'] if s['mechanik'] == 'suchbild')
+    s['ziele'] = [dict(id=f'z{i}', name=n, x=x, y=y, r=r) for i, (n, x, y, r) in enumerate(ziele, 1)]
+    s['stoerer'] = [dict(name=n, x=x, y=y, r=r) for n, x, y, r in stoerer]

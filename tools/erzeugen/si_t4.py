@@ -65,3 +65,7 @@ T[8] = dict(schritte=[
  zahl('Schießscharten', 'Ost 2, West 2, Süd 2, Nord 5. Wie viele Schießscharten hat das Blockhaus?', '2 + 2 + 2 + 5 =', 'Scharten', 11, 'Zähle alle vier Seiten zusammen.'),
  auswahl('Woher kommt der Angriff?', 'Süden drei Schüsse, Norden sieben bis neun, Osten und Westen je einer. Von wo kommt der eigentliche Angriff?', 'Von Norden',
   ['Von Süden', 'Von allen Seiten gleich'], '† Wo die meisten Schüsse fallen, sammeln sich die Angreifer. Die übrigen Seiten sind nur Schein.')])
+
+# Tippflächen nach dem echten Bild s4_04 (Gemini, 14.12.2026)
+tippflaechen(T[4], [('Britische Flagge', 50, 17, 12), ('Bibel', 70, 62, 6), ('Knäuel Bindfaden', 21, 73, 6), ('Tinte', 37, 81, 4), ('Federn', 44, 84, 4),
+  ('Logbuch', 56, 79, 6), ('Tabakpakete', 78, 77, 7)], [('Musketen an der Wand', 85, 60, 7), ('Brennholz', 11, 65, 7)])

@@ -1,6 +1,6 @@
 // AUTOMATISCH ERZEUGT von tools/bilderliste.mjs – nicht von Hand ändern
 window.BILDERLISTE = {
- "erzeugt": "2026-12-14 11:38",
+ "erzeugt": "2026-12-14 15:12",
  "quellen": [
   "bildprompts-poe.md",
   "bildprompts-k01-k02.md",
@@ -3685,7 +3685,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 201,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s1_06b_das-wachstuchpaket",
@@ -4127,7 +4127,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 204,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s4_02b_gray",
@@ -4140,7 +4140,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 204,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s4_03_gegen-den-strom",
@@ -4153,7 +4153,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 204,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s4_03b_im-flachen-wasser",
@@ -4166,7 +4166,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 204,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s4_04_die-flagge",
@@ -4179,7 +4179,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 204,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s4_04b_das-logbuch",
@@ -4192,7 +4192,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 204,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s4_05_bens-bedingungen",
@@ -4205,7 +4205,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 204,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s4_05b_die-weisse-klippe",
@@ -4218,7 +4218,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 204,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s4_06_wachen-im-blockhaus",
@@ -4231,7 +4231,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 204,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s4_06b_die-schnupftabaksdose",
@@ -4244,7 +4244,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 204,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s4_07_silver-als-parlamentaer",
@@ -4257,7 +4257,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 204,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s4_07b_der-nebel",
@@ -4270,7 +4270,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 204,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s4_08_die-verteidigung",
@@ -4283,7 +4283,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 204,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s4_08b_vier-gegen-neun",
@@ -4296,20 +4296,20 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 204,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s5_01_hinaus",
    "info": "Referenzbilder: keine · Schatzinsel Teil 5",
    "notiz": "",
-   "prompt": "19th-century wood engraving illustration in the style of classic adventure-novel book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (sea blues, grey-greens, ochre, faded brick red), warm aged-paper tone in the highlights, period-accurate clothing, ships and objects of the 1750s. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Scene (described in German): Blick von einem buschigen Sandkamm hinunter auf einen stillen grauen Ankerplatz: der Schoner mit schwarzer Flagge, daneben ein Ruderboot; Nebelschwaden, die Sonne sinkt hinter einem Felsberg.  This is a hidden-object picture: each of the following must be clearly visible, well separated from the others and easy to point at (named in German): Die Hispaniola; Der Jolly Roger am Mast; Die Gig an der Schiffsseite; Silver auf der Heckbank; Der Mann mit der roten Mütze; Der Papagei; Die weiße Klippe; Nebelschwaden; Das Fernrohr. Camera and lighting as the scene suggests; one clear main subject, the background simple. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, weapons in use, horror, skeletons, bones, deformed hands, extra fingers, distorted faces, cluttered composition.",
+   "prompt": "19th-century wood engraving illustration in the style of classic adventure-novel book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (sea blues, grey-greens, ochre, faded brick red), warm aged-paper tone in the highlights, period-accurate clothing, ships and objects of the 1750s. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Scene (described in German): Blick von einem buschigen Sandkamm hinunter auf einen stillen grauen Ankerplatz: der Schoner mit schwarzer Flagge, daneben ein Ruderboot; Nebelschwaden, die Sonne sinkt hinter einem Felsberg.  This is a hidden-object picture: each of the following must be clearly visible, well separated from the others and easy to point at (named in German): Die Hispaniola; Der Jolly Roger am Mast; Die Gig an der Schiffsseite; Der Papagei; Die weiße Klippe; Nebelschwaden; Das Fernrohr. Camera and lighting as the scene suggests; one clear main subject, the background simple. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, weapons in use, horror, skeletons, bones, deformed hands, extra fingers, distorted faces, cluttered composition.",
    "quelle": "bildprompts-schatzinsel.md",
    "stand": "14.12.2026 (Entwurf)",
    "abschnitt": "Teil 5 – Mein Abenteuer zur See",
    "art": "Szene",
    "kapitel": 205,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s5_01b_die-landzunge",
@@ -4322,7 +4322,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 205,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s5_02_ben-gunns-boot",
@@ -4335,7 +4335,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 205,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s5_02b_das-korakel",
@@ -4348,7 +4348,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 205,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s5_03_das-ankertau",
@@ -4361,7 +4361,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 205,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s5_03b_hinaus-aufs-meer",
@@ -4374,7 +4374,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 205,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s5_04_die-irrfahrt",
@@ -4387,7 +4387,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 205,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s5_04b_das-waldkap",
@@ -4400,7 +4400,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 205,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s5_05_ohne-steuermann",
@@ -4413,7 +4413,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 205,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s5_05b_am-klueverbaum",
@@ -4426,7 +4426,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 205,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s5_06_kaeppn-hawkins",
@@ -4439,7 +4439,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 205,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s5_06b_vor-dem-wind",
@@ -4452,7 +4452,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 205,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s5_07_ein-glas-wein",
@@ -4465,7 +4465,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 205,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s5_07b_die-vorderluke",
@@ -4478,7 +4478,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 205,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s5_08_in-der-nordbucht",
@@ -4491,7 +4491,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 205,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s5_08b_piaster",
@@ -4504,7 +4504,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 205,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s6_01_im-feindlichen-lager",
@@ -4517,7 +4517,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 206,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s6_01b_jims-rede",
@@ -4530,7 +4530,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 206,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s6_02_ruecken-gegen-ruecken",
@@ -4543,7 +4543,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 206,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s6_02b_abgemacht",
@@ -4556,7 +4556,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 206,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s6_03_der-schwarze-fleck",
@@ -4569,7 +4569,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 206,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s6_03b_flints-karte",
@@ -4582,7 +4582,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 206,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s6_04_auf-mein-ehrenwort",
@@ -4595,7 +4595,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 206,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s6_04b_der-handschlag",
@@ -4608,7 +4608,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 206,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s6_05_flints-wegweiser",
@@ -4621,7 +4621,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 206,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s6_05b_die-skelettinsel",
@@ -4634,7 +4634,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 206,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s6_06_die-stimme",
@@ -4647,7 +4647,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 206,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s6_06b_ben-gunn",
@@ -4660,7 +4660,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 206,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s6_07_die-leere-grube",
@@ -4673,7 +4673,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 206,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s6_07b_walross",
@@ -4686,7 +4686,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 206,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s6_08_flints-schatz",
@@ -4699,7 +4699,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 206,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s6_08b_heimkehr",
@@ -4712,7 +4712,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 206,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   }
  ]
 };

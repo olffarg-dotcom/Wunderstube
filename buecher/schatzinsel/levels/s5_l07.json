@@ -5,7 +5,7 @@
  "level": 7,
  "titel": "Ein Glas Wein",
  "buch": "Die Schatzinsel (Übers. Heinrich Conrad)",
- "bild": "buecher/schatzinsel/bilder/s5_07_ein-glas-wein.svg",
+ "bild": "buecher/schatzinsel/bilder/s5_07_ein-glas-wein.webp",
  "szene": "Vor der Nordbucht mussten sie warten, bis die Flut höher stieg. »Käpp'n«, sagte Hands mit seinem unangenehmen Lächeln, »hol mir eine Flasche Wein. Dieser Branntwein ist zu stark für meinen Kopf.« Jim glaubte ihm kein Wort. Hands' Augen wichen ihm aus, gingen zum Himmel und zum Toten. Er lächelte und leckte sich die Lippen wie einer, der etwas vorhat. »Weißen oder roten?«, fragte Jim. »Ich bringe Ihnen Portwein. Aber ich muss danach suchen.«",
  "sternzeit": null,
  "schritte": [
@@ -114,5 +114,5 @@
   "titel": "Luke",
   "text": "Eine Öffnung im Deck, durch die man in das Innere des Schiffes gelangt."
  },
- "bildLoesung": "buecher/schatzinsel/bilder/s5_07b_die-vorderluke.svg"
+ "bildLoesung": "buecher/schatzinsel/bilder/s5_07b_die-vorderluke.webp"
 }

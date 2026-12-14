@@ -5,7 +5,7 @@
  "level": 8,
  "titel": "Flints Schatz",
  "buch": "Die Schatzinsel (Übers. Heinrich Conrad)",
- "bild": "buecher/schatzinsel/bilder/s6_08_flints-schatz.svg",
+ "bild": "buecher/schatzinsel/bilder/s6_08_flints-schatz.webp",
  "szene": "Auf dem Weg zu den Booten erklärte der Doktor alles. Ben Gunn hatte auf seinen einsamen Wanderungen das Gerippe gefunden und ausgeplündert. Dann hatte er den Schatz gefunden und in vielen Tagen allein auf seinem Rücken in seine Höhle geschleppt, die am zweigipfeligen Berg lag. Schon zwei Monate bevor die Hispaniola kam, lag das Gold dort in Sicherheit. Darum hatte der Doktor Silver die nutzlose Karte und die Vorräte gegeben: So konnten die Freunde ungefährdet zu Bens Höhle ziehen, wo es kein Sumpffieber gab und wo sie den Schatz hüten konnten.",
  "sternzeit": null,
  "schritte": [
@@ -252,5 +252,5 @@
   "titel": "Piaster",
   "text": "Eine spanische Silbermünze, auch „Peso“ genannt. Silvers Papagei kreischte das Wort immer wieder."
  },
- "bildLoesung": "buecher/schatzinsel/bilder/s6_08b_heimkehr.svg"
+ "bildLoesung": "buecher/schatzinsel/bilder/s6_08b_heimkehr.webp"
 }
