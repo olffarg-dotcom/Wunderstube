@@ -1,6 +1,6 @@
 // AUTOMATISCH ERZEUGT von tools/bilderliste.mjs – nicht von Hand ändern
 window.BILDERLISTE = {
- "erzeugt": "2026-12-14 04:27",
+ "erzeugt": "2026-12-14 04:29",
  "quellen": [
   "bildprompts-k01-k02.md",
   "bildprompts-k03.md",

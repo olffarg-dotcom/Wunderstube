@@ -15,13 +15,18 @@
     let kap = null;
     for (const lv of alle.slice(start)) {
       const h = lv.hoer || {};
+      const buch = Buecher.get(lv.buchId) || {};
+      // Felder je Abschnitt: kopf (Titelzeile), stand (oben), meta (Sperrbildschirm), album
+      const gemein = { lv, buchTitel: buch.titel || '', album: `Kapitel ${lv.kapitel}` };
       if (lv.kapitel !== kap) {
         kap = lv.kapitel;
-        liste.push({ lv, art: 'kapitel', bild: lv.bild, titel: `Kapitel ${lv.kapitel}`, text: `Kapitel ${lv.kapitel}. ${lv.kapitelTitel}.` });
+        liste.push(Object.assign({ art: 'kapitel', bild: lv.bild, kopf: lv.kapitelTitel, stand: `Kapitel ${lv.kapitel} · Beginn`,
+          meta: `Kapitel ${lv.kapitel}: ${lv.kapitelTitel}`, text: `Kapitel ${lv.kapitel}. ${lv.kapitelTitel}.` }, gemein));
       }
-      const au = ((Buecher.get(lv.buchId) || {}).audio || {})[lv.id] || {}; // vertonte Fassung, falls vorhanden
-      liste.push({ lv, art: 'szene', bild: lv.bild, titel: lv.titel, text: h.szene || lv.szene, audio: au.szene });
-      liste.push({ lv, art: 'aufloesung', bild: lv.bildLoesung || lv.bild, titel: lv.titel, text: h.aufloesung || lv.aufloesung, audio: au.aufloesung });
+      const au = (buch.audio || {})[lv.id] || {}; // vertonte Fassung, falls vorhanden
+      const st = `Kapitel ${lv.kapitel} · ${lv.level}. ${lv.titel}`, me = `${lv.level}. ${lv.titel}`;
+      liste.push(Object.assign({ art: 'szene', bild: lv.bild, kopf: lv.titel, stand: st, meta: me, text: h.szene || lv.szene, audio: au.szene }, gemein));
+      liste.push(Object.assign({ art: 'aufloesung', bild: lv.bildLoesung || lv.bild, kopf: lv.titel, stand: st, meta: me, text: h.aufloesung || lv.aufloesung, audio: au.aufloesung }, gemein));
     }
     return liste;
   }
@@ -42,11 +47,12 @@
   function abspielen(abLevel) {
     const geloeste = Spiel.levels().filter(geloest);
     const ab = Math.max(0, geloeste.findIndex(l => l.id === abLevel.id));
-    return Buecher.alleVoll(geloeste.slice(ab)).then(alle => starten(alle, abLevel),
+    return Buecher.alleVoll(geloeste.slice(ab)).then(alle => spielen(abschnitte(alle, abLevel)),
       () => Spiel.meldung('Kapitel konnten nicht geladen werden. Bitte mit dem Internet verbinden.', 3500));
   }
-  function starten(alle, abLevel) {
-    const liste = abschnitte(alle, abLevel);
+  // Spielt eine fertige Abschnittsliste ab (auch für das Original-Hörbuch, js/original.js).
+  // Abschnitt: { art: 'kapitel'|…, bild, kopf, stand, meta, album, buchTitel, text, audio? }
+  function spielen(liste) {
     if (!liste.length) { Spiel.meldung('Noch kein Level gelöst'); return; }
     const tts = 'speechSynthesis' in window;
     // Vertonte Abschnitte laufen über ein Audio-Element: spielt auch bei ausgeschaltetem Bildschirm weiter und
@@ -86,10 +92,10 @@
       const a = liste[i];
       zeigeBild(a.bild);
       schirm.classList.toggle('kapitelkarte', a.art === 'kapitel');
-      titel.textContent = a.art === 'kapitel' ? a.lv.kapitelTitel : a.titel;
+      titel.textContent = a.kopf || '';
       const teile = saetze(a.text);
       text.replaceChildren(...teile.map(s => $('span', { class: 'hb-satz', text: s + ' ' })));
-      stand.textContent = `Kapitel ${a.lv.kapitel} · ${a.art === 'kapitel' ? 'Beginn' : a.lv.level + '. ' + a.lv.titel}`;
+      stand.textContent = a.stand || '';
       return teile;
     }
 
@@ -102,10 +108,9 @@
     // Sperrbildschirm / Benachrichtigung: Titel, Bild, Knöpfe
     function sperrbild() {
       if (!ms || typeof MediaMetadata === 'undefined') return;
-      const a = liste[i], buch = Buecher.get(a.lv.buchId) || {};
+      const a = liste[i];
       try {
-        ms.metadata = new MediaMetadata({ title: a.art === 'kapitel' ? `Kapitel ${a.lv.kapitel}: ${a.lv.kapitelTitel}` : `${a.lv.level}. ${a.titel}`,
-          artist: buch.titel || '', album: `Kapitel ${a.lv.kapitel}`,
+        ms.metadata = new MediaMetadata({ title: a.meta || a.kopf || '', artist: a.buchTitel || '', album: a.album || '',
           artwork: a.bild && !/\.svg$/.test(a.bild) ? [{ src: new URL(a.bild, location.href).href, sizes: '756x1344', type: 'image/webp' }] : [] });
       } catch (e) { /* ältere Browser */ }
     }
@@ -207,14 +212,38 @@
         onclick: () => { zu(); abspielen(k.liste.find(geloest)); } },
         $('span', { text: `${nr}. ${k.titel}` }), $('span', { class: 'sterne', text: n ? `${n}/${k.liste.length}` : '🔒' }));
     });
+    // Original-Hörbuch: der ungekürzte Buchtext, freigeschaltet, wenn alle Level des Buches gelöst sind
+    const buch = Buecher.aktiv(), alleGeloest = Spiel.levels().length > 0 && Spiel.levels().every(geloest);
+    const orig = buch && buch.original ? $('div', { class: 'hb-original' },
+      $('h3', { text: '📖 Original-Hörbuch' }),
+      alleGeloest
+        ? $('div', {}, $('p', { class: 'hinweis-klein', text: `Der vollständige Text von ${buch.autor || 'dem Autor'} (Übersetzung Hartleben), ${buch.original.length} Kapitel, mit den Bildern an passender Stelle. Ab welchem Kapitel?` }),
+            $('div', { class: 'hb-liste' }, buch.original.map(k => $('button', { class: 'levelknopf', onclick: () => { zu(); original(buch, k.id); } },
+              $('span', { text: `${k.band === 1 ? 'I' : 'II'}.${k.nr} ${k.titel}` }), $('span', { class: 'sterne', text: `${Math.round(k.zeichen / 16.3 / 60)} min` })))))
+        : $('p', { class: 'hinweis-klein', text: '🔒 Wird freigeschaltet, wenn du die ganze Geschichte durchgespielt hast: dann gibt es den vollständigen Originaltext als Hörbuch.' })) : null;
     o.append($('div', { class: 'karton hb-auswahl' },
       $('h2', { text: '🎧 Hörbuch' }),
       $('p', { text: 'Ab welchem Kapitel? Es läuft danach von selbst weiter, so weit du gespielt hast.' }),
       $('div', { class: 'hb-liste' }, eintraege),
+      orig,
       $('button', { text: 'Abbrechen', onclick: zu })));
     o.addEventListener('click', e => { if (e.target === o) zu(); });
     document.getElementById('spiel').append(o);
   }
 
-  window.Hoerbuch = { kopfknopf, auswahl, abspielen, saetze, _lauf: null };
+  // Original-Hörbuch ab Kapitel kapId bis zum Ende abspielen (Texte werden nachgeladen; vertonte Teile als Audio)
+  async function original(buch, kapId) {
+    const ab = buch.original.findIndex(k => k.id === kapId), kap = buch.original.slice(Math.max(0, ab));
+    let daten;
+    try { daten = await Promise.all(kap.map(k => Buecher.ladeOriginal(buch.id, k.id))); }
+    catch (e) { Spiel.meldung('Hörbuch konnte nicht geladen werden. Bitte mit dem Internet verbinden.', 3500); return; }
+    const liste = [];
+    for (const k of daten) k.teile.forEach((t, n) => liste.push({ art: 'original', bild: t.bild, kopf: k.titel, text: t.text.replace(/\n/g, ' '),
+      stand: `${k.band === 1 ? 'Erster' : 'Zweiter'} Band · Kapitel ${k.nr} · ${n + 1}/${k.teile.length}`,
+      meta: `${k.nr}. ${k.titel}`, album: `${k.band === 1 ? 'Erster' : 'Zweiter'} Band`, buchTitel: buch.titel,
+      audio: (buch.originalAudio || {})[t.id] }));
+    spielen(liste);
+  }
+
+  window.Hoerbuch = { original, kopfknopf, auswahl, abspielen, spielen, saetze, _lauf: null };
 })();
