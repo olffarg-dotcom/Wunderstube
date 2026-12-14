@@ -68,7 +68,7 @@
       $('div', { class: 'konto' },
         $('span', { class: 'werte', text: `◉ ${st.perlen} Perlen` }),
         $('span', { class: 'werte rp', text: K.rpText() })),
-      begonnen && akt ? $('button', { class: 'haupt weiter-knopf', onclick: () => Spiel.reise(akt) },
+      begonnen && akt ? $('button', { class: 'haupt weiter-knopf', onclick: () => mitHinweis(() => Spiel.reise(akt)) },
         $('span', { class: 'klein', text: 'Weiterlesen' }),
         $('span', { text: `Kapitel ${akt.kapitel} · ${akt.level}. ${akt.titel}` })) : null,
       $('div', { class: 'start-kacheln' },
@@ -138,19 +138,43 @@
     return e;
   }
 
+  // ---------- Hinweis zu den alten Geschichten (freigegeben 14.12.2026) ----------
+  const HINWEIS = [
+    'Die Geschichten in diesem Spiel sind weit über hundert Jahre alt. Sie folgen dem Originaltext und spiegeln das Denken ihrer Zeit wider – auch dort, wo es aus heutiger Sicht falsch, verletzend oder abwertend ist, etwa im Blick auf andere Völker, auf Tiere oder auf Gewalt.',
+    'Solche Stellen geben nicht die Meinung des Entwicklers wieder. Sie sind kein Vorbild und keine Anleitung für heutiges Handeln.',
+    'Wir zeigen die Werke so, wie sie geschrieben wurden: zum Lesen, Staunen und Nachdenken.'
+  ];
+  const ALTER = 'Empfohlen ab 12 Jahren.';
+  function hinweisZeigen(weiter) {
+    const o = $('div', { class: 'overlay', role: 'dialog', 'aria-label': 'Hinweis zu den Geschichten' },
+      $('div', { class: 'karton einfuehrung hinweis-alt' },
+        $('h2', { text: 'Hinweis zu den Geschichten' }),
+        HINWEIS.map(t => $('p', { text: t })),
+        $('p', {}, $('b', { text: ALTER })),
+        $('button', { class: 'haupt', text: weiter ? 'Verstanden – weiter' : 'Schließen', onclick: () => {
+          o.remove();
+          if (weiter) { K.stand().hinweisGelesen = true; K.speichern(); weiter(); }
+        } })));
+    document.getElementById('spiel').append(o);
+  }
+  function mitHinweis(weiter) {
+    if (K.stand().hinweisGelesen) weiter(); else hinweisZeigen(weiter);
+  }
+
   // ---------- Geschichten ----------
   function geschichten() {
     const lvs = Spiel.levels(), st = K.stand();
     const kapitel = new Set(lvs.map(l => l.kapitel)).size, fertig = lvs.filter(l => st.sterne[l.id] > 0).length;
     Spiel.zeige($('div', { class: 'schirm uebersicht regal' },
       kopf(start, 'Geschichten', zahnrad(geschichten)),
-      BUECHER.map(b => $('button', { class: 'buch' + (b.aktiv ? '' : ' bald'), disabled: !b.aktiv, onclick: () => b.aktiv && Spiel.uebersicht() },
+      BUECHER.map(b => $('button', { class: 'buch' + (b.aktiv ? '' : ' bald'), disabled: !b.aktiv, onclick: () => b.aktiv && mitHinweis(() => Spiel.uebersicht()) },
         $('span', { class: 'buch-ruecken', 'aria-hidden': 'true' }),
         $('span', { class: 'buch-text' },
           $('span', { class: 'b-titel', text: b.titel }),
           $('span', { class: 'b-autor', text: b.autor }),
           $('span', { class: 'b-stand', text: b.aktiv ? `${kapitel} Kapitel spielbar · ${fertig}/${lvs.length} Level · ★ ${sterneIn(lvs)}` : 'in Vorbereitung' })))),
-      $('p', { class: 'hinweis-klein', text: 'Alle Geschichten sind gemeinfrei und folgen dem Originaltext.' })
+      $('p', { class: 'hinweis-klein', text: 'Alle Geschichten sind gemeinfrei und folgen dem Originaltext. ' + ALTER },
+        $('button', { class: 'link', text: 'Hinweis lesen', onclick: () => hinweisZeigen() }))
     ));
   }
 
@@ -288,6 +312,8 @@
       kopf(zurueck || start, 'Über das Spiel'),
       $('h2', { text: 'Geschichten' }),
       p('Jules Verne: Zwanzigtausend Meilen unter dem Meer. Deutsche Übersetzung aus dem Verlag A. Hartleben, Wien (gemeinfrei). Die Spieltexte folgen dem Buch; Ergänzungen ohne Buchgrundlage sind in den Projektunterlagen gekennzeichnet.'),
+      $('h2', { text: 'Hinweis zu den Geschichten' }),
+      HINWEIS.map(p), p(ALTER),
       $('h2', { text: 'Fabelbuch' }),
       p('Gotthold Ephraim Lessing, Christian Fürchtegott Gellert, Brüder Grimm (Kinder- und Hausmärchen, Ausgabe 1857), Wilhelm Busch: Max und Moritz – alle gemeinfrei, im Originalwortlaut.'),
       $('h2', { text: 'Spiele, Klänge, Musik' }),
@@ -299,5 +325,5 @@
     ));
   }
 
-  window.Menue = { start, geschichten, einstellungen, ueber, BUECHER, einfuehrung, rueckmeldung };
+  window.Menue = { start, geschichten, einstellungen, ueber, BUECHER, einfuehrung, rueckmeldung, hinweis: hinweisZeigen, mitHinweis };
 })();
