@@ -65,13 +65,14 @@
   // opt: { start (Abschnitt), satz, zeit (Sekunden im Audio), merke(fn: Position speichern) }
   function spielen(liste, opt = {}) {
     if (!liste.length) { Spiel.meldung('Noch kein Level gelöst'); return; }
+    if (Hoerbuch._lauf && Hoerbuch._lauf.beenden) Hoerbuch._lauf.beenden(false); // ein Hörbuch zur Zeit
     const tts = 'speechSynthesis' in window;
     // Vertonte Abschnitte laufen über ein Audio-Element: spielt auch bei ausgeschaltetem Bildschirm weiter und
     // erscheint mit Knöpfen auf dem Sperrbildschirm (Media Session). Ohne Datei: Gerätestimme (nur bei Bildschirm an).
     const mitAudio = liste.some(a => a.audio);
     const ton = new Audio(); ton.preload = 'auto';
     const ms = navigator.mediaSession;
-    let modus = 0, i = 0, satz = 0, laeuft = true, marke = 0, uhr = null, sperre = null, wechsel = 0;
+    let modus = 0, i = 0, satz = 0, laeuft = true, marke = 0, uhr = null, sperre = null, wechsel = 0, mini = null, beendet = false;
 
     const bildA = $('div', { class: 'hb-bild sichtbar' }), bildB = $('div', { class: 'hb-bild' });
     const titel = $('div', { class: 'hb-titel' }), text = $('div', { class: 'hb-text' }), stand = $('div', { class: 'hb-stand' });
@@ -80,7 +81,9 @@
     const schirm = $('div', { class: 'schirm hoerbuch', role: 'region', 'aria-label': 'Hörbuch' },
       bildA, bildB,
       $('div', { class: 'hb-oben' },
-        $('button', { 'aria-label': 'Hörbuch schließen', text: '✕', onclick: schliessen }), $('div', { class: 'hb-stand-box' }, stand, balken)),
+        $('button', { 'aria-label': 'Hörbuch schließen', text: '✕', onclick: () => schliessen() }), $('div', { class: 'hb-stand-box' }, stand, balken),
+        // Nebenbei spielen: nur mit vertontem Audio (die Gerätestimme bricht beim Seitenwechsel ab)
+        mitAudio ? $('button', { class: 'hb-mini-knopf', 'aria-label': 'Weiterhören und nebenbei spielen', text: '⌄ Spielen', onclick: verkleinern }) : null),
       $('div', { class: 'hb-unten' }, titel, text,
         $('div', { class: 'hb-knoepfe' },
           $('button', { 'aria-label': 'Voriger Abschnitt', text: '⏮', onclick: () => springe(i - 1) }),
@@ -110,6 +113,7 @@
       const teile = saetze(a.text);
       text.replaceChildren(...teile.map(s => $('span', { class: 'hb-satz', text: s + ' ' })));
       stand.textContent = a.stand || '';
+      if (mini) mini.titel.textContent = a.meta || a.kopf || a.stand || '';
       return teile;
     }
 
@@ -217,21 +221,47 @@
       uhr = setTimeout(() => { if (!begonnen) { speechSynthesis.cancel(); fertig(); } }, lesezeit);
     }
 
-    function pause() { laeuft = false; merken(); halt(); if (ms) ms.playbackState = 'paused'; knopfPause.textContent = '▶'; knopfPause.setAttribute('aria-label', 'Abspielen'); schirm.classList.add('pausiert'); }
-    function weiter() { laeuft = true; knopfPause.textContent = '❚❚'; knopfPause.setAttribute('aria-label', 'Pause'); schirm.classList.remove('pausiert'); sprich(); }
+    function pause() { laeuft = false; merken(); halt(); if (ms) ms.playbackState = 'paused'; knopfPause.textContent = '▶'; knopfPause.setAttribute('aria-label', 'Abspielen'); schirm.classList.add('pausiert'); miniKnopf(); }
+    function weiter() { if (beendet) return; laeuft = true; knopfPause.textContent = '❚❚'; knopfPause.setAttribute('aria-label', 'Pause'); schirm.classList.remove('pausiert'); miniKnopf(); sprich(); }
+    // Mini-Player: Hörbuch läuft weiter, während man spielt (Leiste unten über allen Seiten)
+    function miniKnopf() { if (mini) { mini.pause.textContent = laeuft ? '❚❚' : '▶'; mini.pause.setAttribute('aria-label', laeuft ? 'Pause' : 'Abspielen'); } }
+    function verkleinern() {
+      if (mini) return;
+      const a = liste[i] || {};
+      const t = $('div', { class: 'hb-mini-titel', text: a.meta || a.kopf || a.stand || '' });
+      const p = $('button', { 'aria-label': 'Pause', text: '❚❚', onclick: () => laeuft ? pause() : weiter() });
+      const leiste = $('div', { class: 'hb-mini', role: 'region', 'aria-label': 'Hörbuch läuft' },
+        $('button', { class: 'hb-mini-auf', 'aria-label': 'Hörbuch groß anzeigen', onclick: vergroessern }, $('span', { text: '🎧' }), t),
+        p, $('button', { 'aria-label': 'Nächster Abschnitt', text: '⏭', onclick: () => springe(i + 1) }),
+        $('button', { 'aria-label': 'Hörbuch beenden', text: '✕', onclick: () => schliessen(false) }));
+      mini = { leiste, titel: t, pause: p }; miniKnopf();
+      document.body.append(leiste); document.body.classList.add('hb-mini-an');
+      Spiel.uebersicht();
+      if (window.Klang) Klang.ducken(true);
+    }
+    function vergroessern() {
+      if (!mini) return;
+      mini.leiste.remove(); mini = null; document.body.classList.remove('hb-mini-an');
+      Spiel.zeige(schirm); markiere();
+      if (window.Klang) Klang.ducken(true);
+    }
     function ende() {
+      if (mini) { schliessen(false); Spiel.meldung('Hörbuch: Ende der freigespielten Geschichte', 3000); return; }
       halt(); laeuft = false;
       text.replaceChildren($('p', { text: 'Ende der freigespielten Geschichte.' }),
         $('button', { class: 'haupt', text: 'Zur Kapitelübersicht', onclick: schliessen }));
       titel.textContent = ''; knopfPause.textContent = '▶';
     }
-    function schliessen() {
+    function schliessen(zurUebersicht = true) {
+      if (beendet) return; beendet = true;
       merken(); halt(); laeuft = false; ton.removeAttribute('src'); ton.load();
+      if (mini) { mini.leiste.remove(); mini = null; document.body.classList.remove('hb-mini-an'); }
+      if (Hoerbuch._lauf && Hoerbuch._lauf.schirm === schirm) Hoerbuch._lauf = null;
       if (ms) { ms.metadata = null; ['play', 'pause', 'previoustrack', 'nexttrack', 'seekbackward', 'seekforward'].forEach(a => { try { ms.setActionHandler(a, null); } catch (e) { /* egal */ } }); }
       if (sperre) { sperre.release().catch(() => {}); sperre = null; }
       if (window.Klang) Klang.ducken(false);
       document.removeEventListener('visibilitychange', sichtbar);
-      Spiel.uebersicht();
+      if (zurUebersicht) Spiel.uebersicht();
     }
     // Bildschirm anlassen, solange das Hörbuch läuft (wo der Browser das kann).
     function wachHalten() { if (navigator.wakeLock && document.visibilityState === 'visible') navigator.wakeLock.request('screen').then(s => { sperre = s; }).catch(() => {}); }
@@ -244,7 +274,8 @@
     if (tts) speechSynthesis.getVoices();
     if (opt.satz || opt.zeit) nachholen = { satz: opt.satz, zeit: opt.zeit };
     starte(Math.min(opt.start || 0, liste.length - 1));
-    Hoerbuch._lauf = { schirm, abschnitte: liste, index: () => i, satz: () => satz, pause, weiter, springe, spulen, ton };
+    Hoerbuch._lauf = { schirm, abschnitte: liste, index: () => i, satz: () => satz, pause, weiter, springe, spulen, ton,
+      beenden: schliessen, mini: () => !!mini, laeuft: () => laeuft, verkleinern, vergroessern };
   }
 
   // Knopf neben den Einstellungen: wählt das Kapitel, ab dem gehört wird (nur Kapitel mit gelösten Leveln).
@@ -337,5 +368,8 @@
     spielen(liste, { start, satz: fortsetzen && fortsetzen.satz, zeit: fortsetzen && fortsetzen.zeit, merke: merker('original', buch.id) });
   }
 
-  window.Hoerbuch = { original, kopfknopf, auswahl, abspielen, spielen, saetze, _lauf: null };
+  // Für andere Tonquellen (Vorlesen im Level, Fabelbuch): Hörbuch anhalten bzw. abfragen, ob es nebenbei läuft
+  const stillHalten = () => { const l = Hoerbuch._lauf; if (l && l.laeuft()) l.pause(); };
+  const nebenbei = () => { const l = Hoerbuch._lauf; return !!(l && l.mini() && l.laeuft()); };
+  window.Hoerbuch = { original, kopfknopf, auswahl, abspielen, spielen, saetze, stillHalten, nebenbei, _lauf: null };
 })();

@@ -489,3 +489,13 @@ html[data-bewegung="wenig"] details > summary::after { transition: none; }
 /* Randlose Darstellung (Android/iPhone): Knöpfe nicht unter Navigationsleiste oder Gestenbalken */
 .schirm { top: env(safe-area-inset-top); bottom: env(safe-area-inset-bottom); }
 .schirm.hoerbuch { top: 0; bottom: 0; }
+
+/* Mini-Player: Hörbuch läuft weiter, während man spielt */
+.hb-mini { position: fixed; left: 50%; transform: translateX(-50%); bottom: calc(6px + env(safe-area-inset-bottom)); z-index: 50;
+  width: min(560px, calc(100% - 12px)); box-sizing: border-box; display: flex; align-items: center; gap: 6px; padding: 6px;
+  background: #15181d; color: #f4ead2; border: 1px solid rgba(244,234,210,.35); border-radius: 12px; box-shadow: 0 4px 16px rgba(0,0,0,.5); }
+.hb-mini button { background: transparent; color: #f4ead2; border-color: rgba(244,234,210,.4); min-width: 40px; min-height: 40px; padding: 4px 8px; }
+.hb-mini .hb-mini-auf { flex: 1; min-width: 0; display: flex; align-items: center; gap: 8px; border: 0; text-align: left; }
+.hb-mini-titel { overflow: hidden; white-space: nowrap; text-overflow: ellipsis; font-size: .9rem; }
+body.hb-mini-an #spiel .schirm { bottom: calc(58px + env(safe-area-inset-bottom)); }
+.hb-mini-knopf { margin-left: auto; white-space: nowrap; }
