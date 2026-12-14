@@ -159,6 +159,7 @@
     an: false,
     sprechen(text, audio, fertig) {
       this.stopp();
+      if (window.Hoerbuch && Hoerbuch.stillHalten) Hoerbuch.stillHalten(); // Hörbuch im Hintergrund anhalten
       if (audio) {
         vorleseTon.src = audio; vorleseTon.currentTime = 0;
         if (window.Klang) Klang.ducken(true);
@@ -196,7 +197,7 @@
   function naechstes(lv) { const alle = levels(); return alle[alle.findIndex(l => l.id === lv.id) + 1] || null; }
 
   let wurzel, aktuellerLauf = null;
-  function zeige(el) { Vorlesen.stopp(); wurzel.replaceChildren(el); }
+  function zeige(el) { Vorlesen.stopp(); wurzel.replaceChildren(el); if (window.Hoerbuch && Hoerbuch.nebenbei && Hoerbuch.nebenbei() && window.Klang) Klang.ducken(true); }
   function meldung(text, ms = 1800) {
     const m = $('div', { class: 'meldung', role: 'status', text });
     wurzel.append(m); setTimeout(() => m.remove(), ms);

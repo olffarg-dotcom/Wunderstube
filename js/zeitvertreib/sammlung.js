@@ -92,6 +92,7 @@
     knopf.onclick = () => {
       if (vorleser || ('speechSynthesis' in window && speechSynthesis.speaking)) { vorlesenStopp(); knopf.textContent = '🔊 Vorlesen'; return; }
       knopf.textContent = '⏹ Anhalten';
+      if (window.Hoerbuch && Hoerbuch.stillHalten) Hoerbuch.stillHalten(); // Hörbuch im Hintergrund anhalten
       const fertig = () => { vorleser = null; knopf.textContent = '🔊 Vorlesen'; };
       const geraet = () => {
         if (!('speechSynthesis' in window)) return fertig();
