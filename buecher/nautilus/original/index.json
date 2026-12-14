@@ -1,0 +1,786 @@
+[
+{
+"id": "b1k01",
+"band": 1,
+"nr": 1,
+"titel": "Eine schweifende Klippe",
+"teile": [
+"b1k01_01",
+"b1k01_02",
+"b1k01_03",
+"b1k01_04",
+"b1k01_05"
+],
+"zeichen": 12020,
+"bilder": 2
+},
+{
+"id": "b1k02",
+"band": 1,
+"nr": 2,
+"titel": "Für und Wider",
+"teile": [
+"b1k02_01",
+"b1k02_02",
+"b1k02_03",
+"b1k02_04"
+],
+"zeichen": 11863,
+"bilder": 2
+},
+{
+"id": "b1k03",
+"band": 1,
+"nr": 3,
+"titel": "Wie es meinem Herrn beliebt",
+"teile": [
+"b1k03_01",
+"b1k03_02",
+"b1k03_03",
+"b1k03_04"
+],
+"zeichen": 11100,
+"bilder": 2
+},
+{
+"id": "b1k04",
+"band": 1,
+"nr": 4,
+"titel": "Ned-Land",
+"teile": [
+"b1k04_01",
+"b1k04_02",
+"b1k04_03",
+"b1k04_04",
+"b1k04_05"
+],
+"zeichen": 14429,
+"bilder": 2
+},
+{
+"id": "b1k05",
+"band": 1,
+"nr": 5,
+"titel": "Auf gut Glück!",
+"teile": [
+"b1k05_01",
+"b1k05_02",
+"b1k05_03",
+"b1k05_04",
+"b1k05_05",
+"b1k05_06"
+],
+"zeichen": 12466,
+"bilder": 4
+},
+{
+"id": "b1k06",
+"band": 1,
+"nr": 6,
+"titel": "Mit vollem Dampf",
+"teile": [
+"b1k06_01",
+"b1k06_02",
+"b1k06_03",
+"b1k06_04",
+"b1k06_05"
+],
+"zeichen": 16137,
+"bilder": 2
+},
+{
+"id": "b1k07",
+"band": 1,
+"nr": 7,
+"titel": "Ein Wallfisch unbekannter Art",
+"teile": [
+"b1k07_01",
+"b1k07_02",
+"b1k07_03",
+"b1k07_04",
+"b1k07_05",
+"b1k07_06"
+],
+"zeichen": 13895,
+"bilder": 4
+},
+{
+"id": "b1k08",
+"band": 1,
+"nr": 8,
+"titel": "Mobilis in Mobile",
+"teile": [
+"b1k08_01",
+"b1k08_02",
+"b1k08_03",
+"b1k08_04",
+"b1k08_05",
+"b1k08_06",
+"b1k08_07"
+],
+"zeichen": 14364,
+"bilder": 4
+},
+{
+"id": "b1k09",
+"band": 1,
+"nr": 9,
+"titel": "Ned-Land's Zorn",
+"teile": [
+"b1k09_01",
+"b1k09_02",
+"b1k09_03",
+"b1k09_04",
+"b1k09_05",
+"b1k09_06"
+],
+"zeichen": 14307,
+"bilder": 4
+},
+{
+"id": "b1k10",
+"band": 1,
+"nr": 10,
+"titel": "Der Mann des Meeres",
+"teile": [
+"b1k10_01",
+"b1k10_02",
+"b1k10_03",
+"b1k10_04",
+"b1k10_05",
+"b1k10_06",
+"b1k10_07"
+],
+"zeichen": 18512,
+"bilder": 2
+},
+{
+"id": "b1k11",
+"band": 1,
+"nr": 11,
+"titel": "Der Nautilus",
+"teile": [
+"b1k11_01",
+"b1k11_02",
+"b1k11_03",
+"b1k11_04",
+"b1k11_05"
+],
+"zeichen": 11110,
+"bilder": 4
+},
+{
+"id": "b1k12",
+"band": 1,
+"nr": 12,
+"titel": "Alles durch Elektricität",
+"teile": [
+"b1k12_01",
+"b1k12_02",
+"b1k12_03",
+"b1k12_04",
+"b1k12_05"
+],
+"zeichen": 14387,
+"bilder": 4
+},
+{
+"id": "b1k13",
+"band": 1,
+"nr": 13,
+"titel": "Einige Zahlen",
+"teile": [
+"b1k13_01",
+"b1k13_02",
+"b1k13_03",
+"b1k13_04",
+"b1k13_05",
+"b1k13_06"
+],
+"zeichen": 14109,
+"bilder": 4
+},
+{
+"id": "b1k14",
+"band": 1,
+"nr": 14,
+"titel": "Der schwarze Strom",
+"teile": [
+"b1k14_01",
+"b1k14_02",
+"b1k14_03",
+"b1k14_04",
+"b1k14_05",
+"b1k14_06",
+"b1k14_07"
+],
+"zeichen": 21513,
+"bilder": 4
+},
+{
+"id": "b1k15",
+"band": 1,
+"nr": 15,
+"titel": "Eine briefliche Einladung",
+"teile": [
+"b1k15_01",
+"b1k15_02",
+"b1k15_03",
+"b1k15_04",
+"b1k15_05",
+"b1k15_06"
+],
+"zeichen": 16122,
+"bilder": 4
+},
+{
+"id": "b1k16",
+"band": 1,
+"nr": 16,
+"titel": "Spaziergang im Freien",
+"teile": [
+"b1k16_01",
+"b1k16_02",
+"b1k16_03",
+"b1k16_04",
+"b1k16_05"
+],
+"zeichen": 11762,
+"bilder": 4
+},
+{
+"id": "b1k17",
+"band": 1,
+"nr": 17,
+"titel": "Ein unterseeischer Wald",
+"teile": [
+"b1k17_01",
+"b1k17_02",
+"b1k17_03",
+"b1k17_04",
+"b1k17_05"
+],
+"zeichen": 13358,
+"bilder": 4
+},
+{
+"id": "b1k18",
+"band": 1,
+"nr": 18,
+"titel": "Viertausend Meilen unter'm Stillen Ocean",
+"teile": [
+"b1k18_01",
+"b1k18_02",
+"b1k18_03",
+"b1k18_04",
+"b1k18_05"
+],
+"zeichen": 14110,
+"bilder": 2
+},
+{
+"id": "b1k19",
+"band": 1,
+"nr": 19,
+"titel": "Vanikoro",
+"teile": [
+"b1k19_01",
+"b1k19_02",
+"b1k19_03",
+"b1k19_04",
+"b1k19_05",
+"b1k19_06",
+"b1k19_07",
+"b1k19_08"
+],
+"zeichen": 20221,
+"bilder": 4
+},
+{
+"id": "b1k20",
+"band": 1,
+"nr": 20,
+"titel": "Die Torres-Straße",
+"teile": [
+"b1k20_01",
+"b1k20_02",
+"b1k20_03",
+"b1k20_04",
+"b1k20_05",
+"b1k20_06"
+],
+"zeichen": 16074,
+"bilder": 4
+},
+{
+"id": "b1k21",
+"band": 1,
+"nr": 21,
+"titel": "Einige Tage auf dem Lande",
+"teile": [
+"b1k21_01",
+"b1k21_02",
+"b1k21_03",
+"b1k21_04",
+"b1k21_05",
+"b1k21_06",
+"b1k21_07"
+],
+"zeichen": 22072,
+"bilder": 4
+},
+{
+"id": "b1k22",
+"band": 1,
+"nr": 22,
+"titel": "Des Kapitän Nemo Blitzstrahl",
+"teile": [
+"b1k22_01",
+"b1k22_02",
+"b1k22_03",
+"b1k22_04",
+"b1k22_05",
+"b1k22_06",
+"b1k22_07"
+],
+"zeichen": 18394,
+"bilder": 4
+},
+{
+"id": "b1k23",
+"band": 1,
+"nr": 23,
+"titel": "Fieberträume",
+"teile": [
+"b1k23_01",
+"b1k23_02",
+"b1k23_03",
+"b1k23_04",
+"b1k23_05",
+"b1k23_06",
+"b1k23_07",
+"b1k23_08",
+"b1k23_09",
+"b1k23_10"
+],
+"zeichen": 18170,
+"bilder": 8
+},
+{
+"id": "b1k24",
+"band": 1,
+"nr": 24,
+"titel": "Das Korallenreich",
+"teile": [
+"b1k24_01",
+"b1k24_02",
+"b1k24_03",
+"b1k24_04",
+"b1k24_05",
+"b1k24_06"
+],
+"zeichen": 14522,
+"bilder": 4
+},
+{
+"id": "b2k01",
+"band": 2,
+"nr": 1,
+"titel": "Der Indische Ocean",
+"teile": [
+"b2k01_01",
+"b2k01_02",
+"b2k01_03",
+"b2k01_04",
+"b2k01_05",
+"b2k01_06",
+"b2k01_07",
+"b2k01_08",
+"b2k01_09"
+],
+"zeichen": 17245,
+"bilder": 6
+},
+{
+"id": "b2k02",
+"band": 2,
+"nr": 2,
+"titel": "Ein neuer Vorschlag des Kapitän Nemo",
+"teile": [
+"b2k02_01",
+"b2k02_02",
+"b2k02_03",
+"b2k02_04",
+"b2k02_05",
+"b2k02_06"
+],
+"zeichen": 18374,
+"bilder": 4
+},
+{
+"id": "b2k03",
+"band": 2,
+"nr": 3,
+"titel": "Eine Perle von zehn Millionen",
+"teile": [
+"b2k03_01",
+"b2k03_02",
+"b2k03_03",
+"b2k03_04",
+"b2k03_05",
+"b2k03_06",
+"b2k03_07"
+],
+"zeichen": 22842,
+"bilder": 4
+},
+{
+"id": "b2k04",
+"band": 2,
+"nr": 4,
+"titel": "Das Rothe Meer",
+"teile": [
+"b2k04_01",
+"b2k04_02",
+"b2k04_03",
+"b2k04_04",
+"b2k04_05",
+"b2k04_06",
+"b2k04_07",
+"b2k04_08",
+"b2k04_09",
+"b2k04_10"
+],
+"zeichen": 23815,
+"bilder": 7
+},
+{
+"id": "b2k05",
+"band": 2,
+"nr": 5,
+"titel": "Der Arabische Tunnel",
+"teile": [
+"b2k05_01",
+"b2k05_02",
+"b2k05_03",
+"b2k05_04",
+"b2k05_05",
+"b2k05_06",
+"b2k05_07",
+"b2k05_08"
+],
+"zeichen": 17387,
+"bilder": 6
+},
+{
+"id": "b2k06",
+"band": 2,
+"nr": 6,
+"titel": "Der griechische Archipel",
+"teile": [
+"b2k06_01",
+"b2k06_02",
+"b2k06_03",
+"b2k06_04",
+"b2k06_05",
+"b2k06_06",
+"b2k06_07",
+"b2k06_08"
+],
+"zeichen": 20171,
+"bilder": 6
+},
+{
+"id": "b2k07",
+"band": 2,
+"nr": 7,
+"titel": "Das Mittelländische Meer in achtundvierzig Stunden",
+"teile": [
+"b2k07_01",
+"b2k07_02",
+"b2k07_03",
+"b2k07_04",
+"b2k07_05"
+],
+"zeichen": 10723,
+"bilder": 4
+},
+{
+"id": "b2k08",
+"band": 2,
+"nr": 8,
+"titel": "Die Bai von Vigo",
+"teile": [
+"b2k08_01",
+"b2k08_02",
+"b2k08_03",
+"b2k08_04",
+"b2k08_05",
+"b2k08_06",
+"b2k08_07",
+"b2k08_08",
+"b2k08_09"
+],
+"zeichen": 21652,
+"bilder": 6
+},
+{
+"id": "b2k09",
+"band": 2,
+"nr": 9,
+"titel": "Ein verschwundener Continent",
+"teile": [
+"b2k09_01",
+"b2k09_02",
+"b2k09_03",
+"b2k09_04",
+"b2k09_05",
+"b2k09_06",
+"b2k09_07",
+"b2k09_08",
+"b2k09_09",
+"b2k09_10",
+"b2k09_11"
+],
+"zeichen": 19622,
+"bilder": 10
+},
+{
+"id": "b2k10",
+"band": 2,
+"nr": 10,
+"titel": "Unterseeische Kohlenminen",
+"teile": [
+"b2k10_01",
+"b2k10_02",
+"b2k10_03",
+"b2k10_04",
+"b2k10_05",
+"b2k10_06",
+"b2k10_07",
+"b2k10_08"
+],
+"zeichen": 21818,
+"bilder": 6
+},
+{
+"id": "b2k11",
+"band": 2,
+"nr": 11,
+"titel": "Das Tang-Meer",
+"teile": [
+"b2k11_01",
+"b2k11_02",
+"b2k11_03",
+"b2k11_04",
+"b2k11_05",
+"b2k11_06",
+"b2k11_07"
+],
+"zeichen": 19006,
+"bilder": 6
+},
+{
+"id": "b2k12",
+"band": 2,
+"nr": 12,
+"titel": "Pottfische und Wallfische",
+"teile": [
+"b2k12_01",
+"b2k12_02",
+"b2k12_03",
+"b2k12_04",
+"b2k12_05",
+"b2k12_06",
+"b2k12_07"
+],
+"zeichen": 19034,
+"bilder": 4
+},
+{
+"id": "b2k13",
+"band": 2,
+"nr": 13,
+"titel": "Die Eisdecke",
+"teile": [
+"b2k13_01",
+"b2k13_02",
+"b2k13_03",
+"b2k13_04",
+"b2k13_05",
+"b2k13_06",
+"b2k13_07",
+"b2k13_08"
+],
+"zeichen": 19762,
+"bilder": 4
+},
+{
+"id": "b2k14",
+"band": 2,
+"nr": 14,
+"titel": "Der Südpol",
+"teile": [
+"b2k14_01",
+"b2k14_02",
+"b2k14_03",
+"b2k14_04",
+"b2k14_05",
+"b2k14_06",
+"b2k14_07"
+],
+"zeichen": 23521,
+"bilder": 4
+},
+{
+"id": "b2k15",
+"band": 2,
+"nr": 15,
+"titel": "Unfall oder Zwischenfall",
+"teile": [
+"b2k15_01",
+"b2k15_02",
+"b2k15_03",
+"b2k15_04",
+"b2k15_05",
+"b2k15_06",
+"b2k15_07"
+],
+"zeichen": 15681,
+"bilder": 4
+},
+{
+"id": "b2k16",
+"band": 2,
+"nr": 16,
+"titel": "Luftmangel",
+"teile": [
+"b2k16_01",
+"b2k16_02",
+"b2k16_03",
+"b2k16_04",
+"b2k16_05",
+"b2k16_06",
+"b2k16_07",
+"b2k16_08",
+"b2k16_09",
+"b2k16_10"
+],
+"zeichen": 19589,
+"bilder": 8
+},
+{
+"id": "b2k17",
+"band": 2,
+"nr": 17,
+"titel": "Vom Cap Horn nach dem Amazonenstrom",
+"teile": [
+"b2k17_01",
+"b2k17_02",
+"b2k17_03",
+"b2k17_04",
+"b2k17_05",
+"b2k17_06",
+"b2k17_07",
+"b2k17_08",
+"b2k17_09"
+],
+"zeichen": 17876,
+"bilder": 8
+},
+{
+"id": "b2k18",
+"band": 2,
+"nr": 18,
+"titel": "Riesenpolypen",
+"teile": [
+"b2k18_01",
+"b2k18_02",
+"b2k18_03",
+"b2k18_04",
+"b2k18_05",
+"b2k18_06"
+],
+"zeichen": 19858,
+"bilder": 4
+},
+{
+"id": "b2k19",
+"band": 2,
+"nr": 19,
+"titel": "Der Golfstrom",
+"teile": [
+"b2k19_01",
+"b2k19_02",
+"b2k19_03",
+"b2k19_04",
+"b2k19_05",
+"b2k19_06",
+"b2k19_07"
+],
+"zeichen": 20296,
+"bilder": 6
+},
+{
+"id": "b2k20",
+"band": 2,
+"nr": 20,
+"titel": "Unter 47° 24' Breite und 17° 28' Länge",
+"teile": [
+"b2k20_01",
+"b2k20_02",
+"b2k20_03",
+"b2k20_04",
+"b2k20_05",
+"b2k20_06"
+],
+"zeichen": 14730,
+"bilder": 6
+},
+{
+"id": "b2k21",
+"band": 2,
+"nr": 21,
+"titel": "Eine Hekatombe",
+"teile": [
+"b2k21_01",
+"b2k21_02",
+"b2k21_03",
+"b2k21_04",
+"b2k21_05",
+"b2k21_06",
+"b2k21_07"
+],
+"zeichen": 17883,
+"bilder": 4
+},
+{
+"id": "b2k22",
+"band": 2,
+"nr": 22,
+"titel": "Letzte Worte des Kapitän Nemo",
+"teile": [
+"b2k22_01",
+"b2k22_02",
+"b2k22_03",
+"b2k22_04",
+"b2k22_05",
+"b2k22_06",
+"b2k22_07",
+"b2k22_08"
+],
+"zeichen": 12816,
+"bilder": 6
+},
+{
+"id": "b2k23",
+"band": 2,
+"nr": 23,
+"titel": "Schluß",
+"teile": [
+"b2k23_01"
+],
+"zeichen": 2830,
+"bilder": 0
+}
+]

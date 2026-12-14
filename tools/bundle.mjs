@@ -12,6 +12,10 @@ const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 try { process.stdout.write(execFileSync('python3', [join(root, 'tools', 'erzeugen', 'hoertexte.py')], { encoding: 'utf-8' })); }
 catch (e) { console.log('Hörtexte übersprungen: ' + (e.stdout || e.message).trim()); }
 
+// Original-Hörbuch-Texte (braucht die Buchtexte im Projektordner; sonst bleiben die Dateien unverändert)
+try { process.stdout.write(execFileSync('python3', [join(root, 'tools', 'erzeugen', 'original.py')], { encoding: 'utf-8' })); }
+catch (e) { console.log('Original übersprungen: ' + (e.stdout || e.message).trim().split('\n').pop()); }
+
 // Handy-Fassungen der Bilder (bilder/kapNN/klein/), falls Pillow da ist
 try { process.stdout.write(execFileSync('python3', [join(root, 'tools', 'bilder', 'klein.py')], { encoding: 'utf-8' })); }
 catch (e) { console.log('Handy-Bilder übersprungen: ' + (e.stdout || e.message).trim()); }
@@ -48,8 +52,13 @@ for (const id of readdirSync(join(root, 'buecher'))) {
   // Handy-Bilder nur einschalten, wenn es zu jedem WebP-Bild eine kleine Fassung gibt
   const webp = new Set(levels.flatMap(l => [l.bild, l.bildLoesung, ...(l.schritte || []).map(s => s.bild)]).filter(b => typeof b === 'string' && /^bilder\/kap\d+\/[^/]+\.webp$/.test(b)));
   const bilderKlein = webp.size > 0 && [...webp].every(b => existsSync(join(root, b.replace(/\/([^/]+)$/, '/klein/$1'))));
+  // Original-Hörbuch: Kapitelliste aus original/index.json (tools/erzeugen/original.py), vertonte Teile original/<teilId>.(m4a|mp3|…)
+  const odir = join(root, 'buecher', id, 'original'), oPfad = join(odir, 'index.json');
+  const original = existsSync(oPfad) ? JSON.parse(readFileSync(oPfad, 'utf8')) : null;
+  const originalAudio = {};
+  if (original) for (const f of readdirSync(odir)) { const m = f.match(/^(b\d+k\d+_\d+)\.(m4a|mp3|ogg|opus)$/); if (m) originalAudio[m[1]] = `buecher/${id}/original/${f}`; }
   const buch = Object.assign({}, meta, {
-    kapitelGroesse: groessen, audio, bilderKlein,
+    kapitelGroesse: groessen, audio, bilderKlein, original, originalAudio,
     levels: levels.map(l => Object.fromEntries(UEBERSICHT.filter(k => l[k] != null).map(k => [k, l[k]])))
   });
   delete buch.levelQuelle;
