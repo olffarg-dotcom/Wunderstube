@@ -428,3 +428,5 @@ html[data-bewegung="wenig"] *, html[data-bewegung="wenig"] *::before, html[data-
 .speicher-wahl .einst-wahl { display: flex; align-items: center; gap: .5rem; }
 .hb-original { border-top: 1px solid var(--rand); margin-top: .8rem; padding-top: .4rem; }
 .hb-original h3 { margin: .2rem 0; font-size: 1rem; }
+.hb-code-zeile { display: flex; gap: .4rem; margin-top: .4rem; }
+.hb-code-zeile input { flex: 1; min-width: 0; padding: .4rem .6rem; font: inherit; border: 1px solid var(--rand); border-radius: 8px; background: var(--flaeche); color: var(--schrift); }
