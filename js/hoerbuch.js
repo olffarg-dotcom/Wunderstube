@@ -213,14 +213,17 @@
         $('span', { text: `${nr}. ${k.titel}` }), $('span', { class: 'sterne', text: n ? `${n}/${k.liste.length}` : '🔒' }));
     });
     // Original-Hörbuch: der ungekürzte Buchtext, freigeschaltet, wenn alle Level des Buches gelöst sind
-    const buch = Buecher.aktiv(), alleGeloest = Spiel.levels().length > 0 && Spiel.levels().every(geloest);
+    const buch = Buecher.aktiv(), st = Spiel.konto.stand();
+    const perCode = !!(buch && (st.originalFrei || {})[buch.id]);
+    const alleGeloest = perCode || (Spiel.levels().length > 0 && Spiel.levels().every(geloest));
     const orig = buch && buch.original ? $('div', { class: 'hb-original' },
       $('h3', { text: '📖 Original-Hörbuch' }),
       alleGeloest
         ? $('div', {}, $('p', { class: 'hinweis-klein', text: `Der vollständige Text von ${buch.autor || 'dem Autor'} (Übersetzung Hartleben), ${buch.original.length} Kapitel, mit den Bildern an passender Stelle. Ab welchem Kapitel?` }),
             $('div', { class: 'hb-liste' }, buch.original.map(k => $('button', { class: 'levelknopf', onclick: () => { zu(); original(buch, k.id); } },
               $('span', { text: `${k.band === 1 ? 'I' : 'II'}.${k.nr} ${k.titel}` }), $('span', { class: 'sterne', text: `${Math.round(k.zeichen / 16.3 / 60)} min` })))))
-        : $('p', { class: 'hinweis-klein', text: '🔒 Wird freigeschaltet, wenn du die ganze Geschichte durchgespielt hast: dann gibt es den vollständigen Originaltext als Hörbuch.' })) : null;
+        : $('div', {}, $('p', { class: 'hinweis-klein', text: '🔒 Wird freigeschaltet, wenn du die ganze Geschichte durchgespielt hast: dann gibt es den vollständigen Originaltext als Hörbuch.' }),
+            buch.originalCodeHash ? codeFeld(buch, () => { zu(); auswahl(); }) : null)) : null;
     o.append($('div', { class: 'karton hb-auswahl' },
       $('h2', { text: '🎧 Hörbuch' }),
       $('p', { text: 'Ab welchem Kapitel? Es läuft danach von selbst weiter, so weit du gespielt hast.' }),
@@ -229,6 +232,27 @@
       $('button', { text: 'Abbrechen', onclick: zu })));
     o.addEventListener('click', e => { if (e.target === o) zu(); });
     document.getElementById('spiel').append(o);
+  }
+
+  // Freischaltcode für das Original-Hörbuch (z. B. für Tester). Im Paket steht nur der SHA-256-Hash von „<buchId>:<CODE>“;
+  // das Repo ist öffentlich, der Code schützt also nur vor zufälligem Finden, nicht vor gezieltem Suchen.
+  async function hash(t) {
+    const b = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(t));
+    return [...new Uint8Array(b)].map(x => x.toString(16).padStart(2, '0')).join('');
+  }
+  function codeFeld(buch, fertig) {
+    const feld = $('input', { type: 'text', class: 'hb-code', placeholder: 'Freischaltcode', autocomplete: 'off', autocapitalize: 'characters', 'aria-label': 'Freischaltcode' });
+    const pruefen = async () => {
+      const code = feld.value.trim().toUpperCase();
+      if (!code) return;
+      let ok = false;
+      try { ok = (await hash(buch.id + ':' + code)) === buch.originalCodeHash; } catch (e) { /* ohne crypto.subtle */ }
+      if (!ok) { Spiel.meldung('Code passt nicht'); return; }
+      const st = Spiel.konto.stand(); st.originalFrei = st.originalFrei || {}; st.originalFrei[buch.id] = true; Spiel.konto.speichern();
+      Spiel.meldung('📖 Original-Hörbuch freigeschaltet', 2500); fertig();
+    };
+    feld.addEventListener('keydown', e => { if (e.key === 'Enter') pruefen(); });
+    return $('div', { class: 'hb-code-zeile' }, feld, $('button', { text: 'Einlösen', onclick: pruefen }));
   }
 
   // Original-Hörbuch ab Kapitel kapId bis zum Ende abspielen (Texte werden nachgeladen; vertonte Teile als Audio)
