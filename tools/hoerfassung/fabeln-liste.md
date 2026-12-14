@@ -2,7 +2,7 @@
 
 Erzeugt von `tools/hoerfassung/fabeln.py` – nicht von Hand ändern. Neue Texte aus fabeln.js erscheinen automatisch als offen.
 
-**Stand:** 80 Texte · 80 ausgezeichnet · 39 vertont (39 min)
+**Stand:** 120 Texte · 119 ausgezeichnet · 119 vertont (183 min)
 
 | Nr | Titel | Autor | Sprecher | Vertont | Rollen |
 |---|---|---|---|---|---|
@@ -41,48 +41,88 @@ Erzeugt von `tools/hoerfassung/fabeln.py` – nicht von Hand ändern. Neue Texte
 | 33 | Die Wasserschlange | Gotthold Ephraim Lessing | ✓ | ✓ 43 s | Frösche, Schlange, Frosch |
 | 34 | Der Nagel | Brüder Grimm | ✓ | ✓ 96 s | Hausknecht, Kaufmann |
 | 35 | Der junge und der alte Hirsch | Gotthold Ephraim Lessing | ✓ | ✓ 46 s | Alter Hirsch, Enkel |
-| 36 | Der Zeisig | Christian Fürchtegott Gellert | ✓ | – | Sohn, Vater |
+| 36 | Der Zeisig | Christian Fürchtegott Gellert | ✓ | ✓ 85 s | Sohn, Vater |
 | 37 | Merops | Gotthold Ephraim Lessing | ✓ | ✓ 44 s | Adler, Uhu |
-| 38 | Der kluge Knecht | Brüder Grimm | ✓ | – | Herr, Hans |
-| 39 | Der Geizige | Gotthold Ephraim Lessing | ✓ | – | Geizhals, Nachbar |
+| 38 | Der kluge Knecht | Brüder Grimm | ✓ | ✓ 89 s | Herr, Hans |
+| 39 | Der Geizige | Gotthold Ephraim Lessing | ✓ | ✓ 36 s | Geizhals, Nachbar |
 | 40 | Der Tanzbär | Christian Fürchtegott Gellert | ✓ | ✓ 95 s | nur Erzähler |
-| 41 | Max und Moritz – Vorwort | Wilhelm Busch | ✓ | – | nur Erzähler |
-| 42 | Max und Moritz – Erster Streich | Wilhelm Busch | ✓ | – | Witwe Bolte |
-| 43 | Max und Moritz – Zweiter Streich | Wilhelm Busch | ✓ | – | Max und Moritz, Witwe Bolte |
+| 41 | Max und Moritz – Vorwort | Wilhelm Busch | ✓ | ✓ 54 s | nur Erzähler |
+| 42 | Max und Moritz – Erster Streich | Wilhelm Busch | ✓ | ✓ 140 s | Witwe Bolte |
+| 43 | Max und Moritz – Zweiter Streich | Wilhelm Busch | ✓ | ✓ 144 s | Max und Moritz, Witwe Bolte |
 | 44 | Max und Moritz – Dritter Streich | Wilhelm Busch | ✓ | ✓ 157 s | Max und Moritz |
-| 45 | Max und Moritz – Vierter Streich | Wilhelm Busch | ✓ | – | Lehrer Lämpel |
-| 46 | Max und Moritz – Fünfter Streich | Wilhelm Busch | ✓ | – | Neffen, Onkel Fritz |
+| 45 | Max und Moritz – Vierter Streich | Wilhelm Busch | ✓ | ✓ 151 s | Lehrer Lämpel |
+| 46 | Max und Moritz – Fünfter Streich | Wilhelm Busch | ✓ | ✓ 135 s | Neffen, Onkel Fritz |
 | 47 | Max und Moritz – Sechster Streich | Wilhelm Busch | ✓ | ✓ 95 s | Bäcker |
-| 48 | Max und Moritz – Letzter Streich | Wilhelm Busch | ✓ | – | Bauer Mecke, Max und Moritz, Müller |
-| 49 | Max und Moritz – Schluß | Wilhelm Busch | ✓ | – | Witwe Bolte, Meister Böck, Lehrer Lämpel, Zuckerbäcker, Onkel Fritz, Bauersmann, Leute |
-| 50 | Der hungrige Fuchs | Gotthold Ephraim Lessing | ✓ | – | Junger Fuchs, Alter Fuchs |
-| 51 | Die Sternthaler | Brüder Grimm | ✓ | – | Armer Mann, Mädchen, Kind |
-| 52 | Die Ziegen | Gotthold Ephraim Lessing | ✓ | – | Zeus |
-| 53 | Die junge Ente | Christian Fürchtegott Gellert | ✓ | – | nur Erzähler |
-| 54 | Die Eiche und das Schwein | Gotthold Ephraim Lessing | ✓ | – | Eiche, Schwein |
-| 55 | Das Hirtenbüblein | Brüder Grimm | ✓ | – | König, Hirtenbüblein |
-| 56 | Der Esel und das Jagdpferd | Gotthold Ephraim Lessing | ✓ | – | Esel, Liederhold |
-| 57 | Das Kartenhaus | Christian Fürchtegott Gellert | ✓ | – | Kind |
-| 58 | Der Strauß | Gotthold Ephraim Lessing | ✓ | – | Strauß |
-| 59 | Die Lebenszeit | Brüder Grimm | ✓ | – | Esel, Gott, Hund, Affe, Mensch |
-| 60 | Der Wolf und der Schäfer | Gotthold Ephraim Lessing | ✓ | – | Wolf, Schäfer, Hylax |
-| 61 | Die Pfauen und die Krähe | Gotthold Ephraim Lessing | ✓ | – | Krähe, Pfauen |
-| 62 | Der Mond | Brüder Grimm | ✓ | – | Bauer, Erster, Zweiter, Dritter |
-| 63 | Die eherne Bildsäule | Gotthold Ephraim Lessing | ✓ | – | nur Erzähler |
-| 64 | Der Löwe und der Hase | Gotthold Ephraim Lessing | ✓ | – | Hase, Löwe |
-| 65 | Die Eule | Brüder Grimm | ✓ | – | Herr, Held, Menge, Bürger, Bürgermeister |
-| 66 | Die junge Schwalbe | Gotthold Ephraim Lessing | ✓ | – | Schwalbe, Ameisen, Mutter |
-| 67 | Die Gans | Gotthold Ephraim Lessing | ✓ | – | nur Erzähler |
-| 68 | Der Zaunkönig und der Bär | Brüder Grimm | ✓ | – | Bär, Wolf, Junge Zaunkönige, Zaunkönig, Fuchs, Königin |
-| 69 | Der Pelikan | Gotthold Ephraim Lessing | ✓ | – | Adler |
-| 70 | Die Traube | Gotthold Ephraim Lessing | ✓ | – | Fuchs, Sperling |
-| 71 | Die Geschenke des kleinen Volkes | Brüder Grimm | ✓ | – | Schneider, Goldschmied |
-| 72 | Der Besitzer des Bogens | Gotthold Ephraim Lessing | ✓ | – | Mann |
-| 73 | Die Schwalbe | Gotthold Ephraim Lessing | ✓ | – | nur Erzähler |
-| 74 | Der faule Heinz | Brüder Grimm | ✓ | – | Heinz, Eltern, Trine |
-| 75 | Das Geschenk der Feien | Gotthold Ephraim Lessing | ✓ | – | Erste Feie, Zweite Feie |
-| 76 | Der Wolf auf dem Todbette | Gotthold Ephraim Lessing | ✓ | – | Wolf, Fuchs |
-| 77 | Die Krystallkugel | Brüder Grimm | ✓ | – | Riesen, Jüngling, Königstochter, Zauberer |
-| 78 | Der Zaunkönig | Brüder Grimm | ✓ | – | Hammer, Hobel, Mühle, Kibitz, Henne, Hahn, Laubfrosch, Krähe, Vögel, Adler, Zaunkönig, Ente, Eule, Lerche |
-| 79 | Die Wichtelmänner | Brüder Grimm | ✓ | – | Schuster, Frau, Wichtelmänner, Wechselbalg |
-| 80 | Die Bremer Stadtmusikanten | Brüder Grimm | ✓ | – | Esel, Hund, Katze, Hahn, Hauptmann, Räuber |
+| 48 | Max und Moritz – Letzter Streich | Wilhelm Busch | ✓ | ✓ 65 s | Bauer Mecke, Max und Moritz, Müller |
+| 49 | Max und Moritz – Schluß | Wilhelm Busch | ✓ | ✓ 48 s | Witwe Bolte, Meister Böck, Lehrer Lämpel, Zuckerbäcker, Onkel Fritz, Bauersmann, Leute |
+| 50 | Der hungrige Fuchs | Gotthold Ephraim Lessing | ✓ | ✓ 37 s | Junger Fuchs, Alter Fuchs |
+| 51 | Die Sternthaler | Brüder Grimm | ✓ | ✓ 102 s | Armer Mann, Mädchen, Kind |
+| 52 | Die Ziegen | Gotthold Ephraim Lessing | ✓ | ✓ 39 s | Zeus |
+| 53 | Die junge Ente | Christian Fürchtegott Gellert | ✓ | ✓ 84 s | nur Erzähler |
+| 54 | Die Eiche und das Schwein | Gotthold Ephraim Lessing | ✓ | ✓ 38 s | Eiche, Schwein |
+| 55 | Das Hirtenbüblein | Brüder Grimm | ✓ | ✓ 120 s | König, Hirtenbüblein |
+| 56 | Der Esel und das Jagdpferd | Gotthold Ephraim Lessing | ✓ | ✓ 38 s | Esel, Liederhold |
+| 57 | Das Kartenhaus | Christian Fürchtegott Gellert | ✓ | ✓ 91 s | Kind |
+| 58 | Der Strauß | Gotthold Ephraim Lessing | ✓ | ✓ 40 s | Strauß |
+| 59 | Die Lebenszeit | Brüder Grimm | ✓ | ✓ 197 s | Esel, Gott, Hund, Affe, Mensch |
+| 60 | Der Wolf und der Schäfer | Gotthold Ephraim Lessing | ✓ | ✓ 42 s | Wolf, Schäfer, Hylax |
+| 61 | Die Pfauen und die Krähe | Gotthold Ephraim Lessing | ✓ | ✓ 42 s | Krähe, Pfauen |
+| 62 | Der Mond | Brüder Grimm | ✓ | ✓ 246 s | Bauer, Erster, Zweiter, Dritter |
+| 63 | Die eherne Bildsäule | Gotthold Ephraim Lessing | ✓ | ✓ 39 s | nur Erzähler |
+| 64 | Der Löwe und der Hase | Gotthold Ephraim Lessing | ✓ | ✓ 46 s | Hase, Löwe |
+| 65 | Die Eule | Brüder Grimm | ✓ | ✓ 274 s | Herr, Held, Menge, Bürger, Bürgermeister |
+| 66 | Die junge Schwalbe | Gotthold Ephraim Lessing | ✓ | ✓ 45 s | Schwalbe, Ameisen, Mutter |
+| 67 | Die Gans | Gotthold Ephraim Lessing | ✓ | ✓ 42 s | nur Erzähler |
+| 68 | Der Zaunkönig und der Bär | Brüder Grimm | ✓ | ✓ 302 s | Bär, Wolf, Junge Zaunkönige, Zaunkönig, Fuchs, Königin |
+| 69 | Der Pelikan | Gotthold Ephraim Lessing | ✓ | ✓ 49 s | Adler |
+| 70 | Die Traube | Gotthold Ephraim Lessing | ✓ | ✓ 46 s | Fuchs, Sperling |
+| 71 | Die Geschenke des kleinen Volkes | Brüder Grimm | ✓ | ✓ 297 s | Schneider, Goldschmied |
+| 72 | Der Besitzer des Bogens | Gotthold Ephraim Lessing | ✓ | ✓ 49 s | Mann |
+| 73 | Die Schwalbe | Gotthold Ephraim Lessing | ✓ | ✓ 43 s | nur Erzähler |
+| 74 | Der faule Heinz | Brüder Grimm | ✓ | ✓ 331 s | Heinz, Eltern, Trine |
+| 75 | Das Geschenk der Feien | Gotthold Ephraim Lessing | ✓ | ✓ 58 s | Erste Feie, Zweite Feie |
+| 76 | Der Wolf auf dem Todbette | Gotthold Ephraim Lessing | ✓ | ✓ 58 s | Wolf, Fuchs |
+| 77 | Die Krystallkugel | Brüder Grimm | ✓ | ✓ 341 s | Riesen, Jüngling, Königstochter, Zauberer |
+| 78 | Der Zaunkönig | Brüder Grimm | ✓ | ✓ 382 s | Hammer, Hobel, Mühle, Kibitz, Henne, Hahn, Laubfrosch, Krähe, Vögel, Adler, Zaunkönig, Ente, Eule, Lerche |
+| 79 | Die Wichtelmänner | Brüder Grimm | ✓ | ✓ 374 s | Schuster, Frau, Wichtelmänner, Wechselbalg |
+| 80 | Die Bremer Stadtmusikanten | Brüder Grimm | ✓ | ✓ 418 s | Esel, Hund, Katze, Hahn, Hauptmann, Räuber |
+| 81 | Schneemann | Wilhelm Hey | ✓ | ✓ 30 s | nur Erzähler |
+| 82 | Der Rabe und der Fuchs | Gotthold Ephraim Lessing | ✓ | ✓ 73 s | Fuchs, Rabe |
+| 83 | Die alte Bettelfrau | Brüder Grimm | ✓ | ✓ 53 s | Bettelfrau, Knabe |
+| 84 | Die Guttat | Christian Fürchtegott Gellert | ✓ | ✓ 48 s | Witwe |
+| 85 | Rabe | Wilhelm Hey | ✓ | ✓ 29 s | nur Erzähler |
+| 86 | Die Furien | Gotthold Ephraim Lessing | ✓ | ✓ 85 s | Pluto, Juno, Iris |
+| 87 | Der Fuchs und die Gänse | Brüder Grimm | ✓ | ✓ 80 s | Fuchs, Gans, Gänse |
+| 88 | Der gütige Besuch | Christian Fürchtegott Gellert | ✓ | ✓ 46 s | Schwätzer, Poet |
+| 89 | Täubchen | Wilhelm Hey | ✓ | ✓ 28 s | nur Erzähler |
+| 90 | Die Erscheinung | Gotthold Ephraim Lessing | ✓ | ✓ 88 s | Muse, Leser |
+| 91 | Der Hahnenbalken | Brüder Grimm | ✓ | ✓ 93 s | Mädchen, Zauberer |
+| 92 | Der junge Prinz | Christian Fürchtegott Gellert | ✓ | ✓ 49 s | Prinz, Oheim |
+| 93 | Eichhorn und Wind | Wilhelm Hey | ✓ | ✓ 37 s | nur Erzähler |
+| 94 | Der Knabe und die Schlange | Gotthold Ephraim Lessing | ✓ | ✓ 103 s | Knabe, Schlange, Vater |
+| 95 | Der Fuchs und die Katze | Brüder Grimm | ✓ | ✓ 100 s | Katze, Fuchs |
+| 96 | Der Tod der Fliege und der Mücke | Christian Fürchtegott Gellert | ✓ | ✓ 64 s | Mücke |
+| 97 | Hund und Katze | Wilhelm Hey | ✓ | ✓ 31 s | nur Erzähler |
+| 98 | Zeus und das Pferd | Gotthold Ephraim Lessing | ✗ noch nicht ausgezeichnet | – | nur Erzähler |
+| 99 | Des Herrn und des Teufels Gethier | Brüder Grimm | ✓ | ✓ 121 s | Teufel, Herr |
+| 100 | Der Knabe | Christian Fürchtegott Gellert | ✓ | ✓ 51 s | Knabe |
+| 101 | Pferd und Füllen | Wilhelm Hey | ✓ | ✓ 33 s | nur Erzähler |
+| 102 | Der Rangstreit der Tiere | Gotthold Ephraim Lessing | ✓ | ✓ 143 s | Pferd, Maulwurf, Hamster, Igel, Löwe, Mensch |
+| 103 | Der Fuchs und das Pferd | Brüder Grimm | ✓ | ✓ 152 s | Bauer, Fuchs, Pferd, Löwe |
+| 104 | Der Bettler | Christian Fürchtegott Gellert | ✓ | ✓ 61 s | Bettler |
+| 105 | Hirsch | Wilhelm Hey | ✓ | ✓ 33 s | nur Erzähler |
+| 106 | Jupiter und das Schaf | Gotthold Ephraim Lessing | ✓ | ✓ 144 s | Jupiter, Schaf |
+| 107 | Der Herr Gevatter | Brüder Grimm | ✓ | ✓ 197 s | Fremder, Mann, Besen, Finger, Fische, Gevatter |
+| 108 | Der Wuchrer | Christian Fürchtegott Gellert | ✓ | ✓ 57 s | Freund |
+| 109 | Fuchs und Ente | Wilhelm Hey | ✓ | ✓ 38 s | nur Erzähler |
+| 110 | Der Wolf und der Fuchs | Brüder Grimm | ✓ | ✓ 231 s | Wolf, Fuchs |
+| 111 | Der junge Gelehrte | Christian Fürchtegott Gellert | ✓ | ✓ 59 s | Jüngling, Gelehrter |
+| 112 | Das Lumpengesindel | Brüder Grimm | ✓ | ✓ 244 s | Hähnchen, Hühnchen, Ente, Nadeln, Wirt |
+| 113 | Die Ente | Christian Fürchtegott Gellert | ✓ | ✓ 71 s | Gans, Ente |
+| 114 | Die drei Spinnerinnen | Brüder Grimm | ✓ | ✓ 296 s | Mutter, Königin, Spinnerinnen, Mädchen, Bräutigam, Erste Base, Zweite Base, Dritte Base |
+| 115 | Der Lügner | Christian Fürchtegott Gellert | ✓ | ✓ 68 s | Delinquent |
+| 116 | Der Affe | Christian Fürchtegott Gellert | ✓ | ✓ 70 s | Knabe |
+| 117 | Die Spinne | Christian Fürchtegott Gellert | ✓ | ✓ 72 s | Seidenwurm, Spinne |
+| 118 | Der Reisende | Christian Fürchtegott Gellert | ✓ | ✓ 78 s | Zeus |
+| 119 | Der gute Rat | Christian Fürchtegott Gellert | ✓ | ✓ 77 s | Greis, Junger Mensch |
+| 120 | Der Maler | Christian Fürchtegott Gellert | ✓ | ✓ 82 s | Geck, Maler |
