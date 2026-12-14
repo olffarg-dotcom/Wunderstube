@@ -1,0 +1,127 @@
+{
+ "id": "ss12_l07",
+ "kapitel": 12,
+ "kapitelTitel": "Auf Tod und Leben",
+ "level": 7,
+ "titel": "Am Pfahl (Boss)",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss12_07_am-pfahl.svg",
+ "szene": "In der Mitte des Lagers ragte ein Pfahl aus einem Haufen zentnerschwerer Steine. Old Shatterhand und der große Wolf sollten an Lassos daran gebunden werden, jeder mit Messer und Tomahawk. Der Häuptling hob einen schweren Stein, um Old Shatterhand mutlos zu machen. Doch der Jäger hatte schon vorgesorgt.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Old Shatterhands Vorbereitungen: Lege jede Karte zu ihrem Zweck.",
+   "tafeln": [
+    {
+     "id": "ruecken",
+     "name": "Niemand kann ihnen in den Rücken fallen"
+    },
+    {
+     "id": "flucht",
+     "name": "Bereit zur Flucht"
+    },
+    {
+     "id": "sicher",
+     "name": "Der Häuptling verliert die Sicherheit"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Alle Krieger bringen ihre Waffen in die Zelte",
+     "passt": [
+      {
+       "tafel": "ruecken",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Frank schiebt die Gewehre unter der hinteren Zeltwand hinaus",
+     "passt": [
+      {
+       "tafel": "flucht",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Die Pferde stehen beim Zelt",
+     "passt": [
+      {
+       "tafel": "flucht",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Er hebt einen noch schwereren Stein über den Kopf",
+     "passt": [
+      {
+       "tafel": "sicher",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 4,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Waffen weg, Gewehre und Pferde bereit, und eine Probe der Kraft."
+   ],
+   "notiz": "Old Shatterhand zu Frank: »Du trägst das alles scheinbar in das Zelt, schiebst es aber, wenn niemand dich beobachtet, unter der hinteren Wand hinaus.« Zum Häuptling: »Ich werfe den Tomahawk weg, weil er nichts taugt. Der deinige ist von vorzüglicher Arbeit; der andere wäre mir gleich beim ersten Hieb in der Hand zersprungen. Ich werde nur mit meinem Messer kämpfen.« – »Der Häuptling nahm dieses Verhalten als Geringschätzung auf, während es doch nichts als eine Kriegslist war, die ihn zur Unvorsichtigkeit reizen sollte.« – »Ich bin ein Christ und ein Freund der Indianer und schenke ihm das Leben. Vielleicht habe ich ihm eine Rippe eingeschlagen; aber tot ist er nicht.«"
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Entscheide wie die Westmänner.",
+   "frage": "Man gibt Old Shatterhand einen Tomahawk. Was tut er?",
+   "optionen": [
+    {
+     "text": "Er wirft ihn weg – er wäre beim ersten Hieb zersprungen. Er kämpft nur mit dem Messer.",
+     "richtig": true
+    },
+    {
+     "text": "Er behält den Tomahawk."
+    },
+    {
+     "text": "Er verlangt einen anderen."
+    }
+   ],
+   "tipps": [
+    "† Der Tomahawk war absichtlich schlecht."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Entscheide wie die Westmänner.",
+   "frage": "Old Shatterhand sitzt ruhig, Minute um Minute. Warum?",
+   "optionen": [
+    {
+     "text": "Eine Kriegslist, die den Häuptling zur Unvorsichtigkeit reizt.",
+     "richtig": true
+    },
+    {
+     "text": "Er ist müde."
+    },
+    {
+     "text": "Er hat Angst."
+    }
+   ],
+   "tipps": [
+    "† Der Häuptling hält es für Geringschätzung."
+   ]
+  }
+ ],
+ "aufloesung": "Der große Wolf sprang mit erhobenem Tomahawk auf ihn los. Old Shatterhand schnellte zur Seite, schlug ihm Beil und Messer aus den Händen und warf ihn mit einem Hieb des Messergriffs zu Boden. »Wer ist der Sieger?« Niemand antwortete. »Sein Schopf gehört mir; aber ich will ihn nicht. Ich bin ein Christ und ein Freund der Indianer und schenke ihm das Leben.« Er band sich los und ging. Alle drängten zum Häuptling. »Schnell aufsteigen und fort!« Hinter den Zelten lagen die Gewehre, daneben standen die Pferde. Die Wachen stießen das Kriegsgeheul aus, doch die vier galoppierten schon zum Tal des Bergbachs.",
+ "belohnung": {
+  "ep": 300,
+  "perlen": 30,
+  "hinweis": "† Platzhalter",
+  "titel": "Sieger am Pfahl der Utahs"
+ },
+ "logbuch": {
+  "titel": "Tomahawk",
+  "text": "Ein leichtes Beil, ursprünglich aus Stein, später oft aus Eisen vom Handel mit den Weißen. Es diente als Werkzeug und als Waffe. Sachinfo†."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss12_07b_flucht.svg"
+}

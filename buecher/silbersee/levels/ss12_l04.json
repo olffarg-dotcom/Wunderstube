@@ -1,0 +1,150 @@
+{
+ "id": "ss12_l04",
+ "kapitel": 12,
+ "kapitelTitel": "Auf Tod und Leben",
+ "level": 4,
+ "titel": "Mit der Strömung",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss12_04_mit-der-stroemung.svg",
+ "szene": "Der See war länglich rund, etwa fünfhundert Schritte lang. Oben stürzte der Bergbach hinein, unten floss das Wasser ab. Die Strömung lief am linken Ufer hinab. »Einmal um den ganzen See, immer eine Manneslänge vom Ufer«, sagte der große Wolf. »Beide schwimmen nach links.« – »Das ist ungerecht«, sagte Old Shatterhand. »Der eine schwimmt rechts herum, der andere links. Das Los soll entscheiden.«",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Mit der Strömung: Führe Davy rechts herum um den See, mit der Strömung. Halte eine Manneslänge Abstand vom Ufer – wer einbiegt, verliert.",
+   "breite": 7,
+   "hoehe": 8,
+   "wegpunkte": [
+    {
+     "x": 3,
+     "y": 7,
+     "name": "Start"
+    },
+    {
+     "x": 6,
+     "y": 4,
+     "name": "Rechtes Ufer – mit der Strömung"
+    },
+    {
+     "x": 3,
+     "y": 0,
+     "name": "Abflussstelle – drei kräftige Züge"
+    },
+    {
+     "x": 0,
+     "y": 4,
+     "name": "Linkes Ufer"
+    },
+    {
+     "x": 2,
+     "y": 7,
+     "name": "Ziel"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 2,
+     "y": 2,
+     "kurz": "E",
+     "name": "Eingebogen – Weg abgekürzt"
+    },
+    {
+     "x": 2,
+     "y": 3,
+     "kurz": "E",
+     "name": "Eingebogen – Weg abgekürzt"
+    },
+    {
+     "x": 2,
+     "y": 4,
+     "kurz": "E",
+     "name": "Eingebogen – Weg abgekürzt"
+    },
+    {
+     "x": 2,
+     "y": 5,
+     "kurz": "E",
+     "name": "Eingebogen – Weg abgekürzt"
+    },
+    {
+     "x": 3,
+     "y": 2,
+     "kurz": "E",
+     "name": "Eingebogen – Weg abgekürzt"
+    },
+    {
+     "x": 3,
+     "y": 3,
+     "kurz": "E",
+     "name": "Eingebogen – Weg abgekürzt"
+    },
+    {
+     "x": 3,
+     "y": 4,
+     "kurz": "E",
+     "name": "Eingebogen – Weg abgekürzt"
+    },
+    {
+     "x": 3,
+     "y": 5,
+     "kurz": "E",
+     "name": "Eingebogen – Weg abgekürzt"
+    },
+    {
+     "x": 4,
+     "y": 2,
+     "kurz": "E",
+     "name": "Eingebogen – Weg abgekürzt"
+    },
+    {
+     "x": 4,
+     "y": 3,
+     "kurz": "E",
+     "name": "Eingebogen – Weg abgekürzt"
+    },
+    {
+     "x": 4,
+     "y": 4,
+     "kurz": "E",
+     "name": "Eingebogen – Weg abgekürzt"
+    },
+    {
+     "x": 4,
+     "y": 5,
+     "kurz": "E",
+     "name": "Eingebogen – Weg abgekürzt"
+    },
+    {
+     "x": 1,
+     "y": 1,
+     "kurz": "G",
+     "name": "Gegenströmung"
+    },
+    {
+     "x": 5,
+     "y": 6,
+     "kurz": "G",
+     "name": "Gegenströmung"
+    }
+   ],
+   "zuglimitPuffer": 2,
+   "rasterHinweis": "† See frei gezeichnet",
+   "tipps": [
+    "† Rechts herum geht es mit der Strömung. Bleib außen herum, nicht durch die Mitte."
+   ],
+   "minZuege": 25,
+   "notiz": "Old Shatterhand: »Lege dich auf den Rücken; nimm den Kopf recht tief und die Beine hoch; stoße recht regelmäßig und ausgiebig mit den Füßen aus. Du musst mit der Strömung schwimmen und er gegen dieselbe. Das Berggewässer stürzt sich mit großem Gefälle hinein, und zwar nach dem linken Ufer hin.« – Zum Häuptling: »Es ist falsch und ungerecht, sie beide nach derselben Richtung gehen zu lassen. Der eine schwimmt von hier aus am rechten, der andere am linken Ufer hin; oben begegnen sie sich.« Bedingung: »Die Schwimmer haben sich stets genau eine Manneslänge vom Ufer zu halten. Wer einbiegt, um den Weg zu kürzen, ist besiegt.«"
+  }
+ ],
+ "aufloesung": "Old Shatterhand hatte zwei gleich lange Halme gepflückt und Davys heimlich gekürzt: So schwamm Davy auf der günstigen Seite.† (Buch: »eine kleine Künstelei, die aber kein Betrug zu nennen ist«) Davy lag auf dem Rücken und stieß ruhig aus, wie Old Shatterhand es ihm gezeigt hatte. Der rote Fisch kämpfte gegen die Strömung und kam fünf Minuten nach ihm an. Er setzte sich ans Ufer, umarmte seine Frau und seine beiden Kinder und rief Davy zu: »Dein Messer, töte mich!« Davy schob ihm Frau und Kinder wieder zu. »Nicht töten! Ich bin ein Christ. Er mag behalten, was er hat.« Die Frau gab ihm stumm die Hand.",
+ "belohnung": {
+  "ep": 130,
+  "perlen": 13,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Rückenschwimmen",
+  "text": "Wer nicht gut schwimmt, kommt auf dem Rücken oft leichter voran, weil Mund und Nase über Wasser bleiben. Old Shatterhands Rat passt dazu. Sachinfo†."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss12_04b_nicht-toeten.svg"
+}

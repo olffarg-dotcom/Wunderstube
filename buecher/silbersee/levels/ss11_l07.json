@@ -1,0 +1,152 @@
+{
+ "id": "ss11_l07",
+ "kapitel": 11,
+ "kapitelTitel": "In der Klemme",
+ "level": 7,
+ "titel": "Das Calumet (Boss)",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss11_07_das-calumet.svg",
+ "szene": "»Ihr reitet mit uns in unser Dorf, behaltet eure Waffen und Pferde und werdet nicht gefesselt«, sagte der große Wolf. »Wir tun, als ob wir im Frieden mit euch wären. Aber ihr gebt euer Wort, nicht zu fliehen, bis die Versammlung der Alten entschieden hat. Sonst belagern wir euch trotz deines Zaubergewehrs. Ich habe gesprochen. Howgh!« Old Shatterhand wusste: Ein Kampf mit zweihundert Kriegern war nicht zu gewinnen.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Was ist vereinbart? Lege jede Karte auf ihre Tafel.",
+   "tafeln": [
+    {
+     "id": "behalten",
+     "name": "Was die Weißen behalten"
+    },
+    {
+     "id": "versprechen",
+     "name": "Was sie versprechen"
+    },
+    {
+     "id": "nicht",
+     "name": "Was nicht dazugehört"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Ihre Waffen",
+     "passt": [
+      {
+       "tafel": "behalten",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Ihre Pferde",
+     "passt": [
+      {
+       "tafel": "behalten",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Keine Fesseln",
+     "passt": [
+      {
+       "tafel": "behalten",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Keine Gegenwehr",
+     "passt": [
+      {
+       "tafel": "versprechen",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Mit den Utahs ins Dorf reiten",
+     "passt": [
+      {
+       "tafel": "versprechen",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Die Versammlung der Alten entscheidet",
+     "passt": [
+      {
+       "tafel": "versprechen",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Knox und Hilton – sie sind vom Versprechen ausgenommen",
+     "passt": [
+      {
+       "tafel": "nicht",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 7,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Waffen und Pferde bleiben bei ihnen; sie versprechen, mitzureiten und nicht zu kämpfen."
+   ],
+   "notiz": "Old Shatterhand: »Ich verspreche, dass wir an keine Gegenwehr denken werden!« – »Auch du musst dein Versprechen besiegeln.« Der Häuptling »hatte vielleicht im Stillen darauf gerechnet, dass ihm das erlassen werde. In diesem Falle hätte er sich nicht an sein Versprechen gebunden gefühlt.« Old Shatterhand: »Niemals hat ein Häuptling den Schwur gebrochen, bei dem er das Calumet rauchte. Ich habe auf Gegenwehr verzichtet, aber nicht auf List.« Der große Wolf: »Auf diese erstreckt sich mein Versprechen nicht. Sie gehören zu den Mördern, denn wir haben ihre Pferde als die unseren erkannt.«"
+  },
+  {
+   "mechanik": "abfolge",
+   "aufgabe": "Das Calumet: Merke dir, wie Old Shatterhand die Pfeife raucht.",
+   "bewegungen": [
+    "Die Friedenspfeife von der Schnur lösen",
+    "Tabak in den Kopf",
+    "Mit dem Punk anzünden",
+    "Den Rauch gegen Himmel, Erde und die vier Richtungen blasen",
+    "Das Versprechen sprechen und die Pfeife dem Häuptling reichen"
+   ],
+   "runden": [
+    5
+   ],
+   "anzeigeMs": 1600,
+   "tipps": [
+    "† Lösen, stopfen, anzünden, blasen, sprechen."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Entscheide wie die Westmänner.",
+   "frage": "Warum reicht Old Shatterhand die Pfeife weiter?",
+   "optionen": [
+    {
+     "text": "Damit auch der Häuptling sein Versprechen besiegelt – nur das gerauchte Calumet bindet ihn.",
+     "richtig": true
+    },
+    {
+     "text": "Aus Höflichkeit"
+    },
+    {
+     "text": "Weil der Tabak ausging"
+    }
+   ],
+   "tipps": [
+    "† Niemals hat ein Häuptling den Schwur gebrochen, bei dem er das Calumet rauchte."
+   ]
+  }
+ ],
+ "aufloesung": "Der große Wolf rauchte. Dann wandte er sich zu Knox und Hilton, die sich nur tot stellten. Knox versuchte, die Schuld auf die vier Jäger zu schieben. Der Häuptling bestrafte ihn auf grausame Weise, und Old Shatterhand stieg auf den Felsen, um es nicht mit ansehen zu müssen.† Oben schimpfte Jemmy: »Hätten wir doch gekämpft!« – »Das hätte uns das Leben gekostet.« Hobble-Frank aber hatte verstanden: »Wir haben versprochen, an keene Gegenwehr zu denken. Gut, das halten wir. Aber von List schreibt Obadja nischt!« Old Shatterhand nickte. Im Gänsemarsch ritten die Utahs den Elk Mountains zu, die vier Weißen mit dem Häuptling am Ende des Zuges.",
+ "belohnung": {
+  "ep": 300,
+  "perlen": 30,
+  "hinweis": "† Platzhalter",
+  "titel": "Gast des großen Wolfes"
+ },
+ "logbuch": {
+  "titel": "Calumet",
+  "text": "Die heilige Pfeife vieler nordamerikanischer Völker. Wer sie bei einem Versprechen raucht, ruft Himmel, Erde und die vier Richtungen zu Zeugen an. Bei May ist ein so besiegeltes Wort unverbrüchlich. Sachinfo†."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss11_07b_im-gaensemarsch.svg"
+}

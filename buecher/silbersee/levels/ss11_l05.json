@@ -1,0 +1,106 @@
+{
+ "id": "ss11_l05",
+ "kapitel": 11,
+ "kapitelTitel": "In der Klemme",
+ "level": 5,
+ "titel": "Der große Wolf",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss11_05_der-grosse-wolf.svg",
+ "szene": "»Wenn die weißen Männer nicht herauskommen, werden wir sie töten!«, rief eine Stimme vom Waldrand. Rund um die Lichtung lagen zweihundert Utah-Krieger mit bemalten Gesichtern. Ihr Anführer war ein Riese mit einer Adlerfeder im Schopf: Ovuts-avaht, der »große Wolf«, Häuptling der Yampa-Utahs. Er hielt die Weißen auf dem Felsen für die Pferdediebe.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "ueberzeugen",
+   "aufgabe": "Der große Wolf ist zornig. Antworte wie Old Shatterhand.",
+   "gegenueber": "Der große Wolf",
+   "anzeige": "Haltung†",
+   "stufen": [
+    "zornig†",
+    "misstrauisch†",
+    "nachdenklich†"
+   ],
+   "reaktion": "† Er hört zu.",
+   "runden": [
+    {
+     "einwand": "»Ihr habt unsere Pferde geraubt!«",
+     "karten": [
+      {
+       "text": "»Nur zwei der Räuber sind hier. Ich habe sie niedergeschlagen, ihr könnt sie holen.«",
+       "richtig": true
+      },
+      {
+       "text": "† »Wir sind Weiße, uns dürft ihr nichts tun.«"
+      },
+      {
+       "text": "† »Kommt nur, wir schießen euch nieder!«"
+      }
+     ],
+     "antwort": "»Das kann jeder sagen.«"
+    },
+    {
+     "einwand": "»Das kann jeder sagen.«",
+     "karten": [
+      {
+       "text": "»Seht unsere Tiere an: ein Maultier und mein Rapphengst. Haben die Utahs je so ein Pferd besessen?«",
+       "richtig": true
+      },
+      {
+       "text": "† »Unsere Pferde gehen euch nichts an.«"
+      },
+      {
+       "text": "† »Wir sind Weiße, uns dürft ihr nichts tun.«"
+      }
+     ],
+     "antwort": "»Zeige dich!«"
+    },
+    {
+     "einwand": "»Wer bist du, dass du dich versteckst?«",
+     "karten": [
+      {
+       "text": "Er tritt offen auf die höchste Stelle des Felsens, damit alle ihn sehen.",
+       "richtig": true
+      },
+      {
+       "text": "† Er bleibt in Deckung und droht."
+      },
+      {
+       "text": "† Er schießt in die Luft."
+      }
+     ],
+     "antwort": "Die Krieger staunen."
+    },
+    {
+     "einwand": "»Vielleicht gehören die beiden doch zu euch.«",
+     "karten": [
+      {
+       "text": "»Schickt einen Mann auf unserer Spur zurück: Die beiden kamen erst nach uns.«",
+       "richtig": true
+      },
+      {
+       "text": "† »Glaubt es oder lasst es.«"
+      },
+      {
+       "text": "† »Dann kämpfen wir eben.«"
+      }
+     ],
+     "antwort": "Der Häuptling überlegt."
+    }
+   ],
+   "tipps": [
+    "† Beweise statt Drohungen: die Gefangenen, die Pferde, die Spur – und Mut."
+   ],
+   "notiz": "Old Shatterhand: »Nur zwei dieser Räuber sind hier. Sie kamen kurz vor euch zu uns, und als ich ahnte, dass sie die Feinde der Utahs sind, habe ich sie niedergeschlagen. Ist der große Wolf nicht selbst blind? Er scheint unsere Pferde nicht zu sehen. Es ist ein Maultier dabei. Er sehe doch meinen Rapphengst an!« – »Sende einen deiner Leute auf unserer Spur zurück. Er wird bald sehen, dass diese beiden Männer erst nach uns gekommen sind.« Er trat aus seinem Versteck hervor, stieg auf den höchsten Punkt des Felsens und stand so frei da, als ob es kein Gewehr gebe."
+  }
+ ],
+ "aufloesung": "»Ing Pokai-mu!«, riefen mehrere Krieger, die ihn schon gesehen hatten. »Er ist die tötende Hand!« Der Häuptling glaubte es nun. Er legte seine Waffen ins Gras, Old Shatterhand ließ seine auf dem Felsen, und die beiden setzten sich in der Mitte der Lichtung gegenüber. »Wir haben geschworen, jeden Weißen zu töten«, sagte der große Wolf. »Auch du musst sterben. Dann lernen die ungerechten Weißen, wie unklug es war, unsere Gesandten fortzuschicken.« – »Ich beklage, was geschehen ist«, antwortete Old Shatterhand. »Aber das wäre ein Mord, denn wir haben euch nichts getan.«",
+ "belohnung": {
+  "ep": 140,
+  "perlen": 14,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Ovuts-avaht",
+  "text": "Karl May gibt dem Häuptling einen Namen in einer Ute-ähnlichen Sprache und übersetzt ihn mit »großer Wolf«. Ob das Wort echt ist, ist ungeprüft. Sachinfo†."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss11_05b_zwei-haeuptlinge.svg"
+}

@@ -1,0 +1,162 @@
+{
+ "id": "ss11_l01",
+ "kapitel": 11,
+ "kapitelTitel": "In der Klemme",
+ "level": 1,
+ "titel": "Vier Reiter auf der Hochebene",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss11_01_vier-reiter.svg",
+ "szene": "Jenseits des Gunnison River, wo sich die Elk Mountains erheben, ritten vier Männer über eine Hochebene mit kurzem Gras, ohne Strauch und Baum. Selbst im fernen Westen, wo man an seltsame Gestalten gewöhnt ist, hätte man ihnen nachgeschaut. Sie waren seit dem frühen Morgen im Sattel.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Vier Reiter auf der Hochebene: Lege jede Karte zu ihrem Reiter.",
+   "tafeln": [
+    {
+     "id": "os",
+     "name": "Old Shatterhand"
+    },
+    {
+     "id": "frank",
+     "name": "Hobble-Frank"
+    },
+    {
+     "id": "davy",
+     "name": "Der lange Davy"
+    },
+    {
+     "id": "jemmy",
+     "name": "Der dicke Jemmy"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Rapphengst aus Apachenzucht",
+     "passt": [
+      {
+       "tafel": "os",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Dunkelblonder Vollbart",
+     "passt": [
+      {
+       "tafel": "os",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Kurzläufiges Gewehr mit kugelförmigem Schloss",
+     "passt": [
+      {
+       "tafel": "os",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Blauer Frack mit gelben Knöpfen",
+     "passt": [
+      {
+       "tafel": "frank",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Großer Damenhut mit riesiger Feder",
+     "passt": [
+      {
+       "tafel": "frank",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Barfuß in alten Schuhen mit mexikanischen Sporen",
+     "passt": [
+      {
+       "tafel": "frank",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Weit über sechs Fuß lang und hager",
+     "passt": [
+      {
+       "tafel": "davy",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Altes, niedriges Maultier",
+     "passt": [
+      {
+       "tafel": "davy",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Grauer Zylinder ohne Krempe",
+     "passt": [
+      {
+       "tafel": "davy",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Sehr dick und klein",
+     "passt": [
+      {
+       "tafel": "jemmy",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Pelz ohne ein einziges Haar, viel zu große Ärmel",
+     "passt": [
+      {
+       "tafel": "jemmy",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Viel zu großer Panamahut",
+     "passt": [
+      {
+       "tafel": "jemmy",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 12,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Der lange Davy reitet ein kleines Maultier; der dicke Jemmy trägt einen kahlen Pelz."
+   ],
+   "notiz": "Old Shatterhand »ritt einen prachtvollen Rapphengst von der Art, welche man bei gewissen Apachenstämmen züchtet. Sein sonnverbranntes Gesicht wurde von einem dunkelblonden Vollbart umrahmt. Auf seinem Kopf saß ein breitkrempiger Filzhut, in dessen Schnur rundum die Ohrenspitzen des Grizzlybären steckten. Um den Hals hing eine mit Kolibribälgen verzierte Friedenspfeife.« Hobble-Frank trug »einen blauen langschößigen Frack mit gelben Knöpfen. Auf seinem Kopf saß ein großer Damenhut mit einer riesigen Feder. Die nackten Füße steckten in alten Lederschuhen mit großen mexikanischen Sporen.« Davy war »weit über sechs Fuß lang« und ritt ein »altes, niedriges Maultier«; sein Hut war einmal ein grauer Zylinder. Jemmy war »sehr beleibt, aber so klein«, trug »einen Pelz, der an hochgradiger Haarlosigkeit litt«, und einen viel zu großen Panamahut."
+  }
+ ],
+ "aufloesung": "»Wann erreichen wir das Wasser?«, fragte Hobble-Frank. »Gegen Abend erscht? O wehe! Gestern gab's das letzte Büffelfleisch und heute früh die Knochen.« – »Ich werde schon einen Braten besorgen«, sagte Old Shatterhand. »Ich sehe ihn schon.« Frank blickte sich um und sah nichts als Gras. Davy und Jemmy ritten wie immer dicht nebeneinander, und auch ihre Tiere drängten sich Seite an Seite.",
+ "belohnung": {
+  "ep": 100,
+  "perlen": 10,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Hobble-Frank",
+  "text": "»To hobble« heißt auf Englisch »hinken«. Frank hinkt seit einer alten Verwundung auf einem Bein."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss11_01b_davy-und-jemmy.svg"
+}

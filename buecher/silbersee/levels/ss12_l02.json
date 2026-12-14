@@ -1,0 +1,45 @@
+{
+ "id": "ss12_l02",
+ "kapitel": 12,
+ "kapitelTitel": "Auf Tod und Leben",
+ "level": 2,
+ "titel": "Elkbraten à la Moritzburg",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss12_02_elkbraten.svg",
+ "szene": "Eine junge Frau brachte einen Topf Wasser und eine eiserne Pfanne mit Fleisch. »Das wird wohl unser Souper sein«, schmunzelte Hobble-Frank. »Es is Büffel.« – »Elk«, sagte Jemmy. Frank trug die Pfanne ans Feuer und wollte zeigen, was ein Moritzburger in der Küche kann. Bald erfüllte ein scharfer, brenzliger Geruch das ganze Zelt.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "abfolge",
+   "aufgabe": "Elkbraten à la Moritzburg: Merke dir Franks Kochkunst.",
+   "bewegungen": [
+    "Die Pfanne ans Feuer tragen",
+    "Das Feuer gerät in die Pfanne",
+    "Holzasche darüber, „denn Holzkohle ersetzt das Salz“",
+    "Die Asche an der Zeltwand abreiben",
+    "Hineinbeißen: »Das schnorpst und prasselt wie gebratene Scheuerbürste!«",
+    "Ein paar noch essbare Stücke heraussuchen"
+   ],
+   "runden": [
+    3,
+    6
+   ],
+   "anzeigeMs": 1600,
+   "tipps": [
+    "† Erst brennt es, dann kommt Asche drauf – und am Ende bleibt wenig übrig."
+   ],
+   "notiz": "Frank: »Ich habe mal gelesen, dass Holzkohle nicht nur das Salz ersetzt, das uns hier fehlt, sondern sogar solchem Fleisch, das eine ziemliche Anrüchigkeit besitzt, wieder einen guten Geschmack gibt.« – »Du sagst ja selbst, dass dir das Feuer in die Pfanne geraten ist.« Er rieb ein Stück so lange an der ledernen Zeltwand, bis die Asche daran kleben blieb. Dann biss er hinein: »Das schnorpst und prasselt gerade wie gebratene Scheuerbürste.«"
+  }
+ ],
+ "aufloesung": "»Ich glaube, die alte Pfanne ist weicher als das Fleisch«, lachte Jemmy. Ein paar Stücke waren noch essbar. Frank wurde sehr kleinlaut und stellte sich schlafend. Später sagte Old Shatterhand: »Sie werden uns nicht einfach freigeben; ihre Erbitterung gegen die Weißen ist zu groß und, wie ich eingestehen muss, zu gerecht. Aber vielleicht dürfen wir um unser Leben kämpfen.« Als Jemmy ihn wieder verbesserte, sagte Frank zornig ein Gedicht auf. »Das ist nicht von Heine, sondern von Bürger«, sagte Jemmy. Frank drehte sich zur Wand.",
+ "belohnung": {
+  "ep": 110,
+  "perlen": 11,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Elk",
+  "text": "Der Wapiti, ein großer Hirsch Nordamerikas. Die Siedler nannten ihn »Elk«, obwohl der europäische Elch etwas anderes ist. Sachinfo†."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss12_02b_scheuerbuerste.svg"
+}
