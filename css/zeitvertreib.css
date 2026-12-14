@@ -190,3 +190,9 @@
 .fx-text { position: absolute; font-weight: 700; font-size: 1.15rem; white-space: nowrap; text-shadow: 0 1px 0 #2a2118, 0 0 6px rgba(0,0,0,.6); }
 .grosse-sterne .ws-stern { display: inline-block; }
 .grosse-sterne .ws-stern:not(.an) { opacity: .35; }
+
+/* Tagesrätsel */
+.zv-tages { display: flex; align-items: center; gap: 10px; width: 100%; text-align: left; margin: 10px 0 0; border: 3px double var(--gold); background: var(--gold-flaeche); }
+.zv-tages-text { flex: 1; display: flex; flex-direction: column; }
+.zv-tages-lohn { font-size: .8rem; color: var(--schrift-hell); }
+.zv-tages.geloest { border-style: solid; opacity: .8; }

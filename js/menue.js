@@ -17,6 +17,7 @@
     const dunkel = einst.thema === 'dunkel' || (einst.thema === 'system' && dunkelMq && dunkelMq.matches);
     document.documentElement.dataset.thema = dunkel ? 'dunkel' : 'hell';
     document.documentElement.dataset.schrift = einst.schrift;
+    document.documentElement.dataset.bewegung = einst.bewegung === 'wenig' || (einst.bewegung == null && window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) ? 'wenig' : 'normal';
     const m = document.querySelector('meta[name="theme-color"]'); if (m) m.content = dunkel ? '#15120e' : '#1d2a33';
     if (window.Klang) Klang.einstellen({ ton: einst.ton, tonLaut: einst.tonLaut, musik: einst.musik, musikLaut: einst.musikLaut });
   }
@@ -80,11 +81,55 @@
           symbol('buch'),
           $('span', { class: 'k-titel', text: 'Geschichten' }),
           $('span', { class: 'k-text', text: 'Klassiker zum Mitspielen' }),
-          $('span', { class: 'k-stand', text: `${BUECHER.filter(b => b.aktiv).length} Geschichte · ★ ${sterneIn(lvs)}` }))),
+          $('span', { class: 'k-stand', text: `${BUECHER.filter(b => b.aktiv).length} Geschichte · ★ ${sterneIn(lvs)}` })),
+        window.Kabinett ? $('button', { class: 'start-kachel', onclick: () => Kabinett.zeigen(start) },
+          $('span', { class: 'k-sym', 'aria-hidden': 'true', text: ['⚓', '🧭', '☸', '♛'][Kabinett.rang(st.ep || 0).stufe] }),
+          $('span', { class: 'k-titel', text: 'Kabinett' }),
+          $('span', { class: 'k-text', text: 'Dein Leser, Eigenschaften, Sammlung, Logbuch' }),
+          $('span', { class: 'k-stand', text: `${Kabinett.rang(st.ep || 0).name} · ${st.ep || 0} EP` })) : null),
       $('div', { class: 'start-fuss' },
         $('button', { text: '⚙ Einstellungen', onclick: () => einstellungen(start) }),
-        $('button', { text: 'ⓘ Über das Spiel', onclick: () => ueber(start) }))
+        $('button', { text: 'ⓘ Über das Spiel', onclick: () => ueber(start) })),
+      $('button', { class: 'rueckmelde-knopf', text: '✉ Rückmeldung geben', onclick: () => rueckmeldung('Startseite') })
     ));
+    if (!st.eingefuehrt) einfuehrung();
+  }
+
+  // ---------- Einführung beim ersten Start ----------
+  const EINFUEHRUNG = [
+    ['Willkommen in der Wunderstube', 'Hier spielst du alte Geschichten nach – Kapitel für Kapitel, so wie sie im Buch stehen. Dazu gibt es kleine Spiele für zwischendurch.'],
+    ['Geschichten', 'Jedes Level beginnt mit einer Szene zum Lesen oder Vorlesen. Danach löst du ein Rätsel, und die Geschichte geht weiter. Alles, was du zum Lösen brauchst, steht in der Szene.'],
+    ['Reisepunkte ⛵', 'Der erste Besuch eines Levels kostet 1 Reisepunkt. Sie laden sich von selbst auf (1 je 30 Minuten). Wiederholen ist immer kostenlos.'],
+    ['Die Wunderstube', 'In den kleinen Spielen verdienst du Reisepunkte und Perlen. Mit Perlen kaufst du Tipps und trainierst im Kabinett die Eigenschaften deines Lesers.'],
+    ['Einstellungen ⚙', 'Dort findest du Ruhige Fahrt (ohne Zeitdruck), Hell/Dunkel, Töne, Musik und das Sichern deines Spielstands.']
+  ];
+  function einfuehrung(i = 0) {
+    const [titel, text] = EINFUEHRUNG[i], letzte = i === EINFUEHRUNG.length - 1;
+    const fertig = () => { K.stand().eingefuehrt = true; K.speichern(); };
+    const o = $('div', { class: 'overlay', role: 'dialog', 'aria-label': titel },
+      $('div', { class: 'karton einfuehrung' },
+        $('div', { class: 'punkte', 'aria-hidden': 'true', text: EINFUEHRUNG.map((_, k) => k === i ? '●' : '○').join(' ') }),
+        $('h2', { text: titel }), $('p', { text }),
+        $('button', { class: 'haupt', text: letzte ? 'Los geht’s' : 'Weiter', onclick: () => { o.remove(); if (letzte) fertig(); else einfuehrung(i + 1); } }),
+        letzte ? null : $('button', { text: 'Überspringen', onclick: () => { o.remove(); fertig(); } })));
+    document.getElementById('spiel').append(o);
+  }
+
+  // ---------- Rückmeldung (E-Mail mit Gerätedaten) ----------
+  const KONTAKT = 'wohlzeit.app@gmail.com';
+  const fehlerLog = [];
+  window.addEventListener('error', e => { fehlerLog.push(`${e.message} (${(e.filename || '').split('/').pop()}:${e.lineno})`); if (fehlerLog.length > 5) fehlerLog.shift(); });
+  window.addEventListener('unhandledrejection', e => { fehlerLog.push('Promise: ' + (e.reason && e.reason.message || e.reason)); if (fehlerLog.length > 5) fehlerLog.shift(); });
+  function rueckmeldung(wo) {
+    const st = K.stand(), akt = Spiel.aktuellesLevel();
+    const daten = [
+      '', '', '— bitte oben schreiben; die Angaben unten helfen bei der Fehlersuche —',
+      `Version: ${window.SPIEL_VERSION || '?'}`, `Ort: ${wo || '?'}`,
+      `Fortschritt: ${akt ? `Kapitel ${akt.kapitel}, Level ${akt.level}` : '?'} · ${st.ep || 0} EP`,
+      `Gerät: ${navigator.userAgent}`, `Bildschirm: ${screen.width}×${screen.height}, Fenster ${innerWidth}×${innerHeight}`,
+      `Darstellung: ${einst.thema}, Schrift ${einst.schrift}`,
+      fehlerLog.length ? 'Letzte Fehler: ' + fehlerLog.join(' | ') : ''].join('\n');
+    location.href = `mailto:${KONTAKT}?subject=${encodeURIComponent('Wunderstube – Rückmeldung')}&body=${encodeURIComponent(daten)}`;
   }
   function symbol(name) {
     const e = $('span', { class: 'k-sym' });
@@ -136,6 +181,7 @@
           v => { st.ruhig = v; K.speichern(); }),
         'vibrate' in navigator ? schalter('e-vib', 'Vibration bei Fehlern', null, einst.vibration, v => Einst.setzen('vibration', v)) : null),
       sek('Darstellung',
+        schalter('e-bewegung', 'Weniger Bewegung', 'keine Animationen', einst.bewegung === 'wenig', v => Einst.setzen('bewegung', v ? 'wenig' : 'normal')),
         wahl('thema', [['hell', 'Hell'], ['dunkel', 'Dunkel'], ['system', 'Wie das Gerät']], einst.thema, v => Einst.setzen('thema', v)),
         $('h3', { text: 'Schriftgröße' }),
         wahl('schrift', [['normal', 'Normal'], ['gross', 'Groß']], einst.schrift, v => Einst.setzen('schrift', v))),
@@ -154,10 +200,42 @@
         wahl('tempo', [[0.8, 'Langsam'], [0.95, 'Normal'], [1.15, 'Schnell']].map(([w, t]) => [String(w), t]), String(einst.vorleseTempo),
           v => Einst.setzen('vorleseTempo', +v)),
         $('button', { text: '🔊 Probe', onclick: () => { if (!Spiel.vorlesen.sprechen('Arronax stand am Achterdeck und blickte auf das Meer.')) Spiel.meldung('Sprachausgabe auf diesem Gerät nicht verfügbar'); } })),
+      sek('Offline spielen', offlineBereich(() => einstellungen(zurueck))),
       sek('App installieren', installBereich(() => einstellungen(zurueck))),
       sek('Spielstand', window.Sync ? Sync.bereich(() => einstellungen(zurueck)) : null),
-      sek('Über das Spiel', $('button', { text: 'ⓘ Quellen, Datenschutz, Version', onclick: () => ueber(() => einstellungen(zurueck)) }))
+      sek('Hilfe und Rückmeldung',
+        $('button', { text: '✉ Rückmeldung oder Fehler melden', onclick: () => rueckmeldung('Einstellungen') }),
+        $('button', { text: '↺ Einführung noch einmal zeigen', onclick: () => einfuehrung() }),
+        $('button', { text: 'ⓘ Quellen, Datenschutz, Version', onclick: () => ueber(() => einstellungen(zurueck)) }))
     ));
+  }
+
+  // ---------- Alle Bilder offline laden ----------
+  // Der Service Worker speichert Bilder sonst erst beim ersten Ansehen. Hier werden alle Szenen- und Lösungsbilder vorab geladen.
+  const CACHE = 'wunderstube-v1';
+  function alleBilder() {
+    const s = new Set();
+    for (const l of Spiel.levels()) { if (l.bild) s.add(l.bild); if (l.bildLoesung) s.add(l.bildLoesung); }
+    return [...s].filter(b => !/\.svg$/.test(b));
+  }
+  function offlineBereich(neu) {
+    const p = t => $('p', { class: 'hinweis-klein', text: t });
+    if (!('caches' in window) || location.protocol === 'file:') return $('div', {}, p('Offline-Speicher gibt es nur in der installierten App bzw. über die Internetadresse.'));
+    const liste = alleBilder(), info = p(`Lädt alle ${liste.length} Bilder der Geschichte vorab (ca. ${Math.round(liste.length * 0.28)} MB), damit du auch ohne Internet weiterspielen kannst. Spiele und Texte sind schon offline verfügbar.`);
+    const status = p('');
+    const knopf = $('button', { class: 'haupt', text: '⤓ Alle Bilder laden', onclick: async () => {
+      knopf.disabled = true;
+      const c = await caches.open(CACHE); let n = 0, fehler = 0, bytes = 0;
+      for (const b of liste) {
+        try { if (!(await c.match(b))) { const r = await fetch(b); if (!r.ok) throw 0; bytes += +(r.headers.get('content-length') || 0); await c.put(b, r); } }
+        catch (e) { fehler++; }
+        n++; if (n % 5 === 0 || n === liste.length) status.textContent = `${n} von ${liste.length} geladen${fehler ? `, ${fehler} fehlgeschlagen` : ''}…`;
+      }
+      status.textContent = fehler ? `Fertig, aber ${fehler} Bilder fehlen (Internet prüfen und erneut tippen).` : `Fertig: alle ${liste.length} Bilder sind auf dem Gerät.`;
+      knopf.disabled = false; if (window.Klang && !fehler) Klang.ereignis('erfolg');
+    } });
+    caches.open(CACHE).then(async c => { let da = 0; for (const b of liste) if (await c.match(b)) da++; if (!status.textContent) status.textContent = `Schon auf dem Gerät: ${da} von ${liste.length}.`; }).catch(() => {});
+    return $('div', { class: 'sync' }, info, knopf, status);
   }
 
   // ---------- App installieren (Startbildschirm / Desktop) ----------
@@ -221,5 +299,5 @@
     ));
   }
 
-  window.Menue = { start, geschichten, einstellungen, ueber, BUECHER };
+  window.Menue = { start, geschichten, einstellungen, ueber, BUECHER, einfuehrung, rueckmeldung };
 })();
