@@ -164,8 +164,9 @@
         if (window.Klang) Klang.ducken(true);
         const ende = () => { if (window.Klang) Klang.ducken(false); if (fertig) fertig(); };
         vorleseTon.onended = ende;
-        vorleseTon.onerror = () => { vorleseTon.onerror = null; this.sprechen(text, null, fertig); }; // Datei fehlt → Gerätestimme
-        vorleseTon.play().catch(() => this.sprechen(text, null, fertig));
+        const ersatz = e => { vorleseTon.onerror = null; meldung('Aufnahme nicht abspielbar' + (e && e.name ? ` (${e.name})` : '') + ' – Gerätestimme liest', 3000); this.sprechen(text, null, fertig); };
+        vorleseTon.onerror = () => ersatz(vorleseTon.error && { name: 'Fehler ' + vorleseTon.error.code }); // Datei fehlt → Gerätestimme
+        vorleseTon.play().catch(e => { if (e && e.name === 'AbortError') return; ersatz(e); });
         return true;
       }
       if (!('speechSynthesis' in window)) return false;

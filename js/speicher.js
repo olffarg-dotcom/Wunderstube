@@ -10,13 +10,14 @@
 
   async function groesse(name) {
     if (!(await caches.has(name))) return { n: 0, bytes: 0 };
-    const c = await caches.open(name), keys = await c.keys(); let bytes = 0;
+    const c = await caches.open(name), keys = await c.keys(); let bytes = 0, audio = 0;
     for (const k of keys) {
+      if (/\.(m4a|mp3|ogg|opus)$/.test(k.url)) audio++;
       const r = await c.match(k); if (!r) continue;
       const l = +(r.headers.get('content-length') || 0);
       bytes += l || (await r.clone().blob()).size;
     }
-    return { n: keys.length, bytes };
+    return { n: keys.length, bytes, audio };
   }
   async function loeschen(name) {
     if (!(await caches.has(name))) return;
@@ -34,6 +35,9 @@
     return [...s];
   }
   const hoerDateien = buch => Object.values(buch.audio || {}).flatMap(a => Object.values(a));
+  const originalDateien = buch => Object.values(buch.originalAudio || {});
+  const originalFrei = buch => !!((Spiel.konto.stand().originalFrei || {})[buch.id]) ||
+    (Spiel.levels().length > 0 && buch.levels.every(l => (Spiel.konto.stand().sterne[l.id] || 0) > 0));
   async function laden(liste, status) {
     if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {});
     let n = 0, fehler = 0;
@@ -88,9 +92,16 @@
         for (const teil of SpeicherTeil.TEILE) {
           const name = SpeicherTeil.cacheName(buch.id, teil), g = await groesse(name);
           summe += g.bytes;
-          if (!g.n && teil !== 'daten' && teil !== 'bilder') continue; // Hörbücher nur zeigen, wenn vorhanden
+          // Hörbücher: geladene Aufnahmen von allen zählen; ohne Aufnahmen „nicht geladen, ca. … MB“
+          const alle = teil === 'hoerbuch' ? hoerDateien(buch).length : teil === 'original' ? originalDateien(buch).length : 0;
+          if (!g.n && !alle && teil !== 'daten' && teil !== 'bilder') continue;
+          let wert = g.n ? mb(g.bytes) : '–';
+          if (alle) {
+            const gesamt = (buch.audioGroesse || {})[teil] || 0;
+            wert = g.audio ? `${mb(g.bytes)} · ${g.audio} von ${alle} Teilen geladen` : `nicht geladen${gesamt ? ` (ca. ${mb(gesamt)})` : ''}`;
+          }
           zeilen.append($('div', { class: 'speicher-zeile' },
-            $('span', { text: `${NAMEN[teil]}: ${g.n ? mb(g.bytes) : '–'}` }),
+            $('span', { text: `${NAMEN[teil]}: ${wert}` }),
             g.n && teil !== 'daten' ? $('button', { class: 'klein', text: 'Löschen', onclick: () => frage(`${NAMEN[teil]} von „${buch.titel}“ löschen?`, () => loeschen(name).then(neu)) }) : null));
         }
         zeilen.append($('div', { class: 'speicher-zeile summe' }, $('b', { text: `Zusammen: ${mb(summe)}` })));
@@ -104,12 +115,18 @@
       const weg = $('button', { text: 'Buch vom Gerät entfernen', onclick: () => frage(`Bilder, Texte und Hörbücher von „${buch.titel}“ vom Gerät löschen? Kapitel 1 und dein Spielstand bleiben.`,
         () => Promise.all(SpeicherTeil.TEILE.map(t => loeschen(SpeicherTeil.cacheName(buch.id, t)))).then(neu)) });
       const hd = hoerDateien(buch);
-      const laden2 = hd.length ? $('button', { text: `⤓ Hörbuch laden (${hd.length} Teile)`, onclick: async () => {
+      const laden2 = hd.length ? $('button', { text: `⤓ Hörbuch laden (${hd.length} Teile${(buch.audioGroesse || {}).hoerbuch ? `, ca. ${mb(buch.audioGroesse.hoerbuch)}` : ''})`, onclick: async () => {
         laden2.disabled = true; const f = await laden(hd, status);
         status.textContent = f ? `Fertig, aber ${f} Teile fehlen (Internet prüfen und erneut tippen).` : 'Fertig: Das Hörbuch ist auf dem Gerät und läuft auch ohne Internet.';
         laden2.disabled = false; setTimeout(neu, 1500);
       } }) : null;
-      karte.append(p(`Komplett ca. ${mb(Object.values(buch.kapitelGroesse || {}).reduce((a, b) => a + b, 0) + dateienFuerUnterwegs(buch).filter(u => !/buecher\//.test(u)).length * (Buecher.bildGroesse() === 'klein' && buch.bilderKlein ? 125 : 360) * 1024)} (geschätzt, ohne Hörbücher)`), ...[laden1, laden2, weg, status].filter(Boolean));
+      const od = originalFrei(buch) ? originalDateien(buch) : [];
+      const laden3 = od.length ? $('button', { text: `⤓ Original-Hörbuch laden (${od.length} Teile${(buch.audioGroesse || {}).original ? `, ca. ${mb(buch.audioGroesse.original)}` : ''})`, onclick: async () => {
+        laden3.disabled = true; const f = await laden(od, status);
+        status.textContent = f ? `Fertig, aber ${f} Teile fehlen (Internet prüfen und erneut tippen).` : 'Fertig: Das Original-Hörbuch ist auf dem Gerät und läuft auch ohne Internet.';
+        laden3.disabled = false; setTimeout(neu, 1500);
+      } }) : null;
+      karte.append(p(`Komplett ca. ${mb(Object.values(buch.kapitelGroesse || {}).reduce((a, b) => a + b, 0) + dateienFuerUnterwegs(buch).filter(u => !/buecher\//.test(u)).length * (Buecher.bildGroesse() === 'klein' && buch.bilderKlein ? 125 : 360) * 1024)} (geschätzt, ohne Hörbücher)`), ...[laden1, laden2, laden3, weg, status].filter(Boolean));
       box.append(karte);
     }
     return box;
