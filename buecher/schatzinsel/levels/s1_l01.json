@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Der Kaptein",
  "buch": "Die Schatzinsel (Übers. Heinrich Conrad)",
- "bild": "buecher/schatzinsel/bilder/s1_01_der-kaptein.svg",
+ "bild": "buecher/schatzinsel/bilder/s1_01_der-kaptein.webp",
  "szene": "Jims Vater hielt den Gasthof »Admiral Benbow« an der Blackhillbucht. Eines Tages kam ein großer, schwerer, nussbrauner Seemann zur Tür herein. Sein teeriger Zopf hing über einen fleckigen blauen Rock, über eine Wange zog sich eine schmutzig-weiße Säbelnarbe. Hinter ihm fuhr ein Mann seine Schifferkiste auf einem Schiebkarren. Der Fremde sang mit hoher, zitteriger Stimme: »Fünfzehn Mann bei des Toten Kist' – Johoho, und 'ne Buddel, Buddel Rum!« Dann warf er drei oder vier Goldstücke auf den Tisch. »Ich bin ein einfacher Mann. Rum und Speck und Eier, weiter brauche ich nichts, und die Klippe da draußen, um die Schiffe zu beobachten. Kaptein können Sie mich nennen.«",
  "sternzeit": 50,
  "schritte": [
@@ -87,5 +87,5 @@
   "titel": "Admiral Benbow",
   "text": "Der Gasthof von Jims Eltern an der Küste, benannt nach einem englischen Admiral. Von dort führt die Küstenstraße nach Bristol."
  },
- "bildLoesung": "buecher/schatzinsel/bilder/s1_01b_ausguck.svg"
+ "bildLoesung": "buecher/schatzinsel/bilder/s1_01b_ausguck.webp"
 }

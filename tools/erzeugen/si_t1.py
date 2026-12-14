@@ -62,3 +62,7 @@ T[8] = dict(schritte=[
   '† Die ersten drei Zeilen gehören zum Hauptschatz, dann kommt das Silber, zuletzt die Waffen.', art=St),
  auswahl('Kriegsrat in der Bibliothek', 'Vor wem hat Doktor Livesey Angst?', 'Vor dem Squire: Er kann seinen Mund nicht halten.',
   ['Vor dem Schwarzen Hund: Er kennt das Versteck.', 'Vor Inspektor Dance: Er will die Karte.'], '† Der Doktor sagt es dem Squire ins Gesicht.')])
+
+# Tippflächen nach dem echten Bild s1_06 (Gemini, 14.12.2026)
+tippflaechen(T[6], [('Tuchanzug', 50, 69, 4), ('Quadrant', 59, 63, 5), ('Zinnkännchen', 21, 84, 7), ('Silberbarren', 70, 68, 5), ('Spanische Taschenuhr', 35, 79, 5),
+  ('Kompass', 47, 82, 6), ('Westindische Muscheln', 81, 85, 9), ('Wachstuchpaket', 40, 63, 5)], [('Kerze', 49, 45, 5), ('Fenstervorhang', 42, 25, 7)])

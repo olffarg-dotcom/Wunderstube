@@ -5,7 +5,7 @@
  "level": 6,
  "titel": "Die Stimme in den Bäumen",
  "buch": "Die Schatzinsel (Übers. Heinrich Conrad)",
- "bild": "buecher/schatzinsel/bilder/s6_06_die-stimme.svg",
+ "bild": "buecher/schatzinsel/bilder/s6_06_die-stimme.webp",
  "szene": "Am Rand der Hochebene machten sie Rast. Silver peilte mit dem Kompass: Drei große Bäume standen ungefähr in einer Linie von der Skelettinsel aus. Die Piraten sprachen von Flint. »Er war so blau im Gesicht«, flüsterte einer. Da kam aus den Bäumen eine dünne, zitternde Stimme und sang: »Fünfzehn Mann bei des Toten Kist – johoho, und 'ne Buddel, Buddel Rum!« Die Piraten wurden aschfahl. Morgan warf sich platt auf den Boden. Dann rief die Stimme wieder: »Darby McGraw! Gib den Rum her, Darby!« – »Das waren Flints letzte Worte an Bord!«, stöhnte Morgan.",
  "sternzeit": null,
  "schritte": [
@@ -125,5 +125,5 @@
   "titel": "Echo",
   "text": "Ein Widerhall: Der Schall prallt an Felsen oder Bäumen ab und kommt verspätet zurück."
  },
- "bildLoesung": "buecher/schatzinsel/bilder/s6_06b_ben-gunn.svg"
+ "bildLoesung": "buecher/schatzinsel/bilder/s6_06b_ben-gunn.webp"
 }

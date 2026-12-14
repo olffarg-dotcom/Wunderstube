@@ -5,7 +5,7 @@
  "level": 6,
  "titel": "Käpp'n Hawkins",
  "buch": "Die Schatzinsel (Übers. Heinrich Conrad)",
- "bild": "buecher/schatzinsel/bilder/s5_06_kaeppn-hawkins.svg",
+ "bild": "buecher/schatzinsel/bilder/s5_06_kaeppn-hawkins.webp",
  "szene": "Jim holte Branntwein für Hands, trank sich selbst an der Wassertonne satt und aß Zwieback, Rosinen und Käse. »Ich bin an Bord gekommen, um das Schiff in Besitz zu nehmen, Herr Hands. Sie werden mich bis auf weiteres als Ihren Kapitän ansehen.« Er holte die schwarze Flagge herunter und warf sie über Bord. »Gott erhalte den König! Und somit ist es aus mit Käpp'n Silver!« Hands sah ihn scharf von unten an. »Ich rechne, Käpp'n Hawkins, Sie wollen an Land. Lass uns darüber sprechen.«",
  "sternzeit": null,
  "schritte": [
@@ -104,5 +104,5 @@
   "titel": "Die Flagge streichen",
   "text": "Die Flagge einholen, zum Zeichen, dass man aufgibt."
  },
- "bildLoesung": "buecher/schatzinsel/bilder/s5_06b_vor-dem-wind.svg"
+ "bildLoesung": "buecher/schatzinsel/bilder/s5_06b_vor-dem-wind.webp"
 }

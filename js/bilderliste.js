@@ -1,6 +1,6 @@
 // AUTOMATISCH ERZEUGT von tools/bilderliste.mjs – nicht von Hand ändern
 window.BILDERLISTE = {
- "erzeugt": "2026-12-14 11:23",
+ "erzeugt": "2026-12-14 15:19",
  "quellen": [
   "bildprompts-poe.md",
   "bildprompts-k01-k02.md",
@@ -3555,7 +3555,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 201,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s1_01b_ausguck",
@@ -3568,7 +3568,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 201,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s1_02_stille-da-unter-deck",
@@ -3581,7 +3581,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 201,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s1_02b_der-doktor",
@@ -3594,7 +3594,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 201,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s1_03_der-schwarze-hund",
@@ -3607,7 +3607,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 201,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s1_03b_das-schild",
@@ -3620,7 +3620,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 201,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s1_04_flints-steuermann",
@@ -3633,7 +3633,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 201,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s1_04b_trauer",
@@ -3646,7 +3646,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 201,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s1_05_der-blinde",
@@ -3659,7 +3659,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 201,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s1_05b_der-schwarze-fleck",
@@ -3672,20 +3672,20 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 201,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s1_06_die-schifferkiste",
    "info": "Referenzbilder: ref_jim · Schatzinsel Teil 1",
    "notiz": "",
-   "prompt": "19th-century wood engraving illustration in the style of classic adventure-novel book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (sea blues, grey-greens, ochre, faded brick red), warm aged-paper tone in the highlights, period-accurate clothing, ships and objects of the 1750s. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Use the uploaded images as references for the characters' faces and clothing. Characters: (1) Jim Hawkins, a slim boy of about 13, tousled brown hair tied back, earnest alert face, plain linen shirt, brown waistcoat, knee breeches, wool stockings, buckled shoes. Scene (described in German): die geöffnete Seemannskiste mit B auf dem Deckel im Kerzenlicht, Jim und seine Mutter knien davor. Camera and lighting as the scene suggests; one clear main subject, the background simple. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, weapons in use, horror, skeletons, bones, deformed hands, extra fingers, distorted faces, cluttered composition.",
+   "prompt": "19th-century wood engraving illustration in the style of classic adventure-novel book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (sea blues, grey-greens, ochre, faded brick red), warm aged-paper tone in the highlights, period-accurate clothing, ships and objects of the 1750s. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Use the uploaded images as references for the characters' faces and clothing. Characters: (1) Jim Hawkins, a slim boy of about 13, tousled brown hair tied back, earnest alert face, plain linen shirt, brown waistcoat, knee breeches, wool stockings, buckled shoes. Scene (described in German): die geöffnete Seemannskiste mit B auf dem Deckel im Kerzenlicht, Jim und seine Mutter knien davor.  This is a hidden-object picture: each of the following must be clearly visible, well separated from the others and easy to point at (named in German): Tuchanzug; Quadrant; Zinnkännchen; Silberbarren; Spanische Taschenuhr; Kompass; Westindische Muscheln; Wachstuchpaket; Kerze; Fenstervorhang. Camera and lighting as the scene suggests; one clear main subject, the background simple. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, weapons in use, horror, skeletons, bones, deformed hands, extra fingers, distorted faces, cluttered composition.",
    "quelle": "bildprompts-schatzinsel.md",
    "stand": "14.12.2026 (Entwurf)",
    "abschnitt": "Teil 1 – Der alte Freibeuter",
    "art": "Szene",
    "kapitel": 201,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s1_06b_das-wachstuchpaket",
@@ -3698,7 +3698,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 201,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s1_07_pfiffe-in-der-nacht",
@@ -3711,7 +3711,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 201,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s1_07b_die-reiter",
@@ -3724,7 +3724,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 201,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s1_08_flints-karte",
@@ -3737,7 +3737,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 201,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s1_08b_die-insel",
@@ -3750,7 +3750,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 201,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s2_01_der-brief",
@@ -3763,7 +3763,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 202,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s2_01b_abschied",
@@ -3776,7 +3776,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 202,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s2_02_am-hafen",
@@ -3789,7 +3789,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 202,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s2_02b_zum-fernrohr",
@@ -3802,20 +3802,20 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 202,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s2_03_im-fernrohr",
    "info": "Referenzbilder: ref_jim, ref_silver · Schatzinsel Teil 2",
    "notiz": "",
-   "prompt": "19th-century wood engraving illustration in the style of classic adventure-novel book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (sea blues, grey-greens, ochre, faded brick red), warm aged-paper tone in the highlights, period-accurate clothing, ships and objects of the 1750s. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Use the uploaded images as references for the characters' faces and clothing. Characters: (1) Jim Hawkins, a slim boy of about 13, tousled brown hair tied back, earnest alert face, plain linen shirt, brown waistcoat, knee breeches, wool stockings, buckled shoes; (2) Long John Silver, a very tall and strong sailor of about 50 whose left leg is missing at the hip, a wooden crutch under his left arm, a big broad face, plain and pale but clever and smiling, fair hair; clean apron over shirt and waistcoat; a green parrot often on his shoulder. Scene (described in German): helle, niedrige Schenkstube voller Seeleute und Tabaksrauch; Long John an der Krücke, Jim mit Zettel; an der Tür läuft ein blasser Mann hinaus. Camera and lighting as the scene suggests; one clear main subject, the background simple. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, weapons in use, horror, skeletons, bones, deformed hands, extra fingers, distorted faces, cluttered composition.",
+   "prompt": "19th-century wood engraving illustration in the style of classic adventure-novel book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (sea blues, grey-greens, ochre, faded brick red), warm aged-paper tone in the highlights, period-accurate clothing, ships and objects of the 1750s. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Use the uploaded images as references for the characters' faces and clothing. Characters: (1) Jim Hawkins, a slim boy of about 13, tousled brown hair tied back, earnest alert face, plain linen shirt, brown waistcoat, knee breeches, wool stockings, buckled shoes; (2) Long John Silver, a very tall and strong sailor of about 50 whose left leg is missing at the hip, a wooden crutch under his left arm, a big broad face, plain and pale but clever and smiling, fair hair; clean apron over shirt and waistcoat; a green parrot often on his shoulder. Scene (described in German): helle, niedrige Schenkstube voller Seeleute und Tabaksrauch; Long John an der Krücke, Jim mit Zettel; an der Tür läuft ein blasser Mann hinaus.  This is a hidden-object picture: each of the following must be clearly visible, well separated from the others and easy to point at (named in German): Der Schwarze Hund (blass, zwei Finger fehlen); Long John an der Krücke; Ein Seemann am Tisch; Ein Seemann mit Pfeife. Camera and lighting as the scene suggests; one clear main subject, the background simple. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, weapons in use, horror, skeletons, bones, deformed hands, extra fingers, distorted faces, cluttered composition.",
    "quelle": "bildprompts-schatzinsel.md",
    "stand": "14.12.2026 (Entwurf)",
    "abschnitt": "Teil 2 – Der Schiffskoch",
    "art": "Szene",
    "kapitel": 202,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s2_03b_silver-lacht",
@@ -3828,7 +3828,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 202,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s2_04_kapitaen-smollett",
@@ -3841,7 +3841,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 202,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s2_04b_die-hispaniola",
@@ -3854,7 +3854,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 202,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s2_05_barbecue",
@@ -3867,7 +3867,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 202,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s2_05b_der-papagei",
@@ -3880,7 +3880,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 202,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s2_06_die-apfeltonne",
@@ -3893,7 +3893,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 202,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s2_06b_land",
@@ -3906,7 +3906,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 202,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s2_07_land-in-sicht",
@@ -3919,7 +3919,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 202,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s2_07b_die-abschrift",
@@ -3932,7 +3932,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 202,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s2_08_kriegsrat",
@@ -3945,7 +3945,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 202,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s2_08b_sieben-gegen-neunzehn",
@@ -3958,7 +3958,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 202,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s3_01_der-ankerplatz",
@@ -3971,7 +3971,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 203,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s3_01b_die-voegel",
@@ -3984,7 +3984,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 203,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s3_02_landgang",
@@ -3997,7 +3997,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 203,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s3_02b_ins-dickicht",
@@ -4010,20 +4010,20 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 203,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s3_03_auf-entdeckung",
    "info": "Referenzbilder: ref_jim · Schatzinsel Teil 3",
    "notiz": "",
-   "prompt": "19th-century wood engraving illustration in the style of classic adventure-novel book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (sea blues, grey-greens, ochre, faded brick red), warm aged-paper tone in the highlights, period-accurate clothing, ships and objects of the 1750s. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Use the uploaded images as references for the characters' faces and clothing. Characters: (1) Jim Hawkins, a slim boy of about 13, tousled brown hair tied back, earnest alert face, plain linen shirt, brown waistcoat, knee breeches, wool stockings, buckled shoes. Scene (described in German): weite Insellandschaft: Sumpfwiese mit Binsen und Weiden, welliger Sand mit Fichten und knorrigen Eichen, hinten ein Berg mit zwei Felsspitzen; Jim klein im Vordergrund. Camera and lighting as the scene suggests; one clear main subject, the background simple. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, weapons in use, horror, skeletons, bones, deformed hands, extra fingers, distorted faces, cluttered composition.",
+   "prompt": "19th-century wood engraving illustration in the style of classic adventure-novel book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (sea blues, grey-greens, ochre, faded brick red), warm aged-paper tone in the highlights, period-accurate clothing, ships and objects of the 1750s. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Use the uploaded images as references for the characters' faces and clothing. Characters: (1) Jim Hawkins, a slim boy of about 13, tousled brown hair tied back, earnest alert face, plain linen shirt, brown waistcoat, knee breeches, wool stockings, buckled shoes. Scene (described in German): weite Insellandschaft: Sumpfwiese mit Binsen und Weiden, welliger Sand mit Fichten und knorrigen Eichen, hinten ein Berg mit zwei Felsspitzen; Jim klein im Vordergrund.  This is a hidden-object picture: each of the following must be clearly visible, well separated from the others and easy to point at (named in German): Binsen; Weiden; Fichte; Lebenseiche; Berg mit zwei Felsspitzen; Wolke; Jim. Camera and lighting as the scene suggests; one clear main subject, the background simple. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, weapons in use, horror, skeletons, bones, deformed hands, extra fingers, distorted faces, cluttered composition.",
    "quelle": "bildprompts-schatzinsel.md",
    "stand": "14.12.2026 (Entwurf)",
    "abschnitt": "Teil 3 – Mein Abenteuer an Land",
    "art": "Szene",
    "kapitel": 203,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s3_03b_die-fenne",
@@ -4036,7 +4036,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 203,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s3_04_der-ehrliche-tom",
@@ -4049,7 +4049,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 203,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s3_04b_flucht",
@@ -4062,7 +4062,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 203,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s3_05_der-inselmann",
@@ -4075,7 +4075,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 203,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s3_05b_die-flagge",
@@ -4088,7 +4088,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 203,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s4_01_das-pfahlwerk",
@@ -4101,7 +4101,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 204,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s4_01b_die-quelle",
@@ -4114,7 +4114,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 204,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s4_02_dreissig-sekunden",
@@ -4127,7 +4127,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 204,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s4_02b_gray",
@@ -4140,7 +4140,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 204,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s4_03_gegen-den-strom",
@@ -4153,7 +4153,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 204,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s4_03b_im-flachen-wasser",
@@ -4166,20 +4166,20 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 204,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s4_04_die-flagge",
    "info": "Referenzbilder: ref_smollett · Schatzinsel Teil 4",
    "notiz": "",
-   "prompt": "19th-century wood engraving illustration in the style of classic adventure-novel book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (sea blues, grey-greens, ochre, faded brick red), warm aged-paper tone in the highlights, period-accurate clothing, ships and objects of the 1750s. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Use the uploaded images as references for the characters' faces and clothing. Characters: (1) Captain Smollett, a lean, stern sea captain of about 45 with a sharp look, plain navy-blue coat, tricorn hat. Scene (described in German): Kapitän Smollett steht auf dem Dach des Blockhauses und hisst die britische Flagge an einem Fichtenstamm, Abendhimmel. Camera and lighting as the scene suggests; one clear main subject, the background simple. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, weapons in use, horror, skeletons, bones, deformed hands, extra fingers, distorted faces, cluttered composition.",
+   "prompt": "19th-century wood engraving illustration in the style of classic adventure-novel book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (sea blues, grey-greens, ochre, faded brick red), warm aged-paper tone in the highlights, period-accurate clothing, ships and objects of the 1750s. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Use the uploaded images as references for the characters' faces and clothing. Characters: (1) Captain Smollett, a lean, stern sea captain of about 45 with a sharp look, plain navy-blue coat, tricorn hat. Scene (described in German): Kapitän Smollett steht auf dem Dach des Blockhauses und hisst die britische Flagge an einem Fichtenstamm, Abendhimmel.  This is a hidden-object picture: each of the following must be clearly visible, well separated from the others and easy to point at (named in German): Britische Flagge; Bibel; Knäuel Bindfaden; Tinte; Federn; Logbuch; Tabakpakete; Musketen an der Wand; Brennholz. Camera and lighting as the scene suggests; one clear main subject, the background simple. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, weapons in use, horror, skeletons, bones, deformed hands, extra fingers, distorted faces, cluttered composition.",
    "quelle": "bildprompts-schatzinsel.md",
    "stand": "14.12.2026 (Entwurf)",
    "abschnitt": "Teil 4 – Das Blockhaus",
    "art": "Szene",
    "kapitel": 204,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s4_04b_das-logbuch",
@@ -4192,7 +4192,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 204,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s4_05_bens-bedingungen",
@@ -4205,7 +4205,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 204,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s4_05b_die-weisse-klippe",
@@ -4218,7 +4218,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 204,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s4_06_wachen-im-blockhaus",
@@ -4231,7 +4231,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 204,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s4_06b_die-schnupftabaksdose",
@@ -4244,7 +4244,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 204,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s4_07_silver-als-parlamentaer",
@@ -4257,7 +4257,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 204,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s4_07b_der-nebel",
@@ -4270,7 +4270,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 204,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s4_08_die-verteidigung",
@@ -4283,7 +4283,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 204,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s4_08b_vier-gegen-neun",
@@ -4296,20 +4296,20 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 204,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s5_01_hinaus",
    "info": "Referenzbilder: keine · Schatzinsel Teil 5",
    "notiz": "",
-   "prompt": "19th-century wood engraving illustration in the style of classic adventure-novel book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (sea blues, grey-greens, ochre, faded brick red), warm aged-paper tone in the highlights, period-accurate clothing, ships and objects of the 1750s. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Scene (described in German): Blick von einem buschigen Sandkamm hinunter auf einen stillen grauen Ankerplatz: der Schoner mit schwarzer Flagge, daneben ein Ruderboot; Nebelschwaden, die Sonne sinkt hinter einem Felsberg. Camera and lighting as the scene suggests; one clear main subject, the background simple. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, weapons in use, horror, skeletons, bones, deformed hands, extra fingers, distorted faces, cluttered composition.",
+   "prompt": "19th-century wood engraving illustration in the style of classic adventure-novel book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (sea blues, grey-greens, ochre, faded brick red), warm aged-paper tone in the highlights, period-accurate clothing, ships and objects of the 1750s. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Scene (described in German): Blick von einem buschigen Sandkamm hinunter auf einen stillen grauen Ankerplatz: der Schoner mit schwarzer Flagge, daneben ein Ruderboot; Nebelschwaden, die Sonne sinkt hinter einem Felsberg.  This is a hidden-object picture: each of the following must be clearly visible, well separated from the others and easy to point at (named in German): Die Hispaniola; Der Jolly Roger am Mast; Die Gig an der Schiffsseite; Der Papagei; Die weiße Klippe; Nebelschwaden; Das Fernrohr. Camera and lighting as the scene suggests; one clear main subject, the background simple. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, weapons in use, horror, skeletons, bones, deformed hands, extra fingers, distorted faces, cluttered composition.",
    "quelle": "bildprompts-schatzinsel.md",
    "stand": "14.12.2026 (Entwurf)",
    "abschnitt": "Teil 5 – Mein Abenteuer zur See",
    "art": "Szene",
    "kapitel": 205,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s5_01b_die-landzunge",
@@ -4322,7 +4322,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 205,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s5_02_ben-gunns-boot",
@@ -4335,7 +4335,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 205,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s5_02b_das-korakel",
@@ -4348,7 +4348,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 205,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s5_03_das-ankertau",
@@ -4361,7 +4361,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 205,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s5_03b_hinaus-aufs-meer",
@@ -4374,7 +4374,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 205,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s5_04_die-irrfahrt",
@@ -4387,7 +4387,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 205,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s5_04b_das-waldkap",
@@ -4400,7 +4400,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 205,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s5_05_ohne-steuermann",
@@ -4413,7 +4413,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 205,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s5_05b_am-klueverbaum",
@@ -4426,7 +4426,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 205,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s5_06_kaeppn-hawkins",
@@ -4439,7 +4439,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 205,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s5_06b_vor-dem-wind",
@@ -4452,7 +4452,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 205,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s5_07_ein-glas-wein",
@@ -4465,7 +4465,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 205,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s5_07b_die-vorderluke",
@@ -4478,7 +4478,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 205,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s5_08_in-der-nordbucht",
@@ -4491,7 +4491,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 205,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s5_08b_piaster",
@@ -4504,7 +4504,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 205,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s6_01_im-feindlichen-lager",
@@ -4517,7 +4517,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 206,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s6_01b_jims-rede",
@@ -4530,7 +4530,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 206,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s6_02_ruecken-gegen-ruecken",
@@ -4543,7 +4543,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 206,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s6_02b_abgemacht",
@@ -4556,7 +4556,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 206,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s6_03_der-schwarze-fleck",
@@ -4569,7 +4569,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 206,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s6_03b_flints-karte",
@@ -4582,7 +4582,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 206,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s6_04_auf-mein-ehrenwort",
@@ -4595,7 +4595,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 206,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s6_04b_der-handschlag",
@@ -4608,7 +4608,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 206,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s6_05_flints-wegweiser",
@@ -4621,7 +4621,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 206,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s6_05b_die-skelettinsel",
@@ -4634,7 +4634,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 206,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s6_06_die-stimme",
@@ -4647,7 +4647,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 206,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s6_06b_ben-gunn",
@@ -4660,20 +4660,20 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 206,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s6_07_die-leere-grube",
    "info": "Referenzbilder: keine · Schatzinsel Teil 6",
    "notiz": "",
-   "prompt": "19th-century wood engraving illustration in the style of classic adventure-novel book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (sea blues, grey-greens, ochre, faded brick red), warm aged-paper tone in the highlights, period-accurate clothing, ships and objects of the 1750s. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Scene (described in German): unter einer riesigen rotstämmigen Fichte eine alte, grasbewachsene Grube mit zerschlagenen Kistenbrettern, Seeleute starren hinein, einer kniet und wühlt in der Erde. Camera and lighting as the scene suggests; one clear main subject, the background simple. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, weapons in use, horror, skeletons, bones, deformed hands, extra fingers, distorted faces, cluttered composition.",
+   "prompt": "19th-century wood engraving illustration in the style of classic adventure-novel book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (sea blues, grey-greens, ochre, faded brick red), warm aged-paper tone in the highlights, period-accurate clothing, ships and objects of the 1750s. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Scene (described in German): unter einer riesigen rotstämmigen Fichte eine alte, grasbewachsene Grube mit zerschlagenen Kistenbrettern, Seeleute starren hinein, einer kniet und wühlt in der Erde.  This is a hidden-object picture: each of the following must be clearly visible, well separated from the others and easy to point at (named in German): Der zerbrochene Pickenschaft; Bretter zerschlagener Kisten; Das Brett mit „Walroß“; Gras auf dem Grund; Die eingesunkenen Ränder; Die doppelte Guinee; Die Wurzeln der Fichte; Ein Spaten der Piraten. Camera and lighting as the scene suggests; one clear main subject, the background simple. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, weapons in use, horror, skeletons, bones, deformed hands, extra fingers, distorted faces, cluttered composition.",
    "quelle": "bildprompts-schatzinsel.md",
    "stand": "14.12.2026 (Entwurf)",
    "abschnitt": "Teil 6 – Kapitän Silver",
    "art": "Szene",
    "kapitel": 206,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s6_07b_walross",
@@ -4686,7 +4686,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 206,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s6_08_flints-schatz",
@@ -4699,7 +4699,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 206,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "s6_08b_heimkehr",
@@ -4712,7 +4712,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 206,
    "ordner": "buecher/schatzinsel/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   }
  ]
 };

@@ -5,7 +5,7 @@
  "level": 7,
  "titel": "Land in Sicht",
  "buch": "Die Schatzinsel (Übers. Heinrich Conrad)",
- "bild": "buecher/schatzinsel/bilder/s2_07_land-in-sicht.svg",
+ "bild": "buecher/schatzinsel/bilder/s2_07_land-in-sicht.webp",
  "szene": "Mit dem Mond hatte sich ein Nebelgürtel aufgelöst. Im Südwesten lagen zwei niedrige Hügel und dahinter ein dritter, höherer Berg mit Nebel auf dem Gipfel, alle drei kegelförmig. »Hat einer von euch das Land schon einmal gesehen?«, fragte der Kapitän. »Ich, Herr«, sagte Silver. »Ich habe hier mit einem Kauffahrer Wasser eingenommen.« Er erklärte die Namen, die die Piraten den Bergen gegeben hatten.",
  "sternzeit": null,
  "schritte": [
@@ -86,5 +86,5 @@
   "titel": "Fockmast, Hauptmast, Besanmast",
   "text": "Die Masten eines Schiffes von vorn nach hinten. Die Piraten benannten die drei Berge der Insel danach."
  },
- "bildLoesung": "buecher/schatzinsel/bilder/s2_07b_die-abschrift.svg"
+ "bildLoesung": "buecher/schatzinsel/bilder/s2_07b_die-abschrift.webp"
 }

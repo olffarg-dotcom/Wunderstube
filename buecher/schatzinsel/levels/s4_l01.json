@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Das Pfahlwerk",
  "buch": "Die Schatzinsel (Übers. Heinrich Conrad)",
- "bild": "buecher/schatzinsel/bilder/s4_01_das-pfahlwerk.svg",
+ "bild": "buecher/schatzinsel/bilder/s4_01_das-pfahlwerk.webp",
  "szene": "Um halb zwei, drei Glasen, wie Seeleute sagen, waren die Boote an Land gefahren. An Bord schmolz das Pech in den Fugen, und es roch nach Fieber. Da meldete Hunter: Jim sei heimlich mit an Land gefahren. Der Doktor und Hunter ruderten in der Jolle geradewegs zu der Stelle, an der nach der Karte ein Pfahlwerk stehen musste. Hundert Schritte vom Ufer fanden sie es. Auf einem kleinen Hügel hatten die Piraten ein starkes Blockhaus gebaut, das eine Süßwasserquelle umschloss. Es hatte rundherum Schießscharten und bot Platz für etwa vierzig Mann.",
  "sternzeit": null,
  "schritte": [
@@ -118,5 +118,5 @@
   "titel": "Glasen",
   "text": "Die Schiffsglocke schlägt jede halbe Stunde einer Wache einmal mehr. Drei Glasen am Nachmittag bedeuten halb zwei. Sachinfo†."
  },
- "bildLoesung": "buecher/schatzinsel/bilder/s4_01b_die-quelle.svg"
+ "bildLoesung": "buecher/schatzinsel/bilder/s4_01b_die-quelle.webp"
 }

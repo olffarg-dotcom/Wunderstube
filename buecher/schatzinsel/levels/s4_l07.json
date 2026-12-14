@@ -5,7 +5,7 @@
  "level": 7,
  "titel": "Silver als Parlamentär",
  "buch": "Die Schatzinsel (Übers. Heinrich Conrad)",
- "bild": "buecher/schatzinsel/bilder/s4_07_silver-als-parlamentaer.svg",
+ "bild": "buecher/schatzinsel/bilder/s4_07_silver-als-parlamentaer.webp",
  "szene": "Am kältesten Morgen, den Jim je erlebt hatte, standen zwei Männer am Pfahlwerk, knietief im weißen Nebel aus dem Sumpf. Einer schwenkte ein weißes Tuch. Der andere war Silver selbst. »Käpp'n Silver möchte über Bedingungen verhandeln!« Der Kapitän gab ihm sein Wort, und Silver stieg mit großer Kraft über den Zaun und kämpfte sich den Sandhang hinauf. Er trug seinen besten Anzug: einen blauen Rock mit unzähligen Messingknöpfen und einen Dreispitz mit Goldspitze. Der Kapitän saß auf der Schwelle und pfiff vor sich hin. »Es ist wohl am besten, wenn Ihr Platz nehmt.«",
  "sternzeit": null,
  "schritte": [
@@ -103,5 +103,5 @@
   "titel": "Parlamentär",
   "text": "Ein Unterhändler, der unter weißer Flagge zum Gegner geht."
  },
- "bildLoesung": "buecher/schatzinsel/bilder/s4_07b_der-nebel.svg"
+ "bildLoesung": "buecher/schatzinsel/bilder/s4_07b_der-nebel.webp"
 }

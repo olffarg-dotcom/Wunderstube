@@ -16,8 +16,8 @@ T[2] = dict(schritte=[kurs('Zum „Fernrohr“: Ziehe den Weg an den Kais entlan
 
 T[3] = dict(sternzeit=30, schritte=[
  suchbild('In der Schenkstube: Tippe den Mann an, der gerade zur Tür hinausläuft.',
-  [('Der Schwarze Hund (blass, zwei Finger fehlen)', 82, 40, 9)],
-  [('Long John an der Krücke', 40, 46, 10), ('Der alte Morgan', 20, 58, 8), ('Harry an der Tür', 70, 60, 7)],
+  [('Der Schwarze Hund (blass, zwei Finger fehlen)', 9, 46, 9)],
+  [('Long John an der Krücke', 60, 45, 12), ('Ein Seemann am Tisch', 39, 44, 5), ('Ein Seemann mit Pfeife', 96, 47, 5)],
   '† Gesucht ist ein blasser Mann mit käsigem Gesicht, an dessen linker Hand zwei Finger fehlen.', fehl='Den kennt Jim nicht.'),
  auswahl('Silver lacht Tränen', 'Was hat Silver bei all der Aufregung vergessen?', 'Die Zeche: drei Lagen Rum', ['Seinen Dreispitz', 'Den Zettel des Squire'],
   '† Er hatte geschrien, der Kerl habe seine Zeche nicht bezahlt.')])

@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Stille da unter Deck!",
  "buch": "Die Schatzinsel (Übers. Heinrich Conrad)",
- "bild": "buecher/schatzinsel/bilder/s1_02_stille-da-unter-deck.svg",
+ "bild": "buecher/schatzinsel/bilder/s1_02_stille-da-unter-deck.webp",
  "szene": "Jims Vater war schwer krank. Eines Abends kam Doktor Livesey, um nach ihm zu sehen, und rauchte danach in der Schenkstube eine Pfeife. Er war sauber und munter, mit schneeweiß gepuderter Perücke und hellen schwarzen Augen. Da brüllte der Kaptein sein Lied und schlug mit der Faust auf den Tisch. Alle verstummten, nur der Doktor sprach ruhig weiter mit dem alten Gärtner Taylor. »Stille da unter Deck!«, schrie der Kaptein. »Sagten Sie etwas zu mir, Herr?«, fragte der Doktor.",
  "sternzeit": null,
  "schritte": [
@@ -103,5 +103,5 @@
   "titel": "Perücke",
   "text": "Gepuderte Perücken trugen vornehme Männer im 18. Jahrhundert. Sachinfo†."
  },
- "bildLoesung": "buecher/schatzinsel/bilder/s1_02b_der-doktor.svg"
+ "bildLoesung": "buecher/schatzinsel/bilder/s1_02b_der-doktor.webp"
 }

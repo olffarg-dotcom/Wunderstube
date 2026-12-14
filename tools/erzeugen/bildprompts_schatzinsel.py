@@ -51,10 +51,22 @@ SONDER = {
  's1_02b_der-doktor': ('', None, ''),
 }
 
+# Suchbilder: alles Gesuchte muss gut sichtbar und getrennt im Bild stehen (Namen aus den Level-Daten)
+import glob, json
+SUCH = {}
+for f in glob.glob(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'buecher', 'schatzinsel', 'levels', '*.json')):
+    lv = json.load(open(f, encoding='utf-8'))
+    for st in lv['schritte']:
+        if st['mechanik'] == 'suchbild':
+            SUCH[lv['bild'].rsplit('/', 1)[1].rsplit('.', 1)[0]] = [z['name'].replace('†', '') for z in st['ziele'] + st['stoerer']]
+
 def prompt(name, motiv, quelle):
     figuren = [k for k, rx in ERKENNE if re.search(rx, motiv)]
     if name.startswith('s1_') or name.startswith('s2_01'): figuren = [f for f in figuren if f != 'smollett']
     zusatz, weg, mehr = SONDER.get(name, ('', None, ''))
+    if name in SUCH:
+        zusatz += (' This is a hidden-object picture: each of the following must be clearly visible, well separated from the others and easy to point at '
+                   '(named in German): ' + '; '.join(SUCH[name]) + '.')
     neg = NEG.replace(weg + ', ', '') if weg else NEG
     if mehr: neg += ', ' + mehr
     refs = [REF[f] for f in figuren if f in REF]
