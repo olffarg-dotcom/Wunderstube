@@ -190,3 +190,68 @@
 .fx-text { position: absolute; font-weight: 700; font-size: 1.15rem; white-space: nowrap; text-shadow: 0 1px 0 #2a2118, 0 0 6px rgba(0,0,0,.6); }
 .grosse-sterne .ws-stern { display: inline-block; }
 .grosse-sterne .ws-stern:not(.an) { opacity: .35; }
+
+/* Runenrätsel */
+.rn-tafel { display: grid; width: min(100%, calc(100dvh - 330px), 460px); aspect-ratio: 1; background: #efe4cc; border: 3px solid var(--tinte); border-radius: 6px; overflow: hidden; }
+.rn-zelle { min-width: 0; min-height: 0; padding: 6%; border: none; border-radius: 0; background: transparent; outline: 1px solid rgba(42,33,24,.22); display: flex; align-items: center; justify-content: center; color: var(--tinte); }
+.rn-zelle.rechts { border-right: 2.5px solid var(--tinte); }
+.rn-zelle.unten { border-bottom: 2.5px solid var(--tinte); }
+.rn-zelle.fest { background: rgba(185,169,135,.45); }
+.rn-zelle.gleich { background: rgba(227,183,64,.45); }
+.rn-zelle.gewaehlt { box-shadow: inset 0 0 0 3px var(--gold, #e3b740); }
+.rn-zelle > svg { width: 100%; height: 100%; }
+.rn-notizen { display: grid; grid-template-columns: repeat(3, 1fr); width: 100%; height: 100%; }
+.rn-notizen i { display: block; min-width: 0; min-height: 0; }
+.rn-notizen svg { width: 100%; height: 100%; display: block; }
+.rn-palette { display: flex; flex-wrap: wrap; justify-content: center; gap: 5px; width: 100%; max-width: 460px; }
+.rn-rune { position: relative; width: 44px; height: 48px; min-width: 0; padding: 4px; background: #efe4cc; }
+.rn-rune svg { width: 100%; height: 100%; }
+.rn-rune small { position: absolute; right: 2px; bottom: 0; font-size: .7rem; color: var(--tinte-hell); }
+.rn-rune.aktiv { box-shadow: 0 0 0 3px var(--gold, #e3b740); transform: translateY(-3px); }
+.rn-rune.fertig { opacity: .35; }
+.rn-notiz[aria-pressed="true"], .dh-modus[aria-pressed="true"] { background: var(--gold-flaeche, #e3b740); box-shadow: 0 0 0 2px var(--gold, #e3b740); }
+
+/* Drachenhort */
+.dh-hort { display: grid; width: min(100%, calc((100dvh - 250px) * .75), 470px); max-height: calc(100dvh - 250px); background: #3d4a3a; border: 4px solid #6b5a3a; border-radius: 8px; gap: 2px; padding: 2px; }
+.dh-zelle { min-width: 0; min-height: 0; padding: 0; border: none; border-radius: 4px; background: linear-gradient(#9aa59a, #7d8a80); box-shadow: inset 0 -2px 0 rgba(0,0,0,.25); display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: clamp(.8rem, 4vw, 1.3rem); touch-action: manipulation; user-select: none; -webkit-user-select: none; }
+.dh-zelle svg { width: 82%; height: 82%; }
+.dh-zelle.offen { background: #e9dcbc; box-shadow: none; }
+.dh-zelle.start { background: radial-gradient(circle, #f3d36b 0, #9aa59a 70%); }
+.dh-zelle.wach { background: #c46a4a; }
+.dh-modus { display: flex; align-items: center; gap: 6px; }
+.dh-modus svg { width: 22px; height: 22px; }
+
+/* Zauberwörter */
+.wz-liste { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 10px; max-width: 470px; font-size: .9rem; font-weight: 600; letter-spacing: .04em; }
+.wz-wort { color: #efe4cc; }
+.wz-wort.fertig { text-decoration: line-through; text-decoration-color: var(--f); text-decoration-thickness: 3px; opacity: .55; }
+.wz-rahmen { position: relative; width: min(100%, calc(100dvh - 300px), 470px); aspect-ratio: 1; touch-action: none; }
+.wz-tafel { display: grid; width: 100%; height: 100%; background: #efe4cc; border: 3px solid var(--tinte); border-radius: 8px; touch-action: none; user-select: none; -webkit-user-select: none; }
+.wz-zelle { display: flex; align-items: center; justify-content: center; font-family: Georgia, serif; font-weight: 700; font-size: calc(min(100vw, calc(100dvh - 300px), 470px) / var(--n) * .55); color: var(--tinte); position: relative; z-index: 2; pointer-events: none; }
+.wz-zelle.wahl { color: #fff; text-shadow: 0 1px 0 var(--tinte); }
+.wz-zelle.tipp { animation: wz-tipp 1s ease-in-out 3; }
+@keyframes wz-tipp { 50% { color: #b8443a; transform: scale(1.35); } }
+.wz-linien { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 1; }
+.wz-linien line { stroke-width: .72; stroke-linecap: round; }
+.wz-fund { opacity: .45; }
+.wz-aktiv { stroke: #b58a1e; opacity: .75; }
+.wz-lupe { margin-top: 2px; }
+
+/* Erinnerungsspiegel */
+.em-saal { display: grid; gap: 6px; width: min(100%, 470px); max-height: calc(100dvh - 210px); }
+.em-karte { min-width: 0; min-height: 0; padding: 0; border: none; background: none; aspect-ratio: 3 / 4; perspective: 600px; max-height: calc((100dvh - 230px) / 6); justify-self: center; width: 100%; }
+.em-innen { position: relative; display: block; width: 100%; height: 100%; transition: transform .32s cubic-bezier(.3,1.3,.5,1); transform-style: preserve-3d; }
+.em-karte.auf .em-innen, .em-karte.weg .em-innen { transform: rotateY(180deg); }
+.em-rueck, .em-bild { position: absolute; inset: 0; border: 2px solid var(--tinte); border-radius: 7px; backface-visibility: hidden; -webkit-backface-visibility: hidden; display: flex; align-items: center; justify-content: center; }
+.em-rueck { background: radial-gradient(ellipse at 40% 35%, #dfe8ee 0 18%, #8fa6b8 45%, #4a5e72 100%); box-shadow: inset 0 0 0 3px #b58a1e; }
+.em-bild { background: #f3ead3; transform: rotateY(180deg); padding: 10%; }
+.em-bild svg { width: 100%; height: 100%; }
+.em-karte.nacht .em-bild { background: #2f3f5a; }
+.em-karte.weg .em-bild { box-shadow: 0 0 10px 2px #f3d36b; opacity: .8; }
+.em-karte.wandert .em-rueck { box-shadow: inset 0 0 0 3px #f3d36b, 0 0 12px #f3d36b; }
+@media (prefers-reduced-motion: reduce) { .em-innen { transition: none; } }
+/* Tagesrätsel */
+.zv-tages { display: flex; align-items: center; gap: 10px; width: 100%; text-align: left; margin: 10px 0 0; border: 3px double var(--gold); background: var(--gold-flaeche); }
+.zv-tages-text { flex: 1; display: flex; flex-direction: column; }
+.zv-tages-lohn { font-size: .8rem; color: var(--schrift-hell); }
+.zv-tages.geloest { border-style: solid; opacity: .8; }

@@ -18,6 +18,7 @@
     ['Gans', `<path d="M30 10c4 0 6 3 5 6l-3 2c-2 4-1 8 3 11 3 3 2 9-6 10H14c-5 0-7-4-4-7 4-3 12-1 14-6 2-4 0-8 1-12 1-3 3-4 5-4Z" fill="#f3ead3" ${T}/><path d="M35 15l5 1-5 2" fill="#e07a2f" ${T}/><circle cx="31" cy="13" r="1.3" fill="#2a2118"/>`],
     ['Spindel', `<path d="M24 5v38" fill="none" stroke="#8a6a4a" stroke-width="3"/><path d="M24 12c-6 3-6 20 0 24 6-4 6-21 0-24Z" fill="#e8dcc0" ${T}/><path d="M18 18h12M17 24h14M18 30h12" fill="none" stroke="#b8443a" stroke-width="1.5"/><circle cx="24" cy="40" r="3" fill="#8a6a4a" ${T}/>`]
   ];
+  window.WS_DINGE = SYM; // auch für den Erinnerungsspiegel
   const bild = i => `<svg viewBox="0 0 48 48" aria-hidden="true">${SYM[i][1]}</svg>`;
   const deckt = (a, b) => b.l > a.l && Math.abs(a.x - b.x) < 2 && Math.abs(a.y - b.y) < 2;
 

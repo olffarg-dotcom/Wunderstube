@@ -49,6 +49,7 @@ print(len(lessing),len(gellert),len(grimm),len(mm),[m['titel'] for m in mm])
 k=lambda e:len(e['text'])
 lessing.sort(key=k); grimm.sort(key=k); gellert.sort(key=k)
 n_l=80-len(mm)-len(grimm)-len(gellert)
+lessing_rest=lessing[n_l:]
 lessing=lessing[:n_l]
 pools=[lessing,grimm,lessing,gellert]
 rest=[];i=0
@@ -58,7 +59,23 @@ while any(pools):
     i+=1
 alle=rest[:40]+mm+rest[40:]
 assert len(alle)==80,len(alle)
-js='/* Fabelbuch der Wunderstube: 80 gemeinfreie Texte im Originalwortlaut.\n   Erzeugt mit tools/wunderstube/fabeln/bau.py – nicht von Hand bearbeiten.\n   Eingriffe: Zeilenumbrüche der Vorlagen zusammengeführt, „--“ als Gedankenstrich, Kopfzeilen und\n   Bildhinweise entfernt, offensichtliche Satzfehler der Vorlagen berichtigt (siehe bau.py). */\nwindow.WUNDERSTUBE_FABELN = '+json.dumps(alle,ensure_ascii=False,indent=1)+';\n'
+# Seiten 81–120 (für die Spiele 9–12). Reihenfolge der Seiten 1–80 bleibt unverändert.
+gw2=['Die Guttat','Der gütige Besuch','Der junge Prinz','Der Tod der Fliege und der Mücke','Der Knabe','Der Bettler','Der Wuchrer','Der junge Gelehrte','Die Ente','Der Lügner','Der Affe','Die Spinne','Der Reisende','Der gute Rat','Der Maler']
+gellert2=[{'titel':t,'autor':'Christian Fürchtegott Gellert','quelle':'Fabeln und Erzählungen, 1746–48 · Text: Projekt Gutenberg Nr. 9335','text':vers(G[t]['text'])} for t in gw2]
+grimm2=[]
+for o in json.load(open(gr+'grimm_neu.json',encoding='utf-8')):
+    if o['titel'] in ('Die Rübe',): continue
+    grimm2.append({'titel':o['titel'],'autor':'Brüder Grimm','quelle':f"Kinder- und Haus-Märchen, {o['band']}, 7. Aufl. 1857, S. {o['seiten']} · Text: Wikisource",'text':o['text']})
+hey=[{'titel':o['titel'],'autor':'Wilhelm Hey','quelle':f"Fünfzig Fabeln für Kinder (1833), Ausgabe Braunschweig 1920, S. {o['seite']} · Text: Wikisource",'text':o['text']} for o in json.load(open(pg+'hey.json',encoding='utf-8'))]
+for l in (lessing_rest,gellert2,grimm2,hey): l.sort(key=k)
+pools=[hey,lessing_rest,grimm2,gellert2]; extra=[]; i=0
+while any(pools):
+    p=pools[i%4]
+    if p: extra.append(p.pop(0))
+    i+=1
+alle+=extra
+assert len(alle)==120,len(alle)
+js='/* Fabelbuch der Wunderstube: 120 gemeinfreie Texte im Originalwortlaut.\n   Erzeugt mit tools/wunderstube/fabeln/bau.py – nicht von Hand bearbeiten.\n   Eingriffe: Zeilenumbrüche der Vorlagen zusammengeführt, „--“ als Gedankenstrich, Kopfzeilen und\n   Bildhinweise entfernt, offensichtliche Satzfehler der Vorlagen berichtigt (siehe bau.py). */\nwindow.WUNDERSTUBE_FABELN = '+json.dumps(alle,ensure_ascii=False,indent=1)+';\n'
 open(sys.argv[1] if len(sys.argv)>1 else os.path.join(os.path.dirname(os.path.abspath(__file__)),'../../../js/zeitvertreib/daten/fabeln.js'),'w',encoding='utf-8').write(js)
 from collections import Counter
 print(Counter(e['autor'] for e in alle), max(map(k,alle)))

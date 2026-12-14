@@ -355,3 +355,58 @@ a.link { color: var(--gold); }
 .hoerbuch.kapitelkarte .hb-text { text-align: center; }
 .anleitung { margin: 4px 0 6px; padding-left: 22px; font-size: .9rem; line-height: 1.4; }
 .anleitung li { margin: 3px 0; }
+
+/* Weniger Bewegung */
+html[data-bewegung="wenig"] *, html[data-bewegung="wenig"] *::before, html[data-bewegung="wenig"] *::after { animation-duration: 0s !important; animation-iteration-count: 1 !important; transition-duration: 0s !important; scroll-behavior: auto !important; }
+/* Einführung, Rückmeldung */
+.einfuehrung .punkte { text-align: center; color: var(--gold); letter-spacing: 3px; }
+.einfuehrung p { line-height: 1.45; }
+.erkl-zeile { display: flex; gap: 10px; align-items: flex-start; line-height: 1.35; font-size: .95rem; }
+.erkl-sym { flex: 0 0 28px; font-size: 1.3rem; text-align: center; }
+.erkl-sym svg { width: 26px; height: 26px; }
+.rueckmelde-knopf { width: 100%; margin-top: 10px; font-size: .9rem; border-style: dashed; }
+.karte-knopf { font-size: .95rem !important; }
+/* Kabinett */
+.reiterleiste { display: grid; grid-template-columns: repeat(4, 1fr); gap: 4px; margin: 6px 0 12px; }
+.reiter { padding: 4px 2px; font-size: .85rem; min-width: 0; }
+.reiter.aktiv { background: var(--haupt-bg); color: var(--haupt-fg); }
+.leser-karte { display: flex; gap: 12px; align-items: center; padding: 12px; border: 3px double var(--rand); border-radius: 8px; background: var(--flaeche2); margin-bottom: 8px; }
+.leser-bild { flex: 0 0 64px; height: 64px; border-radius: 50%; border: 2px solid var(--gold); display: flex; align-items: center; justify-content: center; font-size: 2rem; background: var(--flaeche); }
+.leser-text { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 4px; }
+.name-feld { font: inherit; font-weight: bold; font-size: 1.1rem; padding: 4px 6px; border: 1px solid var(--rand-hell); border-radius: 4px; background: var(--flaeche); color: var(--schrift); width: 100%; }
+.leser-karte .rang { font-variant: small-caps; letter-spacing: 1px; }
+.leser-karte .balken div, .duell-leiste .balken div { height: 100%; background: var(--gold); }
+.eig { border-top: 1px solid var(--rand-hell); padding: 8px 0; display: flex; flex-direction: column; gap: 4px; }
+.eig-kopf { display: flex; justify-content: space-between; align-items: center; }
+.eig-stufe { color: var(--gold); letter-spacing: 2px; }
+.eig button { align-self: flex-start; font-size: .9rem; padding: 4px 12px; }
+.sammel-liste { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin-bottom: 12px; }
+.sammel { display: flex; flex-direction: column; gap: 2px; padding: 8px; border: 1px solid var(--rand); border-radius: 6px; background: var(--flaeche); text-align: left; font-size: .9rem; min-height: 0; }
+.sammel.zu { opacity: .5; border-style: dashed; }
+.sammel.an { outline: 3px solid var(--gold); }
+.kabinett h2 { font-size: 1.05rem; margin: 10px 0 6px; }
+.logbuch-eintrag { border-bottom: 1px solid var(--rand-hell); padding: 6px 0; }
+.logbuch-eintrag summary { cursor: pointer; min-height: 36px; display: flex; align-items: center; gap: 4px; }
+.logbuch-eintrag p { white-space: pre-line; line-height: 1.4; margin: 4px 0 6px; }
+.stat { display: flex; justify-content: space-between; padding: 8px 0; border-bottom: 1px solid var(--rand-hell); }
+/* Weltkarte */
+.wk-rolle { overflow-x: auto; overflow-y: hidden; border: 3px double var(--rand); border-radius: 6px; -webkit-overflow-scrolling: touch; }
+.weltkarte { display: block; height: min(46vh, 380px); width: auto; aspect-ratio: 360 / 164; }
+.wk-meer { fill: #cfc2a0; }
+.wk-netz line { stroke: rgba(90, 74, 56, .22); stroke-width: .25; }
+.wk-land { fill: #ead9b4; stroke: #6f5c40; stroke-width: .35; stroke-linejoin: round; }
+.wk-weg { fill: none; stroke: #6f5c40; stroke-width: .6; stroke-dasharray: 1.2 1.6; opacity: .6; stroke-linecap: round; stroke-linejoin: round; }
+.wk-weg.gefahren { stroke: #8c2f24; stroke-dasharray: none; opacity: .9; stroke-width: .9; }
+.wk-station circle { fill: #efe4cc; stroke: #6f5c40; stroke-width: .6; }
+.wk-station.begonnen circle { fill: #f3e2a9; stroke: #b08a2e; }
+.wk-station.fertig circle { fill: #b08a2e; stroke: #5a4a38; }
+.wk-station.aktuell circle { stroke: #8c2f24; stroke-width: 1.1; }
+.wk-station text { font-size: 4.2px; text-anchor: middle; font-family: Georgia, serif; font-weight: bold; fill: #2a2118; pointer-events: none; }
+.wk-station { cursor: pointer; }
+.wk-info { display: flex; flex-direction: column; gap: 4px; margin: 10px 0; }
+.wk-info button { margin-top: 4px; }
+:root[data-thema="dunkel"] .wk-meer { fill: #1d2a33; }
+:root[data-thema="dunkel"] .wk-land { fill: #4a4030; stroke: #b5a68a; }
+:root[data-thema="dunkel"] .wk-netz line { stroke: rgba(234, 223, 200, .12); }
+:root[data-thema="dunkel"] .wk-weg { stroke: #b5a68a; }
+:root[data-thema="dunkel"] .wk-weg.gefahren { stroke: #e08a7e; }

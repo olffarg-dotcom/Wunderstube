@@ -11,9 +11,12 @@ Stand: 13.12.2026
 - `js/sync.js` – Spielstand als Datei sichern/laden; Google-Synchronisation (siehe unten).
 - `sw.js` – Offline-Spielen (Netz zuerst, sonst letzte geladene Fassung). `datenschutz.html` – Datenschutzerklärung (Kontakt noch eintragen).
 - Hell/Dunkel: Farben über CSS-Variablen in `css/spiel.css` (`--flaeche`, `--schrift`, `--rand` …), dunkle Werte unter `:root[data-thema="dunkel"]`. Spielbretter der Wunderstube behalten ihre Farben.
+- `js/kabinett.js` – Kabinett: Leser (Name, Rang nach EP †), 6 Eigenschaften (Perlen-Training, Stufen 0–3 †; Wirkung in `kern.js` und den Mechaniken über `ctx.boni`), Sammlung (Gegenstände, Titel), Logbuch, Zahlen.
+- `js/weltkarte.js` + `js/weltkarte-daten.js` – Fahrt der Nautilus, 14 Stationen (Positionen nach Buchangaben, gerundet). Länder aus Natural Earth 110m (gemeinfrei), neu erzeugen: `python3 tools/weltkarte/bau.py ne_110m_land.geojson`.
+- Einführung beim ersten Start (`menue.js`) und beim ersten Rätsel (`kern.js`); Rückmeldung per E-Mail an wohlzeit.app@gmail.com mit Gerätedaten; Tagesrätsel in `sammlung.js`; „Alle Bilder offline laden“ und „Weniger Bewegung“ in den Einstellungen.
 - `js/kern.js` – Kapitelübersicht (aufklappbar), Szene, Level-Rahmen (Fassungspunkte, Sterne, Tipps, Ruhige Fahrt, Vorlesen), Speicherstand im Browser.
 - `js/mech/` – Mechaniken: `sortieren.js` (A Strömung, A mit Weichen, C Leiste), `brett.js` (B Indizienbrett, Wahl ohne Wertung), `ueberzeugen.js`, `kurs.js`, `beobachten.js` (A Abfolge, B Blitzbild, C Suchbild), Bahnenplan in `sortieren.js` (K2 L1), `zahlenrad.js`.
-- `js/zeitvertreib/` – **Wunderstube** (Spielesammlung neben der Geschichte, Konzept: `claude/minispiele-v0.1.md`): `sammlung.js` (Menü, Levelpfad mit 10er-Blöcken, Meisterstück, Belohnung, Fabelbuch), je Spiel eine Datei (`traenke`, `edelsteine`, `goldschmied`, `burghof`, `brunnen`, `truhe`, `schatzkammer`, `spiegel`; Bonus `laderaum` ohne Level), Spiellogik für Erzeuger in `*-kern.js`. Feste Level in `js/zeitvertreib/daten/*.js`, Fabeltexte in `daten/fabeln.js` (nur gemeinfreier Originalwortlaut). Stil in `css/zeitvertreib.css`. Alle Spiele sind Eigenentwürfe ohne Buchgrundlage †.
+- `js/zeitvertreib/` – **Wunderstube** (Spielesammlung neben der Geschichte, Konzept: `claude/minispiele-v0.1.md`): `sammlung.js` (Menü, Levelpfad mit 10er-Blöcken, Meisterstück, Belohnung, Fabelbuch), je Spiel eine Datei (`traenke`, `edelsteine`, `goldschmied`, `burghof`, `brunnen`, `truhe`, `schatzkammer`, `spiegel`, `runen`, `drachen`, `woerter`, `erinnerung`; Bonus `laderaum` ohne Level), Spiellogik für Erzeuger in `*-kern.js`. Feste Level in `js/zeitvertreib/daten/*.js`, Fabeltexte in `daten/fabeln.js` (nur gemeinfreier Originalwortlaut). Stil in `css/zeitvertreib.css`. Alle Spiele sind Eigenentwürfe ohne Buchgrundlage †.
 - `tools/wunderstube/*.mjs` – Level-Erzeuger mit Löser bzw. Test-Bot (je 100 Level, Bericht `bericht-*.txt`). Neu erzeugen: `node tools/wunderstube/<spiel>.mjs`.
 - **Reisepunkte** (in `kern.js`, Werte †): max. 10, +1 je 30 Min.; erster Start eines Story-Levels kostet 1, Wiederholen frei. Wunderstube: 1–2 Sterne = +1, 3 Sterne = +2 Reisepunkte (höchstens 10 am Tag), Perlen = Sterne; Meisterstück doppelt.
 - `tools/erzeugen/` – Python-Skripte, die Szene/Auflösung/Logbuch aus den Drehbüchern übernehmen.
@@ -21,7 +24,7 @@ Stand: 13.12.2026
 - `bilder/kapXX/` – Szenenbilder als WebP (aus den Originalen in `..\Bilder` verkleinert).
 
 ## Stand
-Spielbar: Kapitel 1 und 2 komplett (je 7 Level). Wunderstube mit 8 Spielen × 100 Level, Bonusspiel Laderaum, Reisepunkte. Neu: Startseite, Einstellungen, Töne, Musik, Hell/Dunkel, Offline, Spielstand sichern. Es fehlen: Weltkarte, Avatar.
+Spielbar: Kapitel 1 und 2 komplett (je 7 Level). Wunderstube mit 12 Spielen × 100 Level, Bonusspiel Laderaum, Reisepunkte. Neu: Startseite, Einstellungen, Töne, Musik, Hell/Dunkel, Offline, Spielstand sichern. Es fehlen: Weltkarte, Avatar.
 
 ## Bilder
 - Szenenbild: `bilder/kapKK/kKK_NN_name.webp`. Lösungsbild (Auflösung nach dem Rätsel): `bilder/kapKK/kKK_NNb_name.webp` – der Generator (`tools/erzeugen/k01.py`, `k02.py`) findet es automatisch; fehlt es, bleibt das Szenenbild.
