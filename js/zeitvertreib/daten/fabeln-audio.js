@@ -2,602 +2,602 @@
 window.WUNDERSTUBE_FABEL_AUDIO = {
 "Das Roß und der Stier": {
 "datei": "audio/fabeln/das-ross-und-der-stier.mp3",
-"hash": "282259191f5e",
-"sek": 25.3
+"hash": "f883845ed222",
+"sek": 21.1
 },
 "Der goldene Schlüssel": {
 "datei": "audio/fabeln/der-goldene-schlussel.mp3",
-"hash": "662b0a6cb032",
-"sek": 71.5
+"hash": "8c12a2a63eae",
+"sek": 61.7
 },
 "Die Nachtigall und die Lerche": {
 "datei": "audio/fabeln/die-nachtigall-und-die-lerche.mp3",
-"hash": "163a6952aedd",
-"sek": 23.6
+"hash": "b6939a2833c7",
+"sek": 19.7
 },
 "Der Affe und der Fuchs": {
 "datei": "audio/fabeln/der-affe-und-der-fuchs.mp3",
-"hash": "460574ec3626",
-"sek": 26.6
+"hash": "50a34dffd66a",
+"sek": 23.1
 },
 "Die Schlickerlinge": {
 "datei": "audio/fabeln/die-schlickerlinge.mp3",
-"hash": "24d853a94627",
-"sek": 73.4
+"hash": "536e7eff503e",
+"sek": 62.4
 },
 "Der Fuchs": {
 "datei": "audio/fabeln/der-fuchs.mp3",
-"hash": "92fc21aa1523",
-"sek": 25.7
+"hash": "d5194d8c7044",
+"sek": 21.9
 },
 "Das Heupferd, oder der Grashüpfer": {
 "datei": "audio/fabeln/das-heupferd-oder-der-grashupfer.mp3",
-"hash": "81433f04d0ad",
-"sek": 51.5
+"hash": "90f283803082",
+"sek": 41.8
 },
 "Die Sperlinge": {
 "datei": "audio/fabeln/die-sperlinge.mp3",
-"hash": "38bda43d1c75",
-"sek": 27.9
+"hash": "fdc665841847",
+"sek": 24.0
 },
 "Der Rabe": {
 "datei": "audio/fabeln/der-rabe.mp3",
-"hash": "900a8b205ea4",
-"sek": 33.5
+"hash": "99eb9bdac5f9",
+"sek": 26.1
 },
 "Das Pferd und der Esel": {
 "datei": "audio/fabeln/das-pferd-und-der-esel.mp3",
-"hash": "1e4202f62d10",
-"sek": 41.0
+"hash": "b17613391e80",
+"sek": 34.2
 },
 "Der Esel mit dem Löwen": {
 "datei": "audio/fabeln/der-esel-mit-dem-lowen.mp3",
-"hash": "88bce5ee9c97",
-"sek": 32.5
+"hash": "fe5aaee4618c",
+"sek": 26.1
 },
 "Die drei Faulen": {
 "datei": "audio/fabeln/die-drei-faulen.mp3",
-"hash": "c1326b67db83",
-"sek": 89.1
+"hash": "83a3e0af5734",
+"sek": 68.2
 },
 "Die Eiche": {
 "datei": "audio/fabeln/die-eiche.mp3",
-"hash": "7c4d1f6fde04",
-"sek": 28.9
+"hash": "948b89b68a99",
+"sek": 27.9
 },
 "Der Sperling und der Strauß": {
 "datei": "audio/fabeln/der-sperling-und-der-strauss.mp3",
-"hash": "3d1cd2744b25",
-"sek": 31.0
+"hash": "01bed2ed4806",
+"sek": 28.2
 },
 "Der süße Brei": {
 "datei": "audio/fabeln/der-susse-brei.mp3",
-"hash": "06faa66d12e4",
-"sek": 92.7
+"hash": "42d6900aca85",
+"sek": 78.7
 },
 "Das Land der Hinkenden": {
 "datei": "audio/fabeln/das-land-der-hinkenden.mp3",
-"hash": "31459e64f89f",
-"sek": 73.7
+"hash": "efc75c98c448",
+"sek": 66.0
 },
 "Der Kuckuck": {
 "datei": "audio/fabeln/der-kuckuck.mp3",
-"hash": "3f8aa57846e9",
-"sek": 55.2
+"hash": "27050c718b4c",
+"sek": 46.3
 },
 "Der Löwe mit dem Esel": {
 "datei": "audio/fabeln/der-lowe-mit-dem-esel.mp3",
-"hash": "779ecd0de219",
-"sek": 36.3
+"hash": "d529041ac516",
+"sek": 28.5
 },
 "Der Hamster und die Ameise": {
 "datei": "audio/fabeln/der-hamster-und-die-ameise.mp3",
-"hash": "af328abd9391",
-"sek": 32.3
+"hash": "2eccf2ac7c7b",
+"sek": 28.6
 },
 "Das Pferd und die Bremse": {
 "datei": "audio/fabeln/das-pferd-und-die-bremse.mp3",
-"hash": "1d2315136903",
-"sek": 78.2
+"hash": "783a6f85f1ba",
+"sek": 68.2
 },
 "Die Kornähre": {
 "datei": "audio/fabeln/die-kornahre.mp3",
-"hash": "d581ec58116d",
-"sek": 93.6
+"hash": "08e3a3c72a0c",
+"sek": 71.9
 },
 "Das Kutschpferd": {
 "datei": "audio/fabeln/das-kutschpferd.mp3",
-"hash": "b4603c9a7305",
-"sek": 75.6
+"hash": "039e60a48297",
+"sek": 68.2
 },
 "Der Hirsch und der Fuchs": {
 "datei": "audio/fabeln/der-hirsch-und-der-fuchs.mp3",
-"hash": "582cb120b5fa",
-"sek": 35.2
+"hash": "a66b6dc4e474",
+"sek": 32.9
 },
 "Rohrdommel und Wiedehopf": {
 "datei": "audio/fabeln/rohrdommel-und-wiedehopf.mp3",
-"hash": "bd50292a1206",
-"sek": 100.4
+"hash": "ca769f919f85",
+"sek": 70.6
 },
 "Der Phönix": {
 "datei": "audio/fabeln/der-phonix.mp3",
-"hash": "7eec62897f14",
-"sek": 33.5
+"hash": "dbef27f6bfff",
+"sek": 30.8
 },
 "Der alte Großvater und der Enkel": {
 "datei": "audio/fabeln/der-alte-grossvater-und-der-enkel.mp3",
-"hash": "2a596321019a",
-"sek": 91.2
+"hash": "8e7bc747971e",
+"sek": 83.6
 },
 "Die Eule und der Schatzgräber": {
 "datei": "audio/fabeln/die-eule-und-der-schatzgraber.mp3",
-"hash": "46a7422df1b6",
-"sek": 36.2
+"hash": "adf9b232ab87",
+"sek": 32.7
 },
 "Der Hirsch": {
 "datei": "audio/fabeln/der-hirsch.mp3",
-"hash": "a16b6368d4d1",
-"sek": 36.0
+"hash": "754d660d7341",
+"sek": 33.1
 },
 "Der Blinde und der Lahme": {
 "datei": "audio/fabeln/der-blinde-und-der-lahme.mp3",
-"hash": "2443fedf5325",
-"sek": 76.4
+"hash": "f7a7f0e4e7c7",
+"sek": 74.9
 },
 "Minerva": {
 "datei": "audio/fabeln/minerva.mp3",
-"hash": "cba515d73ea9",
-"sek": 39.0
+"hash": "58411b07451f",
+"sek": 37.9
 },
 "Die Wasserschlange": {
 "datei": "audio/fabeln/die-wasserschlange.mp3",
-"hash": "d91d41208a95",
-"sek": 43.0
+"hash": "b20086521b08",
+"sek": 32.3
 },
 "Die Scholle": {
 "datei": "audio/fabeln/die-scholle.mp3",
-"hash": "c328abba7b1b",
-"sek": 89.9
+"hash": "be36feffd2fd",
+"sek": 76.2
 },
 "Der Nagel": {
 "datei": "audio/fabeln/der-nagel.mp3",
-"hash": "f2bd888ed44e",
-"sek": 95.6
+"hash": "6d205f13a390",
+"sek": 78.6
 },
 "Merops": {
 "datei": "audio/fabeln/merops.mp3",
-"hash": "ba383876d8e7",
-"sek": 43.5
+"hash": "e6001555e095",
+"sek": 34.5
 },
 "Der junge und der alte Hirsch": {
 "datei": "audio/fabeln/der-junge-und-der-alte-hirsch.mp3",
-"hash": "b83bed930fcc",
-"sek": 46.5
+"hash": "61a2f2f4344a",
+"sek": 37.4
 },
 "Die Nachtigall und der Kuckuck": {
 "datei": "audio/fabeln/die-nachtigall-und-der-kuckuck.mp3",
-"hash": "b8a5b8645965",
-"sek": 91.0
+"hash": "1429bb319c7f",
+"sek": 75.4
 },
 "Der Tanzbär": {
 "datei": "audio/fabeln/der-tanzbar.mp3",
-"hash": "90524630a681",
-"sek": 94.7
+"hash": "1a382ba3c59a",
+"sek": 78.3
 },
 "Max und Moritz – Dritter Streich": {
 "datei": "audio/fabeln/max-und-moritz-dritter-streich.mp3",
-"hash": "10803921a019",
-"sek": 157.0
+"hash": "17263cdf2d06",
+"sek": 138.4
 },
 "Max und Moritz – Sechster Streich": {
 "datei": "audio/fabeln/max-und-moritz-sechster-streich.mp3",
-"hash": "065251fb3480",
-"sek": 95.0
+"hash": "5a8bc8489bcd",
+"sek": 93.8
 },
 "Die junge Ente": {
 "datei": "audio/fabeln/die-junge-ente.mp3",
-"hash": "1e3643e726c2",
-"sek": 84.0
+"hash": "22e67ab67f36",
+"sek": 75.7
 },
 "Die Eiche und das Schwein": {
 "datei": "audio/fabeln/die-eiche-und-das-schwein.mp3",
-"hash": "18d37e1f17cf",
-"sek": 37.5
+"hash": "9fb5ad26b8c8",
+"sek": 35.6
 },
 "Das Hirtenbüblein": {
 "datei": "audio/fabeln/das-hirtenbublein.mp3",
-"hash": "9a9d694b7da4",
-"sek": 120.3
+"hash": "fec4effc6114",
+"sek": 109.2
 },
 "Der Esel und das Jagdpferd": {
 "datei": "audio/fabeln/der-esel-und-das-jagdpferd.mp3",
-"hash": "ad36986b1c61",
-"sek": 38.4
+"hash": "0d10e4338668",
+"sek": 36.9
 },
 "Das Kartenhaus": {
 "datei": "audio/fabeln/das-kartenhaus.mp3",
-"hash": "d90ee07953f6",
-"sek": 91.2
+"hash": "a921883eff07",
+"sek": 81.8
 },
 "Der Strauß": {
 "datei": "audio/fabeln/der-strauss.mp3",
-"hash": "e4882b81997a",
-"sek": 39.7
+"hash": "d3e782de72e1",
+"sek": 39.0
 },
 "Die Lebenszeit": {
 "datei": "audio/fabeln/die-lebenszeit.mp3",
-"hash": "7e813a7efe06",
-"sek": 196.9
+"hash": "23c7a8d8e01f",
+"sek": 179.4
 },
 "Der Wolf und der Schäfer": {
 "datei": "audio/fabeln/der-wolf-und-der-schafer.mp3",
-"hash": "51d3fed853a1",
-"sek": 41.9
+"hash": "2787fc78d645",
+"sek": 38.6
 },
 "Die Pfauen und die Krähe": {
 "datei": "audio/fabeln/die-pfauen-und-die-krahe.mp3",
-"hash": "042139b51fc4",
-"sek": 42.2
+"hash": "3fcc81d111e3",
+"sek": 36.0
 },
 "Der Mond": {
 "datei": "audio/fabeln/der-mond.mp3",
-"hash": "de9f1cb44f13",
-"sek": 246.5
+"hash": "914145e72fd8",
+"sek": 236.9
 },
 "Die eherne Bildsäule": {
 "datei": "audio/fabeln/die-eherne-bildsaule.mp3",
-"hash": "5db8ed19faf6",
-"sek": 39.4
+"hash": "4b773faa8c61",
+"sek": 38.7
 },
 "Der Löwe und der Hase": {
 "datei": "audio/fabeln/der-lowe-und-der-hase.mp3",
-"hash": "9f83c33f1498",
-"sek": 46.4
+"hash": "980d226a43b0",
+"sek": 43.5
 },
 "Die Eule": {
 "datei": "audio/fabeln/die-eule.mp3",
-"hash": "85d31509d049",
-"sek": 273.6
+"hash": "6e63de14380f",
+"sek": 269.2
 },
 "Die junge Schwalbe": {
 "datei": "audio/fabeln/die-junge-schwalbe.mp3",
-"hash": "bd369e24d0b1",
-"sek": 45.0
+"hash": "463562c04b1b",
+"sek": 40.0
 },
 "Die Gans": {
 "datei": "audio/fabeln/die-gans.mp3",
-"hash": "aef3f9cf9194",
-"sek": 42.4
+"hash": "901a27da5120",
+"sek": 42.3
 },
 "Der Zaunkönig und der Bär": {
 "datei": "audio/fabeln/der-zaunkonig-und-der-bar.mp3",
-"hash": "143059df68e4",
-"sek": 301.8
+"hash": "c885b84b60ca",
+"sek": 294.6
 },
 "Der Pelikan": {
 "datei": "audio/fabeln/der-pelikan.mp3",
-"hash": "993bcce35cab",
-"sek": 48.6
+"hash": "4547373cfe8c",
+"sek": 46.0
 },
 "Die Traube": {
 "datei": "audio/fabeln/die-traube.mp3",
-"hash": "7847c6ce0f5d",
-"sek": 45.8
+"hash": "4c64f0ad9f41",
+"sek": 42.8
 },
 "Die Geschenke des kleinen Volkes": {
 "datei": "audio/fabeln/die-geschenke-des-kleinen-volkes.mp3",
-"hash": "617496603efa",
-"sek": 297.1
+"hash": "6fda9136494a",
+"sek": 285.8
 },
 "Der Besitzer des Bogens": {
 "datei": "audio/fabeln/der-besitzer-des-bogens.mp3",
-"hash": "b12a4b35ce3a",
-"sek": 49.1
+"hash": "b6c4ba678949",
+"sek": 47.6
 },
 "Die Schwalbe": {
 "datei": "audio/fabeln/die-schwalbe.mp3",
-"hash": "e48da40861dc",
-"sek": 43.4
+"hash": "9660a6a2f47f",
+"sek": 45.9
 },
 "Der faule Heinz": {
 "datei": "audio/fabeln/der-faule-heinz.mp3",
-"hash": "0fff0c1d9353",
-"sek": 330.9
+"hash": "58399943dc65",
+"sek": 285.8
 },
 "Das Geschenk der Feien": {
 "datei": "audio/fabeln/das-geschenk-der-feien.mp3",
-"hash": "be88cb32d4d9",
-"sek": 57.8
+"hash": "0a83e88a17bd",
+"sek": 54.9
 },
 "Der Wolf auf dem Todbette": {
 "datei": "audio/fabeln/der-wolf-auf-dem-todbette.mp3",
-"hash": "a595b180d914",
-"sek": 57.8
+"hash": "a40b146d5b51",
+"sek": 61.1
 },
 "Die Krystallkugel": {
 "datei": "audio/fabeln/die-krystallkugel.mp3",
-"hash": "9179a787e81c",
-"sek": 340.8
+"hash": "8c7be50d51fd",
+"sek": 314.8
 },
 "Der Zaunkönig": {
 "datei": "audio/fabeln/der-zaunkonig.mp3",
-"hash": "2ea675e289ef",
-"sek": 381.7
+"hash": "a044ed16fbab",
+"sek": 351.3
 },
 "Die Wichtelmänner": {
 "datei": "audio/fabeln/die-wichtelmanner.mp3",
-"hash": "c2bc366c7de3",
-"sek": 374.2
+"hash": "e762f21f7f32",
+"sek": 354.3
 },
 "Die Bremer Stadtmusikanten": {
 "datei": "audio/fabeln/die-bremer-stadtmusikanten.mp3",
-"hash": "58016ede38c3",
-"sek": 418.1
+"hash": "cd324137081e",
+"sek": 373.3
 },
 "Schneemann": {
 "datei": "audio/fabeln/schneemann.mp3",
-"hash": "f1c54d150049",
-"sek": 30.2
+"hash": "6d06ef85d2b1",
+"sek": 31.7
 },
 "Der Rabe und der Fuchs": {
 "datei": "audio/fabeln/der-rabe-und-der-fuchs.mp3",
-"hash": "e20541e50bc6",
-"sek": 72.8
+"hash": "22f629711710",
+"sek": 71.1
 },
 "Die alte Bettelfrau": {
 "datei": "audio/fabeln/die-alte-bettelfrau.mp3",
-"hash": "192371eb5902",
-"sek": 52.8
+"hash": "d257faa7ce45",
+"sek": 45.4
 },
 "Die Guttat": {
 "datei": "audio/fabeln/die-guttat.mp3",
-"hash": "edba7e7ab886",
-"sek": 47.5
+"hash": "7a53a7008898",
+"sek": 44.1
 },
 "Rabe": {
 "datei": "audio/fabeln/rabe.mp3",
-"hash": "bb07cb25767b",
-"sek": 28.9
+"hash": "8469c66da11f",
+"sek": 31.6
 },
 "Die Furien": {
 "datei": "audio/fabeln/die-furien.mp3",
-"hash": "398d8c18a0e3",
-"sek": 85.0
+"hash": "9f8ac1423969",
+"sek": 78.3
 },
 "Der Fuchs und die Gänse": {
 "datei": "audio/fabeln/der-fuchs-und-die-ganse.mp3",
-"hash": "0ea213e915fb",
-"sek": 80.5
+"hash": "30a2b01b6005",
+"sek": 70.2
 },
 "Der gütige Besuch": {
 "datei": "audio/fabeln/der-gutige-besuch.mp3",
-"hash": "d6a269ea10ec",
-"sek": 45.6
+"hash": "7769314eae58",
+"sek": 40.2
 },
 "Täubchen": {
 "datei": "audio/fabeln/taubchen.mp3",
-"hash": "0d6a3e59df98",
-"sek": 28.1
+"hash": "2ebf418eb3c6",
+"sek": 35.4
 },
 "Die Erscheinung": {
 "datei": "audio/fabeln/die-erscheinung.mp3",
-"hash": "22a2303392c3",
-"sek": 88.2
+"hash": "26395659c9a2",
+"sek": 83.1
 },
 "Der Hahnenbalken": {
 "datei": "audio/fabeln/der-hahnenbalken.mp3",
-"hash": "e720739d7e0c",
-"sek": 93.0
+"hash": "7733d8169004",
+"sek": 86.8
 },
 "Der junge Prinz": {
 "datei": "audio/fabeln/der-junge-prinz.mp3",
-"hash": "b957218c1606",
-"sek": 49.3
+"hash": "304e82533a7d",
+"sek": 45.3
 },
 "Eichhorn und Wind": {
 "datei": "audio/fabeln/eichhorn-und-wind.mp3",
-"hash": "7b5d007bb8ab",
-"sek": 36.6
+"hash": "bd4ee8539854",
+"sek": 39.8
 },
 "Der Knabe und die Schlange": {
 "datei": "audio/fabeln/der-knabe-und-die-schlange.mp3",
-"hash": "220adb283955",
-"sek": 103.3
+"hash": "8f94e1f2b7e9",
+"sek": 94.4
 },
 "Der Fuchs und die Katze": {
 "datei": "audio/fabeln/der-fuchs-und-die-katze.mp3",
-"hash": "cfe6e7ab6b73",
-"sek": 100.4
+"hash": "415f284f8c6e",
+"sek": 97.0
 },
 "Der Tod der Fliege und der Mücke": {
 "datei": "audio/fabeln/der-tod-der-fliege-und-der-mucke.mp3",
-"hash": "190d5200ddfa",
-"sek": 63.9
+"hash": "ea585d1dcc64",
+"sek": 55.5
 },
 "Hund und Katze": {
 "datei": "audio/fabeln/hund-und-katze.mp3",
-"hash": "1b9626dc46cd",
-"sek": 31.0
+"hash": "c3e21a362757",
+"sek": 31.9
 },
 "Des Herrn und des Teufels Gethier": {
 "datei": "audio/fabeln/des-herrn-und-des-teufels-gethier.mp3",
-"hash": "01576bebe20b",
-"sek": 121.0
+"hash": "b4651ef7bcbd",
+"sek": 117.0
 },
 "Der Knabe": {
 "datei": "audio/fabeln/der-knabe.mp3",
-"hash": "ba3222476b9e",
-"sek": 50.7
+"hash": "ef11c70c2b04",
+"sek": 51.2
 },
 "Pferd und Füllen": {
 "datei": "audio/fabeln/pferd-und-fullen.mp3",
-"hash": "191a1e320b79",
-"sek": 32.6
+"hash": "8194ecccc824",
+"sek": 35.6
 },
 "Der Rangstreit der Tiere": {
 "datei": "audio/fabeln/der-rangstreit-der-tiere.mp3",
-"hash": "fa4f046072c9",
-"sek": 143.3
+"hash": "012728f38246",
+"sek": 132.9
 },
 "Der Fuchs und das Pferd": {
 "datei": "audio/fabeln/der-fuchs-und-das-pferd.mp3",
-"hash": "aaefdfba5498",
-"sek": 152.1
+"hash": "14dcf80806fa",
+"sek": 135.8
 },
 "Der Bettler": {
 "datei": "audio/fabeln/der-bettler.mp3",
-"hash": "054a1981c8f9",
-"sek": 60.6
+"hash": "8ce4317b53a4",
+"sek": 55.0
 },
 "Hirsch": {
 "datei": "audio/fabeln/hirsch.mp3",
-"hash": "1e3a7f9ee49a",
-"sek": 33.1
+"hash": "a12d2ecea3c0",
+"sek": 34.6
 },
 "Jupiter und das Schaf": {
 "datei": "audio/fabeln/jupiter-und-das-schaf.mp3",
-"hash": "7f556979dcf8",
-"sek": 144.5
+"hash": "4e96f5deece4",
+"sek": 136.6
 },
 "Der Herr Gevatter": {
 "datei": "audio/fabeln/der-herr-gevatter.mp3",
-"hash": "35d0cc757608",
-"sek": 197.3
+"hash": "f68c75c4eee8",
+"sek": 188.9
 },
 "Der Wuchrer": {
 "datei": "audio/fabeln/der-wuchrer.mp3",
-"hash": "bb580ac5b5c8",
-"sek": 56.9
+"hash": "0c1a6017b570",
+"sek": 55.4
 },
 "Fuchs und Ente": {
 "datei": "audio/fabeln/fuchs-und-ente.mp3",
-"hash": "22272b36521c",
-"sek": 38.0
+"hash": "36927fa1f0f7",
+"sek": 33.8
 },
 "Der Wolf und der Fuchs": {
 "datei": "audio/fabeln/der-wolf-und-der-fuchs.mp3",
-"hash": "82fdc933aa3c",
-"sek": 230.6
+"hash": "98f2f7982411",
+"sek": 218.8
 },
 "Der junge Gelehrte": {
 "datei": "audio/fabeln/der-junge-gelehrte.mp3",
-"hash": "bbc68bced270",
-"sek": 58.9
+"hash": "61f4176fecdd",
+"sek": 56.4
 },
 "Das Lumpengesindel": {
 "datei": "audio/fabeln/das-lumpengesindel.mp3",
-"hash": "ccefb3243138",
-"sek": 243.9
+"hash": "2a6a5799a36a",
+"sek": 235.3
 },
 "Die Ente": {
 "datei": "audio/fabeln/die-ente.mp3",
-"hash": "21a82ff4bfa8",
-"sek": 70.7
+"hash": "7b7f19dd674d",
+"sek": 64.8
 },
 "Die drei Spinnerinnen": {
 "datei": "audio/fabeln/die-drei-spinnerinnen.mp3",
-"hash": "3361cca92953",
-"sek": 296.3
+"hash": "7513f4d13b37",
+"sek": 272.9
 },
 "Der Lügner": {
 "datei": "audio/fabeln/der-lugner.mp3",
-"hash": "7e6dfb076ec0",
-"sek": 68.1
+"hash": "b3075966785d",
+"sek": 62.7
 },
 "Der Affe": {
 "datei": "audio/fabeln/der-affe.mp3",
-"hash": "a29a95d5e37a",
-"sek": 70.5
+"hash": "d420e2fac652",
+"sek": 64.7
 },
 "Die Spinne": {
 "datei": "audio/fabeln/die-spinne.mp3",
-"hash": "f3763fa1232a",
-"sek": 72.3
+"hash": "ff2dd1be469c",
+"sek": 73.4
 },
 "Der Reisende": {
 "datei": "audio/fabeln/der-reisende.mp3",
-"hash": "b8f174a3fdc6",
-"sek": 78.3
+"hash": "d550f67e069d",
+"sek": 75.3
 },
 "Der gute Rat": {
 "datei": "audio/fabeln/der-gute-rat.mp3",
-"hash": "0caa9984ba6e",
-"sek": 76.8
+"hash": "67f88c070112",
+"sek": 70.2
 },
 "Der Maler": {
 "datei": "audio/fabeln/der-maler.mp3",
-"hash": "db8b46bc8982",
-"sek": 81.8
+"hash": "e3ce18b1078e",
+"sek": 74.2
 },
 "Der Zeisig": {
 "datei": "audio/fabeln/der-zeisig.mp3",
-"hash": "a9a76938daf9",
-"sek": 84.6
+"hash": "4584f2dd8944",
+"sek": 75.8
 },
 "Der kluge Knecht": {
 "datei": "audio/fabeln/der-kluge-knecht.mp3",
-"hash": "fe9c522bcd9e",
-"sek": 88.6
+"hash": "d35ca9e0cd88",
+"sek": 76.8
 },
 "Der Geizige": {
 "datei": "audio/fabeln/der-geizige.mp3",
-"hash": "7b8594c3104a",
-"sek": 35.7
+"hash": "adc4e09415a3",
+"sek": 34.2
 },
 "Max und Moritz – Vorwort": {
 "datei": "audio/fabeln/max-und-moritz-vorwort.mp3",
-"hash": "1d10dd47adbd",
-"sek": 53.5
+"hash": "22411e79f634",
+"sek": 55.1
 },
 "Max und Moritz – Erster Streich": {
 "datei": "audio/fabeln/max-und-moritz-erster-streich.mp3",
-"hash": "e18cc741385c",
-"sek": 140.4
+"hash": "c18cdcff41c8",
+"sek": 136.5
 },
 "Max und Moritz – Zweiter Streich": {
 "datei": "audio/fabeln/max-und-moritz-zweiter-streich.mp3",
-"hash": "1b0009d09764",
-"sek": 143.7
+"hash": "47266bd4f3c4",
+"sek": 130.7
 },
 "Max und Moritz – Vierter Streich": {
 "datei": "audio/fabeln/max-und-moritz-vierter-streich.mp3",
-"hash": "d979c287d01c",
-"sek": 151.1
+"hash": "53db6c387061",
+"sek": 161.8
 },
 "Max und Moritz – Fünfter Streich": {
 "datei": "audio/fabeln/max-und-moritz-funfter-streich.mp3",
-"hash": "8c91c67af056",
-"sek": 134.9
+"hash": "26c48651add8",
+"sek": 135.0
 },
 "Max und Moritz – Letzter Streich": {
 "datei": "audio/fabeln/max-und-moritz-letzter-streich.mp3",
-"hash": "370159657f37",
-"sek": 64.8
+"hash": "5e1625b3fec5",
+"sek": 68.1
 },
 "Max und Moritz – Schluß": {
 "datei": "audio/fabeln/max-und-moritz-schluss.mp3",
-"hash": "04b24dbcfc86",
-"sek": 47.9
+"hash": "4aa7b4cc0369",
+"sek": 44.2
 },
 "Der hungrige Fuchs": {
 "datei": "audio/fabeln/der-hungrige-fuchs.mp3",
-"hash": "3b2e12f6ee27",
-"sek": 37.4
+"hash": "8dffcc0dd86c",
+"sek": 35.0
 },
 "Die Sternthaler": {
 "datei": "audio/fabeln/die-sternthaler.mp3",
-"hash": "68e4a7c1d389",
-"sek": 102.0
+"hash": "12cf958bb05f",
+"sek": 104.0
 },
 "Die Ziegen": {
 "datei": "audio/fabeln/die-ziegen.mp3",
-"hash": "3125e83fd2d4",
-"sek": 38.8
+"hash": "cabf916ab3ff",
+"sek": 37.6
 },
 "Zeus und das Pferd": {
 "datei": "audio/fabeln/zeus-und-das-pferd.mp3",
-"hash": "9a29df025d62",
-"sek": 108.0
+"hash": "cb927b85bdb6",
+"sek": 96.5
 }
 };
