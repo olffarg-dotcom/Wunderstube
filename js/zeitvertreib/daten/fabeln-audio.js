@@ -594,5 +594,10 @@ window.WUNDERSTUBE_FABEL_AUDIO = {
 "datei": "audio/fabeln/die-ziegen.mp3",
 "hash": "3125e83fd2d4",
 "sek": 38.8
+},
+"Zeus und das Pferd": {
+"datei": "audio/fabeln/zeus-und-das-pferd.mp3",
+"hash": "9a29df025d62",
+"sek": 108.0
 }
 };
