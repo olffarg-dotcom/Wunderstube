@@ -5,13 +5,18 @@ Stand: 13.12.2026
 **Spielen am Handy:** https://olffarg-dotcom.github.io/Wunderstube/, dann im Browser „Zum Startbildschirm hinzufügen“.
 
 ## Aufbau
-- `levels/*.json` – ein Level pro Datei (Inhalt aus den Drehbüchern). Nach Änderungen `node tools/bundle.mjs` ausführen → erzeugt `js/levels.js`.
+- `levels/*.json` – ein Level pro Datei (Inhalt aus den Drehbüchern). Nach Änderungen `node tools/bundle.mjs` ausführen → erzeugt das Buchpaket `buecher/nautilus/` (siehe unten).
+- **Bücher als Pakete** (`js/buecher.js`): Jedes Buch liegt in `buecher/<id>/`. `buch.json` (von Hand: Titel, Untertitel, Gratis-Kapitel, Quelle der Level) → `bundle.mjs` erzeugt `buch.js` (Übersicht ohne Rätseldaten, wird beim Start geladen) und `kapitel/kNN.js` (volle Level + Hörfassung `lv.hoer`, werden erst beim Spielen nachgeladen). Hörtexte kommen aus `buecher/nautilus/hoertexte.json` (von `tools/erzeugen/hoertexte.py`). Alle Bücher stehen in `buecher/verzeichnis.js`. **Neues Buch:** Eintrag im Verzeichnis, Ordner mit `buch.json` und Leveln, eine Skript-Zeile `buecher/<id>/buch.js` in `index.html` – Level-IDs mit eigenem Präfix, damit sie über alle Bücher eindeutig bleiben.
+- **Vertonte Hörtexte:** `buecher/<id>/hoerbuch/<levelId>_szene.m4a` bzw. `_aufloesung.m4a` (auch .mp3/.ogg/.opus) ablegen, dann `node tools/bundle.mjs` – das Paket kennt sie dann (`buch.audio`). Der Hörbuch-Spieler nimmt die Datei (läuft auch bei ausgeschaltetem Bildschirm, Steuerung auf dem Sperrbildschirm), sonst die Gerätestimme.
+- **Handy-Bilder:** `tools/bilder/klein.py` (läuft in `bundle.mjs` mit) legt zu jedem `bilder/kapNN/*.webp` eine Fassung 540×960 in `bilder/kapNN/klein/` an (ca. 120 statt 350 KB). `buch.bilderKlein` wird nur gesetzt, wenn alle da sind. Welche Größe geladen wird, entscheidet `js/buecher.js` (Handy klein, Tablet groß, wählbar unter Speicherplatz).
+- **Speicherplatz:** Jedes Buch hat eigene Zwischenspeicher (`js/speicherteil.js`: daten/bilder/hoerbuch/original), sichtbar und einzeln löschbar unter Einstellungen → Speicherplatz (`js/speicher.js`). Der Spielstand bleibt dabei erhalten.
 - `js/menue.js` – Startseite (Wunderstube, Geschichten, „Weiterlesen“), Bücherregal, Einstellungen, „Über das Spiel“. Geräte-Einstellungen in `localStorage` `geschichten-spiel.einst.v1` (nicht abgeglichen); „Ruhige Fahrt“ steht im Spielstand.
 - `js/klang.js` – Tippgeräusche (Holz, Tropfen, Glas, Feder, aus) und drei Musikstücke (Tiefsee, Salon der Nautilus, Spieluhr; „Passend zum Ort“ wählt je Bereich), alles per Web Audio im Gerät erzeugt, keine Audiodateien. Eigenentwürfe †.
 - `js/sync.js` – Spielstand als Datei sichern/laden; Google-Synchronisation (siehe unten).
 - `sw.js` – Offline-Spielen (Netz zuerst, sonst letzte geladene Fassung). `datenschutz.html` – Datenschutzerklärung (Kontakt noch eintragen).
 - Hell/Dunkel: Farben über CSS-Variablen in `css/spiel.css` (`--flaeche`, `--schrift`, `--rand` …), dunkle Werte unter `:root[data-thema="dunkel"]`. Spielbretter der Wunderstube behalten ihre Farben.
-- `js/kabinett.js` – Kabinett: Leser (Name, Rang nach EP †), 6 Eigenschaften (Perlen-Training, Stufen 0–3 †; Wirkung in `kern.js` und den Mechaniken über `ctx.boni`), Sammlung (Gegenstände, Titel), Logbuch, Zahlen.
+- **Spielstand je Buch:** gemeinsam für alle Bücher sind Perlen, Reisepunkte, Wunderstube (`zv`), Tagesrätsel. Je Buch in `stand.buecher[buchId]`: Erfahrung `ep`, Leser `avatar` (Name, Eigenschaften, getragener Titel), `kapitelOffen` – mit jedem Buch beginnt der Leser neu. `sterne`, `bezahlt`, `gegenstaende`, `titel` bleiben flach (Level-IDs sind global eindeutig). Zugriff: `Spiel.konto.buch(id?)`. Alte Stände (ep/avatar oben) zieht `kern.js` beim Laden einmalig nach `buecher.nautilus` um.
+- `js/kabinett.js` – Kabinett je Buch (Knopf in der Buchübersicht): Leser (Name, Rang nach EP †; Ränge aus `buch.json` `raenge: [[EP, Name, Zeichen], …]`, sonst allgemeine), 6 Eigenschaften (Perlen-Training, Stufen 0–3 †; Wirkung in `kern.js` und den Mechaniken über `ctx.boni`), Sammlung (Gegenstände, Titel), Logbuch, Zahlen.
 - `js/weltkarte.js` + `js/weltkarte-daten.js` – Fahrt der Nautilus, 14 Stationen (Positionen nach Buchangaben, gerundet). Länder aus Natural Earth 110m (gemeinfrei), neu erzeugen: `python3 tools/weltkarte/bau.py ne_110m_land.geojson`.
 - Einführung beim ersten Start (`menue.js`) und beim ersten Rätsel (`kern.js`); Rückmeldung per E-Mail an wohlzeit.app@gmail.com mit Gerätedaten; Tagesrätsel in `sammlung.js`; „Alle Bilder offline laden“ und „Weniger Bewegung“ in den Einstellungen.
 - `js/kern.js` – Kapitelübersicht (aufklappbar), Szene, Level-Rahmen (Fassungspunkte, Sterne, Tipps, Ruhige Fahrt, Vorlesen), Speicherstand im Browser.
@@ -24,7 +29,7 @@ Stand: 13.12.2026
 - `bilder/kapXX/` – Szenenbilder als WebP (aus den Originalen in `..\Bilder` verkleinert).
 
 ## Stand
-Spielbar: Kapitel 1 und 2 komplett (je 7 Level). Wunderstube mit 12 Spielen × 100 Level, Bonusspiel Laderaum, Reisepunkte. Neu: Startseite, Einstellungen, Töne, Musik, Hell/Dunkel, Offline, Spielstand sichern. Es fehlen: Weltkarte, Avatar.
+Spielbar: Kapitel 1 und 2 komplett (je 7 Level). Wunderstube mit 12 Spielen × 100 Level, Bonusspiel Laderaum, Reisepunkte. Neu: Startseite, Einstellungen, Töne, Musik, Hell/Dunkel, Offline, Spielstand sichern. Weltkarte nur bei Büchern mit `buch.json` `weltkarte: true`.
 
 ## Bilder
 - Szenenbild: `bilder/kapKK/kKK_NN_name.webp`. Lösungsbild (Auflösung nach dem Rätsel): `bilder/kapKK/kKK_NNb_name.webp` – der Generator (`tools/erzeugen/k01.py`, `k02.py`) findet es automatisch; fehlt es, bleibt das Szenenbild.

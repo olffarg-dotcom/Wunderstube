@@ -1,5 +1,5 @@
 # Liest die Hörtexte (hoertexte-kapitel-N.md: „## kNN_lMM – Titel“, darunter **Szene** und **Auflösung**; wörtliche Rede als
-# „> Name (Stil): Text“, siehe knowledge/claude/hoerfassung-stimmen-v0.1.md) und schreibt js/hoertexte.js.
+# „> Name (Stil): Text“, siehe knowledge/claude/hoerfassung-stimmen-v0.1.md) und schreibt buecher/nautilus/hoertexte.json.
 # Freigegebene Fassung unter knowledge/claude/ geht vor dem Entwurf. Aufruf: python3 tools/erzeugen/hoertexte.py (auch aus tools/bundle.mjs).
 import glob, json, os, re
 APP = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..')
@@ -41,8 +41,7 @@ for ordner in reversed(QUELLEN):  # Entwurf zuerst, freigegebene Fassung übersc
     for pfad in sorted(glob.glob(os.path.join(ordner, 'hoertexte-kapitel-*.md'))):
         kapitel[os.path.basename(pfad)] = pfad
 for pfad in kapitel.values(): texte.update(lies(pfad))
-if not kapitel: raise SystemExit('Hörtexte: keine Dokumente gefunden, js/hoertexte.js bleibt unverändert')
-open(os.path.join(APP, 'js', 'hoertexte.js'), 'w', encoding='utf-8').write(
-    '/* Erzeugt von tools/erzeugen/hoertexte.py – nicht von Hand ändern. Hörfassung je Level (Hörbuch-Modus). */\nwindow.HOERTEXTE = '
-    + json.dumps(texte, ensure_ascii=False, indent=0) + ';\n')
+if not kapitel: raise SystemExit('Hörtexte: keine Dokumente gefunden, buecher/nautilus/hoertexte.json bleibt unverändert')
+open(os.path.join(APP, 'buecher', 'nautilus', 'hoertexte.json'), 'w', encoding='utf-8').write(
+    json.dumps(texte, ensure_ascii=False, indent=0) + '\n')  # bundle.mjs fügt sie als lv.hoer in die Kapiteldateien ein
 print(f'Hörtexte: {len(texte)} Level aus {len(kapitel)} Dokumenten')

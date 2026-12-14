@@ -1,4 +1,6 @@
 /* Kabinett – der Leser (Avatar) und seine Sammlung: Rang, Eigenschaften, Titel, Gegenstände, Logbuch, Statistik.
+   Je Buch eigen (Spiel.konto.buch()): mit jedem Buch beginnt der Leser neu. Perlen und Wunderstube gelten für alle Bücher.
+   Ränge kommen aus buch.json (raenge: [[EP, Name, Zeichen], …]); ohne Angabe gelten die allgemeinen Ränge unten.
    Grundlage: konzept-v0.1 Abschn. 7 (Avatar und Fortschritt). Rang-Schwellen, Trainingspreise und Bonuswerte sind Startwerte †.
    Der Leser lebt außerhalb der Geschichte (Rahmenwelt) und kommt in der Handlung nicht vor. */
 (function () {
@@ -6,7 +8,8 @@
   const { $ } = Spiel.hilfen;
   const K = Spiel.konto;
 
-  const RAENGE = [[0, 'Schiffsjunge'], [2000, 'Maat'], [6000, 'Steuermann'], [12000, 'Kapitän']]; // † EP-Schwellen (alle Level zusammen ≈ 15 000 EP)
+  const RAENGE = [[0, 'Leser', '✦'], [2000, 'Kenner', '✧'], [6000, 'Gelehrter', '❖'], [12000, 'Meister', '♛']]; // † allgemeine EP-Schwellen (20.000 Meilen: alle Level ≈ 15 000 EP)
+  const raenge = buch => { const b = buch || (window.Buecher && Buecher.aktiv()); return (b && b.raenge) || RAENGE; };
   const EIGENSCHAFTEN = [
     ['scharfsinn', 'Scharfsinn', 'In Logikrätseln (Indizienbrett, Kurs, Zahlenrad …) zählt der erste Fehler eines Levels nicht.'],
     ['beobachtung', 'Beobachtung', 'Bilder und Abfolgen bleiben länger sichtbar, beim Kurs wird der nächste Wegpunkt markiert.'],
@@ -17,22 +20,27 @@
   ];
   const PREIS = [30, 80, 150]; // † Perlen für Stufe 1, 2, 3
 
-  function avatar() {
-    const st = K.stand();
-    st.avatar = st.avatar || {};
-    st.avatar.eig = st.avatar.eig || {};
-    return st.avatar;
+  const avatar = () => K.buch().avatar;
+  function rang(ep, buch) {
+    const R = raenge(buch);
+    let i = 0; for (let k = 0; k < R.length; k++) if (ep >= R[k][0]) i = k;
+    const naechster = R[i + 1] || null;
+    return { name: R[i][1], zeichen: R[i][2] || '✦', stufe: i, naechster, anteil: naechster ? (ep - R[i][0]) / (naechster[0] - R[i][0]) : 1 };
   }
-  function rang(ep) {
-    let i = 0; for (let k = 0; k < RAENGE.length; k++) if (ep >= RAENGE[k][0]) i = k;
-    const naechster = RAENGE[i + 1] || null;
-    return { name: RAENGE[i][1], stufe: i, naechster, anteil: naechster ? (ep - RAENGE[i][0]) / (naechster[0] - RAENGE[i][0]) : 1 };
+  // Knopf für die Buchübersicht: Zeichen, Rang und EP des Lesers in diesem Buch
+  function knopf(zurueck) {
+    const ep = K.buch().ep, r = rang(ep), a = avatar();
+    return $('button', { class: 'kabinett-knopf', onclick: () => kabinett(zurueck) },
+      $('span', { class: 'k-sym', 'aria-hidden': 'true', text: r.zeichen }),
+      $('span', { class: 'kk-text' },
+        $('b', { text: 'Kabinett' + (a.name ? ` · ${a.name}` : '') }),
+        $('span', { class: 'hinweis-klein', text: `${r.name} · ${ep} EP · Eigenschaften, Sammlung, Logbuch` })));
   }
 
   function kabinett(zurueck, reiter) {
-    zurueck = zurueck || (() => Menue.start());
+    zurueck = zurueck || (() => Spiel.uebersicht());
     reiter = reiter || 'leser';
-    const st = K.stand(), a = avatar(), r = rang(st.ep || 0);
+    const st = K.stand(), bs = K.buch(), a = avatar(), ep = bs.ep, r = rang(ep);
     const knopf = (id, t) => $('button', { class: 'reiter' + (reiter === id ? ' aktiv' : ''), text: t, onclick: () => kabinett(zurueck, id) });
     const neu = () => kabinett(zurueck, reiter);
     let inhalt;
@@ -41,12 +49,12 @@
         onchange: e => { a.name = e.target.value.trim(); K.speichern(); } });
       inhalt = [
         $('div', { class: 'leser-karte' },
-          $('div', { class: 'leser-bild', 'aria-hidden': 'true', text: ['⚓', '🧭', '☸', '♛'][r.stufe] }),
+          $('div', { class: 'leser-bild', 'aria-hidden': 'true', text: r.zeichen }),
           $('div', { class: 'leser-text' }, name,
             $('div', { class: 'rang', text: r.name + (a.titel ? ` · „${a.titel}“` : '') }),
             $('div', { class: 'balken' }, $('div', { style: `width:${Math.round(r.anteil * 100)}%` })),
-            $('div', { class: 'hinweis-klein', text: r.naechster ? `${st.ep || 0} EP · ${r.naechster[1]} ab ${r.naechster[0]} EP` : `${st.ep || 0} EP · höchster Rang` }))),
-        $('p', { class: 'hinweis-klein', text: `Eigenschaften trainierst du mit Perlen (du hast ◉ ${st.perlen}). Sie erleichtern Rätsel, lösen sie aber nie.` }),
+            $('div', { class: 'hinweis-klein', text: r.naechster ? `${ep} EP · ${r.naechster[1]} ab ${r.naechster[0]} EP` : `${ep} EP · höchster Rang` }))),
+        $('p', { class: 'hinweis-klein', text: `Eigenschaften trainierst du mit Perlen (du hast ◉ ${st.perlen}). Sie gelten nur in diesem Buch – mit jedem Buch beginnt dein Leser neu. Sie erleichtern Rätsel, lösen sie aber nie.` }),
         EIGENSCHAFTEN.map(([id, titel, text]) => {
           const stufe = a.eig[id] || 0, preis = PREIS[stufe];
           return $('div', { class: 'eig' },
@@ -92,20 +100,23 @@
       const zvLevel = zv.reduce((s, d) => s + Object.keys(d.sterne || {}).length, 0);
       const zeile = (t, w) => $('div', { class: 'stat' }, $('span', { text: t }), $('b', { text: String(w) }));
       inhalt = [
-        zeile('Gelöste Level (Geschichte)', `${lvs.filter(l => st.sterne[l.id] > 0).length} / ${lvs.length}`),
-        zeile('Sterne (Geschichte)', `${sterne} / ${lvs.length * 3}`),
+        $('h2', { text: 'In diesem Buch' }),
+        zeile('Gelöste Level', `${lvs.filter(l => st.sterne[l.id] > 0).length} / ${lvs.length}`),
+        zeile('Sterne', `${sterne} / ${lvs.length * 3}`),
         zeile('Davon mit 3 Sternen', lvs.filter(l => st.sterne[l.id] === 3).length),
+        zeile('Erfahrung', `${ep} EP`),
+        $('h2', { text: 'Für alle Bücher' }),
+        zeile('Perlen', st.perlen),
         zeile('Wunderstube: gelöste Level', zvLevel),
         zeile('Wunderstube: Sterne', zvSterne),
-        zeile('Erfahrung', `${st.ep || 0} EP`),
-        zeile('Perlen', st.perlen),
         zeile('Tagesrätsel gelöst', (st.tages && st.tages.anzahl) || 0)];
     }
     Spiel.zeige($('div', { class: 'schirm uebersicht kabinett' },
       $('div', { class: 'kopfzeile' }, $('button', { 'aria-label': 'Zurück', text: '←', onclick: zurueck }), $('span', { class: 'kopf-titel', text: 'Kabinett' }), $('span')),
+      $('p', { class: 'unter kab-buch', text: window.Buecher && Buecher.aktiv() ? Buecher.aktiv().titel : '' }),
       $('div', { class: 'reiterleiste' }, knopf('leser', 'Leser'), knopf('sammlung', 'Sammlung'), knopf('logbuch', 'Logbuch'), knopf('statistik', 'Zahlen')),
       inhalt.flat(3)));
   }
 
-  window.Kabinett = { zeigen: kabinett, rang, EIGENSCHAFTEN, RAENGE };
+  window.Kabinett = { zeigen: kabinett, knopf, rang, EIGENSCHAFTEN, RAENGE };
 })();
