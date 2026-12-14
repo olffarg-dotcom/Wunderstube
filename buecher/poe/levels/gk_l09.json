@@ -5,7 +5,7 @@
  "level": 9,
  "titel": "Zweimal durch die Nacht",
  "buch": "Der Goldkäfer (Übers. Gisela Etzel)",
- "bild": "buecher/poe/bilder/gk_09_zweimal-durch-die-nacht.svg",
+ "bild": "buecher/poe/bilder/gk_09_zweimal-durch-die-nacht.webp",
  "szene": "Der Freund mahnt zur Eile: Bis Tagesanbruch muss alles geborgen sein. Lange beraten sie, so wirr sind ihre Gedanken. Schließlich nehmen sie zwei Drittel des Inhalts heraus und verstecken ihn im Gestrüpp. Der Hund bleibt als Wächter zurück; Jupiter schärft ihm ein, nicht von der Stelle zu weichen und keinen Laut zu geben. Mit der leichteren Kiste eilen sie heim.",
  "sternzeit": null,
  "schritte": [
@@ -70,5 +70,5 @@
   "titel": "Blendlaterne",
   "text": "Eine Laterne, deren Licht man durch eine Klappe abdecken kann. Der Freund trägt zwei davon."
  },
- "bildLoesung": "buecher/poe/bilder/gk_09b_morgenrot.svg"
+ "bildLoesung": "buecher/poe/bilder/gk_09b_morgenrot.webp"
 }

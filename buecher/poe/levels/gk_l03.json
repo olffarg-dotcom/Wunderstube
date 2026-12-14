@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Jupiters Sorge",
  "buch": "Der Goldkäfer (Übers. Gisela Etzel)",
- "bild": "buecher/poe/bilder/gk_03_jupiters-besuch.svg",
+ "bild": "buecher/poe/bilder/gk_03_jupiters-besuch.webp",
  "szene": "Einen Monat später steht Jupiter in Charleston vor der Tür des Freundes, in gedrückter Stimmung. Seinem Herrn gehe es nicht gut. Er klage nie, aber er gehe mit gesenktem Kopf umher, bleibe plötzlich stehen und sei weiß wie eine Gans. Ständig mache er Zeichen auf einer Tafel, ganz seltsame Figuren. Einmal sei er bei Sonnenaufgang fortgegangen und den ganzen Tag weggeblieben. Jupiter ist überzeugt: Das kommt von dem Goldkäfer. Er habe Legrand gebissen, und seitdem spreche er im Schlaf von Gold. Dann reicht er dem Freund einen Brief.",
  "sternzeit": null,
  "schritte": [
@@ -127,5 +127,5 @@
   "titel": "Jupiter",
   "text": "Legrands Begleiter. Die Familie Legrand hat ihm die Freiheit gegeben, doch er ist bei Legrand geblieben, weil er für ihn sorgen will."
  },
- "bildLoesung": "buecher/poe/bilder/gk_03b_der-brief.svg"
+ "bildLoesung": "buecher/poe/bilder/gk_03b_der-brief.webp"
 }

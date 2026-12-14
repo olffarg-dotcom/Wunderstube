@@ -175,13 +175,12 @@ BR[5] = dict(sternzeit=40, schritte=[
   ['Gerade'], '† Der Einfältige wechselt nur einmal: von gerade zu ungerade.'),
  auswahl('Gerade oder ungerade, Runde 2', 'Ein etwas schlauerer Gegner hat gehört, dass du ungerade gesagt hast. Wechseln hält er für zu einfach. Was rätst du?', 'Gerade',
   ['Ungerade'], '† Der Schlauere bleibt bei der geraden Zahl.'),
- suchbild('Das Spiel auf der Landkarte: Der Gegner soll einen Namen finden. Tippe den Namen an, den ein Kenner wählt.',
-  [('FRANKREICH† (groß quer über die Karte)', 50, 52, 14)],
-  [('Rouen†', 22, 30, 6), ('Lyon†', 70, 66, 6), ('Brest†', 14, 46, 6), ('Nantes†', 26, 60, 6), ('Dijon†', 74, 40, 6), ('Pau†', 40, 82, 6)],
-  '† Kenner wählen das Wort, das in großen Buchstaben über die ganze Karte läuft.', fehl='Ein kleiner Name: den findet jeder Anfänger.')])
+ auswahl('Das Spiel auf der Landkarte', 'Ein Spieler nennt einen Namen auf einer Landkarte, der andere muss ihn finden. Welchen Namen wählt ein Kenner?',
+  'Ein Wort in großen Buchstaben, das sich über die ganze Karte zieht', ['Den Namen mit der kleinsten Schrift, den man kaum lesen kann', 'Einen Namen genau in der Mitte der Karte'],
+  '† Anfänger wählen die kleinste Schrift. Der Kenner nimmt das große Wort, das gerade wegen seiner Größe übersehen wird.')])
 BR[6] = dict(sternzeit=90, schritte=[
- suchbild('Dupins zweiter Blick: Tippe das Versteck an.', [('Kartenhalter über dem Kaminsims', 50, 36, 8)],
-  [('Schreibtisch', 26, 68, 12), ('Musikinstrumente', 70, 62, 7), ('Bücher', 40, 62, 6), ('Briefstapel auf dem Schreibtisch', 18, 60, 6)],
+ suchbild('Dupins zweiter Blick: Tippe das Versteck an.', [('Kartenhalter über dem Kaminsims', 64, 31, 10)],
+  [('Schreibtisch', 50, 58, 8), ('Musikinstrumente', 70, 44, 5), ('Bücher', 56, 44, 5), ('Briefstapel auf dem Schreibtisch', 43, 54, 5)],
   '† Gesucht ist etwas Unauffälliges: ein zerfetzter Pappständer an einem blauen Band über dem Kamin.', fehl='Hier hat Dupin schon genau hingesehen.'),
  brett('Beschreibung oder Kartenhalter? Lege jede Karte auf den Brief, zu dem sie gehört.',
   [('praefekt', 'Beschreibung des Präfekten'), ('halter', 'Brief im Kartenhalter'), ('beide', 'Bei beiden gleich')],
@@ -215,9 +214,10 @@ MS[4] = dict(schritte=[
  auswahl('Die Uhr im Mondlicht', 'Die Uhr ist stehengeblieben. Sie zeigt sieben. Was bedeutet das?', 'Es ist längst später. Das Totwasser ist vorbei.',
   ['Es ist sieben, sie haben noch eine Stunde.', 'Die Uhr ist nur nass geworden, sonst nichts.'], '† Um sieben lichteten sie den Anker. Seitdem ist viel Zeit vergangen.')])
 MS[5] = dict(sternzeit=45, schritte=[suchbild('Im Trichter: Tippe alles an, was mit dem Boot kreist.',
-  [('Schiffstrümmer', 20, 34, 7), ('Bauholz', 74, 30, 7), ('Baumstamm', 30, 52, 7), ('Hausrat', 72, 50, 6), ('Kiste', 52, 44, 6), ('Fass', 18, 66, 6), ('Dauben', 80, 68, 6)],
-  [('Regenbogen über dem Nebel', 50, 84, 10), ('Vollmond in der Wolkenöffnung', 50, 10, 7)],
-  '† Gesucht ist alles Treibgut an der Wand des Trichters – nicht der Mond oben und nicht der Regenbogen unten.', fehl='Das treibt nicht mit dem Boot.')])
+  [('Schiffstrümmer', 82, 18, 8), ('Bauholz', 21, 34, 9), ('Baumstamm', 18, 84, 8), ('Hausrat', 64, 76, 5), ('Kiste', 22, 79, 7), ('Fass', 69, 29, 6), ('Fass', 82, 73, 7), ('Dauben', 68, 80, 6)],
+  [('Regenbogen über dem Nebel', 55, 58, 10), ('euer eigenes Boot', 80, 41, 7)],
+  '† Gesucht ist alles Treibgut an der Wand des Trichters – nicht das eigene Boot und nicht der Regenbogen in der Tiefe.', fehl='Das treibt nicht mit dem Boot.')])
+MS[5]['schritte'][0]['bild'] = 'buecher/poe/bilder/ms_05b_der-trichter.webp'
 MS[6] = dict(sternzeit=60, schritte=[
  stroemung('Sinkt es schneller oder langsamer? Wische jede Karte – oder tippe das Fach an.', [('schnell', 'Schneller', '⬇'), ('langsam', 'Langsamer', '〰')],
   [('Der größere von zwei gleich geformten Gegenständen', 'schnell'), ('Der kleinere von zwei gleich geformten Gegenständen', 'langsam'), ('Eine Kugel neben einem gleich großen Ding anderer Form', 'schnell'),

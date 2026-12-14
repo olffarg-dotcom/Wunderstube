@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Gerade oder ungerade",
  "buch": "Der entwendete Brief (Übers. Gisela Etzel)",
- "bild": "buecher/poe/bilder/br_05_gerade-oder-ungerade.svg",
+ "bild": "buecher/poe/bilder/br_05_gerade-oder-ungerade.webp",
  "szene": "„Die Pariser Polizei ist sehr geschickt“, erklärt Dupin, „nur passen ihre Mittel nicht zu diesem Dieb. Ich kannte einen Jungen, acht Jahre alt, der beim Spiel ‚Gerade oder ungerade‘ immer gewann. Einer hält Murmeln in der geschlossenen Hand, der andere rät, ob die Zahl gerade oder ungerade ist. Der Junge schätzte ab, wie schlau sein Gegner war.“ Wenn er wissen will, was einer denkt, macht er dasselbe Gesicht wie dieser und wartet, welche Gedanken in ihm aufsteigen.",
  "sternzeit": 40,
  "schritte": [
@@ -45,60 +45,23 @@
    ]
   },
   {
-   "mechanik": "suchbild",
-   "aufgabe": "Das Spiel auf der Landkarte: Der Gegner soll einen Namen finden. Tippe den Namen an, den ein Kenner wählt.",
-   "ziele": [
+   "mechanik": "auswahl",
+   "aufgabe": "Das Spiel auf der Landkarte",
+   "frage": "Ein Spieler nennt einen Namen auf einer Landkarte, der andere muss ihn finden. Welchen Namen wählt ein Kenner?",
+   "optionen": [
     {
-     "id": "z1",
-     "name": "FRANKREICH† (groß quer über die Karte)",
-     "x": 50,
-     "y": 52,
-     "r": 14
+     "text": "Ein Wort in großen Buchstaben, das sich über die ganze Karte zieht",
+     "richtig": true
+    },
+    {
+     "text": "Den Namen mit der kleinsten Schrift, den man kaum lesen kann"
+    },
+    {
+     "text": "Einen Namen genau in der Mitte der Karte"
     }
    ],
-   "stoerer": [
-    {
-     "name": "Rouen†",
-     "x": 22,
-     "y": 30,
-     "r": 6
-    },
-    {
-     "name": "Lyon†",
-     "x": 70,
-     "y": 66,
-     "r": 6
-    },
-    {
-     "name": "Brest†",
-     "x": 14,
-     "y": 46,
-     "r": 6
-    },
-    {
-     "name": "Nantes†",
-     "x": 26,
-     "y": 60,
-     "r": 6
-    },
-    {
-     "name": "Dijon†",
-     "x": 74,
-     "y": 40,
-     "r": 6
-    },
-    {
-     "name": "Pau†",
-     "x": 40,
-     "y": 82,
-     "r": 6
-    }
-   ],
-   "freiflaechen": [],
-   "freiText": "Hier ist nichts Besonderes.",
-   "fehlText": "Ein kleiner Name: den findet jeder Anfänger.",
    "tipps": [
-    "† Kenner wählen das Wort, das in großen Buchstaben über die ganze Karte läuft."
+    "† Anfänger wählen die kleinste Schrift. Der Kenner nimmt das große Wort, das gerade wegen seiner Größe übersehen wird."
    ]
   }
  ],
@@ -112,5 +75,5 @@
   "titel": "Gerade und ungerade",
   "text": "Zahlen, die sich durch zwei teilen lassen (2, 4, 6 …), heißen gerade, die anderen (1, 3, 5 …) ungerade."
  },
- "bildLoesung": "buecher/poe/bilder/br_05b_die-landkarte.svg"
+ "bildLoesung": "buecher/poe/bilder/br_05b_die-landkarte.webp"
 }

@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Die Zeichnung",
  "buch": "Der Goldkäfer (Übers. Gisela Etzel)",
- "bild": "buecher/poe/bilder/gk_02_die-zeichnung.svg",
+ "bild": "buecher/poe/bilder/gk_02_die-zeichnung.webp",
  "szene": "Legrand zieht aus der Westentasche einen schmutzigen Fetzen, den der Freund für Papier hält, und zeichnet den Käfer mit der Feder. Der Freund sitzt am Feuer, ihm ist noch kalt. Als er die Zeichnung in die Hand nimmt, kratzt es an der Tür: Legrands großer Neufundländer stürmt herein, legt ihm die Pfoten auf die Schultern und überhäuft ihn mit Liebkosungen. Dann blickt der Freund auf das Blatt. „Ein seltsamer Käfer. Er sieht aus wie ein Totenkopf.“ Legrand ist gekränkt: Er zeichne ganz gut, er habe vortreffliche Lehrer gehabt.",
  "sternzeit": null,
  "schritte": [
@@ -45,5 +45,5 @@
   "titel": "Skarabäus",
   "text": "So nennt Legrand seinen Käfer. Der Freund schlägt im Scherz den Namen „Scarabaeus caput hominis“ vor, „Menschenkopf-Käfer“."
  },
- "bildLoesung": "buecher/poe/bilder/gk_02b_die-kerze.svg"
+ "bildLoesung": "buecher/poe/bilder/gk_02b_die-kerze.webp"
 }

@@ -5,7 +5,7 @@
  "level": 13,
  "titel": "Des Teufels Sitz",
  "buch": "Der Goldkäfer (Übers. Gisela Etzel)",
- "bild": "buecher/poe/bilder/gk_13_des-teufels-sitz.svg",
+ "bild": "buecher/poe/bilder/gk_13_des-teufels-sitz.webp",
  "szene": "Zuerst zerlegt Legrand den Text in Sätze. Wer keine Satzzeichen setzt, rückt die Zeichen an den Satzgrenzen eng zusammen; fünf solche Stellen findet er. Tagelang fragt er nach einem „Bischofs Haus“, vergeblich. Dann fällt ihm die alte Familie Bessop ein, die vier Meilen nördlich der Insel einen Herrensitz hatte. Auf den Pflanzungen führt ihn eine alte Frau zu „Bessops Schloss“: kein Schloss, sondern ein hoher Fels. An seiner Ostseite, etwa einen Meter unter der Spitze, entdeckt er einen schmalen Vorsprung, geformt wie ein Sessel mit hoher Lehne.",
  "sternzeit": null,
  "schritte": [
@@ -113,5 +113,5 @@
   "titel": "Kapitän Kidd",
   "text": "William Kidd war ein schottischer Seefahrer und Freibeuter um 1700. Über seinen vergrabenen Schatz entstanden viele Gerüchte. Sachinfo†."
  },
- "bildLoesung": "buecher/poe/bilder/gk_13b_der-weisse-fleck.svg"
+ "bildLoesung": "buecher/poe/bilder/gk_13b_der-weisse-fleck.webp"
 }

@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Der Weg zum Tulpenbaum",
  "buch": "Der Goldkäfer (Übers. Gisela Etzel)",
- "bild": "buecher/poe/bilder/gk_05_der-weg.svg",
+ "bild": "buecher/poe/bilder/gk_05_der-weg.webp",
  "szene": "Gegen vier Uhr brechen sie auf: Legrand, Jupiter, der Hund und der Freund. Jupiter besteht darauf, Sichel und Spaten zu tragen, vor allem aus Sorge, das Werkzeug von seinem Herrn fernzuhalten. Der Freund trägt zwei Blendlaternen. Legrand schwenkt den Käfer an einem Bindfaden wie ein Zauberer und antwortet auf jede Frage nur: „Abwarten!“ Sie setzen mit dem Boot über die Bucht, steigen auf die Höhe am Ufer und gehen nach Nordwesten durch eine einsame, wüste Gegend. Legrand bleibt nur hin und wieder an Wegzeichen stehen, die er wohl selbst gemacht hat.",
  "sternzeit": null,
  "schritte": [
@@ -121,5 +121,5 @@
   "titel": "Tulpenbaum",
   "text": "Liriodendron tulipiferum, nach dem Buch der prächtigste Waldbaum Amerikas. Jung ist sein Stamm glatt, im Alter wird die Rinde rissig, und viele kurze Äste wachsen heraus."
  },
- "bildLoesung": "buecher/poe/bilder/gk_05b_der-tulpenbaum.svg"
+ "bildLoesung": "buecher/poe/bilder/gk_05b_der-tulpenbaum.webp"
 }

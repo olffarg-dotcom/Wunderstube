@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Drei Brüder",
  "buch": "Hinab in den Maelström (Übers. Gisela Etzel)",
- "bild": "buecher/poe/bilder/ms_03_drei-brueder.svg",
+ "bild": "buecher/poe/bilder/ms_03_drei-brueder.webp",
  "szene": "„Meine beiden Brüder und ich besaßen eine Schmack von etwa siebzig Tonnen“, erzählt der Fischer. „Wir fischten zwischen den Inseln hinter Moskoe, nahe bei Vurrgh. Dort gibt es die besten Fische, und an einem Tag fingen wir so viel wie ängstlichere Fischer in einer Woche. Wir waren die einzigen, die es wagten.“ Ihr Ankerplatz lag in einer Bucht, fünf Meilen entfernt. Hinüber fuhren sie nur bei schönem Wetter und nur in der Viertelstunde Totwasser zwischen Ebbe und Flut.",
  "sternzeit": null,
  "schritte": [
@@ -124,5 +124,5 @@
   "titel": "Totwasser",
   "text": "Die kurze Ruhezeit beim Wechsel von Ebbe und Flut. Am Moskoeström dauert sie etwa eine Viertelstunde."
  },
- "bildLoesung": "buecher/poe/bilder/ms_03b_bei-den-fischplaetzen.svg"
+ "bildLoesung": "buecher/poe/bilder/ms_03b_bei-den-fischplaetzen.webp"
 }

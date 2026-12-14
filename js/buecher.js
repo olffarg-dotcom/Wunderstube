@@ -13,7 +13,7 @@
   // Wahl in Einstellungen → Speicherplatz; ohne Wahl: Handy klein, Tablet groß. Gilt nur, wenn das Buch Handy-Bilder hat (bilderKlein).
   const BILD_KEY = 'wunderstube.bildgroesse';
   const bildGroesse = () => localStorage.getItem(BILD_KEY) || (Math.min(screen.width, screen.height) < 700 ? 'klein' : 'gross');
-  const klein = url => (typeof url === 'string' ? url.replace(/^(bilder\/kap\d+\/)(?!klein\/)([^/]+\.webp)$/, '$1klein/$2') : url);
+  const klein = url => (typeof url === 'string' ? url.replace(/^(bilder\/kap\d+\/|buecher\/[a-z0-9-]+\/bilder\/)(?!klein\/)([^/]+\.webp)$/, '$1klein/$2') : url);
   function bilderAnpassen(l, buch) {
     if (!buch || !buch.bilderKlein || bildGroesse() !== 'klein') return l;
     for (const k of ['bild', 'bildLoesung']) if (l[k]) l[k] = klein(l[k]);

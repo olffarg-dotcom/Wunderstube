@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Der zehnte Juli",
  "buch": "Hinab in den Maelström (Übers. Gisela Etzel)",
- "bild": "buecher/poe/bilder/ms_04_der-zehnte-juli.svg",
+ "bild": "buecher/poe/bilder/ms_04_der-zehnte-juli.webp",
  "szene": "„In wenigen Tagen sind es drei Jahre. Es war der zehnte Juli. Am Vormittag und bis in den späten Nachmittag wehte ein sanfter Südwest, die Sonne schien. Gegen zwei Uhr waren wir zu den Inseln hinübergefahren und hatten das Boot bald voller Fische, mehr als je zuvor. Um sieben lichteten wir den Anker. Das Totwasser kam nach unserer Erfahrung um acht.“",
  "sternzeit": null,
  "schritte": [
@@ -126,5 +126,5 @@
   "titel": "Schmack",
   "text": "Ein kleines Segelschiff für die Küstenfischerei. Die Brüder hatten eine mit etwa siebzig Tonnen Tragfähigkeit."
  },
- "bildLoesung": "buecher/poe/bilder/ms_04b_die-uhr.svg"
+ "bildLoesung": "buecher/poe/bilder/ms_04b_die-uhr.webp"
 }

@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Fünfzigtausend Franken",
  "buch": "Der entwendete Brief (Übers. Gisela Etzel)",
- "bild": "buecher/poe/bilder/br_04_fuenfzigtausend-franken.svg",
+ "bild": "buecher/poe/bilder/br_04_fuenfzigtausend-franken.webp",
  "szene": "Einen Monat später sitzt G. wieder bei ihnen. Er hat alles noch einmal durchsucht, vergeblich. Die Belohnung ist inzwischen verdoppelt worden; er selbst würde dem, der ihm den Brief verschafft, sofort fünfzigtausend Franken geben. Dupin zieht an seiner Pfeife – paff, paff – und erzählt die Geschichte vom Geizhals, der den berühmten Arzt Abernethy umsonst befragen wollte: „Was würden Sie ihm zu nehmen verordnen?“ – „Nehmen? Ärztlichen Rat natürlich!“",
  "sternzeit": null,
  "schritte": [
@@ -102,5 +102,5 @@
   "titel": "Franken",
   "text": "Die französische Währung. Fünfzigtausend Franken waren damals ein großes Vermögen. Sachinfo†."
  },
- "bildLoesung": "buecher/poe/bilder/br_04b_der-brief.svg"
+ "bildLoesung": "buecher/poe/bilder/br_04b_der-brief.webp"
 }

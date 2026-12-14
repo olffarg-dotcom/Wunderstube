@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Der Goldkäfer",
  "buch": "Der Goldkäfer (Übers. Gisela Etzel)",
- "bild": "buecher/poe/bilder/gk_01_die-huette.svg",
+ "bild": "buecher/poe/bilder/gk_01_die-huette.webp",
  "szene": "William Legrand stammt aus einer alten Hugenottenfamilie. Durch Unglücksfälle hat er sein Vermögen verloren, hat Neu-Orleans verlassen und lebt nun in einer Hütte auf Sullivans Insel bei Charleston in Südkarolina. Die Insel ist drei Meilen lang und nirgends breiter als eine Viertelmeile, fast nur Seesand, dicht bewachsen mit duftender Myrte. Legrand sammelt Muscheln und seltene Insekten. Fast immer begleitet ihn Jupiter. Die Familie hat Jupiter einst die Freiheit gegeben, doch er bleibt aus eigenem Willen bei Legrand und lässt sich durch nichts davon abbringen, für ihn zu sorgen. An einem frostigen Tag Mitte Oktober besucht der Freund die Hütte. Legrand ist begeistert: Er hat mit Jupiters Hilfe einen Käfer gefangen, den er für ganz neu hält. Leider hat er ihn unterwegs Leutnant G. vom Fort geliehen.",
  "sternzeit": 50,
  "schritte": [
@@ -105,5 +105,5 @@
   "titel": "Sullivans Insel",
   "text": "Eine sandige Insel vor Charleston in Südkarolina, drei Meilen lang. Am Westende steht Fort Moultrie."
  },
- "bildLoesung": "buecher/poe/bilder/gk_01b_der-goldkaefer.svg"
+ "bildLoesung": "buecher/poe/bilder/gk_01b_der-goldkaefer.webp"
 }

@@ -5,7 +5,7 @@
  "level": 8,
  "titel": "Drei Zoll nach Westen",
  "buch": "Der Goldkäfer (Übers. Gisela Etzel)",
- "bild": "buecher/poe/bilder/gk_08_drei-zoll-nach-westen.svg",
+ "bild": "buecher/poe/bilder/gk_08_drei-zoll-nach-westen.webp",
  "szene": "Legrand setzt den Pflock, wo der Käfer gefallen war, etwa drei Zoll weiter nach Westen. Er misst wie zuvor vom Stamm durch den Pflock fünfzig Fuß weiter. Der neue Punkt liegt einige Ellen von der ersten Grube entfernt. Diesmal packt auch den Freund ein unerklärlicher Eifer. Nach anderthalb Stunden heult der Hund, springt in die Grube und scharrt. Er legt Knochen und Metallknöpfe frei, ein Spaten bringt eine alte Messerklinge zutage, dann ein paar Gold- und Silbermünzen. Der Freund stolpert über einen Eisenring im Boden.",
  "sternzeit": null,
  "schritte": [
@@ -107,5 +107,5 @@
   "titel": "Quecksilberchlorid",
   "text": "Ein Salz, mit dem man Holz haltbar machen kann. Der Freund vermutet, die Kiste sei damit behandelt worden."
  },
- "bildLoesung": "buecher/poe/bilder/gk_08b_die-kiste.svg"
+ "bildLoesung": "buecher/poe/bilder/gk_08b_die-kiste.webp"
 }

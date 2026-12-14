@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Besuch im Dunkeln",
  "buch": "Der entwendete Brief (Übers. Gisela Etzel)",
- "bild": "buecher/poe/bilder/br_01_besuch-im-dunkeln.svg",
+ "bild": "buecher/poe/bilder/br_01_besuch-im-dunkeln.webp",
  "szene": "Paris, ein stürmischer Herbstabend. Im dritten Stock der Rue Donot Nr. 33 sitzen August Dupin und sein Freund im kleinen Bibliothekszimmer, schweigend, Meerschaumpfeife im Mund, im Dunkeln. Da tritt Herr G. ein, der Polizeipräfekt von Paris. Dupin will die Lampe anzünden, lässt es aber, als G. um Rat bittet: „Wenn es eine Sache ist, die Nachdenken erfordert, so prüfen wir sie besser im Dunkeln.“ – „Wieder eine Ihrer sonderbaren Ansichten!“ G. nennt alles sonderbar, was er nicht versteht. Der Fall sei sehr einfach, und doch komme man ihm nicht bei.",
  "sternzeit": null,
  "schritte": [
@@ -90,5 +90,5 @@
   "titel": "Präfekt",
   "text": "Der oberste Beamte der Pariser Polizei. Im Buch heißt er nur „G.“."
  },
- "bildLoesung": "buecher/poe/bilder/br_01b_zu-durchsichtig.svg"
+ "bildLoesung": "buecher/poe/bilder/br_01b_zu-durchsichtig.webp"
 }

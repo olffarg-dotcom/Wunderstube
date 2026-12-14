@@ -1,6 +1,6 @@
 // AUTOMATISCH ERZEUGT von tools/bilderliste.mjs – nicht von Hand ändern
 window.BILDERLISTE = {
- "erzeugt": "2026-12-14 17:22",
+ "erzeugt": "2026-12-14 17:25",
  "quellen": [
   "bildprompts-poe.md",
   "bildprompts-schatzinsel.md",
@@ -2815,7 +2815,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 101,
    "ordner": "buecher/poe/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "gk_02_die-zeichnung",
@@ -2828,7 +2828,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 101,
    "ordner": "buecher/poe/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "gk_03_jupiters-besuch",
@@ -2841,7 +2841,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 101,
    "ordner": "buecher/poe/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "gk_04_sichel-und-spaten",
@@ -2854,7 +2854,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 101,
    "ordner": "buecher/poe/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "gk_05_der-weg",
@@ -2867,7 +2867,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 101,
    "ordner": "buecher/poe/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "gk_06_der-siebente-ast",
@@ -2880,7 +2880,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 101,
    "ordner": "buecher/poe/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "gk_07_die-erste-grube",
@@ -2893,7 +2893,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 101,
    "ordner": "buecher/poe/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "gk_08_drei-zoll-nach-westen",
@@ -2906,7 +2906,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 101,
    "ordner": "buecher/poe/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "gk_09_zweimal-durch-die-nacht",
@@ -2919,7 +2919,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 101,
    "ordner": "buecher/poe/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "gk_10_das-verzeichnis",
@@ -2932,7 +2932,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 101,
    "ordner": "buecher/poe/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "gk_11_das-pergament",
@@ -2945,7 +2945,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 101,
    "ordner": "buecher/poe/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "gk_12_die-geheimschrift",
@@ -2958,7 +2958,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 101,
    "ordner": "buecher/poe/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "gk_13_des-teufels-sitz",
@@ -2971,7 +2971,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 101,
    "ordner": "buecher/poe/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "gk_01b_der-goldkaefer",
@@ -2984,7 +2984,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 101,
    "ordner": "buecher/poe/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "gk_02b_die-kerze",
@@ -2997,7 +2997,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 101,
    "ordner": "buecher/poe/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "gk_03b_der-brief",
@@ -3010,7 +3010,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 101,
    "ordner": "buecher/poe/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "gk_04b_das-versprechen",
@@ -3023,7 +3023,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 101,
    "ordner": "buecher/poe/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "gk_05b_der-tulpenbaum",
@@ -3036,7 +3036,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 101,
    "ordner": "buecher/poe/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "gk_06b_der-kaefer-am-faden",
@@ -3049,7 +3049,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 101,
    "ordner": "buecher/poe/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "gk_07b_links-oder-rechts",
@@ -3062,7 +3062,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 101,
    "ordner": "buecher/poe/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "gk_08b_die-kiste",
@@ -3075,7 +3075,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 101,
    "ordner": "buecher/poe/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "gk_09b_morgenrot",
@@ -3088,7 +3088,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 101,
    "ordner": "buecher/poe/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "gk_10b_die-edelsteine",
@@ -3101,7 +3101,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 101,
    "ordner": "buecher/poe/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "gk_11b_totenkopf-und-zicklein",
@@ -3114,7 +3114,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 101,
    "ordner": "buecher/poe/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "gk_12b_der-schluessel",
@@ -3127,7 +3127,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 101,
    "ordner": "buecher/poe/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "gk_13b_der-weisse-fleck",
@@ -3140,7 +3140,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 101,
    "ordner": "buecher/poe/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "br_01_besuch-im-dunkeln",
@@ -3153,7 +3153,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 102,
    "ordner": "buecher/poe/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "br_02_der-brief-im-boudoir",
@@ -3166,7 +3166,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 102,
    "ordner": "buecher/poe/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "br_03_die-durchsuchung",
@@ -3179,7 +3179,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 102,
    "ordner": "buecher/poe/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "br_04_fuenfzigtausend-franken",
@@ -3192,7 +3192,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 102,
    "ordner": "buecher/poe/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "br_05_gerade-oder-ungerade",
@@ -3205,7 +3205,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 102,
    "ordner": "buecher/poe/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "br_06_der-kartenhalter",
@@ -3218,7 +3218,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 102,
    "ordner": "buecher/poe/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "br_01b_zu-durchsichtig",
@@ -3231,7 +3231,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 102,
    "ordner": "buecher/poe/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "br_02b_zwei-briefe",
@@ -3244,7 +3244,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 102,
    "ordner": "buecher/poe/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "br_03b_nichts-gefunden",
@@ -3257,7 +3257,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 102,
    "ordner": "buecher/poe/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "br_04b_der-brief",
@@ -3270,7 +3270,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 102,
    "ordner": "buecher/poe/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "br_05b_die-landkarte",
@@ -3283,7 +3283,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 102,
    "ordner": "buecher/poe/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "br_06b_der-tausch",
@@ -3296,7 +3296,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 102,
    "ordner": "buecher/poe/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ms_01_auf-dem-helseggen",
@@ -3309,7 +3309,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 103,
    "ordner": "buecher/poe/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ms_02_der-strudel-erwacht",
@@ -3322,7 +3322,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 103,
    "ordner": "buecher/poe/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ms_03_drei-brueder",
@@ -3335,7 +3335,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 103,
    "ordner": "buecher/poe/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ms_04_der-zehnte-juli",
@@ -3348,7 +3348,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 103,
    "ordner": "buecher/poe/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ms_05_im-schaumguertel",
@@ -3361,7 +3361,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 103,
    "ordner": "buecher/poe/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ms_06_zylinder-und-kugel",
@@ -3374,7 +3374,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 103,
    "ordner": "buecher/poe/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ms_01b_die-inseln",
@@ -3387,7 +3387,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 103,
    "ordner": "buecher/poe/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ms_02b_moskoestroem",
@@ -3400,7 +3400,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 103,
    "ordner": "buecher/poe/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ms_03b_bei-den-fischplaetzen",
@@ -3413,7 +3413,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 103,
    "ordner": "buecher/poe/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ms_04b_die-uhr",
@@ -3426,7 +3426,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 103,
    "ordner": "buecher/poe/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ms_05b_der-trichter",
@@ -3439,7 +3439,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 103,
    "ordner": "buecher/poe/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ms_06b_im-morgengrauen",
@@ -3452,7 +3452,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 103,
    "ordner": "buecher/poe/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ref_ben",

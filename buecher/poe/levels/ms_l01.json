@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Auf dem Helseggen",
  "buch": "Hinab in den Maelström (Übers. Gisela Etzel)",
- "bild": "buecher/poe/bilder/ms_01_auf-dem-helseggen.svg",
+ "bild": "buecher/poe/bilder/ms_01_auf-dem-helseggen.webp",
  "szene": "Ein alter Mann hat den Reisenden auf den Gipfel der höchsten Klippe geführt. Er legt sich sorglos an den Rand, der fünfzehnhundert Fuß tief ins Meer abfällt; der Reisende wagt sich kaum in die Nähe und wirft sich ins Gras. „Sie halten mich für sehr alt“, sagt der Fischer, „aber ich bin es nicht. Weniger als ein Tag hat mein schwarzes Haar weiß gemacht.“ Sie sitzen auf dem Helseggen, dem Bewölkten, an der norwegischen Küste, auf dem achtundsechzigsten Breitengrad, im Distrikt Lofoten. Unter ihnen liegt ein tintenschwarzes Meer mit Inseln.",
  "sternzeit": null,
  "schritte": [
@@ -113,5 +113,5 @@
   "titel": "Lofoten",
   "text": "Eine Inselgruppe vor der Küste Nordnorwegens, nördlich des Polarkreises."
  },
- "bildLoesung": "buecher/poe/bilder/ms_01b_die-inseln.svg"
+ "bildLoesung": "buecher/poe/bilder/ms_01b_die-inseln.webp"
 }

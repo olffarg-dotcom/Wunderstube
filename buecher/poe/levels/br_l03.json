@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Die Durchsuchung",
  "buch": "Der entwendete Brief (Übers. Gisela Etzel)",
- "bild": "buecher/poe/bilder/br_03_die-durchsuchung.svg",
+ "bild": "buecher/poe/bilder/br_03_die-durchsuchung.webp",
  "szene": "Drei Monate lang hat G. das Palais des Ministers Nacht für Nacht durchsucht. D. ist oft die ganze Nacht fort, die Diener schlafen weit entfernt, und G. hat Schlüssel, die jedes Zimmer in Paris öffnen. Zweimal ließ er D. von seinen Leuten, als Straßenräuber verkleidet, anhalten und durchsuchen. Nichts. „Und wie haben Sie gesucht?“, fragt der Freund. Der Präfekt erzählt voller Stolz.",
  "sternzeit": null,
  "schritte": [
@@ -131,5 +131,5 @@
   "titel": "Geheimfach",
   "text": "Ein verstecktes Fach in einem Möbel. Der Präfekt meint, für einen geschulten Polizisten gebe es so etwas nicht: Man müsse nur nachmessen, ob die Fächer den ganzen Raum ausfüllen."
  },
- "bildLoesung": "buecher/poe/bilder/br_03b_nichts-gefunden.svg"
+ "bildLoesung": "buecher/poe/bilder/br_03b_nichts-gefunden.webp"
 }
