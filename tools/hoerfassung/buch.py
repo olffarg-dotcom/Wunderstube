@@ -1,5 +1,5 @@
 """Hörbuch eines Spielbuchs im Batch-Verfahren vertonen.
-  python3 tools/hoerfassung/buch.py HOERTEXTE.json AUSGABEORDNER [STATUSDATEI]
+  python3 tools/hoerfassung/buch.py HOERTEXTE.json AUSGABEORDNER [STATUSDATEI] [erzaehler]
 HOERTEXTE.json: {levelId: {szene, aufloesung, szeneTeile: [{s, t, stil?}], aufloesungTeile: [...]}} (ohne Teile liest der Erzähler) (buecher/<buch>/hoertexte.json)
 Ausgabe: <levelId>_szene.m4a / _aufloesung.m4a (AAC mono 48 kbit/s). Alternativ {teilId: text} (Originaltext, nur Erzähler) → <teilId>.m4a. Besetzung laut knowledge/claude/hoerfassung-stimmen-v0.1.md."""
 import hashlib, json, os, sys, time, urllib.error
@@ -9,7 +9,8 @@ import tts
 STIMMEN = {'Erzähler': 'Charon', 'Arronax': 'Iapetus', 'Conseil': 'Umbriel', 'Ned': 'Algenib', 'Nemo': 'Alnilam', 'Neben': 'Orus'}
 
 
-def main(quelle, ziel, statusdatei='/tmp/buch-batch.json', zeichen_je_batch=15000):
+def main(quelle, ziel, statusdatei='/tmp/buch-batch.json', modus='', zeichen_je_batch=15000):
+    """modus 'erzaehler': ein Sprecher liest alles (Florian 14.12.2026: Figurenstimmen klingen im Batch durcheinander)."""
     d = json.load(open(quelle, encoding='utf-8'))
     os.makedirs(ziel, exist_ok=True)
     index_pfad = os.path.join(ziel, 'index.json')
@@ -24,11 +25,14 @@ def main(quelle, ziel, statusdatei='/tmp/buch-batch.json', zeichen_je_batch=1500
                 T = v.get(teil + 'Teile') or ([{'s': 'Erzähler', 't': v[teil]}] if v.get(teil) else None)
                 if not T: continue  # ohne Teile: reiner Erzähltext
                 turns = [(x['s'], x['t']) for x in T]
+                if modus == 'erzaehler':
+                    turns = [('Erzähler', v[teil] if v.get(teil) else ' '.join(t for _, t in turns))]
                 h = hashlib.sha1(json.dumps([turns, STIMMEN, tts.MODELL], ensure_ascii=False).encode()).hexdigest()[:12]
                 datei = f'{lid}_{teil}.m4a' if teil else f'{lid}.m4a'
                 if index.get(datei, {}).get('hash') == h and os.path.exists(os.path.join(ziel, datei)): continue
                 j = {'id': f'{lid}_{teil}' if teil else lid, 'turns': turns, 'stimmen': STIMMEN}
-                status['jobs'][j['id']] = {'datei': datei, 'hash': h, 'schluessel': [k for k, _ in tts.batch_auftraege([j])]}
+                af = tts.batch_auftraege([j])
+                status['jobs'][j['id']] = {'datei': datei, 'hash': h, 'schluessel': [k for k, _ in af], 'auftraege': af}
                 akt.append(j['id']); laenge += sum(len(t) for _, t in turns)
                 if laenge > zeichen_je_batch: gruppen.append(akt); akt, laenge = [], 0
         if akt: gruppen.append(akt)
@@ -39,11 +43,7 @@ def main(quelle, ziel, statusdatei='/tmp/buch-batch.json', zeichen_je_batch=1500
     for i in range(len(status['batches']), len(status['gruppen'])):
         auftraege = []
         for jid in status['gruppen'][i]:
-            v = d[jid] if jid in d else None
-            lid, _, teil = jid.rpartition('_') if v is None else (jid, '', '')
-            vv = {'': d[lid]} if isinstance(d.get(lid), str) else d[lid]
-            T = vv.get(teil + 'Teile') or [{'s': 'Erzähler', 't': vv[teil]}]
-            auftraege += tts.batch_auftraege([{'id': jid, 'turns': [(x['s'], x['t']) for x in T], 'stimmen': STIMMEN}])
+            auftraege += status['jobs'][jid]['auftraege']
         while True:
             try:
                 name = tts.batch_senden_datei(auftraege, f'{os.path.basename(ziel)}-{i}'); break
@@ -78,4 +78,4 @@ def verarbeiten(status, ziel, index, index_pfad, statusdatei):
     return tokens
 
 if __name__ == '__main__':
-    main(*sys.argv[1:4])
+    main(*sys.argv[1:5])
