@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Sichel und Spaten",
  "buch": "Der Goldkäfer (Übers. Gisela Etzel)",
- "bild": "buecher/poe/bilder/gk_04_sichel-und-spaten.svg",
+ "bild": "buecher/poe/bilder/gk_04_sichel-und-spaten.webp",
  "szene": "Im Boot liegen eine Sichel und zwei Spaten, ganz neu. Jupiter hat sie für Legrand kaufen müssen; wozu, weiß er nicht. Gegen drei Uhr nachmittags erreichen sie die Hütte. Legrand ist geisterhaft bleich, seine Augen leuchten. Den Käfer hat er von Leutnant G. zurück. „Jupiter hatte recht“, sagt er ernst. „Der Käfer ist ganz von Gold. Er soll mein Glück machen und mich in mein Erbgut wieder einsetzen.“ Der Freund prüft den Käfer: zwei runde schwarze Flecken oben, ein länglicher unten, Flügel wie poliertes Gold, und er ist auffallend schwer.",
  "sternzeit": null,
  "schritte": [
@@ -103,5 +103,5 @@
   "titel": "Hugenotten",
   "text": "Französische Protestanten. Viele verließen im 17. Jahrhundert Frankreich; Legrands Familie stammt von ihnen ab. Sachinfo†."
  },
- "bildLoesung": "buecher/poe/bilder/gk_04b_das-versprechen.svg"
+ "bildLoesung": "buecher/poe/bilder/gk_04b_das-versprechen.webp"
 }

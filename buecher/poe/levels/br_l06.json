@@ -5,7 +5,7 @@
  "level": 6,
  "titel": "Der Kartenhalter",
  "buch": "Der entwendete Brief (Übers. Gisela Etzel)",
- "bild": "buecher/poe/bilder/br_06_der-kartenhalter.svg",
+ "bild": "buecher/poe/bilder/br_06_der-kartenhalter.webp",
  "szene": "Dupin setzt eine grüne Brille auf und besucht den Minister wie zufällig. D. gähnt und tut gelangweilt; er ist vielleicht der tätigste Mensch im Land, aber nur, wenn ihn niemand sieht. Dupin klagt über schwache Augen und mustert hinter der grünen Brille in Ruhe das Zimmer, während er D. in ein Gespräch verwickelt. Auf dem großen Schreibtisch: Briefe, Papiere, ein paar Musikinstrumente, Bücher. Nichts Verdächtiges. Dann fällt sein Blick auf einen zerfetzten Kartenhalter aus Pappe über dem Kamin.",
  "sternzeit": 90,
  "schritte": [
@@ -16,35 +16,35 @@
     {
      "id": "z1",
      "name": "Kartenhalter über dem Kaminsims",
-     "x": 50,
-     "y": 36,
-     "r": 8
+     "x": 64,
+     "y": 31,
+     "r": 10
     }
    ],
    "stoerer": [
     {
      "name": "Schreibtisch",
-     "x": 26,
-     "y": 68,
-     "r": 12
+     "x": 50,
+     "y": 58,
+     "r": 8
     },
     {
      "name": "Musikinstrumente",
      "x": 70,
-     "y": 62,
-     "r": 7
+     "y": 44,
+     "r": 5
     },
     {
      "name": "Bücher",
-     "x": 40,
-     "y": 62,
-     "r": 6
+     "x": 56,
+     "y": 44,
+     "r": 5
     },
     {
      "name": "Briefstapel auf dem Schreibtisch",
-     "x": 18,
-     "y": 60,
-     "r": 6
+     "x": 43,
+     "y": 54,
+     "r": 5
     }
    ],
    "freiflaechen": [],
@@ -155,5 +155,5 @@
   "titel": "Petschaft",
   "text": "Ein Stempel, mit dem man ein Siegel in Wachs drückt. Dupin formt sich eins aus Brot."
  },
- "bildLoesung": "buecher/poe/bilder/br_06b_der-tausch.svg"
+ "bildLoesung": "buecher/poe/bilder/br_06b_der-tausch.webp"
 }

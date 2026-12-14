@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Der Brief im Boudoir",
  "buch": "Der entwendete Brief (Übers. Gisela Etzel)",
- "bild": "buecher/poe/bilder/br_02_der-brief-im-boudoir.svg",
+ "bild": "buecher/poe/bilder/br_02_der-brief-im-boudoir.webp",
  "szene": "„Die hohe Persönlichkeit“, erzählt G., „bekam den Brief, als sie allein im königlichen Boudoir war. Während sie ihn las, trat eine andere hohe Person ein, genau die, vor der sie den Brief geheim halten wollte. Sie konnte ihn nicht mehr in ein Schubfach werfen und legte ihn offen auf den Tisch, die Adresse nach oben. So fiel er nicht auf. Dann trat Minister D. ein.“",
  "sternzeit": null,
  "schritte": [
@@ -45,5 +45,5 @@
   "titel": "Boudoir",
   "text": "Ein kleines, privates Zimmer einer vornehmen Dame."
  },
- "bildLoesung": "buecher/poe/bilder/br_02b_zwei-briefe.svg"
+ "bildLoesung": "buecher/poe/bilder/br_02b_zwei-briefe.webp"
 }

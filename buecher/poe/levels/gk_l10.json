@@ -5,7 +5,7 @@
  "level": 10,
  "titel": "Das Verzeichnis des Schatzes",
  "buch": "Der Goldkäfer (Übers. Gisela Etzel)",
- "bild": "buecher/poe/bilder/gk_10_das-verzeichnis.svg",
+ "bild": "buecher/poe/bilder/gk_10_das-verzeichnis.webp",
  "szene": "Die Kiste war bis zum Rand gefüllt, ohne jede Ordnung. Den ganzen Tag und den größten Teil der Nacht sortieren sie. Der Reichtum übertrifft alle Vermutungen.",
  "sternzeit": 70,
  "schritte": [
@@ -132,5 +132,5 @@
   "titel": "Guinee",
   "text": "Eine alte englische Goldmünze."
  },
- "bildLoesung": "buecher/poe/bilder/gk_10b_die-edelsteine.svg"
+ "bildLoesung": "buecher/poe/bilder/gk_10b_die-edelsteine.webp"
 }

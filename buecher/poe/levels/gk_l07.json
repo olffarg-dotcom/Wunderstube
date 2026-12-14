@@ -5,7 +5,7 @@
  "level": 7,
  "titel": "Die erste Grube",
  "buch": "Der Goldkäfer (Übers. Gisela Etzel)",
- "bild": "buecher/poe/bilder/gk_07_die-erste-grube.svg",
+ "bild": "buecher/poe/bilder/gk_07_die-erste-grube.webp",
  "szene": "Legrand mäht mit der Sichel unter dem Käfer einen Kreis frei. Dann ruft er Jupiter herunter und arbeitet mit Pflock und Bandmaß. Die Laternen werden angezündet, alle drei graben. Der Hund bellt so laut, dass Legrand fürchtet, jemand könne sie hören; Jupiter bindet ihm mit seinen Hosenträgern das Maul zu und gräbt kichernd weiter. Nach zwei Stunden sind sie fünf Fuß tief, ohne Schatz. Sie erweitern die Grube und graben zwei Fuß tiefer. Nichts.",
  "sternzeit": null,
  "schritte": [
@@ -110,5 +110,5 @@
   "titel": "Fuß und Elle",
   "text": "Alte Längenmaße. Ein Fuß sind etwa 30 Zentimeter, ein Zoll ist ein Zwölftel davon. Sachinfo†."
  },
- "bildLoesung": "buecher/poe/bilder/gk_07b_links-oder-rechts.svg"
+ "bildLoesung": "buecher/poe/bilder/gk_07b_links-oder-rechts.webp"
 }

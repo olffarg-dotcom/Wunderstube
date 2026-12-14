@@ -5,7 +5,7 @@
  "level": 12,
  "titel": "Die Geheimschrift",
  "buch": "Der Goldkäfer (Übers. Gisela Etzel)",
- "bild": "buecher/poe/bilder/gk_12_die-geheimschrift.svg",
+ "bild": "buecher/poe/bilder/gk_12_die-geheimschrift.webp",
  "szene": "Zwischen Totenkopf und Zicklein stehen Reihen von Ziffern und Zeichen: „53††+305))6*;4826)4†.)4†);806*;48+8II60))85;1†(;:†*8+83(88)5*+;46(;88*96*?;8)*†(;485);5*+2:*†(;4956*2(5*–4)8II8*;4069285);)6+8)4††;1(†9;48081;8:8†1;48+85;4)485+528806*81(†9;48;(88;4(†?34;48)4†;161;:188;†?;“. „Ich bin um kein Haar klüger“, sagt der Freund. „Und doch ist die Lösung nicht schwer“, sagt Legrand. „Das Zicklein, kid, verrät, dass die Schrift englisch ist. Im Englischen ist e der häufigste Buchstabe. Und das häufigste Wort ist the.“",
  "sternzeit": 180,
  "schritte": [
@@ -157,5 +157,5 @@
   "titel": "Geheimschrift",
   "text": "Eine Schrift, bei der jedes Zeichen für einen Buchstaben steht. Man knackt sie, indem man zählt, welche Zeichen am häufigsten vorkommen."
  },
- "bildLoesung": "buecher/poe/bilder/gk_12b_der-schluessel.svg"
+ "bildLoesung": "buecher/poe/bilder/gk_12b_der-schluessel.webp"
 }

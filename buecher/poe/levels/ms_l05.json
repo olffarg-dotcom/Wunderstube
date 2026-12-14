@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Im Schaumgürtel",
  "buch": "Hinab in den Maelström (Übers. Gisela Etzel)",
- "bild": "buecher/poe/bilder/ms_05_im-schaumguertel.svg",
+ "bild": "buecher/poe/bilder/ms_05_im-schaumguertel.webp",
  "szene": "Eine riesige Welle hebt das Boot empor, und von oben sieht der Fischer den Strudel eine Viertelmeile voraus. Dann geraten sie in glatteres Wasser, in den Schaumgürtel, der den Strudel umringt. Hier erreicht sie der Wind nicht mehr. Seltsam: Jetzt, im Rachen des Abgrunds, wird der Fischer ruhiger. Wilde Neugier packt ihn. Eine Stunde lang jagen sie im Kreis, immer näher an den inneren Rand. Dann kippt das Boot in den Trichter.",
  "sternzeit": 45,
  "schritte": [
@@ -16,64 +16,71 @@
     {
      "id": "z1",
      "name": "Schiffstrümmer",
-     "x": 20,
-     "y": 34,
-     "r": 7
+     "x": 82,
+     "y": 18,
+     "r": 8
     },
     {
      "id": "z2",
      "name": "Bauholz",
-     "x": 74,
-     "y": 30,
-     "r": 7
+     "x": 21,
+     "y": 34,
+     "r": 9
     },
     {
      "id": "z3",
      "name": "Baumstamm",
-     "x": 30,
-     "y": 52,
-     "r": 7
+     "x": 18,
+     "y": 84,
+     "r": 8
     },
     {
      "id": "z4",
      "name": "Hausrat",
-     "x": 72,
-     "y": 50,
-     "r": 6
+     "x": 64,
+     "y": 76,
+     "r": 5
     },
     {
      "id": "z5",
      "name": "Kiste",
-     "x": 52,
-     "y": 44,
-     "r": 6
+     "x": 22,
+     "y": 79,
+     "r": 7
     },
     {
      "id": "z6",
      "name": "Fass",
-     "x": 18,
-     "y": 66,
+     "x": 69,
+     "y": 29,
      "r": 6
     },
     {
      "id": "z7",
+     "name": "Fass",
+     "x": 82,
+     "y": 73,
+     "r": 7
+    },
+    {
+     "id": "z8",
      "name": "Dauben",
-     "x": 80,
-     "y": 68,
+     "x": 68,
+     "y": 80,
      "r": 6
     }
    ],
    "stoerer": [
     {
      "name": "Regenbogen über dem Nebel",
-     "x": 50,
-     "y": 84,
+     "x": 55,
+     "y": 58,
      "r": 10
     },
     {
-     "name": "Vollmond in der Wolkenöffnung",
-     "x": 50,
-     "y": 10,
+     "name": "euer eigenes Boot",
+     "x": 80,
+     "y": 41,
      "r": 7
     }
    ],
@@ -81,8 +88,9 @@
    "freiText": "Hier ist nichts Besonderes.",
    "fehlText": "Das treibt nicht mit dem Boot.",
    "tipps": [
-    "† Gesucht ist alles Treibgut an der Wand des Trichters – nicht der Mond oben und nicht der Regenbogen unten."
+    "† Gesucht ist alles Treibgut an der Wand des Trichters – nicht das eigene Boot und nicht der Regenbogen in der Tiefe."
    ],
+   "bild": "buecher/poe/bilder/ms_05b_der-trichter.webp",
    "notiz": "Im Trichter: Über und unter dem Boot trieben Schiffstrümmer, mächtige Haufen Bauholz und Baumstämme, dazu Hausrat, Kisten, Fässer und Dauben. Oben schien der Vollmond durch eine runde Wolkenöffnung. Unten lag Nebel, über dem ein Regenbogen stand."
   }
  ],
@@ -96,5 +104,5 @@
   "titel": "Ebenholz",
   "text": "Ein sehr hartes, tiefschwarzes Holz. So glatt und schwarz erscheint dem Fischer die Wand des Trichters."
  },
- "bildLoesung": "buecher/poe/bilder/ms_05b_der-trichter.svg"
+ "bildLoesung": "buecher/poe/bilder/ms_05b_der-trichter.webp"
 }

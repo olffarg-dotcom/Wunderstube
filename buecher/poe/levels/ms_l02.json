@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Der Strudel erwacht",
  "buch": "Hinab in den Maelström (Übers. Gisela Etzel)",
- "bild": "buecher/poe/bilder/ms_02_der-strudel-erwacht.svg",
+ "bild": "buecher/poe/bilder/ms_02_der-strudel-erwacht.webp",
  "szene": "Ein lautes Tosen wird immer stärker, wie das Brüllen einer riesigen Büffelherde. Das zerhackte Wasser unter ihnen verwandelt sich in eine Strömung nach Osten, die mit jedem Augenblick schneller wird. Der Berg bebt. Der Reisende wirft sich zu Boden und klammert sich an das Gestrüpp.",
  "sternzeit": null,
  "schritte": [
@@ -44,5 +44,5 @@
   "titel": "Faden",
   "text": "Ein altes Tiefenmaß der Seeleute, etwa so lang, wie ein Mann die Arme ausbreiten kann (knapp zwei Meter). Sachinfo†."
  },
- "bildLoesung": "buecher/poe/bilder/ms_02b_moskoestroem.svg"
+ "bildLoesung": "buecher/poe/bilder/ms_02b_moskoestroem.webp"
 }

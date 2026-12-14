@@ -5,7 +5,7 @@
  "level": 11,
  "titel": "Das Pergament",
  "buch": "Der Goldkäfer (Übers. Gisela Etzel)",
- "bild": "buecher/poe/bilder/gk_11_das-pergament.svg",
+ "bild": "buecher/poe/bilder/gk_11_das-pergament.webp",
  "szene": "„Erinnern Sie sich an meine Zeichnung?“, fragt Legrand. Der Fetzen war kein Papier, sondern feinstes Pergament. Als er es ins Feuer werfen wollte, sah er an der Stelle seines Käfers einen Totenkopf. Auf der Rückseite war seine eigene Zeichnung. Und er wusste genau: Als er zeichnete, war auf keiner Seite ein Schädel gewesen. Niemand hatte ihn gezeichnet. Wie also war er auf das Blatt gekommen?",
  "sternzeit": null,
  "schritte": [
@@ -126,5 +126,5 @@
   "titel": "Geheimtinte",
   "text": "Laut Legrand gibt es Tinten, die nach dem Abkühlen verschwinden und durch Hitze wieder sichtbar werden: grün aus Saflor in Königswasser, rot aus Kobalt in Salpetergeist."
  },
- "bildLoesung": "buecher/poe/bilder/gk_11b_totenkopf-und-zicklein.svg"
+ "bildLoesung": "buecher/poe/bilder/gk_11b_totenkopf-und-zicklein.webp"
 }

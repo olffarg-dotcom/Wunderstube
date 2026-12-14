@@ -5,7 +5,7 @@
  "level": 6,
  "titel": "Zylinder und Kugel",
  "buch": "Hinab in den Maelström (Übers. Gisela Etzel)",
- "bild": "buecher/poe/bilder/ms_06_zylinder-und-kugel.svg",
+ "bild": "buecher/poe/bilder/ms_06_zylinder-und-kugel.webp",
  "szene": "Der Fischer beobachtet die Dinge, die mit ihm kreisen, und rechnet aus, welches als nächstes in die Tiefe stürzt. „Diese Fichte wird die nächste sein“, denkt er, und ist enttäuscht, als das Wrack eines holländischen Handelsschiffs sie überholt. Alle seine Vorhersagen sind falsch. Und gerade das bringt ihn auf einen Gedanken, bei dem sein Herz schneller schlägt. An der Küste der Lofoten wird viel Strandgut angeschwemmt. Das meiste ist zersplittert, doch manches ist ganz unversehrt.",
  "sternzeit": 60,
  "schritte": [
@@ -90,5 +90,5 @@
   "titel": "Zylinder und Sphäre",
   "text": "Ein Zylinder ist ein länglicher, walzenförmiger Körper wie ein Fass, eine Sphäre eine Kugel. Diese Wörter lernte der Fischer erst nach seiner Rettung von einem alten Lehrer seiner Gegend. Poe verweist dazu auf Archimedes."
  },
- "bildLoesung": "buecher/poe/bilder/ms_06b_im-morgengrauen.svg"
+ "bildLoesung": "buecher/poe/bilder/ms_06b_im-morgengrauen.webp"
 }
