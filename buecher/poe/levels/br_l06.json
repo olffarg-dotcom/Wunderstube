@@ -1,0 +1,159 @@
+{
+ "id": "br_l06",
+ "kapitel": 2,
+ "kapitelTitel": "Der entwendete Brief",
+ "level": 6,
+ "titel": "Der Kartenhalter",
+ "buch": "Der entwendete Brief (Übers. Gisela Etzel)",
+ "bild": "buecher/poe/bilder/br_06_der-kartenhalter.svg",
+ "szene": "Dupin setzt eine grüne Brille auf und besucht den Minister wie zufällig. D. gähnt und tut gelangweilt; er ist vielleicht der tätigste Mensch im Land, aber nur, wenn ihn niemand sieht. Dupin klagt über schwache Augen und mustert hinter der grünen Brille in Ruhe das Zimmer, während er D. in ein Gespräch verwickelt. Auf dem großen Schreibtisch: Briefe, Papiere, ein paar Musikinstrumente, Bücher. Nichts Verdächtiges. Dann fällt sein Blick auf einen zerfetzten Kartenhalter aus Pappe über dem Kamin.",
+ "sternzeit": 90,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Dupins zweiter Blick: Tippe das Versteck an.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "Kartenhalter über dem Kaminsims",
+     "x": 50,
+     "y": 36,
+     "r": 8
+    }
+   ],
+   "stoerer": [
+    {
+     "name": "Schreibtisch",
+     "x": 26,
+     "y": 68,
+     "r": 12
+    },
+    {
+     "name": "Musikinstrumente",
+     "x": 70,
+     "y": 62,
+     "r": 7
+    },
+    {
+     "name": "Bücher",
+     "x": 40,
+     "y": 62,
+     "r": 6
+    },
+    {
+     "name": "Briefstapel auf dem Schreibtisch",
+     "x": 18,
+     "y": 60,
+     "r": 6
+    }
+   ],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Hier hat Dupin schon genau hingesehen.",
+   "tipps": [
+    "† Gesucht ist etwas Unauffälliges: ein zerfetzter Pappständer an einem blauen Band über dem Kamin."
+   ],
+   "notiz": "Das Zimmer: Auf dem großen Schreibtisch lagen Briefe, Papiere, ein paar kleinere Musikinstrumente und Bücher; dort fand Dupin nichts Verdächtiges. Über dem sehr niedrigen Kaminsims hing an einem verstaubten blauen Band von einem Messingknopf ein zerfetzter Kartenhalter aus Pappe mit fünf oder sechs Visitenkarten und einem einzigen Brief.\n\nDer Brief im Kartenhalter: großes schwarzes Siegel mit der Chiffre D., zierliche Damenhandschrift, an den Minister selbst; schmutzig, zerknittert, fast durchgerissen; die Ränder nach der anderen Seite umgebrochen. Laut Beschreibung des Präfekten: kleines rotes Siegel mit dem herzoglichen Wappen der Familie V., kräftige, kühne Aufschrift an ein Mitglied des königlichen Hauses. Nur das Format war ähnlich."
+  },
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Beschreibung oder Kartenhalter? Lege jede Karte auf den Brief, zu dem sie gehört.",
+   "tafeln": [
+    {
+     "id": "praefekt",
+     "name": "Beschreibung des Präfekten"
+    },
+    {
+     "id": "halter",
+     "name": "Brief im Kartenhalter"
+    },
+    {
+     "id": "beide",
+     "name": "Bei beiden gleich"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Kleines rotes Siegel mit dem Wappen der Familie V.",
+     "passt": [
+      {
+       "tafel": "praefekt",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Kräftige, kühne Schrift, an ein Mitglied des Königshauses",
+     "passt": [
+      {
+       "tafel": "praefekt",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Großes schwarzes Siegel mit dem Buchstaben D.",
+     "passt": [
+      {
+       "tafel": "halter",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Zierliche Damenhandschrift, an den Minister selbst",
+     "passt": [
+      {
+       "tafel": "halter",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Schmutzig, zerknittert, fast durchgerissen",
+     "passt": [
+      {
+       "tafel": "halter",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Ränder nach der falschen Seite umgebrochen",
+     "passt": [
+      {
+       "tafel": "halter",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Das Format",
+     "passt": [
+      {
+       "tafel": "beide",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 7,
+   "zuglimitPuffer": 1,
+   "tipps": [
+    "† Der Brief im Kartenhalter ist in allem das Gegenteil, nur nicht im Format."
+   ]
+  }
+ ],
+ "aufloesung": "Gerade die übertriebenen Unterschiede verraten den Brief: Er wurde wie ein Handschuh umgewendet, neu gefaltet und neu gesiegelt, und er ist so schmutzig, wie es zu dem ordnungsliebenden D. gar nicht passt. Dupin lässt eine goldene Schnupftabaksdose liegen. Am nächsten Morgen holt er sie ab. Da kracht unter den Fenstern ein blinder Schuss, Leute schreien. D. eilt ans Fenster. Dupin tauscht den Brief gegen eine Nachbildung, deren Siegel er mit einem Petschaft aus Brot nachgemacht hat. Den Lärm hatte ein Mann gemacht, den Dupin bezahlt hatte. Hätte er den Brief offen genommen, wäre er kaum unbehelligt aus dem Palais gekommen. Nun hat die hohe Dame den Minister in der Hand, und er weiß es nicht. In die Nachbildung hat Dupin einen Vers von Crébillon geschrieben, in seiner eigenen Handschrift, die D. gut kennt: Er hat ihm einst in Wien einen bösen Streich gespielt.",
+ "belohnung": {
+  "ep": 250,
+  "perlen": 25,
+  "hinweis": "† Platzhalter",
+  "titel": "Dupins Gehilfe"
+ },
+ "logbuch": {
+  "titel": "Petschaft",
+  "text": "Ein Stempel, mit dem man ein Siegel in Wachs drückt. Dupin formt sich eins aus Brot."
+ },
+ "bildLoesung": "buecher/poe/bilder/br_06b_der-tausch.svg"
+}

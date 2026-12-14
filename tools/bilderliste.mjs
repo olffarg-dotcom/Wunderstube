@@ -10,7 +10,11 @@ import { join, dirname, basename } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
-const NAME = /\b((?:k\d\d_\d\d[a-z]?|ref)_[a-z0-9-]+|ref_[a-z0-9_-]+)\.(?:png|jpe?g|webp)\b/i;
+const NAME = /\b((?:k\d\d_\d\d[a-z]?|(?:gk|br|ms)_\d\d[a-z]?|ref)_[a-z0-9-]+|ref_[a-z0-9_-]+)\.(?:png|jpe?g|webp)\b/i;
+// Poe-Band: Kapitelnummern 100 (Referenzen), 101 Goldkäfer, 102 Brief, 103 Maelström; Bilder unter buecher/poe/bilder/.
+const POE = { gk: 101, br: 102, ms: 103 };
+const kapitelVon = b => b.name.startsWith('ref_') ? (/poe/i.test(b.quelle) ? 100 : 0) : POE[b.name.slice(0, 2)] || +b.name.slice(1, 3);
+const ordnerVon = k => k >= 100 ? 'buecher/poe/bilder/' : 'bilder/kap' + String(k).padStart(2, '0') + '/';
 
 function dokumente(ordner) {
   const liste = [];
@@ -54,17 +58,18 @@ function lesen(pfad) {
 
 function art(name) {
   if (name.startsWith('ref_')) return 'Referenz';
-  return /^k\d\d_\d\db_/.test(name) ? 'Lösung' : 'Szene';
+  return /^(k\d\d|gk|br|ms)_\d\db_/.test(name) ? 'Lösung' : 'Szene';
 }
 
 function imSpiel() {
-  const da = new Set(), dir = join(root, 'bilder');
+  const da = new Set();
   const lauf = d => { for (const f of readdirSync(d)) {
     const p = join(d, f);
     if (statSync(p).isDirectory()) lauf(p);
     else if (/\.(webp|png|jpe?g)$/i.test(f)) da.add(f.replace(/\.[^.]+$/, '').toLowerCase());
   } };
-  lauf(dir);
+  lauf(join(root, 'bilder'));
+  for (const b of readdirSync(join(root, 'buecher'))) if (existsSync(join(root, 'buecher', b, 'bilder'))) lauf(join(root, 'buecher', b, 'bilder'));
   return da;
 }
 
@@ -89,7 +94,7 @@ export function bilderliste(args = []) {
 
   const liste = [...alle.values()].map(b => ({
     ...b, art: art(b.name),
-    kapitel: b.name.startsWith('ref_') ? 0 : +b.name.slice(1, 3),
+    kapitel: kapitelVon(b), ordner: ordnerVon(kapitelVon(b)),
     status: spiel.has(b.name) ? 'spiel' : lokal.has(b.name) ? 'lokal' : 'fehlt'
   })).sort((a, b) => a.kapitel - b.kapitel || (a.art === 'Lösung') - (b.art === 'Lösung') || a.name.localeCompare(b.name));
 

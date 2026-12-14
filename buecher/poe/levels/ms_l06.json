@@ -1,0 +1,94 @@
+{
+ "id": "ms_l06",
+ "kapitel": 3,
+ "kapitelTitel": "Hinab in den Maelström",
+ "level": 6,
+ "titel": "Zylinder und Kugel",
+ "buch": "Hinab in den Maelström (Übers. Gisela Etzel)",
+ "bild": "buecher/poe/bilder/ms_06_zylinder-und-kugel.svg",
+ "szene": "Der Fischer beobachtet die Dinge, die mit ihm kreisen, und rechnet aus, welches als nächstes in die Tiefe stürzt. „Diese Fichte wird die nächste sein“, denkt er, und ist enttäuscht, als das Wrack eines holländischen Handelsschiffs sie überholt. Alle seine Vorhersagen sind falsch. Und gerade das bringt ihn auf einen Gedanken, bei dem sein Herz schneller schlägt. An der Küste der Lofoten wird viel Strandgut angeschwemmt. Das meiste ist zersplittert, doch manches ist ganz unversehrt.",
+ "sternzeit": 60,
+ "schritte": [
+  {
+   "mechanik": "sortieren-a",
+   "aufgabe": "Sinkt es schneller oder langsamer? Wische jede Karte – oder tippe das Fach an.",
+   "tempo": 2,
+   "faecher": [
+    {
+     "id": "schnell",
+     "name": "Schneller",
+     "symbol": "⬇",
+     "richtung": "links"
+    },
+    {
+     "id": "langsam",
+     "name": "Langsamer",
+     "symbol": "〰",
+     "richtung": "rechts"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Der größere von zwei gleich geformten Gegenständen",
+     "fach": "schnell"
+    },
+    {
+     "text": "Der kleinere von zwei gleich geformten Gegenständen",
+     "fach": "langsam"
+    },
+    {
+     "text": "Eine Kugel neben einem gleich großen Ding anderer Form",
+     "fach": "schnell"
+    },
+    {
+     "text": "Ein Zylinder, z. B. ein Fass, neben einem gleich großen Ding anderer Form",
+     "fach": "langsam"
+    },
+    {
+     "text": "Das Wrack des holländischen Handelsschiffs neben der Fichte",
+     "fach": "schnell"
+    },
+    {
+     "text": "Fässer, Rahen und Masten, an denen das Boot jede Runde vorbeikommt",
+     "fach": "langsam"
+    }
+   ],
+   "tipps": [
+    "† Groß und kugelig sinkt schnell, klein und länglich wie ein Fass langsam."
+   ],
+   "notiz": "Die drei Beobachtungen: Je größer die Gegenstände, desto schneller sinken sie. Von zwei gleich großen Dingen sinkt das kugelige schneller. Von zwei gleich großen Dingen sinkt das zylindrische (längliche) langsamer. Das Wrack eines holländischen Handelsschiffs überholte die Fichte. Bei jeder Umdrehung kam das Boot an Fässern, Rahen und Masten vorbei, die kaum gesunken waren. Der Fischer band sich an das Wasserfass und sprang ins Meer."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Die Entscheidung",
+   "frage": "Was tut der Fischer?",
+   "optionen": [
+    {
+     "text": "Er bindet sich an das Wasserfass, schneidet es los und springt ins Meer.",
+     "richtig": true
+    },
+    {
+     "text": "Er hält sich weiter am Boot fest."
+    },
+    {
+     "text": "Er klettert die Wand des Trichters hinauf."
+    }
+   ],
+   "tipps": [
+    "† Was sinkt am langsamsten? Daran hält er sich."
+   ]
+  }
+ ],
+ "aufloesung": "Der Fischer zeigte seinem Bruder die treibenden Fässer und machte ihm Zeichen, doch der Bruder schüttelte verzweifelt den Kopf und blieb am Ringbolzen. Der Fischer band sich an das Fass und sprang. Eine Stunde später machte die Schmack drei, vier rasende Umdrehungen und verschwand mit seinem Bruder in der Tiefe. Das Fass aber sank kaum. Dann wurden die Wände flacher, der Wirbel langsamer, der Grund hob sich, und als der Mond im Westen unterging, trieb der Fischer auf der Oberfläche. Es war Totwasser. Ein Boot nahm ihn auf: seine alten Kameraden. Sie erkannten ihn nicht, denn sein rabenschwarzes Haar war über Nacht weiß geworden. „Ich erzählte ihnen meine Geschichte. Sie glaubten sie mir nicht. Nun erzähle ich sie Ihnen.“",
+ "belohnung": {
+  "ep": 300,
+  "perlen": 30,
+  "hinweis": "† Platzhalter",
+  "titel": "Der dem Strudel entkam"
+ },
+ "logbuch": {
+  "titel": "Zylinder und Sphäre",
+  "text": "Ein Zylinder ist ein länglicher, walzenförmiger Körper wie ein Fass, eine Sphäre eine Kugel. Diese Wörter lernte der Fischer erst nach seiner Rettung von einem alten Lehrer seiner Gegend. Poe verweist dazu auf Archimedes."
+ },
+ "bildLoesung": "buecher/poe/bilder/ms_06b_im-morgengrauen.svg"
+}

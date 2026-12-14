@@ -1,0 +1,100 @@
+{
+ "id": "ms_l05",
+ "kapitel": 3,
+ "kapitelTitel": "Hinab in den Maelström",
+ "level": 5,
+ "titel": "Im Schaumgürtel",
+ "buch": "Hinab in den Maelström (Übers. Gisela Etzel)",
+ "bild": "buecher/poe/bilder/ms_05_im-schaumguertel.svg",
+ "szene": "Eine riesige Welle hebt das Boot empor, und von oben sieht der Fischer den Strudel eine Viertelmeile voraus. Dann geraten sie in glatteres Wasser, in den Schaumgürtel, der den Strudel umringt. Hier erreicht sie der Wind nicht mehr. Seltsam: Jetzt, im Rachen des Abgrunds, wird der Fischer ruhiger. Wilde Neugier packt ihn. Eine Stunde lang jagen sie im Kreis, immer näher an den inneren Rand. Dann kippt das Boot in den Trichter.",
+ "sternzeit": 45,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Im Trichter: Tippe alles an, was mit dem Boot kreist.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "Schiffstrümmer",
+     "x": 20,
+     "y": 34,
+     "r": 7
+    },
+    {
+     "id": "z2",
+     "name": "Bauholz",
+     "x": 74,
+     "y": 30,
+     "r": 7
+    },
+    {
+     "id": "z3",
+     "name": "Baumstamm",
+     "x": 30,
+     "y": 52,
+     "r": 7
+    },
+    {
+     "id": "z4",
+     "name": "Hausrat",
+     "x": 72,
+     "y": 50,
+     "r": 6
+    },
+    {
+     "id": "z5",
+     "name": "Kiste",
+     "x": 52,
+     "y": 44,
+     "r": 6
+    },
+    {
+     "id": "z6",
+     "name": "Fass",
+     "x": 18,
+     "y": 66,
+     "r": 6
+    },
+    {
+     "id": "z7",
+     "name": "Dauben",
+     "x": 80,
+     "y": 68,
+     "r": 6
+    }
+   ],
+   "stoerer": [
+    {
+     "name": "Regenbogen über dem Nebel",
+     "x": 50,
+     "y": 84,
+     "r": 10
+    },
+    {
+     "name": "Vollmond in der Wolkenöffnung",
+     "x": 50,
+     "y": 10,
+     "r": 7
+    }
+   ],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Das treibt nicht mit dem Boot.",
+   "tipps": [
+    "† Gesucht ist alles Treibgut an der Wand des Trichters – nicht der Mond oben und nicht der Regenbogen unten."
+   ],
+   "notiz": "Im Trichter: Über und unter dem Boot trieben Schiffstrümmer, mächtige Haufen Bauholz und Baumstämme, dazu Hausrat, Kisten, Fässer und Dauben. Oben schien der Vollmond durch eine runde Wolkenöffnung. Unten lag Nebel, über dem ein Regenbogen stand."
+  }
+ ],
+ "aufloesung": "Das Boot liegt auf der Seite und klebt wie durch Zauber an der Innenwand eines riesigen Trichters, dessen Wände man für Ebenholz halten könnte. Das Mondlicht strömt in goldener Flut hinab, und über dem Nebel am Grund steht ein Regenbogen. Am Rand des Trichters hatte der ältere Bruder in seiner Angst nach dem Ringbolzen gegriffen. Der Ring war zu klein für zwei. Der Fischer überließ ihn ihm ohne Streit und ging nach hinten zum leeren Wasserfass.",
+ "belohnung": {
+  "ep": 180,
+  "perlen": 18,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Ebenholz",
+  "text": "Ein sehr hartes, tiefschwarzes Holz. So glatt und schwarz erscheint dem Fischer die Wand des Trichters."
+ },
+ "bildLoesung": "buecher/poe/bilder/ms_05b_der-trichter.svg"
+}

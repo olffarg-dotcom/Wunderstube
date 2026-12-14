@@ -1,0 +1,109 @@
+{
+ "id": "gk_l01",
+ "kapitel": 1,
+ "kapitelTitel": "Der Goldkäfer",
+ "level": 1,
+ "titel": "Der Goldkäfer",
+ "buch": "Der Goldkäfer (Übers. Gisela Etzel)",
+ "bild": "buecher/poe/bilder/gk_01_die-huette.svg",
+ "szene": "William Legrand stammt aus einer alten Hugenottenfamilie. Durch Unglücksfälle hat er sein Vermögen verloren, hat Neu-Orleans verlassen und lebt nun in einer Hütte auf Sullivans Insel bei Charleston in Südkarolina. Die Insel ist drei Meilen lang und nirgends breiter als eine Viertelmeile, fast nur Seesand, dicht bewachsen mit duftender Myrte. Legrand sammelt Muscheln und seltene Insekten. Fast immer begleitet ihn Jupiter. Die Familie hat Jupiter einst die Freiheit gegeben, doch er bleibt aus eigenem Willen bei Legrand und lässt sich durch nichts davon abbringen, für ihn zu sorgen. An einem frostigen Tag Mitte Oktober besucht der Freund die Hütte. Legrand ist begeistert: Er hat mit Jupiters Hilfe einen Käfer gefangen, den er für ganz neu hält. Leider hat er ihn unterwegs Leutnant G. vom Fort geliehen.",
+ "sternzeit": 50,
+ "schritte": [
+  {
+   "mechanik": "sortieren-a",
+   "aufgabe": "Wo liegt es? Wische jede Karte in ihr Fach – oder tippe das Fach an.",
+   "tempo": 4,
+   "faecher": [
+    {
+     "id": "insel",
+     "name": "Sullivans Insel",
+     "symbol": "🏝",
+     "richtung": "links"
+    },
+    {
+     "id": "charleston",
+     "name": "Charleston",
+     "symbol": "🏛",
+     "richtung": "rechts"
+    },
+    {
+     "id": "orleans",
+     "name": "Neu-Orleans",
+     "symbol": "⚜",
+     "richtung": "oben"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Myrtendickicht, 15 bis 20 Fuß hoch",
+     "fach": "insel"
+    },
+    {
+     "text": "Fort Moultrie am Westende",
+     "fach": "insel"
+    },
+    {
+     "text": "Stachlige Zwergpalme",
+     "fach": "insel"
+    },
+    {
+     "text": "Sommerhäuser von Charlestoner Bürgern",
+     "fach": "insel"
+    },
+    {
+     "text": "Harter weißer Strand",
+     "fach": "insel"
+    },
+    {
+     "text": "Legrands Hütte nahe der Ostküste",
+     "fach": "insel"
+    },
+    {
+     "text": "Die Wohnung des Freundes, neun Meilen entfernt",
+     "fach": "charleston"
+    },
+    {
+     "text": "Die Heimat von Legrands Vätern",
+     "fach": "orleans"
+    }
+   ],
+   "tipps": [
+    "† Fast alles gehört zur Insel. Der Freund wohnt in Charleston, Legrands Familie stammt aus Neu-Orleans."
+   ],
+   "notiz": "Die Insel (Teil 1): Sullivans Insel liegt bei Charleston, ist etwa drei Meilen lang und nirgends breiter als eine Viertelmeile. Am Westende, wo Fort Moultrie steht, wächst die stachlige Zwergpalme. Dort stehen auch einige Holzhäuser, Sommerwohnungen von Charlestoner Bürgern. Der ganze übrige Teil der Insel, mit Ausnahme des harten weißen Strandes, ist von Myrte bewachsen, oft fünfzehn bis zwanzig Fuß hoch. Legrands Hütte steht im Myrtendickicht nahe der Ostküste. Er hat Neu-Orleans, die Heimat seiner Väter, verlassen. Der Freund wohnt in Charleston, neun Meilen von der Insel."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Präge dir Legrands Beschreibung ein. Gleich verschwindet sie.",
+   "frage": "Welcher Käfer ist es?",
+   "optionen": [
+    {
+     "text": "Zwei kleine schwarze Punkte an einem Ende des Rückens, ein größerer am anderen Ende",
+     "richtig": true
+    },
+    {
+     "text": "Drei gleich große schwarze Punkte in einer Reihe"
+    },
+    {
+     "text": "Ein großer Punkt oben, zwei kleine Punkte unten an der Seite"
+    }
+   ],
+   "tipps": [
+    "† An einem Ende zwei kleine Punkte, am anderen ein einziger größerer."
+   ],
+   "merktext": "„Er ist von leuchtender Goldfarbe, etwa so groß wie eine Walnuss, mit zwei schwarzen Punkten an einem Ende des Rückens und einem einzigen größeren am andern Ende.“",
+   "merkMs": 8000
+  }
+ ],
+ "aufloesung": "„Ein Goldkäfer“, sagt Jupiter, „ganz aus Gold, innen und außen, die Flügel und alles. Noch nie habe ich einen so schweren Käfer in der Hand gehabt.“ Legrand lacht nicht. „Nehmen wir an, du hast recht, Jup. Ist das ein Grund, die Hühner anbrennen zu lassen?“ Dann setzt er sich an den Tisch, um dem Freund wenigstens eine Zeichnung zu machen. Papier ist keins da.",
+ "belohnung": {
+  "ep": 100,
+  "perlen": 10,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Sullivans Insel",
+  "text": "Eine sandige Insel vor Charleston in Südkarolina, drei Meilen lang. Am Westende steht Fort Moultrie."
+ },
+ "bildLoesung": "buecher/poe/bilder/gk_01b_der-goldkaefer.svg"
+}

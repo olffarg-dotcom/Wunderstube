@@ -1,0 +1,114 @@
+{
+ "id": "gk_l07",
+ "kapitel": 1,
+ "kapitelTitel": "Der Goldkäfer",
+ "level": 7,
+ "titel": "Die erste Grube",
+ "buch": "Der Goldkäfer (Übers. Gisela Etzel)",
+ "bild": "buecher/poe/bilder/gk_07_die-erste-grube.svg",
+ "szene": "Legrand mäht mit der Sichel unter dem Käfer einen Kreis frei. Dann ruft er Jupiter herunter und arbeitet mit Pflock und Bandmaß. Die Laternen werden angezündet, alle drei graben. Der Hund bellt so laut, dass Legrand fürchtet, jemand könne sie hören; Jupiter bindet ihm mit seinen Hosenträgern das Maul zu und gräbt kichernd weiter. Nach zwei Stunden sind sie fünf Fuß tief, ohne Schatz. Sie erweitern die Grube und graben zwei Fuß tiefer. Nichts.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Legrands Messung: Lege die Schritte in die richtige Reihenfolge.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    },
+    {
+     "id": "g7",
+     "label": "Schluss"
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Der Käfer hängt durch das Auge des Schädels herab"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Unter dem Käfer einen Kreis mähen"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Einen Pflock dort einschlagen, wo der Käfer fiel"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Bandmaß vom nächsten Punkt des Stammes zum Pflock spannen"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "In derselben Richtung fünfzig Fuß weiter messen"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Zweiter Pflock, Kreis von vier Fuß Durchmesser"
+    },
+    {
+     "id": "k7",
+     "platz": "g7",
+     "text": "Graben"
+    }
+   ],
+   "minZuege": 7,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Erst der Käfer, dann die Messung vom Stamm durch den Pflock, ganz am Ende das Graben."
+   ],
+   "notiz": "Die Messung (Teil 2): Legrand mäht unter dem herabhängenden Käfer einen Kreis. Wo der Käfer hinfiel, treibt er einen Pflock ein. Er spannt das Bandmaß vom nächsten Punkt des Stammes zum Pflock und in derselben Richtung fünfzig Fuß weiter. Dort ein zweiter Pflock und ein Kreis von etwa vier Fuß Durchmesser. Dann wird gegraben.\n\nNach zwei Stunden: fünf Fuß tief. Dann erweitert, noch zwei Fuß tiefer."
+  },
+  {
+   "mechanik": "zahlenrad",
+   "ohneZeit": true,
+   "aufgabe": "Zwei Stunden graben.",
+   "frage": "Erst fünf Fuß, dann noch zwei Fuß tiefer. Wie tief ist die Grube?",
+   "vorText": "5 + 2 =",
+   "nachText": "Fuß",
+   "loesung": 7,
+   "stellen": 1,
+   "tipps": [
+    "Zähle beides zusammen."
+   ]
+  }
+ ],
+ "aufloesung": "Enttäuscht zieht Legrand seinen Rock wieder an. Schweigend wenden sie sich zum Gehen. Nach zwölf Schritten bleibt Legrand stehen und fragt Jupiter drängend: „Welches ist dein linkes Auge?“ Erschrocken legt Jupiter die Hand auf sein rechtes Auge. „Ich wusste es! Hurra!“, ruft Legrand und tanzt vor Freude. Am Baum fragt er nach: Der Schädel war mit dem Gesicht nach außen angenagelt, und Jupiter hat den Käfer durch das Auge fallen lassen, das er für das linke hielt. Es war das rechte. „Das Spiel ist noch nicht verloren.“",
+ "belohnung": {
+  "ep": 150,
+  "perlen": 15,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Fuß und Elle",
+  "text": "Alte Längenmaße. Ein Fuß sind etwa 30 Zentimeter, ein Zoll ist ein Zwölftel davon. Sachinfo†."
+ },
+ "bildLoesung": "buecher/poe/bilder/gk_07b_links-oder-rechts.svg"
+}

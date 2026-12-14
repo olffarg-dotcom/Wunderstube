@@ -384,7 +384,7 @@
       if (this.vorbei) return;
       if (this.aktSchritt.bonus) { if (text) meldung(text); return; } // Bonusschritte kosten keine Fassung
       // Avatar: Scharfsinn (Logikrätsel) bzw. Überzeugungskraft (Wortduell) nehmen den ersten Fehler des Levels zurück
-      const m = this.aktSchritt.mechanik, gabe = m === 'ueberzeugen' ? 'ueberzeugung' : (/^(brett|wahl|kurs|weichenkurs|zahlenrad|sortierenC|leiste|bahnenplan)/.test(m) ? 'scharfsinn' : null);
+      const m = this.aktSchritt.mechanik, gabe = m === 'ueberzeugen' ? 'ueberzeugung' : (/^(brett|sortieren-b|wahl|auswahl|entziffern|kurs|weichenkurs|zahlenrad|sortierenC|leiste|bahnenplan)/.test(m) ? 'scharfsinn' : null);
       if (gabe && eig(gabe) && !this.gabeGenutzt) {
         this.gabeGenutzt = true;
         meldung(`${gabe === 'scharfsinn' ? '✦ Scharfsinn' : '✦ Überzeugungskraft'}: ${text ? text + ' – ' : ''}dieser Fehler zählt nicht`, 2600);

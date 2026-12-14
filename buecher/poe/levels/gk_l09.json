@@ -1,0 +1,74 @@
+{
+ "id": "gk_l09",
+ "kapitel": 1,
+ "kapitelTitel": "Der Goldkäfer",
+ "level": 9,
+ "titel": "Zweimal durch die Nacht",
+ "buch": "Der Goldkäfer (Übers. Gisela Etzel)",
+ "bild": "buecher/poe/bilder/gk_09_zweimal-durch-die-nacht.svg",
+ "szene": "Der Freund mahnt zur Eile: Bis Tagesanbruch muss alles geborgen sein. Lange beraten sie, so wirr sind ihre Gedanken. Schließlich nehmen sie zwei Drittel des Inhalts heraus und verstecken ihn im Gestrüpp. Der Hund bleibt als Wächter zurück; Jupiter schärft ihm ein, nicht von der Stelle zu weichen und keinen Laut zu geben. Mit der leichteren Kiste eilen sie heim.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Zweimal durch die Nacht: Lege jedes Ereignis auf seine Uhrzeit.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1 Uhr"
+    },
+    {
+     "id": "g2",
+     "label": "bis 2 Uhr"
+    },
+    {
+     "id": "g3",
+     "label": "kurz vor 4 Uhr"
+    },
+    {
+     "id": "g4",
+     "label": "Sonnenaufgang"
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Mit der Kiste in der Hütte angekommen"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Rast und Nachtmahl"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Mit drei Säcken wieder an der Grube"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Mit dem Rest des Schatzes zurück in der Hütte"
+    }
+   ],
+   "minZuege": 4,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Erst heim mit der Kiste, dann Rast, dann zurück mit den Säcken, am Ende das Morgenrot."
+   ],
+   "notiz": "Die Nacht (Teil 3): Mit der leichteren Kiste kommen sie morgens um ein Uhr in der Hütte an. Sie ruhen bis zwei und halten ihr Nachtmahl. Mit drei großen Säcken treffen sie kurz vor vier wieder an der Grube ein. Als die ersten Strahlen der Morgensonne die Baumspitzen röten, sind sie zurück in der Hütte."
+  }
+ ],
+ "aufloesung": "Den Rest des Schatzes teilen sie möglichst gleichmäßig auf drei Säcke auf, die sie zum Glück im Haus gefunden haben. Die Löcher lassen sie offen. Als die ersten Strahlen der Morgensonne die Baumspitzen röten, legen sie zum zweiten Mal ihre goldene Last ab. Sie sind völlig erschöpft, doch zu aufgeregt, um wirklich zu ruhen. Nach drei, vier Stunden unruhigen Schlafs stehen sie wie auf Verabredung auf, um den Schatz zu untersuchen.",
+ "belohnung": {
+  "ep": 150,
+  "perlen": 15,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Blendlaterne",
+  "text": "Eine Laterne, deren Licht man durch eine Klappe abdecken kann. Der Freund trägt zwei davon."
+ },
+ "bildLoesung": "buecher/poe/bilder/gk_09b_morgenrot.svg"
+}

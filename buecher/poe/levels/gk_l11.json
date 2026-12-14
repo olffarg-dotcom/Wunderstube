@@ -1,0 +1,130 @@
+{
+ "id": "gk_l11",
+ "kapitel": 1,
+ "kapitelTitel": "Der Goldkäfer",
+ "level": 11,
+ "titel": "Das Pergament",
+ "buch": "Der Goldkäfer (Übers. Gisela Etzel)",
+ "bild": "buecher/poe/bilder/gk_11_das-pergament.svg",
+ "szene": "„Erinnern Sie sich an meine Zeichnung?“, fragt Legrand. Der Fetzen war kein Papier, sondern feinstes Pergament. Als er es ins Feuer werfen wollte, sah er an der Stelle seines Käfers einen Totenkopf. Auf der Rückseite war seine eigene Zeichnung. Und er wusste genau: Als er zeichnete, war auf keiner Seite ein Schädel gewesen. Niemand hatte ihn gezeichnet. Wie also war er auf das Blatt gekommen?",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Legrands Kette: Ordne, wie er zum Pergament kam und was es zeigte.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    },
+    {
+     "id": "g7",
+     "label": "7."
+    },
+    {
+     "id": "g8",
+     "label": "Schluss"
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Am Festland zwickt der Käfer Legrand in den Finger"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Jupiter hebt ein Stück aus dem Sand und wickelt den Käfer hinein"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Daneben liegen die Reste eines alten Langbootes"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Leutnant G. nimmt den Käfer mit, das Pergament bleibt in Legrands Tasche"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Am Abend zeichnet Legrand auf das Pergament"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Der Hund springt, das Blatt kommt nahe ans Feuer"
+    },
+    {
+     "id": "k7",
+     "platz": "g7",
+     "text": "Die Hitze macht den Totenkopf sichtbar"
+    },
+    {
+     "id": "k8",
+     "platz": "g8",
+     "text": "Weiter erhitzt: In der Gegenecke erscheint ein Zicklein"
+    }
+   ],
+   "minZuege": 8,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Erst der Fund am Strand, dann der Abend am Feuer. Die Hitze macht sichtbar, was vorher unsichtbar war."
+   ],
+   "notiz": "Legrands Bericht (Teil 3): Der Käfer wurde an der Küste des Festlandes gefunden, etwa eine Meile östlich der Insel. Er kniff Legrand in den Finger. Jupiter hob ein Stück, das fast ganz im Sand lag, auf und wickelte den Käfer hinein. Nicht weit davon lagen die Reste eines Langbootes. Leutnant G. nahm den Käfer mit, das Pergament steckte Legrand ein. Am Abend zeichnete er darauf. Der Hund sprang den Freund an, die Hand mit dem Blatt lag nahe an der Glut. Hitze machte den Totenkopf sichtbar. Weiter erhitzt erschien in der Gegenecke ein Zicklein. Kid heißt auf Englisch Zicklein: Kapitän Kidd."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Kapitän Kidd",
+   "frage": "Warum steht das Zicklein für Kapitän Kidd?",
+   "optionen": [
+    {
+     "text": "Zicklein heißt auf Englisch kid.",
+     "richtig": true
+    },
+    {
+     "text": "Kidd hielt Ziegen an Bord."
+    },
+    {
+     "text": "Das Zicklein ist ein Piratenzeichen."
+    }
+   ],
+   "tipps": [
+    "† Das Zeichen ist ein Wortspiel: Name und Bild klingen gleich."
+   ]
+  }
+ ],
+ "aufloesung": "Der Totenkopf ist das Zeichen der Piraten, und Pergament nimmt man nur für Dinge, die lange halten sollen. Seit langem erzählt man sich an der Küste, Kidd habe hier einen Schatz vergraben. Weil man immer nur von Schatzsuchern hört, nie von Schatzfindern, glaubte Legrand, der Schatz liege noch in der Erde. Er wusch das Pergament mit warmem Wasser, legte es in eine Zinnpfanne über glühende Kohlen, und reihenweise erschienen Zeichen in roter Tinte, zwischen Totenkopf und Zicklein.",
+ "belohnung": {
+  "ep": 180,
+  "perlen": 18,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Geheimtinte",
+  "text": "Laut Legrand gibt es Tinten, die nach dem Abkühlen verschwinden und durch Hitze wieder sichtbar werden: grün aus Saflor in Königswasser, rot aus Kobalt in Salpetergeist."
+ },
+ "bildLoesung": "buecher/poe/bilder/gk_11b_totenkopf-und-zicklein.svg"
+}

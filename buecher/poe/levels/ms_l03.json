@@ -1,0 +1,128 @@
+{
+ "id": "ms_l03",
+ "kapitel": 3,
+ "kapitelTitel": "Hinab in den Maelström",
+ "level": 3,
+ "titel": "Drei Brüder",
+ "buch": "Hinab in den Maelström (Übers. Gisela Etzel)",
+ "bild": "buecher/poe/bilder/ms_03_drei-brueder.svg",
+ "szene": "„Meine beiden Brüder und ich besaßen eine Schmack von etwa siebzig Tonnen“, erzählt der Fischer. „Wir fischten zwischen den Inseln hinter Moskoe, nahe bei Vurrgh. Dort gibt es die besten Fische, und an einem Tag fingen wir so viel wie ängstlichere Fischer in einer Woche. Wir waren die einzigen, die es wagten.“ Ihr Ankerplatz lag in einer Bucht, fünf Meilen entfernt. Hinüber fuhren sie nur bei schönem Wetter und nur in der Viertelstunde Totwasser zwischen Ebbe und Flut.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Überfahrt im Totwasser: Ziehe den Weg vom Ankerplatz weit oberhalb des Strudels zu den Fischplätzen. Nur eine Viertelstunde Zeit!",
+   "breite": 7,
+   "hoehe": 11,
+   "wegpunkte": [
+    {
+     "x": 6,
+     "y": 9,
+     "name": "Ankerplatz in der Bucht"
+    },
+    {
+     "x": 4,
+     "y": 2,
+     "name": "Über den Hauptkanal, weit oberhalb"
+    },
+    {
+     "x": 0,
+     "y": 5,
+     "name": "Fischplatz bei Otterholm"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 2,
+     "y": 5,
+     "kurz": "M",
+     "name": "Strudel des Moskoeström"
+    },
+    {
+     "x": 3,
+     "y": 5,
+     "kurz": "M",
+     "name": "Strudel des Moskoeström"
+    },
+    {
+     "x": 2,
+     "y": 6,
+     "kurz": "M",
+     "name": "Strudel des Moskoeström"
+    },
+    {
+     "x": 3,
+     "y": 6,
+     "kurz": "M",
+     "name": "Strudel des Moskoeström"
+    },
+    {
+     "x": 2,
+     "y": 4,
+     "kurz": "M",
+     "name": "Strudel des Moskoeström"
+    },
+    {
+     "x": 3,
+     "y": 4,
+     "kurz": "M",
+     "name": "Strudel des Moskoeström"
+    },
+    {
+     "x": 4,
+     "y": 5,
+     "kurz": "M",
+     "name": "Strudel des Moskoeström"
+    },
+    {
+     "x": 1,
+     "y": 5,
+     "kurz": "M",
+     "name": "Strudel des Moskoeström"
+    },
+    {
+     "x": 0,
+     "y": 7,
+     "kurz": "V",
+     "name": "Klippen vor Vurrgh"
+    },
+    {
+     "x": 1,
+     "y": 8,
+     "kurz": "V",
+     "name": "Klippen vor Vurrgh"
+    },
+    {
+     "x": 0,
+     "y": 8,
+     "kurz": "V",
+     "name": "Klippen vor Vurrgh"
+    },
+    {
+     "x": 5,
+     "y": 3,
+     "kurz": "B",
+     "name": "Brandung an den Felsen"
+    }
+   ],
+   "zuglimitPuffer": 3,
+   "rasterHinweis": "† Lage von Inseln und Strudel vereinfacht",
+   "tipps": [
+    "† Fahre zuerst nach Norden über den Kanal, weit weg vom Strudel, und dann nach Westen zum Fischplatz."
+   ],
+   "minZuege": 16,
+   "notiz": "Die Fahrt: Der Ankerplatz lag in einer Bucht, fünf Meilen entfernt. Bei schönem Wetter nutzten sie die Viertelstunde Totwasser, um über den Hauptkanal des Moskoeström weit oberhalb des Strudels zu segeln, und ankerten in der Nähe von Otterholm oder Sandflesen."
+  }
+ ],
+ "aufloesung": "Sie fuhren nur, wenn sie für Hin- und Rückweg auf festen Wind zählen konnten. Zweimal in sechs Jahren mussten sie wegen Windstille die Nacht draußen bleiben. Einmal saßen sie fast eine Woche bei den Fischplätzen fest, weil ein Sturm die Überfahrt verbot; eine zufällige Gegenströmung trieb sie in den Schutz von Flimen. Der älteste Bruder hatte einen achtzehnjährigen Sohn, der Fischer selbst zwei kräftige Jungen. Mitgenommen haben sie die Söhne nie: Es war ein zu großes Wagnis.",
+ "belohnung": {
+  "ep": 150,
+  "perlen": 15,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Totwasser",
+  "text": "Die kurze Ruhezeit beim Wechsel von Ebbe und Flut. Am Moskoeström dauert sie etwa eine Viertelstunde."
+ },
+ "bildLoesung": "buecher/poe/bilder/ms_03b_bei-den-fischplaetzen.svg"
+}

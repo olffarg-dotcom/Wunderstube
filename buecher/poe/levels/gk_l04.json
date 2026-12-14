@@ -1,0 +1,107 @@
+{
+ "id": "gk_l04",
+ "kapitel": 1,
+ "kapitelTitel": "Der Goldkäfer",
+ "level": 4,
+ "titel": "Sichel und Spaten",
+ "buch": "Der Goldkäfer (Übers. Gisela Etzel)",
+ "bild": "buecher/poe/bilder/gk_04_sichel-und-spaten.svg",
+ "szene": "Im Boot liegen eine Sichel und zwei Spaten, ganz neu. Jupiter hat sie für Legrand kaufen müssen; wozu, weiß er nicht. Gegen drei Uhr nachmittags erreichen sie die Hütte. Legrand ist geisterhaft bleich, seine Augen leuchten. Den Käfer hat er von Leutnant G. zurück. „Jupiter hatte recht“, sagt er ernst. „Der Käfer ist ganz von Gold. Er soll mein Glück machen und mich in mein Erbgut wieder einsetzen.“ Der Freund prüft den Käfer: zwei runde schwarze Flecken oben, ein länglicher unten, Flügel wie poliertes Gold, und er ist auffallend schwer.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "ueberzeugen",
+   "aufgabe": "Antworte Legrand so, wie sein Freund es tut. Antwortkarte antippen oder nach oben wischen.",
+   "gegenueber": "Legrand",
+   "anzeige": "Fassung des Freundes†",
+   "stufen": [
+    "besorgt†",
+    "ratlos†",
+    "Versprechen"
+   ],
+   "reaktion": "Legrand lächelt nur.†",
+   "runden": [
+    {
+     "einwand": "Ich schickte nach Ihnen, damit Sie mir auf dem Glücksweg helfen, den das Schicksal und der Käfer zeigen.",
+     "karten": [
+      {
+       "text": "Sie sind leidend. Gehen Sie ins Bett, ich bleibe ein paar Tage bei Ihnen.",
+       "richtig": true
+      },
+      {
+       "text": "† Wie viel Gold bekomme ich davon?"
+      },
+      {
+       "text": "† Dann gehen wir sofort, ohne Werkzeug."
+      }
+     ],
+     "antwort": "Fühlen Sie meinen Puls!"
+    },
+    {
+     "einwand": "Fühlen Sie meinen Puls! (Kein Fieber.)",
+     "karten": [
+      {
+       "text": "Man kann krank sein, auch ohne Fieber zu haben.",
+       "richtig": true
+      },
+      {
+       "text": "† Dann sind Sie gesund, und alles ist gut."
+      },
+      {
+       "text": "† Ihr Puls ist viel zu schnell."
+      }
+     ],
+     "antwort": "Ich fühle mich so wohl, wie es bei dieser Aufregung nur geht. Nehmen Sie mir die Aufregung ab."
+    },
+    {
+     "einwand": "Jupiter und ich wandern in die Hügel. Wir brauchen einen Menschen, dem wir vertrauen. Sie sind der einzige.",
+     "karten": [
+      {
+       "text": "Bei einem so unsinnigen Vorhaben übernehme ich keine Rolle.",
+       "richtig": true
+      },
+      {
+       "text": "† Ich komme gern, ich liebe Wanderungen."
+      },
+      {
+       "text": "† Nehmen Sie lieber Leutnant G. mit."
+      }
+     ],
+     "antwort": "Tut mir leid. Dann müssen wir es allein versuchen."
+    },
+    {
+     "einwand": "Dann müssen wir es allein versuchen.",
+     "karten": [
+      {
+       "text": "Wie lange? Versprechen Sie mir, danach heimzukehren und meinem Rat zu folgen.",
+       "richtig": true
+      },
+      {
+       "text": "† Gut, dann warte ich hier."
+      },
+      {
+       "text": "† Ich hole den Arzt aus Charleston."
+      }
+     ],
+     "antwort": "Ja, ich verspreche es! Und nun lassen Sie uns gehen."
+    }
+   ],
+   "tipps": [
+    "† Der Freund sorgt sich um Legrands Gesundheit. Er lehnt erst ab und verlangt dann ein Versprechen."
+   ],
+   "festeHaltung": "Legrand: entschlossen",
+   "notiz": "Das Gespräch (Teil 2): Legrand: „Ich schickte nach Ihnen, damit ich Ihren Rat und Beistand erhielte.“ Der Freund: Er sei leidend, solle ins Bett gehen, er bleibe ein paar Tage. Legrand: „Fühlen Sie meinen Puls!“ – kein Fieber. Der Freund: „Sie könnten krank sein, auch ohne Fieber zu haben.“ Legrand will mit Jupiter in die Hügel und braucht einen Menschen, dem er vertraut. Der Freund: „Bei einem so unsinnigen Vorhaben kann ich keine Rolle übernehmen.“ – „Dann müssen wir es allein versuchen.“ Der Freund: Wie lange? Ob er verspreche, danach heimzukehren und seinem Rat zu folgen. – „Ja, ich verspreche es!“"
+  }
+ ],
+ "aufloesung": "„Ja, ich verspreche es! Und nun lassen Sie uns gehen, wir haben keine Zeit zu verlieren.“ Sie wollen die ganze Nacht fortbleiben und bei Sonnenaufgang zurück sein. Mit schwerem Herzen begleitet der Freund Legrand.",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 12,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Hugenotten",
+  "text": "Französische Protestanten. Viele verließen im 17. Jahrhundert Frankreich; Legrands Familie stammt von ihnen ab. Sachinfo†."
+ },
+ "bildLoesung": "buecher/poe/bilder/gk_04b_das-versprechen.svg"
+}

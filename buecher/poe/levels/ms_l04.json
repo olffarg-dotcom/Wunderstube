@@ -1,0 +1,130 @@
+{
+ "id": "ms_l04",
+ "kapitel": 3,
+ "kapitelTitel": "Hinab in den Maelström",
+ "level": 4,
+ "titel": "Der zehnte Juli",
+ "buch": "Hinab in den Maelström (Übers. Gisela Etzel)",
+ "bild": "buecher/poe/bilder/ms_04_der-zehnte-juli.svg",
+ "szene": "„In wenigen Tagen sind es drei Jahre. Es war der zehnte Juli. Am Vormittag und bis in den späten Nachmittag wehte ein sanfter Südwest, die Sonne schien. Gegen zwei Uhr waren wir zu den Inseln hinübergefahren und hatten das Boot bald voller Fische, mehr als je zuvor. Um sieben lichteten wir den Anker. Das Totwasser kam nach unserer Erfahrung um acht.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Der zehnte Juli: Ordne, was nach dem Ankerlichten geschah.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    },
+    {
+     "id": "g7",
+     "label": "7."
+    },
+    {
+     "id": "g8",
+     "label": "Schluss"
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Frischer Wind von Steuerbord, eilige Fahrt"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Eine Brise vom Helseggen treibt sie zurück"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Am Horizont eine kupferfarbene Wolke"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Der Wind legt sich, Totenstille"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "In einer Minute ist der Sturm da"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "In zwei Minuten ist der Himmel schwarz"
+    },
+    {
+     "id": "k7",
+     "platz": "g7",
+     "text": "Beim ersten Stoß gehen die Masten über Bord"
+    },
+    {
+     "id": "k8",
+     "platz": "g8",
+     "text": "Der ältere Bruder ruft: „Moskoeström!“"
+    }
+   ],
+   "minZuege": 8,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Erst guter Wind, dann der seltsame Gegenwind, die Wolke, die Stille – und dann der Sturm."
+   ],
+   "notiz": "Der zehnte Juli: Um sieben lichteten sie den Anker; das Totwasser kam nach ihrer Erfahrung um acht. Zuerst ein frischer Wind von Steuerbord und eilige Fahrt. Dann trieb sie eine Brise vom Helseggen zurück. Eine kupferfarbene Wolke stieg auf. Der Wind legte sich, Totenstille. In kaum einer Minute war der Sturm da, in kaum zweien der Himmel schwarz. Beim ersten Stoß flogen beide Masten über Bord. Der ältere Bruder schrie: „Moskoeström!“ Später im Mondlicht: Die Uhr war um sieben stehengeblieben. Die Zeit des Totwassers war vorüber."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Die Uhr im Mondlicht",
+   "frage": "Die Uhr ist stehengeblieben. Sie zeigt sieben. Was bedeutet das?",
+   "optionen": [
+    {
+     "text": "Es ist längst später. Das Totwasser ist vorbei.",
+     "richtig": true
+    },
+    {
+     "text": "Es ist sieben, sie haben noch eine Stunde."
+    },
+    {
+     "text": "Die Uhr ist nur nass geworden, sonst nichts."
+    }
+   ],
+   "tipps": [
+    "† Um sieben lichteten sie den Anker. Seitdem ist viel Zeit vergangen."
+   ]
+  }
+ ],
+ "aufloesung": "Mit dem Hauptmast ging der jüngste Bruder über Bord; er hatte sich zur Sicherheit daran festgebunden. Das Boot hatte ein geschlossenes Deck, und die Luke war zu, sonst wären sie sofort gesunken. Der Fischer lag flach an Deck, die Füße gegen das Schandeck gestemmt, die Hände um einen Ringbolzen. Mitten im schwarzen Himmel brach ein rundes Stück Blau auf, und der Vollmond schien hindurch. Als der Fischer seine Uhr ins Mondlicht hielt, sah er, dass sie um sieben stehengeblieben war. Das Totwasser war vorbei, und der Strudel tobte in voller Wut.",
+ "belohnung": {
+  "ep": 150,
+  "perlen": 15,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Schmack",
+  "text": "Ein kleines Segelschiff für die Küstenfischerei. Die Brüder hatten eine mit etwa siebzig Tonnen Tragfähigkeit."
+ },
+ "bildLoesung": "buecher/poe/bilder/ms_04b_die-uhr.svg"
+}
