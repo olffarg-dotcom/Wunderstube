@@ -1,0 +1,167 @@
+#!/usr/bin/env python3
+"""Original-Hörbücher für weitere Bücher (vollständiger Text wörtlich, nur Erzählerstimme), wie tools/erzeugen/original.py
+für Nautilus. Bisher: Poe-Band (Etzel) und Die Schatzinsel (Conrad).
+
+Schreibt je Buch
+  buecher/<id>/original/b1kNN.js          – je Kapitel: Titel + Teile [{id, bild, text}] (Buecher.original(...))
+  buecher/<id>/original/index.json        – Kapitelliste für bundle.mjs (→ buch.original)
+  tools/hoerfassung/original-texte-<id>.json – Teil-ID → Sprechtext (Vorlage für buch.py; Audio original/<teilId>.m4a)
+Bilder: Die Szenen- und Lösungsbilder der Level werden der Reihe nach im zugehörigen Abschnitt (Erzählung bzw. Buchteil)
+dem Absatz mit der größten Wortüberschneidung zugeordnet (aufsteigend, damit die Reihenfolge der Level erhalten bleibt).
+Sprechtext: Zeilen, die fast nur aus Zeichen der Geheimschrift bestehen (Poe, Goldkäfer), werden nicht vorgelesen,
+sondern durch einen Hinweis ersetzt († Ergänzung ohne Buchgrundlage, nur im Audio); der angezeigte Text bleibt wörtlich.
+Aufruf: python3 tools/erzeugen/original_weitere.py [max. Zeichen je Teil, Standard 4500]"""
+import glob, json, os, re, sys
+
+APP = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..'))
+QUELLE = '/mnt/project-files/knowledge'
+MAX = int(sys.argv[1]) if len(sys.argv) > 1 else 4500
+ZAHLWORT = ['Erster', 'Zweiter', 'Dritter', 'Vierter', 'Fünfter', 'Sechster']
+
+
+def absatz_ok(z):
+    return z and not z.startswith(('#', '![', '---')) and z != '* * *'
+
+
+def poe_lesen(pfad):
+    """Kapitel = Erzählung („# Titel“); die „## … – Teil N“-Köpfe sind nur Seitenumbrüche der Vorlage."""
+    kap, aus = None, []
+    for z in open(pfad, encoding='utf-8').read().split('\n'):
+        z = z.strip()
+        if z.startswith('# ') and not z.startswith('# Edgar'):
+            kap = {'nr': len(aus) + 1, 'titel': z[2:].strip(), 'kopf': z[2:].strip() + '.', 'absaetze': []}
+            aus.append(kap); continue
+        if kap and absatz_ok(z):
+            kap['absaetze'].append(re.sub(r'\s+', ' ', z))
+    return aus
+
+
+def schatzinsel_lesen(pfad, teile):
+    """Kapitel ab „#### Erstes Kapitel“; die Zeilen direkt darunter bis zur Leerzeile sind der Titel
+    (bei Kap. 16–19 zuerst „Der Doktor setzt die Erzählung fort:“ o. ä. – das wird als erster Absatz mitgelesen)."""
+    zeilen = open(pfad, encoding='utf-8').read().split('\n')
+    kap, aus, i = None, [], 0
+    while i < len(zeilen):
+        z = zeilen[i].strip()
+        if z.startswith('#### ') and 'Kapitel' in z:
+            j, kopf = i + 1, []
+            while j < len(zeilen) and zeilen[j].strip(): kopf.append(zeilen[j].strip()); j += 1
+            nr = len(aus) + 1
+            titel = kopf[-1].rstrip('.') if kopf else ''
+            sprech = f'Kapitel {nr}. {titel}.'
+            if nr in teile: sprech = f'{ZAHLWORT[teile[nr][0] - 1]} Teil. {teile[nr][1]}. ' + sprech
+            kap = {'nr': nr, 'titel': titel, 'kopf': sprech, 'absaetze': [re.sub(r'\s+', ' ', k) for k in kopf[:-1]]}
+            aus.append(kap); i = j; continue
+        if kap and absatz_ok(z):
+            kap['absaetze'].append(re.sub(r'\s+', ' ', z))
+        i += 1
+    return aus
+
+
+WORT = re.compile(r'[A-Za-zÄÖÜäöüß]{6,}')
+def woerter(t): return {w.lower() for w in WORT.findall(t or '')}
+
+
+def geheimschrift(t):
+    zeichen = sum(1 for c in t if not (c.isalpha() or c.isspace() or c in '.,;:!?»«–-\'"()„“'))
+    return len(t) > 30 and zeichen / len(t) > 0.25
+
+
+def sprechfassung(absaetze):
+    return '\n\n'.join('(Hier folgt im Buch die Geheimschrift.)' if geheimschrift(a) else a for a in absaetze)
+
+
+def anker_setzen(absaetze, levels):
+    """absaetze: [(kapIndex, absatzIndex, text)] eines Abschnitts; levels in Spielreihenfolge → {(kap, abs): bild}.
+    Streng aufsteigende Zuordnung mit größter Gesamt-Wortüberschneidung (dynamische Programmierung)."""
+    bilder = [x for lv in levels for x in ((lv.get('titel', '') + ' ' + lv.get('szene', ''), lv.get('bild')),
+                                           (lv.get('aufloesung', ''), lv.get('bildLoesung'))) if x[1]]
+    m, n = len(bilder), len(absaetze)
+    if not m or n < m: return {}
+    aw = [woerter(t) for _, _, t in absaetze]
+    wert = [[len(woerter(t) & aw[p]) / (1 + len(aw[p])) ** 0.3 for p in range(n)] for t, _ in bilder]
+    NEG = float('-inf')
+    best = [[NEG] * n for _ in range(m)]; zur = [[-1] * n for _ in range(m)]
+    for p in range(n): best[0][p] = wert[0][p]
+    for i in range(1, m):
+        mx, arg = NEG, -1
+        for p in range(n):
+            if p > 0 and best[i - 1][p - 1] > mx: mx, arg = best[i - 1][p - 1], p - 1
+            if arg >= 0: best[i][p], zur[i][p] = mx + wert[i][p], arg
+    p = max(range(n), key=lambda q: best[m - 1][q]); pos = [0] * m
+    for i in range(m - 1, -1, -1): pos[i] = p; p = zur[i][p]
+    return {(absaetze[q][0], absaetze[q][1]): bilder[i][1] for i, q in enumerate(pos)}
+
+
+def schreiben(buch_id, kapitel, anker, quelle_hinweis):
+    odir = os.path.join(APP, 'buecher', buch_id, 'original'); os.makedirs(odir, exist_ok=True)
+    for f in glob.glob(os.path.join(odir, 'b*k*.js')): os.remove(f)
+    # Vor dem ersten Anker (Kapitelkopf, Anfang) schon das erste Bild des Buches zeigen
+    erste = min(anker.items(), key=lambda x: x[0])[1] if anker else None
+    index, texte, bild = [], {}, erste
+    for ki, k in enumerate(kapitel):
+        k['id'] = f'b1k{k["nr"]:02d}'
+        an = {a: b for (kk, a), b in anker.items() if kk == ki}
+        if 0 in an: bild = an[0]
+        teile, puffer, start_bild = [], [k['kopf']], bild
+
+        def abschliessen():
+            if puffer:
+                tid = f'{k["id"]}_{len(teile) + 1:02d}'
+                teile.append({'id': tid, 'bild': start_bild, 'text': '\n'.join(puffer)}); texte[tid] = sprechfassung(puffer)
+        for idx, absatz in enumerate(k['absaetze']):
+            if idx in an and idx > 0:
+                abschliessen(); puffer = []; bild = an[idx]; start_bild = bild
+            if puffer and sum(len(p) for p in puffer) + len(absatz) > MAX:
+                abschliessen(); puffer = []; start_bild = bild
+            puffer.append(absatz)
+        abschliessen()
+        eintrag = {'id': k['id'], 'band': 1, 'nr': k['nr'], 'titel': k['titel'], 'teile': teile}
+        open(os.path.join(odir, k['id'] + '.js'), 'w', encoding='utf-8').write(
+            f'// AUTOMATISCH ERZEUGT von tools/erzeugen/original_weitere.py – {quelle_hinweis} wörtlich\n'
+            f'Buecher.original("{buch_id}", ' + json.dumps(eintrag, ensure_ascii=False) + ');\n')
+        index.append({'id': k['id'], 'band': 1, 'nr': k['nr'], 'titel': k['titel'], 'teile': [t['id'] for t in teile],
+                      'zeichen': sum(len(t['text']) for t in teile), 'bilder': len(an)})
+    json.dump(index, open(os.path.join(odir, 'index.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
+    json.dump(texte, open(os.path.join(APP, 'tools', 'hoerfassung', f'original-texte-{buch_id}.json'), 'w', encoding='utf-8'),
+              ensure_ascii=False, indent=0)
+    z = sum(e['zeichen'] for e in index)
+    print(f'Original {buch_id}: {len(index)} Kapitel, {len(texte)} Teile, {z} Zeichen (ca. {z / 16.3 / 3600:.1f} h), '
+          f'{sum(e["bilder"] for e in index)} Bildanker')
+
+
+def levels(buch_id):
+    return [json.load(open(p, encoding='utf-8')) for p in sorted(glob.glob(os.path.join(APP, 'buecher', buch_id, 'levels', '*.json')))]
+
+
+def poe():
+    pfad = os.path.join(QUELLE, 'poe-band-etzel.md')
+    if not os.path.exists(pfad): return
+    kapitel, lv = poe_lesen(pfad), levels('poe')
+    anker = {}
+    for ki, praefix in enumerate(['gk', 'br', 'ms']):
+        absaetze = [(ki, a, t) for a, t in enumerate(kapitel[ki]['absaetze'])]
+        reihe = sorted([l for l in lv if l['id'].startswith(praefix + '_')], key=lambda l: l['id'])
+        anker.update(anker_setzen(absaetze, reihe))
+    schreiben('poe', kapitel, anker, 'Etzel-Übersetzung')
+
+
+def schatzinsel():
+    pfad = os.path.join(QUELLE, 'die-schatzinsel-2.md')
+    if not os.path.exists(pfad): return
+    lv = levels('schatzinsel')
+    # Buchteile nach Stevenson: I Kap. 1–6, II 7–12, III 13–15, IV 16–21, V 22–27, VI 28–34; Titel wie im Spiel (kapitelTitel)
+    start = {1: 1, 2: 7, 3: 13, 4: 16, 5: 22, 6: 28}
+    titel = {l['kapitel']: l['kapitelTitel'] for l in lv}
+    kapitel = schatzinsel_lesen(pfad, {k: (t, titel.get(t, '')) for t, k in start.items()})
+    anker = {}
+    grenzen = list(start.values()) + [len(kapitel) + 1]
+    for t in range(1, 7):
+        absaetze = [(ki, a, txt) for ki in range(grenzen[t - 1] - 1, grenzen[t] - 1) for a, txt in enumerate(kapitel[ki]['absaetze'])]
+        reihe = sorted([l for l in lv if l['kapitel'] == t], key=lambda l: l['id'])
+        anker.update(anker_setzen(absaetze, reihe))
+    schreiben('schatzinsel', kapitel, anker, 'Conrad-Übersetzung')
+
+
+poe()
+schatzinsel()

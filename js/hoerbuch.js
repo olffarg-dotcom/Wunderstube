@@ -94,7 +94,7 @@
 
     function zeigeBild(url) {
       const alt = wechsel % 2 ? bildB : bildA, neu = wechsel % 2 ? bildA : bildB;
-      if (alt.dataset.url === url) return;
+      if (!url || alt.dataset.url === url) return;
       wechsel++;
       neu.dataset.url = url; neu.style.backgroundImage = `url('${url}')`;
       neu.classList.toggle('links', wechsel % 2 === 0);
@@ -284,9 +284,9 @@
         buch.originalCodeHash ? codeFeld(buch, () => { zu(); auswahl('original'); }) : null];
       const p = gemerkt('original', buch.id), kapVon = p && buch.original.find(k => k.teile.includes(p.pos));
       return [kapVon ? weiterKnopf(p, () => original(buch, kapVon.id, p)) : null,
-        $('p', { class: 'hinweis-klein', text: `Der vollständige Text von ${buch.autor || 'dem Autor'} (Übersetzung Hartleben), ${buch.original.length} Kapitel, ca. ${Math.round(buch.original.reduce((a, k) => a + k.zeichen, 0) / 16.3 / 3600)} Stunden, mit den Bildern an passender Stelle.` }),
+        $('p', { class: 'hinweis-klein', text: `Der vollständige Text von ${buch.autor || 'dem Autor'} (Übersetzung ${buch.uebersetzung || 'Hartleben'}), ${buch.original.length} Kapitel, ca. ${Math.round(buch.original.reduce((a, k) => a + k.zeichen, 0) / 16.3 / 3600)} Stunden, mit den Bildern an passender Stelle.` }),
         $('div', { class: 'hb-liste' }, buch.original.map(k => $('button', { class: 'levelknopf' + (kapVon && kapVon.id === k.id ? ' aktuell' : ''), onclick: () => { zu(); original(buch, k.id); } },
-          $('span', { text: `${k.band === 1 ? 'I' : 'II'}.${k.nr} ${k.titel}` }), $('span', { class: 'sterne', text: `${Math.round(k.zeichen / 16.3 / 60)} min` }))))];
+          $('span', { text: buch.original.some(x => x.band > 1) ? `${k.band === 1 ? 'I' : 'II'}.${k.nr} ${k.titel}` : buch.original.length > 3 ? `${k.nr}. ${k.titel}` : k.titel }), $('span', { class: 'sterne', text: `${Math.round(k.zeichen / 16.3 / 60)} min` }))))];
     }
     const inhalt = $('div', { class: 'hb-inhalt' });
     const reiterKnopf = (id, text) => $('button', { class: 'hb-reiter' + (reiter === id ? ' aktiv' : ''), role: 'tab', 'aria-selected': String(reiter === id),
@@ -328,10 +328,10 @@
     let daten;
     try { daten = await Promise.all(kap.map(k => Buecher.ladeOriginal(buch.id, k.id))); }
     catch (e) { Spiel.meldung('Hörbuch konnte nicht geladen werden. Bitte mit dem Internet verbinden.', 3500); return; }
-    const liste = [];
+    const liste = [], baende = buch.original.some(x => x.band > 1), erzaehlungen = buch.original.length <= 3;
     for (const k of daten) k.teile.forEach((t, n) => liste.push({ art: 'original', pos: t.id, bild: t.bild, kopf: k.titel, text: t.text.replace(/\n/g, ' '),
-      stand: `${k.band === 1 ? 'Erster' : 'Zweiter'} Band · Kapitel ${k.nr} · ${n + 1}/${k.teile.length}`,
-      meta: `${k.nr}. ${k.titel}`, album: `${k.band === 1 ? 'Erster' : 'Zweiter'} Band`, buchTitel: buch.titel,
+      stand: `${baende ? (k.band === 1 ? 'Erster Band · ' : 'Zweiter Band · ') : ''}${erzaehlungen ? k.titel : 'Kapitel ' + k.nr} · ${n + 1}/${k.teile.length}`,
+      meta: erzaehlungen ? k.titel : `${k.nr}. ${k.titel}`, album: baende ? `${k.band === 1 ? 'Erster' : 'Zweiter'} Band` : 'Original', buchTitel: buch.titel,
       audio: (buch.originalAudio || {})[t.id] }));
     const start = fortsetzen ? Math.max(0, liste.findIndex(a => a.pos === fortsetzen.pos)) : 0;
     spielen(liste, { start, satz: fortsetzen && fortsetzen.satz, zeit: fortsetzen && fortsetzen.zeit, merke: merker('original', buch.id) });
