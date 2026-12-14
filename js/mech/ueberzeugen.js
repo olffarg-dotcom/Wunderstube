@@ -1,15 +1,16 @@
 /* Mechanik 7 Überzeugen – Wortduell (mechaniken-v0.1, Abschn. 7).
    Eine Runde: Einwand → 3 Antwortkarten (eine aus dem Buch). Falsch = Fassungspunkt, danach kommt die Buchantwort.
-   Eine Karte mit "rechnung" ist gesperrt, bis die Rechenkette am Zahlenrad gelöst ist. */
+   Eine Karte mit "rechnung" ist gesperrt, bis die Rechenkette am Zahlenrad gelöst ist.
+   Das Gespräch steht als Verlauf untereinander (nachlesbar); nach jeder Runde geht es erst mit „Weiter“ weiter. */
 (function () {
   'use strict';
-  const { $, warte } = Spiel.hilfen;
+  const { $ } = Spiel.hilfen;
 
   class Ueberzeugen {
     constructor(feld, sd, ctx) {
       this.sd = sd; this.ctx = ctx; this.runde = 0; this.wert = 0;
       this.elLeiste = $('div', { class: 'duell-leiste' });
-      this.elBlase = $('div', { class: 'blase', role: 'status' });
+      this.elBlase = $('div', { class: 'blase verlauf', role: 'log', 'aria-live': 'polite' });
       this.elKarten = $('div', { class: 'duell-karten' });
       feld.append(this.elLeiste, this.elBlase, this.elKarten);
       this.zeichneLeiste();
@@ -27,7 +28,8 @@
     starteRunde() {
       const r = this.sd.runden[this.runde];
       this.gesperrt = !!r.rechnung; this.gespielt = false;
-      this.elBlase.replaceChildren($('b', { text: this.sd.gegenueber + ': ' }), $('span', { text: `„${r.einwand}“` }));
+      if (this.runde > 0) this.elBlase.append($('hr', { class: 'runde-trenner' }));
+      this.sag(this.sd.gegenueber, `„${r.einwand}“`);
       this.karten = this.ctx.mischen(r.karten);
       this.zeigeKarten();
       this.bedenkzeit(r);
@@ -36,7 +38,7 @@
       clearInterval(this.uhr);
       if (!r.bedenkzeit || this.ctx.ruhig) return;
       let ms = r.bedenkzeit * 1000;
-      const el = $('div', { class: 'bedenkzeit', role: 'timer' }); this.elBlase.append(el);
+      const el = $('div', { class: 'bedenkzeit', role: 'timer' }); this.elBlase.append(el); el.scrollIntoView({ block: 'nearest' });
       const zeigen = () => { el.textContent = ms > 0 ? `Bedenkzeit ${Math.ceil(ms / 1000)} s` : 'Bedenkzeit abgelaufen'; };
       zeigen();
       this.uhr = setInterval(() => {
@@ -56,6 +58,11 @@
         el.addEventListener('pointerup', e => { if (y0 != null && y0 - e.clientY > 50 && !zu) { e.preventDefault(); this.spielen(k); } y0 = null; });
         return el;
       }));
+    }
+    // eine Zeile im Gesprächsverlauf
+    sag(wer, text, art) {
+      const z = $('p', { class: 'zeile' + (art ? ' ' + art : '') }, $('b', { text: wer + ': ' }), art === 'stumm' ? $('i', { text }) : $('span', { text }));
+      this.elBlase.append(z); this.elBlase.scrollTop = this.elBlase.scrollHeight;
     }
     rechnen() {
       if (this.ctx.pausiert) return;
@@ -78,26 +85,26 @@
       const r = this.sd.runden[this.runde], richtig = r.karten.find(x => x.richtig);
       this.elKarten.replaceChildren();
       clearInterval(this.uhr);
-      const arronax = t => this.elBlase.replaceChildren($('b', { text: 'Arronax: ' }),
-        richtig.stumm ? $('i', { text: richtig.stumm }) : $('span', { text: `„${t}“` }));
+      this.elBlase.querySelectorAll('.bedenkzeit').forEach(e => e.remove());
+      const buchwort = (wer) => richtig.stumm ? this.sag(wer, richtig.stumm, 'stumm') : this.sag(wer, `„${richtig.text}“`, 'buch');
       if (k.richtig) {
         this.wert++; this.zeichneLeiste();
-        arronax(k.text);
+        buchwort('Arronax');
       } else {
         this.wert = Math.max(0, this.wert - 1); this.zeichneLeiste();
-        this.elBlase.replaceChildren($('b', { text: this.sd.gegenueber + ': ' }), $('span', { text: k.reaktion || this.sd.reaktion || '…' }));
+        this.sag('Du', `„${k.text}“`, 'falsch');
+        this.sag(this.sd.gegenueber, k.reaktion || this.sd.reaktion || '…', 'reaktion');
         this.ctx.fehler();
-        if (this.ctx.pausiert) return;
-        await warte(1600);
-        this.elBlase.replaceChildren($('b', { text: 'Arronax (wie im Buch): ' }),
-          richtig.stumm ? $('i', { text: richtig.stumm }) : $('span', { text: `„${richtig.text}“` }));
+        buchwort('Arronax (wie im Buch)');
       }
-      await warte(1800);
-      if (r.antwort) { this.elBlase.replaceChildren($('b', { text: this.sd.gegenueber + ': ' }), $('span', { text: `„${r.antwort}“` })); await warte(1800); }
-      if (this.ctx.pausiert) return;
-      this.runde++;
-      if (this.runde < this.sd.runden.length) this.starteRunde();
-      else this.ctx.fertig();
+      if (r.antwort) this.sag(this.sd.gegenueber, `„${r.antwort}“`);
+      // Erst weiter, wenn man gelesen hat
+      const letzte = this.runde + 1 >= this.sd.runden.length;
+      this.elKarten.replaceChildren($('button', { class: 'haupt duell-weiter', text: letzte ? 'Gespräch beenden ▸' : 'Weiter ▸', onclick: () => {
+        if (this.ctx.pausiert) return;
+        this.runde++;
+        if (this.runde < this.sd.runden.length) this.starteRunde(); else this.ctx.fertig();
+      } }));
     }
     get kannTipp2() { return !this.gespielt; }
     stopp() { clearInterval(this.uhr); }
