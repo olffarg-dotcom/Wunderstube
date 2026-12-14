@@ -20,6 +20,8 @@ LISTE = os.path.join(APP, 'tools/hoerfassung/fabeln-liste.md')
 
 ERZAEHLER = 'Erzähler'
 ERZ_STIMME = 'Charon'
+# Florian 14.12.2026: nur EIN Sprecher, keine Figurenstimmen (Auszeichnung bleibt zur Prüfung erhalten)
+EIN_SPRECHER = True
 ERZ_STIL = ('Warm, lively German storyteller reading a classic fable or fairy tale aloud, clear articulation, '
             'natural pacing, keep old spellings and dialect words as written')
 # Stimmen je Typ (Gemini-Fertigstimmen; Geschlecht laut Google-Stimmenliste)
@@ -107,9 +109,11 @@ def plan():
         else:
             try:
                 e['teile'] = abschnitte(f['text'], a)
+                if EIN_SPRECHER:
+                    e['teile'] = [(ERZAEHLER, f['text'])]
             except Exception as ex:
                 e['fehler'] = str(ex)
-        e['hash'] = hashlib.sha1(json.dumps([f['titel'], f['autor'], f['text'], a, ERZ_STIMME, tts.MODELL],
+        e['hash'] = hashlib.sha1(json.dumps([f['titel'], f['autor'], f['text'], a, ERZ_STIMME, tts.MODELL, EIN_SPRECHER],
                                             ensure_ascii=False).encode()).hexdigest()[:12]
         alt = index.get(f['titel'])
         e['vertont'] = bool(alt and alt['hash'] == e['hash'] and os.path.exists(os.path.join(APP, alt['datei'])))
@@ -132,7 +136,7 @@ def schreibe(eintraege, index):
          f'**Stand:** {len(eintraege)} Texte · {n_a} ausgezeichnet · {n_v} vertont ({sek / 60:.0f} min)', '',
          '| Nr | Titel | Autor | Sprecher | Vertont | Rollen |', '|---|---|---|---|---|---|']
     for e in eintraege:
-        rollen = ', '.join(e['ausz'].get('rollen', {})) if e['ausz'] else ''
+        rollen = ', '.join(e['ausz'].get('rollen', {})) if e['ausz'] and not EIN_SPRECHER else ''
         z.append(f"| {e['nr']} | {e['titel']} | {e['autor']} | {'✓' if not e['fehler'] else '✗ ' + e['fehler']} | "
                  f"{'✓ ' + str(round(e['alt']['sek'])) + ' s' if e['vertont'] else '–'} | {rollen or 'nur Erzähler'} |")
     open(LISTE, 'w', encoding='utf-8').write('\n'.join(z) + '\n')
