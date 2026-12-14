@@ -1,0 +1,165 @@
+{
+ "id": "ss16_l10",
+ "kapitel": 16,
+ "kapitelTitel": "Am Silbersee",
+ "level": 10,
+ "titel": "Der Schatz im Silbersee",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss16_10_der-schatz-im-silbersee.svg",
+ "szene": "Winnetou kroch hinaus und kam zurück: Die Utahs hatten sich geteilt. Die einen hielten mit allen Pferden dort, wo der Weg aus dem Felsenkessel mündet. Die anderen hatten am Beginn des Canons einen Steinhaufen weggeräumt und verschwanden in einem Loch. »So kennen sie den unterirdischen Gang«, rief der große Bär, »und mein Geheimnis ist verraten! Sie wollen nach der Insel, um uns in den Rücken zu kommen, und sie wollen meine Schätze haben.«",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "abfolge",
+   "aufgabe": "Der Plan des großen Bären: Merke dir die Schritte.",
+   "bewegungen": [
+    "Winnetou wartet am Damm bei einem zentnerschweren Felsblock",
+    "Der große Bär, Old Firehand und Old Shatterhand rudern mit einem Feuerbrand zur Insel",
+    "Auf der Insel brennt der große Bär ein Feuer an – das Zeichen",
+    "Winnetou stößt an den Stein, der Felsen verschüttet den Gang zum Canon",
+    "Der Bär öffnet den Weg für das Seewasser in den Gang"
+   ],
+   "runden": [
+    5
+   ],
+   "anzeigeMs": 1600,
+   "tipps": [
+    "† Erst die Plätze, dann das Zeichen, dann der Felsen, zuletzt das Wasser."
+   ],
+   "notiz": "Der große Bär: »Sobald Winnetou von hier aus sieht, dass ich auf der Insel ein Feuer anbrenne, mag er an diesen Stein stoßen, worauf dieser Felsen hinab in das Wasser rollen wird.« – »Das Wasser sollte nicht nach außen in den Canon abfließen, sondern in das Innere der Insel dringen.« – Old Firehand: »Lass ihn herauf! Es ist des Fürchterlichen genug geschehen. Er wird seine Sünde eingestehen.« – Old Shatterhand: »Aber unsere Gefangenen, die sich hier nebenan befinden! Die ertrinken doch auch!« – »Die Mauer widersteht für einige Zeit. Dann freilich müssen wir sie herausholen.« – Zum Anführer: »Wir sind euch weit überlegen, aber wir wünschen nicht euer Blut, sondern wir wollen euch Frieden geben. Sprich mit ihnen, und dann kannst du wieder hierher zurückkehren.«"
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Entscheide wie die Westmänner.",
+   "frage": "Aus der Tiefe steigt das „lange Ohr“ mit einer Fackel. Der große Bär will ihn nicht heraufkommen lassen. Was sagt Old Firehand?",
+   "optionen": [
+    {
+     "text": "»Lass ihn herauf! Es ist des Fürchterlichen genug geschehen.«",
+     "richtig": true
+    },
+    {
+     "text": "»Er hat es verdient.«"
+    },
+    {
+     "text": "»Das geht uns nichts an.«"
+    }
+   ],
+   "tipps": [
+    "† »Er wird seine Sünde eingestehen.«"
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Entscheide wie die Westmänner.",
+   "frage": "Und die gefangenen Häuptlinge im Keller nebenan?",
+   "optionen": [
+    {
+     "text": "Sofort herausholen, ehe die dünne Mauer bricht.",
+     "richtig": true
+    },
+    {
+     "text": "Sie sind dort sicher."
+    },
+    {
+     "text": "Morgen holen."
+    }
+   ],
+   "tipps": [
+    "† Die Mauer hält nur eine Zeit lang."
+   ]
+  },
+  {
+   "mechanik": "ueberzeugen",
+   "aufgabe": "Bei Tagesanbruch: Sprich mit dem Anführer der übrigen Utahs wie Old Shatterhand.",
+   "gegenueber": "Der Anführer der Utahs",
+   "anzeige": "Haltung†",
+   "stufen": [
+    "misstrauisch†",
+    "zögernd†",
+    "friedlich†"
+   ],
+   "reaktion": "† Er hört zu.",
+   "runden": [
+    {
+     "einwand": "»Wo sind unsere Häuptlinge?«",
+     "karten": [
+      {
+       "text": "»Deine Häuptlinge sind unsere Geiseln.«",
+       "richtig": true
+      },
+      {
+       "text": "† »Ergebt euch, oder wir rächen uns!«"
+      },
+      {
+       "text": "† »Das sagen wir dir nicht.«"
+      }
+     ],
+     "antwort": "»Und unsere Krieger?«"
+    },
+    {
+     "einwand": "»Und die Krieger im Gang?«",
+     "karten": [
+      {
+       "text": "»Sie sind umgekommen. Nur das lange Ohr entkam.«",
+       "richtig": true
+      },
+      {
+       "text": "† »Die kommen bald.«"
+      },
+      {
+       "text": "† »Ergebt euch, oder wir rächen uns!«"
+      }
+     ],
+     "antwort": "»Dann kämpfen wir!«"
+    },
+    {
+     "einwand": "»Dann kämpfen wir!«",
+     "karten": [
+      {
+       "text": "»Die zweihundert Navajos sind eingetroffen. Wir sind euch weit überlegen – aber wir wünschen nicht euer Blut, sondern wollen euch Frieden geben.«",
+       "richtig": true
+      },
+      {
+       "text": "† »Ergebt euch, oder wir rächen uns!«"
+      },
+      {
+       "text": "† »Ja, kämpfen wir.«"
+      }
+     ],
+     "antwort": "»Wie soll ich dir trauen?«"
+    },
+    {
+     "einwand": "»Wie soll ich dir trauen?«",
+     "karten": [
+      {
+       "text": "»Komm mit und sprich selbst mit deinen Häuptlingen. Danach kannst du zurückkehren.«",
+       "richtig": true
+      },
+      {
+       "text": "† »Das musst du eben.«"
+      },
+      {
+       "text": "† »Gar nicht.«"
+      }
+     ],
+     "antwort": "Der Anführer willigt ein."
+    }
+   ],
+   "tipps": [
+    "† Ehrlich, stark – und friedlich."
+   ]
+  }
+ ],
+ "aufloesung": "Draußen auf dem See bildete sich ein Strudel: Das Wasser stürzte in den Gang, und die Utahs darin kamen ums Leben.† »Gräßlich! War das nicht zu umgehen?«, fragte Old Shatterhand. – »Nein. Es soll keiner entkommen, um zu erzählen, was er da unten gesehen hat. Die Schätze sind für die Menschen verloren; kein Sterblicher wird sie nun zu heben vermögen.« Nur das »lange Ohr« kam lebend herauf. Er gestand: Er hatte die beiden Bären unter der alten Lebenseiche belauscht, den Gang heimlich gefunden, und unten im Turm lag in Matten gehüllt ein Gott aus purem Gold. Er schwor zu schweigen. Die gefangenen Häuptlinge wurden gerettet, zehn Minuten bevor die Mauer brach.\nAm Morgen sagte der Anführer der Utahs: »Old Shatterhand kennt keine Hinterlist. Ich traue dir und gehe mit.« Nach langer Beratung ging die Friedenspfeife reihum: ewiger Friede zwischen Utahs, Navajos, Timbabatschen und den Weißen im Felsenkessel, keine Sühne, alle Gefangenen frei. Selbst dem großen Wolf wurde vergeben. Die Timbabatschen verkauften den Kessel für zwanzig Gewehre, zwanzig Pfund Pulver, zehn Decken, fünfzig Messer und dreißig Pfund Tabak; in Fillmore City wurde der Kauf beurkundet. Droll ließ durch Zeugen bestätigen, dass der rote Cornel tot war, und bekam seine Prämie. Bill und der Uncle blieben, der Lord zog weiter. Der kleine Bär war Ellens unzertrennlicher Begleiter. Bald floss das Wasser durch die Leitung, und jeden Abend wurde Gold gewogen. »Wenn's so fortgeht, werde ich das Bauerngut bald koofe könne«, flüsterte Droll. Und Frank: »Und meine Villa is mehrschtendeels schon fertig, wenigstens im Koppe. Ich habe geschprochen. Howgh!«",
+ "belohnung": {
+  "ep": 500,
+  "perlen": 50,
+  "hinweis": "† Platzhalter",
+  "titel": "Held vom Silbersee"
+ },
+ "logbuch": {
+  "titel": "Der Schatz im Silbersee",
+  "text": "Der Schatz bleibt für immer auf dem Grund der Insel. Reich werden die Freunde nicht durch ihn, sondern durch ehrliche Arbeit im Felsenkessel – und durch den Frieden, den Old Shatterhand immer wieder anbietet, auch wenn er gebrochen wird."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss16_10b_friede-am-silbersee.svg"
+}

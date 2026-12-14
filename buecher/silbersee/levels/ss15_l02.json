@@ -1,0 +1,45 @@
+{
+ "id": "ss15_l02",
+ "kapitel": 15,
+ "kapitelTitel": "Eine Indianerschlacht",
+ "level": 2,
+ "titel": "Das Gras richtet sich auf",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss15_02_das-gras-richtet-sich-auf.svg",
+ "szene": "Winnetou dachte schon weiter. Die Yampa-Utahs folgten ihnen. Sie sollten die Fährte des Cornels, die geradewegs ins Tal der Hirsche führte, für die Fährte der Weißen halten, damit sie nicht merkten, wenn der Zug später zur Seite auswich. »Darum dürfen sie nicht sehen, dass bereits vor uns Reiter hier gewesen sind.«",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "abfolge",
+   "aufgabe": "Das Gras richtet sich auf: Merke dir, wie die Spur verwischt wird.",
+   "bewegungen": [
+    "Auf der Fährte etwa hundert Schritte zurückgehen",
+    "Das niedergetretene Gras mit Wasser aus den Hüten begießen",
+    "Das Gras aufheben",
+    "Langsam rückwärts gehen und die Decken hinter sich herziehen",
+    "Über den Bach springen und aufsitzen",
+    "Den Rest tut die Sonne: Sie zieht das nasse Gras nach oben"
+   ],
+   "runden": [
+    3,
+    6
+   ],
+   "anzeigeMs": 1600,
+   "tipps": [
+    "† Zurückgehen, gießen, aufheben, glätten – den Rest macht die Sonne."
+   ],
+   "notiz": "Winnetou: »Sie müssen die Fährte des Cornels, welcher direkt nach dem Hirschtal geht, für die unsrige halten; dann werden sie derselben folgen und es nicht für möglich halten, dass wir zur Seite gegangen sind.« – »Diese Männer mögen das Gras aufheben und aus ihren Hüten mit Wasser begießen, denn wenn es nass ist, wird die Sonne es aufwärts ziehen.« – »Sie besprengten das Gras mit Wasser und richteten es auf, indem sie, langsam rückwärts schreitend, ihre Decken auf dem Boden hinter sich herzogen.«"
+  }
+ ],
+ "aufloesung": "Wer eine halbe Stunde später kam, musste glauben, nur eine einzige Fährte vor sich zu haben. Die gefangenen Häuptlinge hatten schweigend zugesehen. Feuerherz konnte nicht länger an sich halten: »Warum vertilgst du ihre Spur?« – »Deiner Krieger wegen. Sie sind hinter uns her, um uns zwischen sich und die Utahs im Tal der Hirsche zu nehmen. Wir haben die Zeichen gesehen, welche die beiden jungen Häuptlinge dir mit der Decke gaben.« Feuerherz erschrak und schwieg.",
+ "belohnung": {
+  "ep": 110,
+  "perlen": 11,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Fährte",
+  "text": "Die Spur, die Menschen und Tiere hinterlassen: geknicktes Gras, Hufabdrücke, verschobene Steine. Wer sie lesen kann, weiß, wie viele vorbeikamen, wann und wie eilig."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss15_02b_nur-eine-faehrte.svg"
+}

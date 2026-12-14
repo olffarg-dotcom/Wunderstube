@@ -1,0 +1,107 @@
+{
+ "id": "ss16_l02",
+ "kapitel": 16,
+ "kapitelTitel": "Am Silbersee",
+ "level": 2,
+ "titel": "Silber, Gold und Wasser",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss16_02_silber-gold-wasser.svg",
+ "szene": "Old Firehand zog lockere Steine aus der Felswand. Dahinter lag ein Riss. Er holte ein weißes, drahtähnliches Gebilde heraus. »Himmel! Das ist ja reines gediegenes Silber!«, rief Butler. Dann ein faustgroßes Erzstück, dann haselnussgroße Körner: »Nuggets, Gold!« Frank flüsterte: »Vetter, mir schuckert das Herz.« Er träumte von einer Villa an der Elbe, Droll von einem Bauerngut mit zwanzig Pferden und achtzig Kühen.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Silber, Gold und Wasser: Lege zu jeder Frage Butlers die Antwort. Eine Karte passt nirgends.",
+   "tafeln": [
+    {
+     "id": "woher",
+     "name": "Woher kommt Wasser?"
+    },
+    {
+     "id": "selbst",
+     "name": "Fließt es von selbst?"
+    },
+    {
+     "id": "leitung",
+     "name": "Wo läuft die Leitung?"
+    },
+    {
+     "id": "roehren",
+     "name": "Woraus die Röhren?"
+    },
+    {
+     "id": "wohin",
+     "name": "Wohin mit dem Wasser im Kessel?"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Aus dem Silbersee, zwei Stunden entfernt",
+     "passt": [
+      {
+       "tafel": "woher",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Ja – der See liegt bedeutend höher",
+     "passt": [
+      {
+       "tafel": "selbst",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Durch die Felsenenge, die nahe am See mündet",
+     "passt": [
+      {
+       "tafel": "leitung",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Zuerst aus Holz – der See ist ganz von Wald umgeben",
+     "passt": [
+      {
+       "tafel": "roehren",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Ein Pumpwerk hebt es hoch, dann läuft es durch die Spalte in den Canon",
+     "passt": [
+      {
+       "tafel": "wohin",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "»Das Gestein wird mit Hacke und Schaufel abgebaut«",
+     "passt": []
+    }
+   ],
+   "minZuege": 5,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Das Gestein wird mit Wasserspritzen bearbeitet."
+   ],
+   "notiz": "Butler: »Diese ungeheure Vertiefung wurde im Laufe der Jahrhunderte ausgewaschen. Das Wasser bildete einen Strudel. Der Boden muss die ausgewaschenen Metalle enthalten, welche infolge ihrer Schwere am tiefsten sanken.« – »Wasser ist's, vor allen Dingen Wasser, dessen wir bedürfen.« – »Liegt er höher als diese Stelle?« – »Bedeutend.« – »Aber Röhren brauchen wir, zunächst nur von Holz.« – »Massenhaft. Der Silbersee ist ganz von Wald umgeben.« – »Es wird mit Wasser gesprengt, und nur da, wo die Spritze nicht greift, nehmen wir Pulver.« – »Zunächst wird ein Pump- oder Paternosterwerk genügen, mit welchem wir das Wasser da zur Höhe heben, über welche wir gekommen sind. Von da läuft es von selbst durch die Spalte in den Canon.«"
+  }
+ ],
+ "aufloesung": "»Old Firehand, hier liegen Millionen, und der Entdecker ist ein reicher, steinreicher Mann!« – »Nur der Entdecker? Ihr alle sollt teilhaben.« Der Jubel wollte nicht enden. Doch Old Shatterhand warnte: »Nicht so eilig, Mesch'schurs! Wir befinden uns ja nicht allein hier oben.« Die Utahs folgten den Navajos, in wenigen Stunden konnten sie am See sein. Der Riss wurde wieder verschlossen.",
+ "belohnung": {
+  "ep": 110,
+  "perlen": 11,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Gediegen",
+  "text": "Ein Metall heißt gediegen, wenn es rein in der Natur vorkommt und nicht erst aus Erz geschmolzen werden muss. Butler erkennt außerdem Silberhornerz (Chlorsilber); Old Firehands Probe enthielt fünfundsiebzig Prozent Silber."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss16_02b_nuggets.svg"
+}

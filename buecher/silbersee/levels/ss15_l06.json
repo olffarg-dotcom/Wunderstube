@@ -1,0 +1,85 @@
+{
+ "id": "ss15_l06",
+ "kapitel": 15,
+ "kapitelTitel": "Eine Indianerschlacht",
+ "level": 6,
+ "titel": "Zu spät",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss15_06_zu-spaet.svg",
+ "szene": "Die drei suchten weiter nach dem roten Cornel. Plötzlich blieb Winnetou mit einem erschrockenen »Uff!« stehen. Am Rand des Lagers fanden sie den Cornel und seine Leute: Die Utahs hatten sie schon getötet.† »Ich glaubte, diese Leute noch retten zu können«, sagte Old Shatterhand. Old Firehand: »Und der Plan, die Zeichnung! Die ist nun verloren.«",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Zu spät: Denke wie Old Shatterhand.",
+   "frage": "Ist die Zeichnung vernichtet?",
+   "optionen": [
+    {
+     "text": "Wohl kaum – die Utahs heben beschriebene Papiere der Weißen auf.",
+     "richtig": true
+    },
+    {
+     "text": "Ja, sie ist verbrannt"
+    },
+    {
+     "text": "Der Cornel hat sie vergraben"
+    }
+   ],
+   "tipps": [
+    "† Die Utahs haben gelernt, wie wichtig solche Papiere sind."
+   ],
+   "notiz": "Old Shatterhand: »Wir haben die gefangenen Häuptlinge. Vielleicht können wir diese gegen die Zeichnung austauschen. Die Utahs haben gelernt, die Wichtigkeit solcher Papiere einzusehen. Ein Indianer vernichtet jetzt eher alles andere als ein Papier, welches er bei einem Weißen findet, zumal wenn es nicht bedruckt, sondern beschrieben ist.« – »Um Platz für uns zu bekommen. Unsere Ankunft ist gemeldet worden; folglich erwartet man uns für morgen früh ganz gewiss.« – »Auf die Bäume. In dem dichten Gezweig können wir warten, bis die Aufregung sich gelegt hat.«"
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Denke wie Old Shatterhand.",
+   "frage": "Warum haben die Utahs nicht bis zum nächsten Tag gewartet?",
+   "optionen": [
+    {
+     "text": "Sie wollten Platz für Winnetou und seine Gefährten, deren Ankunft gemeldet war.",
+     "richtig": true
+    },
+    {
+     "text": "Aus Zorn über die Navajos"
+    },
+    {
+     "text": "Aus Versehen"
+    }
+   ],
+   "tipps": [
+    "† Man erwartet die Weißen am Morgen."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Entscheide schnell.",
+   "frage": "Die Yampa-Utahs kommen mit Fackeln, der Wald wird hell. Wohin?",
+   "optionen": [
+    {
+     "text": "Auf die Bäume, ins dichte Laub.",
+     "richtig": true
+    },
+    {
+     "text": "Zurück zum Versteck rennen"
+    },
+    {
+     "text": "Sich hinter einen Stein ducken"
+    }
+   ],
+   "tipps": [
+    "† Winnetou sitzt schon oben."
+   ]
+  }
+ ],
+ "aufloesung": "Winnetou saß schon oben, bevor die anderen fragten. »Es ist keine Schande, sich gegen eine solche Übermacht zu verbergen.« Unten fragten die Yampas, ob Winnetou und die Weißen gefangen seien, und wollten nicht glauben, dass sie nie angekommen waren – sie waren doch der Fährte gefolgt. Da gellte vom unteren Ende des Tals ein Schrei durch die Nacht, dann Schüsse. »Die Navajos!«",
+ "belohnung": {
+  "ep": 150,
+  "perlen": 15,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Die Tramps",
+  "text": "So nennt May die Bande des roten Cornels: Landstreicher und Räuber, die seit Kapitel 1 dem Schatz nachjagen. Die Utahs haben sie gefangen, bevor sie den Silbersee erreichten."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss15_06b_in-den-baeumen.svg"
+}

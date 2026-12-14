@@ -1,0 +1,85 @@
+{
+ "id": "ss16_l05",
+ "kapitel": 16,
+ "kapitelTitel": "Am Silbersee",
+ "level": 5,
+ "titel": "Zwei laden, zwei schießen",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss16_05_zwei-laden.svg",
+ "szene": "Im Canon versteckten sich die fünfundfünfzig in Höhlen und Felsenlauben. Da stolperte ein erschöpftes Pferd heran, darauf ein verwundeter Navajo: Die Utahs hatten Verstärkung bekommen, viermal so stark drängten sie die Navajos herauf, zehn Flintenschüsse weiter unten. Droll schlug vor: Die Navajos sollen sich sofort zurückziehen. »Was fällt dir ein!«, widersprach Frank.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Zwei laden, zwei schießen: Entscheide klug.",
+   "frage": "Die Navajos stehen gegen die Übermacht. Wer hat recht?",
+   "optionen": [
+    {
+     "text": "Frank: Sie müssen bleiben, bis das Gefecht steht – fliehen sie, reiten die Utahs sie nieder. Wir helfen ihnen.",
+     "richtig": true
+    },
+    {
+     "text": "Droll: sofort zurückziehen"
+    },
+    {
+     "text": "Abwarten, bis Hilfe vom See kommt"
+    }
+   ],
+   "tipps": [
+    "† Wer flieht, wird niedergeritten."
+   ],
+   "notiz": "Frank: »Die Navajos stehen gegen eine solche Übermacht, dass sie vernichtet werden, sobald sie sich zur Flucht wenden, denn die Utahs reiten sie dann einfach nieder. Sie müssen unbedingt bleiben; sie müssen sich halten, bis das Gefecht zum Stehen kommt.« – »Der Humply-Bill war der Ansicht, dass die vier Weißen nicht zugleich schießen dürften, weil in diesem Falle während des Ladens eine zu lange Pause entstehe. Zwei laden und zwei schießen.« – Frank: »Wir fünf bleiben halten. Die Navajos mögen sich hinter uns zurückziehen.«"
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Entscheide wie Humply-Bill.",
+   "frage": "Vier Weiße mit Gewehren. Wie schießen sie?",
+   "optionen": [
+    {
+     "text": "Zwei laden, zwei schießen – so entsteht nie eine Pause.",
+     "richtig": true
+    },
+    {
+     "text": "Alle zugleich"
+    },
+    {
+     "text": "Nacheinander, bis die Munition leer ist"
+    }
+   ],
+   "tipps": [
+    "† Humply-Bill denkt an die Pause beim Laden."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Entscheide wie Frank.",
+   "frage": "Die Utahs weichen zurück. Was jetzt?",
+   "optionen": [
+    {
+     "text": "Die Navajos ziehen sich hinter die Weißen zurück, dann alle Schritt für Schritt bis zu den Felsenlauben.",
+     "richtig": true
+    },
+    {
+     "text": "Die Utahs verfolgen"
+    },
+    {
+     "text": "Stehen bleiben und warten"
+    }
+   ],
+   "tipps": [
+    "† In den Felsenlauben ist man vor jedem Geschoss sicher."
+   ]
+  }
+ ],
+ "aufloesung": "»Brav, Frank, du hast recht!«, sagte Bill, und der Uncle reimte: »Ja, ja, sie müssen unten bleiben – bis wir die Utahs dort vertreiben!« Die Schüsse der vier und des kleinen Bären hielten die Utahs auf Abstand. Die Navajos, kaum noch sechzig Mann, zogen sich zurück, und am Ende verschwanden alle in den Felsenlauben, wo sie vor jedem Geschoss sicher waren.",
+ "belohnung": {
+  "ep": 140,
+  "perlen": 14,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Vorderlader",
+  "text": "Viele Gewehre der Zeit mussten nach jedem Schuss von vorn mit Pulver und Kugel geladen werden. Darum Bills Regel. Old Shatterhands Henrystutzen dagegen ist ein Mehrlader. Sachinfo†."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss16_05b_felsenlauben.svg"
+}

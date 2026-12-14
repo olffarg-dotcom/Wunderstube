@@ -1,0 +1,106 @@
+{
+ "id": "ss16_l09",
+ "kapitel": 16,
+ "kapitelTitel": "Am Silbersee",
+ "level": 9,
+ "titel": "Wo ist das lange Ohr?",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss16_09_wo-ist-das-lange-ohr.svg",
+ "szene": "In der Nacht stellte sich das »lange Ohr« freiwillig mit vier Kriegern als Wache auf. Er war gekränkt: Droll hatte ihn bloßgestellt, Old Shatterhand ihm das Skalpieren verboten, zum Palaver war er nicht mitgenommen worden. Eine Stunde später sah Old Shatterhand nach den Posten. Der Platz des Häuptlings war leer. Und weiter unten war von den Utahs keiner mehr zu sehen.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Wo ist das lange Ohr? Lege jede Karte auf ihre Tafel. Eine Karte passt nirgends.",
+   "tafeln": [
+    {
+     "id": "ohr",
+     "name": "Das lange Ohr"
+    },
+    {
+     "id": "lage",
+     "name": "Die Lage"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Er ist zu den Utahs gekrochen und nicht zurückgekehrt",
+     "passt": [
+      {
+       "tafel": "ohr",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Er kennt den Weg über den Felsenkessel zum See",
+     "passt": [
+      {
+       "tafel": "ohr",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Die Utahs sind ganz aus dem Canon verschwunden",
+     "passt": [
+      {
+       "tafel": "lage",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Am See sind nur Butler und Ellen",
+     "passt": [
+      {
+       "tafel": "lage",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "»Die Utahs sind nach Hause geritten«",
+     "passt": []
+    }
+   ],
+   "minZuege": 4,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Was weiß er – und wer ist am See allein?"
+   ],
+   "notiz": "Old Shatterhand: »Mir fällt auf, dass sie sich entfernt haben. Das muss einen ganz besonderen Grund haben, der aber mit dem Häuptling in Beziehung steht.« – »Kennt er auch den Weg, welcher über den Felsenkessel nach dem See führt?« – »Er kennt ihn, denn er ist mit mir dort gewesen.« – »Ich bin überzeugt, dass die Utahs seit einer Stunde fort sind und in zwei Stunden am See erscheinen werden.« Winnetou: »Meine Brüder mögen schnell nach dem See kommen, sonst sind die Utahs eher dort als wir und nehmen Butler und seine Tochter gefangen.«"
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Entscheide wie die Westmänner.",
+   "frage": "Was folgt daraus?",
+   "optionen": [
+    {
+     "text": "Er hat den Utahs den Weg verraten – in zwei Stunden sind sie am See. Sofort zurück!",
+     "richtig": true
+    },
+    {
+     "text": "Er ist auf der Jagd."
+    },
+    {
+     "text": "Die Gefahr ist vorbei."
+    }
+   ],
+   "tipps": [
+    "† Wer kennt den Weg, und wo sind die Utahs hin?"
+   ]
+  }
+ ],
+ "aufloesung": "»Ich traue dem langen Ohr nicht«, sagte Old Shatterhand. Der große Bär wollte es nicht glauben, doch Old Firehand und Winnetou dachten genauso. Sie ritten zurück und besetzten den Eingang des Seetals. Butler saß mit Ellen am Ufer; die dumpfen Stimmen der Gefangenen im Keller hatten Ellen Angst gemacht. Am Feuer fragte Watson den großen Bären nach dem Schatz. »Die Zeichnung nützt dir nichts. Ich habe den Gegenständen einen anderen Platz gegeben.« Aber Old Firehand bekam, worum er bat: Wasser aus dem See, so viel er brauchte – geschenkt. Da kam ein Pfiff vom Eingang: Huftritte aus der Felsenenge.",
+ "belohnung": {
+  "ep": 180,
+  "perlen": 18,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Ikhatschi-tabli",
+  "text": "Der »große Vater«, Großvater des kleinen Bären. Watson und Engel pflegten ihn einen Winter lang am Silbersee, bis er starb. Aus Dankbarkeit verriet er ihnen das Geheimnis, obwohl er hätte schweigen müssen. Daher stammte die Zeichnung, die der rote Cornel stahl."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss16_09b_am-feuer.svg"
+}

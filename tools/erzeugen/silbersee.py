@@ -52,7 +52,7 @@ for teil, ttitel in TEILE.items():
             'Automatisch aus dem Drehbuch erzeugt (tools/erzeugen/silbersee.py): Szene und Auflösung sind zugleich Lese- und Vorlesetext.', '']
     for nr, extra in S.items():
         d, blk = D[nr], block(roh, nr)
-        titel = d['titel'].strip()
+        titel = re.sub(r'\s*\(Boss[^)]*\)\s*$', '', d['titel'].strip())
         namen = re.findall(r'`(ss\d\d_\d\db?_[a-z0-9-]+)\.png`', blk)
         bn, lb = namen[0], (namen[1] if len(namen) > 1 else None)
         for n in (bn, lb):

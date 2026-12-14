@@ -1,0 +1,107 @@
+{
+ "id": "ss16_l08",
+ "kapitel": 16,
+ "kapitelTitel": "Am Silbersee",
+ "level": 8,
+ "titel": "Palaver in der Mitte",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss16_08_palaver.svg",
+ "szene": "Im Canon hatten die Utahs einen Angriff versucht und waren zurückgewichen. Old Shatterhand rief ihnen zu, sie sollten ihre Toten und Verwundeten holen, niemand werde schießen; das »lange Ohr« hatte er gerade noch am Skalpieren gehindert. Dann trafen sich in der Mitte des Canons vier Utah-Häuptlinge und Old Shatterhand, Old Firehand und Winnetou. Der älteste, Nanap varrenton, der »alte Donner«, begann: »Als die weite Erde noch den Söhnen des großen Manitou gehörte –« – »Die Bleichgesichter lieben es, sich kurz zu fassen.«",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "ueberzeugen",
+   "aufgabe": "Der „alte Donner“ soll Frieden schließen. Sprich wie Old Shatterhand – und lass dich nicht hinreißen.",
+   "gegenueber": "Der alte Donner",
+   "anzeige": "Haltung†",
+   "stufen": [
+    "ablehnend†",
+    "zögernd†",
+    "überzeugt†"
+   ],
+   "reaktion": "† Er hört zu.",
+   "runden": [
+    {
+     "einwand": "»Ihr habt unsere Krieger getötet!«",
+     "karten": [
+      {
+       "text": "»Wir haben uns nur gewehrt. Der große Wolf hat uns ohne Grund gefangen und mehrfach sein Wort gebrochen.«",
+       "richtig": true
+      },
+      {
+       "text": "† »Pshaw! Wozu die Worte, wenn wir Waffen haben!«"
+      },
+      {
+       "text": "† »Das ist uns gleich.«"
+      }
+     ],
+     "antwort": "»Wo sind meine Häuptlinge?«"
+    },
+    {
+     "einwand": "»Wo sind meine Häuptlinge?«",
+     "karten": [
+      {
+       "text": "»Wir waren im Tal der Hirsche mitten unter euch. Hier sind drei Wampumgürtel.«",
+       "richtig": true
+      },
+      {
+       "text": "† »Pshaw! Wozu die Worte, wenn wir Waffen haben!«"
+      },
+      {
+       "text": "† »Das sagen wir nicht.«"
+      }
+     ],
+     "antwort": "»Uff! Der Wampum der gelben Sonne!«"
+    },
+    {
+     "einwand": "»Was verlangt ihr?«",
+     "karten": [
+      {
+       "text": "»Leben gegen Leben: Frieden mit Navajos und Timbabatschen, dann geben wir die Gefangenen heraus.«",
+       "richtig": true
+      },
+      {
+       "text": "† »Ergebt euch!«"
+      },
+      {
+       "text": "† »Krieg oder Frieden? Schnell!«"
+      }
+     ],
+     "antwort": "»Ein Häuptling gegen einen Krieger?«"
+    },
+    {
+     "einwand": "»Hältst du mich für einen Knaben?«",
+     "karten": [
+      {
+       "text": "»Nein. Ein Häuptling ist nicht Mann gegen Mann zu tauschen.«",
+       "richtig": true
+      },
+      {
+       "text": "† »Pshaw! Wozu die Worte, wenn wir Waffen haben!«"
+      },
+      {
+       "text": "† »Dann eben nicht.«"
+      }
+     ],
+     "antwort": "Der alte Donner denkt nach."
+    }
+   ],
+   "tipps": [
+    "† Geduld und Beweise. Wer ungeduldig droht, verliert den Häuptling."
+   ],
+   "festeHaltung": "Der alte Donner: finster",
+   "notiz": "Old Shatterhand: »Der große Wolf hat uns gefangen genommen, ohne dass wir ihm die geringste Feindseligkeit erwiesen hatten. Er brach mehrere Male sein Wort.« – »Wir waren mitten unter euch. Wir standen unter den Bäumen, als die Navajos kamen.« – »Kein Krieger gibt seinen Wampum her; er ist ihm heilig über alles. Wer den Wampum eines anderen besitzt, hat denselben getötet oder gefangen genommen.« – »Leben gegen Leben, Blut gegen Blut! Macht Frieden mit den Navajos und Timbabatschen, so geben wir die Gefangenen heraus!« – »Hältst du mich für einen Knaben, dass du meinst, ich wisse nicht, dass man einen Häuptling für wenigstens dreißig Krieger austauscht?« Winnetou: »Er hätte Old Shatterhand weiter reden lassen sollen.«"
+  }
+ ],
+ "aufloesung": "»Uff! Der Wampum der gelben Sonne! Kein Krieger gibt seinen Wampum her. Leben die drei Häuptlinge noch?« – »In unserer Gewalt, gut aufgehoben.« Der »alte Donner« blickte finster zu Boden und war nahe daran, nachzugeben. Da reckte sich Old Firehand ungeduldig: »Krieg oder Frieden?« Der Alte stand auf: »So schnell können wir uns nicht entscheiden.« Winnetou sagte ruhig: »Mein Bruder hat zu zornig gesprochen. Der alte Donner stand schon im Begriff, zur Einsicht zu kommen.«",
+ "belohnung": {
+  "ep": 170,
+  "perlen": 17,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Wampum",
+  "text": "Schnüre und Gürtel aus Perlen, die aus Muschelschalen geschliffen wurden. Sie dienten bei vielen Völkern im Osten Nordamerikas als Zeichen für Verträge, Botschaften und Würde. Bei May trägt jeder Häuptling seinen eigenen. Sachinfo†."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss16_08b_der-alte-donner-geht.svg"
+}

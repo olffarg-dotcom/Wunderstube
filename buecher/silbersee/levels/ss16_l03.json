@@ -1,0 +1,85 @@
+{
+ "id": "ss16_l03",
+ "kapitel": 16,
+ "kapitelTitel": "Am Silbersee",
+ "level": 3,
+ "titel": "Das Totem",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss16_03_das-totem.svg",
+ "szene": "An einem kleinen Wasser mit Gras rasteten die Reiter. Ellen pflückte die ersten Blumen seit Tagen und ging dabei immer weiter in den Hohlweg. An einer Biegung traten drei bewaffnete Indianer hervor. Einer hielt ihr den Mund zu, ein anderer drohte mit dem Messer: »Still, sonst tot!« Sie brachten sie zu einer Schar Krieger unter den Bäumen. Alle sahen sie drohend an.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Das Totem: Entscheide wie Ellen.",
+   "frage": "Fremde Krieger umringen Ellen. Was tut sie?",
+   "optionen": [
+    {
+     "text": "Sie zeigt das Totem des kleinen Bären und sagt »Nintropan-homosch«.",
+     "richtig": true
+    },
+    {
+     "text": "Weglaufen"
+    },
+    {
+     "text": "Um Hilfe schreien"
+    }
+   ],
+   "tipps": [
+    "† Das Totem schützt vor jeder Feindschaft."
+   ],
+   "notiz": "»Da fiel ihr das Totem ein, welches der kleine Bär ihr auf dem Schiff gegeben hatte. Er hatte ihr gesagt, dass diese Schrift sie vor jeder Feindschaft schützen werde. ›Sein Schatten ist mein Schatten, und sein Blut ist mein Blut; er ist mein älterer Bruder.‹« – »Sie gab es demjenigen Indianer, den sie seines grimmigen Aussehens wegen für den gefährlichsten hielt.« – Der Krieger: »Wer hat es dir gegeben? Wer sind die Männer dort?« – »Winnetou, Old Firehand, Old Shatterhand.«"
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Entscheide wie Ellen.",
+   "frage": "Wem gibt sie das Totem?",
+   "optionen": [
+    {
+     "text": "Dem, der am grimmigsten aussieht und darum der Gefährlichste scheint.",
+     "richtig": true
+    },
+    {
+     "text": "Dem Jüngsten"
+    },
+    {
+     "text": "Niemandem, sie hält es nur hoch"
+    }
+   ],
+   "tipps": [
+    "† Wer am gefährlichsten ist, muss es zuerst lesen."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Entscheide wie Ellen.",
+   "frage": "Der Krieger fragt, wer bei ihr ist. Welche Namen nennt sie?",
+   "optionen": [
+    {
+     "text": "Winnetou, Old Firehand, Old Shatterhand",
+     "richtig": true
+    },
+    {
+     "text": "Den roten Cornel"
+    },
+    {
+     "text": "Niemanden"
+    }
+   ],
+   "tipps": [
+    "† Die berühmtesten Namen helfen am meisten."
+   ]
+  }
+ ],
+ "aufloesung": "»Uff!«, riefen alle. Da brachen die Weißen schon durch die Büsche; Winnetou hatte die Spur gefunden. Die Krieger wehrten sich nicht. »Dieses weiße Mädchen besitzt das Totem des kleinen Bären und ist also unsere Freundin.« Es waren Timbabatschen, hundert Mann, ihr Häuptling hieß Tschia-nitsas, »langes Ohr«. Kurz darauf lag der Silbersee vor ihnen: silbergrau und still »wie ein mit Quecksilber gefülltes Becken«, in der Mitte eine runde, grüne Insel mit einem alten Bau aus Luftziegeln. Von dort ruderten Vater und Sohn heran, der große und der kleine Bär.",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 12,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Totem",
+  "text": "Bei May ein Lederstück mit Zeichen, das Freundschaft und Schutz zusagt. Eigentlich bezeichnet das Wort aus der Sprache der Ojibwe ein Schutz- und Ahnenzeichen einer Familie oder Gruppe. Sachinfo†."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss16_03b_der-silbersee.svg"
+}
