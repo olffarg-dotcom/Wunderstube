@@ -19,7 +19,7 @@
       let lupe = 0, vorbei = false, start = -1, wahl = [], zieht = false, bewegt = false, tippStart = -1, tippZeit = 0;
       ctx.aufgabe(`Thema: ${L.thema}`);
       const liste = $('div', { class: 'wz-liste' });
-      const tafel = $('div', { class: 'wz-tafel', style: `grid-template-columns:repeat(${n},1fr);--n:${n}` });
+      const tafel = $('div', { class: 'wz-tafel', style: `grid-template-columns:repeat(${n},1fr);grid-template-rows:repeat(${n},1fr);--n:${n}` });
       const linien = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
       linien.setAttribute('class', 'wz-linien'); linien.setAttribute('viewBox', `0 0 ${n} ${n}`);
       const knLupe = $('button', { class: 'wz-lupe', text: '🔍 Lupe', onclick: hinweis });

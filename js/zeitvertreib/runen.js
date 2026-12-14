@@ -33,7 +33,7 @@
       const notizen = g.map(() => new Set());
       let aktiv = -1, gewaehlt = -1, notiz = false, fehler = 0, vorbei = false;
       ctx.aufgabe('Jede Rune einmal in Reihe, Spalte und Kasten.');
-      const tafel = $('div', { class: 'rn-tafel', style: `grid-template-columns:repeat(${n},1fr);--n:${n}` });
+      const tafel = $('div', { class: 'rn-tafel', style: `grid-template-columns:repeat(${n},1fr);grid-template-rows:repeat(${n},1fr);--n:${n}` });
       const palette = $('div', { class: 'rn-palette' });
       const knNotiz = $('button', { class: 'rn-notiz', 'aria-pressed': 'false', text: '✎ Notiz', onclick: () => { notiz = !notiz; knNotiz.setAttribute('aria-pressed', String(notiz)); if (window.Klang) Klang.tipp(); } });
       feld.append(tafel, palette, knNotiz);
