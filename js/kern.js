@@ -152,21 +152,37 @@
   }
 
   // ---------- Vorlesen (Geräte-Sprachausgabe) ----------
+  // Vertonte Fassung (buecher/<id>/hoerbuch/<levelId>_szene|aufloesung.*) hat Vorrang; Gerätestimme nur, wenn keine Datei da ist.
+  const vorleseTon = new Audio();
+  const audioVon = (lv, art) => lv && (((window.Buecher && Buecher.get(lv.buchId)) || {}).audio || {})[lv.id]?.[art];
   const Vorlesen = {
     an: false,
-    sprechen(text) {
+    sprechen(text, audio, fertig) {
+      this.stopp();
+      if (audio) {
+        vorleseTon.src = audio; vorleseTon.currentTime = 0;
+        if (window.Klang) Klang.ducken(true);
+        const ende = () => { if (window.Klang) Klang.ducken(false); if (fertig) fertig(); };
+        vorleseTon.onended = ende;
+        vorleseTon.onerror = () => { vorleseTon.onerror = null; this.sprechen(text, null, fertig); }; // Datei fehlt → Gerätestimme
+        vorleseTon.play().catch(() => this.sprechen(text, null, fertig));
+        return true;
+      }
       if (!('speechSynthesis' in window)) return false;
-      speechSynthesis.cancel();
       const u = new SpeechSynthesisUtterance(text);
       u.lang = 'de-DE'; u.rate = (window.Einst && Einst.wert('vorleseTempo')) || 0.95;
       // Musik leiser, solange vorgelesen wird
-      if (window.Klang) { Klang.ducken(true); u.onend = u.onerror = () => Klang.ducken(false); }
+      if (window.Klang) Klang.ducken(true);
+      u.onend = u.onerror = () => { if (window.Klang) Klang.ducken(false); if (fertig) fertig(); };
       const stimme = speechSynthesis.getVoices().find(v => v.lang && v.lang.startsWith('de'));
       if (stimme) u.voice = stimme;
       speechSynthesis.speak(u);
       return true;
     },
-    stopp() { if ('speechSynthesis' in window) speechSynthesis.cancel(); if (window.Klang) Klang.ducken(false); }
+    stopp() {
+      vorleseTon.onended = vorleseTon.onerror = null; vorleseTon.pause();
+      if ('speechSynthesis' in window) speechSynthesis.cancel(); if (window.Klang) Klang.ducken(false);
+    }
   };
 
   // ---------- Level-Verwaltung ----------
@@ -258,9 +274,19 @@
   }
 
   // ---------- Szene ----------
-  function textSchirm(lv, { titel, text, quelle, extra, knopfText, weiter, bild }) {
-    const vorlesen = $('button', { 'aria-label': 'Vorlesen', text: '🔊 Vorlesen',
-      onclick: () => { if (!Vorlesen.sprechen(text)) meldung('Sprachausgabe auf diesem Gerät nicht verfügbar'); } });
+  // Vorlese-Knopf: startet die vertonte Fassung (sonst Gerätestimme), zweites Antippen stoppt.
+  function vorleseKnopf(text, audio) {
+    let laeuft = false;
+    const k = $('button', { 'aria-label': 'Vorlesen', text: '🔊 Vorlesen', onclick: () => {
+      if (laeuft) { Vorlesen.stopp(); zustand(false); return; }
+      if (!Vorlesen.sprechen(text, audio, () => zustand(false))) { meldung('Sprachausgabe auf diesem Gerät nicht verfügbar'); return; }
+      zustand(true);
+    } });
+    const zustand = an => { laeuft = an; k.textContent = an ? '⏹ Stopp' : '🔊 Vorlesen'; k.setAttribute('aria-label', an ? 'Vorlesen stoppen' : 'Vorlesen'); };
+    return k;
+  }
+  function textSchirm(lv, { titel, text, quelle, extra, knopfText, weiter, bild, art }) {
+    const vorlesen = vorleseKnopf(text, audioVon(lv, art));
     // Text einklappbar: Antippen des Bildes oder des Griffs blendet den Text aus/ein (jede Szene beginnt aufgeklappt).
     const feld = $('div', { class: 'textfeld' });
     const umschalten = () => { const zu = feld.classList.toggle('zu'); griff.textContent = zu ? '▲ Text zeigen' : '▼ Bild ansehen'; };
@@ -288,7 +314,7 @@
     // nächstes Kapitel schon im Hintergrund holen, damit es auch ohne Netz weitergeht
     const nx = naechstes(lv); if (nx && nx.kapitel !== lv.kapitel) Buecher.ladeKapitel(nx.buchId, nx.kapitel).catch(() => {});
     const n = notizen(lv);
-    zeige(textSchirm(lv, { titel: `${lv.level}. ${lv.titel}`, text: lv.szene, quelle: lv.buch, extra: n.length ? $('div', {}, n) : null,
+    zeige(textSchirm(lv, { titel: `${lv.level}. ${lv.titel}`, text: lv.szene, art: 'szene', quelle: lv.buch, extra: n.length ? $('div', {}, n) : null,
       knopfText: 'Zur Aufgabe', weiter: () => spielen(lv) }));
   }
 
@@ -461,7 +487,7 @@
       this.pausiert = true;
       const o = this.overlay('Szene nachlesen', [
         $('div', { class: 'nachlesen' }, absaetze(this.lv.szene), notizen(this.lv)),
-        $('button', { text: '🔊 Vorlesen', onclick: () => Vorlesen.sprechen(this.lv.szene) })
+        vorleseKnopf(this.lv.szene, audioVon(this.lv, 'szene'))
       ], [['Zurück zum Rätsel', () => { Vorlesen.stopp(); this.pausiert = false; }, true]]);
       o.classList.add('lesen');
     }
@@ -502,7 +528,7 @@
     aktuellerLauf = null;
     const nxt = naechstes(lv);
     const lb = lv.logbuch ? $('div', { class: 'logbuch' }, $('b', { text: `Logbuch: ${lv.logbuch.titel}` }), lv.logbuch.text) : null;
-    zeige(textSchirm(lv, { titel: 'Wie es weitergeht', text: lv.aufloesung, extra: lb, bild: lv.bildLoesung, // eigenes Lösungsbild, sonst Szenenbild
+    zeige(textSchirm(lv, { titel: 'Wie es weitergeht', text: lv.aufloesung, art: 'aufloesung', extra: lb, bild: lv.bildLoesung, // eigenes Lösungsbild, sonst Szenenbild
       knopfText: nxt ? 'Nächstes Level' : 'Zur Übersicht',
       weiter: () => nxt ? reise(nxt) : uebersicht() }));
   }
