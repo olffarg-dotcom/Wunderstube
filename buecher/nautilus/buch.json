@@ -1,0 +1,11 @@
+{
+  "id": "nautilus",
+  "titel": "Zwanzigtausend Meilen unter dem Meer",
+  "untertitel": "nach Jules Verne",
+  "autor": "Jules Verne",
+  "gratisKapitel": [1],
+  "levelQuelle": "levels",
+  "bilderOrdner": "bilder",
+  "weltkarte": true,
+  "raenge": [[0, "Schiffsjunge", "⚓"], [2000, "Maat", "🧭"], [6000, "Steuermann", "☸"], [12000, "Kapitän", "♛"]]
+}

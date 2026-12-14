@@ -46,17 +46,17 @@
   const sterneIn = lvs => lvs.reduce((a, l) => a + (K.stand().sterne[l.id] || 0), 0);
 
   // Bücherregal: aktive Geschichte plus angekündigte (Kandidaten aus dem Konzept, noch ohne Inhalt)
-  const BUECHER = [
-    { id: 'nautilus', titel: 'Zwanzigtausend Meilen unter dem Meer', autor: 'Jules Verne', aktiv: true },
-    { id: 'schatzinsel', titel: 'Die Schatzinsel', autor: 'Robert Louis Stevenson' },
-    { id: 'silbersee', titel: 'Der Schatz im Silbersee', autor: 'Karl May' }
-  ];
+  // Bücher aus buecher/verzeichnis.js; spielbar (aktiv) ist ein Buch, dessen buch.js geladen ist
+  const buecherListe = () => (window.Buecher ? Buecher.liste() : []);
 
   // ---------- Startseite ----------
   function start() {
     if (window.Klang) Klang.ort('start');
     if (window.Zeitvertreib && Zeitvertreib._anhalten) Zeitvertreib._anhalten();
-    const st = K.stand(), lvs = Spiel.levels(), akt = Spiel.aktuellesLevel();
+    const st = K.stand();
+    // zuletzt gelesenes Buch wieder wählen (für „Weiterlesen“)
+    if (window.Buecher && st.letztesBuch && Buecher.get(st.letztesBuch)) Buecher.waehlen(st.letztesBuch);
+    const lvs = Spiel.levels(), akt = Spiel.aktuellesLevel(), alleLvs = window.Buecher ? Buecher.alle().flatMap(b => b.levels) : lvs;
     const heute = new Date().toLocaleDateString('sv');
     const tag = st.rpTag && st.rpTag.datum === heute ? st.rpTag.n : 0;
     const begonnen = lvs.some(l => st.sterne[l.id] > 0 || (st.bezahlt || {})[l.id]);
@@ -70,7 +70,8 @@
         $('span', { class: 'werte rp', text: K.rpText() })),
       begonnen && akt ? $('button', { class: 'haupt weiter-knopf', onclick: () => mitHinweis(() => Spiel.reise(akt)) },
         $('span', { class: 'klein', text: 'Weiterlesen' }),
-        $('span', { text: `Kapitel ${akt.kapitel} · ${akt.level}. ${akt.titel}` })) : null,
+        $('span', { text: `Kapitel ${akt.kapitel} · ${akt.level}. ${akt.titel}` }),
+        window.Buecher && Buecher.alle().length > 1 ? $('span', { class: 'klein', text: Buecher.aktiv().titel }) : null) : null,
       $('div', { class: 'start-kacheln' },
         window.Zeitvertreib ? $('button', { class: 'start-kachel', onclick: () => Zeitvertreib.sammlung() },
           symbol('traenke'),
@@ -81,12 +82,7 @@
           symbol('buch'),
           $('span', { class: 'k-titel', text: 'Geschichten' }),
           $('span', { class: 'k-text', text: 'Klassiker zum Mitspielen' }),
-          $('span', { class: 'k-stand', text: `${BUECHER.filter(b => b.aktiv).length} Geschichte · ★ ${sterneIn(lvs)}` })),
-        window.Kabinett ? $('button', { class: 'start-kachel', onclick: () => Kabinett.zeigen(start) },
-          $('span', { class: 'k-sym', 'aria-hidden': 'true', text: ['⚓', '🧭', '☸', '♛'][Kabinett.rang(st.ep || 0).stufe] }),
-          $('span', { class: 'k-titel', text: 'Kabinett' }),
-          $('span', { class: 'k-text', text: 'Dein Leser, Eigenschaften, Sammlung, Logbuch' }),
-          $('span', { class: 'k-stand', text: `${Kabinett.rang(st.ep || 0).name} · ${st.ep || 0} EP` })) : null),
+          $('span', { class: 'k-stand', text: (n => `${n} ${n === 1 ? 'Geschichte' : 'Geschichten'} · ★ ${sterneIn(alleLvs)}`)(buecherListe().filter(b => b.aktiv).length) }))),
       $('div', { class: 'start-fuss' },
         $('button', { text: '⚙ Einstellungen', onclick: () => einstellungen(start) }),
         $('button', { text: 'ⓘ Über das Spiel', onclick: () => ueber(start) })),
@@ -100,7 +96,7 @@
     ['Willkommen in der Wunderstube', 'Hier spielst du alte Geschichten nach – Kapitel für Kapitel, so wie sie im Buch stehen. Dazu gibt es kleine Spiele für zwischendurch.'],
     ['Geschichten', 'Jedes Level beginnt mit einer Szene zum Lesen oder Vorlesen. Danach löst du ein Rätsel, und die Geschichte geht weiter. Alles, was du zum Lösen brauchst, steht in der Szene.'],
     ['Reisepunkte ⛵', 'Der erste Besuch eines Levels kostet 1 Reisepunkt. Sie laden sich von selbst auf (1 je 30 Minuten). Wiederholen ist immer kostenlos.'],
-    ['Die Wunderstube', 'In den kleinen Spielen verdienst du Reisepunkte und Perlen. Mit Perlen kaufst du Tipps und trainierst im Kabinett die Eigenschaften deines Lesers.'],
+    ['Die Wunderstube', 'In den kleinen Spielen verdienst du Reisepunkte und Perlen. Mit Perlen kaufst du Tipps und trainierst im Kabinett eines Buches die Eigenschaften deines Lesers – mit jedem Buch beginnt er neu.'],
     ['Einstellungen ⚙', 'Dort findest du Ruhige Fahrt (ohne Zeitdruck), Hell/Dunkel, Töne, Musik und das Sichern deines Spielstands.']
   ];
   function einfuehrung(i = 0) {
@@ -125,7 +121,7 @@
     const daten = [
       '', '', '— bitte oben schreiben; die Angaben unten helfen bei der Fehlersuche —',
       `Version: ${window.SPIEL_VERSION || '?'}`, `Ort: ${wo || '?'}`,
-      `Fortschritt: ${akt ? `Kapitel ${akt.kapitel}, Level ${akt.level}` : '?'} · ${st.ep || 0} EP`,
+      `Fortschritt: ${akt ? `Kapitel ${akt.kapitel}, Level ${akt.level}` : '?'} · ${K.buch().ep} EP`,
       `Gerät: ${navigator.userAgent}`, `Bildschirm: ${screen.width}×${screen.height}, Fenster ${innerWidth}×${innerHeight}`,
       `Darstellung: ${einst.thema}, Schrift ${einst.schrift}`,
       fehlerLog.length ? 'Letzte Fehler: ' + fehlerLog.join(' | ') : ''].join('\n');
@@ -163,16 +159,22 @@
 
   // ---------- Geschichten ----------
   function geschichten() {
-    const lvs = Spiel.levels(), st = K.stand();
-    const kapitel = new Set(lvs.map(l => l.kapitel)).size, fertig = lvs.filter(l => st.sterne[l.id] > 0).length;
+    const st = K.stand();
+    // Stand eines Buches: Kapitel, gelöste Level, Sterne, Rang des Lesers (je Buch eigen)
+    const buchZeile = b => {
+      const lvs = Buecher.get(b.id).levels, kapitel = new Set(lvs.map(l => l.kapitel)).size, fertig = lvs.filter(l => st.sterne[l.id] > 0).length;
+      const ep = K.buch(b.id).ep, r = window.Kabinett ? Kabinett.rang(ep, Buecher.get(b.id)) : null;
+      return `${kapitel} Kapitel · ${fertig}/${lvs.length} Level · ★ ${sterneIn(lvs)}` + (r && ep ? ` · ${r.name}` : '');
+    };
+    const oeffnen = b => mitHinweis(() => { Buecher.waehlen(b.id); st.letztesBuch = b.id; K.speichern(); Spiel.uebersicht(); });
     Spiel.zeige($('div', { class: 'schirm uebersicht regal' },
       kopf(start, 'Geschichten', zahnrad(geschichten)),
-      BUECHER.map(b => $('button', { class: 'buch' + (b.aktiv ? '' : ' bald'), disabled: !b.aktiv, onclick: () => b.aktiv && mitHinweis(() => Spiel.uebersicht()) },
+      buecherListe().map(b => $('button', { class: 'buch' + (b.aktiv ? '' : ' bald'), disabled: !b.aktiv, onclick: () => { if (b.aktiv) oeffnen(b); } },
         $('span', { class: 'buch-ruecken', 'aria-hidden': 'true' }),
         $('span', { class: 'buch-text' },
           $('span', { class: 'b-titel', text: b.titel }),
           $('span', { class: 'b-autor', text: b.autor }),
-          $('span', { class: 'b-stand', text: b.aktiv ? `${kapitel} Kapitel spielbar · ${fertig}/${lvs.length} Level · ★ ${sterneIn(lvs)}` : 'in Vorbereitung' })))),
+          $('span', { class: 'b-stand', text: b.aktiv ? buchZeile(b) : 'in Vorbereitung' })))),
       $('p', { class: 'hinweis-klein', text: 'Alle Geschichten sind gemeinfrei und folgen dem Originaltext. ' + ALTER },
         $('button', { class: 'link', text: 'Hinweis lesen', onclick: () => hinweisZeigen() }))
     ));
@@ -224,7 +226,7 @@
         wahl('tempo', [[0.8, 'Langsam'], [0.95, 'Normal'], [1.15, 'Schnell']].map(([w, t]) => [String(w), t]), String(einst.vorleseTempo),
           v => Einst.setzen('vorleseTempo', +v)),
         $('button', { text: '🔊 Probe', onclick: () => { if (!Spiel.vorlesen.sprechen('Arronax stand am Achterdeck und blickte auf das Meer.')) Spiel.meldung('Sprachausgabe auf diesem Gerät nicht verfügbar'); } })),
-      sek('Offline spielen', offlineBereich(() => einstellungen(zurueck))),
+      sek('Speicherplatz', window.Speicher ? Speicher.bereich(() => einstellungen(zurueck)) : null),
       sek('App installieren', installBereich(() => einstellungen(zurueck))),
       sek('Spielstand', window.Sync ? Sync.bereich(() => einstellungen(zurueck)) : null),
       sek('Hilfe und Rückmeldung',
@@ -232,34 +234,6 @@
         $('button', { text: '↺ Einführung noch einmal zeigen', onclick: () => einfuehrung() }),
         $('button', { text: 'ⓘ Quellen, Datenschutz, Version', onclick: () => ueber(() => einstellungen(zurueck)) }))
     ));
-  }
-
-  // ---------- Alle Bilder offline laden ----------
-  // Der Service Worker speichert Bilder sonst erst beim ersten Ansehen. Hier werden alle Szenen- und Lösungsbilder vorab geladen.
-  const CACHE = 'wunderstube-v1';
-  function alleBilder() {
-    const s = new Set();
-    for (const l of Spiel.levels()) { if (l.bild) s.add(l.bild); if (l.bildLoesung) s.add(l.bildLoesung); }
-    return [...s].filter(b => !/\.svg$/.test(b));
-  }
-  function offlineBereich(neu) {
-    const p = t => $('p', { class: 'hinweis-klein', text: t });
-    if (!('caches' in window) || location.protocol === 'file:') return $('div', {}, p('Offline-Speicher gibt es nur in der installierten App bzw. über die Internetadresse.'));
-    const liste = alleBilder(), info = p(`Lädt alle ${liste.length} Bilder der Geschichte vorab (ca. ${Math.round(liste.length * 0.28)} MB), damit du auch ohne Internet weiterspielen kannst. Spiele und Texte sind schon offline verfügbar.`);
-    const status = p('');
-    const knopf = $('button', { class: 'haupt', text: '⤓ Alle Bilder laden', onclick: async () => {
-      knopf.disabled = true;
-      const c = await caches.open(CACHE); let n = 0, fehler = 0, bytes = 0;
-      for (const b of liste) {
-        try { if (!(await c.match(b))) { const r = await fetch(b); if (!r.ok) throw 0; bytes += +(r.headers.get('content-length') || 0); await c.put(b, r); } }
-        catch (e) { fehler++; }
-        n++; if (n % 5 === 0 || n === liste.length) status.textContent = `${n} von ${liste.length} geladen${fehler ? `, ${fehler} fehlgeschlagen` : ''}…`;
-      }
-      status.textContent = fehler ? `Fertig, aber ${fehler} Bilder fehlen (Internet prüfen und erneut tippen).` : `Fertig: alle ${liste.length} Bilder sind auf dem Gerät.`;
-      knopf.disabled = false; if (window.Klang && !fehler) Klang.ereignis('erfolg');
-    } });
-    caches.open(CACHE).then(async c => { let da = 0; for (const b of liste) if (await c.match(b)) da++; if (!status.textContent) status.textContent = `Schon auf dem Gerät: ${da} von ${liste.length}.`; }).catch(() => {});
-    return $('div', { class: 'sync' }, info, knopf, status);
   }
 
   // ---------- App installieren (Startbildschirm / Desktop) ----------
@@ -325,5 +299,5 @@
     ));
   }
 
-  window.Menue = { start, geschichten, einstellungen, ueber, BUECHER, einfuehrung, rueckmeldung, hinweis: hinweisZeigen, mitHinweis };
+  window.Menue = { start, geschichten, einstellungen, ueber, get BUECHER() { return buecherListe(); }, einfuehrung, rueckmeldung, hinweis: hinweisZeigen, mitHinweis };
 })();

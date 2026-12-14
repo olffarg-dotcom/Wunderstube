@@ -1,0 +1,59 @@
+/* Bücher als Pakete. Jedes Buch liegt in buecher/<id>/:
+     buch.js          – Übersicht (Titel, Kapitel, Level ohne Rätseldaten), klein, wird beim Start geladen
+     kapitel/kNN.js   – vollständige Level eines Kapitels (Schritte, Texte, Hörfassung), wird erst bei Bedarf geladen
+   Skript-Dateien statt JSON, damit das Spiel auch ohne Server (Doppelklick) läuft.
+   Ein neues Buch = neuer Ordner + Eintrag in buecher/verzeichnis.js; am Programm ändert sich nichts.
+   Level-IDs sind über alle Bücher eindeutig (20.000 Meilen: kNN_lMM, weitere Bücher mit eigenem Präfix). */
+(function () {
+  'use strict';
+  const buecher = {}, verzeichnis = [], kapitelDaten = {}, ladend = {};
+  let aktivId = null;
+
+  function skript(src) {
+    return new Promise((ok, nein) => {
+      const s = document.createElement('script');
+      s.src = src; s.onload = ok; s.onerror = () => { s.remove(); nein(new Error('Nicht geladen: ' + src)); };
+      document.head.append(s);
+    });
+  }
+  const zwei = n => String(n).padStart(2, '0');
+  const pfad = (id, n) => `buecher/${id}/kapitel/k${zwei(n)}.js`;
+
+  window.Buecher = {
+    // aus buecher/verzeichnis.js: alle Bücher (auch „in Vorbereitung“)
+    verzeichnis(liste) { verzeichnis.splice(0, verzeichnis.length, ...liste); },
+    // aus buecher/<id>/buch.js
+    buch(b) {
+      b.levels.sort((a, c) => a.kapitel - c.kapitel || a.level - c.level);
+      for (const l of b.levels) l.buchId = b.id;
+      buecher[b.id] = b; if (!aktivId) aktivId = b.id;
+    },
+    // aus buecher/<id>/kapitel/kNN.js
+    kapitel(id, n, levels) { for (const l of levels) kapitelDaten[l.id] = l; ladend[id + ':' + n] = Promise.resolve(); },
+
+    liste: () => verzeichnis.map(e => Object.assign({}, e, buecher[e.id] ? { aktiv: true, titel: buecher[e.id].titel } : {})),
+    alle: () => Object.values(buecher),
+    get: id => buecher[id] || null,
+    aktiv: () => buecher[aktivId] || null,
+    waehlen(id) { if (buecher[id]) aktivId = id; },
+    levels: () => (buecher[aktivId] ? buecher[aktivId].levels : []),
+    pfad,
+
+    // Kapitel nachladen (einmal je Sitzung); liefert ein Promise
+    ladeKapitel(id, n) {
+      const k = id + ':' + n;
+      if (!ladend[k]) ladend[k] = skript(pfad(id, n)).catch(e => { delete ladend[k]; throw e; });
+      return ladend[k];
+    },
+    // vollständiges Level (Übersichtseintrag + Kapiteldaten)
+    async voll(lv) {
+      if (!kapitelDaten[lv.id]) await this.ladeKapitel(lv.buchId, lv.kapitel);
+      return Object.assign({}, lv, kapitelDaten[lv.id]);
+    },
+    async alleVoll(liste) {
+      const kap = new Set(liste.map(l => l.buchId + ':' + l.kapitel));
+      await Promise.all([...kap].map(k => { const [id, n] = k.split(':'); return this.ladeKapitel(id, +n); }));
+      return Promise.all(liste.map(l => this.voll(l)));
+    }
+  };
+})();

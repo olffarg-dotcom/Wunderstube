@@ -8,11 +8,12 @@ const KAP = Number(process.argv[2] || 1);
   const fehler = []; p.on('pageerror', e => fehler.push(e.message)); p.on('console', m => { if (m.type() === 'error' && !/Failed to load resource|google|gsi/i.test(m.text())) fehler.push(m.text()); });
   await p.goto('file://' + path.join(__dirname, '..', '..', 'index.html'));
   await p.waitForTimeout(500);
-  const ids = await p.evaluate(K => { const s = Spiel._stand(); s.perlen = 99999; s.ruhig = true; s.bezahlt = s.bezahlt || {};
+  const ids = await p.evaluate(K => { const s = Spiel._stand(); s.perlen = 99999; s.ruhig = true; s.eingefuehrt = true; s.leisteErklaert = true; document.querySelectorAll(".overlay").forEach(o => o.remove()); s.bezahlt = s.bezahlt || {};
     for (const l of Spiel.levels()) { if (l.kapitel < K) s.sterne[l.id] = 3; s.bezahlt[l.id] = true; }
     return Spiel.levels().filter(l => l.kapitel === K).map(l => l.id); }, KAP);
   for (const id of ids) {
     await p.evaluate(id => Spiel.reise(Spiel.levels().find(l => l.id === id)), id);
+    await p.waitForSelector('text=Zur Aufgabe', { timeout: 5000 });
     await p.waitForTimeout(200);
     await p.click('text=Zur Aufgabe');
     await p.waitForTimeout(300);

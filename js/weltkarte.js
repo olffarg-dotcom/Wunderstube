@@ -80,7 +80,7 @@
         $('b', { text: `Kapitel ${n}: ${l[0].kapitelTitel}` }),
         $('div', { class: 'hinweis-klein', text: `${r.ort} · ${l.filter(v => st.sterne[v.id] > 0).length}/${l.length} Level · ★ ${sterne}` }),
         $('button', { class: 'haupt', text: frei ? 'Zum Kapitel' : '🔒 noch nicht erreicht', disabled: !frei,
-          onclick: () => { st.kapitelOffen = st.kapitelOffen || {}; st.kapitelOffen[n] = true; K.speichern(); Spiel.uebersicht(); } }));
+          onclick: () => { K.buch().kapitelOffen[n] = true; K.speichern(); Spiel.uebersicht(); } }));
     }
     const rolle = $('div', { class: 'wk-rolle' }); rolle.append(s);
     Spiel.zeige($('div', { class: 'schirm uebersicht wk-schirm' },
