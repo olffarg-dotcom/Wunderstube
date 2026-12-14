@@ -6,7 +6,7 @@
 .zv-sym { font-size: 2.2rem; }
 .zv-titel { font-weight: bold; }
 .zv-kurz { font-size: .8rem; color: var(--schrift-hell); line-height: 1.2; }
-.zv-stand { font-size: .8rem; color: var(--gold); margin-top: auto; }
+.zv-stand { font-size: .8rem; color: var(--gold-schrift); margin-top: auto; }
 .zv { background: radial-gradient(ellipse at top, #4a3826, #23190f 75%); } /* Wunderstube: Studierzimmer, Holz und Kerzenlicht */
 .zv-kachel.bonus { border-style: dashed; }
 .zv .leiste .zv-name { font-weight: bold; font-size: .9rem; white-space: nowrap; }
@@ -73,7 +73,7 @@
 .ws-level { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; }
 .ws-lv { display: flex; flex-direction: column; align-items: center; padding: 4px 0; min-width: 0; }
 .ws-lv .nr { font-weight: bold; font-size: 1.05rem; }
-.ws-lv .st { font-size: .7rem; color: var(--gold); letter-spacing: 1px; min-height: 1em; }
+.ws-lv .st { font-size: .7rem; color: var(--gold-schrift); letter-spacing: 1px; min-height: 1em; }
 .ws-lv.meister { background: var(--gold-flaeche); border-color: var(--gold); }
 .ws-lv.jetzt { outline: 3px solid var(--gold); }
 .ws-siegel { color: #8c2f24; font-size: 1.3em; }
@@ -169,7 +169,7 @@
 .ws-fabelknopf { width: 100%; margin-bottom: 8px; background: var(--gold-flaeche); }
 .ws-seiten { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin-top: 10px; }
 .ws-seite { display: flex; gap: 8px; align-items: center; text-align: left; font-size: .85rem; }
-.ws-seite .nr { font-weight: bold; color: var(--gold); min-width: 1.6em; }
+.ws-seite .nr { font-weight: bold; color: var(--gold-schrift); min-width: 1.6em; }
 .ws-seite.zu { border-style: dashed; }
 
 /* eigene Symbole */
@@ -254,4 +254,5 @@
 .zv-tages { display: flex; align-items: center; gap: 10px; width: 100%; text-align: left; margin: 10px 0 0; border: 3px double var(--gold); background: var(--gold-flaeche); }
 .zv-tages-text { flex: 1; display: flex; flex-direction: column; }
 .zv-tages-lohn { font-size: .8rem; color: var(--schrift-hell); }
+:root[data-thema="dunkel"] .zv-tages-lohn { color: var(--schrift); } /* auf Goldfläche sonst 4,4:1 */
 .zv-tages.geloest { border-style: solid; opacity: .8; }

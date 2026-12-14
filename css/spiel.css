@@ -8,6 +8,7 @@
   --gut: #3d6b45;
   --schlecht: #8c2f24;
   --gold: #b08a2e;
+  --gold-schrift: #7a5c14; /* Gold als Schrift auf Papier: 4,9:1 (--gold nur 2,6:1) */
   --ziel: 48px;
   /* Flächen und Schrift (hell); im dunklen Modus unten überschrieben */
   --flaeche: var(--papier); --flaeche2: var(--papier-dunkel); --glas: rgba(239, 228, 204, .95); --glas2: rgba(214, 201, 166, .92);
@@ -37,7 +38,7 @@ button.haupt { background: var(--haupt-bg); color: var(--haupt-fg); font-weight:
 .kapitel h2 { font-size: 1.1rem; margin: 0 0 8px; }
 .levelliste { display: grid; gap: 8px; }
 .levelknopf { display: flex; justify-content: space-between; align-items: center; text-align: left; width: 100%; }
-.levelknopf .sterne { letter-spacing: 2px; color: var(--gold); white-space: nowrap; }
+.levelknopf .sterne { letter-spacing: 2px; color: var(--gold-schrift); white-space: nowrap; }
 .levelknopf.gesperrt { border-style: dashed; }
 .schalter { display: flex; align-items: center; gap: 10px; margin: 14px 0 0; }
 .schalter input { width: 26px; height: 26px; }
@@ -256,7 +257,7 @@ button.begriff { display: inline; min-height: 0; min-width: 0; padding: 0; borde
   --flaeche: #26211b; --flaeche2: #352e25; --glas: rgba(30, 26, 21, .95); --glas2: rgba(44, 38, 30, .94);
   --schrift: #eadfc8; --schrift-hell: #b5a68a; --rand: #9c8b6e; --rand-hell: #7d6f58;
   --haupt-bg: #c9a957; --haupt-fg: #1d1710; --hell: #332c23; --gut-hell: #2e4632; --schlecht-hell: #552a24; --gold-flaeche: #4a3d1f;
-  --gold: #d1ad55; color-scheme: dark;
+  --gold: #d1ad55; --gold-schrift: #d1ad55; color-scheme: dark;
 }
 :root[data-thema="dunkel"] .bild.dunkel::after { background: rgba(5, 8, 10, .68); }
 :root[data-thema="dunkel"] .weichenkurs .stueck path { stroke: #b5a68a; }
@@ -280,7 +281,7 @@ html[data-schrift="gross"] { font-size: 112.5%; }
 .start-kachel .k-sym svg { width: 56px; height: 56px; }
 .start-kachel .k-titel { font-weight: bold; font-size: 1.15rem; }
 .start-kachel .k-text { font-size: .85rem; color: var(--schrift-hell); }
-.start-kachel .k-stand { font-size: .8rem; color: var(--gold); }
+.start-kachel .k-stand { font-size: .8rem; color: var(--gold-schrift); }
 .start-fuss { display: flex; gap: 8px; margin-top: 18px; }
 .start-fuss button { flex: 1; }
 .regal .buch { display: flex; width: 100%; padding: 0; margin-bottom: 12px; text-align: left; overflow: hidden; }
@@ -288,7 +289,7 @@ html[data-schrift="gross"] { font-size: 112.5%; }
 .regal .buch-text { display: flex; flex-direction: column; gap: 2px; padding: 12px 14px; }
 .regal .b-titel { font-weight: bold; font-size: 1.05rem; }
 .regal .b-autor { font-style: italic; color: var(--schrift-hell); font-size: .9rem; }
-.regal .b-stand { font-size: .8rem; color: var(--gold); }
+.regal .b-stand { font-size: .8rem; color: var(--gold-schrift); }
 .regal .buch.bald { border-style: dashed; }
 .regal .buch.bald .b-stand { color: var(--schrift-hell); }
 /* Kapitel aufklappbar */
@@ -297,8 +298,8 @@ details.kapitel > summary::-webkit-details-marker { display: none; }
 details.kapitel > summary::before { content: '▸'; display: inline-block; width: 1em; transition: transform .15s; color: var(--schrift-hell); }
 details.kapitel[open] > summary::before { transform: rotate(90deg); }
 details.kapitel .kap-titel { flex: 1; font-weight: bold; font-size: 1.05rem; }
-details.kapitel .kap-stand { font-size: .85rem; color: var(--gold); white-space: nowrap; }
-details.kapitel.gesperrt .kap-titel { opacity: .6; }
+details.kapitel .kap-stand { font-size: .85rem; color: var(--gold-schrift); white-space: nowrap; }
+details.kapitel.gesperrt .kap-titel { opacity: .75; } /* .6 ergab nur 3,9:1 */
 details.kapitel .levelliste { padding: 4px 0 8px; }
 .levelknopf.jetzt { outline: 3px solid var(--gold); }
 .zv-knopf { margin-top: 16px !important; }
@@ -320,7 +321,7 @@ button.gefahr { border-color: var(--schlecht); color: var(--schlecht); backgroun
 :root[data-thema="dunkel"] button.gefahr { color: #e08a7e; border-color: #a0483c; }
 .ueber h2 { font-size: 1rem; margin: 14px 0 2px; }
 .ueber p { line-height: 1.45; margin: 4px 0; }
-a.link, button.link { color: var(--gold); }
+a.link, button.link { color: var(--gold-schrift); }
 button.link { background: none; border: 0; padding: 0 .2em; font: inherit; text-decoration: underline; cursor: pointer; min-height: 0; }
 .hinweis-alt p { text-align: left; }
 /* eigene Symbole (Tinte) im dunklen Modus auf hellem Grund */
@@ -380,7 +381,7 @@ html[data-bewegung="wenig"] *, html[data-bewegung="wenig"] *::before, html[data-
 .leser-karte .balken div, .duell-leiste .balken div { height: 100%; background: var(--gold); }
 .eig { border-top: 1px solid var(--rand-hell); padding: 8px 0; display: flex; flex-direction: column; gap: 4px; }
 .eig-kopf { display: flex; justify-content: space-between; align-items: center; }
-.eig-stufe { color: var(--gold); letter-spacing: 2px; }
+.eig-stufe { color: var(--gold-schrift); letter-spacing: 2px; }
 .eig button { align-self: flex-start; font-size: .9rem; padding: 4px 12px; }
 .sammel-liste { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin-bottom: 12px; }
 .sammel { display: flex; flex-direction: column; gap: 2px; padding: 8px; border: 1px solid var(--rand); border-radius: 6px; background: var(--flaeche); text-align: left; font-size: .9rem; min-height: 0; }
@@ -440,7 +441,7 @@ html[data-bewegung="wenig"] *, html[data-bewegung="wenig"] *::before, html[data-
 .geheim-gruppe { display: flex; gap: 3px; font-family: 'Courier New', monospace; font-size: 22px; margin: 6px 0 10px; }
 .geheim-gruppe .gz { background: #f1e3c4; color: #5a1e12; padding: 0 3px; }
 .entziffern-frage .optionen { display: flex; flex-wrap: wrap; gap: 8px; }
-.entziffern-frage .richtig { color: var(--gold); }
+.entziffern-frage .richtig { color: var(--gold-schrift); }
 .schluessel { display: grid; grid-template-columns: repeat(auto-fill, minmax(64px, 1fr)); gap: 4px; font-family: 'Courier New', monospace; }
 .klartext { font-family: 'Courier New', monospace; font-size: 14px; }
 .deutsch { font-style: italic; }
