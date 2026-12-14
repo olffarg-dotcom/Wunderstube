@@ -325,8 +325,9 @@ a.link { color: var(--gold); }
 :root[data-thema="dunkel"] .k-sym svg, :root[data-thema="dunkel"] .zv-sym svg, :root[data-thema="dunkel"] .ws-h-sym svg { background: #e8dcc0; border-radius: 12px; padding: 3px; }
 
 /* ---------- Hörbuch (js/hoerbuch.js) ---------- */
-.hb-start { display: flex; justify-content: space-between; align-items: center; width: 100%; margin-bottom: 6px; border-color: var(--gold); text-align: left; }
-.hb-start .sterne { color: var(--gold); font-size: .85rem; }
+.kopf-rechts { display: flex; gap: 8px; }
+.hb-auswahl .hb-liste { max-height: 55vh; overflow-y: auto; display: flex; flex-direction: column; gap: 6px; margin: 8px 0 12px; }
+.hb-auswahl .levelknopf .sterne { font-size: .85rem; }
 .hoerbuch { background: #0b0d10; color: #f4ead2; overflow: hidden; }
 .hb-bild { position: absolute; inset: 0; background-size: contain; background-repeat: no-repeat; background-position: center; opacity: 0; transition: opacity 1.4s ease; }
 .hb-bild.sichtbar { opacity: 1; }
