@@ -140,7 +140,7 @@
     'Solche Stellen geben nicht die Meinung des Entwicklers wieder. Sie sind kein Vorbild und keine Anleitung für heutiges Handeln.',
     'Wir zeigen die Werke so, wie sie geschrieben wurden: zum Lesen, Staunen und Nachdenken.'
   ];
-  const ALTER = 'Empfohlen ab 12 Jahren.';
+  const ALTER = 'Empfohlen ab 13 Jahren.';
   function hinweisZeigen(weiter) {
     const o = $('div', { class: 'overlay', role: 'dialog', 'aria-label': 'Hinweis zu den Geschichten' },
       $('div', { class: 'karton einfuehrung hinweis-alt' },
