@@ -9,6 +9,18 @@
   const buecher = {}, verzeichnis = [], kapitelDaten = {}, ladend = {};
   let aktivId = null;
 
+  // Bildgröße: „klein“ (540×960, Handy, ca. ein Drittel des Platzes) oder „gross“ (756×1344, Tablet).
+  // Wahl in Einstellungen → Speicherplatz; ohne Wahl: Handy klein, Tablet groß. Gilt nur, wenn das Buch Handy-Bilder hat (bilderKlein).
+  const BILD_KEY = 'wunderstube.bildgroesse';
+  const bildGroesse = () => localStorage.getItem(BILD_KEY) || (Math.min(screen.width, screen.height) < 700 ? 'klein' : 'gross');
+  const klein = url => (typeof url === 'string' ? url.replace(/^(bilder\/kap\d+\/)(?!klein\/)([^/]+\.webp)$/, '$1klein/$2') : url);
+  function bilderAnpassen(l, buch) {
+    if (!buch || !buch.bilderKlein || bildGroesse() !== 'klein') return l;
+    for (const k of ['bild', 'bildLoesung']) if (l[k]) l[k] = klein(l[k]);
+    if (l.schritte) for (const s of l.schritte) if (s.bild) s.bild = klein(s.bild);
+    return l;
+  }
+
   function skript(src) {
     return new Promise((ok, nein) => {
       const s = document.createElement('script');
@@ -25,11 +37,11 @@
     // aus buecher/<id>/buch.js
     buch(b) {
       b.levels.sort((a, c) => a.kapitel - c.kapitel || a.level - c.level);
-      for (const l of b.levels) l.buchId = b.id;
+      for (const l of b.levels) { l.buchId = b.id; bilderAnpassen(l, b); }
       buecher[b.id] = b; if (!aktivId) aktivId = b.id;
     },
     // aus buecher/<id>/kapitel/kNN.js
-    kapitel(id, n, levels) { for (const l of levels) kapitelDaten[l.id] = l; ladend[id + ':' + n] = Promise.resolve(); },
+    kapitel(id, n, levels) { for (const l of levels) kapitelDaten[l.id] = bilderAnpassen(l, buecher[id]); ladend[id + ':' + n] = Promise.resolve(); },
 
     liste: () => verzeichnis.map(e => Object.assign({}, e, buecher[e.id] ? { aktiv: true, titel: buecher[e.id].titel } : {})),
     alle: () => Object.values(buecher),
@@ -38,6 +50,8 @@
     waehlen(id) { if (buecher[id]) aktivId = id; },
     levels: () => (buecher[aktivId] ? buecher[aktivId].levels : []),
     pfad,
+    bildGroesse,
+    setzeBildGroesse(g) { localStorage.setItem(BILD_KEY, g); location.reload(); },
 
     // Kapitel nachladen (einmal je Sitzung); liefert ein Promise
     ladeKapitel(id, n) {
