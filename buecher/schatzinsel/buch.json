@@ -1,0 +1,11 @@
+{
+  "id": "schatzinsel",
+  "titel": "Die Schatzinsel",
+  "untertitel": "nach Robert Louis Stevenson",
+  "autor": "Robert Louis Stevenson",
+  "gratisKapitel": [1],
+  "levelQuelle": "buecher/schatzinsel/levels",
+  "bilderOrdner": "buecher/schatzinsel/bilder",
+  "weltkarte": false,
+  "raenge": [[0, "Schiffsjunge", "⚓"], [1500, "Matrose", "⛵"], [3500, "Steuermann", "🧭"], [6000, "Schatzfinder", "♛"]]
+}

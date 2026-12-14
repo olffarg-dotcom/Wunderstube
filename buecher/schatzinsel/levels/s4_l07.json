@@ -1,0 +1,107 @@
+{
+ "id": "s4_l07",
+ "kapitel": 4,
+ "kapitelTitel": "Das Blockhaus",
+ "level": 7,
+ "titel": "Silver als Parlamentär",
+ "buch": "Die Schatzinsel (Übers. Heinrich Conrad)",
+ "bild": "buecher/schatzinsel/bilder/s4_07_silver-als-parlamentaer.svg",
+ "szene": "Am kältesten Morgen, den Jim je erlebt hatte, standen zwei Männer am Pfahlwerk, knietief im weißen Nebel aus dem Sumpf. Einer schwenkte ein weißes Tuch. Der andere war Silver selbst. »Käpp'n Silver möchte über Bedingungen verhandeln!« Der Kapitän gab ihm sein Wort, und Silver stieg mit großer Kraft über den Zaun und kämpfte sich den Sandhang hinauf. Er trug seinen besten Anzug: einen blauen Rock mit unzähligen Messingknöpfen und einen Dreispitz mit Goldspitze. Der Kapitän saß auf der Schwelle und pfiff vor sich hin. »Es ist wohl am besten, wenn Ihr Platz nehmt.«",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "ueberzeugen",
+   "aufgabe": "Antworte Silver so, wie Kapitän Smollett es tut. Antwortkarte antippen oder nach oben wischen.",
+   "gegenueber": "Long John Silver",
+   "anzeige": "Silvers Wut†",
+   "stufen": [
+    "lächelt†",
+    "gereizt†",
+    "außer sich"
+   ],
+   "reaktion": "Silver grinst breit.†",
+   "runden": [
+    {
+     "einwand": "Sie wollen mich nicht hereinlassen? Es ist ein verdammt kalter Morgen!",
+     "karten": [
+      {
+       "text": "Wärt Ihr ein ehrlicher Mann geblieben, könntet Ihr in Eurer Kombüse sitzen.",
+       "richtig": true
+      },
+      {
+       "text": "† Kommt herein und wärmt Euch."
+      },
+      {
+       "text": "† Erfriert doch!"
+      }
+     ],
+     "antwort": "Schön, Käpp'n. Ich setze mich in den Sand."
+    },
+    {
+     "einwand": "Wir wollen Ihre Karte haben!",
+     "karten": [
+      {
+       "text": "Euer Reden hat keinen Zweck. Wir wissen, was Ihr vorhabt.",
+       "richtig": true
+      },
+      {
+       "text": "† Wie viel bietet Ihr dafür?"
+      },
+      {
+       "text": "† Die Karte hat Jim."
+      }
+     ],
+     "antwort": "Wenn Abe Gray –"
+    },
+    {
+     "einwand": "Wenn Abe Gray –",
+     "karten": [
+      {
+       "text": "Gray hat mir nichts gesagt, und ich hab ihn nichts gefragt.",
+       "richtig": true
+      },
+      {
+       "text": "† Gray hat mir alles verraten."
+      },
+      {
+       "text": "† Fragt ihn doch selbst."
+      }
+     ],
+     "antwort": "(Silver zündet sich ebenfalls eine Pfeife an.)"
+    },
+    {
+     "einwand": "Das ist mein allerletztes Wort: die Karte gegen Ihr Leben.",
+     "karten": [
+      {
+       "text": "Kommt einzeln und unbewaffnet, dann bringe ich euch vor ein Gericht in England. Den Schatz findet ihr nicht.",
+       "richtig": true
+      },
+      {
+       "text": "† Gut, dann teilen wir."
+      },
+      {
+       "text": "† Ich ergebe mich."
+      }
+     ],
+     "antwort": "Reichen Sie mir eine Hand, dass ich aufstehen kann!"
+    }
+   ],
+   "tipps": [
+    "† Der Kapitän bleibt kalt. Er verhandelt nicht, er stellt Bedingungen."
+   ],
+   "festeHaltung": "Kapitän Smollett: unbeugsam",
+   "notiz": "Silver: Die Leute hätten ihn zum Käpp'n gemacht. Er verlangt die Karte. Dafür dürften sie entweder mit an Bord, sobald der Schatz dort ist, und würden irgendwo an Land gesetzt, oder sie blieben hier, und er schicke das erste Schiff, das er trifft. Der Kapitän: Wenn sie einzeln und unbewaffnet kommen, legt er sie in Eisen und bringt sie vor ein Gericht in England. »Ihr könnt den Schatz nicht finden. Ihr könnt das Schiff nicht segeln. Ihr liegt an einer Leeküste.« Auf Silvers Satz »Wenn Abe Gray –« antwortet er: »Gray hat mir nichts gesagt, und ich hab ihn nichts gefragt.«"
+  }
+ ],
+ "aufloesung": "Silvers Gesicht war zum Malen. Vor Wut quollen ihm die Augen hervor. »Reichen Sie mir eine Hand, dass ich aufstehen kann!« – »Denke nicht dran.« Keiner rührte sich. Fluchend kroch Silver durch den Sand bis zum Vorbau und zog sich hoch. »Bevor eine Stunde vorüber ist, räuchere ich euch in eurem Blockhaus aus!« Dann humpelte er davon. Jim ahnte etwas: Silver hatte erzählt, in der Nacht sei einer seiner Leute am Feuer überfallen worden. Ben Gunn hatte den Piraten wohl einen Besuch abgestattet.",
+ "belohnung": {
+  "ep": 180,
+  "perlen": 18,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Parlamentär",
+  "text": "Ein Unterhändler, der unter weißer Flagge zum Gegner geht."
+ },
+ "bildLoesung": "buecher/schatzinsel/bilder/s4_07b_der-nebel.svg"
+}

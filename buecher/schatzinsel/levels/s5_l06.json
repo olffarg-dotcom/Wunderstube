@@ -1,0 +1,108 @@
+{
+ "id": "s5_l06",
+ "kapitel": 5,
+ "kapitelTitel": "Mein Abenteuer zur See",
+ "level": 6,
+ "titel": "Käpp'n Hawkins",
+ "buch": "Die Schatzinsel (Übers. Heinrich Conrad)",
+ "bild": "buecher/schatzinsel/bilder/s5_06_kaeppn-hawkins.svg",
+ "szene": "Jim holte Branntwein für Hands, trank sich selbst an der Wassertonne satt und aß Zwieback, Rosinen und Käse. »Ich bin an Bord gekommen, um das Schiff in Besitz zu nehmen, Herr Hands. Sie werden mich bis auf weiteres als Ihren Kapitän ansehen.« Er holte die schwarze Flagge herunter und warf sie über Bord. »Gott erhalte den König! Und somit ist es aus mit Käpp'n Silver!« Hands sah ihn scharf von unten an. »Ich rechne, Käpp'n Hawkins, Sie wollen an Land. Lass uns darüber sprechen.«",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Der Handel: Lege jede Karte auf ihre Tafel. Eine Karte passt nirgends.",
+   "tafeln": [
+    {
+     "id": "jim",
+     "name": "Was Jim gibt"
+    },
+    {
+     "id": "hands",
+     "name": "Was Hands gibt"
+    },
+    {
+     "id": "ziel",
+     "name": "Wohin die Fahrt geht"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Essen",
+     "passt": [
+      {
+       "tafel": "jim",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Trinken",
+     "passt": [
+      {
+       "tafel": "jim",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Ein Tuch für die Wunde",
+     "passt": [
+      {
+       "tafel": "jim",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Anweisungen zum Steuern",
+     "passt": [
+      {
+       "tafel": "hands",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "In die Nordbucht",
+     "passt": [
+      {
+       "tafel": "ziel",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Den Schoner ruhig auf den Strand setzen",
+     "passt": [
+      {
+       "tafel": "ziel",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Zurück zu Käpp'n Kidds Ankergrund",
+     "passt": []
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Jim versorgt Hands, Hands sagt ihm, wie man steuert. Nicht zurück zu Flints Ankergrund."
+   ],
+   "notiz": "Hands bot an: Wenn Jim ihm Essen, Trinken und ein Tuch für seine Wunde gibt, sagt er ihm, wie man steuert. Jim wollte nicht zu Flints Ankergrund zurück, sondern in die Nordbucht, und dort den Schoner ruhig auf den Strand laufen lassen. Allein konnte Jim das Schiff nicht segeln."
+  }
+ ],
+ "aufloesung": "In drei Minuten segelte die Hispaniola vor dem Wind an der Küste entlang. Jim verband Hands' Wunde mit einem weißen Seidentuch, das ihm seine Mutter mitgegeben hatte. Hands erholte sich sichtlich. Sie umrundeten die Nordspitze der Insel, und Jim war stolz auf seine neue Kapitänswürde. Nur eines störte ihn: Hands beobachtete ihn ständig mit einem höhnischen, hinterlistigen Lächeln.",
+ "belohnung": {
+  "ep": 180,
+  "perlen": 18,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Die Flagge streichen",
+  "text": "Die Flagge einholen, zum Zeichen, dass man aufgibt."
+ },
+ "bildLoesung": "buecher/schatzinsel/bilder/s5_06b_vor-dem-wind.svg"
+}

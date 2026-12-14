@@ -1,0 +1,171 @@
+{
+ "id": "s1_l06",
+ "kapitel": 1,
+ "kapitelTitel": "Der alte Freibeuter",
+ "level": 6,
+ "titel": "Die Schifferkiste",
+ "buch": "Die Schatzinsel (Übers. Heinrich Conrad)",
+ "bild": "buecher/schatzinsel/bilder/s1_06_die-schifferkiste.svg",
+ "szene": "Jim erzählte seiner Mutter endlich alles. Im Dorf wollte keiner mit ihnen zurückgehen, denn der Name Flint machte allen Angst. Nur ein Bursche ritt zum Doktor. »Wenn keiner von euch den Mut hat, so haben Jim und ich ihn!«, rief die Mutter. Im Gasthof fanden sie den Schlüssel an einem geteerten Bindfaden am Hals des Toten. Oben in der Stube stand die Kiste, mit einem B auf dem Deckel. Die Mutter schloss auf. Es roch nach Tabak und Teer.",
+ "sternzeit": 50,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Die offene Kiste: Tippe alles an, was du darin findest.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "Tuchanzug",
+     "x": 50,
+     "y": 26,
+     "r": 9
+    },
+    {
+     "id": "z2",
+     "name": "Quadrant",
+     "x": 24,
+     "y": 40,
+     "r": 7
+    },
+    {
+     "id": "z3",
+     "name": "Zinnkännchen",
+     "x": 74,
+     "y": 40,
+     "r": 6
+    },
+    {
+     "id": "z4",
+     "name": "Silberbarren",
+     "x": 40,
+     "y": 52,
+     "r": 6
+    },
+    {
+     "id": "z5",
+     "name": "Spanische Taschenuhr",
+     "x": 62,
+     "y": 54,
+     "r": 5
+    },
+    {
+     "id": "z6",
+     "name": "Kompass",
+     "x": 28,
+     "y": 62,
+     "r": 6
+    },
+    {
+     "id": "z7",
+     "name": "Westindische Muscheln",
+     "x": 72,
+     "y": 64,
+     "r": 6
+    },
+    {
+     "id": "z8",
+     "name": "Wachstuchpaket",
+     "x": 48,
+     "y": 74,
+     "r": 8
+    }
+   ],
+   "stoerer": [
+    {
+     "name": "Kerze",
+     "x": 88,
+     "y": 20,
+     "r": 6
+    },
+    {
+     "name": "Fenstervorhang",
+     "x": 10,
+     "y": 14,
+     "r": 8
+    }
+   ],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Das liegt nicht in der Kiste.",
+   "tipps": [
+    "† Gesucht ist, was in der Kiste liegt – nicht die Kerze und nicht der Vorhang."
+   ],
+   "notiz": "In der Kiste: obenauf ein nie getragener Tuchanzug; darunter ein Quadrant, ein Zinnkännchen, Tabak, zwei Paar Pistolen, ein Silberbarren, eine spanische Taschenuhr, Schmucksachen, zwei Kompasse in Messinggehäusen, fünf oder sechs westindische Muscheln; ganz unten ein alter Schiffermantel, ein Wachstuchbündel und ein Leinenbeutel mit Goldmünzen. Die Mutter rechnete nur in Guineen, der englischen Goldmünze."
+  },
+  {
+   "mechanik": "sortieren-a",
+   "aufgabe": "Die Mutter rechnet nur in Guineen. Wische jede Münze in ihr Fach – oder tippe das Fach an.",
+   "tempo": 2.5,
+   "faecher": [
+    {
+     "id": "guinee",
+     "name": "Guinee: zählen",
+     "symbol": "🇬🇧",
+     "richtung": "links"
+    },
+    {
+     "id": "andere",
+     "name": "Andere Münze: liegen lassen",
+     "symbol": "✋",
+     "richtung": "rechts"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Guinee",
+     "fach": "guinee"
+    },
+    {
+     "text": "Dublone",
+     "fach": "andere"
+    },
+    {
+     "text": "Guinee",
+     "fach": "guinee"
+    },
+    {
+     "text": "Louisdor",
+     "fach": "andere"
+    },
+    {
+     "text": "Piaster",
+     "fach": "andere"
+    },
+    {
+     "text": "Guinee",
+     "fach": "guinee"
+    },
+    {
+     "text": "Dublone",
+     "fach": "andere"
+    },
+    {
+     "text": "Piaster",
+     "fach": "andere"
+    },
+    {
+     "text": "Guinee",
+     "fach": "guinee"
+    },
+    {
+     "text": "Louisdor",
+     "fach": "andere"
+    }
+   ],
+   "tipps": [
+    "† Nur die englische Goldmünze zählt."
+   ]
+  }
+ ],
+ "aufloesung": "Unter einem alten Schiffermantel lagen ein Bündel in Wachstuch und ein Leinenbeutel voll Gold. »Ich nehme, was mir zukommt, und nicht einen Heller mehr«, sagte die Mutter und zählte. Es waren Perlen, Louisdors, Guineen und Piaster, bunt durcheinander, und nur mit Guineen konnte sie rechnen. Da hörte Jim das Tap-tap des Blindenstocks auf der gefrorenen Straße. Jemand rüttelte an der verriegelten Tür, dann entfernte sich das Tappen wieder.",
+ "belohnung": {
+  "ep": 150,
+  "perlen": 15,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Guinee",
+  "text": "Englische Goldmünze. Perlen waren spanische, Louisdors französische Goldmünzen, Piaster spanische Silbermünzen. Sachinfo†."
+ },
+ "bildLoesung": "buecher/schatzinsel/bilder/s1_06b_das-wachstuchpaket.svg"
+}

@@ -1,0 +1,118 @@
+{
+ "id": "s2_l04",
+ "kapitel": 2,
+ "kapitelTitel": "Der Schiffskoch",
+ "level": 4,
+ "titel": "Kapitän Smollett",
+ "buch": "Die Schatzinsel (Übers. Heinrich Conrad)",
+ "bild": "buecher/schatzinsel/bilder/s2_04_kapitaen-smollett.svg",
+ "szene": "An Bord der Hispaniola empfing sie der Steuermann Arrow, braun gebrannt, mit Ringen in den Ohren und einem schielenden Auge. Kaum waren sie in der Kajüte, kam der Kapitän herein und schloss die Tür. Er hatte einen scharfen Blick. »Ich spreche lieber ganz offen. Mir gefällt diese Fahrt nicht, mir gefallen die Leute nicht, und mir gefällt mein Steuermann nicht.« Der Squire wurde ärgerlich. Aber der Doktor sagte: »Halt! Sagen Sie uns, warum.«",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Der Kapitän spricht offen: Lege jede Karte auf ihre Tafel.",
+   "tafeln": [
+    {
+     "id": "missfaellt",
+     "name": "Was dem Kapitän missfällt"
+    },
+    {
+     "id": "verlangt",
+     "name": "Was er verlangt"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Jeder Matrose weiß mehr über die Fahrt als er",
+     "passt": [
+      {
+       "tafel": "missfaellt",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Die Schatzsuche erfuhr er von seinen Leuten",
+     "passt": [
+      {
+       "tafel": "missfaellt",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Die Mannschaft hat er nicht selbst ausgesucht",
+     "passt": [
+      {
+       "tafel": "missfaellt",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Arrow ist zu vertraulich mit den Leuten",
+     "passt": [
+      {
+       "tafel": "missfaellt",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Die Leute kennen Länge und Breite der Insel",
+     "passt": [
+      {
+       "tafel": "missfaellt",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Pulver und Waffen unter die Kajüte",
+     "passt": [
+      {
+       "tafel": "verlangt",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Die Leute des Squire neben der Kajüte schlafen lassen",
+     "passt": [
+      {
+       "tafel": "verlangt",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Die Karte geheim halten, sogar vor ihm",
+     "passt": [
+      {
+       "tafel": "verlangt",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 8,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Klagen über das, was schon geschehen ist, und drei Vorsichtsmaßregeln für das Schiff."
+   ],
+   "notiz": "Der Kapitän: Er sei auf versiegelte Order angeheuert, und jetzt wisse jeder Matrose mehr als er. Die Schatzsuche habe er von seinen eigenen Leuten erfahren. Die Mannschaft habe er nicht selbst ausgesucht. Arrow sei zu vertraulich mit den Leuten. Die Mannschaft kenne sogar Länge und Breite der Insel. Seine Bitten: Pulver und Waffen unter die Kajüte statt ins Vorderschiff; die eigenen Leute des Squire neben der Kajüte schlafen lassen; die Karte geheim halten, sogar vor ihm und Arrow."
+  }
+ ],
+ "aufloesung": "Der Squire tat, was der Kapitän verlangte, auch wenn es ihm nicht gefiel. Die Leute packten Pulver und Waffen um. Am Heck wurden sechs Kojen eingerichtet, auch für Redruth und Jim. Arrow und der Kapitän schliefen nun an Deck in der Hundehütte. Long John kam mit den letzten Leuten an Bord und kletterte gewandt wie ein Affe herauf. »Was ist das? Dann versäumen wir die Morgenflut!« – »Mein Befehl!«, sagte der Kapitän. Als Jim das Drehgeschütz betrachtete, schickte er ihn zum Koch. »Günstlinge will ich auf meinem Schiff nicht haben!« Jim war ganz der Meinung des Squire und mochte den Kapitän nicht.",
+ "belohnung": {
+  "ep": 140,
+  "perlen": 14,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Versiegelte Order",
+  "text": "Ein Befehl, den der Kapitän erst auf See öffnen darf. Er weiß also vorher nicht, wohin die Fahrt geht."
+ },
+ "bildLoesung": "buecher/schatzinsel/bilder/s2_04b_die-hispaniola.svg"
+}

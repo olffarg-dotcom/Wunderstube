@@ -1,0 +1,101 @@
+{
+ "id": "s5_l03",
+ "kapitel": 5,
+ "kapitelTitel": "Mein Abenteuer zur See",
+ "level": 3,
+ "titel": "Das Ankertau",
+ "buch": "Die Schatzinsel (Übers. Heinrich Conrad)",
+ "bild": "buecher/schatzinsel/bilder/s5_03_das-ankertau.svg",
+ "szene": "Nur zwei Lichter waren in der Nacht zu sehen: das große Feuer am Strand, wo die Piraten zechten, und ein Lichtfünkchen im Heckfenster der Hispaniola. Jim watete durch den Schlick und setzte das Korakel aufs Wasser. Es war ein eigensinniges Boot. Es trieb immer nach Lee und drehte sich am liebsten im Kreis. Doch die Ebbe trug ihn genau zum Schiff. Er bekam das Ankertau zu fassen. Es war straff wie eine Bogensehne, so stark zog die Hispaniola an ihrem Anker.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Das Ankertau: Lege Jims Schritte in die richtige Reihenfolge.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    },
+    {
+     "id": "g7",
+     "label": "Schluss"
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Das Tau ist straff wie eine Bogensehne"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Ein straffes Tau zu kappen wäre gefährlich"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Ein Windstoß aus Südwest, das Tau wird locker"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Strang um Strang durchschneiden, bis zwei bleiben"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Auf den nächsten Windstoß warten"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Die letzten zwei Stränge durchschlagen"
+    },
+    {
+     "id": "k7",
+     "platz": "g7",
+     "text": "Der Strom treibt das Korakel zum Heck"
+    }
+   ],
+   "minZuege": 7,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Erst als der Wind das Tau lockert, kann Jim schneiden – und für die letzten zwei Stränge wartet er noch einmal."
+   ],
+   "notiz": "Ein straffes Ankertau, das plötzlich gekappt wird, schlägt aus wie ein Pferd. Erst als ein Windstoß aus Südwest das Schiff in die Strömung trieb, wurde das Tau locker. Jim schnitt Strang um Strang durch, bis nur noch zwei hielten, und wartete auf die nächste Brise. Dann schlug er die letzten zwei durch, und der Ebbstrom trieb ihn am Schiff entlang zum Heck."
+  }
+ ],
+ "aufloesung": "Das Schiff drehte sich langsam und trieb mit der Strömung davon. Am Heck bekam Jim ein dünnes Tau zu fassen. Neugierig zog er sich hoch und spähte durchs Kajütenfenster. Drinnen stritten Israel Hands und der Mann mit der roten Mütze betrunken und wütend miteinander. Jim ließ sich ins Korakel zurückfallen. Da machte die Strömung eine scharfe Wendung. Schoner und Korakel trieben immer schneller durch den engen Sund hinaus aufs offene Meer. An Bord hörte Jim Schreie und schwere Stiefel auf der Treppe. Er legte sich flach in sein Boot und wartete auf das Ende. Irgendwann schlief er vor Erschöpfung ein und träumte vom »Admiral Benbow«.",
+ "belohnung": {
+  "ep": 160,
+  "perlen": 16,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Lee",
+  "text": "Die Seite, die vom Wind abgewandt ist. Ein Boot, das nach Lee treibt, wird vom Wind fortgeschoben."
+ },
+ "bildLoesung": "buecher/schatzinsel/bilder/s5_03b_hinaus-aufs-meer.svg"
+}

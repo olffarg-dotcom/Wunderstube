@@ -1,0 +1,60 @@
+{
+ "id": "s1_l05",
+ "kapitel": 1,
+ "kapitelTitel": "Der alte Freibeuter",
+ "level": 5,
+ "titel": "Der schwarze Fleck",
+ "buch": "Die Schatzinsel (Übers. Heinrich Conrad)",
+ "bild": "buecher/schatzinsel/bilder/s1_05_der-blinde.svg",
+ "szene": "Am Tag nach dem Begräbnis, gegen drei Uhr an einem nebligen Nachmittag, kam ein Blinder die Straße entlang. Er tastete mit einem Stock, trug einen grünen Schirm über Augen und Nase und einen zerlumpten Schiffermantel mit Kapuze. »Wollt Ihr mir Eure Hand geben und mich hineinführen?« Jim reichte sie ihm, und der Blinde hielt sie wie in einem Schraubstock. »Bring mich zum Kaptein.« In der Schenkstube musste Jim sagen: »Hier ist ein Freund von Euch.« – »Bill, strecke deine linke Hand aus.« Der Blinde legte etwas hinein, und die Hand schloss sich.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Präge dir den Zettel ein. Gleich verschwindet er.",
+   "frage": "Bis wann hat der Kaptein Zeit?",
+   "optionen": [
+    {
+     "text": "Bis heute Abend zehn Uhr",
+     "richtig": true
+    },
+    {
+     "text": "Bis morgen früh"
+    },
+    {
+     "text": "Bis sechs Uhr"
+    }
+   ],
+   "tipps": [
+    "† Die Uhrzeit steht auf der Rückseite des schwarzen Flecks."
+   ],
+   "merktext": "„Du hast Zeit bis heute abend zehn Uhr.“",
+   "merkMs": 8000,
+   "notiz": "Der schwarze Fleck ist eine Aufforderung unter Seeräubern. Der Kaptein hatte Zeit bis zehn Uhr abends. Als Jim und seine Mutter den Zettel lasen, schlug die Uhr sechs."
+  },
+  {
+   "mechanik": "zahlenrad",
+   "ohneZeit": true,
+   "aufgabe": "Die alte Uhr schlägt.",
+   "frage": "Es schlägt sechs. Wie viele Stunden bleiben bis zehn Uhr?",
+   "vorText": "10 − 6 =",
+   "nachText": "Stunden",
+   "loesung": 4,
+   "stellen": 1,
+   "tipps": [
+    "Von sechs bis zehn zählen."
+   ]
+  }
+ ],
+ "aufloesung": "»Um zehn!«, rief der Kaptein. »Noch sechs Stunden.« Er sprang auf, griff sich an die Kehle, schwankte und fiel zu Boden. Ein zweiter Schlaganfall: Der Kaptein war tot. Jim hatte ihn nie geliebt, aber jetzt weinte er. Neben der Hand des Toten lag ein kleines, rundes Stück Papier, auf einer Seite geschwärzt. Auf der anderen stand in guter, deutlicher Schrift: »Du hast Zeit bis heute abend zehn Uhr.« In diesem Augenblick schlug die alte Uhr. Es war erst sechs.",
+ "belohnung": {
+  "ep": 140,
+  "perlen": 14,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Schwarzer Fleck",
+  "text": "Ein Stück Papier, auf einer Seite geschwärzt. Unter Seeräubern eine Aufforderung oder Drohung."
+ },
+ "bildLoesung": "buecher/schatzinsel/bilder/s1_05b_der-schwarze-fleck.svg"
+}

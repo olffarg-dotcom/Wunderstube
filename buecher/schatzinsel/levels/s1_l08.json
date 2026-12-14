@@ -1,0 +1,134 @@
+{
+ "id": "s1_l08",
+ "kapitel": 1,
+ "kapitelTitel": "Der alte Freibeuter",
+ "level": 8,
+ "titel": "Flints Karte",
+ "buch": "Die Schatzinsel (Übers. Heinrich Conrad)",
+ "bild": "buecher/schatzinsel/bilder/s1_08_flints-karte.svg",
+ "szene": "Inspektor Dance nahm Jim mit zum Herrenhaus des Squire. In der Bibliothek saßen Gutsherr Trelawney und Doktor Livesey am Kamin. Der Squire war über sechs Fuß groß, mit rotem, kühnem Gesicht und dunklen, zuckenden Brauen. Der Doktor trennte die Nähte des Wachstuchs mit seiner Schere auf. Darin lagen ein Buch und ein versiegeltes Papier. Das Buch war Bones' Kassenbuch: Daten, Geldsummen und Kreuze. Aus dem Papier fiel die Karte einer Insel, neun Meilen lang und fünf breit, wie ein aufrecht stehender dicker Drache. Drei rote Kreuze waren eingetragen: zwei im Norden, eines im Südwesten.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Die Rückseite der Karte: Lege jede Angabe zu dem, was man dort findet.",
+   "tafeln": [
+    {
+     "id": "schatz",
+     "name": "Hauptteil des Schatzes"
+    },
+    {
+     "id": "silber",
+     "name": "Barrensilber"
+    },
+    {
+     "id": "waffen",
+     "name": "Waffen"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Großer Baum, Staffel des Fernrohrs",
+     "passt": [
+      {
+       "tafel": "schatz",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Skelettinsel Ost-Südost bei Ost",
+     "passt": [
+      {
+       "tafel": "schatz",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Zehn Fuß",
+     "passt": [
+      {
+       "tafel": "schatz",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "In der nördlichen Grube",
+     "passt": [
+      {
+       "tafel": "silber",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Zehn Faden südlich der schwarzen Klippe",
+     "passt": [
+      {
+       "tafel": "silber",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Im Sandhügel",
+     "passt": [
+      {
+       "tafel": "waffen",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Vom Vorsprung an der Flussmündung",
+     "passt": [
+      {
+       "tafel": "waffen",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 7,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Die ersten drei Zeilen gehören zum Hauptschatz, dann kommt das Silber, zuletzt die Waffen."
+   ],
+   "notiz": "Neben dem Kreuz im Südwesten stand mit roter Tinte: »Hier der Hauptteil des Schatzes.« Auf der Rückseite: »Großer Baum, Staffel des Fernrohrs, Nord-Nordost bei Nord. Skelettinsel Ost-Südost bei Ost. Zehn Fuß. Das Barrensilber ist in der nördlichen Grube; du findest es am Abhang des östlichen Gipfels, zehn Faden südlich von der schwarzen Klippe. Die Waffen sind in dem Sandhügel zu finden, Nord-Nordost bei Nord vom Vorsprung an der Flussmündung. J. F.« Das Fernrohr ist ein Berg in der Mitte der Insel. Der Squire glaubt: Die Kreuze im Kassenbuch stehen für Schiffe oder Städte, die Flints Leute versenkt oder geplündert hatten."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Kriegsrat in der Bibliothek",
+   "frage": "Vor wem hat Doktor Livesey Angst?",
+   "optionen": [
+    {
+     "text": "Vor dem Squire: Er kann seinen Mund nicht halten.",
+     "richtig": true
+    },
+    {
+     "text": "Vor dem Schwarzen Hund: Er kennt das Versteck."
+    },
+    {
+     "text": "Vor Inspektor Dance: Er will die Karte."
+    }
+   ],
+   "tipps": [
+    "† Der Doktor sagt es dem Squire ins Gesicht."
+   ]
+  }
+ ],
+ "aufloesung": "»Morgen fahre ich nach Bristol«, rief der Squire. »In zehn Tagen haben wir das beste Schiff und die beste Mannschaft in ganz England. Hawkins kommt als Kajütsjunge mit, Sie, Livesey, sind Schiffsdoktor, ich bin Admiral.« – »Ich gehe mit«, sagte der Doktor. »Nur vor einem einzigen Mann habe ich Angst: vor Ihnen. Sie können Ihren Mund nicht halten.« Keiner von ihnen sollte bis zur Abfahrt allein sein, und keiner durfte ein Wort von dem Fund verraten. »Ich werde stumm sein wie das Grab!«, versprach der Squire.",
+ "belohnung": {
+  "ep": 200,
+  "perlen": 20,
+  "gegenstand": "Flints Karte",
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Squire",
+  "text": "Englisch für Gutsherr. Trelawney besitzt das Herrenhaus mit dem großen Park."
+ },
+ "bildLoesung": "buecher/schatzinsel/bilder/s1_08b_die-insel.svg"
+}

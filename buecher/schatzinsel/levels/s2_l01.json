@@ -1,0 +1,126 @@
+{
+ "id": "s2_l01",
+ "kapitel": 2,
+ "kapitelTitel": "Der Schiffskoch",
+ "level": 1,
+ "titel": "Der Brief aus Bristol",
+ "buch": "Die Schatzinsel (Übers. Heinrich Conrad)",
+ "bild": "buecher/schatzinsel/bilder/s2_01_der-brief.svg",
+ "szene": "Wochen vergingen. Der Doktor war in London, der Squire in Bristol, und Jim wartete im Herrenhaus unter der Obhut des alten Försters Redruth. Tausendmal stieg er in Gedanken auf den Berg, der das Fernrohr hieß. Dann kam ein Brief des Squire. Redruth konnte geschriebene Schrift nicht gut lesen, also las Jim vor. »Das Schiff ist gekauft und ausgerüstet. Zweihundert Tonnen; Name: Hispaniola. Alle in Bristol helfen mir, seit sie wissen, wohin wir segeln: nämlich auf die Schatzsuche.« – »Das wird dem Doktor nicht gefallen«, sagte Jim. »Der Squire hat also doch geplaudert.«",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Der Brief des Squire: Lege jede Nachricht auf ihre Tafel. Eine Karte passt nirgends.",
+   "tafeln": [
+    {
+     "id": "schiff",
+     "name": "Das Schiff"
+    },
+    {
+     "id": "silver",
+     "name": "Long John Silver"
+    },
+    {
+     "id": "mannschaft",
+     "name": "Die übrige Mannschaft"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Ein Schoner von zweihundert Tonnen",
+     "passt": [
+      {
+       "tafel": "schiff",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Blandly hat ihn gefunden",
+     "passt": [
+      {
+       "tafel": "schiff",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Hat ein Bein verloren",
+     "passt": [
+      {
+       "tafel": "silver",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Hat eine Gastwirtschaft und ein Bankguthaben",
+     "passt": [
+      {
+       "tafel": "silver",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Seine Frau führt die Wirtschaft",
+     "passt": [
+      {
+       "tafel": "silver",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Ein Steuermann namens Arrow",
+     "passt": [
+      {
+       "tafel": "mannschaft",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Ein Bootsmann, der die Pfeifensignale kennt",
+     "passt": [
+      {
+       "tafel": "mannschaft",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Zwei Süßwassermatrosen wieder fortgeschickt",
+     "passt": [
+      {
+       "tafel": "mannschaft",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Die genaue Lage der Insel",
+     "passt": []
+    }
+   ],
+   "minZuege": 8,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Silver hat Arrow gefunden und zwei Matrosen fortgeschickt: Das gehört zur Mannschaft."
+   ],
+   "notiz": "Aus dem Brief: Die Hispaniola ist ein Schoner von zweihundert Tonnen; Blandly hat sie gefunden. Silver hat eine Gastwirtschaft, ein Bankguthaben, das nie überzogen wurde, und seine Frau führt die Wirtschaft, solange er fort ist. Silver hat zwei Matrosen als »Süßwassermatrosen« wieder fortgeschickt und einen Steuermann namens Arrow gefunden. Blandly fand den Kapitän. Der Bootsmann kennt die Pfeifensignale. Blandly soll ein zweites Schiff schicken, wenn sie Ende August nicht zurück sind."
+  }
+ ],
+ "aufloesung": "Am Dock hatte der Squire einen alten Seemann getroffen, der nun eine Gastwirtschaft hatte und als Schiffskoch wieder auf See wollte. »Long John Silver wird er genannt und hat ein Bein verloren«, schrieb der Squire. »Er verlor es im Dienste seines Landes, unter dem unsterblichen Hawke.« Silver und der Squire hatten in wenigen Tagen eine ganze Mannschaft beisammen. Jim durfte noch eine Nacht bei seiner Mutter bleiben. Als er den fremden Lehrjungen sah, der an seiner Stelle helfen sollte, weinte er zum ersten Mal. Dann brachte die Postkutsche ihn und Redruth nach Bristol.",
+ "belohnung": {
+  "ep": 110,
+  "perlen": 11,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Schoner",
+  "text": "Ein Segelschiff mit zwei oder mehr Masten, deren Segel längs zum Schiff stehen. Sachinfo†."
+ },
+ "bildLoesung": "buecher/schatzinsel/bilder/s2_01b_abschied.svg"
+}

@@ -1,0 +1,120 @@
+{
+ "id": "s4_l04",
+ "kapitel": 4,
+ "kapitelTitel": "Das Blockhaus",
+ "level": 4,
+ "titel": "Die Flagge",
+ "buch": "Die Schatzinsel (Übers. Heinrich Conrad)",
+ "bild": "buecher/schatzinsel/bilder/s4_04_die-flagge.svg",
+ "szene": "Sie liefen durch den Wald zum Pfahlwerk. An der Südseite kamen gerade sieben Meuterer um die Ecke, unter dem Bootsmann Anderson. Schüsse fielen, die Meuterer wichen in den Wald zurück. Doch aus dem Gebüsch traf ein Schuss den alten Redruth. Sie trugen ihn ins Blockhaus. Der Squire kniete neben ihm und weinte wie ein Kind. »Tom, sagt mir, dass Ihr mir vergebt.« – »So sei es, Amen.« Bald darauf starb der treue alte Förster. Der Kapitän leerte seine merkwürdig ausgebeulten Taschen.",
+ "sternzeit": 50,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Was holt der Kapitän aus seinen Taschen? Tippe alles an.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "Britische Flagge",
+     "x": 30,
+     "y": 30,
+     "r": 9
+    },
+    {
+     "id": "z2",
+     "name": "Bibel",
+     "x": 64,
+     "y": 34,
+     "r": 6
+    },
+    {
+     "id": "z3",
+     "name": "Knäuel Bindfaden",
+     "x": 20,
+     "y": 56,
+     "r": 6
+    },
+    {
+     "id": "z4",
+     "name": "Tinte",
+     "x": 50,
+     "y": 52,
+     "r": 5
+    },
+    {
+     "id": "z5",
+     "name": "Federn",
+     "x": 58,
+     "y": 58,
+     "r": 5
+    },
+    {
+     "id": "z6",
+     "name": "Logbuch",
+     "x": 76,
+     "y": 56,
+     "r": 7
+    },
+    {
+     "id": "z7",
+     "name": "Tabakpakete",
+     "x": 42,
+     "y": 72,
+     "r": 7
+    }
+   ],
+   "stoerer": [
+    {
+     "name": "Musketen an der Wand",
+     "x": 88,
+     "y": 30,
+     "r": 7
+    },
+    {
+     "name": "Brennholz",
+     "x": 80,
+     "y": 80,
+     "r": 8
+    }
+   ],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Das kommt nicht aus seinen Taschen.",
+   "tipps": [
+    "† Gesucht sind die Dinge aus den Taschen – nicht Musketen und Holz."
+   ],
+   "notiz": "Aus den Taschen des Kapitäns: die britische Flagge, eine Bibel, ein Knäuel dicker Bindfaden, Tinte, Federn, das Logbuch und mehrere Pfundpakete Tabak. Die Meuterer zielten auf die Flagge, weil das Haus vom Schiff aus nicht zu sehen war. Der Doktor fand es klug, sie hängen zu lassen: Sie zeigte den Feinden, dass man ihre Kanonade verachtete."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Die Flagge bleibt",
+   "frage": "Warum streicht der Kapitän die Flagge nicht, obwohl die Meuterer auf sie zielen?",
+   "optionen": [
+    {
+     "text": "Sie zeigt den Feinden, dass man ihre Kanonade verachtet.",
+     "richtig": true
+    },
+    {
+     "text": "Er hat vergessen, wie man sie einholt."
+    },
+    {
+     "text": "Ohne Flagge findet Jim nicht zurück."
+    }
+   ],
+   "tipps": [
+    "† Der Doktor nennt es Seemannsmut und kluge Politik."
+   ]
+  }
+ ],
+ "aufloesung": "Der Kapitän richtete einen langen Fichtenstamm an der Ecke des Blockhauses auf, kletterte aufs Dach und zog mit eigener Hand die englische Flagge auf. Eine zweite Flagge breitete er über Redruth. Dann donnerte die Kanone der Hispaniola, Kugel um Kugel, den ganzen Abend. »Wäre es nicht klüger, die Flagge einzuziehen?«, fragte der Squire. »Meine Flagge streichen? Nein, Herr!« Die Kugeln bohrten sich harmlos in den weichen Sand. Im Logbuch stand: Vorräte für zehn Tage bei knappen Rationen. Da rief draußen eine Stimme: »Doktor! Squire! Kapitän!« Jim kletterte heil über die Palisaden.",
+ "belohnung": {
+  "ep": 160,
+  "perlen": 16,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Union Jack",
+  "text": "Die britische Flagge."
+ },
+ "bildLoesung": "buecher/schatzinsel/bilder/s4_04b_das-logbuch.svg"
+}

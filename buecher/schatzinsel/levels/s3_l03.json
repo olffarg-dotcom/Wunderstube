@@ -1,0 +1,100 @@
+{
+ "id": "s3_l03",
+ "kapitel": 3,
+ "kapitelTitel": "Mein Abenteuer an Land",
+ "level": 3,
+ "titel": "Auf Entdeckung",
+ "buch": "Die Schatzinsel (Übers. Heinrich Conrad)",
+ "bild": "buecher/schatzinsel/bilder/s3_03_auf-entdeckung.svg",
+ "szene": "Jim war glücklich, dem langen John entwischt zu sein. Zum ersten Mal im Leben spürte er die Freude eines Entdeckers. Er kam über eine sumpfige Wiese mit Binsen und Weiden, dann auf welligen Sand mit ein paar Fichten und knorrigen Bäumen, die Eichen glichen, aber blasses Laub hatten wie Weiden. Dahinter erhob sich ein Berg mit zwei zackigen Felsspitzen. Hier und da wuchsen unbekannte Blumen. Auf einem Felsblock hob eine Schlange den Kopf und zischte ihn an, mit einem Geräusch wie ein schnurrender Kreisel.",
+ "sternzeit": 50,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Auf Entdeckung: Tippe alles an, was Jim auf seinem Weg sieht.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "Binsen",
+     "x": 14,
+     "y": 78,
+     "r": 7
+    },
+    {
+     "id": "z2",
+     "name": "Weiden",
+     "x": 30,
+     "y": 66,
+     "r": 7
+    },
+    {
+     "id": "z3",
+     "name": "Fichte",
+     "x": 80,
+     "y": 44,
+     "r": 7
+    },
+    {
+     "id": "z4",
+     "name": "Lebenseiche",
+     "x": 56,
+     "y": 60,
+     "r": 8
+    },
+    {
+     "id": "z5",
+     "name": "Schlange auf dem Felsblock",
+     "x": 70,
+     "y": 80,
+     "r": 6
+    },
+    {
+     "id": "z6",
+     "name": "Wildente",
+     "x": 22,
+     "y": 50,
+     "r": 5
+    },
+    {
+     "id": "z7",
+     "name": "Berg mit zwei Felsspitzen",
+     "x": 50,
+     "y": 22,
+     "r": 10
+    }
+   ],
+   "stoerer": [
+    {
+     "name": "Wolke",
+     "x": 82,
+     "y": 10,
+     "r": 7
+    },
+    {
+     "name": "Fernes Meer",
+     "x": 10,
+     "y": 30,
+     "r": 7
+    }
+   ],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Das sieht Jim hier nicht.",
+   "tipps": [
+    "† Gesucht sind Pflanzen, Tiere und der Berg – nicht der Himmel und nicht das Meer."
+   ],
+   "notiz": "Auf dem Weg: eine sumpfige Wiese mit Binsen, Weiden und fremden Sumpfpflanzen; welliger Sand mit Fichten und knorrigen Lebenseichen mit blassem Laub; ein Berg mit zwei zackigen Felsspitzen; unbekannte Blumen; eine Schlange auf einem Felsblock; Wildenten in der Fenne."
+  }
+ ],
+ "aufloesung": "Die Schlange war eine Klapperschlange, eine gefährliche Giftschlange, doch das wusste Jim damals noch nicht. Die knorrigen Bäume hießen Lebenseichen oder immergrüne Eichen. Sie wuchsen auf dem Sand wie Brombeeren, bis an den Rand einer breiten, schilfbewachsenen Fenne, die in der heißen Sonne dampfte. Plötzlich flog eine Wildente quakend auf, dann noch eine, und bald kreiste eine dichte Wolke von Vögeln über dem Sumpf. Jemand näherte sich. Jim hörte Stimmen und kroch unter den nächsten Eichbusch.",
+ "belohnung": {
+  "ep": 140,
+  "perlen": 14,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Klapperschlange",
+  "text": "Eine Giftschlange Amerikas. Sie warnt mit einem rasselnden Geräusch ihrer Schwanzspitze. Sachinfo†."
+ },
+ "bildLoesung": "buecher/schatzinsel/bilder/s3_03b_die-fenne.svg"
+}

@@ -1,0 +1,155 @@
+{
+ "id": "s4_l08",
+ "kapitel": 4,
+ "kapitelTitel": "Das Blockhaus",
+ "level": 8,
+ "titel": "Die Verteidigung",
+ "buch": "Die Schatzinsel (Übers. Heinrich Conrad)",
+ "bild": "buecher/schatzinsel/bilder/s4_08_die-verteidigung.svg",
+ "szene": "»Auf eure Posten!« Zum ersten Mal sahen sie den Kapitän zornig. Nur Gray war auf seinem Posten geblieben, und der Kapitän lobte ihn. »Bevor eine Stunde um ist, werden sie angreifen. Wir sind weniger, aber wir haben Deckung.« Er löschte das Feuer, damit kein Rauch in die Augen kam, und verteilte die Posten. Das Brennholz lag in vier Haufen vor den Wänden. Die Sonne stieg, der Sand wurde glühend heiß, das Harz im Holz schmolz. Eine Stunde verging.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Die Posten des Kapitäns: Lege jeden auf seinen Platz.",
+   "tafeln": [
+    {
+     "id": "tuer",
+     "name": "Tür und Vorbau"
+    },
+    {
+     "id": "ost",
+     "name": "Ostseite"
+    },
+    {
+     "id": "west",
+     "name": "Westseite"
+    },
+    {
+     "id": "nord",
+     "name": "Nordseite, fünf Scharten"
+    },
+    {
+     "id": "laden",
+     "name": "Musketen laden"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Doktor Livesey",
+     "passt": [
+      {
+       "tafel": "tuer",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Hunter",
+     "passt": [
+      {
+       "tafel": "ost",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Joyce",
+     "passt": [
+      {
+       "tafel": "west",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Squire Trelawney",
+     "passt": [
+      {
+       "tafel": "nord",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Abraham Gray",
+     "passt": [
+      {
+       "tafel": "nord",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Jim Hawkins",
+     "passt": [
+      {
+       "tafel": "laden",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Kapitän Smollett",
+     "passt": [
+      {
+       "tafel": "laden",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 7,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Der beste Schütze und Gray kommen dorthin, wo die Gefahr am größten ist."
+   ],
+   "notiz": "Die Posten: Der Doktor übernimmt die Tür und feuert durch den Vorbau. Hunter die Ostseite, Joyce die Westseite. Der Squire und Gray die lange Nordseite mit fünf Schießscharten, dort ist die Gefahr. Jim und der Kapitän laden die Musketen und helfen überall. Schießscharten: Ost zwei, West zwei, Süd zwei, Nord fünf. Gezählte Schüsse beim ersten Feuer: Süden drei, Norden sieben bis neun, Osten und Westen je einer."
+  },
+  {
+   "mechanik": "zahlenrad",
+   "ohneZeit": true,
+   "aufgabe": "Schießscharten",
+   "frage": "Ost 2, West 2, Süd 2, Nord 5. Wie viele Schießscharten hat das Blockhaus?",
+   "vorText": "2 + 2 + 2 + 5 =",
+   "nachText": "Scharten",
+   "loesung": 11,
+   "stellen": 2,
+   "tipps": [
+    "Zähle alle vier Seiten zusammen."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Woher kommt der Angriff?",
+   "frage": "Süden drei Schüsse, Norden sieben bis neun, Osten und Westen je einer. Von wo kommt der eigentliche Angriff?",
+   "optionen": [
+    {
+     "text": "Von Norden",
+     "richtig": true
+    },
+    {
+     "text": "Von Süden"
+    },
+    {
+     "text": "Von allen Seiten gleich"
+    }
+   ],
+   "tipps": [
+    "† Wo die meisten Schüsse fallen, sammeln sich die Angreifer. Die übrigen Seiten sind nur Schein."
+   ]
+  }
+ ],
+ "aufloesung": "Der Angriff kam von Norden, wie der Kapitän vorausgesehen hatte. Vier Meuterer kamen über den Zaun und drangen bis ans Blockhaus vor, dann waren alle wieder hinaus. Es war in Sekunden vorbei. Doch der Sieg hatte einen hohen Preis: Joyce war gefallen, Hunter lag betäubt, und der Kapitän war verwundet. »Fünf von ihnen werden nie wiederkommen«, sagte der Doktor. »Fünf!«, rief der Kapitän. »Dann sind wir vier gegen neun. Das ist besser als im Anfang. Da waren wir sieben gegen neunzehn.«",
+ "belohnung": {
+  "ep": 250,
+  "perlen": 25,
+  "hinweis": "† Platzhalter",
+  "titel": "Verteidiger des Blockhauses"
+ },
+ "logbuch": {
+  "titel": "Schießscharte",
+  "text": "Eine schmale Öffnung in einer Wand, durch die die Verteidiger hinaussehen können."
+ },
+ "bildLoesung": "buecher/schatzinsel/bilder/s4_08b_vier-gegen-neun.svg"
+}

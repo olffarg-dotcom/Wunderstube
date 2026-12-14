@@ -1,0 +1,162 @@
+{
+ "id": "s5_l08",
+ "kapitel": 5,
+ "kapitelTitel": "Mein Abenteuer zur See",
+ "level": 8,
+ "titel": "In der Nordbucht",
+ "buch": "Die Schatzinsel (Übers. Heinrich Conrad)",
+ "bild": "buecher/schatzinsel/bilder/s5_08_in-der-nordbucht.svg",
+ "szene": "»Das Wasser ist jetzt hoch genug«, sagte Hands. »Führ nur meine Befehle aus, Käpp'n Hawkins.« Die Einfahrt zur Nordbucht war schmal und seicht und lief von Osten nach Westen. Hands war ein ausgezeichneter Lotse. Am Südende der Bucht lag das Wrack eines alten Dreimasters, mit Seetang behangen, auf seinem Deck blühten Blumen wie in einem Garten. »Hier ist schöner flacher Sand«, sagte Hands. »Steuerbord ein bisschen – so – Backbord ein bisschen – gut so!«",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "kurs",
+   "aufgabe": "In die Nordbucht: Steuere von der Mündung nach Westen zwischen den Landspitzen hindurch zum flachen Sand vor dem Wrack.",
+   "breite": 7,
+   "hoehe": 11,
+   "wegpunkte": [
+    {
+     "x": 6,
+     "y": 2,
+     "name": "Mündung der Nordbucht"
+    },
+    {
+     "x": 3,
+     "y": 2,
+     "name": "Zwischen den Landspitzen"
+    },
+    {
+     "x": 2,
+     "y": 6,
+     "name": "In der schmalen Bucht"
+    },
+    {
+     "x": 2,
+     "y": 9,
+     "name": "Flacher Sand vor dem Wrack"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 4,
+     "y": 1,
+     "kurz": "L",
+     "name": "Landspitze"
+    },
+    {
+     "x": 4,
+     "y": 3,
+     "kurz": "L",
+     "name": "Landspitze"
+    },
+    {
+     "x": 5,
+     "y": 3,
+     "kurz": "U",
+     "name": "Untiefe"
+    },
+    {
+     "x": 1,
+     "y": 4,
+     "kurz": "U",
+     "name": "Untiefe"
+    },
+    {
+     "x": 3,
+     "y": 5,
+     "kurz": "K",
+     "name": "Klippe"
+    },
+    {
+     "x": 1,
+     "y": 10,
+     "kurz": "W",
+     "name": "Das Wrack"
+    },
+    {
+     "x": 2,
+     "y": 10,
+     "kurz": "W",
+     "name": "Das Wrack"
+    }
+   ],
+   "zuglimitPuffer": 2,
+   "rasterHinweis": "† Buchtform vereinfacht",
+   "tipps": [
+    "† Die Einfahrt läuft von Osten nach Westen. Danach nach Süden zum Wrack."
+   ],
+   "minZuege": 11,
+   "notiz": "Die Einfahrt der Nordbucht ist schmal und seicht und läuft von Osten nach Westen, zwischen zwei Landspitzen hindurch. Am Südende liegt das Wrack. Hands: »Du gehst mit einer Leine an Land, wenn das Wasser niedrig ist, legst sie um eine der großen Fichten, kommst mit ihr aufs Schiff zurück, legst sie um die Ankerwinde und wartest auf die Flut. Kommt hohes Wasser, so ziehen alle Mann an der Leine, und los kommt das Schiff.«"
+  },
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Flottmachen: Wie bekommt man den Schoner später wieder vom Strand?",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "Schluss"
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Bei Niedrigwasser mit einer Leine an Land"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Die Leine um eine große Fichte legen"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Zurück an Bord, um die Ankerwinde"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Auf die Flut warten"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Bei Hochwasser ziehen alle"
+    }
+   ],
+   "minZuege": 5,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Die Leine geht vom Baum zur Ankerwinde. Gezogen wird erst, wenn das Wasser hoch ist."
+   ]
+  }
+ ],
+ "aufloesung": "Als Jim das Steuer herumwarf, kam Hands mit dem Messer auf ihn los. Jim sprang zur Seite; die Ruderpinne traf Hands vor die Brust. Da lief der Schoner auf den Strand und legte sich schräg. Jim kletterte die Wanten am Besanmast hinauf und lud oben seine nassen Pistolen neu. Hands folgte ihm langsam, warf sein Messer und traf Jim an der Schulter. Jims Pistolen gingen los, und Hands stürzte ins Wasser und tauchte nicht wieder auf. Jim kam frei, die Wunde war nicht tief. Er watete an Land und lief durch die Nacht zum Blockhaus. Drinnen schnarchten Schläfer. Da kreischte es aus dem Dunkel: »Piaster! Piaster! Piaster!« Silvers Papagei! Hände packten Jim. »Bring 'ne Fackel, Dick!«, rief Silver.",
+ "belohnung": {
+  "ep": 260,
+  "perlen": 26,
+  "hinweis": "† Platzhalter",
+  "titel": "Käpp'n Hawkins"
+ },
+ "logbuch": {
+  "titel": "Wanten",
+  "text": "Die Taue, die einen Mast seitlich halten. Man kann an ihnen hinaufklettern wie auf einer Strickleiter."
+ },
+ "bildLoesung": "buecher/schatzinsel/bilder/s5_08b_piaster.svg"
+}

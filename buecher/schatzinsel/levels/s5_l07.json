@@ -1,0 +1,118 @@
+{
+ "id": "s5_l07",
+ "kapitel": 5,
+ "kapitelTitel": "Mein Abenteuer zur See",
+ "level": 7,
+ "titel": "Ein Glas Wein",
+ "buch": "Die Schatzinsel (Übers. Heinrich Conrad)",
+ "bild": "buecher/schatzinsel/bilder/s5_07_ein-glas-wein.svg",
+ "szene": "Vor der Nordbucht mussten sie warten, bis die Flut höher stieg. »Käpp'n«, sagte Hands mit seinem unangenehmen Lächeln, »hol mir eine Flasche Wein. Dieser Branntwein ist zu stark für meinen Kopf.« Jim glaubte ihm kein Wort. Hands' Augen wichen ihm aus, gingen zum Himmel und zum Toten. Er lächelte und leckte sich die Lippen wie einer, der etwas vorhat. »Weißen oder roten?«, fragte Jim. »Ich bringe Ihnen Portwein. Aber ich muss danach suchen.«",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "List gegen List: Lege jede Karte auf ihre Tafel.",
+   "tafeln": [
+    {
+     "id": "hands",
+     "name": "Hands’ Täuschung"
+    },
+    {
+     "id": "jim",
+     "name": "Jims Gegenlist"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Will plötzlich Wein statt Branntwein",
+     "passt": [
+      {
+       "tafel": "hands",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Seine Augen weichen aus",
+     "passt": [
+      {
+       "tafel": "hands",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Blickt zum Himmel und zum Toten",
+     "passt": [
+      {
+       "tafel": "hands",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Lächelt und leckt sich die Lippen",
+     "passt": [
+      {
+       "tafel": "hands",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Fragt freundlich: weiß oder rot?",
+     "passt": [
+      {
+       "tafel": "jim",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Poltert laut die Treppe hinunter",
+     "passt": [
+      {
+       "tafel": "jim",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Zieht die Schuhe aus",
+     "passt": [
+      {
+       "tafel": "jim",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Späht leise aus der Vorderluke",
+     "passt": [
+      {
+       "tafel": "jim",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 8,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Hands verrät sich durch Blicke und Lächeln. Jim tut, als gehe er nach unten, und schleicht nach vorn."
+   ],
+   "notiz": "Hands' Täuschung: Er will lieber Wein als Branntwein; seine Augen weichen aus, gehen zum Himmel und zum toten O'Brien; er lächelt und leckt sich verlegen die Lippen. Jims Gegenlist: Er fragt freundlich, ob weiß oder rot; er poltert laut die Kajütstreppe hinunter; er zieht die Schuhe aus; er läuft leise durch den Gang und späht aus der Vorderluke."
+  }
+ ],
+ "aufloesung": "Durch die Vorderluke sah Jim, dass sein Verdacht richtig war. Hands kroch auf Händen und Knien übers Deck, holte aus einem Tauring ein langes Messer und versteckte es in seiner Jacke. Dann kroch er an seinen Platz zurück. Jim wusste nun: Hands konnte sich bewegen und war bewaffnet. Doch in einem waren sie sich einig: Beide wollten den Schoner sicher auf den Strand setzen. Bis dahin, dachte Jim, würde Hands ihn schonen. Er zog die Schuhe wieder an und kam mit einer Flasche Wein an Deck zurück.",
+ "belohnung": {
+  "ep": 190,
+  "perlen": 19,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Luke",
+  "text": "Eine Öffnung im Deck, durch die man in das Innere des Schiffes gelangt."
+ },
+ "bildLoesung": "buecher/schatzinsel/bilder/s5_07b_die-vorderluke.svg"
+}

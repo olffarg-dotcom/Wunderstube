@@ -1,0 +1,109 @@
+{
+ "id": "s4_l03",
+ "kapitel": 4,
+ "kapitelTitel": "Das Blockhaus",
+ "level": 3,
+ "titel": "Gegen den Strom",
+ "buch": "Die Schatzinsel (Übers. Heinrich Conrad)",
+ "bild": "buecher/schatzinsel/bilder/s4_03_gegen-den-strom.svg",
+ "szene": "Die fünfte Fahrt der Jolle war die gefährlichste. Fünf Männer saßen in dem kleinen Boot, dazu Pulver, Fleisch und Zwieback. Das Wasser reichte bis an den Bootsrand. Der Ebbstrom wurde stärker und zog nach Westen und dann nach Süden zum Sund. Steuerte der Doktor nicht genau nach Osten, riss die Strömung sie über den Landeplatz hinaus, dorthin, wo die Boote der Meuterer lagen. »Wenn es der einzige Kurs ist, müssen wir ihn steuern«, sagte der Kapitän. »Halten Sie gegen den Strom. Er wird schwächer, und dann fahren wir dicht am Strand zurück.«",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Gegen den Strom: Ziehe den Weg der Jolle von 1 bis 4. Der Ebbstrom zieht nach Westen, an der Flussmündung liegen die Gigs.",
+   "breite": 7,
+   "hoehe": 11,
+   "wegpunkte": [
+    {
+     "x": 3,
+     "y": 1,
+     "name": "Hispaniola"
+    },
+    {
+     "x": 6,
+     "y": 3,
+     "name": "Nach Osten gegen den Strom"
+    },
+    {
+     "x": 5,
+     "y": 8,
+     "name": "Dicht am Strand zurück"
+    },
+    {
+     "x": 3,
+     "y": 9,
+     "name": "Landeplatz unter den Bäumen"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 2,
+     "y": 3,
+     "kurz": "E",
+     "name": "Ebbstrom nach Westen"
+    },
+    {
+     "x": 3,
+     "y": 4,
+     "kurz": "E",
+     "name": "Ebbstrom nach Westen"
+    },
+    {
+     "x": 2,
+     "y": 5,
+     "kurz": "E",
+     "name": "Ebbstrom nach Westen"
+    },
+    {
+     "x": 3,
+     "y": 6,
+     "kurz": "E",
+     "name": "Ebbstrom nach Westen"
+    },
+    {
+     "x": 4,
+     "y": 5,
+     "kurz": "E",
+     "name": "Ebbstrom nach Westen"
+    },
+    {
+     "x": 0,
+     "y": 9,
+     "kurz": "G",
+     "name": "Gigs an der Flussmündung"
+    },
+    {
+     "x": 1,
+     "y": 9,
+     "kurz": "G",
+     "name": "Gigs an der Flussmündung"
+    },
+    {
+     "x": 1,
+     "y": 10,
+     "kurz": "G",
+     "name": "Gigs an der Flussmündung"
+    }
+   ],
+   "zuglimitPuffer": 2,
+   "rasterHinweis": "† Strömung und Ufer vereinfacht",
+   "tipps": [
+    "† Erst ganz nach Osten, wo der Strom schwächer wird, dann dicht am Ufer zurück."
+   ],
+   "minZuege": 14,
+   "notiz": "Die Ebbe zog nach Westen durch das Becken und dann nach Süden in den Sund. Nur wenn der Doktor genau nach Osten steuerte, hielt das Boot gegen den Strom. Der Kapitän: »Wenn wir einfach weiterfahren, wird die Strömung schwächer, und dann können wir dicht am Strand zurückfahren.« Die Boote der Meuterer lagen weiter rechts, nahe der Flussmündung."
+  }
+ ],
+ "aufloesung": "Da rief der Kapitän: »Die Kanone!« Die Meuterer an Bord zogen der Kanone die Segeltuchhülle ab. »Israel war Flints Kanonier!«, sagte Gray. Der Squire schoss, doch Hands bückte sich gerade. Am Strand sprangen die Piraten in ihre Boote. Dreißig, vierzig Ruderschläge noch. »Fertig!«, rief der Squire. »Halt!«, rief der Kapitän, und Redruth und er ruderten rückwärts. Die Kanone donnerte, die Kugel flog über sie hinweg. Doch die Jolle sank mit dem Heck voran in drei Fuß tiefes Wasser. Niemand kam um, aber die Vorräte lagen im Wasser, und von fünf Musketen waren nur noch zwei brauchbar.",
+ "belohnung": {
+  "ep": 150,
+  "perlen": 15,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Ebbstrom",
+  "text": "Wenn das Wasser bei Ebbe abfließt, entsteht in Buchten und Sunden eine starke Strömung."
+ },
+ "bildLoesung": "buecher/schatzinsel/bilder/s4_03b_im-flachen-wasser.svg"
+}
