@@ -54,7 +54,7 @@
       this.elKarte.style.top = `${Math.max(4, y)}px`;
     }
     bewegen(t) {
-      const dt = (t - this.letzt) / 1000; this.letzt = t;
+      const dt = Math.min(0.1, (t - this.letzt) / 1000); this.letzt = t; // nach App-Wechsel/Bildschirm aus nicht springen
       if (this.akt && !this.ctx.ruhig && !this.ctx.pausiert) {
         this.weg += dt / this.tempo;
         if (this.weg >= 1) { // Karte erreicht den unteren Rand
@@ -199,7 +199,7 @@
         $('div', { class: 'ausgaenge' }, w.ausgaenge.map(a => $('button', { text: a.text, onclick: () => this.waehlen(a) }))));
     }
     bewegen(t) {
-      const dt = (t - this.letzt) / 1000; this.letzt = t;
+      const dt = Math.min(0.1, (t - this.letzt) / 1000); this.letzt = t; // nach App-Wechsel/Bildschirm aus nicht springen
       if (!this.fertig && !this.ctx.ruhig && !this.ctx.pausiert) {
         this.weg += dt / this.tempo;
         if (this.weg >= 1) { this.weg = 0; this.ctx.fehler('Die Karte ist an der Weiche angekommen – zurück nach oben'); if (this.ctx.pausiert) return; }

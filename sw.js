@@ -5,11 +5,18 @@ importScripts('js/speicherteil.js');
 const KERN = SpeicherTeil.KERN;
 const START = ['./', 'index.html', 'manifest.webmanifest', 'css/spiel.css', 'css/zeitvertreib.css', 'js/speicherteil.js', 'js/speicher.js', 'js/buecher.js', 'buecher/verzeichnis.js', 'js/begriffe.js', 'js/klang.js', 'js/kern.js', 'js/hoerbuch.js', 'js/menue.js', 'js/sync.js', 'js/kabinett.js', 'js/weltkarte.js', 'js/weltkarte-daten.js'];
 const BUCH_START = ['buecher/nautilus/buch.js', 'buecher/nautilus/kapitel/k01.js'];
+// Beim Installieren alles laden, was index.html einbindet (auch Mechaniken, Minispiele, Buchübersichten):
+// sonst fehlen sie offline, wenn man nach dem ersten Besuch ohne Netz startet. Einzeln, damit eine fehlende Datei nicht alles verhindert.
 self.addEventListener('install', e => {
-  e.waitUntil(Promise.all([
-    caches.open(KERN).then(c => c.addAll(START)),
-    ...BUCH_START.map(u => caches.open(SpeicherTeil.von(u).cache).then(c => c.add(u)))
-  ]).catch(() => {}));
+  e.waitUntil((async () => {
+    let urls = START.concat(BUCH_START);
+    try {
+      const html = await (await fetch('index.html', { cache: 'no-cache' })).text();
+      urls = urls.concat([...html.matchAll(/(?:src|href)="([^"#:?]+\.(?:js|css|png|webmanifest))"/g)].map(m => m[1]));
+    } catch (x) { /* offline installiert: nur die feste Liste */ }
+    await Promise.all([...new Set(urls)].map(u => caches.open(SpeicherTeil.von(u).cache)
+      .then(c => fetch(new Request(u, { cache: 'no-cache' })).then(r => r.ok ? c.put(u, r) : null)).catch(() => {})));
+  })());
   self.skipWaiting();
 });
 // Alte Gesamt-Caches (wunderstube-v1) entfernen; Buch-Caches bleiben.
