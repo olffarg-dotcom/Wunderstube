@@ -1,6 +1,6 @@
 // AUTOMATISCH ERZEUGT von tools/bilderliste.mjs – nicht von Hand ändern
 window.BILDERLISTE = {
- "erzeugt": "2026-12-14 04:29",
+ "erzeugt": "2026-12-14 06:07",
  "quellen": [
   "bildprompts-k01-k02.md",
   "bildprompts-k03.md",
@@ -15,9 +15,70 @@ window.BILDERLISTE = {
   "bildprompts-k12.md",
   "bildprompts-k13.md",
   "bildprompts-k14.md",
+  "bildprompts-poe.md",
   "bildstil-v0.2.md"
  ],
  "bilder": [
+  {
+   "name": "ref_dupin",
+   "info": "Referenzbilder: keine",
+   "notiz": "Motiv: Buch: Meerschaumpfeife, grüne Brille (nur br_06); Aussehen †",
+   "prompt": "19th-century wood engraving illustration in the style of 1840s to 1870s book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (sea blues, grey-greens, ochre, faded brick red), warm aged-paper tone in the highlights, period-accurate 1840s clothing and objects. Character reference: a single figure, full body, standing, front view, plain light paper background, no scenery. A slender Parisian gentleman of about 35, dark hair, clean-shaven, thoughtful calm face, dark frock coat and waistcoat, holding a curved meerschaum pipe. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, weapons in use, horror, skeletons, bones, deformed hands, extra fingers, distorted faces, cluttered composition.",
+   "quelle": "bildprompts-poe.md",
+   "stand": "14.12.2026 (Entwurf)",
+   "abschnitt": "1. Referenzfiguren",
+   "art": "Referenz",
+   "kapitel": 0,
+   "status": "fehlt"
+  },
+  {
+   "name": "ref_fischer",
+   "info": "Referenzbilder: keine",
+   "notiz": "Motiv: Buch: wirkt sehr alt, Haar über Nacht weiß, zittert; Kleidung †",
+   "prompt": "19th-century wood engraving illustration in the style of 1840s to 1870s book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (sea blues, grey-greens, ochre, faded brick red), warm aged-paper tone in the highlights, period-accurate 1840s clothing and objects. Character reference: a single figure, full body, standing, front view, plain light paper background, no scenery. A Norwegian fisherman who looks very old although he is not, snow-white hair, weathered face, thin and trembling but upright, dark woollen fisherman's jacket and trousers. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, weapons in use, horror, skeletons, bones, deformed hands, extra fingers, distorted faces, cluttered composition.",
+   "quelle": "bildprompts-poe.md",
+   "stand": "14.12.2026 (Entwurf)",
+   "abschnitt": "1. Referenzfiguren",
+   "art": "Referenz",
+   "kapitel": 0,
+   "status": "fehlt"
+  },
+  {
+   "name": "ref_freund",
+   "info": "Referenzbilder: keine",
+   "notiz": "Motiv: Buch: Überzieher; alles andere †",
+   "prompt": "19th-century wood engraving illustration in the style of 1840s to 1870s book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (sea blues, grey-greens, ochre, faded brick red), warm aged-paper tone in the highlights, period-accurate 1840s clothing and objects. Character reference: a single figure, full body, standing, front view, plain light paper background, no scenery. His friend from the city, about 35, medium build, brown hair and short side whiskers, calm sensible face, grey-brown travelling coat over a waistcoat. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, weapons in use, horror, skeletons, bones, deformed hands, extra fingers, distorted faces, cluttered composition.",
+   "quelle": "bildprompts-poe.md",
+   "stand": "14.12.2026 (Entwurf)",
+   "abschnitt": "1. Referenzfiguren",
+   "art": "Referenz",
+   "kapitel": 0,
+   "status": "fehlt"
+  },
+  {
+   "name": "ref_jupiter",
+   "info": "Referenzbilder: keine",
+   "notiz": "Motiv: Buch: alt, groß und stark, Hosenträger; Aussehen sonst †; würdevoll, keine Karikatur",
+   "prompt": "19th-century wood engraving illustration in the style of 1840s to 1870s book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (sea blues, grey-greens, ochre, faded brick red), warm aged-paper tone in the highlights, period-accurate 1840s clothing and objects. Character reference: a single figure, full body, standing, front view, plain light paper background, no scenery. An elderly African-American man of about 60, tall and sturdy, short grey hair, kind, attentive and dignified expression, realistic and respectful portrayal, simple clean linen shirt, dark trousers held by suspenders. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, weapons in use, horror, skeletons, bones, deformed hands, extra fingers, distorted faces, cluttered composition, caricature, exaggerated or stereotyped facial features, minstrel imagery, servile posture.",
+   "quelle": "bildprompts-poe.md",
+   "stand": "14.12.2026 (Entwurf)",
+   "abschnitt": "1. Referenzfiguren",
+   "art": "Referenz",
+   "kapitel": 0,
+   "status": "fehlt"
+  },
+  {
+   "name": "ref_legrand",
+   "info": "Referenzbilder: keine",
+   "notiz": "Motiv: Buch: bleich, tiefliegende leuchtende Augen, verarmter Herr; Alter, Haare, Kleidung †",
+   "prompt": "19th-century wood engraving illustration in the style of 1840s to 1870s book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (sea blues, grey-greens, ochre, faded brick red), warm aged-paper tone in the highlights, period-accurate 1840s clothing and objects. Character reference: a single figure, full body, standing, front view, plain light paper background, no scenery. A slim gentleman of about 30, pale face, deep-set bright eyes, dark hair, clean-shaven, faded but well-cut dark frock coat, waistcoat, white shirt with loose neckcloth. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, weapons in use, horror, skeletons, bones, deformed hands, extra fingers, distorted faces, cluttered composition.",
+   "quelle": "bildprompts-poe.md",
+   "stand": "14.12.2026 (Entwurf)",
+   "abschnitt": "1. Referenzfiguren",
+   "art": "Referenz",
+   "kapitel": 0,
+   "status": "fehlt"
+  },
   {
    "name": "ref_lieutenant",
    "info": "Referenzbilder: keine",
@@ -26,6 +87,30 @@ window.BILDERLISTE = {
    "quelle": "bildstil-v0.2.md",
    "stand": "12.12.2026 (ergänzt: Nautilus-Kleidung, Lieutenant, Besatzung, Nautilus nach Kap. 7/14)",
    "abschnitt": "6. Referenzbilder (erzeugt 24.11.2026)",
+   "art": "Referenz",
+   "kapitel": 0,
+   "status": "fehlt"
+  },
+  {
+   "name": "ref_minister",
+   "info": "Referenzbilder: keine",
+   "notiz": "Motiv: Buch: Dichter und Mathematiker, gähnt, gibt sich gelangweilt; Aussehen †",
+   "prompt": "19th-century wood engraving illustration in the style of 1840s to 1870s book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (sea blues, grey-greens, ochre, faded brick red), warm aged-paper tone in the highlights, period-accurate 1840s clothing and objects. Character reference: a single figure, full body, standing, front view, plain light paper background, no scenery. An elegant French minister of about 40, refined features, dark curly hair, languid bored posture, fine dark-green frock coat. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, weapons in use, horror, skeletons, bones, deformed hands, extra fingers, distorted faces, cluttered composition.",
+   "quelle": "bildprompts-poe.md",
+   "stand": "14.12.2026 (Entwurf)",
+   "abschnitt": "1. Referenzfiguren",
+   "art": "Referenz",
+   "kapitel": 0,
+   "status": "fehlt"
+  },
+  {
+   "name": "ref_praefekt",
+   "info": "Referenzbilder: keine",
+   "notiz": "Motiv: Buch: Pfeife, Notizbuch; Aussehen †",
+   "prompt": "19th-century wood engraving illustration in the style of 1840s to 1870s book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (sea blues, grey-greens, ochre, faded brick red), warm aged-paper tone in the highlights, period-accurate 1840s clothing and objects. Character reference: a single figure, full body, standing, front view, plain light paper background, no scenery. The Paris police prefect, about 50, stout, round clean-shaven face, bushy grey side whiskers, black official frock coat, top hat in hand. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, weapons in use, horror, skeletons, bones, deformed hands, extra fingers, distorted faces, cluttered composition.",
+   "quelle": "bildprompts-poe.md",
+   "stand": "14.12.2026 (Entwurf)",
+   "abschnitt": "1. Referenzfiguren",
    "art": "Referenz",
    "kapitel": 0,
    "status": "fehlt"

@@ -208,3 +208,47 @@ def zusammenfuegen(teile, ausgabe, codec='mp3', kbit=48):
     dauer = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', ausgabe],
                                  capture_output=True, text=True).stdout.strip() or 0)
     return round(dauer, 1)
+
+
+# Batch mit Datei-Ein-/Ausgabe: für große Mengen (inline-Antworten über ~130 MB liefert die API nicht mehr aus).
+UPLOAD_URL = 'https://generativelanguage.googleapis.com/upload/v1beta/files'
+
+
+def datei_hochladen(daten, name):
+    h = {'x-goog-api-key': _key(), 'X-Goog-Upload-Protocol': 'resumable', 'X-Goog-Upload-Command': 'start',
+         'X-Goog-Upload-Header-Content-Length': str(len(daten)), 'X-Goog-Upload-Header-Content-Type': 'application/jsonl',
+         'Content-Type': 'application/json'}
+    r = urllib.request.urlopen(urllib.request.Request(UPLOAD_URL, data=json.dumps({'file': {'display_name': name}}).encode(), headers=h), timeout=120)
+    ziel = r.headers['X-Goog-Upload-URL']
+    r = urllib.request.urlopen(urllib.request.Request(ziel, data=daten, headers={
+        'X-Goog-Upload-Command': 'upload, finalize', 'X-Goog-Upload-Offset': '0', 'Content-Length': str(len(daten))}), timeout=600)
+    return json.load(r)['file']['name']
+
+
+def batch_senden_datei(auftraege, name='hoerfassung'):
+    zeilen = ''.join(json.dumps({'key': k, 'request': r}, ensure_ascii=False) + '\n' for k, r in auftraege).encode()
+    datei = datei_hochladen(zeilen, name)
+    body = {'batch': {'display_name': name, 'input_config': {'file_name': datei}}}
+    return _json(f'{BATCH_URL}/models/{MODELL}:batchGenerateContent', body)['name']
+
+
+def batch_ergebnisse_datei(r):
+    """Ergebnisdatei laden (JSONL) -> ({schlüssel: wav}, {schlüssel: fehler}, tokens)"""
+    resp = r.get('response', {}) or {}
+    datei = resp.get('responsesFile') or (r.get('metadata', {}).get('output', {}) or {}).get('responsesFile')
+    if not datei:
+        return {}, {'_': 'keine Ergebnisdatei'}, 0
+    url = f'https://generativelanguage.googleapis.com/download/v1beta/{datei}:download?alt=media'
+    roh = urllib.request.urlopen(urllib.request.Request(url, headers={'x-goog-api-key': _key()}), timeout=1800)
+    ok, fehler, tokens = {}, {}, 0
+    for zeile in roh:
+        if not zeile.strip(): continue
+        x = json.loads(zeile); k = x.get('key')
+        if 'error' in x or 'response' not in x:
+            fehler[k] = x.get('error', 'leer'); continue
+        try:
+            ok[k] = base64.b64decode(x['response']['candidates'][0]['content']['parts'][0]['inlineData']['data'])
+            tokens += x['response'].get('usageMetadata', {}).get('candidatesTokenCount', 0)
+        except Exception as e:
+            fehler[k] = str(e)
+    return ok, fehler, tokens
