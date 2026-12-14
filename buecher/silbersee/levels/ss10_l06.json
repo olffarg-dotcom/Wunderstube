@@ -1,0 +1,122 @@
+{
+ "id": "ss10_l06",
+ "kapitel": 10,
+ "kapitelTitel": "Am Eagle-tail",
+ "level": 6,
+ "titel": "Pam-pam-pampel",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss10_06_pam-pam-pampel.svg",
+ "szene": "Watson hatte von Old Firehand eine Nachricht: Wer mehr über Engel wissen wolle, solle einen Deutschen namens Mr. Pampel fragen. »Pam-pam-pam-pampel?«, rief Bill und brach in Gelächter aus. Das Wort lief von Feuer zu Feuer, und alle lachten. Nur einer nicht. Droll kaute ernst an einem riesigen Stück Büffellende. »Trügest du diesen Namen«, sagte Bill, »du gingest nicht unter die Leute.« – »Aber ich bin ja unter sie gegangen.«",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Pam-pam-pampel: Wer ist Droll wirklich? Lege jede Karte auf ihre Tafel.",
+   "tafeln": [
+    {
+     "id": "herkunft",
+     "name": "Herkunft"
+    },
+    {
+     "id": "beruf",
+     "name": "Beruf"
+    },
+    {
+     "id": "fred",
+     "name": "Warum er Fred mitgenommen hat"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Er heißt Pampel",
+     "passt": [
+      {
+       "tafel": "herkunft",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Aus Langenleuba im Altenburgischen",
+     "passt": [
+      {
+       "tafel": "herkunft",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Sein Vater war Glöckner, Kirchner, Totengräber und noch viel mehr",
+     "passt": [
+      {
+       "tafel": "herkunft",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Privatpolizeiagent für den fernen Westen",
+     "passt": [
+      {
+       "tafel": "beruf",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Er arbeitet für das Büro Harris und Blother",
+     "passt": [
+      {
+       "tafel": "beruf",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Zehntausend Dollar Belohnung, die Hälfte für den Detektiv",
+     "passt": [
+      {
+       "tafel": "beruf",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Fred hat den Mörder gesehen und kann ihn erkennen",
+     "passt": [
+      {
+       "tafel": "fred",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Der Mörder will mit der Zeichnung zum Silbersee",
+     "passt": [
+      {
+       "tafel": "fred",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 8,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Name und Heimat, dann sein Amt als Detektiv, dann Fred als Zeuge."
+   ],
+   "notiz": "Droll: »Ich bin Privatpolizeiagent und zwar für gewisse Distrikte des fernen Westens.« – »Die beiden Brüder Engel hatten in St. Louis eine Schwester, die Frau eines reichen Flussreeders. Sie bot zehntausend Dollar Prämie auf das Ergreifen des Mörders und wandte sich an das Privatdetektivbüro von Harris und Blother. Die eine Hälfte bekommt Harris und Blother, die andere der Detektiv.« – »Ich musste ihm nach und nahm Fred mit, der ihn gesehen hatte und also erkennen würde.« Bill: »Dein Heimatort ist Langenleuba im Altenburgischen.«"
+  }
+ ],
+ "aufloesung": "»Ich selber bin es.« Alle lachten noch einmal, bis Droll aufstand und laut um Ruhe bat. Dann erzählte er: Fred war der Neffe von Watsons Gefährten Engel. Ein Fremder hatte sich bei Freds Vater als Gast eingeschlichen, die Zeichnung gesehen und in der Nacht die ganze Familie ermordet; nur Fred, der noch einmal in den Stall gegangen war, um sein Fohlen zu füttern, blieb am Leben.† Fred saß am Feuer und weinte leise. Seitdem verbarg sich ein Detektiv hinter Drolls drolligem Wesen.",
+ "belohnung": {
+  "ep": 150,
+  "perlen": 15,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Privatdetektiv",
+  "text": "Ein Ermittler, der nicht im Staatsdienst steht, sondern für Auftraggeber arbeitet. Im Westen der USA gab es damals solche Büros, das bekannteste war Pinkerton. Sachinfo†."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss10_06b_fred-am-feuer.svg"
+}

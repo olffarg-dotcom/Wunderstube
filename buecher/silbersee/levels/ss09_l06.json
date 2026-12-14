@@ -1,0 +1,78 @@
+{
+ "id": "ss09_l06",
+ "kapitel": 9,
+ "kapitelTitel": "List und Gegenlist",
+ "level": 6,
+ "titel": "Der Zettel hinter dem Regenfass",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss09_06_der-zettel-hinter-dem-regenfass.svg",
+ "szene": "Gegen elf Uhr am nächsten Morgen kam ein kleiner, buckeliger Reiter auf der Bahnstrecke daher. »Der Humply-Bill!«, sagte Old Firehand betroffen. »Es muss etwas Unerwartetes geschehen sein.« Bill lachte: »Keine Sorge, Sir. Winnetou hat die Tramps belauscht. Die Halunken haben vor Seligkeit so laut geschrien, dass man es meilenweit hörte. Faller hat ein schlechtes Pferd und kommt erst nach Mittag.«",
+ "sternzeit": 30,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Faller war kurz am Regenfass. Finde das Versteck: Tippe die drei Stellen an.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "Das Regenfass neben der Tür",
+     "x": 25,
+     "y": 60,
+     "r": 9
+    },
+    {
+     "id": "z2",
+     "name": "Der Stein dahinter",
+     "x": 18,
+     "y": 75,
+     "r": 6
+    },
+    {
+     "id": "z3",
+     "name": "Das gefaltete Papier darunter",
+     "x": 20,
+     "y": 80,
+     "r": 5
+    }
+   ],
+   "stoerer": [
+    {
+     "name": "Die Haustür",
+     "x": 55,
+     "y": 50,
+     "r": 10
+    },
+    {
+     "name": "Das Fenster",
+     "x": 80,
+     "y": 35,
+     "r": 8
+    },
+    {
+     "name": "Die Bank",
+     "x": 70,
+     "y": 75,
+     "r": 8
+    }
+   ],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Hier liegt kein Zettel.",
+   "tipps": [
+    "† Hinter dem Fass, unter dem Stein."
+   ],
+   "notiz": "Bill: »Die Tramps sind auf die Vorschläge des Schreibers sofort eingegangen, und es soll nur ein Punkt geändert werden: der Ort des Überfalls. Da hier in Sheridan viele Arbeiter wohnen, meinen die Tramps, dass viele ihr Lager verlassen werden, um sich den Zug anzusehen. Darum soll der Schreiber den Zug unterwegs halten lassen. Die Tramps wollen am Gleis ein Feuer anbrennen, neben dem die Lokomotive zu halten hat.« – »Hat Winnetou gesagt, wo ihr euch aufzustellen habt?« – »Ja, vor dem Tunnel, der sich jenseits der Brücke öffnet.«"
+  }
+ ],
+ "aufloesung": "Die Zeilen des Cornels stimmten genau mit Bills Bericht überein. Die Tramps wollten nur eines ändern: In Sheridan könnten zu viele Arbeiter den Geldzug ansehen wollen. Darum sollte der Schreiber den Zug unterwegs an einem Feuer neben dem Gleis halten lassen. »Das ist mir gar nicht unlieb«, sagte Old Firehand. »So gibt es keinen Kampf zwischen den Arbeitern und den Tramps.« Winnetou hatte bestimmt, wo die Rafters warten sollten: vor dem Tunnel jenseits der Brücke. Old Firehand legte den Zettel zurück.",
+ "belohnung": {
+  "ep": 150,
+  "perlen": 15,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Toter Briefkasten",
+  "text": "Ein Versteck, in dem zwei Verbündete Nachrichten tauschen, ohne sich zu treffen. Wer das Versteck kennt, kann mitlesen, so wie Old Firehand."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss09_06b_bill-bringt-nachricht.svg"
+}

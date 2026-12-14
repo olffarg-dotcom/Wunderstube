@@ -1,0 +1,145 @@
+{
+ "id": "ss10_l08",
+ "kapitel": 10,
+ "kapitelTitel": "Am Eagle-tail",
+ "level": 8,
+ "titel": "Der Tunnel am Eagle-tail (Boss)",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss10_08_der-tunnel-am-eagle-tail.svg",
+ "szene": "Kurz vor drei Uhr stieg Old Firehand mit zwei Arbeitern, die den gefangenen Kundschaftern glichen, auf den Geldzug. Der Heizer weigerte sich: »Ich bin Familienvater. Mich mit Tramps herumzuschlagen, gehört nicht zu meinen Pflichten.« Der Maschinist aber sagte: »Ich verlasse meine Maschine nicht. Was Ihr, der Fremde, wagt, werde ich wohl auch wagen dürfen.« Old Firehand schwärzte sich das Gesicht mit Ruß und wurde Heizer. Hohe Eisenwände verbargen die vier auf der Lokomotive.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "abfolge",
+   "aufgabe": "Der Tunnel am Eagle-tail: Merke dir den Ablauf.",
+   "bewegungen": [
+    "Der Zug hält am Feuer der Tramps",
+    "Der Cornel blickt auf die Lokomotive und wird getäuscht",
+    "Alle Tramps drängen in die Wagen",
+    "Der Zug fährt ohne Pfiff schnell an",
+    "Vor der Brücke ein langer Pfiff",
+    "Im Tunnel wird die Lokomotive abgekuppelt, vorn und hinten brennen die Feuer"
+   ],
+   "runden": [
+    3,
+    6
+   ],
+   "anzeigeMs": 1600,
+   "tipps": [
+    "† Halt, Einsteigen, Abfahrt – und dann der Tunnel."
+   ],
+   "notiz": "Old Firehand: »Sie sind Menschen, und wir müssen sie schonen. Macht mir den Eingang frei!« Im Tunnel: »Wollt ihr nicht ersticken, so lasst eure Waffen hier und kommt hinaus, aber einzeln.« An den Spuren: »Hätte er alle Pferde mitgenommen, so wäre das eine große Last für seinen kleinen Trupp gewesen, und die Spur so deutlich, dass ein Kind ihr folgen könnte. Dadurch, dass er die zurückgelassenen Pferde auseinanderjagte, hat er uns das Nachforschen erschwert.« Die Tramps nahmen den Weg zum Bush Creek, ein fast sicheres Zeichen, dass sie nach Colorado und zum Silbersee wollten."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Entscheide wie die Westmänner.",
+   "frage": "Im Tunnel staut sich der Qualm, die Tramps geraten in Panik. Was tut Old Firehand?",
+   "optionen": [
+    {
+     "text": "Er springt allein hinein: Waffen ablegen, einzeln herauskommen.",
+     "richtig": true
+    },
+    {
+     "text": "Er wartet ab."
+    },
+    {
+     "text": "Er macht das Feuer größer."
+    }
+   ],
+   "tipps": [
+    "† »Sie sind Menschen, und wir müssen sie schonen.«"
+   ]
+  },
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Was die Spuren am Lagerplatz verraten: Lege jede Karte auf ihre Tafel.",
+   "tafeln": [
+    {
+     "id": "wer",
+     "name": "Wer entkam"
+    },
+    {
+     "id": "wie",
+     "name": "Wie sie flohen"
+    },
+    {
+     "id": "wohin",
+     "name": "Wohin sie wollen"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Etwa zwanzig sind entkommen",
+     "passt": [
+      {
+       "tafel": "wer",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Einer schlich an der Brücke zum Gleis und sah alles",
+     "passt": [
+      {
+       "tafel": "wer",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Sie nahmen die besten Pferde",
+     "passt": [
+      {
+       "tafel": "wie",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Die anderen Pferde jagten sie auseinander",
+     "passt": [
+      {
+       "tafel": "wie",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Ihre Spur führt zum Bush Creek",
+     "passt": [
+      {
+       "tafel": "wohin",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Also nach Colorado und zum Silbersee",
+     "passt": [
+      {
+       "tafel": "wohin",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Zahl, Pferde, Richtung."
+   ]
+  }
+ ],
+ "aufloesung": "Als der Zug anfuhr, erkannte Woodward Old Firehand im Feuerschein und schoss; Old Firehand warf sich nieder, und Woodward fiel.† Im Tunnel drängten die Tramps zu den Ausgängen, viele wurden im Gedränge verletzt.† Dann rief Old Firehand: »Ruhe!« Einer nach dem anderen kam ohne Waffen heraus und wurde gebunden. Nur der Cornel fehlte. »Er hat pfiffig gehandelt«, sagte Old Firehand an den Spuren. »Wir wissen, wohin er will. Wir gehen geradewegs zum Silbersee.« Noch heute erzählt man sich dort von der Ausräucherung der Tramps im Tunnel am Eagle-tail.",
+ "belohnung": {
+  "ep": 300,
+  "perlen": 30,
+  "hinweis": "† Platzhalter",
+  "titel": "Heizer vom Eagle-tail"
+ },
+ "logbuch": {
+  "titel": "Tendermaschine",
+  "text": "Eine Lokomotive, die Kohle und Wasser auf sich selbst trägt statt in einem Anhänger. Die hier hatte hohe eiserne Schutzwände, hinter denen Old Firehand verborgen blieb."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss10_08b_einer-nach-dem-anderen.svg"
+}

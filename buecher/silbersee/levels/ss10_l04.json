@@ -1,0 +1,65 @@
+{
+ "id": "ss10_l04",
+ "kapitel": 10,
+ "kapitelTitel": "Am Eagle-tail",
+ "level": 4,
+ "titel": "Die verdächtige Lokomotive",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss10_04_die-verdaechtige-lokomotive.svg",
+ "szene": "Unten in Sheridan stand eine kleine Bauzuglokomotive mit Erdwagen bereit. Darin sollten die Arbeiter vor Mitternacht zum Eagle-tail fahren. »Diese Maschine kommt mir nicht geheuer vor«, sagte einer der Späher. »Die Probiermaschine kann es nicht sein; der Geldzug kommt erst um drei.« Old Firehand schlich zurück zu Charoy.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Entscheide wie die Westmänner.",
+   "frage": "Wie kommen die Arbeiter in den Zug, ohne dass die Späher es sehen?",
+   "optionen": [
+    {
+     "text": "Sie schleichen einzeln fort, gehen eine Viertelstunde an der Strecke entlang und steigen hinter der Biegung zu.",
+     "richtig": true
+    },
+    {
+     "text": "Im Dunkeln am Bahnhof einsteigen"
+    },
+    {
+     "text": "Die Späher gefangen nehmen"
+    }
+   ],
+   "tipps": [
+    "† Gefangene Späher würden den Cornel warnen."
+   ],
+   "notiz": "Der Späher: »Vielleicht ist es die Probiermaschine?« – »Nein. Da wartete sie nicht schon jetzt. Der Zug kommt ja erst nachts drei Uhr. Diese Maschine kommt mir nicht geheuer vor.« Old Firehand: »Geben wir den Arbeitern den Befehl, sich ungesehen fortzuschleichen; sie mögen ungefähr eine Viertelstunde weit gehen und dann an der Strecke warten, bis der leere Zug kommt. Da der Schall nicht so weit trägt und die Bahn eine Krümmung macht, werden die Spione weder sehen noch hören, dass der Zug dort hält.«"
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Entscheide wie die Westmänner.",
+   "frage": "Wie beruhigt man den Späher wegen der Lokomotive?",
+   "optionen": [
+    {
+     "text": "Charoy ruft dem Maschinisten laut einen Gruß an den Ingenieur in Wallace nach.",
+     "richtig": true
+    },
+    {
+     "text": "Die Lokomotive stehen lassen"
+    },
+    {
+     "text": "Gar nichts tun"
+    }
+   ],
+   "tipps": [
+    "† Der Späher soll glauben, der Zug bringe leere Wagen nach Wallace."
+   ]
+  }
+ ],
+ "aufloesung": "Charoy war selbst auf den Gedanken gekommen. »Bringt nur eine gute Nacht an den Ingenieur, der wohl bei den Karten sitzen wird, wenn Ihr dort angedampft kommt!« – »Good night, Sir!« Ein paar schrille Pfiffe, und der Zug fuhr davon. »Sie bringt leere Wagen nach Wallace«, sagte der Späher beruhigt. »Mein Verdacht war Unsinn.« Die beiden legten sich schlafen. Zwanzig Arbeiter blieben in Sheridan, um Charoys Haus und die Gefangenen zu bewachen.",
+ "belohnung": {
+  "ep": 130,
+  "perlen": 13,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Bauzug",
+  "text": "Eine kleine Lokomotive mit offenen Wagen für Erde, Schotter und Schwellen. Damit wurde Material zur Baustelle gebracht, hier ausnahmsweise Menschen."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss10_04b_hinter-der-biegung.svg"
+}

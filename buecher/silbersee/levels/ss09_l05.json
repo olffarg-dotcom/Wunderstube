@@ -1,0 +1,131 @@
+{
+ "id": "ss09_l05",
+ "kapitel": 9,
+ "kapitelTitel": "List und Gegenlist",
+ "level": 5,
+ "titel": "Viermalhunderttausend Dollar",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss09_05_viermalhunderttausend-dollar.svg",
+ "szene": "Nach einer Stunde kam Faller wieder. »Mit der hiesigen Kasse ist es nichts«, flüsterte der Schreiber. »Gestern war Zahltag, es sind keine dreihundert Dollar darin. Aber morgen Nacht kommt ein Zug mit über viermalhunderttausend Dollar hier durch!« – »Unsinn!« – »Ich habe den Brief und die Depeschen selbst gelesen. Dieser alberne Ingenieur vertraut mir wie sich selbst.« Old Firehand auf dem Dach hörte jedes Wort.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Viermalhunderttausend Dollar: Was hat der Schreiber erfahren? Lege jede Karte auf ihre Tafel.",
+   "tafeln": [
+    {
+     "id": "zug",
+     "name": "Der Zug"
+    },
+    {
+     "id": "rolle",
+     "name": "Die Rolle der beiden"
+    },
+    {
+     "id": "nachricht",
+     "name": "Die Nachricht an den Cornel"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Über viermalhunderttausend Dollar",
+     "passt": [
+      {
+       "tafel": "zug",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Von Kansas City nach Kit Carson, für die neue Strecke",
+     "passt": [
+      {
+       "tafel": "zug",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Hält fünf Minuten in Sheridan, Punkt drei Uhr nachts",
+     "passt": [
+      {
+       "tafel": "zug",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Kondukteur und Kassenbeamter mit einem Geldkoffer, beide bewaffnet",
+     "passt": [
+      {
+       "tafel": "zug",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Der Schreiber ist der Extrabeamte ab Carlyle bis Wallace",
+     "passt": [
+      {
+       "tafel": "rolle",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Er darf einen zweiten mitnehmen, also Faller",
+     "passt": [
+      {
+       "tafel": "rolle",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Die Tramps warten heimlich an der Bahn",
+     "passt": [
+      {
+       "tafel": "nachricht",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Faller reitet zum Cornel, Nachricht spätestens bis Mittag",
+     "passt": [
+      {
+       "tafel": "nachricht",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Die Antwort als Zettel hinter das Regenfass neben der Haustür",
+     "passt": [
+      {
+       "tafel": "nachricht",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 9,
+   "zuglimitPuffer": 1,
+   "tipps": [
+    "† Geld, Strecke und Zeit gehören zum Zug; der Schreiber und Faller fahren mit; der Rest geht an den Cornel. Alles ist von Charoy erfunden."
+   ],
+   "notiz": "Der Schreiber: »Der Zug kommt von Kansas City und geht nach Kit Carson, wo das Geld für die neue Strecke verwendet werden soll. Er hält volle fünf Minuten hier. Er muss von einem Extrabeamten in Carlyle übernommen werden; dieser bleibt auf der Lokomotive und fährt bis Wallace mit. Der Ingenieur hat mir erlaubt, mir noch einen zweiten auszusuchen. Außer dem Maschinisten und dem Heizer ist noch der Kondukteur da und ein Kassenbeamter aus Kansas City, der das Geld in einem Koffer mit sich führt. Der Zug trifft Punkt drei Uhr des Nachts hier ein. Ich muss bis Mittag Nachricht haben. Hart neben der Haustür steht ein Regenfass, hinter dem du den Zettel versteckst.«"
+  }
+ ],
+ "aufloesung": "»Ist so ein schnelles Vertrauen nicht auffällig?«, fragte Faller. »Eigentlich schon. Aber er braucht einen Vertrauten und hat nie einen gehabt. Und der Auftrag ist nicht ganz ungefährlich; es melden sich als Heizer Leute, deren Herkunft bedenklich ist.« – »Das ist spaßhaft«, lachte Faller. »Wir, und das Geld bewachen!« Er huschte fort. Old Firehand stieg vorsichtig hinab. Auf der Treppe flüsterte jemand: »Wer kommt da? Ich bin's, der Ingenieur.« Alles ging den geplanten Gang.",
+ "belohnung": {
+  "ep": 140,
+  "perlen": 14,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Depesche",
+  "text": "Eine telegrafische Nachricht. Entlang der Bahnlinien liefen Telegrafendrähte, so konnte Charoy in Minuten mit Carlyle und Fort Wallace sprechen."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss09_05b_der-geldzug.svg"
+}

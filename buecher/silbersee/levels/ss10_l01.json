@@ -1,0 +1,131 @@
+{
+ "id": "ss10_l01",
+ "kapitel": 10,
+ "kapitelTitel": "Am Eagle-tail",
+ "level": 1,
+ "titel": "Der Winter am Silbersee",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss10_01_der-winter-am-silbersee.svg",
+ "szene": "Die Arbeiter in Sheridan, meist Deutsche und Iren, ahnten noch nichts. Nur ihr Schichtmeister Watson wurde eingeweiht. »Endlich eine Unterbrechung dieses Einerlei!«, rief er. »Den Namen Brinkley kenne ich. Vor zwei Jahren war ich mit einem Deutschen namens Engel droben am Silbersee.« Old Firehand horchte auf. »Engel? Erzählt!« Charoy lachte ungläubig, als von einem Schatz im See die Rede war. Old Firehand nicht. »Auch ich habe als ganz gewiss erfahren, dass ein Schatz in der Tiefe des Sees liegen soll.«",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Der Winter am Silbersee: Lege jede Karte auf ihre Tafel.",
+   "tafeln": [
+    {
+     "id": "alte",
+     "name": "Der alte Indianer"
+    },
+    {
+     "id": "winter",
+     "name": "Der Winter in der Hütte"
+    },
+    {
+     "id": "zeich",
+     "name": "Die Zeichnung"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Über hundert Sommer alt, abgezehrt wie ein Gerippe",
+     "passt": [
+      {
+       "tafel": "alte",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Er nannte sich Hauey-kolakakho, eigentlich Ikhatschi-tatli – beides heißt „großer Vater“",
+     "passt": [
+      {
+       "tafel": "alte",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Sein Enkel und Urenkel, der große und der kleine Bär, saßen in den Wahsatchbergen fest",
+     "passt": [
+      {
+       "tafel": "alte",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Watson und Engel retteten sich vor dem ersten Schnee in seine Steinhütte",
+     "passt": [
+      {
+       "tafel": "winter",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Wild gab es genug, aber die Kälte griff den Alten an",
+     "passt": [
+      {
+       "tafel": "winter",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Im Frühjahr begruben sie ihn",
+     "passt": [
+      {
+       "tafel": "winter",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Ein uraltes Lederstück mit einer genauen Zeichnung",
+     "passt": [
+      {
+       "tafel": "zeich",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Engel durfte sie auf Papier abzeichnen",
+     "passt": [
+      {
+       "tafel": "zeich",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Das Leder vergrub der Alte für die beiden Bären",
+     "passt": [
+      {
+       "tafel": "zeich",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 9,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Wer der Alte war, wie der Winter verlief, und was aus der Zeichnung wurde."
+   ],
+   "notiz": "Watson: »Glücklicherweise kam ich noch bis an den Silbersee und erblickte dort eine Steinhütte, aus der Rauch aufstieg. Der Besitzer war ein alter Indianer. Er hatte einen Enkel und einen Urenkel, den großen und den kleinen Bären. Die beiden waren in den Wahsatchbergen, wo sie bis zum Frühjahr bleiben mussten. Ich fand auch schon einen andern in der Hütte, den Deutschen Engel. Wir drei verlebten den ganzen Winter miteinander. Die Kälte hatte den Alten zu sehr angegriffen, und als die ersten lauen Lüfte wehten, mussten wir ihn begraben. Er teilte uns das Geheimnis vom Schatz des Silbersees mit. Er besaß ein uraltes Lederstück mit einer genauen Zeichnung der Stelle und erlaubte uns, eine Kopie davon zu machen. Das Leder hat er am Tag vor seinem Tod vergraben.«"
+  }
+ ],
+ "aufloesung": "»Der erste Name ist Tonkawa, der zweite Aztekisch«, erklärte Old Firehand, »und beide bedeuten ›großer Vater‹.« Engel hatte die Abzeichnung in seinen Jagdrock eingenäht. »Ihr habt nicht auf die Rückkehr der beiden Bären gewartet?« – »Nein. Wir waren monatelang eingeschneit und sehnten uns nach Menschen.« – »Das war ein großer Fehler.« Unterwegs nahmen ihnen Utahs die Waffen ab. Weil die beiden den alten Mann begraben hatten, den die Utahs ehrten, ließen sie sie leben.",
+ "belohnung": {
+  "ep": 100,
+  "perlen": 10,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Tonkawa und Azteken",
+  "text": "Die Tonkawa lebten im heutigen Texas, die Azteken in Mexiko. Dass ein Name in beiden Sprachen dasselbe heißt, ist Karl Mays Erfindung; sie verbindet den Schatz mit einem alten Volk aus dem Süden. Sachinfo†."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss10_01b_die-abzeichnung.svg"
+}

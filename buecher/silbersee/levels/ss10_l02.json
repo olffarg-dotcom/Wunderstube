@@ -1,0 +1,126 @@
+{
+ "id": "ss10_l02",
+ "kapitel": 10,
+ "kapitelTitel": "Am Eagle-tail",
+ "level": 2,
+ "titel": "Die lose Perücke",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss10_02_die-lose-peruecke.svg",
+ "szene": "»Ohne Waffen trafen wir am dritten Tag einen Jäger«, erzählte Watson. »Er gab uns Fleisch und wollte auch nach Pueblo. Wir sagten ihm alles, nur nichts vom Schatz und von der Zeichnung.« Doch der Jäger hatte die beiden heimlich belauscht. Eines Tages nahm er Watson mit auf die Jagd, angeblich, weil vier Augen mehr sehen als zwei.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Wer war der Jäger? Lege Watsons Erlebnis und das, was man vom Cornel weiß, zum gleichen Merkmal.",
+   "tafeln": [
+    {
+     "id": "name",
+     "name": "Der Name"
+    },
+    {
+     "id": "raub",
+     "name": "Der Raub"
+    },
+    {
+     "id": "zeich",
+     "name": "Die Zeichnung"
+    },
+    {
+     "id": "haar",
+     "name": "Das Haar"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Watson: Er nannte sich anders, hieß aber Brinkley",
+     "passt": [
+      {
+       "tafel": "name",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Cornel: Er heißt Brinkley",
+     "passt": [
+      {
+       "tafel": "name",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Watson: Er überfiel seinen Begleiter, um ihn zu berauben",
+     "passt": [
+      {
+       "tafel": "raub",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Cornel: Er raubte Hartley aus",
+     "passt": [
+      {
+       "tafel": "raub",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Watson: Er wollte die Zeichnung",
+     "passt": [
+      {
+       "tafel": "zeich",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Cornel: Er sucht eine Zeichnung",
+     "passt": [
+      {
+       "tafel": "zeich",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Watson: Rotes Haar, das sich als lose Perücke abziehen ließ",
+     "passt": [
+      {
+       "tafel": "haar",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Cornel: Er färbte vor kurzem sein Haar",
+     "passt": [
+      {
+       "tafel": "haar",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 8,
+   "zuglimitPuffer": 1,
+   "tipps": [
+    "† Zu jedem Merkmal gehört eine Karte von Watson und eine vom Cornel."
+   ],
+   "notiz": "Watson: »Als er über mich herfiel und ich mich wehrte, ergriff ich ihn beim Kopf. Ich hätte ihn gewiss niedergerissen, wenn der Skalp fest angewachsen gewesen wäre; aber ich hielt die lose Perücke in der Hand.« – »Er nannte sich zwar anders, aber ich habe später erfahren, dass er Brinkley hieß. Er hat sich hinter uns geschlichen und unser Gespräch belauscht. Er sagte mir, dass er alles gehört habe und uns die Zeichnung abnehmen werde.« Old Firehand: »Er hatte die Absicht, dann auch Engel zu ermorden, um allein im Besitz des Geheimnisses zu sein.«"
+  }
+ ],
+ "aufloesung": "Der Jäger fiel mit dem Messer über Watson her und ließ ihn für tot liegen.† Als Watson erwachte, lag sein Kopf im Schoß eines Indianers, der ihn schon verbunden hatte: Winnetou. Er brachte ihn zu befreundeten Timbabatsch, die ihn gesund pflegten. »So ist kein Zweifel möglich«, sagte Old Firehand. »Ihr habt es mit dem roten Cornel zu tun gehabt.« Was aus Engel geworden war, wusste Watson nicht.",
+ "belohnung": {
+  "ep": 110,
+  "perlen": 11,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Perücke",
+  "text": "Künstliches Haar zum Aufsetzen. Ob der Cornel rotes Haar hat oder nur eine rote Perücke trägt, bleibt im Buch widersprüchlich: In Kapitel 8 färbt er »seine roten Haare« schwarz. Sachinfo† (Hinweis auf den Widerspruch)."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss10_02b_winnetou-hilft.svg"
+}

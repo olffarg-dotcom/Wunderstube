@@ -1,0 +1,130 @@
+{
+ "id": "ss09_l07",
+ "kapitel": 9,
+ "kapitelTitel": "List und Gegenlist",
+ "level": 7,
+ "titel": "Zwei Kundschafter (Boss)",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss09_07_zwei-kundschafter.svg",
+ "szene": "Charoy empfing Faller im Büro. Old Firehand trat ein. »Kennt Ihr mich?« – »Nein.« – »So habt Ihr bei Butlers Farm die Augen nicht offen gehabt. Ich bin Old Firehand.« Er nahm Faller Messer und Revolver ab und band ihn an den Stuhl. Charoy sagte dem Schreiber oben nur: »Faller ist hier gewesen.« Old Firehand stellte sich ans Fenster, so dass man ihn von draußen nicht sah. Keine zwei Minuten später griff ein Arm hinter das Regenfass.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "abfolge",
+   "aufgabe": "Die Falle im Haus: Merke dir die Schritte.",
+   "bewegungen": [
+    "Faller im Büro festhalten",
+    "Ihn entwaffnen und an den Stuhl binden",
+    "Charoy sagt dem Schreiber nur, dass Faller da war",
+    "Am Fenster warten, bis der Schreiber den Zettel holt",
+    "Ihn mit dem Zettel in der Hand hereinrufen"
+   ],
+   "runden": [
+    5
+   ],
+   "anzeigeMs": 1600,
+   "tipps": [
+    "† Erst Faller, dann der Schreiber mit dem Zettel."
+   ],
+   "notiz": "Old Firehand: »Was habt Ihr gestern Abend durch das geöffnete Fenster miteinander gesprochen? Ich habe über Euch auf dem Dache gelegen und jedes Wort gehört. Auf diesem Zettel steht die Antwort, die Euch der rote Cornel sendet. Ist der Gehilfe des Arztes nicht erschossen worden, weil Ihr seinen Brief brauchtet, um Euch hier statt seiner als den Schreiber Haller vorzustellen?« Hartley lag verwundet im Haus; nur Charoy, der Diener und der Arzt wussten davon. Er rief: »Ich erkenne sie wieder, ganz genau.«"
+  },
+  {
+   "mechanik": "ueberzeugen",
+   "aufgabe": "Der Schreiber leugnet. Überführe ihn wie Old Firehand.",
+   "gegenueber": "Der falsche Haller",
+   "anzeige": "Haltung†",
+   "stufen": [
+    "ablehnend†",
+    "zögernd†",
+    "überzeugt†"
+   ],
+   "reaktion": "† Er hört zu.",
+   "runden": [
+    {
+     "einwand": "»Ich bin keinen Augenblick aus diesem Haus gekommen!«",
+     "karten": [
+      {
+       "text": "»Ich habe über Euch auf dem Dach gelegen und jedes Wort gehört.«",
+       "richtig": true
+      },
+      {
+       "text": "† »Ihr seht aus wie ein Tramp.«"
+      },
+      {
+       "text": "† »Faller hat alles verraten.«"
+      }
+     ],
+     "antwort": "»Das beweist nichts!«"
+    },
+    {
+     "einwand": "»Das beweist nichts!«",
+     "karten": [
+      {
+       "text": "Der Zettel des Cornel steckt in Eurer Tasche.",
+       "richtig": true
+      },
+      {
+       "text": "† »Ihr habt ein schlechtes Gesicht.«"
+      },
+      {
+       "text": "† »Faller hat alles verraten.«"
+      }
+     ],
+     "antwort": "»Den hat mir einer gegeben!«"
+    },
+    {
+     "einwand": "»Ich bin der Schreiber Haller!«",
+     "karten": [
+      {
+       "text": "Der Brief gehörte dem erschossenen Haller.",
+       "richtig": true
+      },
+      {
+       "text": "† »Ihr schreibt zu schlecht.«"
+      },
+      {
+       "text": "† »Ihr seid zu jung.«"
+      }
+     ],
+     "antwort": "Der Schreiber erbleicht."
+    }
+   ],
+   "tipps": [
+    "† Old Firehand hat gelauscht, den Zettel gefunden – und kennt den echten Haller. Faller hat geschwiegen."
+   ],
+   "festeHaltung": "Der Schreiber: leugnet"
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Entscheide wie die Westmänner.",
+   "frage": "Wer erkennt die beiden sicher wieder?",
+   "optionen": [
+    {
+     "text": "Hartley, der verwundet im Nebenzimmer liegt",
+     "richtig": true
+    },
+    {
+     "text": "Charoy"
+    },
+    {
+     "text": "Bill"
+    }
+   ],
+   "tipps": [
+    "† Wer hat sie beim Überfall gesehen?"
+   ]
+  }
+ ],
+ "aufloesung": "»Old Fi–!«, schrie der Schreiber. Die letzten Silben ließ der Schreck nicht heraus. Als er zur Tür sprang, riss Old Firehand ihn zurück, und Charoy band ihm die Hände. Im Nebenzimmer fuhr Hartley auf: »Ich erkenne sie ganz genau wieder! Aber wie steht es mit meinem Geld?« In ihren Taschen fand sich ihr Anteil, und Hartley bekam ihn zurück; den Rest hatte der rote Cornel. Gefesselt lagen die beiden auf den Dielen. Am Abend meldete Fort Wallace: Um Mitternacht würden Soldaten am Treffpunkt sein.",
+ "belohnung": {
+  "ep": 300,
+  "perlen": 30,
+  "hinweis": "† Platzhalter",
+  "titel": "Listenreicher von Sheridan"
+ },
+ "logbuch": {
+  "titel": "Inkognito",
+  "text": "Unerkannt, unter fremdem Namen oder in fremder Kleidung. Old Firehand war in Sheridan inkognito im Leinenanzug; der falsche Haller war es unter dem Namen eines Toten."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss09_07b_ich-erkenne-sie.svg"
+}

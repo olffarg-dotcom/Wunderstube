@@ -1,0 +1,46 @@
+{
+ "id": "ss10_l07",
+ "kapitel": 10,
+ "kapitelTitel": "Am Eagle-tail",
+ "level": 7,
+ "titel": "Was aus Engel wurde",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss10_07_was-aus-engel-wurde.svg",
+ "szene": "Mitten in Watsons Bericht kam eine Gestalt vom Felsen her. »Da kommt er! Winnetou!«, schrie Watson und zog die Hände des Häuptlings an seine Brust. Winnetou lächelte. »Mein weißer Bruder Watson! Der gute Manitou muss dich sehr lieb haben.« Dann wollte Watson endlich wissen: »Was ist aus meinem Kameraden Engel geworden?« – »Ein toter Mann«, sagte Droll. »Aber nicht durch den Stich, sondern danach.«",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "abfolge",
+   "aufgabe": "Was aus Engel wurde: Merke dir seinen Weg.",
+   "bewegungen": [
+    "Er folgt Watson aus Sorge und sieht den Überfall von weitem",
+    "Ohne Waffe flieht er, zuerst auf der alten Spur, dann nach Osten",
+    "Der Mörder verfolgt ihn über die Prairie",
+    "Engel versteckt sich im Wasser des Flusses",
+    "Nach Einbruch der Dunkelheit schwimmt er hinüber und läuft die ganze Nacht",
+    "Als Fuhrmann eines Handelszugs kommt er nach Kansas City",
+    "In Benton findet er seinen Bruder und zeichnet die Kopie neu"
+   ],
+   "runden": [
+    4,
+    7
+   ],
+   "anzeigeMs": 1600,
+   "tipps": [
+    "† Flucht, Versteck im Fluss, Nacht – und am Ende der Bruder in Benton."
+   ],
+   "notiz": "Droll: »Engel versteckte sich im Wasser. Da er Engel nicht sah und der Fluss schmal war, glaubte der Cornel, dass er hinübergeschwommen sei, und ging auch ins Wasser. Er suchte drüben eine Strecke des Ufers ab und kehrte dann zurück; aber da gab es keine Fährte. Zweimal ging er an dem Versteck vorüber. Engel blieb im Wasser, bis es dunkel war; dann schwamm er hinüber und lief die ganze Nacht. Er schloss sich als Fuhrmann einem Handelszug an, der auf dem Arkansasweg nach Kansas City ging. In Russellville hörte er, sein Bruder sei nach Benton in Arkansas gegangen. Die Zeichnung hatte im Wasser gelitten, und Engel musste sie kopieren. Acht Wochen nach seiner Ankunft war er tot.«"
+  }
+ ],
+ "aufloesung": "»Ein Streifschuss unter dem Arm, die Kälte des Wassers, der Hunger: Engel begann zu husten, und der Arzt fand die galoppierende Schwindsucht.« – »So hat der Cornel doch sein Leben auf dem Gewissen.« Blenter sprang auf: »Denk an die Rechnung, die ich mit ihm habe!« – »Und ich!«, rief Watson. »Erregt euch nicht«, sagte Droll. »Ich esse keine Büffellende, wenn ich nicht vorher den Büffel geschossen habe.« Er legte sich schlafen. Winnetou lehnte am Felsen, mit geschlossenen Augen, aber er schlief nicht.",
+ "belohnung": {
+  "ep": 160,
+  "perlen": 16,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Schwindsucht",
+  "text": "Altes Wort für Tuberkulose, eine Lungenkrankheit, die Menschen »dahinschwinden« ließ. Die »galoppierende« Form verlief sehr schnell. Heute ist sie mit Medikamenten heilbar. Sachinfo†."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss10_07b_winnetou-und-watson.svg"
+}
