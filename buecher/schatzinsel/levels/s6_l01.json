@@ -1,0 +1,122 @@
+{
+ "id": "s6_l01",
+ "kapitel": 6,
+ "kapitelTitel": "Kapitän Silver",
+ "level": 1,
+ "titel": "Im feindlichen Lager",
+ "buch": "Die Schatzinsel (Übers. Heinrich Conrad)",
+ "bild": "buecher/schatzinsel/bilder/s6_01_im-feindlichen-lager.svg",
+ "szene": "Im roten Schein der Fackel sah Jim, dass seine schlimmste Befürchtung wahr geworden war: Die Piraten hatten das Blockhaus und die Vorräte, und von seinen Freunden war keine Spur. Sechs Piraten waren noch am Leben, einer davon mit einer blutigen Binde um den Kopf. Auf Long Johns Schulter saß der Papagei. Silver setzte sich auf das Branntweinfass und stopfte seine Pfeife. »Da ist ja Jim Hawkins«, sagte er. »Zu deinen eigenen Leuten kannst du nicht zurück, die wollen dich nicht haben. Also, tritt bei mir ein!« Jim stand an der Wand und verlangte zu wissen, was geschehen war. Silver erzählte: Gestern früh war der Doktor mit einer weißen Flagge gekommen. »Das Schiff ist weg«, hatte er gesagt. Dann hatten sie einen Tausch gemacht. Die Piraten bekamen das Blockhaus, das Essen, den Branntwein und das Brennholz, und die vier anderen zogen ab, wohin, wusste Silver nicht.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Im feindlichen Lager: Lege jede Karte auf ihre Tafel. Eine Karte passt nirgends.",
+   "tafeln": [
+    {
+     "id": "doktor",
+     "name": "Was der Doktor den Piraten überließ"
+    },
+    {
+     "id": "jim",
+     "name": "Was Jim getan hat"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Das Blockhaus",
+     "passt": [
+      {
+       "tafel": "doktor",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Das Essen",
+     "passt": [
+      {
+       "tafel": "doktor",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Den Branntwein",
+     "passt": [
+      {
+       "tafel": "doktor",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Das Brennholz",
+     "passt": [
+      {
+       "tafel": "doktor",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "In der Apfeltonne gelauscht",
+     "passt": [
+      {
+       "tafel": "jim",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Das Ankertau durchgeschnitten",
+     "passt": [
+      {
+       "tafel": "jim",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Das Schiff versteckt",
+     "passt": [
+      {
+       "tafel": "jim",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Alles dem Doktor berichtet",
+     "passt": [
+      {
+       "tafel": "jim",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Die Hispaniola",
+     "passt": []
+    }
+   ],
+   "minZuege": 8,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Der Doktor hat einen Tausch gemacht. Jim hat heimlich gehandelt: in der Tonne und auf dem Wasser."
+   ],
+   "notiz": "Der Doktor hatte Silver mit der weißen Flagge besucht und einen Tausch gemacht: Die Piraten bekamen das Blockhaus, das Essen, den Branntwein und das Brennholz. Die vier anderen zogen ab, einer von ihnen verwundet. Jim dagegen hatte in der Apfeltonne gelauscht und alles berichtet, das Ankertau der Hispaniola durchgeschnitten und das Schiff versteckt. Wo die Freunde hingingen, erfuhr Jim nicht."
+  }
+ ],
+ "aufloesung": "Jim war nicht so dumm, dass er nicht wusste, was ihn erwartete. Aber dann brach es aus ihm heraus: »Schiff verloren, Schatz verloren, Mannschaft verloren – und wer hat das getan? Ich! Ich saß in der Apfeltonne, als wir die Insel sichteten, und habe jedes Wort weitererzählt. Ich habe das Ankertau durchgeschnitten und die Hispaniola an einen Ort gebracht, wo ihr sie nie wiederseht. Lasst ihr mich leben, so will ich euch vor Gericht helfen, so gut ich kann.« Die Piraten starrten ihn an wie Schafe. Da zog der alte Morgan das Messer. »Weg da!«, rief Silver. »Wer ist hier Kapitän?« Keiner wagte sich mehr an Jim heran.",
+ "belohnung": {
+  "ep": 150,
+  "perlen": 15,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Parlamentär",
+  "text": "Ein Unterhändler, der unter einer weißen Flagge zum Gegner geht, um zu verhandeln."
+ },
+ "bildLoesung": "buecher/schatzinsel/bilder/s6_01b_jims-rede.svg"
+}

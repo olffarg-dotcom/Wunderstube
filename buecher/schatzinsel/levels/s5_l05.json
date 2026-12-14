@@ -1,0 +1,47 @@
+{
+ "id": "s5_l05",
+ "kapitel": 5,
+ "kapitelTitel": "Mein Abenteuer zur See",
+ "level": 5,
+ "titel": "Das Schiff ohne Steuermann",
+ "buch": "Die Schatzinsel (Übers. Heinrich Conrad)",
+ "bild": "buecher/schatzinsel/bilder/s5_05_ohne-steuermann.svg",
+ "szene": "Die Hispaniola fuhr unter dem Großsegel und zwei Klüversegeln, die Leinwand glänzte in der Sonne wie Silber. Doch plötzlich fiel sie nach Westen ab, dann drehte sie in den Wind und stand still, die Segel klatschten gegen den Mast. Dann füllten sich die Segel wieder, sie lief ein paar Minuten schnell und stand wieder still. Immer und immer wieder. Jim wurde klar: Niemand steuerte. Wenn er an Bord käme, könnte er das Schiff dem Kapitän zurückbringen. Und an Bord gab es Wasser.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "abfolge",
+   "aufgabe": "An Bord: Merke dir, wie Jim auf die Hispaniola kommt.",
+   "bewegungen": [
+    "Jim setzt sich auf und paddelt",
+    "Der Wind setzt aus, das Heck dreht sich zu ihm",
+    "Er kommt bis auf hundert Yards heran",
+    "Ein Windstoß, das Schiff fliegt davon",
+    "Es dreht sich und kommt auf ihn zu",
+    "Jim springt und packt den Klüverbaum",
+    "Der Schoner fährt über das Korakel"
+   ],
+   "runden": [
+    3,
+    5,
+    7
+   ],
+   "anzeigeMs": 1600,
+   "tipps": [
+    "† Erst das Heranpaddeln, dann der Windstoß – und das Schiff kommt von selbst zu ihm."
+   ],
+   "notiz": "Jim paddelte aufrecht zum Schoner. Als der Wind aussetzte, drehte sich das Schiff, und Jim sah das Heck. Er kam auf hundert Yards heran, da füllten sich die Segel wieder. Doch das Schiff drehte sich weiter, bis es auf ihn zukam. Oben auf einer Woge sprang Jim, packte den Klüverbaum und fand mit dem Fuß Halt. Ein dumpfer Schlag: Der Schoner war über das Korakel hinweggesegelt."
+  }
+ ],
+ "aufloesung": "Jim kroch am Bugspriet entlang und ließ sich aufs Deck fallen. Keine Menschenseele war zu sehen. Eine leere Flasche rollte hin und her. Dann schwang der Baum des Großsegels herum, und Jim sah die beiden Wächter. Der Mann mit der roten Mütze lag reglos auf dem Rücken. Er war tot; die beiden hatten sich in ihrem Rausch bekämpft. Israel Hands lehnte schwer verwundet und bleich am Bollwerk. »Branntwein«, brachte er nur hervor.",
+ "belohnung": {
+  "ep": 170,
+  "perlen": 17,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Klüver",
+  "text": "Ein dreieckiges Vorsegel. Es wird am Klüverbaum gesetzt, der vorn über den Bug hinausragt."
+ },
+ "bildLoesung": "buecher/schatzinsel/bilder/s5_05b_am-klueverbaum.svg"
+}

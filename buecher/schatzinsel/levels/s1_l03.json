@@ -1,0 +1,48 @@
+{
+ "id": "s1_l03",
+ "kapitel": 1,
+ "kapitelTitel": "Der alte Freibeuter",
+ "level": 3,
+ "titel": "Der Schwarze Hund",
+ "buch": "Die Schatzinsel (Übers. Heinrich Conrad)",
+ "bild": "buecher/schatzinsel/bilder/s1_03_der-schwarze-hund.svg",
+ "szene": "Es war ein bitterkalter Januarmorgen. Der Kaptein war früh zum Strand gegangen, Jim deckte den Frühstückstisch. Da trat ein Fremder herein, mit blassem, käsigem Gesicht. An der linken Hand fehlten ihm zwei Finger. »Ist der Tisch hier für meinen Maat Bill gedeckt?«, fragte er lauernd. »Er hat einen Schmiss auf der rechten Backe.« Er zog Jim hinter die offene Tür. Als der Kaptein hereinkam, rief der Fremde: »Bill!« Der Kaptein drehte sich um, alle Farbe wich aus seinem Gesicht. »Der Schwarze Hund!«",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "abfolge",
+   "aufgabe": "Der Januarmorgen: Merke dir, was nacheinander geschah.",
+   "bewegungen": [
+    "Der Fremde tritt in die Schenkstube",
+    "Er fragt nach seinem Maat Bill",
+    "Er lauert an der Haustür wie eine Katze",
+    "Er zieht Jim hinter die offene Tür",
+    "Er ruft: „Bill!“",
+    "Jim bringt Rum und muss hinaus",
+    "Die Stimmen werden laut",
+    "Der Schwarze Hund flieht"
+   ],
+   "runden": [
+    3,
+    6,
+    8
+   ],
+   "anzeigeMs": 1600,
+   "tipps": [
+    "† Erst die Fragen, dann das Versteck hinter der Tür, dann das Gespräch – und am Ende die Flucht."
+   ],
+   "notiz": "Der Schwarze Hund setzte sich so, dass er ein Auge auf Bill und das andere auf die Tür hatte. »Durchs Schlüsselloch gucken gibt's bei mir nicht, Jungchen.« Die Spur des Hiebs ist noch heute an der unteren Leiste des Wirtshausschilds zu sehen."
+  }
+ ],
+ "aufloesung": "Die beiden setzten sich an den Frühstückstisch, Jim musste hinausgehen. Lange hörte er nur Gemurmel, dann Flüche. Plötzlich fielen Tisch und Stühle um, Stahl klirrte. Der Schwarze Hund floh, an der Schulter verwundet, der Kaptein hinter ihm her. Sein letzter Hieb traf nur das Wirtshausschild. Dann taumelte der Kaptein, rief nach Rum und stürzte zu Boden. Doktor Livesey kam gerade zur Tür herein. »Verwundet? Papperlapapp! Der Mann hat einen Schlaganfall gehabt, wie ich es ihm vorhergesagt habe.«",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 12,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Maat",
+  "text": "Seemannswort für Kamerad oder Gehilfe an Bord."
+ },
+ "bildLoesung": "buecher/schatzinsel/bilder/s1_03b_das-schild.svg"
+}

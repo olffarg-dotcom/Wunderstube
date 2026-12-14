@@ -1,0 +1,90 @@
+{
+ "id": "s2_l07",
+ "kapitel": 2,
+ "kapitelTitel": "Der Schiffskoch",
+ "level": 7,
+ "titel": "Land in Sicht",
+ "buch": "Die Schatzinsel (Übers. Heinrich Conrad)",
+ "bild": "buecher/schatzinsel/bilder/s2_07_land-in-sicht.svg",
+ "szene": "Mit dem Mond hatte sich ein Nebelgürtel aufgelöst. Im Südwesten lagen zwei niedrige Hügel und dahinter ein dritter, höherer Berg mit Nebel auf dem Gipfel, alle drei kegelförmig. »Hat einer von euch das Land schon einmal gesehen?«, fragte der Kapitän. »Ich, Herr«, sagte Silver. »Ich habe hier mit einem Kauffahrer Wasser eingenommen.« Er erklärte die Namen, die die Piraten den Bergen gegeben hatten.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Die drei Berge: Ordne sie von Norden nach Süden. Eine Karte ist kein Berg.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "Norden"
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "Süden"
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Fockmast-Berg"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Hauptmast-Berg, genannt das Fernrohr"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Besanmast-Berg"
+    },
+    {
+     "id": "s1",
+     "platz": null,
+     "text": "Skelettinsel"
+    }
+   ],
+   "minZuege": 3,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Wie die Masten eines Schiffes von vorn nach hinten. Die Skelettinsel ist kein Berg."
+   ],
+   "notiz": "Silver: Der Ankergrund liegt im Süden hinter einer kleinen Insel, der Skelettinsel. Drei Berge laufen in einer Reihe von Norden nach Süden: Fockmast-, Hauptmast- und Besanmast-Berg. Den großen Hauptmast-Berg mit der Wolke nannten die Piraten das Fernrohr, weil sie dort oben Ausguck hielten. Ein starker Strom läuft an der Küste nach Süden und an der Westküste wieder nach Norden."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Silvers Enttäuschung",
+   "frage": "Was fehlt auf der Karte, die der Kapitän Silver zeigt?",
+   "optionen": [
+    {
+     "text": "Die roten Kreuze und die handschriftlichen Erläuterungen",
+     "richtig": true
+    },
+    {
+     "text": "Die Namen der Berge"
+    },
+    {
+     "text": "Die Tiefenlotungen"
+    }
+   ],
+   "tipps": [
+    "† Es ist eine genaue Abschrift, aber ohne das, was den Schatz verrät."
+   ]
+  }
+ ],
+ "aufloesung": "Silvers Augen glühten, als er die Karte nahm. Doch es war nur eine genaue Abschrift, ohne die roten Kreuze und ohne die Notizen. Silver ließ sich seinen Ärger nicht anmerken. »Käpp'n Kidds Ankergrund, genau der Name, den mein Schiffsmaat der Stelle gab.« Dann legte er Jim freundlich die Hand auf den Arm: »Ein famoser Ort für einen Jungen! Du wirst baden und auf Bäume klettern!« Jim konnte kaum einen Schauder unterdrücken. Leise sagte er zum Doktor: »Gehen Sie mit dem Kapitän und dem Squire in die Kajüte und lassen Sie mich rufen. Ich habe fürchterliche Neuigkeiten.«",
+ "belohnung": {
+  "ep": 170,
+  "perlen": 17,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Fockmast, Hauptmast, Besanmast",
+  "text": "Die Masten eines Schiffes von vorn nach hinten. Die Piraten benannten die drei Berge der Insel danach."
+ },
+ "bildLoesung": "buecher/schatzinsel/bilder/s2_07b_die-abschrift.svg"
+}

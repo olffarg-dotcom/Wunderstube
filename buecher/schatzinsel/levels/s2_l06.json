@@ -1,0 +1,144 @@
+{
+ "id": "s2_l06",
+ "kapitel": 2,
+ "kapitelTitel": "Der Schiffskoch",
+ "level": 6,
+ "titel": "In der Apfeltonne",
+ "buch": "Die Schatzinsel (Übers. Heinrich Conrad)",
+ "bild": "buecher/schatzinsel/bilder/s2_06_die-apfeltonne.svg",
+ "szene": "Am letzten Abend der Ausreise wollte Jim noch einen Apfel. Die Tonne auf dem Mitteldeck war fast leer, also stieg er hinein und hockte sich ins Dunkel. Das Schiff wiegte, und er wurde schläfrig. Da lehnte sich ein Mann schwer gegen das Fass und begann zu sprechen. Es war Silvers Stimme. Nach einem Dutzend Worten wusste Jim: Das Leben aller ehrlichen Leute an Bord hing jetzt von ihm ab.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Was Jim in der Apfeltonne hört: Lege jede Karte auf ihre Tafel.",
+   "tafeln": [
+    {
+     "id": "frueher",
+     "name": "Silvers Vergangenheit"
+    },
+    {
+     "id": "plan",
+     "name": "Silvers Plan"
+    },
+    {
+     "id": "leute",
+     "name": "Wer schon zu Silver gehört"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Schiemann bei Flint",
+     "passt": [
+      {
+       "tafel": "frueher",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Verlor sein Bein bei derselben Breitseite wie Pew die Augen",
+     "passt": [
+      {
+       "tafel": "frueher",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Flint hatte Angst vor ihm",
+     "passt": [
+      {
+       "tafel": "frueher",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Abwarten, bis der Schatz gefunden ist",
+     "passt": [
+      {
+       "tafel": "plan",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Erst wenn der Schatz an Bord ist, zuschlagen",
+     "passt": [
+      {
+       "tafel": "plan",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Seine Frau hat das Geld, das „Fernrohr“ ist verkauft",
+     "passt": [
+      {
+       "tafel": "plan",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Israel Hands",
+     "passt": [
+      {
+       "tafel": "leute",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Der junge Dick",
+     "passt": [
+      {
+       "tafel": "leute",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Flints alte Leute an Bord",
+     "passt": [
+      {
+       "tafel": "leute",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 9,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Was war, was kommen soll – und wer schon mitmacht."
+   ],
+   "notiz": "Silver in der Apfeltonne: Er sei Schiemann bei Flint gewesen. Bei derselben Breitseite, die ihm das Bein nahm, verlor Pew die Augen. Unter England sparte er neunhundert Pfund, bei Flint zweitausend. Seine Frau hat sein Geld und das »Fernrohr« ist verkauft. Flint selbst hatte Angst vor ihm. Sein Plan: abwarten, bis der Squire und der Doktor den Schatz gefunden und an Bord gebracht haben, dann zuschlagen. Dick ist nun auf seiner Seite, Israel Hands schon lange."
+  },
+  {
+   "mechanik": "zahlenrad",
+   "ohneZeit": true,
+   "aufgabe": "Silvers Ersparnisse",
+   "frage": "Unter England sparte Silver 900 Pfund, bei Flint bekam er 2000. Wie viel zusammen?",
+   "vorText": "900 + 2000 =",
+   "nachText": "Pfund",
+   "loesung": 2900,
+   "stellen": 4,
+   "tipps": [
+    "Zähle beide Summen zusammen."
+   ]
+  }
+ ],
+ "aufloesung": "Silver hatte einen jungen Matrosen namens Dick überredet und ihm dieselben Schmeicheleien gesagt wie Jim. Israel Hands wollte nicht länger warten. Doch Silver bestand darauf: Erst sollten der Squire und der Doktor den Schatz finden und an Bord bringen, dann wollte er zuschlagen. »Dick, bring mir einen Apfel!«, rief er plötzlich. Jim erstarrte vor Schreck. Doch Israel hielt Dick zurück und wollte lieber Rum. So hatte also auch Arrow seinen Branntwein bekommen. Da fiel helles Mondlicht in die Tonne, und vom Ausguck rief es: »Land!«",
+ "belohnung": {
+  "ep": 160,
+  "perlen": 16,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Glücksgentlemen",
+  "text": "So nennen Silvers Leute sich selbst. Gemeint sind Seeräuber."
+ },
+ "bildLoesung": "buecher/schatzinsel/bilder/s2_06b_land.svg"
+}
