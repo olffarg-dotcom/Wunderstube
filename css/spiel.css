@@ -320,7 +320,9 @@ button.gefahr { border-color: var(--schlecht); color: var(--schlecht); backgroun
 :root[data-thema="dunkel"] button.gefahr { color: #e08a7e; border-color: #a0483c; }
 .ueber h2 { font-size: 1rem; margin: 14px 0 2px; }
 .ueber p { line-height: 1.45; margin: 4px 0; }
-a.link { color: var(--gold); }
+a.link, button.link { color: var(--gold); }
+button.link { background: none; border: 0; padding: 0 .2em; font: inherit; text-decoration: underline; cursor: pointer; min-height: 0; }
+.hinweis-alt p { text-align: left; }
 /* eigene Symbole (Tinte) im dunklen Modus auf hellem Grund */
 :root[data-thema="dunkel"] .k-sym svg, :root[data-thema="dunkel"] .zv-sym svg, :root[data-thema="dunkel"] .ws-h-sym svg { background: #e8dcc0; border-radius: 12px; padding: 3px; }
 
