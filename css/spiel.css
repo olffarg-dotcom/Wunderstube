@@ -450,3 +450,18 @@ html[data-bewegung="wenig"] *, html[data-bewegung="wenig"] *::before, html[data-
 .hb-original h3 { margin: .2rem 0; font-size: 1rem; }
 .hb-code-zeile { display: flex; gap: .4rem; margin-top: .4rem; }
 .hb-code-zeile input { flex: 1; min-width: 0; padding: .4rem .6rem; font: inherit; border: 1px solid var(--rand); border-radius: 8px; background: var(--flaeche); color: var(--schrift); }
+/* Hörbuch-Auswahl: ganze Karte scrollt nicht mehr über den Rand, Liste scrollt innen */
+.hb-auswahl { max-height: calc(100% - 10px); min-height: 0; }
+.hb-auswahl .hb-inhalt { display: flex; flex-direction: column; gap: 8px; min-height: 0; flex: 1 1 auto; overflow: hidden; }
+.hb-auswahl .hb-inhalt .hb-liste { flex: 1 1 auto; min-height: 0; max-height: none; margin: 0; }
+.hb-reiterleiste { display: flex; gap: 6px; }
+.hb-reiter { flex: 1; padding: .45rem .3rem; }
+.hb-reiter.aktiv { background: var(--schrift); color: var(--flaeche); }
+.hb-weiter { display: flex; flex-direction: column; align-items: flex-start; gap: 2px; text-align: left; }
+.hb-weiter .hinweis-klein { color: inherit; opacity: .85; }
+.hb-auswahl .levelknopf.aktuell { outline: 2px solid var(--rand); }
+.hb-balken { height: 3px; background: rgba(244,234,210,.25); border-radius: 2px; margin-top: 4px; overflow: hidden; }
+.hb-balken-innen { height: 100%; width: 0; background: #f4ead2; transition: width .4s; }
+.hb-stand-box { flex: 1; min-width: 0; }
+.hb-knoepfe { gap: 8px; flex-wrap: nowrap; }
+.hb-knoepfe button { padding-left: .55rem; padding-right: .55rem; }
