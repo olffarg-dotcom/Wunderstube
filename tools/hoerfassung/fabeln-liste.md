@@ -2,7 +2,7 @@
 
 Erzeugt von `tools/hoerfassung/fabeln.py` – nicht von Hand ändern. Neue Texte aus fabeln.js erscheinen automatisch als offen.
 
-**Stand:** 120 Texte · 119 ausgezeichnet · 119 vertont (183 min)
+**Stand:** 120 Texte · 120 ausgezeichnet · 120 vertont (185 min)
 
 | Nr | Titel | Autor | Sprecher | Vertont | Rollen |
 |---|---|---|---|---|---|
@@ -103,7 +103,7 @@ Erzeugt von `tools/hoerfassung/fabeln.py` – nicht von Hand ändern. Neue Texte
 | 95 | Der Fuchs und die Katze | Brüder Grimm | ✓ | ✓ 100 s | Katze, Fuchs |
 | 96 | Der Tod der Fliege und der Mücke | Christian Fürchtegott Gellert | ✓ | ✓ 64 s | Mücke |
 | 97 | Hund und Katze | Wilhelm Hey | ✓ | ✓ 31 s | nur Erzähler |
-| 98 | Zeus und das Pferd | Gotthold Ephraim Lessing | ✗ noch nicht ausgezeichnet | – | nur Erzähler |
+| 98 | Zeus und das Pferd | Gotthold Ephraim Lessing | ✓ | ✓ 108 s | Pferd, Zeus |
 | 99 | Des Herrn und des Teufels Gethier | Brüder Grimm | ✓ | ✓ 121 s | Teufel, Herr |
 | 100 | Der Knabe | Christian Fürchtegott Gellert | ✓ | ✓ 51 s | Knabe |
 | 101 | Pferd und Füllen | Wilhelm Hey | ✓ | ✓ 33 s | nur Erzähler |

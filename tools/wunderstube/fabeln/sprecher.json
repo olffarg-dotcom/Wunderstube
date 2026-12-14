@@ -1570,5 +1570,25 @@
  "Fuchs und Ente": {
   "rollen": {},
   "rede": []
+ },
+ "Zeus und das Pferd": {
+  "rollen": {
+   "Pferd": "mh",
+   "Zeus": "mt"
+  },
+  "rede": [
+   "Pferd",
+   "Pferd",
+   "Zeus",
+   "Pferd",
+   "Pferd",
+   "Zeus",
+   "Zeus",
+   "Zeus",
+   "Zeus",
+   "Zeus",
+   "Zeus",
+   "Zeus"
+  ]
  }
 }
