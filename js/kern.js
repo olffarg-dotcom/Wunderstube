@@ -81,13 +81,39 @@
   const KOMPASS = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M12 2.5 14 12 12 21.5 10 12Z" fill="currentColor"/><path d="M2.5 12 12 10 21.5 12 12 14Z" fill="currentColor" opacity=".6"/></svg>';
 
   // ---------- Speicherstand ----------
+  // Aufbau: für alle Bücher gemeinsam sind Perlen, Reisepunkte, Wunderstube (zv), Tagesrätsel, Einstellungen.
+  // Je Buch (stand.buecher[buchId]) sind Erfahrung (ep), Leser/Avatar (Name, Eigenschaften, getragener Titel) und offene Kapitel.
+  // Sterne, Käufe (bezahlt), Gegenstände und Titel hängen an Level-IDs bzw. werden über die Level des Buches gefiltert.
+  const ERSTES_BUCH = 'nautilus'; // der Stand vor der Aufteilung gehört zu 20.000 Meilen
   let stand = laden();
   function laden() {
-    try { const s = JSON.parse(localStorage.getItem(SPEICHER)); if (s && s.version === 1) return s; } catch (e) { /* neu */ }
-    return { version: 1, perlen: REGELN.startPerlen, ep: 0, sterne: {}, ruhig: false };
+    try { const s = JSON.parse(localStorage.getItem(SPEICHER)); if (s && s.version === 1) return umziehen(s); } catch (e) { /* neu */ }
+    return { version: 1, perlen: REGELN.startPerlen, sterne: {}, ruhig: false, buecher: {} };
   }
-  // Avatar-Eigenschaften (konzept-v0.1 Abschn. 7, Stufen 0–3 †): stand.avatar.eig = { scharfsinn, beobachtung, geschick, ueberzeugung, wissen, ausdauer }
-  const eig = k => ((stand.avatar && stand.avatar.eig) || {})[k] || 0;
+  // Alter Stand (ep/avatar/kapitelOffen oben) → stand.buecher.nautilus. Einmalig; gilt auch für Stände aus Datei/Google.
+  function umziehen(s) {
+    s.buecher = s.buecher || {};
+    if ('ep' in s || 'avatar' in s || 'kapitelOffen' in s) {
+      const b = s.buecher[ERSTES_BUCH] = s.buecher[ERSTES_BUCH] || {};
+      if (b.ep == null) b.ep = s.ep || 0;
+      if (!b.avatar && s.avatar) b.avatar = s.avatar;
+      if (!b.kapitelOffen && s.kapitelOffen) b.kapitelOffen = s.kapitelOffen;
+      delete s.ep; delete s.avatar; delete s.kapitelOffen;
+    }
+    return s;
+  }
+  const aktivesBuch = () => (window.Buecher && Buecher.aktiv() ? Buecher.aktiv().id : ERSTES_BUCH);
+  // Fortschritt eines Buches (legt ihn beim ersten Zugriff an)
+  function buchStand(id = aktivesBuch()) {
+    stand.buecher = stand.buecher || {};
+    const b = stand.buecher[id] = stand.buecher[id] || {};
+    if (b.ep == null) b.ep = 0;
+    b.avatar = b.avatar || {}; b.avatar.eig = b.avatar.eig || {};
+    b.kapitelOffen = b.kapitelOffen || {};
+    return b;
+  }
+  // Avatar-Eigenschaften des aktiven Buches (konzept-v0.1 Abschn. 7, Stufen 0–3 †): { scharfsinn, beobachtung, geschick, ueberzeugung, wissen, ausdauer }
+  const eig = k => buchStand().avatar.eig[k] || 0;
   const rpMax = () => REGELN.rpMax + eig('ausdauer');               // Ausdauer: +1 Reisepunkt-Maximum je Stufe
   const tippPreis = i => Math.max(0, REGELN.tippPreis[i] - (i === 0 ? eig('wissen') : 0)); // Wissen: Hinweis günstiger
   // Reisepunkte: Aufladen nachrechnen (nur bis rpMax; Gewinne aus dem Zeitvertreib dürfen darüber liegen).
@@ -120,7 +146,7 @@
   // Ganzen Spielstand ersetzen (Datei laden, Google-Abgleich). Gibt false zurück, wenn der Stand ungültig ist.
   function ersetzen(neu) {
     if (!neu || neu.version !== 1 || typeof neu.sterne !== 'object') return false;
-    stand = neu;
+    stand = umziehen(neu);
     try { localStorage.setItem(SPEICHER, JSON.stringify(stand)); } catch (e) { /* voll/privat */ }
     return true;
   }
@@ -189,25 +215,26 @@
     const kapitel = {};
     for (const l of levels()) (kapitel[l.kapitel] = kapitel[l.kapitel] || { titel: l.kapitelTitel, liste: [] }).liste.push(l);
     const akt = aktuellesLevel();
-    stand.kapitelOffen = stand.kapitelOffen || {};
+    const bs = buchStand(), kapOffen = bs.kapitelOffen;
     const sterneGesamt = levels().reduce((a, l) => a + (stand.sterne[l.id] || 0), 0);
     const einst = () => window.Menue && Menue.einstellungen(uebersicht);
     zeige($('div', { class: 'schirm uebersicht' },
       $('div', { class: 'kopfzeile' },
         $('button', { 'aria-label': 'Zur Startseite', text: '←', onclick: () => window.Menue ? Menue.start() : null }),
-        window.Weltkarte ? $('button', { class: 'karte-knopf', text: '🗺 Karte', onclick: () => Weltkarte.zeigen(uebersicht) }) : $('span'),
+        window.Weltkarte && Buecher.aktiv().weltkarte ? $('button', { class: 'karte-knopf', text: '🗺 Karte', onclick: () => Weltkarte.zeigen(uebersicht) }) : $('span'),
         $('span', { class: 'kopf-rechts' },
           window.Hoerbuch ? Hoerbuch.kopfknopf() : null,
           $('button', { 'aria-label': 'Einstellungen', class: 'zahnrad', text: '⚙', onclick: einst }))),
       $('h1', { text: Buecher.aktiv().titel }),
       $('p', { class: 'unter', text: Buecher.aktiv().untertitel || '' }),
       $('div', { class: 'konto' },
-        $('span', { class: 'werte', text: `◉ ${stand.perlen} Perlen · ${stand.ep} EP · ★ ${sterneGesamt}` }),
+        $('span', { class: 'werte', text: `◉ ${stand.perlen} Perlen · ★ ${sterneGesamt}` }),
         $('span', { class: 'werte rp', text: rpText() })),
+      window.Kabinett ? Kabinett.knopf(uebersicht) : null,
       stand.ruhig ? $('p', { class: 'hinweis-klein ruhig-an', text: 'Ruhige Fahrt ist an (ohne Zeitdruck). Ändern unter ⚙ Einstellungen.' }) : null,
       Object.entries(kapitel).map(([nr, k]) => {
         const s = k.liste.reduce((a, l) => a + (stand.sterne[l.id] || 0), 0), fertig = k.liste.filter(l => stand.sterne[l.id] > 0).length;
-        const offen = stand.kapitelOffen[nr] != null ? stand.kapitelOffen[nr] : (akt && akt.kapitel == nr);
+        const offen = kapOffen[nr] != null ? kapOffen[nr] : (akt && akt.kapitel == nr);
         const gesperrt = !freigeschaltet(k.liste[0]);
         const det = $('details', { class: 'kapitel' + (gesperrt ? ' gesperrt' : ''), open: !!offen },
           $('summary', {},
@@ -221,7 +248,7 @@
               $('span', { text: `${l.level}. ${l.titel}` }),
               $('span', { class: 'sterne', text: frei ? sterneText(st) : '🔒' }));
           })));
-        det.addEventListener('toggle', () => { stand.kapitelOffen[nr] = det.open; speichern(); });
+        det.addEventListener('toggle', () => { kapOffen[nr] = det.open; speichern(); });
         return det;
       }),
       window.Zeitvertreib ? $('button', { class: 'zv-knopf', text: '📖 Wunderstube – Spiele für Reisepunkte', onclick: () => Zeitvertreib.sammlung() }) : null,
@@ -390,7 +417,7 @@
       let perlen = this.bonusPerlen, ep = 0;
       if (alt === 0) { perlen += this.lv.belohnung.perlen + (s - 1) * REGELN.perlenProExtraStern; ep = this.lv.belohnung.ep; }
       else if (s > alt) perlen += (s - alt) * REGELN.perlenProExtraStern;
-      stand.sterne[this.lv.id] = Math.max(alt, s); stand.perlen += perlen; stand.ep += ep;
+      stand.sterne[this.lv.id] = Math.max(alt, s); stand.perlen += perlen; buchStand(this.lv.buchId).ep += ep;
       if (window.Klang) Klang.ereignis('erfolg');
       const gg = this.lv.belohnung.gegenstand; let neuGG = null;
       if (gg) { stand.gegenstaende = stand.gegenstaende || []; if (!stand.gegenstaende.includes(gg)) { stand.gegenstaende.push(gg); neuGG = gg; } }
@@ -491,7 +518,7 @@
       if (window.Menue) Menue.start(); else uebersicht();
     },
     // für den Zeitvertreib (js/zeitvertreib/*.js)
-    konto: { stand: () => stand, speichern, gutschrift, reisepunkte, rpText, regeln: REGELN, ersetzen },
+    konto: { stand: () => stand, speichern, gutschrift, reisepunkte, rpText, regeln: REGELN, ersetzen, buch: buchStand },
     levels, freigeschaltet, aktuellesLevel, reise: lv => reise(lv), vorlesen: Vorlesen,
     zeige: el => zeige(el), meldung: (t, ms) => meldung(t, ms), uebersicht: () => uebersicht(),
     _stand: () => stand, // für Tests

@@ -53,7 +53,10 @@
   function start() {
     if (window.Klang) Klang.ort('start');
     if (window.Zeitvertreib && Zeitvertreib._anhalten) Zeitvertreib._anhalten();
-    const st = K.stand(), lvs = Spiel.levels(), akt = Spiel.aktuellesLevel();
+    const st = K.stand();
+    // zuletzt gelesenes Buch wieder wählen (für „Weiterlesen“)
+    if (window.Buecher && st.letztesBuch && Buecher.get(st.letztesBuch)) Buecher.waehlen(st.letztesBuch);
+    const lvs = Spiel.levels(), akt = Spiel.aktuellesLevel(), alleLvs = window.Buecher ? Buecher.alle().flatMap(b => b.levels) : lvs;
     const heute = new Date().toLocaleDateString('sv');
     const tag = st.rpTag && st.rpTag.datum === heute ? st.rpTag.n : 0;
     const begonnen = lvs.some(l => st.sterne[l.id] > 0 || (st.bezahlt || {})[l.id]);
@@ -67,7 +70,8 @@
         $('span', { class: 'werte rp', text: K.rpText() })),
       begonnen && akt ? $('button', { class: 'haupt weiter-knopf', onclick: () => mitHinweis(() => Spiel.reise(akt)) },
         $('span', { class: 'klein', text: 'Weiterlesen' }),
-        $('span', { text: `Kapitel ${akt.kapitel} · ${akt.level}. ${akt.titel}` })) : null,
+        $('span', { text: `Kapitel ${akt.kapitel} · ${akt.level}. ${akt.titel}` }),
+        window.Buecher && Buecher.alle().length > 1 ? $('span', { class: 'klein', text: Buecher.aktiv().titel }) : null) : null,
       $('div', { class: 'start-kacheln' },
         window.Zeitvertreib ? $('button', { class: 'start-kachel', onclick: () => Zeitvertreib.sammlung() },
           symbol('traenke'),
@@ -78,12 +82,7 @@
           symbol('buch'),
           $('span', { class: 'k-titel', text: 'Geschichten' }),
           $('span', { class: 'k-text', text: 'Klassiker zum Mitspielen' }),
-          $('span', { class: 'k-stand', text: `${buecherListe().filter(b => b.aktiv).length} Geschichte · ★ ${sterneIn(lvs)}` })),
-        window.Kabinett ? $('button', { class: 'start-kachel', onclick: () => Kabinett.zeigen(start) },
-          $('span', { class: 'k-sym', 'aria-hidden': 'true', text: ['⚓', '🧭', '☸', '♛'][Kabinett.rang(st.ep || 0).stufe] }),
-          $('span', { class: 'k-titel', text: 'Kabinett' }),
-          $('span', { class: 'k-text', text: 'Dein Leser, Eigenschaften, Sammlung, Logbuch' }),
-          $('span', { class: 'k-stand', text: `${Kabinett.rang(st.ep || 0).name} · ${st.ep || 0} EP` })) : null),
+          $('span', { class: 'k-stand', text: (n => `${n} ${n === 1 ? 'Geschichte' : 'Geschichten'} · ★ ${sterneIn(alleLvs)}`)(buecherListe().filter(b => b.aktiv).length) }))),
       $('div', { class: 'start-fuss' },
         $('button', { text: '⚙ Einstellungen', onclick: () => einstellungen(start) }),
         $('button', { text: 'ⓘ Über das Spiel', onclick: () => ueber(start) })),
@@ -97,7 +96,7 @@
     ['Willkommen in der Wunderstube', 'Hier spielst du alte Geschichten nach – Kapitel für Kapitel, so wie sie im Buch stehen. Dazu gibt es kleine Spiele für zwischendurch.'],
     ['Geschichten', 'Jedes Level beginnt mit einer Szene zum Lesen oder Vorlesen. Danach löst du ein Rätsel, und die Geschichte geht weiter. Alles, was du zum Lösen brauchst, steht in der Szene.'],
     ['Reisepunkte ⛵', 'Der erste Besuch eines Levels kostet 1 Reisepunkt. Sie laden sich von selbst auf (1 je 30 Minuten). Wiederholen ist immer kostenlos.'],
-    ['Die Wunderstube', 'In den kleinen Spielen verdienst du Reisepunkte und Perlen. Mit Perlen kaufst du Tipps und trainierst im Kabinett die Eigenschaften deines Lesers.'],
+    ['Die Wunderstube', 'In den kleinen Spielen verdienst du Reisepunkte und Perlen. Mit Perlen kaufst du Tipps und trainierst im Kabinett eines Buches die Eigenschaften deines Lesers – mit jedem Buch beginnt er neu.'],
     ['Einstellungen ⚙', 'Dort findest du Ruhige Fahrt (ohne Zeitdruck), Hell/Dunkel, Töne, Musik und das Sichern deines Spielstands.']
   ];
   function einfuehrung(i = 0) {
@@ -122,7 +121,7 @@
     const daten = [
       '', '', '— bitte oben schreiben; die Angaben unten helfen bei der Fehlersuche —',
       `Version: ${window.SPIEL_VERSION || '?'}`, `Ort: ${wo || '?'}`,
-      `Fortschritt: ${akt ? `Kapitel ${akt.kapitel}, Level ${akt.level}` : '?'} · ${st.ep || 0} EP`,
+      `Fortschritt: ${akt ? `Kapitel ${akt.kapitel}, Level ${akt.level}` : '?'} · ${K.buch().ep} EP`,
       `Gerät: ${navigator.userAgent}`, `Bildschirm: ${screen.width}×${screen.height}, Fenster ${innerWidth}×${innerHeight}`,
       `Darstellung: ${einst.thema}, Schrift ${einst.schrift}`,
       fehlerLog.length ? 'Letzte Fehler: ' + fehlerLog.join(' | ') : ''].join('\n');
@@ -160,16 +159,22 @@
 
   // ---------- Geschichten ----------
   function geschichten() {
-    const lvs = Spiel.levels(), st = K.stand();
-    const kapitel = new Set(lvs.map(l => l.kapitel)).size, fertig = lvs.filter(l => st.sterne[l.id] > 0).length;
+    const st = K.stand();
+    // Stand eines Buches: Kapitel, gelöste Level, Sterne, Rang des Lesers (je Buch eigen)
+    const buchZeile = b => {
+      const lvs = Buecher.get(b.id).levels, kapitel = new Set(lvs.map(l => l.kapitel)).size, fertig = lvs.filter(l => st.sterne[l.id] > 0).length;
+      const ep = K.buch(b.id).ep, r = window.Kabinett ? Kabinett.rang(ep, Buecher.get(b.id)) : null;
+      return `${kapitel} Kapitel · ${fertig}/${lvs.length} Level · ★ ${sterneIn(lvs)}` + (r && ep ? ` · ${r.name}` : '');
+    };
+    const oeffnen = b => mitHinweis(() => { Buecher.waehlen(b.id); st.letztesBuch = b.id; K.speichern(); Spiel.uebersicht(); });
     Spiel.zeige($('div', { class: 'schirm uebersicht regal' },
       kopf(start, 'Geschichten', zahnrad(geschichten)),
-      buecherListe().map(b => $('button', { class: 'buch' + (b.aktiv ? '' : ' bald'), disabled: !b.aktiv, onclick: () => { if (b.aktiv) mitHinweis(() => { Buecher.waehlen(b.id); Spiel.uebersicht(); }); } },
+      buecherListe().map(b => $('button', { class: 'buch' + (b.aktiv ? '' : ' bald'), disabled: !b.aktiv, onclick: () => { if (b.aktiv) oeffnen(b); } },
         $('span', { class: 'buch-ruecken', 'aria-hidden': 'true' }),
         $('span', { class: 'buch-text' },
           $('span', { class: 'b-titel', text: b.titel }),
           $('span', { class: 'b-autor', text: b.autor }),
-          $('span', { class: 'b-stand', text: b.aktiv ? `${kapitel} Kapitel spielbar · ${fertig}/${lvs.length} Level · ★ ${sterneIn(lvs)}` : 'in Vorbereitung' })))),
+          $('span', { class: 'b-stand', text: b.aktiv ? buchZeile(b) : 'in Vorbereitung' })))),
       $('p', { class: 'hinweis-klein', text: 'Alle Geschichten sind gemeinfrei und folgen dem Originaltext. ' + ALTER },
         $('button', { class: 'link', text: 'Hinweis lesen', onclick: () => hinweisZeigen() }))
     ));

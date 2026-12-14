@@ -5,5 +5,7 @@
   "autor": "Jules Verne",
   "gratisKapitel": [1],
   "levelQuelle": "levels",
-  "bilderOrdner": "bilder"
+  "bilderOrdner": "bilder",
+  "weltkarte": true,
+  "raenge": [[0, "Schiffsjunge", "⚓"], [2000, "Maat", "🧭"], [6000, "Steuermann", "☸"], [12000, "Kapitän", "♛"]]
 }
