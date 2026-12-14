@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Kapitän Smollett",
  "buch": "Die Schatzinsel (Übers. Heinrich Conrad)",
- "bild": "buecher/schatzinsel/bilder/s2_04_kapitaen-smollett.svg",
+ "bild": "buecher/schatzinsel/bilder/s2_04_kapitaen-smollett.webp",
  "szene": "An Bord der Hispaniola empfing sie der Steuermann Arrow, braun gebrannt, mit Ringen in den Ohren und einem schielenden Auge. Kaum waren sie in der Kajüte, kam der Kapitän herein und schloss die Tür. Er hatte einen scharfen Blick. »Ich spreche lieber ganz offen. Mir gefällt diese Fahrt nicht, mir gefallen die Leute nicht, und mir gefällt mein Steuermann nicht.« Der Squire wurde ärgerlich. Aber der Doktor sagte: »Halt! Sagen Sie uns, warum.«",
  "sternzeit": null,
  "schritte": [
@@ -114,5 +114,5 @@
   "titel": "Versiegelte Order",
   "text": "Ein Befehl, den der Kapitän erst auf See öffnen darf. Er weiß also vorher nicht, wohin die Fahrt geht."
  },
- "bildLoesung": "buecher/schatzinsel/bilder/s2_04b_die-hispaniola.svg"
+ "bildLoesung": "buecher/schatzinsel/bilder/s2_04b_die-hispaniola.webp"
 }

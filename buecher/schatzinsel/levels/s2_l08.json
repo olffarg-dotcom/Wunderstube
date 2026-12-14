@@ -5,7 +5,7 @@
  "level": 8,
  "titel": "Kriegsrat",
  "buch": "Die Schatzinsel (Übers. Heinrich Conrad)",
- "bild": "buecher/schatzinsel/bilder/s2_08_kriegsrat.svg",
+ "bild": "buecher/schatzinsel/bilder/s2_08_kriegsrat.webp",
  "szene": "Der Kapitän ließ alle Mann an Deck pfeifen und Grog austeilen, auf das Wohl des Squire. Die Leute riefen so herzlich Hurra, dass Jim kaum glauben konnte, dass sie nach ihrem Blut trachteten. Dann gingen die drei Herren in die Kajüte, und bald wurde Jim gerufen. Der Doktor hatte seine Perücke auf dem Schoß, ein Zeichen, dass er aufgeregt war. Jim erzählte alles, was er in der Apfeltonne gehört hatte. »Nun, Kapitän«, sagte der Squire, »Sie hatten recht, und ich hatte unrecht.«",
  "sternzeit": null,
  "schritte": [
@@ -146,5 +146,5 @@
   "titel": "Meuterei",
   "text": "Wenn die Mannschaft sich gegen ihren Kapitän erhebt."
  },
- "bildLoesung": "buecher/schatzinsel/bilder/s2_08b_sieben-gegen-neunzehn.svg"
+ "bildLoesung": "buecher/schatzinsel/bilder/s2_08b_sieben-gegen-neunzehn.webp"
 }

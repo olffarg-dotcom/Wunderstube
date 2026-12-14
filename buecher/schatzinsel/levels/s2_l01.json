@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Der Brief aus Bristol",
  "buch": "Die Schatzinsel (Übers. Heinrich Conrad)",
- "bild": "buecher/schatzinsel/bilder/s2_01_der-brief.svg",
+ "bild": "buecher/schatzinsel/bilder/s2_01_der-brief.webp",
  "szene": "Wochen vergingen. Der Doktor war in London, der Squire in Bristol, und Jim wartete im Herrenhaus unter der Obhut des alten Försters Redruth. Tausendmal stieg er in Gedanken auf den Berg, der das Fernrohr hieß. Dann kam ein Brief des Squire. Redruth konnte geschriebene Schrift nicht gut lesen, also las Jim vor. »Das Schiff ist gekauft und ausgerüstet. Zweihundert Tonnen; Name: Hispaniola. Alle in Bristol helfen mir, seit sie wissen, wohin wir segeln: nämlich auf die Schatzsuche.« – »Das wird dem Doktor nicht gefallen«, sagte Jim. »Der Squire hat also doch geplaudert.«",
  "sternzeit": null,
  "schritte": [
@@ -122,5 +122,5 @@
   "titel": "Schoner",
   "text": "Ein Segelschiff mit zwei oder mehr Masten, deren Segel längs zum Schiff stehen. Sachinfo†."
  },
- "bildLoesung": "buecher/schatzinsel/bilder/s2_01b_abschied.svg"
+ "bildLoesung": "buecher/schatzinsel/bilder/s2_01b_abschied.webp"
 }

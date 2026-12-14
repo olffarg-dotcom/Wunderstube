@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Flints Steuermann",
  "buch": "Die Schatzinsel (Übers. Heinrich Conrad)",
- "bild": "buecher/schatzinsel/bilder/s1_04_flints-steuermann.svg",
+ "bild": "buecher/schatzinsel/bilder/s1_04_flints-steuermann.webp",
  "szene": "Der Doktor ließ den Kaptein zur Ader und brachte ihn mit Jim ins Bett. Auf dem Arm des Kapteins stand tätowiert: »Billy Bones sein Liebchen«. »Das Wort Rum bedeutet für Euch Tod«, sagte der Doktor. Mittags bettelte der Kaptein Jim um ein Glas, und Jim brachte ihm eines, aber nicht mehr. »Eine Woche liegen? Das geht nicht! Inzwischen würden sie mir den schwarzen Fleck bringen.« Dann flüsterte er Jim sein Geheimnis zu.",
  "sternzeit": null,
  "schritte": [
@@ -126,5 +126,5 @@
   "titel": "Steuermann",
   "text": "Der Offizier, der nach dem Kapitän das Schiff führt. Der Kaptein war Flints erster Steuermann."
  },
- "bildLoesung": "buecher/schatzinsel/bilder/s1_04b_trauer.svg"
+ "bildLoesung": "buecher/schatzinsel/bilder/s1_04b_trauer.webp"
 }

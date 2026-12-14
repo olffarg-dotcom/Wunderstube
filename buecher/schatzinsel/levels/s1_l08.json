@@ -5,7 +5,7 @@
  "level": 8,
  "titel": "Flints Karte",
  "buch": "Die Schatzinsel (Übers. Heinrich Conrad)",
- "bild": "buecher/schatzinsel/bilder/s1_08_flints-karte.svg",
+ "bild": "buecher/schatzinsel/bilder/s1_08_flints-karte.webp",
  "szene": "Inspektor Dance nahm Jim mit zum Herrenhaus des Squire. In der Bibliothek saßen Gutsherr Trelawney und Doktor Livesey am Kamin. Der Squire war über sechs Fuß groß, mit rotem, kühnem Gesicht und dunklen, zuckenden Brauen. Der Doktor trennte die Nähte des Wachstuchs mit seiner Schere auf. Darin lagen ein Buch und ein versiegeltes Papier. Das Buch war Bones' Kassenbuch: Daten, Geldsummen und Kreuze. Aus dem Papier fiel die Karte einer Insel, neun Meilen lang und fünf breit, wie ein aufrecht stehender dicker Drache. Drei rote Kreuze waren eingetragen: zwei im Norden, eines im Südwesten.",
  "sternzeit": null,
  "schritte": [
@@ -130,5 +130,5 @@
   "titel": "Squire",
   "text": "Englisch für Gutsherr. Trelawney besitzt das Herrenhaus mit dem großen Park."
  },
- "bildLoesung": "buecher/schatzinsel/bilder/s1_08b_die-insel.svg"
+ "bildLoesung": "buecher/schatzinsel/bilder/s1_08b_die-insel.webp"
 }

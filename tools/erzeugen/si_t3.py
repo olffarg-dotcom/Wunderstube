@@ -17,9 +17,8 @@ T[2] = dict(schritte=[
 T[2]['schritte'][0]['zuglimitPuffer'] = 1
 
 T[3] = dict(sternzeit=50, schritte=[suchbild('Auf Entdeckung: Tippe alles an, was Jim auf seinem Weg sieht.',
-  [('Binsen', 14, 78, 7), ('Weiden', 30, 66, 7), ('Fichte', 80, 44, 7), ('Lebenseiche', 56, 60, 8), ('Schlange auf dem Felsblock', 70, 80, 6),
-   ('Wildente', 22, 50, 5), ('Berg mit zwei Felsspitzen', 50, 22, 10)],
-  [('Wolke', 82, 10, 7), ('Fernes Meer', 10, 30, 7)], '† Gesucht sind Pflanzen, Tiere und der Berg – nicht der Himmel und nicht das Meer.', fehl='Das sieht Jim hier nicht.')])
+  [('Binsen', 10, 86, 7), ('Weiden', 86, 77, 8), ('Fichte', 15, 37, 8), ('Lebenseiche', 86, 40, 8), ('Berg mit zwei Felsspitzen', 63, 25, 10)],
+  [('Wolke', 45, 10, 8), ('Jim', 38, 74, 7)], '† Gesucht sind Pflanzen und der Berg – nicht der Himmel und nicht Jim selbst.', fehl='Das sieht Jim hier nicht.')])
 
 T[4] = dict(schritte=[leiste('Wie Jim sich heranschleicht: Lege die Schritte in die richtige Reihenfolge.',
   ['Vögel steigen über der Fenne auf', 'Unter den Eichbusch kriechen und lauschen', 'Die Vögel lassen sich nieder, die Männer halten an',

@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Der schwarze Fleck",
  "buch": "Die Schatzinsel (Übers. Heinrich Conrad)",
- "bild": "buecher/schatzinsel/bilder/s1_05_der-blinde.svg",
+ "bild": "buecher/schatzinsel/bilder/s1_05_der-blinde.webp",
  "szene": "Am Tag nach dem Begräbnis, gegen drei Uhr an einem nebligen Nachmittag, kam ein Blinder die Straße entlang. Er tastete mit einem Stock, trug einen grünen Schirm über Augen und Nase und einen zerlumpten Schiffermantel mit Kapuze. »Wollt Ihr mir Eure Hand geben und mich hineinführen?« Jim reichte sie ihm, und der Blinde hielt sie wie in einem Schraubstock. »Bring mich zum Kaptein.« In der Schenkstube musste Jim sagen: »Hier ist ein Freund von Euch.« – »Bill, strecke deine linke Hand aus.« Der Blinde legte etwas hinein, und die Hand schloss sich.",
  "sternzeit": null,
  "schritte": [
@@ -56,5 +56,5 @@
   "titel": "Schwarzer Fleck",
   "text": "Ein Stück Papier, auf einer Seite geschwärzt. Unter Seeräubern eine Aufforderung oder Drohung."
  },
- "bildLoesung": "buecher/schatzinsel/bilder/s1_05b_der-schwarze-fleck.svg"
+ "bildLoesung": "buecher/schatzinsel/bilder/s1_05b_der-schwarze-fleck.webp"
 }
