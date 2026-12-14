@@ -61,8 +61,8 @@
             el.classList.remove('greifen');
             const p = el._p != null ? el._p : start; el._p = null;
             if (p !== start) { verlauf.push(wagen.map(v => ({ ...v }))); if (w.h) w.x = p; else w.y = p; zuege++; WsFx.ton('schieben'); }
-            const alt = WsFx.merken([el]);
-            zeichnen(); WsFx.gleiten([...hof.querySelectorAll('.bh-wagen')], alt, { ms: 140, feder: false }); pruefen();
+            const alt = WsFx.merken([...hof.querySelectorAll('.bh-wagen')]);
+            zeichnen(); WsFx.gleiten([...hof.querySelectorAll('.bh-wagen')], alt, { ms: 140, feder: false, neu: 'keins' }); pruefen();
           };
           el.addEventListener('pointermove', bewegen); el.addEventListener('pointerup', ende); el.addEventListener('pointercancel', ende);
         });
@@ -76,7 +76,7 @@
           setTimeout(() => ctx.gewonnen(s, `${zuege} Züge (kleinstmöglich ${L.min}).`), 700);
         }
       }
-      function zurueck() { const v = verlauf.pop(); if (!v) return; const alt = WsFx.merken([...hof.querySelectorAll('.bh-wagen')]); v.forEach((w, i) => Object.assign(wagen[i], w)); zuege++; WsFx.ton('zurueck'); zeichnen(); WsFx.gleiten([...hof.querySelectorAll('.bh-wagen')], alt, { ms: 220, feder: false }); }
+      function zurueck() { const v = verlauf.pop(); if (!v) return; const alt = WsFx.merken([...hof.querySelectorAll('.bh-wagen')]); v.forEach((w, i) => Object.assign(wagen[i], w)); zuege++; WsFx.ton('zurueck'); zeichnen(); WsFx.gleiten([...hof.querySelectorAll('.bh-wagen')], alt, { ms: 220, feder: false, neu: 'keins' }); }
       zeichnen();
       return { stopp() { vorbei = true; }, _test: { wagen, schiebe(i, p) { verlauf.push(wagen.map(v => ({ ...v }))); if (wagen[i].h) wagen[i].x = p; else wagen[i].y = p; zuege++; zeichnen(); pruefen(); }, grenzen } };
     }

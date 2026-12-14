@@ -21,7 +21,7 @@ try { process.stdout.write(execFileSync('python3', [join(root, 'tools', 'bilder'
 catch (e) { console.log('Handy-Bilder übersprungen: ' + (e.stdout || e.message).trim()); }
 
 // Felder für die Übersicht (alles andere nur in den Kapiteldateien)
-const UEBERSICHT = ['id', 'kapitel', 'level', 'titel', 'kapitelTitel', 'bild', 'bildLoesung', 'logbuch', 'sternzeit', 'buch'];
+const UEBERSICHT = ['id', 'kapitel', 'level', 'titel', 'kapitelTitel', 'bild', 'bildLoesung', 'logbuch', 'belohnung', 'sternzeit', 'buch'];
 const kopf = '// AUTOMATISCH ERZEUGT von tools/bundle.mjs – nicht von Hand ändern\n';
 
 for (const id of readdirSync(join(root, 'buecher'))) {
