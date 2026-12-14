@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Barbecue",
  "buch": "Die Schatzinsel (Übers. Heinrich Conrad)",
- "bild": "buecher/schatzinsel/bilder/s2_05_barbecue.svg",
+ "bild": "buecher/schatzinsel/bilder/s2_05_barbecue.webp",
  "szene": "Kurz vor der Morgendämmerung pfiff der Bootsmann, und die Mannschaft trat an die Ankerwinde. »Barbecue, stimm uns ein Lied an!« Long John sang, und alle fielen ein: »Johoho, und 'ne Buddel, Buddel Rum!« Jim war, als höre er die Stimme des Kapteins. Dann hing der Anker triefend am Bug, die Segel blähten sich: Die Fahrt zur Schatzinsel hatte begonnen. Das Schiff segelte gut. Aber der Steuermann Arrow erschien bald betrunken an Deck, und niemand wusste, woher er den Branntwein bekam. In einer dunklen Nacht bei schwerem Seegang war er verschwunden.",
  "sternzeit": 60,
  "schritte": [
@@ -97,5 +97,5 @@
   "titel": "Kombüse",
   "text": "Die Schiffsküche."
  },
- "bildLoesung": "buecher/schatzinsel/bilder/s2_05b_der-papagei.svg"
+ "bildLoesung": "buecher/schatzinsel/bilder/s2_05b_der-papagei.webp"
 }

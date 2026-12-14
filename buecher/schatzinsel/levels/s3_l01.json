@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Der Ankerplatz",
  "buch": "Die Schatzinsel (Übers. Heinrich Conrad)",
- "bild": "buecher/schatzinsel/bilder/s3_01_der-ankerplatz.svg",
+ "bild": "buecher/schatzinsel/bilder/s3_01_der-ankerplatz.webp",
  "szene": "Am Morgen lag die Hispaniola in völliger Windstille eine halbe Meile vor der flachen Ostküste. Graugrüne Wälder bedeckten die Insel, darüber ragten nackte Felsberge. Das Fernrohr war der höchste und sonderbarste, oben plötzlich scharf abgebrochen wie ein Sockel für ein Denkmal. Jim hasste die Insel vom ersten Blick an. Weil kein Wind wehte, mussten die Boote das Schiff drei oder vier Meilen weit um die Ecke der Insel schleppen, bis in den engen Sund hinter der Skelettinsel. Long John stand neben dem Steuermann und gab die Richtung an. Er kannte das Fahrwasser wie seine Handfläche.",
  "sternzeit": null,
  "schritte": [
@@ -99,5 +99,5 @@
   "titel": "Kalme",
   "text": "Völlige Windstille auf See. Ein Segelschiff kann sich dann nicht von der Stelle bewegen."
  },
- "bildLoesung": "buecher/schatzinsel/bilder/s3_01b_die-voegel.svg"
+ "bildLoesung": "buecher/schatzinsel/bilder/s3_01b_die-voegel.webp"
 }
