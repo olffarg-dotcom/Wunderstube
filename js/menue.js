@@ -197,7 +197,7 @@
         wahl('tempo', [[0.8, 'Langsam'], [0.95, 'Normal'], [1.15, 'Schnell']].map(([w, t]) => [String(w), t]), String(einst.vorleseTempo),
           v => Einst.setzen('vorleseTempo', +v)),
         $('button', { text: '🔊 Probe', onclick: () => { if (!Spiel.vorlesen.sprechen('Arronax stand am Achterdeck und blickte auf das Meer.')) Spiel.meldung('Sprachausgabe auf diesem Gerät nicht verfügbar'); } })),
-      sek('Offline spielen', offlineBereich(() => einstellungen(zurueck))),
+      sek('Speicherplatz', window.Speicher ? Speicher.bereich(() => einstellungen(zurueck)) : null),
       sek('App installieren', installBereich(() => einstellungen(zurueck))),
       sek('Spielstand', window.Sync ? Sync.bereich(() => einstellungen(zurueck)) : null),
       sek('Hilfe und Rückmeldung',
@@ -205,36 +205,6 @@
         $('button', { text: '↺ Einführung noch einmal zeigen', onclick: () => einfuehrung() }),
         $('button', { text: 'ⓘ Quellen, Datenschutz, Version', onclick: () => ueber(() => einstellungen(zurueck)) }))
     ));
-  }
-
-  // ---------- Alle Bilder offline laden ----------
-  // Der Service Worker speichert Bilder sonst erst beim ersten Ansehen. Hier werden alle Szenen- und Lösungsbilder vorab geladen.
-  const CACHE = 'wunderstube-v1';
-  function alleBilder() {
-    const s = new Set();
-    for (const l of Spiel.levels()) { if (l.bild) s.add(l.bild); if (l.bildLoesung) s.add(l.bildLoesung); }
-    // Kapiteldateien (Texte, Rätsel) gleich mitladen, damit auch noch nicht besuchte Kapitel offline gehen
-    const kap = new Set(Spiel.levels().map(l => Buecher.pfad(l.buchId, l.kapitel)));
-    return [...kap, ...[...s].filter(b => !/\.svg$/.test(b))];
-  }
-  function offlineBereich(neu) {
-    const p = t => $('p', { class: 'hinweis-klein', text: t });
-    if (!('caches' in window) || location.protocol === 'file:') return $('div', {}, p('Offline-Speicher gibt es nur in der installierten App bzw. über die Internetadresse.'));
-    const liste = alleBilder(), info = p(`Lädt alle ${liste.length} Bilder der Geschichte vorab (ca. ${Math.round(liste.length * 0.28)} MB), damit du auch ohne Internet weiterspielen kannst. Spiele und Texte sind schon offline verfügbar.`);
-    const status = p('');
-    const knopf = $('button', { class: 'haupt', text: '⤓ Alle Bilder laden', onclick: async () => {
-      knopf.disabled = true;
-      const c = await caches.open(CACHE); let n = 0, fehler = 0, bytes = 0;
-      for (const b of liste) {
-        try { if (!(await c.match(b))) { const r = await fetch(b); if (!r.ok) throw 0; bytes += +(r.headers.get('content-length') || 0); await c.put(b, r); } }
-        catch (e) { fehler++; }
-        n++; if (n % 5 === 0 || n === liste.length) status.textContent = `${n} von ${liste.length} geladen${fehler ? `, ${fehler} fehlgeschlagen` : ''}…`;
-      }
-      status.textContent = fehler ? `Fertig, aber ${fehler} Bilder fehlen (Internet prüfen und erneut tippen).` : `Fertig: alle ${liste.length} Bilder sind auf dem Gerät.`;
-      knopf.disabled = false; if (window.Klang && !fehler) Klang.ereignis('erfolg');
-    } });
-    caches.open(CACHE).then(async c => { let da = 0; for (const b of liste) if (await c.match(b)) da++; if (!status.textContent) status.textContent = `Schon auf dem Gerät: ${da} von ${liste.length}.`; }).catch(() => {});
-    return $('div', { class: 'sync' }, info, knopf, status);
   }
 
   // ---------- App installieren (Startbildschirm / Desktop) ----------

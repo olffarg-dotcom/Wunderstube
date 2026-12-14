@@ -1,0 +1,99 @@
+/* Einstellungen → Speicherplatz: je Buch sehen, wie viel Texte, Bilder und Hörbücher belegen; einzeln laden oder löschen.
+   Der Spielstand liegt getrennt (localStorage) und bleibt beim Löschen immer erhalten.
+   Kapitel 1 und die Buchübersicht bleiben auch nach „Buch entfernen“, damit das Spiel offline startet. */
+(function () {
+  'use strict';
+  const $ = (...a) => Spiel.hilfen.$(...a);
+  const NAMEN = { daten: 'Texte und Rätsel', bilder: 'Bilder', hoerbuch: 'Hörbuch (Spieltexte)', original: 'Original-Hörbuch' };
+  const mb = b => b < 100 * 1024 ? `${Math.max(1, Math.round(b / 1024))} KB` : `${(b / 1048576).toFixed(b < 10485760 ? 1 : 0).replace('.', ',')} MB`;
+  const behalten = url => /\/buecher\/[^/]+\/(?:buch\.js|kapitel\/k01\.js)$/.test(new URL(url).pathname);
+
+  async function groesse(name) {
+    if (!(await caches.has(name))) return { n: 0, bytes: 0 };
+    const c = await caches.open(name), keys = await c.keys(); let bytes = 0;
+    for (const k of keys) {
+      const r = await c.match(k); if (!r) continue;
+      const l = +(r.headers.get('content-length') || 0);
+      bytes += l || (await r.clone().blob()).size;
+    }
+    return { n: keys.length, bytes };
+  }
+  async function loeschen(name) {
+    if (!(await caches.has(name))) return;
+    if (!/-daten$/.test(name)) { await caches.delete(name); return; } // ganzer Topf weg: gibt den Platz am schnellsten frei
+    const c = await caches.open(name);
+    for (const k of await c.keys()) if (!behalten(k.url)) await c.delete(k);
+  }
+  // Alles, was ein Buch zum Offline-Spielen braucht: Kapiteldateien + Szenen- und Lösungsbilder
+  function dateienFuerUnterwegs(buch) {
+    const s = new Set();
+    for (const l of buch.levels) {
+      s.add(Buecher.pfad(buch.id, l.kapitel));
+      for (const b of [l.bild, l.bildLoesung]) if (b && !/\.svg$/.test(b)) s.add(b);
+    }
+    return [...s];
+  }
+  async function laden(buch, status) {
+    if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {});
+    const liste = dateienFuerUnterwegs(buch); let n = 0, fehler = 0;
+    for (const u of liste) {
+      try {
+        const c = await caches.open(SpeicherTeil.von(u).cache);
+        if (!(await c.match(u))) { const r = await fetch(u); if (!r.ok) throw 0; await c.put(u, r); }
+      } catch (e) { fehler++; }
+      n++; if (n % 5 === 0 || n === liste.length) status.textContent = `${n} von ${liste.length} geladen${fehler ? `, ${fehler} fehlgeschlagen` : ''}…`;
+    }
+    return fehler;
+  }
+  function frage(text, ja) {
+    const o = $('div', { class: 'overlay', role: 'dialog', 'aria-label': 'Bestätigen' },
+      $('div', { class: 'karton' }, $('p', { text }),
+        $('button', { class: 'haupt', text: 'Ja, löschen', onclick: () => { o.remove(); ja(); } }),
+        $('button', { text: 'Abbrechen', onclick: () => o.remove() })));
+    document.getElementById('spiel').append(o);
+  }
+
+  // neu(): Einstellungen neu zeichnen (nach Löschen/Laden)
+  function bereich(neu) {
+    const p = (t, k = 'hinweis-klein') => $('p', { class: k, text: t });
+    if (!('caches' in window) || location.protocol === 'file:') return $('div', {}, p('Den Speicherplatz verwaltet das Spiel nur in der installierten App bzw. über die Internetadresse.'));
+    const gesamt = p('Wird berechnet…'), kern = p('');
+    const box = $('div', { class: 'speicher' }, gesamt, p('Der Spielstand bleibt beim Löschen immer erhalten. Gelöschtes wird bei Bedarf neu geladen (dafür braucht es Internet).'));
+    (async () => {
+      if (navigator.storage && navigator.storage.estimate) {
+        const e = await navigator.storage.estimate();
+        const fest = navigator.storage.persisted ? await navigator.storage.persisted() : false;
+        gesamt.textContent = `Belegt: ${mb(e.usage || 0)}${e.quota ? ` · erlaubt bis ca. ${mb(Math.max(0, e.quota - e.usage))}` : ''}${fest ? ' · dauerhaft gesichert' : ''}`;
+      } else gesamt.textContent = '';
+      const k = await groesse(SpeicherTeil.KERN); kern.textContent = `Programm und Wunderstube-Spiele: ${mb(k.bytes)}`;
+    })().catch(() => { gesamt.textContent = ''; });
+    box.append(kern);
+    for (const buch of Buecher.alle()) {
+      const zeilen = $('div', { class: 'speicher-teile' }), status = p('');
+      const karte = $('div', { class: 'speicher-buch' }, $('h3', { text: buch.titel }), zeilen);
+      (async () => {
+        let summe = 0;
+        for (const teil of SpeicherTeil.TEILE) {
+          const name = SpeicherTeil.cacheName(buch.id, teil), g = await groesse(name);
+          summe += g.bytes;
+          if (!g.n && teil !== 'daten' && teil !== 'bilder') continue; // Hörbücher nur zeigen, wenn vorhanden
+          zeilen.append($('div', { class: 'speicher-zeile' },
+            $('span', { text: `${NAMEN[teil]}: ${g.n ? mb(g.bytes) : '–'}` }),
+            g.n && teil !== 'daten' ? $('button', { class: 'klein', text: 'Löschen', onclick: () => frage(`${NAMEN[teil]} von „${buch.titel}“ löschen?`, () => loeschen(name).then(neu)) }) : null));
+        }
+        zeilen.append($('div', { class: 'speicher-zeile summe' }, $('b', { text: `Zusammen: ${mb(summe)}` })));
+      })().catch(() => {});
+      const laden1 = $('button', { class: 'haupt', text: '⤓ Für unterwegs laden', onclick: async () => {
+        laden1.disabled = true; const f = await laden(buch, status);
+        status.textContent = f ? `Fertig, aber ${f} Dateien fehlen (Internet prüfen und erneut tippen).` : 'Fertig: Das Buch ist komplett auf dem Gerät.';
+        laden1.disabled = false; if (window.Klang && !f) Klang.ereignis('erfolg'); setTimeout(neu, 1500);
+      } });
+      const weg = $('button', { text: 'Buch vom Gerät entfernen', onclick: () => frage(`Bilder, Texte und Hörbücher von „${buch.titel}“ vom Gerät löschen? Kapitel 1 und dein Spielstand bleiben.`,
+        () => Promise.all(SpeicherTeil.TEILE.map(t => loeschen(SpeicherTeil.cacheName(buch.id, t)))).then(neu)) });
+      karte.append(p(`Komplett ca. ${mb(Object.values(buch.kapitelGroesse || {}).reduce((a, b) => a + b, 0) + dateienFuerUnterwegs(buch).filter(u => !/buecher\//.test(u)).length * 360 * 1024)} (geschätzt, ohne Hörbücher)`), laden1, weg, status);
+      box.append(karte);
+    }
+    return box;
+  }
+  window.Speicher = { bereich, groesse, loeschen, mb };
+})();
