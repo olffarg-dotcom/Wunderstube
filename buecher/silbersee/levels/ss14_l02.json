@@ -1,0 +1,85 @@
+{
+ "id": "ss14_l02",
+ "kapitel": 14,
+ "kapitelTitel": "Gefangen und befreit",
+ "level": 2,
+ "titel": "Salbei gegen die Witterung",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss14_02_salbei.svg",
+ "szene": "Dreihundert Krieger ritten zurück in den Hauptcanon, drei englische Meilen oberhalb des Lagers der Weißen. Fünfzig blieben bei den Pferden. Der große Wolf sorgte sich laut: Die Pferde der Weißen würden die Anschleichenden wittern und mit Schnauben verraten. Was ist dagegen zu tun?",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Salbei gegen die Witterung: Denke wie der große Wolf.",
+   "frage": "Wie täuscht man die Nasen der Pferde?",
+   "optionen": [
+    {
+     "text": "Hände und Kleider mit Salbei einreiben, der hier in Massen wächst.",
+     "richtig": true
+    },
+    {
+     "text": "Die Pferde der Weißen zuerst stehlen"
+    },
+    {
+     "text": "Sehr langsam gehen"
+    }
+   ],
+   "tipps": [
+    "† Was wächst hier überall?"
+   ],
+   "notiz": "»Der große Wolf wusste nur zu gut, dass die Pferde der Weißen einen anschleichenden Indianer leicht mit der Witterung nehmen.« – »Es war Salbei. Es gibt im fernen Westen Strecken, viele Quadratmeilen groß, welche ganz mit Salbei bedeckt sind.« – »Außerdem bemerkte der große Wolf, dass der geringe Luftzug, welchen es gab, von abwärts heraufkam, also den Utahs zu Gunsten. Diese hatten sich nicht mit Schießgewehren, sondern nur mit den Messern bewaffnet.«"
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Denke wie der große Wolf.",
+   "frage": "Der Luftzug kommt von unten herauf, vom Lager der Weißen her. Ist das gut für die Utahs?",
+   "optionen": [
+    {
+     "text": "Ja – er trägt ihren Geruch von den Pferden weg.",
+     "richtig": true
+    },
+    {
+     "text": "Nein"
+    },
+    {
+     "text": "Es spielt keine Rolle"
+    }
+   ],
+   "tipps": [
+    "† Der Wind weht vom Lager zu den Utahs, nicht umgekehrt."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Denke wie der große Wolf.",
+   "frage": "Welche Waffen nehmen sie mit?",
+   "optionen": [
+    {
+     "text": "Nur Messer – die Weißen sollen lebendig gefangen werden.",
+     "richtig": true
+    },
+    {
+     "text": "Gewehre"
+    },
+    {
+     "text": "Gar keine"
+    }
+   ],
+   "tipps": [
+    "† Schüsse würden die Gefangenen töten."
+   ]
+  }
+ ],
+ "aufloesung": "Lautlos wie Schlangen schlichen sechshundert Füße durch den Canon; kein Steinchen bewegte sich, kein Zweig knickte. Die beiden Wachen oberhalb und unterhalb des Lagers wurden überwältigt und geknebelt, dann gingen alle durch das Wasser auf die andere Seite. Erst dann wurden die Pferde unruhig, und es galt, schnell zu handeln.",
+ "belohnung": {
+  "ep": 110,
+  "perlen": 11,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Salbei",
+  "text": "Im Westen Nordamerikas wachsen riesige Flächen mit Beifuß-Sträuchern, englisch »sagebrush«, die May Salbei nennt. Sie duften stark und herb. Sachinfo†."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss14_02b_lautlos.svg"
+}

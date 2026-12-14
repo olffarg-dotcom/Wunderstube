@@ -1,0 +1,63 @@
+{
+ "id": "ss14_l03",
+ "kapitel": 14,
+ "kapitelTitel": "Gefangen und befreit",
+ "level": 3,
+ "titel": "Der Überfall",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss14_03_der-ueberfall.svg",
+ "szene": "In der Felsspalte saßen Droll und Frank auf Wache und plauderten flüsternd von der Heimat. Da hörten sie am Ausgang ein Geräusch. »Das müsse viele, viele Menschen sein. Das is ee Fußgeschtrampel von wenigstens zweehundert –« Dann erhob sich Geschrei, und das Kriegsgeheul der Indianer gellte durch den Canon.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "abfolge",
+   "aufgabe": "Der Überfall: Merke dir die Geräusche der Nacht, wie Droll und Frank sie hörten.",
+   "bewegungen": [
+    "👣 Fußgetrampel vieler Menschen",
+    "🗣 Stimmen der erwachenden Gefährten",
+    "📣 Das Kriegsgeheul",
+    "💥 Revolverschüsse",
+    "🙌 Der hundertstimmige Siegesruf"
+   ],
+   "runden": [
+    5
+   ],
+   "anzeigeMs": 1600,
+   "tipps": [
+    "† Erst die Schritte, dann das Erwachen, dann Geheul und Schüsse, zuletzt der Siegesruf."
+   ],
+   "notiz": "Droll: »Haste denn Schüsse gehört? Und wer is es denn, der geschosse hat? Etwa de Indianersch?« – Frank: »Nee, denn was ich hörte, das waren Revolverschüsse.« – »Also! De Indianersch habe ihre Gewehre gar nich gebraucht; es is also ihre Absicht gewest, de Bleichgesichter bei lebendigem Leibe gefange ze nehme.« – »Die Schüsse Firehands, Shatterhands und Winnetous knallten, aber nicht lange Zeit, dann ertönte der hundertstimmige Siegesruf.«"
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Entscheide wie die Westmänner.",
+   "frage": "Was folgert Droll aus den Schüssen?",
+   "optionen": [
+    {
+     "text": "Es waren nur Revolver – die Utahs schossen nicht, sie wollen die Weißen lebendig fangen.",
+     "richtig": true
+    },
+    {
+     "text": "Alle sind tot"
+    },
+    {
+     "text": "Die Weißen haben gesiegt"
+    }
+   ],
+   "tipps": [
+    "† Wer hat geschossen – und wer nicht?"
+   ]
+  }
+ ],
+ "aufloesung": "Die Schlafenden waren überwältigt, ehe sie richtig wach wurden. Nur Old Firehand, Old Shatterhand und Winnetou hatten sich mit dem Rücken an die Felswand gestellt und verteidigten sich, bis sie im Gedränge die Arme nicht mehr bewegen konnten. Mehr als zwanzig Utahs waren dabei verwundet worden oder ums Leben gekommen. Old Shatterhands Stutzen aber war verschwunden; die Utahs suchten mit Feuerbränden im Bach und in der Spalte und fanden ihn nicht. »Ein böser Geist hat das Zaubergewehr verfertigt«, sagte der große Wolf, »fort von hier!«",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 12,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Revolver",
+  "text": "Eine Handfeuerwaffe mit einer drehbaren Trommel für mehrere Patronen. Man hört sie am kurzen, trockenen Knall von einem Gewehr unterschieden. Sachinfo†."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss14_03b_fackeln-im-bach.svg"
+}

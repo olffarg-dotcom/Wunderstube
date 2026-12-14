@@ -1,0 +1,112 @@
+{
+ "id": "ss13_l07",
+ "kapitel": 13,
+ "kapitelTitel": "Edelmut Old Shatterhands",
+ "level": 7,
+ "titel": "Verkehrt im Sattel",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss13_07_verkehrt-im-sattel.svg",
+ "szene": "Hinter den Jägern ritten die gefangenen Utahs. Droll stieg im Reiten auf den Pferderücken und setzte sich verkehrt in den Sattel, den Revolver in der Hand: »Ich setze mich verkehrt, weil es uns sonst verkehrt gehen kann.« Frank tat es ihm nach. So ritten die beiden Rücken an Rücken mit der Welt und sahen sich immer freundlicher an. »Ihr seid die Tante Droll!« – »Und Ihr der Hobble-Frank!« Beide waren Sachsen. Und dann sprach Frank von seinem Vetter Pampel in Langenleube.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Verkehrt im Sattel: Lege Franks Verwandtschaftskette in die richtige Reihenfolge.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "Schluss"
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Franks Vater"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Dessen Pate"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Dessen selige Schwiegertochter, wieder verheiratet in Langenleube"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Ihr Stiefsohn"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Dessen Schwager – Vetter Pampel"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Dessen ältester Sohn Bastel"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Vom Vater über Pate, Schwiegertochter, Stiefsohn und Schwager bis zum Sohn."
+   ],
+   "notiz": "Frank: »Mein Vater hat eenen Paten gehabt, dessen selige Schwiegertochter sich in der Langenleube wieder verheiratet hat. Später schtarb sie, aber ihr Schtiefsohn hat eenen Schwager, und der is es, den ich meene.« – »Sein Familienname war Pampel. Ich nannte ihn nur immer Vetter Pampel.« – »Off den größten kann ich mich noch sehr gut besinnen. Er hieß Bastel.« – »Bastel, also Sebastian?« – »Ich gloobe, er hieß ooch noch Melchior dazu.« Droll in Kapitel 10: Sein richtiger Name ist Pampel."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Entscheide wie die Westmänner.",
+   "frage": "Wer ist Bastel?",
+   "optionen": [
+    {
+     "text": "Sebastian Melchior Pampel – die Tante Droll selbst",
+     "richtig": true
+    },
+    {
+     "text": "Franks Bruder"
+    },
+    {
+     "text": "Ein Utah"
+    }
+   ],
+   "tipps": [
+    "† Wie heißt Droll mit richtigem Namen?"
+   ]
+  }
+ ],
+ "aufloesung": "»So sehe Se mal mich an! Weil ich es bin, der draus geworde is.« – »Vetter, also hier, hier mitten in der Wildnis finden wir uns als schtammverwandte Menschen und Cousängs!« Die Umarmung war, da beide verkehrt auf ihren Pferden saßen, ziemlich schwierig. Die Utahs wussten nicht, was sie davon halten sollten. Hand in Hand ritten die Vettern weiter und sprachen von der Kirmse in Altenburg, bis der Spalt sich zu einem breiten Canon öffnete.",
+ "belohnung": {
+  "ep": 160,
+  "perlen": 16,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Kirmse",
+  "text": "Sächsisch für Kirmes, das Fest zur Kirchweih. Frank: »Da wird gleich vierzehn Tage lang Kuchen gebacken. Und wenn so eene Kirmse alle is, da geht sie off dem nächsten Dorfe wieder an.«"
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss13_07b_cousaengs.svg"
+}

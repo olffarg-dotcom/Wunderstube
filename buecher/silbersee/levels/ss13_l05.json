@@ -1,0 +1,132 @@
+{
+ "id": "ss13_l05",
+ "kapitel": 13,
+ "kapitelTitel": "Edelmut Old Shatterhands",
+ "level": 5,
+ "titel": "Hinab wie mit dem Schlitten",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss13_05_hinab-wie-mit-dem-schlitten.svg",
+ "szene": "Durch Urwald und Buschprairie ging es über die Elk Mountains. Am Waldrand hielt Winnetou und zeigte nur nach vorn. Drei schwarze, glatte Felsenebenen senkten sich steil wie riesige Schiefertafeln gegeneinander. Ganz unten verschwand ein Wasser in einem Spalt, schmal wie ein Lineal: der Nachtcanon. Winzig klein ritten die Utahs gerade hinein. Droll: »Da solle wir 'nunter? Das kann doch nur een Schieferdecker fertig bringe! Das is ja de reene Lebensgefährlichkeet, wenn's nötig is!«",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Hinab wie mit dem Schlitten: Führe die Pferde im Zickzack über die glatte Felsplatte hinab zum Spalt. Gerade hinunter rutscht man ab.",
+   "breite": 6,
+   "hoehe": 9,
+   "wegpunkte": [
+    {
+     "x": 0,
+     "y": 0,
+     "name": "Oben am Rand"
+    },
+    {
+     "x": 5,
+     "y": 2,
+     "name": "Kehre"
+    },
+    {
+     "x": 0,
+     "y": 4,
+     "name": "Kehre"
+    },
+    {
+     "x": 5,
+     "y": 6,
+     "name": "Kehre"
+    },
+    {
+     "x": 2,
+     "y": 8,
+     "name": "Der Spalt"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 1,
+     "y": 1,
+     "kurz": "G",
+     "name": "Glatt – gerade abwärts rutscht man"
+    },
+    {
+     "x": 2,
+     "y": 1,
+     "kurz": "G",
+     "name": "Glatt – gerade abwärts rutscht man"
+    },
+    {
+     "x": 3,
+     "y": 1,
+     "kurz": "G",
+     "name": "Glatt – gerade abwärts rutscht man"
+    },
+    {
+     "x": 2,
+     "y": 3,
+     "kurz": "G",
+     "name": "Glatt – gerade abwärts rutscht man"
+    },
+    {
+     "x": 3,
+     "y": 3,
+     "kurz": "G",
+     "name": "Glatt – gerade abwärts rutscht man"
+    },
+    {
+     "x": 4,
+     "y": 3,
+     "kurz": "G",
+     "name": "Glatt – gerade abwärts rutscht man"
+    },
+    {
+     "x": 1,
+     "y": 5,
+     "kurz": "G",
+     "name": "Glatt – gerade abwärts rutscht man"
+    },
+    {
+     "x": 2,
+     "y": 5,
+     "kurz": "G",
+     "name": "Glatt – gerade abwärts rutscht man"
+    },
+    {
+     "x": 3,
+     "y": 5,
+     "kurz": "G",
+     "name": "Glatt – gerade abwärts rutscht man"
+    },
+    {
+     "x": 4,
+     "y": 7,
+     "kurz": "G",
+     "name": "Glatt – gerade abwärts rutscht man"
+    },
+    {
+     "x": 3,
+     "y": 7,
+     "kurz": "G",
+     "name": "Glatt – gerade abwärts rutscht man"
+    }
+   ],
+   "zuglimitPuffer": 3,
+   "rasterHinweis": "† Felsplatte frei gezeichnet",
+   "tipps": [
+    "† Immer herüber und hinüber, wie ein Schlitten ohne Hemmschuh."
+   ],
+   "minZuege": 26,
+   "notiz": "»Von rechts, von links und von da, wo die Reiter hielten, senkten sich drei schwarze, schiefe Felsenebenen wie riesige, unten zusammenstoßende Schiefertafeln gegeneinander. Die Neigung derselben war so stark und ihre Fläche so glatt, dass man unmöglich im Sattel bleiben konnte.« Old Firehand: »Da man kein Schleifzeug und keinen Hemmschuh hat, kann man nur dadurch hemmen, dass man im Zickzack abwärts fährt. So auch wir jetzt, immer herüber und hinüber.«"
+  }
+ ],
+ "aufloesung": "Der Abstieg dauerte weit über eine halbe Stunde, aber alle kamen heil hinab. Ein Glück, dass die Utahs nichts ahnten: Aus dem Spalt hätten sie die langsamen Verfolger leicht aufhalten können. Unten war der Canon so schmal, dass neben dem Wasser nur zwei Reiter Platz fanden. Winnetou ging zu Fuß in weichen Mokassins voraus. Niemand sprach.",
+ "belohnung": {
+  "ep": 140,
+  "perlen": 14,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Nachtcanon",
+  "text": "»Er trägt diesen Namen, weil er so tief und schmal ist, dass das Licht der Sonne nicht hinabzudringen vermag und es in seiner Tiefe selbst am hellen Tage fast Nacht ist.« (Old Firehand)"
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss13_05b_im-zickzack.svg"
+}

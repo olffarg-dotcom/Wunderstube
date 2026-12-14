@@ -1,0 +1,88 @@
+{
+ "id": "ss13_l03",
+ "kapitel": 13,
+ "kapitelTitel": "Edelmut Old Shatterhands",
+ "level": 3,
+ "titel": "Auf Wiedersehen im Nachtcanon",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss13_03_auf-wiedersehen.svg",
+ "szene": "Winnetou und Old Firehand standen oben am hohen Ufer, die vier Reiter kamen unten am Wasser. »Uff! Meine weißen Brüder mögen hier halten bleiben.« – »Winnetou! Old Firehand!« Zum Begrüßen war keine Zeit. Winnetou fragte: »Mein weißer Bruder kennt die tiefe Schlucht, welche von den Bleichgesichtern Night-Canon genannt wird?«",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Auf Wiedersehen im Nachtcanon: Lege zu jedem Platz oder jeder Frage die richtige Karte.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "Jenseits des runden Platzes, wo kaum zwei Reiter Platz haben"
+    },
+    {
+     "id": "g2",
+     "label": "Auf dem runden Platz zwischen Felswänden, die niemand ersteigen kann"
+    },
+    {
+     "id": "g3",
+     "label": "Schnell hinter den Utahs"
+    },
+    {
+     "id": "g4",
+     "label": "Wie weit ist es?"
+    },
+    {
+     "id": "g5",
+     "label": "Was bleibt den Utahs dort?"
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Old Shatterhand und seine Gefährten"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Die Utahs"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Winnetou, Old Firehand und ihre Leute"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Fünf Stunden"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Sich ergeben"
+    },
+    {
+     "id": "s1",
+     "platz": null,
+     "text": "Die Frauen der Utahs†"
+    }
+   ],
+   "minZuege": 5,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Vorn die Fliehenden, in der Mitte die Utahs, dahinter Winnetou."
+   ],
+   "notiz": "Winnetou: »Sie erweitert sich in ihrer Mitte zu einem runden Platz, dessen Wände, die niemand zu ersteigen vermag, bis zum Himmel zu reichen scheinen. Ist er durch diese runde Stelle gekommen, so mag er sich jenseits derselben festsetzen. Die Schlucht ist da so schmal, dass kaum zwei Reiter einander ausweichen können. Wenn sie dort angekommen sind, so können sie weder vorwärts noch rückwärts, denn wir werden schnell hinter ihnen sein.« – »Sie ist von hier aus in fünf Stunden zu erreichen.«"
+  }
+ ],
+ "aufloesung": "Old Shatterhand fragte, warum so viele zum Silbersee ritten. Old Firehand: Oben liege eine reiche Silbermine ohne Wasser; der Ingenieur solle prüfen, ob man das Wasser des Silbersees hinleiten könne. Über Old Shatterhands Gesicht flog ein Lächeln: »Auf dem Grunde desselben liegen Reichtümer, gegen welche deine Silberader die reinste Armut ist.« – »Meinst du den Schatz im Silbersee?« Mehr war nicht zu sagen, denn fünf Utahs ritten aus dem Lager. »Also vorwärts! Auf Wiedersehen im Nachtcanon!«",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 12,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Canon",
+  "text": "Spanisch cañón, eine tiefe, enge Schlucht mit steilen Felswänden, oft von einem Fluss gegraben. May schreibt »Canon«, heute meist »Canyon«."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss13_03b_der-plan.svg"
+}

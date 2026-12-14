@@ -1,0 +1,85 @@
+{
+ "id": "ss14_l07",
+ "kapitel": 14,
+ "kapitelTitel": "Gefangen und befreit",
+ "level": 7,
+ "titel": "Zu den Gefangenen",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss14_07_zu-den-gefangenen.svg",
+ "szene": "Klagende Gesänge tönten durch den Wald: die Totenklage um den alten Häuptling. »Das is uns von Wichtigkeet«, flüsterte Frank, »denn bei diesem Jammern wird es den Kerls schwer sein, uns zu hören.« Droll kroch voran, Frank mit zwei Gewehren hinterher, bis hinter die Wachen. Das Feuer der Gefangenen brannte nur noch niedrig.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Zu den Gefangenen: Entscheide wie Droll und Frank.",
+   "frage": "Wann kriechen sie hinein?",
+   "optionen": [
+    {
+     "text": "Wenn die Flamme fast erlischt und der Wächter neues Holz auflegt, das noch nicht brennt.",
+     "richtig": true
+    },
+    {
+     "text": "Wenn das Feuer hell auflodert"
+    },
+    {
+     "text": "Sofort"
+    }
+   ],
+   "tipps": [
+    "† Im Dunkeln sieht man sie nicht."
+   ],
+   "notiz": "Old Shatterhand: »Nach den Waffen und dann zu den Pferden laufen, das müsste so schnell geschehen, dass ein heilloser Wirrwarr entstehen würde. Die Utahs wären über uns, ehe wir an die Pferde kommen könnten. Nein, wir müssen uns sofort hinter unsere Schilder verstecken.« – »Schilder? Ich bin keen Ritter Kunibold von Eulenschnabel!« – »Die Häuptlinge.« – »Ausgelöscht muss es werden, sonst treffen uns die Kugeln der Wächter.« Droll: Frank soll sich »so steif bei ihm liegen, als ob du ooch gefesselt wärscht«."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Entscheide wie Frank.",
+   "frage": "Was tut Frank bei Old Shatterhand?",
+   "optionen": [
+    {
+     "text": "Er legt sich steif daneben, als wäre er auch gefesselt, und schiebt ihm den Henrystutzen hin.",
+     "richtig": true
+    },
+    {
+     "text": "Er zerschneidet laut alle Riemen"
+    },
+    {
+     "text": "Er ruft: »Hier bin ich!«"
+    }
+   ],
+   "tipps": [
+    "† Er darf nicht auffallen."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Entscheide wie Old Shatterhand.",
+   "frage": "Die Fesseln sind los. Was dann?",
+   "optionen": [
+    {
+     "text": "Sich hinter „Schilder“ stellen: die Häuptlinge ergreifen.",
+     "richtig": true
+    },
+    {
+     "text": "Zu den Waffen und Pferden rennen und fliehen"
+    },
+    {
+     "text": "Sich verstecken"
+    }
+   ],
+   "tipps": [
+    "† Bei einer Flucht wären die Utahs über ihnen."
+   ]
+  }
+ ],
+ "aufloesung": "»Frank, du? Wo ist Droll?« Old Shatterhand war gar nicht überrascht: Als die Utahs ohne die beiden und ohne seinen Stutzen aus der Spalte kamen, wusste er alles. Seine rechte Hand hatte er schon selbst losgemacht, in der Tasche hatte er ein Federmesser. Die Messer gingen von Hand zu Hand. Dann sprang er auf, schlug den Mann am Feuer nieder und erstickte die Flamme. Im Dunkeln stürmten alle zum Feuer der Häuptlinge, und ehe diese begriffen, was geschah, lagen sie gebunden am Boden.",
+ "belohnung": {
+  "ep": 160,
+  "perlen": 16,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Geisel",
+  "text": "Ein Mensch, den man festhält, damit die andere Seite ein Versprechen einhält. Wird es gehalten, kommt die Geisel frei."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss14_07b_die-schilder.svg"
+}
