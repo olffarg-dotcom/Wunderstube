@@ -1,0 +1,91 @@
+{
+ "id": "ss02_l06",
+ "kapitel": 2,
+ "kapitelTitel": "Die Tramps",
+ "level": 6,
+ "titel": "Das Totem",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss02_06_das-totem.svg",
+ "szene": "Gegen Abend kam Butler mit Frau und Tochter zu den beiden Bären. »Jetzt werden sie uns Geld geben«, sagte der Vater leise in seiner Sprache, und sein Gesicht wurde finster. Denn Geld als Dank ist für einen Indianer eine Beleidigung. Doch Butler hatte vorher Old Firehand um Rat gefragt.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "ueberzeugen",
+   "aufgabe": "Butler will dem kleinen Bären danken. Berate ihn wie Old Firehand.",
+   "gegenueber": "Butler",
+   "anzeige": "Haltung†",
+   "stufen": [
+    "ablehnend†",
+    "zögernd†",
+    "überzeugt†"
+   ],
+   "reaktion": "† Er hört zu.",
+   "runden": [
+    {
+     "einwand": "Ich biete ihm Geld an.",
+     "karten": [
+      {
+       "text": "Nein, das wäre eine Beleidigung.",
+       "richtig": true
+      },
+      {
+       "text": "† Ja, recht viel Geld."
+      },
+      {
+       "text": "† Gebt ihm Schnaps."
+      }
+     ],
+     "antwort": "Was ehrt den Jungen dann?"
+    },
+    {
+     "einwand": "Was ehrt den Jungen dann?",
+     "karten": [
+      {
+       "text": "Waffen, denn nur Männer erhalten Waffen.",
+       "richtig": true
+      },
+      {
+       "text": "† Ein Spielzeug."
+      },
+      {
+       "text": "† Gar nichts, er ist ein Indianer."
+      }
+     ],
+     "antwort": "Und meine Tochter?"
+    },
+    {
+     "einwand": "Und was schenkt meine Tochter?",
+     "karten": [
+      {
+       "text": "Ein persönliches Andenken.",
+       "richtig": true
+      },
+      {
+       "text": "† Geld aus ihrer Börse."
+      },
+      {
+       "text": "† Nichts, das tut ein Mädchen nicht."
+      }
+     ],
+     "antwort": "Butler ist einverstanden."
+    }
+   ],
+   "tipps": [
+    "† Geld beleidigt, Waffen ehren den Mann, ein Andenken kommt von Herzen."
+   ],
+   "festeHaltung": "Old Firehand: freundlich",
+   "notiz": "Old Firehand: »Nicht jeder Indianer darf ein Totem führen, sondern nur berühmte Häuptlinge haben es.« Manche Totems sind wie ein Siegel oder eine Unterschrift. Die wichtigste Art aber ist eine Empfehlung für den, der es erhalten hat. »Älterer Bruder« ist noch ehrenvoller als bloß »Bruder«. »Wickelt das Totem gut ein, damit die rote Farbe der Zeichen sich erhält. An diesem kleinen Lederstückchen kann das Leben vieler Menschen hängen.« Die Bären sagten danach nur: »Tua enokh – gute Leute!«"
+  }
+ ],
+ "aufloesung": "Das Mädchen nahm die Hand des kleinen Bären. »Du bist ein guter und mutiger Junge.« Sie zog einen dünnen Goldring vom Finger und steckte ihn an seinen kleinen Finger. Er gab ihr dafür ein kleines, weiß gegerbtes Lederstück mit eingepressten Zeichen. »Es ist das Totem von Nintropan-homosch. Wenn du in Gefahr kommst und es vorzeigst, ist die Gefahr gleich zu Ende.« Butler schenkte ihm zwei Revolver mit Perlmuttgriffen. Der Junge richtete sich auf: »Ich nehme sie an und brauche sie nur, um gute Menschen zu verteidigen.« Später las Old Firehand das Totem: »Sein Schatten ist mein Schatten, und sein Blut ist mein Blut; er ist mein älterer Bruder.«",
+ "belohnung": {
+  "ep": 150,
+  "perlen": 15,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Totem",
+  "text": "Im Buch ein Zeichen, das ein berühmter Häuptling führt, als Siegel oder als Empfehlung. Das Wort stammt aus einer Sprache der Ojibwe; bei vielen Völkern bedeutet es eigentlich ein Schutz- oder Familienzeichen. Sachinfo†."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss02_06b_das-lederstueck.svg"
+}

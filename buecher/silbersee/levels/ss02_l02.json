@@ -1,0 +1,135 @@
+{
+ "id": "ss02_l02",
+ "kapitel": 2,
+ "kapitelTitel": "Die Tramps",
+ "level": 2,
+ "titel": "Ein Rock aus Flicken",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss02_02_ein-rock-aus-flicken.svg",
+ "szene": "Nun stand Tante Droll auf dem Deck, und alle mussten sich Mühe geben, nicht zu lachen. Die Kopfbedeckung war weder Hut noch Mütze noch Haube, und doch alles zugleich. Der Rock war lang und weit und bestand aus lauter ledernen Flicken. Daneben stand der Junge vom Floß, vielleicht sechzehn Jahre alt, blond und kräftig, ganz in Leder gekleidet. Er schaute ernst, ja trotzig drein.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Tante Drolls Kleidung und der Junge: Lege jede Karte auf ihre Tafel.",
+   "tafeln": [
+    {
+     "id": "kopf",
+     "name": "Kopfbedeckung"
+    },
+    {
+     "id": "rock",
+     "name": "Rock"
+    },
+    {
+     "id": "aermel",
+     "name": "Ärmel"
+    },
+    {
+     "id": "junge",
+     "name": "Der Junge"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Fünf verschieden geformte Lederstücke",
+     "passt": [
+      {
+       "tafel": "kopf",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Oben wie ein umgestülpter Napf, dazu Schirm und zwei Ohrenklappen",
+     "passt": [
+      {
+       "tafel": "kopf",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Lauter lederne Flicken, verschieden alt",
+     "passt": [
+      {
+       "tafel": "rock",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Riemen statt Knöpfe",
+     "passt": [
+      {
+       "tafel": "rock",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Hinten aufgeschnitten und um die Beine gebunden wie eine Pumphose",
+     "passt": [
+      {
+       "tafel": "rock",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Vorn zugenäht, die Hände kommen aus zwei Löchern",
+     "passt": [
+      {
+       "tafel": "aermel",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Hängen herab wie zwei Ledertaschen",
+     "passt": [
+      {
+       "tafel": "aermel",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Blond und starkknochig",
+     "passt": [
+      {
+       "tafel": "junge",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Hut, Jagdhemd, Hose, Strümpfe und Schuhe aus Leder",
+     "passt": [
+      {
+       "tafel": "junge",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 9,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Von oben nach unten: Kopf, Rock, Ärmel – und zuletzt der Junge daneben."
+   ],
+   "notiz": "Solche Erscheinungen waren im Westen nicht selten. Wer jahrelang in der Wildnis lebte, ersetzte seine zerrissenen Kleider mit dem, was er dort fand. Drolls Gewehr war doppelläufig und sehr alt. Ob er noch mehr Waffen hatte, konnte man nicht sehen, denn der Rock umschloss ihn wie ein zugebundener Sack. In den Ärmeln, die er vorn zugenäht hatte, konnte er allerlei unterbringen."
+  }
+ ],
+ "aufloesung": "»Welcome, alter Tom!«, rief Droll mit seiner hohen Fistelstimme und schüttelte ihm herzlich die Hand. Dann fragte er den Kapitän nach dem Fahrpreis. »Tante Droll fährt stets auf dem ersten Platz, also Kajüte. Nehmt Ihr Nuggets?« Borgen wollte er keine Minute lang. Als der Kapitän aus der Office zurückkam, staunte er: »Die Nuggets hättet ihr sehen sollen! Er fuhr mit der Hand in seinen Ärmel und hatte sie dann voller Goldkörner, erbsengroß, haselnussgroß und noch größer. Ich wette, er ist viel reicher, als er aussieht.«",
+ "belohnung": {
+  "ep": 110,
+  "perlen": 11,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Bonanza",
+  "text": "Spanisch für Glück oder Wohlstand. Im Westen hieß so eine besonders reiche Gold- oder Silberader. Der Kapitän vermutete, Droll habe eine gefunden."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss02_02b_nuggets.svg"
+}

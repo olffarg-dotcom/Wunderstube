@@ -1,0 +1,91 @@
+{
+ "id": "ss01_l04",
+ "kapitel": 1,
+ "kapitelTitel": "Der schwarze Panther",
+ "level": 4,
+ "titel": "Old Firehand",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss01_04_old-firehand.svg",
+ "szene": "Der Cornel wollte seine Wette noch gewinnen. Mit vollem Glas stellte er sich breitbeinig vor den riesigen Herrn. Der war noch größer als Großer, braun gebrannt, mit blauen Augen und glatt rasiertem Gesicht, vielleicht vierzig Jahre alt. Waffen sah man an ihm nicht. Er warf dem Cornel nur einen erstaunten Blick zu und wandte sich ab. »Seid Ihr taub?«, rief der Cornel. »Nehmt Euch ein Beispiel an dem Indianer!« Da schlug der Riese zu. Es kam zu einem kurzen Kampf, und am Ende war die rechte Hand des Cornel verletzt. Seine Leute zogen die Messer. Der Riese rief: »So kommt heran, wenn ihr es wagt, mit Old Firehand anzubinden!« Bei diesem Namen wichen alle zurück.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "ueberzeugen",
+   "aufgabe": "Der Kapitän fragt, wie er die Bande strafen soll. Rate ihm wie Old Firehand.",
+   "gegenueber": "Der Kapitän",
+   "anzeige": "Haltung†",
+   "stufen": [
+    "ablehnend†",
+    "zögernd†",
+    "überzeugt†"
+   ],
+   "reaktion": "† Er hört zu.",
+   "runden": [
+    {
+     "einwand": "Soll ich sie in Ketten legen und abliefern?",
+     "karten": [
+      {
+       "text": "Nein.",
+       "richtig": true
+      },
+      {
+       "text": "† Ja, sofort!"
+      },
+      {
+       "text": "† Werft sie über Bord!"
+      }
+     ],
+     "antwort": "Dann setze ich sie ans Ufer."
+    },
+    {
+     "einwand": "Dann setze ich sie ans Ufer?",
+     "karten": [
+      {
+       "text": "Auch nicht.",
+       "richtig": true
+      },
+      {
+       "text": "† Ja, mitten in der Wildnis."
+      },
+      {
+       "text": "† Nur den Cornel."
+      }
+     ],
+     "antwort": "Aber Strafe muss doch sein!"
+    },
+    {
+     "einwand": "Aber Strafe muss doch sein!",
+     "karten": [
+      {
+       "text": "Verzichtet darauf. Ihr fahrt noch lange auf dem Arkansas, und die Bande könnte sich heimlich rächen.",
+       "richtig": true
+      },
+      {
+       "text": "† Ja, prügelt sie durch!"
+      },
+      {
+       "text": "† Gebt ihnen Waffen und lasst sie kämpfen."
+      }
+     ],
+     "antwort": "Der Kapitän gibt nach."
+    }
+   ],
+   "tipps": [
+    "† Old Firehand denkt an später: Wer heimlich Rache nimmt, ist gefährlicher als ein offener Feind."
+   ],
+   "festeHaltung": "Old Firehand: bedacht",
+   "notiz": "Old Firehand sagte zum Kapitän: »Ich habe Euch meinen wirklichen Namen gesagt. Old Firehand aber nennen mich die Westmänner.« Der Kapitän: »Ich denke, noch lange Jahre auf dem alten Arkansas auf und ab zu schwimmen.« Old Firehand: »Sie sind imstande, sich irgendwo am Ufer festzusetzen und Euch einen Streich zu spielen, der Euch nicht nur das Schiff, sondern auch das Leben kosten kann.«"
+  }
+ ],
+ "aufloesung": "»Hütet Euch, jetzt die Rache dieser Menschen zu wecken«, sagte Old Firehand. »Sie würden alles heimlich tun und es so einrichten, dass ihnen niemand etwas anhaben kann.« Der Kapitän gab nach. Der Cornel saß mit seinen Leuten vorn auf dem Deck, sie verbanden seine Hand und warfen dem Jäger finstere Blicke zu. Da trat Großer heran. »Erlaubt mir, Euch einmal die Hand zu drücken, Sir! An diese Stunde werde ich all mein Lebtag denken.«",
+ "belohnung": {
+  "ep": 130,
+  "perlen": 13,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Westmann",
+  "text": "So nannte man Jäger, Fallensteller und Kundschafter, die lange in der Wildnis des amerikanischen Westens lebten. Viele trugen dort einen Beinamen, den »Kriegsnamen«."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss01_04b_der-handschlag.svg"
+}

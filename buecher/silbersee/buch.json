@@ -1,0 +1,11 @@
+{
+  "id": "silbersee",
+  "titel": "Der Schatz im Silbersee",
+  "untertitel": "nach Karl May",
+  "autor": "Karl May",
+  "gratisKapitel": [1],
+  "levelQuelle": "buecher/silbersee/levels",
+  "bilderOrdner": "buecher/silbersee/bilder",
+  "weltkarte": false,
+  "raenge": [[0, "Greenhorn", "🐎"], [2000, "Fährtenleser", "👣"], [5000, "Westmann", "🪶"], [9000, "Held vom Silbersee", "♛"]]
+}

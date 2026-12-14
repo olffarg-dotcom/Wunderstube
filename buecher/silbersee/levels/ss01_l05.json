@@ -1,0 +1,148 @@
+{
+ "id": "ss01_l05",
+ "kapitel": 1,
+ "kapitelTitel": "Der schwarze Panther",
+ "level": 5,
+ "titel": "Großer Bär und kleiner Bär",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss01_05_der-reim.svg",
+ "szene": "Großer konnte sich etwas nicht zusammenreimen. »Der Indianer hat sich wie ein Feigling betragen«, sagte er. »Und doch ist er nicht im Mindesten erschrocken, als der Panther brüllte.« Old Firehand lächelte. »Den Reim will ich Euch machen. Gesehen habe ich ihn noch nie, desto mehr aber von ihm gehört.« Und dann stellte sich heraus, dass an Bord mehr berühmte Leute waren, als der Cornel ahnte.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Lege jeden Namen zu der Person, die ihn trägt.",
+   "tafeln": [
+    {
+     "id": "vater",
+     "name": "Der Vater"
+    },
+    {
+     "id": "sohn",
+     "name": "Der Sohn"
+    },
+    {
+     "id": "bart",
+     "name": "Der Bärtige"
+    },
+    {
+     "id": "riese",
+     "name": "Der Riese"
+    },
+    {
+     "id": "cornel",
+     "name": "Der Cornel"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Nintropan-hauey",
+     "passt": [
+      {
+       "tafel": "vater",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Großer Bär",
+     "passt": [
+      {
+       "tafel": "vater",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Nintropan-homosch",
+     "passt": [
+      {
+       "tafel": "sohn",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Kleiner Bär",
+     "passt": [
+      {
+       "tafel": "sohn",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Thomas Großer",
+     "passt": [
+      {
+       "tafel": "bart",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Der schwarze Tom, ein Rafter",
+     "passt": [
+      {
+       "tafel": "bart",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Winter",
+     "passt": [
+      {
+       "tafel": "riese",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Old Firehand",
+     "passt": [
+      {
+       "tafel": "riese",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Brinkley",
+     "passt": [
+      {
+       "tafel": "cornel",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Der rote Brinkley",
+     "passt": [
+      {
+       "tafel": "cornel",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 10,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Jeder hat zwei Namen: einen echten und einen, unter dem man ihn kennt."
+   ],
+   "notiz": "Tom: »Ich heiße Thomas Großer. Den Familiennamen lässt man hier weg; aus dem Thomas macht man einen Tom, und weil ich einen so gewaltigen und schwarzen Bart trage, nennt man mich den schwarzen Tom.« Old Firehand: »Mein eigentlicher Name ist Winter.« Über den Cornel sagte Tom: »Seht seinen Bart und sein rotes Haar und hört dazu, dass sein Name Brinkley ist.« Old Firehand: »So ist er der rote Brinkley, der hundert Schandtaten begangen hat, ohne dass man ihm eine einzige beweisen kann?«"
+  }
+ ],
+ "aufloesung": "»Sein Name ist Nintropan-hauey, und sein Sohn heißt Nintropan-homosch«, sagte Old Firehand. »Das bedeutet der große Bär und der kleine Bär.« Seit dem Schlag ins Gesicht würden die beiden nicht mehr von der Fährte des Cornel lassen. Dann staunte er selbst: »Ihr seid der schwarze Tom, der berühmte Rafter?« – »Nicht so laut«, bat Tom. »Der Cornel soll meinen Namen nicht hören.« Auch Old Firehand war ein Deutscher, sein eigentlicher Name war Winter. »Ihr seid der Mann, der für mich passt«, sagte er. Tom nahm sich einen Kajütenplatz, damit sie beisammen waren.",
+ "belohnung": {
+  "ep": 140,
+  "perlen": 14,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Rafter",
+  "text": "Ein Flößer und Holzfäller. Rafters schlugen Holz in den Wäldern und flößten es die Flüsse hinab. Tom kam gerade aus Vicksburg, wo er die Rechnungen seiner Leute zu Geld gemacht hatte."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss01_05b_grosser-und-kleiner-baer.svg"
+}

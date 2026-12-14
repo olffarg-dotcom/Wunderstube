@@ -1,0 +1,48 @@
+{
+ "id": "ss01_l06",
+ "kapitel": 1,
+ "kapitelTitel": "Der schwarze Panther",
+ "level": 6,
+ "titel": "Der Sprung über die Reling",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss01_06_der-sprung.svg",
+ "szene": "Boyler hatte aus Kisten Sitzreihen gebaut. Die Vorderwand des Kastens wurde entfernt, und da lag der Panther im eisernen Käfig, gewiss einen Meter hoch. Der Bändiger wollte zu ihm hineingehen, für hundert Dollar und mehr. Old Firehand warnte den Kapitän, doch der lachte und bot Wetten an. Der Bändiger öffnete die Gittertür und bückte sich hinein. Da sprang der Panther. Der Mann war auf der Stelle tot, und das Tier kam aus dem Käfig. Alles rannte schreiend davon.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "abfolge",
+   "aufgabe": "Was in den nächsten Sekunden geschah: Merke dir die Reihenfolge.",
+   "bewegungen": [
+    "Tom greift nach den Flinten der Indianer",
+    "Seine Schüsse gehen fehl",
+    "Der Panther springt auf eine Dame an der Treppe zu",
+    "Old Firehand hebt sie zum Kapitän hinauf",
+    "Der Panther wendet sich nach einem Mädchen in hellem Kleid",
+    "Der kleine Bär packt das Mädchen am Gürtel",
+    "Er springt mit ihr über die Reling",
+    "Der Panther fliegt hinterher in den Fluss"
+   ],
+   "runden": [
+    3,
+    6,
+    8
+   ],
+   "anzeigeMs": 1600,
+   "tipps": [
+    "† Erst Tom, dann Old Firehand, zuletzt der kleine Bär."
+   ],
+   "notiz": "Das Mädchen war etwa dreizehn Jahre alt und trug ein helles, weithin leuchtendes Kleid, das dem Panther in die Augen fiel. Es war die Tochter der Dame, die Old Firehand gerettet hatte. Der kleine Bär stand mit seinem Vater etwa zehn Schritte entfernt. Er rief in der Sprache der Tonkawa: »Tiakaitat; schai schoyana – bleib stehen; ich werde schwimmen!« Dann ließ er die Decke fallen, packte das Mädchen am Gürtel und sprang seitwärts von der Reling, damit er nicht neben dem Tier ins Wasser kam."
+  }
+ ],
+ "aufloesung": "»Stopp, stopp!«, rief der Kapitän in den Maschinenraum hinab. Der Dampfer hielt. Alle sahen über die Reling. Der Panther schwamm im Wasser und suchte seine Beute, aber der Junge und das Mädchen waren nicht zu sehen. »Sie sind ertrunken!«, jammerte der Vater des Mädchens. Da rief der große Bär von der anderen Seite herüber: »Nintropan-homosch war klug. Er ist unter dem Schiff hindurchgeschwommen, damit der Panther ihn nicht sieht. Hier unten ist er!« Taue wurden hinabgelassen. Das Mädchen wurde heraufgezogen, und der Junge kletterte flink hinterher. Vor dem Cornel blieb er stehen: »Nun, fürchtet sich ein Tonkawa vor einer kleinen Katze? Der Cornel ist mit all seinen zwanzig Helden davongelaufen. Er wird bald mehr von den Tonkawa hören!«",
+ "belohnung": {
+  "ep": 150,
+  "perlen": 15,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Tonkawa",
+  "text": "Ein indigenes Volk aus dem Gebiet des heutigen Texas und Oklahoma. Im Buch sind der große und der kleine Bär die bekanntesten Tonkawa im Gebirge und in der Prairie."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss01_06b_am-tau.svg"
+}

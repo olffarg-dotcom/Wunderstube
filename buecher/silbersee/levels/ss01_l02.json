@@ -1,0 +1,107 @@
+{
+ "id": "ss01_l02",
+ "kapitel": 1,
+ "kapitelTitel": "Der schwarze Panther",
+ "level": 2,
+ "titel": "Ein Drink mit dem Cornel",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss01_02_ein-drink.svg",
+ "szene": "Der Cornel schloss mit seinen Leuten eine Wette. Drei Fahrgäste sollten mit ihm trinken: der Bärtige, der Indianer und ein riesengroßer, fein gekleideter Herr. Wer einen »Drink« abschlug, so prahlte er, dem dürfe man hier mit dem Messer antworten. Mit einem vollen Glas ging er auf den Bärtigen zu. »Good day, Sir! Ich trinke nur mit wirklich noblen Leuten. Wer erweist mir die Ehre?«",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "ueberzeugen",
+   "aufgabe": "Antworte dem Cornel wie der Bärtige: freundlich, klug, ohne Streit.",
+   "gegenueber": "Der Cornel",
+   "anzeige": "Haltung†",
+   "stufen": [
+    "ablehnend†",
+    "zögernd†",
+    "überzeugt†"
+   ],
+   "reaktion": "† Er hört zu.",
+   "runden": [
+    {
+     "einwand": "Ihr da! Trinkt einen Drink mit uns!",
+     "karten": [
+      {
+       "text": "Darf ich zuerst nach Eurem Namen fragen, Sir?",
+       "richtig": true
+      },
+      {
+       "text": "† Ich trinke nicht mit Euch."
+      },
+      {
+       "text": "† Lasst mich in Ruhe!"
+      }
+     ],
+     "antwort": "Man nennt mich Cornel."
+    },
+    {
+     "einwand": "Und wer seid Ihr?",
+     "karten": [
+      {
+       "text": "Mein Name ist Großer, Thomas Großer. Auf Euer Wohl, Cornel!",
+       "richtig": true
+      },
+      {
+       "text": "† Das geht Euch nichts an."
+      },
+      {
+       "text": "† Ich habe keinen Namen."
+      }
+     ],
+     "antwort": "(Er trinkt.)"
+    },
+    {
+     "einwand": "Ihr seid wohl ein verdammter Dutchman?",
+     "karten": [
+      {
+       "text": "Nein, sondern ein German, Sir.",
+       "richtig": true
+      },
+      {
+       "text": "† Und Ihr ein Halunke!"
+      },
+      {
+       "text": "† Ja, das bin ich."
+      }
+     ],
+     "antwort": "(Der Cornel ärgert sich.)"
+    },
+    {
+     "einwand": "(Der Cornel sucht Streit.)",
+     "karten": [
+      {
+       "text": "Ich danke und gehe meiner Wege. Streit will ich nicht.",
+       "richtig": true
+      },
+      {
+       "text": "† Wollt Ihr Euch mit mir schlagen?"
+      },
+      {
+       "text": "† Gebt mir noch einen Drink!"
+      }
+     ],
+     "antwort": "(Großer geht rasch davon.)"
+    }
+   ],
+   "tipps": [
+    "† Erst trinken, dann ruhig bleiben und gehen. Wer streitet, verliert."
+   ],
+   "festeHaltung": "Thomas Großer: ruhig",
+   "notiz": "Großer dachte bei sich: »Also wirklich dieser Brinkley! Und Cornel nennt er sich jetzt! Ich werde die Augen offen halten.« Er war klüger gewesen als der Cornel: erst getrunken und dann offen gesagt, dass er keinen Streit wolle. Der Indianer nannte seinen Namen, Nintropan-hauey, und sein Volk: Tonkawa. Er sprach die Worte in seiner Muttersprache, damit der Cornel nicht merkte, wen er vor sich hatte."
+  }
+ ],
+ "aufloesung": "»Mein Name ist Großer, Thomas Großer«, sagte der Bärtige und leerte das Glas. »Also auf Euer Wohl, Cornel!« Dann ging er rasch davon. Der Cornel ärgerte sich: Er hatte gehofft, Großer werde sich weigern. Nun ging er zu dem älteren Indianer. »Ich trinke kein Feuerwasser«, sagte der ruhig. Da beschimpfte ihn der Cornel und schlug ihm ins Gesicht. Der Sohn griff unter seine Decke, doch ein Blick in das reglose Gesicht des Vaters hielt ihn zurück. Der Vater sagte nur: »Nintropan-hauey dankt.«",
+ "belohnung": {
+  "ep": 110,
+  "perlen": 11,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Dutchman",
+  "text": "Amerikanisches Spottwort für Deutsche, eigentlich »Holländer«. Großer antwortet mit »German«, dem richtigen englischen Wort für Deutscher. Sachinfo†."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss01_02b_der-ruhige-vater.svg"
+}

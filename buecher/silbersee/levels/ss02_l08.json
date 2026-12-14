@@ -1,0 +1,163 @@
+{
+ "id": "ss02_l08",
+ "kapitel": 2,
+ "kapitelTitel": "Die Tramps",
+ "level": 8,
+ "titel": "Wer hat das Schiff angebohrt? (Boss)",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss02_08_das-leck.svg",
+ "szene": "Lange nach Mitternacht rief der Ausguck den Offizier. »Das Wasser kommt höher. Das Schiff sinkt!« Der Kapitän ließ heimlich die Leute wecken und steuerte ans Ufer. »Es hat keine Gefahr!«, rief er, doch alles schrie durcheinander, und viele drängten an Land. Allen voran die Tramps, die schnell im Dunkel verschwanden. Old Firehand stieg mit einem Licht in den Kielraum.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Wer hat das Schiff angebohrt? Lege jede Spur auf ihre Tafel.",
+   "tafeln": [
+    {
+     "id": "leck",
+     "name": "Das Leck"
+    },
+    {
+     "id": "dieb",
+     "name": "Der Diebstahl"
+    },
+    {
+     "id": "flucht",
+     "name": "Die Flucht"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Der Bohrer lag im Zwischendeck statt im Werkzeugkasten",
+     "passt": [
+      {
+       "tafel": "leck",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Seine Spitze war an den Schiffsplatten umgebogen",
+     "passt": [
+      {
+       "tafel": "leck",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Das Gazefenster von Kabine eins war zerschnitten",
+     "passt": [
+      {
+       "tafel": "dieb",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Das Messer mit neuntausend Dollar fehlte, Uhr und Börse nicht",
+     "passt": [
+      {
+       "tafel": "dieb",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Der alte Bär hatte einen Schleicher gesehen",
+     "passt": [
+      {
+       "tafel": "dieb",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Der Heizer hatte mit dem Cornel getrunken und im Salon Fenster geputzt",
+     "passt": [
+      {
+       "tafel": "leck",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Die Tramps waren zuerst an Land",
+     "passt": [
+      {
+       "tafel": "flucht",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Ein großes Boot war hinten losgeschnitten",
+     "passt": [
+      {
+       "tafel": "flucht",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 8,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Bohrer und Heizer gehören zum Leck, Fenster und Messer zum Diebstahl, das Boot zur Flucht."
+   ],
+   "notiz": "Ein Matrose: »Der Bohrer lag am Nachmittag noch im Werkzeugkasten.« Old Firehand: »Jetzt lag er im Zwischendeck. Die Spitze hat sich an den Schiffsplatten umgebogen. Ich wette, dass das Schiff angebohrt worden ist.« Butler: »Man hat das Gazefenster zerschnitten und sie mir vom Tische genommen!« Der kleine Bär hatte gesehen, wie die Tramps ein großes Boot hinten losschnitten und zum anderen Ufer ruderten."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Entscheide wie die Westmänner.",
+   "frage": "Wer ist der Täter?",
+   "optionen": [
+    {
+     "text": "Der Cornel",
+     "richtig": true
+    },
+    {
+     "text": "Der Heizer"
+    },
+    {
+     "text": "Ein Matrose"
+    }
+   ],
+   "tipps": [
+    "† Der Heizer hat nur geholfen. »Fragt den Heizer!«, ruft der alte Bär."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Entscheide wie die Westmänner.",
+   "frage": "Wer nimmt bei Tagesanbruch die Fährte auf?",
+   "optionen": [
+    {
+     "text": "Old Firehand, Tom, Droll und Fred",
+     "richtig": true
+    },
+    {
+     "text": "Der Kapitän und Butler"
+    },
+    {
+     "text": "Nur die beiden Bären"
+    }
+   ],
+   "tipps": [
+    "† Die beiden Tonkawa sind schon voraus; die vier folgen bei Tagesanbruch."
+   ]
+  }
+ ],
+ "aufloesung": "»Ich bin bestohlen!«, rief Butler. »Neuntausend Dollar!« Da rief der alte Bär noch lauter: »Ich weiß es, der Cornel hat gestohlen und das Schiff angebohrt. Fragt den Heizer!« Der kleine Bär kam über die Landebrücke gerannt. Draußen auf dem Fluss ruderten die Tramps in einem großen Boot davon und johlten herüber. Gleich darauf rief der alte Bär vom Wasser herauf: »Der alte Bär hat das kleine Boot geborgt. Er folgt dem Cornel. Der Kapitän findet es drüben am Ufer. Howgh!« Der Heizer gestand alles und wurde festgehalten, bis der Kapitän entschied. Die Pumpen schafften das Wasser leicht. Old Firehand sagte zu Butler: »Fahrt mit Frau und Tochter weiter. Ich treffe Euch bei Eurem Bruder wieder. Die Tramps wollen auch an Toms Geld, zum Black-bear-Fluss. Die beiden Tonkawa sind schon hinter ihnen her, und bei Tagesanbruch folgen wir: ich, Tom, Droll und Fred.« – »Ja«, sagte Tom einfach und ernst.",
+ "belohnung": {
+  "ep": 220,
+  "perlen": 22,
+  "hinweis": "† Platzhalter",
+  "titel": "Spurenleser vom Arkansas"
+ },
+ "logbuch": {
+  "titel": "Fährte",
+  "text": "Die Spur, die Menschen oder Tiere hinterlassen. Gute Westmänner konnten an einer Fährte ablesen, wie viele Reiter vorbeigekommen waren und wann."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss02_08b_der-bohrer.svg"
+}

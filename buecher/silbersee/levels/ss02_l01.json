@@ -1,0 +1,81 @@
+{
+ "id": "ss02_l01",
+ "kapitel": 2,
+ "kapitelTitel": "Die Tramps",
+ "level": 1,
+ "titel": "Die Tramps",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss02_01_die-tramps.svg",
+ "szene": "Zu jener Zeit standen in Amerika Tausende von Fabriken still, und viele Arbeiter wanderten nach Westen. Die Ehrlichen unter ihnen halfen auf den Farmen bei der Ernte. Man nannte sie Harvesters, Erntearbeiter. Andere aber schlossen sich zu Banden zusammen und lebten vom Raub. Das waren die Tramps. Der Cornel und seine Leute hatten sich an Bord als Harvesters ausgegeben. Der Kapitän hielt sie für Tramps.",
+ "sternzeit": 50,
+ "schritte": [
+  {
+   "mechanik": "sortieren-a",
+   "aufgabe": "Harvesters oder Tramps? Wische jede Karte in ihr Fach – oder tippe das Fach an.",
+   "tempo": 4,
+   "faecher": [
+    {
+     "id": "harv",
+     "name": "Harvesters",
+     "symbol": "🌾",
+     "richtung": "links"
+    },
+    {
+     "id": "tramp",
+     "name": "Tramps",
+     "symbol": "⚠",
+     "richtung": "rechts"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Nahmen Arbeit, wo sie sie fanden",
+     "fach": "harv"
+    },
+    {
+     "text": "Halfen auf Farmen bei der Ernte",
+     "fach": "harv"
+    },
+    {
+     "text": "Arbeiteten auch für wenig Lohn",
+     "fach": "harv"
+    },
+    {
+     "text": "Bildeten Banden bis zu dreihundert Mann",
+     "fach": "tramp"
+    },
+    {
+     "text": "Überfielen Farmen und kleine Städte",
+     "fach": "tramp"
+    },
+    {
+     "text": "Bemächtigten sich sogar der Eisenbahnzüge",
+     "fach": "tramp"
+    },
+    {
+     "text": "Gegen sie musste manchmal die Miliz anrücken",
+     "fach": "tramp"
+    },
+    {
+     "text": "Ihre Anführer flohen vor dem Gesetz",
+     "fach": "tramp"
+    }
+   ],
+   "tipps": [
+    "† Wer arbeitet, ist ein Harvester. Wer raubt, ist ein Tramp."
+   ],
+   "notiz": "Der Cornel über Droll: »Er arbeitet mehr mit Verschlagenheit als mit Gewalt. Er macht sich mit der größten Freundlichkeit an sein Opfer und klappt die Falle zu, bevor es an eine Überrumpelung auch nur denken kann.« Und: »Old Firehand ist nebst Old Shatterhand der berühmteste Jäger des Westens. Der schwarze Tom hat sich auch als ein Mann gezeigt, mit dem man rechnen muss, aber weit gefährlicher noch als diese beiden ist Tante Droll.«"
+  }
+ ],
+ "aufloesung": "Als Tante Droll an Deck stieg, zog der Cornel seine Leute nach vorn an die Spitze des Schiffes. »Dieser Kerl ist gar nicht so lächerlich, wie er erscheinen will«, flüsterte er. »Er ist einer der gefährlichsten Polizeispione, die es gibt. Ich bin ihm in Fort Sully am Missouri begegnet. Da hat er einen Kameraden mitten aus unserer Gesellschaft geholt, er allein, und wir waren über vierzig Mann!« Die anderen lachten ungläubig. »Seht euch nur seine kleinen, listigen Äuglein an«, sagte der Cornel. »Denen entgeht keine Ameise im dicksten Gras. Tut lieber so, als ob ihr ihn gar nicht bemerkt.«",
+ "belohnung": {
+  "ep": 100,
+  "perlen": 10,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Tramps",
+  "text": "Englisch für Landstreicher. Nach der Wirtschaftskrise von 1873 zogen in den USA viele Arbeitslose umher; das Buch erzählt von den Banden unter ihnen. Sachinfo†."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss02_01b_harvesters.svg"
+}
