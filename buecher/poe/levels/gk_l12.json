@@ -1,0 +1,161 @@
+{
+ "id": "gk_l12",
+ "kapitel": 1,
+ "kapitelTitel": "Der Goldkäfer",
+ "level": 12,
+ "titel": "Die Geheimschrift",
+ "buch": "Der Goldkäfer (Übers. Gisela Etzel)",
+ "bild": "buecher/poe/bilder/gk_12_die-geheimschrift.svg",
+ "szene": "Zwischen Totenkopf und Zicklein stehen Reihen von Ziffern und Zeichen: „53††+305))6*;4826)4†.)4†);806*;48+8II60))85;1†(;:†*8+83(88)5*+;46(;88*96*?;8)*†(;485);5*+2:*†(;4956*2(5*–4)8II8*;4069285);)6+8)4††;1(†9;48081;8:8†1;48+85;4)485+528806*81(†9;48;(88;4(†?34;48)4†;161;:188;†?;“. „Ich bin um kein Haar klüger“, sagt der Freund. „Und doch ist die Lösung nicht schwer“, sagt Legrand. „Das Zicklein, kid, verrät, dass die Schrift englisch ist. Im Englischen ist e der häufigste Buchstabe. Und das häufigste Wort ist the.“",
+ "sternzeit": 180,
+ "schritte": [
+  {
+   "mechanik": "entziffern",
+   "aufgabe": "Entziffere die Geheimschrift wie Legrand. Tippe ein Zeichen an, um es zu zählen.",
+   "geheim": "53††+305))6*;4826)4†.)4†);806*;48+8II60))85;1†(;:†*8+83(88)5*+;46(;88*96*?;8)*†(;485);5*+2:*†(;4956*2(5*–4)8II8*;4069285);)6+8)4††;1(†9;48081;8:8†1;48+85;4)485+528806*81(†9;48;(88;4(†?34;48)4†;161;:188;†?;",
+   "schritte": [
+    {
+     "frage": "Im Englischen ist e der häufigste Buchstabe. Welches Zeichen kommt am öftesten vor?",
+     "optionen": [
+      "8",
+      ";",
+      "4"
+     ],
+     "richtig": 0,
+     "neu": {
+      "8": "e"
+     },
+     "erklaerung": "Die 8 steht dreiunddreißigmal da. Sie ist das e."
+    },
+    {
+     "frage": "Die Folge ;48 steht siebenmal da und endet auf e. Welches häufige englische Wort ist es?",
+     "zeigen": ";48",
+     "optionen": [
+      "the",
+      "she",
+      "tie"
+     ],
+     "richtig": 0,
+     "neu": {
+      ";": "t",
+      "4": "h"
+     },
+     "erklaerung": "; ist t, 4 ist h."
+    },
+    {
+     "frage": "Welches Wort passt?",
+     "zeigen": ";(88",
+     "optionen": [
+      "tree",
+      "thee",
+      "tyre"
+     ],
+     "richtig": 0,
+     "neu": {
+      "(": "r"
+     },
+     "erklaerung": "tree, Baum: ( ist r."
+    },
+    {
+     "frage": "Welches Wort passt?",
+     "zeigen": ";4(†?34",
+     "optionen": [
+      "through",
+      "thought",
+      "thrush"
+     ],
+     "richtig": 0,
+     "neu": {
+      "†": "o",
+      "?": "u",
+      "3": "g"
+     },
+     "erklaerung": "through, durch: † ist o, ? ist u, 3 ist g."
+    },
+    {
+     "frage": "Welches Wort passt?",
+     "zeigen": "+83(88",
+     "optionen": [
+      "degree",
+      "agreed",
+      "decree"
+     ],
+     "richtig": 0,
+     "neu": {
+      "+": "d"
+     },
+     "erklaerung": "degree, Grad: + ist d."
+    },
+    {
+     "frage": "Welches Wort passt?",
+     "zeigen": ";46(;88*",
+     "optionen": [
+      "thirteen",
+      "thirties",
+      "fourteen"
+     ],
+     "richtig": 0,
+     "neu": {
+      "6": "i",
+      "*": "n"
+     },
+     "erklaerung": "thirteen, dreizehn: 6 ist i, * ist n."
+    },
+    {
+     "frage": "Ganz am Anfang: Welcher Buchstabe fehlt?",
+     "zeigen": "53††+",
+     "optionen": [
+      "a",
+      "i",
+      "o"
+     ],
+     "richtig": 0,
+     "neu": {
+      "5": "a"
+     },
+     "erklaerung": "A good, ein gutes: 5 ist a."
+    }
+   ],
+   "klartext": "A good glass in the bishop's hostel in the devil's seat forty-one degrees and thirteen minutes northeast and by north main branch seventh limb east side shoot from the left eye of the death's-head a bee line from the tree through the shot fifty feet out.",
+   "deutsch": "Ein gutes Glas in des Bischofs Haus in des Teufels Sitz einundvierzig Grad und dreizehn Minuten nordöstlich und gen Nord Hauptast siebenter Arm Ostseite schieße durch linkes Auge des Totenkopfes eine Meßschnur von dem Baum durch den Schuß fünfzig Fuß hinaus.",
+   "schluessel": {
+    "5": "a",
+    "3": "g",
+    "†": "o",
+    "+": "d",
+    "0": "l",
+    ")": "s",
+    "6": "i",
+    "*": "n",
+    ";": "t",
+    "4": "h",
+    "8": "e",
+    "2": "b",
+    ".": "p",
+    "II": "v",
+    "1": "f",
+    "(": "r",
+    ":": "y",
+    "9": "m",
+    "?": "u",
+    "–": "c"
+   },
+   "tipps": [
+    "† Setze die schon bekannten Buchstaben ein und probiere jedes Wort: Nur eines passt an allen Stellen."
+   ],
+   "notiz": "Legrands Verfahren (Teil 4): Das Wortspiel mit kid gibt es nur im Englischen, also ist die Schrift englisch. Im Englischen ist e der häufigste Buchstabe, the das häufigste Wort. Er zählte alle Zeichen: Die 8 kommt 33-mal vor, ; 26-mal, 4 19-mal. Die Folge ;48 steht siebenmal da. Damit fand er the, tree, through, degree, thirteen und am Anfang A good."
+  }
+ ],
+ "aufloesung": "Legrand liest die ganze Botschaft vor: „A good glass in the bishop's hostel in the devil's seat forty-one degrees and thirteen minutes northeast and by north main branch seventh limb east side shoot from the left eye of the death's-head a bee line from the tree through the shot fifty feet out.“ Auf Deutsch: „Ein gutes Glas in des Bischofs Haus in des Teufels Sitz einundvierzig Grad und dreizehn Minuten nordöstlich und gen Nord Hauptast siebenter Arm Ostseite schieße durch linkes Auge des Totenkopfes eine Messschnur von dem Baum durch den Schuss fünfzig Fuß hinaus.“ – „Das ist ja noch rätselhafter als vorher!“, ruft der Freund.",
+ "belohnung": {
+  "ep": 250,
+  "perlen": 25,
+  "gegenstand": "Legrands Schlüsseltafel",
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Geheimschrift",
+  "text": "Eine Schrift, bei der jedes Zeichen für einen Buchstaben steht. Man knackt sie, indem man zählt, welche Zeichen am häufigsten vorkommen."
+ },
+ "bildLoesung": "buecher/poe/bilder/gk_12b_der-schluessel.svg"
+}

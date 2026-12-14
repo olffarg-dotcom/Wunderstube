@@ -1,0 +1,125 @@
+{
+ "id": "gk_l05",
+ "kapitel": 1,
+ "kapitelTitel": "Der Goldkäfer",
+ "level": 5,
+ "titel": "Der Weg zum Tulpenbaum",
+ "buch": "Der Goldkäfer (Übers. Gisela Etzel)",
+ "bild": "buecher/poe/bilder/gk_05_der-weg.svg",
+ "szene": "Gegen vier Uhr brechen sie auf: Legrand, Jupiter, der Hund und der Freund. Jupiter besteht darauf, Sichel und Spaten zu tragen, vor allem aus Sorge, das Werkzeug von seinem Herrn fernzuhalten. Der Freund trägt zwei Blendlaternen. Legrand schwenkt den Käfer an einem Bindfaden wie ein Zauberer und antwortet auf jede Frage nur: „Abwarten!“ Sie setzen mit dem Boot über die Bucht, steigen auf die Höhe am Ufer und gehen nach Nordwesten durch eine einsame, wüste Gegend. Legrand bleibt nur hin und wieder an Wegzeichen stehen, die er wohl selbst gemacht hat.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Zum Tulpenbaum: Ziehe den Weg von 1 bis 6 nach Nordwesten. Schluchten, Felsblöcke und Gestrüpp versperren den Weg.",
+   "breite": 7,
+   "hoehe": 11,
+   "wegpunkte": [
+    {
+     "x": 6,
+     "y": 10,
+     "name": "Landestelle am Ufer"
+    },
+    {
+     "x": 5,
+     "y": 7,
+     "name": "Höhe am Ufer"
+    },
+    {
+     "x": 4,
+     "y": 5,
+     "name": "Wegzeichen†"
+    },
+    {
+     "x": 2,
+     "y": 6,
+     "name": "Wegzeichen†"
+    },
+    {
+     "x": 1,
+     "y": 3,
+     "name": "Rand der Hochebene"
+    },
+    {
+     "x": 0,
+     "y": 0,
+     "name": "Tulpenbaum"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 4,
+     "y": 9,
+     "kurz": "S",
+     "name": "Schlucht"
+    },
+    {
+     "x": 4,
+     "y": 8,
+     "kurz": "S",
+     "name": "Schlucht"
+    },
+    {
+     "x": 5,
+     "y": 6,
+     "kurz": "F",
+     "name": "Felsblock an einem Baum"
+    },
+    {
+     "x": 3,
+     "y": 6,
+     "kurz": "S",
+     "name": "Schlucht"
+    },
+    {
+     "x": 3,
+     "y": 5,
+     "kurz": "S",
+     "name": "Schlucht"
+    },
+    {
+     "x": 1,
+     "y": 5,
+     "kurz": "F",
+     "name": "Felsblock an einem Baum"
+    },
+    {
+     "x": 2,
+     "y": 3,
+     "kurz": "B",
+     "name": "Brombeergestrüpp"
+    },
+    {
+     "x": 0,
+     "y": 2,
+     "kurz": "B",
+     "name": "Brombeergestrüpp"
+    },
+    {
+     "x": 2,
+     "y": 1,
+     "kurz": "B",
+     "name": "Brombeergestrüpp"
+    }
+   ],
+   "zuglimitPuffer": 5,
+   "rasterHinweis": "† Wegzeichen und Lage der Hindernisse vereinfacht",
+   "tipps": [
+    "† Folge Legrand nach Nordwesten: von unten rechts nach oben links. Durch das Gestrüpp führt nur der Weg, den Jupiter mit der Sichel bahnt."
+   ],
+   "minZuege": 22,
+   "notiz": "Der Weg (Teil 2): Sie setzen über die Bucht, steigen auf die Höhe am Ufer und gehen nach Nordwesten. Legrand prüft unterwegs Wegzeichen. Nach etwa zwei Stunden erreichen sie eine Hochebene nahe dem Gipfel: Felsblöcke lehnen an Bäumen, Schluchten ringsum, dichtes Brombeergestrüpp. Jupiter bahnt mit der Sichel einen Weg zum Tulpenbaum."
+  }
+ ],
+ "aufloesung": "Nach etwa zwei Stunden geht die Sonne unter. Sie erreichen eine Hochebene nahe dem Gipfel eines fast unersteigbaren Berges: riesige Felsblöcke lehnen an den Bäumen, tiefe Schluchten ringsum. Jupiter bahnt mit der Sichel einen Weg zu einem gewaltigen Tulpenbaum, der zwischen acht bis zehn Eichen steht und alle überragt. „Kannst du da hinaufklettern?“, fragt Legrand. Jupiter geht langsam um den Stamm herum und prüft ihn. „Ja. Ich klettere auf jeden Baum, den ich je gesehen habe.“",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 12,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Tulpenbaum",
+  "text": "Liriodendron tulipiferum, nach dem Buch der prächtigste Waldbaum Amerikas. Jung ist sein Stamm glatt, im Alter wird die Rinde rissig, und viele kurze Äste wachsen heraus."
+ },
+ "bildLoesung": "buecher/poe/bilder/gk_05b_der-tulpenbaum.svg"
+}

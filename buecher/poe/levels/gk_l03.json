@@ -1,0 +1,131 @@
+{
+ "id": "gk_l03",
+ "kapitel": 1,
+ "kapitelTitel": "Der Goldkäfer",
+ "level": 3,
+ "titel": "Jupiters Sorge",
+ "buch": "Der Goldkäfer (Übers. Gisela Etzel)",
+ "bild": "buecher/poe/bilder/gk_03_jupiters-besuch.svg",
+ "szene": "Einen Monat später steht Jupiter in Charleston vor der Tür des Freundes, in gedrückter Stimmung. Seinem Herrn gehe es nicht gut. Er klage nie, aber er gehe mit gesenktem Kopf umher, bleibe plötzlich stehen und sei weiß wie eine Gans. Ständig mache er Zeichen auf einer Tafel, ganz seltsame Figuren. Einmal sei er bei Sonnenaufgang fortgegangen und den ganzen Tag weggeblieben. Jupiter ist überzeugt: Das kommt von dem Goldkäfer. Er habe Legrand gebissen, und seitdem spreche er im Schlaf von Gold. Dann reicht er dem Freund einen Brief.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Wer berichtet es? Lege jede Karte auf Jupiters Bericht, auf Legrands Brief oder auf „beide“.",
+   "tafeln": [
+    {
+     "id": "jupiter",
+     "name": "Jupiter erzählt"
+    },
+    {
+     "id": "brief",
+     "name": "Legrand schreibt"
+    },
+    {
+     "id": "beide",
+     "name": "Beide berichten es"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Er spricht im Schlaf von Gold",
+     "passt": [
+      {
+       "tafel": "jupiter",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Er macht Zeichen auf einer Tafel",
+     "passt": [
+      {
+       "tafel": "jupiter",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Er geht mit gesenktem Kopf umher",
+     "passt": [
+      {
+       "tafel": "jupiter",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Der Käfer hat ihn gebissen",
+     "passt": [
+      {
+       "tafel": "jupiter",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Er hat nichts Neues für seine Sammlung gefunden",
+     "passt": [
+      {
+       "tafel": "brief",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "„Kommen Sie heute Abend, es ist von größter Wichtigkeit“",
+     "passt": [
+      {
+       "tafel": "brief",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Er ist nicht ganz wohl",
+     "passt": [
+      {
+       "tafel": "beide",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Er war einen ganzen Tag fort, allein in den Bergen",
+     "passt": [
+      {
+       "tafel": "beide",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Jupiter wacht sorgsam über ihn",
+     "passt": [
+      {
+       "tafel": "beide",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 9,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Was Jupiter beobachtet hat, steht nicht im Brief. Was beide sagen: krank, einen Tag fort, Jupiters Sorge."
+   ],
+   "notiz": "Jupiter erzählt (Teil 1): Legrand geht mit gesenktem Kopf umher, ist weiß wie eine Gans, macht Figuren auf einer Tafel, ist einmal bei Sonnenaufgang fort und den ganzen Tag weg gewesen, spricht im Schlaf von Gold. Jupiter glaubt, der Käfer habe ihn gebissen. Jupiter wacht sorgsam über ihn.\n\nLegrands Brief: Er sei nicht ganz wohl. Der gute alte Jup quäle ihn mit seiner wohlgemeinten Überwachung. Er habe den Tag allein in den Bergen auf dem Festland verbracht. Für seine Sammlung habe er nichts Neues gefunden. „Kommen Sie … heute Abend … von größter Wichtigkeit.“"
+  }
+ ],
+ "aufloesung": "Der Ton des Briefes beunruhigt den Freund. Er klingt ganz anders als Legrand sonst schreibt. Welche Angelegenheit kann „von größter Wichtigkeit“ sein? Der Freund fürchtet, das lange Unglück habe seinen Freund um den Verstand gebracht. Ohne zu zögern macht er sich bereit, mit Jupiter zur Insel zu fahren.",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 12,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Jupiter",
+  "text": "Legrands Begleiter. Die Familie Legrand hat ihm die Freiheit gegeben, doch er ist bei Legrand geblieben, weil er für ihn sorgen will."
+ },
+ "bildLoesung": "buecher/poe/bilder/gk_03b_der-brief.svg"
+}

@@ -1,0 +1,135 @@
+{
+ "id": "br_l03",
+ "kapitel": 2,
+ "kapitelTitel": "Der entwendete Brief",
+ "level": 3,
+ "titel": "Die Durchsuchung",
+ "buch": "Der entwendete Brief (Übers. Gisela Etzel)",
+ "bild": "buecher/poe/bilder/br_03_die-durchsuchung.svg",
+ "szene": "Drei Monate lang hat G. das Palais des Ministers Nacht für Nacht durchsucht. D. ist oft die ganze Nacht fort, die Diener schlafen weit entfernt, und G. hat Schlüssel, die jedes Zimmer in Paris öffnen. Zweimal ließ er D. von seinen Leuten, als Straßenräuber verkleidet, anhalten und durchsuchen. Nichts. „Und wie haben Sie gesucht?“, fragt der Freund. Der Präfekt erzählt voller Stolz.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Womit wurde geprüft? Lege jede Karte auf das Werkzeug der Polizei.",
+   "tafeln": [
+    {
+     "id": "nadel",
+     "name": "Lange dünne Nadeln"
+    },
+    {
+     "id": "glas",
+     "name": "Vergrößerungsglas und Mikroskop"
+    },
+    {
+     "id": "messen",
+     "name": "Messen"
+    },
+    {
+     "id": "blaettern",
+     "name": "Aufnehmen und durchblättern"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Stuhlsitze",
+     "passt": [
+      {
+       "tafel": "nadel",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Frisch gebundene Bücher",
+     "passt": [
+      {
+       "tafel": "nadel",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Stuhlleisten und Fugen der Möbel",
+     "passt": [
+      {
+       "tafel": "glas",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Jeder Quadratzoll von Wand und Boden in nummerierten Feldern",
+     "passt": [
+      {
+       "tafel": "glas",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Bodenbretter unter den Teppichen",
+     "passt": [
+      {
+       "tafel": "glas",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Raum in Schreibtischen und Kommoden",
+     "passt": [
+      {
+       "tafel": "messen",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Dicke der Buchdeckel",
+     "passt": [
+      {
+       "tafel": "messen",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Jedes Buch, Seite um Seite",
+     "passt": [
+      {
+       "tafel": "blaettern",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Alle Papierstöße und Päckchen",
+     "passt": [
+      {
+       "tafel": "blaettern",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 9,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† In Polster sticht man, Fugen braucht man vergrößert, Geheimfächer findet man durch Nachmessen."
+   ],
+   "notiz": "Die Suche: Stuhlsitze mit dünnen langen Nadeln, frisch gebundene Bücher der Länge nach mit Nadeln. Stuhlleisten und Verbindungsstellen aller Möbel mit einem starken Vergrößerungsglas. Wände und Böden in nummerierte Felder eingeteilt, jeder Quadratzoll mit dem Mikroskop, auch die Bodenbretter unter den Teppichen. Bei Schreibtischen wird berechnet, ob die Fächer den Raum ausfüllen; die Dicke jedes Buchdeckels wird gemessen. Jedes Buch wird Seite um Seite umgewendet, jeder Stoß und jedes Päckchen geöffnet."
+  }
+ ],
+ "aufloesung": "Auch Spiegel, Betten, Vorhänge, Teppiche, Tapeten und Keller haben sie geprüft, ebenso die beiden Nachbarhäuser und das Moos zwischen den Pflastersteinen. „Dann ist der Brief nicht im Haus“, sagt der Freund. „Und was raten Sie mir, Dupin?“ – „Das Haus noch einmal gründlich zu durchsuchen.“ G. liest eine genaue Beschreibung des Briefes vor und geht, niedergeschlagener als je zuvor.",
+ "belohnung": {
+  "ep": 150,
+  "perlen": 15,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Geheimfach",
+  "text": "Ein verstecktes Fach in einem Möbel. Der Präfekt meint, für einen geschulten Polizisten gebe es so etwas nicht: Man müsse nur nachmessen, ob die Fächer den ganzen Raum ausfüllen."
+ },
+ "bildLoesung": "buecher/poe/bilder/br_03b_nichts-gefunden.svg"
+}

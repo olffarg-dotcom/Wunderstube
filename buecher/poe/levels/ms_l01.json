@@ -1,0 +1,117 @@
+{
+ "id": "ms_l01",
+ "kapitel": 3,
+ "kapitelTitel": "Hinab in den Maelström",
+ "level": 1,
+ "titel": "Auf dem Helseggen",
+ "buch": "Hinab in den Maelström (Übers. Gisela Etzel)",
+ "bild": "buecher/poe/bilder/ms_01_auf-dem-helseggen.svg",
+ "szene": "Ein alter Mann hat den Reisenden auf den Gipfel der höchsten Klippe geführt. Er legt sich sorglos an den Rand, der fünfzehnhundert Fuß tief ins Meer abfällt; der Reisende wagt sich kaum in die Nähe und wirft sich ins Gras. „Sie halten mich für sehr alt“, sagt der Fischer, „aber ich bin es nicht. Weniger als ein Tag hat mein schwarzes Haar weiß gemacht.“ Sie sitzen auf dem Helseggen, dem Bewölkten, an der norwegischen Küste, auf dem achtundsechzigsten Breitengrad, im Distrikt Lofoten. Unter ihnen liegt ein tintenschwarzes Meer mit Inseln.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Die Inseln vor dem Helseggen: Lege jeden Namen dorthin, wo der Fischer ihn zeigt.",
+   "tafeln": [
+    {
+     "id": "fern",
+     "name": "Weit draußen"
+    },
+    {
+     "id": "nah",
+     "name": "Zwei Meilen näher am Land"
+    },
+    {
+     "id": "nord",
+     "name": "Eine Meile nordwärts"
+    },
+    {
+     "id": "zwischen",
+     "name": "Zwischen Moskoe und Vurrgh"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Vurrgh",
+     "passt": [
+      {
+       "tafel": "fern",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Moskoe",
+     "passt": [
+      {
+       "tafel": "nah",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Ambaaren",
+     "passt": [
+      {
+       "tafel": "nord",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Otterholm",
+     "passt": [
+      {
+       "tafel": "zwischen",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Flimen",
+     "passt": [
+      {
+       "tafel": "zwischen",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Sandflesen",
+     "passt": [
+      {
+       "tafel": "zwischen",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Stockholm",
+     "passt": [
+      {
+       "tafel": "zwischen",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 7,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Vurrgh ist die ferne Insel, Moskoe die nähere. Vier Namen liegen dazwischen."
+   ],
+   "notiz": "Die Inseln: Fünf, sechs Meilen draußen liegt die ferne Insel Vurrgh. Etwa zwei Meilen näher am Land die kleinere Moskoe. Eine Meile nordwärts Ambaaren. Weiter draußen, zwischen Moskoe und Vurrgh: Otterholm, Flimen, Sandflesen und Stockholm."
+  }
+ ],
+ "aufloesung": "„Warum man diesen Felsen überhaupt Namen gegeben hat, ist Ihnen so unbegreiflich wie mir“, sagt der Fischer. Draußen auf See liegt eine Brigg mit doppelt gerefftem Segel und taucht immer wieder in die Wogen. Doch zwischen der fernen Insel und der Küste ist keine richtige Dünung, nur ein kurzes, zorniges Aufklatschen des Wassers nach allen Seiten. „Hören Sie etwas? Sehen Sie eine Veränderung im Wasser?“",
+ "belohnung": {
+  "ep": 100,
+  "perlen": 10,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Lofoten",
+  "text": "Eine Inselgruppe vor der Küste Nordnorwegens, nördlich des Polarkreises."
+ },
+ "bildLoesung": "buecher/poe/bilder/ms_01b_die-inseln.svg"
+}

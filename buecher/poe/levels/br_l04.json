@@ -1,0 +1,106 @@
+{
+ "id": "br_l04",
+ "kapitel": 2,
+ "kapitelTitel": "Der entwendete Brief",
+ "level": 4,
+ "titel": "Fünfzigtausend Franken",
+ "buch": "Der entwendete Brief (Übers. Gisela Etzel)",
+ "bild": "buecher/poe/bilder/br_04_fuenfzigtausend-franken.svg",
+ "szene": "Einen Monat später sitzt G. wieder bei ihnen. Er hat alles noch einmal durchsucht, vergeblich. Die Belohnung ist inzwischen verdoppelt worden; er selbst würde dem, der ihm den Brief verschafft, sofort fünfzigtausend Franken geben. Dupin zieht an seiner Pfeife – paff, paff – und erzählt die Geschichte vom Geizhals, der den berühmten Arzt Abernethy umsonst befragen wollte: „Was würden Sie ihm zu nehmen verordnen?“ – „Nehmen? Ärztlichen Rat natürlich!“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "ueberzeugen",
+   "aufgabe": "Bringe den Präfekten dazu, zu zahlen, wie Dupin es tut. Antwortkarte antippen oder nach oben wischen.",
+   "gegenueber": "Der Präfekt",
+   "anzeige": "Haltung des Präfekten†",
+   "stufen": [
+    "ungeduldig†",
+    "betroffen†",
+    "unterschreibt"
+   ],
+   "reaktion": "Der Präfekt schnauft ungeduldig.†",
+   "runden": [
+    {
+     "einwand": "Ich habe, Ihrem Rat folgend, noch einmal alles durchsucht. Umsonst.",
+     "karten": [
+      {
+       "text": "Wie groß, sagten Sie, ist die Belohnung?",
+       "richtig": true
+      },
+      {
+       "text": "† Dann suchen Sie ein drittes Mal."
+      },
+      {
+       "text": "† Dann ist der Brief verbrannt."
+      }
+     ],
+     "antwort": "Sehr groß. Ich selbst würde dem, der ihn mir verschafft, fünfzigtausend Franken geben."
+    },
+    {
+     "einwand": "Mehr als ich getan habe, kann ich nicht tun.",
+     "karten": [
+      {
+       "text": "Sie haben noch nicht Ihr Äußerstes getan. Sie könnten Rat einholen.",
+       "richtig": true
+      },
+      {
+       "text": "† Dann geben Sie den Fall ab."
+      },
+      {
+       "text": "† Lassen Sie den Minister verhaften."
+      }
+     ],
+     "antwort": "Wie, was meinen Sie denn?"
+    },
+    {
+     "einwand": "Zum Henker mit Abernethy!",
+     "karten": [
+      {
+       "text": "Ein Geizhals wollte Abernethy umsonst befragen. „Was würden Sie verordnen?“ – „Ärztlichen Rat natürlich!“",
+       "richtig": true
+      },
+      {
+       "text": "† Abernethy war ein berühmter Polizist."
+      },
+      {
+       "text": "† Vergessen wir Abernethy."
+      }
+     ],
+     "antwort": "Ich bin ja ganz willig, Rat zu nehmen und dafür zu bezahlen."
+    },
+    {
+     "einwand": "Ich würde dem, der mir hilft, fünfzigtausend Franken geben.",
+     "karten": [
+      {
+       "text": "Dann schreiben Sie mir die Summe hierher. Wenn Sie unterzeichnet haben, gebe ich Ihnen den Brief.",
+       "richtig": true
+      },
+      {
+       "text": "† Das ist zu wenig für mich."
+      },
+      {
+       "text": "† Dann suche ich ihn morgen für Sie."
+      }
+     ],
+     "antwort": "(Der Präfekt unterschreibt sprachlos.)"
+    }
+   ],
+   "tipps": [
+    "† Dupin fragt nach dem Geld und erzählt eine Geschichte über Rat, der bezahlt werden muss."
+   ],
+   "notiz": "Das Gespräch: G. hat noch einmal alles durchsucht. Dupin fragt: „Wie groß, sagten Sie, ist die Belohnung?“ G. würde selbst fünfzigtausend Franken geben. Dupin: „Sie haben noch nicht Ihr Äußerstes getan … Sie könnten Rat einholen.“ Dann die Geschichte: Ein Geizhals wollte Abernethy umsonst befragen. „Was würden Sie ihm zu nehmen verordnen?“ – „Ärztlichen Rat natürlich!“ G.: Er sei willig, Rat zu nehmen und zu bezahlen. Dupin: „Schreiben Sie mir die Summe hierher. Wenn Sie unterzeichnet haben, werde ich Ihnen den Brief aushändigen.“"
+  }
+ ],
+ "aufloesung": "Der Präfekt ist wie vom Blitz getroffen. Mit offenem Mund füllt er einen Scheck über fünfzigtausend Franken aus und reicht ihn über den Tisch. Dupin prüft ihn, steckt ihn ein, schließt ein Schreibpult auf und gibt G. einen Brief. G. öffnet ihn mit zitternder Hand, wirft einen Blick hinein und stürzt ohne ein Wort zur Tür hinaus.",
+ "belohnung": {
+  "ep": 150,
+  "perlen": 20,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Franken",
+  "text": "Die französische Währung. Fünfzigtausend Franken waren damals ein großes Vermögen. Sachinfo†."
+ },
+ "bildLoesung": "buecher/poe/bilder/br_04b_der-brief.svg"
+}

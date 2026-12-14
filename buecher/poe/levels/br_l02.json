@@ -1,0 +1,49 @@
+{
+ "id": "br_l02",
+ "kapitel": 2,
+ "kapitelTitel": "Der entwendete Brief",
+ "level": 2,
+ "titel": "Der Brief im Boudoir",
+ "buch": "Der entwendete Brief (Übers. Gisela Etzel)",
+ "bild": "buecher/poe/bilder/br_02_der-brief-im-boudoir.svg",
+ "szene": "„Die hohe Persönlichkeit“, erzählt G., „bekam den Brief, als sie allein im königlichen Boudoir war. Während sie ihn las, trat eine andere hohe Person ein, genau die, vor der sie den Brief geheim halten wollte. Sie konnte ihn nicht mehr in ein Schubfach werfen und legte ihn offen auf den Tisch, die Adresse nach oben. So fiel er nicht auf. Dann trat Minister D. ein.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "abfolge",
+   "aufgabe": "Der Diebstahl im Boudoir: Merke dir, wie der Minister vorging.",
+   "bewegungen": [
+    "D. erblickt das Papier",
+    "Er erkennt die Handschrift der Adresse",
+    "Er bemerkt die Verwirrung und errät das Geheimnis",
+    "Er erledigt rasch einige Geschäfte",
+    "Er zieht einen ähnlichen Brief hervor und tut, als lese er",
+    "Er legt ihn dicht neben den anderen",
+    "Er spricht eine Viertelstunde über Staatsangelegenheiten",
+    "Er nimmt beim Abschied den fremden Brief mit",
+    "Sein eigener, unwichtiger Brief bleibt liegen"
+   ],
+   "runden": [
+    3,
+    6,
+    9
+   ],
+   "anzeigeMs": 1600,
+   "tipps": [
+    "† Erst sehen und erraten, dann der zweite Brief, dann Geduld, am Ende der Tausch."
+   ],
+   "notiz": "Der Diebstahl: Der Minister erblickt das Papier, erkennt die Handschrift der Adresse, bemerkt die Verwirrung und errät das Geheimnis. Er wickelt einige Geschäfte schnell ab, zieht einen ähnlichen Brief aus der Tasche, öffnet ihn, tut, als lese er, und legt ihn dicht neben den anderen. Er spricht noch etwa fünfzehn Minuten über öffentliche Angelegenheiten. Beim Abschied nimmt er den fremden Brief. Sein eigener, unwichtiger Brief bleibt auf dem Tisch."
+  }
+ ],
+ "aufloesung": "Die Bestohlene sah alles, durfte aber vor der dritten Person nichts sagen. „Der Dieb weiß, dass die Bestohlene ihn als Dieb kennt“, sagt Dupin. Seit Monaten nutzt D. seine Macht für politische Zwecke. Weil die Macht im Besitz liegt und nicht im Gebrauch, muss er den Brief noch haben, und zwar griffbereit im Haus.",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 12,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Boudoir",
+  "text": "Ein kleines, privates Zimmer einer vornehmen Dame."
+ },
+ "bildLoesung": "buecher/poe/bilder/br_02b_zwei-briefe.svg"
+}

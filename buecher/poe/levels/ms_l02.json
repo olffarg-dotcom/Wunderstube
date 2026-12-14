@@ -1,0 +1,48 @@
+{
+ "id": "ms_l02",
+ "kapitel": 3,
+ "kapitelTitel": "Hinab in den Maelström",
+ "level": 2,
+ "titel": "Der Strudel erwacht",
+ "buch": "Hinab in den Maelström (Übers. Gisela Etzel)",
+ "bild": "buecher/poe/bilder/ms_02_der-strudel-erwacht.svg",
+ "szene": "Ein lautes Tosen wird immer stärker, wie das Brüllen einer riesigen Büffelherde. Das zerhackte Wasser unter ihnen verwandelt sich in eine Strömung nach Osten, die mit jedem Augenblick schneller wird. Der Berg bebt. Der Reisende wirft sich zu Boden und klammert sich an das Gestrüpp.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "abfolge",
+   "aufgabe": "Der Strudel erwacht: Merke dir, wie sich das Meer verändert.",
+   "bewegungen": [
+    "Das Meer klatscht kurz und zornig nach allen Seiten",
+    "Es wird zu einer Strömung nach Osten",
+    "In fünf Minuten tobt der Ozean bis Vurrgh",
+    "Unzählige Wirbel zwischen Moskoe und der Küste",
+    "Die Oberfläche wird glatter, die Wirbel verschwinden",
+    "Lange Schaumstreifen verbinden sich",
+    "Ein einziger Wirbel, über eine Meile breit",
+    "Seine schwarze Wand neigt sich und heult"
+   ],
+   "runden": [
+    3,
+    5,
+    8
+   ],
+   "anzeigeMs": 1600,
+   "tipps": [
+    "† Erst Unruhe, dann Strömung, dann viele kleine Wirbel – und am Ende ein einziger großer."
+   ],
+   "notiz": "Der Strudel erwacht: Das „Hacken“ des Meeres verwandelt sich in eine östliche Strömung, die immer schneller wird. In fünf Minuten tobt der ganze Ozean bis nach Vurrgh. Zwischen Moskoe und der Küste kreist das Wasser in zahllosen Wirbeln. Dann wird die Oberfläche glatter, die Strudel verschwinden einer nach dem anderen, Schaumstreifen breiten sich aus und verbinden sich. Plötzlich wird daraus ein einziger Wirbel von mehr als einer Meile Durchmesser, die schwarze Wand in etwa 45 Grad geneigt, mit heulender Stimme."
+  }
+ ],
+ "aufloesung": "„Das kann nur der große Strudel des Maelström sein.“ – „So nennt man ihn manchmal“, sagt der Fischer. „Wir Norweger nennen ihn Moskoeström, nach der Insel Moskoe.“ Der Gelehrte Jonas Ramus schreibt: Zwischen Lofoten und Moskoe ist das Wasser fünfunddreißig bis vierzig Faden tief. Ruhig wird der Strudel nur beim Wechsel von Ebbe und Flut, und nur eine Viertelstunde lang. Alle sechs Stunden wechselt das Wasser.",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 12,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Faden",
+  "text": "Ein altes Tiefenmaß der Seeleute, etwa so lang, wie ein Mann die Arme ausbreiten kann (knapp zwei Meter). Sachinfo†."
+ },
+ "bildLoesung": "buecher/poe/bilder/ms_02b_moskoestroem.svg"
+}

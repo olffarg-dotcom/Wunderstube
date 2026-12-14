@@ -1,0 +1,49 @@
+{
+ "id": "gk_l02",
+ "kapitel": 1,
+ "kapitelTitel": "Der Goldkäfer",
+ "level": 2,
+ "titel": "Die Zeichnung",
+ "buch": "Der Goldkäfer (Übers. Gisela Etzel)",
+ "bild": "buecher/poe/bilder/gk_02_die-zeichnung.svg",
+ "szene": "Legrand zieht aus der Westentasche einen schmutzigen Fetzen, den der Freund für Papier hält, und zeichnet den Käfer mit der Feder. Der Freund sitzt am Feuer, ihm ist noch kalt. Als er die Zeichnung in die Hand nimmt, kratzt es an der Tür: Legrands großer Neufundländer stürmt herein, legt ihm die Pfoten auf die Schultern und überhäuft ihn mit Liebkosungen. Dann blickt der Freund auf das Blatt. „Ein seltsamer Käfer. Er sieht aus wie ein Totenkopf.“ Legrand ist gekränkt: Er zeichne ganz gut, er habe vortreffliche Lehrer gehabt.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "abfolge",
+   "aufgabe": "Was geschah an jenem Abend? Merke dir die Abfolge.",
+   "bewegungen": [
+    "Legrand findet kein Papier",
+    "Er zeichnet auf einem Fetzen aus der Westentasche",
+    "Er reicht das Blatt dem Freund am Feuer",
+    "Der Neufundländer springt den Freund an",
+    "Der Freund sieht einen Totenkopf",
+    "Legrand will das Blatt ins Feuer werfen",
+    "Er wird rot und dann bleich",
+    "Er prüft das Blatt mit einer Kerze auf einem Schiffskoffer",
+    "Er schließt es mit dem Notizbuch ins Schreibpult"
+   ],
+   "runden": [
+    3,
+    6,
+    9
+   ],
+   "anzeigeMs": 1600,
+   "tipps": [
+    "† Erst die Zeichnung, dann der Hund, dann der Totenkopf. Am Ende verschwindet das Blatt im Schreibpult."
+   ],
+   "notiz": "Der Abend (Teil 1): Legrand findet kein Papier und zeichnet auf einem Fetzen aus der Westentasche. Er reicht die Zeichnung dem Freund am Feuer. Da stürmt der Neufundländer herein und legt dem Freund die Pfoten auf die Schultern. Danach sieht der Freund auf dem Blatt einen Totenkopf. Legrand will das Blatt ins Feuer werfen, da fällt sein Blick darauf: Er wird glühend rot, dann bleich. Er setzt sich mit einer Kerze auf einen Schiffskoffer und prüft das Blatt. Dann legt er es ins Notizbuch und verschließt beides im Schreibpult."
+  }
+ ],
+ "aufloesung": "Legrand starrt minutenlang auf das Blatt und dreht es nach allen Seiten. Er sagt kein Wort. Seine Begeisterung ist verschwunden; er wirkt nicht mürrisch, sondern nachdenklich. Der Freund verabschiedet sich lieber, statt wie geplant zu übernachten. Beim Abschied drückt ihm Legrand die Hand noch herzlicher als sonst.",
+ "belohnung": {
+  "ep": 100,
+  "perlen": 10,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Skarabäus",
+  "text": "So nennt Legrand seinen Käfer. Der Freund schlägt im Scherz den Namen „Scarabaeus caput hominis“ vor, „Menschenkopf-Käfer“."
+ },
+ "bildLoesung": "buecher/poe/bilder/gk_02b_die-kerze.svg"
+}

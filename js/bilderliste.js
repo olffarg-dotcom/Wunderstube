@@ -1,6 +1,6 @@
 // AUTOMATISCH ERZEUGT von tools/bilderliste.mjs – nicht von Hand ändern
 window.BILDERLISTE = {
- "erzeugt": "2026-12-14 09:15",
+ "erzeugt": "2026-12-14 09:23",
  "quellen": [
   "bildprompts-k01-k02.md",
   "bildprompts-k03.md",
@@ -20,66 +20,6 @@ window.BILDERLISTE = {
  ],
  "bilder": [
   {
-   "name": "ref_dupin",
-   "info": "Referenzbilder: keine",
-   "notiz": "Motiv: Buch: Meerschaumpfeife, grüne Brille (nur br_06); Aussehen †",
-   "prompt": "19th-century wood engraving illustration in the style of 1840s to 1870s book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (sea blues, grey-greens, ochre, faded brick red), warm aged-paper tone in the highlights, period-accurate 1840s clothing and objects. Character reference: a single figure, full body, standing, front view, plain light paper background, no scenery. A slender Parisian gentleman of about 35, dark hair, clean-shaven, thoughtful calm face, dark frock coat and waistcoat, holding a curved meerschaum pipe. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, weapons in use, horror, skeletons, bones, deformed hands, extra fingers, distorted faces, cluttered composition.",
-   "quelle": "bildprompts-poe.md",
-   "stand": "14.12.2026 (Entwurf)",
-   "abschnitt": "1. Referenzfiguren",
-   "art": "Referenz",
-   "kapitel": 0,
-   "status": "fehlt"
-  },
-  {
-   "name": "ref_fischer",
-   "info": "Referenzbilder: keine",
-   "notiz": "Motiv: Buch: wirkt sehr alt, Haar über Nacht weiß, zittert; Kleidung †",
-   "prompt": "19th-century wood engraving illustration in the style of 1840s to 1870s book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (sea blues, grey-greens, ochre, faded brick red), warm aged-paper tone in the highlights, period-accurate 1840s clothing and objects. Character reference: a single figure, full body, standing, front view, plain light paper background, no scenery. A Norwegian fisherman who looks very old although he is not, snow-white hair, weathered face, thin and trembling but upright, dark woollen fisherman's jacket and trousers. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, weapons in use, horror, skeletons, bones, deformed hands, extra fingers, distorted faces, cluttered composition.",
-   "quelle": "bildprompts-poe.md",
-   "stand": "14.12.2026 (Entwurf)",
-   "abschnitt": "1. Referenzfiguren",
-   "art": "Referenz",
-   "kapitel": 0,
-   "status": "fehlt"
-  },
-  {
-   "name": "ref_freund",
-   "info": "Referenzbilder: keine",
-   "notiz": "Motiv: Buch: Überzieher; alles andere †",
-   "prompt": "19th-century wood engraving illustration in the style of 1840s to 1870s book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (sea blues, grey-greens, ochre, faded brick red), warm aged-paper tone in the highlights, period-accurate 1840s clothing and objects. Character reference: a single figure, full body, standing, front view, plain light paper background, no scenery. His friend from the city, about 35, medium build, brown hair and short side whiskers, calm sensible face, grey-brown travelling coat over a waistcoat. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, weapons in use, horror, skeletons, bones, deformed hands, extra fingers, distorted faces, cluttered composition.",
-   "quelle": "bildprompts-poe.md",
-   "stand": "14.12.2026 (Entwurf)",
-   "abschnitt": "1. Referenzfiguren",
-   "art": "Referenz",
-   "kapitel": 0,
-   "status": "fehlt"
-  },
-  {
-   "name": "ref_jupiter",
-   "info": "Referenzbilder: keine",
-   "notiz": "Motiv: Buch: alt, groß und stark, Hosenträger; Aussehen sonst †; würdevoll, keine Karikatur",
-   "prompt": "19th-century wood engraving illustration in the style of 1840s to 1870s book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (sea blues, grey-greens, ochre, faded brick red), warm aged-paper tone in the highlights, period-accurate 1840s clothing and objects. Character reference: a single figure, full body, standing, front view, plain light paper background, no scenery. An elderly African-American man of about 60, tall and sturdy, short grey hair, kind, attentive and dignified expression, realistic and respectful portrayal, simple clean linen shirt, dark trousers held by suspenders. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, weapons in use, horror, skeletons, bones, deformed hands, extra fingers, distorted faces, cluttered composition, caricature, exaggerated or stereotyped facial features, minstrel imagery, servile posture.",
-   "quelle": "bildprompts-poe.md",
-   "stand": "14.12.2026 (Entwurf)",
-   "abschnitt": "1. Referenzfiguren",
-   "art": "Referenz",
-   "kapitel": 0,
-   "status": "fehlt"
-  },
-  {
-   "name": "ref_legrand",
-   "info": "Referenzbilder: keine",
-   "notiz": "Motiv: Buch: bleich, tiefliegende leuchtende Augen, verarmter Herr; Alter, Haare, Kleidung †",
-   "prompt": "19th-century wood engraving illustration in the style of 1840s to 1870s book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (sea blues, grey-greens, ochre, faded brick red), warm aged-paper tone in the highlights, period-accurate 1840s clothing and objects. Character reference: a single figure, full body, standing, front view, plain light paper background, no scenery. A slim gentleman of about 30, pale face, deep-set bright eyes, dark hair, clean-shaven, faded but well-cut dark frock coat, waistcoat, white shirt with loose neckcloth. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, weapons in use, horror, skeletons, bones, deformed hands, extra fingers, distorted faces, cluttered composition.",
-   "quelle": "bildprompts-poe.md",
-   "stand": "14.12.2026 (Entwurf)",
-   "abschnitt": "1. Referenzfiguren",
-   "art": "Referenz",
-   "kapitel": 0,
-   "status": "fehlt"
-  },
-  {
    "name": "ref_lieutenant",
    "info": "Referenzbilder: keine",
    "notiz": "",
@@ -89,30 +29,7 @@ window.BILDERLISTE = {
    "abschnitt": "6. Referenzbilder (erzeugt 24.11.2026)",
    "art": "Referenz",
    "kapitel": 0,
-   "status": "fehlt"
-  },
-  {
-   "name": "ref_minister",
-   "info": "Referenzbilder: keine",
-   "notiz": "Motiv: Buch: Dichter und Mathematiker, gähnt, gibt sich gelangweilt; Aussehen †",
-   "prompt": "19th-century wood engraving illustration in the style of 1840s to 1870s book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (sea blues, grey-greens, ochre, faded brick red), warm aged-paper tone in the highlights, period-accurate 1840s clothing and objects. Character reference: a single figure, full body, standing, front view, plain light paper background, no scenery. An elegant French minister of about 40, refined features, dark curly hair, languid bored posture, fine dark-green frock coat. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, weapons in use, horror, skeletons, bones, deformed hands, extra fingers, distorted faces, cluttered composition.",
-   "quelle": "bildprompts-poe.md",
-   "stand": "14.12.2026 (Entwurf)",
-   "abschnitt": "1. Referenzfiguren",
-   "art": "Referenz",
-   "kapitel": 0,
-   "status": "fehlt"
-  },
-  {
-   "name": "ref_praefekt",
-   "info": "Referenzbilder: keine",
-   "notiz": "Motiv: Buch: Pfeife, Notizbuch; Aussehen †",
-   "prompt": "19th-century wood engraving illustration in the style of 1840s to 1870s book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (sea blues, grey-greens, ochre, faded brick red), warm aged-paper tone in the highlights, period-accurate 1840s clothing and objects. Character reference: a single figure, full body, standing, front view, plain light paper background, no scenery. The Paris police prefect, about 50, stout, round clean-shaven face, bushy grey side whiskers, black official frock coat, top hat in hand. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, weapons in use, horror, skeletons, bones, deformed hands, extra fingers, distorted faces, cluttered composition.",
-   "quelle": "bildprompts-poe.md",
-   "stand": "14.12.2026 (Entwurf)",
-   "abschnitt": "1. Referenzfiguren",
-   "art": "Referenz",
-   "kapitel": 0,
+   "ordner": "bilder/kap00/",
    "status": "fehlt"
   },
   {
@@ -125,6 +42,7 @@ window.BILDERLISTE = {
    "abschnitt": "7. Szenen Kapitel 1 (Bd. 1, Kap. 1–6)",
    "art": "Szene",
    "kapitel": 1,
+   "ordner": "bilder/kap01/",
    "status": "spiel"
   },
   {
@@ -137,6 +55,7 @@ window.BILDERLISTE = {
    "abschnitt": "7. Szenen Kapitel 1 (Bd. 1, Kap. 1–6)",
    "art": "Szene",
    "kapitel": 1,
+   "ordner": "bilder/kap01/",
    "status": "spiel"
   },
   {
@@ -149,6 +68,7 @@ window.BILDERLISTE = {
    "abschnitt": "7. Szenen Kapitel 1 (Bd. 1, Kap. 1–6)",
    "art": "Szene",
    "kapitel": 1,
+   "ordner": "bilder/kap01/",
    "status": "spiel"
   },
   {
@@ -161,6 +81,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 1",
    "art": "Lösung",
    "kapitel": 1,
+   "ordner": "bilder/kap01/",
    "status": "spiel"
   },
   {
@@ -173,6 +94,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 1",
    "art": "Lösung",
    "kapitel": 1,
+   "ordner": "bilder/kap01/",
    "status": "spiel"
   },
   {
@@ -185,6 +107,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 1",
    "art": "Lösung",
    "kapitel": 1,
+   "ordner": "bilder/kap01/",
    "status": "spiel"
   },
   {
@@ -197,6 +120,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 1",
    "art": "Lösung",
    "kapitel": 1,
+   "ordner": "bilder/kap01/",
    "status": "spiel"
   },
   {
@@ -209,6 +133,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 1",
    "art": "Lösung",
    "kapitel": 1,
+   "ordner": "bilder/kap01/",
    "status": "spiel"
   },
   {
@@ -221,6 +146,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 1",
    "art": "Lösung",
    "kapitel": 1,
+   "ordner": "bilder/kap01/",
    "status": "spiel"
   },
   {
@@ -233,6 +159,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 1",
    "art": "Lösung",
    "kapitel": 1,
+   "ordner": "bilder/kap01/",
    "status": "spiel"
   },
   {
@@ -245,6 +172,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 2 (ersetzen die SVG-Platzhalter)",
    "art": "Szene",
    "kapitel": 2,
+   "ordner": "bilder/kap02/",
    "status": "spiel"
   },
   {
@@ -257,6 +185,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 2 (ersetzen die SVG-Platzhalter)",
    "art": "Szene",
    "kapitel": 2,
+   "ordner": "bilder/kap02/",
    "status": "spiel"
   },
   {
@@ -269,6 +198,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 2 (ersetzen die SVG-Platzhalter)",
    "art": "Szene",
    "kapitel": 2,
+   "ordner": "bilder/kap02/",
    "status": "spiel"
   },
   {
@@ -281,6 +211,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 2 (ersetzen die SVG-Platzhalter)",
    "art": "Szene",
    "kapitel": 2,
+   "ordner": "bilder/kap02/",
    "status": "spiel"
   },
   {
@@ -293,6 +224,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 2 (ersetzen die SVG-Platzhalter)",
    "art": "Szene",
    "kapitel": 2,
+   "ordner": "bilder/kap02/",
    "status": "spiel"
   },
   {
@@ -305,6 +237,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 2 (ersetzen die SVG-Platzhalter)",
    "art": "Szene",
    "kapitel": 2,
+   "ordner": "bilder/kap02/",
    "status": "spiel"
   },
   {
@@ -317,6 +250,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 2 (ersetzen die SVG-Platzhalter)",
    "art": "Szene",
    "kapitel": 2,
+   "ordner": "bilder/kap02/",
    "status": "spiel"
   },
   {
@@ -329,6 +263,7 @@ window.BILDERLISTE = {
    "abschnitt": "3. Lösungsbilder Kapitel 2",
    "art": "Lösung",
    "kapitel": 2,
+   "ordner": "bilder/kap02/",
    "status": "spiel"
   },
   {
@@ -341,6 +276,7 @@ window.BILDERLISTE = {
    "abschnitt": "3. Lösungsbilder Kapitel 2",
    "art": "Lösung",
    "kapitel": 2,
+   "ordner": "bilder/kap02/",
    "status": "spiel"
   },
   {
@@ -353,6 +289,7 @@ window.BILDERLISTE = {
    "abschnitt": "3. Lösungsbilder Kapitel 2",
    "art": "Lösung",
    "kapitel": 2,
+   "ordner": "bilder/kap02/",
    "status": "spiel"
   },
   {
@@ -365,6 +302,7 @@ window.BILDERLISTE = {
    "abschnitt": "3. Lösungsbilder Kapitel 2",
    "art": "Lösung",
    "kapitel": 2,
+   "ordner": "bilder/kap02/",
    "status": "spiel"
   },
   {
@@ -377,6 +315,7 @@ window.BILDERLISTE = {
    "abschnitt": "3. Lösungsbilder Kapitel 2",
    "art": "Lösung",
    "kapitel": 2,
+   "ordner": "bilder/kap02/",
    "status": "spiel"
   },
   {
@@ -389,6 +328,7 @@ window.BILDERLISTE = {
    "abschnitt": "3. Lösungsbilder Kapitel 2",
    "art": "Lösung",
    "kapitel": 2,
+   "ordner": "bilder/kap02/",
    "status": "spiel"
   },
   {
@@ -401,6 +341,7 @@ window.BILDERLISTE = {
    "abschnitt": "3. Lösungsbilder Kapitel 2",
    "art": "Lösung",
    "kapitel": 2,
+   "ordner": "bilder/kap02/",
    "status": "spiel"
   },
   {
@@ -413,6 +354,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 3 (ersetzen die Platzhalter)",
    "art": "Szene",
    "kapitel": 3,
+   "ordner": "bilder/kap03/",
    "status": "spiel"
   },
   {
@@ -425,6 +367,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 3 (ersetzen die Platzhalter)",
    "art": "Szene",
    "kapitel": 3,
+   "ordner": "bilder/kap03/",
    "status": "spiel"
   },
   {
@@ -437,6 +380,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 3 (ersetzen die Platzhalter)",
    "art": "Szene",
    "kapitel": 3,
+   "ordner": "bilder/kap03/",
    "status": "spiel"
   },
   {
@@ -449,6 +393,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 3 (ersetzen die Platzhalter)",
    "art": "Szene",
    "kapitel": 3,
+   "ordner": "bilder/kap03/",
    "status": "spiel"
   },
   {
@@ -461,6 +406,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 3 (ersetzen die Platzhalter)",
    "art": "Szene",
    "kapitel": 3,
+   "ordner": "bilder/kap03/",
    "status": "spiel"
   },
   {
@@ -473,6 +419,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 3 (ersetzen die Platzhalter)",
    "art": "Szene",
    "kapitel": 3,
+   "ordner": "bilder/kap03/",
    "status": "spiel"
   },
   {
@@ -485,6 +432,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 3 (ersetzen die Platzhalter)",
    "art": "Szene",
    "kapitel": 3,
+   "ordner": "bilder/kap03/",
    "status": "spiel"
   },
   {
@@ -497,6 +445,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 3 (ersetzen die Platzhalter)",
    "art": "Szene",
    "kapitel": 3,
+   "ordner": "bilder/kap03/",
    "status": "spiel"
   },
   {
@@ -509,6 +458,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 3",
    "art": "Lösung",
    "kapitel": 3,
+   "ordner": "bilder/kap03/",
    "status": "spiel"
   },
   {
@@ -521,6 +471,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 3",
    "art": "Lösung",
    "kapitel": 3,
+   "ordner": "bilder/kap03/",
    "status": "spiel"
   },
   {
@@ -533,6 +484,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 3",
    "art": "Lösung",
    "kapitel": 3,
+   "ordner": "bilder/kap03/",
    "status": "spiel"
   },
   {
@@ -545,6 +497,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 3",
    "art": "Lösung",
    "kapitel": 3,
+   "ordner": "bilder/kap03/",
    "status": "spiel"
   },
   {
@@ -557,6 +510,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 3",
    "art": "Lösung",
    "kapitel": 3,
+   "ordner": "bilder/kap03/",
    "status": "spiel"
   },
   {
@@ -569,6 +523,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 3",
    "art": "Lösung",
    "kapitel": 3,
+   "ordner": "bilder/kap03/",
    "status": "spiel"
   },
   {
@@ -581,6 +536,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 3",
    "art": "Lösung",
    "kapitel": 3,
+   "ordner": "bilder/kap03/",
    "status": "spiel"
   },
   {
@@ -593,6 +549,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 3",
    "art": "Lösung",
    "kapitel": 3,
+   "ordner": "bilder/kap03/",
    "status": "spiel"
   },
   {
@@ -605,6 +562,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 4",
    "art": "Szene",
    "kapitel": 4,
+   "ordner": "bilder/kap04/",
    "status": "spiel"
   },
   {
@@ -617,6 +575,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 4",
    "art": "Szene",
    "kapitel": 4,
+   "ordner": "bilder/kap04/",
    "status": "spiel"
   },
   {
@@ -629,6 +588,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 4",
    "art": "Szene",
    "kapitel": 4,
+   "ordner": "bilder/kap04/",
    "status": "spiel"
   },
   {
@@ -641,6 +601,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 4",
    "art": "Szene",
    "kapitel": 4,
+   "ordner": "bilder/kap04/",
    "status": "spiel"
   },
   {
@@ -653,6 +614,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 4",
    "art": "Szene",
    "kapitel": 4,
+   "ordner": "bilder/kap04/",
    "status": "spiel"
   },
   {
@@ -665,6 +627,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 4",
    "art": "Szene",
    "kapitel": 4,
+   "ordner": "bilder/kap04/",
    "status": "spiel"
   },
   {
@@ -677,6 +640,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 4",
    "art": "Szene",
    "kapitel": 4,
+   "ordner": "bilder/kap04/",
    "status": "spiel"
   },
   {
@@ -689,6 +653,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 4",
    "art": "Lösung",
    "kapitel": 4,
+   "ordner": "bilder/kap04/",
    "status": "spiel"
   },
   {
@@ -701,6 +666,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 4",
    "art": "Lösung",
    "kapitel": 4,
+   "ordner": "bilder/kap04/",
    "status": "spiel"
   },
   {
@@ -713,6 +679,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 4",
    "art": "Lösung",
    "kapitel": 4,
+   "ordner": "bilder/kap04/",
    "status": "spiel"
   },
   {
@@ -725,6 +692,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 4",
    "art": "Lösung",
    "kapitel": 4,
+   "ordner": "bilder/kap04/",
    "status": "spiel"
   },
   {
@@ -737,6 +705,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 4",
    "art": "Lösung",
    "kapitel": 4,
+   "ordner": "bilder/kap04/",
    "status": "spiel"
   },
   {
@@ -749,6 +718,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 4",
    "art": "Lösung",
    "kapitel": 4,
+   "ordner": "bilder/kap04/",
    "status": "spiel"
   },
   {
@@ -761,6 +731,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 4",
    "art": "Lösung",
    "kapitel": 4,
+   "ordner": "bilder/kap04/",
    "status": "spiel"
   },
   {
@@ -773,6 +744,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 5",
    "art": "Szene",
    "kapitel": 5,
+   "ordner": "bilder/kap05/",
    "status": "spiel"
   },
   {
@@ -785,6 +757,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 5",
    "art": "Szene",
    "kapitel": 5,
+   "ordner": "bilder/kap05/",
    "status": "spiel"
   },
   {
@@ -797,6 +770,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 5",
    "art": "Szene",
    "kapitel": 5,
+   "ordner": "bilder/kap05/",
    "status": "spiel"
   },
   {
@@ -809,6 +783,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 5",
    "art": "Szene",
    "kapitel": 5,
+   "ordner": "bilder/kap05/",
    "status": "spiel"
   },
   {
@@ -821,6 +796,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 5",
    "art": "Szene",
    "kapitel": 5,
+   "ordner": "bilder/kap05/",
    "status": "spiel"
   },
   {
@@ -833,6 +809,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 5",
    "art": "Szene",
    "kapitel": 5,
+   "ordner": "bilder/kap05/",
    "status": "spiel"
   },
   {
@@ -845,6 +822,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 5",
    "art": "Szene",
    "kapitel": 5,
+   "ordner": "bilder/kap05/",
    "status": "spiel"
   },
   {
@@ -857,6 +835,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 5",
    "art": "Szene",
    "kapitel": 5,
+   "ordner": "bilder/kap05/",
    "status": "spiel"
   },
   {
@@ -869,6 +848,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 5",
    "art": "Lösung",
    "kapitel": 5,
+   "ordner": "bilder/kap05/",
    "status": "spiel"
   },
   {
@@ -881,6 +861,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 5",
    "art": "Lösung",
    "kapitel": 5,
+   "ordner": "bilder/kap05/",
    "status": "spiel"
   },
   {
@@ -893,6 +874,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 5",
    "art": "Lösung",
    "kapitel": 5,
+   "ordner": "bilder/kap05/",
    "status": "spiel"
   },
   {
@@ -905,6 +887,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 5",
    "art": "Lösung",
    "kapitel": 5,
+   "ordner": "bilder/kap05/",
    "status": "spiel"
   },
   {
@@ -917,6 +900,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 5",
    "art": "Lösung",
    "kapitel": 5,
+   "ordner": "bilder/kap05/",
    "status": "spiel"
   },
   {
@@ -929,6 +913,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 5",
    "art": "Lösung",
    "kapitel": 5,
+   "ordner": "bilder/kap05/",
    "status": "spiel"
   },
   {
@@ -941,6 +926,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 5",
    "art": "Lösung",
    "kapitel": 5,
+   "ordner": "bilder/kap05/",
    "status": "spiel"
   },
   {
@@ -953,6 +939,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 5",
    "art": "Lösung",
    "kapitel": 5,
+   "ordner": "bilder/kap05/",
    "status": "spiel"
   },
   {
@@ -965,6 +952,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 6",
    "art": "Szene",
    "kapitel": 6,
+   "ordner": "bilder/kap06/",
    "status": "spiel"
   },
   {
@@ -977,6 +965,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 6",
    "art": "Szene",
    "kapitel": 6,
+   "ordner": "bilder/kap06/",
    "status": "spiel"
   },
   {
@@ -989,6 +978,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 6",
    "art": "Szene",
    "kapitel": 6,
+   "ordner": "bilder/kap06/",
    "status": "spiel"
   },
   {
@@ -1001,6 +991,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 6",
    "art": "Szene",
    "kapitel": 6,
+   "ordner": "bilder/kap06/",
    "status": "spiel"
   },
   {
@@ -1013,6 +1004,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 6",
    "art": "Szene",
    "kapitel": 6,
+   "ordner": "bilder/kap06/",
    "status": "spiel"
   },
   {
@@ -1025,6 +1017,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 6",
    "art": "Szene",
    "kapitel": 6,
+   "ordner": "bilder/kap06/",
    "status": "spiel"
   },
   {
@@ -1037,6 +1030,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 6",
    "art": "Lösung",
    "kapitel": 6,
+   "ordner": "bilder/kap06/",
    "status": "spiel"
   },
   {
@@ -1049,6 +1043,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 6",
    "art": "Lösung",
    "kapitel": 6,
+   "ordner": "bilder/kap06/",
    "status": "spiel"
   },
   {
@@ -1061,6 +1056,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 6",
    "art": "Lösung",
    "kapitel": 6,
+   "ordner": "bilder/kap06/",
    "status": "spiel"
   },
   {
@@ -1073,6 +1069,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 6",
    "art": "Lösung",
    "kapitel": 6,
+   "ordner": "bilder/kap06/",
    "status": "spiel"
   },
   {
@@ -1085,6 +1082,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 6",
    "art": "Lösung",
    "kapitel": 6,
+   "ordner": "bilder/kap06/",
    "status": "spiel"
   },
   {
@@ -1097,6 +1095,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 6",
    "art": "Lösung",
    "kapitel": 6,
+   "ordner": "bilder/kap06/",
    "status": "spiel"
   },
   {
@@ -1109,6 +1108,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 7",
    "art": "Szene",
    "kapitel": 7,
+   "ordner": "bilder/kap07/",
    "status": "spiel"
   },
   {
@@ -1121,6 +1121,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 7",
    "art": "Szene",
    "kapitel": 7,
+   "ordner": "bilder/kap07/",
    "status": "spiel"
   },
   {
@@ -1133,6 +1134,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 7",
    "art": "Szene",
    "kapitel": 7,
+   "ordner": "bilder/kap07/",
    "status": "spiel"
   },
   {
@@ -1145,6 +1147,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 7",
    "art": "Szene",
    "kapitel": 7,
+   "ordner": "bilder/kap07/",
    "status": "spiel"
   },
   {
@@ -1157,6 +1160,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 7",
    "art": "Szene",
    "kapitel": 7,
+   "ordner": "bilder/kap07/",
    "status": "spiel"
   },
   {
@@ -1169,6 +1173,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 7",
    "art": "Szene",
    "kapitel": 7,
+   "ordner": "bilder/kap07/",
    "status": "spiel"
   },
   {
@@ -1181,6 +1186,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 7",
    "art": "Szene",
    "kapitel": 7,
+   "ordner": "bilder/kap07/",
    "status": "spiel"
   },
   {
@@ -1193,6 +1199,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 7",
    "art": "Lösung",
    "kapitel": 7,
+   "ordner": "bilder/kap07/",
    "status": "spiel"
   },
   {
@@ -1205,6 +1212,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 7",
    "art": "Lösung",
    "kapitel": 7,
+   "ordner": "bilder/kap07/",
    "status": "spiel"
   },
   {
@@ -1217,6 +1225,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 7",
    "art": "Lösung",
    "kapitel": 7,
+   "ordner": "bilder/kap07/",
    "status": "spiel"
   },
   {
@@ -1229,6 +1238,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 7",
    "art": "Lösung",
    "kapitel": 7,
+   "ordner": "bilder/kap07/",
    "status": "spiel"
   },
   {
@@ -1241,6 +1251,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 7",
    "art": "Lösung",
    "kapitel": 7,
+   "ordner": "bilder/kap07/",
    "status": "spiel"
   },
   {
@@ -1253,6 +1264,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 7",
    "art": "Lösung",
    "kapitel": 7,
+   "ordner": "bilder/kap07/",
    "status": "spiel"
   },
   {
@@ -1265,6 +1277,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 7",
    "art": "Lösung",
    "kapitel": 7,
+   "ordner": "bilder/kap07/",
    "status": "spiel"
   },
   {
@@ -1277,6 +1290,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 8",
    "art": "Szene",
    "kapitel": 8,
+   "ordner": "bilder/kap08/",
    "status": "spiel"
   },
   {
@@ -1289,6 +1303,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 8",
    "art": "Szene",
    "kapitel": 8,
+   "ordner": "bilder/kap08/",
    "status": "spiel"
   },
   {
@@ -1301,6 +1316,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 8",
    "art": "Szene",
    "kapitel": 8,
+   "ordner": "bilder/kap08/",
    "status": "spiel"
   },
   {
@@ -1313,6 +1329,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 8",
    "art": "Szene",
    "kapitel": 8,
+   "ordner": "bilder/kap08/",
    "status": "spiel"
   },
   {
@@ -1325,6 +1342,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 8",
    "art": "Szene",
    "kapitel": 8,
+   "ordner": "bilder/kap08/",
    "status": "spiel"
   },
   {
@@ -1337,6 +1355,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 8",
    "art": "Szene",
    "kapitel": 8,
+   "ordner": "bilder/kap08/",
    "status": "spiel"
   },
   {
@@ -1349,6 +1368,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 8",
    "art": "Szene",
    "kapitel": 8,
+   "ordner": "bilder/kap08/",
    "status": "spiel"
   },
   {
@@ -1361,6 +1381,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 8",
    "art": "Lösung",
    "kapitel": 8,
+   "ordner": "bilder/kap08/",
    "status": "spiel"
   },
   {
@@ -1373,6 +1394,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 8",
    "art": "Lösung",
    "kapitel": 8,
+   "ordner": "bilder/kap08/",
    "status": "spiel"
   },
   {
@@ -1385,6 +1407,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 8",
    "art": "Lösung",
    "kapitel": 8,
+   "ordner": "bilder/kap08/",
    "status": "spiel"
   },
   {
@@ -1397,6 +1420,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 8",
    "art": "Lösung",
    "kapitel": 8,
+   "ordner": "bilder/kap08/",
    "status": "spiel"
   },
   {
@@ -1409,6 +1433,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 8",
    "art": "Lösung",
    "kapitel": 8,
+   "ordner": "bilder/kap08/",
    "status": "spiel"
   },
   {
@@ -1421,6 +1446,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 8",
    "art": "Lösung",
    "kapitel": 8,
+   "ordner": "bilder/kap08/",
    "status": "spiel"
   },
   {
@@ -1433,6 +1459,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 8",
    "art": "Lösung",
    "kapitel": 8,
+   "ordner": "bilder/kap08/",
    "status": "spiel"
   },
   {
@@ -1445,6 +1472,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 9",
    "art": "Szene",
    "kapitel": 9,
+   "ordner": "bilder/kap09/",
    "status": "spiel"
   },
   {
@@ -1457,6 +1485,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 9",
    "art": "Szene",
    "kapitel": 9,
+   "ordner": "bilder/kap09/",
    "status": "spiel"
   },
   {
@@ -1469,6 +1498,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 9",
    "art": "Szene",
    "kapitel": 9,
+   "ordner": "bilder/kap09/",
    "status": "spiel"
   },
   {
@@ -1481,6 +1511,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 9",
    "art": "Szene",
    "kapitel": 9,
+   "ordner": "bilder/kap09/",
    "status": "spiel"
   },
   {
@@ -1493,6 +1524,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 9",
    "art": "Szene",
    "kapitel": 9,
+   "ordner": "bilder/kap09/",
    "status": "spiel"
   },
   {
@@ -1505,6 +1537,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 9",
    "art": "Szene",
    "kapitel": 9,
+   "ordner": "bilder/kap09/",
    "status": "spiel"
   },
   {
@@ -1517,6 +1550,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 9",
    "art": "Szene",
    "kapitel": 9,
+   "ordner": "bilder/kap09/",
    "status": "spiel"
   },
   {
@@ -1529,6 +1563,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 9",
    "art": "Szene",
    "kapitel": 9,
+   "ordner": "bilder/kap09/",
    "status": "spiel"
   },
   {
@@ -1541,6 +1576,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 9",
    "art": "Lösung",
    "kapitel": 9,
+   "ordner": "bilder/kap09/",
    "status": "spiel"
   },
   {
@@ -1553,6 +1589,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 9",
    "art": "Lösung",
    "kapitel": 9,
+   "ordner": "bilder/kap09/",
    "status": "spiel"
   },
   {
@@ -1565,6 +1602,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 9",
    "art": "Lösung",
    "kapitel": 9,
+   "ordner": "bilder/kap09/",
    "status": "spiel"
   },
   {
@@ -1577,6 +1615,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 9",
    "art": "Lösung",
    "kapitel": 9,
+   "ordner": "bilder/kap09/",
    "status": "spiel"
   },
   {
@@ -1589,6 +1628,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 9",
    "art": "Lösung",
    "kapitel": 9,
+   "ordner": "bilder/kap09/",
    "status": "spiel"
   },
   {
@@ -1601,6 +1641,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 9",
    "art": "Lösung",
    "kapitel": 9,
+   "ordner": "bilder/kap09/",
    "status": "spiel"
   },
   {
@@ -1613,6 +1654,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 9",
    "art": "Lösung",
    "kapitel": 9,
+   "ordner": "bilder/kap09/",
    "status": "spiel"
   },
   {
@@ -1625,6 +1667,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 9",
    "art": "Lösung",
    "kapitel": 9,
+   "ordner": "bilder/kap09/",
    "status": "spiel"
   },
   {
@@ -1637,6 +1680,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 10",
    "art": "Szene",
    "kapitel": 10,
+   "ordner": "bilder/kap10/",
    "status": "spiel"
   },
   {
@@ -1649,6 +1693,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 10",
    "art": "Szene",
    "kapitel": 10,
+   "ordner": "bilder/kap10/",
    "status": "spiel"
   },
   {
@@ -1661,6 +1706,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 10",
    "art": "Szene",
    "kapitel": 10,
+   "ordner": "bilder/kap10/",
    "status": "spiel"
   },
   {
@@ -1673,6 +1719,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 10",
    "art": "Szene",
    "kapitel": 10,
+   "ordner": "bilder/kap10/",
    "status": "spiel"
   },
   {
@@ -1685,6 +1732,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 10",
    "art": "Szene",
    "kapitel": 10,
+   "ordner": "bilder/kap10/",
    "status": "spiel"
   },
   {
@@ -1697,6 +1745,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 10",
    "art": "Szene",
    "kapitel": 10,
+   "ordner": "bilder/kap10/",
    "status": "spiel"
   },
   {
@@ -1709,6 +1758,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 10",
    "art": "Szene",
    "kapitel": 10,
+   "ordner": "bilder/kap10/",
    "status": "spiel"
   },
   {
@@ -1721,6 +1771,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 10",
    "art": "Szene",
    "kapitel": 10,
+   "ordner": "bilder/kap10/",
    "status": "spiel"
   },
   {
@@ -1733,6 +1784,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 10",
    "art": "Lösung",
    "kapitel": 10,
+   "ordner": "bilder/kap10/",
    "status": "spiel"
   },
   {
@@ -1745,6 +1797,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 10",
    "art": "Lösung",
    "kapitel": 10,
+   "ordner": "bilder/kap10/",
    "status": "spiel"
   },
   {
@@ -1757,6 +1810,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 10",
    "art": "Lösung",
    "kapitel": 10,
+   "ordner": "bilder/kap10/",
    "status": "spiel"
   },
   {
@@ -1769,6 +1823,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 10",
    "art": "Lösung",
    "kapitel": 10,
+   "ordner": "bilder/kap10/",
    "status": "spiel"
   },
   {
@@ -1781,6 +1836,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 10",
    "art": "Lösung",
    "kapitel": 10,
+   "ordner": "bilder/kap10/",
    "status": "spiel"
   },
   {
@@ -1793,6 +1849,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 10",
    "art": "Lösung",
    "kapitel": 10,
+   "ordner": "bilder/kap10/",
    "status": "spiel"
   },
   {
@@ -1805,6 +1862,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 10",
    "art": "Lösung",
    "kapitel": 10,
+   "ordner": "bilder/kap10/",
    "status": "spiel"
   },
   {
@@ -1817,6 +1875,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 10",
    "art": "Lösung",
    "kapitel": 10,
+   "ordner": "bilder/kap10/",
    "status": "spiel"
   },
   {
@@ -1829,6 +1888,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 11",
    "art": "Szene",
    "kapitel": 11,
+   "ordner": "bilder/kap11/",
    "status": "spiel"
   },
   {
@@ -1841,6 +1901,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 11",
    "art": "Szene",
    "kapitel": 11,
+   "ordner": "bilder/kap11/",
    "status": "spiel"
   },
   {
@@ -1853,6 +1914,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 11",
    "art": "Szene",
    "kapitel": 11,
+   "ordner": "bilder/kap11/",
    "status": "spiel"
   },
   {
@@ -1865,6 +1927,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 11",
    "art": "Szene",
    "kapitel": 11,
+   "ordner": "bilder/kap11/",
    "status": "spiel"
   },
   {
@@ -1877,6 +1940,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 11",
    "art": "Szene",
    "kapitel": 11,
+   "ordner": "bilder/kap11/",
    "status": "spiel"
   },
   {
@@ -1889,6 +1953,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 11",
    "art": "Szene",
    "kapitel": 11,
+   "ordner": "bilder/kap11/",
    "status": "spiel"
   },
   {
@@ -1901,6 +1966,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 11",
    "art": "Szene",
    "kapitel": 11,
+   "ordner": "bilder/kap11/",
    "status": "spiel"
   },
   {
@@ -1913,6 +1979,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 11",
    "art": "Szene",
    "kapitel": 11,
+   "ordner": "bilder/kap11/",
    "status": "spiel"
   },
   {
@@ -1925,6 +1992,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 11",
    "art": "Szene",
    "kapitel": 11,
+   "ordner": "bilder/kap11/",
    "status": "spiel"
   },
   {
@@ -1937,6 +2005,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 11",
    "art": "Lösung",
    "kapitel": 11,
+   "ordner": "bilder/kap11/",
    "status": "spiel"
   },
   {
@@ -1949,6 +2018,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 11",
    "art": "Lösung",
    "kapitel": 11,
+   "ordner": "bilder/kap11/",
    "status": "spiel"
   },
   {
@@ -1961,6 +2031,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 11",
    "art": "Lösung",
    "kapitel": 11,
+   "ordner": "bilder/kap11/",
    "status": "spiel"
   },
   {
@@ -1973,6 +2044,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 11",
    "art": "Lösung",
    "kapitel": 11,
+   "ordner": "bilder/kap11/",
    "status": "spiel"
   },
   {
@@ -1985,6 +2057,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 11",
    "art": "Lösung",
    "kapitel": 11,
+   "ordner": "bilder/kap11/",
    "status": "spiel"
   },
   {
@@ -1997,6 +2070,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 11",
    "art": "Lösung",
    "kapitel": 11,
+   "ordner": "bilder/kap11/",
    "status": "spiel"
   },
   {
@@ -2009,6 +2083,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 11",
    "art": "Lösung",
    "kapitel": 11,
+   "ordner": "bilder/kap11/",
    "status": "spiel"
   },
   {
@@ -2021,6 +2096,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 11",
    "art": "Lösung",
    "kapitel": 11,
+   "ordner": "bilder/kap11/",
    "status": "spiel"
   },
   {
@@ -2033,6 +2109,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 11",
    "art": "Lösung",
    "kapitel": 11,
+   "ordner": "bilder/kap11/",
    "status": "spiel"
   },
   {
@@ -2045,6 +2122,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 12",
    "art": "Szene",
    "kapitel": 12,
+   "ordner": "bilder/kap12/",
    "status": "spiel"
   },
   {
@@ -2057,6 +2135,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 12",
    "art": "Szene",
    "kapitel": 12,
+   "ordner": "bilder/kap12/",
    "status": "spiel"
   },
   {
@@ -2069,6 +2148,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 12",
    "art": "Szene",
    "kapitel": 12,
+   "ordner": "bilder/kap12/",
    "status": "spiel"
   },
   {
@@ -2081,6 +2161,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 12",
    "art": "Szene",
    "kapitel": 12,
+   "ordner": "bilder/kap12/",
    "status": "spiel"
   },
   {
@@ -2093,6 +2174,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 12",
    "art": "Szene",
    "kapitel": 12,
+   "ordner": "bilder/kap12/",
    "status": "spiel"
   },
   {
@@ -2105,6 +2187,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 12",
    "art": "Szene",
    "kapitel": 12,
+   "ordner": "bilder/kap12/",
    "status": "spiel"
   },
   {
@@ -2117,6 +2200,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 12",
    "art": "Lösung",
    "kapitel": 12,
+   "ordner": "bilder/kap12/",
    "status": "spiel"
   },
   {
@@ -2129,6 +2213,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 12",
    "art": "Lösung",
    "kapitel": 12,
+   "ordner": "bilder/kap12/",
    "status": "spiel"
   },
   {
@@ -2141,6 +2226,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 12",
    "art": "Lösung",
    "kapitel": 12,
+   "ordner": "bilder/kap12/",
    "status": "spiel"
   },
   {
@@ -2153,6 +2239,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 12",
    "art": "Lösung",
    "kapitel": 12,
+   "ordner": "bilder/kap12/",
    "status": "spiel"
   },
   {
@@ -2165,6 +2252,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 12",
    "art": "Lösung",
    "kapitel": 12,
+   "ordner": "bilder/kap12/",
    "status": "spiel"
   },
   {
@@ -2177,6 +2265,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 12",
    "art": "Lösung",
    "kapitel": 12,
+   "ordner": "bilder/kap12/",
    "status": "spiel"
   },
   {
@@ -2189,6 +2278,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 13",
    "art": "Szene",
    "kapitel": 13,
+   "ordner": "bilder/kap13/",
    "status": "spiel"
   },
   {
@@ -2201,6 +2291,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 13",
    "art": "Szene",
    "kapitel": 13,
+   "ordner": "bilder/kap13/",
    "status": "spiel"
   },
   {
@@ -2213,6 +2304,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 13",
    "art": "Szene",
    "kapitel": 13,
+   "ordner": "bilder/kap13/",
    "status": "spiel"
   },
   {
@@ -2225,6 +2317,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 13",
    "art": "Szene",
    "kapitel": 13,
+   "ordner": "bilder/kap13/",
    "status": "spiel"
   },
   {
@@ -2237,6 +2330,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 13",
    "art": "Szene",
    "kapitel": 13,
+   "ordner": "bilder/kap13/",
    "status": "spiel"
   },
   {
@@ -2249,6 +2343,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 13",
    "art": "Szene",
    "kapitel": 13,
+   "ordner": "bilder/kap13/",
    "status": "spiel"
   },
   {
@@ -2261,6 +2356,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 13",
    "art": "Szene",
    "kapitel": 13,
+   "ordner": "bilder/kap13/",
    "status": "spiel"
   },
   {
@@ -2273,6 +2369,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 13",
    "art": "Szene",
    "kapitel": 13,
+   "ordner": "bilder/kap13/",
    "status": "spiel"
   },
   {
@@ -2285,6 +2382,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 13",
    "art": "Szene",
    "kapitel": 13,
+   "ordner": "bilder/kap13/",
    "status": "spiel"
   },
   {
@@ -2297,6 +2395,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 13",
    "art": "Lösung",
    "kapitel": 13,
+   "ordner": "bilder/kap13/",
    "status": "spiel"
   },
   {
@@ -2309,6 +2408,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 13",
    "art": "Lösung",
    "kapitel": 13,
+   "ordner": "bilder/kap13/",
    "status": "spiel"
   },
   {
@@ -2321,6 +2421,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 13",
    "art": "Lösung",
    "kapitel": 13,
+   "ordner": "bilder/kap13/",
    "status": "spiel"
   },
   {
@@ -2333,6 +2434,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 13",
    "art": "Lösung",
    "kapitel": 13,
+   "ordner": "bilder/kap13/",
    "status": "spiel"
   },
   {
@@ -2345,6 +2447,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 13",
    "art": "Lösung",
    "kapitel": 13,
+   "ordner": "bilder/kap13/",
    "status": "spiel"
   },
   {
@@ -2357,6 +2460,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 13",
    "art": "Lösung",
    "kapitel": 13,
+   "ordner": "bilder/kap13/",
    "status": "spiel"
   },
   {
@@ -2369,6 +2473,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 13",
    "art": "Lösung",
    "kapitel": 13,
+   "ordner": "bilder/kap13/",
    "status": "spiel"
   },
   {
@@ -2381,6 +2486,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 13",
    "art": "Lösung",
    "kapitel": 13,
+   "ordner": "bilder/kap13/",
    "status": "spiel"
   },
   {
@@ -2393,6 +2499,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 13",
    "art": "Lösung",
    "kapitel": 13,
+   "ordner": "bilder/kap13/",
    "status": "spiel"
   },
   {
@@ -2405,6 +2512,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 14",
    "art": "Szene",
    "kapitel": 14,
+   "ordner": "bilder/kap14/",
    "status": "spiel"
   },
   {
@@ -2417,6 +2525,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 14",
    "art": "Szene",
    "kapitel": 14,
+   "ordner": "bilder/kap14/",
    "status": "spiel"
   },
   {
@@ -2429,6 +2538,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 14",
    "art": "Szene",
    "kapitel": 14,
+   "ordner": "bilder/kap14/",
    "status": "spiel"
   },
   {
@@ -2441,6 +2551,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 14",
    "art": "Szene",
    "kapitel": 14,
+   "ordner": "bilder/kap14/",
    "status": "spiel"
   },
   {
@@ -2453,6 +2564,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 14",
    "art": "Szene",
    "kapitel": 14,
+   "ordner": "bilder/kap14/",
    "status": "spiel"
   },
   {
@@ -2465,6 +2577,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 14",
    "art": "Szene",
    "kapitel": 14,
+   "ordner": "bilder/kap14/",
    "status": "spiel"
   },
   {
@@ -2477,6 +2590,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 14",
    "art": "Szene",
    "kapitel": 14,
+   "ordner": "bilder/kap14/",
    "status": "spiel"
   },
   {
@@ -2489,6 +2603,7 @@ window.BILDERLISTE = {
    "abschnitt": "1. Szenenbilder Kapitel 14",
    "art": "Szene",
    "kapitel": 14,
+   "ordner": "bilder/kap14/",
    "status": "spiel"
   },
   {
@@ -2501,6 +2616,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 14",
    "art": "Lösung",
    "kapitel": 14,
+   "ordner": "bilder/kap14/",
    "status": "spiel"
   },
   {
@@ -2513,6 +2629,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 14",
    "art": "Lösung",
    "kapitel": 14,
+   "ordner": "bilder/kap14/",
    "status": "spiel"
   },
   {
@@ -2525,6 +2642,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 14",
    "art": "Lösung",
    "kapitel": 14,
+   "ordner": "bilder/kap14/",
    "status": "spiel"
   },
   {
@@ -2537,6 +2655,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 14",
    "art": "Lösung",
    "kapitel": 14,
+   "ordner": "bilder/kap14/",
    "status": "spiel"
   },
   {
@@ -2549,6 +2668,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 14",
    "art": "Lösung",
    "kapitel": 14,
+   "ordner": "bilder/kap14/",
    "status": "spiel"
   },
   {
@@ -2561,6 +2681,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 14",
    "art": "Lösung",
    "kapitel": 14,
+   "ordner": "bilder/kap14/",
    "status": "spiel"
   },
   {
@@ -2573,6 +2694,7 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 14",
    "art": "Lösung",
    "kapitel": 14,
+   "ordner": "bilder/kap14/",
    "status": "spiel"
   },
   {
@@ -2585,7 +2707,749 @@ window.BILDERLISTE = {
    "abschnitt": "2. Lösungsbilder Kapitel 14",
    "art": "Lösung",
    "kapitel": 14,
+   "ordner": "bilder/kap14/",
    "status": "spiel"
+  },
+  {
+   "name": "ref_dupin",
+   "info": "Referenzbilder: keine",
+   "notiz": "Motiv: Buch: Meerschaumpfeife, grüne Brille (nur br_06); Aussehen †",
+   "prompt": "19th-century wood engraving illustration in the style of 1840s to 1870s book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (sea blues, grey-greens, ochre, faded brick red), warm aged-paper tone in the highlights, period-accurate 1840s clothing and objects. Character reference: a single figure, full body, standing, front view, plain light paper background, no scenery. A slender Parisian gentleman of about 35, dark hair, clean-shaven, thoughtful calm face, dark frock coat and waistcoat, holding a curved meerschaum pipe. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, weapons in use, horror, skeletons, bones, deformed hands, extra fingers, distorted faces, cluttered composition.",
+   "quelle": "bildprompts-poe.md",
+   "stand": "14.12.2026 (Entwurf)",
+   "abschnitt": "1. Referenzfiguren",
+   "art": "Referenz",
+   "kapitel": 100,
+   "ordner": "buecher/poe/bilder/",
+   "status": "fehlt"
+  },
+  {
+   "name": "ref_fischer",
+   "info": "Referenzbilder: keine",
+   "notiz": "Motiv: Buch: wirkt sehr alt, Haar über Nacht weiß, zittert; Kleidung †",
+   "prompt": "19th-century wood engraving illustration in the style of 1840s to 1870s book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (sea blues, grey-greens, ochre, faded brick red), warm aged-paper tone in the highlights, period-accurate 1840s clothing and objects. Character reference: a single figure, full body, standing, front view, plain light paper background, no scenery. A Norwegian fisherman who looks very old although he is not, snow-white hair, weathered face, thin and trembling but upright, dark woollen fisherman's jacket and trousers. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, weapons in use, horror, skeletons, bones, deformed hands, extra fingers, distorted faces, cluttered composition.",
+   "quelle": "bildprompts-poe.md",
+   "stand": "14.12.2026 (Entwurf)",
+   "abschnitt": "1. Referenzfiguren",
+   "art": "Referenz",
+   "kapitel": 100,
+   "ordner": "buecher/poe/bilder/",
+   "status": "fehlt"
+  },
+  {
+   "name": "ref_freund",
+   "info": "Referenzbilder: keine",
+   "notiz": "Motiv: Buch: Überzieher; alles andere †",
+   "prompt": "19th-century wood engraving illustration in the style of 1840s to 1870s book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (sea blues, grey-greens, ochre, faded brick red), warm aged-paper tone in the highlights, period-accurate 1840s clothing and objects. Character reference: a single figure, full body, standing, front view, plain light paper background, no scenery. His friend from the city, about 35, medium build, brown hair and short side whiskers, calm sensible face, grey-brown travelling coat over a waistcoat. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, weapons in use, horror, skeletons, bones, deformed hands, extra fingers, distorted faces, cluttered composition.",
+   "quelle": "bildprompts-poe.md",
+   "stand": "14.12.2026 (Entwurf)",
+   "abschnitt": "1. Referenzfiguren",
+   "art": "Referenz",
+   "kapitel": 100,
+   "ordner": "buecher/poe/bilder/",
+   "status": "fehlt"
+  },
+  {
+   "name": "ref_jupiter",
+   "info": "Referenzbilder: keine",
+   "notiz": "Motiv: Buch: alt, groß und stark, Hosenträger; Aussehen sonst †; würdevoll, keine Karikatur",
+   "prompt": "19th-century wood engraving illustration in the style of 1840s to 1870s book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (sea blues, grey-greens, ochre, faded brick red), warm aged-paper tone in the highlights, period-accurate 1840s clothing and objects. Character reference: a single figure, full body, standing, front view, plain light paper background, no scenery. An elderly African-American man of about 60, tall and sturdy, short grey hair, kind, attentive and dignified expression, realistic and respectful portrayal, simple clean linen shirt, dark trousers held by suspenders. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, weapons in use, horror, skeletons, bones, deformed hands, extra fingers, distorted faces, cluttered composition, caricature, exaggerated or stereotyped facial features, minstrel imagery, servile posture.",
+   "quelle": "bildprompts-poe.md",
+   "stand": "14.12.2026 (Entwurf)",
+   "abschnitt": "1. Referenzfiguren",
+   "art": "Referenz",
+   "kapitel": 100,
+   "ordner": "buecher/poe/bilder/",
+   "status": "fehlt"
+  },
+  {
+   "name": "ref_legrand",
+   "info": "Referenzbilder: keine",
+   "notiz": "Motiv: Buch: bleich, tiefliegende leuchtende Augen, verarmter Herr; Alter, Haare, Kleidung †",
+   "prompt": "19th-century wood engraving illustration in the style of 1840s to 1870s book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (sea blues, grey-greens, ochre, faded brick red), warm aged-paper tone in the highlights, period-accurate 1840s clothing and objects. Character reference: a single figure, full body, standing, front view, plain light paper background, no scenery. A slim gentleman of about 30, pale face, deep-set bright eyes, dark hair, clean-shaven, faded but well-cut dark frock coat, waistcoat, white shirt with loose neckcloth. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, weapons in use, horror, skeletons, bones, deformed hands, extra fingers, distorted faces, cluttered composition.",
+   "quelle": "bildprompts-poe.md",
+   "stand": "14.12.2026 (Entwurf)",
+   "abschnitt": "1. Referenzfiguren",
+   "art": "Referenz",
+   "kapitel": 100,
+   "ordner": "buecher/poe/bilder/",
+   "status": "fehlt"
+  },
+  {
+   "name": "ref_minister",
+   "info": "Referenzbilder: keine",
+   "notiz": "Motiv: Buch: Dichter und Mathematiker, gähnt, gibt sich gelangweilt; Aussehen †",
+   "prompt": "19th-century wood engraving illustration in the style of 1840s to 1870s book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (sea blues, grey-greens, ochre, faded brick red), warm aged-paper tone in the highlights, period-accurate 1840s clothing and objects. Character reference: a single figure, full body, standing, front view, plain light paper background, no scenery. An elegant French minister of about 40, refined features, dark curly hair, languid bored posture, fine dark-green frock coat. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, weapons in use, horror, skeletons, bones, deformed hands, extra fingers, distorted faces, cluttered composition.",
+   "quelle": "bildprompts-poe.md",
+   "stand": "14.12.2026 (Entwurf)",
+   "abschnitt": "1. Referenzfiguren",
+   "art": "Referenz",
+   "kapitel": 100,
+   "ordner": "buecher/poe/bilder/",
+   "status": "fehlt"
+  },
+  {
+   "name": "ref_praefekt",
+   "info": "Referenzbilder: keine",
+   "notiz": "Motiv: Buch: Pfeife, Notizbuch; Aussehen †",
+   "prompt": "19th-century wood engraving illustration in the style of 1840s to 1870s book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (sea blues, grey-greens, ochre, faded brick red), warm aged-paper tone in the highlights, period-accurate 1840s clothing and objects. Character reference: a single figure, full body, standing, front view, plain light paper background, no scenery. The Paris police prefect, about 50, stout, round clean-shaven face, bushy grey side whiskers, black official frock coat, top hat in hand. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, weapons in use, horror, skeletons, bones, deformed hands, extra fingers, distorted faces, cluttered composition.",
+   "quelle": "bildprompts-poe.md",
+   "stand": "14.12.2026 (Entwurf)",
+   "abschnitt": "1. Referenzfiguren",
+   "art": "Referenz",
+   "kapitel": 100,
+   "ordner": "buecher/poe/bilder/",
+   "status": "fehlt"
+  },
+  {
+   "name": "gk_01_die-huette",
+   "info": "Referenzbilder: ref_legrand, ref_freund, ref_jupiter · Goldkäfer, Teil 1",
+   "notiz": "",
+   "prompt": "19th-century wood engraving illustration in the style of 1840s to 1870s book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (sea blues, grey-greens, ochre, faded brick red), warm aged-paper tone in the highlights, period-accurate 1840s clothing and objects. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Use the uploaded images as references for the characters' faces and clothing. Characters: (1) a slim gentleman of about 30, pale face, deep-set bright eyes, dark hair, clean-shaven, faded but well-cut dark frock coat, waistcoat, white shirt with loose neckcloth; (2) his friend from the city, about 35, medium build, brown hair and short side whiskers, calm sensible face, grey-brown travelling coat over a waistcoat; (3) an elderly African-American man of about 60, tall and sturdy, short grey hair, kind, attentive and dignified expression, realistic and respectful portrayal, simple clean linen shirt, dark trousers held by suspenders. Scene: inside a simple wooden hut on a sandy island, rough plank walls, a stone fireplace, a small table with ink and quill, shelves with books and insect boxes, a ship's chest in a corner; a bright fire burns; the pale gentleman talks with enthusiasm and gestures as if describing something small; his friend warms his hands at the fire; the elderly man prepares supper at the hearth with a pan. Camera: medium-wide shot at eye level. Lighting: warm firelight, cold blue dusk in the small window. Composition: the three men around the fireplace. All four corners show only plank wall or floor: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, weapons in use, horror, skeletons, bones, deformed hands, extra fingers, distorted faces, cluttered composition, caricature, exaggerated or stereotyped facial features, minstrel imagery, servile posture.",
+   "quelle": "bildprompts-poe.md",
+   "stand": "14.12.2026 (Entwurf)",
+   "abschnitt": "Der Goldkäfer",
+   "art": "Szene",
+   "kapitel": 101,
+   "ordner": "buecher/poe/bilder/",
+   "status": "fehlt"
+  },
+  {
+   "name": "gk_02_die-zeichnung",
+   "info": "Referenzbilder: ref_freund, ref_legrand · Goldkäfer, Teil 1",
+   "notiz": "",
+   "prompt": "19th-century wood engraving illustration in the style of 1840s to 1870s book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (sea blues, grey-greens, ochre, faded brick red), warm aged-paper tone in the highlights, period-accurate 1840s clothing and objects. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Use the uploaded images as references for the characters' faces and clothing. Characters: (1) his friend from the city, about 35, medium build, brown hair and short side whiskers, calm sensible face, grey-brown travelling coat over a waistcoat; (2) a large black Newfoundland dog; (3) a slim gentleman of about 30, pale face, deep-set bright eyes, dark hair, clean-shaven, faded but well-cut dark frock coat, waistcoat, white shirt with loose neckcloth. Scene: inside a simple wooden hut on a sandy island, rough plank walls, a stone fireplace, a small table with ink and quill, shelves with books and insect boxes, a ship's chest in a corner; a large black Newfoundland dog has burst in and joyfully puts its front paws on the shoulders of the friend sitting by the fire, who holds a small yellowish scrap of paper in his lowered right hand near the flames; the gentleman sits at the table with quill and ink and looks on. Camera: medium shot. Lighting: warm firelight. Composition: the dog and the seated friend in the centre, the scrap near the fire. All four corners show only plank wall or floor: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, weapons in use, horror, skeletons, bones, deformed hands, extra fingers, distorted faces, cluttered composition, visible drawing on the paper.",
+   "quelle": "bildprompts-poe.md",
+   "stand": "14.12.2026 (Entwurf)",
+   "abschnitt": "Der Goldkäfer",
+   "art": "Szene",
+   "kapitel": 101,
+   "ordner": "buecher/poe/bilder/",
+   "status": "fehlt"
+  },
+  {
+   "name": "gk_03_jupiters-besuch",
+   "info": "Referenzbilder: ref_jupiter, ref_freund · Goldkäfer, Teil 1",
+   "notiz": "",
+   "prompt": "19th-century wood engraving illustration in the style of 1840s to 1870s book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (sea blues, grey-greens, ochre, faded brick red), warm aged-paper tone in the highlights, period-accurate 1840s clothing and objects. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Use the uploaded images as references for the characters' faces and clothing. Characters: (1) an elderly African-American man of about 60, tall and sturdy, short grey hair, kind, attentive and dignified expression, realistic and respectful portrayal, simple clean linen shirt, dark trousers held by suspenders; (2) his friend from the city, about 35, medium build, brown hair and short side whiskers, calm sensible face, grey-brown travelling coat over a waistcoat. Scene: a modest room in an 1840s town house in Charleston with a window to a street; the elderly man stands with a worried, earnest face and hands a folded letter to the friend, who looks at him with concern. Camera: medium shot at eye level. Lighting: soft daylight from the window. Composition: the letter passing between the two men in the centre. All four corners show only wall or floor: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, weapons in use, horror, skeletons, bones, deformed hands, extra fingers, distorted faces, cluttered composition, caricature, exaggerated or stereotyped facial features, minstrel imagery, servile posture.",
+   "quelle": "bildprompts-poe.md",
+   "stand": "14.12.2026 (Entwurf)",
+   "abschnitt": "Der Goldkäfer",
+   "art": "Szene",
+   "kapitel": 101,
+   "ordner": "buecher/poe/bilder/",
+   "status": "fehlt"
+  },
+  {
+   "name": "gk_04_sichel-und-spaten",
+   "info": "Referenzbilder: ref_freund, ref_jupiter · Goldkäfer, Teil 2",
+   "notiz": "",
+   "prompt": "19th-century wood engraving illustration in the style of 1840s to 1870s book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (sea blues, grey-greens, ochre, faded brick red), warm aged-paper tone in the highlights, period-accurate 1840s clothing and objects. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Use the uploaded images as references for the characters' faces and clothing. Characters: (1) his friend from the city, about 35, medium build, brown hair and short side whiskers, calm sensible face, grey-brown travelling coat over a waistcoat; (2) an elderly African-American man of about 60, tall and sturdy, short grey hair, kind, attentive and dignified expression, realistic and respectful portrayal, simple clean linen shirt, dark trousers held by suspenders. Scene: a small sailing boat drawn up on a sandy beach at a narrow sound; in the boat lie a scythe and two brand-new spades; the friend points at them questioningly, the elderly man answers with an open, puzzled gesture. Camera: medium-wide shot. Lighting: clear afternoon light. Composition: the tools in the boat in the foreground. All four corners show only sand, water or sky: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, weapons in use, horror, skeletons, bones, deformed hands, extra fingers, distorted faces, cluttered composition, caricature, exaggerated or stereotyped facial features, minstrel imagery, servile posture.",
+   "quelle": "bildprompts-poe.md",
+   "stand": "14.12.2026 (Entwurf)",
+   "abschnitt": "Der Goldkäfer",
+   "art": "Szene",
+   "kapitel": 101,
+   "ordner": "buecher/poe/bilder/",
+   "status": "fehlt"
+  },
+  {
+   "name": "gk_05_der-weg",
+   "info": "Referenzbilder: ref_legrand, ref_jupiter, ref_freund · Goldkäfer, Teil 2",
+   "notiz": "",
+   "prompt": "19th-century wood engraving illustration in the style of 1840s to 1870s book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (sea blues, grey-greens, ochre, faded brick red), warm aged-paper tone in the highlights, period-accurate 1840s clothing and objects. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Use the uploaded images as references for the characters' faces and clothing. Characters: (1) a slim gentleman of about 30, pale face, deep-set bright eyes, dark hair, clean-shaven, faded but well-cut dark frock coat, waistcoat, white shirt with loose neckcloth; (2) an elderly African-American man of about 60, tall and sturdy, short grey hair, kind, attentive and dignified expression, realistic and respectful portrayal, simple clean linen shirt, dark trousers held by suspenders; (3) his friend from the city, about 35, medium build, brown hair and short side whiskers, calm sensible face, grey-brown travelling coat over a waistcoat; (4) a large black Newfoundland dog. Scene: evening in a wild, lonely hill country; three men and a large black dog walk in a line along a path; the elderly man carries a scythe and two spades; the friend carries two dark lanterns; the pale gentleman in front swings a small golden beetle on a string. Camera: wide shot from the side. Lighting: low golden evening sun. Composition: the line of walkers against the hills. All four corners show only sky or rocks: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, weapons in use, horror, skeletons, bones, deformed hands, extra fingers, distorted faces, cluttered composition, caricature, exaggerated or stereotyped facial features, minstrel imagery, servile posture.",
+   "quelle": "bildprompts-poe.md",
+   "stand": "14.12.2026 (Entwurf)",
+   "abschnitt": "Der Goldkäfer",
+   "art": "Szene",
+   "kapitel": 101,
+   "ordner": "buecher/poe/bilder/",
+   "status": "fehlt"
+  },
+  {
+   "name": "gk_06_der-siebente-ast",
+   "info": "Referenzbilder: ref_legrand, ref_freund · Goldkäfer, Teil 2",
+   "notiz": "",
+   "prompt": "19th-century wood engraving illustration in the style of 1840s to 1870s book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (sea blues, grey-greens, ochre, faded brick red), warm aged-paper tone in the highlights, period-accurate 1840s clothing and objects. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Use the uploaded images as references for the characters' faces and clothing. Characters: (1) a slim gentleman of about 30, pale face, deep-set bright eyes, dark hair, clean-shaven, faded but well-cut dark frock coat, waistcoat, white shirt with loose neckcloth; (2) his friend from the city, about 35, medium build, brown hair and short side whiskers, calm sensible face, grey-brown travelling coat over a waistcoat. Scene: view from below into the enormous crown of a tulip tree; high up, far out on a thick branch, a small climbing figure is barely visible in the foliage; at the foot of the tree two men look up tensely. Camera: low-angle shot from the ground. Lighting: last golden light in the crown, dusk below. Composition: the vast crown with the tiny climber high up. All four corners show only leaves or sky: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, weapons in use, horror, skeletons, bones, deformed hands, extra fingers, distorted faces, cluttered composition, falling, skull.",
+   "quelle": "bildprompts-poe.md",
+   "stand": "14.12.2026 (Entwurf)",
+   "abschnitt": "Der Goldkäfer",
+   "art": "Szene",
+   "kapitel": 101,
+   "ordner": "buecher/poe/bilder/",
+   "status": "fehlt"
+  },
+  {
+   "name": "gk_07_die-erste-grube",
+   "info": "Referenzbilder: ref_legrand, ref_jupiter, ref_freund · Goldkäfer, Teil 2",
+   "notiz": "",
+   "prompt": "19th-century wood engraving illustration in the style of 1840s to 1870s book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (sea blues, grey-greens, ochre, faded brick red), warm aged-paper tone in the highlights, period-accurate 1840s clothing and objects. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Use the uploaded images as references for the characters' faces and clothing. Characters: (1) a slim gentleman of about 30, pale face, deep-set bright eyes, dark hair, clean-shaven, faded but well-cut dark frock coat, waistcoat, white shirt with loose neckcloth; (2) an elderly African-American man of about 60, tall and sturdy, short grey hair, kind, attentive and dignified expression, realistic and respectful portrayal, simple clean linen shirt, dark trousers held by suspenders; (3) his friend from the city, about 35, medium build, brown hair and short side whiskers, calm sensible face, grey-brown travelling coat over a waistcoat; (4) a large black Newfoundland dog. Scene: night under the giant tulip tree; two lanterns on the ground light a round pit; three men dig with spades; a large black dog sits at the edge of the pit. Camera: medium-wide shot. Lighting: warm lantern light, deep night shadows. Composition: the lit pit in the centre. All four corners show only darkness or roots: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, weapons in use, horror, skeletons, bones, deformed hands, extra fingers, distorted faces, cluttered composition, caricature, exaggerated or stereotyped facial features, minstrel imagery, servile posture.",
+   "quelle": "bildprompts-poe.md",
+   "stand": "14.12.2026 (Entwurf)",
+   "abschnitt": "Der Goldkäfer",
+   "art": "Szene",
+   "kapitel": 101,
+   "ordner": "buecher/poe/bilder/",
+   "status": "fehlt"
+  },
+  {
+   "name": "gk_08_drei-zoll-nach-westen",
+   "info": "Referenzbilder: ref_legrand, ref_freund · Goldkäfer, Teil 2–3",
+   "notiz": "",
+   "prompt": "19th-century wood engraving illustration in the style of 1840s to 1870s book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (sea blues, grey-greens, ochre, faded brick red), warm aged-paper tone in the highlights, period-accurate 1840s clothing and objects. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Use the uploaded images as references for the characters' faces and clothing. Characters: (1) a slim gentleman of about 30, pale face, deep-set bright eyes, dark hair, clean-shaven, faded but well-cut dark frock coat, waistcoat, white shirt with loose neckcloth; (2) his friend from the city, about 35, medium build, brown hair and short side whiskers, calm sensible face, grey-brown travelling coat over a waistcoat. Scene: night at the foot of the giant tree; the gentleman kneels and drives a wooden peg into the ground a short distance beside an old peg; a measuring tape runs from the trunk; the friend holds a lantern above him. Camera: medium shot, low. Lighting: lantern light. Composition: the peg, the tape and the hands in the centre. All four corners show only ground or darkness: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, weapons in use, horror, skeletons, bones, deformed hands, extra fingers, distorted faces, cluttered composition.",
+   "quelle": "bildprompts-poe.md",
+   "stand": "14.12.2026 (Entwurf)",
+   "abschnitt": "Der Goldkäfer",
+   "art": "Szene",
+   "kapitel": 101,
+   "ordner": "buecher/poe/bilder/",
+   "status": "fehlt"
+  },
+  {
+   "name": "gk_09_zweimal-durch-die-nacht",
+   "info": "Referenzbilder: ref_jupiter, ref_legrand, ref_freund · Goldkäfer, Teil 3",
+   "notiz": "",
+   "prompt": "19th-century wood engraving illustration in the style of 1840s to 1870s book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (sea blues, grey-greens, ochre, faded brick red), warm aged-paper tone in the highlights, period-accurate 1840s clothing and objects. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Use the uploaded images as references for the characters' faces and clothing. Characters: (1) an elderly African-American man of about 60, tall and sturdy, short grey hair, kind, attentive and dignified expression, realistic and respectful portrayal, simple clean linen shirt, dark trousers held by suspenders; (2) a slim gentleman of about 30, pale face, deep-set bright eyes, dark hair, clean-shaven, faded but well-cut dark frock coat, waistcoat, white shirt with loose neckcloth; (3) his friend from the city, about 35, medium build, brown hair and short side whiskers, calm sensible face, grey-brown travelling coat over a waistcoat. Scene: night, moonlight on a forest path; three men carry a heavy iron-bound chest between them by its rings. Camera: medium-wide shot from the side. Lighting: cold moonlight, one lantern. Composition: the chest and the three men in the centre. All four corners show only trees or sky: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, weapons in use, horror, skeletons, bones, deformed hands, extra fingers, distorted faces, cluttered composition, caricature, exaggerated or stereotyped facial features, minstrel imagery, servile posture.",
+   "quelle": "bildprompts-poe.md",
+   "stand": "14.12.2026 (Entwurf)",
+   "abschnitt": "Der Goldkäfer",
+   "art": "Szene",
+   "kapitel": 101,
+   "ordner": "buecher/poe/bilder/",
+   "status": "fehlt"
+  },
+  {
+   "name": "gk_10_das-verzeichnis",
+   "info": "Referenzbilder: ref_legrand, ref_freund, ref_jupiter · Goldkäfer, Teil 3",
+   "notiz": "",
+   "prompt": "19th-century wood engraving illustration in the style of 1840s to 1870s book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (sea blues, grey-greens, ochre, faded brick red), warm aged-paper tone in the highlights, period-accurate 1840s clothing and objects. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Use the uploaded images as references for the characters' faces and clothing. Characters: (1) a slim gentleman of about 30, pale face, deep-set bright eyes, dark hair, clean-shaven, faded but well-cut dark frock coat, waistcoat, white shirt with loose neckcloth; (2) his friend from the city, about 35, medium build, brown hair and short side whiskers, calm sensible face, grey-brown travelling coat over a waistcoat; (3) an elderly African-American man of about 60, tall and sturdy, short grey hair, kind, attentive and dignified expression, realistic and respectful portrayal, simple clean linen shirt, dark trousers held by suspenders. Scene: inside a simple wooden hut on a sandy island, rough plank walls, a stone fireplace, a small table with ink and quill, shelves with books and insect boxes, a ship's chest in a corner; on the table sorted heaps: gold coins, sparkling gemstones, gold chains, old pocket watches, a golden punch bowl; the two gentlemen count and write a list; the elderly man looks on in wonder. Camera: medium-wide shot. Lighting: daylight through the window. Composition: the treasure on the table in the centre. All four corners show only plank wall: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, weapons in use, horror, skeletons, bones, deformed hands, extra fingers, distorted faces, cluttered composition, caricature, exaggerated or stereotyped facial features, minstrel imagery, servile posture, readable writing.",
+   "quelle": "bildprompts-poe.md",
+   "stand": "14.12.2026 (Entwurf)",
+   "abschnitt": "Der Goldkäfer",
+   "art": "Szene",
+   "kapitel": 101,
+   "ordner": "buecher/poe/bilder/",
+   "status": "fehlt"
+  },
+  {
+   "name": "gk_11_das-pergament",
+   "info": "Referenzbilder: ref_legrand · Goldkäfer, Teil 3",
+   "notiz": "",
+   "prompt": "19th-century wood engraving illustration in the style of 1840s to 1870s book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (sea blues, grey-greens, ochre, faded brick red), warm aged-paper tone in the highlights, period-accurate 1840s clothing and objects. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Use the uploaded images as references for the characters' faces and clothing. Characters: (1) a slim gentleman of about 30, pale face, deep-set bright eyes, dark hair, clean-shaven, faded but well-cut dark frock coat, waistcoat, white shirt with loose neckcloth. Scene: inside a simple wooden hut on a sandy island, rough plank walls, a stone fireplace, a small table with ink and quill, shelves with books and insect boxes, a ship's chest in a corner; the gentleman holds a small yellowed piece of parchment close to the fire; on it, a faint reddish-brown outline of a skull begins to appear. Camera: medium close-up. Lighting: warm firelight. Composition: the parchment and the flames in the centre. All four corners show only fireplace stone: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, weapons in use, horror, skeletons, bones, deformed hands, extra fingers, distorted faces, cluttered composition.",
+   "quelle": "bildprompts-poe.md",
+   "stand": "14.12.2026 (Entwurf)",
+   "abschnitt": "Der Goldkäfer",
+   "art": "Szene",
+   "kapitel": 101,
+   "ordner": "buecher/poe/bilder/",
+   "status": "fehlt"
+  },
+  {
+   "name": "gk_12_die-geheimschrift",
+   "info": "Referenzbilder: ref_legrand, ref_freund · Goldkäfer, Teil 3–4",
+   "notiz": "",
+   "prompt": "19th-century wood engraving illustration in the style of 1840s to 1870s book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (sea blues, grey-greens, ochre, faded brick red), warm aged-paper tone in the highlights, period-accurate 1840s clothing and objects. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Use the uploaded images as references for the characters' faces and clothing. Characters: (1) a slim gentleman of about 30, pale face, deep-set bright eyes, dark hair, clean-shaven, faded but well-cut dark frock coat, waistcoat, white shirt with loose neckcloth; (2) his friend from the city, about 35, medium build, brown hair and short side whiskers, calm sensible face, grey-brown travelling coat over a waistcoat. Scene: inside a simple wooden hut on a sandy island, rough plank walls, a stone fireplace, a small table with ink and quill, shelves with books and insect boxes, a ship's chest in a corner, at night; by candlelight the gentleman points at a parchment covered with rows of red marks; his friend leans over it puzzled; on the table sheets of paper with tally marks and a tin pan. Camera: medium shot. Lighting: candlelight. Composition: the parchment and the pointing finger in the centre. All four corners show only darkness: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, weapons in use, horror, skeletons, bones, deformed hands, extra fingers, distorted faces, cluttered composition, readable letters, readable numbers.",
+   "quelle": "bildprompts-poe.md",
+   "stand": "14.12.2026 (Entwurf)",
+   "abschnitt": "Der Goldkäfer",
+   "art": "Szene",
+   "kapitel": 101,
+   "ordner": "buecher/poe/bilder/",
+   "status": "fehlt"
+  },
+  {
+   "name": "gk_13_des-teufels-sitz",
+   "info": "Referenzbilder: ref_legrand · Goldkäfer, Teil 4",
+   "notiz": "",
+   "prompt": "19th-century wood engraving illustration in the style of 1840s to 1870s book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (sea blues, grey-greens, ochre, faded brick red), warm aged-paper tone in the highlights, period-accurate 1840s clothing and objects. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Use the uploaded images as references for the characters' faces and clothing. Characters: (1) a slim gentleman of about 30, pale face, deep-set bright eyes, dark hair, clean-shaven, faded but well-cut dark frock coat, waistcoat, white shirt with loose neckcloth. Scene: the gentleman sits on a narrow ledge on the east side of a tall irregular rock, the ledge shaped like a deep armchair; he looks through a brass telescope over a wooded landscape with one giant tree in the distance. Camera: medium-wide shot from the side. Lighting: clear daylight. Composition: the seated figure with telescope on the rock. All four corners show only sky: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, weapons in use, horror, skeletons, bones, deformed hands, extra fingers, distorted faces, cluttered composition.",
+   "quelle": "bildprompts-poe.md",
+   "stand": "14.12.2026 (Entwurf)",
+   "abschnitt": "Der Goldkäfer",
+   "art": "Szene",
+   "kapitel": 101,
+   "ordner": "buecher/poe/bilder/",
+   "status": "fehlt"
+  },
+  {
+   "name": "gk_01b_der-goldkaefer",
+   "info": "Referenzbilder: keine · Goldkäfer, Teil 1",
+   "notiz": "Motiv: Der Goldkäfer (Auflösung L1).",
+   "prompt": "19th-century wood engraving illustration in the style of 1840s to 1870s book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (sea blues, grey-greens, ochre, faded brick red), warm aged-paper tone in the highlights, period-accurate 1840s clothing and objects. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Scene: close-up of a beetle lying on a piece of linen: brilliant gold-coloured, about the size of a walnut, with two small jet-black round spots near one end of its back and a single larger black spot at the other end; glossy hard wing cases like polished gold. Camera: macro close-up from above at a slight angle. Lighting: warm candlelight, golden reflections. Composition: the beetle large in the centre. All four corners show only linen and dark table wood: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, weapons in use, horror, skeletons, bones, deformed hands, extra fingers, distorted faces, cluttered composition, people, hands.",
+   "quelle": "bildprompts-poe.md",
+   "stand": "14.12.2026 (Entwurf)",
+   "abschnitt": "Der Goldkäfer",
+   "art": "Lösung",
+   "kapitel": 101,
+   "ordner": "buecher/poe/bilder/",
+   "status": "fehlt"
+  },
+  {
+   "name": "gk_02b_die-kerze",
+   "info": "Referenzbilder: ref_legrand · Goldkäfer, Teil 1",
+   "notiz": "Motiv: Legrand prüft das Blatt (Auflösung L2).",
+   "prompt": "19th-century wood engraving illustration in the style of 1840s to 1870s book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (sea blues, grey-greens, ochre, faded brick red), warm aged-paper tone in the highlights, period-accurate 1840s clothing and objects. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Use the uploaded images as references for the characters' faces and clothing. Characters: (1) a slim gentleman of about 30, pale face, deep-set bright eyes, dark hair, clean-shaven, faded but well-cut dark frock coat, waistcoat, white shirt with loose neckcloth. Scene: inside a simple wooden hut on a sandy island, rough plank walls, a stone fireplace, a small table with ink and quill, shelves with books and insect boxes, a ship's chest in a corner; the pale gentleman sits alone in the far corner of the room on a ship's chest, holding a burning candle and turning a small yellowed scrap of parchment, staring at it intently. Camera: medium shot. Lighting: single candle, deep shadows. Composition: the face and the scrap lit by the candle. All four corners show only darkness: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, weapons in use, horror, skeletons, bones, deformed hands, extra fingers, distorted faces, cluttered composition, visible drawing, skull.",
+   "quelle": "bildprompts-poe.md",
+   "stand": "14.12.2026 (Entwurf)",
+   "abschnitt": "Der Goldkäfer",
+   "art": "Lösung",
+   "kapitel": 101,
+   "ordner": "buecher/poe/bilder/",
+   "status": "fehlt"
+  },
+  {
+   "name": "gk_03b_der-brief",
+   "info": "Referenzbilder: keine · Goldkäfer, Teil 1",
+   "notiz": "Motiv: Legrands Brief (Auflösung L3).",
+   "prompt": "19th-century wood engraving illustration in the style of 1840s to 1870s book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (sea blues, grey-greens, ochre, faded brick red), warm aged-paper tone in the highlights, period-accurate 1840s clothing and objects. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Scene: a folded handwritten letter lying open on a wooden desk beside a quill and an inkwell; the handwriting is only suggested by fine grey lines. Camera: close-up from above. Lighting: soft daylight. Composition: the letter in the centre. All four corners show only desk wood: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, weapons in use, horror, skeletons, bones, deformed hands, extra fingers, distorted faces, cluttered composition, readable writing, people.",
+   "quelle": "bildprompts-poe.md",
+   "stand": "14.12.2026 (Entwurf)",
+   "abschnitt": "Der Goldkäfer",
+   "art": "Lösung",
+   "kapitel": 101,
+   "ordner": "buecher/poe/bilder/",
+   "status": "fehlt"
+  },
+  {
+   "name": "gk_04b_das-versprechen",
+   "info": "Referenzbilder: ref_legrand, ref_freund · Goldkäfer, Teil 2",
+   "notiz": "Motiv: Das Versprechen (Auflösung L4).",
+   "prompt": "19th-century wood engraving illustration in the style of 1840s to 1870s book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (sea blues, grey-greens, ochre, faded brick red), warm aged-paper tone in the highlights, period-accurate 1840s clothing and objects. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Use the uploaded images as references for the characters' faces and clothing. Characters: (1) a slim gentleman of about 30, pale face, deep-set bright eyes, dark hair, clean-shaven, faded but well-cut dark frock coat, waistcoat, white shirt with loose neckcloth; (2) his friend from the city, about 35, medium build, brown hair and short side whiskers, calm sensible face, grey-brown travelling coat over a waistcoat. Scene: inside a simple wooden hut on a sandy island, rough plank walls, a stone fireplace, a small table with ink and quill, shelves with books and insect boxes, a ship's chest in a corner; the pale gentleman with deep-set shining eyes holds out his hand to his friend as if giving his word; on the table a glass case with a golden beetle inside. Camera: medium shot. Lighting: afternoon light through the door. Composition: the hands and the glass case in the centre. All four corners show only plank wall: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, weapons in use, horror, skeletons, bones, deformed hands, extra fingers, distorted faces, cluttered composition.",
+   "quelle": "bildprompts-poe.md",
+   "stand": "14.12.2026 (Entwurf)",
+   "abschnitt": "Der Goldkäfer",
+   "art": "Lösung",
+   "kapitel": 101,
+   "ordner": "buecher/poe/bilder/",
+   "status": "fehlt"
+  },
+  {
+   "name": "gk_05b_der-tulpenbaum",
+   "info": "Referenzbilder: keine · Goldkäfer, Teil 2",
+   "notiz": "Motiv: Der Tulpenbaum (Auflösung L5).",
+   "prompt": "19th-century wood engraving illustration in the style of 1840s to 1870s book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (sea blues, grey-greens, ochre, faded brick red), warm aged-paper tone in the highlights, period-accurate 1840s clothing and objects. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Scene: on a rocky plateau near a mountain top, overgrown with brambles, a gigantic tulip tree stands among eight or ten smaller oaks and towers over them all, with a wide majestic crown; huge boulders lean against tree trunks, deep ravines around. Camera: wide shot from below. Lighting: last red sunlight on the tree crown. Composition: the giant tree in the centre. All four corners show only sky or rocks: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, weapons in use, horror, skeletons, bones, deformed hands, extra fingers, distorted faces, cluttered composition, people.",
+   "quelle": "bildprompts-poe.md",
+   "stand": "14.12.2026 (Entwurf)",
+   "abschnitt": "Der Goldkäfer",
+   "art": "Lösung",
+   "kapitel": 101,
+   "ordner": "buecher/poe/bilder/",
+   "status": "fehlt"
+  },
+  {
+   "name": "gk_06b_der-kaefer-am-faden",
+   "info": "Referenzbilder: keine · Goldkäfer, Teil 2",
+   "notiz": "Motiv: Der Käfer am Faden (Auflösung L6).",
+   "prompt": "19th-century wood engraving illustration in the style of 1840s to 1870s book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (sea blues, grey-greens, ochre, faded brick red), warm aged-paper tone in the highlights, period-accurate 1840s clothing and objects. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Scene: a golden beetle hangs freely on a thin string between dark leaves and branches, glittering like a polished golden ball in the last rays of the setting sun. Camera: close-up. Lighting: warm last sunlight against dark foliage. Composition: the shining beetle in the centre. All four corners show only leaves: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, weapons in use, horror, skeletons, bones, deformed hands, extra fingers, distorted faces, cluttered composition, people, skull.",
+   "quelle": "bildprompts-poe.md",
+   "stand": "14.12.2026 (Entwurf)",
+   "abschnitt": "Der Goldkäfer",
+   "art": "Lösung",
+   "kapitel": 101,
+   "ordner": "buecher/poe/bilder/",
+   "status": "fehlt"
+  },
+  {
+   "name": "gk_07b_links-oder-rechts",
+   "info": "Referenzbilder: ref_jupiter, ref_legrand · Goldkäfer, Teil 2",
+   "notiz": "Motiv: Links oder rechts (Auflösung L7).",
+   "prompt": "19th-century wood engraving illustration in the style of 1840s to 1870s book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (sea blues, grey-greens, ochre, faded brick red), warm aged-paper tone in the highlights, period-accurate 1840s clothing and objects. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Use the uploaded images as references for the characters' faces and clothing. Characters: (1) an elderly African-American man of about 60, tall and sturdy, short grey hair, kind, attentive and dignified expression, realistic and respectful portrayal, simple clean linen shirt, dark trousers held by suspenders; (2) a slim gentleman of about 30, pale face, deep-set bright eyes, dark hair, clean-shaven, faded but well-cut dark frock coat, waistcoat, white shirt with loose neckcloth. Scene: night, lantern light under the tulip tree; the elderly man holds one hand over his right eye and looks surprised and thoughtful; the pale gentleman laughs with relief and raises his arms. Camera: medium shot. Lighting: warm lantern light. Composition: the two faces in the centre. All four corners show only darkness: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, weapons in use, horror, skeletons, bones, deformed hands, extra fingers, distorted faces, cluttered composition, caricature, exaggerated or stereotyped facial features, minstrel imagery, servile posture.",
+   "quelle": "bildprompts-poe.md",
+   "stand": "14.12.2026 (Entwurf)",
+   "abschnitt": "Der Goldkäfer",
+   "art": "Lösung",
+   "kapitel": 101,
+   "ordner": "buecher/poe/bilder/",
+   "status": "fehlt"
+  },
+  {
+   "name": "gk_08b_die-kiste",
+   "info": "Referenzbilder: keine · Goldkäfer, Teil 2–3",
+   "notiz": "Motiv: Die Kiste (Auflösung L8).",
+   "prompt": "19th-century wood engraving illustration in the style of 1840s to 1870s book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (sea blues, grey-greens, ochre, faded brick red), warm aged-paper tone in the highlights, period-accurate 1840s clothing and objects. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Scene: an open oblong wooden chest bound with riveted iron bands, with iron rings on its sides, sits in a pit, filled to the brim with gold coins, jewels, chains and watches that sparkle in lantern light. Camera: close-up from above at an angle. Lighting: warm lantern light, dazzling golden reflections. Composition: the open chest filling the frame. All four corners show only earth: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, weapons in use, horror, skeletons, bones, deformed hands, extra fingers, distorted faces, cluttered composition, people, bones.",
+   "quelle": "bildprompts-poe.md",
+   "stand": "14.12.2026 (Entwurf)",
+   "abschnitt": "Der Goldkäfer",
+   "art": "Lösung",
+   "kapitel": 101,
+   "ordner": "buecher/poe/bilder/",
+   "status": "fehlt"
+  },
+  {
+   "name": "gk_09b_morgenrot",
+   "info": "Referenzbilder: keine · Goldkäfer, Teil 3",
+   "notiz": "Motiv: Das Morgenrot (Auflösung L9).",
+   "prompt": "19th-century wood engraving illustration in the style of 1840s to 1870s book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (sea blues, grey-greens, ochre, faded brick red), warm aged-paper tone in the highlights, period-accurate 1840s clothing and objects. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Scene: the small wooden hut in a thicket of myrtle at dawn; in front of it three full sacks and an iron-bound chest; the first red light touches the treetops. Camera: wide shot. Lighting: first rosy dawn light. Composition: the hut with chest and sacks. All four corners show only sky or myrtle bushes: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, weapons in use, horror, skeletons, bones, deformed hands, extra fingers, distorted faces, cluttered composition, people.",
+   "quelle": "bildprompts-poe.md",
+   "stand": "14.12.2026 (Entwurf)",
+   "abschnitt": "Der Goldkäfer",
+   "art": "Lösung",
+   "kapitel": 101,
+   "ordner": "buecher/poe/bilder/",
+   "status": "fehlt"
+  },
+  {
+   "name": "gk_10b_die-edelsteine",
+   "info": "Referenzbilder: keine · Goldkäfer, Teil 3",
+   "notiz": "Motiv: Die Edelsteine (Auflösung L10).",
+   "prompt": "19th-century wood engraving illustration in the style of 1840s to 1870s book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (sea blues, grey-greens, ochre, faded brick red), warm aged-paper tone in the highlights, period-accurate 1840s clothing and objects. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Scene: close-up of loose gemstones on dark cloth: clear diamonds, red rubies, green emeralds, blue sapphires and a single shimmering opal. Camera: macro close-up from above. Lighting: soft daylight. Composition: the gems in the centre. All four corners show only dark cloth: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, weapons in use, horror, skeletons, bones, deformed hands, extra fingers, distorted faces, cluttered composition, people.",
+   "quelle": "bildprompts-poe.md",
+   "stand": "14.12.2026 (Entwurf)",
+   "abschnitt": "Der Goldkäfer",
+   "art": "Lösung",
+   "kapitel": 101,
+   "ordner": "buecher/poe/bilder/",
+   "status": "fehlt"
+  },
+  {
+   "name": "gk_11b_totenkopf-und-zicklein",
+   "info": "Referenzbilder: keine · Goldkäfer, Teil 3",
+   "notiz": "Motiv: Totenkopf und Zicklein (Auflösung L11).",
+   "prompt": "19th-century wood engraving illustration in the style of 1840s to 1870s book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (sea blues, grey-greens, ochre, faded brick red), warm aged-paper tone in the highlights, period-accurate 1840s clothing and objects. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Scene: an old oblong piece of parchment: in one corner a small drawn skull, in the diagonally opposite corner a small drawn young goat (kid); between them rows of tiny red marks that only suggest symbols. Camera: flat view from above. Lighting: warm light. Composition: the parchment filling the frame. All four corners show only dark table wood: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, weapons in use, horror, skeletons, bones, deformed hands, extra fingers, distorted faces, cluttered composition, readable letters, readable numbers, people.",
+   "quelle": "bildprompts-poe.md",
+   "stand": "14.12.2026 (Entwurf)",
+   "abschnitt": "Der Goldkäfer",
+   "art": "Lösung",
+   "kapitel": 101,
+   "ordner": "buecher/poe/bilder/",
+   "status": "fehlt"
+  },
+  {
+   "name": "gk_12b_der-schluessel",
+   "info": "Referenzbilder: keine · Goldkäfer, Teil 3–4",
+   "notiz": "Motiv: Der Schlüssel (Auflösung L12). Die lesbare Tabelle legt das Spiel darüber.",
+   "prompt": "19th-century wood engraving illustration in the style of 1840s to 1870s book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (sea blues, grey-greens, ochre, faded brick red), warm aged-paper tone in the highlights, period-accurate 1840s clothing and objects. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Scene: a sheet of paper on a table with a neat two-column table drawn in ink, the entries only suggested by fine strokes; beside it a small tin pan and a quill. Camera: flat view from above. Lighting: warm candlelight. Composition: the sheet in the centre. All four corners show only table wood: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, weapons in use, horror, skeletons, bones, deformed hands, extra fingers, distorted faces, cluttered composition, readable letters, readable numbers, people.",
+   "quelle": "bildprompts-poe.md",
+   "stand": "14.12.2026 (Entwurf)",
+   "abschnitt": "Der Goldkäfer",
+   "art": "Lösung",
+   "kapitel": 101,
+   "ordner": "buecher/poe/bilder/",
+   "status": "fehlt"
+  },
+  {
+   "name": "gk_13b_der-weisse-fleck",
+   "info": "Referenzbilder: keine · Goldkäfer, Teil 4",
+   "notiz": "Motiv: Der weiße Fleck (Auflösung L13).",
+   "prompt": "19th-century wood engraving illustration in the style of 1840s to 1870s book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (sea blues, grey-greens, ochre, faded brick red), warm aged-paper tone in the highlights, period-accurate 1840s clothing and objects. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Scene: view through a telescope: a circular image framed by black, showing a round gap in the foliage of a distant giant tree, and in the middle of the gap a small indistinct white spot. Camera: telescope view. Lighting: daylight. Composition: the white spot in the centre of the circle. All four corners show only black telescope frame: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, weapons in use, horror, skeletons, bones, deformed hands, extra fingers, distorted faces, cluttered composition, skull details, people.",
+   "quelle": "bildprompts-poe.md",
+   "stand": "14.12.2026 (Entwurf)",
+   "abschnitt": "Der Goldkäfer",
+   "art": "Lösung",
+   "kapitel": 101,
+   "ordner": "buecher/poe/bilder/",
+   "status": "fehlt"
+  },
+  {
+   "name": "br_01_besuch-im-dunkeln",
+   "info": "Referenzbilder: ref_dupin, ref_praefekt · Der entwendete Brief",
+   "notiz": "",
+   "prompt": "19th-century wood engraving illustration in the style of 1840s to 1870s book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (sea blues, grey-greens, ochre, faded brick red), warm aged-paper tone in the highlights, period-accurate 1840s clothing and objects. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Use the uploaded images as references for the characters' faces and clothing. Characters: (1) a slender Parisian gentleman of about 35, dark hair, clean-shaven, thoughtful calm face, dark frock coat and waistcoat, holding a curved meerschaum pipe; (2) his companion, about 35, fair hair, neat moustache, attentive face, dark-blue frock coat; (3) the Paris police prefect, about 50, stout, round clean-shaven face, bushy grey side whiskers, black official frock coat, top hat in hand. Scene: a small back library room on the third floor of a Paris house in the 1840s, bookshelves, two armchairs, pipe smoke, almost dark; two men sit smoking in armchairs; in the open door stands the stout prefect, lit from the corridor. Camera: medium-wide shot. Lighting: dim, only light from the corridor and a glowing pipe. Composition: the prefect in the bright door frame. All four corners show only bookshelves or darkness: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, weapons in use, horror, skeletons, bones, deformed hands, extra fingers, distorted faces, cluttered composition.",
+   "quelle": "bildprompts-poe.md",
+   "stand": "14.12.2026 (Entwurf)",
+   "abschnitt": "Der entwendete Brief",
+   "art": "Szene",
+   "kapitel": 102,
+   "ordner": "buecher/poe/bilder/",
+   "status": "fehlt"
+  },
+  {
+   "name": "br_02_der-brief-im-boudoir",
+   "info": "Referenzbilder: ref_minister · Der entwendete Brief",
+   "notiz": "",
+   "prompt": "19th-century wood engraving illustration in the style of 1840s to 1870s book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (sea blues, grey-greens, ochre, faded brick red), warm aged-paper tone in the highlights, period-accurate 1840s clothing and objects. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Use the uploaded images as references for the characters' faces and clothing. Characters: (1) an elegant French minister of about 40, refined features, dark curly hair, languid bored posture, fine dark-green frock coat. Scene: a luxurious royal boudoir of the 1840s; on a small table lies a letter, address side up; the elegant minister casually lays a second, similar letter beside it; in the background a noble lady in a silk dress stands rigidly, her face turned away. Camera: medium shot. Lighting: soft daylight through silk curtains. Composition: the two letters and the minister's hand. All four corners show only curtains or wall: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, weapons in use, horror, skeletons, bones, deformed hands, extra fingers, distorted faces, cluttered composition, crown, readable writing.",
+   "quelle": "bildprompts-poe.md",
+   "stand": "14.12.2026 (Entwurf)",
+   "abschnitt": "Der entwendete Brief",
+   "art": "Szene",
+   "kapitel": 102,
+   "ordner": "buecher/poe/bilder/",
+   "status": "fehlt"
+  },
+  {
+   "name": "br_03_die-durchsuchung",
+   "info": "Referenzbilder: ref_praefekt · Der entwendete Brief",
+   "notiz": "",
+   "prompt": "19th-century wood engraving illustration in the style of 1840s to 1870s book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (sea blues, grey-greens, ochre, faded brick red), warm aged-paper tone in the highlights, period-accurate 1840s clothing and objects. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Use the uploaded images as references for the characters' faces and clothing. Characters: (1) the Paris police prefect, about 50, stout, round clean-shaven face, bushy grey side whiskers, black official frock coat, top hat in hand. Scene: night in an elegant study; police agents with candles search everything: one pierces a chair cushion with a long thin needle, one inspects a furniture joint with a magnifying glass, books are stacked; on the floor numbered squares are marked in chalk; the stout prefect directs them. Camera: wide shot from above at an angle. Lighting: candlelight. Composition: the busy search in the centre. All four corners show only floor or wall: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, weapons in use, horror, skeletons, bones, deformed hands, extra fingers, distorted faces, cluttered composition, readable numbers.",
+   "quelle": "bildprompts-poe.md",
+   "stand": "14.12.2026 (Entwurf)",
+   "abschnitt": "Der entwendete Brief",
+   "art": "Szene",
+   "kapitel": 102,
+   "ordner": "buecher/poe/bilder/",
+   "status": "fehlt"
+  },
+  {
+   "name": "br_04_fuenfzigtausend-franken",
+   "info": "Referenzbilder: ref_praefekt, ref_dupin · Der entwendete Brief",
+   "notiz": "",
+   "prompt": "19th-century wood engraving illustration in the style of 1840s to 1870s book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (sea blues, grey-greens, ochre, faded brick red), warm aged-paper tone in the highlights, period-accurate 1840s clothing and objects. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Use the uploaded images as references for the characters' faces and clothing. Characters: (1) the Paris police prefect, about 50, stout, round clean-shaven face, bushy grey side whiskers, black official frock coat, top hat in hand; (2) a slender Parisian gentleman of about 35, dark hair, clean-shaven, thoughtful calm face, dark frock coat and waistcoat, holding a curved meerschaum pipe. Scene: a small back library room on the third floor of a Paris house in the 1840s, bookshelves, two armchairs, pipe smoke; the stout prefect sits at a table with open mouth and signs a cheque with a quill; the slender gentleman waits calmly, pipe in hand. Camera: medium shot. Lighting: warm lamplight. Composition: the cheque and the quill in the centre. All four corners show only bookshelves: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, weapons in use, horror, skeletons, bones, deformed hands, extra fingers, distorted faces, cluttered composition, readable numbers, readable writing.",
+   "quelle": "bildprompts-poe.md",
+   "stand": "14.12.2026 (Entwurf)",
+   "abschnitt": "Der entwendete Brief",
+   "art": "Szene",
+   "kapitel": 102,
+   "ordner": "buecher/poe/bilder/",
+   "status": "fehlt"
+  },
+  {
+   "name": "br_05_gerade-oder-ungerade",
+   "info": "Referenzbilder: keine · Der entwendete Brief",
+   "notiz": "",
+   "prompt": "19th-century wood engraving illustration in the style of 1840s to 1870s book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (sea blues, grey-greens, ochre, faded brick red), warm aged-paper tone in the highlights, period-accurate 1840s clothing and objects. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Scene: an 1840s school yard; a boy of about eight holds out his closed fist to another boy, who looks closely into his face; a few marbles lie on the ground. Camera: medium shot at child height. Lighting: soft daylight. Composition: the fist and the two faces in the centre. All four corners show only ground or wall: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, weapons in use, horror, skeletons, bones, deformed hands, extra fingers, distorted faces, cluttered composition, adults.",
+   "quelle": "bildprompts-poe.md",
+   "stand": "14.12.2026 (Entwurf)",
+   "abschnitt": "Der entwendete Brief",
+   "art": "Szene",
+   "kapitel": 102,
+   "ordner": "buecher/poe/bilder/",
+   "status": "fehlt"
+  },
+  {
+   "name": "br_06_der-kartenhalter",
+   "info": "Referenzbilder: ref_minister, ref_dupin · Der entwendete Brief",
+   "notiz": "",
+   "prompt": "19th-century wood engraving illustration in the style of 1840s to 1870s book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (sea blues, grey-greens, ochre, faded brick red), warm aged-paper tone in the highlights, period-accurate 1840s clothing and objects. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Use the uploaded images as references for the characters' faces and clothing. Characters: (1) an elegant French minister of about 40, refined features, dark curly hair, languid bored posture, fine dark-green frock coat; (2) a slender Parisian gentleman of about 35, dark hair, clean-shaven, thoughtful calm face, dark frock coat and waistcoat, holding a curved meerschaum pipe. Scene: an elegant study; a large writing desk with letters, papers, a few small musical instruments and books; the minister yawns in an armchair; opposite him sits a visitor wearing green spectacles; above the very low mantelpiece a tattered pasteboard card rack hangs from a dusty blue ribbon on a small brass knob, holding visiting cards and one crumpled letter. Camera: wide shot. Lighting: daylight from tall windows. Composition: the two men, the card rack clearly visible but unobtrusive. All four corners show only wall or floor: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, weapons in use, horror, skeletons, bones, deformed hands, extra fingers, distorted faces, cluttered composition, readable writing.",
+   "quelle": "bildprompts-poe.md",
+   "stand": "14.12.2026 (Entwurf)",
+   "abschnitt": "Der entwendete Brief",
+   "art": "Szene",
+   "kapitel": 102,
+   "ordner": "buecher/poe/bilder/",
+   "status": "fehlt"
+  },
+  {
+   "name": "br_01b_zu-durchsichtig",
+   "info": "Referenzbilder: ref_praefekt, ref_dupin · Der entwendete Brief",
+   "notiz": "Motiv: Zu durchsichtig (Auflösung L1).",
+   "prompt": "19th-century wood engraving illustration in the style of 1840s to 1870s book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (sea blues, grey-greens, ochre, faded brick red), warm aged-paper tone in the highlights, period-accurate 1840s clothing and objects. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Use the uploaded images as references for the characters' faces and clothing. Characters: (1) the Paris police prefect, about 50, stout, round clean-shaven face, bushy grey side whiskers, black official frock coat, top hat in hand; (2) a slender Parisian gentleman of about 35, dark hair, clean-shaven, thoughtful calm face, dark frock coat and waistcoat, holding a curved meerschaum pipe. Scene: a small back library room on the third floor of a Paris house in the 1840s, bookshelves, two armchairs, pipe smoke, now lamp-lit; the stout prefect roars with laughter, head thrown back; the slender gentleman stays calm in his armchair and smokes his pipe. Camera: medium shot. Lighting: warm lamplight. Composition: the contrast of the two faces. All four corners show only bookshelves: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, weapons in use, horror, skeletons, bones, deformed hands, extra fingers, distorted faces, cluttered composition.",
+   "quelle": "bildprompts-poe.md",
+   "stand": "14.12.2026 (Entwurf)",
+   "abschnitt": "Der entwendete Brief",
+   "art": "Lösung",
+   "kapitel": 102,
+   "ordner": "buecher/poe/bilder/",
+   "status": "fehlt"
+  },
+  {
+   "name": "br_02b_zwei-briefe",
+   "info": "Referenzbilder: keine · Der entwendete Brief",
+   "notiz": "Motiv: Zwei Briefe (Auflösung L2).",
+   "prompt": "19th-century wood engraving illustration in the style of 1840s to 1870s book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (sea blues, grey-greens, ochre, faded brick red), warm aged-paper tone in the highlights, period-accurate 1840s clothing and objects. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Scene: close-up of two similar folded letters lying side by side on a polished table; a man's hand in a dark sleeve reaches for one of them. Camera: close-up from above. Lighting: soft daylight. Composition: the two letters in the centre. All four corners show only table wood: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, weapons in use, horror, skeletons, bones, deformed hands, extra fingers, distorted faces, cluttered composition, readable writing, faces.",
+   "quelle": "bildprompts-poe.md",
+   "stand": "14.12.2026 (Entwurf)",
+   "abschnitt": "Der entwendete Brief",
+   "art": "Lösung",
+   "kapitel": 102,
+   "ordner": "buecher/poe/bilder/",
+   "status": "fehlt"
+  },
+  {
+   "name": "br_03b_nichts-gefunden",
+   "info": "Referenzbilder: ref_praefekt · Der entwendete Brief",
+   "notiz": "Motiv: Nichts gefunden (Auflösung L3).",
+   "prompt": "19th-century wood engraving illustration in the style of 1840s to 1870s book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (sea blues, grey-greens, ochre, faded brick red), warm aged-paper tone in the highlights, period-accurate 1840s clothing and objects. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Use the uploaded images as references for the characters' faces and clothing. Characters: (1) the Paris police prefect, about 50, stout, round clean-shaven face, bushy grey side whiskers, black official frock coat, top hat in hand. Scene: the stout prefect stands helpless in the middle of a thoroughly searched study: rugs rolled up, books stacked, drawers open. Camera: medium shot. Lighting: grey morning light. Composition: the prefect alone in the centre. All four corners show only floor or wall: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, weapons in use, horror, skeletons, bones, deformed hands, extra fingers, distorted faces, cluttered composition.",
+   "quelle": "bildprompts-poe.md",
+   "stand": "14.12.2026 (Entwurf)",
+   "abschnitt": "Der entwendete Brief",
+   "art": "Lösung",
+   "kapitel": 102,
+   "ordner": "buecher/poe/bilder/",
+   "status": "fehlt"
+  },
+  {
+   "name": "br_04b_der-brief",
+   "info": "Referenzbilder: keine · Der entwendete Brief",
+   "notiz": "Motiv: Der Brief (Auflösung L4).",
+   "prompt": "19th-century wood engraving illustration in the style of 1840s to 1870s book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (sea blues, grey-greens, ochre, faded brick red), warm aged-paper tone in the highlights, period-accurate 1840s clothing and objects. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Scene: a crumpled, soiled letter with a large black wax seal is handed across a table from one hand to another. Camera: close-up. Lighting: warm lamplight. Composition: the letter in the centre. All four corners show only table wood: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, weapons in use, horror, skeletons, bones, deformed hands, extra fingers, distorted faces, cluttered composition, readable writing, faces.",
+   "quelle": "bildprompts-poe.md",
+   "stand": "14.12.2026 (Entwurf)",
+   "abschnitt": "Der entwendete Brief",
+   "art": "Lösung",
+   "kapitel": 102,
+   "ordner": "buecher/poe/bilder/",
+   "status": "fehlt"
+  },
+  {
+   "name": "br_05b_die-landkarte",
+   "info": "Referenzbilder: keine · Der entwendete Brief",
+   "notiz": "Motiv: Die Landkarte (Auflösung L5). Die Namen legt das Spiel darüber.",
+   "prompt": "19th-century wood engraving illustration in the style of 1840s to 1870s book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (sea blues, grey-greens, ochre, faded brick red), warm aged-paper tone in the highlights, period-accurate 1840s clothing and objects. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Scene: an old wall map with coastlines, rivers and many tiny place names suggested by fine strokes; one very large name runs in widely spaced letters across the whole map, also only suggested by large strokes. Camera: flat view. Lighting: even light. Composition: the map filling the frame. All four corners show only map paper: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, weapons in use, horror, skeletons, bones, deformed hands, extra fingers, distorted faces, cluttered composition, readable letters, people.",
+   "quelle": "bildprompts-poe.md",
+   "stand": "14.12.2026 (Entwurf)",
+   "abschnitt": "Der entwendete Brief",
+   "art": "Lösung",
+   "kapitel": 102,
+   "ordner": "buecher/poe/bilder/",
+   "status": "fehlt"
+  },
+  {
+   "name": "br_06b_der-tausch",
+   "info": "Referenzbilder: ref_minister, ref_dupin · Der entwendete Brief",
+   "notiz": "Motiv: Der Tausch (Auflösung L6).",
+   "prompt": "19th-century wood engraving illustration in the style of 1840s to 1870s book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (sea blues, grey-greens, ochre, faded brick red), warm aged-paper tone in the highlights, period-accurate 1840s clothing and objects. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Use the uploaded images as references for the characters' faces and clothing. Characters: (1) an elegant French minister of about 40, refined features, dark curly hair, languid bored posture, fine dark-green frock coat; (2) a slender Parisian gentleman of about 35, dark hair, clean-shaven, thoughtful calm face, dark frock coat and waistcoat, holding a curved meerschaum pipe. Scene: the minister leans out of an open window and looks down to the street; behind him, the visitor in green spectacles quietly takes the letter out of the card rack above the fireplace. Camera: medium-wide shot. Lighting: daylight. Composition: the minister at the window and the hand at the card rack. All four corners show only wall: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, weapons in use, horror, skeletons, bones, deformed hands, extra fingers, distorted faces, cluttered composition, guns, crowd, readable writing.",
+   "quelle": "bildprompts-poe.md",
+   "stand": "14.12.2026 (Entwurf)",
+   "abschnitt": "Der entwendete Brief",
+   "art": "Lösung",
+   "kapitel": 102,
+   "ordner": "buecher/poe/bilder/",
+   "status": "fehlt"
+  },
+  {
+   "name": "ms_01_auf-dem-helseggen",
+   "info": "Referenzbilder: ref_fischer · Hinab in den Maelström",
+   "notiz": "",
+   "prompt": "19th-century wood engraving illustration in the style of 1840s to 1870s book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (sea blues, grey-greens, ochre, faded brick red), warm aged-paper tone in the highlights, period-accurate 1840s clothing and objects. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Use the uploaded images as references for the characters' faces and clothing. Characters: (1) a Norwegian fisherman who looks very old although he is not, snow-white hair, weathered face, thin and trembling but upright, dark woollen fisherman's jacket and trousers; (2) a young traveller of about 25, dark hair, 1840s travelling clothes with a long coat and a cap. Scene: the top of a black cliff high above an ink-black sea on the Norwegian coast; the white-haired fisherman lies casually at the very edge, leaning on his elbows; the young traveller clings to the grass further back; far out, islands in white surf. Camera: wide shot from behind the two men. Lighting: grey northern daylight, wind. Composition: the figures on the cliff edge, the sea below. All four corners show only sky or rock: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, weapons in use, horror, skeletons, bones, deformed hands, extra fingers, distorted faces, cluttered composition, falling.",
+   "quelle": "bildprompts-poe.md",
+   "stand": "14.12.2026 (Entwurf)",
+   "abschnitt": "Hinab in den Maelström",
+   "art": "Szene",
+   "kapitel": 103,
+   "ordner": "buecher/poe/bilder/",
+   "status": "fehlt"
+  },
+  {
+   "name": "ms_02_der-strudel-erwacht",
+   "info": "Referenzbilder: keine · Hinab in den Maelström",
+   "notiz": "",
+   "prompt": "19th-century wood engraving illustration in the style of 1840s to 1870s book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (sea blues, grey-greens, ochre, faded brick red), warm aged-paper tone in the highlights, period-accurate 1840s clothing and objects. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Scene: seen from high above: a gigantic circular whirlpool in a black sea, more than a mile across, rimmed by a broad belt of white foam; its inner wall is smooth, glossy and black, sloping at about 45 degrees. Camera: high aerial view. Lighting: dramatic grey light. Composition: the whirlpool filling the centre. All four corners show only sea or foam: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, weapons in use, horror, skeletons, bones, deformed hands, extra fingers, distorted faces, cluttered composition, people, ships.",
+   "quelle": "bildprompts-poe.md",
+   "stand": "14.12.2026 (Entwurf)",
+   "abschnitt": "Hinab in den Maelström",
+   "art": "Szene",
+   "kapitel": 103,
+   "ordner": "buecher/poe/bilder/",
+   "status": "fehlt"
+  },
+  {
+   "name": "ms_03_drei-brueder",
+   "info": "Referenzbilder: keine · Hinab in den Maelström",
+   "notiz": "",
+   "prompt": "19th-century wood engraving illustration in the style of 1840s to 1870s book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (sea blues, grey-greens, ochre, faded brick red), warm aged-paper tone in the highlights, period-accurate 1840s clothing and objects. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Scene: a small two-masted fishing smack glides over calm, smooth water between dark rocky islets; three men on board, seen from a distance. Camera: wide shot. Lighting: clear calm light. Composition: the smack in the centre. All four corners show only sea or sky: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, weapons in use, horror, skeletons, bones, deformed hands, extra fingers, distorted faces, cluttered composition.",
+   "quelle": "bildprompts-poe.md",
+   "stand": "14.12.2026 (Entwurf)",
+   "abschnitt": "Hinab in den Maelström",
+   "art": "Szene",
+   "kapitel": 103,
+   "ordner": "buecher/poe/bilder/",
+   "status": "fehlt"
+  },
+  {
+   "name": "ms_04_der-zehnte-juli",
+   "info": "Referenzbilder: keine · Hinab in den Maelström",
+   "notiz": "",
+   "prompt": "19th-century wood engraving illustration in the style of 1840s to 1870s book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (sea blues, grey-greens, ochre, faded brick red), warm aged-paper tone in the highlights, period-accurate 1840s clothing and objects. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Scene: a single huge copper-coloured cloud rises fast over the horizon of a dark sea; beneath it the small two-masted smack still under sail. Camera: wide shot. Lighting: eerie copper light. Composition: the cloud above the tiny boat. All four corners show only sea or sky: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, weapons in use, horror, skeletons, bones, deformed hands, extra fingers, distorted faces, cluttered composition, people in danger.",
+   "quelle": "bildprompts-poe.md",
+   "stand": "14.12.2026 (Entwurf)",
+   "abschnitt": "Hinab in den Maelström",
+   "art": "Szene",
+   "kapitel": 103,
+   "ordner": "buecher/poe/bilder/",
+   "status": "fehlt"
+  },
+  {
+   "name": "ms_05_im-schaumguertel",
+   "info": "Referenzbilder: keine · Hinab in den Maelström",
+   "notiz": "",
+   "prompt": "19th-century wood engraving illustration in the style of 1840s to 1870s book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (sea blues, grey-greens, ochre, faded brick red), warm aged-paper tone in the highlights, period-accurate 1840s clothing and objects. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Scene: a small mastless boat races, tilted, along a belt of white foam at the rim of a gigantic whirlpool; above it towers a black wall of ocean; a round patch of clear sky with a full moon overhead. Camera: wide shot. Lighting: bright moonlight in darkness. Composition: the tiny boat on the foam belt. All four corners show only water or night sky: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, weapons in use, horror, skeletons, bones, deformed hands, extra fingers, distorted faces, cluttered composition, people in danger, drowning.",
+   "quelle": "bildprompts-poe.md",
+   "stand": "14.12.2026 (Entwurf)",
+   "abschnitt": "Hinab in den Maelström",
+   "art": "Szene",
+   "kapitel": 103,
+   "ordner": "buecher/poe/bilder/",
+   "status": "fehlt"
+  },
+  {
+   "name": "ms_06_zylinder-und-kugel",
+   "info": "Referenzbilder: keine · Hinab in den Maelström",
+   "notiz": "",
+   "prompt": "19th-century wood engraving illustration in the style of 1840s to 1870s book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (sea blues, grey-greens, ochre, faded brick red), warm aged-paper tone in the highlights, period-accurate 1840s clothing and objects. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Scene: moonlight on the sloping black wall of a vast whirlpool: a barrel, a mast and a ship wreck float at different heights; at the stern of a small tilted boat a Norwegian fisherman of about 40 with raven-black hair and a dark woollen jacket holds on to a small water cask and watches the floating objects closely. Camera: medium-wide shot. Lighting: golden moonlight. Composition: the fisherman and the barrel in the foreground, objects behind. All four corners show only black water: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, weapons in use, horror, skeletons, bones, deformed hands, extra fingers, distorted faces, cluttered composition, drowning, despair.",
+   "quelle": "bildprompts-poe.md",
+   "stand": "14.12.2026 (Entwurf)",
+   "abschnitt": "Hinab in den Maelström",
+   "art": "Szene",
+   "kapitel": 103,
+   "ordner": "buecher/poe/bilder/",
+   "status": "fehlt"
+  },
+  {
+   "name": "ms_01b_die-inseln",
+   "info": "Referenzbilder: keine · Hinab in den Maelström",
+   "notiz": "Motiv: Die Inseln (Auflösung L1).",
+   "prompt": "19th-century wood engraving illustration in the style of 1840s to 1870s book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (sea blues, grey-greens, ochre, faded brick red), warm aged-paper tone in the highlights, period-accurate 1840s clothing and objects. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Scene: wide view over the sea between the coast and several dark rocky islands; the water is choppy and agitated in short slaps in all directions; far out a small brig with reefed sail plunges in the waves. Camera: high aerial view. Lighting: grey light. Composition: the agitated sea and the islands. All four corners show only sky or sea: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, weapons in use, horror, skeletons, bones, deformed hands, extra fingers, distorted faces, cluttered composition, people.",
+   "quelle": "bildprompts-poe.md",
+   "stand": "14.12.2026 (Entwurf)",
+   "abschnitt": "Hinab in den Maelström",
+   "art": "Lösung",
+   "kapitel": 103,
+   "ordner": "buecher/poe/bilder/",
+   "status": "fehlt"
+  },
+  {
+   "name": "ms_02b_moskoestroem",
+   "info": "Referenzbilder: ref_fischer · Hinab in den Maelström",
+   "notiz": "",
+   "prompt": "19th-century wood engraving illustration in the style of 1840s to 1870s book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (sea blues, grey-greens, ochre, faded brick red), warm aged-paper tone in the highlights, period-accurate 1840s clothing and objects. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Use the uploaded images as references for the characters' faces and clothing. Characters: (1) a Norwegian fisherman who looks very old although he is not, snow-white hair, weathered face, thin and trembling but upright, dark woollen fisherman's jacket and trousers; (2) a young traveller of about 25, dark hair, 1840s travelling clothes with a long coat and a cap. Scene: the white-haired fisherman sits calmly in the shelter of a rocky ledge on the cliff top; the young traveller sits beside him; both look out at the raging water. Camera: medium shot. Lighting: grey light. Composition: the two men in the centre. All four corners show only rock or sky: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, weapons in use, horror, skeletons, bones, deformed hands, extra fingers, distorted faces, cluttered composition.",
+   "quelle": "bildprompts-poe.md",
+   "stand": "14.12.2026 (Entwurf)",
+   "abschnitt": "Hinab in den Maelström",
+   "art": "Lösung",
+   "kapitel": 103,
+   "ordner": "buecher/poe/bilder/",
+   "status": "fehlt"
+  },
+  {
+   "name": "ms_03b_bei-den-fischplaetzen",
+   "info": "Referenzbilder: keine · Hinab in den Maelström",
+   "notiz": "Motiv: Bei den Fischplätzen (Auflösung L3).",
+   "prompt": "19th-century wood engraving illustration in the style of 1840s to 1870s book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (sea blues, grey-greens, ochre, faded brick red), warm aged-paper tone in the highlights, period-accurate 1840s clothing and objects. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Scene: the small smack lies at anchor beside a rocky islet; its deck is full of shining fish; evening light. Camera: medium-wide shot. Lighting: warm evening light. Composition: the smack with its catch. All four corners show only sea or rocks: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, weapons in use, horror, skeletons, bones, deformed hands, extra fingers, distorted faces, cluttered composition, people.",
+   "quelle": "bildprompts-poe.md",
+   "stand": "14.12.2026 (Entwurf)",
+   "abschnitt": "Hinab in den Maelström",
+   "art": "Lösung",
+   "kapitel": 103,
+   "ordner": "buecher/poe/bilder/",
+   "status": "fehlt"
+  },
+  {
+   "name": "ms_04b_die-uhr",
+   "info": "Referenzbilder: keine · Hinab in den Maelström",
+   "notiz": "Motiv: Die Uhr (Auflösung L4).",
+   "prompt": "19th-century wood engraving illustration in the style of 1840s to 1870s book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (sea blues, grey-greens, ochre, faded brick red), warm aged-paper tone in the highlights, period-accurate 1840s clothing and objects. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Scene: an old silver pocket watch lying on a wet palm in bright moonlight, the hands pointing at seven o'clock. Camera: close-up. Lighting: bright white moonlight. Composition: the watch face in the centre. All four corners show only dark water: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, weapons in use, horror, skeletons, bones, deformed hands, extra fingers, distorted faces, cluttered composition, faces, readable numbers other than a simple dial.",
+   "quelle": "bildprompts-poe.md",
+   "stand": "14.12.2026 (Entwurf)",
+   "abschnitt": "Hinab in den Maelström",
+   "art": "Lösung",
+   "kapitel": 103,
+   "ordner": "buecher/poe/bilder/",
+   "status": "fehlt"
+  },
+  {
+   "name": "ms_05b_der-trichter",
+   "info": "Referenzbilder: keine · Hinab in den Maelström",
+   "notiz": "Motiv: Der Trichter (Auflösung L5).",
+   "prompt": "19th-century wood engraving illustration in the style of 1840s to 1870s book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (sea blues, grey-greens, ochre, faded brick red), warm aged-paper tone in the highlights, period-accurate 1840s clothing and objects. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Scene: view into a vast funnel of water with smooth, glossy black walls like ebony; moonlight pours down into it like a golden flood; at the bottom mist with a rainbow over it; on the sloping walls float beams, barrels, crates and timber; a tiny boat lies on its side on the wall. Camera: high wide view into the funnel. Lighting: golden moonlight, black walls. Composition: the funnel with the floating objects. All four corners show only black water: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, weapons in use, horror, skeletons, bones, deformed hands, extra fingers, distorted faces, cluttered composition, people, drowning.",
+   "quelle": "bildprompts-poe.md",
+   "stand": "14.12.2026 (Entwurf)",
+   "abschnitt": "Hinab in den Maelström",
+   "art": "Lösung",
+   "kapitel": 103,
+   "ordner": "buecher/poe/bilder/",
+   "status": "fehlt"
+  },
+  {
+   "name": "ms_06b_im-morgengrauen",
+   "info": "Referenzbilder: keine · Hinab in den Maelström",
+   "notiz": "Motiv: Gerettet (Auflösung L6).",
+   "prompt": "19th-century wood engraving illustration in the style of 1840s to 1870s book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (sea blues, grey-greens, ochre, faded brick red), warm aged-paper tone in the highlights, period-accurate 1840s clothing and objects. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Scene: a calm sea at moonset, the coast of the Lofoten islands in the background; a fishing boat approaches a single floating cask to which a white-haired man is tied, seen from a distance. Camera: wide shot. Lighting: pale moonset light, first dawn. Composition: the boat and the cask in the centre. All four corners show only sea or sky: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, weapons in use, horror, skeletons, bones, deformed hands, extra fingers, distorted faces, cluttered composition, face close-up, drowning.",
+   "quelle": "bildprompts-poe.md",
+   "stand": "14.12.2026 (Entwurf)",
+   "abschnitt": "Hinab in den Maelström",
+   "art": "Lösung",
+   "kapitel": 103,
+   "ordner": "buecher/poe/bilder/",
+   "status": "fehlt"
   }
  ]
 };

@@ -1,0 +1,11 @@
+{
+  "id": "poe",
+  "titel": "Der Goldkäfer und andere Erzählungen",
+  "untertitel": "nach Edgar Allan Poe",
+  "autor": "Edgar Allan Poe",
+  "gratisKapitel": [1],
+  "levelQuelle": "buecher/poe/levels",
+  "bilderOrdner": "buecher/poe/bilder",
+  "weltkarte": false,
+  "raenge": [[0, "Spurenleser", "🔍"], [1500, "Schatzsucher", "🪲"], [4000, "Rätsellöser", "🗝"], [8000, "Meisterdetektiv", "♛"]]
+}

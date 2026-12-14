@@ -116,7 +116,9 @@ a { color: inherit; }
       onclick: () => { setzen(wert); sichern(); zeichnen(); } })));
   }
 
-  const kapName = k => k === 0 ? 'Referenzen' : 'Kapitel ' + k;
+  const POE = { 100: 'Poe: Referenzen', 101: 'Poe: Der Goldkäfer', 102: 'Poe: Der entwendete Brief', 103: 'Poe: Hinab in den Maelström' };
+  const kapName = k => POE[k] || (k === 0 ? 'Referenzen' : 'Kapitel ' + k);
+  const kapKurz = k => ({ 100: 'Poe Ref.', 101: 'Goldkäfer', 102: 'Brief', 103: 'Maelström' })[k] || (k === 0 ? 'Ref.' : 'K' + k);
   function zeichnen() {
     const n = f => bilder.filter(f).length;
     document.getElementById('zahlen').replaceChildren(
@@ -126,7 +128,7 @@ a { color: inherit; }
     wahl(document.getElementById('filterStatus'), [['offen', 'Noch offen'], ['erzeugt', 'Erzeugt, nicht im Spiel'], ['alle', 'Alle']],
       merk.filter, w => merk.filter = w);
     const kaps = [...new Set(bilder.map(b => b.kapitel))].sort((a, b) => a - b);
-    wahl(document.getElementById('filterKapitel'), [['alle', 'Alle Kapitel'], ...kaps.map(k => [k, k === 0 ? 'Ref.' : 'K' + k])],
+    wahl(document.getElementById('filterKapitel'), [['alle', 'Alle Kapitel'], ...kaps.map(k => [k, kapKurz(k)])],
       merk.kapitel, w => merk.kapitel = w);
     const sicht = bilder.filter(b => (merk.kapitel === 'alle' || b.kapitel === merk.kapitel) &&
       (merk.filter === 'alle' || (merk.filter === 'offen' ? offen(b) : erzeugt(b))));
@@ -144,8 +146,8 @@ a { color: inherit; }
   zeichnen();
 
   // Nachsehen, ob inzwischen weitere Bilder im Spiel liegen (z. B. nach einem Merge, ohne neue Liste).
-  if (location.protocol.startsWith('http')) Promise.all(bilder.filter(b => !imSpiel(b) && b.kapitel > 0).map(b =>
-    fetch('bilder/kap' + String(b.kapitel).padStart(2, '0') + '/' + b.name + '.webp', { method: 'HEAD', cache: 'no-store' })
+  if (location.protocol.startsWith('http')) Promise.all(bilder.filter(b => !imSpiel(b) && b.kapitel > 0 && b.kapitel !== 100).map(b =>
+    fetch((b.ordner || 'bilder/kap' + String(b.kapitel).padStart(2, '0') + '/') + b.name + '.webp', { method: 'HEAD', cache: 'no-store' })
       .then(r => { if (r.ok) { b.status = 'spiel'; return true; } }).catch(() => {})))
     .then(r => { if (r.some(Boolean)) zeichnen(); });
 })();

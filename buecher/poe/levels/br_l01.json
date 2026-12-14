@@ -1,0 +1,94 @@
+{
+ "id": "br_l01",
+ "kapitel": 2,
+ "kapitelTitel": "Der entwendete Brief",
+ "level": 1,
+ "titel": "Besuch im Dunkeln",
+ "buch": "Der entwendete Brief (Übers. Gisela Etzel)",
+ "bild": "buecher/poe/bilder/br_01_besuch-im-dunkeln.svg",
+ "szene": "Paris, ein stürmischer Herbstabend. Im dritten Stock der Rue Donot Nr. 33 sitzen August Dupin und sein Freund im kleinen Bibliothekszimmer, schweigend, Meerschaumpfeife im Mund, im Dunkeln. Da tritt Herr G. ein, der Polizeipräfekt von Paris. Dupin will die Lampe anzünden, lässt es aber, als G. um Rat bittet: „Wenn es eine Sache ist, die Nachdenken erfordert, so prüfen wir sie besser im Dunkeln.“ – „Wieder eine Ihrer sonderbaren Ansichten!“ G. nennt alles sonderbar, was er nicht versteht. Der Fall sei sehr einfach, und doch komme man ihm nicht bei.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Was weiß man? Lege jede Karte auf ihre Tafel. Eine Karte passt nirgends.",
+   "tafeln": [
+    {
+     "id": "was",
+     "name": "Gestohlen wurde"
+    },
+    {
+     "id": "wer",
+     "name": "Der Dieb"
+    },
+    {
+     "id": "woher",
+     "name": "Woher man weiß, dass er den Brief noch hat"
+    },
+    {
+     "id": "macht",
+     "name": "Seine Macht"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Ein Brief von höchster Wichtigkeit aus den königlichen Gemächern",
+     "passt": [
+      {
+       "tafel": "was",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Minister D., bei der Tat beobachtet",
+     "passt": [
+      {
+       "tafel": "wer",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Folgen, die eintreten müssten, wenn er ihn aus der Hand gäbe, sind nicht eingetreten",
+     "passt": [
+      {
+       "tafel": "woher",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Ein Übergewicht über eine erlauchte Person, deren Ehre auf dem Spiel steht",
+     "passt": [
+      {
+       "tafel": "macht",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Eine Mordgeschichte",
+     "passt": []
+    }
+   ],
+   "minZuege": 4,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Der Präfekt sagt es diplomatisch: Gestohlen ist ein Brief, der Dieb ist bekannt, und weil nichts geschehen ist, hat er ihn noch."
+   ],
+   "notiz": "Der Bericht des Präfekten: Ein Dokument von höchster Wichtigkeit wurde aus den königlichen Gemächern entwendet. Der Dieb ist bekannt, er wurde bei der Tat beobachtet: Minister D. Man weiß, dass er es noch hat, weil gewisse Folgen nicht eingetreten sind, die eintreten müssten, wenn er es aus der Hand gäbe. Das Papier gibt ihm ein Übergewicht über eine erlauchte Person, deren Ruhe und Ehre gefährdet sind. Der Freund fragte, ob es wieder eine Mordgeschichte sei. „O nein; nichts dergleichen.“"
+  }
+ ],
+ "aufloesung": "„Vielleicht ist es gerade die Einfachheit der Sache, die Sie irreleitet“, sagt Dupin. „Vielleicht ist das Geheimnis ein wenig zu klar. Ein wenig zu durchsichtig.“ Der Präfekt brüllt vor Lachen: „O Dupin, Sie werden noch an meinem Tod schuld sein!“ Dann bittet er um größte Verschwiegenheit, denn er würde seinen Posten verlieren, wenn bekannt würde, dass er davon erzählt hat.",
+ "belohnung": {
+  "ep": 100,
+  "perlen": 10,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Präfekt",
+  "text": "Der oberste Beamte der Pariser Polizei. Im Buch heißt er nur „G.“."
+ },
+ "bildLoesung": "buecher/poe/bilder/br_01b_zu-durchsichtig.svg"
+}

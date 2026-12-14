@@ -424,6 +424,26 @@ html[data-bewegung="wenig"] *, html[data-bewegung="wenig"] *::before, html[data-
 .kabinett-knopf .k-sym { font-size: 1.8rem; width: 40px; text-align: center; }
 .kabinett-knopf .kk-text { display: flex; flex-direction: column; }
 .kabinett .kab-buch { margin: -4px 0 8px; text-align: center; }
+
+/* Poe-Band: Auswahl mit Wertung, Entziffern, Störkarten-Fach */
+.auswahl { display: flex; flex-direction: column; gap: 10px; }
+.auswahl .merktext { font-style: italic; line-height: 1.5; }
+.auswahl .option.weg, .entziffern-frage .option[disabled] { opacity: .4; text-decoration: line-through; }
+.auswahl .option.richtig { border-color: var(--gold); font-weight: bold; }
+.tafel.nirgends { border-style: dashed; opacity: .85; }
+.geheimschrift { display: flex; flex-wrap: wrap; gap: 1px; font-family: 'Courier New', monospace; font-size: 17px; line-height: 1.5;
+  background: #f1e3c4; color: #5a1e12; border: 2px solid var(--rand); border-radius: 6px; padding: 8px; margin-top: 6px; word-break: break-all; }
+.geheimschrift .gz, .geheim-gruppe .gz { min-width: .7em; text-align: center; cursor: pointer; border-radius: 3px; }
+.gz.bekannt { color: #1d3f6e; font-weight: bold; }
+.gz.markiert { background: var(--gold); color: #000; }
+.zaehlung { margin: 4px 0 0; min-height: 1.4em; background: var(--glas); border-radius: 4px; padding: 2px 8px; }
+.geheim-gruppe { display: flex; gap: 3px; font-family: 'Courier New', monospace; font-size: 22px; margin: 6px 0 10px; }
+.geheim-gruppe .gz { background: #f1e3c4; color: #5a1e12; padding: 0 3px; }
+.entziffern-frage .optionen { display: flex; flex-wrap: wrap; gap: 8px; }
+.entziffern-frage .richtig { color: var(--gold); }
+.schluessel { display: grid; grid-template-columns: repeat(auto-fill, minmax(64px, 1fr)); gap: 4px; font-family: 'Courier New', monospace; }
+.klartext { font-family: 'Courier New', monospace; font-size: 14px; }
+.deutsch { font-style: italic; }
 .speicher-wahl { margin: .6rem 0; display: flex; flex-direction: column; gap: .25rem; }
 .speicher-wahl .einst-wahl { display: flex; align-items: center; gap: .5rem; }
 .hb-original { border-top: 1px solid var(--rand); margin-top: .8rem; padding-top: .4rem; }

@@ -1,0 +1,136 @@
+{
+ "id": "gk_l10",
+ "kapitel": 1,
+ "kapitelTitel": "Der Goldkäfer",
+ "level": 10,
+ "titel": "Das Verzeichnis des Schatzes",
+ "buch": "Der Goldkäfer (Übers. Gisela Etzel)",
+ "bild": "buecher/poe/bilder/gk_10_das-verzeichnis.svg",
+ "szene": "Die Kiste war bis zum Rand gefüllt, ohne jede Ordnung. Den ganzen Tag und den größten Teil der Nacht sortieren sie. Der Reichtum übertrifft alle Vermutungen.",
+ "sternzeit": 70,
+ "schritte": [
+  {
+   "mechanik": "sortieren-a",
+   "aufgabe": "Sortiere den Schatz: Wische jede Karte in ihr Fach – oder tippe das Fach an. Was nicht in der Kiste war, gehört zu „nicht vorhanden“.",
+   "tempo": 2.5,
+   "faecher": [
+    {
+     "id": "muenzen",
+     "name": "Münzen",
+     "symbol": "🪙",
+     "richtung": "links"
+    },
+    {
+     "id": "steine",
+     "name": "Edelsteine",
+     "symbol": "💎",
+     "richtung": "rechts"
+    },
+    {
+     "id": "gold",
+     "name": "Goldschmuck und Gerät",
+     "symbol": "⚱",
+     "richtung": "oben"
+    },
+    {
+     "id": "nicht",
+     "name": "Nicht vorhanden",
+     "symbol": "∅",
+     "richtung": "unten"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Französische, spanische und deutsche Goldmünzen",
+     "fach": "muenzen"
+    },
+    {
+     "text": "Englische Guineen",
+     "fach": "muenzen"
+    },
+    {
+     "text": "Spielmarken",
+     "fach": "muenzen"
+    },
+    {
+     "text": "110 Diamanten",
+     "fach": "steine"
+    },
+    {
+     "text": "18 Rubine",
+     "fach": "steine"
+    },
+    {
+     "text": "310 Smaragde",
+     "fach": "steine"
+    },
+    {
+     "text": "21 Saphire",
+     "fach": "steine"
+    },
+    {
+     "text": "Ein Opal",
+     "fach": "steine"
+    },
+    {
+     "text": "Etwa 200 Ringe und Ohrringe",
+     "fach": "gold"
+    },
+    {
+     "text": "83 Kruzifixe",
+     "fach": "gold"
+    },
+    {
+     "text": "5 goldene Weihrauchbecken",
+     "fach": "gold"
+    },
+    {
+     "text": "Eine goldene Punschbowle",
+     "fach": "gold"
+    },
+    {
+     "text": "197 goldene Uhren",
+     "fach": "gold"
+    },
+    {
+     "text": "Silbermünzen",
+     "fach": "nicht"
+    },
+    {
+     "text": "Amerikanisches Geld",
+     "fach": "nicht"
+    }
+   ],
+   "tipps": [
+    "† Silber und amerikanisches Geld waren nicht dabei. Spielmarken zählen zu den Münzen."
+   ],
+   "notiz": "Der Schatz (Teil 3): Mehr als 150.000 Dollar in Münzen. Kein Silberstück, nur alte ausländische Goldmünzen: französisches, spanisches und deutsches Geld, ein paar englische Guineen, einige Spielmarken. Amerikanisches Geld war gar nicht vorhanden. Juwelen: 110 Diamanten, 18 Rubine, 310 Smaragde, 21 Saphire, ein Opal. Dazu etwa 200 Ringe und Ohrringe, etwa 30 Ketten, 83 Kruzifixe, 5 goldene Weihrauchbecken, eine goldene Punschbowle, zwei Schwertgriffe, 197 goldene Uhren."
+  },
+  {
+   "mechanik": "zahlenrad",
+   "ohneZeit": true,
+   "aufgabe": "Bonus†: Die Edelsteine",
+   "frage": "Wie viele Edelsteine sind es zusammen?",
+   "vorText": "110 + 18 + 310 + 21 + 1 =",
+   "nachText": "Steine",
+   "loesung": 460,
+   "stellen": 3,
+   "tipps": [
+    "Diamanten, Rubine, Smaragde, Saphire und der Opal."
+   ],
+   "bonus": true,
+   "perlen": 1
+  }
+ ],
+ "aufloesung": "An Münzen sind es über hundertfünfzigtausend Dollar, kein einziges Silberstück darunter. Die Steine sind aus ihren Fassungen gebrochen, die Fassungen mit dem Hammer zerschlagen, als sollte niemand sie wiedererkennen. Die Gold- und Schmuckstücke wiegen über dreihundertfünfzig Pfund. Sie schätzen den Schatz auf anderthalb Millionen Dollar; später zeigt sich, dass er noch viel mehr wert ist. Dann bittet der Freund um die Erklärung, und Legrand beginnt zu erzählen.",
+ "belohnung": {
+  "ep": 150,
+  "perlen": 20,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Guinee",
+  "text": "Eine alte englische Goldmünze."
+ },
+ "bildLoesung": "buecher/poe/bilder/gk_10b_die-edelsteine.svg"
+}

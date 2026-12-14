@@ -1,11 +1,17 @@
 # Liest die Hörtexte (hoertexte-kapitel-N.md: „## kNN_lMM – Titel“, darunter **Szene** und **Auflösung**; wörtliche Rede als
-# „> Name (Stil): Text“, siehe knowledge/claude/hoerfassung-stimmen-v0.1.md) und schreibt buecher/nautilus/hoertexte.json.
+# „> Name (Stil): Text“, siehe knowledge/claude/hoerfassung-stimmen-v0.1.md) und schreibt buecher/<buch>/hoertexte.json.
+# Poe-Band: hoertexte-goldkaefer|brief|maelstroem.md (entwuerfe/poe/), Level-IDs gk_lNN, br_lNN, ms_lNN.
 # Freigegebene Fassung unter knowledge/claude/ geht vor dem Entwurf. Aufruf: python3 tools/erzeugen/hoertexte.py (auch aus tools/bundle.mjs).
 import glob, json, os, re
 APP = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..')
 QUELLEN = ['/mnt/project-files/knowledge/claude', '/mnt/project-files/entwuerfe']
 
-REDE = re.compile(r'^>\s*(Arronax|Conseil|Ned|Nemo|Neben)\s*(?:\(([^)]*)\))?\s*:\s*(.+)$')
+REDE = re.compile(r'^>\s*([A-ZÄÖÜ][a-zäöüß]+)\s*(?:\(([^)]*)\))?\s*:\s*(.+)$')
+# Buch → (Dateimuster, Ordner relativ zu QUELLEN): freigegebene Fassung (knowledge/claude) geht vor dem Entwurf.
+BUECHER = {
+    'nautilus': (['hoertexte-kapitel-*.md'], ''),
+    'poe': (['hoertexte-goldkaefer.md', 'hoertexte-brief.md', 'hoertexte-maelstroem.md'], 'poe'),
+}
 
 def teile_von(roh):
     """Zeilen in Sprecherteile: Erzählzeilen → Erzähler, „> Name (Stil): Text“ → Figur. Benachbarte Erzählzeilen werden verbunden."""
@@ -23,7 +29,7 @@ def lies(pfad):
     """Je Level: szene/aufloesung als glatter Text (Gerätestimme, Untertitel) und szeneTeile/aufloesungTeile mit Sprechern (Vertonung)."""
     text, aus = open(pfad, encoding='utf-8').read(), {}
     for block in re.split(r'^## ', text, flags=re.M)[1:]:
-        m = re.match(r'(k\d\d_l\d\d)\b', block)
+        m = re.match(r'([a-z]{1,2}\d{0,2}_l\d\d)\b', block)
         if not m: continue
         roh = dict(re.findall(r'\*\*(Szene|Auflösung)\*\*\n(.*?)(?=\n\*\*|\n---|\Z)', block, flags=re.S))
         eintrag = {}
@@ -36,12 +42,14 @@ def lies(pfad):
         aus[m.group(1)] = eintrag
     return aus
 
-texte, kapitel = {}, {}
-for ordner in reversed(QUELLEN):  # Entwurf zuerst, freigegebene Fassung überschreibt
-    for pfad in sorted(glob.glob(os.path.join(ordner, 'hoertexte-kapitel-*.md'))):
-        kapitel[os.path.basename(pfad)] = pfad
-for pfad in kapitel.values(): texte.update(lies(pfad))
-if not kapitel: raise SystemExit('Hörtexte: keine Dokumente gefunden, buecher/nautilus/hoertexte.json bleibt unverändert')
-open(os.path.join(APP, 'buecher', 'nautilus', 'hoertexte.json'), 'w', encoding='utf-8').write(
-    json.dumps(texte, ensure_ascii=False, indent=0) + '\n')  # bundle.mjs fügt sie als lv.hoer in die Kapiteldateien ein
-print(f'Hörtexte: {len(texte)} Level aus {len(kapitel)} Dokumenten')
+for buch, (muster, unter) in BUECHER.items():
+    texte, kapitel = {}, {}
+    for ordner in reversed(QUELLEN):  # Entwurf zuerst, freigegebene Fassung überschreibt
+        for o in dict.fromkeys([os.path.join(ordner, unter), ordner]):
+            for mu in muster:
+                for pfad in sorted(glob.glob(os.path.join(o, mu))): kapitel[os.path.basename(pfad)] = pfad
+    for pfad in kapitel.values(): texte.update(lies(pfad))
+    if not kapitel: print(f'Hörtexte {buch}: keine Dokumente gefunden, hoertexte.json bleibt unverändert'); continue
+    open(os.path.join(APP, 'buecher', buch, 'hoertexte.json'), 'w', encoding='utf-8').write(
+        json.dumps(texte, ensure_ascii=False, indent=0) + '\n')  # bundle.mjs fügt sie als lv.hoer in die Kapiteldateien ein
+    print(f'Hörtexte {buch}: {len(texte)} Level aus {len(kapitel)} Dokumenten')

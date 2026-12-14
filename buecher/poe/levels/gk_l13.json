@@ -1,0 +1,117 @@
+{
+ "id": "gk_l13",
+ "kapitel": 1,
+ "kapitelTitel": "Der Goldkäfer",
+ "level": 13,
+ "titel": "Des Teufels Sitz",
+ "buch": "Der Goldkäfer (Übers. Gisela Etzel)",
+ "bild": "buecher/poe/bilder/gk_13_des-teufels-sitz.svg",
+ "szene": "Zuerst zerlegt Legrand den Text in Sätze. Wer keine Satzzeichen setzt, rückt die Zeichen an den Satzgrenzen eng zusammen; fünf solche Stellen findet er. Tagelang fragt er nach einem „Bischofs Haus“, vergeblich. Dann fällt ihm die alte Familie Bessop ein, die vier Meilen nördlich der Insel einen Herrensitz hatte. Auf den Pflanzungen führt ihn eine alte Frau zu „Bessops Schloss“: kein Schloss, sondern ein hoher Fels. An seiner Ostseite, etwa einen Meter unter der Spitze, entdeckt er einen schmalen Vorsprung, geformt wie ein Sessel mit hoher Lehne.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Was bedeutet es? Lege jede Erklärung auf ihren Teil der Botschaft.",
+   "tafeln": [
+    {
+     "id": "glas",
+     "name": "Ein gutes Glas"
+    },
+    {
+     "id": "haus",
+     "name": "In des Bischofs Haus"
+    },
+    {
+     "id": "sitz",
+     "name": "In des Teufels Sitz"
+    },
+    {
+     "id": "grad",
+     "name": "41 Grad 13 Minuten, nordöstlich und gen Nord"
+    },
+    {
+     "id": "ast",
+     "name": "Hauptast, siebenter Arm, Ostseite"
+    },
+    {
+     "id": "schuss",
+     "name": "Schieße durch linkes Auge, Linie fünfzig Fuß hinaus"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Ein Fernrohr (Seeleute sagen „Glas“)",
+     "passt": [
+      {
+       "tafel": "glas",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Bessops Fels",
+     "passt": [
+      {
+       "tafel": "haus",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Der schmale Vorsprung, auf dem man nur an einer Stelle sitzen kann",
+     "passt": [
+      {
+       "tafel": "sitz",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Höhenwinkel über dem Horizont und Kompassrichtung",
+     "passt": [
+      {
+       "tafel": "grad",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Der Platz des Schädels im Baum",
+     "passt": [
+      {
+       "tafel": "ast",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Den Käfer durch das Auge fallen lassen und vom Stamm weitermessen",
+     "passt": [
+      {
+       "tafel": "schuss",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Das Glas schaut man an, das Haus ist ein Ort, der Sitz ein Platz darauf. Gradzahlen richten das Fernrohr aus."
+   ],
+   "notiz": "Die Deutung (Teil 4): „Glas“ heißt bei Seeleuten Fernrohr. Bishop’s Hostel: die alte Familie Bessop, vier Meilen nördlich; eine alte Frau führte ihn zu Bessops Fels. An dessen Ostseite ein schmaler Vorsprung wie ein Sessel, auf dem man nur an einer Stelle sitzen kann: des Teufels Sitz. 41 Grad und 13 Minuten ist die Höhe über dem Horizont, nordöstlich und gen Nord die Kompassrichtung. Hauptast, siebenter Arm, Ostseite: der Platz des Schädels im Baum. Durch das linke Auge eine Kugel (den Käfer) fallen lassen und vom Stamm durch den „Schuss“ fünfzig Fuß hinausmessen."
+  }
+ ],
+ "aufloesung": "Vom Sitz aus richtet Legrand das Fernrohr nach dem Kompass ein und neigt es, bis er in einer runden Lücke im Laub eines fernen Baumes einen weißen Fleck sieht: den Schädel. Nur von diesem Vorsprung aus ist die Lücke zu sehen. Jupiter hat ihn begleitet und sich Sorgen gemacht; am nächsten Morgen geht Legrand allein und findet den Baum. Der Fehler mit dem rechten Auge verschob den Pflock nur um zweieinhalb Zoll, doch auf der langen Linie wuchs er so, dass sie bei fünfzig Fuß ganz danebenlagen. Und den Käfer ließ Legrand fallen, um den Freund für sein Misstrauen ein wenig zu necken. Nur eine Frage bleibt: Wer waren die beiden, deren Knochen in der Grube lagen? Legrand vermutet, Kidd habe die Mitwisser seines Verstecks beseitigt. „Wer kann es sagen?“",
+ "belohnung": {
+  "ep": 200,
+  "perlen": 25,
+  "hinweis": "† Platzhalter",
+  "titel": "Schatzsucher von Sullivans Insel"
+ },
+ "logbuch": {
+  "titel": "Kapitän Kidd",
+  "text": "William Kidd war ein schottischer Seefahrer und Freibeuter um 1700. Über seinen vergrabenen Schatz entstanden viele Gerüchte. Sachinfo†."
+ },
+ "bildLoesung": "buecher/poe/bilder/gk_13b_der-weisse-fleck.svg"
+}

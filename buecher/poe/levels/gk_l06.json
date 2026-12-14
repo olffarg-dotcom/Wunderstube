@@ -1,0 +1,58 @@
+{
+ "id": "gk_l06",
+ "kapitel": 1,
+ "kapitelTitel": "Der Goldkäfer",
+ "level": 6,
+ "titel": "Der siebente Ast",
+ "buch": "Der Goldkäfer (Übers. Gisela Etzel)",
+ "bild": "buecher/poe/bilder/gk_06_der-siebente-ast.svg",
+ "szene": "Jupiter nimmt den Käfer an der Schnur mit und klettert hinauf, Arme und Knie fest an den Stamm gepresst, mit nackten Zehen an kleinen Vorsprüngen. Sechzig bis siebzig Fuß über dem Boden erreicht er die erste große Gabelung. „Bleib auf dem stärksten Ast, auf dieser Seite“, ruft Legrand. Bald ist Jupiter im Laub verschwunden. „Ich sehe den Himmel über dem Baum!“ – „Zähle die Hauptäste auf dieser Seite unter dir.“ – „Eins, zwei, drei, vier, fünf. Fünf große Äste unter mir.“ – „Dann geh noch einen Ast höher.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "zahlenrad",
+   "ohneZeit": true,
+   "aufgabe": "Jupiter zählt die Hauptäste.",
+   "frage": "Fünf große Äste sind unter Jupiter. Er steigt noch einen Ast höher. Auf dem wievielten Ast ist er jetzt?",
+   "vorText": "5 + 1 + 1 =",
+   "nachText": ". Ast",
+   "loesung": 7,
+   "stellen": 1,
+   "tipps": [
+    "Er sitzt auf dem sechsten, darunter sind fünf. Einer höher …"
+   ],
+   "notiz": "Im Baum (Teil 2): „Zähle die Hauptäste auf dieser Seite; wie viele hast du unter dir?“ – „Fünf große Äste unter mir.“ – „Dann geh noch einen Ast höher.“ Danach meldet Jupiter, dass der siebente Ast erreicht ist.\n\nLegrand: „Kannst du deine rechte Hand von der linken unterscheiden?“ Jupiter: Seine linke Hand ist die, mit der er Holz hackt. Legrand: „Du bist linkshändig. Und dein linkes Auge ist auf derselben Seite wie deine linke Hand.“"
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Legrand ruft: „Suche das linke Auge des Schädels!“",
+   "frage": "Woran findet Jupiter seine linke Seite?",
+   "optionen": [
+    {
+     "text": "Mit der linken Hand hackt er Holz.",
+     "richtig": true
+    },
+    {
+     "text": "An der Sonne, die links untergeht."
+    },
+    {
+     "text": "Am Käfer, der links hängt."
+    }
+   ],
+   "tipps": [
+    "† Legrand fragt, ob er rechts und links unterscheiden kann. Jupiter denkt an seine Arbeit."
+   ]
+  }
+ ],
+ "aufloesung": "Auf dem siebenten Ast zögert Jupiter: „Er ist fast ganz tot.“ Legrand ist verzweifelt, bis Jupiter meint, wenn er den schweren Käfer fallen lasse, trage der Ast ihn wohl allein. Legrand verspricht ihm einen Silberdollar, wenn er sich mit dem Käfer weit hinauswagt. Am Ende des Astes ruft Jupiter erschrocken: Dort ist ein Schädel mit einem dicken Nagel auf den Ast genagelt. „Suche das linke Auge des Schädels“, ruft Legrand. Jupiter findet es und lässt den Käfer an der Schnur hindurch hinab. Im letzten Sonnenlicht glitzert er unter dem Laub wie eine Kugel aus Gold.",
+ "belohnung": {
+  "ep": 150,
+  "perlen": 15,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Silberdollar",
+  "text": "Eine Münze aus Silber im Wert von einem Dollar. Legrand verspricht sie Jupiter für seinen Mut auf dem toten Ast."
+ },
+ "bildLoesung": "buecher/poe/bilder/gk_06b_der-kaefer-am-faden.svg"
+}
