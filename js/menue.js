@@ -46,11 +46,8 @@
   const sterneIn = lvs => lvs.reduce((a, l) => a + (K.stand().sterne[l.id] || 0), 0);
 
   // Bücherregal: aktive Geschichte plus angekündigte (Kandidaten aus dem Konzept, noch ohne Inhalt)
-  const BUECHER = [
-    { id: 'nautilus', titel: 'Zwanzigtausend Meilen unter dem Meer', autor: 'Jules Verne', aktiv: true },
-    { id: 'schatzinsel', titel: 'Die Schatzinsel', autor: 'Robert Louis Stevenson' },
-    { id: 'silbersee', titel: 'Der Schatz im Silbersee', autor: 'Karl May' }
-  ];
+  // Bücher aus buecher/verzeichnis.js; spielbar (aktiv) ist ein Buch, dessen buch.js geladen ist
+  const buecherListe = () => (window.Buecher ? Buecher.liste() : []);
 
   // ---------- Startseite ----------
   function start() {
@@ -81,7 +78,7 @@
           symbol('buch'),
           $('span', { class: 'k-titel', text: 'Geschichten' }),
           $('span', { class: 'k-text', text: 'Klassiker zum Mitspielen' }),
-          $('span', { class: 'k-stand', text: `${BUECHER.filter(b => b.aktiv).length} Geschichte · ★ ${sterneIn(lvs)}` })),
+          $('span', { class: 'k-stand', text: `${buecherListe().filter(b => b.aktiv).length} Geschichte · ★ ${sterneIn(lvs)}` })),
         window.Kabinett ? $('button', { class: 'start-kachel', onclick: () => Kabinett.zeigen(start) },
           $('span', { class: 'k-sym', 'aria-hidden': 'true', text: ['⚓', '🧭', '☸', '♛'][Kabinett.rang(st.ep || 0).stufe] }),
           $('span', { class: 'k-titel', text: 'Kabinett' }),
@@ -144,7 +141,7 @@
     const kapitel = new Set(lvs.map(l => l.kapitel)).size, fertig = lvs.filter(l => st.sterne[l.id] > 0).length;
     Spiel.zeige($('div', { class: 'schirm uebersicht regal' },
       kopf(start, 'Geschichten', zahnrad(geschichten)),
-      BUECHER.map(b => $('button', { class: 'buch' + (b.aktiv ? '' : ' bald'), disabled: !b.aktiv, onclick: () => b.aktiv && Spiel.uebersicht() },
+      buecherListe().map(b => $('button', { class: 'buch' + (b.aktiv ? '' : ' bald'), disabled: !b.aktiv, onclick: () => { if (b.aktiv) { Buecher.waehlen(b.id); Spiel.uebersicht(); } } },
         $('span', { class: 'buch-ruecken', 'aria-hidden': 'true' }),
         $('span', { class: 'buch-text' },
           $('span', { class: 'b-titel', text: b.titel }),
@@ -216,7 +213,9 @@
   function alleBilder() {
     const s = new Set();
     for (const l of Spiel.levels()) { if (l.bild) s.add(l.bild); if (l.bildLoesung) s.add(l.bildLoesung); }
-    return [...s].filter(b => !/\.svg$/.test(b));
+    // Kapiteldateien (Texte, Rätsel) gleich mitladen, damit auch noch nicht besuchte Kapitel offline gehen
+    const kap = new Set(Spiel.levels().map(l => Buecher.pfad(l.buchId, l.kapitel)));
+    return [...kap, ...[...s].filter(b => !/\.svg$/.test(b))];
   }
   function offlineBereich(neu) {
     const p = t => $('p', { class: 'hinweis-klein', text: t });
@@ -299,5 +298,5 @@
     ));
   }
 
-  window.Menue = { start, geschichten, einstellungen, ueber, BUECHER, einfuehrung, rueckmeldung };
+  window.Menue = { start, geschichten, einstellungen, ueber, get BUECHER() { return buecherListe(); }, einfuehrung, rueckmeldung };
 })();

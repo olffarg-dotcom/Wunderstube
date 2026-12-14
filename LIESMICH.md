@@ -5,7 +5,8 @@ Stand: 13.12.2026
 **Spielen am Handy:** https://olffarg-dotcom.github.io/Wunderstube/, dann im Browser „Zum Startbildschirm hinzufügen“.
 
 ## Aufbau
-- `levels/*.json` – ein Level pro Datei (Inhalt aus den Drehbüchern). Nach Änderungen `node tools/bundle.mjs` ausführen → erzeugt `js/levels.js`.
+- `levels/*.json` – ein Level pro Datei (Inhalt aus den Drehbüchern). Nach Änderungen `node tools/bundle.mjs` ausführen → erzeugt das Buchpaket `buecher/nautilus/` (siehe unten).
+- **Bücher als Pakete** (`js/buecher.js`): Jedes Buch liegt in `buecher/<id>/`. `buch.json` (von Hand: Titel, Untertitel, Gratis-Kapitel, Quelle der Level) → `bundle.mjs` erzeugt `buch.js` (Übersicht ohne Rätseldaten, wird beim Start geladen) und `kapitel/kNN.js` (volle Level + Hörfassung `lv.hoer`, werden erst beim Spielen nachgeladen). Hörtexte kommen aus `buecher/nautilus/hoertexte.json` (von `tools/erzeugen/hoertexte.py`). Alle Bücher stehen in `buecher/verzeichnis.js`. **Neues Buch:** Eintrag im Verzeichnis, Ordner mit `buch.json` und Leveln, eine Skript-Zeile `buecher/<id>/buch.js` in `index.html` – Level-IDs mit eigenem Präfix, damit sie über alle Bücher eindeutig bleiben.
 - `js/menue.js` – Startseite (Wunderstube, Geschichten, „Weiterlesen“), Bücherregal, Einstellungen, „Über das Spiel“. Geräte-Einstellungen in `localStorage` `geschichten-spiel.einst.v1` (nicht abgeglichen); „Ruhige Fahrt“ steht im Spielstand.
 - `js/klang.js` – Tippgeräusche (Holz, Tropfen, Glas, Feder, aus) und drei Musikstücke (Tiefsee, Salon der Nautilus, Spieluhr; „Passend zum Ort“ wählt je Bereich), alles per Web Audio im Gerät erzeugt, keine Audiodateien. Eigenentwürfe †.
 - `js/sync.js` – Spielstand als Datei sichern/laden; Google-Synchronisation (siehe unten).

@@ -1,6 +1,6 @@
 /* Hörbuch-Modus: freigespielte Level als Bildfolge mit vorgelesenem Text, läuft von selbst weiter.
-   Je Level zwei Abschnitte: Szene (Szenenbild) und Auflösung (Lösungsbild). Text aus window.HOERTEXTE[id] (literarische
-   Hörfassung, js/hoertexte.js), sonst Szene/Auflösung des Levels. Vorlesen satzweise über die Sprachausgabe des Geräts;
+   Je Level zwei Abschnitte: Szene (Szenenbild) und Auflösung (Lösungsbild). Text aus lv.hoer (literarische
+   Hörfassung, in den Kapiteldateien buecher/<id>/kapitel/kNN.js), sonst Szene/Auflösung des Levels. Vorlesen satzweise über die Sprachausgabe des Geräts;
    ohne Sprachausgabe läuft die Folge nach Lesezeit weiter. Öffentlich: Hoerbuch.kopfknopf() (Knopf neben ⚙), Hoerbuch.auswahl(), Hoerbuch.abspielen(lv). */
 (function () {
   'use strict';
@@ -9,12 +9,12 @@
   const PAUSE_ABSCHNITT = 1200, PAUSE_SATZ = 250;
   const MODI = ['untertitel', 'ganz', 'aus'], MODI_NAME = ['Untertitel', 'Ganzer Text', 'Ohne Text'];
 
-  function abschnitte(abLevel) {
-    const alle = Spiel.levels().filter(geloest), liste = [];
+  function abschnitte(alle, abLevel) {
+    const liste = [];
     const start = Math.max(0, alle.findIndex(l => l.id === abLevel.id));
     let kap = null;
     for (const lv of alle.slice(start)) {
-      const h = (window.HOERTEXTE || {})[lv.id] || {};
+      const h = lv.hoer || {};
       if (lv.kapitel !== kap) {
         kap = lv.kapitel;
         liste.push({ lv, art: 'kapitel', bild: lv.bild, titel: `Kapitel ${lv.kapitel}`, text: `Kapitel ${lv.kapitel}. ${lv.kapitelTitel}.` });
@@ -37,8 +37,15 @@
     return aus;
   }
 
+  // Lädt die nötigen Kapitel nach (Buecher.alleVoll) und startet dann.
   function abspielen(abLevel) {
-    const liste = abschnitte(abLevel);
+    const geloeste = Spiel.levels().filter(geloest);
+    const ab = Math.max(0, geloeste.findIndex(l => l.id === abLevel.id));
+    return Buecher.alleVoll(geloeste.slice(ab)).then(alle => starten(alle, abLevel),
+      () => Spiel.meldung('Kapitel konnten nicht geladen werden. Bitte mit dem Internet verbinden.', 3500));
+  }
+  function starten(alle, abLevel) {
+    const liste = abschnitte(alle, abLevel);
     if (!liste.length) { Spiel.meldung('Noch kein Level gelöst'); return; }
     const tts = 'speechSynthesis' in window;
     let modus = 0, i = 0, satz = 0, laeuft = true, marke = 0, uhr = null, sperre = null, wechsel = 0;

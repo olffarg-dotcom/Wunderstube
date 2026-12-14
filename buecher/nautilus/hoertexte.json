@@ -1,5 +1,4 @@
-/* Erzeugt von tools/erzeugen/hoertexte.py – nicht von Hand ändern. Hörfassung je Level (Hörbuch-Modus). */
-window.HOERTEXTE = {
+{
 "k01_l01": {
 "szene": "Im Jahr achtzehnhundertsechsundsechzig geschah etwas, das niemand erklären konnte. Auf hoher See begegneten Schiffe einem gewaltigen Gegenstand. Er war lang und spindelförmig, manchmal leuchtete er, und er war viel größer und schneller als jeder Wal. Am zwanzigsten Juli hielt Kapitän Baker vom Dampfer Governor Higginson ihn für eine Klippe, fünf Meilen vor der Küste Australiens. Schon wollte er ihre Lage in die Karte eintragen. Da schossen aus dem Ding zwei Wasserstrahlen zischend hundertfünfzig Fuß hoch in die Luft. Eine Klippe atmet nicht. Drei Tage später sah die Christobal Colon das Wesen im Stillen Ozean, über siebenhundert Seemeilen entfernt. Vierzehn Tage danach meldeten es Helvetia und Shannon mitten im Atlantik. Sie schätzten seine Länge auf hundertsechs Meter, fast doppelt so viel wie der größte Wal, den man kannte. Die Welt lachte. In den Kaffeehäusern sang man Lieder über das Ungeheuer, die Zeitungen druckten Bilder von Seeschlangen und Kraken, und die Gelehrten stritten sich ein halbes Jahr lang. Dann, im Frühjahr achtzehnhundertsiebenundsechzig, verging das Lachen. In einer Märznacht stieß der Moravian gegen einen Felsen, den keine Karte kannte. Und am dreizehnten April spürten die Gäste im Salon der Scotia beim Abendessen einen leichten Stoß. Kaum jemand achtete darauf. Bis die Männer aus dem Schiffsraum an Deck stürzten und schrien: „Wir gehen unter!“",
 "szeneTeile": [
@@ -4064,4 +4063,4 @@ window.HOERTEXTE = {
 }
 ]
 }
-};
+}

@@ -1,20 +1,49 @@
-// Fasst alle levels/*.json zu js/levels.js zusammen (damit das Spiel auch per Doppelklick ohne Server läuft).
+// Baut die Buchpakete aus den Quellen (damit das Spiel auch per Doppelklick ohne Server läuft):
+//   buecher/<id>/buch.json (Hand) + levels/*.json + buecher/<id>/hoertexte.json  →
+//   buecher/<id>/buch.js (Übersicht, klein) und buecher/<id>/kapitel/kNN.js (volle Level je Kapitel)
 // Aufruf: node tools/bundle.mjs
-import { readdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { readdirSync, readFileSync, writeFileSync, mkdirSync, existsSync, rmSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { execFileSync } from 'node:child_process';
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
-const dir = join(root, 'levels');
-const levels = readdirSync(dir).filter(f => f.endsWith('.json')).sort()
-  .map(f => { const l = JSON.parse(readFileSync(join(dir, f), 'utf8')); l.datei = f; return l; });
-writeFileSync(join(root, 'js', 'levels.js'),
-  '// AUTOMATISCH ERZEUGT aus levels/*.json – nicht von Hand ändern (node tools/bundle.mjs)\nwindow.LEVELS = ' +
-  JSON.stringify(levels, null, 1) + ';\n');
-console.log(levels.length + ' Level gebündelt: ' + levels.map(l => l.id).join(', '));
-// Danach die Bilderliste für bilder.html auffrischen (liest bildprompts-*.md aus dem Projektordner, falls vorhanden).
+
+// Hörtexte zuerst auffrischen (schreibt buecher/nautilus/hoertexte.json; ohne Projektordner bleibt die Datei unverändert).
+try { process.stdout.write(execFileSync('python3', [join(root, 'tools', 'erzeugen', 'hoertexte.py')], { encoding: 'utf-8' })); }
+catch (e) { console.log('Hörtexte übersprungen: ' + (e.stdout || e.message).trim()); }
+
+// Felder für die Übersicht (alles andere nur in den Kapiteldateien)
+const UEBERSICHT = ['id', 'kapitel', 'level', 'titel', 'kapitelTitel', 'bild', 'bildLoesung', 'logbuch', 'sternzeit', 'buch'];
+const kopf = '// AUTOMATISCH ERZEUGT von tools/bundle.mjs – nicht von Hand ändern\n';
+
+for (const id of readdirSync(join(root, 'buecher'))) {
+  const metaPfad = join(root, 'buecher', id, 'buch.json');
+  if (!existsSync(metaPfad)) continue;
+  const meta = JSON.parse(readFileSync(metaPfad, 'utf8'));
+  const dir = join(root, meta.levelQuelle || join('buecher', id, 'levels'));
+  const hPfad = join(root, 'buecher', id, 'hoertexte.json');
+  const hoer = existsSync(hPfad) ? JSON.parse(readFileSync(hPfad, 'utf8')) : {};
+  const levels = readdirSync(dir).filter(f => f.endsWith('.json')).sort()
+    .map(f => { const l = JSON.parse(readFileSync(join(dir, f), 'utf8')); l.datei = f; if (hoer[l.id]) l.hoer = hoer[l.id]; return l; });
+  const kapitel = {};
+  for (const l of levels) (kapitel[l.kapitel] = kapitel[l.kapitel] || []).push(l);
+  const kdir = join(root, 'buecher', id, 'kapitel');
+  rmSync(kdir, { recursive: true, force: true }); mkdirSync(kdir, { recursive: true });
+  const groessen = {};
+  for (const [n, liste] of Object.entries(kapitel)) {
+    const inhalt = kopf + `Buecher.kapitel(${JSON.stringify(id)}, ${n}, ` + JSON.stringify(liste) + ');\n';
+    writeFileSync(join(kdir, `k${String(n).padStart(2, '0')}.js`), inhalt);
+    groessen[n] = Buffer.byteLength(inhalt);
+  }
+  const buch = Object.assign({}, meta, {
+    kapitelGroesse: groessen,
+    levels: levels.map(l => Object.fromEntries(UEBERSICHT.filter(k => l[k] != null).map(k => [k, l[k]])))
+  });
+  delete buch.levelQuelle;
+  writeFileSync(join(root, 'buecher', id, 'buch.js'), kopf + 'Buecher.buch(' + JSON.stringify(buch) + ');\n');
+  console.log(`${id}: ${levels.length} Level in ${Object.keys(kapitel).length} Kapiteln gebündelt`);
+}
+
+// Bilderliste für bilder.html auffrischen (liest bildprompts-*.md aus dem Projektordner, falls vorhanden).
 const { bilderliste } = await import('./bilderliste.mjs');
 bilderliste();
-// Hörtexte für den Hörbuch-Modus (js/hoertexte.js); ohne Projektordner bleibt die Datei unverändert.
-try { const { execFileSync } = await import('node:child_process');
-  process.stdout.write(execFileSync('python3', [join(root, 'tools', 'erzeugen', 'hoertexte.py')], { encoding: 'utf-8' }));
-} catch (e) { console.log('Hörtexte übersprungen: ' + (e.stdout || e.message).trim()); }

@@ -144,7 +144,8 @@
   };
 
   // ---------- Level-Verwaltung ----------
-  const levels = () => (window.LEVELS || []).slice().sort((a, b) => a.kapitel - b.kapitel || a.level - b.level);
+  // Level des gewählten Buches (Übersichtseinträge; volle Daten lädt szene() per Buecher.voll nach)
+  const levels = () => (window.Buecher ? Buecher.levels() : []);
   function freigeschaltet(lv) {
     const alle = levels(); const i = alle.findIndex(l => l.id === lv.id);
     return i === 0 || (stand.sterne[alle[i - 1].id] || 0) >= 1; // kein Überspringen
@@ -198,8 +199,8 @@
         $('span', { class: 'kopf-rechts' },
           window.Hoerbuch ? Hoerbuch.kopfknopf() : null,
           $('button', { 'aria-label': 'Einstellungen', class: 'zahnrad', text: '⚙', onclick: einst }))),
-      $('h1', { text: 'Zwanzigtausend Meilen unter dem Meer' }),
-      $('p', { class: 'unter', text: 'nach Jules Verne' }),
+      $('h1', { text: Buecher.aktiv().titel }),
+      $('p', { class: 'unter', text: Buecher.aktiv().untertitel || '' }),
       $('div', { class: 'konto' },
         $('span', { class: 'werte', text: `◉ ${stand.perlen} Perlen · ${stand.ep} EP · ★ ${sterneGesamt}` }),
         $('span', { class: 'werte rp', text: rpText() })),
@@ -253,7 +254,12 @@
   // Notizen der Rätselschritte: was man zum Lösen braucht und nicht in der Szene steht (immer aus dem Buch).
   const notizen = lv => lv.schritte.filter(s => s.notiz).map(s => $('div', { class: 'logbuch notiz' }, absaetze(s.notiz)));
   function szene(lv) {
+    if (!lv.schritte) {
+      return Buecher.voll(lv).then(szene, () => meldung('Kapitel konnte nicht geladen werden. Bitte mit dem Internet verbinden.', 3500));
+    }
     if (window.Klang) Klang.ort('geschichte');
+    // nächstes Kapitel schon im Hintergrund holen, damit es auch ohne Netz weitergeht
+    const nx = naechstes(lv); if (nx && nx.kapitel !== lv.kapitel) Buecher.ladeKapitel(nx.buchId, nx.kapitel).catch(() => {});
     const n = notizen(lv);
     zeige(textSchirm(lv, { titel: `${lv.level}. ${lv.titel}`, text: lv.szene, quelle: lv.buch, extra: n.length ? $('div', {}, n) : null,
       knopfText: 'Zur Aufgabe', weiter: () => spielen(lv) }));
@@ -481,7 +487,7 @@
     start() {
       wurzel = document.getElementById('spiel');
       if ('speechSynthesis' in window) speechSynthesis.getVoices();
-      if (!levels().length) { wurzel.textContent = 'Keine Level gefunden (js/levels.js fehlt?).'; return; }
+      if (!levels().length) { wurzel.textContent = 'Keine Level gefunden (buecher/*/buch.js fehlt?).'; return; }
       if (window.Menue) Menue.start(); else uebersicht();
     },
     // für den Zeitvertreib (js/zeitvertreib/*.js)
