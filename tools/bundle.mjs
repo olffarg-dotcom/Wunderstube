@@ -15,6 +15,8 @@ catch (e) { console.log('Hörtexte übersprungen: ' + (e.stdout || e.message).tr
 // Original-Hörbuch-Texte (braucht die Buchtexte im Projektordner; sonst bleiben die Dateien unverändert)
 try { process.stdout.write(execFileSync('python3', [join(root, 'tools', 'erzeugen', 'original.py')], { encoding: 'utf-8' })); }
 catch (e) { console.log('Original übersprungen: ' + (e.stdout || e.message).trim().split('\n').pop()); }
+try { process.stdout.write(execFileSync('python3', [join(root, 'tools', 'erzeugen', 'original_weitere.py')], { encoding: 'utf-8' })); }
+catch (e) { console.log('Original (weitere Bücher) übersprungen: ' + (e.stdout || e.message).trim().split('\n').pop()); }
 
 // Handy-Fassungen der Bilder (bilder/kapNN/klein/), falls Pillow da ist
 try { process.stdout.write(execFileSync('python3', [join(root, 'tools', 'bilder', 'klein.py')], { encoding: 'utf-8' })); }
