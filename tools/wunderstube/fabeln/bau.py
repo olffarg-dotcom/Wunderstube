@@ -75,6 +75,10 @@ while any(pools):
     i+=1
 alle+=extra
 assert len(alle)==120,len(alle)
+# Fußtext der Gutenberg-Vorlage abschneiden (hing an der letzten Lessing-Fabel „Zeus und das Pferd“)
+for f in alle:
+    f['text']=re.split(r'\s*(?:Ende dieses Projekt Gutenberg|End of (?:the )?Project Gutenberg|\*\*\* ?(?:START|END))',f['text'])[0].rstrip()
+    assert not re.search(r'Gutenberg|Etext|Project|http|www\.',f['text']),f['titel']
 js='/* Fabelbuch der Wunderstube: 120 gemeinfreie Texte im Originalwortlaut.\n   Erzeugt mit tools/wunderstube/fabeln/bau.py – nicht von Hand bearbeiten.\n   Eingriffe: Zeilenumbrüche der Vorlagen zusammengeführt, „--“ als Gedankenstrich, Kopfzeilen und\n   Bildhinweise entfernt, offensichtliche Satzfehler der Vorlagen berichtigt (siehe bau.py). */\nwindow.WUNDERSTUBE_FABELN = '+json.dumps(alle,ensure_ascii=False,indent=1)+';\n'
 open(sys.argv[1] if len(sys.argv)>1 else os.path.join(os.path.dirname(os.path.abspath(__file__)),'../../../js/zeitvertreib/daten/fabeln.js'),'w',encoding='utf-8').write(js)
 from collections import Counter
