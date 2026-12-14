@@ -25,8 +25,8 @@
       }
       const au = (buch.audio || {})[lv.id] || {}; // vertonte Fassung, falls vorhanden
       const st = `Kapitel ${lv.kapitel} · ${lv.level}. ${lv.titel}`, me = `${lv.level}. ${lv.titel}`;
-      liste.push(Object.assign({ art: 'szene', bild: lv.bild, kopf: lv.titel, stand: st, meta: me, text: h.szene || lv.szene, audio: au.szene }, gemein));
-      liste.push(Object.assign({ art: 'aufloesung', bild: lv.bildLoesung || lv.bild, kopf: lv.titel, stand: st, meta: me, text: h.aufloesung || lv.aufloesung, audio: au.aufloesung }, gemein));
+      liste.push(Object.assign({ art: 'szene', pos: lv.id + ':szene', bild: lv.bild, kopf: lv.titel, stand: st, meta: me, text: h.szene || lv.szene, audio: au.szene }, gemein));
+      liste.push(Object.assign({ art: 'aufloesung', pos: lv.id + ':aufloesung', bild: lv.bildLoesung || lv.bild, kopf: lv.titel, stand: st, meta: me, text: h.aufloesung || lv.aufloesung, audio: au.aufloesung }, gemein));
     }
     return liste;
   }
@@ -44,15 +44,26 @@
   }
 
   // Lädt die nötigen Kapitel nach (Buecher.alleVoll) und startet dann.
-  function abspielen(abLevel) {
+  // Gemerkte Hörposition je Buch und Art ('spiel' | 'original'): { pos, satz, zeit, label, wann }
+  const posKey = (art, buchId) => art + ':' + buchId;
+  function gemerkt(art, buchId) { return ((Spiel.konto.stand().hoerPos || {})[posKey(art, buchId)]) || null; }
+  function merker(art, buchId) {
+    return p => { const st = Spiel.konto.stand(); st.hoerPos = st.hoerPos || {}; st.hoerPos[posKey(art, buchId)] = Object.assign({ wann: Date.now() }, p); Spiel.konto.speichern(); };
+  }
+  function abspielen(abLevel, fortsetzen) {
     const geloeste = Spiel.levels().filter(geloest);
     const ab = Math.max(0, geloeste.findIndex(l => l.id === abLevel.id));
-    return Buecher.alleVoll(geloeste.slice(ab)).then(alle => spielen(abschnitte(alle, abLevel)),
+    return Buecher.alleVoll(geloeste.slice(ab)).then(alle => {
+      const liste = abschnitte(alle, abLevel);
+      const start = fortsetzen ? Math.max(0, liste.findIndex(a => a.pos === fortsetzen.pos)) : 0;
+      spielen(liste, { start, satz: fortsetzen && fortsetzen.satz, zeit: fortsetzen && fortsetzen.zeit, merke: merker('spiel', abLevel.buchId) });
+    },
       () => Spiel.meldung('Kapitel konnten nicht geladen werden. Bitte mit dem Internet verbinden.', 3500));
   }
   // Spielt eine fertige Abschnittsliste ab (auch für das Original-Hörbuch, js/original.js).
   // Abschnitt: { art: 'kapitel'|…, bild, kopf, stand, meta, album, buchTitel, text, audio? }
-  function spielen(liste) {
+  // opt: { start (Abschnitt), satz, zeit (Sekunden im Audio), merke(fn: Position speichern) }
+  function spielen(liste, opt = {}) {
     if (!liste.length) { Spiel.meldung('Noch kein Level gelöst'); return; }
     const tts = 'speechSynthesis' in window;
     // Vertonte Abschnitte laufen über ein Audio-Element: spielt auch bei ausgeschaltetem Bildschirm weiter und
@@ -64,16 +75,19 @@
 
     const bildA = $('div', { class: 'hb-bild sichtbar' }), bildB = $('div', { class: 'hb-bild' });
     const titel = $('div', { class: 'hb-titel' }), text = $('div', { class: 'hb-text' }), stand = $('div', { class: 'hb-stand' });
+    const balkenInnen = $('div', { class: 'hb-balken-innen' }), balken = $('div', { class: 'hb-balken', role: 'progressbar', 'aria-label': 'Fortschritt' }, balkenInnen);
     const knopfPause = $('button', { class: 'hb-gross', 'aria-label': 'Pause', text: '❚❚', onclick: () => laeuft ? pause() : weiter() });
     const schirm = $('div', { class: 'schirm hoerbuch', role: 'region', 'aria-label': 'Hörbuch' },
       bildA, bildB,
       $('div', { class: 'hb-oben' },
-        $('button', { 'aria-label': 'Hörbuch schließen', text: '✕', onclick: schliessen }), stand),
+        $('button', { 'aria-label': 'Hörbuch schließen', text: '✕', onclick: schliessen }), $('div', { class: 'hb-stand-box' }, stand, balken)),
       $('div', { class: 'hb-unten' }, titel, text,
         $('div', { class: 'hb-knoepfe' },
-          $('button', { 'aria-label': 'Zurück', text: '⏮', onclick: () => springe(i - 1) }),
+          $('button', { 'aria-label': 'Voriger Abschnitt', text: '⏮', onclick: () => springe(i - 1) }),
+          $('button', { 'aria-label': '15 Sekunden zurück', class: 'hb-klein', text: '↺15', onclick: () => spulen(-15) }),
           knopfPause,
-          $('button', { 'aria-label': 'Weiter', text: '⏭', onclick: () => springe(i + 1) }),
+          $('button', { 'aria-label': '15 Sekunden vor', class: 'hb-klein', text: '15↻', onclick: () => spulen(15) }),
+          $('button', { 'aria-label': 'Nächster Abschnitt', text: '⏭', onclick: () => springe(i + 1) }),
           $('button', { 'aria-label': 'Text ein- oder ausblenden', class: 'hb-klein', text: 'Aa',
             onclick: () => { modus = (modus + 1) % MODI.length; schirm.dataset.text = MODI[modus]; Spiel.meldung(MODI_NAME[modus], 1000); markiere(); } }))));
     schirm.dataset.text = MODI[modus];
@@ -100,9 +114,19 @@
     }
 
     let teile = [], tonGeladen = null;
+    let nachholen = null; // Fortsetzen: Satz bzw. Zeit im ersten Abschnitt
     function starte(n) {
       halt();
-      i = n; satz = 0; teile = zeigeAbschnitt(); markiere(); sperrbild();
+      i = n; satz = 0; teile = zeigeAbschnitt();
+      if (nachholen) {
+        if (nachholen.satz) satz = Math.min(nachholen.satz, Math.max(0, teile.length - 1));
+        if (nachholen.zeit && liste[i].audio) {
+          const z = nachholen.zeit; tonGeladen = liste[i].audio; ton.src = tonGeladen;
+          ton.addEventListener('loadedmetadata', () => { try { ton.currentTime = z; } catch (e) { /* egal */ } }, { once: true });
+        }
+        nachholen = null;
+      }
+      markiere(); sperrbild(); merken();
       if (laeuft) sprich();
     }
     // Sperrbildschirm / Benachrichtigung: Titel, Bild, Knöpfe
@@ -118,6 +142,7 @@
       const setze = (art, f) => { try { ms.setActionHandler(art, f); } catch (e) { /* nicht unterstützt */ } };
       setze('play', () => weiter()); setze('pause', () => pause());
       setze('previoustrack', () => springe(i - 1)); setze('nexttrack', () => springe(i + 1));
+      setze('seekbackward', () => spulen(-15)); setze('seekforward', () => spulen(15));
     }
     ton.addEventListener('ended', () => { if (laeuft && liste[i] && liste[i].audio === tonGeladen) springe(i + 1); });
     ton.addEventListener('error', () => { if (liste[i] && liste[i].audio === tonGeladen && tonGeladen) { tonGeladen = null; liste[i].audio = null; if (laeuft) sprich(); } });
@@ -127,8 +152,33 @@
       const ziel = ton.currentTime / ton.duration * teile.reduce((s, t) => s + t.length, 0);
       let n = 0, s = 0; while (n < teile.length - 1 && s + teile[n].length < ziel) s += teile[n++].length;
       if (n !== satz) { satz = n; markiere(); }
+      if (Date.now() - letztesMerken > 5000) merken();
     });
     function springe(n) { if (n < 0) n = 0; if (n >= liste.length) return ende(); starte(n); }
+    // Spulen: mit Audio um Sekunden, mit Gerätestimme satzweise
+    function spulen(sek) {
+      const a = liste[i];
+      if (a.audio && tonGeladen === a.audio && ton.duration) {
+        const t = ton.currentTime + sek;
+        if (t < 0 && sek < 0 && ton.currentTime < 2) return springe(i - 1);
+        if (t >= ton.duration) return springe(i + 1);
+        ton.currentTime = Math.max(0, t); merken(); return;
+      }
+      const n = satz + (sek < 0 ? -1 : 1);
+      if (n < 0) return springe(i - 1);
+      if (n >= teile.length) return springe(i + 1);
+      halt(); satz = n; markiere(); merken(); if (laeuft) sprich();
+    }
+    // Position speichern (Abschnitt, Satz, Zeit) und Fortschrittsbalken
+    let letztesMerken = 0;
+    function merken() {
+      const a = liste[i]; if (!a) return;
+      const zeit = a.audio && tonGeladen === a.audio ? ton.currentTime : 0;
+      const anteil = a.audio && ton.duration ? zeit / ton.duration : (teile.length ? satz / teile.length : 0);
+      balkenInnen.style.width = `${Math.min(100, (i + anteil) / liste.length * 100)}%`;
+      letztesMerken = Date.now();
+      if (opt.merke && a.pos) opt.merke({ pos: a.pos, satz, zeit, label: a.stand || a.kopf || '' });
+    }
 
     function halt() {
       marke++; clearTimeout(uhr);
@@ -152,7 +202,7 @@
       if (satz >= teile.length) { uhr = setTimeout(() => springe(i + 1), PAUSE_ABSCHNITT); return; }
       markiere();
       const m = ++marke, t = teile[satz];
-      const fertig = () => { if (m !== marke) return; clearTimeout(uhr); satz++; uhr = setTimeout(sprich, PAUSE_SATZ); };
+      const fertig = () => { if (m !== marke) return; clearTimeout(uhr); satz++; merken(); uhr = setTimeout(sprich, PAUSE_SATZ); };
       const lesezeit = 1500 + t.length * 75;
       if (!tts) { uhr = setTimeout(fertig, lesezeit); return; }
       const u = new SpeechSynthesisUtterance(t);
@@ -167,7 +217,7 @@
       uhr = setTimeout(() => { if (!begonnen) { speechSynthesis.cancel(); fertig(); } }, lesezeit);
     }
 
-    function pause() { laeuft = false; halt(); if (ms) ms.playbackState = 'paused'; knopfPause.textContent = '▶'; knopfPause.setAttribute('aria-label', 'Abspielen'); schirm.classList.add('pausiert'); }
+    function pause() { laeuft = false; merken(); halt(); if (ms) ms.playbackState = 'paused'; knopfPause.textContent = '▶'; knopfPause.setAttribute('aria-label', 'Abspielen'); schirm.classList.add('pausiert'); }
     function weiter() { laeuft = true; knopfPause.textContent = '❚❚'; knopfPause.setAttribute('aria-label', 'Pause'); schirm.classList.remove('pausiert'); sprich(); }
     function ende() {
       halt(); laeuft = false;
@@ -176,8 +226,8 @@
       titel.textContent = ''; knopfPause.textContent = '▶';
     }
     function schliessen() {
-      halt(); laeuft = false; ton.removeAttribute('src'); ton.load();
-      if (ms) { ms.metadata = null; ['play', 'pause', 'previoustrack', 'nexttrack'].forEach(a => { try { ms.setActionHandler(a, null); } catch (e) { /* egal */ } }); }
+      merken(); halt(); laeuft = false; ton.removeAttribute('src'); ton.load();
+      if (ms) { ms.metadata = null; ['play', 'pause', 'previoustrack', 'nexttrack', 'seekbackward', 'seekforward'].forEach(a => { try { ms.setActionHandler(a, null); } catch (e) { /* egal */ } }); }
       if (sperre) { sperre.release().catch(() => {}); sperre = null; }
       if (window.Klang) Klang.ducken(false);
       document.removeEventListener('visibilitychange', sichtbar);
@@ -192,44 +242,61 @@
     // Mit Gerätestimme Bildschirm anlassen (die Stimme verstummt sonst); mit Audio darf er ausgehen.
     if (!mitAudio) { wachHalten(); document.addEventListener('visibilitychange', sichtbar); Spiel.meldung('Tipp: Bei ausgeschaltetem Bildschirm liest nur das vertonte Hörbuch weiter.', 3500); }
     if (tts) speechSynthesis.getVoices();
-    starte(0);
-    Hoerbuch._lauf = { schirm, abschnitte: liste, index: () => i, pause, weiter, springe, ton };
+    if (opt.satz || opt.zeit) nachholen = { satz: opt.satz, zeit: opt.zeit };
+    starte(Math.min(opt.start || 0, liste.length - 1));
+    Hoerbuch._lauf = { schirm, abschnitte: liste, index: () => i, satz: () => satz, pause, weiter, springe, spulen, ton };
   }
 
   // Knopf neben den Einstellungen: wählt das Kapitel, ab dem gehört wird (nur Kapitel mit gelösten Leveln).
   function kopfknopf() {
     return $('button', { class: 'hb-kopf', 'aria-label': 'Als Hörbuch anhören', text: '🎧', onclick: auswahl });
   }
-  function auswahl() {
+  // Auswahl mit zwei Reitern: „Aus dem Spiel“ (vertonte Spieltexte, so weit gespielt) und „Original“ (ganzer Buchtext).
+  // Oben jeweils „Weiterhören“ an der gemerkten Stelle.
+  function auswahl(reiter) {
+    const buch = Buecher.aktiv(), st = Spiel.konto.stand();
     const kapitel = {};
     for (const l of Spiel.levels()) (kapitel[l.kapitel] = kapitel[l.kapitel] || { titel: l.kapitelTitel, liste: [] }).liste.push(l);
     const o = $('div', { class: 'overlay', role: 'dialog', 'aria-label': 'Hörbuch' });
     const zu = () => o.remove();
-    const eintraege = Object.entries(kapitel).map(([nr, k]) => {
-      const n = k.liste.filter(geloest).length;
-      return $('button', { class: 'levelknopf' + (n ? '' : ' gesperrt'), disabled: !n,
-        'aria-label': `Ab Kapitel ${nr} hören${n ? '' : ', noch nicht freigespielt'}`,
-        onclick: () => { zu(); abspielen(k.liste.find(geloest)); } },
-        $('span', { text: `${nr}. ${k.titel}` }), $('span', { class: 'sterne', text: n ? `${n}/${k.liste.length}` : '🔒' }));
-    });
-    // Original-Hörbuch: der ungekürzte Buchtext, freigeschaltet, wenn alle Level des Buches gelöst sind
-    const buch = Buecher.aktiv(), st = Spiel.konto.stand();
     const perCode = !!(buch && (st.originalFrei || {})[buch.id]);
-    const alleGeloest = perCode || (Spiel.levels().length > 0 && Spiel.levels().every(geloest));
-    const orig = buch && buch.original ? $('div', { class: 'hb-original' },
-      $('h3', { text: '📖 Original-Hörbuch' }),
-      alleGeloest
-        ? $('div', {}, $('p', { class: 'hinweis-klein', text: `Der vollständige Text von ${buch.autor || 'dem Autor'} (Übersetzung Hartleben), ${buch.original.length} Kapitel, mit den Bildern an passender Stelle. Ab welchem Kapitel?` }),
-            $('div', { class: 'hb-liste' }, buch.original.map(k => $('button', { class: 'levelknopf', onclick: () => { zu(); original(buch, k.id); } },
-              $('span', { text: `${k.band === 1 ? 'I' : 'II'}.${k.nr} ${k.titel}` }), $('span', { class: 'sterne', text: `${Math.round(k.zeichen / 16.3 / 60)} min` })))))
-        : $('div', {}, $('p', { class: 'hinweis-klein', text: '🔒 Wird freigeschaltet, wenn du die ganze Geschichte durchgespielt hast: dann gibt es den vollständigen Originaltext als Hörbuch.' }),
-            buch.originalCodeHash ? codeFeld(buch, () => { zu(); auswahl(); }) : null)) : null;
+    const origFrei = perCode || (Spiel.levels().length > 0 && Spiel.levels().every(geloest));
+    const mitOriginal = !!(buch && buch.original);
+    reiter = reiter || ((origFrei && gemerkt('original', buch.id) && (!gemerkt('spiel', buch.id) || gemerkt('original', buch.id).wann > gemerkt('spiel', buch.id).wann)) ? 'original' : 'spiel');
+    const weiterKnopf = (p, los) => p ? $('button', { class: 'haupt hb-weiter', onclick: () => { zu(); los(); } },
+      $('span', { text: '▶ Weiterhören' }), $('span', { class: 'hinweis-klein', text: p.label + (p.zeit > 5 ? ` · ${Math.floor(p.zeit / 60)}:${String(Math.floor(p.zeit % 60)).padStart(2, '0')}` : '') })) : null;
+
+    function inhaltSpiel() {
+      const p = buch && gemerkt('spiel', buch.id), lv = p && Spiel.levels().find(l => l.id === p.pos.split(':')[0]);
+      const eintraege = Object.entries(kapitel).map(([nr, k]) => {
+        const n = k.liste.filter(geloest).length;
+        return $('button', { class: 'levelknopf' + (n ? '' : ' gesperrt'), disabled: !n,
+          'aria-label': `Ab Kapitel ${nr} hören${n ? '' : ', noch nicht freigespielt'}`,
+          onclick: () => { zu(); abspielen(k.liste.find(geloest)); } },
+          $('span', { text: `${nr}. ${k.titel}` }), $('span', { class: 'sterne', text: n ? `${n}/${k.liste.length}` : '🔒' }));
+      });
+      return [lv && geloest(lv) ? weiterKnopf(p, () => abspielen(lv, p)) : null,
+        $('p', { class: 'hinweis-klein', text: 'Die Geschichte, wie du sie im Spiel erlebst. Ab welchem Kapitel? Es läuft von selbst weiter, so weit du gespielt hast.' }),
+        $('div', { class: 'hb-liste' }, eintraege)];
+    }
+    function inhaltOriginal() {
+      if (!origFrei) return [$('p', { class: 'hinweis-klein', text: '🔒 Wird freigeschaltet, wenn du die ganze Geschichte durchgespielt hast: dann gibt es den vollständigen Originaltext als Hörbuch.' }),
+        buch.originalCodeHash ? codeFeld(buch, () => { zu(); auswahl('original'); }) : null];
+      const p = gemerkt('original', buch.id), kapVon = p && buch.original.find(k => k.teile.includes(p.pos));
+      return [kapVon ? weiterKnopf(p, () => original(buch, kapVon.id, p)) : null,
+        $('p', { class: 'hinweis-klein', text: `Der vollständige Text von ${buch.autor || 'dem Autor'} (Übersetzung Hartleben), ${buch.original.length} Kapitel, ca. ${Math.round(buch.original.reduce((a, k) => a + k.zeichen, 0) / 16.3 / 3600)} Stunden, mit den Bildern an passender Stelle.` }),
+        $('div', { class: 'hb-liste' }, buch.original.map(k => $('button', { class: 'levelknopf' + (kapVon && kapVon.id === k.id ? ' aktuell' : ''), onclick: () => { zu(); original(buch, k.id); } },
+          $('span', { text: `${k.band === 1 ? 'I' : 'II'}.${k.nr} ${k.titel}` }), $('span', { class: 'sterne', text: `${Math.round(k.zeichen / 16.3 / 60)} min` }))))];
+    }
+    const inhalt = $('div', { class: 'hb-inhalt' });
+    const reiterKnopf = (id, text) => $('button', { class: 'hb-reiter' + (reiter === id ? ' aktiv' : ''), role: 'tab', 'aria-selected': String(reiter === id),
+      text, onclick: () => { zu(); auswahl(id); } });
+    inhalt.append(...(reiter === 'original' && mitOriginal ? inhaltOriginal() : inhaltSpiel()).filter(Boolean));
     o.append($('div', { class: 'karton hb-auswahl' },
       $('h2', { text: '🎧 Hörbuch' }),
-      $('p', { text: 'Ab welchem Kapitel? Es läuft danach von selbst weiter, so weit du gespielt hast.' }),
-      $('div', { class: 'hb-liste' }, eintraege),
-      orig,
-      $('button', { text: 'Abbrechen', onclick: zu })));
+      mitOriginal ? $('div', { class: 'hb-reiterleiste', role: 'tablist' }, reiterKnopf('spiel', 'Aus dem Spiel'), reiterKnopf('original', (origFrei ? '' : '🔒 ') + 'Original')) : null,
+      inhalt,
+      $('button', { text: 'Schließen', onclick: zu })));
     o.addEventListener('click', e => { if (e.target === o) zu(); });
     document.getElementById('spiel').append(o);
   }
@@ -256,17 +323,18 @@
   }
 
   // Original-Hörbuch ab Kapitel kapId bis zum Ende abspielen (Texte werden nachgeladen; vertonte Teile als Audio)
-  async function original(buch, kapId) {
+  async function original(buch, kapId, fortsetzen) {
     const ab = buch.original.findIndex(k => k.id === kapId), kap = buch.original.slice(Math.max(0, ab));
     let daten;
     try { daten = await Promise.all(kap.map(k => Buecher.ladeOriginal(buch.id, k.id))); }
     catch (e) { Spiel.meldung('Hörbuch konnte nicht geladen werden. Bitte mit dem Internet verbinden.', 3500); return; }
     const liste = [];
-    for (const k of daten) k.teile.forEach((t, n) => liste.push({ art: 'original', bild: t.bild, kopf: k.titel, text: t.text.replace(/\n/g, ' '),
+    for (const k of daten) k.teile.forEach((t, n) => liste.push({ art: 'original', pos: t.id, bild: t.bild, kopf: k.titel, text: t.text.replace(/\n/g, ' '),
       stand: `${k.band === 1 ? 'Erster' : 'Zweiter'} Band · Kapitel ${k.nr} · ${n + 1}/${k.teile.length}`,
       meta: `${k.nr}. ${k.titel}`, album: `${k.band === 1 ? 'Erster' : 'Zweiter'} Band`, buchTitel: buch.titel,
       audio: (buch.originalAudio || {})[t.id] }));
-    spielen(liste);
+    const start = fortsetzen ? Math.max(0, liste.findIndex(a => a.pos === fortsetzen.pos)) : 0;
+    spielen(liste, { start, satz: fortsetzen && fortsetzen.satz, zeit: fortsetzen && fortsetzen.zeit, merke: merker('original', buch.id) });
   }
 
   window.Hoerbuch = { original, kopfknopf, auswahl, abspielen, spielen, saetze, _lauf: null };

@@ -17,7 +17,7 @@ const KAP = Number(process.argv[2] || 1);
   await p.screenshot({ path: '/tmp/hb1.png' });
   await p.waitForTimeout(9000);
   console.log('nach 9 s bei Abschnitt', await p.evaluate(() => Hoerbuch._lauf.index()), await p.locator('.hb-stand').textContent());
-  await p.click('[aria-label="Weiter"]'); await p.waitForTimeout(2000); await p.screenshot({ path: '/tmp/hb2.png' });
+  await p.click('[aria-label="Nächster Abschnitt"]'); await p.waitForTimeout(2000); await p.screenshot({ path: '/tmp/hb2.png' });
   console.log('nach Weiter:', await p.evaluate(() => Hoerbuch._lauf.index()));
   await p.click('[aria-label="Pause"]'); const i = await p.evaluate(() => Hoerbuch._lauf.index()); await p.waitForTimeout(6000);
   console.log('Pause hält:', i === await p.evaluate(() => Hoerbuch._lauf.index()));
