@@ -1,0 +1,150 @@
+{
+ "id": "s2_l08",
+ "kapitel": 2,
+ "kapitelTitel": "Der Schiffskoch",
+ "level": 8,
+ "titel": "Kriegsrat",
+ "buch": "Die Schatzinsel (Übers. Heinrich Conrad)",
+ "bild": "buecher/schatzinsel/bilder/s2_08_kriegsrat.webp",
+ "szene": "Der Kapitän ließ alle Mann an Deck pfeifen und Grog austeilen, auf das Wohl des Squire. Die Leute riefen so herzlich Hurra, dass Jim kaum glauben konnte, dass sie nach ihrem Blut trachteten. Dann gingen die drei Herren in die Kajüte, und bald wurde Jim gerufen. Der Doktor hatte seine Perücke auf dem Schoß, ein Zeichen, dass er aufgeregt war. Jim erzählte alles, was er in der Apfeltonne gehört hatte. »Nun, Kapitän«, sagte der Squire, »Sie hatten recht, und ich hatte unrecht.«",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Wer ist auf welcher Seite, soweit man es weiß? Lege jede Karte auf ihre Tafel.",
+   "tafeln": [
+    {
+     "id": "treu",
+     "name": "Sicher treu"
+    },
+    {
+     "id": "silver",
+     "name": "Bei Silver"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Kapitän Smollett",
+     "passt": [
+      {
+       "tafel": "treu",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Der Squire",
+     "passt": [
+      {
+       "tafel": "treu",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Doktor Livesey",
+     "passt": [
+      {
+       "tafel": "treu",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Jim Hawkins",
+     "passt": [
+      {
+       "tafel": "treu",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Redruth",
+     "passt": [
+      {
+       "tafel": "treu",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Joyce",
+     "passt": [
+      {
+       "tafel": "treu",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Hunter",
+     "passt": [
+      {
+       "tafel": "treu",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Long John Silver",
+     "passt": [
+      {
+       "tafel": "silver",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Israel Hands",
+     "passt": [
+      {
+       "tafel": "silver",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Der junge Dick",
+     "passt": [
+      {
+       "tafel": "silver",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 10,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Die vier in der Kajüte und die drei Diener des Squire sind sicher treu."
+   ],
+   "notiz": "Sicher treu sind: Kapitän Smollett, der Squire, der Doktor, Jim und die drei Diener des Squire, Redruth, Joyce und Hunter. Das sind sieben. Bei Silver sind sicher: Israel Hands und der junge Dick. Der Squire hatte Hands selbst angeheuert. An Bord sind sechsundzwanzig Menschen."
+  },
+  {
+   "mechanik": "zahlenrad",
+   "ohneZeit": true,
+   "aufgabe": "Sieben gegen …",
+   "frage": "Sechsundzwanzig Menschen sind an Bord, sieben sind sicher treu. Wie viele stehen ihnen gegenüber?",
+   "vorText": "26 − 7 =",
+   "nachText": "",
+   "loesung": 19,
+   "stellen": 2,
+   "tipps": [
+    "Ziehe die Treuen von allen ab."
+   ]
+  }
+ ],
+ "aufloesung": "Der Kapitän sah drei Dinge. Erstens: Sie mussten weiterfahren, denn wenn er umkehren ließe, würden die Leute sofort losbrechen. Zweitens: Sie hatten Zeit, wenigstens bis der Schatz gefunden war. Drittens: Es gab noch treue Leute. »Ruhig liegen bleiben und auf den rechten Wind warten.« – »Jim kann uns mehr helfen als irgendein anderer«, sagte der Doktor. »Die Leute haben kein Misstrauen gegen ihn.« Von sechsundzwanzig Menschen an Bord konnten sie sich nur auf sieben sicher verlassen, und einer davon war ein Junge.",
+ "belohnung": {
+  "ep": 220,
+  "perlen": 22,
+  "gegenstand": "Ein Apfel aus der Tonne",
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Meuterei",
+  "text": "Wenn die Mannschaft sich gegen ihren Kapitän erhebt."
+ },
+ "bildLoesung": "buecher/schatzinsel/bilder/s2_08b_sieben-gegen-neunzehn.webp"
+}

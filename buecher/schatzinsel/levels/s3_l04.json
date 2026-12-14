@@ -1,0 +1,92 @@
+{
+ "id": "s3_l04",
+ "kapitel": 3,
+ "kapitelTitel": "Mein Abenteuer an Land",
+ "level": 4,
+ "titel": "Der ehrliche Tom",
+ "buch": "Die Schatzinsel (Übers. Heinrich Conrad)",
+ "bild": "buecher/schatzinsel/bilder/s3_04_der-ehrliche-tom.webp",
+ "szene": "Jim lag still wie eine Maus. Er erkannte die Stimme des langen John. Die beiden Männer schienen über ernste Dinge zu streiten. Jim sagte sich: Wenn er schon so waghalsig war, mit an Land zu gehen, dann musste er wenigstens herausfinden, was sie vorhatten.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Wie Jim sich heranschleicht: Lege die Schritte in die richtige Reihenfolge.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "Schluss"
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Vögel steigen über der Fenne auf"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Unter den Eichbusch kriechen und lauschen"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Die Vögel lassen sich nieder, die Männer halten an"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Die Richtung nach Stimmen und Vögeln abschätzen"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Auf allen vieren durchs Gestrüpp kriechen"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Durch eine Öffnung im Laub spähen"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Erst verstecken und lauschen. Erst als die Männer stehenbleiben, kriecht Jim näher."
+   ],
+   "notiz": "Jim hörte die Vögel über der Fenne aufsteigen und kroch unter einen Eichbusch. Als die Stimmen nicht mehr näher kamen, ließen sich auch die Vögel wieder nieder. Die Richtung schätzte Jim nach dem Klang der Stimmen und nach den Vögeln ab, die noch über den Köpfen der Männer flogen. Auf allen vieren kroch er heran und spähte durch eine Öffnung im Laub."
+  }
+ ],
+ "aufloesung": "In einer grünen Mulde neben der Fenne standen Silver und ein Matrose namens Tom. Silver sprach bittend auf ihn ein. Doch Tom blieb fest: »Lieber wollte ich meine Hand verlieren, als gegen meine Pflicht zu handeln.« Da hallte jenseits des Sumpfes ein Schrei herüber. »Das wird Alan sein«, sagte Silver. Alan, ein anderer ehrlicher Matrose, war von den Meuterern getötet worden. »Dann bist du nicht mehr mein Maat«, rief Tom und ging davon. Weit kam er nicht: Silver schleuderte seine Krücke nach ihm, und Tom kam nicht mehr davon. Jim wurde schwarz vor Augen. Als er wieder zu sich kam, blies Silver Signale auf einer Bootsmannspfeife. Jim kroch ins Freie und rannte, so schnell er noch nie gerannt war.",
+ "belohnung": {
+  "ep": 150,
+  "perlen": 15,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Fenne",
+  "text": "Ein flaches, sumpfiges Gelände mit Schilf."
+ },
+ "bildLoesung": "buecher/schatzinsel/bilder/s3_04b_flucht.webp"
+}

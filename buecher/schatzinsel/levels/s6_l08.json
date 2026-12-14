@@ -1,0 +1,256 @@
+{
+ "id": "s6_l08",
+ "kapitel": 6,
+ "kapitelTitel": "Kapitän Silver",
+ "level": 8,
+ "titel": "Flints Schatz",
+ "buch": "Die Schatzinsel (Übers. Heinrich Conrad)",
+ "bild": "buecher/schatzinsel/bilder/s6_08_flints-schatz.webp",
+ "szene": "Auf dem Weg zu den Booten erklärte der Doktor alles. Ben Gunn hatte auf seinen einsamen Wanderungen das Gerippe gefunden und ausgeplündert. Dann hatte er den Schatz gefunden und in vielen Tagen allein auf seinem Rücken in seine Höhle geschleppt, die am zweigipfeligen Berg lag. Schon zwei Monate bevor die Hispaniola kam, lag das Gold dort in Sicherheit. Darum hatte der Doktor Silver die nutzlose Karte und die Vorräte gegeben: So konnten die Freunde ungefährdet zu Bens Höhle ziehen, wo es kein Sumpffieber gab und wo sie den Schatz hüten konnten.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Das Geheimnis: Lege jede Karte auf ihre Tafel.",
+   "tafeln": [
+    {
+     "id": "ben",
+     "name": "Was Ben Gunn tat"
+    },
+    {
+     "id": "doktor",
+     "name": "Was der Doktor tat"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Fand das Gerippe",
+     "passt": [
+      {
+       "tafel": "ben",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Fand den Schatz",
+     "passt": [
+      {
+       "tafel": "ben",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Schleppte das Gold in seine Höhle",
+     "passt": [
+      {
+       "tafel": "ben",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Pökelte Ziegenfleisch ein",
+     "passt": [
+      {
+       "tafel": "ben",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Gab Silver die Karte",
+     "passt": [
+      {
+       "tafel": "doktor",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Gab Silver die Vorräte",
+     "passt": [
+      {
+       "tafel": "doktor",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Zog zum zweigipfeligen Berg",
+     "passt": [
+      {
+       "tafel": "doktor",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Lief mit Gray und Ben zur Grube",
+     "passt": [
+      {
+       "tafel": "doktor",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 8,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Ben hat den Schatz längst geholt. Der Doktor gab dafür die nutzlose Karte her."
+   ],
+   "notiz": "Ben Gunn fand das Gerippe, fand den Schatz und schleppte ihn in seine Höhle am zweigipfeligen Berg; er hatte dort Ziegenfleisch eingepökelt. Der Doktor gab Silver die Karte und die Vorräte und zog mit den Freunden zur Höhle; am Morgen lief er mit Gray und Ben quer über die Insel zur Grube. Münzen: Guineen mit König George, Münzen mit König Louis, Dublonen, Moidore und Zechinen mit den Köpfen europäischer Könige; dazu seltsame morgenländische Münzen mit Stempeln wie Spinnennetze, viereckige und solche mit einem Loch in der Mitte. Heimfahrt: Gold an Bord bringen, die drei Meuterer zurücklassen, Anker lichten, ein Hafen in Spanisch-Amerika, Silver entwischt, neue Seeleute an Bord, Ankunft in Bristol."
+  },
+  {
+   "mechanik": "sortieren-a",
+   "aufgabe": "Flints Münzen: Sortiere, was Jim aussucht.",
+   "tempo": 2.5,
+   "faecher": [
+    {
+     "id": "eu",
+     "name": "Mit Königskopf",
+     "symbol": "♔",
+     "richtung": "links"
+    },
+    {
+     "id": "mo",
+     "name": "Seltsame Form oder Stempel",
+     "symbol": "☾",
+     "richtung": "rechts"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Guinee mit König George",
+     "fach": "eu"
+    },
+    {
+     "text": "Münze mit König Louis",
+     "fach": "eu"
+    },
+    {
+     "text": "Dublone",
+     "fach": "eu"
+    },
+    {
+     "text": "Moidor",
+     "fach": "eu"
+    },
+    {
+     "text": "Zechine",
+     "fach": "eu"
+    },
+    {
+     "text": "Stempel wie ein Spinnennetz",
+     "fach": "mo"
+    },
+    {
+     "text": "Viereckige Münze",
+     "fach": "mo"
+    },
+    {
+     "text": "Münze mit Loch in der Mitte",
+     "fach": "mo"
+    }
+   ],
+   "tipps": [
+    "† Dublonen, Moidore und Zechinen tragen die Köpfe europäischer Könige."
+   ]
+  },
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Die Heimfahrt: Lege alles in die richtige Reihenfolge.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    },
+    {
+     "id": "g7",
+     "label": "Bristol"
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Das Gold an Bord bringen"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Die drei Meuterer zurücklassen"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Den Anker lichten"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Ein Hafen in Spanisch-Amerika"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Silver entwischt mit einem Geldsack"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Neue Seeleute an Bord"
+    },
+    {
+     "id": "k7",
+     "platz": "g7",
+     "text": "Ankunft in Bristol"
+    },
+    {
+     "id": "s1",
+     "platz": null,
+     "text": "Zurück zur Skelettinsel"
+    }
+   ],
+   "minZuege": 7,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Erst laden, dann ablegen. Silver verschwindet im fremden Hafen."
+   ]
+  }
+ ],
+ "aufloesung": "In der Höhle lag Kapitän Smollett am Feuer, und in einer dunklen Ecke glänzten Haufen von Münzen und gestapelte Goldbarren: Flints Schatz. Tagelang trugen sie das Gold zum Strand und brachten es auf die Hispaniola. Jim sortierte die Münzen mit großem Vergnügen: englische, französische, spanische und portugiesische, Dublonen und Doppelguineen, seltsame Münzen aus dem Morgenland, viereckige und welche mit einem Loch in der Mitte. Die drei übrigen Meuterer ließen sie auf der Insel zurück, mit Pulver, Blei, Ziegenfleisch, Arzneien, Werkzeug und Kleidern. In einem Hafen in Spanisch-Amerika verschwand Silver mit einem Hafenboot, und mit ihm ein Sack mit drei- oder vierhundert Guineen. Alle waren froh, ihn so billig loszuwerden. Nur fünf von allen, die auf der Hispaniola ausgefahren waren, kamen nach Bristol zurück. Ben Gunn bekam tausend Pfund und hatte sie in neunzehn Tagen ausgegeben. Danach wurde er Pförtner an einem Park. Und Jim? Keine Macht der Welt brachte ihn noch einmal auf diese Insel. In seinen schlimmsten Träumen hört er noch heute den Papagei kreischen: »Piaster! Piaster!«",
+ "belohnung": {
+  "ep": 300,
+  "perlen": 30,
+  "hinweis": "† Platzhalter",
+  "titel": "Schatzfinder der Hispaniola"
+ },
+ "logbuch": {
+  "titel": "Piaster",
+  "text": "Eine spanische Silbermünze, auch „Peso“ genannt. Silvers Papagei kreischte das Wort immer wieder."
+ },
+ "bildLoesung": "buecher/schatzinsel/bilder/s6_08b_heimkehr.webp"
+}

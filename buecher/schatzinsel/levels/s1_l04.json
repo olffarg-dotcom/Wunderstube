@@ -1,0 +1,130 @@
+{
+ "id": "s1_l04",
+ "kapitel": 1,
+ "kapitelTitel": "Der alte Freibeuter",
+ "level": 4,
+ "titel": "Flints Steuermann",
+ "buch": "Die Schatzinsel (Übers. Heinrich Conrad)",
+ "bild": "buecher/schatzinsel/bilder/s1_04_flints-steuermann.webp",
+ "szene": "Der Doktor ließ den Kaptein zur Ader und brachte ihn mit Jim ins Bett. Auf dem Arm des Kapteins stand tätowiert: »Billy Bones sein Liebchen«. »Das Wort Rum bedeutet für Euch Tod«, sagte der Doktor. Mittags bettelte der Kaptein Jim um ein Glas, und Jim brachte ihm eines, aber nicht mehr. »Eine Woche liegen? Das geht nicht! Inzwischen würden sie mir den schwarzen Fleck bringen.« Dann flüsterte er Jim sein Geheimnis zu.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Das Geheimnis des Kapteins: Lege jede Karte auf ihre Tafel. Eine Karte passt nirgends.",
+   "tafeln": [
+    {
+     "id": "wer",
+     "name": "Wer er war"
+    },
+    {
+     "id": "was",
+     "name": "Was die anderen wollen"
+    },
+    {
+     "id": "zeichen",
+     "name": "Woran Jim die Gefahr erkennt"
+    },
+    {
+     "id": "tun",
+     "name": "Was Jim dann tun soll"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Flints erster Steuermann",
+     "passt": [
+      {
+       "tafel": "wer",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Der einzige, der die Stelle kennt",
+     "passt": [
+      {
+       "tafel": "wer",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Die alte Schifferkiste",
+     "passt": [
+      {
+       "tafel": "was",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Der schwarze Fleck",
+     "passt": [
+      {
+       "tafel": "zeichen",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Der Schwarze Hund",
+     "passt": [
+      {
+       "tafel": "zeichen",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Ein einbeiniger Seemann",
+     "passt": [
+      {
+       "tafel": "zeichen",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Zum Doktor reiten",
+     "passt": [
+      {
+       "tafel": "tun",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Behörden holen, um Flints Mannschaft zu fangen",
+     "passt": [
+      {
+       "tafel": "tun",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Das Wirtshausschild abnehmen",
+     "passt": []
+    }
+   ],
+   "minZuege": 8,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Wer er war, worauf die anderen aus sind, drei Warnzeichen – und der Ritt zum Doktor."
+   ],
+   "notiz": "Der Kaptein zu Jim: »Wenn sie mir den schwarzen Fleck in die Hand drücken: Sie sind hinter meiner alten Schifferkiste her. Dann setzt du dich auf ein Pferd und reitest zum Doktor. Er soll alle Mann auf Deck pfeifen, Behörden und solches Zeug, und er wird des alten Flint ganze Mannschaft fangen. Aber melde es nicht, bevor sie mir den schwarzen Fleck geben, oder bevor du den Schwarzen Hund wiedersiehst, oder einen einbeinigen Seemann, Jim – diesen vor allen!« – »Was ist der schwarze Fleck?« – »Das ist eine Aufforderung, Maat.«"
+  }
+ ],
+ "aufloesung": "»Ich war erster Steuermann, dem alten Flint sein erster Steuermann, und ich bin der einzige, der die Stelle kennt. Er gab es mir in Savannah, als er im Sterben lag. Sie sind hinter meiner alten Schifferkiste her.« Aber noch am selben Abend starb Jims Vater. Die Trauer, die Nachbarn, das Begräbnis und die Arbeit in der Wirtschaft ließen Jim kaum Zeit, an den Kaptein zu denken.",
+ "belohnung": {
+  "ep": 130,
+  "perlen": 13,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Steuermann",
+  "text": "Der Offizier, der nach dem Kapitän das Schiff führt. Der Kaptein war Flints erster Steuermann."
+ },
+ "bildLoesung": "buecher/schatzinsel/bilder/s1_04b_trauer.webp"
+}

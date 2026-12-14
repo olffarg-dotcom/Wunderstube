@@ -1,0 +1,110 @@
+{
+ "id": "s1_l07",
+ "kapitel": 1,
+ "kapitelTitel": "Der alte Freibeuter",
+ "level": 7,
+ "titel": "Pfiffe in der Nacht",
+ "buch": "Die Schatzinsel (Übers. Heinrich Conrad)",
+ "bild": "buecher/schatzinsel/bilder/s1_07_pfiffe-in-der-nacht.webp",
+ "szene": "Die Mutter wollte ihr Recht und keinen Heller weniger. Da kam ein leiser Pfiff vom Berg her. »Ich nehme, was ich habe!«, rief sie. Jim griff nach dem Wachstuchpaket. Im Mondlicht flohen sie. An der kleinen Brücke wurde der Mutter schwach. Jim zog sie unter den Brückenbogen, kroch selbst die Böschung hinauf und versteckte sich hinter einem Heidebusch. Sieben oder acht Männer liefen auf den Gasthof zu. In der Mitte, an den Händen geführt, der Blinde.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Die Nacht am Admiral Benbow: Lege die Ereignisse in die richtige Reihenfolge.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    },
+    {
+     "id": "g7",
+     "label": "7."
+    },
+    {
+     "id": "g8",
+     "label": "Schluss"
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Ein leiser Pfiff vom Berg"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Flucht bis zur kleinen Brücke"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "„Schlagt die Tür ein!“"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "„Bill ist tot!“"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "„Ist Flints Schrift da?“"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Dirk pfeift zweimal"
+    },
+    {
+     "id": "k7",
+     "platz": "g7",
+     "text": "Pew schlägt mit dem Stock um sich"
+    },
+    {
+     "id": "k8",
+     "platz": "g8",
+     "text": "Hufschläge und ein Schuss von der Hecke"
+    }
+   ],
+   "minZuege": 8,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Der einfache Pfiff kam beim Geldzählen, der Doppelpfiff erst nach der Suche. Zuletzt kamen die Reiter."
+   ],
+   "notiz": "Den ersten, einfachen Pfiff hörten Jim und die Mutter beim Geldzählen. Er kam vom Berg her. Den Doppelpfiff gab Dirk von der Höhe an der Dorfseite als Warnung. Pew rief: »Zum Geier mit dem Geld! Ist Flints Schrift da?« Seine Männer hatten keine Lust mehr zu suchen; Pew schlug mit dem Stock nach ihnen. Dann kamen Hufschläge, und von der Hecke fiel ein Schuss: das letzte Warnzeichen."
+  }
+ ],
+ "aufloesung": "Die Männer flohen in alle Richtungen und ließen den Blinden, der Pew hieß, allein zurück. Er tappte in die falsche Richtung, geradewegs in die Reiter hinein, die den Berg herabkamen. Er stürzte unter die Hufe und war tot. Die Reiter waren Zollbeamte unter Inspektor Dance, die der Bursche aus dem Dorf unterwegs getroffen hatte. Der Gasthof war verwüstet. »Was suchten sie denn?«, fragte Dance. »Ich glaube, ich habe es in meiner Brusttasche«, sagte Jim. »Ich möchte es gern zu Doktor Livesey bringen.«",
+ "belohnung": {
+  "ep": 160,
+  "perlen": 16,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Zollbeamte",
+  "text": "Sie bewachten die Küste gegen Schmuggler. Inspektor Dance war hinter einem verdächtigen Schiff in der Bucht Kittshole her."
+ },
+ "bildLoesung": "buecher/schatzinsel/bilder/s1_07b_die-reiter.webp"
+}

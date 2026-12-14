@@ -1,0 +1,86 @@
+{
+ "id": "s5_l01",
+ "kapitel": 5,
+ "kapitelTitel": "Mein Abenteuer zur See",
+ "level": 1,
+ "titel": "Hinaus aus dem Pfahlwerk",
+ "buch": "Die Schatzinsel (Übers. Heinrich Conrad)",
+ "bild": "buecher/schatzinsel/bilder/s5_01_hinaus.webp",
+ "szene": "Die Meuterer kamen nicht wieder. Hunter starb in der Nacht, ohne noch einmal zu sich zu kommen. Der Kapitän war schwer verwundet und durfte wochenlang weder gehen noch den Arm bewegen. Mittags nahm der Doktor Hut, Pistolen und die Karte und ging mit schnellen Schritten in den Wald. »Er will Ben Gunn treffen«, dachte Jim. Im Blockhaus war es heiß zum Ersticken. Jim beneidete den Doktor um den kühlen Wald. Er stopfte sich die Taschen voll Zwieback, und als der Squire und Gray den Kapitän verbanden, kletterte er heimlich über die Pfähle. Es war seine zweite Torheit, und doch half auch sie, alle zu retten.",
+ "sternzeit": 50,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Blick über den Ankerplatz: Tippe alles an, was Jim von der Landzunge aus sieht.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "Die Hispaniola",
+     "x": 70,
+     "y": 50,
+     "r": 10
+    },
+    {
+     "id": "z2",
+     "name": "Der Jolly Roger am Mast",
+     "x": 60,
+     "y": 29,
+     "r": 5
+    },
+    {
+     "id": "z3",
+     "name": "Die Gig an der Schiffsseite",
+     "x": 56,
+     "y": 63,
+     "r": 6
+    },
+    {
+     "id": "z4",
+     "name": "Der Papagei",
+     "x": 86,
+     "y": 74,
+     "r": 6
+    },
+    {
+     "id": "z5",
+     "name": "Die weiße Klippe",
+     "x": 20,
+     "y": 25,
+     "r": 12
+    }
+   ],
+   "stoerer": [
+    {
+     "name": "Nebelschwaden",
+     "x": 8,
+     "y": 45,
+     "r": 7
+    },
+    {
+     "name": "Das Fernrohr",
+     "x": 32,
+     "y": 77,
+     "r": 7
+    }
+   ],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Das sucht Jim nicht.",
+   "tipps": [
+    "† Gesucht sind das Schiff, die Menschen, die Flagge, der Vogel und die Klippe."
+   ],
+   "notiz": "Von der Landzunge aus: die Hispaniola spiegelt sich im glatten Wasser, am Mast hängt der Jolly Roger. Links am Schiff liegt eine Gig, auf ihrer Heckbank sitzt Silver mit dem Papagei auf dem Handgelenk. Einige Piraten lehnen an der Reling, einer trägt eine rote Mütze. Die weiße Klippe liegt eine Achtelmeile weiter draußen auf der Landzunge. Nebel zieht auf."
+  }
+ ],
+ "aufloesung": "Jim ging an der Seeseite der Landzunge entlang, damit ihn vom Ankerplatz niemand sah. Die Brandung toste; Jim sah die See rund um die Insel nie ganz ruhig. Vom Kamm der Landzunge sah er die Hispaniola still im bleigrauen Wasser liegen, den Jolly Roger schlaff am Mast. In der Gig saß Silver, auf seinem Handgelenk kreischte der Papagei. Dann ruderte die Gig an Land, und zwei Männer blieben an Bord: der mit der roten Mütze und ein zweiter. Die Sonne sank hinter dem Fernrohr. Es wurde dunkel, und Jim kroch weiter zur weißen Klippe.",
+ "belohnung": {
+  "ep": 150,
+  "perlen": 15,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Landzunge",
+  "text": "Ein schmaler Streifen Land, der ins Wasser hinausreicht. Diese schließt den Ankerplatz nach Osten ab."
+ },
+ "bildLoesung": "buecher/schatzinsel/bilder/s5_01b_die-landzunge.webp"
+}

@@ -1,0 +1,122 @@
+{
+ "id": "s4_l01",
+ "kapitel": 4,
+ "kapitelTitel": "Das Blockhaus",
+ "level": 1,
+ "titel": "Das Pfahlwerk",
+ "buch": "Die Schatzinsel (Übers. Heinrich Conrad)",
+ "bild": "buecher/schatzinsel/bilder/s4_01_das-pfahlwerk.webp",
+ "szene": "Um halb zwei, drei Glasen, wie Seeleute sagen, waren die Boote an Land gefahren. An Bord schmolz das Pech in den Fugen, und es roch nach Fieber. Da meldete Hunter: Jim sei heimlich mit an Land gefahren. Der Doktor und Hunter ruderten in der Jolle geradewegs zu der Stelle, an der nach der Karte ein Pfahlwerk stehen musste. Hundert Schritte vom Ufer fanden sie es. Auf einem kleinen Hügel hatten die Piraten ein starkes Blockhaus gebaut, das eine Süßwasserquelle umschloss. Es hatte rundherum Schießscharten und bot Platz für etwa vierzig Mann.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Kajüte oder Blockhaus? Lege jede Karte auf ihre Tafel.",
+   "tafeln": [
+    {
+     "id": "kajuete",
+     "name": "Kajüte der Hispaniola"
+    },
+    {
+     "id": "blockhaus",
+     "name": "Blockhaus"
+    },
+    {
+     "id": "beide",
+     "name": "Beide"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Ausgezeichnete Weine",
+     "passt": [
+      {
+       "tafel": "kajuete",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Reichlich Waffen und Munition",
+     "passt": [
+      {
+       "tafel": "kajuete",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Kein Wasser",
+     "passt": [
+      {
+       "tafel": "kajuete",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Eine Süßwasserquelle",
+     "passt": [
+      {
+       "tafel": "blockhaus",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Platz für etwa vierzig Mann",
+     "passt": [
+      {
+       "tafel": "blockhaus",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Pfahlwerk von sechs Fuß ohne Tür",
+     "passt": [
+      {
+       "tafel": "blockhaus",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Ringsum gerodet",
+     "passt": [
+      {
+       "tafel": "blockhaus",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Gut zu verteidigen, wenn man Wache hält",
+     "passt": [
+      {
+       "tafel": "beide",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 8,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Die Kajüte hat alles außer Wasser. Das Blockhaus hat die Quelle."
+   ],
+   "notiz": "Kajüte der Hispaniola: leicht zu verteidigen, reichlich Waffen und Munition, genug zu essen, ausgezeichnete Weine, aber kein Wasser. Blockhaus: auf einem Hügel, mit einer Süßwasserquelle, Platz für etwa vierzig Mann, Schießscharten auf allen Seiten, ringsum gerodet, umgeben von einem sechs Fuß hohen Pfahlwerk ohne Tür. Beide: gut zu verteidigen, wenn man gut Wache hält."
+  }
+ ],
+ "aufloesung": "Rings um das Blockhaus war der Wald gerodet, und ein sechs Fuß hohes Pfahlwerk ohne Tür umgab es. Die Pfähle standen zu weit auseinander, um Angreifern Deckung zu geben. Besonders freute den Doktor die Quelle. Denn die Kajüte hatte Waffen, Essen und gute Weine, aber eines war übersehen worden: Sie hatten kein Wasser. Da gellte ein Todesschrei über die Insel. »Jim Hawkins ist hin!«, war des Doktors erster Gedanke. Er rannte zur Jolle zurück, und Hunter ruderte, was er konnte.",
+ "belohnung": {
+  "ep": 130,
+  "perlen": 13,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Glasen",
+  "text": "Die Schiffsglocke schlägt jede halbe Stunde einer Wache einmal mehr. Drei Glasen am Nachmittag bedeuten halb zwei. Sachinfo†."
+ },
+ "bildLoesung": "buecher/schatzinsel/bilder/s4_01b_die-quelle.webp"
+}

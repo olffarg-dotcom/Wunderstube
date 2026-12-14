@@ -1,0 +1,129 @@
+{
+ "id": "s6_l06",
+ "kapitel": 6,
+ "kapitelTitel": "Kapitän Silver",
+ "level": 6,
+ "titel": "Die Stimme in den Bäumen",
+ "buch": "Die Schatzinsel (Übers. Heinrich Conrad)",
+ "bild": "buecher/schatzinsel/bilder/s6_06_die-stimme.webp",
+ "szene": "Am Rand der Hochebene machten sie Rast. Silver peilte mit dem Kompass: Drei große Bäume standen ungefähr in einer Linie von der Skelettinsel aus. Die Piraten sprachen von Flint. »Er war so blau im Gesicht«, flüsterte einer. Da kam aus den Bäumen eine dünne, zitternde Stimme und sang: »Fünfzehn Mann bei des Toten Kist – johoho, und 'ne Buddel, Buddel Rum!« Die Piraten wurden aschfahl. Morgan warf sich platt auf den Boden. Dann rief die Stimme wieder: »Darby McGraw! Gib den Rum her, Darby!« – »Das waren Flints letzte Worte an Bord!«, stöhnte Morgan.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Die Stimme in den Bäumen: Lege jede Karte auf ihre Tafel.",
+   "tafeln": [
+    {
+     "id": "geist",
+     "name": "Spricht für Flints Geist"
+    },
+    {
+     "id": "mensch",
+     "name": "Spricht für einen lebenden Menschen"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Sie singt Flints Lied „Fünfzehn Mann“",
+     "passt": [
+      {
+       "tafel": "geist",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Sie ruft Flints letzte Worte",
+     "passt": [
+      {
+       "tafel": "geist",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Von Darby wussten nur die sechs Piraten",
+     "passt": [
+      {
+       "tafel": "geist",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Die Stimme hat ein Echo",
+     "passt": [
+      {
+       "tafel": "mensch",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Sie klingt nicht ganz wie Flint",
+     "passt": [
+      {
+       "tafel": "mensch",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Das Lied bricht ab wie unter einer Hand",
+     "passt": [
+      {
+       "tafel": "mensch",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Ein Mann von Flints Schiff lebt auf der Insel",
+     "passt": [
+      {
+       "tafel": "mensch",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 7,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Silver: Ein Geist hat keinen Schatten – wie käme er zu einem Echo?"
+   ],
+   "notiz": "Die Stimme sang Flints Lied „Fünfzehn Mann“ und rief Flints letzte Worte. Von Darby wussten nur die sechs Piraten. Aber die Stimme hatte ein Echo, und George meinte, sie klinge nicht ganz wie Flint, sondern wie die eines anderen. Silver erkannte sie. Ben Gunn hatte Jim erzählt, er sei auf Flints Schiff gewesen und seit drei Jahren auf der Insel."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Wer ruft?",
+   "frage": "Wessen Stimme war es?",
+   "optionen": [
+    {
+     "text": "Ben Gunns",
+     "richtig": true
+    },
+    {
+     "text": "Flints Geist"
+    },
+    {
+     "text": "Dick Johnsons"
+    }
+   ],
+   "tipps": [
+    "† Er war auf Flints Schiff und lebt seit drei Jahren auf der Insel."
+   ]
+  }
+ ],
+ "aufloesung": "Nur Silver gab nicht auf. »Da war ein Echo«, sagte er. »Kein Mensch hat je einen Geist mit einem Schatten gesehen. Wie kommt ein Geist zu einem Echo?« Da fiel es George Merry ein: »Es klang wie Flint, aber doch nicht ganz. Es klang mehr wie …« – »Ben Gunn!«, brüllte Silver. Sofort kehrte der Mut der Piraten zurück. Aus Ben Gunn, lebendig oder tot, machte sich keiner etwas. Nur Dick hielt noch seine Bibel in der Hand. Das Fieber, das der Doktor vorausgesagt hatte, hatte ihn gepackt.",
+ "belohnung": {
+  "ep": 200,
+  "perlen": 20,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Echo",
+  "text": "Ein Widerhall: Der Schall prallt an Felsen oder Bäumen ab und kommt verspätet zurück."
+ },
+ "bildLoesung": "buecher/schatzinsel/bilder/s6_06b_ben-gunn.webp"
+}

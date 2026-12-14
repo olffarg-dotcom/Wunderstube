@@ -1,0 +1,84 @@
+{
+ "id": "s2_l03",
+ "kapitel": 2,
+ "kapitelTitel": "Der Schiffskoch",
+ "level": 3,
+ "titel": "Der Gast, der nicht zahlte",
+ "buch": "Die Schatzinsel (Übers. Heinrich Conrad)",
+ "bild": "buecher/schatzinsel/bilder/s2_03_im-fernrohr.webp",
+ "szene": "»Herr Silver?« Jim hielt ihm den Zettel hin. Als Silver den Brief des Squire sah, schien es ihm einen Ruck zu geben. »Aha! Du bist unser neuer Kajütsjunge!« In diesem Augenblick stand einer der Gäste auf und lief zur Tür hinaus. Jim erkannte ihn sofort.",
+ "sternzeit": 30,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "In der Schenkstube: Tippe den Mann an, der gerade zur Tür hinausläuft.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "Der Schwarze Hund (blass, zwei Finger fehlen)",
+     "x": 9,
+     "y": 46,
+     "r": 9
+    }
+   ],
+   "stoerer": [
+    {
+     "name": "Long John an der Krücke",
+     "x": 60,
+     "y": 45,
+     "r": 12
+    },
+    {
+     "name": "Ein Seemann am Tisch",
+     "x": 39,
+     "y": 44,
+     "r": 5
+    },
+    {
+     "name": "Ein Seemann mit Pfeife",
+     "x": 96,
+     "y": 47,
+     "r": 5
+    }
+   ],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Den kennt Jim nicht.",
+   "tipps": [
+    "† Gesucht ist ein blasser Mann mit käsigem Gesicht, an dessen linker Hand zwei Finger fehlen."
+   ],
+   "notiz": "Der Schwarze Hund hatte ein blasses, käsiges Gesicht; an der linken Hand fehlten ihm zwei Finger. Morgan war ein alter grauhaariger Matrose mit mahagonirotem Gesicht. »Dieser John Silver gefällt mir«, sagte der Doktor danach."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Silver lacht Tränen",
+   "frage": "Was hat Silver bei all der Aufregung vergessen?",
+   "optionen": [
+    {
+     "text": "Die Zeche: drei Lagen Rum",
+     "richtig": true
+    },
+    {
+     "text": "Seinen Dreispitz"
+    },
+    {
+     "text": "Den Zettel des Squire"
+    }
+   ],
+   "tipps": [
+    "† Er hatte geschrien, der Kerl habe seine Zeche nicht bezahlt."
+   ]
+  }
+ ],
+ "aufloesung": "»Haltet ihn! Das ist der Schwarze Hund!«, rief Jim. »Er hat seine Zeche nicht bezahlt!«, rief Silver. »Harry, lauf ihm nach!« Dann fragte er den alten Morgan aus, ob er den Kerl kenne. Silver humpelte aufgeregt herum und schlug mit der flachen Hand auf die Tische. Er spielte so gut, dass er einen Richter von seiner Unschuld überzeugt hätte. Die Verfolger kamen ohne den Schwarzen Hund zurück. »Die Zeche!«, rief Silver plötzlich. »Drei Lagen Rum! Hab ich richtig die Zeche vergessen!« Er lachte, bis ihm die Tränen kamen, und Jim musste mitlachen. Dann ging Silver mit ihm zum Squire und erzählte alles, genau wie es gewesen war.",
+ "belohnung": {
+  "ep": 130,
+  "perlen": 13,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Zeche",
+  "text": "Die Rechnung für Essen und Trinken im Wirtshaus."
+ },
+ "bildLoesung": "buecher/schatzinsel/bilder/s2_03b_silver-lacht.webp"
+}

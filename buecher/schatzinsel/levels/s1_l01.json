@@ -1,0 +1,91 @@
+{
+ "id": "s1_l01",
+ "kapitel": 1,
+ "kapitelTitel": "Der alte Freibeuter",
+ "level": 1,
+ "titel": "Der Kaptein",
+ "buch": "Die Schatzinsel (Übers. Heinrich Conrad)",
+ "bild": "buecher/schatzinsel/bilder/s1_01_der-kaptein.webp",
+ "szene": "Jims Vater hielt den Gasthof »Admiral Benbow« an der Blackhillbucht. Eines Tages kam ein großer, schwerer, nussbrauner Seemann zur Tür herein. Sein teeriger Zopf hing über einen fleckigen blauen Rock, über eine Wange zog sich eine schmutzig-weiße Säbelnarbe. Hinter ihm fuhr ein Mann seine Schifferkiste auf einem Schiebkarren. Der Fremde sang mit hoher, zitteriger Stimme: »Fünfzehn Mann bei des Toten Kist' – Johoho, und 'ne Buddel, Buddel Rum!« Dann warf er drei oder vier Goldstücke auf den Tisch. »Ich bin ein einfacher Mann. Rum und Speck und Eier, weiter brauche ich nichts, und die Klippe da draußen, um die Schiffe zu beobachten. Kaptein können Sie mich nennen.«",
+ "sternzeit": 50,
+ "schritte": [
+  {
+   "mechanik": "sortieren-a",
+   "aufgabe": "Was weißt du über den Kaptein? Wische jede Karte in ihr Fach – oder tippe das Fach an.",
+   "tempo": 4,
+   "faecher": [
+    {
+     "id": "aussehen",
+     "name": "Aussehen",
+     "symbol": "👁",
+     "richtung": "links"
+    },
+    {
+     "id": "gewohnheit",
+     "name": "Gewohnheiten",
+     "symbol": "⚓",
+     "richtung": "rechts"
+    },
+    {
+     "id": "jim",
+     "name": "Was er von Jim will",
+     "symbol": "🪙",
+     "richtung": "oben"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Teeriger Zopf über dem Rock",
+     "fach": "aussehen"
+    },
+    {
+     "text": "Schmutzig-weiße Säbelnarbe auf der Wange",
+     "fach": "aussehen"
+    },
+    {
+     "text": "Blauer Rock, bald nur noch aus Flicken",
+     "fach": "aussehen"
+    },
+    {
+     "text": "Schaut durchs Messingfernrohr über die See",
+     "fach": "gewohnheit"
+    },
+    {
+     "text": "Fragt jeden Tag nach Seeleuten auf der Landstraße",
+     "fach": "gewohnheit"
+    },
+    {
+     "text": "Späht durch das verhängte Fensterchen in der Tür",
+     "fach": "gewohnheit"
+    },
+    {
+     "text": "Lässt die ganze Schenkstube mitsingen",
+     "fach": "gewohnheit"
+    },
+    {
+     "text": "Ausguck halten nach einem Seemann mit einem Bein",
+     "fach": "jim"
+    },
+    {
+     "text": "Dafür jeden Monat ein silbernes Vier-Penny-Stück",
+     "fach": "jim"
+    }
+   ],
+   "tipps": [
+    "† Was man an ihm sieht, was er jeden Tag tut, und den Auftrag mit dem Vier-Penny-Stück."
+   ],
+   "notiz": "Der Kaptein trug immer denselben Anzug. Seinen Rock flickte er selbst, bis er nur noch aus Flicken bestand. Er schrieb keine Briefe und bekam keine. Kam ein Seemann ins Haus, sah er ihn sich erst durch das verhängte Fensterchen in der Tür an. Abends sang er seine wilden alten Lieder, und die ganze Gesellschaft musste mitsingen. Seine Schifferkiste hatte niemand je offen gesehen."
+  }
+ ],
+ "aufloesung": "Der Kaptein blieb Woche um Woche. Den ganzen Tag sah er durch sein Messingfernrohr über See und Strand, abends saß er am Feuer der Schenkstube. Jeden Tag fragte er, ob Seeleute auf der Landstraße vorbeigekommen seien. Eines Tages nahm er Jim beiseite. Am Ersten jedes Monats wollte er ihm ein silbernes Vier-Penny-Stück geben, wenn Jim nur »sein Wetterauge offen halte nach einem Seemann mit nur einem Bein«. Dieser einbeinige Seemann verfolgte Jim fortan bis in seine Träume.",
+ "belohnung": {
+  "ep": 100,
+  "perlen": 10,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Admiral Benbow",
+  "text": "Der Gasthof von Jims Eltern an der Küste, benannt nach einem englischen Admiral. Von dort führt die Küstenstraße nach Bristol."
+ },
+ "bildLoesung": "buecher/schatzinsel/bilder/s1_01b_ausguck.webp"
+}

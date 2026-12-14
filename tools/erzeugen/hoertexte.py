@@ -11,6 +11,8 @@ REDE = re.compile(r'^>\s*([A-ZÄÖÜ][a-zäöüß]+)\s*(?:\(([^)]*)\))?\s*:\s*(.
 BUECHER = {
     'nautilus': (['hoertexte-kapitel-*.md'], ''),
     'poe': (['hoertexte-goldkaefer.md', 'hoertexte-brief.md', 'hoertexte-maelstroem.md'], 'poe'),
+    # Schatzinsel: Entwurf entwuerfe/schatzinsel/hoertexte-teil-N.md (von schatzinsel.py erzeugt), freigegeben knowledge/claude/hoertexte-schatzinsel-teil-N.md
+    'schatzinsel': (['hoertexte-teil-*.md', 'hoertexte-schatzinsel-teil-*.md'], 'schatzinsel'),
 }
 
 def teile_von(roh):

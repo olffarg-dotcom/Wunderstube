@@ -1,0 +1,91 @@
+{
+ "id": "s4_l02",
+ "kapitel": 4,
+ "kapitelTitel": "Das Blockhaus",
+ "level": 2,
+ "titel": "Dreißig Sekunden",
+ "buch": "Die Schatzinsel (Übers. Heinrich Conrad)",
+ "bild": "buecher/schatzinsel/bilder/s4_02_dreissig-sekunden.webp",
+ "szene": "Wieder an Bord, fanden sie alle erschüttert. Der Squire saß weiß wie ein Bettlaken da. Der Plan war schnell gefasst. Redruth hielt mit Musketen und einer Matratze den schmalen Gang zum Vorderdeck. Der Doktor und Joyce beluden die Jolle mit Pulver, Pökelfleisch, Zwieback und dem Medizinkasten und brachten alles zum Blockhaus. Die übrigen Waffen und das restliche Pulver warfen sie über Bord. Zuletzt stand der Kapitän an der Luke und rief ins Vorderschiff hinunter: »Ich meine dich, Abraham Gray!«",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "ueberzeugen",
+   "aufgabe": "Rufe Abraham Gray so, wie Kapitän Smollett es tut. Antwortkarte antippen oder nach oben wischen.",
+   "gegenueber": "Abraham Gray",
+   "anzeige": "Zögern†",
+   "stufen": [
+    "schweigt†",
+    "zaudert†",
+    "kommt"
+   ],
+   "reaktion": "Aus dem Vorderschiff kommt keine Antwort.†",
+   "runden": [
+    {
+     "einwand": "(Keine Antwort aus dem Vorderschiff.)",
+     "karten": [
+      {
+       "text": "Gray, ich verlasse jetzt das Schiff und befehle Euch, Eurem Kapitän zu folgen.",
+       "richtig": true
+      },
+      {
+       "text": "† Gray, Ihr seid ein Verräter!"
+      },
+      {
+       "text": "† Dann bleibt eben, wo Ihr seid."
+      }
+     ],
+     "antwort": "(Wieder keine Antwort.)"
+    },
+    {
+     "einwand": "(Wieder keine Antwort.)",
+     "karten": [
+      {
+       "text": "Ich weiß, Ihr seid im Grunde ein braver Mann. Ich gebe Euch dreißig Sekunden.",
+       "richtig": true
+      },
+      {
+       "text": "† Ich gebe Euch einen Tag Bedenkzeit."
+      },
+      {
+       "text": "† Ich zahle Euch hundert Pfund."
+      }
+     ],
+     "antwort": "(Einen Augenblick ist alles still.)"
+    },
+    {
+     "einwand": "(Einen Augenblick ist alles still.)",
+     "karten": [
+      {
+       "text": "Kommt, mein braver Junge! Ich riskiere mit jeder Sekunde mein Leben und das dieser Herren.",
+       "richtig": true
+      },
+      {
+       "text": "† Bitte, bitte, kommt doch!"
+      },
+      {
+       "text": "† Wenn Ihr nicht kommt, sollt Ihr es büßen!"
+      }
+     ],
+     "antwort": "„Ich halte zu Ihnen, Herr!“"
+    }
+   ],
+   "tipps": [
+    "† Der Kapitän befiehlt, vertraut Gray und lässt ihm wenig Zeit."
+   ],
+   "festeHaltung": "Kapitän Smollett: ruhig, die Uhr in der Hand",
+   "notiz": "Der Kapitän zu Gray: »Ich verlasse jetzt das Schiff, und ich befehle Euch, Eurem Kapitän zu folgen. Ich weiß, Ihr seid im Grunde ein braver Mann, und keiner von euch ist so schlecht, wie er sich stellt. Ich halte meine Uhr in der Hand und gebe Euch dreißig Sekunden.« – »Kommt, mein braver Junge! Besinnt Euch nicht so lange! Ich riskiere mit jeder Sekunde mein Leben und das dieser Herren.«"
+  }
+ ],
+ "aufloesung": "Einen Augenblick war alles still. Dann hörten sie ein Handgemenge, und heraus sprang Abraham Gray, mit einem Schnitt auf der Wange, und lief zum Kapitän wie ein Hund, dem sein Herr gepfiffen hat. »Ich halte zu Ihnen, Herr!« Im nächsten Augenblick waren er und der Kapitän im Boot, und sie stießen ab. Vom Schiff waren sie herunter. Aber an Land und im Pfahlwerk waren sie noch lange nicht.",
+ "belohnung": {
+  "ep": 140,
+  "perlen": 14,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Jolle",
+  "text": "Das kleinste Beiboot eines Schiffes."
+ },
+ "bildLoesung": "buecher/schatzinsel/bilder/s4_02b_gray.webp"
+}

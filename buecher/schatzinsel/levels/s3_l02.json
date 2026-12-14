@@ -1,0 +1,90 @@
+{
+ "id": "s3_l02",
+ "kapitel": 3,
+ "kapitelTitel": "Mein Abenteuer an Land",
+ "level": 2,
+ "titel": "Landgang",
+ "buch": "Die Schatzinsel (Übers. Heinrich Conrad)",
+ "bild": "buecher/schatzinsel/bilder/s3_02_landgang.webp",
+ "szene": "In der Kajüte hielten sie Kriegsrat. »Wenn ich noch einen Befehl gebe, fällt die ganze Mannschaft über uns her«, sagte der Kapitän. »Wir haben jetzt nur einen Menschen, auf den wir uns verlassen können: Silver. Er will so wenig wie wir, dass es jetzt schon losgeht. Lassen wir die Leute heute Nachmittag an Land gehen.« Alle Treuen bekamen geladene Pistolen. Dann rief der Kapitän an Deck: »Wer Lust hat, kann an Land gehen. Eine halbe Stunde vor Sonnenuntergang feuere ich eine Kanone ab.«",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Der Plan des Kapitäns: Was geschieht in jedem Fall? Lege jede Karte auf ihre Tafel.",
+   "tafeln": [
+    {
+     "id": "alle",
+     "name": "Wenn alle an Land gehen"
+    },
+    {
+     "id": "keiner",
+     "name": "Wenn keiner geht"
+    },
+    {
+     "id": "einige",
+     "name": "Wenn einige gehen"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Dann können wir das Schiff verteidigen",
+     "passt": [
+      {
+       "tafel": "alle",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Dann wehren wir uns in der Kajüte",
+     "passt": [
+      {
+       "tafel": "keiner",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Dann bringt Silver sie sanft wie Lämmer zurück",
+     "passt": [
+      {
+       "tafel": "einige",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 3,
+   "zuglimitPuffer": 1,
+   "tipps": [
+    "† Gehen alle, ist das Schiff frei. Bleiben alle, wird die Kajüte zur Festung. Gehen nur einige, beruhigt Silver sie."
+   ],
+   "notiz": "Der Kapitän: Wenn alle an Land gehen, können wir das Schiff verteidigen. Wenn keiner geht, wehren wir uns in der Kajüte. Wenn einige gehen, bringt Silver sie sanft wie Lämmer an Bord zurück. Zur Mannschaft gehören neunzehn Mann; sechs blieben an Bord."
+  },
+  {
+   "mechanik": "zahlenrad",
+   "ohneZeit": true,
+   "aufgabe": "In die Boote",
+   "frage": "Zur Mannschaft gehören neunzehn Mann. Sechs bleiben an Bord. Wie viele gehen an Land?",
+   "vorText": "19 − 6 =",
+   "nachText": "Mann",
+   "loesung": 13,
+   "stellen": 2,
+   "tipps": [
+    "Ziehe die sechs von neunzehn ab."
+   ]
+  }
+ ],
+ "aufloesung": "Die Leute riefen Hurra, dass es von den Bergen widerhallte. Sie glaubten wohl, sie würden sich an Land die Schienbeine an Schätzen stoßen. Silver ordnete alles. Sechs blieben an Bord, dreizehn gingen in die Boote, auch Silver. Da hatte Jim einen verrückten Einfall: Wenn nur sechs an Bord blieben, brauchte die Kajüte ihn jetzt nicht. Im Nu ließ er sich ins nächste Boot hinunter und kauerte sich vorn zusammen. Doch Silver rief vom anderen Boot herüber, ob er drin sei. Jims Boot erreichte als erstes den Strand. Jim schwang sich an einem Ast ins Dickicht und rannte davon. »Jim! Jim!«, hörte er Silver rufen.",
+ "belohnung": {
+  "ep": 130,
+  "perlen": 13,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Gig",
+  "text": "Ein leichtes Ruderboot an Bord eines Schiffes."
+ },
+ "bildLoesung": "buecher/schatzinsel/bilder/s3_02b_ins-dickicht.webp"
+}

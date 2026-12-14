@@ -1,0 +1,93 @@
+{
+ "id": "s6_l07",
+ "kapitel": 6,
+ "kapitelTitel": "Kapitän Silver",
+ "level": 7,
+ "titel": "Die leere Grube",
+ "buch": "Die Schatzinsel (Übers. Heinrich Conrad)",
+ "bild": "buecher/schatzinsel/bilder/s6_07_die-leere-grube.webp",
+ "szene": "Der erste große Baum war nach dem Kompass der falsche, der zweite auch. Der dritte war ein Riese, fast zweihundert Fuß hoch, mit einem roten Stamm so dick wie eine kleine Hütte. Bei dem Gedanken an das Gold vergaßen die Piraten ihre Angst. Silver zerrte an Jims Leine, und Jim sah es in seinen Augen: Wenn er das Gold hatte, würde er jedes Versprechen vergessen. »Hurra, Maate!«, rief Merry und sprang voran. Nach zehn Schritten blieben alle stehen.",
+ "sternzeit": 50,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Die leere Grube: Tippe alles an, was Jim in der Grube sieht.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "Der zerbrochene Pickenschaft",
+     "x": 70,
+     "y": 86,
+     "r": 6
+    },
+    {
+     "id": "z2",
+     "name": "Bretter zerschlagener Kisten",
+     "x": 20,
+     "y": 88,
+     "r": 8
+    },
+    {
+     "id": "z3",
+     "name": "Das Brett mit „Walroß“",
+     "x": 79,
+     "y": 81,
+     "r": 7
+    },
+    {
+     "id": "z4",
+     "name": "Gras auf dem Grund",
+     "x": 52,
+     "y": 76,
+     "r": 5
+    },
+    {
+     "id": "z5",
+     "name": "Die eingesunkenen Ränder",
+     "x": 30,
+     "y": 71,
+     "r": 6
+    },
+    {
+     "id": "z6",
+     "name": "Die doppelte Guinee",
+     "x": 66,
+     "y": 91,
+     "r": 4
+    }
+   ],
+   "stoerer": [
+    {
+     "name": "Die Wurzeln der Fichte",
+     "x": 88,
+     "y": 49,
+     "r": 7
+    },
+    {
+     "name": "Ein Spaten der Piraten",
+     "x": 87,
+     "y": 65,
+     "r": 6
+    }
+   ],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Das gehört nicht in die Grube.",
+   "tipps": [
+    "† Was liegt in der Grube und zeigt, dass sie alt ist?"
+   ],
+   "notiz": "Die Grube war alt: eingesunkene Ränder, Gras auf dem Grund. Darin ein zerbrochener Pickenschaft, Bretter von Kisten, eines mit dem eingebrannten Wort „Walroß“ (Flints Schiff). Morgan fand eine doppelte Guinee. Die Piraten hatten Picken und Spaten mitgebracht."
+  }
+ ],
+ "aufloesung": "Vor ihnen lag eine tiefe Grube. Sie war nicht neu: Die Ränder waren eingesunken, und auf dem Grund wuchs Gras. Darin lagen ein zerbrochener Pickenschaft und die Bretter mehrerer Kisten. Auf einem stand, eingebrannt, das Wort »Walroß«, der Name von Flints Schiff. Der Schatz war weg. Silver reichte Jim sofort eine Pistole und brachte die Grube zwischen sich und die anderen. »Also steht Ihr wieder auf einer anderen Seite«, flüsterte Jim. Die Piraten wühlten in der Erde, und Morgan fand eine einzige doppelte Guinee. Wütend wollten sie auf Silver und Jim los, da krachten aus dem Dickicht drei Schüsse. Merry und der Mann mit dem Kopfverband fielen und standen nicht mehr auf. Die drei anderen rannten davon. Aus dem Gebüsch sprangen der Doktor, Gray und Ben Gunn.",
+ "belohnung": {
+  "ep": 200,
+  "perlen": 20,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Guinee",
+  "text": "Eine englische Goldmünze. Eine doppelte Guinee war zwei Guineen wert."
+ },
+ "bildLoesung": "buecher/schatzinsel/bilder/s6_07b_walross.webp"
+}

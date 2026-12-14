@@ -1,0 +1,120 @@
+{
+ "id": "s4_l06",
+ "kapitel": 4,
+ "kapitelTitel": "Das Blockhaus",
+ "level": 6,
+ "titel": "Wachen im Blockhaus",
+ "buch": "Die Schatzinsel (Übers. Heinrich Conrad)",
+ "bild": "buecher/schatzinsel/bilder/s4_06_wachen-im-blockhaus.webp",
+ "szene": "Das Blockhaus war aus unbehauenen Fichtenstämmen gebaut. An der Tür sprudelte die Quelle in einen alten Schiffskessel, dessen Boden herausgeschlagen war. Der Abendwind blies Sand durch jede Ritze: Sand in den Augen, in den Zähnen, im Abendessen. Rauch füllte das Haus. An der Wand lag Redruth unter der Flagge. Doch Kapitän Smollett ließ niemanden verzagen. Er teilte alle in Wachen ein, schickte zwei nach Brennholz, zwei an Redruths Grab, machte den Doktor zum Koch und Jim zur Schildwache an der Tür.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Die Wachen im Blockhaus: Lege jeden auf seine Wache.",
+   "tafeln": [
+    {
+     "id": "doktor",
+     "name": "Wache des Doktors"
+    },
+    {
+     "id": "squire",
+     "name": "Wache des Squire"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Doktor Livesey",
+     "passt": [
+      {
+       "tafel": "doktor",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Abraham Gray",
+     "passt": [
+      {
+       "tafel": "doktor",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Jim Hawkins",
+     "passt": [
+      {
+       "tafel": "doktor",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Squire Trelawney",
+     "passt": [
+      {
+       "tafel": "squire",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Hunter",
+     "passt": [
+      {
+       "tafel": "squire",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Joyce",
+     "passt": [
+      {
+       "tafel": "squire",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Der Neue, Gray, kommt zum Doktor und zu Jim. Die beiden Diener bleiben beim Squire."
+   ],
+   "notiz": "Die Wachen: Der Doktor, Gray und Jim bildeten die eine Wache, der Squire, Hunter und Joyce die andere. Der Doktor trägt in seiner Schnupftabaksdose keinen Tabak, sondern ein Stück Parmesankäse."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Des Doktors Dose",
+   "frage": "Was trägt der Doktor in seiner Schnupftabaksdose?",
+   "optionen": [
+    {
+     "text": "Ein Stück Parmesankäse",
+     "richtig": true
+    },
+    {
+     "text": "Schnupftabak"
+    },
+    {
+     "text": "Flints Karte"
+    }
+   ],
+   "tipps": [
+    "† Jim hat ihn nie schnupfen sehen."
+   ]
+  }
+ ],
+ "aufloesung": "»Ist dieser Ben Gunn ein vernünftiger Mensch?«, fragte der Doktor an der Tür. »Ich weiß es nicht«, sagte Jim. »Er wollte Käse.« – »Hast du mich je schnupfen gesehen? In meiner Dose ist kein Schnupftabak, sondern ein Stück Parmesankäse, aus Italien, sehr nahrhaft. Das ist was für Ben Gunn!« Sie begruben den alten Tom im Sand. Die Meuterer waren nur noch fünfzehn, und sie hatten zwei Verbündete, den Rum und das Klima: Die Piraten lagerten im Sumpf. »Das erste Schiff, das ich in meinem Leben verloren habe«, sagte Kapitän Smollett.",
+ "belohnung": {
+  "ep": 170,
+  "perlen": 17,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Parmesan",
+  "text": "Ein harter, lange haltbarer Käse aus Italien. Sachinfo†."
+ },
+ "bildLoesung": "buecher/schatzinsel/bilder/s4_06b_die-schnupftabaksdose.webp"
+}

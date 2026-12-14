@@ -1,0 +1,89 @@
+{
+ "id": "s5_l02",
+ "kapitel": 5,
+ "kapitelTitel": "Mein Abenteuer zur See",
+ "level": 2,
+ "titel": "Ben Gunns Boot",
+ "buch": "Die Schatzinsel (Übers. Heinrich Conrad)",
+ "bild": "buecher/schatzinsel/bilder/s5_02_ben-gunns-boot.webp",
+ "szene": "Es war fast Nacht, als Jims Hände den rauen Fels berührten. Darunter lag eine kleine Rasenmulde, und in der Mitte stand ein Zelt aus Ziegenfellen. Jim hob die Seitenwand hoch: Da lag Ben Gunns Boot, eine richtige Hausarbeit.",
+ "sternzeit": 45,
+ "schritte": [
+  {
+   "mechanik": "sortieren-a",
+   "aufgabe": "Ben Gunns Boot: Wische jede Karte in ihr Fach – oder tippe das Fach an.",
+   "tempo": 2.5,
+   "faecher": [
+    {
+     "id": "ja",
+     "name": "Gehört zum Korakel",
+     "symbol": "✔",
+     "richtung": "links"
+    },
+    {
+     "id": "nein",
+     "name": "Gehört nicht dazu",
+     "symbol": "✖",
+     "richtung": "rechts"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Rahmen aus zähem Holz",
+     "fach": "ja"
+    },
+    {
+     "text": "Mit Ziegenfellen überzogen",
+     "fach": "ja"
+    },
+    {
+     "text": "Haare nach außen",
+     "fach": "ja"
+    },
+    {
+     "text": "Eine einzige Ruderbank",
+     "fach": "ja"
+    },
+    {
+     "text": "Ein Doppelruder",
+     "fach": "ja"
+    },
+    {
+     "text": "Sehr leicht und tragbar",
+     "fach": "ja"
+    },
+    {
+     "text": "Ein Segel",
+     "fach": "nein"
+    },
+    {
+     "text": "Ein Steuerruder",
+     "fach": "nein"
+    },
+    {
+     "text": "Zwei Ruderbänke",
+     "fach": "nein"
+    },
+    {
+     "text": "Platz für drei Männer",
+     "fach": "nein"
+    }
+   ],
+   "tipps": [
+    "† Das Boot ist winzig und ganz einfach: Fell, Holz, eine Bank und ein Doppelruder."
+   ],
+   "notiz": "Ben Gunns Boot: unter einem Zelt aus Ziegenfellen versteckt; ein plumper Rahmen aus zähem Holz, mit Ziegenfellen überzogen, Haare nach außen; eine einzige Ruderbank in der Mitte; ein Doppelruder; sehr leicht und tragbar; winzig klein. Es hatte kein Segel und kein Steuerruder."
+  }
+ ],
+ "aufloesung": "Das Boot war winzig, selbst für einen Jungen. Ein plumper Rahmen aus zähem Holz, überzogen mit Ziegenfellen, die Haare nach außen. Eine einzige Ruderbank, im Bug ein Stück Holz und als Antrieb ein Doppelruder. Es sah aus wie das erste und ungeschickteste Korbboot, das je ein Mensch gebaut hat, aber es war sehr leicht. Da kam Jim auf einen neuen Gedanken. Er wollte im Dunkeln zur Hispaniola fahren, ihr Ankertau durchschneiden und sie an den Strand treiben lassen, wohin sie wollte. Die Wache an Bord hatte kein Boot. Jim aß seinen Zwieback und wartete auf die völlige Finsternis.",
+ "belohnung": {
+  "ep": 150,
+  "perlen": 15,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Korakel",
+  "text": "Ein kleines rundes Boot aus Flechtwerk oder Holz, mit Fell oder Leder bespannt. Schon die alten Briten bauten solche Boote."
+ },
+ "bildLoesung": "buecher/schatzinsel/bilder/s5_02b_das-korakel.webp"
+}

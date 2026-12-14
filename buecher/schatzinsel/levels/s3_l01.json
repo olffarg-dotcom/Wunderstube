@@ -1,0 +1,103 @@
+{
+ "id": "s3_l01",
+ "kapitel": 3,
+ "kapitelTitel": "Mein Abenteuer an Land",
+ "level": 1,
+ "titel": "Der Ankerplatz",
+ "buch": "Die Schatzinsel (Übers. Heinrich Conrad)",
+ "bild": "buecher/schatzinsel/bilder/s3_01_der-ankerplatz.webp",
+ "szene": "Am Morgen lag die Hispaniola in völliger Windstille eine halbe Meile vor der flachen Ostküste. Graugrüne Wälder bedeckten die Insel, darüber ragten nackte Felsberge. Das Fernrohr war der höchste und sonderbarste, oben plötzlich scharf abgebrochen wie ein Sockel für ein Denkmal. Jim hasste die Insel vom ersten Blick an. Weil kein Wind wehte, mussten die Boote das Schiff drei oder vier Meilen weit um die Ecke der Insel schleppen, bis in den engen Sund hinter der Skelettinsel. Long John stand neben dem Steuermann und gab die Richtung an. Er kannte das Fahrwasser wie seine Handfläche.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "kurs",
+   "aufgabe": "In den Sund: Ziehe den Weg der schleppenden Boote von 1 bis 4. Brandung, Sandbänke und die Skelettinsel versperren den Weg.",
+   "breite": 7,
+   "hoehe": 11,
+   "wegpunkte": [
+    {
+     "x": 6,
+     "y": 1,
+     "name": "Vor der Ostküste"
+    },
+    {
+     "x": 5,
+     "y": 8,
+     "name": "Um die Südostecke der Insel"
+    },
+    {
+     "x": 2,
+     "y": 9,
+     "name": "In den Sund hinter der Skelettinsel"
+    },
+    {
+     "x": 1,
+     "y": 7,
+     "name": "Der Anker auf der Karte"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 5,
+     "y": 3,
+     "kurz": "B",
+     "name": "Brandung an den Klippen"
+    },
+    {
+     "x": 5,
+     "y": 4,
+     "kurz": "B",
+     "name": "Brandung an den Klippen"
+    },
+    {
+     "x": 6,
+     "y": 6,
+     "kurz": "S",
+     "name": "Sandbank"
+    },
+    {
+     "x": 3,
+     "y": 10,
+     "kurz": "I",
+     "name": "Skelettinsel"
+    },
+    {
+     "x": 2,
+     "y": 10,
+     "kurz": "I",
+     "name": "Skelettinsel"
+    },
+    {
+     "x": 1,
+     "y": 10,
+     "kurz": "I",
+     "name": "Skelettinsel"
+    },
+    {
+     "x": 4,
+     "y": 7,
+     "kurz": "B",
+     "name": "Brandung an den Klippen"
+    }
+   ],
+   "zuglimitPuffer": 3,
+   "rasterHinweis": "† Küstenlinie vereinfacht",
+   "tipps": [
+    "† Erst an der Ostküste nach Süden, um die Ecke herum und dann zwischen Hauptinsel und Skelettinsel zum Anker."
+   ],
+   "minZuege": 15,
+   "notiz": "Der Sund liegt hinter der Skelettinsel im Süden; dort ist auf der Karte ein Anker eingezeichnet. Silver: »Die Ebbe bringt einen starken Strom, und diese Fahrtrinne ist wie mit dem Spaten ausgegraben.« Der Lotsmann fand überall mehr Wasser als auf der Karte."
+  }
+ ],
+ "aufloesung": "Genau dort, wo auf der Karte der Anker eingezeichnet war, warfen sie ihn: eine Drittelmeile von der Hauptinsel und eine Drittelmeile von der Skelettinsel, auf reinem Sand. Wolken von Vögeln flogen kreischend auf. Der Ort lag ringsum in Wäldern, zwei kleine Flüsse, eher Sümpfe, mündeten hinein. Es roch nach modernden Blättern und faulem Holz. »Vom Schatzsuchen verstehe ich nichts«, sagte der Doktor, »aber hier ist Fieber, darauf wette ich meine Perücke.« Die Leute schimpften und gehorchten nur noch widerwillig. Meuterei hing wie eine Gewitterwolke in der Luft.",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 12,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Kalme",
+  "text": "Völlige Windstille auf See. Ein Segelschiff kann sich dann nicht von der Stelle bewegen."
+ },
+ "bildLoesung": "buecher/schatzinsel/bilder/s3_01b_die-voegel.webp"
+}

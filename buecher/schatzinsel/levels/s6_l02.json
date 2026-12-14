@@ -1,0 +1,95 @@
+{
+ "id": "s6_l02",
+ "kapitel": 6,
+ "kapitelTitel": "Kapitän Silver",
+ "level": 2,
+ "titel": "Rücken gegen Rücken",
+ "buch": "Die Schatzinsel (Übers. Heinrich Conrad)",
+ "bild": "buecher/schatzinsel/bilder/s6_02_ruecken-gegen-ruecken.webp",
+ "szene": "Mit einer Matrosenverbeugung gingen die Piraten einer nach dem anderen hinaus zur Beratung. Kaum war Silver mit Jim allein, nahm er die Pfeife aus dem Mund und flüsterte: »Du bist einen halben Fuß vom Tod entfernt, Jim. Sie werden mich absetzen. Aber ich halte zu dir. Rette du deinen Zeugen, und er rettet dir deinen Hals.« Silver hatte erkannt, dass für ihn alles verloren war: das Schiff weg, und am Ende der Galgen. Darum wollte er nun auf der Seite des Squires stehen.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Rücken gegen Rücken: Lege jede Karte auf ihre Tafel. Eine Karte passt nirgends.",
+   "tafeln": [
+    {
+     "id": "gibt",
+     "name": "Was Silver Jim verspricht"
+    },
+    {
+     "id": "will",
+     "name": "Was Silver von Jim verlangt"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Ihn vor den anderen retten",
+     "passt": [
+      {
+       "tafel": "gibt",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Keine Fragen über das Schiff",
+     "passt": [
+      {
+       "tafel": "gibt",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Zu ihm halten durch dick und dünn",
+     "passt": [
+      {
+       "tafel": "gibt",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Ihn vor dem Galgen retten",
+     "passt": [
+      {
+       "tafel": "will",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Vor Gericht für ihn sprechen",
+     "passt": [
+      {
+       "tafel": "will",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Einen Anteil am Schatz",
+     "passt": []
+    }
+   ],
+   "minZuege": 5,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† „Rette du deinen Zeugen, und er rettet dir deinen Hals.“"
+   ],
+   "notiz": "Silver flüsterte: Er wolle Jim vor den anderen retten, solange er könne, und keine Fragen über das Schiff stellen. Dafür solle Jim ihn vor dem Galgen retten und vor Gericht für ihn sprechen. Silver hatte vom Doktor die Karte bekommen und wusste nicht, warum."
+  }
+ ],
+ "aufloesung": "Jim war ganz verdutzt. Was Silver verlangte, schien aussichtslos: Er, der alte Pirat und Anführer der ganzen Verschwörung, wollte vom Galgen gerettet werden. Aber Jim sagte: »Was ich tun kann, will ich tun.« – »Abgemacht!«, rief Long John. Dann zapfte er sich Branntwein ab und fragte: »Warum hat mir der Doktor die Karte gegeben, Jim?« Jim machte ein so verwundertes Gesicht, dass Silver gleich merkte: Der Junge wusste es selbst nicht.",
+ "belohnung": {
+  "ep": 150,
+  "perlen": 15,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Galgen",
+  "text": "Ein Holzgerüst, an dem früher Verurteilte gehängt wurden. Seeräubern drohte in England der Galgen."
+ },
+ "bildLoesung": "buecher/schatzinsel/bilder/s6_02b_abgemacht.webp"
+}

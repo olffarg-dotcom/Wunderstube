@@ -1,0 +1,98 @@
+{
+ "id": "s2_l02",
+ "kapitel": 2,
+ "kapitelTitel": "Der Schiffskoch",
+ "level": 2,
+ "titel": "Am Hafen von Bristol",
+ "buch": "Die Schatzinsel (Übers. Heinrich Conrad)",
+ "bild": "buecher/schatzinsel/bilder/s2_02_am-hafen.webp",
+ "szene": "Am Morgen hielt die Kutsche in Bristol. Der Weg führte an den Kais entlang, wo Schiffe aller Größen und Nationen lagen. Matrosen sangen bei der Arbeit, andere hingen hoch oben an Tauen, dünn wie Spinnfäden. Es roch nach Teer und Salzwasser. Der Squire, ganz wie ein Seeoffizier in blaues Tuch gekleidet, kam ihnen entgegen. »Morgen segeln wir!« Nach dem Frühstück gab er Jim einen Zettel für »John Silver, Gastwirtschaft zum Fernrohr«. Jim sollte nur an den Docks entlanggehen und nach einer kleinen Taverne mit einem großen Messingfernrohr als Zeichen suchen.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Zum „Fernrohr“: Ziehe den Weg an den Kais entlang. Karren, Warenballen und Gedränge versperren den Weg.",
+   "breite": 7,
+   "hoehe": 11,
+   "wegpunkte": [
+    {
+     "x": 1,
+     "y": 10,
+     "name": "Gasthof am Dock"
+    },
+    {
+     "x": 5,
+     "y": 6,
+     "name": "An den Kais entlang"
+    },
+    {
+     "x": 2,
+     "y": 1,
+     "name": "Taverne mit dem Messingfernrohr"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 1,
+     "y": 8,
+     "kurz": "K",
+     "name": "Karren"
+    },
+    {
+     "x": 2,
+     "y": 8,
+     "kurz": "W",
+     "name": "Warenballen"
+    },
+    {
+     "x": 3,
+     "y": 7,
+     "kurz": "G",
+     "name": "Gedränge"
+    },
+    {
+     "x": 4,
+     "y": 8,
+     "kurz": "K",
+     "name": "Karren"
+    },
+    {
+     "x": 5,
+     "y": 4,
+     "kurz": "W",
+     "name": "Warenballen"
+    },
+    {
+     "x": 3,
+     "y": 3,
+     "kurz": "G",
+     "name": "Gedränge"
+    },
+    {
+     "x": 2,
+     "y": 3,
+     "kurz": "K",
+     "name": "Karren"
+    }
+   ],
+   "zuglimitPuffer": 4,
+   "rasterHinweis": "† Hafenplan frei gezeichnet",
+   "tipps": [
+    "† Erst hinüber an die Kais, dann an den Schiffen entlang bis zum Messingfernrohr."
+   ],
+   "minZuege": 16,
+   "notiz": "Die Taverne »Zum Fernrohr« liegt an den Docks und hat ein großes Messingfernrohr als Zeichen. Um diese Stunde ist am Hafen das größte Gedränge von Menschen, Karren und Warenballen."
+  }
+ ],
+ "aufloesung": "Die Taverne war sauber, mit frisch gemaltem Schild, roten Gardinen und weißem Sand auf dem Boden. Sie lag zwischen zwei Straßen und hatte von jeder einen Eingang. Aus einem Nebenzimmer kam ein Mann, und Jim wusste sofort: Das war Long John. Sein linkes Bein fehlte bis zur Hüfte. Unter der linken Achsel trug er eine Krücke, an der er herumhüpfte wie ein Vogel. Er war groß und stark, sein Gesicht so groß wie ein Schinken, blass, aber klug und lächelnd. Jim hatte gefürchtet, Silver könnte der einbeinige Seemann sein. Doch dieser reinliche, freundliche Wirt sah ganz anders aus als ein Pirat.",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 12,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Bristol",
+  "text": "Große Hafenstadt im Westen Englands. Von hier fuhren im 18. Jahrhundert viele Schiffe über den Atlantik. Sachinfo†."
+ },
+ "bildLoesung": "buecher/schatzinsel/bilder/s2_02b_zum-fernrohr.webp"
+}

@@ -1,0 +1,103 @@
+{
+ "id": "s5_l04",
+ "kapitel": 5,
+ "kapitelTitel": "Mein Abenteuer zur See",
+ "level": 4,
+ "titel": "Die Irrfahrt des Korakels",
+ "buch": "Die Schatzinsel (Übers. Heinrich Conrad)",
+ "bild": "buecher/schatzinsel/bilder/s5_04_die-irrfahrt.webp",
+ "szene": "Am hellen Morgen erwachte Jim vor dem Südwestende der Insel. Die Brandung toste zwischen herabgestürzten Felsblöcken. Auf flachen Felsen krochen riesige, schleimige Tiere und bellten. Es waren Seelöwen, ganz harmlos, aber hier wollte Jim nicht landen. Weiter nördlich lag ein Kap mit hohen grünen Fichten, auf der Karte das Waldkap. Jim erinnerte sich, was Silver gesagt hatte: An der ganzen Westküste fließt ein Strom nach Norden. Als er sich aufsetzte, um zu paddeln, schoss das Korakel steil ins Wellental und schöpfte Wasser.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Die Irrfahrt: Ziehe den Weg des Korakels von 1 bis 4. Norden ist oben. Brandung und Seelöwenfelsen versperren den Weg.",
+   "breite": 7,
+   "hoehe": 11,
+   "wegpunkte": [
+    {
+     "x": 2,
+     "y": 10,
+     "name": "Vor dem Südwestende"
+    },
+    {
+     "x": 1,
+     "y": 6,
+     "name": "Mit der Strömung nach Norden"
+    },
+    {
+     "x": 2,
+     "y": 3,
+     "name": "Nahe am Waldkap"
+    },
+    {
+     "x": 5,
+     "y": 0,
+     "name": "Die Hispaniola unter Segel"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 3,
+     "y": 9,
+     "kurz": "B",
+     "name": "Brandung an den Felsblöcken"
+    },
+    {
+     "x": 3,
+     "y": 8,
+     "kurz": "S",
+     "name": "Seelöwenfelsen"
+    },
+    {
+     "x": 2,
+     "y": 7,
+     "kurz": "B",
+     "name": "Brandung an den Felsblöcken"
+    },
+    {
+     "x": 0,
+     "y": 4,
+     "kurz": "W",
+     "name": "Sturzsee"
+    },
+    {
+     "x": 3,
+     "y": 4,
+     "kurz": "K",
+     "name": "Waldkap"
+    },
+    {
+     "x": 3,
+     "y": 3,
+     "kurz": "K",
+     "name": "Waldkap"
+    },
+    {
+     "x": 4,
+     "y": 2,
+     "kurz": "W",
+     "name": "Sturzsee"
+    }
+   ],
+   "zuglimitPuffer": 2,
+   "rasterHinweis": "† Küstenlinie vereinfacht",
+   "tipps": [
+    "† Nicht zur Küste, sondern mit dem Strom nach Norden – am Waldkap vorbei."
+   ],
+   "minZuege": 15,
+   "notiz": "Silver hatte bei der Ankunft gesagt: Ein starker Strom läuft an der Küste nach Süden und an der Westküste wieder nach Norden. Am Südwestende brandet die See gegen Felsblöcke, dort liegen die Seelöwen. Nördlich davon liegt ein Strand und dann das Waldkap mit hohen Fichten. Das Korakel bleibt ruhig, wenn Jim flach liegt und nur ab und zu paddelt."
+  }
+ ],
+ "aufloesung": "Jim schöpfte das Wasser mit seiner Mütze aus und dachte nach. Eine ruhige Dünung ist wie eine Reihe von Hügeln an Land. Allein gelassen, suchte sich das Korakel seinen Weg durch die tieferen Stellen. Also blieb Jim liegen und gab nur ab und zu einen kleinen Schlag mit dem Ruder. Der Durst quälte ihn, seine Lippen waren von Salz verkrustet. Das Waldkap erreichte er nicht, die Strömung trug ihn vorbei. Doch hinter der Landspitze sah er etwas, das ihn alles vergessen ließ: Keine halbe Meile entfernt lag die Hispaniola unter Segel.",
+ "belohnung": {
+  "ep": 170,
+  "perlen": 17,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Seelöwe",
+  "text": "Ein großes Meeressäugetier mit Flossen, das an felsigen Küsten lebt und laut bellt. Sachinfo†."
+ },
+ "bildLoesung": "buecher/schatzinsel/bilder/s5_04b_das-waldkap.webp"
+}

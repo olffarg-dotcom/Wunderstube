@@ -1,0 +1,105 @@
+{
+ "id": "s6_l03",
+ "kapitel": 6,
+ "kapitelTitel": "Kapitän Silver",
+ "level": 3,
+ "titel": "Noch einmal der schwarze Fleck",
+ "buch": "Die Schatzinsel (Übers. Heinrich Conrad)",
+ "bild": "buecher/schatzinsel/bilder/s6_03_der-schwarze-fleck.webp",
+ "szene": "Draußen kniete einer der Piraten im Fackelschein. Er hatte ein Messer in der einen und ein Buch in der anderen Hand. Dann kamen die fünf zurück und schoben einen vor. Zögernd drückte er Silver etwas in die Hand. »Der schwarze Fleck«, sagte Silver. »Aus einer Bibel ausgeschnitten! Wer ist so ein Narr?« – »Das war Dick«, sagte einer. Auf der weißen Seite stand mit Holzkohle: »Abbgesetzt!« Der lange George Merry mit den gelben Augen trat vor und zählte auf, was die Mannschaft Silver vorwarf.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Der schwarze Fleck: Lege Georges Vorwürfe in die Reihenfolge, in der er sie nennt.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Die Kreuzfahrt verpfuscht"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Den Feind aus der Falle gelassen"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Den Überfall auf dem Marsch verboten"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Der Junge"
+    },
+    {
+     "id": "s1",
+     "platz": null,
+     "text": "Den Rum versteckt"
+    },
+    {
+     "id": "s2",
+     "platz": null,
+     "text": "Den Papagei mitgenommen"
+    }
+   ],
+   "minZuege": 4,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† George zählt: erstens, zweitens, drittens, viertens."
+   ],
+   "notiz": "George Merry nannte vier Punkte: Erstens habe Silver die Kreuzfahrt verpfuscht. Zweitens habe er den Feind für nichts und wieder nichts aus der Falle gelassen. Drittens habe er ihnen nicht erlaubt, die anderen auf dem Marsch zu überfallen. Viertens: der Junge. Silver gewann die Mannschaft zurück, indem er ihnen Flints Karte mit den drei roten Kreuzen hinwarf."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Silvers Trumpf",
+   "frage": "Womit gewinnt Silver die Mannschaft zurück?",
+   "optionen": [
+    {
+     "text": "Er wirft ihnen Flints Karte hin.",
+     "richtig": true
+    },
+    {
+     "text": "Er schenkt allen Branntwein aus."
+    },
+    {
+     "text": "Er droht ihnen mit dem Doktor."
+    }
+   ],
+   "tipps": [
+    "† Die Piraten stürzen sich darauf wie Katzen auf eine Maus."
+   ]
+  }
+ ],
+ "aufloesung": "Silver antwortete auf jeden Punkt. Wer hatte denn die Kreuzfahrt verdorben? Die, die ihm nicht gehorcht hatten! Und den Jungen brauchten sie als Geisel. Dann warf er ein Papier auf den Boden. Es war die gelbe Karte mit den drei roten Kreuzen, Flints Karte. Die Piraten stürzten sich darauf wie Katzen auf eine Maus. »Barbecue bleibt unser Käpp'n!«, riefen sie. George musste draußen Wache stehen. Und Silver gab Jim den schwarzen Fleck als Andenken: rund wie ein Kronentaler, auf der einen Seite mit Holzkohle geschwärzt, auf der anderen das Wort »Abbgesetzt!«.",
+ "belohnung": {
+  "ep": 200,
+  "perlen": 20,
+  "gegenstand": "Der schwarze Fleck",
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Abgesetzt",
+  "text": "Seines Amtes enthoben. Bei den Piraten konnte die Mannschaft ihren Kapitän durch eine Abstimmung absetzen."
+ },
+ "bildLoesung": "buecher/schatzinsel/bilder/s6_03b_flints-karte.webp"
+}

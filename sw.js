@@ -21,7 +21,10 @@ self.addEventListener('fetch', e => {
   e.respondWith((async () => {
     const cache = await caches.open(SpeicherTeil.von(r.url).cache);
     try {
-      const netz = await Promise.race([fetch(r), new Promise((_, nein) => setTimeout(() => nein(new Error('langsam')), 5000))]);
+      // Programm und Buchdaten immer beim Server nachfragen (sonst hält der Browser-Cache alte Fassungen bis zu 10 Min.);
+      // Bilder und Audio dürfen aus dem Browser-Cache kommen.
+      const t = SpeicherTeil.von(r.url).teil, frisch = t === 'kern' || t === 'daten';
+      const netz = await Promise.race([fetch(frisch ? new Request(r, { cache: 'no-cache' }) : r), new Promise((_, nein) => setTimeout(() => nein(new Error('langsam')), 5000))]);
       if (netz && netz.ok && netz.status === 200) cache.put(r, netz.clone());
       return netz;
     } catch (err) {

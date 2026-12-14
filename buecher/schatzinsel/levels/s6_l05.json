@@ -1,0 +1,94 @@
+{
+ "id": "s6_l05",
+ "kapitel": 6,
+ "kapitelTitel": "Kapitän Silver",
+ "level": 5,
+ "titel": "Flints Wegweiser",
+ "buch": "Die Schatzinsel (Übers. Heinrich Conrad)",
+ "bild": "buecher/schatzinsel/bilder/s6_05_flints-wegweiser.webp",
+ "szene": "Die Schatzsucher brachen auf, alle bis an die Zähne bewaffnet, nur Jim nicht. Er ging an einer Leine, deren Ende Silver bald in der Hand, bald zwischen den Zähnen hielt. In zwei Booten fuhren sie über den Ankerplatz. Auf der Rückseite von Flints Karte stand: »Großer Baum, Staffel des Fernrohrs, Nord-Nordost bei Nord. Skelettinsel, Ost-Südost bei Ost. Zehn Fuß.« Am Hang über der Bucht schrie plötzlich einer der Männer auf. Am Fuß einer gewaltigen Fichte lag ein Gerippe, von grünen Ranken umsponnen. Der Mann lag schnurgerade ausgestreckt, die Füße in die eine Richtung, die Hände wie ein Taucher über dem Kopf zusammengelegt in die andere.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-a",
+   "aufgabe": "Flints Zettel: Wische jede Karte in ihr Fach – oder tippe das Fach an.",
+   "tempo": 2.5,
+   "faecher": [
+    {
+     "id": "ja",
+     "name": "Steht auf Flints Zettel",
+     "symbol": "✔",
+     "richtung": "links"
+    },
+    {
+     "id": "nein",
+     "name": "Steht nicht darauf",
+     "symbol": "✖",
+     "richtung": "rechts"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Großer Baum",
+     "fach": "ja"
+    },
+    {
+     "text": "Staffel des Fernrohrs",
+     "fach": "ja"
+    },
+    {
+     "text": "Nord-Nordost bei Nord",
+     "fach": "ja"
+    },
+    {
+     "text": "Skelettinsel",
+     "fach": "ja"
+    },
+    {
+     "text": "Ost-Südost bei Ost",
+     "fach": "ja"
+    },
+    {
+     "text": "Zehn Fuß",
+     "fach": "ja"
+    },
+    {
+     "text": "Weiße Klippe",
+     "fach": "nein"
+    },
+    {
+     "text": "Zwanzig Schritte nach Westen",
+     "fach": "nein"
+    }
+   ],
+   "tipps": [
+    "† Nur ein Baum, ein Berg, eine Insel, zwei Richtungen und eine Tiefe."
+   ],
+   "notiz": "Flints Zettel: »Großer Baum, Staffel des Fernrohrs, Nord-Nordost bei Nord. Skelettinsel, Ost-Südost bei Ost. Zehn Fuß.« Das Gerippe lag gerade ausgestreckt und zeigte mit den Händen zur Skelettinsel. Bei den Knochen lagen weder Messer noch Münzen."
+  },
+  {
+   "mechanik": "zahlenrad",
+   "ohneZeit": true,
+   "aufgabe": "Zehn Fuß",
+   "frage": "Wie tief liegt der Schatz laut Flints Zettel?",
+   "vorText": "",
+   "nachText": "Fuß",
+   "loesung": 10,
+   "stellen": 2,
+   "tipps": [
+    "Die letzte Zeile des Zettels."
+   ]
+  }
+ ],
+ "aufloesung": "»Das ist doch nicht natürlich«, sagte Silver. »Hier ist der Kompass! Und die Knochen zeigen zur Skelettinsel.« Sie peilten: Das Gerippe wies genau Ost-Südost bei Ost. »Dies ist einer von Flints Witzen«, sagte Silver. »Er hat den Toten hingelegt als Wegweiser.« Seltsam war nur: Kein Messer, kein Geldstück, nicht einmal eine Tabaksdose lag bei den Knochen. Die Piraten sprachen nun nur noch flüsternd. Die Angst vor dem toten Flint hatte sie gepackt.",
+ "belohnung": {
+  "ep": 200,
+  "perlen": 20,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Peilen",
+  "text": "Mit dem Kompass die Richtung zu einem Ziel bestimmen."
+ },
+ "bildLoesung": "buecher/schatzinsel/bilder/s6_05b_die-skelettinsel.webp"
+}

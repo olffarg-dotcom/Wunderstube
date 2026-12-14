@@ -1,0 +1,101 @@
+{
+ "id": "s2_l05",
+ "kapitel": 2,
+ "kapitelTitel": "Der Schiffskoch",
+ "level": 5,
+ "titel": "Barbecue",
+ "buch": "Die Schatzinsel (Übers. Heinrich Conrad)",
+ "bild": "buecher/schatzinsel/bilder/s2_05_barbecue.webp",
+ "szene": "Kurz vor der Morgendämmerung pfiff der Bootsmann, und die Mannschaft trat an die Ankerwinde. »Barbecue, stimm uns ein Lied an!« Long John sang, und alle fielen ein: »Johoho, und 'ne Buddel, Buddel Rum!« Jim war, als höre er die Stimme des Kapteins. Dann hing der Anker triefend am Bug, die Segel blähten sich: Die Fahrt zur Schatzinsel hatte begonnen. Das Schiff segelte gut. Aber der Steuermann Arrow erschien bald betrunken an Deck, und niemand wusste, woher er den Branntwein bekam. In einer dunklen Nacht bei schwerem Seegang war er verschwunden.",
+ "sternzeit": 60,
+ "schritte": [
+  {
+   "mechanik": "sortieren-a",
+   "aufgabe": "Wer ist gemeint? Wische jede Karte in ihr Fach – oder tippe das Fach an.",
+   "tempo": 2.5,
+   "faecher": [
+    {
+     "id": "arrow",
+     "name": "Arrow",
+     "symbol": "🍾",
+     "richtung": "links"
+    },
+    {
+     "id": "anderson",
+     "name": "Hiob Anderson",
+     "symbol": "📯",
+     "richtung": "rechts"
+    },
+    {
+     "id": "hands",
+     "name": "Israel Hands",
+     "symbol": "⚓",
+     "richtung": "oben"
+    },
+    {
+     "id": "silver",
+     "name": "Long John Silver",
+     "symbol": "🦜",
+     "richtung": "unten"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Ringe in den Ohren, ein schielendes Auge",
+     "fach": "arrow"
+    },
+    {
+     "text": "Verschwand in einer dunklen Nacht",
+     "fach": "arrow"
+    },
+    {
+     "text": "Der Bootsmann",
+     "fach": "anderson"
+    },
+    {
+     "text": "Versah danach den Dienst des Steuermanns",
+     "fach": "anderson"
+    },
+    {
+     "text": "Der Schaluppmeister",
+     "fach": "hands"
+    },
+    {
+     "text": "Eng befreundet mit Silver",
+     "fach": "hands"
+    },
+    {
+     "text": "Krücke an einem Bindfaden um den Hals",
+     "fach": "silver"
+    },
+    {
+     "text": "Tauringe an Deck: „Ohrringe“",
+     "fach": "silver"
+    },
+    {
+     "text": "Ein Papagei namens Käpp'n Flint",
+     "fach": "silver"
+    },
+    {
+     "text": "Von den Leuten „Barbecue“ genannt",
+     "fach": "silver"
+    }
+   ],
+   "tipps": [
+    "† Arrow trank und verschwand. Der Bootsmann übernahm seinen Dienst. Hands ist Silvers Freund."
+   ],
+   "notiz": "Arrow: braun gebrannt, Ringe in den Ohren, ein schielendes Auge; trank, keiner wusste woher; verschwand in einer dunklen Nacht. Danach versah der Bootsmann Hiob Anderson den Dienst des Steuermanns. Israel Hands war Schaluppmeister, ein erfahrener alter Seemann und eng befreundet mit Silver. Die Leute nannten Silver »Barbecue«. Er trug die Krücke an einem Bindfaden um den Hals und hatte Tauringe an Deck, »Long Johns Ohrringe«. Sein Papagei heißt Käpp'n Flint."
+  }
+ ],
+ "aufloesung": "Long John trug seine Krücke an einem Bindfaden um den Hals, um beide Hände frei zu haben. An Deck hatte er Tauringe angebracht, »Long Johns Ohrringe«, an denen er sich so schnell fortbewegte wie andere laufen. Seine Kombüse hielt er sauber wie eine neue Schüssel. In einem Käfig saß sein Papagei. »Ich nenne ihn Käpp'n Flint, nach dem berühmten Seeräuber.« – »Piaster! Piaster! Piaster!«, kreischte der Vogel. »Er war dabei, als die gescheiterten Silberschiffe wieder aufgefischt wurden«, sagte Silver. »Dreihundertfünfzigtausend waren's, Hawkins!«",
+ "belohnung": {
+  "ep": 150,
+  "perlen": 15,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Kombüse",
+  "text": "Die Schiffsküche."
+ },
+ "bildLoesung": "buecher/schatzinsel/bilder/s2_05b_der-papagei.webp"
+}

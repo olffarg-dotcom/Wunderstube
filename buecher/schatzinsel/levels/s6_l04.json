@@ -1,0 +1,91 @@
+{
+ "id": "s6_l04",
+ "kapitel": 6,
+ "kapitelTitel": "Kapitän Silver",
+ "level": 4,
+ "titel": "Auf mein Ehrenwort",
+ "buch": "Die Schatzinsel (Übers. Heinrich Conrad)",
+ "bild": "buecher/schatzinsel/bilder/s6_04_auf-mein-ehrenwort.webp",
+ "szene": "Am Morgen rief eine helle Stimme vom Waldrand: »Blockhaus ahoi! Hier ist der Doktor!« Doktor Livesey behandelte auch die kranken Piraten. Als er hörte, dass Jim da war, blieb er stehen und sagte eine Weile nichts. Dann sah er nach den Kranken, als besuche er eine ruhige Familie in England. »Dick hat Fieber«, sagte er. »Das kommt davon, dass ihr mitten im Sumpf lagert.« Danach wollte er mit Jim sprechen. Silver erlaubte es, aber Jim musste ihm sein Ehrenwort geben, nicht davonzulaufen. Durch die Pfähle des Zauns sprachen Jim und der Doktor miteinander.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "ueberzeugen",
+   "aufgabe": "Antworte dem Doktor so, wie Jim es tut. Antwortkarte antippen oder nach oben wischen.",
+   "gegenueber": "Doktor Livesey",
+   "anzeige": "Sorge des Doktors†",
+   "stufen": [
+    "ernst†",
+    "drängend†",
+    "beruhigt†"
+   ],
+   "reaktion": "Der Doktor nickt langsam.†",
+   "runden": [
+    {
+     "einwand": "Komm rüber, Jim, und wir laufen, so schnell wir können!",
+     "karten": [
+      {
+       "text": "Ich habe mein Wort gegeben.",
+       "richtig": true
+      },
+      {
+       "text": "† Gut, ich springe!"
+      },
+      {
+       "text": "† Erst muss Silver schlafen."
+      }
+     ],
+     "antwort": "Ich nehme alles auf meinen Buckel, Schimpf und Schande!"
+    },
+    {
+     "einwand": "Ich nehme alles auf meinen Buckel, Schimpf und Schande!",
+     "karten": [
+      {
+       "text": "Sie würden Ihr Wort auch nicht brechen, Sie nicht und der Squire nicht und der Kapitän nicht.",
+       "richtig": true
+      },
+      {
+       "text": "† Dann laufen wir eben doch."
+      },
+      {
+       "text": "† Silver ist doch ein Pirat, dem schuldet man nichts."
+      }
+     ],
+     "antwort": "Aber was sollen wir tun, Jim?"
+    },
+    {
+     "einwand": "Aber was sollen wir tun, Jim?",
+     "karten": [
+      {
+       "text": "Das Schiff liegt in der Nordbucht auf dem Strand.",
+       "richtig": true
+      },
+      {
+       "text": "† Sucht das Schiff am Ankerplatz."
+      },
+      {
+       "text": "† Das Schiff ist untergegangen."
+      }
+     ],
+     "antwort": "Immer wieder bist du es, der uns das Leben rettet."
+    }
+   ],
+   "tipps": [
+    "† Jim bleibt bei seinem Wort, aber er sagt dem Doktor schnell, wo das Schiff ist."
+   ],
+   "festeHaltung": "Jim: Ich habe mein Wort gegeben",
+   "notiz": "Der Doktor sagte: »Komm rüber, und wir laufen, so schnell wir können!« Jim antwortete: Er habe sein Wort gegeben, Silver habe ihm vertraut, und der Doktor, der Squire und der Kapitän würden ihr Wort auch nicht brechen. Dann erzählte Jim, wo das Schiff lag: in der Nordbucht. Wenn man ihn quäle, könnte er das verraten; darum sagte er es schnell dem Doktor."
+  }
+ ],
+ "aufloesung": "»Nein«, sagte Jim. »Silver traute mir, ich gab mein Wort, und ich gehe zurück.« Dann erzählte er in größter Eile, wo die Hispaniola lag: in der Nordbucht, auf dem Strand. »Immer wieder bist du es, der uns das Leben rettet«, sagte der Doktor. Zu Silver sagte er zum Abschied zwei Dinge: »Wenn wir heil aus dieser Wolfsfalle kommen, will ich Euren Hals retten. Und: Haltet den Jungen dicht bei Euch. Und nehmt Euch in Acht vor Böen, wenn Ihr den Schatz findet.« Dann schüttelte er Jim durch die Pfähle die Hand und ging rasch in den Wald.",
+ "belohnung": {
+  "ep": 200,
+  "perlen": 20,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Ehrenwort",
+  "text": "Ein feierliches Versprechen, für das man mit seiner Ehre einsteht."
+ },
+ "bildLoesung": "buecher/schatzinsel/bilder/s6_04b_der-handschlag.webp"
+}
