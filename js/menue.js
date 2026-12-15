@@ -211,6 +211,8 @@
       sek('Spielen',
         schalter('e-ruhig', 'Ruhige Fahrt', 'ohne Zeitdruck in den Geschichten, 3 Sterne bleiben möglich', st.ruhig,
           v => { st.ruhig = v; K.speichern(); }),
+        einst.testmodus ? schalter('e-test', '🧪 Testmodus', 'alle Level aller Bücher offen, Reisen kostenlos (nur dieses Gerät)', true,
+          v => { Einst.setzen('testmodus', v); if (!v) einstellungen(zurueck); }) : null,
         'vibrate' in navigator ? schalter('e-vib', 'Vibration bei Fehlern', null, einst.vibration, v => Einst.setzen('vibration', v)) : null),
       sek('Darstellung',
         schalter('e-bewegung', 'Weniger Bewegung', 'keine Animationen', einst.bewegung === 'wenig', v => Einst.setzen('bewegung', v ? 'wenig' : 'normal')),
@@ -301,8 +303,18 @@
       $('h2', { text: 'Datenschutz' }),
       p('Der Spielstand bleibt auf diesem Gerät. Nur wenn du die Google-Synchronisation einschaltest, wird er zusätzlich in einem versteckten App-Ordner deines Google Drive gespeichert, auf den nur dieses Spiel zugreift. Es gibt keine Werbung und keine Auswertung deines Spielverhaltens.'),
       $('a', { class: 'link', href: 'datenschutz.html', target: '_blank', rel: 'noopener', text: 'Datenschutzerklärung' }),
-      $('p', { class: 'hinweis-klein', text: `Version ${window.SPIEL_VERSION || 'Prototyp'}` })
+      versionZeile()
     ));
+  }
+  // Versteckter Testmodus: 7× schnell auf die Versionszeile tippen schaltet ihn ein bzw. aus (Gerät, kein Spielstand).
+  function versionZeile() {
+    let n = 0, zeit = 0;
+    return $('p', { class: 'hinweis-klein', text: `Version ${window.SPIEL_VERSION || 'Prototyp'}`, onclick: () => {
+      const jetzt = Date.now(); n = jetzt - zeit < 800 ? n + 1 : 1; zeit = jetzt;
+      if (n < 7) return;
+      n = 0; const an = !einst.testmodus; Einst.setzen('testmodus', an);
+      Spiel.meldung(an ? '🧪 Testmodus an: alle Level offen' : 'Testmodus aus', 2500);
+    } });
   }
 
   window.Menue = { start, geschichten, einstellungen, ueber, get BUECHER() { return buecherListe(); }, einfuehrung, rueckmeldung, hinweis: hinweisZeigen, mitHinweis };
