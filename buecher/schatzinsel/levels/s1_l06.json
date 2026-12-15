@@ -18,7 +18,7 @@
      "name": "Tuchanzug",
      "x": 51.0,
      "y": 67.5,
-     "r": 0,
+     "r": 5.3,
      "flaechen": [
       {
        "x": 44,
@@ -33,7 +33,7 @@
      "name": "Quadrant",
      "x": 56.5,
      "y": 64.2,
-     "r": 0,
+     "r": 7.5,
      "flaechen": [
       {
        "x": 49,
@@ -48,7 +48,7 @@
      "name": "Zinnkännchen",
      "x": 21.0,
      "y": 82.8,
-     "r": 0,
+     "r": 8.0,
      "flaechen": [
       {
        "x": 13,
@@ -63,7 +63,7 @@
      "name": "Silberbarren",
      "x": 69.5,
      "y": 68.2,
-     "r": 0,
+     "r": 4.0,
      "flaechen": [
       {
        "x": 64,
@@ -78,7 +78,7 @@
      "name": "Spanische Taschenuhr",
      "x": 34.5,
      "y": 77.2,
-     "r": 0,
+     "r": 5.5,
      "flaechen": [
       {
        "x": 29,
@@ -93,7 +93,7 @@
      "name": "Kompass",
      "x": 49.0,
      "y": 79.0,
-     "r": 0,
+     "r": 8.0,
      "flaechen": [
       {
        "x": 41,
@@ -108,7 +108,7 @@
      "name": "Westindische Muscheln",
      "x": 76.0,
      "y": 85.2,
-     "r": 0,
+     "r": 14.7,
      "flaechen": [
       {
        "x": 57,
@@ -123,7 +123,7 @@
      "name": "Wachstuchpaket",
      "x": 42.2,
      "y": 63.2,
-     "r": 0,
+     "r": 4.9,
      "flaechen": [
       {
        "x": 35.5,
@@ -139,7 +139,7 @@
      "name": "eine Kerze",
      "x": 48.0,
      "y": 47.0,
-     "r": 0,
+     "r": 4.0,
      "flaechen": [
       {
        "x": 44,
@@ -153,7 +153,7 @@
      "name": "der Fenstervorhang",
      "x": 43.0,
      "y": 25.0,
-     "r": 0,
+     "r": 7.0,
      "flaechen": [
       {
        "x": 36,

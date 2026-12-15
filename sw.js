@@ -3,7 +3,7 @@
    Einstellungen → Speicherplatz einzeln sehen und löschen kann. Programm und Kapitel 1 werden beim Installieren geladen. */
 importScripts('js/speicherteil.js');
 const KERN = SpeicherTeil.KERN;
-const START = ['./', 'index.html', 'manifest.webmanifest', 'css/spiel.css', 'css/zeitvertreib.css', 'js/speicherteil.js', 'js/speicher.js', 'js/buecher.js', 'buecher/verzeichnis.js', 'js/begriffe.js', 'js/klang.js', 'js/kern.js', 'js/hoerbuch.js', 'js/menue.js', 'js/sync.js', 'js/kabinett.js', 'js/weltkarte.js', 'js/weltkarte-daten.js'];
+const START = ['./', 'index.html', 'manifest.webmanifest', 'css/spiel.css', 'css/zeitvertreib.css', 'js/version.js', 'js/speicherteil.js', 'js/speicher.js', 'js/buecher.js', 'buecher/verzeichnis.js', 'js/begriffe.js', 'js/klang.js', 'js/kern.js', 'js/hoerbuch.js', 'js/menue.js', 'js/sync.js', 'js/kabinett.js', 'js/weltkarte.js', 'js/weltkarte-daten.js'];
 const BUCH_START = ['buecher/nautilus/buch.js', 'buecher/nautilus/kapitel/k01.js'];
 // Beim Installieren alles laden, was index.html einbindet (auch Mechaniken, Minispiele, Buchübersichten):
 // sonst fehlen sie offline, wenn man nach dem ersten Besuch ohne Netz startet. Einzeln, damit eine fehlende Datei nicht alles verhindert.
