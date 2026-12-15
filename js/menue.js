@@ -323,6 +323,20 @@
     ['Wilhelm Hey: Fünfzig Fabeln für Kinder (1833)', 'https://de.wikisource.org/wiki/F%C3%BCnfzig_Fabeln_f%C3%BCr_Kinder'],
     ['Wilhelm Busch: Max und Moritz (1865)', 'https://www.gutenberg.org/ebooks/17161']
   ];
+  // Spielregeln für „Über das Spiel“; Zahlen aus den Regeln des Spiels (kern.js REGELN), damit der Text bei Änderungen stimmt.
+  function spielregeln() {
+    const R = (K.regeln) || {};
+    return [
+      `Sterne: Wer ein Level fehlerfrei und ohne Tipp löst, bekommt 3 Sterne. Ist die Ruhige Fahrt ausgeschaltet, zählt zusätzlich die Zeit. Mit Tipp gibt es höchstens 2 Sterne.`,
+      `Fassung: Jedes Level hat ${R.fassung || 3} Kompassrosen. Jeder Fehler kostet eine. Sind alle weg, beginnt das Level neu, ohne Kosten.`,
+      `Reisepunkte: Der erste Start eines neuen Levels kostet ${R.rpLevel || 1} Reisepunkt; Wiederholen ist kostenlos. Alle ${R.rpMinuten || 30} Minuten lädt sich 1 Reisepunkt von selbst auf, bis zum Höchststand von ${R.rpMax || 10} (die Eigenschaft Ausdauer im Kabinett erhöht ihn). Dazuverdienen kannst du sie in der Wunderstube: 1 Reisepunkt für ein gelöstes Spiel, 2 für drei Sterne, höchstens ${R.rpTagZeitvertreib || 10} am Tag. Verdiente Reisepunkte dürfen über dem Höchststand liegen.`,
+      `Perlen: Du bekommst sie für gelöste Level (mehr Sterne, mehr Perlen) und in der Wunderstube (so viele wie Sterne, ohne Tagesgrenze). Du gibst sie für Tipps aus (${(R.tippPreis || [2, 4]).join(' bzw. ')} Perlen) und im Kabinett für Eigenschaften.`,
+      'Erfahrung und Rang: Jedes Level bringt beim ersten Lösen Erfahrungspunkte. Mit ihnen steigt dein Rang, in jedem Buch eigens.',
+      'Kabinett: Dort kaufst du mit Perlen sechs Eigenschaften in je drei Stufen, die dir in den Rätseln helfen, zum Beispiel langsamer treibende Karten oder mehr Reisepunkte. Jedes Buch hat sein eigenes Kabinett.',
+      'Wunderstube: kleine Spiele und das Fabelbuch, frei spielbar. Jedes Spiel erklärt sich beim Start selbst. Das Tagesrätsel gibt es einmal am Tag; beim ersten Lösen zählt die Belohnung doppelt.',
+      'Weltkarte (bei 20.000 Meilen unter dem Meer): zeigt die Stationen der Reise auf einer Weltkarte.'
+    ];
+  }
   function ueber(zurueck) {
     const p = t => $('p', { text: t });
     const liste = punkte => $('ul', { class: 'anleitung' }, punkte.map(t => $('li', { text: t })));
@@ -332,6 +346,8 @@
       $('h2', { text: 'So funktioniert das Spiel' }),
       p('Du spielst eine Geschichte Kapitel für Kapitel durch. Jedes Level beginnt mit einer Szene aus dem Buch, danach löst du eine kleine Aufgabe. Alles, was du dafür brauchst, steht in der Szene; mit 📜 kannst du sie jederzeit nachlesen.'),
       p('Für das Spiel haben wir die Texte der Bücher gekürzt und eng am Original nacherzählt. Die Aufgaben, die falschen Antwortmöglichkeiten, die Tipps und kurze Erklärungen sind für das Spiel hinzugefügt und stehen so nicht im Buch.'),
+      $('h2', { text: 'Spielregeln kurz erklärt' }),
+      liste(spielregeln()),
       $('h2', { text: 'Hörbuch' }),
       p('Über 🎧 kannst du dir jederzeit die Texte aus dem Spiel als Hörbuch anhören – so weit, wie du gespielt hast.'),
       p('Als Bonus bekommst du, wenn du eine Geschichte ganz durchgespielt hast, das vollständige Original als Hörbuch: Der Text ist der unveränderte Originaltext, gesprochen von einer KI-Stimme.'),
