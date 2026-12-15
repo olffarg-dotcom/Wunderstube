@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Original-Hörbücher für weitere Bücher (vollständiger Text wörtlich, nur Erzählerstimme), wie tools/erzeugen/original.py
-für Nautilus. Bisher: Poe-Band (Etzel) und Die Schatzinsel (Conrad).
+für Nautilus. Bisher: Poe-Band (Etzel), Die Schatzinsel (Conrad) und Der Schatz im Silbersee (Karl May, Union 1894).
 
 Schreibt je Buch
   buecher/<id>/original/b1kNN.js          – je Kapitel: Titel + Teile [{id, bild, text}] (Buecher.original(...))
@@ -163,5 +163,67 @@ def schatzinsel():
     schreiben('schatzinsel', kapitel, anker, 'Conrad-Übersetzung')
 
 
-poe()
-schatzinsel()
+
+# Silbersee: Das N-Wort (18 Stellen) wird ersetzt, sonst bleibt der Text wörtlich († Florians Sprachregel für dieses Buch).
+NWORT = [('Mein Neger', 'Mein schwarzer Diener'), ('seinen Neger', 'seinen schwarzen Diener'), ('Charoys Neger', 'Charoys schwarzer Diener'),
+         ('des Negers', 'des Schwarzen'), ('dem Neger', 'dem Schwarzen'), ('den Neger', 'den Schwarzen'), ('der Neger', 'der Schwarze'),
+         ('Ein junger Neger', 'Ein junger Schwarzer'), ('Dem Neger', 'Dem Schwarzen'), ('ein Neger', 'ein Schwarzer'), ('beschäftigter Neger', 'beschäftigter Schwarzer'), ('Nigger', 'Schwarze')]
+
+
+def silbersee_lesen(pfad):
+    """Kapitel ab „## Erstes Kapitel.“, Titel in der nächsten „#### …“-Zeile."""
+    text = open(pfad, encoding='utf-8').read()
+    for alt, neu in NWORT: text = text.replace(alt, neu)
+    assert not re.search(r'Neger|Nigger', text), 'N-Wort nicht vollständig ersetzt'
+    kap, aus = None, []
+    for z in text.split('\n'):
+        z = z.strip()
+        if z.startswith('## ') and 'Kapitel' in z:
+            kap = {'nr': len(aus) + 1, 'titel': '', 'kopf': '', 'absaetze': []}; aus.append(kap); continue
+        if kap and z.startswith('#### ') and not kap['titel']:
+            kap['titel'] = z[5:].strip().rstrip('.')
+            kap['kopf'] = f'Kapitel {kap["nr"]}. {kap["titel"]}.'; continue
+        if kap and absatz_ok(z):
+            kap['absaetze'].append(re.sub(r'\s+', ' ', z))
+    return aus
+
+
+def aenderungen_schreiben(pfad, kapitel):
+    """Liste der ersetzten Stellen (Kapitel, alter und neuer Satzteil) nach entwuerfe/silbersee/original-aenderungen.md."""
+    zeilen, nr = [], 0
+    for z in open(pfad, encoding='utf-8').read().split('\n'):
+        if z.startswith('## ') and 'Kapitel' in z: nr += 1
+        for alt, neu in NWORT:
+            for m in re.finditer(re.escape(alt), z):
+                a, b = max(0, m.start() - 60), min(len(z), m.end() + 40)
+                ausschnitt = z[a:b]
+                zeilen.append(f'| {nr} – {kapitel[nr - 1]["titel"]} | „…{ausschnitt.replace(alt, "**" + neu + "**")}…“ |')
+                z = z[:m.start()] + neu + z[m.end():]
+    ziel = '/mnt/project-files/entwuerfe/silbersee/original-aenderungen.md'
+    os.makedirs(os.path.dirname(ziel), exist_ok=True)
+    open(ziel, 'w', encoding='utf-8').write(
+        '# Silbersee-Original: geänderte Stellen\n\nStand: 15.12.2026. Quelle: Union-Ausgabe 1894. Ersetzt ist nur das N-Wort '
+        f'(„Neger“, „Nigger“), {len(zeilen)} Stellen (Florian 15.12.2026). Sonst ist der Text wörtlich. Vorne im Hörbuch steht ein Hinweis darauf.\n\n'
+        '| Kapitel | Stelle (neu) |\n|---|---|\n' + '\n'.join(zeilen) + '\n')
+    print('Änderungsliste:', len(zeilen), 'Stellen →', ziel)
+
+
+def silbersee():
+    pfad = os.path.join(QUELLE, 'dr-karl-may-der-schatz-im-silbersee.md')
+    if not os.path.exists(pfad): return
+    kapitel, lv = silbersee_lesen(pfad), levels('silbersee')
+    # † Hinweis vorab (Florian 15.12.2026: „auch vorne in deinem Hinweis“), dann die Liste der geänderten Stellen
+    kapitel[0]['absaetze'].insert(0, 'Hinweis: Dieses Hörbuch folgt dem Text der Ausgabe von 1894. Ein Wort, das schwarze Menschen '
+                                     'herabsetzt, ist an achtzehn Stellen durch „Schwarzer“ oder „Schwarzen“ ersetzt. Sonst ist der Text unverändert.')
+    aenderungen_schreiben(pfad, kapitel)
+    anker = {}
+    for ki in range(len(kapitel)):
+        absaetze = [(ki, a, t) for a, t in enumerate(kapitel[ki]['absaetze'])]
+        reihe = sorted([l for l in lv if l['kapitel'] == ki + 1], key=lambda l: l['id'])
+        anker.update(anker_setzen(absaetze, reihe))
+    schreiben('silbersee', kapitel, anker, 'Karl May (Union 1894), N-Wort ersetzt, sonst')
+
+ziel = sys.argv[2:] or ['poe', 'schatzinsel', 'silbersee']
+if 'poe' in ziel: poe()
+if 'schatzinsel' in ziel: schatzinsel()
+if 'silbersee' in ziel: silbersee()
