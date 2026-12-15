@@ -22,6 +22,7 @@ body { display: flex; justify-content: center; }
 .rahmen { position: relative; width: 100%; max-width: calc(100vh * 9 / 16); height: 100vh; height: 100dvh; overflow: hidden; background: var(--meer); user-select: none; -webkit-user-select: none; }
 button { font: inherit; min-height: var(--ziel); min-width: var(--ziel); border: 2px solid var(--rand); border-radius: 6px; background: var(--flaeche); color: var(--schrift); padding: 6px 14px; cursor: pointer; }
 button:active { transform: translateY(1px); }
+button, .zelle, [role="button"] { touch-action: manipulation; } /* Zoomen mit zwei Fingern erlaubt, aber kein Doppeltipp-Zoom beim schnellen Tippen */
 button:disabled { opacity: .45; cursor: default; }
 button.haupt { background: var(--haupt-bg); color: var(--haupt-fg); font-weight: bold; }
 .bild { position: absolute; inset: 0; background-size: cover; background-position: center; }

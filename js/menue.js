@@ -247,7 +247,8 @@
   // ---------- App installieren (Startbildschirm / Desktop) ----------
   // Chrome/Edge/Samsung liefern ein Installations-Angebot (beforeinstallprompt, in index.html aufgefangen);
   // iPhone/iPad und Safari kennen das nicht, dort zeigen wir die Handgriffe.
-  const SPIEL_URL = 'https://olffarg-dotcom.github.io/Wunderstube/';
+  // Eigene Adresse aus dem Browser (folgt automatisch einer neuen Domain); nur beim Öffnen als Datei die bekannte Adresse
+  const SPIEL_URL = /^https?:$/.test(location.protocol) ? new URL('./', location.href).href : 'https://olffarg-dotcom.github.io/Wunderstube/';
   window.addEventListener('appinstalled', () => { window.__installAngebot = null; window.__installiertJetzt = true; Spiel.meldung('Wunderstube ist installiert', 3000); });
   function installBereich(neu) {
     const ua = navigator.userAgent || '';
