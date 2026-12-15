@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Hasenpanier oder List?",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss14_04_hasenpanier.svg",
+ "bild": "buecher/silbersee/bilder/ss14_04_hasenpanier.webp",
  "szene": "Droll zog Frank mit sich, über das Wasser und weit den Canon hinab. Unterwegs griff Frank nach einem langen, harten Gegenstand: Old Shatterhands Henrystutzen! Als sie keine Stimmen mehr hörten, blieb Frank stehen: »Warum biste denn eegentlich fortgerannt und hast mich schmählich verführt, mitzuloofen? Haste denn gar keene Ambition im Leibe?«",
  "sternzeit": null,
  "schritte": [
@@ -86,5 +86,5 @@
   "titel": "Hasenpanier",
   "text": "»Das Hasenpanier ergreifen« heißt: davonlaufen wie ein Hase, der seinen Schwanz (das »Panier«, die Fahne) zeigt. Frank verdreht es zu »angegriffen«."
  },
- "bildLoesung": "buecher/silbersee/bilder/ss14_04b_der-stutzen.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss14_04b_der-stutzen.webp"
 }

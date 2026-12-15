@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Uncle dichtet",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss05_03_uncle-dichtet.svg",
+ "bild": "buecher/silbersee/bilder/ss05_03_uncle-dichtet.webp",
  "szene": "»Könnt ihr schießen?«, fragte der Lord. »Holt die Geier von da oben herunter!« Humply-Bill traf den ersten Geier. Dann stellte sich Gunstick-Uncle in Positur, hob die Hand wie ein Schauspieler und sprach: »Wandelt der Aar in Gefilden der Lüfte – blickt er herab auf die Grüfte und Schlüfte – denket mit Sehnsucht des Aases voll Düfte – ich aber schieße ihn tot in die Hüfte!« Doch während er dichtete, flog der zweite Geier davon.",
  "sternzeit": null,
  "schritte": [
@@ -101,5 +101,5 @@
   "titel": "Frisco",
   "text": "Kurzname für San Francisco an der Pazifikküste. Dorthin will der Lord am Ende seiner Reise."
  },
- "bildLoesung": "buecher/silbersee/bilder/ss05_03b_das-notizbuch.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss05_03b_das-notizbuch.webp"
 }

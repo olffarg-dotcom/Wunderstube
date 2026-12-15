@@ -5,7 +5,7 @@
  "level": 7,
  "titel": "Zwei Kundschafter",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss09_07_zwei-kundschafter.svg",
+ "bild": "buecher/silbersee/bilder/ss09_07_zwei-kundschafter.webp",
  "szene": "Charoy empfing Faller im Büro. Old Firehand trat ein. »Kennt Ihr mich?« – »Nein.« – »So habt Ihr bei Butlers Farm die Augen nicht offen gehabt. Ich bin Old Firehand.« Er nahm Faller Messer und Revolver ab und band ihn an den Stuhl. Charoy sagte dem Schreiber oben nur: »Faller ist hier gewesen.« Old Firehand stellte sich ans Fenster, so dass man ihn von draußen nicht sah. Keine zwei Minuten später griff ein Arm hinter das Regenfass.",
  "sternzeit": null,
  "schritte": [
@@ -126,5 +126,5 @@
   "titel": "Inkognito",
   "text": "Unerkannt, unter fremdem Namen oder in fremder Kleidung. Old Firehand war in Sheridan inkognito im Leinenanzug; der falsche Haller war es unter dem Namen eines Toten."
  },
- "bildLoesung": "buecher/silbersee/bilder/ss09_07b_ich-erkenne-sie.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss09_07b_ich-erkenne-sie.webp"
 }

@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Winnetou kehrt zurück",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss13_01_winnetou-kehrt-zurueck.svg",
+ "bild": "buecher/silbersee/bilder/ss13_01_winnetou-kehrt-zurueck.webp",
  "szene": "Am Morgen folgte ein großer Reitertrupp dem Bach zum See der Utahs: Old Firehand, Tante Droll, Humply-Bill, der Gunstick-Uncle, der Lord, Butler mit Ellen in einer Sänfte, Jäger und Rafters. Auf der Lichtung hatten sie Spuren gefangener Weißer gefunden. Winnetou ritt als Kundschafter voraus. Jetzt kam er im Galopp zurück und winkte schon von weitem: anhalten! »Sie haben das Beil des Krieges ausgegraben.«",
  "sternzeit": null,
  "schritte": [
@@ -90,5 +90,5 @@
   "titel": "Kundschafter",
   "text": "Wer im Westen ein fremdes Lager erreichte, zeigte sich nicht, bevor er es heimlich beobachtet hatte – auch bei Freunden. So beschreibt es May als »Gebrauch des Westens«."
  },
- "bildLoesung": "buecher/silbersee/bilder/ss13_01b_das-baeumchen.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss13_01b_das-baeumchen.webp"
 }

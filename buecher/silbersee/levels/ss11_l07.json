@@ -5,7 +5,7 @@
  "level": 7,
  "titel": "Das Calumet",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss11_07_das-calumet.svg",
+ "bild": "buecher/silbersee/bilder/ss11_07_das-calumet.webp",
  "szene": "»Ihr reitet mit uns in unser Dorf, behaltet eure Waffen und Pferde und werdet nicht gefesselt«, sagte der große Wolf. »Wir tun, als ob wir im Frieden mit euch wären. Aber ihr gebt euer Wort, nicht zu fliehen, bis die Versammlung der Alten entschieden hat. Sonst belagern wir euch trotz deines Zaubergewehrs. Ich habe gesprochen. Howgh!« Old Shatterhand wusste: Ein Kampf mit zweihundert Kriegern war nicht zu gewinnen.",
  "sternzeit": null,
  "schritte": [
@@ -148,5 +148,5 @@
   "titel": "Calumet",
   "text": "Die heilige Pfeife vieler nordamerikanischer Völker. Wer sie bei einem Versprechen raucht, ruft Himmel, Erde und die vier Richtungen zu Zeugen an. Bei May ist ein so besiegeltes Wort unverbrüchlich. Sachinfo†."
  },
- "bildLoesung": "buecher/silbersee/bilder/ss11_07b_im-gaensemarsch.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss11_07b_im-gaensemarsch.webp"
 }

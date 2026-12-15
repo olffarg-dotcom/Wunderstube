@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Humply-Bill und Gunstick-Uncle",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss05_02_humply-und-uncle.svg",
+ "bild": "buecher/silbersee/bilder/ss05_02_humply-und-uncle.webp",
  "szene": "Zwei Männer kamen vom Hügel herab, ganz gleich in Leder gekleidet: ein langer, der steif wie ein Pfahl ging, und ein kleiner, buckeliger. Der Engländer bot ihnen eine Wette an, hundert Dollar, und zog Banknoten aus der Tasche. »Lasst diese Tasche niemand sehen!«, warnte der Kleine. »Es scheint nicht ganz richtig in Eurem Kopf.« Er griff nach dem Zügel. Da hatte der Engländer plötzlich zwei Revolver in den Händen. »Hand weg!« Sein Gesicht war mit einem Mal klug und entschlossen. »Nun will ich wissen, wen ich vor mir habe.«",
  "sternzeit": 50,
  "schritte": [
@@ -87,5 +87,5 @@
   "titel": "Gunstick",
   "text": "Englisch für Ladestock, den Stab, mit dem man früher Pulver und Kugel in den Gewehrlauf stieß. Uncle heißt Onkel."
  },
- "bildLoesung": "buecher/silbersee/bilder/ss05_02b_der-pass.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss05_02b_der-pass.webp"
 }

@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Ein Drink mit dem Cornel",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss01_02_ein-drink.svg",
+ "bild": "buecher/silbersee/bilder/ss01_02_ein-drink.webp",
  "szene": "Der Cornel schloss mit seinen Leuten eine Wette. Drei Fahrgäste sollten mit ihm trinken: der Bärtige, der Indianer und ein riesengroßer, fein gekleideter Herr. Wer einen »Drink« abschlug, so prahlte er, dem dürfe man hier mit dem Messer antworten. Mit einem vollen Glas ging er auf den Bärtigen zu. »Good day, Sir! Ich trinke nur mit wirklich noblen Leuten. Wer erweist mir die Ehre?«",
  "sternzeit": null,
  "schritte": [
@@ -103,5 +103,5 @@
   "titel": "Dutchman",
   "text": "Amerikanisches Spottwort für Deutsche, eigentlich »Holländer«. Großer antwortet mit »German«, dem richtigen englischen Wort für Deutscher. Sachinfo†."
  },
- "bildLoesung": "buecher/silbersee/bilder/ss01_02b_der-ruhige-vater.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss01_02b_der-ruhige-vater.webp"
 }

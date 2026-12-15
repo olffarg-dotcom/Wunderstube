@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Der alte Blenter",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss03_02_der-alte-blenter.svg",
+ "bild": "buecher/silbersee/bilder/ss03_02_der-alte-blenter.webp",
  "szene": "Am Feuer erzählten die Rafters von Tante Droll. Der alte, graubärtige Blenter verdankte ihm sein Leben; zusammen waren sie bei den Sioux gefangen gewesen. »Eine verteufelte Erfindung, dieser Marterpfahl!«, rief einer. »Ich hasse die Indianer doppelt.« Da wurde der alte Blenter ernst. »So weißt du nicht, was du tust und was du sagst.«",
  "sternzeit": null,
  "schritte": [
@@ -103,5 +103,5 @@
   "titel": "Winnetou",
   "text": "Ein Häuptling der Apachen, die berühmteste Figur Karl Mays. Im Silbersee tritt er nur in Erzählungen und später selbst auf."
  },
- "bildLoesung": "buecher/silbersee/bilder/ss03_02b_der-samariter.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss03_02b_der-samariter.webp"
 }

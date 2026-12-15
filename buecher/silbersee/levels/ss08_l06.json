@@ -5,7 +5,7 @@
  "level": 6,
  "titel": "Der Plan mit dem Brief",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss08_06_der-plan-mit-dem-brief.svg",
+ "bild": "buecher/silbersee/bilder/ss08_06_der-plan-mit-dem-brief.webp",
  "szene": "Die drei Tramps saßen an einem Ort, von dem sie die ganze Gegend überblicken konnten. Der Tramp, der mit der Feder umgehen konnte, war außer sich: »Dieser Brief hätte unseren Plan ungeheuer gefördert!« Auch der Cornel sah es nun ein. Gemeinsam schmiedeten sie einen neuen Plan.",
  "sternzeit": null,
  "schritte": [
@@ -41,5 +41,5 @@
   "titel": "Eisenbahn nach Westen",
   "text": "In den 1860er und 1870er Jahren wurden Bahnlinien quer durch Kansas gebaut. An ihrem jeweiligen Ende entstanden rasch Orte wie Sheridan, mit Lagern, Werkstätten und Lohnkassen für die Arbeiter. Sachinfo†."
  },
- "bildLoesung": "buecher/silbersee/bilder/ss08_06b_nach-norden.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss08_06b_nach-norden.webp"
 }

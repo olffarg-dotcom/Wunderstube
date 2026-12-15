@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Das Totem",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss16_03_das-totem.svg",
+ "bild": "buecher/silbersee/bilder/ss16_03_das-totem.webp",
  "szene": "An einem kleinen Wasser mit Gras rasteten die Reiter. Ellen pflückte die ersten Blumen seit Tagen und ging dabei immer weiter in den Hohlweg. An einer Biegung traten drei bewaffnete Indianer hervor. Einer hielt ihr den Mund zu, ein anderer drohte mit dem Messer: »Still, sonst tot!« Sie brachten sie zu einer Schar Krieger unter den Bäumen. Alle sahen sie drohend an.",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Totem",
   "text": "Bei May ein Lederstück mit Zeichen, das Freundschaft und Schutz zusagt. Eigentlich bezeichnet das Wort aus der Sprache der Ojibwe ein Schutz- und Ahnenzeichen einer Familie oder Gruppe. Sachinfo†."
  },
- "bildLoesung": "buecher/silbersee/bilder/ss16_03b_der-silbersee.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss16_03b_der-silbersee.webp"
 }

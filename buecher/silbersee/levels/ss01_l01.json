@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Der Dogfish",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss01_01_der-dogfish.svg",
+ "bild": "buecher/silbersee/bilder/ss01_01_der-dogfish.webp",
  "szene": "Es war ein sehr heißer Junitag. Der »Dogfish«, einer der größten Dampfer auf dem Arkansas, peitschte die Fluten mit seinen mächtigen Schaufelrädern. Auf dem Deck saßen wohl zwanzig Männer im Kreis und würfelten um Schnaps. Sie waren schmutzig gekleidet, aber sehr gut bewaffnet. Ihren Anführer nannten sie Cornel. Der Steuermann sah zu ihnen hinüber. »Ich halte sie für richtige Tramps, Kapitän.« – »Wollte es ihnen nicht raten, uns zu belästigen«, sagte der Kapitän. In Lewisburg legte der Dampfer an. Drei neue Fahrgäste kamen an Bord: ein großer Weißer mit dichtem schwarzem Vollbart und zwei Indianer, ein Vater und sein Sohn.",
  "sternzeit": 50,
  "schritte": [
@@ -87,5 +87,5 @@
   "titel": "Arkansas",
   "text": "Ein großer Fluss im Süden der Vereinigten Staaten, auf dem damals Raddampfer Fahrgäste und Fracht beförderten. Sachinfo†."
  },
- "bildLoesung": "buecher/silbersee/bilder/ss01_01b_drei-neue-fahrgaeste.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss01_01b_drei-neue-fahrgaeste.webp"
 }

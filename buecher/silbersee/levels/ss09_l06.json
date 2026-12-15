@@ -5,7 +5,7 @@
  "level": 6,
  "titel": "Der Zettel hinter dem Regenfass",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss09_06_der-zettel-hinter-dem-regenfass.svg",
+ "bild": "buecher/silbersee/bilder/ss09_06_der-zettel-hinter-dem-regenfass.webp",
  "szene": "Gegen elf Uhr am nächsten Morgen kam ein kleiner, buckeliger Reiter auf der Bahnstrecke daher. »Der Humply-Bill!«, sagte Old Firehand betroffen. »Es muss etwas Unerwartetes geschehen sein.« Bill lachte: »Keine Sorge, Sir. Winnetou hat die Tramps belauscht. Die Halunken haben vor Seligkeit so laut geschrien, dass man es meilenweit hörte. Faller hat ein schlechtes Pferd und kommt erst nach Mittag.«",
  "sternzeit": 30,
  "schritte": [
@@ -16,43 +16,43 @@
     {
      "id": "z1",
      "name": "Das Regenfass neben der Tür",
-     "x": 25,
+     "x": 81,
      "y": 60,
-     "r": 9
+     "r": 8
     },
     {
      "id": "z2",
      "name": "Der Stein dahinter",
-     "x": 18,
-     "y": 75,
-     "r": 6
+     "x": 91,
+     "y": 72,
+     "r": 5
     },
     {
      "id": "z3",
      "name": "Das gefaltete Papier darunter",
-     "x": 20,
-     "y": 80,
-     "r": 5
+     "x": 79,
+     "y": 75,
+     "r": 4
     }
    ],
    "stoerer": [
     {
      "name": "Die Haustür",
-     "x": 55,
-     "y": 50,
+     "x": 51,
+     "y": 45,
      "r": 10
     },
     {
      "name": "Das Fenster",
-     "x": 80,
-     "y": 35,
+     "x": 9,
+     "y": 33,
      "r": 8
     },
     {
      "name": "Die Bank",
-     "x": 70,
-     "y": 75,
-     "r": 8
+     "x": 28,
+     "y": 65,
+     "r": 7
     }
    ],
    "freiflaechen": [],
@@ -74,5 +74,5 @@
   "titel": "Toter Briefkasten",
   "text": "Ein Versteck, in dem zwei Verbündete Nachrichten tauschen, ohne sich zu treffen. Wer das Versteck kennt, kann mitlesen, so wie Old Firehand."
  },
- "bildLoesung": "buecher/silbersee/bilder/ss09_06b_bill-bringt-nachricht.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss09_06b_bill-bringt-nachricht.webp"
 }

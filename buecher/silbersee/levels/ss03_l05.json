@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Durch das Schilf",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss03_05_durch-das-schilf.svg",
+ "bild": "buecher/silbersee/bilder/ss03_05_durch-das-schilf.webp",
  "szene": "Der große Bär nahm Blenter bei der Hand und führte ihn sicher durch den finsteren Wald, als wäre es heller Tag. Unten rauschte der Fluss. Nach einer Viertelstunde sahen sie den Schein eines großen Feuers. »Die Tramps sind ebenso unvorsichtig wie die Rafters«, flüsterte der Häuptling. Zwischen ihnen und dem Feuer standen Büsche und ein dichter Schilfgürtel am Bach.",
  "sternzeit": null,
  "schritte": [
@@ -112,5 +112,5 @@
   "titel": "Eagle-tail",
   "text": "Im Buch ein Ort an der Eisenbahn, wo die Tramps die Kasse rauben wollen. Mehr erfährt man im Kapitel »Am Eagle-tail«."
  },
- "bildLoesung": "buecher/silbersee/bilder/ss03_05b_der-hut.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss03_05b_der-hut.webp"
 }

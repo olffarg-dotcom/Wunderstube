@@ -5,7 +5,7 @@
  "level": 6,
  "titel": "Der Grizzlybär und die Präriehasen",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss07_06_der-grizzlybaer-und-die-praeriehasen.svg",
+ "bild": "buecher/silbersee/bilder/ss07_06_der-grizzlybaer-und-die-praeriehasen.webp",
  "szene": "Bald kamen zwei Tramps mit weißen Tüchern. Old Firehand trat vor das Tor. »Sir, wir kommen als Abgesandte, um unsere Forderungen zu stellen.« – »Seit wann wagen es die Präriehasen, zum Grizzlybären zu gehen, um ihm Befehle zu erteilen?« Er wies sie ab; nur mit dem roten Cornel wolle er sprechen. Er setzte sich ohne Gewehr auf einen Stein, halbwegs zwischen Farm und Tramps. Der Cornel kam und verbeugte sich eckig.",
  "sternzeit": null,
  "schritte": [
@@ -118,5 +118,5 @@
   "titel": "Parlamentär",
   "text": "Ein Unterhändler, der mit einer weißen Fahne zum Gegner geht. Nach altem Brauch darf man ihm nichts tun. Old Firehand hielt sich daran, obwohl er die Tramps verachtete."
  },
- "bildLoesung": "buecher/silbersee/bilder/ss07_06b_eins-zwei.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss07_06b_eins-zwei.webp"
 }

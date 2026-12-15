@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Drei Reiter im Fernrohr",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss07_05_drei-reiter-im-fernrohr.svg",
+ "bild": "buecher/silbersee/bilder/ss07_05_drei-reiter-im-fernrohr.webp",
  "szene": "Zurück auf der Farm fragte Mrs. Butler: »So sind wir wohl gerettet?« – »Vielleicht«, sagte Old Firehand. Die Tramps kamen zu ihren Verwundeten zurück. Dann richtete er das Fernrohr nach Norden und machte ein bedenkliches Gesicht. Er schickte Mrs. Butler hinunter. Als der Lord mit seinem Riesenteleskop aufs Dach kam, sagte er: »Schaut nach Norden. Vielleicht seht Ihr dann, weshalb die Kerle angehalten haben.«",
  "sternzeit": null,
  "schritte": [
@@ -103,5 +103,5 @@
   "titel": "Geisel",
   "text": "Ein Gefangener, mit dem man etwas erzwingen will. Old Firehand wusste: Eine Geisel ist nur lebend etwas wert."
  },
- "bildLoesung": "buecher/silbersee/bilder/ss07_05b_umringt.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss07_05b_umringt.webp"
 }

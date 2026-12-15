@@ -47,3 +47,7 @@ T[8] = dict(schritte=[
   '† Winnetou hat mitgelesen.', art=St),
  wahl('Feuerherz will den Frieden mit dem Calumet beschwören. Aus wessen Pfeife wird geraucht?', 'Aus Feuerherz’ eigener Pfeife', ['Aus Old Shatterhands Pfeife', 'Gar nicht'],
   '† Der große Wolf hatte behauptet, Old Shatterhands Pfeife binde nur Old Shatterhand.')])
+# Tippflächen nach dem echten Bild
+tippflaechen(T[6], [('Das Feuer der Häuptlinge am Westufer', 53, 68, 5), ('Der große Wolf mit Adlerfedern im Schopf', 69, 61, 5), ('Die gefangenen Gefährten am Feuer', 40, 71, 5),
+   ('Die erbeuteten Waffen bei den Häuptlingen', 80, 88, 6), ('Der Platz im Wald mit kleinem Feuer und Wächtern', 24, 61, 5)],
+  [('Der See', 70, 50, 6), ('Ein Pferd', 45, 54, 4), ('Der Mond', 73, 38, 5)])

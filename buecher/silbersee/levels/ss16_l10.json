@@ -5,7 +5,7 @@
  "level": 10,
  "titel": "Der Schatz im Silbersee",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss16_10_der-schatz-im-silbersee.svg",
+ "bild": "buecher/silbersee/bilder/ss16_10_der-schatz-im-silbersee.webp",
  "szene": "Winnetou kroch hinaus und kam zurück: Die Utahs hatten sich geteilt. Die einen hielten mit allen Pferden dort, wo der Weg aus dem Felsenkessel mündet. Die anderen hatten am Beginn des Canons einen Steinhaufen weggeräumt und verschwanden in einem Loch. »So kennen sie den unterirdischen Gang«, rief der große Bär, »und mein Geheimnis ist verraten! Sie wollen nach der Insel, um uns in den Rücken zu kommen, und sie wollen meine Schätze haben.«",
  "sternzeit": null,
  "schritte": [
@@ -161,5 +161,5 @@
   "titel": "Der Schatz im Silbersee",
   "text": "Der Schatz bleibt für immer auf dem Grund der Insel. Reich werden die Freunde nicht durch ihn, sondern durch ehrliche Arbeit im Felsenkessel – und durch den Frieden, den Old Shatterhand immer wieder anbietet, auch wenn er gebrochen wird."
  },
- "bildLoesung": "buecher/silbersee/bilder/ss16_10b_friede-am-silbersee.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss16_10b_friede-am-silbersee.webp"
 }

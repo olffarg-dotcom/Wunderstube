@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Schwarz oder rot?",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss04_02_schwarz-oder-rot.svg",
+ "bild": "buecher/silbersee/bilder/ss04_02_schwarz-oder-rot.webp",
  "szene": "Der Cornel wurde ans Feuer gebracht. Kaum fiel das Licht auf sein Gesicht, schrie Fred laut auf und sprang zu ihm hin. »Er ist's, der Mörder! Ich erkenne ihn!« Droll zweifelte. »Du hast mir den Täter als schwarz und lockenhaarig beschrieben. Der hier hat kurzes, rotes Haar.« – »Er trägt eine Perücke«, sagte Blenter und riss an den Haaren. Aber das Haar hielt fest; es war sein eigenes. »Nun, du Lügner, wo ist die Perücke?«, höhnte der Cornel. Da holte Old Firehand den Lederbeutel des Cornel.",
  "sternzeit": null,
  "schritte": [
@@ -134,5 +134,5 @@
   "titel": "Zürgelbaum",
   "text": "Ein Baum aus der Familie der Hanfgewächse, in Nordamerika verbreitet. Dass man damit Haare rot färben kann, sagt das Buch; ob das stimmt, ist ungeprüft. Sachinfo†."
  },
- "bildLoesung": "buecher/silbersee/bilder/ss04_02b_zuergelholz.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss04_02b_zuergelholz.webp"
 }

@@ -45,3 +45,6 @@ T[7] = dict(schritte=[
   ('»Ich bin der Schreiber Haller!«', 'Der Brief gehörte dem erschossenen Haller.', ['»Ihr schreibt zu schlecht.«', '»Ihr seid zu jung.«'], 'Der Schreiber erbleicht.')],
   '† Old Firehand hat gelauscht, den Zettel gefunden – und kennt den echten Haller. Faller hat geschwiegen.', feste='Der Schreiber: leugnet'),
  wahl('Wer erkennt die beiden sicher wieder?', 'Hartley, der verwundet im Nebenzimmer liegt', ['Charoy', 'Bill'], '† Wer hat sie beim Überfall gesehen?')])
+# Tippflächen nach dem echten Bild
+tippflaechen(T[6], [('Das Regenfass neben der Tür', 81, 60, 8), ('Der Stein dahinter', 91, 72, 5), ('Das gefaltete Papier darunter', 79, 75, 4)],
+  [('Die Haustür', 51, 45, 10), ('Das Fenster', 9, 33, 8), ('Die Bank', 28, 65, 7)])

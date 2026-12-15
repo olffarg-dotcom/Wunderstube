@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Winnetous Falle",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss09_02_winnetous-falle.svg",
+ "bild": "buecher/silbersee/bilder/ss09_02_winnetous-falle.webp",
  "szene": "»Diese Kojoten kommen, um die Kasse zu berauben«, sagte Winnetou. »Ist die Kasse hier, so kommen sie hierher. Ist sie im Feuerwagen, so werden sie ihn besteigen und ins Verderben fahren, ohne den Leuten hier das Geringste getan zu haben.« – »Du meinst, wir sollen sie in den Zug locken?«, rief Old Firehand. »Den Plan kann nur ein Winnetou ersinnen!« Winnetou verstand nichts vom Feuerross; er gab den Gedanken, die anderen mussten ihn ausarbeiten.",
  "sternzeit": null,
  "schritte": [
@@ -41,5 +41,5 @@
   "titel": "Feuerross",
   "text": "So nannten viele Indianer die Lokomotive, weil sie Feuer und Rauch ausstößt und schneller läuft als jedes Pferd. Ob der Ausdruck wirklich so verbreitet war, ist umstritten. Sachinfo†."
  },
- "bildLoesung": "buecher/silbersee/bilder/ss09_02b_der-leinenanzug.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss09_02b_der-leinenanzug.webp"
 }

@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "No! Yes!",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss16_04_no-yes.svg",
+ "bild": "buecher/silbersee/bilder/ss16_04_no-yes.webp",
  "szene": "Der Häuptling der Timbabatschen blieb verdrossen bei seiner Hütte stehen und blickte über die Weißen hinweg. Droll ging zu ihm und klopfte ihm auf die Schulter: »Rede Englisch, alter Boy!« – »No!« – »Kennst du mich?« – »No!« – »Wir haben einander unten in Fort Defiance gesehen!« – »No!«",
  "sternzeit": null,
  "schritte": [
@@ -102,5 +102,5 @@
   "titel": "Fort Defiance",
   "text": "Ein Militärposten im Gebiet der Navajo, gegründet 1851, heute ein Ort in Arizona. May schreibt »Defience«. Sachinfo†."
  },
- "bildLoesung": "buecher/silbersee/bilder/ss16_04b_freunde.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss16_04b_freunde.webp"
 }

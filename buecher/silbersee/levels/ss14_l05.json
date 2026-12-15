@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Dem Mond nach",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss14_05_dem-mond-nach.svg",
+ "bild": "buecher/silbersee/bilder/ss14_05_dem-mond-nach.webp",
  "szene": "Das Wasser rechts, die Felswand links, gingen die beiden eine Stunde nach Süden. Dann machte der Canon eine Wendung nach Osten. Rechts mündete ein Seitental, und genau darüber stand der Mond. »Hier müsse mer überlege, wohin mer uns wende wolle«, sagte Droll.",
  "sternzeit": null,
  "schritte": [
@@ -140,5 +140,5 @@
   "titel": "Konsekration",
   "text": "Eigentlich »Weihe«. Frank meint »Konsequenz« oder »Sicherheit«. Seine verdrehten Fremdwörter sind sein Markenzeichen; Jemmy verbessert ihn sonst, aber Jemmy ist gefangen."
  },
- "bildLoesung": "buecher/silbersee/bilder/ss14_05b_das-rechteck.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss14_05b_das-rechteck.webp"
 }

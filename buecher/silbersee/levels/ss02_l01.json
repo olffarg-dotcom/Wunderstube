@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Die Tramps",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss02_01_die-tramps.svg",
+ "bild": "buecher/silbersee/bilder/ss02_01_die-tramps.webp",
  "szene": "Zu jener Zeit standen in Amerika Tausende von Fabriken still, und viele Arbeiter wanderten nach Westen. Die Ehrlichen unter ihnen halfen auf den Farmen bei der Ernte. Man nannte sie Harvesters, Erntearbeiter. Andere aber schlossen sich zu Banden zusammen und lebten vom Raub. Das waren die Tramps. Der Cornel und seine Leute hatten sich an Bord als Harvesters ausgegeben. Der Kapitän hielt sie für Tramps.",
  "sternzeit": 50,
  "schritte": [
@@ -77,5 +77,5 @@
   "titel": "Tramps",
   "text": "Englisch für Landstreicher. Nach der Wirtschaftskrise von 1873 zogen in den USA viele Arbeitslose umher; das Buch erzählt von den Banden unter ihnen. Sachinfo†."
  },
- "bildLoesung": "buecher/silbersee/bilder/ss02_01b_harvesters.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss02_01b_harvesters.webp"
 }

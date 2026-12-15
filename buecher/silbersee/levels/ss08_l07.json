@@ -5,7 +5,7 @@
  "level": 7,
  "titel": "Allein in die Prairie",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss08_07_allein-in-die-prairie.svg",
+ "bild": "buecher/silbersee/bilder/ss08_07_allein-in-die-prairie.webp",
  "szene": "An einem Wasser zwischen Büschen goss Hartley alle seine gefärbten Tropfen weg und füllte die Phiolen mit reinem Wasser für seinen Verband. Später sah er weit hinter ihnen drei Reiter. Reiter sehen weiter als Fußgänger; noch waren sie nicht entdeckt. Hartley sagte nichts. Am Rand eines langen Gehölzes blieb er stehen: »Ihr geht weiter, und ich kehre zur ersten Farm zurück. Die Frau dort ist die Schwester des Sheriffs von Kinsley; der wird nach Euch fragen.« Haller ging allein hinaus in die offene Prairie.",
  "sternzeit": null,
  "schritte": [
@@ -104,5 +104,5 @@
   "titel": "Spur verwischen",
   "text": "Wer verfolgt wird, tritt auf harten Boden, Laub oder Steine und glättet weiche Abdrücke. Ein erfahrener Fährtenleser findet trotzdem oft geknickte Zweige oder verschobene Halme."
  },
- "bildLoesung": "buecher/silbersee/bilder/ss08_07b_im-versteck.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss08_07b_im-versteck.webp"
 }

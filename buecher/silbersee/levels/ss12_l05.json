@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Rücken an Rücken",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss12_05_ruecken-an-ruecken.svg",
+ "bild": "buecher/silbersee/bilder/ss12_05_ruecken-an-ruecken.webp",
  "szene": "Jemmys Kopf reichte dem großen Fuß nicht einmal bis zur Schulter. Der Häuptling band die beiden Rücken an Rücken mit einem Lasso zusammen. Old Shatterhand hatte heimlich dafür gesorgt, dass der Knoten eine Schleife war, und flüsterte auf Deutsch: »Du brauchst den Riemen nicht zu zerschneiden, sondern bloß die Schleife aufzuziehen.« Vorher hatte Frank Jemmy einen Rat gegeben.",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Schleife",
   "text": "Ein Knoten, der sich mit einem Zug am losen Ende öffnet, wie bei einer Schuhschleife. Seemänner und Cowboys kennen viele solcher Knoten."
  },
- "bildLoesung": "buecher/silbersee/bilder/ss12_05b_wer-liegt-unten.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss12_05b_wer-liegt-unten.webp"
 }

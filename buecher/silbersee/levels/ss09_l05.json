@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Viermalhunderttausend Dollar",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss09_05_viermalhunderttausend-dollar.svg",
+ "bild": "buecher/silbersee/bilder/ss09_05_viermalhunderttausend-dollar.webp",
  "szene": "Nach einer Stunde kam Faller wieder. »Mit der hiesigen Kasse ist es nichts«, flüsterte der Schreiber. »Gestern war Zahltag, es sind keine dreihundert Dollar darin. Aber morgen Nacht kommt ein Zug mit über viermalhunderttausend Dollar hier durch!« – »Unsinn!« – »Ich habe den Brief und die Depeschen selbst gelesen. Dieser alberne Ingenieur vertraut mir wie sich selbst.« Old Firehand auf dem Dach hörte jedes Wort.",
  "sternzeit": null,
  "schritte": [
@@ -127,5 +127,5 @@
   "titel": "Depesche",
   "text": "Eine telegrafische Nachricht. Entlang der Bahnlinien liefen Telegrafendrähte, so konnte Charoy in Minuten mit Carlyle und Fort Wallace sprechen."
  },
- "bildLoesung": "buecher/silbersee/bilder/ss09_05b_der-geldzug.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss09_05b_der-geldzug.webp"
 }

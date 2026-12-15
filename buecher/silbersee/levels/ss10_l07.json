@@ -5,7 +5,7 @@
  "level": 7,
  "titel": "Was aus Engel wurde",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss10_07_was-aus-engel-wurde.svg",
+ "bild": "buecher/silbersee/bilder/ss10_07_was-aus-engel-wurde.webp",
  "szene": "Mitten in Watsons Bericht kam eine Gestalt vom Felsen her. »Da kommt er! Winnetou!«, schrie Watson und zog die Hände des Häuptlings an seine Brust. Winnetou lächelte. »Mein weißer Bruder Watson! Der gute Manitou muss dich sehr lieb haben.« Dann wollte Watson endlich wissen: »Was ist aus meinem Kameraden Engel geworden?« – »Ein toter Mann«, sagte Droll. »Aber nicht durch den Stich, sondern danach.«",
  "sternzeit": null,
  "schritte": [
@@ -42,5 +42,5 @@
   "titel": "Schwindsucht",
   "text": "Altes Wort für Tuberkulose, eine Lungenkrankheit, die Menschen »dahinschwinden« ließ. Die »galoppierende« Form verlief sehr schnell. Heute ist sie mit Medikamenten heilbar. Sachinfo†."
  },
- "bildLoesung": "buecher/silbersee/bilder/ss10_07b_winnetou-und-watson.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss10_07b_winnetou-und-watson.webp"
 }

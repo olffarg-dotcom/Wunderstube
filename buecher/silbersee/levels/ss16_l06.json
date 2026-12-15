@@ -5,7 +5,7 @@
  "level": 6,
  "titel": "Das Geheimnis des Damms",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss16_06_das-geheimnis-des-damms.svg",
+ "bild": "buecher/silbersee/bilder/ss16_06_das-geheimnis-des-damms.webp",
  "szene": "Am See sagte der große Bär stolz: »Ich fürchte mich vor tausend Utahs nicht. Ich brauche nur die Hand aufzuheben, so sind sie verloren. Ihr Bleichgesichter seid sehr kluge Männer, aber auf einen solchen Gedanken würde keiner von euch kommen.« Old Shatterhands Blick ging rund über den See und die Berge. »Sage es!«, forderte der Bär.",
  "sternzeit": null,
  "schritte": [
@@ -124,5 +124,5 @@
   "titel": "Ausschlussverfahren",
   "text": "Wer eine Möglichkeit nach der anderen prüft und ausschließt, bis nur eine übrig bleibt, denkt wie Old Shatterhand hier. Detektive in Büchern machen es ebenso."
  },
- "bildLoesung": "buecher/silbersee/bilder/ss16_06b_der-stumme-waechter.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss16_06b_der-stumme-waechter.webp"
 }

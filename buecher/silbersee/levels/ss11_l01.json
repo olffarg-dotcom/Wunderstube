@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Vier Reiter auf der Hochebene",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss11_01_vier-reiter.svg",
+ "bild": "buecher/silbersee/bilder/ss11_01_vier-reiter.webp",
  "szene": "Jenseits des Gunnison River, wo sich die Elk Mountains erheben, ritten vier Männer über eine Hochebene mit kurzem Gras, ohne Strauch und Baum. Selbst im fernen Westen, wo man an seltsame Gestalten gewöhnt ist, hätte man ihnen nachgeschaut. Sie waren seit dem frühen Morgen im Sattel.",
  "sternzeit": null,
  "schritte": [
@@ -158,5 +158,5 @@
   "titel": "Hobble-Frank",
   "text": "»To hobble« heißt auf Englisch »hinken«. Frank hinkt seit einer alten Verwundung auf einem Bein."
  },
- "bildLoesung": "buecher/silbersee/bilder/ss11_01b_davy-und-jemmy.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss11_01b_davy-und-jemmy.webp"
 }

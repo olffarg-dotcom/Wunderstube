@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Was die Spuren erzählen",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss06_02_was-die-spuren-erzaehlen.svg",
+ "bild": "buecher/silbersee/bilder/ss06_02_was-die-spuren-erzaehlen.webp",
  "szene": "Noch keine zehn Schritte waren Bill und der Häuptling gegangen, da packten zwei starke Hände den Häuptling am Hals, zwei andere Bill. Sie wurden lautlos hinter den Hügel geschleppt. »Herrje, er scheint hinten eenen Buckel zu habe«, flüsterte eine Stimme auf Deutsch. »Es wird doch nich etwa mein guter Freund Humply-Bill sein!« Hinter dem Hügel brannte ein kleines Feuer. Über zwanzig Männer lagen mit angelegten Gewehren bereit. Es waren Old Firehand, Droll und die Rafters. »Alle Wetter, das ist ja Menaka schecha!«, rief Old Firehand.",
  "sternzeit": null,
  "schritte": [
@@ -43,5 +43,5 @@
   "titel": "Aleppobeule",
   "text": "Bouton d'Alep, eine Hautkrankheit aus warmen Ländern, die Narben hinterlässt. Daher die seltsame Nase des Lords. Sachinfo†."
  },
- "bildLoesung": "buecher/silbersee/bilder/ss06_02b_bruderherz.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss06_02b_bruderherz.webp"
 }

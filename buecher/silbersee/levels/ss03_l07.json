@@ -5,7 +5,7 @@
  "level": 7,
  "titel": "Die vier Reiter",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss03_07_die-vier-reiter.svg",
+ "bild": "buecher/silbersee/bilder/ss03_07_die-vier-reiter.webp",
  "szene": "Kurz vor Abend waren vier Reiter der Fährte der Tramps gefolgt: Old Firehand, der schwarze Tom, Tante Droll und Fred. Im Wald war die Spur schwer zu lesen. Auf einer Grasstelle stieg Old Firehand ab und betrachtete die Halme genau. Dann wurde es finster.",
  "sternzeit": null,
  "schritte": [
@@ -149,5 +149,5 @@
   "titel": "Englische Meile",
   "text": "Etwa 1,6 Kilometer. In Amerika rechnete man in englischen Meilen."
  },
- "bildLoesung": "buecher/silbersee/bilder/ss03_07b_die-rafters-kommen.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss03_07b_die-rafters-kommen.webp"
 }

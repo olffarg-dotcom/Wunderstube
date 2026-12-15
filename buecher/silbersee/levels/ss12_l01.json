@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Gäste, nicht Gefangene",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss12_01_gaeste-nicht-gefangene.svg",
+ "bild": "buecher/silbersee/bilder/ss12_01_gaeste-nicht-gefangene.webp",
  "szene": "Spät abends erreichte der Zug das Lager der Utahs an einem kleinen See, in den ein glitzernder Bergbach stürzte. Es gab viel mehr Feuer als Zelte: Hier waren Krieger aus vielen Lagern versammelt. Knox und Hilton wurden gebunden. Dann begannen die Frauen, auch um die vier Jäger zu tanzen, wie um Gefangene. Bei den Utahs war das eine der größten Beleidigungen.",
  "sternzeit": null,
  "schritte": [
@@ -86,5 +86,5 @@
   "titel": "Ehre",
   "text": "In vielen Erzählungen über den Westen zählt die Ehre mehr als das Leben. Wer eine Beleidigung schweigend hinnimmt, verliert sein Ansehen. Old Shatterhand weiß das und handelt danach."
  },
- "bildLoesung": "buecher/silbersee/bilder/ss12_01b_das-zelt.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss12_01b_das-zelt.webp"
 }

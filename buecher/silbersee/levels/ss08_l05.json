@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Der doppelte Boden",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss08_05_der-doppelte-boden.svg",
+ "bild": "buecher/silbersee/bilder/ss08_05_der-doppelte-boden.webp",
  "szene": "Hinter ihnen erklang Hufschlag. Es waren die drei »Fallensteller«, die doch angeblich nach Westen in die Berge wollten. Der schwarzhaarige verlangte drei Fünftel von allem, was Hartley je verdient habe; die beiden anderen richteten die Gewehre auf ihn. Er durchsuchte alle Taschen und fand fast nichts. Dann sah er den Kasten an. »Diese samtene Apotheke ist so tief, dass die Fächer nicht bis auf den Boden reichen.«",
  "sternzeit": 30,
  "schritte": [
@@ -17,41 +17,41 @@
      "id": "z1",
      "name": "Der Fachboden",
      "x": 50,
-     "y": 55,
-     "r": 8
+     "y": 60,
+     "r": 6
     },
     {
      "id": "z2",
      "name": "Die Kastenseite – höher als die Fächer",
-     "x": 15,
-     "y": 60,
+     "x": 78,
+     "y": 70,
      "r": 7
     },
     {
      "id": "z3",
      "name": "Die Zwischenwände zum Herausheben",
-     "x": 50,
+     "x": 56,
      "y": 40,
-     "r": 8
+     "r": 7
     }
    ],
    "stoerer": [
     {
      "name": "Die Fläschchen",
-     "x": 35,
-     "y": 45,
-     "r": 6
+     "x": 30,
+     "y": 50,
+     "r": 4
     },
     {
      "name": "Der Deckel",
-     "x": 50,
-     "y": 15,
-     "r": 9
+     "x": 35,
+     "y": 22,
+     "r": 8
     },
     {
      "name": "Der Riemen",
-     "x": 85,
-     "y": 25,
+     "x": 12,
+     "y": 75,
      "r": 6
     }
    ],
@@ -74,5 +74,5 @@
   "titel": "Doppelter Boden",
   "text": "Ein verborgener Raum unter einem scheinbaren Boden. Verrät sich oft dadurch, dass ein Behälter innen flacher ist als außen."
  },
- "bildLoesung": "buecher/silbersee/bilder/ss08_05b_die-umschlaege.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss08_05b_die-umschlaege.webp"
 }

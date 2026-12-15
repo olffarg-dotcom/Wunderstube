@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Das Savannengericht",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss04_01_das-savannengericht.svg",
+ "bild": "buecher/silbersee/bilder/ss04_01_das-savannengericht.webp",
  "szene": "Als die Rafters unten ankamen, saßen Old Firehand, Tom, Droll, Fred und der alte Blenter ruhig am Feuer. Drei Männer und ein Junge hatten zwanzig Tramps besiegt. Der Cornel lag gefesselt bei den Gefangenen; Old Firehands Kolbenhieb hatte ihn nur betäubt. Da zog der große Bär sein Messer. »Er hat mich geschlagen. Nun nehme ich sein Blut.« – »Halt!«, rief Blenter und fiel ihm in den Arm. »Dieser Mann gehört nicht dir, sondern mir.«",
  "sternzeit": null,
  "schritte": [
@@ -127,5 +127,5 @@
   "titel": "Gesetz der Prairie",
   "text": "So nennt das Buch die ungeschriebenen Regeln im Westen, wo es oft weit und breit keinen Richter gab. Die Westmänner hielten dann selbst Gericht. Sachinfo†."
  },
- "bildLoesung": "buecher/silbersee/bilder/ss04_01b_abschied-der-baeren.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss04_01b_abschied-der-baeren.webp"
 }

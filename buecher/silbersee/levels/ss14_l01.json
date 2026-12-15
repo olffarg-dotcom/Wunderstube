@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Der Wald des Wassers",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss14_01_wald-des-wassers.svg",
+ "bild": "buecher/silbersee/bilder/ss14_01_wald-des-wassers.webp",
  "szene": "Oben im Wald hielt der große Wolf an. »Aber wir haben die Pfeife des Friedens mit ihnen geraucht!«, wandte einer seiner Krieger ein. – »Wem gehörte diese Pfeife?« – »Old Shatterhand.« – »Nun, so gilt der Schwur für ihn, aber nicht für uns.« Mit dieser Ausrede ritt er nordwärts, durch eine Querschlucht und über eine mondhelle Felsenebene. Da senkte sich das Land, und mitten im nackten Stein tauchten Baumwipfel auf, unter denen viele Feuer brannten: der P'a-mow, der Wald des Wassers.",
  "sternzeit": null,
  "schritte": [
@@ -90,5 +90,5 @@
   "titel": "Adlerfeder",
   "text": "Bei vielen Völkern der Prärie war die Adlerfeder ein Zeichen für Tapferkeit und Würde. Der große Wolf trägt sie nicht mehr, seit Old Shatterhand ihn besiegt hat. Nanap neavs Bild vom Baum, der seine Blätter zu früh verliert, ist ein harter Vorwurf."
  },
- "bildLoesung": "buecher/silbersee/bilder/ss14_01b_der-alte-haeuptling.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss14_01b_der-alte-haeuptling.webp"
 }

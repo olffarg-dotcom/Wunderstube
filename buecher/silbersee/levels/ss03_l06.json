@@ -5,7 +5,7 @@
  "level": 6,
  "titel": "Mein Name ist Adams",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss03_06_adams.svg",
+ "bild": "buecher/silbersee/bilder/ss03_06_adams.webp",
  "szene": "Als Blenter den Cornel sah und seine Stimme hörte, wurde er ganz aufgeregt. Seine Augen glühten. Er schob sich immer weiter vor, bis sein Kopf aus dem Schilf ragte. »Nicht sehen lassen!«, raunte der große Bär und zog ihn zurück. Zu spät. Der Cornel hatte ihn gesehen. Er tat, als wolle er nach den Pferden sehen, und warf sich dann mit zwei Männern auf Blenter. Der große Bär konnte gegen so viele nichts tun. Er kroch weit zur Seite, um Hilfe zu holen. Der Cornel beugte sich über den Gefangenen. »Kerl, dich müsste ich kennen! Wer bist du?«",
  "sternzeit": null,
  "schritte": [
@@ -103,5 +103,5 @@
   "titel": "Missourier",
   "text": "Blenter wird »der alte Missourier« genannt, weil er aus Missouri herübergekommen ist."
  },
- "bildLoesung": "buecher/silbersee/bilder/ss03_06b_der-ruf.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss03_06b_der-ruf.webp"
 }

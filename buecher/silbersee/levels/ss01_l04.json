@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Old Firehand",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss01_04_old-firehand.svg",
+ "bild": "buecher/silbersee/bilder/ss01_04_old-firehand.webp",
  "szene": "Der Cornel wollte seine Wette noch gewinnen. Mit vollem Glas stellte er sich breitbeinig vor den riesigen Herrn. Der war noch größer als Großer, braun gebrannt, mit blauen Augen und glatt rasiertem Gesicht, vielleicht vierzig Jahre alt. Waffen sah man an ihm nicht. Er warf dem Cornel nur einen erstaunten Blick zu und wandte sich ab. »Seid Ihr taub?«, rief der Cornel. »Nehmt Euch ein Beispiel an dem Indianer!« Da schlug der Riese zu. Es kam zu einem kurzen Kampf, und am Ende war die rechte Hand des Cornel verletzt. Seine Leute zogen die Messer. Der Riese rief: »So kommt heran, wenn ihr es wagt, mit Old Firehand anzubinden!« Bei diesem Namen wichen alle zurück.",
  "sternzeit": null,
  "schritte": [
@@ -87,5 +87,5 @@
   "titel": "Westmann",
   "text": "So nannte man Jäger, Fallensteller und Kundschafter, die lange in der Wildnis des amerikanischen Westens lebten. Viele trugen dort einen Beinamen, den »Kriegsnamen«."
  },
- "bildLoesung": "buecher/silbersee/bilder/ss01_04b_der-handschlag.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss01_04b_der-handschlag.webp"
 }

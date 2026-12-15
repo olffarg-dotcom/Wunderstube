@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Stehen bleiben, Droll!",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss04_04_stehen-bleiben.svg",
+ "bild": "buecher/silbersee/bilder/ss04_04_stehen-bleiben.webp",
  "szene": "Nach einer Weile kam Droll langsam zurück. Er hatte im Dunkeln mit dem Gesicht ein paar Bäume getroffen und vom Cornel nichts mehr gehört. Old Firehand wollte ihn vor den Rafters nicht bloßstellen und fragte ihn auf Deutsch: »Haben Sie denn nicht gehört, was ich Ihnen zurief?« – »Hab' ich wohl gehört. Aber ich hab' den Kerl fange wolle!«",
  "sternzeit": null,
  "schritte": [
@@ -87,5 +87,5 @@
   "titel": "Beschleichen",
   "text": "Westmännerwort für das lautlose Heranschleichen an einen Menschen oder ein Tier. Im Beschleichen, sagt Old Firehand, leiste Droll etwas Ordentliches."
  },
- "bildLoesung": "buecher/silbersee/bilder/ss04_04b_die-huette-brennt.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss04_04b_die-huette-brennt.webp"
 }

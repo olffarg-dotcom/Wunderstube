@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Am Black-bear-Fluss",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss03_01_das-rafterlager.svg",
+ "bild": "buecher/silbersee/bilder/ss03_01_das-rafterlager.webp",
  "szene": "Am hohen Ufer des Black-bear-Flusses brannte ein großes Feuer. Es beleuchtete ein seltsames Blockhaus: Von vier Bäumen hatte man die Wipfel abgesägt und auf die Stümpfe ein Dach aus gespaltenen Brettern gelegt. Um das Feuer saßen etwa zwanzig wilde Gestalten mit wettergegerbten Gesichtern. Über der Flamme hing ein Kessel voll Fleisch, daneben standen zwei ausgehöhlte Riesenkürbisse mit Met. An der Hauswand lehnten Äxte, Beile und große Sägen. Das waren die Rafters, zu denen der schwarze Tom gehörte.",
  "sternzeit": 50,
  "schritte": [
@@ -87,5 +87,5 @@
   "titel": "Met",
   "text": "Gegorenes Honigwasser, eines der ältesten Getränke der Welt. Die Rafters tranken es aus ausgehöhlten Kürbissen. Sachinfo†."
  },
- "bildLoesung": "buecher/silbersee/bilder/ss03_01b_das-floss.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss03_01b_das-floss.webp"
 }

@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Silber, Gold und Wasser",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss16_02_silber-gold-wasser.svg",
+ "bild": "buecher/silbersee/bilder/ss16_02_silber-gold-wasser.webp",
  "szene": "Old Firehand zog lockere Steine aus der Felswand. Dahinter lag ein Riss. Er holte ein weißes, drahtähnliches Gebilde heraus. »Himmel! Das ist ja reines gediegenes Silber!«, rief Butler. Dann ein faustgroßes Erzstück, dann haselnussgroße Körner: »Nuggets, Gold!« Frank flüsterte: »Vetter, mir schuckert das Herz.« Er träumte von einer Villa an der Elbe, Droll von einem Bauerngut mit zwanzig Pferden und achtzig Kühen.",
  "sternzeit": null,
  "schritte": [
@@ -103,5 +103,5 @@
   "titel": "Gediegen",
   "text": "Ein Metall heißt gediegen, wenn es rein in der Natur vorkommt und nicht erst aus Erz geschmolzen werden muss. Butler erkennt außerdem Silberhornerz (Chlorsilber); Old Firehands Probe enthielt fünfundsiebzig Prozent Silber."
  },
- "bildLoesung": "buecher/silbersee/bilder/ss16_02b_nuggets.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss16_02b_nuggets.webp"
 }

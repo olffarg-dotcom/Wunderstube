@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Rast hinter der Felsenenge",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss15_03_rast.svg",
+ "bild": "buecher/silbersee/bilder/ss15_03_rast.webp",
  "szene": "Am Bach ging es aufwärts, bis das Tal sich hinter einer engen Felsenpforte zu einer saftigen Wiese weitete. »Das ist ein vortrefflicher Platz zum Ruhen und Essen«, sagte Winnetou. Old Firehand: »Dann aber ereilen uns die Utahs!« – »Was schadet das? Sie sollen sehen, dass wir wissen, was sie beabsichtigen.«",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Gabelantilope",
   "text": "Ein schnelles Huftier der nordamerikanischen Prärie mit gegabelten Hörnern. Unterwegs erlegt der Zug zwei davon – Proviant für den ganzen Tag. Sachinfo†."
  },
- "bildLoesung": "buecher/silbersee/bilder/ss15_03b_nur-auf-die-pferde.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss15_03b_nur-auf-die-pferde.webp"
 }

@@ -5,7 +5,7 @@
  "level": 6,
  "titel": "Im Felsengemach",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss13_06_im-felsengemach.svg",
+ "bild": "buecher/silbersee/bilder/ss13_06_im-felsengemach.webp",
  "szene": "Es war wie ein Ritt durch die Unterwelt: kalte, schwere Luft, Dämmerung, Felswände, die oben zusammenzustoßen schienen. Eine halbe Stunde verging. Da krachte es, als würden zehn Kanonen zugleich abgeschossen. »Stürzen die Felsen ein?«, fragte Butler. – »Ein Flintenschuss«, sagte Old Firehand. »Der Augenblick ist da.«",
  "sternzeit": null,
  "schritte": [
@@ -123,5 +123,5 @@
   "titel": "Widerhall",
   "text": "In einer engen Felsschlucht wird jeder Laut von den Wänden vielfach zurückgeworfen. Darum klang ein einzelner Schuss wie zehn Kanonen, und darum durfte unterwegs niemand sprechen."
  },
- "bildLoesung": "buecher/silbersee/bilder/ss13_06b_wirf-das-gewehr-weg.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss13_06b_wirf-das-gewehr-weg.webp"
 }

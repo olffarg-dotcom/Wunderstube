@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Auf dem Blechdach",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss09_04_auf-dem-blechdach.svg",
+ "bild": "buecher/silbersee/bilder/ss09_04_auf-dem-blechdach.webp",
  "szene": "Gegen zehn Uhr abends ging der falsche Haller in seine Kammer. Old Firehand stieg durch eine viereckige Klappe auf das flache Dach. Das Dach bestand aus dünnen Brettern mit Zinkblech darüber: So wie er die Schritte unten hörte, konnte auch er gehört werden. Er musste bis zur Dachkante über dem Fenster kriechen, ohne einen Laut.",
  "sternzeit": null,
  "schritte": [
@@ -88,5 +88,5 @@
   "titel": "Zinkblech",
   "text": "Dünnes Metall, das man auf Bretter nagelte, damit das Dach dicht war. Es war billig und schnell verlegt, aber es dröhnte bei jedem Schritt."
  },
- "bildLoesung": "buecher/silbersee/bilder/ss09_04b_selber-esel.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss09_04b_selber-esel.webp"
 }

@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Drei hungrige Arbeiter",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss07_02_drei-hungrige-arbeiter.svg",
+ "bild": "buecher/silbersee/bilder/ss07_02_drei-hungrige-arbeiter.webp",
  "szene": "Am Nachmittag zeigten sich drei Männer zu Fuß vor der Farm. »Man schickt Kundschafter voraus«, sagte Old Firehand. Alle Verteidiger versteckten sich hinter dem Haus. Die Glocke am Tor wurde gezogen. »Wir wollen um Arbeit fragen. Und wenn keine da ist, wenigstens um einen Imbiss. Wir kommen von weit her und haben Hunger.« Im ganzen Westen weist kein Farmer einen Hungrigen ab. Also ließ Old Firehand sie ein. Die drei wollten nicht beim Haus essen, sondern unbedingt am Tor.",
  "sternzeit": null,
  "schritte": [
@@ -87,5 +87,5 @@
   "titel": "Gastfreundschaft im Westen",
   "text": "Wo es keine Gasthäuser gab, bekam jeder Hungrige auf einer Farm zu essen. Einen Bedürftigen abzuweisen, galt als Schande für das Haus. Darauf bauten die Tramps."
  },
- "bildLoesung": "buecher/silbersee/bilder/ss07_02b_ertappt.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss07_02b_ertappt.webp"
 }

@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Die Tante als General",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss10_05_die-tante-als-general.svg",
+ "bild": "buecher/silbersee/bilder/ss10_05_die-tante-als-general.webp",
  "szene": "An der Brücke über den Eagle-tail hielt der Bauzug. Eine dicke Gestalt in einem seltsamen Gewand trat in den Lichtschein der Feuerung. »Ich bin die Tante Droll.« – »Eine Tante! Was haben wir mit alten Tanten zu tun?« – »Erschreckt nicht so heftig. Es sind lauter Onkel hier, ich bin die einzige Tante.« Droll stieg auf die Lokomotive und wollte Anweisungen geben. Der Maschinist traute ihm nicht. »Könnt Ihr Euch ausweisen? Vielleicht seid Ihr ein Tramp!«",
  "sternzeit": null,
  "schritte": [
@@ -55,5 +55,5 @@
   "titel": "Behelfsbrücke",
   "text": "Eine vorläufige Brücke, oft aus Holz, über die der Bahnbau schnell weiterkam. Später wurde sie durch eine feste ersetzt."
  },
- "bildLoesung": "buecher/silbersee/bilder/ss10_05b_holz-vor-dem-tunnel.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss10_05b_holz-vor-dem-tunnel.webp"
 }

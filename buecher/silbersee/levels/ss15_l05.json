@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Gelbe Sonne und vier Büffel",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss15_05_gelbe-sonne.svg",
+ "bild": "buecher/silbersee/bilder/ss15_05_gelbe-sonne.webp",
  "szene": "Nach zwei Stunden schlichen Winnetou, Old Shatterhand und Old Firehand an der Felswand entlang zum Lager. Abseits brannte eine hohe Flamme, daran saßen fünf Häuptlinge mit Adlerfedern. Einer stand auf, der Oberkörper grellgelb bemalt. »T'ab-wahgare«, flüsterte Winnetou. »Er ist der Häuptling der Capote-Utahs und besitzt die Stärke eines Bären.«",
  "sternzeit": null,
  "schritte": [
@@ -123,5 +123,5 @@
   "titel": "Kriegsbemalung",
   "text": "Viele Völker bemalten sich vor dem Kampf mit kräftigen Farben. Die Muster und Farben hatten Bedeutungen und konnten Stamm und Rang zeigen. Sachinfo†."
  },
- "bildLoesung": "buecher/silbersee/bilder/ss15_05b_vier-bueffel.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss15_05b_vier-bueffel.webp"
 }

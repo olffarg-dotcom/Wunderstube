@@ -5,7 +5,7 @@
  "level": 6,
  "titel": "Pam-pam-pampel",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss10_06_pam-pam-pampel.svg",
+ "bild": "buecher/silbersee/bilder/ss10_06_pam-pam-pampel.webp",
  "szene": "Watson hatte von Old Firehand eine Nachricht: Wer mehr über Engel wissen wolle, solle einen Deutschen namens Mr. Pampel fragen. »Pam-pam-pam-pampel?«, rief Bill und brach in Gelächter aus. Das Wort lief von Feuer zu Feuer, und alle lachten. Nur einer nicht. Droll kaute ernst an einem riesigen Stück Büffellende. »Trügest du diesen Namen«, sagte Bill, »du gingest nicht unter die Leute.« – »Aber ich bin ja unter sie gegangen.«",
  "sternzeit": null,
  "schritte": [
@@ -118,5 +118,5 @@
   "titel": "Privatdetektiv",
   "text": "Ein Ermittler, der nicht im Staatsdienst steht, sondern für Auftraggeber arbeitet. Im Westen der USA gab es damals solche Büros, das bekannteste war Pinkerton. Sachinfo†."
  },
- "bildLoesung": "buecher/silbersee/bilder/ss10_06b_fred-am-feuer.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss10_06b_fred-am-feuer.webp"
 }

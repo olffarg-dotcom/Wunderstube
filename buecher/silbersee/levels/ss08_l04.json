@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Fünf Patienten und ein Fallensteller",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss08_04_fuenf-patienten.svg",
+ "bild": "buecher/silbersee/bilder/ss08_04_fuenf-patienten.webp",
  "szene": "Vor dem hölzernen Farmhaus waren drei Pferde angebunden. In der Stube tranken drei Fremde selbstgebrautes Bier. Einer erkannte Hartley sofort: »Das ist der Musikant mit der Harmonika! Dem habe ich einmal nachts die Taschen geleert. Wie gut, dass ich meine roten Haare gestern schwarz gefärbt habe! Nennt mich ja nicht Brinkley und nicht Cornel!« Hartley erkannte ihn nicht. Der Fremde gab sich als Fallensteller aus, der in die Berge wolle. Nach dem Essen fragte der Farmer: »Ich habe eine kranke Kuh im Stall.«",
  "sternzeit": null,
  "schritte": [
@@ -99,5 +99,5 @@
   "titel": "Reel",
   "text": "Ein schneller Tanz aus Schottland und Irland, beliebt bei den Siedlern. Mit dem Wort zeigte der Fremde Hartley, dass er ihn als Musikanten kannte."
  },
- "bildLoesung": "buecher/silbersee/bilder/ss08_04b_das-gewissen.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss08_04b_das-gewissen.webp"
 }

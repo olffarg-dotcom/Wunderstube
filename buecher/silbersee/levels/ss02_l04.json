@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Der Lauscher",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss02_04_der-lauscher.svg",
+ "bild": "buecher/silbersee/bilder/ss02_04_der-lauscher.webp",
  "szene": "Am Nachmittag winkte der Cornel den Heizer des Dampfers zu sich. Der Kapitän zahlte ihm keinen Vorschuss, und er war schlecht gelaunt. Der Cornel schenkte ihm Brandy ein und versprach ihm drei Dollar. Dafür sollte er im Salon zuhören, was Old Firehand, Tom und Droll miteinander sprachen. Der Heizer bot an, dort die Fenster zu putzen. Über eine Stunde blieb er im Salon. Dann kam er zurück und berichtete. Er sah die vier Augen nicht, die ihn und die Tramps genau beobachteten: die Augen der beiden Bären.",
  "sternzeit": null,
  "schritte": [
@@ -127,5 +127,5 @@
   "titel": "Bowiemesser",
   "text": "Ein großes Jagdmesser, wie es im amerikanischen Westen fast jeder trug. Sachinfo†."
  },
- "bildLoesung": "buecher/silbersee/bilder/ss02_04b_das-messer.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss02_04b_das-messer.webp"
 }

@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Bellamadonna",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss11_02_bellamadonna.svg",
+ "bild": "buecher/silbersee/bilder/ss11_02_bellamadonna.webp",
  "szene": "Old Shatterhand ging zu einer Kolonie von Präriehunden und kam mit zwei Tieren zurück. »Solches Zeug verzehr' ich nich!«, rief Frank. »Hast du es denn schon einmal gekostet?« – »Nee!« – »Aber junge Ziege hast du gegessen? Und Kaninchen?« – »Een junges Zikkel! Mit Knobloch und Majoran, eene Delikatesse!« Am Feuer im Wald kostete Frank dann doch, verzagt. »Wirklich gar nich übel, off Ehre! Wie Karnickel.« Dabei verdrehte er, wie immer, die schönsten Fremdwörter, und Jemmy verbesserte ihn.",
  "sternzeit": null,
  "schritte": [
@@ -80,5 +80,5 @@
   "titel": "Präriehund",
   "text": "Ein Erdhörnchen der amerikanischen Prärie, das in großen unterirdischen Kolonien lebt. Seinen Namen hat es vom bellenden Warnruf, mit einem Hund ist es nicht verwandt."
  },
- "bildLoesung": "buecher/silbersee/bilder/ss11_02b_praeriehunde.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss11_02b_praeriehunde.webp"
 }

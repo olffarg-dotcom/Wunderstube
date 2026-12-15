@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Zwischen vier Hügeln",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss05_05_zwischen-vier-huegeln.svg",
+ "bild": "buecher/silbersee/bilder/ss05_05_zwischen-vier-huegeln.webp",
  "szene": "»Ich schlage vor, uns so aufzustellen, dass die Verfolger von allen Seiten eingeschlossen sind«, sagte der Lord. Humply-Bill staunte. »Ihr sprecht wie ein alter, erfahrener Jäger. Seid Ihr wirklich zum ersten Mal in der Prairie?« Der Lord nickte. Er war an Orten gewesen, wo man nicht weniger vorsichtig sein musste.",
  "sternzeit": null,
  "schritte": [
@@ -112,5 +112,5 @@
   "titel": "Biberfelle",
   "text": "Im Westen waren Biberfelle so wertvoll, dass man mit ihnen wie mit Geld bezahlte. Ein Angebot von zweihundert Fellen war ein Vermögen."
  },
- "bildLoesung": "buecher/silbersee/bilder/ss05_05b_der-tausch.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss05_05b_der-tausch.webp"
 }

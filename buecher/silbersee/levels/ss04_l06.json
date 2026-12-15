@@ -5,7 +5,7 @@
  "level": 6,
  "titel": "Der Silbersee",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss04_06_der-vorschlag.svg",
+ "bild": "buecher/silbersee/bilder/ss04_06_der-vorschlag.webp",
  "szene": "Beim Schein der Glut setzten sich alle um Old Firehand. »Gebt mir euer Ehrenwort, dass ihr nicht verratet, was ich euch sage.« Dann fragte er: »Kennt jemand von euch das große Felsenwasser droben im Gebirge, das man den Silbersee nennt?« Nur einer war schon oben gewesen: Tante Droll. Dann holte Old Firehand einen jungen Gefangenen ans Feuer. Er hieß Nolley, war kaum über zwanzig und nur seinem Bruder zuliebe zu den Tramps gegangen. Sein Bruder war im Kampf gestorben. Nolley wollte ein braver Westmann werden. Und er wusste, was der Cornel vorhatte.",
  "sternzeit": null,
  "schritte": [
@@ -184,5 +184,5 @@
   "titel": "Silbersee",
   "text": "Ein großer See hoch im Felsengebirge. Den See hat Karl May erfunden; es gibt ihn auf keiner Karte. Sachinfo†."
  },
- "bildLoesung": "buecher/silbersee/bilder/ss04_06b_freds-ruf.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss04_06b_freds-ruf.webp"
 }

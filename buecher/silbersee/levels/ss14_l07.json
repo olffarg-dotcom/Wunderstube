@@ -5,7 +5,7 @@
  "level": 7,
  "titel": "Zu den Gefangenen",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss14_07_zu-den-gefangenen.svg",
+ "bild": "buecher/silbersee/bilder/ss14_07_zu-den-gefangenen.webp",
  "szene": "Klagende Gesänge tönten durch den Wald: die Totenklage um den alten Häuptling. »Das is uns von Wichtigkeet«, flüsterte Frank, »denn bei diesem Jammern wird es den Kerls schwer sein, uns zu hören.« Droll kroch voran, Frank mit zwei Gewehren hinterher, bis hinter die Wachen. Das Feuer der Gefangenen brannte nur noch niedrig.",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Geisel",
   "text": "Ein Mensch, den man festhält, damit die andere Seite ein Versprechen einhält. Wird es gehalten, kommt die Geisel frei."
  },
- "bildLoesung": "buecher/silbersee/bilder/ss14_07b_die-schilder.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss14_07b_die-schilder.webp"
 }

@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Salbei gegen die Witterung",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss14_02_salbei.svg",
+ "bild": "buecher/silbersee/bilder/ss14_02_salbei.webp",
  "szene": "Dreihundert Krieger ritten zurück in den Hauptcanon, drei englische Meilen oberhalb des Lagers der Weißen. Fünfzig blieben bei den Pferden. Der große Wolf sorgte sich laut: Die Pferde der Weißen würden die Anschleichenden wittern und mit Schnauben verraten. Was ist dagegen zu tun?",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Salbei",
   "text": "Im Westen Nordamerikas wachsen riesige Flächen mit Beifuß-Sträuchern, englisch »sagebrush«, die May Salbei nennt. Sie duften stark und herb. Sachinfo†."
  },
- "bildLoesung": "buecher/silbersee/bilder/ss14_02b_lautlos.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss14_02b_lautlos.webp"
 }

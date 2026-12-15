@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Haben wir uns nicht schon gesehen?",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss02_03_haben-wir-uns-gesehen.svg",
+ "bild": "buecher/silbersee/bilder/ss02_03_haben-wir-uns-gesehen.webp",
  "szene": "Droll wollte wissen, mit wem er reiste. Er schlenderte nach vorn und blieb vor dem Cornel stehen. »Verzeihung, Sir, haben wir uns nicht schon einmal gesehen?« – »Nicht dass ich wüsste.« Droll fragte freundlich weiter, und der Cornel antwortete immer knapper.",
  "sternzeit": null,
  "schritte": [
@@ -99,5 +99,5 @@
   "titel": "Fort Sully",
   "text": "Ein Militärposten am oberen Missouri. Solche Forts waren im Westen Treffpunkte für Soldaten, Händler und Jäger. Sachinfo†."
  },
- "bildLoesung": "buecher/silbersee/bilder/ss02_03b_auf-die-kiste.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss02_03b_auf-die-kiste.webp"
 }

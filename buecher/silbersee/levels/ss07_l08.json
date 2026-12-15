@@ -5,7 +5,7 @@
  "level": 8,
  "titel": "Durch den Kanal",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss07_08_durch-den-kanal.svg",
+ "bild": "buecher/silbersee/bilder/ss07_08_durch-den-kanal.webp",
  "szene": "»Ins Wasser mit ihnen!«, kicherte Droll. »Hihihihi, das ist der schönste Streich, den es geben kann!« Alle sahen ihn verwundert an. »Denkt doch mal an den Kanal hinter dem Haus! Die Tramps haben keine Ahnung davon. Wir holen die Gefangenen heraus, noch bevor der Kampf beginnt.« Die Knechte sagten: Der Kanal sei frei von Schlamm, und an der Mündung liege ein kleines Boot für drei Männer versteckt. Droll, Bill und der Uncle zogen die Oberkleider aus, banden sich Messer und Munition an den Hals und stiegen mit einer Laterne hinab.",
  "sternzeit": null,
  "schritte": [
@@ -184,5 +184,5 @@
   "titel": "Altenburger Sprichwort",
   "text": "Droll stammt aus Altenburg und spricht Sächsisch. Sein Spruch »Mache könne mersch, denn habe thune mersch« heißt nach seiner eigenen Erklärung: Wer es im Kopf hat, dem misslingt auch die Ausführung nicht."
  },
- "bildLoesung": "buecher/silbersee/bilder/ss07_08b_ellen-in-sicherheit.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss07_08b_ellen-in-sicherheit.webp"
 }

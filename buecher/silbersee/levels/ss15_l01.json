@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Spuren an der Furt",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss15_01_spuren-an-der-furt.svg",
+ "bild": "buecher/silbersee/bilder/ss15_01_spuren-an-der-furt.webp",
  "szene": "Durch einen schnurgeraden, dunklen Canon erreichte der Zug das Tal des Grand River. Gegenüber mündete ein Bach: der Weg ins Tal der Hirsche. In der Furt hielt Winnetou plötzlich an. »Da drüben sind Männer geritten.« Das Gras hatte sich noch nicht ganz wieder aufgerichtet. Old Firehand, Old Shatterhand und Winnetou stiegen ab, die anderen blieben im Wasser.",
  "sternzeit": null,
  "schritte": [
@@ -106,5 +106,5 @@
   "titel": "Furt",
   "text": "Eine seichte Stelle, an der man einen Fluss zu Fuß oder zu Pferd durchqueren kann. Winnetou kennt sie: Das Wasser berührt nicht einmal die Sänfte."
  },
- "bildLoesung": "buecher/silbersee/bilder/ss15_01b_der-hackenstiel.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss15_01b_der-hackenstiel.webp"
 }

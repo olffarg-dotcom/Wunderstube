@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Der große Wolf",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss11_05_der-grosse-wolf.svg",
+ "bild": "buecher/silbersee/bilder/ss11_05_der-grosse-wolf.webp",
  "szene": "»Wenn die weißen Männer nicht herauskommen, werden wir sie töten!«, rief eine Stimme vom Waldrand. Rund um die Lichtung lagen zweihundert Utah-Krieger mit bemalten Gesichtern. Ihr Anführer war ein Riese mit einer Adlerfeder im Schopf: Ovuts-avaht, der »große Wolf«, Häuptling der Yampa-Utahs. Er hielt die Weißen auf dem Felsen für die Pferdediebe.",
  "sternzeit": null,
  "schritte": [
@@ -102,5 +102,5 @@
   "titel": "Ovuts-avaht",
   "text": "Karl May gibt dem Häuptling einen Namen in einer Ute-ähnlichen Sprache und übersetzt ihn mit »großer Wolf«. Ob das Wort echt ist, ist ungeprüft. Sachinfo†."
  },
- "bildLoesung": "buecher/silbersee/bilder/ss11_05b_zwei-haeuptlinge.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss11_05b_zwei-haeuptlinge.webp"
 }

@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Die Anglerinnen am Bach",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss13_04_anglerinnen.svg",
+ "bild": "buecher/silbersee/bilder/ss13_04_anglerinnen.webp",
  "szene": "Die fünf Utahs ritten vorbei, die Blicke auf die Fährte gerichtet, ohne zu ahnen, wer in der Nähe lag. Dann kamen einige Utah-Frauen mit Angelgerät an die Mündung des Baches, setzten sich unter die Büsche und plauderten. Winnetou wand sich wie eine Schlange zu ihnen hin und lag eine Viertelstunde hinter den Büschen.",
  "sternzeit": null,
  "schritte": [
@@ -75,5 +75,5 @@
   "titel": "Fleisch machen",
   "text": "So nannte man im Westen das große Jagen vor einem Aufbruch: Fleisch wurde in Streifen geschnitten und an der Luft getrocknet, damit es lange hielt. Sachinfo†."
  },
- "bildLoesung": "buecher/silbersee/bilder/ss13_04b_ohne-adlerfedern.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss13_04b_ohne-adlerfedern.webp"
 }

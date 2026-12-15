@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Hinab wie mit dem Schlitten",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss13_05_hinab-wie-mit-dem-schlitten.svg",
+ "bild": "buecher/silbersee/bilder/ss13_05_hinab-wie-mit-dem-schlitten.webp",
  "szene": "Durch Urwald und Buschprairie ging es über die Elk Mountains. Am Waldrand hielt Winnetou und zeigte nur nach vorn. Drei schwarze, glatte Felsenebenen senkten sich steil wie riesige Schiefertafeln gegeneinander. Ganz unten verschwand ein Wasser in einem Spalt, schmal wie ein Lineal: der Nachtcanon. Winzig klein ritten die Utahs gerade hinein. Droll: »Da solle wir 'nunter? Das kann doch nur een Schieferdecker fertig bringe! Das is ja de reene Lebensgefährlichkeet, wenn's nötig is!«",
  "sternzeit": null,
  "schritte": [
@@ -128,5 +128,5 @@
   "titel": "Nachtcanon",
   "text": "»Er trägt diesen Namen, weil er so tief und schmal ist, dass das Licht der Sonne nicht hinabzudringen vermag und es in seiner Tiefe selbst am hellen Tage fast Nacht ist.« (Old Firehand)"
  },
- "bildLoesung": "buecher/silbersee/bilder/ss13_05b_im-zickzack.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss13_05b_im-zickzack.webp"
 }

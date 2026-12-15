@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Großer Bär und kleiner Bär",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss01_05_der-reim.svg",
+ "bild": "buecher/silbersee/bilder/ss01_05_der-reim.webp",
  "szene": "Großer konnte sich etwas nicht zusammenreimen. »Der Indianer hat sich wie ein Feigling betragen«, sagte er. »Und doch ist er nicht im Mindesten erschrocken, als der Panther brüllte.« Old Firehand lächelte. »Den Reim will ich Euch machen. Gesehen habe ich ihn noch nie, desto mehr aber von ihm gehört.« Und dann stellte sich heraus, dass an Bord mehr berühmte Leute waren, als der Cornel ahnte.",
  "sternzeit": null,
  "schritte": [
@@ -144,5 +144,5 @@
   "titel": "Rafter",
   "text": "Ein Flößer und Holzfäller. Rafters schlugen Holz in den Wäldern und flößten es die Flüsse hinab. Tom kam gerade aus Vicksburg, wo er die Rechnungen seiner Leute zu Geld gemacht hatte."
  },
- "bildLoesung": "buecher/silbersee/bilder/ss01_05b_grosser-und-kleiner-baer.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss01_05b_grosser-und-kleiner-baer.webp"
 }

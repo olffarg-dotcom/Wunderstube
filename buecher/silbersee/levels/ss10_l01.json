@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Der Winter am Silbersee",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss10_01_der-winter-am-silbersee.svg",
+ "bild": "buecher/silbersee/bilder/ss10_01_der-winter-am-silbersee.webp",
  "szene": "Die Arbeiter in Sheridan, meist Deutsche und Iren, ahnten noch nichts. Nur ihr Schichtmeister Watson wurde eingeweiht. »Endlich eine Unterbrechung dieses Einerlei!«, rief er. »Den Namen Brinkley kenne ich. Vor zwei Jahren war ich mit einem Deutschen namens Engel droben am Silbersee.« Old Firehand horchte auf. »Engel? Erzählt!« Charoy lachte ungläubig, als von einem Schatz im See die Rede war. Old Firehand nicht. »Auch ich habe als ganz gewiss erfahren, dass ein Schatz in der Tiefe des Sees liegen soll.«",
  "sternzeit": null,
  "schritte": [
@@ -127,5 +127,5 @@
   "titel": "Tonkawa und Azteken",
   "text": "Die Tonkawa lebten im heutigen Texas, die Azteken in Mexiko. Dass ein Name in beiden Sprachen dasselbe heißt, ist Karl Mays Erfindung; sie verbindet den Schatz mit einem alten Volk aus dem Süden. Sachinfo†."
  },
- "bildLoesung": "buecher/silbersee/bilder/ss10_01b_die-abzeichnung.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss10_01b_die-abzeichnung.webp"
 }

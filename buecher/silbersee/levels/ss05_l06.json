@@ -5,7 +5,7 @@
  "level": 6,
  "titel": "Am kleinen Feuer",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss05_06_am-kleinen-feuer.svg",
+ "bild": "buecher/silbersee/bilder/ss05_06_am-kleinen-feuer.webp",
  "szene": "Am Abend erreichten sie den Waldrand hinter dem Osage-nook. Humply-Bill stieg ab und setzte sich ins Gras. »Wir dürfen keine Zeit verlieren!«, rief der Lord. »Fragt lieber: Wie befreien wir die Osagen, wenn wir erschossen worden sind? Die Tramps jagen im Wald. Wir warten, bis es dunkel ist.« In der Nacht führte der Häuptling die drei Weißen wie eine Kette an der Hand durch den finsteren Wald. Dann kundschaftete er allein. Acht Feuer brannten. Ein Mann mit rotem Haar hatte eine laute Rede gehalten. Am kleinsten Feuer saßen nun vier Anführer. Humply-Bill kroch hin und lauschte.",
  "sternzeit": null,
  "schritte": [
@@ -114,5 +114,5 @@
   "titel": "Meeting",
   "text": "Englisch für Versammlung. Beim Tramp-Meeting im Osage-nook kamen Hunderte Tramps zusammen, um gemeinsame Überfälle zu verabreden."
  },
- "bildLoesung": "buecher/silbersee/bilder/ss05_06b_die-kette.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss05_06b_die-kette.webp"
 }

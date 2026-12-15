@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Vor dem Tor der Farm",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss06_05_old-firehand-im-jaegeranzug.svg",
+ "bild": "buecher/silbersee/bilder/ss06_05_old-firehand-im-jaegeranzug.webp",
  "szene": "Old Firehand ritt voran wie der Teufel, die anderen hinterher. Es war finster wie in einem Tunnel, man sah weder Hügel noch Boden. Und doch strauchelte kein Pferd. »Aufgepasst! Es geht abwärts und dann durch eine Furt.« Dann läutete eine Glocke, Hunde bellten. Sie standen vor dem Tor von Butlers Farm. Der Häuptling war auf seinem Weg vorbeigeritten und hatte sie schon angemeldet. Drinnen wartete ein gedeckter Tisch. Und Old Firehand kam verwandelt aus dem Haus: Er trug nun seinen Jägeranzug.",
  "sternzeit": null,
  "schritte": [
@@ -153,5 +153,5 @@
   "titel": "Grisly",
   "text": "Der Grislybär oder Graue Bär, der große Braunbär Nordamerikas. Im Westen galt er als das gefährlichste Tier."
  },
- "bildLoesung": "buecher/silbersee/bilder/ss06_05b_das-tor.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss06_05b_das-tor.webp"
 }

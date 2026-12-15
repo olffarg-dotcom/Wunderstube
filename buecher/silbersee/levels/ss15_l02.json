@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Das Gras richtet sich auf",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss15_02_das-gras-richtet-sich-auf.svg",
+ "bild": "buecher/silbersee/bilder/ss15_02_das-gras-richtet-sich-auf.webp",
  "szene": "Winnetou dachte schon weiter. Die Yampa-Utahs folgten ihnen. Sie sollten die Fährte des Cornels, die geradewegs ins Tal der Hirsche führte, für die Fährte der Weißen halten, damit sie nicht merkten, wenn der Zug später zur Seite auswich. »Darum dürfen sie nicht sehen, dass bereits vor uns Reiter hier gewesen sind.«",
  "sternzeit": null,
  "schritte": [
@@ -41,5 +41,5 @@
   "titel": "Fährte",
   "text": "Die Spur, die Menschen und Tiere hinterlassen: geknicktes Gras, Hufabdrücke, verschobene Steine. Wer sie lesen kann, weiß, wie viele vorbeikamen, wann und wie eilig."
  },
- "bildLoesung": "buecher/silbersee/bilder/ss15_02b_nur-eine-faehrte.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss15_02b_nur-eine-faehrte.webp"
 }

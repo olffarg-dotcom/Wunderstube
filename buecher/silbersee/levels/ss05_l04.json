@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Die gute Sonne",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss05_04_die-gute-sonne.svg",
+ "bild": "buecher/silbersee/bilder/ss05_04_die-gute-sonne.webp",
  "szene": "Die Pferde wedelten mit den Ohren. Auf einem Hügel lag ein Indianer im Gras und spähte nach Osten. Humply-Bill sah ihn durch das Fernrohr des Lords, sprang auf und rief: »Menaka schecha! Mein Bruder mag zu seinem weißen Freund kommen!« Es war ein Häuptling der Osagen, mit dem Bill und Uncle die Pfeife der Bruderschaft geraucht hatten. Seine Kleidung war zerrissen, seine Handgelenke wund, Waffen hatte er keine. Er war auf der Flucht.",
  "sternzeit": null,
  "schritte": [
@@ -127,5 +127,5 @@
   "titel": "Osage",
   "text": "Ein Volk, das im 19. Jahrhundert im Gebiet von Kansas und Missouri lebte und später ins heutige Oklahoma umgesiedelt wurde. Sachinfo†."
  },
- "bildLoesung": "buecher/silbersee/bilder/ss05_04b_osage-nook.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss05_04b_osage-nook.webp"
 }
