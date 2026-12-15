@@ -193,7 +193,10 @@
   // ---------- Level-Verwaltung ----------
   // Level des gewählten Buches (Übersichtseinträge; volle Daten lädt szene() per Buecher.voll nach)
   const levels = () => (window.Buecher ? Buecher.levels() : []);
+  // Testmodus (versteckt, nur dieses Gerät): alle Level aller Bücher offen, Reisen kostenlos. Schalter in menue.js.
+  const testmodus = () => !!(window.Einst && Einst.wert('testmodus'));
   function freigeschaltet(lv) {
+    if (testmodus()) return true;
     const alle = levels(); const i = alle.findIndex(l => l.id === lv.id);
     return i === 0 || (stand.sterne[alle[i - 1].id] || 0) >= 1; // kein Überspringen
   }
@@ -213,7 +216,7 @@
   }
   function reise(lv) {
     reisepunkte(); stand.bezahlt = stand.bezahlt || {};
-    if ((stand.sterne[lv.id] || 0) > 0 || stand.bezahlt[lv.id]) return szene(lv);
+    if ((stand.sterne[lv.id] || 0) > 0 || stand.bezahlt[lv.id] || testmodus()) return szene(lv);
     if (stand.rp >= REGELN.rpLevel) {
       stand.rp -= REGELN.rpLevel; stand.bezahlt[lv.id] = true; speichern();
       meldung(`⛵ −${REGELN.rpLevel} Reisepunkt`); return szene(lv);
@@ -252,6 +255,7 @@
         $('span', { class: 'werte', text: `◉ ${stand.perlen} Perlen · ★ ${sterneGesamt}` }),
         $('span', { class: 'werte rp', text: rpText() })),
       window.Kabinett ? Kabinett.knopf(uebersicht) : null,
+      testmodus() ? $('p', { class: 'hinweis-klein ruhig-an', text: '🧪 Testmodus: alle Level offen, Reisen kostenlos. Ausschalten unter ⚙ Einstellungen.' }) : null,
       stand.ruhig ? $('p', { class: 'hinweis-klein ruhig-an', text: 'Ruhige Fahrt ist an (ohne Zeitdruck). Ändern unter ⚙ Einstellungen.' }) : null,
       Object.entries(kapitel).map(([nr, k]) => {
         const s = k.liste.reduce((a, l) => a + (stand.sterne[l.id] || 0), 0), fertig = k.liste.filter(l => stand.sterne[l.id] > 0).length;
