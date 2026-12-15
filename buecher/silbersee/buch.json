@@ -3,9 +3,16 @@
   "titel": "Der Schatz im Silbersee",
   "untertitel": "nach Karl May",
   "autor": "Karl May",
+  "ausgabe": "Originalausgabe von 1894, nur das N-Wort ist ersetzt",
   "gratisKapitel": [1],
   "levelQuelle": "buecher/silbersee/levels",
   "bilderOrdner": "buecher/silbersee/bilder",
   "weltkarte": false,
-  "raenge": [[0, "Greenhorn", "🐎"], [2000, "Fährtenleser", "👣"], [5000, "Westmann", "🪶"], [9000, "Held vom Silbersee", "♛"]]
+  "raenge": [
+    [0, "Greenhorn", "🐎"],
+    [2000, "Fährtenleser", "👣"],
+    [5000, "Westmann", "🪶"],
+    [9000, "Held vom Silbersee", "♛"]
+  ],
+  "originalCodeHash": "5d3e79b28efb0a8ce087c449cda01be896fa030b1242f885c03d110da58691bc"
 }
