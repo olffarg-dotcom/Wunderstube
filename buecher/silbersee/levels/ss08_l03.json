@@ -1,0 +1,118 @@
+{
+ "id": "ss08_l03",
+ "kapitel": 8,
+ "kapitelTitel": "Ein Drama auf der Prairie",
+ "level": 3,
+ "titel": "Magister Doktor Hartley",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss08_03_magister-doktor-hartley.svg",
+ "szene": "»Ich bin Magister Doktor Jefferson Hartley, Physician und Farrier, Arzt für Menschen und Tiere. Ihr sollt mein Famulus sein.« – »Aber ich verstehe nichts davon«, sagte Haller. »Ich auch nicht«, gestand der Magister. Er schloss den Kasten auf. Innen waren fünfzig Fächer, mit Samt ausgeschlagen und mit Goldlinien verziert, in jedem eine Phiole mit schön gefärbter Flüssigkeit.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Magister Doktor Hartley: Lege jede Karte auf ihre Tafel.",
+   "tafeln": [
+    {
+     "id": "sagt",
+     "name": "Was Hartley den Leuten sagt"
+    },
+    {
+     "id": "wahr",
+     "name": "Was in Wahrheit stimmt"
+    }
+   ],
+   "karten": [
+    {
+     "text": "»Magister und Doktor«",
+     "passt": [
+      {
+       "tafel": "sagt",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Die Titel hat er sich selbst verliehen",
+     "passt": [
+      {
+       "tafel": "wahr",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "»Physician und Farrier«",
+     "passt": [
+      {
+       "tafel": "sagt",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Er war Schneider, Friseur, Tanzlehrer und wandernder Musikant",
+     "passt": [
+      {
+       "tafel": "wahr",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Aqua salamandra, Aqua peloponnesia, Aqua chimborassolaria",
+     "passt": [
+      {
+       "tafel": "sagt",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Ein wenig Farbe und viel Wasser",
+     "passt": [
+      {
+       "tafel": "wahr",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "»Tausende verdanken mir Gesundheit und Leben«",
+     "passt": [
+      {
+       "tafel": "sagt",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Das Honorar einziehen und verschwinden, ehe die Wirkung ausbleibt",
+     "passt": [
+      {
+       "tafel": "wahr",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 8,
+   "zuglimitPuffer": 1,
+   "tipps": [
+    "† Große Namen und Titel sagt er; Wasser und Farbe sind die Wahrheit."
+   ],
+   "notiz": "Hartley: »Diese Titel und Würden besitze ich, denn ich selbst habe sie mir verliehen. Eigentlich bin ich Schneider; dann wurde ich Friseur, nachher Tanzlehrer; später gründete ich ein Erziehungsinstitut für junge Ladies, dann griff ich zur Ziehharmonika und wurde wandernder Musikant. Was Ihr da seht, ist alles weiter nichts als ein klein wenig Farbe und ein bisschen viel Wasser. Die Hauptsache ist, dass man die Wirkung nicht abwartet, sondern das Honorar einzieht und sich aus dem Staube macht.« Bei Kranken gab er sich als »studierter Mann« aus: »Tausende verdanken mir Gesundheit und Leben.«"
+  }
+ ],
+ "aufloesung": "»In dem Wort Aqua besteht mein ganzes Latein«, lachte Hartley. »Die übrigen Ausdrücke habe ich selbst fabriziert; sie müssen nur schön klingen.« Haller kratzte sich hinter dem Ohr. »Die Sache kommt mir bedenklich vor. Es ist keine Ehrlichkeit dabei.« – »Macht Euch nicht lächerlich. Der Glaube tut alles.« Aus Dankbarkeit wollte Haller es versuchen. Nun musste er den Kasten tragen, denn das schickte sich nicht für einen Doktor.",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 12,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Quacksalber",
+  "text": "Ein Mann, der sich als Arzt ausgibt, ohne es zu sein, und wertlose Mittel verkauft. Im Wilden Westen zogen viele solcher Wunderdoktoren von Farm zu Farm. Sachinfo†."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss08_03b_der-famulus.svg"
+}

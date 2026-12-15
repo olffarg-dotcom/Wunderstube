@@ -1,0 +1,107 @@
+{
+ "id": "ss03_l06",
+ "kapitel": 3,
+ "kapitelTitel": "Nächtliche Kämpfe",
+ "level": 6,
+ "titel": "Mein Name ist Adams",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss03_06_adams.svg",
+ "szene": "Als Blenter den Cornel sah und seine Stimme hörte, wurde er ganz aufgeregt. Seine Augen glühten. Er schob sich immer weiter vor, bis sein Kopf aus dem Schilf ragte. »Nicht sehen lassen!«, raunte der große Bär und zog ihn zurück. Zu spät. Der Cornel hatte ihn gesehen. Er tat, als wolle er nach den Pferden sehen, und warf sich dann mit zwei Männern auf Blenter. Der große Bär konnte gegen so viele nichts tun. Er kroch weit zur Seite, um Hilfe zu holen. Der Cornel beugte sich über den Gefangenen. »Kerl, dich müsste ich kennen! Wer bist du?«",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "ueberzeugen",
+   "aufgabe": "Antworte dem Cornel wie Blenter – ohne dich zu verraten.",
+   "gegenueber": "Der Cornel",
+   "anzeige": "Haltung†",
+   "stufen": [
+    "ablehnend†",
+    "zögernd†",
+    "überzeugt†"
+   ],
+   "reaktion": "† Er hört zu.",
+   "runden": [
+    {
+     "einwand": "Gehörst du zu den Rafters?",
+     "karten": [
+      {
+       "text": "Ja.",
+       "richtig": true
+      },
+      {
+       "text": "† Nein, ich bin Old Firehand."
+      },
+      {
+       "text": "† Das geht dich nichts an, Halunke!"
+      }
+     ],
+     "antwort": "Warum schleichst du dann hier herum?"
+    },
+    {
+     "einwand": "Warum belauschst du uns?",
+     "karten": [
+      {
+       "text": "Im Westen muss man sich die Leute ansehen, ehe man zu ihnen tritt.",
+       "richtig": true
+      },
+      {
+       "text": "† Der große Bär hat mich geschickt."
+      },
+      {
+       "text": "† Um euch alle zu fangen!"
+      }
+     ],
+     "antwort": "Hast du gehört, was wir sprachen?"
+    },
+    {
+     "einwand": "Hast du gehört, was wir sprachen?",
+     "karten": [
+      {
+       "text": "Kein Wort.",
+       "richtig": true
+      },
+      {
+       "text": "† Alles, auch das vom Eagle-tail."
+      },
+      {
+       "text": "† Ja, und ich verrate es den Rafters."
+      }
+     ],
+     "antwort": "Wie heißt du?"
+    },
+    {
+     "einwand": "Wie heißt du?",
+     "karten": [
+      {
+       "text": "»Adams.«",
+       "richtig": true
+      },
+      {
+       "text": "† Blenter."
+      },
+      {
+       "text": "† Das sage ich dir nie, Mörder!"
+      }
+     ],
+     "antwort": "Der Cornel denkt nach."
+    }
+   ],
+   "tipps": [
+    "† Blenter bleibt ruhig, verrät nichts und nennt einen falschen Namen."
+   ],
+   "festeHaltung": "Der Cornel: misstrauisch",
+   "notiz": "Blenter log, als er sagte, er sei allein unten am Fluss gewesen. Er hoffte, dass nur der getötete Kundschafter ihn oben an der Blockhütte gesehen hatte. Aber der Cornel sagte: »Ich sah dich vorhin bei den Rafters sitzen und hörte dich sprechen.« Blenter hatte allen Grund, seinen wirklichen Namen nicht zu nennen. Warum, sagt das Buch hier noch nicht."
+  }
+ ],
+ "aufloesung": "»Adams?«, wiederholte der Cornel nachdenklich. »Habe nie einen Adams mit deinem Gesicht gekannt. Und doch ist mir, als hätten wir uns schon gesehen.« Er glaubte ihm nicht. »Ihr habt einen von uns getötet. Blut um Blut!« Die Tramps stimmten ab, und die meisten hoben den Arm. Sie banden Blenter, um ihn in den Fluss zu werfen. Er wehrte sich mit aller Kraft und schrie um Hilfe, weit in die Nacht hinaus. Der Cornel hob sein Gewehr zum Schlag.",
+ "belohnung": {
+  "ep": 150,
+  "perlen": 15,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Missourier",
+  "text": "Blenter wird »der alte Missourier« genannt, weil er aus Missouri herübergekommen ist."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss03_06b_der-ruf.svg"
+}

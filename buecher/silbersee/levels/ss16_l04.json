@@ -1,0 +1,106 @@
+{
+ "id": "ss16_l04",
+ "kapitel": 16,
+ "kapitelTitel": "Am Silbersee",
+ "level": 4,
+ "titel": "No! Yes!",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss16_04_no-yes.svg",
+ "szene": "Der Häuptling der Timbabatschen blieb verdrossen bei seiner Hütte stehen und blickte über die Weißen hinweg. Droll ging zu ihm und klopfte ihm auf die Schulter: »Rede Englisch, alter Boy!« – »No!« – »Kennst du mich?« – »No!« – »Wir haben einander unten in Fort Defiance gesehen!« – »No!«",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "ueberzeugen",
+   "aufgabe": "Das „lange Ohr“ sagt zu allem »No!«. Stimme ihn um wie Droll.",
+   "gegenueber": "Das lange Ohr",
+   "anzeige": "Haltung†",
+   "stufen": [
+    "No†",
+    "schweigt†",
+    "Yes†"
+   ],
+   "reaktion": "† Er hört zu.",
+   "runden": [
+    {
+     "einwand": "»No!« – Kennst du mich nicht?",
+     "karten": [
+      {
+       "text": "»In Fort Defiance waren drei Weiße und elf Indianer; wir spielten Karten und tranken.«",
+       "richtig": true
+      },
+      {
+       "text": "† »Gib es zu, oder es geht dir schlecht!«"
+      },
+      {
+       "text": "† Die Sachen still zurückstehlen und gehen."
+      }
+     ],
+     "antwort": "»No!«"
+    },
+    {
+     "einwand": "»No!«",
+     "karten": [
+      {
+       "text": "»Am Morgen waren die Indianer fort – und mit ihnen mein Gewehr und meine Kugeltasche.«",
+       "richtig": true
+      },
+      {
+       "text": "† »Gib es zu, oder es geht dir schlecht!«"
+      },
+      {
+       "text": "† »Dann eben nicht.«"
+      }
+     ],
+     "antwort": "»No!«"
+    },
+    {
+     "einwand": "»No!«",
+     "karten": [
+      {
+       "text": "»Auf dem Lauf deines Gewehrs steht T. D. – Tante Droll. Und auf der Kugeltasche auch.«",
+       "richtig": true
+      },
+      {
+       "text": "† »Du lügst!«"
+      },
+      {
+       "text": "† Die Sachen still zurückstehlen und gehen."
+      }
+     ],
+     "antwort": "Er schweigt."
+    },
+    {
+     "einwand": "(Er schweigt.)",
+     "karten": [
+      {
+       "text": "»Sag die Wahrheit, und du darfst alles behalten.«",
+       "richtig": true
+      },
+      {
+       "text": "† »Gib sofort alles zurück!«"
+      },
+      {
+       "text": "† »Dann hole ich die anderen.«"
+      }
+     ],
+     "antwort": "»Yes!«"
+    }
+   ],
+   "tipps": [
+    "† Erinnern, beweisen – und dann großzügig sein."
+   ],
+   "notiz": "Droll: »Wir waren da drei Weiße und elf Indianer. Wir haben ein wenig Karte gespielt und ein wenig getrunken. Als wir erwachten, waren sie fort. Aber mit ihnen war auch mein Gewehr fort und meine Kugeltasche. Ich hatte ein T. D., Tante Droll, in den Lauf gravieren lassen. Sonderbarerweise befinden sich diese Buchstaben hier auf dem Lauf des deinigen.« – »Und meine Kugeltasche war mit Perlen gestickt und auch mit einem T. D. versehen.« – »Gib der Wahrheit die Ehre, und du sollst behalten können, was du hast; ich habe ja den Verlust schon längst ersetzt.«"
+  }
+ ],
+ "aufloesung": "»Kennst du mich?« – »Yes!« – »Du warst mit mir in Fort Defiance?« – »Yes!« – »Und bist mit meinem Gewehr verschwunden?« – »Yes!« – »Gut, so sollst du beides haben. Wollen Freunde sein; aber Englisch reden musst du, und mausen darfst du nicht.« Der Häuptling verzog keine Miene: »Mein weißer Bruder weiß, was recht und billig ist.« Dann erfuhr er, dass die Utahs die Navajos geschlagen hatten und heranzogen. »Uff!« Fünfzig Timbabatschen, der kleine Bär, Bill, der Uncle, Frank und Droll ritten sofort in den Canon hinab.",
+ "belohnung": {
+  "ep": 130,
+  "perlen": 13,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Fort Defiance",
+  "text": "Ein Militärposten im Gebiet der Navajo, gegründet 1851, heute ein Ort in Arizona. May schreibt »Defience«. Sachinfo†."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss16_04b_freunde.svg"
+}

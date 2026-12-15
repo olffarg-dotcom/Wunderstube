@@ -1,0 +1,92 @@
+{
+ "id": "ss09_l04",
+ "kapitel": 9,
+ "kapitelTitel": "List und Gegenlist",
+ "level": 4,
+ "titel": "Auf dem Blechdach",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss09_04_auf-dem-blechdach.svg",
+ "szene": "Gegen zehn Uhr abends ging der falsche Haller in seine Kammer. Old Firehand stieg durch eine viereckige Klappe auf das flache Dach. Das Dach bestand aus dünnen Brettern mit Zinkblech darüber: So wie er die Schritte unten hörte, konnte auch er gehört werden. Er musste bis zur Dachkante über dem Fenster kriechen, ohne einen Laut.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Auf dem Blechdach: Krieche von der Klappe zur Dachkante über dem Fenster. Hohle Platten knacken – meide sie.",
+   "breite": 6,
+   "hoehe": 7,
+   "wegpunkte": [
+    {
+     "x": 0,
+     "y": 6,
+     "name": "Dachklappe"
+    },
+    {
+     "x": 2,
+     "y": 3,
+     "name": "Nagelreihe – Bretter darunter"
+    },
+    {
+     "x": 5,
+     "y": 0,
+     "name": "Dachkante über dem Fenster"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 1,
+     "y": 5,
+     "kurz": "H",
+     "name": "Hohle Platte"
+    },
+    {
+     "x": 2,
+     "y": 4,
+     "kurz": "H",
+     "name": "Hohle Platte"
+    },
+    {
+     "x": 3,
+     "y": 3,
+     "kurz": "H",
+     "name": "Hohle Platte"
+    },
+    {
+     "x": 3,
+     "y": 1,
+     "kurz": "H",
+     "name": "Hohle Platte"
+    },
+    {
+     "x": 4,
+     "y": 2,
+     "kurz": "H",
+     "name": "Hohle Platte"
+    },
+    {
+     "x": 5,
+     "y": 1,
+     "kurz": "H",
+     "name": "Hohle Platte"
+    }
+   ],
+   "zuglimitPuffer": 2,
+   "rasterHinweis": "† Dach frei gezeichnet",
+   "tipps": [
+    "† Wo Nagelreihen sind, liegen Bretter darunter – dort knackt nichts."
+   ],
+   "minZuege": 11,
+   "notiz": "»Old Firehand stieg in das Stockwerk hinauf, von dem aus eine viereckige Klappe auf das flache Dach führte. Er legte sich nieder und kroch leise nach der Stelle der Dachkante, unter der das Fenster lag. Das Dach bestand aus einer dünnen Bretterlage und darauf genageltem Zinkblech. So wie Old Firehand die Schritte unter sich hörte, so konnte auch er selbst von dem Schreiber gehört werden. Es war also große Vorsicht nötig.«"
+  }
+ ],
+ "aufloesung": "Ein Licht fiel aus dem Fenster. Draußen stand eine Gestalt. »Esel! Tu doch die Lampe weg; das Licht trifft ja auf mich!« – »Selber Esel! Was kommst du schon jetzt! Man ist im Haus noch wach. Komm in einer Stunde wieder.« – »Sag wenigstens, ob du eine Nachricht hast.« – »Und was für eine! Viel prächtiger, als wir es hätten ahnen können.« Old Firehand musste über eine Stunde reglos warten. Für einen Westmann war das keine Anstrengung.",
+ "belohnung": {
+  "ep": 130,
+  "perlen": 13,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Zinkblech",
+  "text": "Dünnes Metall, das man auf Bretter nagelte, damit das Dach dicht war. Es war billig und schnell verlegt, aber es dröhnte bei jedem Schritt."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss09_04b_selber-esel.svg"
+}

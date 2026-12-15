@@ -1,0 +1,177 @@
+{
+ "id": "ss13_l08",
+ "kapitel": 13,
+ "kapitelTitel": "Edelmut Old Shatterhands",
+ "level": 8,
+ "titel": "Edelmut",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss13_08_edelmut.svg",
+ "szene": "Im breiten Canon am kleinen Fluss saßen die Utahs gefesselt im Gras. Nach dem Essen ging es um ihr Schicksal. Winnetou, Old Firehand und Old Shatterhand wollten sie freigeben, die anderen verlangten Strafe. Old Shatterhand: »Gerade weil sie sich an mir, Frank, Davy und Jemmy vergangen haben, sollten wir vier es sein, die über ihr Schicksal zu bestimmen haben.« Ein großer Kreis bildete sich. Der große Wolf sah niemanden an.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Edelmut: Lege zu jedem Vorschlag des Lords Old Shatterhands Einwand.",
+   "tafeln": [
+    {
+     "id": "tod",
+     "name": "Mit dem Tod bestrafen"
+    },
+    {
+     "id": "pruegel",
+     "name": "Prügel"
+    },
+    {
+     "id": "geld",
+     "name": "Eine Geldstrafe"
+    },
+    {
+     "id": "nehmen",
+     "name": "Pferde und Waffen nehmen"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Nein – sie haben die Gelegenheit nicht gefunden und es nicht getan",
+     "passt": [
+      {
+       "tafel": "tod",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Die größte Beleidigung – sie würden uns über den ganzen Kontinent verfolgen",
+     "passt": [
+      {
+       "tafel": "pruegel",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Sie haben kein Geld",
+     "passt": [
+      {
+       "tafel": "geld",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Grausam – sie müssten verhungern oder ihren Feinden in die Hände fallen",
+     "passt": [
+      {
+       "tafel": "nehmen",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 4,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Jede Strafe hat einen Haken."
+   ],
+   "notiz": "Der Lord: »Prügelt sie tüchtig durch!« – Old Shatterhand: »Das wäre das Schlimmste, was wir tun könnten, denn es gibt für den Indianer keine größere Beleidigung als Schläge. Sie würden uns über den ganzen Kontinent verfolgen.« – »Ohne Pferde und Waffen müssten sie verhungern oder in die Hände ihrer Feinde fallen.« Zum Häuptling: »Warum hast du denn fünf deiner Krieger auf unsere Fährte gesandt?« – »Warum stießen alle deine Leute das Kriegsgeschrei aus? Diese kannten dein Versprechen ganz genau.« – »Wir haben dein Lager umschlichen und deine Leute belauscht. Wir wissen auch, dass das Lager morgen abgebrochen wird.« – »Ihr sollt eure Freiheit und eure Waffen zurückerhalten, und dafür müsst ihr uns versprechen, dass keinem von uns jemals von euch ein Haar gekrümmt werde.«"
+  },
+  {
+   "mechanik": "ueberzeugen",
+   "aufgabe": "Der große Wolf leugnet die Verfolgung. Setze jeder Ausrede den Gegenbeweis entgegen.",
+   "gegenueber": "Der große Wolf",
+   "anzeige": "Haltung†",
+   "stufen": [
+    "ablehnend†",
+    "zögernd†",
+    "überzeugt†"
+   ],
+   "reaktion": "† Er hört zu.",
+   "runden": [
+    {
+     "einwand": "»Wir wollten nur zum Versammlungsort.«",
+     "karten": [
+      {
+       "text": "»Warum hast du dann fünf Krieger auf unsere Fährte gesandt?«",
+       "richtig": true
+      },
+      {
+       "text": "† »Das glauben wir dir.«"
+      },
+      {
+       "text": "† »Dann reitet doch hin.«"
+      }
+     ],
+     "antwort": "Er windet sich."
+    },
+    {
+     "einwand": "»Die Wächter kannten mein Versprechen nicht.«",
+     "karten": [
+      {
+       "text": "»Warum stießen dann alle das Kriegsgeschrei aus? Sie kannten dein Versprechen genau.«",
+       "richtig": true
+      },
+      {
+       "text": "† »Dann sind sie unschuldig.«"
+      },
+      {
+       "text": "† »Das ist gleich.«"
+      }
+     ],
+     "antwort": "Er schweigt kurz."
+    },
+    {
+     "einwand": "»Das vermutet ihr nur.«",
+     "karten": [
+      {
+       "text": "»Wir haben eure Leute belauscht und wissen, dass das Lager morgen abgebrochen wird.«",
+       "richtig": true
+      },
+      {
+       "text": "† »Ja, wir vermuten es.«"
+      },
+      {
+       "text": "† »Wir haben es geträumt.«"
+      }
+     ],
+     "antwort": "Er gibt auf."
+    }
+   ],
+   "tipps": [
+    "† Fünf Krieger, das Kriegsgeschrei, das Belauschen."
+   ],
+   "festeHaltung": "Der große Wolf: leugnet"
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Entscheide wie die Westmänner.",
+   "frage": "Was verlangt Old Shatterhand?",
+   "optionen": [
+    {
+     "text": "Freiheit und Waffen zurück – gegen den Schwur mit der Friedenspfeife, dass alle hier Brüder sind.",
+     "richtig": true
+    },
+    {
+     "text": "Die Pferde als Pfand"
+    },
+    {
+     "text": "Die Utahs als Gefangene mitnehmen"
+    }
+   ],
+   "tipps": [
+    "† »Wir sind Christen. Wir wollen euch vergeben.«"
+   ]
+  }
+ ],
+ "aufloesung": "»Aber wir sind Christen. Wir wollen euch vergeben.« Der Häuptling sagte schnell Ja. »Ich bin stets ein Freund der Indianer gewesen. Erweist du dich aber nochmals treulos, so bezahlst du es mit dem Leben.« Old Shatterhand stopfte sein Calumet. Der große Wolf blies den Rauch in die sechs Richtungen und schwor: »Alle diese Krieger und weißen Männer sind unsere Freunde und Brüder.« Die Pfeife ging reihum, selbst Ellen tat ihre sechs Züge. Dann ritten die Utahs in den Spalt zurück. »Der Kerl ist doch falsch«, brummte der alte Blenter. Winnetou: »Mein Bruder kann recht haben, aber es ist besser, Gutes tun anstatt Böses.« Er folgte ihnen allein und kam spät in der Nacht zurück: Sie waren wirklich fortgeritten. Der Lord aber war verstimmt – wieder hatte niemand mit ihm gewettet.",
+ "belohnung": {
+  "ep": 300,
+  "perlen": 30,
+  "hinweis": "† Platzhalter",
+  "titel": "Friedensstifter im Nachtcanon"
+ },
+ "logbuch": {
+  "titel": "Calumet",
+  "text": "Die heilige Pfeife vieler Völker Nordamerikas. Wer mit ihr raucht und den Rauch in die sechs Richtungen bläst – Himmel, Erde und die vier Winde –, bindet sich mit einem Schwur. Sachinfo†."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss13_08b_das-calumet.svg"
+}

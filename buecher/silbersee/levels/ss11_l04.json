@@ -1,0 +1,118 @@
+{
+ "id": "ss11_l04",
+ "kapitel": 11,
+ "kapitelTitel": "In der Klemme",
+ "level": 4,
+ "titel": "Pferde mit indianischer Dressur",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss11_04_pferde-mit-indianischer-dressur.svg",
+ "szene": "Auf der Waldlichtung saßen die vier am Feuer, als zwei Reiter herankamen. Sie hießen Knox und Hilton. »Ist es erlaubt, sich hier auszuruhen?« – »Jeder ehrliche Mann ist willkommen«, sagte Old Shatterhand und betrachtete erst die Männer, dann ihre Pferde. Jemmy schob ihnen Braten hin. Knox erzählte, sie seien Jäger, die Pferde hätten sie von Händlern.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Pferde mit indianischer Dressur: Lege jede Karte auf ihre Tafel.",
+   "tafeln": [
+    {
+     "id": "knox",
+     "name": "Was Knox behauptet"
+    },
+    {
+     "id": "os",
+     "name": "Was Old Shatterhand sieht"
+    }
+   ],
+   "karten": [
+    {
+     "text": "»Wir sind Jäger«",
+     "passt": [
+      {
+       "tafel": "knox",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "»Die Pferde sind von Händlern gekauft«",
+     "passt": [
+      {
+       "tafel": "knox",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Die Pferde haben indianische Dressur",
+     "passt": [
+      {
+       "tafel": "os",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Sie meiden die Tiere der Jäger und halten sich zusammen",
+     "passt": [
+      {
+       "tafel": "os",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Knox greift nach dem Messer, als man ihn durchschaut",
+     "passt": [
+      {
+       "tafel": "os",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Die Pferde heben die Nüstern, wittern und rennen wiehernd zum Rand der Lichtung",
+     "passt": [
+      {
+       "tafel": "os",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Sie wittern ihre früheren Herren",
+     "passt": [
+      {
+       "tafel": "os",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Die Utahs sind ganz nah",
+     "passt": [
+      {
+       "tafel": "os",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 8,
+   "zuglimitPuffer": 1,
+   "tipps": [
+    "† Knox redet, die Pferde verraten ihn."
+   ],
+   "notiz": "Old Shatterhand: »Meint ihr denn, ich sähe nicht, dass die Pferde indianische Dressur haben?« – Knox: »Ihr habt uns doch nur die kurze Strecke vom Pfad bis hierher reiten sehen.« – »Aber ich bemerke, dass sie unsere Tiere meiden, dass sie sich zusammenhalten.« Dann: »Die Pferde hielten die Nüstern hoch, drehten sich nach allen Richtungen, sogen die Luft ein und rannten dann freudig wiehernd dem Rand der Lichtung zu.«"
+  }
+ ],
+ "aufloesung": "»Diese Pferde sind den Utahs gestohlen worden«, sagte Old Shatterhand, »und ihr gehört zu den Leuten, die über die Utahs hergefallen sind.« Da rannten die Pferde zum Rand der Lichtung. »Wir sind umzingelt«, sagte Old Shatterhand. »Zunächst müssen wir zeigen, dass wir mit diesen Räubern nichts zu tun haben.« Mit zwei Faustschlägen streckte er Knox und Hilton nieder. In Sekunden waren die vier auf den hohen Felsblöcken in der Mitte der Lichtung und verschwanden hinter Kanten und Sträuchern.",
+ "belohnung": {
+  "ep": 130,
+  "perlen": 13,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Dressur",
+  "text": "Indianische Reiter lenkten ihre Pferde oft mit Schenkeldruck und Zuruf statt mit dem Zügel. Ein so erzogenes Pferd verrät seine Herkunft an kleinen Gewohnheiten. Sachinfo†."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss11_04b_sie-wittern.svg"
+}

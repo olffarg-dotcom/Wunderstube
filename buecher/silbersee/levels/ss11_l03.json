@@ -1,0 +1,45 @@
+{
+ "id": "ss11_l03",
+ "kapitel": 11,
+ "kapitelTitel": "In der Klemme",
+ "level": 3,
+ "titel": "Hände hoch, Boy!",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss11_03_haende-hoch.svg",
+ "szene": "Am Mittag kamen zwölf Kavalleristen unter einem Lieutenant herangaloppiert. »Woher kommt ihr, Boys?« – »Aus Leadville.« – »Das ist eine Lüge!« Old Shatterhand hatte schneller als alle das Gewehr im Anschlag. »Alle Hände in die Höhe!« Zwölf Soldaten saßen mit erhobenen Armen auf ihren Pferden. Dann ließ er das Gewehr sinken. »Ich wollte Euch nur eine Lehre erteilen.« Als der Lieutenant erfuhr, wen er vor sich hatte, wurde er sehr höflich und warnte ihn: Die Utahs hatten das Kriegsbeil ausgegraben.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "abfolge",
+   "aufgabe": "Wie der Krieg der Utahs entstand: Merke dir die Schritte.",
+   "bewegungen": [
+    "Weiße Goldsucher brechen nachts in ein Utah-Lager ein, um Pferde zu rauben",
+    "Die Utahs wehren sich, viele von ihnen werden getötet",
+    "Die Weißen fliehen mit den Pferden",
+    "Die Utahs schicken Gesandte und fordern Bestrafung und Ersatz",
+    "Man weist sie ab",
+    "Die Utahs graben das Kriegsbeil aus; die Navajos werden gegen sie gehetzt"
+   ],
+   "runden": [
+    3,
+    6
+   ],
+   "anzeigeMs": 1600,
+   "tipps": [
+    "† Erst der Raub, dann die Gesandten, dann der Krieg."
+   ],
+   "notiz": "Der Lieutenant: »Es ist eine Gesellschaft von weißen Goldsuchern in eines der Utah-Lager gebrochen, um Pferde zu rauben. Die Utahs sind erwacht und haben sich zur Wehr gesetzt, wobei viele von ihnen von den weit besser bewaffneten Weißen getötet worden sind. Die Utahs schickten Gesandte und verlangten Bestrafung der Täter und Ersatz. Es fällt den Weißen gar nicht ein, den Indianern die Berechtigung zu irgendeiner Forderung zuzusprechen. Die Gesandtschaft ist unverrichteter Sache heimgekehrt, und infolgedessen sind die Tomahawks ausgegraben worden. Den Navajos ist für ihren Beistand alle Beute geboten worden, die sie machen.«"
+  }
+ ],
+ "aufloesung": "»Das finde ich nicht unbillig«, sagte Old Shatterhand über die Forderung der Utahs. Sein Gesicht verfinsterte sich. »Also erst werden die Utahs überfallen, beraubt und viele getötet. Als sie Bestrafung und Ersatz verlangen, weist man sie ab. Und nun, da sie es selbst in die Hand nehmen, hetzt man noch die Navajos auf sie.« Der Lieutenant hatte nur zu gehorchen. »Sagt im Fort, dass Old Shatterhand kein Feind der Indianer ist«, sagte der Jäger, »und lebhaft bedauert, dass eine reich begabte Nation zugrunde gehen muss, weil man ihr keine Zeit lässt.«",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 12,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Ute",
+  "text": "Die Utahs, heute Ute genannt, lebten in den Bergen von Colorado und Utah; der Bundesstaat Utah ist nach ihnen benannt. Im 19. Jahrhundert verloren sie durch Goldsucher und Siedler den größten Teil ihres Landes. Sachinfo†."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss11_03b_die-warnung.svg"
+}

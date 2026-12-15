@@ -13,6 +13,8 @@ BUECHER = {
     'poe': (['hoertexte-goldkaefer.md', 'hoertexte-brief.md', 'hoertexte-maelstroem.md'], 'poe'),
     # Schatzinsel: Entwurf entwuerfe/schatzinsel/hoertexte-teil-N.md (von schatzinsel.py erzeugt), freigegeben knowledge/claude/hoertexte-schatzinsel-teil-N.md
     'schatzinsel': (['hoertexte-teil-*.md', 'hoertexte-schatzinsel-teil-*.md'], 'schatzinsel'),
+    # Silbersee: Entwurf entwuerfe/silbersee/hoertexte-silbersee-kapitel-NN.md (von silbersee.py), freigegeben knowledge/claude/hoertexte-silbersee-kapitel-NN.md
+    'silbersee': (['hoertexte-silbersee-kapitel-*.md'], 'silbersee'),
 }
 
 def teile_von(roh):

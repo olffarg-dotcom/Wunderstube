@@ -1,0 +1,187 @@
+{
+ "id": "ss08_l08",
+ "kapitel": 8,
+ "kapitelTitel": "Ein Drama auf der Prairie",
+ "level": 8,
+ "titel": "Winnetou",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss08_08_winnetou.svg",
+ "szene": "Ein Reiter mit einem ledigen Pferd kam über die Prairie. Er stieg ab, untersuchte die Spur und ging sie zurück bis an die Stelle der Tat. Es war ein Indianer. Hartley sah ihm ins Gesicht und spürte, dass er sich vor diesem Mann nicht fürchten musste. Lange blieb er still. Dann hörte er ein leises »Uff!«. Eine Viertelstunde später kniete der Indianer plötzlich neben ihm. »Warum sitzt das Bleichgesicht hier versteckt?«",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Ein Fremder steht vor Hartley. Merke dir, wie er aussieht.",
+   "frage": "Wie trägt er sein Haar?",
+   "optionen": [
+    {
+     "text": "In einem helmartigen Schopf, ohne Adlerfeder",
+     "richtig": true
+    },
+    {
+     "text": "Kurz geschoren"
+    },
+    {
+     "text": "Mit drei Adlerfedern"
+    }
+   ],
+   "tipps": [
+    "† Keine Feder im Haar, aber Krallen, Pfeife und Medizinbeutel."
+   ],
+   "merktext": "Leggins und Jagdhemd mit Fransen und Stickereien, Mokassins. Langes schwarzes Haar in einem helmartigen Schopf, ohne Adlerfeder. Eine dreifache Kette aus Bärenkrallen. Um den Hals Friedenspfeife und Medizinbeutel.",
+   "merkMs": 8000,
+   "notiz": "Winnetou: »Ich habe in alle Taschen des Toten gegriffen und keinen Brief gefunden; sie haben ihm denselben hier abgenommen. Dein Kamerad wollte nach Sheridan; zwei von den Mördern sind nordwärts geritten, in der Richtung dieses Ortes. Warum haben sie ihm den Brief abgenommen? Weil sie ihn brauchen. Warum haben sie dafür gesorgt, dass man den Toten nicht erkennt?† Damit man nicht wissen soll, dass er tot ist.« Am Fluss: »So, wie dieser Mann ritt, können nur zwei Weiße reiten: Old Shatterhand, aber dieser befindet sich nicht hier, da ich oben am Silbersee mit ihm zusammentreffen will; der zweite ist Old Firehand.«"
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was hast du gesehen?",
+   "frage": "Was trägt er um den Hals?",
+   "optionen": [
+    {
+     "text": "Eine dreifache Kette aus Bärenkrallen",
+     "richtig": true
+    },
+    {
+     "text": "Eine goldene Kette"
+    },
+    {
+     "text": "Ein rotes Tuch"
+    }
+   ],
+   "tipps": [
+    "† Keine Feder im Haar, aber Krallen, Pfeife und Medizinbeutel."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was hast du gesehen?",
+   "frage": "Was hängt noch am Hals?",
+   "optionen": [
+    {
+     "text": "Friedenspfeife und Medizinbeutel",
+     "richtig": true
+    },
+    {
+     "text": "Ein Pulverhorn"
+    },
+    {
+     "text": "Ein Fernrohr"
+    }
+   ],
+   "tipps": [
+    "† Keine Feder im Haar, aber Krallen, Pfeife und Medizinbeutel."
+   ]
+  },
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Warum kehrten die Mörder um? Lege jede Karte auf ihre Tafel. Eine Karte passt nirgends.",
+   "tafeln": [
+    {
+     "id": "findet",
+     "name": "Was Winnetou findet"
+    },
+    {
+     "id": "schliesst",
+     "name": "Was er daraus schließt"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Der Brief steckt nicht mehr in der Brusttasche",
+     "passt": [
+      {
+       "tafel": "findet",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Sie brauchen den Brief",
+     "passt": [
+      {
+       "tafel": "schliesst",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Niemand soll den Toten erkennen",
+     "passt": [
+      {
+       "tafel": "findet",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Niemand soll wissen, dass der echte Haller tot ist",
+     "passt": [
+      {
+       "tafel": "schliesst",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Zwei ritten nach Norden, Richtung Sheridan",
+     "passt": [
+      {
+       "tafel": "findet",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Einer will sich dort als Haller ausgeben",
+     "passt": [
+      {
+       "tafel": "schliesst",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "»Nur wegen des Raubes«",
+     "passt": []
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Zu jedem Fund gehört ein Schluss. Ein Raub allein erklärt das Umkehren nicht."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Entscheide wie die Westmänner.",
+   "frage": "Im Morgennebel jagt ein Reiter vorbei, man sieht nur den breitkrempigen Hut. Wer war es?",
+   "optionen": [
+    {
+     "text": "Old Firehand",
+     "richtig": true
+    },
+    {
+     "text": "Old Shatterhand"
+    },
+    {
+     "text": "Der Cornel"
+    }
+   ],
+   "tipps": [
+    "† So reiten nur zwei Weiße – und Old Shatterhand trifft Winnetou erst am Silbersee."
+   ]
+  }
+ ],
+ "aufloesung": "»Ich bin Winnetou, der Häuptling der Apachen. Meine Hand richtet sich gegen die bösen Menschen, und mein Arm schützt jeden, der ein gutes Gewissen hat.« Er fragte, ob Hartley seinen Gefährten gewarnt habe. Hartley schlug die Augen nieder. »So hat er dich retten wollen und war ein wackerer Kamerad. Bist du seiner wert gewesen? Ich will schweigen; dein Gott mag dein Richter sein.« Sie begruben Haller, und Winnetou verband Hartleys Arm mit einer Heilpflanze. Die ganze Nacht ritten sie, Hartley immer hinter Winnetou, bis im Morgengrauen Sheridan vor ihnen lag.",
+ "belohnung": {
+  "ep": 300,
+  "perlen": 30,
+  "hinweis": "† Platzhalter",
+  "titel": "Gefährte Winnetous"
+ },
+ "logbuch": {
+  "titel": "Winnetou",
+  "text": "Karl Mays berühmteste Figur, ein erfundener Häuptling der Mescalero-Apachen. In diesem Buch hat er nur einen Teil seiner Auftritte; die große Winnetou-Geschichte erzählt May in eigenen Bänden."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss08_08b_im-morgennebel.svg"
+}

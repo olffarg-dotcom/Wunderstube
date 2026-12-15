@@ -1,0 +1,174 @@
+{
+ "id": "ss15_l08",
+ "kapitel": 15,
+ "kapitelTitel": "Eine Indianerschlacht",
+ "level": 8,
+ "titel": "Der Navajo",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss15_08_der-navajo.svg",
+ "szene": "Bei Morgengrauen zogen die Utahs ab, um ihre verschwundenen Häuptlinge zu suchen. Das Tal war leer. Die Gefangenen bekamen die Knebel abgenommen. Da sprach der Krieger, den Frank niedergeschlagen hatte: »Warum schlagt ihr einen Krieger der Navajos nieder und bindet ihm die Arme und die Beine?« T'ab-wahgare fuhr auf: »Er ist ein Utah, einer meiner Krieger, ein Feigling, der sich durch eine Lüge retten will!«",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Der Navajo: Wer sagt die Wahrheit? Lege jede Beobachtung zu ihrer Erklärung.",
+   "tafeln": [
+    {
+     "id": "farbe",
+     "name": "Er wollte nicht gleich als Feind erkannt werden"
+    },
+    {
+     "id": "rache",
+     "name": "Er wollte seinen gefallenen Bruder rächen"
+    },
+    {
+     "id": "ziel",
+     "name": "Er wollte einen Häuptling treffen, keinen Weißen"
+    },
+    {
+     "id": "verrat",
+     "name": "Ein echter Gefährte würde ihn nicht verraten"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Keine Kriegsfarben im Gesicht",
+     "passt": [
+      {
+       "tafel": "farbe",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Er war noch da, als die Navajos längst gewichen waren",
+     "passt": [
+      {
+       "tafel": "rache",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Er sah Frank neben dem bewusstlosen Häuptling und wollte schießen",
+     "passt": [
+      {
+       "tafel": "ziel",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "T’ab-wahgare will ihn verderben",
+     "passt": [
+      {
+       "tafel": "verrat",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 4,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Zu jeder Beobachtung gehört eine Erklärung. Am Ende steht: Er ist ein Navajo."
+   ],
+   "notiz": "Der Navajo: »Mein Bruder kämpfte an meiner Seite und fiel. Ich brachte seinen Körper in Sicherheit und kehrte dann, obgleich meine Krieger schon gewichen waren, zurück, um seinen Tod zu rächen. Da sah ich zwei Männer in meinem Wege; der Lebendige sah auch mich und war schneller als ich. Als ich den Bruder den Gefährten übergeben hatte, entfernte ich die Kriegsfarben aus meinem Gesicht, um von den Utahs nicht sogleich als Feind erkannt zu werden.« Old Shatterhand: »Nur wenn wir sie leben lassen, können sie uns Nutzen bringen; ihr Tod aber würde uns schaden.« Watson: »Dieser Häuptling hatte einen Sohn und auch einen Enkel, welche bei ihm am Silbersee wohnten. Der große und der kleine Bär.« Winnetou: »Die zwei Nintropan wohnen droben am Silbersee. Ich kenne sie; sie sind meine Freunde und waren den Bleichgesichtern stets gewogen.«"
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Entscheide wie die Westmänner.",
+   "frage": "Der befreite Navajo will Rache an den Gefangenen. Was antwortet Old Shatterhand?",
+   "optionen": [
+    {
+     "text": "Nein – nur lebend nützen sie, ihr Tod würde schaden. Er darf sie bewachen.",
+     "richtig": true
+    },
+    {
+     "text": "Er bekommt sie."
+    },
+    {
+     "text": "Er soll allein heimreiten."
+    }
+   ],
+   "tipps": [
+    "† »Nur wenn wir sie leben lassen, können sie uns Nutzen bringen.«"
+   ]
+  },
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Wie kommt man ohne die Zeichnung an das Geheimnis? Lege zu jeder Frage die Antwort.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "Ikhatschi-tatli, von dem Engel die Zeichnung hatte"
+    },
+    {
+     "id": "g2",
+     "label": "Sein Sohn und sein Enkel"
+    },
+    {
+     "id": "g3",
+     "label": "Ihre Namen"
+    },
+    {
+     "id": "g4",
+     "label": "Wo man sie schon traf"
+    },
+    {
+     "id": "g5",
+     "label": "Winnetou"
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Ist tot"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Wohnen am Silbersee und kennen das Geheimnis"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Der große und der kleine Bär"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Auf dem Dampfer, ganz am Anfang"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Kennt sie – sie sind seine Freunde"
+    },
+    {
+     "id": "s1",
+     "platz": null,
+     "text": "Der rote Cornel†"
+    }
+   ],
+   "minZuege": 5,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Watson erinnert an die beiden Bären vom Dampfer."
+   ]
+  }
+ ],
+ "aufloesung": "»Ich glaube dir; du bist ein Navajo und sollst frei sein«, sagte Old Shatterhand. Zu T'ab-wahgare: »Wäre es wirklich ein Gefährte von dir, so würdest du ihn nicht verraten. Wir sind Christen und erfreuen uns nicht daran, unseren Feinden Schmerzen zu bereiten.« Die Toten des Cornel-Trupps legten sie nebeneinander und bedeckten sie mit Steinen. Watson erinnerte an die beiden »Bären«. »Alle Wetter!«, rief Old Firehand. »Wie ist es nur möglich, dass ich nicht sofort an die beiden Tonkawa gedacht habe, welche sich mit uns auf dem Dampfer befanden!« Und Winnetou kannte einen Weg zum Silbersee, den noch kein Weißer und kein Utah betreten hatte.",
+ "belohnung": {
+  "ep": 300,
+  "perlen": 30,
+  "hinweis": "† Platzhalter",
+  "titel": "Spurenleser im Tal der Hirsche"
+ },
+ "logbuch": {
+  "titel": "Navajo",
+  "text": "Ein großes Volk im Südwesten Nordamerikas, sprachlich mit den Apachen verwandt. In Mays Roman ziehen sie gegen die Utahs, um den Weißen zu helfen; heute ist die Navajo Nation das flächengrößte indigene Gebiet der USA. Sachinfo†."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss15_08b_die-beiden-baeren.svg"
+}

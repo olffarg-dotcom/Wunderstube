@@ -1,0 +1,70 @@
+{
+ "id": "ss02_l07",
+ "kapitel": 2,
+ "kapitelTitel": "Die Tramps",
+ "level": 7,
+ "titel": "Zwei Augen in der Nacht",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss02_07_rabennacht.svg",
+ "szene": "Im Rauchsalon verriet Droll endlich seinen wirklichen Namen: »Ich heiße – Pampel.« Und auf Deutsch: »Ich habe mer e deutsches Elternpaar herausgesucht!« Er stammte aus dem Altenburgischen, wo die besten Quarkkäse gemacht werden. Dann gingen alle schlafen. Es war eine Rabennacht, kein Stern stand am Himmel. Der Cornel schlich in den Kielraum und bohrte zwei Löcher in die Schiffswand. Danach kroch er am Rand des Schiffes entlang zur Kabine Nummer eins.",
+ "sternzeit": 30,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Auf dem dunklen Deck wacht jemand. Tippe die beiden leuchtenden Punkte an.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "Die Augen des alten Bären",
+     "x": 30,
+     "y": 62,
+     "r": 6
+    }
+   ],
+   "stoerer": [
+    {
+     "name": "Laterne am Bug",
+     "x": 85,
+     "y": 30,
+     "r": 6
+    },
+    {
+     "name": "Laterne am Heck",
+     "x": 12,
+     "y": 30,
+     "r": 6
+    },
+    {
+     "name": "Der Ausguck am Bug",
+     "x": 78,
+     "y": 45,
+     "r": 7
+    },
+    {
+     "name": "Der Offizier",
+     "x": 55,
+     "y": 50,
+     "r": 8
+    }
+   ],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Das leuchtet nicht so leise.",
+   "tipps": [
+    "† Nicht die Laternen und nicht die Männer, die stehen: Gesucht ist einer, der wach liegt."
+   ],
+   "notiz": "An Deck brannten nur zwei Laternen, eine vorn an der Bugspitze und eine hinten. Wach waren nur der Ausguck am Bug, der Steuermann und der Offizier, der auf dem Deck hin und her ging. Der Cornel hatte seine Leute rund um die Luke gelegt, die nach unten führte. In der Dunkelheit konnte der Ausguck die Luke nicht sehen."
+  }
+ ],
+ "aufloesung": "Der Cornel schnitt die Gaze vor Butlers Fenster auf. Drinnen schlief der Ingenieur, das Gesicht zur Wand. Auf dem Klapptisch lagen Uhr, Börse und das Messer. Der Cornel nahm nur das Messer. Auf dem Rückweg sah er zwei leuchtende Punkte und rollte sich blitzschnell zur Seite. Der Offizier kam: »Wer ist da?« – »Ich, Nintropan-hauey. Hier ist ein Mann geschlichen und hat etwas Böses getan. Vielleicht war es der Cornel.« – »Pshaw! Schlafe und störe die andern nicht.« – »Ich schlafe. Aber dann bin ich nicht schuld, wenn Böses geschieht.«",
+ "belohnung": {
+  "ep": 160,
+  "perlen": 16,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Altenburg",
+  "text": "Ein Herzogtum in Thüringen, heute eine Stadt. Die Quarkkäse von dort heißen bei Droll »Quärcher«."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss02_07b_der-offizier.svg"
+}

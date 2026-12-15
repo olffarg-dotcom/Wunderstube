@@ -1,0 +1,45 @@
+{
+ "id": "ss08_l06",
+ "kapitel": 8,
+ "kapitelTitel": "Ein Drama auf der Prairie",
+ "level": 6,
+ "titel": "Der Plan mit dem Brief",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss08_06_der-plan-mit-dem-brief.svg",
+ "szene": "Die drei Tramps saßen an einem Ort, von dem sie die ganze Gegend überblicken konnten. Der Tramp, der mit der Feder umgehen konnte, war außer sich: »Dieser Brief hätte unseren Plan ungeheuer gefördert!« Auch der Cornel sah es nun ein. Gemeinsam schmiedeten sie einen neuen Plan.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "abfolge",
+   "aufgabe": "Der Plan mit dem Brief: Merke dir die Schritte.",
+   "bewegungen": [
+    "Auf Haller und Hartley warten und den Brief nehmen",
+    "Die beiden zum Schweigen bringen",
+    "Der Federkundige geht mit dem Brief als Schreiber nach Sheridan",
+    "Er nimmt Faller mit, der angeblich Arbeit am Bahnbau sucht",
+    "In Sheridan Ort und Kasse erkunden",
+    "Faller bringt die Nachricht zu den Vorposten, die Bande wartet am Eagle-tail"
+   ],
+   "runden": [
+    3,
+    6
+   ],
+   "anzeigeMs": 1600,
+   "tipps": [
+    "† Erst der Brief, dann Sheridan, dann die Nachricht an die Bande."
+   ],
+   "notiz": "Der Federkundige: »Wir müssen die Örtlichkeit kennen lernen und auch die Kassenverhältnisse. Gerade dieser Brief hätte uns dazu verholfen.« Der Cornel: »Du gehst mit dem Briefe nach Sheridan, suchst alles Nötige zu erfahren und gibst uns Nachricht. Wir zwei reiten zurück und holen die andern. Du wirst uns in der Gegend finden, wo die Bahn über den Eagle-tail geht. Ich werde Vorposten in der Richtung nach Sheridan aufstellen. Damit deine Entfernung keinen Verdacht erweckt, nimmst du den Faller mit; er sagt, dass er am Bahnbau Beschäftigung suche.«"
+  }
+ ],
+ "aufloesung": "Doch die beiden kamen nicht. Stundenlang warteten die Tramps vergeblich. Haller hatte Hartleys Arm notdürftig verbunden, und Hartley wollte nicht mehr zu der Farm, wo die Tramps sie vermuteten. »Mein Geld haben sie; mein Leben möchte ich ihnen nicht auch noch hinterhertragen.« Sie wandten sich nach Norden, etwas weiter rechts, wo der Horizont dunkel war. »Wo Bäume sind, ist auch Wasser, und das brauche ich für meine Wunde.«",
+ "belohnung": {
+  "ep": 150,
+  "perlen": 15,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Eisenbahn nach Westen",
+  "text": "In den 1860er und 1870er Jahren wurden Bahnlinien quer durch Kansas gebaut. An ihrem jeweiligen Ende entstanden rasch Orte wie Sheridan, mit Lagern, Werkstätten und Lohnkassen für die Arbeiter. Sachinfo†."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss08_06b_nach-norden.svg"
+}

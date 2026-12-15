@@ -1,0 +1,127 @@
+{
+ "id": "ss15_l05",
+ "kapitel": 15,
+ "kapitelTitel": "Eine Indianerschlacht",
+ "level": 5,
+ "titel": "Gelbe Sonne und vier Büffel",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss15_05_gelbe-sonne.svg",
+ "szene": "Nach zwei Stunden schlichen Winnetou, Old Shatterhand und Old Firehand an der Felswand entlang zum Lager. Abseits brannte eine hohe Flamme, daran saßen fünf Häuptlinge mit Adlerfedern. Einer stand auf, der Oberkörper grellgelb bemalt. »T'ab-wahgare«, flüsterte Winnetou. »Er ist der Häuptling der Capote-Utahs und besitzt die Stärke eines Bären.«",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Das Häuptlingsfeuer ist nur kurz zu sehen. Merke dir, was du siehst.",
+   "frage": "Wie viele Häuptlinge sitzen am Feuer?",
+   "optionen": [
+    {
+     "text": "Fünf",
+     "richtig": true
+    },
+    {
+     "text": "Drei"
+    },
+    {
+     "text": "Zehn"
+    }
+   ],
+   "tipps": [
+    "† Gelbe Sonne heißt er wegen der Farbe."
+   ],
+   "merktext": "Am Feuer sitzen fünf Häuptlinge, Adlerfedern im Schopf. Einer hat den Kriegsmantel abgeworfen; Oberleib, Gesicht und Arme sind grellgelb bemalt. Er winkt einen zweiten, noch längeren Häuptling heran. Die beiden gehen vom Feuer weg, nahe an der Felswand vorbei.",
+   "merkMs": 10000,
+   "notiz": "»Er hatte den Kriegsmantel abgeworfen. Sein nackter Oberleib war, wie Gesicht und Arme, mit dicker, grellgelber Farbe bestrichen.« – »Der Utah winkte einem zweiten Häuptling, welcher auch aufstand. Dieser war länger als der vorige und wohl nicht weniger stark.« – »Sie vermieden die anderen Feuer und näherten sich infolgedessen mehr der Felsenwand.« – »An derselben saßen fünf Häuptlinge, wie aus den Adlerfedern, welche ihre Schöpfe schmückten, zu erkennen war.«"
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was hast du gesehen?",
+   "frage": "Woran erkennt man sie?",
+   "optionen": [
+    {
+     "text": "An den Adlerfedern im Schopf",
+     "richtig": true
+    },
+    {
+     "text": "An roten Mänteln"
+    },
+    {
+     "text": "An ihren Pferden"
+    }
+   ],
+   "tipps": [
+    "† Gelbe Sonne heißt er wegen der Farbe."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was hast du gesehen?",
+   "frage": "Welche Farbe trägt T’ab-wahgare?",
+   "optionen": [
+    {
+     "text": "Grellgelb",
+     "richtig": true
+    },
+    {
+     "text": "Schwarz"
+    },
+    {
+     "text": "Rot"
+    }
+   ],
+   "tipps": [
+    "† Gelbe Sonne heißt er wegen der Farbe."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was hast du gesehen?",
+   "frage": "Wer steht mit ihm auf?",
+   "optionen": [
+    {
+     "text": "Ein zweiter, noch längerer Häuptling",
+     "richtig": true
+    },
+    {
+     "text": "Ein Knabe"
+    },
+    {
+     "text": "Der große Wolf"
+    }
+   ],
+   "tipps": [
+    "† Gelbe Sonne heißt er wegen der Farbe."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was hast du gesehen?",
+   "frage": "Wohin gehen die beiden?",
+   "optionen": [
+    {
+     "text": "Vom Feuer weg, nahe an der Felswand vorbei",
+     "richtig": true
+    },
+    {
+     "text": "Zum See"
+    },
+    {
+     "text": "Zu den Pferden"
+    }
+   ],
+   "tipps": [
+    "† Gelbe Sonne heißt er wegen der Farbe."
+   ]
+  }
+ ],
+ "aufloesung": "»Das ist Tsu-in-kuts«, erklärte Old Shatterhand. »Er trägt diesen Namen, weil er einst vier Büffelstiere mit vier Pfeilschüssen getötet hat.« Die beiden kamen dicht an der Felswand vorbei, einer hinter dem anderen. »Wollen wir sie nehmen?« – »Du den ersten und ich den zweiten!« Zwei gewaltige Fausthiebe, und Old Shatterhand und Old Firehand trugen die neuen Gefangenen ins Versteck. Keiner dort sollte es verlassen, bis sie zurück waren, was auch geschehe.",
+ "belohnung": {
+  "ep": 140,
+  "perlen": 14,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Kriegsbemalung",
+  "text": "Viele Völker bemalten sich vor dem Kampf mit kräftigen Farben. Die Muster und Farben hatten Bedeutungen und konnten Stamm und Rang zeigen. Sachinfo†."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss15_05b_vier-bueffel.svg"
+}

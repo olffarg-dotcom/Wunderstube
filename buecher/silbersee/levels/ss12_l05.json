@@ -1,0 +1,85 @@
+{
+ "id": "ss12_l05",
+ "kapitel": 12,
+ "kapitelTitel": "Auf Tod und Leben",
+ "level": 5,
+ "titel": "Rücken an Rücken",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss12_05_ruecken-an-ruecken.svg",
+ "szene": "Jemmys Kopf reichte dem großen Fuß nicht einmal bis zur Schulter. Der Häuptling band die beiden Rücken an Rücken mit einem Lasso zusammen. Old Shatterhand hatte heimlich dafür gesorgt, dass der Knoten eine Schleife war, und flüsterte auf Deutsch: »Du brauchst den Riemen nicht zu zerschneiden, sondern bloß die Schleife aufzuziehen.« Vorher hatte Frank Jemmy einen Rat gegeben.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Rücken an Rücken: Kämpfe wie Jemmy.",
+   "frage": "Der große Fuß schiebt plötzlich den Fuß nach hinten, um Jemmy ein Bein zu stellen. Was tut Jemmy?",
+   "optionen": [
+    {
+     "text": "Er tritt kräftig gegen das andere, feststehende Bein.",
+     "richtig": true
+    },
+    {
+     "text": "Er springt hoch."
+    },
+    {
+     "text": "Er lässt sich fallen."
+    }
+   ],
+   "tipps": [
+    "† Wer auf einem Bein steht, steht schlecht."
+   ],
+   "notiz": "Frank: »Ihr zwei beide stellt euch mit dem Rücken gegeneinander, und man bindet euch über dem Bauch zusammen. Der Rote wird dich von hinten mit den Füßen treten, um dir das Bein auszuheben. Das schadet dir gar nichts bei der Stärke deiner Waden.« Im Kampf: »Als er seinen Fuß nach hinten schob, um Jemmy ein Bein zu stellen, versetzte ihm dieser einen Tritt gegen das andere, feststehende Bein.« – »Jetzt griff der Indianer in den Lasso, zog ihn scharf an und drehte sich um. In demselben Augenblick bückte Jemmy sich schnell nieder, riss dadurch seinen Gegner empor und zog die Schleife auf.« Bedingung: Wer unten liegt, ist besiegt."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Rücken an Rücken: Kämpfe wie Jemmy.",
+   "frage": "Der große Fuß tritt wütend nach hinten. Was tut Jemmy?",
+   "optionen": [
+    {
+     "text": "Er bleibt ruhig stehen – seine dicken Waden halten das aus.",
+     "richtig": true
+    },
+    {
+     "text": "Er tritt zurück."
+    },
+    {
+     "text": "Er ruft um Hilfe."
+    }
+   ],
+   "tipps": [
+    "† Frank hat es vorhergesagt: »Das schadet dir gar nichts.«"
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Rücken an Rücken: Kämpfe wie Jemmy.",
+   "frage": "Der große Fuß zieht am Lasso und dreht sich halb um. Was tut Jemmy?",
+   "optionen": [
+    {
+     "text": "Er bückt sich blitzschnell, reißt ihn empor und zieht die Schleife auf.",
+     "richtig": true
+    },
+    {
+     "text": "Er dreht sich mit."
+    },
+    {
+     "text": "Er hält das Lasso fest."
+    }
+   ],
+   "tipps": [
+    "† Wer unten liegt, ist besiegt."
+   ]
+  }
+ ],
+ "aufloesung": "Der große Fuß flog über Jemmy hinweg und lag unten. Der große Wolf wollte den Sieg nicht gelten lassen: »Der Lasso ist geöffnet!« – »Daran ist der große Fuß selbst schuld, denn er hat sich umgedreht«, sagte Old Shatterhand. »Wer liegt unten?« – »Der große Fuß«, gab der Häuptling zu. »Wer ist also der Besiegte?« Jemmy ließ den Utah aufstehen. Er sollte erst nach den anderen Kämpfen erfahren, was aus ihm wurde, aber Old Shatterhand wusste schon: Jemmy würde ihn nicht töten.",
+ "belohnung": {
+  "ep": 140,
+  "perlen": 14,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Schleife",
+  "text": "Ein Knoten, der sich mit einem Zug am losen Ende öffnet, wie bei einer Schuhschleife. Seemänner und Cowboys kennen viele solcher Knoten."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss12_05b_wer-liegt-unten.svg"
+}

@@ -1,0 +1,146 @@
+{
+ "id": "ss01_l07",
+ "kapitel": 1,
+ "kapitelTitel": "Der schwarze Panther",
+ "level": 7,
+ "titel": "Tante Droll",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss01_07_tante-droll.svg",
+ "szene": "»Seht den Panther; seht das Floß!«, rief der Steuermann. Vom Ufer her ruderte ein kleines Floß aus Strauchwerk und Schilf auf den Dampfer zu. Darauf saßen ein Junge und eine seltsame Gestalt, die aussah wie eine Frau. Der Panther schwamm genau darauf zu. Tom beugte sich über die Reling: »Holla, Tante Droll, aufgepasst! Der will Euch fressen!« Von unten kam eine hohe Fistelstimme: »Good lack, Ihr seid es, Tom? Tante Droll reißt vor niemand aus, auch nicht vor einem Panther!«",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Die Gestalt auf dem Floß ist kurz zu sehen. Merke dir, wie sie aussieht.",
+   "frage": "Was trägt die Gestalt auf dem Kopf?",
+   "optionen": [
+    {
+     "text": "Eine Haube wie eine alte Flatusenhaube",
+     "richtig": true
+    },
+    {
+     "text": "Eine Bibermütze"
+    },
+    {
+     "text": "Einen Federschmuck"
+    }
+   ],
+   "tipps": [
+    "† Haube, rote Wangen, ein weiter Sack: Das ist Tante Droll."
+   ],
+   "merktext": "Auf dem Floß: eine Haube wie eine alte Flatusenhaube, darunter ein volles, rotwangiges Gesicht mit kleinen Äuglein. Der Rest steckt in einem weiten Sack. Daneben ein Gewehr und ein Junge.",
+   "merkMs": 9000,
+   "notiz": "Tom zu Old Firehand: »Sie ist natürlich gar keine Frau, sondern ein Mann, ein Prairiejäger und Fallensteller.« Die Gestalt trug eine Kopfbedeckung wie eine alte Flatusenhaube; darunter ein volles, rotwangiges Gesicht mit kleinen Äuglein. Der Rest steckte in einem weiten Sack. Tante Droll sagte gern »wenn es nötig ist«, auch da, wo es gar nicht passte. Nur der Menageriebesitzer freute sich nicht: Er hatte seinen teuren Panther und seinen Bändiger verloren."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was hast du gesehen?",
+   "frage": "Wie sieht das Gesicht aus?",
+   "optionen": [
+    {
+     "text": "Voll und rotwangig, mit kleinen Äuglein",
+     "richtig": true
+    },
+    {
+     "text": "Mit schwarzem Vollbart"
+    },
+    {
+     "text": "Mit Zinnober bemalt"
+    }
+   ],
+   "tipps": [
+    "† Haube, rote Wangen, ein weiter Sack: Das ist Tante Droll."
+   ]
+  },
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Wie Tante Droll dem Panther entkam: Lege die Schritte in die richtige Reihenfolge.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "Schluss"
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Rudert geschickt hin und her"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Fragt, wohin man so ein Tier schießt"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Old Firehand ruft: »Ins Auge!«"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Greift zur Büchse"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Treibt das Floß mit dem Ruder zurück"
+    }
+   ],
+   "minZuege": 5,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Erst ausweichen, dann fragen, dann zielen."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Entscheide wie die Westmänner.",
+   "frage": "»Könnt Ihr Passage zahlen?«, fragt der Kapitän. Womit zahlt Tante Droll?",
+   "optionen": [
+    {
+     "text": "Mit gutem Geld oder gar mit Nuggets",
+     "richtig": true
+    },
+    {
+     "text": "Mit Biberfellen"
+    },
+    {
+     "text": "Gar nicht, sie arbeitet an Bord"
+    }
+   ],
+   "tipps": [
+    "† Tante Droll ist nicht arm."
+   ]
+  }
+ ],
+ "aufloesung": "Zwei Schüsse fielen, dann war der Panther verschwunden. »Ein Meisterschuss!«, rief Tom. »Zwei Schüsse waren es«, antwortete die Gestalt. »In jedes Auge einer. Wohin geht dieser Steamer, wenn es nötig ist?« – »Soweit er genug Wasser findet«, sagte der Kapitän. »Soll ich Euch als Mann oder als Frau heraufbefördern?« – »Als Tante, Sir. Ich bin nämlich Tante Droll, verstanden, wenn es nötig ist. Und was die Passage betrifft, so pflege ich mit gutem Gelde oder gar mit Nuggets zu bezahlen.« Die Strickleiter wurde hinabgelassen. Erst stieg der Junge hinauf, dann stieß Tante Droll das Floß fort und turnte flink wie ein Eichhörnchen an Deck, wo alle sie mit großen Augen empfingen.",
+ "belohnung": {
+  "ep": 200,
+  "perlen": 20,
+  "hinweis": "† Platzhalter",
+  "titel": "Reisender auf dem Dogfish"
+ },
+ "logbuch": {
+  "titel": "Nuggets",
+  "text": "Klumpen aus reinem Gold, wie man sie in Flüssen und Gebirgen des Westens fand. Wer mit Nuggets zahlt, kommt vermutlich aus den Goldgegenden. Sachinfo†."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss01_07b_an-deck.svg"
+}

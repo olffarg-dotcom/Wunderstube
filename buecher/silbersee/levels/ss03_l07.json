@@ -1,0 +1,153 @@
+{
+ "id": "ss03_l07",
+ "kapitel": 3,
+ "kapitelTitel": "Nächtliche Kämpfe",
+ "level": 7,
+ "titel": "Die vier Reiter",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss03_07_die-vier-reiter.svg",
+ "szene": "Kurz vor Abend waren vier Reiter der Fährte der Tramps gefolgt: Old Firehand, der schwarze Tom, Tante Droll und Fred. Im Wald war die Spur schwer zu lesen. Auf einer Grasstelle stieg Old Firehand ab und betrachtete die Halme genau. Dann wurde es finster.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Entscheide wie die Westmänner.",
+   "frage": "Die Halme sind vor einer halben Stunde getreten. Wie weit sind die Tramps voraus?",
+   "optionen": [
+    {
+     "text": "Eine englische Meile",
+     "richtig": true
+    },
+    {
+     "text": "Zehn Meilen"
+    },
+    {
+     "text": "Einen Tag"
+    }
+   ],
+   "tipps": [
+    "† Eine halbe Stunde zu Pferd im Wald ist nicht weit."
+   ],
+   "merktext": "Die Grashalme richten sich langsam wieder auf. Die Fährte wurde vor einer halben Stunde getreten. Gras zeigt mehr als Moos.",
+   "merkMs": 8000,
+   "notiz": "Old Firehand: »Die Kerls sind ungefähr eine englische Meile vor uns, denn die Fährte wurde vor einer halben Stunde getreten.« Die Grashalme gaben bessere Anhaltspunkte als das niedrige Waldmoos. Old Firehand: »Halten wir uns mehr nach rechts, vom Flusse ab, dann haben wir sie zwischen uns und dem Wasser.« Droll: »So rieche mer ihre Pferde.« Wer erschrickt, ruft fast immer in seiner Muttersprache; Old Firehand verstand: »Das ist Tonkawa!«"
+  },
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Im Dunkeln: Reite rechts vom Fluss weg und dann dem Rauchgeruch nach links zurück. So liegen die Tramps zwischen euch und dem Wasser.",
+   "breite": 6,
+   "hoehe": 8,
+   "wegpunkte": [
+    {
+     "x": 1,
+     "y": 7,
+     "name": "Fährte"
+    },
+    {
+     "x": 5,
+     "y": 4,
+     "name": "Rechts vom Fluss weg"
+    },
+    {
+     "x": 2,
+     "y": 1,
+     "name": "Rauchgeruch"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 0,
+     "y": 1,
+     "kurz": "W",
+     "name": "Fluss"
+    },
+    {
+     "x": 0,
+     "y": 2,
+     "kurz": "W",
+     "name": "Fluss"
+    },
+    {
+     "x": 0,
+     "y": 3,
+     "kurz": "W",
+     "name": "Fluss"
+    },
+    {
+     "x": 0,
+     "y": 4,
+     "kurz": "W",
+     "name": "Fluss"
+    },
+    {
+     "x": 0,
+     "y": 5,
+     "kurz": "W",
+     "name": "Fluss"
+    },
+    {
+     "x": 0,
+     "y": 6,
+     "kurz": "W",
+     "name": "Fluss"
+    },
+    {
+     "x": 1,
+     "y": 4,
+     "kurz": "T",
+     "name": "Fährte – zu nah an den Tramps"
+    },
+    {
+     "x": 2,
+     "y": 4,
+     "kurz": "T",
+     "name": "Fährte – zu nah an den Tramps"
+    },
+    {
+     "x": 1,
+     "y": 3,
+     "kurz": "T",
+     "name": "Fährte – zu nah an den Tramps"
+    }
+   ],
+   "zuglimitPuffer": 3,
+   "rasterHinweis": "† Wald frei gezeichnet",
+   "tipps": [
+    "† Nicht der Fährte nach: erst nach rechts weg, dann im Bogen zurück."
+   ],
+   "minZuege": 13
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Entscheide wie die Westmänner.",
+   "frage": "Old Firehand packt im Dunkeln einen Mann. Er ruft: »Schai nek-enokh, schai kopeia!« Wer ist es?",
+   "optionen": [
+    {
+     "text": "Der große Bär",
+     "richtig": true
+    },
+    {
+     "text": "Ein Tramp"
+    },
+    {
+     "text": "Blenter"
+    }
+   ],
+   "tipps": [
+    "† Wer erschrickt, ruft in seiner Muttersprache. Das ist Tonkawa."
+   ]
+  }
+ ],
+ "aufloesung": "»Ich bin Nintropan-hauey«, sagte der Mann. »Die Tramps haben den alten Blenter gefangen. Ich laufe zu den Rafters nach Hilfe.« Old Firehand schickte ihn weiter. Die vier banden die Pferde an und eilten zum Feuer. Da erscholl Blenters Hilferuf. Old Firehand sprang mitten unter die Tramps und schlug den Cornel nieder, bevor der zuschlagen konnte. Tom und Fred folgten, und Tante Droll schrie und wetterte mit seiner Fistelstimme wie hundert Mann. Die Tramps glaubten, eine große Übermacht sei über ihnen, und flohen in den Wald, ohne ihre Pferde. Nicht einmal eine Minute hatte alles gedauert. Von oben kamen schon die Rafters gerannt, der kleine Bär voran.",
+ "belohnung": {
+  "ep": 220,
+  "perlen": 22,
+  "hinweis": "† Platzhalter",
+  "titel": "Fährtenleser am Bärenfluss"
+ },
+ "logbuch": {
+  "titel": "Englische Meile",
+  "text": "Etwa 1,6 Kilometer. In Amerika rechnete man in englischen Meilen."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss03_07b_die-rafters-kommen.svg"
+}

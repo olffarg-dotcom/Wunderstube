@@ -1,0 +1,86 @@
+{
+ "id": "ss16_l07",
+ "kapitel": 16,
+ "kapitelTitel": "Am Silbersee",
+ "level": 7,
+ "titel": "Der Keller der Insel",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss16_07_der-keller.svg",
+ "szene": "Im alten Bau auf der Insel gab es nur einen Herd, eine Hängematte und ein Lager. Der große Bär schob das Lager beiseite. Darunter führte ein eingekerbter Baumstamm in einen Keller. Old Shatterhand stieg hinterher, und die Gefangenen wurden einzeln hinabgereicht. Er klopfte, wie zufällig, an die Wand.",
+ "sternzeit": 45,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Der Keller der Insel: Finde die fünf Stellen im Halbdunkel.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "Die Öffnung mit dem eingekerbten Baumstamm",
+     "x": 50,
+     "y": 12,
+     "r": 7
+    },
+    {
+     "id": "z2",
+     "name": "Die Luftziegelmauer ohne Tür, die hohl klingt",
+     "x": 85,
+     "y": 50,
+     "r": 8
+    },
+    {
+     "id": "z3",
+     "name": "Die Luftlöcher unter der Decke",
+     "x": 30,
+     "y": 18,
+     "r": 6
+    },
+    {
+     "id": "z4",
+     "name": "Die gefesselten Häuptlinge",
+     "x": 25,
+     "y": 65,
+     "r": 8
+    },
+    {
+     "id": "z5",
+     "name": "Die Stelle am Boden, die hohl klingt",
+     "x": 55,
+     "y": 85,
+     "r": 7
+    }
+   ],
+   "stoerer": [
+    {
+     "name": "Ein Wasserkrug",
+     "x": 70,
+     "y": 75,
+     "r": 5
+    },
+    {
+     "name": "Eine Fackel",
+     "x": 12,
+     "y": 35,
+     "r": 5
+    }
+   ],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Hier klingt nichts hohl.",
+   "tipps": [
+    "† Oben, an der Wand, am Boden – und die Gefangenen."
+   ],
+   "notiz": "»Die entgegengesetzte Seite wurde durch eine Luftziegelmauer abgeschlossen, in welcher es weder Tür noch sonstige Öffnung gab. Als der Jäger an dieselbe klopfte, klang sie dünn und hohl. Es befand sich also hinter ihr ein zweiter Keller, welcher unter dem Herdraum lag.« – Der große Bär: »Hier von der Decke aus gehen Löcher durch die Mauer des Hauses; es sind Hohlziegel eingesetzt.« – »Der Boden des Kellers klang auch hohl.«"
+  }
+ ],
+ "aufloesung": "»Sie können genugsam atmen«, sagte der große Bär. »Die alten Bewohner dieser Gegend wussten gar wohl, was sie taten.« Old Shatterhand trat fest auf: Auch der Boden klang hohl. War die Insel einst als hohles Gebäude gemauert worden? Lag da unten der Schatz? Zum Fragen blieb keine Zeit: Der Bote aus dem Canon kam auf schäumendem Pferd. Alle ritten zu Hilfe. Butler ruderte mit Ellen zur Insel.",
+ "belohnung": {
+  "ep": 160,
+  "perlen": 16,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Luftziegel",
+  "text": "Ungebrannte, in der Sonne getrocknete Lehmziegel, spanisch »Adobe«. Im trockenen Südwesten Nordamerikas baute man damit seit Jahrhunderten Häuser. Sachinfo†."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss16_07b_hohl.svg"
+}

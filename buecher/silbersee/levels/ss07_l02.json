@@ -1,0 +1,91 @@
+{
+ "id": "ss07_l02",
+ "kapitel": 7,
+ "kapitelTitel": "Im Kampf um Butlers Farm",
+ "level": 2,
+ "titel": "Drei hungrige Arbeiter",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss07_02_drei-hungrige-arbeiter.svg",
+ "szene": "Am Nachmittag zeigten sich drei Männer zu Fuß vor der Farm. »Man schickt Kundschafter voraus«, sagte Old Firehand. Alle Verteidiger versteckten sich hinter dem Haus. Die Glocke am Tor wurde gezogen. »Wir wollen um Arbeit fragen. Und wenn keine da ist, wenigstens um einen Imbiss. Wir kommen von weit her und haben Hunger.« Im ganzen Westen weist kein Farmer einen Hungrigen ab. Also ließ Old Firehand sie ein. Die drei wollten nicht beim Haus essen, sondern unbedingt am Tor.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "ueberzeugen",
+   "aufgabe": "Überführe den Mann an der Schießscharte wie Old Firehand.",
+   "gegenueber": "Der fremde Arbeiter",
+   "anzeige": "Haltung†",
+   "stufen": [
+    "ablehnend†",
+    "zögernd†",
+    "überzeugt†"
+   ],
+   "reaktion": "† Er hört zu.",
+   "runden": [
+    {
+     "einwand": "»Wir sind ehrliche und fleißige Arbeiter!«",
+     "karten": [
+      {
+       "text": "Draußen hob einer den andern hoch, damit er durch eine Schießscharte in den Hof blicken konnte.",
+       "richtig": true
+      },
+      {
+       "text": "† Ihr hattet Hunger."
+      },
+      {
+       "text": "† Ihr kamt zu Fuß."
+      }
+     ],
+     "antwort": "»Das war Neugier!«"
+    },
+    {
+     "einwand": "»Wir suchen nur Arbeit!«",
+     "karten": [
+      {
+       "text": "Ihr wolltet unbedingt nahe am Tor sitzen.",
+       "richtig": true
+      },
+      {
+       "text": "† Ihr seht müde aus."
+      },
+      {
+       "text": "† Ihr habt keine Pferde."
+      }
+     ],
+     "antwort": "»Dort ist Schatten!«"
+    },
+    {
+     "einwand": "»Ihr verdächtigt uns ohne Grund!«",
+     "karten": [
+      {
+       "text": "Ihr habt Haus und Hof scharf gemustert und euch bedeutungsvoll angesehen – und eben lugt einer zu den Reitern an der Furt hinaus.",
+       "richtig": true
+      },
+      {
+       "text": "† Ihr esst zu viel."
+      },
+      {
+       "text": "† Ihr seid zu dritt."
+      }
+     ],
+     "antwort": "Er greift in die Tasche."
+    }
+   ],
+   "tipps": [
+    "† Hunger und Fußmarsch beweisen nichts. Was sie heimlich taten, verrät sie."
+   ],
+   "festeHaltung": "Der Tramp: leugnet",
+   "notiz": "Old Firehand hatte vom oberen Stock aus mit dem Fernrohr beobachtet: Einer hob den andern, damit dieser durch eine Schießscharte in den Hof blicken konnte. Im Hof betrachteten sie Haus und Umgebung mit scharf forschenden Blicken und schauten sich dann gegenseitig bezeichnend an. Sie wollten am Tor bleiben, um es ihren Genossen zu öffnen. Später ging einer anscheinend harmlos zur nächsten Schießscharte und lugte hinaus. Draußen ritten die Tramps schnurgerade auf die Furt zu, also kannten einige von ihnen die Gegend."
+  }
+ ],
+ "aufloesung": "»Unsere Mauern sind hoch«, sagte Old Firehand. »Darum seid ihr unter dem Vorwand, Arbeit zu suchen, gekommen, um euren Kumpanen das Tor von innen zu öffnen. Aus diesem Grund habt ihr euch so nahe ans Tor gesetzt.« Als einer in die Tasche griff, hatte Old Firehand schon den Revolver in der Hand. Er ließ die drei laufen. Draußen lachten sie höhnisch: »Zähle nur nach, wie viele wir sind!« Auf ein Zeichen kamen alle Verteidiger hinter dem Haus hervor und besetzten die Schießscharten.",
+ "belohnung": {
+  "ep": 110,
+  "perlen": 11,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Gastfreundschaft im Westen",
+  "text": "Wo es keine Gasthäuser gab, bekam jeder Hungrige auf einer Farm zu essen. Einen Bedürftigen abzuweisen, galt als Schande für das Haus. Darauf bauten die Tramps."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss07_02b_ertappt.svg"
+}

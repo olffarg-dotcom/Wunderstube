@@ -1,0 +1,110 @@
+{
+ "id": "ss15_l01",
+ "kapitel": 15,
+ "kapitelTitel": "Eine Indianerschlacht",
+ "level": 1,
+ "titel": "Spuren an der Furt",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss15_01_spuren-an-der-furt.svg",
+ "szene": "Durch einen schnurgeraden, dunklen Canon erreichte der Zug das Tal des Grand River. Gegenüber mündete ein Bach: der Weg ins Tal der Hirsche. In der Furt hielt Winnetou plötzlich an. »Da drüben sind Männer geritten.« Das Gras hatte sich noch nicht ganz wieder aufgerichtet. Old Firehand, Old Shatterhand und Winnetou stiegen ab, die anderen blieben im Wasser.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Spuren an der Furt: Lege jede Spur zu dem, was sie verrät.",
+   "tafeln": [
+    {
+     "id": "weisse",
+     "name": "Weiße, keine erfahrenen Westmänner"
+    },
+    {
+     "id": "dreissig",
+     "name": "Rund dreißig Reiter – zu viele für Goldgräber"
+    },
+    {
+     "id": "graben",
+     "name": "Sie wollen graben"
+    },
+    {
+     "id": "zeit",
+     "name": "Vor etwa fünf Stunden"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Die Fährte ist breit, nicht hintereinander geritten",
+     "passt": [
+      {
+       "tafel": "weisse",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Abdrücke von etwa vierzig Pferden, davon wohl zehn Packpferde",
+     "passt": [
+      {
+       "tafel": "dreissig",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Im klaren Bachwasser der Abdruck eines Hackenstiels",
+     "passt": [
+      {
+       "tafel": "graben",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Das Gras hat sich fast aufgerichtet",
+     "passt": [
+      {
+       "tafel": "zeit",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 4,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Westmänner reiten hintereinander; Packpferde tragen keine Reiter; das Gras braucht Stunden."
+   ],
+   "notiz": "Old Shatterhand: »Indianer wären hintereinander geritten und hätten keine so breite, augenfällige Spur verursacht. Ich schätze den Trupp auf dreißig bis vierzig Personen.« – »Bei den Spuren von vierzig Pferden können wir auf vielleicht zehn Packpferde rechnen; bleiben dreißig Reiter; Goldgräber aber wandern nicht in so bedeutenden Trupps.« Winnetou: »Ehe die Reiter hinüber sind, ist einer von ihnen abgestiegen, um die Tiefe des Wassers zu untersuchen.« Old Firehand: »Mit einer Hacke, deren Stiel er in der Hand gehabt hat.« – »Sie sind vor fünf Stunden hier gewesen.«"
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Entscheide wie die Westmänner.",
+   "frage": "Wer war es?",
+   "optionen": [
+    {
+     "text": "Der rote Cornel mit seinen Tramps",
+     "richtig": true
+    },
+    {
+     "text": "Die Utahs"
+    },
+    {
+     "text": "Navajos"
+    }
+   ],
+   "tipps": [
+    "† Weiße, etwa dreißig, mit Hacken – und sie wollen zum Silbersee."
+   ]
+  }
+ ],
+ "aufloesung": "»Ja, mit einer Hacke«, sagte Winnetou. »Diese Leute wollen also nicht jagen, sondern graben. Es war der rote Cornel.« Er war am Bach hinauf geritten, den Utahs im Tal der Hirsche genau in die Arme. Old Firehand wollte ihm nach, denn der Cornel trug die gestohlene Zeichnung vom Schatz im Silbersee. Doch fünf Stunden Vorsprung waren nicht einzuholen.",
+ "belohnung": {
+  "ep": 100,
+  "perlen": 10,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Furt",
+  "text": "Eine seichte Stelle, an der man einen Fluss zu Fuß oder zu Pferd durchqueren kann. Winnetou kennt sie: Das Wasser berührt nicht einmal die Sänfte."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss15_01b_der-hackenstiel.svg"
+}

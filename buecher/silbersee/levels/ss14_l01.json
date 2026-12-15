@@ -1,0 +1,94 @@
+{
+ "id": "ss14_l01",
+ "kapitel": 14,
+ "kapitelTitel": "Gefangen und befreit",
+ "level": 1,
+ "titel": "Der Wald des Wassers",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss14_01_wald-des-wassers.svg",
+ "szene": "Oben im Wald hielt der große Wolf an. »Aber wir haben die Pfeife des Friedens mit ihnen geraucht!«, wandte einer seiner Krieger ein. – »Wem gehörte diese Pfeife?« – »Old Shatterhand.« – »Nun, so gilt der Schwur für ihn, aber nicht für uns.« Mit dieser Ausrede ritt er nordwärts, durch eine Querschlucht und über eine mondhelle Felsenebene. Da senkte sich das Land, und mitten im nackten Stein tauchten Baumwipfel auf, unter denen viele Feuer brannten: der P'a-mow, der Wald des Wassers.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Der Wald des Wassers: Lege jede Ursache zu ihrer Wirkung. Eine Karte passt nirgends.",
+   "tafeln": [
+    {
+     "id": "sturm",
+     "name": "Die Stürme heulen darüber hin, ohne ihn zu treffen"
+    },
+    {
+     "id": "see",
+     "name": "Es bildet sich eine Art See"
+    },
+    {
+     "id": "wurzel",
+     "name": "Die Wurzeln finden fruchtbaren Boden"
+    },
+    {
+     "id": "utahs",
+     "name": "Hier versammeln sich die Utahs aller Stämme"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Der Boden liegt in einer Senke",
+     "passt": [
+      {
+       "tafel": "sturm",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Regen und Schnee sammeln sich in der Senke",
+     "passt": [
+      {
+       "tafel": "see",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Das Wasser löst das Erdreich auf",
+     "passt": [
+      {
+       "tafel": "wurzel",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Wald, Wasser und Schutz",
+     "passt": [
+      {
+       "tafel": "utahs",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "»Die Utahs haben den Wald gepflanzt«",
+     "passt": []
+    }
+   ],
+   "minZuege": 4,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Senke → Schutz, Wasser → See, aufgelöste Erde → Wurzeln."
+   ],
+   "notiz": "»Dieser Wald verdankte sein Dasein einzig nur der Senkung des Bodens. Die Stürme heulten darüber hin, ohne ihn zu treffen, und die Niederschläge konnten sich sammeln, um eine Art See zu bilden, dessen Wasser das Erdreich auflöste und für die Wurzeln fruchtbar machte. Das war der P'a-mow, der Wald des Wassers.« – »Das war der Ort, an welchem sich die Scharen der Utahs aller Stämme zum Kriegszuge zu versammeln hatten.«"
+  }
+ ],
+ "aufloesung": "Am Feuer am See saßen vier Häuptlinge mit Adlerfedern. Der älteste, Nanap neav, war gewiss achtzig Jahre alt und saß doch so aufrecht, als wären es fünfzig weniger. »Der Baum wirft im Herbst die Blätter ab; wenn er sie aber vorher verliert, so taugt er nichts. Wo sind sie heute hin?« Der große Wolf erzählte, nicht ganz der Wahrheit gemäß. Der Alte gab ihm dreihundert Krieger: Er solle die Weißen lebendig bringen.",
+ "belohnung": {
+  "ep": 100,
+  "perlen": 10,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Adlerfeder",
+  "text": "Bei vielen Völkern der Prärie war die Adlerfeder ein Zeichen für Tapferkeit und Würde. Der große Wolf trägt sie nicht mehr, seit Old Shatterhand ihn besiegt hat. Nanap neavs Bild vom Baum, der seine Blätter zu früh verliert, ist ein harter Vorwurf."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss14_01b_der-alte-haeuptling.svg"
+}

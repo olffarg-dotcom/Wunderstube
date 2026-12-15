@@ -1,0 +1,172 @@
+{
+ "id": "ss15_l04",
+ "kapitel": 15,
+ "kapitelTitel": "Eine Indianerschlacht",
+ "level": 4,
+ "titel": "Der Weg, den keiner kennt",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss15_04_der-weg-den-keiner-kennt.svg",
+ "szene": "Hinter der Wiese kam ein Labyrinth aus Schluchten und dann eine öde Klüftung voller Felstrümmer, als sei hier einst ein riesiger Tunnel eingestürzt. »In zwei Stunden senkt sich dieses Steingewirr in das große, grüne Tal der Hirsche nieder«, sagte Winnetou. »Wir aber werden hier links abreiten.« Er war Jahre nicht hier gewesen und kannte doch jeden Stein.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Der Weg, den keiner kennt: Ziehe den Weg vom Steinschutt bis zum Vorhang aus Schlingpflanzen. Rechts gähnt der Abgrund.",
+   "breite": 7,
+   "hoehe": 10,
+   "wegpunkte": [
+    {
+     "x": 0,
+     "y": 9,
+     "name": "Im Steinschutt links ab"
+    },
+    {
+     "x": 1,
+     "y": 7,
+     "name": "Steil hinauf"
+    },
+    {
+     "x": 3,
+     "y": 5,
+     "name": "Über die Hochfläche"
+    },
+    {
+     "x": 4,
+     "y": 4,
+     "name": "Zwischen zwei Felstrümmern"
+    },
+    {
+     "x": 3,
+     "y": 2,
+     "name": "Riss im Fels, steil abwärts"
+    },
+    {
+     "x": 1,
+     "y": 1,
+     "name": "Felsensaal ohne Decke"
+    },
+    {
+     "x": 0,
+     "y": 0,
+     "name": "Vorhang aus Schlingpflanzen"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 6,
+     "y": 0,
+     "kurz": "A",
+     "name": "Abgrund"
+    },
+    {
+     "x": 6,
+     "y": 1,
+     "kurz": "A",
+     "name": "Abgrund"
+    },
+    {
+     "x": 6,
+     "y": 2,
+     "kurz": "A",
+     "name": "Abgrund"
+    },
+    {
+     "x": 6,
+     "y": 3,
+     "kurz": "A",
+     "name": "Abgrund"
+    },
+    {
+     "x": 6,
+     "y": 4,
+     "kurz": "A",
+     "name": "Abgrund"
+    },
+    {
+     "x": 6,
+     "y": 5,
+     "kurz": "A",
+     "name": "Abgrund"
+    },
+    {
+     "x": 6,
+     "y": 6,
+     "kurz": "A",
+     "name": "Abgrund"
+    },
+    {
+     "x": 6,
+     "y": 7,
+     "kurz": "A",
+     "name": "Abgrund"
+    },
+    {
+     "x": 6,
+     "y": 8,
+     "kurz": "A",
+     "name": "Abgrund"
+    },
+    {
+     "x": 6,
+     "y": 9,
+     "kurz": "A",
+     "name": "Abgrund"
+    },
+    {
+     "x": 5,
+     "y": 3,
+     "kurz": "A",
+     "name": "Abgrund"
+    },
+    {
+     "x": 5,
+     "y": 4,
+     "kurz": "A",
+     "name": "Abgrund"
+    },
+    {
+     "x": 5,
+     "y": 5,
+     "kurz": "A",
+     "name": "Abgrund"
+    },
+    {
+     "x": 4,
+     "y": 5,
+     "kurz": "T",
+     "name": "Felstrümmer"
+    },
+    {
+     "x": 2,
+     "y": 3,
+     "kurz": "F",
+     "name": "Fels"
+    },
+    {
+     "x": 2,
+     "y": 1,
+     "kurz": "F",
+     "name": "Fels"
+    }
+   ],
+   "zuglimitPuffer": 3,
+   "rasterHinweis": "† Felsenkarte frei gezeichnet",
+   "tipps": [
+    "† Immer am Fels entlang, nie zum Abgrund hin."
+   ],
+   "minZuege": 17,
+   "notiz": "Winnetou: »Noch fünfhundert Schritte weiter fällt der Stein so gerade wie ein Wassertropfen zur Tiefe; dazwischen liegt unten das Tal der Hirsche. Es hat nur einen bekannten Eingang und auch nur einen Ausgang, welcher hinauf nach dem Silbersee führt. Ich und Old Shatterhand sind die einzigen, welche einen weiteren Zugang kennen.« – »Der ungeheure Felsenkoloss hatte einen Riss bekommen, welcher in verschiedenen Krümmungen von oben nach unten ging.« – »Nach einigen Krümmungen standen die Männer vor einem dichten, natürlichen Vorhang von Schlingpflanzen, unter welchem das Wasser verschwand.«"
+  }
+ ],
+ "aufloesung": "Winnetou schob den Pflanzenvorhang ein wenig zur Seite: Dahinter stand dichter Wald, das Tal der Hirsche. Weiter oben im Norden brannten viele Feuer; talabwärts war es finster. Die Pferde kamen nach hinten an einen kleinen Tümpel, die Gefangenen bekamen Knebel. »Wir müssen unbedingt erfahren, wie es um den Cornel steht. Bis dahin müssen wir uns vollständig lautlos verhalten.«",
+ "belohnung": {
+  "ep": 130,
+  "perlen": 13,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Ortsgedächtnis",
+  "text": "Die Fähigkeit, sich Wege und Orte genau zu merken. Winnetou war Jahre zuvor mit Old Shatterhand auf der Flucht hier und findet den Weg trotzdem ohne Zögern."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss15_04b_der-vorhang.svg"
+}

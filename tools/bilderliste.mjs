@@ -10,13 +10,14 @@ import { join, dirname, basename } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
-const NAME = /\b((?:k\d\d_\d\d[a-z]?|(?:gk|br|ms)_\d\d[a-z]?|s\d_\d\d[a-z]?|ref)_[a-z0-9-]+|ref_[a-z0-9_-]+)\.(?:png|jpe?g|webp)\b/i;
+const NAME = /\b((?:k\d\d_\d\d[a-z]?|(?:gk|br|ms)_\d\d[a-z]?|s\d_\d\d[a-z]?|ss\d\d_\d\d[a-z]?|ref)_[a-z0-9-]+|ref_[a-z0-9_-]+)\.(?:png|jpe?g|webp)\b/i;
 // Poe-Band: Kapitelnummern 100 (Referenzen), 101 Goldkäfer, 102 Brief, 103 Maelström; Bilder unter buecher/poe/bilder/.
 const POE = { gk: 101, br: 102, ms: 103 };
+// Silbersee: 300 (Referenzen), 301–316 Kapitel 1–16 (Namen ssNN_MM_…); Bilder unter buecher/silbersee/bilder/.
 // Schatzinsel: 200 (Referenzen), 201–206 Teil I–VI (Namen sN_MM_…); Bilder unter buecher/schatzinsel/bilder/.
-const kapitelVon = b => b.name.startsWith('ref_') ? (/poe/i.test(b.quelle) ? 100 : /schatzinsel/i.test(b.quelle) ? 200 : 0)
-  : POE[b.name.slice(0, 2)] || (/^s\d_/.test(b.name) ? 200 + +b.name[1] : +b.name.slice(1, 3));
-const ordnerVon = k => k >= 200 ? 'buecher/schatzinsel/bilder/' : k >= 100 ? 'buecher/poe/bilder/' : 'bilder/kap' + String(k).padStart(2, '0') + '/';
+const kapitelVon = b => b.name.startsWith('ref_') ? (/poe/i.test(b.quelle) ? 100 : /schatzinsel/i.test(b.quelle) ? 200 : /silbersee/i.test(b.quelle) ? 300 : 0)
+  : POE[b.name.slice(0, 2)] || (/^ss\d\d_/.test(b.name) ? 300 + +b.name.slice(2, 4) : /^s\d_/.test(b.name) ? 200 + +b.name[1] : +b.name.slice(1, 3));
+const ordnerVon = k => k >= 300 ? 'buecher/silbersee/bilder/' : k >= 200 ? 'buecher/schatzinsel/bilder/' : k >= 100 ? 'buecher/poe/bilder/' : 'bilder/kap' + String(k).padStart(2, '0') + '/';
 
 function dokumente(ordner) {
   const liste = [];
@@ -60,7 +61,7 @@ function lesen(pfad) {
 
 function art(name) {
   if (name.startsWith('ref_')) return 'Referenz';
-  return /^(k\d\d|gk|br|ms)_\d\db_/.test(name) ? 'Lösung' : 'Szene';
+  return /^(k\d\d|gk|br|ms|s\d|ss\d\d)_\d\db_/.test(name) ? 'Lösung' : 'Szene';
 }
 
 function imSpiel() {

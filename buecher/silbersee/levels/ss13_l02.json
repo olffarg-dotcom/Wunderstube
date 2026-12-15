@@ -1,0 +1,85 @@
+{
+ "id": "ss13_l02",
+ "kapitel": 13,
+ "kapitelTitel": "Edelmut Old Shatterhands",
+ "level": 2,
+ "titel": "Der Wettlauf im Fernrohr",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss13_02_wettlauf-im-fernrohr.svg",
+ "szene": "Unter den Bäumen lagerten sie im weichen Moos und sahen auf das Lager. Zwei Männer rannten südwärts. Old Firehand nahm das Fernrohr: »Ein Wettlauf! Der Weiße ist ein sehr kleiner Kerl.« Winnetou: »Uff! Das ist der Hobble-Frank!« Und kurz darauf kam der Kleine zuerst zurück, ganz gemächlich, als mache er einen Spaziergang.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Der Wettlauf im Fernrohr: Entscheide wie Winnetou.",
+   "frage": "Old Firehand will offen ins Lager reiten. Was rät Winnetou?",
+   "optionen": [
+    {
+     "text": "Hierbleiben – Old Shatterhand kennt die Lage und hat einen Plan, den man stören könnte.",
+     "richtig": true
+    },
+    {
+     "text": "Hinreiten"
+    },
+    {
+     "text": "Winnetou allein hinschicken"
+    }
+   ],
+   "tipps": [
+    "† Winnetou weiß nicht, ob das Kriegsbeil auch gegen andere Völker geschliffen ist."
+   ],
+   "notiz": "Winnetou: »Old Shatterhand kennt die Verhältnisse und weiß, was er tut; wir aber kennen sie nicht und würden ihn vielleicht in der Ausführung seines Planes stören.« – »Wenn man vier oder sechs Männer verfolgt, wie viele Krieger braucht man dazu?« – »Nun, zwanzig bis dreißig.« – »Diese werden wir sehr leicht besiegen. Wenn wir uns aber den Utahs zeigen, wird der ganze Stamm hinter uns her sein.«"
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Entscheide wie Winnetou.",
+   "frage": "Frank bringt die Pferde heimlich hinter das Zelt. Was tun?",
+   "optionen": [
+    {
+     "text": "Den Utahs, die die Fliehenden verfolgen, unbemerkt folgen.",
+     "richtig": true
+    },
+    {
+     "text": "Sich an den Weg stellen und die Flüchtenden aufnehmen"
+    },
+    {
+     "text": "Ihnen entgegenreiten"
+    }
+   ],
+   "tipps": [
+    "† Die Verfolger sehen nach vorn, nicht nach hinten."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Entscheide wie Winnetou.",
+   "frage": "Warum folgen, statt sich zu zeigen?",
+   "optionen": [
+    {
+     "text": "Gegen zwanzig bis dreißig Verfolger siegt man leicht; zeigt man sich, ist der ganze Stamm hinterher.",
+     "richtig": true
+    },
+    {
+     "text": "Weil Winnetou die Utahs fürchtet"
+    },
+    {
+     "text": "Weil die Pferde müde sind"
+    }
+   ],
+   "tipps": [
+    "† »Und dann muss viel Blut fließen.«"
+   ]
+  }
+ ],
+ "aufloesung": "»Sie werden die Fährte betrachten, welche vor ihnen ist, aber nicht diejenige, welche sich hinter ihnen befindet«, sagte Winnetou. Da erscholl Geheul vom Lager, und vier Reiter jagten heraus zum oberen Ende des Sees.",
+ "belohnung": {
+  "ep": 110,
+  "perlen": 11,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Fernrohr",
+  "text": "Ein Messing-Fernrohr zum Ausziehen gehörte zur Ausrüstung erfahrener Westmänner. Es holt Ferne heran, verrät aber auch, wenn die Sonne auf der Linse blitzt. Sachinfo†."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss13_02b_spaziergang.svg"
+}

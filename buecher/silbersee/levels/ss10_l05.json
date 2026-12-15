@@ -1,0 +1,59 @@
+{
+ "id": "ss10_l05",
+ "kapitel": 10,
+ "kapitelTitel": "Am Eagle-tail",
+ "level": 5,
+ "titel": "Die Tante als General",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss10_05_die-tante-als-general.svg",
+ "szene": "An der Brücke über den Eagle-tail hielt der Bauzug. Eine dicke Gestalt in einem seltsamen Gewand trat in den Lichtschein der Feuerung. »Ich bin die Tante Droll.« – »Eine Tante! Was haben wir mit alten Tanten zu tun?« – »Erschreckt nicht so heftig. Es sind lauter Onkel hier, ich bin die einzige Tante.« Droll stieg auf die Lokomotive und wollte Anweisungen geben. Der Maschinist traute ihm nicht. »Könnt Ihr Euch ausweisen? Vielleicht seid Ihr ein Tramp!«",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "ueberzeugen",
+   "aufgabe": "Der Maschinist ist misstrauisch. Wähle Drolls Beweis.",
+   "gegenueber": "Der Maschinist",
+   "anzeige": "Haltung†",
+   "stufen": [
+    "ablehnend†",
+    "zögernd†",
+    "überzeugt†"
+   ],
+   "reaktion": "† Er hört zu.",
+   "runden": [
+    {
+     "einwand": "»Wer seid Ihr? Gehört Ihr zu den Tramps?«",
+     "karten": [
+      {
+       "text": "»Ich bin Euch über die Brücke entgegengegangen. Also wusste ich, dass Ihr kommt, und kann nicht zu den Tramps gehören.«",
+       "richtig": true
+      },
+      {
+       "text": "† »Ich bin die Tante!«"
+      },
+      {
+       "text": "† »Old Firehand! Old Firehand!«"
+      }
+     ],
+     "antwort": "»Schön, jetzt glaube ich Euch.«"
+    }
+   ],
+   "tipps": [
+    "† Wer wusste, dass der Zug kommt? Nur die eigenen Leute."
+   ],
+   "festeHaltung": "Der Maschinist: misstrauisch",
+   "notiz": "Droll: »Macht keinen Unsinn weiter. Wir halten drüben hinter dem Tunnel. Dadurch, dass ich Euch über die Brücke entgegenging, habe ich Euch doch bewiesen, dass mir Euer Kommen bekannt ist und ich also nicht zu den Tramps gehören kann.« Die Bahn überquerte den Fluss auf einer Behelfsbrücke und lief drüben direkt in einen ungefähr siebzig Meter langen Tunnel durch einen hohen Felsen."
+  }
+ ],
+ "aufloesung": "»Schön, jetzt glaube ich Euch.« Der Zug fuhr über die Brücke in den siebzig Meter langen Tunnel, so dass die hinteren Wagen draußen standen; dort kippten die Arbeiter eine Ladung Holz und Kohlen vor den Eingang. Dann fuhr er hindurch, und die zweite Ladung kam vor den Ausgang. Hinter dem Felsen brannte ein Feuer, das man unten im Tal nicht sah. Die Rafters luden alle zu einer fetten Büffelkuh »à la prairie« ein.",
+ "belohnung": {
+  "ep": 140,
+  "perlen": 14,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Behelfsbrücke",
+  "text": "Eine vorläufige Brücke, oft aus Holz, über die der Bahnbau schnell weiterkam. Später wurde sie durch eine feste ersetzt."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss10_05b_holz-vor-dem-tunnel.svg"
+}

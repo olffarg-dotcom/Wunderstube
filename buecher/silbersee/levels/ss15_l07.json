@@ -1,0 +1,47 @@
+{
+ "id": "ss15_l07",
+ "kapitel": 15,
+ "kapitelTitel": "Eine Indianerschlacht",
+ "level": 7,
+ "titel": "Der kleine Held",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss15_07_der-kleine-held.svg",
+ "szene": "Die Navajos hatten die Utahs überraschen wollen, doch die Wachen hatten Alarm geschlagen. Die Utahs waren in der Überzahl und drängten die Angreifer nach und nach aus dem Tal.† Am Feuer blieb ein einzelner Häuptling an einen Baum gelehnt stehen und rief Befehle. »Nehmen wir diesen Häuptling mit?«, fragte Old Shatterhand. Doch ehe Winnetou antworten konnte, sprang ein kleines, hinkendes Kerlchen aus dem Dunkel, schwang die Flinte, und der Häuptling lag am Boden. »Was Old Shatterhand und Old Firehand kann, das können und verschtehen wir Sachsen mehrschtenteels ooch!«",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "abfolge",
+   "aufgabe": "Der kleine Held: Merke dir Franks Bericht.",
+   "bewegungen": [
+    "Geschrei „wie wenn die Cimbern in die Teutonen eingebrochen wären“",
+    "Schüsse, Angst um die Freunde",
+    "Gewehr nehmen und heimlich hinaus",
+    "Nach rechts gehen, wohin die drei wollten",
+    "Der Häuptling steht am Baum „wie een marinierter Ölgötze“",
+    "Ein „vertikaler Klaps“, er fällt „horizontal“",
+    "Zu schwer zum Tragen – Frank setzt sich drauf",
+    "Ein Krieger zielt, Frank schlägt die Flinte zur Seite"
+   ],
+   "runden": [
+    4,
+    8
+   ],
+   "anzeigeMs": 1600,
+   "tipps": [
+    "† Lärm, Angst, hinaus – dann der Häuptling, dann der Krieger."
+   ],
+   "notiz": "Frank: »Kaum waren Sie fort, so ging een Geschrei los, als ob die Cimbern mitten in die Teutonen eingebrochen wären. Aber nachher ging das Geschieße los, und es wurde mir um Sie angst und bange. Darum nahm ich das Gewehr und huschte fort. Links wurde geschossen; nach rechts hatten Sie gewollt; ich ging also nach rechts. Da schtand der Häuptling am Boome wie een marinierter Ölgötze. Ich versetzte ihm eenen vertikalen Klaps, dass er horizontal zu Boden kam. Aber er war mir doch zu schwer, und ich setzte mich een Weilchen off sein Corpus juris. Da kam so een Franctireur geschlichen; er legte die Flinte an; ich schlug sie zur Seite, und seine Kugel flog in die Milchschtraße empor.«"
+  }
+ ],
+ "aufloesung": "»Danken Sie Gott, dass Sie den Mund geöffnet haben! Hätte ich Sie nich an Ihrer konglomeraten Schtimme erkannt, ich hätte Sie kurz und kleen geschossen.« Die beiden Bewusstlosen kamen ins Versteck. Winnetou holte vier scheu gewordene Pferde herein, für die neuen Gefangenen. Im Dunkeln wollte der Lord mit Frank wetten, um absichtlich zu verlieren – als Belohnung. Frank lehnte ab; ein Andenken aber nahm er an: eines der beiden Prachtgewehre des Lords. »Das is ja grad, als ob heut' Christbescherung wär'!«",
+ "belohnung": {
+  "ep": 160,
+  "perlen": 16,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Cimbern und Teutonen",
+  "text": "Zwei germanische Völker, die vor über 2000 Jahren nach Süden zogen und mit den Römern kämpften. Frank meint einfach: ein riesiges Getöse."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss15_07b_das-prachtgewehr.svg"
+}

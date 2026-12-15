@@ -1,0 +1,103 @@
+{
+ "id": "ss02_l03",
+ "kapitel": 2,
+ "kapitelTitel": "Die Tramps",
+ "level": 3,
+ "titel": "Haben wir uns nicht schon gesehen?",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss02_03_haben-wir-uns-gesehen.svg",
+ "szene": "Droll wollte wissen, mit wem er reiste. Er schlenderte nach vorn und blieb vor dem Cornel stehen. »Verzeihung, Sir, haben wir uns nicht schon einmal gesehen?« – »Nicht dass ich wüsste.« Droll fragte freundlich weiter, und der Cornel antwortete immer knapper.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Drolls Fragen an den Cornel: Lege sie in die richtige Reihenfolge.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "Schluss"
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Haben wir uns schon gesehen?"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Wart Ihr schon am Missouri?"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Auch nicht in Fort Sully?"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Darf ich Euren Namen erfahren?"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "»Behaltet Euren Namen für Euch, ich mag ihn nicht haben.«"
+    }
+   ],
+   "minZuege": 5,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Erst die allgemeine Frage, dann die Orte, dann der Name – und zuletzt Drolls Spott."
+   ],
+   "notiz": "Droll sprach mit den beiden Tonkawa Spanisch, weil sie das besser verstanden als Englisch. Der alte Bär antwortete: »Que sorpresa, la tia Droll – welche Überraschung, die Tante Droll.« Die beiden waren mit anderen aus ihrem Volk in New Orleans gewesen, um einzukaufen. »Sie haben ihre Kriegsbeile in die Erde gelegt und wünschen nicht, sie ausgraben zu müssen.«"
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Entscheide wie die Westmänner.",
+   "frage": "Droll begrüßt die beiden Bären. In welcher Sprache?",
+   "optionen": [
+    {
+     "text": "Spanisch",
+     "richtig": true
+    },
+    {
+     "text": "Englisch"
+    },
+    {
+     "text": "Deutsch"
+    }
+   ],
+   "tipps": [
+    "† Die Tonkawa verstehen sie besser als Englisch."
+   ]
+  }
+ ],
+ "aufloesung": "»Nur derjenige, der keine ganz ehrlichen Gründe hat, verschweigt, wie er heißt«, sagte Droll und ging. Der Cornel knirschte mit den Zähnen, aber er hielt still. Hinten saßen die beiden Bären auf einem Tabakballen. »Mira, el oso viejo y el oso mozo!«, rief Droll. »Siehe da, der alte Bär und der junge Bär!« Der alte Bär erzählte, dass er erst heimkehren werde, wenn er den Mann mit dem roten Haar bestraft habe. »Ich habe meinen Namen in der Sprache meines Volkes gesagt. Mein weißer Bruder soll ihn ihm nicht übersetzen.« Später erriet Droll, wer der Riese war: »Es gibt nur zwei berühmteste Westmänner, Old Shatterhand und Old Firehand. Den ersten kenne ich. Also seid Ihr Old Firehand!« Zum Beweis hob ihn Old Firehand am Kragen hoch, schwenkte ihn dreimal im Kreis und stellte ihn auf eine Kiste.",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 12,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Fort Sully",
+  "text": "Ein Militärposten am oberen Missouri. Solche Forts waren im Westen Treffpunkte für Soldaten, Händler und Jäger. Sachinfo†."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss02_03b_auf-die-kiste.svg"
+}

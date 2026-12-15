@@ -1,0 +1,140 @@
+{
+ "id": "ss05_l01",
+ "kapitel": 5,
+ "kapitelTitel": "Indianisches Meisterstück",
+ "level": 1,
+ "titel": "Der Reiter mit dem Korkhut",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss05_01_der-reiter-mit-dem-korkhut.svg",
+ "szene": "Die rollende Prairie lag in der Mittagssonne, Hügel auf Hügel wie ein erstarrtes grünes Meer. Da kam hinter einem Hügel ein höchst sonderbarer Reiter hervor. Er ließ sein Pferd laufen, wohin es wollte. Plötzlich rief eine Stimme, ohne dass jemand zu sehen war: »Stop, keinen Schritt weiter! Wer seid Ihr?« Der Reiter verzog keine Miene. Er zog ein fünf Fuß langes Fernrohr aus einer Blechrolle und betrachtete damit in aller Ruhe den Himmel.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Der Reiter mit dem Korkhut: Lege jede Karte auf ihre Tafel.",
+   "tafeln": [
+    {
+     "id": "kleid",
+     "name": "Kleidung"
+    },
+    {
+     "id": "gesicht",
+     "name": "Gesicht"
+    },
+    {
+     "id": "aus",
+     "name": "Ausrüstung"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Hose, Weste und Jacke aus wasserdichtem Gummistoff",
+     "passt": [
+      {
+       "tafel": "kleid",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Korkhut mit Nackentuch",
+     "passt": [
+      {
+       "tafel": "kleid",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Indianische Mokassins",
+     "passt": [
+      {
+       "tafel": "kleid",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Die Nase links weiß und gebogen, rechts dick und bunt",
+     "passt": [
+      {
+       "tafel": "gesicht",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Dünner Kehlbart",
+     "passt": [
+      {
+       "tafel": "gesicht",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Zwei riesige Vatermörder aus Gummi",
+     "passt": [
+      {
+       "tafel": "gesicht",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Rechts und links je ein Gewehr am Steigbügel",
+     "passt": [
+      {
+       "tafel": "aus",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Fernrohr in einer Blechrolle quer vor dem Sattel",
+     "passt": [
+      {
+       "tafel": "aus",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Ein breiter Gürtel mit Beuteln und zwei Taschen hinten",
+     "passt": [
+      {
+       "tafel": "aus",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Eine sehr teure Decke auf dem Pferd",
+     "passt": [
+      {
+       "tafel": "aus",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 10,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Was er trägt, was man im Gesicht sieht, und was er mitführt. Die Vatermörder sind hohe Kragen bis an die Wangen."
+   ],
+   "notiz": "Der Korkhut mit Nackentuch war ein Hut, wie ihn die englischen Offiziere in Ostindien trugen. Die Vatermörder glänzten bläulich, weil der Reiter in der Prairie Gummiwäsche trug. Die beiden Gewehre standen mit dem Kolben auf den Steigbügeln. Der Gürtel glich einer Geldkatze; hinten hingen zwei Taschen, die man für Patronentaschen halten musste."
+  }
+ ],
+ "aufloesung": "»Schiebt doch Eure Sternenröhre zusammen!«, lachte die Stimme. »Ich sitze nicht auf dem Mond.« – »Woher kommt Ihr?« – »Von Schloss Castlepool.« – »Wo ist das?« – »Auf der Landkarte von Schottland.« – »Und wohin reitet Ihr?« – »Nach Kalkutta.« – »Von welcher Profession?« – »Lord.« Dabei machte er ein Gesicht, das noch dümmer war als vorher. »Alle Wetter! Ein englischer Lord mit einer runden Hutschachtel auf dem Kopf! Den muss man sich genauer ansehen. Komm, Uncle!«",
+ "belohnung": {
+  "ep": 100,
+  "perlen": 10,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Vatermörder",
+  "text": "Ein hoher, steifer Hemdkragen mit spitzen Ecken, im 19. Jahrhundert Mode. Der Spottname kommt von der Vorstellung, die Spitzen könnten einen stechen. Sachinfo†."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss05_01b_zwei-gestalten.svg"
+}

@@ -1,0 +1,47 @@
+{
+ "id": "ss07_l03",
+ "kapitel": 7,
+ "kapitelTitel": "Im Kampf um Butlers Farm",
+ "level": 3,
+ "titel": "Der Angriff vom Fluss und aufs Tor",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss07_03_der-angriff-vom-fluss.svg",
+ "szene": "Die Kundschafter riefen den Tramps am anderen Ufer etwas zu. Die Tramps trieben ihre Pferde in den Fluss, um herüberzuschwimmen. Old Firehand verteilte die Ziele der Reihe nach, damit nicht zwei auf denselben Mann zielten. Der Uncle reimte dazu: »Sobald sie herüberkommen – werden sie aufs Korn genommen.«",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "abfolge",
+   "aufgabe": "Der Angriff vom Fluss und aufs Tor: Merke dir, was nacheinander geschah.",
+   "bewegungen": [
+    "Die Kundschafter werden abgewiesen",
+    "Die Tramps schwimmen an der Furt herüber und werden zurückgeschlagen",
+    "Die Anführer beraten sich",
+    "Die Tramps ziehen flussaufwärts, außer Schussweite, und kommen ans diesseitige Ufer",
+    "Die Verteidiger besetzen die Nordseite und ducken sich",
+    "Die Tramps galoppieren auf das Tor zu",
+    "Auf achtzig Schritt zwei Salven, die Tramps fliehen"
+   ],
+   "runden": [
+    3,
+    5,
+    7
+   ],
+   "anzeigeMs": 1600,
+   "tipps": [
+    "† Erst die Furt, dann der Umweg flussaufwärts, dann der Sturm aufs Tor."
+   ],
+   "notiz": "Old Firehand: »Sie dürfen nicht in Masse herankommen, sondern sie müssen sich zerstreuen. Lassen sie ihre Pferde zurück, um von allen vier Seiten zugleich nach der Mauer zu rennen, so sind wir zu schwach, sie zurückzuschlagen.« Die Tramps zogen flussaufwärts nach Norden, bis sie außerhalb des Schussbereichs waren, und kamen dort ans diesseitige Ufer. Old Firehand: »Das Tor können sie nicht einrennen, aber wenn sie es erreichen, können sie sich vom Sattel aus über Tor und Mauer schwingen.« Die Nordseite wurde besetzt; erst auf achtzig Schritt kam der Befehl."
+  }
+ ],
+ "aufloesung": "Die ersten Tramps, die das Ufer erreichten, fielen; die übrigen wichen zurück.† (zusammengefasst) Blenter fragte, was sie nun tun würden. »Wenn sie es klug anfangen, haben wir einen schweren Stand«, sagte Old Firehand. »Lassen sie die Pferde zurück und rennen von allen vier Seiten zugleich an die Mauer, sind wir zu schwach.« Aber die Tramps kamen in einem Haufen im Galopp gerade auf das Tor zu. »Schießt nicht eher, als bis ich es befehle!« Zwei Salven, wie zwei einzelne Schüsse, und der Angriff war abgeschlagen.",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 12,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Salve",
+  "text": "Viele Schüsse gleichzeitig auf Befehl. Old Firehand ließ zwei Salven aus Doppelgewehren abgeben, weil das die Angreifer mehr erschreckte als einzelne Schüsse."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss07_03b_abgeschlagen.svg"
+}

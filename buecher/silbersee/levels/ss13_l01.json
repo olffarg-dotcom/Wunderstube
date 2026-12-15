@@ -1,0 +1,94 @@
+{
+ "id": "ss13_l01",
+ "kapitel": 13,
+ "kapitelTitel": "Edelmut Old Shatterhands",
+ "level": 1,
+ "titel": "Winnetou kehrt zurück",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss13_01_winnetou-kehrt-zurueck.svg",
+ "szene": "Am Morgen folgte ein großer Reitertrupp dem Bach zum See der Utahs: Old Firehand, Tante Droll, Humply-Bill, der Gunstick-Uncle, der Lord, Butler mit Ellen in einer Sänfte, Jäger und Rafters. Auf der Lichtung hatten sie Spuren gefangener Weißer gefunden. Winnetou ritt als Kundschafter voraus. Jetzt kam er im Galopp zurück und winkte schon von weitem: anhalten! »Sie haben das Beil des Krieges ausgegraben.«",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Was Winnetou gesehen hat: Lege jede Beobachtung zu dem, was sie bedeutet. Eine Karte passt nirgends.",
+   "tafeln": [
+    {
+     "id": "krieg",
+     "name": "Die Utahs sind im Krieg"
+    },
+    {
+     "id": "beil",
+     "name": "Nur das Kriegsbeil vereint so viele"
+    },
+    {
+     "id": "schwimmen",
+     "name": "Ein Schwimmen um das Leben"
+    },
+    {
+     "id": "os",
+     "name": "Old Shatterhand ist bei den Gefangenen"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Kriegsfarben auf den Gesichtern",
+     "passt": [
+      {
+       "tafel": "krieg",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Etwa dreihundert Krieger, aber keine Zeit der Büffelzüge",
+     "passt": [
+      {
+       "tafel": "beil",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Die Menschen stehen still am See und blicken ins Wasser",
+     "passt": [
+      {
+       "tafel": "schwimmen",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Ein Bäumchen auf der Lichtung voller Kugellöcher",
+     "passt": [
+      {
+       "tafel": "os",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "»Ein großes Fischtreiben«",
+     "passt": []
+    }
+   ],
+   "minZuege": 4,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Die Kugellöcher kennst du aus dem Zaubergewehr-Level."
+   ],
+   "notiz": "Winnetou: »Aus den Farben, mit denen sie sich bemalt hatten, und auch daraus, dass ihrer so viele beisammen sind. Da wir uns nicht in der Jahreszeit der Büffelzüge befinden, kann es nur das Schlachtbeil sein.« – »Beim Treiben der Fische bewegen die Menschen sich vorwärts; diese aber standen still und blickten ruhig in das Wasser.« – »Als wir den Waldessaum absuchten, fand ich ein Bäumchen mit Kugellöchern. Die Kugeln stammen aus Old Shatterhands Wunderbüchse.«"
+  }
+ ],
+ "aufloesung": "»Old Shatterhand ist so pünktlich wie die Sonne oder ein Stern am Himmel«, sagte Winnetou. »Die Kugeln stammen aus seiner Wunderbüchse; ich weiß das genau.« Er hatte es schon seit gestern gewusst und geschwiegen: »Hätte ich es gesagt, so würdet ihr nicht ruhig geblieben sein.« Einzeln hintereinander, damit niemand ihre Zahl lesen konnte, umritten sie die Ebene im Schutz der Bäume bis an den Bach oberhalb des Sees.",
+ "belohnung": {
+  "ep": 100,
+  "perlen": 10,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Kundschafter",
+  "text": "Wer im Westen ein fremdes Lager erreichte, zeigte sich nicht, bevor er es heimlich beobachtet hatte – auch bei Freunden. So beschreibt es May als »Gebrauch des Westens«."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss13_01b_das-baeumchen.svg"
+}

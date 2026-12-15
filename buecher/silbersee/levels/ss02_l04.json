@@ -1,0 +1,131 @@
+{
+ "id": "ss02_l04",
+ "kapitel": 2,
+ "kapitelTitel": "Die Tramps",
+ "level": 4,
+ "titel": "Der Lauscher",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss02_04_der-lauscher.svg",
+ "szene": "Am Nachmittag winkte der Cornel den Heizer des Dampfers zu sich. Der Kapitän zahlte ihm keinen Vorschuss, und er war schlecht gelaunt. Der Cornel schenkte ihm Brandy ein und versprach ihm drei Dollar. Dafür sollte er im Salon zuhören, was Old Firehand, Tom und Droll miteinander sprachen. Der Heizer bot an, dort die Fenster zu putzen. Über eine Stunde blieb er im Salon. Dann kam er zurück und berichtete. Er sah die vier Augen nicht, die ihn und die Tramps genau beobachteten: die Augen der beiden Bären.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Was der Heizer gehört hat: Lege jede Karte zu der Person, um die es geht.",
+   "tafeln": [
+    {
+     "id": "butler",
+     "name": "Butler"
+    },
+    {
+     "id": "tom",
+     "name": "Tom"
+    },
+    {
+     "id": "droll",
+     "name": "Droll"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Ingenieur, Vater des geretteten Mädchens",
+     "passt": [
+      {
+       "tafel": "butler",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Bringt seinem Bruder in Kansas das Geld für Vieh und Getreide",
+     "passt": [
+      {
+       "tafel": "butler",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Neuntausend Dollar in Papier",
+     "passt": [
+      {
+       "tafel": "butler",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Im hohlen Griff eines alten Bowiemessers",
+     "passt": [
+      {
+       "tafel": "butler",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Hat Geld für seine Rafters",
+     "passt": [
+      {
+       "tafel": "tom",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Seine Leute fällen Bäume am Black-bear-Fluss",
+     "passt": [
+      {
+       "tafel": "tom",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Will lange in den Bergen bleiben und Blockhäuser bauen",
+     "passt": [
+      {
+       "tafel": "tom",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Hat eine Menge Nuggets bei sich",
+     "passt": [
+      {
+       "tafel": "droll",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Reist mit dem Jungen Fred",
+     "passt": [
+      {
+       "tafel": "droll",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 9,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Das Messer gehört zu Butler, die Rafters zu Tom, die Nuggets und Fred zu Droll."
+   ],
+   "notiz": "Der Heizer über das Versteck: »So ein altes, schlechtes Messer nimmt selbst der ärgste Räuber seinem Opfer nicht, weil er dem Beraubten doch wenigstens ein Werkzeug lassen muss.« Wohin Old Firehand und Butler wollten, wurde nicht gesagt: »Das wollte auch der Schwarzbärtige wissen, aber Old Firehand sagte ihm, dass er es später erfahren werde.« Die Schlafkammer der Heizer unter Deck war durch eine Treppe mit dem Kielraum verbunden und nicht verschließbar."
+  }
+ ],
+ "aufloesung": "Butler hatte das Messerversteck nur heimlich gezeigt und dem Heizer den Rücken zugekehrt. Aber der Heizer hatte alles im Spiegel gesehen. Der Gürtel war unter der Weste, das Messer hing in einer Ledertasche an der linken Seite. Auch die Kabinen wusste er: »In Nummer eins schläft der Ingenieur, Nummer zwei hat Old Firehand, Nummer drei Tom, Nummer vier die Tante Droll und Nummer fünf der kleine Fred. Auf der Steuerbordseite.« Der Cornel tat gleichgültig und gab ihm seine drei Dollar. Doch als der Heizer gegangen war, lächelte er überlegen. »Neuntausend Dollar in Banknoten! Das ist eine tüchtige Summe.«",
+ "belohnung": {
+  "ep": 130,
+  "perlen": 13,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Bowiemesser",
+  "text": "Ein großes Jagdmesser, wie es im amerikanischen Westen fast jeder trug. Sachinfo†."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss02_04b_das-messer.svg"
+}

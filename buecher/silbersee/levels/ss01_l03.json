@@ -1,0 +1,135 @@
+{
+ "id": "ss01_l03",
+ "kapitel": 1,
+ "kapitelTitel": "Der schwarze Panther",
+ "level": 3,
+ "titel": "Das Pantherchen",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss01_03_das-pantherchen.svg",
+ "szene": "Der Cornel holte ein zweites Mal aus. Der Indianer senkte blitzschnell den Kopf, und die Hand traf den Holzkasten, an dem die beiden lehnten. Es gab einen hohlen Ton. Aus dem Kasten erscholl ein Knurren und Fauchen, dann ein donnerndes Brüllen. Der Cornel sprang zurück und ließ das Glas fallen. Damen kamen schreiend an Deck. Ein vornehm gekleideter Herr trat aus seiner Kabine. »Es ist nichts, Ladies und Mesch'schurs! Nur ein Pantherchen, ein schwarzer!«",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Der Menageriebesitzer erklärt: Lege jede Karte auf ihre Tafel. Eine Karte passt nirgends.",
+   "tafeln": [
+    {
+     "id": "tier",
+     "name": "Das Tier"
+    },
+    {
+     "id": "sicher",
+     "name": "Die Sicherheit"
+    },
+    {
+     "id": "geschaeft",
+     "name": "Das Geschäft"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Drei Jahre alt",
+     "passt": [
+      {
+       "tafel": "tier",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "In New Orleans angekommen",
+     "passt": [
+      {
+       "tafel": "tier",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Nachts mit einem ganzen Kalb gefüttert, damit er den Tag verschläft",
+     "passt": [
+      {
+       "tafel": "tier",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Im Kasten steckt ein eiserner Käfig",
+     "passt": [
+      {
+       "tafel": "sicher",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Der Kapitän verlangte, dass die Fahrgäste nichts erfahren",
+     "passt": [
+      {
+       "tafel": "sicher",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Zehn Löwen könnten den Käfig nicht zertrümmern",
+     "passt": [
+      {
+       "tafel": "sicher",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Plätze zu einem, einem halben und einem Viertel Dollar",
+     "passt": [
+      {
+       "tafel": "geschaeft",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Nur erste Plätze",
+     "passt": [
+      {
+       "tafel": "geschaeft",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Eine Fütterung als Schauspiel",
+     "passt": [
+      {
+       "tafel": "geschaeft",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Der Panther ist zahm.†",
+     "passt": []
+    }
+   ],
+   "minZuege": 9,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Alter und Futter gehören zum Tier, Käfig und Schweigen zur Sicherheit, Preise und Schau zum Geschäft."
+   ],
+   "notiz": "Boyler: »Da dieser schwarze Panther in New Orleans für mich angekommen war, begab ich mich mit meinem erfahrensten Tierbändiger dorthin. Der Kapitän machte die Bedingung, dass die Passagiere möglichst nicht erfahren sollten, in welcher Gesellschaft sie sich befinden. Darum fütterte ich den Panther nur des Nachts und habe ihm stets ein ganzes Kalb gegeben, damit er den ganzen Tag verschläft.« – »In dem Kasten befindet sich der eigentliche eiserne Käfig, den selbst zehn Löwen oder Panther nicht zu zertrümmern vermöchten.« – »Wir arrangieren drei Plätze, den ersten zu einem Dollar, den zweiten zu einem halben und den dritten zu einem Vierteldollar.« Niemand wollte weniger als einen Dollar zahlen, also gab es nur erste Plätze."
+  }
+ ],
+ "aufloesung": "»Ich bin der berühmte Menageriebesitzer Jonathan Boyler«, sagte der Herr und verneigte sich. Ein kleiner Gelehrter mit Brille rief, der schwarze Panther sei das gefährlichste Tier der Welt. »Werft die Bestie ins Wasser!« Doch Boyler versprach, den eisernen Käfig zu zeigen, für einen Dollar die Person. Er nahm den Hut ab und sammelte ein. Nur vier Leute an Deck hatten beim Brüllen mit keiner Wimper gezuckt: Großer, die beiden Indianer und der riesige Herr.",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 12,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Menagerie",
+  "text": "Eine reisende Tierschau. Im 19. Jahrhundert zogen solche Schauen mit Raubtieren in Käfigwagen von Stadt zu Stadt. Sachinfo†."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss01_03b_der-hut-geht-herum.svg"
+}

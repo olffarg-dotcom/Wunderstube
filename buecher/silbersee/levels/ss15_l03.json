@@ -1,0 +1,85 @@
+{
+ "id": "ss15_l03",
+ "kapitel": 15,
+ "kapitelTitel": "Eine Indianerschlacht",
+ "level": 3,
+ "titel": "Rast hinter der Felsenenge",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss15_03_rast.svg",
+ "szene": "Am Bach ging es aufwärts, bis das Tal sich hinter einer engen Felsenpforte zu einer saftigen Wiese weitete. »Das ist ein vortrefflicher Platz zum Ruhen und Essen«, sagte Winnetou. Old Firehand: »Dann aber ereilen uns die Utahs!« – »Was schadet das? Sie sollen sehen, dass wir wissen, was sie beabsichtigen.«",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Rast hinter der Felsenenge: Entscheide wie Winnetou.",
+   "frage": "Warum rasten sie hinter der Felsenenge?",
+   "optionen": [
+    {
+     "text": "Ein Wächter an der Enge sieht die Utahs von weitem, den Ort können sie nicht stürmen – und satte Pferde laufen später schneller.",
+     "richtig": true
+    },
+    {
+     "text": "Weil Winnetou müde ist"
+    },
+    {
+     "text": "Weil die Utahs ohnehin nicht folgen"
+    }
+   ],
+   "tipps": [
+    "† Rast ist hier sicher und nützlich."
+   ],
+   "notiz": "Winnetou: »Sie können uns nichts tun, denn wenn wir nur einen Mann an die Enge der Felsen stellen, wird er sie schon von weitem kommen sehen. Sie können diesen Ort nicht erstürmen.« – »Wenn wir essen und trinken, wächst unsere Kraft, die wir vielleicht brauchen werden. Und wenn wir unseren Pferden Gras und Wasser geben, können sie später schneller laufen.« – Old Shatterhand stellte seine besten Schützen ins Gesträuch, »doch sollten sie nur auf die Pferde, nicht auf die Reiter zielen«. – »Aber wir müssen aufbrechen, da sie uns doch vielleicht von der Seite beschleichen können.«"
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Entscheide wie Old Shatterhand.",
+   "frage": "Der Wächter pfeift: Die Utahs kommen. Worauf sollen die Schützen zielen?",
+   "optionen": [
+    {
+     "text": "Nur auf die Pferde, nicht auf die Reiter.",
+     "richtig": true
+    },
+    {
+     "text": "Auf die Häuptlinge"
+    },
+    {
+     "text": "In die Luft"
+    }
+   ],
+   "tipps": [
+    "† Man will sie aufhalten, nicht töten."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Entscheide wie Old Shatterhand.",
+   "frage": "Die Utahs sind geflohen. Was jetzt?",
+   "optionen": [
+    {
+     "text": "Sofort aufbrechen – sie könnten seitlich heranschleichen.",
+     "richtig": true
+    },
+    {
+     "text": "Hierbleiben und übernachten"
+    },
+    {
+     "text": "Ihnen nachsetzen"
+    }
+   ],
+   "tipps": [
+    "† Jetzt folgen sie vorsichtig und langsam."
+   ]
+  }
+ ],
+ "aufloesung": "Ein Schuss, dann zwanzig. Getroffene Pferde bäumten sich und rannten zurück, der Zug der Utahs geriet in Unordnung, und mit einem Geheul verschwanden sie. »Die wissen nun, dass wir auf unserer Hut sind und ihre Gedanken kennen«, sagte Old Shatterhand. Vorher hatte der Lord noch in seinem Buch gerechnet: »Wollen wir wetten, dass ich Euch schon tausend Dollar schulde?« – »Ich wette nicht«, sagte Humply-Bill.",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 12,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Gabelantilope",
+  "text": "Ein schnelles Huftier der nordamerikanischen Prärie mit gegabelten Hörnern. Unterwegs erlegt der Zug zwei davon – Proviant für den ganzen Tag. Sachinfo†."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss15_03b_nur-auf-die-pferde.svg"
+}

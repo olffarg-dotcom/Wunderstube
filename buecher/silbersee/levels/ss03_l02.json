@@ -1,0 +1,107 @@
+{
+ "id": "ss03_l02",
+ "kapitel": 3,
+ "kapitelTitel": "Nächtliche Kämpfe",
+ "level": 2,
+ "titel": "Der alte Blenter",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss03_02_der-alte-blenter.svg",
+ "szene": "Am Feuer erzählten die Rafters von Tante Droll. Der alte, graubärtige Blenter verdankte ihm sein Leben; zusammen waren sie bei den Sioux gefangen gewesen. »Eine verteufelte Erfindung, dieser Marterpfahl!«, rief einer. »Ich hasse die Indianer doppelt.« Da wurde der alte Blenter ernst. »So weißt du nicht, was du tust und was du sagst.«",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "ueberzeugen",
+   "aufgabe": "Antworte wie der alte Blenter.",
+   "gegenueber": "Ein Rafter",
+   "anzeige": "Haltung†",
+   "stufen": [
+    "ablehnend†",
+    "zögernd†",
+    "überzeugt†"
+   ],
+   "reaktion": "† Er hört zu.",
+   "runden": [
+    {
+     "einwand": "Was würdest du tun, wenn man uns hier vertreibt?",
+     "karten": [
+      {
+       "text": "Ich würde mich wehren.",
+       "richtig": true
+      },
+      {
+       "text": "† Ich würde sofort gehen."
+      },
+      {
+       "text": "† Das ist mir gleich."
+      }
+     ],
+     "antwort": "Und die Indianer dürfen das nicht?"
+    },
+    {
+     "einwand": "Gehört dir dieser Ort denn?",
+     "karten": [
+      {
+       "text": "Nein. Dieser Wald ist nicht unser Eigentum.",
+       "richtig": true
+      },
+      {
+       "text": "† Ja, ich habe ihn gefunden."
+      },
+      {
+       "text": "† Er gehört dem, der die Bäume fällt."
+      }
+     ],
+     "antwort": "Wem gehörte dann alles Land?"
+    },
+    {
+     "einwand": "Wem gehörte alles Land?",
+     "karten": [
+      {
+       "text": "Den Indianern. Es ist ihnen genommen worden.",
+       "richtig": true
+      },
+      {
+       "text": "† Niemandem, es war leer."
+      },
+      {
+       "text": "† Den Weißen, schon immer."
+      }
+     ],
+     "antwort": "Aber sie lernen nichts!"
+    },
+    {
+     "einwand": "Die Indianer lernen ja doch nichts.",
+     "karten": [
+      {
+       "text": "»Schickst du einen sechsjährigen Jungen in die Schule und schlägst ihn, wenn er nach einer Viertelstunde noch kein Professor ist?«",
+       "richtig": true
+      },
+      {
+       "text": "† Da hast du recht, man muss sie vertreiben."
+      },
+      {
+       "text": "† Davon verstehe ich nichts."
+      }
+     ],
+     "antwort": "Der Rafter schweigt nachdenklich."
+    }
+   ],
+   "tipps": [
+    "† Blenter verteidigt die Indianer: Das Land war ihres, und Lernen braucht Zeit."
+   ],
+   "festeHaltung": "Blenter: ruhig",
+   "notiz": "Blenter: »Wer die Indsmen hasst, der beurteilt sie falsch, der hat nicht darüber nachgedacht, was sie alles erduldet haben.« – »Den Indianern gehörte alles Land, es ist ihnen von uns genommen worden, und wenn sie sich wehren, wozu sie mehr Recht haben als du, so verurteilst du sie?« – »Es heißt, dass er nicht kulturfähig sei. Die Kultur aber schießt man nicht wie eine Kugel aus dem Lauf heraus; dazu gehört Zeit, viel Zeit.« Und über die Rafters selbst: »Dieser Wald, dessen Bäume wir niederschlagen und verkaufen, ist nicht unser Eigentum.«"
+  }
+ ],
+ "aufloesung": "»Ich habe bei ihnen ebenso viele gute Menschen getroffen wie bei den Weißen, ja noch viel mehr«, sagte Blenter. Dann erzählte er, was er noch nie erzählt hatte. Einst hatte er eine Farm, eine Frau und zwei Söhne. Sechs Rafters, die auf seinem Land Holz stahlen, hatten seine Familie getötet. Ihn selbst hatte ein Indianer gerettet: Winnetou, der Apache. Fünf der Täter hatten später mit dem Leben bezahlt. »Der sechste und schlimmste ist mir entkommen. Er war Rafter. Darum bin auch ich Rafter geworden. Ich denke, so treffe ich ihn am sichersten einmal.«",
+ "belohnung": {
+  "ep": 110,
+  "perlen": 11,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Winnetou",
+  "text": "Ein Häuptling der Apachen, die berühmteste Figur Karl Mays. Im Silbersee tritt er nur in Erzählungen und später selbst auf."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss03_02b_der-samariter.svg"
+}

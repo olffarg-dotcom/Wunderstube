@@ -1,0 +1,116 @@
+{
+ "id": "ss03_l05",
+ "kapitel": 3,
+ "kapitelTitel": "Nächtliche Kämpfe",
+ "level": 5,
+ "titel": "Durch das Schilf",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss03_05_durch-das-schilf.svg",
+ "szene": "Der große Bär nahm Blenter bei der Hand und führte ihn sicher durch den finsteren Wald, als wäre es heller Tag. Unten rauschte der Fluss. Nach einer Viertelstunde sahen sie den Schein eines großen Feuers. »Die Tramps sind ebenso unvorsichtig wie die Rafters«, flüsterte der Häuptling. Zwischen ihnen und dem Feuer standen Büsche und ein dichter Schilfgürtel am Bach.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Durch das Schilf: Ziehe den Weg vom Waldrand über das Schilf bis hinter den Busch am Feuer. Der Lichtkreis und die stampfenden Pferde verraten dich.",
+   "breite": 6,
+   "hoehe": 8,
+   "wegpunkte": [
+    {
+     "x": 0,
+     "y": 7,
+     "name": "Waldrand"
+    },
+    {
+     "x": 1,
+     "y": 4,
+     "name": "Schilf am Bach"
+    },
+    {
+     "x": 1,
+     "y": 1,
+     "name": "Busch am Feuer"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 3,
+     "y": 1,
+     "kurz": "F",
+     "name": "Feuer"
+    },
+    {
+     "x": 2,
+     "y": 1,
+     "kurz": "L",
+     "name": "Lichtkreis"
+    },
+    {
+     "x": 2,
+     "y": 2,
+     "kurz": "L",
+     "name": "Lichtkreis"
+    },
+    {
+     "x": 3,
+     "y": 2,
+     "kurz": "L",
+     "name": "Lichtkreis"
+    },
+    {
+     "x": 4,
+     "y": 2,
+     "kurz": "L",
+     "name": "Lichtkreis"
+    },
+    {
+     "x": 4,
+     "y": 1,
+     "kurz": "L",
+     "name": "Lichtkreis"
+    },
+    {
+     "x": 4,
+     "y": 5,
+     "kurz": "P",
+     "name": "Pferde"
+    },
+    {
+     "x": 5,
+     "y": 5,
+     "kurz": "P",
+     "name": "Pferde"
+    },
+    {
+     "x": 4,
+     "y": 6,
+     "kurz": "P",
+     "name": "Pferde"
+    },
+    {
+     "x": 2,
+     "y": 5,
+     "kurz": "O",
+     "name": "Offene Lichtung"
+    }
+   ],
+   "zuglimitPuffer": 3,
+   "rasterHinweis": "† Lagerplatz frei gezeichnet",
+   "tipps": [
+    "† Bleib links im Schilf, weit weg von den Pferden, und meide den hellen Lichtkreis."
+   ],
+   "minZuege": 7,
+   "notiz": "Hier unten gab es viele Stechmücken; deshalb hatten die Tramps ein so großes Feuer. Ihre Pferde standen seitwärts und stampften gegen die Mücken. Der große Bär legte mit dem scharfen Messer das Schilf vor sich nieder, so leise, dass nicht einmal Blenter die Halme fallen hörte. So bewegten sich die Spitzen nicht, und niemand sah, dass jemand kam."
+  }
+ ],
+ "aufloesung": "So nah kamen sie, dass sie jedes Wort hörten. Ein Tramp schimpfte: Sie hätten auf dem Dogfish auf Tom warten sollen, statt diesen weiten Ritt zu machen. Da kam der Cornel zurück und warf seinen Hut auf den Boden. »Bruns ist tot.« Er erzählte, dass die beiden Bären bei den Rafters seien. »Sie kennen unseren Lagerplatz. Wir müssen sofort fort.« – »Wohin?« – »Nach dem Eagle-tail.« Auf Toms Geld wollte er verzichten und gleich die Eisenbahnkasse holen.",
+ "belohnung": {
+  "ep": 140,
+  "perlen": 14,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Eagle-tail",
+  "text": "Im Buch ein Ort an der Eisenbahn, wo die Tramps die Kasse rauben wollen. Mehr erfährt man im Kapitel »Am Eagle-tail«."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss03_05b_der-hut.svg"
+}

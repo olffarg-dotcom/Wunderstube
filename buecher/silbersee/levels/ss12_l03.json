@@ -1,0 +1,126 @@
+{
+ "id": "ss12_l03",
+ "kapitel": 12,
+ "kapitelTitel": "Auf Tod und Leben",
+ "level": 3,
+ "titel": "Vier Gegner",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss12_03_vier-gegner.svg",
+ "szene": "Am Morgen standen außerhalb des Lagers zwei Pfähle. Die vier mussten dabei sein, als Knox und Hilton nach dem Brauch der Utahs hingerichtet wurden.† Old Shatterhand bat um einen schnelleren Tod für sie und wurde abgewiesen: »Nach welcher Religion haben wir uns zu richten, nach deiner oder nach unserer? Hat eure Religion diesen Männern geboten, uns im tiefsten Frieden zu überfallen?« Dann beriet die Versammlung zwei Stunden lang über die vier Jäger.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Vier Gegner: Lege jede Karte zu dem, der kämpfen muss.",
+   "tafeln": [
+    {
+     "id": "davy",
+     "name": "Davy"
+    },
+    {
+     "id": "jemmy",
+     "name": "Jemmy"
+    },
+    {
+     "id": "frank",
+     "name": "Hobble-Frank"
+    },
+    {
+     "id": "os",
+     "name": "Old Shatterhand"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Der „rote Fisch“, der beste Schwimmer",
+     "passt": [
+      {
+       "tafel": "davy",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Um die Wette schwimmen",
+     "passt": [
+      {
+       "tafel": "davy",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Der „große Fuß“, breit wie ein Fels",
+     "passt": [
+      {
+       "tafel": "jemmy",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Rücken an Rücken gebunden ringen",
+     "passt": [
+      {
+       "tafel": "jemmy",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Der „springende Hirsch“ mit Siebenmeilenbeinen",
+     "passt": [
+      {
+       "tafel": "frank",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Um die Wette laufen",
+     "passt": [
+      {
+       "tafel": "frank",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Der große Wolf selbst",
+     "passt": [
+      {
+       "tafel": "os",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Mit Messer und Tomahawk, beide an einen Pfahl gebunden",
+     "passt": [
+      {
+       "tafel": "os",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 8,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Jeder bekommt den Gegner, der ihm am meisten überlegen scheint."
+   ],
+   "notiz": "Der große Wolf: »Hier steht Pagu-angare, der mit diesem Bleichgesicht um sein Leben schwimmen will.« – »Dieser hier ist Namboh-avaht, der mit dem dicken Bleichgesicht ringen wird. Sie werden mit den Rücken gegeneinander zusammengebunden werden. Jeder erhält ein Messer.« – »Und hier steht To-ok-tey, der bereit ist, mit diesem Bleichgesicht um das Leben zu laufen.« – »Wer kämpft mit mir?« – »Ich. Zwischen uns soll das Messer und der Tomahawk entscheiden.« Old Shatterhand: »Ich will euer Wort, dass derjenige von uns, der als Sieger hervorgeht, von euch als Freund betrachtet werden soll.«"
+  }
+ ],
+ "aufloesung": "»Die Utahs haben für jeden den Gegner gewählt, gegen den er am schwächsten ist«, sagte Old Shatterhand. Er handelte zwei Dinge aus: Wer siegt, wird von den Utahs als Freund betrachtet. Und der Sieger bekommt das Eigentum des Besiegten. Davy seufzte: »Mein Körper besteht nur aus schweren Knochen.« – »Hast du schon einmal auf dem Rücken geschwommen?«, fragte Old Shatterhand. »Vielleicht hilft uns eine List.«",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 12,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Zweikampf",
+  "text": "In vielen Abenteuerromanen des 19. Jahrhunderts entscheiden Zweikämpfe über Leben und Tod. Karl May lässt seine Helden dabei fast immer mit List statt mit Gewalt gewinnen."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss12_03b_old-shatterhand-ueberlegt.svg"
+}

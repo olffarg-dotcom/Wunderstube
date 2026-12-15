@@ -1,0 +1,173 @@
+{
+ "id": "ss14_l08",
+ "kapitel": 14,
+ "kapitelTitel": "Gefangen und befreit",
+ "level": 8,
+ "titel": "Mai ive",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss14_08_mai-ive.svg",
+ "szene": "»Bleibt dort!«, rief der große Wolf seinen Leuten zu. »Ich werde mit den Bleichgesichtern sprechen.« – »Mit dir haben wir nichts zu verhandeln«, sagte Old Shatterhand. »Weil dein Mund voller Lügen ist.« Er wandte sich an den ältesten Häuptling, Kunpui, genannt Feuerherz. Als Old Shatterhand seinen Stutzen aufhob, schrie der große Wolf: »Die Zauberflinte! Die Geister haben sie ihm durch die Luft gebracht!«",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "ueberzeugen",
+   "aufgabe": "Feuerherz soll Geiseln stellen. Überzeuge ihn wie Old Shatterhand.",
+   "gegenueber": "Feuerherz",
+   "anzeige": "Haltung†",
+   "stufen": [
+    "ablehnend†",
+    "zögernd†",
+    "überzeugt†"
+   ],
+   "reaktion": "† Er hört zu.",
+   "runden": [
+    {
+     "einwand": "»Unsere Häuptlinge sollen Geiseln sein? Welche Schande!«",
+     "karten": [
+      {
+       "text": "»Eine Geisel, die freigelassen wird, ist weniger beschämt als ein Gefangener. Wir waren eure Gefangenen, und unsere Ehre hat nicht gelitten.«",
+       "richtig": true
+      },
+      {
+       "text": "† »Das ist uns gleich.«"
+      },
+      {
+       "text": "† »Sonst töten wir sie.«"
+      }
+     ],
+     "antwort": "Feuerherz zögert."
+    },
+    {
+     "einwand": "»Und wenn wir kämpfen?«",
+     "karten": [
+      {
+       "text": "»Bei einem Kampf sterben eure Häuptlinge zuerst. Denkt an meine Zauberbüchse!«",
+       "richtig": true
+      },
+      {
+       "text": "† »Dann fliehen wir.«"
+      },
+      {
+       "text": "† »Dann ergeben wir uns.«"
+      }
+     ],
+     "antwort": "Feuerherz denkt nach."
+    },
+    {
+     "einwand": "»Wohin wollt ihr reiten?«",
+     "karten": [
+      {
+       "text": "»Ich sage es dir ehrlich: in die Book-Mountains, hinauf zum Silbersee.«",
+       "richtig": true
+      },
+      {
+       "text": "† Eine falsche Richtung angeben."
+      },
+      {
+       "text": "† »Das geht dich nichts an.«"
+      }
+     ],
+     "antwort": "Feuerherz willigt ein."
+    }
+   ],
+   "tipps": [
+    "† Ehre, Vorsicht und Ehrlichkeit. »Ich könnte dir eine Lüge sagen, aber ich verschmähe das.«"
+   ],
+   "festeHaltung": "Feuerherz: ernst",
+   "notiz": "Old Shatterhand: »Was ist schlimmer, eine Geisel zu sein, welche wieder freigelassen wird, oder ein Gefangener, der so unvorsichtig gewesen ist, sich ergreifen zu lassen? Wir sind bei euch gefangen gewesen, und doch hat dies weder unseren Ruhm noch unsere Ehre geschädigt.« – »Denkt an meine Zauberbüchse!« – »Ich könnte dir aus Vorsicht eine Lüge sagen, aber ich verschmähe das. Wir gehen in die Book-Mountains, hinauf nach dem Silbersee.« Winnetou: »Die beiden sind zwei junge Häuptlinge der Sampitsche-Utahs. Wenn wir nach dem Silbersee wollen, so geht unser Weg über den Grand River und in das Teywipah hinein. Dort lagern viele Krieger, um sich zum Zuge gegen die Navajos zu versammeln. Es sollen gleich jetzt einige Boten an sie gesendet werden. Die hiesigen Utahs werden uns folgen, damit wir zwischen die beiden Heere geraten.« Old Shatterhand: »Die Pfeife des großen Wolfes hat uns wiederholt belogen. Es wird nur aus deinem Calumet geraucht.« Und in Level 1 sagte der große Wolf: »Wem gehörte diese Pfeife? So gilt der Schwur für ihn, aber nicht für uns.«"
+  },
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Das Lichtzeichen mit der Decke: Was bedeutet die Botschaft? Lege jede Karte auf ihre Tafel.",
+   "tafeln": [
+    {
+     "id": "wer",
+     "name": "Wer"
+    },
+    {
+     "id": "wo",
+     "name": "Wo"
+    },
+    {
+     "id": "was",
+     "name": "Was geschieht"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Zwei junge Häuptlinge der Sampitsche-Utahs raten Feuerherz, mitzureiten",
+     "passt": [
+      {
+       "tafel": "wer",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Im Thal der Hirsche (Teywipah) lagern viele Krieger anderer Utah-Stämme",
+     "passt": [
+      {
+       "tafel": "wo",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Boten werden gleich zu ihnen geschickt",
+     "passt": [
+      {
+       "tafel": "was",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Die Utahs aus dem Wald folgen, damit die Weißen zwischen zwei Heere geraten",
+     "passt": [
+      {
+       "tafel": "was",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 4,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Winnetou hat mitgelesen."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Entscheide wie die Westmänner.",
+   "frage": "Feuerherz will den Frieden mit dem Calumet beschwören. Aus wessen Pfeife wird geraucht?",
+   "optionen": [
+    {
+     "text": "Aus Feuerherz’ eigener Pfeife",
+     "richtig": true
+    },
+    {
+     "text": "Aus Old Shatterhands Pfeife"
+    },
+    {
+     "text": "Gar nicht"
+    }
+   ],
+   "tipps": [
+    "† Der große Wolf hatte behauptet, Old Shatterhands Pfeife binde nur Old Shatterhand."
+   ]
+  }
+ ],
+ "aufloesung": "»Den Fehler, dass ich ihn belauscht habe«, sagte Winnetou über den Plan. Er kannte mit Old Shatterhand einen alten Felsenweg im Thal der Hirsche, den kaum je ein Mensch betreten hatte. Die Geiseln sollten erst frei sein, wenn das gefährliche Tal hinter ihnen lag. Über den großen Wolf waren sich Old Shatterhand und Winnetou einig: Wer so oft sein Wort brach, durfte nicht ungestraft bleiben. Old Shatterhand hielt Feuerherz dessen eigene Pfeife an die Lippen; der Häuptling tat seine sechs Züge. Als der Tag graute, ritt der Zug mit den gefesselten Geiseln davon. Die Utahs blieben ruhig, nur ihre finsteren Blicke folgten den Weißen.",
+ "belohnung": {
+  "ep": 300,
+  "perlen": 30,
+  "hinweis": "† Platzhalter",
+  "titel": "Befreier im Wald des Wassers"
+ },
+ "logbuch": {
+  "titel": "Zeichensprache",
+  "text": "May beschreibt, dass Indianer bei Tag mit Rauchwolken und bei Nacht mit Feuerzeichen Botschaften senden; die Abstände bedeuten etwas wie Striche und Punkte beim Telegrafen. Die Zeichen wurden oft geändert, damit Fremde sie nicht lesen konnten. Rauchzeichen gab es wirklich; Mays genaue Beschreibung ist nicht belegt†."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss14_08b_abzug-im-morgengrauen.svg"
+}

@@ -1,0 +1,144 @@
+{
+ "id": "ss14_l05",
+ "kapitel": 14,
+ "kapitelTitel": "Gefangen und befreit",
+ "level": 5,
+ "titel": "Dem Mond nach",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss14_05_dem-mond-nach.svg",
+ "szene": "Das Wasser rechts, die Felswand links, gingen die beiden eine Stunde nach Süden. Dann machte der Canon eine Wendung nach Osten. Rechts mündete ein Seitental, und genau darüber stand der Mond. »Hier müsse mer überlege, wohin mer uns wende wolle«, sagte Droll.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Dem Mond nach: Ziehe den Weg den Hauptcanon hinab bis zur Biegung, über das Wasser ins Seitental und im Bachbett nach Westen zum Wald.",
+   "breite": 7,
+   "hoehe": 9,
+   "wegpunkte": [
+    {
+     "x": 6,
+     "y": 0,
+     "name": "Hauptcanon"
+    },
+    {
+     "x": 6,
+     "y": 5,
+     "name": "Biegung"
+    },
+    {
+     "x": 3,
+     "y": 6,
+     "name": "Über das Wasser ins Seitental"
+    },
+    {
+     "x": 0,
+     "y": 6,
+     "name": "Trockenes Bachbett"
+    },
+    {
+     "x": 0,
+     "y": 2,
+     "name": "Felsenecke – der Wald"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 5,
+     "y": 0,
+     "kurz": "F",
+     "name": "Felswand"
+    },
+    {
+     "x": 5,
+     "y": 1,
+     "kurz": "F",
+     "name": "Felswand"
+    },
+    {
+     "x": 5,
+     "y": 2,
+     "kurz": "F",
+     "name": "Felswand"
+    },
+    {
+     "x": 5,
+     "y": 3,
+     "kurz": "F",
+     "name": "Felswand"
+    },
+    {
+     "x": 5,
+     "y": 4,
+     "kurz": "F",
+     "name": "Felswand"
+    },
+    {
+     "x": 6,
+     "y": 7,
+     "kurz": "U",
+     "name": "Weiter im Hauptcanon – den Utahs voraus"
+    },
+    {
+     "x": 6,
+     "y": 8,
+     "kurz": "U",
+     "name": "Weiter im Hauptcanon – den Utahs voraus"
+    },
+    {
+     "x": 1,
+     "y": 5,
+     "kurz": "F",
+     "name": "Felswand"
+    },
+    {
+     "x": 2,
+     "y": 5,
+     "kurz": "F",
+     "name": "Felswand"
+    },
+    {
+     "x": 1,
+     "y": 3,
+     "kurz": "F",
+     "name": "Felswand"
+    },
+    {
+     "x": 2,
+     "y": 3,
+     "kurz": "F",
+     "name": "Felswand"
+    },
+    {
+     "x": 3,
+     "y": 3,
+     "kurz": "F",
+     "name": "Felswand"
+    },
+    {
+     "x": 3,
+     "y": 2,
+     "kurz": "F",
+     "name": "Felswand"
+    }
+   ],
+   "zuglimitPuffer": 3,
+   "rasterHinweis": "† Felsenkarte frei gezeichnet",
+   "tipps": [
+    "† Nicht im Hauptcanon bleiben: an der Biegung ins Seitental."
+   ],
+   "minZuege": 16,
+   "notiz": "»Zwischen diesem letzteren und dem Walde gab es zwei Verbindungswege, zwei Seitentäler, ein nördliches, welches der große Wolf benutzt hatte, und ein südliches, durch welches Droll und Frank jetzt gekommen waren. Diese beiden Nebentäler bildeten mit dem Hauptcanon und dem Walde ein Rechteck.« – »Bis nach ungefähr einer Stunde der Canon eine Wendung nach Osten machte. Über dem Winkel erschien der Mond, dadurch, dass von dieser Seite ein Neben- in den Hauptcanon mündete.«"
+  }
+ ],
+ "aufloesung": "Frank wollte ins Seitental: »Weil mit absoluter Konsekration anzunehmen is, dass die Utahs im Hauptcanon bleiben werden.« Nach einer halben Stunde hörte die rechte Felswand auf, und vor ihnen lag ein Wald, ein wirklicher Wald. »Als ob er von eenem königlich sächsischen Oberförschter angelegt worden wäre!« Droll aber traute ihm nicht: Wo man sich gut verstecken kann, wissen die Indianer das auch. Er schnupperte: »Es riecht nach Rooch.« Frank: »Es is nur eene halbe Ahnung von eener Viertelschpur von Rooch.«",
+ "belohnung": {
+  "ep": 140,
+  "perlen": 14,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Konsekration",
+  "text": "Eigentlich »Weihe«. Frank meint »Konsequenz« oder »Sicherheit«. Seine verdrehten Fremdwörter sind sein Markenzeichen; Jemmy verbessert ihn sonst, aber Jemmy ist gefangen."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss14_05b_das-rechteck.svg"
+}

@@ -1,0 +1,118 @@
+{
+ "id": "ss09_l03",
+ "kapitel": 9,
+ "kapitelTitel": "List und Gegenlist",
+ "level": 3,
+ "titel": "Haller und Faller",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss09_03_haller-und-faller.svg",
+ "szene": "Nach der Mittagspause ritten zwei Männer vom Fluss her. Der eine überreichte, ohne ein Wort, den Empfehlungsbrief. Er erzählte eine wehmütige Geschichte, die zum Brief passte, aber erfunden war. Charoy nahm ihn »auf Probe« als Schreiber. »Hättet Ihr auch Arbeit für meinen Reisegefährten?« Der hieß Faller und hatte die Hand verbunden.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Haller und Faller: Lege jede Karte auf ihre Tafel.",
+   "tafeln": [
+    {
+     "id": "sagen",
+     "name": "Was die beiden sagen"
+    },
+    {
+     "id": "wahr",
+     "name": "Was in Wahrheit dahintersteckt"
+    }
+   ],
+   "karten": [
+    {
+     "text": "»Ich habe Master Haller unterwegs getroffen«",
+     "passt": [
+      {
+       "tafel": "sagen",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Faller ist der Bote des Cornel",
+     "passt": [
+      {
+       "tafel": "wahr",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "»Ich war Cowboy bei Las Animas«",
+     "passt": [
+      {
+       "tafel": "sagen",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "»Ein Messer fuhr mir durch die Hand, in zwei, drei Tagen kann ich arbeiten«",
+     "passt": [
+      {
+       "tafel": "sagen",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "So hat er Zeit, zum Eagle-tail zu reiten",
+     "passt": [
+      {
+       "tafel": "wahr",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "»Ich wohne gern im Haus«",
+     "passt": [
+      {
+       "tafel": "sagen",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Der Schreiber soll Charoy aushorchen",
+     "passt": [
+      {
+       "tafel": "wahr",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Draußen am Fenster: »Alles gut! Wenn nur auch das Ende so wie der Anfang ist!«",
+     "passt": [
+      {
+       "tafel": "wahr",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 8,
+   "zuglimitPuffer": 1,
+   "tipps": [
+    "† Was sie laut sagen, ist harmlos. Was dahintersteckt, dient dem Cornel."
+   ],
+   "notiz": "Faller: »Ich habe Master Haller unterwegs getroffen und mich ihm angeschlossen, als ich hörte, dass hier an der Bahn gearbeitet wird. Ich war längere Zeit Cowboy auf einer Farm bei Las Animas. Am letzten Tag kam ich mit einem andern in Streit, wobei mir sein Messer durch die Hand fuhr. Die Wunde ist noch nicht ganz heil.« Charoy: »Arbeit könnt Ihr zu jeder Zeit haben. Pflegt die Hand.« Old Firehand hatte vorausgesagt: »Der andere wird auch Arbeit verlangen, sie aber aus irgendeinem Grund nicht antreten, um den Ort beliebig verlassen und den Boten machen zu können.«"
+  }
+ ],
+ "aufloesung": "Charoy kam zu Old Firehand. »Ihr hattet sehr recht! Dieser Faller hat dafür gesorgt, dass er nicht arbeiten muss, sondern Zeit hat, zum Eagle-tail zu gehen.« – »Jedenfalls ist seine Hand ganz gesund. Warum habt Ihr den Schreiber erst auf fünf Uhr bestellt?« – »Weil ich ihn bis zum Schlafengehen beschäftigen soll. Fünf Stunden bis zehn Uhr, das ist schon lang genug.«",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 12,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Haller und Faller",
+  "text": "Charoy wundert sich über die »sonderbare Ähnlichkeit der Namen«. Der echte Haller ist tot; der falsche trägt nur seinen Namen und seinen Brief."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss09_03b_am-offenen-fenster.svg"
+}

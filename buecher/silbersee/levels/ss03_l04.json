@@ -1,0 +1,101 @@
+{
+ "id": "ss03_l04",
+ "kapitel": 3,
+ "kapitelTitel": "Nächtliche Kämpfe",
+ "level": 4,
+ "titel": "Die Fährte der Tramps",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss03_04_die-faehrte.svg",
+ "szene": "Leise erzählte der große Bär, wie er den Tramps gefolgt war. Nachts hatte er am Ufer des Arkansas gewartet, denn im Dunkeln kann man keiner Fährte folgen. Beim ersten Morgengrauen war die Spur deutlich zu sehen.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Die Fährte der Tramps und der beiden Bären: Lege die Schritte in die richtige Reihenfolge.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    },
+    {
+     "id": "g7",
+     "label": "Schluss"
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Im kleinen Boot ans Ufer des Arkansas"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Bis zum Morgengrauen warten"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Die Spur meidet Fort Gibson"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Zwischen Canadian und Red-fork nach Westen, dann nach Norden"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Die Tramps rauben Pferde in einem Dorf der Creek"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Die Bären kaufen zwei Pferde von Choctaw-Kriegern"
+    },
+    {
+     "id": "k7",
+     "platz": "g7",
+     "text": "Über den Red-fork und die Prairie zum Black-bear-Fluss"
+    }
+   ],
+   "minZuege": 7,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Erst an Land, dann am Fort vorbei, dann Pferde – und zuletzt zum Black-bear-Fluss."
+   ],
+   "notiz": "Der große Bär berichtete in seinem gebrochenen Englisch. Die Fährte führte, Fort Gibson vermeidend, zwischen dem Canadian und dem Red-fork nach Westen und dann wieder nach Norden. In einer der nächsten Nächte überfielen die Tramps ein Dorf der Creekindianer, um sich Pferde zu verschaffen. Am Mittag darauf begegneten die Tonkawa wandernden Choctawkriegern und kauften zwei Pferde. Dann gingen die Tramps über den Red-fork und über die offene Prairie zum Black-bear-Fluss."
+  }
+ ],
+ "aufloesung": "Der Pferdehandel mit den Choctaw hatte nach altem Brauch lange gedauert, und die Tramps hatten einen ganzen Tag Vorsprung gewonnen. Doch die Bären holten auf. Nun lagerten die Tramps eine halbe Stunde flussabwärts auf einer Lichtung. Blenter wollte sie belauschen. »Gut«, sagte der große Bär. »Aber ganz leise. Und keine Flinte, nur das Messer, das Gewehr ist im Weg.« Die anderen Rafters gingen in die Blockhütte und warteten.",
+ "belohnung": {
+  "ep": 130,
+  "perlen": 13,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Rollende Prairie",
+  "text": "So heißt das Hügelland im Osten von Kansas: Hügel neben Hügel, wie die Wogen eines grünen Meeres. Prairie bedeutet also nicht immer flaches Grasland."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss03_04b_rollende-prairie.svg"
+}

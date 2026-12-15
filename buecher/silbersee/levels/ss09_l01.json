@@ -1,0 +1,122 @@
+{
+ "id": "ss09_l01",
+ "kapitel": 9,
+ "kapitelTitel": "List und Gegenlist",
+ "level": 1,
+ "titel": "Gewalt oder List",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss09_01_gewalt-oder-list.svg",
+ "szene": "Sheridan war kein Ort, sondern eine wandernde Siedlung der Bahnarbeiter: Stein-, Erd- und Blockhütten, über deren Türen stolze Schilder wie »Hotel« und »Salon« prangten. Vor dem Haus des Ingenieurs stand ein prächtiges Pferd. »Uff! Es gehört gewiss dem Bleichgesicht, das an uns vorüberkam«, sagte Winnetou. Der Ingenieur Charoy kannte Bent Norton, aber nicht dessen Schreiber. Dann öffnete er die Tür zum Nebenzimmer, und Old Firehand trat heraus. »Es sind über zweihundert Tramps im Anzug.« Charoy fuhr auf: »Ich habe in einigen Stunden tausend Bahnarbeiter beisammen!«",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Gewalt oder List: Lege jede Karte auf ihre Tafel.",
+   "tafeln": [
+    {
+     "id": "charoy",
+     "name": "Was Charoy vorschlägt"
+    },
+    {
+     "id": "einwand",
+     "name": "Was Old Firehand einwendet"
+    },
+    {
+     "id": "statt",
+     "name": "Was Old Firehand stattdessen verlangt"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Tausend Bahnarbeiter zusammenrufen",
+     "passt": [
+      {
+       "tafel": "charoy",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Messer, Spaten und Schaufeln",
+     "passt": [
+      {
+       "tafel": "charoy",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Bis zu hundert Soldaten aus Fort Wallace",
+     "passt": [
+      {
+       "tafel": "charoy",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "»Spaten und Schaufeln gegen zweihundert Flinten?«",
+     "passt": [
+      {
+       "tafel": "einwand",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "»Das gäbe ein Blutvergießen, das ich nicht verantworten möchte«",
+     "passt": [
+      {
+       "tafel": "einwand",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "»List ist stets besser als Gewalt«",
+     "passt": [
+      {
+       "tafel": "statt",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Die Tramps dürfen nicht ahnen, dass Charoy gewarnt ist",
+     "passt": [
+      {
+       "tafel": "statt",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Die Pferde verstecken, Hartley heimlich ins Bett",
+     "passt": [
+      {
+       "tafel": "statt",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 8,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Charoy denkt an Gewalt, Old Firehand an List."
+   ],
+   "notiz": "Charoy: »Ich kann in einigen Stunden tausend Bahnarbeiter beisammen haben. Jeder hat irgendeine Schießwaffe. Schließlich tun es die Messer, die Spaten und Schaufeln auch. Und von Fort Wallace bekomme ich bis an die hundert Soldaten.« Old Firehand: »Spaten und Schaufeln gegen zweihundert Flinten? Das würde ein Blutvergießen ergeben, das ich nicht zu verantworten haben möchte. List ist da stets besser als Gewalt. Wenn ich den Feind durch List unschädlich machen kann, warum soll ich da so viele Menschenleben opfern? Zunächst dürfen die Tramps nicht ahnen, dass Ihr gewarnt seid. Auch unsere Pferde dürfen sie nicht sehen.«"
+  }
+ ],
+ "aufloesung": "Charoys schwarzer Diener† versteckte die Pferde, und Hartley bekam heimlich ein Bett und den Arzt. Als er fort war, sagte Old Firehand leise: »Ich traue diesem Arzneischwindler nicht. In seiner Erzählung gibt es einen dunklen Punkt. Ich bin überzeugt, dass er den armen Schreiber mit Absicht in den Tod geschickt hat, um sich selbst zu retten.« Dann hob Winnetou die Hand. »Wenn Winnetou nicht weiß, wie er sich verteidigen kann, so greift er lieber an.«",
+ "belohnung": {
+  "ep": 100,
+  "perlen": 10,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Endstation",
+  "text": "Wo eine neue Bahnlinie gerade endete, wuchs für einige Monate eine Siedlung aus Hütten und Zelten. Rückte die Bahn weiter, zog die Siedlung mit. Sheridan in Kansas war so ein Ort. Sachinfo†."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss09_01b_old-firehand.svg"
+}

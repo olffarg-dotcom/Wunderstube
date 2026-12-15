@@ -1,0 +1,128 @@
+{
+ "id": "ss16_l06",
+ "kapitel": 16,
+ "kapitelTitel": "Am Silbersee",
+ "level": 6,
+ "titel": "Das Geheimnis des Damms",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss16_06_das-geheimnis-des-damms.svg",
+ "szene": "Am See sagte der große Bär stolz: »Ich fürchte mich vor tausend Utahs nicht. Ich brauche nur die Hand aufzuheben, so sind sie verloren. Ihr Bleichgesichter seid sehr kluge Männer, aber auf einen solchen Gedanken würde keiner von euch kommen.« Old Shatterhands Blick ging rund über den See und die Berge. »Sage es!«, forderte der Bär.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Das Geheimnis des Damms: Lege Old Shatterhands Gedanken in die richtige Reihenfolge.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "Schluss"
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Mit Messer und Gewehr tötet man nicht tausend in Augenblicken – also durch eine Naturkraft"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Sturm nicht, Feuer auch nicht – also Wasser"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Die Leute gehen nicht in den See – der See muss zu den Leuten gehen"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Zwischen See und Canon liegt ein hoher Damm – früher floss der See nach Norden ab"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Auf dem Damm stehen uralte Bäume – er ist von Menschen gebaut"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Man kann ihn plötzlich öffnen, und der Canon wird zum reißenden Strom"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Von der Naturkraft über das Wasser zum Damm."
+   ],
+   "notiz": "»Wer nach dieser Richtung die Umgebung des Silbersees untersuchte, dem musste bald die Ansicht kommen, dass derselbe früher seinen Abfluss nicht nach Süden, sondern nach Norden gehabt hatte. Jetzt aber lag zwischen diesem und jenem eine ziemlich breite, dammartige Erhöhung. Der Damm trug Bäume, deren Alter gewiss nicht unter hundertfünfzig Jahre war.« Old Shatterhand: »Durch eine Naturkraft. Durch die Luft, also Sturm? Nein. Durch Feuer? Auch nicht. Also durch das Wasser! Werden diese Leute in den See gehen? Nein. Also muss der See zu den Leuten gehen.« – »Die Eroberer der südlichen Gegenden kamen alle von Norden.« – »Sie vergrub ihre Kostbarkeiten hier in dem Tal und errichtete den Damm, damit ein großer See entstehe, dessen Flut der unbesiegbare, stumme Wächter dieses Schatzes sei.«"
+  },
+  {
+   "mechanik": "sortieren-a",
+   "aufgabe": "Wozu wurde der Damm gebaut? Wische jede Karte in ihr Fach.",
+   "tempo": 3,
+   "faecher": [
+    {
+     "id": "ja",
+     "name": "Dazu",
+     "symbol": "✓",
+     "richtung": "links"
+    },
+    {
+     "id": "nein",
+     "name": "Nicht dazu",
+     "symbol": "✗",
+     "richtung": "rechts"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Zur Verteidigung gegen Eroberer aus dem Norden",
+     "fach": "ja"
+    },
+    {
+     "text": "Damit der See als stummer Wächter einen Schatz bedeckt",
+     "fach": "ja"
+    },
+    {
+     "text": "Zum Fischen",
+     "fach": "nein"
+    }
+   ],
+   "tipps": [
+    "† Schutz und Versteck – nicht der Fang."
+   ]
+  }
+ ],
+ "aufloesung": "Der große Bär sprang auf: »Herr, bist du allwissend?« – »Nein, aber ich denke nach.« – »Schweig, sonst enthüllst du alles! Ja, ich kann tausend Utahs ersäufen. Soll ich es tun, wenn sie kommen?« – »Um Gottes willen, nein! Es gibt noch andere Mittel: die Waffen und die Geiseln.« Die gefangenen Häuptlinge kamen auf die Insel, in einen Keller unter dem alten Bau.",
+ "belohnung": {
+  "ep": 150,
+  "perlen": 15,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Ausschlussverfahren",
+  "text": "Wer eine Möglichkeit nach der anderen prüft und ausschließt, bis nur eine übrig bleibt, denkt wie Old Shatterhand hier. Detektive in Büchern machen es ebenso."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss16_06b_der-stumme-waechter.svg"
+}

@@ -1,0 +1,127 @@
+{
+ "id": "ss13_l06",
+ "kapitel": 13,
+ "kapitelTitel": "Edelmut Old Shatterhands",
+ "level": 6,
+ "titel": "Im Felsengemach",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss13_06_im-felsengemach.svg",
+ "szene": "Es war wie ein Ritt durch die Unterwelt: kalte, schwere Luft, Dämmerung, Felswände, die oben zusammenzustoßen schienen. Eine halbe Stunde verging. Da krachte es, als würden zehn Kanonen zugleich abgeschossen. »Stürzen die Felsen ein?«, fragte Butler. – »Ein Flintenschuss«, sagte Old Firehand. »Der Augenblick ist da.«",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Das Felsengemach im Dämmerlicht. Merke dir, wer wo steht.",
+   "frage": "Wo steht Old Shatterhand?",
+   "optionen": [
+    {
+     "text": "Drüben, mit erhobenem Henrystutzen",
+     "richtig": true
+    },
+    {
+     "text": "Im Wasser"
+    },
+    {
+     "text": "Am Eingang, ohne Waffe"
+    }
+   ],
+   "tipps": [
+    "† Vorn Old Shatterhand mit Frank, im Wasser Droll."
+   ],
+   "merktext": "Drüben steht Old Shatterhand mit dem erhobenen Henrystutzen. Neben ihm kniet Hobble-Frank, damit Davy und Jemmy über ihn hinwegschießen können. Das Wasser fließt am linken Rand. Darin steht Tante Droll mit angeschlagenem Gewehr. Der Raum ist rund und bietet Platz für etwa hundert Reiter.",
+   "merkMs": 10000,
+   "notiz": "»Drüben stand Old Shatterhand mit dem erhobenen Henrystutzen, und neben ihm kniete der Hobble-Frank, damit Davy und Jemmy über ihn hinwegschießen könnten.« – »Neben ihnen hielt, da sonst kein Raum vorhanden war, die Tante Droll mit angeschlagenem Gewehr im Wasser.« – »Es war von rundlicher Gestalt und so groß, dass vielleicht hundert Reiter in demselben Platz finden konnten. Das Wasser lief am linken Rande desselben hin.«"
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was hast du gesehen?",
+   "frage": "Warum kniet Hobble-Frank?",
+   "optionen": [
+    {
+     "text": "Damit Davy und Jemmy über ihn hinwegschießen können",
+     "richtig": true
+    },
+    {
+     "text": "Er ist verwundet"
+    },
+    {
+     "text": "Er betet"
+    }
+   ],
+   "tipps": [
+    "† Vorn Old Shatterhand mit Frank, im Wasser Droll."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was hast du gesehen?",
+   "frage": "Wo fließt das Wasser?",
+   "optionen": [
+    {
+     "text": "Am linken Rand",
+     "richtig": true
+    },
+    {
+     "text": "Mitten hindurch"
+    },
+    {
+     "text": "Am rechten Rand"
+    }
+   ],
+   "tipps": [
+    "† Vorn Old Shatterhand mit Frank, im Wasser Droll."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was hast du gesehen?",
+   "frage": "Wer steht mit dem Gewehr im Wasser?",
+   "optionen": [
+    {
+     "text": "Tante Droll",
+     "richtig": true
+    },
+    {
+     "text": "Der Lord"
+    },
+    {
+     "text": "Winnetou"
+    }
+   ],
+   "tipps": [
+    "† Vorn Old Shatterhand mit Frank, im Wasser Droll."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was hast du gesehen?",
+   "frage": "Wie groß ist der Raum?",
+   "optionen": [
+    {
+     "text": "Platz für etwa hundert Reiter",
+     "richtig": true
+    },
+    {
+     "text": "Platz für zehn Reiter"
+    },
+    {
+     "text": "Platz für tausend Reiter"
+    }
+   ],
+   "tipps": [
+    "† Vorn Old Shatterhand mit Frank, im Wasser Droll."
+   ]
+  }
+ ],
+ "aufloesung": "Die fünf Vorreiter hatten im Felsengemach auf die Ihren gewartet; nun waren alle eingeschlossen. Weil die Utahs die Waffen nicht sofort senkten, fielen Schüsse; fünf von ihnen kamen ums Leben. Vorn stand Old Shatterhand, hinten Old Firehand und Winnetou. Keiner wagte mehr, sein Gewehr zu heben. Da sprang Droll aus dem Wasser, hielt dem Häuptling den Lauf an die Brust: »Wirf das Gewehr weg!« Der große Wolf starrte die dicke, fremdartige Gestalt an wie ein Gespenst und ließ es fallen, dann Tomahawk und Messer. Der Gunstick-Uncle band ihm die Hände: »An den Gürtel will ich hinten – ihm die beiden Hände binden.«",
+ "belohnung": {
+  "ep": 150,
+  "perlen": 15,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Widerhall",
+  "text": "In einer engen Felsschlucht wird jeder Laut von den Wänden vielfach zurückgeworfen. Darum klang ein einzelner Schuss wie zehn Kanonen, und darum durfte unterwegs niemand sprechen."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss13_06b_wirf-das-gewehr-weg.svg"
+}

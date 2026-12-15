@@ -1,0 +1,101 @@
+{
+ "id": "ss02_l05",
+ "kapitel": 2,
+ "kapitelTitel": "Die Tramps",
+ "level": 5,
+ "titel": "Der Plan des Cornel",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss02_05_der-plan.svg",
+ "szene": "»Wie wollen wir das Messer bekommen?«, fragten die Tramps. »Ich hole es selbst«, sagte der Cornel. »Und wenn der Ingenieur es beim Erwachen vermisst?« – »Dann sind wir fort.« – »Sollen wir hinüberschwimmen?« – »Nein.« Der Cornel zeigte auf einen Werkzeugkasten neben der Ankertaurolle. Darin lag ein großer Bohrer. »Willst du etwa das Schiff anbohren?«, fuhr einer auf. »Allerdings will ich das.«",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Der Plan des Cornel: Lege die Schritte in die richtige Reihenfolge.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    },
+    {
+     "id": "g7",
+     "label": "Schluss"
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Im Kielraum unter der Wasserlinie bohren"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Das Schiff zieht Wasser"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Der Kapitän muss ans Ufer"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Im Lärm das Messer aus Kabine eins holen"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "An Land verschwinden"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Pferde besorgen und zum Black-bear-Fluss, um Tom das Geld abzunehmen"
+    },
+    {
+     "id": "k7",
+     "platz": "g7",
+     "text": "Später die Eisenbahnkasse"
+    }
+   ],
+   "minZuege": 7,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Erst das Leck, dann der Diebstahl, dann die Flucht – und danach die nächsten Raubzüge."
+   ],
+   "notiz": "Der Cornel: »Wenn das Schiff Wasser zieht, muss ein Leck da sein, und wenn ein Leck da ist, fährt man an das Ufer.« Für den Fall, dass niemand an Land darf: »Wir binden das Messer an eine Schnur und lassen es ins Wasser hinab.« Nach der Flucht: »Zunächst nach dem Black-bear-Flusse. Wir lauern dem Schwarzbärtigen ab, um auch ihm sein Geld abzunehmen.« Die Eisenbahnkasse: »Sie wird viele, viele Tausende enthalten.«"
+  }
+ ],
+ "aufloesung": "»Daß wir alle ersaufen!«, rief einer. »Pshaw! Ich will nur den Kapitän zwingen, ans Ufer zu legen«, sagte der Cornel. »Ein Schiff sinkt sehr langsam. Das muss der Steuermann bemerken.« Neuntausend Dollar geteilt, das waren über vierhundert für jeden. Und dann war da noch der letzte große Streich. »Der droben am Silbersee?«, fragte einer zweifelnd. »Ich weiß, was ich weiß«, sagte der Cornel. »Da oben gibt es Reichtümer, die für uns alle lebenslang ausreichen.« Dann befahl er allen zu schlafen, denn in der Nacht gab es zu tun.",
+ "belohnung": {
+  "ep": 140,
+  "perlen": 14,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Kielraum",
+  "text": "Der unterste Raum eines Schiffes, direkt über dem Kiel. Dort lagen beim Dogfish Ballaststeine."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss02_05b_der-silbersee.svg"
+}

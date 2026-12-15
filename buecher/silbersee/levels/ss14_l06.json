@@ -1,0 +1,92 @@
+{
+ "id": "ss14_l06",
+ "kapitel": 14,
+ "kapitelTitel": "Gefangen und befreit",
+ "level": 6,
+ "titel": "Oben im Baum",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss14_06_oben-im-baum.svg",
+ "szene": "Hand in Hand tasteten sie sich durch den finsteren Wald auf den Rauch zu. Da erhob sich ein vielstimmiges Jubelgeheul: Die Gefangenen wurden gebracht. Am Südende des Sees kletterten die beiden auf einen hohen Baum. »Kannste klettere, Vetter?« – »Wie een Eechhörnchen!« Von oben sahen sie alles.",
+ "sternzeit": 45,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Oben im Baum: Finde die fünf Dinge im Bild.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "Das Feuer der Häuptlinge am Westufer",
+     "x": 30,
+     "y": 55,
+     "r": 7
+    },
+    {
+     "id": "z2",
+     "name": "Der große Wolf mit Adlerfedern im Schopf",
+     "x": 38,
+     "y": 50,
+     "r": 5
+    },
+    {
+     "id": "z3",
+     "name": "Die gefangenen Gefährten am Feuer",
+     "x": 22,
+     "y": 60,
+     "r": 6
+    },
+    {
+     "id": "z4",
+     "name": "Die erbeuteten Waffen bei den Häuptlingen",
+     "x": 40,
+     "y": 62,
+     "r": 5
+    },
+    {
+     "id": "z5",
+     "name": "Der Platz im Wald mit kleinem Feuer und Wächtern",
+     "x": 75,
+     "y": 40,
+     "r": 7
+    }
+   ],
+   "stoerer": [
+    {
+     "name": "Der See",
+     "x": 55,
+     "y": 75,
+     "r": 8
+    },
+    {
+     "name": "Ein Pferd",
+     "x": 85,
+     "y": 70,
+     "r": 6
+    },
+    {
+     "name": "Der Mond",
+     "x": 80,
+     "y": 10,
+     "r": 6
+    }
+   ],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Das suchen wir nicht.",
+   "tipps": [
+    "† Erst das große Feuer, dann das kleine im Wald."
+   ],
+   "notiz": "»Dieser Indianer hatte die im Gürtel verborgenen Adlerfedern hervorgeholt und wieder in den Schopf gesteckt. Er war Sieger und durfte also sein Abzeichen wieder tragen.« – »Die Gefangenen wurden nach einer kleinen offenen Stelle des Waldes gebracht, auf welcher ein Feuer brannte; ein Indianer saß dabei, um es zu unterhalten. Zwölf bewaffnete Krieger standen rundum unter den Bäumen.« – »Eben als sie von dem Baume stiegen, wurden die erbeuteten Waffen zu den Häuptlingen an das Feuer gebracht und dort niedergelegt.«"
+  }
+ ],
+ "aufloesung": "Der alte Häuptling verhöhnte Winnetou schwer. Winnetou warnte ihn ruhig; als der Alte weiterschimpfte, sprang Winnetou ihn trotz der Fesseln an, und Nanap neav war tot. Der große Wolf hielt seine Krieger zurück: Der Apache solle nicht schnell sterben. Old Shatterhand aber sagte ihm voraus: »Ich warnte dich, wenn du dein Wort abermals nicht halten solltest, so werde es dein Tod sein. Zweimal lag dein Leben in meiner Hand; zum dritten Mal wird das nicht geschehen.« Die Gefangenen wurden an eine kleine Lichtung gebracht, zwölf Wächter ringsum. Die Waffen blieben bei den Häuptlingen liegen.",
+ "belohnung": {
+  "ep": 150,
+  "perlen": 15,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Wort halten",
+  "text": "Old Shatterhand hat den großen Wolf zweimal geschont. Jedes Mal brach der Häuptling sein Versprechen. In Mays Erzählung ist Wortbruch die schwerste Schuld, schwerer als Feindschaft."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss14_06b_zwoelf-waechter.svg"
+}

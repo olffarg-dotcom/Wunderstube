@@ -1,0 +1,91 @@
+{
+ "id": "ss01_l01",
+ "kapitel": 1,
+ "kapitelTitel": "Der schwarze Panther",
+ "level": 1,
+ "titel": "Der Dogfish",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss01_01_der-dogfish.svg",
+ "szene": "Es war ein sehr heißer Junitag. Der »Dogfish«, einer der größten Dampfer auf dem Arkansas, peitschte die Fluten mit seinen mächtigen Schaufelrädern. Auf dem Deck saßen wohl zwanzig Männer im Kreis und würfelten um Schnaps. Sie waren schmutzig gekleidet, aber sehr gut bewaffnet. Ihren Anführer nannten sie Cornel. Der Steuermann sah zu ihnen hinüber. »Ich halte sie für richtige Tramps, Kapitän.« – »Wollte es ihnen nicht raten, uns zu belästigen«, sagte der Kapitän. In Lewisburg legte der Dampfer an. Drei neue Fahrgäste kamen an Bord: ein großer Weißer mit dichtem schwarzem Vollbart und zwei Indianer, ein Vater und sein Sohn.",
+ "sternzeit": 50,
+ "schritte": [
+  {
+   "mechanik": "sortieren-a",
+   "aufgabe": "Wer ist wer an Bord? Wische jede Karte in ihr Fach – oder tippe das Fach an.",
+   "tempo": 4,
+   "faecher": [
+    {
+     "id": "cornel",
+     "name": "Der Cornel",
+     "symbol": "🟥",
+     "richtung": "links"
+    },
+    {
+     "id": "bart",
+     "name": "Der Mann mit dem Vollbart",
+     "symbol": "🧔",
+     "richtung": "rechts"
+    },
+    {
+     "id": "baeren",
+     "name": "Vater und Sohn",
+     "symbol": "🪶",
+     "richtung": "oben"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Roter Kehlbart und fuchsrotes Haar",
+     "fach": "cornel"
+    },
+    {
+     "text": "Rotes Fransentuch um die Hüften",
+     "fach": "cornel"
+    },
+    {
+     "text": "Messer und zwei Pistolen im Tuch",
+     "fach": "cornel"
+    },
+    {
+     "text": "Alte, fast kahle Bibermütze",
+     "fach": "bart"
+    },
+    {
+     "text": "Hohe Wasserstiefel",
+     "fach": "bart"
+    },
+    {
+     "text": "Doppelbüchse mit angebundenem Beil",
+     "fach": "bart"
+    },
+    {
+     "text": "Bunte Zunidecken",
+     "fach": "baeren"
+    },
+    {
+     "text": "Wangen mit Zinnober rot gefärbt",
+     "fach": "baeren"
+    },
+    {
+     "text": "Langes schwarzes Haar über dem Rücken",
+     "fach": "baeren"
+    }
+   ],
+   "tipps": [
+    "† Rot gehört zum Cornel, Leder und Stiefel zum Bärtigen, Decken und Farbe zu Vater und Sohn."
+   ],
+   "notiz": "Der Cornel war lang und hager, sein Gesicht glatt rasiert und von einem borstigen roten Kehlbart umrahmt. Um die Hüften trug er ein rotes Fransentuch, darin Messer und zwei Pistolen. Der Bärtige war sehr groß und kräftig; von seinem Gesicht sah man nur Augen, Nase und den oberen Teil der Wangen. Er trug eine alte Bibermütze, graues Leinen und hohe Wasserstiefel; an seine Doppelbüchse war ein langes Beil gebunden. Die beiden Indianer, Vater und Sohn, trugen ausgefranste Leggins, gelbe Mokassins und bunt schillernde Zunidecken. Ihr schwarzes Haar fiel bis auf den Rücken, ihre Wangen waren mit Zinnober hochrot gefärbt."
+  }
+ ],
+ "aufloesung": "Der Bärtige warf einen forschenden Blick über das Deck. Als er den Cornel sah, sah er sofort wieder weg, als habe er ihn gar nicht bemerkt. Leise brummte er vor sich hin: »Behold! Wenn das nicht der rote Brinkley ist! Der Zweck, zu dem er sich eine solche Schar zusammengetrommelt hat, ist sicher kein guter.« Auch der Cornel hatte ihn gesehen und gestutzt. »Den muss ich schon einmal gesehen haben«, sagte er zu seinen Leuten. »Und zwar nicht zu meiner Freude.«",
+ "belohnung": {
+  "ep": 100,
+  "perlen": 10,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Arkansas",
+  "text": "Ein großer Fluss im Süden der Vereinigten Staaten, auf dem damals Raddampfer Fahrgäste und Fracht beförderten. Sachinfo†."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss01_01b_drei-neue-fahrgaeste.svg"
+}

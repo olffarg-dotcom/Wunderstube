@@ -1,0 +1,114 @@
+{
+ "id": "ss16_l01",
+ "kapitel": 16,
+ "kapitelTitel": "Am Silbersee",
+ "level": 1,
+ "titel": "Der Kessel, den Old Firehand kennt",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss16_01_der-kessel.svg",
+ "szene": "Nach einigen Tagen ritt der Zug durch einen trockenen Canon zwischen Sandsteinpyramiden, die blau, goldrot, gelb, olivgrün und kupfern leuchteten. Kein Halm, kein Wassertropfen. Bei zwei gewaltigen Felsenpfeilern, die sich oben aneinanderlehnten, hielt Old Firehand an: »Hier muss es sein, wo ich damals herauskam, nachdem ich die Ader gefunden hatte.« Da lenkte Winnetou schon sein Pferd hinein: »Hier beginnt ein Weg.«",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Der Kessel: Ziehe den Weg durch den Spalt, die Felsenfläche hinauf, in den Kessel und durch die Felsenenge. Im Geröll ermüden die Pferde.",
+   "breite": 6,
+   "hoehe": 9,
+   "wegpunkte": [
+    {
+     "x": 2,
+     "y": 8,
+     "name": "Spalt zwischen den Pfeilern"
+    },
+    {
+     "x": 2,
+     "y": 6,
+     "name": "Die Spalte wird breit"
+    },
+    {
+     "x": 4,
+     "y": 3,
+     "name": "Felsenfläche – oben die Kante"
+    },
+    {
+     "x": 2,
+     "y": 1,
+     "name": "Der runde Kessel"
+    },
+    {
+     "x": 0,
+     "y": 0,
+     "name": "Felsenenge zum Silbersee"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 1,
+     "y": 7,
+     "kurz": "F",
+     "name": "Fels"
+    },
+    {
+     "x": 3,
+     "y": 7,
+     "kurz": "F",
+     "name": "Fels"
+    },
+    {
+     "x": 1,
+     "y": 8,
+     "kurz": "F",
+     "name": "Fels"
+    },
+    {
+     "x": 3,
+     "y": 8,
+     "kurz": "F",
+     "name": "Fels"
+    },
+    {
+     "x": 3,
+     "y": 5,
+     "kurz": "R",
+     "name": "Geröll – Pferde ermüden"
+    },
+    {
+     "x": 2,
+     "y": 4,
+     "kurz": "R",
+     "name": "Geröll – Pferde ermüden"
+    },
+    {
+     "x": 1,
+     "y": 2,
+     "kurz": "R",
+     "name": "Geröll – Pferde ermüden"
+    },
+    {
+     "x": 3,
+     "y": 2,
+     "kurz": "K",
+     "name": "Steile Kante"
+    }
+   ],
+   "zuglimitPuffer": 3,
+   "rasterHinweis": "† Felsenkarte frei gezeichnet",
+   "tipps": [
+    "† Weg vom Geröll, über die glatte Fläche."
+   ],
+   "minZuege": 14,
+   "notiz": "Winnetou: »Diese Spalte wird erst noch enger; dann verbreitert sie sich sehr zu einer glatten Felsenfläche, welche wie eine riesige Tafel allmählich in die Höhe steigt.« – »Die obere Kante dieser Tafel fällt dann jenseits jäh in die Tiefe, in einen großen, runden Kessel, aus welchem eine schmale, viel gewundene Felsenenge hinauf in das weite, schöne Tal des Silbersees führt.« – »Die runden Steine wichen bei jedem Schritt unter den Hufen der Pferde und ermüdeten die Tiere so, dass man von Zeit zu Zeit Halt machen musste.«"
+  }
+ ],
+ "aufloesung": "Winnetou kannte den Kessel: »Es ist nichts, gar nichts da zu finden, kein Wasser, kein Gras, kein Tier.« Old Firehand lächelte: »So will ich dir beweisen, dass man doch etwas findet, etwas, was viel kostbarer ist als Wasser und Gras.« Die gefangenen Utahs wurden mit dem jungen Navajo und einigen Rafters in die Felsenenge gebracht. Sie durften nicht sehen, was nun kam.",
+ "belohnung": {
+  "ep": 100,
+  "perlen": 10,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Sandstein",
+  "text": "Ein Gestein aus zusammengepressten Sandkörnern. Eisen und andere Stoffe färben es rot, gelb, violett oder grün; Wind und Wasser schleifen daraus Türme und Pfeiler. Sachinfo†."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss16_01b_die-felsentafel.svg"
+}

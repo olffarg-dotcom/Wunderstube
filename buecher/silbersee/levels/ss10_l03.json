@@ -1,0 +1,98 @@
+{
+ "id": "ss10_l03",
+ "kapitel": 10,
+ "kapitelTitel": "Am Eagle-tail",
+ "level": 3,
+ "titel": "Zwei Späher auf der Anhöhe",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss10_03_zwei-spaeher.svg",
+ "szene": "Old Firehand suchte nach Spähern des Cornels. Ein erfahrener Jäger sucht nicht ins Blaue hinein. Er überlegt, wo der andere nach den Umständen sitzen muss: an einer Stelle, von der er Sheridan überblickt, ohne selbst gesehen zu werden. Das konnte nur eine kleine, mit Bäumen bestandene Höhe sein.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Zwei Späher auf der Anhöhe: Umgehe die Anhöhe und krieche von hinten hinauf. Die Späher blicken nach Sheridan.",
+   "breite": 6,
+   "hoehe": 8,
+   "wegpunkte": [
+    {
+     "x": 0,
+     "y": 7,
+     "name": "Aufbruch"
+    },
+    {
+     "x": 5,
+     "y": 5,
+     "name": "Abgewandte Seite"
+    },
+    {
+     "x": 3,
+     "y": 2,
+     "name": "Hinter den Spähern"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 0,
+     "y": 4,
+     "kurz": "B",
+     "name": "Blickfeld der Späher"
+    },
+    {
+     "x": 1,
+     "y": 4,
+     "kurz": "B",
+     "name": "Blickfeld der Späher"
+    },
+    {
+     "x": 2,
+     "y": 4,
+     "kurz": "B",
+     "name": "Blickfeld der Späher"
+    },
+    {
+     "x": 1,
+     "y": 5,
+     "kurz": "B",
+     "name": "Blickfeld der Späher"
+    },
+    {
+     "x": 2,
+     "y": 5,
+     "kurz": "B",
+     "name": "Blickfeld der Späher"
+    },
+    {
+     "x": 3,
+     "y": 3,
+     "kurz": "S",
+     "name": "Die Späher"
+    },
+    {
+     "x": 2,
+     "y": 3,
+     "kurz": "S",
+     "name": "Die Späher"
+    }
+   ],
+   "zuglimitPuffer": 2,
+   "rasterHinweis": "† Anhöhe frei gezeichnet",
+   "tipps": [
+    "† Nicht von vorn: erst um die Anhöhe herum, dann von hinten heran."
+   ],
+   "minZuege": 12,
+   "notiz": "»Wenn ein erfahrener Jäger jemanden beschleichen will, dessen Stellung er nicht kennt, so tut er es nicht ins Blaue hinein, sondern er überlegt sich, welchen Ort sich der Betreffende nach den Umständen gewählt haben wird.« Der eine Späher: »Es handelt sich um einen Zug hinauf in die Berge. Da oben hat vor uralten Zeiten ein Volk gewohnt, das ungeheure Schätze in den See versenkt hat. Woodward sagte, das Volk habe Tempel besessen mit massiv goldenen und silbernen Götzenbildern. Der Cornel soll eine Zeichnung besitzen, mit deren Hilfe man die Stelle genau bestimmen kann.«"
+  }
+ ],
+ "aufloesung": "Die beiden flüsterten über den Cornel. Woodward, sein Vertrauter, habe Andeutungen gemacht: Der Cornel wolle nur die Besten behalten und mit ihnen in die Berge ziehen, zu einem See, in dem ein uraltes Volk Schätze versenkt habe, goldene und silberne Götterbilder. Der Cornel besitze eine Zeichnung. Am See lebten nur zwei Indianer, der Enkel und der Urenkel dessen, von dem die Zeichnung stamme; die hielten die Tramps für leicht zu beseitigen.† »Wenn der Zug hält, wird sich jeder in die Wagen drängen«, meinte der eine. »Man traut dem Cornel nicht.«",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 12,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Späher",
+  "text": "Ein Kundschafter, der beobachtet, ohne gesehen zu werden. Wer selbst schon gespäht hat, weiß, wo ein Späher sitzen muss."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss10_03b_goldene-goetter.svg"
+}

@@ -1,0 +1,90 @@
+{
+ "id": "ss14_l04",
+ "kapitel": 14,
+ "kapitelTitel": "Gefangen und befreit",
+ "level": 4,
+ "titel": "Hasenpanier oder List?",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss14_04_hasenpanier.svg",
+ "szene": "Droll zog Frank mit sich, über das Wasser und weit den Canon hinab. Unterwegs griff Frank nach einem langen, harten Gegenstand: Old Shatterhands Henrystutzen! Als sie keine Stimmen mehr hörten, blieb Frank stehen: »Warum biste denn eegentlich fortgerannt und hast mich schmählich verführt, mitzuloofen? Haste denn gar keene Ambition im Leibe?«",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "ueberzeugen",
+   "aufgabe": "Frank ist empört. Beruhige ihn wie Droll.",
+   "gegenueber": "Hobble-Frank",
+   "anzeige": "Haltung†",
+   "stufen": [
+    "empört†",
+    "unsicher†",
+    "beruhigt†"
+   ],
+   "reaktion": "† Er hört zu.",
+   "runden": [
+    {
+     "einwand": "»Wir sind geflohen wie Hasen!«",
+     "karten": [
+      {
+       "text": "»Hätten wir uns auf die Utahs geworfen, wären wir nur mitgefangen worden.«",
+       "richtig": true
+      },
+      {
+       "text": "† »Gegen dreihundert kann man nichts machen, also lassen wir sie.«"
+      },
+      {
+       "text": "† »Die anderen sind selbst schuld.«"
+      }
+     ],
+     "antwort": "»Aber vielleicht sind sie tot!«"
+    },
+    {
+     "einwand": "»Vielleicht sind sie alle tot!«",
+     "karten": [
+      {
+       "text": "»Es fielen nur Revolverschüsse – die Gefährten leben.«",
+       "richtig": true
+      },
+      {
+       "text": "† »Dann ist es eben so.«"
+      },
+      {
+       "text": "† »Die anderen sind selbst schuld.«"
+      }
+     ],
+     "antwort": "»Und was nützt uns das?«"
+    },
+    {
+     "einwand": "»Was nützt es, dass wir frei sind?«",
+     "karten": [
+      {
+       "text": "»Frei können wir mehr für sie tun. Bei Tag suchen wir die Fährte.«",
+       "richtig": true
+      },
+      {
+       "text": "† »Wir reiten heim.«"
+      },
+      {
+       "text": "† »Gegen dreihundert kann man nichts machen.«"
+      }
+     ],
+     "antwort": "Frank fällt ein Stein vom Herzen."
+    }
+   ],
+   "tipps": [
+    "† Mitgefangen hilft keinem; frei kann man retten."
+   ],
+   "notiz": "Frank: »Wir hätten uns off diese Utahs werfen müssen.« – Droll: »Da hätte mer weiter nischt erreicht, als dass mer ooch mit gefange worde wäre.« – »Umgebrunge hat mer se nich, das schteht fest. Haste denn Schüsse gehört? Das waren Revolverschüsse. Jetzt sind wir zwee beede gerettet und könne für unsre Leute mehr thun, als wenn mer mit gefange genomme worde wäre.« – »Dann untersuche mer de Schpure und loofe so lange hinter de Indianersch her, bis mer wisse, was mer für unsre Freunde thun könne.«"
+  }
+ ],
+ "aufloesung": "»Da haste recht, Vetter, da haste recht! Es fällt mir een gewaltiger Schteen vom Herzen. Soll es etwa vom weltberühmten Hobble-Frank heeßen, dass er das Hasenpanier ergriffen habe? Bei Leibe nich!« Dann prahlte er von Moritzburg, Leipzig und den »kalospinthechromokrenen« Sachsen. »Oder gekriegt!«, sagte Droll trocken und zog ihn weiter.",
+ "belohnung": {
+  "ep": 130,
+  "perlen": 13,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Hasenpanier",
+  "text": "»Das Hasenpanier ergreifen« heißt: davonlaufen wie ein Hase, der seinen Schwanz (das »Panier«, die Fahne) zeigt. Frank verdreht es zu »angegriffen«."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss14_04b_der-stutzen.svg"
+}

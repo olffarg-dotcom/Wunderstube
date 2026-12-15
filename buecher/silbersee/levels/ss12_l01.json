@@ -1,0 +1,90 @@
+{
+ "id": "ss12_l01",
+ "kapitel": 12,
+ "kapitelTitel": "Auf Tod und Leben",
+ "level": 1,
+ "titel": "Gäste, nicht Gefangene",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss12_01_gaeste-nicht-gefangene.svg",
+ "szene": "Spät abends erreichte der Zug das Lager der Utahs an einem kleinen See, in den ein glitzernder Bergbach stürzte. Es gab viel mehr Feuer als Zelte: Hier waren Krieger aus vielen Lagern versammelt. Knox und Hilton wurden gebunden. Dann begannen die Frauen, auch um die vier Jäger zu tanzen, wie um Gefangene. Bei den Utahs war das eine der größten Beleidigungen.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "ueberzeugen",
+   "aufgabe": "Gäste, nicht Gefangene: Wehre dich wie Old Shatterhand.",
+   "gegenueber": "Der große Wolf",
+   "anzeige": "Haltung†",
+   "stufen": [
+    "ablehnend†",
+    "zögernd†",
+    "einverstanden†"
+   ],
+   "reaktion": "† Er hört zu.",
+   "runden": [
+    {
+     "einwand": "»Bindet sie!«",
+     "karten": [
+      {
+       "text": "»Sind wir gezwungen worden, mit euch zu reiten, oder haben wir es freiwillig getan?«",
+       "richtig": true
+      },
+      {
+       "text": "† »Bitte, schont uns!«"
+      },
+      {
+       "text": "† »Dann fliehen wir!«"
+      }
+     ],
+     "antwort": "Die Krieger zögern."
+    },
+    {
+     "einwand": "»Ihr seid unsere Gefangenen.«",
+     "karten": [
+      {
+       "text": "»Ich habe mit dem großen Wolf die Pfeife geraucht.«",
+       "richtig": true
+      },
+      {
+       "text": "† »Bitte, schont uns!«"
+      },
+      {
+       "text": "† »Wir fliehen bei Nacht!«"
+      }
+     ],
+     "antwort": "Der Häuptling schweigt."
+    },
+    {
+     "einwand": "»Gebt eure Waffen ab.«",
+     "karten": [
+      {
+       "text": "»Wir behalten unsere Waffen, das ist abgemacht. Und unsere Pferde bleiben beim Zelt.«",
+       "richtig": true
+      },
+      {
+       "text": "† »Nehmt sie, wir brauchen sie nicht.«"
+      },
+      {
+       "text": "† »Wer sie anrührt, stirbt!«"
+      }
+     ],
+     "antwort": "Der Häuptling erlaubt es."
+    }
+   ],
+   "tipps": [
+    "† Old Shatterhand bittet nicht und droht nicht. Er hält sich ans Versprechen und verlangt dasselbe."
+   ],
+   "notiz": "Old Shatterhand: »Was ist das? Sind wir gezwungen worden, mit euch zu reiten, oder haben wir es freiwillig getan? Wie können die Utahs uns als Gefangene behandeln? Ich habe mit dem großen Wolf die Pfeife der Beratung geraucht.« – »Doch verlange ich, dass unsere Pferde in der Nähe unseres Zeltes bleiben.« Es galt bei den Utahs als Ehrlosigkeitserklärung, Gefangene von den Frauen umtanzen zu lassen."
+  }
+ ],
+ "aufloesung": "Dass der berühmte Jäger einer solchen Übermacht so entgegentrat, imponierte den Utahs. Die Frauen hörten auf. Die vier bekamen eines der größten Zelte, und als Old Shatterhand durch die Gasse der Krieger ging, sahen sie ihn scheu und ehrfürchtig an. Der große Wolf erlaubte auch, dass die Pferde beim Zelt blieben. »Denkst du etwa, fliehen zu können? Ein vielfacher Ring von Kriegern wird dein Zelt umgeben.« – »Ich habe versprochen, eure Beratung abzuwarten.«",
+ "belohnung": {
+  "ep": 100,
+  "perlen": 10,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Ehre",
+  "text": "In vielen Erzählungen über den Westen zählt die Ehre mehr als das Leben. Wer eine Beleidigung schweigend hinnimmt, verliert sein Ansehen. Old Shatterhand weiß das und handelt danach."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss12_01b_das-zelt.svg"
+}

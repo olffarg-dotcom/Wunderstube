@@ -1,0 +1,84 @@
+{
+ "id": "ss11_l02",
+ "kapitel": 11,
+ "kapitelTitel": "In der Klemme",
+ "level": 2,
+ "titel": "Bellamadonna",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss11_02_bellamadonna.svg",
+ "szene": "Old Shatterhand ging zu einer Kolonie von Präriehunden und kam mit zwei Tieren zurück. »Solches Zeug verzehr' ich nich!«, rief Frank. »Hast du es denn schon einmal gekostet?« – »Nee!« – »Aber junge Ziege hast du gegessen? Und Kaninchen?« – »Een junges Zikkel! Mit Knobloch und Majoran, eene Delikatesse!« Am Feuer im Wald kostete Frank dann doch, verzagt. »Wirklich gar nich übel, off Ehre! Wie Karnickel.« Dabei verdrehte er, wie immer, die schönsten Fremdwörter, und Jemmy verbesserte ihn.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Bellamadonna: Lege zu jedem Wort von Hobble-Frank, was er meint.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "»Bellamadonna«"
+    },
+    {
+     "id": "g2",
+     "label": "»In Orpheusens Arme werfen«"
+    },
+    {
+     "id": "g3",
+     "label": "»Grandifloria«"
+    },
+    {
+     "id": "g4",
+     "label": "»Lapäng«"
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Belladonna, die Tollkirsche"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "In Morpheus’ Arme, also einschlafen"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Grandezza, vornehme Haltung"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Lapin, ein Kaninchen"
+    },
+    {
+     "id": "s1",
+     "platz": null,
+     "text": "Eine schöne Dame†"
+    },
+    {
+     "id": "s2",
+     "platz": null,
+     "text": "Ein Sänger aus der Sage†"
+    }
+   ],
+   "minZuege": 4,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Frank verdreht gelehrte Wörter. Hör auf den Klang."
+   ],
+   "notiz": "Frank: »Er tut doch ganz so, als ob er Bellamadonna getrunken hätte!« – »Belladonna meinst du wohl«, verbesserte Jemmy. Frank: »Wenn ich müde bin und mich in Orpheusens Arme werfen kann, so bin ich zufrieden.« – »Morpheus heißt es«, verbesserte Jemmy. Old Shatterhand: »Hast du schon einmal Lapin gegessen? Zahmer Hase, Kuhhase oder Karnickel, wie ihr in Sachsen sagt. Eigentlich heißt es Kaninchen.« Frank später: »Wenn wir also in Grandifloria auftauchen …« – »Grandezza, meinst du wohl«, verbesserte Jemmy."
+  }
+ ],
+ "aufloesung": "»Schweig!«, gebot Frank. »Belladonna hat gar keenen Sinn. Es heeßt Bellamadonna; das muss ich, der ich in Moritzburg geboren bin, doch wissen.« Und über Orpheus: »In Klotsche bei Moritzburg gab es eenen Gesangverein, der hieß ›Orpheus in der Oberwelt‹. Den kenn' ich ganz genau!« Old Shatterhand winkte Jemmy, zu schweigen, damit sie in Ruhe essen konnten. Aber eine andere Störung konnte er nicht verhindern: Von zwei Seiten kam jemand auf ihren Wald zu.",
+ "belohnung": {
+  "ep": 110,
+  "perlen": 11,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Präriehund",
+  "text": "Ein Erdhörnchen der amerikanischen Prärie, das in großen unterirdischen Kolonien lebt. Seinen Namen hat es vom bellenden Warnruf, mit einem Hund ist es nicht verwandt."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss11_02b_praeriehunde.svg"
+}

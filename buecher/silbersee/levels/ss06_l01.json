@@ -1,0 +1,122 @@
+{
+ "id": "ss06_l01",
+ "kapitel": 6,
+ "kapitelTitel": "Ein Parforceritt im Finstern",
+ "level": 1,
+ "titel": "Ein Pferd, das den Weg kennt",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss06_01_ein-pferd-das-den-weg-kennt.svg",
+ "szene": "Mit den befreiten Osagen und allen Pferden ritten Bill, Uncle und der Lord davon. Der Häuptling hörte, dass die Tramps Butlers Farm überfallen wollten. »Uff! Butler ist der Freund und Beschützer der Osagen!« Er ritt voran, und zwar im Galopp, mitten in der Nacht, durch die gleich aussehenden Hügel der rollenden Prairie. »Der Himmel ist so schwarz wie ein Sack voll Ruß«, sagte Bill. »Und doch galoppieren wir wie am hellen Tag.« Der Lord staunte. »Kann sich der Häuptling nicht verirren?«",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Ein Pferd, das den Weg kennt: Lege jede Karte auf ihre Tafel.",
+   "tafeln": [
+    {
+     "id": "weg",
+     "name": "Warum der Häuptling den Weg findet"
+    },
+    {
+     "id": "regen",
+     "name": "Warum der Regen ihnen hilft"
+    },
+    {
+     "id": "bill",
+     "name": "Was Bill selbst tun würde"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Er reitet die Fährte, die er am Nachmittag gelaufen ist",
+     "passt": [
+      {
+       "tafel": "weg",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Sein eigenes Pferd weicht keinen Schritt von dieser Fährte ab",
+     "passt": [
+      {
+       "tafel": "weg",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "»Der Häuptling riecht die Richtung«",
+     "passt": [
+      {
+       "tafel": "weg",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Das Gras richtet sich wieder auf",
+     "passt": [
+      {
+       "tafel": "regen",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Die Tramps finden morgen ihre Spur nicht",
+     "passt": [
+      {
+       "tafel": "regen",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Langsam reiten",
+     "passt": [
+      {
+       "tafel": "bill",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Jede Krümmung der Täler prüfen",
+     "passt": [
+      {
+       "tafel": "bill",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Und doch morgen an einer anderen Stelle ankommen",
+     "passt": [
+      {
+       "tafel": "bill",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 8,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Der Häuptling kennt den Weg, der Regen löscht die Spur – und Bill wäre viel langsamer."
+   ],
+   "notiz": "Bill: »Ich würde hübsch langsam reiten und die Krümmung jedes einzelnen Tales genau prüfen. Dennoch würde ich morgen früh an einer ganz andern Stelle sein.« – »Der Häuptling riecht die Richtung und den Weg förmlich. Und jetzt hat er sein eigenes Pferd wieder. Dieses Tier weicht sicher keinen Schritt von der Fährte ab, welche sein Herr heute gelaufen ist.« Der Häuptling: »Der Regen gibt dem niedergetretenen Grase die Kraft, sich bald wieder aufzurichten. Die Tramps werden also morgen früh unsere Fährte nicht wahrnehmen können.«"
+  }
+ ],
+ "aufloesung": "»Old Firehand will auch nach Butlers Farm kommen«, erzählte Bill. Da drehte sich der Häuptling im Galopp um. »Dann ist die Farm gerettet, denn der Kopf dieses Bleichgesichts ist mehr wert als die Waffen von tausend Tramps.« Leiser Regen begann zu fallen. Nach einigen Stunden fiel das Pferd des Häuptlings von selbst in Schritt und blieb stehen. »Uff! Es müssen Menschen vor uns sein. Ich rieche Rauch.« Mit Bill stieg er ab, um den nächsten Hügel zu erklimmen.",
+ "belohnung": {
+  "ep": 100,
+  "perlen": 10,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Parforceritt",
+  "text": "Ein Ritt mit voller Kraft und ohne Rücksicht auf Hindernisse, eigentlich die Hetzjagd zu Pferde. Der Lord war ein leidenschaftlicher Parforcereiter."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss06_01b_rauch.svg"
+}

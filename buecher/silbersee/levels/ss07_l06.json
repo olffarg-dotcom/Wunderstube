@@ -1,0 +1,122 @@
+{
+ "id": "ss07_l06",
+ "kapitel": 7,
+ "kapitelTitel": "Im Kampf um Butlers Farm",
+ "level": 6,
+ "titel": "Der Grizzlybär und die Präriehasen",
+ "buch": "Der Schatz im Silbersee (Karl May)",
+ "bild": "buecher/silbersee/bilder/ss07_06_der-grizzlybaer-und-die-praeriehasen.svg",
+ "szene": "Bald kamen zwei Tramps mit weißen Tüchern. Old Firehand trat vor das Tor. »Sir, wir kommen als Abgesandte, um unsere Forderungen zu stellen.« – »Seit wann wagen es die Präriehasen, zum Grizzlybären zu gehen, um ihm Befehle zu erteilen?« Er wies sie ab; nur mit dem roten Cornel wolle er sprechen. Er setzte sich ohne Gewehr auf einen Stein, halbwegs zwischen Farm und Tramps. Der Cornel kam und verbeugte sich eckig.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Der Grizzlybär und die Präriehasen: Lege jede Karte auf ihre Tafel.",
+   "tafeln": [
+    {
+     "id": "verlangt",
+     "name": "Was der Cornel verlangt"
+    },
+    {
+     "id": "bietet",
+     "name": "Was er dafür bietet"
+    },
+    {
+     "id": "antwort",
+     "name": "Was Old Firehand antwortet"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Die eingefangenen Pferde zurück",
+     "passt": [
+      {
+       "tafel": "verlangt",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Alle Waffen und Munition",
+     "passt": [
+      {
+       "tafel": "verlangt",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Rinder für Proviant",
+     "passt": [
+      {
+       "tafel": "verlangt",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Zwanzigtausend Dollar",
+     "passt": [
+      {
+       "tafel": "verlangt",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Die Gefangenen ausliefern",
+     "passt": [
+      {
+       "tafel": "bietet",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Abziehen",
+     "passt": [
+      {
+       "tafel": "bietet",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Ein Ehrenwort, dass ihr uns nicht mehr verfolgt",
+     "passt": [
+      {
+       "tafel": "verlangt",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "»Ihr trollt Euch augenblicklich von dannen«",
+     "passt": [
+      {
+       "tafel": "antwort",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 8,
+   "zuglimitPuffer": 1,
+   "tipps": [
+    "† Der Cornel verlangt viel und bietet wenig – Old Firehand schickt ihn fort."
+   ],
+   "notiz": "Der Cornel: »Wir wollen von der Besetzung der Farm absehen. Ihr gebt uns unsere Pferde, die ihr eingefangen habt, zurück; dazu legt ihr alle eure Waffen und Munition; dann liefert ihr uns die nötigen Rinder aus, damit wir uns Proviant machen können, und endlich zahlt ihr zwanzigtausend Dollar. Wir liefern euch die Gefangenen aus und ziehen ab, nachdem Ihr uns Euer Ehrenwort gegeben habt, dass Ihr Euch fortan gegen jeden von uns aller Feindseligkeit enthalten werdet.« Old Firehand: »Ihr trollt Euch augenblicklich von dannen!«"
+  }
+ ],
+ "aufloesung": "»Nur das? Weiter nichts? Sehr schön!«, sagte Old Firehand. Dann zog er den Revolver, ganz ruhig. »Fort! Augenblicklich! Eins – zwei –« Der Cornel wartete die Drei nicht ab und ging schnell davon. Old Firehand hatte gar nicht verhandeln wollen: »Ich habe mich bereit finden lassen, mit Euch zu sprechen, um mir Euer Gesicht und Eure Stimme noch einmal genau einzuprägen.« Der Lord nickte: »Solchen Schurken darf man nicht das geringste Zugeständnis machen.«",
+ "belohnung": {
+  "ep": 150,
+  "perlen": 15,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Parlamentär",
+  "text": "Ein Unterhändler, der mit einer weißen Fahne zum Gegner geht. Nach altem Brauch darf man ihm nichts tun. Old Firehand hielt sich daran, obwohl er die Tramps verachtete."
+ },
+ "bildLoesung": "buecher/silbersee/bilder/ss07_06b_eins-zwei.svg"
+}
