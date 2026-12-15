@@ -1,7 +1,7 @@
 /* Klang – Tippgeräusche und ruhige Hintergrundmusik, vollständig im Browser erzeugt (Web Audio, keine Audiodateien).
-   Alle Klänge und Stücke sind Eigenentwürfe ohne Buchgrundlage †. Bezug „Salon“: Kapitän Nemo spielt im Salon die Orgel
-   (Bd. 1, Kap. 11 „Orgel-Piano“; Bd. 2: „melancholische Töne seiner Orgel … nur bei Nacht“) – das Stück selbst ist erfunden.
-   Öffentlich: Klang.tipp(), Klang.ereignis('erfolg'|'fehler'|'stern'), Klang.spiel(art, n) für Spielgeräusche, Klang.ort('start'|'geschichte'|'wunderstube'),
+   Alle Klänge und Stücke sind Eigenentwürfe ohne Buchgrundlage †, keine Zitate bekannter Lieder. Je Buch ein Stück (BUCH_STUECK):
+   Nautilus Tiefsee, Silbersee Prärie (Western), Schatzinsel Seemannslied (Piraten), Poe Nebel (gruselig).
+   Öffentlich: Klang.tipp(), Klang.ereignis('erfolg'|'fehler'|'stern'), Klang.spiel(art, n) für Spielgeräusche, Klang.ort('start'|'geschichte'|'wunderstube', buchId?),
    Klang.einstellen({ ton, tonLaut, musik, musikLaut }), Klang.ducken(an), Klang.probe(ton), Klang.TOENE, Klang.STUECKE. */
 (function () {
   'use strict';
@@ -13,17 +13,20 @@
     ['aus', 'Aus', 'keine Tippgeräusche']
   ];
   const STUECKE = [
-    ['ort', 'Passend zum Ort', 'Geschichte: Tiefsee · Wunderstube: Spieluhr · Start: Salon'],
+    ['ort', 'Passend zum Ort', 'Start: Tiefsee · Wunderstube: Spieluhr · Geschichte: Lied des Buchs'],
     ['tiefsee', 'Tiefsee', 'Wellen, weite Klangflächen, ferne Glocken'],
-    ['salon', 'Salon der Nautilus', 'leise Orgelakkorde, wie Nemo sie nachts spielt'],
+    ['praerie', 'Prärie', 'Gitarre und Mundharmonika, wie am Lagerfeuer'],
+    ['seemann', 'Seemannslied', 'Ziehharmonika und Fiedel im Wiegeschritt, Wellen'],
+    ['nebel', 'Nebel', 'gruselig, aber ruhig: Wind, tiefe Töne, verstimmte Spieluhr'],
     ['spieluhr', 'Spieluhr', 'neutral, sanft, verspielt'],
     ['aus', 'Aus', 'keine Musik']
   ];
-  const ORT_STUECK = { start: 'salon', geschichte: 'tiefsee', wunderstube: 'spieluhr' };
+  const ORT_STUECK = { start: 'tiefsee', geschichte: 'tiefsee', wunderstube: 'spieluhr' };
+  const BUCH_STUECK = { nautilus: 'tiefsee', silbersee: 'praerie', schatzinsel: 'seemann', poe: 'nebel' };
 
   let ctx = null, master, tonBus, musikBus, hall, duckGain;
   const e = { ton: 'holz', tonLaut: 0.6, musik: 'ort', musikLaut: 0.35 };
-  let ort = 'start', aktiv = null; // aktiv: { id, stopp() }
+  let ort = 'start', ortBuch = null, aktiv = null; // aktiv: { id, stopp() }
   let geduckt = false;
 
   // ---------- Grundgerüst ----------
@@ -202,25 +205,124 @@
     return { stopp() { stopp(); try { w.stop(ctx.currentTime + 4); lfo.stop(ctx.currentTime + 4); lfo2.stop(ctx.currentTime + 4); } catch (_) {} } };
   }
 
-  function salon(aus, h) {
-    // Leiser Orgelchoral in F-Dur, vierstimmig gesetzt, langsam; zwei Folgen im Wechsel
-    const orgel = ctx.createPeriodicWave(new Float32Array([0, 1, 0.45, 0.22, 0.12, 0.05, 0.03]), new Float32Array(7));
-    const FOLGEN = [
-      [[41, 60, 65, 69], [38, 57, 62, 65], [46, 58, 62, 65], [48, 55, 60, 64], [45, 57, 60, 64], [46, 53, 62, 65], [43, 55, 58, 62], [48, 55, 58, 64], [41, 57, 60, 65]],
-      [[41, 57, 60, 65], [45, 57, 60, 64], [46, 58, 62, 65], [43, 58, 62, 67], [48, 55, 60, 64], [50, 57, 62, 65], [46, 58, 62, 65], [48, 55, 58, 64], [41, 53, 60, 69]]
-    ];
-    const lp = ctx.createBiquadFilter(); lp.type = 'lowpass'; lp.frequency.value = 1500;
-    const trem = ctx.createGain(); trem.gain.value = 1; const tl = ctx.createOscillator(); tl.frequency.value = 4.6; const tlg = ctx.createGain(); tlg.gain.value = 0.05;
-    tl.connect(tlg); tlg.connect(trem.gain); tl.start();
-    lp.connect(trem); const tr = ctx.createGain(); tr.gain.value = 0.5; trem.connect(tr); tr.connect(aus); const na = ctx.createGain(); na.gain.value = 0.7; trem.connect(na); na.connect(h);
-    let f = 0, s = 0, folge = FOLGEN[0];
+  // Gezupfte Saite: Sägezahn durch sich schließenden Tiefpass
+  function zupf(f, t, g, ziel, d = 1.4) {
+    const o = ctx.createOscillator(), fl = ctx.createBiquadFilter(), v = ctx.createGain();
+    o.type = 'sawtooth'; o.frequency.value = f; o.detune.value = (Math.random() - 0.5) * 6;
+    fl.type = 'lowpass'; fl.Q.value = 0.8;
+    fl.frequency.setValueAtTime(Math.min(4000, f * 8), t); fl.frequency.exponentialRampToValueAtTime(Math.max(200, f * 1.2), t + 0.35);
+    v.gain.setValueAtTime(0.0001, t); v.gain.exponentialRampToValueAtTime(g, t + 0.004); v.gain.exponentialRampToValueAtTime(0.0001, t + d);
+    o.connect(fl); fl.connect(v); v.connect(ziel); o.start(t); o.stop(t + d + 0.05);
+  }
+  // Gehaltener Blaston mit leichtem Vibrato (Mundharmonika, Fiedel, Ziehharmonika)
+  function blasen(f, t, dauer, g, ziel, welle) {
+    const o = ctx.createOscillator(), v = ctx.createGain(), vib = ctx.createOscillator(), vg = ctx.createGain();
+    o.setPeriodicWave(welle); o.frequency.value = f;
+    vib.frequency.value = 4.5 + Math.random(); vg.gain.value = f * 0.005; vib.connect(vg); vg.connect(o.frequency);
+    v.gain.setValueAtTime(0.0001, t); v.gain.exponentialRampToValueAtTime(g, t + 0.08);
+    v.gain.setValueAtTime(g * 0.85, t + Math.max(0.1, dauer - 0.1)); v.gain.exponentialRampToValueAtTime(0.0001, t + dauer + 0.25);
+    o.connect(v); v.connect(ziel); o.start(t); vib.start(t); o.stop(t + dauer + 0.3); vib.stop(t + dauer + 0.3);
+  }
+  const welle = (...obert) => ctx.createPeriodicWave(new Float32Array([0, ...obert]), new Float32Array(obert.length + 1));
+  function ausgaenge(aus, h, grenze, trocken, nass) {
+    const lp = ctx.createBiquadFilter(); lp.type = 'lowpass'; lp.frequency.value = grenze; lp.Q.value = 0.5;
+    const tr = ctx.createGain(); tr.gain.value = trocken; lp.connect(tr); tr.connect(aus);
+    const na = ctx.createGain(); na.gain.value = nass; lp.connect(na); na.connect(h);
+    return lp;
+  }
+  // Rauschen, langsam an- und abschwellend (Wellen oder Wind); gibt die Quellen zum Anhalten zurück
+  function rauschFlaeche(ziele, { typ = 'lowpass', f = 420, q = 0.7, g = 0.05, tiefe = 0.04, tempo = 0.085, fTiefe = 180, fTempo = 0.05 }) {
+    const w = ctx.createBufferSource(); w.buffer = rauschen(); w.loop = true;
+    const wf = ctx.createBiquadFilter(); wf.type = typ; wf.frequency.value = f; wf.Q.value = q;
+    const wg = ctx.createGain(); wg.gain.value = g;
+    const l1 = ctx.createOscillator(); l1.frequency.value = tempo; const l1g = ctx.createGain(); l1g.gain.value = tiefe;
+    const l2 = ctx.createOscillator(); l2.frequency.value = fTempo; const l2g = ctx.createGain(); l2g.gain.value = fTiefe;
+    l1.connect(l1g); l1g.connect(wg.gain); l2.connect(l2g); l2g.connect(wf.frequency);
+    w.connect(wf); wf.connect(wg); ziele.forEach(z => wg.connect(z));
+    w.start(); l1.start(); l2.start();
+    return [w, l1, l2];
+  }
+  const anhalten = quellen => { try { quellen.forEach(q => q.stop(ctx.currentTime + 4)); } catch (_) {} };
+
+  function praerie(aus, h) {
+    // Western-Walzer in G-Dur: Gitarre (Bass im Wechsel Grundton/Quinte, zwei Anschläge), jeder zweite Durchgang mit Mundharmonika
+    const mund = welle(1, 0.7, 0.5, 0.35, 0.2, 0.12, 0.06);
+    const AKK = { G: [[43, 38], [55, 59, 62, 67]], C: [[48, 43], [55, 60, 64, 67]], D: [[38, 45], [54, 57, 62, 66]] };
+    const FOLGE = 'G G C G G G D D G G C C G D G G'.split(' ');
+    const MEL = [[[67, 2], [71, 1]], [[74, 3]], [[72, 1], [71, 1], [69, 1]], [[67, 3]], [[71, 2], [74, 1]], [[76, 2], [74, 1]], [[74, 1], [72, 1], [69, 1]], [[69, 3]],
+      [[67, 2], [71, 1]], [[74, 3]], [[76, 2], [79, 1]], [[76, 3]], [[74, 2], [71, 1]], [[69, 2], [72, 1]], [[71, 1], [69, 1], [67, 1]], [[67, 3]]];
+    const lp = ausgaenge(aus, h, 2400, 0.8, 0.35);
+    const bp = ctx.createBiquadFilter(); bp.type = 'bandpass'; bp.frequency.value = 1300; bp.Q.value = 0.6; bp.connect(lp);
+    const viertel = 60 / 84;
+    let takt = 0, schlag = 0, durchgang = 0;
     const stopp = planer(t => {
-      if (s >= folge.length) { s = 0; f++; folge = FOLGEN[f % 2]; return t + 6; } // Atempause zwischen den Folgen
-      const akk = folge[s++], d = s === folge.length ? 9 : 5.5;
-      akk.forEach((m, k) => note({ f: mtof(m), t, a: 0.6, halten: d - 1.2, d: 1.8, g: k === 0 ? 0.05 : 0.04, welle: orgel, ziel: lp }));
-      return t + d;
+      const akk = AKK[FOLGE[takt]];
+      if (schlag === 0) {
+        zupf(mtof(akk[0][takt % 2]), t, 0.12, lp, 2);
+        if (durchgang % 2 === 1) { let tm = t; for (const [m, d] of MEL[takt]) { blasen(mtof(m), tm + Math.random() * 0.02, d * viertel * 0.92, 0.05, bp, mund); tm += d * viertel; } }
+      } else akk[1].forEach((m, k) => zupf(mtof(m), t + k * 0.018, 0.035, lp, 1.1));
+      if (++schlag === 3) { schlag = 0; if (++takt === FOLGE.length) { takt = 0; durchgang++; } }
+      return t + viertel;
+    }, 0.25, 1.2);
+    return { stopp };
+  }
+
+  function seemann(aus, h) {
+    // Seemannslied im Wiegeschritt (6/8, d-Moll): Bass, Ziehharmonika, leises Stampfen, Wellen; jeder zweite Durchgang mit Fiedel
+    const fiedel = welle(1, 0.5, 0.33, 0.25, 0.2, 0.16, 0.12, 0.09), zieh = welle(1, 0.6, 0.4, 0.3, 0.15, 0.1);
+    const AKK = { Dm: [38, [62, 65, 69]], C: [36, [60, 64, 67]], Am: [45, [60, 64, 69]] };
+    const FOLGE = 'Dm Dm C C Dm Dm Am Dm'.split(' ');
+    const MEL = [[[69, 2], [74, 1], [74, 2], [76, 1]], [[77, 2], [76, 1], [74, 2], [69, 1]], [[67, 2], [72, 1], [72, 2], [74, 1]], [[76, 3], [72, 3]],
+      [[69, 2], [74, 1], [74, 2], [76, 1]], [[77, 2], [79, 1], [81, 2], [77, 1]], [[76, 2], [74, 1], [72, 2], [69, 1]], [[74, 6]]];
+    const lp = ausgaenge(aus, h, 1800, 0.7, 0.45);
+    const wellen = rauschFlaeche([aus, h], { f: 380, g: 0.035, tiefe: 0.025, tempo: 0.12 });
+    const achtel = 0.24;
+    let takt = 0, pos = 0, durchgang = 0;
+    const stopp = planer(t => {
+      const [bass, akk] = AKK[FOLGE[takt]];
+      if (pos === 0 || pos === 3) {
+        note({ f: 90, t, a: 0.003, d: 0.18, g: pos ? 0.05 : 0.08, ziel: aus, gleit: 50 }); // Stampfen auf den Planken
+        note({ f: mtof(pos ? bass + 7 : bass), t, a: 0.01, d: 1.2, g: 0.07, typ: 'triangle', ziel: lp });
+      }
+      if (pos === 1 || pos === 4) akk.forEach(m => blasen(mtof(m), t, achtel * 1.6, 0.016, lp, zieh));
+      if (pos === 0 && durchgang % 2 === 1) { let tm = t; for (const [m, d] of MEL[takt]) { blasen(mtof(m), tm, d * achtel * 0.9, 0.03, lp, fiedel); tm += d * achtel; } }
+      if (++pos === 6) { pos = 0; if (++takt === FOLGE.length) { takt = 0; durchgang++; } }
+      return t + achtel;
+    }, 0.2, 1);
+    return { stopp() { stopp(); anhalten(wellen); } };
+  }
+
+  function nebel(aus, h) {
+    // Gruselig, aber ruhig: Wind, schwebender tiefer Ton, dunkle Flächen (a-Moll mit E-Dur), verstimmte Spieluhr, selten eine tiefe Glocke
+    const AKK = [[45, [57, 60, 64]], [41, [57, 60, 65]], [38, [57, 62, 65]], [40, [56, 59, 64]]];
+    const TON = [69, 71, 72, 74, 76, 77, 80, 81];
+    const lp = ausgaenge(aus, h, 700, 0.5, 0.8);
+    const wind = rauschFlaeche([aus, h], { typ: 'bandpass', f: 520, q: 5, g: 0.06, tiefe: 0.05, tempo: 0.07, fTiefe: 300, fTempo: 0.031 });
+    const d1 = ctx.createOscillator(), d2 = ctx.createOscillator(), dg = ctx.createGain();
+    d1.frequency.value = 55; d2.frequency.value = 55.35; dg.gain.value = 0.035; d1.connect(dg); d2.connect(dg); dg.connect(lp); d1.start(); d2.start();
+    let i = 0;
+    const stopp = planer(t => {
+      const [b, akk] = AKK[i++ % AKK.length], dauer = 12;
+      note({ f: mtof(b), t, a: 3, halten: dauer - 4, d: 4, g: 0.04, ziel: lp });
+      for (const m of akk) for (const verst of [-8, 8]) {
+        const o = ctx.createOscillator(), v = ctx.createGain(); o.type = 'triangle'; o.frequency.value = mtof(m); o.detune.value = verst;
+        v.gain.setValueAtTime(0.0001, t); v.gain.exponentialRampToValueAtTime(0.03, t + 4); v.gain.setValueAtTime(0.03, t + dauer - 1);
+        v.gain.exponentialRampToValueAtTime(0.0001, t + dauer + 4); o.connect(v); v.connect(lp); o.start(t); o.stop(t + dauer + 4.1);
+      }
+      if (Math.random() < 0.7) { // Spieluhr, leicht zu tief und absinkend
+        let p = Math.floor(Math.random() * 5);
+        const n = 3 + Math.floor(Math.random() * 3);
+        for (let k = 0; k < n; k++) {
+          p = Math.max(0, Math.min(TON.length - 1, p + wahl([-2, -1, -1, 1, 2])));
+          const f = mtof(TON[p]) * (1 - 0.004 * k - Math.random() * 0.004), tk = t + 2 + k * (0.8 + Math.random() * 0.5);
+          note({ f, t: tk, a: 0.003, d: 2.2, g: 0.04, ziel: h, gleit: f * 0.993 }); note({ f: f * 2.01, t: tk, a: 0.002, d: 0.5, g: 0.01, ziel: h });
+          note({ f, t: tk, a: 0.003, d: 1, g: 0.02, ziel: aus });
+        }
+      }
+      if (i % 3 === 0) { const tg = t + 6; [[1, 6, 0.04], [2.76, 3, 0.012], [5.4, 1.5, 0.005]].forEach(([x, d, g]) => note({ f: 98 * x, t: tg, a: 0.01, d, g, ziel: h })); }
+      return t + dauer;
     }, 0.5, 2);
-    return { stopp() { stopp(); try { tl.stop(ctx.currentTime + 3); } catch (_) {} } };
+    return { stopp() { stopp(); anhalten([...wind, d1, d2]); } };
   }
 
   function spieluhr(aus, h) {
@@ -248,9 +350,13 @@
     }, 0.2, 1);
     return { stopp };
   }
-  const STUECK = { tiefsee, salon, spieluhr };
+  const STUECK = { tiefsee, praerie, seemann, nebel, spieluhr };
 
-  function sollStueck() { return e.musik === 'ort' ? ORT_STUECK[ort] || 'salon' : e.musik; }
+  function sollStueck() {
+    if (e.musik !== 'ort') return STUECK[e.musik] || e.musik === 'aus' ? e.musik : 'tiefsee'; // alte Wahl „salon“ → Tiefsee
+    if (ort === 'geschichte' && BUCH_STUECK[ortBuch]) return BUCH_STUECK[ortBuch];
+    return ORT_STUECK[ort] || 'tiefsee';
+  }
   function musikPruefen() {
     if (!ctx) return;
     const soll = sollStueck();
@@ -262,7 +368,7 @@
     }
     if (soll === 'aus' || !STUECK[soll]) return;
     // Blende für das Stück: direkter Anteil (g) und Hallanteil (gh) werden gemeinsam ein- und ausgeblendet
-    const PEGEL = { tiefsee: 0.45, salon: 1, spieluhr: 1.1 }; // gemessen angeglichen (RMS ≈ 0,03–0,04 bei Standardlautstärke)
+    const PEGEL = { tiefsee: 0.45, praerie: 1.2, seemann: 1, nebel: 0.5, spieluhr: 1.1 }; // gemessen angeglichen (RMS ≈ 0,03–0,04 bei Standardlautstärke)
     const blende = () => { const x = ctx.createGain(); x.gain.setValueAtTime(0.0001, ctx.currentTime); x.gain.setTargetAtTime(PEGEL[soll] || 1, ctx.currentTime + 0.2, 1.2); return x; };
     const g = blende(), gh = blende(); g.connect(musikBus); gh.connect(hall);
     const s = STUECK[soll](g, gh);
@@ -273,7 +379,7 @@
     TOENE, STUECKE,
     tipp, ereignis, spiel,
     probe(art) { tipp(art); },
-    ort(o) { ort = o; musikPruefen(); },
+    ort(o, buch) { ort = o; ortBuch = buch || null; musikPruefen(); },
     einstellen(neu) { Object.assign(e, neu); lautAnwenden(); musikPruefen(); },
     ducken(an) { geduckt = !!an; lautAnwenden(); },
     wecken,
