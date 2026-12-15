@@ -11,6 +11,7 @@
   // ---------- Einstellungen (Gerät) ----------
   let einst = Object.assign({}, STANDARD);
   try { Object.assign(einst, JSON.parse(localStorage.getItem(EINST)) || {}); } catch (e) { /* Standard */ }
+  if (einst.musik === 'salon') einst.musik = 'ort'; // Orgelstück entfernt (Dez. 2026)
   const merken = () => { try { localStorage.setItem(EINST, JSON.stringify(einst)); } catch (e) { /* privat */ } };
   const dunkelMq = window.matchMedia ? matchMedia('(prefers-color-scheme: dark)') : null;
   function anwenden() {

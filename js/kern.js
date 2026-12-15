@@ -238,7 +238,7 @@
   function aktuellesLevel() { const alle = levels(); return alle.find(l => freigeschaltet(l) && !(stand.sterne[l.id] > 0)) || alle[alle.length - 1]; }
   function uebersicht() {
     if (aktuellerLauf) { aktuellerLauf.beenden(); aktuellerLauf = null; }
-    if (window.Klang) Klang.ort('geschichte');
+    if (window.Klang) Klang.ort('geschichte', aktivesBuch());
     const kapitel = {};
     for (const l of levels()) (kapitel[l.kapitel] = kapitel[l.kapitel] || { titel: l.kapitelTitel, liste: [] }).liste.push(l);
     const akt = aktuellesLevel();
@@ -324,7 +324,7 @@
     if (!lv.schritte) {
       return Buecher.voll(lv).then(szene, () => meldung('Kapitel konnte nicht geladen werden. Bitte mit dem Internet verbinden.', 3500));
     }
-    if (window.Klang) Klang.ort('geschichte');
+    if (window.Klang) Klang.ort('geschichte', aktivesBuch());
     // nächstes Kapitel schon im Hintergrund holen, damit es auch ohne Netz weitergeht
     const nx = naechstes(lv); if (nx && nx.kapitel !== lv.kapitel) Buecher.ladeKapitel(nx.buchId, nx.kapitel).catch(() => {});
     const n = notizen(lv);
