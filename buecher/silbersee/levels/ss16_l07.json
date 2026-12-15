@@ -18,7 +18,7 @@
      "name": "Die Öffnung mit dem eingekerbten Baumstamm",
      "x": 28.5,
      "y": 11.0,
-     "r": 0,
+     "r": 7.1,
      "flaechen": [
       {
        "x": 15,
@@ -45,7 +45,7 @@
      "name": "Die Luftziegelmauer ohne Tür, die hohl klingt",
      "x": 71.5,
      "y": 48.0,
-     "r": 0,
+     "r": 13.5,
      "flaechen": [
       {
        "x": 58,
@@ -66,7 +66,7 @@
      "name": "Die Luftlöcher unter der Decke",
      "x": 72.5,
      "y": 16.0,
-     "r": 0,
+     "r": 7.1,
      "flaechen": [
       {
        "x": 55,
@@ -81,7 +81,7 @@
      "name": "Die gefesselten Häuptlinge",
      "x": 23.0,
      "y": 67.5,
-     "r": 0,
+     "r": 22.2,
      "flaechen": [
       {
        "x": 0,
@@ -96,7 +96,7 @@
      "name": "Die Stelle am Boden, die hohl klingt",
      "x": 65.0,
      "y": 87.5,
-     "r": 0,
+     "r": 15.1,
      "flaechen": [
       {
        "x": 35,
@@ -112,7 +112,7 @@
      "name": "ein Wasserkrug",
      "x": 14.0,
      "y": 89.0,
-     "r": 0,
+     "r": 8.0,
      "flaechen": [
       {
        "x": 6,
@@ -126,7 +126,7 @@
      "name": "eine Fackel",
      "x": 91.0,
      "y": 26.5,
-     "r": 0,
+     "r": 6.0,
      "flaechen": [
       {
        "x": 85,

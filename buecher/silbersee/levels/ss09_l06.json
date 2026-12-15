@@ -18,7 +18,7 @@
      "name": "Das Regenfass neben der Tür",
      "x": 80.5,
      "y": 61.0,
-     "r": 0,
+     "r": 11.5,
      "flaechen": [
       {
        "x": 69,
@@ -33,7 +33,7 @@
      "name": "Der Stein dahinter",
      "x": 92.0,
      "y": 71.8,
-     "r": 0,
+     "r": 5.8,
      "flaechen": [
       {
        "x": 85,
@@ -48,7 +48,7 @@
      "name": "Das gefaltete Papier darunter",
      "x": 82.0,
      "y": 75.5,
-     "r": 0,
+     "r": 4.4,
      "flaechen": [
       {
        "x": 76,
@@ -64,7 +64,7 @@
      "name": "die Haustür",
      "x": 51.5,
      "y": 47.0,
-     "r": 0,
+     "r": 14.5,
      "flaechen": [
       {
        "x": 37,
@@ -78,7 +78,7 @@
      "name": "das Fenster",
      "x": 10.0,
      "y": 33.0,
-     "r": 0,
+     "r": 10.0,
      "flaechen": [
       {
        "x": 0,
@@ -92,7 +92,7 @@
      "name": "die Bank",
      "x": 20.0,
      "y": 65.0,
-     "r": 0,
+     "r": 20.0,
      "flaechen": [
       {
        "x": 0,

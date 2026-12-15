@@ -18,7 +18,7 @@
      "name": "Der Schwarze Hund (blass, zwei Finger fehlen)",
      "x": 11.0,
      "y": 47.5,
-     "r": 0,
+     "r": 11.0,
      "flaechen": [
       {
        "x": 0,
@@ -34,7 +34,7 @@
      "name": "Long John an der Krücke",
      "x": 70.0,
      "y": 55.0,
-     "r": 0,
+     "r": 22.0,
      "flaechen": [
       {
        "x": 48,
@@ -48,7 +48,7 @@
      "name": "Jim",
      "x": 33.0,
      "y": 64.5,
-     "r": 0,
+     "r": 12.0,
      "flaechen": [
       {
        "x": 21,
@@ -62,7 +62,7 @@
      "name": "ein Seemann am Tisch",
      "x": 39.0,
      "y": 44.5,
-     "r": 0,
+     "r": 5.0,
      "flaechen": [
       {
        "x": 34,
@@ -76,7 +76,7 @@
      "name": "ein Seemann mit Pfeife",
      "x": 95.5,
      "y": 45.0,
-     "r": 0,
+     "r": 4.5,
      "flaechen": [
       {
        "x": 91,

@@ -75,3 +75,13 @@ for (const id of readdirSync(join(root, 'buecher'))) {
 // Bilderliste für bilder.html auffrischen (liest bildprompts-*.md aus dem Projektordner, falls vorhanden).
 const { bilderliste } = await import('./bilderliste.mjs');
 bilderliste();
+
+// Versionsnummer für Einstellungen → Quellen, Datenschutz, Version: Datum und Uhrzeit des Bündelns (deutsche Zeit).
+// So sieht man am Handy, welche Fassung gerade läuft.
+{
+  const t = new Intl.DateTimeFormat('de-DE', { timeZone: 'Europe/Berlin', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit' })
+    .formatToParts(new Date()).reduce((o, x) => (o[x.type] = x.value, o), {});
+  const v = `${t.year}.${t.month}.${t.day}-${t.hour}${t.minute}`;
+  writeFileSync(join(root, 'js', 'version.js'), `// von tools/bundle.mjs erzeugt\nwindow.SPIEL_VERSION = '${v}';\n`);
+  console.log('Version:', v);
+}

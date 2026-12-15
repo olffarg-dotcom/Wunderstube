@@ -18,7 +18,7 @@
      "name": "Der alte Bär mit offenen Augen",
      "x": 41.0,
      "y": 80.0,
-     "r": 0,
+     "r": 14.0,
      "flaechen": [
       {
        "x": 27,
@@ -40,7 +40,7 @@
      "name": "die Laterne am Heck",
      "x": 43.5,
      "y": 11.5,
-     "r": 0,
+     "r": 4.5,
      "flaechen": [
       {
        "x": 39,
@@ -54,7 +54,7 @@
      "name": "die Laterne am Bug",
      "x": 83.0,
      "y": 36.5,
-     "r": 0,
+     "r": 4.0,
      "flaechen": [
       {
        "x": 79,
@@ -68,7 +68,7 @@
      "name": "der Ausguck an der Reling",
      "x": 29.5,
      "y": 32.5,
-     "r": 0,
+     "r": 6.5,
      "flaechen": [
       {
        "x": 23,
@@ -82,7 +82,7 @@
      "name": "der Offizier",
      "x": 62.0,
      "y": 48.0,
-     "r": 0,
+     "r": 8.0,
      "flaechen": [
       {
        "x": 54,
@@ -96,7 +96,7 @@
      "name": "ein Schläfer",
      "x": 29.0,
      "y": 52.0,
-     "r": 0,
+     "r": 8.9,
      "flaechen": [
       {
        "x": 8,

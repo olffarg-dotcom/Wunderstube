@@ -50,7 +50,9 @@ def flaeche(eintrag):
         boxen = boxen[0]
     fl = [dict(x=x0, y=y0, w=round(x1 - x0, 1), h=round(y1 - y0, 1)) for x0, y0, x1, y1 in boxen]
     f = fl[0]
-    return dict(name=n, x=round(f['x'] + f['w'] / 2, 1), y=round(f['y'] + f['h'] / 2, 1), r=0, flaechen=fl)
+    # r: Ersatzkreis für ältere Spielfassungen, die flaechen noch nicht kennen (App lief noch, Daten schon neu)
+    r = round(max(3, min(f['w'] / 2, f['h'] / 2 * 16 / 9)), 1)
+    return dict(name=n, x=round(f['x'] + f['w'] / 2, 1), y=round(f['y'] + f['h'] / 2, 1), r=r, flaechen=fl)
 
 def tippflaechen(lvl, ziele, stoerer):
     """Setzt die Suchbild-Tippflächen eines Levels nach dem echten Bild (Kreis oder Rechtecke in Prozent)."""

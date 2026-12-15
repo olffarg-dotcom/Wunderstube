@@ -18,7 +18,7 @@
      "name": "Der zerbrochene Pickenschaft",
      "x": 61.5,
      "y": 88.2,
-     "r": 0,
+     "r": 9.3,
      "flaechen": [
       {
        "x": 44,
@@ -33,7 +33,7 @@
      "name": "Bretter zerschlagener Kisten",
      "x": 22.0,
      "y": 89.8,
-     "r": 0,
+     "r": 10.2,
      "flaechen": [
       {
        "x": 4,
@@ -54,7 +54,7 @@
      "name": "Das Brett mit „Walroß“",
      "x": 80.0,
      "y": 80.8,
-     "r": 0,
+     "r": 7.6,
      "flaechen": [
       {
        "x": 64,
@@ -69,7 +69,7 @@
      "name": "Gras auf dem Grund",
      "x": 41.0,
      "y": 78.8,
-     "r": 0,
+     "r": 6.7,
      "flaechen": [
       {
        "x": 20,
@@ -84,7 +84,7 @@
      "name": "Die eingesunkenen Ränder",
      "x": 36.0,
      "y": 70.0,
-     "r": 0,
+     "r": 8.9,
      "flaechen": [
       {
        "x": 0,
@@ -99,7 +99,7 @@
      "name": "Die doppelte Guinee",
      "x": 67.5,
      "y": 91.0,
-     "r": 0,
+     "r": 3.6,
      "flaechen": [
       {
        "x": 63.5,
@@ -115,7 +115,7 @@
      "name": "die Wurzeln der Fichte",
      "x": 87.5,
      "y": 49.0,
-     "r": 0,
+     "r": 9.5,
      "flaechen": [
       {
        "x": 78,
@@ -129,7 +129,7 @@
      "name": "ein Spaten der Piraten",
      "x": 83.0,
      "y": 65.0,
-     "r": 0,
+     "r": 9.0,
      "flaechen": [
       {
        "x": 74,

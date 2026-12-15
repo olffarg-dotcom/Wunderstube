@@ -18,7 +18,7 @@
      "name": "Britische Flagge",
      "x": 52.0,
      "y": 18.5,
-     "r": 0,
+     "r": 20.4,
      "flaechen": [
       {
        "x": 29,
@@ -33,7 +33,7 @@
      "name": "Bibel",
      "x": 69.5,
      "y": 62.0,
-     "r": 0,
+     "r": 6.2,
      "flaechen": [
       {
        "x": 63,
@@ -48,7 +48,7 @@
      "name": "Knäuel Bindfaden",
      "x": 20.5,
      "y": 73.0,
-     "r": 0,
+     "r": 6.5,
      "flaechen": [
       {
        "x": 14,
@@ -63,7 +63,7 @@
      "name": "Tinte",
      "x": 36.8,
      "y": 78.8,
-     "r": 0,
+     "r": 3.2,
      "flaechen": [
       {
        "x": 33.5,
@@ -78,7 +78,7 @@
      "name": "Federn",
      "x": 41.2,
      "y": 82.0,
-     "r": 0,
+     "r": 3.6,
      "flaechen": [
       {
        "x": 33,
@@ -93,7 +93,7 @@
      "name": "Logbuch",
      "x": 53.8,
      "y": 78.5,
-     "r": 0,
+     "r": 7.1,
      "flaechen": [
       {
        "x": 40.5,
@@ -108,7 +108,7 @@
      "name": "Tabakpakete",
      "x": 77.5,
      "y": 75.5,
-     "r": 0,
+     "r": 8.0,
      "flaechen": [
       {
        "x": 67,
@@ -124,7 +124,7 @@
      "name": "Musketen an der Wand",
      "x": 86.5,
      "y": 58.5,
-     "r": 0,
+     "r": 10.5,
      "flaechen": [
       {
        "x": 76,
@@ -138,7 +138,7 @@
      "name": "Brennholz",
      "x": 12.0,
      "y": 64.5,
-     "r": 0,
+     "r": 8.0,
      "flaechen": [
       {
        "x": 0,

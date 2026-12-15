@@ -225,7 +225,8 @@ def _flaechen(schritt, ziele, stoerer):
         n, boxen = e
         boxen = boxen if isinstance(boxen, list) else [boxen]
         fl = [dict(x=a, y=b, w=round(c - a, 1), h=round(d - b, 1)) for a, b, c, d in boxen]
-        return dict(name=n, x=round(fl[0]['x'] + fl[0]['w'] / 2, 1), y=round(fl[0]['y'] + fl[0]['h'] / 2, 1), r=0, flaechen=fl)
+        r = round(max(3, min(fl[0]['w'] / 2, fl[0]['h'] / 2 * 16 / 9)), 1)  # Ersatzkreis für ältere Spielfassungen
+        return dict(name=n, x=round(fl[0]['x'] + fl[0]['w'] / 2, 1), y=round(fl[0]['y'] + fl[0]['h'] / 2, 1), r=r, flaechen=fl)
     schritt['ziele'] = [dict(id=f'z{i}', **f(e)) for i, e in enumerate(ziele, 1)]
     schritt['stoerer'] = [f(e) for e in stoerer]
 
