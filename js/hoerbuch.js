@@ -315,7 +315,7 @@
         buch.originalCodeHash ? codeFeld(buch, () => { zu(); auswahl('original'); }) : null];
       const p = gemerkt('original', buch.id), kapVon = p && buch.original.find(k => k.teile.includes(p.pos));
       return [kapVon ? weiterKnopf(p, () => original(buch, kapVon.id, p)) : null,
-        $('p', { class: 'hinweis-klein', text: `Der vollständige Text von ${buch.autor || 'dem Autor'} (Übersetzung ${buch.uebersetzung || 'Hartleben'}), ${buch.original.length} Kapitel, ca. ${Math.round(buch.original.reduce((a, k) => a + k.zeichen, 0) / 16.3 / 3600)} Stunden, mit den Bildern an passender Stelle.` }),
+        $('p', { class: 'hinweis-klein', text: `Der vollständige Text von ${buch.autor || 'dem Autor'} (${buch.ausgabe || 'Übersetzung ' + (buch.uebersetzung || 'Hartleben')}), ${buch.original.length} Kapitel, ca. ${Math.round(buch.original.reduce((a, k) => a + k.zeichen, 0) / 16.3 / 3600)} Stunden, mit den Bildern an passender Stelle.` }),
         $('div', { class: 'hb-liste' }, buch.original.map(k => $('button', { class: 'levelknopf' + (kapVon && kapVon.id === k.id ? ' aktuell' : ''), onclick: () => { zu(); original(buch, k.id); } },
           $('span', { text: buch.original.some(x => x.band > 1) ? `${k.band === 1 ? 'I' : 'II'}.${k.nr} ${k.titel}` : buch.original.length > 3 ? `${k.nr}. ${k.titel}` : k.titel }), $('span', { class: 'sterne', text: `${Math.round(k.zeichen / 16.3 / 60)} min` }))))];
     }

@@ -1,0 +1,962 @@
+{
+"ss03_l01_szene.m4a": {
+"hash": "3e5f33bed8bf",
+"sek": 29.3
+},
+"ss03_l01_aufloesung.m4a": {
+"hash": "29a0fdbdee81",
+"sek": 27.4
+},
+"ss03_l02_szene.m4a": {
+"hash": "88807fb200fb",
+"sek": 20.4
+},
+"ss03_l02_aufloesung.m4a": {
+"hash": "76090a4b9f1c",
+"sek": 31.5
+},
+"ss03_l03_szene.m4a": {
+"hash": "a7fb2ba08d9e",
+"sek": 22.7
+},
+"ss03_l03_aufloesung.m4a": {
+"hash": "c82ea6f04884",
+"sek": 38.4
+},
+"ss03_l04_szene.m4a": {
+"hash": "8221224b40af",
+"sek": 13.4
+},
+"ss03_l04_aufloesung.m4a": {
+"hash": "fd04e5f81c8f",
+"sek": 24.7
+},
+"ss03_l05_szene.m4a": {
+"hash": "ed3b92c4bf96",
+"sek": 20.5
+},
+"ss03_l05_aufloesung.m4a": {
+"hash": "a8e93a9206fc",
+"sek": 26.9
+},
+"ss03_l06_szene.m4a": {
+"hash": "b42949e06058",
+"sek": 32.3
+},
+"ss03_l06_aufloesung.m4a": {
+"hash": "d788a0e1d7c3",
+"sek": 26.7
+},
+"ss03_l07_szene.m4a": {
+"hash": "4e806293aca6",
+"sek": 16.3
+},
+"ss03_l07_aufloesung.m4a": {
+"hash": "51c576009614",
+"sek": 36.1
+},
+"ss04_l01_szene.m4a": {
+"hash": "d783306c2c4d",
+"sek": 28.0
+},
+"ss04_l01_aufloesung.m4a": {
+"hash": "71ed48dcd53d",
+"sek": 28.3
+},
+"ss04_l02_szene.m4a": {
+"hash": "b88ed259c9ac",
+"sek": 31.4
+},
+"ss04_l02_aufloesung.m4a": {
+"hash": "3dbc7ac86bff",
+"sek": 28.3
+},
+"ss04_l03_szene.m4a": {
+"hash": "30d0517fbc8e",
+"sek": 23.5
+},
+"ss04_l03_aufloesung.m4a": {
+"hash": "31ea91803edc",
+"sek": 29.9
+},
+"ss04_l04_szene.m4a": {
+"hash": "f6d62c900947",
+"sek": 17.2
+},
+"ss04_l04_aufloesung.m4a": {
+"hash": "baafc6b0a77c",
+"sek": 28.9
+},
+"ss04_l05_szene.m4a": {
+"hash": "31418ff678c2",
+"sek": 20.8
+},
+"ss04_l05_aufloesung.m4a": {
+"hash": "9448841ce7eb",
+"sek": 28.7
+},
+"ss04_l06_szene.m4a": {
+"hash": "784fce64a9e9",
+"sek": 35.0
+},
+"ss04_l06_aufloesung.m4a": {
+"hash": "c900e4813325",
+"sek": 35.4
+},
+"ss05_l01_szene.m4a": {
+"hash": "482bf125309e",
+"sek": 28.2
+},
+"ss05_l01_aufloesung.m4a": {
+"hash": "782c2f526ab2",
+"sek": 28.5
+},
+"ss05_l02_szene.m4a": {
+"hash": "d2b8111a6802",
+"sek": 30.0
+},
+"ss05_l02_aufloesung.m4a": {
+"hash": "3ef879980924",
+"sek": 29.9
+},
+"ss05_l03_szene.m4a": {
+"hash": "2a806d5cafaf",
+"sek": 26.1
+},
+"ss05_l03_aufloesung.m4a": {
+"hash": "586a7cd1cc1d",
+"sek": 34.4
+},
+"ss05_l04_szene.m4a": {
+"hash": "e7f73f0113ff",
+"sek": 29.9
+},
+"ss05_l04_aufloesung.m4a": {
+"hash": "caf2109760de",
+"sek": 26.6
+},
+"ss05_l05_szene.m4a": {
+"hash": "ab12c25caba9",
+"sek": 18.9
+},
+"ss05_l05_aufloesung.m4a": {
+"hash": "ba5d8b1a0f33",
+"sek": 40.9
+},
+"ss05_l06_szene.m4a": {
+"hash": "cb752b312bf4",
+"sek": 32.6
+},
+"ss05_l06_aufloesung.m4a": {
+"hash": "58d7df90872c",
+"sek": 28.5
+},
+"ss05_l07_szene.m4a": {
+"hash": "cea116e5bf83",
+"sek": 28.5
+},
+"ss05_l07_aufloesung.m4a": {
+"hash": "4d749dd4961e",
+"sek": 36.3
+},
+"ss06_l01_szene.m4a": {
+"hash": "c76e0edf5ed2",
+"sek": 28.4
+},
+"ss06_l01_aufloesung.m4a": {
+"hash": "b177c2f9d793",
+"sek": 24.4
+},
+"ss06_l02_szene.m4a": {
+"hash": "cf342a588fc1",
+"sek": 28.2
+},
+"ss06_l02_aufloesung.m4a": {
+"hash": "58a341b27957",
+"sek": 30.1
+},
+"ss06_l03_szene.m4a": {
+"hash": "78625330a459",
+"sek": 14.8
+},
+"ss06_l03_aufloesung.m4a": {
+"hash": "67d7bbb2c95a",
+"sek": 29.1
+},
+"ss06_l04_szene.m4a": {
+"hash": "77259b829688",
+"sek": 17.6
+},
+"ss06_l04_aufloesung.m4a": {
+"hash": "45d97cdf469d",
+"sek": 42.1
+},
+"ss06_l05_szene.m4a": {
+"hash": "b410198103c7",
+"sek": 30.8
+},
+"ss06_l05_aufloesung.m4a": {
+"hash": "f9fbc2135dde",
+"sek": 30.6
+},
+"ss06_l06_szene.m4a": {
+"hash": "8f6cba03a087",
+"sek": 23.1
+},
+"ss06_l06_aufloesung.m4a": {
+"hash": "aa43d371bf4d",
+"sek": 40.2
+},
+"ss07_l01_szene.m4a": {
+"hash": "a94e57648e38",
+"sek": 25.4
+},
+"ss07_l01_aufloesung.m4a": {
+"hash": "050a76620f47",
+"sek": 29.1
+},
+"ss07_l02_szene.m4a": {
+"hash": "183a3350f3f4",
+"sek": 27.2
+},
+"ss07_l02_aufloesung.m4a": {
+"hash": "0b57f33e4689",
+"sek": 26.9
+},
+"ss07_l03_szene.m4a": {
+"hash": "ee485b3bbc9e",
+"sek": 18.1
+},
+"ss07_l03_aufloesung.m4a": {
+"hash": "13137e282488",
+"sek": 27.6
+},
+"ss07_l04_szene.m4a": {
+"hash": "0a595ef7b0c1",
+"sek": 21.7
+},
+"ss07_l04_aufloesung.m4a": {
+"hash": "f82c6a0c9afb",
+"sek": 28.7
+},
+"ss07_l05_szene.m4a": {
+"hash": "1df174ea29bd",
+"sek": 23.4
+},
+"ss07_l05_aufloesung.m4a": {
+"hash": "a153738d2324",
+"sek": 28.4
+},
+"ss07_l06_szene.m4a": {
+"hash": "94c410a8084e",
+"sek": 26.2
+},
+"ss07_l06_aufloesung.m4a": {
+"hash": "006e34ff88a2",
+"sek": 28.4
+},
+"ss07_l07_szene.m4a": {
+"hash": "6d11d7558fb3",
+"sek": 27.1
+},
+"ss07_l07_aufloesung.m4a": {
+"hash": "786e4202be8f",
+"sek": 27.5
+},
+"ss07_l08_szene.m4a": {
+"hash": "833fe1810d03",
+"sek": 30.3
+},
+"ss07_l08_aufloesung.m4a": {
+"hash": "7d936fbf5dc3",
+"sek": 37.4
+},
+"ss08_l01_szene.m4a": {
+"hash": "b50f32017983",
+"sek": 24.7
+},
+"ss08_l01_aufloesung.m4a": {
+"hash": "2187a931b842",
+"sek": 24.7
+},
+"ss08_l02_szene.m4a": {
+"hash": "99497c3d9ac3",
+"sek": 15.4
+},
+"ss08_l02_aufloesung.m4a": {
+"hash": "c60c0148b626",
+"sek": 27.5
+},
+"ss08_l03_szene.m4a": {
+"hash": "55356a03f1f7",
+"sek": 25.8
+},
+"ss08_l03_aufloesung.m4a": {
+"hash": "5200738e8cc1",
+"sek": 24.0
+},
+"ss08_l04_szene.m4a": {
+"hash": "b77932fa5ceb",
+"sek": 31.4
+},
+"ss08_l04_aufloesung.m4a": {
+"hash": "a80fcabe66b1",
+"sek": 39.5
+},
+"ss08_l05_szene.m4a": {
+"hash": "f961aa520e8e",
+"sek": 24.1
+},
+"ss08_l05_aufloesung.m4a": {
+"hash": "0ba31a9c59a8",
+"sek": 29.6
+},
+"ss08_l06_szene.m4a": {
+"hash": "84074152d2c9",
+"sek": 16.2
+},
+"ss08_l06_aufloesung.m4a": {
+"hash": "3a6218e0415f",
+"sek": 23.3
+},
+"ss08_l07_szene.m4a": {
+"hash": "dba7aeb81b3e",
+"sek": 32.6
+},
+"ss08_l07_aufloesung.m4a": {
+"hash": "a249f5da295f",
+"sek": 29.7
+},
+"ss08_l08_szene.m4a": {
+"hash": "bf4b65d30b30",
+"sek": 25.9
+},
+"ss08_l08_aufloesung.m4a": {
+"hash": "d085f897df74",
+"sek": 35.5
+},
+"ss09_l01_szene.m4a": {
+"hash": "ce405a9343e3",
+"sek": 33.1
+},
+"ss09_l01_aufloesung.m4a": {
+"hash": "b37fed567be7",
+"sek": 24.1
+},
+"ss09_l02_szene.m4a": {
+"hash": "ff95a394e86f",
+"sek": 25.9
+},
+"ss09_l02_aufloesung.m4a": {
+"hash": "2d60a11d1a1e",
+"sek": 26.3
+},
+"ss09_l03_szene.m4a": {
+"hash": "6534aa843361",
+"sek": 21.5
+},
+"ss09_l03_aufloesung.m4a": {
+"hash": "be114f80ad7e",
+"sek": 19.1
+},
+"ss09_l04_szene.m4a": {
+"hash": "ac9fb15fd8da",
+"sek": 20.7
+},
+"ss09_l04_aufloesung.m4a": {
+"hash": "44dda232df09",
+"sek": 26.3
+},
+"ss09_l05_szene.m4a": {
+"hash": "19bc65bb3b40",
+"sek": 25.6
+},
+"ss09_l05_aufloesung.m4a": {
+"hash": "25beb69a7018",
+"sek": 28.8
+},
+"ss09_l06_szene.m4a": {
+"hash": "77930bb2c6b7",
+"sek": 24.7
+},
+"ss09_l06_aufloesung.m4a": {
+"hash": "e8f35f086c55",
+"sek": 27.9
+},
+"ss09_l07_szene.m4a": {
+"hash": "acb1955c879a",
+"sek": 26.1
+},
+"ss09_l07_aufloesung.m4a": {
+"hash": "5e3bb5176ac0",
+"sek": 29.8
+},
+"ss10_l01_szene.m4a": {
+"hash": "225e22576ad6",
+"sek": 32.6
+},
+"ss10_l01_aufloesung.m4a": {
+"hash": "5cbf6ce104ee",
+"sek": 29.3
+},
+"ss10_l02_szene.m4a": {
+"hash": "46e98f5228c0",
+"sek": 20.6
+},
+"ss10_l02_aufloesung.m4a": {
+"hash": "e2134cbbf991",
+"sek": 22.9
+},
+"ss10_l03_szene.m4a": {
+"hash": "731df0c9c4bb",
+"sek": 17.3
+},
+"ss10_l03_aufloesung.m4a": {
+"hash": "f17d3a6fb840",
+"sek": 30.4
+},
+"ss10_l04_szene.m4a": {
+"hash": "0eefe356a0d6",
+"sek": 18.8
+},
+"ss10_l04_aufloesung.m4a": {
+"hash": "e396d75e704b",
+"sek": 24.4
+},
+"ss10_l05_szene.m4a": {
+"hash": "bcc447b0cb01",
+"sek": 24.8
+},
+"ss10_l05_aufloesung.m4a": {
+"hash": "5cb66caf9a3a",
+"sek": 25.3
+},
+"ss10_l06_szene.m4a": {
+"hash": "a25eb49156d5",
+"sek": 25.6
+},
+"ss10_l06_aufloesung.m4a": {
+"hash": "f1e103ff9caf",
+"sek": 29.5
+},
+"ss10_l07_szene.m4a": {
+"hash": "fdb5534d7bbd",
+"sek": 24.8
+},
+"ss10_l07_aufloesung.m4a": {
+"hash": "8b3535ea8879",
+"sek": 30.8
+},
+"ss10_l08_szene.m4a": {
+"hash": "6de8cee2338a",
+"sek": 27.1
+},
+"ss10_l08_aufloesung.m4a": {
+"hash": "77b471422d41",
+"sek": 36.6
+},
+"ss11_l01_szene.m4a": {
+"hash": "ceb72fa2e5d4",
+"sek": 17.6
+},
+"ss11_l01_aufloesung.m4a": {
+"hash": "e36541ad26a2",
+"sek": 23.4
+},
+"ss11_l02_szene.m4a": {
+"hash": "0c107b4d5928",
+"sek": 32.8
+},
+"ss11_l02_aufloesung.m4a": {
+"hash": "88f549cf7b87",
+"sek": 27.9
+},
+"ss11_l03_szene.m4a": {
+"hash": "0253a06d1ac0",
+"sek": 29.6
+},
+"ss11_l03_aufloesung.m4a": {
+"hash": "5c96a2aed273",
+"sek": 29.5
+},
+"ss11_l04_szene.m4a": {
+"hash": "5a0c040f10ad",
+"sek": 19.8
+},
+"ss11_l04_aufloesung.m4a": {
+"hash": "0fc9a87bbaf6",
+"sek": 26.5
+},
+"ss11_l05_szene.m4a": {
+"hash": "6d56c2b19d69",
+"sek": 20.5
+},
+"ss11_l05_aufloesung.m4a": {
+"hash": "48cbbe321b38",
+"sek": 33.0
+},
+"ss11_l06_szene.m4a": {
+"hash": "c1c208d83660",
+"sek": 30.8
+},
+"ss11_l06_aufloesung.m4a": {
+"hash": "d7467be005fa",
+"sek": 29.6
+},
+"ss11_l07_szene.m4a": {
+"hash": "0d183a975708",
+"sek": 24.9
+},
+"ss11_l07_aufloesung.m4a": {
+"hash": "fa78ed755721",
+"sek": 38.6
+},
+"ss12_l01_szene.m4a": {
+"hash": "f4587492f55b",
+"sek": 23.0
+},
+"ss12_l01_aufloesung.m4a": {
+"hash": "77cf9b7d0151",
+"sek": 29.7
+},
+"ss12_l02_szene.m4a": {
+"hash": "02281fbc3e79",
+"sek": 19.3
+},
+"ss12_l02_aufloesung.m4a": {
+"hash": "9557f642a0c7",
+"sek": 28.9
+},
+"ss12_l03_szene.m4a": {
+"hash": "f6f59c1ed99a",
+"sek": 27.8
+},
+"ss12_l03_aufloesung.m4a": {
+"hash": "1ddbde34fa0a",
+"sek": 24.7
+},
+"ss12_l04_szene.m4a": {
+"hash": "eeb16f2d3f79",
+"sek": 25.4
+},
+"ss12_l04_aufloesung.m4a": {
+"hash": "f114c312c131",
+"sek": 31.1
+},
+"ss12_l05_szene.m4a": {
+"hash": "1321f0fea39e",
+"sek": 21.0
+},
+"ss12_l05_aufloesung.m4a": {
+"hash": "ce4e8077c646",
+"sek": 26.0
+},
+"ss12_l06_szene.m4a": {
+"hash": "d326d197a960",
+"sek": 24.3
+},
+"ss12_l06_aufloesung.m4a": {
+"hash": "fd411d1cdc01",
+"sek": 24.8
+},
+"ss12_l07_szene.m4a": {
+"hash": "c72216eba114",
+"sek": 18.4
+},
+"ss12_l07_aufloesung.m4a": {
+"hash": "4a99038e1b88",
+"sek": 35.7
+},
+"ss13_l01_szene.m4a": {
+"hash": "7613207dae1f",
+"sek": 26.4
+},
+"ss13_l01_aufloesung.m4a": {
+"hash": "6c3860419d02",
+"sek": 24.9
+},
+"ss13_l02_szene.m4a": {
+"hash": "26ad87d15a70",
+"sek": 21.1
+},
+"ss13_l02_aufloesung.m4a": {
+"hash": "6d8159d36c04",
+"sek": 12.4
+},
+"ss13_l03_szene.m4a": {
+"hash": "9604382f4cbc",
+"sek": 19.8
+},
+"ss13_l03_aufloesung.m4a": {
+"hash": "0b208e215c17",
+"sek": 29.4
+},
+"ss13_l04_szene.m4a": {
+"hash": "d05e679c4d46",
+"sek": 19.5
+},
+"ss13_l04_aufloesung.m4a": {
+"hash": "1ca0763a4d6a",
+"sek": 29.1
+},
+"ss13_l05_szene.m4a": {
+"hash": "1ade1b33a8e1",
+"sek": 29.5
+},
+"ss13_l05_aufloesung.m4a": {
+"hash": "24b60dd6df01",
+"sek": 19.6
+},
+"ss13_l06_szene.m4a": {
+"hash": "16fffc9d8e6b",
+"sek": 21.6
+},
+"ss13_l06_aufloesung.m4a": {
+"hash": "6c4f0de84bbe",
+"sek": 37.1
+},
+"ss13_l07_szene.m4a": {
+"hash": "9958c1695b1b",
+"sek": 27.2
+},
+"ss13_l07_aufloesung.m4a": {
+"hash": "571d92429f87",
+"sek": 24.4
+},
+"ss13_l08_szene.m4a": {
+"hash": "995ad434394a",
+"sek": 24.9
+},
+"ss13_l08_aufloesung.m4a": {
+"hash": "9fff367e45e5",
+"sek": 47.2
+},
+"ss14_l01_szene.m4a": {
+"hash": "d9f415ddd457",
+"sek": 28.3
+},
+"ss14_l01_aufloesung.m4a": {
+"hash": "4e2d08af8d4a",
+"sek": 26.9
+},
+"ss14_l02_szene.m4a": {
+"hash": "70deea81568f",
+"sek": 16.4
+},
+"ss14_l02_aufloesung.m4a": {
+"hash": "ef60c4123a65",
+"sek": 20.9
+},
+"ss14_l03_szene.m4a": {
+"hash": "5deffdc1249b",
+"sek": 18.4
+},
+"ss14_l03_aufloesung.m4a": {
+"hash": "b5f1e668407e",
+"sek": 29.4
+},
+"ss14_l04_szene.m4a": {
+"hash": "abee6dabaa69",
+"sek": 20.4
+},
+"ss14_l04_aufloesung.m4a": {
+"hash": "aad76b366573",
+"sek": 21.2
+},
+"ss14_l05_szene.m4a": {
+"hash": "72b8b8bbaf6b",
+"sek": 16.0
+},
+"ss14_l05_aufloesung.m4a": {
+"hash": "299df3c84dc2",
+"sek": 29.6
+},
+"ss14_l06_szene.m4a": {
+"hash": "36c1d77bd070",
+"sek": 18.2
+},
+"ss14_l06_aufloesung.m4a": {
+"hash": "5e4ae991364f",
+"sek": 34.9
+},
+"ss14_l07_szene.m4a": {
+"hash": "53a82ba7801b",
+"sek": 18.9
+},
+"ss14_l07_aufloesung.m4a": {
+"hash": "2ee372675862",
+"sek": 27.6
+},
+"ss14_l08_szene.m4a": {
+"hash": "dc4f902added",
+"sek": 22.9
+},
+"ss14_l08_aufloesung.m4a": {
+"hash": "0be8758e7f3d",
+"sek": 37.0
+},
+"ss15_l01_szene.m4a": {
+"hash": "0106af99dbb6",
+"sek": 21.6
+},
+"ss15_l01_aufloesung.m4a": {
+"hash": "b50709bf94d6",
+"sek": 23.9
+},
+"ss15_l02_szene.m4a": {
+"hash": "d6f6578ed965",
+"sek": 18.3
+},
+"ss15_l02_aufloesung.m4a": {
+"hash": "f5365d7a477e",
+"sek": 24.7
+},
+"ss15_l03_szene.m4a": {
+"hash": "52d47531e5b8",
+"sek": 17.6
+},
+"ss15_l03_aufloesung.m4a": {
+"hash": "6bcf9da95a0e",
+"sek": 23.4
+},
+"ss15_l04_szene.m4a": {
+"hash": "12dca75b2fa8",
+"sek": 20.5
+},
+"ss15_l04_aufloesung.m4a": {
+"hash": "427c0517a5a1",
+"sek": 24.3
+},
+"ss15_l05_szene.m4a": {
+"hash": "789e887bc06c",
+"sek": 21.7
+},
+"ss15_l05_aufloesung.m4a": {
+"hash": "77c6a0178c75",
+"sek": 25.2
+},
+"ss15_l06_szene.m4a": {
+"hash": "22688edd5ee0",
+"sek": 21.4
+},
+"ss15_l06_aufloesung.m4a": {
+"hash": "c73038eb684d",
+"sek": 21.6
+},
+"ss15_l07_szene.m4a": {
+"hash": "e41fd82f7997",
+"sek": 31.2
+},
+"ss15_l07_aufloesung.m4a": {
+"hash": "070b79867c60",
+"sek": 31.4
+},
+"ss15_l08_szene.m4a": {
+"hash": "62b95ed70ec9",
+"sek": 25.6
+},
+"ss15_l08_aufloesung.m4a": {
+"hash": "6c11c7c8e649",
+"sek": 36.6
+},
+"ss16_l01_szene.m4a": {
+"hash": "ad3849ff2bf6",
+"sek": 26.3
+},
+"ss16_l01_aufloesung.m4a": {
+"hash": "98b6e00d3385",
+"sek": 23.6
+},
+"ss16_l02_szene.m4a": {
+"hash": "fee7784c46db",
+"sek": 29.8
+},
+"ss16_l02_aufloesung.m4a": {
+"hash": "c7ea826f051d",
+"sek": 28.0
+},
+"ss16_l03_szene.m4a": {
+"hash": "9d874c9faf6c",
+"sek": 22.4
+},
+"ss16_l03_aufloesung.m4a": {
+"hash": "4fa39610194e",
+"sek": 32.0
+},
+"ss16_l04_szene.m4a": {
+"hash": "204902ac3b2d",
+"sek": 16.0
+},
+"ss16_l04_aufloesung.m4a": {
+"hash": "1a55c6b1bd6e",
+"sek": 32.7
+},
+"ss16_l05_szene.m4a": {
+"hash": "4cc0788fefa0",
+"sek": 22.6
+},
+"ss16_l05_aufloesung.m4a": {
+"hash": "e6d7f27db546",
+"sek": 21.7
+},
+"ss16_l06_szene.m4a": {
+"hash": "00a7a45dbe01",
+"sek": 20.5
+},
+"ss16_l06_aufloesung.m4a": {
+"hash": "d11f2e9087a3",
+"sek": 21.5
+},
+"ss16_l07_szene.m4a": {
+"hash": "edb913562bda",
+"sek": 16.7
+},
+"ss16_l07_aufloesung.m4a": {
+"hash": "712d03c451c7",
+"sek": 25.1
+},
+"ss16_l08_szene.m4a": {
+"hash": "c4cb5cdfe3ae",
+"sek": 31.3
+},
+"ss16_l08_aufloesung.m4a": {
+"hash": "b7d11cce63e9",
+"sek": 28.4
+},
+"ss16_l09_szene.m4a": {
+"hash": "40221e084c80",
+"sek": 21.0
+},
+"ss16_l09_aufloesung.m4a": {
+"hash": "1d97e51379df",
+"sek": 37.6
+},
+"ss16_l10_szene.m4a": {
+"hash": "098c1daba18a",
+"sek": 25.9
+},
+"ss16_l10_aufloesung.m4a": {
+"hash": "309d9d93e09a",
+"sek": 100.6
+},
+"ss01_l01_szene.m4a": {
+"hash": "bbb02119bcf4",
+"sek": 37.1
+},
+"ss01_l01_aufloesung.m4a": {
+"hash": "f9d7060c6fde",
+"sek": 29.0
+},
+"ss01_l02_szene.m4a": {
+"hash": "bfa1fca140c4",
+"sek": 23.5
+},
+"ss01_l02_aufloesung.m4a": {
+"hash": "34ab55fd22ac",
+"sek": 27.7
+},
+"ss01_l03_szene.m4a": {
+"hash": "58fd32c3c045",
+"sek": 24.3
+},
+"ss01_l03_aufloesung.m4a": {
+"hash": "a9226a90a3b9",
+"sek": 32.2
+},
+"ss01_l04_szene.m4a": {
+"hash": "fa29be7a38f9",
+"sek": 41.1
+},
+"ss01_l04_aufloesung.m4a": {
+"hash": "a3d1a391fa72",
+"sek": 25.7
+},
+"ss01_l05_szene.m4a": {
+"hash": "90436ddc65d3",
+"sek": 22.3
+},
+"ss01_l05_aufloesung.m4a": {
+"hash": "b0d8bf1d0e18",
+"sek": 33.1
+},
+"ss01_l06_szene.m4a": {
+"hash": "54b6a561f628",
+"sek": 30.8
+},
+"ss01_l06_aufloesung.m4a": {
+"hash": "92dac2d9225c",
+"sek": 40.3
+},
+"ss01_l07_szene.m4a": {
+"hash": "3139226769d0",
+"sek": 32.0
+},
+"ss01_l07_aufloesung.m4a": {
+"hash": "233c633df850",
+"sek": 34.7
+},
+"ss02_l01_szene.m4a": {
+"hash": "eb6aa75648dc",
+"sek": 24.1
+},
+"ss02_l01_aufloesung.m4a": {
+"hash": "299f0eb4373c",
+"sek": 35.6
+},
+"ss02_l02_szene.m4a": {
+"hash": "32994a41f45e",
+"sek": 24.1
+},
+"ss02_l02_aufloesung.m4a": {
+"hash": "a3afefe3d1ff",
+"sek": 31.5
+},
+"ss02_l03_szene.m4a": {
+"hash": "f51491290c41",
+"sek": 14.4
+},
+"ss02_l03_aufloesung.m4a": {
+"hash": "bfffb192550d",
+"sek": 50.6
+},
+"ss02_l04_szene.m4a": {
+"hash": "050a3f7ecc09",
+"sek": 32.5
+},
+"ss02_l04_aufloesung.m4a": {
+"hash": "8427fa7944a4",
+"sek": 36.2
+},
+"ss02_l05_szene.m4a": {
+"hash": "6d6ec25cbf5c",
+"sek": 25.0
+},
+"ss02_l05_aufloesung.m4a": {
+"hash": "144081383bb5",
+"sek": 33.9
+},
+"ss02_l06_szene.m4a": {
+"hash": "ac8b6e377e7c",
+"sek": 18.1
+},
+"ss02_l06_aufloesung.m4a": {
+"hash": "a34e9da6d8bc",
+"sek": 37.7
+},
+"ss02_l07_szene.m4a": {
+"hash": "a5f99b150d28",
+"sek": 26.6
+},
+"ss02_l07_aufloesung.m4a": {
+"hash": "39fb9db287b3",
+"sek": 32.5
+},
+"ss02_l08_szene.m4a": {
+"hash": "5b77453f1b0d",
+"sek": 21.8
+},
+"ss02_l08_aufloesung.m4a": {
+"hash": "46a212974a9e",
+"sek": 54.3
+}
+}
