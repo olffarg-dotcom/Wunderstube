@@ -53,5 +53,6 @@ T[8] = dict(schritte=blitz('Ein Fremder steht vor Hartley. Merke dir, wie er aus
  wahl('Im Morgennebel jagt ein Reiter vorbei, man sieht nur den breitkrempigen Hut. Wer war es?', 'Old Firehand', ['Old Shatterhand', 'Der Cornel'],
   '† So reiten nur zwei Weiße – und Old Shatterhand trifft Winnetou erst am Silbersee.')])
 # Tippflächen nach dem echten Bild
-tippflaechen(T[5], [('Der Fachboden', 50, 60, 6), ('Die Kastenseite – höher als die Fächer', 78, 70, 7), ('Die Zwischenwände zum Herausheben', 56, 40, 7)],
-  [('Die Fläschchen', 30, 50, 4), ('Der Deckel', 35, 22, 8), ('Der Riemen', 12, 75, 6)])
+tippflaechen(T[5],
+  [('Der Fachboden', (30, 47, 76, 62)), ('Die Kastenseite – höher als die Fächer', [(17, 62, 76, 86), (76, 45, 92, 82)]), ('Die Zwischenwände zum Herausheben', (43, 34, 76, 47))],
+  [('der Deckel', (3, 17, 43, 47)), ('der Riemen', (4, 68, 17, 88))])

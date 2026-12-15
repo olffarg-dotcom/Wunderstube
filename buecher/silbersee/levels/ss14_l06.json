@@ -16,57 +16,121 @@
     {
      "id": "z1",
      "name": "Das Feuer der Häuptlinge am Westufer",
-     "x": 53,
-     "y": 68,
-     "r": 5
+     "x": 58.5,
+     "y": 77.0,
+     "r": 0,
+     "flaechen": [
+      {
+       "x": 51,
+       "y": 71,
+       "w": 15,
+       "h": 12
+      }
+     ]
     },
     {
      "id": "z2",
      "name": "Der große Wolf mit Adlerfedern im Schopf",
-     "x": 69,
-     "y": 61,
-     "r": 5
+     "x": 72.5,
+     "y": 70.5,
+     "r": 0,
+     "flaechen": [
+      {
+       "x": 66,
+       "y": 63,
+       "w": 13,
+       "h": 15
+      }
+     ]
     },
     {
      "id": "z3",
      "name": "Die gefangenen Gefährten am Feuer",
-     "x": 40,
-     "y": 71,
-     "r": 5
+     "x": 39.0,
+     "y": 81.5,
+     "r": 0,
+     "flaechen": [
+      {
+       "x": 28,
+       "y": 70,
+       "w": 22,
+       "h": 23
+      }
+     ]
     },
     {
      "id": "z4",
      "name": "Die erbeuteten Waffen bei den Häuptlingen",
-     "x": 80,
-     "y": 88,
-     "r": 6
+     "x": 79.5,
+     "y": 89.0,
+     "r": 0,
+     "flaechen": [
+      {
+       "x": 66,
+       "y": 84,
+       "w": 27,
+       "h": 10
+      }
+     ]
     },
     {
      "id": "z5",
      "name": "Der Platz im Wald mit kleinem Feuer und Wächtern",
-     "x": 24,
-     "y": 61,
-     "r": 5
+     "x": 15.5,
+     "y": 59.5,
+     "r": 0,
+     "flaechen": [
+      {
+       "x": 3,
+       "y": 53,
+       "w": 25,
+       "h": 13
+      }
+     ]
     }
    ],
    "stoerer": [
     {
-     "name": "Der See",
-     "x": 70,
-     "y": 50,
-     "r": 6
+     "name": "der See",
+     "x": 77.5,
+     "y": 54.0,
+     "r": 0,
+     "flaechen": [
+      {
+       "x": 55,
+       "y": 47,
+       "w": 45,
+       "h": 14
+      }
+     ]
     },
     {
-     "name": "Ein Pferd",
-     "x": 45,
-     "y": 54,
-     "r": 4
+     "name": "ein Pferd",
+     "x": 45.5,
+     "y": 59.0,
+     "r": 0,
+     "flaechen": [
+      {
+       "x": 39,
+       "y": 55,
+       "w": 13,
+       "h": 8
+      }
+     ]
     },
     {
-     "name": "Der Mond",
-     "x": 73,
-     "y": 38,
-     "r": 5
+     "name": "der Mond",
+     "x": 72.5,
+     "y": 38.5,
+     "r": 0,
+     "flaechen": [
+      {
+       "x": 67,
+       "y": 35,
+       "w": 11,
+       "h": 7
+      }
+     ]
     }
    ],
    "freiflaechen": [],

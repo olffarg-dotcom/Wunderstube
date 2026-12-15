@@ -16,51 +16,107 @@
     {
      "id": "z1",
      "name": "Die Hispaniola",
-     "x": 70,
-     "y": 50,
-     "r": 10
+     "x": 69.0,
+     "y": 45.5,
+     "r": 0,
+     "flaechen": [
+      {
+       "x": 43,
+       "y": 33,
+       "w": 52,
+       "h": 25
+      }
+     ]
     },
     {
      "id": "z2",
      "name": "Der Jolly Roger am Mast",
-     "x": 60,
-     "y": 29,
-     "r": 5
+     "x": 60.0,
+     "y": 29.2,
+     "r": 0,
+     "flaechen": [
+      {
+       "x": 55,
+       "y": 26,
+       "w": 10,
+       "h": 6.5
+      }
+     ]
     },
     {
      "id": "z3",
      "name": "Die Gig an der Schiffsseite",
-     "x": 56,
-     "y": 63,
-     "r": 6
+     "x": 56.5,
+     "y": 62.5,
+     "r": 0,
+     "flaechen": [
+      {
+       "x": 49,
+       "y": 58.5,
+       "w": 15,
+       "h": 8.0
+      }
+     ]
     },
     {
      "id": "z4",
      "name": "Der Papagei",
-     "x": 86,
-     "y": 74,
-     "r": 6
+     "x": 86.5,
+     "y": 75.5,
+     "r": 0,
+     "flaechen": [
+      {
+       "x": 79,
+       "y": 68,
+       "w": 15,
+       "h": 15
+      }
+     ]
     },
     {
      "id": "z5",
      "name": "Die weiße Klippe",
-     "x": 20,
-     "y": 25,
-     "r": 12
+     "x": 24.5,
+     "y": 25.8,
+     "r": 0,
+     "flaechen": [
+      {
+       "x": 4,
+       "y": 12,
+       "w": 41,
+       "h": 27.5
+      }
+     ]
     }
    ],
    "stoerer": [
     {
-     "name": "Nebelschwaden",
-     "x": 8,
-     "y": 45,
-     "r": 7
+     "name": "Nebel",
+     "x": 8.0,
+     "y": 44.5,
+     "r": 0,
+     "flaechen": [
+      {
+       "x": 0,
+       "y": 39,
+       "w": 16,
+       "h": 11
+      }
+     ]
     },
     {
-     "name": "Das Fernrohr",
-     "x": 32,
-     "y": 77,
-     "r": 7
+     "name": "das Fernrohr",
+     "x": 32.5,
+     "y": 75.0,
+     "r": 0,
+     "flaechen": [
+      {
+       "x": 18,
+       "y": 70,
+       "w": 29,
+       "h": 10
+      }
+     ]
     }
    ],
    "freiflaechen": [],

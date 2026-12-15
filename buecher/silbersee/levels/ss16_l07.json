@@ -16,51 +16,125 @@
     {
      "id": "z1",
      "name": "Die Öffnung mit dem eingekerbten Baumstamm",
-     "x": 25,
-     "y": 35,
-     "r": 8
+     "x": 28.5,
+     "y": 11.0,
+     "r": 0,
+     "flaechen": [
+      {
+       "x": 15,
+       "y": 7,
+       "w": 27,
+       "h": 8
+      },
+      {
+       "x": 12,
+       "y": 15,
+       "w": 18,
+       "h": 25
+      },
+      {
+       "x": 24,
+       "y": 40,
+       "w": 26,
+       "h": 32
+      }
+     ]
     },
     {
      "id": "z2",
      "name": "Die Luftziegelmauer ohne Tür, die hohl klingt",
-     "x": 85,
-     "y": 48,
-     "r": 6
+     "x": 71.5,
+     "y": 48.0,
+     "r": 0,
+     "flaechen": [
+      {
+       "x": 58,
+       "y": 20,
+       "w": 27,
+       "h": 56
+      },
+      {
+       "x": 85,
+       "y": 36,
+       "w": 15,
+       "h": 40
+      }
+     ]
     },
     {
      "id": "z3",
      "name": "Die Luftlöcher unter der Decke",
-     "x": 64,
-     "y": 19,
-     "r": 5
+     "x": 72.5,
+     "y": 16.0,
+     "r": 0,
+     "flaechen": [
+      {
+       "x": 55,
+       "y": 12,
+       "w": 35,
+       "h": 8
+      }
+     ]
     },
     {
      "id": "z4",
      "name": "Die gefesselten Häuptlinge",
-     "x": 18,
-     "y": 57,
-     "r": 8
+     "x": 23.0,
+     "y": 67.5,
+     "r": 0,
+     "flaechen": [
+      {
+       "x": 0,
+       "y": 55,
+       "w": 46,
+       "h": 25
+      }
+     ]
     },
     {
      "id": "z5",
      "name": "Die Stelle am Boden, die hohl klingt",
-     "x": 65,
-     "y": 85,
-     "r": 8
+     "x": 65.0,
+     "y": 87.5,
+     "r": 0,
+     "flaechen": [
+      {
+       "x": 35,
+       "y": 79,
+       "w": 60,
+       "h": 17
+      }
+     ]
     }
    ],
    "stoerer": [
     {
-     "name": "Ein Wasserkrug",
-     "x": 12,
-     "y": 85,
-     "r": 5
+     "name": "ein Wasserkrug",
+     "x": 14.0,
+     "y": 89.0,
+     "r": 0,
+     "flaechen": [
+      {
+       "x": 6,
+       "y": 82,
+       "w": 16,
+       "h": 14
+      }
+     ]
     },
     {
-     "name": "Eine Fackel",
-     "x": 92,
-     "y": 24,
-     "r": 4
+     "name": "eine Fackel",
+     "x": 91.0,
+     "y": 26.5,
+     "r": 0,
+     "flaechen": [
+      {
+       "x": 85,
+       "y": 17,
+       "w": 12,
+       "h": 19
+      }
+     ]
     }
    ],
    "freiflaechen": [],

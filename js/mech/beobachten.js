@@ -138,7 +138,7 @@
   }
 
   // ---------- Form C: Suchbild ----------
-  // sd: ziele [{id, name, gruppe?, x, y, r, befund?}], gruppen [{id, name}]?, stoerer [{name, x, y, r}]?,
+  // sd: ziele [{id, name, gruppe?, x, y, r | flaechen [{x, y, w, h}], befund?}], gruppen [{id, name}]?, stoerer [{name, x, y, r}]?,
   //     freiflaechen [{x, y, w, h}]? (dort kostet ein Fehltipp nichts), seitenverhaeltnis (Breite/Höhe, Standard 9/16)
   class Suchbild {
     constructor(feld, sd, ctx) {
@@ -172,17 +172,29 @@
       else this.elListe.replaceChildren(...this.sd.ziele.map(z =>
         $('span', { class: 'such-chip' + (this.gefunden.has(z.id) ? ' fertig' : ''), text: (this.gefunden.has(z.id) ? '✓ ' : '') + z.name })));
     }
+    // Abstand eines Tipps zu einem Ziel/Störer in % der Bildbreite (0 = mitten in der Fläche).
+    // flaechen [{x, y, w, h}] (Rechtecke in Bild-%) umranden ganze Gegenstände; sonst Kreis um x, y mit Radius r.
+    abstand(o, px, py) {
+      if (o.flaechen && o.flaechen.length) return Math.min(...o.flaechen.map(f => {
+        const dx = Math.max(f.x - px, 0, px - (f.x + f.w)), dy = Math.max(f.y - py, 0, py - (f.y + f.h));
+        return Math.hypot(dx, dy / this.bildAr);
+      }));
+      return Math.max(0, Math.hypot(px - o.x, (py - o.y) / this.bildAr) - o.r);
+    }
     tippen(e) {
       if (this.ctx.pausiert || this.fertig) return;
       const r = this.elBild.getBoundingClientRect();
       const a = this.a; // Tipp in Bild-% umrechnen
       const px = a.x + (e.clientX - r.left) / r.width * a.w, py = a.y + (e.clientY - r.top) / r.height * a.h;
-      // Abstand in Prozent der Bildbreite: y-Anteil auf Breite umrechnen
-      const d = o => Math.hypot(px - o.x, (py - o.y) / this.bildAr);
-      const treffer = this.sd.ziele.filter(z => !this.gefunden.has(z.id) && d(z) <= z.r).sort((a, b) => d(a) - d(b))[0];
-      if (treffer) return this.finden(treffer);
-      if (this.sd.ziele.some(z => this.gefunden.has(z.id) && d(z) <= z.r)) return; // schon gefunden
-      const st = (this.sd.stoerer || []).find(s => d(s) <= s.r);
+      // Fingerspielraum: etwa 14 Bildschirmpunkte rund um jede Fläche zählen mit (in % der Bildbreite).
+      const tol = (this.sd.toleranz ?? 14) / r.width * a.w; // Level können ihn verkleinern (toleranz in Punkten)
+      const d = o => this.abstand(o, px, py);
+      const mitte = o => Math.hypot(px - o.x, (py - o.y) / this.bildAr);
+      const offen = this.sd.ziele.filter(z => !this.gefunden.has(z.id) && d(z) <= tol)
+        .sort((p, q) => d(p) - d(q) || mitte(p) - mitte(q));
+      if (offen[0]) return this.finden(offen[0]);
+      if (this.sd.ziele.some(z => this.gefunden.has(z.id) && d(z) <= tol)) return; // schon gefunden
+      const st = (this.sd.stoerer || []).filter(s => d(s) <= 0).sort((p, q) => mitte(p) - mitte(q))[0];
       const frei = !st && (this.sd.freiflaechen || []).some(f => px >= f.x && px <= f.x + f.w && py >= f.y && py <= f.y + f.h);
       this.markieren(px, py, 'fehl');
       if (frei) { this.elBefund.textContent = this.sd.freiText || 'Hier ist nichts Besonderes.'; return; }
@@ -195,8 +207,14 @@
       this.elBild.append(m);
       if (art === 'fehl') setTimeout(() => m.remove(), 700);
     }
+    umranden(z) { // gefundenen Gegenstand sichtbar umrahmen
+      const a = this.a;
+      for (const f of z.flaechen) this.elBild.append($('div', { class: 'such-flaeche', style:
+        `left:${(f.x - a.x) / a.w * 100}%;top:${(f.y - a.y) / a.h * 100}%;width:${f.w / a.w * 100}%;height:${f.h / a.h * 100}%` }));
+    }
     finden(z) {
-      this.gefunden.add(z.id); this.markieren(z.x, z.y, 'fund');
+      this.gefunden.add(z.id);
+      if (z.flaechen && z.flaechen.length) this.umranden(z); else this.markieren(z.x, z.y, 'fund');
       this.elBefund.textContent = z.befund ? `${z.name}: ${z.befund}` : `Gefunden: ${z.name}`;
       this.zeichneListe();
       if (this.gefunden.size === this.sd.ziele.length) { this.fertig = true; setTimeout(() => this.ctx.fertig(), z.befund ? 1800 : 700); }

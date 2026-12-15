@@ -34,10 +34,10 @@ T[6] = dict(schritte=[ue('Butler will dem kleinen Bären danken. Berate ihn wie 
   ('Was ehrt den Jungen dann?', 'Waffen, denn nur Männer erhalten Waffen.', ['Ein Spielzeug.', 'Gar nichts, er ist ein Indianer.'], 'Und meine Tochter?'),
   ('Und was schenkt meine Tochter?', 'Ein persönliches Andenken.', ['Geld aus ihrer Börse.', 'Nichts, das tut ein Mädchen nicht.'], 'Butler ist einverstanden.')],
   '† Geld beleidigt, Waffen ehren den Mann, ein Andenken kommt von Herzen.', feste='Old Firehand: freundlich')])
-T[7] = dict(sternzeit=30, schritte=[suchbild('Auf dem dunklen Deck wacht jemand. Tippe die beiden leuchtenden Punkte an.',
+T[7] = dict(sternzeit=30, schritte=[suchbild('Auf dem dunklen Deck liegt einer mit offenen Augen und wacht. Tippe ihn an.',
   [('Die Augen des alten Bären', 38, 76, 6)],
   [('Laterne am Heck', 43, 11, 5), ('Laterne am Bug', 83, 37, 5), ('Der Ausguck an der Reling', 29, 33, 6), ('Der Offizier', 60, 50, 7)],
-  '† Nicht die Laternen und nicht die Männer, die stehen: Gesucht ist einer, der wach liegt.', fehl='Das leuchtet nicht so leise.')])
+  '† Nicht die Laternen und nicht die Männer, die stehen: Gesucht ist einer, der wach liegt.', fehl='Der wacht nicht.')])
 T[8] = dict(schritte=[
  brett('Wer hat das Schiff angebohrt? Lege jede Spur auf ihre Tafel.',
   [('leck', 'Das Leck'), ('dieb', 'Der Diebstahl'), ('flucht', 'Die Flucht')],
@@ -47,3 +47,6 @@ T[8] = dict(schritte=[
   '† Bohrer und Heizer gehören zum Leck, Fenster und Messer zum Diebstahl, das Boot zur Flucht.', art=St),
  wahl('Wer ist der Täter?', 'Der Cornel', ['Der Heizer', 'Ein Matrose'], '† Der Heizer hat nur geholfen. »Fragt den Heizer!«, ruft der alte Bär.'),
  wahl('Wer nimmt bei Tagesanbruch die Fährte auf?', 'Old Firehand, Tom, Droll und Fred', ['Der Kapitän und Butler', 'Nur die beiden Bären'], '† Die beiden Tonkawa sind schon voraus; die vier folgen bei Tagesanbruch.')])
+tippflaechen(T[7],
+  [('Der alte Bär mit offenen Augen', [(27, 72, 55, 88), (50, 78, 88, 92)])],
+  [('die Laterne am Heck', (39, 7, 48, 16)), ('die Laterne am Bug', (79, 32, 87, 41)), ('der Ausguck an der Reling', (23, 25, 36, 40)), ('der Offizier', (54, 36, 70, 60)), ('ein Schläfer', (8, 47, 50, 57))])

@@ -38,8 +38,22 @@ def bonus(schritt, perlen=1):
     schritt.update(bonus=True, perlen=perlen)
     return schritt
 
+def flaeche(eintrag):
+    """Ein Suchbild-Eintrag: (name, x, y, r) als Kreis oder (name, (x0, y0, x1, y1)[, …]) als Rechteck(e) in Bild-%.
+    Rechtecke umranden den ganzen Gegenstand; x, y ist dann die Mitte des ersten Rechtecks (für Marke und Test)."""
+    n, *rest = eintrag
+    if len(rest) == 3 and all(isinstance(v, (int, float)) for v in rest):
+        x, y, r = rest
+        return dict(name=n, x=x, y=y, r=r)
+    boxen = [b for b in rest]
+    if len(boxen) == 1 and isinstance(boxen[0], list):
+        boxen = boxen[0]
+    fl = [dict(x=x0, y=y0, w=round(x1 - x0, 1), h=round(y1 - y0, 1)) for x0, y0, x1, y1 in boxen]
+    f = fl[0]
+    return dict(name=n, x=round(f['x'] + f['w'] / 2, 1), y=round(f['y'] + f['h'] / 2, 1), r=0, flaechen=fl)
+
 def tippflaechen(lvl, ziele, stoerer):
-    """Setzt die Suchbild-Tippflächen eines Levels nach dem echten Bild (x, y, r in Prozent)."""
+    """Setzt die Suchbild-Tippflächen eines Levels nach dem echten Bild (Kreis oder Rechtecke in Prozent)."""
     s = next(s for s in lvl['schritte'] if s['mechanik'] == 'suchbild')
-    s['ziele'] = [dict(id=f'z{i}', name=n, x=x, y=y, r=r) for i, (n, x, y, r) in enumerate(ziele, 1)]
-    s['stoerer'] = [dict(name=n, x=x, y=y, r=r) for n, x, y, r in stoerer]
+    s['ziele'] = [dict(id=f'z{i}', **flaeche(e)) for i, e in enumerate(ziele, 1)]
+    s['stoerer'] = [flaeche(e) for e in stoerer]

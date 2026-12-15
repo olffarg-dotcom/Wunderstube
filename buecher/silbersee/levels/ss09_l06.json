@@ -16,43 +16,91 @@
     {
      "id": "z1",
      "name": "Das Regenfass neben der Tür",
-     "x": 81,
-     "y": 60,
-     "r": 8
+     "x": 80.5,
+     "y": 61.0,
+     "r": 0,
+     "flaechen": [
+      {
+       "x": 69,
+       "y": 51,
+       "w": 23,
+       "h": 20
+      }
+     ]
     },
     {
      "id": "z2",
      "name": "Der Stein dahinter",
-     "x": 91,
-     "y": 72,
-     "r": 5
+     "x": 92.0,
+     "y": 71.8,
+     "r": 0,
+     "flaechen": [
+      {
+       "x": 85,
+       "y": 68.5,
+       "w": 14,
+       "h": 6.5
+      }
+     ]
     },
     {
      "id": "z3",
      "name": "Das gefaltete Papier darunter",
-     "x": 79,
-     "y": 75,
-     "r": 4
+     "x": 82.0,
+     "y": 75.5,
+     "r": 0,
+     "flaechen": [
+      {
+       "x": 76,
+       "y": 73,
+       "w": 12,
+       "h": 5
+      }
+     ]
     }
    ],
    "stoerer": [
     {
-     "name": "Die Haustür",
-     "x": 51,
-     "y": 45,
-     "r": 10
+     "name": "die Haustür",
+     "x": 51.5,
+     "y": 47.0,
+     "r": 0,
+     "flaechen": [
+      {
+       "x": 37,
+       "y": 24,
+       "w": 29,
+       "h": 46
+      }
+     ]
     },
     {
-     "name": "Das Fenster",
-     "x": 9,
-     "y": 33,
-     "r": 8
+     "name": "das Fenster",
+     "x": 10.0,
+     "y": 33.0,
+     "r": 0,
+     "flaechen": [
+      {
+       "x": 0,
+       "y": 20,
+       "w": 20,
+       "h": 26
+      }
+     ]
     },
     {
-     "name": "Die Bank",
-     "x": 28,
-     "y": 65,
-     "r": 7
+     "name": "die Bank",
+     "x": 20.0,
+     "y": 65.0,
+     "r": 0,
+     "flaechen": [
+      {
+       "x": 0,
+       "y": 52,
+       "w": 40,
+       "h": 26
+      }
+     ]
     }
    ],
    "freiflaechen": [],

@@ -16,35 +16,75 @@
     {
      "id": "z1",
      "name": "Kartenhalter über dem Kaminsims",
-     "x": 64,
-     "y": 31,
-     "r": 10
+     "x": 64.0,
+     "y": 31.5,
+     "r": 0,
+     "flaechen": [
+      {
+       "x": 54,
+       "y": 22,
+       "w": 20,
+       "h": 19
+      }
+     ]
     }
    ],
    "stoerer": [
     {
-     "name": "Schreibtisch",
-     "x": 50,
-     "y": 58,
-     "r": 8
+     "name": "der Schreibtisch",
+     "x": 48.5,
+     "y": 59.0,
+     "r": 0,
+     "flaechen": [
+      {
+       "x": 35,
+       "y": 53,
+       "w": 27,
+       "h": 12
+      }
+     ]
     },
     {
      "name": "Musikinstrumente",
-     "x": 70,
-     "y": 44,
-     "r": 5
+     "x": 69.5,
+     "y": 43.5,
+     "r": 0,
+     "flaechen": [
+      {
+       "x": 63,
+       "y": 40,
+       "w": 13,
+       "h": 7
+      }
+     ]
     },
     {
      "name": "Bücher",
-     "x": 56,
-     "y": 44,
-     "r": 5
+     "x": 56.0,
+     "y": 43.5,
+     "r": 0,
+     "flaechen": [
+      {
+       "x": 50,
+       "y": 40,
+       "w": 12,
+       "h": 7
+      }
+     ]
     },
     {
-     "name": "Briefstapel auf dem Schreibtisch",
-     "x": 43,
-     "y": 54,
-     "r": 5
+     "name": "der Briefstapel auf dem Schreibtisch",
+     "x": 42.0,
+     "y": 52.5,
+     "r": 0,
+     "flaechen": [
+      {
+       "x": 37,
+       "y": 49,
+       "w": 10,
+       "h": 7
+      }
+     ]
     }
    ],
    "freiflaechen": [],

@@ -16,58 +16,128 @@
     {
      "id": "z1",
      "name": "Der zerbrochene Pickenschaft",
-     "x": 70,
-     "y": 86,
-     "r": 6
+     "x": 61.5,
+     "y": 88.2,
+     "r": 0,
+     "flaechen": [
+      {
+       "x": 44,
+       "y": 83,
+       "w": 35,
+       "h": 10.5
+      }
+     ]
     },
     {
      "id": "z2",
      "name": "Bretter zerschlagener Kisten",
-     "x": 20,
-     "y": 88,
-     "r": 8
+     "x": 22.0,
+     "y": 89.8,
+     "r": 0,
+     "flaechen": [
+      {
+       "x": 4,
+       "y": 84,
+       "w": 36,
+       "h": 11.5
+      },
+      {
+       "x": 37,
+       "y": 78.5,
+       "w": 17,
+       "h": 6.0
+      }
+     ]
     },
     {
      "id": "z3",
      "name": "Das Brett mit „Walroß“",
-     "x": 79,
-     "y": 81,
-     "r": 7
+     "x": 80.0,
+     "y": 80.8,
+     "r": 0,
+     "flaechen": [
+      {
+       "x": 64,
+       "y": 76.5,
+       "w": 32,
+       "h": 8.5
+      }
+     ]
     },
     {
      "id": "z4",
      "name": "Gras auf dem Grund",
-     "x": 52,
-     "y": 76,
-     "r": 5
+     "x": 41.0,
+     "y": 78.8,
+     "r": 0,
+     "flaechen": [
+      {
+       "x": 20,
+       "y": 75,
+       "w": 42,
+       "h": 7.5
+      }
+     ]
     },
     {
      "id": "z5",
      "name": "Die eingesunkenen Ränder",
-     "x": 30,
-     "y": 71,
-     "r": 6
+     "x": 36.0,
+     "y": 70.0,
+     "r": 0,
+     "flaechen": [
+      {
+       "x": 0,
+       "y": 65,
+       "w": 72,
+       "h": 10
+      }
+     ]
     },
     {
      "id": "z6",
      "name": "Die doppelte Guinee",
-     "x": 66,
-     "y": 91,
-     "r": 4
+     "x": 67.5,
+     "y": 91.0,
+     "r": 0,
+     "flaechen": [
+      {
+       "x": 63.5,
+       "y": 89,
+       "w": 8.0,
+       "h": 4
+      }
+     ]
     }
    ],
    "stoerer": [
     {
-     "name": "Die Wurzeln der Fichte",
-     "x": 88,
-     "y": 49,
-     "r": 7
+     "name": "die Wurzeln der Fichte",
+     "x": 87.5,
+     "y": 49.0,
+     "r": 0,
+     "flaechen": [
+      {
+       "x": 78,
+       "y": 42,
+       "w": 19,
+       "h": 14
+      }
+     ]
     },
     {
-     "name": "Ein Spaten der Piraten",
-     "x": 87,
-     "y": 65,
-     "r": 6
+     "name": "ein Spaten der Piraten",
+     "x": 83.0,
+     "y": 65.0,
+     "r": 0,
+     "flaechen": [
+      {
+       "x": 74,
+       "y": 58,
+       "w": 18,
+       "h": 14
+      }
+     ]
     }
    ],
    "freiflaechen": [],

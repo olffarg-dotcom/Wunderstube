@@ -204,6 +204,7 @@ button.haupt { background: var(--haupt-bg); color: var(--haupt-fg); font-weight:
 .such-bild { position: relative; background-size: 100% 100%; border: 2px solid var(--papier); touch-action: manipulation; }
 .such-marke { position: absolute; width: 34px; height: 34px; margin: -17px 0 0 -17px; border-radius: 50%; pointer-events: none; }
 .such-marke.fund { border: 3px solid var(--gold); box-shadow: 0 0 8px var(--gold); }
+.such-flaeche { position: absolute; border: 3px solid var(--gold); border-radius: 10px; box-shadow: 0 0 8px var(--gold); pointer-events: none; }
 .such-marke.fehl { border: 3px solid var(--schlecht); animation: verblassen .7s forwards; }
 @keyframes verblassen { to { opacity: 0; transform: scale(1.5); } }
 .such-befund { min-height: 2.6em; color: var(--papier); text-shadow: 0 1px 2px #000; font-size: .9rem; padding-top: 4px; }

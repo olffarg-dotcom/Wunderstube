@@ -67,5 +67,6 @@ T[8] = dict(schritte=[
   ['Von Süden', 'Von allen Seiten gleich'], '† Wo die meisten Schüsse fallen, sammeln sich die Angreifer. Die übrigen Seiten sind nur Schein.')])
 
 # Tippflächen nach dem echten Bild s4_04 (Gemini, 14.12.2026)
-tippflaechen(T[4], [('Britische Flagge', 50, 17, 12), ('Bibel', 70, 62, 6), ('Knäuel Bindfaden', 21, 73, 6), ('Tinte', 37, 81, 4), ('Federn', 44, 84, 4),
-  ('Logbuch', 56, 79, 6), ('Tabakpakete', 78, 77, 7)], [('Musketen an der Wand', 85, 60, 7), ('Brennholz', 11, 65, 7)])
+tippflaechen(T[4],
+  [('Britische Flagge', (29, 7, 75, 30)), ('Bibel', (63, 58.5, 76, 65.5)), ('Knäuel Bindfaden', (14, 69, 27, 77)), ('Tinte', (33.5, 76.5, 40, 81)), ('Federn', (33, 80, 49.5, 84)), ('Logbuch', (40.5, 74.5, 67, 82.5)), ('Tabakpakete', (67, 71, 88, 80))],
+  [('Musketen an der Wand', (76, 48, 97, 69)), ('Brennholz', (0, 60, 24, 69))])

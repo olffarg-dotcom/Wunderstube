@@ -48,6 +48,6 @@ T[8] = dict(schritte=[
  wahl('Feuerherz will den Frieden mit dem Calumet beschwören. Aus wessen Pfeife wird geraucht?', 'Aus Feuerherz’ eigener Pfeife', ['Aus Old Shatterhands Pfeife', 'Gar nicht'],
   '† Der große Wolf hatte behauptet, Old Shatterhands Pfeife binde nur Old Shatterhand.')])
 # Tippflächen nach dem echten Bild
-tippflaechen(T[6], [('Das Feuer der Häuptlinge am Westufer', 53, 68, 5), ('Der große Wolf mit Adlerfedern im Schopf', 69, 61, 5), ('Die gefangenen Gefährten am Feuer', 40, 71, 5),
-   ('Die erbeuteten Waffen bei den Häuptlingen', 80, 88, 6), ('Der Platz im Wald mit kleinem Feuer und Wächtern', 24, 61, 5)],
-  [('Der See', 70, 50, 6), ('Ein Pferd', 45, 54, 4), ('Der Mond', 73, 38, 5)])
+tippflaechen(T[6],
+  [('Das Feuer der Häuptlinge am Westufer', (51, 71, 66, 83)), ('Der große Wolf mit Adlerfedern im Schopf', (66, 63, 79, 78)), ('Die gefangenen Gefährten am Feuer', (28, 70, 50, 93)), ('Die erbeuteten Waffen bei den Häuptlingen', (66, 84, 93, 94)), ('Der Platz im Wald mit kleinem Feuer und Wächtern', (3, 53, 28, 66))],
+  [('der See', (55, 47, 100, 61)), ('ein Pferd', (39, 55, 52, 63)), ('der Mond', (67, 35, 78, 42))])
