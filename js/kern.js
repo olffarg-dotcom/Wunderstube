@@ -91,11 +91,13 @@
     try { roh = localStorage.getItem(SPEICHER); const s = JSON.parse(roh); if (s && s.version === 1) return umziehen(s); } catch (e) { /* neu */ }
     // Unlesbarer Stand: Rohfassung aufheben, bevor der neue Stand ihn überschreibt
     if (roh) try { localStorage.setItem(SPEICHER + '.defekt', roh); } catch (e) { /* voll */ }
-    return { version: 1, perlen: REGELN.startPerlen, sterne: {}, ruhig: false, buecher: {} };
+    return { version: 1, perlen: REGELN.startPerlen, sterne: {}, ruhig: true, ruhigStandard: true, buecher: {} };
   }
   // Alter Stand (ep/avatar/kapitelOffen oben) → stand.buecher.nautilus. Einmalig; gilt auch für Stände aus Datei/Google.
   function umziehen(s) {
     s.buecher = s.buecher || {};
+    // Ruhige Fahrt ist seit 15.12.2026 Standard (Handytest): bestehende Stände einmalig umstellen, danach gilt die eigene Wahl.
+    if (!s.ruhigStandard) { s.ruhig = true; s.ruhigStandard = true; }
     if ('ep' in s || 'avatar' in s || 'kapitelOffen' in s) {
       const b = s.buecher[ERSTES_BUCH] = s.buecher[ERSTES_BUCH] || {};
       if (b.ep == null) b.ep = s.ep || 0;
@@ -165,6 +167,7 @@
       if (window.Hoerbuch && Hoerbuch.stillHalten) Hoerbuch.stillHalten(); // Hörbuch im Hintergrund anhalten
       if (audio) {
         vorleseTon.src = audio; vorleseTon.currentTime = 0;
+        vorleseTon.defaultPlaybackRate = vorleseTon.playbackRate = (window.Einst && Einst.wert('audioTempo')) || 1;
         if (window.Klang) Klang.ducken(true);
         const ende = () => { if (window.Klang) Klang.ducken(false); if (fertig) fertig(); };
         vorleseTon.onended = ende;
@@ -284,14 +287,14 @@
 
   // ---------- Szene ----------
   // Vorlese-Knopf: startet die vertonte Fassung (sonst Gerätestimme), zweites Antippen stoppt.
-  function vorleseKnopf(text, audio) {
+  function vorleseKnopf(text, audio, beschriftung = '🔊 Vorlesen', klasse) {
     let laeuft = false;
-    const k = $('button', { 'aria-label': 'Vorlesen', text: '🔊 Vorlesen', onclick: () => {
+    const k = $('button', { class: klasse, 'aria-label': 'Vorlesen', text: beschriftung, onclick: () => {
       if (laeuft) { Vorlesen.stopp(); zustand(false); return; }
       if (!Vorlesen.sprechen(text, audio, () => zustand(false))) { meldung('Sprachausgabe auf diesem Gerät nicht verfügbar'); return; }
       zustand(true);
     } });
-    const zustand = an => { laeuft = an; k.textContent = an ? '⏹ Stopp' : '🔊 Vorlesen'; k.setAttribute('aria-label', an ? 'Vorlesen stoppen' : 'Vorlesen'); };
+    const zustand = an => { laeuft = an; k.textContent = an ? '⏹ Stopp' : beschriftung; k.setAttribute('aria-label', an ? 'Vorlesen stoppen' : 'Vorlesen'); };
     return k;
   }
   function textSchirm(lv, { titel, text, quelle, extra, knopfText, weiter, bild, art }) {
@@ -314,7 +317,9 @@
           $('button', { class: 'haupt', text: knopfText, onclick: weiter }))));
   }
   // Notizen der Rätselschritte: was man zum Lösen braucht und nicht in der Szene steht (immer aus dem Buch).
-  const notizen = lv => lv.schritte.filter(s => s.notiz).map(s => $('div', { class: 'logbuch notiz' }, absaetze(s.notiz)));
+  // Die Erklärungen sind nicht vertont: eigener Knopf, der sie mit der Gerätestimme vorliest.
+  const notizen = lv => lv.schritte.filter(s => s.notiz).map(s => $('div', { class: 'logbuch notiz' }, absaetze(s.notiz),
+    'speechSynthesis' in window ? vorleseKnopf(s.notiz, null, '🔊 Erklärung vorlesen', 'notiz-vorlesen') : null));
   function szene(lv) {
     if (!lv.schritte) {
       return Buecher.voll(lv).then(szene, () => meldung('Kapitel konnte nicht geladen werden. Bitte mit dem Internet verbinden.', 3500));
@@ -385,7 +390,7 @@
     kontext() {
       const lauf = this;
       return {
-        ruhig: lauf.ruhig, mischen, $, meldung, bild: lauf.lv.bild,
+        ruhig: lauf.ruhig, mischen, $, meldung, bild: lauf.lv.bild, lv: lauf.lv,
         bonus: !!lauf.aktSchritt.bonus,
         get pausiert() { return lauf.pausiert || lauf.vorbei; },
         boni: { scharfsinn: eig('scharfsinn'), beobachtung: eig('beobachtung'), geschick: eig('geschick'), ueberzeugung: eig('ueberzeugung'), wissen: eig('wissen') },
@@ -485,10 +490,10 @@
       const kompass = $('span', { class: 'erkl-sym' }); kompass.innerHTML = KOMPASS;
       this.overlay('So funktioniert ein Rätsel', [
         $('div', { class: 'erkl-zeile' }, kompass, $('span', { text: 'Fassung: Jeder Fehler kostet eine Kompassrose. Sind alle weg, beginnt das Level neu – ohne Kosten.' })),
-        z('⏱', 'Sternzeit: Wer fehlerfrei und in der Zeit löst, bekommt 3 Sterne. Ohne Zeitdruck spielen: Einstellungen → Ruhige Fahrt.'),
+        z('⏱', 'Ruhige Fahrt (Standard): ohne Zeitdruck, fehlerfrei gibt es 3 Sterne. Wer es schneller mag, schaltet sie unter Einstellungen aus; dann zählt die Sternzeit.'),
         z('📜', 'Szene nachlesen: Alles, was du zum Lösen brauchst, steht in der Szene. Die Uhr steht beim Lesen.'),
         z('💡', 'Tipp: kostet Perlen. Mit Tipp sind höchstens 2 Sterne möglich.'),
-        z('⏸', 'Pause: anhalten, neu beginnen, Musik und Töne schalten.')
+        z('⏸', 'Pause: anhalten, neu beginnen, zurück zur Szene oder zur Übersicht. Die Zurück-Taste des Handys öffnet ebenfalls die Pause.')
       ], [['Los geht’s', () => { this.pausiert = false; }, true]]);
     }
     nachlesen() { // Szene nachlesen; die Uhr steht so lange

@@ -9,5 +9,10 @@
   "bilderOrdner": "bilder",
   "weltkarte": true,
   "originalCodeHash": "7ac5cbc189641a53fc671ed0c580d2537383e5d449261ba0c81ef9c952b70f15",
-  "raenge": [[0, "Schiffsjunge", "⚓"], [2000, "Maat", "🧭"], [6000, "Steuermann", "☸"], [12000, "Kapitän", "♛"]]
+  "raenge": [[0, "Schiffsjunge", "⚓"], [2000, "Maat", "🧭"], [6000, "Steuermann", "☸"], [12000, "Kapitän", "♛"]],
+  "quelleText": "Deutsche Übersetzung aus dem Verlag A. Hartleben, Wien (um 1888, Übersetzer nicht genannt).",
+  "quellen": [
+    {"titel": "Erster Band", "url": "https://projekt-gutenberg.org/authors/jules-verne/books/zwanzigtausend-meilen-unterm-meer-erster-band"},
+    {"titel": "Zweiter Band", "url": "https://projekt-gutenberg.org/authors/jules-verne/books/zwanzigtausend-meilen-unterm-meer-zweiter-band"}
+  ]
 }

@@ -14,5 +14,9 @@
     [5000, "Westmann", "🪶"],
     [9000, "Held vom Silbersee", "♛"]
   ],
-  "originalCodeHash": "5d3e79b28efb0a8ce087c449cda01be896fa030b1242f885c03d110da58691bc"
+  "originalCodeHash": "5d3e79b28efb0a8ce087c449cda01be896fa030b1242f885c03d110da58691bc",
+  "quelleText": "Deutscher Originaltext, Ausgabe von 1894.",
+  "quellen": [
+    {"titel": "Der Schatz im Silbersee", "url": "https://projekt-gutenberg.org/authors/karl-may/books/dr-karl-may-der-schatz-im-silbersee"}
+  ]
 }

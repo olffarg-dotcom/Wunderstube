@@ -6,7 +6,7 @@
   const { $ } = Spiel.hilfen;
   const K = Spiel.konto;
   const EINST = 'geschichten-spiel.einst.v1';
-  const STANDARD = { thema: 'system', schrift: 'normal', ton: 'holz', tonLaut: 0.6, musik: 'ort', musikLaut: 0.35, vibration: true, vorleseTempo: 0.95 };
+  const STANDARD = { thema: 'system', schrift: 'normal', ton: 'holz', tonLaut: 0.6, musik: 'ort', musikLaut: 0.35, vibration: true, vorleseTempo: 0.95, audioTempo: 1 };
 
   // ---------- Einstellungen (Gerät) ----------
   let einst = Object.assign({}, STANDARD);
@@ -196,6 +196,21 @@
   const regler = (id, text, wert, bei) => $('label', { class: 'regler', for: id }, $('span', { text }),
     $('input', { type: 'range', id, min: 0, max: 1, step: 0.05, value: wert, 'data-still': true, oninput: e => bei(+e.target.value) }));
 
+  // Tempo der KI-Stimme in 5-%-Schritten (50–200 %), als − / Wert / + (auch im Hörbuch genutzt: Menue.tempoRegler)
+  const TEMPO_MIN = 0.5, TEMPO_MAX = 2;
+  const tempoText = v => `${Math.round(v * 100)} %`;
+  function tempoRegler(lesen, setzen) {
+    const wert = $('span', { class: 'tempo-wert', 'aria-live': 'polite', text: tempoText(lesen() || 1) });
+    const schritt = d => {
+      const v = Math.min(TEMPO_MAX, Math.max(TEMPO_MIN, Math.round(((lesen() || 1) + d) * 20) / 20));
+      setzen(v); wert.textContent = tempoText(v);
+    };
+    return $('div', { class: 'tempo-regler' },
+      $('button', { 'aria-label': 'Langsamer (−5 %)', text: '−', onclick: () => schritt(-0.05) }), wert,
+      $('button', { 'aria-label': 'Schneller (+5 %)', text: '+', onclick: () => schritt(0.05) }),
+      $('button', { class: 'link', text: 'Normal', onclick: () => { setzen(1); wert.textContent = tempoText(1); } }));
+  }
+
   const offeneAbschnitte = new Set();
   function einstellungen(zurueck) {
     zurueck = zurueck || start;
@@ -209,7 +224,7 @@
     Spiel.zeige($('div', { class: 'schirm uebersicht einstellungen' },
       kopf(zurueck, 'Einstellungen'),
       sek('Spielen',
-        schalter('e-ruhig', 'Ruhige Fahrt', 'ohne Zeitdruck in den Geschichten, 3 Sterne bleiben möglich', st.ruhig,
+        schalter('e-ruhig', 'Ruhige Fahrt', 'Standard: ohne Zeitdruck, Karten fallen nicht herunter, 3 Sterne bleiben möglich', st.ruhig,
           v => { st.ruhig = v; K.speichern(); }),
         einst.testmodus ? schalter('e-test', '🧪 Testmodus', 'alle Level aller Bücher offen, Reisen kostenlos (nur dieses Gerät)', true,
           v => { Einst.setzen('testmodus', v); if (!v) einstellungen(zurueck); }) : null,
@@ -231,6 +246,14 @@
         }),
         regler('e-musiklaut', 'Lautstärke Musik', einst.musikLaut, v => Einst.setzen('musikLaut', v))) : null,
       sek('Vorlesen',
+        $('h3', { text: 'KI-Stimme (Aufnahmen)' }),
+        $('p', { class: 'hinweis-klein', text: 'Gilt für das Vorlesen der Szenen und für die Hörbücher. Auch im Hörbuch selbst einstellbar.' }),
+        tempoRegler(() => einst.audioTempo, v => {
+          Einst.setzen('audioTempo', v);
+          if (window.Hoerbuch && Hoerbuch.tempo) Hoerbuch.tempo(v);
+        }),
+        $('h3', { text: 'Gerätestimme' }),
+        $('p', { class: 'hinweis-klein', text: 'Liest, wo es keine Aufnahme gibt, zum Beispiel die Erklärungen unter einer Szene.' }),
         wahl('tempo', [[0.8, 'Langsam'], [0.95, 'Normal'], [1.15, 'Schnell']].map(([w, t]) => [String(w), t]), String(einst.vorleseTempo),
           v => Einst.setzen('vorleseTempo', +v)),
         $('button', { text: '🔊 Probe', onclick: () => { if (!Spiel.vorlesen.sprechen('Arronax stand am Achterdeck und blickte auf das Meer.')) Spiel.meldung('Sprachausgabe auf diesem Gerät nicht verfügbar'); } })),
@@ -289,21 +312,52 @@
   }
 
   // ---------- Über das Spiel ----------
+  // Wie das Spiel funktioniert, was mit KI gemacht ist, woher die Texte stammen (je Buch mit Link: buch.json „quellen“).
+  const link = (text, href) => $('a', { class: 'link', href, target: '_blank', rel: 'noopener', text });
+  const FABEL_QUELLEN = [
+    ['Gotthold Ephraim Lessing: Fabeln (1759)', 'https://www.gutenberg.org/ebooks/9375'],
+    ['Christian Fürchtegott Gellert: Fabeln und Erzählungen (1746–48)', 'https://www.gutenberg.org/ebooks/9335'],
+    ['Brüder Grimm: Kinder- und Haus-Märchen, Band 1 (1857)', 'https://de.wikisource.org/wiki/Kinder-_und_Haus-M%C3%A4rchen_Band_1_(1857)'],
+    ['Brüder Grimm: Kinder- und Haus-Märchen, Band 2 (1857)', 'https://de.wikisource.org/wiki/Kinder-_und_Haus-M%C3%A4rchen_Band_2_(1857)'],
+    ['Wilhelm Hey: Fünfzig Fabeln für Kinder (1833)', 'https://de.wikisource.org/wiki/F%C3%BCnfzig_Fabeln_f%C3%BCr_Kinder'],
+    ['Wilhelm Busch: Max und Moritz (1865)', 'https://www.gutenberg.org/ebooks/17161']
+  ];
   function ueber(zurueck) {
     const p = t => $('p', { text: t });
+    const liste = punkte => $('ul', { class: 'anleitung' }, punkte.map(t => $('li', { text: t })));
+    const buecher = window.Buecher ? Buecher.alle() : [];
     Spiel.zeige($('div', { class: 'schirm uebersicht ueber' },
       kopf(zurueck || start, 'Über das Spiel'),
-      $('h2', { text: 'Geschichten' }),
-      p('Jules Verne: Zwanzigtausend Meilen unter dem Meer. Deutsche Übersetzung aus dem Verlag A. Hartleben, Wien (gemeinfrei). Die Spieltexte folgen dem Buch; Ergänzungen ohne Buchgrundlage sind in den Projektunterlagen gekennzeichnet.'),
+      $('h2', { text: 'So funktioniert das Spiel' }),
+      p('Du spielst eine Geschichte Kapitel für Kapitel durch. Jedes Level beginnt mit einer Szene aus dem Buch, danach löst du eine kleine Aufgabe. Alles, was du dafür brauchst, steht in der Szene; mit 📜 kannst du sie jederzeit nachlesen.'),
+      p('Für das Spiel haben wir die Texte der Bücher gekürzt und eng am Original nacherzählt. Die Aufgaben, die falschen Antwortmöglichkeiten, die Tipps und kurze Erklärungen sind für das Spiel hinzugefügt und stehen so nicht im Buch.'),
+      $('h2', { text: 'Hörbuch' }),
+      p('Über 🎧 kannst du dir jederzeit die Texte aus dem Spiel als Hörbuch anhören – so weit, wie du gespielt hast.'),
+      p('Als Bonus bekommst du, wenn du eine Geschichte ganz durchgespielt hast, das vollständige Original als Hörbuch: Der Text ist der unveränderte Originaltext, gesprochen von einer KI-Stimme.'),
+      p('Das Tempo der KI-Stimme stellst du unter ⚙ Einstellungen → Vorlesen ein oder direkt im Hörbuch.'),
+      $('h2', { text: 'Mit KI gemacht' }),
+      p('Dieses Spiel ist mit künstlicher Intelligenz (KI) entstanden:'),
+      liste([
+        'Bilder: mit KI erzeugt (Google Gemini).',
+        'Spieltexte: die Kürzungen und Nacherzählungen, die Aufgaben, Tipps und Erklärungen sind mit KI geschrieben (Claude von Anthropic).',
+        'Spiele und Programm: die Rätsel, die Spiele der Wunderstube, die Klänge und die Musik sind mit KI entworfen und programmiert (Claude). Klänge und Musik entstehen im Gerät, es werden keine Musikdateien geladen.',
+        'Stimmen: Hörbücher und Vorlesen sind von einer KI-Stimme gesprochen (Google Gemini). Wo es keine Aufnahme gibt, liest die Sprachausgabe deines Geräts.',
+        'Nicht von KI: die Originaltexte im Original-Hörbuch und die Fabeln. Sie stammen von den Autoren; die KI liest sie nur vor.'
+      ]),
+      $('h2', { text: 'Geschichten und Quellen' }),
+      p('Alle Geschichten sind gemeinfrei. Die Buchtexte haben wir von Projekt Gutenberg-DE – vielen Dank dafür! Dort kannst du die Bücher auch selbst lesen:'),
+      buecher.map(b => $('div', { class: 'quelle-buch' },
+        $('h3', { text: `${b.titel} – ${b.autor}` }),
+        b.quelleText ? p(b.quelleText + (b.ausgabe && /ersetzt/.test(b.ausgabe) ? ' Im Original-Hörbuch ist nur das N-Wort ersetzt.' : '')) : null,
+        (b.quellen || []).length ? $('ul', { class: 'anleitung' }, b.quellen.map(q => $('li', {}, link(q.titel, q.url)))) : null)),
+      $('h3', { text: 'Fabelbuch der Wunderstube' }),
+      p('Im Originalwortlaut, gesprochen von einer KI-Stimme. Texte von Project Gutenberg und Wikisource:'),
+      $('ul', { class: 'anleitung' }, FABEL_QUELLEN.map(([t, u]) => $('li', {}, link(t, u)))),
       $('h2', { text: 'Hinweis zu den Geschichten' }),
       HINWEIS.map(p), p(ALTER),
-      $('h2', { text: 'Fabelbuch' }),
-      p('Gotthold Ephraim Lessing, Christian Fürchtegott Gellert, Brüder Grimm (Kinder- und Hausmärchen, Ausgabe 1857), Wilhelm Busch: Max und Moritz – alle gemeinfrei, im Originalwortlaut.'),
-      $('h2', { text: 'Spiele, Klänge, Musik' }),
-      p('Die Spiele der Wunderstube, die Tippgeräusche und die Musik sind eigene Entwürfe. Die Musik wird im Gerät erzeugt; es werden keine Musikdateien geladen.'),
       $('h2', { text: 'Datenschutz' }),
       p('Der Spielstand bleibt auf diesem Gerät. Nur wenn du die Google-Synchronisation einschaltest, wird er zusätzlich in einem versteckten App-Ordner deines Google Drive gespeichert, auf den nur dieses Spiel zugreift. Es gibt keine Werbung und keine Auswertung deines Spielverhaltens.'),
-      $('a', { class: 'link', href: 'datenschutz.html', target: '_blank', rel: 'noopener', text: 'Datenschutzerklärung' }),
+      link('Datenschutzerklärung', 'datenschutz.html'),
       versionZeile()
     ));
   }
@@ -318,5 +372,5 @@
     } });
   }
 
-  window.Menue = { start, geschichten, einstellungen, ueber, get BUECHER() { return buecherListe(); }, einfuehrung, rueckmeldung, hinweis: hinweisZeigen, mitHinweis };
+  window.Menue = { tempoRegler, start, geschichten, einstellungen, ueber, get BUECHER() { return buecherListe(); }, einfuehrung, rueckmeldung, hinweis: hinweisZeigen, mitHinweis };
 })();
