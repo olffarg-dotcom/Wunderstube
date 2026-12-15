@@ -516,3 +516,4 @@ body.hb-mini-an #spiel .schirm { bottom: calc(58px + env(safe-area-inset-bottom)
 .notiz .notiz-vorlesen { margin-top: 6px; font-size: .9rem; }
 .quelle-buch h3 { margin-bottom: 2px; }
 .hb-oben .hb-tempo-knopf { white-space: nowrap; font-size: .85rem; padding-left: .5rem; padding-right: .5rem; }
+.ueber h2 .abschnitt-vorlesen { font-size: .85rem; padding: .15rem .45rem; vertical-align: middle; margin-left: .3rem; }
