@@ -218,6 +218,25 @@ MS[5] = dict(sternzeit=45, schritte=[suchbild('Im Trichter: Tippe alles an, was 
   [('Regenbogen über dem Nebel', 55, 58, 10), ('euer eigenes Boot', 80, 41, 7)],
   '† Gesucht ist alles Treibgut an der Wand des Trichters – nicht das eigene Boot und nicht der Regenbogen in der Tiefe.', fehl='Das treibt nicht mit dem Boot.')])
 MS[5]['schritte'][0]['bild'] = 'buecher/poe/bilder/ms_05b_der-trichter.webp'
+
+# Tippflächen nach dem echten Bild: ganze Gegenstände als Rechtecke (x0, y0, x1, y1 in Bild-%)
+def _flaechen(schritt, ziele, stoerer):
+    def f(e):
+        n, boxen = e
+        boxen = boxen if isinstance(boxen, list) else [boxen]
+        fl = [dict(x=a, y=b, w=round(c - a, 1), h=round(d - b, 1)) for a, b, c, d in boxen]
+        return dict(name=n, x=round(fl[0]['x'] + fl[0]['w'] / 2, 1), y=round(fl[0]['y'] + fl[0]['h'] / 2, 1), r=0, flaechen=fl)
+    schritt['ziele'] = [dict(id=f'z{i}', **f(e)) for i, e in enumerate(ziele, 1)]
+    schritt['stoerer'] = [f(e) for e in stoerer]
+
+_flaechen(BR[6]['schritte'][0],
+  [('Kartenhalter über dem Kaminsims', (54, 22, 74, 41))],
+  [('der Schreibtisch', (35, 53, 62, 65)), ('Musikinstrumente', (63, 40, 76, 47)), ('Bücher', (50, 40, 62, 47)), ('der Briefstapel auf dem Schreibtisch', (37, 49, 47, 56))])
+_flaechen(MS[5]['schritte'][0],
+  [('Schiffstrümmer', [(73, 15, 89, 21), (76.5, 82, 93, 90), (85, 26, 93, 34)]), ('Bauholz', [(9, 12, 40, 23.5), (11, 28, 31, 39.5), (50, 13.5, 63, 18.5)]),
+   ('Baumstamm', [(4, 78, 16, 84), (14, 83, 31, 87.5)]), ('Hausrat', (63, 72, 69, 75.5)), ('Kiste', (15, 75.5, 30, 82)), ('Fass', (65.5, 27, 72.5, 31)),
+   ('Fass', (76.5, 72, 87.5, 77)), ('Fass', (5, 63, 14.5, 68.5)), ('Dauben', [(59.5, 78.5, 75.5, 82.5), (43.5, 76, 59.5, 80), (77, 63, 90, 67.5), (87, 54, 95, 63.5)])],
+  [('der Regenbogen über dem Nebel', (35, 50, 80, 62)), ('euer eigenes Boot', (74, 36, 89, 46))])
 MS[6] = dict(sternzeit=60, schritte=[
  stroemung('Sinkt es schneller oder langsamer? Wische jede Karte – oder tippe das Fach an.', [('schnell', 'Schneller', '⬇'), ('langsam', 'Langsamer', '〰')],
   [('Der größere von zwei gleich geformten Gegenständen', 'schnell'), ('Der kleinere von zwei gleich geformten Gegenständen', 'langsam'), ('Eine Kugel neben einem gleich großen Ding anderer Form', 'schnell'),

@@ -67,5 +67,6 @@ T[8] = dict(schritte=[
    'Neue Seeleute an Bord', 'Ankunft in Bristol'], ['Zurück zur Skelettinsel'], '† Erst laden, dann ablegen. Silver verschwindet im fremden Hafen.', schluss='Bristol')])
 
 # Tippflächen nach dem echten Bild s6_07 (Gemini, 14.12.2026)
-tippflaechen(T[7], [('Der zerbrochene Pickenschaft', 70, 86, 6), ('Bretter zerschlagener Kisten', 20, 88, 8), ('Das Brett mit „Walroß“', 79, 81, 7),
-  ('Gras auf dem Grund', 52, 76, 5), ('Die eingesunkenen Ränder', 30, 71, 6), ('Die doppelte Guinee', 66, 91, 4)], [('Die Wurzeln der Fichte', 88, 49, 7), ('Ein Spaten der Piraten', 87, 65, 6)])
+tippflaechen(T[7],
+  [('Der zerbrochene Pickenschaft', (44, 83, 79, 93.5)), ('Bretter zerschlagener Kisten', [(4, 84, 40, 95.5), (37, 78.5, 54, 84.5)]), ('Das Brett mit „Walroß“', (64, 76.5, 96, 85)), ('Gras auf dem Grund', (20, 75, 62, 82.5)), ('Die eingesunkenen Ränder', (0, 65, 72, 75)), ('Die doppelte Guinee', (63.5, 89, 71.5, 93))],
+  [('die Wurzeln der Fichte', (78, 42, 97, 56)), ('ein Spaten der Piraten', (74, 58, 92, 72))])

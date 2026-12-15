@@ -11,45 +11,105 @@
  "schritte": [
   {
    "mechanik": "suchbild",
-   "aufgabe": "Auf dem dunklen Deck wacht jemand. Tippe die beiden leuchtenden Punkte an.",
+   "aufgabe": "Auf dem dunklen Deck liegt einer mit offenen Augen und wacht. Tippe ihn an.",
    "ziele": [
     {
      "id": "z1",
-     "name": "Die Augen des alten Bären",
-     "x": 38,
-     "y": 76,
-     "r": 6
+     "name": "Der alte Bär mit offenen Augen",
+     "x": 41.0,
+     "y": 80.0,
+     "r": 0,
+     "flaechen": [
+      {
+       "x": 27,
+       "y": 72,
+       "w": 28,
+       "h": 16
+      },
+      {
+       "x": 50,
+       "y": 78,
+       "w": 38,
+       "h": 14
+      }
+     ]
     }
    ],
    "stoerer": [
     {
-     "name": "Laterne am Heck",
-     "x": 43,
-     "y": 11,
-     "r": 5
+     "name": "die Laterne am Heck",
+     "x": 43.5,
+     "y": 11.5,
+     "r": 0,
+     "flaechen": [
+      {
+       "x": 39,
+       "y": 7,
+       "w": 9,
+       "h": 9
+      }
+     ]
     },
     {
-     "name": "Laterne am Bug",
-     "x": 83,
-     "y": 37,
-     "r": 5
+     "name": "die Laterne am Bug",
+     "x": 83.0,
+     "y": 36.5,
+     "r": 0,
+     "flaechen": [
+      {
+       "x": 79,
+       "y": 32,
+       "w": 8,
+       "h": 9
+      }
+     ]
     },
     {
-     "name": "Der Ausguck an der Reling",
-     "x": 29,
-     "y": 33,
-     "r": 6
+     "name": "der Ausguck an der Reling",
+     "x": 29.5,
+     "y": 32.5,
+     "r": 0,
+     "flaechen": [
+      {
+       "x": 23,
+       "y": 25,
+       "w": 13,
+       "h": 15
+      }
+     ]
     },
     {
-     "name": "Der Offizier",
-     "x": 60,
-     "y": 50,
-     "r": 7
+     "name": "der Offizier",
+     "x": 62.0,
+     "y": 48.0,
+     "r": 0,
+     "flaechen": [
+      {
+       "x": 54,
+       "y": 36,
+       "w": 16,
+       "h": 24
+      }
+     ]
+    },
+    {
+     "name": "ein Schläfer",
+     "x": 29.0,
+     "y": 52.0,
+     "r": 0,
+     "flaechen": [
+      {
+       "x": 8,
+       "y": 47,
+       "w": 42,
+       "h": 10
+      }
+     ]
     }
    ],
    "freiflaechen": [],
    "freiText": "Hier ist nichts Besonderes.",
-   "fehlText": "Das leuchtet nicht so leise.",
+   "fehlText": "Der wacht nicht.",
    "tipps": [
     "† Nicht die Laternen und nicht die Männer, die stehen: Gesucht ist einer, der wach liegt."
    ],

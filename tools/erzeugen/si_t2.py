@@ -62,3 +62,6 @@ T[8] = dict(schritte=[
    ('Long John Silver', 'silver'), ('Israel Hands', 'silver'), ('Der junge Dick', 'silver')],
   '† Die vier in der Kajüte und die drei Diener des Squire sind sicher treu.', art=St),
  zahl('Sieben gegen …', 'Sechsundzwanzig Menschen sind an Bord, sieben sind sicher treu. Wie viele stehen ihnen gegenüber?', '26 − 7 =', '', 19, 'Ziehe die Treuen von allen ab.')])
+tippflaechen(T[3],
+  [('Der Schwarze Hund (blass, zwei Finger fehlen)', (0, 33, 22, 62))],
+  [('Long John an der Krücke', (48, 20, 92, 90)), ('Jim', (21, 37, 45, 92)), ('ein Seemann am Tisch', (34, 40, 44, 49)), ('ein Seemann mit Pfeife', (91, 38, 100, 52))])

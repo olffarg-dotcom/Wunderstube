@@ -45,5 +45,10 @@ T[7] = dict(schritte=[
  wahl('Warum reicht Old Shatterhand die Pfeife weiter?', 'Damit auch der Häuptling sein Versprechen besiegelt – nur das gerauchte Calumet bindet ihn.',
   ['Aus Höflichkeit', 'Weil der Tabak ausging'], '† Niemals hat ein Häuptling den Schwur gebrochen, bei dem er das Calumet rauchte.')])
 # Tippflächen nach dem echten Bild
-tippflaechen(T[6], [(f'Einschuss {i + 1}', 58, round(20 + 3.2 * i), 2) for i in range(10)],
-  [('Ein Stein am Bach', 45, 88, 6), ('Ein Blatt', 80, 30, 5)])
+tippflaechen(T[6],
+  [(f'Einschuss {i + 1}', x, y, 2.4) for i, (x, y) in enumerate([(65.1, 38.6), (65.3, 42.1), (65.9, 45.2), (66.6, 48.8), (67.0, 52.5), (67.4, 56.1), (68.2, 59.7), (68.7, 63.2), (69.9, 66.6), (70.9, 69.8)])],
+  [('ein Astloch', 69.9, 41.7, 1.8), ('ein Astloch', 70.5, 53.5, 1.8), ('ein Astloch', 72.5, 58.4, 1.8), ('ein Astloch', 56.5, 20.5, 3), ('ein Stein am Bach', (40, 74, 58, 82))])
+_s = T[6]['schritte'][0]
+_s.update(toleranz=4, gruppen=[dict(id='e', name='Einschüsse')])
+for _z in _s['ziele']:
+    _z['gruppe'] = 'e'

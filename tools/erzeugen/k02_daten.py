@@ -12,7 +12,7 @@ SUCH2 = dict(
     stoerer=[dict(name='Ned Land', x=31.7, y=33.5, r=13), dict(name='Ned Land', x=23, y=59.5, r=5), dict(name='Ned Land', x=30, y=48, r=7), dict(name='Conseil', x=76, y=44.6, r=10),
              dict(name='Conseil', x=82, y=58, r=5), dict(name='Arronax', x=51.6, y=47.6, r=7)],
     freiflaechen=[dict(x=0, y=63, w=100, h=27)],
-    freiText='Hier verrät der Rumpf nichts Neues.', fehlText='Das ist das Meer.', ausschnitt=dict(x=0, y=25, w=100, h=70))
+    freiText='Hier verrät der Rumpf nichts Neues.', fehlText='Das ist das Meer.', ausschnitt=dict(x=0, y=25, w=100, h=70), toleranz=8)
 SUCH4 = dict(ziele=[], stoerer=[dict(name='eine Glocke', x=38.4, y=59.9, r=8), dict(name='eine Glocke', x=75.7, y=50.7, r=6.5),
                                 dict(name='die Wasserkaraffe', x=65.7, y=51.1, r=5)],
              freiflaechen=[dict(x=46, y=55.5, w=13, h=2.8)], freiText='Die Fischplatte.',

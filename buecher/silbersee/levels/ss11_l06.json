@@ -16,86 +16,122 @@
     {
      "id": "z1",
      "name": "Einschuss 1",
-     "x": 58,
-     "y": 20,
-     "r": 2
+     "x": 65.1,
+     "y": 38.6,
+     "r": 2.4,
+     "gruppe": "e"
     },
     {
      "id": "z2",
      "name": "Einschuss 2",
-     "x": 58,
-     "y": 23,
-     "r": 2
+     "x": 65.3,
+     "y": 42.1,
+     "r": 2.4,
+     "gruppe": "e"
     },
     {
      "id": "z3",
      "name": "Einschuss 3",
-     "x": 58,
-     "y": 26,
-     "r": 2
+     "x": 65.9,
+     "y": 45.2,
+     "r": 2.4,
+     "gruppe": "e"
     },
     {
      "id": "z4",
      "name": "Einschuss 4",
-     "x": 58,
-     "y": 30,
-     "r": 2
+     "x": 66.6,
+     "y": 48.8,
+     "r": 2.4,
+     "gruppe": "e"
     },
     {
      "id": "z5",
      "name": "Einschuss 5",
-     "x": 58,
-     "y": 33,
-     "r": 2
+     "x": 67.0,
+     "y": 52.5,
+     "r": 2.4,
+     "gruppe": "e"
     },
     {
      "id": "z6",
      "name": "Einschuss 6",
-     "x": 58,
-     "y": 36,
-     "r": 2
+     "x": 67.4,
+     "y": 56.1,
+     "r": 2.4,
+     "gruppe": "e"
     },
     {
      "id": "z7",
      "name": "Einschuss 7",
-     "x": 58,
-     "y": 39,
-     "r": 2
+     "x": 68.2,
+     "y": 59.7,
+     "r": 2.4,
+     "gruppe": "e"
     },
     {
      "id": "z8",
      "name": "Einschuss 8",
-     "x": 58,
-     "y": 42,
-     "r": 2
+     "x": 68.7,
+     "y": 63.2,
+     "r": 2.4,
+     "gruppe": "e"
     },
     {
      "id": "z9",
      "name": "Einschuss 9",
-     "x": 58,
-     "y": 46,
-     "r": 2
+     "x": 69.9,
+     "y": 66.6,
+     "r": 2.4,
+     "gruppe": "e"
     },
     {
      "id": "z10",
      "name": "Einschuss 10",
-     "x": 58,
-     "y": 49,
-     "r": 2
+     "x": 70.9,
+     "y": 69.8,
+     "r": 2.4,
+     "gruppe": "e"
     }
    ],
    "stoerer": [
     {
-     "name": "Ein Stein am Bach",
-     "x": 45,
-     "y": 88,
-     "r": 6
+     "name": "ein Astloch",
+     "x": 69.9,
+     "y": 41.7,
+     "r": 1.8
     },
     {
-     "name": "Ein Blatt",
-     "x": 80,
-     "y": 30,
-     "r": 5
+     "name": "ein Astloch",
+     "x": 70.5,
+     "y": 53.5,
+     "r": 1.8
+    },
+    {
+     "name": "ein Astloch",
+     "x": 72.5,
+     "y": 58.4,
+     "r": 1.8
+    },
+    {
+     "name": "ein Astloch",
+     "x": 56.5,
+     "y": 20.5,
+     "r": 3
+    },
+    {
+     "name": "ein Stein am Bach",
+     "x": 49.0,
+     "y": 78.0,
+     "r": 0,
+     "flaechen": [
+      {
+       "x": 40,
+       "y": 74,
+       "w": 18,
+       "h": 8
+      }
+     ]
     }
    ],
    "freiflaechen": [],
@@ -103,6 +139,13 @@
    "fehlText": "Das ist kein Einschuss.",
    "tipps": [
     "† Jede Kugel sitzt genau einen Daumen breit unter der vorigen."
+   ],
+   "toleranz": 4,
+   "gruppen": [
+    {
+     "id": "e",
+     "name": "Einschüsse"
+    }
    ],
    "notiz": "Der Lieutenant über den Henrystutzen: »Der Erfinder soll ein sonderbarer Kauz gewesen sein und nur einige angefertigt haben, weil er befürchtete, dass die Indianer und Büffel bald ausgerottet sein würden.« Old Shatterhand: »Von den elf oder zwölf Henrystutzen, die es überhaupt gegeben hat, ist nur der meinige noch vorhanden.« Er schoss auf den Ahorn »ein, drei, sieben, zehnmal«. »Jede Kugel hatte das dünne Stämmchen genau einen Daumen breit unter der vorigen getroffen.«"
   }
