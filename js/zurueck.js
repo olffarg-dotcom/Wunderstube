@@ -15,6 +15,9 @@
     }
     const k = [...document.querySelectorAll('#spiel button[aria-label]')].find(b => ZURUECK.includes(b.getAttribute('aria-label')));
     if (k) { k.click(); return true; }
+    // Mitten in einer Aufgabe: Pause öffnen (dort geht es zur Szene, zur Übersicht oder weiter)
+    const pause = document.querySelector('#spiel .leiste button[aria-label="Pause"]');
+    if (pause) { pause.click(); return true; }
     return false; // Startseite
   }
   window.addEventListener('popstate', () => {

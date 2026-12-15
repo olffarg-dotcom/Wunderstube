@@ -9,5 +9,11 @@
   "bilderOrdner": "buecher/poe/bilder",
   "weltkarte": false,
   "originalCodeHash": "9cf51781a59a62fca01ffb5eaf96da4cca0e6eef1c812930591c45ec5f933a2b",
-  "raenge": [[0, "Spurenleser", "🔍"], [1500, "Schatzsucher", "🪲"], [4000, "Rätsellöser", "🗝"], [8000, "Meisterdetektiv", "♛"]]
+  "raenge": [[0, "Spurenleser", "🔍"], [1500, "Schatzsucher", "🪲"], [4000, "Rätsellöser", "🗝"], [8000, "Meisterdetektiv", "♛"]],
+  "quelleText": "Deutsche Übersetzung von Gisela Etzel.",
+  "quellen": [
+    {"titel": "Der Goldkäfer", "url": "https://projekt-gutenberg.org/authors/edgar-allan-poe/books/der-goldkaefer"},
+    {"titel": "Der entwendete Brief", "url": "https://projekt-gutenberg.org/authors/edgar-allan-poe/books/der-entwendete-brief"},
+    {"titel": "Hinab in den Maelström", "url": "https://projekt-gutenberg.org/authors/edgar-allan-poe/books/hinab-in-den-maelstroem"}
+  ]
 }

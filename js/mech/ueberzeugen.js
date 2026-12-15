@@ -6,6 +6,19 @@
   'use strict';
   const { $ } = Spiel.hilfen;
 
+  // Wer im Buch antwortet: Feld „sprecher“, sonst aus der Aufgabe („… wie Old Firehand“, „Wähle Drolls Beweis“),
+  // sonst Arronax (20.000 Meilen) bzw. „Du“.
+  function sprecher(sd, ctx) {
+    if (sd.sprecher) return sd.sprecher;
+    const a = String(sd.aufgabe || '').replace(/^†\s*/, ''), N = "[A-ZÄÖÜ][\\wäöüß’-]*(?: [A-ZÄÖÜ][\\wäöüß’-]*)*";
+    let m = a.match(new RegExp(`wie (der |die )?(alte )?(${N})`));
+    if (m) return ((m[1] || '') + (m[2] || '') + m[3]).replace(/^./, c => c.toUpperCase());
+    m = a.match(/(?:^|\s)((?:Old )?[A-ZÄÖÜ][\wäöüß’-]*)s (?:Beweis|Schluss)/) || a.match(new RegExp(`was (${N}) flüstert`)) || a.match(new RegExp(`^(${N}) versucht`));
+    if (m) return m[1];
+    const lv = ctx && ctx.lv;
+    return lv && (lv.buchId === 'nautilus' || /^k\d/.test(lv.id || '')) ? 'Arronax' : 'Du';
+  }
+
   class Ueberzeugen {
     constructor(feld, sd, ctx) {
       this.sd = sd; this.ctx = ctx; this.runde = 0; this.wert = 0;
@@ -86,16 +99,17 @@
       this.elKarten.replaceChildren();
       clearInterval(this.uhr);
       this.elBlase.querySelectorAll('.bedenkzeit').forEach(e => e.remove());
+      const wer = sprecher(this.sd, this.ctx);
       const buchwort = (wer) => richtig.stumm ? this.sag(wer, richtig.stumm, 'stumm') : this.sag(wer, `„${richtig.text}“`, 'buch');
       if (k.richtig) {
         this.wert++; this.zeichneLeiste();
-        buchwort('Arronax');
+        buchwort(wer);
       } else {
         this.wert = Math.max(0, this.wert - 1); this.zeichneLeiste();
         this.sag('Du', `„${k.text}“`, 'falsch');
         this.sag(this.sd.gegenueber, k.reaktion || this.sd.reaktion || '…', 'reaktion');
         this.ctx.fehler();
-        buchwort('Arronax (wie im Buch)');
+        buchwort(wer + ' (wie im Buch)');
       }
       if (r.antwort) this.sag(this.sd.gegenueber, `„${r.antwort}“`);
       // Erst weiter, wenn man gelesen hat

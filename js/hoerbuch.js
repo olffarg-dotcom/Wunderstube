@@ -8,6 +8,7 @@
   const geloest = lv => (Spiel.konto.stand().sterne[lv.id] || 0) > 0;
   const PAUSE_ABSCHNITT = 1200, PAUSE_SATZ = 250;
   const MODI = ['untertitel', 'ganz', 'aus'], MODI_NAME = ['Untertitel', 'Ganzer Text', 'Ohne Text'];
+  const audioTempo = () => (window.Einst && Einst.wert('audioTempo')) || 1;
 
   function abschnitte(alle, abLevel) {
     const liste = [];
@@ -78,13 +79,20 @@
     const titel = $('div', { class: 'hb-titel' }), text = $('div', { class: 'hb-text' }), stand = $('div', { class: 'hb-stand' });
     const balkenInnen = $('div', { class: 'hb-balken-innen' }), balken = $('div', { class: 'hb-balken', role: 'progressbar', 'aria-label': 'Fortschritt' }, balkenInnen);
     const knopfPause = $('button', { class: 'hb-gross', 'aria-label': 'Pause', text: '❚❚', onclick: () => laeuft ? pause() : weiter() });
+    // Tempo der KI-Stimme: Knopf unten in der Knopfreihe klappt − / Wert / + auf (5-%-Schritte, gespeichert für alle Hörbücher)
+    const tempoKnopfText = () => `${Math.round(audioTempo() * 100)} %`;
+    const tempoLeiste = $('div', { class: 'hb-tempo', hidden: true },
+      $('span', { class: 'hinweis-klein', text: 'Tempo' }),
+      window.Menue && Menue.tempoRegler ? Menue.tempoRegler(audioTempo, v => { Einst.setzen('audioTempo', v); ton.playbackRate = v; tempoKnopf.textContent = tempoKnopfText(); }) : null);
+    const tempoKnopf = $('button', { class: 'hb-tempo-knopf', 'aria-label': 'Tempo der Stimme', text: tempoKnopfText(), onclick: () => { tempoLeiste.hidden = !tempoLeiste.hidden; } });
     const schirm = $('div', { class: 'schirm hoerbuch', role: 'region', 'aria-label': 'Hörbuch' },
       bildA, bildB,
       $('div', { class: 'hb-oben' },
         $('button', { 'aria-label': 'Hörbuch schließen', text: '✕', onclick: () => schliessen() }), $('div', { class: 'hb-stand-box' }, stand, balken),
+        mitAudio ? tempoKnopf : null,
         // Nebenbei spielen: nur mit vertontem Audio (die Gerätestimme bricht beim Seitenwechsel ab)
         mitAudio ? $('button', { class: 'hb-mini-knopf', 'aria-label': 'Weiterhören und nebenbei spielen', text: '⌄ Spielen', onclick: verkleinern }) : null),
-      $('div', { class: 'hb-unten' }, titel, text,
+      $('div', { class: 'hb-unten' }, titel, text, tempoLeiste,
         $('div', { class: 'hb-knoepfe' },
           $('button', { 'aria-label': 'Voriger Abschnitt', text: '⏮', onclick: () => springe(i - 1) }),
           $('button', { 'aria-label': '15 Sekunden zurück', class: 'hb-klein', text: '↺15', onclick: () => spulen(-15) }),
@@ -198,6 +206,7 @@
       if (a.audio) {
         if (tonGeladen !== a.audio) { tonGeladen = a.audio; ton.src = a.audio; }
         if (ms) ms.playbackState = 'playing';
+        ton.defaultPlaybackRate = ton.playbackRate = audioTempo();
         ton.play().catch(() => { tonGeladen = null; a.audio = null; sprich(); });
         return;
       }
@@ -371,5 +380,7 @@
   // Für andere Tonquellen (Vorlesen im Level, Fabelbuch): Hörbuch anhalten bzw. abfragen, ob es nebenbei läuft
   const stillHalten = () => { const l = Hoerbuch._lauf; if (l && l.laeuft()) l.pause(); };
   const nebenbei = () => { const l = Hoerbuch._lauf; return !!(l && l.mini() && l.laeuft()); };
-  window.Hoerbuch = { original, kopfknopf, auswahl, abspielen, spielen, saetze, stillHalten, nebenbei, _lauf: null };
+  // Tempo aus den Einstellungen sofort auf ein laufendes Hörbuch anwenden
+  const tempo = v => { const l = Hoerbuch._lauf; if (l && l.ton) l.ton.playbackRate = v; };
+  window.Hoerbuch = { tempo, original, kopfknopf, auswahl, abspielen, spielen, saetze, stillHalten, nebenbei, _lauf: null };
 })();
