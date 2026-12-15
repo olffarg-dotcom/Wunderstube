@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Der Wettlauf im Fernrohr",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss13_02_wettlauf-im-fernrohr.svg",
+ "bild": "buecher/silbersee/bilder/ss13_02_wettlauf-im-fernrohr.webp",
  "szene": "Unter den Bäumen lagerten sie im weichen Moos und sahen auf das Lager. Zwei Männer rannten südwärts. Old Firehand nahm das Fernrohr: »Ein Wettlauf! Der Weiße ist ein sehr kleiner Kerl.« Winnetou: »Uff! Das ist der Hobble-Frank!« Und kurz darauf kam der Kleine zuerst zurück, ganz gemächlich, als mache er einen Spaziergang.",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Fernrohr",
   "text": "Ein Messing-Fernrohr zum Ausziehen gehörte zur Ausrüstung erfahrener Westmänner. Es holt Ferne heran, verrät aber auch, wenn die Sonne auf der Linse blitzt. Sachinfo†."
  },
- "bildLoesung": "buecher/silbersee/bilder/ss13_02b_spaziergang.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss13_02b_spaziergang.webp"
 }

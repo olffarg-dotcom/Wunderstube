@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Auf Wiedersehen im Nachtcanon",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss13_03_auf-wiedersehen.svg",
+ "bild": "buecher/silbersee/bilder/ss13_03_auf-wiedersehen.webp",
  "szene": "Winnetou und Old Firehand standen oben am hohen Ufer, die vier Reiter kamen unten am Wasser. »Uff! Meine weißen Brüder mögen hier halten bleiben.« – »Winnetou! Old Firehand!« Zum Begrüßen war keine Zeit. Winnetou fragte: »Mein weißer Bruder kennt die tiefe Schlucht, welche von den Bleichgesichtern Night-Canon genannt wird?«",
  "sternzeit": null,
  "schritte": [
@@ -84,5 +84,5 @@
   "titel": "Canon",
   "text": "Spanisch cañón, eine tiefe, enge Schlucht mit steilen Felswänden, oft von einem Fluss gegraben. May schreibt »Canon«, heute meist »Canyon«."
  },
- "bildLoesung": "buecher/silbersee/bilder/ss13_03b_der-plan.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss13_03b_der-plan.webp"
 }

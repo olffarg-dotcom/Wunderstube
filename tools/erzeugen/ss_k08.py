@@ -52,3 +52,6 @@ T[8] = dict(schritte=blitz('Ein Fremder steht vor Hartley. Merke dir, wie er aus
   '† Zu jedem Fund gehört ein Schluss. Ein Raub allein erklärt das Umkehren nicht.', art=St), '»Nur wegen des Raubes«'),
  wahl('Im Morgennebel jagt ein Reiter vorbei, man sieht nur den breitkrempigen Hut. Wer war es?', 'Old Firehand', ['Old Shatterhand', 'Der Cornel'],
   '† So reiten nur zwei Weiße – und Old Shatterhand trifft Winnetou erst am Silbersee.')])
+# Tippflächen nach dem echten Bild
+tippflaechen(T[5], [('Der Fachboden', 50, 60, 6), ('Die Kastenseite – höher als die Fächer', 78, 70, 7), ('Die Zwischenwände zum Herausheben', 56, 40, 7)],
+  [('Die Fläschchen', 30, 50, 4), ('Der Deckel', 35, 22, 8), ('Der Riemen', 12, 75, 6)])

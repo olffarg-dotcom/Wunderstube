@@ -5,7 +5,7 @@
  "level": 8,
  "titel": "Palaver in der Mitte",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss16_08_palaver.svg",
+ "bild": "buecher/silbersee/bilder/ss16_08_palaver.webp",
  "szene": "Im Canon hatten die Utahs einen Angriff versucht und waren zurückgewichen. Old Shatterhand rief ihnen zu, sie sollten ihre Toten und Verwundeten holen, niemand werde schießen; das »lange Ohr« hatte er gerade noch am Skalpieren gehindert. Dann trafen sich in der Mitte des Canons vier Utah-Häuptlinge und Old Shatterhand, Old Firehand und Winnetou. Der älteste, Nanap varrenton, der »alte Donner«, begann: »Als die weite Erde noch den Söhnen des großen Manitou gehörte –« – »Die Bleichgesichter lieben es, sich kurz zu fassen.«",
  "sternzeit": null,
  "schritte": [
@@ -103,5 +103,5 @@
   "titel": "Wampum",
   "text": "Schnüre und Gürtel aus Perlen, die aus Muschelschalen geschliffen wurden. Sie dienten bei vielen Völkern im Osten Nordamerikas als Zeichen für Verträge, Botschaften und Würde. Bei May trägt jeder Häuptling seinen eigenen. Sachinfo†."
  },
- "bildLoesung": "buecher/silbersee/bilder/ss16_08b_der-alte-donner-geht.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss16_08b_der-alte-donner-geht.webp"
 }

@@ -5,7 +5,7 @@
  "level": 7,
  "titel": "Feuer an den Mauerecken",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss07_07_feuer-an-den-mauerecken.svg",
+ "bild": "buecher/silbersee/bilder/ss07_07_feuer-an-den-mauerecken.webp",
  "szene": "Die Sonne ging unter. »Sie werden warten, bis es finster ist, um doch noch über die Mauer zu kommen«, sagte Old Firehand. Er ließ Holz, Kohlen und Fässer mit Petroleum an die vier Mauerecken schaffen. Droll, Bill und der Uncle schlichen als Kundschafter hinaus; an der Mauer hingen Lassos, damit sie schnell zurückklettern konnten. Brennende Scheite flogen durch die Schießscharten, und bald loderten draußen vier große Feuer. Später kam der Uncle allein zurück.",
  "sternzeit": null,
  "schritte": [
@@ -101,5 +101,5 @@
   "titel": "Kohle in Kansas",
   "text": "Laut Karl May wurde in Kansas so viel Kohle gefunden, dass sie sehr billig war. Tatsächlich gab es im Südosten von Kansas Kohlebergbau. Sachinfo†."
  },
- "bildLoesung": "buecher/silbersee/bilder/ss07_07b_der-uncle-meldet.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss07_07b_der-uncle-meldet.webp"
 }

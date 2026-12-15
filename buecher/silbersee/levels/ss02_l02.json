@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Ein Rock aus Flicken",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss02_02_ein-rock-aus-flicken.svg",
+ "bild": "buecher/silbersee/bilder/ss02_02_ein-rock-aus-flicken.webp",
  "szene": "Nun stand Tante Droll auf dem Deck, und alle mussten sich Mühe geben, nicht zu lachen. Die Kopfbedeckung war weder Hut noch Mütze noch Haube, und doch alles zugleich. Der Rock war lang und weit und bestand aus lauter ledernen Flicken. Daneben stand der Junge vom Floß, vielleicht sechzehn Jahre alt, blond und kräftig, ganz in Leder gekleidet. Er schaute ernst, ja trotzig drein.",
  "sternzeit": null,
  "schritte": [
@@ -131,5 +131,5 @@
   "titel": "Bonanza",
   "text": "Spanisch für Glück oder Wohlstand. Im Westen hieß so eine besonders reiche Gold- oder Silberader. Der Kapitän vermutete, Droll habe eine gefunden."
  },
- "bildLoesung": "buecher/silbersee/bilder/ss02_02b_nuggets.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss02_02b_nuggets.webp"
 }

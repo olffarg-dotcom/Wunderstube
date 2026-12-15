@@ -5,7 +5,7 @@
  "level": 6,
  "titel": "Das Zaubergewehr",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss11_06_das-zaubergewehr.svg",
+ "bild": "buecher/silbersee/bilder/ss11_06_das-zaubergewehr.webp",
  "szene": "»Ihr seid zweihundert, wir vier«, sagte Old Shatterhand. »Aber ich würde gewiss mehr als fünfzig von euch treffen, bevor ihr mich bekommt.« Der Häuptling lachte rau. »Du sollst ein Gewehr besitzen, aus dem man immerfort schießen kann, ohne zu laden. Das glaube ich nicht.« – »Soll ich es dir zeigen?« Old Shatterhand holte den Henrystutzen. Als der Häuptling neugierig danach griff, ging ein Schuss los, und drüben am Waldrand wurde ein Krieger verwundet.† »Es ist ein Zaubergewehr!«, rief der große Wolf. »Ich mag es nicht!«",
  "sternzeit": 45,
  "schritte": [
@@ -16,92 +16,86 @@
     {
      "id": "z1",
      "name": "Einschuss 1",
-     "x": 50,
-     "y": 34,
-     "r": 3
+     "x": 58,
+     "y": 20,
+     "r": 2
     },
     {
      "id": "z2",
      "name": "Einschuss 2",
-     "x": 50,
-     "y": 38,
-     "r": 3
+     "x": 58,
+     "y": 23,
+     "r": 2
     },
     {
      "id": "z3",
      "name": "Einschuss 3",
-     "x": 50,
-     "y": 42,
-     "r": 3
+     "x": 58,
+     "y": 26,
+     "r": 2
     },
     {
      "id": "z4",
      "name": "Einschuss 4",
-     "x": 50,
-     "y": 46,
-     "r": 3
+     "x": 58,
+     "y": 30,
+     "r": 2
     },
     {
      "id": "z5",
      "name": "Einschuss 5",
-     "x": 50,
-     "y": 50,
-     "r": 3
+     "x": 58,
+     "y": 33,
+     "r": 2
     },
     {
      "id": "z6",
      "name": "Einschuss 6",
-     "x": 50,
-     "y": 54,
-     "r": 3
+     "x": 58,
+     "y": 36,
+     "r": 2
     },
     {
      "id": "z7",
      "name": "Einschuss 7",
-     "x": 50,
-     "y": 58,
-     "r": 3
+     "x": 58,
+     "y": 39,
+     "r": 2
     },
     {
      "id": "z8",
      "name": "Einschuss 8",
-     "x": 50,
-     "y": 62,
-     "r": 3
+     "x": 58,
+     "y": 42,
+     "r": 2
     },
     {
      "id": "z9",
      "name": "Einschuss 9",
-     "x": 50,
-     "y": 66,
-     "r": 3
+     "x": 58,
+     "y": 46,
+     "r": 2
     },
     {
      "id": "z10",
      "name": "Einschuss 10",
-     "x": 50,
-     "y": 70,
-     "r": 3
+     "x": 58,
+     "y": 49,
+     "r": 2
     }
    ],
    "stoerer": [
     {
-     "name": "Ein Astloch",
-     "x": 58,
-     "y": 22,
-     "r": 4
-    },
-    {
      "name": "Ein Stein am Bach",
-     "x": 30,
-     "y": 85,
+     "x": 45,
+     "y": 88,
      "r": 6
     },
     {
      "name": "Ein Blatt",
-     "x": 65,
-     "y": 40,
-     "r": 4
+     "x": 80,
+     "y": 30,
+     "r": 5
     }
    ],
    "freiflaechen": [],
@@ -123,5 +117,5 @@
   "titel": "Henrystutzen",
   "text": "Bei Karl May ein Wundergewehr mit einer drehbaren Kugel voller Patronen. Ein echtes Henry-Gewehr gab es ab 1860; es war ein Mehrlader, doch Mays Stutzen ist frei erfunden. Sachinfo†."
  },
- "bildLoesung": "buecher/silbersee/bilder/ss11_06b_uff.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss11_06b_uff.webp"
 }

@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Die verdächtige Lokomotive",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss10_04_die-verdaechtige-lokomotive.svg",
+ "bild": "buecher/silbersee/bilder/ss10_04_die-verdaechtige-lokomotive.webp",
  "szene": "Unten in Sheridan stand eine kleine Bauzuglokomotive mit Erdwagen bereit. Darin sollten die Arbeiter vor Mitternacht zum Eagle-tail fahren. »Diese Maschine kommt mir nicht geheuer vor«, sagte einer der Späher. »Die Probiermaschine kann es nicht sein; der Geldzug kommt erst um drei.« Old Firehand schlich zurück zu Charoy.",
  "sternzeit": null,
  "schritte": [
@@ -61,5 +61,5 @@
   "titel": "Bauzug",
   "text": "Eine kleine Lokomotive mit offenen Wagen für Erde, Schotter und Schwellen. Damit wurde Material zur Baustelle gebracht, hier ausnahmsweise Menschen."
  },
- "bildLoesung": "buecher/silbersee/bilder/ss10_04b_hinter-der-biegung.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss10_04b_hinter-der-biegung.webp"
 }

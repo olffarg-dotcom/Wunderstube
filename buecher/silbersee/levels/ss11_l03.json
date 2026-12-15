@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Hände hoch, Boy!",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss11_03_haende-hoch.svg",
+ "bild": "buecher/silbersee/bilder/ss11_03_haende-hoch.webp",
  "szene": "Am Mittag kamen zwölf Kavalleristen unter einem Lieutenant herangaloppiert. »Woher kommt ihr, Boys?« – »Aus Leadville.« – »Das ist eine Lüge!« Old Shatterhand hatte schneller als alle das Gewehr im Anschlag. »Alle Hände in die Höhe!« Zwölf Soldaten saßen mit erhobenen Armen auf ihren Pferden. Dann ließ er das Gewehr sinken. »Ich wollte Euch nur eine Lehre erteilen.« Als der Lieutenant erfuhr, wen er vor sich hatte, wurde er sehr höflich und warnte ihn: Die Utahs hatten das Kriegsbeil ausgegraben.",
  "sternzeit": null,
  "schritte": [
@@ -41,5 +41,5 @@
   "titel": "Ute",
   "text": "Die Utahs, heute Ute genannt, lebten in den Bergen von Colorado und Utah; der Bundesstaat Utah ist nach ihnen benannt. Im 19. Jahrhundert verloren sie durch Goldsucher und Siedler den größten Teil ihres Landes. Sachinfo†."
  },
- "bildLoesung": "buecher/silbersee/bilder/ss11_03b_die-warnung.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss11_03b_die-warnung.webp"
 }

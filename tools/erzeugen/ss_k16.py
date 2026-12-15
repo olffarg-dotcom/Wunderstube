@@ -68,3 +68,7 @@ T[10] = dict(schritte=[
   ('»Dann kämpfen wir!«', '»Die zweihundert Navajos sind eingetroffen. Wir sind euch weit überlegen – aber wir wünschen nicht euer Blut, sondern wollen euch Frieden geben.«', ['»Ergebt euch, oder wir rächen uns!«', '»Ja, kämpfen wir.«'], '»Wie soll ich dir trauen?«'),
   ('»Wie soll ich dir trauen?«', '»Komm mit und sprich selbst mit deinen Häuptlingen. Danach kannst du zurückkehren.«', ['»Das musst du eben.«', '»Gar nicht.«'], 'Der Anführer willigt ein.')],
   '† Ehrlich, stark – und friedlich.', stufen=('misstrauisch†', 'zögernd†', 'friedlich†'))])
+# Tippflächen nach dem echten Bild
+tippflaechen(T[7], [('Die Öffnung mit dem eingekerbten Baumstamm', 25, 35, 8), ('Die Luftziegelmauer ohne Tür, die hohl klingt', 85, 48, 6), ('Die Luftlöcher unter der Decke', 64, 19, 5),
+   ('Die gefesselten Häuptlinge', 18, 57, 8), ('Die Stelle am Boden, die hohl klingt', 65, 85, 8)],
+  [('Ein Wasserkrug', 12, 85, 5), ('Eine Fackel', 92, 24, 4)])

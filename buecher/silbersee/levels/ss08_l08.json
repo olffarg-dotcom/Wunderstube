@@ -5,7 +5,7 @@
  "level": 8,
  "titel": "Winnetou",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss08_08_winnetou.svg",
+ "bild": "buecher/silbersee/bilder/ss08_08_winnetou.webp",
  "szene": "Ein Reiter mit einem ledigen Pferd kam über die Prairie. Er stieg ab, untersuchte die Spur und ging sie zurück bis an die Stelle der Tat. Es war ein Indianer. Hartley sah ihm ins Gesicht und spürte, dass er sich vor diesem Mann nicht fürchten musste. Lange blieb er still. Dann hörte er ein leises »Uff!«. Eine Viertelstunde später kniete der Indianer plötzlich neben ihm. »Warum sitzt das Bleichgesicht hier versteckt?«",
  "sternzeit": null,
  "schritte": [
@@ -183,5 +183,5 @@
   "titel": "Winnetou",
   "text": "Karl Mays berühmteste Figur, ein erfundener Häuptling der Mescalero-Apachen. In diesem Buch hat er nur einen Teil seiner Auftritte; die große Winnetou-Geschichte erzählt May in eigenen Bänden."
  },
- "bildLoesung": "buecher/silbersee/bilder/ss08_08b_im-morgennebel.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss08_08b_im-morgennebel.webp"
 }

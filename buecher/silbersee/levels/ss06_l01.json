@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Ein Pferd, das den Weg kennt",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss06_01_ein-pferd-das-den-weg-kennt.svg",
+ "bild": "buecher/silbersee/bilder/ss06_01_ein-pferd-das-den-weg-kennt.webp",
  "szene": "Mit den befreiten Osagen und allen Pferden ritten Bill, Uncle und der Lord davon. Der Häuptling hörte, dass die Tramps Butlers Farm überfallen wollten. »Uff! Butler ist der Freund und Beschützer der Osagen!« Er ritt voran, und zwar im Galopp, mitten in der Nacht, durch die gleich aussehenden Hügel der rollenden Prairie. »Der Himmel ist so schwarz wie ein Sack voll Ruß«, sagte Bill. »Und doch galoppieren wir wie am hellen Tag.« Der Lord staunte. »Kann sich der Häuptling nicht verirren?«",
  "sternzeit": null,
  "schritte": [
@@ -118,5 +118,5 @@
   "titel": "Parforceritt",
   "text": "Ein Ritt mit voller Kraft und ohne Rücksicht auf Hindernisse, eigentlich die Hetzjagd zu Pferde. Der Lord war ein leidenschaftlicher Parforcereiter."
  },
- "bildLoesung": "buecher/silbersee/bilder/ss06_01b_rauch.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss06_01b_rauch.webp"
 }

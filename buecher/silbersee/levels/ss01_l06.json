@@ -5,7 +5,7 @@
  "level": 6,
  "titel": "Der Sprung über die Reling",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss01_06_der-sprung.svg",
+ "bild": "buecher/silbersee/bilder/ss01_06_der-sprung.webp",
  "szene": "Boyler hatte aus Kisten Sitzreihen gebaut. Die Vorderwand des Kastens wurde entfernt, und da lag der Panther im eisernen Käfig, gewiss einen Meter hoch. Der Bändiger wollte zu ihm hineingehen, für hundert Dollar und mehr. Old Firehand warnte den Kapitän, doch der lachte und bot Wetten an. Der Bändiger öffnete die Gittertür und bückte sich hinein. Da sprang der Panther. Der Mann war auf der Stelle tot, und das Tier kam aus dem Käfig. Alles rannte schreiend davon.",
  "sternzeit": null,
  "schritte": [
@@ -44,5 +44,5 @@
   "titel": "Tonkawa",
   "text": "Ein indigenes Volk aus dem Gebiet des heutigen Texas und Oklahoma. Im Buch sind der große und der kleine Bär die bekanntesten Tonkawa im Gebirge und in der Prairie."
  },
- "bildLoesung": "buecher/silbersee/bilder/ss01_06b_am-tau.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss01_06b_am-tau.webp"
 }

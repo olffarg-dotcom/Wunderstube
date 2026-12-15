@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Von Busch zu Busch",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss07_04_von-busch-zu-busch.svg",
+ "bild": "buecher/silbersee/bilder/ss07_04_von-busch-zu-busch.webp",
  "szene": "Mittags ritten die Tramps nach Westen davon und ließen ihre Verwundeten unter den Bäumen liegen. »Ob sie abziehen?«, fragte Bill. »Fällt ihnen gar nicht ein«, sagte Droll. »Gäben sie ihre Absicht wirklich auf, würden sie die Verwundeten mitnehmen. Jetzt denken sie an die Herden.« Da rief Old Firehand vom Dach: »Schnell die Pferde satteln! Sie wenden sich südwärts und werden auf die gute Sonne und seine Leute treffen.«",
  "sternzeit": null,
  "schritte": [
@@ -128,5 +128,5 @@
   "titel": "Fernrohr",
   "text": "Ein ausziehbares Rohr mit Linsen. Damit sah Old Firehand die Tramps, als sie für alle anderen schon hinter der Prairie verschwunden waren."
  },
- "bildLoesung": "buecher/silbersee/bilder/ss07_04b_die-gute-sonne.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss07_04b_die-gute-sonne.webp"
 }

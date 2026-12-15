@@ -35,8 +35,8 @@ T[6] = dict(schritte=[ue('Butler will dem kleinen Bären danken. Berate ihn wie 
   ('Und was schenkt meine Tochter?', 'Ein persönliches Andenken.', ['Geld aus ihrer Börse.', 'Nichts, das tut ein Mädchen nicht.'], 'Butler ist einverstanden.')],
   '† Geld beleidigt, Waffen ehren den Mann, ein Andenken kommt von Herzen.', feste='Old Firehand: freundlich')])
 T[7] = dict(sternzeit=30, schritte=[suchbild('Auf dem dunklen Deck wacht jemand. Tippe die beiden leuchtenden Punkte an.',
-  [('Die Augen des alten Bären', 30, 62, 6)],
-  [('Laterne am Bug', 85, 30, 6), ('Laterne am Heck', 12, 30, 6), ('Der Ausguck am Bug', 78, 45, 7), ('Der Offizier', 55, 50, 8)],
+  [('Die Augen des alten Bären', 38, 76, 6)],
+  [('Laterne am Heck', 43, 11, 5), ('Laterne am Bug', 83, 37, 5), ('Der Ausguck an der Reling', 29, 33, 6), ('Der Offizier', 60, 50, 7)],
   '† Nicht die Laternen und nicht die Männer, die stehen: Gesucht ist einer, der wach liegt.', fehl='Das leuchtet nicht so leise.')])
 T[8] = dict(schritte=[
  brett('Wer hat das Schiff angebohrt? Lege jede Spur auf ihre Tafel.',

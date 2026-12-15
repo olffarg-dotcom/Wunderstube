@@ -5,7 +5,7 @@
  "level": 8,
  "titel": "Der Navajo",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss15_08_der-navajo.svg",
+ "bild": "buecher/silbersee/bilder/ss15_08_der-navajo.webp",
  "szene": "Bei Morgengrauen zogen die Utahs ab, um ihre verschwundenen Häuptlinge zu suchen. Das Tal war leer. Die Gefangenen bekamen die Knebel abgenommen. Da sprach der Krieger, den Frank niedergeschlagen hatte: »Warum schlagt ihr einen Krieger der Navajos nieder und bindet ihm die Arme und die Beine?« T'ab-wahgare fuhr auf: »Er ist ein Utah, einer meiner Krieger, ein Feigling, der sich durch eine Lüge retten will!«",
  "sternzeit": null,
  "schritte": [
@@ -170,5 +170,5 @@
   "titel": "Navajo",
   "text": "Ein großes Volk im Südwesten Nordamerikas, sprachlich mit den Apachen verwandt. In Mays Roman ziehen sie gegen die Utahs, um den Weißen zu helfen; heute ist die Navajo Nation das flächengrößte indigene Gebiet der USA. Sachinfo†."
  },
- "bildLoesung": "buecher/silbersee/bilder/ss15_08b_die-beiden-baeren.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss15_08b_die-beiden-baeren.webp"
 }

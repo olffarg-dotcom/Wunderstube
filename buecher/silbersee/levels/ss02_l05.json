@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Der Plan des Cornel",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss02_05_der-plan.svg",
+ "bild": "buecher/silbersee/bilder/ss02_05_der-plan.webp",
  "szene": "»Wie wollen wir das Messer bekommen?«, fragten die Tramps. »Ich hole es selbst«, sagte der Cornel. »Und wenn der Ingenieur es beim Erwachen vermisst?« – »Dann sind wir fort.« – »Sollen wir hinüberschwimmen?« – »Nein.« Der Cornel zeigte auf einen Werkzeugkasten neben der Ankertaurolle. Darin lag ein großer Bohrer. »Willst du etwa das Schiff anbohren?«, fuhr einer auf. »Allerdings will ich das.«",
  "sternzeit": null,
  "schritte": [
@@ -97,5 +97,5 @@
   "titel": "Kielraum",
   "text": "Der unterste Raum eines Schiffes, direkt über dem Kiel. Dort lagen beim Dogfish Ballaststeine."
  },
- "bildLoesung": "buecher/silbersee/bilder/ss02_05b_der-silbersee.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss02_05b_der-silbersee.webp"
 }

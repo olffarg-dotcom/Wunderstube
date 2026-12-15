@@ -5,7 +5,7 @@
  "level": 7,
  "titel": "Am Pfahl",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss12_07_am-pfahl.svg",
+ "bild": "buecher/silbersee/bilder/ss12_07_am-pfahl.webp",
  "szene": "In der Mitte des Lagers ragte ein Pfahl aus einem Haufen zentnerschwerer Steine. Old Shatterhand und der große Wolf sollten an Lassos daran gebunden werden, jeder mit Messer und Tomahawk. Der Häuptling hob einen schweren Stein, um Old Shatterhand mutlos zu machen. Doch der Jäger hatte schon vorgesorgt.",
  "sternzeit": null,
  "schritte": [
@@ -123,5 +123,5 @@
   "titel": "Tomahawk",
   "text": "Ein leichtes Beil, ursprünglich aus Stein, später oft aus Eisen vom Handel mit den Weißen. Es diente als Werkzeug und als Waffe. Sachinfo†."
  },
- "bildLoesung": "buecher/silbersee/bilder/ss12_07b_flucht.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss12_07b_flucht.webp"
 }

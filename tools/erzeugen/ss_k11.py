@@ -44,3 +44,6 @@ T[7] = dict(schritte=[
   '† Lösen, stopfen, anzünden, blasen, sprechen.'),
  wahl('Warum reicht Old Shatterhand die Pfeife weiter?', 'Damit auch der Häuptling sein Versprechen besiegelt – nur das gerauchte Calumet bindet ihn.',
   ['Aus Höflichkeit', 'Weil der Tabak ausging'], '† Niemals hat ein Häuptling den Schwur gebrochen, bei dem er das Calumet rauchte.')])
+# Tippflächen nach dem echten Bild
+tippflaechen(T[6], [(f'Einschuss {i + 1}', 58, round(20 + 3.2 * i), 2) for i in range(10)],
+  [('Ein Stein am Bach', 45, 88, 6), ('Ein Blatt', 80, 30, 5)])

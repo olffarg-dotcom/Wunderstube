@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Zwei Späher auf der Anhöhe",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss10_03_zwei-spaeher.svg",
+ "bild": "buecher/silbersee/bilder/ss10_03_zwei-spaeher.webp",
  "szene": "Old Firehand suchte nach Spähern des Cornels. Ein erfahrener Jäger sucht nicht ins Blaue hinein. Er überlegt, wo der andere nach den Umständen sitzen muss: an einer Stelle, von der er Sheridan überblickt, ohne selbst gesehen zu werden. Das konnte nur eine kleine, mit Bäumen bestandene Höhe sein.",
  "sternzeit": null,
  "schritte": [
@@ -94,5 +94,5 @@
   "titel": "Späher",
   "text": "Ein Kundschafter, der beobachtet, ohne gesehen zu werden. Wer selbst schon gespäht hat, weiß, wo ein Späher sitzen muss."
  },
- "bildLoesung": "buecher/silbersee/bilder/ss10_03b_goldene-goetter.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss10_03b_goldene-goetter.webp"
 }

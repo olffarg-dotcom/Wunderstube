@@ -5,7 +5,7 @@
  "level": 6,
  "titel": "Nach jener Fichte",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss12_06_nach-jener-fichte.svg",
+ "bild": "buecher/silbersee/bilder/ss12_06_nach-jener-fichte.webp",
  "szene": "Bis zu einer Buche im Süden sollte gelaufen werden: dreimal herum und zurück. Weiter links stand eine Fichte, fast doppelt so weit. Frank betrachtete den springenden Hirsch: »Was die Beine betrifft, so ist er mir dreimal über; aber was den Kopf betrifft, hoffe ich, ihm nicht unter zu sein.« Er fragte Old Shatterhand nur eines: »Wie heißt ›nach jener Fichte‹ in der Utah-Sprache?« – »Intsch ovomb.«",
  "sternzeit": null,
  "schritte": [
@@ -41,5 +41,5 @@
   "titel": "Buche und Fichte",
   "text": "Eine Buche hat glatte graue Rinde und breite Blätter, eine Fichte spitze Nadeln und hängende Zapfen. Frank fragt hinterher scheinheilig, ob es nicht eine Tanne war."
  },
- "bildLoesung": "buecher/silbersee/bilder/ss12_06b_fuenfmal-herum.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss12_06b_fuenfmal-herum.webp"
 }

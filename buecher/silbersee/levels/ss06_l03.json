@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Das Land ohne Gesetz",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss06_03_das-land-ohne-gesetz.svg",
+ "bild": "buecher/silbersee/bilder/ss06_03_das-land-ohne-gesetz.webp",
  "szene": "»Woher wisst Ihr, dass die Toten Tramps waren?«, fragte Bill. Old Firehand zog ein Stück Zeitung hervor, das in der Tasche eines der Männer gesteckt hatte, und las es im Feuerschein vor. Es handelte von einem Land mitten in den Vereinigten Staaten, das keinem Staat gehörte.",
  "sternzeit": null,
  "schritte": [
@@ -127,5 +127,5 @@
   "titel": "Niemandsland",
   "text": "Diesen Streifen gab es wirklich: Er hieß »No Man's Land« und gehörte von 1850 bis 1890 zu keinem Staat. Heute ist er der schmale »Pfannenstiel« ganz im Westen von Oklahoma. Sachinfo†."
  },
- "bildLoesung": "buecher/silbersee/bilder/ss06_03b_die-karte.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss06_03b_die-karte.webp"
 }

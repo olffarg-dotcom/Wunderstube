@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Magister Doktor Hartley",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss08_03_magister-doktor-hartley.svg",
+ "bild": "buecher/silbersee/bilder/ss08_03_magister-doktor-hartley.webp",
  "szene": "»Ich bin Magister Doktor Jefferson Hartley, Physician und Farrier, Arzt für Menschen und Tiere. Ihr sollt mein Famulus sein.« – »Aber ich verstehe nichts davon«, sagte Haller. »Ich auch nicht«, gestand der Magister. Er schloss den Kasten auf. Innen waren fünfzig Fächer, mit Samt ausgeschlagen und mit Goldlinien verziert, in jedem eine Phiole mit schön gefärbter Flüssigkeit.",
  "sternzeit": null,
  "schritte": [
@@ -114,5 +114,5 @@
   "titel": "Quacksalber",
   "text": "Ein Mann, der sich als Arzt ausgibt, ohne es zu sein, und wertlose Mittel verkauft. Im Wilden Westen zogen viele solcher Wunderdoktoren von Farm zu Farm. Sachinfo†."
  },
- "bildLoesung": "buecher/silbersee/bilder/ss08_03b_der-famulus.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss08_03b_der-famulus.webp"
 }

@@ -58,7 +58,7 @@ REF_TEXT = {
 ERKENNE = [('firehand', r'Old Firehand'), ('shatterhand', r'Old Shatterhand'), ('winnetou', r'Winnetou'), ('droll', r'Droll'),
            ('cornel', r'Cornel'), ('frank', r'Hobble|Frank\b'), ('lord', r'\bLord'), ('tom', r'\bTom\b'), ('davy', r'Davy'), ('jemmy', r'Jemmy'),
            ('bill', r'Humply|Bill\b'), ('uncle', r'Uncle'), ('baeren', r'große[rn]? Bär|kleine[rn]? Bär|Tonkawa')]
-SONDER = {}
+SONDER = {'ss02_07_rabennacht': 'The two faintly glowing eyes belong to the old Tonkawa man "Big Bear", lying awake wrapped in a Zuni blanket between the crates; there is no animal and no bear anywhere in the picture.'}
 SUCH = {}
 for f in glob.glob(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'buecher', 'silbersee', 'levels', '*.json')):
     lv = json.load(open(f, encoding='utf-8'))

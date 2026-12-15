@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Die lose Perücke",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss10_02_die-lose-peruecke.svg",
+ "bild": "buecher/silbersee/bilder/ss10_02_die-lose-peruecke.webp",
  "szene": "»Ohne Waffen trafen wir am dritten Tag einen Jäger«, erzählte Watson. »Er gab uns Fleisch und wollte auch nach Pueblo. Wir sagten ihm alles, nur nichts vom Schatz und von der Zeichnung.« Doch der Jäger hatte die beiden heimlich belauscht. Eines Tages nahm er Watson mit auf die Jagd, angeblich, weil vier Augen mehr sehen als zwei.",
  "sternzeit": null,
  "schritte": [
@@ -122,5 +122,5 @@
   "titel": "Perücke",
   "text": "Künstliches Haar zum Aufsetzen. Ob der Cornel rotes Haar hat oder nur eine rote Perücke trägt, bleibt im Buch widersprüchlich: In Kapitel 8 färbt er »seine roten Haare« schwarz. Sachinfo† (Hinweis auf den Widerspruch)."
  },
- "bildLoesung": "buecher/silbersee/bilder/ss10_02b_winnetou-hilft.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss10_02b_winnetou-hilft.webp"
 }

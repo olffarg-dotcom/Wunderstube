@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Früher als gedacht",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss06_04_frueher-als-gedacht.svg",
+ "bild": "buecher/silbersee/bilder/ss06_04_frueher-als-gedacht.webp",
  "szene": "Bill erzählte alles, was am Osage-nook geschehen war. »Ihr werdet gern sofort mit uns nach der Farm reiten. Die Tramps brechen erst morgen Nachmittag auf.« – »Nein«, sagte Old Firehand. »Sie werden den Ritt schon am frühen Morgen beginnen.« – »Der Cornel hat es aber doch gesagt!« – »Er hat sich inzwischen anders besonnen.«",
  "sternzeit": null,
  "schritte": [
@@ -103,5 +103,5 @@
   "titel": "Fort Dodge",
   "text": "Ein Armeeposten in Kansas am Arkansas River, gegründet 1865. Daneben entstand später die Stadt Dodge City. Sachinfo†."
  },
- "bildLoesung": "buecher/silbersee/bilder/ss06_04b_der-bote.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss06_04b_der-bote.webp"
 }

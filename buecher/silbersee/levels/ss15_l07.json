@@ -5,7 +5,7 @@
  "level": 7,
  "titel": "Der kleine Held",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss15_07_der-kleine-held.svg",
+ "bild": "buecher/silbersee/bilder/ss15_07_der-kleine-held.webp",
  "szene": "Die Navajos hatten die Utahs überraschen wollen, doch die Wachen hatten Alarm geschlagen. Die Utahs waren in der Überzahl und drängten die Angreifer nach und nach aus dem Tal.† Am Feuer blieb ein einzelner Häuptling an einen Baum gelehnt stehen und rief Befehle. »Nehmen wir diesen Häuptling mit?«, fragte Old Shatterhand. Doch ehe Winnetou antworten konnte, sprang ein kleines, hinkendes Kerlchen aus dem Dunkel, schwang die Flinte, und der Häuptling lag am Boden. »Was Old Shatterhand und Old Firehand kann, das können und verschtehen wir Sachsen mehrschtenteels ooch!«",
  "sternzeit": null,
  "schritte": [
@@ -43,5 +43,5 @@
   "titel": "Cimbern und Teutonen",
   "text": "Zwei germanische Völker, die vor über 2000 Jahren nach Süden zogen und mit den Römern kämpften. Frank meint einfach: ein riesiges Getöse."
  },
- "bildLoesung": "buecher/silbersee/bilder/ss15_07b_das-prachtgewehr.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss15_07b_das-prachtgewehr.webp"
 }

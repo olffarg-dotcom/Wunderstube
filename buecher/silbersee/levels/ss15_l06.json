@@ -5,7 +5,7 @@
  "level": 6,
  "titel": "Zu spät",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss15_06_zu-spaet.svg",
+ "bild": "buecher/silbersee/bilder/ss15_06_zu-spaet.webp",
  "szene": "Die drei suchten weiter nach dem roten Cornel. Plötzlich blieb Winnetou mit einem erschrockenen »Uff!« stehen. Am Rand des Lagers fanden sie den Cornel und seine Leute: Die Utahs hatten sie schon getötet.† »Ich glaubte, diese Leute noch retten zu können«, sagte Old Shatterhand. Old Firehand: »Und der Plan, die Zeichnung! Die ist nun verloren.«",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Die Tramps",
   "text": "So nennt May die Bande des roten Cornels: Landstreicher und Räuber, die seit Kapitel 1 dem Schatz nachjagen. Die Utahs haben sie gefangen, bevor sie den Silbersee erreichten."
  },
- "bildLoesung": "buecher/silbersee/bilder/ss15_06b_in-den-baeumen.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss15_06b_in-den-baeumen.webp"
 }

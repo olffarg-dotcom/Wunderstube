@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Zwei Fußgänger",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss08_01_zwei-fussgaenger.svg",
+ "bild": "buecher/silbersee/bilder/ss08_01_zwei-fussgaenger.webp",
  "szene": "Über die Prairie ging langsam und müde ein Mann zu Fuß, eine seltene Erscheinung, denn hier hat selbst der Ärmste ein Pferd. Sein Anzug war städtisch und abgetragen, auf der Schulter trug er eine gewaltig lange Flinte. Sein Gesicht war bleich und eingefallen. Endlich sah er am Horizont einen zweiten Fußgänger, der stehen blieb und auf ihn wartete. Der war höchst eigentümlich gekleidet.",
  "sternzeit": null,
  "schritte": [
@@ -143,5 +143,5 @@
   "titel": "Frack",
   "text": "Eine Jacke, vorn kurz und hinten mit zwei langen Schößen. In den Schößen saßen oft Taschen; darin trug der Wanderer seinen Schinken."
  },
- "bildLoesung": "buecher/silbersee/bilder/ss08_01b_butterbrote.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss08_01b_butterbrote.webp"
 }

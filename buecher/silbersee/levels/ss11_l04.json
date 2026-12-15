@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Pferde mit indianischer Dressur",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss11_04_pferde-mit-indianischer-dressur.svg",
+ "bild": "buecher/silbersee/bilder/ss11_04_pferde-mit-indianischer-dressur.webp",
  "szene": "Auf der Waldlichtung saßen die vier am Feuer, als zwei Reiter herankamen. Sie hießen Knox und Hilton. »Ist es erlaubt, sich hier auszuruhen?« – »Jeder ehrliche Mann ist willkommen«, sagte Old Shatterhand und betrachtete erst die Männer, dann ihre Pferde. Jemmy schob ihnen Braten hin. Knox erzählte, sie seien Jäger, die Pferde hätten sie von Händlern.",
  "sternzeit": null,
  "schritte": [
@@ -114,5 +114,5 @@
   "titel": "Dressur",
   "text": "Indianische Reiter lenkten ihre Pferde oft mit Schenkeldruck und Zuruf statt mit dem Zügel. Ein so erzogenes Pferd verrät seine Herkunft an kleinen Gewohnheiten. Sachinfo†."
  },
- "bildLoesung": "buecher/silbersee/bilder/ss11_04b_sie-wittern.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss11_04b_sie-wittern.webp"
 }

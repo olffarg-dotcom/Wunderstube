@@ -5,7 +5,7 @@
  "level": 8,
  "titel": "Wer hat das Schiff angebohrt?",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss02_08_das-leck.svg",
+ "bild": "buecher/silbersee/bilder/ss02_08_das-leck.webp",
  "szene": "Lange nach Mitternacht rief der Ausguck den Offizier. »Das Wasser kommt höher. Das Schiff sinkt!« Der Kapitän ließ heimlich die Leute wecken und steuerte ans Ufer. »Es hat keine Gefahr!«, rief er, doch alles schrie durcheinander, und viele drängten an Land. Allen voran die Tramps, die schnell im Dunkel verschwanden. Old Firehand stieg mit einem Licht in den Kielraum.",
  "sternzeit": null,
  "schritte": [
@@ -159,5 +159,5 @@
   "titel": "Fährte",
   "text": "Die Spur, die Menschen oder Tiere hinterlassen. Gute Westmänner konnten an einer Fährte ablesen, wie viele Reiter vorbeigekommen waren und wann."
  },
- "bildLoesung": "buecher/silbersee/bilder/ss02_08b_der-bohrer.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss02_08b_der-bohrer.webp"
 }

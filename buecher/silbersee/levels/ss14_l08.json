@@ -5,7 +5,7 @@
  "level": 8,
  "titel": "Mai ive",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss14_08_mai-ive.svg",
+ "bild": "buecher/silbersee/bilder/ss14_08_mai-ive.webp",
  "szene": "»Bleibt dort!«, rief der große Wolf seinen Leuten zu. »Ich werde mit den Bleichgesichtern sprechen.« – »Mit dir haben wir nichts zu verhandeln«, sagte Old Shatterhand. »Weil dein Mund voller Lügen ist.« Er wandte sich an den ältesten Häuptling, Kunpui, genannt Feuerherz. Als Old Shatterhand seinen Stutzen aufhob, schrie der große Wolf: »Die Zauberflinte! Die Geister haben sie ihm durch die Luft gebracht!«",
  "sternzeit": null,
  "schritte": [
@@ -169,5 +169,5 @@
   "titel": "Zeichensprache",
   "text": "May beschreibt, dass Indianer bei Tag mit Rauchwolken und bei Nacht mit Feuerzeichen Botschaften senden; die Abstände bedeuten etwas wie Striche und Punkte beim Telegrafen. Die Zeichen wurden oft geändert, damit Fremde sie nicht lesen konnten. Rauchzeichen gab es wirklich; Mays genaue Beschreibung ist nicht belegt†."
  },
- "bildLoesung": "buecher/silbersee/bilder/ss14_08b_abzug-im-morgengrauen.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss14_08b_abzug-im-morgengrauen.webp"
 }

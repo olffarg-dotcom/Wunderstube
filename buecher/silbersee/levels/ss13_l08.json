@@ -5,7 +5,7 @@
  "level": 8,
  "titel": "Edelmut",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss13_08_edelmut.svg",
+ "bild": "buecher/silbersee/bilder/ss13_08_edelmut.webp",
  "szene": "Im breiten Canon am kleinen Fluss saßen die Utahs gefesselt im Gras. Nach dem Essen ging es um ihr Schicksal. Winnetou, Old Firehand und Old Shatterhand wollten sie freigeben, die anderen verlangten Strafe. Old Shatterhand: »Gerade weil sie sich an mir, Frank, Davy und Jemmy vergangen haben, sollten wir vier es sein, die über ihr Schicksal zu bestimmen haben.« Ein großer Kreis bildete sich. Der große Wolf sah niemanden an.",
  "sternzeit": null,
  "schritte": [
@@ -173,5 +173,5 @@
   "titel": "Calumet",
   "text": "Die heilige Pfeife vieler Völker Nordamerikas. Wer mit ihr raucht und den Rauch in die sechs Richtungen bläst – Himmel, Erde und die vier Winde –, bindet sich mit einem Schwur. Sachinfo†."
  },
- "bildLoesung": "buecher/silbersee/bilder/ss13_08b_das-calumet.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss13_08b_das-calumet.webp"
 }

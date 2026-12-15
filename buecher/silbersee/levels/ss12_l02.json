@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Elkbraten à la Moritzburg",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss12_02_elkbraten.svg",
+ "bild": "buecher/silbersee/bilder/ss12_02_elkbraten.webp",
  "szene": "Eine junge Frau brachte einen Topf Wasser und eine eiserne Pfanne mit Fleisch. »Das wird wohl unser Souper sein«, schmunzelte Hobble-Frank. »Es is Büffel.« – »Elk«, sagte Jemmy. Frank trug die Pfanne ans Feuer und wollte zeigen, was ein Moritzburger in der Küche kann. Bald erfüllte ein scharfer, brenzliger Geruch das ganze Zelt.",
  "sternzeit": null,
  "schritte": [
@@ -41,5 +41,5 @@
   "titel": "Elk",
   "text": "Der Wapiti, ein großer Hirsch Nordamerikas. Die Siedler nannten ihn »Elk«, obwohl der europäische Elch etwas anderes ist. Sachinfo†."
  },
- "bildLoesung": "buecher/silbersee/bilder/ss12_02b_scheuerbuerste.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss12_02b_scheuerbuerste.webp"
 }

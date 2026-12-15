@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Der Reiter mit dem Korkhut",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss05_01_der-reiter-mit-dem-korkhut.svg",
+ "bild": "buecher/silbersee/bilder/ss05_01_der-reiter-mit-dem-korkhut.webp",
  "szene": "Die rollende Prairie lag in der Mittagssonne, Hügel auf Hügel wie ein erstarrtes grünes Meer. Da kam hinter einem Hügel ein höchst sonderbarer Reiter hervor. Er ließ sein Pferd laufen, wohin es wollte. Plötzlich rief eine Stimme, ohne dass jemand zu sehen war: »Stop, keinen Schritt weiter! Wer seid Ihr?« Der Reiter verzog keine Miene. Er zog ein fünf Fuß langes Fernrohr aus einer Blechrolle und betrachtete damit in aller Ruhe den Himmel.",
  "sternzeit": null,
  "schritte": [
@@ -136,5 +136,5 @@
   "titel": "Vatermörder",
   "text": "Ein hoher, steifer Hemdkragen mit spitzen Ecken, im 19. Jahrhundert Mode. Der Spottname kommt von der Vorstellung, die Spitzen könnten einen stechen. Sachinfo†."
  },
- "bildLoesung": "buecher/silbersee/bilder/ss05_01b_zwei-gestalten.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss05_01b_zwei-gestalten.webp"
 }

@@ -1,6 +1,6 @@
 // AUTOMATISCH ERZEUGT von tools/bilderliste.mjs – nicht von Hand ändern
 window.BILDERLISTE = {
- "erzeugt": "2026-12-14 21:38",
+ "erzeugt": "2026-12-15 14:20",
  "quellen": [
   "bildprompts-poe.md",
   "bildprompts-schatzinsel.md",
@@ -4818,7 +4818,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 301,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss01_02_ein-drink",
@@ -4831,7 +4831,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 301,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss01_03_das-pantherchen",
@@ -4844,7 +4844,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 301,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss01_04_old-firehand",
@@ -4857,7 +4857,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 301,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss01_05_der-reim",
@@ -4870,7 +4870,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 301,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss01_06_der-sprung",
@@ -4883,7 +4883,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 301,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss01_07_tante-droll",
@@ -4896,7 +4896,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 301,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss01_01b_drei-neue-fahrgaeste",
@@ -4909,7 +4909,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 301,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss01_02b_der-ruhige-vater",
@@ -4922,7 +4922,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 301,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss01_03b_der-hut-geht-herum",
@@ -4935,7 +4935,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 301,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss01_04b_der-handschlag",
@@ -4948,7 +4948,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 301,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss01_05b_grosser-und-kleiner-baer",
@@ -4961,7 +4961,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 301,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss01_06b_am-tau",
@@ -4974,7 +4974,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 301,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss01_07b_an-deck",
@@ -4987,7 +4987,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 301,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss02_01_die-tramps",
@@ -5000,7 +5000,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 302,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss02_02_ein-rock-aus-flicken",
@@ -5013,7 +5013,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 302,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss02_03_haben-wir-uns-gesehen",
@@ -5026,7 +5026,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 302,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss02_04_der-lauscher",
@@ -5039,7 +5039,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 302,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss02_05_der-plan",
@@ -5052,7 +5052,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 302,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss02_06_das-totem",
@@ -5065,20 +5065,20 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 302,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss02_07_rabennacht",
    "info": "Referenzbilder: keine · Silbersee Kapitel 2",
    "notiz": "",
-   "prompt": "19th-century wood engraving illustration in the style of classic adventure-novel book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (prairie ochre, sage green, river blue-grey, faded brick red, warm browns), warm aged-paper tone in the highlights, period-accurate clothing, weapons, horses and objects of the American West around 1870. Native American people are shown with dignity and authenticity, never as caricature. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Scene (described in German): ein dunkles Dampferdeck in sternloser Nacht, nur zwei Laternen werfen Lichtkreise, schlafende Gestalten, irgendwo zwischen Kisten zwei schwach leuchtende Augen. This is a hidden-object picture: each of the following must be clearly visible, well separated from the others and easy to point at (named in German): Die Augen des alten Bären; Laterne am Bug; Laterne am Heck; Der Ausguck am Bug; Der Offizier. Camera and lighting as the scene suggests; one clear main subject, the background simple. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, weapons aimed at people, scalps, corpses, horror, skeletons, stereotyped or caricatured Native Americans, war-bonnet clichés, resemblance to any film actor, deformed hands, extra fingers, distorted faces, cluttered composition.",
+   "prompt": "19th-century wood engraving illustration in the style of classic adventure-novel book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (prairie ochre, sage green, river blue-grey, faded brick red, warm browns), warm aged-paper tone in the highlights, period-accurate clothing, weapons, horses and objects of the American West around 1870. Native American people are shown with dignity and authenticity, never as caricature. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Scene (described in German): ein dunkles Dampferdeck in sternloser Nacht, nur zwei Laternen werfen Lichtkreise, schlafende Gestalten, irgendwo zwischen Kisten zwei schwach leuchtende Augen. The two faintly glowing eyes belong to the old Tonkawa man \"Big Bear\", lying awake wrapped in a Zuni blanket between the crates; there is no animal and no bear anywhere in the picture. This is a hidden-object picture: each of the following must be clearly visible, well separated from the others and easy to point at (named in German): Die Augen des alten Bären; Laterne am Bug; Laterne am Heck; Der Ausguck am Bug; Der Offizier. Camera and lighting as the scene suggests; one clear main subject, the background simple. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, weapons aimed at people, scalps, corpses, horror, skeletons, stereotyped or caricatured Native Americans, war-bonnet clichés, resemblance to any film actor, deformed hands, extra fingers, distorted faces, cluttered composition.",
    "quelle": "bildprompts-silbersee.md",
    "stand": "14.12.2026 (Entwurf)",
    "abschnitt": "Kapitel 2 – Die Tramps",
    "art": "Szene",
    "kapitel": 302,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss02_08_das-leck",
@@ -5091,7 +5091,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 302,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss02_01b_harvesters",
@@ -5104,7 +5104,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 302,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss02_02b_nuggets",
@@ -5117,7 +5117,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 302,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss02_03b_auf-die-kiste",
@@ -5130,7 +5130,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 302,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss02_04b_das-messer",
@@ -5143,7 +5143,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 302,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss02_05b_der-silbersee",
@@ -5156,7 +5156,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 302,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss02_06b_das-lederstueck",
@@ -5169,7 +5169,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 302,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss02_07b_der-offizier",
@@ -5182,7 +5182,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 302,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss02_08b_der-bohrer",
@@ -5195,7 +5195,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 302,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss03_01_das-rafterlager",
@@ -5208,7 +5208,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 303,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss03_02_der-alte-blenter",
@@ -5221,7 +5221,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 303,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss03_03_feuer-klein-machen",
@@ -5234,7 +5234,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 303,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss03_04_die-faehrte",
@@ -5247,7 +5247,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 303,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss03_05_durch-das-schilf",
@@ -5260,7 +5260,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 303,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss03_06_adams",
@@ -5273,7 +5273,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 303,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss03_07_die-vier-reiter",
@@ -5286,7 +5286,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 303,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss03_01b_das-floss",
@@ -5299,7 +5299,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 303,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss03_02b_der-samariter",
@@ -5312,7 +5312,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 303,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss03_03b_kleine-flamme",
@@ -5325,7 +5325,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 303,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss03_04b_rollende-prairie",
@@ -5338,7 +5338,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 303,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss03_05b_der-hut",
@@ -5351,7 +5351,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 303,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss03_06b_der-ruf",
@@ -5364,7 +5364,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 303,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss03_07b_die-rafters-kommen",
@@ -5377,7 +5377,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 303,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss04_01_das-savannengericht",
@@ -5390,7 +5390,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 304,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss04_02_schwarz-oder-rot",
@@ -5403,7 +5403,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 304,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss04_03_die-flucht",
@@ -5416,7 +5416,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 304,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss04_04_stehen-bleiben",
@@ -5429,7 +5429,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 304,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss04_05_die-spur-im-wasser",
@@ -5442,7 +5442,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 304,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss04_06_der-vorschlag",
@@ -5455,7 +5455,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 304,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss04_01b_abschied-der-baeren",
@@ -5468,7 +5468,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 304,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss04_02b_zuergelholz",
@@ -5481,7 +5481,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 304,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss04_03b_blenter-raeuft-sich-die-haare",
@@ -5494,7 +5494,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 304,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss04_04b_die-huette-brennt",
@@ -5507,7 +5507,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 304,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss04_05b_die-rutschbahn",
@@ -5520,7 +5520,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 304,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss04_06b_freds-ruf",
@@ -5533,7 +5533,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 304,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss05_01_der-reiter-mit-dem-korkhut",
@@ -5546,7 +5546,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 305,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss05_02_humply-und-uncle",
@@ -5559,7 +5559,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 305,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss05_03_uncle-dichtet",
@@ -5572,7 +5572,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 305,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss05_04_die-gute-sonne",
@@ -5585,7 +5585,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 305,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss05_05_zwischen-vier-huegeln",
@@ -5598,7 +5598,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 305,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss05_06_am-kleinen-feuer",
@@ -5611,7 +5611,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 305,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss05_07_meisterstueck",
@@ -5624,7 +5624,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 305,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss05_01b_zwei-gestalten",
@@ -5637,7 +5637,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 305,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss05_02b_der-pass",
@@ -5650,7 +5650,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 305,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss05_03b_das-notizbuch",
@@ -5663,7 +5663,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 305,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss05_04b_osage-nook",
@@ -5676,7 +5676,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 305,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss05_05b_der-tausch",
@@ -5689,7 +5689,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 305,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss05_06b_die-kette",
@@ -5702,7 +5702,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 305,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss05_07b_regen",
@@ -5715,7 +5715,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 305,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss06_01_ein-pferd-das-den-weg-kennt",
@@ -5728,7 +5728,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 306,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss06_02_was-die-spuren-erzaehlen",
@@ -5741,7 +5741,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 306,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss06_03_das-land-ohne-gesetz",
@@ -5754,7 +5754,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 306,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss06_04_frueher-als-gedacht",
@@ -5767,7 +5767,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 306,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss06_05_old-firehand-im-jaegeranzug",
@@ -5780,7 +5780,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 306,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss06_06_die-tante-und-der-lord",
@@ -5793,7 +5793,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 306,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss06_01b_rauch",
@@ -5806,7 +5806,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 306,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss06_02b_bruderherz",
@@ -5819,7 +5819,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 306,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss06_03b_die-karte",
@@ -5832,7 +5832,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 306,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss06_04b_der-bote",
@@ -5845,7 +5845,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 306,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss06_05b_das-tor",
@@ -5858,7 +5858,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 306,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss06_06b_gold-und-papier",
@@ -5871,7 +5871,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 306,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss07_01_eine-farm-wie-eine-festung",
@@ -5884,7 +5884,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 307,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss07_02_drei-hungrige-arbeiter",
@@ -5897,7 +5897,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 307,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss07_03_der-angriff-vom-fluss",
@@ -5910,7 +5910,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 307,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss07_04_von-busch-zu-busch",
@@ -5923,7 +5923,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 307,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss07_05_drei-reiter-im-fernrohr",
@@ -5936,7 +5936,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 307,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss07_06_der-grizzlybaer-und-die-praeriehasen",
@@ -5949,7 +5949,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 307,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss07_07_feuer-an-den-mauerecken",
@@ -5962,7 +5962,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 307,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss07_08_durch-den-kanal",
@@ -5975,7 +5975,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 307,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss07_01b_die-falltuer",
@@ -5988,7 +5988,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 307,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss07_02b_ertappt",
@@ -6001,7 +6001,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 307,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss07_03b_abgeschlagen",
@@ -6014,7 +6014,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 307,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss07_04b_die-gute-sonne",
@@ -6027,7 +6027,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 307,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss07_05b_umringt",
@@ -6040,7 +6040,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 307,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss07_06b_eins-zwei",
@@ -6053,7 +6053,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 307,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss07_07b_der-uncle-meldet",
@@ -6066,7 +6066,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 307,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss07_08b_ellen-in-sicherheit",
@@ -6079,7 +6079,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 307,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss08_01_zwei-fussgaenger",
@@ -6092,7 +6092,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 308,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss08_02_der-brief-an-charoy",
@@ -6105,7 +6105,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 308,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss08_03_magister-doktor-hartley",
@@ -6118,7 +6118,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 308,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss08_04_fuenf-patienten",
@@ -6131,7 +6131,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 308,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss08_05_der-doppelte-boden",
@@ -6144,7 +6144,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 308,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss08_06_der-plan-mit-dem-brief",
@@ -6157,7 +6157,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 308,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss08_07_allein-in-die-prairie",
@@ -6170,7 +6170,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 308,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss08_08_winnetou",
@@ -6183,7 +6183,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 308,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss08_01b_butterbrote",
@@ -6196,7 +6196,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 308,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss08_02b_sechzehn-dollar",
@@ -6209,7 +6209,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 308,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss08_03b_der-famulus",
@@ -6222,7 +6222,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 308,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss08_04b_das-gewissen",
@@ -6235,7 +6235,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 308,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss08_05b_die-umschlaege",
@@ -6248,7 +6248,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 308,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss08_06b_nach-norden",
@@ -6261,7 +6261,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 308,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss08_07b_im-versteck",
@@ -6274,7 +6274,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 308,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss08_08b_im-morgennebel",
@@ -6287,7 +6287,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 308,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss09_01_gewalt-oder-list",
@@ -6300,7 +6300,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 309,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss09_02_winnetous-falle",
@@ -6313,7 +6313,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 309,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss09_03_haller-und-faller",
@@ -6326,7 +6326,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 309,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss09_04_auf-dem-blechdach",
@@ -6339,7 +6339,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 309,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss09_05_viermalhunderttausend-dollar",
@@ -6352,7 +6352,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 309,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss09_06_der-zettel-hinter-dem-regenfass",
@@ -6365,7 +6365,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 309,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss09_07_zwei-kundschafter",
@@ -6378,7 +6378,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 309,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss09_01b_old-firehand",
@@ -6391,7 +6391,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 309,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss09_02b_der-leinenanzug",
@@ -6404,7 +6404,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 309,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss09_03b_am-offenen-fenster",
@@ -6417,7 +6417,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 309,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss09_04b_selber-esel",
@@ -6430,7 +6430,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 309,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss09_05b_der-geldzug",
@@ -6443,7 +6443,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 309,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss09_06b_bill-bringt-nachricht",
@@ -6456,7 +6456,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 309,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss09_07b_ich-erkenne-sie",
@@ -6469,7 +6469,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 309,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss10_01_der-winter-am-silbersee",
@@ -6482,7 +6482,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 310,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss10_02_die-lose-peruecke",
@@ -6495,7 +6495,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 310,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss10_03_zwei-spaeher",
@@ -6508,7 +6508,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 310,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss10_04_die-verdaechtige-lokomotive",
@@ -6521,7 +6521,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 310,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss10_05_die-tante-als-general",
@@ -6534,7 +6534,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 310,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss10_06_pam-pam-pampel",
@@ -6547,7 +6547,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 310,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss10_07_was-aus-engel-wurde",
@@ -6560,7 +6560,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 310,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss10_08_der-tunnel-am-eagle-tail",
@@ -6573,7 +6573,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 310,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss10_01b_die-abzeichnung",
@@ -6586,7 +6586,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 310,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss10_02b_winnetou-hilft",
@@ -6599,7 +6599,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 310,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss10_03b_goldene-goetter",
@@ -6612,7 +6612,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 310,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss10_04b_hinter-der-biegung",
@@ -6625,7 +6625,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 310,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss10_05b_holz-vor-dem-tunnel",
@@ -6638,7 +6638,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 310,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss10_06b_fred-am-feuer",
@@ -6651,7 +6651,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 310,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss10_07b_winnetou-und-watson",
@@ -6664,7 +6664,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 310,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss10_08b_einer-nach-dem-anderen",
@@ -6677,7 +6677,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 310,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss11_01_vier-reiter",
@@ -6690,7 +6690,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 311,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss11_02_bellamadonna",
@@ -6703,7 +6703,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 311,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss11_03_haende-hoch",
@@ -6716,7 +6716,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 311,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss11_04_pferde-mit-indianischer-dressur",
@@ -6729,7 +6729,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 311,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss11_05_der-grosse-wolf",
@@ -6742,7 +6742,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 311,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss11_06_das-zaubergewehr",
@@ -6755,7 +6755,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 311,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss11_07_das-calumet",
@@ -6768,7 +6768,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 311,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss11_01b_davy-und-jemmy",
@@ -6781,7 +6781,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 311,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss11_02b_praeriehunde",
@@ -6794,7 +6794,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 311,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss11_03b_die-warnung",
@@ -6807,7 +6807,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 311,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss11_04b_sie-wittern",
@@ -6820,7 +6820,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 311,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss11_05b_zwei-haeuptlinge",
@@ -6833,7 +6833,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 311,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss11_06b_uff",
@@ -6846,7 +6846,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 311,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss11_07b_im-gaensemarsch",
@@ -6859,7 +6859,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 311,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss12_01_gaeste-nicht-gefangene",
@@ -6872,7 +6872,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 312,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss12_02_elkbraten",
@@ -6885,7 +6885,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 312,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss12_03_vier-gegner",
@@ -6898,7 +6898,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 312,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss12_04_mit-der-stroemung",
@@ -6911,7 +6911,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 312,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss12_05_ruecken-an-ruecken",
@@ -6924,7 +6924,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 312,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss12_06_nach-jener-fichte",
@@ -6937,7 +6937,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 312,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss12_07_am-pfahl",
@@ -6950,7 +6950,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 312,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss12_01b_das-zelt",
@@ -6963,7 +6963,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 312,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss12_02b_scheuerbuerste",
@@ -6976,7 +6976,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 312,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss12_03b_old-shatterhand-ueberlegt",
@@ -6989,7 +6989,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 312,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss12_04b_nicht-toeten",
@@ -7002,7 +7002,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 312,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss12_05b_wer-liegt-unten",
@@ -7015,7 +7015,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 312,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss12_06b_fuenfmal-herum",
@@ -7028,7 +7028,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 312,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss12_07b_flucht",
@@ -7041,7 +7041,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 312,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss13_01_winnetou-kehrt-zurueck",
@@ -7054,7 +7054,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 313,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss13_02_wettlauf-im-fernrohr",
@@ -7067,7 +7067,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 313,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss13_03_auf-wiedersehen",
@@ -7080,7 +7080,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 313,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss13_04_anglerinnen",
@@ -7093,7 +7093,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 313,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss13_05_hinab-wie-mit-dem-schlitten",
@@ -7106,7 +7106,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 313,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss13_06_im-felsengemach",
@@ -7119,7 +7119,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 313,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss13_07_verkehrt-im-sattel",
@@ -7132,7 +7132,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 313,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss13_08_edelmut",
@@ -7145,7 +7145,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 313,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss13_01b_das-baeumchen",
@@ -7158,7 +7158,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 313,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss13_02b_spaziergang",
@@ -7171,7 +7171,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 313,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss13_03b_der-plan",
@@ -7184,7 +7184,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 313,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss13_04b_ohne-adlerfedern",
@@ -7197,7 +7197,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 313,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss13_05b_im-zickzack",
@@ -7210,7 +7210,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 313,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss13_06b_wirf-das-gewehr-weg",
@@ -7223,7 +7223,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 313,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss13_07b_cousaengs",
@@ -7236,7 +7236,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 313,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss13_08b_das-calumet",
@@ -7249,7 +7249,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 313,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss14_01_wald-des-wassers",
@@ -7262,7 +7262,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 314,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss14_02_salbei",
@@ -7275,7 +7275,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 314,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss14_03_der-ueberfall",
@@ -7288,7 +7288,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 314,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss14_04_hasenpanier",
@@ -7301,7 +7301,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 314,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss14_05_dem-mond-nach",
@@ -7314,7 +7314,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 314,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss14_06_oben-im-baum",
@@ -7327,7 +7327,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 314,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss14_07_zu-den-gefangenen",
@@ -7340,7 +7340,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 314,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss14_08_mai-ive",
@@ -7353,7 +7353,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 314,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss14_01b_der-alte-haeuptling",
@@ -7366,7 +7366,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 314,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss14_02b_lautlos",
@@ -7379,7 +7379,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 314,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss14_03b_fackeln-im-bach",
@@ -7392,7 +7392,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 314,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss14_04b_der-stutzen",
@@ -7405,7 +7405,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 314,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss14_05b_das-rechteck",
@@ -7418,7 +7418,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 314,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss14_06b_zwoelf-waechter",
@@ -7431,7 +7431,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 314,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss14_07b_die-schilder",
@@ -7444,7 +7444,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 314,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss14_08b_abzug-im-morgengrauen",
@@ -7457,7 +7457,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 314,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss15_01_spuren-an-der-furt",
@@ -7470,7 +7470,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 315,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss15_02_das-gras-richtet-sich-auf",
@@ -7483,7 +7483,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 315,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss15_03_rast",
@@ -7496,7 +7496,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 315,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss15_04_der-weg-den-keiner-kennt",
@@ -7509,7 +7509,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 315,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss15_05_gelbe-sonne",
@@ -7522,7 +7522,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 315,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss15_06_zu-spaet",
@@ -7535,7 +7535,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 315,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss15_07_der-kleine-held",
@@ -7548,7 +7548,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 315,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss15_08_der-navajo",
@@ -7561,7 +7561,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 315,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss15_01b_der-hackenstiel",
@@ -7574,7 +7574,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 315,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss15_02b_nur-eine-faehrte",
@@ -7587,7 +7587,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 315,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss15_03b_nur-auf-die-pferde",
@@ -7600,7 +7600,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 315,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss15_04b_der-vorhang",
@@ -7613,7 +7613,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 315,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss15_05b_vier-bueffel",
@@ -7626,7 +7626,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 315,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss15_06b_in-den-baeumen",
@@ -7639,7 +7639,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 315,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss15_07b_das-prachtgewehr",
@@ -7652,7 +7652,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 315,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss15_08b_die-beiden-baeren",
@@ -7665,7 +7665,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 315,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss16_01_der-kessel",
@@ -7678,7 +7678,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 316,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss16_02_silber-gold-wasser",
@@ -7691,7 +7691,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 316,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss16_03_das-totem",
@@ -7704,7 +7704,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 316,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss16_04_no-yes",
@@ -7717,7 +7717,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 316,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss16_05_zwei-laden",
@@ -7730,7 +7730,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 316,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss16_06_das-geheimnis-des-damms",
@@ -7743,7 +7743,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 316,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss16_07_der-keller",
@@ -7756,7 +7756,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 316,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss16_08_palaver",
@@ -7769,7 +7769,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 316,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss16_09_wo-ist-das-lange-ohr",
@@ -7782,7 +7782,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 316,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss16_10_der-schatz-im-silbersee",
@@ -7795,7 +7795,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 316,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss16_01b_die-felsentafel",
@@ -7808,7 +7808,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 316,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss16_02b_nuggets",
@@ -7821,7 +7821,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 316,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss16_03b_der-silbersee",
@@ -7834,7 +7834,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 316,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss16_04b_freunde",
@@ -7847,7 +7847,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 316,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss16_05b_felsenlauben",
@@ -7860,7 +7860,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 316,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss16_06b_der-stumme-waechter",
@@ -7873,7 +7873,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 316,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss16_07b_hohl",
@@ -7886,7 +7886,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 316,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss16_08b_der-alte-donner-geht",
@@ -7899,7 +7899,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 316,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss16_09b_am-feuer",
@@ -7912,7 +7912,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 316,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ss16_10b_friede-am-silbersee",
@@ -7925,7 +7925,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 316,
    "ordner": "buecher/silbersee/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   }
  ]
 };

@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Der Brief an Charoy",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss08_02_der-brief-an-charoy.svg",
+ "bild": "buecher/silbersee/bilder/ss08_02_der-brief-an-charoy.webp",
  "szene": "»Bei Euch ist irgendetwas nicht in Ordnung«, sagte der Mann im Frack. »Ihr scheint auf der Flucht zu sein und seid doch höchst ungefährlich. Sagt mir, wo Euch der Schuh drückt.« Der Hungrige erzählte. Sein Name war Haller. Dann zog er einen Brief aus der Tasche.",
  "sternzeit": null,
  "schritte": [
@@ -127,5 +127,5 @@
   "titel": "Empfehlungsbrief",
   "text": "Ein Brief, mit dem jemand einen anderen bei einem Bekannten vorstellt und für ihn bürgt. Wer ihn vorzeigt, wird ohne weitere Prüfung aufgenommen. Das wird in diesem Kapitel noch wichtig."
  },
- "bildLoesung": "buecher/silbersee/bilder/ss08_02b_sechzehn-dollar.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss08_02b_sechzehn-dollar.webp"
 }

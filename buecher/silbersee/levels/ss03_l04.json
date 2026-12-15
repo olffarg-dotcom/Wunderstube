@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Die Fährte der Tramps",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss03_04_die-faehrte.svg",
+ "bild": "buecher/silbersee/bilder/ss03_04_die-faehrte.webp",
  "szene": "Leise erzählte der große Bär, wie er den Tramps gefolgt war. Nachts hatte er am Ufer des Arkansas gewartet, denn im Dunkeln kann man keiner Fährte folgen. Beim ersten Morgengrauen war die Spur deutlich zu sehen.",
  "sternzeit": null,
  "schritte": [
@@ -97,5 +97,5 @@
   "titel": "Rollende Prairie",
   "text": "So heißt das Hügelland im Osten von Kansas: Hügel neben Hügel, wie die Wogen eines grünen Meeres. Prairie bedeutet also nicht immer flaches Grasland."
  },
- "bildLoesung": "buecher/silbersee/bilder/ss03_04b_rollende-prairie.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss03_04b_rollende-prairie.webp"
 }

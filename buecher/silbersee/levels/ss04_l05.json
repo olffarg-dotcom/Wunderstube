@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Die Spur im Wasser",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss04_05_die-spur-im-wasser.svg",
+ "bild": "buecher/silbersee/bilder/ss04_05_die-spur-im-wasser.webp",
  "szene": "»Man wird morgen früh unsere Spur suchen«, sagte der Cornel zu den drei Tramps. »Wir dürfen keine Fährte machen.« – »Das geht nur im Wasser.« – »So fahren wir.« Neben dem Blockhaus führte eine steile Rutschbahn zum Fluss hinab. Unten lagen drei Kanus aus Baumrinde, mit Harz gedichtet. Einer der Tramps wollte flussaufwärts rudern. »Falsch!«, sagte der Cornel.",
  "sternzeit": null,
  "schritte": [
@@ -108,5 +108,5 @@
   "titel": "Rindenkanu",
   "text": "Ein leichtes Boot, nach indianischer Weise aus Baumrinde gebaut und mit Harz abgedichtet. Jedes Kanu der Rafters fasste vier Personen."
  },
- "bildLoesung": "buecher/silbersee/bilder/ss04_05b_die-rutschbahn.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss04_05b_die-rutschbahn.webp"
 }

@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Der Weg, den keiner kennt",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss15_04_der-weg-den-keiner-kennt.svg",
+ "bild": "buecher/silbersee/bilder/ss15_04_der-weg-den-keiner-kennt.webp",
  "szene": "Hinter der Wiese kam ein Labyrinth aus Schluchten und dann eine öde Klüftung voller Felstrümmer, als sei hier einst ein riesiger Tunnel eingestürzt. »In zwei Stunden senkt sich dieses Steingewirr in das große, grüne Tal der Hirsche nieder«, sagte Winnetou. »Wir aber werden hier links abreiten.« Er war Jahre nicht hier gewesen und kannte doch jeden Stein.",
  "sternzeit": null,
  "schritte": [
@@ -168,5 +168,5 @@
   "titel": "Ortsgedächtnis",
   "text": "Die Fähigkeit, sich Wege und Orte genau zu merken. Winnetou war Jahre zuvor mit Old Shatterhand auf der Flucht hier und findet den Weg trotzdem ohne Zögern."
  },
- "bildLoesung": "buecher/silbersee/bilder/ss15_04b_der-vorhang.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss15_04b_der-vorhang.webp"
 }

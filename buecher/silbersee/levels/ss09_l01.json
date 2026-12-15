@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Gewalt oder List",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss09_01_gewalt-oder-list.svg",
+ "bild": "buecher/silbersee/bilder/ss09_01_gewalt-oder-list.webp",
  "szene": "Sheridan war kein Ort, sondern eine wandernde Siedlung der Bahnarbeiter: Stein-, Erd- und Blockhütten, über deren Türen stolze Schilder wie »Hotel« und »Salon« prangten. Vor dem Haus des Ingenieurs stand ein prächtiges Pferd. »Uff! Es gehört gewiss dem Bleichgesicht, das an uns vorüberkam«, sagte Winnetou. Der Ingenieur Charoy kannte Bent Norton, aber nicht dessen Schreiber. Dann öffnete er die Tür zum Nebenzimmer, und Old Firehand trat heraus. »Es sind über zweihundert Tramps im Anzug.« Charoy fuhr auf: »Ich habe in einigen Stunden tausend Bahnarbeiter beisammen!«",
  "sternzeit": null,
  "schritte": [
@@ -118,5 +118,5 @@
   "titel": "Endstation",
   "text": "Wo eine neue Bahnlinie gerade endete, wuchs für einige Monate eine Siedlung aus Hütten und Zelten. Rückte die Bahn weiter, zog die Siedlung mit. Sheridan in Kansas war so ein Ort. Sachinfo†."
  },
- "bildLoesung": "buecher/silbersee/bilder/ss09_01b_old-firehand.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss09_01b_old-firehand.webp"
 }

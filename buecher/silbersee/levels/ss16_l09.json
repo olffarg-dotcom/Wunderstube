@@ -5,7 +5,7 @@
  "level": 9,
  "titel": "Wo ist das lange Ohr?",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss16_09_wo-ist-das-lange-ohr.svg",
+ "bild": "buecher/silbersee/bilder/ss16_09_wo-ist-das-lange-ohr.webp",
  "szene": "In der Nacht stellte sich das »lange Ohr« freiwillig mit vier Kriegern als Wache auf. Er war gekränkt: Droll hatte ihn bloßgestellt, Old Shatterhand ihm das Skalpieren verboten, zum Palaver war er nicht mitgenommen worden. Eine Stunde später sah Old Shatterhand nach den Posten. Der Platz des Häuptlings war leer. Und weiter unten war von den Utahs keiner mehr zu sehen.",
  "sternzeit": null,
  "schritte": [
@@ -102,5 +102,5 @@
   "titel": "Ikhatschi-tabli",
   "text": "Der »große Vater«, Großvater des kleinen Bären. Watson und Engel pflegten ihn einen Winter lang am Silbersee, bis er starb. Aus Dankbarkeit verriet er ihnen das Geheimnis, obwohl er hätte schweigen müssen. Daher stammte die Zeichnung, die der rote Cornel stahl."
  },
- "bildLoesung": "buecher/silbersee/bilder/ss16_09b_am-feuer.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss16_09b_am-feuer.webp"
 }

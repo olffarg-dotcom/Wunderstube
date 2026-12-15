@@ -5,7 +5,7 @@
  "level": 7,
  "titel": "Verkehrt im Sattel",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss13_07_verkehrt-im-sattel.svg",
+ "bild": "buecher/silbersee/bilder/ss13_07_verkehrt-im-sattel.webp",
  "szene": "Hinter den Jägern ritten die gefangenen Utahs. Droll stieg im Reiten auf den Pferderücken und setzte sich verkehrt in den Sattel, den Revolver in der Hand: »Ich setze mich verkehrt, weil es uns sonst verkehrt gehen kann.« Frank tat es ihm nach. So ritten die beiden Rücken an Rücken mit der Welt und sahen sich immer freundlicher an. »Ihr seid die Tante Droll!« – »Und Ihr der Hobble-Frank!« Beide waren Sachsen. Und dann sprach Frank von seinem Vetter Pampel in Langenleube.",
  "sternzeit": null,
  "schritte": [
@@ -108,5 +108,5 @@
   "titel": "Kirmse",
   "text": "Sächsisch für Kirmes, das Fest zur Kirchweih. Frank: »Da wird gleich vierzehn Tage lang Kuchen gebacken. Und wenn so eene Kirmse alle is, da geht sie off dem nächsten Dorfe wieder an.«"
  },
- "bildLoesung": "buecher/silbersee/bilder/ss13_07b_cousaengs.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss13_07b_cousaengs.webp"
 }

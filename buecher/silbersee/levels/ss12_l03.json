@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Vier Gegner",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss12_03_vier-gegner.svg",
+ "bild": "buecher/silbersee/bilder/ss12_03_vier-gegner.webp",
  "szene": "Am Morgen standen außerhalb des Lagers zwei Pfähle. Die vier mussten dabei sein, als Knox und Hilton nach dem Brauch der Utahs hingerichtet wurden.† Old Shatterhand bat um einen schnelleren Tod für sie und wurde abgewiesen: »Nach welcher Religion haben wir uns zu richten, nach deiner oder nach unserer? Hat eure Religion diesen Männern geboten, uns im tiefsten Frieden zu überfallen?« Dann beriet die Versammlung zwei Stunden lang über die vier Jäger.",
  "sternzeit": null,
  "schritte": [
@@ -122,5 +122,5 @@
   "titel": "Zweikampf",
   "text": "In vielen Abenteuerromanen des 19. Jahrhunderts entscheiden Zweikämpfe über Leben und Tod. Karl May lässt seine Helden dabei fast immer mit List statt mit Gewalt gewinnen."
  },
- "bildLoesung": "buecher/silbersee/bilder/ss12_03b_old-shatterhand-ueberlegt.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss12_03b_old-shatterhand-ueberlegt.webp"
 }

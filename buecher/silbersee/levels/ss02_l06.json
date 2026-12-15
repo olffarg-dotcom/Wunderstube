@@ -5,7 +5,7 @@
  "level": 6,
  "titel": "Das Totem",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss02_06_das-totem.svg",
+ "bild": "buecher/silbersee/bilder/ss02_06_das-totem.webp",
  "szene": "Gegen Abend kam Butler mit Frau und Tochter zu den beiden Bären. »Jetzt werden sie uns Geld geben«, sagte der Vater leise in seiner Sprache, und sein Gesicht wurde finster. Denn Geld als Dank ist für einen Indianer eine Beleidigung. Doch Butler hatte vorher Old Firehand um Rat gefragt.",
  "sternzeit": null,
  "schritte": [
@@ -87,5 +87,5 @@
   "titel": "Totem",
   "text": "Im Buch ein Zeichen, das ein berühmter Häuptling führt, als Siegel oder als Empfehlung. Das Wort stammt aus einer Sprache der Ojibwe; bei vielen Völkern bedeutet es eigentlich ein Schutz- oder Familienzeichen. Sachinfo†."
  },
- "bildLoesung": "buecher/silbersee/bilder/ss02_06b_das-lederstueck.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss02_06b_das-lederstueck.webp"
 }

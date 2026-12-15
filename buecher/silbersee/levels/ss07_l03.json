@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Der Angriff vom Fluss und aufs Tor",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss07_03_der-angriff-vom-fluss.svg",
+ "bild": "buecher/silbersee/bilder/ss07_03_der-angriff-vom-fluss.webp",
  "szene": "Die Kundschafter riefen den Tramps am anderen Ufer etwas zu. Die Tramps trieben ihre Pferde in den Fluss, um herüberzuschwimmen. Old Firehand verteilte die Ziele der Reihe nach, damit nicht zwei auf denselben Mann zielten. Der Uncle reimte dazu: »Sobald sie herüberkommen – werden sie aufs Korn genommen.«",
  "sternzeit": null,
  "schritte": [
@@ -43,5 +43,5 @@
   "titel": "Salve",
   "text": "Viele Schüsse gleichzeitig auf Befehl. Old Firehand ließ zwei Salven aus Doppelgewehren abgeben, weil das die Angreifer mehr erschreckte als einzelne Schüsse."
  },
- "bildLoesung": "buecher/silbersee/bilder/ss07_03b_abgeschlagen.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss07_03b_abgeschlagen.webp"
 }

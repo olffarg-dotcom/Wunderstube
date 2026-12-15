@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Mit der Strömung",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss12_04_mit-der-stroemung.svg",
+ "bild": "buecher/silbersee/bilder/ss12_04_mit-der-stroemung.webp",
  "szene": "Der See war länglich rund, etwa fünfhundert Schritte lang. Oben stürzte der Bergbach hinein, unten floss das Wasser ab. Die Strömung lief am linken Ufer hinab. »Einmal um den ganzen See, immer eine Manneslänge vom Ufer«, sagte der große Wolf. »Beide schwimmen nach links.« – »Das ist ungerecht«, sagte Old Shatterhand. »Der eine schwimmt rechts herum, der andere links. Das Los soll entscheiden.«",
  "sternzeit": null,
  "schritte": [
@@ -146,5 +146,5 @@
   "titel": "Rückenschwimmen",
   "text": "Wer nicht gut schwimmt, kommt auf dem Rücken oft leichter voran, weil Mund und Nase über Wasser bleiben. Old Shatterhands Rat passt dazu. Sachinfo†."
  },
- "bildLoesung": "buecher/silbersee/bilder/ss12_04b_nicht-toeten.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss12_04b_nicht-toeten.webp"
 }

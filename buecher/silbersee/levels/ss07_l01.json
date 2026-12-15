@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Eine Farm wie eine Festung",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss07_01_eine-farm-wie-eine-festung.svg",
+ "bild": "buecher/silbersee/bilder/ss07_01_eine-farm-wie-eine-festung.webp",
  "szene": "Am frühen Morgen führte Old Firehand die Gefährten auf das flache Dach des Farmhauses. Im Morgenlicht sah das Gebäude ganz anders aus als in der düsteren Nacht. Nach Osten und Norden reichte der Blick weit über die wellige Grasprairie, nach Süden und Westen über Maisfelder. »Wenn die Tramps draußen stehen, können wir doch nicht zum Fluss, um Wasser zu schöpfen!«, sagte Droll. Old Firehand lächelte. »Hier ist alles für den Kriegsfall angelegt.«",
  "sternzeit": null,
  "schritte": [
@@ -127,5 +127,5 @@
   "titel": "Adobe",
   "text": "Luftgetrocknete Ziegel aus Lehm, Sand und Stroh, im Südwesten Nordamerikas seit Jahrhunderten gebräuchlich. Mauern daraus sind dick und halten im Sommer kühl. Sachinfo†."
  },
- "bildLoesung": "buecher/silbersee/bilder/ss07_01b_die-falltuer.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss07_01b_die-falltuer.webp"
 }

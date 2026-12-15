@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Die Narbe an der Wade",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss04_03_die-flucht.svg",
+ "bild": "buecher/silbersee/bilder/ss04_03_die-flucht.webp",
  "szene": "»So lange brauchen wir nicht zu warten«, sagte Fred. »Als er mich damals niederwarf, stach ich ihm mit dem Messer in die Wade, hüben hinein und drüben heraus. Er mag das Bein zeigen. Ist er der Richtige, so sind die zwei Narben noch zu sehen.« Der Cornel war sofort einverstanden. Das war seltsam. Fred kniete sich hin und öffnete den Riemen an seinen Beinen.",
  "sternzeit": null,
  "schritte": [
@@ -44,5 +44,5 @@
   "titel": "Nanking",
   "text": "Ein fester, gelblicher Baumwollstoff, ursprünglich aus der chinesischen Stadt Nanking. Daraus war die Hose des Cornel. Sachinfo†."
  },
- "bildLoesung": "buecher/silbersee/bilder/ss04_03b_blenter-raeuft-sich-die-haare.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss04_03b_blenter-raeuft-sich-die-haare.webp"
 }

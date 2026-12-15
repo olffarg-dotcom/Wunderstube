@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Feuer klein machen",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss03_03_feuer-klein-machen.svg",
+ "bild": "buecher/silbersee/bilder/ss03_03_feuer-klein-machen.webp",
  "szene": "Da traten zwei Gestalten in bunten Decken aus dem Dunkel: ein alter und ein junger Indianer. »Habt keine Sorge, wir sind keine Feinde«, sagte der Alte. »Arbeiten hier Rafters, die den schwarzen Tom kennen?« – »Ja.« Ohne zu fragen, riss er die Brände auseinander und löschte sie bis auf wenige. »Macht das Feuer klein, sonst sieht man es weit. Und sprecht leise.«",
  "sternzeit": 45,
  "schritte": [
@@ -77,5 +77,5 @@
   "titel": "Fleisch machen",
   "text": "So nannten Westmänner das Jagen für die Verpflegung. Ein guter Jäger musste für zwanzig Rafters jeden Tag genug Wild bringen."
  },
- "bildLoesung": "buecher/silbersee/bilder/ss03_03b_kleine-flamme.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss03_03b_kleine-flamme.webp"
 }

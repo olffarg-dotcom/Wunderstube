@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Haller und Faller",
  "buch": "Der Schatz im Silbersee (Karl May)",
- "bild": "buecher/silbersee/bilder/ss09_03_haller-und-faller.svg",
+ "bild": "buecher/silbersee/bilder/ss09_03_haller-und-faller.webp",
  "szene": "Nach der Mittagspause ritten zwei Männer vom Fluss her. Der eine überreichte, ohne ein Wort, den Empfehlungsbrief. Er erzählte eine wehmütige Geschichte, die zum Brief passte, aber erfunden war. Charoy nahm ihn »auf Probe« als Schreiber. »Hättet Ihr auch Arbeit für meinen Reisegefährten?« Der hieß Faller und hatte die Hand verbunden.",
  "sternzeit": null,
  "schritte": [
@@ -114,5 +114,5 @@
   "titel": "Haller und Faller",
   "text": "Charoy wundert sich über die »sonderbare Ähnlichkeit der Namen«. Der echte Haller ist tot; der falsche trägt nur seinen Namen und seinen Brief."
  },
- "bildLoesung": "buecher/silbersee/bilder/ss09_03b_am-offenen-fenster.svg"
+ "bildLoesung": "buecher/silbersee/bilder/ss09_03b_am-offenen-fenster.webp"
 }
