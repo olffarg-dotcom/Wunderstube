@@ -1,0 +1,68 @@
+{
+ "id": "zm01_l02",
+ "kapitel": 1,
+ "kapitelTitel": "Der Abend beim Zeitreisenden",
+ "level": 2,
+ "titel": "Das Modell",
+ "buch": "Die Zeitmaschine (H. G. Wells)",
+ "bild": "buecher/zeitmaschine/bilder/zm01_02_das-modell.svg",
+ "szene": "Der Zeitreisende kam mit einem glitzernden Ding aus Metall zurück, kaum größer als eine kleine Uhr. Es war Elfenbein daran und ein durchsichtiger Kristall. »Dieses kleine Ding ist nur ein Modell. Es ist mein Entwurf zu einer Maschine, um durch die Zeit zu reisen.« Er zeigte zwei kleine weiße Hebel und einen Sattel. Zwei Jahre hatte er daran gearbeitet. »Sehen Sie das Ding gut an. Sehen Sie auch den Tisch an und überzeugen Sie sich, dass kein Betrug geschieht.« Alle Gäste beugten sich vor.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "abfolge",
+   "aufgabe": "Wie das Modell verschwand: Merke dir die Reihenfolge.",
+   "bewegungen": [
+    "Ein kleiner achteckiger Tisch vors Feuer",
+    "Das Modell auf den Tisch",
+    "Die kleine Lampe scheint voll auf das Modell",
+    "Die Gäste prüfen Tisch und Modell",
+    "Der Finger des Psychologen am Hebel",
+    "Ein Windhauch, die Lampe flackert",
+    "Eine Kerze auf dem Kaminsims erlischt",
+    "Ein Wirbel aus Messing und Elfenbein – der Tisch ist leer"
+   ],
+   "runden": [
+    3,
+    6,
+    8
+   ],
+   "anzeigeMs": 1600,
+   "tipps": [
+    "† Erst wird alles aufgestellt und geprüft, dann kommt der Hebel, zuletzt der Wirbel."
+   ],
+   "notiz": "Der Zeitreisende: »Wenn ich diesen Hebel hinüberdrücke, so gleitet die Maschine in die Zukunft fort, und dieser andere Hebel kehrt die Bewegung um. Dieser Sattel ist der Sitz eines Zeitreisenden.« Dann streckte er den Finger nach dem Hebel aus. »Nein«, sagte er plötzlich, »lassen Sie mir Ihre Hand.« Er nahm die Hand des Psychologen und ließ ihn den Zeigefinger ausstrecken. So schickte der Psychologe selbst das Modell der Zeitmaschine auf seine endlose Reise."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Entscheide wie der Zeitreisende.",
+   "frage": "Wer schickte das Modell auf seine Reise?",
+   "optionen": [
+    {
+     "text": "Der Psychologe",
+     "richtig": true
+    },
+    {
+     "text": "Der Zeitreisende"
+    },
+    {
+     "text": "Filby"
+    }
+   ],
+   "tipps": [
+    "† Der Zeitreisende führte nur den Finger eines anderen an den Hebel."
+   ]
+  }
+ ],
+ "aufloesung": "Alle schwiegen eine Minute lang. Dann sagte Filby, er lasse sich hängen. Der Psychologe blickte unter den Tisch. Der Zeitreisende lachte und stopfte sich in aller Ruhe seine Pfeife. »Meinen Sie im Ernst, dass diese Maschine in die Zeit gereist ist?«, fragte der Arzt. »Sicherlich. In die Zukunft oder in die Vergangenheit – wohin, weiß ich nicht sicher.« Und dann sagte er noch etwas: Hinten im Laboratorium stand eine große Maschine, fast fertig. Damit wollte er selbst eine Reise machen.",
+ "belohnung": {
+  "ep": 110,
+  "perlen": 11,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Richmond",
+  "text": "Ein Ort an der Themse am Rand von London. Hier wohnt der Zeitreisende im Buch, und hier steht später auch die Maschine. Sachinfo†."
+ },
+ "bildLoesung": "buecher/zeitmaschine/bilder/zm01_02b_der-leere-tisch.svg"
+}

@@ -1,0 +1,112 @@
+{
+ "id": "zm03_l01",
+ "kapitel": 3,
+ "kapitelTitel": "Die verschwundene Maschine",
+ "level": 1,
+ "titel": "Ein Garten ohne Hecken",
+ "buch": "Die Zeitmaschine (H. G. Wells)",
+ "bild": "buecher/zeitmaschine/bilder/zm03_01_abend-auf-dem-huegel.svg",
+ "szene": "Am Abend stieg der Zeitreisende auf einen Hügel, um weit über das Land zu sehen. Die kleinen Zifferblätter seiner Maschine zeigten das Jahr 802 701 nach Christus. Unterwegs sah er Trümmer: einen riesigen Haufen Granit, mit Aluminium verbunden. Er sah einen kleinen Bau, wie einen Brunnen unter einer Kuppel. Oben setzte er sich auf einen Sitz aus gelbem Metall, die Armlehnen waren Greifenköpfe. Unter ihm lag das Themsetal im Abendgold. Und er begann, sich alles zu erklären.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Was er sah – was er daraus schloss: Lege jeden Schluss zu seiner Beobachtung.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "Keine kleinen Häuser mehr, nur Paläste"
+    },
+    {
+     "id": "g2",
+     "label": "Alle tragen die gleichen Kleider und haben die gleichen weichen Gesichter"
+    },
+    {
+     "id": "g3",
+     "label": "Keine Hecken, kein Zeichen von Eigentum, kein Ackerbau"
+    },
+    {
+     "id": "g4",
+     "label": "Keine Mücken, kein Unkraut"
+    },
+    {
+     "id": "g5",
+     "label": "Keine Kranken zu sehen"
+    },
+    {
+     "id": "g6",
+     "label": "Kein Laden, keine Annonce, kein Handel"
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "»Kommunismus«"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Männer und Frauen sind kaum zu unterscheiden"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Die ganze Erde ist ein Garten"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Die Natur ist besiegt"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Die Krankheiten sind ausgetilgt"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Kein Kampf ums Dasein mehr"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Jeder Schluss nimmt ein Wort der Beobachtung auf: Kranke – Krankheiten, Unkraut – Natur, Hecken – Garten."
+   ],
+   "notiz": "»Es gab keine Hecken, keine Zeichen von Eigentumsrechten, kein Zeugnis der Landwirtschaft; die ganze Erde war ein Garten geworden.« Und: »Ich sah keine Zeichen des Kampfes, weder des sozialen noch wirtschaftlichen Kampfes. Der Laden, die Annonce, der Verkehr, all der Handel, der die Masse unsrer Welt ausmacht – all das war verschwunden.« Über die Zifferblätter: Er wollte auf unseren Planeten »im Jahre achthundertundzweitausend siebenhundertundeins nach Chr.« hinunterblicken, »denn das war das Datum, das die kleinen Zifferblätter meiner Maschine angaben«."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Entscheide wie der Zeitreisende.",
+   "frage": "Welches Jahr zeigten die Zifferblätter der Maschine?",
+   "optionen": [
+    {
+     "text": "802 701",
+     "richtig": true
+    },
+    {
+     "text": "8027"
+    },
+    {
+     "text": "80 270"
+    }
+   ],
+   "tipps": [
+    "† Achthundertundzweitausend siebenhundertundeins."
+   ]
+  }
+ ],
+ "aufloesung": "»Kommunismus«, sagte der Zeitreisende zu sich selbst. Die Welt war schön, ruhig und sicher. Die Luft war frei von Mücken, überall gab es Früchte und Blumen, und leuchtende Schmetterlinge flogen umher. Arbeiten sah er niemanden. Es war leicht, an diesem goldenen Abend an ein Paradies zu glauben. Aber später, so sagte er seinen Gästen, sah er ein, wie weit er danebengeschossen hatte.",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 12,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Greif",
+  "text": "Ein Fabeltier mit dem Kopf und den Flügeln eines Adlers und dem Körper eines Löwen. Sachinfo†."
+ },
+ "bildLoesung": "buecher/zeitmaschine/bilder/zm03_01b_der-kuppelbrunnen.svg"
+}

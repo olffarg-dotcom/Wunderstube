@@ -1,0 +1,16 @@
+{
+  "id": "zeitmaschine",
+  "titel": "Die Zeitmaschine",
+  "untertitel": "nach H. G. Wells",
+  "uebersetzung": "Felix Paul Greve",
+  "autor": "H. G. Wells",
+  "gratisKapitel": [1],
+  "levelQuelle": "buecher/zeitmaschine/levels",
+  "bilderOrdner": "buecher/zeitmaschine/bilder",
+  "weltkarte": false,
+  "raenge": [[0, "Gast in Richmond", "🕯"], [1000, "Zeitreisender", "⏳"], [2500, "Forscher der Zukunft", "🔭"], [4500, "Reisender bis ans Ende der Zeit", "♛"]],
+  "quelleText": "Deutsche Übersetzung von Felix Paul Greve, Ausgabe J. C. C. Bruns, Minden 1904 (Digitalisat der ULB Münster).",
+  "quellen": [
+    {"titel": "Die Zeitmaschine (Greve, Minden 1904), Digitalisat ULB Münster", "url": "https://nbn-resolving.org/urn:nbn:de:hbz:6:1-123919"}
+  ]
+}

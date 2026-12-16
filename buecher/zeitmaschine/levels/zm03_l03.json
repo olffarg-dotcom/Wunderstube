@@ -1,0 +1,142 @@
+{
+ "id": "zm03_l03",
+ "kapitel": 3,
+ "kapitelTitel": "Die verschwundene Maschine",
+ "level": 3,
+ "titel": "Die Maschine ist fort!",
+ "buch": "Die Zeitmaschine (H. G. Wells)",
+ "bild": "buecher/zeitmaschine/bilder/zm03_03_der-leere-rasen.svg",
+ "szene": "Hell stieg der Mond im Nordosten auf. Eine Eule huschte lautlos vorbei. Der Zeitreisende wollte hinuntergehen und einen Schlafplatz suchen. Da sah er im Mondlicht die weiße Sphinx, die Silberbirke, die Rhododendren und den kleinen Rasen. Er sah noch einmal hin. Nein, das war nicht der Rasen. Doch, er war es. Das bleiche Gesicht der Sphinx blickte darauf. Die Zeitmaschine war fort!",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Im Mondlicht: Lauf den Hang hinunter zum Rasen an der Sphinx. Dunkle Büsche, Trümmer und der Abhang versperren den Weg.",
+   "breite": 6,
+   "hoehe": 8,
+   "wegpunkte": [
+    {
+     "x": 1,
+     "y": 0,
+     "name": "Hügel"
+    },
+    {
+     "x": 4,
+     "y": 3,
+     "name": "Lichtung†"
+    },
+    {
+     "x": 3,
+     "y": 7,
+     "name": "Rasen an der Sphinx"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 0,
+     "y": 2,
+     "kurz": "B",
+     "name": "Dunkle Büsche"
+    },
+    {
+     "x": 1,
+     "y": 2,
+     "kurz": "B",
+     "name": "Dunkle Büsche"
+    },
+    {
+     "x": 2,
+     "y": 2,
+     "kurz": "B",
+     "name": "Dunkle Büsche"
+    },
+    {
+     "x": 3,
+     "y": 1,
+     "kurz": "T",
+     "name": "Trümmer"
+    },
+    {
+     "x": 5,
+     "y": 1,
+     "kurz": "T",
+     "name": "Trümmer"
+    },
+    {
+     "x": 2,
+     "y": 4,
+     "kurz": "A",
+     "name": "Abhang"
+    },
+    {
+     "x": 3,
+     "y": 4,
+     "kurz": "A",
+     "name": "Abhang"
+    },
+    {
+     "x": 4,
+     "y": 5,
+     "kurz": "A",
+     "name": "Abhang"
+    },
+    {
+     "x": 5,
+     "y": 5,
+     "kurz": "A",
+     "name": "Abhang"
+    },
+    {
+     "x": 1,
+     "y": 5,
+     "kurz": "B",
+     "name": "Dunkle Büsche"
+    },
+    {
+     "x": 2,
+     "y": 6,
+     "kurz": "T",
+     "name": "Trümmer"
+    }
+   ],
+   "zuglimitPuffer": 3,
+   "rasterHinweis": "† Hang frei gezeichnet",
+   "tipps": [
+    "† Erst rechts an den Büschen vorbei, dann links um den Abhang herum."
+   ],
+   "minZuege": 17,
+   "notiz": "»Und doch war ich über eins ruhig: wenn nicht eine andere Zeit ein genaues Duplikat hervorgebracht hatte, konnte die Maschine nicht in der Zeit verschoben sein. Die Anbringung der Hebel verhinderte, wenn sie abgenommen waren, jede Einmischung in der Hinsicht. Sie hatte sich nur im Raum bewegt und war verborgen.« Auf dem Weg hinunter stürzte er einmal und schlug sich das Gesicht auf. Er lief vom Hügel bis zum Rasen, vielleicht zwei Meilen, in zehn Minuten. Die kleinen Leute hatten keine Streichhölzer mehr."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Entscheide wie der Zeitreisende.",
+   "frage": "Konnte jemand mit der Maschine in eine andere Zeit gefahren sein?",
+   "optionen": [
+    {
+     "text": "Nein, die Hebel steckten in seiner Tasche",
+     "richtig": true
+    },
+    {
+     "text": "Ja, mit einem anderen Hebel"
+    },
+    {
+     "text": "Ja, aus Versehen"
+    }
+   ],
+   "tipps": [
+    "† Denk daran, was er nach der Ankunft mit den Hebeln gemacht hatte."
+   ]
+  }
+ ],
+ "aufloesung": "Auf dem Rasen war keine Spur von der Maschine. Der Zeitreisende lief umher, als könne sie in einem Winkel versteckt sein. Über ihm stand die Sphinx und schien über sein Entsetzen zu lächeln. Eins tröstete ihn: Ohne die Hebel konnte niemand mit der Maschine durch die Zeit fahren. Sie musste noch hier sein, irgendwo versteckt. Aber wo? Er rannte in die dunkle Halle und weckte die schlafenden kleinen Leute. »Wo ist meine Zeitmaschine?«, schrie er wie ein zorniges Kind. Sie hatten nur Angst. Die ganze Nacht suchte er verzweifelt, bis er erschöpft neben der Sphinx einschlief.",
+ "belohnung": {
+  "ep": 140,
+  "perlen": 14,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Meile",
+  "text": "Eine englische Meile misst etwa 1,6 Kilometer. Zwei Meilen in zehn Minuten wären über 19 Kilometer in der Stunde – ein schneller Lauf, besonders für einen Mann, der sagt: »Ich bin kein junger Mann mehr.« Sachinfo†."
+ },
+ "bildLoesung": "buecher/zeitmaschine/bilder/zm03_03b_streichholz-im-schlafsaal.svg"
+}

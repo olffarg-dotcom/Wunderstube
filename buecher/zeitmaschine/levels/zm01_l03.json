@@ -1,0 +1,186 @@
+{
+ "id": "zm01_l03",
+ "kapitel": 1,
+ "kapitelTitel": "Der Abend beim Zeitreisenden",
+ "level": 3,
+ "titel": "Wohin ist das Modell gereist?",
+ "buch": "Die Zeitmaschine (H. G. Wells)",
+ "bild": "buecher/zeitmaschine/bilder/zm01_03_das-laboratorium.svg",
+ "szene": "Die Gäste starrten auf den leeren Tisch. Wo war das Modell jetzt? »Es muss in die Vergangenheit gewandert sein, wenn es irgendwohin gewandert ist«, sagte der Psychologe. Aber da gab es ein Problem. Dann hätte man es doch schon früher auf dem Tisch sehen müssen. Der Zeitreisende lächelte nur. »Sie können das erklären«, sagte er zum Psychologen.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Wohin ist das Modell gereist? Ordne: Was spricht dagegen, und wie erklärt es der Zeitreisende?",
+   "tafeln": [
+    {
+     "id": "ein",
+     "name": "Einwand"
+    },
+    {
+     "id": "erk",
+     "name": "Erklärung"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Wäre es in die Zukunft gereist, stünde es noch hier, weil es diese Zeit hätte durchwandern müssen.",
+     "passt": [
+      {
+       "tafel": "ein",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Wäre es in die Vergangenheit gereist, hätten wir es letzten Donnerstag sehen müssen.",
+     "passt": [
+      {
+       "tafel": "ein",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "… und schon, als wir ins Zimmer kamen.",
+     "passt": [
+      {
+       "tafel": "ein",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Wir sehen auch die Speiche eines wirbelnden Rades nicht.",
+     "passt": [
+      {
+       "tafel": "erk",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "… und keine Kugel, die durch die Luft fliegt.",
+     "passt": [
+      {
+       "tafel": "erk",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Das Modell reist fünfzig- oder hundertmal so schnell durch die Zeit wie wir.",
+     "passt": [
+      {
+       "tafel": "erk",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Darum ist sein Eindruck auch nur ein Fünfzigstel oder Hundertstel so stark.",
+     "passt": [
+      {
+       "tafel": "erk",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Eine Wahrnehmung unter der Schwelle.",
+     "passt": [
+      {
+       "tafel": "erk",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 8,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Die Gäste fragen „Wo ist es dann?“ – der Zeitreisende vergleicht mit Dingen, die zu schnell sind, um sie zu sehen."
+   ],
+   "notiz": "Der Psychologe: »Wir können diese Maschine so wenig sehen, wie wir die Speiche eines wirbelnden Rades oder eine Kugel, die durch die Luft fliegt, sehen können. Wenn sie fünfzig- oder hundertmal so schnell durch die Zeit wandert wie wir, so wird der Eindruck, den sie macht, natürlich auch nur ein Fünfzigstel oder ein Hundertstel sein.« Im Laboratorium waren Teile der großen Maschine aus Nickel, Teile aus Elfenbein, und andere waren aus Felskristall geschliffen. Nur die gewundenen Kristallstangen lagen noch unfertig auf der Bank neben einigen Zeichnungen. Eine davon schien aus Quarz zu sein."
+  },
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Im Laboratorium: Finde die sechs Dinge.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "die große Maschine",
+     "x": 50,
+     "y": 55,
+     "r": 14
+    },
+    {
+     "id": "z2",
+     "name": "Teile aus Nickel",
+     "x": 36,
+     "y": 48,
+     "r": 5
+    },
+    {
+     "id": "z3",
+     "name": "Teile aus Elfenbein",
+     "x": 62,
+     "y": 50,
+     "r": 5
+    },
+    {
+     "id": "z4",
+     "name": "gewundene Kristallstangen",
+     "x": 22,
+     "y": 70,
+     "r": 6
+    },
+    {
+     "id": "z5",
+     "name": "Zeichnungen",
+     "x": 78,
+     "y": 72,
+     "r": 6
+    },
+    {
+     "id": "z6",
+     "name": "die hochgehaltene Lampe",
+     "x": 70,
+     "y": 20,
+     "r": 6
+    }
+   ],
+   "stoerer": [
+    {
+     "name": "Pfeife",
+     "x": 12,
+     "y": 40,
+     "r": 5
+    },
+    {
+     "name": "Weinglas",
+     "x": 88,
+     "y": 40,
+     "r": 5
+    }
+   ],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Hier ist nichts zu finden.",
+   "tipps": [
+    "† Sieh auf die Werkbank und auf die Hand mit der Lampe."
+   ]
+  }
+ ],
+ "aufloesung": "»Das ist ganz klar«, sagte der Psychologe und fuhr lachend mit der Hand durch die Luft, wo das Modell gestanden hatte. »Heut Abend klingt alles plausibel genug«, sagte der Arzt. »Aber warten Sie bis morgen.« Da nahm der Zeitreisende die Lampe und führte alle den langen Gang hinunter in sein Laboratorium. Dort stand eine größere Ausgabe des kleinen Modells. »Auf dieser Maschine will ich die Zeit erforschen. Es ist mir in meinem ganzen Leben nie mehr Ernst gewesen.« Keiner wusste recht, wie er es nehmen sollte. Filby blinzelte dem Erzähler feierlich zu.",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 12,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Bergkristall",
+  "text": "Ganz klarer, durchsichtiger Quarz. Im Buch heißt er »Felskristall«. Sachinfo†."
+ },
+ "bildLoesung": "buecher/zeitmaschine/bilder/zm01_03b_filby-blinzelt.svg"
+}

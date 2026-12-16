@@ -1,0 +1,45 @@
+# Spieldaten Zeitmaschine Kapitel 5 „Die Morlocken“ (Buchkapitel IX–X). † = ohne Buchgrundlage.
+from zm_mech import *
+T = {}
+T[1] = dict(schritte=[
+ leiste('Die zwei Tage des Zögerns: Lege die Reihenfolge.',
+  ['Eine unruhige Nacht – er schleicht in die Halle zu den Schlafenden', 'Er denkt an den abnehmenden Mond', 'Er wandert nach Südwesten',
+   'Er entdeckt den grünen Bau', 'Er verschiebt das Abenteuer auf morgen', 'Am Morgen bricht er zu einem Brunnen bei den Granit- und Aluminiumtrümmern auf'],
+  [], '† Nacht, Wanderung, Entdeckung – und erst am nächsten Morgen der Brunnen.'),
+ wahl('Wie sah der grüne Bau aus?', 'Er glänzte blassgrün, bläulich-grün wie eine Art Porzellan, und die Fassade sah orientalisch aus',
+  ['Er war aus rotem Ziegel', 'Er war aus Glas und Eisen'], '† Nicht umsonst heißt er später der grüne Porzellanpalast.')])
+T[2] = dict(schritte=[
+ kurs('Zweihundert Meter in die Tiefe: Klettere den Schacht hinunter und meide die Stangen, die sich biegen.', 5, 9,
+  [(2, 0, 'Brunnenrand'), (0, 4, 'Feste Stangen†'), (3, 8, 'Seitliche Öffnung†')],
+  [(1, 1, 'X', 'Stange biegt sich†'), (2, 2, 'X', 'Stange biegt sich†'), (3, 1, 'X', 'Stange biegt sich†'), (1, 3, 'X', 'Stange biegt sich†'),
+   (1, 5, 'X', 'Stange biegt sich†'), (3, 4, 'X', 'Stange biegt sich†'), (2, 6, 'X', 'Stange biegt sich†'), (4, 6, 'X', 'Stange biegt sich†'), (0, 7, 'X', 'Stange biegt sich†')],
+  3, '† Prüfe jede Stange, ehe du dein Gewicht darauf legst: erst nach links hinüber, dann wieder nach rechts.', '† Schacht frei gezeichnet'),
+ wahl('Was sah er, als er nach oben blickte?', 'Eine kleine blaue Scheibe mit einem Stern darin und Weenas Kopf als schwarzen Fleck',
+  ['Die Sonne', 'Gar nichts'], '† Von tief unten sieht der Himmel ganz klein aus.')])
+T[3] = dict(schritte=[
+ suchbild('Im Schein eines Streichholzes: Finde die sechs Dinge, bevor es abbrennt.', [
+  ('riesige Maschinen', 30, 40, 12), ('ihre schwarzen Schatten', 70, 35, 9), ('ein kleiner Tisch aus weißem Metall', 50, 70, 8),
+  ('leuchtende Augen in einem Tunnel', 85, 55, 5), ('ein fliehender Morlock', 15, 68, 6), ('die Öffnung des Gangs', 85, 75, 7)],
+  [('eine Lampe', 50, 15, 5), ('ein Fenster', 15, 20, 5)], '† Sieh auch an den Rand des Lichts, dort, wo es dunkel wird.'),
+ wahl('Was hatte der Zeitreisende alles nicht mitgenommen?', 'Keine Waffen, keine Medizin, keinen Tabak, keinen Fotoapparat und nicht genug Streichhölzer',
+  ['Keine Uhr', 'Keine Schuhe'], '† Er war ganz unvorbereitet in die Zukunft gereist.')])
+T[4] = dict(schritte=[
+ abfolge('Der Rückweg: Merke dir die Reihenfolge.',
+  ['Erstes Streichholz an, mit einem Stück Papier verlängert', 'Rückzug bis in den engen Tunnel', 'Das Licht wird ausgeblasen',
+   'Zweites Streichholz vor den geblendeten Gesichtern schwenken', 'Drittes Streichholz, fast abgebrannt an der Schachtöffnung',
+   'Viertes Streichholz – es geht sofort aus', 'Die Hand an den Klettergriffen, losreißen und hinaufklettern'],
+  [3, 5, 7], '† Vier Streichhölzer nacheinander – das letzte geht sofort aus.'),
+ wahl('Was hätte ein kleiner Morlock fast als Beute davongetragen?', 'Seinen Stiefel', ['Seine Jacke', 'Seine Streichholzschachtel'],
+  '† Ein kleines Geschöpf folgte ihm beim Hinaufklettern ein Stück weit.')])
+T[5] = dict(schritte=[
+ brett('Als die Nacht kam: Was dachte er früher, und was dachte er jetzt?', [('frueher', 'Was er früher dachte'), ('jetzt', 'Was er jetzt dachte')], [
+  ('Die Eloi sind die Herren, die Morlocken ihre Diener', 'frueher'), ('Die Eloi leben von der Arbeit der Morlocken', 'frueher'),
+  ('Die Eloi sind nur noch eine schöne Nichtigkeit', 'jetzt'), ('Die Morlocken dienen ihnen nur noch aus alter Gewohnheit', 'jetzt'),
+  ('Die alte Ordnung hat sich umgekehrt', 'jetzt'), ('Die Eloi lernen wieder die Furcht kennen', 'jetzt')],
+  '† Früher glaubte er an Herren und Diener. Jetzt sieht er, dass die Eloi Angst haben.', art=St),
+ leiste('Sein Plan: Lege die Schritte in die richtige Reihenfolge.',
+  ['Eine sichere Zuflucht finden', 'Waffen aus Metall oder Stein machen', 'Feuer machen, damit er eine Fackel hat',
+   'Die Bronzetüren unter der Sphinx mit einer Art Mauerbrecher aufbrechen', 'Mit der Maschine fliehen und Weena mitnehmen'],
+  [], '† Erst sicher sein, dann sich wappnen, dann die Maschine holen.'),
+ wahl('Was legte der Zeitreisende in Richmond plötzlich schweigend auf den Tisch?', 'Zwei welke Blumen, großen weißen Malven ähnlich',
+  ['Einen Stiefel', 'Ein Streichholz'], '† Weena hatte sie ihm in die Taschen gesteckt.')])

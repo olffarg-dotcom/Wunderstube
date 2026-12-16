@@ -1,0 +1,177 @@
+{
+ "id": "zm02_l04",
+ "kapitel": 2,
+ "kapitelTitel": "Ankunft im Jahr 802 701",
+ "level": 4,
+ "titel": "Die kleinen Leute",
+ "buch": "Die Zeitmaschine (H. G. Wells)",
+ "bild": "buecher/zeitmaschine/bilder/zm02_04_die-kleinen-leute.svg",
+ "szene": "Hoch oben in einer runden Öffnung des nächsten Hauses standen Gestalten in weichen Gewändern. Sie hatten den Zeitreisenden gesehen. Dann kamen Stimmen näher. Auf dem Pfad zum Rasen erschien ein kleines Geschöpf, vielleicht vier Fuß hoch. Es war sehr schön und anmutig, aber unbeschreiblich zerbrechlich. Furchtlos kam es auf ihn zu und lachte ihm in die Augen. Bald standen acht oder zehn dieser kleinen Leute um ihn herum. Sie betasteten ihn mit weichen Händen. Und dann griffen ihre kleinen, rosigen Hände nach der Zeitmaschine.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "blitzbild",
+   "aufgabe": "Das erste kleine Geschöpf ist kurz zu sehen. Präge dir ein, wie es aussieht.",
+   "merkText": "Präge dir das kleine Geschöpf ein.",
+   "kartenWort": "Merkmal",
+   "frageText": "Wohin gehört es?",
+   "steckbriefe": [
+    {
+     "titel": "Kleidung",
+     "faecher": [
+      "kleid"
+     ]
+    },
+    {
+     "titel": "Gesicht und Kopf",
+     "faecher": [
+      "kopf"
+     ]
+    }
+   ],
+   "faecher": [
+    {
+     "id": "kleid",
+     "name": "Kleidung"
+    },
+    {
+     "id": "kopf",
+     "name": "Gesicht und Kopf"
+    }
+   ],
+   "karten": [
+    {
+     "text": "purpurne Tunika",
+     "fach": "kleid"
+    },
+    {
+     "text": "Ledergürtel um die Hüften",
+     "fach": "kleid"
+    },
+    {
+     "text": "Sandalen oder Schuhe",
+     "fach": "kleid"
+    },
+    {
+     "text": "Beine bis zu den Knien nackt",
+     "fach": "kleid"
+    },
+    {
+     "text": "lockiges Haar, kein Bart",
+     "fach": "kopf"
+    },
+    {
+     "text": "merkwürdig kleine Ohren",
+     "fach": "kopf"
+    },
+    {
+     "text": "kleiner, roter Mund und spitzes Kinn",
+     "fach": "kopf"
+    },
+    {
+     "text": "große, milde Augen",
+     "fach": "kopf"
+    }
+   ],
+   "durchgaenge": [
+    4,
+    4
+   ],
+   "anzeigeMs": 9000,
+   "tipps": [
+    "† Was es trägt, gehört zur Kleidung – Haar, Ohren, Mund und Augen zum Kopf."
+   ],
+   "notiz": "»Zum Glück dachte ich da, ehe es zu spät war, an eine Gefahr, die ich bisher vergessen hatte, und indem ich über den Rahmen der Maschine griff, schraubte ich die kleinen Hebel los, die sie in Bewegung setzten, und steckte sie in die Tasche.« Das erste Geschöpf trug eine purpurne Tunika mit Ledergürtel, Sandalen oder Schuhe, die Beine waren bis zu den Knien nackt, der Kopf unbedeckt. Ihr Haar war lockig, im Gesicht hatten sie kein Haar, die Ohren waren merkwürdig klein, der Mund klein und rot, das Kinn spitz, die Augen groß und mild. Eine kleine Gestalt in Purpur und Weiß zeigte auf die Sonne und ahmte den Schall des Donners nach."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Entscheide wie der Zeitreisende.",
+   "frage": "Was tat der Zeitreisende, als die kleinen Hände nach der Maschine tasteten?",
+   "optionen": [
+    {
+     "text": "Er schraubte die kleinen Hebel ab und steckte sie in die Tasche",
+     "richtig": true
+    },
+    {
+     "text": "Er setzte sich in den Sattel"
+    },
+    {
+     "text": "Er schob die Maschine ins Gebüsch"
+    }
+   ],
+   "tipps": [
+    "† Ohne Hebel kann niemand mit der Maschine fahren."
+   ]
+  },
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Die erste Verständigung: Lege die Reihenfolge.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "Schluss"
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Er zeigt auf die Maschine und auf sich."
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Er zeigt auf die Sonne."
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Ein Geschöpf ahmt den Donner nach."
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Man hängt ihm eine Blumenkette um."
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Man führt ihn an der Sphinx vorbei in eine große Halle."
+    }
+   ],
+   "minZuege": 5,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Erst die Zeichen, dann die Blumen, zuletzt die Halle."
+   ]
+  }
+ ],
+ "aufloesung": "Die kleinen Leute hatten gefragt, ob er im Gewitter von der Sonne gekommen sei. So würde ein fünfjähriges Kind fragen! Eine Flut von Enttäuschung ging durch den Zeitreisenden. Er hatte Menschen erwartet, die uns an Wissen und Kunst weit voraus waren. In der großen Halle aßen einige hundert kleine Leute Früchte von niedrigen Steintischen. Fleisch gab es nicht. Der Zeitreisende aß mit, denn er war hungrig. Dann versuchte er, ihre Sprache zu lernen. Bald kannte er zwanzig Hauptwörter und das Wort für »essen«. Aber die kleinen Leute wurden schnell müde. »Ich bin nie indolenteren Leuten begegnet.«",
+ "belohnung": {
+  "ep": 200,
+  "perlen": 20,
+  "hinweis": "† Platzhalter",
+  "titel": "Reisender aus der Vergangenheit"
+ },
+ "logbuch": {
+  "titel": "Indolent",
+  "text": "Ein altes Fremdwort für träge oder gleichgültig, ohne Lust, sich anzustrengen. Sachinfo†."
+ },
+ "bildLoesung": "buecher/zeitmaschine/bilder/zm02_04b_die-halle.svg"
+}
