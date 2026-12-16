@@ -341,7 +341,7 @@
     const p = t => $('p', { text: t });
     const liste = punkte => $('ul', { class: 'anleitung' }, punkte.map(t => $('li', { text: t })));
     const buecher = window.Buecher ? Buecher.alle() : [];
-    Spiel.zeige($('div', { class: 'schirm uebersicht ueber' },
+    const schirm = $('div', { class: 'schirm uebersicht ueber' },
       kopf(zurueck || start, 'Über das Spiel'),
       $('h2', { text: 'So funktioniert das Spiel' }),
       p('Du spielst eine Geschichte Kapitel für Kapitel durch. Jedes Level beginnt mit einer Szene aus dem Buch, danach löst du eine kleine Aufgabe. Alles, was du dafür brauchst, steht in der Szene; mit 📜 kannst du sie jederzeit nachlesen.'),
@@ -362,7 +362,7 @@
         'Nicht von KI: die Originaltexte im Original-Hörbuch und die Fabeln. Sie stammen von den Autoren; die KI liest sie nur vor.'
       ]),
       $('h2', { text: 'Geschichten und Quellen' }),
-      p('Alle Geschichten sind gemeinfrei. Die Buchtexte haben wir von Projekt Gutenberg-DE – vielen Dank dafür! Dort kannst du die Bücher auch selbst lesen:'),
+      p('Alle Geschichten sind gemeinfrei. Die Buchtexte haben wir von Projekt Gutenberg-DE. Dort kannst du die Bücher auch selbst lesen:'),
       buecher.map(b => $('div', { class: 'quelle-buch' },
         $('h3', { text: `${b.titel} – ${b.autor}` }),
         b.quelleText ? p(b.quelleText + (b.ausgabe && /ersetzt/.test(b.ausgabe) ? ' Im Original-Hörbuch ist nur das N-Wort ersetzt.' : '')) : null,
@@ -370,13 +370,42 @@
       $('h3', { text: 'Fabelbuch der Wunderstube' }),
       p('Im Originalwortlaut, gesprochen von einer KI-Stimme. Texte von Project Gutenberg und Wikisource:'),
       $('ul', { class: 'anleitung' }, FABEL_QUELLEN.map(([t, u]) => $('li', {}, link(t, u)))),
+      $('h3', { text: 'Weltkarte' }),
+      $('p', {}, 'Die Länderumrisse stammen von ', link('Natural Earth', 'https://www.naturalearthdata.com/'), ' (gemeinfrei).'),
+      $('h2', { text: 'Danke' }),
+      p('Dieses Spiel gäbe es nicht ohne die Menschen, die alte Bücher abschreiben, prüfen und frei ins Netz stellen. Herzlichen Dank an:'),
+      $('ul', { class: 'anleitung' },
+        $('li', {}, link('Projekt Gutenberg-DE', 'https://projekt-gutenberg.org/'), ' – die Bücher der Geschichten'),
+        $('li', {}, link('Project Gutenberg', 'https://www.gutenberg.org/'), ' – Fabeln von Lessing und Gellert, Max und Moritz'),
+        $('li', {}, link('Wikisource', 'https://de.wikisource.org/'), ' – Märchen der Brüder Grimm und Fabeln von Wilhelm Hey'),
+        $('li', {}, link('Natural Earth', 'https://www.naturalearthdata.com/'), ' – Kartendaten der Weltkarte')),
       $('h2', { text: 'Hinweis zu den Geschichten' }),
       HINWEIS.map(p), p(ALTER),
       $('h2', { text: 'Datenschutz' }),
       p('Der Spielstand bleibt auf diesem Gerät. Nur wenn du die Google-Synchronisation einschaltest, wird er zusätzlich in einem versteckten App-Ordner deines Google Drive gespeichert, auf den nur dieses Spiel zugreift. Es gibt keine Werbung und keine Auswertung deines Spielverhaltens.'),
       link('Datenschutzerklärung', 'datenschutz.html'),
       versionZeile()
-    ));
+    );
+    vorleseKnoepfe(schirm);
+    Spiel.zeige(schirm);
+  }
+  // Neben jede Überschrift ein 🔊: liest mit der Gerätestimme, was bis zur nächsten Überschrift darunter steht.
+  function vorleseKnoepfe(schirm) {
+    let aktiv = null;
+    const zuruecksetzen = () => { if (aktiv) { aktiv.textContent = '🔊'; aktiv.setAttribute('aria-label', aktiv.dataset.label); aktiv = null; } };
+    schirm.querySelectorAll('h2').forEach(h => {
+      const teile = [];
+      for (let n = h.nextElementSibling; n && n.tagName !== 'H2'; n = n.nextElementSibling) teile.push(n);
+      const titel = h.textContent, label = `Abschnitt „${titel}“ vorlesen`;
+      const k = $('button', { class: 'abschnitt-vorlesen', 'aria-label': label, 'data-label': label, text: '🔊', onclick: () => {
+        if (aktiv === k) { Spiel.vorlesen.stopp(); zuruecksetzen(); return; }
+        zuruecksetzen();
+        const text = [titel + '.', ...teile.map(t => t.innerText || t.textContent)].join(' \n');
+        if (!Spiel.vorlesen.sprechen(text, null, () => { if (aktiv === k) zuruecksetzen(); })) { Spiel.meldung('Sprachausgabe auf diesem Gerät nicht verfügbar'); return; }
+        aktiv = k; k.textContent = '⏹'; k.setAttribute('aria-label', 'Vorlesen stoppen');
+      } });
+      h.append(' ', k);
+    });
   }
   // Versteckter Testmodus: 7× schnell auf die Versionszeile tippen schaltet ihn ein bzw. aus (Gerät, kein Spielstand).
   function versionZeile() {
