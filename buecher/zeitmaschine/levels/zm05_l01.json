@@ -1,0 +1,112 @@
+{
+ "id": "zm05_l01",
+ "kapitel": 5,
+ "kapitelTitel": "Die Morlocken",
+ "level": 1,
+ "titel": "Der grüne Palast in der Ferne",
+ "buch": "Die Zeitmaschine (H. G. Wells)",
+ "bild": "buecher/zeitmaschine/bilder/zm05_01_der-gruene-palast.svg",
+ "szene": "Der Zeitreisende wusste: Nur in der Unterwelt würde er seine Maschine wiederfinden. Aber zwei Tage lang drückte er sich davor. Die bleichen Wesen waren ihm unheimlich. Sie hatten die Farbe von Würmern, wie man sie in Museen in Spiritus sieht. Er wanderte weit ins Land hinein. Da sah er in der Ferne einen gewaltigen grünen Bau, größer als alle Paläste, die er kannte. Er wollte ihn erforschen. Doch am nächsten Morgen gab er sich einen Ruck.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Die zwei Tage des Zögerns: Lege die Reihenfolge.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "Schluss"
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Eine unruhige Nacht – er schleicht in die Halle zu den Schlafenden"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Er denkt an den abnehmenden Mond"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Er wandert nach Südwesten"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Er entdeckt den grünen Bau"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Er verschiebt das Abenteuer auf morgen"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Am Morgen bricht er zu einem Brunnen bei den Granit- und Aluminiumtrümmern auf"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Nacht, Wanderung, Entdeckung – und erst am nächsten Morgen der Brunnen."
+   ],
+   "notiz": "Der grüne Bau lag südwestlich, auf dem Land, das heute Combe Wood heißt, in der Richtung auf Banstead. »Er war größer als der größte der Paläste und Trümmerhaufen, die ich kannte, und die Fassade sah orientalisch aus: die Oberfläche hatte den Glanz wie auch die blassgrüne Färbung – eine Art bläulichen Grüns – einer gewissen Art Porzellan.« Am Morgen sah er ein, dass seine Neugier auf den grünen Palast nur ein Vorwand war, um den Abstieg noch einen Tag zu umgehen."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Entscheide wie der Zeitreisende.",
+   "frage": "Wie sah der grüne Bau aus?",
+   "optionen": [
+    {
+     "text": "Er glänzte blassgrün, bläulich-grün wie eine Art Porzellan, und die Fassade sah orientalisch aus",
+     "richtig": true
+    },
+    {
+     "text": "Er war aus rotem Ziegel"
+    },
+    {
+     "text": "Er war aus Glas und Eisen"
+    }
+   ],
+   "tipps": [
+    "† Nicht umsonst heißt er später der grüne Porzellanpalast."
+   ]
+  }
+ ],
+ "aufloesung": "Die kleine Weena lief mit. Sie tanzte neben ihm bis zum Brunnen. Doch als er sich über den Rand beugte, wurde sie seltsam fassungslos. »Adieu, kleine Weena«, sagte er und küsste sie. Dann tastete er nach den Kletterhaken. Weena schrie jämmerlich auf und zog mit ihren kleinen Händen an ihm. Er machte sich los und stieg in den Schacht. Ihr verzweifeltes Gesicht sah ihm über den Rand nach. Er lächelte ihr zu, um sie zu beruhigen.",
+ "belohnung": {
+  "ep": 140,
+  "perlen": 14,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Combe Wood und Banstead",
+  "text": "Orte südwestlich und südlich von London, die es wirklich gibt. Wells kannte die Gegend gut. Der Zeitreisende wandert also durch die Landschaft um London, nur 800 000 Jahre später. Sachinfo†."
+ },
+ "bildLoesung": "buecher/zeitmaschine/bilder/zm05_01b_adieu-weena.svg"
+}

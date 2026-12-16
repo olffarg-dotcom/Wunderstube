@@ -15,6 +15,8 @@ BUECHER = {
     'schatzinsel': (['hoertexte-teil-*.md', 'hoertexte-schatzinsel-teil-*.md'], 'schatzinsel'),
     # Silbersee: Entwurf entwuerfe/silbersee/hoertexte-silbersee-kapitel-NN.md (von silbersee.py), freigegeben knowledge/claude/hoertexte-silbersee-kapitel-NN.md
     'silbersee': (['hoertexte-silbersee-kapitel-*.md'], 'silbersee'),
+    # Zeitmaschine: Entwurf entwuerfe/zeitmaschine/hoertexte-zeitmaschine-kapitel-N.md (von zeitmaschine.py), freigegeben knowledge/claude/…
+    'zeitmaschine': (['hoertexte-zeitmaschine-kapitel-*.md'], 'zeitmaschine'),
 }
 
 def teile_von(roh):

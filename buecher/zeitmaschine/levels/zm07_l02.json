@@ -1,0 +1,132 @@
+{
+ "id": "zm07_l02",
+ "kapitel": 7,
+ "kapitelTitel": "Bis ans Ende der Welt",
+ "level": 2,
+ "titel": "Die Zifferblätter",
+ "buch": "Die Zeitmaschine (H. G. Wells)",
+ "bild": "buecher/zeitmaschine/bilder/zm07_02_die-zifferblaetter.svg",
+ "szene": "Der Zeitreisende saß schief im Sattel und klammerte sich an die schwankende Maschine. Als er endlich auf die Zifferblätter sah, erschrak er. Er hatte die Hebel nicht umgekehrt. Die Maschine fuhr weiter in die Zukunft, schneller als je zuvor. Tag und Nacht wurden wieder langsamer. Die Sonne wurde breiter und röter und ging nicht mehr unter. Der Mond war verschwunden. Endlich hielt er an. Er stand an einem öden Strand.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Die vier Zifferblätter: Was zählt jedes?",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "Erstes Zifferblatt"
+    },
+    {
+     "id": "g2",
+     "label": "Zweites Zifferblatt"
+    },
+    {
+     "id": "g3",
+     "label": "Drittes Zifferblatt"
+    },
+    {
+     "id": "g4",
+     "label": "Viertes Zifferblatt"
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Tage"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Tausend Tage"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Millionen Tage"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Tausend Millionen Tage"
+    }
+   ],
+   "minZuege": 4,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Jedes Zifferblatt zählt tausendmal so viel wie das vorige."
+   ],
+   "notiz": "»Ein Zifferblatt verzeichnet Tage, ein zweites tausend Tage, ein drittes Millionen Tage und ein letztes tausend Millionen Tage.« Er sah, dass die Tausenderhand so schnell herumschwang wie der Sekundenzeiger einer Taschenuhr – und zwar in die Zukunft. Zuletzt »blieb die Sonne, rot und sehr groß, bewegungslos am Horizonte stehen«. »Die Erde ruhte nun mit der einen Seite zur Sonne, so wie in unserer Zeit der Mond zur Erde steht.«"
+  },
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Was am Himmel geschah: Lege die Reihenfolge.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "Schluss"
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Tag und Nacht folgen wieder langsamer aufeinander"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Der Mond verschwindet"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Die Sonne geht nicht mehr unter, sie steigt und sinkt nur noch im Westen"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Sie wird immer breiter und röter"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Sie bleibt riesig und reglos am Horizont stehen"
+    }
+   ],
+   "minZuege": 5,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Die Tage werden länger und länger, bis die Sonne stillsteht."
+   ]
+  }
+ ],
+ "aufloesung": "Die Erde drehte sich nicht mehr. Sie wandte der Sonne immer dieselbe Seite zu, so wie heute der Mond der Erde. Der Himmel war im Nordosten tintenschwarz, voller blasser Sterne. Über dem Kopf war er dunkelrot, und im Südosten lag glühend und reglos die riesige Sonne. Die Felsen waren rötlich. Auf ihnen wuchs leuchtend grünes Moos. Das Meer lag still, ohne eine einzige Welle. Die Luft war dünn wie auf einem hohen Berg.",
+ "belohnung": {
+  "ep": 210,
+  "perlen": 21,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Die Sonne in ferner Zukunft",
+  "text": "Wells dachte, die Erde würde irgendwann stehen bleiben und die Sonne rot und kühl werden. Heute nimmt man an, dass die Sonne in etwa fünf Milliarden Jahren zu einem riesigen Roten Riesen anschwillt. Sachinfo†."
+ },
+ "bildLoesung": "buecher/zeitmaschine/bilder/zm07_02b_die-rote-sonne.svg"
+}

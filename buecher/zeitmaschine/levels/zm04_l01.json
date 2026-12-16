@@ -1,0 +1,142 @@
+{
+ "id": "zm04_l01",
+ "kapitel": 4,
+ "kapitelTitel": "Weena und die Brunnen",
+ "level": 1,
+ "titel": "Die Brunnen ohne Wasser",
+ "buch": "Die Zeitmaschine (H. G. Wells)",
+ "bild": "buecher/zeitmaschine/bilder/zm04_01_der-brunnen.svg",
+ "szene": "Von jedem Hügel aus sah der Zeitreisende dasselbe: glänzende Paläste, blühende Bäume, silbernes Wasser. Aber ihm fielen auch runde Brunnen auf, mit Bronze eingefasst und von kleinen Kuppeln überdacht. Manche schienen sehr tief zu sein. Er setzte sich an den Rand eines Brunnens und blickte hinunter. Dann machte er ein paar Versuche.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Die Brunnen ohne Wasser: Was sah er, was hörte und spürte er, und was vermutete er?",
+   "tafeln": [
+    {
+     "id": "sah",
+     "name": "Was er sah"
+    },
+    {
+     "id": "hoerte",
+     "name": "Was er hörte und spürte"
+    },
+    {
+     "id": "vermutete",
+     "name": "Was er vermutete"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Kein Wasser zu sehen",
+     "passt": [
+      {
+       "tafel": "sah",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Ein brennendes Streichholz weckt keinen Widerschein",
+     "passt": [
+      {
+       "tafel": "sah",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Ein Stück Papier flattert nicht hinunter, es ist sofort fort",
+     "passt": [
+      {
+       "tafel": "sah",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Über hohen Türmen flimmert die Luft wie über einem heißen Strand",
+     "passt": [
+      {
+       "tafel": "sah",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Bumm – Bumm – Bumm, wie eine große Maschine",
+     "passt": [
+      {
+       "tafel": "hoerte",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Die Flamme zeigt: ein Luftstrom zieht in den Schacht hinunter",
+     "passt": [
+      {
+       "tafel": "hoerte",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Ein großes System von Lüftungsschächten unter der Erde",
+     "passt": [
+      {
+       "tafel": "vermutete",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Etwas für die Sauberkeit, wie eine Kanalisation",
+     "passt": [
+      {
+       "tafel": "vermutete",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 8,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Vermutungen sind Erklärungen, keine Beobachtungen. Das Pochen hört man, den Luftzug spürt man."
+   ],
+   "notiz": "»Wenn ich am Rande dieser Brunnen saß und in das Dunkel hinunterblickte, konnte ich kein Wasser sehen; auch konnte ich mit einem brennenden Streichholz keinen Widerschein wecken. Aber in allen hörte ich einen bestimmten Schall: ein Bumm – Bumm – Bumm, wie das Stoßen einer großen Maschine, und durch das Flackern meiner Zündhölzer entdeckte ich, dass ein stetiger Luftstrom in den Schacht hinunterstieg.« Er warf ein Stück Papier hinein, und statt langsam hinunterzuflattern, wurde es ihm sofort aus den Augen gezogen. Über die Toten: Er sah weder Krematorien noch Gräber, und es gab unter diesen Leuten keine Alten und keine Kranken."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Entscheide wie der Zeitreisende.",
+   "frage": "Und was war mit den Toten, den Alten und den Kranken?",
+   "optionen": [
+    {
+     "text": "Er sah keine Gräber, und es gab keine Alten und keine Kranken",
+     "richtig": true
+    },
+    {
+     "text": "Es gab große Friedhöfe"
+    },
+    {
+     "text": "Die Alten wohnten in den Türmen"
+    }
+   ],
+   "tipps": [
+    "† Auch das war ein Rätsel, das er nicht lösen konnte."
+   ]
+  }
+ ],
+ "aufloesung": "Eine Kanalisation – »der Schluss lag auf der Hand, aber er war absolut verkehrt«, sagte der Zeitreisende später. Noch mehr Rätsel kamen dazu. Die kleinen Leute trugen schöne Gewebe und Sandalen aus kunstvoller Metallarbeit. Aber es gab keine Werkstätten, keine Läden, keine Maschinen. Die kleinen Leute spielten, badeten, aßen Früchte und schliefen. Wer machte all diese Dinge? Ihm fehlte ein Schlüssel. Die Welt war wie eine Inschrift, in der klare Sätze neben ganz unbekannten Buchstaben standen.",
+ "belohnung": {
+  "ep": 130,
+  "perlen": 13,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Ventilation",
+  "text": "Ein Fremdwort für Lüftung. Wo Menschen unter der Erde arbeiten, etwa in Bergwerken, muss frische Luft hinuntergepumpt werden. Sachinfo†."
+ },
+ "bildLoesung": "buecher/zeitmaschine/bilder/zm04_01b_flimmernde-tuerme.svg"
+}

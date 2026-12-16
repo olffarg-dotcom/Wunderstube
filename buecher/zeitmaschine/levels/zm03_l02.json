@@ -1,0 +1,112 @@
+{
+ "id": "zm03_l02",
+ "kapitel": 3,
+ "kapitelTitel": "Die verschwundene Maschine",
+ "level": 2,
+ "titel": "Der Sonnenuntergang der Menschheit",
+ "buch": "Die Zeitmaschine (H. G. Wells)",
+ "bild": "buecher/zeitmaschine/bilder/zm03_02_sonnenuntergang.svg",
+ "szene": "Der rote Sonnenuntergang brachte den Zeitreisenden auf einen Gedanken. Er war zur Menschheit in ihrem Untergang gekommen. Die Menschen hatten die Natur besiegt. Es gab keine Gefahr mehr, keine Krankheit und keine Not. Aber was wird aus einem Menschen, der nichts mehr fürchten muss? Wozu braucht er dann noch Kraft und Klugheit?",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Die Erklärung des Zeitreisenden: Lege die Gedanken in die richtige Reihenfolge.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "Schluss"
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Kraft ist das Ergebnis der Not."
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Die Menschheit war stark, tatkräftig und klug."
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Sie besiegte die Natur und machte das Leben sicher."
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "In der Sicherheit wird Tatkraft zur Schwäche."
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Die Energie wendet sich zur Kunst."
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Dann kommen Mattheit und Verfall."
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Von der Not über die Sicherheit bis zum Verfall – wie ein Sonnenuntergang."
+   ],
+   "notiz": "»Die Kraft ist das Ergebnis der Not; die Sicherheit setzt die Prämie auf Schwäche.« »Denn nach der Schlacht kommt die Ruhe. Die Menschheit war stark, energisch und intelligent gewesen und hatte all ihre überreichliche Lebenskraft dazu benutzt, die Bedingungen, unter denen sie lebte, zu ändern.« Die Energie in Sicherheit, meinte er, wendet sich zur Kunst, und dann kommen Mattheit und Verfall. »Dass sie sich mit Blumen schmückten, im Sonnenschein tanzten und sangen – soviel war vom artistischen Geist geblieben, mehr nicht.« Später merkte er, dass er nur eine Halbwahrheit gefunden hatte."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Entscheide wie der Zeitreisende.",
+   "frage": "Was hatten die kleinen Leute von der Kunst noch übrig?",
+   "optionen": [
+    {
+     "text": "Sie schmückten sich mit Blumen, tanzten und sangen im Sonnenschein",
+     "richtig": true
+    },
+    {
+     "text": "Sie bauten neue Paläste"
+    },
+    {
+     "text": "Sie schrieben Bücher"
+    }
+   ],
+   "tipps": [
+    "† Die Paläste waren alt und verfallen, Bücher sah er nicht."
+   ]
+  }
+ ],
+ "aufloesung": "»Wir werden auf dem Schleifstein des Schmerzes und der Not scharf gehalten«, dachte der Zeitreisende. Hier war dieser Schleifstein endlich gebrochen. Und die Ruinen? Vielleicht war die Zahl der Menschen kleiner geworden. Das erklärte alles. Zufrieden stand er im wachsenden Dunkel. Seine Erklärung war einfach und klang vernünftig. »Wie es die meisten falschen Theorien sind!«, sagte er später.",
+ "belohnung": {
+  "ep": 130,
+  "perlen": 13,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Schleifstein",
+  "text": "Ein harter, runder Stein, an dem man Messer und Werkzeuge scharf macht. Der Zeitreisende meint: Not und Mühe halten den Menschen scharf wie ein Messer. Sachinfo†."
+ },
+ "bildLoesung": "buecher/zeitmaschine/bilder/zm03_02b_tanz-im-sonnenschein.svg"
+}

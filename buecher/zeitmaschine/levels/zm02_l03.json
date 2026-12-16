@@ -1,0 +1,113 @@
+{
+ "id": "zm02_l03",
+ "kapitel": 2,
+ "kapitelTitel": "Ankunft im Jahr 802 701",
+ "level": 3,
+ "titel": "Die weiße Sphinx",
+ "buch": "Die Zeitmaschine (H. G. Wells)",
+ "bild": "buecher/zeitmaschine/bilder/zm02_03_die-weisse-sphinx.svg",
+ "szene": "Anhalten war gefährlich. Solange die Maschine durch die Zeit raste, schlüpfte sie wie ein Dunst durch alles hindurch. Hielt sie aber an, musste sie sich in alles hineinquetschen, was im Weg lag – Molekül für Molekül. Das konnte eine gewaltige Explosion geben. Trotzdem riss der Zeitreisende den Hebel herüber. Die Maschine überschlug sich, und er flog kopfüber durch die Luft. Als er wieder zu sich kam, saß er auf einem kleinen Rasen. Hagel prasselte herab. Und aus dem Nebel ragte eine riesige weiße Gestalt.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Im Hagel: Finde die sechs Dinge.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "die weiße Sphinx",
+     "x": 50,
+     "y": 30,
+     "r": 14
+    },
+    {
+     "id": "z2",
+     "name": "die Silberbirke",
+     "x": 78,
+     "y": 32,
+     "r": 7
+    },
+    {
+     "id": "z3",
+     "name": "der Bronzesockel mit Grünspan",
+     "x": 50,
+     "y": 52,
+     "r": 9
+    },
+    {
+     "id": "z4",
+     "name": "Rhododendronbüsche mit violetten Blüten",
+     "x": 20,
+     "y": 58,
+     "r": 7
+    },
+    {
+     "id": "z5",
+     "name": "die umgestürzte Zeitmaschine",
+     "x": 45,
+     "y": 78,
+     "r": 9
+    },
+    {
+     "id": "z6",
+     "name": "die Hagelwolke",
+     "x": 30,
+     "y": 10,
+     "r": 8
+    }
+   ],
+   "stoerer": [
+    {
+     "name": "ein Weg",
+     "x": 80,
+     "y": 85,
+     "r": 5
+    },
+    {
+     "name": "eine Laterne",
+     "x": 12,
+     "y": 30,
+     "r": 5
+    }
+   ],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Hier ist nichts zu finden.",
+   "tipps": [
+    "† Die Sphinx ist riesig – such auch, worauf sie steht und was davor liegt."
+   ],
+   "notiz": "»Sie war aus weißem Marmor, an Gestalt etwa wie eine geflügelte Sphinx, aber die Flügel trug sie nicht vertikal an den Seiten, sondern ausgebreitet, so dass sie zu schweben schien. Das Piedestal, schien mir, war aus Bronze, und es war dick mit Grünspan bedeckt.« Eine Silberbirke reichte ihr bis an die Schulter. Über die Gefahr beim Anhalten: »Aber wenn ich anhielt, so musste ich mich Molekül für Molekül in alles hineinquetschen, was mir etwa im Wege lag.«"
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Entscheide wie der Zeitreisende.",
+   "frage": "Warum war das Anhalten so gefährlich?",
+   "optionen": [
+    {
+     "text": "Die Maschine konnte sich in etwas hineinquetschen, das im Weg lag",
+     "richtig": true
+    },
+    {
+     "text": "Die Hebel konnten abbrechen"
+    },
+    {
+     "text": "Der Zeitreisende konnte einschlafen"
+    }
+   ],
+   "tipps": [
+    "† Was geschieht, wenn an derselben Stelle schon etwas steht?"
+   ]
+  }
+ ],
+ "aufloesung": "Die Sphinx schien den Zeitreisenden mit blinden Augen zu beobachten. Auf ihren Lippen lag der Schatten eines Lächelns. Was war aus den Menschen geworden? Vielleicht waren sie grausam und übermächtig. Panische Angst packte ihn. Da brach die Sonne durch den Hagel. Ringsum standen gewaltige Gebäude, nass und glänzend. »Ich fühlte mich nackt in einer fremden Welt.« Wild rang er mit der Maschine, bis sie sich aufrichtete. Dabei schlug sie ihm hart gegen das Kinn. Mit einer Hand auf dem Sattel und einer auf dem Hebel stand er da, bereit zur Flucht.",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 12,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Sphinx",
+  "text": "Ein Fabelwesen mit Löwenkörper und Menschenkopf. Die bekannteste Sphinx liegt in Ägypten bei den Pyramiden von Gizeh. Die Sphinx im Buch hat dazu noch Flügel. Sachinfo†."
+ },
+ "bildLoesung": "buecher/zeitmaschine/bilder/zm02_03b_sonne-nach-dem-hagel.svg"
+}

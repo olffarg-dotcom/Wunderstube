@@ -1,0 +1,189 @@
+{
+ "id": "zm06_l05",
+ "kapitel": 6,
+ "kapitelTitel": "Der grüne Porzellanpalast",
+ "level": 5,
+ "titel": "Im Dunkel",
+ "buch": "Die Zeitmaschine (H. G. Wells)",
+ "bild": "buecher/zeitmaschine/bilder/zm06_05_im-dunkel.svg",
+ "szene": "Kleine Hände zerrten am Rock des Zeitreisenden. Weena zitterte und wurde ganz still. Er setzte sie ab und strich ein Streichholz an. Die weißen Rücken der Morlocken flohen zwischen die Bäume. Weena lag reglos an seinen Füßen. Er zündete ein Stück Kampfer an, hob sie auf – und merkte: Er hatte die Richtung verloren. Also baute er ein Feuer und setzte sich daneben. Der Rauch machte ihn schwer. Er nickte ein. Als er aufwachte, war alles dunkel. Das Feuer war aus. Die Streichholzschachtel war fort. Und die Morlocken waren über ihm.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "abfolge",
+   "aufgabe": "Die Nacht im Wald: Merke dir die Reihenfolge.",
+   "bewegungen": [
+    "Streichholz – die Morlocken fliehen",
+    "Kampfer anzünden, Weena aufheben",
+    "Die Richtung ist verloren",
+    "Ein Feuer aus grünem Holz und trockenen Zweigen",
+    "Im Rauch einnicken",
+    "Das Feuer ist aus, die Schachtel gestohlen",
+    "Er wehrt sich mit der Eisenstange und kommt frei"
+   ],
+   "runden": [
+    3,
+    5,
+    7
+   ],
+   "anzeigeMs": 1600,
+   "tipps": [
+    "† Erst Licht und Flucht, dann das zweite Feuer, dann der Schlaf – und das böse Erwachen."
+   ],
+   "notiz": "»Ich hatte geschlafen und mein Feuer war ausgegangen.« Als er hinter seinem Baum hervortrat, sah er durch die schwarzen Stämme die Flammen des brennenden Waldes. »Es war mein erstes Feuer, das mir nachkam. Da schaute ich nach Weena aus, aber sie war fort.« Auf dem Weg zur Lichtung krochen die Flammen einmal rechts von ihm so schnell vorwärts, dass er nach links abbiegen musste. Am Morgen: »Jetzt, hier in diesem alten, vertrauten Zimmer, ist es mehr wie der Schmerz eines Traums als wie ein wirklicher Verlust.« In seiner Hosentasche waren noch ein paar lose Streichhölzer. Die Schachtel musste aufgegangen sein, ehe sie verloren ging."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Entscheide wie der Zeitreisende.",
+   "frage": "Warum flohen die Morlocken plötzlich alle in eine Richtung?",
+   "optionen": [
+    {
+     "text": "Hinter ihm brannte der Wald – sein erstes Feuer war ihm gefolgt",
+     "richtig": true
+    },
+    {
+     "text": "Der Morgen kam"
+    },
+    {
+     "text": "Weena rief sie zurück"
+    }
+   ],
+   "tipps": [
+    "† Denk an die Feuerlinie, die den Hügel hinaufkroch."
+   ]
+  },
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Vor den Flammen her: Lauf zur offenen Lichtung mit dem kleinen Hügel. Rechts kriecht das Feuer schnell vor – weich nach links aus.",
+   "breite": 6,
+   "hoehe": 9,
+   "wegpunkte": [
+    {
+     "x": 3,
+     "y": 8,
+     "name": "Im Wald"
+    },
+    {
+     "x": 0,
+     "y": 4,
+     "name": "Nach links ausweichen"
+    },
+    {
+     "x": 3,
+     "y": 0,
+     "name": "Lichtung mit kleinem Hügel"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 4,
+     "y": 8,
+     "kurz": "F",
+     "name": "Feuer"
+    },
+    {
+     "x": 5,
+     "y": 8,
+     "kurz": "F",
+     "name": "Feuer"
+    },
+    {
+     "x": 4,
+     "y": 7,
+     "kurz": "F",
+     "name": "Feuer"
+    },
+    {
+     "x": 5,
+     "y": 7,
+     "kurz": "F",
+     "name": "Feuer"
+    },
+    {
+     "x": 3,
+     "y": 6,
+     "kurz": "F",
+     "name": "Feuer"
+    },
+    {
+     "x": 4,
+     "y": 6,
+     "kurz": "F",
+     "name": "Feuer"
+    },
+    {
+     "x": 2,
+     "y": 5,
+     "kurz": "F",
+     "name": "Feuer"
+    },
+    {
+     "x": 3,
+     "y": 5,
+     "kurz": "F",
+     "name": "Feuer"
+    },
+    {
+     "x": 2,
+     "y": 4,
+     "kurz": "F",
+     "name": "Feuer"
+    },
+    {
+     "x": 1,
+     "y": 6,
+     "kurz": "B",
+     "name": "Dichte Bäume†"
+    },
+    {
+     "x": 1,
+     "y": 2,
+     "kurz": "B",
+     "name": "Dichte Bäume†"
+    },
+    {
+     "x": 2,
+     "y": 2,
+     "kurz": "B",
+     "name": "Dichte Bäume†"
+    },
+    {
+     "x": 4,
+     "y": 3,
+     "kurz": "F",
+     "name": "Feuer"
+    },
+    {
+     "x": 5,
+     "y": 3,
+     "kurz": "F",
+     "name": "Feuer"
+    },
+    {
+     "x": 5,
+     "y": 1,
+     "kurz": "F",
+     "name": "Feuer"
+    }
+   ],
+   "zuglimitPuffer": 2,
+   "rasterHinweis": "† Wald frei gezeichnet",
+   "tipps": [
+    "† Halte dich ganz links, bis die Flammen hinter dir liegen, dann geh zum Hügel."
+   ],
+   "minZuege": 14
+  }
+ ],
+ "aufloesung": "Auf dem kleinen Hügel war es hell wie am Tag. Ringsum brannte der Wald. Die Morlocken irrten geblendet umher und fanden den Weg nicht. Der Zeitreisende suchte überall nach Weena. Aber Weena war fort. Er fand sie nie wieder. Er glaubte, dass sie im brennenden Wald gestorben war. Wenigstens, so sagte er sich, war sie den Morlocken nicht in die Hände gefallen. Als der Tag kam, sah er durch den Rauch den grünen Palast und fand die Richtung zur Sphinx. Er band sich Gras um die Füße und hinkte über die Asche. Nun war er furchtbar allein. Da fand er in seiner Hosentasche noch ein paar lose Streichhölzer.",
+ "belohnung": {
+  "ep": 250,
+  "perlen": 25,
+  "hinweis": "† Platzhalter",
+  "titel": "Überlebender des Waldbrands"
+ },
+ "logbuch": {
+  "titel": "Erinnerung an Weena",
+  "text": "Weena ist im Buch die einzige Figur der fernen Zukunft mit einem Namen. Die zwei welken Blumen aus ihrer Hand sind das einzige Ding, das der Zeitreisende aus der Zukunft mitbringt. Sachinfo†."
+ },
+ "bildLoesung": "buecher/zeitmaschine/bilder/zm06_05b_ueber-die-asche.svg"
+}

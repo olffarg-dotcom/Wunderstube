@@ -1,0 +1,113 @@
+{
+ "id": "zm07_l04",
+ "kapitel": 7,
+ "kapitelTitel": "Bis ans Ende der Welt",
+ "level": 4,
+ "titel": "Das große Dunkel",
+ "buch": "Die Zeitmaschine (H. G. Wells)",
+ "bild": "buecher/zeitmaschine/bilder/zm07_04_das-grosse-dunkel.svg",
+ "szene": "Mehr als dreißig Millionen Jahre nach unserer Zeit hielt der Zeitreisende noch einmal an. Die riesige rote Sonne verdeckte fast ein Zehntel des Himmels. Die Krebse waren verschwunden. Es war bitterkalt. Weiße Flocken wirbelten herab, am Ufer lag Eis. Nichts bewegte sich, weder am Himmel noch auf der Erde. Nur grüner Schleim auf den Felsen zeigte, dass noch Leben da war. Plötzlich bekam der Rand der Sonne eine Delle. Sie wurde größer.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Am letzten Strand: Finde die sechs Dinge.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "die riesige rote Sonne mit der Delle",
+     "x": 50,
+     "y": 25,
+     "r": 12
+    },
+    {
+     "id": "z2",
+     "name": "Schnee auf den fernen Hügeln",
+     "x": 20,
+     "y": 45,
+     "r": 7
+    },
+    {
+     "id": "z3",
+     "name": "ein Eissaum am Ufer",
+     "x": 30,
+     "y": 75,
+     "r": 7
+    },
+    {
+     "id": "z4",
+     "name": "treibende Eisblöcke",
+     "x": 70,
+     "y": 55,
+     "r": 6
+    },
+    {
+     "id": "z5",
+     "name": "eine seichte Sandbank",
+     "x": 60,
+     "y": 70,
+     "r": 7
+    },
+    {
+     "id": "z6",
+     "name": "ein schwarzes rundes Ding auf der Sandbank",
+     "x": 62,
+     "y": 66,
+     "r": 4
+    }
+   ],
+   "stoerer": [
+    {
+     "name": "ein Boot",
+     "x": 85,
+     "y": 60,
+     "r": 5
+    },
+    {
+     "name": "ein Baum",
+     "x": 10,
+     "y": 70,
+     "r": 5
+    }
+   ],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Hier ist nichts zu finden.",
+   "tipps": [
+    "† Such am Himmel, auf den Hügeln, am Ufer und draußen auf dem Wasser."
+   ],
+   "notiz": "»Entweder der Mond oder der Planet Merkur zog vor der Sonnenscheibe vorüber. Natürlich hielt ich es zunächst für den Mond, aber jetzt drängt mich vieles zu dem Glauben, dass ich tatsächlich den Durchgang eines inneren Planeten sah, der der Erde sehr nahe vorüberging.« »Alle Töne des Menschen, das Blöken von Schafen, die Rufe der Vögel, das Summen der Insekten, die Regsamkeit, die den Hintergrund des Lebens bildet – all das war vorbei.« Das Ding auf der Sandbank war etwa so groß wie ein Fußball, vielleicht auch größer, und Fühler hingen von ihm nieder."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Entscheide wie der Zeitreisende.",
+   "frage": "Was schob sich vor die Sonne?",
+   "optionen": [
+    {
+     "text": "Er glaubte, es sei ein innerer Planet, der nahe an der Erde vorbeizog",
+     "richtig": true
+    },
+    {
+     "text": "Eine Wolke"
+    },
+    {
+     "text": "Ein Vogel"
+    }
+   ],
+   "tipps": [
+    "† Es war etwas viel Größeres als eine Wolke."
+   ]
+  }
+ ],
+ "aufloesung": "Es wurde dunkel. Ein kalter Wind kam auf. Alle Geräusche des Lebens waren vorbei: kein Blöken von Schafen, keine Vogelrufe, kein Summen von Insekten. Dann war alles schwarz, bis auf die blassen Sterne. Den Zeitreisenden packte das Grauen. Als der Rand der Sonne wieder wie ein glühender Bogen erschien, stieg er zitternd ab. Da sah er das Ding auf der Sandbank wieder. Es war rund, groß wie ein Fußball, Fühler hingen daran, und es hüpfte ruckweise umher. Ihm wurde schwach. Aus Angst, hier hilflos liegen zu bleiben, kletterte er in den Sattel.",
+ "belohnung": {
+  "ep": 230,
+  "perlen": 23,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Merkurdurchgang",
+  "text": "Manchmal zieht der Planet Merkur vor der Sonne vorbei. Von der Erde aus sieht man ihn dann als winzigen schwarzen Punkt. Der letzte war 2019, der nächste ist 2032. Sachinfo†."
+ },
+ "bildLoesung": "buecher/zeitmaschine/bilder/zm07_04b_nur-noch-sterne.svg"
+}
