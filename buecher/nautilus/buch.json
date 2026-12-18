@@ -4,15 +4,72 @@
   "untertitel": "nach Jules Verne",
   "uebersetzung": "Hartleben",
   "autor": "Jules Verne",
-  "gratisKapitel": [1],
+  "gratisKapitel": [
+    1
+  ],
   "levelQuelle": "levels",
   "bilderOrdner": "bilder",
-  "weltkarte": true,
+  "weltkarte": false,
   "originalCodeHash": "7ac5cbc189641a53fc671ed0c580d2537383e5d449261ba0c81ef9c952b70f15",
-  "raenge": [[0, "Schiffsjunge", "⚓"], [2000, "Maat", "🧭"], [6000, "Steuermann", "☸"], [12000, "Kapitän", "♛"]],
+  "raenge": [
+    [
+      0,
+      "Schiffsjunge",
+      "⚓"
+    ],
+    [
+      2000,
+      "Maat",
+      "🧭"
+    ],
+    [
+      6000,
+      "Steuermann",
+      "☸"
+    ],
+    [
+      12000,
+      "Kapitän",
+      "♛"
+    ]
+  ],
   "quelleText": "Deutsche Übersetzung aus dem Verlag A. Hartleben, Wien (um 1888, Übersetzer nicht genannt).",
   "quellen": [
-    {"titel": "Erster Band", "url": "https://projekt-gutenberg.org/authors/jules-verne/books/zwanzigtausend-meilen-unterm-meer-erster-band"},
-    {"titel": "Zweiter Band", "url": "https://projekt-gutenberg.org/authors/jules-verne/books/zwanzigtausend-meilen-unterm-meer-zweiter-band"}
-  ]
+    {
+      "titel": "Erster Band",
+      "url": "https://projekt-gutenberg.org/authors/jules-verne/books/zwanzigtausend-meilen-unterm-meer-erster-band"
+    },
+    {
+      "titel": "Zweiter Band",
+      "url": "https://projekt-gutenberg.org/authors/jules-verne/books/zwanzigtausend-meilen-unterm-meer-zweiter-band"
+    }
+  ],
+  "werke": [
+    {
+      "id": "nautilus1",
+      "titel": "Zwanzigtausend Meilen unter dem Meer · Teil I",
+      "kurztitel": "20 000 Meilen I",
+      "kapitel": [
+        1,
+        6
+      ],
+      "original": "b1",
+      "jahr": "1869",
+      "klappentext": "1866: Ein rätselhaftes Ungeheuer versetzt die Meere in Aufruhr. Professor Arronax, sein Diener Conseil und der Harpunier Ned Land gehen auf die Jagd – und finden sich bald an Bord eines Schiffes wieder, wie es noch keiner gesehen hat. Sein Kapitän nennt sich Nemo und hat mit der Welt an Land gebrochen. Wohin führt diese Reise, und gibt es einen Weg zurück?"
+    },
+    {
+      "id": "nautilus2",
+      "titel": "Zwanzigtausend Meilen unter dem Meer · Teil II",
+      "kurztitel": "20 000 Meilen II",
+      "kapitel": [
+        7,
+        14
+      ],
+      "original": "b2",
+      "jahr": "1870",
+      "klappentext": "Die Reise unter dem Meer geht weiter, durch Gewässer, die noch kein Mensch gesehen hat. Je tiefer Arronax in die Wunder der Tiefe eintaucht, desto drängender wird die Frage, wer Kapitän Nemo wirklich ist – und Ned Land denkt an nichts anderes mehr als an Flucht.",
+      "fortsetzung": true
+    }
+  ],
+  "autorId": "verne"
 }

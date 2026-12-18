@@ -167,7 +167,7 @@
         $('button', { text: '⤓ Als Datei sichern', onclick: alsDatei }),
         $('button', { text: '⤒ Aus Datei laden', onclick: () => ausDatei(neuZeichnen) })),
       $('button', { class: 'gefahr', text: 'Spiel von vorn beginnen …', onclick: () => frage('Wirklich von vorn beginnen?',
-        ['Alle Sterne, Perlen, Reisepunkte und Wunderstube-Level auf diesem Gerät werden gelöscht. Tipp: vorher „Als Datei sichern“.'],
+        ['Alle Sterne, Perlen und Wunderstube-Level auf diesem Gerät werden gelöscht. Tipp: vorher „Als Datei sichern“.'],
         [['Ja, alles löschen', () => Spiel._zuruecksetzen()], ['Abbrechen', null, true]]) }));
   }
 

@@ -1,8 +1,13 @@
-/* Alle Bücher der Wunderstube. Ein Buch mit Ordner buecher/<id>/buch.js gilt als spielbar, die übrigen erscheinen als „in Vorbereitung“.
-   Neues Buch: Eintrag hier + Ordner + Skript-Zeile in index.html (buch.js) – sonst keine Programmänderung. */
+/* Alle Werke im Bücherregal. Ein Werk gilt als spielbar, wenn sein Paket (buecher/<paket>/buch.js) geladen ist;
+   die übrigen erscheinen als „in Vorbereitung“. Ein Paket kann mehrere Werke enthalten (buch.json „werke“).
+   Neues Buch: Eintrag hier + Ordner + Skript-Zeile in index.html (buch.js) – sonst keine Programmänderung.
+   autorId: gemeinsames Kabinett aller Werke eines Autors. */
 Buecher.verzeichnis([
-  { id: 'nautilus', titel: 'Zwanzigtausend Meilen unter dem Meer', autor: 'Jules Verne' },
-  { id: 'poe', titel: 'Der Goldkäfer und andere Erzählungen', autor: 'Edgar Allan Poe' },
-  { id: 'schatzinsel', titel: 'Die Schatzinsel', autor: 'Robert Louis Stevenson' },
-  { id: 'silbersee', titel: 'Der Schatz im Silbersee', autor: 'Karl May' }
+  { id: 'nautilus1', titel: 'Zwanzigtausend Meilen unter dem Meer · Teil I', autor: 'Jules Verne', autorId: 'verne' },
+  { id: 'nautilus2', titel: 'Zwanzigtausend Meilen unter dem Meer · Teil II', autor: 'Jules Verne', autorId: 'verne' },
+  { id: 'goldkaefer', titel: 'Der Goldkäfer', autor: 'Edgar Allan Poe', autorId: 'poe' },
+  { id: 'brief', titel: 'Der entwendete Brief', autor: 'Edgar Allan Poe', autorId: 'poe' },
+  { id: 'maelstroem', titel: 'Hinab in den Maelström', autor: 'Edgar Allan Poe', autorId: 'poe' },
+  { id: 'schatzinsel', titel: 'Die Schatzinsel', autor: 'Robert Louis Stevenson', autorId: 'stevenson' },
+  { id: 'silbersee', titel: 'Der Schatz im Silbersee', autor: 'Karl May', autorId: 'may' }
 ]);

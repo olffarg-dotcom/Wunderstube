@@ -15,11 +15,12 @@
   const merken = () => { try { localStorage.setItem(EINST, JSON.stringify(einst)); } catch (e) { /* privat */ } };
   const dunkelMq = window.matchMedia ? matchMedia('(prefers-color-scheme: dark)') : null;
   function anwenden() {
-    const dunkel = einst.thema === 'dunkel' || (einst.thema === 'system' && dunkelMq && dunkelMq.matches);
+    const dunkel = einst.thema === 'dunkel' || einst.thema === 'blau' || (einst.thema === 'system' && dunkelMq && dunkelMq.matches);
     document.documentElement.dataset.thema = dunkel ? 'dunkel' : 'hell';
+    document.documentElement.dataset.ton = einst.thema === 'blau' ? 'blau' : ''; // Blau = Dunkel mit blauen Flächen (Florian 16.12.2026)
     document.documentElement.dataset.schrift = einst.schrift;
     document.documentElement.dataset.bewegung = einst.bewegung === 'wenig' || (einst.bewegung == null && window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) ? 'wenig' : 'normal';
-    const m = document.querySelector('meta[name="theme-color"]'); if (m) m.content = dunkel ? '#15120e' : '#1d2a33';
+    const m = document.querySelector('meta[name="theme-color"]'); if (m) m.content = einst.thema === 'blau' ? '#1b2d49' : dunkel ? '#15120e' : '#1d2a33';
     if (window.Klang) Klang.einstellen({ ton: einst.ton, tonLaut: einst.tonLaut, musik: einst.musik, musikLaut: einst.musikLaut });
   }
   if (dunkelMq && dunkelMq.addEventListener) dunkelMq.addEventListener('change', anwenden);
@@ -52,6 +53,7 @@
 
   // ---------- Startseite ----------
   function start() {
+    if (window.Regal) return Regal.start(); // seit Dezember 2026: Startseite = Bücherregal (js/regal.js)
     if (window.Klang) Klang.ort('start');
     if (window.Zeitvertreib && Zeitvertreib._anhalten) Zeitvertreib._anhalten();
     const st = K.stand();
@@ -68,7 +70,7 @@
         $('p', { class: 'unter', text: 'Alte Geschichten · kleine Spiele' })),
       $('div', { class: 'konto' },
         $('span', { class: 'werte', text: `◉ ${st.perlen} Perlen` }),
-        $('span', { class: 'werte rp', text: K.rpText() })),
+        null),
       begonnen && akt ? $('button', { class: 'haupt weiter-knopf', onclick: () => mitHinweis(() => Spiel.reise(akt)) },
         $('span', { class: 'klein', text: 'Weiterlesen' }),
         $('span', { text: `Kapitel ${akt.kapitel} · ${akt.level}. ${akt.titel}` }),
@@ -78,7 +80,7 @@
           symbol('traenke'),
           $('span', { class: 'k-titel', text: 'Die Wunderstube' }),
           $('span', { class: 'k-text', text: 'Kleine Spiele aus Märchen und Abenteuern' }),
-          $('span', { class: 'k-stand', text: `Heute ${tag}/${K.regeln.rpTagZeitvertreib} Reisepunkte verdient` })) : null,
+          null) : null,
         $('button', { class: 'start-kachel', onclick: geschichten },
           symbol('buch'),
           $('span', { class: 'k-titel', text: 'Geschichten' }),
@@ -96,8 +98,7 @@
   const EINFUEHRUNG = [
     ['Willkommen in der Wunderstube', 'Hier spielst du alte Geschichten nach – Kapitel für Kapitel, so wie sie im Buch stehen. Dazu gibt es kleine Spiele für zwischendurch.'],
     ['Geschichten', 'Jedes Level beginnt mit einer Szene zum Lesen oder Vorlesen. Danach löst du ein Rätsel, und die Geschichte geht weiter. Alles, was du zum Lösen brauchst, steht in der Szene.'],
-    ['Reisepunkte ⛵', 'Der erste Besuch eines Levels kostet 1 Reisepunkt. Sie laden sich von selbst auf (1 je 30 Minuten). Wiederholen ist immer kostenlos.'],
-    ['Die Wunderstube', 'In den kleinen Spielen verdienst du Reisepunkte und Perlen. Mit Perlen kaufst du Tipps und trainierst im Kabinett eines Buches die Eigenschaften deines Lesers – mit jedem Buch beginnt er neu.'],
+    ['Die Wunderstube', 'In den kleinen Spielen verdienst du Perlen. Mit Perlen kaufst du Tipps und trainierst im Kabinett eines Autors die Eigenschaften deines Lesers.'],
     ['Einstellungen ⚙', 'Dort findest du Ruhige Fahrt (ohne Zeitdruck), Hell/Dunkel, Töne, Musik und das Sichern deines Spielstands.']
   ];
   function einfuehrung(i = 0) {
@@ -164,7 +165,7 @@
     // Stand eines Buches: Kapitel, gelöste Level, Sterne, Rang des Lesers (je Buch eigen)
     const buchZeile = b => {
       const lvs = Buecher.get(b.id).levels, kapitel = new Set(lvs.map(l => l.kapitel)).size, fertig = lvs.filter(l => st.sterne[l.id] > 0).length;
-      const ep = K.buch(b.id).ep, r = window.Kabinett ? Kabinett.rang(ep, Buecher.get(b.id)) : null;
+      const A = K.autor(K.autorVon(b.id)), ep = A.ep, r = window.Kabinett ? Kabinett.rang(ep, A) : null;
       return `${kapitel} Kapitel · ${fertig}/${lvs.length} Level · ★ ${sterneIn(lvs)}` + (r && ep ? ` · ${r.name}` : '');
     };
     const oeffnen = b => mitHinweis(() => { Buecher.waehlen(b.id); st.letztesBuch = b.id; K.speichern(); Spiel.uebersicht(); });
@@ -224,6 +225,10 @@
     };
     Spiel.zeige($('div', { class: 'schirm uebersicht einstellungen' },
       kopf(zurueck, 'Einstellungen'),
+      sek('Dein Name',
+        $('input', { type: 'text', class: 'name-feld', maxlength: 24, value: st.leserName || '', placeholder: 'Dein Name', 'aria-label': 'Dein Name',
+          onchange: e => { st.leserName = e.target.value.trim(); K.speichern(); } }),
+        $('p', { class: 'hinweis-klein', text: 'Steht im Kabinett aller Autoren.' })),
       sek('Spielen',
         schalter('e-ruhig', 'Ruhige Fahrt', 'Standard: ohne Zeitdruck, Karten fallen nicht herunter, 3 Sterne bleiben möglich', st.ruhig,
           v => { st.ruhig = v; K.speichern(); }),
@@ -232,7 +237,7 @@
         'vibrate' in navigator ? schalter('e-vib', 'Vibration bei Fehlern', null, einst.vibration, v => Einst.setzen('vibration', v)) : null),
       sek('Darstellung',
         schalter('e-bewegung', 'Weniger Bewegung', 'keine Animationen', einst.bewegung === 'wenig', v => Einst.setzen('bewegung', v ? 'wenig' : 'normal')),
-        wahl('thema', [['hell', 'Hell'], ['dunkel', 'Dunkel'], ['system', 'Wie das Gerät']], einst.thema, v => Einst.setzen('thema', v)),
+        wahl('thema', [['hell', 'Hell'], ['dunkel', 'Dunkel'], ['blau', 'Blau'], ['system', 'Wie das Gerät']], einst.thema, v => Einst.setzen('thema', v)),
         $('h3', { text: 'Schriftgröße' }),
         wahl('schrift', [['normal', 'Normal'], ['gross', 'Groß']], einst.schrift, v => Einst.setzen('schrift', v))),
       window.Klang ? sek('Töne',
@@ -329,12 +334,10 @@
     return [
       `Sterne: Wer ein Level fehlerfrei und ohne Tipp löst, bekommt 3 Sterne. Ist die Ruhige Fahrt ausgeschaltet, zählt zusätzlich die Zeit. Mit Tipp gibt es höchstens 2 Sterne.`,
       `Fassung: Jedes Level hat ${R.fassung || 3} Kompassrosen. Jeder Fehler kostet eine. Sind alle weg, beginnt das Level neu, ohne Kosten.`,
-      `Reisepunkte: Der erste Start eines neuen Levels kostet ${R.rpLevel || 1} Reisepunkt; Wiederholen ist kostenlos. Alle ${R.rpMinuten || 30} Minuten lädt sich 1 Reisepunkt von selbst auf, bis zum Höchststand von ${R.rpMax || 10} (die Eigenschaft Ausdauer im Kabinett erhöht ihn). Dazuverdienen kannst du sie in der Wunderstube: 1 Reisepunkt für ein gelöstes Spiel, 2 für drei Sterne, höchstens ${R.rpTagZeitvertreib || 10} am Tag. Verdiente Reisepunkte dürfen über dem Höchststand liegen.`,
       `Perlen: Du bekommst sie für gelöste Level (mehr Sterne, mehr Perlen) und in der Wunderstube (so viele wie Sterne, ohne Tagesgrenze). Du gibst sie für Tipps aus (${(R.tippPreis || [2, 4]).join(' bzw. ')} Perlen) und im Kabinett für Eigenschaften.`,
-      'Erfahrung und Rang: Jedes Level bringt beim ersten Lösen Erfahrungspunkte. Mit ihnen steigt dein Rang, in jedem Buch eigens.',
-      'Kabinett: Dort kaufst du mit Perlen sechs Eigenschaften in je drei Stufen, die dir in den Rätseln helfen, zum Beispiel langsamer treibende Karten oder mehr Reisepunkte. Jedes Buch hat sein eigenes Kabinett.',
-      'Wunderstube: kleine Spiele und das Fabelbuch, frei spielbar. Jedes Spiel erklärt sich beim Start selbst. Das Tagesrätsel gibt es einmal am Tag; beim ersten Lösen zählt die Belohnung doppelt.',
-      'Weltkarte (bei 20.000 Meilen unter dem Meer): zeigt die Stationen der Reise auf einer Weltkarte.'
+      'Erfahrung und Rang: Jedes Level bringt beim ersten Lösen Erfahrungspunkte. Mit ihnen steigt dein Rang, je Autor eigens. Für 25, 50, 75 und 100 % eines Buchs gibt es Meilensteine mit Perlen.',
+      'Kabinett: Dort kaufst du mit Perlen fünf Eigenschaften in je drei Stufen, die dir in den Rätseln helfen, zum Beispiel langsamer treibende Karten. Jeder Autor hat sein eigenes Kabinett.',
+      'Wunderstube: kleine Spiele und das Fabelbuch, frei spielbar. Jedes Spiel erklärt sich beim Start selbst. Das Tagesrätsel gibt es einmal am Tag; beim ersten Lösen zählt die Belohnung doppelt.'
     ];
   }
   function ueber(zurueck) {

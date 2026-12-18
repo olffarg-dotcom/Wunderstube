@@ -4,19 +4,44 @@
   "untertitel": "nach Karl May",
   "autor": "Karl May",
   "ausgabe": "Originalausgabe von 1894, nur das N-Wort ist ersetzt",
-  "gratisKapitel": [1],
+  "gratisKapitel": [
+    1
+  ],
   "levelQuelle": "buecher/silbersee/levels",
   "bilderOrdner": "buecher/silbersee/bilder",
   "weltkarte": false,
   "raenge": [
-    [0, "Greenhorn", "🐎"],
-    [2000, "Fährtenleser", "👣"],
-    [5000, "Westmann", "🪶"],
-    [9000, "Held vom Silbersee", "♛"]
+    [
+      0,
+      "Greenhorn",
+      "🐎"
+    ],
+    [
+      2000,
+      "Fährtenleser",
+      "👣"
+    ],
+    [
+      5000,
+      "Westmann",
+      "🪶"
+    ],
+    [
+      9000,
+      "Held vom Silbersee",
+      "♛"
+    ]
   ],
   "originalCodeHash": "5d3e79b28efb0a8ce087c449cda01be896fa030b1242f885c03d110da58691bc",
   "quelleText": "Deutscher Originaltext, Ausgabe von 1894.",
   "quellen": [
-    {"titel": "Der Schatz im Silbersee", "url": "https://projekt-gutenberg.org/authors/karl-may/books/dr-karl-may-der-schatz-im-silbersee"}
-  ]
+    {
+      "titel": "Der Schatz im Silbersee",
+      "url": "https://projekt-gutenberg.org/authors/karl-may/books/dr-karl-may-der-schatz-im-silbersee"
+    }
+  ],
+  "autorId": "may",
+  "jahr": "1890/91",
+  "kurztitel": "Schatz im Silbersee",
+  "klappentext": "Auf einem Dampfer auf dem Arkansas treffen Jäger, Abenteurer und Gauner aufeinander. Bald geht es um einen sagenhaften Schatz in den Bergen von Colorado – und eine Bande von Tramps ist ebenfalls hinter ihm her. Ein langer Ritt durch den Wilden Westen beginnt."
 }

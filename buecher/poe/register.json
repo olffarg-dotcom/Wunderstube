@@ -1,0 +1,146 @@
+[
+ {
+  "name": "William Legrand",
+  "art": "person",
+  "suche": [
+   "Legrand"
+  ],
+  "text": "Stammt aus einer alten Hugenottenfamilie, ist verarmt und lebt zurückgezogen in einer Hütte auf Sullivans Insel. Er sammelt Muscheln und Insekten.",
+  "werk": "goldkaefer"
+ },
+ {
+  "name": "Jupiter",
+  "art": "person",
+  "suche": [
+   "Jupiter"
+  ],
+  "text": "Legrands alter Diener, der seinen Herrn nicht verlassen will und auf ihn aufpasst.",
+  "werk": "goldkaefer"
+ },
+ {
+  "name": "Der Erzähler",
+  "art": "person",
+  "suche": [
+   "Freund"
+  ],
+  "text": "Legrands Freund aus Charleston, der ihn auf der Insel besucht und die Geschichte erzählt.",
+  "werk": "goldkaefer"
+ },
+ {
+  "name": "Sullivans Insel",
+  "art": "ort",
+  "suche": [
+   "Sullivan"
+  ],
+  "text": "Schmale, sandige Insel bei Charleston in Südkarolina, mit Fort Moultrie am Westende.",
+  "werk": "goldkaefer"
+ },
+ {
+  "name": "Charleston",
+  "art": "ort",
+  "suche": [
+   "Charleston"
+  ],
+  "text": "Stadt in Südkarolina, nicht weit von Sullivans Insel.",
+  "werk": "goldkaefer"
+ },
+ {
+  "name": "C. Auguste Dupin",
+  "art": "person",
+  "suche": [
+   "Dupin"
+  ],
+  "text": "Ein Pariser, der Rätsel allein durch scharfes Nachdenken löst.",
+  "werk": "brief"
+ },
+ {
+  "name": "Der Erzähler",
+  "art": "person",
+  "suche": [
+   "sein Freund"
+  ],
+  "text": "Dupins Freund, mit dem er in Paris zusammenwohnt.",
+  "werk": "brief"
+ },
+ {
+  "name": "Herr G.",
+  "art": "person",
+  "suche": [
+   "Herr G."
+  ],
+  "text": "Der Polizeipräfekt von Paris. Er kommt zu Dupin, um ihn um Rat zu fragen.",
+  "werk": "brief"
+ },
+ {
+  "name": "Minister D.",
+  "art": "person",
+  "suche": [
+   "Minister D."
+  ],
+  "text": "Ein mächtiger, kühner Minister in Paris.",
+  "werk": "brief"
+ },
+ {
+  "name": "Rue Donot",
+  "art": "ort",
+  "suche": [
+   "Rue Donot"
+  ],
+  "text": "Straße in Paris; dort, im dritten Stock von Nr. 33, wohnen Dupin und sein Freund.",
+  "werk": "brief"
+ },
+ {
+  "name": "Der alte Fischer",
+  "art": "person",
+  "suche": [
+   "Fischer"
+  ],
+  "text": "Ein Fischer von den Lofoten, der einen Fremden auf den Helseggen führt und ihm seine Geschichte erzählt.",
+  "werk": "maelstroem"
+ },
+ {
+  "name": "Die Brüder des Fischers",
+  "art": "person",
+  "suche": [
+   "Bruder"
+  ],
+  "text": "Die beiden Brüder des Fischers, mit denen er zusammen ein Boot besaß.",
+  "werk": "maelstroem"
+ },
+ {
+  "name": "Helseggen",
+  "art": "ort",
+  "suche": [
+   "Helseggen"
+  ],
+  "text": "Steiler Berg an der Küste, von dem man auf das Meer und den Strudel blickt.",
+  "werk": "maelstroem"
+ },
+ {
+  "name": "Lofoten",
+  "art": "ort",
+  "suche": [
+   "Lofoten"
+  ],
+  "text": "Inselgruppe vor der Küste Norwegens, auf dem achtundsechzigsten Breitengrad.",
+  "werk": "maelstroem"
+ },
+ {
+  "name": "Moskoe",
+  "art": "ort",
+  "suche": [
+   "Moskoe"
+  ],
+  "text": "Insel vor der Küste; nach ihr heißt der Strudel auch Moskoe-Strom.",
+  "werk": "maelstroem"
+ },
+ {
+  "name": "Der Maelström",
+  "art": "ort",
+  "suche": [
+   "Strudel"
+  ],
+  "text": "Gewaltiger Strudel im Meer bei den Lofoten, der mit Ebbe und Flut tobt.",
+  "werk": "maelstroem"
+ }
+]

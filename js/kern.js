@@ -6,13 +6,14 @@
   const REGELN = {
     fassung: 3,            // Fassungspunkte je Level
     startPerlen: 10,       // † Startguthaben
-    tippPreis: [2, 4],     // † Perlen für Tipp Stufe 1 / Stufe 2
+    tippPreis: [2, 4, 12], // † Perlen für Tipp: Hinweis / einen Schritt lösen / ganze Aufgabe überspringen
     perlenProExtraStern: 2, // † Zusatzperlen je Stern über 1
     // Reisepunkte (konzept-v0.1 Abschn. 8): Energie, lädt sich auf; der erste Start eines Story-Levels kostet sie.
     rpMax: 10,             // † (Grundwert; Ausdauer erhöht ihn) Maximum durch Aufladen
     rpMinuten: 30,         // † +1 Reisepunkt je 30 Minuten (nur bis zum Maximum)
     rpLevel: 1,            // † Kosten für den ersten Start eines Story-Levels (Wiederholen frei)
-    rpTagZeitvertreib: 10  // † höchstens so viele Reisepunkte am Tag aus dem Zeitvertreib
+    rpTagZeitvertreib: 10, // † höchstens so viele Reisepunkte am Tag aus dem Zeitvertreib
+    ohneReisepunkte: true  // seit 18.12.2026: Lesen ohne Grenze (Werte oben nur noch für alte Stände)
   };
   const SPEICHER = 'geschichten-spiel.stand.v1';
 
@@ -91,7 +92,7 @@
     try { roh = localStorage.getItem(SPEICHER); const s = JSON.parse(roh); if (s && s.version === 1) return umziehen(s); } catch (e) { /* neu */ }
     // Unlesbarer Stand: Rohfassung aufheben, bevor der neue Stand ihn überschreibt
     if (roh) try { localStorage.setItem(SPEICHER + '.defekt', roh); } catch (e) { /* voll */ }
-    return { version: 1, perlen: REGELN.startPerlen, sterne: {}, ruhig: true, ruhigStandard: true, buecher: {} };
+    return { version: 1, perlen: REGELN.startPerlen, sterne: {}, ruhig: true, ruhigStandard: true, buecher: {}, werke: 1 };
   }
   // Alter Stand (ep/avatar/kapitelOffen oben) → stand.buecher.nautilus. Einmalig; gilt auch für Stände aus Datei/Google.
   function umziehen(s) {
@@ -105,21 +106,90 @@
       if (!b.kapitelOffen && s.kapitelOffen) b.kapitelOffen = s.kapitelOffen;
       delete s.ep; delete s.avatar; delete s.kapitelOffen;
     }
+    return werkeUmzug(s);
+  }
+  // Umzug Dezember 2026: Pakete → einzelne Werke (Nautilus I/II, drei Poe-Erzählungen), Kabinett je Autor, Name einmal,
+  // Ausdauer entfällt (Perlen zurück). EP je Werk aus den Sternen neu berechnet (Summe belohnung.ep der gelösten Level).
+  function werkeUmzug(s) {
+    const AUSDAUER_PREISE = [30, 80, 150];
+    if (s.werke === 1 || !window.Buecher) return s;
+    try { localStorage.setItem(SPEICHER + '.vorWerke', JSON.stringify(s)); } catch (e) { /* voll */ }
+    const alt = s.buecher || {}, neu = {}; s.autoren = s.autoren || {};
+    const werke = Buecher.alle();
+    for (const w of werke) {
+      const a = alt[w.paket] || alt[w.id] || {};
+      const ep = w.levels.reduce((x, l) => x + ((s.sterne[l.id] || 0) > 0 ? ((l.belohnung || {}).ep || 0) : 0), 0);
+      const kapitelOffen = {};
+      for (const [k, v] of Object.entries(a.kapitelOffen || {})) { const n = +k - w.versatz; if (w.levels.some(l => l.kapitel === n)) kapitelOffen[n] = v; }
+      neu[w.id] = { ep: w.paket === w.id && a.ep > ep ? a.ep : ep, kapitelOffen };
+      // Leser des Pakets → Kabinett des Autors (bei mehreren Paketen eines Autors gewinnt das mit mehr EP)
+      const au = w.autorId || w.paket;
+      if (a.avatar && (!s.autoren[au] || (s.autoren[au]._ep || 0) < (a.ep || 0))) s.autoren[au] = { avatar: JSON.parse(JSON.stringify(a.avatar)), _ep: a.ep || 0 };
+      // Freigeschaltetes Original und Hörpositionen gelten für jedes Werk des Pakets
+      if (s.originalFrei && s.originalFrei[w.paket]) s.originalFrei[w.id] = true;
+    }
+    for (const [id, a] of Object.entries(alt)) if (!neu[id] && !werke.some(w => w.paket === id)) neu[id] = a; // unbekannte Bücher behalten
+    // Name einmal für alle: aus dem Leser mit den meisten EP
+    const leser = Object.values(s.autoren).sort((x, y) => (y._ep || 0) - (x._ep || 0));
+    if (!s.leserName) { const m = leser.find(x => x.avatar && x.avatar.name); if (m) s.leserName = m.avatar.name; }
+    for (const x of Object.values(s.autoren)) {
+      const e = (x.avatar && x.avatar.eig) || {}, st = e.ausdauer || 0;
+      if (st) { s.perlen += AUSDAUER_PREISE.slice(0, st).reduce((p, q) => p + q, 0); delete e.ausdauer; }
+      if (x.avatar) delete x.avatar.name; delete x._ep;
+    }
+    // Hörpositionen: Spiel-Hörbuch nach Level-ID, Original nach Kapitel-ID dem Werk zuordnen
+    const hp = s.hoerPos || {};
+    for (const [k, p] of Object.entries(hp)) {
+      const [art, pk] = k.split(':'), ws = werke.filter(w => w.paket === pk && w.id !== pk);
+      if (!ws.length || !p) continue;
+      const w = art === 'original' ? ws.find(x => (x.original || []).some(o => o.teile.includes(p.pos))) : ws.find(x => x.levels.some(l => l.id === String(p.pos).split(':')[0]));
+      if (w) hp[art + ':' + w.id] = p; delete hp[k];
+    }
+    // zuletzt gelesenes Buch: das Werk, in dem es weitergeht
+    if (s.letztesBuch && !werke.some(w => w.id === s.letztesBuch)) {
+      const ws = werke.filter(w => w.paket === s.letztesBuch);
+      const w = ws.slice().reverse().find(x => x.levels.some(l => (s.sterne[l.id] || 0) > 0)) || ws[0];
+      s.letztesBuch = w ? w.id : null;
+    }
+    s.buecher = neu; s.werke = 1;
     return s;
   }
   const aktivesBuch = () => (window.Buecher && Buecher.aktiv() ? Buecher.aktiv().id : ERSTES_BUCH);
-  // Fortschritt eines Buches (legt ihn beim ersten Zugriff an)
+  // Fortschritt eines Werks (legt ihn beim ersten Zugriff an): Erfahrung und offene Kapitel
   function buchStand(id = aktivesBuch()) {
     stand.buecher = stand.buecher || {};
     const b = stand.buecher[id] = stand.buecher[id] || {};
     if (b.ep == null) b.ep = 0;
-    b.avatar = b.avatar || {}; b.avatar.eig = b.avatar.eig || {};
     b.kapitelOffen = b.kapitelOffen || {};
     return b;
   }
+  // Meilensteine je Werk (Florian 18.12.2026): bei 25/50/75/100 % gelöster Level Perlen und ein Stempel im Kabinett.
+  const MEILENSTEINE = [[25, 20], [50, 40], [75, 60], [100, 100]]; // † [Anteil in %, Perlen]
+  const fortschritt = id => { const w = window.Buecher && Buecher.get(id); if (!w || !w.levels.length) return 0;
+    return Math.floor(100 * w.levels.filter(l => (stand.sterne[l.id] || 0) > 0).length / w.levels.length); };
+  function meilensteine(id) { // vergibt fällige Meilensteine, gibt die neuen zurück (ohne zu speichern)
+    const b = buchStand(id), p = fortschritt(id), neu = [];
+    b.meilensteine = b.meilensteine || [];
+    for (const [anteil, perlen] of MEILENSTEINE) if (p >= anteil && !b.meilensteine.includes(anteil)) {
+      b.meilensteine.push(anteil); stand.perlen += perlen; neu.push({ anteil, perlen });
+    }
+    return neu;
+  }
+  // Kabinett je Autor: Leser (Eigenschaften, getragener Titel), EP = Summe der Werke, erreichbare EP = alle Level des Autors
+  const autorVon = id => { const w = window.Buecher && Buecher.get(id); return (w && (w.autorId || w.paket)) || id; };
+  const werkeVon = au => (window.Buecher ? Buecher.alle().filter(w => (w.autorId || w.paket) === au) : []);
+  function autorStand(au = autorVon(aktivesBuch())) {
+    stand.autoren = stand.autoren || {};
+    const a = stand.autoren[au] = stand.autoren[au] || {};
+    a.avatar = a.avatar || {}; a.avatar.eig = a.avatar.eig || {};
+    const ws = werkeVon(au);
+    return { id: au, roh: a, avatar: a.avatar, werke: ws,
+      ep: ws.reduce((x, w) => x + buchStand(w.id).ep, 0),
+      maxEp: ws.reduce((x, w) => x + w.levels.reduce((y, l) => y + ((l.belohnung || {}).ep || 0), 0), 0) };
+  }
   // Avatar-Eigenschaften des aktiven Buches (konzept-v0.1 Abschn. 7, Stufen 0–3 †): { scharfsinn, beobachtung, geschick, ueberzeugung, wissen, ausdauer }
-  const eig = k => buchStand().avatar.eig[k] || 0;
-  const rpMax = () => REGELN.rpMax + eig('ausdauer');               // Ausdauer: +1 Reisepunkt-Maximum je Stufe
+  const eig = k => autorStand().avatar.eig[k] || 0;
+  const rpMax = () => REGELN.rpMax;
   const tippPreis = i => Math.max(0, REGELN.tippPreis[i] - (i === 0 ? eig('wissen') : 0)); // Wissen: Hinweis günstiger
   // Reisepunkte: Aufladen nachrechnen (nur bis rpMax; Gewinne aus dem Zeitvertreib dürfen darüber liegen).
   function reisepunkte() {
@@ -135,13 +205,11 @@
   }
   const heute = () => new Date().toLocaleDateString('sv'); // lokales Datum JJJJ-MM-TT
   // Gutschrift aus dem Zeitvertreib; Reisepunkte mit Tagesgrenze. Gibt die tatsächlich gutgeschriebenen Werte zurück.
-  function gutschrift({ rp = 0, perlen = 0 }) {
-    reisepunkte();
-    if (!stand.rpTag || stand.rpTag.datum !== heute()) stand.rpTag = { datum: heute(), n: 0 };
-    const rpEcht = Math.max(0, Math.min(rp, REGELN.rpTagZeitvertreib - stand.rpTag.n));
-    stand.rpTag.n += rpEcht; stand.rp += rpEcht; stand.perlen += perlen;
+  // Seit Dezember 2026 ohne Reisepunkte (Florian 18.12.: Lesen ohne Grenze): es zählen nur noch Perlen.
+  function gutschrift({ perlen = 0 }) {
+    stand.perlen += perlen;
     speichern();
-    return { rp: rpEcht, perlen, tagRest: REGELN.rpTagZeitvertreib - stand.rpTag.n };
+    return { rp: 0, perlen };
   }
   function speichern() {
     stand.geaendert = Date.now(); // für den Abgleich zwischen Geräten (js/sync.js)
@@ -213,13 +281,11 @@
   }
 
   // ---------- Reise zum Level (kostet beim ersten Start Reisepunkte) ----------
-  function rpText() {
-    const r = reisepunkte();
-    return `⛵ ${r.rp}/${r.max} Reisepunkte` + (r.naechster != null ? ` · +1 in ${Math.ceil(r.naechster / 60000)} Min.` : '');
-  }
+  // Reisepunkte sind abgeschafft (Florian 18.12.2026): jedes freie Level lässt sich sofort lesen. rpText bleibt leer.
+  const rpText = () => '';
   function reise(lv) {
+    if (REGELN.ohneReisepunkte || (stand.sterne[lv.id] || 0) > 0 || (stand.bezahlt || {})[lv.id] || testmodus()) return szene(lv);
     reisepunkte(); stand.bezahlt = stand.bezahlt || {};
-    if ((stand.sterne[lv.id] || 0) > 0 || stand.bezahlt[lv.id] || testmodus()) return szene(lv);
     if (stand.rp >= REGELN.rpLevel) {
       stand.rp -= REGELN.rpLevel; stand.bezahlt[lv.id] = true; speichern();
       meldung(`⛵ −${REGELN.rpLevel} Reisepunkt`); return szene(lv);
@@ -238,7 +304,7 @@
   function aktuellesLevel() { const alle = levels(); return alle.find(l => freigeschaltet(l) && !(stand.sterne[l.id] > 0)) || alle[alle.length - 1]; }
   function uebersicht() {
     if (aktuellerLauf) { aktuellerLauf.beenden(); aktuellerLauf = null; }
-    if (window.Klang) Klang.ort('geschichte', aktivesBuch());
+    if (window.Klang) Klang.ort('geschichte', Buecher.paket(aktivesBuch()));
     const kapitel = {};
     for (const l of levels()) (kapitel[l.kapitel] = kapitel[l.kapitel] || { titel: l.kapitelTitel, liste: [] }).liste.push(l);
     const akt = aktuellesLevel();
@@ -247,7 +313,7 @@
     const einst = () => window.Menue && Menue.einstellungen(uebersicht);
     zeige($('div', { class: 'schirm uebersicht' },
       $('div', { class: 'kopfzeile' },
-        $('button', { 'aria-label': 'Zur Startseite', text: '←', onclick: () => window.Menue ? Menue.start() : null }),
+        $('button', { 'aria-label': 'Zur Buchseite', text: '←', onclick: () => window.Regal ? Regal.buchseite(aktivesBuch()) : window.Menue ? Menue.start() : null }),
         window.Weltkarte && Buecher.aktiv().weltkarte ? $('button', { class: 'karte-knopf', text: '🗺 Karte', onclick: () => Weltkarte.zeigen(uebersicht) }) : $('span'),
         $('span', { class: 'kopf-rechts' },
           window.Hoerbuch ? Hoerbuch.kopfknopf() : null,
@@ -256,7 +322,7 @@
       $('p', { class: 'unter', text: Buecher.aktiv().untertitel || '' }),
       $('div', { class: 'konto' },
         $('span', { class: 'werte', text: `◉ ${stand.perlen} Perlen · ★ ${sterneGesamt}` }),
-        $('span', { class: 'werte rp', text: rpText() })),
+        null),
       window.Kabinett ? Kabinett.knopf(uebersicht) : null,
       testmodus() ? $('p', { class: 'hinweis-klein ruhig-an', text: '🧪 Testmodus: alle Level offen, Reisen kostenlos. Ausschalten unter ⚙ Einstellungen.' }) : null,
       stand.ruhig ? $('p', { class: 'hinweis-klein ruhig-an', text: 'Ruhige Fahrt ist an (ohne Zeitdruck). Ändern unter ⚙ Einstellungen.' }) : null,
@@ -279,7 +345,7 @@
         det.addEventListener('toggle', () => { kapOffen[nr] = det.open; speichern(); });
         return det;
       }),
-      window.Zeitvertreib ? $('button', { class: 'zv-knopf', text: '📖 Wunderstube – Spiele für Reisepunkte', onclick: () => Zeitvertreib.sammlung() }) : null,
+      window.Zeitvertreib ? $('button', { class: 'zv-knopf', text: '📖 Wunderstube – kleine Spiele', onclick: () => Zeitvertreib.sammlung() }) : null,
       $('p', { class: 'hinweis-klein', text: 'Prototyp – Inhalte aus den Drehbüchern. Werte ohne Buchgrundlage (Perlen, Zeiten) sind Startwerte.' })
     ));
     const j = wurzel.querySelector('.levelknopf.jetzt'); if (j && j.scrollIntoView) j.scrollIntoView({ block: 'center' });
@@ -324,7 +390,7 @@
     if (!lv.schritte) {
       return Buecher.voll(lv).then(szene, () => meldung('Kapitel konnte nicht geladen werden. Bitte mit dem Internet verbinden.', 3500));
     }
-    if (window.Klang) Klang.ort('geschichte', aktivesBuch());
+    if (window.Klang) Klang.ort('geschichte', Buecher.paket(aktivesBuch()));
     // nächstes Kapitel schon im Hintergrund holen, damit es auch ohne Netz weitergeht
     const nx = naechstes(lv); if (nx && nx.kapitel !== lv.kapitel) Buecher.ladeKapitel(nx.buchId, nx.kapitel).catch(() => {});
     const n = notizen(lv);
@@ -431,15 +497,23 @@
         return;
       }
       this.fehler++; this.fassung--; this.zeichneFassung();
-      vibrieren(80);
+      vibrieren(80); this.fehlerZeigen();
       if (window.Klang) Klang.ereignis('fehler');
       if (text) meldung(text);
       if (this.fassung <= 0) this.verloren();
     }
+    // Sichtbares Zeichen für einen Fehler (Florian 18.12.2026): kurzes Rotblinken, Wackeln und „−1“ an der Fassung,
+    // dazu, wie viele Sterne jetzt noch möglich sind.
+    fehlerZeigen() {
+      const moeglich = this.fehler <= 1 && !this.tippGenutzt ? 2 : 1;
+      this.el.classList.remove('fehler-blitz'); void this.el.offsetWidth; this.el.classList.add('fehler-blitz');
+      const f = $('div', { class: 'fehler-marke', 'aria-hidden': 'true' }, $('b', { text: '−1 🧭' }), $('span', { text: `noch ${sterneText(moeglich)}` }));
+      this.el.append(f); setTimeout(() => f.remove(), 1500);
+    }
     verloren() {
       this.vorbei = true; this.mech.stopp && this.mech.stopp();
       this.overlay('Die Fassung verloren', [
-        $('p', { text: 'Das Level beginnt neu. Wiederholen kostet keine Reisepunkte.' })
+        $('p', { text: 'Das Level beginnt neu.' })
       ], [['Neu beginnen', () => spielen(this.lv), true], ['Zur Übersicht', uebersicht]]);
     }
     schrittFertig() {
@@ -453,6 +527,7 @@
       if (this.fehler <= 1) s = 2;
       if (this.fehler === 0 && !this.tippGenutzt && !this.zuegeUeber && !this.verluste.size && (this.ruhig || !this.zeitUeber)) s = 3;
       if (this.tippGenutzt) s = Math.min(s, 2);
+      if (this.uebersprungen) s = 1;
       const alt = stand.sterne[this.lv.id] || 0;
       let perlen = this.bonusPerlen, ep = 0;
       if (alt === 0) { perlen += this.lv.belohnung.perlen + (s - 1) * REGELN.perlenProExtraStern; ep = this.lv.belohnung.ep; }
@@ -461,10 +536,12 @@
       if (window.Klang) Klang.ereignis('erfolg');
       const gg = this.lv.belohnung.gegenstand; let neuGG = null;
       if (gg) { stand.gegenstaende = stand.gegenstaende || []; if (!stand.gegenstaende.includes(gg)) { stand.gegenstaende.push(gg); neuGG = gg; } }
+      const neuMs = meilensteine(this.lv.buchId);
       speichern();
       const grund = [];
       if (this.fehler) grund.push(`${this.fehler} Fehler`);
-      if (this.tippGenutzt) grund.push('Tipp genutzt');
+      if (this.uebersprungen) grund.push('Aufgabe übersprungen');
+      else if (this.tippGenutzt) grund.push('Tipp genutzt');
       if (this.zeitUeber && !this.ruhig) grund.push('Sternzeit überschritten');
       if (this.zuegeUeber) grund.push('Zuglimit überschritten');
       grund.push(...this.verluste);
@@ -475,7 +552,8 @@
         $('p', { text: grund.length ? grund.join(' · ') : (this.ruhig ? 'Fehlerfrei (Ruhige Fahrt).' : 'Fehlerfrei und in der Zeit.') }),
         $('p', { text: `+${perlen} Perlen${ep ? ` · +${ep} EP` : ''}` }),
         neuGG ? $('p', { text: `Neuer Gegenstand: ${neuGG}` }) : null,
-        neuTi ? $('p', { text: `Neuer Titel: ${neuTi}` }) : null
+        neuTi ? $('p', { text: `Neuer Titel: ${neuTi}` }) : null,
+        neuMs.map(m => $('p', { class: 'meilenstein-neu', text: `🏅 Meilenstein: ${m.anteil === 100 ? 'Buch durchgespielt' : m.anteil + ' % des Buchs'} · +${m.perlen} Perlen` }))
       ], [['Weiter', () => aufloesung(this.lv), true], ['Nochmal', () => spielen(this.lv)]]);
     }
     overlay(titel, inhalt, knoepfe) {
@@ -530,7 +608,11 @@
         $('button', { text: `Hinweis – ${tippPreis(0)} Perlen`, disabled: stand.perlen < tippPreis(0),
           onclick: () => { o.remove(); this.zahlen(0); this.overlay('Hinweis', [$('p', { text: hinweis })], [['Weiter', () => { this.pausiert = false; }, true]]); } }),
         $('button', { text: `Einen Schritt lösen – ${tippPreis(1)} Perlen`, disabled: !kann2 || stand.perlen < tippPreis(1),
-          onclick: () => { o.remove(); this.zahlen(1); this.pausiert = false; this.mech.tipp2(); } })
+          onclick: () => { o.remove(); this.zahlen(1); this.pausiert = false; this.mech.tipp2(); } }),
+        // Ganze Aufgabe überspringen (Florian 18.12.2026): Level zählt als gelöst, aber nur mit 1 Stern
+        $('button', { text: `Aufgabe überspringen – ${tippPreis(2)} Perlen`, disabled: stand.perlen < tippPreis(2),
+          onclick: () => { o.remove(); this.zahlen(2); this.uebersprungen = true; this.pausiert = false; this.mech.stopp && this.mech.stopp(); this.geschafft(); } }),
+        $('p', { class: 'hinweis-klein', text: 'Überspringen: Die Geschichte geht weiter, das Level zählt mit 1 Stern. Später kannst du es für mehr Sterne wiederholen.' })
       ], [['Abbrechen', () => { this.pausiert = false; }]]);
     }
     zahlen(stufe) { stand.perlen -= tippPreis(stufe); this.tippGenutzt = true; speichern(); this.anzeigen(); }
@@ -558,7 +640,7 @@
       if (window.Menue) Menue.start(); else uebersicht();
     },
     // für den Zeitvertreib (js/zeitvertreib/*.js)
-    konto: { stand: () => stand, speichern, gutschrift, reisepunkte, rpText, regeln: REGELN, ersetzen, buch: buchStand },
+    konto: { stand: () => stand, speichern, gutschrift, reisepunkte, rpText, regeln: REGELN, ersetzen, buch: buchStand, autor: autorStand, autorVon, fortschritt, meilensteine, MEILENSTEINE },
     levels, freigeschaltet, aktuellesLevel, reise: lv => reise(lv), vorlesen: Vorlesen,
     zeige: el => zeige(el), meldung: (t, ms) => meldung(t, ms), uebersicht: () => uebersicht(),
     _stand: () => stand, // für Tests
