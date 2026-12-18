@@ -6,8 +6,8 @@ from drehbuch import lies
 from k04_daten import BILD, KURS6, KURS7
 from bildpfade import loesungsbild
 from kurshilfe import min_zuege
-QUELLE = sys.argv[1] if len(sys.argv) > 1 else '/mnt/project-files/knowledge/claude/drehbuch-kapitel-4.md'
-if not os.path.exists(QUELLE): QUELLE = '/mnt/project-files/entwuerfe/drehbuch-kapitel-4.md'
+QUELLE = sys.argv[1] if len(sys.argv) > 1 else '/mnt/project-files/buecher/nautilus/texte/drehbuch-kapitel-4.md'
+if not os.path.exists(QUELLE): QUELLE = '/mnt/project-files/buecher/nautilus/texte/drehbuch-kapitel-4.md'
 APP = os.path.join(HIER, '..', '..'); ZIEL = os.path.join(APP, 'levels')
 D = lies(QUELLE)
 BUCH = {1: 'Bd. 1, Kap. 15 (erster Teil)', 2: 'Bd. 1, Kap. 15 (zweiter Teil)', 3: 'Bd. 1, Kap. 16 (erster Teil)', 4: 'Bd. 1, Kap. 16 (zweiter Teil)',

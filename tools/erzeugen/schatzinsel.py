@@ -9,12 +9,12 @@ from drehbuch import lies
 from platzhalter_k02 import allgemein, marke, KOPF, W, H, X, Y
 APP = os.path.join(HIER, '..', '..'); ID = 'schatzinsel'
 ZIEL = os.path.join(APP, 'buecher', ID, 'levels'); BILDER = os.path.join(APP, 'buecher', ID, 'bilder')
-ENTWURF = '/mnt/project-files/entwuerfe/schatzinsel'
+ENTWURF = '/mnt/project-files/buecher/schatzinsel/texte'
 TEILE = {1: 'Der alte Freibeuter', 2: 'Der Schiffskoch', 3: 'Mein Abenteuer an Land', 4: 'Das Blockhaus', 5: 'Mein Abenteuer zur See', 6: 'Kapitän Silver'}
 BUCH = 'Die Schatzinsel (Übers. Heinrich Conrad)'
 
 def drehbuch(n):
-    for pfad in (f'/mnt/project-files/knowledge/claude/drehbuch-schatzinsel-teil-{n}.md', f'{ENTWURF}/drehbuch-teil-{n}.md'):
+    for pfad in (f'/mnt/project-files/buecher/schatzinsel/texte/drehbuch-schatzinsel-teil-{n}.md', f'{ENTWURF}/drehbuch-teil-{n}.md'):
         if os.path.exists(pfad): return lies(pfad), open(pfad, encoding='utf-8').read()
     raise SystemExit(f'Drehbuch Teil {n} fehlt')
 
@@ -71,6 +71,6 @@ for teil, ttitel in TEILE.items():
         json.dump(lv, open(os.path.join(ZIEL, lid + '.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
         hoer += [f'## {lid} – {titel}', '', '**Szene**', d['szene'], '', '**Auflösung**', d['aufloesung'], '', '---', '']
         anzahl += 1
-    if not os.path.exists(f'/mnt/project-files/knowledge/claude/hoertexte-schatzinsel-teil-{teil}.md'):
+    if not os.path.exists(f'/mnt/project-files/buecher/schatzinsel/texte/hoertexte-schatzinsel-teil-{teil}.md'):
         open(f'{ENTWURF}/hoertexte-teil-{teil}.md', 'w', encoding='utf-8').write('\n'.join(hoer))
 print(f'{anzahl} Level geschrieben nach buecher/{ID}/levels')
