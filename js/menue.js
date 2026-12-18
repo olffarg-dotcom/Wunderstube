@@ -20,7 +20,7 @@
     document.documentElement.dataset.ton = einst.thema === 'blau' ? 'blau' : ''; // Blau = Dunkel mit blauen Flächen (Florian 16.12.2026)
     document.documentElement.dataset.schrift = einst.schrift;
     document.documentElement.dataset.bewegung = einst.bewegung === 'wenig' || (einst.bewegung == null && window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) ? 'wenig' : 'normal';
-    const m = document.querySelector('meta[name="theme-color"]'); if (m) m.content = einst.thema === 'blau' ? '#1b2d49' : dunkel ? '#15120e' : '#1d2a33';
+    const m = document.querySelector('meta[name="theme-color"]'); if (m) m.content = einst.thema === 'blau' ? '#172843' : dunkel ? '#15120e' : '#1d2a33';
     if (window.Klang) Klang.einstellen({ ton: einst.ton, tonLaut: einst.tonLaut, musik: einst.musik, musikLaut: einst.musikLaut });
   }
   if (dunkelMq && dunkelMq.addEventListener) dunkelMq.addEventListener('change', anwenden);
