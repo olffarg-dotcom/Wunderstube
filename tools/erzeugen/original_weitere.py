@@ -14,7 +14,7 @@ Aufruf: python3 tools/erzeugen/original_weitere.py [max. Zeichen je Teil, Standa
 import glob, json, os, re, sys
 
 APP = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..'))
-QUELLE = '/mnt/project-files/knowledge'
+QUELLE = '/mnt/project-files/buecher'  # <buch>/quelle/<datei>
 MAX = int(sys.argv[1]) if len(sys.argv) > 1 else 4500
 ZAHLWORT = ['Erster', 'Zweiter', 'Dritter', 'Vierter', 'Fünfter', 'Sechster']
 
@@ -135,7 +135,7 @@ def levels(buch_id):
 
 
 def poe():
-    pfad = os.path.join(QUELLE, 'poe-band-etzel.md')
+    pfad = os.path.join(QUELLE, 'poe', 'quelle', 'poe-band-etzel.md')
     if not os.path.exists(pfad): return
     kapitel, lv = poe_lesen(pfad), levels('poe')
     anker = {}
@@ -147,7 +147,7 @@ def poe():
 
 
 def schatzinsel():
-    pfad = os.path.join(QUELLE, 'die-schatzinsel-2.md')
+    pfad = os.path.join(QUELLE, 'schatzinsel', 'quelle', 'die-schatzinsel-2.md')
     if not os.path.exists(pfad): return
     lv = levels('schatzinsel')
     # Buchteile nach Stevenson: I Kap. 1–6, II 7–12, III 13–15, IV 16–21, V 22–27, VI 28–34; Titel wie im Spiel (kapitelTitel)
@@ -199,7 +199,7 @@ def aenderungen_schreiben(pfad, kapitel):
                 ausschnitt = z[a:b]
                 zeilen.append(f'| {nr} – {kapitel[nr - 1]["titel"]} | „…{ausschnitt.replace(alt, "**" + neu + "**")}…“ |')
                 z = z[:m.start()] + neu + z[m.end():]
-    ziel = '/mnt/project-files/entwuerfe/silbersee/original-aenderungen.md'
+    ziel = '/mnt/project-files/buecher/silbersee/texte/original-aenderungen.md'
     os.makedirs(os.path.dirname(ziel), exist_ok=True)
     open(ziel, 'w', encoding='utf-8').write(
         '# Silbersee-Original: geänderte Stellen\n\nStand: 15.12.2026. Quelle: Union-Ausgabe 1894. Ersetzt ist nur das N-Wort '
@@ -209,7 +209,7 @@ def aenderungen_schreiben(pfad, kapitel):
 
 
 def silbersee():
-    pfad = os.path.join(QUELLE, 'dr-karl-may-der-schatz-im-silbersee.md')
+    pfad = os.path.join(QUELLE, 'silbersee', 'quelle', 'dr-karl-may-der-schatz-im-silbersee.md')
     if not os.path.exists(pfad): return
     kapitel, lv = silbersee_lesen(pfad), levels('silbersee')
     # † Hinweis vorab (Florian 15.12.2026: „auch vorne in deinem Hinweis“), dann die Liste der geänderten Stellen

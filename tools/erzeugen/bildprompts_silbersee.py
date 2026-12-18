@@ -1,9 +1,9 @@
 # Erzeugt die Bild-Prompts für „Der Schatz im Silbersee“ aus den **Bild:**-Zeilen der Drehbücher (drehbuch-silbersee-kapitel-01…16.md).
-# Aufruf: python3 tools/erzeugen/bildprompts_silbersee.py > /mnt/project-files/entwuerfe/bildprompts-silbersee.md
+# Aufruf: python3 tools/erzeugen/bildprompts_silbersee.py > /mnt/project-files/buecher/silbersee/texte/bildprompts-silbersee.md
 # Stil wie bildstil-v0.2 (kolorierter Holzstich), Zeit: amerikanischer Westen der 1870er Jahre; keine Künstler- oder Filmnamen.
 # Motivbeschreibung deutsch (aus dem Drehbuch), Rahmen englisch. Figuren werden an Stichwörtern erkannt.
 import os, re, glob, json
-QUELLE = ['/mnt/project-files/knowledge/claude/drehbuch-silbersee-kapitel-{:02d}.md', '/mnt/project-files/entwuerfe/silbersee/drehbuch-kapitel-{:02d}.md']
+QUELLE = ['/mnt/project-files/buecher/silbersee/texte/drehbuch-silbersee-kapitel-{:02d}.md', '/mnt/project-files/buecher/silbersee/texte/drehbuch-kapitel-{:02d}.md']
 STIL = ("19th-century wood engraving illustration in the style of classic adventure-novel book illustrations, delicately hand-colored: fine black "
         "engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette "
         "(prairie ochre, sage green, river blue-grey, faded brick red, warm browns), warm aged-paper tone in the highlights, period-accurate clothing, "

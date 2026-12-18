@@ -4,7 +4,8 @@
 # Freigegebene Fassung unter knowledge/claude/ geht vor dem Entwurf. Aufruf: python3 tools/erzeugen/hoertexte.py (auch aus tools/bundle.mjs).
 import glob, json, os, re
 APP = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..')
-QUELLEN = ['/mnt/project-files/knowledge/claude', '/mnt/project-files/entwuerfe']
+# Ablage seit 18.12.2026: ein Ordner je Buch, /mnt/project-files/buecher/<buch>/texte/ (Drehbuch, Hörtexte, Bild-Prompts)
+BUECHER_ORDNER = '/mnt/project-files/buecher'
 
 REDE = re.compile(r'^>\s*([A-ZÄÖÜ][a-zäöüß]+)\s*(?:\(([^)]*)\))?\s*:\s*(.+)$')
 # Buch → (Dateimuster, Ordner relativ zu QUELLEN): freigegebene Fassung (knowledge/claude) geht vor dem Entwurf.
@@ -48,10 +49,9 @@ def lies(pfad):
 
 for buch, (muster, unter) in BUECHER.items():
     texte, kapitel = {}, {}
-    for ordner in reversed(QUELLEN):  # Entwurf zuerst, freigegebene Fassung überschreibt
-        for o in dict.fromkeys([os.path.join(ordner, unter), ordner]):
-            for mu in muster:
-                for pfad in sorted(glob.glob(os.path.join(o, mu))): kapitel[os.path.basename(pfad)] = pfad
+    o = os.path.join(BUECHER_ORDNER, buch, 'texte')
+    for mu in muster:
+        for pfad in sorted(glob.glob(os.path.join(o, mu))): kapitel[os.path.basename(pfad)] = pfad
     for pfad in kapitel.values(): texte.update(lies(pfad))
     if not kapitel: print(f'Hörtexte {buch}: keine Dokumente gefunden, hoertexte.json bleibt unverändert'); continue
     open(os.path.join(APP, 'buecher', buch, 'hoertexte.json'), 'w', encoding='utf-8').write(
