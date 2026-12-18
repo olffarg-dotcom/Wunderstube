@@ -1,0 +1,324 @@
+/* Startseite „Meine Bibliothek“: ein altes Regal mit 5 Böden, auf denen der Leser seine Bücher und die Truhe
+   (Wunderstube) frei aufstellt – stehend, liegend oder bis zu 3 liegend gestapelt (Florian 16.–18.12.2026).
+   Gespeichert wird nur die Reihenfolge je Boden (stand.regal), die Abstände rechnet das Spiel: so berühren sich
+   die Bücher nie und alles steht gerade auf der Kante. Langer Druck startet das Ordnen; dann ziehen = verschieben,
+   antippen = drehen (stehend ↔ liegend). Daneben die Buchseite je Werk (Kurzfassung, Weiterlesen, Hörbücher, Kabinett).
+   Regal- und Truhenbild: Gemini (bilder/regal/), Buchrücken als Vorlage je Autor. Lage der Böden in Anteilen des Bildes. */
+(function () {
+  'use strict';
+  const { $, vibrieren } = Spiel.hilfen;
+  const K = Spiel.konto;
+
+  // Böden im Regalbild (Anteile der Bildhöhe): oben = Unterkante des Bretts darüber, boden = Standfläche
+  const BOEDEN = [[0.100, 0.251], [0.268, 0.419], [0.435, 0.583], [0.598, 0.746], [0.765, 0.918]];
+  const INNEN = [0.065, 0.935];          // linke/rechte Innenkante
+  const DECKEL = [2, 3, 4, 5, 7];        // sichtbare Oberseite der Bücher je Boden (Perspektive: man blickt leicht von oben)
+  const LUECKE = 6, STAPEL_MAX = 3, TRUHE = 'truhe';
+  // Buchart je Autor († bis die eigenen Rücken erzeugt sind): Vorlage, Höhe (Anteil des Fachs), Farbe der Schrift
+  const BUCHART = {
+    verne: { bild: 1, hoehe: 0.9 }, poe: { bild: 3, hoehe: 0.84 }, stevenson: { bild: 6, hoehe: 0.88 },
+    may: { bild: 2, hoehe: 0.92 }, _: { bild: 4, hoehe: 0.86 }
+  };
+  const art = w => BUCHART[w.autorId] || BUCHART._;
+  const KURZ_AUTOR = w => (w.autor || '').split(' ').pop();
+
+  // ---------- Daten ----------
+  const werke = () => (window.Buecher ? Buecher.alle() : []);
+  function regal() {
+    const st = K.stand();
+    let r = st.regal;
+    if (!r || !Array.isArray(r.boeden) || r.boeden.length !== 5) r = st.regal = { boeden: anfang(), liegend: {} };
+    r.liegend = r.liegend || {};
+    // aufräumen: Unbekanntes raus, Doppeltes raus, Fehlendes (neue Bücher) auf den ersten Boden mit Platz
+    const da = new Set(), ids = new Set([...werke().map(w => w.id), TRUHE]);
+    r.boeden = r.boeden.map(b => (Array.isArray(b) ? b : []).map(e => (Array.isArray(e) ? e : [e]).filter(id => ids.has(id) && !da.has(id) && da.add(id))).filter(e => e.length));
+    for (const id of ids) if (!da.has(id)) {
+      const i = r.boeden.findIndex((b, n) => passt(b, [id], n));
+      r.boeden[i < 0 ? 4 : i].push([id]);
+    }
+    return r;
+  }
+  // Anfangsordnung: je Autor ein Boden, solange Böden frei sind; die Truhe rechts auf den mittleren Boden
+  function anfang() {
+    const b = [[], [], [], [], []]; let n = 0, letzter = null;
+    for (const w of werke()) {
+      if (letzter && w.autorId !== letzter && n < 4 && b[n].length) n++;
+      b[n].push([w.id]); letzter = w.autorId;
+    }
+    b[Math.min(2, 4)].push([TRUHE]);
+    return b;
+  }
+
+  // ---------- Maße (in px des aktuellen Regals) ----------
+  let mass = { breite: 390, hoehe: 693 };
+  const fachHoehe = n => (BOEDEN[n][1] - BOEDEN[n][0]) * mass.hoehe;
+  const innenBreite = () => (INNEN[1] - INNEN[0]) * mass.breite;
+  const skala = () => mass.breite / 390;
+  function dicke(id) { const w = Buecher.get(id); return Math.round((31 + Math.min(13, (w ? w.levels.length : 20) / 9)) * skala()); }
+  function hoehe(id, n) { const w = Buecher.get(id); return Math.round(fachHoehe(n) * (w ? art(w).hoehe : 0.86)); }
+  // Breite eines Eintrags auf dem Boden: stehend = Dicke, liegend/Stapel = Höhe des längsten Buchs, Truhe fest
+  function breiteVon(e, n) {
+    const r = K.stand().regal || { liegend: {} };
+    if (e[0] === TRUHE) return Math.round(92 * skala());
+    if (e.length > 1 || r.liegend[e[0]]) return Math.max(...e.map(id => hoehe(id, n)));
+    return dicke(e[0]);
+  }
+  function hoeheVon(e, n) {
+    const r = K.stand().regal || { liegend: {} };
+    if (e[0] === TRUHE) return Math.round(92 * skala() * 0.82);
+    if (e.length > 1 || r.liegend[e[0]]) return e.reduce((a, id) => a + dicke(id), 0);
+    return hoehe(e[0], n);
+  }
+  function passt(boden, neu, n, ohne) {
+    const liste = boden.filter(e => e !== ohne).concat(neu ? [neu] : []);
+    const b = liste.reduce((a, e) => a + breiteVon(e, n), 0) + LUECKE * skala() * Math.max(0, liste.length - 1);
+    const h = liste.every(e => hoeheVon(e, n) <= fachHoehe(n) - 2);
+    return b <= innenBreite() - 4 && h;
+  }
+
+  // ---------- Fortschritt ----------
+  const fortschritt = id => K.fortschritt(id);
+  const begonnen = id => (Buecher.get(id) || { levels: [] }).levels.some(l => (K.stand().sterne[l.id] || 0) > 0);
+
+  // ---------- Darstellung ----------
+  let ordnen = false;
+  function start() {
+    if (window.Klang) Klang.ort('start');
+    if (window.Zeitvertreib && Zeitvertreib._anhalten) Zeitvertreib._anhalten();
+    const st = K.stand(), r = regal();
+    const schirm = $('div', { class: 'schirm bibliothek' + (ordnen ? ' ordnen' : '') });
+    const kopf = $('div', { class: 'bib-kopf' },
+      $('div', { class: 'bib-zeile' },
+        $('h1', { text: 'Meine Bibliothek' }),
+        ordnen ? $('button', { class: 'haupt bib-fertig', text: 'Fertig', onclick: () => { ordnen = false; start(); } })
+          : $('button', { 'aria-label': 'Einstellungen', class: 'zahnrad', text: '⚙', onclick: () => Menue.einstellungen(start) })),
+      ordnen ? $('p', { class: 'bib-hilfe', text: 'Ziehen zum Verschieben · Antippen zum Hinlegen oder Aufstellen · Liegende Bücher lassen sich stapeln' })
+        : $('div', { class: 'bib-knoepfe' }, weiterlesenKnopf(st), weiterhoerenKnopf(st)));
+    const bild = $('div', { class: 'regal-bild', role: 'list', 'aria-label': 'Bücherregal' });
+    schirm.append(kopf, bild, $('div', { class: 'bib-fuss' },
+      $('button', { class: 'link', text: 'ⓘ Über das Spiel', onclick: () => Menue.ueber(start) }),
+      $('button', { class: 'link', text: '✉ Rückmeldung', onclick: () => Menue.rueckmeldung('Bibliothek') })));
+    Spiel.zeige(schirm);
+    // Größe: so groß wie möglich, ohne zu scrollen (Bild 9:16)
+    const verfuegbar = schirm.clientHeight - kopf.offsetHeight - schirm.querySelector('.bib-fuss').offsetHeight - 6;
+    const breite = Math.min(schirm.clientWidth, Math.round(verfuegbar * 9 / 16));
+    mass = { breite, hoehe: Math.round(breite * 16 / 9) };
+    bild.style.width = breite + 'px'; bild.style.height = mass.hoehe + 'px';
+    r.boeden.forEach((b, n) => bild.append(bodenEl(b, n)));
+    if (!st.eingefuehrt && window.Menue) Menue.einfuehrung();
+  }
+  function bodenEl(boden, n) {
+    const el = $('div', { class: 'boden', 'data-boden': n, style: `left:${INNEN[0] * 100}%;width:${(INNEN[1] - INNEN[0]) * 100}%;top:${BOEDEN[n][0] * 100}%;height:${(BOEDEN[n][1] - BOEDEN[n][0]) * 100}%;gap:${LUECKE * skala()}px;--deckel:${Math.round(DECKEL[n] * skala())}px` });
+    boden.forEach((e, i) => el.append(eintragEl(e, n, i)));
+    return el;
+  }
+  function eintragEl(e, n, i) {
+    const r = K.stand().regal;
+    let el;
+    if (e[0] === TRUHE) {
+      el = $('button', { class: 'regal-truhe', 'aria-label': 'Die Wunderstube öffnen', style: `width:${breiteVon(e, n)}px` },
+        $('img', { src: 'bilder/regal/truhe.webp', alt: '', draggable: 'false' }));
+    } else if (e.length > 1 || r.liegend[e[0]]) {
+      el = $('div', { class: 'stapel', style: `width:${breiteVon(e, n)}px` }, e.map(id => buchEl(id, n, true)));
+    } else el = buchEl(e[0], n, false);
+    el.classList.add('eintrag'); el.dataset.boden = n; el.dataset.pos = i;
+    bedienung(el, e, n, i);
+    return el;
+  }
+  function buchEl(id, n, liegend) {
+    const w = Buecher.get(id), a = art(w), d = dicke(id), h = hoehe(id, n), p = fortschritt(id);
+    const etikett = p >= 100 ? '✓' : begonnen(id) ? `${Math.max(1, p)} %` : '';
+    const el = $('button', { class: 'regal-buch' + (liegend ? ' liegend' : ''), role: 'listitem', 'data-id': id,
+      'aria-label': `${w.titel} von ${w.autor}${etikett ? ', ' + (p >= 100 ? 'durchgespielt' : etikett + ' gelesen') : ''}`,
+      style: liegend ? `width:${h}px;height:${d}px` : `width:${d}px;height:${h}px` },
+      $('span', { class: 'ruecken', style: `background-image:url(bilder/regal/ruecken_${a.bild}.webp);${liegend ? `width:${d}px;height:${h}px` : ''}` }),
+      $('span', { class: 'r-schild' }, $('span', { class: 'r-titel', text: w.kurztitel || w.titel }), $('span', { class: 'r-autor', text: KURZ_AUTOR(w) })),
+      etikett ? $('span', { class: 'r-etikett' + (p >= 100 ? ' fertig' : ''), text: etikett }) : null);
+    return el;
+  }
+
+  // ---------- Bedienung: Tippen öffnet, langer Druck ordnet, Ziehen verschiebt ----------
+  function bedienung(el, e, n, i) {
+    let start = null, timer = null, geist = null, ziel = null, lang = false;
+    const oeffnen = ev => {
+      const b = ev && ev.target.closest && ev.target.closest('.regal-buch');
+      if (e[0] === TRUHE) { if (window.Zeitvertreib) Zeitvertreib.sammlung(); return; }
+      buchseite(b ? b.dataset.id : e[0]);
+    };
+    el.addEventListener('contextmenu', ev => ev.preventDefault());
+    el.addEventListener('pointerdown', ev => {
+      start = { x: ev.clientX, y: ev.clientY, ziel: ev.target }; lang = false;
+      try { el.setPointerCapture(ev.pointerId); } catch (_) {}
+      if (!ordnen) timer = setTimeout(() => { lang = true; ordnen = true; vibrieren(40); start = null; Spiel.konto.speichern(); startNeu(); }, 520);
+    });
+    el.addEventListener('pointermove', ev => {
+      if (!start) return;
+      const weit = Math.hypot(ev.clientX - start.x, ev.clientY - start.y);
+      if (!ordnen) { if (weit > 10) { clearTimeout(timer); start = null; } return; }
+      if (!geist && weit > 8) {
+        const r = el.getBoundingClientRect();
+        geist = el.cloneNode(true); geist.classList.add('regal-geist');
+        Object.assign(geist.style, { width: r.width + 'px', height: r.height + 'px' }); document.body.append(geist);
+        el.classList.add('wird-gezogen');
+      }
+      if (geist) {
+        geist.style.left = (ev.clientX - geist.offsetWidth / 2) + 'px'; geist.style.top = (ev.clientY - geist.offsetHeight / 2) + 'px';
+        ziel = zielBestimmen(ev.clientX, ev.clientY, e); zielZeigen(ziel);
+      }
+    });
+    const ende = (ev, abbruch) => {
+      clearTimeout(timer);
+      if (lang) { lang = false; return; }
+      if (!start) return;
+      const s = start; start = null;
+      if (geist) { geist.remove(); geist = null; el.classList.remove('wird-gezogen'); zielZeigen(null); if (!abbruch && ziel) ablegen(e, n, ziel); ziel = null; return; }
+      if (abbruch) return;
+      if (ordnen) drehen(e, n, s.ziel); else oeffnen(ev);
+    };
+    el.addEventListener('pointerup', ev => ende(ev, false));
+    el.addEventListener('pointercancel', ev => ende(ev, true));
+    el.addEventListener('keydown', ev => { if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); if (!ordnen) oeffnen(ev); } });
+  }
+  const startNeu = () => start();
+
+  // Ziel: Boden unter dem Finger, Stelle zwischen den Einträgen oder ein liegender Stapel zum Draufstapeln
+  function zielBestimmen(x, y, e) {
+    const boeden = [...document.querySelectorAll('.bibliothek .boden')];
+    let bo = boeden.find(b => { const r = b.getBoundingClientRect(); return y >= r.top - 6 && y <= r.bottom + 10; });
+    if (!bo) return null;
+    const n = +bo.dataset.boden, r = K.stand().regal;
+    const items = [...bo.querySelectorAll(':scope > .eintrag')].filter(x2 => !x2.classList.contains('wird-gezogen'));
+    const liegt = e[0] !== TRUHE && e.every(id => e.length > 1 || r.liegend[id]);
+    for (const it of items) if (it.classList.contains('stapel')) {
+      const rr = it.getBoundingClientRect();
+      if (liegt && x > rr.left + 6 && x < rr.right - 6 && y < rr.bottom && y > rr.top - 40) return { n, stapel: +it.dataset.pos, el: it };
+    }
+    let pos = items.length;
+    for (let k = 0; k < items.length; k++) { const rr = items[k].getBoundingClientRect(); if (x < rr.left + rr.width / 2) { pos = k; break; } }
+    return { n, vor: items[pos] || null, pos: items[pos] ? +items[pos].dataset.pos : null, bo };
+  }
+  let markiert = [];
+  function zielZeigen(z) {
+    markiert.forEach(m => m.classList ? m.classList.remove('ziel', 'ziel-vor', 'ziel-ende') : m.remove()); markiert = [];
+    if (!z) return;
+    if (z.el) { z.el.classList.add('ziel'); markiert.push(z.el); return; }
+    if (z.vor) { z.vor.classList.add('ziel-vor'); markiert.push(z.vor); }
+    else { z.bo.classList.add('ziel-ende'); markiert.push(z.bo); }
+  }
+  function ablegen(e, von, z) {
+    const r = regal(), quelle = r.boeden[von], alt = quelle.find(x => x.join() === e.join());
+    if (!alt) return start();
+    if (z.stapel != null) {
+      const st = r.boeden[z.n][z.stapel];
+      if (st === alt) return start();
+      if (st.length + e.length > STAPEL_MAX) { Spiel.meldung(`Höchstens ${STAPEL_MAX} Bücher übereinander`); return start(); }
+      const neu = st.concat(e);
+      if (neu.reduce((a, id) => a + dicke(id), 0) > fachHoehe(z.n) - 2 || !passt(r.boeden[z.n], null, z.n)) { Spiel.meldung('Der Stapel wird zu hoch'); return start(); }
+      quelle.splice(quelle.indexOf(alt), 1); st.push(...e);
+      e.forEach(id => { r.liegend[id] = true; });
+    } else {
+      const ziel = r.boeden[z.n];
+      if (!passt(ziel, alt, z.n, alt)) { Spiel.meldung('Kein Platz mehr auf diesem Boden'); return start(); }
+      const vorE = z.pos != null ? ziel[z.pos] : null;
+      quelle.splice(quelle.indexOf(alt), 1);
+      const at = vorE ? ziel.indexOf(vorE) : ziel.length;
+      ziel.splice(at < 0 ? ziel.length : at, 0, alt);
+    }
+    K.speichern(); start();
+  }
+  // Antippen im Ordnen-Modus: stehend ↔ liegend; ein Buch aus einem Stapel wird herausgenommen und aufgestellt
+  function drehen(e, n, getippt) {
+    if (e[0] === TRUHE) return;
+    const r = regal(), boden = r.boeden[n], alt = boden.find(x => x.join() === e.join());
+    if (!alt) return start();
+    if (alt.length > 1) {
+      const b = getippt && getippt.closest && getippt.closest('.regal-buch'), id = b ? b.dataset.id : alt[alt.length - 1];
+      const neu = [id];
+      delete r.liegend[id]; alt.splice(alt.indexOf(id), 1);
+      if (!passt(boden, neu, n)) { alt.push(id); r.liegend[id] = true; Spiel.meldung('Kein Platz zum Aufstellen auf diesem Boden'); return start(); }
+      boden.splice(boden.indexOf(alt) + 1, 0, neu);
+    } else {
+      const id = alt[0], war = !!r.liegend[id];
+      if (war) delete r.liegend[id]; else r.liegend[id] = true;
+      if (!passt(boden, null, n)) { if (war) r.liegend[id] = true; else delete r.liegend[id]; Spiel.meldung(war ? 'Kein Platz zum Aufstellen' : 'Kein Platz zum Hinlegen auf diesem Boden'); return start(); }
+    }
+    K.speichern(); start();
+  }
+
+  // ---------- Weiterlesen / Weiterhören ----------
+  function aktuellesVon(id) { const vor = Buecher.aktiv(); Buecher.waehlen(id); const l = Spiel.aktuellesLevel(); if (vor) Buecher.waehlen(vor.id); return l; }
+  function weiterlesenKnopf(st) {
+    const id = st.letztesBuch && Buecher.get(st.letztesBuch) ? st.letztesBuch : null;
+    const w = id && Buecher.get(id), l = w && aktuellesVon(id);
+    return $('button', { class: 'bib-weiter', disabled: !l, onclick: () => { if (l) lesen(id, l); } },
+      $('span', { class: 'klein', text: '📖 Weiterlesen' }),
+      $('b', { text: w ? w.kurztitel || w.titel : 'Noch kein Buch' }),
+      $('span', { class: 'klein', text: l ? `Kapitel ${l.kapitel} · ${l.titel}` : 'Tippe ein Buch an' }));
+  }
+  function letzteHoerstelle(st, nurWerk) {
+    let best = null;
+    for (const [k, p] of Object.entries(st.hoerPos || {})) {
+      const [hart, id] = k.split(':'), w = Buecher.get(id);
+      if (!w || !p || (nurWerk && id !== nurWerk)) continue;
+      if (!best || (p.wann || 0) > (best.p.wann || 0)) best = { art: hart, id, w, p };
+    }
+    return best;
+  }
+  function weiterhoerenKnopf(st) {
+    const h = letzteHoerstelle(st);
+    return $('button', { class: 'bib-weiter', disabled: !h, onclick: () => { if (h) hoeren(h); } },
+      $('span', { class: 'klein', text: '🎧 Weiterhören' }),
+      $('b', { text: h ? h.w.kurztitel || h.w.titel : 'Noch nichts gehört' }),
+      $('span', { class: 'klein', text: h ? `${h.art === 'original' ? 'Original' : 'Hörbuch'} · ${h.p.label || ''}` : 'Hörbücher auf der Buchseite' }));
+  }
+  function lesen(id, l) {
+    Menue.mitHinweis(() => { Buecher.waehlen(id); const st = K.stand(); st.letztesBuch = id; K.speichern(); Spiel.reise(l || Spiel.aktuellesLevel()); });
+  }
+  function hoeren(h) {
+    Buecher.waehlen(h.id);
+    if (h.art === 'original') {
+      const kap = (h.w.original || []).find(k => k.teile.includes(h.p.pos));
+      if (kap) return Hoerbuch.original(h.w, kap.id, h.p);
+    } else {
+      const lv = h.w.levels.find(l => l.id === String(h.p.pos).split(':')[0]);
+      if (lv) return Hoerbuch.abspielen(lv, h.p);
+    }
+    Hoerbuch.auswahl(h.art);
+  }
+
+  // ---------- Buchseite ----------
+  function buchseite(id) {
+    const w = Buecher.get(id); if (!w) return start();
+    Buecher.waehlen(id);
+    if (window.Klang) Klang.ort('geschichte', w.paket);
+    const st = K.stand(), l = Spiel.aktuellesLevel(), p = fortschritt(id), fertig = p >= 100;
+    const anzahl = w.levels.length, geloest = w.levels.filter(x => (st.sterne[x.id] || 0) > 0).length;
+    const hSpiel = (st.hoerPos || {})['spiel:' + id], hOrig = (st.hoerPos || {})['original:' + id];
+    const origFrei = !!((st.originalFrei || {})[id] || (anzahl && geloest === anzahl));
+    const bild = (w.levels[0] || {}).bild;
+    const zurueck = () => start();
+    Spiel.zeige($('div', { class: 'schirm uebersicht buchseite' },
+      $('div', { class: 'kopfzeile' },
+        $('button', { 'aria-label': 'Zur Bibliothek', text: '←', onclick: zurueck }),
+        $('span', { class: 'kopf-titel', text: 'Bibliothek' }),
+        $('button', { 'aria-label': 'Einstellungen', class: 'zahnrad', text: '⚙', onclick: () => Menue.einstellungen(() => buchseite(id)) })),
+      bild ? $('div', { class: 'bs-bild', role: 'img', 'aria-label': '', style: `background-image:url('${bild}')` }) : null,
+      $('h1', { class: 'bs-titel', text: w.titel }),
+      $('p', { class: 'bs-autor', text: [w.autor, w.jahr].filter(Boolean).join(' · ') }),
+      w.klappentext ? $('p', { class: 'bs-klappe', text: w.klappentext }) : $('p', { class: 'bs-klappe leer', text: w.untertitel || '' }),
+      $('div', { class: 'bs-knoepfe' },
+        $('button', { class: 'haupt bs-breit', onclick: () => lesen(id, l) },
+          $('span', { text: fertig ? 'Nochmal lesen' : geloest ? 'Weiterlesen' : 'Lesen beginnen' }),
+          l ? $('span', { class: 'klein', text: `Kapitel ${l.kapitel} · ${l.titel}` }) : null),
+        $('button', { class: 'bs-breit', onclick: () => { st.letztesBuch = id; K.speichern(); Spiel.uebersicht(); } },
+          $('span', { text: '📜 Kapitel' }), $('span', { class: 'klein', text: fertig ? 'durchgespielt ✓' : `${p} % · ${geloest} von ${anzahl} Abschnitten` })),
+        $('button', { disabled: !geloest, onclick: () => (hSpiel ? hoeren({ art: 'spiel', id, w, p: hSpiel }) : Hoerbuch.auswahl('spiel')) },
+          $('span', { text: '🎧 Hörbuch' }), $('span', { class: 'klein', text: !geloest ? 'erst ein Abschnitt lesen' : hSpiel ? `zuletzt: ${hSpiel.label || ''}` : 'so weit gespielt' })),
+        w.original ? $('button', { class: origFrei ? '' : 'gesperrt', onclick: () => (origFrei && hOrig ? hoeren({ art: 'original', id, w, p: hOrig }) : Hoerbuch.auswahl('original')) },
+          $('span', { text: (origFrei ? '' : '🔒 ') + 'Originalhörbuch' }), $('span', { class: 'klein', text: !origFrei ? 'noch nicht freigeschaltet' : hOrig ? `zuletzt: ${hOrig.label || ''}` : 'der ganze Buchtext' })) : null,
+        window.Kabinett ? $('button', { class: 'bs-breit', onclick: () => Kabinett.zeigen(() => buchseite(id)) },
+          $('span', { text: '🏛 Kabinett' }), $('span', { class: 'klein', text: w.autor })) : null)));
+  }
+
+  window.Regal = { start, buchseite, _regal: regal };
+})();

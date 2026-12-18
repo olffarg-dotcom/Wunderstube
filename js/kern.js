@@ -313,7 +313,7 @@
     const einst = () => window.Menue && Menue.einstellungen(uebersicht);
     zeige($('div', { class: 'schirm uebersicht' },
       $('div', { class: 'kopfzeile' },
-        $('button', { 'aria-label': 'Zur Startseite', text: '←', onclick: () => window.Menue ? Menue.start() : null }),
+        $('button', { 'aria-label': 'Zur Buchseite', text: '←', onclick: () => window.Regal ? Regal.buchseite(aktivesBuch()) : window.Menue ? Menue.start() : null }),
         window.Weltkarte && Buecher.aktiv().weltkarte ? $('button', { class: 'karte-knopf', text: '🗺 Karte', onclick: () => Weltkarte.zeigen(uebersicht) }) : $('span'),
         $('span', { class: 'kopf-rechts' },
           window.Hoerbuch ? Hoerbuch.kopfknopf() : null,

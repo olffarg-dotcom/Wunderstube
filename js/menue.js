@@ -52,6 +52,7 @@
 
   // ---------- Startseite ----------
   function start() {
+    if (window.Regal) return Regal.start(); // seit Dezember 2026: Startseite = Bücherregal (js/regal.js)
     if (window.Klang) Klang.ort('start');
     if (window.Zeitvertreib && Zeitvertreib._anhalten) Zeitvertreib._anhalten();
     const st = K.stand();

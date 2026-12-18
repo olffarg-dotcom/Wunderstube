@@ -60,7 +60,8 @@
       "original": "b1k01",
       "quellen": [
         0
-      ]
+      ],
+      "jahr": "1843"
     },
     {
       "id": "brief",
@@ -73,7 +74,8 @@
       "original": "b1k02",
       "quellen": [
         1
-      ]
+      ],
+      "jahr": "1844"
     },
     {
       "id": "maelstroem",
@@ -86,7 +88,8 @@
       "original": "b1k03",
       "quellen": [
         2
-      ]
+      ],
+      "jahr": "1841"
     }
   ],
   "autorId": "poe"
