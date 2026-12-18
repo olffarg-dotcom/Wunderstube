@@ -1,9 +1,7 @@
 // AUTOMATISCH ERZEUGT von tools/bilderliste.mjs – nicht von Hand ändern
 window.BILDERLISTE = {
- "erzeugt": "2026-12-15 18:19",
+ "erzeugt": "2026-12-18 22:08",
  "quellen": [
-  "bildprompts-poe.md",
-  "bildprompts-schatzinsel.md",
   "bildprompts-k01-k02.md",
   "bildprompts-k03.md",
   "bildprompts-k04.md",
@@ -20,9 +18,23 @@ window.BILDERLISTE = {
   "bildprompts-poe.md",
   "bildprompts-schatzinsel.md",
   "bildprompts-silbersee.md",
+  "bildprompts-zeitmaschine.md",
   "bildstil-v0.2.md"
  ],
  "bilder": [
+  {
+   "name": "ref_eloi",
+   "info": "Referenzbilder: keine · Zeitmaschine",
+   "notiz": "Motiv: Buch Kap. IV–V: etwa vier Fuß, purpurne Tunika mit Ledergürtel, Sandalen, Beine bis zum Knie nackt, gleiche weiche Gesichter. Weitere Farben †.",
+   "prompt": "19th-century wood engraving illustration in the style of classic scientific-romance book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (warm lamplight amber and mahogany brown for the Victorian rooms; faded marble white, verdigris green, soft violet and pale gold for the overgrown garden world of the far future; deep dull red for the dying sun), warm aged-paper tone in the highlights. Character reference: a single figure, full body, standing, front view, plain light paper background, no scenery. The little people of the year 802,701 (Eloi), slight, graceful, about four feet tall, all with the same soft faces, curly hair, small ears, small red mouths, pointed chins and large mild eyes, soft tunics in bright colours (purple, saffron, sea green) with leather belts and sandals, legs bare to the knee, flowers in their hair. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, corpses, gore, horror, skeletons of humans, detailed monsters, steampunk gadgets and goggles, rockets, spaceships, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces, cluttered composition.",
+   "quelle": "bildprompts-zeitmaschine.md",
+   "stand": "16.12.2026 (Entwurf)",
+   "abschnitt": "1. Referenzen",
+   "art": "Referenz",
+   "kapitel": 0,
+   "ordner": "bilder/kap00/",
+   "status": "fehlt"
+  },
   {
    "name": "ref_lieutenant",
    "info": "Referenzbilder: keine",
@@ -31,6 +43,45 @@ window.BILDERLISTE = {
    "quelle": "bildstil-v0.2.md",
    "stand": "12.12.2026 (ergänzt: Nautilus-Kleidung, Lieutenant, Besatzung, Nautilus nach Kap. 7/14)",
    "abschnitt": "6. Referenzbilder (erzeugt 24.11.2026)",
+   "art": "Referenz",
+   "kapitel": 0,
+   "ordner": "bilder/kap00/",
+   "status": "fehlt"
+  },
+  {
+   "name": "ref_maschine",
+   "info": "Referenzbilder: keine · Zeitmaschine",
+   "notiz": "Motiv: Buch Kap. II/IV/XIV: Messing, Nickel, Elfenbein, gewundene Kristall-/Quarzstangen, Sattel, zwei kleine Hebel, Zifferblätter. Form im Einzelnen †; keine Film-Ähnlichkeit.",
+   "prompt": "19th-century wood engraving illustration in the style of classic scientific-romance book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (warm lamplight amber and mahogany brown for the Victorian rooms; faded marble white, verdigris green, soft violet and pale gold for the overgrown garden world of the far future; deep dull red for the dying sun), warm aged-paper tone in the highlights. Object reference: the object alone, three-quarter view, plain light paper background, no people, no scenery. The Time Machine: a squat, delicate frame of polished brass and nickel with parts of ivory and twisted rods of rock crystal, a leather saddle in the middle, two small levers in front of the saddle, a small panel with four little round dials, no wheels. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, corpses, gore, horror, skeletons of humans, detailed monsters, steampunk gadgets and goggles, rockets, spaceships, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces, cluttered composition.",
+   "quelle": "bildprompts-zeitmaschine.md",
+   "stand": "16.12.2026 (Entwurf)",
+   "abschnitt": "1. Referenzen",
+   "art": "Referenz",
+   "kapitel": 0,
+   "ordner": "bilder/kap00/",
+   "status": "fehlt"
+  },
+  {
+   "name": "ref_weena",
+   "info": "Referenzbilder: keine · Zeitmaschine",
+   "notiz": "Motiv: Buch Kap. IV–V/VIII: etwa vier Fuß groß, kindhaft, lockiges Haar, kleine Ohren, kleiner roter Mund, spitzes Kinn, große milde Augen. Weißes Gewand mit Goldrand †.",
+   "prompt": "19th-century wood engraving illustration in the style of classic scientific-romance book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (warm lamplight amber and mahogany brown for the Victorian rooms; faded marble white, verdigris green, soft violet and pale gold for the overgrown garden world of the far future; deep dull red for the dying sun), warm aged-paper tone in the highlights. Character reference: a single figure, full body, standing, front view, plain light paper background, no scenery. Weena, a slight, delicate young woman of the far future, only about four feet tall, childlike in build and manner, curly hair, remarkably small ears, a small red mouth and a pointed chin, large mild eyes, a soft white robe with a thin gold border and sandals, often with flowers. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, corpses, gore, horror, skeletons of humans, detailed monsters, steampunk gadgets and goggles, rockets, spaceships, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces, cluttered composition.",
+   "quelle": "bildprompts-zeitmaschine.md",
+   "stand": "16.12.2026 (Entwurf)",
+   "abschnitt": "1. Referenzen",
+   "art": "Referenz",
+   "kapitel": 0,
+   "ordner": "bilder/kap00/",
+   "status": "fehlt"
+  },
+  {
+   "name": "ref_zeitreisender",
+   "info": "Referenzbilder: keine · Zeitmaschine",
+   "notiz": "Motiv: Buch Kap. I: graue Augen, meist blasses Gesicht, hagerer Zeigefinger. Alter, Haar, Bartlosigkeit und Kleidung (Gehrock, Weste) †.",
+   "prompt": "19th-century wood engraving illustration in the style of classic scientific-romance book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (warm lamplight amber and mahogany brown for the Victorian rooms; faded marble white, verdigris green, soft violet and pale gold for the overgrown garden world of the far future; deep dull red for the dying sun), warm aged-paper tone in the highlights. Character reference: a single figure, full body, standing, front view, plain light paper background, no scenery. The Time Traveller, a lean Victorian gentleman scientist of about forty, usually pale face, grey eyes, thin bony hands, short dark hair and clean-shaven face, dark frock coat, waistcoat, white shirt with a soft collar, no hat. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, corpses, gore, horror, skeletons of humans, detailed monsters, steampunk gadgets and goggles, rockets, spaceships, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces, cluttered composition.",
+   "quelle": "bildprompts-zeitmaschine.md",
+   "stand": "16.12.2026 (Entwurf)",
+   "abschnitt": "1. Referenzen",
    "art": "Referenz",
    "kapitel": 0,
    "ordner": "bilder/kap00/",
