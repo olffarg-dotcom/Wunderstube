@@ -569,11 +569,11 @@ body.hb-mini-an #spiel .schirm { bottom: calc(58px + env(safe-area-inset-bottom)
   background: linear-gradient(#efe4c8, #cdbb92); border-radius: 2px 2px 0 0; }
 .regal-buch .ruecken { position: absolute; inset: 0; background: center / 100% 100% no-repeat; border-radius: 2px; }
 .regal-buch.liegend .ruecken { inset: auto; left: 50%; top: 50%; width: auto; transform: translate(-50%, -50%) rotate(90deg); background-size: 100% 100%; }
-.r-schild { position: absolute; left: 50%; top: 9%; bottom: 19%; transform: translateX(-50%); display: flex; flex-direction: row-reverse; gap: 1px;
-  writing-mode: vertical-rl; padding: 4px 1px; background: rgba(25, 12, 4, .82); border: 1px solid #b8914a; border-radius: 2px; max-width: 90%; overflow: hidden; }
+.r-schild { position: absolute; left: 50%; top: 7%; bottom: 19%; transform: translateX(-50%); display: flex; flex-direction: column; align-items: center; gap: 1px;
+  writing-mode: vertical-rl; padding: 4px 1px; background: rgba(25, 12, 4, .82); border: 1px solid #b8914a; border-radius: 2px; max-width: 94%; overflow: hidden; justify-content: space-between; }
 .r-schild > span { transform: rotate(180deg); }
 .r-titel { font-size: 9px; line-height: 1.05; color: #f4dc98; font-family: Georgia, serif; text-align: center; }
-.r-autor { font-size: 7px; letter-spacing: .5px; text-transform: uppercase; color: #d9b45f; font-family: Georgia, serif; text-align: center; }
+.r-autor { font-size: 6.5px; letter-spacing: .3px; text-transform: uppercase; color: #d9b45f; font-family: Georgia, serif; text-align: center; white-space: nowrap; }
 .r-etikett { position: absolute; left: 50%; bottom: 4%; transform: translateX(-50%); min-width: 70%; text-align: center; font: bold 8.5px/1.2 Arial, sans-serif;
   color: #2b1a08; background: #efe2c4; border-radius: 2px; padding: 1px 1px; box-shadow: 0 1px 2px rgba(0,0,0,.5); white-space: nowrap; }
 .r-etikett.fertig { color: #2f6b2a; font-size: 11px; }

@@ -179,7 +179,13 @@
     };
     el.addEventListener('pointerup', ev => ende(ev, false));
     el.addEventListener('pointercancel', ev => ende(ev, true));
-    el.addEventListener('keydown', ev => { if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); if (!ordnen) oeffnen(ev); } });
+    // Tastatur (auch ohne Ziehen): Enter öffnet bzw. dreht; im Ordnen-Modus Pfeile ← → verschieben, ↑ ↓ wechseln den Boden
+    el.addEventListener('keydown', ev => {
+      if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); if (ordnen) drehen(e, n, ev.target); else oeffnen(ev); return; }
+      if (!ordnen) return;
+      const schritt = { ArrowLeft: [0, -1], ArrowRight: [0, 1], ArrowUp: [-1, 0], ArrowDown: [1, 0] }[ev.key];
+      if (schritt) { ev.preventDefault(); verschieben(e, n, schritt); }
+    });
   }
   const startNeu = () => start();
 
@@ -227,6 +233,19 @@
       ziel.splice(at < 0 ? ziel.length : at, 0, alt);
     }
     K.speichern(); start();
+  }
+  function verschieben(e, n, [db, dp]) {
+    const r = regal(), boden = r.boeden[n], alt = boden.find(x => x.join() === e.join()); if (!alt) return;
+    const i = boden.indexOf(alt);
+    if (dp) { const j = i + dp; if (j < 0 || j >= boden.length) return; boden.splice(i, 1); boden.splice(j, 0, alt); }
+    else {
+      const z = n + db; if (z < 0 || z > 4) return;
+      if (!passt(r.boeden[z], alt, z)) { Spiel.meldung('Kein Platz mehr auf diesem Boden'); return; }
+      boden.splice(i, 1); r.boeden[z].push(alt); n = z;
+    }
+    K.speichern(); start();
+    const neu = document.querySelector(`.bibliothek .boden[data-boden="${n}"] .eintrag[data-pos="${r.boeden[n].indexOf(alt)}"]`);
+    if (neu) (neu.matches('button') ? neu : neu.querySelector('button')).focus();
   }
   // Antippen im Ordnen-Modus: stehend ↔ liegend; ein Buch aus einem Stapel wird herausgenommen und aufgestellt
   function drehen(e, n, getippt) {
