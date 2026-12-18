@@ -20,6 +20,13 @@
       this.vorfuehren();
     }
     get laenge() { return this.sd.runden[this.runde]; }
+    weiterTippen(i) {
+      return new Promise(ok => {
+        const k = $('button', { class: 'haupt abfolge-weiter', text: i + 1 < this.laenge ? `Weiter (${i + 1}/${this.laenge})` : 'Fertig angesehen',
+          onclick: () => { k.remove(); ok(); } });
+        this.elStatus.after(k);
+      });
+    }
     el(i) { return this.els[this.karten.findIndex(k => k.i === i)]; }
     async vorfuehren() {
       this.sperre = true; this.eingabe = 0;
@@ -29,7 +36,9 @@
       for (let i = 0; i < this.laenge; i++) {
         while (this.ctx.pausiert) { if (this.weg) return; await warte(200); }
         const e = this.el(i); e.classList.add('leuchten');
-        await warte(this.dauer); e.classList.remove('leuchten');
+        if (this.ctx.ruhig) await this.weiterTippen(i); // Ruhige Fahrt: jede Karte bleibt, bis man weitertippt
+        else await warte(this.dauer);
+        e.classList.remove('leuchten');
         await warte(250);
       }
       if (this.weg) return;

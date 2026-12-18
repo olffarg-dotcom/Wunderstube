@@ -4,14 +4,41 @@
   "untertitel": "nach Robert Louis Stevenson",
   "uebersetzung": "Heinrich Conrad",
   "autor": "Robert Louis Stevenson",
-  "gratisKapitel": [1],
+  "gratisKapitel": [
+    1
+  ],
   "levelQuelle": "buecher/schatzinsel/levels",
   "bilderOrdner": "buecher/schatzinsel/bilder",
   "weltkarte": false,
   "originalCodeHash": "6601f327e7e589a1e74b6d309599b28b865b26604c87750c379e68aeeac9b9a5",
-  "raenge": [[0, "Schiffsjunge", "⚓"], [1500, "Matrose", "⛵"], [3500, "Steuermann", "🧭"], [6000, "Schatzfinder", "♛"]],
+  "raenge": [
+    [
+      0,
+      "Schiffsjunge",
+      "⚓"
+    ],
+    [
+      1500,
+      "Matrose",
+      "⛵"
+    ],
+    [
+      3500,
+      "Steuermann",
+      "🧭"
+    ],
+    [
+      6000,
+      "Schatzfinder",
+      "♛"
+    ]
+  ],
   "quelleText": "Deutsche Übersetzung von Heinrich Conrad (Hesse und Becker Verlag).",
   "quellen": [
-    {"titel": "Die Schatzinsel", "url": "https://projekt-gutenberg.org/authors/robert-louis-stevenson/books/die-schatzinsel-2"}
-  ]
+    {
+      "titel": "Die Schatzinsel",
+      "url": "https://projekt-gutenberg.org/authors/robert-louis-stevenson/books/die-schatzinsel-2"
+    }
+  ],
+  "autorId": "stevenson"
 }

@@ -4,16 +4,90 @@
   "untertitel": "nach Edgar Allan Poe",
   "uebersetzung": "Gisela Etzel",
   "autor": "Edgar Allan Poe",
-  "gratisKapitel": [1],
+  "gratisKapitel": [
+    1
+  ],
   "levelQuelle": "buecher/poe/levels",
   "bilderOrdner": "buecher/poe/bilder",
   "weltkarte": false,
   "originalCodeHash": "9cf51781a59a62fca01ffb5eaf96da4cca0e6eef1c812930591c45ec5f933a2b",
-  "raenge": [[0, "Spurenleser", "🔍"], [1500, "Schatzsucher", "🪲"], [4000, "Rätsellöser", "🗝"], [8000, "Meisterdetektiv", "♛"]],
+  "raenge": [
+    [
+      0,
+      "Spurenleser",
+      "🔍"
+    ],
+    [
+      1500,
+      "Schatzsucher",
+      "🪲"
+    ],
+    [
+      4000,
+      "Rätsellöser",
+      "🗝"
+    ],
+    [
+      8000,
+      "Meisterdetektiv",
+      "♛"
+    ]
+  ],
   "quelleText": "Deutsche Übersetzung von Gisela Etzel.",
   "quellen": [
-    {"titel": "Der Goldkäfer", "url": "https://projekt-gutenberg.org/authors/edgar-allan-poe/books/der-goldkaefer"},
-    {"titel": "Der entwendete Brief", "url": "https://projekt-gutenberg.org/authors/edgar-allan-poe/books/der-entwendete-brief"},
-    {"titel": "Hinab in den Maelström", "url": "https://projekt-gutenberg.org/authors/edgar-allan-poe/books/hinab-in-den-maelstroem"}
-  ]
+    {
+      "titel": "Der Goldkäfer",
+      "url": "https://projekt-gutenberg.org/authors/edgar-allan-poe/books/der-goldkaefer"
+    },
+    {
+      "titel": "Der entwendete Brief",
+      "url": "https://projekt-gutenberg.org/authors/edgar-allan-poe/books/der-entwendete-brief"
+    },
+    {
+      "titel": "Hinab in den Maelström",
+      "url": "https://projekt-gutenberg.org/authors/edgar-allan-poe/books/hinab-in-den-maelstroem"
+    }
+  ],
+  "werke": [
+    {
+      "id": "goldkaefer",
+      "titel": "Der Goldkäfer",
+      "kurztitel": "Der Goldkäfer",
+      "kapitel": [
+        1,
+        1
+      ],
+      "original": "b1k01",
+      "quellen": [
+        0
+      ]
+    },
+    {
+      "id": "brief",
+      "titel": "Der entwendete Brief",
+      "kurztitel": "Der Brief",
+      "kapitel": [
+        2,
+        2
+      ],
+      "original": "b1k02",
+      "quellen": [
+        1
+      ]
+    },
+    {
+      "id": "maelstroem",
+      "titel": "Hinab in den Maelström",
+      "kurztitel": "Maelström",
+      "kapitel": [
+        3,
+        3
+      ],
+      "original": "b1k03",
+      "quellen": [
+        2
+      ]
+    }
+  ],
+  "autorId": "poe"
 }
