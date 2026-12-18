@@ -261,6 +261,11 @@ button.begriff { display: inline; min-height: 0; min-width: 0; padding: 0; borde
   --haupt-bg: #c9a957; --haupt-fg: #1d1710; --hell: #332c23; --gut-hell: #2e4632; --schlecht-hell: #552a24; --gold-flaeche: #4a3d1f;
   --gold: #d1ad55; --gold-schrift: #d1ad55; color-scheme: dark;
 }
+/* Blau (Einstellungen → Darstellung): wie Dunkel, aber mit dunkelblauen, klar als Blau erkennbaren Flächen */
+:root[data-ton="blau"] {
+  --flaeche: #22385a; --flaeche2: #2c4670; --glas: rgba(30, 50, 82, .95); --glas2: rgba(40, 64, 102, .94);
+  --schrift: #eee4cc; --schrift-hell: #b9c4d8; --rand: #8fa6c8; --rand-hell: #5f7699; --hell: #2a4268; --gold-flaeche: #3c4a5e;
+}
 :root[data-thema="dunkel"] .bild.dunkel::after { background: rgba(5, 8, 10, .68); }
 :root[data-thema="dunkel"] .weichenkurs .stueck path { stroke: #b5a68a; }
 :root[data-thema="dunkel"] .weichenkurs .zelle.fliesst .stueck path { stroke: #7fb3d1; }

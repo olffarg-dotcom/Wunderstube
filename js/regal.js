@@ -14,10 +14,12 @@
   const INNEN = [0.065, 0.935];          // linke/rechte Innenkante
   const DECKEL = [2, 3, 4, 5, 7];        // sichtbare Oberseite der Bücher je Boden (Perspektive: man blickt leicht von oben)
   const LUECKE = 6, STAPEL_MAX = 3, TRUHE = 'truhe';
-  // Buchart je Autor († bis die eigenen Rücken erzeugt sind): Vorlage, Höhe (Anteil des Fachs), Farbe der Schrift
+  // Buchart je Autor (Gemini-Rücken bilder/regal/ruecken_<name>.webp, 18.12.2026): Bild und Höhe (Anteil des Fachs)
   const BUCHART = {
-    verne: { bild: 1, hoehe: 0.9 }, poe: { bild: 3, hoehe: 0.84 }, stevenson: { bild: 6, hoehe: 0.88 },
-    may: { bild: 2, hoehe: 0.92 }, _: { bild: 4, hoehe: 0.86 }
+    verne: { bild: 'verne', hoehe: 0.88 }, poe: { bild: 'poe', hoehe: 0.93 }, stevenson: { bild: 'stevenson', hoehe: 0.84 },
+    may: { bild: 'may', hoehe: 0.9 }, wells: { bild: 'wells', hoehe: 0.86 }, lovecraft: { bild: 'lovecraft', hoehe: 0.7 },
+    twain: { bild: 'twain', hoehe: 0.86 }, defoe: { bild: 'defoe', hoehe: 0.9 }, lasswitz: { bild: 'lasswitz', hoehe: 0.9 },
+    _: { bild: 'allgemein1', hoehe: 0.86 } // allgemein1–3: Vorlagen für eigene Bücher
   };
   const art = w => BUCHART[w.autorId] || BUCHART._;
   const KURZ_AUTOR = w => (w.autor || '').split(' ').pop();

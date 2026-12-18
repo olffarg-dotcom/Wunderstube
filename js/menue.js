@@ -15,11 +15,12 @@
   const merken = () => { try { localStorage.setItem(EINST, JSON.stringify(einst)); } catch (e) { /* privat */ } };
   const dunkelMq = window.matchMedia ? matchMedia('(prefers-color-scheme: dark)') : null;
   function anwenden() {
-    const dunkel = einst.thema === 'dunkel' || (einst.thema === 'system' && dunkelMq && dunkelMq.matches);
+    const dunkel = einst.thema === 'dunkel' || einst.thema === 'blau' || (einst.thema === 'system' && dunkelMq && dunkelMq.matches);
     document.documentElement.dataset.thema = dunkel ? 'dunkel' : 'hell';
+    document.documentElement.dataset.ton = einst.thema === 'blau' ? 'blau' : ''; // Blau = Dunkel mit blauen Flächen (Florian 16.12.2026)
     document.documentElement.dataset.schrift = einst.schrift;
     document.documentElement.dataset.bewegung = einst.bewegung === 'wenig' || (einst.bewegung == null && window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) ? 'wenig' : 'normal';
-    const m = document.querySelector('meta[name="theme-color"]'); if (m) m.content = dunkel ? '#15120e' : '#1d2a33';
+    const m = document.querySelector('meta[name="theme-color"]'); if (m) m.content = einst.thema === 'blau' ? '#1b2d49' : dunkel ? '#15120e' : '#1d2a33';
     if (window.Klang) Klang.einstellen({ ton: einst.ton, tonLaut: einst.tonLaut, musik: einst.musik, musikLaut: einst.musikLaut });
   }
   if (dunkelMq && dunkelMq.addEventListener) dunkelMq.addEventListener('change', anwenden);
@@ -236,7 +237,7 @@
         'vibrate' in navigator ? schalter('e-vib', 'Vibration bei Fehlern', null, einst.vibration, v => Einst.setzen('vibration', v)) : null),
       sek('Darstellung',
         schalter('e-bewegung', 'Weniger Bewegung', 'keine Animationen', einst.bewegung === 'wenig', v => Einst.setzen('bewegung', v ? 'wenig' : 'normal')),
-        wahl('thema', [['hell', 'Hell'], ['dunkel', 'Dunkel'], ['system', 'Wie das Gerät']], einst.thema, v => Einst.setzen('thema', v)),
+        wahl('thema', [['hell', 'Hell'], ['dunkel', 'Dunkel'], ['blau', 'Blau'], ['system', 'Wie das Gerät']], einst.thema, v => Einst.setzen('thema', v)),
         $('h3', { text: 'Schriftgröße' }),
         wahl('schrift', [['normal', 'Normal'], ['gross', 'Groß']], einst.schrift, v => Einst.setzen('schrift', v))),
       window.Klang ? sek('Töne',
