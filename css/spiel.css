@@ -603,3 +603,6 @@ body.hb-mini-an #spiel .schirm { bottom: calc(58px + env(safe-area-inset-bottom)
 .buchseite .bs-knoepfe .klein { font-size: 12px; opacity: .8; }
 .buchseite .bs-breit { grid-column: 1 / 3; }
 .buchseite .gesperrt { opacity: .65; }
+.karton.register { max-height: 82vh; overflow-y: auto; text-align: left; }
+.karton.register h3 { margin: 12px 0 4px; }
+.reg-eintrag { margin: 6px 0; } .reg-eintrag p { margin: 2px 0 0; font-size: 14px; line-height: 1.35; }

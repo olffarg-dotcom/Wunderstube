@@ -52,6 +52,10 @@
         if (b.kapitelGroesse) werk.kapitelGroesse = Object.fromEntries(Object.entries(b.kapitelGroesse)
           .filter(([n]) => +n >= von && +n <= bis).map(([n, g]) => [String(n - versatz), g]));
         if (b.original && w.original) werk.original = b.original.filter(k => k.id.startsWith(w.original));
+        if (b.register) { // Einträge dieses Werks und der Werke davor (Teil II kennt die Figuren aus Teil I)
+          const bisher = new Set(b.levels.filter(l => l.kapitel <= bis && (w.fortsetzung || l.kapitel >= von)).map(l => l.id));
+          werk.register = b.register.filter(e => bisher.has(e.ab));
+        }
         if (w.quellen && b.quellen) werk.quellen = w.quellen.map(i => b.quellen[i]);
         if (w.original && b.audioGroesse && b.original) { // Anteil am Original-Hörbuch nach Textlänge
           const z = l => l.reduce((a, k) => a + k.zeichen, 0), anteil = z(werk.original) / (z(b.original) || 1);

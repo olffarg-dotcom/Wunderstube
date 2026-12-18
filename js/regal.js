@@ -337,8 +337,25 @@
           $('span', { text: '🎧 Hörbuch' }), $('span', { class: 'klein', text: !geloest ? 'erst ein Abschnitt lesen' : hSpiel ? `zuletzt: ${hSpiel.label || ''}` : 'so weit gespielt' })),
         w.original ? $('button', { class: origFrei ? '' : 'gesperrt', onclick: () => (origFrei && hOrig ? hoeren({ art: 'original', id, w, p: hOrig }) : Hoerbuch.auswahl('original')) },
           $('span', { text: (origFrei ? '' : '🔒 ') + 'Originalhörbuch' }), $('span', { class: 'klein', text: !origFrei ? 'noch nicht freigeschaltet' : hOrig ? `zuletzt: ${hOrig.label || ''}` : 'der ganze Buchtext' })) : null,
+        (w.register || []).length ? $('button', { class: 'bs-breit', onclick: () => register(w) },
+          $('span', { text: '👥 Personen & Orte' }), $('span', { class: 'klein', text: 'wer war das noch?' })) : null,
         window.Kabinett ? $('button', { class: 'bs-breit', onclick: () => Kabinett.zeigen(() => buchseite(id)) },
           $('span', { text: '🏛 Kabinett' }), $('span', { class: 'klein', text: w.autor })) : null)));
+  }
+
+  // Personen- und Ortsregister: ein Eintrag erscheint erst, wenn man das Level erreicht hat, in dem er vorkommt (kein Vorgriff)
+  function register(w) {
+    const st = K.stand(), lv = Buecher.alle().flatMap(x => x.levels);
+    const erreicht = ab => { const i = lv.findIndex(l => l.id === ab); return i >= 0 && ((st.sterne[ab] || 0) > 0 || i === 0 || lv[i].level === 1 && lv[i].kapitel === 1 || (st.sterne[lv[i - 1].id] || 0) > 0); };
+    const da = w.register.filter(e => erreicht(e.ab)), fehlt = w.register.length - da.length;
+    const gruppe = (art, titel) => { const l = da.filter(e => e.art === art); return l.length ? [$('h3', { text: titel }), ...l.map(e => $('div', { class: 'reg-eintrag' }, $('b', { text: e.name }), $('p', { text: e.text })))] : null; };
+    const o = $('div', { class: 'overlay', role: 'dialog', 'aria-label': 'Personen und Orte' },
+      $('div', { class: 'karton register' }, $('h2', { text: 'Personen & Orte' }), $('p', { class: 'hinweis-klein', text: w.titel }),
+        ...(gruppe('person', 'Personen') || []), ...(gruppe('ort', 'Orte und Schiffe') || []),
+        da.length ? null : $('p', { text: 'Noch niemand – beginne zu lesen.' }),
+        fehlt ? $('p', { class: 'hinweis-klein', text: `${fehlt} weitere Einträge erscheinen, sobald sie in der Geschichte vorkommen.` }) : null,
+        $('button', { class: 'haupt', text: 'Schließen', onclick: () => o.remove() })));
+    document.getElementById('spiel').append(o);
   }
 
   window.Regal = { start, buchseite, _regal: regal };

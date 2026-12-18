@@ -1,0 +1,108 @@
+[
+ {
+  "name": "Cornel",
+  "art": "person",
+  "suche": [
+   "Cornel"
+  ],
+  "text": "Anführer einer Bande von Tramps auf dem Dampfer."
+ },
+ {
+  "name": "Großer Bär und Kleiner Bär",
+  "art": "person",
+  "suche": [
+   "Kleiner Bär",
+   "Großer Bär"
+  ],
+  "text": "Vater und Sohn vom Volk der Tonkawa."
+ },
+ {
+  "name": "Old Firehand",
+  "art": "person",
+  "suche": [
+   "Old Firehand"
+  ],
+  "text": "Ein riesiger, berühmter Westmann, vor dessen Namen selbst Tramps zurückweichen."
+ },
+ {
+  "name": "Tante Droll",
+  "art": "person",
+  "suche": [
+   "Tante Droll"
+  ],
+  "text": "Eine seltsame Gestalt in einem frauenähnlichen Gewand, mit hoher Fistelstimme."
+ },
+ {
+  "name": "Der Lord",
+  "art": "person",
+  "suche": [
+   "Castlepool"
+  ],
+  "text": "Ein Lord von Schloss Castlepool in Schottland, der den Westen bereist."
+ },
+ {
+  "name": "Humply-Bill und Gunstick-Uncle",
+  "art": "person",
+  "suche": [
+   "Humply"
+  ],
+  "text": "Zwei Westmänner, die immer zusammen reisen."
+ },
+ {
+  "name": "Butler",
+  "art": "person",
+  "suche": [
+   "Butler"
+  ],
+  "text": "Ein Mann, der mit Frau und Tochter Ellen in den Westen reist."
+ },
+ {
+  "name": "Winnetou",
+  "art": "person",
+  "suche": [
+   "Winnetou"
+  ],
+  "text": "Ein Häuptling der Apachen."
+ },
+ {
+  "name": "Old Shatterhand",
+  "art": "person",
+  "suche": [
+   "Old Shatterhand"
+  ],
+  "text": "Ein berühmter Westmann, Winnetous Freund."
+ },
+ {
+  "name": "Hobble-Frank",
+  "art": "person",
+  "suche": [
+   "Hobble-Frank",
+   "Frank"
+  ],
+  "text": "Ein Westmann aus Moritzburg in Sachsen, der gern gelehrt redet."
+ },
+ {
+  "name": "Arkansas",
+  "art": "ort",
+  "suche": [
+   "Arkansas"
+  ],
+  "text": "Fluss, auf dem die Geschichte mit einer Dampferfahrt beginnt."
+ },
+ {
+  "name": "Der Silbersee",
+  "art": "ort",
+  "suche": [
+   "Silbersee"
+  ],
+  "text": "Ein großes Felsenwasser oben im Gebirge."
+ },
+ {
+  "name": "Utahs",
+  "art": "ort",
+  "suche": [
+   "Utahs"
+  ],
+  "text": "Indianervolk in den Bergen."
+ }
+]

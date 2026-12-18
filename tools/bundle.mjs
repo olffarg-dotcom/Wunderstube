@@ -59,7 +59,15 @@ for (const id of readdirSync(join(root, 'buecher'))) {
   const original = existsSync(oPfad) ? JSON.parse(readFileSync(oPfad, 'utf8')) : null;
   const originalAudio = {};
   if (original) for (const f of readdirSync(odir)) { const m = f.match(/^(b\d+k\d+_\d+)\.(m4a|mp3|ogg|opus)$/); if (m) originalAudio[m[1]] = `buecher/${id}/original/${f}`; }
-  const buch = Object.assign({}, meta, {
+  // Personen- und Ortsregister (buecher/<id>/register.json, von Hand): erstes Level, in dem ein Suchwort vorkommt → „ab“
+  const rPfad = join(root, 'buecher', id, 'register.json');
+  const register = existsSync(rPfad) ? JSON.parse(readFileSync(rPfad, 'utf8')).map(e => {
+    const w = e.werk && (meta.werke || []).find(x => x.id === e.werk); // nur in den Kapiteln dieses Werks suchen
+    const l = levels.find(x => { if (w && (x.kapitel < w.kapitel[0] || x.kapitel > w.kapitel[1])) return false; const t = JSON.stringify(x); return e.suche.some(s => t.includes(s)); });
+    if (!l) console.log(`Register ${id}: „${e.name}“ kommt in keinem Level vor`);
+    return l ? { name: e.name, art: e.art, text: e.text, ab: l.id } : null;
+  }).filter(Boolean) : null;
+  const buch = Object.assign({}, meta, register ? { register } : {}, {
     kapitelGroesse: groessen, audio, bilderKlein, original, originalAudio,
     // Gesamtgröße der Aufnahmen (für Einstellungen → Speicherplatz: „nicht geladen, ca. … MB“)
     audioGroesse: {
