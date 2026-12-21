@@ -1,0 +1,121 @@
+{
+ "id": "in_l06",
+ "kapitel": 10,
+ "kapitelTitel": "Die stille Stadt",
+ "level": 3,
+ "titel": "Rundgang",
+ "buch": "Schatten über Innsmouth (H. P. Lovecraft)",
+ "bild": "buecher/lovecraft/bilder/in_06_rundgang.webp",
+ "szene": "Mit dem Plan in der Tasche ging der Reisende los. Ganze Straßen standen leer. Schwarze Fensterlöcher starrten ihn an. Keine Katze, kein Hund, nirgends. Und doch hörte er etwas: ein Knarren, ein Huschen, heisere Laute. Am lautesten war es hinter den Häusern, die ganz fest vernagelt waren. Er ging schneller. Immer hatte er das Gefühl, dass ihn jemand beobachtete.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Führe den Reisenden durch die Stadt.",
+   "breite": 7,
+   "hoehe": 10,
+   "wegpunkte": [
+    {
+     "x": 3,
+     "y": 5,
+     "name": "Großer Platz"
+    },
+    {
+     "x": 5,
+     "y": 8,
+     "name": "Hafenstraße"
+    },
+    {
+     "x": 1,
+     "y": 2,
+     "name": "Herrenhäuser an der Washington Street"
+    },
+    {
+     "x": 5,
+     "y": 0,
+     "name": "Feuerwache"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 4,
+     "y": 6,
+     "kurz": "B",
+     "name": "Eingestürzte Brücke"
+    },
+    {
+     "x": 4,
+     "y": 7,
+     "kurz": "B",
+     "name": "Eingestürzte Brücke"
+    },
+    {
+     "x": 3,
+     "y": 7,
+     "kurz": "B",
+     "name": "Eingestürzte Brücke"
+    },
+    {
+     "x": 2,
+     "y": 4,
+     "kurz": "K",
+     "name": "Kirche mit der schwarzen Tür"
+    },
+    {
+     "x": 2,
+     "y": 5,
+     "kurz": "K",
+     "name": "Kirche mit der schwarzen Tür"
+    },
+    {
+     "x": 1,
+     "y": 5,
+     "kurz": "K",
+     "name": "Kirche mit der schwarzen Tür"
+    },
+    {
+     "x": 3,
+     "y": 1,
+     "kurz": "D",
+     "name": "Halle des Dagon-Ordens"
+    },
+    {
+     "x": 3,
+     "y": 2,
+     "kurz": "D",
+     "name": "Halle des Dagon-Ordens"
+    },
+    {
+     "x": 4,
+     "y": 2,
+     "kurz": "D",
+     "name": "Halle des Dagon-Ordens"
+    },
+    {
+     "x": 5,
+     "y": 2,
+     "kurz": "D",
+     "name": "Halle des Dagon-Ordens"
+    }
+   ],
+   "zuglimitPuffer": 4,
+   "rasterHinweis": "† Stadtplan frei gezeichnet",
+   "tipps": [
+    "† Geh rechts hinunter zum Hafen und dann im großen Bogen zu den Herrenhäusern. Zur Feuerwache führt der Weg ganz oben entlang."
+   ],
+   "minZuege": 23,
+   "notiz": "Sein Plan war, »mit jedem Nichteinheimischen zu reden« und sonst nur alte Häuser anzusehen. An der Kirche mit dem Mann im Diadem wollte er nicht noch einmal vorbeigehen. »Die Brücke der Fish Street war laut der Skizze eingestürzt.« In der Washington Street standen schöne Häuser mit Gärten, das prächtigste gehörte wohl dem alten Marsh. Er »wunderte« sich »über das völlige Fehlen von Katzen und Hunden«. Und viele Fenster unter den Dächern waren fest verschlossen, selbst bei den schönsten Häusern."
+  }
+ ],
+ "aufloesung": "Um drei Uhr schepperte eine Kirchenglocke. Der Reisende hatte genug von dieser Stadt. Er wollte weg, am liebsten sofort, nicht erst mit dem Bus um acht. Da kam er an der Feuerwache vorbei. Auf der Bank davor saß ein sehr alter Mann mit buschigem Bart und zerlumpten Kleidern. Das musste Zadok Allen sein! Der Mann, der alles gesehen hatte. Der Reisende blieb stehen.",
+ "belohnung": {
+  "ep": 150,
+  "perlen": 15,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Mole",
+  "text": "Ein langer Damm aus Steinen, der ins Meer hinausreicht. Er schützt den Hafen vor den Wellen."
+ },
+ "bildLoesung": "buecher/lovecraft/bilder/in_06b_vor-der-feuerwache.webp"
+}

@@ -1,0 +1,45 @@
+{
+ "id": "in_l13",
+ "kapitel": 12,
+ "kapitelTitel": "Die Nacht im Gilman House",
+ "level": 4,
+ "titel": "Der schlurfende Gang",
+ "buch": "Schatten über Innsmouth (H. P. Lovecraft)",
+ "bild": "buecher/lovecraft/bilder/in_13_der-schlurfende-gang.webp",
+ "szene": "Der Reisende lief dicht an den Häusern entlang. Überall hörte er heisere Stimmen. Dann musste er über einen offenen Platz, und der Mond schien taghell. Verstecken konnte er sich dort nicht. Noch war niemand zu sehen. Aber was, wenn jemand aus der Ferne herschaute? Wer hier rannte, der verriet sich sofort.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Der Mond scheint taghell.",
+   "frage": "Wie kommt der Reisende über den hellen Platz?",
+   "optionen": [
+    {
+     "text": "Er schlurft langsam hinüber, so wie die Leute aus Innsmouth.",
+     "richtig": true
+    },
+    {
+     "text": "Er rennt, so schnell er kann."
+    },
+    {
+     "text": "Er ruft laut um Hilfe."
+    }
+   ],
+   "tipps": [
+    "† Wer aus der Ferne zusieht, soll ihn für einen Einheimischen halten."
+   ],
+   "notiz": "Ihm blieb nur, »den typischen schlurfenden Gang der Innsmouth-Leute so gut ich konnte nachzuahmen«. Später musste er noch einmal über so eine helle Straße. Da kam ein ganzer Trupp, und wieder schlurfte er. »Bis heute weiß ich nicht, ob sie mich sahen oder nicht.« Vom Riff kamen »in Abständen« »Lichtblitze«, und das Hotel sandte »ein Antwortsignal«. Das Meer »wimmelte von einer brodelnden Horde von Gestalten«. Die Bahnlinie war von Dornen überwuchert und »zum unwahrscheinlichsten aller Wege« geworden. Darum wählte er sie."
+  }
+ ],
+ "aufloesung": "Niemand hielt ihn auf. Doch auf dem Riff im Meer blinkten Lichter, und vom Dach des Hotels blinkte es zurück. Dann sah er: Das Wasser war voller Köpfe! Vom Riff schwammen sie auf die Stadt zu, eine ganze Schar. Jetzt rannte er doch. Bald wurde ihm klar: Alle Straßen aus der Stadt waren bewacht. Es gab nur noch einen Weg, an den vielleicht keiner dachte. Die alte Eisenbahn! Dort fuhr seit Jahren kein Zug mehr.",
+ "belohnung": {
+  "ep": 220,
+  "perlen": 22,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Blinkzeichen",
+  "text": "Mit Lampen kann man sich nachts über weite Strecken verständigen. Schiffe benutzen dafür oft das Morsealphabet aus kurzen und langen Zeichen."
+ },
+ "bildLoesung": "buecher/lovecraft/bilder/in_13b_koepfe-im-wasser.webp"
+}

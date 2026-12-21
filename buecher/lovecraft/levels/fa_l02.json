@@ -1,0 +1,92 @@
+{
+ "id": "fa_l02",
+ "kapitel": 4,
+ "kapitelTitel": "Der Stein vom Himmel",
+ "level": 2,
+ "titel": "Der Stein vom Himmel",
+ "buch": "Die Farbe aus dem All (H. P. Lovecraft)",
+ "bild": "buecher/lovecraft/bilder/fa_02_der-stein-vom-himmel.webp",
+ "szene": "Es war im Juni 1882, erzählte Ammi. Am Mittag stand eine weiße Wolke am Himmel. Dann krachte es mehrmals, und aus dem Tal stieg eine Rauchsäule auf. Ein großer Stein war vom Himmel gefallen! Er steckte neben dem Brunnen von Ammis Freund Nahum Gardner in der Erde. Am nächsten Morgen kamen drei Professoren. »Er sei geschrumpft«, sagte Nahum. Die Professoren antworteten, Steine schrumpften nicht. Sie nahmen ein Stück in einem Eimer mit.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Bringe die Tage des Steins in die richtige Reihenfolge.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Eine weiße Wolke, dann Schläge am Himmel"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Der Stein steckt neben Nahums Brunnen"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Drei Professoren holen eine Probe im Eimer"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Die Probe verschwindet samt ihrem Glas"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Die Professoren holen eine zweite, größere Probe"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Ein Gewitter kommt, danach ist der Stein ganz fort"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 4,
+   "tipps": [
+    "† Die Professoren kamen zweimal. Erst als die erste Probe weg war, brauchten sie eine neue."
+   ],
+   "notiz": "Der Stein war »so weich, dass er fast formbar war«. Die erste Probe lag im Labor in einem Becherglas. »Am nächsten Morgen waren Splitter und Becherglas spurlos verschwunden«, nur ein verkohlter Fleck blieb auf dem Regal. Darauf fuhren die Professoren wieder hinaus und trennten »ein weiteres, größeres Stück« ab. In der Nacht danach kam das Gewitter. Der Stein habe »den Blitz angezogen«, sagte Nahum. Sieben Fuß sind gut zwei Meter."
+  }
+ ],
+ "aufloesung": "Der Stein schrumpfte wirklich. Am ersten Tag maß er gut sieben Fuß, am zweiten kaum noch fünf. Er blieb heiß, und nachts leuchtete er schwach. Dann kam ein Gewitter. Sechsmal in einer Stunde schlug der Blitz in Nahums Vorgarten ein, immer an derselben Stelle. Am Morgen war dort nur noch ein Loch. Der Stein war weg, als hätte es ihn nie gegeben.",
+ "belohnung": {
+  "ep": 110,
+  "perlen": 11,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Meteorit",
+  "text": "Ein Stein aus dem Weltraum, der bis zur Erde durchkommt. Echte Meteoriten kühlen nach dem Einschlag bald ab und schrumpfen nicht."
+ },
+ "bildLoesung": "buecher/lovecraft/bilder/fa_02b_sechs-blitze.webp"
+}

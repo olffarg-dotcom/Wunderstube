@@ -1,0 +1,46 @@
+{
+ "id": "in_l16",
+ "kapitel": 13,
+ "kapitelTitel": "Der Schatten bleibt",
+ "level": 2,
+ "titel": "Der Spiegel",
+ "buch": "Schatten über Innsmouth (H. P. Lovecraft)",
+ "bild": "buecher/lovecraft/bilder/in_16_der-spiegel.webp",
+ "szene": "Mehr als zwei Jahre arbeitete der Reisende im Büro und schwieg. Dann kamen die Träume. Er wanderte unter dem Meer durch riesige Hallen, zwischen Mauern voller Tang. Fische begleiteten ihn, und andere Gestalten. Im Traum hatte er keine Angst vor ihnen, er gehörte dazu. Am Tag aber war er krank. Seine Augen ließen sich kaum noch schließen. Eines Morgens trat er vor den Spiegel.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Eines Morgens blickt er in den Spiegel.",
+   "frage": "Was sieht der Reisende im Spiegel?",
+   "optionen": [
+    {
+     "text": "Er bekommt selbst das Innsmouth-Aussehen.",
+     "richtig": true
+    },
+    {
+     "text": "Hinter ihm steht der alte Zadok."
+    },
+    {
+     "text": "Er sieht wieder ganz gesund aus."
+    }
+   ],
+   "tipps": [
+    "† Denk an seinen Stammbaum."
+   ],
+   "notiz": "»Große wässrige Weiten öffneten sich vor mir«, so begannen die Träume. In Y'ha-nthlei, der Stadt unter dem Meer, traf er auch die Frau von Obed Marsh. Sie war achtzigtausend Jahre alt. »An jenem Morgen sagte mir der Spiegel unzweifelhaft, dass ich das Innsmouth-Aussehen angenommen hatte.« Er war es gewesen, der die Regierung gerufen hatte. Dafür müsse er Buße tun, hieß es im Traum, aber keine schwere. Zuletzt schrieb er: »ich fühle mich seltsam zu den unbekannten Meerestiefen hingezogen, statt sie zu fürchten.«"
+  }
+ ],
+ "aufloesung": "Er wurde einer von ihnen. Seltsam: Das Grauen ließ nach. Im Traum hatte ihn seine Großmutter begrüßt. Sie war nie gestorben, sie lebte in einem leuchtenden Palast auf dem Meeresgrund. Dort war auch für ihn ein Platz. Nun wehrte er sich nicht mehr. Er wollte seinen Vetter holen, dem es wohl genauso ging. Zusammen würden sie nach Innsmouth gehen und zum Riff hinausschwimmen. Hinunter in die Stadt der Tiefen Wesen, um dort zu wohnen »auf ewig«.",
+ "belohnung": {
+  "ep": 250,
+  "perlen": 25,
+  "hinweis": "† Platzhalter",
+  "titel": "Kind der Tiefe"
+ },
+ "logbuch": {
+  "titel": "Ein Ende, das kippt",
+  "text": "Der Erzähler flieht vor den Wesen und ist am Ende selbst eines. War alles wahr, oder ist er krank? Lovecraft lässt es offen. „Schatten über Innsmouth“ erschien 1936 als Buch, ein Jahr vor seinem Tod."
+ },
+ "bildLoesung": "buecher/lovecraft/bilder/in_16b_die-stadt-unter-dem-meer.webp"
+}

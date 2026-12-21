@@ -1,0 +1,45 @@
+{
+ "id": "fa_l04",
+ "kapitel": 4,
+ "kapitelTitel": "Der Stein vom Himmel",
+ "level": 4,
+ "titel": "Falsche Früchte",
+ "buch": "Die Farbe aus dem All (H. P. Lovecraft)",
+ "bild": "buecher/lovecraft/bilder/fa_04_falsche-fruechte.webp",
+ "szene": "Im Herbst bogen sich Nahums Obstbäume. So große, glänzende Äpfel und Birnen hatte er noch nie gehabt! Er bestellte schon zusätzliche Fässer. Dann biss er hinein. Alles schmeckte bitter und widerlich, auch die Melonen und Tomaten. Die ganze Ernte war verloren. Nur weit oben an der Straße, weg vom Haus, wuchs alles wie immer. Nahum dachte nach. Er hatte einen Verdacht.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Die Äpfel sind groß und glänzend, aber ungenießbar.",
+   "frage": "Was, glaubt Nahum, hat die Früchte verdorben?",
+   "optionen": [
+    {
+     "text": "Der Stein hat den Boden rings um das Haus vergiftet.",
+     "richtig": true
+    },
+    {
+     "text": "Der Sommer war zu heiß."
+    },
+    {
+     "text": "Jemand hat die Bäume mit Gift bespritzt."
+    }
+   ],
+   "tipps": [
+    "† Was war auf dem Hof neu seit dem Sommer?"
+   ],
+   "notiz": "»Die Früchte wuchsen zu ungewöhnlicher Größe und ungewohntem Glanz heran«, doch »schon der kleinste Bissen« erregte Ekel. Nahum war »schnell bei der Hand, Ereignisse miteinander zu verknüpfen«. Er erklärte, »der Meteorit habe den Boden vergiftet, und dankte dem Himmel, dass die meisten anderen Feldfrüchte auf dem höher gelegenen Acker an der Straße standen«. Die Sprünge des Hasen waren »länger, als es Ammi oder seinem Pferd lieb war«."
+  }
+ ],
+ "aufloesung": "Der Winter kam früh. Nahum wurde still und sah besorgt aus. Die Spuren im Schnee stimmten nicht, sagte er. Sie stammten von Eichhörnchen, Hasen und Füchsen, aber irgendetwas daran war falsch. Ammi glaubte ihm nicht. Doch eines Nachts fuhr er im Schlitten am Hof vorbei. Im Mondlicht sprang ein Hase über die Straße. Seine Sprünge waren viel zu lang. Von da an hörte Ammi genauer zu.",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 12,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Fährten lesen",
+  "text": "Aus Spuren im Schnee erkennt man, welches Tier gelaufen ist und wie schnell. Beim Hasen landen die großen Hinterpfoten vor den kleinen Vorderpfoten."
+ },
+ "bildLoesung": "buecher/lovecraft/bilder/fa_04b_der-hase-im-mondlicht.webp"
+}

@@ -1,0 +1,123 @@
+{
+  "id": "lovecraft",
+  "titel": "Der Ruf des Cthulhu und andere Erzählungen",
+  "untertitel": "nach H. P. Lovecraft",
+  "uebersetzung": "eigene Übersetzung",
+  "ausgabe": "eigene deutsche Übersetzung, mit KI-Hilfe erstellt",
+  "autor": "H. P. Lovecraft",
+  "autorId": "lovecraft",
+  "gratisKapitel": [
+    1
+  ],
+  "levelQuelle": "buecher/lovecraft/levels",
+  "bilderOrdner": "buecher/lovecraft/bilder",
+  "weltkarte": false,
+  "raenge": [
+    [
+      0,
+      "Neugieriger",
+      "🕯"
+    ],
+    [
+      1500,
+      "Spurensucher",
+      "🔍"
+    ],
+    [
+      4000,
+      "Geheimnisforscher",
+      "🗝"
+    ],
+    [
+      8000,
+      "Kenner der Tiefe",
+      "🌌"
+    ]
+  ],
+  "quelleText": "Eigene deutsche Übersetzung der englischen Erstdrucke, mit KI-Hilfe erstellt.",
+  "quellen": [
+    {
+      "titel": "The Call of Cthulhu (1928)",
+      "url": "https://www.gutenberg.org/ebooks/68283"
+    },
+    {
+      "titel": "The Colour Out of Space (1927)",
+      "url": "https://www.gutenberg.org/ebooks/68236"
+    },
+    {
+      "titel": "The Dunwich Horror (1929)",
+      "url": "https://www.gutenberg.org/ebooks/50133"
+    },
+    {
+      "titel": "The Shadow Over Innsmouth (1936)",
+      "url": "https://en.wikisource.org/wiki/The_Shadow_Over_Innsmouth_(1936)"
+    }
+  ],
+  "werke": [
+    {
+      "id": "cthulhu",
+      "titel": "Der Ruf des Cthulhu",
+      "kurztitel": "Cthulhu",
+      "kapitel": [
+        1,
+        3
+      ],
+      "original": "b1k01",
+      "quellen": [
+        0
+      ],
+      "jahr": "1928",
+      "klappentext": "Francis Thurston erbt die Papiere seines Großonkels und findet darin einen verschlossenen Kasten. In ihm liegt ein Tonrelief, das ein Bildhauer im Traum gesehen hat. Berichte aus aller Welt passen auf unheimliche Weise dazu, und Thurston beginnt, die Stücke zusammenzusetzen.",
+      "genre": "Schauergeschichte"
+    },
+    {
+      "id": "farbe",
+      "titel": "Die Farbe aus dem All",
+      "kurztitel": "Die Farbe",
+      "kapitel": [
+        4,
+        5
+      ],
+      "original": "b1k02",
+      "quellen": [
+        1
+      ],
+      "jahr": "1927",
+      "klappentext": "Westlich von Arkham liegt eine graue Fläche, auf der nichts mehr wächst. Ein Landvermesser fragt nach, und der alte Ammi Pierce erzählt ihm, wie eines Tages ein Stein vom Himmel auf den Hof seines Freundes Nahum fiel.",
+      "genre": "Schauergeschichte mit Wissenschaft"
+    },
+    {
+      "id": "dunwich",
+      "titel": "Das Grauen von Dunwich",
+      "kurztitel": "Dunwich",
+      "kapitel": [
+        6,
+        8
+      ],
+      "original": "b1k03",
+      "quellen": [
+        2
+      ],
+      "jahr": "1929",
+      "klappentext": "Im abgelegenen Dunwich kommt ein Junge zur Welt, der viel zu schnell wächst. Sein Großvater vernagelt die oberen Fenster des Hauses und kauft immer neue Kühe. In der Bibliothek von Arkham wird Dr. Armitage misstrauisch.",
+      "genre": "Schauergeschichte"
+    },
+    {
+      "id": "innsmouth",
+      "titel": "Schatten über Innsmouth",
+      "kurztitel": "Innsmouth",
+      "kapitel": [
+        9,
+        13
+      ],
+      "original": "b1k04",
+      "quellen": [
+        3
+      ],
+      "jahr": "1936",
+      "klappentext": "Ein junger Reisender nimmt aus Neugier den billigen Bus nach Innsmouth, in eine verfallene Hafenstadt, über die niemand gern spricht. Nur einen Tag will er bleiben. Doch am Abend fährt der Bus nicht mehr.",
+      "genre": "Schauer- und Abenteuergeschichte"
+    }
+  ],
+  "originalCodeHash": "9756e34a20f8866e88b0a971c28c3e025988093f3336749435330727d9d50beb"
+}

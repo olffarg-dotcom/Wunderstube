@@ -138,7 +138,7 @@
 
   // ---------- Hinweis zu den alten Geschichten (freigegeben 14.12.2026) ----------
   const HINWEIS = [
-    'Die Geschichten in diesem Spiel sind weit über hundert Jahre alt. Sie folgen dem Originaltext und spiegeln das Denken ihrer Zeit wider – auch dort, wo es aus heutiger Sicht falsch, verletzend oder abwertend ist, etwa im Blick auf andere Völker, auf Tiere oder auf Gewalt.',
+    'Die Geschichten in diesem Spiel sind alt, die meisten weit über hundert Jahre. Sie folgen dem Originaltext und spiegeln das Denken ihrer Zeit wider – auch dort, wo es aus heutiger Sicht falsch, verletzend oder abwertend ist, etwa im Blick auf andere Völker, auf Tiere oder auf Gewalt.',
     'Solche Stellen geben nicht die Meinung des Entwicklers wieder. Sie sind kein Vorbild und keine Anleitung für heutiges Handeln.',
     'Wir zeigen die Werke so, wie sie geschrieben wurden: zum Lesen, Staunen und Nachdenken.'
   ];
@@ -365,10 +365,11 @@
         'Spieltexte: die Kürzungen und Nacherzählungen, die Aufgaben, Tipps und Erklärungen sind mit KI geschrieben (Claude von Anthropic).',
         'Spiele und Programm: die Rätsel, die Spiele der Wunderstube, die Klänge und die Musik sind mit KI entworfen und programmiert (Claude). Klänge und Musik entstehen im Gerät, es werden keine Musikdateien geladen.',
         'Stimmen: Hörbücher und Vorlesen sind von einer KI-Stimme gesprochen (Google Gemini).',
-        'Nicht von KI: die Originaltexte im Original-Hörbuch und die Fabeln. Sie stammen von den Autoren; die KI liest sie nur vor.'
+        'Übersetzung: Die Geschichten von H. P. Lovecraft hat eine KI aus dem Englischen übersetzt (Claude), eine zweite hat die Übersetzung geprüft (Google Gemini).',
+        'Nicht von KI: alle anderen Originaltexte im Original-Hörbuch und die Fabeln. Sie stammen von den Autoren und ihren Übersetzern; die KI liest sie nur vor.'
       ]),
       $('h2', { text: 'Geschichten und Quellen' }),
-      p('Alle Geschichten sind gemeinfrei. Die Buchtexte haben wir von Projekt Gutenberg-DE. Dort kannst du die Bücher auch selbst lesen:'),
+      p('Alle Geschichten sind gemeinfrei. Die Buchtexte stammen von den hier genannten Seiten, die meisten von Projekt Gutenberg-DE. Dort kannst du die Bücher auch selbst lesen:'),
       buecher.map(b => $('div', { class: 'quelle-buch' },
         $('h3', { text: `${b.titel} – ${b.autor}` }),
         b.quelleText ? p(b.quelleText + (b.ausgabe && /ersetzt/.test(b.ausgabe) ? ' Im Original-Hörbuch ist nur das N-Wort ersetzt.' : '')) : null,
@@ -380,8 +381,8 @@
       p('Dieses Spiel gäbe es nicht ohne die Menschen, die alte Bücher abschreiben, prüfen und frei ins Netz stellen. Herzlichen Dank an:'),
       $('ul', { class: 'anleitung' },
         $('li', {}, link('Projekt Gutenberg-DE', 'https://projekt-gutenberg.org/'), ' – die Bücher der Geschichten'),
-        $('li', {}, link('Project Gutenberg', 'https://www.gutenberg.org/'), ' – Fabeln von Lessing und Gellert, Max und Moritz'),
-        $('li', {}, link('Wikisource', 'https://de.wikisource.org/'), ' – Märchen der Brüder Grimm und Fabeln von Wilhelm Hey')),
+        $('li', {}, link('Project Gutenberg', 'https://www.gutenberg.org/'), ' – Fabeln von Lessing und Gellert, Max und Moritz, drei Geschichten von Lovecraft'),
+        $('li', {}, link('Wikisource', 'https://de.wikisource.org/'), ' – Märchen der Brüder Grimm, Fabeln von Wilhelm Hey und eine Geschichte von Lovecraft')),
       $('h2', { text: 'Hinweis zu den Geschichten' }),
       HINWEIS.map(p), p(ALTER),
       $('h2', { text: 'Datenschutz' }),

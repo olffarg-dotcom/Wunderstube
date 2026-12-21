@@ -95,7 +95,9 @@ def anker_setzen(absaetze, levels):
     return {(absaetze[q][0], absaetze[q][1]): bilder[i][1] for i, q in enumerate(pos)}
 
 
-def schreiben(buch_id, kapitel, anker, quelle_hinweis):
+def schreiben(buch_id, kapitel, anker, quelle_hinweis, feste_teile=False):
+    """feste_teile: Bildanker beginnen keinen neuen Teil (Teilgrenzen und damit die Aufnahmen bleiben, wenn Bilder erst
+    nach der Vertonung kommen); der Bildwechsel steht dann als Zeichenposition in „bilder“ und js/hoerbuch.js blättert mit."""
     odir = os.path.join(APP, 'buecher', buch_id, 'original'); os.makedirs(odir, exist_ok=True)
     for f in glob.glob(os.path.join(odir, 'b*k*.js')): os.remove(f)
     # Vor dem ersten Anker (Kapitelkopf, Anfang) schon das erste Bild des Buches zeigen
@@ -104,8 +106,9 @@ def schreiben(buch_id, kapitel, anker, quelle_hinweis):
     for ki, k in enumerate(kapitel):
         k['id'] = f'b1k{k["nr"]:02d}'
         an = {a: b for (kk, a), b in anker.items() if kk == ki}
+        if feste_teile and an: bild = an[min(an)]
         if 0 in an: bild = an[0]
-        teile, puffer, start_bild = [], [k['kopf']], bild
+        teile, puffer, start_bild, wechsel = [], [k['kopf']], bild, []
         if k.get('vorab'):  # eigener erster Teil (z. B. Hinweis vorab), damit er getrennt vertont/geändert werden kann
             tid = f'{k["id"]}_01'; teile.append({'id': tid, 'bild': bild, 'text': k['vorab']}); texte[tid] = k['vorab']
 
@@ -113,11 +116,16 @@ def schreiben(buch_id, kapitel, anker, quelle_hinweis):
             if puffer:
                 tid = f'{k["id"]}_{len(teile) + 1:02d}'
                 teile.append({'id': tid, 'bild': start_bild, 'text': '\n'.join(puffer)}); texte[tid] = sprechfassung(puffer)
+                if wechsel: teile[-1]['bilder'] = wechsel
         for idx, absatz in enumerate(k['absaetze']):
-            if idx in an and idx > 0:
+            if idx in an and idx > 0 and not feste_teile:
                 abschliessen(); puffer = []; bild = an[idx]; start_bild = bild
             if puffer and sum(len(p) for p in puffer) + len(absatz) > MAX:
-                abschliessen(); puffer = []; start_bild = bild
+                abschliessen(); puffer, wechsel = [], []; start_bild = bild
+            if feste_teile and idx in an and an[idx] != bild:
+                bild = an[idx]
+                if puffer: wechsel.append([sum(len(p) + 1 for p in puffer), bild])
+                else: start_bild = bild
             puffer.append(absatz)
         abschliessen()
         eintrag = {'id': k['id'], 'band': 1, 'nr': k['nr'], 'titel': k['titel'], 'teile': teile}
@@ -255,7 +263,7 @@ def lovecraft():
         praefix = ['ct_', 'fa_', 'du_', 'in_'][ki]  # ein Werk hat mehrere Spielkapitel → Level nach ID-Präfix
         reihe = sorted([l for l in lv if l['id'].startswith(praefix)], key=lambda l: l['id'])
         anker.update(anker_setzen([(ki, a, t) for a, t in enumerate(kapitel[ki]['absaetze'])], reihe))
-    schreiben('lovecraft', kapitel, anker, 'eigene Übersetzung (Lovecraft-Band)')
+    schreiben('lovecraft', kapitel, anker, 'eigene Übersetzung (Lovecraft-Band)', feste_teile=True)
 
 
 def silbersee():

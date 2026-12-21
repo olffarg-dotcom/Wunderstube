@@ -1,0 +1,142 @@
+{
+ "id": "du_l06",
+ "kapitel": 7,
+ "kapitelTitel": "Das Grauen bricht los",
+ "level": 2,
+ "titel": "Nachts in der Bibliothek",
+ "buch": "Das Grauen von Dunwich (H. P. Lovecraft)",
+ "bild": "buecher/lovecraft/bilder/du_06_nachts-in-der-bibliothek.webp",
+ "szene": "Am 3. August 1928, noch vor Sonnenaufgang, schreckte Dr. Armitage hoch. Der Wachhund tobte. Dann gellte ein Schrei durch die Nacht, der von keinem Menschen kam. In der Bibliothek schrillte die Alarmglocke, ein Fenster stand schwarz offen. Armitage rannte los. Vor der Tür traf er zwei Freunde, Professor Rice und Dr. Morgan. Im Gebüsch pfiffen die Ziegenmelker, alle im gleichen Takt. Zu dritt gingen sie hinein.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Wer war nachts im Lesesaal? Finde fünf Dinge.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "Offenes Fenster",
+     "x": 22.5,
+     "y": 28.0,
+     "r": 18.5,
+     "flaechen": [
+      {
+       "x": 4,
+       "y": 9,
+       "w": 37,
+       "h": 38
+      }
+     ]
+    },
+    {
+     "id": "z2",
+     "name": "Leerer Segeltuchsack",
+     "x": 16.0,
+     "y": 54.0,
+     "r": 8.0,
+     "flaechen": [
+      {
+       "x": 8,
+       "y": 49,
+       "w": 16,
+       "h": 10
+      }
+     ]
+    },
+    {
+     "id": "z3",
+     "name": "Umgestürzter Stuhl",
+     "x": 23.0,
+     "y": 65.0,
+     "r": 10.7,
+     "flaechen": [
+      {
+       "x": 9,
+       "y": 59,
+       "w": 28,
+       "h": 12
+      }
+     ]
+    },
+    {
+     "id": "z4",
+     "name": "Revolver, der nicht losging",
+     "x": 49.0,
+     "y": 79.5,
+     "r": 6.2,
+     "flaechen": [
+      {
+       "x": 42,
+       "y": 76,
+       "w": 14,
+       "h": 7
+      }
+     ]
+    },
+    {
+     "id": "z5",
+     "name": "Wachhund",
+     "x": 75.0,
+     "y": 74.0,
+     "r": 17.8,
+     "flaechen": [
+      {
+       "x": 54,
+       "y": 64,
+       "w": 42,
+       "h": 20
+      }
+     ]
+    }
+   ],
+   "stoerer": [
+    {
+     "name": "Die drei Gelehrten",
+     "x": 83.5,
+     "y": 37.5,
+     "r": 13.5,
+     "flaechen": [
+      {
+       "x": 70,
+       "y": 29,
+       "w": 27,
+       "h": 17
+      }
+     ]
+    },
+    {
+     "name": "Ein Lesepult",
+     "x": 45.5,
+     "y": 65.0,
+     "r": 7.5,
+     "flaechen": [
+      {
+       "x": 38,
+       "y": 55,
+       "w": 15,
+       "h": 20
+      }
+     ]
+    }
+   ],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Hier ist nichts Gesuchtes.",
+   "tipps": [
+    "† Der Eindringling kam von draußen. Sieh beim Fenster nach, dann auf dem Boden."
+   ],
+   "notiz": "Wilbur hatte das Buch stehlen wollen. Der Saal war verwüstet, und »gleich innerhalb des Fensters lag ein leerer Segeltuchsack«. »Nahe dem mittleren Pult war ein Revolver zu Boden gefallen«, die Patrone darin war »nicht abgefeuert«. Zuletzt murmelte Wilbur Worte aus dem Necronomicon und immer wieder den Namen Yog-Sothoth. Dann stiegen »gewaltige Wolken gefiederter Wächter auf«, »rasend vor Angst vor dem, was sie als Beute gesucht hatten«."
+  }
+ ],
+ "aufloesung": "Auf dem Boden lag Wilbur Whateley. Der Hund hatte ihn getötet. Seine Kleider waren zerrissen, und nun sahen die drei, was er immer versteckt hatte: Unter dem Hemd war Wilbur kein Mensch. Mehr erzählten sie niemandem. Bald war von ihm nur noch ein heller Fleck übrig. Draußen flogen die Vögel in Panik davon. Diese Seele wollten sie nicht haben. War nun alles vorbei? Nein. Es fing erst an.",
+ "belohnung": {
+  "ep": 150,
+  "perlen": 15,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Miskatonic-Universität",
+  "text": "Diese Hochschule in Arkham ist erfunden. Trotzdem kann man heute Pullover mit ihrem Wappen kaufen."
+ },
+ "bildLoesung": "buecher/lovecraft/bilder/du_06b_die-voegel-fliehen.webp"
+}

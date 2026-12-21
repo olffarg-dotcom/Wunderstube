@@ -1,0 +1,83 @@
+{
+ "id": "fa_l06",
+ "kapitel": 5,
+ "kapitelTitel": "Die Farbe im Brunnen",
+ "level": 1,
+ "titel": "Grau und spröde",
+ "buch": "Die Farbe aus dem All (H. P. Lovecraft)",
+ "bild": "buecher/lovecraft/bilder/fa_06_grau-und-sproede.webp",
+ "szene": "Dann kippte alles um. Erst war die Milch schlecht. Dann wurde das Gras grau und zerbrach wie dünnes Glas. Im Juni, ein Jahr nach dem Stein, verlor Nahums Frau Nabby den Verstand. Sie schrie von Dingen in der Luft, für die sie keinen Namen fand. Im September zerfielen alle Pflanzen zu Staub. Das Brunnenwasser schmeckte übel. Ammi riet, einen neuen Brunnen zu graben. Aber Nahum war müde und stumpf geworden. Die Familie trank das Wasser weiter.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Wie breitete die Farbe sich aus? Bringe es in die richtige Reihenfolge.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Der Stein liegt am Brunnen"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Die Früchte schmecken bitter"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Die Bäume blühen in fremden Farben"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Das Gras wird grau und spröde"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Alle Pflanzen zerfallen zu Staub"
+    }
+   ],
+   "minZuege": 5,
+   "zuglimitPuffer": 3,
+   "tipps": [
+    "† Im Herbst nach dem Stein kam die Ernte, dann folgte der seltsame Frühling."
+   ],
+   "notiz": "»Alles Grün ergraute und bekam eine höchst eigentümliche Sprödigkeit.« Das war nach Ende Mai. »Im September zerbröckelten alle Pflanzen rasch zu einem gräulichen Pulver«. Ammi merkte als Erster, »dass das Brunnenwasser nicht mehr gut war«. Er riet, auf höherem Grund einen anderen Brunnen zu graben. In Nabbys Reden kam »kein einziges bestimmtes Substantiv vor, sondern nur Verben und Pronomen«: Sie konnte nur sagen, was das Ding tat, nicht, was es war."
+  }
+ ],
+ "aufloesung": "Thaddeus ging mit einem Eimer zum Brunnen und kam ohne Eimer zurück. Er flüsterte von Farben, »die sich da unten bewegen«. Im Herbst starb er. Drei Tage später ging nachts der kleine Merwin Wasser holen. Er kam nicht wieder. Am Brunnen lagen nur seine Laterne und der Eimer, halb geschmolzen. Auch die Tiere auf dem Hof waren alle tot oder fortgelaufen. Etwas ging um. »Etwas kroch und kroch und wartete darauf, gesehen und gehört zu werden.«",
+ "belohnung": {
+  "ep": 150,
+  "perlen": 15,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Spröde",
+  "text": "Spröde Dinge brechen, ohne sich vorher zu biegen, so wie Glas oder trockenes Laub. Lovecraft benutzt das Wort in dieser Geschichte immer wieder."
+ },
+ "bildLoesung": "buecher/lovecraft/bilder/fa_06b_die-laterne-am-brunnen.webp"
+}

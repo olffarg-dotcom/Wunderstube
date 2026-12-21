@@ -1,0 +1,142 @@
+{
+ "id": "in_l03",
+ "kapitel": 9,
+ "kapitelTitel": "Eine Stadt, die auf keiner Karte steht",
+ "level": 3,
+ "titel": "Das Diadem",
+ "buch": "Schatten über Innsmouth (H. P. Lovecraft)",
+ "bild": "buecher/lovecraft/bilder/in_03_das-diadem.webp",
+ "szene": "Miss Anna Tilton war schon alt, aber sehr freundlich. Sie schloss das dunkle Haus noch einmal auf. Drinnen gab es viel zu sehen, Möbel, Bilder, Andenken. Der Reisende sah nichts davon. Er starrte nur in einen Eckschrank. Dort glänzte unter einer Lampe ein goldenes Diadem, eine Art Krone. Sie war schön, und sie war falsch. Für einen gewöhnlichen Menschenkopf war sie nicht gemacht.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Im Museum von Newburyport: Finde fünf Dinge.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "Diadem auf seinem Kissen",
+     "x": 15.5,
+     "y": 47.0,
+     "r": 11.5,
+     "flaechen": [
+      {
+       "x": 4,
+       "y": 35,
+       "w": 23,
+       "h": 24
+      }
+     ]
+    },
+    {
+     "id": "z2",
+     "name": "Elektrische Lampe",
+     "x": 20.0,
+     "y": 25.0,
+     "r": 9.0,
+     "flaechen": [
+      {
+       "x": 11,
+       "y": 19,
+       "w": 18,
+       "h": 12
+      }
+     ]
+    },
+    {
+     "id": "z3",
+     "name": "Schild mit der Beschriftung",
+     "x": 32.2,
+     "y": 55.2,
+     "r": 4.8,
+     "flaechen": [
+      {
+       "x": 27.5,
+       "y": 52.5,
+       "w": 9.5,
+       "h": 5.5
+      }
+     ]
+    },
+    {
+     "id": "z4",
+     "name": "Miss Tiltons Schlüsselbund†",
+     "x": 77.0,
+     "y": 64.0,
+     "r": 6.0,
+     "flaechen": [
+      {
+       "x": 71,
+       "y": 58,
+       "w": 12,
+       "h": 12
+      }
+     ]
+    },
+    {
+     "id": "z5",
+     "name": "Altes Schiffsmodell†",
+     "x": 81.5,
+     "y": 25.5,
+     "r": 18.5,
+     "flaechen": [
+      {
+       "x": 63,
+       "y": 15,
+       "w": 37,
+       "h": 21
+      }
+     ]
+    }
+   ],
+   "stoerer": [
+    {
+     "name": "Der Handkoffer",
+     "x": 64.0,
+     "y": 71.0,
+     "r": 5.0,
+     "flaechen": [
+      {
+       "x": 59,
+       "y": 65,
+       "w": 10,
+       "h": 12
+      }
+     ]
+    },
+    {
+     "name": "Miss Tilton",
+     "x": 83.0,
+     "y": 47.0,
+     "r": 12.0,
+     "flaechen": [
+      {
+       "x": 71,
+       "y": 37,
+       "w": 24,
+       "h": 20
+      }
+     ]
+    }
+   ],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Hier ist nichts Gesuchtes.",
+   "tipps": [
+    "† Drei Dinge sind im Eckschrank. Sieh auch auf Miss Tiltons Hand und auf das Regal."
+   ],
+   "notiz": "Das Diadem ruhte »auf einem purpurnen Samtkissen«. Es war gemacht »für einen Kopf von fast abnorm elliptischem Umriss«. »Es war, als stamme die Arbeit von einem anderen Planeten.« Ein Mann aus Innsmouth hatte es 1873 »für eine lächerliche Summe verpfändet«. Auf dem Schild stand, es stamme »vermutlich« aus Asien. Sicher war niemand. Seitdem wollte die Familie Marsh es immer wieder zurückkaufen, für viel Geld. Die Gesellschaft gab es nicht her."
+  }
+ ],
+ "aufloesung": "Lauter Wellen und Meerestiere waren in das Gold getrieben. Dazwischen saßen Wesen, halb Fisch, halb Frosch. Sie kamen dem Reisenden unheimlich bekannt vor, aber er wusste nicht, woher. Miss Tilton warnte ihn vor der Stadt. Dort herrsche ein Geheimbund, der »Der Esoterische Orden des Dagon« heiße. Der Reisende bedankte sich. In dieser Nacht schlief er vor Aufregung kaum.",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 12,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Dagon",
+  "text": "Ein Gott, den Völker im alten Syrien und die Philister verehrten. Früher glaubte man, er habe einen Fischschwanz gehabt. Heute halten ihn Forscher eher für einen Gott des Getreides."
+ },
+ "bildLoesung": "buecher/lovecraft/bilder/in_03b_fischfroesche.webp"
+}
