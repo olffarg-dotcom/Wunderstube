@@ -29,7 +29,7 @@
       linie.setAttribute('class', 'wd-linie'); linie.setAttribute('viewBox', `0 0 ${SP} ${ZE}`); linie.setAttribute('preserveAspectRatio', 'none');
       const poly = document.createElementNS('http://www.w3.org/2000/svg', 'polyline'); linie.append(poly);
       feld.append(kopf, $('div', { class: 'wd-rahmen' }, brett, linie));
-      ctx.aufgabe('Linie über 3 oder mehr gleiche Steine ziehen.');
+      ctx.aufgabe(`Linie über 3 oder mehr gleiche Steine ziehen. 3 Sterne: noch mindestens ${Math.ceil(L.zuege / 5)} Züge übrig.`);
 
       function zeichnen() {
         ctx.anzeige(`Züge ${z.zuege}`);
