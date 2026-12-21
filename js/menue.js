@@ -331,6 +331,8 @@
     ['Brüder Grimm: Kinder- und Haus-Märchen, Band 1 (1857)', 'https://de.wikisource.org/wiki/Kinder-_und_Haus-M%C3%A4rchen_Band_1_(1857)'],
     ['Brüder Grimm: Kinder- und Haus-Märchen, Band 2 (1857)', 'https://de.wikisource.org/wiki/Kinder-_und_Haus-M%C3%A4rchen_Band_2_(1857)'],
     ['Wilhelm Hey: Fünfzig Fabeln für Kinder (1833)', 'https://de.wikisource.org/wiki/F%C3%BCnfzig_Fabeln_f%C3%BCr_Kinder'],
+    ['Gotthold Ephraim Lessing: Fabeln und Erzählungen (Verse)', 'https://www.gutenberg.org/ebooks/9158'],
+    ['Ludwig Bechstein: Märchenbuch (Ausgabe Hesse & Becker)', 'https://www.gutenberg.org/ebooks/63465'],
     ['Wilhelm Busch: Max und Moritz (1865)', 'https://www.gutenberg.org/ebooks/17161']
   ];
   // Spielregeln für „Über das Spiel“; Zahlen aus den Regeln des Spiels (kern.js REGELN), damit der Text bei Änderungen stimmt.
