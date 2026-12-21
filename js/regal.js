@@ -150,7 +150,8 @@
     B = d3 ? BILDER.d3 : BILDER.flach;
     const bild = $('div', { class: 'regal-bild' + (d3 && R3 ? ' regal3d' : ''), role: 'list', 'aria-label': 'Bücherregal',
       style: `background-image:url(${B.bild})` });
-    schirm.append(kopf, bild, $('div', { class: 'bib-fuss' },
+    const rahmen = $('div', { class: 'regal-rahmen' }, bild);
+    schirm.append(kopf, rahmen, $('div', { class: 'bib-fuss' },
       $('button', { class: 'link', text: 'ⓘ Über das Spiel', onclick: () => Menue.ueber(start) }),
       $('button', { class: 'link', text: '✉ Rückmeldung', onclick: () => Menue.rueckmeldung('Bibliothek') })));
     Spiel.zeige(schirm);
@@ -158,11 +159,57 @@
     const verfuegbar = schirm.clientHeight - kopf.offsetHeight - schirm.querySelector('.bib-fuss').offsetHeight - 6;
     const breite = Math.min(schirm.clientWidth, Math.round(verfuegbar * B.seiten));
     mass = { breite, hoehe: Math.round(breite / B.seiten) };
-    bild.style.width = breite + 'px'; bild.style.height = mass.hoehe + 'px';
+    bild.style.width = rahmen.style.width = breite + 'px'; bild.style.height = rahmen.style.height = mass.hoehe + 'px';
     r.boeden.forEach((b, n) => bild.append(bodenEl(b, n)));
     if (d3 && R3) { R3.zeichnen(bild, B); R3.wackeln(ordnen && !(document.documentElement.dataset.bewegung === 'wenig')); }
+    if (!ordnen) zoombar(rahmen, bild);
     if (!st.eingefuehrt && window.Menue) Menue.einfuehrung();
   }
+  // ---------- Regal mit zwei Fingern vergrößern (Florian 21.12.2026: Titel auf dem Handy lesen) ----------
+  // Bleibt vergrößert; mit einem Finger verschieben; „Ganzes Regal“ oder Zusammenziehen setzt zurück.
+  // Nicht im Ordnen-Modus (Ziehen rechnet mit Bildschirmpunkten). Die Seite selbst zoomt nicht (viewport user-scalable=no).
+  let zoomGeste = false; // während einer Zwei-Finger-Geste: Bücher nicht öffnen, kein langer Druck
+  function zoombar(rahmen, bild) {
+    const W = rahmen.clientWidth, H = rahmen.clientHeight;
+    let z = { s: 1, x: 0, y: 0 }, an = null;
+    const zurueck = $('button', { class: 'regal-zoom-zurueck', hidden: true, text: '⤢ Ganzes Regal', onclick: () => setzen({ s: 1, x: 0, y: 0 }, true) });
+    rahmen.append(zurueck);
+    const klemmen = q => ({ s: q.s, x: Math.min(0, Math.max(W - W * q.s, q.x)), y: Math.min(0, Math.max(H - H * q.s, q.y)) });
+    function setzen(q, fertig) {
+      z = klemmen(q);
+      bild.style.transform = z.s > 1 ? `translate(${z.x}px, ${z.y}px) scale(${z.s})` : '';
+      zurueck.hidden = z.s <= 1;
+      rahmen.classList.toggle('gezoomt', z.s > 1);
+      if (fertig && R3 && bild.classList.contains('regal3d') && R3.schaerfe) R3.schaerfe(z.s);
+    }
+    const punkt = t => { const r = rahmen.getBoundingClientRect(); return { x: t.clientX - r.left, y: t.clientY - r.top }; };
+    const lage2 = ts => { const a = punkt(ts[0]), b = punkt(ts[1]); return { d: Math.hypot(a.x - b.x, a.y - b.y) || 1, m: { x: (a.x + b.x) / 2, y: (a.y + b.y) / 2 } }; };
+    rahmen.addEventListener('touchstart', ev => {
+      if (ev.target === zurueck) return;
+      if (ev.touches.length >= 2) { zoomGeste = true; const l = lage2(ev.touches); an = { art: 2, z: { ...z }, ...l }; ev.preventDefault(); }
+      else if (z.s > 1) an = { art: 1, z: { ...z }, p: punkt(ev.touches[0]) };
+    }, { passive: false });
+    rahmen.addEventListener('touchmove', ev => {
+      if (!an) return;
+      if (an.art === 2 && ev.touches.length >= 2) {
+        const l = lage2(ev.touches), s = Math.max(1, Math.min(4, an.z.s * l.d / an.d));
+        const px = (an.m.x - an.z.x) / an.z.s, py = (an.m.y - an.z.y) / an.z.s; // Bildpunkt unter der Anfangsmitte
+        setzen({ s, x: l.m.x - px * s, y: l.m.y - py * s });
+      } else if (an.art === 1 && ev.touches.length === 1) {
+        const p = punkt(ev.touches[0]);
+        setzen({ s: z.s, x: an.z.x + p.x - an.p.x, y: an.z.y + p.y - an.p.y });
+      } else return;
+      ev.preventDefault();
+    }, { passive: false });
+    const ende = ev => {
+      if (ev.touches.length) { if (an && an.art === 2 && ev.touches.length === 1) an = { art: 1, z: { ...z }, p: punkt(ev.touches[0]), pinch: true }; return; }
+      if (an && (an.art === 2 || an.pinch)) setzen(z.s < 1.08 ? { s: 1, x: 0, y: 0 } : z, true);
+      an = null; setTimeout(() => { zoomGeste = false; }, 0);
+    };
+    rahmen.addEventListener('touchend', ende);
+    rahmen.addEventListener('touchcancel', ende);
+  }
+
   function bodenEl(boden, n) {
     const el = $('div', { class: 'boden', 'data-boden': n, style: `left:${B.innen[0] * 100}%;width:${(B.innen[1] - B.innen[0]) * 100}%;top:${B.boeden[n][0] * 100}%;height:${(B.boeden[n][1] - B.boeden[n][0]) * 100}%` });
     lage(boden, n).forEach((t, i) => { const x = eintragEl(t.e, n, i); x.style.left = (3 + t.x) + 'px'; el.append(x); });
@@ -205,7 +252,7 @@
     el.addEventListener('pointerdown', ev => {
       start = { x: ev.clientX, y: ev.clientY, ziel: ev.target }; lang = false;
       try { el.setPointerCapture(ev.pointerId); } catch (_) {}
-      if (!ordnen) timer = setTimeout(() => { lang = true; ordnen = true; vibrieren(40); start = null; Spiel.konto.speichern(); startNeu(); }, 520);
+      if (!ordnen) timer = setTimeout(() => { if (zoomGeste) return; lang = true; ordnen = true; vibrieren(40); start = null; Spiel.konto.speichern(); startNeu(); }, 520);
     });
     el.addEventListener('pointermove', ev => {
       if (!start) return;
@@ -228,7 +275,7 @@
       if (!start) return;
       const s = start; start = null;
       if (geist) { geist.remove(); geist = null; el.classList.remove('wird-gezogen'); zielZeigen(null); if (!abbruch && ziel) ablegen(e, n, ziel); else zeichnen3d(); ziel = null; return; }
-      if (abbruch) return;
+      if (abbruch || zoomGeste) return;
       if (ordnen) drehen(e, n, s.ziel); else oeffnen(ev);
     };
     el.addEventListener('pointerup', ev => ende(ev, false));
