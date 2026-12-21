@@ -264,7 +264,7 @@
           if (window.Hoerbuch && Hoerbuch.tempo) Hoerbuch.tempo(v);
         }),
         spielAudio('Probe') ? $('button', { text: '🔊 Probe', onclick: () => Spiel.vorlesen.sprechen(spielAudio('Probe')) }) : null),
-      sek('Speicherplatz', window.Speicher ? Speicher.bereich(() => einstellungen(zurueck)) : null),
+      sek('Speicherplatz', window.Speicher ? Speicher.bereich() : null),
       sek('App installieren', installBereich(() => einstellungen(zurueck))),
       sek('Spielstand', window.Sync ? Sync.bereich(() => einstellungen(zurueck)) : null),
       sek('Hilfe und Rückmeldung',
