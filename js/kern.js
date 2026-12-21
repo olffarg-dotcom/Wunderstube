@@ -384,7 +384,7 @@
   // ---------- Level-Verwaltung ----------
   // Level des gewählten Buches (Übersichtseinträge; volle Daten lädt szene() per Buecher.voll nach)
   const levels = () => (window.Buecher ? Buecher.levels() : []);
-  // Testmodus (versteckt, nur dieses Gerät): alle Level aller Bücher offen, Reisen kostenlos. Schalter in menue.js.
+  // Testmodus (versteckt, nur dieses Gerät): alle Level aller Bücher offen. Schalter in menue.js.
   const testmodus = () => !!(window.Einst && Einst.wert('testmodus'));
   function freigeschaltet(lv) {
     if (testmodus()) return true;
@@ -405,24 +405,10 @@
     wurzel.append(m); setTimeout(() => m.remove(), ms);
   }
 
-  // ---------- Reise zum Level (kostet beim ersten Start Reisepunkte) ----------
+  // ---------- Reise zum Level ----------
   // Reisepunkte sind abgeschafft (Florian 18.12.2026): jedes freie Level lässt sich sofort lesen. rpText bleibt leer.
   const rpText = () => '';
-  function reise(lv) {
-    if (REGELN.ohneReisepunkte || (stand.sterne[lv.id] || 0) > 0 || (stand.bezahlt || {})[lv.id] || testmodus()) return szene(lv);
-    reisepunkte(); stand.bezahlt = stand.bezahlt || {};
-    if (stand.rp >= REGELN.rpLevel) {
-      stand.rp -= REGELN.rpLevel; stand.bezahlt[lv.id] = true; speichern();
-      meldung(`⛵ −${REGELN.rpLevel} Reisepunkt`); return szene(lv);
-    }
-    const o = $('div', { class: 'overlay', role: 'dialog', 'aria-label': 'Zu wenig Reisepunkte' },
-      $('div', { class: 'karton' }, $('h2', { text: 'Zu wenig Reisepunkte' }),
-        $('p', { text: `Die Reise zu „${lv.titel}“ kostet ${REGELN.rpLevel} Reisepunkt.` }), $('p', { text: rpText() }),
-        $('p', { text: 'In der Wunderstube kannst du mit kleinen Spielen Reisepunkte verdienen.' }),
-        window.Zeitvertreib ? $('button', { class: 'haupt', text: '📖 Zur Wunderstube', onclick: () => Zeitvertreib.sammlung() }) : null,
-        $('button', { text: 'Zur Kapitelübersicht', onclick: uebersicht })));
-    wurzel.append(o);
-  }
+  const reise = lv => szene(lv);
 
   // ---------- Übersicht (Kapitel der Geschichte) ----------
   // Kapitel sind aufklappbar; offen ist anfangs das Kapitel, in dem es weitergeht. Der Zustand bleibt gespeichert.
@@ -439,7 +425,7 @@
     zeige($('div', { class: 'schirm uebersicht' },
       $('div', { class: 'kopfzeile' },
         $('button', { 'aria-label': 'Zur Buchseite', text: '←', onclick: () => window.Regal ? Regal.buchseite(aktivesBuch()) : window.Menue ? Menue.start() : null }),
-        window.Weltkarte && Buecher.aktiv().weltkarte ? $('button', { class: 'karte-knopf', text: '🗺 Karte', onclick: () => Weltkarte.zeigen(uebersicht) }) : $('span'),
+        $('span'),
         $('span', { class: 'kopf-rechts' },
           window.Hoerbuch ? Hoerbuch.kopfknopf() : null,
           $('button', { 'aria-label': 'Einstellungen', class: 'zahnrad', text: '⚙', onclick: einst }))),
@@ -449,7 +435,7 @@
         $('span', { class: 'werte', text: `◉ ${stand.perlen} Perlen · ★ ${sterneGesamt}` }),
         null),
       window.Kabinett ? Kabinett.knopf(uebersicht) : null,
-      testmodus() ? $('p', { class: 'hinweis-klein ruhig-an', text: '🧪 Testmodus: alle Level offen, Reisen kostenlos. Ausschalten unter ⚙ Einstellungen.' }) : null,
+      testmodus() ? $('p', { class: 'hinweis-klein ruhig-an', text: '🧪 Testmodus: alle Level offen. Ausschalten unter ⚙ Einstellungen.' }) : null,
       stand.ruhig ? $('p', { class: 'hinweis-klein ruhig-an', text: 'Ruhige Fahrt ist an (ohne Zeitdruck). Ändern unter ⚙ Einstellungen.' }) : null,
       Object.entries(kapitel).map(([nr, k]) => {
         const s = k.liste.reduce((a, l) => a + (stand.sterne[l.id] || 0), 0), fertig = k.liste.filter(l => stand.sterne[l.id] > 0).length;
