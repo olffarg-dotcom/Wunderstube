@@ -1,7 +1,7 @@
 /* Hörbuch-Modus: freigespielte Level als Bildfolge mit vorgelesenem Text, läuft von selbst weiter.
    Je Level zwei Abschnitte: Szene (Szenenbild) und Auflösung (Lösungsbild). Text aus lv.hoer (literarische
-   Hörfassung, in den Kapiteldateien buecher/<id>/kapitel/kNN.js), sonst Szene/Auflösung des Levels. Vorlesen satzweise über die Sprachausgabe des Geräts;
-   ohne Sprachausgabe läuft die Folge nach Lesezeit weiter. Öffentlich: Hoerbuch.kopfknopf() (Knopf neben ⚙), Hoerbuch.auswahl(), Hoerbuch.abspielen(lv). */
+   Hörfassung, in den Kapiteldateien buecher/<id>/kapitel/kNN.js), sonst Szene/Auflösung des Levels. Gesprochen wird nur aus
+   vertonten Dateien; ein Abschnitt ohne Aufnahme läuft stumm nach Lesezeit weiter. Öffentlich: Hoerbuch.kopfknopf() (Knopf neben ⚙), Hoerbuch.auswahl(), Hoerbuch.abspielen(lv). */
 (function () {
   'use strict';
   const $ = (...a) => Spiel.hilfen.$(...a);
@@ -58,9 +58,8 @@
   function spielen(liste, opt = {}) {
     if (!liste.length) { Spiel.meldung('Noch kein Level gelöst'); return; }
     if (Hoerbuch._lauf && Hoerbuch._lauf.beenden) Hoerbuch._lauf.beenden(false); // ein Hörbuch zur Zeit
-    const tts = 'speechSynthesis' in window;
     // Vertonte Abschnitte laufen über ein Audio-Element: spielt auch bei ausgeschaltetem Bildschirm weiter und
-    // erscheint mit Knöpfen auf dem Sperrbildschirm (Media Session). Ohne Datei: Gerätestimme (nur bei Bildschirm an).
+    // erscheint mit Knöpfen auf dem Sperrbildschirm (Media Session).
     const mitAudio = liste.some(a => a.audio);
     const ton = new Audio(); ton.preload = 'auto';
     const ms = navigator.mediaSession;
@@ -81,7 +80,7 @@
       $('div', { class: 'hb-oben' },
         $('button', { 'aria-label': 'Hörbuch schließen', text: '✕', onclick: () => schliessen() }), $('div', { class: 'hb-stand-box' }, stand, balken),
         mitAudio ? tempoKnopf : null,
-        // Nebenbei spielen: nur mit vertontem Audio (die Gerätestimme bricht beim Seitenwechsel ab)
+        // Nebenbei spielen: nur mit vertontem Audio
         mitAudio ? $('button', { class: 'hb-mini-knopf', 'aria-label': 'Weiterhören und nebenbei spielen', text: '⌄ Spielen', onclick: verkleinern }) : null),
       $('div', { class: 'hb-unten' }, titel, text, tempoLeiste,
         $('div', { class: 'hb-knoepfe' },
@@ -119,7 +118,7 @@
     let teile = [], tonGeladen = null;
     let nachholen = null; // Fortsetzen: Satz bzw. Zeit im ersten Abschnitt
     function starte(n) {
-      halt(laeuft && !!(liste[n] && liste[n].audio));
+      halt(laeuft && !!(liste[n] && liste[n].audio)); zeitNachFehler = 0;
       i = n; satz = 0; teile = zeigeAbschnitt();
       if (nachholen) {
         if (nachholen.satz) satz = Math.min(nachholen.satz, Math.max(0, teile.length - 1));
@@ -153,9 +152,8 @@
       });
     }
     ton.addEventListener('ended', () => { if (laeuft && liste[i] && liste[i].audio === tonGeladen) springe(i + 1); });
-    // Fehlerbehandlung: Die Gerätestimme springt NUR ein, wenn die Datei wirklich nicht abspielbar ist (fehlt/Format).
-    // Bei Netzfehlern (z. B. Funkloch bei dunklem Bildschirm) wird derselbe Abschnitt erneut versucht; die
-    // Gerätestimme würde bei dunklem Bildschirm stumm bleiben, während der Text weiterläuft.
+    // Fehlerbehandlung: Bei Netzfehlern (z. B. Funkloch bei dunklem Bildschirm) wird derselbe Abschnitt erneut versucht.
+    // Hilft das nicht, hält das Hörbuch mit einer Meldung an; ▶ lädt die Datei neu und setzt an derselben Stelle fort.
     let wiederholt = 0;
     function tonStarten(a) {
       const p = ton.play();
@@ -164,10 +162,15 @@
         if (!e || e.name === 'AbortError') return;           // durch Quellenwechsel/Pause unterbrochen: normal
         if (a !== liste[i] || !laeuft) return;
         if (e.name === 'NotAllowedError') { pause(); return; } // System/Browser verbietet das Starten: Stand „Pause“ zeigen
-        ersatzStimme(a);
+        ladefehler(a);
       });
     }
-    function ersatzStimme(a) { if (a.audio) { tonGeladen = null; a.audio = null; if (laeuft && a === liste[i]) sprich(); } }
+    let zeitNachFehler = 0;
+    function ladefehler(a) {
+      if (!laeuft || a !== liste[i] || !tonGeladen) return; // Fehlerereignis und play() melden denselben Fehler: nur einmal
+      zeitNachFehler = ton.currentTime || 0; pause(); tonGeladen = null;
+      Spiel.meldung('Die Aufnahme lässt sich gerade nicht laden. Bitte mit dem Internet verbinden und auf ▶ tippen.', 5000);
+    }
     ton.addEventListener('error', () => {
       const a = liste[i]; if (!a || !tonGeladen || a.audio !== tonGeladen) return;
       const code = ton.error && ton.error.code;
@@ -177,7 +180,7 @@
           ton.src = quelle; ton.addEventListener('loadedmetadata', () => { try { ton.currentTime = z; } catch (e) { /* egal */ } }, { once: true }); tonStarten(a); }, 1500 * wiederholt);
         return;
       }
-      ersatzStimme(a);
+      ladefehler(a);
     });
     ton.addEventListener('playing', () => { wiederholt = 0; if (ms) ms.playbackState = 'playing'; });
     // Kommt die Seite zurück (Bildschirm wieder an) und das System hat die Wiedergabe angehalten: weiterspielen
@@ -194,7 +197,7 @@
       if (Date.now() - letztesMerken > 5000) merken();
     });
     function springe(n) { if (n < 0) n = 0; if (n >= liste.length) return ende(); starte(n); }
-    // Spulen: mit Audio um Sekunden, mit Gerätestimme satzweise
+    // Spulen: mit Audio um Sekunden, ohne Aufnahme satzweise
     function spulen(sek) {
       const a = liste[i];
       if (a.audio && tonGeladen === a.audio && ton.duration) {
@@ -224,7 +227,6 @@
     // dann einfrieren, bevor der nächste Abschnitt anläuft.
     function halt(behalteTon) {
       marke++; clearTimeout(uhr);
-      if (tts) speechSynthesis.cancel();
       if (!behalteTon) ton.pause();
     }
     function markiere() {
@@ -234,7 +236,11 @@
     function sprich() {
       const a = liste[i];
       if (a.audio) {
-        if (tonGeladen !== a.audio) { tonGeladen = a.audio; ton.src = a.audio; }
+        if (tonGeladen !== a.audio) {
+          const z = zeitNachFehler; tonGeladen = a.audio; ton.src = a.audio;
+          if (z) ton.addEventListener('loadedmetadata', () => { try { ton.currentTime = z; } catch (e) { /* egal */ } }, { once: true });
+        }
+        zeitNachFehler = 0;
         if (ms) ms.playbackState = 'playing';
         ton.defaultPlaybackRate = ton.playbackRate = audioTempo();
         tonStarten(a);
@@ -246,18 +252,7 @@
       markiere();
       const m = ++marke, t = teile[satz];
       const fertig = () => { if (m !== marke) return; clearTimeout(uhr); satz++; merken(); uhr = setTimeout(sprich, PAUSE_SATZ); };
-      const lesezeit = 1500 + t.length * 75;
-      if (!tts) { uhr = setTimeout(fertig, lesezeit); return; }
-      const u = new SpeechSynthesisUtterance(t);
-      u.lang = 'de-DE'; u.rate = (window.Einst && Einst.wert('vorleseTempo')) || 0.95;
-      const stimme = speechSynthesis.getVoices().find(v => v.lang && v.lang.startsWith('de'));
-      if (stimme) u.voice = stimme;
-      let begonnen = false;
-      u.onstart = () => { begonnen = true; clearTimeout(uhr); uhr = setTimeout(fertig, 4000 + t.length * 250); };
-      u.onend = u.onerror = fertig;
-      speechSynthesis.speak(u);
-      // Spricht das Gerät nicht (keine Stimme), läuft die Folge nach Lesezeit weiter.
-      uhr = setTimeout(() => { if (!begonnen) { speechSynthesis.cancel(); fertig(); } }, lesezeit);
+      uhr = setTimeout(fertig, 1500 + t.length * 75); // ohne Aufnahme: nach Lesezeit weiter
     }
 
     function pause() { laeuft = false; merken(); halt(); if (ms) ms.playbackState = 'paused'; knopfPause.textContent = '▶'; knopfPause.setAttribute('aria-label', 'Abspielen'); schirm.classList.add('pausiert'); miniKnopf(); }
@@ -309,9 +304,8 @@
 
     Spiel.zeige(schirm);
     if (window.Klang) Klang.ducken(true);
-    // Mit Gerätestimme Bildschirm anlassen (die Stimme verstummt sonst); mit Audio darf er ausgehen.
-    if (!mitAudio) { wachHalten(); document.addEventListener('visibilitychange', sichtbar); Spiel.meldung('Tipp: Bei ausgeschaltetem Bildschirm liest nur das vertonte Hörbuch weiter.', 3500); }
-    if (tts) speechSynthesis.getVoices();
+    // Ohne Aufnahmen Bildschirm anlassen (Text zum Mitlesen); mit Audio darf er ausgehen.
+    if (!mitAudio) { wachHalten(); document.addEventListener('visibilitychange', sichtbar); Spiel.meldung('Hierzu gibt es noch keine Aufnahme. Der Text läuft zum Mitlesen weiter.', 3500); }
     if (opt.satz || opt.zeit) nachholen = { satz: opt.satz, zeit: opt.zeit };
     starte(Math.min(opt.start || 0, liste.length - 1));
     Hoerbuch._lauf = { schirm, abschnitte: liste, index: () => i, satz: () => satz, pause, weiter, springe, spulen, ton,

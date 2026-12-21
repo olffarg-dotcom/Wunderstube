@@ -538,7 +538,7 @@ body.hb-mini-an #spiel .schirm { bottom: calc(58px + env(safe-area-inset-bottom)
 .hb-tempo[hidden] { display: none; }
 .hb-tempo button { background: rgba(0,0,0,.35); color: #f4ead2; border-color: rgba(244,234,210,.5); }
 .hb-tempo .link { color: #f4ead2; }
-/* Erklärung unter der Szene: eigener Vorlese-Knopf (Gerätestimme) */
+/* Erklärung unter der Szene: eigener Vorlese-Knopf */
 .notiz .notiz-vorlesen { margin-top: 6px; font-size: .9rem; }
 .quelle-buch h3 { margin-bottom: 2px; }
 .hb-oben .hb-tempo-knopf { white-space: nowrap; font-size: .85rem; padding-left: .5rem; padding-right: .5rem; }

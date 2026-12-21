@@ -22,4 +22,4 @@ Grimm/Bechstein mit Mord oder Judenfeindlichkeit („Das Rebhuhn“, „Der Jude
 („Das Geheimnis“, „Der Eremit“, „Nix Bodenstrom“, „Faustin“ u. a.). Hey „Störche“ kommt zweimal vor → „Störche (I)/(II)“;
 Lessing „Der Tanzbär“ → „Der Tanzbär (Lessing)“ (Gellert hat denselben Titel, Hörfassungen sind nach Titel abgelegt).
 Grimm-Texte holt man mit den Seitenquelltexten von Wikisource (`index.php?title=Seite:…&action=raw`, SeitePR/PoemPR, Abschnitt „text“).
-Für die neuen Seiten gibt es noch keine Hörfassung: Vorlesen nutzt die Gerätestimme, bis `tools/hoerfassung/fabeln.py` sie vertont.
+Neue oder geänderte Seiten mit `tools/hoerfassung/fabeln.py batch` vertonen: Ohne Aufnahme hat eine Seite keinen Vorlese-Knopf.

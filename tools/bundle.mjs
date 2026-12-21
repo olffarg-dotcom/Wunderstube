@@ -34,7 +34,7 @@ for (const id of readdirSync(join(root, 'buecher'))) {
   const hPfad = join(root, 'buecher', id, 'hoertexte.json');
   const hoer = existsSync(hPfad) ? JSON.parse(readFileSync(hPfad, 'utf8')) : {};
   const levels = readdirSync(dir).filter(f => f.endsWith('.json')).sort()
-    .map(f => { const l = JSON.parse(readFileSync(join(dir, f), 'utf8')); l.datei = f; if (hoer[l.id]) l.hoer = hoer[l.id]; return l; });
+    .map(f => { const l = JSON.parse(readFileSync(join(dir, f), 'utf8')); l.datei = f; if (hoer[l.id]) { const { szene, aufloesung } = hoer[l.id]; l.hoer = { szene, aufloesung }; } return l; });
   const kapitel = {};
   for (const l of levels) (kapitel[l.kapitel] = kapitel[l.kapitel] || []).push(l);
   const kdir = join(root, 'buecher', id, 'kapitel');
@@ -45,10 +45,10 @@ for (const id of readdirSync(join(root, 'buecher'))) {
     writeFileSync(join(kdir, `k${String(n).padStart(2, '0')}.js`), inhalt);
     groessen[n] = Buffer.byteLength(inhalt);
   }
-  // Vertonte Spieltexte: buecher/<id>/hoerbuch/kNN_lMM_szene|aufloesung.(m4a|mp3|ogg) → buch.audio[id][teil] = Pfad
+  // Vertonte Spieltexte: buecher/<id>/hoerbuch/<levelId>_szene|aufloesung|notiz.(m4a|mp3|ogg) → buch.audio[id][teil] = Pfad
   const audio = {}, adir = join(root, 'buecher', id, 'hoerbuch');
   if (existsSync(adir)) for (const f of readdirSync(adir).sort()) {
-    const m = f.match(/^(.+)_(szene|aufloesung)\.(m4a|mp3|ogg|opus)$/); if (!m) continue;
+    const m = f.match(/^(.+)_(szene|aufloesung|notiz\d*)\.(m4a|mp3|ogg|opus)$/); if (!m) continue;
     (audio[m[1]] = audio[m[1]] || {})[m[2]] = `buecher/${id}/hoerbuch/${f}`;
   }
   // Handy-Bilder nur einschalten, wenn es zu jedem WebP-Bild eine kleine Fassung gibt
@@ -83,6 +83,12 @@ for (const id of readdirSync(join(root, 'buecher'))) {
 // Bilderliste für bilder.html auffrischen (liest bildprompts-*.md aus dem Projektordner, falls vorhanden).
 const { bilderliste } = await import('./bilderliste.mjs');
 bilderliste();
+
+// Ist alles Gesprochene aktuell vertont? (Das Spiel hat keine Gerätestimme mehr.) Lücken: tools/hoerfassung/vertonen.py vertonen
+try { process.stdout.write(execFileSync('node', [join(root, 'tools', 'hoerfassung', 'spieltexte.cjs')], { encoding: 'utf-8', stdio: 'pipe' })); }
+catch (e) { console.log('Texte über das Spiel nicht aufgefrischt: ' + (e.stderr || e.message).trim().split('\n')[0]); }
+try { process.stdout.write('Aufnahmen:\n' + execFileSync('python3', [join(root, 'tools', 'hoerfassung', 'vertonen.py'), 'pruefen'], { encoding: 'utf-8' })); }
+catch (e) { console.log((e.stdout || e.message).trim() + '\n⚠ Es fehlen Aufnahmen oder sie sind veraltet, siehe oben.'); }
 
 // Versionsnummer (js/version.js) wird NICHT hier erzeugt: sonst steht sie in jedem PR und erzeugt Merge-Konflikte.
 // Sie wird beim Veröffentlichen auf main gesetzt (.github/workflows/version.yml, tools/version-stempeln.mjs).

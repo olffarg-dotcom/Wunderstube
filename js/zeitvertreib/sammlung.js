@@ -88,30 +88,18 @@
       })));
     Spiel.zeige(seite);
   }
-  // Vorlesen: vertonte Hörfassung (audio/fabeln/*.mp3, siehe tools/hoerfassung/fabeln.py), sonst Sprachausgabe des Geräts
-  let vorleser = null;
-  function vorlesenStopp() {
-    if (vorleser) { vorleser.pause(); vorleser = null; }
-    if ('speechSynthesis' in window) speechSynthesis.cancel();
-  }
+  // Vorlesen: vertonte Hörfassung (audio/fabeln/*.mp3, siehe tools/hoerfassung/fabeln.py); ohne Aufnahme kein Knopf
+  let liest = false;
+  function vorlesenStopp() { if (liest) { liest = false; Spiel.vorlesen.stopp(); } }
   function vorleseKnopf(f) {
     const a = (window.WUNDERSTUBE_FABEL_AUDIO || {})[f.titel];
-    if (!a && !('speechSynthesis' in window)) return null;
+    if (!a) return null;
     const knopf = $('button', { text: '🔊 Vorlesen' });
+    const fertig = () => { liest = false; knopf.textContent = '🔊 Vorlesen'; };
     knopf.onclick = () => {
-      if (vorleser || ('speechSynthesis' in window && speechSynthesis.speaking)) { vorlesenStopp(); knopf.textContent = '🔊 Vorlesen'; return; }
-      knopf.textContent = '⏹ Anhalten';
-      if (window.Hoerbuch && Hoerbuch.stillHalten) Hoerbuch.stillHalten(); // Hörbuch im Hintergrund anhalten
-      const fertig = () => { vorleser = null; knopf.textContent = '🔊 Vorlesen'; };
-      const geraet = () => {
-        if (!('speechSynthesis' in window)) return fertig();
-        const u = new SpeechSynthesisUtterance(f.titel + '. ' + f.text.replace(/\* \* \*/g, ''));
-        u.lang = 'de-DE'; u.onend = fertig; speechSynthesis.speak(u);
-      };
-      if (!a) return geraet();
-      vorleser = new Audio(a.datei);
-      vorleser.onended = fertig;
-      vorleser.play().catch(() => { vorleser = null; geraet(); }); // offline oder blockiert: Gerätestimme
+      if (liest) { vorlesenStopp(); fertig(); return; }
+      liest = true; knopf.textContent = '⏹ Anhalten';
+      Spiel.vorlesen.sprechen(a.datei, fertig);
     };
     return knopf;
   }

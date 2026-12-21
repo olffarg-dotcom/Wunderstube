@@ -12,7 +12,7 @@ ZIEL = os.path.join(APP, 'buecher', ID, 'levels'); BILDER = os.path.join(APP, 'b
 ENTWURF = '/mnt/project-files/buecher/silbersee/texte'
 TEILE = {n: None for n in range(1, 17)}  # Titel aus der Drehbuch-Überschrift
 BUCH = 'Der Schatz im Silbersee (Karl May)'
-VERKUERZT = re.compile(r'(†)\s*\(verkürzt\)')
+VERKUERZT = re.compile(r'(†)\s*\((?:verkürzt|zusammengefasst)\)')
 
 def drehbuch(n):
     for pfad in (f'/mnt/project-files/buecher/silbersee/texte/drehbuch-silbersee-kapitel-{n:02d}.md', f'{ENTWURF}/drehbuch-kapitel-{n:02d}.md'):
