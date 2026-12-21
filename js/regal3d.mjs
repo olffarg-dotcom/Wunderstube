@@ -32,7 +32,9 @@ function einrichten() {
 
 // Kamera so, dass die Ebene z = 0 (Buchvorderseiten) genau die Bildfläche in px trifft (Welt-y = −DOM-y)
 function kameraStellen() {
-  const { w, h } = mass, Z = AUGE_ABSTAND * h, cx = w / 2, cy = -AUGE_HOEHE * h;
+  // Abstand nach der unverzerrten Bildhöhe (Regal kann auf hohen Handys gestreckt sein), Augenhöhe nach der echten
+  const { w, h } = mass, h0 = faecher && faecher.seiten ? Math.min(h, w / faecher.seiten) : h;
+  const Z = AUGE_ABSTAND * h0, cx = w / 2, cy = -AUGE_HOEHE * h;
   kamera.position.set(cx, cy, Z); kamera.rotation.set(0, 0, 0);
   const near = Z * 0.5, far = Z * 2, f = near / Z;
   kamera.projectionMatrix.makePerspective((0 - cx) * f, (w - cx) * f, (0 - cy) * f, (-h - cy) * f, near, far);
