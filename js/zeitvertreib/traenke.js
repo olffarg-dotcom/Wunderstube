@@ -13,7 +13,8 @@
     id: 'traenke', titel: 'Zaubertränke', sym: '⚗️', art: 'level',
     kurz: 'Tränke umfüllen, bis jede Flasche nur eine Sorte enthält',
     bloecke: ['Erste Tränke', 'Mehr Farben', 'Trübe Tränke', 'Versiegelte Flasche', 'Nur eine leere Flasche', 'Große Flaschen',
-      'Große Flaschen, trüb', 'Viele Farben, trüb', 'Siegel, trüb, eng', 'Die letzte Prüfung'],
+      'Große Flaschen, trüb', 'Viele Farben, trüb', 'Siegel, trüb, eng', 'Die letzte Prüfung',
+      'Zweite Runde', 'Große Flaschen, viele Farben', 'Eine leere Flasche', 'Große versiegelte Flaschen', 'Elf Farben', 'Großes Siegel', 'Knappe Flaschen', 'Trübe Großflaschen', 'Meistertrank', 'Die große Prüfung'],
     dreiSterne: 'höchstens so viele Züge wie der Richtwert.',
     regeln: 'Tippe eine Flasche an und dann die Flasche, in die du gießen willst.\n' +
       'Gießen darfst du nur in eine leere Flasche oder auf dieselbe Sorte. Es fließen alle gleichen Schichten von oben, solange Platz ist.\n' +

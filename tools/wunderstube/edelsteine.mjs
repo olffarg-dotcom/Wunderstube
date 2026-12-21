@@ -1,4 +1,4 @@
-// Edelsteinwand (Verbinden): erzeugt 100 Level. Ein Bot spielt jedes Level mehrfach (mit leichter Zufallsstreuung);
+// Edelsteinwand (Verbinden): erzeugt 200 Level. Ein Bot spielt jedes Level mehrfach (mit leichter Zufallsstreuung);
 // das Zuglimit = Median der benötigten Züge × Faktor (sinkt im Block = Sägezahn, Meisterstück knapp).
 // Aufruf: node tools/wunderstube/edelsteine.mjs
 import { createRequire } from 'node:module';
@@ -17,7 +17,17 @@ const BLOECKE = [
   [5, 1, 12, 18, 0, 8, 4, 0, 'Dicke Kruste: braucht zwei Ketten daneben.'],
   [5, 1, 10, 16, 0, 6, 0, 12, 'Gold unter der Kruste.'],
   [6, 2, 10, 16, 3, 0, 0, 0, 'Sechs Steinsorten.'],
-  [5, 2, 12, 18, 2, 6, 3, 10, 'Die letzte Prüfung: alles zusammen.']
+  [5, 2, 12, 18, 2, 6, 3, 10, 'Die letzte Prüfung: alles zusammen.'],
+  [5, 2, 14, 20, 2, 6, 2, 8, 'Zweite Runde: Truhen, Kruste und Gold zusammen.'],
+  [6, 1, 14, 20, 0, 8, 4, 0, 'Sechs Steinsorten und dicke Kruste.'],
+  [6, 2, 12, 18, 2, 0, 0, 12, 'Sechs Steinsorten auf Goldgrund.'],
+  [5, 2, 14, 20, 3, 8, 4, 0, null],
+  [6, 2, 12, 18, 0, 6, 2, 10, null],
+  [6, 2, 14, 20, 3, 4, 2, 0, null],
+  [5, 2, 16, 22, 2, 8, 4, 12, null],
+  [6, 2, 14, 20, 2, 6, 3, 10, null],
+  [6, 2, 16, 22, 3, 8, 4, 8, null],
+  [6, 2, 16, 22, 3, 8, 4, 12, 'Die große Prüfung: alles zusammen mit sechs Steinsorten.']
 ];
 
 function spiele(spec, streu, seedBot) {
@@ -32,7 +42,7 @@ function spiele(spec, streu, seedBot) {
 }
 
 const levels = [], zeilen = ['Level | Farben | Ziele | Truhen | Kruste | Gold | Bot-Median | Limit'];
-for (let b = 0; b < 10; b++) {
+for (let b = 0; b < BLOECKE.length; b++) {
   const [farben, nz, mv, mb, funde, kruste, dick, goldN, neu] = BLOECKE[b];
   for (let i = 0; i < 10; i++) {
     const nr = b * 10 + i + 1, meister = i === 9, t = meister ? 1 : i / 8;

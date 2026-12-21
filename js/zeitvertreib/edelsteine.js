@@ -12,7 +12,8 @@
     id: 'edelsteine', titel: 'Edelsteinwand', sym: '💎', art: 'level',
     kurz: 'Gleiche Edelsteine verbinden – ab drei lösen sie sich aus der Wand',
     bloecke: ['Erste Steine', 'Zwei Ziele', 'Schatztruhen', 'Kruste', 'Goldgrund', 'Fünf Steinsorten', 'Dicke Kruste',
-      'Gold unter Kruste', 'Sechs Steinsorten', 'Die letzte Prüfung'],
+      'Gold unter Kruste', 'Sechs Steinsorten', 'Die letzte Prüfung',
+      'Zweite Runde', 'Dicke Kruste, sechs Sorten', 'Sechs Sorten auf Gold', 'Truhen unter Kruste', 'Gold und Kruste', 'Viele Truhen', 'Tiefe Wand', 'Bunte Wand', 'Schatzwand', 'Die große Prüfung'],
     dreiSterne: 'mindestens ein Fünftel der Züge übrig.',
     regeln: 'Zieh mit dem Finger eine Linie über mindestens 3 gleiche Steine, die nebeneinander liegen (auch schräg). Loslassen löst die Kette; zurückziehen nimmt Steine wieder heraus.\n' +
       'Erfülle die Ziele oben, bevor die Züge ausgehen.\n' +

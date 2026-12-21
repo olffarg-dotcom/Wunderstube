@@ -7,7 +7,8 @@
   Zeitvertreib.registrieren({
     id: 'erinnerung', titel: 'Erinnerungsspiegel', sym: '◇', art: 'level',
     kurz: 'Verdeckte Spiegel aufdecken und gleiche Bilder finden',
-    bloecke: ['Erste Paare', 'Mehr Paare', 'Wandernde Spiegel', 'Großer Spiegelsaal', 'Dreier', 'Tag und Nacht', 'Unruhige Spiegel', 'Mehr Dreier', 'Spiegelnacht', 'Die letzte Prüfung'],
+    bloecke: ['Erste Paare', 'Mehr Paare', 'Wandernde Spiegel', 'Großer Spiegelsaal', 'Dreier', 'Tag und Nacht', 'Unruhige Spiegel', 'Mehr Dreier', 'Spiegelnacht', 'Die letzte Prüfung',
+      'Wandernde Dreier', 'Viele Dreier', 'Zweite Spiegelnacht', 'Dreier bei Tag und Nacht', 'Tiefe Nacht', 'Unruhige Dreier', 'Spiegellabyrinth', 'Dreier in der Nacht', 'Großer Saal bei Nacht', 'Die große Prüfung'],
     dreiSterne: 'mit wenigen Zügen.',
     regeln: 'Decke zwei Spiegel auf. Zeigen sie dasselbe Bild, bleiben sie offen; sonst drehen sie sich wieder um.\n' +
       'Später gehören drei gleiche Bilder zusammen, und bei „Tag und Nacht“ gibt es jedes Bild mit hellem und mit dunklem Grund – nur gleicher Grund passt.\n' +

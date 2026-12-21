@@ -1,4 +1,4 @@
-// Drachenhort (Suchen ohne Raten) – 100 Level. Unter Nebelfeldern schlafen Drachen; Zahlen zeigen, wie viele nebenan liegen.
+// Drachenhort (Suchen ohne Raten) – 200 Level. Unter Nebelfeldern schlafen Drachen; Zahlen zeigen, wie viele nebenan liegen.
 // Jedes Level ist vom markierten Startfeld aus ohne Raten lösbar (Löser mit Einzel- und Teilmengenregel).
 // Aufruf: node tools/wunderstube/drachen.mjs
 import { zufall, speichern } from './gemeinsam.mjs';
@@ -14,7 +14,17 @@ const BLOECKE = [
   [9, 11, 17, 19, 'Großer Hort'],
   [9, 12, 19, 21, 'Dunkle Schluchten'],
   [9, 12, 21, 23, 'Drachennest'],
-  [9, 13, 23, 26, 'Die letzte Prüfung']
+  [9, 13, 23, 26, 'Die letzte Prüfung'],
+  [9, 13, 25, 27, 'Zweite Runde'],
+  [9, 13, 26, 28, 'Drachenfeuer'],
+  [9, 13, 27, 29, 'Rauchige Täler'],
+  [9, 13, 27, 30, 'Viele Horte'],
+  [9, 13, 28, 30, 'Drachenzug'],
+  [9, 13, 28, 31, 'Alte Drachen'],
+  [9, 13, 29, 31, 'Schuppenberge'],
+  [9, 13, 29, 32, 'Glutnester'],
+  [9, 13, 30, 32, 'Drachenkönig'],
+  [9, 13, 30, 33, 'Die große Prüfung']
 ];
 
 function nachbarn(W, H, p) { const x = p % W, y = Math.floor(p / W), o = []; for (let dy = -1; dy <= 1; dy++) for (let dx = -1; dx <= 1; dx++) { if (!dx && !dy) continue; const a = x + dx, b = y + dy; if (a >= 0 && b >= 0 && a < W && b < H) o.push(b * W + a); } return o; }

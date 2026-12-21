@@ -1,4 +1,4 @@
-// Erzeugt die 100 Level des Erinnerungsspiegels (Paare/Dreier finden) †.
+// Erzeugt die 200 Level des Erinnerungsspiegels (Paare/Dreier finden) †.
 // Die Kartenlage wird im Spiel bei jedem Start neu gemischt; hier stehen Größe, Besonderheiten und die
 // Stern-Grenzen. Grenzen aus einem Bot mit perfektem Gedächtnis (Median über 400 Mischungen).
 import { zufall, mischen, speichern } from './gemeinsam.mjs';
@@ -8,7 +8,11 @@ const BLOECKE = [
   [4, 6, 2, false, false, 'Erste Paare'], [6, 8, 2, false, false, 'Mehr Paare'], [6, 8, 2, true, false, 'Wandernde Spiegel'],
   [8, 10, 2, false, false, 'Großer Spiegelsaal'], [4, 6, 3, false, false, 'Dreier'], [8, 10, 2, false, true, 'Tag und Nacht'],
   [10, 12, 2, true, false, 'Unruhige Spiegel'], [6, 8, 3, false, false, 'Mehr Dreier'], [12, 15, 2, true, true, 'Spiegelnacht'],
-  [15, 18, 2, true, true, 'Die letzte Prüfung']
+  [15, 18, 2, true, true, 'Die letzte Prüfung'],
+  [8, 10, 3, true, false, 'Wandernde Dreier'], [10, 12, 3, false, false, 'Viele Dreier'], [15, 18, 2, true, true, 'Zweite Spiegelnacht'],
+  [8, 10, 3, false, true, 'Dreier bei Tag und Nacht'], [16, 18, 2, true, true, 'Tiefe Nacht'], [10, 12, 3, true, false, 'Unruhige Dreier'],
+  [17, 18, 2, true, true, 'Spiegellabyrinth'], [10, 12, 3, true, true, 'Dreier in der Nacht'], [18, 18, 2, true, true, 'Großer Spiegelsaal bei Nacht'],
+  [11, 12, 3, true, true, 'Die große Prüfung']
 ];
 
 function bot(gruppen, k, tausch, rnd) {

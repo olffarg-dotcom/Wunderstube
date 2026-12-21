@@ -1,7 +1,10 @@
-// Burghof (Ausparken): erzeugt 100 Level. Für jede Zufallsaufstellung wird der ganze Zustandsraum durchsucht;
+// Burghof (Ausparken): erzeugt 200 Level (1–100 bleiben aus der vorhandenen Datei erhalten). Für jede Zufallsaufstellung wird der ganze Zustandsraum durchsucht;
 // Abstand zum Ziel per Breitensuche ab allen gelösten Zuständen. Gewählt wird ein Zustand mit gewünschter Mindestzugzahl.
 // Ein Zug = ein Wagen um beliebig viele Felder. Aufruf: node tools/wunderstube/burghof.mjs
-import { zufall, speichern } from './gemeinsam.mjs';
+import { readFileSync } from 'node:fs';
+import { join } from 'node:path';
+import vm from 'node:vm';
+import { zufall, speichern, ROOT } from './gemeinsam.mjs';
 const N = 6, AUSGANG = 2; // Tor rechts in Reihe 2
 
 // Wagen: { x, y, l (Länge), h (waagerecht) } – Wagen 0 = Kutsche (waagerecht in Reihe AUSGANG)
@@ -86,7 +89,7 @@ function veraendern(a, nm) {
   }
   return { wagen: w, pos, mauern: a.mauern };
 }
-for (let lauf = 0; Date.now() - t0 < 200000; lauf++) {
+for (let lauf = 0; Date.now() - t0 < 300000; lauf++) {
   const nm = lauf % 3;
   let a = zufallsAufstellung(6 + Math.floor(rnd() * 4), nm, rnd), r = analysiere(a); if (!r) continue;
   let best = Math.max(...r.dist);
@@ -103,29 +106,47 @@ for (let lauf = 0; Date.now() - t0 < 200000; lauf++) {
     }
   }
   // auch leichtere Zustände derselben Aufstellung
+  // schwere Aufstellungen: mehrere verschiedene Startstellungen je Zugzahl (für Level 101–200)
+  if (best >= 14) for (let d = best; d >= Math.max(12, best - 6); d--) {
+    const alle = []; r.dist.forEach((x, i) => { if (x === d) alle.push(i); });
+    for (let k = 0; k < Math.min(2, alle.length); k++) { const i = alle[Math.floor(rnd() * alle.length)]; vorrat[nm].push({ wagen: a.wagen, mauern: a.mauern, pos: r.zustaende[i], min: d }); }
+  }
   for (const ziel of [Math.max(2, best - 4), Math.round(best / 2)]) { const i = r.dist.findIndex(d => d === ziel); if (i >= 0) vorrat[nm].push({ wagen: a.wagen, mauern: a.mauern, pos: r.zustaende[i], min: ziel }); }
 }
 for (const k in vorrat) vorrat[k].sort((x, y) => x.min - y.min);
 const hoechst = Math.max(...Object.values(vorrat).flat().map(k => k.min));
+// Level 1–100 bleiben wie bisher (Spielstände), neu erzeugt werden nur 101–200.
+const vorhanden = (() => { try { const c = { window: {} }; vm.createContext(c); vm.runInContext(readFileSync(join(ROOT, 'js', 'zeitvertreib', 'daten', 'burghof.js'), 'utf8'), c); return c.window.WUNDERSTUBE_LEVEL.burghof || []; } catch { return []; } })();
+const kennung = (wagen, mauern) => JSON.stringify([wagen, mauern]);
+const schonDa = new Set(vorhanden.slice(0, 100).map(l => kennung(l.wagen, l.mauern)));
 const levels = [], zeilen = ['Level | Wagen | Mauern | Mindestzüge | Ziel'];
-for (let b = 0; b < 10; b++) {
+const NEU2 = ['Zweite Runde: lange Wege.', null, null, 'Brunnen im Gedränge.', null, null, null, null, null, 'Die große Prüfung.'];
+for (let b = 0; b < 20; b++) {
   for (let i = 0; i < 10; i++) {
     const nr = b * 10 + i + 1, meister = i === 9;
-    const basis = 2 + (Math.min(hoechst, 40) - 7) * b / 10, ziel = Math.round(meister ? basis + 6 : basis + i * 0.5);
+    if (b < 10 && vorhanden[nr - 1]) { levels.push(vorhanden[nr - 1]); continue; }
+    const basis = b < 10 ? 2 + (Math.min(hoechst, 40) - 7) * b / 10 : 18 + (Math.min(hoechst, 46) - 24) * (b - 10) / 9;
+    const ziel = Math.round(meister ? basis + 6 : basis + i * 0.5);
     const pool = b < 3 ? vorrat[0] : b < 5 ? vorrat[1] : b < 7 ? [...vorrat[1], ...vorrat[2]] : [...vorrat[0], ...vorrat[1], ...vorrat[2]];
     let bi = -1, bd = 1e9;
-    pool.forEach((k, j) => { if (k.benutzt) return; const d = Math.abs(k.min - ziel) + (b >= 5 && !k.mauern.length ? 0.5 : 0); if (d < bd) { bd = d; bi = j; } });
+    pool.forEach((k, j) => {
+      if (k.benutzt) return;
+      const wagen = k.wagen.map((w, q) => w.h ? { h: 1, l: w.l, y: w.y, x: k.pos[q] } : { h: 0, l: w.l, x: w.x, y: k.pos[q] });
+      if (schonDa.has(kennung(wagen, k.mauern))) return;
+      const d = Math.abs(k.min - ziel) + (b >= 5 && !k.mauern.length ? 0.5 : 0) - (b >= 10 ? k.wagen.length * 0.05 : 0);
+      if (d < bd) { bd = d; bi = j; }
+    });
     if (bi < 0) throw new Error('Kein Kandidat für ' + nr);
     const k = pool[bi]; k.benutzt = true;
-    // gleiche Aufstellung nicht zweimal
-    
     const wagen = k.wagen.map((w, j) => w.h ? { h: 1, l: w.l, y: w.y, x: k.pos[j] } : { h: 0, l: w.l, x: w.x, y: k.pos[j] });
-    levels.push({ nr, wagen, mauern: k.mauern, min: k.min, ...(i === 0 && NEU[b] ? { neu: NEU[b] } : {}) });
-    zeilen.push([nr, wagen.length, k.mauern.length, k.min, ziel].join(' | '));
+    schonDa.add(kennung(wagen, k.mauern));
+    const neu = b < 10 ? NEU[b] : NEU2[b - 10];
+    levels.push({ nr, wagen, mauern: k.mauern, min: k.min, ...(i === 0 && neu ? { neu } : {}) });
   }
 }
-// Meisterstück = schwerstes Level seines Blocks
-for (let b = 0; b < 10; b++) {
+// Meisterstück = schwerstes Level seines Blocks (nur neu erzeugte Blöcke)
+for (let b = 0; b < 20; b++) {
+  if (b < 10 && vorhanden.length >= 100) continue;
   const blk = levels.slice(b * 10, b * 10 + 10), m = blk.reduce((a, c) => c.min > a.min ? c : a);
   if (m !== blk[9]) { const tausch = ['wagen', 'mauern', 'min']; for (const t of tausch) [m[t], blk[9][t]] = [blk[9][t], m[t]]; }
 }

@@ -1,4 +1,4 @@
-// Zaubertränke (Umfüllen): erzeugt 100 Level, prüft jedes mit einem Löser (A*), misst Richtwert (Züge) und Schwierigkeit.
+// Zaubertränke (Umfüllen): erzeugt 200 Level, prüft jedes mit einem Löser (A*), misst Richtwert (Züge) und Schwierigkeit.
 // Aufruf: node tools/wunderstube/traenke.mjs
 import { zufall, mischen, Heap, speichern } from './gemeinsam.mjs';
 
@@ -13,7 +13,17 @@ const BLOECKE = [
   [5, 7, 5, 2, true, false, 'Große Flaschen und trübe Tränke zusammen.'],
   [8, 10, 4, 2, true, false, 'Viele Farben, trübe Schichten.'],
   [7, 9, 4, 1, true, true, 'Siegel, trübe Schichten und nur eine leere Flasche.'],
-  [9, 11, 4, 2, true, true, 'Die letzte Prüfung: alles zusammen.']
+  [9, 11, 4, 2, true, true, 'Die letzte Prüfung: alles zusammen.'],
+  [8, 10, 4, 2, true, true, 'Zweite Runde: viele Farben, Siegel und trübe Schichten.'],
+  [6, 8, 5, 2, true, false, 'Große Flaschen mit vielen Farben.'],
+  [8, 10, 4, 1, true, false, null],
+  [7, 8, 5, 2, true, true, null],
+  [9, 11, 4, 2, true, true, null],
+  [7, 9, 5, 2, true, true, null],
+  [9, 11, 4, 1, true, true, null],
+  [8, 9, 5, 2, true, true, null],
+  [10, 11, 4, 1, true, true, null],
+  [8, 9, 5, 2, true, true, 'Die große Prüfung.']
 ];
 
 const einfarbig = f => f.every(x => x === f[0]);
@@ -75,7 +85,7 @@ function erzeuge(farben, H, leer, siegelAn, rnd) {
 }
 
 const levels = [], zeilen = ['Level | Farben | Höhe | leer | trüb | Siegel | Richtwert | Knoten'];
-for (let b = 0; b < 10; b++) {
+for (let b = 0; b < BLOECKE.length; b++) {
   const [fv, fb, H, leer, trueb, siegelAn, neu] = BLOECKE[b];
   for (let i = 0; i < 10; i++) {
     const nr = b * 10 + i + 1, meister = i === 9;

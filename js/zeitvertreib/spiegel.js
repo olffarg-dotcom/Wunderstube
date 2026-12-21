@@ -9,7 +9,8 @@
   Zeitvertreib.registrieren({
     id: 'spiegel', titel: 'Zauberspiegel', sym: '🪞', art: 'level',
     kurz: '„Spieglein, Spieglein …“ – lenke das Licht zu den Kristallen',
-    bloecke: ['Erstes Licht', 'Lange Wege', 'Mauern', 'Täuschspiegel', 'Zwei Laternen', 'Feste Spiegel', 'Farbiges Licht', 'Drei Laternen', 'Das Spiegelkabinett', 'Die letzte Prüfung'],
+    bloecke: ['Erstes Licht', 'Lange Wege', 'Mauern', 'Täuschspiegel', 'Zwei Laternen', 'Feste Spiegel', 'Farbiges Licht', 'Drei Laternen', 'Das Spiegelkabinett', 'Die letzte Prüfung',
+      'Zweite Runde', 'Drei farbige Laternen', 'Lange Lichtwege', 'Viele Täuschungen', 'Spiegelsaal', 'Weite Wege', 'Spiegellabyrinth', 'Lichtmeister', 'Tausend Spiegel', 'Die große Prüfung'],
     dreiSterne: 'mit wenigen Handgriffen (Richtwert oben).',
     regeln: 'Jede Laterne schickt einen Lichtstrahl los. Tippe einen Spiegel an, um ihn zu kippen (/ oder \\).\n' +
       'Lenke das Licht so, dass jeder Kristall leuchtet. Mauern halten das Licht auf.\n' +

@@ -1,4 +1,4 @@
-// Brunnenleitung (Rohre drehen): erzeugt 100 Level. Netz = zufälliger Spannbaum (bzw. Wald bei 2 Quellen) über alle
+// Brunnenleitung (Rohre drehen): erzeugt 200 Level. Netz = zufälliger Spannbaum (bzw. Wald bei 2 Quellen) über alle
 // freien Felder; jedes Teil wird zufällig verdreht. Mindestdrehungen = Summe der nötigen Rechtsdrehungen je Teil.
 // Aufruf: node tools/wunderstube/brunnen.mjs
 import { zufall, mischen, speichern } from './gemeinsam.mjs';
@@ -17,7 +17,17 @@ const BLOECKE = [
   [6, 7, 4, 1, 0.6, null],
   [6, 8, 3, 2, 0.6, null],
   [7, 8, 4, 1, 0.65, null],
-  [7, 9, 5, 2, 0.65, 'Die letzte Prüfung.']
+  [7, 9, 5, 2, 0.65, 'Die letzte Prüfung.'],
+  [6, 7, 3, 2, 0.7, 'Zweite Runde: zwei Quellen und viele Abzweige.'],
+  [6, 8, 4, 2, 0.75, null],
+  [7, 8, 3, 3, 0.65, 'Drei Quellen: drei getrennte Netze.'],
+  [7, 8, 5, 2, 0.75, null],
+  [7, 9, 4, 3, 0.7, null],
+  [7, 9, 6, 2, 0.8, 'Viele Felsen.'],
+  [7, 9, 5, 3, 0.8, null],
+  [7, 9, 6, 3, 0.85, null],
+  [7, 9, 7, 3, 0.85, null],
+  [7, 9, 7, 3, 0.9, 'Die große Prüfung.']
 ];
 function erzeuge(B, H, nFels, nQ, prim, rnd) {
   const id = (x, y) => y * B + x, fels = new Set();
@@ -52,7 +62,7 @@ function erzeuge(B, H, nFels, nQ, prim, rnd) {
   return { b: B, h: H, start, loesung: maske, felsen: [...fels], quellen, min };
 }
 const levels = [], zeilen = ['Level | Feld | Felsen | Quellen | Mindestdrehungen'];
-for (let bl = 0; bl < 10; bl++) {
+for (let bl = 0; bl < BLOECKE.length; bl++) {
   const [B, H, nF, nQ, prim, neu] = BLOECKE[bl];
   for (let i = 0; i < 10; i++) {
     const nr = bl * 10 + i + 1, meister = i === 9, rnd = zufall(nr * 6151 + 9);

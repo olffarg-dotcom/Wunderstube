@@ -1,4 +1,4 @@
-// Zauberwörter (Wortsuche) – 100 Level. Wortlisten: eigene Zusammenstellung zu Märchen, Fabeln und Abenteuern †.
+// Zauberwörter (Wortsuche) – 200 Level. Wortlisten: eigene Zusammenstellung zu Märchen, Fabeln und Abenteuern †.
 // Aufruf: node tools/wunderstube/woerter.mjs
 import { zufall, mischen, speichern } from './gemeinsam.mjs';
 
@@ -39,7 +39,10 @@ const THEMEN = [
 const BLOECKE = [
   [7, 4, 5, 'rs', 'Erste Wörter'], [8, 5, 6, 'rs', 'Mehr Wörter'], [8, 6, 7, 'rsd', 'Schräg'], [9, 6, 8, 'rsd', 'Größere Tafel'],
   [9, 7, 8, 'rsdr', 'Rückwärts'], [10, 7, 9, 'rsdr', 'Große Tafel'], [10, 8, 10, 'a', 'Alle Richtungen'], [10, 9, 11, 'a', 'Viele Wörter'],
-  [11, 10, 12, 'a', 'Riesentafel'], [11, 12, 14, 'a', 'Die letzte Prüfung']
+  [11, 10, 12, 'a', 'Riesentafel'], [11, 12, 14, 'a', 'Die letzte Prüfung'],
+  [11, 12, 13, 'a', 'Zweite Runde'], [11, 12, 14, 'a', 'Volle Tafel'], [11, 13, 14, 'a', 'Dichte Tafel'], [11, 13, 14, 'a', 'Wortgewirr'],
+  [11, 13, 14, 'a', 'Buchstabenmeer'], [11, 14, 14, 'a', 'Wortmeister'], [11, 14, 14, 'a', 'Alte Schriften'], [11, 14, 14, 'a', 'Große Bibliothek'],
+  [11, 14, 14, 'a', 'Wörterburg'], [11, 14, 14, 'a', 'Die große Prüfung']
 ];
 const RICHT = { rs: [[1, 0], [0, 1]], d: [[1, 1]], r: [[-1, 0], [0, -1]], a: [[1, 0], [0, 1], [1, 1], [-1, 0], [0, -1], [-1, -1], [1, -1], [-1, 1]] };
 // Füllbuchstaben nach ungefährer deutscher Häufigkeit
@@ -76,7 +79,7 @@ BLOECKE.forEach(([n, von, bis, rk, text], b) => {
     const [thema, liste] = THEMEN[(nr * 7) % THEMEN.length];
     const anzahl = i === 9 ? bis : Math.round(von + (bis - von) * i / 8);
     let r = null;
-    for (let t = 0; t < 300 && !r; t++) {
+    for (let t = 0; t < 1500 && !r; t++) {
       const woerter = mischen(liste.split(' ').filter(w => [...w].length <= n), rnd).slice(0, anzahl);
       r = legen(n, woerter, richt, rnd);
     }
