@@ -6,7 +6,7 @@
   const { $ } = Spiel.hilfen;
   const K = Spiel.konto;
   const EINST = 'geschichten-spiel.einst.v1';
-  const STANDARD = { thema: 'system', schrift: 'normal', ton: 'holz', tonLaut: 0.6, musik: 'ort', musikLaut: 0.35, vibration: true, vorleseTempo: 0.95, audioTempo: 1, vorleseAnsicht: 'ganz' };
+  const STANDARD = { thema: 'system', schrift: 'normal', ton: 'holz', tonLaut: 0.6, musik: 'ort', musikLaut: 0.35, vibration: true, audioTempo: 1, vorleseAnsicht: 'ganz' };
 
   // ---------- Einstellungen (Gerät) ----------
   let einst = Object.assign({}, STANDARD);
@@ -257,17 +257,13 @@
         $('p', { class: 'hinweis-klein', text: 'Der gelesene Satz wird markiert. Auch beim Vorlesen mit „Aa“ umschaltbar. Wechselst du zur Aufgabe, liest es oben in einer Leiste weiter.' }),
         wahl('vl-ansicht', [['ganz', 'Ganzer Text', 'Satz hervorgehoben'], ['satz', 'Nur der Satz', 'wie Untertitel']], einst.vorleseAnsicht || 'ganz',
           v => Einst.setzen('vorleseAnsicht', v)),
-        $('h3', { text: 'KI-Stimme (Aufnahmen)' }),
-        $('p', { class: 'hinweis-klein', text: 'Gilt für das Vorlesen der Szenen und für die Hörbücher. Auch im Hörbuch selbst einstellbar.' }),
+        $('h3', { text: 'Tempo der Stimme' }),
+        $('p', { class: 'hinweis-klein', text: 'Gilt für alles, was vorgelesen wird, und für die Hörbücher. Auch im Hörbuch selbst einstellbar.' }),
         tempoRegler(() => einst.audioTempo, v => {
           Einst.setzen('audioTempo', v);
           if (window.Hoerbuch && Hoerbuch.tempo) Hoerbuch.tempo(v);
         }),
-        $('h3', { text: 'Gerätestimme' }),
-        $('p', { class: 'hinweis-klein', text: 'Liest, wo es keine Aufnahme gibt, zum Beispiel die Erklärungen unter einer Szene.' }),
-        wahl('tempo', [[0.8, 'Langsam'], [0.95, 'Normal'], [1.15, 'Schnell']].map(([w, t]) => [String(w), t]), String(einst.vorleseTempo),
-          v => Einst.setzen('vorleseTempo', +v)),
-        $('button', { text: '🔊 Probe', onclick: () => { if (!Spiel.vorlesen.sprechen('Arronax stand am Achterdeck und blickte auf das Meer.')) Spiel.meldung('Sprachausgabe auf diesem Gerät nicht verfügbar'); } })),
+        spielAudio('Probe') ? $('button', { text: '🔊 Probe', onclick: () => Spiel.vorlesen.sprechen(spielAudio('Probe')) }) : null),
       sek('Speicherplatz', window.Speicher ? Speicher.bereich(() => einstellungen(zurueck)) : null),
       sek('App installieren', installBereich(() => einstellungen(zurueck))),
       sek('Spielstand', window.Sync ? Sync.bereich(() => einstellungen(zurueck)) : null),
@@ -341,7 +337,7 @@
     return [
       `Sterne: Wer ein Level fehlerfrei und ohne Tipp löst, bekommt 3 Sterne. Ist die Ruhige Fahrt ausgeschaltet, zählt zusätzlich die Zeit. Mit Tipp gibt es höchstens 2 Sterne.`,
       `Fassung: Jedes Level hat ${R.fassung || 3} Kompassrosen. Jeder Fehler kostet eine. Sind alle weg, beginnt das Level neu, ohne Kosten.`,
-      `Perlen: Du bekommst sie für gelöste Level (mehr Sterne, mehr Perlen) und in der Wunderstube (so viele wie Sterne, ohne Tagesgrenze). Du gibst sie für Tipps aus (${(R.tippPreis || [2, 4]).join(' bzw. ')} Perlen) und im Kabinett für Eigenschaften.`,
+      `Perlen: Du bekommst sie für gelöste Level (mehr Sterne, mehr Perlen) und in der Wunderstube (so viele wie Sterne, ohne Tagesgrenze). Du gibst sie für Tipps aus (${(R.tippPreis || [2, 4, 12]).join(', ').replace(/, (\d+)$/, ' oder $1')} Perlen) und im Kabinett für Eigenschaften.`,
       'Erfahrung und Rang: Jedes Level bringt beim ersten Lösen Erfahrungspunkte. Mit ihnen steigt dein Rang, je Autor eigens. Für 25, 50, 75 und 100 % eines Buchs gibt es Meilensteine mit Perlen.',
       'Kabinett: Dort kaufst du mit Perlen fünf Eigenschaften in je drei Stufen, die dir in den Rätseln helfen, zum Beispiel langsamer treibende Karten. Jeder Autor hat sein eigenes Kabinett.',
       'Wunderstube: kleine Spiele und das Fabelbuch, frei spielbar. Jedes Spiel erklärt sich beim Start selbst. Das Tagesrätsel gibt es einmal am Tag; beim ersten Lösen zählt die Belohnung doppelt.'
@@ -368,7 +364,7 @@
         'Bilder: mit KI erzeugt (Google Gemini).',
         'Spieltexte: die Kürzungen und Nacherzählungen, die Aufgaben, Tipps und Erklärungen sind mit KI geschrieben (Claude von Anthropic).',
         'Spiele und Programm: die Rätsel, die Spiele der Wunderstube, die Klänge und die Musik sind mit KI entworfen und programmiert (Claude). Klänge und Musik entstehen im Gerät, es werden keine Musikdateien geladen.',
-        'Stimmen: Hörbücher und Vorlesen sind von einer KI-Stimme gesprochen (Google Gemini). Wo es keine Aufnahme gibt, liest die Sprachausgabe deines Geräts.',
+        'Stimmen: Hörbücher und Vorlesen sind von einer KI-Stimme gesprochen (Google Gemini).',
         'Nicht von KI: die Originaltexte im Original-Hörbuch und die Fabeln. Sie stammen von den Autoren; die KI liest sie nur vor.'
       ]),
       $('h2', { text: 'Geschichten und Quellen' }),
@@ -399,20 +395,21 @@
     vorleseKnoepfe(schirm);
     Spiel.zeige(schirm);
   }
-  // Neben jede Überschrift ein 🔊: liest mit der Gerätestimme, was bis zur nächsten Überschrift darunter steht.
+  // Neben jede Überschrift ein 🔊: spielt die Aufnahme des Abschnitts (audio/spiel/, js/spieltexte-audio.js: Überschrift → Datei).
+  // Texte hier geändert? Dann neu vertonen: tools/hoerfassung/vertonen.py (siehe LIESMICH.md).
+  const spielAudio = titel => (window.WUNDERSTUBE_SPIELTEXTE || {})[titel];
   function vorleseKnoepfe(schirm) {
     let aktiv = null;
     const zuruecksetzen = () => { if (aktiv) { aktiv.textContent = '🔊'; aktiv.setAttribute('aria-label', aktiv.dataset.label); aktiv = null; } };
     schirm.querySelectorAll('h2').forEach(h => {
-      const teile = [];
-      for (let n = h.nextElementSibling; n && n.tagName !== 'H2'; n = n.nextElementSibling) teile.push(n);
-      const titel = h.textContent, label = `Abschnitt „${titel}“ vorlesen`;
+      const titel = h.textContent, audio = spielAudio(titel);
+      if (!audio) return;
+      const label = `Abschnitt „${titel}“ vorlesen`;
       const k = $('button', { class: 'abschnitt-vorlesen', 'aria-label': label, 'data-label': label, text: '🔊', onclick: () => {
         if (aktiv === k) { Spiel.vorlesen.stopp(); zuruecksetzen(); return; }
         zuruecksetzen();
-        const text = [titel + '.', ...teile.map(t => t.innerText || t.textContent)].join(' \n');
-        if (!Spiel.vorlesen.sprechen(text, null, () => { if (aktiv === k) zuruecksetzen(); })) { Spiel.meldung('Sprachausgabe auf diesem Gerät nicht verfügbar'); return; }
         aktiv = k; k.textContent = '⏹'; k.setAttribute('aria-label', 'Vorlesen stoppen');
+        Spiel.vorlesen.sprechen(audio, () => { if (aktiv === k) zuruecksetzen(); });
       } });
       h.append(' ', k);
     });
@@ -420,7 +417,7 @@
   // Versteckter Testmodus: 7× schnell auf die Versionszeile tippen schaltet ihn ein bzw. aus (Gerät, kein Spielstand).
   function versionZeile() {
     let n = 0, zeit = 0;
-    return $('p', { class: 'hinweis-klein', text: `Version ${window.SPIEL_VERSION || 'Prototyp'}`, onclick: () => {
+    return $('p', { class: 'hinweis-klein', 'data-stumm': '', text: `Version ${window.SPIEL_VERSION || 'Prototyp'}`, onclick: () => {
       const jetzt = Date.now(); n = jetzt - zeit < 800 ? n + 1 : 1; zeit = jetzt;
       if (n < 7) return;
       n = 0; const an = !einst.testmodus; Einst.setzen('testmodus', an);

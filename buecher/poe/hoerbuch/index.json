@@ -248,5 +248,130 @@
 "hash": "2a329dcd5177",
 "sek": 44.7,
 "gleichklang": true
+},
+"br_l01_notiz.m4a": {
+"hash": "b954b60c8175",
+"sek": 29.7,
+"gleichklang": true
+},
+"br_l02_notiz.m4a": {
+"hash": "5b38241134c6",
+"sek": 27.5,
+"gleichklang": true
+},
+"br_l03_notiz.m4a": {
+"hash": "d8c821031734",
+"sek": 30.6,
+"gleichklang": true
+},
+"br_l04_notiz.m4a": {
+"hash": "cfa54ab3e57c",
+"sek": 32.4,
+"gleichklang": true
+},
+"br_l05_notiz.m4a": {
+"hash": "ee3fd026846e",
+"sek": 35.8,
+"gleichklang": true
+},
+"br_l06_notiz.m4a": {
+"hash": "8a2a1f1566cf",
+"sek": 45.0,
+"gleichklang": true
+},
+"gk_l01_notiz.m4a": {
+"hash": "03338a4ddb16",
+"sek": 36.2,
+"gleichklang": true
+},
+"gk_l02_notiz.m4a": {
+"hash": "e9ae6fe748fd",
+"sek": 31.3,
+"gleichklang": true
+},
+"gk_l03_notiz.m4a": {
+"hash": "3cffc3794521",
+"sek": 36.1,
+"gleichklang": true
+},
+"gk_l04_notiz.m4a": {
+"hash": "01e9fd870c41",
+"sek": 36.7,
+"gleichklang": true
+},
+"gk_l05_notiz.m4a": {
+"hash": "9a05fd645245",
+"sek": 20.3,
+"gleichklang": true
+},
+"gk_l06_notiz.m4a": {
+"hash": "3a76d192d2b6",
+"sek": 26.8,
+"gleichklang": true
+},
+"gk_l07_notiz.m4a": {
+"hash": "9dc17e5b31f3",
+"sek": 25.5,
+"gleichklang": true
+},
+"gk_l08_notiz.m4a": {
+"hash": "08bc7e14429c",
+"sek": 20.3,
+"gleichklang": true
+},
+"gk_l09_notiz.m4a": {
+"hash": "a8c20dbf3532",
+"sek": 18.8,
+"gleichklang": true
+},
+"gk_l10_notiz.m4a": {
+"hash": "4eacb139c760",
+"sek": 37.4,
+"gleichklang": true
+},
+"gk_l11_notiz.m4a": {
+"hash": "e092d637bf32",
+"sek": 35.9,
+"gleichklang": true
+},
+"gk_l12_notiz.m4a": {
+"hash": "ef687c01e41c",
+"sek": 27.1,
+"gleichklang": true
+},
+"gk_l13_notiz.m4a": {
+"hash": "17131b2bf3ef",
+"sek": 38.7,
+"gleichklang": true
+},
+"ms_l01_notiz.m4a": {
+"hash": "57707caa773c",
+"sek": 17.5,
+"gleichklang": true
+},
+"ms_l02_notiz.m4a": {
+"hash": "d16e22b7a02b",
+"sek": 31.2,
+"gleichklang": true
+},
+"ms_l03_notiz.m4a": {
+"hash": "a6e6c6e53eb0",
+"sek": 15.7,
+"gleichklang": true
+},
+"ms_l04_notiz.m4a": {
+"hash": "063cea0c5201",
+"sek": 35.8,
+"gleichklang": true
+},
+"ms_l05_notiz.m4a": {
+"hash": "15b5fc51b6cc",
+"sek": 16.6,
+"gleichklang": true
+},
+"ms_l06_notiz.m4a": {
+"hash": "f4290b187299",
+"sek": 25.9,
+"gleichklang": true
 }
 }

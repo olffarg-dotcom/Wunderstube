@@ -224,43 +224,41 @@
     return true;
   }
 
-  // ---------- Vorlesen (Geräte-Sprachausgabe) ----------
-  // Vertonte Fassung (buecher/<id>/hoerbuch/<levelId>_szene|aufloesung.*) hat Vorrang; Gerätestimme nur, wenn keine Datei da ist.
+  // ---------- Vorlesen (nur Aufnahmen) ----------
+  // Alles Gesprochene kommt aus vertonten Dateien (Florian 21.12.2026): buecher/<id>/hoerbuch/<levelId>_szene|aufloesung|notiz.*,
+  // audio/spiel/ (Texte über das Spiel), audio/fabeln/. Ohne Aufnahme gibt es keinen Vorlese-Knopf.
+  // Fehlende oder veraltete Aufnahmen meldet tools/hoerfassung/vertonen.py pruefen.
   const vorleseTon = new Audio();
   const audioVon = (lv, art) => lv && (((window.Buecher && Buecher.get(lv.buchId)) || {}).audio || {})[lv.id]?.[art];
+  const audioTempo = () => (window.Einst && Einst.wert('audioTempo')) || 1;
+  const tonFehler = e => meldung(e && e.name === 'NotAllowedError' ? 'Die Wiedergabe wurde blockiert. Bitte noch einmal antippen.'
+    : 'Die Aufnahme lässt sich gerade nicht laden. Bitte mit dem Internet verbinden und noch einmal antippen.', 4000);
+  // Aufnahme abspielen; misslingt es, genau einmal bei(fehler) aufrufen (nicht mehr nach Stopp oder Pause)
+  function tonAb(bei) {
+    const m = vl.marke; let gemeldet = false;
+    const einmal = e => { if (gemeldet || m !== vl.marke) return; gemeldet = true; vorleseTon.onerror = vorleseTon.onended = null; bei(e); };
+    vorleseTon.defaultPlaybackRate = vorleseTon.playbackRate = audioTempo();
+    vorleseTon.onerror = () => einmal(vorleseTon.error);
+    vorleseTon.play().catch(e => { if (!e || e.name !== 'AbortError') einmal(e); });
+  }
   const Vorlesen = {
-    an: false,
-    // Einfaches Vorlesen ohne Satzmarkierung (Erklärungen, Anleitung, Probe)
-    sprechen(text, audio, fertig) {
+    // Einfaches Vorlesen ohne Satzmarkierung (Erklärungen, Texte über das Spiel, Fabeln). fertig() auch bei einem Fehler.
+    sprechen(audio, fertig) {
       this.stopp();
+      if (!audio) return false;
       if (window.Hoerbuch && Hoerbuch.stillHalten) Hoerbuch.stillHalten(); // Hörbuch im Hintergrund anhalten
-      if (audio) {
-        vorleseTon.src = audio; vorleseTon.currentTime = 0;
-        vorleseTon.defaultPlaybackRate = vorleseTon.playbackRate = (window.Einst && Einst.wert('audioTempo')) || 1;
-        if (window.Klang) Klang.ducken(true);
-        const ende = () => { if (window.Klang) Klang.ducken(false); if (fertig) fertig(); };
-        vorleseTon.onended = ende;
-        const ersatz = e => { vorleseTon.onerror = null; meldung('Aufnahme nicht abspielbar' + (e && e.name ? ` (${e.name})` : '') + ' – Gerätestimme liest', 3000); this.sprechen(text, null, fertig); };
-        vorleseTon.onerror = () => ersatz(vorleseTon.error && { name: 'Fehler ' + vorleseTon.error.code }); // Datei fehlt → Gerätestimme
-        vorleseTon.play().catch(e => { if (e && e.name === 'AbortError') return; ersatz(e); });
-        return true;
-      }
-      if (!('speechSynthesis' in window)) return false;
-      const u = new SpeechSynthesisUtterance(text);
-      u.lang = 'de-DE'; u.rate = (window.Einst && Einst.wert('vorleseTempo')) || 0.95;
-      // Musik leiser, solange vorgelesen wird
-      if (window.Klang) Klang.ducken(true);
-      u.onend = u.onerror = () => { if (window.Klang) Klang.ducken(false); if (fertig) fertig(); };
-      const stimme = speechSynthesis.getVoices().find(v => v.lang && v.lang.startsWith('de'));
-      if (stimme) u.voice = stimme;
-      speechSynthesis.speak(u);
+      const ende = () => { if (window.Klang) Klang.ducken(false); if (fertig) fertig(); };
+      vorleseTon.src = audio; vorleseTon.currentTime = 0;
+      if (window.Klang) Klang.ducken(true); // Musik leiser, solange vorgelesen wird
+      vorleseTon.onended = ende;
+      tonAb(e => { tonFehler(e); ende(); });
       return true;
     },
     stopp() {
       const warAn = !!vl.key;
-      vl.key = null; vl.laeuft = false; vl.marke++; clearTimeout(vl.uhr);
+      vl.key = null; vl.laeuft = false; vl.marke++;
       vorleseTon.onended = vorleseTon.onerror = null; vorleseTon.pause();
-      if ('speechSynthesis' in window) speechSynthesis.cancel(); if (window.Klang) Klang.ducken(false);
+      if (window.Klang) Klang.ducken(false);
       if (warAn) vlAnzeigen();
     },
     // Szene/Auflösung mit Satzmarkierung: erstes Antippen startet, dann Pause/Weiter (Florian 19.12.2026)
@@ -277,7 +275,7 @@
   // gelesen wird, ist in allen Behältern mit diesem Schlüssel markiert: Textschirm, „Szene nachlesen“ und die
   // Vorlese-Leiste über der Aufgabe. So liest es beim Wechsel zur Aufgabe weiter. Ansicht wie im Hörbuch:
   // „Ganzer Text“ (Satz hervorgehoben) oder „Nur der Satz“ (Untertitel); gespeichert in Einst.vorleseAnsicht.
-  const vl = { key: null, saetze: [], satz: 0, laeuft: false, audio: null, marke: 0, uhr: null };
+  const vl = { key: null, saetze: [], satz: 0, laeuft: false, audio: null, marke: 0 };
   const VL_ANSICHTEN = ['ganz', 'satz'], VL_NAME = { ganz: 'Ganzer Text', satz: 'Nur der Satz' };
   const vlAnsicht = () => (window.Einst && VL_ANSICHTEN.includes(Einst.wert('vorleseAnsicht')) ? Einst.wert('vorleseAnsicht') : 'ganz');
   // Text in Sätze teilen (Satzzeichen, auch vor schließenden Anführungszeichen). Auch für das Hörbuch (js/hoerbuch.js).
@@ -298,63 +296,37 @@
 
   function vlStarten(key, text, audio) {
     Vorlesen.stopp();
-    if (!audio && !('speechSynthesis' in window)) return false;
+    if (!audio) return false;
     if (window.Hoerbuch && Hoerbuch.stillHalten) Hoerbuch.stillHalten(); // Hörbuch im Hintergrund anhalten
-    Object.assign(vl, { key, saetze: satzListe(text), satz: 0, audio: audio || null });
+    Object.assign(vl, { key, saetze: satzListe(text), satz: 0, zeit: 0, audio });
     vorleseTon.onended = vorleseTon.onerror = null;
-    if (vl.audio) { vorleseTon.src = vl.audio; vorleseTon.currentTime = 0; }
+    vorleseTon.src = audio; vorleseTon.currentTime = 0;
     vlWeiter();
     return true;
   }
   function vlWeiter() {
     if (!vl.key) return;
-    vl.laeuft = true; vl.marke++; clearTimeout(vl.uhr);
+    vl.laeuft = true; vl.marke++;
     if (window.Klang) Klang.ducken(true);
     vlAnzeigen(true);
-    if (vl.audio) {
-      vorleseTon.defaultPlaybackRate = vorleseTon.playbackRate = (window.Einst && Einst.wert('audioTempo')) || 1;
-      vorleseTon.onended = vlEnde;
-      const ersatz = e => { // Datei fehlt oder ist nicht abspielbar → Gerätestimme ab dem aktuellen Satz
-        vorleseTon.onerror = vorleseTon.onended = null; vl.audio = null;
-        meldung('Aufnahme nicht abspielbar' + (e && e.name ? ` (${e.name})` : '') + ' – Gerätestimme liest', 3000);
-        if (!('speechSynthesis' in window)) return Vorlesen.stopp();
-        if (vl.laeuft) vlSatzSprechen();
-      };
-      vorleseTon.onerror = () => ersatz(vorleseTon.error && { name: 'Fehler ' + vorleseTon.error.code });
-      vorleseTon.play().catch(e => { if (e && e.name === 'AbortError') return; ersatz(e); });
-      return;
+    if (vorleseTon.error) { // nach einem Ladefehler neu laden und an derselben Stelle weiter
+      const z = vl.zeit || 0; vorleseTon.src = vl.audio;
+      vorleseTon.addEventListener('loadedmetadata', () => { vorleseTon.currentTime = z; }, { once: true });
     }
-    vlSatzSprechen();
+    vorleseTon.onended = vlEnde;
+    tonAb(e => { tonFehler(e); vlPause(); });
   }
   function vlPause() {
-    vl.laeuft = false; vl.marke++; clearTimeout(vl.uhr);
+    vl.laeuft = false; vl.marke++;
     vorleseTon.pause();
-    if ('speechSynthesis' in window) speechSynthesis.cancel();
     if (window.Klang) Klang.ducken(false);
     vlAnzeigen();
   }
   function vlEnde() { Vorlesen.stopp(); }
-  // Gerätestimme: Satz für Satz (Satzmarkierung genau; Pause/Weiter setzt am Satzanfang wieder ein)
-  function vlSatzSprechen() {
-    if (!vl.laeuft) return;
-    if (vl.satz >= vl.saetze.length) return vlEnde();
-    vlAnzeigen(true);
-    const m = ++vl.marke, t = vl.saetze[vl.satz];
-    const fertig = () => { if (m !== vl.marke) return; clearTimeout(vl.uhr); vl.satz++; vl.uhr = setTimeout(vlSatzSprechen, 200); };
-    const u = new SpeechSynthesisUtterance(t);
-    u.lang = 'de-DE'; u.rate = (window.Einst && Einst.wert('vorleseTempo')) || 0.95;
-    const stimme = speechSynthesis.getVoices().find(v => v.lang && v.lang.startsWith('de'));
-    if (stimme) u.voice = stimme;
-    let begonnen = false;
-    u.onstart = () => { begonnen = true; clearTimeout(vl.uhr); vl.uhr = setTimeout(fertig, 4000 + t.length * 250); };
-    u.onend = u.onerror = fertig;
-    speechSynthesis.speak(u);
-    // Spricht das Gerät nicht (keine Stimme), läuft es nach Lesezeit weiter.
-    vl.uhr = setTimeout(() => { if (!begonnen) { speechSynthesis.cancel(); fertig(); } }, 1500 + t.length * 75);
-  }
-  // Vertonte Fassung: Satz grob nach Zeichenanteil (wie im Hörbuch)
+  // Satz grob nach Zeichenanteil (wie im Hörbuch)
   vorleseTon.addEventListener('timeupdate', () => {
-    if (!vl.key || !vl.audio || !vorleseTon.duration || !vl.saetze.length) return;
+    if (!vl.key || !vorleseTon.duration || !vl.saetze.length) return;
+    vl.zeit = vorleseTon.currentTime;
     const ziel = vorleseTon.currentTime / vorleseTon.duration * vl.saetze.reduce((s, t) => s + t.length, 0);
     let n = 0, s = 0; while (n < vl.saetze.length - 1 && s + vl.saetze[n].length < ziel) s += vl.saetze[n++].length;
     if (n !== vl.satz) { vl.satz = n; vlAnzeigen(true); }
@@ -384,11 +356,11 @@
       k.setAttribute('aria-label', !an ? 'Vorlesen' : vl.laeuft ? 'Vorlesen anhalten' : 'Weiter vorlesen');
     });
   }
-  // Knopf Vorlesen / Pause / Weiter für einen Schlüssel
+  // Knopf Vorlesen / Pause / Weiter für einen Schlüssel (ohne Aufnahme kein Knopf)
   function vlKnopf(key, text, audio, beschriftung = '🔊 Vorlesen', kurz) {
-    const k = $('button', { 'data-vl-knopf': key, 'data-beschriftung': beschriftung, 'data-kurz': kurz ? '' : null, 'aria-label': 'Vorlesen', text: beschriftung,
-      onclick: () => { if (!Vorlesen.umschalten(key, text, audio)) meldung('Sprachausgabe auf diesem Gerät nicht verfügbar'); } });
-    return k;
+    if (!audio) return null;
+    return $('button', { 'data-vl-knopf': key, 'data-beschriftung': beschriftung, 'data-kurz': kurz ? '' : null, 'aria-label': 'Vorlesen', text: beschriftung,
+      onclick: () => Vorlesen.umschalten(key, text, audio) });
   }
   // „Aa“: Ganzer Text ⇄ Nur der Satz (nur sichtbar, solange vorgelesen wird)
   function vlAnsichtKnopf(key) {
@@ -505,13 +477,13 @@
   }
 
   // ---------- Szene ----------
-  // Vorlese-Knopf: startet die vertonte Fassung (sonst Gerätestimme), zweites Antippen stoppt.
-  function vorleseKnopf(text, audio, beschriftung = '🔊 Vorlesen', klasse) {
+  // Vorlese-Knopf: startet die Aufnahme, zweites Antippen stoppt. Ohne Aufnahme kein Knopf.
+  function vorleseKnopf(audio, beschriftung = '🔊 Vorlesen', klasse) {
+    if (!audio) return null;
     let laeuft = false;
     const k = $('button', { class: klasse, 'aria-label': 'Vorlesen', text: beschriftung, onclick: () => {
       if (laeuft) { Vorlesen.stopp(); zustand(false); return; }
-      if (!Vorlesen.sprechen(text, audio, () => zustand(false))) { meldung('Sprachausgabe auf diesem Gerät nicht verfügbar'); return; }
-      zustand(true);
+      zustand(true); Vorlesen.sprechen(audio, () => zustand(false));
     } });
     const zustand = an => { laeuft = an; k.textContent = an ? '⏹ Stopp' : beschriftung; k.setAttribute('aria-label', an ? 'Vorlesen stoppen' : 'Vorlesen'); };
     return k;
@@ -537,9 +509,9 @@
           $('button', { class: 'haupt', text: knopfText, onclick: weiter }))));
   }
   // Notizen der Rätselschritte: was man zum Lösen braucht und nicht in der Szene steht (immer aus dem Buch).
-  // Die Erklärungen sind nicht vertont: eigener Knopf, der sie mit der Gerätestimme vorliest.
-  const notizen = lv => lv.schritte.filter(s => s.notiz).map(s => $('div', { class: 'logbuch notiz' }, absaetze(s.notiz),
-    'speechSynthesis' in window ? vorleseKnopf(s.notiz, null, '🔊 Erklärung vorlesen', 'notiz-vorlesen') : null));
+  // Jede Erklärung hat eine eigene Aufnahme (<levelId>_notiz.*, bei mehreren notiz2 …) und einen eigenen Knopf.
+  const notizen = lv => lv.schritte.filter(s => s.notiz).map((s, i) => $('div', { class: 'logbuch notiz' }, absaetze(s.notiz),
+    vorleseKnopf(audioVon(lv, i ? `notiz${i + 1}` : 'notiz'), '🔊 Erklärung vorlesen', 'notiz-vorlesen')));
   function szene(lv) {
     if (!lv.schritte) {
       return Buecher.voll(lv).then(szene, () => meldung('Kapitel konnte nicht geladen werden. Bitte mit dem Internet verbinden.', 3500));
@@ -791,7 +763,6 @@
     hilfen: { $, mischen, zeit, ziehbar, warte, sterneText, vibrieren, saetze },
     start() {
       wurzel = document.getElementById('spiel');
-      if ('speechSynthesis' in window) speechSynthesis.getVoices();
       if (!levels().length) { wurzel.textContent = 'Keine Level gefunden (buecher/*/buch.js fehlt?).'; return; }
       if (window.Menue) Menue.start(); else uebersicht();
     },
