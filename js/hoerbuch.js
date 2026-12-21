@@ -119,7 +119,7 @@
     let teile = [], tonGeladen = null;
     let nachholen = null; // Fortsetzen: Satz bzw. Zeit im ersten Abschnitt
     function starte(n) {
-      halt();
+      halt(laeuft && !!(liste[n] && liste[n].audio));
       i = n; satz = 0; teile = zeigeAbschnitt();
       if (nachholen) {
         if (nachholen.satz) satz = Math.min(nachholen.satz, Math.max(0, teile.length - 1));
@@ -146,9 +146,45 @@
       setze('play', () => weiter()); setze('pause', () => pause());
       setze('previoustrack', () => springe(i - 1)); setze('nexttrack', () => springe(i + 1));
       setze('seekbackward', () => spulen(-15)); setze('seekforward', () => spulen(15));
+      setze('seekto', d => { if (d && typeof d.seekTime === 'number' && ton.duration) { ton.currentTime = Math.min(d.seekTime, ton.duration); merken(); } });
+      // Fortschritt auf dem Sperrbildschirm
+      ton.addEventListener('timeupdate', () => {
+        if (ton.duration && isFinite(ton.duration) && ms.setPositionState) { try { ms.setPositionState({ duration: ton.duration, playbackRate: ton.playbackRate || 1, position: Math.min(ton.currentTime, ton.duration) }); } catch (e) { /* egal */ } }
+      });
     }
     ton.addEventListener('ended', () => { if (laeuft && liste[i] && liste[i].audio === tonGeladen) springe(i + 1); });
-    ton.addEventListener('error', () => { if (liste[i] && liste[i].audio === tonGeladen && tonGeladen) { tonGeladen = null; liste[i].audio = null; if (laeuft) sprich(); } });
+    // Fehlerbehandlung: Die Gerätestimme springt NUR ein, wenn die Datei wirklich nicht abspielbar ist (fehlt/Format).
+    // Bei Netzfehlern (z. B. Funkloch bei dunklem Bildschirm) wird derselbe Abschnitt erneut versucht; die
+    // Gerätestimme würde bei dunklem Bildschirm stumm bleiben, während der Text weiterläuft.
+    let wiederholt = 0;
+    function tonStarten(a) {
+      const p = ton.play();
+      if (!p || !p.catch) return;
+      p.catch(e => {
+        if (!e || e.name === 'AbortError') return;           // durch Quellenwechsel/Pause unterbrochen: normal
+        if (a !== liste[i] || !laeuft) return;
+        if (e.name === 'NotAllowedError') { pause(); return; } // System/Browser verbietet das Starten: Stand „Pause“ zeigen
+        ersatzStimme(a);
+      });
+    }
+    function ersatzStimme(a) { if (a.audio) { tonGeladen = null; a.audio = null; if (laeuft && a === liste[i]) sprich(); } }
+    ton.addEventListener('error', () => {
+      const a = liste[i]; if (!a || !tonGeladen || a.audio !== tonGeladen) return;
+      const code = ton.error && ton.error.code;
+      if ((code === 2 || code === 1) && wiederholt < 3 && laeuft) { // Netz / abgebrochen: neu laden und an gleicher Stelle weiter
+        wiederholt++; const z = ton.currentTime || 0, quelle = tonGeladen;
+        setTimeout(() => { if (!laeuft || liste[i] !== a || tonGeladen !== quelle) return;
+          ton.src = quelle; ton.addEventListener('loadedmetadata', () => { try { ton.currentTime = z; } catch (e) { /* egal */ } }, { once: true }); tonStarten(a); }, 1500 * wiederholt);
+        return;
+      }
+      ersatzStimme(a);
+    });
+    ton.addEventListener('playing', () => { wiederholt = 0; if (ms) ms.playbackState = 'playing'; });
+    // Kommt die Seite zurück (Bildschirm wieder an) und das System hat die Wiedergabe angehalten: weiterspielen
+    document.addEventListener('visibilitychange', zurueck);
+    function zurueck() {
+      if (document.visibilityState === 'visible' && laeuft && !beendet && liste[i] && liste[i].audio && ton.paused && !ton.ended && ton.src) tonStarten(liste[i]);
+    }
     // Satzmarkierung beim Audio: grob nach Zeichenanteil
     ton.addEventListener('timeupdate', () => {
       if (!ton.duration || !teile.length) return;
@@ -183,10 +219,13 @@
       if (opt.merke && a.pos) opt.merke({ pos: a.pos, satz, zeit, label: a.stand || a.kopf || '' });
     }
 
-    function halt() {
+    // behalteTon: beim Abschnittswechsel mit Aufnahme das Audio-Element NICHT anhalten, nur die Quelle tauschen.
+    // Ein Pause dazwischen beendet auf Android die Mediensitzung; bei dunklem Bildschirm kann das System die Seite
+    // dann einfrieren, bevor der nächste Abschnitt anläuft.
+    function halt(behalteTon) {
       marke++; clearTimeout(uhr);
       if (tts) speechSynthesis.cancel();
-      ton.pause();
+      if (!behalteTon) ton.pause();
     }
     function markiere() {
       text.querySelectorAll('.hb-satz').forEach((s, k) => s.classList.toggle('jetzt', k === satz));
@@ -198,7 +237,7 @@
         if (tonGeladen !== a.audio) { tonGeladen = a.audio; ton.src = a.audio; }
         if (ms) ms.playbackState = 'playing';
         ton.defaultPlaybackRate = ton.playbackRate = audioTempo();
-        ton.play().catch(() => { tonGeladen = null; a.audio = null; sprich(); });
+        tonStarten(a);
         return;
       }
       // Kapitelkarte ohne Ton: bei dunklem Bildschirm gleich weiter, sonst kurz zeigen
@@ -257,10 +296,11 @@
       merken(); halt(); laeuft = false; ton.removeAttribute('src'); ton.load();
       if (mini) { mini.leiste.remove(); mini = null; document.body.classList.remove('hb-mini-an'); }
       if (Hoerbuch._lauf && Hoerbuch._lauf.schirm === schirm) Hoerbuch._lauf = null;
-      if (ms) { ms.metadata = null; ['play', 'pause', 'previoustrack', 'nexttrack', 'seekbackward', 'seekforward'].forEach(a => { try { ms.setActionHandler(a, null); } catch (e) { /* egal */ } }); }
+      if (ms) { ms.metadata = null; ['play', 'pause', 'previoustrack', 'nexttrack', 'seekbackward', 'seekforward', 'seekto'].forEach(a => { try { ms.setActionHandler(a, null); } catch (e) { /* egal */ } }); }
       if (sperre) { sperre.release().catch(() => {}); sperre = null; }
       if (window.Klang) Klang.ducken(false);
       document.removeEventListener('visibilitychange', sichtbar);
+      document.removeEventListener('visibilitychange', zurueck);
       if (zurUebersicht) Spiel.uebersicht();
     }
     // Bildschirm anlassen, solange das Hörbuch läuft (wo der Browser das kann).

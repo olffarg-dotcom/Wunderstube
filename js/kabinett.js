@@ -116,6 +116,7 @@
       const zeile = (t, w) => $('div', { class: 'stat' }, $('span', { text: t }), $('b', { text: String(w) }));
       inhalt = [
         $('h2', { text: A.werke[0] ? A.werke[0].autor : 'Dieser Autor' }),
+        window.Regal && (window.AUTOREN || {})[A.id] ? $('button', { class: 'link', text: '✒ Über den Autor', onclick: () => Regal.autor(A.id) }) : null,
         zeile('Gelöste Level', `${lvs.filter(l => st.sterne[l.id] > 0).length} / ${lvs.length}`),
         zeile('Sterne', `${sterne} / ${lvs.length * 3}`),
         zeile('Davon mit 3 Sternen', lvs.filter(l => st.sterne[l.id] === 3).length),

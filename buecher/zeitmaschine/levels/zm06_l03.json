@@ -1,0 +1,105 @@
+{
+ "id": "zm06_l03",
+ "kapitel": 6,
+ "kapitelTitel": "Der grüne Porzellanpalast",
+ "level": 3,
+ "titel": "Streichhölzer und Kampfer",
+ "buch": "Die Zeitmaschine (H. G. Wells)",
+ "bild": "buecher/zeitmaschine/bilder/zm06_03_der-tanz-im-museum.webp",
+ "szene": "Der Zeitreisende kam in einen Saal voller brauner Fetzen. Es waren einmal Bücher gewesen. Er dachte an seine eigenen siebzehn Aufsätze über die Optik. Dann stieg er eine breite Treppe hinauf. Oben war eine Galerie für Chemie, gut erhalten. Hier hoffte er etwas Nützliches zu finden. Er ging zu jedem heilen Glaskasten. Den ganzen Nachmittag durchsuchte er den Palast.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-a",
+   "aufgabe": "Fundstücke im Palast: Was ist brauchbar? Lenke jede Karte ins richtige Fach.",
+   "tempo": 2,
+   "faecher": [
+    {
+     "id": "gut",
+     "name": "Brauchbar",
+     "symbol": "✓",
+     "richtung": "links"
+    },
+    {
+     "id": "schlecht",
+     "name": "Unbrauchbar",
+     "symbol": "✗",
+     "richtung": "rechts"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Eine Schachtel Streichhölzer aus einem luftdichten Kasten, nicht einmal feucht",
+     "fach": "gut"
+    },
+    {
+     "text": "Kampfer in einer versiegelten Flasche",
+     "fach": "gut"
+    },
+    {
+     "text": "Die Eisenstange",
+     "fach": "gut"
+    },
+    {
+     "text": "Ein Schwefelblock, aber kein Salpeter für Pulver",
+     "fach": "schlecht"
+    },
+    {
+     "text": "Bücher, zu braunen Fetzen zerfallen",
+     "fach": "schlecht"
+    },
+    {
+     "text": "Flinten und Pistolen, aber Pulver und Patronen zu Staub zerfallen",
+     "fach": "schlecht"
+    },
+    {
+     "text": "Zwei Dynamitpatronen – nur Modelle",
+     "fach": "schlecht"
+    },
+    {
+     "text": "Verschrumpfte ausgestopfte Tiere",
+     "fach": "schlecht"
+    },
+    {
+     "text": "Eine lange Reihe von Götterbildern aus aller Welt",
+     "fach": "schlecht"
+    }
+   ],
+   "tipps": [
+    "† Brauchbar ist nur, was Feuer macht oder als Waffe taugt – und noch heil ist."
+   ],
+   "notiz": "»Und schließlich fand ich in einem der wirklich luftdichten Kästen eine Schachtel Streichhölzer. Ich probierte sie begierig. Sie waren vollkommen gut erhalten. Sie waren nicht einmal feucht.« Den Kampfer fand er in einer versiegelten Flasche; erst meinte er, es sei Paraffinwachs. »Ich besann mich, dass Kampfer brennbar ist und mit guter heller Flamme brennt – kurz, dass er eine ausgezeichnete Kerze war.« Der Schwefelblock brachte ihn auf Schießpulver, aber er fand keinen Salpeter. Er schrieb seinen Namen auf die Nase eines südamerikanischen Fettstein-Ungeheuers, das ihm besonderen Spaß machte."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Entscheide wie der Zeitreisende.",
+   "frage": "Wohin schrieb der Zeitreisende seinen Namen?",
+   "optionen": [
+    {
+     "text": "Auf die Nase eines südamerikanischen Ungeheuers aus Fettstein",
+     "richtig": true
+    },
+    {
+     "text": "An die Fassade"
+    },
+    {
+     "text": "In den Staub vor der Sphinx"
+    }
+   ],
+   "tipps": [
+    "† Es stand in der langen Reihe der Götterbilder."
+   ]
+  }
+ ],
+ "aufloesung": "Die Streichhölzer! »Tanze!«, rief der Zeitreisende Weena in ihrer Sprache zu. Und er führte im Staub des Museums einen feierlichen Tanz auf und pfiff dazu. Weena freute sich ungeheuer. Den Kampfer hielt er erst für Paraffinwachs. Dann roch er ihn. Kampfer brennt mit heller Flamme, er war wie eine Kerze. Bei den zwei Dynamitpatronen wartete er fünf, zehn, fünfzehn Minuten in einer Seitengalerie. Nichts geschah. Es waren nur Modelle. Zum Glück, sagte er später: Sonst hätte er vielleicht die Sphinx samt der Zeitmaschine in die Luft gesprengt.",
+ "belohnung": {
+  "ep": 180,
+  "perlen": 18,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Kampfer",
+  "text": "Ein weißer, stark riechender Stoff aus dem Holz des Kampferbaums. Er brennt hell und rußig. Früher legte man ihn gegen Motten in den Kleiderschrank. Sachinfo†."
+ },
+ "bildLoesung": "buecher/zeitmaschine/bilder/zm06_03b_die-kampferflasche.webp"
+}

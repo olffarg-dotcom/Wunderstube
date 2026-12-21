@@ -1,0 +1,192 @@
+{
+ "id": "zm01_l04",
+ "kapitel": 1,
+ "kapitelTitel": "Der Abend beim Zeitreisenden",
+ "level": 4,
+ "titel": "Der Zeitreisende kehrt zurück",
+ "buch": "Die Zeitmaschine (H. G. Wells)",
+ "bild": "buecher/zeitmaschine/bilder/zm01_04_der-heimkehrer.webp",
+ "szene": "Eine Woche später kam der Erzähler wieder zum Essen nach Richmond. Der Gastgeber fehlte. Er hatte einen Zettel hinterlassen: Wenn er um sieben nicht zurück sei, solle man ohne ihn essen. Neue Gäste waren da: ein Herausgeber, ein Journalist und ein stiller Mann mit Bart. Mitten im Essen ging die Tür zum Gang langsam auf. Da stand der Zeitreisende. »Gütiger Himmel! Nanu, was ist los?«, rief der Arzt. Er sah furchtbar aus.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "blitzbild",
+   "aufgabe": "Der Zeitreisende steht kurz in der Tür. Präge dir ein, wie er aussieht.",
+   "merkText": "Präge dir den Heimkehrer ein.",
+   "kartenWort": "Merkmal",
+   "frageText": "Wohin gehört es?",
+   "steckbriefe": [
+    {
+     "titel": "Kopf",
+     "faecher": [
+      "kopf"
+     ]
+    },
+    {
+     "titel": "Kleidung",
+     "faecher": [
+      "kleid"
+     ]
+    },
+    {
+     "titel": "Gang und Füße",
+     "faecher": [
+      "gang"
+     ]
+    }
+   ],
+   "faecher": [
+    {
+     "id": "kopf",
+     "name": "Kopf"
+    },
+    {
+     "id": "kleid",
+     "name": "Kleidung"
+    },
+    {
+     "id": "gang",
+     "name": "Gang und Füße"
+    },
+    {
+     "id": "nein",
+     "name": "nicht gesehen†"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Haar wirr und grauer",
+     "fach": "kopf"
+    },
+    {
+     "text": "gespenstisch bleiches Gesicht",
+     "fach": "kopf"
+    },
+    {
+     "text": "ein halb verheilter Schnitt am Kinn",
+     "fach": "kopf"
+    },
+    {
+     "text": "Rock staubig und schmutzig",
+     "fach": "kleid"
+    },
+    {
+     "text": "Ärmel grün beschmiert",
+     "fach": "kleid"
+    },
+    {
+     "text": "hinkt wie ein fußwunder Wanderer",
+     "fach": "gang"
+    },
+    {
+     "text": "keine Schuhe, nur zerrissene Socken",
+     "fach": "gang"
+    },
+    {
+     "text": "ein neuer Hut†",
+     "fach": "nein",
+     "distraktor": true
+    }
+   ],
+   "durchgaenge": [
+    3,
+    5
+   ],
+   "anzeigeMs": 9000,
+   "tipps": [
+    "† Kopf, Kleidung, Füße: Alles an ihm ist mitgenommen – nichts ist neu."
+   ],
+   "notiz": "Der Arzt hatte den Zettel bekommen: Er solle die Gäste zu Tisch führen, wenn der Zeitreisende um sieben nicht zurück sei. Als der Zeitreisende hinausging, um sich zu waschen, sah der Erzähler seine Füße: Er hatte nichts daran als ein Paar zerrissene Socken. Der Herausgeber spottete: »Gab es in der Zukunft keine Kleiderbürsten?« Der Zeitreisende: »Ich will Ihnen erzählen, was mir begegnet ist, aber Sie müssen Unterbrechungen vermeiden. Das meiste wird wie gelogen klingen. Meinetwegen. Es ist trotzdem wahr – jedes Wort davon.«"
+  },
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Was tat der Zeitreisende nach seinem Eintritt? Lege die Reihenfolge.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "Schluss"
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Er zeigt stumm auf den Wein."
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Er trinkt ein Glas Sekt."
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Er geht sich waschen und umziehen."
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Er isst Hammelbraten mit dem Hunger eines Landstreichers."
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Er führt alle ins Rauchzimmer."
+    }
+   ],
+   "minZuege": 5,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Erst trinken, dann waschen, dann essen – erzählt wird erst danach."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Entscheide wie der Zeitreisende.",
+   "frage": "Was verlangte er, bevor er erzählte?",
+   "optionen": [
+    {
+     "text": "Dass niemand ihn unterbricht",
+     "richtig": true
+    },
+    {
+     "text": "Dass niemand darüber schreibt"
+    },
+    {
+     "text": "Dass alle bis zum Morgen bleiben"
+    }
+   ],
+   "tipps": [
+    "† Er war müde und wollte die Geschichte in einem Zug erzählen."
+   ]
+  }
+ ],
+ "aufloesung": "»Ich war um vier Uhr in meinem Laboratorium«, sagte der Zeitreisende im Rauchzimmer. »Und seitdem habe ich acht Tage gelebt – Tage, wie sie noch kein menschliches Wesen erlebt hat! Ich werde nicht schlafen, bis ich Ihnen diese Geschichte zu Ende erzählt habe. Aber keine Unterbrechungen! Sind Sie einverstanden?« – »Einverstanden!«, riefen alle. Nur das Gesicht des Zeitreisenden war hell von der kleinen Lampe beleuchtet. Bald sahen alle nur noch auf ihn. Und er begann zu erzählen.",
+ "belohnung": {
+  "ep": 200,
+  "perlen": 20,
+  "hinweis": "† Platzhalter",
+  "titel": "Gast in Richmond"
+ },
+ "logbuch": {
+  "titel": "Hammelbraten",
+  "text": "Gebratenes Fleisch vom Schaf, damals in England ein beliebtes Sonntags- und Festessen. Sachinfo†."
+ },
+ "bildLoesung": "buecher/zeitmaschine/bilder/zm01_04b_das-rauchzimmer.webp"
+}

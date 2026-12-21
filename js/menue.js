@@ -237,6 +237,7 @@
         'vibrate' in navigator ? schalter('e-vib', 'Vibration bei Fehlern', null, einst.vibration, v => Einst.setzen('vibration', v)) : null),
       sek('Darstellung',
         schalter('e-bewegung', 'Weniger Bewegung', 'keine Animationen', einst.bewegung === 'wenig', v => Einst.setzen('bewegung', v ? 'wenig' : 'normal')),
+        schalter('e-regal3d', 'Bücherregal in 3D', 'aus = flaches Regal, schont ältere Geräte', einst.regal3d !== false, v => Einst.setzen('regal3d', v)),
         wahl('thema', [['hell', 'Hell'], ['dunkel', 'Dunkel'], ['blau', 'Blau'], ['system', 'Wie das Gerät']], einst.thema, v => Einst.setzen('thema', v)),
         $('h3', { text: 'Schriftgröße' }),
         wahl('schrift', [['normal', 'Normal'], ['gross', 'Groß']], einst.schrift, v => Einst.setzen('schrift', v))),

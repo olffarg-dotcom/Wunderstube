@@ -1,0 +1,138 @@
+{
+ "id": "zm03_l04",
+ "kapitel": 3,
+ "kapitelTitel": "Die verschwundene Maschine",
+ "level": 4,
+ "titel": "Spuren am Sockel",
+ "buch": "Die Zeitmaschine (H. G. Wells)",
+ "bild": "buecher/zeitmaschine/bilder/zm03_04_spuren-am-sockel.webp",
+ "szene": "Am Morgen hüpften Spatzen um den Zeitreisenden. Im hellen Tageslicht konnte er wieder klar denken. »Ruhig und geduldig sein«, sagte er sich. Wahrscheinlich hatte man die Maschine nur fortgenommen. Er musste ihr Versteck finden. Also untersuchte er den Rasen genau. Und er fand Spuren.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Spuren am Sockel: Wo hat er was entdeckt?",
+   "tafeln": [
+    {
+     "id": "boden",
+     "name": "Am Boden"
+    },
+    {
+     "id": "sockel",
+     "name": "Am Sockel der Sphinx"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Der Boden ist aufgerissen, zwischen Sockel und den Stellen, wo er mit der Maschine rang",
+     "passt": [
+      {
+       "tafel": "boden",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Zeichen, dass etwas fortgeschleppt wurde",
+     "passt": [
+      {
+       "tafel": "boden",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Schmale Fußspuren wie von einem Faultier",
+     "passt": [
+      {
+       "tafel": "boden",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Der Sockel ist aus Bronze",
+     "passt": [
+      {
+       "tafel": "sockel",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Tiefe, eingefasste Felder auf beiden Seiten",
+     "passt": [
+      {
+       "tafel": "sockel",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Klingt hohl, wenn man klopft",
+     "passt": [
+      {
+       "tafel": "sockel",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Die Felder hängen nicht mit dem Rahmen zusammen",
+     "passt": [
+      {
+       "tafel": "sockel",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Keine Griffe und keine Schlüssellöcher",
+     "passt": [
+      {
+       "tafel": "sockel",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 8,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Spuren und Fußabdrücke liegen im Gras, Bronze und Felder gehören zum Sockel."
+   ],
+   "notiz": "»Ich fand etwa in der Mitte zwischen dem Piedestal der weißen Sphinx und den Fußstapfen, wo ich bei meiner Ankunft mit der gestürzten Maschine gerungen hatte, den Boden aufgerissen. Auch noch weitere Zeichen der Fortschleppung fand ich, und dabei wunderliche schmale Fußspuren, wie ich sie mir etwa von einem Faultier stammend denken konnte.« Der Sockel war kein bloßer Block, sondern auf beiden Seiten mit tief gefassten Feldern verziert. Er war hohl. Griffe oder Schlüssellöcher waren nicht vorhanden, »aber vielleicht öffneten sich die Paneele, wenn es, wie ich vermutete, Türen waren, von innen«."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Entscheide wie der Zeitreisende.",
+   "frage": "Wo war die Zeitmaschine?",
+   "optionen": [
+    {
+     "text": "Im hohlen Sockel der Sphinx",
+     "richtig": true
+    },
+    {
+     "text": "Im Fluss"
+    },
+    {
+     "text": "In der großen Halle"
+    }
+   ],
+   "tipps": [
+    "† Der Sockel klang hohl, und die Schleifspur führte dorthin."
+   ]
+  }
+ ],
+ "aufloesung": "Die Sache war klar. Die Felder am Sockel waren Türen. Sie öffneten sich wohl von innen. Und dahinter stand die Zeitmaschine. Es brauchte keine große Klugheit, um das zu schließen. »Aber wie sie hineingekommen war, das war ein anderes Problem.«",
+ "belohnung": {
+  "ep": 150,
+  "perlen": 15,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Faultier",
+  "text": "Ein langsames Tier aus Mittel- und Südamerika, das kopfüber in den Bäumen hängt und lange, gebogene Krallen hat. Sachinfo†."
+ },
+ "bildLoesung": "buecher/zeitmaschine/bilder/zm03_04b_die-bronzetuer.webp"
+}

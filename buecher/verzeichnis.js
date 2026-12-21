@@ -9,5 +9,6 @@ Buecher.verzeichnis([
   { id: 'brief', titel: 'Der entwendete Brief', autor: 'Edgar Allan Poe', autorId: 'poe' },
   { id: 'maelstroem', titel: 'Hinab in den Maelström', autor: 'Edgar Allan Poe', autorId: 'poe' },
   { id: 'schatzinsel', titel: 'Die Schatzinsel', autor: 'Robert Louis Stevenson', autorId: 'stevenson' },
-  { id: 'silbersee', titel: 'Der Schatz im Silbersee', autor: 'Karl May', autorId: 'may' }
+  { id: 'silbersee', titel: 'Der Schatz im Silbersee', autor: 'Karl May', autorId: 'may' },
+  { id: 'zeitmaschine', titel: 'Die Zeitmaschine', autor: 'H. G. Wells', autorId: 'wells' }
 ]);

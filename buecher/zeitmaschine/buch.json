@@ -1,0 +1,46 @@
+{
+  "id": "zeitmaschine",
+  "titel": "Die Zeitmaschine",
+  "untertitel": "nach H. G. Wells",
+  "uebersetzung": "Felix Paul Greve",
+  "autor": "H. G. Wells",
+  "gratisKapitel": [
+    1
+  ],
+  "levelQuelle": "buecher/zeitmaschine/levels",
+  "bilderOrdner": "buecher/zeitmaschine/bilder",
+  "weltkarte": false,
+  "raenge": [
+    [
+      0,
+      "Gast in Richmond",
+      "🕯"
+    ],
+    [
+      1000,
+      "Zeitreisender",
+      "⏳"
+    ],
+    [
+      2500,
+      "Forscher der Zukunft",
+      "🔭"
+    ],
+    [
+      4500,
+      "Reisender bis ans Ende der Zeit",
+      "♛"
+    ]
+  ],
+  "quelleText": "Deutsche Übersetzung von Felix Paul Greve, Ausgabe J. C. C. Bruns, Minden 1904 (Digitalisat der ULB Münster).",
+  "quellen": [
+    {
+      "titel": "Die Zeitmaschine (Greve, Minden 1904), Digitalisat ULB Münster",
+      "url": "https://nbn-resolving.org/urn:nbn:de:hbz:6:1-123919"
+    }
+  ],
+  "autorId": "wells",
+  "jahr": "1895",
+  "kurztitel": "Zeitmaschine",
+  "klappentext": "An einem Abend in Richmond erzählt ein Erfinder seinen Gästen von einer Maschine, mit der man durch die Zeit reisen kann. Eine Woche später kehrt er zurück, staubig und erschöpft, und berichtet von einer Reise in das Jahr 802 701: zu den sanften Eloi, den unheimlichen Morlocken und bis ans Ende der Welt."
+}
