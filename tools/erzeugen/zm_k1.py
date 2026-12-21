@@ -45,3 +45,8 @@ T[4] = dict(schritte=[
   [], '† Erst trinken, dann waschen, dann essen – erzählt wird erst danach.'),
  wahl('Was verlangte er, bevor er erzählte?', 'Dass niemand ihn unterbricht', ['Dass niemand darüber schreibt', 'Dass alle bis zum Morgen bleiben'],
   '† Er war müde und wollte die Geschichte in einem Zug erzählen.')])
+# Tippflächen nach dem echten Bild zm01_03_das-laboratorium (Prozent, Rechtecke um die ganzen Gegenstände)
+tippflaechen(T[3], [
+  ('die große Maschine', [(10, 36, 90, 62), (12, 62, 62, 70)]), ('Teile aus Nickel', (40, 78, 67, 86)), ('Teile aus Elfenbein', [(55, 81, 75, 93), (75, 81, 83, 86)]),
+  ('gewundene Kristallstangen', [(63, 69.5, 86, 75), (86, 69, 100, 77)]), ('Zeichnungen', [(60, 62, 100, 69), (0, 39, 15, 44)]), ('die hochgehaltene Lampe', (43, 19, 53, 32))],
+  [('Pfeife', (75, 86, 85, 92)), ('Weinglas', (87, 82, 98, 98))])

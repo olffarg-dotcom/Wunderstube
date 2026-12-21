@@ -29,7 +29,7 @@ FIG = {
  'morlock': ("the Morlocks, only ever shown as vague, pale, stooping little silhouettes in the dark with large reddish-grey eyes that reflect "
              "the light; never in full light, never detailed, never frightening close-ups"),
  'maschine': ("the Time Machine: a squat, delicate frame of polished brass and nickel with parts of ivory and twisted rods of rock crystal, "
-              "a leather saddle in the middle, two small levers in front of the saddle, a small panel with four little round dials, no wheels"),
+              "a leather saddle in the middle, two small levers in front of the saddle, a small panel with four little round dials; it stands on two low curved brass runners; no wheels, no spoked rings, no circular hoops"),
  'filby': "Filby, an argumentative Victorian gentleman with red hair, in evening dress",
 }
 REF = {k: f'ref_{k}' for k in ('zeitreisender', 'weena', 'eloi', 'maschine')}
@@ -44,10 +44,11 @@ ERKENNE = [('zeitreisender', r'\bMann\b|Mannes\b|Männerhand|Erzählenden'), ('w
            ('morlock', r'große[n]? Augen|glänzende Augen|leuchtende[n]? Augen|bleiche[n]? Gestalten'),
            ('maschine', r'Zeitmaschine|Maschine aus Messing|Sattel'), ('filby', r'rothaarig')]
 # Ausnahmen: Figurenliste je Bild von Hand
-FIGUREN = {'zm07_05_er-kehrte-nie-zurueck': [], 'zm01_02_das-modell': [], 'zm01_01b_die-wetterkurve': []}
+FIGUREN = {'zm01_03_das-laboratorium': ['zeitreisender', 'maschine'], 'zm07_05_er-kehrte-nie-zurueck': [], 'zm01_02_das-modell': [], 'zm01_01b_die-wetterkurve': []}
 SONDER = {
  'zm01_02_das-modell': 'The little glittering frame is a tiny model of the Time Machine (brass, ivory, crystal rods, a tiny saddle), small enough to stand on the little table.',
  'zm07_05_er-kehrte-nie-zurueck': 'The man in the doorway is the narrator, a Victorian gentleman in a grey day suit; the Time Machine is gone.',
+ 'zm01_03_das-laboratorium': 'The Time Traveller himself holds up the lamp.',
  'zm02_01b_wie-eine-rakete': 'The housekeeper is a middle-aged Victorian woman in a dark dress with a white apron and cap.',
 }
 SUCH = {}

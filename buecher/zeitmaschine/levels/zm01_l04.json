@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Der Zeitreisende kehrt zurück",
  "buch": "Die Zeitmaschine (H. G. Wells)",
- "bild": "buecher/zeitmaschine/bilder/zm01_04_der-heimkehrer.svg",
+ "bild": "buecher/zeitmaschine/bilder/zm01_04_der-heimkehrer.webp",
  "szene": "Eine Woche später kam der Erzähler wieder zum Essen nach Richmond. Der Gastgeber fehlte. Er hatte einen Zettel hinterlassen: Wenn er um sieben nicht zurück sei, solle man ohne ihn essen. Neue Gäste waren da: ein Herausgeber, ein Journalist und ein stiller Mann mit Bart. Mitten im Essen ging die Tür zum Gang langsam auf. Da stand der Zeitreisende. »Gütiger Himmel! Nanu, was ist los?«, rief der Arzt. Er sah furchtbar aus.",
  "sternzeit": null,
  "schritte": [
@@ -188,5 +188,5 @@
   "titel": "Hammelbraten",
   "text": "Gebratenes Fleisch vom Schaf, damals in England ein beliebtes Sonntags- und Festessen. Sachinfo†."
  },
- "bildLoesung": "buecher/zeitmaschine/bilder/zm01_04b_das-rauchzimmer.svg"
+ "bildLoesung": "buecher/zeitmaschine/bilder/zm01_04b_das-rauchzimmer.webp"
 }

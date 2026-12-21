@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Das Modell",
  "buch": "Die Zeitmaschine (H. G. Wells)",
- "bild": "buecher/zeitmaschine/bilder/zm01_02_das-modell.svg",
+ "bild": "buecher/zeitmaschine/bilder/zm01_02_das-modell.webp",
  "szene": "Der Zeitreisende kam mit einem glitzernden Ding aus Metall zurück, kaum größer als eine kleine Uhr. Es war Elfenbein daran und ein durchsichtiger Kristall. »Dieses kleine Ding ist nur ein Modell. Es ist mein Entwurf zu einer Maschine, um durch die Zeit zu reisen.« Er zeigte zwei kleine weiße Hebel und einen Sattel. Zwei Jahre hatte er daran gearbeitet. »Sehen Sie das Ding gut an. Sehen Sie auch den Tisch an und überzeugen Sie sich, dass kein Betrug geschieht.« Alle Gäste beugten sich vor.",
  "sternzeit": null,
  "schritte": [
@@ -64,5 +64,5 @@
   "titel": "Richmond",
   "text": "Ein Ort an der Themse am Rand von London. Hier wohnt der Zeitreisende im Buch, und hier steht später auch die Maschine. Sachinfo†."
  },
- "bildLoesung": "buecher/zeitmaschine/bilder/zm01_02b_der-leere-tisch.svg"
+ "bildLoesung": "buecher/zeitmaschine/bilder/zm01_02b_der-leere-tisch.webp"
 }

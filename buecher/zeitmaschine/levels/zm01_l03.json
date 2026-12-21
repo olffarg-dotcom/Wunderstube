@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Wohin ist das Modell gereist?",
  "buch": "Die Zeitmaschine (H. G. Wells)",
- "bild": "buecher/zeitmaschine/bilder/zm01_03_das-laboratorium.svg",
+ "bild": "buecher/zeitmaschine/bilder/zm01_03_das-laboratorium.webp",
  "szene": "Die Gäste starrten auf den leeren Tisch. Wo war das Modell jetzt? »Es muss in die Vergangenheit gewandert sein, wenn es irgendwohin gewandert ist«, sagte der Psychologe. Aber da gab es ein Problem. Dann hätte man es doch schon früher auf dem Tisch sehen müssen. Der Zeitreisende lächelte nur. »Sie können das erklären«, sagte er zum Psychologen.",
  "sternzeit": null,
  "schritte": [
@@ -110,58 +110,146 @@
     {
      "id": "z1",
      "name": "die große Maschine",
-     "x": 50,
-     "y": 55,
-     "r": 14
+     "x": 50.0,
+     "y": 49.0,
+     "r": 23.1,
+     "flaechen": [
+      {
+       "x": 10,
+       "y": 36,
+       "w": 80,
+       "h": 26
+      },
+      {
+       "x": 12,
+       "y": 62,
+       "w": 50,
+       "h": 8
+      }
+     ]
     },
     {
      "id": "z2",
      "name": "Teile aus Nickel",
-     "x": 36,
-     "y": 48,
-     "r": 5
+     "x": 53.5,
+     "y": 82.0,
+     "r": 7.1,
+     "flaechen": [
+      {
+       "x": 40,
+       "y": 78,
+       "w": 27,
+       "h": 8
+      }
+     ]
     },
     {
      "id": "z3",
      "name": "Teile aus Elfenbein",
-     "x": 62,
-     "y": 50,
-     "r": 5
+     "x": 65.0,
+     "y": 87.0,
+     "r": 10.0,
+     "flaechen": [
+      {
+       "x": 55,
+       "y": 81,
+       "w": 20,
+       "h": 12
+      },
+      {
+       "x": 75,
+       "y": 81,
+       "w": 8,
+       "h": 5
+      }
+     ]
     },
     {
      "id": "z4",
      "name": "gewundene Kristallstangen",
-     "x": 22,
-     "y": 70,
-     "r": 6
+     "x": 74.5,
+     "y": 72.2,
+     "r": 4.9,
+     "flaechen": [
+      {
+       "x": 63,
+       "y": 69.5,
+       "w": 23,
+       "h": 5.5
+      },
+      {
+       "x": 86,
+       "y": 69,
+       "w": 14,
+       "h": 8
+      }
+     ]
     },
     {
      "id": "z5",
      "name": "Zeichnungen",
-     "x": 78,
-     "y": 72,
-     "r": 6
+     "x": 80.0,
+     "y": 65.5,
+     "r": 6.2,
+     "flaechen": [
+      {
+       "x": 60,
+       "y": 62,
+       "w": 40,
+       "h": 7
+      },
+      {
+       "x": 0,
+       "y": 39,
+       "w": 15,
+       "h": 5
+      }
+     ]
     },
     {
      "id": "z6",
      "name": "die hochgehaltene Lampe",
-     "x": 70,
-     "y": 20,
-     "r": 6
+     "x": 48.0,
+     "y": 25.5,
+     "r": 5.0,
+     "flaechen": [
+      {
+       "x": 43,
+       "y": 19,
+       "w": 10,
+       "h": 13
+      }
+     ]
     }
    ],
    "stoerer": [
     {
      "name": "Pfeife",
-     "x": 12,
-     "y": 40,
-     "r": 5
+     "x": 80.0,
+     "y": 89.0,
+     "r": 5.0,
+     "flaechen": [
+      {
+       "x": 75,
+       "y": 86,
+       "w": 10,
+       "h": 6
+      }
+     ]
     },
     {
      "name": "Weinglas",
-     "x": 88,
-     "y": 40,
-     "r": 5
+     "x": 92.5,
+     "y": 90.0,
+     "r": 5.5,
+     "flaechen": [
+      {
+       "x": 87,
+       "y": 82,
+       "w": 11,
+       "h": 16
+      }
+     ]
     }
    ],
    "freiflaechen": [],
@@ -182,5 +270,5 @@
   "titel": "Bergkristall",
   "text": "Ganz klarer, durchsichtiger Quarz. Im Buch heißt er »Felskristall«. Sachinfo†."
  },
- "bildLoesung": "buecher/zeitmaschine/bilder/zm01_03b_filby-blinzelt.svg"
+ "bildLoesung": "buecher/zeitmaschine/bilder/zm01_03b_filby-blinzelt.webp"
 }

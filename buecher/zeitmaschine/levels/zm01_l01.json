@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Die vierte Dimension",
  "buch": "Die Zeitmaschine (H. G. Wells)",
- "bild": "buecher/zeitmaschine/bilder/zm01_01_die-vierte-dimension.svg",
+ "bild": "buecher/zeitmaschine/bilder/zm01_01_die-vierte-dimension.webp",
  "szene": "Es war Donnerstagabend in Richmond. Das Feuer brannte hell, und die Gäste saßen bequem nach dem Essen. Da erklärte der Zeitreisende ihnen eine geheimnisvolle Sache. Seine grauen Augen leuchteten. »Die Geometrie, die man Sie auf der Schule gelehrt hat, gründet sich auf einem Irrtum.« Ein Würfel, sagte er, habe nicht nur Länge, Breite und Tiefe. Er müsse auch eine Weile dauern. »Es gibt wirklich vier Dimensionen: wir nennen sie die drei Ebenen des Raumes und eine vierte, die Zeit.« Die Gäste glaubten kein Wort. Einer nach dem anderen widersprach.",
  "sternzeit": null,
  "schritte": [
@@ -102,5 +102,5 @@
   "titel": "Die vierte Dimension",
   "text": "Länge, Breite und Höhe sind die drei Richtungen des Raumes. Wells' Zeitreisender nennt die Zeit die vierte. Etwa zehn Jahre nach dem Buch entwickelte Albert Einstein die Relativitätstheorie, in der Raum und Zeit zusammengehören. Hin und her reisen kann man in der Zeit aber auch dort nicht. Sachinfo†."
  },
- "bildLoesung": "buecher/zeitmaschine/bilder/zm01_01b_die-wetterkurve.svg"
+ "bildLoesung": "buecher/zeitmaschine/bilder/zm01_01b_die-wetterkurve.webp"
 }
