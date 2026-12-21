@@ -43,5 +43,27 @@ window.AUTOREN = {
       '„Der Schatz im Silbersee“ erschien 1890/91 in Fortsetzungen in der Jugendzeitschrift „Der gute Kamerad“.',
       'Er gehört bis heute zu den meistgelesenen deutschen Schriftstellern.'
     ]
+  },
+  wells: {
+    name: 'H. G. Wells', leben: '1866 in Bromley (bei London) – 1946 in London',
+    punkte: [
+      'Sein Vater hatte einen kleinen Laden und spielte Kricket, seine Mutter wurde Haushälterin auf dem Landsitz Uppark. Dort durfte der Junge in der großen Bibliothek lesen.',
+      'Als Lehrling bei einem Tuchhändler war er unglücklich. Mit einem Stipendium studierte er dann Biologie bei Thomas Henry Huxley, einem berühmten Verteidiger Darwins.',
+      '„Die Zeitmaschine“ (1895) war sein erster Roman und machte ihn mit einem Schlag bekannt.',
+      'Danach folgten „Der Unsichtbare“ und „Der Krieg der Welten“. Als Orson Welles diesen 1938 als Hörspiel sendete, soll es Panik gegeben haben – wie groß sie wirklich war, ist umstritten.',
+      'Er schrieb sogar Spielregeln: „Little Wars“ (1913) ist eines der ersten Bücher über Kriegsspiele mit Zinnsoldaten.',
+      'In einem Roman von 1914 sprach er schon von „Atombomben“ – Jahrzehnte bevor es sie gab.'
+    ]
+  },
+  lovecraft: {
+    name: 'H. P. Lovecraft', leben: '1890 in Providence – 1937 in Providence (USA)',
+    punkte: [
+      'Sein Vater kam in eine Nervenheilanstalt, als Howard drei Jahre alt war. Er wuchs bei Mutter, Tanten und dem Großvater auf, in dessen großer Bibliothek er schon als Kind Schauergeschichten und Astronomiebücher las.',
+      'Er war oft krank und verließ die Schule ohne Abschluss.',
+      'Seine Geschichten erschienen fast nur in billigen Groschenmagazinen wie „Weird Tales“. Er starb mit 46 Jahren arm und fast unbekannt.',
+      'Er schrieb unzählige Briefe – Schätzungen gehen in die Zehntausende.',
+      'Berühmt wurde er erst nach seinem Tod: Zwei Freunde gründeten 1939 einen eigenen Verlag, um seine Geschichten als Bücher herauszubringen.',
+      'Von ihm stammt das Meeresungeheuer Cthulhu, das heute in Filmen, Spielen und Büchern auftaucht.'
+    ]
   }
 };
