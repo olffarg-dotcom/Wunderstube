@@ -12,7 +12,7 @@ const TIEFE = 0.66;         // Buchtiefe im Verhältnis zur Buchhöhe
 
 let renderer = null, szene = null, kamera = null, buehne = null, leinwand = null;
 let mass = { w: 1, h: 1 }, buecher = [], schleife = 0;
-const texturen = new Map(), farben = new Map();
+const texturen = new Map();
 const lader = new THREE.TextureLoader();
 
 function einrichten() {
@@ -45,21 +45,12 @@ function textur(url, gedreht) {
   if (gedreht) { t.center.set(0.5, 0.5); t.rotation = Math.PI / 2; }
   texturen.set(k, t); return t;
 }
-// Einbandfarbe: Mittel des Buchrückens (dunkler Rand der Deckel)
-function einband(url) {
-  if (farben.has(url)) return farben.get(url);
-  const m = new THREE.MeshLambertMaterial({ color: 0x4a3020 });
-  farben.set(url, m);
-  const img = new Image();
-  img.onload = () => {
-    const c = document.createElement('canvas'); c.width = 8; c.height = 24;
-    const x = c.getContext('2d'); x.drawImage(img, 0, 0, 8, 24);
-    const d = x.getImageData(0, 0, 8, 24).data; let r = 0, g = 0, b = 0, n = 0;
-    for (let i = 0; i < d.length; i += 4) if (d[i + 3] > 200) { r += d[i]; g += d[i + 1]; b += d[i + 2]; n++; }
-    if (n) m.color.setRGB(r / n / 255 * 0.85, g / n / 255 * 0.85, b / n / 255 * 0.85, THREE.SRGBColorSpace);
-    zeichnen();
-  };
-  img.src = url; return m;
+// Deckel je Autor (Gemini 21.12.2026, passend zum Rücken): bilder/regal/deckel_<autor>.webp
+const deckel = new Map();
+function deckelMat(url, liegend) {
+  const k = url + liegend;
+  if (!deckel.has(k)) deckel.set(k, new THREE.MeshLambertMaterial({ map: textur(url.replace('ruecken_', 'deckel_'), liegend) }));
+  return deckel.get(k);
 }
 let seitenTex = null;
 function seiten(quer) {
@@ -99,12 +90,12 @@ function lesen(bild) {
 function bauen(b) {
   const { w, h, liegend } = b, D = TIEFE * (liegend ? w : h);
   const geo = new THREE.BoxGeometry(w, h, D);
-  const deckel = einband(b.url);
+  const dk = deckelMat(b.url, liegend);
   const sei = seiten(false), seiQ = seiten(true);
   // Reihenfolge: +x, −x, +y, −y, +z (vorn = Rücken), −z (hinten = Schnitt)
   const mats = liegend
-    ? [seiQ, seiQ, deckel, deckel, rueckenMat(b.url, true), seiQ]
-    : [deckel, deckel, sei, sei, rueckenMat(b.url, false), sei];
+    ? [seiQ, seiQ, dk, dk, rueckenMat(b.url, true), seiQ]
+    : [dk, dk, sei, sei, rueckenMat(b.url, false), sei];
   // gerade gezogen: blass (eigene Materialkopien, die anderen Bücher bleiben unberührt)
   const m = new THREE.Mesh(geo, b.weg ? mats.map(x => Object.assign(x.clone(), { transparent: true, opacity: 0.3 })) : mats);
   // Drehpunkt unten mittig (zum Wackeln), Vorderseite auf z = 0
