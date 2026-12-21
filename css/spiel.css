@@ -590,6 +590,13 @@ body.hb-mini-an #spiel .schirm { bottom: calc(58px + env(safe-area-inset-bottom)
 @keyframes wackeln { 0%, 100% { transform: rotate(-1.2deg); } 50% { transform: rotate(1.2deg); } }
 :root[data-bewegung="wenig"] .bibliothek.ordnen .eintrag { animation: none; outline: 1px dashed rgba(255, 225, 150, .6); }
 .wird-gezogen { opacity: .3; }
+/* 3D-Regal: three.js zeichnet die Bücher, die Knöpfe darüber tragen nur noch Schild und Etikett */
+.regal3d-leinwand { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; filter: drop-shadow(1px 2px 2px rgba(0,0,0,.45)); }
+.regal3d .ruecken { visibility: hidden; }
+.regal3d .regal-buch { filter: none; }
+.regal3d .regal-buch.wird-gezogen, .regal3d .wird-gezogen .regal-buch { opacity: 1; }
+.regal3d .regal-buch.wird-gezogen > :not(.ruecken), .regal3d .wird-gezogen .regal-buch > :not(.ruecken) { opacity: .3; }
+.bibliothek.ordnen .regal3d .eintrag:not(.regal-truhe):not(.wird-gezogen) { animation: none; }
 .regal-geist { position: fixed; z-index: 99; pointer-events: none; opacity: .92; transform: scale(1.06); filter: drop-shadow(0 6px 10px rgba(0,0,0,.6)); }
 /* Buchseite */
 .buchseite .bs-bild { height: 30vh; min-height: 170px; border-radius: 8px; background: center 30% / cover; margin: 4px 0 10px; }

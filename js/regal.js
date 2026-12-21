@@ -11,8 +11,14 @@
 
   // Böden im Regalbild (Anteile der Bildhöhe): oben = Unterkante des Bretts darüber, boden = Standfläche
   // Standlinien am Bild gemessen (18.12.): oben sieht man nur die Vorderkante, unten mehr Bodenfläche → Bücher stehen jeweils mittig darauf
-  const BOEDEN = [[0.100, 0.238], [0.268, 0.408], [0.435, 0.579], [0.598, 0.746], [0.765, 0.918]];
-  const INNEN = [0.065, 0.935];          // linke/rechte Innenkante
+  // flach = Gemini-Regal (9:16) für Geräte ohne 3D; d3 = Florians Regal (ChatGPT, 2:3, 21.12.) mit 3D-Büchern davor
+  const BILDER = {
+    flach: { bild: 'bilder/regal/regal.webp', seiten: 9 / 16, innen: [0.065, 0.935],
+      boeden: [[0.100, 0.238], [0.268, 0.408], [0.435, 0.579], [0.598, 0.746], [0.765, 0.918]] },
+    d3: { bild: 'bilder/regal/regal3d.webp', seiten: 2 / 3, innen: [0.125, 0.875],
+      boeden: [[0.065, 0.211], [0.226, 0.371], [0.387, 0.542], [0.563, 0.709], [0.733, 0.879]] }
+  };
+  let B = BILDER.flach;
   const LUECKE = 6, STAPEL_MAX = 3, TRUHE = 'truhe';
   // Buchart je Autor (Gemini-Rücken bilder/regal/ruecken_<name>.webp, 18.12.2026): Bild und Höhe (Anteil des Fachs)
   const BUCHART = {
@@ -55,9 +61,9 @@
 
   // ---------- Maße (in px des aktuellen Regals) ----------
   let mass = { breite: 390, hoehe: 693 };
-  const fachHoehe = n => (BOEDEN[n][1] - BOEDEN[n][0]) * mass.hoehe;
-  const innenBreite = () => (INNEN[1] - INNEN[0]) * mass.breite;
-  const skala = () => mass.breite / 390;
+  const fachHoehe = n => (B.boeden[n][1] - B.boeden[n][0]) * mass.hoehe;
+  const innenBreite = () => (B.innen[1] - B.innen[0]) * mass.breite;
+  const skala = () => fachHoehe(2) / 100; // Buchmaße wachsen mit der Fachhöhe
   function dicke(id) { const w = Buecher.get(id); return Math.round((40 + Math.min(10, (w ? w.levels.length : 20) / 8)) * skala()); }
   const TRUHE_B = 120, TRUHE_SEITEN = 251 / 184; // Truhenbild auf die Truhe zugeschnitten (steht so auf dem Boden)
   function hoehe(id, n) { const w = Buecher.get(id); return Math.round(fachHoehe(n) * (w ? art(w).hoehe : 0.86)); }
@@ -111,6 +117,19 @@
   const fortschritt = id => K.fortschritt(id);
   const begonnen = id => (Buecher.get(id) || { levels: [] }).levels.some(l => (K.stand().sterne[l.id] || 0) > 0);
 
+  // ---------- 3D (js/regal3d.mjs, three.js) ----------
+  let R3 = null, r3Zustand = '';   // '' = noch nicht versucht, 'laedt', 'da', 'fehler'
+  const will3d = () => !(window.Einst && Einst.wert('regal3d') === false) && r3Zustand !== 'fehler' && !!window.WebGL2RenderingContext;
+  function laden3d() {
+    if (r3Zustand) return;
+    r3Zustand = 'laedt';
+    import('./regal3d.mjs').then(m => {
+      if (!m.moeglich()) throw new Error('kein WebGL2');
+      R3 = m; r3Zustand = 'da';
+    }).catch(() => { r3Zustand = 'fehler'; }).then(() => { if (document.querySelector('.schirm.bibliothek')) start(); });
+  }
+  function zeichnen3d() { const b = document.querySelector('.bibliothek .regal-bild.regal3d'); if (b && R3) R3.zeichnen(b); }
+
   // ---------- Darstellung ----------
   let ordnen = false;
   function start() {
@@ -125,21 +144,26 @@
           : $('button', { 'aria-label': 'Einstellungen', class: 'zahnrad', text: '⚙', onclick: () => Menue.einstellungen(start) })),
       ordnen ? $('p', { class: 'bib-hilfe', text: 'Ziehen zum Verschieben · Antippen zum Hinlegen oder Aufstellen · Liegende Bücher lassen sich stapeln' })
         : $('div', { class: 'bib-knoepfe' }, weiterlesenKnopf(st), weiterhoerenKnopf(st)));
-    const bild = $('div', { class: 'regal-bild', role: 'list', 'aria-label': 'Bücherregal' });
+    const d3 = will3d();
+    if (d3) laden3d();
+    B = d3 ? BILDER.d3 : BILDER.flach;
+    const bild = $('div', { class: 'regal-bild' + (d3 && R3 ? ' regal3d' : ''), role: 'list', 'aria-label': 'Bücherregal',
+      style: `background-image:url(${B.bild})` });
     schirm.append(kopf, bild, $('div', { class: 'bib-fuss' },
       $('button', { class: 'link', text: 'ⓘ Über das Spiel', onclick: () => Menue.ueber(start) }),
       $('button', { class: 'link', text: '✉ Rückmeldung', onclick: () => Menue.rueckmeldung('Bibliothek') })));
     Spiel.zeige(schirm);
     // Größe: so groß wie möglich, ohne zu scrollen (Bild 9:16)
     const verfuegbar = schirm.clientHeight - kopf.offsetHeight - schirm.querySelector('.bib-fuss').offsetHeight - 6;
-    const breite = Math.min(schirm.clientWidth, Math.round(verfuegbar * 9 / 16));
-    mass = { breite, hoehe: Math.round(breite * 16 / 9) };
+    const breite = Math.min(schirm.clientWidth, Math.round(verfuegbar * B.seiten));
+    mass = { breite, hoehe: Math.round(breite / B.seiten) };
     bild.style.width = breite + 'px'; bild.style.height = mass.hoehe + 'px';
     r.boeden.forEach((b, n) => bild.append(bodenEl(b, n)));
+    if (d3 && R3) { R3.zeichnen(bild); R3.wackeln(ordnen && !(document.documentElement.dataset.bewegung === 'wenig')); }
     if (!st.eingefuehrt && window.Menue) Menue.einfuehrung();
   }
   function bodenEl(boden, n) {
-    const el = $('div', { class: 'boden', 'data-boden': n, style: `left:${INNEN[0] * 100}%;width:${(INNEN[1] - INNEN[0]) * 100}%;top:${BOEDEN[n][0] * 100}%;height:${(BOEDEN[n][1] - BOEDEN[n][0]) * 100}%` });
+    const el = $('div', { class: 'boden', 'data-boden': n, style: `left:${B.innen[0] * 100}%;width:${(B.innen[1] - B.innen[0]) * 100}%;top:${B.boeden[n][0] * 100}%;height:${(B.boeden[n][1] - B.boeden[n][0]) * 100}%` });
     lage(boden, n).forEach((t, i) => { const x = eintragEl(t.e, n, i); x.style.left = (3 + t.x) + 'px'; el.append(x); });
     return el;
   }
@@ -190,7 +214,7 @@
         const r = el.getBoundingClientRect();
         geist = el.cloneNode(true); geist.classList.add('regal-geist'); griff = start.x - r.left;
         Object.assign(geist.style, { width: r.width + 'px', height: r.height + 'px' }); document.body.append(geist);
-        el.classList.add('wird-gezogen');
+        el.classList.add('wird-gezogen'); zeichnen3d();
       }
       if (geist) {
         geist.style.left = (ev.clientX - griff) + 'px'; geist.style.top = (ev.clientY - geist.offsetHeight / 2) + 'px';
@@ -202,7 +226,7 @@
       if (lang) { lang = false; return; }
       if (!start) return;
       const s = start; start = null;
-      if (geist) { geist.remove(); geist = null; el.classList.remove('wird-gezogen'); zielZeigen(null); if (!abbruch && ziel) ablegen(e, n, ziel); ziel = null; return; }
+      if (geist) { geist.remove(); geist = null; el.classList.remove('wird-gezogen'); zielZeigen(null); if (!abbruch && ziel) ablegen(e, n, ziel); else zeichnen3d(); ziel = null; return; }
       if (abbruch) return;
       if (ordnen) drehen(e, n, s.ziel); else oeffnen(ev);
     };
