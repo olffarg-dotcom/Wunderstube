@@ -18,7 +18,15 @@
     let a = seed >>> 0;
     return function () { a |= 0; a = a + 0x6D2B79F5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; };
   }
-  const daten = id => { const st = K.stand(); st.zv = st.zv || {}; return (st.zv[id] = st.zv[id] || { level: 1, rekord: 0, sterne: {} }); };
+  // Spielstand-Fassung je Spiel: Wird ein Spiel grundlegend neu (Schatzkammer 21.12.2026: Kacheln → Mahjong),
+  // beginnt sein Levelpfad einmalig neu. Verdiente Perlen bleiben.
+  const STAND_FASSUNG = { schatzkammer: 2 };
+  const daten = id => {
+    const st = K.stand(); st.zv = st.zv || {};
+    const f = STAND_FASSUNG[id] || 1, d = st.zv[id];
+    if (!d || (d.v || 1) < f) { st.zv[id] = { level: 1, rekord: 0, sterne: {}, v: f }; if (d) K.speichern(); }
+    return st.zv[id];
+  };
   const anzahl = sp => (LEVEL()[sp.id] || []).length;
   const sterneSumme = d => Object.values(d.sterne || {}).reduce((a, b) => a + b, 0);
   const heute = () => new Date().toLocaleDateString('sv');

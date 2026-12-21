@@ -101,101 +101,101 @@ Nr | Thema | Größe | Wörter | Richtungen
 100 | Sterne und Himmel | 11 | 14 | a
 101 | Am Fluss | 11 | 12 | a
 102 | Wüste und Oase | 11 | 12 | a
-103 | Auf dem Schloss | 11 | 12 | a
-104 | Vögel | 11 | 12 | a
+103 | Auf dem Schloss | 11 | 13 | a
+104 | Vögel | 11 | 13 | a
 105 | Auf Reisen | 11 | 13 | a
 106 | Die Nacht | 11 | 13 | a
-107 | Abenteuer | 11 | 13 | a
-108 | Fabeltiere | 11 | 13 | a
-109 | Edelsteine | 11 | 13 | a
-110 | Auf der Burg | 11 | 13 | a
-111 | Das Fest | 11 | 12 | a
-112 | Drachen und Ritter | 11 | 12 | a
+107 | Abenteuer | 11 | 14 | a
+108 | Fabeltiere | 11 | 14 | a
+109 | Edelsteine | 11 | 14 | a
+110 | Auf der Burg | 11 | 14 | a
+111 | Das Fest | 11 | 13 | a
+112 | Drachen und Ritter | 11 | 13 | a
 113 | In der Werkstatt | 11 | 13 | a
 114 | Im Garten | 11 | 13 | a
-115 | Eis und Schnee | 11 | 13 | a
-116 | Auf hoher See | 11 | 13 | a
+115 | Eis und Schnee | 11 | 14 | a
+116 | Auf hoher See | 11 | 14 | a
 117 | Wind und Wetter | 11 | 14 | a
 118 | Im Gebirge | 11 | 14 | a
 119 | Die Insel | 11 | 14 | a
 120 | Im Märchenwald | 11 | 14 | a
 121 | Im Stall | 11 | 13 | a
 122 | Musik am Hof | 11 | 13 | a
-123 | Bücher und Schrift | 11 | 13 | a
-124 | Handwerk | 11 | 13 | a
+123 | Bücher und Schrift | 11 | 14 | a
+124 | Handwerk | 11 | 14 | a
 125 | Zauberei | 11 | 14 | a
 126 | Hexenküche | 11 | 14 | a
-127 | Jahreszeiten | 11 | 14 | a
-128 | Auf dem Markt | 11 | 14 | a
-129 | Schatzsuche | 11 | 14 | a
-130 | Sterne und Himmel | 11 | 14 | a
-131 | Am Fluss | 11 | 13 | a
-132 | Wüste und Oase | 11 | 13 | a
-133 | Auf dem Schloss | 11 | 13 | a
-134 | Vögel | 11 | 13 | a
-135 | Auf Reisen | 11 | 14 | a
+127 | Jahreszeiten | 11 | 15 | a
+128 | Auf dem Markt | 11 | 15 | a
+129 | Schatzsuche | 11 | 15 | a
+130 | Sterne und Himmel | 11 | 15 | a
+131 | Am Fluss | 11 | 14 | a
+132 | Wüste und Oase | 11 | 14 | a
+133 | Auf dem Schloss | 11 | 14 | a
+134 | Vögel | 11 | 14 | a
+135 | Auf Reisen | 11 | 15 | a
 136 | Die Nacht | 11 | 14 | a
-137 | Abenteuer | 11 | 14 | a
-138 | Fabeltiere | 11 | 14 | a
-139 | Edelsteine | 11 | 14 | a
-140 | Auf der Burg | 11 | 14 | a
-141 | Das Fest | 11 | 13 | a
-142 | Drachen und Ritter | 11 | 13 | a
-143 | In der Werkstatt | 11 | 13 | a
-144 | Im Garten | 11 | 13 | a
-145 | Eis und Schnee | 11 | 14 | a
-146 | Auf hoher See | 11 | 14 | a
-147 | Wind und Wetter | 11 | 14 | a
-148 | Im Gebirge | 11 | 14 | a
-149 | Die Insel | 11 | 14 | a
-150 | Im Märchenwald | 11 | 14 | a
+137 | Abenteuer | 11 | 15 | a
+138 | Fabeltiere | 11 | 15 | a
+139 | Edelsteine | 11 | 15 | a
+140 | Auf der Burg | 11 | 15 | a
+141 | Das Fest | 11 | 14 | a
+142 | Drachen und Ritter | 11 | 14 | a
+143 | In der Werkstatt | 11 | 14 | a
+144 | Im Garten | 11 | 14 | a
+145 | Eis und Schnee | 11 | 15 | a
+146 | Auf hoher See | 11 | 15 | a
+147 | Wind und Wetter | 11 | 15 | a
+148 | Im Gebirge | 11 | 15 | a
+149 | Die Insel | 11 | 15 | a
+150 | Im Märchenwald | 11 | 15 | a
 151 | Im Stall | 11 | 14 | a
 152 | Musik am Hof | 11 | 14 | a
-153 | Bücher und Schrift | 11 | 14 | a
-154 | Handwerk | 11 | 14 | a
-155 | Zauberei | 11 | 14 | a
-156 | Hexenküche | 11 | 14 | a
-157 | Jahreszeiten | 11 | 14 | a
-158 | Auf dem Markt | 11 | 14 | a
-159 | Schatzsuche | 11 | 14 | a
-160 | Sterne und Himmel | 11 | 14 | a
-161 | Am Fluss | 11 | 14 | a
-162 | Wüste und Oase | 11 | 14 | a
-163 | Auf dem Schloss | 11 | 14 | a
-164 | Vögel | 11 | 14 | a
-165 | Auf Reisen | 11 | 14 | a
+153 | Bücher und Schrift | 11 | 15 | a
+154 | Handwerk | 11 | 15 | a
+155 | Zauberei | 11 | 15 | a
+156 | Hexenküche | 11 | 15 | a
+157 | Jahreszeiten | 11 | 16 | a
+158 | Auf dem Markt | 11 | 16 | a
+159 | Schatzsuche | 11 | 16 | a
+160 | Sterne und Himmel | 11 | 15 | a
+161 | Am Fluss | 11 | 15 | a
+162 | Wüste und Oase | 11 | 15 | a
+163 | Auf dem Schloss | 11 | 15 | a
+164 | Vögel | 11 | 15 | a
+165 | Auf Reisen | 11 | 16 | a
 166 | Die Nacht | 11 | 14 | a
-167 | Abenteuer | 11 | 14 | a
-168 | Fabeltiere | 11 | 14 | a
-169 | Edelsteine | 11 | 14 | a
-170 | Auf der Burg | 11 | 14 | a
-171 | Das Fest | 11 | 14 | a
-172 | Drachen und Ritter | 11 | 14 | a
-173 | In der Werkstatt | 11 | 14 | a
-174 | Im Garten | 11 | 14 | a
-175 | Eis und Schnee | 11 | 14 | a
-176 | Auf hoher See | 11 | 14 | a
-177 | Wind und Wetter | 11 | 14 | a
-178 | Im Gebirge | 11 | 14 | a
-179 | Die Insel | 11 | 14 | a
-180 | Im Märchenwald | 11 | 14 | a
-181 | Im Stall | 11 | 14 | a
-182 | Musik am Hof | 11 | 14 | a
-183 | Bücher und Schrift | 11 | 14 | a
-184 | Handwerk | 11 | 14 | a
-185 | Zauberei | 11 | 14 | a
-186 | Hexenküche | 11 | 14 | a
-187 | Jahreszeiten | 11 | 14 | a
-188 | Auf dem Markt | 11 | 14 | a
-189 | Schatzsuche | 11 | 14 | a
-190 | Sterne und Himmel | 11 | 14 | a
-191 | Am Fluss | 11 | 14 | a
-192 | Wüste und Oase | 11 | 14 | a
-193 | Auf dem Schloss | 11 | 14 | a
-194 | Vögel | 11 | 14 | a
-195 | Auf Reisen | 11 | 14 | a
+167 | Abenteuer | 11 | 16 | a
+168 | Fabeltiere | 11 | 16 | a
+169 | Edelsteine | 11 | 16 | a
+170 | Auf der Burg | 11 | 15 | a
+171 | Das Fest | 11 | 15 | a
+172 | Drachen und Ritter | 11 | 15 | a
+173 | In der Werkstatt | 11 | 15 | a
+174 | Im Garten | 11 | 15 | a
+175 | Eis und Schnee | 11 | 15 | a
+176 | Auf hoher See | 11 | 16 | a
+177 | Wind und Wetter | 11 | 15 | a
+178 | Im Gebirge | 11 | 16 | a
+179 | Die Insel | 11 | 16 | a
+180 | Im Märchenwald | 11 | 16 | a
+181 | Im Stall | 11 | 15 | a
+182 | Musik am Hof | 11 | 15 | a
+183 | Bücher und Schrift | 11 | 15 | a
+184 | Handwerk | 11 | 15 | a
+185 | Zauberei | 11 | 16 | a
+186 | Hexenküche | 11 | 16 | a
+187 | Jahreszeiten | 11 | 16 | a
+188 | Auf dem Markt | 11 | 16 | a
+189 | Schatzsuche | 11 | 16 | a
+190 | Sterne und Himmel | 11 | 15 | a
+191 | Am Fluss | 11 | 16 | a
+192 | Wüste und Oase | 11 | 16 | a
+193 | Auf dem Schloss | 11 | 16 | a
+194 | Vögel | 11 | 16 | a
+195 | Auf Reisen | 11 | 16 | a
 196 | Die Nacht | 11 | 14 | a
-197 | Abenteuer | 11 | 14 | a
-198 | Fabeltiere | 11 | 14 | a
-199 | Edelsteine | 11 | 14 | a
-200 | Auf der Burg | 11 | 14 | a
+197 | Abenteuer | 11 | 16 | a
+198 | Fabeltiere | 11 | 16 | a
+199 | Edelsteine | 11 | 16 | a
+200 | Auf der Burg | 11 | 15 | a
