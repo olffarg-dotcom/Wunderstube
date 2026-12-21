@@ -1,0 +1,195 @@
+{
+ "id": "zm07_l04",
+ "kapitel": 7,
+ "kapitelTitel": "Bis ans Ende der Welt",
+ "level": 4,
+ "titel": "Das große Dunkel",
+ "buch": "Die Zeitmaschine (H. G. Wells)",
+ "bild": "buecher/zeitmaschine/bilder/zm07_04_das-grosse-dunkel.webp",
+ "szene": "Mehr als dreißig Millionen Jahre nach unserer Zeit hielt der Zeitreisende noch einmal an. Die riesige rote Sonne verdeckte fast ein Zehntel des Himmels. Die Krebse waren verschwunden. Es war bitterkalt. Weiße Flocken wirbelten herab, am Ufer lag Eis. Nichts bewegte sich, weder am Himmel noch auf der Erde. Nur grüner Schleim auf den Felsen zeigte, dass noch Leben da war. Plötzlich bekam der Rand der Sonne eine Delle. Sie wurde größer.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Am letzten Strand: Finde die sechs Dinge.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "die riesige rote Sonne mit der Delle",
+     "x": 49.5,
+     "y": 12.0,
+     "r": 16.0,
+     "flaechen": [
+      {
+       "x": 25,
+       "y": 3,
+       "w": 49,
+       "h": 18
+      }
+     ]
+    },
+    {
+     "id": "z2",
+     "name": "Schnee auf den fernen Hügeln",
+     "x": 66.5,
+     "y": 22.0,
+     "r": 8.9,
+     "flaechen": [
+      {
+       "x": 55,
+       "y": 17,
+       "w": 23,
+       "h": 10
+      }
+     ]
+    },
+    {
+     "id": "z3",
+     "name": "ein Eissaum am Ufer",
+     "x": 78.0,
+     "y": 37.5,
+     "r": 4.4,
+     "flaechen": [
+      {
+       "x": 56,
+       "y": 35,
+       "w": 44,
+       "h": 5
+      }
+     ]
+    },
+    {
+     "id": "z4",
+     "name": "treibende Eisblöcke",
+     "x": 13.0,
+     "y": 44.0,
+     "r": 7.1,
+     "flaechen": [
+      {
+       "x": 0,
+       "y": 40,
+       "w": 26,
+       "h": 8
+      },
+      {
+       "x": 22,
+       "y": 38,
+       "w": 12,
+       "h": 3
+      }
+     ]
+    },
+    {
+     "id": "z5",
+     "name": "eine seichte Sandbank",
+     "x": 42.5,
+     "y": 35.0,
+     "r": 3.6,
+     "flaechen": [
+      {
+       "x": 25,
+       "y": 33,
+       "w": 35,
+       "h": 4
+      },
+      {
+       "x": 46,
+       "y": 30,
+       "w": 14,
+       "h": 3
+      },
+      {
+       "x": 25,
+       "y": 30,
+       "w": 14,
+       "h": 3
+      }
+     ]
+    },
+    {
+     "id": "z6",
+     "name": "ein schwarzes rundes Ding auf der Sandbank",
+     "x": 42.0,
+     "y": 31.5,
+     "r": 3,
+     "flaechen": [
+      {
+       "x": 39,
+       "y": 29.5,
+       "w": 6,
+       "h": 4.0
+      }
+     ]
+    }
+   ],
+   "stoerer": [
+    {
+     "name": "ein Boot",
+     "x": 79.0,
+     "y": 43.5,
+     "r": 6.2,
+     "flaechen": [
+      {
+       "x": 64,
+       "y": 40,
+       "w": 30,
+       "h": 7
+      }
+     ]
+    },
+    {
+     "name": "ein Baum",
+     "x": 87.0,
+     "y": 25.2,
+     "r": 9.0,
+     "flaechen": [
+      {
+       "x": 78,
+       "y": 16,
+       "w": 18,
+       "h": 18.5
+      }
+     ]
+    }
+   ],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Hier ist nichts zu finden.",
+   "tipps": [
+    "† Such am Himmel, auf den Hügeln, am Ufer und draußen auf dem Wasser."
+   ],
+   "notiz": "»Entweder der Mond oder der Planet Merkur zog vor der Sonnenscheibe vorüber. Natürlich hielt ich es zunächst für den Mond, aber jetzt drängt mich vieles zu dem Glauben, dass ich tatsächlich den Durchgang eines inneren Planeten sah, der der Erde sehr nahe vorüberging.« »Alle Töne des Menschen, das Blöken von Schafen, die Rufe der Vögel, das Summen der Insekten, die Regsamkeit, die den Hintergrund des Lebens bildet – all das war vorbei.« Das Ding auf der Sandbank war etwa so groß wie ein Fußball, vielleicht auch größer, und Fühler hingen von ihm nieder."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Entscheide wie der Zeitreisende.",
+   "frage": "Was schob sich vor die Sonne?",
+   "optionen": [
+    {
+     "text": "Er glaubte, es sei ein innerer Planet, der nahe an der Erde vorbeizog",
+     "richtig": true
+    },
+    {
+     "text": "Eine Wolke"
+    },
+    {
+     "text": "Ein Vogel"
+    }
+   ],
+   "tipps": [
+    "† Es war etwas viel Größeres als eine Wolke."
+   ]
+  }
+ ],
+ "aufloesung": "Es wurde dunkel. Ein kalter Wind kam auf. Alle Geräusche des Lebens waren vorbei: kein Blöken von Schafen, keine Vogelrufe, kein Summen von Insekten. Dann war alles schwarz, bis auf die blassen Sterne. Den Zeitreisenden packte das Grauen. Als der Rand der Sonne wieder wie ein glühender Bogen erschien, stieg er zitternd ab. Da sah er das Ding auf der Sandbank wieder. Es war rund, groß wie ein Fußball, Fühler hingen daran, und es hüpfte ruckweise umher. Ihm wurde schwach. Aus Angst, hier hilflos liegen zu bleiben, kletterte er in den Sattel.",
+ "belohnung": {
+  "ep": 230,
+  "perlen": 23,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Merkurdurchgang",
+  "text": "Manchmal zieht der Planet Merkur vor der Sonne vorbei. Von der Erde aus sieht man ihn dann als winzigen schwarzen Punkt. Der letzte war 2019, der nächste ist 2032. Sachinfo†."
+ },
+ "bildLoesung": "buecher/zeitmaschine/bilder/zm07_04b_nur-noch-sterne.webp"
+}

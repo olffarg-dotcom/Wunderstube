@@ -1,0 +1,106 @@
+{
+ "id": "zm01_l01",
+ "kapitel": 1,
+ "kapitelTitel": "Der Abend beim Zeitreisenden",
+ "level": 1,
+ "titel": "Die vierte Dimension",
+ "buch": "Die Zeitmaschine (H. G. Wells)",
+ "bild": "buecher/zeitmaschine/bilder/zm01_01_die-vierte-dimension.webp",
+ "szene": "Es war Donnerstagabend in Richmond. Das Feuer brannte hell, und die Gäste saßen bequem nach dem Essen. Da erklärte der Zeitreisende ihnen eine geheimnisvolle Sache. Seine grauen Augen leuchteten. »Die Geometrie, die man Sie auf der Schule gelehrt hat, gründet sich auf einem Irrtum.« Ein Würfel, sagte er, habe nicht nur Länge, Breite und Tiefe. Er müsse auch eine Weile dauern. »Es gibt wirklich vier Dimensionen: wir nennen sie die drei Ebenen des Raumes und eine vierte, die Zeit.« Die Gäste glaubten kein Wort. Einer nach dem anderen widersprach.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "ueberzeugen",
+   "aufgabe": "Antworte den Gästen wie der Zeitreisende.",
+   "gegenueber": "Die Gäste",
+   "anzeige": "Zweifel der Gäste†",
+   "stufen": [
+    "zweifelnd†",
+    "nachdenklich†",
+    "neugierig†"
+   ],
+   "reaktion": "† Er hört zu.",
+   "runden": [
+    {
+     "einwand": "Filby: »Natürlich kann ein fester Körper existieren.«",
+     "karten": [
+      {
+       "text": "»Kann ein Würfel existieren, der überhaupt keine Zeit dauert?«",
+       "richtig": true
+      },
+      {
+       "text": "† Das verstehen Sie ohnehin nicht."
+      },
+      {
+       "text": "† Da haben Sie recht, Filby."
+      }
+     ],
+     "antwort": "† Filby wird nachdenklich."
+    },
+    {
+     "einwand": "Der Arzt: »Warum können wir uns nicht in der Zeit umherbewegen wie im Raum?«",
+     "karten": [
+      {
+       "text": "»Sind Sie so sicher, dass wir uns im Raum frei bewegen können? Auf und ab beschränkt uns die Schwerkraft.«",
+       "richtig": true
+      },
+      {
+       "text": "† Das weiß niemand."
+      },
+      {
+       "text": "† Fragen Sie lieber den Psychologen."
+      }
+     ],
+     "antwort": "† Der Arzt hat noch einen Einwand."
+    },
+    {
+     "einwand": "Der Arzt: »Es gibt Ballons.«",
+     "karten": [
+      {
+       "text": "»Aber vor den Ballons hatte der Mensch keine Freiheit, sich nach oben zu bewegen.«",
+       "richtig": true
+      },
+      {
+       "text": "† Ballons sind Unsinn."
+      },
+      {
+       "text": "† Gut, dann fliegen wir eben alle Ballon."
+      }
+     ],
+     "antwort": "† Nun meldet sich der Psychologe."
+    },
+    {
+     "einwand": "Der Psychologe: »Sie können sich nicht in der Zeit hin und her bewegen.«",
+     "karten": [
+      {
+       "text": "»Wenn ich mich eines Ereignisses sehr lebhaft erinnere, springe ich für einen Moment dahin zurück.«",
+       "richtig": true
+      },
+      {
+       "text": "† Doch, ich kann es, und damit basta."
+      },
+      {
+       "text": "† Sie haben recht, es geht nicht."
+      }
+     ],
+     "antwort": "† Die Gäste horchen auf."
+    }
+   ],
+   "tipps": [
+    "† Antworte mit einer Frage oder einem Beispiel – nie grob und nie ausweichend."
+   ],
+   "notiz": "Der Zeitreisende: »Offenbar muss jeder wirkliche Körper in vier Dimensionen Ausdehnung haben: er muss Länge, Breite, Tiefe und – Dauer haben.« Er zeigte das Bild eines Mannes mit acht, fünfzehn, siebzehn und dreiundzwanzig Jahren und eine Wetterkurve: Das Barometer zieht seine Linie nicht im Raum, sondern die Zeit entlang. Der Psychologe meinte, ein Historiker könnte zurückreisen und den Bericht über die Schlacht bei Hastings prüfen. Der Arzt antwortete: »Unsere Vorfahren waren nicht sehr duldsam gegen Anachronismen.«"
+  }
+ ],
+ "aufloesung": "»Gegen welche Vernunft?«, fragte der Zeitreisende. »Sie können beweisen, dass Weiß Schwarz ist«, sagte Filby, »aber Sie werden mich nie überzeugen.« Der sehr junge Mann träumte schon laut: Man könnte Griechisch von Homer selbst lernen! Man könnte sein Geld auf Zinsen anlegen und in die Zukunft vorauseilen! »Schon vor langer Zeit«, sagte der Zeitreisende, »ahnte ich etwas von einer Maschine, die in jeder Richtung des Raumes und der Zeit fährt, wie es ihr Führer will. Und ich habe einen Beweis.« Lächelnd ging er hinaus. Man hörte seine Schritte den langen Gang hinunter zum Laboratorium.",
+ "belohnung": {
+  "ep": 100,
+  "perlen": 10,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Die vierte Dimension",
+  "text": "Länge, Breite und Höhe sind die drei Richtungen des Raumes. Wells' Zeitreisender nennt die Zeit die vierte. Etwa zehn Jahre nach dem Buch entwickelte Albert Einstein die Relativitätstheorie, in der Raum und Zeit zusammengehören. Hin und her reisen kann man in der Zeit aber auch dort nicht. Sachinfo†."
+ },
+ "bildLoesung": "buecher/zeitmaschine/bilder/zm01_01b_die-wetterkurve.webp"
+}

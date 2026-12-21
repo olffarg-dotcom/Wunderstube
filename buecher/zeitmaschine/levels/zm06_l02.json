@@ -1,0 +1,138 @@
+{
+ "id": "zm06_l02",
+ "kapitel": 6,
+ "kapitelTitel": "Der grüne Porzellanpalast",
+ "level": 2,
+ "titel": "Die Galerie ins Dunkel",
+ "buch": "Die Zeitmaschine (H. G. Wells)",
+ "bild": "buecher/zeitmaschine/bilder/zm06_02_die-galerie-ins-dunkel.webp",
+ "szene": "In einer riesigen Galerie standen große, alte Maschinen. Der Zeitreisende liebte Maschinen. Vielleicht konnte er ihre Rätsel lösen und so Schutz vor den Morlocken finden. Langsam ging er die Galerie hinunter. Er merkte nicht, dass es immer dunkler wurde. Erst Weenas Angst machte ihn aufmerksam. Plötzlich drückte sie sich eng an seine Seite.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Die Galerie ins Dunkel: Was ist ein Warnzeichen?",
+   "tafeln": [
+    {
+     "id": "warn",
+     "name": "Warnzeichen"
+    },
+    {
+     "id": "ruhig",
+     "name": "Kein Grund zur Sorge"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Der Boden senkt sich in die Tiefe",
+     "passt": [
+      {
+       "tafel": "warn",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Oben dringt nur noch eine schmale Linie Tageslicht herein",
+     "passt": [
+      {
+       "tafel": "warn",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Der Staub ist weniger dick und uneben",
+     "passt": [
+      {
+       "tafel": "warn",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Kleine, schmale Fußspuren im Staub",
+     "passt": [
+      {
+       "tafel": "warn",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Ein sonderbares Klappern in der Ferne",
+     "passt": [
+      {
+       "tafel": "warn",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Geräusche wie unten im Brunnen",
+     "passt": [
+      {
+       "tafel": "warn",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Weiße Kugeln hängen von der Decke, früher Lampen",
+     "passt": [
+      {
+       "tafel": "ruhig",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Die Maschinen sind alt und abgenagt",
+     "passt": [
+      {
+       "tafel": "ruhig",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 8,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Alles, was auf Dunkel und auf Morlocken deutet, ist ein Warnzeichen."
+   ],
+   "notiz": "»Wenn man den Raum der Länge nach hinunterging, stieg der Boden gegen diese Fenster, bis man schließlich wie in einem Keller war, wo nur noch oben eine schmale Linie des Tageslichts eindrang.« Weiter zum Dunkel hin war der Staub von einer Anzahl kleiner, schmaler Fußspuren unterbrochen. »Und dann hörte ich unten in der fernen Dunkelheit der Galerie ein sonderbares Klappern und dieselben merkwürdigen Geräusche, die ich unten im Brunnen gehört hatte.« Der Hebel war »denen in einer Signalstube nicht unähnlich«."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Entscheide wie der Zeitreisende.",
+   "frage": "Was machte sich der Zeitreisende aus einer der Maschinen?",
+   "optionen": [
+    {
+     "text": "Er brach einen langen Hebel heraus, als Eisenstange",
+     "richtig": true
+    },
+    {
+     "text": "Er baute einen Wagen"
+    },
+    {
+     "text": "Er nahm ein Zahnrad mit"
+    }
+   ],
+   "tipps": [
+    "† Er brauchte eine Waffe."
+   ]
+  }
+ ],
+ "aufloesung": "Es war schon später Nachmittag. Er hatte noch immer keine Zuflucht und kein Feuer. Da hatte er einen Einfall. An einer Maschine ragte ein Hebel hervor, wie in einem Stellwerk der Eisenbahn. Er stemmte sich mit seinem ganzen Gewicht dagegen. Nach einer Minute brach der Hebel ab. Weena hatte unterdessen zu wimmern begonnen. Mit der Eisenstange in der einen Hand und Weena an der anderen verließ er die dunkle Galerie.",
+ "belohnung": {
+  "ep": 170,
+  "perlen": 17,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Signalstube",
+  "text": "So hieß ein Stellwerk der Eisenbahn. Dort stellte man mit langen Hebeln Weichen und Signale. Sachinfo†."
+ },
+ "bildLoesung": "buecher/zeitmaschine/bilder/zm06_02b_der-hebel.webp"
+}

@@ -1,0 +1,195 @@
+{
+ "id": "zm05_l03",
+ "kapitel": 5,
+ "kapitelTitel": "Die Morlocken",
+ "level": 3,
+ "titel": "Die Halle der Maschinen",
+ "buch": "Die Zeitmaschine (H. G. Wells)",
+ "bild": "buecher/zeitmaschine/bilder/zm05_03_die-halle-der-maschinen.webp",
+ "szene": "Eine weiche Hand berührte das Gesicht des Zeitreisenden. Er fuhr hoch und zündete ein Streichholz an. Drei gebückte, weiße Wesen flohen vor dem Licht. Ihre Augen waren riesig, wie bei Tiefseefischen. Im Dunkeln sahen sie ihn gut. Nur das Licht fürchteten sie. Er tastete sich den Tunnel entlang, dem Lärm der Maschinen nach. Dann wichen die Wände zurück. Er strich ein zweites Streichholz an. Er stand in einer riesigen, gewölbten Höhle.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Im Schein eines Streichholzes: Finde die sechs Dinge, bevor es abbrennt.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "riesige Maschinen",
+     "x": 25.0,
+     "y": 47.0,
+     "r": 25.0,
+     "flaechen": [
+      {
+       "x": 0,
+       "y": 22,
+       "w": 50,
+       "h": 50
+      },
+      {
+       "x": 0,
+       "y": 72,
+       "w": 26,
+       "h": 13
+      },
+      {
+       "x": 37,
+       "y": 72,
+       "w": 13,
+       "h": 6
+      }
+     ]
+    },
+    {
+     "id": "z2",
+     "name": "ihre schwarzen Schatten",
+     "x": 22.5,
+     "y": 15.0,
+     "r": 12.4,
+     "flaechen": [
+      {
+       "x": 0,
+       "y": 8,
+       "w": 45,
+       "h": 14
+      }
+     ]
+    },
+    {
+     "id": "z3",
+     "name": "ein kleiner Tisch aus weißem Metall",
+     "x": 84.5,
+     "y": 88.0,
+     "r": 12.5,
+     "flaechen": [
+      {
+       "x": 72,
+       "y": 79,
+       "w": 25,
+       "h": 18
+      }
+     ]
+    },
+    {
+     "id": "z4",
+     "name": "leuchtende Augen in einem Tunnel",
+     "x": 88.0,
+     "y": 55.0,
+     "r": 7.0,
+     "flaechen": [
+      {
+       "x": 81,
+       "y": 51,
+       "w": 14,
+       "h": 8
+      }
+     ]
+    },
+    {
+     "id": "z5",
+     "name": "ein fliehender Morlock",
+     "x": 85.0,
+     "y": 66.8,
+     "r": 8.0,
+     "flaechen": [
+      {
+       "x": 77,
+       "y": 59.5,
+       "w": 16,
+       "h": 14.5
+      }
+     ]
+    },
+    {
+     "id": "z6",
+     "name": "die Öffnung des Gangs",
+     "x": 82.0,
+     "y": 48.5,
+     "r": 4.4,
+     "flaechen": [
+      {
+       "x": 68,
+       "y": 46,
+       "w": 28,
+       "h": 5
+      },
+      {
+       "x": 68,
+       "y": 51,
+       "w": 10,
+       "h": 24
+      }
+     ]
+    }
+   ],
+   "stoerer": [
+    {
+     "name": "eine Lampe",
+     "x": 31.5,
+     "y": 77.5,
+     "r": 5.5,
+     "flaechen": [
+      {
+       "x": 26,
+       "y": 72,
+       "w": 11,
+       "h": 11
+      }
+     ]
+    },
+    {
+     "name": "ein Fenster",
+     "x": 74.5,
+     "y": 26.0,
+     "r": 11.5,
+     "flaechen": [
+      {
+       "x": 63,
+       "y": 16,
+       "w": 23,
+       "h": 20
+      }
+     ]
+    }
+   ],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Hier ist nichts zu finden.",
+   "tipps": [
+    "† Sieh auch an den Rand des Lichts, dort, wo es dunkel wird."
+   ],
+   "notiz": "»Große Formen – wie riesige Maschinen – erhoben sich aus dem Dunkel und warfen groteske schwarze Schatten, in die gespenstische Morlocken vor dem Lichtschein flohen.« Eine Strecke in der Halle hinunter stand ein kleiner Tisch aus weißem Metall, scheinbar mit einem Mahl bedeckt. »Ich war ohne Waffen, ohne Medizin, ohne irgend etwas zu rauchen – zuzeiten entbehrte ich den Tabak furchtbar – selbst ohne genug Streichhölzer gekommen. Wenn ich nur an einen Kodak gedacht hätte!« Ihre Sprache war anders als die der Oberweltmenschen."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Entscheide wie der Zeitreisende.",
+   "frage": "Was hatte der Zeitreisende alles nicht mitgenommen?",
+   "optionen": [
+    {
+     "text": "Keine Waffen, keine Medizin, keinen Tabak, keinen Fotoapparat und nicht genug Streichhölzer",
+     "richtig": true
+    },
+    {
+     "text": "Keine Uhr"
+    },
+    {
+     "text": "Keine Schuhe"
+    }
+   ],
+   "tipps": [
+    "† Er war ganz unvorbereitet in die Zukunft gereist."
+   ]
+  }
+ ],
+ "aufloesung": "Es war heiß und drückend in der Höhle. Auf dem Tisch lag Fleisch. Die Morlocken aßen also Fleisch. Aber welches Tier konnte bis in diese Zeit überlebt haben? Dann brannte das Streichholz herunter und versengte ihm die Finger. Wie schlecht war er ausgerüstet! Er hatte geglaubt, die Menschen der Zukunft seien uns in allem voraus. Fast die halbe Schachtel hatte er verschwendet, um die Eloi mit Feuer zu erstaunen. Jetzt hatte er noch vier Streichhölzer.",
+ "belohnung": {
+  "ep": 160,
+  "perlen": 16,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Kodak",
+  "text": "Eine kleine Kamera für jedermann, ab 1888 verkauft. Man drückte nur einen Knopf, entwickelt wurde der Film von der Firma. Darum wünscht sich der Zeitreisende so einen Apparat. Sachinfo†."
+ },
+ "bildLoesung": "buecher/zeitmaschine/bilder/zm05_03b_vier-streichhoelzer.webp"
+}

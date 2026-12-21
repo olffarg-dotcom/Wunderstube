@@ -1,0 +1,179 @@
+{
+ "id": "zm04_l04",
+ "kapitel": 4,
+ "kapitelTitel": "Weena und die Brunnen",
+ "level": 4,
+ "titel": "Eloi und Morlocken",
+ "buch": "Die Zeitmaschine (H. G. Wells)",
+ "bild": "buecher/zeitmaschine/bilder/zm04_04_eloi-und-morlocken.webp",
+ "szene": "Plötzlich fügte sich alles zusammen. Die Brunnen, die flimmernden Türme, die Geister im Zwielicht. Die Bronzetüren und die verschwundene Zeitmaschine. Und die Frage, wer all die Gewänder und Sandalen machte. Die zweite Art Mensch lebte unter der Erde. Aber woran erkannte er das? Und wie war es so weit gekommen?",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Das Rätsel – der Schlüssel: Lege zu jedem Rätsel seine Lösung.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "Die Brunnen ohne Wasser"
+    },
+    {
+     "id": "g2",
+     "label": "Die flimmernden Türme"
+    },
+    {
+     "id": "g3",
+     "label": "Die weißen Gestalten im Zwielicht"
+    },
+    {
+     "id": "g4",
+     "label": "Gewänder und Sandalen ohne Werkstätten"
+    },
+    {
+     "id": "g5",
+     "label": "Die verschwundene Maschine"
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Lüftungsschächte der Unterwelt"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Dort kommt die Luft heraus"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Wesen aus der Unterwelt"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Unter der Erde wird gearbeitet"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Die Unterirdischen haben sie in den Sockel geholt"
+    }
+   ],
+   "minZuege": 5,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Unter der Erde liegt eine zweite Welt: Luft geht hinein und heraus, Arbeit geschieht dort, und die Wesen kommen nachts herauf."
+   ],
+   "notiz": "»Zunächst sehen die meisten Tiere so bleich aus, wenn sie lange im Dunkeln leben – der weiße Fisch der Kentucky-Höhlen zum Beispiel. Dann sind diese großen Augen, die das Licht stark reflektieren, den Zügen nächtlicher Wesen eigen – Zeugnis: die Eule und Katze. Und schließlich jene offenbare Verwirrung im Sonnenschein, jene hastige und doch ungeschickte und linkische Flucht zum dunklen Schatten und die besondere Haltung des Kopfes im Licht.« »Jetzt hatte ich einen Schlüssel zur Bedeutung dieser Brunnen, zu den Ventilationstürmen, zum Geheimnis der Geister: vom Sinn der Bronzetüren und dem Schicksal der Zeitmaschine ganz zu schweigen!« Die Geschöpfe der Unterwelt nannte man Morlocken, die schöne Rasse der Oberwelt Eloi. Er warnte seine Gäste: »Meine Erklärung ist vielleicht absolut verkehrt.«"
+  },
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Woran man sieht, dass sie lange im Dunkeln leben: Beweis oder Vergleich?",
+   "tafeln": [
+    {
+     "id": "bew",
+     "name": "Beweis"
+    },
+    {
+     "id": "ver",
+     "name": "Vergleich"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Sie sind bleich",
+     "passt": [
+      {
+       "tafel": "bew",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Wie die weißen Fische der Kentucky-Höhlen",
+     "passt": [
+      {
+       "tafel": "ver",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Große Augen, die das Licht stark zurückwerfen",
+     "passt": [
+      {
+       "tafel": "bew",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Wie bei Eule und Katze",
+     "passt": [
+      {
+       "tafel": "ver",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Verwirrung und linkische Flucht im Sonnenschein",
+     "passt": [
+      {
+       "tafel": "bew",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Der gesenkte Kopf im Licht",
+     "passt": [
+      {
+       "tafel": "bew",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Ein Vergleich nennt andere Tiere, ein Beweis etwas an den Wesen selbst."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Entscheide wie der Zeitreisende.",
+   "frage": "Wie hießen die beiden Arten?",
+   "optionen": [
+    {
+     "text": "Oben die Eloi, unten die Morlocken",
+     "richtig": true
+    },
+    {
+     "text": "Oben die Morlocken, unten die Eloi"
+    },
+    {
+     "text": "Beide heißen Weena"
+    }
+   ],
+   "tipps": [
+    "† Weena gehört zu den kleinen Leuten über der Erde."
+   ]
+  }
+ ],
+ "aufloesung": "Der Zeitreisende dachte an seine eigene Zeit. Schon jetzt gab es Untergrundbahnen und Werkstätten unter der Erde. Vielleicht waren die Arbeiter im Lauf der Zeit ganz unter die Erde gegangen, und die Reichen hatten die Oberfläche für sich behalten. Oben die schönen, schwachen Eloi, unten die bleichen Morlocken. Aber dann kamen Zweifel. Warum hatten die Morlocken seine Maschine genommen? Und warum fürchteten die Eloi das Dunkel so sehr? Er fragte Weena. Sie wollte nicht antworten. Als er drängte, brach sie in Tränen aus. Da hörte er sofort auf. Und bald lachte sie wieder und klatschte in die Hände, denn er verbrannte feierlich ein Streichholz.",
+ "belohnung": {
+  "ep": 230,
+  "perlen": 23,
+  "hinweis": "† Platzhalter",
+  "titel": "Entdecker der Unterwelt"
+ },
+ "logbuch": {
+  "titel": "Höhlenfische",
+  "text": "In großen Höhlen, zum Beispiel in der Mammoth Cave in Kentucky (USA), leben Fische ohne Farbe und fast ohne Augen, weil sie nie Licht sehen. Sachinfo†."
+ },
+ "bildLoesung": "buecher/zeitmaschine/bilder/zm04_04b_weena-lacht.webp"
+}

@@ -62,7 +62,8 @@
         0
       ],
       "jahr": "1843",
-      "klappentext": "Auf Sullivans Insel bei Charleston lebt der verarmte Sonderling William Legrand mit seinem alten Diener Jupiter. Eines Tages findet er einen seltsamen goldenen Käfer – und von da an glaubt sein Freund, er habe den Verstand verloren. Ein altes Pergament, eine Geheimschrift und viele Fragen warten."
+      "klappentext": "Auf Sullivans Insel bei Charleston lebt der verarmte Sonderling William Legrand mit seinem alten Diener Jupiter. Eines Tages findet er einen seltsamen goldenen Käfer – und von da an glaubt sein Freund, er habe den Verstand verloren. Ein altes Pergament, eine Geheimschrift und viele Fragen warten.",
+      "genre": "Rätsel- und Schatzgeschichte"
     },
     {
       "id": "brief",
@@ -77,7 +78,8 @@
         1
       ],
       "jahr": "1844",
-      "klappentext": "In Paris ist ein Brief gestohlen worden, der eine Person von höchstem Rang erpressbar macht. Die Polizei weiß genau, wer der Dieb ist, und hat jeden Winkel seiner Wohnung durchsucht – vergeblich. Da bittet der Präfekt den scharfsinnigen C. Auguste Dupin um Rat."
+      "klappentext": "In Paris ist ein Brief gestohlen worden, der eine Person von höchstem Rang erpressbar macht. Die Polizei weiß genau, wer der Dieb ist, und hat jeden Winkel seiner Wohnung durchsucht – vergeblich. Da bittet der Präfekt den scharfsinnigen C. Auguste Dupin um Rat.",
+      "genre": "Detektivgeschichte"
     },
     {
       "id": "maelstroem",
@@ -92,7 +94,8 @@
         2
       ],
       "jahr": "1841",
-      "klappentext": "Ein alter Fischer führt einen Fremden auf eine steile Klippe an der Küste der Lofoten. Tief unter ihnen tobt der Maelström, der gewaltigste Strudel des Meeres. Dann beginnt der Fischer zu erzählen, wie er einst mit seinen Brüdern in dessen Sog geriet."
+      "klappentext": "Ein alter Fischer führt einen Fremden auf eine steile Klippe an der Küste der Lofoten. Tief unter ihnen tobt der Maelström, der gewaltigste Strudel des Meeres. Dann beginnt der Fischer zu erzählen, wie er einst mit seinen Brüdern in dessen Sog geriet.",
+      "genre": "Abenteuer- und Schauergeschichte"
     }
   ],
   "autorId": "poe"

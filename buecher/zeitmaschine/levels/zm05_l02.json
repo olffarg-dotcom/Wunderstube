@@ -1,0 +1,130 @@
+{
+ "id": "zm05_l02",
+ "kapitel": 5,
+ "kapitelTitel": "Die Morlocken",
+ "level": 2,
+ "titel": "Zweihundert Meter in die Tiefe",
+ "buch": "Die Zeitmaschine (H. G. Wells)",
+ "bild": "buecher/zeitmaschine/bilder/zm05_02_im-schacht.webp",
+ "szene": "Der Schacht war vielleicht zweihundert Meter tief. In der Wand steckten Stangen aus Metall. Sie waren für viel kleinere und leichtere Wesen gemacht. Bald taten dem Zeitreisenden Arme und Rücken weh. Plötzlich bog sich eine Stange unter seinem Gewicht. Einen Moment hing er nur an einer Hand. Danach wagte er nicht mehr auszuruhen. Unten stampfte eine Maschine, immer lauter.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Zweihundert Meter in die Tiefe: Klettere den Schacht hinunter und meide die Stangen, die sich biegen.",
+   "breite": 5,
+   "hoehe": 9,
+   "wegpunkte": [
+    {
+     "x": 2,
+     "y": 0,
+     "name": "Brunnenrand"
+    },
+    {
+     "x": 0,
+     "y": 4,
+     "name": "Feste Stangen†"
+    },
+    {
+     "x": 3,
+     "y": 8,
+     "name": "Seitliche Öffnung†"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 1,
+     "y": 1,
+     "kurz": "X",
+     "name": "Stange biegt sich†"
+    },
+    {
+     "x": 2,
+     "y": 2,
+     "kurz": "X",
+     "name": "Stange biegt sich†"
+    },
+    {
+     "x": 3,
+     "y": 1,
+     "kurz": "X",
+     "name": "Stange biegt sich†"
+    },
+    {
+     "x": 1,
+     "y": 3,
+     "kurz": "X",
+     "name": "Stange biegt sich†"
+    },
+    {
+     "x": 1,
+     "y": 5,
+     "kurz": "X",
+     "name": "Stange biegt sich†"
+    },
+    {
+     "x": 3,
+     "y": 4,
+     "kurz": "X",
+     "name": "Stange biegt sich†"
+    },
+    {
+     "x": 2,
+     "y": 6,
+     "kurz": "X",
+     "name": "Stange biegt sich†"
+    },
+    {
+     "x": 4,
+     "y": 6,
+     "kurz": "X",
+     "name": "Stange biegt sich†"
+    },
+    {
+     "x": 0,
+     "y": 7,
+     "kurz": "X",
+     "name": "Stange biegt sich†"
+    }
+   ],
+   "zuglimitPuffer": 3,
+   "rasterHinweis": "† Schacht frei gezeichnet",
+   "tipps": [
+    "† Prüfe jede Stange, ehe du dein Gewicht darauf legst: erst nach links hinüber, dann wieder nach rechts."
+   ],
+   "minZuege": 13,
+   "notiz": "»Der Abstieg geschah mittels Stangen aus Metall, die in der Brunnenwand staken, und da sie für die Bedürfnisse eines viel kleineren und leichteren Geschöpfes bestimmt waren, so ermüdete mich das Klettern bald.« Eine der Stangen bog sich plötzlich unter seiner Last und warf ihn fast in die Tiefe. »Als ich nach oben sah, sah ich die Öffnung als eine kleine blaue Scheibe, in der ein Stern zu sehen war, während der kleinen Weena Kopf als ein schwarzer runder Vorsprung erschien.«"
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Entscheide wie der Zeitreisende.",
+   "frage": "Was sah er, als er nach oben blickte?",
+   "optionen": [
+    {
+     "text": "Eine kleine blaue Scheibe mit einem Stern darin und Weenas Kopf als schwarzen Fleck",
+     "richtig": true
+    },
+    {
+     "text": "Die Sonne"
+    },
+    {
+     "text": "Gar nichts"
+    }
+   ],
+   "tipps": [
+    "† Von tief unten sieht der Himmel ganz klein aus."
+   ]
+  }
+ ],
+ "aufloesung": "Als er wieder hinaufsah, war Weena verschwunden. Fast wäre er wieder hinaufgeklettert. Doch während er noch überlegte, stieg er weiter hinunter. Endlich sah er rechts neben sich eine schmale Öffnung in der Wand. Es war ein kleiner Tunnel, gerade groß genug, um sich hineinzulegen. Erschöpft und zitternd ruhte er aus. Rings um ihn brummte und stampfte die Maschinerie, die Luft in den Schacht hinunterpumpte.",
+ "belohnung": {
+  "ep": 150,
+  "perlen": 15,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Tiefseefische",
+  "text": "In der dunklen Tiefe des Meeres haben viele Fische sehr große Augen, die jedes bisschen Licht einfangen. So beschreibt der Zeitreisende auch die Augen der Morlocken. Sachinfo†."
+ },
+ "bildLoesung": "buecher/zeitmaschine/bilder/zm05_02b_das-schlupfloch.webp"
+}
