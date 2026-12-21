@@ -104,7 +104,9 @@ def plan():
     for nr, f in enumerate(fabeln, 1):
         a = ausz.get(f['titel'])
         e = {'nr': nr, 'titel': f['titel'], 'autor': f['autor'], 'fabel': f, 'ausz': a, 'fehler': None}
-        if a is None:
+        if a is None and EIN_SPRECHER:
+            e['teile'] = [(ERZAEHLER, f['text'])]  # ein Sprecher: Auszeichnung nicht nötig (Seiten 121–260)
+        elif a is None:
             e['fehler'] = 'noch nicht ausgezeichnet'
         else:
             try:
@@ -185,7 +187,7 @@ def batch(statusdatei='/tmp/fabeln-batch.json', zeichen_je_batch=15000):
         print(f'{len(offen)} Texte im Batch')
         jobs, gruppe, laenge = [], [], 0
         for e in offen:
-            f = e['fabel']; stimmen, _ = besetzung(e['ausz'])
+            f = e['fabel']; stimmen, _ = besetzung(e['ausz'] or {})
             von = {'Brüder Grimm': 'den Brüdern Grimm'}.get(f['autor'], f['autor'])
             j = {'id': str(e['nr']), 'turns': [(ERZAEHLER, f"{f['titel']}. Von {von}.")] + e['teile'], 'stimmen': stimmen}
             status['jobs'][j['id']] = {'titel': f['titel'], 'hash': e['hash'], 'datei': f"audio/fabeln/{kennung(f['titel'])}.mp3",
@@ -195,7 +197,7 @@ def batch(statusdatei='/tmp/fabeln-batch.json', zeichen_je_batch=15000):
                 jobs.append(gruppe); gruppe, laenge = [], 0
         if gruppe: jobs.append(gruppe)
         for i, g in enumerate(jobs):
-            status['batches'].append({'name': tts.batch_senden(tts.batch_auftraege(g), f'fabeln-{i}'), 'fertig': False})
+            status['batches'].append({'name': tts.batch_senden_datei(tts.batch_auftraege(g), f'fabeln-{i}'), 'fertig': False})  # Datei-Modus: große Inline-Antworten liefern 500
         json.dump(status, open(statusdatei, 'w'), ensure_ascii=False)
         print('gesendet:', [b['name'] for b in status['batches']])
     tokens, puffer = 0, {}
@@ -204,7 +206,7 @@ def batch(statusdatei='/tmp/fabeln-batch.json', zeichen_je_batch=15000):
             if b['fertig']: continue
             r, zustand, stat = tts.batch_status(b['name'])
             if zustand in ('BATCH_STATE_SUCCEEDED', 'BATCH_STATE_FAILED', 'BATCH_STATE_CANCELLED', 'BATCH_STATE_EXPIRED'):
-                ok, fehler, tok = tts.batch_ergebnisse(r); tokens += tok
+                ok, fehler, tok = tts.batch_ergebnisse_datei(r); tokens += tok
                 print(b['name'], zustand, len(ok), 'ok', len(fehler), 'Fehler', list(fehler.items())[:2])
                 puffer.update(ok); b['fertig'] = True
                 # fertige Texte zusammensetzen
