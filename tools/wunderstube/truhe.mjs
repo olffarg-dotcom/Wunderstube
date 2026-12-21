@@ -1,4 +1,4 @@
-// Reisetruhe (Packen): erzeugt 100 Level. Die Truhe (Form) wird zufällig in Teile zerlegt – damit ist jedes Level lösbar.
+// Reisetruhe (Packen): erzeugt 200 Level. Die Truhe (Form) wird zufällig in Teile zerlegt – damit ist jedes Level lösbar.
 // Ab Block 3 liegen die Teile verdreht bereit (Antippen dreht). Aufruf: node tools/wunderstube/truhe.mjs
 import { zufall, mischen, speichern } from './gemeinsam.mjs';
 
@@ -13,7 +13,17 @@ const BLOECKE = [
   [6, 5, 2, 3, 5, true, false, null],
   [6, 6, 3, 3, 5, true, true, null],
   [7, 6, 3, 3, 6, true, false, null],
-  [7, 7, 4, 3, 6, true, true, 'Die letzte Prüfung.']
+  [7, 7, 4, 3, 6, true, true, 'Die letzte Prüfung.'],
+  [6, 6, 2, 4, 6, true, false, 'Zweite Runde: größere Teile.'],
+  [7, 6, 3, 4, 6, true, false, null],
+  [7, 6, 2, 4, 6, true, true, null],
+  [7, 7, 3, 4, 6, true, false, null],
+  [7, 7, 2, 4, 7, true, true, 'Sehr große Teile.'],
+  [7, 7, 4, 4, 7, true, false, null],
+  [7, 7, 3, 4, 7, true, true, null],
+  [7, 7, 5, 4, 7, true, false, null],
+  [7, 7, 4, 4, 7, true, true, null],
+  [7, 7, 5, 4, 7, true, true, 'Die große Prüfung.']
 ];
 const norm = cells => { const mx = Math.min(...cells.map(c => c[0])), my = Math.min(...cells.map(c => c[1])); return cells.map(([x, y]) => [x - mx, y - my]).sort((a, b) => a[1] - b[1] || a[0] - b[0]); };
 const rot = cells => norm(cells.map(([x, y]) => [-y, x]));
@@ -48,7 +58,7 @@ function erzeuge(B, H, nSperr, smin, smax, ecken, rnd) {
   return { b: B, h: H, sperr, teile: echte.map(t => norm(t.map(p => [p % B, Math.floor(p / B)]))) };
 }
 const levels = [], zeilen = ['Level | Truhe | Sperr | Teile | drehen'];
-for (let b = 0; b < 10; b++) {
+for (let b = 0; b < BLOECKE.length; b++) {
   const [B, H, nS, smin, smax, drehen, ecken, neu] = BLOECKE[b];
   for (let i = 0; i < 10; i++) {
     const nr = b * 10 + i + 1, meister = i === 9, rnd = zufall(nr * 2711 + 1);

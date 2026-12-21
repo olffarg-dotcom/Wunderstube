@@ -9,7 +9,8 @@
   Zeitvertreib.registrieren({
     id: 'truhe', titel: 'Reisetruhe', sym: '🧳', art: 'level',
     kurz: 'Alles muss hinein – jedes Teil hat genau einen Platz',
-    bloecke: ['Kleine Truhe', 'Größere Truhe', 'Drehen', 'Sperrfelder', 'Volle Truhe', 'Gewölbte Truhe', 'Lange Reise', 'Große Gewölbetruhe', 'Expeditionskiste', 'Die letzte Prüfung'],
+    bloecke: ['Kleine Truhe', 'Größere Truhe', 'Drehen', 'Sperrfelder', 'Volle Truhe', 'Gewölbte Truhe', 'Lange Reise', 'Große Gewölbetruhe', 'Expeditionskiste', 'Die letzte Prüfung',
+      'Zweite Runde', 'Breite Truhe', 'Gewölbe, große Teile', 'Große Truhe', 'Sehr große Teile', 'Viele Sperrfelder', 'Gewölbte Reisetruhe', 'Volle Ladung', 'Schatztruhe', 'Die große Prüfung'],
     dreiSterne: 'ohne ein Teil wieder herauszunehmen.',
     regeln: 'Zieh alle Teile in die Truhe, bis jedes Feld gefüllt ist. Teile dürfen sich nicht überlappen.\n' +
       'Ab Block 3: Tippe ein Teil unten an, um es zu drehen.\n' +

@@ -9,7 +9,8 @@
   Zeitvertreib.registrieren({
     id: 'brunnen', titel: 'Brunnenleitung', sym: '⛲', art: 'level',
     kurz: 'Rinnen drehen, bis das Quellwasser überall ankommt',
-    bloecke: ['Erste Rinnen', 'Größere Leitungen', 'Viele Abzweige', 'Felsen', 'Weite Wiesen', 'Zwei Quellen', 'Felsige Hänge', 'Zwei Quellen, groß', 'Das Tal', 'Die letzte Prüfung'],
+    bloecke: ['Erste Rinnen', 'Größere Leitungen', 'Viele Abzweige', 'Felsen', 'Weite Wiesen', 'Zwei Quellen', 'Felsige Hänge', 'Zwei Quellen, groß', 'Das Tal', 'Die letzte Prüfung',
+      'Zweite Runde', 'Zwei Quellen, mehr Felsen', 'Drei Quellen', 'Felsige Wiesen', 'Drei Netze', 'Viele Felsen', 'Quellgebirge', 'Verzweigte Täler', 'Brunnenmeister', 'Die große Prüfung'],
     dreiSterne: 'mit wenigen Drehungen (Richtwert oben).',
     regeln: 'Tippe eine Rinne an, um sie im Uhrzeigersinn zu drehen.\n' +
       'Das Wasser fließt von der Quelle (◉) durch alle verbundenen Rinnen. Geschafft, wenn jedes Feld Wasser hat und keine Rinne ins Leere führt.\n' +

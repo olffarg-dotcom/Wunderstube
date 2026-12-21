@@ -18,7 +18,15 @@
     let a = seed >>> 0;
     return function () { a |= 0; a = a + 0x6D2B79F5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; };
   }
-  const daten = id => { const st = K.stand(); st.zv = st.zv || {}; return (st.zv[id] = st.zv[id] || { level: 1, rekord: 0, sterne: {} }); };
+  // Spielstand-Fassung je Spiel: Wird ein Spiel grundlegend neu (Schatzkammer 21.12.2026: Kacheln → Mahjong),
+  // beginnt sein Levelpfad einmalig neu. Verdiente Perlen bleiben.
+  const STAND_FASSUNG = { schatzkammer: 2 };
+  const daten = id => {
+    const st = K.stand(); st.zv = st.zv || {};
+    const f = STAND_FASSUNG[id] || 1, d = st.zv[id];
+    if (!d || (d.v || 1) < f) { st.zv[id] = { level: 1, rekord: 0, sterne: {}, v: f }; if (d) K.speichern(); }
+    return st.zv[id];
+  };
   const anzahl = sp => (LEVEL()[sp.id] || []).length;
   const sterneSumme = d => Object.values(d.sterne || {}).reduce((a, b) => a + b, 0);
   const heute = () => new Date().toLocaleDateString('sv');
@@ -53,19 +61,21 @@
           $('span', { class: 'zv-kurz', text: sp.kurz }),
           $('span', { class: 'zv-stand', text: stand }));
       })),
-      $('button', { class: 'ws-fabelknopf', text: `Fabelbuch – ${siegelGesamt()} von ${spiele.filter(sp => sp.art === 'level').length * 10} Seiten`, onclick: fabelbuch }),
+      $('button', { class: 'ws-fabelknopf', text: `Fabelbuch – ${Math.min(siegelGesamt(), fabelSeiten())} von ${fabelSeiten()} Seiten`, onclick: fabelbuch }),
       $('p', { class: 'hinweis-klein', text: 'Die Spiele sind eigene Entwürfe, nicht aus den Büchern. Werte (Punkte, Belohnungen) sind Startwerte.' })
     ));
   }
 
   // Fabelbuch: jede Seite wird durch ein Siegel (Meisterstück) freigeschaltet
   function siegelGesamt() {
-    let n = 0; for (const sp of spiele) { if (sp.art !== 'level') continue; const d = daten(sp.id); for (let b = 10; b <= 100; b += 10) if (d.sterne[b]) n++; }
+    let n = 0; for (const sp of spiele) { if (sp.art !== 'level') continue; const d = daten(sp.id); for (let b = 10; b <= anzahl(sp); b += 10) if (d.sterne[b]) n++; }
     return n;
   }
+  // Seitenzahl = vorhandene Fabeln (Siegel aus allen Blöcken zählen; mehr Siegel als Seiten bleiben gutgeschrieben)
+  const fabelSeiten = () => (window.WUNDERSTUBE_FABELN || []).length || spiele.filter(sp => sp.art === 'level').length * 10;
   function fabelbuch() {
     anhalten();
-    const fab = window.WUNDERSTUBE_FABELN || [], offen = siegelGesamt(), gesamt = spiele.filter(sp => sp.art === 'level').length * 10;
+    const fab = window.WUNDERSTUBE_FABELN || [], gesamt = fabelSeiten(), offen = Math.min(siegelGesamt(), gesamt);
     const seite = $('div', { class: 'schirm uebersicht ws-fabelbuch' });
     $(seite, {},
       $('div', { class: 'ws-kopf' }, $('button', { 'aria-label': 'Zur Wunderstube', text: '←', onclick: sammlung }), $('h1', {}, (() => { const e = $('span', { class: 'ws-h-sym' }); e.innerHTML = WS_SYMBOL.svg('buch'); return e; })(), ' Fabelbuch'), $('span')),
@@ -205,9 +215,10 @@
       el.append(o); if (window.WsFx) WsFx.auftauchen(o.firstChild, 340); return o;
     }
     let inst = null;
-    function abschluss(s, zeilen, knoepfe, extra) {
+    function abschluss(s, zeilen, knoepfe, extra, bonus = 0) {
       vorbei = true; inst && inst.stopp && inst.stopp();
       const soll = belohnung(s, meister || (tagesNeu && s > 0));
+      if (s > 0 && bonus > 0) soll.perlen += bonus; // z. B. Sterntaler in der Schatzkammer
       if (window.Klang) Klang.ereignis(s > 0 ? 'erfolg' : 'fehler');
       const b = s > 0 ? K.gutschrift(soll) : null;
       const lohn = b ? `+${b.perlen} Perlen` : null;
@@ -237,19 +248,20 @@
       aufgabe(t) { elAufgabe.textContent = t; },
       rueck(fn, an) { rueckFn = fn; elRueck.hidden = !fn; elRueck.disabled = !fn || !an; },
       meldung: (t, ms) => Spiel.meldung(t, ms),
-      gewonnen(s, text) {
+      // mehr: { perlen } = Perlen zusätzlich zur Sternbelohnung
+      gewonnen(s, text, mehr = {}) {
         if (vorbei) return;
         if (opt.tages) { // Tagesrätsel: Levelpfad bleibt unverändert
           if (tagesNeu) { const st = K.stand(); st.tages = { datum: heute(), anzahl: ((st.tages && st.tages.anzahl) || 0) + 1 }; K.speichern(); }
-          return abschluss(s, [tagesNeu ? 'Tagesrätsel gelöst – doppelte Belohnung!' : 'Tagesrätsel noch einmal gelöst.', text], [['Zur Wunderstube', sammlung, true]]);
+          return abschluss(s, [tagesNeu ? 'Tagesrätsel gelöst – doppelte Belohnung!' : 'Tagesrätsel noch einmal gelöst.', text], [['Zur Wunderstube', sammlung, true]], null, mehr.perlen);
         }
         const erstesMal = !d.sterne[level];
         d.sterne[level] = Math.max(d.sterne[level] || 0, s);
         if (level === d.level) d.level++;
         K.speichern();
-        const siegel = meister && erstesMal ? $('p', { class: 'ws-siegel-text' }, $('span', { class: 'ws-siegel', text: '❦' }), ` Siegel für Block ${level / 10}! Neue Seite im Fabelbuch.`) : null;
+        const siegel = meister && erstesMal ? $('p', { class: 'ws-siegel-text' }, $('span', { class: 'ws-siegel', text: '❦' }), ` Siegel für Block ${level / 10}!${siegelGesamt() <= fabelSeiten() ? ' Neue Seite im Fabelbuch.' : ''}`) : null;
         const weiter = level < alle.length ? [['Nächstes Level', () => starten(sp, level + 1), true]] : [];
-        abschluss(s, [text, s < 3 && sp.dreiSterne ? `3 Sterne: ${sp.dreiSterne}` : ''], [...weiter, ['Levelpfad', () => pfad(sp), !weiter.length]], siegel);
+        abschluss(s, [text, s < 3 && sp.dreiSterne ? `3 Sterne: ${sp.dreiSterne}` : ''], [...weiter, ['Levelpfad', () => pfad(sp), !weiter.length]], siegel, mehr.perlen);
       },
       // knapp: wie wenig gefehlt hat (z. B. „Nur noch 2 Steine!“)
       verloren(text, knapp) {

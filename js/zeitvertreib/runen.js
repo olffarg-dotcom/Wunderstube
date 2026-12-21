@@ -20,7 +20,8 @@
     id: 'runen', titel: 'Runenrätsel', sym: 'ᚱ', art: 'level',
     kurz: 'Jede Rune genau einmal in Reihe, Spalte und Kasten',
     bloecke: ['Vier Runen', 'Sechs Runen', 'Sechs Runen, weniger Hilfen', 'Neun Runen', 'Neun Runen, weniger Hilfen', 'Kästen und Linien',
-      'Dünne Spuren', 'Zwillinge', 'Alte Runen', 'Die letzte Prüfung'],
+      'Dünne Spuren', 'Zwillinge', 'Alte Runen', 'Die letzte Prüfung',
+      'Zweite Runde', 'Verwitterte Runen', 'Stille Kammern', 'Tiefe Gänge', 'Verborgene Zwillinge', 'Uralte Tafeln', 'Letzte Zeichen', 'Runenmeister', 'Das Runentor', 'Die große Prüfung'],
     dreiSterne: 'ohne einen Fehler.',
     regeln: 'Fülle die Tafel: In jeder Reihe, jeder Spalte und jedem umrandeten Kasten steht jede Rune genau einmal.\n' +
       'Wähle unten eine Rune und tippe dann auf freie Felder (oder erst das Feld, dann die Rune).\n' +

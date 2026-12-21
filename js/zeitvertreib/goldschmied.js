@@ -21,7 +21,8 @@
   Zeitvertreib.registrieren({
     id: 'goldschmied', titel: 'Goldschmied', sym: '👑', art: 'level',
     kurz: 'Drei gleiche verschmelzen – vom Kiesel bis zum Goldkelch',
-    bloecke: ['Silbermünze', 'Goldmünze', 'Raben', 'Felsen', 'Goldkelch', 'Kleine Werkbank', 'Raben und Felsen', 'Zwei Münzen, viele Raben', 'Kelch auf kleiner Bank', 'Die letzte Prüfung'],
+    bloecke: ['Silbermünze', 'Goldmünze', 'Raben', 'Felsen', 'Goldkelch', 'Kleine Werkbank', 'Raben und Felsen', 'Zwei Münzen, viele Raben', 'Kelch auf kleiner Bank', 'Die letzte Prüfung',
+      'Zweite Runde', 'Zwei Goldkelche', 'Kelch auf kleiner Bank', 'Die Krone', 'Zwei Kelche, viele Raben', 'Krone mit Felsen', 'Zwei Kelche, kleine Bank', 'Krone und Raben', 'Rabenschwarm', 'Die große Prüfung'],
     dreiSterne: 'mindestens ein Fünftel der Funde übrig.',
     regeln: 'Lege den Fund (oben links) auf ein freies Feld der Werkbank.\n' +
       'Liegen danach 3 oder mehr gleiche zusammen (waagerecht oder senkrecht), verschmelzen sie an dieser Stelle zur nächsten Stufe – das kann eine Kette auslösen.\n' +

@@ -1,4 +1,4 @@
-// Zauberspiegel (Licht lenken): erzeugt 100 Level. Lichtwege werden als Zufallspfade mit Spiegeln gebaut (also lösbar),
+// Zauberspiegel (Licht lenken): erzeugt 200 Level. Lichtwege werden als Zufallspfade mit Spiegeln gebaut (also lösbar),
 // danach Täuschspiegel und Mauern ergänzt und Spiegel verdreht. Mindestzahl Antippen = falsch stehende Wegspiegel;
 // geprüft per Brute Force (kein Level ist schon gelöst oder per Abkürzung schneller lösbar).
 // Aufruf: node tools/wunderstube/spiegel.mjs
@@ -18,7 +18,17 @@ const BLOECKE = [
   [6, 8, 2, 3, 5, 3, 2, 1, true, 'Farbiges Licht: Jeder Kristall leuchtet nur in seiner Farbe.'],
   [7, 9, 3, 2, 4, 3, 3, 1, true, 'Drei Laternen.'],
   [7, 9, 2, 4, 6, 5, 4, 2, true, null],
-  [7, 9, 3, 3, 5, 5, 4, 2, true, 'Die letzte Prüfung.']
+  [7, 9, 3, 3, 5, 5, 4, 2, true, 'Die letzte Prüfung.'],
+  [7, 9, 2, 4, 6, 6, 4, 1, true, 'Zweite Runde: längere Wege, mehr Täuschspiegel.'],
+  [7, 9, 3, 3, 5, 6, 4, 1, true, null],
+  [7, 9, 2, 5, 7, 6, 5, 2, true, null],
+  [7, 9, 3, 4, 5, 7, 4, 2, true, null],
+  [7, 9, 3, 4, 6, 7, 5, 1, true, null],
+  [7, 9, 2, 5, 7, 8, 5, 2, true, null],
+  [7, 9, 3, 4, 6, 8, 5, 2, true, null],
+  [7, 9, 3, 5, 6, 8, 5, 2, true, null],
+  [7, 9, 3, 5, 6, 9, 5, 2, true, null],
+  [7, 9, 3, 5, 7, 9, 5, 2, true, 'Die große Prüfung.']
 ];
 function erzeuge(B, H, nL, smin, smax, nT, nM, nFest, farbig, rnd) {
   const id = (x, y) => y * B + x, belegt = new Map(); // Zelle → Art
@@ -76,7 +86,7 @@ function erzeuge(B, H, nL, smin, smax, nT, nM, nFest, farbig, rnd) {
   return { b: B, h: H, lichter, ziele, spiegel: [...sp, ...taeusch.map(([x, y, s]) => [x, y, s, 0, -1])], mauern, min };
 }
 const levels = [], zeilen = ['Level | Feld | Lichter | Spiegel | Täusch | Mauern | min'];
-for (let b = 0; b < 10; b++) {
+for (let b = 0; b < BLOECKE.length; b++) {
   const [B, H, nL, smin, smax, nT, nM, nF, farbig, neu] = BLOECKE[b];
   for (let i = 0; i < 10; i++) {
     const nr = b * 10 + i + 1, meister = i === 9, rnd = zufall(nr * 5023 + 6);

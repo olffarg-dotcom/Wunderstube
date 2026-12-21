@@ -12,7 +12,8 @@
   Zeitvertreib.registrieren({
     id: 'drachen', titel: 'Drachenhort', sym: '🐉', art: 'level',
     kurz: 'Nebelfelder aufdecken, ohne einen Drachen zu wecken',
-    bloecke: ['Erste Drachen', 'Mehr Nebel', 'Dichter Nebel', 'Weites Tal', 'Drachenberge', 'Höhlen', 'Großer Hort', 'Dunkle Schluchten', 'Drachennest', 'Die letzte Prüfung'],
+    bloecke: ['Erste Drachen', 'Mehr Nebel', 'Dichter Nebel', 'Weites Tal', 'Drachenberge', 'Höhlen', 'Großer Hort', 'Dunkle Schluchten', 'Drachennest', 'Die letzte Prüfung',
+      'Zweite Runde', 'Drachenfeuer', 'Rauchige Täler', 'Viele Horte', 'Drachenzug', 'Alte Drachen', 'Schuppenberge', 'Glutnester', 'Drachenkönig', 'Die große Prüfung'],
     dreiSterne: 'keinen Drachen geweckt.',
     regeln: 'Unter einigen Nebelfeldern schlafen Drachen. Beginne an der Laterne.\n' +
       'Eine Zahl sagt, wie viele Drachen auf den 8 Feldern rundherum schlafen. Felder ohne Zahl öffnen ihre Nachbarn von selbst.\n' +

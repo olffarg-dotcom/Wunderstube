@@ -8,7 +8,8 @@
   Zeitvertreib.registrieren({
     id: 'burghof', titel: 'Burghof', sym: '🏰', art: 'level',
     kurz: 'Wagen schieben, bis die Kutsche durchs Tor fahren kann',
-    bloecke: ['Erste Ausfahrt', 'Voller Hof', 'Knifflige Wege', 'Der Brunnen', 'Enge Gassen', 'Zwei Hindernisse', 'Markttag', 'Gedränge', 'Turnier', 'Die letzte Prüfung'],
+    bloecke: ['Erste Ausfahrt', 'Voller Hof', 'Knifflige Wege', 'Der Brunnen', 'Enge Gassen', 'Zwei Hindernisse', 'Markttag', 'Gedränge', 'Turnier', 'Die letzte Prüfung',
+      'Zweite Runde', 'Lange Wege', 'Enger Hof', 'Brunnen im Gedränge', 'Großer Markttag', 'Verstellte Tore', 'Kutschenstau', 'Burgfest', 'Königshof', 'Die große Prüfung'],
     dreiSterne: 'mit der kleinstmöglichen Zugzahl.',
     regeln: 'Die goldene Kutsche muss durch das Tor rechts hinaus.\n' +
       'Zieh die Wagen mit dem Finger – sie fahren nur vor und zurück, nie seitwärts. Ein Zug ist eine Bewegung eines Wagens, egal wie weit.\n' +

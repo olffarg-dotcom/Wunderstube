@@ -1,4 +1,4 @@
-// Goldschmied (Merge): erzeugt 100 Level; ein Bot spielt jedes Level mit Funden ohne Ende und misst,
+// Goldschmied (Merge): erzeugt 200 Level; ein Bot spielt jedes Level mit Funden ohne Ende und misst,
 // nach wie vielen Funden das Ziel erreicht ist. Fundzahl = Median × Faktor (Sägezahn).
 // Aufruf: node tools/wunderstube/goldschmied.mjs
 import { createRequire } from 'node:module';
@@ -17,7 +17,17 @@ const BLOECKE = [
   [6, 4, 1, 0.08, 4, 4, [0.3, 0.4, 0.25, 0.05], 'Viele Raben und Felsen.'],
   [6, 3, 2, 0.08, 4, 3, [0.5, 0.38, 0.12], 'Raben und Felsen, zwei Goldmünzen.'],
   [5, 4, 1, 0.05, 2, 5, [0.3, 0.4, 0.25, 0.05], 'Goldkelch auf kleiner Werkbank.'],
-  [6, 4, 1, 0.08, 5, 5, [0.3, 0.4, 0.25, 0.05], 'Die letzte Prüfung: Goldkelch mit Raben und Felsen.']
+  [6, 4, 1, 0.08, 5, 5, [0.3, 0.4, 0.25, 0.05], 'Die letzte Prüfung: Goldkelch mit Raben und Felsen.'],
+  [6, 4, 1, 0.1, 6, 5, [0.3, 0.4, 0.25, 0.05], 'Zweite Runde: mehr Raben, mehr Felsen.'],
+  [6, 4, 2, 0.05, 3, 5, [0.3, 0.4, 0.25, 0.05], 'Zwei Goldkelche.'],
+  [5, 4, 1, 0.1, 3, 5, [0.3, 0.4, 0.25, 0.05], null],
+  [6, 5, 1, 0.04, 2, 5, [0.25, 0.4, 0.28, 0.07], 'Ziel Krone: noch eine Stufe höher.'],
+  [6, 4, 2, 0.1, 5, 5, [0.3, 0.4, 0.25, 0.05], null],
+  [6, 5, 1, 0.04, 2, 5, [0.25, 0.4, 0.28, 0.07], null],
+  [5, 4, 2, 0.06, 2, 5, [0.3, 0.4, 0.25, 0.05], 'Zwei Goldkelche auf kleiner Werkbank.'],
+  [6, 5, 1, 0.05, 3, 5, [0.25, 0.4, 0.28, 0.07], null],
+  [6, 4, 2, 0.12, 6, 6, [0.3, 0.4, 0.25, 0.05], null],
+  [6, 5, 1, 0.06, 3, 5, [0.25, 0.4, 0.28, 0.07], 'Die große Prüfung: die Krone mit Raben und Felsen.']
 ];
 
 function spiele(spec, seedBot) {
@@ -35,13 +45,13 @@ function spiele(spec, seedBot) {
 }
 
 const levels = [], zeilen = ['Level | Feld | Ziel | Raben | Felsen | Bot-Median | Funde'];
-for (let b = 0; b < 10; b++) {
+for (let b = 0; b < BLOECKE.length; b++) {
   const [n, zt, anz0, raben, fels0, start0, vert, neu] = BLOECKE[b];
   for (let i = 0; i < 10; i++) {
     const nr = b * 10 + i + 1, meister = i === 9, t = meister ? 1 : i / 8;
     const rnd = zufall(nr * 4421 + 3);
     let wahl = null;
-    for (let v = 0; v < 40 && !wahl; v++) {
+    for (let v = 0; v < (b < 10 ? 40 : 160) && !wahl; v++) {
       const felsen = []; const nf = fels0 + (t > 0.5 && fels0 ? 1 : 0);
       while (felsen.length < nf) { const c = [Math.floor(rnd() * n), Math.floor(rnd() * n)]; if (!felsen.some(f => f[0] === c[0] && f[1] === c[1])) felsen.push(c); }
       const start = [];

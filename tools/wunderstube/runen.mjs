@@ -1,4 +1,4 @@
-// Runenrätsel (Sudoku mit Symbolen) – 100 Level. Jedes Rätsel ist mit menschlichen Schlussregeln lösbar
+// Runenrätsel (Sudoku mit Symbolen) – 200 Level. Jedes Rätsel ist mit menschlichen Schlussregeln lösbar
 // (damit auch eindeutig): Stufe 1 nur „einziger Platz“/„einzige Rune“, Stufe 2 zusätzlich Block-Linie-Ausschluss,
 // Stufe 3 zusätzlich Zwillinge (nackte Paare). Aufruf: node tools/wunderstube/runen.mjs
 import { zufall, mischen, speichern } from './gemeinsam.mjs';
@@ -15,7 +15,17 @@ const BLOECKE = [
   [9, 30, 27, 2, 'Dünne Spuren'],
   [9, 28, 26, 3, 'Zwillinge'],
   [9, 26, 25, 3, 'Alte Runen'],
-  [9, 25, 23, 3, 'Die letzte Prüfung']
+  [9, 25, 23, 3, 'Die letzte Prüfung'],
+  [9, 25, 23, 3, 'Zweite Runde'],
+  [9, 24, 23, 3, 'Verwitterte Runen'],
+  [9, 24, 22, 3, 'Stille Kammern'],
+  [9, 23, 22, 3, 'Tiefe Gänge'],
+  [9, 23, 22, 3, 'Verborgene Zwillinge'],
+  [9, 23, 21, 3, 'Uralte Tafeln'],
+  [9, 22, 21, 3, 'Letzte Zeichen'],
+  [9, 22, 21, 3, 'Runenmeister'],
+  [9, 22, 21, 3, 'Das Runentor'],
+  [9, 21, 20, 3, 'Die große Prüfung']
 ];
 
 function einheiten(n) {

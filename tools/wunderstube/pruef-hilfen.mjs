@@ -22,21 +22,50 @@ export function spiegelGeloest(L, stellung) {
 }
 export const spiegelStart = L => new Map(L.spiegel.map(([x, y, s]) => [y * L.b + x, s]));
 
-// Kleinste Zahl Antippen (Brute Force über Teilmengen der drehbaren Spiegel, aufsteigend). bis = obere Grenze.
+// Kleinste Zahl Antippen (genau, Verzweigen und Begrenzen): Die Lichtstrahlen werden nacheinander verfolgt; trifft ein Strahl
+// auf einen drehbaren Spiegel, dessen Stellung noch offen ist, wird beides versucht (zuerst die Startstellung).
+// Spiegel, die kein Strahl berührt, bleiben wie sie sind. bis = obere Grenze; Ergebnis null, wenn mehr nötig wäre.
 export function spiegelMin(L, bis) {
-  const start = spiegelStart(L), dreh = L.spiegel.filter(s => !s[3]).map(([x, y]) => y * L.b + x);
-  const n = dreh.length;
-  for (let k = 0; k <= Math.min(bis, n); k++) {
-    const idx = Array.from({ length: k }, (_, i) => i);
-    for (;;) {
-      const st = new Map(start); for (const i of idx) st.set(dreh[i], 1 - st.get(dreh[i]));
-      if (spiegelGeloest(L, st)) return k;
-      let j = k - 1; while (j >= 0 && idx[j] === n - k + j) j--;
-      if (j < 0) break;
-      idx[j]++; for (let t = j + 1; t < k; t++) idx[t] = idx[t - 1] + 1;
-    }
+  const B = L.b, H = L.h, mauern = new Set(L.mauern.map(([x, y]) => y * B + x));
+  const lichter = new Set(L.lichter.map(([x, y]) => y * B + x)), ziele = new Map(L.ziele.map(([x, y, f]) => [y * B + x, f]));
+  const start = spiegelStart(L), fest = new Set(L.spiegel.filter(s => s[3]).map(([x, y]) => y * B + x));
+  const wahl = new Map(); let best = Infinity;
+  const getroffen = new Set();
+  function strahl(li, kosten) {
+    if (kosten >= best) return;
+    if (li === L.lichter.length) { if (getroffen.size === ziele.size) best = kosten; return; }
+    const [lx, ly, ld, lf] = L.lichter[li];
+    lauf(li, lx, ly, RICHT[ld], lf, kosten, 0);
   }
-  return null;
+  function lauf(li, x, y, d, lf, kosten, schritt) {
+    for (; schritt < 200; schritt++) {
+      x += d[0]; y += d[1];
+      if (x < 0 || y < 0 || x >= B || y >= H) return strahl(li + 1, kosten);
+      const q = y * B + x;
+      if (mauern.has(q) || lichter.has(q)) return strahl(li + 1, kosten);
+      if (ziele.has(q)) {
+        if (ziele.get(q) === lf && !getroffen.has(q)) { getroffen.add(q); strahl(li + 1, kosten); getroffen.delete(q); }
+        else strahl(li + 1, kosten);
+        return;
+      }
+      if (start.has(q)) {
+        let st = fest.has(q) ? start.get(q) : wahl.get(q);
+        if (st === undefined) {
+          for (const v of [start.get(q), 1 - start.get(q)]) {
+            wahl.set(q, v);
+            const nd = v === 0 ? [-d[1], -d[0]] : [d[1], d[0]];
+            lauf(li, x, y, nd, lf, kosten + (v !== start.get(q) ? 1 : 0), schritt + 1);
+            wahl.delete(q);
+          }
+          return;
+        }
+        d = st === 0 ? [-d[1], -d[0]] : [d[1], d[0]];
+      }
+    }
+    return strahl(li + 1, kosten);
+  }
+  strahl(0, 0);
+  return best <= bis ? best : null;
 }
 
 // Brunnenleitung: jedes Feld nass und kein offenes Ende?
