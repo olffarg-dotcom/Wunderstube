@@ -570,7 +570,7 @@ body.hb-mini-an #spiel .schirm { bottom: calc(58px + env(safe-area-inset-bottom)
 .r-schild { position: absolute; left: 50%; top: 7%; bottom: 19%; transform: translateX(-50%); display: flex; flex-direction: column; align-items: center; gap: 1px;
   writing-mode: vertical-rl; padding: 4px 1px; background: rgba(25, 12, 4, .82); border: 1px solid #b8914a; border-radius: 2px; max-width: 94%; overflow: hidden; justify-content: space-between; }
 .r-schild > span { transform: rotate(180deg); }
-.r-titel { font-size: 9px; line-height: 1.05; color: #f4dc98; font-family: Georgia, serif; text-align: center; }
+.r-titel { font-size: 8.5px; line-height: 1.05; color: #f4dc98; font-family: Georgia, serif; text-align: center; }
 .r-autor { font-size: 6.5px; letter-spacing: .3px; text-transform: uppercase; color: #d9b45f; font-family: Georgia, serif; text-align: center; white-space: nowrap; }
 .r-etikett { position: absolute; left: 50%; bottom: 4%; transform: translateX(-50%); min-width: 70%; text-align: center; font: bold 8.5px/1.2 Arial, sans-serif;
   color: #2b1a08; background: #efe2c4; border-radius: 2px; padding: 1px 1px; box-shadow: 0 1px 2px rgba(0,0,0,.5); white-space: nowrap; }
@@ -603,6 +603,8 @@ body.hb-mini-an #spiel .schirm { bottom: calc(58px + env(safe-area-inset-bottom)
 .buchseite .bs-titel { margin: 0; font-size: 24px; }
 .buchseite .bs-autor { margin: 2px 0 8px; font-style: italic; opacity: .8; }
 .buchseite .bs-klappe { line-height: 1.45; }
+.buchseite .bs-genre { margin: -4px 0 8px; font-size: 13px; letter-spacing: .3px; opacity: .75; }
+.autor-portrait p:not(.hinweis-klein) { line-height: 1.45; margin: 8px 0; }
 .buchseite .bs-knoepfe { display: grid; grid-template-columns: 1fr 1fr; gap: 9px; margin-top: 12px; }
 .buchseite .bs-knoepfe button { display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 9px 6px; }
 .buchseite .bs-knoepfe .klein { font-size: 12px; opacity: .8; }

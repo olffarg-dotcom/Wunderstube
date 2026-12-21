@@ -45,7 +45,7 @@
       const werke = b.werke && b.werke.length ? b.werke : [{ id: b.id, kapitel: null }];
       for (const w of werke) {
         const [von, bis] = w.kapitel || [1, 999], versatz = von - 1;
-        const werk = Object.assign({}, b, { id: w.id, paket: b.id, versatz, kurztitel: w.kurztitel || b.kurztitel || b.titel }, w.titel ? { titel: w.titel } : {}, w.jahr ? { jahr: w.jahr } : {}, w.klappentext ? { klappentext: w.klappentext } : {});
+        const werk = Object.assign({}, b, { id: w.id, paket: b.id, versatz, kurztitel: w.kurztitel || b.kurztitel || b.titel }, w.titel ? { titel: w.titel } : {}, w.jahr ? { jahr: w.jahr } : {}, w.klappentext ? { klappentext: w.klappentext } : {}, w.genre ? { genre: w.genre } : {});
         delete werk.werke;
         werk.levels = b.levels.filter(l => l.kapitel >= von && l.kapitel <= bis)
           .map(l => Object.assign({}, l, { buchId: w.id, paket: b.id, kapDatei: l.kapitel, kapitel: l.kapitel - versatz }));

@@ -29,7 +29,6 @@
     _: { bild: 'allgemein1', hoehe: 0.86 } // allgemein1–3: Vorlagen für eigene Bücher
   };
   const art = w => BUCHART[w.autorId] || BUCHART._;
-  const KURZ_AUTOR = w => (w.autor || '').split(' ').pop();
 
   // ---------- Daten ----------
   const werke = () => (window.Buecher ? Buecher.alle() : []);
@@ -65,7 +64,8 @@
   const fachHoehe = n => (B.boeden[n][1] - B.boeden[n][0]) * mass.hoehe;
   const innenBreite = () => (B.innen[1] - B.innen[0]) * mass.breite;
   const skala = () => fachHoehe(2) / 100; // Buchmaße wachsen mit der Fachhöhe
-  function dicke(id) { const w = Buecher.get(id); return Math.round((40 + Math.min(10, (w ? w.levels.length : 20) / 8)) * skala()); }
+  // Dicke nach Umfang; schmal genug, dass die Bücher wie Bücher aussehen (Florian 21.12.: Autor nicht mehr auf dem Rücken)
+  function dicke(id) { const w = Buecher.get(id); return Math.round((27 + Math.min(9, (w ? w.levels.length : 20) / 6)) * skala()); }
   const TRUHE_B = 120, TRUHE_SEITEN = 251 / 184; // Truhenbild auf die Truhe zugeschnitten (steht so auf dem Boden)
   function hoehe(id, n) { const w = Buecher.get(id); return Math.round(fachHoehe(n) * (w ? art(w).hoehe : 0.86) * (B.buchFaktor || 1)); }
   // Breite eines Eintrags auf dem Boden: stehend = Dicke, liegend/Stapel = Höhe des längsten Buchs, Truhe fest
@@ -188,7 +188,7 @@
       'aria-label': `${w.titel} von ${w.autor}${etikett ? ', ' + (p >= 100 ? 'durchgespielt' : etikett + ' gelesen') : ''}`,
       style: liegend ? `width:${h}px;height:${d}px` : `width:${d}px;height:${h}px` },
       $('span', { class: 'ruecken', style: `background-image:url(bilder/regal/ruecken_${a.bild}.webp);${liegend ? `width:${d}px;height:${h}px` : ''}` }),
-      $('span', { class: 'r-schild' }, $('span', { class: 'r-titel', text: w.kurztitel || w.titel }), $('span', { class: 'r-autor', text: KURZ_AUTOR(w) })),
+      $('span', { class: 'r-schild' }, $('span', { class: 'r-titel', text: w.kurztitel || w.titel })),
       etikett ? $('span', { class: 'r-etikett' + (p >= 100 ? ' fertig' : ''), text: etikett }) : null);
     return el;
   }
@@ -382,6 +382,7 @@
       bild ? $('div', { class: 'bs-bild', role: 'img', 'aria-label': '', style: `background-image:url('${bild}')` }) : null,
       $('h1', { class: 'bs-titel', text: w.titel }),
       $('p', { class: 'bs-autor', text: [w.autor, w.jahr].filter(Boolean).join(' · ') }),
+      w.genre ? $('p', { class: 'bs-genre', text: w.genre }) : null,
       w.klappentext ? $('p', { class: 'bs-klappe', text: w.klappentext }) : $('p', { class: 'bs-klappe leer', text: w.untertitel || '' }),
       $('div', { class: 'bs-knoepfe' },
         $('button', { class: 'haupt bs-breit', onclick: () => lesen(id, l) },
@@ -395,6 +396,8 @@
           $('span', { text: (origFrei ? '' : '🔒 ') + 'Originalhörbuch' }), $('span', { class: 'klein', text: !origFrei ? 'noch nicht freigeschaltet' : hOrig ? `zuletzt: ${hOrig.label || ''}` : 'der ganze Buchtext' })) : null,
         (w.register || []).length ? $('button', { class: 'bs-breit', onclick: () => register(w) },
           $('span', { text: '👥 Personen & Orte' }), $('span', { class: 'klein', text: 'wer war das noch?' })) : null,
+        (window.AUTOREN || {})[w.autorId] ? $('button', { class: 'bs-breit', onclick: () => autor(w.autorId) },
+          $('span', { text: '✒ Über den Autor' }), $('span', { class: 'klein', text: AUTOREN[w.autorId].leben })) : null,
         window.Kabinett ? $('button', { class: 'bs-breit', onclick: () => Kabinett.zeigen(() => buchseite(id)) },
           $('span', { text: '🏛 Kabinett' }), $('span', { class: 'klein', text: w.autor })) : null)));
   }
@@ -414,5 +417,15 @@
     document.getElementById('spiel').append(o);
   }
 
-  window.Regal = { start, buchseite, _regal: regal };
+  // Kurzporträt des Autors (buecher/autoren.js)
+  function autor(autorId) {
+    const a = (window.AUTOREN || {})[autorId]; if (!a) return;
+    const o = $('div', { class: 'overlay', role: 'dialog', 'aria-label': 'Über ' + a.name },
+      $('div', { class: 'karton register autor-portrait' }, $('h2', { text: a.name }), $('p', { class: 'hinweis-klein', text: a.leben }),
+        ...a.punkte.map(t => $('p', { text: t })),
+        $('button', { class: 'haupt', text: 'Schließen', onclick: () => o.remove() })));
+    document.getElementById('spiel').append(o);
+  }
+
+  window.Regal = { start, buchseite, autor, _regal: regal };
 })();
