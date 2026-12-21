@@ -237,7 +237,7 @@ button.haupt { background: var(--haupt-bg); color: var(--haupt-fg); font-weight:
 .bahnen-zeit { color: var(--papier); font-size: .85rem; display: flex; align-items: center; text-shadow: 0 1px 2px #000; }
 .schicht { min-height: 44px; border: 2px dashed rgba(239,228,204,.7); border-radius: 6px; display: flex; align-items: center; justify-content: center; font-size: .85rem; text-align: center; color: var(--schrift); }
 .schicht.belegt { border-style: solid; border-color: var(--rand); background: var(--flaeche); }
-.schicht.schwimmt { background: #d8e2e6; }
+.schicht.schwimmt { background: color-mix(in srgb, var(--flaeche) 70%, #4a8fc0); } /* auch im dunklen Modus lesbar (Florian 19.12.2026) */
 .schicht.falsch { border-color: var(--schlecht); background: var(--schlecht-hell); }
 .schicht.ziel { outline: 3px solid var(--gold); }
 .rollen { display: flex; gap: 6px; padding: 8px 0 4px; }
@@ -561,7 +561,8 @@ body.hb-mini-an #spiel .schirm { bottom: calc(58px + env(safe-area-inset-bottom)
 .fehler-marke span { font-size: 12px; opacity: .9; }
 @keyframes fehlerMarke { 0% { opacity: 0; transform: translate(-50%, 10px); } 15% { opacity: 1; transform: translate(-50%, 0); } 75% { opacity: 1; } 100% { opacity: 0; transform: translate(-50%, -24px); } }
 :root[data-bewegung="wenig"] .schirm.fehler-blitz, :root[data-bewegung="wenig"] .fehler-marke { animation: none; }
-.abfolge-weiter { display: block; margin: 8px auto; }
+.abfolge-nochmal { display: block; margin: 10px auto 0; }
+.abfolge-nochmal[hidden] { display: none; }
 
 /* ---------- Startseite „Meine Bibliothek“ (js/regal.js) ---------- */
 .schirm.bibliothek { background: #2a1a0e; color: #f3e6c8; align-items: center; overflow: hidden; }

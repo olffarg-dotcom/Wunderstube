@@ -16,33 +16,27 @@
       this.karten = ctx.mischen(sd.bewegungen.map((t, i) => ({ t, i })));
       this.els = this.karten.map(k => $('button', { class: 'karte bewegung', text: k.t, onclick: () => this.tippen(k.i) }));
       this.elKarten.append(...this.els);
-      feld.append(this.elStatus, this.elKarten);
+      // Wiederholen: Abfolge des Durchgangs noch einmal ansehen (ohne Fehlerpunkt; Eingabe beginnt neu)
+      this.elNochmal = $('button', { class: 'abfolge-nochmal', text: '↻ Wiederholen', hidden: true, onclick: () => { if (!this.sperre) this.vorfuehren(); } });
+      feld.append(this.elStatus, this.elKarten, this.elNochmal);
       this.vorfuehren();
     }
     get laenge() { return this.sd.runden[this.runde]; }
-    weiterTippen(i) {
-      return new Promise(ok => {
-        const k = $('button', { class: 'haupt abfolge-weiter', text: i + 1 < this.laenge ? `Weiter (${i + 1}/${this.laenge})` : 'Fertig angesehen',
-          onclick: () => { k.remove(); ok(); } });
-        this.elStatus.after(k);
-      });
-    }
     el(i) { return this.els[this.karten.findIndex(k => k.i === i)]; }
     async vorfuehren() {
-      this.sperre = true; this.eingabe = 0;
+      this.sperre = true; this.eingabe = 0; this.elNochmal.hidden = true;
       this.elStatus.textContent = `Durchgang ${this.runde + 1}/${this.sd.runden.length}: Sieh genau hin …`;
       this.els.forEach(e => e.classList.remove('fest'));
       await warte(700);
       for (let i = 0; i < this.laenge; i++) {
         while (this.ctx.pausiert) { if (this.weg) return; await warte(200); }
         const e = this.el(i); e.classList.add('leuchten');
-        if (this.ctx.ruhig) await this.weiterTippen(i); // Ruhige Fahrt: jede Karte bleibt, bis man weitertippt
-        else await warte(this.dauer);
+        await warte(this.dauer); // läuft von selbst durch (Florian 19.12.2026: kein Weiter-Knopf je Karte)
         e.classList.remove('leuchten');
         await warte(250);
       }
       if (this.weg) return;
-      this.sperre = false;
+      this.sperre = false; this.elNochmal.hidden = false;
       this.elStatus.textContent = `Jetzt du: Tippe die ${this.laenge} ${this.sd.wort || 'Bewegungen'} in derselben Reihenfolge an.`;
     }
     tippen(i) {
@@ -50,7 +44,7 @@
       if (i === this.eingabe) {
         this.el(i).classList.add('fest'); this.eingabe++;
         if (this.eingabe >= this.laenge) {
-          this.runde++; this.sperre = true;
+          this.runde++; this.sperre = true; this.elNochmal.hidden = true;
           if (this.runde >= this.sd.runden.length) setTimeout(() => this.ctx.fertig(), 600);
           else { this.ctx.meldung('Richtig! Nächster Durchgang', 1200); setTimeout(() => this.vorfuehren(), 1200); }
         }
