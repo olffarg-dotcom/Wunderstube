@@ -1,0 +1,133 @@
+{
+ "id": "du_l09",
+ "kapitel": 8,
+ "kapitelTitel": "Der Hügel",
+ "level": 1,
+ "titel": "Wilburs Tagebuch",
+ "buch": "Das Grauen von Dunwich (H. P. Lovecraft)",
+ "bild": "buecher/lovecraft/bilder/du_09_wilburs-tagebuch.webp",
+ "szene": "Ein paar Tage vor dem Ausbruch, in Arkham: Dr. Armitage saß seit Wochen über Wilburs Tagebuch. Es war in lauter fremden Zeichen geschrieben, und kein Gelehrter konnte es lesen. Armitage dachte nach. Wer so viel schreibt, tut das in seiner eigenen Sprache! Es war also eine Geheimschrift. Am Abend des 2. September las er zum ersten Mal einen ganzen Abschnitt. Was da stand, ließ ihm die Hände zittern.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "entziffern",
+   "aufgabe": "Entziffere einen Satz aus Wilburs Tagebuch. Einige Buchstaben hat Armitage schon gefunden.",
+   "geheim": "ΛΣΔ ΞΦΘ ΛЖЮЯЩΔΘ ΓΔЖΛΔΘ ΨΔΩΠΔΘ",
+   "bekannt": {
+    "Σ": "I",
+    "Φ": "O",
+    "Ψ": "H",
+    "Ω": "L",
+    "Γ": "W",
+    "Ж": "R",
+    "Ю": "A",
+    "Я": "U",
+    "Щ": "ß"
+   },
+   "schritte": [
+    {
+     "frage": "Dieses Zeichen kommt am häufigsten vor, sechsmal. Welcher Buchstabe ist im Deutschen am häufigsten?",
+     "zeigen": "Δ",
+     "optionen": [
+      "E",
+      "S",
+      "T"
+     ],
+     "richtig": 0,
+     "neu": {
+      "Δ": "E"
+     },
+     "erklaerung": "Das E ist im Deutschen der häufigste Buchstabe."
+    },
+    {
+     "frage": "Vier der fünf Wörter enden mit demselben Zeichen. Welcher Buchstabe ist es?",
+     "zeigen": "ΨΔΩΠΔΘ",
+     "optionen": [
+      "N",
+      "R",
+      "S"
+     ],
+     "richtig": 0,
+     "neu": {
+      "Θ": "N"
+     },
+     "erklaerung": "Es ist das N: Sehr viele deutsche Wörter enden auf „en“."
+    },
+    {
+     "frage": "Dieses Zeichen steht vor „ie“ und mitten im vierten Wort. Welcher Buchstabe passt an beiden Stellen?",
+     "zeigen": "ΛΣΔ ΓΔЖΛΔΘ",
+     "optionen": [
+      "D",
+      "S",
+      "W"
+     ],
+     "richtig": 0,
+     "neu": {
+      "Λ": "D"
+     },
+     "erklaerung": "Es ist das D: „die“ und „werden“."
+    },
+    {
+     "frage": "Welcher Buchstabe fehlt am Anfang?",
+     "zeigen": "ΞΦΘ",
+     "optionen": [
+      "V",
+      "T",
+      "M"
+     ],
+     "richtig": 0,
+     "neu": {
+      "Ξ": "V"
+     },
+     "erklaerung": "Es ist das V: „von“."
+    },
+    {
+     "frage": "Nur noch ein Zeichen ist unbekannt. Welcher Buchstabe passt in den Satz?",
+     "zeigen": "ΨΔΩΠΔΘ",
+     "optionen": [
+      "F",
+      "L",
+      "M"
+     ],
+     "richtig": 0,
+     "neu": {
+      "Π": "F"
+     },
+     "erklaerung": "Es ist das F: „helfen“."
+    }
+   ],
+   "klartext": "„Die von draußen werden helfen“",
+   "schluessel": {
+    "Δ": "E",
+    "Θ": "N",
+    "Λ": "D",
+    "Ξ": "V",
+    "Π": "F",
+    "Σ": "I",
+    "Φ": "O",
+    "Ψ": "H",
+    "Ω": "L",
+    "Γ": "W",
+    "Ж": "R",
+    "Ю": "A",
+    "Я": "U",
+    "Щ": "ß"
+   },
+   "tipps": [
+    "† Tippe ein Zeichen an, um es zu zählen. Probiere jeden Buchstaben an allen Stellen aus."
+   ],
+   "notiz": "Wilbur hatte mit dreieinhalb Jahren geschrieben: »Die von draußen werden helfen, aber sie können keinen Körper annehmen ohne Menschenblut.« Und über das Ding im Haus: »Das oben ist mir weiter voraus als ich gedacht hab«. »Das oben sieht aus als wird es die richtige Form haben.« Er fragte sich sogar, »wie ich aussehen werde wenn die Erde abgeräumt ist und keine Erdwesen mehr drauf sind«. Armitage steckte seine Notizen in einen Umschlag. Nicht einmal seine Frau durfte sie lesen."
+  }
+ ],
+ "aufloesung": "Armitage las Tag und Nacht. Seine Frau brachte ihm Essen, er rührte es kaum an. Wilbur und sein Großvater hatten Wesen von draußen auf die Erde holen wollen. Dann sollte die Erde „abgeräumt“ werden: keine Menschen mehr, keine Tiere, keine Pflanzen. Und im Obergeschoss wuchs etwas heran, das ihnen dabei helfen sollte. Als Armitage fertig war, brach er zusammen. »Aber was, in Gottes Namen, können wir tun?«",
+ "belohnung": {
+  "ep": 180,
+  "perlen": 18,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Vigenère",
+  "text": "Blaise de Vigenère beschrieb im 16. Jahrhundert eine Geheimschrift mit einem Schlüsselwort. Fast dreihundert Jahre galt sie als unlösbar. Armitage liest im Buch auch bei ihm nach."
+ },
+ "bildLoesung": "buecher/lovecraft/bilder/du_09b_der-umschlag.webp"
+}

@@ -1,0 +1,92 @@
+{
+ "id": "ct_l02",
+ "kapitel": 1,
+ "kapitelTitel": "Das Grauen in Ton",
+ "level": 2,
+ "titel": "Der Bildhauer Wilcox",
+ "buch": "Der Ruf des Cthulhu (H. P. Lovecraft)",
+ "bild": "buecher/lovecraft/bilder/ct_02_der-bildhauer-wilcox.webp",
+ "szene": "Das Manuskript erzählte eine seltsame Geschichte. Im Frühjahr 1925 hatte in der Nacht leicht die Erde gebebt. Am nächsten Tag stand der junge Bildhauer Henry Wilcox beim Professor. Das Relief in seiner Hand war noch feucht. Er hatte es im Schlaf geformt! »Neu ist es in der Tat«, sagte er, »denn ich habe es letzte Nacht in einem Traum von fremden Städten gemacht«. Von da an kam er jeden Tag und erzählte seine Träume. Doch eines Tages blieb er aus.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Bringe Wilcox’ Geschichte in die richtige Reihenfolge.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Nachts bebt leicht die Erde"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Wilcox träumt und formt das Relief"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Er zeigt dem Professor die feuchte Tafel"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Er kommt täglich und erzählt seine Träume"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Er liegt im Fieber und redet von einem riesigen Ding"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Das Fieber ist fort, und er weiß von nichts mehr"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 4,
+   "tipps": [
+    "† Der Ton war noch feucht, als der Professor ihn sah. Der Traum kam also in der Nacht davor."
+   ],
+   "notiz": "Wilcox kam am 1. März 1925. In der Nacht zuvor hatte es »ein leichtes Erdbeben gegeben, das stärkste, das man in Neuengland seit einigen Jahren verspürt hatte«. Den Ruf aus der Tiefe schrieb er so auf: »Cthulhu fhtagn«. Zwei Laute kamen am häufigsten vor: »Cthulhu« und »R'lyeh«. Nach der Genesung hatte er »ganz gewöhnliche Traumbilder«, und der Professor schrieb sie nicht mehr auf."
+  }
+ ],
+ "aufloesung": "Im Traum sah Wilcox riesige Städte aus Steinblöcken, von denen grüner Schleim troff. Aus der Tiefe rief eine Stimme, die keine Stimme war. Am 23. März bekam er Fieber. Er sprach von einem Ding, »meilenhoch«, das umherstapfte. Am 2. April gegen drei Uhr nachmittags war alles vorbei. Wilcox setzte sich im Bett auf und staunte, dass er zu Hause war. Seine seltsamen Träume kamen nie wieder.",
+ "belohnung": {
+  "ep": 110,
+  "perlen": 11,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Wie spricht man Cthulhu?",
+  "text": "Lovecraft wollte einen Namen, den Menschen eigentlich nicht aussprechen können. Auf Deutsch sagt man meist „Ktulu“."
+ },
+ "bildLoesung": "buecher/lovecraft/bilder/ct_02b_die-stadt-im-traum.webp"
+}

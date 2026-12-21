@@ -1,0 +1,154 @@
+{
+ "id": "in_l09",
+ "kapitel": 11,
+ "kapitelTitel": "Zadoks Geschichte",
+ "level": 3,
+ "titel": "Was Zadok auf dem Riff sah",
+ "buch": "Schatten über Innsmouth (H. P. Lovecraft)",
+ "bild": "buecher/lovecraft/bilder/in_09_zadok-auf-dem-dach.webp",
+ "szene": "»Fängst an zu sehn, he?«, kicherte Zadok. Aber ihm liefen Tränen in den Bart. Als Kind hatte er nachts oben im Haus gesessen, in einem kleinen Türmchen auf dem Dach. Er hatte das Fernrohr seines Vaters dabei. So hatte er es gesehen: Draußen auf dem Riff wimmelte es von Gestalten. Es waren keine Menschen. Kaum ging der Mond auf, sprangen sie ins Wasser.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Was sah Zadok als Junge vom Dach aus? Finde fünf Dinge.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "Schiffsfernrohr",
+     "x": 66.0,
+     "y": 55.5,
+     "r": 13.3,
+     "flaechen": [
+      {
+       "x": 43,
+       "y": 48,
+       "w": 46,
+       "h": 15
+      },
+      {
+       "x": 50,
+       "y": 63,
+       "w": 38,
+       "h": 27
+      }
+     ]
+    },
+    {
+     "id": "z2",
+     "name": "Teufelsriff",
+     "x": 47.5,
+     "y": 36.5,
+     "r": 13.3,
+     "flaechen": [
+      {
+       "x": 33,
+       "y": 29,
+       "w": 29,
+       "h": 15
+      }
+     ]
+    },
+    {
+     "id": "z3",
+     "name": "Obeds Ruderboot",
+     "x": 52.5,
+     "y": 46.5,
+     "r": 3,
+     "flaechen": [
+      {
+       "x": 37,
+       "y": 45,
+       "w": 31,
+       "h": 3
+      },
+      {
+       "x": 37,
+       "y": 45,
+       "w": 26,
+       "h": 7
+      }
+     ]
+    },
+    {
+     "id": "z4",
+     "name": "Aufgehender Mond",
+     "x": 80.0,
+     "y": 32.5,
+     "r": 7.0,
+     "flaechen": [
+      {
+       "x": 73,
+       "y": 28,
+       "w": 14,
+       "h": 9
+      }
+     ]
+    },
+    {
+     "id": "z5",
+     "name": "Gestalt, die ins Wasser taucht",
+     "x": 73.0,
+     "y": 41.1,
+     "r": 6.9,
+     "flaechen": [
+      {
+       "x": 64,
+       "y": 37.2,
+       "w": 18,
+       "h": 7.8
+      }
+     ]
+    }
+   ],
+   "stoerer": [
+    {
+     "name": "Der kleine Zadok",
+     "x": 33.0,
+     "y": 73.5,
+     "r": 15.0,
+     "flaechen": [
+      {
+       "x": 18,
+       "y": 55,
+       "w": 30,
+       "h": 37
+      }
+     ]
+    },
+    {
+     "name": "Eine Laterne",
+     "x": 41.5,
+     "y": 86.0,
+     "r": 5.5,
+     "flaechen": [
+      {
+       "x": 36,
+       "y": 79,
+       "w": 11,
+       "h": 14
+      }
+     ]
+    }
+   ],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Hier ist nichts Gesuchtes.",
+   "tipps": [
+    "† Das Fernrohr steht beim Jungen. Alles andere ist draußen auf dem Meer."
+   ],
+   "notiz": "Der kleine Zadok sah, »wie das Riff dicht voll Gestalten wimmelte, die schnell runtertauchten, sobald der Mond aufging«. In der Schreckensnacht kletterte sein Vater aus dem Fenster, um Hilfe zu holen. Zadok hat »nie wieder was von« ihm gehört. »Wir mussten alle den Eid des Dagon schwören«, sagte er. Das Schlimmste aber komme erst noch: »es is' nich', was die Fischteufel getan ham, sondern was sie tun wer'n!« Als der Reisende aufs Meer blickte, war da nichts. Und Zadok war fort."
+  }
+ ],
+ "aufloesung": "Zadok erzählte es damals einem Mann aus dem Rat der Stadt. Obed kam ins Gefängnis. Doch dann, in einer Nacht im Jahr 1846, stiegen die Wesen aus dem Meer. Am Morgen fehlte die halbe Stadt. Das war die „Seuche“! Wer übrig war, musste schwören zu schweigen. Plötzlich starrte Zadok aufs Wasser und schrie gellend auf. »Sie ham uns gesehn – raus, um dein Leben!« Dann rannte er davon.",
+ "belohnung": {
+  "ep": 180,
+  "perlen": 18,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Dachlaterne",
+  "text": "Ein kleiner Aufbau mit Fenstern oben auf dem Dach. Er bringt Licht ins Haus, und man kann weit sehen. Manche Häuser an der Küste haben auch einen Laufgang auf dem Dach, den „Witwensteg“."
+ },
+ "bildLoesung": "buecher/lovecraft/bilder/in_09b_zadok-flieht.webp"
+}

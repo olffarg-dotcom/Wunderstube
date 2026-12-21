@@ -1,0 +1,91 @@
+{
+ "id": "in_l05",
+ "kapitel": 10,
+ "kapitelTitel": "Die stille Stadt",
+ "level": 2,
+ "titel": "Der Ladenjunge zeichnet eine Karte",
+ "buch": "Schatten über Innsmouth (H. P. Lovecraft)",
+ "bild": "buecher/lovecraft/bilder/in_05_der-ladenjunge.webp",
+ "szene": "Am großen Platz gab es einen Lebensmittelladen. Darin stand ein Junge von siebzehn Jahren, und er war nicht von hier. Wie froh er war, mit jemandem reden zu können! Er arbeitete in Innsmouth, aber mochte die Stadt nicht. Manche Gegenden waren für Fremde gefährlich, flüsterte er. Einige Besucher waren schon verschwunden. Er nahm einen Stift und zeichnete dem Reisenden einen Stadtplan.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Der Ladenjunge zeichnet eine Karte. Wo kannst du dich umsehen, und wo nicht?",
+   "tafeln": [
+    {
+     "id": "t1",
+     "name": "Hier kannst du dich umsehen"
+    },
+    {
+     "id": "t2",
+     "name": "Hier bleibst du besser weg"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Die alten Wohnstraßen im Westen",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Die Läden am großen Platz",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Die Marsh-Raffinerie",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Die Halle des Dagon-Ordens",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Die Kirchen, in denen noch gesungen wird",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 5,
+   "zuglimitPuffer": 3,
+   "tipps": [
+    "† Fremde sind überall unerwünscht, wo sich die Leute von Innsmouth treffen oder ihr Gold machen."
+   ],
+   "notiz": "Westlich der Hauptstraße »lägen die schönen alten Wohnstraßen«. Am Platz gab es »vielleicht ein Dutzend Läden«. »Gewisse Stellen seien fast verbotenes Gebiet«: Man dürfe sich »nicht lange bei der Marsh-Raffinerie aufhalten oder bei einer der noch benutzten Kirchen oder bei der Säulenhalle des Dagon-Ordens«. Die Augen der Leute sah man »nie geschlossen«. »Es sei schauerlich, sie nachts in ihren Kirchen singen zu hören«. Der Reisende kaufte Cracker und Ingwerwaffeln und bedankte sich für den Plan."
+  }
+ ],
+ "aufloesung": "Der Junge erzählte noch mehr. Die Leute hier schwammen gern bis hinaus zum Teufelsriff, um die Wette. Alte Leute sah man fast nie. Wo waren sie? Manche sagten: eingesperrt, hinter vernagelten Fenstern, weil sie so schlimm aussahen. Nur einer würde darüber reden, der alte Zadok Allen. Er war 96 Jahre alt und trank zu viel. Aber mit ihm solle man sich lieber nicht sehen lassen.",
+ "belohnung": {
+  "ep": 140,
+  "perlen": 14,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Ladenkette",
+  "text": "Viele Läden mit demselben Namen, die einer Firma gehören. In den 1920er Jahren breiteten sie sich in Amerika schnell aus. First National, die Kette aus dem Buch, gab es wirklich."
+ },
+ "bildLoesung": "buecher/lovecraft/bilder/in_05b_vernagelte-fenster.webp"
+}

@@ -62,7 +62,8 @@
 
   class Entziffern {
     constructor(feld, sd, ctx) {
-      this.sd = sd; this.ctx = ctx; this.nr = 0; this.bekannt = {}; this.weg = new Set(); this.markiert = null;
+      this.sd = sd; this.ctx = ctx; this.nr = 0; this.bekannt = { ...(sd.bekannt || {}) }; // bekannt: schon vorgegebene Buchstaben
+       this.weg = new Set(); this.markiert = null;
       this.folge = zeichen(sd.geheim);
       this.elSchrift = $('div', { class: 'geheimschrift', 'aria-label': 'Geheimschrift' });
       this.elZaehl = $('div', { class: 'hinweis-klein zaehlung', role: 'status', text: 'Tippe ein Zeichen an, um es zu zählen.' });
@@ -72,15 +73,18 @@
     }
     anzahl(z) { return this.folge.filter(x => x === z).length; }
     schrift() {
-      this.elSchrift.replaceChildren(...this.folge.map(z => {
+      const kasten = z => {
         const b = this.bekannt[z];
         return roh('span', { class: 'gz' + (b ? ' bekannt' : '') + (this.markiert === z ? ' markiert' : ''),
           onclick: () => { this.markiert = this.markiert === z ? null : z; this.schrift();
             this.elZaehl.textContent = this.markiert ? `Zeichen ${z}${b ? ' (= ' + b + ')' : ''}: ${this.anzahl(z)}-mal` : 'Tippe ein Zeichen an, um es zu zählen.'; } }, b || z);
-      }));
+      };
+      // Mit Leerzeichen: jedes Wort bleibt beim Umbruch zusammen
+      const worte = this.sd.geheim.split(' ');
+      this.elSchrift.replaceChildren(...(worte.length > 1 ? worte.map(w => $('span', { class: 'gz-wort' }, zeichen(w).map(kasten))) : this.folge.map(kasten)));
     }
     gruppe(s) { // ein Ausschnitt der Schrift mit schon bekannten Buchstaben
-      return $('div', { class: 'geheim-gruppe' }, ...zeichen(s).map(z => roh('span', { class: 'gz' + (this.bekannt[z] ? ' bekannt' : '') }, this.bekannt[z] || z)));
+      return $('div', { class: 'geheim-gruppe' }, ...zeichen(s).map(z => z === ' ' ? roh('span', {}, '\u2003') : roh('span', { class: 'gz' + (this.bekannt[z] ? ' bekannt' : '') }, this.bekannt[z] || z)));
     }
     frage() {
       const st = this.sd.schritte[this.nr];
@@ -101,13 +105,14 @@
     }
     ende() {
       // Die übrigen Zeichen findet Legrand ebenso – jetzt ist alles lesbar.
+      const rest = Object.keys(this.sd.schluessel || {}).some(z => !this.bekannt[z]);
       Object.assign(this.bekannt, this.sd.schluessel || {});
       this.markiert = null; this.schrift();
       const tabelle = $('div', { class: 'schluessel' }, ...Object.entries(this.sd.schluessel || {}).sort((a, b) => a[1].localeCompare(b[1]))
         .map(([z, b]) => $('span', {}, roh('b', {}, z), ' = ' + b)));
-      this.elZaehl.textContent = 'Die übrigen Zeichen ergeben sich ebenso.';
+      this.elZaehl.textContent = rest ? 'Die übrigen Zeichen ergeben sich ebenso.' : 'Jetzt sind alle Zeichen bekannt.';
       this.elFrage.replaceChildren($('p', { text: 'Der Schlüssel:' }), tabelle,
-        $('p', { class: 'klartext', text: this.sd.klartext }), $('p', { class: 'deutsch', text: '„' + this.sd.deutsch + '“' }),
+        $('p', { class: 'klartext', text: this.sd.klartext }), ...(this.sd.deutsch ? [$('p', { class: 'deutsch', text: '„' + this.sd.deutsch + '“' })] : []),
         $('button', { class: 'haupt', text: 'Weiter', onclick: () => this.ctx.fertig() }));
     }
     tipp2() {

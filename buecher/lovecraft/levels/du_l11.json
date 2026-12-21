@@ -1,0 +1,138 @@
+{
+ "id": "du_l11",
+ "kapitel": 8,
+ "kapitelTitel": "Der Hügel",
+ "level": 3,
+ "titel": "Die Schneise",
+ "buch": "Das Grauen von Dunwich (H. P. Lovecraft)",
+ "bild": "buecher/lovecraft/bilder/du_11_die-schneise.webp",
+ "szene": "Am Samstag kam ein Gewitter. Danach rannte ein Dutzend Männer die Straße herunter, weinend und schreiend. »Es is' wieder unterwegs, un' diesmal am Tag!« Am Telefon hatten sie alles mitgehört. Bäume bogen sich, und niemand stand dahinter. Ein Zaun knickte um. Dann rief Sally vom Hof der Bishops: »O Hilfe, das Haus stürzt ein!« Danach war es still in der Leitung.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Führe die Männer auf der Abkürzung zum Hof der Bishops.",
+   "breite": 7,
+   "hoehe": 10,
+   "wegpunkte": [
+    {
+     "x": 0,
+     "y": 9,
+     "name": "Untere Wiese"
+    },
+    {
+     "x": 3,
+     "y": 7,
+     "name": "Flache Stelle im Bach"
+    },
+    {
+     "x": 1,
+     "y": 4,
+     "name": "Mähwiese"
+    },
+    {
+     "x": 4,
+     "y": 3,
+     "name": "Waldstück"
+    },
+    {
+     "x": 6,
+     "y": 0,
+     "name": "Obere Straße"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 1,
+     "y": 7,
+     "kurz": "T",
+     "name": "Tiefes Wasser"
+    },
+    {
+     "x": 2,
+     "y": 7,
+     "kurz": "T",
+     "name": "Tiefes Wasser"
+    },
+    {
+     "x": 4,
+     "y": 7,
+     "kurz": "T",
+     "name": "Tiefes Wasser"
+    },
+    {
+     "x": 5,
+     "y": 7,
+     "kurz": "T",
+     "name": "Tiefes Wasser"
+    },
+    {
+     "x": 3,
+     "y": 5,
+     "kurz": "S",
+     "name": "Die Schlucht"
+    },
+    {
+     "x": 4,
+     "y": 5,
+     "kurz": "S",
+     "name": "Die Schlucht"
+    },
+    {
+     "x": 5,
+     "y": 5,
+     "kurz": "S",
+     "name": "Die Schlucht"
+    },
+    {
+     "x": 2,
+     "y": 5,
+     "kurz": "S",
+     "name": "Die Schlucht"
+    },
+    {
+     "x": 2,
+     "y": 3,
+     "kurz": "B",
+     "name": "Umgestürzte Bäume"
+    },
+    {
+     "x": 4,
+     "y": 1,
+     "kurz": "B",
+     "name": "Umgestürzte Bäume"
+    },
+    {
+     "x": 5,
+     "y": 1,
+     "kurz": "B",
+     "name": "Umgestürzte Bäume"
+    },
+    {
+     "x": 5,
+     "y": 2,
+     "kurz": "B",
+     "name": "Umgestürzte Bäume"
+    }
+   ],
+   "zuglimitPuffer": 4,
+   "rasterHinweis": "† Gegend frei gezeichnet",
+   "tipps": [
+    "† Durch den Bach kommt ihr nur an der flachen Stelle. Danach haltet euch links, weg von der Schlucht."
+   ],
+   "minZuege": 19,
+   "notiz": "Earl Sawyer kannte den schnellsten Weg: »quer über die untere Wiese«, »an der flachen Stelle durch den Bach«, dann »durch Carriers Mähwiese un' das Waldstück dahinter«. »Da kommt man auf die obere Straße raus«. Einmal lief Armitage falsch, da ging Joe Osborn voraus. Armitage machte den Leuten Mut: »dieses Ding ist ein Ding der Hexerei und muss mit denselben Mitteln niedergerungen werden«. »Es ist unsichtbar – ich wusste, dass es das sein würde«."
+  }
+ ],
+ "aufloesung": "Als sie die Straße erreichten, kam die Sonne heraus. Vom Hof der Bishops war nichts übrig, und niemand hatte überlebt. »Wir müssen ihm folgen, Leute«, sagte Armitage ruhig. Er glaubte, den richtigen Spruch zu kennen. Also gingen sie weiter, immer neben den Spuren her. Die führten zum Sentinel Hill, zu dem Berg mit dem Altarstein. Etwas, so groß wie ein Haus, war dort hinaufgekrochen. Und man konnte es nicht sehen.",
+ "belohnung": {
+  "ep": 200,
+  "perlen": 20,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Warum ist es unsichtbar?",
+  "text": "Wir sehen Dinge, weil Licht von ihnen in unser Auge fällt. Armitage sagt später über das Ding, es sei kaum aus dem Stoff gemacht, den wir kennen."
+ },
+ "bildLoesung": "buecher/lovecraft/bilder/du_11b_spuren-zum-huegel.webp"
+}

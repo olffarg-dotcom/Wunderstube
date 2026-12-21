@@ -443,6 +443,7 @@ html[data-bewegung="wenig"] *, html[data-bewegung="wenig"] *::before, html[data-
 .geheimschrift { display: flex; flex-wrap: wrap; gap: 1px; font-family: 'Courier New', monospace; font-size: 17px; line-height: 1.5;
   background: #f1e3c4; color: #5a1e12; border: 2px solid var(--rand); border-radius: 6px; padding: 8px; margin-top: 6px; word-break: break-all; }
 .geheimschrift .gz, .geheim-gruppe .gz { min-width: .7em; text-align: center; cursor: pointer; border-radius: 3px; }
+.gz-wort { display: inline-flex; gap: 1px; margin-right: 1em; }
 .gz.bekannt { color: #1d3f6e; font-weight: bold; }
 .gz.markiert { background: var(--gold); color: #000; }
 .zaehlung { margin: 4px 0 0; min-height: 1.4em; background: var(--glas); border-radius: 4px; padding: 2px 8px; }

@@ -10,5 +10,9 @@ Buecher.verzeichnis([
   { id: 'maelstroem', titel: 'Hinab in den Maelström', autor: 'Edgar Allan Poe', autorId: 'poe' },
   { id: 'schatzinsel', titel: 'Die Schatzinsel', autor: 'Robert Louis Stevenson', autorId: 'stevenson' },
   { id: 'silbersee', titel: 'Der Schatz im Silbersee', autor: 'Karl May', autorId: 'may' },
-  { id: 'zeitmaschine', titel: 'Die Zeitmaschine', autor: 'H. G. Wells', autorId: 'wells' }
+  { id: 'zeitmaschine', titel: 'Die Zeitmaschine', autor: 'H. G. Wells', autorId: 'wells' },
+  { id: 'cthulhu', titel: 'Der Ruf des Cthulhu', autor: 'H. P. Lovecraft', autorId: 'lovecraft' },
+  { id: 'farbe', titel: 'Die Farbe aus dem All', autor: 'H. P. Lovecraft', autorId: 'lovecraft' },
+  { id: 'dunwich', titel: 'Das Grauen von Dunwich', autor: 'H. P. Lovecraft', autorId: 'lovecraft' },
+  { id: 'innsmouth', titel: 'Schatten über Innsmouth', autor: 'H. P. Lovecraft', autorId: 'lovecraft' }
 ]);

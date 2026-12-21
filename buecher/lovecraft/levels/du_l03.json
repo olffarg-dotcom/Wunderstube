@@ -1,0 +1,100 @@
+{
+ "id": "du_l03",
+ "kapitel": 6,
+ "kapitelTitel": "Das vernagelte Haus",
+ "level": 3,
+ "titel": "Das vernagelte Haus",
+ "buch": "Das Grauen von Dunwich (H. P. Lovecraft)",
+ "bild": "buecher/lovecraft/bilder/du_03_das-vernagelte-haus.webp",
+ "szene": "Der alte Whateley zimmerte und zimmerte. Er baute das leere Obergeschoss seines Hauses aus. Aber dann nagelte er dort alle Fenster mit Brettern zu! Aus einem Fenster machte er eine dicke Bohlentür. Zu ihr führte vom Boden ein langer Laufsteg hinauf. Niemand durfte nach oben. Ein Fischhändler hörte über sich ein Stampfen, wie von einem Pferd. Als er die Tür zur Treppe öffnen wollte, wurde Lavinia ganz blass.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Bei den Whateleys stimmt etwas nicht. Ordne die Hinweise.",
+   "tafeln": [
+    {
+     "id": "t1",
+     "name": "Das stimmt mit dem Haus nicht"
+    },
+    {
+     "id": "t2",
+     "name": "Das stimmt mit dem Vieh nicht"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Alle oberen Fenster sind vernagelt",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Es stampft im Obergeschoss",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Es riecht wie bei den Steinkreisen",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Er kauft immer neue Kühe, aber die Herde wächst nie",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Er bezahlt mit uralten Goldstücken",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Die Tiere sind blutarm und haben seltsame Wunden",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 3,
+   "tipps": [
+    "† Zum Vieh gehört auch, womit der Alte es bezahlt."
+   ],
+   "notiz": "Bald versicherte Earl Sawyer, so einen Gestank habe er »in seinem ganzen Leben noch nie gerochen«, »außer in der Nähe« der Steinkreise auf den Hügeln. Wer die Herde heimlich zählte, fand »nie mehr als zehn oder zwölf blutarme« Tiere. Sein Vieh bezahlte der alte Whateley »stets mit Goldstücken von äußerst altem Datum«. Reporter schrieben über den Hof. Die Leute in Dunwich lasen es »und grinsten über die offensichtlichen Fehler«. Doch über das Gold wunderten sie sich nicht."
+  }
+ ],
+ "aufloesung": "Die Männer im Laden zählten eins und eins zusammen. Der Steg. Die Tür. Die Kühe, die verschwanden. Etwas wohnte dort oben, und es hatte Hunger. Zehn Jahre später schlugen Wilbur und sein Großvater alle Wände im Obergeschoss heraus, sogar den Dachboden. Jetzt gab es dort nur noch einen einzigen riesigen Raum. Warum brauchte jemand so viel Platz?",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 12,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Steinkreise",
+  "text": "In Dunwich stehen sie auf den Hügeln. Das Volk der Pocumtuck, von dem das Buch spricht, gab es wirklich, es lebte im Westen von Massachusetts. Die Steinkreise hat Lovecraft erfunden."
+ },
+ "bildLoesung": "buecher/lovecraft/bilder/du_03b_ein-riesiger-raum.webp"
+}

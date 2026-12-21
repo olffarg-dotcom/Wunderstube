@@ -1,0 +1,90 @@
+{
+ "id": "du_l05",
+ "kapitel": 7,
+ "kapitelTitel": "Das Grauen bricht los",
+ "level": 1,
+ "titel": "Das verbotene Buch",
+ "buch": "Das Grauen von Dunwich (H. P. Lovecraft)",
+ "bild": "buecher/lovecraft/bilder/du_05_das-verbotene-buch.webp",
+ "szene": "Im Winter kam ein fast acht Fuß großer Mann nach Arkham. Der Wachhund der Universität zerrte wie rasend an seiner Kette. Der Mann war Wilbur, und er wollte das Necronomicon sehen. In dem Buch stand die Seite 751, die in seinem fehlte. Der Bibliothekar Dr. Armitage sah ihm über die Schulter und las mit. Ihm wurde eiskalt. Dann sagte Wilbur: »ich muss das Buch mit heimnehmen.«",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "ueberzeugen",
+   "aufgabe": "Hilf Dr. Armitage, bei seinem Nein zu bleiben.",
+   "gegenueber": "Wilbur Whateley",
+   "anzeige": "Armitages Entschluss†",
+   "stufen": [
+    "unsicher†",
+    "fester†",
+    "steht fest†"
+   ],
+   "reaktion": "† Wilbur streckt schon die Hand nach dem Buch aus.",
+   "runden": [
+    {
+     "einwand": "Ich muss zu Hause etwas ausprobieren.†",
+     "karten": [
+      {
+       "text": "Gerade das macht mir Sorgen. Was in diesem Buch steht, bedroht die ganze Welt.",
+       "richtig": true
+      },
+      {
+       "text": "† Dann viel Spaß dabei!"
+      },
+      {
+       "text": "† Das geht nur mit einer Büchereikarte."
+      }
+     ],
+     "antwort": "† Wilbur schiebt das Buch nur widerwillig zurück."
+    },
+    {
+     "einwand": "Ich passe gut darauf auf.†",
+     "karten": [
+      {
+       "text": "Es liegt aus gutem Grund unter Schloss und Riegel.",
+       "richtig": true
+      },
+      {
+       "text": "† Dann nehmen Sie es ruhig mit."
+      },
+      {
+       "text": "† Es ist sehr schwer."
+      }
+     ],
+     "antwort": "† Wilbur überlegt."
+    },
+    {
+     "einwand": "Dann frage ich eben in Harvard.†",
+     "karten": [
+      {
+       "text": "Dann warne ich die Leute in Harvard.",
+       "richtig": true
+      },
+      {
+       "text": "† Dort ist es bestimmt billiger."
+      },
+      {
+       "text": "† Harvard hat heute geschlossen."
+      }
+     ],
+     "antwort": "† Wilbur geht ohne das Buch."
+    }
+   ],
+   "tipps": [
+    "† Armitage hat gelesen, was in dem Buch steht. Er darf es nicht hergeben."
+   ],
+   "notiz": "Armitage hatte im Buch gelesen: »Yog-Sothoth kennt das Tor. Yog-Sothoth ist das Tor.« Und über die Alten: »Sie wandeln unsichtbar und unrein an einsamen Orten«. »An einem Gestank sollt ihr sie erkennen.« Er wollte Wilbur schon eine Abschrift erlauben. Aber »es lag zu viel Verantwortung darin, einem solchen Wesen den Schlüssel zu solch lästerlichen äußeren Sphären zu geben«. Wilbur tat, als sei es ihm egal: »Vielleicht is' Harvard nich' so pingelig wie Sie.«"
+  }
+ ],
+ "aufloesung": "Wilbur stand auf und ging. An jeder Tür musste er sich bücken. Im Raum hing noch lange ein scheußlicher Gestank. Den kannte Armitage! So hatte es damals im Haus der Whateleys gerochen. Er warnte alle Bibliothekare, die ein solches Buch besaßen. Dann las er selbst darin weiter, Woche um Woche. Und je mehr er verstand, desto größer wurde seine Angst.",
+ "belohnung": {
+  "ep": 140,
+  "perlen": 14,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Necronomicon",
+  "text": "Ein Buch, das es nicht gibt. Lovecraft hat es erfunden, aber so genau beschrieben, dass bis heute Leute in Bibliotheken danach fragen."
+ },
+ "bildLoesung": "buecher/lovecraft/bilder/du_05b_der-wachhund.webp"
+}

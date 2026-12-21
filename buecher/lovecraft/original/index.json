@@ -29,7 +29,7 @@
 "b1k01_22"
 ],
 "zeichen": 81004,
-"bilder": 0
+"bilder": 22
 },
 {
 "id": "b1k02",
@@ -59,7 +59,7 @@
 "b1k02_20"
 ],
 "zeichen": 77372,
-"bilder": 0
+"bilder": 20
 },
 {
 "id": "b1k03",
@@ -98,7 +98,7 @@
 "b1k03_29"
 ],
 "zeichen": 112906,
-"bilder": 0
+"bilder": 26
 },
 {
 "id": "b1k04",
@@ -151,6 +151,6 @@
 "b1k04_43"
 ],
 "zeichen": 173119,
-"bilder": 0
+"bilder": 32
 }
 ]

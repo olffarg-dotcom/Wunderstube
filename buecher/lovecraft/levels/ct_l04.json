@@ -1,0 +1,46 @@
+{
+ "id": "ct_l04",
+ "kapitel": 2,
+ "kapitelTitel": "Die Erzählung des Inspektors Legrasse",
+ "level": 1,
+ "titel": "Zwei gleiche Lieder",
+ "buch": "Der Ruf des Cthulhu (H. P. Lovecraft)",
+ "bild": "buecher/lovecraft/bilder/ct_04_zwei-gleiche-lieder.webp",
+ "szene": "Im Jahr 1908 trafen sich in St. Louis die Altertumsforscher. Da kam ein Mann herein, der kein Forscher war: Inspektor Legrasse von der Polizei in New Orleans. Er stellte eine kleine Figur aus grünlich schwarzem Stein auf den Tisch. Kein Gelehrter wusste, woher sie stammte. Nur Professor Webb erinnerte sich: In Westgrönland hatte er vor achtundvierzig Jahren ein ähnliches Bild gesehen und ein Lied dazu gehört. Legrasse hatte im Sumpf auch ein Lied aufgeschrieben. Die beiden verglichen Silbe für Silbe.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "abfolge",
+   "aufgabe": "Zwei Völker, die sich nie begegnet sind, singen dasselbe. Merke dir die Wörter der Reihe nach.",
+   "bewegungen": [
+    "Ph'nglui",
+    "mglw'nafh",
+    "Cthulhu",
+    "R'lyeh",
+    "wgah'nagl",
+    "fhtagn"
+   ],
+   "runden": [
+    2,
+    4,
+    6
+   ],
+   "anzeigeMs": 1600,
+   "tipps": [
+    "† Die beiden Namen stehen in der Mitte: erst Cthulhu, dann seine Stadt R'lyeh. Fhtagn kommt ganz zum Schluss."
+   ],
+   "notiz": "Die Figur war »zwischen sieben und acht Zoll hoch«. Sie zeigte ein Ungeheuer mit einem Krakenkopf, langen schmalen Flügeln und Klauen auf einem Block voller fremder Schriftzeichen. Auch der Stein war ein Rätsel: Er »glich nichts, was der Geologie oder Mineralogie vertraut war«. Webbs Bild in Grönland war ein grobes Flachrelief aus Stein. Um dieses Bild tanzte der Kult, »wenn das Nordlicht hoch über den Eisklippen aufsprang«."
+  }
+ ],
+ "aufloesung": "Es wurde ganz still im Saal. Die beiden Lieder waren so gut wie gleich! Dabei lagen halbe Welten zwischen dem Eis Grönlands und den Sümpfen von Louisiana. Einige Gefangene hatten Legrasse sogar verraten, was die Worte bedeuten: »In seinem Haus in R'lyeh wartet der tote Cthulhu träumend.« Nun wollten alle hören, was der Inspektor im Sumpf erlebt hatte.",
+ "belohnung": {
+  "ep": 130,
+  "perlen": 13,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Die Sprache von R'lyeh",
+  "text": "Lovecraft hat sie erfunden. Der Satz aus diesem Level ist der bekannteste daraus und taucht in vielen späteren Geschichten anderer Autoren wieder auf."
+ },
+ "bildLoesung": "buecher/lovecraft/bilder/ct_04b_nordlicht-ueber-groenland.webp"
+}

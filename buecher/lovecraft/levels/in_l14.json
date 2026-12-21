@@ -1,0 +1,160 @@
+{
+ "id": "in_l14",
+ "kapitel": 12,
+ "kapitelTitel": "Die Nacht im Gilman House",
+ "level": 5,
+ "titel": "Die alte Bahnstrecke",
+ "buch": "Schatten über Innsmouth (H. P. Lovecraft)",
+ "bild": "buecher/lovecraft/bilder/in_14_die-alte-bahnstrecke.webp",
+ "szene": "Der alte Bahnhof war eine Ruine, aber die Schienen lagen noch da. Der Reisende lief von Schwelle zu Schwelle. Vor ihm führte eine überdachte Brücke hoch über die Schlucht. Drinnen war es stockfinster. Eine Wolke Fledermäuse flatterte ihm entgegen. Und mitten auf der Brücke fehlten die Schwellen, unter ihm war nur Luft. Er holte tief Atem und sprang.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Aus der Stadt hinaus, die alten Gleise entlang!",
+   "breite": 7,
+   "hoehe": 10,
+   "wegpunkte": [
+    {
+     "x": 5,
+     "y": 9,
+     "name": "Alter Bahnhof"
+    },
+    {
+     "x": 3,
+     "y": 6,
+     "name": "Überdachte Brücke"
+    },
+    {
+     "x": 1,
+     "y": 3,
+     "name": "Damm im Sumpf"
+    },
+    {
+     "x": 4,
+     "y": 0,
+     "name": "Einschnitt voller Büsche"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 4,
+     "y": 7,
+     "kurz": "S",
+     "name": "Die Schlucht"
+    },
+    {
+     "x": 5,
+     "y": 7,
+     "kurz": "S",
+     "name": "Die Schlucht"
+    },
+    {
+     "x": 6,
+     "y": 7,
+     "kurz": "S",
+     "name": "Die Schlucht"
+    },
+    {
+     "x": 2,
+     "y": 6,
+     "kurz": "S",
+     "name": "Die Schlucht"
+    },
+    {
+     "x": 1,
+     "y": 6,
+     "kurz": "S",
+     "name": "Die Schlucht"
+    },
+    {
+     "x": 2,
+     "y": 3,
+     "kurz": "M",
+     "name": "Sumpfland"
+    },
+    {
+     "x": 2,
+     "y": 4,
+     "kurz": "M",
+     "name": "Sumpfland"
+    },
+    {
+     "x": 0,
+     "y": 4,
+     "kurz": "M",
+     "name": "Sumpfland"
+    },
+    {
+     "x": 0,
+     "y": 2,
+     "kurz": "M",
+     "name": "Sumpfland"
+    },
+    {
+     "x": 3,
+     "y": 1,
+     "kurz": "R",
+     "name": "Bewachte Straße nach Rowley"
+    },
+    {
+     "x": 3,
+     "y": 2,
+     "kurz": "R",
+     "name": "Bewachte Straße nach Rowley"
+    },
+    {
+     "x": 5,
+     "y": 2,
+     "kurz": "R",
+     "name": "Bewachte Straße nach Rowley"
+    },
+    {
+     "x": 6,
+     "y": 2,
+     "kurz": "R",
+     "name": "Bewachte Straße nach Rowley"
+    }
+   ],
+   "zuglimitPuffer": 4,
+   "rasterHinweis": "† Strecke frei gezeichnet",
+   "tipps": [
+    "† Über die Schlucht kommst du nur auf der Brücke. Danach bleib links und geh oben zum Einschnitt."
+   ],
+   "minZuege": 16,
+   "notiz": "Auf der Brücke wagte er »einen verzweifelten Sprung, der glücklicherweise gelang«. Dann führten die Schienen »durch einen flachen offenen Einschnitt« mit dichten Büschen, nah an der Straße. Dort sah er sie, »klatschend, hüpfend, quakend, blökend«. »Sie waren die lästerlichen Fischfrösche des namenlosen Musters – lebendig und grauenhaft«. Einer ging voran, der trug »einen Herrenfilzhut«. Den alten Zadok fand man nie wieder. Und ein U-Boot soll später Torpedos in die Tiefe hinter dem Riff geschossen haben."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Aus den Brombeerranken blickt er auf die Straße.",
+   "frage": "Der Reisende sieht die Wesen auf der Straße. Wo hat er solche Gestalten schon einmal gesehen?",
+   "optionen": [
+    {
+     "text": "Auf dem goldenen Diadem in Newburyport.",
+     "richtig": true
+    },
+    {
+     "text": "Im Zoo von Boston."
+    },
+    {
+     "text": "In einem Buch des Ladenjungen."
+    }
+   ],
+   "tipps": [
+    "† Denk an das Museum vom Anfang der Reise."
+   ]
+  }
+ ],
+ "aufloesung": "Er kauerte in den Brombeeren und kniff die Augen zu. Es stank nach Fisch, und der Boden bebte. Dann sah er doch hin. Auf der Straße zogen sie vorbei, hüpfend, quakend, ein endloser Zug im gelben Mondlicht. Graugrün waren sie, mit Fischköpfen und Schwimmhäuten. Es waren die Wesen vom Diadem. Sie lebten! Alles, was Zadok erzählt hatte, stimmte. Dem Reisenden wurde schwarz vor Augen. Als er erwachte, regnete es, und die Straße war leer. Er ging fort und erzählte der Regierung alles.",
+ "belohnung": {
+  "ep": 300,
+  "perlen": 30,
+  "hinweis": "† Platzhalter",
+  "titel": "Der aus Innsmouth entkam"
+ },
+ "logbuch": {
+  "titel": "Überdachte Brücke",
+  "text": "Früher baute man in Neuengland Dächer über Holzbrücken. So blieb das Holz trocken und hielt viel länger. Einige davon stehen heute noch."
+ },
+ "bildLoesung": "buecher/lovecraft/bilder/in_14b_der-zug-im-mondlicht.webp"
+}

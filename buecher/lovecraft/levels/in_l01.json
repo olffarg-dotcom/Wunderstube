@@ -1,0 +1,45 @@
+{
+ "id": "in_l01",
+ "kapitel": 9,
+ "kapitelTitel": "Eine Stadt, die auf keiner Karte steht",
+ "level": 1,
+ "titel": "Der billige Bus",
+ "buch": "Schatten über Innsmouth (H. P. Lovecraft)",
+ "bild": "buecher/lovecraft/bilder/in_01_der-billige-bus.webp",
+ "szene": "Im Winter 1927 auf 1928 geschah etwas Seltsames. Die Regierung schickte viele Männer in die kleine Hafenstadt Innsmouth. Sie verhafteten Leute und sprengten Häuser. Warum, das sagte niemand. Einer aber wusste es. Im Sommer davor stand er, ein junger Reisender, am Bahnhof von Newburyport. Er wollte nach Arkham, doch die Fahrkarte war ihm zu teuer. »Sie könnten wohl den alten Bus nehmen«, sagte der Mann am Schalter zögernd.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Zug oder Bus?",
+   "frage": "Warum entscheidet sich der Reisende für den Bus?",
+   "optionen": [
+    {
+     "text": "Er ist billig, und die unbeliebte Stadt macht ihn neugierig.",
+     "richtig": true
+    },
+    {
+     "text": "Ein Freund wartet dort auf ihn."
+    },
+    {
+     "text": "Der Bus ist schneller als der Zug."
+    }
+   ],
+   "tipps": [
+    "† Er muss sparen, und er interessiert sich für alte Städte."
+   ],
+   "notiz": "Der Reisende feierte seine Volljährigkeit mit einer Tour durch Neuengland »und suchte immer den billigsten Weg«. Über den Bus hieß es: »Der fährt durch Innsmouth«, »und deshalb mögen die Leute ihn nicht.« Er dachte: Eine Stadt, die ihre Nachbarn so wenig leiden können, müsse »zumindest recht ungewöhnlich sein«. Der Schalterbeamte warnte ihn: »Deshalb würd' ich an Ihrer Stelle nicht nachts hinfahren.« Er selbst war nie dort gewesen und hatte auch keine Lust dazu."
+  }
+ ],
+ "aufloesung": "Der Bus fuhr durch Innsmouth. Von dieser Stadt hatte der Reisende noch nie gehört. Sie stand auf keiner Karte und in keinem Reiseführer. Und keiner in der Gegend mochte sie. Genau das gefiel ihm! Er wollte alte Häuser sehen und dabei sparen. Der Mann am Schalter gab ihm noch einen Rat: am Tag hinfahren, am Abend wieder weg. Und auf keinen Fall dort übernachten.",
+ "belohnung": {
+  "ep": 100,
+  "perlen": 10,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Innsmouth",
+  "text": "Diese Stadt ist erfunden. Lovecraft dachte dabei an das alte Newburyport, und das gibt es wirklich. Es liegt an der Küste nördlich von Boston."
+ },
+ "bildLoesung": "buecher/lovecraft/bilder/in_01b_keine-stadt-auf-der-karte.webp"
+}

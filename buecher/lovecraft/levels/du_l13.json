@@ -1,0 +1,67 @@
+{
+ "id": "du_l13",
+ "kapitel": 8,
+ "kapitelTitel": "Der Hügel",
+ "level": 5,
+ "titel": "Auf dem Sentinel Hill",
+ "buch": "Das Grauen von Dunwich (H. P. Lovecraft)",
+ "bild": "buecher/lovecraft/bilder/du_13_auf-dem-sentinel-hill.webp",
+ "szene": "Die Leute unten hielten den Atem an. Drei winzige Gestalten standen oben auf dem Grat. Armitage hob die Arme und begann den alten Gesang. Die Ziegenmelker pfiffen wie verrückt. Obwohl keine Wolke da war, wurde die Sonne schwach, und der Himmel färbte sich purpurn. Unter der Erde grollte es. Dann sprach etwas vom Altarstein herab, tief und heiser. Eine Menschenstimme war das nicht.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "abfolge",
+   "aufgabe": "Was geschieht auf dem Hügel? Merke dir die Reihenfolge.",
+   "bewegungen": [
+    "Die drei heben die Arme",
+    "Die Ziegenmelker pfeifen wild",
+    "Das Sonnenlicht wird schwach",
+    "Der Himmel wird purpurn",
+    "Eine Stimme ruft vom Altarstein",
+    "Ein Blitz schlägt in den Stein"
+   ],
+   "runden": [
+    2,
+    4,
+    6
+   ],
+   "anzeigeMs": 1600,
+   "tipps": [
+    "† Erst wird es dunkler und dunkler, dann kommt die Stimme, ganz zuletzt der Blitz."
+   ],
+   "notiz": "Das Gesicht oben auf dem Ding, sagte Curtis, »sah aus wie das von Hexer Whateley, bloß war's etliche Ellen breit«. Armitage erklärte: »Es wuchs schnell und groß aus demselben Grund, aus dem Wilbur schnell und groß wuchs«. Darum wollten die Whateleys immer mehr Platz und immer mehr Kühe. Das Tagebuch wollte er verbrennen. Den Leuten riet er: »sprengt ihr den Altarstein dort oben mit Dynamit«. Auf dem Hügel ist das Gras nie wieder richtig grün geworden."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Armitage kennt die Antwort.",
+   "frage": "Was war das unsichtbare Ding?",
+   "optionen": [
+    {
+     "text": "Wilburs Zwillingsbruder.",
+     "richtig": true
+    },
+    {
+     "text": "Der Geist des alten Whateley."
+    },
+    {
+     "text": "Ein Tier aus dem Zoo von Arkham."
+    }
+   ],
+   "tipps": [
+    "† Denk daran, wen Lavinia damals auf die Welt brachte und wer im vernagelten Haus wuchs."
+   ]
+  }
+ ],
+ "aufloesung": "»HILFE! HILFE!«, donnerte es vom Berg. »VATER! VATER! YOG-SOTHOTH!« Dann fuhr ein einzelner Blitz in den Altarstein, und ein Sturm fegte über das Land. Danach schien wieder die Sonne. »Das Ding ist für immer fort«, sagte Armitage. Da murmelte der alte Zebulon: Genau das hatte der Großvater damals prophezeit! Ein Kind von Lavinia würde dort oben nach seinem Vater rufen. Armitage nickte. Wilbur hatte das Ding nicht aus der Luft geholt. »Es war sein Zwillingsbruder, aber es sah dem Vater ähnlicher als er.«",
+ "belohnung": {
+  "ep": 300,
+  "perlen": 30,
+  "hinweis": "† Platzhalter",
+  "titel": "Wächter von Dunwich"
+ },
+ "logbuch": {
+  "titel": "Dunwich",
+  "text": "Ein echtes Dunwich gibt es in England. Die alte Hafenstadt ist im Mittelalter zum großen Teil im Meer versunken. Das Dunwich dieser Geschichte hat Lovecraft erfunden."
+ },
+ "bildLoesung": "buecher/lovecraft/bilder/du_13b_die-sonne-kommt-zurueck.webp"
+}

@@ -1,0 +1,92 @@
+{
+ "id": "du_l02",
+ "kapitel": 6,
+ "kapitelTitel": "Das vernagelte Haus",
+ "level": 2,
+ "titel": "Lavinias Kind",
+ "buch": "Das Grauen von Dunwich (H. P. Lovecraft)",
+ "bild": "buecher/lovecraft/bilder/du_02_lavinias-kind.webp",
+ "szene": "Weit draußen am Hang stand der Hof der Whateleys. Dort wohnte der alte Whateley mit seiner Tochter Lavinia. Die Leute nannten ihn einen Hexer. Am 2. Februar 1913 kam Lavinias Sohn Wilbur zur Welt. In der Nacht davor lärmten die Hügel, und alle Hunde bellten. Wer der Vater war, wusste keiner. Der Großvater prahlte im Laden: »eines Tages werdet ihr Leute ein Kind von Lavinny oben auf dem Sentinel Hill den Namen seines Vaters rufen hören!«",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Wilbur wächst viel zu schnell. Bringe seine Jahre in die richtige Reihenfolge.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Wilbur kommt auf die Welt"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Er läuft ohne Hilfe, mit sieben Monaten"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Er spricht, mit elf Monaten"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Er ist so groß wie ein Vierjähriger, mit eineinhalb Jahren"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Er sieht aus wie zehn, mit gut drei Jahren"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Er sieht aus wie fünfzehn, mit viereinhalb Jahren"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 4,
+   "tipps": [
+    "† Achte auf Wilburs echtes Alter, nicht darauf, wie alt er aussieht."
+   ],
+   "notiz": "Mit sieben Monaten begann Wilbur, »ohne Hilfe zu laufen«. Er sprach »im Alter von nur elf Monaten«. Mit einem Jahr und sieben Monaten war er »so groß geworden wie ein Kind von vier Jahren und redete fließend und unglaublich klug«. »Als er in sein viertes Jahr kam«, sah er »wie ein Junge von zehn« aus. Und dann hieß es: »Wilbur war damals viereinhalb und sah aus wie ein Bursche von fünfzehn.« Lavinia war stolz auf ihn. Sie murmelte »viele merkwürdige Prophezeiungen über seine ungewöhnlichen Kräfte«."
+  }
+ ],
+ "aufloesung": "Wilbur wuchs viel zu schnell. Mit viereinhalb Jahren hatte er schon Bartflaum und eine brechende Stimme. Sein Großvater brachte ihm bei, in uralten Büchern zu lesen. Die Hunde hassten den Jungen. Er trug eine Pistole, um sich vor ihnen zu schützen. Und noch etwas war seltsam: Wilbur knöpfte seine Kleider immer fest zu, bis oben hin. Verrutschte etwas, wurde er wütend und bekam Angst.",
+ "belohnung": {
+  "ep": 110,
+  "perlen": 11,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Lichtmess",
+  "text": "Der 2. Februar ist ein alter kirchlicher Feiertag. Früher weihte man an diesem Tag die Kerzen für das ganze Jahr. In Amerika ist er auch der Murmeltiertag."
+ },
+ "bildLoesung": "buecher/lovecraft/bilder/du_02b_der-junge-leser.webp"
+}
