@@ -14,9 +14,9 @@ const KAP = Number(process.argv[2] || 1), BUCH = process.argv[3] || 'nautilus';
     return Spiel.levels().filter(l => l.kapitel === K).map(l => l.id); }, KAP);
   for (const id of ids) {
     await p.evaluate(id => Spiel.reise(Spiel.levels().find(l => l.id === id)), id);
-    await p.waitForSelector('text=Zur Aufgabe', { timeout: 5000 });
+    await p.waitForSelector('[aria-label="Zur Aufgabe"]', { timeout: 5000 });
     await p.waitForTimeout(200);
-    await p.click('text=Zur Aufgabe');
+    await p.click('[aria-label="Zur Aufgabe"]');
     await p.waitForTimeout(300);
     for (let i = 0; i < 120; i++) {
       const st = await p.evaluate(async () => {

@@ -22,8 +22,8 @@ const suchLevel = buch => { const dir = buch === 'nautilus' ? path.join(wurzel, 
     const ids = suchLevel(buch);
     for (const id of ids) {
       await p.evaluate(id => Spiel.reise(Spiel.levels().find(l => l.id === id)), id);
-      await p.waitForSelector('text=Zur Aufgabe', { timeout: 5000 }); await p.waitForTimeout(200);
-      await p.click('text=Zur Aufgabe'); await p.waitForTimeout(400);
+      await p.waitForSelector('[aria-label="Zur Aufgabe"]', { timeout: 5000 }); await p.waitForTimeout(200);
+      await p.click('[aria-label="Zur Aufgabe"]'); await p.waitForTimeout(400);
       const erg = await p.evaluate(() => {
         const m = Spiel._lauf().mech, sd = m.sd, a = m.a, r = m.elBild.getBoundingClientRect(), aus = [];
         const bild = (x, y) => ({ clientX: r.left + (x - a.x) / a.w * r.width, clientY: r.top + (y - a.y) / a.h * r.height });

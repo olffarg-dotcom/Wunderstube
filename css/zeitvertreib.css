@@ -180,7 +180,7 @@
 .sp-strahlen polyline { fill: none; stroke-width: .12; stroke-linecap: round; stroke-linejoin: round; opacity: .9; filter: drop-shadow(0 0 .1px #fff); }
 
 /* Fabelbuch */
-.ws-fabelknopf { width: 100%; margin-bottom: 8px; background: var(--gold-flaeche); }
+.ws-fabelknopf { width: 100%; margin: 10px 0 0; background: var(--gold-flaeche); }
 .ws-seiten { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin-top: 10px; }
 .ws-seite { display: flex; gap: 8px; align-items: center; text-align: left; font-size: .85rem; }
 .ws-seite .nr { font-weight: bold; color: var(--gold-schrift); min-width: 1.6em; }

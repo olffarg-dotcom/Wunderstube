@@ -273,11 +273,9 @@
   // ---------- Vorlesen mit Satzmarkierung (wie im Hörbuch) ----------
   // Der Text steht als Sätze (<span class="vl-satz">) in Behältern mit data-vl="<levelId>:<art>". Der Satz, der gerade
   // gelesen wird, ist in allen Behältern mit diesem Schlüssel markiert: Textschirm, „Szene nachlesen“ und die
-  // Vorlese-Leiste über der Aufgabe. So liest es beim Wechsel zur Aufgabe weiter. Ansicht wie im Hörbuch:
-  // „Ganzer Text“ (Satz hervorgehoben) oder „Nur der Satz“ (Untertitel); gespeichert in Einst.vorleseAnsicht.
-  const vl = { key: null, saetze: [], satz: 0, laeuft: false, audio: null, marke: 0 };
-  const VL_ANSICHTEN = ['ganz', 'satz'], VL_NAME = { ganz: 'Ganzer Text', satz: 'Nur der Satz' };
-  const vlAnsicht = () => (window.Einst && VL_ANSICHTEN.includes(Einst.wert('vorleseAnsicht')) ? Einst.wert('vorleseAnsicht') : 'ganz');
+  // Vorlese-Leiste über der Aufgabe. So liest es beim Wechsel zur Aufgabe weiter. Der gesprochene Satz bleibt immer
+  // sichtbar (vlFolgen); wie viel Text zu sehen ist, bestimmt die gezogene Höhe des Lesefelds (textSchirm).
+  const vl = { key: null, saetze: [], satz: 0, anteil: 0, laeuft: false, audio: null, marke: 0 };
   // Text in Sätze teilen (Satzzeichen, auch vor schließenden Anführungszeichen). Auch für das Hörbuch (js/hoerbuch.js).
   function saetze(text) {
     const roh = (String(text).replace(/\s+/g, ' ').match(/[^.!?…]+(?:[.!?…]+[“”"‘’»«)]*|$)/g) || []).map(s => s.trim()).filter(Boolean);
@@ -298,7 +296,7 @@
     Vorlesen.stopp();
     if (!audio) return false;
     if (window.Hoerbuch && Hoerbuch.stillHalten) Hoerbuch.stillHalten(); // Hörbuch im Hintergrund anhalten
-    Object.assign(vl, { key, saetze: satzListe(text), satz: 0, zeit: 0, audio });
+    Object.assign(vl, { key, saetze: satzListe(text), satz: 0, anteil: 0, zeit: 0, audio });
     vorleseTon.onended = vorleseTon.onerror = null;
     vorleseTon.src = audio; vorleseTon.currentTime = 0;
     vlWeiter();
@@ -308,6 +306,7 @@
     if (!vl.key) return;
     vl.laeuft = true; vl.marke++;
     if (window.Klang) Klang.ducken(true);
+    wurzel.querySelectorAll('.vl-rollen').forEach(b => { b._frei = 0; });
     vlAnzeigen(true);
     if (vorleseTon.error) { // nach einem Ladefehler neu laden und an derselben Stelle weiter
       const z = vl.zeit || 0; vorleseTon.src = vl.audio;
@@ -329,55 +328,76 @@
     vl.zeit = vorleseTon.currentTime;
     const ziel = vorleseTon.currentTime / vorleseTon.duration * vl.saetze.reduce((s, t) => s + t.length, 0);
     let n = 0, s = 0; while (n < vl.saetze.length - 1 && s + vl.saetze[n].length < ziel) s += vl.saetze[n++].length;
-    if (n !== vl.satz) { vl.satz = n; vlAnzeigen(true); }
+    vl.anteil = Math.max(0, Math.min(1, (ziel - s) / vl.saetze[n].length)); // wie weit im Satz (für lange Sätze im kleinen Feld)
+    if (n !== vl.satz) { vl.satz = n; vlAnzeigen(true); } else vlFolgen();
   });
+  // Gesprochenen Satz im eigenen Textfeld sichtbar halten. Kleines Feld: Satz beginnt immer oben. Ist der Satz höher als
+  // das Feld, wandert der Ausschnitt mit. Rollt der Leser selbst, hält das Mitlaufen einige Sekunden still.
+  const FOLGEN_PAUSE = 4000, KLEINES_FELD = 7; // ms; Zeilen
+  function vlFolgen(sofort) {
+    if (!wurzel || !vl.key) return;
+    wurzel.querySelectorAll('.vl-an .vl-satz.jetzt').forEach(s => {
+      const box = s.closest('.vl-rollen');
+      if (!box || !box.clientHeight || Date.now() < (box._frei || 0)) return;
+      const zeile = parseFloat(getComputedStyle(s).lineHeight) || 24, hoch = box.clientHeight;
+      const oben = s.getBoundingClientRect().top - box.getBoundingClientRect().top + box.scrollTop, satzHoch = s.getBoundingClientRect().height;
+      let ziel;
+      if (satzHoch > hoch + 2) ziel = oben + Math.max(0, Math.min(satzHoch - hoch, Math.round((vl.anteil * satzHoch - hoch / 2) / zeile) * zeile));
+      else if (hoch < zeile * KLEINES_FELD) ziel = oben;
+      else if (oben < box.scrollTop || oben + satzHoch > box.scrollTop + hoch) ziel = oben - hoch / 4;
+      else return;
+      ziel = Math.round(Math.max(0, Math.min(ziel, box.scrollHeight - hoch)));
+      if (Math.abs(box.scrollTop - ziel) < 3) return;
+      const ruhig = sofort || document.documentElement.dataset.bewegung === 'wenig';
+      if (!ruhig && box._ziel === ziel && Date.now() - box._seit < 800) return; // sanftes Rollen dorthin läuft schon
+      box._ziel = ziel; box._seit = Date.now();
+      box.scrollTo({ top: ziel, behavior: ruhig ? 'auto' : 'smooth' });
+    });
+  }
   // Alle sichtbaren Behälter, Knöpfe und Leisten auf den Stand bringen; rollen = aktuellen Satz ins Bild holen
   function vlAnzeigen(rollen) {
     if (!wurzel) return;
-    const ansicht = vlAnsicht();
     wurzel.querySelectorAll('[data-vl]').forEach(b => {
       const an = b.dataset.vl === vl.key;
       b.classList.toggle('vl-an', an); b.classList.toggle('vl-pause', an && !vl.laeuft);
-      b.dataset.ansicht = 'ansichtFest' in b.dataset ? 'ganz' : ansicht;
-      const spans = b.querySelectorAll('.vl-satz');
-      spans.forEach((s, k) => s.classList.toggle('jetzt', an && k === vl.satz));
-      b.querySelectorAll('p').forEach(p => p.classList.toggle('vl-hat', an && !!p.querySelector('.vl-satz.jetzt')));
-      const s = an && spans[vl.satz];
-      if (s && rollen && s.offsetParent) {
-        const box = s.closest('.vl-rollen'); // nur im eigenen Textfeld rollen, nicht die ganze Seite
-        if (box) { const r = s.getBoundingClientRect(), br = box.getBoundingClientRect(); if (r.top < br.top || r.bottom > br.bottom) box.scrollTop += r.top - br.top - br.height / 3; }
-      }
+      b.querySelectorAll('.vl-satz').forEach((s, k) => s.classList.toggle('jetzt', an && k === vl.satz));
     });
+    if (rollen) vlFolgen();
     wurzel.querySelectorAll('[data-vl-knopf]').forEach(k => {
       const an = k.dataset.vlKnopf === vl.key;
-      if (k.classList.contains('vl-ansicht')) { k.hidden = !an; return; }
-      const kurz = 'kurz' in k.dataset;
-      k.textContent = !an ? (k.dataset.beschriftung || '🔊 Vorlesen') : vl.laeuft ? (kurz ? '⏸' : '⏸ Pause') : (kurz ? '▶' : '▶ Weiter');
+      if ('symbol' in k.dataset) k.innerHTML = symbol(!an ? 'vorlesen' : vl.laeuft ? 'pause' : 'abspielen');
+      else k.textContent = !an ? '🔊 Vorlesen' : vl.laeuft ? '⏸ Pause' : '▶ Weiter';
       k.setAttribute('aria-label', !an ? 'Vorlesen' : vl.laeuft ? 'Vorlesen anhalten' : 'Weiter vorlesen');
     });
   }
-  // Knopf Vorlesen / Pause / Weiter für einen Schlüssel (ohne Aufnahme kein Knopf)
-  function vlKnopf(key, text, audio, beschriftung = '🔊 Vorlesen', kurz) {
-    if (!audio) return null;
-    return $('button', { 'data-vl-knopf': key, 'data-beschriftung': beschriftung, 'data-kurz': kurz ? '' : null, 'aria-label': 'Vorlesen', text: beschriftung,
-      onclick: () => Vorlesen.umschalten(key, text, audio) });
+  // Einfarbige Zeichen für Knöpfe ohne Schrift (Emoji sehen je nach Gerät verschieden aus)
+  const SYMBOLE = {
+    vorlesen: '<path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5Z" fill="currentColor"/><path d="M15 9a4.2 4.2 0 0 1 0 6M17.5 6.5a7.8 7.8 0 0 1 0 11"/>',
+    pause: '<path d="M8.5 6v12M15.5 6v12" stroke-width="3.4"/>',
+    abspielen: '<path d="M8 5.5v13L18.5 12Z" fill="currentColor"/>',
+    uebersicht: '<path d="M4.5 7h15M4.5 12h15M4.5 17h15"/>',
+    vor: '<path d="M4 12h15M13 6l6 6-6 6"/>',
+    griff: '<path d="M4 9l8 6 8-6"/>'
+  };
+  const symbol = name => `<svg class="symbol" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">${SYMBOLE[name]}</svg>`;
+  function symbolKnopf(name, beschriftung, onclick, klasse) {
+    const k = $('button', { class: klasse, 'aria-label': beschriftung, title: beschriftung, onclick });
+    k.innerHTML = symbol(name); return k;
   }
-  // „Aa“: Ganzer Text ⇄ Nur der Satz (nur sichtbar, solange vorgelesen wird)
-  function vlAnsichtKnopf(key) {
-    return $('button', { class: 'vl-ansicht', 'data-vl-knopf': key, hidden: vl.key !== key, 'aria-label': 'Ansicht: ganzer Text oder nur der Satz', text: 'Aa',
-      onclick: () => {
-        const neu = VL_ANSICHTEN[(VL_ANSICHTEN.indexOf(vlAnsicht()) + 1) % VL_ANSICHTEN.length];
-        if (window.Einst) Einst.setzen('vorleseAnsicht', neu);
-        meldung(VL_NAME[neu], 1000); vlAnzeigen(true);
-      } });
+  // Knopf Vorlesen / Pause / Weiter für einen Schlüssel (ohne Aufnahme kein Knopf); nurSymbol = ohne Schrift
+  function vlKnopf(key, text, audio, nurSymbol) {
+    if (!audio) return null;
+    const los = () => Vorlesen.umschalten(key, text, audio);
+    const k = nurSymbol ? symbolKnopf('vorlesen', 'Vorlesen', los) : $('button', { 'aria-label': 'Vorlesen', text: '🔊 Vorlesen', onclick: los });
+    k.removeAttribute('title'); k.dataset.vlKnopf = key; if (nurSymbol) k.dataset.symbol = '';
+    return k;
   }
   // Leiste über der Aufgabe: liest die Szene weiter, während man die Aufgabe ansieht (nur sichtbar, solange vorgelesen wird)
   function vlLeiste(key, text, audio) {
     return $('div', { class: 'vl-leiste', 'data-vl': key, role: 'region', 'aria-label': 'Vorlesen' },
       $('div', { class: 'vl-text vl-rollen' }, satzAbsaetze(text)),
       $('div', { class: 'vl-steuer' },
-        vlKnopf(key, text, audio, '🔊', true),
-        vlAnsichtKnopf(key),
+        vlKnopf(key, text, audio, true),
         $('button', { 'aria-label': 'Vorlesen beenden', text: '✕', onclick: () => Vorlesen.stopp() })));
   }
 
@@ -476,23 +496,67 @@
   }
   function textSchirm(lv, { titel, text, quelle, extra, knopfText, weiter, bild, art }) {
     const key = lv.id + ':' + art, audio = audioVon(lv, art);
-    // Text einklappbar: Antippen des Bildes oder des Griffs blendet den Text aus/ein (jede Szene beginnt aufgeklappt).
-    const feld = $('div', { class: 'textfeld' });
-    const umschalten = () => { const zu = feld.classList.toggle('zu'); griff.textContent = zu ? '▲ Text zeigen' : '▼ Bild ansehen'; };
-    const griff = $('button', { class: 'griff', 'aria-label': 'Text ein- oder ausblenden', text: '▼ Bild ansehen', onclick: () => umschalten() });
-    return $('div', { class: 'schirm' },
-      $('div', { class: 'bild', style: `background-image:url('${bild || lv.bild}')`, role: 'img', 'aria-label': lv.bildBeschreibung || '', onclick: () => umschalten() }),
-      $(feld, {}, griff,
-        $('div', { class: 'text vl-rollen' },
-          $('h2', { text: titel }),
-          quelle ? $('div', { class: 'quelle', text: quelle }) : null,
-          $('div', { class: 'vl-text', 'data-vl': key }, satzAbsaetze(text)),
-          extra ? $('div', { class: 'vl-extra' }, extra) : null),
-        $('div', { class: 'knopfreihe' },
-          $('button', { 'aria-label': 'Zur Übersicht', text: '☰', onclick: uebersicht }),
-          vlKnopf(key, text, audio),
-          vlAnsichtKnopf(key),
-          $('button', { class: 'haupt', text: knopfText, onclick: weiter }))));
+    const box = $('div', { class: 'text vl-rollen' },
+      $('h2', { text: titel }),
+      quelle ? $('div', { class: 'quelle', text: quelle }) : null,
+      $('div', { class: 'vl-text', 'data-vl': key }, satzAbsaetze(text)),
+      extra ? $('div', { class: 'vl-extra' }, extra) : null);
+    const griff = symbolKnopf('griff', 'Text ein- oder ausblenden', null, 'griff'); griff.removeAttribute('title');
+    const reihe = $('div', { class: 'knopfreihe' },
+      symbolKnopf('uebersicht', 'Zur Übersicht', uebersicht),
+      vlKnopf(key, text, audio, true),
+      symbolKnopf('vor', knopfText, weiter, 'haupt'));
+    const feld = $('div', { class: 'textfeld' }, griff, box, reihe);
+    const bildEl = $('div', { class: 'bild', style: `background-image:url('${bild || lv.bild}')`, role: 'img', 'aria-label': lv.bildBeschreibung || '' });
+    const schirm = $('div', { class: 'schirm' }, bildEl, feld);
+    lesefeld(schirm, { griff, box, reihe, bildEl });
+    return schirm;
+  }
+  // Lesefeld stufenlos ziehen (Florian 21.12.2026): am Pfeil von ganz unten (nur Bild) bis ganz oben (nur Text). Antippen von
+  // Pfeil oder Bild blendet den Text aus/ein. Die Höhe (Anteil des Platzes) gilt für alle Szenen und bleibt auf dem Gerät
+  // gespeichert (Einst.textHoehe); war der Text ganz weg, beginnt die nächste Szene wieder mit der letzten Höhe.
+  function lesefeld(schirm, { griff, box, reihe, bildEl }) {
+    let anteil = (window.Einst && Einst.wert('textHoehe')) || .4, zu = false, zug = null, gezogen = false, getippt = 0;
+    const platz = () => Math.max(0, schirm.clientHeight - griff.offsetHeight - reihe.offsetHeight);
+    const zeile = () => parseFloat(getComputedStyle(box).lineHeight) || 24;
+    const zeilen = h => Math.max(2, Math.round(h / zeile())) * zeile(); // ganze Zeilen, mindestens zwei
+    function setzen(px) {
+      box.style.height = Math.max(0, Math.min(platz(), px)) + 'px';
+      griff.classList.toggle('zu', zu); griff.setAttribute('aria-expanded', String(!zu)); box.inert = zu;
+      vlFolgen(true);
+    }
+    const stellen = () => setzen(zu ? 0 : zeilen(anteil * platz()));
+    const umschalten = () => { zu = !zu; stellen(); };
+    function loslassen(px) { // ganz unten = zu, sonst Höhe merken
+      zu = px < zeile();
+      if (!zu && platz()) { anteil = Math.min(1, px / platz()); if (window.Einst) Einst.setzen('textHoehe', anteil); }
+      stellen();
+    }
+    // Der Wisch gehört ganz dem Griff: ohne dies wertet Chrome ihn als Schwung und verschluckt das nächste Antippen
+    griff.addEventListener('touchmove', e => e.preventDefault(), { passive: false });
+    griff.addEventListener('pointerdown', e => {
+      if (e.button) return;
+      zug = { y: e.clientY, h: box.offsetHeight, px: box.offsetHeight }; gezogen = false;
+      try { griff.setPointerCapture(e.pointerId); } catch (x) { /* egal */ }
+    });
+    griff.addEventListener('pointermove', e => {
+      if (!zug) return;
+      if (!gezogen && Math.abs(e.clientY - zug.y) < 6) return;
+      gezogen = true; box.classList.add('zieht');
+      zug.px = Math.max(0, Math.min(platz(), zug.h + zug.y - e.clientY)); zu = zug.px < zeile(); setzen(zug.px);
+    });
+    const ende = () => { if (!zug) return; const px = zug.px; zug = null; box.classList.remove('zieht'); if (gezogen) loslassen(px); };
+    // Antippen am pointerup erkennen: direkt nach einem Wisch schluckt der Browser den nächsten click
+    griff.addEventListener('pointerup', () => { const tipp = zug && !gezogen; ende(); getippt = Date.now(); if (tipp) umschalten(); });
+    griff.addEventListener('pointercancel', ende);
+    griff.addEventListener('click', () => { if (Date.now() - getippt > 600) umschalten(); }); // Tastatur, Vorleseprogramm
+    griff.addEventListener('keydown', e => {
+      const r = { ArrowUp: 1, ArrowDown: -1 }[e.key]; if (!r) return;
+      e.preventDefault(); loslassen(Math.min(platz(), (zu ? 0 : box.offsetHeight) + r * 2 * zeile()));
+    });
+    bildEl.addEventListener('click', umschalten);
+    box.addEventListener('transitionend', e => { if (e.target === box) vlFolgen(true); });
+    new ResizeObserver(() => { if (!zug) stellen(); }).observe(schirm); // erste Höhe, Drehen, Mini-Player
   }
   // Notizen der Rätselschritte: was man zum Lösen braucht und nicht in der Szene steht (immer aus dem Buch).
   // Jede Erklärung hat eine eigene Aufnahme (<levelId>_notiz.*, bei mehreren notiz2 …) und einen eigenen Knopf.
@@ -692,7 +756,7 @@
       this.pausiert = true;
       const key = this.lv.id + ':szene', audio = audioVon(this.lv, 'szene');
       const o = this.overlay('Szene nachlesen', [
-        $('div', { class: 'nachlesen vl-rollen' }, $('div', { class: 'vl-text', 'data-vl': key, 'data-ansicht-fest': '' }, satzAbsaetze(this.lv.szene)), notizen(this.lv)),
+        $('div', { class: 'nachlesen vl-rollen' }, $('div', { class: 'vl-text', 'data-vl': key }, satzAbsaetze(this.lv.szene)), notizen(this.lv)),
         $('div', { class: 'knopf-zeile' }, vlKnopf(key, this.lv.szene, audio))
       ], [['Zurück zum Rätsel', () => { this.pausiert = false; vlAnzeigen(); }, true]]); // Vorlesen läuft in der Leiste weiter
       o.classList.add('lesen'); vlAnzeigen(true);
@@ -749,6 +813,10 @@
     hilfen: { $, mischen, zeit, ziehbar, warte, sterneText, vibrieren, saetze },
     start() {
       wurzel = document.getElementById('spiel');
+      // Rollt der Leser selbst im Text, läuft der Text kurz nicht mit (vlFolgen)
+      ['pointerdown', 'touchmove', 'wheel'].forEach(art => wurzel.addEventListener(art, e => {
+        const b = e.target.closest && e.target.closest('.vl-rollen'); if (b) b._frei = Date.now() + FOLGEN_PAUSE;
+      }, { passive: true }));
       if (!levels().length) { wurzel.textContent = 'Keine Level gefunden (buecher/*/buch.js fehlt?).'; return; }
       if (window.Menue) Menue.start(); else uebersicht();
     },

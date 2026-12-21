@@ -52,6 +52,7 @@
         $('span', { class: 'werte', text: `◉ ${st.perlen} Perlen` }),
         null),
       tagesKachel(),
+      $('button', { class: 'ws-fabelknopf', text: `Fabelbuch – ${Math.min(siegelGesamt(), fabelSeiten())} von ${fabelSeiten()} Seiten`, onclick: fabelbuch }),
       $('div', { class: 'zv-kacheln' }, spiele.map(sp => {
         const d = daten(sp.id), n = anzahl(sp);
         const stand = sp.art === 'level' ? `Level ${Math.min(d.level, n)} von ${n} · ${sterneSumme(d)} ★` : (d.rekord ? `Rekord ${d.rekord}` : 'Bonusspiel ohne Ende');
@@ -61,7 +62,6 @@
           $('span', { class: 'zv-kurz', text: sp.kurz }),
           $('span', { class: 'zv-stand', text: stand }));
       })),
-      $('button', { class: 'ws-fabelknopf', text: `Fabelbuch – ${Math.min(siegelGesamt(), fabelSeiten())} von ${fabelSeiten()} Seiten`, onclick: fabelbuch }),
       $('p', { class: 'hinweis-klein', text: 'Die Spiele sind eigene Entwürfe, nicht aus den Büchern. Werte (Punkte, Belohnungen) sind Startwerte.' })
     ));
   }

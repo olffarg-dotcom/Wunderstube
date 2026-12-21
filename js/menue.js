@@ -6,7 +6,7 @@
   const { $ } = Spiel.hilfen;
   const K = Spiel.konto;
   const EINST = 'geschichten-spiel.einst.v1';
-  const STANDARD = { thema: 'system', schrift: 'normal', ton: 'holz', tonLaut: 0.6, musik: 'ort', musikLaut: 0.35, vibration: true, audioTempo: 1, vorleseAnsicht: 'ganz' };
+  const STANDARD = { thema: 'system', schrift: 'normal', ton: 'holz', tonLaut: 0.6, musik: 'ort', musikLaut: 0.35, vibration: true, audioTempo: 1 };
 
   // ---------- Einstellungen (Gerät) ----------
   let einst = Object.assign({}, STANDARD);
@@ -253,10 +253,7 @@
         }),
         regler('e-musiklaut', 'Lautstärke Musik', einst.musikLaut, v => Einst.setzen('musikLaut', v))) : null,
       sek('Vorlesen',
-        $('h3', { text: 'Text beim Vorlesen' }),
-        $('p', { class: 'hinweis-klein', text: 'Der gelesene Satz wird markiert. Auch beim Vorlesen mit „Aa“ umschaltbar. Wechselst du zur Aufgabe, liest es oben in einer Leiste weiter.' }),
-        wahl('vl-ansicht', [['ganz', 'Ganzer Text', 'Satz hervorgehoben'], ['satz', 'Nur der Satz', 'wie Untertitel']], einst.vorleseAnsicht || 'ganz',
-          v => Einst.setzen('vorleseAnsicht', v)),
+        $('p', { class: 'hinweis-klein', text: 'Der gelesene Satz wird hervorgehoben und läuft mit. Wie viel Text du siehst, bestimmst du mit dem Pfeil über dem Text: hoch- oder runterziehen. Wechselst du zur Aufgabe, liest es oben in einer Leiste weiter.' }),
         $('h3', { text: 'Tempo der Stimme' }),
         $('p', { class: 'hinweis-klein', text: 'Gilt für alles, was vorgelesen wird, und für die Hörbücher. Auch im Hörbuch selbst einstellbar.' }),
         tempoRegler(() => einst.audioTempo, v => {

@@ -1,0 +1,63 @@
+// Prüft das Lesefeld in Szene und Auflösung: ziehen (Touch), antippen, gemerkte Höhe, Mitlaufen des gesprochenen Satzes, Symbolknöpfe;
+// dazu die Leiste über der Aufgabe und den Platz des Fabelbuchs. Aufruf: node tools/pruefen/lesefeld.cjs [Ordner für Bilder]
+const { chromium } = require('playwright'); const http = require('http'), fs = require('fs'), path = require('path');
+const ROOT = path.join(__dirname, '..', '..'), AUS = process.argv[2];
+const TYP = { '.html': 'text/html', '.js': 'text/javascript', '.mjs': 'text/javascript', '.css': 'text/css', '.webp': 'image/webp', '.m4a': 'audio/mp4', '.mp3': 'audio/mpeg', '.webmanifest': 'application/json' };
+const srv = http.createServer((q, r) => { // mit Teilabruf (Range), sonst lässt sich im Ton nicht springen
+  const p = path.join(ROOT, decodeURIComponent(q.url.split('?')[0]).replace(/\/$/, '/index.html'));
+  if (!p.startsWith(ROOT) || !fs.existsSync(p)) { r.writeHead(404); return r.end(); }
+  const n = fs.statSync(p).size, m = /bytes=(\d+)-(\d*)/.exec(q.headers.range || ''), a = m ? +m[1] : 0, e = m && m[2] ? +m[2] : n - 1;
+  r.writeHead(m ? 206 : 200, Object.assign({ 'Content-Type': TYP[path.extname(p)] || 'application/octet-stream', 'Accept-Ranges': 'bytes', 'Content-Length': e - a + 1 }, m ? { 'Content-Range': `bytes ${a}-${e}/${n}` } : {}));
+  fs.createReadStream(p, { start: a, end: e }).pipe(r);
+});
+let schlecht = 0;
+const ok = (n, w) => { if (!w) schlecht++; console.log((w ? '✓ ' : '✗ ') + n); };
+(async () => {
+  await new Promise(f => srv.listen(0, f));
+  const b = await chromium.launch({ args: ['--autoplay-policy=no-user-gesture-required'] });
+  const ctx = await b.newContext({ viewport: { width: 400, height: 800 }, deviceScaleFactor: 2, hasTouch: true, isMobile: true, serviceWorkers: 'block' });
+  const p = await ctx.newPage(), cdp = await ctx.newCDPSession(p);
+  const fehler = []; p.on('pageerror', e => fehler.push(e.message));
+  await p.goto(`http://localhost:${srv.address().port}/`); await p.waitForFunction(() => window.Spiel && document.querySelector('#spiel > *'));
+  await p.evaluate(() => { const s = Spiel._stand(); s.eingefuehrt = s.leisteErklaert = true; document.querySelectorAll('.overlay').forEach(o => o.remove()); for (const l of Spiel.levels().slice(0, 3)) s.sterne[l.id] = 3; });
+  const foto = async n => { if (AUS) await p.screenshot({ path: path.join(AUS, n + '.png') }); };
+  const szene = n => p.evaluate(n => Spiel.reise(Spiel.levels()[n]), n).then(() => p.waitForTimeout(400));
+  const mass = () => p.evaluate(() => { const r = s => document.querySelector(s).getBoundingClientRect(), t = r('.textfeld .text'); return { hoch: t.height, feldOben: r('.textfeld').top, unten: r('.knopfreihe').bottom, zeile: parseFloat(getComputedStyle(document.querySelector('.textfeld .text')).lineHeight) }; });
+  const ziehen = async nachY => {
+    const g = await p.locator('.griff').boundingBox(), x = g.x + g.width / 2, y = g.y + g.height / 2;
+    const t = (type, yy) => cdp.send('Input.dispatchTouchEvent', { type, touchPoints: yy == null ? [] : [{ x, y: yy }] });
+    await t('touchStart', y); for (let i = 1; i <= 8; i++) await t('touchMove', y + (nachY - y) * i / 8); await t('touchEnd'); await p.waitForTimeout(350);
+  };
+  // Liegt die Stelle, die gerade gesprochen wird, im sichtbaren Ausschnitt?
+  const satzSichtbar = wo => p.evaluate(wo => { const s = document.querySelector(wo + ' .vl-satz.jetzt'); if (!s) return false; const r = s.getBoundingClientRect(), k = s.closest('.vl-rollen').getBoundingClientRect();
+    return r.height <= k.height + 2 ? r.top >= k.top - 3 && r.bottom <= k.bottom + 3 : r.top <= k.top + 3 && r.bottom >= k.bottom - 3; }, wo);
+  const springe = a => p.evaluate(async a => { const t = window.__ton; t.currentTime = t.duration * a; }, a).then(() => p.waitForTimeout(1300));
+
+  await p.evaluate(() => { const P = HTMLMediaElement.prototype, alt = P.play; P.play = function () { window.__ton = this; return alt.call(this); }; });
+  await szene(0); await foto('1-anfang');
+  let m = await mass(); ok('Anfang: Text und Bild sichtbar', m.hoch > 100 && m.feldOben > 200);
+  ok('unten nur Symbole, alle beschriftet', await p.evaluate(() => [...document.querySelectorAll('.knopfreihe button, .griff')].every(k => !k.textContent.trim() && k.getAttribute('aria-label') && k.querySelector('svg'))));
+  ok('kein „Aa“, kein „Bild ansehen“', !/Aa|Bild ansehen|Text zeigen/.test(await p.evaluate(() => [...document.querySelectorAll('.textfeld button')].map(k => k.textContent).join())));
+  await ziehen(5); m = await mass(); ok(`ganz nach oben (${m.feldOben | 0})`, m.feldOben < m.zeile && m.unten <= 801); await foto('2-ganz-oben');
+  await ziehen(795); m = await mass(); ok('ganz nach unten: nur Bild', m.hoch === 0 && m.unten <= 801); await foto('3-nur-bild');
+  await szene(1); m = await mass(); ok('nächste Szene zeigt wieder Text', m.hoch > 0);
+  await p.tap('.griff'); await p.waitForTimeout(350); ok('Antippen: weg', (await mass()).hoch === 0);
+  await p.tap('.griff'); await p.waitForTimeout(350); ok('Antippen: wieder da', (await mass()).hoch > 0);
+  const g = await p.locator('.griff').boundingBox(), t = await p.locator('.textfeld .text').boundingBox();
+  await ziehen(g.y + g.height / 2 + t.height - 50); m = await mass(); ok(`klein: 2 Zeilen (${(m.hoch / m.zeile).toFixed(2)})`, Math.abs(m.hoch - 2 * m.zeile) < 1.5);
+  await szene(2); ok('Höhe bleibt im nächsten Level', Math.abs((await mass()).hoch - m.hoch) < 1.5);
+  await p.tap('.knopfreihe [aria-label="Vorlesen"]'); await p.waitForTimeout(900);
+  ok('Knopf wird Pause', await p.locator('.knopfreihe [aria-label="Vorlesen anhalten"]').count() === 1);
+  const oben = (await mass()).feldOben; let alle = true, still = true;
+  for (const a of [.05, .2, .35, .5, .65, .8, .93]) { await springe(a); alle = await satzSichtbar('.textfeld') && alle; still = Math.abs((await mass()).feldOben - oben) < 1 && still; if (a === .5) await foto('4-zwei-zeilen'); }
+  ok('2 Zeilen: gesprochene Stelle immer sichtbar', alle); ok('Feld springt nicht', still);
+  await ziehen(420); await springe(.4); ok('halbe Höhe: Satz sichtbar', await satzSichtbar('.textfeld')); await foto('5-halb');
+  await p.tap('.knopfreihe [aria-label="Vorlesen anhalten"]'); await p.waitForTimeout(200);
+  ok('Knopf wird Weiter', await p.locator('.knopfreihe [aria-label="Weiter vorlesen"]').count() === 1);
+  await p.tap('.knopfreihe [aria-label="Weiter vorlesen"]'); await p.tap('[aria-label="Zur Aufgabe"]'); await springe(.6);
+  ok('Leiste über der Aufgabe: Satz sichtbar', await satzSichtbar('.vl-leiste')); await foto('6-aufgabe');
+  await p.evaluate(() => { document.querySelector('[aria-label="Vorlesen beenden"]').click(); Zeitvertreib.sammlung(); }); await p.waitForTimeout(300);
+  ok('Fabelbuch steht über den Spielen', await p.evaluate(() => document.querySelector('.ws-fabelknopf').getBoundingClientRect().bottom <= document.querySelector('.zv-kacheln').getBoundingClientRect().top)); await foto('7-wunderstube');
+  ok('keine Skriptfehler ' + fehler, !fehler.length);
+  await b.close(); srv.close(); process.exit(schlecht ? 1 : 0);
+})().catch(e => { console.error(e); process.exit(1); });

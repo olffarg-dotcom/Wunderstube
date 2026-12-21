@@ -36,9 +36,9 @@ const ok = (n, w) => { if (!w) schlecht++; console.log((w ? '✓ ' : '✗ ') + n
   // Fehlende Datei: Meldung, Knopf zurück, erneut antippen geht
   sperre = true; const kn = p.locator('[data-vl-knopf]').first();
   await kn.click(); await p.waitForTimeout(700);
-  ok('Datei fehlt: genau eine Meldung', await p.locator('.meldung', { hasText: 'lässt sich gerade nicht laden' }).count() === 1); ok('… Knopf „Weiter“', /Weiter/.test(await kn.textContent()));
+  ok('Datei fehlt: genau eine Meldung', await p.locator('.meldung', { hasText: 'lässt sich gerade nicht laden' }).count() === 1); ok('… Knopf „Weiter“', /Weiter/.test(await kn.getAttribute('aria-label')));
   await p.click('.notiz-vorlesen'); await p.waitForTimeout(700); ok('… Erklärung: Knopf springt zurück', /Erklärung/.test(await p.textContent('.notiz-vorlesen')));
-  sperre = false; await kn.click(); await p.waitForTimeout(900); ok('… danach spielt es', /Pause/.test(await kn.textContent()));
+  sperre = false; await kn.click(); await p.waitForTimeout(900); ok('… danach spielt es', /anhalten/.test(await kn.getAttribute('aria-label')));
   // Über das Spiel
   await p.evaluate(() => Menue.ueber()); const n = await p.locator('.ueber h2').count(), k = await p.locator('.abschnitt-vorlesen').count();
   ok(`Über das Spiel: ${k} von ${n} Abschnitten mit Aufnahme`, n > 0 && k === n);
