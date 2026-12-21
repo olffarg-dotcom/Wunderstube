@@ -1,0 +1,144 @@
+{
+ "id": "in_l12",
+ "kapitel": 12,
+ "kapitelTitel": "Die Nacht im Gilman House",
+ "level": 3,
+ "titel": "Über die Dächer",
+ "buch": "Schatten über Innsmouth (H. P. Lovecraft)",
+ "bild": "buecher/lovecraft/bilder/in_12_ueber-die-daecher.svg",
+ "szene": "Der Reisende warf sich mit der Schulter gegen die Tür nach Norden. Noch einmal! Mit einem Krach sprang sie auf. Jetzt hatten sie ihn gehört. Draußen hämmerten Fäuste, überall klirrten Schlüssel. Er rannte durch das erste Zimmer und in das zweite. Dort drehte sich schon das Schloss! Er stemmte sich dagegen und schob den Riegel vor. Vor ihm lag das Fenster.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Führe den Reisenden aus dem Hotel hinaus.",
+   "breite": 7,
+   "hoehe": 10,
+   "wegpunkte": [
+    {
+     "x": 1,
+     "y": 1,
+     "name": "Zimmer 428"
+    },
+    {
+     "x": 3,
+     "y": 2,
+     "name": "Nachbarzimmer"
+    },
+    {
+     "x": 5,
+     "y": 3,
+     "name": "Drittes Zimmer"
+    },
+    {
+     "x": 4,
+     "y": 6,
+     "name": "Dach"
+    },
+    {
+     "x": 1,
+     "y": 8,
+     "name": "Dachluke"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 2,
+     "y": 1,
+     "kurz": "F",
+     "name": "Flur mit den Verfolgern"
+    },
+    {
+     "x": 3,
+     "y": 0,
+     "kurz": "F",
+     "name": "Flur mit den Verfolgern"
+    },
+    {
+     "x": 4,
+     "y": 1,
+     "kurz": "F",
+     "name": "Flur mit den Verfolgern"
+    },
+    {
+     "x": 5,
+     "y": 1,
+     "kurz": "F",
+     "name": "Flur mit den Verfolgern"
+    },
+    {
+     "x": 4,
+     "y": 2,
+     "kurz": "F",
+     "name": "Flur mit den Verfolgern"
+    },
+    {
+     "x": 0,
+     "y": 3,
+     "kurz": "S",
+     "name": "Zimmer im Süden"
+    },
+    {
+     "x": 1,
+     "y": 3,
+     "kurz": "S",
+     "name": "Zimmer im Süden"
+    },
+    {
+     "x": 0,
+     "y": 4,
+     "kurz": "S",
+     "name": "Zimmer im Süden"
+    },
+    {
+     "x": 1,
+     "y": 4,
+     "kurz": "S",
+     "name": "Zimmer im Süden"
+    },
+    {
+     "x": 2,
+     "y": 6,
+     "kurz": "H",
+     "name": "Tiefer Hof"
+    },
+    {
+     "x": 2,
+     "y": 7,
+     "kurz": "H",
+     "name": "Tiefer Hof"
+    },
+    {
+     "x": 3,
+     "y": 8,
+     "kurz": "H",
+     "name": "Tiefer Hof"
+    },
+    {
+     "x": 4,
+     "y": 4,
+     "kurz": "H",
+     "name": "Tiefer Hof"
+    }
+   ],
+   "zuglimitPuffer": 4,
+   "rasterHinweis": "† Hotel frei gezeichnet",
+   "tipps": [
+    "† Bleib unterhalb des Flurs. Vom dritten Zimmer geht es rechts hinunter aufs Dach."
+   ],
+   "minZuege": 17,
+   "notiz": "Er schob »ein Bettgestell gegen die eine und eine Kommode gegen die andere« Tür. An den Vorhängen saßen Messingringe. »Dann hakte ich schnell zwei der Ringe in den Ladenhaken und warf den Vorhang hinaus.« So landete er »auf den losen Schieferplatten des steilen Daches«. Am meisten graute ihm vor einer Sache: Seine Verfolger keuchten, grunzten und bellten. Aber keiner von ihnen sprach je ein verständliches Wort. Durch ein leeres Zimmer im Nachbarhaus kam er auf die Straße."
+  }
+ ],
+ "aufloesung": "Der Sprung wäre zu gefährlich gewesen. Aber da hingen schwere Samtvorhänge! Er riss sie samt der Stange herunter, hakte sie am Fenster ein und kletterte daran hinab. Dann über das steile Dach, durch die Luke, eine staubige Treppe hinunter. Es war zwei Uhr morgens. Aus dem Hotel quollen Gestalten mit Laternen. Sie quakten und suchten. Eine trug ein hohes Diadem. Der Reisende drückte sich in den Schatten.",
+ "belohnung": {
+  "ep": 210,
+  "perlen": 21,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Fensterladen",
+  "text": "Klappen aus Holz, die man außen vor das Fenster zieht. Ein Haken hält sie fest, wenn der Wind weht. An so einem Haken hing der Vorhang."
+ },
+ "bildLoesung": "buecher/lovecraft/bilder/in_12b_laternen-im-hof.svg"
+}

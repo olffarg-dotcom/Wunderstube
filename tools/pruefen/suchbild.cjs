@@ -3,7 +3,7 @@
 const { chromium } = require('playwright');
 const path = require('path');
 const fs = require('fs');
-const BUECHER = process.argv.slice(2).length ? process.argv.slice(2) : ['nautilus', 'poe', 'schatzinsel', 'silbersee', 'zeitmaschine'];
+const BUECHER = process.argv.slice(2).length ? process.argv.slice(2) : ['nautilus', 'poe', 'schatzinsel', 'silbersee', 'zeitmaschine', 'lovecraft'];
 // Suchbild-Level aus den Level-Dateien suchen (die Kapitel werden im Spiel erst beim Öffnen geladen)
 const wurzel = path.join(__dirname, '..', '..');
 const suchLevel = buch => { const dir = buch === 'nautilus' ? path.join(wurzel, 'levels') : path.join(wurzel, 'buecher', buch, 'levels');
@@ -21,6 +21,7 @@ const suchLevel = buch => { const dir = buch === 'nautilus' ? path.join(wurzel, 
       for (const l of Spiel.levels()) { s.bezahlt[l.id] = true; s.sterne[l.id] = s.sterne[l.id] || 3; } });
     const ids = suchLevel(buch);
     for (const id of ids) {
+      await p.evaluate(id => Buecher.waehlen(Buecher.alle().find(w => w.levels.some(l => l.id === id)).id), id); // Paket mit mehreren Werken: das passende wählen
       await p.evaluate(id => Spiel.reise(Spiel.levels().find(l => l.id === id)), id);
       await p.waitForSelector('text=Zur Aufgabe', { timeout: 5000 }); await p.waitForTimeout(200);
       await p.click('text=Zur Aufgabe'); await p.waitForTimeout(400);

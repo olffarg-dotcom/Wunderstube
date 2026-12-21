@@ -1,0 +1,73 @@
+{
+ "id": "fa_l05",
+ "kapitel": 4,
+ "kapitelTitel": "Der Stein vom Himmel",
+ "level": 5,
+ "titel": "Der Frühling der fremden Farben",
+ "buch": "Die Farbe aus dem All (H. P. Lovecraft)",
+ "bild": "buecher/lovecraft/bilder/fa_05_der-fruehling-der-fremden-farben.svg",
+ "szene": "Im Frühling schmolz der Schnee um Nahums Hof zuerst. Riesige Pflanzen schoben sich aus dem Schlamm. Die Obstbäume blühten in Farben, die niemand je gesehen hatte. Die Professoren fanden das nicht wichtig. Aber Nahums Sohn Thaddeus schwor, dass die Bäume sich bewegten, auch wenn kein Wind ging. Bald hielt die Familie nachts Wache. Da kam ein fremder Vertreter vorbei und sah etwas, was sie selbst nicht mehr bemerkten.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Der Hof bei Nacht. Finde fünf Dinge, die nicht stimmen.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "Gras, das leuchtet",
+     "x": 50,
+     "y": 72,
+     "r": 9
+    },
+    {
+     "id": "z2",
+     "name": "Baum mit Blüten in der fremden Farbe",
+     "x": 20,
+     "y": 38,
+     "r": 12
+    },
+    {
+     "id": "z3",
+     "name": "Äste, die sich ohne Wind bewegen",
+     "x": 78,
+     "y": 32,
+     "r": 12
+    },
+    {
+     "id": "z4",
+     "name": "Riesige Pflanze im Schlamm",
+     "x": 28,
+     "y": 86,
+     "r": 10
+    },
+    {
+     "id": "z5",
+     "name": "Lichtfleck bei der Scheune",
+     "x": 62,
+     "y": 52,
+     "r": 7
+    }
+   ],
+   "stoerer": [],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Hier ist nichts Gesuchtes.",
+   "tipps": [
+    "† Sieh dir beide Bäume an, dann den Boden und die Scheune."
+   ],
+   "notiz": "Alle Obstbäume »blühten in seltsamen Farben«. »Die Äste bewegten sich gewiss, und es ging kein Wind.« Der Vertreter kam aus Bolton und verkaufte Windmühlen. Er sah: »Ein mattes, aber deutliches Leuchten schien allen Pflanzen innezuwohnen, Gras, Blättern und Blüten gleichermaßen«. Ein Stück davon schien sich »im Hof nahe der Scheune verstohlen zu regen«. Ammi und die Gardners fanden, dass die Farben »an das spröde Kügelchen im Meteor erinnerten«."
+  }
+ ],
+ "aufloesung": "Der Vertreter hatte es in Arkham erzählt, und es stand in der Zeitung: Auf einem Hof im Tal leuchteten nachts die Pflanzen. Und bei der Scheune hatte sich ein Stück Licht ganz von selbst bewegt. Die Nachbarn machten nun einen weiten Bogen um den Hof. Die alte Straße wurde aufgegeben. Nur Ammi kam noch. Er und Nahum hatten die Farbe längst wiedererkannt. Es war die Farbe der kleinen Kugel im Stein.",
+ "belohnung": {
+  "ep": 140,
+  "perlen": 14,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Stinkkohl",
+  "text": "Eine nordamerikanische Sumpfpflanze, die sehr früh im Jahr blüht. Sie erzeugt eigene Wärme und kann sich so durch den Schnee schmelzen. Ihr Geruch lockt Fliegen an."
+ },
+ "bildLoesung": "buecher/lovecraft/bilder/fa_05b_der-vertreter.svg"
+}

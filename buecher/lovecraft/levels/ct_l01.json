@@ -1,0 +1,73 @@
+{
+ "id": "ct_l01",
+ "kapitel": 1,
+ "kapitelTitel": "Das Grauen in Ton",
+ "level": 1,
+ "titel": "Der verschlossene Kasten",
+ "buch": "Der Ruf des Cthulhu (H. P. Lovecraft)",
+ "bild": "buecher/lovecraft/bilder/ct_01_der-verschlossene-kasten.svg",
+ "szene": "Im Winter 1926 auf 1927 starb George Gammell Angell, ein berühmter Professor in Providence. Er war zweiundneunzig Jahre alt. Ein Seemann hatte ihn auf dem steilen Heimweg vom Hafen angerempelt, und er war gestürzt. Die Ärzte fanden keine klare Ursache. Sein Großneffe Thurston erbte alle Papiere und brachte sie nach Boston. Ein Kasten war verschlossen. Den Schlüssel fand Thurston erst am Schlüsselring des Professors. Er schloss auf und sah hinein.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Was lag in dem verschlossenen Kasten? Finde fünf Dinge.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "Flachrelief aus Ton",
+     "x": 48,
+     "y": 58,
+     "r": 9
+    },
+    {
+     "id": "z2",
+     "name": "Schlüsselring",
+     "x": 20,
+     "y": 78,
+     "r": 7
+    },
+    {
+     "id": "z3",
+     "name": "Dickes Manuskript",
+     "x": 76,
+     "y": 62,
+     "r": 10
+    },
+    {
+     "id": "z4",
+     "name": "Stapel Zeitungsausschnitte",
+     "x": 25,
+     "y": 60,
+     "r": 9
+    },
+    {
+     "id": "z5",
+     "name": "Lose Notizzettel",
+     "x": 62,
+     "y": 80,
+     "r": 9
+    }
+   ],
+   "stoerer": [],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Hier ist nichts Gesuchtes.",
+   "tipps": [
+    "† Alles liegt im Kasten oder dicht davor auf dem Schreibtisch."
+   ],
+   "notiz": "Das Relief war »weniger als einen Zoll dick und etwa fünf mal sechs Zoll groß«. Die Figur erinnerte Thurston zugleich an einen Kraken, einen Drachen und ein menschliches Zerrbild: »Ein weicher, mit Fangarmen besetzter Kopf saß auf einem grotesken, geschuppten Leib mit verkümmerten Flügeln«. Der Bericht beginnt mit einem berühmten Satz: »Das Barmherzigste auf der Welt ist, so meine ich, das Unvermögen des menschlichen Geistes, all seine Inhalte miteinander in Zusammenhang zu bringen.«"
+  }
+ ],
+ "aufloesung": "Das Flachrelief war kaum größer als eine Hand und offenbar ganz neu. Es zeigte ein Ungeheuer vor riesigen Mauern. Darunter standen Zeichen, die Thurston in keiner Sammlung je gesehen hatte. Das Manuskript trug eine Überschrift in sorgfältigen Druckbuchstaben: »CTHULHU-KULT«. War sein Onkel im Alter auf Betrüger hereingefallen? Thurston beschloss, den Bildhauer zu suchen, der dieses Ding gemacht hatte.",
+ "belohnung": {
+  "ep": 100,
+  "perlen": 10,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Flachrelief",
+  "text": "Ein Bild, das nur wenig aus einer Fläche hervortritt, etwa wie auf einer Münze."
+ },
+ "bildLoesung": "buecher/lovecraft/bilder/ct_01b_das-flachrelief.svg"
+}

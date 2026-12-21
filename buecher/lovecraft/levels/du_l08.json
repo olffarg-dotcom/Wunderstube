@@ -1,0 +1,92 @@
+{
+ "id": "du_l08",
+ "kapitel": 7,
+ "kapitelTitel": "Das Grauen bricht los",
+ "level": 4,
+ "titel": "Die Gemeinschaftsleitung",
+ "buch": "Das Grauen von Dunwich (H. P. Lovecraft)",
+ "bild": "buecher/lovecraft/bilder/du_08_die-gemeinschaftsleitung.svg",
+ "szene": "Von nun an schlief in Dunwich keiner mehr ruhig. Die Leute nagelten ihre Türen zu und trieben das Vieh in die Ställe. Das half nichts. In der ersten Nacht krachte es am Hof der Familie Frye, und die Scheune stürzte ein. Selina Frye wankte zum Telefon und erzählte es allen. Dann blieb es zwei Nächte fast still. War das Ding fort? Aber morgens lagen neue Spuren auf der Straße zum Sentinel Hill.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Bringe die Tage in die richtige Reihenfolge.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Das Haus der Whateleys zerplatzt"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Luther findet die Spuren"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Fryes Scheune stürzt ein"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Neue Spuren führen auf den Sentinel Hill und zurück"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Nachts klingeln alle Telefone, jemand ruft um Hilfe"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Am Morgen antworten nur die Fryes nicht"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 4,
+   "tipps": [
+    "† Zuerst zerbricht das Haus, dann die Scheune, und erst zuletzt ruft jemand an."
+   ],
+   "notiz": "Die Spur am Sentinel Hill führte »steil hinauf«, sogar über Felswände. Oben, beim tischartigen Stein, kehrte sie um. In der »Donnerstagnacht« schrillten »gegen drei Uhr morgens« alle Telefone. Wer abnahm, hörte »eine vor Angst wahnsinnige Stimme«: »Hilfe, o mein Gott! …« Danach nichts mehr. Am Morgen riefen sie jeden an der Leitung an »und stellten fest, dass nur die Fryes nicht antworteten«."
+  }
+ ],
+ "aufloesung": "Am Morgen gingen bewaffnete Männer zum Hof der Fryes. Aber es gab keinen Hof mehr. Das Haus war eingedrückt wie eine Eierschale. Von der Familie fehlte jede Spur. Und gesehen hatte das Ding noch immer niemand. Der alte Zebulon Whateley murmelte etwas von Liedern, die man in den Steinkreisen singen müsse. Die anderen schauderten. Wer sollte ihnen jetzt noch helfen?",
+ "belohnung": {
+  "ep": 170,
+  "perlen": 17,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Gemeinschaftsleitung",
+  "text": "Früher teilten sich auf dem Land viele Häuser eine einzige Telefonleitung. Es klingelte bei allen, und jeder konnte mithören."
+ },
+ "bildLoesung": "buecher/lovecraft/bilder/du_08b_der-leere-hof.svg"
+}

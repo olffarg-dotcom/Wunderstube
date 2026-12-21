@@ -1,0 +1,92 @@
+{
+ "id": "ct_l09",
+ "kapitel": 3,
+ "kapitelTitel": "Der Wahnsinn aus dem Meer",
+ "level": 2,
+ "titel": "Auf Johansens Spur",
+ "buch": "Der Ruf des Cthulhu (H. P. Lovecraft)",
+ "bild": "buecher/lovecraft/bilder/ct_09_auf-johansens-spur.svg",
+ "szene": "Thurston fuhr um die halbe Welt. Erst suchte er in Dunedin in Neuseeland, dem Heimathafen der Alert. Dort erzählte man von Trommeln und roten Flammen auf den Hügeln. Dann fuhr er nach Auckland, wo Johansen gewohnt hatte. Er war fortgezogen, zurück in seine alte Heimat, aber Freunde kannten die neue Adresse. In Sydney sah Thurston die Figur vom Schiff im Museum. Johansens Haar, hatte man ihm gesagt, war auf jener Reise weiß geworden.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Bringe Thurstons Reise in die richtige Reihenfolge.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Mit dem Zug nach San Francisco"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Gerüchte in Dunedin, dem Heimathafen der Alert"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "In Auckland erfährt er Johansens neue Adresse"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Im Museum von Sydney steht die Figur"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Über London nach Oslo"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Johansens Witwe gibt ihm ein Manuskript"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 4,
+   "tipps": [
+    "† Von Amerika geht es übers Meer nach Neuseeland, dann nach Australien und zuletzt nach Europa."
+   ],
+   "notiz": "In Dunedin sprach man von einem Ausflug ins Landesinnere, bei dem »man auf den fernen Hügeln schwaches Trommeln und rote Flammen bemerkt hatte«. Johansen war »mit weiß gewordenem blondem Haar zurückgekehrt«. In Sydney schworen die Geologen, »dass die Welt kein Gestein wie dieses berge«. Seiner Frau hatte Johansen gesagt, das Manuskript handle von »technischen Dingen«. Er wollte sie schützen."
+  }
+ ],
+ "aufloesung": "In Oslo öffnete eine Frau in Schwarz die Tür. Gustaf Johansen lebte nicht mehr. In einer engen Gasse am Hafen hatte ihn ein Bündel Papiere getroffen, das aus einem Dachfenster fiel. Zwei Seeleute halfen ihm auf, doch er starb, bevor der Krankenwagen kam. Die Ärzte fanden keine klare Ursache. Genau wie bei Thurstons Onkel! Johansen hatte einen Bericht hinterlassen, auf Englisch, damit seine Frau ihn nicht las. Thurston nahm ihn mit und begann noch auf dem Schiff zu lesen.",
+ "belohnung": {
+  "ep": 180,
+  "perlen": 18,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Christiania",
+  "text": "So hieß die norwegische Hauptstadt fast dreihundert Jahre lang. Seit 1925 heißt sie wieder Oslo, genau in dem Jahr, in dem die Geschichte spielt."
+ },
+ "bildLoesung": "buecher/lovecraft/bilder/ct_09b_die-witwe.svg"
+}

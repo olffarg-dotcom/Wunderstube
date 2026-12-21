@@ -1,0 +1,45 @@
+{
+ "id": "fa_l09",
+ "kapitel": 5,
+ "kapitelTitel": "Die Farbe im Brunnen",
+ "level": 4,
+ "titel": "Die Bäume greifen nach dem Himmel",
+ "buch": "Die Farbe aus dem All (H. P. Lovecraft)",
+ "bild": "buecher/lovecraft/bilder/fa_09_die-baeume-greifen.svg",
+ "szene": "»Plötzlich schnappte einer der Kriminalbeamten am Fenster kurz und scharf nach Luft.« Er starrte nach oben. Es ging kein Wind, nicht einmal ein Grashalm bewegte sich. Und doch zuckten die kahlen Äste aller Bäume! Sie krallten nach den Wolken. Dann schob sich eine dunkle Wolke vor den Mond. Da sahen es alle: An jeder Zweigspitze glühte ein kleiner Punkt. Tausend Punkte, alle in der Farbe aus dem Brunnen.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Die Äste recken sich zum Himmel.",
+   "frage": "Woran erkennen die Männer, dass nicht der Wind die Bäume bewegt?",
+   "optionen": [
+    {
+     "text": "Das trockene Gras und die Fransen am Wagen hängen ganz still.",
+     "richtig": true
+    },
+    {
+     "text": "Die Bäume sind zu dick für den Wind."
+    },
+    {
+     "text": "Der Arzt hat den Wind gemessen."
+    }
+   ],
+   "tipps": [
+    "† Was müsste sich bei Wind noch alles bewegen?"
+   ],
+   "notiz": "»Selbst die trockenen Spitzen der übrig gebliebenen Wegrauke, grau und verdorrt, und die Fransen am Dach des stehenden Kastenwagens regten sich nicht.« Wegrauke ist ein Unkraut. Die Lichter auf den Ästen glichen dem »St.-Elms-Feuer«. »Es breitet sich auf alles Organische aus, das hier in der Gegend gewesen ist«, sagte der Amtsarzt. Organisch heißt: Es lebt oder hat einmal gelebt, so wie Holz."
+  }
+ ],
+ "aufloesung": "Nun leuchtete auch das Holz am Brunnen, dann die Schuppen, dann die Bienenstöcke. Zwei Pferde rissen sich los und jagten mit dem Wagen davon. Ammis treuer Hero hatte weniger Glück, er brach tot zusammen. Die Lampe war gelöscht, und trotzdem wurde es in der Stube heller. Der Fußboden glühte. Die Fensterrahmen glühten. Es war schon im Haus! »jetzt geht's heim«, murmelte Ammi. Sie mussten hinaus, sofort.",
+ "belohnung": {
+  "ep": 180,
+  "perlen": 18,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Elmsfeuer",
+  "text": "Bei Gewitter kann an Schiffsmasten und anderen Spitzen ein bläuliches Licht glimmen. Es entsteht durch elektrische Spannung in der Luft. Die Seeleute nannten es nach dem heiligen Elmo."
+ },
+ "bildLoesung": "buecher/lovecraft/bilder/fa_09b_es-ist-im-haus.svg"
+}

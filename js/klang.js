@@ -22,7 +22,7 @@
     ['aus', 'Aus', 'keine Musik']
   ];
   const ORT_STUECK = { start: 'tiefsee', geschichte: 'tiefsee', wunderstube: 'spieluhr' };
-  const BUCH_STUECK = { nautilus: 'tiefsee', silbersee: 'praerie', schatzinsel: 'seemann', poe: 'nebel', zeitmaschine: 'spieluhr' };
+  const BUCH_STUECK = { nautilus: 'tiefsee', silbersee: 'praerie', schatzinsel: 'seemann', poe: 'nebel', zeitmaschine: 'spieluhr', lovecraft: 'nebel' };
 
   let ctx = null, master, tonBus, musikBus, hall, duckGain;
   const e = { ton: 'holz', tonLaut: 0.6, musik: 'ort', musikLaut: 0.35 };

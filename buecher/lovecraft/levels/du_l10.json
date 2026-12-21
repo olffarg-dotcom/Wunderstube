@@ -1,0 +1,45 @@
+{
+ "id": "du_l10",
+ "kapitel": 8,
+ "kapitelTitel": "Der Hügel",
+ "level": 2,
+ "titel": "Der Plan der drei Gelehrten",
+ "buch": "Das Grauen von Dunwich (H. P. Lovecraft)",
+ "bild": "buecher/lovecraft/bilder/du_10_der-plan-der-drei-gelehrten.svg",
+ "szene": "Kaum war Armitage wieder auf den Beinen, holte er Rice und Morgan. Die beiden hatten Wilbur gesehen, sie glaubten jedes Wort. Tagelang suchten sie in alten Büchern und mischten Pulver im Labor. Dann las Armitage in der Zeitung eine kleine, witzige Meldung: In Dunwich gehe ein Ungeheuer um, wohl vom vielen Whisky. Ihm wurde schwindlig. Es war schon frei! Am Freitag fuhren die drei los.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Die drei Gelehrten haben einen Plan.",
+   "frage": "Womit wollen die drei gegen das Ding antreten?",
+   "optionen": [
+    {
+     "text": "Mit einem Pulver, das es sichtbar macht, und einem Spruch aus den alten Büchern.",
+     "richtig": true
+    },
+    {
+     "text": "Mit einer Falle voller Kühe."
+    },
+    {
+     "text": "Mit einer Kanone der Staatspolizei."
+    }
+   ],
+   "tipps": [
+    "† Das Ding ist unsichtbar. Was müssen die drei also zuerst ändern?"
+   ],
+   "notiz": "»Haltet sie auf, haltet sie auf!«, hatte Armitage im Fieber gerufen. »Diese Whateleys wollten sie hereinlassen«. Und: »ich weiß, wie man das Pulver macht«. Seit Wilburs Tod war das Ding »nicht gefüttert worden«. Rice trug »einen metallenen Zerstäuber von der Art, wie man sie gegen Insekten benutzt«. Morgan nahm eine Büchse für Großwild mit, obwohl man ihn gewarnt hatte, »dass keine stoffliche Waffe helfen würde«. Die Formeln hatte Armitage auswendig gelernt, den Rest auf einem Zettel."
+  }
+ ],
+ "aufloesung": "Für die Fryes kamen sie um wenige Stunden zu spät. Fünf Polizisten waren schon da gewesen, aber ihr Wagen stand leer am Rand der Schlucht. Die Männer waren hinuntergegangen, und keiner kam zurück. In der Nacht hielten Armitage, Rice und Morgan Wache. Es grollte unter den Hügeln. Aus der Schlucht wehte der Gestank herauf, den sie aus der Bibliothek kannten. Doch das Ding wartete.",
+ "belohnung": {
+  "ep": 190,
+  "perlen": 19,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Associated Press",
+  "text": "Eine Nachrichtenagentur aus New York. Sie sammelt Meldungen und verkauft sie an Zeitungen in aller Welt, bis heute."
+ },
+ "bildLoesung": "buecher/lovecraft/bilder/du_10b_die-nachtwache.svg"
+}

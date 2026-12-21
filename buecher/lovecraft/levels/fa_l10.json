@@ -1,0 +1,155 @@
+{
+ "id": "fa_l10",
+ "kapitel": 5,
+ "kapitelTitel": "Die Farbe im Brunnen",
+ "level": 5,
+ "titel": "Die Farbe fliegt heim",
+ "buch": "Die Farbe aus dem All (H. P. Lovecraft)",
+ "bild": "buecher/lovecraft/bilder/fa_10_die-farbe-fliegt-heim.svg",
+ "szene": "Vorn am Brunnen vorbei konnte niemand mehr gehen. Aber Ammi kannte den Hof. Es gab eine Hintertür und einen Pfad über die Felder, hinauf zur hoch gelegenen Weide. Die sieben Männer stolperten hinaus. Links leuchtete die Scheune, rechts leuchteten die Obstbäume. Keiner wagte es, sich umzudrehen. Hinter ihnen wurde es immer heller.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Führe die Männer vom Hof in Sicherheit.",
+   "breite": 7,
+   "hoehe": 10,
+   "wegpunkte": [
+    {
+     "x": 3,
+     "y": 9,
+     "name": "Hintertür"
+    },
+    {
+     "x": 4,
+     "y": 4,
+     "name": "Brücke über den Bach"
+    },
+    {
+     "x": 1,
+     "y": 0,
+     "name": "Hoch gelegene Weide"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 4,
+     "y": 8,
+     "kurz": "B",
+     "name": "Brunnen"
+    },
+    {
+     "x": 4,
+     "y": 9,
+     "kurz": "B",
+     "name": "Brunnen"
+    },
+    {
+     "x": 1,
+     "y": 6,
+     "kurz": "S",
+     "name": "Leuchtende Scheune"
+    },
+    {
+     "x": 2,
+     "y": 6,
+     "kurz": "S",
+     "name": "Leuchtende Scheune"
+    },
+    {
+     "x": 1,
+     "y": 7,
+     "kurz": "S",
+     "name": "Leuchtende Scheune"
+    },
+    {
+     "x": 2,
+     "y": 7,
+     "kurz": "S",
+     "name": "Leuchtende Scheune"
+    },
+    {
+     "x": 4,
+     "y": 6,
+     "kurz": "O",
+     "name": "Obstbäume"
+    },
+    {
+     "x": 5,
+     "y": 6,
+     "kurz": "O",
+     "name": "Obstbäume"
+    },
+    {
+     "x": 4,
+     "y": 7,
+     "kurz": "O",
+     "name": "Obstbäume"
+    },
+    {
+     "x": 3,
+     "y": 5,
+     "kurz": "O",
+     "name": "Obstbäume"
+    },
+    {
+     "x": 1,
+     "y": 2,
+     "kurz": "O",
+     "name": "Obstbäume"
+    },
+    {
+     "x": 2,
+     "y": 2,
+     "kurz": "O",
+     "name": "Obstbäume"
+    },
+    {
+     "x": 3,
+     "y": 2,
+     "kurz": "O",
+     "name": "Obstbäume"
+    }
+   ],
+   "zuglimitPuffer": 4,
+   "rasterHinweis": "† Hof frei gezeichnet",
+   "tipps": [
+    "† Die Obstbäume stehen auch vor der Brücke. Dort müsst ihr einen Bogen machen."
+   ],
+   "minZuege": 19,
+   "notiz": "Ammi zeigte den Männern »die Hintertür und den Pfad über die Felder hinauf zur Zehn-Morgen-Weide«. Unterwegs überquerten sie die Brücke über den Chapman-Bach. Die Farbe schoss »senkrecht zum Himmel empor wie eine Rakete oder ein Meteor«. Doch Ammi blickte noch einmal zurück. Unten im Tal »hatte er etwas schwach aufsteigen sehen, nur um wieder auf den Ort niederzusinken«. Er wusste, »dass dieser letzte schwache Rest noch immer da unten im Brunnen lauern musste«. Warum er nie fortgezogen ist? Nahum hatte es gesagt: »kann nich' weg – zieht dich hin«."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Die Farbe ist zum Himmel gefahren.",
+   "frage": "Ammi blickt als Einziger noch einmal zurück. Was sieht er?",
+   "optionen": [
+    {
+     "text": "Ein kleiner Rest der Farbe steigt auf und sinkt zurück in den Brunnen.",
+     "richtig": true
+    },
+    {
+     "text": "Nahum winkt am Fenster."
+    },
+    {
+     "text": "Der Stein liegt wieder im Garten."
+    }
+   ],
+   "tipps": [
+    "† Nicht alles von der Farbe ist fortgeflogen."
+   ]
+  }
+ ],
+ "aufloesung": "Oben auf dem Hügel drehten sie sich um. Der ganze Hof brannte in der fremden Farbe. Dann schoss sie senkrecht zum Himmel, durch ein rundes Loch in den Wolken, und war fort. Am Morgen war dort nur noch graue Asche. Aber die Leute sagen, die versengte Heide wächst, jedes Jahr einen Zoll. Der Landvermesser gab seine Stelle auf. Er war froh, dass bald tiefes Wasser über dem Brunnen liegen würde. Trinken wollte er es nie. »Es war nur eine Farbe aus dem All«, schrieb er. Und er hoffte, dass dem alten Ammi nichts zustößt.",
+ "belohnung": {
+  "ep": 300,
+  "perlen": 30,
+  "hinweis": "† Platzhalter",
+  "titel": "Zeuge der seltsamen Tage"
+ },
+ "logbuch": {
+  "titel": "Lovecrafts Liebling",
+  "text": "Lovecraft hielt diese Geschichte für eine seiner besten. Er wollte ein Wesen aus dem Weltraum erfinden, das nicht wie ein Mensch oder Tier aussieht."
+ },
+ "bildLoesung": "buecher/lovecraft/bilder/fa_10b_wasser-ueber-dem-tal.svg"
+}

@@ -1,0 +1,133 @@
+{
+ "id": "du_l01",
+ "kapitel": 6,
+ "kapitelTitel": "Das vernagelte Haus",
+ "level": 1,
+ "titel": "Der falsche Weg",
+ "buch": "Das Grauen von Dunwich (H. P. Lovecraft)",
+ "bild": "buecher/lovecraft/bilder/du_01_der-falsche-weg.svg",
+ "szene": "Wer in Massachusetts an einer bestimmten Gabelung falsch abbiegt, kommt in ein seltsames Land. Die Bäume sind zu groß. Die Hügel sind zu rund. Auf vielen Gipfeln stehen Ringe aus hohen Steinsäulen. Hinter einer überdachten Brücke duckt sich ein Dorf mit morschen Dächern. In der alten Kirche ist jetzt ein Kramladen. Wegweiser gibt es keine mehr, jemand hat sie alle abgenommen. Der Ort heißt Dunwich. Und niemand bleibt gern lange.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Du hast dich verfahren. Finde durch das fremde Land zurück zur Landstraße.",
+   "breite": 7,
+   "hoehe": 10,
+   "wegpunkte": [
+    {
+     "x": 3,
+     "y": 9,
+     "name": "Gabelung"
+    },
+    {
+     "x": 5,
+     "y": 6,
+     "name": "Überdachte Brücke"
+    },
+    {
+     "x": 2,
+     "y": 4,
+     "name": "Dorfstraße"
+    },
+    {
+     "x": 4,
+     "y": 0,
+     "name": "Landstraße nach Aylesbury"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 4,
+     "y": 8,
+     "kurz": "S",
+     "name": "Sumpfland"
+    },
+    {
+     "x": 5,
+     "y": 8,
+     "kurz": "S",
+     "name": "Sumpfland"
+    },
+    {
+     "x": 0,
+     "y": 6,
+     "kurz": "S",
+     "name": "Sumpfland"
+    },
+    {
+     "x": 1,
+     "y": 6,
+     "kurz": "S",
+     "name": "Sumpfland"
+    },
+    {
+     "x": 3,
+     "y": 6,
+     "kurz": "T",
+     "name": "Tiefe Schlucht"
+    },
+    {
+     "x": 3,
+     "y": 7,
+     "kurz": "T",
+     "name": "Tiefe Schlucht"
+    },
+    {
+     "x": 4,
+     "y": 5,
+     "kurz": "T",
+     "name": "Tiefe Schlucht"
+    },
+    {
+     "x": 4,
+     "y": 4,
+     "kurz": "T",
+     "name": "Tiefe Schlucht"
+    },
+    {
+     "x": 2,
+     "y": 2,
+     "kurz": "H",
+     "name": "Steiler Hang"
+    },
+    {
+     "x": 3,
+     "y": 2,
+     "kurz": "H",
+     "name": "Steiler Hang"
+    },
+    {
+     "x": 4,
+     "y": 2,
+     "kurz": "H",
+     "name": "Steiler Hang"
+    },
+    {
+     "x": 5,
+     "y": 2,
+     "kurz": "H",
+     "name": "Steiler Hang"
+    }
+   ],
+   "zuglimitPuffer": 5,
+   "rasterHinweis": "† Gegend frei gezeichnet",
+   "tipps": [
+    "† Die Brücke ist der einzige Weg über die Schlucht. Hinter dem Dorf musst du den Hang ganz umgehen."
+   ],
+   "minZuege": 22,
+   "notiz": "»Die Gipfel sind zu rund und zu ebenmäßig, um Behagen und Natürlichkeit zu vermitteln«. In warmen Nächten rufen dort die Ziegenmelker. Die Einheimischen haben Angst vor diesen Vögeln. Man sagt, sie »seien Seelengeleiter, die den Seelen der Sterbenden auflauern«. Fangen sie die Seele, dann lachen sie. Entwischt sie ihnen, werden sie still. »Hinterher erfährt man manchmal, dass man durch Dunwich gekommen ist.«"
+  }
+ ],
+ "aufloesung": "Wieder auf der großen Straße! Man atmet auf. Schon vor zweihundert Jahren erzählten die Leute von Stimmen unter den Hügeln. 1747 hielt der Pfarrer darüber eine Predigt. Es rassele und zische hinter seinem Haus in der Erde, sagte er. Kurz darauf verschwand er. Und dann war da noch das, was 1928 geschah. Darüber spricht in Dunwich keiner. Aber wir erzählen es jetzt.",
+ "belohnung": {
+  "ep": 100,
+  "perlen": 10,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Ziegenmelker",
+  "text": "Nachtvögel mit großem Maul, die Insekten im Flug fangen. Die amerikanische Art ruft stundenlang ihren eigenen Namen: Whip-poor-will. Dass sie Ziegen melken, ist eine alte Sage."
+ },
+ "bildLoesung": "buecher/lovecraft/bilder/du_01b_die-predigt.svg"
+}

@@ -1,0 +1,73 @@
+{
+ "id": "in_l09",
+ "kapitel": 11,
+ "kapitelTitel": "Zadoks Geschichte",
+ "level": 3,
+ "titel": "Was Zadok auf dem Riff sah",
+ "buch": "Schatten über Innsmouth (H. P. Lovecraft)",
+ "bild": "buecher/lovecraft/bilder/in_09_zadok-auf-dem-dach.svg",
+ "szene": "»Fängst an zu sehn, he?«, kicherte Zadok. Aber ihm liefen Tränen in den Bart. Als Kind hatte er nachts oben im Haus gesessen, in einem kleinen Türmchen auf dem Dach. Er hatte das Fernrohr seines Vaters dabei. So hatte er es gesehen: Draußen auf dem Riff wimmelte es von Gestalten. Es waren keine Menschen. Kaum ging der Mond auf, sprangen sie ins Wasser.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Was sah Zadok als Junge vom Dach aus? Finde fünf Dinge.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "Schiffsfernrohr",
+     "x": 30,
+     "y": 66,
+     "r": 11
+    },
+    {
+     "id": "z2",
+     "name": "Teufelsriff",
+     "x": 56,
+     "y": 40,
+     "r": 10
+    },
+    {
+     "id": "z3",
+     "name": "Obeds Ruderboot",
+     "x": 78,
+     "y": 52,
+     "r": 8
+    },
+    {
+     "id": "z4",
+     "name": "Aufgehender Mond",
+     "x": 80,
+     "y": 22,
+     "r": 9
+    },
+    {
+     "id": "z5",
+     "name": "Gestalt, die ins Wasser taucht",
+     "x": 36,
+     "y": 46,
+     "r": 6
+    }
+   ],
+   "stoerer": [],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Hier ist nichts Gesuchtes.",
+   "tipps": [
+    "† Das Fernrohr steht beim Jungen. Alles andere ist draußen auf dem Meer."
+   ],
+   "notiz": "Der kleine Zadok sah, »wie das Riff dicht voll Gestalten wimmelte, die schnell runtertauchten, sobald der Mond aufging«. In der Schreckensnacht kletterte sein Vater aus dem Fenster, um Hilfe zu holen. Zadok hat »nie wieder was von« ihm gehört. »Wir mussten alle den Eid des Dagon schwören«, sagte er. Das Schlimmste aber komme erst noch: »es is' nich', was die Fischteufel getan ham, sondern was sie tun wer'n!« Als der Reisende aufs Meer blickte, war da nichts. Und Zadok war fort."
+  }
+ ],
+ "aufloesung": "Zadok erzählte es damals einem Mann aus dem Rat der Stadt. Obed kam ins Gefängnis. Doch dann, in einer Nacht im Jahr 1846, stiegen die Wesen aus dem Meer. Am Morgen fehlte die halbe Stadt. Das war die „Seuche“! Wer übrig war, musste schwören zu schweigen. Plötzlich starrte Zadok aufs Wasser und schrie gellend auf. »Sie ham uns gesehn – raus, um dein Leben!« Dann rannte er davon.",
+ "belohnung": {
+  "ep": 180,
+  "perlen": 18,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Dachlaterne",
+  "text": "Ein kleiner Aufbau mit Fenstern oben auf dem Dach. Er bringt Licht ins Haus, und man kann weit sehen. Manche Häuser an der Küste haben auch einen Laufgang auf dem Dach, den „Witwensteg“."
+ },
+ "bildLoesung": "buecher/lovecraft/bilder/in_09b_zadok-flieht.svg"
+}

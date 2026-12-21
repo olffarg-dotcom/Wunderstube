@@ -1,0 +1,44 @@
+{
+ "id": "fa_l07",
+ "kapitel": 5,
+ "kapitelTitel": "Die Farbe im Brunnen",
+ "level": 2,
+ "titel": "Ammis letzter Besuch",
+ "buch": "Die Farbe aus dem All (H. P. Lovecraft)",
+ "bild": "buecher/lovecraft/bilder/fa_07_ammis-letzter-besuch.svg",
+ "szene": "Zwei Wochen hörte Ammi nichts. Im November fasste er sich ein Herz und fuhr zum Hof. Kein Rauch stieg aus dem Schornstein. Nahum lag in der eiskalten Küche und lebte noch. Er redete wirr und glaubte, sein Sohn Zenas bringe Holz. Aber Zenas war nicht da. »Im Brunnen – er wohnt im Brunnen –«, sagte Nahum nur. Ammi nahm die Schlüssel und stieg zum Dachboden hinauf, um Nabby zu suchen. Doch Nabby war nicht mehr zu helfen.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "abfolge",
+   "aufgabe": "Ammi steht auf der dunklen Treppe und horcht. Merke dir, was er nacheinander bemerkt.",
+   "bewegungen": [
+    "Ein dumpfer Schlag in der Küche",
+    "Etwas schleift über den Boden",
+    "Das Holz der Treppe leuchtet",
+    "Das Pferd wiehert und läuft davon",
+    "Es platscht im Brunnen"
+   ],
+   "runden": [
+    3,
+    5
+   ],
+   "anzeigeMs": 1600,
+   "tipps": [
+    "† Erst kommen die Geräusche im Haus, dann das Leuchten, zuletzt die Geräusche von draußen."
+   ],
+   "notiz": "Auf dem Dachboden hatte Ammi sich gestreift gefühlt »wie von einem verhassten Dunsthauch«. »Seltsame Farben tanzten ihm vor den Augen«. Er glaubte zuerst, sein Wagen habe einen Stein in den Brunnen gestoßen. Aber kein Stein am Brunnenrand fehlte. Nahums letzte Worte waren eine Warnung: »es kommt von irgendwo, wo die Dinge nich' so sin' wie hier«, und »pass auf, Ammi, es wird noch was tun«."
+  }
+ ],
+ "aufloesung": "Ammi stieg hinunter. Nahum lag im Sterben und konnte kaum noch flüstern. »… die Farbe … sie brennt … kalt un' nass, aber sie brennt … hat im Brunnen gewohnt«. Sie saugte aus allem das Leben, aus Pflanzen, Tieren und Menschen. Sie war im Stein gekommen. Dann war Nahum tot. Ammi deckte ihn mit einem rot karierten Tischtuch zu. Er lief durch die Hintertür in die Felder. Am Brunnen vorbei wollte er nicht gehen. Denn das Platschen vorhin, das war kein Stein gewesen.",
+ "belohnung": {
+  "ep": 160,
+  "perlen": 16,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Phosphoreszenz",
+  "text": "So nennt man ein Nachleuchten ohne Wärme, wie bei Leuchtsternen an der Zimmerdecke. Im Buch steht das Wort für jedes geheimnisvolle Schimmern."
+ },
+ "bildLoesung": "buecher/lovecraft/bilder/fa_07b_flucht-ueber-die-felder.svg"
+}

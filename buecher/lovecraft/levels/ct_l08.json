@@ -1,0 +1,104 @@
+{
+ "id": "ct_l08",
+ "kapitel": 3,
+ "kapitelTitel": "Der Wahnsinn aus dem Meer",
+ "level": 1,
+ "titel": "Eine alte Zeitung",
+ "buch": "Der Ruf des Cthulhu (H. P. Lovecraft)",
+ "bild": "buecher/lovecraft/bilder/ct_08_eine-alte-zeitung.svg",
+ "szene": "Durch reinen Zufall sah Thurston eine alte Zeitung aus Sydney. Sie lag in einem Museum als Papier unter Steinen. Darauf war das Bild einer Figur, fast genau wie die aus dem Sumpf! Der Seemann Johansen war halb im Fieber auf dem Schiff Alert gefunden worden, diese Figur in den Händen. Thurston las die Daten. Am 1. März Sturm und Erdbeben. Am 23. März ging Johansens Mannschaft auf einer unbekannten Insel an Land. Am 2. April wieder ein Sturm. Diese Tage kannte er doch! Es waren die Tage von Wilcox.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Füge zusammen, was am selben Tag geschah.",
+   "tafeln": [
+    {
+     "id": "t1",
+     "name": "1. März"
+    },
+    {
+     "id": "t2",
+     "name": "23. März"
+    },
+    {
+     "id": "t3",
+     "name": "2. April"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Die Alert läuft nach dem Erdbeben in großer Eile aus",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Wilcox zeigt dem Professor das feuchte Relief",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Seeleute betreten eine unbekannte Insel",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Wilcox fällt ins Fieber",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Ein Sturm wirft Johansens Schiff umher",
+     "passt": [
+      {
+       "tafel": "t3",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Wilcox ist plötzlich gesund",
+     "passt": [
+      {
+       "tafel": "t3",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 3,
+   "tipps": [
+    "† Denk an den Bildhauer Wilcox aus Kapitel 1: erst das Relief, dann das Fieber, dann die plötzliche Heilung."
+   ],
+   "notiz": "Die Zeitung war das »Sydney Bulletin vom 18. April 1925«. Johansen war Steuermann auf dem Schoner Emma. Die fremde Mannschaft der Alert beschoss die Emma, bis sie zu sinken begann. Johansens Leute siegten im Kampf und fuhren auf der Alert weiter. »Am 23. März landete die Mannschaft der Emma auf einer unbekannten Insel und ließ sechs Tote zurück«. Der 2. April war der »Tag, an dem alle Träume von der feuchten Stadt aufhörten«. Wilcox hatte vom 23. März bis zum 2. April im Fieber gelegen und war am 1. März zum Professor gekommen."
+  }
+ ],
+ "aufloesung": "Alles passte zusammen. Auf der einen Seite der Erde landeten Seeleute auf einer Insel, die auf keiner Karte stand. Auf der anderen Seite träumten Künstler von einer Stadt im Meer. Und am Tag des Sturms hörten alle Träume auf. Der Sumpf, der Bildhauer, das Schiff: Das waren Glieder einer einzigen Kette. Nun musste Thurston diesen Johansen finden. Noch am selben Abend nahm er den Zug.",
+ "belohnung": {
+  "ep": 170,
+  "perlen": 17,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Datumsgrenze",
+  "text": "Eine gedachte Linie im Pazifik. Wer sie überquert, springt im Kalender um einen Tag. Darum war es bei den Seeleuten schon der 1. März, als in Amerika noch der 28. Februar war. Das steht auch im Buch."
+ },
+ "bildLoesung": "buecher/lovecraft/bilder/ct_08b_die-alert.svg"
+}

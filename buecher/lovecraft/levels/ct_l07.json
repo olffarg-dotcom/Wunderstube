@@ -1,0 +1,91 @@
+{
+ "id": "ct_l07",
+ "kapitel": 2,
+ "kapitelTitel": "Die Erzählung des Inspektors Legrasse",
+ "level": 4,
+ "titel": "Thurston besucht Wilcox",
+ "buch": "Der Ruf des Cthulhu (H. P. Lovecraft)",
+ "bild": "buecher/lovecraft/bilder/ct_07_thurston-besucht-wilcox.svg",
+ "szene": "Thurston wollte dem Bildhauer die Meinung sagen. Bestimmt hatte Wilcox den alten Professor getäuscht! Er fand ihn bei der Arbeit, zart, dunkel und ein wenig ungepflegt. Überall standen Figuren aus Ton. Sie waren wirklich gut. Thurston sagte, wer er war, und brachte Wilcox vorsichtig zum Reden. Wilcox erzählte von den Träumen, als sähe er sie noch vor sich: eine feuchte Stadt aus grünem Stein, deren Geometrie »ganz falsch« war. War er ein Schwindler?",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "ueberzeugen",
+   "aufgabe": "Widerlege Thurstons Verdacht gegen Wilcox.",
+   "gegenueber": "Thurstons Verdacht",
+   "anzeige": "Thurstons Urteil†",
+   "stufen": [
+    "misstrauisch†",
+    "nachdenklich†",
+    "von Wilcox’ Ehrlichkeit überzeugt†"
+   ],
+   "reaktion": "† Das überzeugt Thurston nicht.",
+   "runden": [
+    {
+     "einwand": "Er will sich nur wichtigmachen.†",
+     "karten": [
+      {
+       "text": "Seine Arbeiten zeigen eine tiefe, echte Begabung.",
+       "richtig": true
+      },
+      {
+       "text": "† Er ist sehr höflich."
+      },
+      {
+       "text": "† Er hat reiche Eltern."
+      }
+     ],
+     "antwort": "† Thurston sieht sich die Tonfiguren genauer an."
+    },
+    {
+     "einwand": "Er hat die Figur irgendwo abgeschaut.†",
+     "karten": [
+      {
+       "text": "Er hat sie nur in seinem Traum gesehen, und sie entstand wie von selbst unter seinen Händen.",
+       "richtig": true
+      },
+      {
+       "text": "† Er hat sie in einem Museum gesehen."
+      },
+      {
+       "text": "† Er hat sie gekauft."
+      }
+     ],
+     "antwort": "† Thurston wird nachdenklich."
+    },
+    {
+     "einwand": "Er weiß alles über den Kult.†",
+     "karten": [
+      {
+       "text": "Er weiß nur, was er aus den Fragen des Professors erraten hat.",
+       "richtig": true
+      },
+      {
+       "text": "† Er will es nicht sagen."
+      },
+      {
+       "text": "† Er hat ein Buch darüber."
+      }
+     ],
+     "antwort": "† Thurston hält Wilcox nun für ehrlich."
+    }
+   ],
+   "tipps": [
+    "† Achte darauf, was wirklich etwas über Wilcox’ Ehrlichkeit sagt."
+   ],
+   "festeHaltung": "An den Kult selbst glaubt Thurston noch nicht",
+   "notiz": "Thurston gab sofort zu, dass Wilcox' Begabung »tatsächlich tief und echt ist«. »In kurzer Zeit war ich von seiner völligen Aufrichtigkeit überzeugt«. Wilcox konnte sich nicht erinnern, das Urbild je gesehen zu haben, außer in seinem Traumrelief. Die Umrisse »hatten sich unmerklich unter seinen Händen geformt«. Vom Kult wusste er nur, »was das unerbittliche Ausfragen meines Onkels hatte durchblicken lassen«."
+  }
+ ],
+ "aufloesung": "Wilcox war ehrlich. Thurston dachte nun, der junge Mann habe irgendwann vom Kult gehört und es wieder vergessen. Sie trennten sich freundlich. Dann reiste Thurston nach New Orleans und sprach mit Legrasse. Die Religion im Sumpf gab es wirklich, sie war uralt und geheim. Und ein neuer Gedanke ließ ihn nicht los: War der Sturz seines Onkels gar kein Zufall gewesen? »Ich glaube, Professor Angell starb, weil er zu viel wusste«, schrieb er.",
+ "belohnung": {
+  "ep": 160,
+  "perlen": 16,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Providence",
+  "text": "Die Hauptstadt des kleinen US-Bundesstaats Rhode Island. Lovecraft wurde hier geboren und lebte fast sein ganzes Leben in der Stadt. Das Haus von Wilcox, das Fleur-de-Lys-Gebäude, gibt es wirklich."
+ },
+ "bildLoesung": "buecher/lovecraft/bilder/ct_07b_die-steile-gasse.svg"
+}

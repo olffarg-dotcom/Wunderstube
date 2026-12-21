@@ -1,0 +1,90 @@
+{
+ "id": "in_l07",
+ "kapitel": 11,
+ "kapitelTitel": "Zadoks Geschichte",
+ "level": 1,
+ "titel": "Der alte Zadok",
+ "buch": "Schatten über Innsmouth (H. P. Lovecraft)",
+ "bild": "buecher/lovecraft/bilder/in_07_der-alte-zadok.svg",
+ "szene": "Der Reisende besorgte eine Flasche Whiskey. Damit, hatte der Ladenjunge gesagt, werde Zadok gesprächig. Es klappte: Der Alte schlurfte hinter ihm her. An einem verlassenen Kai setzten sie sich auf bemooste Steine. Zadok trank, aber er redete nur über die Zeitung. Eine Stunde verging, dann fast noch eine. Da fiel sein Blick aufs Meer, auf die schwarze Linie des Teufelsriffs. Und er begann zu flüstern.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "ueberzeugen",
+   "aufgabe": "Bring Zadok zum Erzählen.",
+   "gegenueber": "Zadok",
+   "anzeige": "Zadok†",
+   "stufen": [
+    "schweigt†",
+    "murmelt†",
+    "erzählt†"
+   ],
+   "reaktion": "† Zadok brummt und sieht sich um.",
+   "runden": [
+    {
+     "einwand": "Die dürfen uns nicht zusammen sehen!†",
+     "karten": [
+      {
+       "text": "Hier am alten Kai kann uns niemand beobachten.",
+       "richtig": true
+      },
+      {
+       "text": "† Dann gehen wir doch auf den großen Platz."
+      },
+      {
+       "text": "† Wer sind denn „die“? Ich rufe sie."
+      }
+     ],
+     "antwort": "† Zadok setzt sich auf die Steine."
+    },
+    {
+     "einwand": "Mir glaubt ja doch nie einer.†",
+     "karten": [
+      {
+       "text": "Ich höre dir zu. Du hast alles selbst miterlebt.",
+       "richtig": true
+      },
+      {
+       "text": "† Der Ladenjunge sagt auch, du spinnst."
+      },
+      {
+       "text": "† Dann erzähl mir lieber einen Witz."
+      }
+     ],
+     "antwort": "† Zadok rückt näher heran."
+    },
+    {
+     "einwand": "Siehst du das Riff da draußen?†",
+     "karten": [
+      {
+       "text": "Ja. Was hat dort angefangen?",
+       "richtig": true
+      },
+      {
+       "text": "† Ich sehe nur Wasser."
+      },
+      {
+       "text": "† Schönes Wetter heute."
+      }
+     ],
+     "antwort": "† Zadok beginnt zu erzählen."
+    }
+   ],
+   "tipps": [
+    "† Zadok hat Angst und möchte ernst genommen werden."
+   ],
+   "notiz": "Der Reisende wählte den Platz sorgfältig. Ein verfallenes Lagerhaus »schützte den Ort vor jedem möglichen Blick«. Das Riff nannte Zadok »Tor zur Hölle – steil runter bis auf 'n Grund, den kein Lot nich' erreicht«. »Mir glaubt nie einer, wenn ich's jetzt erzähl'«, klagte er. Und er sagte zu dem Reisenden: »wenn ich dich so ansehe, hast du so was von den scharf lesenden Augen, wie Obed sie hatte.« Der Reisende hielt alles für betrunkenes Gerede."
+  }
+ ],
+ "aufloesung": "»Da hat alles angefangen«, zischte Zadok. Damals ging es Innsmouth schlecht. Schiffe sanken, die Mühlen standen still. Nur Kapitän Obed Marsh fuhr noch in die Südsee. Dort hatte er mehr herausgefunden, »als gut für ihn war«. Zadok sah den Reisenden lange an. Dessen Augen erinnerten ihn an jemanden. Dann erzählte er weiter, und dem Reisenden wurde trotz der Sonne kalt.",
+ "belohnung": {
+  "ep": 160,
+  "perlen": 16,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Prohibition",
+  "text": "Von 1920 bis 1933 war Alkohol in den USA verboten. Whiskey gab es nur heimlich. Darum glaubten viele Leute, bei den Verhaftungen in Innsmouth gehe es um Schnaps. Sachinfo†, der zweite Teil steht im Buch."
+ },
+ "bildLoesung": "buecher/lovecraft/bilder/in_07b_kaeptn-obed.svg"
+}

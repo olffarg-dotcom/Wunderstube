@@ -1,0 +1,146 @@
+{
+ "id": "ct_l05",
+ "kapitel": 2,
+ "kapitelTitel": "Die Erzählung des Inspektors Legrasse",
+ "level": 2,
+ "titel": "Trommeln im Sumpf",
+ "buch": "Der Ruf des Cthulhu (H. P. Lovecraft)",
+ "bild": "buecher/lovecraft/bilder/ct_05_trommeln-im-sumpf.svg",
+ "szene": "Am 1. November 1907, erzählte Legrasse, kam ein Hilferuf aus dem Sumpf südlich von New Orleans. Dort lebten einfache Siedler. Nachts hörten sie Trommeln, und einige von ihnen waren verschwunden. Zwanzig Polizisten fuhren hin. Am Ende der Straße mussten sie zu Fuß weiter, meilenweit durch schwarzes Wasser und Zypressen. In der Siedlung liefen ihnen die Leute entgegen. Weit hinten im Wald schimmerte es rot. Keiner der Siedler wollte mitkommen.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Führe den Trupp durch den Sumpf zum roten Schein.",
+   "breite": 7,
+   "hoehe": 10,
+   "wegpunkte": [
+    {
+     "x": 0,
+     "y": 0,
+     "name": "Ende der Straße"
+    },
+    {
+     "x": 5,
+     "y": 4,
+     "name": "Siedlung"
+    },
+    {
+     "x": 2,
+     "y": 9,
+     "name": "Grasinsel mit dem roten Schein"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 1,
+     "y": 1,
+     "kurz": "T",
+     "name": "Tiefes Wasser"
+    },
+    {
+     "x": 2,
+     "y": 1,
+     "kurz": "T",
+     "name": "Tiefes Wasser"
+    },
+    {
+     "x": 2,
+     "y": 2,
+     "kurz": "T",
+     "name": "Tiefes Wasser"
+    },
+    {
+     "x": 4,
+     "y": 6,
+     "kurz": "T",
+     "name": "Tiefes Wasser"
+    },
+    {
+     "x": 5,
+     "y": 6,
+     "kurz": "T",
+     "name": "Tiefes Wasser"
+    },
+    {
+     "x": 6,
+     "y": 6,
+     "kurz": "T",
+     "name": "Tiefes Wasser"
+    },
+    {
+     "x": 4,
+     "y": 0,
+     "kurz": "W",
+     "name": "Wurzeldickicht"
+    },
+    {
+     "x": 4,
+     "y": 1,
+     "kurz": "W",
+     "name": "Wurzeldickicht"
+    },
+    {
+     "x": 4,
+     "y": 2,
+     "kurz": "W",
+     "name": "Wurzeldickicht"
+    },
+    {
+     "x": 0,
+     "y": 5,
+     "kurz": "W",
+     "name": "Wurzeldickicht"
+    },
+    {
+     "x": 1,
+     "y": 5,
+     "kurz": "W",
+     "name": "Wurzeldickicht"
+    },
+    {
+     "x": 1,
+     "y": 7,
+     "kurz": "S",
+     "name": "Der verborgene See der Sage"
+    },
+    {
+     "x": 2,
+     "y": 7,
+     "kurz": "S",
+     "name": "Der verborgene See der Sage"
+    },
+    {
+     "x": 3,
+     "y": 7,
+     "kurz": "S",
+     "name": "Der verborgene See der Sage"
+    },
+    {
+     "x": 2,
+     "y": 8,
+     "kurz": "S",
+     "name": "Der verborgene See der Sage"
+    }
+   ],
+   "zuglimitPuffer": 4,
+   "rasterHinweis": "† Sumpf frei gezeichnet",
+   "tipps": [
+    "† Umgeht erst das tiefe Wasser. Hinter der Siedlung führt der Weg im Bogen um den See."
+   ],
+   "minZuege": 21,
+   "notiz": "Der Trupp kam mit zwei Kutschen und einem Automobil. »Der gedämpfte Schlag der Trommeln war jetzt schwach zu hören, weit, weit voraus«. Die Siedler erzählten von »einem verborgenen See, den kein sterbliches Auge je erblickt hatte«. Der Stein im Feuer war »etwa acht Fuß« hoch, das sind fast zweieinhalb Meter. Einer der Polizisten, Joseph Galvez, glaubte tief im Wald das Schlagen großer Flügel zu hören."
+  }
+ ],
+ "aufloesung": "Auf einer Insel im Sumpf brannte ein großer Ring aus Feuer. Darin stand ein hoher Stein, und oben auf dem Stein hockte die kleine Figur. Fast hundert Menschen tanzten und brüllten ihr Lied. Die Verschwundenen fand man nur noch tot. Die Polizisten zitterten, aber sie griffen ein. Fünf Minuten herrschte wildes Durcheinander, und fünf der Tänzer starben. Etwa siebenundvierzig nahm Legrasse gefangen. Die Figur nahm er mit.",
+ "belohnung": {
+  "ep": 140,
+  "perlen": 14,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Sumpfzypresse",
+  "text": "Ein Baum, der im Wasser stehen kann. Um seinen Stamm ragen oft Wurzeln wie kleine Türme aus dem Sumpf. In Louisiana wachsen ganze Wälder davon."
+ },
+ "bildLoesung": "buecher/lovecraft/bilder/ct_05b_das-feuer-auf-der-insel.svg"
+}

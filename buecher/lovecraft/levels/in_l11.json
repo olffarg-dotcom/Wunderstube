@@ -1,0 +1,44 @@
+{
+ "id": "in_l11",
+ "kapitel": 12,
+ "kapitelTitel": "Die Nacht im Gilman House",
+ "level": 2,
+ "titel": "Schritte im Flur",
+ "buch": "Schatten über Innsmouth (H. P. Lovecraft)",
+ "bild": "buecher/lovecraft/bilder/in_11_schritte-im-flur.svg",
+ "szene": "Da war es, ganz leise. Jemand steckte einen Schlüssel in das Schloss seiner Tür! Der Reisende lag still wie ein Stein. Die Tür hielt, der Riegel tat seinen Dienst. Die Schritte wanderten weiter. Draußen knarrte Holz. Wer auch immer das war, er gab nicht so schnell auf. Hör genau hin: Von wo kommt es jetzt?",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "abfolge",
+   "aufgabe": "Merke dir, was der Reisende nacheinander hört.",
+   "bewegungen": [
+    "Die Treppe knarrt",
+    "Ein Schlüssel tastet an seiner Tür",
+    "Es rüttelt an der Tür zum Zimmer im Norden",
+    "Es rüttelt an der Tür zum Zimmer im Süden",
+    "Die Schritte gehen die Treppe hinunter"
+   ],
+   "runden": [
+    3,
+    5
+   ],
+   "anzeigeMs": 1600,
+   "tipps": [
+    "† Jemand kommt herauf, probiert erst seine Tür, dann Norden, dann Süden, und geht wieder."
+   ],
+   "notiz": "»Ohne den geringsten Schatten eines Zweifels machte sich jemand am Schloss meiner Tür zu schaffen«. Danach wurde »das Zimmer im Norden mit einem Hauptschlüssel betreten«, dann das im Süden. »Diesmal ging das Knarren den Flur entlang und die Treppe hinunter«. Der Reisende begriff: Sie wussten nun, dass alles verriegelt war. Sie würden wiederkommen, und dann nicht allein. »Die Tür im Norden ging von mir weg auf«, die konnte er auframmen."
+  }
+ ],
+ "aufloesung": "Nur weg hier! Er wollte Licht machen, doch der Strom war abgeschaltet. Von unten kamen Laute. Es waren keine Worte, eher ein Bellen und Quaken. Er schlich zum Fenster. Drei Stockwerke tief, keine Leiter. Aber zwei Zimmer weiter lag ein Dach ganz nah unter dem Fenster. Dahin musste er. Er schob gerade die Kommode vor die Tür, da klopfte es, laut und immer lauter.",
+ "belohnung": {
+  "ep": 200,
+  "perlen": 20,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Hauptschlüssel",
+  "text": "Ein Schlüssel, der alle Türen eines Hauses öffnet. Gegen einen Riegel innen an der Tür hilft er nicht."
+ },
+ "bildLoesung": "buecher/lovecraft/bilder/in_11b_der-blick-hinaus.svg"
+}

@@ -1,0 +1,73 @@
+{
+ "id": "ct_l10",
+ "kapitel": 3,
+ "kapitelTitel": "Der Wahnsinn aus dem Meer",
+ "level": 3,
+ "titel": "Die falsche Stadt",
+ "buch": "Der Ruf des Cthulhu (H. P. Lovecraft)",
+ "bild": "buecher/lovecraft/bilder/ct_10_die-falsche-stadt.svg",
+ "szene": "Johansen erzählte in seinem Bericht, was er der Zeitung verschwiegen hatte. Mitten im Meer ragte eine riesige Säule aus dem Wasser. Darunter lag eine Küste aus Schlamm, Tang und gewaltigen grünen Mauern. Das war die Spitze von R'lyeh! Die Männer kletterten hinauf. Nichts stimmte hier. Eine Stelle im Fels sah erst gewölbt aus und beim zweiten Blick hohl. Da rief Rodriguez: Er hatte eine Tür gefunden, groß wie ein Scheunentor.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "In dieser Stadt stimmt kein Winkel. Finde fünf Dinge.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "Hoher Monolith",
+     "x": 62,
+     "y": 22,
+     "r": 10
+    },
+    {
+     "id": "z2",
+     "name": "Geschnitzte Tür",
+     "x": 58,
+     "y": 52,
+     "r": 12
+    },
+    {
+     "id": "z3",
+     "name": "Kleines Boot am Ufer",
+     "x": 16,
+     "y": 88,
+     "r": 9
+    },
+    {
+     "id": "z4",
+     "name": "Seemann, der ruft",
+     "x": 40,
+     "y": 66,
+     "r": 7
+    },
+    {
+     "id": "z5",
+     "name": "Die Alert draußen auf dem Meer",
+     "x": 15,
+     "y": 46,
+     "r": 8
+    }
+   ],
+   "stoerer": [],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Hier ist nichts Gesuchtes.",
+   "tipps": [
+    "† Suche erst bei den Riesenblöcken, dann am Ufer und zuletzt weit draußen auf dem Wasser."
+   ],
+   "notiz": "Die Küste bestand aus »vermischtem Schlamm, Schlick und tangbewachsenem zyklopischem Mauerwerk«. „Zyklopisch“ heißt: wie von Riesen gebaut. Die Tür war, so sagte Johansen, »wie ein großes Scheunentor«. Die Männer konnten nicht entscheiden, »ob sie flach lag wie eine Falltür oder schräg wie eine Kellertür im Freien«. Wilcox hätte gesagt: »Die Geometrie des Ortes war ganz falsch.« Über das Wesen schrieb Thurston nur: »Ein Berg ging oder stolperte.«"
+  }
+ ],
+ "aufloesung": "Lag die Tür flach oder stand sie schräg? Keiner konnte es sagen. Sie drückten und tasteten. Da gab die riesige Platte nach, ganz sanft und langsam. Dahinter war es schwarz, so schwarz, dass die Dunkelheit wie Rauch herausquoll. Ein schlimmer Geruch stieg auf. Hawkins hörte tief unten ein Schwappen. Alle lauschten. Und dann kam Es heraus: Cthulhu war erwacht.",
+ "belohnung": {
+  "ep": 190,
+  "perlen": 19,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Falsche Geometrie",
+  "text": "In der Schule gilt die Geometrie des Griechen Euklid. Mathematiker haben auch andere entwickelt, in denen zum Beispiel die Winkel im Dreieck nicht zusammen 180 Grad ergeben. Lovecraft machte daraus eine unheimliche Stadt."
+ },
+ "bildLoesung": "buecher/lovecraft/bilder/ct_10b_die-tuer-oeffnet-sich.svg"
+}

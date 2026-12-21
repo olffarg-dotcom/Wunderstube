@@ -1,0 +1,100 @@
+{
+ "id": "du_l07",
+ "kapitel": 7,
+ "kapitelTitel": "Das Grauen bricht los",
+ "level": 3,
+ "titel": "Spuren groß wie Fässer",
+ "buch": "Das Grauen von Dunwich (H. P. Lovecraft)",
+ "bild": "buecher/lovecraft/bilder/du_07_spuren-gross-wie-faesser.svg",
+ "szene": "Am 10. September kam der Knecht Luther Brown schreiend vom Feld gerannt. Auf der Straße waren Spuren, rund und riesig! Zur selben Zeit lief der Junge Chauncey zum Hof der Whateleys. Das vernagelte Haus war von innen zerplatzt, die Balken lagen überall. Sie hatten beide genug gesehen. Alles, was in Dunwich ein Telefon hatte, hörte mit, als ihre Geschichten durch die Leitung gingen.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Zwei Zeugen, zwei Berichte. Wer hat was gesehen?",
+   "tafeln": [
+    {
+     "id": "t1",
+     "name": "Luther sah es auf der Straße"
+    },
+    {
+     "id": "t2",
+     "name": "Chauncey sah es bei den Höfen"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Büsche sind weggedrückt wie von einem Haus",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Runde Abdrücke, groß wie Fassböden",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "In jedem Abdruck Linien wie Palmblätter",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Das alte Haus ist in die Luft geflogen",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Klebriges Zeug tropft vom Fußboden",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Auf der Weide fehlt die Hälfte der Kühe",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 3,
+   "tipps": [
+    "† Luther fand die Spur im Schlamm der Straße. Chauncey war bei den Höfen."
+   ],
+   "notiz": "Luther erzählte: »große runde Abdrücke, so groß wie Fassböden«, »bloß dass es viel mehr sin', als vier Füße machen könnten«. Jeder »war voll Linien, die von einer Stelle ausgehn«. Chauncey berichtete, »das Haus vom alten Whateley is' ganz in die Luft geflogen, die Balken rings verstreut, als wär' Dynamit drin gewesen«. Steinmauern lagen umgekippt, und von den Kühen auf der oberen Weide sagte er: »Die Hälfte davon is' ganz weg«. Die Zeitung in Aylesbury machte nur einen Witz daraus."
+  }
+ ],
+ "aufloesung": "Jetzt verstanden sie es. Wilbur war fort, und niemand hatte das Ding im Obergeschoss gefüttert. Da war es ausgebrochen. Männer folgten der breiten Schneise bis zu einer tiefen Schlucht, Cold Spring Glen. Dort ging es hinab. Alle Bäume am Hang waren geknickt. Die Hunde wollten nicht weiter, und die Männer auch nicht. Von unten kam kein Laut, nur dieser Gestank.",
+ "belohnung": {
+  "ep": 160,
+  "perlen": 16,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Oxhoft",
+  "text": "Ein altes großes Fass für Wein, Bier oder Tabak, gut zweihundert Liter. Mit so einem Fass verglichen die Leute die Spuren."
+ },
+ "bildLoesung": "buecher/lovecraft/bilder/du_07b_die-schlucht.svg"
+}

@@ -1,0 +1,92 @@
+{
+ "id": "in_l04",
+ "kapitel": 10,
+ "kapitelTitel": "Die stille Stadt",
+ "level": 1,
+ "titel": "Ankunft",
+ "buch": "Schatten über Innsmouth (H. P. Lovecraft)",
+ "bild": "buecher/lovecraft/bilder/in_04_ankunft.svg",
+ "szene": "Am nächsten Morgen um zehn ratterte der Bus heran, klein, grau und schmutzig. Alle Leute auf dem Platz gingen schnell weg. Der Fahrer hieß Joe Sargent. Er hatte vorquellende Augen, die nie blinzelten, und tiefe Falten am Hals. Er schlurfte, und er roch nach Fisch. Der Reisende war der einzige Fahrgast. Er setzte sich weit nach hinten und sah aus dem Fenster.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Bringe die Fahrt in die richtige Reihenfolge.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Sand und Riedgras am Meer"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Vom Kamm aus liegt Innsmouth unten im Tal"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Verlassene Höfe am Straßenrand"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Die Halle des Dagon-Ordens"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Der Bus rollt über die Brücke am Wasserfall"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Halt vor dem Hotel Gilman House"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 4,
+   "tipps": [
+    "† Erst die Küste, dann der Blick hinunter, dann die Stadt selbst mit ihrem Platz und der Brücke."
+   ],
+   "notiz": "Zuerst wurde »die Landschaft aus Sand und Riedgras und verkrüppeltem Gesträuch« »immer öder«. Dann kam der Kamm, und unten lag eine große Stadt mit »einem unheilverkündenden Mangel an sichtbarem Leben«. Kaum ein Schornstein rauchte. Danach zogen verlassene Höfe vorbei. An einem runden Platz las er auf einem Schild »Esoterischer Orden des Dagon«. Dort sah er auch die Gestalt in der Kirche. »Als wir über die Brücke klirrten«, tosten die Wasserfälle. Gleich dahinter hielt der Bus."
+  }
+ ],
+ "aufloesung": "Der Reisende stieg aus und atmete auf. Aber ein Bild ging ihm nicht aus dem Kopf. Unterwegs hatte die Kellertür einer Kirche offen gestanden. Drinnen im Schwarzen war eine Gestalt vorbeigegangen. Wohl nur der Pfarrer, sagte er sich. Doch auf dem Kopf trug er so ein goldenes Diadem! Warum hatte ihn das so erschreckt? Er wusste es nicht.",
+ "belohnung": {
+  "ep": 130,
+  "perlen": 13,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Salzmarsch",
+  "text": "Flaches Land am Meer, das bei Flut immer wieder überschwemmt wird. Dort wachsen nur Pflanzen, die Salz vertragen. Durch die Marsch ziehen sich Wasserrinnen, die Priele."
+ },
+ "bildLoesung": "buecher/lovecraft/bilder/in_04b_die-kirchentuer.svg"
+}

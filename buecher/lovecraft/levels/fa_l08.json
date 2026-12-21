@@ -1,0 +1,90 @@
+{
+ "id": "fa_l08",
+ "kapitel": 5,
+ "kapitelTitel": "Die Farbe im Brunnen",
+ "level": 3,
+ "titel": "Sechs Männer am Brunnen",
+ "buch": "Die Farbe aus dem All (H. P. Lovecraft)",
+ "bild": "buecher/lovecraft/bilder/fa_08_sechs-maenner-am-brunnen.svg",
+ "szene": "Noch am selben Tag ging Ammi zur Polizei. Sechs Männer fuhren mit ihm zurück, darunter ein Arzt und ein Tierarzt. Sie schöpften den Brunnen aus. Unten fanden sie, was von Merwin und Zenas geblieben war. Einer stieß mit der Stange in den Schlamm und fand keinen Grund. Dann wurde es Nacht, und alle gingen ins Haus. Da begann der Brunnen zu leuchten! Draußen scheuten die Pferde. Der Kutscher wollte zur Tür hinaus. Ammi musste ihn zurückhalten.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "ueberzeugen",
+   "aufgabe": "Überzeuge den Kutscher, im Haus zu bleiben.",
+   "gegenueber": "Der Kutscher",
+   "anzeige": "Der Kutscher†",
+   "stufen": [
+    "will hinaus†",
+    "zögert†",
+    "bleibt†"
+   ],
+   "reaktion": "† Er greift wieder nach der Klinke.",
+   "runden": [
+    {
+     "einwand": "Ich muss zu den Pferden!†",
+     "karten": [
+      {
+       "text": "Im Brunnen wohnt etwas, das einem das Leben aussaugt.",
+       "richtig": true
+      },
+      {
+       "text": "† Die Pferde gehören dir doch gar nicht."
+      },
+      {
+       "text": "† Es regnet draußen."
+      }
+     ],
+     "antwort": "† Er lässt die Klinke los."
+    },
+    {
+     "einwand": "Das ist doch nur ein bisschen Licht.†",
+     "karten": [
+      {
+       "text": "Es ist eine Wolke aus Farbe, dieselbe wie in der Kugel im Stein.",
+       "richtig": true
+      },
+      {
+       "text": "† Das ist nur der Mond."
+      },
+      {
+       "text": "† Da hat jemand eine Laterne vergessen."
+      }
+     ],
+     "antwort": "† Er starrt zum Brunnen hinaus."
+    },
+    {
+     "einwand": "Wird es wieder schwächer?†",
+     "karten": [
+      {
+       "text": "Nein. Es frisst von allem, was lebt, und wird immer stärker.",
+       "richtig": true
+      },
+      {
+       "text": "† Ja, gleich ist es vorbei."
+      },
+      {
+       "text": "† Das hängt vom Wetter ab."
+      }
+     ],
+     "antwort": "† Er tritt von der Tür zurück."
+    }
+   ],
+   "tipps": [
+    "† Ammi nimmt die Gefahr ernst und sagt, was er selbst gesehen hat."
+   ],
+   "notiz": "Ammi flüsterte: »Nahum hat gesagt, im Brunnen wohnt was, das einem das Leben aussaugt.« Er sagte, es sei »bloß 'ne Wolke aus Farbe« und stamme aus einer runden Kugel wie der im Meteorstein. »Nahum hat gedacht, es frisst von allem, was lebt, un' wird die ganze Zeit stärker.« Dass es so weit draußen am Himmel andere Gesetze gibt, hatten schon die Professoren gesagt: »Das is' was von drüben.«"
+  }
+ ],
+ "aufloesung": "Der Kutscher blieb. Die Männer drängten sich ans Fenster. Aus dem schwarzen Schacht stieg ein Strahl, wie von einem gedämpften Scheinwerfer. Ammi kannte diese Farbe. Er hatte sie in der Kugel gesehen, in den Blüten im Frühling und heute vor dem Fenster der Dachkammer. Sie wurde heller und heller. »Er schien nicht mehr heraus; er strömte heraus«.",
+ "belohnung": {
+  "ep": 170,
+  "perlen": 17,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Brunnenschwengel",
+  "text": "Ein langer Balken auf einem Pfosten, wie eine Wippe. An einem Ende hängt der Eimer, am anderen ein Gewicht. So zieht man Wasser fast ohne Mühe hoch."
+ },
+ "bildLoesung": "buecher/lovecraft/bilder/fa_08b_der-strahl.svg"
+}

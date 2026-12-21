@@ -1,0 +1,44 @@
+{
+ "id": "du_l04",
+ "kapitel": 6,
+ "kapitelTitel": "Das vernagelte Haus",
+ "level": 4,
+ "titel": "Die Ziegenmelker",
+ "buch": "Das Grauen von Dunwich (H. P. Lovecraft)",
+ "bild": "buecher/lovecraft/bilder/du_04_die-ziegenmelker.svg",
+ "szene": "Im August 1924 rief Wilbur eilig den Arzt. Der alte Whateley lag im Sterben. Draußen im Dunkeln saßen unzählige Ziegenmelker, und sie pfiffen genau im Takt seines Atems. Aus dem leeren Raum über dem Bett kam ein Plätschern, wie Wellen am Strand. Da wachte der Alte noch einmal auf. »Mehr Platz, Willy, bald mehr Platz«, keuchte er. »Du wächst – un' das wächst schneller.«",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "abfolge",
+   "aufgabe": "Der Alte gibt Wilbur letzte Anweisungen. Merke dir die Reihenfolge.",
+   "bewegungen": [
+    "Mach mehr Platz",
+    "Öffne die Tore mit dem langen Gesang",
+    "Such ihn auf Seite 751",
+    "Füttere es regelmäßig",
+    "Lass es nicht zu schnell wachsen"
+   ],
+   "runden": [
+    3,
+    5
+   ],
+   "anzeigeMs": 1600,
+   "tipps": [
+    "† Erst Platz, dann die Tore samt Seitenzahl, zuletzt das Füttern."
+   ],
+   "notiz": "»Öffne die Tore zu Yog-Sothoth mit dem langen Gesang, den du auf Seite 751 der vollständigen Ausgabe findest«, sagte der Alte. Und weiter: »Füttere es regelmäßig, Willy, un' pass auf die Menge auf; aber lass es nich' zu schnell wachsen für den Platz«. Doch in Wilburs Buch fehlte diese Seite. Kurz vor ihrem Verschwinden hatte Lavinia einer Nachbarin gesagt: »ich weiß nich', was er will un' was er da versucht.« Danach räumte Wilbur auch das ganze Erdgeschoss leer und zog in einen Schuppen."
+  }
+ ],
+ "aufloesung": "Der Arzt hielt den Alten für wahnsinnig. Eine Stunde später war er tot. Die Vögel draußen wurden still. »Sie ham ihn nich' gekriegt«, murmelte Wilbur und kicherte. Er war jetzt elf Jahre alt und so groß wie ein Mann. Seine Mutter fürchtete sich vor ihm. Zwei Jahre später, an Halloween, lachten die Vögel bis zum Morgen. Lavinia Whateley wurde nie wieder gesehen.",
+ "belohnung": {
+  "ep": 130,
+  "perlen": 13,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Yog-Sothoth",
+  "text": "Ein Wesen, das Lovecraft erfunden hat. In dieser Geschichte ist es das Tor zu den „Alten“, die früher über die Erde herrschten."
+ },
+ "bildLoesung": "buecher/lovecraft/bilder/du_04b_wilbur-allein.svg"
+}

@@ -1,0 +1,153 @@
+{
+ "id": "ct_l11",
+ "kapitel": 3,
+ "kapitelTitel": "Der Wahnsinn aus dem Meer",
+ "level": 4,
+ "titel": "Die Flucht der Alert",
+ "buch": "Der Ruf des Cthulhu (H. P. Lovecraft)",
+ "bild": "buecher/lovecraft/bilder/ct_11_die-flucht-der-alert.svg",
+ "szene": "Ein Berg aus grüner Gallerte zwängte sich durch das Tor. Fünf Männer starben, bevor sie fliehen konnten. Die anderen rannten über die Felsen zum Boot. Parker rutschte aus, und ein Winkel im Mauerwerk verschluckte ihn. Nur Johansen und Briden erreichten das Wasser. Sie ruderten zur Alert. Doch der Dampf im Kessel reichte noch nicht, und das Ding schwamm schon hinterher. Es würde sie einholen.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Über die Felsen zum Wasser! Bring die Männer zur Alert.",
+   "breite": 7,
+   "hoehe": 10,
+   "wegpunkte": [
+    {
+     "x": 3,
+     "y": 0,
+     "name": "Tor"
+    },
+    {
+     "x": 1,
+     "y": 4,
+     "name": "Schlammbank"
+    },
+    {
+     "x": 4,
+     "y": 7,
+     "name": "Boot"
+    },
+    {
+     "x": 6,
+     "y": 9,
+     "name": "Die Alert"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 2,
+     "y": 1,
+     "kurz": "W",
+     "name": "Falsche Winkel"
+    },
+    {
+     "x": 3,
+     "y": 2,
+     "kurz": "W",
+     "name": "Falsche Winkel"
+    },
+    {
+     "x": 2,
+     "y": 2,
+     "kurz": "W",
+     "name": "Falsche Winkel"
+    },
+    {
+     "x": 5,
+     "y": 2,
+     "kurz": "W",
+     "name": "Falsche Winkel"
+    },
+    {
+     "x": 5,
+     "y": 3,
+     "kurz": "W",
+     "name": "Falsche Winkel"
+    },
+    {
+     "x": 0,
+     "y": 6,
+     "kurz": "S",
+     "name": "Schleimige Spalten"
+    },
+    {
+     "x": 1,
+     "y": 6,
+     "kurz": "S",
+     "name": "Schleimige Spalten"
+    },
+    {
+     "x": 2,
+     "y": 6,
+     "kurz": "S",
+     "name": "Schleimige Spalten"
+    },
+    {
+     "x": 3,
+     "y": 5,
+     "kurz": "S",
+     "name": "Schleimige Spalten"
+    },
+    {
+     "x": 4,
+     "y": 8,
+     "kurz": "T",
+     "name": "Überhängende Blöcke†"
+    },
+    {
+     "x": 5,
+     "y": 8,
+     "kurz": "T",
+     "name": "Überhängende Blöcke†"
+    },
+    {
+     "x": 6,
+     "y": 6,
+     "kurz": "T",
+     "name": "Überhängende Blöcke†"
+    }
+   ],
+   "zuglimitPuffer": 4,
+   "rasterHinweis": "† Felsen frei gezeichnet",
+   "tipps": [
+    "† Vom Tor aus erst zur Seite, dann hinunter zur Schlammbank. Beim Boot geht es rechts herum weiter."
+   ],
+   "minZuege": 16,
+   "notiz": "Johansen wusste, »dass das Ding die Alert gewiss einholen konnte, solange der Dampf nicht voll aufgebaut war«. Darum wagte er alles: »er stellte die Maschine auf volle Kraft, rannte blitzschnell an Deck und legte das Ruder um«. Er steuerte »sein Schiff mit dem Bug voran gegen die verfolgende Gallerte«. Den Winkel, der Parker verschluckte, beschrieb er so: Er war »spitz«, verhielt sich aber, »als wäre er stumpf«. Thurston hoffte, dass nach ihm niemand mehr die Teile zusammenfügt."
+  },
+  {
+   "mechanik": "abfolge",
+   "aufgabe": "Johansens Wagnis: Merke dir seine fünf Schritte.",
+   "bewegungen": [
+    "Die Maschine auf volle Kraft stellen",
+    "An Deck rennen",
+    "Das Ruder umlegen",
+    "Mit dem Bug auf das Ding zuhalten",
+    "Unerbittlich weiterfahren"
+   ],
+   "runden": [
+    3,
+    5
+   ],
+   "anzeigeMs": 1600,
+   "tipps": [
+    "† Erst braucht das Schiff Kraft, dann dreht Johansen um, dann hält er darauf zu."
+   ]
+  }
+ ],
+ "aufloesung": "Es platzte wie eine riesige Blase. Eine grüne Wolke hüllte das Schiff ein. Dann lag das Ding hinter ihnen, und schon setzte es sich wieder zusammen. Aber die Alert war nun schneller. Briden hatte zurückgeblickt und den Verstand verloren, er starb auf der Fahrt. Am 2. April kam der Sturm, und die Stadt versank. Thurston legte den Bericht in die Blechkiste zu den Papieren seines Onkels. »Ich weiß zu viel, und der Kult lebt noch.« Auch Cthulhu lebte noch, glaubte er, und träumte in der Tiefe. »Was aufgestiegen ist, kann versinken, und was versunken ist, kann aufsteigen.«",
+ "belohnung": {
+  "ep": 300,
+  "perlen": 30,
+  "hinweis": "† Platzhalter",
+  "titel": "Zeuge von R'lyeh"
+ },
+ "logbuch": {
+  "titel": "Cthulhu heute",
+  "text": "Lovecraft schrieb die Geschichte 1926. Nach ihm haben viele andere Autoren über Cthulhu geschrieben. Es gibt Bücher, Filme und Spiele mit ihm."
+ },
+ "bildLoesung": "buecher/lovecraft/bilder/ct_11b_die-blechkiste.svg"
+}

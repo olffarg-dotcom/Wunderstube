@@ -1,0 +1,91 @@
+{
+ "id": "fa_l03",
+ "kapitel": 4,
+ "kapitelTitel": "Der Stein vom Himmel",
+ "level": 3,
+ "titel": "Ein Stück vom großen Draußen",
+ "buch": "Die Farbe aus dem All (H. P. Lovecraft)",
+ "bild": "buecher/lovecraft/bilder/fa_03_im-labor.svg",
+ "szene": "Im Labor der Universität begann das Rätselraten. Die Professoren erhitzten die Probe, legten sie in Säuren und hämmerten darauf. Einiges kannten sie von anderen Meteoriten: Der Stein war ein Metall, und er war magnetisch. Aber das meiste passte zu nichts auf der Welt. In der zweiten Probe steckte eine kleine Kugel mit einer Farbe, für die es kein Wort gab. Ein Professor schlug mit dem Hammer darauf. Sie zerplatzte, und es war nichts darin.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Was kannten die Professoren schon, und was gab es noch nie?",
+   "tafeln": [
+    {
+     "id": "t1",
+     "name": "Bekannt von Meteoriten"
+    },
+    {
+     "id": "t2",
+     "name": "Gibt es auf der Erde nicht"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Er ist ein Metall",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Er zieht einen Magneten an",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Er bleibt tagelang heiß, ganz ohne Feuer",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Er zeigt Farben, die keiner kennt",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Er schwindet an der Luft und nimmt sein Glas mit",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 5,
+   "zuglimitPuffer": 3,
+   "tipps": [
+    "† Viele Meteoriten bestehen aus Eisen. Welche Eigenschaften passen dazu?"
+   ],
+   "notiz": "Der Stein »weigerte« sich hartnäckig, kalt zu werden. Wissenschaftler zerlegen Licht mit einem Spektroskop in farbige Bänder. Der Stein zeigte »leuchtende Bänder«, »die keiner bekannten Farbe des gewöhnlichen Spektrums glichen«. »Ein Metall war er jedoch ohne Zweifel. Er war zum einen magnetisch«. Auf ihm zeigten sich sogar schwache Muster, »die man auf Meteoreisen findet«. Die Farbe der Kugel »war fast unmöglich zu beschreiben; und nur der Ähnlichkeit wegen nannten sie es überhaupt Farbe«. Sie zerplatzte »mit einem nervösen kleinen Knall«."
+  }
+ ],
+ "aufloesung": "Die Professoren gaben auf. Sie wussten nicht, was das für ein Stoff war. Es war »ein Stück des großen Draußen«, das nur Gesetzen von draußen gehorchte. Das letzte Bröckchen verwahrten sie in Blei. Nach einer Woche war auch das verschwunden. Bald waren sie nicht einmal mehr sicher, ob sie den Stein wirklich gesehen hatten. Aber eine Frage blieb: Waren noch mehr solche Kugeln in dem Stein gewesen?",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 12,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Widmanstätten-Figuren",
+  "text": "Feine, sich kreuzende Streifen, die sichtbar werden, wenn man Meteoreisen schleift und mit Säure behandelt. Benannt nach dem Österreicher Alois von Widmanstätten."
+ },
+ "bildLoesung": "buecher/lovecraft/bilder/fa_03b_die-kleine-kugel.svg"
+}

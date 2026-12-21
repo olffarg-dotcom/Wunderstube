@@ -1,0 +1,100 @@
+{
+ "id": "ct_l03",
+ "kapitel": 1,
+ "kapitelTitel": "Das Grauen in Ton",
+ "level": 3,
+ "titel": "Träume in aller Welt",
+ "buch": "Der Ruf des Cthulhu (H. P. Lovecraft)",
+ "bild": "buecher/lovecraft/bilder/ct_03_traeume-in-aller-welt.svg",
+ "szene": "Der Professor hatte viele Leute nach ihren Träumen gefragt. Gewöhnliche Bürger hatten fast nichts geträumt. Aber unter den Künstlern und Dichtern sahen viele dasselbe wie Wilcox: fremde Städte und ein riesiges Ding. Zeitungen aus aller Welt meldeten zur gleichen Zeit Unruhe und Angst. Thurston glaubte trotzdem an einen Schwindel. Er hatte die Briefe selbst nicht, nur die Notizen seines Onkels. Was sprach dafür, was dagegen?",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "War alles nur Schwindel? Ordne die Hinweise.",
+   "tafeln": [
+    {
+     "id": "t1",
+     "name": "Thurstons Verdacht"
+    },
+    {
+     "id": "t2",
+     "name": "Was dagegen spricht†"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Wilcox kannte vielleicht die alten Papiere des Professors",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Der Professor fragte vielleicht so, dass die Leute antworteten, was er hören wollte",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Die Briefe selbst fehlen",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Viele Künstler träumten fast dasselbe wie Wilcox",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Einige Träumer, die Thurston selbst fand, bestätigten alles",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Zeitungen aus aller Welt melden Angst in denselben Wochen",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 3,
+   "tipps": [
+    "† Frage dich bei jeder Karte: Macht sie die Träume glaubhafter oder zweifelhafter?"
+   ],
+   "notiz": "»Vom 28. Februar bis zum 2. April hatte ein großer Teil von ihnen sehr bizarre Dinge geträumt«. Thurston vermutete, der Professor habe »Suggestivfragen gestellt«, also Fragen, die die Antwort schon vorgeben. Er fand nur wenige der Befragten wieder: »Diese allerdings bestätigten die Notizen vollständig.« In Kalifornien legte eine Gemeinschaft weiße Gewänder an für eine »glorreiche Erfüllung«, die nie kam. In Paris stellte ein Maler ein Jahr später eine lästerliche »Traumlandschaft« aus."
+  }
+ ],
+ "aufloesung": "Thurston legte die Ausschnitte beiseite. Er war ein nüchterner Mann und glaubte nur, was man beweisen kann. Später wunderte er sich, wie blind er gewesen war. Denn eines hatte er nun gelesen: Die ältere Hälfte der Geschichte begann siebzehn Jahre vor Wilcox. Sein Onkel hatte das Ungeheuer schon einmal gesehen.",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 12,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Suggestivfrage",
+  "text": "Eine Frage, die dem anderen die Antwort in den Mund legt, zum Beispiel: „Das Auto war doch rot, oder?“ Vor Gericht sind solche Fragen oft nicht erlaubt."
+ },
+ "bildLoesung": "buecher/lovecraft/bilder/ct_03b_der-traum-des-malers.svg"
+}

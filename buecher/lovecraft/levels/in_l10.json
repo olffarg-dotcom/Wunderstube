@@ -1,0 +1,45 @@
+{
+ "id": "in_l10",
+ "kapitel": 12,
+ "kapitelTitel": "Die Nacht im Gilman House",
+ "level": 1,
+ "titel": "Kein Bus heute Abend",
+ "buch": "Schatten über Innsmouth (H. P. Lovecraft)",
+ "bild": "buecher/lovecraft/bilder/in_10_kein-bus-heute-abend.svg",
+ "szene": "Um acht Uhr stand der Reisende am Bus, froh, endlich wegzukommen. Doch Joe Sargent schüttelte den Kopf. Der Motor sei kaputt. Heute fahre hier nichts mehr, auch nicht anderswohin. Er müsse im Hotel schlafen. Ausgerechnet im Gilman House! Für einen Dollar bekam er Zimmer 428, weit oben, nach hinten hinaus. Drinnen sah er sofort: An der Tür fehlte der Riegel. Jemand hatte ihn abgeschraubt, vor kurzem erst.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Der Reisende traut diesem Hotel nicht.",
+   "frage": "Wie macht der Reisende seine Tür sicher?",
+   "optionen": [
+    {
+     "text": "Er schraubt den Riegel vom Kleiderschrank ab und an die Tür.",
+     "richtig": true
+    },
+    {
+     "text": "Er bittet den Portier, vor der Tür zu wachen."
+    },
+    {
+     "text": "Er bindet die Tür mit seinem Schal zu."
+    }
+   ],
+   "tipps": [
+    "† An der Tür fehlt ein Riegel. Wo im Zimmer gibt es noch einen?"
+   ],
+   "notiz": "Der Reisende »entdeckte am Kleiderschrank einen Riegel«, so groß wie der fehlende. An seinem Schlüsselbund trug er ein kleines Werkzeug mit Schraubenzieher. Vor dem Hotel hatte ihn schon der Mann am Bahnhof gewarnt. Ein Fabrikinspektor hatte hier einmal übernachtet und nachts Stimmen gehört. Sie klangen »so unnatürlich – so schwappend«, dass er sich nicht ins Bett traute. Der Reisende steckte seine Taschenlampe in die Hosentasche. Sicher war sicher."
+  }
+ ],
+ "aufloesung": "Der Riegel passte genau. Nun fühlte er sich etwas besser. Es gab auch zwei Türen zu den Nachbarzimmern, die verriegelte er ebenfalls. Er wollte lesen, aber er las immer dieselbe Zeile†. Eigentlich lauschte er. Worauf? Er zog sich nicht aus. Er löschte das Licht und legte sich aufs Bett, mit Jacke und Schuhen. Unten knarrte die Treppe.",
+ "belohnung": {
+  "ep": 190,
+  "perlen": 19,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Portier",
+  "text": "Er sitzt am Eingang des Hotels, gibt die Schlüssel aus und schreibt die Gäste ins Buch. Der Nachtportier ist da, wenn alle anderen schlafen."
+ },
+ "bildLoesung": "buecher/lovecraft/bilder/in_10b_wach-im-dunkeln.svg"
+}

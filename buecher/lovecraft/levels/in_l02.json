@@ -1,0 +1,100 @@
+{
+ "id": "in_l02",
+ "kapitel": 9,
+ "kapitelTitel": "Eine Stadt, die auf keiner Karte steht",
+ "level": 2,
+ "titel": "Was man über Innsmouth redet",
+ "buch": "Schatten über Innsmouth (H. P. Lovecraft)",
+ "bild": "buecher/lovecraft/bilder/in_02_was-man-redet.svg",
+ "szene": "Der Mann am Schalter kam nun richtig in Fahrt. Früher sei Innsmouth ein großer Hafen gewesen. Heute stünden dort mehr leere Häuser, als es Leute gebe. Nur Fische hätten sie immer genug, seltsam genug. Und Gold! Am Abend ging der Reisende in die Bibliothek und schlug nach. Was stand wirklich in den Büchern? Und was war nur Gerede?",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Was ist belegt, und was ist nur Gerede?",
+   "tafeln": [
+    {
+     "id": "t1",
+     "name": "Das steht in den Geschichtsbüchern"
+    },
+    {
+     "id": "t2",
+     "name": "Das erzählen sich die Leute"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Die Stadt wurde 1643 gegründet",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "1846 gab es eine schwere Seuche",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Eine Raffinerie verkauft Goldbarren",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Käpt’n Marsh machte Geschäfte mit dem Teufel",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Auf dem Riff tummeln sich Teufel",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Das Gold kommt aus einem Piratenversteck",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 3,
+   "tipps": [
+    "† Jahreszahlen und Handel stehen in Büchern. Teufel und Piraten kommen eher im Gerede vor."
+   ],
+   "notiz": "In den Büchern stand, »dass die Stadt 1643 gegründet worden sei«. Später blieb ihr nur »der Verkauf von Goldbarren«, dazu der Fischfang. »Die Seuche und die Unruhen von 1846 wurden sehr spärlich behandelt«. Am Schalter hatte er anderes gehört: »dass der alte Kapitän Marsh Geschäfte mit dem Teufel gemacht« habe. »Die Geschichte geht, dass man manchmal 'ne ganze Legion Teufel auf dem Riff sieht«. Andere dachten, »er hätte draußen auf dem Teufelsriff ein altes Piratenversteck gefunden«."
+  }
+ ],
+ "aufloesung": "In den Büchern stand auffallend wenig. Über das Jahr 1846 gingen sie schnell hinweg, als wäre es peinlich. Aber eine kleine Bemerkung ließ dem Reisenden keine Ruhe. In Innsmouth gab es einen seltsamen Schmuck, den niemand erklären konnte. Ein Stück davon lag hier in der Stadt, bei der Historischen Gesellschaft. Es war schon spät. Er klingelte trotzdem.",
+ "belohnung": {
+  "ep": 110,
+  "perlen": 11,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Raffinerie",
+  "text": "Hier wird Gold geschmolzen und gereinigt, bis es fast rein ist. Danach gießt man es in Barren."
+ },
+ "bildLoesung": "buecher/lovecraft/bilder/in_02b_das-teufelsriff.svg"
+}
