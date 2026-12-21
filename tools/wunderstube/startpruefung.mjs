@@ -1,0 +1,25 @@
+// Prüft alle Level der Wunderstube auf schon gelöste oder falsch bewertete Startzustände.
+// Aufruf: node tools/wunderstube/startpruefung.mjs  (Exitcode 1 bei Fehlern)
+import { readFileSync, existsSync } from 'node:fs';
+import { join } from 'node:path';
+import vm from 'node:vm';
+import { ROOT } from './gemeinsam.mjs';
+import { spiegelGeloest, spiegelStart, spiegelMin, brunnenGeloest, traenkeGeloest } from './pruef-hilfen.mjs';
+
+const ctx = { window: {} }; vm.createContext(ctx);
+const laden = id => { const f = join(ROOT, 'js', 'zeitvertreib', 'daten', id + '.js'); if (!existsSync(f)) return null; vm.runInContext(readFileSync(f, 'utf8'), ctx); return ctx.window.WUNDERSTUBE_LEVEL[id]; };
+const fehler = [];
+const pruefe = (id, fn) => { const L = laden(id); if (!L) return; let n = 0; for (const lv of L) { const f = fn(lv); if (f) fehler.push(`${id} ${lv.nr}: ${f}`); n++; } console.log(`${id}: ${n} Level geprüft`); };
+
+pruefe('spiegel', L => {
+  if (spiegelGeloest(L, spiegelStart(L))) return 'schon zu Beginn gelöst';
+  const m = spiegelMin(L, L.min); if (m === null) return 'mit Richtwert nicht lösbar'; if (m < L.min) return `min ${L.min} gespeichert, möglich ${m}`;
+});
+pruefe('brunnen', L => { if (brunnenGeloest(L, L.start)) return 'schon zu Beginn gelöst'; if (!brunnenGeloest(L, L.loesung)) return 'Lösung ungültig'; });
+pruefe('traenke', L => traenkeGeloest(L) ? 'schon zu Beginn gelöst' : null);
+pruefe('burghof', L => !(L.min > 0) ? 'Mindestzüge 0 (schon gelöst)' : null);
+pruefe('runen', L => !L.g.includes('.') ? 'kein leeres Feld' : null);
+pruefe('truhe', L => !L.teile.length ? 'keine Teile' : null);
+
+if (fehler.length) { console.log(fehler.join('\n')); process.exit(1); }
+console.log('Keine schon gelösten Startzustände.');
