@@ -125,6 +125,19 @@ function malen() {
   buecher.forEach(g => { g.visible = true; });
 }
 
+// Schärfe beim Vergrößern: mehr Pixel je CSS-Pixel, Leinwand höchstens 4096 px lang
+let faktor = 1;
+function groesse() {
+  const pr = Math.min(Math.min(2, window.devicePixelRatio || 1) * faktor, 4096 / Math.max(mass.w, mass.h));
+  renderer.setPixelRatio(pr);
+  renderer.setSize(mass.w, mass.h, true);
+}
+export function schaerfe(f) {
+  faktor = Math.max(1, f || 1);
+  if (!renderer || !leinwand.isConnected || !mass) return;
+  groesse(); malen();
+}
+
 export function zeichnen(bild, fach) {
   if (fach) faecher = fach;
   if (!renderer) einrichten();
@@ -133,9 +146,8 @@ export function zeichnen(bild, fach) {
     const w = bild.clientWidth, h = bild.clientHeight;
     if (!w || !h) return;
     mass = { w, h };
-    if (leinwand.parentNode !== bild) bild.prepend(leinwand);
-    renderer.setPixelRatio(Math.min(2, window.devicePixelRatio || 1));
-    renderer.setSize(w, h, true);
+    if (leinwand.parentNode !== bild) { bild.prepend(leinwand); faktor = 1; }
+    groesse();
     kameraStellen();
     for (const g of buecher) { g.traverse(o => { if (o.geometry) o.geometry.dispose(); }); buehne.remove(g); }
     buecher = lesen(bild).map(bauen);
