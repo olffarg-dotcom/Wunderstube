@@ -230,6 +230,7 @@
   const audioVon = (lv, art) => lv && (((window.Buecher && Buecher.get(lv.buchId)) || {}).audio || {})[lv.id]?.[art];
   const Vorlesen = {
     an: false,
+    // Einfaches Vorlesen ohne Satzmarkierung (Erklärungen, Anleitung, Probe)
     sprechen(text, audio, fertig) {
       this.stopp();
       if (window.Hoerbuch && Hoerbuch.stillHalten) Hoerbuch.stillHalten(); // Hörbuch im Hintergrund anhalten
@@ -256,10 +257,157 @@
       return true;
     },
     stopp() {
+      const warAn = !!vl.key;
+      vl.key = null; vl.laeuft = false; vl.marke++; clearTimeout(vl.uhr);
       vorleseTon.onended = vorleseTon.onerror = null; vorleseTon.pause();
       if ('speechSynthesis' in window) speechSynthesis.cancel(); if (window.Klang) Klang.ducken(false);
-    }
+      if (warAn) vlAnzeigen();
+    },
+    // Szene/Auflösung mit Satzmarkierung: erstes Antippen startet, dann Pause/Weiter (Florian 19.12.2026)
+    umschalten(key, text, audio) {
+      if (vl.key !== key) return vlStarten(key, text, audio);
+      if (vl.laeuft) vlPause(); else vlWeiter();
+      return true;
+    },
+    aktiv: () => vl.key, laeuft: () => vl.laeuft
   };
+
+  // ---------- Vorlesen mit Satzmarkierung (wie im Hörbuch) ----------
+  // Der Text steht als Sätze (<span class="vl-satz">) in Behältern mit data-vl="<levelId>:<art>". Der Satz, der gerade
+  // gelesen wird, ist in allen Behältern mit diesem Schlüssel markiert: Textschirm, „Szene nachlesen“ und die
+  // Vorlese-Leiste über der Aufgabe. So liest es beim Wechsel zur Aufgabe weiter. Ansicht wie im Hörbuch:
+  // „Ganzer Text“ (Satz hervorgehoben) oder „Nur der Satz“ (Untertitel); gespeichert in Einst.vorleseAnsicht.
+  const vl = { key: null, saetze: [], satz: 0, laeuft: false, audio: null, marke: 0, uhr: null };
+  const VL_ANSICHTEN = ['ganz', 'satz'], VL_NAME = { ganz: 'Ganzer Text', satz: 'Nur der Satz' };
+  const vlAnsicht = () => (window.Einst && VL_ANSICHTEN.includes(Einst.wert('vorleseAnsicht')) ? Einst.wert('vorleseAnsicht') : 'ganz');
+  // Text in Sätze teilen (Satzzeichen, auch vor schließenden Anführungszeichen). Auch für das Hörbuch (js/hoerbuch.js).
+  function saetze(text) {
+    const roh = (String(text).replace(/\s+/g, ' ').match(/[^.!?…]+(?:[.!?…]+[“”"‘’»«)]*|$)/g) || []).map(s => s.trim()).filter(Boolean);
+    // Abkürzungen und Initialen („J. B. Hobson“, „St. Malo“, „z. B.“, „17. Mai“) nicht als Satzende werten.
+    const abk = /(?:^|\s)(?:[A-ZÄÖÜa-zäöü]|Dr|St|Kap|Bd|Nr|ca|usw|bzw|vgl|Mr|Mrs|Hr|\d{1,2})\.$/;
+    const aus = [];
+    for (const t of roh) {
+      if (aus.length && (abk.test(aus[aus.length - 1]) || /^[a-zäöüß0-9]/.test(t))) aus[aus.length - 1] += ' ' + t; else aus.push(t);
+    }
+    return aus;
+  }
+  const absatzListe = text => String(text).split(/\n\n+/).map(ohneDolch);
+  const satzListe = text => absatzListe(text).flatMap(saetze);
+  // Absätze mit Satz-Spans (Begriffe bleiben antippbar); die Reihenfolge entspricht satzListe(text)
+  const satzAbsaetze = (text, schon = new Set()) => absatzListe(text).map(p => $('p', {}, saetze(p).map(s => $('span', { class: 'vl-satz' }, mitBegriffen(s, schon), ' '))));
+
+  function vlStarten(key, text, audio) {
+    Vorlesen.stopp();
+    if (!audio && !('speechSynthesis' in window)) return false;
+    if (window.Hoerbuch && Hoerbuch.stillHalten) Hoerbuch.stillHalten(); // Hörbuch im Hintergrund anhalten
+    Object.assign(vl, { key, saetze: satzListe(text), satz: 0, audio: audio || null });
+    vorleseTon.onended = vorleseTon.onerror = null;
+    if (vl.audio) { vorleseTon.src = vl.audio; vorleseTon.currentTime = 0; }
+    vlWeiter();
+    return true;
+  }
+  function vlWeiter() {
+    if (!vl.key) return;
+    vl.laeuft = true; vl.marke++; clearTimeout(vl.uhr);
+    if (window.Klang) Klang.ducken(true);
+    vlAnzeigen(true);
+    if (vl.audio) {
+      vorleseTon.defaultPlaybackRate = vorleseTon.playbackRate = (window.Einst && Einst.wert('audioTempo')) || 1;
+      vorleseTon.onended = vlEnde;
+      const ersatz = e => { // Datei fehlt oder ist nicht abspielbar → Gerätestimme ab dem aktuellen Satz
+        vorleseTon.onerror = vorleseTon.onended = null; vl.audio = null;
+        meldung('Aufnahme nicht abspielbar' + (e && e.name ? ` (${e.name})` : '') + ' – Gerätestimme liest', 3000);
+        if (!('speechSynthesis' in window)) return Vorlesen.stopp();
+        if (vl.laeuft) vlSatzSprechen();
+      };
+      vorleseTon.onerror = () => ersatz(vorleseTon.error && { name: 'Fehler ' + vorleseTon.error.code });
+      vorleseTon.play().catch(e => { if (e && e.name === 'AbortError') return; ersatz(e); });
+      return;
+    }
+    vlSatzSprechen();
+  }
+  function vlPause() {
+    vl.laeuft = false; vl.marke++; clearTimeout(vl.uhr);
+    vorleseTon.pause();
+    if ('speechSynthesis' in window) speechSynthesis.cancel();
+    if (window.Klang) Klang.ducken(false);
+    vlAnzeigen();
+  }
+  function vlEnde() { Vorlesen.stopp(); }
+  // Gerätestimme: Satz für Satz (Satzmarkierung genau; Pause/Weiter setzt am Satzanfang wieder ein)
+  function vlSatzSprechen() {
+    if (!vl.laeuft) return;
+    if (vl.satz >= vl.saetze.length) return vlEnde();
+    vlAnzeigen(true);
+    const m = ++vl.marke, t = vl.saetze[vl.satz];
+    const fertig = () => { if (m !== vl.marke) return; clearTimeout(vl.uhr); vl.satz++; vl.uhr = setTimeout(vlSatzSprechen, 200); };
+    const u = new SpeechSynthesisUtterance(t);
+    u.lang = 'de-DE'; u.rate = (window.Einst && Einst.wert('vorleseTempo')) || 0.95;
+    const stimme = speechSynthesis.getVoices().find(v => v.lang && v.lang.startsWith('de'));
+    if (stimme) u.voice = stimme;
+    let begonnen = false;
+    u.onstart = () => { begonnen = true; clearTimeout(vl.uhr); vl.uhr = setTimeout(fertig, 4000 + t.length * 250); };
+    u.onend = u.onerror = fertig;
+    speechSynthesis.speak(u);
+    // Spricht das Gerät nicht (keine Stimme), läuft es nach Lesezeit weiter.
+    vl.uhr = setTimeout(() => { if (!begonnen) { speechSynthesis.cancel(); fertig(); } }, 1500 + t.length * 75);
+  }
+  // Vertonte Fassung: Satz grob nach Zeichenanteil (wie im Hörbuch)
+  vorleseTon.addEventListener('timeupdate', () => {
+    if (!vl.key || !vl.audio || !vorleseTon.duration || !vl.saetze.length) return;
+    const ziel = vorleseTon.currentTime / vorleseTon.duration * vl.saetze.reduce((s, t) => s + t.length, 0);
+    let n = 0, s = 0; while (n < vl.saetze.length - 1 && s + vl.saetze[n].length < ziel) s += vl.saetze[n++].length;
+    if (n !== vl.satz) { vl.satz = n; vlAnzeigen(true); }
+  });
+  // Alle sichtbaren Behälter, Knöpfe und Leisten auf den Stand bringen; rollen = aktuellen Satz ins Bild holen
+  function vlAnzeigen(rollen) {
+    if (!wurzel) return;
+    const ansicht = vlAnsicht();
+    wurzel.querySelectorAll('[data-vl]').forEach(b => {
+      const an = b.dataset.vl === vl.key;
+      b.classList.toggle('vl-an', an); b.classList.toggle('vl-pause', an && !vl.laeuft);
+      b.dataset.ansicht = 'ansichtFest' in b.dataset ? 'ganz' : ansicht;
+      const spans = b.querySelectorAll('.vl-satz');
+      spans.forEach((s, k) => s.classList.toggle('jetzt', an && k === vl.satz));
+      b.querySelectorAll('p').forEach(p => p.classList.toggle('vl-hat', an && !!p.querySelector('.vl-satz.jetzt')));
+      const s = an && spans[vl.satz];
+      if (s && rollen && s.offsetParent) {
+        const box = s.closest('.vl-rollen'); // nur im eigenen Textfeld rollen, nicht die ganze Seite
+        if (box) { const r = s.getBoundingClientRect(), br = box.getBoundingClientRect(); if (r.top < br.top || r.bottom > br.bottom) box.scrollTop += r.top - br.top - br.height / 3; }
+      }
+    });
+    wurzel.querySelectorAll('[data-vl-knopf]').forEach(k => {
+      const an = k.dataset.vlKnopf === vl.key;
+      if (k.classList.contains('vl-ansicht')) { k.hidden = !an; return; }
+      const kurz = 'kurz' in k.dataset;
+      k.textContent = !an ? (k.dataset.beschriftung || '🔊 Vorlesen') : vl.laeuft ? (kurz ? '⏸' : '⏸ Pause') : (kurz ? '▶' : '▶ Weiter');
+      k.setAttribute('aria-label', !an ? 'Vorlesen' : vl.laeuft ? 'Vorlesen anhalten' : 'Weiter vorlesen');
+    });
+  }
+  // Knopf Vorlesen / Pause / Weiter für einen Schlüssel
+  function vlKnopf(key, text, audio, beschriftung = '🔊 Vorlesen', kurz) {
+    const k = $('button', { 'data-vl-knopf': key, 'data-beschriftung': beschriftung, 'data-kurz': kurz ? '' : null, 'aria-label': 'Vorlesen', text: beschriftung,
+      onclick: () => { if (!Vorlesen.umschalten(key, text, audio)) meldung('Sprachausgabe auf diesem Gerät nicht verfügbar'); } });
+    return k;
+  }
+  // „Aa“: Ganzer Text ⇄ Nur der Satz (nur sichtbar, solange vorgelesen wird)
+  function vlAnsichtKnopf(key) {
+    return $('button', { class: 'vl-ansicht', 'data-vl-knopf': key, hidden: vl.key !== key, 'aria-label': 'Ansicht: ganzer Text oder nur der Satz', text: 'Aa',
+      onclick: () => {
+        const neu = VL_ANSICHTEN[(VL_ANSICHTEN.indexOf(vlAnsicht()) + 1) % VL_ANSICHTEN.length];
+        if (window.Einst) Einst.setzen('vorleseAnsicht', neu);
+        meldung(VL_NAME[neu], 1000); vlAnzeigen(true);
+      } });
+  }
+  // Leiste über der Aufgabe: liest die Szene weiter, während man die Aufgabe ansieht (nur sichtbar, solange vorgelesen wird)
+  function vlLeiste(key, text, audio) {
+    return $('div', { class: 'vl-leiste', 'data-vl': key, role: 'region', 'aria-label': 'Vorlesen' },
+      $('div', { class: 'vl-text vl-rollen' }, satzAbsaetze(text)),
+      $('div', { class: 'vl-steuer' },
+        vlKnopf(key, text, audio, '🔊', true),
+        vlAnsichtKnopf(key),
+        $('button', { 'aria-label': 'Vorlesen beenden', text: '✕', onclick: () => Vorlesen.stopp() })));
+  }
 
   // ---------- Level-Verwaltung ----------
   // Level des gewählten Buches (Übersichtseinträge; volle Daten lädt szene() per Buecher.voll nach)
@@ -274,7 +422,12 @@
   function naechstes(lv) { const alle = levels(); return alle[alle.findIndex(l => l.id === lv.id) + 1] || null; }
 
   let wurzel, aktuellerLauf = null;
-  function zeige(el) { Vorlesen.stopp(); wurzel.replaceChildren(el); if (window.Hoerbuch && Hoerbuch.nebenbei && Hoerbuch.nebenbei() && window.Klang) Klang.ducken(true); }
+  // Neuer Schirm: Vorlesen endet, außer der Schirm zeigt denselben Text weiter (Aufgabe mit Vorlese-Leiste, Szene erneut)
+  function zeige(el) {
+    const weiter = vl.key && el.querySelector && [...el.querySelectorAll('[data-vl]')].some(b => b.dataset.vl === vl.key);
+    if (!weiter) Vorlesen.stopp();
+    wurzel.replaceChildren(el);
+    if (weiter) vlAnzeigen(true); if (window.Hoerbuch && Hoerbuch.nebenbei && Hoerbuch.nebenbei() && window.Klang) Klang.ducken(true); }
   function meldung(text, ms = 1800) {
     const m = $('div', { class: 'meldung', role: 'status', text });
     wurzel.append(m); setTimeout(() => m.remove(), ms);
@@ -364,7 +517,7 @@
     return k;
   }
   function textSchirm(lv, { titel, text, quelle, extra, knopfText, weiter, bild, art }) {
-    const vorlesen = vorleseKnopf(text, audioVon(lv, art));
+    const key = lv.id + ':' + art, audio = audioVon(lv, art);
     // Text einklappbar: Antippen des Bildes oder des Griffs blendet den Text aus/ein (jede Szene beginnt aufgeklappt).
     const feld = $('div', { class: 'textfeld' });
     const umschalten = () => { const zu = feld.classList.toggle('zu'); griff.textContent = zu ? '▲ Text zeigen' : '▼ Bild ansehen'; };
@@ -372,14 +525,15 @@
     return $('div', { class: 'schirm' },
       $('div', { class: 'bild', style: `background-image:url('${bild || lv.bild}')`, role: 'img', 'aria-label': lv.bildBeschreibung || '', onclick: () => umschalten() }),
       $(feld, {}, griff,
-        $('div', { class: 'text' },
+        $('div', { class: 'text vl-rollen' },
           $('h2', { text: titel }),
           quelle ? $('div', { class: 'quelle', text: quelle }) : null,
-          absaetze(text),
-          extra || null),
+          $('div', { class: 'vl-text', 'data-vl': key }, satzAbsaetze(text)),
+          extra ? $('div', { class: 'vl-extra' }, extra) : null),
         $('div', { class: 'knopfreihe' },
           $('button', { 'aria-label': 'Zur Übersicht', text: '☰', onclick: uebersicht }),
-          vorlesen,
+          vlKnopf(key, text, audio),
+          vlAnsichtKnopf(key),
           $('button', { class: 'haupt', text: knopfText, onclick: weiter }))));
   }
   // Notizen der Rätselschritte: was man zum Lösen braucht und nicht in der Szene steht (immer aus dem Buch).
@@ -429,6 +583,7 @@
         $('div', { class: 'leiste' }, this.elFassung, this.elAnzeige,
           $('button', { 'aria-label': 'Szene nachlesen', text: '📜', onclick: () => this.nachlesen() }), this.elTipp,
           $('button', { 'aria-label': 'Pause', text: '⏸', onclick: () => this.pause() })),
+        vlLeiste(this.lv.id + ':szene', this.lv.szene, audioVon(this.lv, 'szene')), // Szene liest beim Wechsel zur Aufgabe weiter
         this.elAufgabe, this.elFeld);
       zeige(this.el);
       this.zeichneFassung();
@@ -577,11 +732,12 @@
     nachlesen() { // Szene nachlesen; die Uhr steht so lange
       if (this.vorbei) return;
       this.pausiert = true;
+      const key = this.lv.id + ':szene', audio = audioVon(this.lv, 'szene');
       const o = this.overlay('Szene nachlesen', [
-        $('div', { class: 'nachlesen' }, absaetze(this.lv.szene), notizen(this.lv)),
-        vorleseKnopf(this.lv.szene, audioVon(this.lv, 'szene'))
-      ], [['Zurück zum Rätsel', () => { Vorlesen.stopp(); this.pausiert = false; }, true]]);
-      o.classList.add('lesen');
+        $('div', { class: 'nachlesen vl-rollen' }, $('div', { class: 'vl-text', 'data-vl': key, 'data-ansicht-fest': '' }, satzAbsaetze(this.lv.szene)), notizen(this.lv)),
+        $('div', { class: 'knopf-zeile' }, vlKnopf(key, this.lv.szene, audio))
+      ], [['Zurück zum Rätsel', () => { this.pausiert = false; vlAnzeigen(); }, true]]); // Vorlesen läuft in der Leiste weiter
+      o.classList.add('lesen'); vlAnzeigen(true);
     }
     pause() {
       if (this.vorbei) return;
@@ -632,7 +788,7 @@
   // ---------- öffentlich ----------
   window.Spiel = {
     mechaniken: {},
-    hilfen: { $, mischen, zeit, ziehbar, warte, sterneText, vibrieren },
+    hilfen: { $, mischen, zeit, ziehbar, warte, sterneText, vibrieren, saetze },
     start() {
       wurzel = document.getElementById('spiel');
       if ('speechSynthesis' in window) speechSynthesis.getVoices();
