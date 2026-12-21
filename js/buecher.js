@@ -49,18 +49,17 @@
         delete werk.werke;
         werk.levels = b.levels.filter(l => l.kapitel >= von && l.kapitel <= bis)
           .map(l => Object.assign({}, l, { buchId: w.id, paket: b.id, kapDatei: l.kapitel, kapitel: l.kapitel - versatz }));
-        if (b.kapitelGroesse) werk.kapitelGroesse = Object.fromEntries(Object.entries(b.kapitelGroesse)
-          .filter(([n]) => +n >= von && +n <= bis).map(([n, g]) => [String(n - versatz), g]));
-        if (b.original && w.original) werk.original = b.original.filter(k => k.id.startsWith(w.original));
+        const nur = (o, ok) => Object.fromEntries(Object.entries(o).filter(([k]) => ok(k)));
+        if (b.audio) { const ids = new Set(werk.levels.map(l => l.id)); werk.audio = nur(b.audio, k => ids.has(k)); }
+        if (b.original && w.original) {
+          werk.original = b.original.filter(k => k.id.startsWith(w.original));
+          const teile = new Set(werk.original.flatMap(k => k.teile)); werk.originalAudio = nur(b.originalAudio || {}, k => teile.has(k));
+        }
         if (b.register) { // Einträge dieses Werks und der Werke davor (Teil II kennt die Figuren aus Teil I)
           const bisher = new Set(b.levels.filter(l => l.kapitel <= bis && (w.fortsetzung || l.kapitel >= von)).map(l => l.id));
           werk.register = b.register.filter(e => bisher.has(e.ab));
         }
         if (w.quellen && b.quellen) werk.quellen = w.quellen.map(i => b.quellen[i]);
-        if (w.original && b.audioGroesse && b.original) { // Anteil am Original-Hörbuch nach Textlänge
-          const z = l => l.reduce((a, k) => a + k.zeichen, 0), anteil = z(werk.original) / (z(b.original) || 1);
-          werk.audioGroesse = Object.assign({}, b.audioGroesse, { original: Math.round(b.audioGroesse.original * anteil) });
-        }
         buecher[w.id] = werk; if (!aktivId) aktivId = w.id;
       }
       pakete[b.id] = b;
