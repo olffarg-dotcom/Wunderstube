@@ -1,26 +1,27 @@
-/* Wunderstube: Burghof (Ausparken) †. Level aus daten/burghof.js (tools/wunderstube/burghof.mjs, Mindestzüge per Breitensuche).
-   Wagen nur in Längsrichtung schieben; die Kutsche muss durch das Tor rechts. Ein Zug = ein Wagen beliebig weit. */
+/* Wunderstube: Schlossknacken (bis Dez. 2026 „Burghof“; id bleibt 'burghof' wegen der Spielstände).
+   Level aus daten/burghof.js (tools/wunderstube/burghof.mjs, Mindestzüge per Breitensuche).
+   Riegel nur in Längsrichtung schieben; der goldene Bolzen muss rechts aus dem Schloss. Ein Zug = ein Riegel beliebig weit. */
 (function () {
   'use strict';
   const N = 6, TOR = 2;
-  const FARBEN = ['#8a6a4a', '#6f7d4a', '#4d6a80', '#7a5a7d', '#a07b3a', '#5e6b5a', '#8a4f3a'];
+  const FARBEN = ['#8d8f8a', '#7c7468', '#9a8f7c', '#6f7377', '#a08c6c', '#857a6e', '#93877a'];
 
   Zeitvertreib.registrieren({
-    id: 'burghof', titel: 'Burghof', sym: '🏰', art: 'level',
-    kurz: 'Wagen schieben, bis die Kutsche durchs Tor fahren kann',
-    bloecke: ['Erste Ausfahrt', 'Voller Hof', 'Knifflige Wege', 'Der Brunnen', 'Enge Gassen', 'Zwei Hindernisse', 'Markttag', 'Gedränge', 'Turnier', 'Die letzte Prüfung',
-      'Zweite Runde', 'Lange Wege', 'Enger Hof', 'Brunnen im Gedränge', 'Großer Markttag', 'Verstellte Tore', 'Kutschenstau', 'Burgfest', 'Königshof', 'Die große Prüfung'],
+    id: 'burghof', titel: 'Schlossknacken', sym: '🔐', art: 'level',
+    kurz: 'Riegel schieben, bis der goldene Bolzen das Schloss öffnet',
+    bloecke: ['Das erste Schloss', 'Viele Riegel', 'Knifflige Wege', 'Der Stift', 'Enge Bahnen', 'Zwei Stifte', 'Das Truhenschloss', 'Gedränge', 'Das Kirchentor', 'Die letzte Prüfung',
+      'Zweite Runde', 'Lange Wege', 'Das Tresorschloss', 'Stifte im Gedränge', 'Das Stadttor', 'Verklemmte Riegel', 'Das Zauberschloss', 'Die Schatzkammertür', 'Das Königsschloss', 'Die große Prüfung'],
     dreiSterne: 'mit der kleinstmöglichen Zugzahl.',
-    regeln: 'Die goldene Kutsche muss durch das Tor rechts hinaus.\n' +
-      'Zieh die Wagen mit dem Finger – sie fahren nur vor und zurück, nie seitwärts. Ein Zug ist eine Bewegung eines Wagens, egal wie weit.\n' +
-      'Brunnen und Säulen stehen fest.\n' +
+    regeln: 'Der goldene Bolzen muss rechts aus dem Schloss gleiten, dann springt es auf.\n' +
+      'Zieh die Riegel mit dem Finger – sie gleiten nur vor und zurück, nie seitwärts. Ein Zug ist eine Bewegung eines Riegels, egal wie weit.\n' +
+      'Runde Stifte stecken fest.\n' +
       '3 Sterne: mit der kleinstmöglichen Zugzahl (sie steht oben).',
     starten(feld, ctx) {
       const { $ } = ctx, L = ctx.lv;
       const wagen = L.wagen.map(w => ({ ...w }));
       let zuege = 0, vorbei = false; const verlauf = [];
-      ctx.aufgabe(`Die Kutsche muss hinaus. Kleinstmögliche Zugzahl: ${L.min}.`);
-      const hof = $('div', { class: 'bh-hof' });
+      ctx.aufgabe(`Der goldene Bolzen muss hinaus. Kleinstmögliche Zugzahl: ${L.min}.`);
+      const hof = $('div', { class: 'bh-hof bh-schloss' });
       const tor = $('div', { class: 'bh-tor', style: `top:${(TOR / N) * 100}%;height:${100 / N}%` });
       feld.append($('div', { class: 'bh-rahmen' }, hof, tor));
       const belegt = (ohne) => { const g = Array(N * N).fill(-1); for (const [x, y] of L.mauern) g[y * N + x] = 99; wagen.forEach((w, i) => { if (i === ohne) return; for (let k = 0; k < w.l; k++) { const x = w.h ? w.x + k : w.x, y = w.h ? w.y : w.y + k; g[y * N + x] = i; } }); return g; };
@@ -34,12 +35,12 @@
         ctx.anzeige(`Züge ${zuege} / ${L.min}`);
         ctx.rueck(zurueck, verlauf.length > 0);
         hof.replaceChildren(
-          ...L.mauern.map(([x, y]) => $('div', { class: 'bh-mauer', style: `left:${x / N * 100}%;top:${y / N * 100}%;width:${100 / N}%;height:${100 / N}%`, }, (() => { const e = $('span'); e.innerHTML = WS_SYMBOL.svg('brunnen'); return e; })())),
+          ...L.mauern.map(([x, y]) => $('div', { class: 'bh-mauer', style: `left:${x / N * 100}%;top:${y / N * 100}%;width:${100 / N}%;height:${100 / N}%`, }, $('span'))),
           ...wagen.map((w, i) => {
             const el = $('div', { class: 'bh-wagen' + (i === 0 ? ' kutsche' : '') + (w.h ? ' quer' : ' laengs'),
-              'aria-label': i === 0 ? 'Kutsche' : `Wagen ${i}`,
+              'aria-label': i === 0 ? 'Goldener Bolzen' : `Riegel ${i}`,
               style: `left:${w.x / N * 100}%;top:${w.y / N * 100}%;width:${(w.h ? w.l : 1) / N * 100}%;height:${(w.h ? 1 : w.l) / N * 100}%;${i ? `--f:${FARBEN[i % FARBEN.length]}` : ''}` },
-              (() => { const e = $('span'); if (i === 0) e.innerHTML = WS_SYMBOL.svg('goldschmied'); return e; })());
+              (() => { const e = $('span'); if (i === 0) e.innerHTML = WS_SYMBOL.svg('schluessel'); return e; })());
             el._obj = w; ziehbar(el, i); return el;
           }));
       }
