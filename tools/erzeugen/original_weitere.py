@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Original-Hörbücher für weitere Bücher (vollständiger Text wörtlich, nur Erzählerstimme), wie tools/erzeugen/original.py
-für Nautilus. Bisher: Poe-Band (Etzel), Die Schatzinsel (Conrad) und Der Schatz im Silbersee (Karl May, Union 1894).
+für Nautilus. Bisher: Poe-Band (Etzel), Die Schatzinsel (Conrad), Der Schatz im Silbersee (Karl May, Union 1894)
+und Die Zeitmaschine (Greve, Bruns/Minden 1904, eigene Abschrift des Scans).
 
 Schreibt je Buch
   buecher/<id>/original/b1kNN.js          – je Kapitel: Titel + Teile [{id, bild, text}] (Buecher.original(...))
@@ -68,7 +69,8 @@ def geheimschrift(t):
 
 
 def sprechfassung(absaetze):
-    return '\n\n'.join('(Hier folgt im Buch die Geheimschrift.)' if geheimschrift(a) else a for a in absaetze)
+    # Fußnotenzeichen „*)“ (Zeitmaschine) wird nicht vorgelesen; die Fußnote selbst steht als eigener Absatz dahinter.
+    return '\n\n'.join('(Hier folgt im Buch die Geheimschrift.)' if geheimschrift(a) else re.sub(r'\s*\*\)\s*', ' ', a).strip() for a in absaetze)
 
 
 def anker_setzen(absaetze, levels):
@@ -223,7 +225,32 @@ def silbersee():
         anker.update(anker_setzen(absaetze, reihe))
     schreiben('silbersee', kapitel, anker, 'Karl May (Union 1894), N-Wort ersetzt, sonst')
 
-ziel = sys.argv[2:] or ['poe', 'schatzinsel', 'silbersee']
+def zeitmaschine_lesen(pfad):
+    """Abschrift des Scans Bruns/Minden 1904 (Greve): „## I. Einführung“ … „## XVI. Nach der Erzählung“, „## Epilog“."""
+    kap, aus = None, []
+    for z in open(pfad, encoding='utf-8').read().split('\n'):
+        z = z.strip()
+        if z.startswith('## '):
+            m = re.match(r'## (?:([IVX]+)\. )?(.+)', z)
+            nr = len(aus) + 1; titel = m.group(2).strip()
+            kopf = f'Kapitel {nr}. {titel}.' if m.group(1) else f'{titel}.'
+            kap = {'nr': nr, 'titel': titel, 'kopf': kopf, 'absaetze': []}; aus.append(kap); continue
+        if kap and absatz_ok(z):
+            kap['absaetze'].append(re.sub(r'\s+', ' ', z))
+    return aus
+
+
+def zeitmaschine():
+    pfad = os.path.join(QUELLE, 'zeitmaschine', 'quelle', 'zeitmaschine-greve-1904.md')
+    if not os.path.exists(pfad): return
+    kapitel, lv = zeitmaschine_lesen(pfad), levels('zeitmaschine')
+    absaetze = [(ki, a, t) for ki in range(len(kapitel)) for a, t in enumerate(kapitel[ki]['absaetze'])]
+    anker = anker_setzen(absaetze, sorted(lv, key=lambda l: l['id']))
+    schreiben('zeitmaschine', kapitel, anker, 'Greve-Übersetzung (Bruns, Minden 1904)')
+
+
+ziel = sys.argv[2:] or ['poe', 'schatzinsel', 'silbersee', 'zeitmaschine']
 if 'poe' in ziel: poe()
 if 'schatzinsel' in ziel: schatzinsel()
 if 'silbersee' in ziel: silbersee()
+if 'zeitmaschine' in ziel: zeitmaschine()
