@@ -252,7 +252,8 @@ def lovecraft():
     lv = levels('lovecraft') if os.path.isdir(os.path.join(APP, 'buecher', 'lovecraft', 'levels')) else []
     anker = {}
     for ki in range(len(kapitel)):
-        reihe = sorted([l for l in lv if l.get('kapitel') == ki + 1], key=lambda l: l['id'])
+        praefix = ['ct_', 'fa_', 'du_', 'in_'][ki]  # ein Werk hat mehrere Spielkapitel → Level nach ID-Präfix
+        reihe = sorted([l for l in lv if l['id'].startswith(praefix)], key=lambda l: l['id'])
         anker.update(anker_setzen([(ki, a, t) for a, t in enumerate(kapitel[ki]['absaetze'])], reihe))
     schreiben('lovecraft', kapitel, anker, 'eigene Übersetzung (Lovecraft-Band)')
 
