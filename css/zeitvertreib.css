@@ -269,3 +269,38 @@
 .zv-tages-lohn { font-size: .8rem; color: var(--schrift-hell); }
 :root[data-thema="dunkel"] .zv-tages-lohn { color: var(--schrift); } /* auf Goldfläche sonst 4,4:1 */
 .zv-tages.geloest { border-style: solid; opacity: .8; }
+/* Schlossknacken (id burghof): Schlossblech, Stahlriegel, goldener Bolzen */
+.bh-hof.bh-schloss { background: repeating-linear-gradient(0deg, transparent 0 calc(100%/6 - 1px), rgba(20,18,16,.22) calc(100%/6 - 1px) calc(100%/6)),
+  repeating-linear-gradient(90deg, transparent 0 calc(100%/6 - 1px), rgba(20,18,16,.22) calc(100%/6 - 1px) calc(100%/6)), linear-gradient(160deg, #6d675d, #4c473f); border: 3px solid var(--tinte); border-radius: 10px; box-shadow: inset 0 0 0 4px rgba(227,183,64,.35); }
+.bh-schloss .bh-wagen::before { border-radius: 5px; background: linear-gradient(180deg, rgba(255,255,255,.28), rgba(0,0,0,.18)), var(--f, #8d8f8a); }
+.bh-schloss .bh-wagen.kutsche::before { background: linear-gradient(180deg, #f4d77a, #c9962e); }
+.bh-schloss .bh-wagen.kutsche span svg { width: 70%; height: 80%; }
+.bh-schloss .bh-mauer { background: radial-gradient(circle at 35% 35%, #d9d2c3, #6f665a 70%); border: 2px solid var(--tinte); transform: scale(.62); }
+/* Burghof (id hof): Karren durch Tore ihrer Farbe */
+.hf-rahmen { position: relative; width: min(84%, calc((100dvh - 290px) * var(--seite))); margin: 18px auto 10px; }
+.hf-hof { position: relative; width: 100%; border: 3px solid var(--tinte); border-radius: 8px; background-color: #cdbb93;
+  background-image: linear-gradient(rgba(42,33,24,.18) 1px, transparent 1px), linear-gradient(90deg, rgba(42,33,24,.18) 1px, transparent 1px);
+  background-size: calc(100% / var(--b)) calc(100% / var(--h)); box-shadow: inset 0 0 0 3px rgba(255,248,230,.25); }
+.hf-tor { position: absolute; background: var(--f); border: 2px solid var(--tinte); border-radius: 4px; box-sizing: border-box; display: flex; align-items: center; justify-content: center; z-index: 2; }
+.hf-tor .hf-torz { width: 13px; height: 13px; display: block; }
+.hf-tor.n .hf-torz, .hf-tor.s .hf-torz { margin-top: 0; }
+.hf-tor.zu { background: repeating-linear-gradient(90deg, var(--f) 0 5px, #2a2118 5px 7px); }
+.hf-gitter { position: absolute; font: bold .75rem/1 sans-serif; color: #fff8e6; background: #2a2118; border-radius: 8px; padding: 2px 4px; }
+.hf-gitter[hidden] { display: none; }
+.hf-mauer { position: absolute; padding: 3px; box-sizing: border-box; background: rgba(111,102,90,.35); border-radius: 50%; }
+.hf-mauer svg { width: 100%; height: 100%; display: block; }
+.hf-karren { position: absolute; padding: 4px; box-sizing: border-box; transition: left .14s, top .14s; cursor: grab; z-index: 1; }
+.hf-karren[hidden] { display: none; }
+.hf-karren::before { content: ''; position: absolute; inset: 4px; border-radius: 7px; background: linear-gradient(180deg, rgba(255,255,255,.25), rgba(0,0,0,.12)), var(--f);
+  border: 2px solid var(--tinte); box-shadow: inset 0 -4px 0 rgba(0,0,0,.22), 0 2px 4px rgba(0,0,0,.4); }
+.hf-karren.greifen { z-index: 3; transition: left .06s, top .06s; }
+.hf-karren.greifen::before { filter: brightness(1.12); }
+.hf-karren.fest::before { filter: saturate(.55) brightness(.85); }
+.hf-z { position: relative; display: flex; height: 100%; align-items: center; justify-content: center; pointer-events: none; }
+.hf-z svg { width: min(60%, 30px); height: min(60%, 30px); }
+.hf-kette { position: absolute; right: 0; top: 0; background: #2a2118; color: #fff8e6; font: bold .7rem/1 sans-serif; padding: 2px 4px; white-space: nowrap; z-index: 1; border-radius: 9px; pointer-events: none; }
+.hf-kette[hidden] { display: none; }
+.hf-karren.hinaus { transition: transform .36s ease-in, opacity .36s ease-in; opacity: 0; }
+.hf-karren.hinaus.r-o { transform: translateX(120%); } .hf-karren.hinaus.r-w { transform: translateX(-120%); }
+.hf-karren.hinaus.r-n { transform: translateY(-120%); } .hf-karren.hinaus.r-s { transform: translateY(120%); }
+.bh-schloss .bh-wagen.kutsche::after { display: none; }

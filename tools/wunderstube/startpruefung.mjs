@@ -3,6 +3,8 @@
 import { readFileSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 import vm from 'node:vm';
+import { createRequire } from 'node:module';
+const require = createRequire(import.meta.url);
 import { ROOT } from './gemeinsam.mjs';
 import { spiegelGeloest, spiegelStart, spiegelMin, brunnenGeloest, traenkeGeloest } from './pruef-hilfen.mjs';
 
@@ -18,6 +20,12 @@ pruefe('spiegel', L => {
 pruefe('brunnen', L => { if (brunnenGeloest(L, L.start)) return 'schon zu Beginn gelöst'; if (!brunnenGeloest(L, L.loesung)) return 'Lösung ungültig'; });
 pruefe('traenke', L => traenkeGeloest(L) ? 'schon zu Beginn gelöst' : null);
 pruefe('burghof', L => !(L.min > 0) ? 'Mindestzüge 0 (schon gelöst)' : null);
+pruefe('hof', L => {
+  const Kern = require('../../js/zeitvertreib/hof-kern.js');
+  if (!L.karren.length) return 'keine Karren';
+  const r = Kern.loesen(L, null, 400000);
+  if (!r) return 'nicht lösbar (oder Suche zu groß)'; if (r.min !== L.min) return `min ${L.min} gespeichert, Löser ${r.min}`;
+});
 pruefe('runen', L => !L.g.includes('.') ? 'kein leeres Feld' : null);
 pruefe('truhe', L => !L.teile.length ? 'keine Teile' : null);
 

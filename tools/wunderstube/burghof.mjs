@@ -1,4 +1,4 @@
-// Burghof (Ausparken): erzeugt 200 Level (1–100 bleiben aus der vorhandenen Datei erhalten). Für jede Zufallsaufstellung wird der ganze Zustandsraum durchsucht;
+// Schlossknacken (id burghof, bis Dez. 2026 „Burghof“; Ausparken-Rätsel): erzeugt 200 Level (1–100 bleiben aus der vorhandenen Datei erhalten). Für jede Zufallsaufstellung wird der ganze Zustandsraum durchsucht;
 // Abstand zum Ziel per Breitensuche ab allen gelösten Zuständen. Gewählt wird ein Zustand mit gewünschter Mindestzugzahl.
 // Ein Zug = ein Wagen um beliebig viele Felder. Aufruf: node tools/wunderstube/burghof.mjs
 import { readFileSync } from 'node:fs';
@@ -66,7 +66,7 @@ function analysiere(a, grenze = 50000) {
 
 // Vorrat: viele Zufallsaufstellungen (ohne / mit Brunnen), je Aufstellung schwerster und mittlerer Zustand.
 // Danach je Level ein Kandidat nahe der Zielkurve (Sägezahn: steigt im Block, Meisterstück am schwersten).
-const NEU = [null, 'Mehr Wagen im Hof.', null, 'Brunnen: Er steht fest und lässt sich nicht bewegen.', null, 'Zwei feste Hindernisse.', null, null, null, 'Die letzte Prüfung.'];
+const NEU = [null, 'Mehr Riegel im Schloss.', null, 'Stift: Er steckt fest und lässt sich nicht bewegen.', null, 'Zwei feste Stifte.', null, null, null, 'Die letzte Prüfung.'];
 const rnd = zufall(424242);
 const vorrat = { 0: [], 1: [], 2: [] };
 const t0 = Date.now();
@@ -120,7 +120,7 @@ const vorhanden = (() => { try { const c = { window: {} }; vm.createContext(c); 
 const kennung = (wagen, mauern) => JSON.stringify([wagen, mauern]);
 const schonDa = new Set(vorhanden.slice(0, 100).map(l => kennung(l.wagen, l.mauern)));
 const levels = [], zeilen = ['Level | Wagen | Mauern | Mindestzüge | Ziel'];
-const NEU2 = ['Zweite Runde: lange Wege.', null, null, 'Brunnen im Gedränge.', null, null, null, null, null, 'Die große Prüfung.'];
+const NEU2 = ['Zweite Runde: lange Wege.', null, null, 'Stifte im Gedränge.', null, null, null, null, null, 'Die große Prüfung.'];
 for (let b = 0; b < 20; b++) {
   for (let i = 0; i < 10; i++) {
     const nr = b * 10 + i + 1, meister = i === 9;
