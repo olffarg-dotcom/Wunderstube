@@ -38,7 +38,7 @@ FIG = {
  'gelehrte': "Professor Warren Rice, a stocky, iron-grey man of about fifty in a brown suit, and Dr. Francis Morgan, a lean, youngish man with dark hair in a dark grey suit",
  'reisender': "the traveller, a slim young man of about twenty-one with strikingly large, alert eyes, narrow face, short dark-blond hair, modest grey 1920s suit, soft hat, small suitcase",
  'zadok': "Zadok Allen, a very old, bent man with a red face, bushy white beard and watery blue eyes, in unspeakably ragged old clothes",
- 'diadem': ("the diadem: a tall tiara of whitish gold, high in front, with an oddly large, irregular elliptical outline, chased in high relief with waves, seaweed and "
+ 'diadem': ("the diadem: a tall crown-like tiara, big enough for a human head, of bright, polished, pale whitish gold with a warm shine (not bronze, not silver, not green), high in front, with an oddly large, irregular elliptical outline, chased in high relief with waves, seaweed and "
             "small half-fish, half-frog shapes"),
 }
 REF = {k: f'ref_{k}' for k in FIG}
