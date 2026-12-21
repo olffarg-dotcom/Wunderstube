@@ -559,14 +559,12 @@ body.hb-mini-an #spiel .schirm { bottom: calc(58px + env(safe-area-inset-bottom)
 .bib-fuss { display: flex; gap: 18px; justify-content: center; padding: 2px 0 4px; }
 .bib-fuss .link { color: #d9c49a; font-size: 12px; }
 .regal-bild { position: relative; flex: none; background: url(../bilder/regal/regal.webp) center / 100% 100% no-repeat; }
-.boden { position: absolute; display: flex; align-items: flex-end; padding: 0 3px; box-sizing: border-box; }
-.boden.ziel-ende::after { content: ''; width: 6px; align-self: stretch; margin-top: 8px; border-radius: 3px; background: rgba(255, 225, 150, .75); }
-.eintrag { position: relative; flex: none; touch-action: manipulation; -webkit-touch-callout: none; user-select: none; }
+.boden { position: absolute; box-sizing: border-box; }
+.boden > .eintrag { position: absolute; bottom: 0; }
+.eintrag { touch-action: manipulation; -webkit-touch-callout: none; user-select: none; }
+.regal-platz { position: absolute; bottom: 0; border: 2px dashed rgba(255, 225, 150, .85); border-radius: 3px; box-sizing: border-box; pointer-events: none; }
 .bibliothek.ordnen .eintrag { touch-action: none; }
-.eintrag.ziel-vor::before { content: ''; position: absolute; left: -5px; top: 6px; bottom: 0; width: 4px; border-radius: 2px; background: rgba(255, 225, 150, .85); }
-.regal-buch { position: relative; display: block; padding: 0; border: 0; background: none; color: inherit; flex: none; filter: drop-shadow(2px 0 2px rgba(0,0,0,.55)); }
-.regal-buch::before { content: ''; position: absolute; left: 2px; right: 2px; top: calc(-1 * var(--deckel, 3px)); height: var(--deckel, 3px);
-  background: linear-gradient(#efe4c8, #cdbb92); border-radius: 2px 2px 0 0; }
+.regal-buch { position: relative; display: block; padding: 0; border: 0; min-width: 0; min-height: 0; background: none; color: inherit; flex: none; filter: drop-shadow(2px 0 2px rgba(0,0,0,.55)); }
 .regal-buch .ruecken { position: absolute; inset: 0; background: center / 100% 100% no-repeat; border-radius: 2px; }
 .regal-buch.liegend .ruecken { inset: auto; left: 50%; top: 50%; width: auto; transform: translate(-50%, -50%) rotate(90deg); background-size: 100% 100%; }
 .r-schild { position: absolute; left: 50%; top: 7%; bottom: 19%; transform: translateX(-50%); display: flex; flex-direction: column; align-items: center; gap: 1px;
@@ -577,15 +575,15 @@ body.hb-mini-an #spiel .schirm { bottom: calc(58px + env(safe-area-inset-bottom)
 .r-etikett { position: absolute; left: 50%; bottom: 4%; transform: translateX(-50%); min-width: 70%; text-align: center; font: bold 8.5px/1.2 Arial, sans-serif;
   color: #2b1a08; background: #efe2c4; border-radius: 2px; padding: 1px 1px; box-shadow: 0 1px 2px rgba(0,0,0,.5); white-space: nowrap; }
 .r-etikett.fertig { color: #2f6b2a; font-size: 11px; }
-.regal-buch.liegend .r-schild { writing-mode: horizontal-tb; flex-direction: column; top: 50%; bottom: auto; left: 18%; right: 22%; transform: translateY(-50%); max-width: none; padding: 1px 4px; }
-.regal-buch.liegend .r-schild > span { transform: none; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.regal-buch.liegend .r-schild { writing-mode: horizontal-tb; flex-direction: column; justify-content: center; top: 50%; bottom: auto; left: 11%; right: 11%; transform: translateY(-50%); max-width: none; max-height: 86%; padding: 1px 3px; }
+.regal-buch.liegend.mit-etikett .r-schild { right: 25%; }
+.regal-buch.liegend .r-schild > span { transform: none; max-width: 100%; }
+.regal-buch.liegend .r-titel { font-size: 8.5px; line-height: 1; }
 .regal-buch.liegend .r-etikett { left: auto; right: 3%; bottom: 50%; transform: translateY(50%); min-width: 0; padding: 1px 3px; }
-.regal-buch.liegend::before { left: 3px; right: 3px; }
 .stapel { display: flex; flex-direction: column-reverse; align-items: center; }
 .stapel .regal-buch:nth-child(2) { margin-left: 6%; } .stapel .regal-buch:nth-child(3) { margin-right: 5%; }
-.stapel .regal-buch:not(:last-child)::before { display: none; }
 .stapel.ziel { outline: 2px dashed rgba(255, 225, 150, .9); outline-offset: 3px; border-radius: 3px; }
-.regal-truhe { padding: 0; border: 0; background: none; filter: drop-shadow(0 0 8px rgba(255, 200, 110, .35)); }
+.regal-truhe { padding: 0; border: 0; min-width: 0; min-height: 0; background: none; filter: drop-shadow(0 0 8px rgba(255, 200, 110, .35)); }
 .regal-truhe img { display: block; width: 100%; pointer-events: none; }
 .bibliothek.ordnen .eintrag:not(.wird-gezogen) { animation: wackeln 1.1s ease-in-out infinite; }
 .bibliothek.ordnen .eintrag:nth-child(2n) { animation-delay: -.5s; }

@@ -1,7 +1,7 @@
 /* Startseite „Meine Bibliothek“: ein altes Regal mit 5 Böden, auf denen der Leser seine Bücher und die Truhe
    (Wunderstube) frei aufstellt – stehend, liegend oder bis zu 3 liegend gestapelt (Florian 16.–18.12.2026).
-   Gespeichert wird nur die Reihenfolge je Boden (stand.regal), die Abstände rechnet das Spiel: so berühren sich
-   die Bücher nie und alles steht gerade auf der Kante. Langer Druck startet das Ordnen; dann ziehen = verschieben,
+   Gespeichert werden je Boden die Einträge und ihre Lage (stand.regal.x, Anteil der Bodenbreite, Florian 18.12.: frei
+   hinstellen). Rücken die Bücher zu nah, schiebt das Spiel die Nachbarn beiseite: so berühren sich die Bücher nie. Langer Druck startet das Ordnen; dann ziehen = verschieben,
    antippen = drehen (stehend ↔ liegend). Daneben die Buchseite je Werk (Kurzfassung, Weiterlesen, Hörbücher, Kabinett).
    Regal- und Truhenbild: Gemini (bilder/regal/), Buchrücken als Vorlage je Autor. Lage der Böden in Anteilen des Bildes. */
 (function () {
@@ -10,9 +10,9 @@
   const K = Spiel.konto;
 
   // Böden im Regalbild (Anteile der Bildhöhe): oben = Unterkante des Bretts darüber, boden = Standfläche
-  const BOEDEN = [[0.100, 0.251], [0.268, 0.419], [0.435, 0.583], [0.598, 0.746], [0.765, 0.918]];
+  // Standlinien am Bild gemessen (18.12.): oben sieht man nur die Vorderkante, unten mehr Bodenfläche → Bücher stehen jeweils mittig darauf
+  const BOEDEN = [[0.100, 0.238], [0.268, 0.408], [0.435, 0.579], [0.598, 0.746], [0.765, 0.918]];
   const INNEN = [0.065, 0.935];          // linke/rechte Innenkante
-  const DECKEL = [2, 3, 4, 5, 7];        // sichtbare Oberseite der Bücher je Boden (Perspektive: man blickt leicht von oben)
   const LUECKE = 6, STAPEL_MAX = 3, TRUHE = 'truhe';
   // Buchart je Autor (Gemini-Rücken bilder/regal/ruecken_<name>.webp, 18.12.2026): Bild und Höhe (Anteil des Fachs)
   const BUCHART = {
@@ -31,6 +31,7 @@
     let r = st.regal;
     if (!r || !Array.isArray(r.boeden) || r.boeden.length !== 5) r = st.regal = { boeden: anfang(), liegend: {} };
     r.liegend = r.liegend || {};
+    r.x = r.x && typeof r.x === 'object' ? r.x : {};
     // aufräumen: Unbekanntes raus, Doppeltes raus, Fehlendes (neue Bücher) auf den ersten Boden mit Platz
     const da = new Set(), ids = new Set([...werke().map(w => w.id), TRUHE]);
     r.boeden = r.boeden.map(b => (Array.isArray(b) ? b : []).map(e => (Array.isArray(e) ? e : [e]).filter(id => ids.has(id) && !da.has(id) && da.add(id))).filter(e => e.length));
@@ -38,6 +39,7 @@
       const i = r.boeden.findIndex((b, n) => passt(b, [id], n));
       r.boeden[i < 0 ? 4 : i].push([id]);
     }
+    for (const k of Object.keys(r.x)) if (!da.has(k) || !(r.x[k] >= 0 && r.x[k] <= 1)) delete r.x[k];
     return r;
   }
   // Anfangsordnung: je Autor ein Boden, solange Böden frei sind; die Truhe rechts auf den mittleren Boden
@@ -56,18 +58,19 @@
   const fachHoehe = n => (BOEDEN[n][1] - BOEDEN[n][0]) * mass.hoehe;
   const innenBreite = () => (INNEN[1] - INNEN[0]) * mass.breite;
   const skala = () => mass.breite / 390;
-  function dicke(id) { const w = Buecher.get(id); return Math.round((31 + Math.min(13, (w ? w.levels.length : 20) / 9)) * skala()); }
+  function dicke(id) { const w = Buecher.get(id); return Math.round((40 + Math.min(10, (w ? w.levels.length : 20) / 8)) * skala()); }
+  const TRUHE_B = 120, TRUHE_SEITEN = 251 / 184; // Truhenbild auf die Truhe zugeschnitten (steht so auf dem Boden)
   function hoehe(id, n) { const w = Buecher.get(id); return Math.round(fachHoehe(n) * (w ? art(w).hoehe : 0.86)); }
   // Breite eines Eintrags auf dem Boden: stehend = Dicke, liegend/Stapel = Höhe des längsten Buchs, Truhe fest
   function breiteVon(e, n) {
     const r = K.stand().regal || { liegend: {} };
-    if (e[0] === TRUHE) return Math.round(92 * skala());
+    if (e[0] === TRUHE) return Math.round(TRUHE_B * skala());
     if (e.length > 1 || r.liegend[e[0]]) return Math.max(...e.map(id => hoehe(id, n)));
     return dicke(e[0]);
   }
   function hoeheVon(e, n) {
     const r = K.stand().regal || { liegend: {} };
-    if (e[0] === TRUHE) return Math.round(92 * skala() * 0.82);
+    if (e[0] === TRUHE) return Math.round(TRUHE_B * skala() / TRUHE_SEITEN);
     if (e.length > 1 || r.liegend[e[0]]) return e.reduce((a, id) => a + dicke(id), 0);
     return hoehe(e[0], n);
   }
@@ -76,6 +79,32 @@
     const b = liste.reduce((a, e) => a + breiteVon(e, n), 0) + LUECKE * skala() * Math.max(0, liste.length - 1);
     const h = liste.every(e => hoeheVon(e, n) <= fachHoehe(n) - 2);
     return b <= innenBreite() - 4 && h;
+  }
+
+  // Lage der Einträge auf einem Boden (px ab linker Innenkante). Gewünschte Lage aus stand.regal.x (sonst dicht nach
+  // dem Vorgänger); dann so wenig wie möglich schieben, dass nichts überlappt und alles im Fach bleibt. `fest` (gerade
+  // abgelegt) behält seinen Platz, die Nachbarn weichen aus. Ordnet den Boden nach der Lage und speichert sie zurück.
+  const nutzBreite = () => innenBreite() - 6;
+  function lage(boden, n, fest) {
+    const r = K.stand().regal, W = nutzBreite(), g = LUECKE * skala();
+    let weiter = 0;
+    const it = boden.map(e => {
+      const w = breiteVon(e, n), x = r.x[e[0]] != null ? r.x[e[0]] * W : weiter;
+      weiter = x + w + g; return { e, w, x };
+    });
+    it.sort((a, b) => a.x - b.x || (a.e === fest ? -1 : b.e === fest ? 1 : 0));
+    const f = it.findIndex(t => t.e === fest);
+    if (f >= 0) {
+      it[f].x = Math.max(0, Math.min(W - it[f].w, it[f].x));
+      for (let i = f - 1; i >= 0; i--) it[i].x = Math.min(it[i].x, it[i + 1].x - it[i].w - g);
+      for (let i = f + 1; i < it.length; i++) it[i].x = Math.max(it[i].x, it[i - 1].x + it[i - 1].w + g);
+    }
+    it.forEach((t, i) => { t.x = Math.max(t.x, i ? it[i - 1].x + it[i - 1].w + g : 0); });
+    for (let i = it.length - 1; i >= 0; i--) t2(i);
+    function t2(i) { it[i].x = Math.min(it[i].x, i < it.length - 1 ? it[i + 1].x - it[i].w - g : W - it[i].w); }
+    boden.splice(0, boden.length, ...it.map(t => t.e));
+    it.forEach(t => { r.x[t.e[0]] = Math.round(Math.max(0, t.x) / W * 10000) / 10000; });
+    return it;
   }
 
   // ---------- Fortschritt ----------
@@ -110,8 +139,8 @@
     if (!st.eingefuehrt && window.Menue) Menue.einfuehrung();
   }
   function bodenEl(boden, n) {
-    const el = $('div', { class: 'boden', 'data-boden': n, style: `left:${INNEN[0] * 100}%;width:${(INNEN[1] - INNEN[0]) * 100}%;top:${BOEDEN[n][0] * 100}%;height:${(BOEDEN[n][1] - BOEDEN[n][0]) * 100}%;gap:${LUECKE * skala()}px;--deckel:${Math.round(DECKEL[n] * skala())}px` });
-    boden.forEach((e, i) => el.append(eintragEl(e, n, i)));
+    const el = $('div', { class: 'boden', 'data-boden': n, style: `left:${INNEN[0] * 100}%;width:${(INNEN[1] - INNEN[0]) * 100}%;top:${BOEDEN[n][0] * 100}%;height:${(BOEDEN[n][1] - BOEDEN[n][0]) * 100}%` });
+    lage(boden, n).forEach((t, i) => { const x = eintragEl(t.e, n, i); x.style.left = (3 + t.x) + 'px'; el.append(x); });
     return el;
   }
   function eintragEl(e, n, i) {
@@ -130,7 +159,7 @@
   function buchEl(id, n, liegend) {
     const w = Buecher.get(id), a = art(w), d = dicke(id), h = hoehe(id, n), p = fortschritt(id);
     const etikett = p >= 100 ? '✓' : begonnen(id) ? `${Math.max(1, p)} %` : '';
-    const el = $('button', { class: 'regal-buch' + (liegend ? ' liegend' : ''), role: 'listitem', 'data-id': id,
+    const el = $('button', { class: 'regal-buch' + (liegend ? ' liegend' : '') + (etikett ? ' mit-etikett' : ''), role: 'listitem', 'data-id': id,
       'aria-label': `${w.titel} von ${w.autor}${etikett ? ', ' + (p >= 100 ? 'durchgespielt' : etikett + ' gelesen') : ''}`,
       style: liegend ? `width:${h}px;height:${d}px` : `width:${d}px;height:${h}px` },
       $('span', { class: 'ruecken', style: `background-image:url(bilder/regal/ruecken_${a.bild}.webp);${liegend ? `width:${d}px;height:${h}px` : ''}` }),
@@ -141,7 +170,7 @@
 
   // ---------- Bedienung: Tippen öffnet, langer Druck ordnet, Ziehen verschiebt ----------
   function bedienung(el, e, n, i) {
-    let start = null, timer = null, geist = null, ziel = null, lang = false;
+    let start = null, timer = null, geist = null, ziel = null, lang = false, griff = 0;
     const oeffnen = ev => {
       const b = ev && ev.target.closest && ev.target.closest('.regal-buch');
       if (e[0] === TRUHE) { if (window.Zeitvertreib) Zeitvertreib.sammlung(); return; }
@@ -159,13 +188,13 @@
       if (!ordnen) { if (weit > 10) { clearTimeout(timer); start = null; } return; }
       if (!geist && weit > 8) {
         const r = el.getBoundingClientRect();
-        geist = el.cloneNode(true); geist.classList.add('regal-geist');
+        geist = el.cloneNode(true); geist.classList.add('regal-geist'); griff = start.x - r.left;
         Object.assign(geist.style, { width: r.width + 'px', height: r.height + 'px' }); document.body.append(geist);
         el.classList.add('wird-gezogen');
       }
       if (geist) {
-        geist.style.left = (ev.clientX - geist.offsetWidth / 2) + 'px'; geist.style.top = (ev.clientY - geist.offsetHeight / 2) + 'px';
-        ziel = zielBestimmen(ev.clientX, ev.clientY, e); zielZeigen(ziel);
+        geist.style.left = (ev.clientX - griff) + 'px'; geist.style.top = (ev.clientY - geist.offsetHeight / 2) + 'px';
+        ziel = zielBestimmen(ev.clientX - griff, ev.clientX, ev.clientY, e); zielZeigen(ziel, e);
       }
     });
     const ende = (ev, abbruch) => {
@@ -189,10 +218,11 @@
   }
   const startNeu = () => start();
 
-  // Ziel: Boden unter dem Finger, Stelle zwischen den Einträgen oder ein liegender Stapel zum Draufstapeln
-  function zielBestimmen(x, y, e) {
+  // Ziel: Boden unter dem Finger und die Stelle, an der der linke Rand des gezogenen Eintrags liegt –
+  // oder ein liegender Stapel zum Draufstapeln
+  function zielBestimmen(links, x, y, e) {
     const boeden = [...document.querySelectorAll('.bibliothek .boden')];
-    let bo = boeden.find(b => { const r = b.getBoundingClientRect(); return y >= r.top - 6 && y <= r.bottom + 10; });
+    const bo = boeden.find(b => { const r = b.getBoundingClientRect(); return y >= r.top - 6 && y <= r.bottom + 10; });
     if (!bo) return null;
     const n = +bo.dataset.boden, r = K.stand().regal;
     const items = [...bo.querySelectorAll(':scope > .eintrag')].filter(x2 => !x2.classList.contains('wird-gezogen'));
@@ -201,17 +231,16 @@
       const rr = it.getBoundingClientRect();
       if (liegt && x > rr.left + 6 && x < rr.right - 6 && y < rr.bottom && y > rr.top - 40) return { n, stapel: +it.dataset.pos, el: it };
     }
-    let pos = items.length;
-    for (let k = 0; k < items.length; k++) { const rr = items[k].getBoundingClientRect(); if (x < rr.left + rr.width / 2) { pos = k; break; } }
-    return { n, vor: items[pos] || null, pos: items[pos] ? +items[pos].dataset.pos : null, bo };
+    const w = breiteVon(e, n), px = Math.max(0, Math.min(nutzBreite() - w, links - bo.getBoundingClientRect().left - 3));
+    return { n, x: px, bo };
   }
   let markiert = [];
-  function zielZeigen(z) {
-    markiert.forEach(m => m.classList ? m.classList.remove('ziel', 'ziel-vor', 'ziel-ende') : m.remove()); markiert = [];
+  function zielZeigen(z, e) {
+    markiert.forEach(m => m.classList.contains('regal-platz') ? m.remove() : m.classList.remove('ziel')); markiert = [];
     if (!z) return;
     if (z.el) { z.el.classList.add('ziel'); markiert.push(z.el); return; }
-    if (z.vor) { z.vor.classList.add('ziel-vor'); markiert.push(z.vor); }
-    else { z.bo.classList.add('ziel-ende'); markiert.push(z.bo); }
+    const p = $('div', { class: 'regal-platz', style: `left:${3 + z.x}px;width:${breiteVon(e, z.n)}px;height:${hoeheVon(e, z.n)}px` });
+    z.bo.append(p); markiert.push(p);
   }
   function ablegen(e, von, z) {
     const r = regal(), quelle = r.boeden[von], alt = quelle.find(x => x.join() === e.join());
@@ -227,21 +256,20 @@
     } else {
       const ziel = r.boeden[z.n];
       if (!passt(ziel, alt, z.n, alt)) { Spiel.meldung('Kein Platz mehr auf diesem Boden'); return start(); }
-      const vorE = z.pos != null ? ziel[z.pos] : null;
       quelle.splice(quelle.indexOf(alt), 1);
-      const at = vorE ? ziel.indexOf(vorE) : ziel.length;
-      ziel.splice(at < 0 ? ziel.length : at, 0, alt);
+      ziel.push(alt); r.x[alt[0]] = z.x / nutzBreite();
+      lage(ziel, z.n, alt);
     }
     K.speichern(); start();
   }
   function verschieben(e, n, [db, dp]) {
     const r = regal(), boden = r.boeden[n], alt = boden.find(x => x.join() === e.join()); if (!alt) return;
     const i = boden.indexOf(alt);
-    if (dp) { const j = i + dp; if (j < 0 || j >= boden.length) return; boden.splice(i, 1); boden.splice(j, 0, alt); }
+    if (dp) { r.x[alt[0]] = Math.max(0, Math.min(1, (r.x[alt[0]] || 0) + dp * 0.08)); lage(boden, n, alt); }
     else {
       const z = n + db; if (z < 0 || z > 4) return;
       if (!passt(r.boeden[z], alt, z)) { Spiel.meldung('Kein Platz mehr auf diesem Boden'); return; }
-      boden.splice(i, 1); r.boeden[z].push(alt); n = z;
+      boden.splice(i, 1); r.boeden[z].push(alt); n = z; lage(r.boeden[z], z, alt);
     }
     K.speichern(); start();
     const neu = document.querySelector(`.bibliothek .boden[data-boden="${n}"] .eintrag[data-pos="${r.boeden[n].indexOf(alt)}"]`);
@@ -254,14 +282,17 @@
     if (!alt) return start();
     if (alt.length > 1) {
       const b = getippt && getippt.closest && getippt.closest('.regal-buch'), id = b ? b.dataset.id : alt[alt.length - 1];
-      const neu = [id];
+      const neu = [id], unten = alt[0], xAlt = r.x[unten] || 0, bAlt = breiteVon(alt, n);
       delete r.liegend[id]; alt.splice(alt.indexOf(id), 1);
-      if (!passt(boden, neu, n)) { alt.push(id); r.liegend[id] = true; Spiel.meldung('Kein Platz zum Aufstellen auf diesem Boden'); return start(); }
-      boden.splice(boden.indexOf(alt) + 1, 0, neu);
+      if (!passt(boden, neu, n)) { alt.splice(unten === id ? 0 : alt.length, 0, id); r.liegend[id] = true; Spiel.meldung('Kein Platz zum Aufstellen auf diesem Boden'); return start(); }
+      if (unten === id) { delete r.x[id]; r.x[alt[0]] = xAlt; }
+      r.x[id] = xAlt + (bAlt + LUECKE * skala()) / nutzBreite();
+      boden.splice(boden.indexOf(alt) + 1, 0, neu); lage(boden, n, neu);
     } else {
       const id = alt[0], war = !!r.liegend[id];
       if (war) delete r.liegend[id]; else r.liegend[id] = true;
       if (!passt(boden, null, n)) { if (war) r.liegend[id] = true; else delete r.liegend[id]; Spiel.meldung(war ? 'Kein Platz zum Aufstellen' : 'Kein Platz zum Hinlegen auf diesem Boden'); return start(); }
+      lage(boden, n, alt);
     }
     K.speichern(); start();
   }
