@@ -23,6 +23,7 @@ const KAP = Number(process.argv[2] || 1), BUCH = process.argv[3] || 'nautilus';
         const l = Spiel._lauf(); if (!l || l.vorbei) return 'fertig';
         const m = l.mech, sd = l.aktSchritt;
         const dw = document.querySelector('.duell-weiter'); if (dw) { dw.click(); await new Promise(r => setTimeout(r, 300)); return 'weiter'; }
+        const aw = document.querySelector('.abfolge-weiter'); if (aw) { aw.click(); await new Promise(r => setTimeout(r, 300)); return 'weiter'; } // Ruhige Fahrt: Abfolge per Weiter
         if (sd.mechanik === 'zahlenrad') { m.ziffern = String(sd.loesung).padStart(m.stellen, '0').split('').map(Number); m.pruefen(); }
         else if (sd.mechanik === 'blitzbild' && m.phase === 'blitz') m.fragen();
         else if (sd.mechanik === 'wahl') { const k = document.querySelector('.wahl button'); k && k.click(); const w = [...document.querySelectorAll('.wahl button')].find(x => x.textContent === 'Weiter'); w && w.click(); }

@@ -1,0 +1,142 @@
+{
+ "id": "zm04_l02",
+ "kapitel": 4,
+ "kapitelTitel": "Weena und die Brunnen",
+ "level": 2,
+ "titel": "Weena",
+ "buch": "Die Zeitmaschine (H. G. Wells)",
+ "bild": "buecher/zeitmaschine/bilder/zm04_02_rettung-im-fluss.webp",
+ "szene": "Am dritten Tag sah der Zeitreisende zu, wie einige kleine Leute an einer flachen Stelle im Fluss badeten. Da bekam eine von ihnen einen Krampf. Die Strömung trieb sie davon. Sie schrie kläglich. Die Strömung war nicht zu stark, selbst für einen mäßigen Schwimmer. Doch niemand machte den geringsten Versuch, ihr zu helfen. Der Zeitreisende warf seine Kleider ab und watete weiter unten in den Fluss.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Im Fluss: Wate stromabwärts zu der treibenden Kleinen und bring sie sicher ans Ufer. Tiefe Stellen und die starke Strömung meidest du.",
+   "breite": 6,
+   "hoehe": 8,
+   "wegpunkte": [
+    {
+     "x": 0,
+     "y": 0,
+     "name": "Ufer"
+    },
+    {
+     "x": 4,
+     "y": 4,
+     "name": "Die treibende Kleine"
+    },
+    {
+     "x": 0,
+     "y": 7,
+     "name": "Sicheres Ufer"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 2,
+     "y": 0,
+     "kurz": "S",
+     "name": "Starke Strömung†"
+    },
+    {
+     "x": 3,
+     "y": 0,
+     "kurz": "S",
+     "name": "Starke Strömung†"
+    },
+    {
+     "x": 3,
+     "y": 1,
+     "kurz": "S",
+     "name": "Starke Strömung†"
+    },
+    {
+     "x": 4,
+     "y": 1,
+     "kurz": "S",
+     "name": "Starke Strömung†"
+    },
+    {
+     "x": 5,
+     "y": 2,
+     "kurz": "S",
+     "name": "Starke Strömung†"
+    },
+    {
+     "x": 5,
+     "y": 3,
+     "kurz": "S",
+     "name": "Starke Strömung†"
+    },
+    {
+     "x": 1,
+     "y": 2,
+     "kurz": "T",
+     "name": "Tiefe Stelle†"
+    },
+    {
+     "x": 2,
+     "y": 3,
+     "kurz": "T",
+     "name": "Tiefe Stelle†"
+    },
+    {
+     "x": 3,
+     "y": 5,
+     "kurz": "T",
+     "name": "Tiefe Stelle†"
+    },
+    {
+     "x": 2,
+     "y": 6,
+     "kurz": "T",
+     "name": "Tiefe Stelle†"
+    },
+    {
+     "x": 5,
+     "y": 5,
+     "kurz": "S",
+     "name": "Starke Strömung†"
+    }
+   ],
+   "zuglimitPuffer": 3,
+   "rasterHinweis": "† Fluss frei gezeichnet",
+   "tipps": [
+    "† Bleib nah am Ufer, bis du auf ihrer Höhe bist, dann geh hinüber und im Bogen zurück."
+   ],
+   "minZuege": 15,
+   "notiz": "»Es wird Ihnen also von der seltsamen Unzulänglichkeit dieser Geschöpfe eine Vorstellung geben, wenn ich Ihnen sage, dass niemand den geringsten Versuch machte, dem elend schreienden kleinen Ding, das vor ihren Augen ertrank, zu Hülfe zu kommen.« Am Nachmittag empfing sie ihn mit entzückten Rufen und schenkte ihm eine große Blumengirlande, die offenbar eigens für ihn gemacht war. Die kleinen Leute sammelten sich nach Einbruch der Dunkelheit in den großen Häusern und schliefen in Herden. Nach Dunkelwerden fand er nie einen draußen und drinnen keinen, der allein schlief."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Entscheide wie der Zeitreisende.",
+   "frage": "Was schenkte sie ihm am Nachmittag?",
+   "optionen": [
+    {
+     "text": "Eine große Blumengirlande, eigens für ihn gemacht",
+     "richtig": true
+    },
+    {
+     "text": "Eine Frucht"
+    },
+    {
+     "text": "Ein Streichholz"
+    }
+   ],
+   "tipps": [
+    "† Die kleinen Leute schmückten sich gern mit Blumen."
+   ]
+  }
+ ],
+ "aufloesung": "Ein wenig Reiben brachte die Kleine bald wieder zu sich. Dank erwartete der Zeitreisende nicht. Doch am Nachmittag kam sie ihm mit Freudenrufen entgegen. Sie saßen in einer kleinen Steinlaube, gaben einander Blumen und lächelten viel. Sie hieß Weena. Was der Name bedeutete, wusste er nicht, aber er schien zu passen. »Das war der Beginn einer wunderlichen Freundschaft, die eine Woche dauerte und endete – wie ich Ihnen noch erzählen werde.« Weena wollte immer bei ihm sein. Am Tag war sie furchtlos. Aber sie fürchtete das Dunkel, die Schatten und alles Schwarze.",
+ "belohnung": {
+  "ep": 140,
+  "perlen": 14,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Krampf",
+  "text": "Ein Muskel zieht sich plötzlich zusammen und lässt sich nicht mehr bewegen. Im Wasser kann das gefährlich sein. Darum schwimmt man am besten nie allein. Sachinfo†."
+ },
+ "bildLoesung": "buecher/zeitmaschine/bilder/zm04_02b_die-blumengirlande.webp"
+}

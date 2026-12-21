@@ -1,0 +1,115 @@
+{
+ "id": "zm04_l03",
+ "kapitel": 4,
+ "kapitelTitel": "Weena und die Brunnen",
+ "level": 3,
+ "titel": "Weiße Gestalten im Zwielicht",
+ "buch": "Die Zeitmaschine (H. G. Wells)",
+ "bild": "buecher/zeitmaschine/bilder/zm04_03_augen-im-dunkel.webp",
+ "szene": "In einer Nacht wachte der Zeitreisende früh auf. Ihm war, als sei gerade ein graues Tier aus dem Zimmer gehuscht. Er ging hinaus, um den Sonnenaufgang zu sehen. Im gespenstischen Halblicht sah er dreimal weiße Gestalten am Hang. Er traute seinen Augen nicht. Ein paar Tage später, an einem heißen Morgen, suchte er Schatten in einer großen Ruine. In einer dunklen Galerie blieb er wie gebannt stehen. Ein Paar leuchtender Augen beobachtete ihn aus dem Dunkel. Er streckte die Hand aus und berührte etwas Weiches. Da schoss etwas Weißes an ihm vorbei ins Sonnenlicht.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "blitzbild",
+   "aufgabe": "Das Wesen ist auf der sonnigen Fläche kurz zu sehen. Präge dir ein, wie es aussieht.",
+   "merkText": "Präge dir das weiße Wesen ein.",
+   "kartenWort": "Merkmal",
+   "frageText": "Passt es zu dem Wesen?",
+   "steckbriefe": [
+    {
+     "titel": "Das weiße Wesen",
+     "faecher": [
+      "passt"
+     ]
+    }
+   ],
+   "faecher": [
+    {
+     "id": "passt",
+     "name": "Das weiße Wesen"
+    },
+    {
+     "id": "nein",
+     "name": "passt nicht"
+    }
+   ],
+   "karten": [
+    {
+     "text": "stumpfes Weiß",
+     "fach": "passt"
+    },
+    {
+     "text": "seltsam große, graurote Augen",
+     "fach": "passt"
+    },
+    {
+     "text": "flachsfarbenes Haar auf dem Kopf und den Rücken hinunter",
+     "fach": "passt"
+    },
+    {
+     "text": "hält den Kopf eigenartig gesenkt",
+     "fach": "passt"
+    },
+    {
+     "text": "rennt gegen einen Granitblock und taumelt",
+     "fach": "passt"
+    },
+    {
+     "text": "trägt eine purpurne Tunika†",
+     "fach": "nein",
+     "distraktor": true
+    },
+    {
+     "text": "lacht laut†",
+     "fach": "nein",
+     "distraktor": true
+    },
+    {
+     "text": "hat einen Bart†",
+     "fach": "nein",
+     "distraktor": true
+    }
+   ],
+   "durchgaenge": [
+    3,
+    5
+   ],
+   "anzeigeMs": 9000,
+   "tipps": [
+    "† Es ist ganz anders als die kleinen Leute: weiß, scheu und vom Licht geblendet."
+   ],
+   "notiz": "»Ich weiß, es war ein stumpfes Weiß und hatte seltsam große graurote Augen; auch dass es Flachshaar auf dem Kopf und den Rücken hinunter hatte, weiß ich.« Es lief mit eigenartig gesenktem Kopf über die sonnenbeleuchtete Fläche, rannte gegen einen Granitblock, taumelte zur Seite und verschwand im schwarzen Schatten. Im Schacht sah er zum ersten Mal eine Anzahl metallener Fuß- und Handstützen, die eine Art Leiter hinunter bildeten. »Der Mensch war nicht eine einzige Gattung geblieben, sondern hatte sich zu zwei gesonderten Tieren differenziiert.«"
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Entscheide wie der Zeitreisende.",
+   "frage": "Wohin verschwand es?",
+   "optionen": [
+    {
+     "text": "In einen der runden Brunnen, an einer Leiter aus Metall hinunter",
+     "richtig": true
+    },
+    {
+     "text": "In den Fluss"
+    },
+    {
+     "text": "In die große Halle"
+    }
+   ],
+   "tipps": [
+    "† Denk an die Brunnen ohne Wasser."
+   ]
+  }
+ ],
+ "aufloesung": "Der Zeitreisende folgte dem Wesen in die Trümmer. Dort fand er einen Brunnen, halb verdeckt von einer gestürzten Säule. Er zündete ein Streichholz an. Tief unten sah er ein kleines, weißes Geschöpf, das mit großen, glänzenden Augen zu ihm heraufsah. Es kletterte an Tritten und Griffen aus Metall die Wand hinunter. Dann verbrannte die Flamme ihm die Finger, und das Wesen war fort. Lange saß er da und blickte in den Schacht. Dann dämmerte ihm die Wahrheit. Die Menschheit hatte sich in zwei verschiedene Arten geteilt.",
+ "belohnung": {
+  "ep": 150,
+  "perlen": 15,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Zwielicht",
+  "text": "Das halbe Licht am frühen Morgen und am späten Abend, wenn die Sonne unter dem Horizont steht. Dann sieht man Formen, aber kaum Farben. Sachinfo†."
+ },
+ "bildLoesung": "buecher/zeitmaschine/bilder/zm04_03b_die-leiter-im-schacht.webp"
+}

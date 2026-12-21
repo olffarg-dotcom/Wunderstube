@@ -1,0 +1,132 @@
+{
+ "id": "zm07_l01",
+ "kapitel": 7,
+ "kapitelTitel": "Bis ans Ende der Welt",
+ "level": 1,
+ "titel": "Die Falle in der weißen Sphinx",
+ "buch": "Die Zeitmaschine (H. G. Wells)",
+ "bild": "buecher/zeitmaschine/bilder/zm07_01_die-offenen-tueren.webp",
+ "szene": "Am Morgen kam der Zeitreisende wieder an dem Sitz aus gelbem Metall vorbei. Unten badeten Eloi genau dort, wo er Weena gerettet hatte. Das tat weh. Er legte sich ins Gras und schlief bis zum Abend. Dann ging er hinunter zur Sphinx, das Brecheisen in der einen Hand, die andere bei den Streichhölzern in der Tasche. Und da kam etwas ganz Unerwartetes. Die Bronzetüren standen offen. In einem kleinen Raum stand die Zeitmaschine.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Was in der Sphinx geschah: Lege die Reihenfolge.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "Schluss"
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Er wirft die Eisenstange fort."
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Er tritt durch den Bronzerahmen zur Maschine."
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Er findet sie geölt und gesäubert."
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Die Bronzetüren gleiten hoch und schlagen zu."
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Im Dunkeln kommt murmelndes Lachen näher."
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Er setzt die Hebel ein und drückt sie hinüber."
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Erst hinein, dann schließt sich die Falle – und zuletzt die Hebel."
+   ],
+   "notiz": "»Drinnen war ein kleines Zimmer, und auf einem erhöhten Platz im Winkel stand die Zeitmaschine. Die kleinen Hebel hatte ich in der Tasche.« Er fand die Maschine sorgfältig geölt und gesäubert; vielleicht hatten die Morlocken sie sogar teilweise auseinandergenommen, um ihren Zweck zu erfassen. »Aber ich hatte eine Kleinigkeit übersehen. Die Zündhölzer waren von der abscheulichen Art, die man nur auf der Schachtel entzünden konnte.« Über die Eloi dachte er auf dem Hügel: »Sehr heiter war ihr Tag, heiter wie der Tag des Rindes auf dem Felde.«"
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Entscheide wie der Zeitreisende.",
+   "frage": "Warum blieb er zuerst so ruhig, als die Türen zufielen?",
+   "optionen": [
+    {
+     "text": "Er hatte die Hebel in der Tasche und konnte wie ein Geist verschwinden",
+     "richtig": true
+    },
+    {
+     "text": "Er hatte eine Laterne"
+    },
+    {
+     "text": "Die Morlocken schliefen"
+    }
+   ],
+   "tipps": [
+    "† Mit den Hebeln war die Maschine fahrbereit."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Entscheide wie der Zeitreisende.",
+   "frage": "Und was hatte er übersehen?",
+   "optionen": [
+    {
+     "text": "Seine Streichhölzer zündeten nur an der Reibfläche der Schachtel, und die Schachtel war fort",
+     "richtig": true
+    },
+    {
+     "text": "Die Hebel passten nicht"
+    },
+    {
+     "text": "Die Maschine war kaputt"
+    }
+   ],
+   "tipps": [
+    "† Denk an die Nacht im Wald: Was hatten die Morlocken ihm gestohlen?"
+   ]
+  }
+ ],
+ "aufloesung": "Die Morlocken hatten ihm eine Falle gestellt. Das hatte er sich gedacht. Aber im Dunkeln zogen viele Hände an ihm und an den Hebeln. Er wehrte sich, setzte die Hebel ein – und drückte sie hinüber. Die Hände glitten von ihm ab. Das Dunkel fiel von seinen Augen. Um ihn war wieder das graue Licht und das Brausen der Zeitreise. »Ich kam bei diesem letzten Handgemenge, glaube ich, mit genauerer Not davon als bei dem Kampf im Walde.«",
+ "belohnung": {
+  "ep": 200,
+  "perlen": 20,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Falle",
+  "text": "Die Morlocken öffneten die Türen absichtlich, um den Zeitreisenden hineinzulocken. Das ist die einzige Stelle im Buch, an der sie einen Plan zeigen. Sachinfo†."
+ },
+ "bildLoesung": "buecher/zeitmaschine/bilder/zm07_01b_ins-graue-licht.webp"
+}

@@ -1,0 +1,189 @@
+{
+ "id": "zm06_l01",
+ "kapitel": 6,
+ "kapitelTitel": "Der grüne Porzellanpalast",
+ "level": 1,
+ "titel": "Das Museum der fernen Zukunft",
+ "buch": "Die Zeitmaschine (H. G. Wells)",
+ "bild": "buecher/zeitmaschine/bilder/zm06_01_das-museum.webp",
+ "szene": "Gegen Mittag erreichten der Zeitreisende und Weena den grünen Porzellanpalast. Er war verlassen und verfallen. Große Stücke der grünen Fassade waren abgestürzt. Darüber stand eine Inschrift in unbekannten Buchstaben. Drinnen lag eine lange Galerie, hoch mit grauem Staub bedeckt. Mitten darin stand etwas Hageres, Unheimliches: der untere Teil eines riesigen Skeletts. Der Zeitreisende wischte den Staub von einer schrägen Fläche. Darunter war Glas.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "In der Galerie: Finde die sechs Dinge.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "das Skelett eines Riesenfaultiers",
+     "x": 27.5,
+     "y": 63.5,
+     "r": 27.5,
+     "flaechen": [
+      {
+       "x": 0,
+       "y": 44,
+       "w": 55,
+       "h": 39
+      },
+      {
+       "x": 38,
+       "y": 39,
+       "w": 17,
+       "h": 5
+      }
+     ]
+    },
+    {
+     "id": "z2",
+     "name": "sein Schädel im Staub",
+     "x": 33.5,
+     "y": 88.0,
+     "r": 8.9,
+     "flaechen": [
+      {
+       "x": 23,
+       "y": 83,
+       "w": 21,
+       "h": 10
+      }
+     ]
+    },
+    {
+     "id": "z3",
+     "name": "das Skelett eines Brontosaurus",
+     "x": 64.0,
+     "y": 26.0,
+     "r": 21.0,
+     "flaechen": [
+      {
+       "x": 43,
+       "y": 13,
+       "w": 42,
+       "h": 26
+      },
+      {
+       "x": 56,
+       "y": 39,
+       "w": 29,
+       "h": 17
+      }
+     ]
+    },
+    {
+     "id": "z4",
+     "name": "ein schräger Glaskasten",
+     "x": 91.0,
+     "y": 70.5,
+     "r": 9.0,
+     "flaechen": [
+      {
+       "x": 82,
+       "y": 61,
+       "w": 18,
+       "h": 19
+      }
+     ]
+    },
+    {
+     "id": "z5",
+     "name": "Rohrfäden mit Fossilien",
+     "x": 95.5,
+     "y": 48.0,
+     "r": 4.5,
+     "flaechen": [
+      {
+       "x": 91,
+       "y": 37,
+       "w": 9,
+       "h": 22
+      }
+     ]
+    },
+    {
+     "id": "z6",
+     "name": "Weena mit einem versteinerten Seeigel",
+     "x": 73.0,
+     "y": 78.0,
+     "r": 7.0,
+     "flaechen": [
+      {
+       "x": 66,
+       "y": 64,
+       "w": 14,
+       "h": 28
+      }
+     ]
+    }
+   ],
+   "stoerer": [
+    {
+     "name": "ein Stuhl",
+     "x": 82.5,
+     "y": 57.0,
+     "r": 5.5,
+     "flaechen": [
+      {
+       "x": 77,
+       "y": 53,
+       "w": 11,
+       "h": 8
+      }
+     ]
+    },
+    {
+     "name": "ein Bild an der Wand",
+     "x": 21.5,
+     "y": 38.0,
+     "r": 4.5,
+     "flaechen": [
+      {
+       "x": 17,
+       "y": 32,
+       "w": 9,
+       "h": 12
+      }
+     ]
+    }
+   ],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Hier ist nichts zu finden.",
+   "tipps": [
+    "† Die beiden Skelette sind groß – such auch, was im Staub liegt und was Weena in der Hand hält."
+   ],
+   "notiz": "»Ich erkannte an den schrägen Füßen, dass es ein ausgestorbenes Geschöpf in der Art des Megatherium war. Der Schädel und die oberen Knochen lagen im dicken Staub daneben.« Weiter in der Galerie stand das riesige Skelett eines Brontosaurus. Unter dem Staub fand er die allbekannten Glaskästen unserer Zeit; sie mussten luftdicht sein. Er fragte Weena nach der Inschrift, »aber ich erfuhr nur, dass der bloße Begriff des Schreibens ihr noch nie in den Kopf gekommen war«. Weena hatte einen »Meerkobold« das schräge Glas eines Kastens hinuntergerollt."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Entscheide wie der Zeitreisende.",
+   "frage": "Konnte Weena ihm die Inschrift an der Fassade vorlesen?",
+   "optionen": [
+    {
+     "text": "Nein, der bloße Gedanke an Schrift war ihr noch nie in den Kopf gekommen",
+     "richtig": true
+    },
+    {
+     "text": "Ja, aber nur die Hälfte"
+    },
+    {
+     "text": "Ja, sie las sie laut vor"
+    }
+   ],
+   "tipps": [
+    "† Die Eloi hatten keine Bücher und keine Schrift mehr."
+   ]
+  }
+ ],
+ "aufloesung": "Es war ein Museum, wie das in South Kensington, nur viele Jahrhunderttausende später. Hier hatte einst eine prächtige Sammlung von Versteinerungen gestanden. Langsam, ganz langsam zerfiel alles. Hier und da hatten die kleinen Leute seltene Fossilien zerbrochen oder auf Fäden gezogen. Es war sehr still. Weena hatte eine Versteinerung die schräge Glasplatte hinunterrollen lassen. Nun kam sie und nahm ruhig seine Hand.",
+ "belohnung": {
+  "ep": 160,
+  "perlen": 16,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Megatherium",
+  "text": "Ein Riesenfaultier, das bis vor etwa 10 000 Jahren in Südamerika lebte. Es war so groß wie ein Elefant. Skelette davon stehen heute in großen Naturkundemuseen. Sachinfo†."
+ },
+ "bildLoesung": "buecher/zeitmaschine/bilder/zm06_01b_die-inschrift.webp"
+}
