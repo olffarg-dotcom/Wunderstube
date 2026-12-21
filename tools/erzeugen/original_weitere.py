@@ -106,6 +106,8 @@ def schreiben(buch_id, kapitel, anker, quelle_hinweis):
         an = {a: b for (kk, a), b in anker.items() if kk == ki}
         if 0 in an: bild = an[0]
         teile, puffer, start_bild = [], [k['kopf']], bild
+        if k.get('vorab'):  # eigener erster Teil (z. B. Hinweis vorab), damit er getrennt vertont/geändert werden kann
+            tid = f'{k["id"]}_01'; teile.append({'id': tid, 'bild': bild, 'text': k['vorab']}); texte[tid] = k['vorab']
 
         def abschliessen():
             if puffer:
@@ -210,6 +212,52 @@ def aenderungen_schreiben(pfad, kapitel):
     print('Änderungsliste:', len(zeilen), 'Stellen →', ziel)
 
 
+LOVECRAFT = [('cthulhu', 'Der Ruf des Cthulhu'), ('farbe', 'Die Farbe aus dem All'),
+             ('dunwich', 'Das Grauen von Dunwich'), ('innsmouth', 'Schatten über Innsmouth')]
+
+
+def lovecraft_lesen(pfad):
+    """Eigene Übersetzung (Markdown): „# Titel“ und Kopfzeile bis „---“ entfallen; „## …“ = Abschnittsüberschrift
+    (Innsmouth römisch, Dunwich nur Zahl → „Kapitel N.“), „> “-Zitate und *Hervorhebungen* als schlichter Text."""
+    text = open(pfad, encoding='utf-8').read()
+    text = text[text.index('\n---\n') + 5:]
+    roem = {'I': 1, 'II': 2, 'III': 3, 'IV': 4, 'V': 5}
+    aus = []
+    for z in text.split('\n'):
+        z = z.strip()
+        if z.startswith('## '):
+            k = z[3:].strip().rstrip('.')
+            if k in roem: k = f'Kapitel {roem[k]}'
+            elif k.isdigit(): k = f'Kapitel {k}'
+            aus.append(k + '.'); continue
+        if z.startswith('>'): z = z[1:].strip()
+        z = z.replace('\\*', '*')
+        if not z or z.replace('*', '').replace(' ', '') == '': continue
+        z = re.sub(r'\*\*(.+?)\*\*', r'\1', z); z = re.sub(r'\*(.+?)\*', r'\1', z)
+        aus.append(re.sub(r'\s+', ' ', z))
+    return aus
+
+
+def lovecraft():
+    """Lovecraft-Band, eigene Übersetzung (Claude, geprüft mit Gemini). Vorne ein Hinweis zu den zeitbedingten Stellen."""
+    ordner = os.path.join(QUELLE, 'lovecraft', 'texte', 'entwurf')
+    kapitel = []
+    for nr, (datei, titel) in enumerate(LOVECRAFT, 1):
+        pfad = os.path.join(ordner, f'{datei}-uebersetzung-v0.1.md')
+        if not os.path.exists(pfad): return
+        kapitel.append({'nr': nr, 'titel': titel, 'kopf': titel + '.', 'absaetze': lovecraft_lesen(pfad)})
+    hinweis = open(os.path.join(ordner, 'hinweis-hoerbuch-v0.1.md'), encoding='utf-8').read()
+    hinweis = hinweis.split('## Text')[1].split('\n', 1)[1].split('\n## ')[0].strip()
+    kapitel[0]['vorab'] = hinweis
+    lv = levels('lovecraft') if os.path.isdir(os.path.join(APP, 'buecher', 'lovecraft', 'levels')) else []
+    anker = {}
+    for ki in range(len(kapitel)):
+        praefix = ['ct_', 'fa_', 'du_', 'in_'][ki]  # ein Werk hat mehrere Spielkapitel → Level nach ID-Präfix
+        reihe = sorted([l for l in lv if l['id'].startswith(praefix)], key=lambda l: l['id'])
+        anker.update(anker_setzen([(ki, a, t) for a, t in enumerate(kapitel[ki]['absaetze'])], reihe))
+    schreiben('lovecraft', kapitel, anker, 'eigene Übersetzung (Lovecraft-Band)')
+
+
 def silbersee():
     pfad = os.path.join(QUELLE, 'silbersee', 'quelle', 'dr-karl-may-der-schatz-im-silbersee.md')
     if not os.path.exists(pfad): return
@@ -253,4 +301,5 @@ ziel = sys.argv[2:] or ['poe', 'schatzinsel', 'silbersee', 'zeitmaschine']
 if 'poe' in ziel: poe()
 if 'schatzinsel' in ziel: schatzinsel()
 if 'silbersee' in ziel: silbersee()
+if 'lovecraft' in ziel: lovecraft()
 if 'zeitmaschine' in ziel: zeitmaschine()
