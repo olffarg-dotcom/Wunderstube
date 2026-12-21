@@ -46,12 +46,19 @@ button.haupt { background: var(--haupt-bg); color: var(--haupt-fg); font-weight:
 .hinweis-klein { font-size: .85rem; color: var(--schrift-hell); }
 
 /* Szene / Auflösung */
-.textfeld { position: absolute; left: 0; right: 0; bottom: 0; max-height: 62%; display: flex; flex-direction: column; background: var(--glas); border-top: 3px double var(--rand); }
-.textfeld .text { overflow-y: auto; padding: 14px 16px 6px; line-height: 1.45; font-size: 1.02rem; }
+/* Halbtransparent wie im Hörbuch: helle Schrift auf dunklem Schleier, in jedem Farbmodus gleich */
+.textfeld, .vl-leiste { --schrift: #f4ead2; --schrift-hell: #ddd0b4; --rand: rgba(244,234,210,.5); --rand-hell: rgba(244,234,210,.4);
+  --flaeche: rgba(0,0,0,.35); --flaeche2: rgba(0,0,0,.3); --haupt-bg: #efe4cc; --haupt-fg: #2a2118;
+  color: var(--schrift); background: rgba(10,14,18,.72); text-shadow: 0 1px 2px rgba(0,0,0,.8); }
+.textfeld { position: absolute; left: 0; right: 0; bottom: 0; display: flex; flex-direction: column; }
+.textfeld .text { overflow-y: auto; height: 0; padding: 0 16px; line-height: 1.45; font-size: 1.02rem; transition: height .2s; } /* Höhe setzt lesefeld() in kern.js */
+.textfeld .text.zieht { transition: none; }
+.textfeld .haupt { text-shadow: none; }
 .textfeld h2 { margin: 0 0 6px; font-size: 1.15rem; }
 .textfeld .quelle { font-size: .8rem; color: var(--schrift-hell); margin-bottom: 8px; }
-.knopfreihe { display: flex; gap: 8px; padding: 10px 16px 14px; justify-content: space-between; }
-.knopfreihe .haupt { flex: 1; }
+.knopfreihe { display: flex; gap: 8px; padding: 10px 16px calc(14px + env(safe-area-inset-bottom)); justify-content: space-between; }
+.knopfreihe button { min-width: 64px; }
+.symbol { display: block; width: 26px; height: 26px; margin: 0 auto; }
 .logbuch { margin-top: 12px; padding: 10px; border: 1px solid var(--rand-hell); background: var(--flaeche2); font-size: .95rem; }
 .logbuch b { display: block; margin-bottom: 4px; }
 
@@ -173,37 +180,31 @@ button.haupt { background: var(--haupt-bg); color: var(--haupt-fg); font-weight:
 .ausgaenge { display: flex; flex-wrap: wrap; gap: 6px; }
 .ausgaenge button { flex: 1 1 40%; }
 
-/* Text einklappbar (Szene/Auflösung) */
-.textfeld { max-height: 46%; transition: max-height .25s; }
-.textfeld.zu { max-height: none; }
-.textfeld.zu .text { display: none; }
-.griff { min-height: 36px; border: none; border-bottom: 1px solid var(--rand-hell); border-radius: 0; background: transparent; font-size: .85rem; color: var(--schrift-hell); padding: 4px; }
+/* Griff des Lesefelds: ziehen = Höhe, antippen = Text weg/da */
+.griff { flex: none; display: flex; align-items: center; justify-content: center; min-height: 44px; border: none; border-radius: 0; background: transparent; padding: 0; cursor: grab; touch-action: none; }
+.griff:active { transform: none; cursor: grabbing; }
+.griff .symbol { width: 34px; transition: transform .2s; }
+.griff.zu .symbol { transform: rotate(180deg); }
 .bild { cursor: pointer; }
 /* Nachlesen im Rätsel */
 .overlay.lesen .karton { max-height: 88%; }
 .nachlesen { overflow-y: auto; line-height: 1.45; max-height: 55vh; padding-right: 4px; }
 .nachlesen p { margin: 0 0 8px; }
 
-/* Vorlesen im Level mit Satzmarkierung (wie im Hörbuch): ganzer Text mit hervorgehobenem Satz oder nur der Satz */
+/* Vorlesen im Level mit Satzmarkierung (wie im Hörbuch) */
 [data-vl].vl-an .vl-satz { opacity: .5; transition: opacity .3s, background-color .3s; }
 [data-vl].vl-an .vl-satz.jetzt { opacity: 1; background: var(--gold-flaeche); border-radius: 3px; box-shadow: 0 0 0 2px var(--gold-flaeche); }
-[data-vl].vl-an[data-ansicht="satz"] .vl-satz:not(.jetzt),
-[data-vl].vl-an[data-ansicht="satz"] p:not(.vl-hat) { display: none; }
-[data-vl].vl-an[data-ansicht="satz"] .vl-satz.jetzt { background: none; box-shadow: none; color: inherit; }
-.textfeld .vl-text.vl-an[data-ansicht="satz"] { font-size: 1.15rem; min-height: 4.5em; }
-.textfeld:has(.vl-text.vl-an[data-ansicht="satz"]) .vl-extra { display: none; }
-.vl-ansicht { min-width: 44px; padding: 6px 8px; }
-.vl-ansicht[hidden] { display: none; }
+.textfeld .vl-an .vl-satz, .vl-leiste.vl-an .vl-satz { opacity: .65; }
+.textfeld .vl-an .vl-satz.jetzt, .vl-leiste.vl-an .vl-satz.jetzt { opacity: 1; background: none; box-shadow: none; }
 /* Leiste über der Aufgabe: Szene liest weiter, während man die Aufgabe ansieht */
-.vl-leiste { position: relative; z-index: 2; display: flex; align-items: flex-start; gap: 8px; padding: 6px 10px; background: var(--glas); border-bottom: 2px solid var(--rand); }
+.vl-leiste { position: relative; z-index: 2; display: flex; align-items: flex-start; gap: 8px; padding: 6px 10px; border-bottom: 1px solid var(--rand); }
 .vl-leiste:not(.vl-an) { display: none; }
-.vl-leiste .vl-text { flex: 1; min-width: 0; overflow-y: auto; max-height: 22vh; line-height: 1.4; font-size: .95rem; }
-.vl-leiste[data-ansicht="satz"] .vl-text { max-height: 6.5em; }
+.vl-leiste .vl-text { flex: 1; min-width: 0; overflow-y: auto; height: 4.2em; line-height: 1.4; font-size: .95rem; } /* feste drei Zeilen, damit nichts springt */
 .vl-leiste .vl-text p { margin: 0 0 6px; }
 .vl-leiste .vl-text p:last-child { margin-bottom: 0; }
 .vl-steuer { display: flex; gap: 4px; }
 .vl-steuer button { min-height: 40px; min-width: 40px; padding: 2px 6px; font-size: .9rem; }
-@media (prefers-reduced-motion: reduce) { [data-vl].vl-an .vl-satz { transition: none; } }
+@media (prefers-reduced-motion: reduce) { [data-vl].vl-an .vl-satz, .textfeld .text, .griff .symbol { transition: none; } }
 
 /* Beobachten B – Blitzbild */
 .blitzbild { flex: 1; min-height: 0; display: flex; flex-direction: column; gap: 6px; }
