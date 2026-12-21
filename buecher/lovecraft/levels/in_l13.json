@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Der schlurfende Gang",
  "buch": "Schatten über Innsmouth (H. P. Lovecraft)",
- "bild": "buecher/lovecraft/bilder/in_13_der-schlurfende-gang.svg",
+ "bild": "buecher/lovecraft/bilder/in_13_der-schlurfende-gang.webp",
  "szene": "Der Reisende lief dicht an den Häusern entlang. Überall hörte er heisere Stimmen. Dann musste er über einen offenen Platz, und der Mond schien taghell. Verstecken konnte er sich dort nicht. Noch war niemand zu sehen. Aber was, wenn jemand aus der Ferne herschaute? Wer hier rannte, der verriet sich sofort.",
  "sternzeit": null,
  "schritte": [
@@ -41,5 +41,5 @@
   "titel": "Blinkzeichen",
   "text": "Mit Lampen kann man sich nachts über weite Strecken verständigen. Schiffe benutzen dafür oft das Morsealphabet aus kurzen und langen Zeichen."
  },
- "bildLoesung": "buecher/lovecraft/bilder/in_13b_koepfe-im-wasser.svg"
+ "bildLoesung": "buecher/lovecraft/bilder/in_13b_koepfe-im-wasser.webp"
 }

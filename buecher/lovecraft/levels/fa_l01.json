@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Die versengte Heide",
  "buch": "Die Farbe aus dem All (H. P. Lovecraft)",
- "bild": "buecher/lovecraft/bilder/fa_01_die-versengte-heide.svg",
+ "bild": "buecher/lovecraft/bilder/fa_01_die-versengte-heide.webp",
  "szene": "Westlich von Arkham sollte ein Stausee entstehen. Ein Landvermesser aus Boston ging in das Tal, das bald unter Wasser liegen würde. Die Leute hatten ihn gewarnt: Der Ort sei böse. Mitten im alten Wald stand er plötzlich vor einer grauen Fläche. Nichts wuchs dort, kein Halm. Nur feiner grauer Staub lag da, den kein Wind bewegte. »Die versengte Heide« nannten sie die Leute. Was war hier geschehen?",
  "sternzeit": null,
  "schritte": [
@@ -16,40 +16,101 @@
     {
      "id": "z1",
      "name": "Eingestürzter Schornstein",
-     "x": 40,
-     "y": 46,
-     "r": 10
+     "x": 46.0,
+     "y": 36.0,
+     "r": 12.0,
+     "flaechen": [
+      {
+       "x": 34,
+       "y": 24,
+       "w": 24,
+       "h": 24
+      }
+     ]
     },
     {
      "id": "z2",
      "name": "Verlassener Brunnen",
-     "x": 66,
-     "y": 52,
-     "r": 9
+     "x": 76.5,
+     "y": 45.5,
+     "r": 13.5,
+     "flaechen": [
+      {
+       "x": 63,
+       "y": 37,
+       "w": 27,
+       "h": 17
+      }
+     ]
     },
     {
      "id": "z3",
      "name": "Umgestürzter toter Baum",
-     "x": 20,
-     "y": 64,
-     "r": 11
+     "x": 76.0,
+     "y": 62.5,
+     "r": 15.1,
+     "flaechen": [
+      {
+       "x": 52,
+       "y": 54,
+       "w": 48,
+       "h": 17
+      }
+     ]
     },
     {
      "id": "z4",
      "name": "Reste der alten Straße",
-     "x": 78,
-     "y": 72,
-     "r": 9
+     "x": 80.0,
+     "y": 81.5,
+     "r": 16.9,
+     "flaechen": [
+      {
+       "x": 60,
+       "y": 72,
+       "w": 40,
+       "h": 19
+      }
+     ]
     },
     {
      "id": "z5",
      "name": "Messgerät des Landvermessers†",
-     "x": 30,
-     "y": 86,
-     "r": 8
+     "x": 43.5,
+     "y": 58.5,
+     "r": 7.5,
+     "flaechen": [
+      {
+       "x": 36,
+       "y": 53,
+       "w": 15,
+       "h": 11
+      },
+      {
+       "x": 36,
+       "y": 64,
+       "w": 22,
+       "h": 30
+      }
+     ]
     }
    ],
-   "stoerer": [],
+   "stoerer": [
+    {
+     "name": "Der Landvermesser",
+     "x": 22.0,
+     "y": 69.5,
+     "r": 12.0,
+     "flaechen": [
+      {
+       "x": 10,
+       "y": 46,
+       "w": 24,
+       "h": 47
+      }
+     ]
+    }
+   ],
    "freiflaechen": [],
    "freiText": "Hier ist nichts Besonderes.",
    "fehlText": "Hier ist nichts Gesuchtes.",
@@ -69,5 +130,5 @@
   "titel": "Arkham",
   "text": "Diese Stadt gibt es nicht. Lovecraft hat sie erfunden und in viele Geschichten eingebaut, dazu den Fluss Miskatonic und seine Universität."
  },
- "bildLoesung": "buecher/lovecraft/bilder/fa_01b_der-alte-ammi.svg"
+ "bildLoesung": "buecher/lovecraft/bilder/fa_01b_der-alte-ammi.webp"
 }

@@ -219,3 +219,21 @@ IN[15] = dict(schritte=[reihe('Bringe die Familie in die richtige Reihenfolge, d
   'Kapitän Obed Marsh', 'Seine Tochter, in Frankreich erzogen', 'Großmutter Eliza', 'Die Mutter', 'Der Reisende'], '† Fang beim Kapitän an und geh eine Generation nach der anderen weiter.')])
 IN[16] = dict(schritte=[wahl('Was sieht der Reisende im Spiegel?', 'Er bekommt selbst das Innsmouth-Aussehen.', ['Hinter ihm steht der alte Zadok.', 'Er sieht wieder ganz gesund aus.'],
   '† Denk an seinen Stammbaum.', aufgabe='Eines Morgens blickt er in den Spiegel.')])
+
+# ---------------------------------------------------------------- Tippflächen nach den echten Bildern (Prozent: x0, y0, x1, y1)
+tippflaechen(CT[1], [('Flachrelief aus Ton', (9, 70, 45, 82)), ('Schlüsselring', (30, 82, 49, 91)), ('Dickes Manuskript', (53, 61, 98, 77)),
+  ('Stapel Zeitungsausschnitte', (41, 77, 92, 87), (41, 74, 55, 77)), ('Lose Notizzettel', (0, 65, 29, 70), (0, 70, 9, 74))], [('Die Schreibtischlampe', (0, 34, 38, 44)), ('Das Bücherregal', (0, 4, 30, 32))])
+tippflaechen(CT[10], [('Hoher Monolith', (38, 6, 66, 42)), ('Geschnitzte Tür', (18, 39, 37, 68)), ('Kleines Boot am Ufer', (8, 80, 44, 93)), ('Seemann, der ruft', (37, 58, 48, 72)),
+  ('Die Alert draußen auf dem Meer', (79, 52, 98, 61))], [('Eine Laterne', (29.5, 66.5, 35, 71)), ('Andere Seeleute', (57, 58, 74, 70))])
+tippflaechen(FA[1], [('Eingestürzter Schornstein', (34, 24, 58, 48)), ('Verlassener Brunnen', (63, 37, 90, 54)), ('Umgestürzter toter Baum', (52, 54, 100, 71)),
+  ('Reste der alten Straße', (60, 72, 100, 91)), ('Messgerät des Landvermessers†', (36, 53, 51, 64), (36, 64, 58, 94))], [('Der Landvermesser', (10, 46, 34, 93))])
+tippflaechen(FA[5], [('Gras, das leuchtet', (48, 60, 92, 69)), ('Baum mit Blüten in der fremden Farbe', (0, 11, 60, 44), (8, 44, 22, 62)), ('Äste, die sich ohne Wind bewegen', (62, 10, 100, 42), (89, 42, 100, 60)),
+  ('Riesige Pflanze im Schlamm', (6, 69.5, 60, 91), (20, 60, 45, 69.5)), ('Lichtfleck bei der Scheune', (67, 48, 78, 55))], [('Das Wohnhaus', (18, 42, 45, 55))])
+tippflaechen(DU[6], [('Offenes Fenster', (4, 9, 41, 47)), ('Leerer Segeltuchsack', (8, 49, 24, 59)), ('Umgestürzter Stuhl', (9, 59, 37, 71)), ('Revolver, der nicht losging', (42, 76, 56, 83)),
+  ('Wachhund', (54, 64, 96, 84))], [('Die drei Gelehrten', (70, 29, 97, 46)), ('Ein Lesepult', (38, 55, 53, 75))])
+tippflaechen(DU[12], [('Taschenfernrohr', (60, 36, 78, 42)), ('Altarstein auf dem Gipfel', (41, 9, 63, 17)), ('Metallener Zerstäuber', (39, 48, 52, 60)), ('Großer runder Abdruck', (25, 84, 76, 96)),
+  ('Büsche, die sich gerade biegen', (43, 20, 83, 32))], [('Professor Rice', (10, 36, 37, 47)), ('Dr. Morgan', (70, 46, 90, 86))])
+tippflaechen(IN[3], [('Diadem auf seinem Kissen', (4, 35, 27, 59)), ('Elektrische Lampe', (11, 19, 29, 31)), ('Schild mit der Beschriftung', (27.5, 52.5, 37, 58)), ('Miss Tiltons Schlüsselbund†', (71, 58, 83, 70)),
+  ('Altes Schiffsmodell†', (63, 15, 100, 36))], [('Der Handkoffer', (59, 65, 69, 77)), ('Miss Tilton', (71, 37, 95, 57))])
+tippflaechen(IN[9], [('Schiffsfernrohr', (43, 48, 89, 63), (50, 63, 88, 90)), ('Teufelsriff', (33, 29, 62, 44)), ('Obeds Ruderboot', (37, 45, 68, 48), (37, 45, 63, 52)), ('Aufgehender Mond', (73, 28, 87, 37)),
+  ('Gestalt, die ins Wasser taucht', (64, 37.2, 82, 45))], [('Der kleine Zadok', (18, 55, 48, 92)), ('Eine Laterne', (36, 79, 47, 93))])

@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Wilburs Tagebuch",
  "buch": "Das Grauen von Dunwich (H. P. Lovecraft)",
- "bild": "buecher/lovecraft/bilder/du_09_wilburs-tagebuch.svg",
+ "bild": "buecher/lovecraft/bilder/du_09_wilburs-tagebuch.webp",
  "szene": "Ein paar Tage vor dem Ausbruch, in Arkham: Dr. Armitage saß seit Wochen über Wilburs Tagebuch. Es war in lauter fremden Zeichen geschrieben, und kein Gelehrter konnte es lesen. Armitage dachte nach. Wer so viel schreibt, tut das in seiner eigenen Sprache! Es war also eine Geheimschrift. Am Abend des 2. September las er zum ersten Mal einen ganzen Abschnitt. Was da stand, ließ ihm die Hände zittern.",
  "sternzeit": null,
  "schritte": [
@@ -129,5 +129,5 @@
   "titel": "Vigenère",
   "text": "Blaise de Vigenère beschrieb im 16. Jahrhundert eine Geheimschrift mit einem Schlüsselwort. Fast dreihundert Jahre galt sie als unlösbar. Armitage liest im Buch auch bei ihm nach."
  },
- "bildLoesung": "buecher/lovecraft/bilder/du_09b_der-umschlag.svg"
+ "bildLoesung": "buecher/lovecraft/bilder/du_09b_der-umschlag.webp"
 }

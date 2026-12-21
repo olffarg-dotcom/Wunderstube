@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Der billige Bus",
  "buch": "Schatten über Innsmouth (H. P. Lovecraft)",
- "bild": "buecher/lovecraft/bilder/in_01_der-billige-bus.svg",
+ "bild": "buecher/lovecraft/bilder/in_01_der-billige-bus.webp",
  "szene": "Im Winter 1927 auf 1928 geschah etwas Seltsames. Die Regierung schickte viele Männer in die kleine Hafenstadt Innsmouth. Sie verhafteten Leute und sprengten Häuser. Warum, das sagte niemand. Einer aber wusste es. Im Sommer davor stand er, ein junger Reisender, am Bahnhof von Newburyport. Er wollte nach Arkham, doch die Fahrkarte war ihm zu teuer. »Sie könnten wohl den alten Bus nehmen«, sagte der Mann am Schalter zögernd.",
  "sternzeit": null,
  "schritte": [
@@ -41,5 +41,5 @@
   "titel": "Innsmouth",
   "text": "Diese Stadt ist erfunden. Lovecraft dachte dabei an das alte Newburyport, und das gibt es wirklich. Es liegt an der Küste nördlich von Boston."
  },
- "bildLoesung": "buecher/lovecraft/bilder/in_01b_keine-stadt-auf-der-karte.svg"
+ "bildLoesung": "buecher/lovecraft/bilder/in_01b_keine-stadt-auf-der-karte.webp"
 }

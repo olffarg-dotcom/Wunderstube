@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Der Stein vom Himmel",
  "buch": "Die Farbe aus dem All (H. P. Lovecraft)",
- "bild": "buecher/lovecraft/bilder/fa_02_der-stein-vom-himmel.svg",
+ "bild": "buecher/lovecraft/bilder/fa_02_der-stein-vom-himmel.webp",
  "szene": "Es war im Juni 1882, erzählte Ammi. Am Mittag stand eine weiße Wolke am Himmel. Dann krachte es mehrmals, und aus dem Tal stieg eine Rauchsäule auf. Ein großer Stein war vom Himmel gefallen! Er steckte neben dem Brunnen von Ammis Freund Nahum Gardner in der Erde. Am nächsten Morgen kamen drei Professoren. »Er sei geschrumpft«, sagte Nahum. Die Professoren antworteten, Steine schrumpften nicht. Sie nahmen ein Stück in einem Eimer mit.",
  "sternzeit": null,
  "schritte": [
@@ -88,5 +88,5 @@
   "titel": "Meteorit",
   "text": "Ein Stein aus dem Weltraum, der bis zur Erde durchkommt. Echte Meteoriten kühlen nach dem Einschlag bald ab und schrumpfen nicht."
  },
- "bildLoesung": "buecher/lovecraft/bilder/fa_02b_sechs-blitze.svg"
+ "bildLoesung": "buecher/lovecraft/bilder/fa_02b_sechs-blitze.webp"
 }

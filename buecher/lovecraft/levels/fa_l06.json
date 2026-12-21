@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Grau und spröde",
  "buch": "Die Farbe aus dem All (H. P. Lovecraft)",
- "bild": "buecher/lovecraft/bilder/fa_06_grau-und-sproede.svg",
+ "bild": "buecher/lovecraft/bilder/fa_06_grau-und-sproede.webp",
  "szene": "Dann kippte alles um. Erst war die Milch schlecht. Dann wurde das Gras grau und zerbrach wie dünnes Glas. Im Juni, ein Jahr nach dem Stein, verlor Nahums Frau Nabby den Verstand. Sie schrie von Dingen in der Luft, für die sie keinen Namen fand. Im September zerfielen alle Pflanzen zu Staub. Das Brunnenwasser schmeckte übel. Ammi riet, einen neuen Brunnen zu graben. Aber Nahum war müde und stumpf geworden. Die Familie trank das Wasser weiter.",
  "sternzeit": null,
  "schritte": [
@@ -79,5 +79,5 @@
   "titel": "Spröde",
   "text": "Spröde Dinge brechen, ohne sich vorher zu biegen, so wie Glas oder trockenes Laub. Lovecraft benutzt das Wort in dieser Geschichte immer wieder."
  },
- "bildLoesung": "buecher/lovecraft/bilder/fa_06b_die-laterne-am-brunnen.svg"
+ "bildLoesung": "buecher/lovecraft/bilder/fa_06b_die-laterne-am-brunnen.webp"
 }

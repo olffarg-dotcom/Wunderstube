@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Auf Johansens Spur",
  "buch": "Der Ruf des Cthulhu (H. P. Lovecraft)",
- "bild": "buecher/lovecraft/bilder/ct_09_auf-johansens-spur.svg",
+ "bild": "buecher/lovecraft/bilder/ct_09_auf-johansens-spur.webp",
  "szene": "Thurston fuhr um die halbe Welt. Erst suchte er in Dunedin in Neuseeland, dem Heimathafen der Alert. Dort erzählte man von Trommeln und roten Flammen auf den Hügeln. Dann fuhr er nach Auckland, wo Johansen gewohnt hatte. Er war fortgezogen, zurück in seine alte Heimat, aber Freunde kannten die neue Adresse. In Sydney sah Thurston die Figur vom Schiff im Museum. Johansens Haar, hatte man ihm gesagt, war auf jener Reise weiß geworden.",
  "sternzeit": null,
  "schritte": [
@@ -88,5 +88,5 @@
   "titel": "Christiania",
   "text": "So hieß die norwegische Hauptstadt fast dreihundert Jahre lang. Seit 1925 heißt sie wieder Oslo, genau in dem Jahr, in dem die Geschichte spielt."
  },
- "bildLoesung": "buecher/lovecraft/bilder/ct_09b_die-witwe.svg"
+ "bildLoesung": "buecher/lovecraft/bilder/ct_09b_die-witwe.webp"
 }

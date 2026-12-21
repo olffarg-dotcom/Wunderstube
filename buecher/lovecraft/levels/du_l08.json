@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Die Gemeinschaftsleitung",
  "buch": "Das Grauen von Dunwich (H. P. Lovecraft)",
- "bild": "buecher/lovecraft/bilder/du_08_die-gemeinschaftsleitung.svg",
+ "bild": "buecher/lovecraft/bilder/du_08_die-gemeinschaftsleitung.webp",
  "szene": "Von nun an schlief in Dunwich keiner mehr ruhig. Die Leute nagelten ihre Türen zu und trieben das Vieh in die Ställe. Das half nichts. In der ersten Nacht krachte es am Hof der Familie Frye, und die Scheune stürzte ein. Selina Frye wankte zum Telefon und erzählte es allen. Dann blieb es zwei Nächte fast still. War das Ding fort? Aber morgens lagen neue Spuren auf der Straße zum Sentinel Hill.",
  "sternzeit": null,
  "schritte": [
@@ -88,5 +88,5 @@
   "titel": "Gemeinschaftsleitung",
   "text": "Früher teilten sich auf dem Land viele Häuser eine einzige Telefonleitung. Es klingelte bei allen, und jeder konnte mithören."
  },
- "bildLoesung": "buecher/lovecraft/bilder/du_08b_der-leere-hof.svg"
+ "bildLoesung": "buecher/lovecraft/bilder/du_08b_der-leere-hof.webp"
 }

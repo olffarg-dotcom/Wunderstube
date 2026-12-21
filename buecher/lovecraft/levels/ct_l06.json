@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Was der alte Castro erzählte",
  "buch": "Der Ruf des Cthulhu (H. P. Lovecraft)",
- "bild": "buecher/lovecraft/bilder/ct_06_was-der-alte-castro-erzaehlte.svg",
+ "bild": "buecher/lovecraft/bilder/ct_06_was-der-alte-castro-erzaehlte.webp",
  "szene": "Die Gefangenen sagten alle dasselbe: Sie beteten die Großen Alten an. Am meisten wusste Castro, ein sehr alter Mann, der weit gereist sein wollte. Die Großen Alten, erzählte er, kamen von den Sternen, lange vor den ersten Menschen. Alles hing am Stand der Sterne. Standen sie richtig, konnten die Großen Alten von Welt zu Welt fliegen. Standen sie falsch, konnten sie nicht leben. Aber ganz tot waren sie nie. Sie lagen in ihrer steinernen Stadt R'lyeh, tief im Meer, und warteten.",
  "sternzeit": null,
  "schritte": [
@@ -96,5 +96,5 @@
   "titel": "Necronomicon",
   "text": "Dieses Zauberbuch gibt es nicht. Lovecraft hat es erfunden und in vielen Geschichten erwähnt. Viele Leser hielten es trotzdem für echt."
  },
- "bildLoesung": "buecher/lovecraft/bilder/ct_06b_wenn-die-sterne-richtig-stehen.svg"
+ "bildLoesung": "buecher/lovecraft/bilder/ct_06b_wenn-die-sterne-richtig-stehen.webp"
 }

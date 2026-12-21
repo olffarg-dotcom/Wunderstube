@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Die Bäume greifen nach dem Himmel",
  "buch": "Die Farbe aus dem All (H. P. Lovecraft)",
- "bild": "buecher/lovecraft/bilder/fa_09_die-baeume-greifen.svg",
+ "bild": "buecher/lovecraft/bilder/fa_09_die-baeume-greifen.webp",
  "szene": "»Plötzlich schnappte einer der Kriminalbeamten am Fenster kurz und scharf nach Luft.« Er starrte nach oben. Es ging kein Wind, nicht einmal ein Grashalm bewegte sich. Und doch zuckten die kahlen Äste aller Bäume! Sie krallten nach den Wolken. Dann schob sich eine dunkle Wolke vor den Mond. Da sahen es alle: An jeder Zweigspitze glühte ein kleiner Punkt. Tausend Punkte, alle in der Farbe aus dem Brunnen.",
  "sternzeit": null,
  "schritte": [
@@ -41,5 +41,5 @@
   "titel": "Elmsfeuer",
   "text": "Bei Gewitter kann an Schiffsmasten und anderen Spitzen ein bläuliches Licht glimmen. Es entsteht durch elektrische Spannung in der Luft. Die Seeleute nannten es nach dem heiligen Elmo."
  },
- "bildLoesung": "buecher/lovecraft/bilder/fa_09b_es-ist-im-haus.svg"
+ "bildLoesung": "buecher/lovecraft/bilder/fa_09b_es-ist-im-haus.webp"
 }

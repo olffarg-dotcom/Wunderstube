@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Die Ziegenmelker",
  "buch": "Das Grauen von Dunwich (H. P. Lovecraft)",
- "bild": "buecher/lovecraft/bilder/du_04_die-ziegenmelker.svg",
+ "bild": "buecher/lovecraft/bilder/du_04_die-ziegenmelker.webp",
  "szene": "Im August 1924 rief Wilbur eilig den Arzt. Der alte Whateley lag im Sterben. Draußen im Dunkeln saßen unzählige Ziegenmelker, und sie pfiffen genau im Takt seines Atems. Aus dem leeren Raum über dem Bett kam ein Plätschern, wie Wellen am Strand. Da wachte der Alte noch einmal auf. »Mehr Platz, Willy, bald mehr Platz«, keuchte er. »Du wächst – un' das wächst schneller.«",
  "sternzeit": null,
  "schritte": [
@@ -40,5 +40,5 @@
   "titel": "Yog-Sothoth",
   "text": "Ein Wesen, das Lovecraft erfunden hat. In dieser Geschichte ist es das Tor zu den „Alten“, die früher über die Erde herrschten."
  },
- "bildLoesung": "buecher/lovecraft/bilder/du_04b_wilbur-allein.svg"
+ "bildLoesung": "buecher/lovecraft/bilder/du_04b_wilbur-allein.webp"
 }

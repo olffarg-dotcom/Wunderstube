@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Die alte Bahnstrecke",
  "buch": "Schatten über Innsmouth (H. P. Lovecraft)",
- "bild": "buecher/lovecraft/bilder/in_14_die-alte-bahnstrecke.svg",
+ "bild": "buecher/lovecraft/bilder/in_14_die-alte-bahnstrecke.webp",
  "szene": "Der alte Bahnhof war eine Ruine, aber die Schienen lagen noch da. Der Reisende lief von Schwelle zu Schwelle. Vor ihm führte eine überdachte Brücke hoch über die Schlucht. Drinnen war es stockfinster. Eine Wolke Fledermäuse flatterte ihm entgegen. Und mitten auf der Brücke fehlten die Schwellen, unter ihm war nur Luft. Er holte tief Atem und sprang.",
  "sternzeit": null,
  "schritte": [
@@ -156,5 +156,5 @@
   "titel": "Überdachte Brücke",
   "text": "Früher baute man in Neuengland Dächer über Holzbrücken. So blieb das Holz trocken und hielt viel länger. Einige davon stehen heute noch."
  },
- "bildLoesung": "buecher/lovecraft/bilder/in_14b_der-zug-im-mondlicht.svg"
+ "bildLoesung": "buecher/lovecraft/bilder/in_14b_der-zug-im-mondlicht.webp"
 }

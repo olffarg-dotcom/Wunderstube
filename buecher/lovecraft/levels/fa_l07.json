@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Ammis letzter Besuch",
  "buch": "Die Farbe aus dem All (H. P. Lovecraft)",
- "bild": "buecher/lovecraft/bilder/fa_07_ammis-letzter-besuch.svg",
+ "bild": "buecher/lovecraft/bilder/fa_07_ammis-letzter-besuch.webp",
  "szene": "Zwei Wochen hörte Ammi nichts. Im November fasste er sich ein Herz und fuhr zum Hof. Kein Rauch stieg aus dem Schornstein. Nahum lag in der eiskalten Küche und lebte noch. Er redete wirr und glaubte, sein Sohn Zenas bringe Holz. Aber Zenas war nicht da. »Im Brunnen – er wohnt im Brunnen –«, sagte Nahum nur. Ammi nahm die Schlüssel und stieg zum Dachboden hinauf, um Nabby zu suchen. Doch Nabby war nicht mehr zu helfen.",
  "sternzeit": null,
  "schritte": [
@@ -40,5 +40,5 @@
   "titel": "Phosphoreszenz",
   "text": "So nennt man ein Nachleuchten ohne Wärme, wie bei Leuchtsternen an der Zimmerdecke. Im Buch steht das Wort für jedes geheimnisvolle Schimmern."
  },
- "bildLoesung": "buecher/lovecraft/bilder/fa_07b_flucht-ueber-die-felder.svg"
+ "bildLoesung": "buecher/lovecraft/bilder/fa_07b_flucht-ueber-die-felder.webp"
 }

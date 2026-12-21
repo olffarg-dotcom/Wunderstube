@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Zwei gleiche Lieder",
  "buch": "Der Ruf des Cthulhu (H. P. Lovecraft)",
- "bild": "buecher/lovecraft/bilder/ct_04_zwei-gleiche-lieder.svg",
+ "bild": "buecher/lovecraft/bilder/ct_04_zwei-gleiche-lieder.webp",
  "szene": "Im Jahr 1908 trafen sich in St. Louis die Altertumsforscher. Da kam ein Mann herein, der kein Forscher war: Inspektor Legrasse von der Polizei in New Orleans. Er stellte eine kleine Figur aus grünlich schwarzem Stein auf den Tisch. Kein Gelehrter wusste, woher sie stammte. Nur Professor Webb erinnerte sich: In Westgrönland hatte er vor achtundvierzig Jahren ein ähnliches Bild gesehen und ein Lied dazu gehört. Legrasse hatte im Sumpf auch ein Lied aufgeschrieben. Die beiden verglichen Silbe für Silbe.",
  "sternzeit": null,
  "schritte": [
@@ -42,5 +42,5 @@
   "titel": "Die Sprache von R'lyeh",
   "text": "Lovecraft hat sie erfunden. Der Satz aus diesem Level ist der bekannteste daraus und taucht in vielen späteren Geschichten anderer Autoren wieder auf."
  },
- "bildLoesung": "buecher/lovecraft/bilder/ct_04b_nordlicht-ueber-groenland.svg"
+ "bildLoesung": "buecher/lovecraft/bilder/ct_04b_nordlicht-ueber-groenland.webp"
 }

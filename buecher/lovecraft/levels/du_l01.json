@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Der falsche Weg",
  "buch": "Das Grauen von Dunwich (H. P. Lovecraft)",
- "bild": "buecher/lovecraft/bilder/du_01_der-falsche-weg.svg",
+ "bild": "buecher/lovecraft/bilder/du_01_der-falsche-weg.webp",
  "szene": "Wer in Massachusetts an einer bestimmten Gabelung falsch abbiegt, kommt in ein seltsames Land. Die Bäume sind zu groß. Die Hügel sind zu rund. Auf vielen Gipfeln stehen Ringe aus hohen Steinsäulen. Hinter einer überdachten Brücke duckt sich ein Dorf mit morschen Dächern. In der alten Kirche ist jetzt ein Kramladen. Wegweiser gibt es keine mehr, jemand hat sie alle abgenommen. Der Ort heißt Dunwich. Und niemand bleibt gern lange.",
  "sternzeit": null,
  "schritte": [
@@ -129,5 +129,5 @@
   "titel": "Ziegenmelker",
   "text": "Nachtvögel mit großem Maul, die Insekten im Flug fangen. Die amerikanische Art ruft stundenlang ihren eigenen Namen: Whip-poor-will. Dass sie Ziegen melken, ist eine alte Sage."
  },
- "bildLoesung": "buecher/lovecraft/bilder/du_01b_die-predigt.svg"
+ "bildLoesung": "buecher/lovecraft/bilder/du_01b_die-predigt.webp"
 }

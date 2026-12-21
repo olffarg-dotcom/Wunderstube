@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Der verschlossene Kasten",
  "buch": "Der Ruf des Cthulhu (H. P. Lovecraft)",
- "bild": "buecher/lovecraft/bilder/ct_01_der-verschlossene-kasten.svg",
+ "bild": "buecher/lovecraft/bilder/ct_01_der-verschlossene-kasten.webp",
  "szene": "Im Winter 1926 auf 1927 starb George Gammell Angell, ein berühmter Professor in Providence. Er war zweiundneunzig Jahre alt. Ein Seemann hatte ihn auf dem steilen Heimweg vom Hafen angerempelt, und er war gestürzt. Die Ärzte fanden keine klare Ursache. Sein Großneffe Thurston erbte alle Papiere und brachte sie nach Boston. Ein Kasten war verschlossen. Den Schlüssel fand Thurston erst am Schlüsselring des Professors. Er schloss auf und sah hinein.",
  "sternzeit": null,
  "schritte": [
@@ -16,40 +16,121 @@
     {
      "id": "z1",
      "name": "Flachrelief aus Ton",
-     "x": 48,
-     "y": 58,
-     "r": 9
+     "x": 27.0,
+     "y": 76.0,
+     "r": 10.7,
+     "flaechen": [
+      {
+       "x": 9,
+       "y": 70,
+       "w": 36,
+       "h": 12
+      }
+     ]
     },
     {
      "id": "z2",
      "name": "Schlüsselring",
-     "x": 20,
-     "y": 78,
-     "r": 7
+     "x": 39.5,
+     "y": 86.5,
+     "r": 8.0,
+     "flaechen": [
+      {
+       "x": 30,
+       "y": 82,
+       "w": 19,
+       "h": 9
+      }
+     ]
     },
     {
      "id": "z3",
      "name": "Dickes Manuskript",
-     "x": 76,
-     "y": 62,
-     "r": 10
+     "x": 75.5,
+     "y": 69.0,
+     "r": 14.2,
+     "flaechen": [
+      {
+       "x": 53,
+       "y": 61,
+       "w": 45,
+       "h": 16
+      }
+     ]
     },
     {
      "id": "z4",
      "name": "Stapel Zeitungsausschnitte",
-     "x": 25,
-     "y": 60,
-     "r": 9
+     "x": 66.5,
+     "y": 82.0,
+     "r": 8.9,
+     "flaechen": [
+      {
+       "x": 41,
+       "y": 77,
+       "w": 51,
+       "h": 10
+      },
+      {
+       "x": 41,
+       "y": 74,
+       "w": 14,
+       "h": 3
+      }
+     ]
     },
     {
      "id": "z5",
      "name": "Lose Notizzettel",
-     "x": 62,
-     "y": 80,
-     "r": 9
+     "x": 14.5,
+     "y": 67.5,
+     "r": 4.4,
+     "flaechen": [
+      {
+       "x": 0,
+       "y": 65,
+       "w": 29,
+       "h": 5
+      },
+      {
+       "x": 0,
+       "y": 70,
+       "w": 9,
+       "h": 4
+      }
+     ]
     }
    ],
-   "stoerer": [],
+   "stoerer": [
+    {
+     "name": "Die Schreibtischlampe",
+     "x": 19.0,
+     "y": 39.0,
+     "r": 8.9,
+     "flaechen": [
+      {
+       "x": 0,
+       "y": 34,
+       "w": 38,
+       "h": 10
+      }
+     ]
+    },
+    {
+     "name": "Das Bücherregal",
+     "x": 15.0,
+     "y": 18.0,
+     "r": 15.0,
+     "flaechen": [
+      {
+       "x": 0,
+       "y": 4,
+       "w": 30,
+       "h": 28
+      }
+     ]
+    }
+   ],
    "freiflaechen": [],
    "freiText": "Hier ist nichts Besonderes.",
    "fehlText": "Hier ist nichts Gesuchtes.",
@@ -69,5 +150,5 @@
   "titel": "Flachrelief",
   "text": "Ein Bild, das nur wenig aus einer Fläche hervortritt, etwa wie auf einer Münze."
  },
- "bildLoesung": "buecher/lovecraft/bilder/ct_01b_das-flachrelief.svg"
+ "bildLoesung": "buecher/lovecraft/bilder/ct_01b_das-flachrelief.webp"
 }

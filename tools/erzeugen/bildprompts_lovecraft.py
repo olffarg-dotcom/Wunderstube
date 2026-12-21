@@ -36,7 +36,7 @@ FIG = {
  'whateley': "old Whateley, a gaunt old farmer with a wild grey beard and grey eyes, patched dark coat, battered hat",
  'armitage': "Dr. Henry Armitage, a dignified, learned librarian of seventy-three with a white beard, dark three-piece suit of the 1920s, round spectacles",
  'gelehrte': "Professor Warren Rice, a stocky, iron-grey man of about fifty in a brown suit, and Dr. Francis Morgan, a lean, youngish man with dark hair in a dark grey suit",
- 'reisender': "the traveller, a slim young man of about twenty-one with strikingly large, alert eyes, narrow face, short dark-blond hair, modest grey 1920s suit, soft hat, small suitcase",
+ 'reisender': "the traveller, a slim young man of about twenty-one with strikingly large, alert eyes, narrow face, short dark-blond hair, modest grey 1920s suit, soft hat",
  'zadok': "Zadok Allen, a very old, bent man with a red face, bushy white beard and watery blue eyes, in unspeakably ragged old clothes",
  'diadem': ("the diadem: a tall crown-like tiara, big enough for a human head, of bright, polished, pale whitish gold with a warm shine (not bronze, not silver, not green), high in front, with an oddly large, irregular elliptical outline, chased in high relief with waves, seaweed and "
             "small half-fish, half-frog shapes"),
@@ -61,7 +61,7 @@ REF_TEXT = {
 # Figuren je Bild (Präfix = Nummer); nicht genannt = keine Referenz
 FIGUREN = {
  'ct_01': ['thurston'], 'ct_02': ['wilcox'], 'ct_02b': ['wilcox'], 'ct_03': ['thurston'], 'ct_04': ['statuette'], 'ct_06': ['statuette'], 'ct_07': ['thurston', 'wilcox'],
- 'ct_08': ['thurston'], 'ct_09': ['thurston'], 'ct_11b': ['thurston'],
+ 'ct_08': ['thurston'], 'ct_09': ['thurston'], 'ct_09b': ['thurston'], 'ct_11b': ['thurston'],
  'fa_01': ['landvermesser'], 'fa_01b': ['landvermesser'], 'fa_02': ['nahum'], 'fa_04': ['nahum'], 'fa_06': ['nahum'], 'fa_07': ['ammi'], 'fa_07b': ['ammi'], 'fa_08': ['ammi'],
  'fa_10b': ['landvermesser'],
  'du_02b': ['whateley'], 'du_03': ['whateley'], 'du_04b': ['wilbur'], 'du_05': ['wilbur', 'armitage'], 'du_05b': ['wilbur', 'armitage'], 'du_06': ['armitage', 'gelehrte'],
@@ -75,18 +75,30 @@ FIGUREN = {
 FARBE = ("The alien colour from the meteorite does not exist on earth: show it as a pale, unearthly shimmer hovering between violet, rose and green, like oil on water. "
          "It is the only thing in the picture that glows.")
 SONDER = {
+ 'in_13b': 'No person in the foreground.',
+ 'in_14': 'No suitcase, both hands free.',
+ 'in_13': 'No suitcase, both hands free.',
+ 'in_12': 'No suitcase, both hands free.',
+ 'in_11b': 'No people, no creatures: only the empty courtyard, roofs and hatch.',
+ 'in_03': 'Miss Tilton holds up a big ring with several large iron keys, clearly visible in front of her dark dress.',
+ 'du_03b': 'The room is completely empty: no people, no lantern.',
+ 'fa_07': 'He is frozen with fear, listening with wide eyes, no smile. The stairs, walls and beams all around him glow clearly in the alien colour.',
+ 'fa_10': 'Exactly seven men, seen from behind.',
+ 'fa_09': 'There are no people in the picture at all.',
+ 'ct_09b': 'The widow stands inside the open doorway and hands the bundle outwards to Thurston, who stands on the steps outside with his hat in his hand.',
+ 'ct_06b': 'The city lies completely under water: only its greenish glow and dim outlines shine up through the unbroken dark surface. No boat, no people, nothing rises above the water.',
  'ct_02b': 'The young man wears a plain long nightshirt.',
  'ct_10': 'The carved creature on the door is only a weathered stone relief.',
  'ct_11': 'The giant shape is only a hazy silhouette in spray and mist, no details.',
  'fa_01b': 'The old man is Ammi Pierce at over eighty, white beard, plain farm clothes.',
  'fa_05': 'The flowering tree on the left and the bare maple on the right are two clearly separate trees.',
- 'du_02': 'The boy looks about ten years old, dark-haired, long face, no beard, coat buttoned up to the chin.',
+ 'du_02': 'The boy looks about ten years old, dark-haired, long face, no beard, coat buttoned up to the chin. Lavinia is an albino woman of about thirty-five: snow-white crinkly hair, pale but not old face, no walking stick.',
  'du_02b': 'Wilbur looks about fifteen here, dark-haired, first dark fuzz on his cheeks, coat buttoned up to the chin.',
  'du_12b': 'The outline inside the powder cloud stays vague, no face, no limbs.',
  'in_07b': 'Captain Obed Marsh is a normal human sea captain.',
- 'in_08': 'The island people are shown with dignity as individuals, no caricature.',
+ 'in_08': 'The island people are shown with dignity as individuals, no caricature. Polynesian island people: bark-cloth wraps, flower garlands, bare heads and whitish-gold arm rings and necklaces; no feathers, no headbands, no face paint.',
  'in_14b': 'The figures are black silhouettes against the moonlight, only their round eyes catch the light.',
- 'in_16': 'The change in the mirror is subtle: larger staring eyes, fine folds at the neck. No monster.',
+ 'in_16': 'Close view from behind his shoulder, the mirror fills most of the picture. He is bareheaded, in an open white shirt, no hat, no jacket, no suitcase. The face in the mirror is still his, but clearly changed: very large, bulging, unblinking eyes, a flatter nose and deep creased folds at both sides of the neck. Astonished, not frightened, no monster.',
 }
 SUCH = {}
 for f in glob.glob(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'buecher', 'lovecraft', 'levels', '*.json')):

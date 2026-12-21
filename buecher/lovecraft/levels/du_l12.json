@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Der Blick durchs Fernrohr",
  "buch": "Das Grauen von Dunwich (H. P. Lovecraft)",
- "bild": "buecher/lovecraft/bilder/du_12_der-blick-durchs-fernrohr.svg",
+ "bild": "buecher/lovecraft/bilder/du_12_der-blick-durchs-fernrohr.webp",
  "szene": "Am Fuß des Sentinel Hill zog Armitage ein kleines Fernrohr aus der Tasche. Er suchte den grünen Hang ab. Dann gab er es Morgan, der hatte die besseren Augen. Morgan schrie auf! Earl Sawyer sah als Nächster hindurch. »das Gras un' die Büsche bewegen sich!« Sonst war da nichts. Kein Tier, kein Mensch, nur eine Spur, die langsam den Berg hinaufkroch.",
  "sternzeit": null,
  "schritte": [
@@ -16,40 +16,109 @@
     {
      "id": "z1",
      "name": "Taschenfernrohr",
-     "x": 26,
-     "y": 60,
-     "r": 7
+     "x": 69.0,
+     "y": 39.0,
+     "r": 5.3,
+     "flaechen": [
+      {
+       "x": 60,
+       "y": 36,
+       "w": 18,
+       "h": 6
+      }
+     ]
     },
     {
      "id": "z2",
      "name": "Altarstein auf dem Gipfel",
-     "x": 56,
-     "y": 14,
-     "r": 8
+     "x": 52.0,
+     "y": 13.0,
+     "r": 7.1,
+     "flaechen": [
+      {
+       "x": 41,
+       "y": 9,
+       "w": 22,
+       "h": 8
+      }
+     ]
     },
     {
      "id": "z3",
      "name": "Metallener Zerstäuber",
-     "x": 52,
-     "y": 72,
-     "r": 8
+     "x": 45.5,
+     "y": 54.0,
+     "r": 6.5,
+     "flaechen": [
+      {
+       "x": 39,
+       "y": 48,
+       "w": 13,
+       "h": 12
+      }
+     ]
     },
     {
      "id": "z4",
      "name": "Großer runder Abdruck",
-     "x": 74,
-     "y": 88,
-     "r": 10
+     "x": 50.5,
+     "y": 90.0,
+     "r": 10.7,
+     "flaechen": [
+      {
+       "x": 25,
+       "y": 84,
+       "w": 51,
+       "h": 12
+      }
+     ]
     },
     {
      "id": "z5",
      "name": "Büsche, die sich gerade biegen",
-     "x": 66,
-     "y": 38,
-     "r": 9
+     "x": 63.0,
+     "y": 26.0,
+     "r": 10.7,
+     "flaechen": [
+      {
+       "x": 43,
+       "y": 20,
+       "w": 40,
+       "h": 12
+      }
+     ]
     }
    ],
-   "stoerer": [],
+   "stoerer": [
+    {
+     "name": "Professor Rice",
+     "x": 23.5,
+     "y": 41.5,
+     "r": 9.8,
+     "flaechen": [
+      {
+       "x": 10,
+       "y": 36,
+       "w": 27,
+       "h": 11
+      }
+     ]
+    },
+    {
+     "name": "Dr. Morgan",
+     "x": 80.0,
+     "y": 66.0,
+     "r": 10.0,
+     "flaechen": [
+      {
+       "x": 70,
+       "y": 46,
+       "w": 20,
+       "h": 40
+      }
+     ]
+    }
+   ],
    "freiflaechen": [],
    "freiText": "Hier ist nichts Besonderes.",
    "fehlText": "Hier ist nichts Gesuchtes.",
@@ -69,5 +138,5 @@
   "titel": "Taschenfernrohr",
   "text": "Es besteht aus Röhren, die man ineinanderschiebt. So passt es in die Jacke. Mit einer Drehung oder einem Zug stellt man das Bild scharf."
  },
- "bildLoesung": "buecher/lovecraft/bilder/du_12b_die-graue-wolke.svg"
+ "bildLoesung": "buecher/lovecraft/bilder/du_12b_die-graue-wolke.webp"
 }

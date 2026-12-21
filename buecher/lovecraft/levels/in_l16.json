@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Der Spiegel",
  "buch": "Schatten über Innsmouth (H. P. Lovecraft)",
- "bild": "buecher/lovecraft/bilder/in_16_der-spiegel.svg",
+ "bild": "buecher/lovecraft/bilder/in_16_der-spiegel.webp",
  "szene": "Mehr als zwei Jahre arbeitete der Reisende im Büro und schwieg. Dann kamen die Träume. Er wanderte unter dem Meer durch riesige Hallen, zwischen Mauern voller Tang. Fische begleiteten ihn, und andere Gestalten. Im Traum hatte er keine Angst vor ihnen, er gehörte dazu. Am Tag aber war er krank. Seine Augen ließen sich kaum noch schließen. Eines Morgens trat er vor den Spiegel.",
  "sternzeit": null,
  "schritte": [
@@ -42,5 +42,5 @@
   "titel": "Ein Ende, das kippt",
   "text": "Der Erzähler flieht vor den Wesen und ist am Ende selbst eines. War alles wahr, oder ist er krank? Lovecraft lässt es offen. „Schatten über Innsmouth“ erschien 1936 als Buch, ein Jahr vor seinem Tod."
  },
- "bildLoesung": "buecher/lovecraft/bilder/in_16b_die-stadt-unter-dem-meer.svg"
+ "bildLoesung": "buecher/lovecraft/bilder/in_16b_die-stadt-unter-dem-meer.webp"
 }

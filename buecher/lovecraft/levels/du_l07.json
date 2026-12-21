@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Spuren groß wie Fässer",
  "buch": "Das Grauen von Dunwich (H. P. Lovecraft)",
- "bild": "buecher/lovecraft/bilder/du_07_spuren-gross-wie-faesser.svg",
+ "bild": "buecher/lovecraft/bilder/du_07_spuren-gross-wie-faesser.webp",
  "szene": "Am 10. September kam der Knecht Luther Brown schreiend vom Feld gerannt. Auf der Straße waren Spuren, rund und riesig! Zur selben Zeit lief der Junge Chauncey zum Hof der Whateleys. Das vernagelte Haus war von innen zerplatzt, die Balken lagen überall. Sie hatten beide genug gesehen. Alles, was in Dunwich ein Telefon hatte, hörte mit, als ihre Geschichten durch die Leitung gingen.",
  "sternzeit": null,
  "schritte": [
@@ -96,5 +96,5 @@
   "titel": "Oxhoft",
   "text": "Ein altes großes Fass für Wein, Bier oder Tabak, gut zweihundert Liter. Mit so einem Fass verglichen die Leute die Spuren."
  },
- "bildLoesung": "buecher/lovecraft/bilder/du_07b_die-schlucht.svg"
+ "bildLoesung": "buecher/lovecraft/bilder/du_07b_die-schlucht.webp"
 }

@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Die Farbe fliegt heim",
  "buch": "Die Farbe aus dem All (H. P. Lovecraft)",
- "bild": "buecher/lovecraft/bilder/fa_10_die-farbe-fliegt-heim.svg",
+ "bild": "buecher/lovecraft/bilder/fa_10_die-farbe-fliegt-heim.webp",
  "szene": "Vorn am Brunnen vorbei konnte niemand mehr gehen. Aber Ammi kannte den Hof. Es gab eine Hintertür und einen Pfad über die Felder, hinauf zur hoch gelegenen Weide. Die sieben Männer stolperten hinaus. Links leuchtete die Scheune, rechts leuchteten die Obstbäume. Keiner wagte es, sich umzudrehen. Hinter ihnen wurde es immer heller.",
  "sternzeit": null,
  "schritte": [
@@ -151,5 +151,5 @@
   "titel": "Lovecrafts Liebling",
   "text": "Lovecraft hielt diese Geschichte für eine seiner besten. Er wollte ein Wesen aus dem Weltraum erfinden, das nicht wie ein Mensch oder Tier aussieht."
  },
- "bildLoesung": "buecher/lovecraft/bilder/fa_10b_wasser-ueber-dem-tal.svg"
+ "bildLoesung": "buecher/lovecraft/bilder/fa_10b_wasser-ueber-dem-tal.webp"
 }

@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Falsche Früchte",
  "buch": "Die Farbe aus dem All (H. P. Lovecraft)",
- "bild": "buecher/lovecraft/bilder/fa_04_falsche-fruechte.svg",
+ "bild": "buecher/lovecraft/bilder/fa_04_falsche-fruechte.webp",
  "szene": "Im Herbst bogen sich Nahums Obstbäume. So große, glänzende Äpfel und Birnen hatte er noch nie gehabt! Er bestellte schon zusätzliche Fässer. Dann biss er hinein. Alles schmeckte bitter und widerlich, auch die Melonen und Tomaten. Die ganze Ernte war verloren. Nur weit oben an der Straße, weg vom Haus, wuchs alles wie immer. Nahum dachte nach. Er hatte einen Verdacht.",
  "sternzeit": null,
  "schritte": [
@@ -41,5 +41,5 @@
   "titel": "Fährten lesen",
   "text": "Aus Spuren im Schnee erkennt man, welches Tier gelaufen ist und wie schnell. Beim Hasen landen die großen Hinterpfoten vor den kleinen Vorderpfoten."
  },
- "bildLoesung": "buecher/lovecraft/bilder/fa_04b_der-hase-im-mondlicht.svg"
+ "bildLoesung": "buecher/lovecraft/bilder/fa_04b_der-hase-im-mondlicht.webp"
 }

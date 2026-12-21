@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Der Plan der drei Gelehrten",
  "buch": "Das Grauen von Dunwich (H. P. Lovecraft)",
- "bild": "buecher/lovecraft/bilder/du_10_der-plan-der-drei-gelehrten.svg",
+ "bild": "buecher/lovecraft/bilder/du_10_der-plan-der-drei-gelehrten.webp",
  "szene": "Kaum war Armitage wieder auf den Beinen, holte er Rice und Morgan. Die beiden hatten Wilbur gesehen, sie glaubten jedes Wort. Tagelang suchten sie in alten Büchern und mischten Pulver im Labor. Dann las Armitage in der Zeitung eine kleine, witzige Meldung: In Dunwich gehe ein Ungeheuer um, wohl vom vielen Whisky. Ihm wurde schwindlig. Es war schon frei! Am Freitag fuhren die drei los.",
  "sternzeit": null,
  "schritte": [
@@ -41,5 +41,5 @@
   "titel": "Associated Press",
   "text": "Eine Nachrichtenagentur aus New York. Sie sammelt Meldungen und verkauft sie an Zeitungen in aller Welt, bis heute."
  },
- "bildLoesung": "buecher/lovecraft/bilder/du_10b_die-nachtwache.svg"
+ "bildLoesung": "buecher/lovecraft/bilder/du_10b_die-nachtwache.webp"
 }

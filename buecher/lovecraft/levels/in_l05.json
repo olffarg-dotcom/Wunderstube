@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Der Ladenjunge zeichnet eine Karte",
  "buch": "Schatten über Innsmouth (H. P. Lovecraft)",
- "bild": "buecher/lovecraft/bilder/in_05_der-ladenjunge.svg",
+ "bild": "buecher/lovecraft/bilder/in_05_der-ladenjunge.webp",
  "szene": "Am großen Platz gab es einen Lebensmittelladen. Darin stand ein Junge von siebzehn Jahren, und er war nicht von hier. Wie froh er war, mit jemandem reden zu können! Er arbeitete in Innsmouth, aber mochte die Stadt nicht. Manche Gegenden waren für Fremde gefährlich, flüsterte er. Einige Besucher waren schon verschwunden. Er nahm einen Stift und zeichnete dem Reisenden einen Stadtplan.",
  "sternzeit": null,
  "schritte": [
@@ -87,5 +87,5 @@
   "titel": "Ladenkette",
   "text": "Viele Läden mit demselben Namen, die einer Firma gehören. In den 1920er Jahren breiteten sie sich in Amerika schnell aus. First National, die Kette aus dem Buch, gab es wirklich."
  },
- "bildLoesung": "buecher/lovecraft/bilder/in_05b_vernagelte-fenster.svg"
+ "bildLoesung": "buecher/lovecraft/bilder/in_05b_vernagelte-fenster.webp"
 }

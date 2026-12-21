@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Schritte im Flur",
  "buch": "Schatten über Innsmouth (H. P. Lovecraft)",
- "bild": "buecher/lovecraft/bilder/in_11_schritte-im-flur.svg",
+ "bild": "buecher/lovecraft/bilder/in_11_schritte-im-flur.webp",
  "szene": "Da war es, ganz leise. Jemand steckte einen Schlüssel in das Schloss seiner Tür! Der Reisende lag still wie ein Stein. Die Tür hielt, der Riegel tat seinen Dienst. Die Schritte wanderten weiter. Draußen knarrte Holz. Wer auch immer das war, er gab nicht so schnell auf. Hör genau hin: Von wo kommt es jetzt?",
  "sternzeit": null,
  "schritte": [
@@ -40,5 +40,5 @@
   "titel": "Hauptschlüssel",
   "text": "Ein Schlüssel, der alle Türen eines Hauses öffnet. Gegen einen Riegel innen an der Tür hilft er nicht."
  },
- "bildLoesung": "buecher/lovecraft/bilder/in_11b_der-blick-hinaus.svg"
+ "bildLoesung": "buecher/lovecraft/bilder/in_11b_der-blick-hinaus.webp"
 }

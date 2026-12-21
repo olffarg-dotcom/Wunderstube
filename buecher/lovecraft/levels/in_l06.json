@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Rundgang",
  "buch": "Schatten über Innsmouth (H. P. Lovecraft)",
- "bild": "buecher/lovecraft/bilder/in_06_rundgang.svg",
+ "bild": "buecher/lovecraft/bilder/in_06_rundgang.webp",
  "szene": "Mit dem Plan in der Tasche ging der Reisende los. Ganze Straßen standen leer. Schwarze Fensterlöcher starrten ihn an. Keine Katze, kein Hund, nirgends. Und doch hörte er etwas: ein Knarren, ein Huschen, heisere Laute. Am lautesten war es hinter den Häusern, die ganz fest vernagelt waren. Er ging schneller. Immer hatte er das Gefühl, dass ihn jemand beobachtete.",
  "sternzeit": null,
  "schritte": [
@@ -117,5 +117,5 @@
   "titel": "Mole",
   "text": "Ein langer Damm aus Steinen, der ins Meer hinausreicht. Er schützt den Hafen vor den Wellen."
  },
- "bildLoesung": "buecher/lovecraft/bilder/in_06b_vor-der-feuerwache.svg"
+ "bildLoesung": "buecher/lovecraft/bilder/in_06b_vor-der-feuerwache.webp"
 }

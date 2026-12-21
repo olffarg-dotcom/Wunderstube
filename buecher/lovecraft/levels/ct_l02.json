@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Der Bildhauer Wilcox",
  "buch": "Der Ruf des Cthulhu (H. P. Lovecraft)",
- "bild": "buecher/lovecraft/bilder/ct_02_der-bildhauer-wilcox.svg",
+ "bild": "buecher/lovecraft/bilder/ct_02_der-bildhauer-wilcox.webp",
  "szene": "Das Manuskript erzählte eine seltsame Geschichte. Im Frühjahr 1925 hatte in der Nacht leicht die Erde gebebt. Am nächsten Tag stand der junge Bildhauer Henry Wilcox beim Professor. Das Relief in seiner Hand war noch feucht. Er hatte es im Schlaf geformt! »Neu ist es in der Tat«, sagte er, »denn ich habe es letzte Nacht in einem Traum von fremden Städten gemacht«. Von da an kam er jeden Tag und erzählte seine Träume. Doch eines Tages blieb er aus.",
  "sternzeit": null,
  "schritte": [
@@ -88,5 +88,5 @@
   "titel": "Wie spricht man Cthulhu?",
   "text": "Lovecraft wollte einen Namen, den Menschen eigentlich nicht aussprechen können. Auf Deutsch sagt man meist „Ktulu“."
  },
- "bildLoesung": "buecher/lovecraft/bilder/ct_02b_die-stadt-im-traum.svg"
+ "bildLoesung": "buecher/lovecraft/bilder/ct_02b_die-stadt-im-traum.webp"
 }

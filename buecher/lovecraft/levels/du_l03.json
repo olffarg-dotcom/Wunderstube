@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Das vernagelte Haus",
  "buch": "Das Grauen von Dunwich (H. P. Lovecraft)",
- "bild": "buecher/lovecraft/bilder/du_03_das-vernagelte-haus.svg",
+ "bild": "buecher/lovecraft/bilder/du_03_das-vernagelte-haus.webp",
  "szene": "Der alte Whateley zimmerte und zimmerte. Er baute das leere Obergeschoss seines Hauses aus. Aber dann nagelte er dort alle Fenster mit Brettern zu! Aus einem Fenster machte er eine dicke Bohlentür. Zu ihr führte vom Boden ein langer Laufsteg hinauf. Niemand durfte nach oben. Ein Fischhändler hörte über sich ein Stampfen, wie von einem Pferd. Als er die Tür zur Treppe öffnen wollte, wurde Lavinia ganz blass.",
  "sternzeit": null,
  "schritte": [
@@ -96,5 +96,5 @@
   "titel": "Steinkreise",
   "text": "In Dunwich stehen sie auf den Hügeln. Das Volk der Pocumtuck, von dem das Buch spricht, gab es wirklich, es lebte im Westen von Massachusetts. Die Steinkreise hat Lovecraft erfunden."
  },
- "bildLoesung": "buecher/lovecraft/bilder/du_03b_ein-riesiger-raum.svg"
+ "bildLoesung": "buecher/lovecraft/bilder/du_03b_ein-riesiger-raum.webp"
 }

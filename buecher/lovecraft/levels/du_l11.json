@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Die Schneise",
  "buch": "Das Grauen von Dunwich (H. P. Lovecraft)",
- "bild": "buecher/lovecraft/bilder/du_11_die-schneise.svg",
+ "bild": "buecher/lovecraft/bilder/du_11_die-schneise.webp",
  "szene": "Am Samstag kam ein Gewitter. Danach rannte ein Dutzend Männer die Straße herunter, weinend und schreiend. »Es is' wieder unterwegs, un' diesmal am Tag!« Am Telefon hatten sie alles mitgehört. Bäume bogen sich, und niemand stand dahinter. Ein Zaun knickte um. Dann rief Sally vom Hof der Bishops: »O Hilfe, das Haus stürzt ein!« Danach war es still in der Leitung.",
  "sternzeit": null,
  "schritte": [
@@ -134,5 +134,5 @@
   "titel": "Warum ist es unsichtbar?",
   "text": "Wir sehen Dinge, weil Licht von ihnen in unser Auge fällt. Armitage sagt später über das Ding, es sei kaum aus dem Stoff gemacht, den wir kennen."
  },
- "bildLoesung": "buecher/lovecraft/bilder/du_11b_spuren-zum-huegel.svg"
+ "bildLoesung": "buecher/lovecraft/bilder/du_11b_spuren-zum-huegel.webp"
 }

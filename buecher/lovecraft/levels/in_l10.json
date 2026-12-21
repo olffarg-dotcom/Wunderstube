@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Kein Bus heute Abend",
  "buch": "Schatten über Innsmouth (H. P. Lovecraft)",
- "bild": "buecher/lovecraft/bilder/in_10_kein-bus-heute-abend.svg",
+ "bild": "buecher/lovecraft/bilder/in_10_kein-bus-heute-abend.webp",
  "szene": "Um acht Uhr stand der Reisende am Bus, froh, endlich wegzukommen. Doch Joe Sargent schüttelte den Kopf. Der Motor sei kaputt. Heute fahre hier nichts mehr, auch nicht anderswohin. Er müsse im Hotel schlafen. Ausgerechnet im Gilman House! Für einen Dollar bekam er Zimmer 428, weit oben, nach hinten hinaus. Drinnen sah er sofort: An der Tür fehlte der Riegel. Jemand hatte ihn abgeschraubt, vor kurzem erst.",
  "sternzeit": null,
  "schritte": [
@@ -41,5 +41,5 @@
   "titel": "Portier",
   "text": "Er sitzt am Eingang des Hotels, gibt die Schlüssel aus und schreibt die Gäste ins Buch. Der Nachtportier ist da, wenn alle anderen schlafen."
  },
- "bildLoesung": "buecher/lovecraft/bilder/in_10b_wach-im-dunkeln.svg"
+ "bildLoesung": "buecher/lovecraft/bilder/in_10b_wach-im-dunkeln.webp"
 }

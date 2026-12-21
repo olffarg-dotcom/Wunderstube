@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Über die Dächer",
  "buch": "Schatten über Innsmouth (H. P. Lovecraft)",
- "bild": "buecher/lovecraft/bilder/in_12_ueber-die-daecher.svg",
+ "bild": "buecher/lovecraft/bilder/in_12_ueber-die-daecher.webp",
  "szene": "Der Reisende warf sich mit der Schulter gegen die Tür nach Norden. Noch einmal! Mit einem Krach sprang sie auf. Jetzt hatten sie ihn gehört. Draußen hämmerten Fäuste, überall klirrten Schlüssel. Er rannte durch das erste Zimmer und in das zweite. Dort drehte sich schon das Schloss! Er stemmte sich dagegen und schob den Riegel vor. Vor ihm lag das Fenster.",
  "sternzeit": null,
  "schritte": [
@@ -140,5 +140,5 @@
   "titel": "Fensterladen",
   "text": "Klappen aus Holz, die man außen vor das Fenster zieht. Ein Haken hält sie fest, wenn der Wind weht. An so einem Haken hing der Vorhang."
  },
- "bildLoesung": "buecher/lovecraft/bilder/in_12b_laternen-im-hof.svg"
+ "bildLoesung": "buecher/lovecraft/bilder/in_12b_laternen-im-hof.webp"
 }

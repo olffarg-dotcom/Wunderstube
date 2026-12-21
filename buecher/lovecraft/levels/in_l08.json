@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Käpt'n Obeds Handel",
  "buch": "Schatten über Innsmouth (H. P. Lovecraft)",
- "bild": "buecher/lovecraft/bilder/in_08_kaeptn-obeds-handel.svg",
+ "bild": "buecher/lovecraft/bilder/in_08_kaeptn-obeds-handel.webp",
  "szene": "Auf einer Insel in der Südsee hatten die Leute immer genug Fisch, erzählte Zadok. Und sie trugen seltsames Gold. Woher? Obed fragte so lange, bis der Häuptling Walakea es verriet. Die Inselleute hatten einen Handel mit Wesen, die im Meer lebten. Diese Wesen gaben Fisch und Gold. Dafür verlangten sie zweimal im Jahr Menschen. Kein Handel, den man machen sollte! Aber Obed dachte an das Gold.",
  "sternzeit": null,
  "schritte": [
@@ -88,5 +88,5 @@
   "titel": "Lot",
   "text": "Eine lange Leine mit einem Gewicht aus Blei. Seeleute ließen es ins Wasser, bis es den Grund berührte. So maßen sie, wie tief das Meer ist."
  },
- "bildLoesung": "buecher/lovecraft/bilder/in_08b_nachts-am-riff.svg"
+ "bildLoesung": "buecher/lovecraft/bilder/in_08b_nachts-am-riff.webp"
 }

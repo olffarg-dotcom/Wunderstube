@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Träume in aller Welt",
  "buch": "Der Ruf des Cthulhu (H. P. Lovecraft)",
- "bild": "buecher/lovecraft/bilder/ct_03_traeume-in-aller-welt.svg",
+ "bild": "buecher/lovecraft/bilder/ct_03_traeume-in-aller-welt.webp",
  "szene": "Der Professor hatte viele Leute nach ihren Träumen gefragt. Gewöhnliche Bürger hatten fast nichts geträumt. Aber unter den Künstlern und Dichtern sahen viele dasselbe wie Wilcox: fremde Städte und ein riesiges Ding. Zeitungen aus aller Welt meldeten zur gleichen Zeit Unruhe und Angst. Thurston glaubte trotzdem an einen Schwindel. Er hatte die Briefe selbst nicht, nur die Notizen seines Onkels. Was sprach dafür, was dagegen?",
  "sternzeit": null,
  "schritte": [
@@ -96,5 +96,5 @@
   "titel": "Suggestivfrage",
   "text": "Eine Frage, die dem anderen die Antwort in den Mund legt, zum Beispiel: „Das Auto war doch rot, oder?“ Vor Gericht sind solche Fragen oft nicht erlaubt."
  },
- "bildLoesung": "buecher/lovecraft/bilder/ct_03b_der-traum-des-malers.svg"
+ "bildLoesung": "buecher/lovecraft/bilder/ct_03b_der-traum-des-malers.webp"
 }

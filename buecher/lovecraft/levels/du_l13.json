@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Auf dem Sentinel Hill",
  "buch": "Das Grauen von Dunwich (H. P. Lovecraft)",
- "bild": "buecher/lovecraft/bilder/du_13_auf-dem-sentinel-hill.svg",
+ "bild": "buecher/lovecraft/bilder/du_13_auf-dem-sentinel-hill.webp",
  "szene": "Die Leute unten hielten den Atem an. Drei winzige Gestalten standen oben auf dem Grat. Armitage hob die Arme und begann den alten Gesang. Die Ziegenmelker pfiffen wie verrückt. Obwohl keine Wolke da war, wurde die Sonne schwach, und der Himmel färbte sich purpurn. Unter der Erde grollte es. Dann sprach etwas vom Altarstein herab, tief und heiser. Eine Menschenstimme war das nicht.",
  "sternzeit": null,
  "schritte": [
@@ -63,5 +63,5 @@
   "titel": "Dunwich",
   "text": "Ein echtes Dunwich gibt es in England. Die alte Hafenstadt ist im Mittelalter zum großen Teil im Meer versunken. Das Dunwich dieser Geschichte hat Lovecraft erfunden."
  },
- "bildLoesung": "buecher/lovecraft/bilder/du_13b_die-sonne-kommt-zurueck.svg"
+ "bildLoesung": "buecher/lovecraft/bilder/du_13b_die-sonne-kommt-zurueck.webp"
 }

@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Was man über Innsmouth redet",
  "buch": "Schatten über Innsmouth (H. P. Lovecraft)",
- "bild": "buecher/lovecraft/bilder/in_02_was-man-redet.svg",
+ "bild": "buecher/lovecraft/bilder/in_02_was-man-redet.webp",
  "szene": "Der Mann am Schalter kam nun richtig in Fahrt. Früher sei Innsmouth ein großer Hafen gewesen. Heute stünden dort mehr leere Häuser, als es Leute gebe. Nur Fische hätten sie immer genug, seltsam genug. Und Gold! Am Abend ging der Reisende in die Bibliothek und schlug nach. Was stand wirklich in den Büchern? Und was war nur Gerede?",
  "sternzeit": null,
  "schritte": [
@@ -96,5 +96,5 @@
   "titel": "Raffinerie",
   "text": "Hier wird Gold geschmolzen und gereinigt, bis es fast rein ist. Danach gießt man es in Barren."
  },
- "bildLoesung": "buecher/lovecraft/bilder/in_02b_das-teufelsriff.svg"
+ "bildLoesung": "buecher/lovecraft/bilder/in_02b_das-teufelsriff.webp"
 }

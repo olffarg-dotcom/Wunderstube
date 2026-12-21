@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Die Flucht der Alert",
  "buch": "Der Ruf des Cthulhu (H. P. Lovecraft)",
- "bild": "buecher/lovecraft/bilder/ct_11_die-flucht-der-alert.svg",
+ "bild": "buecher/lovecraft/bilder/ct_11_die-flucht-der-alert.webp",
  "szene": "Ein Berg aus grüner Gallerte zwängte sich durch das Tor. Fünf Männer starben, bevor sie fliehen konnten. Die anderen rannten über die Felsen zum Boot. Parker rutschte aus, und ein Winkel im Mauerwerk verschluckte ihn. Nur Johansen und Briden erreichten das Wasser. Sie ruderten zur Alert. Doch der Dampf im Kessel reichte noch nicht, und das Ding schwamm schon hinterher. Es würde sie einholen.",
  "sternzeit": null,
  "schritte": [
@@ -149,5 +149,5 @@
   "titel": "Cthulhu heute",
   "text": "Lovecraft schrieb die Geschichte 1926. Nach ihm haben viele andere Autoren über Cthulhu geschrieben. Es gibt Bücher, Filme und Spiele mit ihm."
  },
- "bildLoesung": "buecher/lovecraft/bilder/ct_11b_die-blechkiste.svg"
+ "bildLoesung": "buecher/lovecraft/bilder/ct_11b_die-blechkiste.webp"
 }

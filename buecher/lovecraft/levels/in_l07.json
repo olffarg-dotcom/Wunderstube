@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Der alte Zadok",
  "buch": "Schatten über Innsmouth (H. P. Lovecraft)",
- "bild": "buecher/lovecraft/bilder/in_07_der-alte-zadok.svg",
+ "bild": "buecher/lovecraft/bilder/in_07_der-alte-zadok.webp",
  "szene": "Der Reisende besorgte eine Flasche Whiskey. Damit, hatte der Ladenjunge gesagt, werde Zadok gesprächig. Es klappte: Der Alte schlurfte hinter ihm her. An einem verlassenen Kai setzten sie sich auf bemooste Steine. Zadok trank, aber er redete nur über die Zeitung. Eine Stunde verging, dann fast noch eine. Da fiel sein Blick aufs Meer, auf die schwarze Linie des Teufelsriffs. Und er begann zu flüstern.",
  "sternzeit": null,
  "schritte": [
@@ -86,5 +86,5 @@
   "titel": "Prohibition",
   "text": "Von 1920 bis 1933 war Alkohol in den USA verboten. Whiskey gab es nur heimlich. Darum glaubten viele Leute, bei den Verhaftungen in Innsmouth gehe es um Schnaps. Sachinfo†, der zweite Teil steht im Buch."
  },
- "bildLoesung": "buecher/lovecraft/bilder/in_07b_kaeptn-obed.svg"
+ "bildLoesung": "buecher/lovecraft/bilder/in_07b_kaeptn-obed.webp"
 }

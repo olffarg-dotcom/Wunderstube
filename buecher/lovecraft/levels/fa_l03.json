@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Ein Stück vom großen Draußen",
  "buch": "Die Farbe aus dem All (H. P. Lovecraft)",
- "bild": "buecher/lovecraft/bilder/fa_03_im-labor.svg",
+ "bild": "buecher/lovecraft/bilder/fa_03_im-labor.webp",
  "szene": "Im Labor der Universität begann das Rätselraten. Die Professoren erhitzten die Probe, legten sie in Säuren und hämmerten darauf. Einiges kannten sie von anderen Meteoriten: Der Stein war ein Metall, und er war magnetisch. Aber das meiste passte zu nichts auf der Welt. In der zweiten Probe steckte eine kleine Kugel mit einer Farbe, für die es kein Wort gab. Ein Professor schlug mit dem Hammer darauf. Sie zerplatzte, und es war nichts darin.",
  "sternzeit": null,
  "schritte": [
@@ -87,5 +87,5 @@
   "titel": "Widmanstätten-Figuren",
   "text": "Feine, sich kreuzende Streifen, die sichtbar werden, wenn man Meteoreisen schleift und mit Säure behandelt. Benannt nach dem Österreicher Alois von Widmanstätten."
  },
- "bildLoesung": "buecher/lovecraft/bilder/fa_03b_die-kleine-kugel.svg"
+ "bildLoesung": "buecher/lovecraft/bilder/fa_03b_die-kleine-kugel.webp"
 }

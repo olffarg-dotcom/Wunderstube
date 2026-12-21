@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Die falsche Stadt",
  "buch": "Der Ruf des Cthulhu (H. P. Lovecraft)",
- "bild": "buecher/lovecraft/bilder/ct_10_die-falsche-stadt.svg",
+ "bild": "buecher/lovecraft/bilder/ct_10_die-falsche-stadt.webp",
  "szene": "Johansen erzählte in seinem Bericht, was er der Zeitung verschwiegen hatte. Mitten im Meer ragte eine riesige Säule aus dem Wasser. Darunter lag eine Küste aus Schlamm, Tang und gewaltigen grünen Mauern. Das war die Spitze von R'lyeh! Die Männer kletterten hinauf. Nichts stimmte hier. Eine Stelle im Fels sah erst gewölbt aus und beim zweiten Blick hohl. Da rief Rodriguez: Er hatte eine Tür gefunden, groß wie ein Scheunentor.",
  "sternzeit": null,
  "schritte": [
@@ -16,40 +16,109 @@
     {
      "id": "z1",
      "name": "Hoher Monolith",
-     "x": 62,
-     "y": 22,
-     "r": 10
+     "x": 52.0,
+     "y": 24.0,
+     "r": 14.0,
+     "flaechen": [
+      {
+       "x": 38,
+       "y": 6,
+       "w": 28,
+       "h": 36
+      }
+     ]
     },
     {
      "id": "z2",
      "name": "Geschnitzte Tür",
-     "x": 58,
-     "y": 52,
-     "r": 12
+     "x": 27.5,
+     "y": 53.5,
+     "r": 9.5,
+     "flaechen": [
+      {
+       "x": 18,
+       "y": 39,
+       "w": 19,
+       "h": 29
+      }
+     ]
     },
     {
      "id": "z3",
      "name": "Kleines Boot am Ufer",
-     "x": 16,
-     "y": 88,
-     "r": 9
+     "x": 26.0,
+     "y": 86.5,
+     "r": 11.6,
+     "flaechen": [
+      {
+       "x": 8,
+       "y": 80,
+       "w": 36,
+       "h": 13
+      }
+     ]
     },
     {
      "id": "z4",
      "name": "Seemann, der ruft",
-     "x": 40,
-     "y": 66,
-     "r": 7
+     "x": 42.5,
+     "y": 65.0,
+     "r": 5.5,
+     "flaechen": [
+      {
+       "x": 37,
+       "y": 58,
+       "w": 11,
+       "h": 14
+      }
+     ]
     },
     {
      "id": "z5",
      "name": "Die Alert draußen auf dem Meer",
-     "x": 15,
-     "y": 46,
-     "r": 8
+     "x": 88.5,
+     "y": 56.5,
+     "r": 8.0,
+     "flaechen": [
+      {
+       "x": 79,
+       "y": 52,
+       "w": 19,
+       "h": 9
+      }
+     ]
     }
    ],
-   "stoerer": [],
+   "stoerer": [
+    {
+     "name": "Eine Laterne",
+     "x": 32.2,
+     "y": 68.8,
+     "r": 3,
+     "flaechen": [
+      {
+       "x": 29.5,
+       "y": 66.5,
+       "w": 5.5,
+       "h": 4.5
+      }
+     ]
+    },
+    {
+     "name": "Andere Seeleute",
+     "x": 65.5,
+     "y": 64.0,
+     "r": 8.5,
+     "flaechen": [
+      {
+       "x": 57,
+       "y": 58,
+       "w": 17,
+       "h": 12
+      }
+     ]
+    }
+   ],
    "freiflaechen": [],
    "freiText": "Hier ist nichts Besonderes.",
    "fehlText": "Hier ist nichts Gesuchtes.",
@@ -69,5 +138,5 @@
   "titel": "Falsche Geometrie",
   "text": "In der Schule gilt die Geometrie des Griechen Euklid. Mathematiker haben auch andere entwickelt, in denen zum Beispiel die Winkel im Dreieck nicht zusammen 180 Grad ergeben. Lovecraft machte daraus eine unheimliche Stadt."
  },
- "bildLoesung": "buecher/lovecraft/bilder/ct_10b_die-tuer-oeffnet-sich.svg"
+ "bildLoesung": "buecher/lovecraft/bilder/ct_10b_die-tuer-oeffnet-sich.webp"
 }

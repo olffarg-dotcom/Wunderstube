@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Das verbotene Buch",
  "buch": "Das Grauen von Dunwich (H. P. Lovecraft)",
- "bild": "buecher/lovecraft/bilder/du_05_das-verbotene-buch.svg",
+ "bild": "buecher/lovecraft/bilder/du_05_das-verbotene-buch.webp",
  "szene": "Im Winter kam ein fast acht Fuß großer Mann nach Arkham. Der Wachhund der Universität zerrte wie rasend an seiner Kette. Der Mann war Wilbur, und er wollte das Necronomicon sehen. In dem Buch stand die Seite 751, die in seinem fehlte. Der Bibliothekar Dr. Armitage sah ihm über die Schulter und las mit. Ihm wurde eiskalt. Dann sagte Wilbur: »ich muss das Buch mit heimnehmen.«",
  "sternzeit": null,
  "schritte": [
@@ -86,5 +86,5 @@
   "titel": "Necronomicon",
   "text": "Ein Buch, das es nicht gibt. Lovecraft hat es erfunden, aber so genau beschrieben, dass bis heute Leute in Bibliotheken danach fragen."
  },
- "bildLoesung": "buecher/lovecraft/bilder/du_05b_der-wachhund.svg"
+ "bildLoesung": "buecher/lovecraft/bilder/du_05b_der-wachhund.webp"
 }

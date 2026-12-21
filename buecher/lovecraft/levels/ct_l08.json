@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Eine alte Zeitung",
  "buch": "Der Ruf des Cthulhu (H. P. Lovecraft)",
- "bild": "buecher/lovecraft/bilder/ct_08_eine-alte-zeitung.svg",
+ "bild": "buecher/lovecraft/bilder/ct_08_eine-alte-zeitung.webp",
  "szene": "Durch reinen Zufall sah Thurston eine alte Zeitung aus Sydney. Sie lag in einem Museum als Papier unter Steinen. Darauf war das Bild einer Figur, fast genau wie die aus dem Sumpf! Der Seemann Johansen war halb im Fieber auf dem Schiff Alert gefunden worden, diese Figur in den Händen. Thurston las die Daten. Am 1. März Sturm und Erdbeben. Am 23. März ging Johansens Mannschaft auf einer unbekannten Insel an Land. Am 2. April wieder ein Sturm. Diese Tage kannte er doch! Es waren die Tage von Wilcox.",
  "sternzeit": null,
  "schritte": [
@@ -100,5 +100,5 @@
   "titel": "Datumsgrenze",
   "text": "Eine gedachte Linie im Pazifik. Wer sie überquert, springt im Kalender um einen Tag. Darum war es bei den Seeleuten schon der 1. März, als in Amerika noch der 28. Februar war. Das steht auch im Buch."
  },
- "bildLoesung": "buecher/lovecraft/bilder/ct_08b_die-alert.svg"
+ "bildLoesung": "buecher/lovecraft/bilder/ct_08b_die-alert.webp"
 }

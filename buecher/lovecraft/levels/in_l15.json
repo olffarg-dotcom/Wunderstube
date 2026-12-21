@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Der Stammbaum",
  "buch": "Schatten über Innsmouth (H. P. Lovecraft)",
- "bild": "buecher/lovecraft/bilder/in_15_der-stammbaum.svg",
+ "bild": "buecher/lovecraft/bilder/in_15_der-stammbaum.webp",
  "szene": "Der Reisende wollte nicht mehr an Innsmouth denken. Aber in Arkham, woher die Familie seiner Mutter kam, sah er noch schnell alte Papiere durch. Ein freundlicher Mann half ihm. Die Urgroßmutter sei ein Rätsel, sagte er. Niemand wisse, woher sie kam. Sie hieß Marsh. Der Reisende erschrak. Marsh? Und dann sagte der Mann noch etwas: Er selbst habe die echten Marsh-Augen.",
  "sternzeit": null,
  "schritte": [
@@ -79,5 +79,5 @@
   "titel": "Ahnenforschung",
   "text": "Wer wissen will, von wem er abstammt, sucht in Kirchenbüchern, Urkunden und alten Briefen. Einen Stammbaum zeichnet man oft mit den Ältesten oben."
  },
- "bildLoesung": "buecher/lovecraft/bilder/in_15b_das-zweite-diadem.svg"
+ "bildLoesung": "buecher/lovecraft/bilder/in_15b_das-zweite-diadem.webp"
 }

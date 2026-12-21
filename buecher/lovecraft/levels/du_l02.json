@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Lavinias Kind",
  "buch": "Das Grauen von Dunwich (H. P. Lovecraft)",
- "bild": "buecher/lovecraft/bilder/du_02_lavinias-kind.svg",
+ "bild": "buecher/lovecraft/bilder/du_02_lavinias-kind.webp",
  "szene": "Weit draußen am Hang stand der Hof der Whateleys. Dort wohnte der alte Whateley mit seiner Tochter Lavinia. Die Leute nannten ihn einen Hexer. Am 2. Februar 1913 kam Lavinias Sohn Wilbur zur Welt. In der Nacht davor lärmten die Hügel, und alle Hunde bellten. Wer der Vater war, wusste keiner. Der Großvater prahlte im Laden: »eines Tages werdet ihr Leute ein Kind von Lavinny oben auf dem Sentinel Hill den Namen seines Vaters rufen hören!«",
  "sternzeit": null,
  "schritte": [
@@ -88,5 +88,5 @@
   "titel": "Lichtmess",
   "text": "Der 2. Februar ist ein alter kirchlicher Feiertag. Früher weihte man an diesem Tag die Kerzen für das ganze Jahr. In Amerika ist er auch der Murmeltiertag."
  },
- "bildLoesung": "buecher/lovecraft/bilder/du_02b_der-junge-leser.svg"
+ "bildLoesung": "buecher/lovecraft/bilder/du_02b_der-junge-leser.webp"
 }

@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Ankunft",
  "buch": "Schatten über Innsmouth (H. P. Lovecraft)",
- "bild": "buecher/lovecraft/bilder/in_04_ankunft.svg",
+ "bild": "buecher/lovecraft/bilder/in_04_ankunft.webp",
  "szene": "Am nächsten Morgen um zehn ratterte der Bus heran, klein, grau und schmutzig. Alle Leute auf dem Platz gingen schnell weg. Der Fahrer hieß Joe Sargent. Er hatte vorquellende Augen, die nie blinzelten, und tiefe Falten am Hals. Er schlurfte, und er roch nach Fisch. Der Reisende war der einzige Fahrgast. Er setzte sich weit nach hinten und sah aus dem Fenster.",
  "sternzeit": null,
  "schritte": [
@@ -88,5 +88,5 @@
   "titel": "Salzmarsch",
   "text": "Flaches Land am Meer, das bei Flut immer wieder überschwemmt wird. Dort wachsen nur Pflanzen, die Salz vertragen. Durch die Marsch ziehen sich Wasserrinnen, die Priele."
  },
- "bildLoesung": "buecher/lovecraft/bilder/in_04b_die-kirchentuer.svg"
+ "bildLoesung": "buecher/lovecraft/bilder/in_04b_die-kirchentuer.webp"
 }

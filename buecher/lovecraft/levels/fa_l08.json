@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Sechs Männer am Brunnen",
  "buch": "Die Farbe aus dem All (H. P. Lovecraft)",
- "bild": "buecher/lovecraft/bilder/fa_08_sechs-maenner-am-brunnen.svg",
+ "bild": "buecher/lovecraft/bilder/fa_08_sechs-maenner-am-brunnen.webp",
  "szene": "Noch am selben Tag ging Ammi zur Polizei. Sechs Männer fuhren mit ihm zurück, darunter ein Arzt und ein Tierarzt. Sie schöpften den Brunnen aus. Unten fanden sie, was von Merwin und Zenas geblieben war. Einer stieß mit der Stange in den Schlamm und fand keinen Grund. Dann wurde es Nacht, und alle gingen ins Haus. Da begann der Brunnen zu leuchten! Draußen scheuten die Pferde. Der Kutscher wollte zur Tür hinaus. Ammi musste ihn zurückhalten.",
  "sternzeit": null,
  "schritte": [
@@ -86,5 +86,5 @@
   "titel": "Brunnenschwengel",
   "text": "Ein langer Balken auf einem Pfosten, wie eine Wippe. An einem Ende hängt der Eimer, am anderen ein Gewicht. So zieht man Wasser fast ohne Mühe hoch."
  },
- "bildLoesung": "buecher/lovecraft/bilder/fa_08b_der-strahl.svg"
+ "bildLoesung": "buecher/lovecraft/bilder/fa_08b_der-strahl.webp"
 }

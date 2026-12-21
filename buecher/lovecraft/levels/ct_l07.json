@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Thurston besucht Wilcox",
  "buch": "Der Ruf des Cthulhu (H. P. Lovecraft)",
- "bild": "buecher/lovecraft/bilder/ct_07_thurston-besucht-wilcox.svg",
+ "bild": "buecher/lovecraft/bilder/ct_07_thurston-besucht-wilcox.webp",
  "szene": "Thurston wollte dem Bildhauer die Meinung sagen. Bestimmt hatte Wilcox den alten Professor getäuscht! Er fand ihn bei der Arbeit, zart, dunkel und ein wenig ungepflegt. Überall standen Figuren aus Ton. Sie waren wirklich gut. Thurston sagte, wer er war, und brachte Wilcox vorsichtig zum Reden. Wilcox erzählte von den Träumen, als sähe er sie noch vor sich: eine feuchte Stadt aus grünem Stein, deren Geometrie »ganz falsch« war. War er ein Schwindler?",
  "sternzeit": null,
  "schritte": [
@@ -87,5 +87,5 @@
   "titel": "Providence",
   "text": "Die Hauptstadt des kleinen US-Bundesstaats Rhode Island. Lovecraft wurde hier geboren und lebte fast sein ganzes Leben in der Stadt. Das Haus von Wilcox, das Fleur-de-Lys-Gebäude, gibt es wirklich."
  },
- "bildLoesung": "buecher/lovecraft/bilder/ct_07b_die-steile-gasse.svg"
+ "bildLoesung": "buecher/lovecraft/bilder/ct_07b_die-steile-gasse.webp"
 }
