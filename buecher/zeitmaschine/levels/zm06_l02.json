@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Die Galerie ins Dunkel",
  "buch": "Die Zeitmaschine (H. G. Wells)",
- "bild": "buecher/zeitmaschine/bilder/zm06_02_die-galerie-ins-dunkel.svg",
+ "bild": "buecher/zeitmaschine/bilder/zm06_02_die-galerie-ins-dunkel.webp",
  "szene": "In einer riesigen Galerie standen große, alte Maschinen. Der Zeitreisende liebte Maschinen. Vielleicht konnte er ihre Rätsel lösen und so Schutz vor den Morlocken finden. Langsam ging er die Galerie hinunter. Er merkte nicht, dass es immer dunkler wurde. Erst Weenas Angst machte ihn aufmerksam. Plötzlich drückte sie sich eng an seine Seite.",
  "sternzeit": null,
  "schritte": [
@@ -134,5 +134,5 @@
   "titel": "Signalstube",
   "text": "So hieß ein Stellwerk der Eisenbahn. Dort stellte man mit langen Hebeln Weichen und Signale. Sachinfo†."
  },
- "bildLoesung": "buecher/zeitmaschine/bilder/zm06_02b_der-hebel.svg"
+ "bildLoesung": "buecher/zeitmaschine/bilder/zm06_02b_der-hebel.webp"
 }

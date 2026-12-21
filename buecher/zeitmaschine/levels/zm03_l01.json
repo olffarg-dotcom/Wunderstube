@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Ein Garten ohne Hecken",
  "buch": "Die Zeitmaschine (H. G. Wells)",
- "bild": "buecher/zeitmaschine/bilder/zm03_01_abend-auf-dem-huegel.svg",
+ "bild": "buecher/zeitmaschine/bilder/zm03_01_abend-auf-dem-huegel.webp",
  "szene": "Am Abend stieg der Zeitreisende auf einen Hügel, um weit über das Land zu sehen. Die kleinen Zifferblätter seiner Maschine zeigten das Jahr 802 701 nach Christus. Unterwegs sah er Trümmer: einen riesigen Haufen Granit, mit Aluminium verbunden. Er sah einen kleinen Bau, wie einen Brunnen unter einer Kuppel. Oben setzte er sich auf einen Sitz aus gelbem Metall, die Armlehnen waren Greifenköpfe. Unter ihm lag das Themsetal im Abendgold. Und er begann, sich alles zu erklären.",
  "sternzeit": null,
  "schritte": [
@@ -108,5 +108,5 @@
   "titel": "Greif",
   "text": "Ein Fabeltier mit dem Kopf und den Flügeln eines Adlers und dem Körper eines Löwen. Sachinfo†."
  },
- "bildLoesung": "buecher/zeitmaschine/bilder/zm03_01b_der-kuppelbrunnen.svg"
+ "bildLoesung": "buecher/zeitmaschine/bilder/zm03_01b_der-kuppelbrunnen.webp"
 }

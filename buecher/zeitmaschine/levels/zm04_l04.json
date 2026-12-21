@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Eloi und Morlocken",
  "buch": "Die Zeitmaschine (H. G. Wells)",
- "bild": "buecher/zeitmaschine/bilder/zm04_04_eloi-und-morlocken.svg",
+ "bild": "buecher/zeitmaschine/bilder/zm04_04_eloi-und-morlocken.webp",
  "szene": "Plötzlich fügte sich alles zusammen. Die Brunnen, die flimmernden Türme, die Geister im Zwielicht. Die Bronzetüren und die verschwundene Zeitmaschine. Und die Frage, wer all die Gewänder und Sandalen machte. Die zweite Art Mensch lebte unter der Erde. Aber woran erkannte er das? Und wie war es so weit gekommen?",
  "sternzeit": null,
  "schritte": [
@@ -175,5 +175,5 @@
   "titel": "Höhlenfische",
   "text": "In großen Höhlen, zum Beispiel in der Mammoth Cave in Kentucky (USA), leben Fische ohne Farbe und fast ohne Augen, weil sie nie Licht sehen. Sachinfo†."
  },
- "bildLoesung": "buecher/zeitmaschine/bilder/zm04_04b_weena-lacht.svg"
+ "bildLoesung": "buecher/zeitmaschine/bilder/zm04_04b_weena-lacht.webp"
 }

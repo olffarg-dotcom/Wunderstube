@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Weiße Gestalten im Zwielicht",
  "buch": "Die Zeitmaschine (H. G. Wells)",
- "bild": "buecher/zeitmaschine/bilder/zm04_03_augen-im-dunkel.svg",
+ "bild": "buecher/zeitmaschine/bilder/zm04_03_augen-im-dunkel.webp",
  "szene": "In einer Nacht wachte der Zeitreisende früh auf. Ihm war, als sei gerade ein graues Tier aus dem Zimmer gehuscht. Er ging hinaus, um den Sonnenaufgang zu sehen. Im gespenstischen Halblicht sah er dreimal weiße Gestalten am Hang. Er traute seinen Augen nicht. Ein paar Tage später, an einem heißen Morgen, suchte er Schatten in einer großen Ruine. In einer dunklen Galerie blieb er wie gebannt stehen. Ein Paar leuchtender Augen beobachtete ihn aus dem Dunkel. Er streckte die Hand aus und berührte etwas Weiches. Da schoss etwas Weißes an ihm vorbei ins Sonnenlicht.",
  "sternzeit": null,
  "schritte": [
@@ -111,5 +111,5 @@
   "titel": "Zwielicht",
   "text": "Das halbe Licht am frühen Morgen und am späten Abend, wenn die Sonne unter dem Horizont steht. Dann sieht man Formen, aber kaum Farben. Sachinfo†."
  },
- "bildLoesung": "buecher/zeitmaschine/bilder/zm04_03b_die-leiter-im-schacht.svg"
+ "bildLoesung": "buecher/zeitmaschine/bilder/zm04_03b_die-leiter-im-schacht.webp"
 }

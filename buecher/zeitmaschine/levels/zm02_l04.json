@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Die kleinen Leute",
  "buch": "Die Zeitmaschine (H. G. Wells)",
- "bild": "buecher/zeitmaschine/bilder/zm02_04_die-kleinen-leute.svg",
+ "bild": "buecher/zeitmaschine/bilder/zm02_04_die-kleinen-leute.webp",
  "szene": "Hoch oben in einer runden Öffnung des nächsten Hauses standen Gestalten in weichen Gewändern. Sie hatten den Zeitreisenden gesehen. Dann kamen Stimmen näher. Auf dem Pfad zum Rasen erschien ein kleines Geschöpf, vielleicht vier Fuß hoch. Es war sehr schön und anmutig, aber unbeschreiblich zerbrechlich. Furchtlos kam es auf ihn zu und lachte ihm in die Augen. Bald standen acht oder zehn dieser kleinen Leute um ihn herum. Sie betasteten ihn mit weichen Händen. Und dann griffen ihre kleinen, rosigen Hände nach der Zeitmaschine.",
  "sternzeit": null,
  "schritte": [
@@ -173,5 +173,5 @@
   "titel": "Indolent",
   "text": "Ein altes Fremdwort für träge oder gleichgültig, ohne Lust, sich anzustrengen. Sachinfo†."
  },
- "bildLoesung": "buecher/zeitmaschine/bilder/zm02_04b_die-halle.svg"
+ "bildLoesung": "buecher/zeitmaschine/bilder/zm02_04b_die-halle.webp"
 }

@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Er kehrte nie zurück",
  "buch": "Die Zeitmaschine (H. G. Wells)",
- "bild": "buecher/zeitmaschine/bilder/zm07_05_er-kehrte-nie-zurueck.svg",
+ "bild": "buecher/zeitmaschine/bilder/zm07_05_er-kehrte-nie-zurueck.webp",
  "szene": "Die Sonne wurde wieder golden, der Himmel blau. Die Zeiger liefen rückwärts. Dann umgaben den Zeitreisenden wieder die alten Wände seines Laboratoriums. Er sah Mrs. Watchett noch einmal, aber diesmal rückwärts: Sie glitt mit dem Rücken voran durchs Zimmer. Zitternd stieg er ab. Auf dem Tisch an der Tür lag die Zeitung, das Datum war heute, die Uhr zeigte fast acht. Er hörte Stimmen und Tellerklappern. Er roch gutes Fleisch und öffnete die Tür. »Den Rest wissen Sie«, sagte er zu seinen Gästen. Dann war die Geschichte zu Ende. Und keiner sagte etwas.",
  "sternzeit": null,
  "schritte": [
@@ -155,5 +155,5 @@
   "titel": "H. G. Wells",
   "text": "Herbert George Wells (1866–1946) war ein englischer Schriftsteller. »Die Zeitmaschine« erschien 1895 und war sein erstes großes Buch. Das Wort »Zeitmaschine« ist durch ihn berühmt geworden. Sachinfo†."
  },
- "bildLoesung": "buecher/zeitmaschine/bilder/zm07_05b_zwei-weisse-blumen.svg"
+ "bildLoesung": "buecher/zeitmaschine/bilder/zm07_05b_zwei-weisse-blumen.webp"
 }

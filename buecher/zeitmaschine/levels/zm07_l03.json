@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Der rote Strand",
  "buch": "Die Zeitmaschine (H. G. Wells)",
- "bild": "buecher/zeitmaschine/bilder/zm07_03_der-rote-strand.svg",
+ "bild": "buecher/zeitmaschine/bilder/zm07_03_der-rote-strand.webp",
  "szene": "Weit oben am Hang erklang ein harter Schrei. Etwas wie ein riesiger weißer Schmetterling flatterte zum Himmel hinauf. Der Zeitreisende setzte sich fester in den Sattel. Dann sah er, dass ein rötlicher Felsbrocken ganz in der Nähe langsam auf ihn zukroch. Es war kein Fels. Es war ein riesiges krebsartiges Geschöpf. Da kitzelte etwas an seiner Wange, wie eine Fliege.",
  "sternzeit": null,
  "schritte": [
@@ -110,5 +110,5 @@
   "titel": "Krustentiere",
   "text": "Krebse, Hummer und Krabben gehören dazu. Sie tragen ihr Skelett als harten Panzer außen am Körper. Krebse so groß wie ein Tisch gibt es nicht; die größte heutige Krabbe, die Japanische Riesenkrabbe, hat aber Beine von über drei Metern Spannweite. Sachinfo†."
  },
- "bildLoesung": "buecher/zeitmaschine/bilder/zm07_03b_flucht-durch-die-zeit.svg"
+ "bildLoesung": "buecher/zeitmaschine/bilder/zm07_03b_flucht-durch-die-zeit.webp"
 }

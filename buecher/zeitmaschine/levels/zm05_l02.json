@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Zweihundert Meter in die Tiefe",
  "buch": "Die Zeitmaschine (H. G. Wells)",
- "bild": "buecher/zeitmaschine/bilder/zm05_02_im-schacht.svg",
+ "bild": "buecher/zeitmaschine/bilder/zm05_02_im-schacht.webp",
  "szene": "Der Schacht war vielleicht zweihundert Meter tief. In der Wand steckten Stangen aus Metall. Sie waren für viel kleinere und leichtere Wesen gemacht. Bald taten dem Zeitreisenden Arme und Rücken weh. Plötzlich bog sich eine Stange unter seinem Gewicht. Einen Moment hing er nur an einer Hand. Danach wagte er nicht mehr auszuruhen. Unten stampfte eine Maschine, immer lauter.",
  "sternzeit": null,
  "schritte": [
@@ -126,5 +126,5 @@
   "titel": "Tiefseefische",
   "text": "In der dunklen Tiefe des Meeres haben viele Fische sehr große Augen, die jedes bisschen Licht einfangen. So beschreibt der Zeitreisende auch die Augen der Morlocken. Sachinfo†."
  },
- "bildLoesung": "buecher/zeitmaschine/bilder/zm05_02b_das-schlupfloch.svg"
+ "bildLoesung": "buecher/zeitmaschine/bilder/zm05_02b_das-schlupfloch.webp"
 }

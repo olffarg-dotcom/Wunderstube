@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Die weiße Sphinx",
  "buch": "Die Zeitmaschine (H. G. Wells)",
- "bild": "buecher/zeitmaschine/bilder/zm02_03_die-weisse-sphinx.svg",
+ "bild": "buecher/zeitmaschine/bilder/zm02_03_die-weisse-sphinx.webp",
  "szene": "Anhalten war gefährlich. Solange die Maschine durch die Zeit raste, schlüpfte sie wie ein Dunst durch alles hindurch. Hielt sie aber an, musste sie sich in alles hineinquetschen, was im Weg lag – Molekül für Molekül. Das konnte eine gewaltige Explosion geben. Trotzdem riss der Zeitreisende den Hebel herüber. Die Maschine überschlug sich, und er flog kopfüber durch die Luft. Als er wieder zu sich kam, saß er auf einem kleinen Rasen. Hagel prasselte herab. Und aus dem Nebel ragte eine riesige weiße Gestalt.",
  "sternzeit": null,
  "schritte": [
@@ -16,58 +16,146 @@
     {
      "id": "z1",
      "name": "die weiße Sphinx",
-     "x": 50,
-     "y": 30,
-     "r": 14
+     "x": 35.0,
+     "y": 27.0,
+     "r": 27.0,
+     "flaechen": [
+      {
+       "x": 8,
+       "y": 8,
+       "w": 54,
+       "h": 38
+      }
+     ]
     },
     {
      "id": "z2",
      "name": "die Silberbirke",
-     "x": 78,
-     "y": 32,
-     "r": 7
+     "x": 81.0,
+     "y": 24.5,
+     "r": 19.0,
+     "flaechen": [
+      {
+       "x": 62,
+       "y": 9,
+       "w": 38,
+       "h": 31
+      },
+      {
+       "x": 89,
+       "y": 40,
+       "w": 9,
+       "h": 15
+      }
+     ]
     },
     {
      "id": "z3",
      "name": "der Bronzesockel mit Grünspan",
-     "x": 50,
-     "y": 52,
-     "r": 9
+     "x": 36.5,
+     "y": 49.5,
+     "r": 6.2,
+     "flaechen": [
+      {
+       "x": 10,
+       "y": 46,
+       "w": 53,
+       "h": 7
+      },
+      {
+       "x": 30,
+       "y": 53,
+       "w": 33,
+       "h": 13
+      }
+     ]
     },
     {
      "id": "z4",
      "name": "Rhododendronbüsche mit violetten Blüten",
-     "x": 20,
-     "y": 58,
-     "r": 7
+     "x": 15.0,
+     "y": 60.5,
+     "r": 15.0,
+     "flaechen": [
+      {
+       "x": 0,
+       "y": 51,
+       "w": 30,
+       "h": 19
+      },
+      {
+       "x": 60,
+       "y": 53,
+       "w": 16,
+       "h": 11
+      }
+     ]
     },
     {
      "id": "z5",
      "name": "die umgestürzte Zeitmaschine",
-     "x": 45,
-     "y": 78,
-     "r": 9
+     "x": 43.0,
+     "y": 81.0,
+     "r": 19.6,
+     "flaechen": [
+      {
+       "x": 9,
+       "y": 70,
+       "w": 68,
+       "h": 22
+      },
+      {
+       "x": 30,
+       "y": 66,
+       "w": 40,
+       "h": 4
+      }
+     ]
     },
     {
      "id": "z6",
      "name": "die Hagelwolke",
-     "x": 30,
-     "y": 10,
-     "r": 8
+     "x": 50.0,
+     "y": 4.0,
+     "r": 7.1,
+     "flaechen": [
+      {
+       "x": 0,
+       "y": 0,
+       "w": 100,
+       "h": 8
+      }
+     ]
     }
    ],
    "stoerer": [
     {
      "name": "ein Weg",
-     "x": 80,
-     "y": 85,
-     "r": 5
+     "x": 88.5,
+     "y": 72.0,
+     "r": 11.5,
+     "flaechen": [
+      {
+       "x": 77,
+       "y": 64,
+       "w": 23,
+       "h": 16
+      }
+     ]
     },
     {
      "name": "eine Laterne",
-     "x": 12,
-     "y": 30,
-     "r": 5
+     "x": 85.2,
+     "y": 52.0,
+     "r": 3.2,
+     "flaechen": [
+      {
+       "x": 82,
+       "y": 42,
+       "w": 6.5,
+       "h": 20
+      }
+     ]
     }
    ],
    "freiflaechen": [],
@@ -109,5 +197,5 @@
   "titel": "Sphinx",
   "text": "Ein Fabelwesen mit Löwenkörper und Menschenkopf. Die bekannteste Sphinx liegt in Ägypten bei den Pyramiden von Gizeh. Die Sphinx im Buch hat dazu noch Flügel. Sachinfo†."
  },
- "bildLoesung": "buecher/zeitmaschine/bilder/zm02_03b_sonne-nach-dem-hagel.svg"
+ "bildLoesung": "buecher/zeitmaschine/bilder/zm02_03b_sonne-nach-dem-hagel.webp"
 }

@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Das erste Feuer",
  "buch": "Die Zeitmaschine (H. G. Wells)",
- "bild": "buecher/zeitmaschine/bilder/zm06_04_das-erste-feuer.svg",
+ "bild": "buecher/zeitmaschine/bilder/zm06_04_das-erste-feuer.webp",
  "szene": "Als die Sonne sank, verließen sie den Palast. Der Zeitreisende wollte noch vor der Nacht durch den Wald und morgen früh bei der Sphinx sein. Unterwegs sammelte er Holz und trockenes Gras. Aber Weena war müde, und es ging langsam. Erst tief in der Nacht erreichten sie den Wald. Da sah er hinter sich unter den schwarzen Büschen drei kauernde Gestalten. Er warf sein Holz hin und zündete es an. So, dachte er, würde er die Verfolger blenden.",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Waldbrand",
   "text": "Schon ein kleines Feuer kann bei Trockenheit einen ganzen Wald anzünden. Im Buch hatte es seit einer Woche nicht geregnet. Darum macht man im Wald kein Feuer. Sachinfo†."
  },
- "bildLoesung": "buecher/zeitmaschine/bilder/zm06_04b_die-feuerlinie.svg"
+ "bildLoesung": "buecher/zeitmaschine/bilder/zm06_04b_die-feuerlinie.webp"
 }

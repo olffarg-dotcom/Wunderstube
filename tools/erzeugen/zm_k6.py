@@ -48,3 +48,9 @@ T[5] = dict(schritte=[
    (3, 5, 'F', 'Feuer'), (2, 4, 'F', 'Feuer'), (1, 6, 'B', 'Dichte Bäume†'), (1, 2, 'B', 'Dichte Bäume†'), (2, 2, 'B', 'Dichte Bäume†'),
    (4, 3, 'F', 'Feuer'), (5, 3, 'F', 'Feuer'), (5, 1, 'F', 'Feuer')],
   2, '† Halte dich ganz links, bis die Flammen hinter dir liegen, dann geh zum Hügel.', '† Wald frei gezeichnet')])
+# Tippflächen nach dem echten Bild zm06_01_das-museum
+tippflaechen(T[1], [
+  ('das Skelett eines Riesenfaultiers', [(0, 44, 55, 83), (38, 39, 55, 44)]), ('sein Schädel im Staub', (23, 83, 44, 93)),
+  ('das Skelett eines Brontosaurus', [(43, 13, 85, 39), (56, 39, 85, 56)]), ('ein schräger Glaskasten', (82, 61, 100, 80)),
+  ('Rohrfäden mit Fossilien', (91, 37, 100, 59)), ('Weena mit einem versteinerten Seeigel', (66, 64, 80, 92))],
+  [('ein Stuhl', (77, 53, 88, 61)), ('ein Bild an der Wand', (17, 32, 26, 44))])

@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Der Sonnenuntergang der Menschheit",
  "buch": "Die Zeitmaschine (H. G. Wells)",
- "bild": "buecher/zeitmaschine/bilder/zm03_02_sonnenuntergang.svg",
+ "bild": "buecher/zeitmaschine/bilder/zm03_02_sonnenuntergang.webp",
  "szene": "Der rote Sonnenuntergang brachte den Zeitreisenden auf einen Gedanken. Er war zur Menschheit in ihrem Untergang gekommen. Die Menschen hatten die Natur besiegt. Es gab keine Gefahr mehr, keine Krankheit und keine Not. Aber was wird aus einem Menschen, der nichts mehr fürchten muss? Wozu braucht er dann noch Kraft und Klugheit?",
  "sternzeit": null,
  "schritte": [
@@ -108,5 +108,5 @@
   "titel": "Schleifstein",
   "text": "Ein harter, runder Stein, an dem man Messer und Werkzeuge scharf macht. Der Zeitreisende meint: Not und Mühe halten den Menschen scharf wie ein Messer. Sachinfo†."
  },
- "bildLoesung": "buecher/zeitmaschine/bilder/zm03_02b_tanz-im-sonnenschein.svg"
+ "bildLoesung": "buecher/zeitmaschine/bilder/zm03_02b_tanz-im-sonnenschein.webp"
 }

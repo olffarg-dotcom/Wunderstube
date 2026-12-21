@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Die Brunnen ohne Wasser",
  "buch": "Die Zeitmaschine (H. G. Wells)",
- "bild": "buecher/zeitmaschine/bilder/zm04_01_der-brunnen.svg",
+ "bild": "buecher/zeitmaschine/bilder/zm04_01_der-brunnen.webp",
  "szene": "Von jedem Hügel aus sah der Zeitreisende dasselbe: glänzende Paläste, blühende Bäume, silbernes Wasser. Aber ihm fielen auch runde Brunnen auf, mit Bronze eingefasst und von kleinen Kuppeln überdacht. Manche schienen sehr tief zu sein. Er setzte sich an den Rand eines Brunnens und blickte hinunter. Dann machte er ein paar Versuche.",
  "sternzeit": null,
  "schritte": [
@@ -138,5 +138,5 @@
   "titel": "Ventilation",
   "text": "Ein Fremdwort für Lüftung. Wo Menschen unter der Erde arbeiten, etwa in Bergwerken, muss frische Luft hinuntergepumpt werden. Sachinfo†."
  },
- "bildLoesung": "buecher/zeitmaschine/bilder/zm04_01b_flimmernde-tuerme.svg"
+ "bildLoesung": "buecher/zeitmaschine/bilder/zm04_01b_flimmernde-tuerme.webp"
 }

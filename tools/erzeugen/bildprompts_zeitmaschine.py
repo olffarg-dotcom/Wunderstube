@@ -30,6 +30,8 @@ FIG = {
              "the light; never in full light, never detailed, never frightening close-ups"),
  'maschine': ("the Time Machine: a squat, delicate frame of polished brass and nickel with parts of ivory and twisted rods of rock crystal, "
               "a leather saddle in the middle, two small levers in front of the saddle, a small panel with four little round dials; it stands on two low curved brass runners; no wheels, no spoked rings, no circular hoops"),
+ 'sphinx': ("the White Sphinx: a colossal, weathered sphinx of white marble with large outspread bird wings, as if hovering, "
+            "resting on a tall pedestal of verdigris-green bronze with deep framed panels; never an Egyptian sphinx without wings"),
  'filby': "Filby, an argumentative Victorian gentleman with red hair, in evening dress",
 }
 REF = {k: f'ref_{k}' for k in ('zeitreisender', 'weena', 'eloi', 'maschine')}
@@ -42,7 +44,7 @@ REF_TEXT = {
 ERKENNE = [('zeitreisender', r'\bMann\b|Mannes\b|Männerhand|Erzählenden'), ('weena', r'Mädchen'),
            ('eloi', r'kleine Leute|kleinen Leute|kindgroße|zierliche Menschen|zierlichen Menschen|kleines Wesen'),
            ('morlock', r'große[n]? Augen|glänzende Augen|leuchtende[n]? Augen|bleiche[n]? Gestalten'),
-           ('maschine', r'Zeitmaschine|Maschine aus Messing|Sattel'), ('filby', r'rothaarig')]
+           ('maschine', r'Zeitmaschine|Maschine aus Messing|Sattel'), ('sphinx', r'Sphinx'), ('filby', r'rothaarig')]
 # Ausnahmen: Figurenliste je Bild von Hand
 FIGUREN = {'zm01_03_das-laboratorium': ['zeitreisender', 'maschine'], 'zm07_05_er-kehrte-nie-zurueck': [], 'zm01_02_das-modell': [], 'zm01_01b_die-wetterkurve': []}
 SONDER = {

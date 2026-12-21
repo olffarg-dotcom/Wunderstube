@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Streichhölzer und Kampfer",
  "buch": "Die Zeitmaschine (H. G. Wells)",
- "bild": "buecher/zeitmaschine/bilder/zm06_03_der-tanz-im-museum.svg",
+ "bild": "buecher/zeitmaschine/bilder/zm06_03_der-tanz-im-museum.webp",
  "szene": "Der Zeitreisende kam in einen Saal voller brauner Fetzen. Es waren einmal Bücher gewesen. Er dachte an seine eigenen siebzehn Aufsätze über die Optik. Dann stieg er eine breite Treppe hinauf. Oben war eine Galerie für Chemie, gut erhalten. Hier hoffte er etwas Nützliches zu finden. Er ging zu jedem heilen Glaskasten. Den ganzen Nachmittag durchsuchte er den Palast.",
  "sternzeit": null,
  "schritte": [
@@ -101,5 +101,5 @@
   "titel": "Kampfer",
   "text": "Ein weißer, stark riechender Stoff aus dem Holz des Kampferbaums. Er brennt hell und rußig. Früher legte man ihn gegen Motten in den Kleiderschrank. Sachinfo†."
  },
- "bildLoesung": "buecher/zeitmaschine/bilder/zm06_03b_die-kampferflasche.svg"
+ "bildLoesung": "buecher/zeitmaschine/bilder/zm06_03b_die-kampferflasche.webp"
 }

@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Im Dunkel",
  "buch": "Die Zeitmaschine (H. G. Wells)",
- "bild": "buecher/zeitmaschine/bilder/zm06_05_im-dunkel.svg",
+ "bild": "buecher/zeitmaschine/bilder/zm06_05_im-dunkel.webp",
  "szene": "Kleine Hände zerrten am Rock des Zeitreisenden. Weena zitterte und wurde ganz still. Er setzte sie ab und strich ein Streichholz an. Die weißen Rücken der Morlocken flohen zwischen die Bäume. Weena lag reglos an seinen Füßen. Er zündete ein Stück Kampfer an, hob sie auf – und merkte: Er hatte die Richtung verloren. Also baute er ein Feuer und setzte sich daneben. Der Rauch machte ihn schwer. Er nickte ein. Als er aufwachte, war alles dunkel. Das Feuer war aus. Die Streichholzschachtel war fort. Und die Morlocken waren über ihm.",
  "sternzeit": null,
  "schritte": [
@@ -185,5 +185,5 @@
   "titel": "Erinnerung an Weena",
   "text": "Weena ist im Buch die einzige Figur der fernen Zukunft mit einem Namen. Die zwei welken Blumen aus ihrer Hand sind das einzige Ding, das der Zeitreisende aus der Zukunft mitbringt. Sachinfo†."
  },
- "bildLoesung": "buecher/zeitmaschine/bilder/zm06_05b_ueber-die-asche.svg"
+ "bildLoesung": "buecher/zeitmaschine/bilder/zm06_05b_ueber-die-asche.webp"
 }

@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Spuren am Sockel",
  "buch": "Die Zeitmaschine (H. G. Wells)",
- "bild": "buecher/zeitmaschine/bilder/zm03_04_spuren-am-sockel.svg",
+ "bild": "buecher/zeitmaschine/bilder/zm03_04_spuren-am-sockel.webp",
  "szene": "Am Morgen hüpften Spatzen um den Zeitreisenden. Im hellen Tageslicht konnte er wieder klar denken. »Ruhig und geduldig sein«, sagte er sich. Wahrscheinlich hatte man die Maschine nur fortgenommen. Er musste ihr Versteck finden. Also untersuchte er den Rasen genau. Und er fand Spuren.",
  "sternzeit": null,
  "schritte": [
@@ -134,5 +134,5 @@
   "titel": "Faultier",
   "text": "Ein langsames Tier aus Mittel- und Südamerika, das kopfüber in den Bäumen hängt und lange, gebogene Krallen hat. Sachinfo†."
  },
- "bildLoesung": "buecher/zeitmaschine/bilder/zm03_04b_die-bronzetuer.svg"
+ "bildLoesung": "buecher/zeitmaschine/bilder/zm03_04b_die-bronzetuer.webp"
 }

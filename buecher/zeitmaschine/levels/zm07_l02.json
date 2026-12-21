@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Die Zifferblätter",
  "buch": "Die Zeitmaschine (H. G. Wells)",
- "bild": "buecher/zeitmaschine/bilder/zm07_02_die-zifferblaetter.svg",
+ "bild": "buecher/zeitmaschine/bilder/zm07_02_die-zifferblaetter.webp",
  "szene": "Der Zeitreisende saß schief im Sattel und klammerte sich an die schwankende Maschine. Als er endlich auf die Zifferblätter sah, erschrak er. Er hatte die Hebel nicht umgekehrt. Die Maschine fuhr weiter in die Zukunft, schneller als je zuvor. Tag und Nacht wurden wieder langsamer. Die Sonne wurde breiter und röter und ging nicht mehr unter. Der Mond war verschwunden. Endlich hielt er an. Er stand an einem öden Strand.",
  "sternzeit": null,
  "schritte": [
@@ -128,5 +128,5 @@
   "titel": "Die Sonne in ferner Zukunft",
   "text": "Wells dachte, die Erde würde irgendwann stehen bleiben und die Sonne rot und kühl werden. Heute nimmt man an, dass die Sonne in etwa fünf Milliarden Jahren zu einem riesigen Roten Riesen anschwillt. Sachinfo†."
  },
- "bildLoesung": "buecher/zeitmaschine/bilder/zm07_02b_die-rote-sonne.svg"
+ "bildLoesung": "buecher/zeitmaschine/bilder/zm07_02b_die-rote-sonne.webp"
 }

@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Als die Nacht kam",
  "buch": "Die Zeitmaschine (H. G. Wells)",
- "bild": "buecher/zeitmaschine/bilder/zm05_05_unter-fremden-sternen.svg",
+ "bild": "buecher/zeitmaschine/bilder/zm05_05_unter-fremden-sternen.webp",
  "szene": "Jetzt fühlte sich der Zeitreisende wie ein Tier in einer Falle. Er fürchtete den Neumond. Jede Nacht wurde es länger dunkel. Jetzt verstand er die Angst der Eloi vor dem Dunkel. Er wollte sich wenigstens verteidigen. Er brauchte eine Festung zum Schlafen. Abends nahm er Weena auf die Schultern und machte sich auf den Weg zum grünen Porzellanpalast. Unterwegs pflückte Weena Blumen und steckte sie ihm in die Taschen. Als es dunkel wurde, lag ein großer, schwarzer Wald vor ihnen.",
  "sternzeit": null,
  "schritte": [
@@ -175,5 +175,5 @@
   "titel": "Der wandernde Himmelspol",
   "text": "Die Erdachse taumelt ganz langsam wie ein Kreisel. Der Zeitreisende sagt, dieser Kreis sei auf seiner Reise nur vierzigmal durchlaufen worden. Heute rechnet man mit etwa 26 000 Jahren für einen Umlauf; bis zum Jahr 802 701 wären das eher rund 31. Sachinfo†."
  },
- "bildLoesung": "buecher/zeitmaschine/bilder/zm05_05b_zwei-welke-blumen.svg"
+ "bildLoesung": "buecher/zeitmaschine/bilder/zm05_05b_zwei-welke-blumen.webp"
 }

@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Die Maschine ist fort!",
  "buch": "Die Zeitmaschine (H. G. Wells)",
- "bild": "buecher/zeitmaschine/bilder/zm03_03_der-leere-rasen.svg",
+ "bild": "buecher/zeitmaschine/bilder/zm03_03_der-leere-rasen.webp",
  "szene": "Hell stieg der Mond im Nordosten auf. Eine Eule huschte lautlos vorbei. Der Zeitreisende wollte hinuntergehen und einen Schlafplatz suchen. Da sah er im Mondlicht die weiße Sphinx, die Silberbirke, die Rhododendren und den kleinen Rasen. Er sah noch einmal hin. Nein, das war nicht der Rasen. Doch, er war es. Das bleiche Gesicht der Sphinx blickte darauf. Die Zeitmaschine war fort!",
  "sternzeit": null,
  "schritte": [
@@ -138,5 +138,5 @@
   "titel": "Meile",
   "text": "Eine englische Meile misst etwa 1,6 Kilometer. Zwei Meilen in zehn Minuten wären über 19 Kilometer in der Stunde – ein schneller Lauf, besonders für einen Mann, der sagt: »Ich bin kein junger Mann mehr.« Sachinfo†."
  },
- "bildLoesung": "buecher/zeitmaschine/bilder/zm03_03b_streichholz-im-schlafsaal.svg"
+ "bildLoesung": "buecher/zeitmaschine/bilder/zm03_03b_streichholz-im-schlafsaal.webp"
 }

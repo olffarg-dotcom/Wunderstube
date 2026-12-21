@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Der grüne Palast in der Ferne",
  "buch": "Die Zeitmaschine (H. G. Wells)",
- "bild": "buecher/zeitmaschine/bilder/zm05_01_der-gruene-palast.svg",
+ "bild": "buecher/zeitmaschine/bilder/zm05_01_der-gruene-palast.webp",
  "szene": "Der Zeitreisende wusste: Nur in der Unterwelt würde er seine Maschine wiederfinden. Aber zwei Tage lang drückte er sich davor. Die bleichen Wesen waren ihm unheimlich. Sie hatten die Farbe von Würmern, wie man sie in Museen in Spiritus sieht. Er wanderte weit ins Land hinein. Da sah er in der Ferne einen gewaltigen grünen Bau, größer als alle Paläste, die er kannte. Er wollte ihn erforschen. Doch am nächsten Morgen gab er sich einen Ruck.",
  "sternzeit": null,
  "schritte": [
@@ -108,5 +108,5 @@
   "titel": "Combe Wood und Banstead",
   "text": "Orte südwestlich und südlich von London, die es wirklich gibt. Wells kannte die Gegend gut. Der Zeitreisende wandert also durch die Landschaft um London, nur 800 000 Jahre später. Sachinfo†."
  },
- "bildLoesung": "buecher/zeitmaschine/bilder/zm05_01b_adieu-weena.svg"
+ "bildLoesung": "buecher/zeitmaschine/bilder/zm05_01b_adieu-weena.webp"
 }

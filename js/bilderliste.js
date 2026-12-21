@@ -1,6 +1,6 @@
 // AUTOMATISCH ERZEUGT von tools/bilderliste.mjs – nicht von Hand ändern
 window.BILDERLISTE = {
- "erzeugt": "2026-12-21 11:26",
+ "erzeugt": "2026-12-21 11:34",
  "quellen": [
   "bildprompts-k01-k02.md",
   "bildprompts-k03.md",
@@ -8093,7 +8093,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 402,
    "ordner": "buecher/zeitmaschine/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "zm02_01b_wie-eine-rakete",
@@ -8106,7 +8106,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 402,
    "ordner": "buecher/zeitmaschine/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "zm02_02_tag-und-nacht",
@@ -8119,7 +8119,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 402,
    "ordner": "buecher/zeitmaschine/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "zm02_02b_schnee-und-fruehling",
@@ -8132,20 +8132,20 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 402,
    "ordner": "buecher/zeitmaschine/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "zm02_03_die-weisse-sphinx",
    "info": "Referenzbilder: ref_maschine · Zeitmaschine Kapitel 2",
    "notiz": "",
-   "prompt": "19th-century wood engraving illustration in the style of classic scientific-romance book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (warm lamplight amber and mahogany brown for the Victorian rooms; faded marble white, verdigris green, soft violet and pale gold for the overgrown garden world of the far future; deep dull red for the dying sun), warm aged-paper tone in the highlights. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Use the uploaded images as references for the characters and the machine. Characters and objects: (1) the Time Machine: a squat, delicate frame of polished brass and nickel with parts of ivory and twisted rods of rock crystal, a leather saddle in the middle, two small levers in front of the saddle, a small panel with four little round dials; it stands on two low curved brass runners; no wheels, no spoked rings, no circular hoops. Scene (described in German): im grauen Hagelschauer ragt eine riesige, verwitterte geflügelte Sphinx aus weißem Marmor auf einem grünspanigen Bronzesockel über violetten Rhododendren auf, davor liegt die umgestürzte Zeitmaschine im Gras. This is a hidden-object picture: each of the following must be clearly visible, well separated from the others and easy to point at (named in German): die weiße Sphinx; die Silberbirke; der Bronzesockel mit Grünspan; Rhododendronbüsche mit violetten Blüten; die umgestürzte Zeitmaschine; die Hagelwolke; ein Weg; eine Laterne. Camera and lighting as the scene suggests; one clear main subject, the background simple. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, corpses, gore, horror, skeletons of humans, detailed monsters, steampunk gadgets and goggles, rockets, spaceships, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces, cluttered composition.",
+   "prompt": "19th-century wood engraving illustration in the style of classic scientific-romance book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (warm lamplight amber and mahogany brown for the Victorian rooms; faded marble white, verdigris green, soft violet and pale gold for the overgrown garden world of the far future; deep dull red for the dying sun), warm aged-paper tone in the highlights. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Use the uploaded images as references for the characters and the machine. Characters and objects: (1) the Time Machine: a squat, delicate frame of polished brass and nickel with parts of ivory and twisted rods of rock crystal, a leather saddle in the middle, two small levers in front of the saddle, a small panel with four little round dials; it stands on two low curved brass runners; no wheels, no spoked rings, no circular hoops; (2) the White Sphinx: a colossal, weathered sphinx of white marble with large outspread bird wings, as if hovering, resting on a tall pedestal of verdigris-green bronze with deep framed panels; never an Egyptian sphinx without wings. Scene (described in German): im grauen Hagelschauer ragt eine riesige, verwitterte geflügelte Sphinx aus weißem Marmor auf einem grünspanigen Bronzesockel über violetten Rhododendren auf, davor liegt die umgestürzte Zeitmaschine im Gras. This is a hidden-object picture: each of the following must be clearly visible, well separated from the others and easy to point at (named in German): die weiße Sphinx; die Silberbirke; der Bronzesockel mit Grünspan; Rhododendronbüsche mit violetten Blüten; die umgestürzte Zeitmaschine; die Hagelwolke; ein Weg; eine Laterne. Camera and lighting as the scene suggests; one clear main subject, the background simple. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, corpses, gore, horror, skeletons of humans, detailed monsters, steampunk gadgets and goggles, rockets, spaceships, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces, cluttered composition.",
    "quelle": "bildprompts-zeitmaschine.md",
    "stand": "16.12.2026 (Entwurf)",
    "abschnitt": "Kapitel 2 – Ankunft im Jahr 802 701",
    "art": "Szene",
    "kapitel": 402,
    "ordner": "buecher/zeitmaschine/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "zm02_03b_sonne-nach-dem-hagel",
@@ -8158,20 +8158,20 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 402,
    "ordner": "buecher/zeitmaschine/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "zm02_04_die-kleinen-leute",
    "info": "Referenzbilder: ref_zeitreisender, ref_eloi · Zeitmaschine Kapitel 2",
    "notiz": "",
-   "prompt": "19th-century wood engraving illustration in the style of classic scientific-romance book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (warm lamplight amber and mahogany brown for the Victorian rooms; faded marble white, verdigris green, soft violet and pale gold for the overgrown garden world of the far future; deep dull red for the dying sun), warm aged-paper tone in the highlights. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Use the uploaded images as references for the characters and the machine. Characters and objects: (1) the Time Traveller, a lean Victorian gentleman scientist of about forty, usually pale face, grey eyes, thin bony hands, short dark hair and clean-shaven face, dark frock coat, waistcoat, white shirt with a soft collar, no hat; (2) the little people of the year 802,701 (Eloi), slight, graceful, about four feet tall, all with the same soft faces, curly hair, small ears, small red mouths, pointed chins and large mild eyes, soft tunics in bright colours (purple, saffron, sea green) with leather belts and sandals, legs bare to the knee, flowers in their hair. Scene (described in German): auf einem Rasen vor der weißen Sphinx umringen acht oder zehn zierliche, kindgroße Menschen in bunten, weichen Tuniken einen großen Mann in schmutziger Kleidung des 19. Jahrhunderts, ein kleines Wesen in purpurner Tunika greift lachend nach seiner Hand. Camera and lighting as the scene suggests; one clear main subject, the background simple. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, corpses, gore, horror, skeletons of humans, detailed monsters, steampunk gadgets and goggles, rockets, spaceships, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces, cluttered composition.",
+   "prompt": "19th-century wood engraving illustration in the style of classic scientific-romance book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (warm lamplight amber and mahogany brown for the Victorian rooms; faded marble white, verdigris green, soft violet and pale gold for the overgrown garden world of the far future; deep dull red for the dying sun), warm aged-paper tone in the highlights. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Use the uploaded images as references for the characters and the machine. Characters and objects: (1) the Time Traveller, a lean Victorian gentleman scientist of about forty, usually pale face, grey eyes, thin bony hands, short dark hair and clean-shaven face, dark frock coat, waistcoat, white shirt with a soft collar, no hat; (2) the little people of the year 802,701 (Eloi), slight, graceful, about four feet tall, all with the same soft faces, curly hair, small ears, small red mouths, pointed chins and large mild eyes, soft tunics in bright colours (purple, saffron, sea green) with leather belts and sandals, legs bare to the knee, flowers in their hair; (3) the White Sphinx: a colossal, weathered sphinx of white marble with large outspread bird wings, as if hovering, resting on a tall pedestal of verdigris-green bronze with deep framed panels; never an Egyptian sphinx without wings. Scene (described in German): auf einem Rasen vor der weißen Sphinx umringen acht oder zehn zierliche, kindgroße Menschen in bunten, weichen Tuniken einen großen Mann in schmutziger Kleidung des 19. Jahrhunderts, ein kleines Wesen in purpurner Tunika greift lachend nach seiner Hand. Camera and lighting as the scene suggests; one clear main subject, the background simple. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, corpses, gore, horror, skeletons of humans, detailed monsters, steampunk gadgets and goggles, rockets, spaceships, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces, cluttered composition.",
    "quelle": "bildprompts-zeitmaschine.md",
    "stand": "16.12.2026 (Entwurf)",
    "abschnitt": "Kapitel 2 – Ankunft im Jahr 802 701",
    "art": "Szene",
    "kapitel": 402,
    "ordner": "buecher/zeitmaschine/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "zm02_04b_die-halle",
@@ -8184,7 +8184,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 402,
    "ordner": "buecher/zeitmaschine/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "zm03_01_abend-auf-dem-huegel",
@@ -8197,7 +8197,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 403,
    "ordner": "buecher/zeitmaschine/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "zm03_01b_der-kuppelbrunnen",
@@ -8210,7 +8210,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 403,
    "ordner": "buecher/zeitmaschine/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "zm03_02_sonnenuntergang",
@@ -8223,7 +8223,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 403,
    "ordner": "buecher/zeitmaschine/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "zm03_02b_tanz-im-sonnenschein",
@@ -8236,20 +8236,20 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 403,
    "ordner": "buecher/zeitmaschine/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "zm03_03_der-leere-rasen",
    "info": "Referenzbilder: ref_zeitreisender · Zeitmaschine Kapitel 3",
    "notiz": "",
-   "prompt": "19th-century wood engraving illustration in the style of classic scientific-romance book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (warm lamplight amber and mahogany brown for the Victorian rooms; faded marble white, verdigris green, soft violet and pale gold for the overgrown garden world of the far future; deep dull red for the dying sun), warm aged-paper tone in the highlights. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Use the uploaded images as references for the characters and the machine. Characters and objects: (1) the Time Traveller, a lean Victorian gentleman scientist of about forty, usually pale face, grey eyes, thin bony hands, short dark hair and clean-shaven face, dark frock coat, waistcoat, white shirt with a soft collar, no hat. Scene (described in German): Nacht, der Mond beleuchtet die weiße Sphinx, die Silberbirke und schwarze Rhododendren, der kleine Rasen davor ist leer, ein Mann steht dort mit den Händen im Haar. Camera and lighting as the scene suggests; one clear main subject, the background simple. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, corpses, gore, horror, skeletons of humans, detailed monsters, steampunk gadgets and goggles, rockets, spaceships, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces, cluttered composition.",
+   "prompt": "19th-century wood engraving illustration in the style of classic scientific-romance book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (warm lamplight amber and mahogany brown for the Victorian rooms; faded marble white, verdigris green, soft violet and pale gold for the overgrown garden world of the far future; deep dull red for the dying sun), warm aged-paper tone in the highlights. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Use the uploaded images as references for the characters and the machine. Characters and objects: (1) the Time Traveller, a lean Victorian gentleman scientist of about forty, usually pale face, grey eyes, thin bony hands, short dark hair and clean-shaven face, dark frock coat, waistcoat, white shirt with a soft collar, no hat; (2) the White Sphinx: a colossal, weathered sphinx of white marble with large outspread bird wings, as if hovering, resting on a tall pedestal of verdigris-green bronze with deep framed panels; never an Egyptian sphinx without wings. Scene (described in German): Nacht, der Mond beleuchtet die weiße Sphinx, die Silberbirke und schwarze Rhododendren, der kleine Rasen davor ist leer, ein Mann steht dort mit den Händen im Haar. Camera and lighting as the scene suggests; one clear main subject, the background simple. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, corpses, gore, horror, skeletons of humans, detailed monsters, steampunk gadgets and goggles, rockets, spaceships, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces, cluttered composition.",
    "quelle": "bildprompts-zeitmaschine.md",
    "stand": "16.12.2026 (Entwurf)",
    "abschnitt": "Kapitel 3 – Die verschwundene Maschine",
    "art": "Szene",
    "kapitel": 403,
    "ordner": "buecher/zeitmaschine/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "zm03_03b_streichholz-im-schlafsaal",
@@ -8262,20 +8262,20 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 403,
    "ordner": "buecher/zeitmaschine/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "zm03_04_spuren-am-sockel",
    "info": "Referenzbilder: ref_zeitreisender · Zeitmaschine Kapitel 3",
    "notiz": "",
-   "prompt": "19th-century wood engraving illustration in the style of classic scientific-romance book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (warm lamplight amber and mahogany brown for the Victorian rooms; faded marble white, verdigris green, soft violet and pale gold for the overgrown garden world of the far future; deep dull red for the dying sun), warm aged-paper tone in the highlights. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Use the uploaded images as references for the characters and the machine. Characters and objects: (1) the Time Traveller, a lean Victorian gentleman scientist of about forty, usually pale face, grey eyes, thin bony hands, short dark hair and clean-shaven face, dark frock coat, waistcoat, white shirt with a soft collar, no hat. Scene (described in German): Morgenlicht, ein Mann kniet vor dem grünspanigen Bronzesockel der Sphinx und klopft gegen ein eingefasstes Feld, im Gras davor aufgerissene Erde und schmale, seltsame Fußspuren. Camera and lighting as the scene suggests; one clear main subject, the background simple. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, corpses, gore, horror, skeletons of humans, detailed monsters, steampunk gadgets and goggles, rockets, spaceships, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces, cluttered composition.",
+   "prompt": "19th-century wood engraving illustration in the style of classic scientific-romance book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (warm lamplight amber and mahogany brown for the Victorian rooms; faded marble white, verdigris green, soft violet and pale gold for the overgrown garden world of the far future; deep dull red for the dying sun), warm aged-paper tone in the highlights. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Use the uploaded images as references for the characters and the machine. Characters and objects: (1) the Time Traveller, a lean Victorian gentleman scientist of about forty, usually pale face, grey eyes, thin bony hands, short dark hair and clean-shaven face, dark frock coat, waistcoat, white shirt with a soft collar, no hat; (2) the White Sphinx: a colossal, weathered sphinx of white marble with large outspread bird wings, as if hovering, resting on a tall pedestal of verdigris-green bronze with deep framed panels; never an Egyptian sphinx without wings. Scene (described in German): Morgenlicht, ein Mann kniet vor dem grünspanigen Bronzesockel der Sphinx und klopft gegen ein eingefasstes Feld, im Gras davor aufgerissene Erde und schmale, seltsame Fußspuren. Camera and lighting as the scene suggests; one clear main subject, the background simple. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, corpses, gore, horror, skeletons of humans, detailed monsters, steampunk gadgets and goggles, rockets, spaceships, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces, cluttered composition.",
    "quelle": "bildprompts-zeitmaschine.md",
    "stand": "16.12.2026 (Entwurf)",
    "abschnitt": "Kapitel 3 – Die verschwundene Maschine",
    "art": "Szene",
    "kapitel": 403,
    "ordner": "buecher/zeitmaschine/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "zm03_04b_die-bronzetuer",
@@ -8288,33 +8288,33 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 403,
    "ordner": "buecher/zeitmaschine/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "zm03_05_geduld",
    "info": "Referenzbilder: ref_zeitreisender, ref_eloi · Zeitmaschine Kapitel 3",
    "notiz": "",
-   "prompt": "19th-century wood engraving illustration in the style of classic scientific-romance book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (warm lamplight amber and mahogany brown for the Victorian rooms; faded marble white, verdigris green, soft violet and pale gold for the overgrown garden world of the far future; deep dull red for the dying sun), warm aged-paper tone in the highlights. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Use the uploaded images as references for the characters and the machine. Characters and objects: (1) the Time Traveller, a lean Victorian gentleman scientist of about forty, usually pale face, grey eyes, thin bony hands, short dark hair and clean-shaven face, dark frock coat, waistcoat, white shirt with a soft collar, no hat; (2) the little people of the year 802,701 (Eloi), slight, graceful, about four feet tall, all with the same soft faces, curly hair, small ears, small red mouths, pointed chins and large mild eyes, soft tunics in bright colours (purple, saffron, sea green) with leather belts and sandals, legs bare to the knee, flowers in their hair. Scene (described in German): ein Mann schlägt mit einem großen Kieselstein gegen die verzierte Bronzetür im Sockel der weißen Sphinx, grüne Grünspanflocken rieseln, auf den Hängen im Hintergrund schauen kleine Leute verstohlen herüber. Camera and lighting as the scene suggests; one clear main subject, the background simple. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, corpses, gore, horror, skeletons of humans, detailed monsters, steampunk gadgets and goggles, rockets, spaceships, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces, cluttered composition.",
+   "prompt": "19th-century wood engraving illustration in the style of classic scientific-romance book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (warm lamplight amber and mahogany brown for the Victorian rooms; faded marble white, verdigris green, soft violet and pale gold for the overgrown garden world of the far future; deep dull red for the dying sun), warm aged-paper tone in the highlights. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Use the uploaded images as references for the characters and the machine. Characters and objects: (1) the Time Traveller, a lean Victorian gentleman scientist of about forty, usually pale face, grey eyes, thin bony hands, short dark hair and clean-shaven face, dark frock coat, waistcoat, white shirt with a soft collar, no hat; (2) the little people of the year 802,701 (Eloi), slight, graceful, about four feet tall, all with the same soft faces, curly hair, small ears, small red mouths, pointed chins and large mild eyes, soft tunics in bright colours (purple, saffron, sea green) with leather belts and sandals, legs bare to the knee, flowers in their hair; (3) the White Sphinx: a colossal, weathered sphinx of white marble with large outspread bird wings, as if hovering, resting on a tall pedestal of verdigris-green bronze with deep framed panels; never an Egyptian sphinx without wings. Scene (described in German): ein Mann schlägt mit einem großen Kieselstein gegen die verzierte Bronzetür im Sockel der weißen Sphinx, grüne Grünspanflocken rieseln, auf den Hängen im Hintergrund schauen kleine Leute verstohlen herüber. Camera and lighting as the scene suggests; one clear main subject, the background simple. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, corpses, gore, horror, skeletons of humans, detailed monsters, steampunk gadgets and goggles, rockets, spaceships, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces, cluttered composition.",
    "quelle": "bildprompts-zeitmaschine.md",
    "stand": "16.12.2026 (Entwurf)",
    "abschnitt": "Kapitel 3 – Die verschwundene Maschine",
    "art": "Szene",
    "kapitel": 403,
    "ordner": "buecher/zeitmaschine/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "zm03_05b_er-lacht",
    "info": "Referenzbilder: ref_zeitreisender · Zeitmaschine Kapitel 3",
    "notiz": "",
-   "prompt": "19th-century wood engraving illustration in the style of classic scientific-romance book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (warm lamplight amber and mahogany brown for the Victorian rooms; faded marble white, verdigris green, soft violet and pale gold for the overgrown garden world of the far future; deep dull red for the dying sun), warm aged-paper tone in the highlights. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Use the uploaded images as references for the characters and the machine. Characters and objects: (1) the Time Traveller, a lean Victorian gentleman scientist of about forty, usually pale face, grey eyes, thin bony hands, short dark hair and clean-shaven face, dark frock coat, waistcoat, white shirt with a soft collar, no hat. Scene (described in German): derselbe Mann sitzt erschöpft im Gras vor der Sphinx und lacht laut über sich selbst. Camera and lighting as the scene suggests; one clear main subject, the background simple. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, corpses, gore, horror, skeletons of humans, detailed monsters, steampunk gadgets and goggles, rockets, spaceships, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces, cluttered composition.",
+   "prompt": "19th-century wood engraving illustration in the style of classic scientific-romance book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (warm lamplight amber and mahogany brown for the Victorian rooms; faded marble white, verdigris green, soft violet and pale gold for the overgrown garden world of the far future; deep dull red for the dying sun), warm aged-paper tone in the highlights. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Use the uploaded images as references for the characters and the machine. Characters and objects: (1) the Time Traveller, a lean Victorian gentleman scientist of about forty, usually pale face, grey eyes, thin bony hands, short dark hair and clean-shaven face, dark frock coat, waistcoat, white shirt with a soft collar, no hat; (2) the White Sphinx: a colossal, weathered sphinx of white marble with large outspread bird wings, as if hovering, resting on a tall pedestal of verdigris-green bronze with deep framed panels; never an Egyptian sphinx without wings. Scene (described in German): derselbe Mann sitzt erschöpft im Gras vor der Sphinx und lacht laut über sich selbst. Camera and lighting as the scene suggests; one clear main subject, the background simple. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, corpses, gore, horror, skeletons of humans, detailed monsters, steampunk gadgets and goggles, rockets, spaceships, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces, cluttered composition.",
    "quelle": "bildprompts-zeitmaschine.md",
    "stand": "16.12.2026 (Entwurf)",
    "abschnitt": "Kapitel 3 – Die verschwundene Maschine",
    "art": "Szene",
    "kapitel": 403,
    "ordner": "buecher/zeitmaschine/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "zm04_01_der-brunnen",
@@ -8327,7 +8327,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 404,
    "ordner": "buecher/zeitmaschine/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "zm04_01b_flimmernde-tuerme",
@@ -8340,7 +8340,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 404,
    "ordner": "buecher/zeitmaschine/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "zm04_02_rettung-im-fluss",
@@ -8353,7 +8353,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 404,
    "ordner": "buecher/zeitmaschine/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "zm04_02b_die-blumengirlande",
@@ -8366,7 +8366,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 404,
    "ordner": "buecher/zeitmaschine/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "zm04_03_augen-im-dunkel",
@@ -8379,7 +8379,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 404,
    "ordner": "buecher/zeitmaschine/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "zm04_03b_die-leiter-im-schacht",
@@ -8392,7 +8392,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 404,
    "ordner": "buecher/zeitmaschine/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "zm04_04_eloi-und-morlocken",
@@ -8405,7 +8405,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 404,
    "ordner": "buecher/zeitmaschine/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "zm04_04b_weena-lacht",
@@ -8418,7 +8418,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 404,
    "ordner": "buecher/zeitmaschine/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "zm05_01_der-gruene-palast",
@@ -8431,7 +8431,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 405,
    "ordner": "buecher/zeitmaschine/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "zm05_01b_adieu-weena",
@@ -8444,7 +8444,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 405,
    "ordner": "buecher/zeitmaschine/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "zm05_02_im-schacht",
@@ -8457,7 +8457,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 405,
    "ordner": "buecher/zeitmaschine/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "zm05_02b_das-schlupfloch",
@@ -8470,7 +8470,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 405,
    "ordner": "buecher/zeitmaschine/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "zm05_03_die-halle-der-maschinen",
@@ -8483,7 +8483,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 405,
    "ordner": "buecher/zeitmaschine/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "zm05_03b_vier-streichhoelzer",
@@ -8496,7 +8496,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 405,
    "ordner": "buecher/zeitmaschine/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "zm05_04_flucht-zum-schacht",
@@ -8509,7 +8509,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 405,
    "ordner": "buecher/zeitmaschine/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "zm05_04b_im-sonnenschein",
@@ -8522,7 +8522,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 405,
    "ordner": "buecher/zeitmaschine/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "zm05_05_unter-fremden-sternen",
@@ -8535,7 +8535,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 405,
    "ordner": "buecher/zeitmaschine/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "zm05_05b_zwei-welke-blumen",
@@ -8548,7 +8548,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 405,
    "ordner": "buecher/zeitmaschine/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "zm06_01_das-museum",
@@ -8561,7 +8561,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 406,
    "ordner": "buecher/zeitmaschine/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "zm06_01b_die-inschrift",
@@ -8574,7 +8574,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 406,
    "ordner": "buecher/zeitmaschine/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "zm06_02_die-galerie-ins-dunkel",
@@ -8587,7 +8587,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 406,
    "ordner": "buecher/zeitmaschine/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "zm06_02b_der-hebel",
@@ -8600,7 +8600,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 406,
    "ordner": "buecher/zeitmaschine/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "zm06_03_der-tanz-im-museum",
@@ -8613,7 +8613,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 406,
    "ordner": "buecher/zeitmaschine/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "zm06_03b_die-kampferflasche",
@@ -8626,7 +8626,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 406,
    "ordner": "buecher/zeitmaschine/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "zm06_04_das-erste-feuer",
@@ -8639,7 +8639,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 406,
    "ordner": "buecher/zeitmaschine/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "zm06_04b_die-feuerlinie",
@@ -8652,7 +8652,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 406,
    "ordner": "buecher/zeitmaschine/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "zm06_05_im-dunkel",
@@ -8665,7 +8665,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 406,
    "ordner": "buecher/zeitmaschine/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "zm06_05b_ueber-die-asche",
@@ -8678,20 +8678,20 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 406,
    "ordner": "buecher/zeitmaschine/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "zm07_01_die-offenen-tueren",
    "info": "Referenzbilder: ref_zeitreisender, ref_maschine · Zeitmaschine Kapitel 7",
    "notiz": "",
-   "prompt": "19th-century wood engraving illustration in the style of classic scientific-romance book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (warm lamplight amber and mahogany brown for the Victorian rooms; faded marble white, verdigris green, soft violet and pale gold for the overgrown garden world of the far future; deep dull red for the dying sun), warm aged-paper tone in the highlights. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Use the uploaded images as references for the characters and the machine. Characters and objects: (1) the Time Traveller, a lean Victorian gentleman scientist of about forty, usually pale face, grey eyes, thin bony hands, short dark hair and clean-shaven face, dark frock coat, waistcoat, white shirt with a soft collar, no hat; (2) the Time Machine: a squat, delicate frame of polished brass and nickel with parts of ivory and twisted rods of rock crystal, a leather saddle in the middle, two small levers in front of the saddle, a small panel with four little round dials; it stands on two low curved brass runners; no wheels, no spoked rings, no circular hoops. Scene (described in German): Abendlicht, die Bronzetüren im Sockel der weißen Sphinx sind in den Boden versenkt, dahinter in einem kleinen Raum glänzt die Zeitmaschine auf einem erhöhten Platz, davor zögert ein Mann. Camera and lighting as the scene suggests; one clear main subject, the background simple. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, corpses, gore, horror, skeletons of humans, detailed monsters, steampunk gadgets and goggles, rockets, spaceships, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces, cluttered composition.",
+   "prompt": "19th-century wood engraving illustration in the style of classic scientific-romance book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette (warm lamplight amber and mahogany brown for the Victorian rooms; faded marble white, verdigris green, soft violet and pale gold for the overgrown garden world of the far future; deep dull red for the dying sun), warm aged-paper tone in the highlights. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Use the uploaded images as references for the characters and the machine. Characters and objects: (1) the Time Traveller, a lean Victorian gentleman scientist of about forty, usually pale face, grey eyes, thin bony hands, short dark hair and clean-shaven face, dark frock coat, waistcoat, white shirt with a soft collar, no hat; (2) the Time Machine: a squat, delicate frame of polished brass and nickel with parts of ivory and twisted rods of rock crystal, a leather saddle in the middle, two small levers in front of the saddle, a small panel with four little round dials; it stands on two low curved brass runners; no wheels, no spoked rings, no circular hoops; (3) the White Sphinx: a colossal, weathered sphinx of white marble with large outspread bird wings, as if hovering, resting on a tall pedestal of verdigris-green bronze with deep framed panels; never an Egyptian sphinx without wings. Scene (described in German): Abendlicht, die Bronzetüren im Sockel der weißen Sphinx sind in den Boden versenkt, dahinter in einem kleinen Raum glänzt die Zeitmaschine auf einem erhöhten Platz, davor zögert ein Mann. Camera and lighting as the scene suggests; one clear main subject, the background simple. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, fighting, corpses, gore, horror, skeletons of humans, detailed monsters, steampunk gadgets and goggles, rockets, spaceships, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces, cluttered composition.",
    "quelle": "bildprompts-zeitmaschine.md",
    "stand": "16.12.2026 (Entwurf)",
    "abschnitt": "Kapitel 7 – Bis ans Ende der Welt",
    "art": "Szene",
    "kapitel": 407,
    "ordner": "buecher/zeitmaschine/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "zm07_01b_ins-graue-licht",
@@ -8704,7 +8704,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 407,
    "ordner": "buecher/zeitmaschine/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "zm07_02_die-zifferblaetter",
@@ -8717,7 +8717,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 407,
    "ordner": "buecher/zeitmaschine/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "zm07_02b_die-rote-sonne",
@@ -8730,7 +8730,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 407,
    "ordner": "buecher/zeitmaschine/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "zm07_03_der-rote-strand",
@@ -8743,7 +8743,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 407,
    "ordner": "buecher/zeitmaschine/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "zm07_03b_flucht-durch-die-zeit",
@@ -8756,7 +8756,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 407,
    "ordner": "buecher/zeitmaschine/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "zm07_04_das-grosse-dunkel",
@@ -8769,7 +8769,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 407,
    "ordner": "buecher/zeitmaschine/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "zm07_04b_nur-noch-sterne",
@@ -8782,7 +8782,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 407,
    "ordner": "buecher/zeitmaschine/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "zm07_05_er-kehrte-nie-zurueck",
@@ -8795,7 +8795,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 407,
    "ordner": "buecher/zeitmaschine/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "zm07_05b_zwei-weisse-blumen",
@@ -8808,7 +8808,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 407,
    "ordner": "buecher/zeitmaschine/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   }
  ]
 };

@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Die erste Fahrt",
  "buch": "Die Zeitmaschine (H. G. Wells)",
- "bild": "buecher/zeitmaschine/bilder/zm02_01_die-erste-fahrt.svg",
+ "bild": "buecher/zeitmaschine/bilder/zm02_01_die-erste-fahrt.webp",
  "szene": "Am Donnerstagmorgen war die Maschine endlich fertig. Eine Nickelstange war einen Zoll zu kurz gewesen und musste neu gemacht werden. Gegen zehn Uhr sah der Zeitreisende noch einmal alle Schrauben nach. Er tat einen Tropfen Öl auf die Quarzstange und setzte sich in den Sattel. Den Vorwärtshebel nahm er in die eine Hand, den Rückwärtshebel in die andere. Er drückte den einen und gleich danach den anderen. Ihm war, als drehe er sich. Doch das Laboratorium sah genauso aus wie vorher. War überhaupt etwas geschehen?",
  "sternzeit": null,
  "schritte": [
@@ -108,5 +108,5 @@
   "titel": "Zoll",
   "text": "Ein altes Längenmaß, in England etwa 2,5 Zentimeter. Schon so wenig zu kurz, und die Maschine passte nicht zusammen. Sachinfo†."
  },
- "bildLoesung": "buecher/zeitmaschine/bilder/zm02_01b_wie-eine-rakete.svg"
+ "bildLoesung": "buecher/zeitmaschine/bilder/zm02_01b_wie-eine-rakete.webp"
 }

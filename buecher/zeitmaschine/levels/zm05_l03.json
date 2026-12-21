@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Die Halle der Maschinen",
  "buch": "Die Zeitmaschine (H. G. Wells)",
- "bild": "buecher/zeitmaschine/bilder/zm05_03_die-halle-der-maschinen.svg",
+ "bild": "buecher/zeitmaschine/bilder/zm05_03_die-halle-der-maschinen.webp",
  "szene": "Eine weiche Hand berührte das Gesicht des Zeitreisenden. Er fuhr hoch und zündete ein Streichholz an. Drei gebückte, weiße Wesen flohen vor dem Licht. Ihre Augen waren riesig, wie bei Tiefseefischen. Im Dunkeln sahen sie ihn gut. Nur das Licht fürchteten sie. Er tastete sich den Tunnel entlang, dem Lärm der Maschinen nach. Dann wichen die Wände zurück. Er strich ein zweites Streichholz an. Er stand in einer riesigen, gewölbten Höhle.",
  "sternzeit": null,
  "schritte": [
@@ -16,58 +16,140 @@
     {
      "id": "z1",
      "name": "riesige Maschinen",
-     "x": 30,
-     "y": 40,
-     "r": 12
+     "x": 25.0,
+     "y": 47.0,
+     "r": 25.0,
+     "flaechen": [
+      {
+       "x": 0,
+       "y": 22,
+       "w": 50,
+       "h": 50
+      },
+      {
+       "x": 0,
+       "y": 72,
+       "w": 26,
+       "h": 13
+      },
+      {
+       "x": 37,
+       "y": 72,
+       "w": 13,
+       "h": 6
+      }
+     ]
     },
     {
      "id": "z2",
      "name": "ihre schwarzen Schatten",
-     "x": 70,
-     "y": 35,
-     "r": 9
+     "x": 22.5,
+     "y": 15.0,
+     "r": 12.4,
+     "flaechen": [
+      {
+       "x": 0,
+       "y": 8,
+       "w": 45,
+       "h": 14
+      }
+     ]
     },
     {
      "id": "z3",
      "name": "ein kleiner Tisch aus weißem Metall",
-     "x": 50,
-     "y": 70,
-     "r": 8
+     "x": 84.5,
+     "y": 88.0,
+     "r": 12.5,
+     "flaechen": [
+      {
+       "x": 72,
+       "y": 79,
+       "w": 25,
+       "h": 18
+      }
+     ]
     },
     {
      "id": "z4",
      "name": "leuchtende Augen in einem Tunnel",
-     "x": 85,
-     "y": 55,
-     "r": 5
+     "x": 88.0,
+     "y": 55.0,
+     "r": 7.0,
+     "flaechen": [
+      {
+       "x": 81,
+       "y": 51,
+       "w": 14,
+       "h": 8
+      }
+     ]
     },
     {
      "id": "z5",
      "name": "ein fliehender Morlock",
-     "x": 15,
-     "y": 68,
-     "r": 6
+     "x": 85.0,
+     "y": 66.8,
+     "r": 8.0,
+     "flaechen": [
+      {
+       "x": 77,
+       "y": 59.5,
+       "w": 16,
+       "h": 14.5
+      }
+     ]
     },
     {
      "id": "z6",
      "name": "die Öffnung des Gangs",
-     "x": 85,
-     "y": 75,
-     "r": 7
+     "x": 82.0,
+     "y": 48.5,
+     "r": 4.4,
+     "flaechen": [
+      {
+       "x": 68,
+       "y": 46,
+       "w": 28,
+       "h": 5
+      },
+      {
+       "x": 68,
+       "y": 51,
+       "w": 10,
+       "h": 24
+      }
+     ]
     }
    ],
    "stoerer": [
     {
      "name": "eine Lampe",
-     "x": 50,
-     "y": 15,
-     "r": 5
+     "x": 31.5,
+     "y": 77.5,
+     "r": 5.5,
+     "flaechen": [
+      {
+       "x": 26,
+       "y": 72,
+       "w": 11,
+       "h": 11
+      }
+     ]
     },
     {
      "name": "ein Fenster",
-     "x": 15,
-     "y": 20,
-     "r": 5
+     "x": 74.5,
+     "y": 26.0,
+     "r": 11.5,
+     "flaechen": [
+      {
+       "x": 63,
+       "y": 16,
+       "w": 23,
+       "h": 20
+      }
+     ]
     }
    ],
    "freiflaechen": [],
@@ -109,5 +191,5 @@
   "titel": "Kodak",
   "text": "Eine kleine Kamera für jedermann, ab 1888 verkauft. Man drückte nur einen Knopf, entwickelt wurde der Film von der Firma. Darum wünscht sich der Zeitreisende so einen Apparat. Sachinfo†."
  },
- "bildLoesung": "buecher/zeitmaschine/bilder/zm05_03b_vier-streichhoelzer.svg"
+ "bildLoesung": "buecher/zeitmaschine/bilder/zm05_03b_vier-streichhoelzer.webp"
 }

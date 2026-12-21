@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Tag und Nacht im Flug",
  "buch": "Die Zeitmaschine (H. G. Wells)",
- "bild": "buecher/zeitmaschine/bilder/zm02_02_tag-und-nacht.svg",
+ "bild": "buecher/zeitmaschine/bilder/zm02_02_tag-und-nacht.webp",
  "szene": "Immer schneller folgte die Nacht dem Tag, wie das Schlagen eines schwarzen Flügels. Das Reisen in der Zeit war sehr unangenehm. Es fühlte sich an wie auf einer Rutschbahn, als ob jeden Augenblick ein Zusammenstoß drohe. Bald schien das Laboratorium um den Zeitreisenden zu verschwinden. Er saß im Freien, auf dem Hang, auf dem später sein Haus stehen sollte. Die kleinen Zeiger auf den Zifferblättern rasten herum. Bald fuhr er mehr als ein Jahr in jeder Minute.",
  "sternzeit": null,
  "schritte": [
@@ -87,5 +87,5 @@
   "titel": "Wendekreis",
   "text": "Im Sommer steht die Sonne mittags höher am Himmel als im Winter. Der Zeitreisende sah sie so schnell auf und ab schwanken, dass er daran die Jahre zählen konnte. Sachinfo†."
  },
- "bildLoesung": "buecher/zeitmaschine/bilder/zm02_02b_schnee-und-fruehling.svg"
+ "bildLoesung": "buecher/zeitmaschine/bilder/zm02_02b_schnee-und-fruehling.webp"
 }

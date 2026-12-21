@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Die Falle in der weißen Sphinx",
  "buch": "Die Zeitmaschine (H. G. Wells)",
- "bild": "buecher/zeitmaschine/bilder/zm07_01_die-offenen-tueren.svg",
+ "bild": "buecher/zeitmaschine/bilder/zm07_01_die-offenen-tueren.webp",
  "szene": "Am Morgen kam der Zeitreisende wieder an dem Sitz aus gelbem Metall vorbei. Unten badeten Eloi genau dort, wo er Weena gerettet hatte. Das tat weh. Er legte sich ins Gras und schlief bis zum Abend. Dann ging er hinunter zur Sphinx, das Brecheisen in der einen Hand, die andere bei den Streichhölzern in der Tasche. Und da kam etwas ganz Unerwartetes. Die Bronzetüren standen offen. In einem kleinen Raum stand die Zeitmaschine.",
  "sternzeit": null,
  "schritte": [
@@ -128,5 +128,5 @@
   "titel": "Falle",
   "text": "Die Morlocken öffneten die Türen absichtlich, um den Zeitreisenden hineinzulocken. Das ist die einzige Stelle im Buch, an der sie einen Plan zeigen. Sachinfo†."
  },
- "bildLoesung": "buecher/zeitmaschine/bilder/zm07_01b_ins-graue-licht.svg"
+ "bildLoesung": "buecher/zeitmaschine/bilder/zm07_01b_ins-graue-licht.webp"
 }

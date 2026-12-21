@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Weena",
  "buch": "Die Zeitmaschine (H. G. Wells)",
- "bild": "buecher/zeitmaschine/bilder/zm04_02_rettung-im-fluss.svg",
+ "bild": "buecher/zeitmaschine/bilder/zm04_02_rettung-im-fluss.webp",
  "szene": "Am dritten Tag sah der Zeitreisende zu, wie einige kleine Leute an einer flachen Stelle im Fluss badeten. Da bekam eine von ihnen einen Krampf. Die Strömung trieb sie davon. Sie schrie kläglich. Die Strömung war nicht zu stark, selbst für einen mäßigen Schwimmer. Doch niemand machte den geringsten Versuch, ihr zu helfen. Der Zeitreisende warf seine Kleider ab und watete weiter unten in den Fluss.",
  "sternzeit": null,
  "schritte": [
@@ -138,5 +138,5 @@
   "titel": "Krampf",
   "text": "Ein Muskel zieht sich plötzlich zusammen und lässt sich nicht mehr bewegen. Im Wasser kann das gefährlich sein. Darum schwimmt man am besten nie allein. Sachinfo†."
  },
- "bildLoesung": "buecher/zeitmaschine/bilder/zm04_02b_die-blumengirlande.svg"
+ "bildLoesung": "buecher/zeitmaschine/bilder/zm04_02b_die-blumengirlande.webp"
 }
