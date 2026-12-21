@@ -158,7 +158,8 @@
     // Größe: so groß wie möglich, ohne zu scrollen (Bild 9:16)
     const verfuegbar = schirm.clientHeight - kopf.offsetHeight - schirm.querySelector('.bib-fuss').offsetHeight - 6;
     const breite = Math.min(schirm.clientWidth, Math.round(verfuegbar * B.seiten));
-    mass = { breite, hoehe: Math.round(breite / B.seiten) };
+    // Hohe Handys: freien Platz unten nutzen und das Regal bis 15 % in die Höhe ziehen (Florian 21.12.2026)
+    mass = { breite, hoehe: Math.max(Math.round(breite / B.seiten), Math.min(Math.floor(verfuegbar), Math.round(breite / B.seiten * 1.15))) };
     bild.style.width = rahmen.style.width = breite + 'px'; bild.style.height = rahmen.style.height = mass.hoehe + 'px';
     r.boeden.forEach((b, n) => bild.append(bodenEl(b, n)));
     if (d3 && R3) { R3.zeichnen(bild, B); R3.wackeln(ordnen && !(document.documentElement.dataset.bewegung === 'wenig')); }
