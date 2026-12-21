@@ -1,6 +1,6 @@
 // AUTOMATISCH ERZEUGT von tools/bilderliste.mjs – nicht von Hand ändern
 window.BILDERLISTE = {
- "erzeugt": "2026-12-21 22:08",
+ "erzeugt": "2026-12-21 22:31",
  "quellen": [
   "bildprompts-lovecraft.md",
   "bildprompts-k01-k02.md",
@@ -8841,7 +8841,7 @@ window.BILDERLISTE = {
    "name": "ref_diadem",
    "info": "Referenzbilder: keine · Lovecraft",
    "notiz": "Motiv: Buch Kap. I: vorn hoch, großer unregelmäßiger, elliptischer Umfang, Gold mit hellerem Glanz, Muster aus Meeresformen, halb Fisch, halb Frosch.",
-   "prompt": "Wood engraving illustration in the style of classic adventure book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a dark, muted palette (deep sea green, slate blue, soot grey, sepia brown, with small areas of warm lamplight amber), warm aged-paper tone in the highlights. Quiet, eerie mood, never gory. Object reference: the object alone, three-quarter view, plain light paper background, no people, no scenery. The diadem: a tall tiara of whitish gold, high in front, with an oddly large, irregular elliptical outline, chased in high relief with waves, seaweed and small half-fish, half-frog shapes. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, corpses, skeletons, gore, detailed monsters, screaming close-ups, suffering animals, nudity, ethnic caricature, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces of the heroes, cluttered composition.",
+   "prompt": "Wood engraving illustration in the style of classic adventure book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a dark, muted palette (deep sea green, slate blue, soot grey, sepia brown, with small areas of warm lamplight amber), warm aged-paper tone in the highlights. Quiet, eerie mood, never gory. Object reference: the object alone, three-quarter view, plain light paper background, no people, no scenery. The diadem: a tall crown-like tiara, big enough for a human head, of bright, polished, pale whitish gold with a warm shine (not bronze, not silver, not green), high in front, with an oddly large, irregular elliptical outline, chased in high relief with waves, seaweed and small half-fish, half-frog shapes. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, corpses, skeletons, gore, detailed monsters, screaming close-ups, suffering animals, nudity, ethnic caricature, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces of the heroes, cluttered composition.",
    "quelle": "bildprompts-lovecraft.md",
    "stand": "21.12.2026",
    "abschnitt": "1. Referenzen",
@@ -8893,7 +8893,7 @@ window.BILDERLISTE = {
    "name": "ref_reisender",
    "info": "Referenzbilder: keine · Lovecraft",
    "notiz": "Motiv: Buch: Ich-Erzähler, reist zur Feier seiner Volljährigkeit; am Ende das „Innsmouth-Aussehen“ mit starren Augen. Große, wache Augen als leiser Hinweis, sonst †.",
-   "prompt": "Wood engraving illustration in the style of classic adventure book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a dark, muted palette (deep sea green, slate blue, soot grey, sepia brown, with small areas of warm lamplight amber), warm aged-paper tone in the highlights. Quiet, eerie mood, never gory. Character reference: full body, standing, front view, plain light paper background, no scenery. The traveller, a slim young man of about twenty-one with strikingly large, alert eyes, narrow face, short dark-blond hair, modest grey 1920s suit, soft hat, small suitcase. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, corpses, skeletons, gore, detailed monsters, screaming close-ups, suffering animals, nudity, ethnic caricature, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces of the heroes, cluttered composition.",
+   "prompt": "Wood engraving illustration in the style of classic adventure book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a dark, muted palette (deep sea green, slate blue, soot grey, sepia brown, with small areas of warm lamplight amber), warm aged-paper tone in the highlights. Quiet, eerie mood, never gory. Character reference: full body, standing, front view, plain light paper background, no scenery. The traveller, a slim young man of about twenty-one with strikingly large, alert eyes, narrow face, short dark-blond hair, modest grey 1920s suit, soft hat. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, corpses, skeletons, gore, detailed monsters, screaming close-ups, suffering animals, nudity, ethnic caricature, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces of the heroes, cluttered composition.",
    "quelle": "bildprompts-lovecraft.md",
    "stand": "21.12.2026",
    "abschnitt": "1. Referenzen",
@@ -8991,7 +8991,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 501,
    "ordner": "buecher/lovecraft/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ct_02_der-bildhauer-wilcox",
@@ -9004,7 +9004,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 501,
    "ordner": "buecher/lovecraft/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ct_03_traeume-in-aller-welt",
@@ -9017,7 +9017,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 501,
    "ordner": "buecher/lovecraft/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ct_04_zwei-gleiche-lieder",
@@ -9030,7 +9030,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 501,
    "ordner": "buecher/lovecraft/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ct_05_trommeln-im-sumpf",
@@ -9043,7 +9043,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 501,
    "ordner": "buecher/lovecraft/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ct_06_was-der-alte-castro-erzaehlte",
@@ -9056,7 +9056,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 501,
    "ordner": "buecher/lovecraft/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ct_07_thurston-besucht-wilcox",
@@ -9069,7 +9069,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 501,
    "ordner": "buecher/lovecraft/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ct_08_eine-alte-zeitung",
@@ -9082,7 +9082,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 501,
    "ordner": "buecher/lovecraft/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ct_09_auf-johansens-spur",
@@ -9095,7 +9095,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 501,
    "ordner": "buecher/lovecraft/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ct_10_die-falsche-stadt",
@@ -9108,7 +9108,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 501,
    "ordner": "buecher/lovecraft/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ct_11_die-flucht-der-alert",
@@ -9121,7 +9121,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 501,
    "ordner": "buecher/lovecraft/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ct_01b_das-flachrelief",
@@ -9134,7 +9134,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 501,
    "ordner": "buecher/lovecraft/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ct_02b_die-stadt-im-traum",
@@ -9147,7 +9147,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 501,
    "ordner": "buecher/lovecraft/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ct_03b_der-traum-des-malers",
@@ -9160,7 +9160,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 501,
    "ordner": "buecher/lovecraft/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ct_04b_nordlicht-ueber-groenland",
@@ -9173,7 +9173,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 501,
    "ordner": "buecher/lovecraft/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ct_05b_das-feuer-auf-der-insel",
@@ -9186,20 +9186,20 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 501,
    "ordner": "buecher/lovecraft/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ct_06b_wenn-die-sterne-richtig-stehen",
    "info": "Referenzbilder: keine · Lovecraft Kapitel 2",
    "notiz": "",
-   "prompt": "Wood engraving illustration in the style of classic adventure book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a dark, muted palette (deep sea green, slate blue, soot grey, sepia brown, with small areas of warm lamplight amber), warm aged-paper tone in the highlights. Quiet, eerie mood, never gory. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Period: 1925 to 1926 (clothing, ships and lamps of the 1920s) unless the scene names another year. Scene (described in German): sternklarer Himmel über dunklem Meer, unter der Wasseroberfläche schimmert grünlich eine versunkene Stadt mit hohen Säulen. Camera and lighting as the scene suggests; one clear main subject, the background simple. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, corpses, skeletons, gore, detailed monsters, screaming close-ups, suffering animals, nudity, ethnic caricature, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces of the heroes, cluttered composition.",
+   "prompt": "Wood engraving illustration in the style of classic adventure book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a dark, muted palette (deep sea green, slate blue, soot grey, sepia brown, with small areas of warm lamplight amber), warm aged-paper tone in the highlights. Quiet, eerie mood, never gory. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Period: 1925 to 1926 (clothing, ships and lamps of the 1920s) unless the scene names another year. Scene (described in German): sternklarer Himmel über dunklem Meer, unter der Wasseroberfläche schimmert grünlich eine versunkene Stadt mit hohen Säulen. The city lies completely under water: only its greenish glow and dim outlines shine up through the unbroken dark surface. No boat, no people, nothing rises above the water. Camera and lighting as the scene suggests; one clear main subject, the background simple. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, corpses, skeletons, gore, detailed monsters, screaming close-ups, suffering animals, nudity, ethnic caricature, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces of the heroes, cluttered composition.",
    "quelle": "bildprompts-lovecraft.md",
    "stand": "21.12.2026",
    "abschnitt": "Kapitel 2 – Die Erzählung des Inspektors Legrasse (Der Ruf des Cthulhu)",
    "art": "Lösung",
    "kapitel": 501,
    "ordner": "buecher/lovecraft/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ct_07b_die-steile-gasse",
@@ -9212,7 +9212,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 501,
    "ordner": "buecher/lovecraft/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ct_08b_die-alert",
@@ -9225,20 +9225,20 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 501,
    "ordner": "buecher/lovecraft/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ct_09b_die-witwe",
-   "info": "Referenzbilder: keine · Lovecraft Kapitel 3",
+   "info": "Referenzbilder: ref_thurston · Lovecraft Kapitel 3",
    "notiz": "",
-   "prompt": "Wood engraving illustration in the style of classic adventure book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a dark, muted palette (deep sea green, slate blue, soot grey, sepia brown, with small areas of warm lamplight amber), warm aged-paper tone in the highlights. Quiet, eerie mood, never gory. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Period: 1925 to 1926 (clothing, ships and lamps of the 1920s) unless the scene names another year. Scene (described in German): eine traurige Frau in Schwarz überreicht in der Tür eines gepflegten alten Hauses ein dickes Bündel Papier. Camera and lighting as the scene suggests; one clear main subject, the background simple. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, corpses, skeletons, gore, detailed monsters, screaming close-ups, suffering animals, nudity, ethnic caricature, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces of the heroes, cluttered composition.",
+   "prompt": "Wood engraving illustration in the style of classic adventure book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a dark, muted palette (deep sea green, slate blue, soot grey, sepia brown, with small areas of warm lamplight amber), warm aged-paper tone in the highlights. Quiet, eerie mood, never gory. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Period: 1925 to 1926 (clothing, ships and lamps of the 1920s) unless the scene names another year. Use the uploaded images as references for the characters and objects. Characters and objects: (1) Francis Thurston, a serious Bostonian gentleman of about thirty, side-parted brown hair, clean-shaven, three-piece grey-brown tweed suit of the 1920s, dark tie. Scene (described in German): eine traurige Frau in Schwarz überreicht in der Tür eines gepflegten alten Hauses ein dickes Bündel Papier. The widow stands inside the open doorway and hands the bundle outwards to Thurston, who stands on the steps outside with his hat in his hand. Camera and lighting as the scene suggests; one clear main subject, the background simple. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, corpses, skeletons, gore, detailed monsters, screaming close-ups, suffering animals, nudity, ethnic caricature, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces of the heroes, cluttered composition.",
    "quelle": "bildprompts-lovecraft.md",
    "stand": "21.12.2026",
    "abschnitt": "Kapitel 3 – Der Wahnsinn aus dem Meer (Der Ruf des Cthulhu)",
    "art": "Lösung",
    "kapitel": 501,
    "ordner": "buecher/lovecraft/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ct_10b_die-tuer-oeffnet-sich",
@@ -9251,7 +9251,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 501,
    "ordner": "buecher/lovecraft/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "ct_11b_die-blechkiste",
@@ -9264,7 +9264,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 501,
    "ordner": "buecher/lovecraft/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "fa_01_die-versengte-heide",
@@ -9277,7 +9277,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 502,
    "ordner": "buecher/lovecraft/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "fa_02_der-stein-vom-himmel",
@@ -9290,7 +9290,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 502,
    "ordner": "buecher/lovecraft/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "fa_03_im-labor",
@@ -9303,7 +9303,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 502,
    "ordner": "buecher/lovecraft/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "fa_04_falsche-fruechte",
@@ -9316,7 +9316,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 502,
    "ordner": "buecher/lovecraft/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "fa_05_der-fruehling-der-fremden-farben",
@@ -9329,7 +9329,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 502,
    "ordner": "buecher/lovecraft/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "fa_06_grau-und-sproede",
@@ -9342,20 +9342,20 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 502,
    "ordner": "buecher/lovecraft/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "fa_07_ammis-letzter-besuch",
    "info": "Referenzbilder: ref_ammi · Lovecraft Kapitel 5",
    "notiz": "",
-   "prompt": "Wood engraving illustration in the style of classic adventure book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a dark, muted palette (deep sea green, slate blue, soot grey, sepia brown, with small areas of warm lamplight amber), warm aged-paper tone in the highlights. Quiet, eerie mood, never gory. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Period: rural New England farm of 1882 to 1883 (horse carts, oil lanterns); scenes with the surveyor are set in the 1920s. Use the uploaded images as references for the characters and objects. Characters and objects: (1) Ammi Pierce, a sturdy, good-natured farmer of about forty with a short brown beard, worn dark coat of the 1880s, felt hat, a heavy walking stick. Scene (described in German): ein Mann um vierzig mit einem Stock in der Hand steht starr auf einer engen, steilen Holztreppe in einem uralten Bauernhaus, Stufen, Wände und Balken leuchten schwach in der fremden Farbe, unten ist es dunkel. The alien colour from the meteorite does not exist on earth: show it as a pale, unearthly shimmer hovering between violet, rose and green, like oil on water. It is the only thing in the picture that glows. Camera and lighting as the scene suggests; one clear main subject, the background simple. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, corpses, skeletons, gore, detailed monsters, screaming close-ups, suffering animals, nudity, ethnic caricature, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces of the heroes, cluttered composition.",
+   "prompt": "Wood engraving illustration in the style of classic adventure book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a dark, muted palette (deep sea green, slate blue, soot grey, sepia brown, with small areas of warm lamplight amber), warm aged-paper tone in the highlights. Quiet, eerie mood, never gory. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Period: rural New England farm of 1882 to 1883 (horse carts, oil lanterns); scenes with the surveyor are set in the 1920s. Use the uploaded images as references for the characters and objects. Characters and objects: (1) Ammi Pierce, a sturdy, good-natured farmer of about forty with a short brown beard, worn dark coat of the 1880s, felt hat, a heavy walking stick. Scene (described in German): ein Mann um vierzig mit einem Stock in der Hand steht starr auf einer engen, steilen Holztreppe in einem uralten Bauernhaus, Stufen, Wände und Balken leuchten schwach in der fremden Farbe, unten ist es dunkel. He is frozen with fear, listening with wide eyes, no smile. The stairs, walls and beams all around him glow clearly in the alien colour. The alien colour from the meteorite does not exist on earth: show it as a pale, unearthly shimmer hovering between violet, rose and green, like oil on water. It is the only thing in the picture that glows. Camera and lighting as the scene suggests; one clear main subject, the background simple. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, corpses, skeletons, gore, detailed monsters, screaming close-ups, suffering animals, nudity, ethnic caricature, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces of the heroes, cluttered composition.",
    "quelle": "bildprompts-lovecraft.md",
    "stand": "21.12.2026",
    "abschnitt": "Kapitel 5 – Die Farbe im Brunnen (Die Farbe aus dem All)",
    "art": "Szene",
    "kapitel": 502,
    "ordner": "buecher/lovecraft/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "fa_08_sechs-maenner-am-brunnen",
@@ -9368,33 +9368,33 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 502,
    "ordner": "buecher/lovecraft/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "fa_09_die-baeume-greifen",
    "info": "Referenzbilder: keine · Lovecraft Kapitel 5",
    "notiz": "",
-   "prompt": "Wood engraving illustration in the style of classic adventure book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a dark, muted palette (deep sea green, slate blue, soot grey, sepia brown, with small areas of warm lamplight amber), warm aged-paper tone in the highlights. Quiet, eerie mood, never gory. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Period: rural New England farm of 1882 to 1883 (horse carts, oil lanterns); scenes with the surveyor are set in the 1920s. Scene (described in German): kahle hohe Bäume auf einem nächtlichen Hof recken krumme Äste senkrecht in den Himmel, an jeder Zweigspitze glimmt ein winziger Punkt der fremden Farbe, der Brunnen strahlt, Gras und Wagen stehen ganz still. The alien colour from the meteorite does not exist on earth: show it as a pale, unearthly shimmer hovering between violet, rose and green, like oil on water. It is the only thing in the picture that glows. Camera and lighting as the scene suggests; one clear main subject, the background simple. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, corpses, skeletons, gore, detailed monsters, screaming close-ups, suffering animals, nudity, ethnic caricature, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces of the heroes, cluttered composition.",
+   "prompt": "Wood engraving illustration in the style of classic adventure book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a dark, muted palette (deep sea green, slate blue, soot grey, sepia brown, with small areas of warm lamplight amber), warm aged-paper tone in the highlights. Quiet, eerie mood, never gory. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Period: rural New England farm of 1882 to 1883 (horse carts, oil lanterns); scenes with the surveyor are set in the 1920s. Scene (described in German): kahle hohe Bäume auf einem nächtlichen Hof recken krumme Äste senkrecht in den Himmel, an jeder Zweigspitze glimmt ein winziger Punkt der fremden Farbe, der Brunnen strahlt, Gras und Wagen stehen ganz still. There are no people in the picture at all. The alien colour from the meteorite does not exist on earth: show it as a pale, unearthly shimmer hovering between violet, rose and green, like oil on water. It is the only thing in the picture that glows. Camera and lighting as the scene suggests; one clear main subject, the background simple. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, corpses, skeletons, gore, detailed monsters, screaming close-ups, suffering animals, nudity, ethnic caricature, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces of the heroes, cluttered composition.",
    "quelle": "bildprompts-lovecraft.md",
    "stand": "21.12.2026",
    "abschnitt": "Kapitel 5 – Die Farbe im Brunnen (Die Farbe aus dem All)",
    "art": "Szene",
    "kapitel": 502,
    "ordner": "buecher/lovecraft/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "fa_10_die-farbe-fliegt-heim",
    "info": "Referenzbilder: keine · Lovecraft Kapitel 5",
    "notiz": "",
-   "prompt": "Wood engraving illustration in the style of classic adventure book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a dark, muted palette (deep sea green, slate blue, soot grey, sepia brown, with small areas of warm lamplight amber), warm aged-paper tone in the highlights. Quiet, eerie mood, never gory. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Period: rural New England farm of 1882 to 1883 (horse carts, oil lanterns); scenes with the surveyor are set in the 1920s. Scene (described in German): von einem dunklen Hügel aus sehen sieben kleine Männergestalten auf einen Hof im Tal, der ganz in der fremden schillernden Farbe leuchtet, eine Lichtsäule schießt senkrecht durch ein rundes Loch in den Wolken zu den Sternen. The alien colour from the meteorite does not exist on earth: show it as a pale, unearthly shimmer hovering between violet, rose and green, like oil on water. It is the only thing in the picture that glows. Camera and lighting as the scene suggests; one clear main subject, the background simple. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, corpses, skeletons, gore, detailed monsters, screaming close-ups, suffering animals, nudity, ethnic caricature, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces of the heroes, cluttered composition.",
+   "prompt": "Wood engraving illustration in the style of classic adventure book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a dark, muted palette (deep sea green, slate blue, soot grey, sepia brown, with small areas of warm lamplight amber), warm aged-paper tone in the highlights. Quiet, eerie mood, never gory. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Period: rural New England farm of 1882 to 1883 (horse carts, oil lanterns); scenes with the surveyor are set in the 1920s. Scene (described in German): von einem dunklen Hügel aus sehen sieben kleine Männergestalten auf einen Hof im Tal, der ganz in der fremden schillernden Farbe leuchtet, eine Lichtsäule schießt senkrecht durch ein rundes Loch in den Wolken zu den Sternen. Exactly seven men, seen from behind. The alien colour from the meteorite does not exist on earth: show it as a pale, unearthly shimmer hovering between violet, rose and green, like oil on water. It is the only thing in the picture that glows. Camera and lighting as the scene suggests; one clear main subject, the background simple. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, corpses, skeletons, gore, detailed monsters, screaming close-ups, suffering animals, nudity, ethnic caricature, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces of the heroes, cluttered composition.",
    "quelle": "bildprompts-lovecraft.md",
    "stand": "21.12.2026",
    "abschnitt": "Kapitel 5 – Die Farbe im Brunnen (Die Farbe aus dem All)",
    "art": "Szene",
    "kapitel": 502,
    "ordner": "buecher/lovecraft/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "fa_01b_der-alte-ammi",
@@ -9407,7 +9407,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 502,
    "ordner": "buecher/lovecraft/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "fa_02b_sechs-blitze",
@@ -9420,7 +9420,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 502,
    "ordner": "buecher/lovecraft/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "fa_03b_die-kleine-kugel",
@@ -9433,7 +9433,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 502,
    "ordner": "buecher/lovecraft/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "fa_04b_der-hase-im-mondlicht",
@@ -9446,7 +9446,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 502,
    "ordner": "buecher/lovecraft/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "fa_05b_der-vertreter",
@@ -9459,7 +9459,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 502,
    "ordner": "buecher/lovecraft/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "fa_06b_die-laterne-am-brunnen",
@@ -9472,7 +9472,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 502,
    "ordner": "buecher/lovecraft/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "fa_07b_flucht-ueber-die-felder",
@@ -9485,7 +9485,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 502,
    "ordner": "buecher/lovecraft/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "fa_08b_der-strahl",
@@ -9498,7 +9498,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 502,
    "ordner": "buecher/lovecraft/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "fa_09b_es-ist-im-haus",
@@ -9511,7 +9511,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 502,
    "ordner": "buecher/lovecraft/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "fa_10b_wasser-ueber-dem-tal",
@@ -9524,7 +9524,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 502,
    "ordner": "buecher/lovecraft/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "du_01_der-falsche-weg",
@@ -9537,20 +9537,20 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 503,
    "ordner": "buecher/lovecraft/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "du_02_lavinias-kind",
    "info": "Referenzbilder: keine · Lovecraft Kapitel 6",
    "notiz": "",
-   "prompt": "Wood engraving illustration in the style of classic adventure book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a dark, muted palette (deep sea green, slate blue, soot grey, sepia brown, with small areas of warm lamplight amber), warm aged-paper tone in the highlights. Quiet, eerie mood, never gory. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Period: remote rural Massachusetts, 1913 to 1928 unless the scene names another year. Scene (described in German): Lavinia Whateley, eine Frau mit krausem weißem Haar und langem dunklem Kleid, wandert über einen windigen Hügel, neben ihr geht mit festem Schritt ein erstaunlich großer kleiner Junge in hochgeschlossener Jacke; oben ein Steinkreis, Gewitterwolken. The boy looks about ten years old, dark-haired, long face, no beard, coat buttoned up to the chin. Camera and lighting as the scene suggests; one clear main subject, the background simple. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, corpses, skeletons, gore, detailed monsters, screaming close-ups, suffering animals, nudity, ethnic caricature, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces of the heroes, cluttered composition.",
+   "prompt": "Wood engraving illustration in the style of classic adventure book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a dark, muted palette (deep sea green, slate blue, soot grey, sepia brown, with small areas of warm lamplight amber), warm aged-paper tone in the highlights. Quiet, eerie mood, never gory. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Period: remote rural Massachusetts, 1913 to 1928 unless the scene names another year. Scene (described in German): Lavinia Whateley, eine Frau mit krausem weißem Haar und langem dunklem Kleid, wandert über einen windigen Hügel, neben ihr geht mit festem Schritt ein erstaunlich großer kleiner Junge in hochgeschlossener Jacke; oben ein Steinkreis, Gewitterwolken. The boy looks about ten years old, dark-haired, long face, no beard, coat buttoned up to the chin. Lavinia is an albino woman of about thirty-five: snow-white crinkly hair, pale but not old face, no walking stick. Camera and lighting as the scene suggests; one clear main subject, the background simple. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, corpses, skeletons, gore, detailed monsters, screaming close-ups, suffering animals, nudity, ethnic caricature, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces of the heroes, cluttered composition.",
    "quelle": "bildprompts-lovecraft.md",
    "stand": "21.12.2026",
    "abschnitt": "Kapitel 6 – Das vernagelte Haus (Das Grauen von Dunwich)",
    "art": "Szene",
    "kapitel": 503,
    "ordner": "buecher/lovecraft/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "du_03_das-vernagelte-haus",
@@ -9563,7 +9563,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 503,
    "ordner": "buecher/lovecraft/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "du_04_die-ziegenmelker",
@@ -9576,7 +9576,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 503,
    "ordner": "buecher/lovecraft/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "du_05_das-verbotene-buch",
@@ -9589,7 +9589,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 503,
    "ordner": "buecher/lovecraft/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "du_06_nachts-in-der-bibliothek",
@@ -9602,7 +9602,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 503,
    "ordner": "buecher/lovecraft/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "du_07_spuren-gross-wie-faesser",
@@ -9615,7 +9615,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 503,
    "ordner": "buecher/lovecraft/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "du_08_die-gemeinschaftsleitung",
@@ -9628,7 +9628,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 503,
    "ordner": "buecher/lovecraft/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "du_09_wilburs-tagebuch",
@@ -9641,7 +9641,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 503,
    "ordner": "buecher/lovecraft/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "du_10_der-plan-der-drei-gelehrten",
@@ -9654,7 +9654,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 503,
    "ordner": "buecher/lovecraft/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "du_11_die-schneise",
@@ -9667,7 +9667,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 503,
    "ordner": "buecher/lovecraft/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "du_12_der-blick-durchs-fernrohr",
@@ -9680,7 +9680,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 503,
    "ordner": "buecher/lovecraft/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "du_13_auf-dem-sentinel-hill",
@@ -9693,7 +9693,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 503,
    "ordner": "buecher/lovecraft/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "du_01b_die-predigt",
@@ -9706,7 +9706,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 503,
    "ordner": "buecher/lovecraft/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "du_02b_der-junge-leser",
@@ -9719,20 +9719,20 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 503,
    "ordner": "buecher/lovecraft/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "du_03b_ein-riesiger-raum",
    "info": "Referenzbilder: keine · Lovecraft Kapitel 6",
    "notiz": "",
-   "prompt": "Wood engraving illustration in the style of classic adventure book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a dark, muted palette (deep sea green, slate blue, soot grey, sepia brown, with small areas of warm lamplight amber), warm aged-paper tone in the highlights. Quiet, eerie mood, never gory. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Period: remote rural Massachusetts, 1913 to 1928 unless the scene names another year. Scene (described in German): Innenansicht: leeres, dunkles Obergeschoss ohne Wände bis unters Spitzdach, Lichtstreifen durch die Bretterritzen, am hinteren Ende nur ein unförmiger Schatten. Camera and lighting as the scene suggests; one clear main subject, the background simple. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, corpses, skeletons, gore, detailed monsters, screaming close-ups, suffering animals, nudity, ethnic caricature, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces of the heroes, cluttered composition.",
+   "prompt": "Wood engraving illustration in the style of classic adventure book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a dark, muted palette (deep sea green, slate blue, soot grey, sepia brown, with small areas of warm lamplight amber), warm aged-paper tone in the highlights. Quiet, eerie mood, never gory. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Period: remote rural Massachusetts, 1913 to 1928 unless the scene names another year. Scene (described in German): Innenansicht: leeres, dunkles Obergeschoss ohne Wände bis unters Spitzdach, Lichtstreifen durch die Bretterritzen, am hinteren Ende nur ein unförmiger Schatten. The room is completely empty: no people, no lantern. Camera and lighting as the scene suggests; one clear main subject, the background simple. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, corpses, skeletons, gore, detailed monsters, screaming close-ups, suffering animals, nudity, ethnic caricature, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces of the heroes, cluttered composition.",
    "quelle": "bildprompts-lovecraft.md",
    "stand": "21.12.2026",
    "abschnitt": "Kapitel 6 – Das vernagelte Haus (Das Grauen von Dunwich)",
    "art": "Lösung",
    "kapitel": 503,
    "ordner": "buecher/lovecraft/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "du_04b_wilbur-allein",
@@ -9745,7 +9745,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 503,
    "ordner": "buecher/lovecraft/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "du_05b_der-wachhund",
@@ -9758,7 +9758,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 503,
    "ordner": "buecher/lovecraft/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "du_06b_die-voegel-fliehen",
@@ -9771,7 +9771,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 503,
    "ordner": "buecher/lovecraft/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "du_07b_die-schlucht",
@@ -9784,7 +9784,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 503,
    "ordner": "buecher/lovecraft/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "du_08b_der-leere-hof",
@@ -9797,7 +9797,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 503,
    "ordner": "buecher/lovecraft/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "du_09b_der-umschlag",
@@ -9810,7 +9810,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 503,
    "ordner": "buecher/lovecraft/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "du_10b_die-nachtwache",
@@ -9823,7 +9823,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 503,
    "ordner": "buecher/lovecraft/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "du_11b_spuren-zum-huegel",
@@ -9836,7 +9836,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 503,
    "ordner": "buecher/lovecraft/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "du_12b_die-graue-wolke",
@@ -9849,7 +9849,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 503,
    "ordner": "buecher/lovecraft/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "du_13b_die-sonne-kommt-zurueck",
@@ -9862,46 +9862,46 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 503,
    "ordner": "buecher/lovecraft/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "in_01_der-billige-bus",
    "info": "Referenzbilder: ref_reisender · Lovecraft Kapitel 9",
    "notiz": "",
-   "prompt": "Wood engraving illustration in the style of classic adventure book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a dark, muted palette (deep sea green, slate blue, soot grey, sepia brown, with small areas of warm lamplight amber), warm aged-paper tone in the highlights. Quiet, eerie mood, never gory. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Period: decayed New England seaport, July 1927 unless the scene names another year. Use the uploaded images as references for the characters and objects. Characters and objects: (1) the traveller, a slim young man of about twenty-one with strikingly large, alert eyes, narrow face, short dark-blond hair, modest grey 1920s suit, soft hat, small suitcase. Scene (described in German): Schalterhalle eines kleinen Bahnhofs der 1920er Jahre, ein schmaler junger Reisender mit großen, wachen Augen, Hut und kleinem Handkoffer zählt Münzen, der beleibte Schalterbeamte beugt sich verschwörerisch durch das Gitter. Camera and lighting as the scene suggests; one clear main subject, the background simple. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, corpses, skeletons, gore, detailed monsters, screaming close-ups, suffering animals, nudity, ethnic caricature, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces of the heroes, cluttered composition.",
+   "prompt": "Wood engraving illustration in the style of classic adventure book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a dark, muted palette (deep sea green, slate blue, soot grey, sepia brown, with small areas of warm lamplight amber), warm aged-paper tone in the highlights. Quiet, eerie mood, never gory. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Period: decayed New England seaport, July 1927 unless the scene names another year. Use the uploaded images as references for the characters and objects. Characters and objects: (1) the traveller, a slim young man of about twenty-one with strikingly large, alert eyes, narrow face, short dark-blond hair, modest grey 1920s suit, soft hat. Scene (described in German): Schalterhalle eines kleinen Bahnhofs der 1920er Jahre, ein schmaler junger Reisender mit großen, wachen Augen, Hut und kleinem Handkoffer zählt Münzen, der beleibte Schalterbeamte beugt sich verschwörerisch durch das Gitter. Camera and lighting as the scene suggests; one clear main subject, the background simple. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, corpses, skeletons, gore, detailed monsters, screaming close-ups, suffering animals, nudity, ethnic caricature, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces of the heroes, cluttered composition.",
    "quelle": "bildprompts-lovecraft.md",
    "stand": "21.12.2026",
    "abschnitt": "Kapitel 9 – Eine Stadt, die auf keiner Karte steht (Schatten über Innsmouth)",
    "art": "Szene",
    "kapitel": 504,
    "ordner": "buecher/lovecraft/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "in_02_was-man-redet",
    "info": "Referenzbilder: ref_reisender · Lovecraft Kapitel 9",
    "notiz": "",
-   "prompt": "Wood engraving illustration in the style of classic adventure book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a dark, muted palette (deep sea green, slate blue, soot grey, sepia brown, with small areas of warm lamplight amber), warm aged-paper tone in the highlights. Quiet, eerie mood, never gory. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Period: decayed New England seaport, July 1927 unless the scene names another year. Use the uploaded images as references for the characters and objects. Characters and objects: (1) the traveller, a slim young man of about twenty-one with strikingly large, alert eyes, narrow face, short dark-blond hair, modest grey 1920s suit, soft hat, small suitcase. Scene (described in German): abends in einer altmodischen Bibliothek, der junge Reisende sitzt zwischen Bücherstapeln unter einer grünen Lampe, im Hintergrund stecken zwei Leute flüsternd die Köpfe zusammen. Camera and lighting as the scene suggests; one clear main subject, the background simple. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, corpses, skeletons, gore, detailed monsters, screaming close-ups, suffering animals, nudity, ethnic caricature, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces of the heroes, cluttered composition.",
+   "prompt": "Wood engraving illustration in the style of classic adventure book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a dark, muted palette (deep sea green, slate blue, soot grey, sepia brown, with small areas of warm lamplight amber), warm aged-paper tone in the highlights. Quiet, eerie mood, never gory. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Period: decayed New England seaport, July 1927 unless the scene names another year. Use the uploaded images as references for the characters and objects. Characters and objects: (1) the traveller, a slim young man of about twenty-one with strikingly large, alert eyes, narrow face, short dark-blond hair, modest grey 1920s suit, soft hat. Scene (described in German): abends in einer altmodischen Bibliothek, der junge Reisende sitzt zwischen Bücherstapeln unter einer grünen Lampe, im Hintergrund stecken zwei Leute flüsternd die Köpfe zusammen. Camera and lighting as the scene suggests; one clear main subject, the background simple. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, corpses, skeletons, gore, detailed monsters, screaming close-ups, suffering animals, nudity, ethnic caricature, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces of the heroes, cluttered composition.",
    "quelle": "bildprompts-lovecraft.md",
    "stand": "21.12.2026",
    "abschnitt": "Kapitel 9 – Eine Stadt, die auf keiner Karte steht (Schatten über Innsmouth)",
    "art": "Szene",
    "kapitel": 504,
    "ordner": "buecher/lovecraft/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "in_03_das-diadem",
    "info": "Referenzbilder: ref_reisender, ref_diadem · Lovecraft Kapitel 9",
    "notiz": "",
-   "prompt": "Wood engraving illustration in the style of classic adventure book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a dark, muted palette (deep sea green, slate blue, soot grey, sepia brown, with small areas of warm lamplight amber), warm aged-paper tone in the highlights. Quiet, eerie mood, never gory. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Period: decayed New England seaport, July 1927 unless the scene names another year. Use the uploaded images as references for the characters and objects. Characters and objects: (1) the traveller, a slim young man of about twenty-one with strikingly large, alert eyes, narrow face, short dark-blond hair, modest grey 1920s suit, soft hat, small suitcase; (2) the diadem: a tall tiara of whitish gold, high in front, with an oddly large, irregular elliptical outline, chased in high relief with waves, seaweed and small half-fish, half-frog shapes. Scene (described in German): ein kleiner Museumsraum bei Nacht, in einem gläsernen Eckschrank leuchtet unter einer elektrischen Lampe ein hohes, weißlich-goldenes Diadem mit Wellen- und Fischmustern auf purpurnem Samtkissen, daneben ein Schildchen ohne lesbare Schrift; die alte Miss Tilton hält einen Schlüsselbund, der junge Reisende beugt sich staunend vor, auf einem Regal steht ein Schiffsmodell. This is a hidden-object picture: each of the following must be clearly visible exactly once, well separated from the others, large enough to tap with a finger and easy to point at (named in German): Diadem auf seinem Kissen; Elektrische Lampe; Schild mit der Beschriftung; Miss Tiltons Schlüsselbund; Altes Schiffsmodell. Camera and lighting as the scene suggests; one clear main subject, the background simple. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, corpses, skeletons, gore, detailed monsters, screaming close-ups, suffering animals, nudity, ethnic caricature, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces of the heroes, cluttered composition.",
+   "prompt": "Wood engraving illustration in the style of classic adventure book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a dark, muted palette (deep sea green, slate blue, soot grey, sepia brown, with small areas of warm lamplight amber), warm aged-paper tone in the highlights. Quiet, eerie mood, never gory. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Period: decayed New England seaport, July 1927 unless the scene names another year. Use the uploaded images as references for the characters and objects. Characters and objects: (1) the traveller, a slim young man of about twenty-one with strikingly large, alert eyes, narrow face, short dark-blond hair, modest grey 1920s suit, soft hat; (2) the diadem: a tall crown-like tiara, big enough for a human head, of bright, polished, pale whitish gold with a warm shine (not bronze, not silver, not green), high in front, with an oddly large, irregular elliptical outline, chased in high relief with waves, seaweed and small half-fish, half-frog shapes. Scene (described in German): ein kleiner Museumsraum bei Nacht, in einem gläsernen Eckschrank leuchtet unter einer elektrischen Lampe ein hohes, weißlich-goldenes Diadem mit Wellen- und Fischmustern auf purpurnem Samtkissen, daneben ein Schildchen ohne lesbare Schrift; die alte Miss Tilton hält einen Schlüsselbund, der junge Reisende beugt sich staunend vor, auf einem Regal steht ein Schiffsmodell. Miss Tilton holds up a big ring with several large iron keys, clearly visible in front of her dark dress. This is a hidden-object picture: each of the following must be clearly visible exactly once, well separated from the others, large enough to tap with a finger and easy to point at (named in German): Diadem auf seinem Kissen; Elektrische Lampe; Schild mit der Beschriftung; Miss Tiltons Schlüsselbund; Altes Schiffsmodell. Camera and lighting as the scene suggests; one clear main subject, the background simple. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, corpses, skeletons, gore, detailed monsters, screaming close-ups, suffering animals, nudity, ethnic caricature, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces of the heroes, cluttered composition.",
    "quelle": "bildprompts-lovecraft.md",
    "stand": "21.12.2026",
    "abschnitt": "Kapitel 9 – Eine Stadt, die auf keiner Karte steht (Schatten über Innsmouth)",
    "art": "Szene",
    "kapitel": 504,
    "ordner": "buecher/lovecraft/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "in_04_ankunft",
@@ -9914,59 +9914,59 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 504,
    "ordner": "buecher/lovecraft/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "in_05_der-ladenjunge",
    "info": "Referenzbilder: ref_reisender · Lovecraft Kapitel 10",
    "notiz": "",
-   "prompt": "Wood engraving illustration in the style of classic adventure book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a dark, muted palette (deep sea green, slate blue, soot grey, sepia brown, with small areas of warm lamplight amber), warm aged-paper tone in the highlights. Quiet, eerie mood, never gory. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Period: decayed New England seaport, July 1927 unless the scene names another year. Use the uploaded images as references for the characters and objects. Characters and objects: (1) the traveller, a slim young man of about twenty-one with strikingly large, alert eyes, narrow face, short dark-blond hair, modest grey 1920s suit, soft hat, small suitcase. Scene (described in German): ein kleiner Lebensmittelladen der 1920er Jahre mit Dosenregalen, ein siebzehnjähriger Junge in Schürze beugt sich über die Theke und zeichnet mit Bleistift einen Stadtplan ohne lesbare Schrift, der Reisende hört gespannt zu, draußen vor dem Fenster schlurft eine gebeugte Gestalt vorbei. Camera and lighting as the scene suggests; one clear main subject, the background simple. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, corpses, skeletons, gore, detailed monsters, screaming close-ups, suffering animals, nudity, ethnic caricature, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces of the heroes, cluttered composition.",
+   "prompt": "Wood engraving illustration in the style of classic adventure book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a dark, muted palette (deep sea green, slate blue, soot grey, sepia brown, with small areas of warm lamplight amber), warm aged-paper tone in the highlights. Quiet, eerie mood, never gory. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Period: decayed New England seaport, July 1927 unless the scene names another year. Use the uploaded images as references for the characters and objects. Characters and objects: (1) the traveller, a slim young man of about twenty-one with strikingly large, alert eyes, narrow face, short dark-blond hair, modest grey 1920s suit, soft hat. Scene (described in German): ein kleiner Lebensmittelladen der 1920er Jahre mit Dosenregalen, ein siebzehnjähriger Junge in Schürze beugt sich über die Theke und zeichnet mit Bleistift einen Stadtplan ohne lesbare Schrift, der Reisende hört gespannt zu, draußen vor dem Fenster schlurft eine gebeugte Gestalt vorbei. Camera and lighting as the scene suggests; one clear main subject, the background simple. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, corpses, skeletons, gore, detailed monsters, screaming close-ups, suffering animals, nudity, ethnic caricature, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces of the heroes, cluttered composition.",
    "quelle": "bildprompts-lovecraft.md",
    "stand": "21.12.2026",
    "abschnitt": "Kapitel 10 – Die stille Stadt (Schatten über Innsmouth)",
    "art": "Szene",
    "kapitel": 504,
    "ordner": "buecher/lovecraft/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "in_06_rundgang",
    "info": "Referenzbilder: ref_reisender · Lovecraft Kapitel 10",
    "notiz": "",
-   "prompt": "Wood engraving illustration in the style of classic adventure book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a dark, muted palette (deep sea green, slate blue, soot grey, sepia brown, with small areas of warm lamplight amber), warm aged-paper tone in the highlights. Quiet, eerie mood, never gory. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Period: decayed New England seaport, July 1927 unless the scene names another year. Use the uploaded images as references for the characters and objects. Characters and objects: (1) the traveller, a slim young man of about twenty-one with strikingly large, alert eyes, narrow face, short dark-blond hair, modest grey 1920s suit, soft hat, small suitcase. Scene (described in German): der Reisende geht mit einem Zettel in der Hand durch eine menschenleere Hafenstraße, links und rechts schiefe, vernagelte Häuser mit schwarzen Fensterlöchern, zwischen ihnen ein Blick auf den versandeten Hafen und die ferne Mole. Camera and lighting as the scene suggests; one clear main subject, the background simple. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, corpses, skeletons, gore, detailed monsters, screaming close-ups, suffering animals, nudity, ethnic caricature, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces of the heroes, cluttered composition.",
+   "prompt": "Wood engraving illustration in the style of classic adventure book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a dark, muted palette (deep sea green, slate blue, soot grey, sepia brown, with small areas of warm lamplight amber), warm aged-paper tone in the highlights. Quiet, eerie mood, never gory. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Period: decayed New England seaport, July 1927 unless the scene names another year. Use the uploaded images as references for the characters and objects. Characters and objects: (1) the traveller, a slim young man of about twenty-one with strikingly large, alert eyes, narrow face, short dark-blond hair, modest grey 1920s suit, soft hat. Scene (described in German): der Reisende geht mit einem Zettel in der Hand durch eine menschenleere Hafenstraße, links und rechts schiefe, vernagelte Häuser mit schwarzen Fensterlöchern, zwischen ihnen ein Blick auf den versandeten Hafen und die ferne Mole. Camera and lighting as the scene suggests; one clear main subject, the background simple. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, corpses, skeletons, gore, detailed monsters, screaming close-ups, suffering animals, nudity, ethnic caricature, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces of the heroes, cluttered composition.",
    "quelle": "bildprompts-lovecraft.md",
    "stand": "21.12.2026",
    "abschnitt": "Kapitel 10 – Die stille Stadt (Schatten über Innsmouth)",
    "art": "Szene",
    "kapitel": 504,
    "ordner": "buecher/lovecraft/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "in_07_der-alte-zadok",
    "info": "Referenzbilder: ref_reisender, ref_zadok · Lovecraft Kapitel 11",
    "notiz": "",
-   "prompt": "Wood engraving illustration in the style of classic adventure book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a dark, muted palette (deep sea green, slate blue, soot grey, sepia brown, with small areas of warm lamplight amber), warm aged-paper tone in the highlights. Quiet, eerie mood, never gory. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Period: decayed New England seaport, July 1927 unless the scene names another year. Use the uploaded images as references for the characters and objects. Characters and objects: (1) the traveller, a slim young man of about twenty-one with strikingly large, alert eyes, narrow face, short dark-blond hair, modest grey 1920s suit, soft hat, small suitcase; (2) Zadok Allen, a very old, bent man with a red face, bushy white beard and watery blue eyes, in unspeakably ragged old clothes. Scene (described in German): ein verfallener, grasbewachsener Kai, auf moosigen Steinen sitzen der junge Reisende und der uralte Zadok mit weißem Bart und Flasche, Zadok hält ihn am Kragen und zeigt mit knochigem Finger über das Meer auf ein fernes schwarzes Riff. Camera and lighting as the scene suggests; one clear main subject, the background simple. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, corpses, skeletons, gore, detailed monsters, screaming close-ups, suffering animals, nudity, ethnic caricature, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces of the heroes, cluttered composition.",
+   "prompt": "Wood engraving illustration in the style of classic adventure book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a dark, muted palette (deep sea green, slate blue, soot grey, sepia brown, with small areas of warm lamplight amber), warm aged-paper tone in the highlights. Quiet, eerie mood, never gory. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Period: decayed New England seaport, July 1927 unless the scene names another year. Use the uploaded images as references for the characters and objects. Characters and objects: (1) the traveller, a slim young man of about twenty-one with strikingly large, alert eyes, narrow face, short dark-blond hair, modest grey 1920s suit, soft hat; (2) Zadok Allen, a very old, bent man with a red face, bushy white beard and watery blue eyes, in unspeakably ragged old clothes. Scene (described in German): ein verfallener, grasbewachsener Kai, auf moosigen Steinen sitzen der junge Reisende und der uralte Zadok mit weißem Bart und Flasche, Zadok hält ihn am Kragen und zeigt mit knochigem Finger über das Meer auf ein fernes schwarzes Riff. Camera and lighting as the scene suggests; one clear main subject, the background simple. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, corpses, skeletons, gore, detailed monsters, screaming close-ups, suffering animals, nudity, ethnic caricature, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces of the heroes, cluttered composition.",
    "quelle": "bildprompts-lovecraft.md",
    "stand": "21.12.2026",
    "abschnitt": "Kapitel 11 – Zadoks Geschichte (Schatten über Innsmouth)",
    "art": "Szene",
    "kapitel": 504,
    "ordner": "buecher/lovecraft/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "in_08_kaeptn-obeds-handel",
    "info": "Referenzbilder: keine · Lovecraft Kapitel 11",
    "notiz": "",
-   "prompt": "Wood engraving illustration in the style of classic adventure book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a dark, muted palette (deep sea green, slate blue, soot grey, sepia brown, with small areas of warm lamplight amber), warm aged-paper tone in the highlights. Quiet, eerie mood, never gory. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Period: decayed New England seaport, July 1927 unless the scene names another year. Scene (described in German): Südseestrand um 1835, der würdevolle Häuptling Walakea in festlicher Tracht überreicht Kapitän Obed Marsh einen kleinen, seltsam geformten Gegenstand aus Blei, ringsum Inselleute mit weißlich-goldenem Schmuck, im Hintergrund eine kleine Vulkaninsel mit Ruinen und Obeds Segelschiff. The island people are shown with dignity as individuals, no caricature. Camera and lighting as the scene suggests; one clear main subject, the background simple. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, corpses, skeletons, gore, detailed monsters, screaming close-ups, suffering animals, nudity, ethnic caricature, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces of the heroes, cluttered composition.",
+   "prompt": "Wood engraving illustration in the style of classic adventure book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a dark, muted palette (deep sea green, slate blue, soot grey, sepia brown, with small areas of warm lamplight amber), warm aged-paper tone in the highlights. Quiet, eerie mood, never gory. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Period: decayed New England seaport, July 1927 unless the scene names another year. Scene (described in German): Südseestrand um 1835, der würdevolle Häuptling Walakea in festlicher Tracht überreicht Kapitän Obed Marsh einen kleinen, seltsam geformten Gegenstand aus Blei, ringsum Inselleute mit weißlich-goldenem Schmuck, im Hintergrund eine kleine Vulkaninsel mit Ruinen und Obeds Segelschiff. The island people are shown with dignity as individuals, no caricature. Polynesian island people: bark-cloth wraps, flower garlands, bare heads and whitish-gold arm rings and necklaces; no feathers, no headbands, no face paint. Camera and lighting as the scene suggests; one clear main subject, the background simple. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, corpses, skeletons, gore, detailed monsters, screaming close-ups, suffering animals, nudity, ethnic caricature, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces of the heroes, cluttered composition.",
    "quelle": "bildprompts-lovecraft.md",
    "stand": "21.12.2026",
    "abschnitt": "Kapitel 11 – Zadoks Geschichte (Schatten über Innsmouth)",
    "art": "Szene",
    "kapitel": 504,
    "ordner": "buecher/lovecraft/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "in_09_zadok-auf-dem-dach",
@@ -9979,111 +9979,111 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 504,
    "ordner": "buecher/lovecraft/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "in_10_kein-bus-heute-abend",
    "info": "Referenzbilder: ref_reisender · Lovecraft Kapitel 12",
    "notiz": "",
-   "prompt": "Wood engraving illustration in the style of classic adventure book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a dark, muted palette (deep sea green, slate blue, soot grey, sepia brown, with small areas of warm lamplight amber), warm aged-paper tone in the highlights. Quiet, eerie mood, never gory. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Period: decayed New England seaport, July 1927 unless the scene names another year. Use the uploaded images as references for the characters and objects. Characters and objects: (1) the traveller, a slim young man of about twenty-one with strikingly large, alert eyes, narrow face, short dark-blond hair, modest grey 1920s suit, soft hat, small suitcase. Scene (described in German): ein trostloses Hotelzimmer mit Eisenbett, einer einzigen schwachen Glühbirne und altem Kleiderschrank, der Reisende kniet an der Tür und schraubt einen Riegel fest, durch das Fenster sieht man im Abendlicht verfallene Dächer. Camera and lighting as the scene suggests; one clear main subject, the background simple. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, corpses, skeletons, gore, detailed monsters, screaming close-ups, suffering animals, nudity, ethnic caricature, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces of the heroes, cluttered composition.",
+   "prompt": "Wood engraving illustration in the style of classic adventure book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a dark, muted palette (deep sea green, slate blue, soot grey, sepia brown, with small areas of warm lamplight amber), warm aged-paper tone in the highlights. Quiet, eerie mood, never gory. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Period: decayed New England seaport, July 1927 unless the scene names another year. Use the uploaded images as references for the characters and objects. Characters and objects: (1) the traveller, a slim young man of about twenty-one with strikingly large, alert eyes, narrow face, short dark-blond hair, modest grey 1920s suit, soft hat. Scene (described in German): ein trostloses Hotelzimmer mit Eisenbett, einer einzigen schwachen Glühbirne und altem Kleiderschrank, der Reisende kniet an der Tür und schraubt einen Riegel fest, durch das Fenster sieht man im Abendlicht verfallene Dächer. Camera and lighting as the scene suggests; one clear main subject, the background simple. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, corpses, skeletons, gore, detailed monsters, screaming close-ups, suffering animals, nudity, ethnic caricature, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces of the heroes, cluttered composition.",
    "quelle": "bildprompts-lovecraft.md",
    "stand": "21.12.2026",
    "abschnitt": "Kapitel 12 – Die Nacht im Gilman House (Schatten über Innsmouth)",
    "art": "Szene",
    "kapitel": 504,
    "ordner": "buecher/lovecraft/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "in_11_schritte-im-flur",
    "info": "Referenzbilder: ref_reisender · Lovecraft Kapitel 12",
    "notiz": "",
-   "prompt": "Wood engraving illustration in the style of classic adventure book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a dark, muted palette (deep sea green, slate blue, soot grey, sepia brown, with small areas of warm lamplight amber), warm aged-paper tone in the highlights. Quiet, eerie mood, never gory. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Period: decayed New England seaport, July 1927 unless the scene names another year. Use the uploaded images as references for the characters and objects. Characters and objects: (1) the traveller, a slim young man of about twenty-one with strikingly large, alert eyes, narrow face, short dark-blond hair, modest grey 1920s suit, soft hat, small suitcase. Scene (described in German): der Reisende steht mit abgeblendeter Taschenlampe im dunklen Hotelzimmer und starrt auf die Tür, deren Klinke sich senkt, durch das Glas über der Tür fällt flackerndes Licht mit unförmigen Schatten. Camera and lighting as the scene suggests; one clear main subject, the background simple. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, corpses, skeletons, gore, detailed monsters, screaming close-ups, suffering animals, nudity, ethnic caricature, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces of the heroes, cluttered composition.",
+   "prompt": "Wood engraving illustration in the style of classic adventure book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a dark, muted palette (deep sea green, slate blue, soot grey, sepia brown, with small areas of warm lamplight amber), warm aged-paper tone in the highlights. Quiet, eerie mood, never gory. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Period: decayed New England seaport, July 1927 unless the scene names another year. Use the uploaded images as references for the characters and objects. Characters and objects: (1) the traveller, a slim young man of about twenty-one with strikingly large, alert eyes, narrow face, short dark-blond hair, modest grey 1920s suit, soft hat. Scene (described in German): der Reisende steht mit abgeblendeter Taschenlampe im dunklen Hotelzimmer und starrt auf die Tür, deren Klinke sich senkt, durch das Glas über der Tür fällt flackerndes Licht mit unförmigen Schatten. Camera and lighting as the scene suggests; one clear main subject, the background simple. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, corpses, skeletons, gore, detailed monsters, screaming close-ups, suffering animals, nudity, ethnic caricature, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces of the heroes, cluttered composition.",
    "quelle": "bildprompts-lovecraft.md",
    "stand": "21.12.2026",
    "abschnitt": "Kapitel 12 – Die Nacht im Gilman House (Schatten über Innsmouth)",
    "art": "Szene",
    "kapitel": 504,
    "ordner": "buecher/lovecraft/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "in_12_ueber-die-daecher",
    "info": "Referenzbilder: ref_reisender · Lovecraft Kapitel 12",
    "notiz": "",
-   "prompt": "Wood engraving illustration in the style of classic adventure book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a dark, muted palette (deep sea green, slate blue, soot grey, sepia brown, with small areas of warm lamplight amber), warm aged-paper tone in the highlights. Quiet, eerie mood, never gory. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Period: decayed New England seaport, July 1927 unless the scene names another year. Use the uploaded images as references for the characters and objects. Characters and objects: (1) the traveller, a slim young man of about twenty-one with strikingly large, alert eyes, narrow face, short dark-blond hair, modest grey 1920s suit, soft hat, small suitcase. Scene (described in German): helle Mondnacht, der Reisende hängt an einem langen dunkelroten Samtvorhang aus einem Hotelfenster und setzt den Fuß auf ein steiles Schieferdach, in dem eine schwarze Dachluke gähnt, hinter anderen Fenstern flackern Laternen. Camera and lighting as the scene suggests; one clear main subject, the background simple. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, corpses, skeletons, gore, detailed monsters, screaming close-ups, suffering animals, nudity, ethnic caricature, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces of the heroes, cluttered composition.",
+   "prompt": "Wood engraving illustration in the style of classic adventure book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a dark, muted palette (deep sea green, slate blue, soot grey, sepia brown, with small areas of warm lamplight amber), warm aged-paper tone in the highlights. Quiet, eerie mood, never gory. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Period: decayed New England seaport, July 1927 unless the scene names another year. Use the uploaded images as references for the characters and objects. Characters and objects: (1) the traveller, a slim young man of about twenty-one with strikingly large, alert eyes, narrow face, short dark-blond hair, modest grey 1920s suit, soft hat. Scene (described in German): helle Mondnacht, der Reisende hängt an einem langen dunkelroten Samtvorhang aus einem Hotelfenster und setzt den Fuß auf ein steiles Schieferdach, in dem eine schwarze Dachluke gähnt, hinter anderen Fenstern flackern Laternen. No suitcase, both hands free. Camera and lighting as the scene suggests; one clear main subject, the background simple. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, corpses, skeletons, gore, detailed monsters, screaming close-ups, suffering animals, nudity, ethnic caricature, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces of the heroes, cluttered composition.",
    "quelle": "bildprompts-lovecraft.md",
    "stand": "21.12.2026",
    "abschnitt": "Kapitel 12 – Die Nacht im Gilman House (Schatten über Innsmouth)",
    "art": "Szene",
    "kapitel": 504,
    "ordner": "buecher/lovecraft/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "in_13_der-schlurfende-gang",
    "info": "Referenzbilder: ref_reisender · Lovecraft Kapitel 12",
    "notiz": "",
-   "prompt": "Wood engraving illustration in the style of classic adventure book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a dark, muted palette (deep sea green, slate blue, soot grey, sepia brown, with small areas of warm lamplight amber), warm aged-paper tone in the highlights. Quiet, eerie mood, never gory. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Period: decayed New England seaport, July 1927 unless the scene names another year. Use the uploaded images as references for the characters and objects. Characters and objects: (1) the traveller, a slim young man of about twenty-one with strikingly large, alert eyes, narrow face, short dark-blond hair, modest grey 1920s suit, soft hat, small suitcase. Scene (described in German): ein mondheller Platz mit eisernem Zaun um eine verwilderte Grünfläche, der Reisende ohne Hut geht geduckt und schlurfend hinüber, hinter ihm dunkle leere Hauseingänge, am Ende der breiten Straße das glitzernde Meer mit blinkendem Licht auf dem Riff. Camera and lighting as the scene suggests; one clear main subject, the background simple. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, corpses, skeletons, gore, detailed monsters, screaming close-ups, suffering animals, nudity, ethnic caricature, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces of the heroes, cluttered composition.",
+   "prompt": "Wood engraving illustration in the style of classic adventure book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a dark, muted palette (deep sea green, slate blue, soot grey, sepia brown, with small areas of warm lamplight amber), warm aged-paper tone in the highlights. Quiet, eerie mood, never gory. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Period: decayed New England seaport, July 1927 unless the scene names another year. Use the uploaded images as references for the characters and objects. Characters and objects: (1) the traveller, a slim young man of about twenty-one with strikingly large, alert eyes, narrow face, short dark-blond hair, modest grey 1920s suit, soft hat. Scene (described in German): ein mondheller Platz mit eisernem Zaun um eine verwilderte Grünfläche, der Reisende ohne Hut geht geduckt und schlurfend hinüber, hinter ihm dunkle leere Hauseingänge, am Ende der breiten Straße das glitzernde Meer mit blinkendem Licht auf dem Riff. No suitcase, both hands free. Camera and lighting as the scene suggests; one clear main subject, the background simple. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, corpses, skeletons, gore, detailed monsters, screaming close-ups, suffering animals, nudity, ethnic caricature, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces of the heroes, cluttered composition.",
    "quelle": "bildprompts-lovecraft.md",
    "stand": "21.12.2026",
    "abschnitt": "Kapitel 12 – Die Nacht im Gilman House (Schatten über Innsmouth)",
    "art": "Szene",
    "kapitel": 504,
    "ordner": "buecher/lovecraft/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "in_14_die-alte-bahnstrecke",
    "info": "Referenzbilder: ref_reisender · Lovecraft Kapitel 12",
    "notiz": "",
-   "prompt": "Wood engraving illustration in the style of classic adventure book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a dark, muted palette (deep sea green, slate blue, soot grey, sepia brown, with small areas of warm lamplight amber), warm aged-paper tone in the highlights. Quiet, eerie mood, never gory. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Period: decayed New England seaport, July 1927 unless the scene names another year. Use the uploaded images as references for the characters and objects. Characters and objects: (1) the traveller, a slim young man of about twenty-one with strikingly large, alert eyes, narrow face, short dark-blond hair, modest grey 1920s suit, soft hat, small suitcase. Scene (described in German): Mondnacht, der Reisende springt in einer langen, scheunenartigen überdachten Eisenbahnbrücke mit Taschenlampe über eine Lücke in den Schwellen, Fledermäuse flattern um ihn, tief unten glänzt der Fluss. Camera and lighting as the scene suggests; one clear main subject, the background simple. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, corpses, skeletons, gore, detailed monsters, screaming close-ups, suffering animals, nudity, ethnic caricature, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces of the heroes, cluttered composition.",
+   "prompt": "Wood engraving illustration in the style of classic adventure book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a dark, muted palette (deep sea green, slate blue, soot grey, sepia brown, with small areas of warm lamplight amber), warm aged-paper tone in the highlights. Quiet, eerie mood, never gory. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Period: decayed New England seaport, July 1927 unless the scene names another year. Use the uploaded images as references for the characters and objects. Characters and objects: (1) the traveller, a slim young man of about twenty-one with strikingly large, alert eyes, narrow face, short dark-blond hair, modest grey 1920s suit, soft hat. Scene (described in German): Mondnacht, der Reisende springt in einer langen, scheunenartigen überdachten Eisenbahnbrücke mit Taschenlampe über eine Lücke in den Schwellen, Fledermäuse flattern um ihn, tief unten glänzt der Fluss. No suitcase, both hands free. Camera and lighting as the scene suggests; one clear main subject, the background simple. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, corpses, skeletons, gore, detailed monsters, screaming close-ups, suffering animals, nudity, ethnic caricature, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces of the heroes, cluttered composition.",
    "quelle": "bildprompts-lovecraft.md",
    "stand": "21.12.2026",
    "abschnitt": "Kapitel 12 – Die Nacht im Gilman House (Schatten über Innsmouth)",
    "art": "Szene",
    "kapitel": 504,
    "ordner": "buecher/lovecraft/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "in_15_der-stammbaum",
    "info": "Referenzbilder: ref_reisender · Lovecraft Kapitel 13",
    "notiz": "",
-   "prompt": "Wood engraving illustration in the style of classic adventure book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a dark, muted palette (deep sea green, slate blue, soot grey, sepia brown, with small areas of warm lamplight amber), warm aged-paper tone in the highlights. Quiet, eerie mood, never gory. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Period: decayed New England seaport, July 1927 unless the scene names another year. Use the uploaded images as references for the characters and objects. Characters and objects: (1) the traveller, a slim young man of about twenty-one with strikingly large, alert eyes, narrow face, short dark-blond hair, modest grey 1920s suit, soft hat, small suitcase. Scene (described in German): ein stilles Archivzimmer, der Reisende sitzt neben einem freundlichen älteren Archivar über alten Papieren und Miniaturbildern, auf einem Blatt ein Stammbaum aus kleinen Porträts ohne lesbare Schrift, der oberste zeigt einen Kapitän mit durchdringendem Blick. Camera and lighting as the scene suggests; one clear main subject, the background simple. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, corpses, skeletons, gore, detailed monsters, screaming close-ups, suffering animals, nudity, ethnic caricature, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces of the heroes, cluttered composition.",
+   "prompt": "Wood engraving illustration in the style of classic adventure book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a dark, muted palette (deep sea green, slate blue, soot grey, sepia brown, with small areas of warm lamplight amber), warm aged-paper tone in the highlights. Quiet, eerie mood, never gory. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Period: decayed New England seaport, July 1927 unless the scene names another year. Use the uploaded images as references for the characters and objects. Characters and objects: (1) the traveller, a slim young man of about twenty-one with strikingly large, alert eyes, narrow face, short dark-blond hair, modest grey 1920s suit, soft hat. Scene (described in German): ein stilles Archivzimmer, der Reisende sitzt neben einem freundlichen älteren Archivar über alten Papieren und Miniaturbildern, auf einem Blatt ein Stammbaum aus kleinen Porträts ohne lesbare Schrift, der oberste zeigt einen Kapitän mit durchdringendem Blick. Camera and lighting as the scene suggests; one clear main subject, the background simple. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, corpses, skeletons, gore, detailed monsters, screaming close-ups, suffering animals, nudity, ethnic caricature, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces of the heroes, cluttered composition.",
    "quelle": "bildprompts-lovecraft.md",
    "stand": "21.12.2026",
    "abschnitt": "Kapitel 13 – Der Schatten bleibt (Schatten über Innsmouth)",
    "art": "Szene",
    "kapitel": 504,
    "ordner": "buecher/lovecraft/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "in_16_der-spiegel",
    "info": "Referenzbilder: ref_reisender · Lovecraft Kapitel 13",
    "notiz": "",
-   "prompt": "Wood engraving illustration in the style of classic adventure book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a dark, muted palette (deep sea green, slate blue, soot grey, sepia brown, with small areas of warm lamplight amber), warm aged-paper tone in the highlights. Quiet, eerie mood, never gory. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Period: decayed New England seaport, July 1927 unless the scene names another year. Use the uploaded images as references for the characters and objects. Characters and objects: (1) the traveller, a slim young man of about twenty-one with strikingly large, alert eyes, narrow face, short dark-blond hair, modest grey 1920s suit, soft hat, small suitcase. Scene (described in German): ein schlichtes Schlafzimmer am Morgen, der Reisende steht vor einem Wandspiegel, im Spiegelbild sind seine Augen größer und starrer und am Hals zeigen sich feine Falten, sein Ausdruck ist eher staunend als erschrocken. The change in the mirror is subtle: larger staring eyes, fine folds at the neck. No monster. Camera and lighting as the scene suggests; one clear main subject, the background simple. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, corpses, skeletons, gore, detailed monsters, screaming close-ups, suffering animals, nudity, ethnic caricature, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces of the heroes, cluttered composition.",
+   "prompt": "Wood engraving illustration in the style of classic adventure book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a dark, muted palette (deep sea green, slate blue, soot grey, sepia brown, with small areas of warm lamplight amber), warm aged-paper tone in the highlights. Quiet, eerie mood, never gory. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Period: decayed New England seaport, July 1927 unless the scene names another year. Use the uploaded images as references for the characters and objects. Characters and objects: (1) the traveller, a slim young man of about twenty-one with strikingly large, alert eyes, narrow face, short dark-blond hair, modest grey 1920s suit, soft hat. Scene (described in German): ein schlichtes Schlafzimmer am Morgen, der Reisende steht vor einem Wandspiegel, im Spiegelbild sind seine Augen größer und starrer und am Hals zeigen sich feine Falten, sein Ausdruck ist eher staunend als erschrocken. Close view from behind his shoulder, the mirror fills most of the picture. He is bareheaded, in an open white shirt, no hat, no jacket, no suitcase. The face in the mirror is still his, but clearly changed: very large, bulging, unblinking eyes, a flatter nose and deep creased folds at both sides of the neck. Astonished, not frightened, no monster. Camera and lighting as the scene suggests; one clear main subject, the background simple. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, corpses, skeletons, gore, detailed monsters, screaming close-ups, suffering animals, nudity, ethnic caricature, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces of the heroes, cluttered composition.",
    "quelle": "bildprompts-lovecraft.md",
    "stand": "21.12.2026",
    "abschnitt": "Kapitel 13 – Der Schatten bleibt (Schatten über Innsmouth)",
    "art": "Szene",
    "kapitel": 504,
    "ordner": "buecher/lovecraft/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "in_01b_keine-stadt-auf-der-karte",
    "info": "Referenzbilder: ref_reisender · Lovecraft Kapitel 9",
    "notiz": "",
-   "prompt": "Wood engraving illustration in the style of classic adventure book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a dark, muted palette (deep sea green, slate blue, soot grey, sepia brown, with small areas of warm lamplight amber), warm aged-paper tone in the highlights. Quiet, eerie mood, never gory. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Period: decayed New England seaport, July 1927 unless the scene names another year. Use the uploaded images as references for the characters and objects. Characters and objects: (1) the traveller, a slim young man of about twenty-one with strikingly large, alert eyes, narrow face, short dark-blond hair, modest grey 1920s suit, soft hat, small suitcase. Scene (described in German): der Reisende beugt sich unter einer Lampe über eine ausgebreitete Küstenkarte ohne lesbare Schrift, sein Finger ruht auf einer leeren Bucht. Camera and lighting as the scene suggests; one clear main subject, the background simple. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, corpses, skeletons, gore, detailed monsters, screaming close-ups, suffering animals, nudity, ethnic caricature, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces of the heroes, cluttered composition.",
+   "prompt": "Wood engraving illustration in the style of classic adventure book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a dark, muted palette (deep sea green, slate blue, soot grey, sepia brown, with small areas of warm lamplight amber), warm aged-paper tone in the highlights. Quiet, eerie mood, never gory. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Period: decayed New England seaport, July 1927 unless the scene names another year. Use the uploaded images as references for the characters and objects. Characters and objects: (1) the traveller, a slim young man of about twenty-one with strikingly large, alert eyes, narrow face, short dark-blond hair, modest grey 1920s suit, soft hat. Scene (described in German): der Reisende beugt sich unter einer Lampe über eine ausgebreitete Küstenkarte ohne lesbare Schrift, sein Finger ruht auf einer leeren Bucht. Camera and lighting as the scene suggests; one clear main subject, the background simple. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, corpses, skeletons, gore, detailed monsters, screaming close-ups, suffering animals, nudity, ethnic caricature, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces of the heroes, cluttered composition.",
    "quelle": "bildprompts-lovecraft.md",
    "stand": "21.12.2026",
    "abschnitt": "Kapitel 9 – Eine Stadt, die auf keiner Karte steht (Schatten über Innsmouth)",
    "art": "Lösung",
    "kapitel": 504,
    "ordner": "buecher/lovecraft/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "in_02b_das-teufelsriff",
@@ -10096,33 +10096,33 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 504,
    "ordner": "buecher/lovecraft/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "in_03b_fischfroesche",
    "info": "Referenzbilder: ref_diadem · Lovecraft Kapitel 9",
    "notiz": "",
-   "prompt": "Wood engraving illustration in the style of classic adventure book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a dark, muted palette (deep sea green, slate blue, soot grey, sepia brown, with small areas of warm lamplight amber), warm aged-paper tone in the highlights. Quiet, eerie mood, never gory. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Period: decayed New England seaport, July 1927 unless the scene names another year. Use the uploaded images as references for the characters and objects. Characters and objects: (1) the diadem: a tall tiara of whitish gold, high in front, with an oddly large, irregular elliptical outline, chased in high relief with waves, seaweed and small half-fish, half-frog shapes. Scene (described in German): Nahaufnahme des Goldreliefs: Wellen, Tang und kleine Wesen, halb Fisch, halb Frosch, mit großen Augen. Camera and lighting as the scene suggests; one clear main subject, the background simple. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, corpses, skeletons, gore, detailed monsters, screaming close-ups, suffering animals, nudity, ethnic caricature, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces of the heroes, cluttered composition.",
+   "prompt": "Wood engraving illustration in the style of classic adventure book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a dark, muted palette (deep sea green, slate blue, soot grey, sepia brown, with small areas of warm lamplight amber), warm aged-paper tone in the highlights. Quiet, eerie mood, never gory. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Period: decayed New England seaport, July 1927 unless the scene names another year. Use the uploaded images as references for the characters and objects. Characters and objects: (1) the diadem: a tall crown-like tiara, big enough for a human head, of bright, polished, pale whitish gold with a warm shine (not bronze, not silver, not green), high in front, with an oddly large, irregular elliptical outline, chased in high relief with waves, seaweed and small half-fish, half-frog shapes. Scene (described in German): Nahaufnahme des Goldreliefs: Wellen, Tang und kleine Wesen, halb Fisch, halb Frosch, mit großen Augen. Camera and lighting as the scene suggests; one clear main subject, the background simple. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, corpses, skeletons, gore, detailed monsters, screaming close-ups, suffering animals, nudity, ethnic caricature, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces of the heroes, cluttered composition.",
    "quelle": "bildprompts-lovecraft.md",
    "stand": "21.12.2026",
    "abschnitt": "Kapitel 9 – Eine Stadt, die auf keiner Karte steht (Schatten über Innsmouth)",
    "art": "Lösung",
    "kapitel": 504,
    "ordner": "buecher/lovecraft/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "in_04b_die-kirchentuer",
    "info": "Referenzbilder: ref_diadem · Lovecraft Kapitel 10",
    "notiz": "",
-   "prompt": "Wood engraving illustration in the style of classic adventure book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a dark, muted palette (deep sea green, slate blue, soot grey, sepia brown, with small areas of warm lamplight amber), warm aged-paper tone in the highlights. Quiet, eerie mood, never gory. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Period: decayed New England seaport, July 1927 unless the scene names another year. Use the uploaded images as references for the characters and objects. Characters and objects: (1) the diadem: a tall tiara of whitish gold, high in front, with an oddly large, irregular elliptical outline, chased in high relief with waves, seaweed and small half-fish, half-frog shapes. Scene (described in German): die offene schwarze Kellertür einer gedrungenen Steinkirche, im Dunkeln nur der Umriss einer gebeugten Gestalt in weitem Gewand mit hohem, matt glänzendem Diadem. Camera and lighting as the scene suggests; one clear main subject, the background simple. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, corpses, skeletons, gore, detailed monsters, screaming close-ups, suffering animals, nudity, ethnic caricature, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces of the heroes, cluttered composition.",
+   "prompt": "Wood engraving illustration in the style of classic adventure book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a dark, muted palette (deep sea green, slate blue, soot grey, sepia brown, with small areas of warm lamplight amber), warm aged-paper tone in the highlights. Quiet, eerie mood, never gory. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Period: decayed New England seaport, July 1927 unless the scene names another year. Use the uploaded images as references for the characters and objects. Characters and objects: (1) the diadem: a tall crown-like tiara, big enough for a human head, of bright, polished, pale whitish gold with a warm shine (not bronze, not silver, not green), high in front, with an oddly large, irregular elliptical outline, chased in high relief with waves, seaweed and small half-fish, half-frog shapes. Scene (described in German): die offene schwarze Kellertür einer gedrungenen Steinkirche, im Dunkeln nur der Umriss einer gebeugten Gestalt in weitem Gewand mit hohem, matt glänzendem Diadem. Camera and lighting as the scene suggests; one clear main subject, the background simple. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, corpses, skeletons, gore, detailed monsters, screaming close-ups, suffering animals, nudity, ethnic caricature, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces of the heroes, cluttered composition.",
    "quelle": "bildprompts-lovecraft.md",
    "stand": "21.12.2026",
    "abschnitt": "Kapitel 10 – Die stille Stadt (Schatten über Innsmouth)",
    "art": "Lösung",
    "kapitel": 504,
    "ordner": "buecher/lovecraft/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "in_05b_vernagelte-fenster",
@@ -10135,7 +10135,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 504,
    "ordner": "buecher/lovecraft/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "in_06b_vor-der-feuerwache",
@@ -10148,7 +10148,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 504,
    "ordner": "buecher/lovecraft/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "in_07b_kaeptn-obed",
@@ -10161,7 +10161,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 504,
    "ordner": "buecher/lovecraft/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "in_08b_nachts-am-riff",
@@ -10174,72 +10174,72 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 504,
    "ordner": "buecher/lovecraft/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "in_09b_zadok-flieht",
    "info": "Referenzbilder: ref_zadok, ref_reisender · Lovecraft Kapitel 11",
    "notiz": "",
-   "prompt": "Wood engraving illustration in the style of classic adventure book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a dark, muted palette (deep sea green, slate blue, soot grey, sepia brown, with small areas of warm lamplight amber), warm aged-paper tone in the highlights. Quiet, eerie mood, never gory. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Period: decayed New England seaport, July 1927 unless the scene names another year. Use the uploaded images as references for the characters and objects. Characters and objects: (1) Zadok Allen, a very old, bent man with a red face, bushy white beard and watery blue eyes, in unspeakably ragged old clothes; (2) the traveller, a slim young man of about twenty-one with strikingly large, alert eyes, narrow face, short dark-blond hair, modest grey 1920s suit, soft hat, small suitcase. Scene (described in German): der alte Zadok springt am Kai mit entsetzt aufgerissenen Augen auf, hinter dem Reisenden zieht eine verdächtige Reihe kleiner Wellen auf das Ufer zu. Camera and lighting as the scene suggests; one clear main subject, the background simple. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, corpses, skeletons, gore, detailed monsters, screaming close-ups, suffering animals, nudity, ethnic caricature, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces of the heroes, cluttered composition.",
+   "prompt": "Wood engraving illustration in the style of classic adventure book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a dark, muted palette (deep sea green, slate blue, soot grey, sepia brown, with small areas of warm lamplight amber), warm aged-paper tone in the highlights. Quiet, eerie mood, never gory. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Period: decayed New England seaport, July 1927 unless the scene names another year. Use the uploaded images as references for the characters and objects. Characters and objects: (1) Zadok Allen, a very old, bent man with a red face, bushy white beard and watery blue eyes, in unspeakably ragged old clothes; (2) the traveller, a slim young man of about twenty-one with strikingly large, alert eyes, narrow face, short dark-blond hair, modest grey 1920s suit, soft hat. Scene (described in German): der alte Zadok springt am Kai mit entsetzt aufgerissenen Augen auf, hinter dem Reisenden zieht eine verdächtige Reihe kleiner Wellen auf das Ufer zu. Camera and lighting as the scene suggests; one clear main subject, the background simple. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, corpses, skeletons, gore, detailed monsters, screaming close-ups, suffering animals, nudity, ethnic caricature, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces of the heroes, cluttered composition.",
    "quelle": "bildprompts-lovecraft.md",
    "stand": "21.12.2026",
    "abschnitt": "Kapitel 11 – Zadoks Geschichte (Schatten über Innsmouth)",
    "art": "Lösung",
    "kapitel": 504,
    "ordner": "buecher/lovecraft/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "in_10b_wach-im-dunkeln",
    "info": "Referenzbilder: ref_reisender · Lovecraft Kapitel 12",
    "notiz": "",
-   "prompt": "Wood engraving illustration in the style of classic adventure book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a dark, muted palette (deep sea green, slate blue, soot grey, sepia brown, with small areas of warm lamplight amber), warm aged-paper tone in the highlights. Quiet, eerie mood, never gory. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Period: decayed New England seaport, July 1927 unless the scene names another year. Use the uploaded images as references for the characters and objects. Characters and objects: (1) the traveller, a slim young man of about twenty-one with strikingly large, alert eyes, narrow face, short dark-blond hair, modest grey 1920s suit, soft hat, small suitcase. Scene (described in German): dunkles Zimmer, der Reisende liegt voll bekleidet mit offenen Augen auf dem Bett, unter der Tür ein schmaler Lichtstreif mit dem Schatten zweier Füße. Camera and lighting as the scene suggests; one clear main subject, the background simple. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, corpses, skeletons, gore, detailed monsters, screaming close-ups, suffering animals, nudity, ethnic caricature, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces of the heroes, cluttered composition.",
+   "prompt": "Wood engraving illustration in the style of classic adventure book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a dark, muted palette (deep sea green, slate blue, soot grey, sepia brown, with small areas of warm lamplight amber), warm aged-paper tone in the highlights. Quiet, eerie mood, never gory. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Period: decayed New England seaport, July 1927 unless the scene names another year. Use the uploaded images as references for the characters and objects. Characters and objects: (1) the traveller, a slim young man of about twenty-one with strikingly large, alert eyes, narrow face, short dark-blond hair, modest grey 1920s suit, soft hat. Scene (described in German): dunkles Zimmer, der Reisende liegt voll bekleidet mit offenen Augen auf dem Bett, unter der Tür ein schmaler Lichtstreif mit dem Schatten zweier Füße. Camera and lighting as the scene suggests; one clear main subject, the background simple. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, corpses, skeletons, gore, detailed monsters, screaming close-ups, suffering animals, nudity, ethnic caricature, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces of the heroes, cluttered composition.",
    "quelle": "bildprompts-lovecraft.md",
    "stand": "21.12.2026",
    "abschnitt": "Kapitel 12 – Die Nacht im Gilman House (Schatten über Innsmouth)",
    "art": "Lösung",
    "kapitel": 504,
    "ordner": "buecher/lovecraft/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "in_11b_der-blick-hinaus",
    "info": "Referenzbilder: keine · Lovecraft Kapitel 12",
    "notiz": "",
-   "prompt": "Wood engraving illustration in the style of classic adventure book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a dark, muted palette (deep sea green, slate blue, soot grey, sepia brown, with small areas of warm lamplight amber), warm aged-paper tone in the highlights. Quiet, eerie mood, never gory. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Period: decayed New England seaport, July 1927 unless the scene names another year. Scene (described in German): Blick aus dem Fenster bei Mondschein in einen tiefen gepflasterten Hof, zwei Fenster weiter ein schräges Schieferdach mit schwarzer Dachluke. Camera and lighting as the scene suggests; one clear main subject, the background simple. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, corpses, skeletons, gore, detailed monsters, screaming close-ups, suffering animals, nudity, ethnic caricature, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces of the heroes, cluttered composition.",
+   "prompt": "Wood engraving illustration in the style of classic adventure book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a dark, muted palette (deep sea green, slate blue, soot grey, sepia brown, with small areas of warm lamplight amber), warm aged-paper tone in the highlights. Quiet, eerie mood, never gory. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Period: decayed New England seaport, July 1927 unless the scene names another year. Scene (described in German): Blick aus dem Fenster bei Mondschein in einen tiefen gepflasterten Hof, zwei Fenster weiter ein schräges Schieferdach mit schwarzer Dachluke. No people, no creatures: only the empty courtyard, roofs and hatch. Camera and lighting as the scene suggests; one clear main subject, the background simple. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, corpses, skeletons, gore, detailed monsters, screaming close-ups, suffering animals, nudity, ethnic caricature, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces of the heroes, cluttered composition.",
    "quelle": "bildprompts-lovecraft.md",
    "stand": "21.12.2026",
    "abschnitt": "Kapitel 12 – Die Nacht im Gilman House (Schatten über Innsmouth)",
    "art": "Lösung",
    "kapitel": 504,
    "ordner": "buecher/lovecraft/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "in_12b_laternen-im-hof",
    "info": "Referenzbilder: ref_diadem · Lovecraft Kapitel 12",
    "notiz": "",
-   "prompt": "Wood engraving illustration in the style of classic adventure book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a dark, muted palette (deep sea green, slate blue, soot grey, sepia brown, with small areas of warm lamplight amber), warm aged-paper tone in the highlights. Quiet, eerie mood, never gory. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Period: decayed New England seaport, July 1927 unless the scene names another year. Use the uploaded images as references for the characters and objects. Characters and objects: (1) the diadem: a tall tiara of whitish gold, high in front, with an oddly large, irregular elliptical outline, chased in high relief with waves, seaweed and small half-fish, half-frog shapes. Scene (described in German): Blick aus einem dunklen Hauseingang in einen Hof, geduckte Gestalten als Umrisse mit schwankenden Laternen, eine trägt ein weites Gewand und ein hohes Diadem. Camera and lighting as the scene suggests; one clear main subject, the background simple. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, corpses, skeletons, gore, detailed monsters, screaming close-ups, suffering animals, nudity, ethnic caricature, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces of the heroes, cluttered composition.",
+   "prompt": "Wood engraving illustration in the style of classic adventure book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a dark, muted palette (deep sea green, slate blue, soot grey, sepia brown, with small areas of warm lamplight amber), warm aged-paper tone in the highlights. Quiet, eerie mood, never gory. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Period: decayed New England seaport, July 1927 unless the scene names another year. Use the uploaded images as references for the characters and objects. Characters and objects: (1) the diadem: a tall crown-like tiara, big enough for a human head, of bright, polished, pale whitish gold with a warm shine (not bronze, not silver, not green), high in front, with an oddly large, irregular elliptical outline, chased in high relief with waves, seaweed and small half-fish, half-frog shapes. Scene (described in German): Blick aus einem dunklen Hauseingang in einen Hof, geduckte Gestalten als Umrisse mit schwankenden Laternen, eine trägt ein weites Gewand und ein hohes Diadem. Camera and lighting as the scene suggests; one clear main subject, the background simple. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, corpses, skeletons, gore, detailed monsters, screaming close-ups, suffering animals, nudity, ethnic caricature, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces of the heroes, cluttered composition.",
    "quelle": "bildprompts-lovecraft.md",
    "stand": "21.12.2026",
    "abschnitt": "Kapitel 12 – Die Nacht im Gilman House (Schatten über Innsmouth)",
    "art": "Lösung",
    "kapitel": 504,
    "ordner": "buecher/lovecraft/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "in_13b_koepfe-im-wasser",
    "info": "Referenzbilder: keine · Lovecraft Kapitel 12",
    "notiz": "",
-   "prompt": "Wood engraving illustration in the style of classic adventure book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a dark, muted palette (deep sea green, slate blue, soot grey, sepia brown, with small areas of warm lamplight amber), warm aged-paper tone in the highlights. Quiet, eerie mood, never gory. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Period: decayed New England seaport, July 1927 unless the scene names another year. Scene (described in German): das mondbeschienene Meer zwischen Riff und Hafen, dutzende dunkle Köpfe und Arme schwimmen auf die Stadt zu, nur als Umrisse. Camera and lighting as the scene suggests; one clear main subject, the background simple. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, corpses, skeletons, gore, detailed monsters, screaming close-ups, suffering animals, nudity, ethnic caricature, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces of the heroes, cluttered composition.",
+   "prompt": "Wood engraving illustration in the style of classic adventure book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a dark, muted palette (deep sea green, slate blue, soot grey, sepia brown, with small areas of warm lamplight amber), warm aged-paper tone in the highlights. Quiet, eerie mood, never gory. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Period: decayed New England seaport, July 1927 unless the scene names another year. Scene (described in German): das mondbeschienene Meer zwischen Riff und Hafen, dutzende dunkle Köpfe und Arme schwimmen auf die Stadt zu, nur als Umrisse. No person in the foreground. Camera and lighting as the scene suggests; one clear main subject, the background simple. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, corpses, skeletons, gore, detailed monsters, screaming close-ups, suffering animals, nudity, ethnic caricature, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces of the heroes, cluttered composition.",
    "quelle": "bildprompts-lovecraft.md",
    "stand": "21.12.2026",
    "abschnitt": "Kapitel 12 – Die Nacht im Gilman House (Schatten über Innsmouth)",
    "art": "Lösung",
    "kapitel": 504,
    "ordner": "buecher/lovecraft/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "in_14b_der-zug-im-mondlicht",
@@ -10252,20 +10252,20 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 504,
    "ordner": "buecher/lovecraft/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "in_15b_das-zweite-diadem",
    "info": "Referenzbilder: ref_reisender, ref_diadem · Lovecraft Kapitel 13",
    "notiz": "",
-   "prompt": "Wood engraving illustration in the style of classic adventure book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a dark, muted palette (deep sea green, slate blue, soot grey, sepia brown, with small areas of warm lamplight amber), warm aged-paper tone in the highlights. Quiet, eerie mood, never gory. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Period: decayed New England seaport, July 1927 unless the scene names another year. Use the uploaded images as references for the characters and objects. Characters and objects: (1) the traveller, a slim young man of about twenty-one with strikingly large, alert eyes, narrow face, short dark-blond hair, modest grey 1920s suit, soft hat, small suitcase; (2) the diadem: a tall tiara of whitish gold, high in front, with an oddly large, irregular elliptical outline, chased in high relief with waves, seaweed and small half-fish, half-frog shapes. Scene (described in German): der Raum einer Bank mit Schließfächern, ein Onkel wickelt zögernd ein weißlich-goldenes Diadem aus einem Tuch, der Reisende weicht mit weit offenen Augen zurück. Camera and lighting as the scene suggests; one clear main subject, the background simple. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, corpses, skeletons, gore, detailed monsters, screaming close-ups, suffering animals, nudity, ethnic caricature, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces of the heroes, cluttered composition.",
+   "prompt": "Wood engraving illustration in the style of classic adventure book illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a dark, muted palette (deep sea green, slate blue, soot grey, sepia brown, with small areas of warm lamplight amber), warm aged-paper tone in the highlights. Quiet, eerie mood, never gory. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Period: decayed New England seaport, July 1927 unless the scene names another year. Use the uploaded images as references for the characters and objects. Characters and objects: (1) the traveller, a slim young man of about twenty-one with strikingly large, alert eyes, narrow face, short dark-blond hair, modest grey 1920s suit, soft hat; (2) the diadem: a tall crown-like tiara, big enough for a human head, of bright, polished, pale whitish gold with a warm shine (not bronze, not silver, not green), high in front, with an oddly large, irregular elliptical outline, chased in high relief with waves, seaweed and small half-fish, half-frog shapes. Scene (described in German): der Raum einer Bank mit Schließfächern, ein Onkel wickelt zögernd ein weißlich-goldenes Diadem aus einem Tuch, der Reisende weicht mit weit offenen Augen zurück. Camera and lighting as the scene suggests; one clear main subject, the background simple. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, violence, corpses, skeletons, gore, detailed monsters, screaming close-ups, suffering animals, nudity, ethnic caricature, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces of the heroes, cluttered composition.",
    "quelle": "bildprompts-lovecraft.md",
    "stand": "21.12.2026",
    "abschnitt": "Kapitel 13 – Der Schatten bleibt (Schatten über Innsmouth)",
    "art": "Lösung",
    "kapitel": 504,
    "ordner": "buecher/lovecraft/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "in_16b_die-stadt-unter-dem-meer",
@@ -10278,7 +10278,7 @@ window.BILDERLISTE = {
    "art": "Lösung",
    "kapitel": 504,
    "ordner": "buecher/lovecraft/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   }
  ]
 };

@@ -66,7 +66,10 @@
     },
     // aus buecher/<id>/kapitel/kNN.js
     // aus buecher/<id>/original/bXkNN.js (Original-Hörbuch, Text wörtlich)
-    original(id, kap) { for (const t of kap.teile) if (t.bild) t.bild = bilderAnpassen({ bild: t.bild }, pakete[id]).bild; originalDaten[id + ':' + kap.id] = kap; },
+    original(id, kap) { 
+      const passend = b => bilderAnpassen({ bild: b }, pakete[id]).bild;
+      for (const t of kap.teile) { if (t.bild) t.bild = passend(t.bild); if (t.bilder) t.bilder = t.bilder.map(([ab, b]) => [ab, passend(b)]); }
+      originalDaten[id + ':' + kap.id] = kap; },
     async ladeOriginal(id, kapId) {
       const p = (buecher[id] && buecher[id].paket) || id, k = p + ':' + kapId;
       if (!originalDaten[k]) await skript(`buecher/${p}/original/${kapId}.js`);

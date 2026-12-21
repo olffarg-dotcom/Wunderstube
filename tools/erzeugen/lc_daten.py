@@ -224,7 +224,7 @@ IN[16] = dict(schritte=[wahl('Was sieht der Reisende im Spiegel?', 'Er bekommt s
 tippflaechen(CT[1], [('Flachrelief aus Ton', (9, 70, 45, 82)), ('Schlüsselring', (30, 82, 49, 91)), ('Dickes Manuskript', (53, 61, 98, 77)),
   ('Stapel Zeitungsausschnitte', (41, 77, 92, 87), (41, 74, 55, 77)), ('Lose Notizzettel', (0, 65, 29, 70), (0, 70, 9, 74))], [('Die Schreibtischlampe', (0, 34, 38, 44)), ('Das Bücherregal', (0, 4, 30, 32))])
 tippflaechen(CT[10], [('Hoher Monolith', (38, 6, 66, 42)), ('Geschnitzte Tür', (18, 39, 37, 68)), ('Kleines Boot am Ufer', (8, 80, 44, 93)), ('Seemann, der ruft', (37, 58, 48, 72)),
-  ('Die Alert draußen auf dem Meer', (79, 52, 98, 61))], [('Eine Laterne', (29.5, 66.5, 35, 71)), ('Andere Seeleute', (57, 58, 74, 70))])
+  ('Die Alert draußen auf dem Meer', (79, 52, 98, 61))], [('Andere Seeleute', (57, 58, 74, 70))])
 tippflaechen(FA[1], [('Eingestürzter Schornstein', (34, 24, 58, 48)), ('Verlassener Brunnen', (63, 37, 90, 54)), ('Umgestürzter toter Baum', (52, 54, 100, 71)),
   ('Reste der alten Straße', (60, 72, 100, 91)), ('Messgerät des Landvermessers†', (36, 53, 51, 64), (36, 64, 58, 94))], [('Der Landvermesser', (10, 46, 34, 93))])
 tippflaechen(FA[5], [('Gras, das leuchtet', (48, 60, 92, 69)), ('Baum mit Blüten in der fremden Farbe', (0, 11, 60, 44), (8, 44, 22, 62)), ('Äste, die sich ohne Wind bewegen', (62, 10, 100, 42), (89, 42, 100, 60)),

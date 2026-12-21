@@ -91,20 +91,6 @@
    ],
    "stoerer": [
     {
-     "name": "Eine Laterne",
-     "x": 32.2,
-     "y": 68.8,
-     "r": 3,
-     "flaechen": [
-      {
-       "x": 29.5,
-       "y": 66.5,
-       "w": 5.5,
-       "h": 4.5
-      }
-     ]
-    },
-    {
      "name": "Andere Seeleute",
      "x": 65.5,
      "y": 64.0,

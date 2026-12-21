@@ -105,7 +105,7 @@
 
     function zeigeAbschnitt() {
       const a = liste[i];
-      zeigeBild(a.bild);
+      if (!a.bilder) zeigeBild(a.bild); // sonst wählt markiere() das Bild zur Textstelle
       schirm.classList.toggle('kapitelkarte', a.art === 'kapitel');
       titel.textContent = a.kopf || '';
       const teile = saetze(a.text);
@@ -229,7 +229,15 @@
       marke++; clearTimeout(uhr);
       if (!behalteTon) ton.pause();
     }
+    // Teile mit mehreren Bildern (bilder: [[Zeichenposition, Bild], …]): Bild zur laufenden Textstelle zeigen
+    function bildZurStelle() {
+      const a = liste[i]; if (!a || !a.bilder) return;
+      const stelle = teile.slice(0, satz + 1).reduce((s, t) => s + t.length + 1, 0);
+      let url = a.bild; for (const [ab, b] of a.bilder) if (ab < stelle) url = b;
+      zeigeBild(url);
+    }
     function markiere() {
+      bildZurStelle();
       text.querySelectorAll('.hb-satz').forEach((s, k) => s.classList.toggle('jetzt', k === satz));
       const s = text.children[satz]; if (s && s.scrollIntoView) s.scrollIntoView({ block: 'nearest' });
     }
@@ -394,7 +402,7 @@
     try { daten = await Promise.all(kap.map(k => Buecher.ladeOriginal(buch.id, k.id))); }
     catch (e) { Spiel.meldung('Hörbuch konnte nicht geladen werden. Bitte mit dem Internet verbinden.', 3500); return; }
     const liste = [], baende = buch.original.some(x => x.band > 1), erzaehlungen = buch.original.length <= 3;
-    for (const k of daten) k.teile.forEach((t, n) => liste.push({ art: 'original', pos: t.id, bild: t.bild, kopf: k.titel, text: t.text.replace(/\n/g, ' '),
+    for (const k of daten) k.teile.forEach((t, n) => liste.push({ art: 'original', pos: t.id, bild: t.bild, bilder: t.bilder, kopf: k.titel, text: t.text.replace(/\n/g, ' '),
       stand: `${baende ? (k.band === 1 ? 'Erster Band · ' : 'Zweiter Band · ') : ''}${erzaehlungen ? k.titel : 'Kapitel ' + k.nr} · ${n + 1}/${k.teile.length}`,
       meta: erzaehlungen ? k.titel : `${k.nr}. ${k.titel}`, album: baende ? `${k.band === 1 ? 'Erster' : 'Zweiter'} Band` : 'Original', buchTitel: buch.titel,
       audio: (buch.originalAudio || {})[t.id] }));
