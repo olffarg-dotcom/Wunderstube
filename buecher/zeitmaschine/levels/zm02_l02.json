@@ -1,0 +1,91 @@
+{
+ "id": "zm02_l02",
+ "kapitel": 2,
+ "kapitelTitel": "Ankunft im Jahr 802 701",
+ "level": 2,
+ "titel": "Tag und Nacht im Flug",
+ "buch": "Die Zeitmaschine (H. G. Wells)",
+ "bild": "buecher/zeitmaschine/bilder/zm02_02_tag-und-nacht.webp",
+ "szene": "Immer schneller folgte die Nacht dem Tag, wie das Schlagen eines schwarzen Flügels. Das Reisen in der Zeit war sehr unangenehm. Es fühlte sich an wie auf einer Rutschbahn, als ob jeden Augenblick ein Zusammenstoß drohe. Bald schien das Laboratorium um den Zeitreisenden zu verschwinden. Er saß im Freien, auf dem Hang, auf dem später sein Haus stehen sollte. Die kleinen Zeiger auf den Zifferblättern rasten herum. Bald fuhr er mehr als ein Jahr in jeder Minute.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-a",
+   "aufgabe": "Tag und Nacht im Flug: Wo geschieht es? Lenke jede Karte ins richtige Fach.",
+   "tempo": 1,
+   "faecher": [
+    {
+     "id": "himmel",
+     "name": "Am Himmel",
+     "symbol": "☀",
+     "richtung": "links"
+    },
+    {
+     "id": "erde",
+     "name": "Auf der Erde",
+     "symbol": "🌳",
+     "richtung": "rechts"
+    },
+    {
+     "id": "maschine",
+     "name": "An der Maschine",
+     "symbol": "⚙",
+     "richtung": "oben"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Die Sonne hüpft über den Himmel, jede Minute ein Tag",
+     "fach": "himmel"
+    },
+    {
+     "text": "Der Mond spinnt durch seine Viertel",
+     "fach": "himmel"
+    },
+    {
+     "text": "Die Sonne wird zu einem Feuerstreif, einem leuchtenden Bogen",
+     "fach": "himmel"
+    },
+    {
+     "text": "Bäume wachsen wie Dampfstrahlen, braun, dann grün",
+     "fach": "erde"
+    },
+    {
+     "text": "Große Gebäude steigen auf und schwinden wie Träume",
+     "fach": "erde"
+    },
+    {
+     "text": "Weißer Schnee blitzt über die Welt, dann das Grün des Frühlings",
+     "fach": "erde"
+    },
+    {
+     "text": "Die Zeiger auf den Zifferblättern rasen",
+     "fach": "maschine"
+    },
+    {
+     "text": "Ein schwerfälliges Schwanken",
+     "fach": "maschine"
+    },
+    {
+     "text": "Ein Brummen",
+     "fach": "maschine"
+    }
+   ],
+   "tipps": [
+    "† Sonne und Mond gehören an den Himmel, Bäume, Häuser und Schnee auf die Erde."
+   ],
+   "notiz": "»Dann sah ich, dass der Sonnengürtel in einer Minute oder weniger von Wendekreis zu Wendekreis auf und nieder schwankte, und dass also meine Geschwindigkeit über ein Jahr in der Minute betrug; und Minute für Minute blitzte der weiße Schnee über die Welt und verschwand, und ihm folgte das helle, kurze Grün des Frühlings.« Und: »Ich sah Bäume wie Dampfstrahlen wachsen und sich ändern; jetzt braun, jetzt grün. Ich sah große Gebäude sich matt und schön erheben und wie Träume schwinden.«"
+  }
+ ],
+ "aufloesung": "Die Angst wich einer seltsamen Heiterkeit. Der Zeitreisende stürzte sich wie im Rausch in die Zukunft. Dann wurde er neugierig. Was würde aus den Menschen geworden sein? Um ihn wuchsen große, glänzende Bauten empor, wie aus Schimmer und Nebel gebaut. Ein reiches Grün floss den Hang herauf und blieb, auch ohne Winter. Die Erde schien ihm sehr schön. Da beschloss er, anzuhalten.",
+ "belohnung": {
+  "ep": 110,
+  "perlen": 11,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Wendekreis",
+  "text": "Im Sommer steht die Sonne mittags höher am Himmel als im Winter. Der Zeitreisende sah sie so schnell auf und ab schwanken, dass er daran die Jahre zählen konnte. Sachinfo†."
+ },
+ "bildLoesung": "buecher/zeitmaschine/bilder/zm02_02b_schnee-und-fruehling.webp"
+}

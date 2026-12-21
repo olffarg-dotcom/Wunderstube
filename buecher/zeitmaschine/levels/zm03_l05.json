@@ -1,0 +1,147 @@
+{
+ "id": "zm03_l05",
+ "kapitel": 3,
+ "kapitelTitel": "Die verschwundene Maschine",
+ "level": 5,
+ "titel": "Geduld!",
+ "buch": "Die Zeitmaschine (H. G. Wells)",
+ "bild": "buecher/zeitmaschine/bilder/zm03_05_geduld.webp",
+ "szene": "Zwei kleine Leute in orangefarbenen Gewändern kamen unter blühenden Apfelbäumen heran. Der Zeitreisende zeigte auf den Sockel und machte ihnen klar, dass er ihn öffnen wollte. Da benahmen sie sich sehr merkwürdig. Sie gingen davon, als habe er sie schwer beleidigt. Einem kleinen Burschen in Weiß ging es genauso. Da riss dem Zeitreisenden die Geduld. Er packte ihn am Gewand – doch als er das Grauen in seinem Gesicht sah, ließ er ihn sofort los. Dann hämmerte er mit einem Kieselstein gegen die Bronzetüren. Drinnen schien sich etwas zu rühren. Es klang fast wie ein Kichern.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Entscheide wie der Zeitreisende.",
+   "frage": "Wie sahen die kleinen Leute aus, als er auf den Sockel zeigte?",
+   "optionen": [
+    {
+     "text": "Wie jemand, dem man eine grobe, ungehörige Geste gemacht hat",
+     "richtig": true
+    },
+    {
+     "text": "Wie jemand, der lachen muss"
+    },
+    {
+     "text": "Wie jemand, der nichts versteht"
+    }
+   ],
+   "tipps": [
+    "† Sie wandten sich ab – als hätte er etwas Unanständiges getan."
+   ],
+   "notiz": "»Geduld!«, sagte er zu sich. »Wenn du deine Maschine wiederhaben willst, musst du die Sphinx in Ruhe lassen. Wenn sie dir deine Maschine wegnehmen wollen, so nützt es wenig, wenn du ihnen die Bronzepaneele ruinierst, und wenn nicht, wirst du sie zurückbekommen, sobald du darum bitten kannst. Tritt dieser Welt entgegen. Lerne ihre Wege, beobachte sie, hüte dich vor zu übereiltem Erraten ihres Sinns. Schließlich wirst du zu allem den Schlüssel finden.« Über die Sprache: Ihre Sätze waren meist einfach und bestanden aus nur zwei Worten. Über die Geste: »Stellen Sie sich vor, Sie gebrauchten einer zartsinnigen Frau gegenüber eine grob ungehörige Geste – sie würde so aussehen.«"
+  },
+  {
+   "mechanik": "ueberzeugen",
+   "aufgabe": "Mahne dich selbst zur Geduld – antworte wie der Zeitreisende.",
+   "gegenueber": "Der Zeitreisende selbst†",
+   "anzeige": "Mut†",
+   "stufen": [
+    "verzweifelt†",
+    "gefasst†",
+    "geduldig†"
+   ],
+   "reaktion": "† Er hört zu.",
+   "runden": [
+    {
+     "einwand": "»Hämmere weiter, bis die Tür bricht!«",
+     "karten": [
+      {
+       "text": "»Wenn sie dir deine Maschine wegnehmen wollen, so nützt es wenig, wenn du ihnen die Bronzepaneele ruinierst.«",
+       "richtig": true
+      },
+      {
+       "text": "† Ich schlage alles kurz und klein!"
+      },
+      {
+       "text": "† Ich packe einen der Kleinen und zwinge ihn, mir zu helfen."
+      }
+     ],
+     "antwort": "† Er lässt den Stein sinken."
+    },
+    {
+     "einwand": "»Setz dich davor und warte!«",
+     "karten": [
+      {
+       "text": "»Tritt dieser Welt entgegen. Lerne ihre Wege, beobachte sie.«",
+       "richtig": true
+      },
+      {
+       "text": "† Ich bleibe hier sitzen, bis ich verhungere."
+      },
+      {
+       "text": "† Ich gebe auf und lege mich schlafen."
+      }
+     ],
+     "antwort": "† Er steht auf."
+    },
+    {
+     "einwand": "»Rate schnell, was das alles bedeutet!«",
+     "karten": [
+      {
+       "text": "»Hüte dich vor zu übereiltem Erraten ihres Sinns.«",
+       "richtig": true
+      },
+      {
+       "text": "† Die Kleinen sind schuld, das ist doch klar!"
+      },
+      {
+       "text": "† Es ist alles ein böser Traum."
+      }
+     ],
+     "antwort": "† Er wird ruhiger."
+    },
+    {
+     "einwand": "»Es ist hoffnungslos!«",
+     "karten": [
+      {
+       "text": "»Schließlich wirst du zu allem den Schlüssel finden.«",
+       "richtig": true
+      },
+      {
+       "text": "† Ja, ich bin für immer verloren."
+      },
+      {
+       "text": "† Dann sollen die Kleinen eben dafür büßen."
+      }
+     ],
+     "antwort": "† Am Morgen hat er neuen Mut."
+    }
+   ],
+   "tipps": [
+    "† Keine Gewalt, kein Aufgeben: beobachten, nicht raten, und den Schlüssel suchen."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Entscheide wie der Zeitreisende.",
+   "frage": "Wie sprachen die kleinen Leute?",
+   "optionen": [
+    {
+     "text": "In Sätzen aus meist nur zwei Wörtern",
+     "richtig": true
+    },
+    {
+     "text": "In langen, schönen Reden"
+    },
+    {
+     "text": "Gar nicht"
+    }
+   ],
+   "tipps": [
+    "† Ihre Sprache war sehr einfach."
+   ]
+  }
+ ],
+ "aufloesung": "Dann sah der Zeitreisende plötzlich das Komische an seiner Lage. Jahrelang hatte er gearbeitet, um in die Zukunft zu kommen. Und jetzt wollte er nichts sehnlicher, als wieder herauszukommen! Er hatte sich die verzwickteste Falle gebaut, die je ein Mensch erdacht hat. Da lachte er laut. Er schob den Gedanken an die Maschine beiseite und lernte weiter die Sprache. Aber er entfernte sich nie mehr als ein paar Meilen von der Sphinx.",
+ "belohnung": {
+  "ep": 220,
+  "perlen": 22,
+  "hinweis": "† Platzhalter",
+  "titel": "Geduldiger Forscher"
+ },
+ "logbuch": {
+  "titel": "Monomanie",
+  "text": "Ein altes Wort dafür, dass jemand nur noch an eine einzige Sache denken kann. Der Zeitreisende warnt sich selbst davor. Sachinfo†."
+ },
+ "bildLoesung": "buecher/zeitmaschine/bilder/zm03_05b_er-lacht.webp"
+}

@@ -1,0 +1,67 @@
+{
+ "id": "zm05_l04",
+ "kapitel": 5,
+ "kapitelTitel": "Die Morlocken",
+ "level": 4,
+ "titel": "Vier Streichhölzer",
+ "buch": "Die Zeitmaschine (H. G. Wells)",
+ "bild": "buecher/zeitmaschine/bilder/zm05_04_flucht-zum-schacht.webp",
+ "szene": "Im Dunkeln berührte eine Hand die Hand des Zeitreisenden. Dünne Finger tasteten über sein Gesicht. Er hörte ringsum das Atmen vieler Wesen. Jemand wollte ihm die Streichholzschachtel aus der Hand ziehen. Andere zupften an seinen Kleidern. Er schrie, so laut er konnte. Sie fuhren auseinander. Doch sie kamen wieder, kühner, und gaben einen seltsamen, lachenden Laut von sich. Er hatte furchtbare Angst. Vier Streichhölzer mussten ihn zurück zum Schacht bringen.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "abfolge",
+   "aufgabe": "Der Rückweg: Merke dir die Reihenfolge.",
+   "bewegungen": [
+    "Erstes Streichholz an, mit einem Stück Papier verlängert",
+    "Rückzug bis in den engen Tunnel",
+    "Das Licht wird ausgeblasen",
+    "Zweites Streichholz vor den geblendeten Gesichtern schwenken",
+    "Drittes Streichholz, fast abgebrannt an der Schachtöffnung",
+    "Viertes Streichholz – es geht sofort aus",
+    "Die Hand an den Klettergriffen, losreißen und hinaufklettern"
+   ],
+   "runden": [
+    3,
+    5,
+    7
+   ],
+   "anzeigeMs": 1600,
+   "tipps": [
+    "† Vier Streichhölzer nacheinander – das letzte geht sofort aus."
+   ],
+   "notiz": "»Sie können sich kaum vorstellen, wie ekelhaft unmenschlich sie aussahen – diese blassen, kinnlosen Gesichter und großen lidlosen, rötlichgrauen Augen! – als sie so in ihrer Blindheit und Verwirrung starrten.« Das erste Streichholz verlängerte er durch ein Stück Papier aus seiner Tasche. Kaum war er im Tunnel, wurde das Licht ausgeblasen, und er hörte die Morlocken wie Wind unter Blättern rascheln. Das letzte Streichholz ging sofort aus. »Nur ein kleines Geschöpf folgte mir eine Strecke weit und trug fast meinen Stiefel als Trophäe davon.«"
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Entscheide wie der Zeitreisende.",
+   "frage": "Was hätte ein kleiner Morlock fast als Beute davongetragen?",
+   "optionen": [
+    {
+     "text": "Seinen Stiefel",
+     "richtig": true
+    },
+    {
+     "text": "Seine Jacke"
+    },
+    {
+     "text": "Seine Streichholzschachtel"
+    }
+   ],
+   "tipps": [
+    "† Ein kleines Geschöpf folgte ihm beim Hinaufklettern ein Stück weit."
+   ]
+  }
+ ],
+ "aufloesung": "Der Aufstieg schien endlos. Auf den letzten Metern wurde ihm übel, und der Kopf drehte sich ihm. Irgendwie kam er über den Brunnenrand und stolperte aus der Ruine in den blendenden Sonnenschein. Er fiel aufs Gesicht. Selbst der Boden roch frisch und sauber. Weena küsste ihm Hände und Ohren. Andere Eloi waren auch da. Dann wurde ihm schwarz vor Augen.",
+ "belohnung": {
+  "ep": 170,
+  "perlen": 17,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Sicherheitszündholz",
+  "text": "Ein Streichholz, das nur an der Reibfläche der Schachtel zündet. Erfunden Mitte des 19. Jahrhunderts in Schweden. Sachinfo†."
+ },
+ "bildLoesung": "buecher/zeitmaschine/bilder/zm05_04b_im-sonnenschein.webp"
+}

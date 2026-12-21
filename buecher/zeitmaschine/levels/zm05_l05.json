@@ -1,0 +1,179 @@
+{
+ "id": "zm05_l05",
+ "kapitel": 5,
+ "kapitelTitel": "Die Morlocken",
+ "level": 5,
+ "titel": "Als die Nacht kam",
+ "buch": "Die Zeitmaschine (H. G. Wells)",
+ "bild": "buecher/zeitmaschine/bilder/zm05_05_unter-fremden-sternen.webp",
+ "szene": "Jetzt fühlte sich der Zeitreisende wie ein Tier in einer Falle. Er fürchtete den Neumond. Jede Nacht wurde es länger dunkel. Jetzt verstand er die Angst der Eloi vor dem Dunkel. Er wollte sich wenigstens verteidigen. Er brauchte eine Festung zum Schlafen. Abends nahm er Weena auf die Schultern und machte sich auf den Weg zum grünen Porzellanpalast. Unterwegs pflückte Weena Blumen und steckte sie ihm in die Taschen. Als es dunkel wurde, lag ein großer, schwarzer Wald vor ihnen.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Als die Nacht kam: Was dachte er früher, und was dachte er jetzt?",
+   "tafeln": [
+    {
+     "id": "frueher",
+     "name": "Was er früher dachte"
+    },
+    {
+     "id": "jetzt",
+     "name": "Was er jetzt dachte"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Die Eloi sind die Herren, die Morlocken ihre Diener",
+     "passt": [
+      {
+       "tafel": "frueher",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Die Eloi leben von der Arbeit der Morlocken",
+     "passt": [
+      {
+       "tafel": "frueher",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Die Eloi sind nur noch eine schöne Nichtigkeit",
+     "passt": [
+      {
+       "tafel": "jetzt",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Die Morlocken dienen ihnen nur noch aus alter Gewohnheit",
+     "passt": [
+      {
+       "tafel": "jetzt",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Die alte Ordnung hat sich umgekehrt",
+     "passt": [
+      {
+       "tafel": "jetzt",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Die Eloi lernen wieder die Furcht kennen",
+     "passt": [
+      {
+       "tafel": "jetzt",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Früher glaubte er an Herren und Diener. Jetzt sieht er, dass die Eloi Angst haben."
+   ],
+   "notiz": "Der Zeitreisende unterbrach hier seine Erzählung, steckte die Hand in die Tasche und legte schweigend zwei welke Blumen, sehr großen weißen Malven nicht unähnlich, auf den kleinen Tisch. Weena hielt seine Taschen für eine seltsame Art Vasen. Sein Plan: eine sichere Zuflucht, Waffen aus Metall oder Stein, ein Mittel zum Feuermachen, »denn nichts, wusste ich, konnte gegen diese Morlocken wirksamer sein«, eine Art Mauerbrecher für die Bronzetüren. »Weena hatte ich beschlossen in unsere Zeit mitzunehmen.« Am Himmel stand südwärts ein sehr heller roter Stern, der ihm neu war, und ein heller Planet leuchtete »freundlich und fest wie das Gesicht eines alten Freundes«."
+  },
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Sein Plan: Lege die Schritte in die richtige Reihenfolge.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "Schluss"
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Eine sichere Zuflucht finden"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Waffen aus Metall oder Stein machen"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Feuer machen, damit er eine Fackel hat"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Die Bronzetüren unter der Sphinx mit einer Art Mauerbrecher aufbrechen"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Mit der Maschine fliehen und Weena mitnehmen"
+    }
+   ],
+   "minZuege": 5,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Erst sicher sein, dann sich wappnen, dann die Maschine holen."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Entscheide wie der Zeitreisende.",
+   "frage": "Was legte der Zeitreisende in Richmond plötzlich schweigend auf den Tisch?",
+   "optionen": [
+    {
+     "text": "Zwei welke Blumen, großen weißen Malven ähnlich",
+     "richtig": true
+    },
+    {
+     "text": "Einen Stiefel"
+    },
+    {
+     "text": "Ein Streichholz"
+    }
+   ],
+   "tipps": [
+    "† Weena hatte sie ihm in die Taschen gesteckt."
+   ]
+  }
+ ],
+ "aufloesung": "Der Zeitreisende wagte sich nachts nicht in den Wald. Er hüllte die schlafende Weena in seine Jacke und wachte auf dem offenen Hügel. Über ihm standen fremde Sterne. Die alten Sternbilder waren verschwunden. Nur die Milchstraße sah aus wie früher. In dieser Nacht begriff er, was das Fleisch in der Unterwelt gewesen war: Die Morlocken holten sich in den dunklen Nächten Eloi als Nahrung. Es war zu grauenhaft. Er sah auf die kleine Weena, die neben ihm schlief, und schob den Gedanken weg. Am Morgen ging der alte Mond auf, dünn und weiß. Kein Morlock war gekommen.",
+ "belohnung": {
+  "ep": 240,
+  "perlen": 24,
+  "hinweis": "† Platzhalter",
+  "titel": "Wächter unter fremden Sternen"
+ },
+ "logbuch": {
+  "titel": "Der wandernde Himmelspol",
+  "text": "Die Erdachse taumelt ganz langsam wie ein Kreisel. Der Zeitreisende sagt, dieser Kreis sei auf seiner Reise nur vierzigmal durchlaufen worden. Heute rechnet man mit etwa 26 000 Jahren für einen Umlauf; bis zum Jahr 802 701 wären das eher rund 31. Sachinfo†."
+ },
+ "bildLoesung": "buecher/zeitmaschine/bilder/zm05_05b_zwei-welke-blumen.webp"
+}

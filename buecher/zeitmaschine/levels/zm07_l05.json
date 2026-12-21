@@ -1,0 +1,159 @@
+{
+ "id": "zm07_l05",
+ "kapitel": 7,
+ "kapitelTitel": "Bis ans Ende der Welt",
+ "level": 5,
+ "titel": "Er kehrte nie zurück",
+ "buch": "Die Zeitmaschine (H. G. Wells)",
+ "bild": "buecher/zeitmaschine/bilder/zm07_05_er-kehrte-nie-zurueck.webp",
+ "szene": "Die Sonne wurde wieder golden, der Himmel blau. Die Zeiger liefen rückwärts. Dann umgaben den Zeitreisenden wieder die alten Wände seines Laboratoriums. Er sah Mrs. Watchett noch einmal, aber diesmal rückwärts: Sie glitt mit dem Rücken voran durchs Zimmer. Zitternd stieg er ab. Auf dem Tisch an der Tür lag die Zeitung, das Datum war heute, die Uhr zeigte fast acht. Er hörte Stimmen und Tellerklappern. Er roch gutes Fleisch und öffnete die Tür. »Den Rest wissen Sie«, sagte er zu seinen Gästen. Dann war die Geschichte zu Ende. Und keiner sagte etwas.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Er kehrte nie zurück: Was spricht für die Reise, was dagegen?",
+   "tafeln": [
+    {
+     "id": "fuer",
+     "name": "Spricht für die Reise"
+    },
+    {
+     "id": "gegen",
+     "name": "Spricht dagegen"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Zwei welke weiße Blumen, die der Arzt nicht kennt",
+     "passt": [
+      {
+       "tafel": "fuer",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Halb verheilte Narben auf den Knöcheln",
+     "passt": [
+      {
+       "tafel": "fuer",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Die Maschine steht in einer anderen Ecke als vorher",
+     "passt": [
+      {
+       "tafel": "fuer",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "An ihr hängen Gras und Moos, eine Schiene ist verbogen",
+     "passt": [
+      {
+       "tafel": "fuer",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Der Herausgeber: »Wie schade es ist, dass Sie kein Geschichtenerzähler sind!«",
+     "passt": [
+      {
+       "tafel": "gegen",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Der Herausgeber hält alles für eine »lustige Lüge«",
+     "passt": [
+      {
+       "tafel": "gegen",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Der Arzt meint, er sei überarbeitet",
+     "passt": [
+      {
+       "tafel": "gegen",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Der Zeitreisende selbst: »Ich glaube es selber kaum.«",
+     "passt": [
+      {
+       "tafel": "gegen",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 8,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Dinge, die man sehen und anfassen kann, sprechen für die Reise. Meinungen und Zweifel sprechen dagegen."
+   ],
+   "notiz": "Die Maschine landete in der Nordwestecke des Laboratoriums, gestartet war sie in der Südostecke: genau die Entfernung vom kleinen Rasen bis zum Sockel der Sphinx. Der Arzt über die Blumen: »Das Gynaeceum ist merkwürdig.« Auf die Frage, woher er sie habe: »Weena steckte sie mir in die Tasche, als ich in die Zeit reiste.« Am Ende des Buches: »Und ich trage zu meinem Trost zwei fremdartige weiße Blumen bei mir – verschrumpft jetzt, braun und platt und zerbrechlich – als Zeugnis, dass selbst, als der Geist und die Kraft gewichen waren, Dankbarkeit und gegenseitige Liebe im Herzen des Menschen weiterlebten.«"
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Entscheide wie der Zeitreisende.",
+   "frage": "Was nahm der Zeitreisende am nächsten Tag mit auf seine zweite Reise?",
+   "optionen": [
+    {
+     "text": "Eine kleine Kamera und einen Rucksack",
+     "richtig": true
+    },
+    {
+     "text": "Weenas Blumen"
+    },
+    {
+     "text": "Die Eisenstange"
+    }
+   ],
+   "tipps": [
+    "† Diesmal wollte er Beweise mitbringen."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Entscheide wie der Zeitreisende.",
+   "frage": "Was trägt der Erzähler am Ende zum Trost bei sich?",
+   "optionen": [
+    {
+     "text": "Zwei fremdartige weiße Blumen, als Zeichen, dass Dankbarkeit und Liebe weiterlebten",
+     "richtig": true
+    },
+    {
+     "text": "Ein Modell der Zeitmaschine"
+    },
+    {
+     "text": "Ein Foto aus der Zukunft"
+    }
+   ],
+   "tipps": [
+    "† Sie stammen von Weena."
+   ]
+  }
+ ],
+ "aufloesung": "Am nächsten Tag besuchte der Erzähler den Zeitreisenden noch einmal. »Reisen Sie wirklich durch die Zeit?« – »Wirklich und wahrhaftig.« In einer halben Stunde, versprach er, wolle er es beweisen, mit Proben und Fotografien. Dann ging er ins Laboratorium. Ein Ruf, ein Schlag, ein Luftzug. Als der Erzähler die Tür öffnete, sah er für einen Moment eine durchsichtige Gestalt in einem Wirbel aus Schwarz und Messing. Dann war das Laboratorium leer. Die Zeitmaschine war fort. Der Erzähler wartete. Doch der Zeitreisende verschwand vor drei Jahren, und er kehrte nie zurück. Vielleicht ist er in die Steinzeit geraten, zu den Sauriern, oder in eine bessere Zukunft. Niemand weiß es.",
+ "belohnung": {
+  "ep": 500,
+  "perlen": 50,
+  "hinweis": "† Platzhalter",
+  "titel": "Reisender bis ans Ende der Zeit"
+ },
+ "logbuch": {
+  "titel": "H. G. Wells",
+  "text": "Herbert George Wells (1866–1946) war ein englischer Schriftsteller. »Die Zeitmaschine« erschien 1895 und war sein erstes großes Buch. Das Wort »Zeitmaschine« ist durch ihn berühmt geworden. Sachinfo†."
+ },
+ "bildLoesung": "buecher/zeitmaschine/bilder/zm07_05b_zwei-weisse-blumen.webp"
+}

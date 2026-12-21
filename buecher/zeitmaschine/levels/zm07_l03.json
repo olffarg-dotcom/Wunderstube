@@ -1,0 +1,114 @@
+{
+ "id": "zm07_l03",
+ "kapitel": 7,
+ "kapitelTitel": "Bis ans Ende der Welt",
+ "level": 3,
+ "titel": "Der rote Strand",
+ "buch": "Die Zeitmaschine (H. G. Wells)",
+ "bild": "buecher/zeitmaschine/bilder/zm07_03_der-rote-strand.webp",
+ "szene": "Weit oben am Hang erklang ein harter Schrei. Etwas wie ein riesiger weißer Schmetterling flatterte zum Himmel hinauf. Der Zeitreisende setzte sich fester in den Sattel. Dann sah er, dass ein rötlicher Felsbrocken ganz in der Nähe langsam auf ihn zukroch. Es war kein Fels. Es war ein riesiges krebsartiges Geschöpf. Da kitzelte etwas an seiner Wange, wie eine Fliege.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "blitzbild",
+   "aufgabe": "Das Krebswesen ist kurz zu sehen. Präge dir ein, wie es aussieht.",
+   "merkText": "Präge dir das Krebswesen ein.",
+   "kartenWort": "Merkmal",
+   "frageText": "Passt es zu dem Krebswesen?",
+   "steckbriefe": [
+    {
+     "titel": "Das Krebswesen",
+     "faecher": [
+      "passt"
+     ]
+    }
+   ],
+   "faecher": [
+    {
+     "id": "passt",
+     "name": "Das Krebswesen"
+    },
+    {
+     "id": "nein",
+     "name": "passt nicht"
+    }
+   ],
+   "karten": [
+    {
+     "text": "so groß wie ein Tisch",
+     "fach": "passt"
+    },
+    {
+     "text": "viele Beine, langsam und unsicher",
+     "fach": "passt"
+    },
+    {
+     "text": "große, schwankende Scheren",
+     "fach": "passt"
+    },
+    {
+     "text": "lange Fühler wie Fuhrmannspeitschen",
+     "fach": "passt"
+    },
+    {
+     "text": "Stielaugen an der metallischen Stirn",
+     "fach": "passt"
+    },
+    {
+     "text": "runzliger Rücken mit Buckeln und grünlicher Kruste",
+     "fach": "passt"
+    },
+    {
+     "text": "Flügel†",
+     "fach": "nein",
+     "distraktor": true
+    },
+    {
+     "text": "ein Panzer aus Gold†",
+     "fach": "nein",
+     "distraktor": true
+    }
+   ],
+   "durchgaenge": [
+    4,
+    4
+   ],
+   "anzeigeMs": 9000,
+   "tipps": [
+    "† Es ist ein riesiger Krebs – ohne Flügel und ohne Gold."
+   ],
+   "notiz": "»Können Sie sich einen Krebs vorstellen, so groß wie den Tisch da, der sich mit seinen vielen Beinen langsam und unsicher bewegt, dessen große Scheren schwanken, dessen lange Fühler wie Fuhrmannspeitschen schwingen und tasten, und dessen Stielaugen Sie auf beiden Seiten seiner metallischen Stirn anglühen?« Der Rücken war runzlig und mit hässlichen Buckeln verziert, und eine grünliche Kruste fleckte ihn hier und da. Als er nach dem Kitzeln am Ohr griff, fasste er etwas Fadenartiges: den Fühler eines zweiten Krebsungeheuers, das gerade hinter ihm stand."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Entscheide wie der Zeitreisende.",
+   "frage": "Was hatte er an seinem Ohr gepackt?",
+   "optionen": [
+    {
+     "text": "Den Fühler eines zweiten Krebses, der direkt hinter ihm stand",
+     "richtig": true
+    },
+    {
+     "text": "Eine Fliege"
+    },
+    {
+     "text": "Ein Blatt"
+    }
+   ],
+   "tipps": [
+    "† Es waren mehr als ein Krebs am Strand."
+   ]
+  }
+ ],
+ "aufloesung": "Im Nu lag die Hand des Zeitreisenden am Hebel. Er sprang einen Monat weiter. Aber er stand noch am selben Strand, und Dutzende der Krebse krochen zwischen den grünen Flechten umher. Über allem lag eine schauerliche Öde. Er fuhr weiter, in großen Schritten von tausend Jahren und mehr. Er sah zu, wie die Sonne immer größer und matter wurde. Und wie das Leben auf der alten Erde verebbte.",
+ "belohnung": {
+  "ep": 220,
+  "perlen": 22,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Krustentiere",
+  "text": "Krebse, Hummer und Krabben gehören dazu. Sie tragen ihr Skelett als harten Panzer außen am Körper. Krebse so groß wie ein Tisch gibt es nicht; die größte heutige Krabbe, die Japanische Riesenkrabbe, hat aber Beine von über drei Metern Spannweite. Sachinfo†."
+ },
+ "bildLoesung": "buecher/zeitmaschine/bilder/zm07_03b_flucht-durch-die-zeit.webp"
+}
