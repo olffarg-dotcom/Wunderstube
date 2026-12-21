@@ -15,8 +15,9 @@
   const BILDER = {
     flach: { bild: 'bilder/regal/regal.webp', seiten: 9 / 16, innen: [0.065, 0.935],
       boeden: [[0.100, 0.238], [0.268, 0.408], [0.435, 0.579], [0.598, 0.746], [0.765, 0.918]] },
-    d3: { bild: 'bilder/regal/regal3d.webp', seiten: 2 / 3, innen: [0.125, 0.875],
-      boeden: [[0.065, 0.211], [0.226, 0.371], [0.387, 0.542], [0.563, 0.709], [0.733, 0.879]] }
+    // Standlinie = Oberkante der Bodenvorderkante (Bücher stehen bündig vorn), oben = Unterkante des Bodens darüber
+    d3: { bild: 'bilder/regal/regal3d.webp', seiten: 2 / 3, innen: [0.118, 0.882], buchFaktor: 0.86,
+      boeden: [[0.0646, 0.2107], [0.2276, 0.3707], [0.3876, 0.547], [0.563, 0.717], [0.733, 0.895]] }
   };
   let B = BILDER.flach;
   const LUECKE = 6, STAPEL_MAX = 3, TRUHE = 'truhe';
@@ -66,7 +67,7 @@
   const skala = () => fachHoehe(2) / 100; // Buchmaße wachsen mit der Fachhöhe
   function dicke(id) { const w = Buecher.get(id); return Math.round((40 + Math.min(10, (w ? w.levels.length : 20) / 8)) * skala()); }
   const TRUHE_B = 120, TRUHE_SEITEN = 251 / 184; // Truhenbild auf die Truhe zugeschnitten (steht so auf dem Boden)
-  function hoehe(id, n) { const w = Buecher.get(id); return Math.round(fachHoehe(n) * (w ? art(w).hoehe : 0.86)); }
+  function hoehe(id, n) { const w = Buecher.get(id); return Math.round(fachHoehe(n) * (w ? art(w).hoehe : 0.86) * (B.buchFaktor || 1)); }
   // Breite eines Eintrags auf dem Boden: stehend = Dicke, liegend/Stapel = Höhe des längsten Buchs, Truhe fest
   function breiteVon(e, n) {
     const r = K.stand().regal || { liegend: {} };
@@ -159,7 +160,7 @@
     mass = { breite, hoehe: Math.round(breite / B.seiten) };
     bild.style.width = breite + 'px'; bild.style.height = mass.hoehe + 'px';
     r.boeden.forEach((b, n) => bild.append(bodenEl(b, n)));
-    if (d3 && R3) { R3.zeichnen(bild); R3.wackeln(ordnen && !(document.documentElement.dataset.bewegung === 'wenig')); }
+    if (d3 && R3) { R3.zeichnen(bild, B); R3.wackeln(ordnen && !(document.documentElement.dataset.bewegung === 'wenig')); }
     if (!st.eingefuehrt && window.Menue) Menue.einfuehrung();
   }
   function bodenEl(boden, n) {

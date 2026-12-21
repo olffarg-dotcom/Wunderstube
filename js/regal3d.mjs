@@ -1,22 +1,26 @@
 /* 3D-Bücher vor dem Regalbild (Florian 21.12.2026, Vorlage: sein Gemini-Versuch mit three.js).
    Lage, Ziehen, Tippen und Beschriftung bleiben im DOM (js/regal.js): die Buchknöpfe liegen unsichtbar über den
    3D-Büchern. Dieses Modul zeichnet zu jedem Buchknopf einen Quader, dessen Vorderseite genau auf dem Knopf liegt.
-   Kamera: gerade nach vorn, über dem Regal (Linsenverschiebung statt Neigung) – so bleibt die Vorderseite unverzerrt,
-   und man sieht die Bücher auf allen Böden leicht von oben, wie das Regalbild. Kein Dauerlauf: gezeichnet wird nur
+   Kamera = Perspektive des Regalfotos (am Bild gemessen 21.12.): Auge mittig auf Höhe des zweiten Bodens, die
+   Rückwand erscheint um den Faktor 0,956 kleiner als die Vorderkanten. Die Vorderkanten der Böden liegen in der Ebene
+   z = 0, die Bücher stehen bündig vorn darauf. So sieht man – wie beim Regal selbst – die oberen Bücher leicht von
+   unten, die unteren von oben, links die rechte und rechts die linke Buchseite. Jedes Fach wird für sich gezeichnet
+   (Schere), damit der Boden darüber und die Seitenwände die Bücher verdecken. Kein Dauerlauf: gezeichnet wird nur
    nach Änderungen, im Ordnen-Modus wackeln die Bücher. */
 import * as THREE from '../vendor/three/three.module.min.js';
 
-const AUGE_HOEHE = -0.18;   // Augenhöhe über dem Bild (Anteil der Bildhöhe, negativ = oberhalb)
-const AUGE_ABSTAND = 6;     // Abstand der Kamera in Bildhöhen (größer = flacher)
+const AUGE_HOEHE = 0.375;   // Augenhöhe im Bild (Anteil der Bildhöhe): dort sieht man den Boden genau von vorn
+const AUGE_ABSTAND = 2.72;  // Kameraabstand in Bildhöhen: Regaltiefe ≈ 0,125 Bildhöhen ergibt den Faktor 0,956
 const TIEFE = 0.66;         // Buchtiefe im Verhältnis zur Buchhöhe
 
 let renderer = null, szene = null, kamera = null, buehne = null, leinwand = null;
-let mass = { w: 1, h: 1 }, buecher = [], schleife = 0;
+let mass = { w: 1, h: 1 }, buecher = [], schleife = 0, faecher = null;
 const texturen = new Map();
 const lader = new THREE.TextureLoader();
 
 function einrichten() {
   renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true, powerPreference: 'low-power' });
+  renderer.autoClear = false;
   renderer.outputColorSpace = THREE.SRGBColorSpace;
   leinwand = renderer.domElement; leinwand.className = 'regal3d-leinwand'; leinwand.setAttribute('aria-hidden', 'true');
   szene = new THREE.Scene();
@@ -83,7 +87,8 @@ function lesen(bild) {
     // Wackeln im Ordnen-Modus nicht mitmessen: Lage aus offsetLeft/Top (ohne CSS-Drehung)
     let x = 0, y = 0, e = el;
     while (e && e !== bild) { x += e.offsetLeft; y += e.offsetTop; e = e.offsetParent; }
-    return { el, url, liegend: el.classList.contains('liegend'), x, y, w: el.offsetWidth, h: el.offsetHeight,
+    const bo = el.closest('.boden');
+    return { el, url, liegend: el.classList.contains('liegend'), x, y, w: el.offsetWidth, h: el.offsetHeight, fach: bo ? +bo.dataset.boden : 0,
       weg: !!el.closest('.wird-gezogen') };
   });
 }
@@ -105,7 +110,23 @@ function bauen(b) {
   return g;
 }
 
-export function zeichnen(bild) {
+// Jedes Fach einzeln, beschnitten auf seine sichtbare Öffnung (Boden darüber, Seitenwände, eigene Vorderkante)
+function malen() {
+  renderer.setScissorTest(false); renderer.clear();
+  if (!faecher) { renderer.render(szene, kamera); return; }
+  const { w, h } = mass;
+  renderer.setScissorTest(true);
+  faecher.boeden.forEach(([oben, unten], n) => {
+    buecher.forEach(g => { g.visible = g.userData.fach === n; });
+    const x0 = faecher.innen[0] * w, x1 = faecher.innen[1] * w;
+    renderer.setScissor(x0, h - unten * h, x1 - x0, (unten - oben) * h);
+    renderer.render(szene, kamera);
+  });
+  buecher.forEach(g => { g.visible = true; });
+}
+
+export function zeichnen(bild, fach) {
+  if (fach) faecher = fach;
   if (!renderer) einrichten();
   if (!leinwand.isConnected && !bild) return;
   if (bild) {
@@ -120,17 +141,17 @@ export function zeichnen(bild) {
     buecher = lesen(bild).map(bauen);
     buecher.forEach(g => buehne.add(g));
   }
-  renderer.render(szene, kamera);
+  malen();
 }
 
 // Ordnen-Modus: Bücher wackeln leicht (wie die Knöpfe darüber in der flachen Ansicht)
 export function wackeln(an) {
   cancelAnimationFrame(schleife); schleife = 0;
-  if (!an) { buecher.forEach(g => { g.rotation.z = 0; }); if (renderer) renderer.render(szene, kamera); return; }
+  if (!an) { buecher.forEach(g => { g.rotation.z = 0; }); if (renderer) malen(); return; }
   const lauf = t => {
     if (!leinwand.isConnected) { schleife = 0; return; }
     buecher.forEach((g, i) => { g.rotation.z = Math.sin(t / 1100 * Math.PI * 2 + (i % 2) * 2.8) * 0.02; });
-    renderer.render(szene, kamera);
+    malen();
     schleife = requestAnimationFrame(lauf);
   };
   schleife = requestAnimationFrame(lauf);
