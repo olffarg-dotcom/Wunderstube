@@ -1,7 +1,9 @@
 // Zauberspiegel (Licht lenken): erzeugt 100 Level. Lichtwege werden als Zufallspfade mit Spiegeln gebaut (also lösbar),
-// danach Täuschspiegel und Mauern ergänzt und Spiegel verdreht. Mindestzahl Antippen = falsch stehende Wegspiegel.
+// danach Täuschspiegel und Mauern ergänzt und Spiegel verdreht. Mindestzahl Antippen = falsch stehende Wegspiegel;
+// geprüft per Brute Force (kein Level ist schon gelöst oder per Abkürzung schneller lösbar).
 // Aufruf: node tools/wunderstube/spiegel.mjs
 import { zufall, speichern } from './gemeinsam.mjs';
+import { spiegelGeloest, spiegelStart, spiegelMin } from './pruef-hilfen.mjs';
 const RICHT = [[0, -1], [1, 0], [0, 1], [-1, 0]];
 // Spiegel 0 = '/', 1 = '\'
 const spiegeln = (d, s) => s === 0 ? [-d[1], -d[0]] : [d[1], d[0]];
@@ -79,7 +81,11 @@ for (let b = 0; b < 10; b++) {
   for (let i = 0; i < 10; i++) {
     const nr = b * 10 + i + 1, meister = i === 9, rnd = zufall(nr * 5023 + 6);
     let e = null;
-    for (let v = 0; v < 500 && !e; v++) e = erzeuge(B, H, nL, smin + (i > 4 ? 1 : 0), smax + (meister ? 1 : 0), nT + Math.floor(i / 4), nM, nF, farbig, rnd);
+    // Verworfen wird, was schon zu Beginn leuchtet oder über eine Abkürzung mit weniger Handgriffen lösbar ist.
+    for (let v = 0; v < 2000 && !e; v++) {
+      e = erzeuge(B, H, nL, smin + (i > 4 ? 1 : 0), smax + (meister ? 1 : 0), nT + Math.floor(i / 4), nM, nF, farbig, rnd);
+      if (e && (spiegelGeloest(e, spiegelStart(e)) || spiegelMin(e, e.min) !== e.min)) e = null;
+    }
     if (!e) throw new Error('Kein Level ' + nr);
     levels.push({ nr, ...e, ...(i === 0 && neu ? { neu } : {}) });
     zeilen.push([nr, `${B}×${H}`, nL, e.spiegel.length - (nT + Math.floor(i / 4)), nT + Math.floor(i / 4), nM, e.min].join(' | '));

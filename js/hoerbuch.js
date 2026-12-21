@@ -32,17 +32,8 @@
     return liste;
   }
 
-  // Text in Sätze teilen (Satzzeichen, auch vor schließenden Anführungszeichen).
-  function saetze(text) {
-    const roh = (String(text).replace(/\s+/g, ' ').match(/[^.!?…]+(?:[.!?…]+[“”"‘’»«)]*|$)/g) || []).map(s => s.trim()).filter(Boolean);
-    // Abkürzungen und Initialen („J. B. Hobson“, „St. Malo“, „z. B.“, „17. Mai“) nicht als Satzende werten.
-    const abk = /(?:^|\s)(?:[A-ZÄÖÜa-zäöü]|Dr|St|Kap|Bd|Nr|ca|usw|bzw|vgl|Mr|Mrs|Hr|\d{1,2})\.$/;
-    const aus = [];
-    for (const t of roh) {
-      if (aus.length && (abk.test(aus[aus.length - 1]) || /^[a-zäöüß0-9]/.test(t))) aus[aus.length - 1] += ' ' + t; else aus.push(t);
-    }
-    return aus;
-  }
+  // Text in Sätze teilen: gemeinsam mit dem Vorlesen im Level (js/kern.js), damit die Markierung gleich arbeitet.
+  const saetze = text => Spiel.hilfen.saetze(text);
 
   // Lädt die nötigen Kapitel nach (Buecher.alleVoll) und startet dann.
   // Gemerkte Hörposition je Buch und Art ('spiel' | 'original'): { pos, satz, zeit, label, wann }

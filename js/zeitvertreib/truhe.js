@@ -21,7 +21,7 @@
       const sperr = new Set(L.sperr), teile = L.teile.map((c, i) => ({ i, c: c.map(p => p.slice()), ort: null }));
       let raus = 0, vorbei = false;
       ctx.aufgabe('Alle Teile in die Truhe packen.');
-      const truhe = $('div', { class: 'tt-truhe', style: `grid-template-columns:repeat(${B},1fr);aspect-ratio:${B}/${H}` });
+      const truhe = $('div', { class: 'tt-truhe', style: `grid-template-columns:repeat(${B},1fr);--q:${B / H}` });
       const ablage = $('div', { class: 'tt-ablage' });
       feld.append(truhe, ablage);
       const belegt = () => { const g = Array(B * H).fill(-1); for (const t of teile) if (t.ort) for (const [x, y] of t.c) g[(t.ort[1] + y) * B + t.ort[0] + x] = t.i; return g; };
