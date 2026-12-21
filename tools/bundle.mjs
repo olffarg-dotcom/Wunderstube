@@ -39,11 +39,9 @@ for (const id of readdirSync(join(root, 'buecher'))) {
   for (const l of levels) (kapitel[l.kapitel] = kapitel[l.kapitel] || []).push(l);
   const kdir = join(root, 'buecher', id, 'kapitel');
   rmSync(kdir, { recursive: true, force: true }); mkdirSync(kdir, { recursive: true });
-  const groessen = {};
   for (const [n, liste] of Object.entries(kapitel)) {
     const inhalt = kopf + `Buecher.kapitel(${JSON.stringify(id)}, ${n}, ` + JSON.stringify(liste) + ');\n';
     writeFileSync(join(kdir, `k${String(n).padStart(2, '0')}.js`), inhalt);
-    groessen[n] = Buffer.byteLength(inhalt);
   }
   // Vertonte Spieltexte: buecher/<id>/hoerbuch/<levelId>_szene|aufloesung|notiz.(m4a|mp3|ogg) → buch.audio[id][teil] = Pfad
   const audio = {}, adir = join(root, 'buecher', id, 'hoerbuch');
@@ -68,15 +66,17 @@ for (const id of readdirSync(join(root, 'buecher'))) {
     return l ? { name: e.name, art: e.art, text: e.text, ab: l.id } : null;
   }).filter(Boolean) : null;
   const buch = Object.assign({}, meta, register ? { register } : {}, {
-    kapitelGroesse: groessen, audio, bilderKlein, original, originalAudio,
-    // Gesamtgröße der Aufnahmen (für Einstellungen → Speicherplatz: „nicht geladen, ca. … MB“)
-    audioGroesse: {
-      hoerbuch: Object.values(audio).flatMap(a => Object.values(a)).reduce((s, f) => s + statSync(join(root, f)).size, 0),
-      original: Object.values(originalAudio).reduce((s, f) => s + statSync(join(root, f)).size, 0) },
+    audio, bilderKlein, original, originalAudio,
     levels: levels.map(l => Object.fromEntries(UEBERSICHT.filter(k => l[k] != null).map(k => [k, l[k]])))
   });
   delete buch.levelQuelle;
   writeFileSync(join(root, 'buecher', id, 'buch.js'), kopf + 'Buecher.buch(' + JSON.stringify(buch) + ');\n');
+  // Größe jeder ladbaren Datei in Bytes (für Einstellungen → Speicherplatz, js/speicher.js): buecher/<id>/groessen.json
+  const originalTexte = (original || []).map(k => `buecher/${id}/original/${k.id}.js`);
+  const ladbar = [...Object.keys(kapitel).map(n => `buecher/${id}/kapitel/k${String(n).padStart(2, '0')}.js`),
+    ...[...webp].flatMap(b => [b, b.replace(/\/([^/]+)$/, '/klein/$1')]),
+    ...Object.values(audio).flatMap(a => Object.values(a)), ...Object.values(originalAudio), ...originalTexte].filter(f => existsSync(join(root, f))).sort();
+  writeFileSync(join(root, 'buecher', id, 'groessen.json'), JSON.stringify(Object.fromEntries(ladbar.map(f => [f, statSync(join(root, f)).size]))) + '\n');
   console.log(`${id}: ${levels.length} Level in ${Object.keys(kapitel).length} Kapiteln gebündelt`);
 }
 
