@@ -2,7 +2,7 @@
 
 Erzeugt von `tools/hoerfassung/fabeln.py` – nicht von Hand ändern. Neue Texte aus fabeln.js erscheinen automatisch als offen.
 
-**Stand:** 120 Texte · 120 ausgezeichnet · 120 vertont (171 min)
+**Stand:** 260 Texte · 260 ausgezeichnet · 260 vertont (484 min)
 
 | Nr | Titel | Autor | Sprecher | Vertont | Rollen |
 |---|---|---|---|---|---|
@@ -126,3 +126,143 @@ Erzeugt von `tools/hoerfassung/fabeln.py` – nicht von Hand ändern. Neue Texte
 | 118 | Der Reisende | Christian Fürchtegott Gellert | ✓ | ✓ 75 s | nur Erzähler |
 | 119 | Der gute Rat | Christian Fürchtegott Gellert | ✓ | ✓ 70 s | nur Erzähler |
 | 120 | Der Maler | Christian Fürchtegott Gellert | ✓ | ✓ 74 s | nur Erzähler |
+| 121 | Knabe und Schmetterling | Wilhelm Hey | ✓ | ✓ 26 s | nur Erzähler |
+| 122 | Räthselmärchen | Brüder Grimm | ✓ | ✓ 44 s | nur Erzähler |
+| 123 | Emil | Christian Fürchtegott Gellert | ✓ | ✓ 36 s | nur Erzähler |
+| 124 | Das Märchen vom Mann im Monde | Ludwig Bechstein | ✓ | ✓ 70 s | nur Erzähler |
+| 125 | Knabe und Eichhorn | Wilhelm Hey | ✓ | ✓ 32 s | nur Erzähler |
+| 126 | Der Adler und die Eule | Gotthold Ephraim Lessing | ✓ | ✓ 27 s | nur Erzähler |
+| 127 | Die Wassernixe | Brüder Grimm | ✓ | ✓ 97 s | nur Erzähler |
+| 128 | Der Greis | Christian Fürchtegott Gellert | ✓ | ✓ 55 s | nur Erzähler |
+| 129 | Knabe und Vogel | Wilhelm Hey | ✓ | ✓ 35 s | nur Erzähler |
+| 130 | Das Märchen vom Schlauraffenland | Brüder Grimm | ✓ | ✓ 114 s | nur Erzähler |
+| 131 | Das Vermächtnis | Christian Fürchtegott Gellert | ✓ | ✓ 57 s | nur Erzähler |
+| 132 | Das Kätzchen und die Stricknadeln | Ludwig Bechstein | ✓ | ✓ 97 s | nur Erzähler |
+| 133 | Kätzchen | Wilhelm Hey | ✓ | ✓ 30 s | nur Erzähler |
+| 134 | Das Muster der Ehen | Gotthold Ephraim Lessing | ✓ | ✓ 48 s | nur Erzähler |
+| 135 | Der Dreschflegel vom Himmel | Brüder Grimm | ✓ | ✓ 114 s | nur Erzähler |
+| 136 | Elpin | Christian Fürchtegott Gellert | ✓ | ✓ 63 s | nur Erzähler |
+| 137 | Mäuschen | Wilhelm Hey | ✓ | ✓ 27 s | nur Erzähler |
+| 138 | Der Bauer und der Teufel | Brüder Grimm | ✓ | ✓ 127 s | nur Erzähler |
+| 139 | Der unsterbliche Autor | Christian Fürchtegott Gellert | ✓ | ✓ 74 s | nur Erzähler |
+| 140 | Das Tränenkrüglein | Ludwig Bechstein | ✓ | ✓ 107 s | nur Erzähler |
+| 141 | Schwan und Kind | Wilhelm Hey | ✓ | ✓ 30 s | nur Erzähler |
+| 142 | Der Tanzbär (Lessing) | Gotthold Ephraim Lessing | ✓ | ✓ 50 s | nur Erzähler |
+| 143 | Der Fuchs und die Frau Gevatterin | Brüder Grimm | ✓ | ✓ 110 s | nur Erzähler |
+| 144 | Der Kandidat | Christian Fürchtegott Gellert | ✓ | ✓ 72 s | nur Erzähler |
+| 145 | Schaukelpferd und Steckenpferd | Wilhelm Hey | ✓ | ✓ 33 s | nur Erzähler |
+| 146 | Der Wolf und der Mensch | Brüder Grimm | ✓ | ✓ 131 s | nur Erzähler |
+| 147 | Till | Christian Fürchtegott Gellert | ✓ | ✓ 65 s | nur Erzähler |
+| 148 | Der Hase und der Fuchs | Ludwig Bechstein | ✓ | ✓ 141 s | nur Erzähler |
+| 149 | Pudel | Wilhelm Hey | ✓ | ✓ 34 s | nur Erzähler |
+| 150 | Der Sperling und die Feldmaus | Gotthold Ephraim Lessing | ✓ | ✓ 50 s | nur Erzähler |
+| 151 | Läuschen und Flöhchen | Brüder Grimm | ✓ | ✓ 147 s | nur Erzähler |
+| 152 | Der Arme und der Reiche | Christian Fürchtegott Gellert | ✓ | ✓ 70 s | nur Erzähler |
+| 153 | Papierdrache und Vögel | Wilhelm Hey | ✓ | ✓ 32 s | nur Erzähler |
+| 154 | Die hagere Liese | Brüder Grimm | ✓ | ✓ 129 s | nur Erzähler |
+| 155 | Der Polyhistor | Christian Fürchtegott Gellert | ✓ | ✓ 82 s | nur Erzähler |
+| 156 | Bruder Sparer und Bruder Vertuer | Ludwig Bechstein | ✓ | ✓ 140 s | nur Erzähler |
+| 157 | Wandersmann und Lerche | Wilhelm Hey | ✓ | ✓ 34 s | nur Erzähler |
+| 158 | Morydan | Gotthold Ephraim Lessing | ✓ | ✓ 48 s | nur Erzähler |
+| 159 | Strohhalm, Kohle und Bohne | Brüder Grimm | ✓ | ✓ 168 s | nur Erzähler |
+| 160 | Der Schatz | Christian Fürchtegott Gellert | ✓ | ✓ 84 s | nur Erzähler |
+| 161 | Sau | Wilhelm Hey | ✓ | ✓ 30 s | nur Erzähler |
+| 162 | Das Lämmchen und Fischchen | Brüder Grimm | ✓ | ✓ 184 s | nur Erzähler |
+| 163 | Der glückliche Dichter | Christian Fürchtegott Gellert | ✓ | ✓ 92 s | nur Erzähler |
+| 164 | Des Königs Münster | Ludwig Bechstein | ✓ | ✓ 150 s | nur Erzähler |
+| 165 | Hund und Kinder | Wilhelm Hey | ✓ | ✓ 31 s | nur Erzähler |
+| 166 | Die Sonne | Gotthold Ephraim Lessing | ✓ | ✓ 51 s | nur Erzähler |
+| 167 | Von dem Mäuschen, Vögelchen und der Bratwurst | Brüder Grimm | ✓ | ✓ 199 s | nur Erzähler |
+| 168 | Das Füllen | Christian Fürchtegott Gellert | ✓ | ✓ 93 s | nur Erzähler |
+| 169 | Vogel am Fenster | Wilhelm Hey | ✓ | ✓ 30 s | nur Erzähler |
+| 170 | Von dem Tode des Hühnchens | Brüder Grimm | ✓ | ✓ 186 s | nur Erzähler |
+| 171 | Cotill | Christian Fürchtegott Gellert | ✓ | ✓ 89 s | nur Erzähler |
+| 172 | Oda und die Schlange | Ludwig Bechstein | ✓ | ✓ 158 s | nur Erzähler |
+| 173 | Kind und Kätzchen | Wilhelm Hey | ✓ | ✓ 32 s | nur Erzähler |
+| 174 | Der Löwe und die Mücke | Gotthold Ephraim Lessing | ✓ | ✓ 89 s | nur Erzähler |
+| 175 | Die drei Brüder | Brüder Grimm | ✓ | ✓ 202 s | nur Erzähler |
+| 176 | Die beiden Wächter | Christian Fürchtegott Gellert | ✓ | ✓ 92 s | nur Erzähler |
+| 177 | Hähne | Wilhelm Hey | ✓ | ✓ 32 s | nur Erzähler |
+| 178 | Doctor Allwissend | Brüder Grimm | ✓ | ✓ 224 s | nur Erzähler |
+| 179 | Der grüne Esel | Christian Fürchtegott Gellert | ✓ | ✓ 90 s | nur Erzähler |
+| 180 | Vogel Holgott und Vogel Mosam | Ludwig Bechstein | ✓ | ✓ 189 s | nur Erzähler |
+| 181 | Kind und Buch | Wilhelm Hey | ✓ | ✓ 30 s | nur Erzähler |
+| 182 | Die Nuß und die Katze | Gotthold Ephraim Lessing | ✓ | ✓ 105 s | nur Erzähler |
+| 183 | Der Riese und der Schneider | Brüder Grimm | ✓ | ✓ 230 s | nur Erzähler |
+| 184 | Die beiden Schwalben | Christian Fürchtegott Gellert | ✓ | ✓ 102 s | nur Erzähler |
+| 185 | Hündchen und Böckchen | Wilhelm Hey | ✓ | ✓ 36 s | nur Erzähler |
+| 186 | Die Hochzeit der Frau Füchsin | Brüder Grimm | ✓ | ✓ 258 s | nur Erzähler |
+| 187 | Die beiden Knaben | Christian Fürchtegott Gellert | ✓ | ✓ 93 s | nur Erzähler |
+| 188 | Die drei Hochzeitsgäste | Ludwig Bechstein | ✓ | ✓ 191 s | nur Erzähler |
+| 189 | Esel | Wilhelm Hey | ✓ | ✓ 38 s | nur Erzähler |
+| 190 | Der Wunsch zu sterben | Gotthold Ephraim Lessing | ✓ | ✓ 393 s | nur Erzähler |
+| 191 | Der Schneider im Himmel | Brüder Grimm | ✓ | ✓ 237 s | nur Erzähler |
+| 192 | Die Bauern und der Amtmann | Christian Fürchtegott Gellert | ✓ | ✓ 113 s | nur Erzähler |
+| 193 | Schwan | Wilhelm Hey | ✓ | ✓ 32 s | nur Erzähler |
+| 194 | Die Bienenkönigin | Brüder Grimm | ✓ | ✓ 258 s | nur Erzähler |
+| 195 | Die beiden Hunde | Christian Fürchtegott Gellert | ✓ | ✓ 131 s | nur Erzähler |
+| 196 | Vom Hühnchen und Hähnchen | Ludwig Bechstein | ✓ | ✓ 200 s | nur Erzähler |
+| 197 | Lamm | Wilhelm Hey | ✓ | ✓ 32 s | nur Erzähler |
+| 198 | Der alte Sultan | Brüder Grimm | ✓ | ✓ 249 s | nur Erzähler |
+| 199 | Der Fuchs und die Elster | Christian Fürchtegott Gellert | ✓ | ✓ 112 s | nur Erzähler |
+| 200 | Knabe und Ente | Wilhelm Hey | ✓ | ✓ 35 s | nur Erzähler |
+| 201 | Die Alte im Wald | Brüder Grimm | ✓ | ✓ 272 s | nur Erzähler |
+| 202 | Damokles | Christian Fürchtegott Gellert | ✓ | ✓ 114 s | nur Erzähler |
+| 203 | Der Mönch und das Vögelein | Ludwig Bechstein | ✓ | ✓ 199 s | nur Erzähler |
+| 204 | Sperling und Pferd | Wilhelm Hey | ✓ | ✓ 37 s | nur Erzähler |
+| 205 | Das kluge Grethel | Brüder Grimm | ✓ | ✓ 268 s | nur Erzähler |
+| 206 | Das Gespenst | Christian Fürchtegott Gellert | ✓ | ✓ 122 s | nur Erzähler |
+| 207 | Fischlein | Wilhelm Hey | ✓ | ✓ 32 s | nur Erzähler |
+| 208 | Die sieben Raben | Brüder Grimm | ✓ | ✓ 280 s | nur Erzähler |
+| 209 | Die Biene und die Henne | Christian Fürchtegott Gellert | ✓ | ✓ 114 s | nur Erzähler |
+| 210 | Die drei Gaben | Ludwig Bechstein | ✓ | ✓ 217 s | nur Erzähler |
+| 211 | Bär | Wilhelm Hey | ✓ | ✓ 32 s | nur Erzähler |
+| 212 | Jorinde und Joringel | Brüder Grimm | ✓ | ✓ 298 s | nur Erzähler |
+| 213 | Der Kranke | Christian Fürchtegott Gellert | ✓ | ✓ 130 s | nur Erzähler |
+| 214 | Kind und Ochse | Wilhelm Hey | ✓ | ✓ 34 s | nur Erzähler |
+| 215 | Der Sperling und seine vier Kinder | Brüder Grimm | ✓ | ✓ 287 s | nur Erzähler |
+| 216 | Der arme Schiffer | Christian Fürchtegott Gellert | ✓ | ✓ 133 s | nur Erzähler |
+| 217 | Der Mann und die Schlange | Ludwig Bechstein | ✓ | ✓ 226 s | nur Erzähler |
+| 218 | Vogel | Wilhelm Hey | ✓ | ✓ 33 s | nur Erzähler |
+| 219 | Die drei Sprachen | Brüder Grimm | ✓ | ✓ 289 s | nur Erzähler |
+| 220 | Die Fliege | Christian Fürchtegott Gellert | ✓ | ✓ 133 s | nur Erzähler |
+| 221 | Kanarienvogel | Wilhelm Hey | ✓ | ✓ 32 s | nur Erzähler |
+| 222 | Fundevogel | Brüder Grimm | ✓ | ✓ 278 s | nur Erzähler |
+| 223 | Die Reise | Christian Fürchtegott Gellert | ✓ | ✓ 143 s | nur Erzähler |
+| 224 | Gott Überall | Ludwig Bechstein | ✓ | ✓ 246 s | nur Erzähler |
+| 225 | Mops und Jagdhund | Wilhelm Hey | ✓ | ✓ 37 s | nur Erzähler |
+| 226 | Katze und Maus in Gesellschaft | Brüder Grimm | ✓ | ✓ 297 s | nur Erzähler |
+| 227 | Der Jüngling | Christian Fürchtegott Gellert | ✓ | ✓ 153 s | nur Erzähler |
+| 228 | Truthahn und Truthähnchen | Wilhelm Hey | ✓ | ✓ 34 s | nur Erzähler |
+| 229 | Die drei Glückskinder | Brüder Grimm | ✓ | ✓ 305 s | nur Erzähler |
+| 230 | Der Hund | Christian Fürchtegott Gellert | ✓ | ✓ 159 s | nur Erzähler |
+| 231 | Fledermaus und Vogel | Wilhelm Hey | ✓ | ✓ 36 s | nur Erzähler |
+| 232 | Die drei Federn | Brüder Grimm | ✓ | ✓ 325 s | nur Erzähler |
+| 233 | Der Bauer und sein Sohn | Christian Fürchtegott Gellert | ✓ | ✓ 149 s | nur Erzähler |
+| 234 | Puppe und Püppchen | Wilhelm Hey | ✓ | ✓ 34 s | nur Erzähler |
+| 235 | Spindel, Weberschiffchen und Nadel | Brüder Grimm | ✓ | ✓ 328 s | nur Erzähler |
+| 236 | Der wunderbare Traum | Christian Fürchtegott Gellert | ✓ | ✓ 177 s | nur Erzähler |
+| 237 | Vögel vor der Scheuer | Wilhelm Hey | ✓ | ✓ 34 s | nur Erzähler |
+| 238 | Die sieben Schwaben | Brüder Grimm | ✓ | ✓ 321 s | nur Erzähler |
+| 239 | Semnon und das Orakel | Christian Fürchtegott Gellert | ✓ | ✓ 183 s | nur Erzähler |
+| 240 | Kuchen und Brot | Wilhelm Hey | ✓ | ✓ 39 s | nur Erzähler |
+| 241 | Die zwölf faulen Knechte | Brüder Grimm | ✓ | ✓ 312 s | nur Erzähler |
+| 242 | Der arme Greis | Christian Fürchtegott Gellert | ✓ | ✓ 181 s | nur Erzähler |
+| 243 | Knabe und Hündchen | Wilhelm Hey | ✓ | ✓ 34 s | nur Erzähler |
+| 244 | Rumpelstilzchen | Brüder Grimm | ✓ | ✓ 322 s | nur Erzähler |
+| 245 | Störche (I) | Wilhelm Hey | ✓ | ✓ 33 s | nur Erzähler |
+| 246 | Der Wolf und die sieben jungen Geislein | Brüder Grimm | ✓ | ✓ 329 s | nur Erzähler |
+| 247 | Hund und Igel | Wilhelm Hey | ✓ | ✓ 34 s | nur Erzähler |
+| 248 | Frau Holle | Brüder Grimm | ✓ | ✓ 339 s | nur Erzähler |
+| 249 | Möpschen und Spitzchen | Wilhelm Hey | ✓ | ✓ 40 s | nur Erzähler |
+| 250 | Vom klugen Schneiderlein | Brüder Grimm | ✓ | ✓ 342 s | nur Erzähler |
+| 251 | Störche (II) | Wilhelm Hey | ✓ | ✓ 36 s | nur Erzähler |
+| 252 | Die kluge Else | Brüder Grimm | ✓ | ✓ 414 s | nur Erzähler |
+| 253 | Murmeltier tanzt | Wilhelm Hey | ✓ | ✓ 34 s | nur Erzähler |
+| 254 | Der arme Müllerbursch und das Kätzchen | Brüder Grimm | ✓ | ✓ 394 s | nur Erzähler |
+| 255 | Kaninchen | Wilhelm Hey | ✓ | ✓ 34 s | nur Erzähler |
+| 256 | Dornröschen | Brüder Grimm | ✓ | ✓ 412 s | nur Erzähler |
+| 257 | Küchlein | Wilhelm Hey | ✓ | ✓ 32 s | nur Erzähler |
+| 258 | Die kluge Bauerntochter | Brüder Grimm | ✓ | ✓ 402 s | nur Erzähler |
+| 259 | Vögel und Eule | Wilhelm Hey | ✓ | ✓ 35 s | nur Erzähler |
+| 260 | Der Froschkönig oder der eiserne Heinrich | Brüder Grimm | ✓ | ✓ 435 s | nur Erzähler |
