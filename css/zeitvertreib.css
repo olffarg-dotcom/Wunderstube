@@ -142,16 +142,28 @@
 .tt-geist.passt { opacity: 1; filter: drop-shadow(0 0 6px #f3e2a9); }
 
 /* Schatzkammer */
-.sk-kammer { position: relative; width: min(94%, calc((100dvh - 290px) * .9)); margin-top: 8px; }
-.sk-kachel { position: absolute; min-width: 0; min-height: 0; padding: 0; border: 2px solid var(--tinte); border-radius: 6px; background: linear-gradient(#f3ead3, #d9c9a6); box-shadow: 0 3px 0 #8a7a5a, 0 4px 6px rgba(0,0,0,.4); display: flex; align-items: center; justify-content: center; }
-.sk-kachel span { width: 88%; height: 88%; display: flex; }
-.sk-kachel svg, .sk-platz svg { width: 100%; height: 100%; }
-.sk-kachel .sk-zu { align-items: center; justify-content: center; font-weight: bold; font-size: 1.3rem; color: var(--tinte-hell); }
-.sk-kachel.bedeckt { filter: brightness(.6); }
-.sk-kachel:disabled { opacity: 1; }
-.sk-leiste { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; width: 100%; max-width: 420px; padding: 6px; margin-top: auto; background: #4a3220; border: 3px solid #8a6a4a; border-radius: 8px; }
-.sk-platz { aspect-ratio: 1; border-radius: 5px; background: rgba(239,228,204,.15); display: flex; align-items: center; justify-content: center; font-size: 1.4rem; }
-.sk-platz span { width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; background: #f3ead3; border-radius: 5px; border: 2px solid var(--tinte); }
+.sk-rahmen { width: 100%; display: flex; justify-content: center; padding: 14px 0 4px 10px; }
+.sk-kammer { position: relative; width: min(96%, calc((100dvh - 300px) * var(--seite))); }
+.sk-stein { position: absolute; min-width: 0; min-height: 0; padding: 0; border: 1.5px solid #4a3826; border-radius: 6px; background: linear-gradient(160deg, #fdf8ea, #e9dcbc); box-shadow: 2px 3px 0 #c9ad7c, 3px 5px 0 #6b5236, 3px 6px 7px rgba(0,0,0,.45); display: flex; align-items: center; justify-content: center; transform: translate(calc(var(--l) * -3px), calc(var(--l) * -4px)); transition: transform .12s, filter .15s; }
+.sk-stein .sk-bild { width: 86%; height: 86%; display: flex; pointer-events: none; }
+.sk-stein svg, .sk-platz svg { width: 100%; height: 100%; }
+.sk-stein.gesperrt { filter: brightness(.72) saturate(.75); }
+.sk-stein:disabled { opacity: 1; }
+.sk-stein.gewaehlt { transform: translate(calc(var(--l) * -3px), calc(var(--l) * -4px - 4px)); box-shadow: 0 0 0 3px #e3b740, 2px 3px 0 #c9ad7c, 3px 5px 0 #6b5236, 3px 8px 10px rgba(0,0,0,.5); }
+.sk-stein.taler { background: radial-gradient(circle at 35% 30%, #fff6cf, #f0cf62 60%, #c99a2e); box-shadow: 0 0 10px rgba(243,211,107,.8), 2px 3px 0 #b08a2e, 3px 5px 0 #6b5236, 3px 6px 7px rgba(0,0,0,.45); }
+.sk-stein.schluessel { background: linear-gradient(160deg, #f4e3c6, #d9a35a); }
+.sk-frist { position: absolute; top: -7px; right: -7px; min-width: 20px; height: 20px; padding: 0 4px; border-radius: 10px; background: #8a2e24; color: #fff; font-size: .75rem; font-weight: bold; line-height: 20px; border: 1.5px solid #fff4c8; pointer-events: none; }
+.sk-stein.nebel { background: repeating-linear-gradient(135deg, #b9a98a 0 4px, #a8977a 4px 8px); }
+.sk-stein .sk-zu { color: rgba(42,33,24,.55); font-size: 1rem; pointer-events: none; }
+.sk-unten { display: flex; align-items: center; gap: 10px; width: 100%; max-width: 420px; margin-top: auto; }
+.sk-ablage { flex: 1; display: flex; gap: 6px; justify-content: center; align-items: center; min-height: 66px; padding: 6px; background: #4a3220; border: 3px solid #8a6a4a; border-radius: 8px; }
+.sk-platz { width: 46px; height: 60px; min-width: 0; min-height: 0; padding: 3px; border-radius: 6px; background: #fdf8ea; border: 1.5px solid #4a3826; display: flex; align-items: center; justify-content: center; }
+.sk-platz.leer { background: rgba(239,228,204,.12); border: 1.5px dashed rgba(239,228,204,.55); }
+.sk-platz.zu { background: rgba(239,228,204,.08); border: 1.5px dashed rgba(217,163,90,.6); opacity: .55; }
+.sk-platz.gewaehlt { box-shadow: 0 0 0 3px #e3b740; }
+.sk-platz .sk-bild { width: 100%; height: 100%; display: flex; pointer-events: none; }
+.sk-ablage-leer { color: var(--papier-dunkel); font-size: .8rem; }
+.sk-mischen { min-width: 56px; height: 52px; font-size: 1.1rem; }
 
 /* Zauberspiegel */
 .sp-kab { position: relative; width: min(96%, calc((100dvh - 200px) * .78)); margin-top: 6px; background: #2b2230; border: 5px solid #8a6a4a; border-radius: 8px; }
