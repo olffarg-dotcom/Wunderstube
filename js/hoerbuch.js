@@ -353,7 +353,7 @@
       const code = feld.value.trim().toUpperCase();
       if (!code) return;
       let ok = false;
-      try { ok = (await hash(buch.id + ':' + code)) === buch.originalCodeHash; } catch (e) { /* ohne crypto.subtle */ }
+      try { ok = (await hash((buch.paket || buch.id) + ':' + code)) === buch.originalCodeHash; } catch (e) { /* ohne crypto.subtle */ }
       if (!ok) { Spiel.meldung('Code passt nicht'); return; }
       const st = Spiel.konto.stand(); st.originalFrei = st.originalFrei || {}; st.originalFrei[buch.id] = true; Spiel.konto.speichern();
       Spiel.meldung('📖 Original-Hörbuch freigeschaltet', 2500); fertig();

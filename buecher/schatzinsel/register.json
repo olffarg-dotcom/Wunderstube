@@ -1,0 +1,106 @@
+[
+ {
+  "name": "Jim Hawkins",
+  "art": "person",
+  "suche": [
+   "Jim"
+  ],
+  "text": "Ein Junge, dessen Vater den Gasthof „Admiral Benbow“ hält. Er erzählt die Geschichte."
+ },
+ {
+  "name": "Der Kaptein",
+  "art": "person",
+  "suche": [
+   "Kaptein"
+  ],
+  "text": "Ein alter, rauer Seemann mit Seekiste, der im „Admiral Benbow“ wohnt. Auf seinem Arm steht „Billy Bones“."
+ },
+ {
+  "name": "Doktor Livesey",
+  "art": "person",
+  "suche": [
+   "Livesey"
+  ],
+  "text": "Arzt aus der Gegend, ruhig und bestimmt."
+ },
+ {
+  "name": "Squire Trelawney",
+  "art": "person",
+  "suche": [
+   "Trelawney"
+  ],
+  "text": "Ein großer, reicher Gutsherr, Freund von Doktor Livesey."
+ },
+ {
+  "name": "Tom Redruth",
+  "art": "person",
+  "suche": [
+   "Redruth"
+  ],
+  "text": "Der alte Förster des Squire."
+ },
+ {
+  "name": "Long John Silver",
+  "art": "person",
+  "suche": [
+   "Silver"
+  ],
+  "text": "Ein Seemann mit nur einem Bein, der in Bristol eine Schenke hat."
+ },
+ {
+  "name": "Kapitän Smollett",
+  "art": "person",
+  "suche": [
+   "Smollett"
+  ],
+  "text": "Der Kapitän der Hispaniola, streng und wortkarg."
+ },
+ {
+  "name": "Israel Hands",
+  "art": "person",
+  "suche": [
+   "Israel Hands"
+  ],
+  "text": "Ein erfahrener Seemann an Bord der Hispaniola."
+ },
+ {
+  "name": "Ben Gunn",
+  "art": "person",
+  "suche": [
+   "Ben Gunn"
+  ],
+  "text": "Ein seltsamer, verwilderter Mann, dem Jim auf der Insel begegnet."
+ },
+ {
+  "name": "Admiral Benbow",
+  "art": "ort",
+  "suche": [
+   "Admiral Benbow"
+  ],
+  "text": "Der Gasthof von Jims Eltern an der Blackhillbucht."
+ },
+ {
+  "name": "Bristol",
+  "art": "ort",
+  "suche": [
+   "Bristol"
+  ],
+  "text": "Hafenstadt in England, in der das Schiff ausgerüstet wird."
+ },
+ {
+  "name": "Hispaniola",
+  "art": "ort",
+  "suche": [
+   "Hispaniola"
+  ],
+  "text": "Der Schoner, zweihundert Tonnen, mit dem die Reise beginnt."
+ },
+ {
+  "name": "Das Blockhaus",
+  "art": "ort",
+  "suche": [
+   "Blockhaus"
+  ],
+  "text": "Ein Holzhaus mit Pfahlzaun auf der Insel."
+ }
+]

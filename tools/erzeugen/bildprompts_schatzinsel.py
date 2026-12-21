@@ -1,9 +1,9 @@
 # Erzeugt die Bild-Prompts für „Die Schatzinsel“ aus den **Bild:**-Zeilen der Drehbücher (drehbuch-teil-1…6.md).
-# Aufruf: python3 tools/erzeugen/bildprompts_schatzinsel.py > /mnt/project-files/entwuerfe/bildprompts-schatzinsel.md
+# Aufruf: python3 tools/erzeugen/bildprompts_schatzinsel.py > /mnt/project-files/buecher/schatzinsel/texte/bildprompts-schatzinsel.md
 # Stil wie bildstil-v0.2 (kolorierter Holzstich), Zeit angepasst auf die 1750er Jahre; keine Verne-Illustratoren-Namen.
 # Die Motivbeschreibung bleibt deutsch (aus dem Drehbuch), der Rahmen ist englisch. Figuren werden an Stichwörtern erkannt.
 import os, re
-QUELLE = ['/mnt/project-files/knowledge/claude/drehbuch-schatzinsel-teil-{}.md', '/mnt/project-files/entwuerfe/schatzinsel/drehbuch-teil-{}.md']
+QUELLE = ['/mnt/project-files/buecher/schatzinsel/texte/drehbuch-schatzinsel-teil-{}.md', '/mnt/project-files/buecher/schatzinsel/texte/drehbuch-teil-{}.md']
 STIL = ("19th-century wood engraving illustration in the style of classic adventure-novel book illustrations, delicately hand-colored: fine black "
         "engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette "
         "(sea blues, grey-greens, ochre, faded brick red), warm aged-paper tone in the highlights, period-accurate clothing, ships and objects of the "

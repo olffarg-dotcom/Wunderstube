@@ -1,748 +1,102 @@
 {
-"gk_l01": {
-"szene": "Vor vielen Jahren lebte auf Sullivans Insel bei Charleston ein Herr namens William Legrand. Er stammte aus einer alten Hugenottenfamilie und war einst wohlhabend gewesen. Durch allerlei Unglücksfälle hatte er sein Vermögen verloren. Um Demütigungen auszuweichen, hatte er Neu-Orleans verlassen, die Heimat seiner Väter. Die Insel war drei Meilen lang und nirgends breiter als eine Viertelmeile. Sie bestand fast ganz aus Seesand. Am Westende stand Fort Moultrie, und alles übrige war dicht bewachsen mit duftender Myrte, die oft fünfzehn bis zwanzig Fuß hoch wuchs. Mitten in diesem Dickicht, nahe der einsamen Ostküste, hatte Legrand sich eine kleine Hütte gezimmert. Er sammelte Muscheln und seltene Insekten. Fast immer begleitete ihn Jupiter. Die Familie hatte Jupiter einst die Freiheit gegeben, doch er war bei Legrand geblieben und ließ sich durch nichts davon abbringen, für ihn zu sorgen. Mitte Oktober kam ein ungewöhnlich frostiger Tag. Gegen Abend besuchte ein Freund aus Charleston die Hütte. Im Kamin brannte ein kräftiges Feuer. Bald nach Dunkelwerden kamen Legrand und Jupiter heim. Legrand war begeistert. Er hatte mit Jupiters Hilfe einen Käfer gefangen, den er für ganz neu hielt. Leider hatte er ihn auf dem Heimweg Leutnant G. vom Fort geliehen. Legrand schwärmte: „Er ist von leuchtender Goldfarbe, etwa so groß wie eine Walnuss, mit zwei schwarzen Punkten an einem Ende des Rückens und einem einzigen größeren am anderen Ende.“",
-"szeneTeile": [
-{
-"s": "Erzähler",
-"t": "Vor vielen Jahren lebte auf Sullivans Insel bei Charleston ein Herr namens William Legrand. Er stammte aus einer alten Hugenottenfamilie und war einst wohlhabend gewesen. Durch allerlei Unglücksfälle hatte er sein Vermögen verloren. Um Demütigungen auszuweichen, hatte er Neu-Orleans verlassen, die Heimat seiner Väter. Die Insel war drei Meilen lang und nirgends breiter als eine Viertelmeile. Sie bestand fast ganz aus Seesand. Am Westende stand Fort Moultrie, und alles übrige war dicht bewachsen mit duftender Myrte, die oft fünfzehn bis zwanzig Fuß hoch wuchs. Mitten in diesem Dickicht, nahe der einsamen Ostküste, hatte Legrand sich eine kleine Hütte gezimmert. Er sammelte Muscheln und seltene Insekten. Fast immer begleitete ihn Jupiter. Die Familie hatte Jupiter einst die Freiheit gegeben, doch er war bei Legrand geblieben und ließ sich durch nichts davon abbringen, für ihn zu sorgen. Mitte Oktober kam ein ungewöhnlich frostiger Tag. Gegen Abend besuchte ein Freund aus Charleston die Hütte. Im Kamin brannte ein kräftiges Feuer. Bald nach Dunkelwerden kamen Legrand und Jupiter heim. Legrand war begeistert. Er hatte mit Jupiters Hilfe einen Käfer gefangen, den er für ganz neu hielt. Leider hatte er ihn auf dem Heimweg Leutnant G. vom Fort geliehen. Legrand schwärmte:"
-},
-{
-"s": "Legrand",
-"t": "Er ist von leuchtender Goldfarbe, etwa so groß wie eine Walnuss, mit zwei schwarzen Punkten an einem Ende des Rückens und einem einzigen größeren am anderen Ende.",
-"stil": "begeistert"
-}
-],
-"aufloesung": "Jupiter fiel ihm ins Wort: „Das ist ein Goldkäfer, ganz aus Gold, innen und außen, die Flügel und alles. Noch nie habe ich einen so schweren Käfer in der Hand gehabt.“ Legrand antwortete ernsthafter, als es nötig schien: „Nehmen wir an, du hast recht, Jup. Ist das ein Grund, die Hühner anbrennen zu lassen?“ Dann setzte er sich an den kleinen Tisch, auf dem Tinte und Feder standen, um seinem Freund wenigstens eine Zeichnung zu machen. Papier aber fand er keines.",
-"aufloesungTeile": [
-{
-"s": "Erzähler",
-"t": "Jupiter fiel ihm ins Wort:"
-},
-{
-"s": "Jupiter",
-"t": "Das ist ein Goldkäfer, ganz aus Gold, innen und außen, die Flügel und alles. Noch nie habe ich einen so schweren Käfer in der Hand gehabt."
-},
-{
-"s": "Erzähler",
-"t": "Legrand antwortete ernsthafter, als es nötig schien:"
-},
-{
-"s": "Legrand",
-"t": "Nehmen wir an, du hast recht, Jup. Ist das ein Grund, die Hühner anbrennen zu lassen?"
-},
-{
-"s": "Erzähler",
-"t": "Dann setzte er sich an den kleinen Tisch, auf dem Tinte und Feder standen, um seinem Freund wenigstens eine Zeichnung zu machen. Papier aber fand er keines."
-}
-]
-},
-"gk_l02": {
-"szene": "Legrand zog aus der Westentasche einen schmutzigen Fetzen, den der Freund für Papier hielt, und zeichnete den Käfer mit der Feder. Der Freund saß wieder am Feuer, denn ihm war noch immer kalt. Als er das Blatt in die Hand nahm, kratzte es an der Tür. Jupiter öffnete, und Legrands großer Neufundländer stürmte herein, legte dem Freund die Pfoten auf die Schultern und überhäufte ihn mit Liebkosungen. Dann blickte der Freund auf das Blatt. Nach einer Weile sagte er: „Der Käfer ist in der Tat seltsam. Er hat nur mit einem Schädel Ähnlichkeit, mit einem Totenkopf.“ Legrand war gekränkt: „Sonderbar. Ich zeichne ganz gut. Ich habe vortreffliche Lehrer gehabt.“",
-"szeneTeile": [
-{
-"s": "Erzähler",
-"t": "Legrand zog aus der Westentasche einen schmutzigen Fetzen, den der Freund für Papier hielt, und zeichnete den Käfer mit der Feder. Der Freund saß wieder am Feuer, denn ihm war noch immer kalt. Als er das Blatt in die Hand nahm, kratzte es an der Tür. Jupiter öffnete, und Legrands großer Neufundländer stürmte herein, legte dem Freund die Pfoten auf die Schultern und überhäufte ihn mit Liebkosungen. Dann blickte der Freund auf das Blatt. Nach einer Weile sagte er:"
-},
-{
-"s": "Freund",
-"t": "Der Käfer ist in der Tat seltsam. Er hat nur mit einem Schädel Ähnlichkeit, mit einem Totenkopf."
-},
-{
-"s": "Erzähler",
-"t": "Legrand war gekränkt:"
-},
-{
-"s": "Legrand",
-"t": "Sonderbar. Ich zeichne ganz gut. Ich habe vortreffliche Lehrer gehabt.",
-"stil": "gekränkt"
-}
-],
-"aufloesung": "Verdrießlich nahm Legrand das Blatt zurück und wollte es ins Feuer werfen. Da fiel sein Blick darauf. Sein Gesicht wurde glühend rot und gleich darauf bleich. Minutenlang starrte er auf das Blatt. Dann nahm er eine Kerze, setzte sich in die hinterste Ecke auf einen Schiffskoffer und drehte das Blatt nach allen Seiten. Er sagte kein Wort. Schließlich legte er es sorgsam in sein Notizbuch und verschloss beides im Schreibpult. Seine Begeisterung war verschwunden. Er wirkte nicht mürrisch, sondern nachdenklich. Der Freund verabschiedete sich lieber, statt zu übernachten. Beim Abschied drückte ihm Legrand die Hand noch herzlicher als sonst."
-},
-"gk_l03": {
-"szene": "Etwa einen Monat später stand Jupiter in Charleston vor der Tür des Freundes. Er war in gedrückter Stimmung. Der Freund fragte: „Nun, Jup, was gibt's? Wie geht es deinem Herrn?“ Jupiter antwortete: „Es geht ihm nicht so gut, wie es sollte. Er klagt nie, aber er ist sehr krank. Er geht mit gesenktem Kopf umher, bleibt plötzlich stehen und ist weiß wie eine Gans. Und die ganze Zeit macht er Zeichen auf einer Tafel, ganz seltsame Figuren, wie ich sie nie gesehen habe. Einmal ist er bei Sonnenaufgang fortgegangen und den ganzen Tag weggeblieben.“ Der Freund fragte, was die Ursache sei. Jupiter war sich sicher: „Das kommt von dem Goldkäfer. Er hat ihn gebissen, ich weiß es. Warum sonst träumt er so viel von Gold? Er spricht im Schlaf davon.“",
-"szeneTeile": [
-{
-"s": "Erzähler",
-"t": "Etwa einen Monat später stand Jupiter in Charleston vor der Tür des Freundes. Er war in gedrückter Stimmung. Der Freund fragte:"
-},
-{
-"s": "Freund",
-"t": "Nun, Jup, was gibt's? Wie geht es deinem Herrn?"
-},
-{
-"s": "Erzähler",
-"t": "Jupiter antwortete:"
-},
-{
-"s": "Jupiter",
-"t": "Es geht ihm nicht so gut, wie es sollte. Er klagt nie, aber er ist sehr krank. Er geht mit gesenktem Kopf umher, bleibt plötzlich stehen und ist weiß wie eine Gans. Und die ganze Zeit macht er Zeichen auf einer Tafel, ganz seltsame Figuren, wie ich sie nie gesehen habe. Einmal ist er bei Sonnenaufgang fortgegangen und den ganzen Tag weggeblieben.",
-"stil": "besorgt"
-},
-{
-"s": "Erzähler",
-"t": "Der Freund fragte, was die Ursache sei. Jupiter war sich sicher:"
-},
-{
-"s": "Jupiter",
-"t": "Das kommt von dem Goldkäfer. Er hat ihn gebissen, ich weiß es. Warum sonst träumt er so viel von Gold? Er spricht im Schlaf davon."
-}
-],
-"aufloesung": "Dann reichte Jupiter ihm einen Brief. Legrand schrieb, er sei seit einigen Tagen nicht ganz wohl, und der gute alte Jup quäle ihn mit seiner wohlgemeinten Überwachung. Er habe einen Tag allein in den Bergen auf dem Festland verbracht. Für seine Sammlung habe er nichts Neues gefunden. Und dann: „Kommen Sie mit Jupiter herüber. Sie müssen kommen! Ich möchte Sie noch heute Abend in einer Angelegenheit sprechen, die von größter Wichtigkeit ist.“ Der Ton des Briefes beunruhigte den Freund. So schrieb Legrand sonst nie. Er fürchtete, das lange Unglück habe seinen Freund um den Verstand gebracht. Ohne zu zögern machte er sich bereit, Jupiter zu begleiten.",
-"aufloesungTeile": [
-{
-"s": "Erzähler",
-"t": "Dann reichte Jupiter ihm einen Brief. Legrand schrieb, er sei seit einigen Tagen nicht ganz wohl, und der gute alte Jup quäle ihn mit seiner wohlgemeinten Überwachung. Er habe einen Tag allein in den Bergen auf dem Festland verbracht. Für seine Sammlung habe er nichts Neues gefunden. Und dann:"
-},
-{
-"s": "Legrand",
-"t": "Kommen Sie mit Jupiter herüber. Sie müssen kommen! Ich möchte Sie noch heute Abend in einer Angelegenheit sprechen, die von größter Wichtigkeit ist."
-},
-{
-"s": "Erzähler",
-"t": "Der Ton des Briefes beunruhigte den Freund. So schrieb Legrand sonst nie. Er fürchtete, das lange Unglück habe seinen Freund um den Verstand gebracht. Ohne zu zögern machte er sich bereit, Jupiter zu begleiten."
-}
-]
-},
-"gk_l04": {
-"szene": "Unten im Boot lagen eine Sichel und zwei Spaten, ganz neu. Der Freund fragte, wozu sie seien. Jupiter antwortete: „Die musste ich für ihn kaufen, und sie haben viel Geld gekostet. Wozu er sie braucht, weiß ich nicht. Aber das kommt alles von dem Käfer.“ Gegen drei Uhr nachmittags erreichten sie die Hütte. Legrand war geisterhaft bleich, und seine tiefliegenden Augen leuchteten. Den Käfer hatte er am nächsten Morgen von Leutnant G. zurückbekommen. Mit tiefernster Miene sagte er: „Jupiter hatte ganz recht. Der Käfer ist wirklich ganz von Gold. Er soll mein Glück machen und mich in mein Erbgut wieder einsetzen.“ Er holte den Käfer aus seinem Glasbehälter. Es war ein prächtiger Skarabäus mit zwei runden schwarzen Flecken oben und einem länglichen unten. Die Flügel glänzten wie poliertes Gold, und das Tier war auffallend schwer.",
-"szeneTeile": [
-{
-"s": "Erzähler",
-"t": "Unten im Boot lagen eine Sichel und zwei Spaten, ganz neu. Der Freund fragte, wozu sie seien. Jupiter antwortete:"
-},
-{
-"s": "Jupiter",
-"t": "Die musste ich für ihn kaufen, und sie haben viel Geld gekostet. Wozu er sie braucht, weiß ich nicht. Aber das kommt alles von dem Käfer."
-},
-{
-"s": "Erzähler",
-"t": "Gegen drei Uhr nachmittags erreichten sie die Hütte. Legrand war geisterhaft bleich, und seine tiefliegenden Augen leuchteten. Den Käfer hatte er am nächsten Morgen von Leutnant G. zurückbekommen. Mit tiefernster Miene sagte er:"
-},
-{
-"s": "Legrand",
-"t": "Jupiter hatte ganz recht. Der Käfer ist wirklich ganz von Gold. Er soll mein Glück machen und mich in mein Erbgut wieder einsetzen.",
-"stil": "ernst"
-},
-{
-"s": "Erzähler",
-"t": "Er holte den Käfer aus seinem Glasbehälter. Es war ein prächtiger Skarabäus mit zwei runden schwarzen Flecken oben und einem länglichen unten. Die Flügel glänzten wie poliertes Gold, und das Tier war auffallend schwer."
-}
-],
-"aufloesung": "Der Freund bat ihn, sich ins Bett zu legen. Legrand ließ ihn den Puls fühlen. Es war kein Fieber da. Legrand erklärte, er und Jupiter wollten eine Wanderung in die Hügel auf dem Festland machen und brauchten einen Menschen, dem sie vertrauen könnten. Der Freund weigerte sich zuerst. Doch Legrand wollte es dann allein versuchen. Da fragte der Freund: „Wollen Sie mir auf Ehre versprechen, danach heimzukehren und meinem Rat zu folgen wie dem Ihres Arztes?“ Legrand antwortete: „Ja, ich verspreche es! Und nun lassen Sie uns gehen, wir haben keine Zeit zu verlieren.“ Mit schwerem Herzen begleitete ihn der Freund.",
-"aufloesungTeile": [
-{
-"s": "Erzähler",
-"t": "Der Freund bat ihn, sich ins Bett zu legen. Legrand ließ ihn den Puls fühlen. Es war kein Fieber da. Legrand erklärte, er und Jupiter wollten eine Wanderung in die Hügel auf dem Festland machen und brauchten einen Menschen, dem sie vertrauen könnten. Der Freund weigerte sich zuerst. Doch Legrand wollte es dann allein versuchen. Da fragte der Freund:"
-},
-{
-"s": "Freund",
-"t": "Wollen Sie mir auf Ehre versprechen, danach heimzukehren und meinem Rat zu folgen wie dem Ihres Arztes?"
-},
-{
-"s": "Erzähler",
-"t": "Legrand antwortete:"
-},
-{
-"s": "Legrand",
-"t": "Ja, ich verspreche es! Und nun lassen Sie uns gehen, wir haben keine Zeit zu verlieren."
-},
-{
-"s": "Erzähler",
-"t": "Mit schwerem Herzen begleitete ihn der Freund."
-}
-]
-},
-"gk_l05": {
-"szene": "Gegen vier Uhr brachen sie auf: Legrand, Jupiter, der Hund und der Freund. Jupiter bestand darauf, Sichel und Spaten zu tragen, vor allem aus Sorge, das Werkzeug von seinem Herrn fernzuhalten. Der Freund trug zwei Blendlaternen. Legrand ließ den Käfer an einem Bindfaden hin und her schwingen, mit der Miene eines Zauberers. Auf alle Fragen antwortete er nur: „Abwarten!“ Sie setzten mit einem Boot über die Bucht, stiegen auf die Höhe am Ufer des Festlandes und zogen nach Nordwesten, durch eine wüste und einsame Gegend. Legrand ging sicher voran. Nur hin und wieder blieb er stehen, um Wegzeichen zu prüfen, die er wohl selbst gemacht hatte.",
-"szeneTeile": [
-{
-"s": "Erzähler",
-"t": "Gegen vier Uhr brachen sie auf: Legrand, Jupiter, der Hund und der Freund. Jupiter bestand darauf, Sichel und Spaten zu tragen, vor allem aus Sorge, das Werkzeug von seinem Herrn fernzuhalten. Der Freund trug zwei Blendlaternen. Legrand ließ den Käfer an einem Bindfaden hin und her schwingen, mit der Miene eines Zauberers. Auf alle Fragen antwortete er nur:"
-},
-{
-"s": "Legrand",
-"t": "Abwarten!"
-},
-{
-"s": "Erzähler",
-"t": "Sie setzten mit einem Boot über die Bucht, stiegen auf die Höhe am Ufer des Festlandes und zogen nach Nordwesten, durch eine wüste und einsame Gegend. Legrand ging sicher voran. Nur hin und wieder blieb er stehen, um Wegzeichen zu prüfen, die er wohl selbst gemacht hatte."
-}
-],
-"aufloesung": "Nach etwa zwei Stunden ging die Sonne unter. Sie erreichten eine Hochebene nahe dem Gipfel eines fast unersteigbaren Berges. Riesige Felsblöcke lehnten an den Baumstämmen, tiefe Schluchten lagen ringsum. Jupiter bahnte mit der Sichel einen Weg durch das Brombeergestrüpp zu einem gewaltigen Tulpenbaum, der zwischen acht bis zehn Eichen stand und alle überragte. Legrand fragte, ob er hinaufklettern könne. Jupiter ging langsam um den Stamm herum und prüfte ihn. Dann sagte er: „Ja. Ich klettere auf jeden Baum, den ich je gesehen habe.“",
-"aufloesungTeile": [
-{
-"s": "Erzähler",
-"t": "Nach etwa zwei Stunden ging die Sonne unter. Sie erreichten eine Hochebene nahe dem Gipfel eines fast unersteigbaren Berges. Riesige Felsblöcke lehnten an den Baumstämmen, tiefe Schluchten lagen ringsum. Jupiter bahnte mit der Sichel einen Weg durch das Brombeergestrüpp zu einem gewaltigen Tulpenbaum, der zwischen acht bis zehn Eichen stand und alle überragte. Legrand fragte, ob er hinaufklettern könne. Jupiter ging langsam um den Stamm herum und prüfte ihn. Dann sagte er:"
-},
-{
-"s": "Jupiter",
-"t": "Ja. Ich klettere auf jeden Baum, den ich je gesehen habe."
-}
-]
-},
-"gk_l06": {
-"szene": "Jupiter nahm den Käfer an der Schnur mit und kletterte hinauf. Er presste Arme und Knie an den Stamm und nutzte mit Händen und nackten Zehen jeden kleinen Vorsprung. Sechzig bis siebzig Fuß über dem Boden erreichte er die erste große Gabelung. Legrand rief: „Bleib auf dem stärksten Ast, auf dieser Seite!“ Bald war Jupiter im Laub verschwunden. Von oben kam seine Stimme: „Ich sehe den Himmel über dem Baum.“ Legrand rief: „Zähle die Hauptäste auf dieser Seite unter dir!“ Jupiter zählte: „Eins, zwei, drei, vier, fünf. Fünf große Äste unter mir.“ „Dann geh noch einen Ast höher.“",
-"szeneTeile": [
-{
-"s": "Erzähler",
-"t": "Jupiter nahm den Käfer an der Schnur mit und kletterte hinauf. Er presste Arme und Knie an den Stamm und nutzte mit Händen und nackten Zehen jeden kleinen Vorsprung. Sechzig bis siebzig Fuß über dem Boden erreichte er die erste große Gabelung. Legrand rief:"
-},
-{
-"s": "Legrand",
-"t": "Bleib auf dem stärksten Ast, auf dieser Seite!"
-},
-{
-"s": "Erzähler",
-"t": "Bald war Jupiter im Laub verschwunden. Von oben kam seine Stimme:"
-},
-{
-"s": "Jupiter",
-"t": "Ich sehe den Himmel über dem Baum."
-},
-{
-"s": "Erzähler",
-"t": "Legrand rief:"
-},
-{
-"s": "Legrand",
-"t": "Zähle die Hauptäste auf dieser Seite unter dir!"
-},
-{
-"s": "Erzähler",
-"t": "Jupiter zählte:"
-},
-{
-"s": "Jupiter",
-"t": "Eins, zwei, drei, vier, fünf. Fünf große Äste unter mir."
-},
-{
-"s": "Legrand",
-"t": "Dann geh noch einen Ast höher."
-}
-],
-"aufloesung": "Nach einigen Minuten meldete Jupiter, dass er den siebenten Ast erreicht habe. Doch der Ast war fast ganz tot. Jupiter meinte, wenn er den schweren Käfer fallen lasse, trage der Ast ihn wohl allein. Legrand versprach ihm einen Silberdollar, wenn er sich mit dem Käfer so weit wie möglich hinauswagte. Bald darauf rief Jupiter erschrocken: „Hier ist ein Schädel! Er ist mit einem dicken Nagel am Ast festgemacht.“ Legrand rief ihm zu, er solle das linke Auge des Schädels suchen. Jupiter hackte Holz mit der linken Hand, und so fand er die linke Seite. Dann ließ er den Käfer an der Schnur durch das Auge hinab. Im letzten Sonnenlicht glitzerte er unter dem Laub wie eine glatte Kugel aus Gold.",
-"aufloesungTeile": [
-{
-"s": "Erzähler",
-"t": "Nach einigen Minuten meldete Jupiter, dass er den siebenten Ast erreicht habe. Doch der Ast war fast ganz tot. Jupiter meinte, wenn er den schweren Käfer fallen lasse, trage der Ast ihn wohl allein. Legrand versprach ihm einen Silberdollar, wenn er sich mit dem Käfer so weit wie möglich hinauswagte. Bald darauf rief Jupiter erschrocken:"
-},
-{
-"s": "Jupiter",
-"t": "Hier ist ein Schädel! Er ist mit einem dicken Nagel am Ast festgemacht.",
-"stil": "erschrocken"
-},
-{
-"s": "Erzähler",
-"t": "Legrand rief ihm zu, er solle das linke Auge des Schädels suchen. Jupiter hackte Holz mit der linken Hand, und so fand er die linke Seite. Dann ließ er den Käfer an der Schnur durch das Auge hinab. Im letzten Sonnenlicht glitzerte er unter dem Laub wie eine glatte Kugel aus Gold."
-}
-]
-},
-"gk_l07": {
-"szene": "Legrand mähte mit der Sichel genau unter dem Käfer einen Kreis frei und rief Jupiter herunter. Wo der Käfer gefallen war, trieb er einen Pflock in die Erde. Dann spannte er ein Bandmaß vom nächsten Punkt des Stammes bis zum Pflock und weiter, fünfzig Fuß in derselben Richtung. Dort schlug er einen zweiten Pflock ein und zog einen Kreis von etwa vier Fuß Durchmesser. Er gab jedem einen Spaten. Die Laternen wurden angezündet, und alle drei gruben. Der Hund bellte so laut, dass Legrand fürchtete, jemand könne sie hören. Da stieg Jupiter aus der Grube und band ihm mit seinen Hosenträgern das Maul zu. Kichernd grub er weiter.",
-"aufloesung": "Nach zwei Stunden waren sie fünf Fuß tief. Kein Schatz. Sie erweiterten die Grube und gruben noch zwei Fuß tiefer. Nichts. Enttäuscht zog Legrand seinen Rock wieder an, und schweigend wandten sie sich zum Gehen. Nach zwölf Schritten blieb Legrand stehen und fragte drängend: „Jupiter! Welches ist dein linkes Auge?“ Jupiter legte erschrocken die Hand auf sein rechtes Auge. „Ist das hier nicht mein linkes Auge?“ Legrand jubelte: „Ich dachte es mir! Ich wusste es! Hurra!“ Er tanzte vor Freude. Am Baum fragte er nach. Der Schädel war mit dem Gesicht nach außen angenagelt, und Jupiter hatte den Käfer durch das Auge fallen lassen, das er für das linke hielt. Es war das rechte. Legrand sagte: „Das Spiel ist noch nicht verloren. Wir müssen es noch einmal versuchen.“",
-"aufloesungTeile": [
-{
-"s": "Erzähler",
-"t": "Nach zwei Stunden waren sie fünf Fuß tief. Kein Schatz. Sie erweiterten die Grube und gruben noch zwei Fuß tiefer. Nichts. Enttäuscht zog Legrand seinen Rock wieder an, und schweigend wandten sie sich zum Gehen. Nach zwölf Schritten blieb Legrand stehen und fragte drängend:"
-},
-{
-"s": "Legrand",
-"t": "Jupiter! Welches ist dein linkes Auge?",
-"stil": "drängend"
-},
-{
-"s": "Erzähler",
-"t": "Jupiter legte erschrocken die Hand auf sein rechtes Auge."
-},
-{
-"s": "Jupiter",
-"t": "Ist das hier nicht mein linkes Auge?"
-},
-{
-"s": "Erzähler",
-"t": "Legrand jubelte:"
-},
-{
-"s": "Legrand",
-"t": "Ich dachte es mir! Ich wusste es! Hurra!",
-"stil": "jubelnd"
-},
-{
-"s": "Erzähler",
-"t": "Er tanzte vor Freude. Am Baum fragte er nach. Der Schädel war mit dem Gesicht nach außen angenagelt, und Jupiter hatte den Käfer durch das Auge fallen lassen, das er für das linke hielt. Es war das rechte. Legrand sagte:"
-},
-{
-"s": "Legrand",
-"t": "Das Spiel ist noch nicht verloren. Wir müssen es noch einmal versuchen."
-}
-]
-},
-"gk_l08": {
-"szene": "Legrand nahm den Pflock, der die Stelle des Käfers markierte, und steckte ihn etwa drei Zoll weiter nach Westen in den Boden. Wieder spannte er das Band vom Stamm durch den Pflock fünfzig Fuß weiter. Der neue Punkt lag einige Ellen von der ersten Grube entfernt. Wieder gruben sie. Der Freund war furchtbar müde, doch jetzt packte auch ihn ein unerklärlicher Eifer. Nach anderthalb Stunden heulte der Hund, sprang in die Grube und scharrte wütend die Erde auf. Er legte Knochen frei, dazu Metallknöpfe und Reste von Wollstoff. Ein Spatenstich brachte die Klinge eines spanischen Messers zutage, dann ein paar Gold- und Silbermünzen. Jupiter strahlte vor Freude. Da stolperte der Freund über einen Eisenring im weichen Boden.",
-"aufloesung": "In zehn Minuten legten sie eine längliche Holzkiste frei, dreieinhalb Fuß lang, drei Fuß breit und zweieinhalb Fuß tief, mit eisernen Bändern beschlagen. An den sechs Ringen hätten sechs Menschen sie tragen können. Zu dritt bewegten sie sie kaum. Der Deckel hatte nur zwei Schiebebolzen. Bebend zogen sie sie auf. Im Laternenlicht funkelte ihnen ein Schatz aus Gold und Juwelen entgegen, so hell, dass er sie fast blendete. Jupiter sank in der Grube auf die Knie, tauchte die Arme bis zu den Ellbogen ins Gold und ließ sie dort ruhen wie in einem Bad. Dann sagte er leise: „Und das alles kommt von dem Goldkäfer! Von dem armen kleinen Goldkäfer, den ich so oft gescholten habe.“",
-"aufloesungTeile": [
-{
-"s": "Erzähler",
-"t": "In zehn Minuten legten sie eine längliche Holzkiste frei, dreieinhalb Fuß lang, drei Fuß breit und zweieinhalb Fuß tief, mit eisernen Bändern beschlagen. An den sechs Ringen hätten sechs Menschen sie tragen können. Zu dritt bewegten sie sie kaum. Der Deckel hatte nur zwei Schiebebolzen. Bebend zogen sie sie auf. Im Laternenlicht funkelte ihnen ein Schatz aus Gold und Juwelen entgegen, so hell, dass er sie fast blendete. Jupiter sank in der Grube auf die Knie, tauchte die Arme bis zu den Ellbogen ins Gold und ließ sie dort ruhen wie in einem Bad. Dann sagte er leise:"
-},
-{
-"s": "Jupiter",
-"t": "Und das alles kommt von dem Goldkäfer! Von dem armen kleinen Goldkäfer, den ich so oft gescholten habe.",
-"stil": "leise, staunend"
-}
-]
-},
-"gk_l09": {
-"szene": "Der Freund mahnte zur Eile. Bis Tagesanbruch musste alles geborgen sein. Lange berieten sie, so wirr waren ihre Gedanken. Schließlich nahmen sie zwei Drittel des Inhalts heraus und legten ihn unter das Brombeergestrüpp. Der Hund blieb als Wächter zurück. Jupiter schärfte ihm ein, nicht von der Stelle zu weichen und keinen Laut zu geben.",
-"aufloesung": "Mit der leichteren Kiste eilten sie heim und kamen um ein Uhr nachts in der Hütte an. Bis zwei Uhr ruhten sie und aßen. Dann brachen sie mit drei großen Säcken wieder auf und waren kurz vor vier an der Grube. Den Rest des Schatzes teilten sie möglichst gleichmäßig unter sich auf. Die Löcher ließen sie offen. Als die ersten Strahlen der Morgensonne die Baumspitzen röteten, legten sie zum zweiten Mal ihre goldene Last in der Hütte ab. Sie waren völlig erschöpft, doch zu aufgeregt, um wirklich zu ruhen. Nach drei, vier Stunden unruhigen Schlafs standen sie wie auf Verabredung auf, um den Schatz zu untersuchen."
-},
-"gk_l10": {
-"szene": "Die Kiste war bis zum Rand gefüllt gewesen, ohne jede Ordnung. Den ganzen Tag und den größten Teil der folgenden Nacht sortierten sie. Der Reichtum übertraf alle Vermutungen.",
-"aufloesung": "An Münzen waren es mehr als hundertfünfzigtausend Dollar: alte ausländische Goldmünzen, französisches, spanisches und deutsches Geld, dazu einige englische Guineen und Spielmarken. Silber war nicht darunter, amerikanisches Geld auch nicht. Dann die Steine: hundertzehn Diamanten, achtzehn Rubine, dreihundertzehn Smaragde, einundzwanzig Saphire und ein Opal. Alle waren aus ihren Fassungen gebrochen, und die Fassungen waren mit dem Hammer zerschlagen, als sollte niemand sie wiedererkennen. Dazu kamen etwa zweihundert Ringe und Ohrringe, rund dreißig Ketten, dreiundachtzig Kruzifixe, fünf goldene Weihrauchbecken, eine große goldene Punschbowle, zwei fein verzierte Schwertgriffe und hundertsiebenundneunzig goldene Uhren. Sie schätzten den Schatz auf anderthalb Millionen Dollar. Später zeigte sich, dass er noch viel mehr wert war. Dann bat der Freund um eine Erklärung, und Legrand begann zu erzählen."
-},
-"gk_l11": {
-"szene": "Legrand fragte: „Erinnern Sie sich an meine Zeichnung? Sie sagten, sie sehe aus wie ein Totenkopf.“ Der Fetzen war kein Papier gewesen, sondern feinstes Pergament. Als Legrand es ins Feuer werfen wollte, sah er genau an der Stelle seines Käfers einen Totenkopf. Auf der Rückseite war seine eigene Zeichnung. Und er wusste genau: Als er zeichnete, war auf keiner Seite ein Schädel gewesen. Der Freund hatte ihn nicht gezeichnet, und sonst war niemand da.",
-"szeneTeile": [
-{
-"s": "Erzähler",
-"t": "Legrand fragte:"
-},
-{
-"s": "Legrand",
-"t": "Erinnern Sie sich an meine Zeichnung? Sie sagten, sie sehe aus wie ein Totenkopf."
-},
-{
-"s": "Erzähler",
-"t": "Der Fetzen war kein Papier gewesen, sondern feinstes Pergament. Als Legrand es ins Feuer werfen wollte, sah er genau an der Stelle seines Käfers einen Totenkopf. Auf der Rückseite war seine eigene Zeichnung. Und er wusste genau: Als er zeichnete, war auf keiner Seite ein Schädel gewesen. Der Freund hatte ihn nicht gezeichnet, und sonst war niemand da."
-}
-],
-"aufloesung": "Dann erzählte Legrand, wie alles zusammenhing. Am Festland, eine Meile östlich der Insel, hatte der Käfer ihn in den Finger gezwickt. Jupiter hatte ein Stück aus dem Sand gehoben und den Käfer darin eingewickelt. Daneben lagen die Reste eines alten Langbootes. Leutnant G. nahm den Käfer mit, das Pergament aber blieb in Legrands Tasche. An jenem Abend war es kalt, und das Feuer brannte. Als der Hund den Freund ansprang, hielt der das Blatt nahe an die Glut. Die Hitze machte den Totenkopf sichtbar. Es gibt Tinten, die nach dem Abkühlen verschwinden und bei Hitze wieder erscheinen. Legrand erhitzte das Blatt weiter, und in der Gegenecke erschien ein Zicklein. Legrand erklärte: „Sie haben vielleicht von Kapitän Kidd gehört. Zicklein heißt auf Englisch kid.“ Der Totenkopf ist das Zeichen der Piraten, und Pergament nimmt man für Dinge, die lange halten sollen. Seit langem erzählte man sich, Kidd habe an dieser Küste einen Schatz vergraben, doch man hörte immer nur von Schatzsuchern, nie von Schatzfindern. Legrand wusch das Pergament mit warmem Wasser, legte es in eine Zinnpfanne über glühende Kohlen, und reihenweise erschienen Zeichen in roter Tinte.",
-"aufloesungTeile": [
-{
-"s": "Erzähler",
-"t": "Dann erzählte Legrand, wie alles zusammenhing. Am Festland, eine Meile östlich der Insel, hatte der Käfer ihn in den Finger gezwickt. Jupiter hatte ein Stück aus dem Sand gehoben und den Käfer darin eingewickelt. Daneben lagen die Reste eines alten Langbootes. Leutnant G. nahm den Käfer mit, das Pergament aber blieb in Legrands Tasche. An jenem Abend war es kalt, und das Feuer brannte. Als der Hund den Freund ansprang, hielt der das Blatt nahe an die Glut. Die Hitze machte den Totenkopf sichtbar. Es gibt Tinten, die nach dem Abkühlen verschwinden und bei Hitze wieder erscheinen. Legrand erhitzte das Blatt weiter, und in der Gegenecke erschien ein Zicklein. Legrand erklärte:"
-},
-{
-"s": "Legrand",
-"t": "Sie haben vielleicht von Kapitän Kidd gehört. Zicklein heißt auf Englisch kid."
-},
-{
-"s": "Erzähler",
-"t": "Der Totenkopf ist das Zeichen der Piraten, und Pergament nimmt man für Dinge, die lange halten sollen. Seit langem erzählte man sich, Kidd habe an dieser Küste einen Schatz vergraben, doch man hörte immer nur von Schatzsuchern, nie von Schatzfindern. Legrand wusch das Pergament mit warmem Wasser, legte es in eine Zinnpfanne über glühende Kohlen, und reihenweise erschienen Zeichen in roter Tinte."
-}
-]
-},
-"gk_l12": {
-"szene": "Zwischen dem Totenkopf und dem Zicklein standen Ziffern und Zeichen, Reihe um Reihe. Der Freund gab das Blatt zurück: „Ich bin um kein Haar klüger als zuvor.“ Legrand erwiderte: „Und doch ist die Lösung nicht so schwierig, wie Sie meinen. Das Zicklein verrät, dass die Schrift englisch ist, denn das Wortspiel mit kid gibt es nur im Englischen. Im Englischen ist e der häufigste Buchstabe. Ich zählte also alle Zeichen.“",
-"szeneTeile": [
-{
-"s": "Erzähler",
-"t": "Zwischen dem Totenkopf und dem Zicklein standen Ziffern und Zeichen, Reihe um Reihe. Der Freund gab das Blatt zurück:"
-},
-{
-"s": "Freund",
-"t": "Ich bin um kein Haar klüger als zuvor."
-},
-{
-"s": "Erzähler",
-"t": "Legrand erwiderte:"
-},
-{
-"s": "Legrand",
-"t": "Und doch ist die Lösung nicht so schwierig, wie Sie meinen. Das Zicklein verrät, dass die Schrift englisch ist, denn das Wortspiel mit kid gibt es nur im Englischen. Im Englischen ist e der häufigste Buchstabe. Ich zählte also alle Zeichen."
-}
-],
-"aufloesung": "Am häufigsten kam die Acht vor, dreiunddreißigmal. Also stand sie für e. Das häufigste englische Wort ist the. Die Zeichenfolge Strichpunkt, Vier, Acht kam siebenmal vor. Also stand der Strichpunkt für t und die Vier für h. Damit ließen sich weitere Wörter lesen: tree, Baum. Dann through, durch. Dann degree, Grad. Dann thirteen, dreizehn. Und ganz am Anfang a good, ein gutes. So fand Legrand Buchstabe um Buchstabe, bis er die ganze Botschaft lesen konnte. Auf Deutsch heißt sie: „Ein gutes Glas in des Bischofs Haus in des Teufels Sitz einundvierzig Grad und dreizehn Minuten nordöstlich und gen Nord Hauptast siebenter Arm Ostseite schieße durch linkes Auge des Totenkopfes eine Messschnur von dem Baum durch den Schuss fünfzig Fuß hinaus.“ Der Freund rief: „Das Rätsel ist ja noch geradeso unentwirrbar wie vorher!“",
-"aufloesungTeile": [
-{
-"s": "Erzähler",
-"t": "Am häufigsten kam die Acht vor, dreiunddreißigmal. Also stand sie für e. Das häufigste englische Wort ist the. Die Zeichenfolge Strichpunkt, Vier, Acht kam siebenmal vor. Also stand der Strichpunkt für t und die Vier für h. Damit ließen sich weitere Wörter lesen: tree, Baum. Dann through, durch. Dann degree, Grad. Dann thirteen, dreizehn. Und ganz am Anfang a good, ein gutes. So fand Legrand Buchstabe um Buchstabe, bis er die ganze Botschaft lesen konnte. Auf Deutsch heißt sie:"
-},
-{
-"s": "Legrand",
-"t": "Ein gutes Glas in des Bischofs Haus in des Teufels Sitz einundvierzig Grad und dreizehn Minuten nordöstlich und gen Nord Hauptast siebenter Arm Ostseite schieße durch linkes Auge des Totenkopfes eine Messschnur von dem Baum durch den Schuss fünfzig Fuß hinaus.",
-"stil": "langsam, deutlich"
-},
-{
-"s": "Erzähler",
-"t": "Der Freund rief:"
-},
-{
-"s": "Freund",
-"t": "Das Rätsel ist ja noch geradeso unentwirrbar wie vorher!"
-}
-]
-},
-"gk_l13": {
-"szene": "Zuerst zerlegte Legrand den Text in Sätze. Wer keine Satzzeichen setzt, so dachte er, rückt die Zeichen an den Satzgrenzen eng zusammen. Fünf solche Stellen fand er. Tagelang fragte er nach einem Bischofs Haus, vergeblich. Dann fiel ihm die alte Familie Bessop ein, die vier Meilen nördlich der Insel einen Herrensitz gehabt hatte. Auf den Pflanzungen führte ihn eine alte Frau zu Bessops Schloss. Es war weder ein Schloss noch eine Schenke, sondern ein hoher Fels. An seiner Ostseite, etwa einen Meter unter der Spitze, entdeckte Legrand einen schmalen Vorsprung. Eine Vertiefung im Fels darüber gab ihm die Form eines Sessels mit hoher Lehne. Das war des Teufels Sitz. Und das gute Glas konnte nur ein Fernrohr sein, denn so nennen es die Seeleute.",
-"aufloesung": "Auf dem Vorsprung konnte man nur an einer einzigen Stelle sitzen. Legrand richtete das Fernrohr mit dem Taschenkompass nach Nordosten gen Nord und neigte es auf einundvierzig Grad. Da sah er im Laub eines großen Baumes eine runde Lücke und darin einen weißen Fleck: den Schädel. Nur von diesem Vorsprung aus war die Lücke zu sehen. Jupiter hatte ihn begleitet und sich Sorgen gemacht. Am nächsten Morgen ging Legrand allein in die Hügel und fand den Baum. Der Fehler mit dem rechten Auge hatte den Pflock nur um zweieinhalb Zoll verschoben. Doch auf der langen Linie war der Fehler gewachsen, bis sie bei fünfzig Fuß ganz danebenlagen. Und den Käfer hatte Legrand nur fallen lassen, um den Freund für sein Misstrauen ein wenig zu necken. Der Freund fragte nach den Knochen in der Grube. Legrand antwortete: „Das kann ich so wenig beantworten wie Sie. Kidd muss Helfer gehabt haben. Vielleicht hielt er es danach für ratsam, alle Mitwisser seines Geheimnisses zu beseitigen. Wer kann es sagen?“",
-"aufloesungTeile": [
-{
-"s": "Erzähler",
-"t": "Auf dem Vorsprung konnte man nur an einer einzigen Stelle sitzen. Legrand richtete das Fernrohr mit dem Taschenkompass nach Nordosten gen Nord und neigte es auf einundvierzig Grad. Da sah er im Laub eines großen Baumes eine runde Lücke und darin einen weißen Fleck: den Schädel. Nur von diesem Vorsprung aus war die Lücke zu sehen. Jupiter hatte ihn begleitet und sich Sorgen gemacht. Am nächsten Morgen ging Legrand allein in die Hügel und fand den Baum. Der Fehler mit dem rechten Auge hatte den Pflock nur um zweieinhalb Zoll verschoben. Doch auf der langen Linie war der Fehler gewachsen, bis sie bei fünfzig Fuß ganz danebenlagen. Und den Käfer hatte Legrand nur fallen lassen, um den Freund für sein Misstrauen ein wenig zu necken. Der Freund fragte nach den Knochen in der Grube. Legrand antwortete:"
-},
-{
-"s": "Legrand",
-"t": "Das kann ich so wenig beantworten wie Sie. Kidd muss Helfer gehabt haben. Vielleicht hielt er es danach für ratsam, alle Mitwisser seines Geheimnisses zu beseitigen. Wer kann es sagen?",
-"stil": "nachdenklich"
-}
-]
-},
 "br_l01": {
-"szene": "Es war in Paris, an einem stürmischen Herbstabend. Im dritten Stock des Hauses Nummer dreiunddreißig in der Rue Donot saß der Freund bei August Dupin im kleinen Bibliothekszimmer. Seit einer Stunde hatten beide kein Wort gesprochen. Sie rauchten Meerschaumpfeifen und saßen im Dunkeln. Da öffnete sich die Tür, und Herr G. trat ein, der Polizeipräfekt von Paris. Dupin stand auf, um die Lampe anzuzünden. Doch als G. sagte, er komme, um Dupins Rat zu hören, hielt Dupin inne: „Wenn es eine Sache ist, die Nachdenken erfordert, so prüfen wir sie besser im Dunkeln.“ Der Präfekt nannte alles sonderbar, was er nicht verstand. Er sagte: „Wieder so eine Ihrer sonderbaren Ansichten! Die Sache ist sehr einfach, und doch kommt man ihr nicht bei.“",
-"szeneTeile": [
-{
-"s": "Erzähler",
-"t": "Es war in Paris, an einem stürmischen Herbstabend. Im dritten Stock des Hauses Nummer dreiunddreißig in der Rue Donot saß der Freund bei August Dupin im kleinen Bibliothekszimmer. Seit einer Stunde hatten beide kein Wort gesprochen. Sie rauchten Meerschaumpfeifen und saßen im Dunkeln. Da öffnete sich die Tür, und Herr G. trat ein, der Polizeipräfekt von Paris. Dupin stand auf, um die Lampe anzuzünden. Doch als G. sagte, er komme, um Dupins Rat zu hören, hielt Dupin inne:"
-},
-{
-"s": "Dupin",
-"t": "Wenn es eine Sache ist, die Nachdenken erfordert, so prüfen wir sie besser im Dunkeln."
-},
-{
-"s": "Erzähler",
-"t": "Der Präfekt nannte alles sonderbar, was er nicht verstand. Er sagte:"
-},
-{
-"s": "Präfekt",
-"t": "Wieder so eine Ihrer sonderbaren Ansichten! Die Sache ist sehr einfach, und doch kommt man ihr nicht bei."
-}
-],
-"aufloesung": "Dupin meinte: „Vielleicht ist es gerade die Einfachheit der Sache, die Sie irreleitet. Vielleicht ist das Geheimnis ein wenig zu klar. Ein wenig zu durchsichtig.“ Der Präfekt brüllte vor Lachen: „O Dupin, Sie werden noch an meinem Tod schuld sein!“ Dann wurde er ernst. Die Sache sei tiefstes Geheimnis. Aus den königlichen Gemächern sei ein Dokument von höchster Wichtigkeit gestohlen worden. Man wisse, wer es genommen habe, denn er sei bei der Tat beobachtet worden. Und man wisse, dass er es noch besitze. Es gebe ihm Macht über eine sehr hochstehende Person, deren Ehre auf dem Spiel stehe. Der Dieb, sagte G., sei Minister D.",
-"aufloesungTeile": [
-{
-"s": "Erzähler",
-"t": "Dupin meinte:"
-},
-{
-"s": "Dupin",
-"t": "Vielleicht ist es gerade die Einfachheit der Sache, die Sie irreleitet. Vielleicht ist das Geheimnis ein wenig zu klar. Ein wenig zu durchsichtig."
-},
-{
-"s": "Erzähler",
-"t": "Der Präfekt brüllte vor Lachen:"
-},
-{
-"s": "Präfekt",
-"t": "O Dupin, Sie werden noch an meinem Tod schuld sein!",
-"stil": "lachend"
-},
-{
-"s": "Erzähler",
-"t": "Dann wurde er ernst. Die Sache sei tiefstes Geheimnis. Aus den königlichen Gemächern sei ein Dokument von höchster Wichtigkeit gestohlen worden. Man wisse, wer es genommen habe, denn er sei bei der Tat beobachtet worden. Und man wisse, dass er es noch besitze. Es gebe ihm Macht über eine sehr hochstehende Person, deren Ehre auf dem Spiel stehe. Der Dieb, sagte G., sei Minister D."
-}
-]
+"szene": "Paris, ein stürmischer Herbstabend. Im dritten Stock der Rue Donot Nr. 33 sitzen August Dupin und sein Freund im kleinen Bibliothekszimmer, schweigend, Meerschaumpfeife im Mund, im Dunkeln. Da tritt Herr G. ein, der Polizeipräfekt von Paris. Dupin will die Lampe anzünden, lässt es aber, als G. um Rat bittet: „Wenn es eine Sache ist, die Nachdenken erfordert, so prüfen wir sie besser im Dunkeln.“ – „Wieder eine Ihrer sonderbaren Ansichten!“ G. nennt alles sonderbar, was er nicht versteht. Der Fall sei sehr einfach, und doch komme man ihm nicht bei.",
+"aufloesung": "„Vielleicht ist es gerade die Einfachheit der Sache, die Sie irreleitet“, sagt Dupin. „Vielleicht ist das Geheimnis ein wenig zu klar. Ein wenig zu durchsichtig.“ Der Präfekt brüllt vor Lachen: „O Dupin, Sie werden noch an meinem Tod schuld sein!“ Dann bittet er um größte Verschwiegenheit, denn er würde seinen Posten verlieren, wenn bekannt würde, dass er davon erzählt hat."
 },
 "br_l02": {
-"szene": "Der Präfekt erzählte, wie es geschah. Die hohe Persönlichkeit hatte einen Brief bekommen, als sie allein im königlichen Boudoir war. Während sie las, trat eine andere hohe Person ein, genau die, vor der sie den Brief verbergen wollte. Sie konnte ihn nicht mehr in ein Schubfach werfen. So legte sie ihn offen auf den Tisch, die Adresse nach oben. Er fiel nicht weiter auf. Dann trat Minister D. ein.",
-"aufloesung": "Sein Luchsauge erblickte sofort das Papier. Er erkannte die Handschrift der Adresse, bemerkte die Verwirrung und erriet das Geheimnis. Er erledigte rasch einige Geschäfte. Dann zog er einen Brief aus der Tasche, der dem anderen ähnlich sah, öffnete ihn, tat, als lese er, und legte ihn dicht daneben. Eine Viertelstunde sprach er noch über öffentliche Angelegenheiten. Beim Abschied nahm er den fremden Brief vom Tisch. Die Bestohlene sah es, wagte aber vor der dritten Person nichts zu sagen. Der eigene, unwichtige Brief des Ministers blieb liegen. Dupin sagte zum Freund: „Da haben Sie es. Der Dieb weiß, dass die Bestohlene ihn als den Dieb kennt.“ Seit Monaten nutzte D. diese Macht für politische Zwecke. Und weil die Macht im Besitz des Briefes lag, nicht in seinem Gebrauch, musste er ihn noch haben, und zwar griffbereit.",
-"aufloesungTeile": [
-{
-"s": "Erzähler",
-"t": "Sein Luchsauge erblickte sofort das Papier. Er erkannte die Handschrift der Adresse, bemerkte die Verwirrung und erriet das Geheimnis. Er erledigte rasch einige Geschäfte. Dann zog er einen Brief aus der Tasche, der dem anderen ähnlich sah, öffnete ihn, tat, als lese er, und legte ihn dicht daneben. Eine Viertelstunde sprach er noch über öffentliche Angelegenheiten. Beim Abschied nahm er den fremden Brief vom Tisch. Die Bestohlene sah es, wagte aber vor der dritten Person nichts zu sagen. Der eigene, unwichtige Brief des Ministers blieb liegen. Dupin sagte zum Freund:"
-},
-{
-"s": "Dupin",
-"t": "Da haben Sie es. Der Dieb weiß, dass die Bestohlene ihn als den Dieb kennt."
-},
-{
-"s": "Erzähler",
-"t": "Seit Monaten nutzte D. diese Macht für politische Zwecke. Und weil die Macht im Besitz des Briefes lag, nicht in seinem Gebrauch, musste er ihn noch haben, und zwar griffbereit."
-}
-]
+"szene": "„Die hohe Persönlichkeit“, erzählt G., „bekam den Brief, als sie allein im königlichen Boudoir war. Während sie ihn las, trat eine andere hohe Person ein, genau die, vor der sie den Brief geheim halten wollte. Sie konnte ihn nicht mehr in ein Schubfach werfen und legte ihn offen auf den Tisch, die Adresse nach oben. So fiel er nicht auf. Dann trat Minister D. ein.“",
+"aufloesung": "Die Bestohlene sah alles, durfte aber vor der dritten Person nichts sagen. „Der Dieb weiß, dass die Bestohlene ihn als Dieb kennt“, sagt Dupin. Seit Monaten nutzt D. seine Macht für politische Zwecke. Weil die Macht im Besitz liegt und nicht im Gebrauch, muss er den Brief noch haben, und zwar griffbereit im Haus."
 },
 "br_l03": {
-"szene": "Drei Monate lang hatte der Präfekt das Palais des Ministers Nacht für Nacht durchsucht. D. war oft die ganze Nacht fort, seine Diener schliefen weit entfernt, und G. besaß Schlüssel, die jedes Zimmer in Paris öffneten. Zweimal hatten seine Leute den Minister, als Straßenräuber verkleidet, angehalten und durchsucht. Gefunden hatten sie nichts. Der Freund bat um Einzelheiten, und der Präfekt erzählte: „Wir nahmen das ganze Haus vor, Zimmer um Zimmer, jedes eine Woche lang. Für einen geschulten Polizeiagenten gibt es kein Geheimfach. Wir haben die Stuhlsitze mit langen Nadeln durchstochen und alle Fugen der Möbel mit einem starken Vergrößerungsglas geprüft.“",
-"szeneTeile": [
-{
-"s": "Erzähler",
-"t": "Drei Monate lang hatte der Präfekt das Palais des Ministers Nacht für Nacht durchsucht. D. war oft die ganze Nacht fort, seine Diener schliefen weit entfernt, und G. besaß Schlüssel, die jedes Zimmer in Paris öffneten. Zweimal hatten seine Leute den Minister, als Straßenräuber verkleidet, angehalten und durchsucht. Gefunden hatten sie nichts. Der Freund bat um Einzelheiten, und der Präfekt erzählte:"
-},
-{
-"s": "Präfekt",
-"t": "Wir nahmen das ganze Haus vor, Zimmer um Zimmer, jedes eine Woche lang. Für einen geschulten Polizeiagenten gibt es kein Geheimfach. Wir haben die Stuhlsitze mit langen Nadeln durchstochen und alle Fugen der Möbel mit einem starken Vergrößerungsglas geprüft.",
-"stil": "stolz"
-}
-],
-"aufloesung": "Sie hatten jedes Buch aufgeschlagen und Seite um Seite umgewendet, die Dicke der Buchdeckel gemessen und frisch gebundene Bände mit Nadeln geprüft. Sie hatten die Teppiche entfernt, die Bodenbretter und Tapeten untersucht, die Keller und sogar die beiden Nachbarhäuser. Wände und Böden hatten sie in nummerierte Felder eingeteilt und jeden Quadratzoll mit dem Mikroskop durchforscht. Der Freund schloss: „Dann ist der Brief nicht mehr im Haus.“ Der Präfekt fragte Dupin um Rat. Dupin antwortete: „Durchsuchen Sie das Haus noch einmal gründlich.“ G. las eine genaue Beschreibung des Briefes vor und ging, niedergedrückter, als der Freund ihn je gesehen hatte.",
-"aufloesungTeile": [
-{
-"s": "Erzähler",
-"t": "Sie hatten jedes Buch aufgeschlagen und Seite um Seite umgewendet, die Dicke der Buchdeckel gemessen und frisch gebundene Bände mit Nadeln geprüft. Sie hatten die Teppiche entfernt, die Bodenbretter und Tapeten untersucht, die Keller und sogar die beiden Nachbarhäuser. Wände und Böden hatten sie in nummerierte Felder eingeteilt und jeden Quadratzoll mit dem Mikroskop durchforscht. Der Freund schloss:"
-},
-{
-"s": "Freund",
-"t": "Dann ist der Brief nicht mehr im Haus."
-},
-{
-"s": "Erzähler",
-"t": "Der Präfekt fragte Dupin um Rat. Dupin antwortete:"
-},
-{
-"s": "Dupin",
-"t": "Durchsuchen Sie das Haus noch einmal gründlich."
-},
-{
-"s": "Erzähler",
-"t": "G. las eine genaue Beschreibung des Briefes vor und ging, niedergedrückter, als der Freund ihn je gesehen hatte."
-}
-]
+"szene": "Drei Monate lang hat G. das Palais des Ministers Nacht für Nacht durchsucht. D. ist oft die ganze Nacht fort, die Diener schlafen weit entfernt, und G. hat Schlüssel, die jedes Zimmer in Paris öffnen. Zweimal ließ er D. von seinen Leuten, als Straßenräuber verkleidet, anhalten und durchsuchen. Nichts. „Und wie haben Sie gesucht?“, fragt der Freund. Der Präfekt erzählt voller Stolz.",
+"aufloesung": "Auch Spiegel, Betten, Vorhänge, Teppiche, Tapeten und Keller haben sie geprüft, ebenso die beiden Nachbarhäuser und das Moos zwischen den Pflastersteinen. „Dann ist der Brief nicht im Haus“, sagt der Freund. „Und was raten Sie mir, Dupin?“ – „Das Haus noch einmal gründlich zu durchsuchen.“ G. liest eine genaue Beschreibung des Briefes vor und geht, niedergeschlagener als je zuvor."
 },
 "br_l04": {
-"szene": "Etwa einen Monat später kam der Präfekt wieder. Er hatte alles noch einmal durchsucht, vergeblich. Dupin fragte nach der Belohnung. Sie sei sehr groß, sagte G., inzwischen verdoppelt. Er selbst würde dem, der ihm den Brief verschafft, sofort fünfzigtausend Franken geben. Dupin zog gemächlich an seiner Pfeife: „Sie haben noch nicht Ihr Äußerstes getan. Sie könnten Rat einholen. Kennen Sie die Geschichte von Abernethy?“ Ein reicher Geizhals wollte den berühmten Arzt Abernethy umsonst befragen. Er schilderte ihm die Krankheit einer erdachten Person und fragte, was er ihr zu nehmen verordnen würde. Abernethy antwortete: Ärztlichen Rat natürlich.",
-"szeneTeile": [
-{
-"s": "Erzähler",
-"t": "Etwa einen Monat später kam der Präfekt wieder. Er hatte alles noch einmal durchsucht, vergeblich. Dupin fragte nach der Belohnung. Sie sei sehr groß, sagte G., inzwischen verdoppelt. Er selbst würde dem, der ihm den Brief verschafft, sofort fünfzigtausend Franken geben. Dupin zog gemächlich an seiner Pfeife:"
-},
-{
-"s": "Dupin",
-"t": "Sie haben noch nicht Ihr Äußerstes getan. Sie könnten Rat einholen. Kennen Sie die Geschichte von Abernethy?"
-},
-{
-"s": "Erzähler",
-"t": "Ein reicher Geizhals wollte den berühmten Arzt Abernethy umsonst befragen. Er schilderte ihm die Krankheit einer erdachten Person und fragte, was er ihr zu nehmen verordnen würde. Abernethy antwortete: Ärztlichen Rat natürlich."
-}
-],
-"aufloesung": "Der Präfekt sagte ein wenig betroffen, er wolle ja gern Rat nehmen und dafür bezahlen. Dupin nahm ein Scheckbuch aus der Schublade: „Dann schreiben Sie mir die Summe hierher. Wenn Sie unterzeichnet haben, gebe ich Ihnen den Brief.“ Der Freund war verblüfft. Der Präfekt war wie vom Blitz getroffen. Mit offenem Mund füllte er den Scheck über fünfzigtausend Franken aus und reichte ihn über den Tisch. Dupin prüfte ihn und steckte ihn ein. Dann schloss er ein Schreibpult auf und gab G. einen Brief. Der öffnete ihn mit zitternder Hand, warf einen Blick hinein und stürzte ohne Abschied zur Tür hinaus.",
-"aufloesungTeile": [
-{
-"s": "Erzähler",
-"t": "Der Präfekt sagte ein wenig betroffen, er wolle ja gern Rat nehmen und dafür bezahlen. Dupin nahm ein Scheckbuch aus der Schublade:"
-},
-{
-"s": "Dupin",
-"t": "Dann schreiben Sie mir die Summe hierher. Wenn Sie unterzeichnet haben, gebe ich Ihnen den Brief."
-},
-{
-"s": "Erzähler",
-"t": "Der Freund war verblüfft. Der Präfekt war wie vom Blitz getroffen. Mit offenem Mund füllte er den Scheck über fünfzigtausend Franken aus und reichte ihn über den Tisch. Dupin prüfte ihn und steckte ihn ein. Dann schloss er ein Schreibpult auf und gab G. einen Brief. Der öffnete ihn mit zitternder Hand, warf einen Blick hinein und stürzte ohne Abschied zur Tür hinaus."
-}
-]
+"szene": "Einen Monat später sitzt G. wieder bei ihnen. Er hat alles noch einmal durchsucht, vergeblich. Die Belohnung ist inzwischen verdoppelt worden; er selbst würde dem, der ihm den Brief verschafft, sofort fünfzigtausend Franken geben. Dupin zieht an seiner Pfeife – paff, paff – und erzählt die Geschichte vom Geizhals, der den berühmten Arzt Abernethy umsonst befragen wollte: „Was würden Sie ihm zu nehmen verordnen?“ – „Nehmen? Ärztlichen Rat natürlich!“",
+"aufloesung": "Der Präfekt ist wie vom Blitz getroffen. Mit offenem Mund füllt er einen Scheck über fünfzigtausend Franken aus und reicht ihn über den Tisch. Dupin prüft ihn, steckt ihn ein, schließt ein Schreibpult auf und gibt G. einen Brief. G. öffnet ihn mit zitternder Hand, wirft einen Blick hinein und stürzt ohne ein Wort zur Tür hinaus."
 },
 "br_l05": {
-"szene": "Dann erklärte Dupin dem Freund: „Die Pariser Polizei ist sehr geschickt. Wäre der Brief dort versteckt gewesen, wo sie sucht, hätte sie ihn gefunden. Nur passten ihre Mittel nicht zu diesem Dieb.“ Er erzählte von einem Jungen, acht Jahre alt, der beim Spiel Gerade oder Ungerade immer gewann. Einer hält Murmeln in der geschlossenen Hand, der andere rät, ob die Zahl gerade oder ungerade ist. Bei einem einfältigen Gegner, der eben gerade gehabt hatte, riet der Junge beim nächsten Mal ungerade, denn der Gegner wechselt nur einmal. Bei einem schlaueren riet er gerade, denn der hält das Wechseln für zu einfach. Der Freund sagte: „Er versucht, so zu denken wie sein Gegner.“",
-"szeneTeile": [
-{
-"s": "Erzähler",
-"t": "Dann erklärte Dupin dem Freund:"
-},
-{
-"s": "Dupin",
-"t": "Die Pariser Polizei ist sehr geschickt. Wäre der Brief dort versteckt gewesen, wo sie sucht, hätte sie ihn gefunden. Nur passten ihre Mittel nicht zu diesem Dieb."
-},
-{
-"s": "Erzähler",
-"t": "Er erzählte von einem Jungen, acht Jahre alt, der beim Spiel Gerade oder Ungerade immer gewann. Einer hält Murmeln in der geschlossenen Hand, der andere rät, ob die Zahl gerade oder ungerade ist. Bei einem einfältigen Gegner, der eben gerade gehabt hatte, riet der Junge beim nächsten Mal ungerade, denn der Gegner wechselt nur einmal. Bei einem schlaueren riet er gerade, denn der hält das Wechseln für zu einfach. Der Freund sagte:"
-},
-{
-"s": "Freund",
-"t": "Er versucht, so zu denken wie sein Gegner."
-}
-],
-"aufloesung": "Dupin fuhr fort. Auf einer Landkarte suchen Anfänger die kleinsten Namen aus, Kenner aber die Wörter, die in großen Buchstaben quer über die Karte laufen. Die übersieht man gerade, weil sie so auffällig sind. Der Präfekt hielt den Minister für einen Narren, weil er ein Dichter ist. Doch D. war Dichter und Mathematiker zugleich, dazu ein kühner Hofmann. Er musste die Durchsuchungen vorausahnen. Seine häufigen Abwesenheiten waren nur eine List. „Je mehr ich nachdachte, desto sicherer wurde ich: Um den Brief zu verbergen, hatte der Minister ihn gar nicht verborgen.“",
-"aufloesungTeile": [
-{
-"s": "Erzähler",
-"t": "Dupin fuhr fort. Auf einer Landkarte suchen Anfänger die kleinsten Namen aus, Kenner aber die Wörter, die in großen Buchstaben quer über die Karte laufen. Die übersieht man gerade, weil sie so auffällig sind. Der Präfekt hielt den Minister für einen Narren, weil er ein Dichter ist. Doch D. war Dichter und Mathematiker zugleich, dazu ein kühner Hofmann. Er musste die Durchsuchungen vorausahnen. Seine häufigen Abwesenheiten waren nur eine List."
-},
-{
-"s": "Dupin",
-"t": "Je mehr ich nachdachte, desto sicherer wurde ich: Um den Brief zu verbergen, hatte der Minister ihn gar nicht verborgen."
-}
-]
+"szene": "„Die Pariser Polizei ist sehr geschickt“, erklärt Dupin, „nur passen ihre Mittel nicht zu diesem Dieb. Ich kannte einen Jungen, acht Jahre alt, der beim Spiel ‚Gerade oder ungerade‘ immer gewann. Einer hält Murmeln in der geschlossenen Hand, der andere rät, ob die Zahl gerade oder ungerade ist. Der Junge schätzte ab, wie schlau sein Gegner war.“ Wenn er wissen will, was einer denkt, macht er dasselbe Gesicht wie dieser und wartet, welche Gedanken in ihm aufsteigen.",
+"aufloesung": "Das Allzu-Auffällige übersieht man, wie die übergroßen Schilder in den Straßen. Der Präfekt hielt D. für einen Narren, weil er Dichter ist. Doch D. ist Dichter und Mathematiker zugleich, ein Hofmann und kühner Ränkeschmied. Er musste die Durchsuchungen vorausahnen; seine häufige Abwesenheit war nur eine List, damit die Polizei rasch zu dem Schluss kam, der Brief sei nicht im Haus. Also, folgerte Dupin, hatte er ihn überhaupt nicht versteckt."
 },
 "br_l06": {
-"szene": "Eines Morgens setzte Dupin eine grüne Brille auf und besuchte den Minister wie zufällig. D. gähnte und tat gelangweilt. Er sei vielleicht der tätigste Mensch seiner Zeit, sagte Dupin, aber nur, wenn ihn niemand sehe. Dupin klagte über schwache Augen. Hinter der grünen Brille musterte er in Ruhe das ganze Zimmer, während er mit D. plauderte. Auf dem großen Schreibtisch lagen Briefe und Papiere, ein paar kleine Musikinstrumente und Bücher. Nichts war verdächtig. Dann entdeckte er über dem niedrigen Kaminsims einen zerfetzten Kartenhalter aus Pappe. Er hing an einem verstaubten blauen Band von einem kleinen Messingknopf. Darin steckten fünf oder sechs Visitenkarten und ein einziger Brief.",
-"aufloesung": "Der Brief war schmutzig, zerknittert und in der Mitte fast durchgerissen. Er hatte ein großes schwarzes Siegel mit dem Buchstaben D. und war in zierlicher Damenhandschrift an den Minister selbst gerichtet. Der gesuchte Brief dagegen hatte ein kleines rotes Siegel mit dem Wappen der Familie V. und eine kühne Aufschrift an ein Mitglied des Königshauses. Nur das Format war gleich. Gerade die übertriebenen Unterschiede fielen Dupin auf. Die Ränder waren nach der falschen Seite umgebrochen: Man hatte den Brief gewendet wie einen Handschuh und neu gesiegelt. Dupin ließ eine goldene Schnupftabaksdose liegen. Am nächsten Morgen holte er sie ab. Da krachte unter den Fenstern ein blinder Schuss, Leute schrien. D. eilte ans Fenster. Inzwischen nahm Dupin den Brief aus dem Kartenhalter und steckte eine Nachbildung hinein. Das Siegel hatte er mit einem Petschaft aus Brot nachgemacht. Den Lärm hatte ein Mann gemacht, den Dupin bezahlt hatte. Der Freund fragte, warum er den Brief nicht gleich genommen habe. Dupin antwortete: „Hätte ich das versucht, hätte ich das Palais wohl kaum lebend verlassen. Nun hat die hohe Dame den Minister in der Hand, und er weiß es nicht. D. spielte mir einst in Wien einen bösen Streich. Damit er erfährt, wer ihn überlistet hat, schrieb ich ihm in meiner Handschrift einen Vers von Crébillon hinein.“",
-"aufloesungTeile": [
-{
-"s": "Erzähler",
-"t": "Der Brief war schmutzig, zerknittert und in der Mitte fast durchgerissen. Er hatte ein großes schwarzes Siegel mit dem Buchstaben D. und war in zierlicher Damenhandschrift an den Minister selbst gerichtet. Der gesuchte Brief dagegen hatte ein kleines rotes Siegel mit dem Wappen der Familie V. und eine kühne Aufschrift an ein Mitglied des Königshauses. Nur das Format war gleich. Gerade die übertriebenen Unterschiede fielen Dupin auf. Die Ränder waren nach der falschen Seite umgebrochen: Man hatte den Brief gewendet wie einen Handschuh und neu gesiegelt. Dupin ließ eine goldene Schnupftabaksdose liegen. Am nächsten Morgen holte er sie ab. Da krachte unter den Fenstern ein blinder Schuss, Leute schrien. D. eilte ans Fenster. Inzwischen nahm Dupin den Brief aus dem Kartenhalter und steckte eine Nachbildung hinein. Das Siegel hatte er mit einem Petschaft aus Brot nachgemacht. Den Lärm hatte ein Mann gemacht, den Dupin bezahlt hatte. Der Freund fragte, warum er den Brief nicht gleich genommen habe. Dupin antwortete:"
+"szene": "Dupin setzt eine grüne Brille auf und besucht den Minister wie zufällig. D. gähnt und tut gelangweilt; er ist vielleicht der tätigste Mensch im Land, aber nur, wenn ihn niemand sieht. Dupin klagt über schwache Augen und mustert hinter der grünen Brille in Ruhe das Zimmer, während er D. in ein Gespräch verwickelt. Auf dem großen Schreibtisch: Briefe, Papiere, ein paar Musikinstrumente, Bücher. Nichts Verdächtiges. Dann fällt sein Blick auf einen zerfetzten Kartenhalter aus Pappe über dem Kamin.",
+"aufloesung": "Gerade die übertriebenen Unterschiede verraten den Brief: Er wurde wie ein Handschuh umgewendet, neu gefaltet und neu gesiegelt, und er ist so schmutzig, wie es zu dem ordnungsliebenden D. gar nicht passt. Dupin lässt eine goldene Schnupftabaksdose liegen. Am nächsten Morgen holt er sie ab. Da kracht unter den Fenstern ein blinder Schuss, Leute schreien. D. eilt ans Fenster. Dupin tauscht den Brief gegen eine Nachbildung, deren Siegel er mit einem Petschaft aus Brot nachgemacht hat. Den Lärm hatte ein Mann gemacht, den Dupin bezahlt hatte. Hätte er den Brief offen genommen, wäre er kaum unbehelligt aus dem Palais gekommen. Nun hat die hohe Dame den Minister in der Hand, und er weiß es nicht. In die Nachbildung hat Dupin einen Vers von Crébillon geschrieben, in seiner eigenen Handschrift, die D. gut kennt: Er hat ihm einst in Wien einen bösen Streich gespielt."
 },
-{
-"s": "Dupin",
-"t": "Hätte ich das versucht, hätte ich das Palais wohl kaum lebend verlassen. Nun hat die hohe Dame den Minister in der Hand, und er weiß es nicht. D. spielte mir einst in Wien einen bösen Streich. Damit er erfährt, wer ihn überlistet hat, schrieb ich ihm in meiner Handschrift einen Vers von Crébillon hinein."
-}
-]
+"gk_l01": {
+"szene": "William Legrand stammt aus einer alten Hugenottenfamilie. Durch Unglücksfälle hat er sein Vermögen verloren, hat Neu-Orleans verlassen und lebt nun in einer Hütte auf Sullivans Insel bei Charleston in Südkarolina. Die Insel ist drei Meilen lang und nirgends breiter als eine Viertelmeile, fast nur Seesand, dicht bewachsen mit duftender Myrte. Legrand sammelt Muscheln und seltene Insekten. Fast immer begleitet ihn Jupiter. Die Familie hat Jupiter einst die Freiheit gegeben, doch er bleibt aus eigenem Willen bei Legrand und lässt sich durch nichts davon abbringen, für ihn zu sorgen. An einem frostigen Tag Mitte Oktober besucht der Freund die Hütte. Legrand ist begeistert: Er hat mit Jupiters Hilfe einen Käfer gefangen, den er für ganz neu hält. Leider hat er ihn unterwegs Leutnant G. vom Fort geliehen.",
+"aufloesung": "„Ein Goldkäfer“, sagt Jupiter, „ganz aus Gold, innen und außen, die Flügel und alles. Noch nie habe ich einen so schweren Käfer in der Hand gehabt.“ Legrand lacht nicht. „Nehmen wir an, du hast recht, Jup. Ist das ein Grund, die Hühner anbrennen zu lassen?“ Dann setzt er sich an den Tisch, um dem Freund wenigstens eine Zeichnung zu machen. Papier ist keins da."
+},
+"gk_l02": {
+"szene": "Legrand zieht aus der Westentasche einen schmutzigen Fetzen, den der Freund für Papier hält, und zeichnet den Käfer mit der Feder. Der Freund sitzt am Feuer, ihm ist noch kalt. Als er die Zeichnung in die Hand nimmt, kratzt es an der Tür: Legrands großer Neufundländer stürmt herein, legt ihm die Pfoten auf die Schultern und überhäuft ihn mit Liebkosungen. Dann blickt der Freund auf das Blatt. „Ein seltsamer Käfer. Er sieht aus wie ein Totenkopf.“ Legrand ist gekränkt: Er zeichne ganz gut, er habe vortreffliche Lehrer gehabt.",
+"aufloesung": "Legrand starrt minutenlang auf das Blatt und dreht es nach allen Seiten. Er sagt kein Wort. Seine Begeisterung ist verschwunden; er wirkt nicht mürrisch, sondern nachdenklich. Der Freund verabschiedet sich lieber, statt wie geplant zu übernachten. Beim Abschied drückt ihm Legrand die Hand noch herzlicher als sonst."
+},
+"gk_l03": {
+"szene": "Einen Monat später steht Jupiter in Charleston vor der Tür des Freundes, in gedrückter Stimmung. Seinem Herrn gehe es nicht gut. Er klage nie, aber er gehe mit gesenktem Kopf umher, bleibe plötzlich stehen und sei weiß wie eine Gans. Ständig mache er Zeichen auf einer Tafel, ganz seltsame Figuren. Einmal sei er bei Sonnenaufgang fortgegangen und den ganzen Tag weggeblieben. Jupiter ist überzeugt: Das kommt von dem Goldkäfer. Er habe Legrand gebissen, und seitdem spreche er im Schlaf von Gold. Dann reicht er dem Freund einen Brief.",
+"aufloesung": "Der Ton des Briefes beunruhigt den Freund. Er klingt ganz anders als Legrand sonst schreibt. Welche Angelegenheit kann „von größter Wichtigkeit“ sein? Der Freund fürchtet, das lange Unglück habe seinen Freund um den Verstand gebracht. Ohne zu zögern macht er sich bereit, mit Jupiter zur Insel zu fahren."
+},
+"gk_l04": {
+"szene": "Im Boot liegen eine Sichel und zwei Spaten, ganz neu. Jupiter hat sie für Legrand kaufen müssen; wozu, weiß er nicht. Gegen drei Uhr nachmittags erreichen sie die Hütte. Legrand ist geisterhaft bleich, seine Augen leuchten. Den Käfer hat er von Leutnant G. zurück. „Jupiter hatte recht“, sagt er ernst. „Der Käfer ist ganz von Gold. Er soll mein Glück machen und mich in mein Erbgut wieder einsetzen.“ Der Freund prüft den Käfer: zwei runde schwarze Flecken oben, ein länglicher unten, Flügel wie poliertes Gold, und er ist auffallend schwer.",
+"aufloesung": "„Ja, ich verspreche es! Und nun lassen Sie uns gehen, wir haben keine Zeit zu verlieren.“ Sie wollen die ganze Nacht fortbleiben und bei Sonnenaufgang zurück sein. Mit schwerem Herzen begleitet der Freund Legrand."
+},
+"gk_l05": {
+"szene": "Gegen vier Uhr brechen sie auf: Legrand, Jupiter, der Hund und der Freund. Jupiter besteht darauf, Sichel und Spaten zu tragen, vor allem aus Sorge, das Werkzeug von seinem Herrn fernzuhalten. Der Freund trägt zwei Blendlaternen. Legrand schwenkt den Käfer an einem Bindfaden wie ein Zauberer und antwortet auf jede Frage nur: „Abwarten!“ Sie setzen mit dem Boot über die Bucht, steigen auf die Höhe am Ufer und gehen nach Nordwesten durch eine einsame, wüste Gegend. Legrand bleibt nur hin und wieder an Wegzeichen stehen, die er wohl selbst gemacht hat.",
+"aufloesung": "Nach etwa zwei Stunden geht die Sonne unter. Sie erreichen eine Hochebene nahe dem Gipfel eines fast unersteigbaren Berges: riesige Felsblöcke lehnen an den Bäumen, tiefe Schluchten ringsum. Jupiter bahnt mit der Sichel einen Weg zu einem gewaltigen Tulpenbaum, der zwischen acht bis zehn Eichen steht und alle überragt. „Kannst du da hinaufklettern?“, fragt Legrand. Jupiter geht langsam um den Stamm herum und prüft ihn. „Ja. Ich klettere auf jeden Baum, den ich je gesehen habe.“"
+},
+"gk_l06": {
+"szene": "Jupiter nimmt den Käfer an der Schnur mit und klettert hinauf, Arme und Knie fest an den Stamm gepresst, mit nackten Zehen an kleinen Vorsprüngen. Sechzig bis siebzig Fuß über dem Boden erreicht er die erste große Gabelung. „Bleib auf dem stärksten Ast, auf dieser Seite“, ruft Legrand. Bald ist Jupiter im Laub verschwunden. „Ich sehe den Himmel über dem Baum!“ – „Zähle die Hauptäste auf dieser Seite unter dir.“ – „Eins, zwei, drei, vier, fünf. Fünf große Äste unter mir.“ – „Dann geh noch einen Ast höher.“",
+"aufloesung": "Auf dem siebenten Ast zögert Jupiter: „Er ist fast ganz tot.“ Legrand ist verzweifelt, bis Jupiter meint, wenn er den schweren Käfer fallen lasse, trage der Ast ihn wohl allein. Legrand verspricht ihm einen Silberdollar, wenn er sich mit dem Käfer weit hinauswagt. Am Ende des Astes ruft Jupiter erschrocken: Dort ist ein Schädel mit einem dicken Nagel auf den Ast genagelt. „Suche das linke Auge des Schädels“, ruft Legrand. Jupiter findet es und lässt den Käfer an der Schnur hindurch hinab. Im letzten Sonnenlicht glitzert er unter dem Laub wie eine Kugel aus Gold."
+},
+"gk_l07": {
+"szene": "Legrand mäht mit der Sichel unter dem Käfer einen Kreis frei. Dann ruft er Jupiter herunter und arbeitet mit Pflock und Bandmaß. Die Laternen werden angezündet, alle drei graben. Der Hund bellt so laut, dass Legrand fürchtet, jemand könne sie hören; Jupiter bindet ihm mit seinen Hosenträgern das Maul zu und gräbt kichernd weiter. Nach zwei Stunden sind sie fünf Fuß tief, ohne Schatz. Sie erweitern die Grube und graben zwei Fuß tiefer. Nichts.",
+"aufloesung": "Enttäuscht zieht Legrand seinen Rock wieder an. Schweigend wenden sie sich zum Gehen. Nach zwölf Schritten bleibt Legrand stehen und fragt Jupiter drängend: „Welches ist dein linkes Auge?“ Erschrocken legt Jupiter die Hand auf sein rechtes Auge. „Ich wusste es! Hurra!“, ruft Legrand und tanzt vor Freude. Am Baum fragt er nach: Der Schädel war mit dem Gesicht nach außen angenagelt, und Jupiter hat den Käfer durch das Auge fallen lassen, das er für das linke hielt. Es war das rechte. „Das Spiel ist noch nicht verloren.“"
+},
+"gk_l08": {
+"szene": "Legrand setzt den Pflock, wo der Käfer gefallen war, etwa drei Zoll weiter nach Westen. Er misst wie zuvor vom Stamm durch den Pflock fünfzig Fuß weiter. Der neue Punkt liegt einige Ellen von der ersten Grube entfernt. Diesmal packt auch den Freund ein unerklärlicher Eifer. Nach anderthalb Stunden heult der Hund, springt in die Grube und scharrt. Er legt Knochen und Metallknöpfe frei, ein Spaten bringt eine alte Messerklinge zutage, dann ein paar Gold- und Silbermünzen. Der Freund stolpert über einen Eisenring im Boden.",
+"aufloesung": "In zehn Minuten legen sie eine längliche Holzkiste frei, mit eisernen Bändern beschlagen und erstaunlich gut erhalten. An den sechs Ringen könnten sechs Menschen sie tragen; zu dritt bewegen sie sie kaum. Sie ziehen die beiden Bolzen auf. Im Laternenlicht funkelt ihnen ein Schatz aus Gold und Juwelen entgegen, so hell, dass er sie fast blendet. Jupiter fällt auf die Knie, taucht die Arme bis zu den Ellbogen ins Gold und sagt leise: „Und das alles kommt von dem Goldkäfer! Dem armen kleinen Goldkäfer, den ich so oft gescholten habe!“"
+},
+"gk_l09": {
+"szene": "Der Freund mahnt zur Eile: Bis Tagesanbruch muss alles geborgen sein. Lange beraten sie, so wirr sind ihre Gedanken. Schließlich nehmen sie zwei Drittel des Inhalts heraus und verstecken ihn im Gestrüpp. Der Hund bleibt als Wächter zurück; Jupiter schärft ihm ein, nicht von der Stelle zu weichen und keinen Laut zu geben. Mit der leichteren Kiste eilen sie heim.",
+"aufloesung": "Den Rest des Schatzes teilen sie möglichst gleichmäßig auf drei Säcke auf, die sie zum Glück im Haus gefunden haben. Die Löcher lassen sie offen. Als die ersten Strahlen der Morgensonne die Baumspitzen röten, legen sie zum zweiten Mal ihre goldene Last ab. Sie sind völlig erschöpft, doch zu aufgeregt, um wirklich zu ruhen. Nach drei, vier Stunden unruhigen Schlafs stehen sie wie auf Verabredung auf, um den Schatz zu untersuchen."
+},
+"gk_l10": {
+"szene": "Die Kiste war bis zum Rand gefüllt, ohne jede Ordnung. Den ganzen Tag und den größten Teil der Nacht sortieren sie. Der Reichtum übertrifft alle Vermutungen.",
+"aufloesung": "An Münzen sind es über hundertfünfzigtausend Dollar, kein einziges Silberstück darunter. Die Steine sind aus ihren Fassungen gebrochen, die Fassungen mit dem Hammer zerschlagen, als sollte niemand sie wiedererkennen. Die Gold- und Schmuckstücke wiegen über dreihundertfünfzig Pfund. Sie schätzen den Schatz auf anderthalb Millionen Dollar; später zeigt sich, dass er noch viel mehr wert ist. Dann bittet der Freund um die Erklärung, und Legrand beginnt zu erzählen."
+},
+"gk_l11": {
+"szene": "„Erinnern Sie sich an meine Zeichnung?“, fragt Legrand. Der Fetzen war kein Papier, sondern feinstes Pergament. Als er es ins Feuer werfen wollte, sah er an der Stelle seines Käfers einen Totenkopf. Auf der Rückseite war seine eigene Zeichnung. Und er wusste genau: Als er zeichnete, war auf keiner Seite ein Schädel gewesen. Niemand hatte ihn gezeichnet. Wie also war er auf das Blatt gekommen?",
+"aufloesung": "Der Totenkopf ist das Zeichen der Piraten, und Pergament nimmt man nur für Dinge, die lange halten sollen. Seit langem erzählt man sich an der Küste, Kidd habe hier einen Schatz vergraben. Weil man immer nur von Schatzsuchern hört, nie von Schatzfindern, glaubte Legrand, der Schatz liege noch in der Erde. Er wusch das Pergament mit warmem Wasser, legte es in eine Zinnpfanne über glühende Kohlen, und reihenweise erschienen Zeichen in roter Tinte, zwischen Totenkopf und Zicklein."
+},
+"gk_l12": {
+"szene": "Zwischen Totenkopf und Zicklein stehen Reihen von Ziffern und Zeichen. „Ich bin um kein Haar klüger“, sagt der Freund. „Und doch ist die Lösung nicht schwer“, sagt Legrand. „Das Zicklein, kid, verrät, dass die Schrift englisch ist. Im Englischen ist e der häufigste Buchstabe. Und das häufigste Wort ist the.“",
+"aufloesung": "Legrand liest die ganze Botschaft vor: „A good glass in the bishop's hostel in the devil's seat forty-one degrees and thirteen minutes northeast and by north main branch seventh limb east side shoot from the left eye of the death's-head a bee line from the tree through the shot fifty feet out.“ Auf Deutsch: „Ein gutes Glas in des Bischofs Haus in des Teufels Sitz einundvierzig Grad und dreizehn Minuten nordöstlich und gen Nord Hauptast siebenter Arm Ostseite schieße durch linkes Auge des Totenkopfes eine Messschnur von dem Baum durch den Schuss fünfzig Fuß hinaus.“ – „Das ist ja noch rätselhafter als vorher!“, ruft der Freund."
+},
+"gk_l13": {
+"szene": "Zuerst zerlegt Legrand den Text in Sätze. Wer keine Satzzeichen setzt, rückt die Zeichen an den Satzgrenzen eng zusammen; fünf solche Stellen findet er. Tagelang fragt er nach einem „Bischofs Haus“, vergeblich. Dann fällt ihm die alte Familie Bessop ein, die vier Meilen nördlich der Insel einen Herrensitz hatte. Auf den Pflanzungen führt ihn eine alte Frau zu „Bessops Schloss“: kein Schloss, sondern ein hoher Fels. An seiner Ostseite, etwa einen Meter unter der Spitze, entdeckt er einen schmalen Vorsprung, geformt wie ein Sessel mit hoher Lehne.",
+"aufloesung": "Vom Sitz aus richtet Legrand das Fernrohr nach dem Kompass ein und neigt es, bis er in einer runden Lücke im Laub eines fernen Baumes einen weißen Fleck sieht: den Schädel. Nur von diesem Vorsprung aus ist die Lücke zu sehen. Jupiter hat ihn begleitet und sich Sorgen gemacht; am nächsten Morgen geht Legrand allein und findet den Baum. Der Fehler mit dem rechten Auge verschob den Pflock nur um zweieinhalb Zoll, doch auf der langen Linie wuchs er so, dass sie bei fünfzig Fuß ganz danebenlagen. Und den Käfer ließ Legrand fallen, um den Freund für sein Misstrauen ein wenig zu necken. Nur eine Frage bleibt: Wer waren die beiden, deren Knochen in der Grube lagen? Legrand vermutet, Kidd habe die Mitwisser seines Verstecks beseitigt. „Wer kann es sagen?“"
 },
 "ms_l01": {
-"szene": "Sie waren auf dem Gipfel der höchsten Klippe angelangt. Einige Minuten war der Alte zu erschöpft, um zu sprechen. Dann sagte der Fischer: „Vor drei Jahren hätte ich diesen Weg so leicht gemacht wie der jüngste meiner Söhne. Dann hatte ich ein Erlebnis wie wohl kein Sterblicher vor mir. Sie halten mich für einen sehr alten Mann. Aber ich bin es nicht. Weniger als ein Tag reichte hin, um mein tiefschwarzes Haar weiß zu machen.“ Er hatte sich sorglos an den Rand geworfen. Die Klippe fiel fünfzehn- bis sechzehnhundert Fuß tief zum Meer ab. Der Reisende wagte sich nicht näher als sechs Meter heran. Er warf sich ins Gras und klammerte sich an das Gestrüpp. Der Fischer erklärte: „Wir sind an der norwegischen Küste, auf dem achtundsechzigsten Breitengrad, im Distrikt Lofoten. Der Berg heißt Helseggen, der Bewölkte. Halten Sie sich am Gras fest und blicken Sie hinaus ins Meer.“",
-"szeneTeile": [
-{
-"s": "Erzähler",
-"t": "Sie waren auf dem Gipfel der höchsten Klippe angelangt. Einige Minuten war der Alte zu erschöpft, um zu sprechen. Dann sagte der Fischer:"
-},
-{
-"s": "Fischer",
-"t": "Vor drei Jahren hätte ich diesen Weg so leicht gemacht wie der jüngste meiner Söhne. Dann hatte ich ein Erlebnis wie wohl kein Sterblicher vor mir. Sie halten mich für einen sehr alten Mann. Aber ich bin es nicht. Weniger als ein Tag reichte hin, um mein tiefschwarzes Haar weiß zu machen."
-},
-{
-"s": "Erzähler",
-"t": "Er hatte sich sorglos an den Rand geworfen. Die Klippe fiel fünfzehn- bis sechzehnhundert Fuß tief zum Meer ab. Der Reisende wagte sich nicht näher als sechs Meter heran. Er warf sich ins Gras und klammerte sich an das Gestrüpp. Der Fischer erklärte:"
-},
-{
-"s": "Fischer",
-"t": "Wir sind an der norwegischen Küste, auf dem achtundsechzigsten Breitengrad, im Distrikt Lofoten. Der Berg heißt Helseggen, der Bewölkte. Halten Sie sich am Gras fest und blicken Sie hinaus ins Meer."
-}
-],
-"aufloesung": "Das Meer war tintenschwarz. Fünf, sechs Meilen draußen lag eine schmale Insel in der Brandung, und zwei Meilen näher eine kleinere, steinig und kahl. Der Fischer nannte die Namen: „Die ferne Insel heißt Vurrgh, die nähere Moskoe. Jene eine Meile nordwärts ist Ambaaren. Weiter draußen, zwischen Moskoe und Vurrgh, liegen Otterholm, Flimen, Sandflesen und Stockholm. Warum man ihnen überhaupt Namen gab, ist mir so unbegreiflich wie Ihnen.“ Draußen lag eine Brigg und tauchte immer wieder in die Wogen. Doch zwischen der fernen Insel und der Küste war keine richtige Dünung, nur ein kurzes, zorniges Aufklatschen des Wassers nach allen Seiten. Der Fischer fragte: „Hören Sie etwas? Sehen Sie eine Veränderung im Wasser?“",
-"aufloesungTeile": [
-{
-"s": "Erzähler",
-"t": "Das Meer war tintenschwarz. Fünf, sechs Meilen draußen lag eine schmale Insel in der Brandung, und zwei Meilen näher eine kleinere, steinig und kahl. Der Fischer nannte die Namen:"
-},
-{
-"s": "Fischer",
-"t": "Die ferne Insel heißt Vurrgh, die nähere Moskoe. Jene eine Meile nordwärts ist Ambaaren. Weiter draußen, zwischen Moskoe und Vurrgh, liegen Otterholm, Flimen, Sandflesen und Stockholm. Warum man ihnen überhaupt Namen gab, ist mir so unbegreiflich wie Ihnen."
-},
-{
-"s": "Erzähler",
-"t": "Draußen lag eine Brigg und tauchte immer wieder in die Wogen. Doch zwischen der fernen Insel und der Küste war keine richtige Dünung, nur ein kurzes, zorniges Aufklatschen des Wassers nach allen Seiten. Der Fischer fragte:"
-},
-{
-"s": "Fischer",
-"t": "Hören Sie etwas? Sehen Sie eine Veränderung im Wasser?"
-}
-]
+"szene": "Ein alter Mann hat den Reisenden auf den Gipfel der höchsten Klippe geführt. Er legt sich sorglos an den Rand, der fünfzehnhundert Fuß tief ins Meer abfällt; der Reisende wagt sich kaum in die Nähe und wirft sich ins Gras. „Sie halten mich für sehr alt“, sagt der Fischer, „aber ich bin es nicht. Weniger als ein Tag hat mein schwarzes Haar weiß gemacht.“ Sie sitzen auf dem Helseggen, dem Bewölkten, an der norwegischen Küste, auf dem achtundsechzigsten Breitengrad, im Distrikt Lofoten. Unter ihnen liegt ein tintenschwarzes Meer mit Inseln.",
+"aufloesung": "„Warum man diesen Felsen überhaupt Namen gegeben hat, ist Ihnen so unbegreiflich wie mir“, sagt der Fischer. Draußen auf See liegt eine Brigg mit doppelt gerefftem Segel und taucht immer wieder in die Wogen. Doch zwischen der fernen Insel und der Küste ist keine richtige Dünung, nur ein kurzes, zorniges Aufklatschen des Wassers nach allen Seiten. „Hören Sie etwas? Sehen Sie eine Veränderung im Wasser?“"
 },
 "ms_l02": {
-"szene": "Ein lautes Tosen schwoll an, wie das Brüllen einer riesigen Büffelherde. Das zerhackte Wasser verwandelte sich in eine Strömung nach Osten, die mit jedem Augenblick schneller wurde. In fünf Minuten tobte der ganze Ozean bis nach Vurrgh hinaus. Zwischen Moskoe und der Küste kochte und zischte das Wasser in zahllosen Wirbeln. Dann wurde die Oberfläche glatter. Die Wirbel verschwanden einer nach dem anderen. Lange Schaumstreifen verbanden sich und begannen sich zu drehen. Plötzlich wurde daraus ein einziger Wirbel, mehr als eine Meile im Durchmesser, umrandet von schimmerndem Schaum. Seine Innenwand war glatt, glänzend und kohlschwarz und neigte sich in etwa fünfundvierzig Grad. Sie drehte sich schwindelnd im Kreis und sandte ein Heulen zum Himmel. Der Berg bebte. Der Reisende warf sich zu Boden.",
-"aufloesung": "Endlich sagte der Reisende: „Das kann nur der große Strudel des Maelström sein.“ Der Fischer antwortete: „So wird er manchmal genannt. Wir Norweger nennen ihn Moskoeström, nach der Insel Moskoe.“ Der Reisende kannte den Bericht des Jonas Ramus. Danach ist das Wasser zwischen Lofoten und Moskoe fünfunddreißig bis vierzig Faden tief. Ruhig wird der Strudel nur beim Wechsel von Ebbe zu Flut und von Flut zu Ebbe, und dann nur eine Viertelstunde lang. Alle sechs Stunden wechseln hohes und niedriges Wasser. Doch kein Bericht hatte ihn auf das vorbereitet, was er sah.",
-"aufloesungTeile": [
-{
-"s": "Erzähler",
-"t": "Endlich sagte der Reisende:"
-},
-{
-"s": "Reisender",
-"t": "Das kann nur der große Strudel des Maelström sein."
-},
-{
-"s": "Erzähler",
-"t": "Der Fischer antwortete:"
-},
-{
-"s": "Fischer",
-"t": "So wird er manchmal genannt. Wir Norweger nennen ihn Moskoeström, nach der Insel Moskoe."
-},
-{
-"s": "Erzähler",
-"t": "Der Reisende kannte den Bericht des Jonas Ramus. Danach ist das Wasser zwischen Lofoten und Moskoe fünfunddreißig bis vierzig Faden tief. Ruhig wird der Strudel nur beim Wechsel von Ebbe zu Flut und von Flut zu Ebbe, und dann nur eine Viertelstunde lang. Alle sechs Stunden wechseln hohes und niedriges Wasser. Doch kein Bericht hatte ihn auf das vorbereitet, was er sah."
-}
-]
+"szene": "Ein lautes Tosen wird immer stärker, wie das Brüllen einer riesigen Büffelherde. Das zerhackte Wasser unter ihnen verwandelt sich in eine Strömung nach Osten, die mit jedem Augenblick schneller wird. Der Berg bebt. Der Reisende wirft sich zu Boden und klammert sich an das Gestrüpp.",
+"aufloesung": "„Das kann nur der große Strudel des Maelström sein.“ – „So nennt man ihn manchmal“, sagt der Fischer. „Wir Norweger nennen ihn Moskoeström, nach der Insel Moskoe.“ Der Gelehrte Jonas Ramus schreibt: Zwischen Lofoten und Moskoe ist das Wasser fünfunddreißig bis vierzig Faden tief. Ruhig wird der Strudel nur beim Wechsel von Ebbe und Flut, und nur eine Viertelstunde lang. Alle sechs Stunden wechselt das Wasser."
 },
 "ms_l03": {
-"szene": "Sie setzten sich auf die windgeschützte Seite des Felsens, und der Fischer begann: „Meine beiden Brüder und ich besaßen eine Schmack von etwa siebzig Tonnen. Wir fischten zwischen den Inseln hinter Moskoe, nahe bei Vurrgh. Dort gibt es die besten Fische, und an einem Tag fingen wir oft so viel wie ängstlichere Fischer in einer Woche. Von allen an der Küste waren wir die einzigen, die es wagten.“ Ihr Ankerplatz lag in einer Bucht, fünf Meilen entfernt. Bei schönem Wetter nutzten sie die Viertelstunde Totwasser, um weit oberhalb des Strudels über den Hauptkanal zu segeln. Sie ankerten bei Otterholm oder Sandflesen und warteten auf das nächste Totwasser, um heimzufahren.",
-"szeneTeile": [
-{
-"s": "Erzähler",
-"t": "Sie setzten sich auf die windgeschützte Seite des Felsens, und der Fischer begann:"
-},
-{
-"s": "Fischer",
-"t": "Meine beiden Brüder und ich besaßen eine Schmack von etwa siebzig Tonnen. Wir fischten zwischen den Inseln hinter Moskoe, nahe bei Vurrgh. Dort gibt es die besten Fische, und an einem Tag fingen wir oft so viel wie ängstlichere Fischer in einer Woche. Von allen an der Küste waren wir die einzigen, die es wagten."
-},
-{
-"s": "Erzähler",
-"t": "Ihr Ankerplatz lag in einer Bucht, fünf Meilen entfernt. Bei schönem Wetter nutzten sie die Viertelstunde Totwasser, um weit oberhalb des Strudels über den Hauptkanal zu segeln. Sie ankerten bei Otterholm oder Sandflesen und warteten auf das nächste Totwasser, um heimzufahren."
-}
-],
-"aufloesung": "Der Fischer fuhr fort: „Wir fuhren nur, wenn wir für Hin- und Rückfahrt auf festen Wind rechnen konnten. Zweimal in sechs Jahren mussten wir wegen Windstille die ganze Nacht vor Anker liegen. Einmal saßen wir fast eine Woche draußen fest, weil ein Sturm die Überfahrt verbot. Eine zufällige Gegenströmung trieb uns damals in den Schutz von Flimen.“ Sein ältester Bruder hatte einen achtzehnjährigen Sohn, und er selbst zwei kräftige Jungen. Mitgenommen hatten sie die Söhne nie. Es war ein zu großes Wagnis.",
-"aufloesungTeile": [
-{
-"s": "Erzähler",
-"t": "Der Fischer fuhr fort:"
-},
-{
-"s": "Fischer",
-"t": "Wir fuhren nur, wenn wir für Hin- und Rückfahrt auf festen Wind rechnen konnten. Zweimal in sechs Jahren mussten wir wegen Windstille die ganze Nacht vor Anker liegen. Einmal saßen wir fast eine Woche draußen fest, weil ein Sturm die Überfahrt verbot. Eine zufällige Gegenströmung trieb uns damals in den Schutz von Flimen."
-},
-{
-"s": "Erzähler",
-"t": "Sein ältester Bruder hatte einen achtzehnjährigen Sohn, und er selbst zwei kräftige Jungen. Mitgenommen hatten sie die Söhne nie. Es war ein zu großes Wagnis."
-}
-]
+"szene": "„Meine beiden Brüder und ich besaßen eine Schmack von etwa siebzig Tonnen“, erzählt der Fischer. „Wir fischten zwischen den Inseln hinter Moskoe, nahe bei Vurrgh. Dort gibt es die besten Fische, und an einem Tag fingen wir so viel wie ängstlichere Fischer in einer Woche. Wir waren die einzigen, die es wagten.“ Ihr Ankerplatz lag in einer Bucht, fünf Meilen entfernt. Hinüber fuhren sie nur bei schönem Wetter und nur in der Viertelstunde Totwasser zwischen Ebbe und Flut.",
+"aufloesung": "Sie fuhren nur, wenn sie für Hin- und Rückweg auf festen Wind zählen konnten. Zweimal in sechs Jahren mussten sie wegen Windstille die Nacht draußen bleiben. Einmal saßen sie fast eine Woche bei den Fischplätzen fest, weil ein Sturm die Überfahrt verbot; eine zufällige Gegenströmung trieb sie in den Schutz von Flimen. Der älteste Bruder hatte einen achtzehnjährigen Sohn, der Fischer selbst zwei kräftige Jungen. Mitgenommen haben sie die Söhne nie: Es war ein zu großes Wagnis."
 },
 "ms_l04": {
-"szene": "Der Fischer erzählte weiter: „In wenigen Tagen sind es drei Jahre. Es war der zehnte Juli. Bis in den späten Nachmittag wehte ein sanfter Südwest, und die Sonne schien. Gegen zwei Uhr waren wir zu den Inseln hinübergefahren und hatten das Boot bald voller Fische, mehr als je zuvor. Um sieben lichteten wir den Anker. Das Totwasser kam nach unserer Erfahrung um acht.“ Zuerst hatten sie frischen Wind und eilige Fahrt. Dann trieb sie eine Brise vom Helseggen zurück. Das war noch nie geschehen. Am Horizont stieg eine kupferfarbene Wolke herauf, unheimlich schnell. Der Wind legte sich ganz, und in der Totenstille trieb das Boot umher. In kaum einer Minute war der Sturm da. In kaum zweien war der Himmel schwarz.",
-"szeneTeile": [
-{
-"s": "Erzähler",
-"t": "Der Fischer erzählte weiter:"
-},
-{
-"s": "Fischer",
-"t": "In wenigen Tagen sind es drei Jahre. Es war der zehnte Juli. Bis in den späten Nachmittag wehte ein sanfter Südwest, und die Sonne schien. Gegen zwei Uhr waren wir zu den Inseln hinübergefahren und hatten das Boot bald voller Fische, mehr als je zuvor. Um sieben lichteten wir den Anker. Das Totwasser kam nach unserer Erfahrung um acht."
-},
-{
-"s": "Erzähler",
-"t": "Zuerst hatten sie frischen Wind und eilige Fahrt. Dann trieb sie eine Brise vom Helseggen zurück. Das war noch nie geschehen. Am Horizont stieg eine kupferfarbene Wolke herauf, unheimlich schnell. Der Wind legte sich ganz, und in der Totenstille trieb das Boot umher. In kaum einer Minute war der Sturm da. In kaum zweien war der Himmel schwarz."
-}
-],
-"aufloesung": "Beim ersten Stoß gingen beide Masten über Bord. Mit dem Hauptmast ging der jüngste Bruder, der sich zur Sicherheit daran festgebunden hatte. Das Boot hatte ein geschlossenes Deck, und die Luke war zu, sonst wären sie sofort gesunken. Der Fischer lag flach an Deck, die Füße gegen das Schandeck gestemmt, die Hände um einen Ringbolzen. Dann fasste ihn jemand am Arm. Es war sein älterer Bruder. Er presste den Mund an sein Ohr und schrie nur ein Wort: „Moskoeström!“ Mitten im schwarzen Himmel brach ein rundes Stück Blau auf, und der volle Mond schien hindurch. Der Fischer zog seine Uhr aus der Tasche und hielt sie ins Mondlicht. Sie war um sieben Uhr stehengeblieben. Das Totwasser war vorbei, und der Strudel tobte in voller Wut.",
-"aufloesungTeile": [
-{
-"s": "Erzähler",
-"t": "Beim ersten Stoß gingen beide Masten über Bord. Mit dem Hauptmast ging der jüngste Bruder, der sich zur Sicherheit daran festgebunden hatte. Das Boot hatte ein geschlossenes Deck, und die Luke war zu, sonst wären sie sofort gesunken. Der Fischer lag flach an Deck, die Füße gegen das Schandeck gestemmt, die Hände um einen Ringbolzen. Dann fasste ihn jemand am Arm. Es war sein älterer Bruder. Er presste den Mund an sein Ohr und schrie nur ein Wort:"
-},
-{
-"s": "Neben",
-"t": "Moskoeström!",
-"stil": "ältester Bruder, schreiend"
-},
-{
-"s": "Erzähler",
-"t": "Mitten im schwarzen Himmel brach ein rundes Stück Blau auf, und der volle Mond schien hindurch. Der Fischer zog seine Uhr aus der Tasche und hielt sie ins Mondlicht. Sie war um sieben Uhr stehengeblieben. Das Totwasser war vorbei, und der Strudel tobte in voller Wut."
-}
-]
+"szene": "„In wenigen Tagen sind es drei Jahre. Es war der zehnte Juli. Am Vormittag und bis in den späten Nachmittag wehte ein sanfter Südwest, die Sonne schien. Gegen zwei Uhr waren wir zu den Inseln hinübergefahren und hatten das Boot bald voller Fische, mehr als je zuvor. Um sieben lichteten wir den Anker. Das Totwasser kam nach unserer Erfahrung um acht.“",
+"aufloesung": "Mit dem Hauptmast ging der jüngste Bruder über Bord; er hatte sich zur Sicherheit daran festgebunden. Das Boot hatte ein geschlossenes Deck, und die Luke war zu, sonst wären sie sofort gesunken. Der Fischer lag flach an Deck, die Füße gegen das Schandeck gestemmt, die Hände um einen Ringbolzen. Mitten im schwarzen Himmel brach ein rundes Stück Blau auf, und der Vollmond schien hindurch. Als der Fischer seine Uhr ins Mondlicht hielt, sah er, dass sie um sieben stehengeblieben war. Das Totwasser war vorbei, und der Strudel tobte in voller Wut."
 },
 "ms_l05": {
-"szene": "Eine riesige Welle hob das Boot empor, hinauf, hinauf, als ginge es in den Himmel. Oben sah der Fischer den Strudel, eine Viertelmeile voraus. Dann glitten sie hinab, und plötzlich wurde das Wasser glatter. Sie waren im Schaumgürtel, der den Strudel umringt. Das Boot schoss dahin wie eine Luftblase über den Schaum. Über ihnen türmte sich das Meer wie ein schwarzer Wall. Der Fischer sagte: „Es mag seltsam klingen. Aber jetzt, im Rachen des Abgrunds, war ich ruhiger als zuvor. Mich packte eine wilde Neugier auf den Strudel selbst.“ Der Wind erreichte sie hier unten nicht mehr. Eine Stunde lang jagten sie im Kreis, immer näher an den inneren Rand.",
-"szeneTeile": [
-{
-"s": "Erzähler",
-"t": "Eine riesige Welle hob das Boot empor, hinauf, hinauf, als ginge es in den Himmel. Oben sah der Fischer den Strudel, eine Viertelmeile voraus. Dann glitten sie hinab, und plötzlich wurde das Wasser glatter. Sie waren im Schaumgürtel, der den Strudel umringt. Das Boot schoss dahin wie eine Luftblase über den Schaum. Über ihnen türmte sich das Meer wie ein schwarzer Wall. Der Fischer sagte:"
-},
-{
-"s": "Fischer",
-"t": "Es mag seltsam klingen. Aber jetzt, im Rachen des Abgrunds, war ich ruhiger als zuvor. Mich packte eine wilde Neugier auf den Strudel selbst."
-},
-{
-"s": "Erzähler",
-"t": "Der Wind erreichte sie hier unten nicht mehr. Eine Stunde lang jagten sie im Kreis, immer näher an den inneren Rand."
-}
-],
-"aufloesung": "Als sie sich dem Rand des Trichters näherten, verließ der ältere Bruder das Wasserfass am Heck und griff in seiner Angst nach dem Ringbolzen. Der Ring war zu klein für zwei. Der Fischer überließ ihn ihm ohne Streit und ging nach hinten zum Fass. Im nächsten Augenblick schoss das Boot in den Trichter hinab. Als der Fischer die Augen wieder öffnete, lag das Boot auf der Seite. Es klebte wie durch Zauber an der Innenwand eines riesigen Trichters, dessen glatte Wände man für Ebenholz hätte halten können. Das Mondlicht strömte in goldener Flut hinab. Unten lag Nebel, und darüber stand ein Regenbogen. Ringsum trieben Schiffstrümmer, Bauholz und Baumstämme, Hausrat, Kisten, Fässer und Dauben."
+"szene": "Eine riesige Welle hebt das Boot empor, und von oben sieht der Fischer den Strudel eine Viertelmeile voraus. Dann geraten sie in glatteres Wasser, in den Schaumgürtel, der den Strudel umringt. Hier erreicht sie der Wind nicht mehr. Seltsam: Jetzt, im Rachen des Abgrunds, wird der Fischer ruhiger. Wilde Neugier packt ihn. Eine Stunde lang jagen sie im Kreis, immer näher an den inneren Rand. Dann kippt das Boot in den Trichter.",
+"aufloesung": "Das Boot liegt auf der Seite und klebt wie durch Zauber an der Innenwand eines riesigen Trichters, dessen Wände man für Ebenholz halten könnte. Das Mondlicht strömt in goldener Flut hinab, und über dem Nebel am Grund steht ein Regenbogen. Am Rand des Trichters hatte der ältere Bruder in seiner Angst nach dem Ringbolzen gegriffen. Der Ring war zu klein für zwei. Der Fischer überließ ihn ihm ohne Streit und ging nach hinten zum leeren Wasserfass."
 },
 "ms_l06": {
-"szene": "Der Fischer beobachtete die Dinge, die mit ihm kreisten. Er versuchte vorherzusagen, welches als nächstes in die Tiefe stürzen würde. Er erzählte: „Diese Fichte, dachte ich, wird die nächste sein. Und ich war enttäuscht, als das Wrack eines holländischen Handelsschiffs sie überholte. Alle meine Vermutungen waren falsch. Gerade das brachte mich auf einen Gedanken, bei dem mein Herz schneller schlug.“ An der Küste der Lofoten wurde viel Strandgut angeschwemmt. Das meiste war zersplittert, doch manches war ganz unversehrt. Und er bemerkte drei Dinge. Je größer ein Gegenstand, desto schneller sinkt er. Eine Kugel sinkt schneller als ein gleich großes Ding anderer Form. Ein Zylinder aber sinkt langsamer. Bei jeder Runde kamen sie an Fässern, Rahen und Masten vorbei, die kaum tiefer gesunken waren.",
-"szeneTeile": [
-{
-"s": "Erzähler",
-"t": "Der Fischer beobachtete die Dinge, die mit ihm kreisten. Er versuchte vorherzusagen, welches als nächstes in die Tiefe stürzen würde. Er erzählte:"
-},
-{
-"s": "Fischer",
-"t": "Diese Fichte, dachte ich, wird die nächste sein. Und ich war enttäuscht, als das Wrack eines holländischen Handelsschiffs sie überholte. Alle meine Vermutungen waren falsch. Gerade das brachte mich auf einen Gedanken, bei dem mein Herz schneller schlug."
-},
-{
-"s": "Erzähler",
-"t": "An der Küste der Lofoten wurde viel Strandgut angeschwemmt. Das meiste war zersplittert, doch manches war ganz unversehrt. Und er bemerkte drei Dinge. Je größer ein Gegenstand, desto schneller sinkt er. Eine Kugel sinkt schneller als ein gleich großes Ding anderer Form. Ein Zylinder aber sinkt langsamer. Bei jeder Runde kamen sie an Fässern, Rahen und Masten vorbei, die kaum tiefer gesunken waren."
-}
-],
-"aufloesung": "Der Fischer wusste nun, was er zu tun hatte. Er zeigte seinem Bruder die treibenden Fässer und machte ihm Zeichen. Doch der Bruder schüttelte verzweifelt den Kopf und blieb am Ringbolzen. Da band sich der Fischer an das Wasserfass, schnitt es los und warf sich ins Meer. Etwa eine Stunde später machte die Schmack drei, vier rasende Umdrehungen und verschwand mit seinem Bruder für immer in der Tiefe. Das Fass aber war kaum gesunken. Dann änderte sich der Strudel. Die Wände wurden flacher, die Umdrehungen langsamer, der Grund hob sich. Als der volle Mond im Westen unterging, trieb der Fischer auf der Oberfläche des Meeres. Es war Totwasser. Ein Boot nahm ihn auf. Es waren seine alten Kameraden, doch sie erkannten ihn nicht. Sein rabenschwarzes Haar war weiß geworden. Der Fischer schloss: „Ich erzählte ihnen meine Geschichte. Sie glaubten sie mir nicht. Nun erzähle ich sie Ihnen, doch ich kann kaum erwarten, dass Sie ihr mehr Glauben schenken als die kühnen Fischer der Lofoten.“",
-"aufloesungTeile": [
-{
-"s": "Erzähler",
-"t": "Der Fischer wusste nun, was er zu tun hatte. Er zeigte seinem Bruder die treibenden Fässer und machte ihm Zeichen. Doch der Bruder schüttelte verzweifelt den Kopf und blieb am Ringbolzen. Da band sich der Fischer an das Wasserfass, schnitt es los und warf sich ins Meer. Etwa eine Stunde später machte die Schmack drei, vier rasende Umdrehungen und verschwand mit seinem Bruder für immer in der Tiefe. Das Fass aber war kaum gesunken. Dann änderte sich der Strudel. Die Wände wurden flacher, die Umdrehungen langsamer, der Grund hob sich. Als der volle Mond im Westen unterging, trieb der Fischer auf der Oberfläche des Meeres. Es war Totwasser. Ein Boot nahm ihn auf. Es waren seine alten Kameraden, doch sie erkannten ihn nicht. Sein rabenschwarzes Haar war weiß geworden. Der Fischer schloss:"
-},
-{
-"s": "Fischer",
-"t": "Ich erzählte ihnen meine Geschichte. Sie glaubten sie mir nicht. Nun erzähle ich sie Ihnen, doch ich kann kaum erwarten, dass Sie ihr mehr Glauben schenken als die kühnen Fischer der Lofoten.",
-"stil": "ruhig"
-}
-]
+"szene": "Der Fischer beobachtet die Dinge, die mit ihm kreisen, und rechnet aus, welches als nächstes in die Tiefe stürzt. „Diese Fichte wird die nächste sein“, denkt er, und ist enttäuscht, als das Wrack eines holländischen Handelsschiffs sie überholt. Alle seine Vorhersagen sind falsch. Und gerade das bringt ihn auf einen Gedanken, bei dem sein Herz schneller schlägt. An der Küste der Lofoten wird viel Strandgut angeschwemmt. Das meiste ist zersplittert, doch manches ist ganz unversehrt.",
+"aufloesung": "Der Fischer zeigte seinem Bruder die treibenden Fässer und machte ihm Zeichen, doch der Bruder schüttelte verzweifelt den Kopf und blieb am Ringbolzen. Der Fischer band sich an das Fass und sprang. Eine Stunde später machte die Schmack drei, vier rasende Umdrehungen und verschwand mit seinem Bruder in der Tiefe. Das Fass aber sank kaum. Dann wurden die Wände flacher, der Wirbel langsamer, der Grund hob sich, und als der Mond im Westen unterging, trieb der Fischer auf der Oberfläche. Es war Totwasser. Ein Boot nahm ihn auf: seine alten Kameraden. Sie erkannten ihn nicht, denn sein rabenschwarzes Haar war über Nacht weiß geworden. „Ich erzählte ihnen meine Geschichte. Sie glaubten sie mir nicht. Nun erzähle ich sie Ihnen.“"
 }
 }

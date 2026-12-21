@@ -261,6 +261,11 @@ button.begriff { display: inline; min-height: 0; min-width: 0; padding: 0; borde
   --haupt-bg: #c9a957; --haupt-fg: #1d1710; --hell: #332c23; --gut-hell: #2e4632; --schlecht-hell: #552a24; --gold-flaeche: #4a3d1f;
   --gold: #d1ad55; --gold-schrift: #d1ad55; color-scheme: dark;
 }
+/* Blau (Einstellungen → Darstellung): wie Dunkel, aber mit dunkelblauen, klar als Blau erkennbaren Flächen */
+:root[data-ton="blau"] {
+  --flaeche: #1c2f4d; --flaeche2: #26406a; --glas: rgba(30, 50, 82, .95); --glas2: rgba(40, 64, 102, .94);
+  --schrift: #eee4cc; --schrift-hell: #b9c4d8; --rand: #8fa6c8; --rand-hell: #5f7699; --hell: #26406a; --gold-flaeche: #3c4a5e;
+}
 :root[data-thema="dunkel"] .bild.dunkel::after { background: rgba(5, 8, 10, .68); }
 :root[data-thema="dunkel"] .weichenkurs .stueck path { stroke: #b5a68a; }
 :root[data-thema="dunkel"] .weichenkurs .zelle.fliesst .stueck path { stroke: #7fb3d1; }
@@ -516,3 +521,88 @@ body.hb-mini-an #spiel .schirm { bottom: calc(58px + env(safe-area-inset-bottom)
 .notiz .notiz-vorlesen { margin-top: 6px; font-size: .9rem; }
 .quelle-buch h3 { margin-bottom: 2px; }
 .hb-oben .hb-tempo-knopf { white-space: nowrap; font-size: .85rem; padding-left: .5rem; padding-right: .5rem; }
+.ueber h2 .abschnitt-vorlesen { font-size: .85rem; padding: .15rem .45rem; vertical-align: middle; margin-left: .3rem; }
+
+/* Kabinett: Meilensteine je Werk */
+.meilensteine { display: grid; gap: 6px; margin-bottom: 12px; }
+.ms-zeile { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.ms-stempel { display: flex; gap: 6px; }
+.stempel { width: 34px; height: 34px; border-radius: 50%; border: 2px dashed currentColor; opacity: .35; display: grid; place-items: center; font-size: 11px; font-weight: bold; }
+.stempel.da { opacity: 1; border-style: solid; color: #8a2a1f; transform: rotate(-12deg); background: rgba(138, 42, 31, .08); }
+:root[data-thema="dunkel"] .stempel.da { color: #e08a7e; }
+.meilenstein-neu { font-weight: bold; }
+
+/* Fehler-Feedback im Level: kurzes Rotblinken + Wackeln, „−1“ steigt auf */
+.schirm.fehler-blitz { animation: fehlerBlitz .45s ease-out; }
+@keyframes fehlerBlitz { 0% { box-shadow: inset 0 0 0 0 rgba(190, 40, 30, 0); } 25% { box-shadow: inset 0 0 0 6px rgba(190, 40, 30, .7); transform: translateX(-5px); } 50% { transform: translateX(4px); } 75% { transform: translateX(-2px); } 100% { box-shadow: inset 0 0 0 0 rgba(190, 40, 30, 0); transform: none; } }
+.fehler-marke { position: absolute; top: 56px; left: 50%; transform: translateX(-50%); z-index: 30; pointer-events: none; display: flex; flex-direction: column; align-items: center;
+  background: #8a2a1f; color: #fff; border-radius: 10px; padding: 6px 14px; font-size: 15px; box-shadow: 0 3px 10px rgba(0,0,0,.35); animation: fehlerMarke 1.5s ease-out forwards; }
+.fehler-marke span { font-size: 12px; opacity: .9; }
+@keyframes fehlerMarke { 0% { opacity: 0; transform: translate(-50%, 10px); } 15% { opacity: 1; transform: translate(-50%, 0); } 75% { opacity: 1; } 100% { opacity: 0; transform: translate(-50%, -24px); } }
+:root[data-bewegung="wenig"] .schirm.fehler-blitz, :root[data-bewegung="wenig"] .fehler-marke { animation: none; }
+.abfolge-weiter { display: block; margin: 8px auto; }
+
+/* ---------- Startseite „Meine Bibliothek“ (js/regal.js) ---------- */
+.schirm.bibliothek { background: #2a1a0e; color: #f3e6c8; align-items: center; overflow: hidden; }
+.bib-kopf { width: 100%; max-width: 560px; padding: 8px 12px 6px; box-sizing: border-box; }
+.bib-zeile { display: flex; justify-content: space-between; align-items: center; }
+.bib-zeile h1 { margin: 0; font-size: 21px; font-weight: normal; color: #f6deb0; }
+.bib-zeile .zahnrad { color: #f6deb0; background: none; border: 0; font-size: 22px; }
+.bib-knoepfe { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 6px; }
+.bib-weiter { display: flex; flex-direction: column; align-items: flex-start; text-align: left; gap: 1px; padding: 6px 10px; border-radius: 8px;
+  background: rgba(20, 10, 4, .7); border: 1px solid #8a6a3a; color: #e8d3a6; min-width: 0; }
+.bib-weiter b { font-weight: normal; color: #f6deb0; font-size: 14px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; }
+.bib-weiter .klein { font-size: 11px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; }
+.bib-weiter:disabled { opacity: .55; }
+.bib-hilfe { margin: 6px 0 0; font-size: 12px; color: #e8d3a6; }
+.bib-fertig { padding: 6px 16px; }
+.bib-fuss { display: flex; gap: 18px; justify-content: center; padding: 2px 0 4px; }
+.bib-fuss .link { color: #d9c49a; font-size: 12px; }
+.regal-bild { position: relative; flex: none; background: url(../bilder/regal/regal.webp) center / 100% 100% no-repeat; }
+.boden { position: absolute; display: flex; align-items: flex-end; padding: 0 3px; box-sizing: border-box; }
+.boden.ziel-ende::after { content: ''; width: 6px; align-self: stretch; margin-top: 8px; border-radius: 3px; background: rgba(255, 225, 150, .75); }
+.eintrag { position: relative; flex: none; touch-action: manipulation; -webkit-touch-callout: none; user-select: none; }
+.bibliothek.ordnen .eintrag { touch-action: none; }
+.eintrag.ziel-vor::before { content: ''; position: absolute; left: -5px; top: 6px; bottom: 0; width: 4px; border-radius: 2px; background: rgba(255, 225, 150, .85); }
+.regal-buch { position: relative; display: block; padding: 0; border: 0; background: none; color: inherit; flex: none; filter: drop-shadow(2px 0 2px rgba(0,0,0,.55)); }
+.regal-buch::before { content: ''; position: absolute; left: 2px; right: 2px; top: calc(-1 * var(--deckel, 3px)); height: var(--deckel, 3px);
+  background: linear-gradient(#efe4c8, #cdbb92); border-radius: 2px 2px 0 0; }
+.regal-buch .ruecken { position: absolute; inset: 0; background: center / 100% 100% no-repeat; border-radius: 2px; }
+.regal-buch.liegend .ruecken { inset: auto; left: 50%; top: 50%; width: auto; transform: translate(-50%, -50%) rotate(90deg); background-size: 100% 100%; }
+.r-schild { position: absolute; left: 50%; top: 7%; bottom: 19%; transform: translateX(-50%); display: flex; flex-direction: column; align-items: center; gap: 1px;
+  writing-mode: vertical-rl; padding: 4px 1px; background: rgba(25, 12, 4, .82); border: 1px solid #b8914a; border-radius: 2px; max-width: 94%; overflow: hidden; justify-content: space-between; }
+.r-schild > span { transform: rotate(180deg); }
+.r-titel { font-size: 9px; line-height: 1.05; color: #f4dc98; font-family: Georgia, serif; text-align: center; }
+.r-autor { font-size: 6.5px; letter-spacing: .3px; text-transform: uppercase; color: #d9b45f; font-family: Georgia, serif; text-align: center; white-space: nowrap; }
+.r-etikett { position: absolute; left: 50%; bottom: 4%; transform: translateX(-50%); min-width: 70%; text-align: center; font: bold 8.5px/1.2 Arial, sans-serif;
+  color: #2b1a08; background: #efe2c4; border-radius: 2px; padding: 1px 1px; box-shadow: 0 1px 2px rgba(0,0,0,.5); white-space: nowrap; }
+.r-etikett.fertig { color: #2f6b2a; font-size: 11px; }
+.regal-buch.liegend .r-schild { writing-mode: horizontal-tb; flex-direction: column; top: 50%; bottom: auto; left: 18%; right: 22%; transform: translateY(-50%); max-width: none; padding: 1px 4px; }
+.regal-buch.liegend .r-schild > span { transform: none; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.regal-buch.liegend .r-etikett { left: auto; right: 3%; bottom: 50%; transform: translateY(50%); min-width: 0; padding: 1px 3px; }
+.regal-buch.liegend::before { left: 3px; right: 3px; }
+.stapel { display: flex; flex-direction: column-reverse; align-items: center; }
+.stapel .regal-buch:nth-child(2) { margin-left: 6%; } .stapel .regal-buch:nth-child(3) { margin-right: 5%; }
+.stapel .regal-buch:not(:last-child)::before { display: none; }
+.stapel.ziel { outline: 2px dashed rgba(255, 225, 150, .9); outline-offset: 3px; border-radius: 3px; }
+.regal-truhe { padding: 0; border: 0; background: none; filter: drop-shadow(0 0 8px rgba(255, 200, 110, .35)); }
+.regal-truhe img { display: block; width: 100%; pointer-events: none; }
+.bibliothek.ordnen .eintrag:not(.wird-gezogen) { animation: wackeln 1.1s ease-in-out infinite; }
+.bibliothek.ordnen .eintrag:nth-child(2n) { animation-delay: -.5s; }
+@keyframes wackeln { 0%, 100% { transform: rotate(-1.2deg); } 50% { transform: rotate(1.2deg); } }
+:root[data-bewegung="wenig"] .bibliothek.ordnen .eintrag { animation: none; outline: 1px dashed rgba(255, 225, 150, .6); }
+.wird-gezogen { opacity: .3; }
+.regal-geist { position: fixed; z-index: 99; pointer-events: none; opacity: .92; transform: scale(1.06); filter: drop-shadow(0 6px 10px rgba(0,0,0,.6)); }
+/* Buchseite */
+.buchseite .bs-bild { height: 30vh; min-height: 170px; border-radius: 8px; background: center 30% / cover; margin: 4px 0 10px; }
+.buchseite .bs-titel { margin: 0; font-size: 24px; }
+.buchseite .bs-autor { margin: 2px 0 8px; font-style: italic; opacity: .8; }
+.buchseite .bs-klappe { line-height: 1.45; }
+.buchseite .bs-knoepfe { display: grid; grid-template-columns: 1fr 1fr; gap: 9px; margin-top: 12px; }
+.buchseite .bs-knoepfe button { display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 9px 6px; }
+.buchseite .bs-knoepfe .klein { font-size: 12px; opacity: .8; }
+.buchseite .bs-breit { grid-column: 1 / 3; }
+.buchseite .gesperrt { opacity: .65; }
+.karton.register { max-height: 82vh; overflow-y: auto; text-align: left; }
+.karton.register h3 { margin: 12px 0 4px; }
+.reg-eintrag { margin: 6px 0; } .reg-eintrag p { margin: 2px 0 0; font-size: 14px; line-height: 1.35; }

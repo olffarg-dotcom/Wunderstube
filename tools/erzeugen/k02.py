@@ -6,7 +6,7 @@ HIER = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HIER)
 from drehbuch import lies
 from k02_daten import BILD, SUCH2, SUCH4
 from bildpfade import loesungsbild
-QUELLE = sys.argv[1] if len(sys.argv) > 1 else '/mnt/project-files/knowledge/claude/drehbuch-kapitel-2.md'
+QUELLE = sys.argv[1] if len(sys.argv) > 1 else '/mnt/project-files/buecher/nautilus/texte/drehbuch-kapitel-2.md'
 APP = os.path.join(HIER, '..', '..'); ZIEL = os.path.join(APP, 'levels')
 D = lies(QUELLE)
 BUCH = {1: 'Bd. 1, Kap. 7 (erster Teil)', 2: 'Bd. 1, Kap. 7 (zweiter Teil)', 3: 'Bd. 1, Kap. 8 (erster Teil)', 4: 'Bd. 1, Kap. 8 (zweiter Teil)',

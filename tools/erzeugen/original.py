@@ -13,7 +13,7 @@ Aufruf: python3 tools/erzeugen/original.py [max. Zeichen je Teil, Standard 4500]
 import glob, json, os, re, sys
 
 APP = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..'))
-QUELLE = '/mnt/project-files/knowledge'
+QUELLE = '/mnt/project-files/buecher/nautilus/quelle'
 MAX = int(sys.argv[1]) if len(sys.argv) > 1 else 4500
 BAENDE = {1: 'zwanzigtausend-meilen-unterm-meer-erster-band.md', 2: 'zwanzigtausend-meilen-unterm-meer-zweiter-band.md'}
 

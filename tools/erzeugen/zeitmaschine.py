@@ -9,13 +9,13 @@ from drehbuch import lies
 from platzhalter_k02 import allgemein, marke, KOPF, W, H, X, Y
 APP = os.path.join(HIER, '..', '..'); ID = 'zeitmaschine'
 ZIEL = os.path.join(APP, 'buecher', ID, 'levels'); BILDER = os.path.join(APP, 'buecher', ID, 'bilder')
-ENTWURF = '/mnt/project-files/entwuerfe/zeitmaschine'
+ENTWURF = '/mnt/project-files/buecher/zeitmaschine/texte'
 TEILE = {n: None for n in range(1, 8)}  # Titel aus der Drehbuch-Überschrift
 BUCH = 'Die Zeitmaschine (H. G. Wells)'
 VERKUERZT = re.compile(r'(†)\s*\(verkürzt\)')
 
 def drehbuch(n):
-    for pfad in (f'/mnt/project-files/knowledge/claude/drehbuch-zeitmaschine-kapitel-{n}.md', f'{ENTWURF}/drehbuch-kapitel-{n}.md'):
+    for pfad in (f'/mnt/project-files/buecher/zeitmaschine/texte/drehbuch-zeitmaschine-kapitel-{n}.md', f'{ENTWURF}/drehbuch-kapitel-{n}.md'):
         if os.path.exists(pfad): return lies(pfad), open(pfad, encoding='utf-8').read()
     raise SystemExit(f'Drehbuch Kapitel {n} fehlt')
 
@@ -76,6 +76,6 @@ for teil, ttitel in TEILE.items():
         json.dump(lv, open(os.path.join(ZIEL, lid + '.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
         hoer += [f'## {lid} – {titel}', '', '**Szene**', d['szene'], '', '**Auflösung**', d['aufloesung'], '', '---', '']
         anzahl += 1
-    if not os.path.exists(f'/mnt/project-files/knowledge/claude/hoertexte-zeitmaschine-kapitel-{teil}.md'):
+    if not os.path.exists(f'/mnt/project-files/buecher/zeitmaschine/texte/hoertexte-zeitmaschine-kapitel-{teil}.md'):
         open(f'{ENTWURF}/hoertexte-zeitmaschine-kapitel-{teil}.md', 'w', encoding='utf-8').write('\n'.join(hoer))
 print(f'{anzahl} Level geschrieben nach buecher/{ID}/levels')

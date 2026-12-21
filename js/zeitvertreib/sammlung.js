@@ -1,5 +1,5 @@
 /* Wunderstube – Spielesammlung neben dem Story-Modus (minispiele-v0.1, konzept-v0.1 Abschn. 6).
-   Frei spielbar, verdient Reisepunkte (Tagesgrenze) und Perlen. Alle Spiele sind Eigenentwürfe ohne Buchgrundlage †.
+   Frei spielbar, verdient Perlen. Alle Spiele sind Eigenentwürfe ohne Buchgrundlage †.
    Level-Spiele haben feste, vorab erzeugte und per Löser geprüfte Level (window.WUNDERSTUBE_LEVEL[id], tools/wunderstube/).
    Je 10 Level ein Block: Level 1 führt eine Regel ein, Level 10 ist das Meisterstück (doppelte Belohnung, Siegel).
    Anmeldung: Zeitvertreib.registrieren({ id, titel, sym, kurz, regeln, art: 'level'|'endlos', bloecke?: [Text je Block],
@@ -39,11 +39,10 @@
         $('span'),
         window.Menue ? $('button', { 'aria-label': 'Einstellungen', class: 'zahnrad', text: '⚙', onclick: () => Menue.einstellungen(sammlung) }) : $('span')),
       $('h1', { text: 'Die Wunderstube' }),
-      $('p', { class: 'unter', text: 'Kleine Spiele aus Märchen und Abenteuern – sie bringen Reisepunkte und Perlen' }),
+      $('p', { class: 'unter', text: 'Kleine Spiele aus Märchen und Abenteuern – sie bringen Perlen' }),
       $('div', { class: 'konto' },
         $('span', { class: 'werte', text: `◉ ${st.perlen} Perlen` }),
-        $('span', { class: 'werte rp', text: K.rpText() })),
-      $('p', { class: 'hinweis-klein', text: `Heute verdient: ${tag}/${K.regeln.rpTagZeitvertreib} Reisepunkte. Perlen gibt es ohne Grenze.` }),
+        null),
       tagesKachel(),
       $('div', { class: 'zv-kacheln' }, spiele.map(sp => {
         const d = daten(sp.id), n = anzahl(sp);
@@ -211,7 +210,7 @@
       const soll = belohnung(s, meister || (tagesNeu && s > 0));
       if (window.Klang) Klang.ereignis(s > 0 ? 'erfolg' : 'fehler');
       const b = s > 0 ? K.gutschrift(soll) : null;
-      const lohn = b ? [`+${b.perlen} Perlen`, b.rp ? `+${b.rp} Reisepunkte` : (soll.rp ? 'Tagesgrenze für Reisepunkte erreicht' : null)].filter(Boolean).join(' · ') : null;
+      const lohn = b ? `+${b.perlen} Perlen` : null;
       overlay(s > 0 ? (meister ? 'Meisterstück!' : 'Geschafft') : 'Knapp daneben', [
         s > 0 ? sterneZeigen(s) : null,
         ...zeilen.filter(Boolean).map(z => $('p', { text: z })),

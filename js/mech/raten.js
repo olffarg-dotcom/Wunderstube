@@ -15,6 +15,11 @@
       if (sd.merktext) this.merken(); else this.fragen();
     }
     merken() {
+      if (this.ctx.ruhig) { // Ruhige Fahrt: kein Zeitdruck, der Text bleibt, bis man weitertippt (Florian 18.12.2026)
+        this.box.replaceChildren($('p', { class: 'merktext', text: this.sd.merktext }),
+          $('button', { class: 'haupt', text: 'Ich habe es mir gemerkt', onclick: () => this.fragen() }));
+        return;
+      }
       let rest = Math.ceil((this.sd.merkMs || 8000) / 1000);
       const uhr = $('div', { class: 'hinweis-klein', text: `Noch ${rest} s` });
       this.box.replaceChildren($('p', { class: 'merktext', text: this.sd.merktext }), uhr,

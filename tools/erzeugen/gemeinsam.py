@@ -6,7 +6,7 @@ from bildpfade import loesungsbild
 APP = os.path.join(HIER, '..', '..'); ZIEL = os.path.join(APP, 'levels')
 
 def drehbuch(kap):
-    for pfad in (f'/mnt/project-files/knowledge/claude/drehbuch-kapitel-{kap}.md', f'/mnt/project-files/entwuerfe/drehbuch-kapitel-{kap}.md'):
+    for pfad in (f'/mnt/project-files/buecher/nautilus/texte/drehbuch-kapitel-{kap}.md', f'/mnt/project-files/buecher/nautilus/texte/drehbuch-kapitel-{kap}.md'):
         if os.path.exists(pfad): return lies(pfad)
     raise SystemExit(f'Drehbuch Kapitel {kap} fehlt')
 

@@ -1,0 +1,91 @@
+[
+ {
+  "name": "Pierre Arronax",
+  "art": "person",
+  "suche": [
+   "Arronax"
+  ],
+  "text": "Professor am Naturkundemuseum in Paris und Meeresforscher. Er erzählt die Geschichte."
+ },
+ {
+  "name": "Conseil",
+  "art": "person",
+  "suche": [
+   "Conseil"
+  ],
+  "text": "Arronax’ treuer Diener, der am liebsten alles in Klassen und Ordnungen einteilt."
+ },
+ {
+  "name": "Ned Land",
+  "art": "person",
+  "suche": [
+   "Ned Land"
+  ],
+  "text": "Kanadischer Harpunier, der König seines Fachs."
+ },
+ {
+  "name": "Kommandant Farragut",
+  "art": "person",
+  "suche": [
+   "Farragut"
+  ],
+  "text": "Kommandant der Fregatte Abraham Lincoln."
+ },
+ {
+  "name": "Kapitän Nemo",
+  "art": "person",
+  "suche": [
+   "Nemo"
+  ],
+  "text": "Der Kommandant der Nautilus."
+ },
+ {
+  "name": "Abraham Lincoln",
+  "art": "ort",
+  "suche": [
+   "Abraham Lincoln"
+  ],
+  "text": "Amerikanische Fregatte, die das rätselhafte Meeresungeheuer jagen soll."
+ },
+ {
+  "name": "Die Nautilus",
+  "art": "ort",
+  "suche": [
+   "Nautilus"
+  ],
+  "text": "Das Unterseeboot, in dem die Reise unter dem Meer stattfindet."
+ },
+ {
+  "name": "Vanikoro",
+  "art": "ort",
+  "suche": [
+   "Vanikoro"
+  ],
+  "text": "Inselgruppe im Pazifik."
+ },
+ {
+  "name": "Torres-Straße",
+  "art": "ort",
+  "suche": [
+   "Torres"
+  ],
+  "text": "Gefährliche Meerenge zwischen Australien und Neuguinea."
+ },
+ {
+  "name": "Ceylon",
+  "art": "ort",
+  "suche": [
+   "Ceylon"
+  ],
+  "text": "Große Insel an der Südspitze Indiens."
+ },
+ {
+  "name": "Rotes Meer",
+  "art": "ort",
+  "suche": [
+   "Roten Meer",
+   "Rote Meer"
+  ],
+  "text": "Schmales Meer zwischen Afrika und Arabien."
+ }
+]

@@ -6,7 +6,7 @@
    Level-IDs sind über alle Bücher eindeutig (20.000 Meilen: kNN_lMM, weitere Bücher mit eigenem Präfix). */
 (function () {
   'use strict';
-  const buecher = {}, verzeichnis = [], kapitelDaten = {}, ladend = {}, originalDaten = {};
+  const buecher = {}, pakete = {}, verzeichnis = [], kapitelDaten = {}, ladend = {}, originalDaten = {};
   let aktivId = null;
 
   // Bildgröße: „klein“ (540×960, Handy, ca. ein Drittel des Platzes) oder „gross“ (756×1344, Tablet).
@@ -29,7 +29,9 @@
     });
   }
   const zwei = n => String(n).padStart(2, '0');
-  const pfad = (id, n) => `buecher/${id}/kapitel/k${zwei(n)}.js`;
+  // Werk-ID und Kapitel (je Werk ab 1) → Paket und Kapitelnummer der Datei
+  const datei = (id, n) => { const w = buecher[id]; return w ? [w.paket, n + w.versatz] : [id, n]; };
+  const pfad = (id, n) => { const [p, d] = datei(id, n); return `buecher/${p}/kapitel/k${zwei(d)}.js`; };
 
   window.Buecher = {
     // aus buecher/verzeichnis.js: alle Bücher (auch „in Vorbereitung“)
@@ -37,21 +39,45 @@
     // aus buecher/<id>/buch.js
     buch(b) {
       b.levels.sort((a, c) => a.kapitel - c.kapitel || a.level - c.level);
-      for (const l of b.levels) { l.buchId = b.id; bilderAnpassen(l, b); }
-      buecher[b.id] = b; if (!aktivId) aktivId = b.id;
+      for (const l of b.levels) bilderAnpassen(l, b);
+      // Ein Paket kann mehrere Werke enthalten (buch.json „werke“): jedes Werk ist ein eigenes Buch im Regal
+      // mit eigenem Fortschritt, Hörbuch und Original; Kapitel zählen je Werk ab 1. Dateien bleiben im Paket.
+      const werke = b.werke && b.werke.length ? b.werke : [{ id: b.id, kapitel: null }];
+      for (const w of werke) {
+        const [von, bis] = w.kapitel || [1, 999], versatz = von - 1;
+        const werk = Object.assign({}, b, { id: w.id, paket: b.id, versatz, kurztitel: w.kurztitel || b.kurztitel || b.titel }, w.titel ? { titel: w.titel } : {}, w.jahr ? { jahr: w.jahr } : {}, w.klappentext ? { klappentext: w.klappentext } : {});
+        delete werk.werke;
+        werk.levels = b.levels.filter(l => l.kapitel >= von && l.kapitel <= bis)
+          .map(l => Object.assign({}, l, { buchId: w.id, paket: b.id, kapDatei: l.kapitel, kapitel: l.kapitel - versatz }));
+        if (b.kapitelGroesse) werk.kapitelGroesse = Object.fromEntries(Object.entries(b.kapitelGroesse)
+          .filter(([n]) => +n >= von && +n <= bis).map(([n, g]) => [String(n - versatz), g]));
+        if (b.original && w.original) werk.original = b.original.filter(k => k.id.startsWith(w.original));
+        if (b.register) { // Einträge dieses Werks und der Werke davor (Teil II kennt die Figuren aus Teil I)
+          const bisher = new Set(b.levels.filter(l => l.kapitel <= bis && (w.fortsetzung || l.kapitel >= von)).map(l => l.id));
+          werk.register = b.register.filter(e => bisher.has(e.ab));
+        }
+        if (w.quellen && b.quellen) werk.quellen = w.quellen.map(i => b.quellen[i]);
+        if (w.original && b.audioGroesse && b.original) { // Anteil am Original-Hörbuch nach Textlänge
+          const z = l => l.reduce((a, k) => a + k.zeichen, 0), anteil = z(werk.original) / (z(b.original) || 1);
+          werk.audioGroesse = Object.assign({}, b.audioGroesse, { original: Math.round(b.audioGroesse.original * anteil) });
+        }
+        buecher[w.id] = werk; if (!aktivId) aktivId = w.id;
+      }
+      pakete[b.id] = b;
     },
     // aus buecher/<id>/kapitel/kNN.js
     // aus buecher/<id>/original/bXkNN.js (Original-Hörbuch, Text wörtlich)
-    original(id, kap) { for (const t of kap.teile) if (t.bild) t.bild = bilderAnpassen({ bild: t.bild }, buecher[id]).bild; originalDaten[id + ':' + kap.id] = kap; },
+    original(id, kap) { for (const t of kap.teile) if (t.bild) t.bild = bilderAnpassen({ bild: t.bild }, pakete[id]).bild; originalDaten[id + ':' + kap.id] = kap; },
     async ladeOriginal(id, kapId) {
-      const k = id + ':' + kapId;
-      if (!originalDaten[k]) await skript(`buecher/${id}/original/${kapId}.js`);
+      const p = (buecher[id] && buecher[id].paket) || id, k = p + ':' + kapId;
+      if (!originalDaten[k]) await skript(`buecher/${p}/original/${kapId}.js`);
       return originalDaten[k];
     },
-    kapitel(id, n, levels) { for (const l of levels) kapitelDaten[l.id] = bilderAnpassen(l, buecher[id]); ladend[id + ':' + n] = Promise.resolve(); },
+    kapitel(id, n, levels) { for (const l of levels) kapitelDaten[l.id] = bilderAnpassen(l, pakete[id]); ladend[id + ':' + n] = Promise.resolve(); },
 
     liste: () => verzeichnis.map(e => Object.assign({}, e, buecher[e.id] ? { aktiv: true, titel: buecher[e.id].titel } : {})),
     alle: () => Object.values(buecher),
+    paket: id => (buecher[id] && buecher[id].paket) || id,
     get: id => buecher[id] || null,
     aktiv: () => buecher[aktivId] || null,
     waehlen(id) { if (buecher[id]) aktivId = id; },
@@ -62,14 +88,15 @@
 
     // Kapitel nachladen (einmal je Sitzung); liefert ein Promise
     ladeKapitel(id, n) {
-      const k = id + ':' + n;
+      const k = datei(id, n).join(':');
       if (!ladend[k]) ladend[k] = skript(pfad(id, n)).catch(e => { delete ladend[k]; throw e; });
       return ladend[k];
     },
     // vollständiges Level (Übersichtseintrag + Kapiteldaten)
     async voll(lv) {
       if (!kapitelDaten[lv.id]) await this.ladeKapitel(lv.buchId, lv.kapitel);
-      return Object.assign({}, lv, kapitelDaten[lv.id]);
+      const { kapitel, buchId, paket, kapDatei } = lv; // Zählung je Werk behalten
+      return Object.assign({}, lv, kapitelDaten[lv.id], { kapitel, buchId, paket, kapDatei });
     },
     async alleVoll(liste) {
       const kap = new Set(liste.map(l => l.buchId + ':' + l.kapitel));

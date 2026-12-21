@@ -16,7 +16,7 @@
     m = a.match(/(?:^|\s)((?:Old )?[A-ZÄÖÜ][\wäöüß’-]*)s (?:Beweis|Schluss)/) || a.match(new RegExp(`was (${N}) flüstert`)) || a.match(new RegExp(`^(${N}) versucht`));
     if (m) return m[1];
     const lv = ctx && ctx.lv;
-    return lv && (lv.buchId === 'nautilus' || /^k\d/.test(lv.id || '')) ? 'Arronax' : 'Du';
+    return lv && (lv.paket === 'nautilus' || /^k\d/.test(lv.id || '')) ? 'Arronax' : 'Du';
   }
 
   class Ueberzeugen {

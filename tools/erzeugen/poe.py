@@ -11,7 +11,7 @@ APP = os.path.join(HIER, '..', '..'); ZIEL = os.path.join(APP, 'buecher', 'poe',
 St = 'stuetzt'
 
 def drehbuch(name):
-    for pfad in (f'/mnt/project-files/knowledge/claude/drehbuch-{name}.md', f'/mnt/project-files/entwuerfe/poe/drehbuch-{name}.md'):
+    for pfad in (f'/mnt/project-files/buecher/poe/texte/drehbuch-{name}.md',):
         if os.path.exists(pfad): return lies(pfad), open(pfad, encoding='utf-8').read()
     raise SystemExit(f'Drehbuch {name} fehlt')
 

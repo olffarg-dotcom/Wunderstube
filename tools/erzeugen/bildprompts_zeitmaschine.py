@@ -1,9 +1,9 @@
 # Erzeugt die Bild-Prompts für „Die Zeitmaschine“ aus den **Bild:**-Zeilen der Drehbücher (drehbuch-zeitmaschine-kapitel-1…7.md).
-# Aufruf: python3 tools/erzeugen/bildprompts_zeitmaschine.py > /mnt/project-files/entwuerfe/bildprompts-zeitmaschine.md
+# Aufruf: python3 tools/erzeugen/bildprompts_zeitmaschine.py > /mnt/project-files/buecher/zeitmaschine/texte/bildprompts-zeitmaschine.md
 # Stil wie bildstil-v0.2 (kolorierter Holzstich); Zeit: London um 1895 und die ferne Zukunft. Keine Künstler- oder Filmnamen.
 # Motivbeschreibung deutsch (aus dem Drehbuch), Rahmen englisch. Figuren werden an Stichwörtern erkannt.
 import os, re, glob, json
-QUELLE = ['/mnt/project-files/knowledge/claude/drehbuch-zeitmaschine-kapitel-{}.md', '/mnt/project-files/entwuerfe/zeitmaschine/drehbuch-kapitel-{}.md']
+QUELLE = ['/mnt/project-files/buecher/zeitmaschine/texte/drehbuch-zeitmaschine-kapitel-{}.md']
 STIL = ("19th-century wood engraving illustration in the style of classic scientific-romance book illustrations, delicately hand-colored: fine black "
         "engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a muted period palette "
         "(warm lamplight amber and mahogany brown for the Victorian rooms; faded marble white, verdigris green, soft violet and pale gold for the "

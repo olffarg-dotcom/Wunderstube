@@ -3,7 +3,7 @@ import os
 HIER = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HIER)
 from bildpfade import loesungsbild
 from drehbuch import lies
-D = lies('/mnt/project-files/knowledge/claude/drehbuch-kapitel-1.md')  # Pfad im Claude-Projekt
+D = lies('/mnt/project-files/buecher/nautilus/texte/drehbuch-kapitel-1.md')  # Pfad im Claude-Projekt
 ZIEL = os.path.join(HIER, '..', '..', 'levels') + os.sep
 BILD = {2:'k01_02_fuer-und-wider',4:'k01_04_ned-land-achterdeck',5:'k01_05_kap-hoorn',6:'k01_06_licht-auf-dem-meer',7:'k01_07_mit-vollem-dampf'}
 BUCH = {2:'Bd. 1, Kap. 2',4:'Bd. 1, Kap. 4',5:'Bd. 1, Kap. 5 (erster Teil)',6:'Bd. 1, Kap. 5 Ende, Kap. 6 Nacht',7:'Bd. 1, Kap. 6'}

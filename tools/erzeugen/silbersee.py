@@ -9,13 +9,13 @@ from drehbuch import lies
 from platzhalter_k02 import allgemein, marke, KOPF, W, H, X, Y
 APP = os.path.join(HIER, '..', '..'); ID = 'silbersee'
 ZIEL = os.path.join(APP, 'buecher', ID, 'levels'); BILDER = os.path.join(APP, 'buecher', ID, 'bilder')
-ENTWURF = '/mnt/project-files/entwuerfe/silbersee'
+ENTWURF = '/mnt/project-files/buecher/silbersee/texte'
 TEILE = {n: None for n in range(1, 17)}  # Titel aus der Drehbuch-Überschrift
 BUCH = 'Der Schatz im Silbersee (Karl May)'
 VERKUERZT = re.compile(r'(†)\s*\(verkürzt\)')
 
 def drehbuch(n):
-    for pfad in (f'/mnt/project-files/knowledge/claude/drehbuch-silbersee-kapitel-{n:02d}.md', f'{ENTWURF}/drehbuch-kapitel-{n:02d}.md'):
+    for pfad in (f'/mnt/project-files/buecher/silbersee/texte/drehbuch-silbersee-kapitel-{n:02d}.md', f'{ENTWURF}/drehbuch-kapitel-{n:02d}.md'):
         if os.path.exists(pfad): return lies(pfad), open(pfad, encoding='utf-8').read()
     raise SystemExit(f'Drehbuch Kapitel {n} fehlt')
 
@@ -76,6 +76,6 @@ for teil, ttitel in TEILE.items():
         json.dump(lv, open(os.path.join(ZIEL, lid + '.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
         hoer += [f'## {lid} – {titel}', '', '**Szene**', d['szene'], '', '**Auflösung**', d['aufloesung'], '', '---', '']
         anzahl += 1
-    if not os.path.exists(f'/mnt/project-files/knowledge/claude/hoertexte-silbersee-kapitel-{teil:02d}.md'):
+    if not os.path.exists(f'/mnt/project-files/buecher/silbersee/texte/hoertexte-silbersee-kapitel-{teil:02d}.md'):
         open(f'{ENTWURF}/hoertexte-silbersee-kapitel-{teil:02d}.md', 'w', encoding='utf-8').write('\n'.join(hoer))
 print(f'{anzahl} Level geschrieben nach buecher/{ID}/levels')
