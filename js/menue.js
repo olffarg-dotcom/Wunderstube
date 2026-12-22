@@ -115,6 +115,7 @@
 
   // ---------- Rückmeldung (E-Mail mit Gerätedaten) ----------
   const KONTAKT = 'wohlzeit.app@gmail.com';
+  const ANBIETER = ['Anbieter (§ 18 Abs. 1 MStV):', 'Florian Graf', 'Auenstrasse 76', '98529 Suhl', 'Deutschland']; // auch in datenschutz.html
   const fehlerLog = [];
   window.addEventListener('error', e => { fehlerLog.push(`${e.message} (${(e.filename || '').split('/').pop()}:${e.lineno})`); if (fehlerLog.length > 5) fehlerLog.shift(); });
   window.addEventListener('unhandledrejection', e => { fehlerLog.push('Promise: ' + (e.reason && e.reason.message || e.reason)); if (fehlerLog.length > 5) fehlerLog.shift(); });
@@ -263,7 +264,8 @@
         spielAudio('Probe') ? $('button', { text: '🔊 Probe', onclick: () => Spiel.vorlesen.sprechen(spielAudio('Probe')) }) : null),
       sek('Speicherplatz', window.Speicher ? Speicher.bereich() : null),
       sek('App installieren', installBereich(() => einstellungen(zurueck))),
-      sek('Spielstand', window.Sync ? Sync.bereich(() => einstellungen(zurueck)) : null),
+      sek('Spielstand', window.Sync ? Sync.bereich(() => einstellungen(zurueck)) : null,
+        window.Hoerbuch ? $('button', { text: '🔑 Freischaltcode eingeben', onclick: () => Hoerbuch.codeFenster(null, () => einstellungen(zurueck)) }) : null),
       sek('Hilfe und Rückmeldung',
         $('button', { text: '✉ Rückmeldung oder Fehler melden', onclick: () => rueckmeldung('Einstellungen') }),
         $('button', { text: '↺ Einführung noch einmal zeigen', onclick: () => einfuehrung() }),
@@ -382,6 +384,9 @@
         $('li', {}, link('Wikisource', 'https://de.wikisource.org/'), ' – Märchen der Brüder Grimm, Fabeln von Wilhelm Hey und eine Geschichte von Lovecraft')),
       $('h2', { text: 'Hinweis zu den Geschichten' }),
       HINWEIS.map(p), p(ALTER),
+      $('h2', { text: 'Impressum' }),
+      $('p', { style: 'white-space:pre-line', text: ANBIETER.join('\n') }),
+      p(`E-Mail: ${KONTAKT}`),
       $('h2', { text: 'Datenschutz' }),
       p('Der Spielstand bleibt auf diesem Gerät. Nur wenn du die Google-Synchronisation einschaltest, wird er zusätzlich in einem versteckten App-Ordner deines Google Drive gespeichert, auf den nur dieses Spiel zugreift. Es gibt keine Werbung und keine Auswertung deines Spielverhaltens.'),
       link('Datenschutzerklärung', 'datenschutz.html'),
