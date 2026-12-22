@@ -1,6 +1,6 @@
 // AUTOMATISCH ERZEUGT von tools/bilderliste.mjs – nicht von Hand ändern
 window.BILDERLISTE = {
- "erzeugt": "2026-12-22 21:54",
+ "erzeugt": "2026-12-22 21:56",
  "quellen": [
   "bildprompts-auf-zwei-planeten.md",
   "bildprompts-blindsicht.md",
