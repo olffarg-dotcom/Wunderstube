@@ -1,0 +1,120 @@
+{
+ "id": "sv02_l02",
+ "kapitel": 2,
+ "kapitelTitel": "Zu Gast in Netherfield",
+ "level": 2,
+ "titel": "Drei Meilen durch den Schlamm",
+ "buch": "Stolz und Vorurteil (Jane Austen)",
+ "bild": "buecher/stolz-und-vorurteil/bilder/sv02_02_durch-den-schlamm.svg",
+ "szene": "Elizabeth läuft zu Fuß los. Drei Meilen sind es, das ist mehr als eine Stunde. Bis Meryton kommen Kitty und Lydia mit, dann biegen sie zu den Offizieren ab. Allein eilt Elizabeth weiter über die Felder. Sie klettert über einen Zauntritt. Sie springt über große Pfützen. Die Schuhe sind schwer vor Schlamm, die Strümpfe schmutzig, und die Wangen glühen. Endlich sieht sie das Haus! Dort drinnen sitzt eine vornehme Gesellschaft beim Frühstück. Sollen die denken, was sie wollen. Elizabeth will zu Jane.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Führe Elizabeth nach Netherfield.",
+   "breite": 7,
+   "hoehe": 10,
+   "wegpunkte": [
+    {
+     "x": 1,
+     "y": 9,
+     "name": "Longbourn"
+    },
+    {
+     "x": 5,
+     "y": 8,
+     "name": "Meryton"
+    },
+    {
+     "x": 2,
+     "y": 5,
+     "name": "Zauntritt"
+    },
+    {
+     "x": 5,
+     "y": 3,
+     "name": "Feldweg"
+    },
+    {
+     "x": 1,
+     "y": 0,
+     "name": "Netherfield"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 3,
+     "y": 7,
+     "kurz": "P",
+     "name": "Große Pfütze"
+    },
+    {
+     "x": 4,
+     "y": 7,
+     "kurz": "P",
+     "name": "Große Pfütze"
+    },
+    {
+     "x": 3,
+     "y": 6,
+     "kurz": "P",
+     "name": "Große Pfütze"
+    },
+    {
+     "x": 3,
+     "y": 4,
+     "kurz": "G",
+     "name": "Tiefer Graben†"
+    },
+    {
+     "x": 4,
+     "y": 4,
+     "kurz": "G",
+     "name": "Tiefer Graben†"
+    },
+    {
+     "x": 4,
+     "y": 5,
+     "kurz": "G",
+     "name": "Tiefer Graben†"
+    },
+    {
+     "x": 2,
+     "y": 2,
+     "kurz": "S",
+     "name": "Noch eine Pfütze"
+    },
+    {
+     "x": 3,
+     "y": 2,
+     "kurz": "S",
+     "name": "Noch eine Pfütze"
+    },
+    {
+     "x": 3,
+     "y": 1,
+     "kurz": "S",
+     "name": "Noch eine Pfütze"
+    }
+   ],
+   "zuglimitPuffer": 6,
+   "rasterHinweis": "† Lage frei gezeichnet",
+   "tipps": [
+    "† Um die erste Pfütze kommst du nur unten und dann links herum. Am Ende ist oben Platz."
+   ],
+   "minZuege": 23,
+   "notiz": "Elizabeth kommt an »mit müden Knöcheln, schmutzigen Strümpfen und einem Gesicht, das von der Bewegung glühte«. Kaum ist sie aus dem Zimmer, lästern die Schwestern über ihren Unterrock, »sechs Zoll tief im Schlamm«. Das sind fünfzehn Zentimeter."
+  }
+ ],
+ "aufloesung": "Im Frühstückszimmer blieb allen der Mund offen stehen. Eine junge Dame, allein, zu Fuß, bei diesem Wetter! Mr. Bingley freute sich herzlich. Seine Schwestern lächelten höflich und verachteten sie dafür. Mr. Darcy sagte fast nichts. Jane aber war überglücklich, und Elizabeth durfte bei ihr bleiben.",
+ "belohnung": {
+  "ep": 100,
+  "perlen": 10,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Eine Dame geht nicht allein",
+  "text": "Feine Damen gingen selten ohne Begleitung aus. Wer allein über die Felder lief, bekam schnell einen schlechten Ruf. Jane Austen selbst ging sehr gern und viel zu Fuß."
+ },
+ "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv02_02b_ueberraschung-beim-fruehstueck.svg"
+}

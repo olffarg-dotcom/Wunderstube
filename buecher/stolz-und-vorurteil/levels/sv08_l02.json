@@ -1,0 +1,85 @@
+{
+ "id": "sv08_l02",
+ "kapitel": 8,
+ "kapitelTitel": "Zurück in Longbourn",
+ "level": 2,
+ "titel": "Was Jane erfahren darf",
+ "buch": "Stolz und Vorurteil (Jane Austen)",
+ "bild": "buecher/stolz-und-vorurteil/bilder/sv08_02_was-jane-erfahren-darf.svg",
+ "szene": "Am nächsten Morgen kann Elizabeth nicht länger warten. Sie erzählt Jane von Mr. Darcys Antrag. Jane tut er sofort leid. Dann erzählt Elizabeth, was der Brief über Mr. Wickham verrät. Jane ist entsetzt und möchte am liebsten beide für gut halten. „Das geht nicht“, sagt Elizabeth. Eines aber verschweigt sie: dass Mr. Bingley Jane wirklich geliebt hat und Mr. Darcy die beiden getrennt hat. Sollen sie die Nachbarn vor Mr. Wickham warnen? Nein, beschließen sie. Niemand würde ihnen glauben, und er zieht ja bald fort.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was erzählt Elizabeth, und was nicht?",
+   "frage": "Was tut Jane als Erstes?",
+   "optionen": [
+    {
+     "text": "Sie bedauert Mr. Darcy",
+     "richtig": true
+    },
+    {
+     "text": "Sie lacht ihn aus"
+    },
+    {
+     "text": "Sie schreibt ihm einen Brief"
+    }
+   ],
+   "tipps": [
+    "† Jane denkt zuerst an den, der abgewiesen wurde."
+   ],
+   "notiz": "»Der eine hat die ganze Güte bekommen und der andere ihren ganzen Anschein«, sagt Elizabeth über Mr. Darcy und Mr. Wickham. Und dann beschließt sie: »Vorläufig sage ich nichts davon.«"
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was erzählt Elizabeth, und was nicht?",
+   "frage": "Was verschweigt Elizabeth ihrer Schwester?",
+   "optionen": [
+    {
+     "text": "dass Mr. Bingley sie wirklich geliebt hat",
+     "richtig": true
+    },
+    {
+     "text": "dass sie in Kent war"
+    },
+    {
+     "text": "dass Lydia einen Hut gekauft hat"
+    }
+   ],
+   "tipps": [
+    "† Es würde Jane sehr traurig machen."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was erzählt Elizabeth, und was nicht?",
+   "frage": "Was tun sie mit dem Wissen über Mr. Wickham?",
+   "optionen": [
+    {
+     "text": "Sie behalten es für sich",
+     "richtig": true
+    },
+    {
+     "text": "Sie erzählen es in ganz Meryton"
+    },
+    {
+     "text": "Sie schreiben es an die Zeitung"
+    }
+   ],
+   "tipps": [
+    "† Würden die Nachbarn ihnen glauben?"
+   ]
+  }
+ ],
+ "aufloesung": "Nun war Elizabeth leichter ums Herz. Aber Jane war nicht glücklich, das sah sie jeden Tag. Sie dachte noch immer an Mr. Bingley. Ihre Mutter machte es nicht besser. Laut klagte sie überall über den jungen Mann, der ihre Tochter so schlecht behandelt hatte.",
+ "belohnung": {
+  "ep": 100,
+  "perlen": 10,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Ein schwieriges Geheimnis",
+  "text": "Mr. Darcy hat Elizabeth Georgianas Geschichte anvertraut. Soll sie schweigen oder warnen? Beides hat gute Gründe. Die Schwestern wissen in diesem Augenblick nicht, was daraus wird†."
+ },
+ "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv08_02b_elizabeth-behaelt-etwas-fuer-sich.svg"
+}

@@ -1,0 +1,73 @@
+{
+ "id": "sv02_l04",
+ "kapitel": 2,
+ "kapitelTitel": "Zu Gast in Netherfield",
+ "level": 4,
+ "titel": "Mrs. Bennet macht Besuch",
+ "buch": "Stolz und Vorurteil (Jane Austen)",
+ "bild": "buecher/stolz-und-vorurteil/bilder/sv02_04_mrs-bennet-zu-besuch.svg",
+ "szene": "Mrs. Bennet kommt mit Kitty und Lydia, um nach Jane zu sehen. Jane geht es besser, aber das behält sie für sich. „Sie ist viel zu krank für die Heimreise“, sagt sie laut und schaut sich zufrieden um. Was für ein reizendes Zimmer! Dann streitet sie mit Mr. Darcy, ob auf dem Land genug los ist. „Wir verkehren mit vierundzwanzig Familien!“, ruft sie. Caroline grinst. Elizabeth wird rot. Kitty und Lydia flüstern die ganze Zeit. Dann tritt Lydia vor: „Mr. Bingley, Sie haben uns einen Ball versprochen!“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Finde fünf Leute im Frühstückszimmer.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "Mrs. Bennet mit erhobenem Zeigefinger",
+     "x": 50,
+     "y": 46,
+     "r": 12
+    },
+    {
+     "id": "z2",
+     "name": "Caroline lächelt spöttisch",
+     "x": 82,
+     "y": 38,
+     "r": 9
+    },
+    {
+     "id": "z3",
+     "name": "Elizabeth mit roten Wangen",
+     "x": 22,
+     "y": 44,
+     "r": 10
+    },
+    {
+     "id": "z4",
+     "name": "Die flüsternde Kitty",
+     "x": 26,
+     "y": 74,
+     "r": 11
+    },
+    {
+     "id": "z5",
+     "name": "Mr. Darcy wendet sich ab",
+     "x": 80,
+     "y": 66,
+     "r": 11
+    }
+   ],
+   "stoerer": [],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Hier ist nichts Gesuchtes.",
+   "tipps": [
+    "† Kitty steckt den Kopf mit Lydia zusammen. Mr. Darcy hat genug gehört und dreht sich weg."
+   ],
+   "notiz": "Mrs. Bennet hat eine klare Meinung über Leute wie Mr. Darcy: »wer sich für sehr wichtig hält und nie den Mund aufmacht, der hat die Sache gründlich missverstanden«. Damit meint sie die gute Erziehung. Sie selbst macht den Mund sehr oft auf."
+  }
+ ],
+ "aufloesung": "Mr. Bingley lachte. „Sobald Jane gesund ist, dürfen Sie selbst den Tag bestimmen“, versprach er. Lydia war zufrieden, Mrs. Bennet war selig. Dann fuhr der Wagen ab. Elizabeth lief schnell hinauf zu Jane. Was nun unten über ihre Familie geredet wurde, wollte sie gar nicht wissen.",
+ "belohnung": {
+  "ep": 110,
+  "perlen": 11,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Fremdschämen",
+  "text": "Elizabeth wird rot, obwohl sie gar nichts getan hat. Das passiert fast allen, wenn sich ihre Familie vor anderen danebenbenimmt. Das Gefühl zeigt, dass einem diese Menschen wichtig sind."
+ },
+ "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv02_04b_lydia-fordert-einen-ball.svg"
+}

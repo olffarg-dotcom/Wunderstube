@@ -1,0 +1,100 @@
+{
+ "id": "sv09_l02",
+ "kapitel": 9,
+ "kapitelTitel": "Pemberley",
+ "level": 2,
+ "titel": "Was die Haushälterin erzählt",
+ "buch": "Stolz und Vorurteil (Jane Austen)",
+ "bild": "buecher/stolz-und-vorurteil/bilder/sv09_02_was-die-haushaelterin-erzaehlt.svg",
+ "szene": "Über dem Kamin hängen kleine Bilder. Eines zeigt Mr. Wickham. „Der ist leider sehr wild geworden“, sagt Mrs. Reynolds. Dann zeigt sie auf Mr. Darcy und strahlt. „Ich kenne ihn, seit er vier Jahre alt war. Nie habe ich ein böses Wort von ihm gehört.“ Er helfe den Armen, sagt sie, und für seine Schwester tue er alles. Elizabeth staunt. In Meryton klang das ganz anders! Dort hieß es, er sei stolz und unangenehm, niemand möge ihn, und den armen Mr. Wickham habe er ungerecht behandelt.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Zwei Meinungen über Mr. Darcy. Wer sagt was?",
+   "tafeln": [
+    {
+     "id": "t1",
+     "name": "Das sagt die Haushälterin"
+    },
+    {
+     "id": "t2",
+     "name": "Das sagt man in Meryton"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Nie ein böses Wort",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Er hilft den Armen",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Er tut alles für seine Schwester",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Er ist stolz und unangenehm",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Niemand mag ihn",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Er behandelt Wickham ungerecht",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Mrs. Reynolds kennt ihn, seit er vier war. In Meryton kennt man ihn kaum."
+   ],
+   "notiz": "»Ich habe in meinem ganzen Leben kein böses Wort von ihm gehört, und ich kenne ihn, seit er vier Jahre alt war«, sagt Mrs. Reynolds. Elizabeth überlegt: »Welches Lob ist wertvoller als das eines verständigen Dieners?«"
+  }
+ ],
+ "aufloesung": "Oben in der Galerie blieb Elizabeth vor einem großen Bild stehen. Mr. Darcy lächelte darauf, wie er sie manchmal angesehen hatte. Lange schaute sie hin. Dann ging sie noch einmal zurück. Wie viele Menschen hingen von ihm ab, und keiner klagte! Vielleicht hatte sie ihn nie richtig gekannt.",
+ "belohnung": {
+  "ep": 100,
+  "perlen": 10,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Wer weiß es am besten?",
+  "text": "In Meryton kannten die Leute Mr. Darcy ein paar Wochen, Mrs. Reynolds kennt ihn seit zwanzig Jahren. Wer etwas über einen Menschen wissen will, fragt am besten die, die täglich mit ihm zu tun haben. Das steht so ähnlich im Buch."
+ },
+ "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv09_02b_das-bild-in-der-galerie.svg"
+}

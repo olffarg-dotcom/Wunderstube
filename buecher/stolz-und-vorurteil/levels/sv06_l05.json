@@ -1,0 +1,100 @@
+{
+ "id": "sv06_l05",
+ "kapitel": 6,
+ "kapitelTitel": "Bei Lady Catherine",
+ "level": 5,
+ "titel": "Was der Oberst verrät",
+ "buch": "Stolz und Vorurteil (Jane Austen)",
+ "bild": "buecher/stolz-und-vorurteil/bilder/sv06_05_was-der-oberst-verraet.svg",
+ "szene": "Elizabeth trifft den Oberst im Park. „Darcy hat neulich einen Freund gerettet“, erzählt er stolz. „Der wollte eine unkluge Heirat eingehen. Ich vermute, es war Bingley.“ Elizabeth bleibt fast das Herz stehen. „Warum hat er sich eingemischt?“, fragt sie. „Es gab starke Einwände gegen die Dame“, sagt der Oberst. Welche, weiß er nicht. Elizabeth denkt an Jane. An ihr gibt es nichts auszusetzen! Bestimmt störte Mr. Darcy, dass ein Onkel Anwalt auf dem Land ist und der andere Kaufmann in London.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Was weiß der Oberst, und was denkt sich Elizabeth?",
+   "tafeln": [
+    {
+     "id": "t1",
+     "name": "Das sagt der Oberst"
+    },
+    {
+     "id": "t2",
+     "name": "Das vermutet Elizabeth"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Darcy hat einen Freund gerettet",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Es gab starke Einwände gegen die Dame",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Der Freund war wohl Bingley",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Die Dame war Jane",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Ihn störte der Onkel vom Land",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Ihn störte der Onkel mit dem Geschäft",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 3,
+   "tipps": [
+    "† Den Namen der Dame und die Gründe kennt der Oberst nicht."
+   ],
+   "notiz": "Der Oberst erzählt, Darcy beglückwünsche sich dazu, »kürzlich einen Freund vor den Unannehmlichkeiten einer höchst unklugen Heirat bewahrt zu haben«. Elizabeth ist empört: »Gegen Jane selbst«, ruft sie, »kann es unmöglich einen Einwand geben«."
+  }
+ ],
+ "aufloesung": "Auf ihrem Zimmer weinte Elizabeth vor Zorn. Mr. Darcy war also schuld an Janes Kummer! Bald tat ihr der Kopf weh. Am Abend waren alle in Rosings eingeladen, doch Elizabeth blieb zu Hause. Heute wollte sie Mr. Darcy auf keinen Fall sehen.",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 12,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Gehört und vermutet",
+  "text": "Der Oberst nennt keinen Namen und sagt selbst, dass er nur vermutet. Elizabeth zieht daraus Schlüsse. Einer davon stimmt, die anderen muss sie erst noch prüfen. Gute Detektive halten beides auseinander†."
+ },
+ "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv06_05b_elizabeth-bleibt-zu-hause.svg"
+}

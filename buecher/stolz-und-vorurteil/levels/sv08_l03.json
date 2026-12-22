@@ -1,0 +1,90 @@
+{
+ "id": "sv08_l03",
+ "kapitel": 8,
+ "kapitelTitel": "Zurück in Longbourn",
+ "level": 3,
+ "titel": "Warnung an den Vater",
+ "buch": "Stolz und Vorurteil (Jane Austen)",
+ "bild": "buecher/stolz-und-vorurteil/bilder/sv08_03_warnung-an-den-vater.svg",
+ "szene": "Lydia tanzt durchs Haus. Mrs. Forster, die junge Frau des Obersts, nimmt sie mit nach Brighton! Kitty weint vor Neid. Elizabeth geht heimlich zu ihrem Vater. Er sitzt in seiner Bibliothek und schmunzelt. „Lydia gibt sonst keine Ruhe“, sagt er. Elizabeth aber ist es ernst. Lydias wildes Benehmen fällt überall auf und schadet allen Schwestern. In Brighton sind die Verlockungen noch größer als hier. Und wenn der Vater sie nicht bremst, wird es bald niemand mehr können. „Sie sind ihr Vater“, denkt sie. „Bitte, tun Sie etwas!“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "ueberzeugen",
+   "aufgabe": "Warne den Vater wie Elizabeth.",
+   "gegenueber": "Mr. Bennet",
+   "anzeige": "Mr. Bennet†",
+   "stufen": [
+    "belustigt†",
+    "aufmerksam†",
+    "ernst†"
+   ],
+   "reaktion": "† Mr. Bennet blättert weiter in seinem Buch.",
+   "runden": [
+    {
+     "einwand": "Hat Lydia dir etwa einen Verehrer vergrault?",
+     "karten": [
+      {
+       "text": "Nein. Ihr Benehmen schadet uns allen.",
+       "richtig": true
+      },
+      {
+       "text": "† Ja, mindestens zwanzig."
+      },
+      {
+       "text": "† Das verrate ich nur Kitty."
+      }
+     ],
+     "antwort": "† Mr. Bennet legt sein Buch weg."
+    },
+    {
+     "einwand": "In Brighton wird sie merken, wie unwichtig sie ist.",
+     "karten": [
+      {
+       "text": "Dort sind die Verlockungen viel größer als zu Hause.",
+       "richtig": true
+      },
+      {
+       "text": "† Dann fahre ich auch hin."
+      },
+      {
+       "text": "† Dort regnet es immer."
+      }
+     ],
+     "antwort": "† Mr. Bennet hört auf zu schmunzeln."
+    },
+    {
+     "einwand": "Was soll ich denn tun?",
+     "karten": [
+      {
+       "text": "Zügeln Sie Lydia, solange es noch geht.",
+       "richtig": true
+      },
+      {
+       "text": "† Kaufen Sie ihr noch einen Hut."
+      },
+      {
+       "text": "† Lesen Sie einfach weiter."
+      }
+     ],
+     "antwort": "† Mr. Bennet nimmt ihre Hand."
+    }
+   ],
+   "tipps": [
+    "† Drei Gründe: Es schadet allen, Brighton ist gefährlicher, und bald ist es zu spät."
+   ],
+   "notiz": "»Verzeihen Sie mir, aber ich muss offen sprechen«, sagt Elizabeth. Der Vater antwortet: »Wir werden in Longbourn keine Ruhe haben, wenn Lydia nicht nach Brighton fährt. Also lass sie fahren.«"
+  }
+ ],
+ "aufloesung": "Mr. Bennet nahm liebevoll ihre Hand. „Beunruhige dich nicht“, sagte er. Aber er blieb dabei: Lydia durfte fahren. Sonst hätte es zu Hause keinen Frieden gegeben, und Oberst Forster werde schon auf sie aufpassen. Enttäuscht ging Elizabeth hinaus. Sie hatte getan, was sie konnte.",
+ "belohnung": {
+  "ep": 110,
+  "perlen": 11,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Brighton",
+  "text": "Brighton war ein kleiner Fischerort, bis die Reichen das Baden im Meer entdeckten. Der Prinz von Wales baute sich dort sogar ein Schloss. Im Sommer lagerten Soldaten in der Nähe."
+ },
+ "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv08_03b_lydia-darf-fahren.svg"
+}

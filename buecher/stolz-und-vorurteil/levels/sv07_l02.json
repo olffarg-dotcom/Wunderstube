@@ -1,0 +1,90 @@
+{
+ "id": "sv07_l02",
+ "kapitel": 7,
+ "kapitelTitel": "Der Brief",
+ "level": 2,
+ "titel": "Der erste Antrag",
+ "buch": "Stolz und Vorurteil (Jane Austen)",
+ "bild": "buecher/stolz-und-vorurteil/bilder/sv07_02_der-erste-antrag.svg",
+ "szene": "Mr. Darcy will Elizabeth heiraten! Aber er sagt auch, wie tief ihre Familie unter ihm steht. Er habe sich mit aller Vernunft gewehrt. Und er ist sicher, dass sie ja sagt. Da wird Elizabeth zornig. Danken kann sie ihm nicht, denn um seine gute Meinung hat sie nie gebeten. Dann nennt sie ihre Gründe. Er hat Jane und Mr. Bingley getrennt. Er hat Mr. Wickham um sein Geld gebracht. Und selbst wenn er freundlicher gefragt hätte: Er ist der letzte Mann, den sie heiraten würde.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "ueberzeugen",
+   "aufgabe": "Antworte Mr. Darcy wie Elizabeth.",
+   "gegenueber": "Mr. Darcy",
+   "anzeige": "Mr. Darcy†",
+   "stufen": [
+    "siegessicher†",
+    "gekränkt†",
+    "erschüttert†"
+   ],
+   "reaktion": "† Mr. Darcy wartet ungeduldig.",
+   "runden": [
+    {
+     "einwand": "Ich hoffe, Sie nehmen meine Hand an.",
+     "karten": [
+      {
+       "text": "Ich kann Ihnen nicht danken. Ich habe nie um Ihre gute Meinung gebeten.",
+       "richtig": true
+      },
+      {
+       "text": "† Ja, wenn Sie mir Pemberley schenken."
+      },
+      {
+       "text": "† Fragen Sie bitte zuerst Mr. Collins."
+      }
+     ],
+     "antwort": "† Mr. Darcy wird blass."
+    },
+    {
+     "einwand": "Warum weisen Sie mich so unhöflich ab?",
+     "karten": [
+      {
+       "text": "Sie haben das Glück meiner Schwester zerstört.",
+       "richtig": true
+      },
+      {
+       "text": "† Weil Sie so schlecht tanzen."
+      },
+      {
+       "text": "† Weil ich Kopfschmerzen habe."
+      }
+     ],
+     "antwort": "† Mr. Darcy bleibt mitten im Zimmer stehen."
+    },
+    {
+     "einwand": "So denken Sie also von mir?",
+     "karten": [
+      {
+       "text": "Ja. Sie sind der letzte Mann, den ich heiraten würde.",
+       "richtig": true
+      },
+      {
+       "text": "† Nein, das war nur ein Scherz."
+      },
+      {
+       "text": "† Fragen Sie mich morgen noch einmal."
+      }
+     ],
+     "antwort": "† Mr. Darcy greift nach seinem Hut."
+    }
+   ],
+   "tipps": [
+    "† Erst sagt sie, warum sie nicht dankt. Dann nennt sie Jane. Zuletzt sagt sie ihm, was sie von ihm hält."
+   ],
+   "notiz": "Elizabeth sagt, sie habe schnell gefühlt, »dass Sie der letzte Mann auf der Welt sind, zu dessen Heirat man mich je bewegen könnte«. Am meisten trifft ihn aber ein anderer Satz: »wenn Sie sich mehr wie ein Gentleman benommen hätten.« Merke ihn dir gut."
+  }
+ ],
+ "aufloesung": "Mr. Darcy war blass geworden. „Sie haben genug gesagt, Madam“, antwortete er und ging hastig hinaus. Die Haustür fiel zu. Elizabeth setzte sich hin und weinte eine halbe Stunde lang. Mr. Darcy liebte sie! Seit Monaten! Und trotzdem war er doch der stolzeste und ungerechteste Mensch der Welt. Oder nicht?",
+ "belohnung": {
+  "ep": 100,
+  "perlen": 10,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Ein mutiges Nein",
+  "text": "Mr. Darcy hat zehntausend Pfund im Jahr. Fast jede Familie hätte Elizabeth gedrängt, ja zu sagen. Sie sagt trotzdem nein, weil sie ihn nicht achten kann. Das war damals sehr mutig."
+ },
+ "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv07_02b_elizabeth-weint.svg"
+}

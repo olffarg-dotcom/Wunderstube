@@ -1,0 +1,125 @@
+{
+ "id": "sv08_l05",
+ "kapitel": 8,
+ "kapitelTitel": "Zurück in Longbourn",
+ "level": 5,
+ "titel": "Reise nach Norden",
+ "buch": "Stolz und Vorurteil (Jane Austen)",
+ "bild": "buecher/stolz-und-vorurteil/bilder/sv08_05_reise-nach-norden.svg",
+ "szene": "Der Sommer wird schöner! Onkel und Tante Gardiner holen Elizabeth zu einer Reise ab. Ihre vier Kinder bleiben bei Jane. Für die Seen reicht die Zeit leider nicht, aber für Derbyshire. Von Longbourn geht es zuerst nach Oxford. Dann sehen sie das Schloss Warwick und die alte Burg Kenilworth. Weiter fahren sie über Birmingham bis in das Städtchen Lambton, wo die Tante früher gewohnt hat. Und ganz in der Nähe liegt Pemberley, Mr. Darcys Haus. Elizabeth erschrickt. Was, wenn er zu Hause ist?",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Führe die Kutsche nach Norden.",
+   "breite": 7,
+   "hoehe": 10,
+   "wegpunkte": [
+    {
+     "x": 5,
+     "y": 9,
+     "name": "Longbourn"
+    },
+    {
+     "x": 1,
+     "y": 8,
+     "name": "Oxford"
+    },
+    {
+     "x": 3,
+     "y": 6,
+     "name": "Warwick"
+    },
+    {
+     "x": 1,
+     "y": 4,
+     "name": "Kenilworth"
+    },
+    {
+     "x": 4,
+     "y": 3,
+     "name": "Birmingham"
+    },
+    {
+     "x": 5,
+     "y": 0,
+     "name": "Lambton"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 3,
+     "y": 7,
+     "kurz": "S",
+     "name": "Tiefer Schlamm†"
+    },
+    {
+     "x": 4,
+     "y": 7,
+     "kurz": "S",
+     "name": "Tiefer Schlamm†"
+    },
+    {
+     "x": 5,
+     "y": 7,
+     "kurz": "S",
+     "name": "Tiefer Schlamm†"
+    },
+    {
+     "x": 1,
+     "y": 6,
+     "kurz": "F",
+     "name": "Fluss ohne Brücke†"
+    },
+    {
+     "x": 1,
+     "y": 5,
+     "kurz": "F",
+     "name": "Fluss ohne Brücke†"
+    },
+    {
+     "x": 2,
+     "y": 5,
+     "kurz": "F",
+     "name": "Fluss ohne Brücke†"
+    },
+    {
+     "x": 4,
+     "y": 1,
+     "kurz": "W",
+     "name": "Dichter Wald†"
+    },
+    {
+     "x": 5,
+     "y": 1,
+     "kurz": "W",
+     "name": "Dichter Wald†"
+    },
+    {
+     "x": 4,
+     "y": 2,
+     "kurz": "W",
+     "name": "Dichter Wald†"
+    }
+   ],
+   "zuglimitPuffer": 5,
+   "rasterHinweis": "† Lage frei gezeichnet",
+   "tipps": [
+    "† Fahre unter dem Schlamm entlang. Den Wald vor Lambton umgehst du rechts."
+   ],
+   "minZuege": 23,
+   "notiz": "»Mein Liebes, möchtest du nicht gern einen Ort sehen, von dem du so viel gehört hast?«, fragt die Tante. Am Ende heißt es: »Nach Pemberley also sollte es gehen.«"
+  }
+ ],
+ "aufloesung": "„Möchtest du Pemberley nicht gern sehen?“, fragte die Tante. Elizabeth behauptete, sie habe genug von großen Häusern. Heimlich fragte sie am Abend das Zimmermädchen, ob die Familie da sei. Nein, zum Glück nicht! Da sagte Elizabeth am nächsten Morgen ganz gleichgültig, sie habe nichts dagegen.",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 12,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Häuser besichtigen",
+  "text": "Schon damals fuhren Reisende zu großen Landsitzen und schauten sie an. Man fragte an der Tür, und die Haushälterin führte herum. Dafür bekam sie ein Trinkgeld."
+ },
+ "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv08_05b_nach-pemberley.svg"
+}

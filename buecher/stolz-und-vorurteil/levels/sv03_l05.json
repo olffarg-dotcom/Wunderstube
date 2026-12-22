@@ -1,0 +1,85 @@
+{
+ "id": "sv03_l05",
+ "kapitel": 3,
+ "kapitelTitel": "Mr. Collins und Mr. Wickham",
+ "level": 5,
+ "titel": "Jane gibt keinem die Schuld",
+ "buch": "Stolz und Vorurteil (Jane Austen)",
+ "bild": "buecher/stolz-und-vorurteil/bilder/sv03_05_jane-gibt-keinem-die-schuld.svg",
+ "szene": "Am nächsten Tag erzählt Elizabeth alles ihrer Schwester. Jane ist erschrocken. „Bestimmt sind beide getäuscht worden“, sagt sie. „Es muss ein Irrtum sein.“ Mr. Darcy ist Mr. Bingleys bester Freund. Wie kann er da so gemein sein? Elizabeth lacht. „Mr. Wickham hat Namen genannt und Tatsachen“, sagt sie. „Und man sieht ihm die Wahrheit im Gesicht an!“ Jane bleibt dabei: „Man weiß nicht, was man denken soll.“ Da kommt Besuch. Mr. Bingley lädt alle zu einem Ball ein, am Dienstag in Netherfield!",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Wem soll man glauben?",
+   "frage": "Was glaubt Jane?",
+   "optionen": [
+    {
+     "text": "Es muss ein Irrtum sein.",
+     "richtig": true
+    },
+    {
+     "text": "Mr. Wickham lügt."
+    },
+    {
+     "text": "Mr. Darcy ist ein Dieb."
+    }
+   ],
+   "tipps": [
+    "† Jane denkt von niemandem schlecht."
+   ],
+   "notiz": "»Lach, so viel du willst, du wirst mir meine Meinung nicht weglachen«, sagt Jane. Elizabeth antwortet: »Entschuldige, man weiß ganz genau, was man denken soll.« Eine von beiden wird sich später an dieses Gespräch erinnern."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Wem soll man glauben?",
+   "frage": "Warum glaubt Elizabeth Mr. Wickham?",
+   "optionen": [
+    {
+     "text": "Man sieht ihm die Wahrheit im Gesicht an, findet sie.",
+     "richtig": true
+    },
+    {
+     "text": "Mr. Darcy hat alles zugegeben."
+    },
+    {
+     "text": "Er hat ihr einen Beweis gezeigt."
+    }
+   ],
+   "tipps": [
+    "† Einen Beweis hat Elizabeth nicht. Worauf verlässt sie sich?"
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Wem soll man glauben?",
+   "frage": "Wozu lädt Mr. Bingley ein?",
+   "optionen": [
+    {
+     "text": "zu einem Ball",
+     "richtig": true
+    },
+    {
+     "text": "zu einer Hochzeit"
+    },
+    {
+     "text": "zur Jagd"
+    }
+   ],
+   "tipps": [
+    "† Am Dienstag wird in Netherfield getanzt."
+   ]
+  }
+ ],
+ "aufloesung": "Nun redeten alle nur noch vom Ball. Elizabeth wollte den halben Abend mit Mr. Wickham tanzen. „Darf ich Sie um die ersten beiden Tänze bitten?“, fragte da Mr. Collins. Ausgerechnet er! Sie musste ja sagen. Und zum ersten Mal kam ihr ein Verdacht: Suchte er etwa sie als Pfarrersfrau aus?",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 12,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Was heißt Vorurteil?",
+  "text": "Ein Vorurteil ist ein Urteil, das man fällt, bevor man genug weiß. Es kann gegen jemanden sprechen oder auch für ihn. Elizabeth hat gleich zwei: eins gegen Mr. Darcy und eins für Mr. Wickham."
+ },
+ "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv03_05b_die-ersten-beiden-taenze.svg"
+}

@@ -1,0 +1,82 @@
+{
+ "id": "sv10_l05",
+ "kapitel": 10,
+ "kapitelTitel": "Lydia ist fort",
+ "level": 5,
+ "titel": "Mr. Gardiners Bedingungen",
+ "buch": "Stolz und Vorurteil (Jane Austen)",
+ "bild": "buecher/stolz-und-vorurteil/bilder/sv10_05_mr-gardiners-bedingungen.svg",
+ "szene": "Ein Eilbote bringt einen Brief von Onkel Gardiner. Lydia ist gefunden, und Mr. Wickham wird sie heiraten! Aber er stellt Bedingungen. Der Vater soll Lydia jedes Jahr hundert Pfund geben. Und nach dem Tod der Eltern soll sie ihren Anteil am Erbe bekommen. Mehr nicht? Mr. Bennet wird misstrauisch. Mr. Wickham hat doch so viele Schulden! Die bezahlt jemand anders. Auch das neue Offizierspatent, mit dem er Offizier im Norden werden kann, bezahlt jemand anders. „Das muss mein Onkel gewesen sein“, sagt Elizabeth. Stimmt das?",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Wer bezahlt was?",
+   "tafeln": [
+    {
+     "id": "t1",
+     "name": "Das zahlt der Vater"
+    },
+    {
+     "id": "t2",
+     "name": "Das zahlt jemand anders"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Hundert Pfund im Jahr",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Lydias Anteil am Erbe",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Wickhams Schulden",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Das neue Offizierspatent",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 4,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Der Vater zahlt nur, was in den Bedingungen steht. Das ist nicht viel."
+   ],
+   "notiz": "»Ich schäme mich nur, dass er so wenig verlangt«, sagt Mr. Bennet. Und er rechnet: »Wickham ist ein Narr, wenn er sie auch nur einen Heller unter zehntausend Pfund nimmt«."
+  }
+ ],
+ "aufloesung": "Mrs. Bennet sprang aus dem Bett. „Meine liebe Lydia! Mit sechzehn verheiratet!“ Alle Sorgen waren vergessen, und sie dachte nur noch an Hochzeitskleider. Mr. Bennet aber sagte: „Kein Kleid bekommt sie von mir.“ Elizabeth war erleichtert und traurig zugleich. Glücklich konnte Lydia mit diesem Mann nicht werden.",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 12,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Warum musste Lydia ihn heiraten?",
+  "text": "Heute würde man sagen: Bloß nicht! Damals schien eine Heirat der einzige Weg, damit Lydia und ihre Schwestern nicht gemieden wurden. Ob sie mit ihm glücklich wird, fragte kaum jemand. Elizabeth schon."
+ },
+ "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv10_05b_mrs-bennet-ist-gesund.svg"
+}

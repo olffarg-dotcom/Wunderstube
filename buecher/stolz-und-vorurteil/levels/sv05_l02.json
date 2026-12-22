@@ -1,0 +1,100 @@
+{
+ "id": "sv05_l02",
+ "kapitel": 5,
+ "kapitelTitel": "Abreise ohne Abschied",
+ "level": 2,
+ "titel": "Charlotte entscheidet sich",
+ "buch": "Stolz und Vorurteil (Jane Austen)",
+ "bild": "buecher/stolz-und-vorurteil/bilder/sv05_02_charlotte-entscheidet-sich.svg",
+ "szene": "Drei Tage ist es her, dass Mr. Collins um Elizabeth warb. Nun hat er wieder einen Antrag gemacht, und Charlotte Lucas hat ja gesagt! Elizabeth ist entsetzt. „Verlobt mit Mr. Collins? Unmöglich!“ Charlotte bleibt ruhig. „Ich bin nicht romantisch“, sagt sie. Sie ist siebenundzwanzig, hat kein Vermögen und wünscht sich ein eigenes, behagliches Zuhause. Elizabeth würde niemals ohne Liebe heiraten. Sie hat Mr. Collins ausgelacht und abgewiesen. Lieber lebt sie mit einer ungewissen Zukunft als mit einem Mann, den sie nicht achten kann.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Zwei Freundinnen, zwei Meinungen. Wer denkt so?",
+   "tafeln": [
+    {
+     "id": "t1",
+     "name": "Charlotte"
+    },
+    {
+     "id": "t2",
+     "name": "Elizabeth"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Sagt ja zum Antrag",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Ist nicht romantisch",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Wünscht sich ein eigenes Zuhause",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Sagt nein zum Antrag",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Heiratet nur aus Liebe",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Nimmt eine ungewisse Zukunft in Kauf",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 3,
+   "tipps": [
+    "† Charlotte sagt ja, Elizabeth hat nein gesagt. Warum tun sie das?"
+   ],
+   "notiz": "»Ich bin nicht romantisch, das weißt du. Ich war es nie. Ich verlange nur ein behagliches Zuhause«, erklärt Charlotte. Elizabeth hatte zuerst gerufen: »Verlobt mit Mr. Collins! Meine liebe Charlotte, unmöglich!«"
+  }
+ ],
+ "aufloesung": "Lange dachte Elizabeth über Charlotte nach. Sie verstand ihre Freundin nicht und hatte Angst, dass sie unglücklich wird. Beide spürten, dass sie sich nie mehr alles erzählen würden. Aber Charlotte hatte gut überlegt. Sie wusste genau, wen sie nahm und warum.",
+ "belohnung": {
+  "ep": 100,
+  "perlen": 10,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Warum heiraten?",
+  "text": "Eine Tochter aus gutem Haus durfte damals kaum einen Beruf ergreifen. Wer kein Geld hatte und nicht heiratete, musste bei Eltern oder Brüdern leben. Für viele Frauen war die Ehe darum auch eine Frage der Sicherheit."
+ },
+ "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv05_02b_mr-collins-schleicht-davon.svg"
+}

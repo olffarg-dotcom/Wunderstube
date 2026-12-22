@@ -1,0 +1,85 @@
+{
+ "id": "sv11_l01",
+ "kapitel": 11,
+ "kapitelTitel": "Wer hat geholfen?",
+ "level": 1,
+ "titel": "Lydia verplappert sich",
+ "buch": "Stolz und Vorurteil (Jane Austen)",
+ "bild": "buecher/stolz-und-vorurteil/bilder/sv11_01_lydia-verplappert-sich.svg",
+ "szene": "Lydia ist verheiratet und kommt zu Besuch. Kein bisschen verlegen läuft sie herein und zeigt jedem ihren Ring. „Jane, jetzt sitze ich vor dir“, ruft sie, „denn ich bin eine verheiratete Frau!“ Dann erzählt sie von der Hochzeit in London. Der Onkel hätte sie fast verspätet zur Kirche gebracht. „Aber das hätte nichts gemacht“, sagt sie, „Mr. Darcy hätte es genauso gut machen können.“ Elizabeth fährt hoch. Mr. Darcy? Lydia schlägt die Hand vor den Mund. „Oh! Das sollte doch geheim bleiben!“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was rutscht Lydia heraus?",
+   "frage": "Was zeigt Lydia jedem?",
+   "optionen": [
+    {
+     "text": "ihren Ring",
+     "richtig": true
+    },
+    {
+     "text": "ihren Hut"
+    },
+    {
+     "text": "ihren Hund"
+    }
+   ],
+   "tipps": [
+    "† Sie trägt ihn an der Hand."
+   ],
+   "notiz": "»Davon hätte ich kein Wort sagen dürfen. Ich habe es ihnen so fest versprochen!«, ruft Lydia. Elizabeth bleibt höflich, »obwohl sie vor Neugier brannte«."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was rutscht Lydia heraus?",
+   "frage": "Wer war auch bei der Hochzeit?",
+   "optionen": [
+    {
+     "text": "Mr. Darcy",
+     "richtig": true
+    },
+    {
+     "text": "Mr. Bingley"
+    },
+    {
+     "text": "Mr. Collins"
+    }
+   ],
+   "tipps": [
+    "† Bei seinem Namen fährt Elizabeth hoch."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was rutscht Lydia heraus?",
+   "frage": "Warum erschrickt Lydia?",
+   "optionen": [
+    {
+     "text": "Sie hat ein Geheimnis verraten",
+     "richtig": true
+    },
+    {
+     "text": "Sie hat ihren Ring verloren"
+    },
+    {
+     "text": "Sie hat sich verschluckt"
+    }
+   ],
+   "tipps": [
+    "† Warum schlägt sie die Hand vor den Mund?"
+   ]
+  }
+ ],
+ "aufloesung": "Elizabeth konnte an nichts anderes mehr denken. Mr. Darcy bei Lydias Hochzeit! Ausgerechnet er, der Mr. Wickham verabscheute! Was hatte er dort zu suchen? Sie fragte Lydia nicht weiter aus, denn das wäre unfein gewesen. Aber sie schrieb sofort einen Brief an die Tante.",
+ "belohnung": {
+  "ep": 100,
+  "perlen": 10,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Wer sitzt wo?",
+  "text": "Bei Tisch ging es damals streng nach Rang. Eine verheiratete Frau kam vor ihren unverheirateten Schwestern, auch wenn sie die Jüngste war. Darum schiebt Lydia Jane einfach vom Platz."
+ },
+ "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv11_01b_brief-an-die-tante.svg"
+}

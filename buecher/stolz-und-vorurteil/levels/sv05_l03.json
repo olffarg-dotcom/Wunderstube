@@ -1,0 +1,85 @@
+{
+ "id": "sv05_l03",
+ "kapitel": 5,
+ "kapitelTitel": "Abreise ohne Abschied",
+ "level": 3,
+ "titel": "Neuigkeit im Hause Bennet",
+ "buch": "Stolz und Vorurteil (Jane Austen)",
+ "bild": "buecher/stolz-und-vorurteil/bilder/sv05_03_neuigkeit-im-hause-bennet.svg",
+ "szene": "Sir William Lucas kommt feierlich ins Wohnzimmer. Er verkündet, dass seine Tochter Charlotte Mr. Collins heiratet. „Großer Gott!“, platzt Lydia heraus. „Wissen Sie denn nicht, dass Mr. Collins Lizzy heiraten will?“ Mrs. Bennet glaubt kein Wort. Dann glaubt sie es doch und schimpft. Elizabeth ist schuld an allem! Und eines Tages wird Charlotte hier in Longbourn die Hausherrin sein! Nur Mr. Bennet freut sich. Er hielt Charlotte immer für vernünftig. Nun findet er sie so töricht wie seine Frau. Das beruhigt ihn.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Wer sagt was zu der Verlobung?",
+   "frage": "Was glaubt Lydia?",
+   "optionen": [
+    {
+     "text": "Mr. Collins will Elizabeth heiraten",
+     "richtig": true
+    },
+    {
+     "text": "Sir William will verreisen"
+    },
+    {
+     "text": "Charlotte will Lehrerin werden"
+    }
+   ],
+   "tipps": [
+    "† Lydia platzt damit heraus, bevor sie nachdenkt."
+   ],
+   "notiz": "»Großer Gott! Sir William, wie können Sie nur so eine Geschichte erzählen?«, ruft Lydia. Mr. Bennet findet Charlotte »ebenso töricht« wie seine Frau »und törichter als seine Tochter«."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Wer sagt was zu der Verlobung?",
+   "frage": "Wem gibt Mrs. Bennet die Schuld?",
+   "optionen": [
+    {
+     "text": "Elizabeth",
+     "richtig": true
+    },
+    {
+     "text": "Sir William"
+    },
+    {
+     "text": "dem Wetter"
+    }
+   ],
+   "tipps": [
+    "† Wer hat den Antrag von Mr. Collins abgelehnt?"
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Wer sagt was zu der Verlobung?",
+   "frage": "Warum ist Mr. Bennet zufrieden?",
+   "optionen": [
+    {
+     "text": "Charlotte ist auch nicht klüger als seine Frau",
+     "richtig": true
+    },
+    {
+     "text": "Er bekommt ein Pferd"
+    },
+    {
+     "text": "Mr. Collins schenkt ihm Bücher"
+    }
+   ],
+   "tipps": [
+    "† Er vergleicht Charlotte mit jemandem aus seinem Haus."
+   ]
+  }
+ ],
+ "aufloesung": "Eine ganze Woche lang konnte Mrs. Bennet Elizabeth nicht ansehen, ohne zu schimpfen. Sir William aber blieb höflich und hörte sich jede Beleidigung geduldig an. Schließlich war er stolz. Bald kam auch Mr. Collins zurück und erzählte allen, wie glücklich er sei.",
+ "belohnung": {
+  "ep": 110,
+  "perlen": 11,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Wer erbt Longbourn?",
+  "text": "Longbourn darf nur ein Mann erben. Mr. Bennet hat fünf Töchter und keinen Sohn, darum bekommt es nach seinem Tod Mr. Collins, sein nächster männlicher Verwandter. Solche Erbregeln gab es wirklich. Heute gelten sie nicht mehr."
+ },
+ "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv05_03b_mrs-bennet-grollt.svg"
+}

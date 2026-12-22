@@ -1,0 +1,90 @@
+{
+ "id": "sv05_l05",
+ "kapitel": 5,
+ "kapitelTitel": "Abreise ohne Abschied",
+ "level": 5,
+ "titel": "Der Rat der Tante",
+ "buch": "Stolz und Vorurteil (Jane Austen)",
+ "bild": "buecher/stolz-und-vorurteil/bilder/sv05_05_der-rat-der-tante.svg",
+ "szene": "Noch vor Janes Abreise bittet Tante Gardiner Elizabeth um ein ernstes Wort. Sie mag Mr. Wickham. Aber er hat kein Geld, und Elizabeth hat auch keins. „Sei auf der Hut“, sagt sie. Elizabeth überlegt. Sie will nichts versprechen, was sie nicht halten kann. Verliebt ist sie nicht, sagt sie, aber Mr. Wickham ist der angenehmste Mann, den sie kennt. Sie will auf sich aufpassen und auf ihn auch. Und sie will nichts überstürzen. Außerdem kann sie ihre Mutter ja nicht daran erinnern, ihn einzuladen.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "ueberzeugen",
+   "aufgabe": "Antworte der Tante wie Elizabeth.",
+   "gegenueber": "Tante Gardiner",
+   "anzeige": "Tante Gardiner†",
+   "stufen": [
+    "besorgt†",
+    "aufmerksam†",
+    "beruhigt†"
+   ],
+   "reaktion": "† Die Tante runzelt die Stirn.",
+   "runden": [
+    {
+     "einwand": "Ich möchte, dass du auf der Hut bist.",
+     "karten": [
+      {
+       "text": "Ich passe auf mich auf, und auf Mr. Wickham auch.",
+       "richtig": true
+      },
+      {
+       "text": "† Ich heirate ihn morgen."
+      },
+      {
+       "text": "† Kümmere dich um deine eigenen Sachen."
+      }
+     ],
+     "antwort": "† Die Tante nickt langsam."
+    },
+    {
+     "einwand": "Versprichst du mir, vernünftig zu sein?",
+     "karten": [
+      {
+       "text": "Ich verspreche nur, nichts zu überstürzen.",
+       "richtig": true
+      },
+      {
+       "text": "† Ich verspreche dir einfach alles."
+      },
+      {
+       "text": "† Vernunft ist langweilig."
+      }
+     ],
+     "antwort": "† Die Tante schaut sie prüfend an."
+    },
+    {
+     "einwand": "Er kommt aber sehr oft hierher.",
+     "karten": [
+      {
+       "text": "Dann erinnere ich Mama nicht daran, ihn einzuladen.",
+       "richtig": true
+      },
+      {
+       "text": "† Dann ziehe ich in den Stall."
+      },
+      {
+       "text": "† Dann soll er hier einziehen."
+      }
+     ],
+     "antwort": "† Die Tante muss lachen."
+    }
+   ],
+   "tipps": [
+    "† Elizabeth verspricht nur, was sie auch halten kann."
+   ],
+   "notiz": "»Ich werde auf mich aufpassen, und auf Mr. Wickham auch«, sagt Elizabeth. Später lädt die Tante sie zu einer Sommerreise an die Seen ein. Da jubelt Elizabeth: »Was sind Männer gegen Felsen und Berge?«"
+  }
+ ],
+ "aufloesung": "Die Tante war zufrieden, und Elizabeth dankte ihr. Einige Wochen später erledigte sich die Sache von selbst. Mr. Wickham machte plötzlich einer Miss King schöne Augen. Miss King hatte gerade zehntausend Pfund geerbt. Elizabeth war ein wenig gekränkt, aber nicht traurig. So merkte sie, dass sie nicht verliebt gewesen war.",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 12,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Zehntausend Pfund",
+  "text": "Zehntausend Pfund waren ein kleines Vermögen. Legte man sie an, brachten sie etwa vierhundert bis fünfhundert Pfund Zinsen im Jahr, und davon konnte eine Familie gut leben."
+ },
+ "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv05_05b_miss-king-hat-geerbt.svg"
+}

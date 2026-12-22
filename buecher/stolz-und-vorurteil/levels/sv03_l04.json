@@ -1,0 +1,83 @@
+{
+ "id": "sv03_l04",
+ "kapitel": 3,
+ "kapitelTitel": "Mr. Collins und Mr. Wickham",
+ "level": 4,
+ "titel": "Wickhams Geschichte",
+ "buch": "Stolz und Vorurteil (Jane Austen)",
+ "bild": "buecher/stolz-und-vorurteil/bilder/sv03_04_wickhams-geschichte.svg",
+ "szene": "Abends bei Tante Philips setzt sich Mr. Wickham neben Elizabeth. Von sich aus beginnt er zu erzählen. Er ist in Pemberley aufgewachsen, sein Vater war dort Verwalter. Der alte Mr. Darcy hatte ihn lieb wie einen Sohn. Er versprach ihm eine gute Pfarrstelle. Dann starb der alte Herr. Die Stelle wurde frei, aber der junge Mr. Darcy gab sie einem anderen. „Er hasst mich“, sagt Mr. Wickham traurig. Darum ist er nun Soldat. Elizabeth ist empört. Sie glaubt ihm jedes Wort.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Bringe Mr. Wickhams Bericht in die richtige Reihenfolge.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Er wächst in Pemberley auf"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Der alte Herr verspricht ihm eine Pfarrstelle"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Der alte Herr stirbt"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Ein anderer bekommt die Stelle"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Er wird Soldat"
+    }
+   ],
+   "minZuege": 5,
+   "zuglimitPuffer": 4,
+   "tipps": [
+    "† Das Versprechen kommt vom alten Herrn, also vor seinem Tod. Soldat wird Mr. Wickham zuletzt."
+   ],
+   "notiz": "»Alle stößt sein Stolz ab«, sagt Elizabeth über Mr. Darcy, bevor Mr. Wickham richtig angefangen hat. Er weiß also gleich, dass sie ihm gern zuhört. Sie »fand ihn hübscher denn je«, während er erzählte."
+  }
+ ],
+ "aufloesung": "„So etwas müsste man öffentlich sagen!“, rief Elizabeth. „Nicht durch mich“, sagte Mr. Wickham edel. „Solange ich an seinen Vater denke, stelle ich ihn nicht bloß.“ Dabei hatte er es gerade getan, vor einer Dame, die er kaum kannte. Das fiel Elizabeth nicht auf. Auf dem Heimweg dachte sie nur an ihn.",
+ "belohnung": {
+  "ep": 110,
+  "perlen": 11,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Zwei Seiten",
+  "text": "Wer einen Streit beurteilen will, muss beide Seiten hören. Richter machen das seit der Antike so. Elizabeth kennt bisher nur eine Seite. Ist sie schon sicher? Bist du es?"
+ },
+ "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv03_04b_heimfahrt-im-wagen.svg"
+}

@@ -1,0 +1,90 @@
+{
+ "id": "sv12_l04",
+ "kapitel": 12,
+ "kapitelTitel": "Stolz und Vorurteil",
+ "level": 4,
+ "titel": "Der Vater fragt nach",
+ "buch": "Stolz und Vorurteil (Jane Austen)",
+ "bild": "buecher/stolz-und-vorurteil/bilder/sv12_04_der-vater-fragt-nach.svg",
+ "szene": "Mr. Darcy hat beim Vater um Elizabeths Hand gebeten. Nun ruft der Vater sie zu sich. Er ist ernst und macht sich Sorgen. „Hast du ihn nicht immer gehasst?“ Elizabeth hat Tränen in den Augen. Nein, sie liebt ihn! Reich ist er, ja, aber das ist nicht der Grund. Er ist nicht falsch stolz, das weiß nur niemand. Und sie hat sich nicht plötzlich entschieden, sondern ihn nach und nach kennengelernt. Zum Schluss verrät sie das Geheimnis: Mr. Darcy hat Lydia gerettet und alles bezahlt.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "ueberzeugen",
+   "aufgabe": "Überzeuge den Vater wie Elizabeth.",
+   "gegenueber": "Mr. Bennet",
+   "anzeige": "Mr. Bennet†",
+   "stufen": [
+    "besorgt†",
+    "nachdenklich†",
+    "froh†"
+   ],
+   "reaktion": "† Mr. Bennet schüttelt besorgt den Kopf.",
+   "runden": [
+    {
+     "einwand": "Hast du ihn nicht immer gehasst?",
+     "karten": [
+      {
+       "text": "Nein, ich liebe ihn. Ich kannte ihn nur nicht richtig.",
+       "richtig": true
+      },
+      {
+       "text": "† Doch, aber er hat schöne Pferde."
+      },
+      {
+       "text": "† Ich weiß es nicht mehr."
+      }
+     ],
+     "antwort": "† Mr. Bennet schaut sie überrascht an."
+    },
+    {
+     "einwand": "Nimmst du ihn, weil er reich ist?",
+     "karten": [
+      {
+       "text": "Nein. Ich habe ihn nach und nach kennen und achten gelernt.",
+       "richtig": true
+      },
+      {
+       "text": "† Ja, ich möchte neue Wagen."
+      },
+      {
+       "text": "† Mama hat es mir befohlen."
+      }
+     ],
+     "antwort": "† Mr. Bennet nickt langsam."
+    },
+    {
+     "einwand": "Aber er ist doch so stolz!",
+     "karten": [
+      {
+       "text": "Er hat Lydia gerettet und niemandem davon erzählt.",
+       "richtig": true
+      },
+      {
+       "text": "† Dafür tanzt er sehr gut."
+      },
+      {
+       "text": "† Das macht nichts, ich bin es auch."
+      }
+     ],
+     "antwort": "† Mr. Bennet strahlt."
+    }
+   ],
+   "tipps": [
+    "† Sie liebt ihn, sie kennt ihn jetzt, und er hat ein gutes Geheimnis."
+   ],
+   "notiz": "»Keinem, der weniger wert ist, hätte ich dich hergeben können, meine Lizzy«, sagt der Vater. Und die Mutter jubelt: »So ein bezaubernder Mann! So gut aussehend! So groß!«"
+  }
+ ],
+ "aufloesung": "„Wenn das so ist, verdient er dich“, sagte der Vater gerührt. Dann musste er schon wieder scherzen: „Falls noch jemand Mary oder Kitty heiraten will, schick ihn herein. Ich habe gerade Zeit.“ Mrs. Bennet saß vor Überraschung minutenlang still. Das war noch nie vorgekommen! Dann rief sie: „Zehntausend im Jahr! Was für ein reizender Mann!“",
+ "belohnung": {
+  "ep": 110,
+  "perlen": 11,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Ein Vater lernt dazu",
+  "text": "Mr. Bennet hat selbst jemanden geheiratet, den er nicht achten konnte. Das macht ihn traurig, auch wenn er darüber scherzt. Darum fragt er bei seiner Lieblingstochter so genau nach. Das steht so im Buch."
+ },
+ "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv12_04b_mrs-bennet-ist-sprachlos.svg"
+}

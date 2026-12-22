@@ -1,0 +1,85 @@
+{
+ "id": "sv06_l02",
+ "kapitel": 6,
+ "kapitelTitel": "Bei Lady Catherine",
+ "level": 2,
+ "titel": "Abendessen in Rosings",
+ "buch": "Stolz und Vorurteil (Jane Austen)",
+ "bild": "buecher/stolz-und-vorurteil/bilder/sv06_02_abendessen-in-rosings.svg",
+ "szene": "Lady Catherine lädt zum Essen ein! Mr. Collins ist ganz aufgeregt. „Machen Sie sich wegen Ihrer Kleidung keine Sorgen“, sagt er zu Elizabeth. Lady Catherine habe es gern, wenn man den Unterschied sehe. Unterwegs zählt er die Fenster von Rosings auf und weiß sogar, was das Glas gekostet hat. Maria zittert vor Angst. Elizabeth nicht. An der Tafel glänzt lauter Silber. Mr. Collins lobt jedes Gericht. Sir William spricht ihm alles nach. Und Lady Catherine lächelt, als könne sie nie genug Lob bekommen.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Wie benehmen sich die Gäste?",
+   "frage": "Was zählt Mr. Collins unterwegs auf?",
+   "optionen": [
+    {
+     "text": "die Fenster von Rosings",
+     "richtig": true
+    },
+    {
+     "text": "die Bäume im Park"
+    },
+    {
+     "text": "seine Hühner"
+    }
+   ],
+   "tipps": [
+    "† Er weiß sogar, was das Glas gekostet hat."
+   ],
+   "notiz": "Mr. Collins meint es gut: »Lady Catherine wird nicht schlechter von Ihnen denken, weil Sie einfach gekleidet sind. Sie hat es gern, wenn der Unterschied des Ranges gewahrt bleibt.« Beim Essen sieht er aus, »als hätte ihm das Leben nichts Größeres mehr zu bieten«."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Wie benehmen sich die Gäste?",
+   "frage": "Wer zittert vor Angst?",
+   "optionen": [
+    {
+     "text": "Maria",
+     "richtig": true
+    },
+    {
+     "text": "Elizabeth"
+    },
+    {
+     "text": "Lady Catherine"
+    }
+   ],
+   "tipps": [
+    "† Es ist Charlottes kleine Schwester."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Wie benehmen sich die Gäste?",
+   "frage": "Was tut Sir William beim Essen?",
+   "optionen": [
+    {
+     "text": "Er spricht Mr. Collins alles nach",
+     "richtig": true
+    },
+    {
+     "text": "Er schläft ein"
+    },
+    {
+     "text": "Er singt ein Lied"
+    }
+   ],
+   "tipps": [
+    "† Mr. Collins lobt jedes Gericht. Und Sir William?"
+   ]
+  }
+ ],
+ "aufloesung": "Nach dem Essen redete Lady Catherine, und alle anderen hörten zu. Zu jedem Thema hatte sie eine Meinung, und Widerspruch kannte sie nicht. Sie erklärte Charlotte sogar, wie man Kühe und Hühner pflegt. Zum Schluss bestimmte sie, wie morgen das Wetter wird.",
+ "belohnung": {
+  "ep": 100,
+  "perlen": 10,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Teure Fenster",
+  "text": "Glas war damals kostbar, und in England musste man für Fenster sogar Steuern bezahlen. Viele Fenster hieß also: Hier wohnt jemand mit viel Geld. Darum prahlt Mr. Collins damit."
+ },
+ "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv06_02b_lady-catherine-bestimmt-das-wetter.svg"
+}

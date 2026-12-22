@@ -1,0 +1,85 @@
+{
+ "id": "sv05_l01",
+ "kapitel": 5,
+ "kapitelTitel": "Abreise ohne Abschied",
+ "level": 1,
+ "titel": "Carolines Brief",
+ "buch": "Stolz und Vorurteil (Jane Austen)",
+ "bild": "buecher/stolz-und-vorurteil/bilder/sv05_01_carolines-brief.svg",
+ "szene": "Ein Brief aus Netherfield! Jane liest ihn und wird blass. Caroline Bingley schreibt, dass alle abgereist sind. Sie folgen Mr. Bingley nach London und kommen den ganzen Winter nicht zurück. Caroline hofft außerdem, dass ihr Bruder bald Mr. Darcys Schwester Georgiana heiratet. „Siehst du“, sagt Jane leise, „sie warnt mich freundlich.“ Elizabeth sieht etwas anderes. Caroline hat gemerkt, dass ihr Bruder Jane liebt. Und genau das will sie verhindern! Jane schüttelt den Kopf. So etwas traut sie Caroline nicht zu.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was steckt in Carolines Brief?",
+   "frage": "Wohin sind alle aus Netherfield gefahren?",
+   "optionen": [
+    {
+     "text": "nach London",
+     "richtig": true
+    },
+    {
+     "text": "an das Meer"
+    },
+    {
+     "text": "nach Schottland"
+    }
+   ],
+   "tipps": [
+    "† Sie sind Mr. Bingley nachgereist."
+   ],
+   "notiz": "Elizabeth liest genau. Es gehe nur daraus hervor, »dass Miss Bingley nicht will, dass er es tut«, sagt sie über seine Rückkehr. Jane bleibt gutgläubig. Sie hält Caroline für »unfähig, jemanden absichtlich zu täuschen«."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was steckt in Carolines Brief?",
+   "frage": "Wen soll Mr. Bingley nach Carolines Wunsch heiraten?",
+   "optionen": [
+    {
+     "text": "Georgiana Darcy",
+     "richtig": true
+    },
+    {
+     "text": "Charlotte Lucas"
+    },
+    {
+     "text": "Mary Bennet"
+    }
+   ],
+   "tipps": [
+    "† Sie ist die Schwester von Mr. Darcy."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was steckt in Carolines Brief?",
+   "frage": "Was glaubt Elizabeth?",
+   "optionen": [
+    {
+     "text": "Caroline will ihren Bruder von Jane fernhalten",
+     "richtig": true
+    },
+    {
+     "text": "Caroline hat sich verschrieben"
+    },
+    {
+     "text": "Mr. Bingley mag Jane nicht"
+    }
+   ],
+   "tipps": [
+    "† Caroline hat gemerkt, dass ihr Bruder Jane liebt. Freut sie das?"
+   ]
+  }
+ ],
+ "aufloesung": "Elizabeth redete ihrer Schwester gut zu. Mr. Bingley werde bestimmt bald zurückkommen! Ein wenig Hoffnung kehrte in Janes Gesicht zurück. Der Mutter erzählten sie nur, dass die Familie verreist war. Mrs. Bennet jammerte trotzdem. Dann tröstete sie sich mit dem Festessen, das sie für Mr. Bingley kochen wollte.",
+ "belohnung": {
+  "ep": 100,
+  "perlen": 10,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Zwischen den Zeilen lesen",
+  "text": "Briefe waren damals die einzige Verbindung zu Freunden, die weit weg wohnten. Man konnte nicht kurz nachfragen. Darum las man jeden Satz mehrmals und rätselte, was wirklich gemeint war."
+ },
+ "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv05_01b_leeres-netherfield.svg"
+}

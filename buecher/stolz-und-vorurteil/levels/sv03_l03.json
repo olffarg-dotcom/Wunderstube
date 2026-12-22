@@ -1,0 +1,73 @@
+{
+ "id": "sv03_l03",
+ "kapitel": 3,
+ "kapitelTitel": "Mr. Collins und Mr. Wickham",
+ "level": 3,
+ "titel": "Begegnung auf der Straße",
+ "buch": "Stolz und Vorurteil (Jane Austen)",
+ "bild": "buecher/stolz-und-vorurteil/bilder/sv03_03_begegnung-auf-der-strasse.svg",
+ "szene": "Die Schwestern gehen nach Meryton, Mr. Collins geht mit. Lydia und Kitty suchen die Straße nach Offizieren ab. Da ist einer im roten Rock: Mr. Denny! Neben ihm geht ein Fremder ohne Uniform. Er sieht gut aus, spricht freundlich und heißt Mr. Wickham. Bald will er auch Offizier werden. Alle sind entzückt. Da klappern Hufe. Mr. Bingley und Mr. Darcy reiten heran. Plötzlich starren sich Mr. Darcy und Mr. Wickham an. Einer wird weiß, der andere rot. Nur Elizabeth sieht es. Was hat das zu bedeuten?",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Finde fünf Dinge auf der Straße in Meryton.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "Offizier im roten Rock",
+     "x": 30,
+     "y": 52,
+     "r": 10
+    },
+    {
+     "id": "z2",
+     "name": "Mr. Wickham ohne Uniform",
+     "x": 50,
+     "y": 54,
+     "r": 10
+    },
+    {
+     "id": "z3",
+     "name": "Mr. Darcy zu Pferd",
+     "x": 78,
+     "y": 36,
+     "r": 13
+    },
+    {
+     "id": "z4",
+     "name": "Mr. Collins mit dem Pfarrershut",
+     "x": 18,
+     "y": 78,
+     "r": 11
+    },
+    {
+     "id": "z5",
+     "name": "Schaufenster mit Hüten",
+     "x": 20,
+     "y": 26,
+     "r": 11
+    }
+   ],
+   "stoerer": [],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Hier ist nichts Gesuchtes.",
+   "tipps": [
+    "† Mr. Wickham trägt noch keinen roten Rock. Mr. Darcy kommt angeritten."
+   ],
+   "notiz": "Mr. Wickham gefällt allen sofort: »ein schönes Gesicht, eine gute Figur und ein sehr gewinnendes Auftreten«. Es fehlt »nur noch die Uniform, um vollkommen bezaubernd zu sein«. Von Mr. Darcy war man auch einmal entzückt, ungefähr eine halbe Ballnacht lang."
+  }
+ ],
+ "aufloesung": "Mr. Wickham tippte an seinen Hut. Mr. Darcy erwiderte den Gruß kaum und ritt weiter. Mr. Bingley hatte nichts bemerkt. Aber Elizabeth ließ die Sache nicht mehr los. Auf dem Heimweg erzählte sie Jane davon. Die beiden Männer mussten sich kennen, und zwar von früher.",
+ "belohnung": {
+  "ep": 110,
+  "perlen": 11,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Rote Röcke",
+  "text": "England führte damals Krieg gegen Napoleon. Überall lagen Regimenter der Miliz, die das Land schützen sollten. Die Offiziere trugen rote Röcke und waren auf jedem Ball willkommen."
+ },
+ "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv03_03b_der-kalte-gruss.svg"
+}

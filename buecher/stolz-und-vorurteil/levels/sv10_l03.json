@@ -1,0 +1,114 @@
+{
+ "id": "sv10_l03",
+ "kapitel": 10,
+ "kapitelTitel": "Lydia ist fort",
+ "level": 3,
+ "titel": "Die Spur nach London",
+ "buch": "Stolz und Vorurteil (Jane Austen)",
+ "bild": "buecher/stolz-und-vorurteil/bilder/sv10_03_die-spur-nach-london.svg",
+ "szene": "Wo sind die beiden? Oberst Forster hat ihren Weg herausgefunden. In Brighton sind sie nachts losgefahren. Dann ging es nach Epsom. In Clapham stiegen sie aus dem Wagen in eine Mietkutsche um. Zuletzt sah man sie auf der Straße nach London. In Barnet, nördlich der Stadt, kam niemand vorbei. Also sind sie noch in London! Der Vater sucht dort in allen Gasthöfen. Onkel Gardiner fährt ihm nach, um zu helfen. London ist riesig. Wo versteckt man sich, wenn man nicht gefunden werden will?",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Folge der Spur bis nach London.",
+   "breite": 7,
+   "hoehe": 10,
+   "wegpunkte": [
+    {
+     "x": 4,
+     "y": 9,
+     "name": "Brighton"
+    },
+    {
+     "x": 1,
+     "y": 6,
+     "name": "Epsom"
+    },
+    {
+     "x": 4,
+     "y": 5,
+     "name": "Clapham"
+    },
+    {
+     "x": 5,
+     "y": 3,
+     "name": "Straße nach London"
+    },
+    {
+     "x": 3,
+     "y": 1,
+     "name": "London"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 2,
+     "y": 8,
+     "kurz": "N",
+     "name": "Dichter Nebel†"
+    },
+    {
+     "x": 3,
+     "y": 8,
+     "kurz": "N",
+     "name": "Dichter Nebel†"
+    },
+    {
+     "x": 3,
+     "y": 7,
+     "kurz": "N",
+     "name": "Dichter Nebel†"
+    },
+    {
+     "x": 1,
+     "y": 4,
+     "kurz": "S",
+     "name": "Falsche Fährte nach Schottland"
+    },
+    {
+     "x": 2,
+     "y": 4,
+     "kurz": "S",
+     "name": "Falsche Fährte nach Schottland"
+    },
+    {
+     "x": 2,
+     "y": 3,
+     "kurz": "S",
+     "name": "Falsche Fährte nach Schottland"
+    },
+    {
+     "x": 4,
+     "y": 2,
+     "kurz": "B",
+     "name": "Falsche Fährte nach Barnet"
+    },
+    {
+     "x": 4,
+     "y": 1,
+     "kurz": "B",
+     "name": "Falsche Fährte nach Barnet"
+    }
+   ],
+   "zuglimitPuffer": 4,
+   "rasterHinweis": "† Lage frei gezeichnet",
+   "tipps": [
+    "† Um den Nebel geht es unten links oder rechts herum. Zum Schluss führt der Weg an den falschen Fährten außen vorbei."
+   ],
+   "minZuege": 17,
+   "notiz": "»Ganz Meryton schien darum zu wetteifern, den Mann anzuschwärzen, der erst drei Monate zuvor fast ein Engel des Lichts gewesen war.« Jane ist entsetzt: »Ein Spieler!«, ruft sie. »Das kommt ganz und gar unerwartet; davon hatte ich keine Ahnung.«"
+  }
+ ],
+ "aufloesung": "Tag um Tag verging ohne gute Nachricht. In Meryton redeten nun alle schlecht über Mr. Wickham. Bei jedem Händler hatte er Schulden, und Spielschulden dazu. Vor drei Monaten hatten ihn dieselben Leute noch für einen Engel gehalten. Mrs. Bennet lag oben im Bett und gab allen die Schuld, nur nicht sich selbst.",
+ "belohnung": {
+  "ep": 110,
+  "perlen": 11,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Jemanden finden, um 1800",
+  "text": "Es gab keine Telefone, keine Fotos und keine Polizei, wie wir sie kennen. Wer einen Menschen suchte, fragte an Schlagbäumen, in Gasthöfen und bei Kutschern. London hatte schon fast eine Million Einwohner."
+ },
+ "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv10_03b_der-vater-sucht.svg"
+}

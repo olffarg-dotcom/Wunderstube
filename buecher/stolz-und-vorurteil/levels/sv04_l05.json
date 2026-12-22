@@ -1,0 +1,90 @@
+{
+ "id": "sv04_l05",
+ "kapitel": 4,
+ "kapitelTitel": "Der Ball und der Antrag",
+ "level": 5,
+ "titel": "Nein heißt nein",
+ "buch": "Stolz und Vorurteil (Jane Austen)",
+ "bild": "buecher/stolz-und-vorurteil/bilder/sv04_05_nein-heisst-nein.svg",
+ "szene": "Mr. Collins glaubt Elizabeth nicht. Er hat gehört, feine Damen sagten beim ersten Mal immer nein, nur zum Spaß. „So eine bin ich nicht“, denkt Elizabeth. Sie wird es ihm klar sagen: Sie meint es ernst. Er kann sie nicht glücklich machen, und sie ihn auch nicht. Vielleicht findet er auch, ein besseres Angebot bekomme sie nie. Dann will sie sagen, dass sie trotzdem selbst entscheidet. Und wenn er sie immer noch nicht versteht? Dann soll er sie nicht für eine feine Dame halten, sondern für einen Menschen, der die Wahrheit sagt.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "ueberzeugen",
+   "aufgabe": "Sag deutlich nein.",
+   "gegenueber": "Mr. Collins",
+   "anzeige": "Mr. Collins†",
+   "stufen": [
+    "siegessicher†",
+    "verblüfft†",
+    "ratlos†"
+   ],
+   "reaktion": "† Mr. Collins lächelt nur und glaubt ihr nicht.",
+   "runden": [
+    {
+     "einwand": "Damen sagen beim ersten Mal doch immer nein.",
+     "karten": [
+      {
+       "text": "Ich nicht. Mein Nein ist ernst gemeint.",
+       "richtig": true
+      },
+      {
+       "text": "† Dann fragen Sie morgen noch einmal."
+      },
+      {
+       "text": "† Vielleicht haben Sie recht."
+      }
+     ],
+     "antwort": "† Mr. Collins blinzelt."
+    },
+    {
+     "einwand": "Ein besseres Angebot bekommen Sie nie!",
+     "karten": [
+      {
+       "text": "Das entscheide ich trotzdem selbst.",
+       "richtig": true
+      },
+      {
+       "text": "† Dann nehme ich eben Ihr Haus."
+      },
+      {
+       "text": "† Fragen Sie lieber meine Mutter."
+      }
+     ],
+     "antwort": "† Mr. Collins öffnet den Mund und schließt ihn wieder."
+    },
+    {
+     "einwand": "Sie wollen mich nur zappeln lassen.",
+     "karten": [
+      {
+       "text": "Ich bin ein Mensch, der Ihnen die Wahrheit sagt.",
+       "richtig": true
+      },
+      {
+       "text": "† Ja, das macht mir großen Spaß."
+      },
+      {
+       "text": "† Ich habe Ihre Frage vergessen."
+      }
+     ],
+     "antwort": "† Mr. Collins weiß nicht mehr weiter."
+    }
+   ],
+   "tipps": [
+    "† Elizabeth will klar, ernst und ehrlich antworten."
+   ],
+   "notiz": "Elizabeth will gesehen werden »als vernünftiges Wesen, das von Herzen die Wahrheit sagt«. Mr. Collins ruft nur: »Sie sind durchweg reizend!« Er hört, was er hören will. So etwas war Elizabeth noch nie begegnet."
+  }
+ ],
+ "aufloesung": "Mrs. Bennet war außer sich. „Bringen Sie Lizzy zur Vernunft!“, rief sie ihrem Mann zu. Mr. Bennet ließ Elizabeth kommen. „Deine Mutter will dich nie wiedersehen, wenn du Mr. Collins nicht heiratest“, sagte er. „Und ich will dich nie wiedersehen, wenn du es tust.“ Da musste Elizabeth lachen.",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 12,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Ein Nein reicht",
+  "text": "Wer nein sagt, muss es nicht begründen und nicht dreimal wiederholen. Das gilt beim Heiraten, beim Umarmen und beim Spielen. Wenn jemand dein Nein nicht hört, hol dir Hilfe, so wie Elizabeth bei ihrem Vater."
+ },
+ "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv04_05b_in-der-bibliothek.svg"
+}

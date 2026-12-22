@@ -1,0 +1,73 @@
+{
+ "id": "sv08_l01",
+ "kapitel": 8,
+ "kapitelTitel": "Zurück in Longbourn",
+ "level": 1,
+ "titel": "Lydias neuer Hut",
+ "buch": "Stolz und Vorurteil (Jane Austen)",
+ "bild": "buecher/stolz-und-vorurteil/bilder/sv08_01_lydias-neuer-hut.svg",
+ "szene": "Endlich nach Hause! In einem Gasthof warten Kitty und Lydia auf Jane und Elizabeth. Stolz zeigen sie den gedeckten Tisch mit kaltem Fleisch und eine Schüssel Gurkensalat. „Wir laden euch ein!“, ruft Lydia. „Aber ihr müsst uns das Geld leihen. Unseres ist weg.“ Sie hat sich nämlich einen Hut gekauft. Er ist hässlich, doch das macht ihr nichts. Dann erzählt sie das Neueste: Bald zieht das Regiment nach Brighton ans Meer, und dorthin will sie auch! Draußen vor dem Fenster steht ein Wachtposten im roten Rock.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Finde fünf Dinge im Gasthof.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "Lydias neuer Hut",
+     "x": 28,
+     "y": 38,
+     "r": 10
+    },
+    {
+     "id": "z2",
+     "name": "Schüssel mit Gurkensalat",
+     "x": 40,
+     "y": 72,
+     "r": 9
+    },
+    {
+     "id": "z3",
+     "name": "Kaltes Fleisch",
+     "x": 66,
+     "y": 70,
+     "r": 9
+    },
+    {
+     "id": "z4",
+     "name": "Leerer Geldbeutel†",
+     "x": 24,
+     "y": 84,
+     "r": 8
+    },
+    {
+     "id": "z5",
+     "name": "Wachtposten vor dem Fenster",
+     "x": 78,
+     "y": 28,
+     "r": 11
+    }
+   ],
+   "stoerer": [],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Hier ist nichts Gesuchtes.",
+   "tipps": [
+    "† Das Essen steht auf dem Tisch. Der Wachtposten ist draußen."
+   ],
+   "notiz": "»Seht mal, diesen Hut habe ich gekauft. Ich finde ihn nicht sehr hübsch; aber ich dachte mir, ich könnte ihn genauso gut kaufen wie nicht«, sagt Lydia. »Ich bin froh, dass du wieder da bist, Lizzy«, sagt Mr. Bennet."
+  }
+ ],
+ "aufloesung": "Jane und Elizabeth bezahlten. Dann quetschten sich alle mit Koffern und Schachteln in den Wagen, und Lydia redete den ganzen Weg. Immer wieder kam der Name Wickham vor. Elizabeth hörte so wenig zu, wie sie konnte. Zu Hause sagte der Vater mehr als einmal zu ihr, wie froh er sei, dass sie wieder da war.",
+ "belohnung": {
+  "ep": 100,
+  "perlen": 10,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Hüte umbauen",
+  "text": "Einen Hut kaufte man oft schlicht und schmückte ihn selbst mit Bändern, Federn und Blumen. Gefiel er nicht mehr, nahm man ihn auseinander und fing neu an. Genau das hat Lydia vor."
+ },
+ "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv08_01b_alle-in-einem-wagen.svg"
+}

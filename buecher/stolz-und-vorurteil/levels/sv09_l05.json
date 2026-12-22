@@ -1,0 +1,90 @@
+{
+ "id": "sv09_l05",
+ "kapitel": 9,
+ "kapitelTitel": "Pemberley",
+ "level": 5,
+ "titel": "Carolines spitze Bemerkung",
+ "buch": "Stolz und Vorurteil (Jane Austen)",
+ "bild": "buecher/stolz-und-vorurteil/bilder/sv09_05_carolines-spitze-bemerkung.svg",
+ "szene": "Beim Gegenbesuch in Pemberley sitzt auch Caroline Bingley am Tisch, zwischen Trauben und Pfirsichen. Sie ist eifersüchtig. „Ihr Regiment ist fort“, sagt sie spitz zu Elizabeth. „Das muss für Ihre Familie ja ein großer Verlust sein.“ Sie meint Mr. Wickham. Da wird Georgiana ganz verlegen und schaut zu Boden. Mr. Darcy sieht Elizabeth ernst an. Elizabeth begreift: Georgiana hat Angst vor diesem Namen! Also bleibt sie ruhig, nennt ihn nicht und wechselt freundlich das Thema.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "ueberzeugen",
+   "aufgabe": "Bleibe ruhig wie Elizabeth und schütze Georgiana.",
+   "gegenueber": "Caroline",
+   "anzeige": "Caroline†",
+   "stufen": [
+    "spöttisch†",
+    "unsicher†",
+    "verärgert†"
+   ],
+   "reaktion": "† Caroline lächelt spitz, und Georgiana wird noch verlegener.",
+   "runden": [
+    {
+     "einwand": "Das Regiment ist fort. Ein großer Verlust für Ihre Familie?",
+     "karten": [
+      {
+       "text": "Wir kommen recht gut ohne das Regiment aus.†",
+       "richtig": true
+      },
+      {
+       "text": "† Sie meinen doch Mr. Wickham!"
+      },
+      {
+       "text": "† Das sagen Sie nur, weil Sie eifersüchtig sind."
+      }
+     ],
+     "antwort": "† Caroline beißt in eine Traube."
+    },
+    {
+     "einwand": "Vermissen Sie denn keinen der Herren?†",
+     "karten": [
+      {
+       "text": "Mir gefällt es hier sehr gut.†",
+       "richtig": true
+      },
+      {
+       "text": "† Fragen Sie doch Georgiana."
+      },
+      {
+       "text": "† Doch, alle zwanzig."
+      }
+     ],
+     "antwort": "† Georgiana atmet auf."
+    },
+    {
+     "einwand": "Und was sagen Ihre Schwestern dazu?†",
+     "karten": [
+      {
+       "text": "Danke, es geht ihnen gut. Ist dieser Pfirsich aus Ihrem Garten, Miss Darcy?†",
+       "richtig": true
+      },
+      {
+       "text": "† Lydia weint den ganzen Tag."
+      },
+      {
+       "text": "† Das erzähle ich Ihnen unter vier Augen."
+      }
+     ],
+     "antwort": "† Mr. Darcy schaut Elizabeth dankbar an."
+    }
+   ],
+   "tipps": [
+    "† Nenne den Namen nicht. Bleib freundlich und lenke ab."
+   ],
+   "notiz": "»Wie schlecht Eliza Bennet heute aussieht, Mr. Darcy!«, ruft Caroline. Die Antwort hat sie nicht erwartet: »denn seit vielen Monaten halte ich sie für eine der schönsten Frauen, die ich kenne.«"
+  }
+ ],
+ "aufloesung": "Mr. Darcy atmete auf, und auch Georgiana erholte sich langsam. Als Elizabeth fort war, lästerte Caroline weiter. Braun und derb sei Elizabeth geworden! „Seit vielen Monaten halte ich sie für eine der schönsten Frauen, die ich kenne“, sagte Mr. Darcy. Dann ging er hinaus. Caroline sagte nichts mehr.",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 12,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Pyramiden aus Obst",
+  "text": "Trauben, Nektarinen und Pfirsiche wuchsen in England nur in Glashäusern oder an warmen Mauern. Wer sie zu Pyramiden stapelte, zeigte seinen Gästen damit, was der Garten kann. Die Pyramiden stehen im Buch, der Rest ist"
+ },
+ "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv09_05b_eine-der-schoensten-frauen.svg"
+}

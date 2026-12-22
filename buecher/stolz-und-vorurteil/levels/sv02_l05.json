@@ -1,0 +1,90 @@
+{
+ "id": "sv02_l05",
+ "kapitel": 2,
+ "kapitelTitel": "Zu Gast in Netherfield",
+ "level": 5,
+ "titel": "Wortgefecht am Abend",
+ "buch": "Stolz und Vorurteil (Jane Austen)",
+ "bild": "buecher/stolz-und-vorurteil/bilder/sv02_05_wortgefecht.svg",
+ "szene": "Caroline langweilt sich. Mr. Darcy liest und schaut nicht zu ihr hin. Da nimmt sie Elizabeths Arm und spaziert mit ihr im Zimmer auf und ab. Sofort legt er sein Buch weg! Über Mr. Darcy dürfe man nicht lachen, behauptet Caroline. „Wie schade“, sagt Elizabeth, „ich lache für mein Leben gern.“ Sie lacht nur über Unsinn, nie über das, was klug oder gut ist. Und zwei Schwächen kennt sie, über die man reden sollte: Eitelkeit und Stolz. Mr. Darcy sagt, er sei nachtragend. Ein echter Fehler, findet Elizabeth. Aber zum Lachen ist er nicht.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "ueberzeugen",
+   "aufgabe": "Antworte so schlagfertig wie Elizabeth.",
+   "gegenueber": "Mr. Darcy",
+   "anzeige": "Mr. Darcy†",
+   "stufen": [
+    "kühl†",
+    "aufmerksam†",
+    "beeindruckt†"
+   ],
+   "reaktion": "† Mr. Darcy schaut wieder in sein Buch.",
+   "runden": [
+    {
+     "einwand": "Man kann auch über das Beste lachen.",
+     "karten": [
+      {
+       "text": "Ich lache nur über Unsinn, nicht über das Gute.",
+       "richtig": true
+      },
+      {
+       "text": "† Ich lache nie."
+      },
+      {
+       "text": "† Ich lache nur über Caroline."
+      }
+     ],
+     "antwort": "† Mr. Darcy hebt die Augenbrauen."
+    },
+    {
+     "einwand": "Ich vermeide jede Schwäche.",
+     "karten": [
+      {
+       "text": "Zum Beispiel Eitelkeit und Stolz?",
+       "richtig": true
+      },
+      {
+       "text": "† Zum Beispiel Husten und Schnupfen?"
+      },
+      {
+       "text": "† Dann sind Sie der Klügste der Welt."
+      }
+     ],
+     "antwort": "† Mr. Darcy schweigt einen Augenblick."
+    },
+    {
+     "einwand": "Wer meine gute Meinung verliert, verliert sie für immer.",
+     "karten": [
+      {
+       "text": "Das ist ein Fehler, über den ich nicht lachen kann.",
+       "richtig": true
+      },
+      {
+       "text": "† Das ist der beste Witz des Abends."
+      },
+      {
+       "text": "† Das mache ich genauso."
+      }
+     ],
+     "antwort": "† Mr. Darcy muss beinahe lächeln."
+    }
+   ],
+   "tipps": [
+    "† Worüber lacht Elizabeth? Und welche zwei Schwächen nennt sie?"
+   ],
+   "notiz": "»Wer meine gute Meinung einmal verloren hat, hat sie für immer verloren«, sagt Mr. Darcy über sich. Elizabeth merkt sich diesen Satz gut. Am letzten Tag spricht er kaum zehn Worte mit ihr. Den Grund errät sie nicht."
+  }
+ ],
+ "aufloesung": "„Ihr Fehler ist es, alle Menschen zu hassen“, sagte Elizabeth. „Und Ihrer“, sagte er und lächelte, „sie absichtlich misszuverstehen.“ Caroline rief schnell nach Musik. Mr. Darcy war das recht. Er merkte, dass ihm Elizabeth allmählich gefährlich wurde. Wenige Tage später fuhren die Schwestern nach Hause.",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 12,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Kerzen kosten Geld",
+  "text": "Abends saß die ganze Gesellschaft in einem Zimmer, denn Kerzen und Kaminholz waren teuer. Man las, schrieb Briefe, spielte Karten oder Klavier. Wer sich langweilte, konnte wenigstens auf und ab gehen."
+ },
+ "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv02_05b_heimfahrt.svg"
+}

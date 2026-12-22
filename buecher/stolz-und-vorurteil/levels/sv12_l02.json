@@ -1,0 +1,85 @@
+{
+ "id": "sv12_l02",
+ "kapitel": 12,
+ "kapitelTitel": "Stolz und Vorurteil",
+ "level": 2,
+ "titel": "Mr. Bennet lacht allein",
+ "buch": "Stolz und Vorurteil (Jane Austen)",
+ "bild": "buecher/stolz-und-vorurteil/bilder/sv12_02_mr-bennet-lacht-allein.svg",
+ "szene": "Am nächsten Morgen ruft der Vater Elizabeth in die Bibliothek. Er hat einen Brief von Mr. Collins, und den findet er zu komisch. Mr. Collins warnt nämlich davor, dass Elizabeth Mr. Darcy heiratet! „Mr. Darcy!“, lacht der Vater. „Der dich wahrscheinlich nie im Leben angesehen hat! Und den du nicht leiden kannst! Ist das nicht köstlich?“ Elizabeth muss mitlachen, aber eigentlich möchte sie weinen. Was, wenn ihr Vater recht hat? Was, wenn Mr. Darcy sie wirklich nicht mehr liebt?",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Warum lacht der Vater, und Elizabeth nicht?",
+   "frage": "Von wem ist der Brief?",
+   "optionen": [
+    {
+     "text": "von Mr. Collins",
+     "richtig": true
+    },
+    {
+     "text": "von Mr. Darcy"
+    },
+    {
+     "text": "von Lydia"
+    }
+   ],
+   "tipps": [
+    "† Es ist der Vetter, der so gern warnt und lobt."
+   ],
+   "notiz": "»Mr. Darcy«, spottet der Vater, und seine »vollkommene Gleichgültigkeit und deine ausgesprochene Abneigung machen es so köstlich unsinnig!« Elizabeth aber »musste lachen, wo sie lieber geweint hätte«."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Warum lacht der Vater, und Elizabeth nicht?",
+   "frage": "Was findet der Vater so komisch?",
+   "optionen": [
+    {
+     "text": "dass Mr. Darcy Elizabeth heiraten soll",
+     "richtig": true
+    },
+    {
+     "text": "dass Mr. Collins Pfarrer ist"
+    },
+    {
+     "text": "dass Lady Catherine verreist"
+    }
+   ],
+   "tipps": [
+    "† Der Vater glaubt, die beiden können sich nicht leiden."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Warum lacht der Vater, und Elizabeth nicht?",
+   "frage": "Warum ist Elizabeth nicht nach Lachen zumute?",
+   "optionen": [
+    {
+     "text": "Sie hat Mr. Darcy inzwischen gern",
+     "richtig": true
+    },
+    {
+     "text": "Sie versteht den Brief nicht"
+    },
+    {
+     "text": "Sie mag keine Briefe"
+    }
+   ],
+   "tipps": [
+    "† Eigentlich möchte sie weinen. Wen möchte sie nicht verlieren?"
+   ]
+  }
+ ],
+ "aufloesung": "„Und was wollte Lady Catherine?“, fragte er noch. „Wollte sie es verbieten?“ Elizabeth lachte nur. So war sie nicht zu einer Antwort gezwungen. Ihr Vater war so klug und sah sonst alles. Diesmal sah er nichts. Oder hatte sie sich doch alles nur eingebildet?",
+ "belohnung": {
+  "ep": 100,
+  "perlen": 10,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Der Leser weiß mehr",
+  "text": "Du weißt, was Elizabeth fühlt. Ihr Vater weiß es nicht. Darum ist die Szene lustig und traurig zugleich. Solche Szenen baut Jane Austen besonders gern."
+ },
+ "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv12_02b_elizabeth-hofft-und-zweifelt.svg"
+}

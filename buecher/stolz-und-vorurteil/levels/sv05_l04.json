@@ -1,0 +1,83 @@
+{
+ "id": "sv05_l04",
+ "kapitel": 5,
+ "kapitelTitel": "Abreise ohne Abschied",
+ "level": 4,
+ "titel": "Jane in London",
+ "buch": "Stolz und Vorurteil (Jane Austen)",
+ "bild": "buecher/stolz-und-vorurteil/bilder/sv05_04_jane-in-london.svg",
+ "szene": "Jane ist traurig. Da nimmt Tante Gardiner sie mit nach London. Eine Woche lang wartet Jane dort auf ein Zeichen von Caroline. Dann geht sie selbst zu ihr in die Grosvenor Street. Caroline scheint überrascht und hat wenig Zeit. Danach wartet Jane jeden Vormittag auf den Gegenbesuch. Erst nach zwei Wochen kommt Caroline, bleibt nur kurz und ist sehr kühl. Endlich versteht Jane. „Ich habe mich in ihr getäuscht“, schreibt sie an Elizabeth. Mr. Bingley hat sie kein einziges Mal gesehen.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Bringe Janes Londoner Wochen in die richtige Reihenfolge.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Jane fährt mit der Tante nach London"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Jane wartet eine Woche"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Jane besucht Caroline"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Caroline kommt kurz und kühl"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Jane schreibt an Elizabeth"
+    }
+   ],
+   "minZuege": 5,
+   "zuglimitPuffer": 3,
+   "tipps": [
+    "† Zuerst wartet Jane, dann geht sie selbst hin. Der Gegenbesuch kommt viel später."
+   ],
+   "notiz": "Jane gesteht, »dass ich mich in Miss Bingleys Zuneigung zu mir vollkommen getäuscht habe«. Trotzdem schreibt sie noch: »Sie tut mir leid, obwohl ich nicht umhinkann, sie zu tadeln.«"
+  }
+ ],
+ "aufloesung": "Der Brief tat Elizabeth weh. Aber sie war auch erleichtert. Von Caroline würde sich Jane nicht mehr zum Narren halten lassen. Von Mr. Bingley erwartete Elizabeth nun gar nichts mehr. Sie war böse auf ihn. Und noch böser auf seinen Freund Mr. Darcy, der bestimmt dahintersteckte.",
+ "belohnung": {
+  "ep": 110,
+  "perlen": 11,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Besuch und Gegenbesuch",
+  "text": "Wer besucht wurde, musste bald einen Gegenbesuch machen. Das war eine feste Regel. Kam er spät oder dauerte er nur wenige Minuten, hieß das ohne Worte: Ich möchte dich nicht sehen."
+ },
+ "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv05_04b_caroline-bleibt-kuehl.svg"
+}

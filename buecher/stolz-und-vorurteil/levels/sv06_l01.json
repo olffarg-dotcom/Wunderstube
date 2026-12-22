@@ -1,0 +1,73 @@
+{
+ "id": "sv06_l01",
+ "kapitel": 6,
+ "kapitelTitel": "Bei Lady Catherine",
+ "level": 1,
+ "titel": "Das Pfarrhaus in Hunsford",
+ "buch": "Stolz und Vorurteil (Jane Austen)",
+ "bild": "buecher/stolz-und-vorurteil/bilder/sv06_01_das-pfarrhaus-in-hunsford.svg",
+ "szene": "Im März besucht Elizabeth ihre Freundin Charlotte in Hunsford. Mr. Collins empfängt sie an der Gartenpforte. Stolz zeigt er jedes Beet und jeden Baum. Schau dich mit ihm um! Da steht Charlotte an der Tür. Dort drüben ragt zwischen den Bäumen Rosings auf, das große Haus von Lady Catherine. Im Hof laufen Charlottes Hühner. Plötzlich hält ein niedriger Wagen mit zwei Ponys an der Pforte. „Da gibt es etwas zu sehen!“, ruft Maria, Charlottes kleine Schwester, atemlos.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Finde fünf Dinge am Pfarrhaus.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "Mr. Collins mit ausgestrecktem Arm",
+     "x": 30,
+     "y": 62,
+     "r": 12
+    },
+    {
+     "id": "z2",
+     "name": "Charlotte an der Tür",
+     "x": 62,
+     "y": 46,
+     "r": 9
+    },
+    {
+     "id": "z3",
+     "name": "Rosings hinter den Bäumen",
+     "x": 24,
+     "y": 18,
+     "r": 12
+    },
+    {
+     "id": "z4",
+     "name": "Hühner",
+     "x": 74,
+     "y": 80,
+     "r": 10
+    },
+    {
+     "id": "z5",
+     "name": "Niedriger Wagen an der Pforte",
+     "x": 82,
+     "y": 60,
+     "r": 11
+    }
+   ],
+   "stoerer": [],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Hier ist nichts Gesuchtes.",
+   "tipps": [
+    "† Rosings ist weit weg und sehr groß. Die Hühner laufen im Hof."
+   ],
+   "notiz": "»Ich hatte wenigstens erwartet, dass die Schweine in den Garten geraten sind, und nun ist es nur Lady Catherine mit ihrer Tochter!«, ruft Elizabeth. Im Haus ist es behaglich, wenn man Mr. Collins vergisst. Elizabeth vermutet, »dass er oft vergessen wurde«."
+  }
+ ],
+ "aufloesung": "„Und das ist alles?“, fragte Elizabeth. Sie hatte gedacht, die Schweine seien in den Garten eingebrochen! Im Wagen saßen nur Lady Catherines Tochter und deren Begleiterin. Miss de Bourgh sah blass und schlecht gelaunt aus. ›Sie passt gut zu Mr. Darcy‹, dachte Elizabeth boshaft. Denn ihn sollte die junge Dame einmal heiraten.",
+ "belohnung": {
+  "ep": 100,
+  "perlen": 10,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Pfarrhaus und Gutshaus",
+  "text": "Reiche Gutsbesitzer durften damals bestimmen, wer in ihrer Gemeinde Pfarrer wurde. Mr. Collins verdankt Lady Catherine also Haus und Einkommen. Darum lobt er sie so sehr."
+ },
+ "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv06_01b_nur-miss-de-bourgh.svg"
+}

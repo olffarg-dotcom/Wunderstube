@@ -1,0 +1,85 @@
+{
+ "id": "sv09_l04",
+ "kapitel": 9,
+ "kapitelTitel": "Pemberley",
+ "level": 4,
+ "titel": "Besuch von Georgiana",
+ "buch": "Stolz und Vorurteil (Jane Austen)",
+ "bild": "buecher/stolz-und-vorurteil/bilder/sv09_04_besuch-von-georgiana.svg",
+ "szene": "Am nächsten Tag hält ein Wagen vor dem Gasthof in Lambton. Mr. Darcy bringt seine Schwester mit! In der Stadt sagt man, Georgiana sei furchtbar stolz. Elizabeth merkt schnell, dass das nicht stimmt. Georgiana ist nur sehr schüchtern und bringt kaum ein Wort heraus. Dann poltert Mr. Bingley die Treppe herauf, fröhlich wie immer. Er weiß noch auf den Tag genau, wann er zuletzt mit Jane getanzt hat. Und Georgiana sieht er gar nicht verliebt an. Elizabeth freut sich. Hat Caroline sich also getäuscht?",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was merkt Elizabeth bei dem Besuch?",
+   "frage": "Wie ist Georgiana wirklich?",
+   "optionen": [
+    {
+     "text": "sehr schüchtern",
+     "richtig": true
+    },
+    {
+     "text": "sehr stolz"
+    },
+    {
+     "text": "sehr frech"
+    }
+   ],
+   "tipps": [
+    "† Sie bringt kaum ein Wort heraus. Ist das Stolz?"
+   ],
+   "notiz": "Man hatte gesagt, »Miss Darcy sei überaus stolz«, doch Elizabeth sieht nach wenigen Minuten, »dass sie nur überaus schüchtern war«. Ob ihr dabei noch jemand einfällt, der stolz wirkt und schweigt†?"
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was merkt Elizabeth bei dem Besuch?",
+   "frage": "Was weiß Mr. Bingley noch genau?",
+   "optionen": [
+    {
+     "text": "wann er zuletzt mit Jane tanzte",
+     "richtig": true
+    },
+    {
+     "text": "wie viel sein Pferd kostet"
+    },
+    {
+     "text": "wo Lydia wohnt"
+    }
+   ],
+   "tipps": [
+    "† Es geschah auf einem Ball."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was merkt Elizabeth bei dem Besuch?",
+   "frage": "Was sieht Elizabeth ihm an?",
+   "optionen": [
+    {
+     "text": "Er ist nicht in Georgiana verliebt",
+     "richtig": true
+    },
+    {
+     "text": "Er hat Jane vergessen"
+    },
+    {
+     "text": "Er ist böse auf sie"
+    }
+   ],
+   "tipps": [
+    "† Achte darauf, wie er Georgiana ansieht."
+   ]
+  }
+ ],
+ "aufloesung": "Zum Abschied lud Georgiana alle nach Pemberley ein. Ihr Bruder hatte sie dazu ermuntert. Elizabeth lag in dieser Nacht zwei Stunden wach und dachte nach. Sie hasste Mr. Darcy nicht, schon lange nicht mehr. Sie achtete ihn. Und sie war ihm dankbar. Aber was war sie noch?",
+ "belohnung": {
+  "ep": 110,
+  "perlen": 11,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Der sechsundzwanzigste November",
+  "text": "An diesem Tag war der Ball in Netherfield. Mr. Bingley nennt das Datum aus dem Kopf. Mehr sagt er nicht, aber Elizabeth versteht. Das steht so im Buch."
+ },
+ "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv09_04b_wach-in-der-nacht.svg"
+}

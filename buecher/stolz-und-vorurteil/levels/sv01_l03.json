@@ -1,0 +1,90 @@
+{
+ "id": "sv01_l03",
+ "kapitel": 1,
+ "kapitelTitel": "Ein reicher Nachbar",
+ "level": 3,
+ "titel": "Mr. Bennet macht ein Geheimnis daraus",
+ "buch": "Stolz und Vorurteil (Jane Austen)",
+ "bild": "buecher/stolz-und-vorurteil/bilder/sv01_03_das-geheimnis.svg",
+ "szene": "„Ich hoffe, dein Hut wird Mr. Bingley gefallen, Lizzy“, sagt Mr. Bennet. Seine Frau ist beleidigt. Wie soll das gehen? Sie kennen den Mann ja nicht! Doch Mr. Bennet hat ein Geheimnis: Er war heute Morgen schon in Netherfield und hat Mr. Bingley besucht. Das verrät er noch nicht. Lieber neckt er alle ein wenig. Er bietet an, Mr. Bingley den Nachbarn vorzustellen. Er fragt Mary nach ihrer klugen Meinung. Erst wenn seine Frau ruft, sie habe Mr. Bingley satt, will er mit der Wahrheit herausrücken.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "ueberzeugen",
+   "aufgabe": "Hilf Mr. Bennet, die Neuigkeit im richtigen Augenblick zu verraten.",
+   "gegenueber": "Mrs. Bennet",
+   "anzeige": "Mrs. Bennet†",
+   "stufen": [
+    "beleidigt†",
+    "verwirrt†",
+    "begeistert†"
+   ],
+   "reaktion": "† Mrs. Bennet schüttelt nur den Kopf.",
+   "runden": [
+    {
+     "einwand": "Wir kennen Mr. Bingley doch gar nicht!",
+     "karten": [
+      {
+       "text": "Dann stelle ich ihn eben den Nachbarn vor.",
+       "richtig": true
+      },
+      {
+       "text": "† Dann ziehen wir weg."
+      },
+      {
+       "text": "† Dann lade ich lieber den König ein."
+      }
+     ],
+     "antwort": "† Mrs. Bennet schnappt nach Luft."
+    },
+    {
+     "einwand": "Unsinn, Unsinn!",
+     "karten": [
+      {
+       "text": "Was sagst du dazu, Mary? Du liest doch dicke Bücher.",
+       "richtig": true
+      },
+      {
+       "text": "† Kitty, huste bitte lauter."
+      },
+      {
+       "text": "† Dann gehe ich jetzt schlafen."
+      }
+     ],
+     "antwort": "† Mary denkt nach und weiß keine Antwort."
+    },
+    {
+     "einwand": "Ich habe Mr. Bingley satt!",
+     "karten": [
+      {
+       "text": "Wie schade! Ich habe ihn heute Morgen besucht.",
+       "richtig": true
+      },
+      {
+       "text": "† Gut, dann vergessen wir ihn."
+      },
+      {
+       "text": "† Er ist gestern wieder ausgezogen."
+      }
+     ],
+     "antwort": "† Mrs. Bennet springt vor Freude auf."
+    }
+   ],
+   "tipps": [
+    "† Lies noch einmal, was Mr. Bennet vorhat: erst vorstellen, dann Mary fragen, zuletzt die Wahrheit."
+   ],
+   "notiz": "»Was habt ihr für einen vortrefflichen Vater, Kinder«, schwärmt Mrs. Bennet jetzt. Eine Minute vorher klang das noch ganz anders. Den Rest des Abends rätseln alle, wann Mr. Bingley den Besuch wohl erwidert."
+  }
+ ],
+ "aufloesung": "Alle starrten ihn an. Mrs. Bennet jubelte und behauptete, sie habe es die ganze Zeit gewusst. „Nun, Kitty, darfst du husten, so viel du willst“, sagte Mr. Bennet. Dann ging er hinaus. So viel Freude auf einmal war ihm zu anstrengend.",
+ "belohnung": {
+  "ep": 110,
+  "perlen": 11,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Erst der Vater, dann die Töchter",
+  "text": "Damen durften einen fremden Herrn nicht einfach ansprechen. Zuerst musste der Hausherr ihn besuchen. Danach durfte sich die ganze Familie mit ihm bekannt machen. Darum drängt Mrs. Bennet so."
+ },
+ "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv01_03b_jubel-im-salon.svg"
+}
