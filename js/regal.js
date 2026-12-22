@@ -24,8 +24,9 @@
   // Buchart je Autor (Gemini-Rücken bilder/regal/ruecken_<name>.webp, 18.12.2026): Bild und Höhe (Anteil des Fachs)
   const BUCHART = {
     verne: { bild: 'verne', hoehe: 0.88 }, poe: { bild: 'poe', hoehe: 0.93 }, stevenson: { bild: 'stevenson', hoehe: 0.84 },
-    may: { bild: 'may', hoehe: 0.9 }, wells: { bild: 'wells', hoehe: 0.86 }, lovecraft: { bild: 'lovecraft', hoehe: 0.7 },
+    may: { bild: 'may', hoehe: 0.9 }, wells: { bild: 'wells', hoehe: 0.86 }, lovecraft: { bild: 'lovecraft', hoehe: 0.78 },
     twain: { bild: 'twain', hoehe: 0.86 }, defoe: { bild: 'defoe', hoehe: 0.9 }, lasswitz: { bild: 'lasswitz', hoehe: 0.9 },
+    austen: { bild: 'allgemein2', hoehe: 0.84 }, bronte: { bild: 'allgemein3', hoehe: 0.88 }, // noch ohne eigene Rücken
     _: { bild: 'allgemein1', hoehe: 0.86 } // allgemein1–3: Vorlagen für eigene Bücher
   };
   const art = w => BUCHART[w.autorId] || BUCHART._;
@@ -35,27 +36,72 @@
   function regal() {
     const st = K.stand();
     let r = st.regal;
-    if (!r || !Array.isArray(r.boeden) || r.boeden.length !== 5) r = st.regal = { boeden: anfang(), liegend: {} };
+    if (!r || !Array.isArray(r.boeden) || r.boeden.length !== 5) r = st.regal = { boeden: [[], [], [], [], []], liegend: {}, x: {}, sortiert: false };
+    if (r.sortiert === undefined) r.sortiert = true; // ältere Stände: ob der Leser geordnet hat, ist unbekannt → nichts umwerfen
     r.liegend = r.liegend || {};
     r.x = r.x && typeof r.x === 'object' ? r.x : {};
-    // aufräumen: Unbekanntes raus, Doppeltes raus, Fehlendes (neue Bücher) auf den ersten Boden mit Platz
+    // aufräumen: Unbekanntes raus, Doppeltes raus
     const da = new Set(), ids = new Set([...werke().map(w => w.id), TRUHE]);
     r.boeden = r.boeden.map(b => (Array.isArray(b) ? b : []).map(e => (Array.isArray(e) ? e : [e]).filter(id => ids.has(id) && !da.has(id) && da.add(id))).filter(e => e.length));
-    for (const id of ids) if (!da.has(id)) {
-      const i = r.boeden.findIndex((b, n) => passt(b, [id], n));
-      r.boeden[i < 0 ? 4 : i].push([id]);
-    }
     for (const k of Object.keys(r.x)) if (!da.has(k) || !(r.x[k] >= 0 && r.x[k] <= 1)) delete r.x[k];
+    const fehlt = [...ids].filter(id => !da.has(id));
+    if (fehlt.length) {
+      // Hat der Leser noch nie selbst geordnet, wird alles neu und gleichmäßig verteilt (Florian 22.12.2026: neue
+      // Bücher sahen oben „reingequetscht“ aus); sonst kommt jedes neue Buch in die größte freie Lücke des Regals.
+      if (!r.sortiert) { r.boeden = anfang(); r.x = { [TRUHE]: 1 }; r.liegend = {}; }
+      else {
+        const gruppen = new Map();
+        for (const id of fehlt) { const w = Buecher.get(id), k = w ? w.autorId : id; gruppen.set(k, [...(gruppen.get(k) || []), id]); }
+        for (const ids of gruppen.values()) einstellen(r, ids);
+      }
+    }
     return r;
   }
-  // Anfangsordnung: je Autor ein Boden, solange Böden frei sind; die Truhe rechts auf den mittleren Boden
-  function anfang() {
-    const b = [[], [], [], [], []]; let n = 0, letzter = null;
-    for (const w of werke()) {
-      if (letzter && w.autorId !== letzter && n < 4 && b[n].length) n++;
-      b[n].push([w.id]); letzter = w.autorId;
+  // Neue Bücher eines Autors zusammen in die größte Lücke (zwischen den Einträgen oder am Rand) eines Bodens,
+  // links angelehnt an das Buch davor; passt die Gruppe nirgends am Stück, Buch für Buch
+  function einstellen(r, ids) {
+    const W = nutzBreite(), g = LUECKE * skala();
+    let best = null;
+    r.boeden.forEach((b, n) => {
+      if (!ids.every((id, i) => passt(b.concat(ids.slice(0, i).map(x => [x])), [id], n))) return;
+      const gw = ids.reduce((a, id) => a + breiteVon([id], n), 0) + g * (ids.length - 1), it = lage(b, n);
+      for (let i = 0; i <= it.length; i++) {
+        const von = i ? it[i - 1].x + it[i - 1].w + g : 0, bis = i < it.length ? it[i].x - g : W;
+        if (bis - von >= gw && (!best || bis - von > best.platz)) best = { n, platz: bis - von, x: von };
+      }
+    });
+    if (!best) {
+      if (ids.length > 1) return ids.forEach(id => einstellen(r, [id]));
+      const n = r.boeden.reduce((m, b, k) => (b.length < r.boeden[m].length ? k : m), 0);
+      r.boeden[n].push([ids[0]]); lage(r.boeden[n], n); return;
     }
-    b[Math.min(2, 4)].push([TRUHE]);
+    let x = best.x;
+    for (const id of ids) { r.boeden[best.n].push([id]); r.x[id] = Math.round(x / W * 10000) / 10000; x += breiteVon([id], best.n) + g; }
+    lage(r.boeden[best.n], best.n);
+  }
+  // Anfangsordnung: Bücher eines Autors zusammen, die Autoren der Reihe nach so auf die 5 Böden verteilt, dass der
+  // vollste Boden möglichst wenig voll ist (Florian 22.12.2026: unten war alles vollgestopft); die Truhe rechts auf
+  // den Boden mit dem meisten Platz. Passt ein Autor nicht auf einen Boden, wird Buch für Buch verteilt.
+  function anfang() {
+    const ws = werke(), g = LUECKE * skala(), N = 5;
+    const gruppen = [];
+    for (const w of ws) { const l = gruppen[gruppen.length - 1]; if (l && l.autor === w.autorId) l.ids.push(w.id); else gruppen.push({ autor: w.autorId, ids: [w.id] }); }
+    const teile = gruppen.every(gr => passt([], null, 0) && gr.ids.reduce((a, id) => a + dicke(id) + g, 0) <= innenBreite() - 4) ? gruppen : ws.map(w => ({ ids: [w.id] }));
+    const bw = teile.map(t => t.ids.reduce((a, id) => a + dicke(id) + g, 0));
+    // dp[k][i]: kleinste größte Belegung, wenn die ersten i Teile auf k Böden stehen (Teile bleiben in Reihenfolge)
+    const M = teile.length, dp = [], wahl = [];
+    const summe = (i, j) => bw.slice(i, j).reduce((a, x) => a + x, 0);
+    for (let k = 0; k <= N; k++) { dp.push(Array(M + 1).fill(Infinity)); wahl.push(Array(M + 1).fill(0)); }
+    dp[0][0] = 0;
+    for (let k = 1; k <= N; k++) for (let i = 0; i <= M; i++) for (let j = 0; j <= i; j++) {
+      const v = Math.max(dp[k - 1][j], summe(j, i));
+      if (v < dp[k][i]) { dp[k][i] = v; wahl[k][i] = j; }
+    }
+    const b = [[], [], [], [], []];
+    for (let k = N, i = M; k > 0; k--) { const j = wahl[k][i]; for (let t = j; t < i; t++) b[k - 1].push(...teile[t].ids.map(id => [id])); i = j; }
+    const frei = k => innenBreite() - b[k].reduce((a, e) => a + breiteVon(e, k) + g, 0);
+    const t = [2, 1, 3, 0, 4].reduce((m, k) => (frei(k) > frei(m) + 1 ? k : m), 2);
+    b[t].push([TRUHE]);
     return b;
   }
 
@@ -136,14 +182,18 @@
   function start() {
     if (window.Klang) Klang.ort('start');
     if (window.Zeitvertreib && Zeitvertreib._anhalten) Zeitvertreib._anhalten();
-    const st = K.stand(), r = regal();
+    const st = K.stand();
     const schirm = $('div', { class: 'schirm bibliothek' + (ordnen ? ' ordnen' : '') });
     const kopf = $('div', { class: 'bib-kopf' },
       $('div', { class: 'bib-zeile' },
         $('h1', { text: 'Meine Bibliothek' }),
         ordnen ? $('button', { class: 'haupt bib-fertig', text: 'Fertig', onclick: () => { ordnen = false; start(); } })
           : $('button', { 'aria-label': 'Einstellungen', class: 'zahnrad', text: '⚙', onclick: () => Menue.einstellungen(start) })),
-      ordnen ? $('p', { class: 'bib-hilfe', text: 'Ziehen zum Verschieben · Antippen zum Hinlegen oder Aufstellen · Liegende Bücher lassen sich stapeln' })
+      ordnen ? $('div', { class: 'bib-hilfe' },
+        $('p', { text: 'Ziehen zum Verschieben · Antippen zum Hinlegen oder Aufstellen · Liegende Bücher lassen sich stapeln' }),
+        $('button', { class: 'link bib-neu', text: '↺ Alle Bücher neu verteilen', onclick: () => {
+          const r = regal(); r.boeden = anfang(); r.x = { [TRUHE]: 1 }; r.liegend = {}; r.sortiert = false; K.speichern(); start();
+        } }))
         : $('div', { class: 'bib-knoepfe' }, weiterlesenKnopf(st), weiterhoerenKnopf(st)));
     const d3 = will3d();
     if (d3) laden3d();
@@ -161,7 +211,10 @@
     // Hohe Handys: freien Platz unten nutzen und das Regal bis 15 % in die Höhe ziehen (Florian 21.12.2026)
     mass = { breite, hoehe: Math.max(Math.round(breite / B.seiten), Math.min(Math.floor(verfuegbar), Math.round(breite / B.seiten * 1.15))) };
     bild.style.width = rahmen.style.width = breite + 'px'; bild.style.height = rahmen.style.height = mass.hoehe + 'px';
+    const r = regal(); // erst jetzt: Einsortieren neuer Bücher rechnet mit den Maßen dieses Regals
+    bild.style.setProperty('--rs', skala().toFixed(3)); // Schrift auf den Rücken wächst mit dem Regal
     r.boeden.forEach((b, n) => bild.append(bodenEl(b, n)));
+    einpassen(bild);
     if (d3 && R3) { R3.zeichnen(bild, B); R3.wackeln(ordnen && !(document.documentElement.dataset.bewegung === 'wenig')); }
     if (!ordnen) zoombar(rahmen, bild);
     if (!st.eingefuehrt && window.Menue) Menue.einfuehrung();
@@ -209,6 +262,17 @@
     };
     rahmen.addEventListener('touchend', ende);
     rahmen.addEventListener('touchcancel', ende);
+  }
+
+  // Titel, die nicht aufs Schild passen, in kleinen Schritten verkleinern, notfalls trennen (kleine Handys, 360 px)
+  function einpassen(bild) {
+    for (const t of bild.querySelectorAll('.r-titel')) {
+      const sch = t.parentNode, voll = () => sch.scrollHeight > sch.clientHeight + 1 || sch.scrollWidth > sch.clientWidth + 1;
+      const anfangs = parseFloat(getComputedStyle(t).fontSize);
+      const kleiner = grenze => { let fs = anfangs; t.style.fontSize = ''; while (fs > grenze && voll()) { fs -= 0.5; t.style.fontSize = fs + 'px'; } };
+      kleiner(7.5);
+      if (voll()) { t.classList.add('trennen'); kleiner(6); } // erst wenn es sonst zu klein würde: Silbentrennung
+    }
   }
 
   function bodenEl(boden, n) {
@@ -333,7 +397,7 @@
       ziel.push(alt); r.x[alt[0]] = z.x / nutzBreite();
       lage(ziel, z.n, alt);
     }
-    K.speichern(); start();
+    regal().sortiert = true; K.speichern(); start();
   }
   function verschieben(e, n, [db, dp]) {
     const r = regal(), boden = r.boeden[n], alt = boden.find(x => x.join() === e.join()); if (!alt) return;
@@ -344,7 +408,7 @@
       if (!passt(r.boeden[z], alt, z)) { Spiel.meldung('Kein Platz mehr auf diesem Boden'); return; }
       boden.splice(i, 1); r.boeden[z].push(alt); n = z; lage(r.boeden[z], z, alt);
     }
-    K.speichern(); start();
+    regal().sortiert = true; K.speichern(); start();
     const neu = document.querySelector(`.bibliothek .boden[data-boden="${n}"] .eintrag[data-pos="${r.boeden[n].indexOf(alt)}"]`);
     if (neu) (neu.matches('button') ? neu : neu.querySelector('button')).focus();
   }
@@ -367,7 +431,7 @@
       if (!passt(boden, null, n)) { if (war) r.liegend[id] = true; else delete r.liegend[id]; Spiel.meldung(war ? 'Kein Platz zum Aufstellen' : 'Kein Platz zum Hinlegen auf diesem Boden'); return start(); }
       lage(boden, n, alt);
     }
-    K.speichern(); start();
+    regal().sortiert = true; K.speichern(); start();
   }
 
   // ---------- Weiterlesen / Weiterhören ----------
@@ -439,7 +503,7 @@
         $('button', { class: 'bs-breit', onclick: () => { st.letztesBuch = id; K.speichern(); Spiel.uebersicht(); } },
           $('span', { text: '📜 Kapitel' }), $('span', { class: 'klein', text: fertig ? 'durchgespielt ✓' : `${p} % · ${geloest} von ${anzahl} Abschnitten` })),
         $('button', { disabled: !geloest, onclick: () => (hSpiel ? hoeren({ art: 'spiel', id, w, p: hSpiel }) : Hoerbuch.auswahl('spiel')) },
-          $('span', { text: '🎧 Hörbuch' }), $('span', { class: 'klein', text: !geloest ? 'erst ein Abschnitt lesen' : hSpiel ? `zuletzt: ${hSpiel.label || ''}` : 'so weit gespielt' })),
+          $('span', { text: '🎧 Hörbuch' }), $('span', { class: 'klein', text: !geloest ? 'erst einen Abschnitt lesen' : hSpiel ? `zuletzt: ${hSpiel.label || ''}` : 'so weit gespielt' })),
         w.original ? $('button', { class: origFrei ? '' : 'gesperrt', onclick: () => (!origFrei ? Hoerbuch.codeFenster(w, () => buchseite(id)) : hOrig ? hoeren({ art: 'original', id, w, p: hOrig }) : Hoerbuch.auswahl('original')) },
           $('span', { text: (origFrei ? '' : '🔒 ') + 'Originalhörbuch' }), $('span', { class: 'klein', text: !origFrei ? 'nach dem Durchspielen · oder Code eingeben' : hOrig ? `zuletzt: ${hOrig.label || ''}` : 'der ganze Buchtext' })) : null,
         (w.register || []).length ? $('button', { class: 'bs-breit', onclick: () => register(id) },
