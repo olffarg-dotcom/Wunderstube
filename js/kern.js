@@ -556,7 +556,7 @@
     });
     bilder.forEach(b => b.addEventListener('click', umschalten));
     box.addEventListener('transitionend', e => { if (e.target === box) folgen(true); });
-    const ro = new ResizeObserver(() => { if (!zug) stellen(); }); ro.observe(schirm); ro.observe(reihe); // erste Höhe, Drehen, Mini-Player, Tempo-Leiste
+    const ro = new ResizeObserver(() => { if (!zug) stellen(); }); ro.observe(schirm); ro.observe(reihe); if (kopf) ro.observe(kopf); // erste Höhe, Drehen, Mini-Player, Tempo-Leiste
     return { oeffnen() { zu = false; stellen(); } };
   }
   // Notizen der Rätselschritte: was man zum Lösen braucht und nicht in der Szene steht (immer aus dem Buch).

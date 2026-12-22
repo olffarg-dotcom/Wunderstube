@@ -17,7 +17,7 @@
   font-family: Georgia, "Times New Roman", serif;
 }
 * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
-html, body { margin: 0; height: 100%; background: #111; color: var(--schrift); overscroll-behavior: none; }
+html, body { margin: 0; height: 100%; overflow: hidden; background: #111; color: var(--schrift); overscroll-behavior: none; }
 body { display: flex; justify-content: center; }
 .rahmen { position: relative; width: 100%; max-width: calc(100vh * 9 / 16); height: 100vh; height: 100dvh; overflow: hidden; background: var(--meer); user-select: none; -webkit-user-select: none; }
 button { font: inherit; min-height: var(--ziel); min-width: var(--ziel); border: 2px solid var(--rand); border-radius: 6px; background: var(--flaeche); color: var(--schrift); padding: 6px 14px; cursor: pointer; }
@@ -360,7 +360,7 @@ button.link { background: none; border: 0; padding: 0 .2em; font: inherit; text-
 .kopf-rechts { display: flex; gap: 8px; }
 .hb-auswahl .hb-liste { max-height: 55vh; overflow-y: auto; display: flex; flex-direction: column; gap: 6px; margin: 8px 0 12px; }
 .hb-auswahl .levelknopf .sterne { font-size: .85rem; }
-.hoerbuch { background: #0b0d10; color: #f4ead2; overflow: hidden; }
+.hoerbuch { background: #0b0d10; color: #f4ead2; overflow: clip; }
 .hb-bild { position: absolute; inset: 0; background-size: contain; background-repeat: no-repeat; background-position: center; opacity: 0; transition: opacity 1.4s ease; }
 .hb-bild.sichtbar { opacity: 1; }
 .hb-bild.zoom { animation: hb-fahrt 40s ease-out forwards; }
@@ -510,7 +510,7 @@ body.hb-mini-an #spiel .schirm { bottom: calc(58px + env(safe-area-inset-bottom)
 .tempo-regler { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin: 6px 0; }
 .tempo-regler .tempo-wert { min-width: 4.2em; text-align: center; font-weight: bold; }
 .tempo-regler button:not(.link) { min-width: 44px; font-size: 1.2rem; }
-.hb-tempo { display: flex; justify-content: center; align-items: center; gap: 10px; margin-top: 8px; color: #f4ead2; }
+.hb-tempo { order: 10; flex: 1 0 100%; box-sizing: border-box; display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 4px 10px; margin-top: 4px; padding: 6px 8px; border-radius: 10px; background: rgba(0,0,0,.6); color: #f4ead2; }
 .hb-tempo > .hinweis-klein { color: #f4ead2; }
 .hb-tempo[hidden] { display: none; }
 .hb-tempo button { background: rgba(0,0,0,.35); color: #f4ead2; border-color: rgba(244,234,210,.5); }
