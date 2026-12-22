@@ -60,7 +60,10 @@
    "sein Freund"
   ],
   "text": "Dupins Freund, mit dem er in Paris zusammenwohnt.",
-  "werk": "brief"
+  "werk": "brief",
+  "sucheOriginal": [
+   "meinem Freund August Dupin"
+  ]
  },
  {
   "name": "Herr G.",
@@ -96,7 +99,11 @@
    "Fischer"
   ],
   "text": "Ein Fischer von den Lofoten, der einen Fremden auf den Helseggen führt und ihm seine Geschichte erzählt.",
-  "werk": "maelstroem"
+  "werk": "maelstroem",
+  "sucheOriginal": [
+   "alte Mann",
+   "Führer"
+  ]
  },
  {
   "name": "Die Brüder des Fischers",
@@ -105,7 +112,10 @@
    "Bruder"
   ],
   "text": "Die beiden Brüder des Fischers, mit denen er zusammen ein Boot besaß.",
-  "werk": "maelstroem"
+  "werk": "maelstroem",
+  "sucheOriginal": [
+   "beiden Brüder"
+  ]
  },
  {
   "name": "Helseggen",

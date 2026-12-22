@@ -47,13 +47,13 @@
     return Buecher.alleVoll(geloeste.slice(ab)).then(alle => {
       const liste = abschnitte(alle, abLevel);
       const start = fortsetzen ? Math.max(0, liste.findIndex(a => a.pos === fortsetzen.pos)) : 0;
-      spielen(liste, { start, satz: fortsetzen && fortsetzen.satz, zeit: fortsetzen && fortsetzen.zeit, merke: merker('spiel', abLevel.buchId) });
+      spielen(liste, { start, satz: fortsetzen && fortsetzen.satz, zeit: fortsetzen && fortsetzen.zeit, buchId: abLevel.buchId, merke: merker('spiel', abLevel.buchId) });
     },
       () => Spiel.meldung('Kapitel konnten nicht geladen werden. Bitte mit dem Internet verbinden.', 3500));
   }
   // Spielt eine fertige Abschnittsliste ab (auch für das Original-Hörbuch, js/original.js).
   // Abschnitt: { art: 'kapitel'|…, bild, kopf, stand, meta, album, buchTitel, text, audio? }
-  // opt: { start (Abschnitt), satz, zeit (Sekunden im Audio), merke(fn: Position speichern) }
+  // opt: { buchId, start (Abschnitt), satz, zeit (Sekunden im Audio), merke(fn: Position speichern) }
   function spielen(liste, opt = {}) {
     if (!liste.length) { Spiel.meldung('Noch kein Level gelöst'); return; }
     if (Hoerbuch._lauf && Hoerbuch._lauf.beenden) Hoerbuch._lauf.beenden(false); // ein Hörbuch zur Zeit
@@ -77,6 +77,7 @@
     const tempoKnopf = $('button', { class: 'hb-tempo-knopf', 'aria-label': 'Tempo der Stimme', text: tempoKnopfText(), onclick: () => { tempoLeiste.hidden = !tempoLeiste.hidden; } });
     const kopf = $('div', { class: 'hb-oben' },
       $('button', { 'aria-label': 'Hörbuch schließen', text: '✕', onclick: () => schliessen() }), $('div', { class: 'hb-stand-box' }, stand, balken),
+      window.Regal && opt.buchId ? Regal.registerKnopf(opt.buchId, personen) : null,
       mitAudio ? tempoKnopf : null,
       // Nebenbei spielen: nur mit vertontem Audio
       mitAudio ? $('button', { class: 'hb-mini-knopf', 'aria-label': 'Weiterhören und nebenbei spielen', text: '⌄ Spielen', onclick: verkleinern }) : null);
@@ -199,6 +200,11 @@
       if (n !== satz) { satz = n; markiere(); } else folgen();
       if (Date.now() - letztesMerken > 5000) merken();
     });
+    // „Personen & Orte“ bis zur Hörstelle: hält an und läuft nach dem Schließen weiter
+    function personen() {
+      const lief = laeuft; if (lief) pause(); else merken();
+      Regal.register(opt.buchId, () => { if (lief && !beendet && !laeuft) weiter(); });
+    }
     function springe(n) { if (n < 0) n = 0; if (n >= liste.length) return ende(); starte(n); }
     // Spulen: mit Audio um Sekunden, ohne Aufnahme satzweise
     function spulen(sek) {
@@ -222,7 +228,7 @@
       const anteil = a.audio && ton.duration ? zeit / ton.duration : (teile.length ? satz / teile.length : 0);
       balkenInnen.style.width = `${Math.min(100, (i + anteil) / liste.length * 100)}%`;
       letztesMerken = Date.now();
-      if (opt.merke && a.pos) opt.merke({ pos: a.pos, satz, zeit, label: a.stand || a.kopf || '' });
+      if (opt.merke && a.pos) opt.merke({ pos: a.pos, satz, zeichen: gelesen(), zeit, label: a.stand || a.kopf || '' });
     }
 
     // behalteTon: beim Abschnittswechsel mit Aufnahme das Audio-Element NICHT anhalten, nur die Quelle tauschen.
@@ -232,10 +238,12 @@
       marke++; clearTimeout(uhr);
       if (!behalteTon) ton.pause();
     }
+    // Zeichen dieses Abschnitts bis zum Ende des laufenden Satzes
+    const gelesen = () => teile.slice(0, satz + 1).reduce((s, t) => s + t.length + 1, 0);
     // Teile mit mehreren Bildern (bilder: [[Zeichenposition, Bild], …]): Bild zur laufenden Textstelle zeigen
     function bildZurStelle() {
       const a = liste[i]; if (!a || !a.bilder) return;
-      const stelle = teile.slice(0, satz + 1).reduce((s, t) => s + t.length + 1, 0);
+      const stelle = gelesen();
       let url = a.bild; for (const [ab, b] of a.bilder) if (ab < stelle) url = b;
       zeigeBild(url);
     }
@@ -420,7 +428,7 @@
     // Beginnt das Buch ohne Bild (Nautilus, erster Teil), gleich das erste folgende zeigen statt eines leeren Schirms
     if (liste.length && !liste[0].bild && !liste[0].bilder) liste[0].bild = (liste.find(a => a.bild) || {}).bild;
     const start = fortsetzen ? Math.max(0, liste.findIndex(a => a.pos === fortsetzen.pos)) : 0;
-    spielen(liste, { start, satz: fortsetzen && fortsetzen.satz, zeit: fortsetzen && fortsetzen.zeit, merke: merker('original', buch.id) });
+    spielen(liste, { start, satz: fortsetzen && fortsetzen.satz, zeit: fortsetzen && fortsetzen.zeit, buchId: buch.id, merke: merker('original', buch.id) });
   }
 
   // Für andere Tonquellen (Vorlesen im Level, Fabelbuch): Hörbuch anhalten bzw. abfragen, ob es nebenbei läuft

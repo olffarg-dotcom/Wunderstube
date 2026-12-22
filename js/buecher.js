@@ -57,7 +57,9 @@
         }
         if (b.register) { // Einträge dieses Werks und der Werke davor (Teil II kennt die Figuren aus Teil I)
           const bisher = new Set(b.levels.filter(l => l.kapitel <= bis && (w.fortsetzung || l.kapitel >= von)).map(l => l.id));
-          werk.register = b.register.filter(e => bisher.has(e.ab));
+          const teile = (b.original || []).map(k => k.id), letztes = teile.findLastIndex(k => k.startsWith(w.original || ''));
+          const gehoert = e => { const k = e.hoer[0].split('_')[0]; return w.fortsetzung ? teile.indexOf(k) <= letztes : k.startsWith(w.original || ''); };
+          werk.register = b.register.filter(e => (e.ab ? bisher.has(e.ab) : gehoert(e)));
         }
         if (w.quellen && b.quellen) werk.quellen = w.quellen.map(i => b.quellen[i]);
         buecher[w.id] = werk; if (!aktivId) aktivId = w.id;

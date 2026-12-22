@@ -57,13 +57,24 @@ for (const id of readdirSync(join(root, 'buecher'))) {
   const original = existsSync(oPfad) ? JSON.parse(readFileSync(oPfad, 'utf8')) : null;
   const originalAudio = {};
   if (original) for (const f of readdirSync(odir)) { const m = f.match(/^(b\d+k\d+_\d+)\.(m4a|mp3|ogg|opus)$/); if (m) originalAudio[m[1]] = `buecher/${id}/original/${f}`; }
-  // Personen- und Ortsregister (buecher/<id>/register.json, von Hand): erstes Level, in dem ein Suchwort vorkommt → „ab“
+  // Personen- und Ortsregister (buecher/<id>/register.json, von Hand): erstes Level, in dem ein Suchwort vorkommt → „ab“;
+  // erste Stelle im Original-Hörbuch („sucheOriginal“, sonst „suche“) → „hoer“: [Teil, Zeichen]
   const rPfad = join(root, 'buecher', id, 'register.json');
+  const originalTeile = (original || []).flatMap(k => {
+    const s = readFileSync(join(odir, k.id + '.js'), 'utf8'); return JSON.parse(s.slice(s.indexOf(', {') + 2, s.lastIndexOf(')'))).teile;
+  });
   const register = existsSync(rPfad) ? JSON.parse(readFileSync(rPfad, 'utf8')).map(e => {
     const w = e.werk && (meta.werke || []).find(x => x.id === e.werk); // nur in den Kapiteln dieses Werks suchen
     const l = levels.find(x => { if (w && (x.kapitel < w.kapitel[0] || x.kapitel > w.kapitel[1])) return false; const t = JSON.stringify(x); return e.suche.some(s => t.includes(s)); });
     if (!l) console.log(`Register ${id}: „${e.name}“ kommt in keinem Level vor`);
-    return l ? { name: e.name, art: e.art, text: e.text, ab: l.id } : null;
+    let hoer = null;
+    for (const t of originalTeile) {
+      if (w && w.original && !t.id.startsWith(w.original)) continue;
+      const st = (e.sucheOriginal || e.suche).map(s => t.text.indexOf(s)).filter(n => n >= 0);
+      if (st.length) { hoer = [t.id, Math.min(...st)]; break; }
+    }
+    if (originalTeile.length && !hoer) console.log(`Register ${id}: „${e.name}“ kommt im Original-Hörbuch nicht vor (sucheOriginal ergänzen)`);
+    return l || hoer ? Object.assign({ name: e.name, art: e.art, text: e.text }, l ? { ab: l.id } : {}, hoer ? { hoer } : {}) : null;
   }).filter(Boolean) : null;
   const buch = Object.assign({}, meta, register ? { register } : {}, {
     audio, bilderKlein, original, originalAudio,
