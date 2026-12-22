@@ -118,3 +118,10 @@ T[14, 3] = [kurs('Führe Jane durch den dunklen Wald nach Ferndean.', 7, 10, [(1
   sperren(('G', 'Gestrüpp†', [(3, 7), (3, 6), (2, 7)]), ('D', 'Dichtes Gestrüpp†', [(2, 3), (3, 3), (4, 3)])), 3, '† Durch das Gestrüpp kommst du nicht. Bleib auf dem Weg außen herum.', FREI)]
 T[14, 4] = [('fragen', 'Wer bringt das Wasser?', ['† „Geben Sie mir das Tablett“, sagt sie.', '† Er hat vier Pfoten.', '† Sehen kann er nicht. Aber er kann fühlen.'])]
 T[14, 5] = [('brett', 'Was wurde aus wem? Ordne die Karten zu.', '† St. John ist weit weg. Diana und Mary reisen gern zu Jane.')]
+
+# ---------------------------------------------------------------- Suchbilder: Tippflächen nach den fertigen Bildern (Rechtecke x0, y0, x1, y1 in %)
+FLAECHEN = {
+ (3, 1): ([('Teekanne', (32.4, 52.2, 53, 62.4)), ('Porzellantassen', (23, 58.4, 32.3, 63), (33.7, 62.6, 46.5, 66.2), (53.2, 56.5, 64, 60.8)),
+           ('Geröstetes Brot', (48, 61, 72.8, 65)), ('Offene Schublade', (43.3, 45.8, 62.4, 52)), ('Kuchen', (43.4, 34, 72, 45.5))], []),
+}
+for nr, (ziele, stoerer) in FLAECHEN.items(): tippflaechen(dict(schritte=T[nr]), ziele, stoerer)

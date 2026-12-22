@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Der schwarze Besucher",
  "buch": "Jane Eyre (Charlotte Brontë)",
- "bild": "buecher/jane-eyre/bilder/je01_05_der-schwarze-besucher.svg",
+ "bild": "buecher/jane-eyre/bilder/je01_05_der-schwarze-besucher.webp",
  "szene": "Drei Monate später werde ich ins Frühstückszimmer gerufen. Da steht etwas wie eine schwarze Säule: ein langer Mann mit buschigen Augenbrauen. Es ist Mr. Brocklehurst. Ihm gehört die Schule Lowood. „Bist du ein gutes Kind?“, fragt er. Meine Tante schüttelt für mich den Kopf. Er fragt mich aus: nach der Hölle, nach meinen Gebeten, nach der Bibel. Ich will nicht lügen. Und ich nehme mir vor: Ich sage einfach genau das, was ich denke. Gesund bleiben will ich, beten tue ich morgens und abends, und Psalmen finde ich langweilig.",
  "sternzeit": null,
  "schritte": [
@@ -86,5 +86,5 @@
   "titel": "Pfeffernüsse für Fromme",
   "text": "Mr. Brocklehursts Sohn sagt, er lerne lieber einen Psalm, als eine Pfeffernuss zu essen. Zur Belohnung bekommt er dann zwei. So schlau ist er also! Das steht so im Buch."
  },
- "bildLoesung": "buecher/jane-eyre/bilder/je01_05b_das-heft.svg"
+ "bildLoesung": "buecher/jane-eyre/bilder/je01_05b_das-heft.webp"
 }

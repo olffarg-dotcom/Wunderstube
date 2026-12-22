@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Wem gehört das Haus?",
  "buch": "Jane Eyre (Charlotte Brontë)",
- "bild": "buecher/jane-eyre/bilder/je04_02_wem-gehoert-das-haus.svg",
+ "bild": "buecher/jane-eyre/bilder/je04_02_wem-gehoert-das-haus.webp",
  "szene": "Am Morgen scheint die Sonne auf die grauen Zinnen von Thornfield. „Ihr Haus ist wunderschön“, sage ich zu Mrs. Fairfax. Sie lacht. „Meines? Gott segne Sie, Kind! Ich bin nur die Haushälterin. Das Haus gehört Mr. Rochester. Er ist oft auf Reisen und kommt immer ohne Ankündigung.“ Da läuft ein Mädchen mit langen Locken über den Rasen. Es ist Adele, meine Schülerin, etwa acht Jahre alt. Sie kommt aus Frankreich und singt und tanzt gern. Mr. Rochester sorgt für sie. „C’est là ma gouvernante?“, fragt sie. Ist das meine Lehrerin? Ich antworte auf Französisch, und sie strahlt.",
  "sternzeit": null,
  "schritte": [
@@ -100,5 +100,5 @@
   "titel": "Mündel",
   "text": "Ein Kind, für das ein Vormund sorgt, nannte man Mündel. Der Vormund entscheidet anstelle der Eltern. Auch Jane war eines, bei ihrer Tante. Adele hat mehr Glück mit ihrer Lehrerin."
  },
- "bildLoesung": "buecher/jane-eyre/bilder/je04_02b_adele-singt.svg"
+ "bildLoesung": "buecher/jane-eyre/bilder/je04_02b_adele-singt.webp"
 }

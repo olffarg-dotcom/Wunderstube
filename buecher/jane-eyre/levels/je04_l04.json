@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Das Lachen im dritten Stock",
  "buch": "Jane Eyre (Charlotte Brontë)",
- "bild": "buecher/jane-eyre/bilder/je04_04_das-lachen-im-dritten-stock.svg",
+ "bild": "buecher/jane-eyre/bilder/je04_04_das-lachen-im-dritten-stock.webp",
  "szene": "Ich bin allein im dunklen Flur. Da höre ich ein Lachen. Es klingt deutlich, aber kein bisschen froh. Dann wird es lauter, sodass es in allen leeren Zimmern hallt. „Mrs. Fairfax!“, rufe ich. „Haben Sie das gehört?“ „Das wird Grace Poole gewesen sein“, sagt sie ruhig. „Sie näht hier oben.“ Sie ruft den Namen, und gleich neben mir geht eine Tür auf. Heraus kommt eine Frau mit rotem Haar und einem harten Gesicht. Wie ein Gespenst sieht sie wirklich nicht aus. „Zu viel Lärm, Grace“, sagt Mrs. Fairfax. „Denk an deine Anweisungen!“",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Unheimliche Häuser",
   "text": "Dunkle Gänge, verschlossene Türen, seltsame Geräusche: Solche Geschichten nennt man Schauerromane. Sie waren vor zweihundert Jahren sehr beliebt. Charlotte Brontë kannte sie gut."
  },
- "bildLoesung": "buecher/jane-eyre/bilder/je04_04b_grace-poole.svg"
+ "bildLoesung": "buecher/jane-eyre/bilder/je04_04b_grace-poole.webp"
 }

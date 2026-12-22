@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Janes Unschuld",
  "buch": "Jane Eyre (Charlotte Brontë)",
- "bild": "buecher/jane-eyre/bilder/je03_02_janes-unschuld.svg",
+ "bild": "buecher/jane-eyre/bilder/je03_02_janes-unschuld.webp",
  "szene": "„Wer angeklagt wird, darf sich verteidigen“, sagt Miss Temple. „Erzähl mir alles. Aber übertreibe nichts.“ Also erzähle ich ruhig der Reihe nach. Mein Onkel nahm mich auf, und meine Tante versprach ihm, für mich zu sorgen. Dann warf John das Buch nach mir. Ich wurde ins rote Zimmer gesperrt. Danach kam Mr. Lloyd und hörte mir zu. „Den kenne ich“, sagt Miss Temple. „Ich schreibe ihm. Wenn er dasselbe sagt wie du, sollen es alle erfahren.“ Eine Woche später ist seine Antwort da. Miss Temple ruft die ganze Schule zusammen.",
  "sternzeit": null,
  "schritte": [
@@ -88,5 +88,5 @@
   "titel": "Beide Seiten hören",
   "text": "„Man höre auch die andere Seite“ ist ein sehr alter Satz aus dem Recht. Jeder, der beschuldigt wird, darf etwas dazu sagen. Mr. Brocklehurst hat das vergessen, Miss Temple nicht."
  },
- "bildLoesung": "buecher/jane-eyre/bilder/je03_02b_alle-hoeren-es.svg"
+ "bildLoesung": "buecher/jane-eyre/bilder/je03_02b_alle-hoeren-es.webp"
 }

@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Mr. Lloyd fragt nach",
  "buch": "Jane Eyre (Charlotte Brontë)",
- "bild": "buecher/jane-eyre/bilder/je01_04_mr-lloyd-fragt-nach.svg",
+ "bild": "buecher/jane-eyre/bilder/je01_04_mr-lloyd-fragt-nach.webp",
  "szene": "Ich wache in meinem Bett auf. Am Rand sitzt Mr. Lloyd, der Apotheker. Er ist kein Verwandter und keiner aus dem Haus. Wie gut das tut! Am nächsten Tag kommt er wieder. „Du hast geweint“, sagt er. „Warum?“ Bessie meint, ich wolle in der Kutsche mitfahren. „Nein“, sage ich, „weil ich so unglücklich bin!“ Er schickt sie zum Essen und hört mir zu. Ich erzähle ihm von John und vom roten Zimmer. „Möchtest du denn in eine Schule gehen?“, fragt er. Eine Schule? Eine Reise, ein neues Leben! „Ja“, sage ich.",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Apotheker als Arzt",
   "text": "Ein Arzt war im alten England teuer. Bei kleineren Leiden und für das Personal holte man oft den Apotheker. Mrs. Reed ruft ihn auch für Jane. Für ihre eigenen Kinder nimmt sie einen Arzt. Sachinfo† (die Regel im Haus Reed steht im Buch)."
  },
- "bildLoesung": "buecher/jane-eyre/bilder/je01_04b_fluestern-am-abend.svg"
+ "bildLoesung": "buecher/jane-eyre/bilder/je01_04b_fluestern-am-abend.webp"
 }

@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Abreise vor Sonnenaufgang",
  "buch": "Jane Eyre (Charlotte Brontë)",
- "bild": "buecher/jane-eyre/bilder/je02_01_abreise-vor-sonnenaufgang.svg",
+ "bild": "buecher/jane-eyre/bilder/je02_01_abreise-vor-sonnenaufgang.webp",
  "szene": "Es ist der 19. Januar, fünf Uhr früh. Bessie bringt ein Licht, aber ich bin schon halb angezogen. Sie kocht mir Milch mit Brot. Ich bringe keinen Löffel hinunter. „Lebewohl, Gateshead!“, rufe ich an der Haustür. Dann gehen wir mit der Laterne durch den dunklen Garten. In der Pförtnerwohnung steht mein Koffer. Um sechs Uhr hält die Kutsche mit vier Pferden. Ich klammere mich an Bessies Hals, doch man zieht mich fort. Fünfzig Meilen fahre ich ganz allein. Der Wind rauscht in den Bäumen, und ich schlafe ein. Als ich aufwache, ist es Nacht, und eine Tür geht auf.",
  "sternzeit": null,
  "schritte": [
@@ -88,5 +88,5 @@
   "titel": "Fünfzig Meilen",
   "text": "Fünfzig englische Meilen sind etwa 80 Kilometer. Eine Postkutsche brauchte dafür einen ganzen Tag, denn unterwegs wurden die Pferde gewechselt. Mit dem Auto dauert es heute gut eine Stunde."
  },
- "bildLoesung": "buecher/jane-eyre/bilder/je02_01b_ankunft-in-lowood.svg"
+ "bildLoesung": "buecher/jane-eyre/bilder/je02_01b_ankunft-in-lowood.webp"
 }

@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Abschied von Helen",
  "buch": "Jane Eyre (Charlotte Brontë)",
- "bild": "buecher/jane-eyre/bilder/je03_04_abschied-von-helen.svg",
+ "bild": "buecher/jane-eyre/bilder/je03_04_abschied-von-helen.webp",
  "szene": "Es ist elf Uhr, alle schlafen. Ich schleiche barfuß durch das Haus. Helen liegt in einem kleinen Bett in Miss Temples Zimmer. Die Pflegerin ist eingeschlafen. „Bist du es wirklich, Jane?“, fragt Helen. Ihre Stirn ist kalt, aber ihr Lächeln ist wie immer. „Deine Füße sind nackt“, flüstert sie. „Komm unter meine Decke.“ Sie legt den Arm um mich. „Ich bin glücklich“, sagt sie. „Sei nicht traurig. Ich gehe zu Gott.“ Sie glaubt ganz fest daran. „Ich bleibe bei dir“, sage ich. „Gute Nacht, Jane.“ „Gute Nacht, Helen.“",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Eine echte Helen",
   "text": "Das Vorbild für Helen war Charlottes große Schwester Maria. Sie wurde in der Schule krank und starb mit elf Jahren. Wenn dich etwas sehr traurig macht, hilft es, mit jemandem darüber zu reden."
  },
- "bildLoesung": "buecher/jane-eyre/bilder/je03_04b_das-grab-im-gras.svg"
+ "bildLoesung": "buecher/jane-eyre/bilder/je03_04b_das-grab-im-gras.webp"
 }

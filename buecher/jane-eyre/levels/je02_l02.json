@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Angebrannter Haferbrei",
  "buch": "Jane Eyre (Charlotte Brontë)",
- "bild": "buecher/jane-eyre/bilder/je02_02_angebrannter-haferbrei.svg",
+ "bild": "buecher/jane-eyre/bilder/je02_02_angebrannter-haferbrei.webp",
  "szene": "Eine Glocke reißt mich aus dem Schlaf. Es ist noch dunkel und eiskalt. Erst beten wir, dann wird lange aus der Bibel gelesen. Achtzig Mädchen in braunen Kleidern sitzen da. Endlich gibt es Frühstück! In großen Schüsseln dampft etwas. Aber wie das riecht! „Ekelhaft!“, flüstern die großen Mädchen. „Der Haferbrei ist schon wieder angebrannt!“ Ich esse zwei Löffel, dann geht es nicht mehr. Hungrig stehen wir auf. Später kommt Miss Temple ins Schulzimmer. „Ihr müsst hungrig sein“, sagt sie. „Ihr bekommt alle Brot und Käse. Ich nehme das auf mich.“",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Haferbrei",
   "text": "Porridge ist ein Brei aus Haferflocken und Wasser oder Milch. In England und Schottland isst man ihn bis heute gern. Man muss nur gut rühren, sonst brennt er an."
  },
- "bildLoesung": "buecher/jane-eyre/bilder/je02_02b_brot-und-kaese.svg"
+ "bildLoesung": "buecher/jane-eyre/bilder/je02_02b_brot-und-kaese.webp"
 }

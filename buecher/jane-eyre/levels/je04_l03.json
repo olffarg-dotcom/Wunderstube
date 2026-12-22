@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Hinauf bis aufs Dach",
  "buch": "Jane Eyre (Charlotte Brontë)",
- "bild": "buecher/jane-eyre/bilder/je04_03_hinauf-bis-aufs-dach.svg",
+ "bild": "buecher/jane-eyre/bilder/je04_03_hinauf-bis-aufs-dach.webp",
  "szene": "„Wollen Sie das ganze Haus sehen?“, fragt Mrs. Fairfax. Und ob! Wir starten unten in der Halle, wo die große Uhr tickt. Dann steigen wir die breite Eichentreppe hinauf in den ersten Stock mit seinen schönen Zimmern. Im dritten Stock stehen uralte Truhen und Betten. Hier ist es düster und still. „Wenn wir einen Geist hätten, würde er hier wohnen“, sagt sie und lächelt. Über eine enge Treppe kommen wir auf den Dachboden. Dort führen eine Leiter und eine Falltür hinaus aufs Dach. Ich beuge mich über die Zinnen. Wie weit man sieht!",
  "sternzeit": null,
  "schritte": [
@@ -103,5 +103,5 @@
   "titel": "Zinnen",
   "text": "Zinnen sind die Zacken oben auf einer Burgmauer. Dahinter konnten sich Verteidiger ducken. Später setzte man sie nur noch zum Schmuck auf Häuser, weil es ritterlich aussah."
  },
- "bildLoesung": "buecher/jane-eyre/bilder/je04_03b_ueber-den-zinnen.svg"
+ "bildLoesung": "buecher/jane-eyre/bilder/je04_03b_ueber-den-zinnen.webp"
 }

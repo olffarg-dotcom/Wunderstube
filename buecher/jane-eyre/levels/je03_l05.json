@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Die Annonce",
  "buch": "Jane Eyre (Charlotte Brontë)",
- "bild": "buecher/jane-eyre/bilder/je03_05_die-annonce.svg",
+ "bild": "buecher/jane-eyre/bilder/je03_05_die-annonce.webp",
  "szene": "Acht Jahre sind vergangen. Lowood ist nun eine gute Schule. Sechs Jahre habe ich gelernt, zwei Jahre unterrichtet. Dann heiratet Miss Temple und zieht fort. Ich sehe ihrer Kutsche nach und möchte auch über die Berge! Aber wie findet man eine neue Stelle? Nachts habe ich die Idee: Ich schreibe eine Annonce für die Zeitung. „Eine junge Dame sucht eine Stelle in einer Familie.“ Ich bringe den Brief zur Post. Eine Woche später frage ich dort nach einer Antwort für J. E. Es ist genau eine da, von einer Mrs. Fairfax aus Thornfield!",
  "sternzeit": null,
  "schritte": [
@@ -88,5 +88,5 @@
   "titel": "Gouvernante",
   "text": "Eine Gouvernante war eine Lehrerin, die bei einer reichen Familie wohnte. Für gebildete Frauen ohne Geld gab es damals kaum andere Berufe. Auch Charlotte Brontë hat so gearbeitet und fand es oft einsam."
  },
- "bildLoesung": "buecher/jane-eyre/bilder/je03_05b_bessie-zu-besuch.svg"
+ "bildLoesung": "buecher/jane-eyre/bilder/je03_05b_bessie-zu-besuch.webp"
 }

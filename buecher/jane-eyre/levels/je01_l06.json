@@ -5,7 +5,7 @@
  "level": 6,
  "titel": "Jane sagt die Wahrheit",
  "buch": "Jane Eyre (Charlotte Brontë)",
- "bild": "buecher/jane-eyre/bilder/je01_06_jane-sagt-die-wahrheit.svg",
+ "bild": "buecher/jane-eyre/bilder/je01_06_jane-sagt-die-wahrheit.webp",
  "szene": "Mr. Brocklehurst ist fort. Meine Tante näht. Ich sitze auf dem Schemel und halte das Heft über die Lügnerin in der Hand. „Geh hinaus!“, sagt sie. Ich gehe bis zur Tür. Dann drehe ich um. Jetzt muss ich sprechen! Ich will ihr sagen, dass ich keine Lügnerin bin. Würde ich lügen, dann würde ich ja sagen, dass ich sie lieb habe. Ich will ihr sagen, dass ich sie nie wieder Tante nenne. Und dass ich jedem erzähle, wie sie mich im roten Zimmer eingesperrt hat, denn das ist die Wahrheit.",
  "sternzeit": null,
  "schritte": [
@@ -86,5 +86,5 @@
   "titel": "Ein neuer Ton",
   "text": "Als das Buch 1847 erschien, staunten viele. Ein armes Kind sagt einer reichen Frau die Meinung! Charlotte Brontë veröffentlichte es unter dem Namen Currer Bell. Viele rätselten, ob das ein Mann oder eine Frau war."
  },
- "bildLoesung": "buecher/jane-eyre/bilder/je01_06b_umarmung-im-garten.svg"
+ "bildLoesung": "buecher/jane-eyre/bilder/je01_06b_umarmung-im-garten.webp"
 }

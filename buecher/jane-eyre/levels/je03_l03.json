@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Frühling und Fieber",
  "buch": "Jane Eyre (Charlotte Brontë)",
- "bild": "buecher/jane-eyre/bilder/je03_03_fruehling-und-fieber.svg",
+ "bild": "buecher/jane-eyre/bilder/je03_03_fruehling-und-fieber.webp",
  "szene": "Der Schnee ist weg. Im Garten blühen Krokusse und Schneeglöckchen, und im Mai wird der ganze Wald grün. Am schönsten ist mein Platz im Bach: ein breiter weißer Stein, zu dem ich barfuß wate. Doch in der Schule ist es still. Aus dem feuchten Tal ist ein Fieber gekommen. Fünfundvierzig von achtzig Mädchen liegen krank im Bett. Es riecht nach Medizin. Der Unterricht fällt aus, und Miss Temple bleibt Tag und Nacht bei den Kranken. Wir Gesunden dürfen draußen herumlaufen, so viel wir wollen. Der Arzt will es so.",
  "sternzeit": null,
  "schritte": [
@@ -96,5 +96,5 @@
   "titel": "Typhus",
   "text": "Das Fieber heißt im Buch Typhus. Ob es dieselbe Krankheit war, die wir heute so nennen, ist unsicher. Schmutziges Wasser, Enge, Kälte und Hunger machen Seuchen schlimmer. Heute helfen sauberes Wasser und Medikamente."
  },
- "bildLoesung": "buecher/jane-eyre/bilder/je03_03b_frage-an-der-tuer.svg"
+ "bildLoesung": "buecher/jane-eyre/bilder/je03_03b_frage-an-der-tuer.webp"
 }

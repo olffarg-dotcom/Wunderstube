@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Ein Buch fliegt",
  "buch": "Jane Eyre (Charlotte Brontë)",
- "bild": "buecher/jane-eyre/bilder/je01_02_ein-buch-fliegt.svg",
+ "bild": "buecher/jane-eyre/bilder/je01_02_ein-buch-fliegt.webp",
  "szene": "John ist vierzehn, groß und stark. Er setzt sich in den Sessel und streckt mir die Zunge heraus. „Du hast kein Recht, unsere Bücher zu lesen“, sagt er. „Alles hier gehört einmal mir!“ Ich muss mich an die Tür stellen. Dann hebt er das schwere Buch hoch und zielt. Ich springe zur Seite, aber zu spät. Es trifft mich, und ich schlage mit dem Kopf gegen die Tür. Sonst habe ich immer geschwiegen. Heute nicht! „Du böser Junge“, schreie ich, „du bist wie die römischen Kaiser!“",
  "sternzeit": null,
  "schritte": [
@@ -42,5 +42,5 @@
   "titel": "Wenn dich jemand schlägt",
   "text": "Niemand darf Kinder schlagen, auch nicht in der Familie. In Deutschland haben Kinder seit dem Jahr 2000 ein Recht auf Erziehung ohne Gewalt. Hilfe gibt es kostenlos bei der Nummer gegen Kummer: 116 111."
  },
- "bildLoesung": "buecher/jane-eyre/bilder/je01_02b_mrs-reed-greift-ein.svg"
+ "bildLoesung": "buecher/jane-eyre/bilder/je01_02b_mrs-reed-greift-ein.webp"
 }

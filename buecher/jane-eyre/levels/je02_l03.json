@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Ein Tag in Lowood",
  "buch": "Jane Eyre (Charlotte Brontë)",
- "bild": "buecher/jane-eyre/bilder/je02_03_ein-tag-in-lowood.svg",
+ "bild": "buecher/jane-eyre/bilder/je02_03_ein-tag-in-lowood.webp",
  "szene": "Hier läuft jeder Tag gleich ab, immer nach der Glocke. Wir stehen im Dunkeln auf. Vor dem Frühstück lesen wir in der Bibel. Dann lernen wir bis zwölf Uhr. Mittags riecht das Essen nach altem Fett. Danach lernen wir weiter bis fünf. Endlich gibt es einen kleinen Becher Kaffee und eine halbe Scheibe dunkles Brot. Ich könnte zwei davon essen! Eine halbe Stunde haben wir frei, dann wird wieder gelernt. Am Ende kommen ein Glas Wasser, ein Stück Haferkuchen und das Gebet. Und dann ab ins Bett!",
  "sternzeit": null,
  "schritte": [
@@ -88,5 +88,5 @@
   "titel": "Die echte Schule",
   "text": "Charlotte Brontë kannte so eine Schule. Mit acht Jahren kam sie mit ihren Schwestern nach Cowan Bridge. Dort war es kalt, und das Essen war schlecht. Zwei ihrer Schwestern wurden krank und starben. Daran dachte sie, als sie Lowood beschrieb."
  },
- "bildLoesung": "buecher/jane-eyre/bilder/je02_03b_eis-im-waschkrug.svg"
+ "bildLoesung": "buecher/jane-eyre/bilder/je02_03b_eis-im-waschkrug.webp"
 }

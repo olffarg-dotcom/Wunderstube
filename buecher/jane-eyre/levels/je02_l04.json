@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Helen denkt anders",
  "buch": "Jane Eyre (Charlotte Brontë)",
- "bild": "buecher/jane-eyre/bilder/je02_04_helen-denkt-anders.svg",
+ "bild": "buecher/jane-eyre/bilder/je02_04_helen-denkt-anders.webp",
  "szene": "Helen weiß im Unterricht alles. Trotzdem schimpft Miss Scatcherd mit ihr. „Du schmutziges Mädchen! Du hast deine Nägel nicht geputzt!“ Dabei war doch das Wasser gefroren! Helen sagt nichts, auch nicht, als sie geschlagen wird. Abends setze ich mich zu ihr. „Ich würde mich wehren“, sage ich. „Wer uns ohne Grund schlägt, den müssen wir hart zurückschlagen!“ Helen schüttelt den Kopf. „Man soll auch seine Feinde lieben“, sagt sie. „Ich trage es lieber geduldig. Das Leben ist zu kurz, um Unrecht aufzuschreiben.“ „Ich kann die nicht lieben, die mich quälen“, sage ich.",
  "sternzeit": null,
  "schritte": [
@@ -96,5 +96,5 @@
   "titel": "Zwei Meinungen",
   "text": "Haben Jane oder Helen recht? Das Buch lässt beide zu Wort kommen. Man kann verzeihen und sich trotzdem Hilfe holen. Lehrer dürfen Kinder heute bei uns nicht schlagen."
  },
- "bildLoesung": "buecher/jane-eyre/bilder/je02_04b_die-schublade.svg"
+ "bildLoesung": "buecher/jane-eyre/bilder/je02_04b_die-schublade.webp"
 }

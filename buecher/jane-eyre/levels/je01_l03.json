@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Eingesperrt",
  "buch": "Jane Eyre (Charlotte Brontë)",
- "bild": "buecher/jane-eyre/bilder/je01_03_eingesperrt.svg",
+ "bild": "buecher/jane-eyre/bilder/je01_03_eingesperrt.webp",
  "szene": "Bessie und Miss Abbot setzen mich auf einen Hocker und schließen ab. Hier schläft nie jemand. Das Bett hat dunkelrote Vorhänge, auch der Teppich ist rot. Vor neun Jahren ist in diesem Zimmer mein Onkel gestorben. Er hat mich aufgenommen, als ich ein Baby war. Meine Tante musste ihm versprechen, gut für mich zu sorgen. Nun wird es dunkel. Im Spiegel sehe ich ein blasses kleines Gespenst: Das bin ich selbst! Plötzlich wandert ein Licht über die Wand. Kommt jetzt sein Geist? Ich schreie und rüttle an der Tür.",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Angst im Dunkeln",
   "text": "Im Dunkeln sieht das Auge wenig, und das Gehirn ergänzt den Rest. So wird aus einem Lichtfleck schnell eine Gestalt. Dagegen hilft Licht, und dass jemand da ist."
  },
- "bildLoesung": "buecher/jane-eyre/bilder/je01_03b_die-laterne-im-hof.svg"
+ "bildLoesung": "buecher/jane-eyre/bilder/je01_03b_die-laterne-im-hof.webp"
 }

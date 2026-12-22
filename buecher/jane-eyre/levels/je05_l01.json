@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Verhör beim Tee",
  "buch": "Jane Eyre (Charlotte Brontë)",
- "bild": "buecher/jane-eyre/bilder/je05_01_verhoer-beim-tee.svg",
+ "bild": "buecher/jane-eyre/bilder/je05_01_verhoer-beim-tee.webp",
  "szene": "Mr. Rochester will uns heute beim Tee sehen. Sein Fuß liegt auf einem Kissen. Er schaut mich nicht einmal an. Gut so, dann muss ich nicht höflich tun! Nach dem Tee winkt er mich ans Feuer. „Woher kommen Sie?“ „Aus der Schule in Lowood.“ „Wie lange waren Sie dort?“ „Acht Jahre.“ „So lange! Kein Wunder, dass Sie aussehen wie aus einer anderen Welt. Haben Sie gestern am Zaun auf die Elfen gewartet und mein Pferd verhext?“ Ich bleibe ernst. „Die Elfen haben England schon vor hundert Jahren verlassen“, sage ich. Mrs. Fairfax lässt vor Staunen ihr Strickzeug sinken.",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Elfen",
   "text": "In alten Geschichten aus England tanzen kleine grüne Leute nachts bei Mondschein im Kreis. Wo Pilze im Ring wachsen, soll so ein Tanzplatz sein. In Wahrheit wächst dort ein Pilzgeflecht nach außen."
  },
- "bildLoesung": "buecher/jane-eyre/bilder/je05_01b_am-klavier.svg"
+ "bildLoesung": "buecher/jane-eyre/bilder/je05_01b_am-klavier.webp"
 }
