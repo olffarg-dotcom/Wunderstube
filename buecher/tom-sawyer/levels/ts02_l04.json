@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Der Kneifkäfer",
  "buch": "Tom Sawyers Abenteuer (Mark Twain)",
- "bild": "buecher/tom-sawyer/bilder/ts02_04_der-kneifkaefer.svg",
+ "bild": "buecher/tom-sawyer/bilder/ts02_04_der-kneifkaefer.webp",
  "szene": "Die Predigt ist lang und trocken. Tom holt seinen Schatz aus einer Schachtel: einen großen schwarzen Kneifkäfer. Der zwickt ihn sofort in den Finger und landet mitten im Gang auf dem Rücken. Da kommt ein gelangweilter Pudel vorbei. Er schnuppert an dem Käfer. Er springt zurück. Er schnappt danach. Er legt sich hin und stupst ihn mit der Pfote. Die ganze Kirche schaut heimlich zu.",
  "sternzeit": null,
  "schritte": [
@@ -40,5 +40,5 @@
   "titel": "Kneifkäfer",
   "text": "Gemeint ist wohl ein Hirschkäfer. Die Männchen haben große Zangen am Kopf. Damit kämpfen sie gegeneinander."
  },
- "bildLoesung": "buecher/tom-sawyer/bilder/ts02_04b_ein-wolliger-komet.svg"
+ "bildLoesung": "buecher/tom-sawyer/bilder/ts02_04b_ein-wolliger-komet.webp"
 }

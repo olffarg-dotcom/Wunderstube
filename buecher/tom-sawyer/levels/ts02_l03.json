@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "David und Goliath",
  "buch": "Tom Sawyers Abenteuer (Mark Twain)",
- "bild": "buecher/tom-sawyer/bilder/ts02_03_david-und-goliath.svg",
+ "bild": "buecher/tom-sawyer/bilder/ts02_03_david-und-goliath.webp",
  "szene": "Hoher Besuch in der Kirche: Kreisrichter Thatcher, ein mächtiger Mann, mit Frau und Tochter. Die Tochter ist das Mädchen mit den gelben Zöpfen! Der Vikar wünscht sich nur eins: heute eine Bibel zu verleihen. Die Regel ist einfach. Zehn blaue Zettel gelten so viel wie ein roter. Zehn rote gelten so viel wie ein gelber. Für zehn gelbe gibt es eine Bibel. Aber kein Schüler hat genug. Da tritt Tom vor. In der Hand hält er neun gelbe, neun rote und zehn blaue Zettel.",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "David und Goliath",
   "text": "Keine Jünger, sondern zwei Gegner: Der Hirtenjunge David besiegt in der Bibel den Riesen Goliath mit einer Steinschleuder. Die ersten Jünger hießen nach dem Matthäusevangelium Simon Petrus und Andreas."
  },
- "bildLoesung": "buecher/tom-sawyer/bilder/ts02_03b_die-falsche-antwort.svg"
+ "bildLoesung": "buecher/tom-sawyer/bilder/ts02_03b_die-falsche-antwort.webp"
 }

@@ -20,12 +20,12 @@ NEG = ("text, letters, numbers, signatures, monograms, initials in the corners, 
 FIG = {
  'tom': "Tom Sawyer, a small, slight, mischievous boy of about eleven with short curly brown hair and lively eyes, white shirt with rolled sleeves, one-strap braces, knee-length brown trousers, bare feet, a worn straw hat",
  'huck': ("Huckleberry Finn, a wiry, sunburnt, good-natured boy of about twelve with tangled reddish-blond hair, in cast-off men's clothes far too big for him: a ragged long coat, baggy trousers held by one brace, "
-          "a wide ruined hat with a crescent torn out of the brim, bare feet"),
+          "a wide, ruined, dark brown felt hat with a crescent torn out of the brim, bare feet"),
  'becky': "Becky Thatcher, a neat girl of about ten with long yellow plaits and blue eyes, white summer frock with embroidered pantalettes",
  'polly': "Aunt Polly, a kindly, lively old lady with grey hair in a bun, spectacles pushed up on her forehead, plain dark dress, white apron and shawl",
  'sid': "Sid, a tidy, sly-looking boy of about nine with smoothly combed dark-blond hair, buttoned jacket, clean collar and shoes",
  'joe-harper': "Joe Harper, a sturdy, round-faced boy of about eleven with short straight black hair and freckles, blue checked shirt, grey knee-length trousers, bare feet",
- 'indianer-joe': "Joe, a tall, lean, menacing man of about forty in a long dark coat and a dark broad-brimmed hat, face mostly in shadow, no beard; an ordinary frontier outlaw without any ethnic markers",
+ 'indianer-joe': "Joe, a tall, lean, menacing man of about forty in a long dark coat and a dark broad-brimmed hat, face mostly in shadow, no beard; plain dark shirt and trousers, unarmed (no gun, no holster, no gun belt), a sinister vagrant without any ethnic markers, not a cowboy",
  'spanier': "the disguised Joe: a tall man with long white hair, a bushy white moustache, green spectacles, a very broad-brimmed hat and a long cloak-like blanket coat",
  'potter': "Muff Potter, a scruffy, good-natured man of about fifty with a stubbly greying beard, crumpled hat, patched brown jacket",
  'witwe': "the widow Douglas, a graceful, kind woman of about forty with dark hair, elegant grey-lilac dress of the 1840s with a lace collar",
@@ -76,20 +76,20 @@ SONDER = {
  '01_05b': 'The two children do not touch; the girl stands far back at the house door.',
  '02_01b': SONNTAG, '02_02': SONNTAG, '02_02b': SONNTAG + ' No hat indoors.', '02_03': SONNTAG + ' No hat indoors.', '02_03b': SONNTAG + ' No hat indoors.', '02_04': SONNTAG + ' No hat indoors.',
  '02_01': 'Mary is a friendly girl of about sixteen with brown hair in a plain dress.',
- '03_01': 'Both boys wear long plain nightshirts.', '03_01b': 'Tom wears a long plain nightshirt.',
- '03_03': 'Tom is bareheaded, his hat hangs on the wall. The slate shows only a simple crooked house drawing.', '03_03b': 'Funny, not cruel. Tom is bareheaded.',
+ '03_01': 'Both boys wear long plain nightshirts.', '03_01b': 'Tom wears a long plain nightshirt, bareheaded, no hat. A thread hangs from the bedpost in the foreground, and at its end dangles one small white tooth, clearly visible.',
+ '03_03': 'Tom is bareheaded, his hat hangs on the wall. The slate stands upright on the bench, turned to the viewer, and shows only a big simple crooked house drawing. The peach lies on the bench beside it, not on it. The empty high-backed cane armchair stands complete and fully visible in the middle distance on a platform between the two windows. A long thin birch rod (a thick bundle of twigs) hangs on the wall, clearly visible, apart from the chair and the hat.', '03_03b': 'Funny, not cruel. Tom is bareheaded.',
  '03_04': 'The two children sit side by side with a small gap between them and look only at the slate.',
  '04_01': 'The three men are seen from a distance. Young Doctor Robinson is a slim gentleman in a dark frock coat. Nothing else lies on the stretcher.',
  '04_02': 'Only a heated argument with gestures: nobody touches anybody, nobody holds a weapon.',
- '04_02b': 'Only these two men are in the picture.',
+ '04_02b': 'Dark night in the old hillside graveyard with crooked wooden grave boards, dim lantern light. Only these two men are in the picture.', '04_01b': 'Dark night in the graveyard, faint moonlight. The young doctor holds nothing. The boys are hidden behind the tree trunk.', '05_01b': 'Dark starry midnight.', '05_03b': 'Place: the wooded, uninhabited island, bushes and sandy river bank, afternoon; no houses, no people besides the three boys.', '08_01b': 'The tree is dead and completely leafless, with bare branches.', '10_03b': 'Place: a small rocky cave chamber deep underground, rock walls all around, no wood beams, no barrels.', '09_01': 'The cave entrance is a tall triangular opening shaped like a capital letter A in the rock. The heavy oak door stands open beside it.', '09_02b': 'Dark night. Huck is tense and frightened, eyes wide, holding his breath, no smile; seen from the side.',
  '04_03': 'The marks on the shingle are only unreadable strokes.',
- '04_05b': 'Comical scene, the cat is lively and unhurt.',
+ '04_05b': 'Comical scene, the cat is the same yellow tabby, lively and unhurt.',
  '05_01': 'Only the poses are fierce, the faces are excited children.',
  '05_03': 'The three boys wear rolled-up trousers and shirts.', '05_05': 'All three boys are fully dressed, trousers rolled up.', '05_05b': 'All three boys are fully dressed, trousers rolled up.',
  '06_02': 'The people in the front pew hold handkerchiefs; no coffins.', '06_04': DRINNEN, '06_03b': 'Alfred is a neat boy of about eleven in a fine suit with hat and tie.',
  '07_01': 'The torn page shows only vague grey outlines.', '07_02': 'The blackboard is completely empty.',
- '07_05': 'Tom is bareheaded and stands upright.', '07_05b': 'The figure is seen from behind as a dark silhouette; no one is hurt.',
- '08_03b': 'Comical scene, he is unhurt.', '08_05b': 'The man is shown with dignity: neat plain work clothes, calm warm expression.',
+ '07_05': 'Tom is bareheaded and stands upright.', '07_05b': 'View from inside the courtroom: the figure, seen from behind as a dark silhouette, leaps out through the tall window into the bright daylight; benches and startled people inside; no one is hurt.',
+ '08_03b': 'Comical scene inside the ruined room of the abandoned house, he is unhurt.', '08_05b': 'The man is shown with dignity: neat plain work clothes, calm warm expression.',
  '09_03': 'Mr. Jones wears a long nightshirt. No weapons visible.', '09_06': 'Tom is bareheaded, his clothes are dusty.', '09_06b': 'Both are tired, dusty and unhurt.',
  '08_05': 'The six windows are clearly separate, one per house.',
  '10_01': 'Judge Thatcher is a tall, stately grey-haired man in a black frock coat. Tom is bareheaded.', '10_04': 'Huck wears a stiff new dark suit with a white collar and shoes, hair combed, no hat.',
@@ -112,7 +112,7 @@ def prompt(name, motiv, quelle):
     if refs: teile.append('Use the uploaded images as references for the characters.')
     if figuren: teile.append('Characters: ' + '; '.join(f'({i}) {FIG[f]}' for i, f in enumerate(figuren, 1)) + '.')
     teile.append(f'Scene (described in German): {motiv}' + (' ' + ' '.join(zusatz) if zusatz else ''))
-    teile.append('Camera and lighting as the scene suggests; one clear main subject, the background simple. All four corners show only scenery: no initials, no signatures, no marks.')
+    teile.append('Camera and lighting as the scene suggests; one clear main subject, the background simple. The painted scene continues past all four edges of the picture: no brushed, faded or torn paper edge, no border line. All four corners show only scenery: no initials, no signatures, no marks.')
     teile.append(f'Avoid: {NEG}.')
     return f"### {name}.png · Referenzbilder: {', '.join(refs) if refs else 'keine'} · {quelle}\n```\n" + ' '.join(teile) + '\n```\n'
 

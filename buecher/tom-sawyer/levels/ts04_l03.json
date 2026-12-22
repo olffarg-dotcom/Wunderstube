@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Der Schwur",
  "buch": "Tom Sawyers Abenteuer (Mark Twain)",
- "bild": "buecher/tom-sawyer/bilder/ts04_03_der-schwur.svg",
+ "bild": "buecher/tom-sawyer/bilder/ts04_03_der-schwur.webp",
  "szene": "Keuchend erreichen die Jungen die alte Gerberei. Wenn sie Joe verraten und er davonkommt, bringt er sie um! Also schwören sie, zu schweigen. Tom schreibt mit Rotstift auf eine Holzschindel, dass sie den Mund halten wollen. Unterschrieben wird mit Zeichen: Zuerst T und S für Tom Sawyer. Dann zeigt Tom seinem Freund, wie man H und F macht, für Huck Finn. Zuletzt vergraben sie die Schindel an der Mauer.",
  "sternzeit": null,
  "schritte": [
@@ -41,5 +41,5 @@
   "titel": "Gerberei",
   "text": "Hier wurde aus Tierhäuten Leder gemacht. Weil das stark roch, stand eine Gerberei meist am Rand der Stadt."
  },
- "bildLoesung": "buecher/tom-sawyer/bilder/ts04_03b_der-fremde-hund.svg"
+ "bildLoesung": "buecher/tom-sawyer/bilder/ts04_03b_der-fremde-hund.webp"
 }

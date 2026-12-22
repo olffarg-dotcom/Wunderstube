@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Unter dem Kreuz",
  "buch": "Tom Sawyers Abenteuer (Mark Twain)",
- "bild": "buecher/tom-sawyer/bilder/ts10_03_unter-dem-kreuz.svg",
+ "bild": "buecher/tom-sawyer/bilder/ts10_03_unter-dem-kreuz.webp",
  "szene": "„Schau!“, flüstert Tom. An einem großen Felsblock ist ein Kreuz aus Kerzenrauch. Nummer Zwei, unter dem Kreuz! Die Jungen suchen alles ab. In einer Ecke liegen alte Decken, ein Hosenträger und Hühnerknochen. Das ist nur Joes Lager und verrät nichts. Aber halt! Fußspuren und Wachstropfen gibt es nur auf einer Seite des Felsens, genau unter dem Kreuz. Hier muss es sein! Sie graben und finden Bretter. Darunter beginnt ein enger Spalt. Er windet sich erst nach rechts, dann nach links.",
  "sternzeit": null,
  "schritte": [
@@ -168,5 +168,5 @@
   "titel": "Wie schwer ist Gold?",
   "text": "Gold ist fast zwanzigmal so schwer wie Wasser. Ein Milchkarton voll Gold wöge über 19 Kilogramm. Kein Wunder, dass die Jungen die Kiste nicht wegtragen konnten."
  },
- "bildLoesung": "buecher/tom-sawyer/bilder/ts10_03b_die-goldkiste.svg"
+ "bildLoesung": "buecher/tom-sawyer/bilder/ts10_03b_die-goldkiste.webp"
 }

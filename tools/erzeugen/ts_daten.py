@@ -233,3 +233,20 @@ T[10, 5] = [ue('Hol Huck zurück. Antworte wie Tom.', 'Huck', [
   ('Du nimmst mich doch in deine Bande auf?', 'Nur wenn du anständig bist und bei der Witwe wohnst.', ['Nein, du bist mir zu schmutzig.', 'Ja, bleib ruhig im Fass.'], '† Huck kratzt sich am Kopf und überlegt.'),
   ('Aber sie ist so furchtbar streng!', 'Ich bitte sie, dich mehr in Ruhe zu lassen.', ['Daran gewöhnst du dich eben.', 'Dann nehme ich dein Geld.'], '† Huck will es noch einmal versuchen.')],
   '† Tom hat eine Bedingung und ein Versprechen. Beides steht in der Szene.', anzeige='Hucks Mut†', stufen=('mutlos†', 'nachdenklich†', 'bereit†'), reaktion='† Huck kriecht tiefer ins Fass.')]
+
+# ---------------------------------------------------------------- Suchbilder: Tippflächen nach den fertigen Bildern (Rechtecke x0, y0, x1, y1 in %)
+FLAECHEN = {
+ (1, 4): ([('Drachen', (14, 53, 51, 72)), ('Mundharmonika', (17, 72.5, 53, 81.5)), ('Blaues Glas', (30, 82, 46.5, 88.5)), ('Alter Schlüssel', (8, 86, 50, 99.5)),
+           ('Bleisoldat', (47, 80, 67, 91.5)), ('Kätzchen', (60, 50, 99, 74))], [('Türgriff†', (71, 75, 99, 86.5))]),
+ (3, 3): ([('Toms Hut am Nagel', (24, 13, 40, 25)), ('Rohrsessel des Lehrers', (40, 25, 65, 46)), ('Pfirsich', (54.5, 63.5, 64, 69.5)),
+           ('Schiefertafel mit dem schiefen Haus', (37, 52.5, 54, 68)), ('Rute', (88, 26, 100, 45))], []),
+ (4, 1): ([('Blechlaterne', (66, 35.5, 76, 44)), ('Schaufeln', (74, 52.5, 88, 58), (67, 58.5, 77, 62)), ('Seil', (58, 54, 73, 58.5)), ('Mond hinter den Wolken', (65, 7, 83, 18)),
+           ('Versteck hinter den Ulmen', (0, 46, 50, 97))], []),
+ (6, 1): ([('Blitz über dem Fluss', (48, 18, 75, 40)), ('Weiße Schaumköpfe', (32, 40.5, 73, 50)), ('Fliegendes Segel', (17, 27, 45, 37)), ('Große Eiche', (76, 12, 100, 51), (30, 0, 100, 11)),
+           ('Glimmender Baumstamm', (0, 38, 31, 52), (24, 50.5, 46, 57.5))], []),
+ (8, 2): ([('Eingesunkener Kamin', (53, 28, 75, 67)), ('Morsche Treppe', (76, 27, 100, 82), (50, 17, 92, 25.5)), ('Spinnweben', (8, 0, 35, 11), (70, 0, 100, 16), (19, 19, 34, 30), (38, 26, 52, 33)),
+           ('Leeres Fenster', (0, 25, 21, 60)), ('Hacke und Schaufel', (0, 62, 39, 98))], []),
+ (9, 1): ([('Dampffähre', (0, 47, 26, 58)), ('Vorratskorb', (4, 73, 49, 97)), ('Eingang in Form eines A', (68, 23, 83, 40)), ('Eichentür', (83.5, 23, 98, 44)), ('Bündel Kerzen', (69, 86, 99, 98.5))], []),
+ (10, 2): ([('Boot', (4, 78, 60, 96)), ('Kleine Säcke', (63, 78, 86, 89)), ('Knäuel Schnur', (53, 71, 63, 77)), ('Heller Fleck am Hang', (45, 23, 88, 47)), ('Loch hinter den Büschen', (60, 10, 81, 20))], []),
+}
+for nr, (ziele, stoerer) in FLAECHEN.items(): tippflaechen(dict(schritte=T[nr]), ziele, stoerer)

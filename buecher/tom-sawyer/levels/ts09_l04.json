@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Verirrt",
  "buch": "Tom Sawyers Abenteuer (Mark Twain)",
- "bild": "buecher/tom-sawyer/bilder/ts09_04_verirrt.svg",
+ "bild": "buecher/tom-sawyer/bilder/ts09_04_verirrt.webp",
  "szene": "Was war mit Tom und Becky geschehen? Sie spazieren durch die Höhle und schreiben ihre Namen mit Kerzenrauch an die Wand. Hinter einem steinernen Wasserfall entdeckt Tom eine Treppe, und sie steigen hinab. Sie kommen in eine Halle voller Tropfsteine. Ein Stück weiter hängen Tausende Fledermäuse, die nach den Kerzen schlagen. Die Kinder rennen davon, Gang um Gang. Erst an einem dunklen See halten sie an. Es ist sehr still. Den Rückweg weiß Tom nicht mehr.",
  "sternzeit": null,
  "schritte": [
@@ -88,5 +88,5 @@
   "titel": "Tropfsteine",
   "text": "Wasser tropft und lässt jedes Mal ein wenig Kalk zurück. So wachsen in Tausenden Jahren Zapfen aus Stein. Von der Decke hängen Stalaktiten, vom Boden wachsen Stalagmiten."
  },
- "bildLoesung": "buecher/tom-sawyer/bilder/ts09_04b_das-echo.svg"
+ "bildLoesung": "buecher/tom-sawyer/bilder/ts09_04b_das-echo.webp"
 }

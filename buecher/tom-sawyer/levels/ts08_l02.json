@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Im Spukhaus",
  "buch": "Tom Sawyers Abenteuer (Mark Twain)",
- "bild": "buecher/tom-sawyer/bilder/ts08_02_im-spukhaus.svg",
+ "bild": "buecher/tom-sawyer/bilder/ts08_02_im-spukhaus.webp",
  "szene": "Am Freitag graben sie nicht, denn Freitag bringt Unglück. Am Samstag schleichen sie in das verlassene Haus. Es ist totenstill. Der Kamin ist eingesunken, und die Treppe ist morsch. Überall hängen Spinnweben. In den Fenstern ist kein Glas mehr. Die Jungen werfen ihre Hacke und die Schaufel in eine Ecke. Dann steigen sie mutig nach oben.",
  "sternzeit": null,
  "schritte": [
@@ -16,37 +16,101 @@
     {
      "id": "z1",
      "name": "Eingesunkener Kamin",
-     "x": 48,
-     "y": 46,
-     "r": 12
+     "x": 64.0,
+     "y": 47.5,
+     "r": 11.0,
+     "flaechen": [
+      {
+       "x": 53,
+       "y": 28,
+       "w": 22,
+       "h": 39
+      }
+     ]
     },
     {
      "id": "z2",
      "name": "Morsche Treppe",
-     "x": 82,
-     "y": 48,
-     "r": 12
+     "x": 88.0,
+     "y": 54.5,
+     "r": 12.0,
+     "flaechen": [
+      {
+       "x": 76,
+       "y": 27,
+       "w": 24,
+       "h": 55
+      },
+      {
+       "x": 50,
+       "y": 17,
+       "w": 42,
+       "h": 8.5
+      }
+     ]
     },
     {
      "id": "z3",
      "name": "Spinnweben",
-     "x": 56,
-     "y": 12,
-     "r": 11
+     "x": 21.5,
+     "y": 5.5,
+     "r": 9.8,
+     "flaechen": [
+      {
+       "x": 8,
+       "y": 0,
+       "w": 27,
+       "h": 11
+      },
+      {
+       "x": 70,
+       "y": 0,
+       "w": 30,
+       "h": 16
+      },
+      {
+       "x": 19,
+       "y": 19,
+       "w": 15,
+       "h": 11
+      },
+      {
+       "x": 38,
+       "y": 26,
+       "w": 14,
+       "h": 7
+      }
+     ]
     },
     {
      "id": "z4",
      "name": "Leeres Fenster",
-     "x": 16,
-     "y": 36,
-     "r": 10
+     "x": 10.5,
+     "y": 42.5,
+     "r": 10.5,
+     "flaechen": [
+      {
+       "x": 0,
+       "y": 25,
+       "w": 21,
+       "h": 35
+      }
+     ]
     },
     {
      "id": "z5",
      "name": "Hacke und Schaufel",
-     "x": 22,
-     "y": 82,
-     "r": 11
+     "x": 19.5,
+     "y": 80.0,
+     "r": 19.5,
+     "flaechen": [
+      {
+       "x": 0,
+       "y": 62,
+       "w": 39,
+       "h": 36
+      }
+     ]
     }
    ],
    "stoerer": [],
@@ -69,5 +133,5 @@
   "titel": "Unglückstag Freitag",
   "text": "Viele Leute glaubten, am Freitag solle man nichts Neues anfangen. Seeleute fuhren an dem Tag ungern los. Gemessen hat das Unglück noch niemand."
  },
- "bildLoesung": "buecher/tom-sawyer/bilder/ts08_02b_der-falsche-spanier.svg"
+ "bildLoesung": "buecher/tom-sawyer/bilder/ts08_02b_der-falsche-spanier.webp"
 }

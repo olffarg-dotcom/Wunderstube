@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Huck hält Wache",
  "buch": "Tom Sawyers Abenteuer (Mark Twain)",
- "bild": "buecher/tom-sawyer/bilder/ts08_05_huck-haelt-wache.svg",
+ "bild": "buecher/tom-sawyer/bilder/ts08_05_huck-haelt-wache.webp",
  "szene": "Huck verspricht, jede Nacht vor dem Gasthaus zu wachen. Tagsüber schläft er auf einem Heuboden. Wenn sich Joe zeigt, will er vor Toms Fenster miauen. Nun sitzt er im Dunkeln und passt auf. Im Städtchen geht ein Licht nach dem anderen aus. Huck merkt sich genau, welches Fenster wann dunkel wird. Denn erst wenn alle schlafen, wird es gefährlich.",
  "sternzeit": null,
  "schritte": [
@@ -43,5 +43,5 @@
   "titel": "Sklaverei",
   "text": "Zu Toms Zeit galten im Süden der USA, auch in Missouri, viele schwarze Menschen als Besitz. Sie mussten ohne Lohn arbeiten und konnten verkauft werden, auch Kinder. Viele Weiße hielten das für normal. Es war ein großes Unrecht. Erst 1865 wurde die Sklaverei in den ganzen USA verboten."
  },
- "bildLoesung": "buecher/tom-sawyer/bilder/ts08_05b_auf-dem-heuboden.svg"
+ "bildLoesung": "buecher/tom-sawyer/bilder/ts08_05b_auf-dem-heuboden.webp"
 }

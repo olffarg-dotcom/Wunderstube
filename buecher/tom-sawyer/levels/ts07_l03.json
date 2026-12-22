@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Masern und Mäßigkeit",
  "buch": "Tom Sawyers Abenteuer (Mark Twain)",
- "bild": "buecher/tom-sawyer/bilder/ts07_03_masern-und-maessigkeit.svg",
+ "bild": "buecher/tom-sawyer/bilder/ts07_03_masern-und-maessigkeit.webp",
  "szene": "Endlich Ferien, und Tom ist langweilig. Zuerst tritt er einem Verein bei, der „Kadetten der Mäßigkeit“ heißt. Dort bekommt man eine schöne rote Schärpe. Dafür darf man nicht fluchen und nicht rauchen. Nun hofft er auf einen großen Umzug, um die Schärpe zu zeigen. Als keiner kommt, tritt er wieder aus. In derselben Nacht stirbt der alte Richter, und die Kadetten dürfen feierlich mitmarschieren, ohne Tom! Danach bekommt er die Masern. Als er wieder aufsteht, sind alle seine Freunde furchtbar fromm geworden. Und dann wird er noch einmal krank.",
  "sternzeit": null,
  "schritte": [
@@ -88,5 +88,5 @@
   "titel": "Masern",
   "text": "Eine sehr ansteckende Krankheit mit Fieber und roten Flecken. Sie kann gefährlich werden. Heute schützt eine Impfung davor, die es zu Toms Zeit noch nicht gab."
  },
- "bildLoesung": "buecher/tom-sawyer/bilder/ts07_03b_die-melone.svg"
+ "bildLoesung": "buecher/tom-sawyer/bilder/ts07_03b_die-melone.webp"
 }

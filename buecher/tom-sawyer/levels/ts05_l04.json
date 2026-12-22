@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Tom schleicht nach Hause",
  "buch": "Tom Sawyers Abenteuer (Mark Twain)",
- "bild": "buecher/tom-sawyer/bilder/ts05_04_tom-schleicht-nach-hause.svg",
+ "bild": "buecher/tom-sawyer/bilder/ts05_04_tom-schleicht-nach-hause.webp",
  "szene": "Huck und Joe schlafen. Tom schreibt mit Rotstift zwei Nachrichten auf Baumrinde. Eine legt er in Joes Hut, die andere steckt er ein. Dann bricht er auf. Er watet und schwimmt zuerst ans andere Ufer, nach Illinois. Dort geht er durch den Wald, bis er dem Städtchen gegenübersteht. Hier liegt die Fähre. Er versteckt sich im Beiboot und fährt so heimlich über den Fluss. Zuletzt klettert er über den hinteren Zaun zu Tante Pollys Haus.",
  "sternzeit": null,
  "schritte": [
@@ -93,5 +93,5 @@
   "titel": "Zwei Ufer, zwei Staaten",
   "text": "Der Mississippi ist hier eine Grenze. Auf der einen Seite liegt Missouri mit Toms Städtchen, auf der anderen Illinois."
  },
- "bildLoesung": "buecher/tom-sawyer/bilder/ts05_04b_unter-dem-bett.svg"
+ "bildLoesung": "buecher/tom-sawyer/bilder/ts05_04b_unter-dem-bett.webp"
 }

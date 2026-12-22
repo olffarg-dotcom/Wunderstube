@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Die Rinde in der Jacke",
  "buch": "Tom Sawyers Abenteuer (Mark Twain)",
- "bild": "buecher/tom-sawyer/bilder/ts06_04_die-rinde-in-der-jacke.svg",
+ "bild": "buecher/tom-sawyer/bilder/ts06_04_die-rinde-in-der-jacke.webp",
  "szene": "Tante Polly ist wütend. Joe hat seiner Mutter alles verraten! Tom hat den Traum nur erfunden. Er hat das flackernde Licht nicht im Schlaf gesehen, und kein Engel hat gelauscht. Jetzt schämt sich Tom und sagt endlich die Wahrheit: Er war wirklich im Haus. Er wollte der Tante sagen, dass sie nicht ertrunken sind. Und er hat sie geküsst, weil sie ihm so leidtat. Die Nachricht auf der Baumrinde steckte er wieder in seine Jacke.",
  "sternzeit": null,
  "schritte": [
@@ -96,5 +96,5 @@
   "titel": "Schreiben auf Rinde",
   "text": "Glatte Baumrinde war ein altes Schreibmaterial. In Nowgorod in Russland fand man Briefe auf Birkenrinde aus dem Mittelalter, sogar Schreibübungen eines Jungen."
  },
- "bildLoesung": "buecher/tom-sawyer/bilder/ts06_04b_eine-million-suenden.svg"
+ "bildLoesung": "buecher/tom-sawyer/bilder/ts06_04b_eine-million-suenden.webp"
 }

@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Die verschlossene Tür",
  "buch": "Tom Sawyers Abenteuer (Mark Twain)",
- "bild": "buecher/tom-sawyer/bilder/ts10_01_die-verschlossene-tuer.svg",
+ "bild": "buecher/tom-sawyer/bilder/ts10_01_die-verschlossene-tuer.webp",
  "szene": "Zwei Wochen sind vergangen, und Tom ist wieder gesund. Er besucht Becky. Ihr Vater, der Richter, ist sehr zufrieden mit sich. „In der Höhle geht keiner mehr verloren“, sagt er. „Ich habe die Tür mit Eisen beschlagen und dreifach verschließen lassen.“ Tom wird weiß wie ein Tuch. Damals, in dem dunklen Gang, hat er doch jemanden gesehen: Joe mit einem Licht in der Hand. Bis heute hat er das keinem gesagt.",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Verschlossene Höhlen",
   "text": "Viele Höhlen haben heute ein Gitter statt einer Tür. So kommen keine Menschen hinein, aber die Fledermäuse können ein und aus fliegen."
  },
- "bildLoesung": "buecher/tom-sawyer/bilder/ts10_01b_boote-zur-hoehle.svg"
+ "bildLoesung": "buecher/tom-sawyer/bilder/ts10_01b_boote-zur-hoehle.webp"
 }

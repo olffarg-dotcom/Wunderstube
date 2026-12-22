@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Gewaschen und gekämmt",
  "buch": "Tom Sawyers Abenteuer (Mark Twain)",
- "bild": "buecher/tom-sawyer/bilder/ts02_01_gewaschen-und-gekaemmt.svg",
+ "bild": "buecher/tom-sawyer/bilder/ts02_01_gewaschen-und-gekaemmt.webp",
  "szene": "Sonntag! Das heißt: Sonntagsschule, und vorher waschen. Tante Pollys Nichte Mary gibt Tom eine Schüssel mit Wasser und ein Stück Seife. Draußen gießt Tom das Wasser einfach aus und trocknet sich drinnen das trockene Gesicht ab. Mary merkt es sofort und füllt die Schüssel neu. Jetzt wäscht sich Tom wirklich, aber nur bis zum Kinn. Hals und Ohren bleiben schwarz. Da nimmt Mary die Sache selbst in die Hand. Zum Schluss muss er in den Sonntagsanzug und, das ist das Schlimmste, in die Schuhe.",
  "sternzeit": null,
  "schritte": [
@@ -88,5 +88,5 @@
   "titel": "Sonntagsschule",
   "text": "Kinder lernten dort am Sonntag Geschichten und Verse aus der Bibel. Mancherorts lernten arme Kinder dort auch lesen."
  },
- "bildLoesung": "buecher/tom-sawyer/bilder/ts02_01b_die-andern-kleider.svg"
+ "bildLoesung": "buecher/tom-sawyer/bilder/ts02_01b_die-andern-kleider.webp"
 }

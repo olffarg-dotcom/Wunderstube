@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Der Wald von Sherwood",
  "buch": "Tom Sawyers Abenteuer (Mark Twain)",
- "bild": "buecher/tom-sawyer/bilder/ts03_05_der-wald-von-sherwood.svg",
+ "bild": "buecher/tom-sawyer/bilder/ts03_05_der-wald-von-sherwood.webp",
  "szene": "Tom will niemandem begegnen. Er läuft über Seitenwege und springt über den Bach, denn so verliert ein Verfolger die Spur. Dann geht er am obersten Haus des Städtchens vorbei, tief in den Wald, bis zu einer alten Eiche. Dort träumt er: Soldat könnte er werden. Oder Häuptling. Oder, noch besser, Seeräuber! Da hört er von fern eine Blechtrompete. Das ist das Zeichen! Tom greift zu Holzschwert, Pfeil und Bogen und rennt zur großen Ulme.",
  "sternzeit": null,
  "schritte": [
@@ -99,5 +99,5 @@
   "titel": "Robin Hood",
   "text": "Ein englischer Sagenheld. Mit seiner Bande lebt er im Wald von Sherwood, nimmt den Reichen und gibt den Armen. Ob es ihn wirklich gab, weiß man nicht."
  },
- "bildLoesung": "buecher/tom-sawyer/bilder/ts03_05b_in-den-nesseln.svg"
+ "bildLoesung": "buecher/tom-sawyer/bilder/ts03_05b_in-den-nesseln.webp"
 }

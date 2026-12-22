@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Der Handel mit den Zetteln",
  "buch": "Tom Sawyers Abenteuer (Mark Twain)",
- "bild": "buecher/tom-sawyer/bilder/ts02_02_der-handel-mit-den-zetteln.svg",
+ "bild": "buecher/tom-sawyer/bilder/ts02_02_der-handel-mit-den-zetteln.webp",
  "szene": "In der Sonntagsschule bekommt man für zwei gelernte Verse einen blauen Zettel. Wer genug Zettel hat, gewinnt eine Bibel. Mary hat das geschafft, sogar zweimal, mit zwei Jahren geduldiger Arbeit. Tom geht einen anderen Weg. Vor der Kirchentür spricht er die Jungen an. Für Süßholz und einen Angelhaken bekommt er einen gelben Zettel. Dann tauscht er weiter, eine Viertelstunde lang, mit den Schätzen, die er am Zaun verdient hat. Schmunzelnd schiebt er einen ganzen Packen in die Tasche.",
  "sternzeit": null,
  "schritte": [
@@ -96,5 +96,5 @@
   "titel": "Süßholz",
   "text": "Die Wurzel einer Pflanze. Man kaute sie wie Kaugummi, und sie schmeckt süß. Aus ihrem Saft macht man Lakritz."
  },
- "bildLoesung": "buecher/tom-sawyer/bilder/ts02_02b_unschuldig-im-buch.svg"
+ "bildLoesung": "buecher/tom-sawyer/bilder/ts02_02b_unschuldig-im-buch.webp"
 }

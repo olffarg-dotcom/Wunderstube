@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Das Picknick",
  "buch": "Tom Sawyers Abenteuer (Mark Twain)",
- "bild": "buecher/tom-sawyer/bilder/ts09_01_das-picknick.svg",
+ "bild": "buecher/tom-sawyer/bilder/ts09_01_das-picknick.webp",
  "szene": "Endlich! Die alte Dampffähre bringt alle Kinder den Fluss hinunter. Sie toben im Wald und plündern die Vorratskörbe. Dann ruft jemand: „Wer kommt mit zur Höhle?“ Hoch am Hang liegt der Eingang. Er sieht aus wie ein großes A, und die schwere Eichentür steht weit offen. Jeder schnappt sich eine Kerze aus den Bündeln. Tom und Becky gehen Hand in Hand.",
  "sternzeit": null,
  "schritte": [
@@ -16,37 +16,77 @@
     {
      "id": "z1",
      "name": "Dampffähre",
-     "x": 24,
-     "y": 50,
-     "r": 11
+     "x": 13.0,
+     "y": 52.5,
+     "r": 9.8,
+     "flaechen": [
+      {
+       "x": 0,
+       "y": 47,
+       "w": 26,
+       "h": 11
+      }
+     ]
     },
     {
      "id": "z2",
      "name": "Vorratskorb",
-     "x": 30,
-     "y": 84,
-     "r": 9
+     "x": 26.5,
+     "y": 85.0,
+     "r": 21.3,
+     "flaechen": [
+      {
+       "x": 4,
+       "y": 73,
+       "w": 45,
+       "h": 24
+      }
+     ]
     },
     {
      "id": "z3",
      "name": "Eingang in Form eines A",
-     "x": 54,
-     "y": 18,
-     "r": 10
+     "x": 75.5,
+     "y": 31.5,
+     "r": 7.5,
+     "flaechen": [
+      {
+       "x": 68,
+       "y": 23,
+       "w": 15,
+       "h": 17
+      }
+     ]
     },
     {
      "id": "z4",
      "name": "Eichentür",
-     "x": 78,
-     "y": 22,
-     "r": 9
+     "x": 90.8,
+     "y": 33.5,
+     "r": 7.2,
+     "flaechen": [
+      {
+       "x": 83.5,
+       "y": 23,
+       "w": 14.5,
+       "h": 21
+      }
+     ]
     },
     {
      "id": "z5",
      "name": "Bündel Kerzen",
-     "x": 70,
-     "y": 86,
-     "r": 9
+     "x": 84.0,
+     "y": 92.2,
+     "r": 11.1,
+     "flaechen": [
+      {
+       "x": 69,
+       "y": 86,
+       "w": 30,
+       "h": 12.5
+      }
+     ]
     }
    ],
    "stoerer": [],
@@ -69,5 +109,5 @@
   "titel": "Die echte Höhle",
   "text": "Bei Hannibal in Missouri, wo Mark Twain aufwuchs, gibt es wirklich so ein Labyrinth. Heute heißt es Mark-Twain-Höhle, und man kann es besichtigen."
  },
- "bildLoesung": "buecher/tom-sawyer/bilder/ts09_01b_kerzen-im-dunkeln.svg"
+ "bildLoesung": "buecher/tom-sawyer/bilder/ts09_01b_kerzen-im-dunkeln.webp"
 }

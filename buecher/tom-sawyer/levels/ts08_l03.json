@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Die Kiste mit Gold",
  "buch": "Tom Sawyers Abenteuer (Mark Twain)",
- "bild": "buecher/tom-sawyer/bilder/ts08_03_die-kiste-mit-gold.svg",
+ "bild": "buecher/tom-sawyer/bilder/ts08_03_die-kiste-mit-gold.webp",
  "szene": "Die Männer wollen ihr Geld vergraben, einen Beutel voll Silber. Joe wühlt mit dem Messer im Boden. Da stößt er auf etwas Hartes, eine alte Kiste! Sein Freund holt die Hacke aus der Ecke, und damit graben sie die Kiste aus. Sie ist voller Goldstücke! Tom und Huck können ihr Glück kaum fassen. Doch dann stutzt Joe. An der Hacke klebt ja frische Erde! Wer war hier? Langsam steigt er die Treppe hinauf.",
  "sternzeit": null,
  "schritte": [
@@ -88,5 +88,5 @@
   "titel": "Murrells Bande",
   "text": "John Murrell war ein echter Verbrecher, der um 1830 am Mississippi raubte. Um ihn entstanden viele Schauergeschichten. Die meisten sind wohl übertrieben."
  },
- "bildLoesung": "buecher/tom-sawyer/bilder/ts08_03b_die-treppe-kracht.svg"
+ "bildLoesung": "buecher/tom-sawyer/bilder/ts08_03b_die-treppe-kracht.webp"
 }

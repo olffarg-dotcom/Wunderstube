@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Der Kanonendonner",
  "buch": "Tom Sawyers Abenteuer (Mark Twain)",
- "bild": "buecher/tom-sawyer/bilder/ts05_03_der-kanonendonner.svg",
+ "bild": "buecher/tom-sawyer/bilder/ts05_03_der-kanonendonner.webp",
  "szene": "Ein herrlicher Tag! Die Jungen baden, angeln und erforschen die Insel. Ihr Floß ist weggetrieben, aber das stört sie nicht. Am Nachmittag macht es dumpf „Bum!“ über dem Wasser. Sie spähen durch die Büsche. Vor dem Städtchen treibt die Dampffähre, voll mit Menschen. Weißer Rauch steigt an ihrer Seite auf. Huck kennt das: Als im letzten Sommer Bill Turner ertrunken war, schoss man auch eine Kanone über dem Fluss ab. So sollte er an die Oberfläche kommen. Wer fehlt denn heute im Städtchen? Seit gestern Nacht nur drei Jungen.",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Kanone und Brot",
   "text": "Früher glaubte man, der Knall löse einen Ertrunkenen vom Grund. Auch die Brote waren ein Aberglaube. Quecksilber ist giftig."
  },
- "bildLoesung": "buecher/tom-sawyer/bilder/ts05_03b_wir-sinds.svg"
+ "bildLoesung": "buecher/tom-sawyer/bilder/ts05_03b_wir-sinds.webp"
 }

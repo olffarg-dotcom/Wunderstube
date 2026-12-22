@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Huck und die Witwe",
  "buch": "Tom Sawyers Abenteuer (Mark Twain)",
- "bild": "buecher/tom-sawyer/bilder/ts10_05_huck-und-die-witwe.svg",
+ "bild": "buecher/tom-sawyer/bilder/ts10_05_huck-und-die-witwe.webp",
  "szene": "Drei Wochen hält Huck es bei der Witwe aus. Dann ist er weg! Tom findet ihn in einem alten Fass. Waschen, Schuhe, Glocken, stillsitzen, das ist nichts für ihn. Sein Geld will er verschenken. Am meisten ärgert ihn, dass nun auch das Räuberspielen vorbei ist. Da hat Tom die Lösung. Auch reiche Leute können Räuber sein! Aber in seine Bande kommt nur, wer anständig ist und bei der Witwe wohnt. Und Tom will die Witwe bitten, dass sie weniger streng ist.",
  "sternzeit": null,
  "schritte": [
@@ -86,5 +86,5 @@
   "titel": "Wie es weitergeht",
   "text": "Mark Twain schrieb eine Fortsetzung, „Huckleberry Finns Abenteuer“. Darin erzählt Huck selbst. Er flieht mit Jim, einem versklavten Mann, auf einem Floß den Mississippi hinunter."
  },
- "bildLoesung": "buecher/tom-sawyer/bilder/ts10_05b_tom-sawyers-bande.svg"
+ "bildLoesung": "buecher/tom-sawyer/bilder/ts10_05b_tom-sawyers-bande.webp"
 }

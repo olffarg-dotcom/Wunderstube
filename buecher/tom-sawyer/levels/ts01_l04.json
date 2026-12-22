@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Toms Reichtum",
  "buch": "Tom Sawyers Abenteuer (Mark Twain)",
- "bild": "buecher/tom-sawyer/bilder/ts01_04_toms-reichtum.svg",
+ "bild": "buecher/tom-sawyer/bilder/ts01_04_toms-reichtum.webp",
  "szene": "Einer nach dem anderen kam vorbei. »Sie kamen um zu spotten und blieben um zu tünchen!« Billy Fischer zahlte mit einem Drachen, Johnny Miller mit einer toten Ratte an einer Schnur. Bis zum Nachmittag war aus dem armen Tom ein reicher Junge geworden. Neben ihm lag ein Berg von Schätzen: eine kaputte Mundharmonika, ein blaues Glas, ein Schlüssel, der nirgends passte, ein Bleisoldat, ein Türgriff aus Messing und sogar ein Kätzchen mit nur einem Auge.",
  "sternzeit": null,
  "schritte": [
@@ -16,52 +16,108 @@
     {
      "id": "z1",
      "name": "Drachen",
-     "x": 24,
-     "y": 48,
-     "r": 10
+     "x": 32.5,
+     "y": 62.5,
+     "r": 16.9,
+     "flaechen": [
+      {
+       "x": 14,
+       "y": 53,
+       "w": 37,
+       "h": 19
+      }
+     ]
     },
     {
      "id": "z2",
      "name": "Mundharmonika",
-     "x": 60,
-     "y": 60,
-     "r": 8
+     "x": 35.0,
+     "y": 77.0,
+     "r": 8.0,
+     "flaechen": [
+      {
+       "x": 17,
+       "y": 72.5,
+       "w": 36,
+       "h": 9.0
+      }
+     ]
     },
     {
      "id": "z3",
      "name": "Blaues Glas",
-     "x": 24,
-     "y": 68,
-     "r": 7
+     "x": 38.2,
+     "y": 85.2,
+     "r": 5.8,
+     "flaechen": [
+      {
+       "x": 30,
+       "y": 82,
+       "w": 16.5,
+       "h": 6.5
+      }
+     ]
     },
     {
      "id": "z4",
      "name": "Alter Schlüssel",
-     "x": 50,
-     "y": 74,
-     "r": 7
+     "x": 29.0,
+     "y": 92.8,
+     "r": 12.0,
+     "flaechen": [
+      {
+       "x": 8,
+       "y": 86,
+       "w": 42,
+       "h": 13.5
+      }
+     ]
     },
     {
      "id": "z5",
      "name": "Bleisoldat",
-     "x": 78,
-     "y": 72,
-     "r": 7
+     "x": 57.0,
+     "y": 85.8,
+     "r": 10.0,
+     "flaechen": [
+      {
+       "x": 47,
+       "y": 80,
+       "w": 20,
+       "h": 11.5
+      }
+     ]
     },
     {
      "id": "z6",
      "name": "Kätzchen",
-     "x": 74,
-     "y": 86,
-     "r": 9
+     "x": 79.5,
+     "y": 62.0,
+     "r": 19.5,
+     "flaechen": [
+      {
+       "x": 60,
+       "y": 50,
+       "w": 39,
+       "h": 24
+      }
+     ]
     }
    ],
    "stoerer": [
     {
      "name": "Türgriff†",
-     "x": 24,
-     "y": 86,
-     "r": 7
+     "x": 85.0,
+     "y": 80.8,
+     "r": 10.2,
+     "flaechen": [
+      {
+       "x": 71,
+       "y": 75,
+       "w": 28,
+       "h": 11.5
+      }
+     ]
     }
    ],
    "freiflaechen": [],
@@ -83,5 +139,5 @@
   "titel": "Tünche",
   "text": "Weiße Farbe aus Kalk und Wasser. Sie war billig und schützte Holz und Mauern. Heute sagt man meist Kalkfarbe."
  },
- "bildLoesung": "buecher/tom-sawyer/bilder/ts01_04b_der-fertige-zaun.svg"
+ "bildLoesung": "buecher/tom-sawyer/bilder/ts01_04b_der-fertige-zaun.webp"
 }

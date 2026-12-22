@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Wo Schätze liegen",
  "buch": "Tom Sawyers Abenteuer (Mark Twain)",
- "bild": "buecher/tom-sawyer/bilder/ts08_01_wo-schaetze-liegen.svg",
+ "bild": "buecher/tom-sawyer/bilder/ts08_01_wo-schaetze-liegen.webp",
  "szene": "Tom will unbedingt einen Schatz finden. Schätze liegen auf Inseln, unter alten toten Bäumen und in Spukhäusern, das weiß doch jeder! Huck gräbt mit. Unter dem Baum träumen sie vom Reichtum. Huck will jeden Tag Kuchen essen, Sodawasser trinken und in jeden Zirkus gehen. Tom will eine neue Trommel, ein richtiges Schwert und eine junge Bulldogge. Und heiraten will er auch!",
  "sternzeit": null,
  "schritte": [
@@ -96,5 +96,5 @@
   "titel": "Vergrabene Schätze",
   "text": "Es gibt sie wirklich. Oft versteckten Menschen ihr Geld in Kriegszeiten und kamen nie zurück. Wer heute einen Schatz findet, muss ihn melden."
  },
- "bildLoesung": "buecher/tom-sawyer/bilder/ts08_01b_graben-um-mitternacht.svg"
+ "bildLoesung": "buecher/tom-sawyer/bilder/ts08_01b_graben-um-mitternacht.webp"
 }

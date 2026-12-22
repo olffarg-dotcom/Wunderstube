@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Freunde am Gefängnisgitter",
  "buch": "Tom Sawyers Abenteuer (Mark Twain)",
- "bild": "buecher/tom-sawyer/bilder/ts07_04_freunde-am-gefaengnisgitter.svg",
+ "bild": "buecher/tom-sawyer/bilder/ts07_04_freunde-am-gefaengnisgitter.webp",
  "szene": "Bald beginnt der Prozess gegen Muff Potter. In der Stadt reden alle schlecht über ihn. Er sei der Mörder, heißt es, und furchtbar blutdürstig, und was Joe erzählt, stimme genau. Tom und Huck können das kaum anhören. Potter hat Tom die Drachen geflickt. Er hat den Jungen die besten Fischplätze gezeigt. Und einmal hat er Huck einen halben Fisch geschenkt, obwohl er selbst hungrig war. Am Abend schleichen die beiden zu seinem Gitterfenster.",
  "sternzeit": null,
  "schritte": [
@@ -96,5 +96,5 @@
   "titel": "Unschuldsvermutung",
   "text": "Heute gilt vor Gericht: Jeder ist unschuldig, bis seine Schuld bewiesen ist. Gerüchte zählen nicht als Beweis."
  },
- "bildLoesung": "buecher/tom-sawyer/bilder/ts07_04b_kleine-haende.svg"
+ "bildLoesung": "buecher/tom-sawyer/bilder/ts07_04b_kleine-haende.webp"
 }

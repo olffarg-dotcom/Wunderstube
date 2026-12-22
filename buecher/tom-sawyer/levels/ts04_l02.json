@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Was wirklich geschah",
  "buch": "Tom Sawyers Abenteuer (Mark Twain)",
- "bild": "buecher/tom-sawyer/bilder/ts04_02_was-wirklich-geschah.svg",
+ "bild": "buecher/tom-sawyer/bilder/ts04_02_was-wirklich-geschah.webp",
  "szene": "Es gibt Streit. Potter will mehr Geld. Joe will Rache: Vor fünf Jahren hat ihn der Doktor von der Tür gejagt, als er um Essen bat, und Joe kam ins Gefängnis. Der Doktor schlägt Joe zu Boden. Potter lässt sein Messer fallen und ringt mit dem Doktor. Joe hebt Potters Messer auf und lauert. Der Doktor schlägt Potter mit einem Brett nieder, und Potter wird ohnmächtig. Da ersticht Joe den Doktor. Als Potter erwacht, liegt das Messer in seiner Hand. „Du warst es“, behauptet Joe. „Du hast dich aufgerappelt und zugestochen!“",
  "sternzeit": null,
  "schritte": [
@@ -96,5 +96,5 @@
   "titel": "Zeugen",
   "text": "Wer etwas selbst gesehen hat, ist ein Zeuge. Vor Gericht zählt, was ein Zeuge gesehen hat, nicht, was er nur vermutet."
  },
- "bildLoesung": "buecher/tom-sawyer/bilder/ts04_02b_du-warst-es.svg"
+ "bildLoesung": "buecher/tom-sawyer/bilder/ts04_02b_du-warst-es.webp"
 }

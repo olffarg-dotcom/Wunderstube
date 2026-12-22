@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Peter und der Schmerztöter",
  "buch": "Tom Sawyers Abenteuer (Mark Twain)",
- "bild": "buecher/tom-sawyer/bilder/ts04_05_peter-und-der-schmerztoeter.svg",
+ "bild": "buecher/tom-sawyer/bilder/ts04_05_peter-und-der-schmerztoeter.webp",
  "szene": "Becky ist krank und fehlt in der Schule. Tom wird blass und traurig. Tante Polly will ihn heilen! Zuerst gibt es kaltes Wasser am frühen Morgen, danach heiße Bäder. Als das nicht hilft, kauft sie eine Medizin, die wie Feuer brennt. Sie heißt „Schmerzenstöter“. Tom gießt sie bald heimlich in eine Ritze im Fußboden. Eines Tages bettelt der Kater Peter um einen Löffel, und Tom gibt ihm einen. Peter springt in die Luft, wirft die Blumentöpfe um und saust durchs offene Fenster hinaus.",
  "sternzeit": null,
  "schritte": [
@@ -88,5 +88,5 @@
   "titel": "Wundermittel",
   "text": "Früher durfte fast jeder Medizin verkaufen, auch ohne zu sagen, was darin war. Oft war es viel Alkohol. Heute werden Medikamente streng geprüft. Tieren darf man nie Menschenmedizin geben."
  },
- "bildLoesung": "buecher/tom-sawyer/bilder/ts04_05b_durchs-offene-fenster.svg"
+ "bildLoesung": "buecher/tom-sawyer/bilder/ts04_05b_durchs-offene-fenster.webp"
 }
