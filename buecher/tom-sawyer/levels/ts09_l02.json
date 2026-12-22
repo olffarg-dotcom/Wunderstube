@@ -1,0 +1,103 @@
+{
+ "id": "ts09_l02",
+ "kapitel": 9,
+ "kapitelTitel": "In der Höhle",
+ "level": 2,
+ "titel": "Huck folgt zwei Männern",
+ "buch": "Tom Sawyers Abenteuer (Mark Twain)",
+ "bild": "buecher/tom-sawyer/bilder/ts09_02_huck-folgt-zwei-maennern.svg",
+ "szene": "In derselben Nacht wacht Huck am Gasthaus. Kurz nach elf schließt sich leise eine Tür. Zwei Männer huschen vorbei, und einer trägt etwas unter dem Arm. Der Schatz! Für Tom ist keine Zeit. Barfuß schleicht Huck hinterher. Zuerst geht es die Flussstraße entlang, dann den Berg hinauf am Haus des alten Herrn Jones vorbei. Danach kommt der Steinbruch. Doch auch dort halten sie nicht an. Ganz oben im Gebüsch, am Zaun der Witwe Douglas, bleiben sie stehen.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Folge den Männern leise den Berg hinauf.",
+   "breite": 7,
+   "hoehe": 10,
+   "wegpunkte": [
+    {
+     "x": 0,
+     "y": 9,
+     "name": "Flussstraße"
+    },
+    {
+     "x": 5,
+     "y": 7,
+     "name": "Haus von Herrn Jones"
+    },
+    {
+     "x": 1,
+     "y": 4,
+     "name": "Steinbruch"
+    },
+    {
+     "x": 5,
+     "y": 0,
+     "name": "Zaun der Witwe Douglas"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 2,
+     "y": 9,
+     "kurz": "M",
+     "name": "Heller Mondfleck"
+    },
+    {
+     "x": 2,
+     "y": 8,
+     "kurz": "M",
+     "name": "Heller Mondfleck"
+    },
+    {
+     "x": 2,
+     "y": 7,
+     "kurz": "M",
+     "name": "Heller Mondfleck"
+    },
+    {
+     "x": 3,
+     "y": 4,
+     "kurz": "R",
+     "name": "Trockenes Reisig"
+    },
+    {
+     "x": 3,
+     "y": 3,
+     "kurz": "R",
+     "name": "Trockenes Reisig"
+    },
+    {
+     "x": 3,
+     "y": 2,
+     "kurz": "R",
+     "name": "Trockenes Reisig"
+    },
+    {
+     "x": 4,
+     "y": 2,
+     "kurz": "R",
+     "name": "Trockenes Reisig"
+    }
+   ],
+   "zuglimitPuffer": 3,
+   "rasterHinweis": "† Lage und Sperren frei gezeichnet",
+   "tipps": [
+    "† Geh oberhalb des Mondflecks vorbei. Das Reisig umgehst du ganz oben."
+   ],
+   "minZuege": 26,
+   "notiz": "»Sein Herz schien ihm in die Kehle zu fahren«, heißt es über Huck. Zuerst dachte er noch, die Männer wollten den Schatz vergraben. Joes Gefährte bat für die Witwe: »'n gutes Herz hat sie auch für die Armen!« Joe ging es nicht um ihr Geld. Ihr Mann war Richter gewesen und hatte ihn oft ins Gefängnis gesteckt. Nun war der Richter tot, und Joe wollte sich an ihr rächen."
+  }
+ ],
+ "aufloesung": "Da räusperte sich jemand, ganz nah! Huck zitterte am ganzen Körper. Er hörte Joes Stimme. Joe wollte sich an der Witwe rächen, sobald ihre Lichter aus waren. Huck wollte nur noch weg. Aber die Witwe war immer gut zu ihm gewesen. Schritt für Schritt schlich er zurück. Ein Zweig knackte, doch niemand hörte es. Dann rannte er los.",
+ "belohnung": {
+  "ep": 210,
+  "perlen": 21,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Barfuß",
+  "text": "Kinder liefen damals im Sommer oft ohne Schuhe, denn Schuhe waren teuer. Barfuß kann man besonders leise gehen."
+ },
+ "bildLoesung": "buecher/tom-sawyer/bilder/ts09_02b_ein-zweig-knackt.svg"
+}

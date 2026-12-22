@@ -1,0 +1,92 @@
+{
+ "id": "ts02_l01",
+ "kapitel": 2,
+ "kapitelTitel": "Ein Sonntag in St. Petersburg",
+ "level": 1,
+ "titel": "Gewaschen und gekämmt",
+ "buch": "Tom Sawyers Abenteuer (Mark Twain)",
+ "bild": "buecher/tom-sawyer/bilder/ts02_01_gewaschen-und-gekaemmt.svg",
+ "szene": "Sonntag! Das heißt: Sonntagsschule, und vorher waschen. Tante Pollys Nichte Mary gibt Tom eine Schüssel mit Wasser und ein Stück Seife. Draußen gießt Tom das Wasser einfach aus und trocknet sich drinnen das trockene Gesicht ab. Mary merkt es sofort und füllt die Schüssel neu. Jetzt wäscht sich Tom wirklich, aber nur bis zum Kinn. Hals und Ohren bleiben schwarz. Da nimmt Mary die Sache selbst in die Hand. Zum Schluss muss er in den Sonntagsanzug und, das ist das Schlimmste, in die Schuhe.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Bringe Toms Sonntagmorgen in die richtige Reihenfolge.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Mary gibt ihm Schüssel und Seife"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Tom gießt das Wasser aus"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Mary füllt die Schüssel neu"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Tom wäscht sich bis zum Kinn"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Mary wäscht ihm Hals und Ohren"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Tom muss in die Schuhe"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 4,
+   "tipps": [
+    "† Die Schuhe sind das Schlimmste und kommen ganz zum Schluss."
+   ],
+   "notiz": "Tom sollte fünf Verse lernen und nahm welche aus der Bergpredigt, »da er keine kürzeren finden konnte«. Nach dem ersten Waschen endete das saubere Gesicht am Kinn »gleich einer Maske«. Seine Locken konnte Tom nicht leiden und klebte sie mit Wasser fest. Der Sonntagsanzug hieß in der Familie nur „die andern Kleider“. Daran sieht man, wie viele Anzüge Tom besaß."
+  }
+ ],
+ "aufloesung": "Nun sah Tom sehr ehrbar aus, und genau so unwohl fühlte er sich. Ganze, saubere Kleider waren für ihn wie ein Käfig. Brummend ging er mit Mary und Sid los. In der Tasche hatte er immerhin etwas Schönes: ein funkelnagelneues Taschenmesser. Das hatte Mary ihm geschenkt, weil er seine Bibelverse endlich konnte.",
+ "belohnung": {
+  "ep": 110,
+  "perlen": 11,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Sonntagsschule",
+  "text": "Kinder lernten dort am Sonntag Geschichten und Verse aus der Bibel. Mancherorts lernten arme Kinder dort auch lesen."
+ },
+ "bildLoesung": "buecher/tom-sawyer/bilder/ts02_01b_die-andern-kleider.svg"
+}

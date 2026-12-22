@@ -1,0 +1,73 @@
+{
+ "id": "ts06_l01",
+ "kapitel": 6,
+ "kapitelTitel": "Das eigene Begräbnis",
+ "level": 1,
+ "titel": "Sturm über der Insel",
+ "buch": "Tom Sawyers Abenteuer (Mark Twain)",
+ "bild": "buecher/tom-sawyer/bilder/ts06_01_sturm-ueber-der-insel.svg",
+ "szene": "Mitten in der Nacht wird es drückend heiß. Dann kracht der Donner! Ein greller Blitz zuckt über den Fluss, und auf dem Wasser tanzen weiße Schaumköpfe. Die Jungen stolpern zum Zelt. Da reißt der Sturm das alte Segel los, und es fliegt davon. Hand in Hand rennen sie zum Ufer, unter eine große, alte Eiche. Hinter ihnen, im Lager, glimmt am dicken Baumstamm noch ein Rest vom Feuer.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Ein Gewitter über der Insel! Finde fünf Dinge.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "Blitz über dem Fluss",
+     "x": 40,
+     "y": 16,
+     "r": 12
+    },
+    {
+     "id": "z2",
+     "name": "Weiße Schaumköpfe",
+     "x": 50,
+     "y": 46,
+     "r": 10
+    },
+    {
+     "id": "z3",
+     "name": "Fliegendes Segel",
+     "x": 74,
+     "y": 30,
+     "r": 10
+    },
+    {
+     "id": "z4",
+     "name": "Große Eiche",
+     "x": 82,
+     "y": 60,
+     "r": 12
+    },
+    {
+     "id": "z5",
+     "name": "Glimmender Baumstamm",
+     "x": 22,
+     "y": 74,
+     "r": 11
+    }
+   ],
+   "stoerer": [],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Hier ist nichts Gesuchtes.",
+   "tipps": [
+    "† Die Eiche steht am Ufer, der Baumstamm glimmt im Lager zwischen den Bäumen."
+   ],
+   "notiz": "Zuerst war es unheimlich still: »Stille saßen sie da, atemlos wartend.« Ein Blitz zeigte dann »drei weiße, bange, erschrockene Gesichter«. Der Sturm war so laut, dass sie einander nicht hören konnten. »Daß ihr Leid ein geteiltes war, machte es leichter zu tragen.« Am Morgen gruben sie sich zum Schlafen in den warmen Sand."
+  }
+ ],
+ "aufloesung": "Endlich zog das Gewitter ab. Zitternd schlichen die Jungen zum Lager zurück und erschraken. Der große Baum, unter dem sie geschlafen hatten, lag gefällt da. Der Blitz hatte ihn getroffen! Mit Rinde und trockenen Zweigen bliesen sie die Glut wieder an. Bis zum Morgen saßen sie am Feuer, denn zum Schlafen war alles zu nass.",
+ "belohnung": {
+  "ep": 150,
+  "perlen": 15,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Gewitter",
+  "text": "Unter Bäumen ist es bei Gewitter gefährlich, auch unter Eichen! Die Jungen hatten nur Glück. Besser: ein Haus oder ein Auto. Im Freien hockt man sich mit geschlossenen Füßen in eine Mulde, weg von Bäumen und Wasser."
+ },
+ "bildLoesung": "buecher/tom-sawyer/bilder/ts06_01b_der-gefaellte-baum.svg"
+}

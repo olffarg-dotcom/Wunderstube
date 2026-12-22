@@ -1,0 +1,87 @@
+{
+ "id": "ts01_l04",
+ "kapitel": 1,
+ "kapitelTitel": "Der Zaun",
+ "level": 4,
+ "titel": "Toms Reichtum",
+ "buch": "Tom Sawyers Abenteuer (Mark Twain)",
+ "bild": "buecher/tom-sawyer/bilder/ts01_04_toms-reichtum.svg",
+ "szene": "Einer nach dem anderen kam vorbei. »Sie kamen um zu spotten und blieben um zu tünchen!« Billy Fischer zahlte mit einem Drachen, Johnny Miller mit einer toten Ratte an einer Schnur. Bis zum Nachmittag war aus dem armen Tom ein reicher Junge geworden. Neben ihm lag ein Berg von Schätzen: eine kaputte Mundharmonika, ein blaues Glas, ein Schlüssel, der nirgends passte, ein Bleisoldat, ein Türgriff aus Messing und sogar ein Kätzchen mit nur einem Auge.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Was gehört alles zu Toms Reichtum? Finde sechs Dinge.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "Drachen",
+     "x": 24,
+     "y": 48,
+     "r": 10
+    },
+    {
+     "id": "z2",
+     "name": "Mundharmonika",
+     "x": 60,
+     "y": 60,
+     "r": 8
+    },
+    {
+     "id": "z3",
+     "name": "Blaues Glas",
+     "x": 24,
+     "y": 68,
+     "r": 7
+    },
+    {
+     "id": "z4",
+     "name": "Alter Schlüssel",
+     "x": 50,
+     "y": 74,
+     "r": 7
+    },
+    {
+     "id": "z5",
+     "name": "Bleisoldat",
+     "x": 78,
+     "y": 72,
+     "r": 7
+    },
+    {
+     "id": "z6",
+     "name": "Kätzchen",
+     "x": 74,
+     "y": 86,
+     "r": 9
+    }
+   ],
+   "stoerer": [
+    {
+     "name": "Türgriff†",
+     "x": 24,
+     "y": 86,
+     "r": 7
+    }
+   ],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Hier ist nichts Gesuchtes.",
+   "tipps": [
+    "† Alles liegt vor dem Zaun im Gras. Das Kätzchen hat nur ein Auge."
+   ],
+   "notiz": "Zur Beute gehörten auch zwölf Steinkugeln, ein halbes Blasrohr, ein Stück Kreide, ein Stück Seil, sechs Zündhütchen, »ein Hundehalsband ohne Hund«, eine Messerklinge und vier Orangenschalen. Über den Schlüssel heißt es, er sei da, »um nichts damit aufzuschließen«. Der Erzähler glaubt: »wenn die Tünche im Eimer nicht ausgegangen wäre, hätte er zum Schluß noch jeden einzelnen Jungen des Dorfes bankerott gemacht.«"
+  }
+ ],
+ "aufloesung": "Dreimal wurde der Zaun gestrichen, von oben bis unten. Dann war die Farbe alle. Tom hatte ohne es zu merken ein großes Gesetz entdeckt: Was schwer zu bekommen ist, das wollen alle haben. Und noch etwas: Arbeit ist, was man tun muss. Vergnügen ist, was man freiwillig tut.",
+ "belohnung": {
+  "ep": 130,
+  "perlen": 13,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Tünche",
+  "text": "Weiße Farbe aus Kalk und Wasser. Sie war billig und schützte Holz und Mauern. Heute sagt man meist Kalkfarbe."
+ },
+ "bildLoesung": "buecher/tom-sawyer/bilder/ts01_04b_der-fertige-zaun.svg"
+}

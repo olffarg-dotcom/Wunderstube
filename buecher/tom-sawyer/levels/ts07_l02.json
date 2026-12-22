@@ -1,0 +1,47 @@
+{
+ "id": "ts07_l02",
+ "kapitel": 7,
+ "kapitelTitel": "Schule, Ferien, Prozess",
+ "level": 2,
+ "titel": "Prüfungstag",
+ "buch": "Tom Sawyers Abenteuer (Mark Twain)",
+ "bild": "buecher/tom-sawyer/bilder/ts07_02_pruefungstag.svg",
+ "szene": "Der letzte Schultag! Am Abend leuchtet das Schulhaus im Kerzenlicht. Alle Eltern sind da. Ein kleines Mädchen sagt sein Gedicht vom Lämmchen auf. Tom beginnt laut die Rede von der Freiheit und bleibt mittendrin stecken. Dann kommt das Buchstabieren. Alle Kinder denken nur an ein Wort: Ferien! F, E, R, I, E, N.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "abfolge",
+   "aufgabe": "Buchstabiere mit. Merke dir die Buchstaben der Reihe nach.",
+   "bewegungen": [
+    "F",
+    "E",
+    "R",
+    "I",
+    "E",
+    "N"
+   ],
+   "runden": [
+    3,
+    4,
+    6
+   ],
+   "anzeigeMs": 1600,
+   "tipps": [
+    "† Das Wort, an das alle Kinder denken, steht in der Szene. Das E kommt zweimal vor."
+   ],
+   "wort": "Buchstaben",
+   "notiz": "Der erste Junge sprach steif wie eine Maschine, »die etwas aus der Ordnung geraten zu sein schien«. Als Tom stecken blieb, war er »jeder Zoll ein geschlagener Held«. Die großen Mädchen lasen endlose Aufsätze vor, etwa über »Melancholie«. Der Erzähler macht sich darüber lustig. Diese Texte waren nicht erfunden, sie standen in einem echten Buch."
+  }
+ ],
+ "aufloesung": "Zum Schluss zeichnete der strenge Lehrer eine Landkarte an die Tafel. Hinter ihm kicherten alle, immer lauter. Über ihm öffnete sich eine Klappe, und an einem Seil schwebte eine Katze herab. Sie schnappte sich seine Perücke! Darunter glänzte seine Glatze golden. Der Lehrling des Malers hatte sie heimlich angestrichen, als der Lehrer schlief. Die Feier war zu Ende, und die Ferien waren da.",
+ "belohnung": {
+  "ep": 170,
+  "perlen": 17,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Buchstabier-Wettbewerb",
+  "text": "In den USA ist das bis heute ein beliebter Wettkampf. Wer ein Wort falsch buchstabiert, scheidet aus. Das Finale läuft sogar im Fernsehen."
+ },
+ "bildLoesung": "buecher/tom-sawyer/bilder/ts07_02b_die-goldene-glatze.svg"
+}

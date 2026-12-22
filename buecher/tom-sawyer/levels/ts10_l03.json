@@ -1,0 +1,172 @@
+{
+ "id": "ts10_l03",
+ "kapitel": 10,
+ "kapitelTitel": "Der Schatz",
+ "level": 3,
+ "titel": "Unter dem Kreuz",
+ "buch": "Tom Sawyers Abenteuer (Mark Twain)",
+ "bild": "buecher/tom-sawyer/bilder/ts10_03_unter-dem-kreuz.svg",
+ "szene": "„Schau!“, flüstert Tom. An einem großen Felsblock ist ein Kreuz aus Kerzenrauch. Nummer Zwei, unter dem Kreuz! Die Jungen suchen alles ab. In einer Ecke liegen alte Decken, ein Hosenträger und Hühnerknochen. Das ist nur Joes Lager und verrät nichts. Aber halt! Fußspuren und Wachstropfen gibt es nur auf einer Seite des Felsens, genau unter dem Kreuz. Hier muss es sein! Sie graben und finden Bretter. Darunter beginnt ein enger Spalt. Er windet sich erst nach rechts, dann nach links.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Was führt zum Schatz, und was gehört nur zu Joes Lager?",
+   "tafeln": [
+    {
+     "id": "t1",
+     "name": "Das führt zum Schatz"
+    },
+    {
+     "id": "t2",
+     "name": "Das ist nur Joes Lager"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Das Kreuz aus Rauch",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Die Fußspuren",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Die Wachstropfen",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Die alten Decken",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Der Hosenträger",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Die Hühnerknochen",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Drei Hinweise gibt es nur auf einer Seite des Felsens, die anderen Sachen liegen in der Ecke."
+   ],
+   "notiz": "Huck wollte zuerst fliehen, denn Joes Geist wache bestimmt über das Geld. Tom beruhigte ihn: »Wie kann denn ein Geist da herumspuken, wo ein Kreuz ist!« Der schreckliche Abgrund von damals war bei Licht nur »eine steile Lehmwand«. Neben der Kiste lagen alte Gewehre. Die ließen sie dort, für ihre Räuberbande."
+  },
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Krieche mit Tom durch den Spalt zur Goldkiste.",
+   "breite": 7,
+   "hoehe": 10,
+   "wegpunkte": [
+    {
+     "x": 3,
+     "y": 0,
+     "name": "Bretter"
+    },
+    {
+     "x": 6,
+     "y": 3,
+     "name": "Biegung nach rechts"
+    },
+    {
+     "x": 0,
+     "y": 6,
+     "name": "Biegung nach links"
+    },
+    {
+     "x": 4,
+     "y": 9,
+     "name": "Goldkiste"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 4,
+     "y": 1,
+     "kurz": "A",
+     "name": "Obere Felsnase"
+    },
+    {
+     "x": 4,
+     "y": 2,
+     "kurz": "A",
+     "name": "Obere Felsnase"
+    },
+    {
+     "x": 5,
+     "y": 2,
+     "kurz": "A",
+     "name": "Obere Felsnase"
+    },
+    {
+     "x": 2,
+     "y": 7,
+     "kurz": "B",
+     "name": "Untere Felsnase"
+    },
+    {
+     "x": 2,
+     "y": 8,
+     "kurz": "B",
+     "name": "Untere Felsnase"
+    },
+    {
+     "x": 3,
+     "y": 7,
+     "kurz": "B",
+     "name": "Untere Felsnase"
+    }
+   ],
+   "zuglimitPuffer": 3,
+   "rasterHinweis": "† Lage und Sperren frei gezeichnet",
+   "tipps": [
+    "† Erst rechts, dann links. Die Felsnasen lassen immer eine Seite frei."
+   ],
+   "minZuege": 22
+  }
+ ],
+ "aufloesung": "Da stand sie, die Kiste voller Gold! Huck wühlte mit beiden Händen darin. »Jetzt sind wir aber reich, Tom!« Zum Tragen war sie viel zu schwer. Also füllten sie die Goldstücke in die kleinen Säcke und schleppten sie zum Boot. Als es dunkel wurde, landeten sie glücklich zu Hause.",
+ "belohnung": {
+  "ep": 300,
+  "perlen": 30,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Wie schwer ist Gold?",
+  "text": "Gold ist fast zwanzigmal so schwer wie Wasser. Ein Milchkarton voll Gold wöge über 19 Kilogramm. Kein Wunder, dass die Jungen die Kiste nicht wegtragen konnten."
+ },
+ "bildLoesung": "buecher/tom-sawyer/bilder/ts10_03b_die-goldkiste.svg"
+}

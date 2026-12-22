@@ -1,0 +1,85 @@
+{
+ "id": "ts09_l05",
+ "kapitel": 9,
+ "kapitelTitel": "In der Höhle",
+ "level": 5,
+ "titel": "Die letzte Kerze",
+ "buch": "Tom Sawyers Abenteuer (Mark Twain)",
+ "bild": "buecher/tom-sawyer/bilder/ts09_05_die-letzte-kerze.svg",
+ "szene": "Tom bläst Beckys Kerze aus, denn sie müssen Licht sparen. Endlich finden sie eine Quelle. „Hier bleiben wir“, sagt Tom. „Hier haben wir Wasser zum Trinken. Und das ist unser letztes Stück Kerze.“ Sie teilen ein Stückchen Kuchen. Sucht sie denn niemand? Beckys Mutter glaubt, dass ihr Kind bei Harpers übernachtet. Vor Sonntag wird sie nichts merken. Die Flamme wird kleiner und kleiner.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was denkt sich Tom?",
+   "frage": "Warum bläst Tom Beckys Kerze aus?",
+   "optionen": [
+    {
+     "text": "um Licht zu sparen",
+     "richtig": true
+    },
+    {
+     "text": "wegen der Fledermäuse"
+    },
+    {
+     "text": "damit sie schlafen kann"
+    }
+   ],
+   "tipps": [
+    "† Niemand weiß, wie lange die Kerzen reichen müssen."
+   ],
+   "notiz": "Becky aß ihren Teil, Tom hob einen Rest von seinem auf. Die Suchenden fanden die Namen »›Becky‹ und ›Tom‹« an einer Wand und daneben ein Stückchen Band. Beckys Mutter glaubte, das sei das Letzte, was sie je von ihrem Kind bekommen werde. Tante Pollys graues Haar wurde vor Kummer »beinahe schneeweiß«."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was denkt sich Tom?",
+   "frage": "Warum bleiben sie an der Quelle?",
+   "optionen": [
+    {
+     "text": "Dort haben sie Wasser.",
+     "richtig": true
+    },
+    {
+     "text": "Dort ist es warm."
+    },
+    {
+     "text": "Dort ist ein Ausgang."
+    }
+   ],
+   "tipps": [
+    "† Was sagt Tom selbst dazu?"
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was denkt sich Tom?",
+   "frage": "Warum vermisst Beckys Mutter sie nicht gleich?",
+   "optionen": [
+    {
+     "text": "Sie glaubt, Becky schläft bei Harpers.",
+     "richtig": true
+    },
+    {
+     "text": "Sie ist verreist."
+    },
+    {
+     "text": "Sie ist böse auf Becky."
+    }
+   ],
+   "tipps": [
+    "† Wo sollte Becky nach dem Ausflug übernachten?"
+   ]
+  }
+ ],
+ "aufloesung": "Die Kerze erlosch. Nun war es vollkommen schwarz. Einmal hörten sie von fern Rufe! Sie tasteten sich darauf zu, bis ein tiefer Spalt den Weg versperrte. Dann wurden die Rufe leiser und verstummten. Hungrig kehrten sie zur Quelle zurück. Draußen suchten zweihundert Männer nach ihnen, Tag und Nacht.",
+ "belohnung": {
+  "ep": 220,
+  "perlen": 22,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Verirrt? Bleib, wo du bist",
+  "text": "Wer sich verläuft, soll an einem Ort bleiben und sich bemerkbar machen. So finden dich die Suchenden leichter. Und sag vorher immer, wohin du gehst!"
+ },
+ "bildLoesung": "buecher/tom-sawyer/bilder/ts09_05b_zweihundert-maenner.svg"
+}

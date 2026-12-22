@@ -1,0 +1,92 @@
+{
+ "id": "ts09_l04",
+ "kapitel": 9,
+ "kapitelTitel": "In der Höhle",
+ "level": 4,
+ "titel": "Verirrt",
+ "buch": "Tom Sawyers Abenteuer (Mark Twain)",
+ "bild": "buecher/tom-sawyer/bilder/ts09_04_verirrt.svg",
+ "szene": "Was war mit Tom und Becky geschehen? Sie spazieren durch die Höhle und schreiben ihre Namen mit Kerzenrauch an die Wand. Hinter einem steinernen Wasserfall entdeckt Tom eine Treppe, und sie steigen hinab. Sie kommen in eine Halle voller Tropfsteine. Ein Stück weiter hängen Tausende Fledermäuse, die nach den Kerzen schlagen. Die Kinder rennen davon, Gang um Gang. Erst an einem dunklen See halten sie an. Es ist sehr still. Den Rückweg weiß Tom nicht mehr.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Bringe den Weg der beiden in die richtige Reihenfolge.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Namen an die Wand schreiben"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Die Treppe hinabsteigen"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Die Halle der Tropfsteine"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Die Fledermäuse"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Der dunkle See"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Tom weiß den Rückweg nicht"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Vor den Fledermäusen laufen sie davon, bis sie an den See kommen."
+   ],
+   "notiz": "»Ich hab' gar nicht dran gedacht, daß wir wieder zurück müssen!«, gab Tom zu. Lange sagte er bei jedem falschen Gang noch: »Schon recht!« Becky merkte aber, dass er selbst nicht daran glaubte. Zum Umkehren war es zu spät. Bei den Fledermäusen hätten sie beide Kerzen verlieren können."
+  }
+ ],
+ "aufloesung": "Tom rief laut ins Dunkel. Nur das Echo antwortete, und es klang wie Gelächter. Er hatte vergessen, Zeichen an die Wände zu machen! Becky sank weinend zu Boden. Tom nahm sie in den Arm und gab sich selbst die Schuld. Da wischte sie sich die Tränen ab. Er sei nicht mehr schuld als sie, sagte sie. Und sie gingen weiter.",
+ "belohnung": {
+  "ep": 220,
+  "perlen": 22,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Tropfsteine",
+  "text": "Wasser tropft und lässt jedes Mal ein wenig Kalk zurück. So wachsen in Tausenden Jahren Zapfen aus Stein. Von der Decke hängen Stalaktiten, vom Boden wachsen Stalagmiten."
+ },
+ "bildLoesung": "buecher/tom-sawyer/bilder/ts09_04b_das-echo.svg"
+}

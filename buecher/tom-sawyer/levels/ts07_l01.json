@@ -1,0 +1,85 @@
+{
+ "id": "ts07_l01",
+ "kapitel": 7,
+ "kapitelTitel": "Schule, Ferien, Prozess",
+ "level": 1,
+ "titel": "Das zerrissene Bild",
+ "buch": "Tom Sawyers Abenteuer (Mark Twain)",
+ "bild": "buecher/tom-sawyer/bilder/ts07_01_das-zerrissene-bild.svg",
+ "szene": "Der Lehrer hat ein geheimes Buch in seinem Pult. Heute steckt der Schlüssel! Becky blättert neugierig darin. Da kommt Tom herein, sie erschrickt, und ein Bild reißt mitten durch. Später schlägt der Lehrer das Buch auf. „Wer hat das zerrissen?“ Alle schweigen. Er fragt jedes Kind einzeln und schaut ihm ins Gesicht. Tom weiß: Becky wird man es sofort ansehen. Und nur wenn ein anderer sich meldet, bleibt sie verschont. Jetzt ist sie an der Reihe, bleich vor Angst.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Wie kommt Becky aus dieser Klemme?",
+   "frage": "Wer hat das Bild zerrissen?",
+   "optionen": [
+    {
+     "text": "Becky",
+     "richtig": true
+    },
+    {
+     "text": "Tom"
+    },
+    {
+     "text": "Alfred"
+    }
+   ],
+   "tipps": [
+    "† Wer hatte das Buch in der Hand, als Tom hereinkam?"
+   ],
+   "notiz": "Der Lehrer, Herr Dobson, wäre gern Arzt geworden, und das geheime Buch handelte vom menschlichen Körper. Am selben Tag war Tom schon für die Tinte in seinem Lesebuch bestraft worden. Er dachte, vielleicht habe er sie wirklich selbst verschüttet. Becky gestand ihm nun, dass es Alfred war. »Tom, wie konntest du so edel sein?«, sagte sie."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Wie kommt Becky aus dieser Klemme?",
+   "frage": "Warum hilft Schweigen Becky nicht?",
+   "optionen": [
+    {
+     "text": "Man sieht ihr die Schuld an.",
+     "richtig": true
+    },
+    {
+     "text": "Der Lehrer hat zugeschaut."
+    },
+    {
+     "text": "Ihr Name steht im Buch."
+    }
+   ],
+   "tipps": [
+    "† Der Lehrer schaut jedem Kind ins Gesicht."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Wie kommt Becky aus dieser Klemme?",
+   "frage": "Wie kann Tom sie retten?",
+   "optionen": [
+    {
+     "text": "Er sagt, er sei es gewesen.",
+     "richtig": true
+    },
+    {
+     "text": "Er sagt, es war Alfred."
+    },
+    {
+     "text": "Er lenkt mit einer Frage zum Rechnen ab."
+    }
+   ],
+   "tipps": [
+    "† Becky bleibt nur verschont, wenn ein anderer sich meldet."
+   ]
+  }
+ ],
+ "aufloesung": "»Ich hab's gethan«, rief Tom in die Stille. Alle starrten ihn an. Er bekam harte Schläge und musste zwei Stunden nachsitzen. Es machte ihm nichts aus. Er hatte Beckys Augen gesehen, und er wusste, wer draußen auf ihn wartet.",
+ "belohnung": {
+  "ep": 160,
+  "perlen": 16,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Prügelstrafe",
+  "text": "Früher durften Lehrer Kinder schlagen. In Deutschland ist das heute verboten, in der Schule und zu Hause."
+ },
+ "bildLoesung": "buecher/tom-sawyer/bilder/ts07_01b_ich-habs-gethan.svg"
+}

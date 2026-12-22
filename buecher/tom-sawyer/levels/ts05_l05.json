@@ -1,0 +1,90 @@
+{
+ "id": "ts05_l05",
+ "kapitel": 5,
+ "kapitelTitel": "Die Seeräuber",
+ "level": 5,
+ "titel": "Heimweh",
+ "buch": "Tom Sawyers Abenteuer (Mark Twain)",
+ "bild": "buecher/tom-sawyer/bilder/ts05_05_heimweh.svg",
+ "szene": "Joe bohrt mit einem Stock im Sand. „Ich will heim“, sagt er. Tom lockt ihn mit Angeln. Das hilft nicht. Er lockt ihn mit Schwimmen. Das hilft auch nicht. Er nennt ihn ein Wickelkind, und da wird Joe erst recht böse. Schon watet er davon, und Huck geht mit. Tom ist ganz allein. Sein Stolz hält nur kurz. Eins hat er noch: seinen geheimen Plan! Den wollte er eigentlich bis zum Schluss aufheben. Er rennt den beiden nach.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "ueberzeugen",
+   "aufgabe": "Halte die Freunde auf. Antworte wie Tom.",
+   "gegenueber": "Joe und Huck",
+   "anzeige": "Abenteuerlust†",
+   "stufen": [
+    "Heimweh†",
+    "neugierig†",
+    "begeistert†"
+   ],
+   "reaktion": "† Die beiden waten weiter.",
+   "runden": [
+    {
+     "einwand": "Lass mich, ich will heim.",
+     "karten": [
+      {
+       "text": "Wartet, ich muss euch etwas sagen!",
+       "richtig": true
+      },
+      {
+       "text": "† Denk doch an das Angeln!"
+      },
+      {
+       "text": "† Na geh doch, du Wickelkind!"
+      }
+     ],
+     "antwort": "† Joe bleibt im flachen Wasser stehen."
+    },
+    {
+     "einwand": "Was gibt es denn noch?",
+     "karten": [
+      {
+       "text": "Ich habe einen geheimen Plan.",
+       "richtig": true
+      },
+      {
+       "text": "† Wir könnten wieder schwimmen."
+      },
+      {
+       "text": "† Gar nichts. Ihr seid mir egal."
+      }
+     ],
+     "antwort": "† Huck kommt neugierig näher."
+    },
+    {
+     "einwand": "Warum sagst du das erst jetzt?",
+     "karten": [
+      {
+       "text": "Ich wollte ihn bis zum Schluss aufheben.",
+       "richtig": true
+      },
+      {
+       "text": "† Weil du sowieso nur heulst."
+      },
+      {
+       "text": "† Weil mir Angeln wichtiger war."
+      }
+     ],
+     "antwort": "† Joe strahlt und will bleiben."
+    }
+   ],
+   "tipps": [
+    "† Angeln, Schwimmen und Spott haben nicht geholfen. Was hat Tom noch?"
+   ],
+   "notiz": "Tom hatte selbst Heimweh und ertappte sich dabei, wie er mit der Zehe »›Becky‹ in den Sand schrieb«. Joe fand auch das Baden langweilig, »seit keiner da ist um's zu verbieten«. Später probierten Tom und Joe Hucks Pfeife und prahlten gewaltig. Dann wurden sie sehr blass, mussten angeblich ein Messer suchen, und Huck fand sie im Wald, »beide sehr blaß, beide schlafend«."
+  }
+ ],
+ "aufloesung": "Die beiden hörten erst mürrisch zu. Dann brachen sie in Jubel aus! Hätte Tom das gleich gesagt, wären sie nie weggelaufen. Lachend kehrten sie um und redeten den ganzen Tag über den Plan. Was Tom ihnen verraten hat? Das erfährst du bald.",
+ "belohnung": {
+  "ep": 180,
+  "perlen": 18,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Heimweh",
+  "text": "Fast jeder kennt es, auch Erwachsene. Es hilft, darüber zu reden, so wie Joe es tat. Meist wird es nach einer Weile leichter."
+ },
+ "bildLoesung": "buecher/tom-sawyer/bilder/ts05_05b_der-geheime-plan.svg"
+}

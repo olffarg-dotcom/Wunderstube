@@ -1,0 +1,85 @@
+{
+ "id": "ts05_l03",
+ "kapitel": 5,
+ "kapitelTitel": "Die Seeräuber",
+ "level": 3,
+ "titel": "Der Kanonendonner",
+ "buch": "Tom Sawyers Abenteuer (Mark Twain)",
+ "bild": "buecher/tom-sawyer/bilder/ts05_03_der-kanonendonner.svg",
+ "szene": "Ein herrlicher Tag! Die Jungen baden, angeln und erforschen die Insel. Ihr Floß ist weggetrieben, aber das stört sie nicht. Am Nachmittag macht es dumpf „Bum!“ über dem Wasser. Sie spähen durch die Büsche. Vor dem Städtchen treibt die Dampffähre, voll mit Menschen. Weißer Rauch steigt an ihrer Seite auf. Huck kennt das: Als im letzten Sommer Bill Turner ertrunken war, schoss man auch eine Kanone über dem Fluss ab. So sollte er an die Oberfläche kommen. Wer fehlt denn heute im Städtchen? Seit gestern Nacht nur drei Jungen.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was bedeutet das „Bum“ über dem Wasser?",
+   "frage": "Woher kommt das „Bum“?",
+   "optionen": [
+    {
+     "text": "von einer Kanone auf der Fähre",
+     "richtig": true
+    },
+    {
+     "text": "von einem Gewitter"
+    },
+    {
+     "text": "von einem Steinbruch"
+    }
+   ],
+   "tipps": [
+    "† Huck kennt das vom letzten Sommer."
+   ],
+   "notiz": "Am Morgen kroch eine kleine Raupe über Toms Bein. Er freute sich, denn das bedeute einen neuen Anzug, »ohne Zweifel eine glänzende Piratenuniform«. Die Eichhörnchen hatten keine Angst, sie hatten »wohl noch niemals ein menschliches Wesen gesehen«. Huck wusste noch mehr über die Suche: Man lässt Brote mit Quecksilber schwimmen, und »die schwimmen dann grad' drauf los, wo ein Ertrunkener liegt«."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was bedeutet das „Bum“ über dem Wasser?",
+   "frage": "Was tun die Leute dort?",
+   "optionen": [
+    {
+     "text": "Sie suchen einen Ertrunkenen.",
+     "richtig": true
+    },
+    {
+     "text": "Sie feiern ein Fest."
+    },
+    {
+     "text": "Sie jagen Piraten."
+    }
+   ],
+   "tipps": [
+    "† Warum schoss man damals wegen Bill Turner?"
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was bedeutet das „Bum“ über dem Wasser?",
+   "frage": "Wen halten sie für ertrunken?",
+   "optionen": [
+    {
+     "text": "Tom, Joe und Huck",
+     "richtig": true
+    },
+    {
+     "text": "Bill Turner"
+    },
+    {
+     "text": "den Fährmann"
+    }
+   ],
+   "tipps": [
+    "† Wer fehlt seit gestern Nacht im Städtchen?"
+   ]
+  }
+ ],
+ "aufloesung": "»Jungens, ich weiß, wer dort ertrunken ist – wir sind's!«, rief Tom. Was für ein Triumph! Die ganze Stadt sprach von ihnen und weinte um sie. Stolz kehrten sie an ihr Feuer zurück. Doch als es dunkel wurde, dachten Tom und Joe an zu Hause. Dort lachte jetzt bestimmt niemand.",
+ "belohnung": {
+  "ep": 160,
+  "perlen": 16,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Kanone und Brot",
+  "text": "Früher glaubte man, der Knall löse einen Ertrunkenen vom Grund. Auch die Brote waren ein Aberglaube. Quecksilber ist giftig."
+ },
+ "bildLoesung": "buecher/tom-sawyer/bilder/ts05_03b_wir-sinds.svg"
+}

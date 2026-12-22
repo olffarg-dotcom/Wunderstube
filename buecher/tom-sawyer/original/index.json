@@ -1,0 +1,473 @@
+[
+{
+"id": "b1k01",
+"band": 1,
+"nr": 1,
+"titel": "Tom, wo steckst du?",
+"teile": [
+"b1k01_01",
+"b1k01_02",
+"b1k01_03",
+"b1k01_04",
+"b1k01_05",
+"b1k01_06"
+],
+"zeichen": 17339,
+"bilder": 4
+},
+{
+"id": "b1k02",
+"band": 1,
+"nr": 2,
+"titel": "Der Zaun",
+"teile": [
+"b1k02_01",
+"b1k02_02",
+"b1k02_03"
+],
+"zeichen": 11891,
+"bilder": 4
+},
+{
+"id": "b1k03",
+"band": 1,
+"nr": 3,
+"titel": "Schlachten und erste Liebe",
+"teile": [
+"b1k03_01",
+"b1k03_02",
+"b1k03_03",
+"b1k03_04",
+"b1k03_05"
+],
+"zeichen": 14248,
+"bilder": 4
+},
+{
+"id": "b1k04",
+"band": 1,
+"nr": 4,
+"titel": "Die Bibelzettel",
+"teile": [
+"b1k04_01",
+"b1k04_02",
+"b1k04_03",
+"b1k04_04",
+"b1k04_05",
+"b1k04_06"
+],
+"zeichen": 21998,
+"bilder": 6
+},
+{
+"id": "b1k05",
+"band": 1,
+"nr": 5,
+"titel": "Der Kneifkäfer in der Kirche",
+"teile": [
+"b1k05_01",
+"b1k05_02",
+"b1k05_03"
+],
+"zeichen": 11857,
+"bilder": 2
+},
+{
+"id": "b1k06",
+"band": 1,
+"nr": 6,
+"titel": "Huck Finn und Becky",
+"teile": [
+"b1k06_01",
+"b1k06_02",
+"b1k06_03",
+"b1k06_04",
+"b1k06_05",
+"b1k06_06",
+"b1k06_07"
+],
+"zeichen": 25307,
+"bilder": 6
+},
+{
+"id": "b1k07",
+"band": 1,
+"nr": 7,
+"titel": "Verlobung in der Mittagspause",
+"teile": [
+"b1k07_01",
+"b1k07_02",
+"b1k07_03"
+],
+"zeichen": 12433,
+"bilder": 1
+},
+{
+"id": "b1k08",
+"band": 1,
+"nr": 8,
+"titel": "Räuber im Wald",
+"teile": [
+"b1k08_01",
+"b1k08_02",
+"b1k08_03",
+"b1k08_04"
+],
+"zeichen": 12201,
+"bilder": 3
+},
+{
+"id": "b1k09",
+"band": 1,
+"nr": 9,
+"titel": "Nachts auf dem Friedhof",
+"teile": [
+"b1k09_01",
+"b1k09_02",
+"b1k09_03",
+"b1k09_04"
+],
+"zeichen": 14044,
+"bilder": 3
+},
+{
+"id": "b1k10",
+"band": 1,
+"nr": 10,
+"titel": "Der Schwur",
+"teile": [
+"b1k10_01",
+"b1k10_02",
+"b1k10_03",
+"b1k10_04"
+],
+"zeichen": 13194,
+"bilder": 3
+},
+{
+"id": "b1k11",
+"band": 1,
+"nr": 11,
+"titel": "Das schlechte Gewissen",
+"teile": [
+"b1k11_01",
+"b1k11_02",
+"b1k11_03"
+],
+"zeichen": 10102,
+"bilder": 2
+},
+{
+"id": "b1k12",
+"band": 1,
+"nr": 12,
+"titel": "Die Katze und der Schmerztöter",
+"teile": [
+"b1k12_01",
+"b1k12_02",
+"b1k12_03"
+],
+"zeichen": 11712,
+"bilder": 2
+},
+{
+"id": "b1k13",
+"band": 1,
+"nr": 13,
+"titel": "Die Seeräuber stechen in See",
+"teile": [
+"b1k13_01",
+"b1k13_02",
+"b1k13_03",
+"b1k13_04"
+],
+"zeichen": 16711,
+"bilder": 4
+},
+{
+"id": "b1k14",
+"band": 1,
+"nr": 14,
+"titel": "Das Lager auf der Insel",
+"teile": [
+"b1k14_01",
+"b1k14_02",
+"b1k14_03",
+"b1k14_04"
+],
+"zeichen": 13465,
+"bilder": 2
+},
+{
+"id": "b1k15",
+"band": 1,
+"nr": 15,
+"titel": "Der heimliche Besuch",
+"teile": [
+"b1k15_01",
+"b1k15_02",
+"b1k15_03"
+],
+"zeichen": 11186,
+"bilder": 2
+},
+{
+"id": "b1k16",
+"band": 1,
+"nr": 16,
+"titel": "Heimweh und Pfeifenrauch",
+"teile": [
+"b1k16_01",
+"b1k16_02",
+"b1k16_03"
+],
+"zeichen": 11872,
+"bilder": 2
+},
+{
+"id": "b1k17",
+"band": 1,
+"nr": 17,
+"titel": "Das Gewitter",
+"teile": [
+"b1k17_01",
+"b1k17_02",
+"b1k17_03"
+],
+"zeichen": 8752,
+"bilder": 2
+},
+{
+"id": "b1k18",
+"band": 1,
+"nr": 18,
+"titel": "Das eigene Begräbnis",
+"teile": [
+"b1k18_01",
+"b1k18_02",
+"b1k18_03",
+"b1k18_04",
+"b1k18_05",
+"b1k18_06",
+"b1k18_07"
+],
+"zeichen": 25803,
+"bilder": 4
+},
+{
+"id": "b1k19",
+"band": 1,
+"nr": 19,
+"titel": "Tante Pollys Kummer",
+"teile": [
+"b1k19_01",
+"b1k19_02"
+],
+"zeichen": 5369,
+"bilder": 2
+},
+{
+"id": "b1k20",
+"band": 1,
+"nr": 20,
+"titel": "Beckys Buch",
+"teile": [
+"b1k20_01",
+"b1k20_02",
+"b1k20_03"
+],
+"zeichen": 10390,
+"bilder": 2
+},
+{
+"id": "b1k21",
+"band": 1,
+"nr": 21,
+"titel": "Prüfungstag",
+"teile": [
+"b1k21_01",
+"b1k21_02",
+"b1k21_03",
+"b1k21_04"
+],
+"zeichen": 14244,
+"bilder": 2
+},
+{
+"id": "b1k22",
+"band": 1,
+"nr": 22,
+"titel": "Ferien, Masern und Mäßigkeit",
+"teile": [
+"b1k22_01",
+"b1k22_02"
+],
+"zeichen": 6509,
+"bilder": 2
+},
+{
+"id": "b1k23",
+"band": 1,
+"nr": 23,
+"titel": "Der Prozeß",
+"teile": [
+"b1k23_01",
+"b1k23_02",
+"b1k23_03",
+"b1k23_04"
+],
+"zeichen": 14350,
+"bilder": 4
+},
+{
+"id": "b1k24",
+"band": 1,
+"nr": 24,
+"titel": "Tage des Ruhms, Nächte der Angst",
+"teile": [
+"b1k24_01"
+],
+"zeichen": 3098,
+"bilder": 0
+},
+{
+"id": "b1k25",
+"band": 1,
+"nr": 25,
+"titel": "Schatzgräber",
+"teile": [
+"b1k25_01",
+"b1k25_02",
+"b1k25_03",
+"b1k25_04"
+],
+"zeichen": 13659,
+"bilder": 3
+},
+{
+"id": "b1k26",
+"band": 1,
+"nr": 26,
+"titel": "Das Spukhaus",
+"teile": [
+"b1k26_01",
+"b1k26_02",
+"b1k26_03",
+"b1k26_04",
+"b1k26_05"
+],
+"zeichen": 18406,
+"bilder": 3
+},
+{
+"id": "b1k27",
+"band": 1,
+"nr": 27,
+"titel": "Nummer Zwei",
+"teile": [
+"b1k27_01",
+"b1k27_02",
+"b1k27_03"
+],
+"zeichen": 9742,
+"bilder": 3
+},
+{
+"id": "b1k28",
+"band": 1,
+"nr": 28,
+"titel": "Huck hält Wache",
+"teile": [
+"b1k28_01",
+"b1k28_02",
+"b1k28_03",
+"b1k28_04",
+"b1k28_05"
+],
+"zeichen": 18043,
+"bilder": 6
+},
+{
+"id": "b1k29",
+"band": 1,
+"nr": 29,
+"titel": "Der alte Walliser",
+"teile": [
+"b1k29_01",
+"b1k29_02",
+"b1k29_03",
+"b1k29_04",
+"b1k29_05"
+],
+"zeichen": 19254,
+"bilder": 1
+},
+{
+"id": "b1k30",
+"band": 1,
+"nr": 30,
+"titel": "Verirrt in der Höhle",
+"teile": [
+"b1k30_01",
+"b1k30_02",
+"b1k30_03",
+"b1k30_04",
+"b1k30_05"
+],
+"zeichen": 20204,
+"bilder": 5
+},
+{
+"id": "b1k31",
+"band": 1,
+"nr": 31,
+"titel": "Gerettet",
+"teile": [
+"b1k31_01",
+"b1k31_02",
+"b1k31_03"
+],
+"zeichen": 7312,
+"bilder": 2
+},
+{
+"id": "b1k32",
+"band": 1,
+"nr": 32,
+"titel": "Der Schatz unter dem Kreuz",
+"teile": [
+"b1k32_01",
+"b1k32_02",
+"b1k32_03",
+"b1k32_04",
+"b1k32_05"
+],
+"zeichen": 19546,
+"bilder": 6
+},
+{
+"id": "b1k33",
+"band": 1,
+"nr": 33,
+"titel": "Hucks Geheimnis",
+"teile": [
+"b1k33_01",
+"b1k33_02"
+],
+"zeichen": 5715,
+"bilder": 1
+},
+{
+"id": "b1k34",
+"band": 1,
+"nr": 34,
+"titel": "Huck und die Räuberbande",
+"teile": [
+"b1k34_01",
+"b1k34_02",
+"b1k34_03"
+],
+"zeichen": 12391,
+"bilder": 2
+}
+]

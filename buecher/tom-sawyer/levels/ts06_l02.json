@@ -1,0 +1,92 @@
+{
+ "id": "ts06_l02",
+ "kapitel": 6,
+ "kapitelTitel": "Das eigene Begräbnis",
+ "level": 2,
+ "titel": "Die Stadt trauert",
+ "buch": "Tom Sawyers Abenteuer (Mark Twain)",
+ "bild": "buecher/tom-sawyer/bilder/ts06_02_die-stadt-trauert.svg",
+ "szene": "Am Samstag ist es seltsam still im Städtchen. Becky schleicht um die Schule und sucht Toms Messingknopf. Dann kommen andere Kinder und streiten, wer Tom und Joe zuletzt gesehen hat. Am Sonntag schlägt die Glocke dumpf. Die Kirche ist so voll wie nie. Zuletzt kommen Tante Polly und die Harpers, ganz in Schwarz. Der Pfarrer predigt, wie gut und edel die Jungen waren. Alle weinen, am Ende sogar er selbst. Da knarrt eine Tür.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Bringe die beiden Tage in die richtige Reihenfolge.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Becky sucht den Messingknopf"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Die Kinder streiten"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Die Glocke schlägt dumpf"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Die Familien kommen in Schwarz"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Der Pfarrer predigt"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Eine Tür knarrt"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Becky und die Kinder sind am Samstag bei der Schule, alles andere geschieht am Sonntag."
+   ],
+   "notiz": "Auf dem Schulhof wollte jeder etwas Besonderes mit Tom erlebt haben. Ein Kleiner sagte stolz: »Mich, mich hat der Tom Sawyer einmal tüchtig durchgeprügelt.« Das half nicht viel, denn das konnten die meisten sagen. In der Kirche sangen nach dem Schreck alle »Lobet den Herren«, so laut wie nie. Tom fand, es sei »der stolzeste Moment seines Lebens«."
+  }
+ ],
+ "aufloesung": "Der Pfarrer blickte auf und erstarrte. Den Mittelgang herauf kamen die drei Toten: Tom, dann Joe, zuletzt Huck in seinen Lumpen! Sie hatten auf der Empore ihre eigene Trauerfeier angehört. Das war Toms geheimer Plan. Tante Polly erstickte ihn fast mit Küssen. Nur Huck stand allein da. »Es muß sich auch jemand freuen, daß Huck wieder da ist«, rief Tom. Da umarmte die Tante auch ihn.",
+ "belohnung": {
+  "ep": 160,
+  "perlen": 16,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Totenglocke",
+  "text": "Wenn jemand gestorben war, läutete die Glocke nicht fröhlich, sondern schlug langsam, Ton für Ton. So wussten alle im Ort Bescheid."
+ },
+ "bildLoesung": "buecher/tom-sawyer/bilder/ts06_02b_die-drei-kehren-heim.svg"
+}

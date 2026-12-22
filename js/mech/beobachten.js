@@ -41,6 +41,12 @@
     }
     tippen(i) {
       if (this.sperre || this.ctx.pausiert) return;
+      // Gleiche Zeichen (z. B. zweimal E in „FERIEN“): beide Karten gelten, die angetippte rückt an die fällige Stelle
+      const b = this.sd.bewegungen;
+      if (i > this.eingabe && b[i] === b[this.eingabe]) {
+        const k1 = this.karten.find(k => k.i === i), k2 = this.karten.find(k => k.i === this.eingabe);
+        k1.i = this.eingabe; k2.i = i; i = this.eingabe;
+      }
       if (i === this.eingabe) {
         this.el(i).classList.add('fest'); this.eingabe++;
         if (this.eingabe >= this.laenge) {

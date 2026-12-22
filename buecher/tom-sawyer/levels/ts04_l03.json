@@ -1,0 +1,45 @@
+{
+ "id": "ts04_l03",
+ "kapitel": 4,
+ "kapitelTitel": "Nachts auf dem Friedhof",
+ "level": 3,
+ "titel": "Der Schwur",
+ "buch": "Tom Sawyers Abenteuer (Mark Twain)",
+ "bild": "buecher/tom-sawyer/bilder/ts04_03_der-schwur.svg",
+ "szene": "Keuchend erreichen die Jungen die alte Gerberei. Wenn sie Joe verraten und er davonkommt, bringt er sie um! Also schwören sie, zu schweigen. Tom schreibt mit Rotstift auf eine Holzschindel, dass sie den Mund halten wollen. Unterschrieben wird mit Zeichen: Zuerst T und S für Tom Sawyer. Dann zeigt Tom seinem Freund, wie man H und F macht, für Huck Finn. Zuletzt vergraben sie die Schindel an der Mauer.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "abfolge",
+   "aufgabe": "Unterschreibe den Schwur. Merke dir die Zeichen der Reihe nach.",
+   "bewegungen": [
+    "T",
+    "S",
+    "H",
+    "F"
+   ],
+   "runden": [
+    2,
+    3,
+    4
+   ],
+   "anzeigeMs": 1600,
+   "tipps": [
+    "† Erst Tom Sawyer, dann Huck Finn."
+   ],
+   "wort": "Zeichen",
+   "notiz": "Auf der Schindel steht, die beiden wollen tot umfallen, »wann sie's jehmals ausblautern«. Huck bewunderte, wie gut Tom schreiben konnte. Unterschrieben haben sie mit einem Tropfen Blut aus dem Handballen. Huck fand, bei großen Sachen »muß was Schriftliches dabei sein«. Zu Hause lag Sid wach und hatte gemerkt, wie spät Tom heimkam."
+  }
+ ],
+ "aufloesung": "Der Schwur galt für immer. Da heulte draußen ein fremder Hund, und das bedeutete nach ihrem Glauben den Tod! Aber wen meinte er? Die Jungen schlichen hinaus. Der Hund schaute nicht zu ihnen, sondern auf einen Mann, der in der Gerberei schlief. Es war Muff Potter.",
+ "belohnung": {
+  "ep": 140,
+  "perlen": 14,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Gerberei",
+  "text": "Hier wurde aus Tierhäuten Leder gemacht. Weil das stark roch, stand eine Gerberei meist am Rand der Stadt."
+ },
+ "bildLoesung": "buecher/tom-sawyer/bilder/ts04_03b_der-fremde-hund.svg"
+}

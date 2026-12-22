@@ -1,0 +1,85 @@
+{
+ "id": "ts09_l03",
+ "kapitel": 9,
+ "kapitelTitel": "In der Höhle",
+ "level": 3,
+ "titel": "Hilfe vom alten Herrn Jones",
+ "buch": "Tom Sawyers Abenteuer (Mark Twain)",
+ "bild": "buecher/tom-sawyer/bilder/ts09_03_hilfe-vom-alten-herrn-jones.svg",
+ "szene": "Huck trommelt an die Tür von Herrn Jones, der mit zwei starken Söhnen am Berg wohnt. „Lasst mich ein!“ Dann bricht alles aus ihm heraus. Zwei Männer wollen der Witwe Douglas etwas antun! Sie war oft gut zu ihm, darum muss er es sagen. Nur eine Bitte hat er: Niemand darf erfahren, dass die Warnung von ihm kommt. Sonst bringt Joe ihn um. Herr Jones verspricht es und greift zur Flinte.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was hat Huck auf dem Herzen?",
+   "frage": "Wer ist in Gefahr?",
+   "optionen": [
+    {
+     "text": "die Witwe Douglas",
+     "richtig": true
+    },
+    {
+     "text": "Herr Jones"
+    },
+    {
+     "text": "Tante Polly"
+    }
+   ],
+   "tipps": [
+    "† An wessen Zaun sind die Männer stehen geblieben?"
+   ],
+   "notiz": "In der Nacht sagte Herr Jones, Hucks Name öffne nicht viele Türen. Am Morgen klang es anders: »Ist 'n Name, dem sich diese Thür bei Nacht und bei Tag öffnet. Mein Junge, sei willkommen!« So etwas hatte Huck noch nie gehört. Als er nach dem Bündel gefragt wurde, fiel ihm nur »Sonntagsschulbücher« ein. Dann bekam er hohes Fieber, und die Witwe pflegte ihn. Dass er sie gerettet hatte, wusste sie nicht."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was hat Huck auf dem Herzen?",
+   "frage": "Warum hilft Huck ihr?",
+   "optionen": [
+    {
+     "text": "Sie war oft gut zu ihm.",
+     "richtig": true
+    },
+    {
+     "text": "Er hofft auf eine Belohnung."
+    },
+    {
+     "text": "Tom hat es befohlen."
+    }
+   ],
+   "tipps": [
+    "† Huck sagt selbst, warum er sprechen muss."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was hat Huck auf dem Herzen?",
+   "frage": "Worum bittet Huck?",
+   "optionen": [
+    {
+     "text": "Niemand soll seinen Namen erfahren.",
+     "richtig": true
+    },
+    {
+     "text": "Er will mitkämpfen."
+    },
+    {
+     "text": "Er will den Schatz haben."
+    }
+   ],
+   "tipps": [
+    "† Huck hat Angst vor Joe."
+   ]
+  }
+ ],
+ "aufloesung": "Herr Jones und seine Söhne schlichen den Berg hinauf. Fast hätten sie die Männer erwischt, da musste Herr Jones niesen! Schüsse krachten, und die beiden entkamen. Aber die Witwe war gerettet, und sie hatte alles verschlafen. In dem Bündel war kein Schatz, nur Einbrecherwerkzeug. Am Sonntag in der Kirche dann der nächste Schreck: Wo waren Tom und Becky?",
+ "belohnung": {
+  "ep": 210,
+  "perlen": 21,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Wales",
+  "text": "Ein Land im Westen von Großbritannien, mit eigener Sprache. Viele Waliser wanderten nach Amerika aus. Jones ist dort ein besonders häufiger Name."
+ },
+ "bildLoesung": "buecher/tom-sawyer/bilder/ts09_03b_sei-willkommen.svg"
+}

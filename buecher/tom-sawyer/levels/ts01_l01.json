@@ -1,0 +1,85 @@
+{
+ "id": "ts01_l01",
+ "kapitel": 1,
+ "kapitelTitel": "Der Zaun",
+ "level": 1,
+ "titel": "Das Kreuzverhör",
+ "buch": "Tom Sawyers Abenteuer (Mark Twain)",
+ "bild": "buecher/tom-sawyer/bilder/ts01_01_das-kreuzverhoer.svg",
+ "szene": "Tom Sawyer wohnt bei seiner Tante Polly in St. Petersburg, einem armen Städtchen am Mississippi. Heute, am Freitag, hat er die Schule geschwänzt und ist schwimmen gegangen. Tante Polly ahnt es. Beim Abendessen stellt sie ihm Fragen und hält sich dabei für sehr schlau. Toms Hemd ist längst wieder trocken, aber seine Haare sind noch nass. Dafür hat er eine Ausrede: die Pumpe, unter die manche Jungen in der Pause den Kopf halten. Und den Hemdkragen, den die Tante ihm angenäht hatte, hat er nach dem Baden selbst wieder angenäht.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Antworte wie Tom.",
+   "frage": "„War es nicht heiß in der Schule? Hattest du keine Lust zu schwimmen?“",
+   "optionen": [
+    {
+     "text": "Nein, Tante, nicht viel.",
+     "richtig": true
+    },
+    {
+     "text": "Doch, das Wasser war herrlich!"
+    },
+    {
+     "text": "Ich war heute gar nicht in der Schule."
+    }
+   ],
+   "tipps": [
+    "† Tom will nicht verraten, dass er die Schule geschwänzt hat."
+   ],
+   "notiz": "Tom trug immer zwei Nadeln im Jackenfutter, »die eine mit weißem, die andere mit schwarzem Zwirn«. Er ärgerte sich: »Einmal nimmt sie weißen und einmal schwarzen Zwirn, wer kann das behalten.« Tante Polly meint es gut mit ihm. Tom ist der Sohn ihrer toten Schwester, »und ich hab' nicht das Herz ihn zu hauen«, sagt sie. Trotzdem beschließt sie: Am Sonnabend, wenn alle Jungen frei haben, muss Tom arbeiten."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Antworte wie Tom.",
+   "frage": "Sie fühlt an seinem Hemd. Es ist trocken. Was sagt Tom schnell zu seinen nassen Haaren?",
+   "optionen": [
+    {
+     "text": "Ein paar von uns haben den Kopf unter die Pumpe gehalten.",
+     "richtig": true
+    },
+    {
+     "text": "Es hat geregnet."
+    },
+    {
+     "text": "Ich habe mich gründlich gewaschen."
+    }
+   ],
+   "tipps": [
+    "† Lies die Szene noch einmal: Welche Ausrede hat sich Tom für die Haare ausgedacht?"
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Antworte wie Tom.",
+   "frage": "„Dann musstest du doch den Kragen abnehmen! Knöpf die Jacke auf!“",
+   "optionen": [
+    {
+     "text": "Tom öffnet die Jacke: Der Kragen ist fest angenäht.",
+     "richtig": true
+    },
+    {
+     "text": "Tom läuft weinend hinaus."
+    },
+    {
+     "text": "Tom sagt, er habe den Kragen verloren."
+    }
+   ],
+   "tipps": [
+    "† Was hat Tom nach dem Baden mit dem Kragen gemacht?"
+   ]
+  }
+ ],
+ "aufloesung": "Tante Polly war fast enttäuscht und auch ein bisschen froh. Da meldete sich Toms Halbbruder Sid: Hatte die Tante den Kragen nicht mit weißem Faden angenäht? Dieser hier war schwarz! Tom wartete das Ende nicht ab. An der Tür rief er Sid noch zu: »wart', das sollst du mir büßen«. Dann war er weg.",
+ "belohnung": {
+  "ep": 100,
+  "perlen": 10,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "St. Petersburg",
+  "text": "Die Stadt im Buch ist erfunden. Ihr Vorbild ist Hannibal in Missouri, wo Mark Twain aufwuchs."
+ },
+ "bildLoesung": "buecher/tom-sawyer/bilder/ts01_01b_schwarzer-zwirn.svg"
+}

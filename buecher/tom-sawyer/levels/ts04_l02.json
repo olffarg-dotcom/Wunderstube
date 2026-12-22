@@ -1,0 +1,100 @@
+{
+ "id": "ts04_l02",
+ "kapitel": 4,
+ "kapitelTitel": "Nachts auf dem Friedhof",
+ "level": 2,
+ "titel": "Was wirklich geschah",
+ "buch": "Tom Sawyers Abenteuer (Mark Twain)",
+ "bild": "buecher/tom-sawyer/bilder/ts04_02_was-wirklich-geschah.svg",
+ "szene": "Es gibt Streit. Potter will mehr Geld. Joe will Rache: Vor fünf Jahren hat ihn der Doktor von der Tür gejagt, als er um Essen bat, und Joe kam ins Gefängnis. Der Doktor schlägt Joe zu Boden. Potter lässt sein Messer fallen und ringt mit dem Doktor. Joe hebt Potters Messer auf und lauert. Der Doktor schlägt Potter mit einem Brett nieder, und Potter wird ohnmächtig. Da ersticht Joe den Doktor. Als Potter erwacht, liegt das Messer in seiner Hand. „Du warst es“, behauptet Joe. „Du hast dich aufgerappelt und zugestochen!“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Was ist wirklich geschehen, und was behauptet Joe nur?",
+   "tafeln": [
+    {
+     "id": "t1",
+     "name": "Das haben Tom und Huck gesehen"
+    },
+    {
+     "id": "t2",
+     "name": "Das behauptet Joe"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Potter lässt sein Messer fallen",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Potter wird mit dem Brett niedergeschlagen",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Joe hebt das Messer auf",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Potter hat sich aufgerappelt",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Potter hat nach dem Messer gegriffen",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Potter hat zugestochen",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 3,
+   "tipps": [
+    "† Als Joe zustach, lag Potter ohnmächtig da. Was kann er dann nicht getan haben?"
+   ],
+   "notiz": "Potter war kein schlechter Kerl. »Gerauft hab' ich, aber nie gestochen«, beteuerte er und weinte. Joe schaute ihm nach und hoffte, dass er zu viel Angst hat, um das Messer zu holen: »der Hasenfuß!« Danach war es still. Zwei Jungen kannten die Wahrheit, aber das wusste Joe nicht."
+  }
+ ],
+ "aufloesung": "Potter hatte getrunken und konnte sich an nichts erinnern. Er glaubte jedes Wort. »O, Joe, du bist ein Engel«, sagte er, weil Joe versprach zu schweigen. Dann lief er davon, und sein Messer blieb liegen. Genau das wollte Joe. Tom und Huck waren da längst fortgerannt.",
+ "belohnung": {
+  "ep": 140,
+  "perlen": 14,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Zeugen",
+  "text": "Wer etwas selbst gesehen hat, ist ein Zeuge. Vor Gericht zählt, was ein Zeuge gesehen hat, nicht, was er nur vermutet."
+ },
+ "bildLoesung": "buecher/tom-sawyer/bilder/ts04_02b_du-warst-es.svg"
+}

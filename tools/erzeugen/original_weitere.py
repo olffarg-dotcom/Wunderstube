@@ -305,9 +305,67 @@ def zeitmaschine():
     schreiben('zeitmaschine', kapitel, anker, 'Greve-Übersetzung (Bruns, Minden 1904)')
 
 
+# Kapiteltitel sind eigene Ergänzungen † (weder Twain noch Lutz haben welche); angezeigt, nicht vorgelesen. '*' = ergänztes Kapitel.
+TOM_TITEL = ['Tom, wo steckst du?', 'Der Zaun', 'Schlachten und erste Liebe', 'Die Bibelzettel', '*Der Kneifkäfer in der Kirche',
+             'Huck Finn und Becky', 'Verlobung in der Mittagspause', 'Räuber im Wald', 'Nachts auf dem Friedhof', 'Der Schwur',
+             'Das schlechte Gewissen', 'Die Katze und der Schmerztöter', 'Die Seeräuber stechen in See', 'Das Lager auf der Insel',
+             'Der heimliche Besuch', 'Heimweh und Pfeifenrauch', 'Das Gewitter', 'Das eigene Begräbnis', 'Tante Pollys Kummer',
+             'Beckys Buch', 'Prüfungstag', '*Ferien, Masern und Mäßigkeit', 'Der Prozeß', 'Tage des Ruhms, Nächte der Angst',
+             'Schatzgräber', 'Das Spukhaus', 'Nummer Zwei', 'Huck hält Wache', 'Der alte Walliser', 'Verirrt in der Höhle',
+             'Gerettet', 'Der Schatz unter dem Kreuz', 'Hucks Geheimnis', 'Huck und die Räuberbande']
+TOM_NWORT = [('dem kleinen Niggerjungen', 'dem kleinen schwarzen Jungen'), ('ein befreundeter Nigger', 'ein befreundeter Schwarzer'),
+             ('der kleine Nigger', 'der kleine Schwarze'), ('Mulatten und Nigger-Jungen und -Mädchen', 'Mulatten und schwarze Jungen und Mädchen'),
+             ("'nem alten Nigger", "'nem alten Schwarzen"), ('bis auf den Nigger', 'bis auf den Schwarzen'), ('keinen Nigger', 'keinen Schwarzen'),
+             ('sagen die Nigger', 'sagen die Schwarzen'), ("'n elender Nigger", "'n elender Schwarzer"), ('der alte Nigger', 'der alte Schwarze'),
+             ("'n guter Nigger", "'n guter Schwarzer"), ('oder einen Nigger', 'oder einen Schwarzen'), ('meine drei Nigger', 'meine drei Schwarzen')]
+
+
+def tom_sawyer():
+    """Lutz 1908 (32 Kapitel) + die dort fehlenden Kapitel V und XXII in eigener Übersetzung = 34 Kapitel."""
+    ordner = os.path.join(QUELLE, 'tom-sawyer', 'quelle')
+    if not os.path.isdir(ordner): return
+    text = open(os.path.join(ordner, 'tom-sawyer-lutz-1908.md'), encoding='utf-8').read()
+    stellen = []
+    for alt, neu in TOM_NWORT:
+        for m in re.finditer(re.escape(alt), text): stellen.append((alt, neu, text[max(0, m.start() - 50):m.end() + 40].replace('\n', ' ')))
+        text = text.replace(alt, neu)
+    assert not re.search(r'Nigger|Neger', text), 'N-Wort nicht vollständig ersetzt'
+    absaetze = lambda t: [re.sub(r'^> ', '', z.strip()) for z in t.split('\n') if absatz_ok(z.strip())]
+    vorwort, *lutz = re.split(r'\n## [^\n]+\n', text)[1:]
+    neu5, neu22 = re.split(r'\n## [^\n]+\n', open(os.path.join(ordner, 'ergaenzte-kapitel.md'), encoding='utf-8').read())[1:]
+    lutz = [absaetze(t) for t in lutz]
+    assert len(lutz) == 32 and lutz[-1][-1].startswith('Anmerkung: Der Verfasser hat')
+    lutz[-1].pop()  # Verlagshinweis auf den nächsten Band der Reihe
+    # Der erste Absatz von Kapitel 21 (1908) fasst das ausgelassene Kapitel XXII zusammen → entfällt, weil das Kapitel jetzt davor steht
+    assert lutz[20][0].startswith('Tom fand, daß die ersehnten Ferien'); lutz[20].pop(0)
+    inhalt = lutz[:4] + [absaetze(neu5)] + lutz[4:20] + [absaetze(neu22)] + lutz[20:]
+    assert len(inhalt) == len(TOM_TITEL) == 34
+    zusatz = 'Dieses Kapitel fehlt in der Ausgabe von 1908 und wurde für dieses Hörbuch neu übersetzt.'
+    kapitel = [{'nr': i, 'titel': t.lstrip('*'), 'kopf': f'Kapitel {i}.' + (' ' + zusatz if t[0] == '*' else ''), 'absaetze': a}
+               for i, (t, a) in enumerate(zip(TOM_TITEL, inhalt), 1)]
+    kapitel[0]['vorab'] = ('Hinweis: Dieses Hörbuch folgt der deutschen Ausgabe von 1908. Ein Wort, das schwarze Menschen herabsetzt, ist an '
+                           'dreizehn Stellen ersetzt. Zwei Kapitel, die 1908 ausgelassen wurden, sind neu übersetzt und werden an Ort und Stelle '
+                           'angesagt. Die Geschichte spielt am Mississippi, in einer Zeit, als es dort noch Sklaverei gab. Einige Figuren reden '
+                           'abfällig über Schwarze und Indianer, wie es damals verbreitet war. Diese Sicht teilen wir nicht.\n'
+                           'Vorwort des Verfassers.\n' + '\n'.join(absaetze(vorwort)))
+    ziel_md = os.path.join(QUELLE, 'tom-sawyer', 'texte', 'original-aenderungen.md')
+    open(ziel_md, 'w', encoding='utf-8').write(
+        '# Tom Sawyer, Original-Hörbuch: Abweichungen von der Ausgabe Lutz 1908\n\n'
+        '1. Ergänzt: Kapitel 5 und 22, eigene Übersetzung aus dem Englischen (`quelle/ergaenzte-kapitel.md`), im Hörbuch angesagt.\n'
+        '2. Weggelassen: Verlagsvorwort, der Verlagshinweis auf den Huckleberry-Finn-Band ganz am Schluss und der erste Absatz von Kapitel 21 '
+        'der Ausgabe (er fasst das ausgelassene Kapitel nur zusammen).\n3. Kapiteltitel sind eigene Orientierungshilfen, sie werden nicht vorgelesen.\n'
+        f'4. N-Wort ersetzt, {len(stellen)} Stellen:\n\n| 1908 | jetzt | Umgebung (1908) |\n|---|---|---|\n'
+        + ''.join(f'| {a} | {n} | …{u}… |\n' for a, n, u in stellen))
+    print('N-Wort-Stellen:', len(stellen))
+    lv = levels('tom-sawyer') if os.path.isdir(os.path.join(APP, 'buecher', 'tom-sawyer', 'levels')) else []
+    anker = anker_setzen([(ki, a, t) for ki in range(34) for a, t in enumerate(kapitel[ki]['absaetze'])], sorted(lv, key=lambda l: l['id']))
+    schreiben('tom-sawyer', kapitel, anker, 'Ausgabe Lutz 1908, zwei Kapitel ergänzt, N-Wort ersetzt, sonst', feste_teile=True)
+
+
 ziel = sys.argv[2:] or ['poe', 'schatzinsel', 'silbersee', 'zeitmaschine']
 if 'poe' in ziel: poe()
 if 'schatzinsel' in ziel: schatzinsel()
 if 'silbersee' in ziel: silbersee()
 if 'lovecraft' in ziel: lovecraft()
 if 'zeitmaschine' in ziel: zeitmaschine()
+if 'tom-sawyer' in ziel: tom_sawyer()

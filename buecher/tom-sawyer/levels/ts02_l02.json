@@ -1,0 +1,100 @@
+{
+ "id": "ts02_l02",
+ "kapitel": 2,
+ "kapitelTitel": "Ein Sonntag in St. Petersburg",
+ "level": 2,
+ "titel": "Der Handel mit den Zetteln",
+ "buch": "Tom Sawyers Abenteuer (Mark Twain)",
+ "bild": "buecher/tom-sawyer/bilder/ts02_02_der-handel-mit-den-zetteln.svg",
+ "szene": "In der Sonntagsschule bekommt man für zwei gelernte Verse einen blauen Zettel. Wer genug Zettel hat, gewinnt eine Bibel. Mary hat das geschafft, sogar zweimal, mit zwei Jahren geduldiger Arbeit. Tom geht einen anderen Weg. Vor der Kirchentür spricht er die Jungen an. Für Süßholz und einen Angelhaken bekommt er einen gelben Zettel. Dann tauscht er weiter, eine Viertelstunde lang, mit den Schätzen, die er am Zaun verdient hat. Schmunzelnd schiebt er einen ganzen Packen in die Tasche.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Zwei Wege zur Bibel. Was gehört zu wem?",
+   "tafeln": [
+    {
+     "id": "t1",
+     "name": "Marys Weg zur Bibel"
+    },
+    {
+     "id": "t2",
+     "name": "Toms Weg zur Bibel"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Vers um Vers lernen",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Es dauert zwei Jahre",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Jeder Zettel ist selbst verdient",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Süßholz und einen Angelhaken anbieten",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Es dauert eine Viertelstunde",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Mit den Schätzen vom Zaun bezahlen",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 3,
+   "tipps": [
+    "† Mary lernt geduldig, Tom tauscht."
+   ],
+   "notiz": "Die Bibel war einfach gebunden und »vielleicht vierzig Cents wert«. Tom wollte sie auch gar nicht lesen: »ihm ging's um die Ehre und den Ruhm«. Für eine Bibel musste man zweitausend Verse auswendig können. Der Erzähler fragt, wer von seinen Lesern dafür »den Fleiß und die Ausdauer« hätte."
+  }
+ ],
+ "aufloesung": "Keiner der Jungen ahnte, wozu Tom die Zettel brauchte. Auch drinnen benahm er sich nicht wie ein fleißiger Schüler. Er zog einem Jungen an den Haaren und stach einen anderen mit einer Nadel. »autsch«, rief der und bekam den Tadel ab. Tom schaute unschuldig in sein Buch.",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 12,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Süßholz",
+  "text": "Die Wurzel einer Pflanze. Man kaute sie wie Kaugummi, und sie schmeckt süß. Aus ihrem Saft macht man Lakritz."
+ },
+ "bildLoesung": "buecher/tom-sawyer/bilder/ts02_02b_unschuldig-im-buch.svg"
+}

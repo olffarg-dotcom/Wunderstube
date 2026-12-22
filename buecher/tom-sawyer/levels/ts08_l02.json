@@ -1,0 +1,73 @@
+{
+ "id": "ts08_l02",
+ "kapitel": 8,
+ "kapitelTitel": "Schatzgräber",
+ "level": 2,
+ "titel": "Im Spukhaus",
+ "buch": "Tom Sawyers Abenteuer (Mark Twain)",
+ "bild": "buecher/tom-sawyer/bilder/ts08_02_im-spukhaus.svg",
+ "szene": "Am Freitag graben sie nicht, denn Freitag bringt Unglück. Am Samstag schleichen sie in das verlassene Haus. Es ist totenstill. Der Kamin ist eingesunken, und die Treppe ist morsch. Überall hängen Spinnweben. In den Fenstern ist kein Glas mehr. Die Jungen werfen ihre Hacke und die Schaufel in eine Ecke. Dann steigen sie mutig nach oben.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Sieh dich im Spukhaus um. Finde fünf Dinge.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "Eingesunkener Kamin",
+     "x": 48,
+     "y": 46,
+     "r": 12
+    },
+    {
+     "id": "z2",
+     "name": "Morsche Treppe",
+     "x": 82,
+     "y": 48,
+     "r": 12
+    },
+    {
+     "id": "z3",
+     "name": "Spinnweben",
+     "x": 56,
+     "y": 12,
+     "r": 11
+    },
+    {
+     "id": "z4",
+     "name": "Leeres Fenster",
+     "x": 16,
+     "y": 36,
+     "r": 10
+    },
+    {
+     "id": "z5",
+     "name": "Hacke und Schaufel",
+     "x": 22,
+     "y": 82,
+     "r": 11
+    }
+   ],
+   "stoerer": [],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Hier ist nichts Gesuchtes.",
+   "tipps": [
+    "† Hacke und Schaufel haben die Jungen in eine Ecke geworfen. Die Spinnweben hängen oben."
+   ],
+   "notiz": "Der falsche Spanier hatte »einen buschigen, weißen Schnauzbart« und grüne Brillengläser. Am Freitag hätten ihn die Jungen fast schon getroffen. Joe schimpfte nämlich über die »verteufelten Jungens« am alten Baum, wegen denen er nicht aus dem Haus konnte. Dass sie auf den Unglückstag geachtet hatten, war also ihr Glück."
+  }
+ ],
+ "aufloesung": "Oben war nur ein leerer Schrank. Da hörten sie Schritte! Sie warfen sich auf den Boden und schauten durch die Löcher in den Brettern. Zwei Männer kamen herein. Der eine war der stumme alte Spanier, den man seit Kurzem in der Stadt sah. Doch auf einmal redete er! Die Stimme kannten sie. Es war Joe!",
+ "belohnung": {
+  "ep": 180,
+  "perlen": 18,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Unglückstag Freitag",
+  "text": "Viele Leute glaubten, am Freitag solle man nichts Neues anfangen. Seeleute fuhren an dem Tag ungern los. Gemessen hat das Unglück noch niemand."
+ },
+ "bildLoesung": "buecher/tom-sawyer/bilder/ts08_02b_der-falsche-spanier.svg"
+}

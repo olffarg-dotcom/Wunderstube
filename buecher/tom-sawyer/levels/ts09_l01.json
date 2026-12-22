@@ -1,0 +1,73 @@
+{
+ "id": "ts09_l01",
+ "kapitel": 9,
+ "kapitelTitel": "In der Höhle",
+ "level": 1,
+ "titel": "Das Picknick",
+ "buch": "Tom Sawyers Abenteuer (Mark Twain)",
+ "bild": "buecher/tom-sawyer/bilder/ts09_01_das-picknick.svg",
+ "szene": "Endlich! Die alte Dampffähre bringt alle Kinder den Fluss hinunter. Sie toben im Wald und plündern die Vorratskörbe. Dann ruft jemand: „Wer kommt mit zur Höhle?“ Hoch am Hang liegt der Eingang. Er sieht aus wie ein großes A, und die schwere Eichentür steht weit offen. Jeder schnappt sich eine Kerze aus den Bündeln. Tom und Becky gehen Hand in Hand.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Ein herrlicher Ausflug! Finde fünf Dinge.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "Dampffähre",
+     "x": 24,
+     "y": 50,
+     "r": 11
+    },
+    {
+     "id": "z2",
+     "name": "Vorratskorb",
+     "x": 30,
+     "y": 84,
+     "r": 9
+    },
+    {
+     "id": "z3",
+     "name": "Eingang in Form eines A",
+     "x": 54,
+     "y": 18,
+     "r": 10
+    },
+    {
+     "id": "z4",
+     "name": "Eichentür",
+     "x": 78,
+     "y": 22,
+     "r": 9
+    },
+    {
+     "id": "z5",
+     "name": "Bündel Kerzen",
+     "x": 70,
+     "y": 86,
+     "r": 9
+    }
+   ],
+   "stoerer": [],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Hier ist nichts Gesuchtes.",
+   "tipps": [
+    "† Der Eingang und die Tür sind oben am Hang, Korb und Kerzen liegen vorn auf der Wiese."
+   ],
+   "notiz": "Becky sollte bei der Familie Harper übernachten. Tom überredete sie, heimlich lieber zur Witwe Douglas zu gehen, denn dort gab es Eis: »Die hat gewiß Gefrorenes, – sie hat immer welches, ganze Haufen davon«. Über die Höhle heißt es: »Keiner kannte die Höhle ganz, das war ein Ding der Unmöglichkeit.«"
+  }
+ ],
+ "aufloesung": "Die Höhle war ein riesiges Gewirr aus Gängen. Niemand kannte sie ganz. Die Kinder jagten und erschreckten sich, bis sie voller Lehm und Kerzenwachs waren. Als sie wieder herauskamen, war es fast dunkel, und die Fähre läutete ungeduldig. Müde fuhren alle heim. Dass zwei fehlten, merkte keiner.",
+ "belohnung": {
+  "ep": 200,
+  "perlen": 20,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Die echte Höhle",
+  "text": "Bei Hannibal in Missouri, wo Mark Twain aufwuchs, gibt es wirklich so ein Labyrinth. Heute heißt es Mark-Twain-Höhle, und man kann es besichtigen."
+ },
+ "bildLoesung": "buecher/tom-sawyer/bilder/ts09_01b_kerzen-im-dunkeln.svg"
+}

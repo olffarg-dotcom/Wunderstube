@@ -1,0 +1,73 @@
+{
+ "id": "ts04_l01",
+ "kapitel": 4,
+ "kapitelTitel": "Nachts auf dem Friedhof",
+ "level": 1,
+ "titel": "Drei Männer mit Laterne",
+ "buch": "Tom Sawyers Abenteuer (Mark Twain)",
+ "bild": "buecher/tom-sawyer/bilder/ts04_01_drei-maenner-mit-laterne.svg",
+ "szene": "Kurz nach elf miaut es vor Toms Fenster. Das ist Huck! Eine halbe Stunde später schleichen die beiden durch das hohe Gras des Friedhofs. Hinter drei großen Ulmen verstecken sie sich. Da schwankt ein Licht heran: eine alte Blechlaterne! Huck glaubt, es seien Teufel. Aber es sind Menschen: Muff Potter, Indianer-Joe und der junge Doktor Robinson. Zwei tragen eine Trage mit einem Seil und ein paar Schaufeln darauf. Der Mond ist fast ganz hinter Wolken.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Wer kommt da durch die Nacht? Finde fünf Dinge.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "Blechlaterne",
+     "x": 50,
+     "y": 42,
+     "r": 8
+    },
+    {
+     "id": "z2",
+     "name": "Schaufeln",
+     "x": 66,
+     "y": 62,
+     "r": 9
+    },
+    {
+     "id": "z3",
+     "name": "Seil",
+     "x": 40,
+     "y": 66,
+     "r": 8
+    },
+    {
+     "id": "z4",
+     "name": "Mond hinter den Wolken",
+     "x": 74,
+     "y": 14,
+     "r": 10
+    },
+    {
+     "id": "z5",
+     "name": "Versteck hinter den Ulmen",
+     "x": 20,
+     "y": 82,
+     "r": 12
+    }
+   ],
+   "stoerer": [],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Hier ist nichts Gesuchtes.",
+   "tipps": [
+    "† Die Schaufeln und das Seil liegen auf der Trage. Das Versteck ist hinter den drei Bäumen."
+   ],
+   "notiz": "Aus Angst wollte Tom beten, und ihm fiel »Müde bin ich, geh zur Ruh« ein. Als die Männer das Grab suchten, flüsterte er wie beim Versteckspiel: »es wird heiß – kalt – ganz kalt«. Den Toten, den alten Williams, hätte er lieber höflicher »Herr Williams« genannt, denn vielleicht hörte er ja zu."
+  }
+ ],
+ "aufloesung": "Die Männer wollten heimlich einen Toten ausgraben. Der Doktor hatte sie dafür schon bezahlt. Er setzte sich an eine der Ulmen, so nah, dass die Jungen ihn hätten berühren können. »Der Mond kann jeden Augenblick heraus kommen«, drängte er. Tom und Huck wagten kaum zu atmen.",
+ "belohnung": {
+  "ep": 130,
+  "perlen": 13,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Warum Ärzte Tote brauchten",
+  "text": "Ärzte mussten lernen, wie der Körper innen gebaut ist. Erlaubt war das damals nur selten, darum ließen manche heimlich Gräber öffnen. Heute können Menschen ihren Körper freiwillig dafür spenden."
+ },
+ "bildLoesung": "buecher/tom-sawyer/bilder/ts04_01b_zum-greifen-nah.svg"
+}
