@@ -1,0 +1,100 @@
+{
+ "id": "rc11_l04",
+ "kapitel": 11,
+ "kapitelTitel": "Das englische Schiff",
+ "level": 4,
+ "titel": "Der Gouverneur der Insel",
+ "buch": "Robinson Crusoe (Daniel Defoe)",
+ "bild": "buecher/robinson/bilder/rc11_04_der-gouverneur-der-insel.webp",
+ "szene": "Es ist stockdunkel. „Ergebt euch!“, ruft es aus dem Gebüsch. „Hier ist unser Anführer mit fünfzig Mann!“ Das ist geschwindelt. In Wahrheit sind sie nur zu acht: Robinson, Freitag, der Kapitän und fünf andere. Die Seeleute werfen erschrocken die Waffen weg. Nun sagt der Kapitän, die Insel gehöre einem mächtigen Gouverneur. Der habe viele Soldaten! Gemeint ist Robinson. Er bleibt im Dunkeln, damit keiner sein Ziegenfell sieht. Die Gefangenen kommen in eine Höhle. Die gibt es wirklich, genau wie die Festung.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Was ist wahr, was ist geschwindelt?",
+   "tafeln": [
+    {
+     "id": "t1",
+     "name": "Das ist wahr"
+    },
+    {
+     "id": "t2",
+     "name": "Das ist geschwindelt"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Sie sind zu acht",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Es gibt eine Höhle",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Robinson trägt Ziegenfell",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Fünfzig Mann liegen im Gebüsch",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Die Insel hat einen Gouverneur",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Viele Soldaten warten",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Zähle nach, wer wirklich im Gebüsch sitzt. Und wer ist der „Gouverneur“?"
+   ],
+   "notiz": "»Tom Smith, Tom Smith«, hatte einer der Gefangenen in die Nacht gerufen und seinen Freunden geraten, aufzugeben. Dann traf Robinson als einfacher Mann im Dunkeln auf die Seeleute und redete vom Gouverneur, als sei das ein anderer."
+  }
+ ],
+ "aufloesung": "Der Trick gelang. Alle glaubten an den Gouverneur, den noch niemand gesehen hatte. Freitag spielte mit: „Der Gouverneur lässt euch rufen!“ Der Kapitän antwortete feierlich, er komme sofort. Viele Meuterer bereuten, was sie getan hatten. Fünf von ihnen durften mithelfen, das Schiff zurückzuholen.",
+ "belohnung": {
+  "ep": 250,
+  "perlen": 25,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Gouverneur",
+  "text": "Ein Gouverneur regiert ein Gebiet im Namen eines Königs oder Staates. In den USA heißt so noch heute der Regierungschef jedes Bundesstaates."
+ },
+ "bildLoesung": "buecher/robinson/bilder/rc11_04b_der-geheime-gouverneur.webp"
+}

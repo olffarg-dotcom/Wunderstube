@@ -76,5 +76,16 @@ window.AUTOREN = {
       'Er war auch Erfinder. Sein Sammelalbum mit selbstklebenden Seiten verkaufte sich gut. An einer Setzmaschine verlor er dagegen ein Vermögen. 1894 war er bankrott, ging auf Vortragsreise um die Welt und zahlte am Ende alle Schulden zurück.',
       'Als er geboren wurde, war der Halleysche Komet zu sehen. Er sagte voraus, er werde mit ihm auch wieder gehen – und starb 1910, einen Tag nachdem der Komet der Sonne am nächsten war.'
     ]
+  },
+  defoe: {
+    name: 'Daniel Defoe', leben: 'um 1660 in London – 1731 in London',
+    punkte: [
+      'Eigentlich hieß er Daniel Foe. Das vornehme „De“ setzte er erst später vor seinen Namen.',
+      'Als Kind erlebte er in London die Große Pest von 1665 und das große Feuer von 1666.',
+      'Er war Kaufmann, handelte unter anderem mit Strümpfen und Wein und ging 1692 mit hohen Schulden bankrott.',
+      'Wegen einer spöttischen Schrift musste er 1703 drei Tage am Pranger stehen und kam ins Gefängnis. Es heißt, die Menge habe ihn mit Blumen statt mit Abfall beworfen.',
+      'Danach arbeitete er heimlich als Agent für die Regierung und schrieb fast allein eine eigene Zeitung.',
+      '„Robinson Crusoe“ erschien 1719, als er schon fast 60 war. Sein Name stand nicht auf dem Buch: Dort hieß es, Robinson habe alles selbst geschrieben. Es wurde sofort ein Erfolg.'
+    ]
   }
 };

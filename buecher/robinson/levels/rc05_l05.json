@@ -1,0 +1,83 @@
+{
+ "id": "rc05_l05",
+ "kapitel": 5,
+ "kapitelTitel": "Tagebuch, Beben, Fieber",
+ "level": 5,
+ "titel": "Fieber",
+ "buch": "Robinson Crusoe (Daniel Defoe)",
+ "bild": "buecher/robinson/bilder/rc05_05_fieber.webp",
+ "szene": "Es regnet, und Robinson friert. Am nächsten Tag ist ihm elend. Dann kommen Kopfschmerzen und Fieber. Mal zittert er vor Kälte, mal glüht er. Einmal schleppt er sich hinaus, schießt eine Ziege und isst ein kleines Stück gebratenes Fleisch. Danach wird es noch schlimmer. Den ganzen Tag liegt er im Bett und hat furchtbaren Durst. Aber er ist zu schwach, um Wasser zu holen. Da schläft er ein und träumt: Ein Mann aus Feuer steigt aus einer schwarzen Wolke und hebt einen Speer gegen ihn.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Bringe Robinsons Krankheit in die richtige Reihenfolge.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Er friert im Regen"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Kopfschmerzen und Fieber kommen"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Er schießt eine Ziege"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Er ist zu schwach, um Wasser zu holen"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Er träumt vom Feuermann"
+    }
+   ],
+   "minZuege": 5,
+   "zuglimitPuffer": 3,
+   "tipps": [
+    "† Es fängt mit dem Regen an und endet mit einem Traum."
+   ],
+   "notiz": "Im Tagebuch steht für jeden Tag ein kurzer Satz. An einem heißt es nur: »Ich war sehr krank.« Wegen der Kopfschmerzen betete er wirr durcheinander. Er wusste »nicht recht, was ich sagen sollte«."
+  }
+ ],
+ "aufloesung": "Robinson wachte voller Angst auf. Zum ersten Mal dachte er ernsthaft über sein Leben nach. Er war seinem Vater davongelaufen. Er hatte so oft Glück gehabt und sich nie bedankt. Jetzt war er krank, und niemand war da, der ihm half.",
+ "belohnung": {
+  "ep": 180,
+  "perlen": 18,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Fieber",
+  "text": "Bei Fieber wird der Körper wärmer, um Krankheitserreger zu bekämpfen. Man verliert viel Wasser, darum ist Trinken so wichtig. Welche Krankheit Robinson hatte, sagt das Buch nicht."
+ },
+ "bildLoesung": "buecher/robinson/bilder/rc05_05b_der-traum.webp"
+}

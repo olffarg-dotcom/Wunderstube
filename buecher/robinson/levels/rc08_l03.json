@@ -1,0 +1,83 @@
+{
+ "id": "rc08_l03",
+ "kapitel": 8,
+ "kapitelTitel": "Der Fußabdruck",
+ "level": 3,
+ "titel": "Die Festung wird sicherer",
+ "buch": "Robinson Crusoe (Daniel Defoe)",
+ "bild": "buecher/robinson/bilder/rc08_03_die-festung-wird-sicherer.webp",
+ "szene": "Robinson macht einen Plan. Vor seinem Zaun stehen schon viele Bäume. Zuerst schließt er die Lücken dazwischen mit Pfählen. So entsteht eine zweite Mauer. Dann bohrt er sieben Löcher hinein. Danach macht er die Mauer innen dick und fest, mit Erde aus seinem Keller. In die Löcher schiebt er sieben Gewehre, wie Kanonen. Zuletzt steckt er draußen Tausende Zweige in den Boden. Daraus wird in wenigen Jahren ein dichter Wald. Niemand soll sehen, dass hier jemand wohnt!",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Baue die Festung in der richtigen Reihenfolge aus.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Lücken mit Pfählen schließen"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Sieben Löcher bohren"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Die Mauer mit Erde verstärken"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Gewehre in die Löcher schieben"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Draußen Zweige pflanzen"
+    }
+   ],
+   "minZuege": 5,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Erst die Löcher, dann die Erde, dann die Gewehre. Draußen wird zuletzt gearbeitet."
+   ],
+   "notiz": "Fast »zwanzigtausend Sprößlinge« setzte Robinson in die Erde. Alles nur wegen eines einzigen Fußabdrucks! Er gibt zu, dass er seitdem viel schlechter lebte. Die Angst ließ ihn kaum noch los."
+  }
+ ],
+ "aufloesung": "Nun kam man nur noch mit zwei Leitern hinein. Zog Robinson sie hoch, war er unerreichbar. Auch seine Ziegen verteilte er auf versteckte Wiesen im Wald. Wenn eine Herde verloren ging, blieb ihm die andere.",
+ "belohnung": {
+  "ep": 210,
+  "perlen": 21,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Steckling",
+  "text": "Manche Bäume, etwa Weiden, wachsen aus einem abgeschnittenen Zweig. Steckt man ihn in feuchte Erde, bildet er neue Wurzeln."
+ },
+ "bildLoesung": "buecher/robinson/bilder/rc08_03b_der-geheime-wald.webp"
+}

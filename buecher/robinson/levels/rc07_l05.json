@@ -1,0 +1,115 @@
+{
+ "id": "rc07_l05",
+ "kapitel": 7,
+ "kapitelTitel": "Krüge, Brot und Boote",
+ "level": 5,
+ "titel": "In der Strömung",
+ "buch": "Robinson Crusoe (Daniel Defoe)",
+ "bild": "buecher/robinson/bilder/rc07_05_in-der-stroemung.webp",
+ "szene": "Robinson segelt mit dem kleinen Boot um die Insel. Weit draußen liegt eine Felsenspitze. Kaum ist er daran vorbei, packt ihn eine Strömung und reißt ihn aufs offene Meer! Rudern hilft nicht. Die Insel wird kleiner und kleiner. Mittags kommt endlich Wind auf. Er setzt das Segel und hält nach Norden. Da wird das Wasser klar. Ein Strudel an den Felsen fließt zurück und trägt ihn auf die Insel zu. Zwischen den Strömungen liegt stilles Wasser. Von dort segelt er in eine kleine Bucht.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Bring Robinson zurück zur Insel.",
+   "breite": 7,
+   "hoehe": 10,
+   "wegpunkte": [
+    {
+     "x": 6,
+     "y": 0,
+     "name": "Offenes Meer"
+    },
+    {
+     "x": 2,
+     "y": 3,
+     "name": "Strudel an den Felsen"
+    },
+    {
+     "x": 5,
+     "y": 6,
+     "name": "Stilles Wasser"
+    },
+    {
+     "x": 1,
+     "y": 9,
+     "name": "Kleine Bucht"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 3,
+     "y": 1,
+     "kurz": "N",
+     "name": "Nördliche Strömung"
+    },
+    {
+     "x": 4,
+     "y": 1,
+     "kurz": "N",
+     "name": "Nördliche Strömung"
+    },
+    {
+     "x": 5,
+     "y": 1,
+     "kurz": "N",
+     "name": "Nördliche Strömung"
+    },
+    {
+     "x": 3,
+     "y": 4,
+     "kurz": "F",
+     "name": "Felsen"
+    },
+    {
+     "x": 3,
+     "y": 5,
+     "kurz": "F",
+     "name": "Felsen"
+    },
+    {
+     "x": 4,
+     "y": 4,
+     "kurz": "F",
+     "name": "Felsen"
+    },
+    {
+     "x": 2,
+     "y": 7,
+     "kurz": "S",
+     "name": "Südliche Strömung"
+    },
+    {
+     "x": 3,
+     "y": 7,
+     "kurz": "S",
+     "name": "Südliche Strömung"
+    },
+    {
+     "x": 4,
+     "y": 7,
+     "kurz": "S",
+     "name": "Südliche Strömung"
+    }
+   ],
+   "zuglimitPuffer": 4,
+   "rasterHinweis": "† Lage frei gezeichnet",
+   "tipps": [
+    "† Fahr außen an der ersten Strömung vorbei. Hinter den Felsen liegt das stille Wasser rechts."
+   ],
+   "minZuege": 20,
+   "notiz": "»O du glückliche Wüste!«, rief Robinson der Insel nach, »soll ich dich nie wiedersehen?« Er hatte keinen Kompass dabei. Schon ein leichter Nebel hätte genügt, und er hätte sie nie mehr gefunden."
+  }
+ ],
+ "aufloesung": "Am Ufer fiel Robinson auf die Knie und dankte Gott. Wie hatte er sich früher über diese Insel beklagt! Vom Meer aus war sie ihm wie der schönste Ort der Welt vorgekommen. Das Boot ließ er in einer sicheren Bucht. Nach Hause ging er lieber zu Fuß.",
+ "belohnung": {
+  "ep": 200,
+  "perlen": 20,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Raus aus der Strömung",
+  "text": "Wird man beim Schwimmen hinausgezogen, soll man nicht dagegen ankämpfen. Besser ist es, seitlich herauszuschwimmen und um Hilfe zu rufen."
+ },
+ "bildLoesung": "buecher/robinson/bilder/rc07_05b_gerettet.webp"
+}

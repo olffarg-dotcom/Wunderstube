@@ -1,0 +1,85 @@
+{
+ "id": "rc03_l01",
+ "kapitel": 3,
+ "kapitelTitel": "Brasilien und Schiffbruch",
+ "level": 1,
+ "titel": "Das portugiesische Schiff",
+ "buch": "Robinson Crusoe (Daniel Defoe)",
+ "bild": "buecher/robinson/bilder/rc03_01_das-portugiesische-schiff.webp",
+ "szene": "Robinson steuert auf das fremde Schiff zu, hisst eine Flagge und feuert einen Notschuss ab. Es wartet auf ihn. Die Seeleute fragen ihn auf Portugiesisch, Spanisch und Französisch, wer er ist. Robinson versteht kein Wort. Zum Glück ist ein schottischer Matrose an Bord, mit dem er Englisch reden kann. Der Kapitän ist freundlich. Robinson will ihm alles schenken, was er besitzt. „Ich nehme nichts“, sagt der Kapitän. „Ich habe Euch gerettet, wie ich selbst gerettet werden möchte.“ Das Schiff fährt nach Brasilien.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was geschieht auf dem fremden Schiff?",
+   "frage": "Mit wem kann Robinson endlich sprechen?",
+   "optionen": [
+    {
+     "text": "mit einem schottischen Matrosen",
+     "richtig": true
+    },
+    {
+     "text": "mit dem Koch"
+    },
+    {
+     "text": "mit dem Kapitän"
+    }
+   ],
+   "tipps": [
+    "† Wer an Bord spricht Englisch?"
+   ],
+   "notiz": "Robinson schreibt selbst, dass es ihm leidtat, Xurys »Freiheit zu verkaufen«. Er tat es trotzdem. Später, als er Hilfe brauchte, bereute er es. Der Kapitän gab sechzig Goldstücke für den Jungen und achtzig für das Boot."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was geschieht auf dem fremden Schiff?",
+   "frage": "Was verlangt der Kapitän für die Rettung?",
+   "optionen": [
+    {
+     "text": "nichts",
+     "richtig": true
+    },
+    {
+     "text": "das Boot"
+    },
+    {
+     "text": "die Gewehre"
+    }
+   ],
+   "tipps": [
+    "† Was antwortet der Kapitän auf Robinsons Angebot?"
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was geschieht auf dem fremden Schiff?",
+   "frage": "Wohin fährt das Schiff?",
+   "optionen": [
+    {
+     "text": "nach Brasilien",
+     "richtig": true
+    },
+    {
+     "text": "nach England"
+    },
+    {
+     "text": "nach Guinea"
+    }
+   ],
+   "tipps": [
+    "† Der letzte Satz der Szene verrät es."
+   ]
+  }
+ ],
+ "aufloesung": "Der Kapitän kaufte Robinson das Boot und die Felle ab. Dann bot er auch Geld für Xury. Robinson zögerte, denn der Junge hatte ihm treu geholfen. Der Kapitän versprach schriftlich, Xury nach zehn Jahren freizulassen, wenn er Christ werde. Xury war einverstanden, und Robinson gab ihn her. So verlor der Junge, der gerade erst mit ihm geflohen war, wieder seine Freiheit.",
+ "belohnung": {
+  "ep": 140,
+  "perlen": 14,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Xury",
+  "text": "Robinson wusste, wie schlimm Sklaverei ist, denn er war selbst Sklave. Trotzdem nahm er Geld für einen Menschen. Als das Buch 1719 erschien, fanden viele Europäer das normal. Unrecht war es auch damals."
+ },
+ "bildLoesung": "buecher/robinson/bilder/rc03_01b_abschied-von-xury.webp"
+}

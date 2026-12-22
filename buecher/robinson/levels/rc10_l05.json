@@ -1,0 +1,85 @@
+{
+ "id": "rc10_l05",
+ "kapitel": 10,
+ "kapitelTitel": "Zu zweit",
+ "level": 5,
+ "titel": "Vater und Sohn",
+ "buch": "Robinson Crusoe (Daniel Defoe)",
+ "bild": "buecher/robinson/bilder/rc10_05_vater-und-sohn.webp",
+ "szene": "Robinson springt in ein Boot, das am Strand liegt. Darin liegt noch ein Gefangener, ein alter Mann, gefesselt und halb tot. „Freitag, sag ihm, dass er frei ist!“ Freitag beugt sich über ihn und starrt ihn an. Dann küsst und umarmt er ihn, weint, lacht, singt und tanzt! Er bringt lange kein Wort heraus. Endlich sagt er: „Das ist mein Vater!“ Er reibt ihm die kalten Arme und Füße warm. Er gibt ihm das ganze Brot und isst selbst nichts. Dann rennt er wie der Wind nach Hause und holt Wasser.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Warum freut sich Freitag so?",
+   "frage": "Wer ist der alte Mann?",
+   "optionen": [
+    {
+     "text": "Freitags Vater",
+     "richtig": true
+    },
+    {
+     "text": "ein spanischer Kapitän"
+    },
+    {
+     "text": "der König der Krieger"
+    }
+   ],
+   "tipps": [
+    "† Freitag sagt es selbst, als er wieder reden kann."
+   ],
+   "notiz": "»Meine Insel war jetzt auf einmal bevölkert«, schreibt Robinson und kommt sich vor wie ein König. Während Freitag ruderte, schaute er sich ständig nach seinem Vater um. So große Freude hatte Robinson noch nie gesehen."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Warum freut sich Freitag so?",
+   "frage": "Was tut Freitag vor Freude?",
+   "optionen": [
+    {
+     "text": "Er weint, lacht, singt und tanzt.",
+     "richtig": true
+    },
+    {
+     "text": "Er schläft sofort ein."
+    },
+    {
+     "text": "Er schießt in die Luft."
+    }
+   ],
+   "tipps": [
+    "† Er kann gar nicht aufhören, sich zu bewegen."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Warum freut sich Freitag so?",
+   "frage": "Wer bekommt das Brot?",
+   "optionen": [
+    {
+     "text": "der Vater ganz allein",
+     "richtig": true
+    },
+    {
+     "text": "Freitag isst es auf."
+    },
+    {
+     "text": "der Papagei"
+    }
+   ],
+   "tipps": [
+    "† Freitag isst selbst nichts davon."
+   ]
+  }
+ ],
+ "aufloesung": "Der Vater und der Spanier konnten nicht laufen. Freitag trug den Spanier auf dem Rücken ins Boot und ruderte beide nach Hause. Vor der Festung bauten Robinson und er ein Zelt mit zwei weichen Betten. Dann kochte Robinson Ziegensuppe mit Gerste und Reis. Zu viert saßen sie am Tisch.",
+ "belohnung": {
+  "ep": 240,
+  "perlen": 24,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Freudentränen",
+  "text": "Bei sehr starken Gefühlen können wir gleichzeitig lachen und weinen. Weinen hilft dem Körper, sich wieder zu beruhigen, vermuten Forscher."
+ },
+ "bildLoesung": "buecher/robinson/bilder/rc10_05b_zu-viert-am-tisch.webp"
+}

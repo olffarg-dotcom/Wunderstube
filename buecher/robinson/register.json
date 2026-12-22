@@ -1,0 +1,197 @@
+[
+ {
+  "name": "Robinson Crusoe",
+  "art": "person",
+  "suche": [
+   "Robinson"
+  ],
+  "text": "Die Hauptfigur. Er will zur See fahren, obwohl sein Vater ihn anfleht zu bleiben.",
+  "sucheOriginal": [
+   "Crusoe",
+   "Ich bin geboren"
+  ]
+ },
+ {
+  "name": "Robinsons Vater",
+  "art": "person",
+  "suche": [
+   "Sein Vater"
+  ],
+  "text": "Kaufmann in York. Er wünscht sich für seinen Sohn ein ruhiges Leben.",
+  "sucheOriginal": [
+   "Mein Vater"
+  ]
+ },
+ {
+  "name": "Muley",
+  "art": "person",
+  "suche": [
+   "Muley"
+  ],
+  "text": "Maure und Verwandter von Robinsons Herrn in Saleh. Er ist beim Fischen dabei."
+ },
+ {
+  "name": "Xury",
+  "art": "person",
+  "suche": [
+   "Xury"
+  ],
+  "text": "Junge aus Saleh, der mit Robinson im Boot sitzt. Er hat scharfe Augen."
+ },
+ {
+  "name": "Der portugiesische Kapitän",
+  "art": "person",
+  "suche": [
+   "„Ich nehme nichts“"
+  ],
+  "text": "Er nimmt Robinson auf hoher See an Bord, ohne Geld dafür zu verlangen.",
+  "sucheOriginal": [
+   "portugiesisches Schiff",
+   "portugiesischen Schiff"
+  ]
+ },
+ {
+  "name": "Pol, der Papagei",
+  "art": "person",
+  "suche": [
+   "einen jungen Papagei"
+  ],
+  "text": "Robinsons Papagei. Er lernt sprechen.",
+  "sucheOriginal": [
+   "jungen Papagei",
+   "Papagei"
+  ]
+ },
+ {
+  "name": "Freitag",
+  "art": "person",
+  "suche": [
+   "Freitag"
+  ],
+  "text": "Junger Mann vom Festland, den Robinson rettet. Er ist klug, mutig und lernt schnell.",
+  "sucheOriginal": [
+   "Freitag heißen"
+  ]
+ },
+ {
+  "name": "Der Spanier",
+  "art": "person",
+  "suche": [
+   "Ein Spanier",
+   "Der Spanier"
+  ],
+  "text": "Er hat ein Schiffsunglück überlebt. Freitag und Robinson befreien ihn.",
+  "sucheOriginal": [
+   "»Ein Spanier«"
+  ]
+ },
+ {
+  "name": "Freitags Vater",
+  "art": "person",
+  "suche": [
+   "Das ist mein Vater"
+  ],
+  "text": "Ein alter Mann, den sein Sohn gefesselt in einem Boot findet.",
+  "sucheOriginal": [
+   "sein eigner Vater"
+  ]
+ },
+ {
+  "name": "Der englische Kapitän",
+  "art": "person",
+  "suche": [
+   "Einer der drei ist der Kapitän"
+  ],
+  "text": "Seine Mannschaft hat ihm das Schiff weggenommen.",
+  "sucheOriginal": [
+   "Wer seid Ihr, Leute"
+  ]
+ },
+ {
+  "name": "York",
+  "art": "ort",
+  "suche": [
+   "York"
+  ],
+  "text": "Stadt im Norden Englands, in der Robinson aufwächst."
+ },
+ {
+  "name": "Saleh",
+  "art": "ort",
+  "suche": [
+   "Saleh"
+  ],
+  "text": "Hafenstadt in Marokko, heute Salé. Von dort fuhren Seeräuber aus."
+ },
+ {
+  "name": "Brasilien",
+  "art": "ort",
+  "suche": [
+   "Brasilien"
+  ],
+  "text": "Land in Südamerika, damals unter portugiesischer Herrschaft. Robinson hat dort eine Pflanzung."
+ },
+ {
+  "name": "Guinea",
+  "art": "ort",
+  "suche": [
+   "Guinea"
+  ],
+  "text": "So nannte man damals die Küste Westafrikas."
+ },
+ {
+  "name": "Die Insel",
+  "art": "ort",
+  "suche": [
+   "Er lebt! In der Nähe"
+  ],
+  "text": "Robinsons Insel liegt vor der Mündung des Orinoko in Südamerika. Einen Namen hat sie nicht. Defoe hat sie erfunden.",
+  "sucheOriginal": [
+   "Eiland der Verzweiflung"
+  ]
+ },
+ {
+  "name": "Die Festung",
+  "art": "ort",
+  "suche": [
+   "Dort baut er sein Zelt"
+  ],
+  "text": "Robinsons Zuhause: Zelt und Höhle an einer Felswand, mit einem Zaun ohne Tür.",
+  "sucheOriginal": [
+   "meine Festung",
+   "meiner Festung"
+  ]
+ },
+ {
+  "name": "Die Laube",
+  "art": "ort",
+  "suche": [
+   "Laube"
+  ],
+  "text": "Robinsons zweites Zuhause im grünen Tal.",
+  "sucheOriginal": [
+   "meine Laube",
+   "meiner Laube"
+  ]
+ },
+ {
+  "name": "Lissabon",
+  "art": "ort",
+  "suche": [
+   "Lissabon"
+  ],
+  "text": "Hauptstadt von Portugal."
+ },
+ {
+  "name": "Die Pyrenäen",
+  "art": "ort",
+  "suche": [
+   "Pyrenäen",
+   "In den Bergen liegt"
+  ],
+  "text": "Hohes Gebirge zwischen Spanien und Frankreich.",
+  "sucheOriginal": [
+   "Pyrenäen"
+  ]
+ }
+]

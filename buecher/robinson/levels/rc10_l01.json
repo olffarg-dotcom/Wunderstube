@@ -1,0 +1,85 @@
+{
+ "id": "rc10_l01",
+ "kapitel": 10,
+ "kapitelTitel": "Zu zweit",
+ "level": 1,
+ "titel": "Freitag und das Gewehr",
+ "buch": "Robinson Crusoe (Daniel Defoe)",
+ "bild": "buecher/robinson/bilder/rc10_01_freitag-und-das-gewehr.webp",
+ "szene": "Robinson nimmt Freitag mit auf die Jagd. Er zielt auf ein Zicklein. Peng! Freitag erschrickt furchtbar. Er reißt seine Jacke auf und sieht nach, ob er verletzt ist. Dann kniet er sich hin und bittet um sein Leben. Robinson lacht freundlich und hilft ihm auf. Er zeigt ihm das Tier, das er getroffen hat. Freitag hat aber nicht gesehen, dass Robinson etwas in das Gewehr gesteckt hat. Er glaubt, darin wohnt ein Zauber. Noch tagelang redet er mit dem Gewehr und bittet es, ihm nichts zu tun.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was denkt Freitag über das Gewehr?",
+   "frage": "Warum reißt Freitag seine Jacke auf?",
+   "optionen": [
+    {
+     "text": "Er sieht nach, ob er verletzt ist.",
+     "richtig": true
+    },
+    {
+     "text": "Ihm ist zu heiß."
+    },
+    {
+     "text": "Er sucht einen Floh."
+    }
+   ],
+   "tipps": [
+    "† Es hat furchtbar gekracht. Wovor hat er Angst?"
+   ],
+   "notiz": "Dieses Jahr war »das angenehmste unter allen«, schreibt Robinson. Freitag lernte fast alle Wörter, die er brauchte. Und Robinson durfte nach so langer Zeit endlich wieder reden, fragen und lachen."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was denkt Freitag über das Gewehr?",
+   "frage": "Was hat Freitag nicht gesehen?",
+   "optionen": [
+    {
+     "text": "dass das Gewehr geladen wurde",
+     "richtig": true
+    },
+    {
+     "text": "dass Robinson ein Tier traf"
+    },
+    {
+     "text": "dass es Tag ist"
+    }
+   ],
+   "tipps": [
+    "† Robinson hat vorher etwas hineingesteckt."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was denkt Freitag über das Gewehr?",
+   "frage": "Worum bittet Freitag das Gewehr?",
+   "optionen": [
+    {
+     "text": "ihm nichts zu tun",
+     "richtig": true
+    },
+    {
+     "text": "ein Lied zu singen"
+    },
+    {
+     "text": "ihm Brot zu geben"
+    }
+   ],
+   "tipps": [
+    "† Er glaubt, darin wohnt ein Zauber."
+   ]
+  }
+ ],
+ "aufloesung": "Am Abend gab es Suppe und gebratenes Fleisch. Das schmeckte Freitag. Nur das Salz spuckte er aus und wusch sich den Mund. Bald half er beim Dreschen und beim Brotbacken und konnte alles so gut wie Robinson. Es wurde das schönste Jahr auf der Insel.",
+ "belohnung": {
+  "ep": 230,
+  "perlen": 23,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Zauber oder Technik?",
+  "text": "Was man nicht versteht, wirkt leicht wie Zauberei. Hättest du vor 200 Jahren ein Handy gezeigt, wäre es den Leuten genauso gegangen."
+ },
+ "bildLoesung": "buecher/robinson/bilder/rc10_01b_das-gemeinsame-essen.webp"
+}

@@ -1,0 +1,125 @@
+{
+ "id": "rc11_l01",
+ "kapitel": 11,
+ "kapitelTitel": "Das englische Schiff",
+ "level": 1,
+ "titel": "Drei Gefangene",
+ "buch": "Robinson Crusoe (Daniel Defoe)",
+ "bild": "buecher/robinson/bilder/rc11_01_drei-gefangene.webp",
+ "szene": "Der Spanier und Freitags Vater holen gerade die anderen Schiffbrüchigen. Da ruft Freitag: „Herr, sie sind da!“ Aber es ist das falsche Boot! Durchs Fernrohr sieht Robinson ein englisches Schiff vor Anker. Elf Männer kommen an den Strand. Drei von ihnen haben keine Waffen und sind gefesselt. Einer hebt flehend die Hände. Die Seeleute laufen lachend in den Wald. Ihr Boot lassen sie liegen, und die Ebbe zieht das Wasser weg. Nun sitzt es auf dem Sand fest. Zwei Männer schlafen darin.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Schau durchs Fernrohr. Finde fünf Dinge.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "Englisches Schiff vor Anker",
+     "x": 75.0,
+     "y": 19.0,
+     "r": 25.0,
+     "flaechen": [
+      {
+       "x": 50,
+       "y": 3,
+       "w": 50,
+       "h": 32
+      }
+     ]
+    },
+    {
+     "id": "z2",
+     "name": "Drei Gefangene",
+     "x": 28.0,
+     "y": 71.2,
+     "r": 15.6,
+     "flaechen": [
+      {
+       "x": 12,
+       "y": 62.5,
+       "w": 32,
+       "h": 17.5
+      }
+     ]
+    },
+    {
+     "id": "z3",
+     "name": "Flehende Hände",
+     "x": 43.0,
+     "y": 60.0,
+     "r": 4.4,
+     "flaechen": [
+      {
+       "x": 37,
+       "y": 57.5,
+       "w": 12,
+       "h": 4.9
+      }
+     ]
+    },
+    {
+     "id": "z4",
+     "name": "Boot auf dem Trockenen",
+     "x": 72.0,
+     "y": 64.1,
+     "r": 6.9,
+     "flaechen": [
+      {
+       "x": 51,
+       "y": 60.2,
+       "w": 42,
+       "h": 7.8
+      },
+      {
+       "x": 51,
+       "y": 47.5,
+       "w": 35,
+       "h": 5.5
+      },
+      {
+       "x": 90,
+       "y": 47.5,
+       "w": 10,
+       "h": 12.5
+      }
+     ]
+    },
+    {
+     "id": "z5",
+     "name": "Schlafende Männer im Boot",
+     "x": 73.4,
+     "y": 56.6,
+     "r": 6.0,
+     "flaechen": [
+      {
+       "x": 57,
+       "y": 53.2,
+       "w": 32.8,
+       "h": 6.8
+      }
+     ]
+    }
+   ],
+   "stoerer": [],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Hier ist nichts Gesuchtes.",
+   "tipps": [
+    "† Das Schiff liegt draußen. Die Schläfer sind im Boot auf dem Sand."
+   ],
+   "notiz": "»Herr, Herr, sie sind da!«, hatte Freitag gerufen. Bis zur nächsten Flut blieben ungefähr zehn Stunden. Einer der Seeleute rief den anderen zu: »Laßt's sein, Jack, die Flut wird's schon wieder flott machen.« Das gab Robinson Zeit für einen Plan."
+  }
+ ],
+ "aufloesung": "Robinson freute sich über das Schiff aus seiner Heimat. Aber etwas stimmte nicht. Was suchten Engländer hier, und warum hatten sie Gefangene? Er blieb lieber im Versteck. Er wusste genau, wie den dreien zumute war. So verzweifelt hatte er selbst einmal am Strand gesessen.",
+ "belohnung": {
+  "ep": 240,
+  "perlen": 24,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Ebbe und Flut",
+  "text": "Zweimal am Tag steigt und fällt das Meer. Schuld ist vor allem der Mond. Seine Anziehungskraft zieht das Wasser zu sich hin."
+ },
+ "bildLoesung": "buecher/robinson/bilder/rc11_01b_robinson-macht-sich-bereit.webp"
+}

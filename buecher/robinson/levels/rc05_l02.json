@@ -1,0 +1,85 @@
+{
+ "id": "rc05_l02",
+ "kapitel": 5,
+ "kapitelTitel": "Tagebuch, Beben, Fieber",
+ "level": 2,
+ "titel": "Woher kommt die Gerste?",
+ "buch": "Robinson Crusoe (Daniel Defoe)",
+ "bild": "buecher/robinson/bilder/rc05_02_woher-kommt-die-gerste.webp",
+ "szene": "Neben der Festung wachsen grüne Halme. Robinson beachtet sie kaum. Doch dann bekommen sie Ähren. Das ist Gerste, genau wie in England! Er ist sprachlos. Hat Gott ein Wunder für ihn getan? Da fällt ihm etwas ein. Er hatte ein altes Säckchen vom Schiff ausgeschüttelt, weil er es für sein Pulver brauchte. Darin war früher Hühnerfutter gewesen. Er dachte, es sei nur noch Staub darin. Und der Regen hat die letzten Körner keimen lassen, geschützt im Schatten der Felswand.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Löse das Rätsel um die Gerste.",
+   "frage": "Was war früher in dem Säckchen?",
+   "optionen": [
+    {
+     "text": "Hühnerfutter",
+     "richtig": true
+    },
+    {
+     "text": "Schießpulver"
+    },
+    {
+     "text": "Mehl zum Backen"
+    }
+   ],
+   "tipps": [
+    "† Wer pickt gern Körner?"
+   ],
+   "notiz": "Als er die Ähren sah, war Robinson »zu Thränen« gerührt. Die erste Aussaat verlor er ganz, weil er zur falschen Zeit säte. »Jedoch durfte ich erst im vierten Jahre mir erlauben, von diesem Korn zu essen«, schreibt er."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Löse das Rätsel um die Gerste.",
+   "frage": "Warum hat Robinson es ausgeschüttelt?",
+   "optionen": [
+    {
+     "text": "Er brauchte es für sein Pulver.",
+     "richtig": true
+    },
+    {
+     "text": "Er wollte säen."
+    },
+    {
+     "text": "Er suchte nach Münzen."
+    }
+   ],
+   "tipps": [
+    "† Wofür brauchte er ein leeres Säckchen?"
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Löse das Rätsel um die Gerste.",
+   "frage": "Was ließ die Körner keimen?",
+   "optionen": [
+    {
+     "text": "der Regen",
+     "richtig": true
+    },
+    {
+     "text": "das Meerwasser"
+    },
+    {
+     "text": "der Wind"
+    }
+   ],
+   "tipps": [
+    "† Was brauchen Körner zum Wachsen? Hier fiel es vom Himmel."
+   ]
+  }
+ ],
+ "aufloesung": "Robinson staunte trotzdem noch. Nur an dieser Stelle konnten die Körner wachsen, überall sonst hätte die Sonne sie verbrannt. Neben der Gerste fand er sogar Reis. Er hob jedes Korn sorgfältig auf. Eines Tages wollte er Brot daraus backen. Bis dahin sollten noch Jahre vergehen.",
+ "belohnung": {
+  "ep": 160,
+  "perlen": 16,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Samen",
+  "text": "Ein trockenes Getreidekorn schläft nur. Es kann jahrelang warten. Erst mit Wasser und Wärme beginnt es zu keimen."
+ },
+ "bildLoesung": "buecher/robinson/bilder/rc05_02b_jedes-korn-zaehlt.webp"
+}

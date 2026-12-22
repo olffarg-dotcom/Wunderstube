@@ -1,0 +1,100 @@
+{
+ "id": "rc04_l03",
+ "kapitel": 4,
+ "kapitelTitel": "Das Wrack",
+ "level": 3,
+ "titel": "Was zuerst mitnehmen?",
+ "buch": "Robinson Crusoe (Daniel Defoe)",
+ "bild": "buecher/robinson/bilder/rc04_03_was-zuerst-mitnehmen.webp",
+ "szene": "Jeden Tag schwimmt Robinson bei Ebbe zum Wrack. Bald kann der nächste Sturm es zerbrechen! Also nimmt er mit, was ihm beim Überleben hilft: Werkzeug, Seile und Segeltuch, Nägel, Pulver, Brot. Am dreizehnten Tag findet er in einer Schublade Rasiermesser, Messer und Gabeln. Und in einem anderen Fach liegt Geld: Goldmünzen und Silber. Robinson muss lachen. Hier gibt es keinen Laden und keinen Menschen. Eines der Messer nützt ihm mehr als der ganze Haufen Gold!",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Was hilft Robinson, was nicht?",
+   "tafeln": [
+    {
+     "id": "t1",
+     "name": "Das hilft auf der Insel"
+    },
+    {
+     "id": "t2",
+     "name": "Das nützt hier nichts"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Säge und Hammer",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Segeltuch",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Messer",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Brot",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Goldmünzen",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Silbergeld",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 3,
+   "tipps": [
+    "† Kann man damit bauen, schneiden oder satt werden?"
+   ],
+   "notiz": "»O elender Plunder«, schimpfte Robinson das Geld, »wozu taugst du mir nun?« In dreizehn Tagen war er elfmal auf dem Schiff gewesen. Er hatte alles geholt, was »zwei Menschenhände« tragen konnten."
+  }
+ ],
+ "aufloesung": "Trotzdem nahm Robinson das Geld am Ende mit. Da wurde der Himmel dunkel, und der Wind frischte auf. Er sprang ins Wasser und schwamm mit seinem Bündel mühsam ans Ufer. In der Nacht tobte ein Sturm. Am Morgen war das Schiff verschwunden.",
+ "belohnung": {
+  "ep": 150,
+  "perlen": 15,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Was Geld wert ist",
+  "text": "Geld hilft nur, wenn es andere Menschen gibt, die etwas dafür hergeben. Allein auf einer Insel ist es nur Metall."
+ },
+ "bildLoesung": "buecher/robinson/bilder/rc04_03b_das-schiff-ist-weg.webp"
+}

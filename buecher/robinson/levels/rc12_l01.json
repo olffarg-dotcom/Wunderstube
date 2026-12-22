@@ -1,0 +1,85 @@
+{
+ "id": "rc12_l01",
+ "kapitel": 12,
+ "kapitelTitel": "Heimkehr",
+ "level": 1,
+ "titel": "Was aus der Pflanzung wurde",
+ "buch": "Robinson Crusoe (Daniel Defoe)",
+ "bild": "buecher/robinson/bilder/rc12_01_was-aus-der-pflanzung-wurde.webp",
+ "szene": "Robinson verlässt seine Insel. Mütze, Schirm und Papagei nimmt er mit. Achtundzwanzig Jahre war er dort! In England sind seine Eltern gestorben, und alle haben ihn für tot gehalten. Hat er überhaupt noch etwas? Mit Freitag reist er nach Lissabon. Dort lebt noch der alte Kapitän, der ihn einst aus dem Meer gerettet hat. Er hat gute Nachrichten: Robinsons Pflanzung in Brasilien gibt es noch, und sie ist groß geworden. Der alte Mann will ihm sogar Geld zurückgeben, obwohl er selbst arm ist. Robinson nimmt nur einen Teil davon.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was hat sich in all den Jahren verändert?",
+   "frage": "Was nimmt Robinson von der Insel mit?",
+   "optionen": [
+    {
+     "text": "Mütze, Schirm und Papagei",
+     "richtig": true
+    },
+    {
+     "text": "das große Boot"
+    },
+    {
+     "text": "alle Ziegen"
+    }
+   ],
+   "tipps": [
+    "† Drei Andenken, eines davon kann sprechen."
+   ],
+   "notiz": "»Hiobs Ende ist besser gewesen als sein Anfang«, dachte Robinson. Hiob ist ein Mann in der Bibel, der alles verliert und am Ende mehr bekommt als zuvor. Auf der Insel hatte Robinson keine Sorgen um Geld gehabt. Jetzt wusste er kaum, wohin damit."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was hat sich in all den Jahren verändert?",
+   "frage": "Wen trifft er in Lissabon?",
+   "optionen": [
+    {
+     "text": "den Kapitän, der ihn gerettet hat",
+     "richtig": true
+    },
+    {
+     "text": "seinen Vater"
+    },
+    {
+     "text": "Freitags Vater"
+    }
+   ],
+   "tipps": [
+    "† Er hat Robinson einst aus dem Meer geholt."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was hat sich in all den Jahren verändert?",
+   "frage": "Was ist aus der Pflanzung geworden?",
+   "optionen": [
+    {
+     "text": "Sie ist groß geworden.",
+     "richtig": true
+    },
+    {
+     "text": "Sie ist abgebrannt."
+    },
+    {
+     "text": "Niemand kennt sie mehr."
+    }
+   ],
+   "tipps": [
+    "† Der alte Kapitän hat gute Nachrichten."
+   ]
+  }
+ ],
+ "aufloesung": "Bald kamen Briefe, Kisten und viel Geld aus Brasilien. Robinson war plötzlich ein reicher Mann! Vor Schreck wurde ihm ganz schlecht. Nun konnte er allen danken, die gut zu ihm gewesen waren. Der alte Kapitän bekam jedes Jahr Geld, und auch die Witwe, die früher auf sein Geld aufgepasst hatte, wurde nicht vergessen.",
+ "belohnung": {
+  "ep": 250,
+  "perlen": 25,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Wer hat dafür gearbeitet?",
+  "text": "Auf solchen Pflanzungen mussten versklavte Menschen aus Afrika ohne Lohn arbeiten. Viele starben daran. Robinsons Reichtum kommt aus ihrer Arbeit. Das Buch sagt dazu nichts, darum sagen wir es hier. Brasilien schaffte die Sklaverei erst 1888 ab."
+ },
+ "bildLoesung": "buecher/robinson/bilder/rc12_01b_ein-reicher-mann.webp"
+}

@@ -1,0 +1,85 @@
+{
+ "id": "rc01_l01",
+ "kapitel": 1,
+ "kapitelTitel": "Fort von zu Hause",
+ "level": 1,
+ "titel": "Der Rat des Vaters",
+ "buch": "Robinson Crusoe (Daniel Defoe)",
+ "bild": "buecher/robinson/bilder/rc01_01_der-rat-des-vaters.webp",
+ "szene": "York in England, um 1650. Robinson Crusoe soll Jurist werden, aber er will nur eines: zur See fahren. Sein Vater hat Gicht und kann das Zimmer nicht verlassen. Er lässt Robinson zu sich rufen. „Bleib hier“, bittet er. „Du bist nicht arm und nicht reich. Wer in der Mitte lebt, dem geht es am besten. Sogar Könige haben das schon beneidet.“ Dann denkt er an Robinsons Bruder, der im Krieg gefallen ist. Er weint so sehr, dass er nicht weitersprechen kann.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was ist im Haus Crusoe los?",
+   "frage": "Was will Robinson werden?",
+   "optionen": [
+    {
+     "text": "Seemann",
+     "richtig": true
+    },
+    {
+     "text": "Jurist"
+    },
+    {
+     "text": "Soldat"
+    }
+   ],
+   "tipps": [
+    "† Der Vater wünscht sich etwas anderes als Robinson."
+   ],
+   "notiz": "Robinsons Vater stammte aus Bremen und war Kaufmann. Auch die Mutter sollte helfen, ihn umzustimmen, aber der Vater blieb hart. »Der Junge könnte nun zu Hause sein Glück machen«, seufzte er. In der Fremde werde er »der unglücklichste Mensch von der Welt«."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was ist im Haus Crusoe los?",
+   "frage": "Welches Leben lobt der Vater?",
+   "optionen": [
+    {
+     "text": "das in der Mitte, nicht arm und nicht reich",
+     "richtig": true
+    },
+    {
+     "text": "das Leben eines Königs"
+    },
+    {
+     "text": "das Leben auf Reisen"
+    }
+   ],
+   "tipps": [
+    "† Wer lebt am besten: der Arme, der Reiche oder …?"
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was ist im Haus Crusoe los?",
+   "frage": "Warum kann der Vater nicht weitersprechen?",
+   "optionen": [
+    {
+     "text": "Er weint um den gefallenen Bruder.",
+     "richtig": true
+    },
+    {
+     "text": "Er ist wütend."
+    },
+    {
+     "text": "Er schläft ein."
+    }
+   ],
+   "tipps": [
+    "† An wen denkt der Vater, bevor er weint?"
+   ]
+  }
+ ],
+ "aufloesung": "Robinson war tief gerührt. Er nahm sich fest vor, zu Hause zu bleiben. Aber schon nach wenigen Tagen war der gute Vorsatz verflogen. Fast ein Jahr später traf er im Hafen von Hull einen Freund. Der fuhr mit dem Schiff seines Vaters nach London und bot ihm freie Fahrt an. Robinson ging an Bord, ohne seinen Eltern ein Wort zu sagen.",
+ "belohnung": {
+  "ep": 100,
+  "perlen": 10,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Gicht",
+  "text": "Eine Krankheit, bei der die Gelenke stark schmerzen, oft zuerst am großen Zeh."
+ },
+ "bildLoesung": "buecher/robinson/bilder/rc01_01b_freie-fahrt.webp"
+}

@@ -1,0 +1,102 @@
+{
+ "id": "rc06_l01",
+ "kapitel": 6,
+ "kapitelTitel": "Die Insel erkunden",
+ "level": 1,
+ "titel": "Das grüne Tal",
+ "buch": "Robinson Crusoe (Daniel Defoe)",
+ "bild": "buecher/robinson/bilder/rc06_01_das-gruene-tal.webp",
+ "szene": "Zehn Monate ist Robinson schon hier und kennt kaum mehr als den Strand. Im Juli wandert er los. Von der kleinen Bucht aus folgt er dem Bach aufwärts. Zuerst kommen Wiesen, dann Wald. Dort wachsen Melonen, und Weinreben ranken sich voller reifer Trauben von Baum zu Baum! Er schläft auf einem Baum und geht am nächsten Tag weiter. Am Ende des Tals entspringt eine Quelle. Alles blüht wie in einem Garten. Dort stehen Kokospalmen, Orangen- und Zitronenbäume.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Führe Robinson durch die Insel ins grüne Tal.",
+   "breite": 7,
+   "hoehe": 10,
+   "wegpunkte": [
+    {
+     "x": 1,
+     "y": 0,
+     "name": "Kleine Bucht"
+    },
+    {
+     "x": 4,
+     "y": 2,
+     "name": "Bach"
+    },
+    {
+     "x": 1,
+     "y": 5,
+     "name": "Wiesen"
+    },
+    {
+     "x": 5,
+     "y": 7,
+     "name": "Wald mit Trauben"
+    },
+    {
+     "x": 2,
+     "y": 9,
+     "name": "Quelle im grünen Tal"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 2,
+     "y": 1,
+     "kurz": "F",
+     "name": "Felsen†"
+    },
+    {
+     "x": 2,
+     "y": 2,
+     "kurz": "F",
+     "name": "Felsen†"
+    },
+    {
+     "x": 2,
+     "y": 3,
+     "kurz": "F",
+     "name": "Felsen†"
+    },
+    {
+     "x": 3,
+     "y": 6,
+     "kurz": "D",
+     "name": "Dickicht†"
+    },
+    {
+     "x": 3,
+     "y": 7,
+     "kurz": "D",
+     "name": "Dickicht†"
+    },
+    {
+     "x": 4,
+     "y": 5,
+     "kurz": "D",
+     "name": "Dickicht†"
+    }
+   ],
+   "zuglimitPuffer": 5,
+   "rasterHinweis": "† Lage frei gezeichnet",
+   "tipps": [
+    "† An den Felsen kommst du ganz oben vorbei. Um das Dickicht geht es oben herum oder unten entlang."
+   ],
+   "minZuege": 26,
+   "notiz": "Die Landschaft sah aus »wie ein wohlgepflegter Garten«. Robinson freute sich an dem Gedanken, dass dies alles ihm allein gehörte. Aus grünen Limonen und Wasser machte er sich ein »kühles und labendes Getränke«."
+  }
+ ],
+ "aufloesung": "Am liebsten wäre Robinson gleich hierher umgezogen. Seine Festung lag im schlechtesten Teil der Insel! Aber von dort sah er das Meer. Wenn je ein Schiff kam, wollte er es nicht verpassen. Also baute er im Tal nur eine Laube. Jetzt hatte er ein Haus am Meer und eins auf dem Land.",
+ "belohnung": {
+  "ep": 170,
+  "perlen": 17,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Dem Bach folgen",
+  "text": "Wer Trinkwasser braucht, sucht einen Bach. An seinem Ufer wachsen viele Pflanzen, und oben liegt oft die Quelle."
+ },
+ "bildLoesung": "buecher/robinson/bilder/rc06_01b_die-laube.webp"
+}

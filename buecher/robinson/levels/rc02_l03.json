@@ -1,0 +1,85 @@
+{
+ "id": "rc02_l03",
+ "kapitel": 2,
+ "kapitelTitel": "Flucht aus Saleh",
+ "level": 3,
+ "titel": "Xury bleibt an Bord",
+ "buch": "Robinson Crusoe (Daniel Defoe)",
+ "bild": "buecher/robinson/bilder/rc02_03_xury-bleibt-an-bord.webp",
+ "szene": "Weit draußen gibt Robinson dem Jungen Xury das Steuer. Dann stößt er Muley ins Wasser! Muley schwimmt gut und will zurück ins Boot. Robinson holt ein Gewehr. „Ich tue dir nichts“, ruft er. „Die See ist ruhig, schwimm an Land! Aber komm nicht näher.“ Muley kehrt um. Nun sieht Robinson Xury an und droht auch ihm: Wenn er ihm nicht Treue schwört, muss er ebenfalls ins Wasser. Xury lächelt und verspricht, überallhin mitzukommen. Solange Muley sie sehen kann, steuert Robinson aufs hohe Meer, als wolle er nach Gibraltar. Als es dämmert, dreht er nach Süden.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was passiert auf dem Boot?",
+   "frage": "Warum kann Muley sich retten?",
+   "optionen": [
+    {
+     "text": "Er schwimmt gut, und die See ist ruhig.",
+     "richtig": true
+    },
+    {
+     "text": "Ein Schiff nimmt ihn auf."
+    },
+    {
+     "text": "Robinson gibt ihm ein Fass."
+    }
+   ],
+   "tipps": [
+    "† Was ruft Robinson über die See, und wie gut kann Muley schwimmen?"
+   ],
+   "notiz": "Muley schwamm »wie Kork«, schreibt Robinson, und kam bestimmt leicht an Land. Xury versprach er: »Höre, wenn du mir treu bleibst, will ich etwas Großes aus dir machen«. Wie wenig er dieses Versprechen hielt, zeigt sich bald."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was passiert auf dem Boot?",
+   "frage": "Was verspricht Xury?",
+   "optionen": [
+    {
+     "text": "überallhin mitzukommen",
+     "richtig": true
+    },
+    {
+     "text": "Muley zu holen"
+    },
+    {
+     "text": "den Weg nach England zu zeigen"
+    }
+   ],
+   "tipps": [
+    "† Xury lächelt. Was sagt er dann?"
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was passiert auf dem Boot?",
+   "frage": "Warum steuert Robinson zuerst aufs hohe Meer?",
+   "optionen": [
+    {
+     "text": "Muley soll glauben, dass er nach Gibraltar will.",
+     "richtig": true
+    },
+    {
+     "text": "Dort sind mehr Fische."
+    },
+    {
+     "text": "Er hat sich verirrt."
+    }
+   ],
+   "tipps": [
+    "† Muley kann sie noch sehen. Was soll er denken?"
+   ]
+  }
+ ],
+ "aufloesung": "Die List gelang. Der Wind war günstig, und am nächsten Nachmittag waren sie schon weit im Süden. Fünf Tage lang wagte Robinson nicht, an Land zu gehen, so groß war seine Angst vor Verfolgern. Doch niemand kam.",
+ "belohnung": {
+  "ep": 130,
+  "perlen": 13,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Meerenge von Gibraltar",
+  "text": "Die schmale Durchfahrt zwischen Spanien und Marokko verbindet das Mittelmeer mit dem Atlantik. An der engsten Stelle ist sie nur etwa 14 Kilometer breit."
+ },
+ "bildLoesung": "buecher/robinson/bilder/rc02_03b_nach-sueden.webp"
+}

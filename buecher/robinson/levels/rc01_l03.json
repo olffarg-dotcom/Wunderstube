@@ -1,0 +1,83 @@
+{
+ "id": "rc01_l03",
+ "kapitel": 1,
+ "kapitelTitel": "Fort von zu Hause",
+ "level": 3,
+ "titel": "Das Schiff sinkt vor Yarmouth",
+ "buch": "Robinson Crusoe (Daniel Defoe)",
+ "bild": "buecher/robinson/bilder/rc01_03_das-schiff-sinkt.webp",
+ "szene": "Vor Yarmouth muss das Schiff ankern und auf Wind warten. Da bricht ein Sturm los, so schlimm, dass selbst die Seeleute Angst bekommen. Zuerst lässt der Kapitän die Masten kappen, damit das Schiff nicht umschlägt. Mitten in der Nacht ruft ein Matrose: „Wir haben ein Leck!“ Nun müssen alle an die Pumpen, auch Robinson. Das Wasser steigt trotzdem. Der Kapitän lässt Notschüsse abfeuern. Endlich wagt sich ein kleines Boot heran. Die Matrosen werfen ihm ein Seil mit einer Boje zu.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Bringe die Sturmnacht in die richtige Reihenfolge.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Die Masten werden gekappt"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Ein Matrose entdeckt das Leck"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Alle müssen an die Pumpen"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Notschüsse werden abgefeuert"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Das Rettungsboot bekommt ein Seil"
+    }
+   ],
+   "minZuege": 5,
+   "zuglimitPuffer": 4,
+   "tipps": [
+    "† Die Masten fallen, bevor jemand das Leck bemerkt."
+   ],
+   "notiz": "Den Kapitän hörte Robinson leise sagen: »Gott sei uns gnädig, wir sind Alle verloren«. Beim ersten Notschuss erschrak Robinson so, dass er in Ohnmacht fiel. Niemand hatte Zeit für ihn. Ein anderer schob ihn mit dem Fuß beiseite und pumpte an seiner Stelle weiter."
+  }
+ ],
+ "aufloesung": "Alle sprangen in das kleine Boot. Kaum eine Viertelstunde später ging ihr Schiff unter. Robinson wagte kaum hinzusehen. Am Strand liefen viele Menschen zusammen, um zu helfen. Erst hinter dem Leuchtturm von Winterton kamen sie an Land. Zu Fuß gingen sie zurück nach Yarmouth, wo man sie freundlich aufnahm.",
+ "belohnung": {
+  "ep": 110,
+  "perlen": 11,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Masten kappen",
+  "text": "Im schweren Sturm hackte man Masten ab. Ohne sie bietet das Schiff dem Wind weniger Angriffsfläche und schwankt weniger."
+ },
+ "bildLoesung": "buecher/robinson/bilder/rc01_03b_am-strand.webp"
+}

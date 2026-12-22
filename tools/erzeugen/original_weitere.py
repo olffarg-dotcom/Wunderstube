@@ -362,6 +362,44 @@ def tom_sawyer():
     schreiben('tom-sawyer', kapitel, anker, 'Ausgabe Lutz 1908, zwei Kapitel ergänzt, N-Wort ersetzt, sonst', feste_teile=True)
 
 
+# Robinson (Altmüller 1869). Zuerst die zusammengesetzten und die beiden Stellen, an denen Defoe von Mauren (Moors) spricht.
+ROBINSON_NWORT = [('Hafenstadt der Neger', 'Hafenstadt der Mohren'), ('an Stelle der Neger', 'an Stelle der Mohren'), ('von Negern', 'von Schwarzen'),
+                  ('den Negerstaaten', 'den Staaten der Schwarzen'), ('Negerhandel', 'Sklavenhandel'), ('einen Negersklaven', 'einen schwarzen Sklaven'),
+                  ('den Negern', 'den Schwarzen'), ('sondern auch Neger', 'sondern auch Schwarze'), ('nur wenig Neger', 'nur wenig Schwarze'),
+                  ('in Guinea Neger', 'in Guinea Schwarze'), ('freundlichen Neger', 'freundlichen Schwarzen'), ('erkauften Neger', 'erkauften Schwarzen'),
+                  ('der Neger', 'der Schwarzen'), ('Die Neger', 'Die Schwarzen'), ('die Neger', 'die Schwarzen')]
+
+
+def robinson():
+    """Altmüller 1869, vollständig; Einteilung in 20 Kapitel und Titel † (quelle/werkzeuge/bauen.py), Titel nicht vorgelesen."""
+    pfad = os.path.join(QUELLE, 'robinson', 'quelle', 'robinson-altmueller-1869.md')
+    if not os.path.exists(pfad): return
+    text, stellen = open(pfad, encoding='utf-8').read(), []
+    for alt, neu in ROBINSON_NWORT:
+        for m in re.finditer(r'\b' + re.escape(alt) + r'\b', text): stellen.append((alt, neu, text[max(0, m.start() - 50):m.end() + 40].replace('\n', ' ')))
+        text = re.sub(r'\b' + re.escape(alt) + r'\b', neu, text)
+    assert not re.search(r'[Nn]eger|Nigger', text), 'N-Wort nicht vollständig ersetzt'
+    koepfe = re.findall(r'\n## \d+\. ([^\n]+)\n', text)
+    kapitel = [{'nr': i, 'titel': t, 'kopf': f'Kapitel {i}.', 'absaetze': [z.strip() for z in a.split('\n') if absatz_ok(z.strip())]}
+               for i, (t, a) in enumerate(zip(koepfe, re.split(r'\n## [^\n]+\n', text)[1:]), 1)]
+    assert len(kapitel) == 20
+    kapitel[0]['vorab'] = ('Hinweis: Dieses Hörbuch folgt der deutschen Übersetzung von Karl Altmüller aus dem Jahr 1869. Ein Wort, das schwarze '
+                           f'Menschen herabsetzt, ist an {len(stellen)} Stellen ersetzt. Das Buch erschien 1719. Robinson hält Sklavenhandel für ein '
+                           'gewöhnliches Geschäft, nennt andere Völker Wilde und macht Freitag zu seinem Diener, ohne ihn zu fragen. '
+                           'So dachten damals viele Europäer. Diese Sicht teilen wir nicht. Mit Mohren sind im Buch die Mauren in Nordafrika gemeint.')
+    open(os.path.join(QUELLE, 'robinson', 'texte', 'original-aenderungen.md'), 'w', encoding='utf-8').write(
+        '# Robinson Crusoe, Original-Hörbuch: Abweichungen von Altmüller 1869\n\n'
+        '1. Das Buch hat keine Kapitel. Einteilung in 20 Kapitel nach der verbreiteten englischen Ausgabe (gutenberg.org #521); die Titel sind eigene '
+        'Orientierungshilfen† und werden nicht vorgelesen.\n2. Zwei Tabellen (Gut und Böse, Bilanz des Kampfes) stehen als Fließtext.\n'
+        '3. Neun falsche Punkte mitten im Satz und 36 Lesefehler der Abschrift (z. B. „Braudung“) sind berichtigt; „&c.“ steht als „und so weiter“.\n'
+        f'4. N-Wort ersetzt, {len(stellen)} Stellen:\n\n| 1869 | jetzt | Umgebung (1869) |\n|---|---|---|\n'
+        + ''.join(f'| {a} | {n} | …{u}… |\n' for a, n, u in stellen))
+    print('N-Wort-Stellen:', len(stellen))
+    lv = levels('robinson') if os.path.isdir(os.path.join(APP, 'buecher', 'robinson', 'levels')) else []
+    anker = anker_setzen([(ki, a, t) for ki, k in enumerate(kapitel) for a, t in enumerate(k['absaetze'])], sorted(lv, key=lambda l: l['id']))
+    schreiben('robinson', kapitel, anker, 'Altmüller-Übersetzung 1869, N-Wort ersetzt, sonst', feste_teile=True)
+
+
 ziel = sys.argv[2:] or ['poe', 'schatzinsel', 'silbersee', 'zeitmaschine']
 if 'poe' in ziel: poe()
 if 'schatzinsel' in ziel: schatzinsel()
@@ -369,3 +407,4 @@ if 'silbersee' in ziel: silbersee()
 if 'lovecraft' in ziel: lovecraft()
 if 'zeitmaschine' in ziel: zeitmaschine()
 if 'tom-sawyer' in ziel: tom_sawyer()
+if 'robinson' in ziel: robinson()

@@ -1,0 +1,100 @@
+{
+ "id": "rc04_l06",
+ "kapitel": 4,
+ "kapitelTitel": "Das Wrack",
+ "level": 6,
+ "titel": "Gut und Böse",
+ "buch": "Robinson Crusoe (Daniel Defoe)",
+ "bild": "buecher/robinson/bilder/rc04_06_gut-und-boese.webp",
+ "szene": "Robinson ist oft verzweifelt. Eines Tages nimmt er Papier und Tinte vom Schiff und macht zwei Spalten. Links schreibt er, was schlimm ist: Ich sitze auf einer einsamen Insel fest. Ich habe keine Kleider. Ich habe niemanden zum Reden. Dann schreibt er rechts daneben, was gut ist: Aber ich lebe, und alle anderen sind ertrunken. Hier ist es so heiß, dass ich kaum Kleider brauche. Und das Schiff trieb so nah ans Land, dass ich alles Nötige holen konnte.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Was ist schlimm, was ist gut?",
+   "tafeln": [
+    {
+     "id": "t1",
+     "name": "Schlimm"
+    },
+    {
+     "id": "t2",
+     "name": "Gut"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Er sitzt auf der Insel fest",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Er hat keine Kleider",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Er hat niemanden zum Reden",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Er lebt",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Es ist warm",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Das Schiff trieb nah ans Land",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 3,
+   "tipps": [
+    "† Zu jeder schlimmen Sache findet Robinson etwas Gutes, das sie leichter macht."
+   ],
+   "notiz": "Im Buch stehen sechs solche Paare. Eins davon lautet: »Aber ich lebe und bin nicht, wie alle meine Gefährten, ertrunken.« Robinson schrieb die Liste, um sich von den Gedanken zu befreien, die ihm »die Seele verdüsterten«."
+  }
+ ],
+ "aufloesung": "Als Robinson fertig war, las er beide Spalten noch einmal. Zu jedem Schlimmen hatte er etwas Gutes gefunden. Die Insel war dieselbe wie vorher. Aber er schaute nun nicht mehr jeden Tag nur nach einem Schiff aus. Er begann, sich das Leben hier besser zu machen.",
+ "belohnung": {
+  "ep": 170,
+  "perlen": 17,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Eine Liste gegen Sorgen",
+  "text": "Sorgen aufzuschreiben hilft vielen Menschen. Auf dem Papier kann man sie ordnen, im Kopf drehen sie sich oft im Kreis."
+ },
+ "bildLoesung": "buecher/robinson/bilder/rc04_06b_neuer-mut.webp"
+}

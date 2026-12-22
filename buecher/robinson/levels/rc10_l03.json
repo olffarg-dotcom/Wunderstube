@@ -1,0 +1,92 @@
+{
+ "id": "rc10_l03",
+ "kapitel": 10,
+ "kapitelTitel": "Zu zweit",
+ "level": 3,
+ "titel": "Ein Boot aus einem Stamm",
+ "buch": "Robinson Crusoe (Daniel Defoe)",
+ "bild": "buecher/robinson/bilder/rc10_03_ein-boot-aus-einem-stamm.webp",
+ "szene": "Vom Hügel aus sieht Freitag in der Ferne seine Heimat und hüpft vor Freude. „Willst du zurück?“, fragt Robinson. „Nur mit dir!“, sagt Freitag. Also bauen sie ein Boot. Diesmal sucht Freitag den Baum aus, ganz nah am Wasser. Sie fällen ihn und höhlen ihn einen Monat lang mit Äxten aus. Dann schieben sie das Boot auf Walzen langsam ins Wasser. Das dauert zwei Wochen. Danach baut Robinson Mast und Segel ein, und am Ende noch ein Steuerruder. Freitag lernt schnell, damit zu segeln.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Baut das Boot in der richtigen Reihenfolge.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Einen Baum nah am Wasser aussuchen"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Den Baum fällen"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Den Stamm aushöhlen"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Das Boot auf Walzen ins Wasser schieben"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Mast und Segel einbauen"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Das Steuerruder anbringen"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Mast und Segel kommen erst dazu, wenn das Boot schwimmt. Das Steuerruder ist das Letzte."
+   ],
+   "notiz": "Freitag erzählte, dass siebzehn weiße Männer bei seinem Volk lebten. Sie hatten sich vom spanischen Wrack gerettet. Robinson glaubte kurz, Freitag wolle ihn verlassen. Da brachte Freitag ihm ein Beil: Lieber wolle er sterben, als fortgeschickt zu werden. Robinson schämte sich für sein Misstrauen."
+  }
+ ],
+ "aufloesung": "Das Boot trug mühelos zwanzig Leute. Robinson dachte an sein erstes Riesenboot, das noch immer im Wald lag. Damals war er allein gewesen und hatte nicht nachgedacht. Zu zweit ging es. Sie gruben ein kleines Hafenbecken und warteten auf die trockene Jahreszeit.",
+ "belohnung": {
+  "ep": 230,
+  "perlen": 23,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Walzen",
+  "text": "Ein schwerer Gegenstand rollt auf runden Hölzern viel leichter, als er sich ziehen lässt. So bewegten Menschen schon früh große Lasten."
+ },
+ "bildLoesung": "buecher/robinson/bilder/rc10_03b_freitag-segelt.webp"
+}

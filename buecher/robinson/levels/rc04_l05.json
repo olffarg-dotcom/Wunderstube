@@ -1,0 +1,85 @@
+{
+ "id": "rc04_l05",
+ "kapitel": 4,
+ "kapitelTitel": "Das Wrack",
+ "level": 5,
+ "titel": "Ein sicherer Platz",
+ "buch": "Robinson Crusoe (Daniel Defoe)",
+ "bild": "buecher/robinson/bilder/rc04_05_ein-sicherer-platz.webp",
+ "szene": "Der Boden am Strand ist sumpfig. Hier kann Robinson nicht bleiben. Er überlegt, was sein Zuhause braucht: frisches Wasser, Schatten, Schutz vor Feinden und einen Blick aufs Meer, falls ein Schiff kommt. An einem Hügel findet er eine kleine Wiese vor einer steilen Felswand. Dort baut er sein Zelt. Rundherum schlägt er im Halbkreis zwei Reihen spitzer Pfähle ein. Eine Tür lässt er weg. Er steigt mit einer Leiter über den Zaun und zieht sie hinter sich hoch.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Warum baut Robinson so?",
+   "frage": "Warum will Robinson das Meer sehen?",
+   "optionen": [
+    {
+     "text": "damit er kein Schiff verpasst",
+     "richtig": true
+    },
+    {
+     "text": "weil er Fische zählen will"
+    },
+    {
+     "text": "weil er das Wrack bewacht"
+    }
+   ],
+   "tipps": [
+    "† Worauf hofft er jeden Tag?"
+   ],
+   "notiz": "Geschlafen hat Robinson in »einer sehr guten Hängematte«, die dem Steuermann gehört hatte. Beim Jagen entdeckte er Ziegen auf der Insel. Später merkte er, dass die ganze Vorsicht »unnöthig« gewesen war. Noch kam kein Feind."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Warum baut Robinson so?",
+   "frage": "Was schützt sein Zelt von hinten?",
+   "optionen": [
+    {
+     "text": "eine steile Felswand",
+     "richtig": true
+    },
+    {
+     "text": "ein Fluss"
+    },
+    {
+     "text": "ein Graben"
+    }
+   ],
+   "tipps": [
+    "† Was ist direkt hinter der kleinen Wiese?"
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Warum baut Robinson so?",
+   "frage": "Wie kommt er in seine Festung?",
+   "optionen": [
+    {
+     "text": "über eine Leiter, die er hochzieht",
+     "richtig": true
+    },
+    {
+     "text": "durch ein Tor mit Schloss"
+    },
+    {
+     "text": "durch einen Tunnel"
+    }
+   ],
+   "tipps": [
+    "† Eine Tür hat der Zaun nicht."
+   ]
+  }
+ ],
+ "aufloesung": "In den Felsen hinter dem Zelt grub Robinson einen Keller. Da zuckte ein Blitz! Ihm wurde heiß vor Schreck: Wenn der Blitz sein Pulver trifft, fliegt alles in die Luft. Zwei Wochen lang teilte er es in viele kleine Päckchen auf und versteckte sie weit voneinander in Felsspalten.",
+ "belohnung": {
+  "ep": 160,
+  "perlen": 16,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Palisade",
+  "text": "Ein Zaun aus dicken, oben zugespitzten Pfählen, die eng nebeneinander im Boden stecken. Schon die Römer schützten so ihre Lager."
+ },
+ "bildLoesung": "buecher/robinson/bilder/rc04_05b_der-blitz.webp"
+}

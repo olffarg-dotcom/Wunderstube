@@ -1,0 +1,45 @@
+{
+ "id": "rc05_l03",
+ "kapitel": 5,
+ "kapitelTitel": "Tagebuch, Beben, Fieber",
+ "level": 3,
+ "titel": "Das Erdbeben",
+ "buch": "Robinson Crusoe (Daniel Defoe)",
+ "bild": "buecher/robinson/bilder/rc05_03_das-erdbeben.webp",
+ "szene": "Endlich ist der Zaun fertig. Am nächsten Tag arbeitet Robinson am Eingang seiner Höhle. Plötzlich kracht es! Erde stürzt von der Decke, zwei Stützpfähle brechen. Er rennt zur Leiter und klettert hinaus. Da bebt der Boden unter seinen Füßen. Dreimal kommt ein Stoß, immer etwa acht Minuten nach dem anderen. Vom Berg am Meer bricht ein riesiges Felsstück ab und stürzt donnernd ins Wasser. Robinson wird so übel, als wäre er seekrank.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "abfolge",
+   "aufgabe": "Merke dir, wo es bröckelt, und weiche aus.",
+   "bewegungen": [
+    "Links",
+    "Rechts",
+    "Oben",
+    "Am Boden"
+   ],
+   "runden": [
+    2,
+    3,
+    4
+   ],
+   "anzeigeMs": 1600,
+   "tipps": [
+    "† Erst die beiden Seiten, dann oben, zuletzt unten."
+   ],
+   "wort": "Stellen",
+   "notiz": "Auch das Meer war »in heftiger Bewegung«. Robinson fürchtete, der Hügel könnte sein Zelt begraben. Er überlegte, ob er umziehen sollte. Aber alles war so gut geordnet und versteckt, dass er am Ende blieb."
+  }
+ ],
+ "aufloesung": "Robinson saß auf der Erde und wagte sich nicht in die Höhle zurück. Da kam auch noch ein Sturm. Bäume wurden ausgerissen, das Meer schäumte weiß. Danach goss es so stark, dass er doch hineinmusste. Er grub schnell eine Rinne, damit das Wasser ablaufen konnte.",
+ "belohnung": {
+  "ep": 170,
+  "perlen": 17,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Erdbeben",
+  "text": "Die Erdkruste besteht aus großen Platten, die sich langsam bewegen. Verhaken sie sich und rutschen dann ruckartig weiter, bebt die Erde."
+ },
+ "bildLoesung": "buecher/robinson/bilder/rc05_03b_der-sturm-danach.webp"
+}

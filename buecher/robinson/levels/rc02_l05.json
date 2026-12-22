@@ -1,0 +1,92 @@
+{
+ "id": "rc02_l05",
+ "kapitel": 2,
+ "kapitelTitel": "Flucht aus Saleh",
+ "level": 5,
+ "titel": "Immer nach Süden",
+ "buch": "Robinson Crusoe (Daniel Defoe)",
+ "bild": "buecher/robinson/bilder/rc02_05_immer-nach-sueden.webp",
+ "szene": "Tagelang segeln sie die Küste entlang. An Land gehen sie nur wegen des Wassers. Robinsons Plan: weiter bis zum grünen Vorgebirge, denn dort kommen europäische Schiffe vorbei. Der Proviant wird knapp. Da sehen sie Menschen am Ufer. Robinson bittet mit Zeichen um Essen, und sie bringen ihm Fleisch und Korn. Plötzlich rennen zwei wilde Tiere von den Bergen herab. Robinson trifft eines, einen Leoparden. Die Leute sind dankbar. Sie schenken ihm Wurzeln, Korn und Wasser. Weiter geht es, noch elf Tage bis zum grünen Vorgebirge!",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Fahre an der Küste entlang nach Süden.",
+   "breite": 7,
+   "hoehe": 10,
+   "wegpunkte": [
+    {
+     "x": 4,
+     "y": 0,
+     "name": "Hügel des Löwen"
+    },
+    {
+     "x": 5,
+     "y": 5,
+     "name": "Ufer der hilfsbereiten Menschen"
+    },
+    {
+     "x": 2,
+     "y": 9,
+     "name": "Grünes Vorgebirge"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 4,
+     "y": 2,
+     "kurz": "K",
+     "name": "Klippen†"
+    },
+    {
+     "x": 5,
+     "y": 2,
+     "kurz": "K",
+     "name": "Klippen†"
+    },
+    {
+     "x": 6,
+     "y": 2,
+     "kurz": "K",
+     "name": "Klippen†"
+    },
+    {
+     "x": 3,
+     "y": 7,
+     "kurz": "B",
+     "name": "Brandung†"
+    },
+    {
+     "x": 4,
+     "y": 7,
+     "kurz": "B",
+     "name": "Brandung†"
+    },
+    {
+     "x": 5,
+     "y": 7,
+     "kurz": "B",
+     "name": "Brandung†"
+    }
+   ],
+   "zuglimitPuffer": 5,
+   "rasterHinweis": "† Lage frei gezeichnet",
+   "tipps": [
+    "† Weiche den Klippen zum Meer hin aus, also nach links. Danach geht es zurück ans Ufer."
+   ],
+   "minZuege": 15,
+   "notiz": "Für Robinson hing alles an dieser Fahrt: »entweder begegnete ich einem Schiff, oder ich war verloren«. Die Menschen am Ufer hatten noch nie ein Gewehr gehört. Als es knallte, fielen einige vor Schreck um. Das Leopardenfell schenkten sie Robinson."
+  }
+ ],
+ "aufloesung": "Vor dem Vorgebirge saß Robinson ratlos in der Kajüte. Wohin nun? Da rief Xury: „Herr, ein Segelschiff!“ Der Junge zitterte, denn er dachte, der alte Herr verfolge sie. Aber es war ein Schiff aus Portugal.",
+ "belohnung": {
+  "ep": 150,
+  "perlen": 15,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Grünes Vorgebirge",
+  "text": "So hieß auf Deutsch das Kap Verde im heutigen Senegal, der westlichste Punkt des afrikanischen Festlands."
+ },
+ "bildLoesung": "buecher/robinson/bilder/rc02_05b_ein-segelschiff.webp"
+}

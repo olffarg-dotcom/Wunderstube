@@ -1,0 +1,90 @@
+{
+ "id": "rc10_l02",
+ "kapitel": 10,
+ "kapitelTitel": "Zu zweit",
+ "level": 2,
+ "titel": "Freitags schwere Frage",
+ "buch": "Robinson Crusoe (Daniel Defoe)",
+ "bild": "buecher/robinson/bilder/rc10_02_freitags-schwere-frage.webp",
+ "szene": "Robinson erzählt Freitag von Gott und vom Teufel. Freitag hört genau zu und denkt nach. „Gott ist doch viel stärker als der Teufel“, sagt er. „Warum macht er ihn dann nicht einfach tot? Dann gäbe es nichts Böses mehr.“ Robinson staunt. „Gott bestraft ihn am Ende der Welt“, antwortet er. „Warum erst so spät?“, fragt Freitag. „Auch wir bekommen Zeit, damit wir uns ändern können.“ Freitag strahlt: „Dann bekommen alle Zeit, und Gott verzeiht am Ende allen!“ Darauf weiß Robinson keine Antwort.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "ueberzeugen",
+   "aufgabe": "Stell Freitags Fragen.",
+   "gegenueber": "Robinson",
+   "anzeige": "Robinson†",
+   "stufen": [
+    "sicher†",
+    "staunend†",
+    "sprachlos†"
+   ],
+   "reaktion": "† Robinson redet einfach weiter.",
+   "runden": [
+    {
+     "einwand": "Gott ist stärker als der Teufel.",
+     "karten": [
+      {
+       "text": "Warum macht er ihn dann nicht einfach tot?",
+       "richtig": true
+      },
+      {
+       "text": "† Dann ist ja alles gut."
+      },
+      {
+       "text": "† Wer von beiden ist älter?"
+      }
+     ],
+     "antwort": "† Robinson tut, als hätte er nichts gehört."
+    },
+    {
+     "einwand": "Gott bestraft ihn am Ende der Welt.",
+     "karten": [
+      {
+       "text": "Warum erst so spät?",
+       "richtig": true
+      },
+      {
+       "text": "† An welchem Wochentag?"
+      },
+      {
+       "text": "† Darf ich dabei zusehen?"
+      }
+     ],
+     "antwort": "† Robinson kratzt sich am Bart."
+    },
+    {
+     "einwand": "Auch wir bekommen Zeit, uns zu ändern.",
+     "karten": [
+      {
+       "text": "Dann verzeiht Gott am Ende allen!",
+       "richtig": true
+      },
+      {
+       "text": "† Ich will mich nicht ändern."
+      },
+      {
+       "text": "† Dann schlafe ich erst einmal."
+      }
+     ],
+     "antwort": "† Robinson steht auf und sagt nichts mehr."
+    }
+   ],
+   "tipps": [
+    "† Alle drei Fragen stehen in der Szene."
+   ],
+   "notiz": "»Diese Frage verdutzte mich ungemein«, gibt Robinson zu. Zuerst tat er sogar so, als hätte er sie nicht gehört. Freitag erzählte auch von seinem eigenen Gott Benamuckee, der alles gemacht habe und auf hohen Bergen wohne."
+  }
+ ],
+ "aufloesung": "Robinson stand schnell auf und schickte Freitag etwas holen, das weit weg lag. So gewann er Zeit zum Nachdenken. Er hatte Freitag etwas beibringen wollen. Nun merkte er, dass er selbst noch viel zu lernen hatte. Von da an dachten sie gemeinsam nach.",
+ "belohnung": {
+  "ep": 230,
+  "perlen": 23,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Eine uralte Frage",
+  "text": "Warum gibt es Böses, wenn Gott gut und mächtig ist? Darüber streiten kluge Menschen seit über 2.000 Jahren. Freitag findet die Frage ganz allein."
+ },
+ "bildLoesung": "buecher/robinson/bilder/rc10_02b_robinson-denkt-nach.webp"
+}

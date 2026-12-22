@@ -1,0 +1,92 @@
+{
+ "id": "rc07_l02",
+ "kapitel": 7,
+ "kapitelTitel": "Krüge, Brot und Boote",
+ "level": 2,
+ "titel": "Vom Korn zum Brot",
+ "buch": "Robinson Crusoe (Daniel Defoe)",
+ "bild": "buecher/robinson/bilder/rc07_02_vom-korn-zum-brot.webp",
+ "szene": "Endlich hat Robinson genug Korn. Wie wird daraus Brot? Zuerst schneidet er die Ähren ab und reibt die Körner mit den Händen heraus. Einen Mühlstein findet er nicht. Also brennt er eine Mulde in einen harten Holzklotz und zerstößt die Körner darin zu Mehl. Danach siebt er das Mehl durch dünne Halstücher der Matrosen. Dann macht er mit Wasser Teig. Zuletzt legt er die Brote auf den heißen Herd, stülpt eine Tonschüssel darüber und häuft Glut darum. Es duftet!",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Vom Korn zum Brot: Bring die Arbeit in die richtige Reihenfolge.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Ähren abschneiden"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Körner herausreiben"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Körner zerstoßen"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Mehl sieben"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Teig machen"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Brot unter der Schüssel backen"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Vor dem Zerstoßen müssen die Körner aus den Ähren. Das Sieben kommt nach dem Zerstoßen."
+   ],
+   "notiz": "»Es ist fast wundersam«, schreibt Robinson, wie viele Dinge für ein einziges Brot nötig sind. Er hatte keinen Pflug, keine Egge, keine Mühle, kein Sieb und keinen Ofen. Für jedes einzelne musste er sich etwas ausdenken."
+  }
+ ],
+ "aufloesung": "Das Gerstenbrot schmeckte Robinson wie aus dem besten Backofen der Welt. Bald buk er sogar Kuchen aus Reis. Fast das ganze dritte Jahr war mit all diesen Arbeiten vergangen. Hefe hatte er nicht. Darum wurde sein Brot flach und fest.",
+ "belohnung": {
+  "ep": 180,
+  "perlen": 18,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Hefe",
+  "text": "Hefe besteht aus winzigen Pilzen. Sie erzeugen im Teig Gasbläschen, und das Brot wird locker."
+ },
+ "bildLoesung": "buecher/robinson/bilder/rc07_02b_das-erste-brot.webp"
+}

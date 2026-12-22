@@ -1,0 +1,85 @@
+{
+ "id": "rc06_l04",
+ "kapitel": 6,
+ "kapitelTitel": "Die Insel erkunden",
+ "level": 4,
+ "titel": "Körbe flechten",
+ "buch": "Robinson Crusoe (Daniel Defoe)",
+ "bild": "buecher/robinson/bilder/rc06_04_koerbe-flechten.webp",
+ "szene": "Robinson braucht Körbe. Aber alle Zweige, die er probiert, brechen. Da erinnert er sich: Als Junge hat er in York oft einem Korbmacher zugeschaut und ihm geholfen. Der nahm Zweige von Weiden, weil sie sich biegen lassen. Vielleicht sind die Zweige von den Pfählen seiner Hecke genauso biegsam? Er geht ins Tal und schneidet einige ab. Es klappt! Er lässt sie hinter dem Zaun trocknen. In der nächsten Regenzeit flicht er einen Korb nach dem anderen.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Wie gelingt der Korb?",
+   "frage": "Woher weiß Robinson, wie man Körbe flicht?",
+   "optionen": [
+    {
+     "text": "Er hat als Junge einem Korbmacher geholfen.",
+     "richtig": true
+    },
+    {
+     "text": "Er hat es im Buch gelesen."
+    },
+    {
+     "text": "Ein Matrose hat es ihm gezeigt."
+    }
+   ],
+   "tipps": [
+    "† Denk an York."
+   ],
+   "notiz": "Als Knabe hatte Robinson »oft mit großem Vergnügen dem Hantieren eines Korbmachers zugeschaut«. Er sei, »wie Jungen pflegen, sehr dienstfertig« gewesen. Was er damals nebenbei lernte, half ihm nun auf der Insel."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Wie gelingt der Korb?",
+   "frage": "Warum brauchte er lange nach dem richtigen Holz?",
+   "optionen": [
+    {
+     "text": "Die anderen Zweige brachen.",
+     "richtig": true
+    },
+    {
+     "text": "Es gab keine Bäume."
+    },
+    {
+     "text": "Sein Beil war weg."
+    }
+   ],
+   "tipps": [
+    "† Was passierte mit den Zweigen, die er zuerst nahm?"
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Wie gelingt der Korb?",
+   "frage": "Woher nimmt er die biegsamen Zweige?",
+   "optionen": [
+    {
+     "text": "von den Pfählen seiner Hecke",
+     "richtig": true
+    },
+    {
+     "text": "vom Wrack"
+    },
+    {
+     "text": "von den Weinreben"
+    }
+   ],
+   "tipps": [
+    "† Er hat sie selbst in den Boden gesteckt."
+   ]
+  }
+ ],
+ "aufloesung": "Schön waren Robinsons Körbe nicht, aber nützlich. Darin trug er Erde aus der Höhle und bewahrte später sein Korn auf. Eine Sache fehlte ihm noch immer sehr: ein Topf, in dem er Suppe kochen konnte.",
+ "belohnung": {
+  "ep": 180,
+  "perlen": 18,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Weiden",
+  "text": "Junge Weidenzweige sind lang und biegsam. Daraus flechten Menschen seit Jahrtausenden Körbe, Zäune und Möbel."
+ },
+ "bildLoesung": "buecher/robinson/bilder/rc06_04b_der-korbmacher.webp"
+}
