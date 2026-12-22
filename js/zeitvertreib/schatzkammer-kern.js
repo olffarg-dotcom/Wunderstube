@@ -119,7 +119,8 @@
     }
     // Symbole vergeben
     const s = new Array(n).fill(-1);
-    const talerBei = opt.taler ? Math.floor(gruppen.length * (0.35 + 0.4 * rnd())) : -1;
+    let talerBei = opt.taler ? Math.floor(gruppen.length * (0.35 + 0.4 * rnd())) : -1;
+    if (talerBei >= 0 && talerBei === schlBei) talerBei++; // sonst fehlt ein Paar (Level 132 hatte zwei Steine ohne Bild)
     let paarSym;
     if (opt.vorrat) { // Mischen: genau die vorhandenen Symbole verwenden
       const zaehl = new Map(); for (const x of opt.vorrat) zaehl.set(x, (zaehl.get(x) || 0) + 1);

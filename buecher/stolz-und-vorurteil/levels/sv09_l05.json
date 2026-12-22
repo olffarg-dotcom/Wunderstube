@@ -35,7 +35,7 @@
        "text": "† Das sagen Sie nur, weil Sie eifersüchtig sind."
       }
      ],
-     "antwort": "† Caroline beißt in eine Traube."
+     "antwort": "† (Caroline beißt in eine Traube.)"
     },
     {
      "einwand": "Vermissen Sie denn keinen der Herren?†",
@@ -51,7 +51,7 @@
        "text": "† Doch, alle zwanzig."
       }
      ],
-     "antwort": "† Georgiana atmet auf."
+     "antwort": "† (Georgiana atmet auf.)"
     },
     {
      "einwand": "Und was sagen Ihre Schwestern dazu?†",
@@ -67,7 +67,7 @@
        "text": "† Das erzähle ich Ihnen unter vier Augen."
       }
      ],
-     "antwort": "† Mr. Darcy schaut Elizabeth dankbar an."
+     "antwort": "† (Mr. Darcy schaut Elizabeth dankbar an.)"
     }
    ],
    "tipps": [
@@ -84,7 +84,7 @@
  },
  "logbuch": {
   "titel": "Pyramiden aus Obst",
-  "text": "Trauben, Nektarinen und Pfirsiche wuchsen in England nur in Glashäusern oder an warmen Mauern. Wer sie zu Pyramiden stapelte, zeigte seinen Gästen damit, was der Garten kann. Die Pyramiden stehen im Buch, der Rest ist"
+  "text": "Trauben, Nektarinen und Pfirsiche wuchsen in England nur in Glashäusern oder an warmen Mauern. Wer sie zu Pyramiden stapelte, zeigte seinen Gästen damit, was der Garten kann. Die Pyramiden stehen im Buch."
  },
  "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv09_05b_eine-der-schoensten-frauen.webp"
 }

@@ -117,7 +117,7 @@
       this.sperre = false;
       const k = this.karten[this.nr];
       this.elStatus.textContent = `Durchgang ${this.runde + 1}/${this.sd.durchgaenge.length} · ${this.sd.kartenWort || 'Merkmal'} ${this.nr + 1}/${this.karten.length}: ${this.sd.frageText || 'Zu wem gehört es?'}`;
-      this.elKarte.textContent = k.text;
+      $(this.elKarte, { text: k.text });
     }
     async zuordnen(fach, perTipp) {
       if (this.phase !== 'fragen' || this.sperre || this.ctx.pausiert) return;
@@ -206,7 +206,7 @@
       const st = (this.sd.stoerer || []).filter(s => d(s) <= 0).sort((p, q) => mitte(p) - mitte(q))[0];
       const frei = !st && (this.sd.freiflaechen || []).some(f => px >= f.x && px <= f.x + f.w && py >= f.y && py <= f.y + f.h);
       this.markieren(px, py, 'fehl');
-      if (frei) { this.elBefund.textContent = this.sd.freiText || 'Hier ist nichts Besonderes.'; return; }
+      if (frei) { $(this.elBefund, { text: this.sd.freiText || 'Hier ist nichts Besonderes.' }); return; }
       if (this.sperreBis && performance.now() < this.sperreBis) return; // Doppeltipp nicht doppelt bestrafen
       this.sperreBis = performance.now() + 600;
       this.ctx.fehler(st ? `Das ist ${st.name}.` : (this.sd.fehlText || 'Daneben.'));
@@ -224,7 +224,7 @@
     finden(z) {
       this.gefunden.add(z.id);
       if (z.flaechen && z.flaechen.length) this.umranden(z); else this.markieren(z.x, z.y, 'fund');
-      this.elBefund.textContent = z.befund ? `${z.name}: ${z.befund}` : `Gefunden: ${z.name}`;
+      $(this.elBefund, { text: z.befund ? `${z.name}: ${z.befund}` : `Gefunden: ${z.name}` });
       this.zeichneListe();
       if (this.gefunden.size === this.sd.ziele.length) { this.fertig = true; setTimeout(() => this.ctx.fertig(), z.befund ? 1800 : 700); }
     }

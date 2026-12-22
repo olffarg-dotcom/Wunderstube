@@ -29,16 +29,16 @@
     }
     get wert() { return Number(this.ziffern.join('')); }
     drehen(i, d) {
-      if (this.ctx.pausiert) return;
+      if (this.ctx.pausiert || this.fertig) return;
       this.ziffern[i] = (this.ziffern[i] + d + 10) % 10;
       this.elZiffern[i].textContent = this.ziffern[i];
       this.elMeldung.textContent = '';
     }
     pruefen() {
-      if (this.ctx.pausiert) return;
+      if (this.ctx.pausiert || this.fertig) return;
       const tol = this.sd.toleranz || 0;
       if (Math.abs(this.wert - this.sd.loesung) <= tol) {
-        this.elMeldung.textContent = 'Richtig.';
+        this.fertig = true; this.elMeldung.textContent = 'Richtig.';
         if (this.sd.bonus) this.ctx.perle(this.sd.perlen || 1, `Richtig gerechnet! +${this.sd.perlen || 1} Perle`);
         setTimeout(() => this.ctx.fertig(), 600);
       } else {
@@ -47,6 +47,7 @@
         this.ctx.fehler(this.sd.bonus ? null : t);
       }
     }
+    get kannTipp2() { return !this.fertig && this.ziffern.join('') !== String(this.sd.loesung).padStart(this.stellen, '0'); }
     tipp2() { // erste falsche Stelle richtig stellen
       const soll = String(this.sd.loesung).padStart(this.stellen, '0');
       const i = this.ziffern.findIndex((z, k) => String(z) !== soll[k]);

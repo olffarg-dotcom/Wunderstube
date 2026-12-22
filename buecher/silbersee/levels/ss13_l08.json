@@ -101,7 +101,7 @@
        "text": "† »Dann reitet doch hin.«"
       }
      ],
-     "antwort": "Er windet sich."
+     "antwort": "(Er windet sich.)"
     },
     {
      "einwand": "»Die Wächter kannten mein Versprechen nicht.«",
@@ -117,7 +117,7 @@
        "text": "† »Das ist gleich.«"
       }
      ],
-     "antwort": "Er schweigt kurz."
+     "antwort": "(Er schweigt kurz.)"
     },
     {
      "einwand": "»Das vermutet ihr nur.«",
@@ -133,7 +133,7 @@
        "text": "† »Wir haben es geträumt.«"
       }
      ],
-     "antwort": "Er gibt auf."
+     "antwort": "(Er gibt auf.)"
     }
    ],
    "tipps": [

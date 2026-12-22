@@ -96,7 +96,7 @@
 
   // ---------- Einführung beim ersten Start ----------
   const EINFUEHRUNG = [
-    ['Willkommen in der Wunderstube', 'Hier spielst du alte Geschichten nach – Kapitel für Kapitel, so wie sie im Buch stehen. Dazu gibt es kleine Spiele für zwischendurch.'],
+    ['Willkommen in der Wunderstube', 'Hier spielst du alte Geschichten nach, Kapitel für Kapitel und nah am Buch. Dazu gibt es kleine Spiele für zwischendurch.'],
     ['Geschichten', 'Jedes Level beginnt mit einer Szene zum Lesen oder Vorlesen. Danach löst du ein Rätsel, und die Geschichte geht weiter. Alles, was du zum Lösen brauchst, steht in der Szene.'],
     ['Die Wunderstube', 'In den kleinen Spielen verdienst du Perlen. Mit Perlen kaufst du Tipps und trainierst im Kabinett eines Autors die Eigenschaften deines Lesers.'],
     ['Einstellungen ⚙', 'Dort findest du Ruhige Fahrt (ohne Zeitdruck), Hell/Dunkel, Töne, Musik und das Sichern deines Spielstands.']
@@ -308,7 +308,7 @@
         $('li', { text: 'Chrome auf Android: Menü ⋮ → „Zum Startbildschirm hinzufügen“ → „Installieren“.' }),
         $('li', { text: 'Safari am Mac: Menü „Ablage“ → „Zum Dock hinzufügen“.' }),
         $('li', { text: 'Firefox am PC kann keine Apps installieren – bitte Chrome oder Edge nehmen.' }))];
-    const teilen = $('button', { text: '🔗 Link für Tester teilen', onclick: async () => {
+    const teilen = $('button', { text: '🔗 Link zum Spiel teilen', onclick: async () => {
       const daten = { title: 'Wunderstube', text: 'Alte Geschichten und kleine Spiele – zum Ausprobieren:', url: SPIEL_URL };
       try { if (navigator.share) return await navigator.share(daten); } catch (e) { if (e && e.name === 'AbortError') return; }
       try { await navigator.clipboard.writeText(SPIEL_URL); Spiel.meldung('Link kopiert', 2500); }

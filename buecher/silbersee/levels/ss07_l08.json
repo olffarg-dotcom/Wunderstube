@@ -114,7 +114,7 @@
        "text": "† Den Wächter holen, damit er es bezeugt."
       }
      ],
-     "antwort": "Der Farmer zögert."
+     "antwort": "(Der Farmer zögert.)"
     },
     {
      "einwand": "»Und wer soll Euch geschickt haben?«",
@@ -130,7 +130,7 @@
        "text": "† »Das darf ich nicht sagen.«"
       }
      ],
-     "antwort": "Der Farmer ist noch misstrauisch."
+     "antwort": "(Der Farmer ist noch misstrauisch.)"
     },
     {
      "einwand": "»Wie soll ich Euch trauen?«",
@@ -146,7 +146,7 @@
        "text": "† Droll geht wieder fort."
       }
      ],
-     "antwort": "Nun glaubt er ihm."
+     "antwort": "(Nun glaubt er ihm.)"
     }
    ],
    "tipps": [

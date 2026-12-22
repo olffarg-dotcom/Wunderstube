@@ -6,7 +6,7 @@
  "titel": "Mit der Strömung",
  "buch": "Der Schatz im Silbersee (Karl May)",
  "bild": "buecher/silbersee/bilder/ss12_04_mit-der-stroemung.webp",
- "szene": "Der See war länglich rund, etwa fünfhundert Schritte lang. Oben stürzte der Bergbach hinein, unten floss das Wasser ab. Die Strömung lief am linken Ufer hinab. »Einmal um den ganzen See, immer eine Manneslänge vom Ufer«, sagte der große Wolf. »Beide schwimmen nach links.« – »Das ist ungerecht«, sagte Old Shatterhand. »Der eine schwimmt rechts herum, der andere links. Das Los soll entscheiden.«",
+ "szene": "Der See war länglich rund, etwa fünfhundert Schritte lang. Oben stürzte der Bergbach hinein, unten floss das Wasser ab. Die Strömung lief am Ufer entlang. »Einmal um den ganzen See, immer eine Manneslänge vom Ufer«, sagte der große Wolf. »Beide schwimmen nach links.« – »Das ist ungerecht«, sagte Old Shatterhand. »Der eine schwimmt rechts herum, der andere links. Das Los soll entscheiden.«",
  "sternzeit": null,
  "schritte": [
   {
@@ -133,7 +133,7 @@
     "† Rechts herum geht es mit der Strömung. Bleib außen herum, nicht durch die Mitte."
    ],
    "minZuege": 25,
-   "notiz": "Old Shatterhand: »Lege dich auf den Rücken; nimm den Kopf recht tief und die Beine hoch; stoße recht regelmäßig und ausgiebig mit den Füßen aus. Du musst mit der Strömung schwimmen und er gegen dieselbe. Das Berggewässer stürzt sich mit großem Gefälle hinein, und zwar nach dem linken Ufer hin.« – Zum Häuptling: »Es ist falsch und ungerecht, sie beide nach derselben Richtung gehen zu lassen. Der eine schwimmt von hier aus am rechten, der andere am linken Ufer hin; oben begegnen sie sich.« Bedingung: »Die Schwimmer haben sich stets genau eine Manneslänge vom Ufer zu halten. Wer einbiegt, um den Weg zu kürzen, ist besiegt.«"
+   "notiz": "Old Shatterhand: »Lege dich auf den Rücken; nimm den Kopf recht tief und die Beine hoch; stoße recht regelmäßig und ausgiebig mit den Füßen aus. Du musst mit der Strömung schwimmen und er gegen dieselbe. Das Berggewässer stürzt sich mit großem Gefälle hinein.« – Zum Häuptling: »Es ist falsch und ungerecht, sie beide nach derselben Richtung gehen zu lassen. Der eine schwimmt von hier aus am rechten, der andere am linken Ufer hin; oben begegnen sie sich.« Bedingung: »Die Schwimmer haben sich stets genau eine Manneslänge vom Ufer zu halten. Wer einbiegt, um den Weg zu kürzen, ist besiegt.«"
   }
  ],
  "aufloesung": "Old Shatterhand hatte zwei gleich lange Halme gepflückt und Davys heimlich gekürzt: So schwamm Davy auf der günstigen Seite.† (Buch: »eine kleine Künstelei, die aber kein Betrug zu nennen ist«) Davy lag auf dem Rücken und stieß ruhig aus, wie Old Shatterhand es ihm gezeigt hatte. Der rote Fisch kämpfte gegen die Strömung und kam fünf Minuten nach ihm an. Er setzte sich ans Ufer, umarmte seine Frau und seine beiden Kinder und rief Davy zu: »Dein Messer, töte mich!« Davy schob ihm Frau und Kinder wieder zu. »Nicht töten! Ich bin ein Christ. Er mag behalten, was er hat.« Die Frau gab ihm stumm die Hand.",

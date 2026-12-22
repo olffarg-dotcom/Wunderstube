@@ -27,6 +27,11 @@ pruefe('hof', L => {
   if (!r) return 'nicht lösbar (oder Suche zu groß)'; if (r.min !== L.min) return `min ${L.min} gespeichert, Löser ${r.min}`;
 });
 pruefe('runen', L => !L.g.includes('.') ? 'kein leeres Feld' : null);
+pruefe('schatzkammer', L => { // jeder Stein hat ein Bild, jedes Bild kommt in gerader Zahl vor
+  const n = {}; for (const [, , , s] of L.kacheln) { if (!(s >= 0 && s <= 23)) return 'Stein ohne Bild'; n[s] = (n[s] || 0) + 1; }
+  if (Object.values(n).some(x => x % 2)) return 'Bild in ungerader Zahl';
+  if (L.frist && n[8] !== 2) return 'Frist ohne Sterntaler';
+});
 pruefe('truhe', L => !L.teile.length ? 'keine Teile' : null);
 
 if (fehler.length) { console.log(fehler.join('\n')); process.exit(1); }

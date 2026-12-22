@@ -35,7 +35,7 @@
        "text": "† Er hat reiche Eltern."
       }
      ],
-     "antwort": "† Thurston sieht sich die Tonfiguren genauer an."
+     "antwort": "† (Thurston sieht sich die Tonfiguren genauer an.)"
     },
     {
      "einwand": "Er hat die Figur irgendwo abgeschaut.†",
@@ -51,7 +51,7 @@
        "text": "† Er hat sie gekauft."
       }
      ],
-     "antwort": "† Thurston wird nachdenklich."
+     "antwort": "† (Thurston wird nachdenklich.)"
     },
     {
      "einwand": "Er weiß alles über den Kult.†",
@@ -67,7 +67,7 @@
        "text": "† Er hat ein Buch darüber."
       }
      ],
-     "antwort": "† Thurston hält Wilcox nun für ehrlich."
+     "antwort": "† (Thurston hält Wilcox nun für ehrlich.)"
     }
    ],
    "tipps": [

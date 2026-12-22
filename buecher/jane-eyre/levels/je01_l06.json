@@ -35,7 +35,7 @@
        "text": "† Das Heft gefällt mir gut."
       }
      ],
-     "antwort": "† Mrs. Reed lässt die Nadel sinken."
+     "antwort": "† (Mrs. Reed lässt die Nadel sinken.)"
     },
     {
      "einwand": "Hast du noch etwas zu sagen?",
@@ -51,7 +51,7 @@
        "text": "† Bitte schenken Sie mir ein Kleid."
       }
      ],
-     "antwort": "† Ihre Stimme wird leiser."
+     "antwort": "† (Ihre Stimme wird leiser.)"
     },
     {
      "einwand": "Wie kannst du das wagen?",
@@ -67,7 +67,7 @@
        "text": "† Weil heute Sonntag ist."
       }
      ],
-     "antwort": "† Sie steht hastig auf."
+     "antwort": "† (Sie steht hastig auf.)"
     }
    ],
    "tipps": [

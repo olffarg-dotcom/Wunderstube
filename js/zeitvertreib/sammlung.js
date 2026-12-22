@@ -62,7 +62,7 @@
           $('span', { class: 'zv-kurz', text: sp.kurz }),
           $('span', { class: 'zv-stand', text: stand }));
       })),
-      $('p', { class: 'hinweis-klein', text: 'Die Spiele sind eigene Entwürfe, nicht aus den Büchern. Werte (Punkte, Belohnungen) sind Startwerte.' })
+      $('p', { class: 'hinweis-klein', text: 'Die Spiele sind eigene Entwürfe, nicht aus den Büchern.' })
     ));
   }
 

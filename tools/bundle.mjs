@@ -1,25 +1,28 @@
 // Baut die Buchpakete aus den Quellen (damit das Spiel auch per Doppelklick ohne Server läuft):
 //   buecher/<id>/buch.json (Hand) + levels/*.json + buecher/<id>/hoertexte.json  →
 //   buecher/<id>/buch.js (Übersicht, klein) und buecher/<id>/kapitel/kNN.js (volle Level je Kapitel)
-// Aufruf: node tools/bundle.mjs
+// Aufruf: node tools/bundle.mjs [--schnell]   (--schnell: nur bündeln, ohne Hörtexte, Original-Hörbuch und Handy-Bilder)
 import { readdirSync, readFileSync, writeFileSync, mkdirSync, existsSync, rmSync, statSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { execFileSync } from 'node:child_process';
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 
+const schnell = process.argv.includes('--schnell');
+const vorarbeit = (...a) => schnell ? '' : execFileSync(...a);
+
 // Hörtexte zuerst auffrischen (schreibt buecher/nautilus/hoertexte.json; ohne Projektordner bleibt die Datei unverändert).
-try { process.stdout.write(execFileSync('python3', [join(root, 'tools', 'erzeugen', 'hoertexte.py')], { encoding: 'utf-8' })); }
+try { process.stdout.write(vorarbeit('python3', [join(root, 'tools', 'erzeugen', 'hoertexte.py')], { encoding: 'utf-8' })); }
 catch (e) { console.log('Hörtexte übersprungen: ' + (e.stdout || e.message).trim()); }
 
 // Original-Hörbuch-Texte (braucht die Buchtexte im Projektordner; sonst bleiben die Dateien unverändert)
-try { process.stdout.write(execFileSync('python3', [join(root, 'tools', 'erzeugen', 'original.py')], { encoding: 'utf-8' })); }
+try { process.stdout.write(vorarbeit('python3', [join(root, 'tools', 'erzeugen', 'original.py')], { encoding: 'utf-8' })); }
 catch (e) { console.log('Original übersprungen: ' + (e.stdout || e.message).trim().split('\n').pop()); }
-try { process.stdout.write(execFileSync('python3', [join(root, 'tools', 'erzeugen', 'original_weitere.py')], { encoding: 'utf-8' })); }
+try { process.stdout.write(vorarbeit('python3', [join(root, 'tools', 'erzeugen', 'original_weitere.py')], { encoding: 'utf-8' })); }
 catch (e) { console.log('Original (weitere Bücher) übersprungen: ' + (e.stdout || e.message).trim().split('\n').pop()); }
 
 // Handy-Fassungen der Bilder (bilder/kapNN/klein/), falls Pillow da ist
-try { process.stdout.write(execFileSync('python3', [join(root, 'tools', 'bilder', 'klein.py')], { encoding: 'utf-8' })); }
+try { process.stdout.write(vorarbeit('python3', [join(root, 'tools', 'bilder', 'klein.py')], { encoding: 'utf-8' })); }
 catch (e) { console.log('Handy-Bilder übersprungen: ' + (e.stdout || e.message).trim()); }
 
 // Felder für die Übersicht (alles andere nur in den Kapiteldateien)

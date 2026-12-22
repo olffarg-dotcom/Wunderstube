@@ -35,7 +35,7 @@
        "text": "† Sie sehen freundlich aus."
       }
      ],
-     "antwort": "† Robinson senkt langsam das Gewehr."
+     "antwort": "† (Robinson senkt langsam das Gewehr.)"
     },
     {
      "einwand": "Sie sind meine Feinde!",
@@ -51,7 +51,7 @@
        "text": "† Sie haben deine Ziegen gestohlen."
       }
      ],
-     "antwort": "† Robinson schaut lange aufs Meer."
+     "antwort": "† (Robinson schaut lange aufs Meer.)"
     },
     {
      "einwand": "Ich erwische sie alle!",
@@ -67,7 +67,7 @@
        "text": "† Dann gehört dir auch das Festland."
       }
      ],
-     "antwort": "† Robinson atmet tief durch."
+     "antwort": "† (Robinson atmet tief durch.)"
     }
    ],
    "tipps": [

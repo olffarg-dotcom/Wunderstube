@@ -47,10 +47,11 @@
         this.ctx.fehler('Das stimmt nicht.');
       }
     }
+    get kannTipp2() { return !this.erledigt && this.optionen.some(o => !o.richtig && !this.weg.has(o)); }
     tipp2() { // eine falsche Antwort streichen
       const f = this.optionen.find(o => !o.richtig && !this.weg.has(o));
       if (f) this.weg.add(f);
-      if (this.fertigGefragt) this.fragen();
+      if (this.fertigGefragt) this.fragen(); else this.ctx.meldung('Eine falsche Antwort ist schon gestrichen.');
     }
     stopp() { clearInterval(this.uhr); }
   }
@@ -115,6 +116,7 @@
         $('p', { class: 'klartext', text: this.sd.klartext }), ...(this.sd.deutsch ? [$('p', { class: 'deutsch', text: '„' + this.sd.deutsch + '“' })] : []),
         $('button', { class: 'haupt', text: 'Weiter', onclick: () => this.ctx.fertig() }));
     }
+    get kannTipp2() { const st = this.sd.schritte[this.nr]; return !!st && !this.warte && st.optionen.some((_, i) => i !== st.richtig && !this.weg.has(i)); }
     tipp2() {
       const st = this.sd.schritte[this.nr]; if (!st || this.warte) return;
       const f = st.optionen.findIndex((_, i) => i !== st.richtig && !this.weg.has(i));
