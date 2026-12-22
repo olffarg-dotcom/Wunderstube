@@ -29,7 +29,7 @@ async function seite(browser, url, opt = {}) {
   p.on('pageerror', e => fehler.push('Programmfehler: ' + e.message + ' ' + String(e.stack || '').split('\n').slice(1, 3).join(' ').replace(/http:\/\/[^/]+\//g, '')));
   p.on('console', m => { if (m.type() === 'error' && !/Failed to load resource|google|gsi|ERR_/i.test(m.text())) fehler.push('Konsole: ' + m.text().slice(0, 300)); });
   p.on('response', r => { if (r.status() >= 400 && r.url().startsWith(url)) fehler.push(`Datei fehlt (${r.status()}): ${r.url().slice(url.length)}`); });
-  if (opt.ohneBilder) await kx.route(/\.(webp|png)(\?|$)/, r => r.abort()); // spart Rechenzeit; ob alle Bilddateien da sind, prüft dateien.mjs
+  if (opt.ohneBilder) await kx.route(/\.(webp|png)(\?|$)/, r => r.abort()); // spart Rechenzeit; ob alle Bilddateien da sind, prüft dateien.cjs
   await kx.route(/accounts\.google|googleapis/, r => r.abort());
   await kx.addInitScript(({ raffer, stand, einst }) => {
     if (raffer > 1) {

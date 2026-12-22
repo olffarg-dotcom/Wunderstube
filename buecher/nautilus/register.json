@@ -40,7 +40,7 @@
   "suche": [
    "Nemo"
   ],
-  "text": "Der Kommandant der Nautilus."
+  "text": "Der Kommandant des Nautilus."
  },
  {
   "name": "Abraham Lincoln",
@@ -51,7 +51,7 @@
   "text": "Amerikanische Fregatte, die das rätselhafte Meeresungeheuer jagen soll."
  },
  {
-  "name": "Die Nautilus",
+  "name": "Der Nautilus",
   "art": "ort",
   "suche": [
    "Nautilus"
@@ -80,7 +80,7 @@
   "suche": [
    "Ceylon"
   ],
-  "text": "Große Insel an der Südspitze Indiens."
+  "text": "Große Insel vor der Südspitze Indiens."
  },
  {
   "name": "Rotes Meer",

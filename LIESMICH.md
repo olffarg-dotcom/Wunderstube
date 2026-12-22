@@ -1,8 +1,8 @@
-# Geschichten-Spiel – Prototyp (Kapitel 1–2)
-Stand: 21.12.2026
+# Wunderstube – Geschichten-Spiel
+Stand: 22.12.2026
 
 **Spielen am PC:** `index.html` doppelklicken (Chrome/Edge). Läuft ohne Server.
-**Spielen am Handy:** https://olffarg-dotcom.github.io/Wunderstube/, dann im Browser „Zum Startbildschirm hinzufügen“.
+**Spielen am Handy:** https://wunderstube.fabelfunk.de/, dann im Browser „Zum Startbildschirm hinzufügen“.
 
 ## Aufbau
 - `levels/*.json` – ein Level pro Datei (Inhalt aus den Drehbüchern). Nach Änderungen `node tools/bundle.mjs` ausführen → erzeugt das Buchpaket `buecher/nautilus/` (siehe unten).
@@ -31,12 +31,13 @@ Stand: 21.12.2026
 - `js/zeitvertreib/` – **Wunderstube** (Spielesammlung neben der Geschichte, Konzept: `claude/minispiele-v0.1.md`): `sammlung.js` (Menü, Levelpfad mit 10er-Blöcken, Meisterstück, Belohnung, Fabelbuch), je Spiel eine Datei (`traenke`, `edelsteine`, `goldschmied`, `burghof` (= „Schlossknacken“, id wegen der Spielstände unverändert), `hof` (= „Burghof“: Karren durch Tore ihrer Farbe, Löser `hof-kern.js`), `brunnen`, `truhe`, `schatzkammer`, `spiegel`, `runen`, `drachen`, `woerter`, `erinnerung`; Bonus `laderaum` ohne Level), Spiellogik für Erzeuger in `*-kern.js`. Feste Level in `js/zeitvertreib/daten/*.js`, Fabeltexte in `daten/fabeln.js` (nur gemeinfreier Originalwortlaut). Stil in `css/zeitvertreib.css`. Alle Spiele sind Eigenentwürfe ohne Buchgrundlage †.
 - `tools/wunderstube/*.mjs` – Level-Erzeuger mit Löser bzw. Test-Bot (je 200 Level in 20 Blöcken; Level 1–100 bleiben beim Neuerzeugen gleich, Schlossknacken (`burghof.mjs`) übernimmt sie aus der vorhandenen Datei; Bericht `bericht-*.txt`). Neu erzeugen: `node tools/wunderstube/<spiel>.mjs`, danach `node tools/wunderstube/startpruefung.mjs`. Schatzkammer = Märchen-Mahjong (Spiellogik `js/zeitvertreib/schatzkammer-kern.js`, jedes Level per Bauweise lösbar und Zug für Zug nachgeprüft).
 - **Reisepunkte** sind abgeschafft (`REGELN.ohneReisepunkte` in `kern.js`); Story-Level kosten nichts. Die Weltkarte ist entfernt.
+- `tools/tester/` – **Spieltester**: spielt alle Buch- und Minispiel-Level, Menüs, Spielstand, Offline und Zufallseingaben im Browser durch. Übersicht: `tools/tester/LIESMICH.md`.
 - `tools/erzeugen/` – Python-Skripte, die Szene/Auflösung/Logbuch aus den Drehbüchern übernehmen.
 - † in den Leveldaten = ohne Buchgrundlage; im Spiel wird das Zeichen ausgeblendet.
 - `bilder/kapXX/` – Szenenbilder als WebP (aus den Originalen in `..\Bilder` verkleinert).
 
 ## Stand
-Spielbar: Kapitel 1 und 2 komplett (je 7 Level). Wunderstube mit 13 Spielen × 200 Level, Fabelbuch mit 260 Seiten (eine je Meisterstück-Siegel), Bonusspiel Laderaum. Neu: Startseite, Einstellungen, Töne, Musik, Hell/Dunkel, Offline, Spielstand sichern.
+10 Bände mit 16 Werken und 617 Leveln, alle Spieltexte vertont. Wunderstube mit 13 Spielen × 200 Level, Fabelbuch mit 260 Seiten (eine je Meisterstück-Siegel), Bonusspiel Laderaum.
 
 ## Bilder
 - Szenenbild: `bilder/kapKK/kKK_NN_name.webp`. Lösungsbild (Auflösung nach dem Rätsel): `bilder/kapKK/kKK_NNb_name.webp` – der Generator (`tools/erzeugen/k01.py`, `k02.py`) findet es automatisch; fehlt es, bleibt das Szenenbild.
