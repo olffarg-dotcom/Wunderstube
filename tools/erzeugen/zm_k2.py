@@ -13,7 +13,7 @@ T[2] = dict(schritte=[stroemung('Tag und Nacht im Flug: Wo geschieht es? Lenke j
   ('Die Sonne wird zu einem Feuerstreif, einem leuchtenden Bogen', 'himmel'),
   ('Bäume wachsen wie Dampfstrahlen, braun, dann grün', 'erde'), ('Große Gebäude steigen auf und schwinden wie Träume', 'erde'),
   ('Weißer Schnee blitzt über die Welt, dann das Grün des Frühlings', 'erde'),
-  ('Die Zeiger auf den Zifferblättern rasen', 'maschine'), ('Ein schwerfälliges Schwanken', 'maschine'), ('Ein Brummen', 'maschine')],
+  ('Die Zeiger auf den Zifferblättern rasen', 'maschine'), ('Der Sattel schwankt schwerfällig', 'maschine'), ('Die Maschine brummt', 'maschine')],
   '† Sonne und Mond gehören an den Himmel, Bäume, Häuser und Schnee auf die Erde.', tempo=1)])
 T[3] = dict(schritte=[
  suchbild('Im Hagel: Finde die sechs Dinge.', [
@@ -30,7 +30,7 @@ T[4] = dict(schritte=[
   [], [4, 4], '† Was es trägt, gehört zur Kleidung – Haar, Ohren, Mund und Augen zum Kopf.'),
  wahl('Was tat der Zeitreisende, als die kleinen Hände nach der Maschine tasteten?', 'Er schraubte die kleinen Hebel ab und steckte sie in die Tasche',
   ['Er setzte sich in den Sattel', 'Er schob die Maschine ins Gebüsch'], '† Ohne Hebel kann niemand mit der Maschine fahren.'),
- leiste('Die erste Verständigung: Lege die Reihenfolge.',
+ leiste('Die erste Verständigung: Erst zeigt er, vom Nahen zum Fernen. Dann antworten die kleinen Leute. Sie schmücken ihn und nehmen ihn mit. Lege die Reihenfolge.',
   ['Er zeigt auf die Maschine und auf sich.', 'Er zeigt auf die Sonne.', 'Ein Geschöpf ahmt den Donner nach.', 'Man hängt ihm eine Blumenkette um.', 'Man führt ihn an der Sphinx vorbei in eine große Halle.'],
   [], '† Erst die Zeichen, dann die Blumen, zuletzt die Halle.')])
 # Tippflächen nach dem echten Bild zm02_03_die-weisse-sphinx (Prozent, Rechtecke um die ganzen Gegenstände)

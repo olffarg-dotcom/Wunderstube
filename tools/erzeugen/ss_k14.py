@@ -13,7 +13,7 @@ T[3] = dict(schritte=[
  abfolge('Der Überfall: Merke dir die Geräusche der Nacht, wie Droll und Frank sie hörten.',
   ['👣 Fußgetrampel vieler Menschen', '🗣 Stimmen der erwachenden Gefährten', '📣 Das Kriegsgeheul', '💥 Revolverschüsse', '🙌 Der hundertstimmige Siegesruf'], [5],
   '† Erst die Schritte, dann das Erwachen, dann Geheul und Schüsse, zuletzt der Siegesruf.'),
- wahl('Was folgert Droll aus den Schüssen?', 'Es waren nur Revolver – die Utahs schossen nicht, sie wollen die Weißen lebendig fangen.', ['Alle sind tot', 'Die Weißen haben gesiegt'], '† Wer hat geschossen – und wer nicht?')])
+ wahl('Droll hat genau hingehört: Kein einziges Gewehr war dabei. Was folgert er aus den Schüssen?', 'Es waren nur Revolver – die Utahs schossen nicht, sie wollen die Weißen lebendig fangen.', ['Alle sind tot', 'Die Weißen haben gesiegt'], '† Wer hat geschossen – und wer nicht?')])
 T[4] = dict(schritte=[ue('Frank ist empört. Beruhige ihn wie Droll.', 'Hobble-Frank', [
   ('»Wir sind geflohen wie Hasen!«', '»Hätten wir uns auf die Utahs geworfen, wären wir nur mitgefangen worden.«', ['»Gegen dreihundert kann man nichts machen, also lassen wir sie.«', '»Die anderen sind selbst schuld.«'], '»Aber vielleicht sind sie tot!«'),
   ('»Vielleicht sind sie alle tot!«', '»Es fielen nur Revolverschüsse – die Gefährten leben.«', ['»Dann ist es eben so.«', '»Die anderen sind selbst schuld.«'], '»Und was nützt uns das?«'),

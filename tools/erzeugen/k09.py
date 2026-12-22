@@ -46,7 +46,7 @@ S[6] = dict(schritte=[
  dict(mechanik='abfolge', aufgabe='Die Bildnisse in Nemos Zimmer: Merke dir die Namen in ihrer Reihenfolge.', wort='Namen',
       bewegungen=['Kosciuszko', 'Botzaris', 'O’Connell', 'Washington', 'Manin', 'Lincoln', 'John Brown'], runden=[3, 5, 7], anzeigeMs=1100,
       tipps=['† Kosciuszko, Botzaris, O’Connell, Washington, Manin, Lincoln, John Brown.']),
- leiste('Der Abend der Flucht: Ordne, was geschieht. Eine Karte geschieht nicht.',
+ leiste('Der Abend der Flucht: Zuerst sieht Arronax nach dem Kurs. Ordne, was geschieht. Eine Karte geschieht nicht.',
   ['Zweimal prüft Arronax den Kompass: immer nördlich.', 'Um sieben steht er vom Essen auf.', 'Im leeren Zimmer Nemos sieht er die Bildnisse.',
    'Acht Uhr schlägt es, er stürzt hinaus.', 'Seestiefel, Ottermütze, Byssusrock mit Robbenfell.', 'In der dunklen Bibliothek wartet er auf das Zeichen.',
    'Die Schraube steht still, ein leichter Stoß: Der Nautilus liegt auf dem Grund.'],

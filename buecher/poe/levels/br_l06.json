@@ -97,7 +97,7 @@
   },
   {
    "mechanik": "sortieren-b",
-   "aufgabe": "Beschreibung oder Kartenhalter? Lege jede Karte auf den Brief, zu dem sie gehört.",
+   "aufgabe": "Beschreibung oder Kartenhalter? Der Präfekt sucht einen sauberen Brief ans Königshaus mit vornehmem Siegel. Im Kartenhalter ist alles anders, nur die Größe passt. Ordne die Karten zu.",
    "tafeln": [
     {
      "id": "praefekt",

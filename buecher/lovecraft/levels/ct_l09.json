@@ -11,7 +11,7 @@
  "schritte": [
   {
    "mechanik": "sortieren-c",
-   "aufgabe": "Bringe Thurstons Reise in die richtige Reihenfolge.",
+   "aufgabe": "Thurston fährt mit dem Zug nach San Francisco und dann mit dem Schiff über das Meer. Johansens alte Heimat ist Oslo. Bringe die Reise in die richtige Reihenfolge.",
    "plaetze": [
     {
      "id": "g1",

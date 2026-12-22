@@ -40,7 +40,7 @@ T[4] = dict(schritte=[
    ('Rock staubig und schmutzig', 'kleid'), ('Ärmel grün beschmiert', 'kleid'),
    ('hinkt wie ein fußwunder Wanderer', 'gang'), ('keine Schuhe, nur zerrissene Socken', 'gang')],
   ['ein neuer Hut†'], [3, 5], '† Kopf, Kleidung, Füße: Alles an ihm ist mitgenommen – nichts ist neu.'),
- leiste('Was tat der Zeitreisende nach seinem Eintritt? Lege die Reihenfolge.',
+ leiste('Was tat der Zeitreisende nach seinem Eintritt? Er brachte kein Wort heraus und musste erst trinken. Zum Essen kam er sauber zurück. Lege die Reihenfolge.',
   ['Er zeigt stumm auf den Wein.', 'Er trinkt ein Glas Sekt.', 'Er geht sich waschen und umziehen.', 'Er isst Hammelbraten mit dem Hunger eines Landstreichers.', 'Er führt alle ins Rauchzimmer.'],
   [], '† Erst trinken, dann waschen, dann essen – erzählt wird erst danach.'),
  wahl('Was verlangte er, bevor er erzählte?', 'Dass niemand ihn unterbricht', ['Dass niemand darüber schreibt', 'Dass alle bis zum Morgen bleiben'],

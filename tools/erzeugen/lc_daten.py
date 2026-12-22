@@ -24,7 +24,7 @@ CT, FA, DU, IN = {}, {}, {}, {}
 CT[1] = dict(schritte=[suchbild('Was lag in dem verschlossenen Kasten? Finde fünf Dinge.', [
   ('Flachrelief aus Ton', 48, 58, 9), ('Schlüsselring', 20, 78, 7), ('Dickes Manuskript', 76, 62, 10), ('Stapel Zeitungsausschnitte', 25, 60, 9), ('Lose Notizzettel', 62, 80, 9)], [],
   '† Alles liegt im Kasten oder dicht davor auf dem Schreibtisch.', fehl=SUCH)])
-CT[2] = dict(schritte=[reihe('Bringe Wilcox’ Geschichte in die richtige Reihenfolge.', [
+CT[2] = dict(schritte=[reihe('Wilcox blieb aus, weil er krank wurde: Tagelang lag er im Fieber. Bringe seine Geschichte in die richtige Reihenfolge.', [
   'Nachts bebt leicht die Erde', 'Wilcox träumt und formt das Relief', 'Er zeigt dem Professor die feuchte Tafel', 'Er kommt täglich und erzählt seine Träume',
   'Er liegt im Fieber und redet von einem riesigen Ding', 'Das Fieber ist fort, und er weiß von nichts mehr'],
   '† Der Ton war noch feucht, als der Professor ihn sah. Der Traum kam also in der Nacht davor.')])
@@ -51,11 +51,11 @@ CT[7] = dict(schritte=[ue('Widerlege Thurstons Verdacht gegen Wilcox.', 'Thursto
   '† Achte darauf, was wirklich etwas über Wilcox’ Ehrlichkeit sagt.', anzeige='Thurstons Urteil†', stufen=('misstrauisch†', 'nachdenklich†', 'von Wilcox’ Ehrlichkeit überzeugt†'),
   reaktion='† Das überzeugt Thurston nicht.', feste='An den Kult selbst glaubt Thurston noch nicht')])
 CT[8] = dict(schritte=[tafeln('Füge zusammen, was am selben Tag geschah.', [
-  ('1. März', ['Die *Alert* läuft nach dem Erdbeben in großer Eile aus', 'Wilcox zeigt dem Professor das feuchte Relief']),
+  ('1. März', ['Ein Erdbeben und ein Sturm erschüttern das Meer', 'Wilcox zeigt dem Professor das feuchte Relief']),
   ('23. März', ['Seeleute betreten eine unbekannte Insel', 'Wilcox fällt ins Fieber']),
   ('2. April', ['Ein Sturm wirft Johansens Schiff umher', 'Wilcox ist plötzlich gesund'])],
   '† Denk an den Bildhauer Wilcox aus Kapitel 1: erst das Relief, dann das Fieber, dann die plötzliche Heilung.')])
-CT[9] = dict(schritte=[reihe('Bringe Thurstons Reise in die richtige Reihenfolge.', [
+CT[9] = dict(schritte=[reihe('Thurston fährt mit dem Zug nach San Francisco und dann mit dem Schiff über das Meer. Johansens alte Heimat ist Oslo. Bringe die Reise in die richtige Reihenfolge.', [
   'Mit dem Zug nach San Francisco', 'Gerüchte in Dunedin, dem Heimathafen der *Alert*', 'In Auckland erfährt er Johansens neue Adresse', 'Im Museum von Sydney steht die Figur',
   'Über London nach Oslo', 'Johansens Witwe gibt ihm ein Manuskript'],
   '† Von Amerika geht es übers Meer nach Neuseeland, dann nach Australien und zuletzt nach Europa.')])
@@ -103,7 +103,7 @@ FA[10] = dict(schritte=[kurs('Führe die Männer vom Hof in Sicherheit.', 7, 10,
   [(3, 9, 'Hintertür'), (4, 4, 'Brücke über den Bach'), (1, 0, 'Hoch gelegene Weide')],
   sperren(('B', 'Brunnen', [(4, 8), (4, 9)]), ('S', 'Leuchtende Scheune', [(1, 6), (2, 6), (1, 7), (2, 7)]), ('O', 'Obstbäume', [(4, 6), (5, 6), (4, 7), (3, 5), (1, 2), (2, 2), (3, 2)])),
   4, '† Die Obstbäume stehen auch vor der Brücke. Dort müsst ihr einen Bogen machen.', '† Hof frei gezeichnet'),
- wahl('Ammi blickt als Einziger noch einmal zurück. Was sieht er?', 'Ein kleiner Rest der Farbe steigt auf und sinkt zurück in den Brunnen.', ['Nahum winkt am Fenster.', 'Der Stein liegt wieder im Garten.'],
+ wahl('Die Farbe ist zum Himmel gefahren. Ammi blickt als Einziger noch einmal zurück: Etwas Schwaches steigt am Brunnen auf und sinkt wieder hinein. Was hat er gesehen?', 'Ein kleiner Rest der Farbe ist noch da.', ['Den toten Nahum.†', 'Den Stein vom Himmel.†'],
   '† Nicht alles von der Farbe ist fortgeflogen.', aufgabe='Die Farbe ist zum Himmel gefahren.')])
 
 # ---------------------------------------------------------------- Das Grauen von Dunwich (Zwillingsbruder bis Level 13 verdeckt halten)
@@ -116,7 +116,7 @@ DU[2] = dict(schritte=[reihe('Wilbur wächst viel zu schnell. Bringe seine Jahre
   'Er sieht aus wie zehn, mit gut drei Jahren', 'Er sieht aus wie fünfzehn, mit viereinhalb Jahren'], '† Achte auf Wilburs echtes Alter, nicht darauf, wie alt er aussieht.')])
 DU[3] = dict(schritte=[tafeln('Bei den Whateleys stimmt etwas nicht. Ordne die Hinweise.', [
   ('Das stimmt mit dem Haus nicht', ['Alle oberen Fenster sind vernagelt', 'Es stampft im Obergeschoss', 'Es riecht wie bei den Steinkreisen']),
-  ('Das stimmt mit dem Vieh nicht', ['Er kauft immer neue Kühe, aber die Herde wächst nie', 'Er bezahlt mit uralten Goldstücken', 'Die Tiere sind blutarm und haben seltsame Wunden'])],
+  ('Das stimmt mit dem Vieh nicht', ['Er kauft immer neue Kühe, aber die Herde wächst nie', 'Er bezahlt die Kühe mit uralten Goldstücken', 'Die Tiere sind blutarm und haben seltsame Wunden'])],
   '† Zum Vieh gehört auch, womit der Alte es bezahlt.')])
 DU[4] = dict(schritte=[abfolge('Der Alte gibt Wilbur letzte Anweisungen. Merke dir die Reihenfolge.', [
   'Mach mehr Platz', 'Öffne die Tore mit dem langen Gesang', 'Such ihn auf Seite 751', 'Füttere es regelmäßig', 'Lass es nicht zu schnell wachsen'], [3, 5],
@@ -130,8 +130,8 @@ DU[6] = dict(schritte=[suchbild('Wer war nachts im Lesesaal? Finde fünf Dinge.'
   ('Offenes Fenster', 74, 28, 11), ('Leerer Segeltuchsack', 78, 60, 8), ('Umgestürzter Stuhl', 24, 74, 9), ('Revolver, der nicht losging', 50, 84, 7), ('Wachhund', 46, 58, 10)], [],
   '† Der Eindringling kam von draußen. Sieh beim Fenster nach, dann auf dem Boden.', fehl=SUCH)])
 DU[7] = dict(schritte=[tafeln('Zwei Zeugen, zwei Berichte. Wer hat was gesehen?', [
-  ('Luther sah es auf der Straße', ['Büsche sind weggedrückt wie von einem Haus', 'Runde Abdrücke, groß wie Fassböden', 'In jedem Abdruck Linien wie Palmblätter']),
-  ('Chauncey sah es bei den Höfen', ['Das alte Haus ist in die Luft geflogen', 'Klebriges Zeug tropft vom Fußboden', 'Auf der Weide fehlt die Hälfte der Kühe'])],
+  ('Luther sah es auf der Straße', ['Viel mehr Abdrücke, als vier Füße machen könnten', 'Runde Abdrücke, groß wie Fassböden', 'In jedem Abdruck Linien wie Palmblätter']),
+  ('Chauncey sah es bei den Höfen', ['Das alte Haus ist in die Luft geflogen', 'Steinmauern liegen umgekippt', 'Auf der Weide fehlt die Hälfte der Kühe'])],
   '† Luther fand die Spur im Schlamm der Straße. Chauncey war bei den Höfen.')])
 DU[8] = dict(schritte=[reihe('Bringe die Tage in die richtige Reihenfolge.', [
   'Das Haus der Whateleys zerplatzt', 'Luther findet die Spuren', 'Fryes Scheune stürzt ein', 'Neue Spuren führen auf den Sentinel Hill und zurück',
@@ -163,7 +163,7 @@ DU[12] = dict(schritte=[suchbild('Alle starren zum Gipfel hinauf. Finde fünf Di
 DU[13] = dict(schritte=[abfolge('Was geschieht auf dem Hügel? Merke dir die Reihenfolge.', [
   'Die drei heben die Arme', 'Die Ziegenmelker pfeifen wild', 'Das Sonnenlicht wird schwach', 'Der Himmel wird purpurn', 'Eine Stimme ruft vom Altarstein', 'Ein Blitz schlägt in den Stein'], [2, 4, 6],
   '† Erst wird es dunkler und dunkler, dann kommt die Stimme, ganz zuletzt der Blitz.'),
- wahl('Was war das unsichtbare Ding?', 'Wilburs Zwillingsbruder.', ['Der Geist des alten Whateley.', 'Ein Tier aus dem Zoo von Arkham.'],
+ wahl('»VATER! VATER!«, brüllt das Ding vom Berg. Der alte Whateley hatte einst prophezeit, dass ein Kind von Lavinia dort oben nach seinem Vater rufen würde. Was war das unsichtbare Ding?', 'Wilburs Zwillingsbruder.', ['Der Geist des alten Whateley.', 'Ein Tier aus dem Zoo von Arkham.'],
   '† Denk daran, wen Lavinia damals auf die Welt brachte und wer im vernagelten Haus wuchs.', aufgabe='Armitage kennt die Antwort.')])
 
 # ---------------------------------------------------------------- Schatten über Innsmouth (Abstammung bis Level 15 verdeckt halten)
@@ -193,7 +193,7 @@ IN[7] = dict(schritte=[ue('Bring Zadok zum Erzählen.', 'Zadok', [
   ('Siehst du das Riff da draußen?†', 'Ja. Was hat dort angefangen?', ['Ich sehe nur Wasser.', 'Schönes Wetter heute.'], '† Zadok beginnt zu erzählen.')],
   '† Zadok hat Angst und möchte ernst genommen werden.', anzeige='Zadok†', stufen=('schweigt†', 'murmelt†', 'erzählt†'), reaktion='† Zadok brummt und sieht sich um.')])
 IN[8] = dict(schritte=[reihe('Bringe Zadoks Bericht in die richtige Reihenfolge.', [
-  'Obed sieht auf der Insel das seltsame Gold', 'Walakea verrät ihm das Geheimnis', 'Obed kauft Gold ein und gründet die Raffinerie', 'Die Insel ist plötzlich menschenleer',
+  'Obed sieht auf der Insel das seltsame Gold', 'Walakea verrät ihm das Geheimnis', 'Obed kauft auf der Insel Gold ein', 'Die Insel ist plötzlich menschenleer',
   'Obed rudert nachts zum Teufelsriff und singt', 'In Innsmouth gibt es wieder Fisch und Gold'], '† Erst als es auf der Insel nichts mehr zu holen gab, fuhr Obed zum Riff.')])
 IN[9] = dict(schritte=[suchbild('Was sah Zadok als Junge vom Dach aus? Finde fünf Dinge.', [
   ('Schiffsfernrohr', 30, 66, 11), ('Teufelsriff', 56, 40, 10), ('Obeds Ruderboot', 78, 52, 8), ('Aufgehender Mond', 80, 22, 9), ('Gestalt, die ins Wasser taucht', 36, 46, 6)], [],
@@ -213,7 +213,7 @@ IN[14] = dict(schritte=[kurs('Aus der Stadt hinaus, die alten Gleise entlang!', 
   [(5, 9, 'Alter Bahnhof'), (3, 6, 'Überdachte Brücke'), (1, 3, 'Damm im Sumpf'), (4, 0, 'Einschnitt voller Büsche')],
   sperren(('S', 'Die Schlucht', [(4, 7), (5, 7), (6, 7), (2, 6), (1, 6)]), ('M', 'Sumpfland', [(2, 3), (2, 4), (0, 4), (0, 2)]), ('R', 'Bewachte Straße nach Rowley', [(3, 1), (3, 2), (5, 2), (6, 2)])),
   4, '† Über die Schlucht kommst du nur auf der Brücke. Danach bleib links und geh oben zum Einschnitt.', '† Strecke frei gezeichnet'),
- wahl('Der Reisende sieht die Wesen auf der Straße. Wo hat er solche Gestalten schon einmal gesehen?', 'Auf dem goldenen Diadem in Newburyport.', ['Im Zoo von Boston.', 'In einem Buch des Ladenjungen.'],
+ wahl('Halb Fisch, halb Frosch, so hüpfen die Wesen über die Straße. Wo hat er solche Gestalten schon einmal gesehen?', 'Auf dem goldenen Diadem in Newburyport.', ['Im Zoo von Boston.', 'In einem Buch des Ladenjungen.'],
   '† Denk an das Museum vom Anfang der Reise.', aufgabe='Aus den Brombeerranken blickt er auf die Straße.')])
 IN[15] = dict(schritte=[reihe('Bringe die Familie in die richtige Reihenfolge, die Ältesten zuerst.', [
   'Kapitän Obed Marsh', 'Seine Tochter, in Frankreich erzogen', 'Großmutter Eliza', 'Die Mutter', 'Der Reisende'], '† Fang beim Kapitän an und geh eine Generation nach der anderen weiter.')])

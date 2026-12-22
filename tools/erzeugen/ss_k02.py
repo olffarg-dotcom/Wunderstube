@@ -19,7 +19,7 @@ T[3] = dict(schritte=[
   ['Haben wir uns schon gesehen?', 'Wart Ihr schon am Missouri?', 'Auch nicht in Fort Sully?', 'Darf ich Euren Namen erfahren?', '»Behaltet Euren Namen für Euch, ich mag ihn nicht haben.«'], [],
   '† Erst die allgemeine Frage, dann die Orte, dann der Name – und zuletzt Drolls Spott.'),
  wahl('Droll begrüßt die beiden Bären. In welcher Sprache?', 'Spanisch', ['Englisch', 'Deutsch'], '† Die Tonkawa verstehen sie besser als Englisch.')])
-T[4] = dict(schritte=[brett('Was der Heizer gehört hat: Lege jede Karte zu der Person, um die es geht.',
+T[4] = dict(schritte=[brett('Der Heizer hat gehört: Butlers Geld steckt in einem Messer, Tom hat das Geld seiner Leute, Droll zahlt in Gold. Um wen geht es?',
   [('butler', 'Butler'), ('tom', 'Tom'), ('droll', 'Droll')],
   [('Ingenieur, Vater des geretteten Mädchens', 'butler'), ('Bringt seinem Bruder in Kansas das Geld für Vieh und Getreide', 'butler'), ('Neuntausend Dollar in Papier', 'butler'),
    ('Im hohlen Griff eines alten Bowiemessers', 'butler'), ('Hat Geld für seine Rafters', 'tom'), ('Seine Leute fällen Bäume am Black-bear-Fluss', 'tom'),
@@ -46,7 +46,7 @@ T[8] = dict(schritte=[
    ('Der Heizer hatte mit dem Cornel getrunken und im Salon Fenster geputzt', 'leck'), ('Die Tramps waren zuerst an Land', 'flucht'), ('Ein großes Boot war hinten losgeschnitten', 'flucht')],
   '† Bohrer und Heizer gehören zum Leck, Fenster und Messer zum Diebstahl, das Boot zur Flucht.', art=St),
  wahl('Wer ist der Täter?', 'Der Cornel', ['Der Heizer', 'Ein Matrose'], '† Der Heizer hat nur geholfen. »Fragt den Heizer!«, ruft der alte Bär.'),
- wahl('Wer nimmt bei Tagesanbruch die Fährte auf?', 'Old Firehand, Tom, Droll und Fred', ['Der Kapitän und Butler', 'Nur die beiden Bären'], '† Die beiden Tonkawa sind schon voraus; die vier folgen bei Tagesanbruch.')])
+ wahl('Die Tramps wollen auch Toms Geld. Wer nimmt bei Tagesanbruch die Fährte auf?', 'Old Firehand, Tom, Droll und Fred', ['Der Kapitän und Butler', 'Nur die beiden Bären'], '† Die beiden Tonkawa sind schon voraus; die vier folgen bei Tagesanbruch.')])
 tippflaechen(T[7],
   [('Der alte Bär mit offenen Augen', [(27, 72, 55, 88), (50, 78, 88, 92)])],
   [('die Laterne am Heck', (39, 7, 48, 16)), ('die Laterne am Bug', (79, 32, 87, 41)), ('der Ausguck an der Reling', (23, 25, 36, 40)), ('der Offizier', (54, 36, 70, 60)), ('ein Schläfer', (8, 47, 50, 57))])

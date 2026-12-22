@@ -18,7 +18,7 @@ T[2] = dict(schritte=[
    (5, 2, 'S', 'Starke Strömung†'), (5, 3, 'S', 'Starke Strömung†'), (1, 2, 'T', 'Tiefe Stelle†'), (2, 3, 'T', 'Tiefe Stelle†'),
    (3, 5, 'T', 'Tiefe Stelle†'), (2, 6, 'T', 'Tiefe Stelle†'), (5, 5, 'S', 'Starke Strömung†')],
   3, '† Bleib nah am Ufer, bis du auf ihrer Höhe bist, dann geh hinüber und im Bogen zurück.', '† Fluss frei gezeichnet'),
- wahl('Was schenkte sie ihm am Nachmittag?', 'Eine große Blumengirlande, eigens für ihn gemacht', ['Eine Frucht', 'Ein Streichholz'],
+ wahl('Die kleinen Leute schmückten einander gern mit Blumen. Was schenkte die Gerettete ihm am Nachmittag?', 'Eine große Blumengirlande, eigens für ihn gemacht', ['Eine Frucht', 'Ein Streichholz'],
   '† Die kleinen Leute schmückten sich gern mit Blumen.')])
 T[3] = dict(schritte=[
  blitzbild('Das Wesen ist auf der sonnigen Fläche kurz zu sehen. Präge dir ein, wie es aussieht.', 'Präge dir das weiße Wesen ein.',
