@@ -1,0 +1,119 @@
+{
+ "id": "je07_l03",
+ "kapitel": 7,
+ "kapitelTitel": "Der Schrei in der Nacht",
+ "level": 3,
+ "titel": "Wer steckt unter dem Hut?",
+ "buch": "Jane Eyre (Charlotte Brontë)",
+ "bild": "buecher/jane-eyre/bilder/je07_03_wer-steckt-unter-dem-hut.webp",
+ "szene": "„Stehen Sie auf und gehen Sie“, murmelt die Alte. Aber ich gehe nicht. Ich schaue genau hin. Der Feuerschein fällt auf ihre Hand. Das ist keine alte Hand! Sie ist glatt und kräftig. Am kleinen Finger blitzt ein breiter Ring mit einem Stein. Den kenne ich doch! Dann die Stimme, die plötzlich ganz anders klingt. Unter dem roten Mantel schaut ein Männerstiefel hervor. Der große Hut sitzt viel zu tief. „Na, Jane, erkennen Sie mich?“, fragt sie. Die Schnur ist verknotet. „Zerreißen Sie sie, Sir“, sage ich.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Woran verrät sich die Verkleidung? Finde fünf Hinweise.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "Kräftige Hand",
+     "x": 58.0,
+     "y": 48.5,
+     "r": 5.4,
+     "flaechen": [
+      {
+       "x": 48,
+       "y": 45.5,
+       "w": 20,
+       "h": 6.1
+      },
+      {
+       "x": 48,
+       "y": 52,
+       "w": 7,
+       "h": 5
+      }
+     ]
+    },
+    {
+     "id": "z2",
+     "name": "Ring",
+     "x": 58.8,
+     "y": 54.2,
+     "r": 3.2,
+     "flaechen": [
+      {
+       "x": 55.6,
+       "y": 52,
+       "w": 6.4,
+       "h": 4.5
+      }
+     ]
+    },
+    {
+     "id": "z3",
+     "name": "Stiefel unter dem Mantel†",
+     "x": 24.0,
+     "y": 90.5,
+     "r": 15.1,
+     "flaechen": [
+      {
+       "x": 5,
+       "y": 82,
+       "w": 38,
+       "h": 17
+      }
+     ]
+    },
+    {
+     "id": "z4",
+     "name": "Verknotete Schnur",
+     "x": 63.2,
+     "y": 33.5,
+     "r": 7.8,
+     "flaechen": [
+      {
+       "x": 55.5,
+       "y": 26.5,
+       "w": 15.5,
+       "h": 14.0
+      }
+     ]
+    },
+    {
+     "id": "z5",
+     "name": "Tief sitzender Hut",
+     "x": 67.0,
+     "y": 15.8,
+     "r": 13.8,
+     "flaechen": [
+      {
+       "x": 45,
+       "y": 8,
+       "w": 44,
+       "h": 15.5
+      }
+     ]
+    }
+   ],
+   "stoerer": [],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Hier ist nichts Gesuchtes.",
+   "tipps": [
+    "† Schau von oben nach unten: Hut, Hals, Hand, Fuß."
+   ],
+   "notiz": "»Nun, Jane, kennen Sie mich?«, fragt Mr. Rochester. Den anderen Damen hat er als Wahrsagerin tüchtig etwas vorgemacht. Jane verspricht, ihm zu verzeihen, falls sie selbst nichts allzu Dummes gesagt hat. Sie hat gut aufgepasst."
+  }
+ ],
+ "aufloesung": "Mr. Rochester warf Hut und Mantel weg. „Gut gespielt, oder?“ „Das war nicht ganz fair, Sir“, sagte ich. Da fiel mir der Gast ein. „Ein Mr. Mason aus Jamaika ist hier.“ Sein Lächeln erstarrte. Er wurde weiß wie Asche und hielt sich an mir fest. „Jane, das ist ein Schlag für mich!“",
+ "belohnung": {
+  "ep": 210,
+  "perlen": 21,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Verkleiden",
+  "text": "Gesicht und Kleider kann man verändern. Hände, Gang und Stimme verraten einen aber oft. Darum schauen gute Detektive zuerst auf die Hände."
+ },
+ "bildLoesung": "buecher/jane-eyre/bilder/je07_03b_mr-rochester.webp"
+}

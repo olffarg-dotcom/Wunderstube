@@ -1,0 +1,85 @@
+{
+ "id": "je11_l04",
+ "kapitel": 11,
+ "kapitelTitel": "Allein im Moor",
+ "level": 4,
+ "titel": "Am Kreuzweg",
+ "buch": "Jane Eyre (Charlotte Brontë)",
+ "bild": "buecher/jane-eyre/bilder/je11_04_am-kreuzweg.webp",
+ "szene": "Nach zwei Tagen setzt mich der Kutscher ab. Weiter reicht mein Geld nicht. Hier ist kein Dorf, nur ein weißer Wegweiser mit vier Armen, mitten im Moor. Die Kutsche ist schon weit weg, da erschrecke ich: Mein Bündel liegt noch darin! Jetzt habe ich gar nichts mehr. Ich kenne hier niemanden, und die nächste Stadt ist zehn Meilen entfernt. Also gehe ich hinein ins Moor. Bei einem Felsen wächst das Heidekraut ganz hoch. Dort lege ich mich hin und decke mich mit meinem Schal zu. Über mir funkeln die Sterne. Die Nacht ist warm, und ich fürchte mich nicht.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was geschieht am Kreuzweg?",
+   "frage": "Was hat Jane in der Kutsche vergessen?",
+   "optionen": [
+    {
+     "text": "ihr Bündel",
+     "richtig": true
+    },
+    {
+     "text": "ihren Schal"
+    },
+    {
+     "text": "ihre Schuhe"
+    }
+   ],
+   "tipps": [
+    "† Es liegt noch in der Kutsche."
+   ],
+   "notiz": "Ein kleines Mädchen will kalten Brei in den Schweinetrog kippen. »Willst du mir das nicht geben?«, bittet Jane. Sie bekommt ihn. An diese Tage denkt sie später nicht gern zurück."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was geschieht am Kreuzweg?",
+   "frage": "Was steht am Kreuzweg?",
+   "optionen": [
+    {
+     "text": "ein weißer Wegweiser",
+     "richtig": true
+    },
+    {
+     "text": "ein Gasthaus"
+    },
+    {
+     "text": "eine Kirche"
+    }
+   ],
+   "tipps": [
+    "† Er hat vier Arme."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was geschieht am Kreuzweg?",
+   "frage": "Wo schläft Jane?",
+   "optionen": [
+    {
+     "text": "im Heidekraut am Felsen",
+     "richtig": true
+    },
+    {
+     "text": "in einer Scheune"
+    },
+    {
+     "text": "unter der Kutsche"
+    }
+   ],
+   "tipps": [
+    "† Es wächst dort ganz hoch."
+   ]
+  }
+ ],
+ "aufloesung": "Am nächsten Tag lief ich in ein Dorf und fragte nach Arbeit. Niemand hatte welche. Ich wollte mein Halstuch gegen ein Brötchen tauschen, doch die Frau im Laden schüttelte den Kopf. Ein Bauer gab mir ein Stück von seinem Brot. Dann regnete es, und ich hatte wieder keinen Platz zum Schlafen.",
+ "belohnung": {
+  "ep": 250,
+  "perlen": 25,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Das Moor",
+  "text": "Ein Moor ist nasser, weicher Boden. Aus alten Pflanzen wird dort in Tausenden Jahren Torf. Früher hat man ihn getrocknet und im Ofen verbrannt. Heute schützt man Moore, weil sie viel Kohlenstoff speichern und so dem Klima helfen."
+ },
+ "bildLoesung": "buecher/jane-eyre/bilder/je11_04b_im-heidekraut.webp"
+}

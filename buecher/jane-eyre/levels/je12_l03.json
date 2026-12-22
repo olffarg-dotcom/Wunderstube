@@ -1,0 +1,85 @@
+{
+ "id": "je12_l03",
+ "kapitel": 12,
+ "kapitelTitel": "Moorhouse",
+ "level": 3,
+ "titel": "Ein falscher Name",
+ "buch": "Jane Eyre (Charlotte Brontë)",
+ "bild": "buecher/jane-eyre/bilder/je12_03_ein-falscher-name.webp",
+ "szene": "„Jane Elliott ist nicht mein richtiger Name“, sage ich beim Tee. „Den wahren verrate ich nicht. Niemand soll mich finden.“ „Dann behalten Sie Ihr Geheimnis!“, ruft Diana. St. John verspricht mir Arbeit zu suchen. Ein Monat vergeht. Diana und Mary müssen bald fort. Sie sind Gouvernanten in einer großen Stadt. Da frage ich St. John noch einmal. „Es ist nichts Feines“, sagt er. „Ich habe im Dorf Morton eine Schule für Jungen. Nun will ich eine für Mädchen aufmachen. Wollen Sie dort Lehrerin sein? Sie bekommen dreißig Pfund im Jahr und ein Häuschen.“ „Ja, von ganzem Herzen!“, sage ich.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Wie geht es mit Jane weiter?",
+   "frage": "Warum benutzt Jane einen falschen Namen?",
+   "optionen": [
+    {
+     "text": "Niemand soll sie finden.",
+     "richtig": true
+    },
+    {
+     "text": "Er klingt schöner."
+    },
+    {
+     "text": "Sie hat ihren vergessen."
+    }
+   ],
+   "tipps": [
+    "† Sie hat ein Geheimnis."
+   ],
+   "notiz": "Der Onkel hat den Geschwistern nur dreißig Pfund hinterlassen, zusammen. Davon sollen sie sich Trauerringe kaufen. »Amen! Wir haben noch zu leben«, sagt Diana."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Wie geht es mit Jane weiter?",
+   "frage": "Was wird Jane in Morton?",
+   "optionen": [
+    {
+     "text": "Lehrerin",
+     "richtig": true
+    },
+    {
+     "text": "Köchin"
+    },
+    {
+     "text": "Schneiderin"
+    }
+   ],
+   "tipps": [
+    "† St. John will eine Schule für Mädchen aufmachen."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Wie geht es mit Jane weiter?",
+   "frage": "Was bekommt sie außer dem Geld?",
+   "optionen": [
+    {
+     "text": "ein Häuschen",
+     "richtig": true
+    },
+    {
+     "text": "ein Pferd"
+    },
+    {
+     "text": "eine Kutsche"
+    }
+   ],
+   "tipps": [
+    "† Darin kann sie wohnen."
+   ]
+  }
+ ],
+ "aufloesung": "Dann kam ein Brief. „Unser Onkel John ist tot“, sagte St. John. Alle drei lächelten traurig. Sie hatten ihn nie gesehen. Er hatte sich vor langer Zeit mit ihrem Vater gestritten. Sein ganzes Geld, zwanzigtausend Pfund, bekam nun jemand anderes aus der Familie. Am nächsten Tag zog ich nach Morton.",
+ "belohnung": {
+  "ep": 260,
+  "perlen": 26,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Schule für Mädchen",
+  "text": "Auf dem Land gab es damals oft nur eine Schule für Jungen, manchmal gar keine. Erst 1880 mussten in England alle Kinder von fünf bis zehn Jahren zur Schule gehen."
+ },
+ "bildLoesung": "buecher/jane-eyre/bilder/je12_03b_der-brief.webp"
+}

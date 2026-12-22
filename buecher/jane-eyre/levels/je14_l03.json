@@ -1,0 +1,107 @@
+{
+ "id": "je14_l03",
+ "kapitel": 14,
+ "kapitelTitel": "Heimkehr",
+ "level": 3,
+ "titel": "Der Weg nach Ferndean",
+ "buch": "Jane Eyre (Charlotte Brontë)",
+ "bild": "buecher/jane-eyre/bilder/je14_03_der-weg-nach-ferndean.webp",
+ "szene": "Es regnet, und es wird dunkel. Die letzte Meile gehe ich zu Fuß. Ferndean liegt tief im Wald, von hier sieht man es nicht. Ich gehe durch ein Eisentor zwischen zwei Steinpfeilern. Dahinter führt ein Pfad voller Gras unter alten Bäumen entlang. Er windet sich weiter und weiter. Habe ich mich verlaufen? Endlich kommt ein Gitter. Dann ein Kiesweg, er macht einen Bogen um eine Wiese. Und dahinter ein altes Haus mit Moos an den Mauern. Kein Licht, kein Laut, nur der Regen auf den Blättern. Da öffnet sich langsam die Haustür.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Führe Jane durch den dunklen Wald nach Ferndean.",
+   "breite": 7,
+   "hoehe": 10,
+   "wegpunkte": [
+    {
+     "x": 1,
+     "y": 9,
+     "name": "Eisentor"
+    },
+    {
+     "x": 4,
+     "y": 8,
+     "name": "Graspfad"
+    },
+    {
+     "x": 2,
+     "y": 5,
+     "name": "Alte Bäume"
+    },
+    {
+     "x": 5,
+     "y": 4,
+     "name": "Gitter"
+    },
+    {
+     "x": 2,
+     "y": 2,
+     "name": "Kiesweg"
+    },
+    {
+     "x": 4,
+     "y": 0,
+     "name": "Haustür"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 3,
+     "y": 7,
+     "kurz": "G",
+     "name": "Gestrüpp†"
+    },
+    {
+     "x": 3,
+     "y": 6,
+     "kurz": "G",
+     "name": "Gestrüpp†"
+    },
+    {
+     "x": 2,
+     "y": 7,
+     "kurz": "G",
+     "name": "Gestrüpp†"
+    },
+    {
+     "x": 2,
+     "y": 3,
+     "kurz": "D",
+     "name": "Dichtes Gestrüpp†"
+    },
+    {
+     "x": 3,
+     "y": 3,
+     "kurz": "D",
+     "name": "Dichtes Gestrüpp†"
+    },
+    {
+     "x": 4,
+     "y": 3,
+     "kurz": "D",
+     "name": "Dichtes Gestrüpp†"
+    }
+   ],
+   "zuglimitPuffer": 3,
+   "rasterHinweis": "† Lage frei gezeichnet",
+   "tipps": [
+    "† Durch das Gestrüpp kommst du nicht. Bleib auf dem Weg außen herum."
+   ],
+   "minZuege": 22,
+   "notiz": "»Können hier lebende Wesen sein?«, fragt sich Jane, als sie das Haus im Wald sieht. Hier wollte Mr. Rochester Bertha nicht unterbringen, weil es im feuchten Wald zu ungesund ist. Nun wohnt er selbst darin."
+  }
+ ],
+ "aufloesung": "Ein Mann trat heraus, ohne Hut. Er streckte die Hand aus und fühlte den Regen. Es war Mr. Rochester! Er war noch so stark wie früher, aber sein Gesicht war traurig und verloren. Vorsichtig tastete er sich über die Stufe. Der alte John wollte ihm helfen. „Lass mich!“, sagte er. Ich hielt den Atem an.",
+ "belohnung": {
+  "ep": 270,
+  "perlen": 27,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Moos",
+  "text": "Moos hat keine echten Wurzeln. Es trinkt mit seinen Blättchen und mag es feucht und schattig. Ein Moospolster kann viel mehr Wasser aufsaugen, als es selbst wiegt."
+ },
+ "bildLoesung": "buecher/jane-eyre/bilder/je14_03b_ein-mann-im-regen.webp"
+}

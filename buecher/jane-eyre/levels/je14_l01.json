@@ -1,0 +1,173 @@
+{
+ "id": "je14_l01",
+ "kapitel": 14,
+ "kapitelTitel": "Heimkehr",
+ "level": 1,
+ "titel": "Die Ruine",
+ "buch": "Jane Eyre (Charlotte Brontë)",
+ "bild": "buecher/jane-eyre/bilder/je14_01_die-ruine.webp",
+ "szene": "Nach anderthalb Tagen in der Kutsche laufe ich über die Felder nach Thornfield. Mein Herz klopft. Ob er am Fenster steht? Krähen krächzen über den Bäumen. Da ist schon das Tor mit den zwei Steinkugeln! Ich verstecke mich dahinter und spähe um die Ecke. Aber da ist kein Haus mehr. Nur eine hohe, schwarze Mauer steht noch. Durch die leeren Fensterlöcher sehe ich den Himmel. Das Dach ist weg, die Schornsteine sind umgefallen. Zwischen den Steinen wächst schon Gras. Hier hat es gebrannt, und das ist lange her. Wo ist Mr. Rochester? Lebt er noch?",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Finde fünf Dinge an der Ruine.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "Krähen",
+     "x": 75.5,
+     "y": 3.5,
+     "r": 4.4,
+     "flaechen": [
+      {
+       "x": 70,
+       "y": 1,
+       "w": 11,
+       "h": 5
+      },
+      {
+       "x": 60,
+       "y": 8,
+       "w": 9,
+       "h": 3
+      },
+      {
+       "x": 80,
+       "y": 11.5,
+       "w": 7,
+       "h": 3.5
+      },
+      {
+       "x": 50,
+       "y": 6,
+       "w": 9,
+       "h": 6
+      }
+     ]
+    },
+    {
+     "id": "z2",
+     "name": "Steinkugel am Tor",
+     "x": 6.0,
+     "y": 55.8,
+     "r": 6.0,
+     "flaechen": [
+      {
+       "x": 0,
+       "y": 51.5,
+       "w": 12,
+       "h": 8.5
+      }
+     ]
+    },
+    {
+     "id": "z3",
+     "name": "Leeres Fensterloch",
+     "x": 62.5,
+     "y": 31.0,
+     "r": 6.5,
+     "flaechen": [
+      {
+       "x": 56,
+       "y": 25,
+       "w": 13,
+       "h": 12
+      },
+      {
+       "x": 56,
+       "y": 42,
+       "w": 12,
+       "h": 13.5
+      },
+      {
+       "x": 19,
+       "y": 16.5,
+       "w": 7,
+       "h": 6.5
+      },
+      {
+       "x": 15,
+       "y": 27,
+       "w": 13,
+       "h": 11
+      },
+      {
+       "x": 15,
+       "y": 41,
+       "w": 13,
+       "h": 13
+      }
+     ]
+    },
+    {
+     "id": "z4",
+     "name": "Umgefallener Schornstein",
+     "x": 71.0,
+     "y": 65.0,
+     "r": 14.2,
+     "flaechen": [
+      {
+       "x": 51,
+       "y": 57,
+       "w": 40,
+       "h": 16
+      }
+     ]
+    },
+    {
+     "id": "z5",
+     "name": "Gras zwischen den Steinen",
+     "x": 57.0,
+     "y": 79.0,
+     "r": 8.9,
+     "flaechen": [
+      {
+       "x": 48,
+       "y": 74,
+       "w": 18,
+       "h": 10
+      },
+      {
+       "x": 76,
+       "y": 73.5,
+       "w": 14,
+       "h": 5.5
+      },
+      {
+       "x": 14,
+       "y": 88,
+       "w": 16,
+       "h": 11
+      },
+      {
+       "x": 80,
+       "y": 86,
+       "w": 20,
+       "h": 14
+      }
+     ]
+    }
+   ],
+   "stoerer": [],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Hier ist nichts Gesuchtes.",
+   "tipps": [
+    "† Die Krähen fliegen oben. Die Steinkugel sitzt auf einem Pfeiler."
+   ],
+   "notiz": "»Mit zitternder Freude hatte ich den Blick auf ein stattliches Haus gerichtet: ich sah nur von Rauch geschwärzte Ruinen.« Vor ihrer Hochzeit hatte Jane genau davon geträumt."
+  }
+ ],
+ "aufloesung": "Niemand war da, den ich fragen konnte. Alles war still. Jetzt wusste ich auch, warum keiner meiner Briefe eine Antwort bekommen hatte. Ich rannte zurück zum Gasthaus. Der Wirt musste wissen, was passiert war! Ich hatte große Angst vor seiner Antwort.",
+ "belohnung": {
+  "ep": 270,
+  "perlen": 27,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Pflanzen auf Ruinen",
+  "text": "Der Wind trägt Samen in jede Ritze. Nach einem Brand wachsen zuerst Gras und Kräuter, später Büsche und Bäume. In der Asche stecken Mineralstoffe, die den Pflanzen helfen."
+ },
+ "bildLoesung": "buecher/jane-eyre/bilder/je14_01b_im-torbogen.webp"
+}

@@ -1,0 +1,345 @@
+[
+ {
+  "name": "Jane Eyre",
+  "art": "person",
+  "suche": [
+   "Ich heiße Jane Eyre"
+  ],
+  "text": "Die Hauptfigur. Sie erzählt ihre Geschichte selbst. Sie hat keine Eltern mehr und lebt bei ihrer Tante.",
+  "sucheOriginal": [
+   "Jane Eyre",
+   "Jane"
+  ]
+ },
+ {
+  "name": "Mrs. Reed",
+  "art": "person",
+  "suche": [
+   "meiner Tante",
+   "Mrs. Reed"
+  ],
+  "text": "Janes Tante. Sie behandelt Jane schlechter als ihre eigenen Kinder.",
+  "sucheOriginal": [
+   "Mrs. Reed"
+  ]
+ },
+ {
+  "name": "John Reed",
+  "art": "person",
+  "suche": [
+   "John"
+  ],
+  "text": "Janes Vetter, vierzehn Jahre alt. Er quält sie.",
+  "sucheOriginal": [
+   "John Reed",
+   "John"
+  ]
+ },
+ {
+  "name": "Eliza und Georgiana",
+  "art": "person",
+  "suche": [
+   "Eliza",
+   "Georgiana"
+  ],
+  "text": "Janes Cousinen, die Schwestern von John.",
+  "sucheOriginal": [
+   "Eliza",
+   "Georgiana",
+   "Georgina"
+  ]
+ },
+ {
+  "name": "Bessie",
+  "art": "person",
+  "suche": [
+   "Bessie"
+  ],
+  "text": "Das Kindermädchen in Gateshead. Sie ist oft freundlich zu Jane."
+ },
+ {
+  "name": "Mr. Lloyd",
+  "art": "person",
+  "suche": [
+   "Mr. Lloyd"
+  ],
+  "text": "Der Apotheker. Er hört Jane zu."
+ },
+ {
+  "name": "Mr. Brocklehurst",
+  "art": "person",
+  "suche": [
+   "Mr. Brocklehurst"
+  ],
+  "text": "Er leitet die Schule Lowood und ist sehr streng.",
+  "sucheOriginal": [
+   "Brocklehurst"
+  ]
+ },
+ {
+  "name": "Miss Temple",
+  "art": "person",
+  "suche": [
+   "Miss Temple"
+  ],
+  "text": "Die Vorsteherin in Lowood. Sie ist klug und gerecht.",
+  "sucheOriginal": [
+   "Miß Temple"
+  ]
+ },
+ {
+  "name": "Helen Burns",
+  "art": "person",
+  "suche": [
+   "Helen"
+  ],
+  "text": "Schülerin in Lowood. Sie liest viel und bleibt auch bei Unrecht ruhig.",
+  "sucheOriginal": [
+   "Helen Burns",
+   "Burns"
+  ]
+ },
+ {
+  "name": "Mrs. Fairfax",
+  "art": "person",
+  "suche": [
+   "Mrs. Fairfax"
+  ],
+  "text": "Ältere Dame in Thornfield. Sie sucht eine Lehrerin."
+ },
+ {
+  "name": "Adele",
+  "art": "person",
+  "suche": [
+   "Adele"
+  ],
+  "text": "Janes Schülerin in Thornfield. Sie kommt aus Frankreich und singt und tanzt gern.",
+  "sucheOriginal": [
+   "Adele Varens",
+   "Miß Varens",
+   "Adele"
+  ]
+ },
+ {
+  "name": "Mr. Rochester",
+  "art": "person",
+  "suche": [
+   "Mr. Rochester"
+  ],
+  "text": "Der Herr von Thornfield. Er ist oft auf Reisen.",
+  "sucheOriginal": [
+   "Mr. Rochester"
+  ]
+ },
+ {
+  "name": "Grace Poole",
+  "art": "person",
+  "suche": [
+   "Grace Poole"
+  ],
+  "text": "Sie näht im dritten Stock von Thornfield."
+ },
+ {
+  "name": "Pilot",
+  "art": "person",
+  "suche": [
+   "Pilot",
+   "Hund"
+  ],
+  "text": "Ein großer schwarz-weißer Hund.",
+  "sucheOriginal": [
+   "Pilot"
+  ]
+ },
+ {
+  "name": "Blanche Ingram",
+  "art": "person",
+  "suche": [
+   "Blanche"
+  ],
+  "text": "Eine vornehme junge Dame aus der Gegend. Sie ist schön und singt gut.",
+  "sucheOriginal": [
+   "Blanche",
+   "Miß Ingram"
+  ]
+ },
+ {
+  "name": "Mr. Mason",
+  "art": "person",
+  "suche": [
+   "Mr. Mason"
+  ],
+  "text": "Ein blasser Fremder. Er kommt aus Jamaika.",
+  "sucheOriginal": [
+   "Mason"
+  ]
+ },
+ {
+  "name": "Mr. Briggs",
+  "art": "person",
+  "suche": [
+   "Mr. Briggs"
+  ],
+  "text": "Ein Anwalt aus London.",
+  "sucheOriginal": [
+   "Briggs"
+  ]
+ },
+ {
+  "name": "Bertha",
+  "art": "person",
+  "suche": [
+   "Das ist Bertha"
+  ],
+  "text": "Mr. Rochesters Frau aus Jamaika. Sie ist seit vielen Jahren schwer krank.",
+  "sucheOriginal": [
+   "Bertha Mason ist wahnsinnig"
+  ]
+ },
+ {
+  "name": "Hannah",
+  "art": "person",
+  "suche": [
+   "Hannah"
+  ],
+  "text": "Die alte Dienerin in Moorhouse.",
+  "sucheOriginal": [
+   "Hannah"
+  ]
+ },
+ {
+  "name": "St. John Rivers",
+  "art": "person",
+  "suche": [
+   "St. John"
+  ],
+  "text": "Ein junger Pfarrer. Er lässt Jane ins Haus. Er ist ernst und streng mit sich selbst.",
+  "sucheOriginal": [
+   "St. John"
+  ]
+ },
+ {
+  "name": "Diana und Mary Rivers",
+  "art": "person",
+  "suche": [
+   "Diana"
+  ],
+  "text": "Zwei Schwestern in Moorhouse. Sie lesen gern und sind freundlich zu Jane.",
+  "sucheOriginal": [
+   "Hör doch, Diana"
+  ]
+ },
+ {
+  "name": "Rosamond Oliver",
+  "art": "person",
+  "suche": [
+   "Rosamond"
+  ],
+  "text": "Eine reiche, fröhliche junge Frau. Sie hilft der Dorfschule.",
+  "sucheOriginal": [
+   "Rosamond",
+   "Miß Oliver"
+  ]
+ },
+ {
+  "name": "Gateshead",
+  "art": "ort",
+  "suche": [
+   "Gateshead"
+  ],
+  "text": "Das Haus von Mrs. Reed. Hier wächst Jane auf."
+ },
+ {
+  "name": "Lowood",
+  "art": "ort",
+  "suche": [
+   "Lowood"
+  ],
+  "text": "Eine strenge Schule für arme Mädchen ohne Eltern."
+ },
+ {
+  "name": "Millcote",
+  "art": "ort",
+  "suche": [
+   "Millcote"
+  ],
+  "text": "Eine Fabrikstadt in der Nähe von Thornfield."
+ },
+ {
+  "name": "Thornfield",
+  "art": "ort",
+  "suche": [
+   "Thornfield"
+  ],
+  "text": "Ein großes graues Herrenhaus mit Zinnen. Hier arbeitet Jane als Gouvernante, also als Lehrerin im Haus."
+ },
+ {
+  "name": "Hay",
+  "art": "ort",
+  "suche": [
+   "nach Hay"
+  ],
+  "text": "Ein Dorf, zwei Meilen von Thornfield entfernt.",
+  "sucheOriginal": [
+   "nach Hay",
+   "Hay"
+  ]
+ },
+ {
+  "name": "Madeira",
+  "art": "ort",
+  "suche": [
+   "Madeira"
+  ],
+  "text": "Eine Insel im Atlantik. Sie gehört zu Portugal.",
+  "sucheOriginal": [
+   "Madeira"
+  ]
+ },
+ {
+  "name": "Jamaika",
+  "art": "ort",
+  "suche": [
+   "Jamaika"
+  ],
+  "text": "Eine Insel in der Karibik. Damals gehörte sie zu England.",
+  "sucheOriginal": [
+   "Jamaika"
+  ]
+ },
+ {
+  "name": "Moorhouse",
+  "art": "ort",
+  "suche": [
+   "Moorhouse"
+  ],
+  "text": "Ein einsames Haus im Moor. Hier wohnt die Familie Rivers.",
+  "sucheOriginal": [
+   "Moor-House",
+   "Moorhouse",
+   "Marsh-End"
+  ]
+ },
+ {
+  "name": "Morton",
+  "art": "ort",
+  "suche": [
+   "Morton"
+  ],
+  "text": "Ein Dorf am Rand des Moors.",
+  "sucheOriginal": [
+   "Morton"
+  ]
+ },
+ {
+  "name": "Ferndean",
+  "art": "ort",
+  "suche": [
+   "Ferndean"
+  ],
+  "text": "Ein altes Haus tief im Wald. Es gehört Mr. Rochester.",
+  "sucheOriginal": [
+   "Ferndean"
+  ]
+ }
+]

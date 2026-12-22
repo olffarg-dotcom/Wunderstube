@@ -1,0 +1,92 @@
+{
+ "id": "je14_l02",
+ "kapitel": 14,
+ "kapitelTitel": "Heimkehr",
+ "level": 2,
+ "titel": "Was der Wirt erzählt",
+ "buch": "Jane Eyre (Charlotte Brontë)",
+ "bild": "buecher/jane-eyre/bilder/je14_02_was-der-wirt-erzaehlt.webp",
+ "szene": "„Im Herbst ist Thornfield abgebrannt“, erzählt der Wirt. „In der Nacht schlief die Pflegerin fest ein. Da nahm die kranke Mrs. Rochester ihr den Schlüssel weg. Sie lief durchs Haus und legte Feuer. Mr. Rochester wachte auf und brachte erst alle Diener hinaus. Dann stieg er aufs Dach, um seine Frau zu retten. Er rief sie noch, doch sie sprang und starb. Als er die Treppe herunterkam, stürzte das ganze Haus ein. Man zog ihn lebend heraus.“ Ich atme auf. „Aber er ist blind“, sagt der Wirt. „Und eine Hand hat er auch verloren.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Was geschah in der Brandnacht? Ordne die Karten.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Die Pflegerin schläft ein"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Mrs. Rochester nimmt den Schlüssel"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Das Feuer bricht aus"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Mr. Rochester rettet die Diener"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Er steigt aufs Dach"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Das Haus stürzt ein"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Ohne Schlüssel kommt niemand aus dem Zimmer. Das Haus stürzt erst ganz am Ende ein."
+   ],
+   "notiz": "»Sein eigner Mut war Schuld daran«, sagt der Wirt. Mr. Rochester wollte erst gehen, wenn alle anderen draußen waren. Er hat vieles falsch gemacht. In dieser Nacht aber hat er sein Leben für andere gewagt, auch für Bertha."
+  }
+ ],
+ "aufloesung": "„Wo ist er jetzt?“, fragte ich. „In Ferndean, dreißig Meilen von hier. Ganz einsam, nur mit dem alten John und seiner Frau Mary.“ Ich sprang auf. „Haben Sie eine Kutsche? Spannen Sie sofort an! Ich zahle das Doppelte, wenn ich noch vor dem Dunkelwerden da bin.“",
+ "belohnung": {
+  "ep": 270,
+  "perlen": 27,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Feuerwehr",
+  "text": "Auf dem Land gab es damals meist keine Feuerwehr. Nachbarn reichten Wassereimer von Hand zu Hand. Wenn es heute brennt: raus aus dem Haus, Tür zu, 112 rufen!"
+ },
+ "bildLoesung": "buecher/jane-eyre/bilder/je14_02b_die-brandnacht.webp"
+}

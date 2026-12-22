@@ -1,0 +1,100 @@
+{
+ "id": "je06_l02",
+ "kapitel": 6,
+ "kapitelTitel": "Vornehme Gäste",
+ "level": 2,
+ "titel": "Zwei Porträts",
+ "buch": "Jane Eyre (Charlotte Brontë)",
+ "bild": "buecher/jane-eyre/bilder/je06_02_zwei-portraets.webp",
+ "szene": "Mr. Rochester ist auf einem Fest, zehn Meilen hinter Millcote. „Dort ist auch Blanche Ingram“, schwärmt Mrs. Fairfax. „Sie ist groß und hat schwarze Locken und große dunkle Augen. Sie trägt feinen Schmuck und singt herrlich.“ Es gibt mir einen Stich. Habe ich etwa gedacht, dass er mich mag? Ich bin streng mit mir. Mit Kreide male ich mich, so wie ich bin: klein, schlichtes Haar, einfaches Kleid. Dann male ich Blanche mit den schönsten Farben auf eine kleine Platte aus Elfenbein. So, Jane, das schaust du an, wenn du wieder träumst!",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Welche Karte gehört zu welchem Bild?",
+   "tafeln": [
+    {
+     "id": "t1",
+     "name": "Jane"
+    },
+    {
+     "id": "t2",
+     "name": "Blanche"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Klein",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Einfaches Kleid",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Mit Kreide gemalt",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Schwarze Locken",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Feiner Schmuck",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Auf Elfenbein gemalt",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Jane malt sich ohne jeden Schmuck. Blanche malt sie so prächtig wie möglich."
+   ],
+   "notiz": "Jane hält vor sich selbst Gericht: »Jane Eyre, höre also deinen Urteilsspruch«. Sie ist dabei viel härter zu sich, als sie es zu anderen wäre. Mr. Rochester ist fast vierzig, Blanche fünfundzwanzig, so erzählt es Mrs. Fairfax."
+  }
+ ],
+ "aufloesung": "Zwei Wochen brauchte ich für das Bild von Blanche. Adele und Mrs. Fairfax fanden es wunderschön. Mir half die Arbeit: Meine Hände hatten zu tun, und mein Kopf wurde ruhiger. Dabei hatte ich diese Frau noch nie gesehen. Ich kannte nur Mrs. Fairfax’ Beschreibung.",
+ "belohnung": {
+  "ep": 190,
+  "perlen": 19,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Elfenbein",
+  "text": "Kleine Porträts malte man früher auf dünne Scheiben aus Elfenbein. Das kommt von den Stoßzähnen der Elefanten. Heute ist der Handel damit fast überall verboten, damit die Tiere geschützt sind."
+ },
+ "bildLoesung": "buecher/jane-eyre/bilder/je06_02b_adele-bewundert-das-bild.webp"
+}

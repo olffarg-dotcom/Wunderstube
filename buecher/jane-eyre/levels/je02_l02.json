@@ -1,0 +1,85 @@
+{
+ "id": "je02_l02",
+ "kapitel": 2,
+ "kapitelTitel": "Die Schule Lowood",
+ "level": 2,
+ "titel": "Angebrannter Haferbrei",
+ "buch": "Jane Eyre (Charlotte Brontë)",
+ "bild": "buecher/jane-eyre/bilder/je02_02_angebrannter-haferbrei.webp",
+ "szene": "Eine Glocke reißt mich aus dem Schlaf. Es ist noch dunkel und eiskalt. Erst beten wir, dann wird lange aus der Bibel gelesen. Achtzig Mädchen in braunen Kleidern sitzen da. Endlich gibt es Frühstück! In großen Schüsseln dampft etwas. Aber wie das riecht! „Ekelhaft!“, flüstern die großen Mädchen. „Der Haferbrei ist schon wieder angebrannt!“ Ich esse zwei Löffel, dann geht es nicht mehr. Hungrig stehen wir auf. Später kommt Miss Temple ins Schulzimmer. „Ihr müsst hungrig sein“, sagt sie. „Ihr bekommt alle Brot und Käse. Ich nehme das auf mich.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was ist mit dem Frühstück los?",
+   "frage": "Warum isst niemand das Frühstück?",
+   "optionen": [
+    {
+     "text": "Der Brei ist angebrannt.",
+     "richtig": true
+    },
+    {
+     "text": "Die Löffel fehlen."
+    },
+    {
+     "text": "Alle sind schon satt."
+    }
+   ],
+   "tipps": [
+    "† Du kannst es riechen."
+   ],
+   "notiz": "»Angebrannter Haferbrei ist beinahe ebenso abscheulich wie verfaulte Kartoffeln«, erzählt Jane. Helen erklärt ihr im Garten, was Lowood ist: eine Schule für arme Kinder ohne Eltern. Mr. Brocklehurst verwaltet das Geld, und er spart am Essen."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was ist mit dem Frühstück los?",
+   "frage": "Was lässt Miss Temple verteilen?",
+   "optionen": [
+    {
+     "text": "Brot und Käse",
+     "richtig": true
+    },
+    {
+     "text": "Kuchen und Tee"
+    },
+    {
+     "text": "frischen Haferbrei"
+    }
+   ],
+   "tipps": [
+    "† Beides kann man kalt essen."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was ist mit dem Frühstück los?",
+   "frage": "Wer übernimmt dafür die Verantwortung?",
+   "optionen": [
+    {
+     "text": "Miss Temple selbst",
+     "richtig": true
+    },
+    {
+     "text": "die Köchin"
+    },
+    {
+     "text": "Jane"
+    }
+   ],
+   "tipps": [
+    "† „Ich nehme das auf mich“, sagt sie."
+   ]
+  }
+ ],
+ "aufloesung": "Die Lehrerinnen staunten. Das hatte es noch nie gegeben. Wir aber jubelten und ließen keinen Krümel übrig. Dann hieß es: „In den Garten!“ Dort war es neblig und kalt. Auf einer Bank saß ein Mädchen und las. Es hustete. So lernte ich Helen Burns kennen.",
+ "belohnung": {
+  "ep": 130,
+  "perlen": 13,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Haferbrei",
+  "text": "Porridge ist ein Brei aus Haferflocken und Wasser oder Milch. In England und Schottland isst man ihn bis heute gern. Man muss nur gut rühren, sonst brennt er an."
+ },
+ "bildLoesung": "buecher/jane-eyre/bilder/je02_02b_brot-und-kaese.webp"
+}

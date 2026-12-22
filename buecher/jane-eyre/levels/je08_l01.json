@@ -1,0 +1,85 @@
+{
+ "id": "je08_l01",
+ "kapitel": 8,
+ "kapitelTitel": "Zurück nach Gateshead",
+ "level": 1,
+ "titel": "Bessies Mann bringt Nachricht",
+ "buch": "Jane Eyre (Charlotte Brontë)",
+ "bild": "buecher/jane-eyre/bilder/je08_01_bessies-mann-bringt-nachricht.webp",
+ "szene": "Besuch für mich! Es ist Robert, der Mann von Bessie, ganz in Schwarz. „Mr. John ist gestorben“, sagt er. Er hat Schulden gemacht und schlimme Freunde gehabt. „Und Ihre Tante ist vor Kummer sehr krank geworden. Sie ruft immer wieder nach Ihnen. Bringt Jane Eyre her, ich muss mit ihr sprechen!“ Meine Tante? Die mich eingesperrt hat? Trotzdem will ich sofort hin. Mr. Rochester gefällt das gar nicht. „Hundert Meilen für eine Frau, die Sie verstoßen hat?“ Er will, dass ich höchstens eine Woche bleibe. Ich verspreche nur: Ich komme zurück.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was bringt der Besuch?",
+   "frage": "Wer bringt Jane die Nachricht?",
+   "optionen": [
+    {
+     "text": "Robert, Bessies Mann",
+     "richtig": true
+    },
+    {
+     "text": "Mr. Lloyd"
+    },
+    {
+     "text": "Grace Poole"
+    }
+   ],
+   "tipps": [
+    "† Er ist mit jemandem verheiratet, den Jane lieb hat."
+   ],
+   "notiz": "»Kleiner Geizhals!«, neckt Mr. Rochester, weil Jane ihm kein Geld zurückgeben will: »nicht fünf elende Pence.« Sie verspricht ihm auch, sich keine neue Stelle zu suchen, ohne ihn zu fragen."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was bringt der Besuch?",
+   "frage": "Wer ruft nach Jane?",
+   "optionen": [
+    {
+     "text": "ihre Tante",
+     "richtig": true
+    },
+    {
+     "text": "Helen"
+    },
+    {
+     "text": "Miss Temple"
+    }
+   ],
+   "tipps": [
+    "† Sie hat Jane früher eingesperrt."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was bringt der Besuch?",
+   "frage": "Was verspricht sie Mr. Rochester?",
+   "optionen": [
+    {
+     "text": "Sie kommt zurück.",
+     "richtig": true
+    },
+    {
+     "text": "Sie bleibt nur einen Tag."
+    },
+    {
+     "text": "Sie schreibt täglich."
+    }
+   ],
+   "tipps": [
+    "† Eine Woche verspricht sie nicht. Aber etwas anderes."
+   ]
+  }
+ ],
+ "aufloesung": "Er wollte mir fünfzig Pfund geben, dabei schuldete er mir nur fünfzehn. Ich lehnte ab. Da gab er mir zehn. „Den Rest bekommen Sie, wenn Sie wieder da sind“, sagte er. „Wie nimmt man eigentlich Abschied, Jane?“ „Man sagt: Leben Sie wohl.“ Das fand er viel zu wenig.",
+ "belohnung": {
+  "ep": 220,
+  "perlen": 22,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Ein Jahreslohn",
+  "text": "Jane verdient dreißig Pfund im Jahr, dazu Essen und Zimmer. Ein reicher Herr wie Mr. Rochester hatte Tausende. Mit fünfzig Pfund hätte Jane über anderthalb Jahre auskommen können."
+ },
+ "bildLoesung": "buecher/jane-eyre/bilder/je08_01b_abschied-an-der-tuer.webp"
+}

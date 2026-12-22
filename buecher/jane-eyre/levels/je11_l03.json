@@ -1,0 +1,46 @@
+{
+ "id": "je11_l03",
+ "kapitel": 11,
+ "kapitelTitel": "Allein im Moor",
+ "level": 3,
+ "titel": "Leise aus dem Haus",
+ "buch": "Jane Eyre (Charlotte Brontë)",
+ "bild": "buecher/jane-eyre/bilder/je11_03_leise-aus-dem-haus.webp",
+ "szene": "Es ist noch dunkel. Ich packe ein kleines Bündel und stecke meine zwanzig Schilling ein. Mit den Schuhen in der Hand schleiche ich los. „Leben Sie wohl, liebe Mrs. Fairfax“, flüstere ich an der ersten Tür. „Leb wohl, Adele“, an der zweiten. An der dritten bleibt mein Herz fast stehen. Drinnen geht Mr. Rochester auf und ab. Er schläft nicht. Ich will die Klinke drücken, aber ich ziehe die Hand zurück. Unten in der Küche öle ich den Schlüssel, damit er nicht quietscht. Ich nehme etwas Wasser und Brot. Dann geht die Tür auf, ganz ohne Geräusch.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "abfolge",
+   "aufgabe": "Schleiche leise aus dem Haus. Merke dir den Weg.",
+   "bewegungen": [
+    "Mrs. Fairfax’ Tür",
+    "Adeles Tür",
+    "Mr. Rochesters Tür",
+    "Küche",
+    "Kleine Pforte"
+   ],
+   "runden": [
+    3,
+    4,
+    5
+   ],
+   "anzeigeMs": 1600,
+   "tipps": [
+    "† Erst kommen die drei Schlafzimmer, dann die Küche. Zuletzt geht es hinaus."
+   ],
+   "wort": "Stationen",
+   "notiz": "In dieser Nacht hat Jane geträumt, sie sei wieder ein Kind im roten Zimmer. Eine helle Gestalt sprach zu ihr: »Meine Tochter, fliehe die Versuchung!« Und Jane antwortete: »Mutter, ich will!«"
+  }
+ ],
+ "aufloesung": "Im großen Tor war eine kleine Pforte nur eingeklinkt. Ich ging hindurch und machte sie leise zu. Jetzt lag Thornfield hinter mir. Ich lief über die Felder und weinte. An der Straße hielt eine Kutsche. „Wohin?“, fragte der Kutscher. „So weit, wie mein Geld reicht“, sagte ich.",
+ "belohnung": {
+  "ep": 250,
+  "perlen": 25,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Zwanzig Schilling",
+  "text": "Zwanzig Schilling waren ein Pfund. Jane verdiente in Thornfield dreißig Pfund im ganzen Jahr. Der Kutscher wollte für die Fahrt dreißig Schilling und nahm am Ende zwanzig. Danach hatte sie nichts mehr. Das steht so im Buch."
+ },
+ "bildLoesung": "buecher/jane-eyre/bilder/je11_03b_thornfield-bleibt-zurueck.webp"
+}

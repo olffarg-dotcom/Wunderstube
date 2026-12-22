@@ -1,0 +1,85 @@
+{
+ "id": "je04_l01",
+ "kapitel": 4,
+ "kapitelTitel": "Thornfield-Hall",
+ "level": 1,
+ "titel": "Niemand holt mich ab?",
+ "buch": "Jane Eyre (Charlotte Brontë)",
+ "bild": "buecher/jane-eyre/bilder/je04_01_niemand-holt-mich-ab.webp",
+ "szene": "Sechzehn Stunden war ich unterwegs, jetzt bin ich im Gasthaus in Millcote. Es ist acht Uhr abends. Ich habe Hut und Mantel an und wärme mich am Feuer. Keiner hat am Wagen auf mich gewartet. Eine halbe Stunde sitze ich schon hier. Haben die mich vergessen? Ich klingle nach dem Kellner. „Gibt es hier einen Ort namens Thornfield?“ Er fragt in der Schankstube nach und kommt gleich zurück. „Heißen Sie Eyre? Draußen wartet jemand auf Sie.“ Vor der Tür steht ein Mann mit einem Wagen und einem Pferd. „Sechs Meilen“, sagt er. „Vielleicht anderthalb Stunden.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Wie kommt Jane nach Thornfield?",
+   "frage": "Wo wartet Jane?",
+   "optionen": [
+    {
+     "text": "in einem Gasthaus",
+     "richtig": true
+    },
+    {
+     "text": "in der Kirche"
+    },
+    {
+     "text": "auf einem Schiff"
+    }
+   ],
+   "tipps": [
+    "† Dort kann man essen und schlafen."
+   ],
+   "notiz": "»Sie behandelt mich wie einen Gast«, wundert sich Jane über Mrs. Fairfax. Sie hatte mit Kälte und Steifheit gerechnet. In ihrem neuen Zimmer hängen hellblaue Vorhänge, und sie schläft so gut wie lange nicht."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Wie kommt Jane nach Thornfield?",
+   "frage": "Was macht sie, als niemand kommt?",
+   "optionen": [
+    {
+     "text": "Sie fragt den Kellner.",
+     "richtig": true
+    },
+    {
+     "text": "Sie fährt zurück."
+    },
+    {
+     "text": "Sie läuft allein los."
+    }
+   ],
+   "tipps": [
+    "† Sie klingelt nach jemandem."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Wie kommt Jane nach Thornfield?",
+   "frage": "Wie weit ist es noch bis Thornfield?",
+   "optionen": [
+    {
+     "text": "sechs Meilen",
+     "richtig": true
+    },
+    {
+     "text": "fünfzig Meilen"
+    },
+    {
+     "text": "eine Meile"
+    }
+   ],
+   "tipps": [
+    "† Der Mann mit dem Wagen sagt es."
+   ]
+  }
+ ],
+ "aufloesung": "Das Pferd ging nur im Schritt, und aus anderthalb Stunden wurden zwei. Endlich hielten wir vor einem langen dunklen Haus. Nur ein Fenster war hell. Drinnen saß eine zierliche alte Dame mit Haube am Kamin und strickte. „Sie müssen ja ganz kalt sein“, rief sie, „kommen Sie ans Feuer!“ So freundlich hatte mich noch niemand empfangen.",
+ "belohnung": {
+  "ep": 150,
+  "perlen": 15,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Eine Meile",
+  "text": "Eine englische Meile ist rund 1,6 Kilometer lang. Sechs Meilen sind also knapp zehn Kilometer. Ein Pferd im Schritt schafft davon nur etwa vier in der Stunde. Kein Wunder, dass es so lange dauert!"
+ },
+ "bildLoesung": "buecher/jane-eyre/bilder/je04_01b_mrs-fairfax.webp"
+}

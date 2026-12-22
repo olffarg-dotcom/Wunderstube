@@ -1,0 +1,46 @@
+{
+ "id": "je01_l02",
+ "kapitel": 1,
+ "kapitelTitel": "Das rote Zimmer",
+ "level": 2,
+ "titel": "Ein Buch fliegt",
+ "buch": "Jane Eyre (Charlotte Brontë)",
+ "bild": "buecher/jane-eyre/bilder/je01_02_ein-buch-fliegt.webp",
+ "szene": "John ist vierzehn, groß und stark. Er setzt sich in den Sessel und streckt mir die Zunge heraus. „Du hast kein Recht, unsere Bücher zu lesen“, sagt er. „Alles hier gehört einmal mir!“ Ich muss mich an die Tür stellen. Dann hebt er das schwere Buch hoch und zielt. Ich springe zur Seite, aber zu spät. Es trifft mich, und ich schlage mit dem Kopf gegen die Tür. Sonst habe ich immer geschwiegen. Heute nicht! „Du böser Junge“, schreie ich, „du bist wie die römischen Kaiser!“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "abfolge",
+   "aufgabe": "John zielt mit dem Buch. Merke dir, wohin, und weiche rechtzeitig aus.",
+   "bewegungen": [
+    "Links",
+    "Rechts",
+    "Oben",
+    "Unten",
+    "Mitte"
+   ],
+   "runden": [
+    3,
+    4,
+    5
+   ],
+   "anzeigeMs": 1600,
+   "tipps": [
+    "† Sprich leise mit: links, rechts, oben, unten, Mitte."
+   ],
+   "wort": "Bewegungen",
+   "notiz": "»Du bist wie ein Mörder – du bist wie ein Sklaventreiber – du bist wie die römischen Kaiser!« Von Kaisern wie Nero hatte Jane in einem Geschichtsbuch gelesen. Niemand im Haus half ihr gegen John, und ihre Tante sah immer weg."
+  }
+ ],
+ "aufloesung": "John stürzte sich auf mich, und zum ersten Mal wehrte ich mich. Er brüllte aus Leibeskräften. Da kam meine Tante herein. Wer angefangen hatte, wollte sie nicht wissen. „Bringt sie in das rote Zimmer“, befahl sie, „und schließt sie ein!“",
+ "belohnung": {
+  "ep": 100,
+  "perlen": 10,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Wenn dich jemand schlägt",
+  "text": "Niemand darf Kinder schlagen, auch nicht in der Familie. In Deutschland haben Kinder seit dem Jahr 2000 ein Recht auf Erziehung ohne Gewalt. Hilfe gibt es kostenlos bei der Nummer gegen Kummer: 116 111."
+ },
+ "bildLoesung": "buecher/jane-eyre/bilder/je01_02b_mrs-reed-greift-ein.webp"
+}

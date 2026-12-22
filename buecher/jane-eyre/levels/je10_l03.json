@@ -1,0 +1,107 @@
+{
+ "id": "je10_l03",
+ "kapitel": 10,
+ "kapitelTitel": "Die Hochzeit",
+ "level": 3,
+ "titel": "Der Weg zur Kirche",
+ "buch": "Jane Eyre (Charlotte Brontë)",
+ "bild": "buecher/jane-eyre/bilder/je10_03_der-weg-zur-kirche.webp",
+ "szene": "Sophie steckt mir einen einfachen Schleier fest. Im Spiegel sehe ich eine Fremde in Weiß. „Jane!“, ruft es ungeduldig von unten. Mr. Rochester gibt mir nur zehn Minuten fürs Frühstück. Dann nimmt er meine Hand, so fest wie Eisen. Durch die Halle, an Mrs. Fairfax vorbei, den Fahrweg hinunter! Ich komme kaum mit. Warum hat er es so eilig? Hinter dem Parktor liegt gleich die kleine graue Kirche. Am Friedhofstor bleibt er endlich stehen, denn ich bekomme keine Luft mehr. Zwischen den Gräbern gehen zwei fremde Männer herum. Dann treten wir in die Kirche.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Führe Jane und Mr. Rochester zur Kirche.",
+   "breite": 7,
+   "hoehe": 10,
+   "wegpunkte": [
+    {
+     "x": 1,
+     "y": 0,
+     "name": "Treppe"
+    },
+    {
+     "x": 4,
+     "y": 1,
+     "name": "Halle"
+    },
+    {
+     "x": 2,
+     "y": 4,
+     "name": "Fahrweg"
+    },
+    {
+     "x": 5,
+     "y": 5,
+     "name": "Parktor"
+    },
+    {
+     "x": 2,
+     "y": 7,
+     "name": "Friedhofstor"
+    },
+    {
+     "x": 4,
+     "y": 9,
+     "name": "Kirche"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 3,
+     "y": 7,
+     "kurz": "G",
+     "name": "Alte Gräber†"
+    },
+    {
+     "x": 3,
+     "y": 8,
+     "kurz": "G",
+     "name": "Alte Gräber†"
+    },
+    {
+     "x": 2,
+     "y": 8,
+     "kurz": "G",
+     "name": "Alte Gräber†"
+    },
+    {
+     "x": 3,
+     "y": 2,
+     "kurz": "R",
+     "name": "Rosenbeet†"
+    },
+    {
+     "x": 3,
+     "y": 3,
+     "kurz": "R",
+     "name": "Rosenbeet†"
+    },
+    {
+     "x": 4,
+     "y": 3,
+     "kurz": "R",
+     "name": "Rosenbeet†"
+    }
+   ],
+   "zuglimitPuffer": 3,
+   "rasterHinweis": "† Lage frei gezeichnet",
+   "tipps": [
+    "† Um das Rosenbeet geht es außen herum. Zwischen den Gräbern ist kein Weg."
+   ],
+   "minZuege": 24,
+   "notiz": "»Bin ich grausam in meiner Liebe?«, fragt Mr. Rochester, als er merkt, wie atemlos Jane ist. Der Wagen für die Hochzeitsreise steht schon bereit. Gleich nach der Kirche will er mit ihr abfahren."
+  }
+ ],
+ "aufloesung": "Vorn am Altar wartete der Pfarrer in seinem weißen Gewand. Es war ganz still. Kein Verwandter war da, keine Freundin, nur wir zwei. Aus dem Augenwinkel sah ich die beiden Fremden. Sie waren durch die Seitentür hereingekommen und standen im Schatten. Einer trat leise näher.",
+ "belohnung": {
+  "ep": 250,
+  "perlen": 25,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Warum so früh?",
+  "text": "In England durfte man damals nur am Vormittag heiraten, zwischen acht und zwölf Uhr. Das sollte heimliche Hochzeiten im Dunkeln verhindern."
+ },
+ "bildLoesung": "buecher/jane-eyre/bilder/je10_03b_vor-dem-altar.webp"
+}

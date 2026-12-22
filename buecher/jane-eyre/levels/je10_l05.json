@@ -1,0 +1,100 @@
+{
+ "id": "je10_l05",
+ "kapitel": 10,
+ "kapitelTitel": "Die Hochzeit",
+ "level": 5,
+ "titel": "Das Geheimnis im dritten Stock",
+ "buch": "Jane Eyre (Charlotte Brontë)",
+ "bild": "buecher/jane-eyre/bilder/je10_05_das-geheimnis-im-dritten-stock.webp",
+ "szene": "Hinter dem Wandteppich im dritten Stock ist die zweite Tür. In dem Zimmer dahinter gibt es kein Fenster. Eine Lampe hängt an der Decke, und Grace Poole kocht am Feuer. Hinten im Schatten geht eine Frau mit langem grauem Haar ruhelos hin und her. Das ist Bertha. Sie ist seit vielen Jahren schwer krank im Kopf. Auf einmal verstehe ich alles! Grace hat nie so schaurig gelacht. Sie ist die Pflegerin. Bertha hat gelacht. Sie hat das Feuer gelegt und den Schleier zerrissen. Und Grace bekommt so viel Lohn, damit sie aufpasst und schweigt.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Jetzt lösen sich alle Rätsel. Ordne sie den beiden Frauen zu.",
+   "tafeln": [
+    {
+     "id": "t1",
+     "name": "Bertha"
+    },
+    {
+     "id": "t2",
+     "name": "Grace Poole"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Das unheimliche Lachen",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Das Feuer am Bett",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Der zerrissene Schleier",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Pflegt eine kranke Frau",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Bekommt viel Lohn",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Soll das Geheimnis bewahren",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Grace ist die Pflegerin. Alles Unheimliche kam von der anderen."
+   ],
+   "notiz": "»Wo war die Jane Eyre von gestern?«, fragt sich Jane. Ihr ist, als sei mitten im Sommer Frost gekommen. Über Bertha spricht das Buch hart, wie man damals über Kranke sprach. Sie selbst wird darin nie gefragt."
+  }
+ ],
+ "aufloesung": "Bertha stürzte sich auf Mr. Rochester. Er hielt sie fest, ohne sie zu schlagen. Dann gingen wir hinaus. Ich schloss mich in mein Zimmer ein und zog das weiße Kleid aus. Gestern war ich noch glücklich gewesen. Er hatte mich belogen! Ich wusste, dass ich fortmusste. Aber ich wusste nicht, wie ich das schaffen sollte.",
+ "belohnung": {
+  "ep": 260,
+  "perlen": 26,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Krank, nicht böse",
+  "text": "Manche Krankheiten verändern das Denken und Fühlen. Früher sperrte man solche Menschen oft weg. Heute gibt es Ärzte, Kliniken und Medikamente. 1966 schrieb Jean Rhys einen Roman, in dem Bertha ihre eigene Geschichte erzählt."
+ },
+ "bildLoesung": "buecher/jane-eyre/bilder/je10_05b_das-weisse-kleid.webp"
+}

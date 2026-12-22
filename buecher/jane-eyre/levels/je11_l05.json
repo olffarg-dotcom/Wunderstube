@@ -1,0 +1,107 @@
+{
+ "id": "je11_l05",
+ "kapitel": 11,
+ "kapitelTitel": "Allein im Moor",
+ "level": 5,
+ "titel": "Ein Licht in der Nacht",
+ "buch": "Jane Eyre (Charlotte Brontë)",
+ "bild": "buecher/jane-eyre/bilder/je11_05_ein-licht-in-der-nacht.webp",
+ "szene": "Es regnet und ist fast Nacht. Ich bin müde bis in die Knochen. Da leuchtet weit weg im Moor ein Licht! Ist es ein Irrlicht? Nein, es bleibt ganz still stehen. Also gehe ich darauf zu. Erst über den Hügel, dann durch den Sumpf. Zweimal falle ich hin, und zweimal stehe ich wieder auf. Danach kommt ein heller Weg. Er führt zu ein paar Tannen und einer niedrigen Mauer. Ich taste mich weiter, finde eine Pforte und stehe vor einem langen, niedrigen Haus. Das Licht kommt aus einem kleinen Fenster, halb versteckt hinter Efeu.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Führe Jane sicher durchs Moor zum Licht.",
+   "breite": 7,
+   "hoehe": 10,
+   "wegpunkte": [
+    {
+     "x": 5,
+     "y": 9,
+     "name": "Hügel"
+    },
+    {
+     "x": 2,
+     "y": 8,
+     "name": "Sumpf"
+    },
+    {
+     "x": 4,
+     "y": 5,
+     "name": "Heller Weg"
+    },
+    {
+     "x": 1,
+     "y": 4,
+     "name": "Mauer"
+    },
+    {
+     "x": 3,
+     "y": 2,
+     "name": "Pforte"
+    },
+    {
+     "x": 5,
+     "y": 0,
+     "name": "Fenster"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 3,
+     "y": 7,
+     "kurz": "M",
+     "name": "Tiefes Moorloch†"
+    },
+    {
+     "x": 3,
+     "y": 6,
+     "kurz": "M",
+     "name": "Tiefes Moorloch†"
+    },
+    {
+     "x": 4,
+     "y": 7,
+     "kurz": "M",
+     "name": "Tiefes Moorloch†"
+    },
+    {
+     "x": 2,
+     "y": 3,
+     "kurz": "L",
+     "name": "Zweites Moorloch†"
+    },
+    {
+     "x": 3,
+     "y": 3,
+     "kurz": "L",
+     "name": "Zweites Moorloch†"
+    },
+    {
+     "x": 4,
+     "y": 3,
+     "kurz": "L",
+     "name": "Zweites Moorloch†"
+    }
+   ],
+   "zuglimitPuffer": 3,
+   "rasterHinweis": "† Lage frei gezeichnet",
+   "tipps": [
+    "† Die Moorlöcher sind tief. Such dir einen Weg daran vorbei."
+   ],
+   "minZuege": 21,
+   "notiz": "»Ja Hannah, ein viel größeres Land als England, wo sie gar nicht anders reden.« So erklären die Schwestern der alten Hannah, wo man Deutsch spricht. Sie wollen später damit als Lehrerinnen Geld verdienen."
+  }
+ ],
+ "aufloesung": "Ich schob die Blätter zur Seite und schaute hinein. In einer blitzsauberen Küche saßen zwei junge Frauen am Feuer und lasen. Eine alte Frau strickte. Es war so friedlich! „Es ist harte Arbeit, eine Sprache nur mit dem Wörterbuch zu lernen“, sagte die eine. Sie lernten Deutsch.",
+ "belohnung": {
+  "ep": 260,
+  "perlen": 26,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Irrlichter",
+  "text": "Früher erzählte man, im Moor würden Geister mit Lampen die Menschen in die Irre führen. Vielleicht war es Gas aus dem Sumpf, das kurz aufleuchtet. Ganz sicher weiß man es bis heute nicht."
+ },
+ "bildLoesung": "buecher/jane-eyre/bilder/je11_05b_durch-das-fenster.webp"
+}

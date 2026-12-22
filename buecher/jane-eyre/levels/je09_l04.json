@@ -1,0 +1,85 @@
+{
+ "id": "je09_l04",
+ "kapitel": 9,
+ "kapitelTitel": "Unter der Kastanie",
+ "level": 4,
+ "titel": "Adele und der Mond",
+ "buch": "Jane Eyre (Charlotte Brontë)",
+ "bild": "buecher/jane-eyre/bilder/je09_04_adele-und-der-mond.webp",
+ "szene": "Adele darf mitfahren und sitzt neben mir in der Kutsche. „Muss ich in die Schule, wenn Sie heiraten?“, fragt sie. „Ja“, scherzt Mr. Rochester, „denn ich nehme Mademoiselle mit auf den Mond. Dort wohnen wir in einer Höhle.“ „Und was soll sie da essen?“ „Tag und Nacht sammle ich Manna für sie, das Himmelsbrot.“ „Und wenn ihr Kleid kaputtgeht?“ „Dann schneiden wir eins aus einer rosa Wolke.“ Adele denkt nach. „Sie langweilt sich dort“, sagt sie. „Und zum Mond führt gar keine Straße!“ Da muss ich laut lachen.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was spinnt sich Mr. Rochester zusammen?",
+   "frage": "Wohin will Mr. Rochester im Scherz mit Jane?",
+   "optionen": [
+    {
+     "text": "auf den Mond",
+     "richtig": true
+    },
+    {
+     "text": "nach Lowood"
+    },
+    {
+     "text": "unter das Meer"
+    }
+   ],
+   "tipps": [
+    "† Du siehst ihn am Himmel."
+   ],
+   "notiz": "Adele nennt Mr. Rochester im Buch »un vrai menteur«, einen echten Lügner. Es gebe keine Feen, sagt sie, und wenn doch, dann würden sie ihm bestimmt nicht erscheinen."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was spinnt sich Mr. Rochester zusammen?",
+   "frage": "Woraus schneidert er dort ein Kleid?",
+   "optionen": [
+    {
+     "text": "aus einer rosa Wolke",
+     "richtig": true
+    },
+    {
+     "text": "aus Moos"
+    },
+    {
+     "text": "aus Zeitungen"
+    }
+   ],
+   "tipps": [
+    "† Auch das findet man am Himmel."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was spinnt sich Mr. Rochester zusammen?",
+   "frage": "Was sagt Adele dazu?",
+   "optionen": [
+    {
+     "text": "Zum Mond führt keine Straße.",
+     "richtig": true
+    },
+    {
+     "text": "Ich komme mit."
+    },
+    {
+     "text": "Der Mond ist aus Käse."
+    }
+   ],
+   "tipps": [
+    "† Adele denkt praktisch: Wie soll man da hinkommen?"
+   ]
+  }
+ ],
+ "aufloesung": "Er erzählte ihr noch von einer Elfe aus dem Feenland, die zu ihm an den Zaun kam. Sie habe ihm einen goldenen Ring gebracht. „Mademoiselle ist diese Elfe“, flüsterte er. „Sie sind ein Schwindler“, sagte Adele. Ich mochte sie in diesem Moment noch lieber. Nur Mrs. Fairfax war besorgt. „Seien Sie vorsichtig“, sagte sie zu mir.",
+ "belohnung": {
+  "ep": 240,
+  "perlen": 24,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Zum Mond",
+  "text": "Adele hat recht, eine Straße gibt es nicht. Aber 1969 landeten zum ersten Mal Menschen auf dem Mond. Sie brauchten vier Tage für den Weg. Rosa Wolken fanden sie keine, denn der Mond hat keine Luft."
+ },
+ "bildLoesung": "buecher/jane-eyre/bilder/je09_04b_die-geschichte-von-der-fee.webp"
+}

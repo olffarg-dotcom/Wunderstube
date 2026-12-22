@@ -1,0 +1,92 @@
+{
+ "id": "je04_l05",
+ "kapitel": 4,
+ "kapitelTitel": "Thornfield-Hall",
+ "level": 5,
+ "titel": "Der Reiter auf dem Eis",
+ "buch": "Jane Eyre (Charlotte Brontë)",
+ "bild": "buecher/jane-eyre/bilder/je04_05_der-reiter-auf-dem-eis.webp",
+ "szene": "An einem kalten Januartag bringe ich einen Brief zur Post nach Hay. Unterwegs setze ich mich an einen Zaun und sehe den Mond aufgehen. Da höre ich Hufe. Zuerst läuft ein großer schwarz-weißer Hund vorbei. Dann kommt ein Reiter. Plötzlich ein Krachen: Das Pferd rutscht auf dem Eis aus, und beide stürzen! „Kann ich helfen?“, frage ich. Der Mann knurrt. Sein Knöchel ist verrenkt. Erst schickt er mich weg, aber ich bleibe. Da stützt er sich auf meine Schulter und humpelt zum Pferd. Er steigt auf. Zuletzt bittet er mich um seine Peitsche. Dann reitet er davon.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Was geschieht auf dem Weg nach Hay? Ordne die Karten.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Jane sieht den Mond aufgehen"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Der große Hund läuft vorbei"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Das Pferd stürzt auf dem Eis"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Jane fragt, ob sie helfen kann"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Der Mann stützt sich auf ihre Schulter"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Sie reicht ihm die Peitsche"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Der Hund kommt vor dem Pferd. Die Peitsche kommt ganz am Schluss."
+   ],
+   "notiz": "Der Reiter hat Jane gefragt, wem das Haus mit den Zinnen gehört. »Mr. Rochester«, sagt sie, gesehen habe sie ihn aber noch nie. Er verrät nicht, dass er es selbst ist. Den Hund hält sie zuerst für den Gytrash, ein Geistertier aus Bessies Geschichten."
+  }
+ ],
+ "aufloesung": "Ich brachte meinen Brief weg und ging heim. Vor dem Kamin in Thornfield lag ein großer schwarz-weißer Hund. „Pilot?“, sagte ich, und er wedelte. „Wem gehört er?“, fragte ich das Hausmädchen. „Unserem Herrn“, sagte Leah. „Mr. Rochester ist gerade gekommen. Sein Pferd ist auf dem Eis gestürzt.“",
+ "belohnung": {
+  "ep": 180,
+  "perlen": 18,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Der Gytrash",
+  "text": "In Nordengland erzählte man von einem Geist, der einsame Reisende erschreckt. Er soll als Pferd, Maultier oder großer Hund erscheinen. Pilot dagegen ist ein ganz normaler Hund, wohl ein Neufundländer."
+ },
+ "bildLoesung": "buecher/jane-eyre/bilder/je04_05b_pilot-am-kamin.webp"
+}

@@ -1,0 +1,46 @@
+{
+ "id": "je07_l04",
+ "kapitel": 7,
+ "kapitelTitel": "Der Schrei in der Nacht",
+ "level": 4,
+ "titel": "Ein Schrei",
+ "buch": "Jane Eyre (Charlotte Brontë)",
+ "bild": "buecher/jane-eyre/bilder/je07_04_ein-schrei.webp",
+ "szene": "Der Vollmond weckt mich. Ich will gerade den Vorhang zuziehen, da gellt ein Schrei durchs ganze Haus! Er kommt von oben. Über meinem Zimmer poltert es, als ob jemand kämpft. „Hilfe! Rochester, komm!“ Türen schlagen, alle rennen im Nachthemd auf den Gang. „Brennt es? Sind Räuber da?“ Dann kommt Mr. Rochester mit einer Kerze die Treppe herunter. „Alles in Ordnung!“, ruft er. „Ein Dienstmädchen hat schlecht geträumt.“ Er schickt alle ins Bett. Ich glaube ihm kein Wort. Ich ziehe mich an und warte. Nach einer Stunde klopft es leise.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "abfolge",
+   "aufgabe": "Geräusche in der Nacht! Merke dir, woher sie kommen.",
+   "bewegungen": [
+    "Schrei von oben",
+    "Poltern über mir",
+    "Hilferuf",
+    "Türenschlagen",
+    "Schritte auf der Treppe"
+   ],
+   "runden": [
+    3,
+    4,
+    5
+   ],
+   "anzeigeMs": 1600,
+   "tipps": [
+    "† Es beginnt mit dem Schrei. Ganz zuletzt kommt jemand die Treppe herunter."
+   ],
+   "wort": "Geräusche",
+   "notiz": "»Allbarmherziger Gott! Welch ein Schrei!« Den Gästen sagt Mr. Rochester im Scherz, das sei nur eine Probe für „Viel Lärm um nichts“ gewesen. So heißt ein lustiges Theaterstück von Shakespeare. Lustig sieht er dabei nicht aus: »seine schwarzen Augen sprühten Funken.«"
+  }
+ ],
+ "aufloesung": "„Sind Sie wach, Jane? Kommen Sie, aber leise!“ Ich schlich hinter Mr. Rochester die Treppe hinauf. „Können Sie Blut sehen?“, fragte er. „Ich glaube schon“, sagte ich. Er nahm meine Hand. „Sie ist warm und zittert nicht.“ Dann schloss er im dritten Stock eine der kleinen schwarzen Türen auf.",
+ "belohnung": {
+  "ep": 220,
+  "perlen": 22,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Viel Lärm um nichts",
+  "text": "Shakespeare schrieb das Stück um 1598. Darin reden zwei Menschen dauernd schlecht übereinander und verlieben sich am Ende. Auch Jane und Mr. Rochester necken sich gern."
+ },
+ "bildLoesung": "buecher/jane-eyre/bilder/je07_04b_die-kleine-schwarze-tuer.webp"
+}

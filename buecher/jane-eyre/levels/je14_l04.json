@@ -1,0 +1,85 @@
+{
+ "id": "je14_l04",
+ "kapitel": 14,
+ "kapitelTitel": "Heimkehr",
+ "level": 4,
+ "titel": "Wer bringt das Wasser?",
+ "buch": "Jane Eyre (Charlotte Brontë)",
+ "bild": "buecher/jane-eyre/bilder/je14_04_wer-bringt-das-wasser.webp",
+ "szene": "In der Küche erschrickt Mary, als wäre ich ein Gespenst. Mr. Rochester hat nach Wasser und Kerzen geklingelt. „Geben Sie mir das Tablett“, sage ich. Meine Hände zittern so, dass die Hälfte verschüttet. Er lehnt am Kamin. Pilot spitzt die Ohren, winselt und springt an mir hoch. „Was ist denn los?“, fragt Mr. Rochester. „Bist du das, Mary?“ „Mary ist in der Küche“, sage ich leise. Er streckt die Hand aus, und ich nehme sie. „Das sind ihre Finger!“, ruft er. „Ihre kleinen Finger! Jane? Jane Eyre?“ „Ja. Ich bin zu Ihnen zurückgekommen.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Wer bringt das Wasser?",
+   "frage": "Wer bringt das Tablett herein?",
+   "optionen": [
+    {
+     "text": "Jane",
+     "richtig": true
+    },
+    {
+     "text": "Mary"
+    },
+    {
+     "text": "der alte John"
+    }
+   ],
+   "tipps": [
+    "† „Geben Sie mir das Tablett“, sagt sie."
+   ],
+   "notiz": "Jane erzählt ihm nicht, dass sie den Ruf wirklich gehört hat. Sie will ihn nicht erschrecken. Im Buch verrät sie es nur dir: »als auch ich den geheimnisvollen Ruf vernahm«. So weit voneinander entfernt!"
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Wer bringt das Wasser?",
+   "frage": "Wer erkennt Jane zuerst?",
+   "optionen": [
+    {
+     "text": "Pilot",
+     "richtig": true
+    },
+    {
+     "text": "Mr. Rochester"
+    },
+    {
+     "text": "niemand"
+    }
+   ],
+   "tipps": [
+    "† Er hat vier Pfoten."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Wer bringt das Wasser?",
+   "frage": "Woran erkennt Mr. Rochester Jane?",
+   "optionen": [
+    {
+     "text": "an ihren kleinen Fingern",
+     "richtig": true
+    },
+    {
+     "text": "an ihrem Hut"
+    },
+    {
+     "text": "an ihren Schritten"
+    }
+   ],
+   "tipps": [
+    "† Sehen kann er nicht. Aber er kann fühlen."
+   ]
+  }
+ ],
+ "aufloesung": "Am nächsten Tag gingen wir durch die sonnigen Felder. „Willst du mich heiraten?“, fragte er. „Einen blinden Mann, den du an der Hand führen musst?“ „Ja, Sir.“ Dann erzählte er mir etwas Seltsames. Vor vier Tagen, um Mitternacht, hatte er am Fenster laut nach mir gerufen: „Jane! Jane! Jane!“ Und eine Stimme hatte geantwortet: „Ich komme!“",
+ "belohnung": {
+  "ep": 280,
+  "perlen": 28,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Lesen mit den Fingern",
+  "text": "Schon 1825 dachte sich der blinde Louis Braille in Frankreich eine Schrift aus, die man fühlen kann. Er war erst sechzehn. Sechs kleine Punkte reichen für alle Buchstaben."
+ },
+ "bildLoesung": "buecher/jane-eyre/bilder/je14_04b_ihre-kleinen-finger.webp"
+}

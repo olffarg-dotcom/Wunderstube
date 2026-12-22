@@ -1,0 +1,53 @@
+{
+  "id": "jane-eyre",
+  "titel": "Jane Eyre",
+  "untertitel": "nach Charlotte Brontë",
+  "uebersetzung": "Übersetzung von Marie von Borch, um 1888",
+  "autor": "Charlotte Brontë",
+  "gratisKapitel": [
+    1
+  ],
+  "levelQuelle": "buecher/jane-eyre/levels",
+  "bilderOrdner": "buecher/jane-eyre/bilder",
+  "weltkarte": false,
+  "raenge": [
+    [
+      0,
+      "Waisenkind",
+      "🕯"
+    ],
+    [
+      1500,
+      "Schülerin",
+      "📖"
+    ],
+    [
+      4500,
+      "Gouvernante",
+      "🎨"
+    ],
+    [
+      8500,
+      "Freie Frau",
+      "🌿"
+    ]
+  ],
+  "quelleText": "„Jane Eyre, die Waise von Lowood“ von Charlotte Brontë (1847), aus dem Englischen von Marie von Borch, Verlag Philipp Reclam jun., Leipzig, um 1888. Die Kapiteltitel sind ergänzt.",
+  "quellen": [
+    {
+      "titel": "Jane Eyre, die Waise von Lowood (von Borch, um 1888)",
+      "url": "https://www.projekt-gutenberg.org/authors/charlotte-bronte/books/charlotte-bront-jane-eyre-die-waise-von-lowood/"
+    },
+    {
+      "titel": "Jane Eyre: An Autobiography (1847)",
+      "url": "https://www.gutenberg.org/ebooks/1260"
+    }
+  ],
+  "autorId": "bronte",
+  "jahr": "1847",
+  "kurztitel": "Jane Eyre",
+  "klappentext": "Jane ist arm, klein und hat keine Eltern mehr. Aber sie sagt, was sie denkt. Als junge Lehrerin kommt sie in ein großes, einsames Haus. Der Hausherr ist schroff und klug, und nachts lacht jemand im dritten Stock. Was verbirgt Thornfield?",
+  "genre": "Lebensgeschichte · Geheimnis",
+  "originalCodeHash": "dc23b19a56c5479063f0f567e1b736f2574345a2ee9d794eefa99e4564900ce7",
+  "ausgabe": "Übersetzung Marie von Borch um 1888, Lesefehler berichtigt"
+}

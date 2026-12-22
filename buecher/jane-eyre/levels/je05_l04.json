@@ -1,0 +1,92 @@
+{
+ "id": "je05_l04",
+ "kapitel": 5,
+ "kapitelTitel": "Der Hausherr",
+ "level": 4,
+ "titel": "Woher Adele kommt",
+ "buch": "Jane Eyre (Charlotte Brontë)",
+ "bild": "buecher/jane-eyre/bilder/je05_04_woher-adele-kommt.webp",
+ "szene": "Adele spielt mit Pilot Federball. Mr. Rochester geht mit mir auf und ab. „Ich erzähle Ihnen von Adele“, sagt er. „In Paris liebte ich ihre Mutter, eine Tänzerin. Ich schenkte ihr Schmuck und Kleider. Eines Abends wartete ich auf dem Balkon. Da kam sie mit einem anderen Mann nach Hause. Die beiden lachten über mich! Ich trennte mich von ihr. Später lief sie fort nach Italien und ließ ihr Kind allein zurück. Da holte ich Adele nach England.“ Er sieht mich an. „Wollen Sie jetzt lieber eine andere Schülerin?“ „Nein“, sage ich. „Jetzt habe ich sie noch lieber.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Bring Mr. Rochesters Geschichte in die richtige Reihenfolge.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Er liebt eine Tänzerin in Paris"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Er schenkt ihr Schmuck und Kleider"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Er wartet auf dem Balkon"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Sie kommt mit einem anderen Mann"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Sie lässt Adele allein zurück"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Er holt Adele nach England"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Zuerst ist er verliebt. Auf dem Balkon merkt er, dass etwas nicht stimmt."
+   ],
+   "notiz": "Adele, findet Jane, »ist weder für die Sünden ihrer Mutter, noch für die Ihren verantwortlich«. Und noch etwas merkt sie: Mr. Rochester kommt ihr gar nicht mehr hässlich vor. Sein Gesicht sieht sie jetzt am liebsten."
+  }
+ ],
+ "aufloesung": "Ich blieb noch draußen und spielte mit Adele. Dann nahm ich sie auf den Schoß und ließ sie plappern. Ich suchte in ihrem Gesicht nach etwas von Mr. Rochester. Da war nichts. Er sagte auch, er sei nicht ihr Vater. Nachts lag ich wach. Eines verstand ich nicht: Warum hatte er vorhin so voller Schmerz zu den Zinnen hinaufgesehen?",
+ "belohnung": {
+  "ep": 190,
+  "perlen": 19,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Federball",
+  "text": "Beim alten Federball schlug man den Ball so oft wie möglich hin und her, ohne Netz. Daraus wurde um 1870 in England das Badminton, benannt nach einem Landhaus."
+ },
+ "bildLoesung": "buecher/jane-eyre/bilder/je05_04b_auf-janes-schoss.webp"
+}

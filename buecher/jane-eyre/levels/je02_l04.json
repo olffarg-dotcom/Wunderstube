@@ -1,0 +1,100 @@
+{
+ "id": "je02_l04",
+ "kapitel": 2,
+ "kapitelTitel": "Die Schule Lowood",
+ "level": 4,
+ "titel": "Helen denkt anders",
+ "buch": "Jane Eyre (Charlotte Brontë)",
+ "bild": "buecher/jane-eyre/bilder/je02_04_helen-denkt-anders.webp",
+ "szene": "Helen weiß im Unterricht alles. Trotzdem schimpft Miss Scatcherd mit ihr. „Du schmutziges Mädchen! Du hast deine Nägel nicht geputzt!“ Dabei war doch das Wasser gefroren! Helen sagt nichts, auch nicht, als sie geschlagen wird. Abends setze ich mich zu ihr. „Ich würde mich wehren“, sage ich. „Wer uns ohne Grund schlägt, den müssen wir hart zurückschlagen!“ Helen schüttelt den Kopf. „Man soll auch seine Feinde lieben“, sagt sie. „Ich trage es lieber geduldig. Das Leben ist zu kurz, um Unrecht aufzuschreiben.“ „Ich kann die nicht lieben, die mich quälen“, sage ich.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Wer denkt so? Ordne die Sätze den beiden Mädchen zu.",
+   "tafeln": [
+    {
+     "id": "t1",
+     "name": "Jane"
+    },
+    {
+     "id": "t2",
+     "name": "Helen"
+    }
+   ],
+   "karten": [
+    {
+     "text": "„Ich würde mich wehren.“",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "„Wer uns ohne Grund schlägt, den schlagen wir zurück.“",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "„Ich kann die nicht lieben, die mich quälen.“",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "„Man soll auch seine Feinde lieben.“",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "„Ich trage es lieber geduldig.“",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "„Das Leben ist zu kurz, um Unrecht aufzuschreiben.“",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Jane will sich wehren. Helen will verzeihen."
+   ],
+   "notiz": "»Liebet eure Feinde, segnet die, so euch fluchen«: Diesen Satz aus der Bibel nimmt Helen ernst. Sie sagt aber auch, dass sie unordentlich ist und in der Stunde träumt. An Miss Temple lobt sie, dass sie Fehler sanft erklärt."
+  }
+ ],
+ "aufloesung": "Ich verstand Helen nicht ganz. Aber ich spürte, dass sie viel nachgedacht hatte. „Wärst du nicht glücklicher“, fragte sie, „wenn du Mrs. Reeds Strenge vergessen könntest?“ Darauf wusste ich keine Antwort. Da rief ein großes Mädchen: „Helen Burns, räum sofort deine Schublade auf!“",
+ "belohnung": {
+  "ep": 140,
+  "perlen": 14,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Zwei Meinungen",
+  "text": "Haben Jane oder Helen recht? Das Buch lässt beide zu Wort kommen. Man kann verzeihen und sich trotzdem Hilfe holen. Lehrer dürfen Kinder heute bei uns nicht schlagen."
+ },
+ "bildLoesung": "buecher/jane-eyre/bilder/je02_04b_die-schublade.webp"
+}

@@ -1,0 +1,107 @@
+{
+ "id": "je08_l04",
+ "kapitel": 8,
+ "kapitelTitel": "Zurück nach Gateshead",
+ "level": 4,
+ "titel": "Zu Fuß nach Thornfield",
+ "buch": "Jane Eyre (Charlotte Brontë)",
+ "bild": "buecher/jane-eyre/bilder/je08_04_zu-fuss-nach-thornfield.webp",
+ "szene": "Aus einer Woche ist ein Monat geworden. Endlich fahre ich zurück! In Millcote lasse ich meinen Koffer im Gasthaus und gehe zu Fuß. Es ist ein warmer Juniabend. Der alte Weg führt durch Felder. Auf den Wiesen wird Heu gemacht, das riecht herrlich. Schneller, Jane, schneller! An den Hecken blühen Rosen, aber ich habe keine Zeit zum Pflücken. Ich komme an einem hohen Dornenstrauch vorbei. Dahinter sind steinerne Stufen, da steigt man über den Zaun. Und auf den Stufen sitzt Mr. Rochester und schreibt in ein Buch.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Zeichne Janes Heimweg über die Felder.",
+   "breite": 7,
+   "hoehe": 10,
+   "wegpunkte": [
+    {
+     "x": 5,
+     "y": 0,
+     "name": "Gasthaus in Millcote"
+    },
+    {
+     "x": 2,
+     "y": 1,
+     "name": "Felder"
+    },
+    {
+     "x": 5,
+     "y": 4,
+     "name": "Heuwiese"
+    },
+    {
+     "x": 1,
+     "y": 5,
+     "name": "Rosenhecke"
+    },
+    {
+     "x": 4,
+     "y": 8,
+     "name": "Dornenstrauch"
+    },
+    {
+     "x": 2,
+     "y": 9,
+     "name": "Steinstufen"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 3,
+     "y": 2,
+     "kurz": "W",
+     "name": "Eingezäunte Weide†"
+    },
+    {
+     "x": 3,
+     "y": 3,
+     "kurz": "W",
+     "name": "Eingezäunte Weide†"
+    },
+    {
+     "x": 4,
+     "y": 2,
+     "kurz": "W",
+     "name": "Eingezäunte Weide†"
+    },
+    {
+     "x": 2,
+     "y": 6,
+     "kurz": "Z",
+     "name": "Zweite Weide†"
+    },
+    {
+     "x": 3,
+     "y": 6,
+     "kurz": "Z",
+     "name": "Zweite Weide†"
+    },
+    {
+     "x": 2,
+     "y": 7,
+     "kurz": "Z",
+     "name": "Zweite Weide†"
+    }
+   ],
+   "zuglimitPuffer": 4,
+   "rasterHinweis": "† Lage frei gezeichnet",
+   "tipps": [
+    "† Die Weiden sind abgesperrt. Geh außen herum."
+   ],
+   "minZuege": 24,
+   "notiz": "»Es giebt kein größeres Glück als das, von seinen Nebenmenschen geliebt zu werden«, schreibt Jane über diesen Abend. Alle reden von der Hochzeit mit Blanche. Doch Jane wundert sich: Mr. Rochester reitet nie zu ihr hin."
+  }
+ ],
+ "aufloesung": "„Da sind Sie ja!“, rief er. „Einen ganzen Monat weg! Haben Sie mich vergessen?“ Ich wollte still vorbeigehen. Doch da hörte ich mich sagen: „Es macht mich froh, wieder bei Ihnen zu sein. Wo Sie sind, da ist mein Zuhause.“ Dann lief ich davon, so schnell ich konnte. Adele hüpfte vor Freude, als sie mich sah.",
+ "belohnung": {
+  "ep": 230,
+  "perlen": 23,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Heu",
+  "text": "Heu ist getrocknetes Gras. Man mäht es im Sommer, wendet es in der Sonne und füttert im Winter damit die Tiere. Früher halfen dabei alle im Dorf mit Sensen und Rechen."
+ },
+ "bildLoesung": "buecher/jane-eyre/bilder/je08_04b_auf-den-steinstufen.webp"
+}

@@ -1,0 +1,100 @@
+{
+ "id": "je09_l03",
+ "kapitel": 9,
+ "kapitelTitel": "Unter der Kastanie",
+ "level": 3,
+ "titel": "Seide und Edelsteine",
+ "buch": "Jane Eyre (Charlotte Brontë)",
+ "bild": "buecher/jane-eyre/bilder/je09_03_seide-und-edelsteine.webp",
+ "szene": "Am Morgen denke ich: Habe ich das nur geträumt? Nein! Mr. Rochester will in vier Wochen heiraten. Er fährt mit mir einkaufen. Im Seidenladen sucht er rosa Atlas und lila Seide aus. Beim Juwelier will er mir Diamanten kaufen. Mir wird ganz heiß. Ich bin doch keine Puppe! Ich nehme nur schwarzen Stoff und perlgraue Seide. „Ich bleibe Adeles Lehrerin und verdiene mein Geld selbst“, sage ich. „Davon kaufe ich mir meine Kleider.“ Er lacht laut. „Du bist einmalig, Jane!“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Wer wünscht sich was für die Hochzeit?",
+   "tafeln": [
+    {
+     "id": "t1",
+     "name": "Mr. Rochester"
+    },
+    {
+     "id": "t2",
+     "name": "Jane"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Rosa Atlas",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Lila Seide",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Diamanten",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Schwarzer Stoff",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Perlgraue Seide",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Selbst verdientes Geld",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Mr. Rochester mag es bunt und kostbar. Jane mag es schlicht."
+   ],
+   "notiz": "Jane fragt, warum er so getan hat, als liebe er Blanche. Er wollte sie eifersüchtig machen. Das findet sie gar nicht lustig: »Jetzt sind Sie klein«, sagt sie, nicht größer als die Spitze ihres kleinen Fingers."
+  }
+ ],
+ "aufloesung": "Auf der Heimfahrt fiel mir mein Onkel auf Madeira ein. Wenn ich einmal etwas Eigenes hätte! Noch am selben Tag schrieb ich ihm: Ich lebe, und ich heirate Mr. Rochester. Der Brief ging auf die Reise. Was er auslösen würde, ahnte ich nicht.",
+ "belohnung": {
+  "ep": 240,
+  "perlen": 24,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Atlas zum Anziehen",
+  "text": "Atlas ist nicht nur ein Buch mit Landkarten. So heißt auch ein Stoff, der auf einer Seite stark glänzt, oft aus Seide. Man nennt ihn auch Satin."
+ },
+ "bildLoesung": "buecher/jane-eyre/bilder/je09_03b_brief-nach-madeira.webp"
+}

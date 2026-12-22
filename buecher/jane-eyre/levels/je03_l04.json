@@ -1,0 +1,85 @@
+{
+ "id": "je03_l04",
+ "kapitel": 3,
+ "kapitelTitel": "Helen und Miss Temple",
+ "level": 4,
+ "titel": "Abschied von Helen",
+ "buch": "Jane Eyre (Charlotte Brontë)",
+ "bild": "buecher/jane-eyre/bilder/je03_04_abschied-von-helen.webp",
+ "szene": "Es ist elf Uhr, alle schlafen. Ich schleiche barfuß durch das Haus. Helen liegt in einem kleinen Bett in Miss Temples Zimmer. Die Pflegerin ist eingeschlafen. „Bist du es wirklich, Jane?“, fragt Helen. Ihre Stirn ist kalt, aber ihr Lächeln ist wie immer. „Deine Füße sind nackt“, flüstert sie. „Komm unter meine Decke.“ Sie legt den Arm um mich. „Ich bin glücklich“, sagt sie. „Sei nicht traurig. Ich gehe zu Gott.“ Sie glaubt ganz fest daran. „Ich bleibe bei dir“, sage ich. „Gute Nacht, Jane.“ „Gute Nacht, Helen.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was geschieht in dieser Nacht?",
+   "frage": "Wo findet Jane ihre Freundin?",
+   "optionen": [
+    {
+     "text": "in Miss Temples Zimmer",
+     "richtig": true
+    },
+    {
+     "text": "im Garten"
+    },
+    {
+     "text": "in der Küche"
+    }
+   ],
+   "tipps": [
+    "† Wem gehört das Zimmer mit dem kleinen Bett?"
+   ],
+   "notiz": "Auf Helens Grab wuchs fünfzehn Jahre lang nur Gras. Dann kam eine graue Marmortafel dazu, mit ihrem Namen und dem Wort »Resurgam.« Das ist Latein und heißt: Ich werde auferstehen."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was geschieht in dieser Nacht?",
+   "frage": "Was bietet Helen ihr an?",
+   "optionen": [
+    {
+     "text": "ihre Decke",
+     "richtig": true
+    },
+    {
+     "text": "ein Buch"
+    },
+    {
+     "text": "ein Glas Wasser"
+    }
+   ],
+   "tipps": [
+    "† Janes Füße sind nackt und kalt."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was geschieht in dieser Nacht?",
+   "frage": "Was verspricht Jane?",
+   "optionen": [
+    {
+     "text": "bei ihr zu bleiben",
+     "richtig": true
+    },
+    {
+     "text": "den Arzt zu holen"
+    },
+    {
+     "text": "nach Gateshead zu fahren"
+    }
+   ],
+   "tipps": [
+    "† Jane lässt ihre Freundin nicht allein."
+   ]
+  }
+ ],
+ "aufloesung": "Wir schliefen beide ein. Als ich aufwachte, trug mich jemand durch den Flur. Man sagte mir zuerst nichts. Später erfuhr ich, dass Miss Temple uns am Morgen gefunden hatte, mein Gesicht an Helens Schulter. Ich schlief. Helen war in der Nacht gestorben.",
+ "belohnung": {
+  "ep": 150,
+  "perlen": 15,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Eine echte Helen",
+  "text": "Das Vorbild für Helen war Charlottes große Schwester Maria. Sie wurde in der Schule krank und starb mit elf Jahren. Wenn dich etwas sehr traurig macht, hilft es, mit jemandem darüber zu reden."
+ },
+ "bildLoesung": "buecher/jane-eyre/bilder/je03_04b_das-grab-im-gras.webp"
+}

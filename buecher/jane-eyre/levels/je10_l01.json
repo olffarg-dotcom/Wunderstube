@@ -1,0 +1,131 @@
+{
+ "id": "je10_l01",
+ "kapitel": 10,
+ "kapitelTitel": "Die Hochzeit",
+ "level": 1,
+ "titel": "Der gespaltene Baum",
+ "buch": "Jane Eyre (Charlotte Brontë)",
+ "bild": "buecher/jane-eyre/bilder/je10_01_der-gespaltene-baum.webp",
+ "szene": "Morgen ist meine Hochzeit. Meine Koffer sind gepackt. Aber ich habe Angst und halte es drinnen nicht aus. Mr. Rochester ist noch nicht zurück, und es stürmt. Im Garten stehe ich vor der alten Kastanie. Der Blitz hat sie in zwei Hälften gespalten, doch unten halten die Wurzeln sie zusammen. „Gut, dass ihr euch nicht loslasst“, sage ich zu dem Baum. Durch den Spalt sehe ich den Mond, rot wie Blut. Im Gras liegen Äpfel, die der Wind abgerissen hat. Ich laufe zum Parktor. Da, Hufschläge! Vorneweg rennt Pilot.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Finde fünf Dinge in dieser Sturmnacht.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "Gespaltener Baum",
+     "x": 44.0,
+     "y": 60.6,
+     "r": 14.0,
+     "flaechen": [
+      {
+       "x": 30,
+       "y": 41.3,
+       "w": 28,
+       "h": 38.7
+      },
+      {
+       "x": 62,
+       "y": 30,
+       "w": 38,
+       "h": 17
+      },
+      {
+       "x": 0,
+       "y": 0,
+       "w": 70,
+       "h": 26
+      }
+     ]
+    },
+    {
+     "id": "z2",
+     "name": "Roter Mond",
+     "x": 48.0,
+     "y": 33.9,
+     "r": 12.0,
+     "flaechen": [
+      {
+       "x": 36,
+       "y": 27,
+       "w": 24,
+       "h": 13.8
+      }
+     ]
+    },
+    {
+     "id": "z3",
+     "name": "Äpfel im Gras",
+     "x": 48.4,
+     "y": 93.0,
+     "r": 11.4,
+     "flaechen": [
+      {
+       "x": 37,
+       "y": 86,
+       "w": 22.8,
+       "h": 14
+      },
+      {
+       "x": 60,
+       "y": 90.7,
+       "w": 4,
+       "h": 9.3
+      }
+     ]
+    },
+    {
+     "id": "z4",
+     "name": "Parktor",
+     "x": 81.5,
+     "y": 61.5,
+     "r": 17.8,
+     "flaechen": [
+      {
+       "x": 63,
+       "y": 51.5,
+       "w": 37,
+       "h": 20.0
+      }
+     ]
+    },
+    {
+     "id": "z5",
+     "name": "Hund Pilot",
+     "x": 77.5,
+     "y": 81.4,
+     "r": 16.3,
+     "flaechen": [
+      {
+       "x": 60,
+       "y": 72.2,
+       "w": 35,
+       "h": 18.3
+      }
+     ]
+    }
+   ],
+   "stoerer": [],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Hier ist nichts Gesuchtes.",
+   "tipps": [
+    "† Der Mond scheint durch den Spalt im Baum. Pilot läuft vor dem Tor."
+   ],
+   "notiz": "Auf den Kofferschildern steht schon »Mrs. Rochester, Western Hotel, London«. Jane bringt es nicht fertig, sie anzunageln. Diese Mrs. Rochester gibt es ja noch gar nicht, findet sie."
+  }
+ ],
+ "aufloesung": "Mr. Rochester hob mich zu sich aufs Pferd. „Du kannst wohl nicht ohne mich sein!“, lachte er. Dann fühlte er meine heißen Hände. „Ist etwas passiert?“ „Jetzt habe ich keine Angst mehr“, sagte ich. „Aber gestern Nacht, als Sie weg waren, da war jemand in meinem Zimmer.“",
+ "belohnung": {
+  "ep": 240,
+  "perlen": 24,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Blitz und Baum",
+  "text": "Ein Blitz ist heißer als die Oberfläche der Sonne. Das Wasser im Baum verdampft schlagartig und sprengt das Holz. Stell dich bei Gewitter deshalb nie unter einen Baum!"
+ },
+ "bildLoesung": "buecher/jane-eyre/bilder/je10_01b_auf-dem-pferd.webp"
+}

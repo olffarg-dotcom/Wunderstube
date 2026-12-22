@@ -1,0 +1,90 @@
+{
+ "id": "je09_l02",
+ "kapitel": 9,
+ "kapitelTitel": "Unter der Kastanie",
+ "level": 2,
+ "titel": "Bleiben oder gehen?",
+ "buch": "Jane Eyre (Charlotte Brontë)",
+ "bild": "buecher/jane-eyre/bilder/je09_02_bleiben-oder-gehen.webp",
+ "szene": "Wir sitzen auf der Bank unter der Kastanie. Ich soll nach Irland, sagt er, zu fünf Schwestern. Irland ist so weit weg! Weit weg von ihm. Ich fange an zu weinen und kann nicht mehr still sein. Bleiben und zusehen, wie er Blanche heiratet? Niemals! Ich bin arm und klein, aber ich bin keine Maschine. Ich habe ein Herz wie er. Da sagt er: „Dich will ich heiraten, Jane, nicht Blanche!“ Macht er sich lustig? Ich will sein Gesicht im Mondlicht sehen. Wenn er es ernst meint, sage ich Ja.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "ueberzeugen",
+   "aufgabe": "Hilf Jane, für sich selbst zu sprechen.",
+   "gegenueber": "Mr. Rochester",
+   "anzeige": "Janes Mut†",
+   "stufen": [
+    "traurig†",
+    "stolz†",
+    "glücklich†"
+   ],
+   "reaktion": "† Er versteht dich nicht.",
+   "runden": [
+    {
+     "einwand": "Irland ist doch nicht weit.",
+     "karten": [
+      {
+       "text": "Es ist weit weg von Ihnen.",
+       "richtig": true
+      },
+      {
+       "text": "† Irland ist mir egal."
+      },
+      {
+       "text": "† Ich werde leicht seekrank."
+      }
+     ],
+     "antwort": "† Er schweigt und hört zu."
+    },
+    {
+     "einwand": "Bleiben Sie doch einfach hier!",
+     "karten": [
+      {
+       "text": "Ich bin keine Maschine ohne Gefühl.",
+       "richtig": true
+      },
+      {
+       "text": "† Gern, ich diene auch Blanche."
+      },
+      {
+       "text": "† Nur für doppelten Lohn."
+      }
+     ],
+     "antwort": "† Er nimmt deine Hand."
+    },
+    {
+     "einwand": "Ich will Sie heiraten, Jane.",
+     "karten": [
+      {
+       "text": "Zeigen Sie mir Ihr Gesicht im Mondlicht.",
+       "richtig": true
+      },
+      {
+       "text": "† Wer’s glaubt! Gute Nacht."
+      },
+      {
+       "text": "† Fragen Sie Mrs. Fairfax."
+      }
+     ],
+     "antwort": "† Er dreht sein Gesicht ins Mondlicht."
+    }
+   ],
+   "tipps": [
+    "† In der Szene steht, was Jane fühlt und was sie sehen will."
+   ],
+   "notiz": "»Ich bin ein freies, menschliches Wesen mit einem unabhängigen Willen«, sagt Jane. In der Nacht schlägt der Blitz in den großen Kastanienbaum ein und spaltet ihn in der Mitte. Adele erzählt es ihr am Morgen."
+  }
+ ],
+ "aufloesung": "Sein Gesicht war rot und aufgeregt. „Quäl mich nicht! Sag schnell Ja!“ Er meinte es ernst! „Ja, ich will Sie heiraten“, sagte ich. Er hielt mich fest. „Gott möge mir verzeihen“, murmelte er. Warum nur? Da kam Wind auf. Blitz und Donner! Wir rannten durch den Regen ins Haus.",
+ "belohnung": {
+  "ep": 240,
+  "perlen": 24,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Gleich viel wert",
+  "text": "Jane sagt einem reichen Mann, dass sie als Mensch genauso viel zählt wie er. 1847 war das kühn. Frauen durften damals nicht wählen, und was sie besaßen, gehörte nach der Hochzeit meist ihrem Mann."
+ },
+ "bildLoesung": "buecher/jane-eyre/bilder/je09_02b_durch-den-regen.webp"
+}

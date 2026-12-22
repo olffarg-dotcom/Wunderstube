@@ -1,0 +1,90 @@
+{
+ "id": "je05_l03",
+ "kapitel": 5,
+ "kapitelTitel": "Der Hausherr",
+ "level": 3,
+ "titel": "Eine ehrliche Antwort",
+ "buch": "Jane Eyre (Charlotte Brontë)",
+ "bild": "buecher/jane-eyre/bilder/je05_03_eine-ehrliche-antwort.webp",
+ "szene": "Tagelang sehe ich Mr. Rochester kaum. Dann ruft er mich wieder ans Feuer. Er schaut in die Flammen, und ich schaue ihn an. Er merkt es sofort. Gleich wird er mich etwas Unangenehmes fragen! Schön ist er nicht, das würde ich auch zugeben. Befehlen darf er mir nicht bloß deshalb, weil er älter ist und mehr von der Welt gesehen hat. Es kommt darauf an, was er daraus gemacht hat. Und Angst habe ich auch keine vor ihm. Ich verstehe nur nicht immer, was er meint.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "ueberzeugen",
+   "aufgabe": "Antworte so ehrlich wie Jane.",
+   "gegenueber": "Mr. Rochester",
+   "anzeige": "Mr. Rochester†",
+   "stufen": [
+    "spöttisch†",
+    "erstaunt†",
+    "beeindruckt†"
+   ],
+   "reaktion": "† Er winkt ab: Das meinst du nicht ernst.",
+   "runden": [
+    {
+     "einwand": "Finden Sie mich schön?",
+     "karten": [
+      {
+       "text": "Nein, Sir.",
+       "richtig": true
+      },
+      {
+       "text": "† Sie sind der Schönste in England."
+      },
+      {
+       "text": "† Fragen Sie Pilot."
+      }
+     ],
+     "antwort": "† Er zieht die dunklen Brauen hoch."
+    },
+    {
+     "einwand": "Darf ich Ihnen befehlen, weil ich älter bin?",
+     "karten": [
+      {
+       "text": "Nicht nur deshalb.",
+       "richtig": true
+      },
+      {
+       "text": "† Ja, immer und alles."
+      },
+      {
+       "text": "† Ich bin älter als Sie."
+      }
+     ],
+     "antwort": "† Er lacht leise."
+    },
+    {
+     "einwand": "Haben Sie Angst vor mir?",
+     "karten": [
+      {
+       "text": "Nein, ich verstehe Sie nur nicht.",
+       "richtig": true
+      },
+      {
+       "text": "† Ja, ich laufe gleich weg."
+      },
+      {
+       "text": "† Nur vor Ihrem Pferd."
+      }
+     ],
+     "antwort": "† Er sieht dich lange an."
+    }
+   ],
+   "tipps": [
+    "† Lies nach, was Jane am Feuer denkt. Genau das sagt sie."
+   ],
+   "notiz": "»Sie prüfen mein Gesicht, Miß Eyre«, sagt Mr. Rochester und fragt, ob sie ihn schön findet. Jane antwortet, bevor sie nachgedacht hat: »Nein, Sir!« Danach will sie sich entschuldigen. Er aber mag gerade, dass sie ihm nicht schmeichelt."
+  }
+ ],
+ "aufloesung": "Er lachte, statt böse zu werden. Von da an redete er gern mit mir. Er sagte, er habe früher vieles falsch gemacht und wolle ein besserer Mensch werden. Was er damit meinte, blieb mir ein Rätsel. Dann hüpfte Adele herein, in einem rosa Kleid aus Paris, und tanzte durchs Zimmer.",
+ "belohnung": {
+  "ep": 180,
+  "perlen": 18,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Ehrlich und freundlich",
+  "text": "Man kann die Wahrheit sagen, ohne jemanden zu kränken. Jane merkt selbst, dass ihr Nein sehr direkt war. Sie bleibt aber dabei. Beides zusammen macht ihr Gespräch so lebendig."
+ },
+ "bildLoesung": "buecher/jane-eyre/bilder/je05_03b_das-kleid-aus-paris.webp"
+}

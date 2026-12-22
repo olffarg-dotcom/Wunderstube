@@ -1,0 +1,92 @@
+{
+ "id": "je11_l01",
+ "kapitel": 11,
+ "kapitelTitel": "Allein im Moor",
+ "level": 1,
+ "titel": "Rochesters Geschichte",
+ "buch": "Jane Eyre (Charlotte Brontë)",
+ "bild": "buecher/jane-eyre/bilder/je11_01_rochesters-geschichte.webp",
+ "szene": "Als ich aus meinem Zimmer komme, sitzt Mr. Rochester vor der Tür. „Verzeih mir!“, sagt er. Im Herzen verzeihe ich ihm sofort. Dann erzählt er: „Mein Vater wollte unser Land nicht teilen. Alles sollte mein Bruder bekommen. Mich schickte er nach Jamaika, damit ich die reiche Bertha heirate. Ich kannte sie kaum. Nach der Hochzeit wurde sie krank im Kopf. Dann starben mein Bruder und mein Vater, und ich erbte Thornfield. Ich brachte Bertha heimlich dorthin. Zehn Jahre lang reiste ich durch Europa und war nie froh. Und dann saßest du auf dem Zaun.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Ordne Mr. Rochesters Leben.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Sein Vater schickt ihn nach Jamaika"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Er heiratet Bertha"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Bertha wird krank"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Er erbt Thornfield"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Er reist durch Europa"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Er trifft Jane am Zaun"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Krank wird Bertha erst nach der Hochzeit. Jane trifft er ganz zuletzt."
+   ],
+   "notiz": "»Sie sind unerbittlich in Bezug auf jene unglückliche Frau«, sagt Jane im Buch. Sie ist die Einzige, die für Bertha Mitleid zeigt, und das an dem Tag, an dem ihr eigenes Glück zerbrochen ist."
+  }
+ ],
+ "aufloesung": "Er tat mir leid. Aber mir fiel etwas auf. „Sie sprechen voller Hass von dieser armen Frau“, sagte ich. „Sie kann doch nichts dafür, dass sie krank ist.“ Er sah mich an. „Komm mit mir nach Frankreich“, bat er. „Dort kennt uns niemand. Wir leben zusammen, als wärst du meine Frau.“",
+ "belohnung": {
+  "ep": 250,
+  "perlen": 25,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Reich durch Zucker",
+  "text": "Berthas Vater war ein reicher Pflanzer auf Jamaika. Dort wuchs Zucker. Auf solchen Feldern mussten damals versklavte Menschen aus Afrika arbeiten. Erst 1838 waren sie auf Jamaika wirklich frei."
+ },
+ "bildLoesung": "buecher/jane-eyre/bilder/je11_01b_ein-haus-am-meer.webp"
+}

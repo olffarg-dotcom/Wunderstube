@@ -1,0 +1,85 @@
+{
+ "id": "je12_l01",
+ "kapitel": 12,
+ "kapitelTitel": "Moorhouse",
+ "level": 1,
+ "titel": "Hannah an der Tür",
+ "buch": "Jane Eyre (Charlotte Brontë)",
+ "bild": "buecher/jane-eyre/bilder/je12_01_hannah-an-der-tuer.webp",
+ "szene": "Ich klopfe. Die alte Hannah macht auf und hält mir ihre Kerze ins Gesicht. „Bitte, darf ich im Stall schlafen?“, frage ich. „Und haben Sie ein Stück Brot?“ Sie schaut misstrauisch. „Hier ist ein Penny, und jetzt fort! Am Ende warten draußen noch Einbrecher.“ Einen Penny kann ich nicht essen! Aber die Tür ist schon zu, und der Riegel schnappt. Ich sinke auf die nassen Stufen. „Nun kann ich nur noch sterben“, sage ich laut. Da antwortet eine Stimme aus dem Dunkeln. Es ist St. John Rivers, der Herr des Hauses. Er hat alles gehört.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Wer hilft Jane in der Regennacht?",
+   "frage": "Was gibt Hannah Jane an der Tür?",
+   "optionen": [
+    {
+     "text": "einen Penny",
+     "richtig": true
+    },
+    {
+     "text": "einen Teller Suppe"
+    },
+    {
+     "text": "eine Decke"
+    }
+   ],
+   "tipps": [
+    "† Essen kann man ihn nicht."
+   ],
+   "notiz": "»Einen Pfennig kann ich nicht essen und ich habe keine Kraft weiter zu gehen«, sagt Jane im Buch. Zu Diana hat sie gleich Vertrauen. »Ihnen will ich vertrauen«, sagt sie zu ihr."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Wer hilft Jane in der Regennacht?",
+   "frage": "Wovor hat Hannah Angst?",
+   "optionen": [
+    {
+     "text": "vor Einbrechern",
+     "richtig": true
+    },
+    {
+     "text": "vor dem Gewitter"
+    },
+    {
+     "text": "vor Pilot"
+    }
+   ],
+   "tipps": [
+    "† Sie fürchtet, dass draußen noch andere warten."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Wer hilft Jane in der Regennacht?",
+   "frage": "Wer hat Jane gehört?",
+   "optionen": [
+    {
+     "text": "St. John Rivers",
+     "richtig": true
+    },
+    {
+     "text": "Mr. Rochester"
+    },
+    {
+     "text": "ein Bauer"
+    }
+   ],
+   "tipps": [
+    "† Er ist der Herr des Hauses."
+   ]
+  }
+ ],
+ "aufloesung": "„Hannah, lass uns hinein“, sagte er. „Du hast deine Pflicht getan. Jetzt tue ich meine.“ Drinnen war es warm und hell. Diana, die eine Schwester, tunkte Brot in Milch und hielt es mir an den Mund. „Wie heißen Sie?“, fragte St. John. „Jane Elliott“, sagte ich. Das war nicht mein richtiger Name. Dann lag ich in einem trockenen Bett.",
+ "belohnung": {
+  "ep": 260,
+  "perlen": 26,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Pfennig oder Penny?",
+  "text": "Die alte Übersetzung macht aus dem englischen Penny einen Pfennig, damit deutsche Leser ihn kannten. Zwölf Pennys waren damals ein Schilling."
+ },
+ "bildLoesung": "buecher/jane-eyre/bilder/je12_01b_brot-und-milch.webp"
+}

@@ -1,0 +1,92 @@
+{
+ "id": "je13_l01",
+ "kapitel": 13,
+ "kapitelTitel": "Das Erbe",
+ "level": 1,
+ "titel": "Besuch im Schneesturm",
+ "buch": "Jane Eyre (Charlotte Brontë)",
+ "bild": "buecher/jane-eyre/bilder/je13_01_besuch-im-schneesturm.webp",
+ "szene": "Draußen tobt ein Schneesturm. Da geht die Tür auf, und St. John steht da, weiß wie ein Gletscher. „Ich will Ihnen eine Geschichte erzählen“, sagt er. „Ein armer Pfarrer heiratete eine reiche Tochter. Bald starben beide. Ihr Baby kam zu einer Tante, zu Mrs. Reed.“ Ich erschrecke. Er redet ruhig weiter. „Mit zehn Jahren kam das Mädchen in die Schule von Lowood. Dort wurde sie später Lehrerin. Danach war sie Gouvernante bei einem Mr. Rochester. Doch am Tag ihrer Hochzeit kam heraus, dass er schon eine Frau hatte. In der Nacht darauf verschwand sie.“ Das ist ja mein Leben!",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "St. John erzählt Janes Leben. Ordne es.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Die Eltern sterben"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Das Baby kommt zu Mrs. Reed"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Das Mädchen kommt nach Lowood"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Sie wird dort Lehrerin"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Sie wird Gouvernante"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Sie verschwindet in der Nacht"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Nach der Tante kommt die Schule. Am Ende weiß niemand, wo sie ist."
+   ],
+   "notiz": "»Feuer schmilzt Eis«, sagt Jane an diesem Abend zu St. John. Von seinem Mantel tropft der Schnee auf ihren sauberen Boden. So hartnäckig wie das Feuer fragt sie weiter, bis er ihr alles sagt."
+  }
+ ],
+ "aufloesung": "„Überall sucht man diese Jane Eyre“, sagte er. Dann zog er einen kleinen Papierstreifen aus seiner Brieftasche. Es war der abgerissene Rand! Darauf stand in meiner eigenen Schrift: Jane Eyre. Ich hatte es beim Malen hingekritzelt, ohne es zu merken. „Ja“, sagte ich. „Das bin ich. Aber wie geht es Mr. Rochester?“ Das wusste er nicht.",
+ "belohnung": {
+  "ep": 260,
+  "perlen": 26,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Gesucht!",
+  "text": "Der Anwalt Mr. Briggs hatte Anzeigen in alle Zeitungen gesetzt, um Jane zu finden. Telefon und Radio gab es noch nicht. Wer jemanden suchte, schrieb Briefe und Anzeigen. Die Zeitungsanzeigen stehen so im Buch, der Rest ist"
+ },
+ "bildLoesung": "buecher/jane-eyre/bilder/je13_01b_der-papierstreifen.webp"
+}

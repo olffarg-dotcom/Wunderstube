@@ -1,0 +1,92 @@
+{
+ "id": "je02_l01",
+ "kapitel": 2,
+ "kapitelTitel": "Die Schule Lowood",
+ "level": 1,
+ "titel": "Abreise vor Sonnenaufgang",
+ "buch": "Jane Eyre (Charlotte Brontë)",
+ "bild": "buecher/jane-eyre/bilder/je02_01_abreise-vor-sonnenaufgang.webp",
+ "szene": "Es ist der 19. Januar, fünf Uhr früh. Bessie bringt ein Licht, aber ich bin schon halb angezogen. Sie kocht mir Milch mit Brot. Ich bringe keinen Löffel hinunter. „Lebewohl, Gateshead!“, rufe ich an der Haustür. Dann gehen wir mit der Laterne durch den dunklen Garten. In der Pförtnerwohnung steht mein Koffer. Um sechs Uhr hält die Kutsche mit vier Pferden. Ich klammere mich an Bessies Hals, doch man zieht mich fort. Fünfzig Meilen fahre ich ganz allein. Der Wind rauscht in den Bäumen, und ich schlafe ein. Als ich aufwache, ist es Nacht, und eine Tür geht auf.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Ordne Janes Reise, vom Morgen bis in die Nacht.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Bessie bringt ein Licht"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Jane bekommt den Brei nicht hinunter"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "„Lebewohl, Gateshead!“"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Die Kutsche hält mit vier Pferden"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Der Wind singt Jane in den Schlaf"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "In der Nacht geht die Kutschentür auf"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Es beginnt im Haus und endet an der offenen Kutschentür."
+   ],
+   "notiz": "Bessie findet Jane schon »halb angekleidet«. Mrs. Reed ist nicht aufgestanden, um sich zu verabschieden. In Lowood schläft Jane zum ersten Mal in einem langen Saal, in dem in jedem Bett zwei Mädchen liegen."
+  }
+ ],
+ "aufloesung": "„Ist hier ein kleines Mädchen, das Jane Eyre heißt?“, fragte eine Dienerin. Ich wurde herausgehoben. Regen, Wind und Dunkelheit! Drinnen kam eine große, schlanke Dame auf mich zu. Sie berührte sanft meine Wange. „Bist du müde?“, fragte sie. Das war Miss Temple, die Leiterin von Lowood.",
+ "belohnung": {
+  "ep": 130,
+  "perlen": 13,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Fünfzig Meilen",
+  "text": "Fünfzig englische Meilen sind etwa 80 Kilometer. Eine Postkutsche brauchte dafür einen ganzen Tag, denn unterwegs wurden die Pferde gewechselt. Mit dem Auto dauert es heute gut eine Stunde."
+ },
+ "bildLoesung": "buecher/jane-eyre/bilder/je02_01b_ankunft-in-lowood.webp"
+}
