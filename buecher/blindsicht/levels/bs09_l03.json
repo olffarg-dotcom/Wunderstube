@@ -1,0 +1,161 @@
+{
+ "id": "bs09_l03",
+ "kapitel": 9,
+ "kapitelTitel": "Licht von unten",
+ "level": 3,
+ "titel": "Was siehst du nicht?",
+ "buch": "Blindsicht (Peter Watts)",
+ "bild": "buecher/blindsicht/bilder/bs09_03_was-siehst-du-nicht.webp",
+ "szene": "Der Tunnel leuchtet trüb, überall glühen Striche an den Wänden, groß wie Finger. Wir teilen uns auf. Ich folge meinem Gang, neben mir ein Roboter an seiner Leine. Plötzlich bricht der Funk ab. Der Roboter dreht sich und zielt auf mich! „Halt absolut still“, ruft Bates durch das Rauschen. „Da ist etwas vor dir. Direkt zwischen dir und dem Roboter. So groß wie ein Mensch, acht oder neun Arme mit vielen Gelenken. Siehst du es nicht?“ Ich sehe Nebel. Ich sehe die Wand. Ich sehe nichts. „Es winkt irgendwie“, sagt sie.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Du siehst mehr als Siri. Finde fünf Dinge.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "Wesen mit vielen Armen",
+     "x": 54.0,
+     "y": 26.5,
+     "r": 26.0,
+     "flaechen": [
+      {
+       "x": 28,
+       "y": 10,
+       "w": 52,
+       "h": 33
+      },
+      {
+       "x": 16,
+       "y": 24,
+       "w": 12,
+       "h": 18
+      },
+      {
+       "x": 80,
+       "y": 33,
+       "w": 15,
+       "h": 10
+      },
+      {
+       "x": 38,
+       "y": 43,
+       "w": 30,
+       "h": 13
+      }
+     ]
+    },
+    {
+     "id": "z2",
+     "name": "Roboter",
+     "x": 79.5,
+     "y": 72.0,
+     "r": 20.5,
+     "flaechen": [
+      {
+       "x": 59,
+       "y": 57,
+       "w": 41,
+       "h": 30
+      }
+     ]
+    },
+    {
+     "id": "z3",
+     "name": "Leine des Roboters",
+     "x": 69.0,
+     "y": 95.0,
+     "r": 8.9,
+     "flaechen": [
+      {
+       "x": 42,
+       "y": 90,
+       "w": 54,
+       "h": 10
+      },
+      {
+       "x": 93,
+       "y": 88,
+       "w": 7,
+       "h": 4
+      }
+     ]
+    },
+    {
+     "id": "z4",
+     "name": "Glühende Striche",
+     "x": 21.0,
+     "y": 6.5,
+     "r": 8.0,
+     "flaechen": [
+      {
+       "x": 12,
+       "y": 2,
+       "w": 18,
+       "h": 9
+      },
+      {
+       "x": 66,
+       "y": 0,
+       "w": 24,
+       "h": 6
+      },
+      {
+       "x": 20,
+       "y": 17,
+       "w": 8,
+       "h": 7
+      },
+      {
+       "x": 3,
+       "y": 30,
+       "w": 11,
+       "h": 13
+      },
+      {
+       "x": 84,
+       "y": 20,
+       "w": 15,
+       "h": 13
+      }
+     ]
+    },
+    {
+     "id": "z5",
+     "name": "Licht von Bates’ Helm",
+     "x": 79.5,
+     "y": 53.0,
+     "r": 6.5,
+     "flaechen": [
+      {
+       "x": 73,
+       "y": 49,
+       "w": 13,
+       "h": 8
+      }
+     ]
+    }
+   ],
+   "stoerer": [],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Hier ist nichts Gesuchtes.",
+   "tipps": [
+    "† Das Wesen ist genau zwischen Siri und dem Roboter."
+   ],
+   "notiz": "»*Warum kann ich es nicht* sehen*?*«, denkt Siri. Was vor ihm hängt, beschreibt er danach als »eine Hydra aus menschlichen Wirbelsäulen«. Die Hydra ist ein vielköpfiges Ungeheuer der griechischen Sage."
+  }
+ ],
+ "aufloesung": "Dann war Bates da, und auf einmal sah ich es auch. Kein Flackern, keine Täuschung. Es kletterte über unsere Köpfe, die Arme schlugen wie Peitschen. Ein Roboter schoss. Bates steckte sofort ein Kabel hinein und schaltete ihn ab. Rorschach war bewohnt. Seine Bewohner waren unsichtbar, manchmal, irgendwie. Und wir hatten gerade einen umgebracht.",
+ "belohnung": {
+  "ep": 160,
+  "perlen": 16,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Blind, während du schaust",
+  "text": "Wenn dein Auge von einem Punkt zum nächsten springt, schaltet das Gehirn das Bild kurz ab. Du merkst es nie. Probier es am Spiegel: Schau abwechselnd in dein linkes und rechtes Auge. Die Bewegung siehst du nicht. Merk dir das für später."
+ },
+ "bildLoesung": "buecher/blindsicht/bilder/bs09_03b_kein-gespenst.webp"
+}

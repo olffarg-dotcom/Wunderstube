@@ -1,0 +1,90 @@
+{
+ "id": "bs04_l03",
+ "kapitel": 4,
+ "kapitelTitel": "Big Ben",
+ "level": 3,
+ "titel": "Rufen oder schweigen?",
+ "buch": "Blindsicht (Peter Watts)",
+ "bild": "buecher/blindsicht/bilder/bs04_03_rufen-oder-schweigen.webp",
+ "szene": "Stell dir vor, du bist Susan James. Du hast dein Leben lang Sprachen erforscht, und da draußen sind vierhunderttausend Maschinen. Warum fragt sie eigentlich keiner? Die anderen zögern. Szpindel hält sie für stumme Drohnen. Aber hat er es ausprobiert? Bates sagt: Sie haben uns angepingt, wir haben zurückgepingt, jetzt sind sie dran. Doch wenn beide Seiten nur warten, schweigen sie sich bis zum Schluss an. Und noch etwas stört dich: Alle hier gehen von vornherein davon aus, dass die Fremden Feinde sind. Dabei weiß das niemand. Sarasti hört zu und sagt nichts.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "ueberzeugen",
+   "aufgabe": "Sprich für Susan. Warum fragt sie keiner?",
+   "gegenueber": "Szpindel und Bates",
+   "anzeige": "Die Runde†",
+   "stufen": [
+    "ablehnend†",
+    "nachdenklich†",
+    "fast bereit†"
+   ],
+   "reaktion": "† Die anderen schütteln den Kopf.",
+   "runden": [
+    {
+     "einwand": "Das sind Drohnen. Die sprechen nicht.",
+     "karten": [
+      {
+       "text": "Woher wissen wir das? Fragen schadet nicht.",
+       "richtig": true
+      },
+      {
+       "text": "† Du hast keine Ahnung von Sprachen."
+      },
+      {
+       "text": "† Dann frage ich eben heimlich."
+      }
+     ],
+     "antwort": "† Szpindel zuckt mit dem Augenlid und schweigt."
+    },
+    {
+     "einwand": "Jetzt sind die anderen dran.",
+     "karten": [
+      {
+       "text": "Wenn beide warten, schweigen wir uns ewig an.",
+       "richtig": true
+      },
+      {
+       "text": "† Regeln sind mir egal."
+      },
+      {
+       "text": "† Dann schießen wir eben zuerst."
+      }
+     ],
+     "antwort": "† Bates lässt ihren Ball nicht mehr hüpfen."
+    },
+    {
+     "einwand": "Es ist nur vernünftig, vorsichtig zu sein.",
+     "karten": [
+      {
+       "text": "Ihr haltet sie alle schon für Feinde.",
+       "richtig": true
+      },
+      {
+       "text": "† Vorsicht ist etwas für Feiglinge."
+      },
+      {
+       "text": "† Sie sind bestimmt unsere Freunde."
+      }
+     ],
+     "antwort": "† Bates sieht zu Sarasti hinüber."
+    }
+   ],
+   "tipps": [
+    "† Susan bleibt freundlich und beharrlich. Alle Gründe stehen in der Szene."
+   ],
+   "notiz": "»Warum *fragen* wir sie nicht einfach?« Susan steht damit allein. Auf der Erde streiten die Gelehrten seit Langem über Fremde aus dem All: Sind sie weise, gibt es sie gar nicht, oder sind sie gefährlich? Die dritte Gruppe sagt: »Technologie impliziert Feindseligkeit«."
+  }
+ ],
+ "aufloesung": "Bates zuckte die Achseln. Sie war nicht scharf darauf, jemanden zu verärgern, der von Stern zu Stern hüpft. „Die *Theseus* ist kein Kriegsschiff“, sagte sie zu allen und meinte damit Sarasti. Er antwortete nicht. Aber ich konnte ihn lesen, trotz seines Visiers. Noch nicht, sagte alles an ihm.",
+ "belohnung": {
+  "ep": 130,
+  "perlen": 13,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Wo sind denn alle?",
+  "text": "Das soll der Physiker Enrico Fermi 1950 beim Mittagessen gefragt haben. Wenn es so viele Sterne gibt, warum hat uns noch niemand besucht? Bis heute kennt keiner die Antwort."
+ },
+ "bildLoesung": "buecher/blindsicht/bilder/bs04_03b_noch-nicht.webp"
+}

@@ -108,5 +108,14 @@ window.AUTOREN = {
       '1802 nahm sie einen Heiratsantrag an und sagte am nächsten Morgen wieder ab. Sie blieb unverheiratet.',
       'Seit 2017 ist sie auf der englischen Zehn-Pfund-Note zu sehen.'
     ]
+  },
+  watts: {
+    name: 'Peter Watts', leben: 'geboren 1958 in Kanada',
+    punkte: [
+      'Er ist Biologe und hat über Robben geforscht. Seine Doktorarbeit handelt davon, wann Seehunde an Land gehen.',
+      '„Blindsight“ erschien 2006 und war 2007 für den Hugo Award nominiert, einen der wichtigsten Preise für Science-Fiction.',
+      'Er stellte den Roman unter einer freien Lizenz kostenlos ins Netz. Er selbst sagt, das habe seine Laufbahn gerettet.',
+      '2010 gewann er den Hugo Award für eine längere Erzählung.'
+    ]
   }
 };

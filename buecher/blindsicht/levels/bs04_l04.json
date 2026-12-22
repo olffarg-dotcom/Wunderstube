@@ -1,0 +1,100 @@
+{
+ "id": "bs04_l04",
+ "kapitel": 4,
+ "kapitelTitel": "Big Ben",
+ "level": 4,
+ "titel": "Unter der Kuppel",
+ "buch": "Blindsicht (Peter Watts)",
+ "bild": "buecher/blindsicht/bilder/bs04_04_unter-der-kuppel.webp",
+ "szene": "Vor der Kuppel höre ich Stimmen und bleibe stehen. Szpindel ist dort mit Michelle, einer der vier Personen in Susans Kopf. Sie fürchtet sich vor Sarasti, weil er so wenig sagt. „Denk an Schwertwale“, sagt Szpindel. „Es gibt zwei Sorten. Die einen fressen Fisch, leben in großen Gruppen und reden die ganze Zeit. Die anderen jagen Robben. Die sind schlau und hören gut, also schleichen diese Wale in kleinen Gruppen und halten den Mund.“ Sarasti ist wie die zweite Sorte. In der Nähe von Beute sagt ihm sein Instinkt, dass er still sein soll. Und die Beute sind wir.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Zwei Sorten Schwertwale. Welche Karte passt wohin?",
+   "tafeln": [
+    {
+     "id": "t1",
+     "name": "Die Gesprächigen"
+    },
+    {
+     "id": "t2",
+     "name": "Die Schleicher"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Fressen Fisch",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Leben in großen Gruppen",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Reden die ganze Zeit",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Jagen schlaue Robben",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Ziehen in kleinen Gruppen",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Halten den Mund",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 3,
+   "tipps": [
+    "† Robben hören gut. Fische stört das Gerede nicht."
+   ],
+   "notiz": "»Wenn ich den Kopf drehe, ist es, als würden Bänder aus ganz feinen Nadeln in Wellen über meine Haut rollen.« Michelle kann Sterne fühlen. Siri beneidet Szpindel, weil er so charmant ist. Mit seiner Freundin Chelsea ging er einmal ganz anders um, und bis heute weiß er nicht, was da schiefging."
+  }
+ ],
+ "aufloesung": "„Er kämpft also gegen den Drang, uns zu fressen?“, fragte Michelle. „Wie beruhigend.“ Szpindel lachte. Dann wurde er ernst. Wenn Sarasti ab und zu in seinem Zelt bleibt, macht das nichts. „Aber sobald wir ihn überhaupt nicht mehr zu sehen kriegen, solltest du anfangen aufzupassen, was hinter deinem Rücken ist.“",
+ "belohnung": {
+  "ep": 130,
+  "perlen": 13,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Zwei Sorten Schwertwale",
+  "text": "Das ist keine Erfindung. Vor der Westküste Nordamerikas leben beide Sorten im selben Meer und paaren sich nicht miteinander. Die Fischfresser rufen viel, die Robbenjäger sind auf der Jagd fast stumm."
+ },
+ "bildLoesung": "buecher/blindsicht/bilder/bs04_04b_der-schleicher.webp"
+}

@@ -1,0 +1,85 @@
+{
+ "id": "bs03_l04",
+ "kapitel": 3,
+ "kapitelTitel": "Die Dritte Welle",
+ "level": 4,
+ "titel": "Der Kruzifix-Defekt",
+ "buch": "Blindsicht (Peter Watts)",
+ "bild": "buecher/blindsicht/bilder/bs03_04_der-kruzifix-defekt.webp",
+ "szene": "Vor dem Abflug ruft Pag mich an. Er forscht über Vampire. „Du nimmst also Befehle von einem Vampir entgegen“, sagt er und lacht. Dann schwärmt er: Vampire sehen auf einmal, was wir nur nacheinander sehen. Sie denken nicht nach, sie sehen die Lösung einfach. Auch die Vergangenheit erinnern sie nicht, sie erleben sie noch einmal. Darum spricht Sarasti immer nur in der Gegenwart. „Und der Kruzifix-Defekt?“, frage ich. Der hat sie ausgerottet: Beim Anblick von rechten Winkeln, die sich kreuzen, bekamen sie Krämpfe. In der Natur gibt es so etwas kaum. Dann bauten die Menschen Häuser.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was erzählt Pag über Vampire?",
+   "frage": "Warum spricht Sarasti nie in der Vergangenheitsform?",
+   "optionen": [
+    {
+     "text": "Er erlebt Vergangenes noch einmal.",
+     "richtig": true
+    },
+    {
+     "text": "Er hat die Sprache schlecht gelernt."
+    },
+    {
+     "text": "Er will etwas verbergen."
+    }
+   ],
+   "tipps": [
+    "† Für ihn ist das, was war, noch einmal da."
+   ],
+   "notiz": "»Die können mehrere Weltbilder gleichzeitig im Kopf haben, Pod-Mann.« „Pod-Mann“ nennt Pag seinen Freund seit dem Tag auf dem Spielplatz. In alten Filmen sind Pod-Menschen Doppelgänger, die echte Menschen ersetzen."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was erzählt Pag über Vampire?",
+   "frage": "Was löst bei Vampiren Krämpfe aus?",
+   "optionen": [
+    {
+     "text": "gekreuzte rechte Winkel",
+     "richtig": true
+    },
+    {
+     "text": "Sonnenlicht"
+    },
+    {
+     "text": "geweihtes Wasser"
+    }
+   ],
+   "tipps": [
+    "† Denk an ein Kreuz."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was erzählt Pag über Vampire?",
+   "frage": "Warum wurde der Defekt erst spät gefährlich?",
+   "optionen": [
+    {
+     "text": "Rechte Winkel gab es erst mit den Häusern der Menschen.",
+     "richtig": true
+    },
+    {
+     "text": "Er kam erst später durch eine Seuche."
+    },
+    {
+     "text": "Früher schliefen die Vampire immer."
+    }
+   ],
+   "tipps": [
+    "† Was haben Häuser, was Bäume nicht haben?"
+   ]
+  }
+ ],
+ "aufloesung": "Medikamente halten Sarastis Krämpfe zurück. Pag beneidete mich um ihn. Dann schwieg er. „Sie hättest du anrufen sollen“, sagte er. „Sie lag im Sterben.“ Er meinte Chelsea. „Es war keine Zeit“, log ich. Pag widersprach nicht. „Mach’s gut“, sagte er. Er glaubte nicht, dass wir uns noch einmal sprechen.",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 12,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Der Würfel, der kippt",
+  "text": "Zeichne einen Würfel nur aus Linien. Mal liegt die eine Fläche vorn, mal die andere, nie beide zugleich. Er heißt Necker-Würfel nach einem Schweizer Forscher, der ihn 1832 beschrieb. Watts’ Vampire sähen beides auf einmal."
+ },
+ "bildLoesung": "buecher/blindsicht/bilder/bs03_04b_vor-langer-zeit.webp"
+}

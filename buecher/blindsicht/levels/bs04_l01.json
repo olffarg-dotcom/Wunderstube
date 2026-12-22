@@ -1,0 +1,125 @@
+{
+ "id": "bs04_l01",
+ "kapitel": 4,
+ "kapitelTitel": "Big Ben",
+ "level": 1,
+ "titel": "Der Späher",
+ "buch": "Blindsicht (Peter Watts)",
+ "bild": "buecher/blindsicht/bilder/bs04_01_der-spaeher.webp",
+ "szene": "Wir schicken einen Späher voraus und sehen durch seine Kamera. Big Ben ist kein schwarzer Kreis mehr. Er ist eine gewölbte Wand aus Wolken, rot und braun gestreift, riesig. Um seine Mitte liegt ein breiter Gürtel aus zermahlenem Gestein. Überall ziehen helle Striche durch die Wolken. „Meteoriten“, sagt Szpindel zufrieden. Doch einer der Striche hat einen schwarzen Punkt in der Mitte. Dann reißt das Bild ab. Sarasti spielt die letzten Sekunden noch einmal ab, schärfer. Das Ding stürzt nicht. Es taucht in die Wolken und steigt wieder auf! Vorn öffnet sich ein Trichter wie ein Maul.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Finde fünf Dinge über Big Ben.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "Gürtel aus Gestein",
+     "x": 17.5,
+     "y": 43.5,
+     "r": 9.8,
+     "flaechen": [
+      {
+       "x": 0,
+       "y": 38,
+       "w": 35,
+       "h": 11
+      },
+      {
+       "x": 35,
+       "y": 47,
+       "w": 51,
+       "h": 10
+      }
+     ]
+    },
+    {
+     "id": "z2",
+     "name": "Helle Spur in den Wolken",
+     "x": 34.5,
+     "y": 31.0,
+     "r": 17.8,
+     "flaechen": [
+      {
+       "x": 12,
+       "y": 21,
+       "w": 45,
+       "h": 20
+      }
+     ]
+    },
+    {
+     "id": "z3",
+     "name": "Trichter wie ein Maul",
+     "x": 32.0,
+     "y": 86.5,
+     "r": 14.0,
+     "flaechen": [
+      {
+       "x": 18,
+       "y": 78,
+       "w": 28,
+       "h": 17
+      }
+     ]
+    },
+    {
+     "id": "z4",
+     "name": "Kurze Stummelflossen",
+     "x": 22.0,
+     "y": 74.5,
+     "r": 8.0,
+     "flaechen": [
+      {
+       "x": 14,
+       "y": 70,
+       "w": 16,
+       "h": 9
+      },
+      {
+       "x": 54,
+       "y": 79,
+       "w": 24,
+       "h": 9
+      }
+     ]
+    },
+    {
+     "id": "z5",
+     "name": "Späher der Theseus",
+     "x": 31.5,
+     "y": 8.0,
+     "r": 12.4,
+     "flaechen": [
+      {
+       "x": 12,
+       "y": 1,
+       "w": 39,
+       "h": 14
+      }
+     ]
+    }
+   ],
+   "stoerer": [],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Hier ist nichts Gesuchtes.",
+   "tipps": [
+    "† Das fremde Ding ist groß im Vordergrund. Der Späher ist klein."
+   ],
+   "notiz": "»Die *Theseus* erzitterte der Länge nach.« Es war nur ein Stoß Bremsschub. Siri aber glaubt für einen Augenblick zu wissen, wie sich das Schiff fühlt."
+  }
+ ],
+ "aufloesung": "„Meteoriten“, sagte Bates trocken. Ich fragte, wie groß das Ding war. Vierhundert Meter, kam die Antwort. Und dann begriff ich, was ich vorher gesehen hatte: ein Gesicht voller funkelnder Narben, die aufrissen und wieder verheilten. Es waren Tausende von ihnen.",
+ "belohnung": {
+  "ep": 110,
+  "perlen": 11,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Tage im Schnelldurchlauf",
+  "text": "Ein Tag auf Big Ben dauert sieben Stunden und zwölf Minuten. Auch der Jupiter dreht sich trotz seiner Größe schnell, in knapp zehn Stunden. Dadurch ziehen sich seine Wolken zu Streifen auseinander."
+ },
+ "bildLoesung": "buecher/blindsicht/bilder/bs04_01b_tausende.webp"
+}

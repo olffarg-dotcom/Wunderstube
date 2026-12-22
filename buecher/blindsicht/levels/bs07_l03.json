@@ -1,0 +1,85 @@
+{
+ "id": "bs07_l03",
+ "kapitel": 7,
+ "kapitelTitel": "Hier spukt es",
+ "level": 3,
+ "titel": "Was Chelsea freilegt",
+ "buch": "Blindsicht (Peter Watts)",
+ "bild": "buecher/blindsicht/bilder/bs07_03_was-chelsea-freilegt.webp",
+ "szene": "Das war nicht das erste Mal, dass jemand in meinem Kopf herumstocherte. Früher, auf der Erde, sagt Chelsea: „Lass mich dir das Glück schenken.“ Sie setzt mir ein feines Netz mit Magneten auf. Es weckt Erinnerungen. Und ich bin zehn Jahre alt und stehe in der Küche. Nebenan streiten meine Eltern über mich. Im Abfall liegt eine leere Pillendose. Meine Mutter hat mir heimlich ein Mittel gegeben, das ein Kind enger an seine Mutter bindet. „Nie wieder“, sagt mein Vater. Dann greift er sie an der Kehle. Er sieht mich und lässt los. Und sie, sie sieht aus, als hätte sie gewonnen.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was legt Chelsea in Siris Erinnerung frei?",
+   "frage": "Was will Chelsea mit dem Netz erreichen?",
+   "optionen": [
+    {
+     "text": "Siri soll glücklicher werden.",
+     "richtig": true
+    },
+    {
+     "text": "Sie will seine Gedanken lesen."
+    },
+    {
+     "text": "Sie will ihn einschläfern."
+    }
+   ],
+   "tipps": [
+    "† Sie sagt es, bevor sie ihm das Netz aufsetzt."
+   ],
+   "notiz": "»Irgendwie *zählte* ich etwas, wenn ich bei Chelsea war.« Erinnerungen, erklärt sie, sind keine Fotografien, »eher impressionistische Gemälde«. Das heißt aber nicht, dass sie nicht wahr sind."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was legt Chelsea in Siris Erinnerung frei?",
+   "frage": "Was war in der leeren Dose?",
+   "optionen": [
+    {
+     "text": "ein Mittel, das ein Kind an seine Mutter bindet",
+     "richtig": true
+    },
+    {
+     "text": "ein Mittel gegen Epilepsie"
+    },
+    {
+     "text": "Vitamine"
+    }
+   ],
+   "tipps": [
+    "† Seine Mutter hat es ihm heimlich gegeben."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was legt Chelsea in Siris Erinnerung frei?",
+   "frage": "Worüber streiten die Eltern?",
+   "optionen": [
+    {
+     "text": "über Siri",
+     "richtig": true
+    },
+    {
+     "text": "über Geld"
+    },
+    {
+     "text": "über einen Umzug"
+    }
+   ],
+   "tipps": [
+    "† Es geht darum, was die Mutter mit ihm gemacht hat."
+   ]
+  }
+ ],
+ "aufloesung": "Ich riss mir das Netz vom Kopf. Chelsea war erschrocken. „Wir können es wegmachen“, sagte sie. „Für immer.“ Sie legte die Arme um mich, und ich wünschte mir, dass sie mich nie mehr losließ. „Lieber nicht“, sagte ich. Vergessen wollte ich es nicht.",
+ "belohnung": {
+  "ep": 140,
+  "perlen": 14,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Erinnern ist Malen",
+  "text": "Jedes Mal, wenn wir uns erinnern, setzt das Gehirn das Bild neu zusammen. Dabei schleichen sich Fehler ein. Versuche zeigen, dass Menschen sich sogar fest an Dinge erinnern können, die nie geschehen sind."
+ },
+ "bildLoesung": "buecher/blindsicht/bilder/bs07_03b_die-kuechentuer.webp"
+}

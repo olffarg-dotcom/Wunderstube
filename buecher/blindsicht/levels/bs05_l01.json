@@ -1,0 +1,97 @@
+{
+ "id": "bs05_l01",
+ "kapitel": 5,
+ "kapitelTitel": "Etwas antwortet",
+ "level": 1,
+ "titel": "Der blinde Fleck",
+ "buch": "Blindsicht (Peter Watts)",
+ "bild": "buecher/blindsicht/bilder/bs05_01_der-blinde-fleck.webp",
+ "szene": "Das Schiff macht einen Satz, mein Kaffee schwappt hoch. Der Kurs ändert sich! „Auf meinen Befehl“, sagt Sarasti. Er zeigt uns ein Bild: die helle Spur eines Tauchers über Big Ben. In der Mitte ist ein Stück herausgebrochen und zur Seite verschoben. Dort schwebt etwas Riesiges, und es ist getarnt. Fast alle unsere Sonden fliegen geradewegs auf Ben zu. Von dieser Linie aus ist nichts zu erkennen, denn der blinde Fleck folgt uns. Nur eine einzige Sonde ist weit nach außen geflogen und hat von der Seite hingesehen. Sie hat den Trick bemerkt.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Fliege wie die eine Sonde, die den Trick bemerkt hat.",
+   "breite": 7,
+   "hoehe": 10,
+   "wegpunkte": [
+    {
+     "x": 0,
+     "y": 9,
+     "name": "Start von der Theseus"
+    },
+    {
+     "x": 1,
+     "y": 3,
+     "name": "Weit nach außen"
+    },
+    {
+     "x": 4,
+     "y": 1,
+     "name": "Seitlich auf Ben zu"
+    },
+    {
+     "x": 6,
+     "y": 3,
+     "name": "Zerbrochene Spur"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 2,
+     "y": 7,
+     "kurz": "B",
+     "name": "Blinder Fleck"
+    },
+    {
+     "x": 3,
+     "y": 6,
+     "kurz": "B",
+     "name": "Blinder Fleck"
+    },
+    {
+     "x": 4,
+     "y": 5,
+     "kurz": "B",
+     "name": "Blinder Fleck"
+    },
+    {
+     "x": 3,
+     "y": 3,
+     "kurz": "G",
+     "name": "Gesteinsgürtel†"
+    },
+    {
+     "x": 3,
+     "y": 4,
+     "kurz": "G",
+     "name": "Gesteinsgürtel†"
+    },
+    {
+     "x": 4,
+     "y": 3,
+     "kurz": "G",
+     "name": "Gesteinsgürtel†"
+    }
+   ],
+   "zuglimitPuffer": 4,
+   "rasterHinweis": "† Lage frei gezeichnet",
+   "tipps": [
+    "† Bleib erst am linken Rand. Dann kommst du von oben."
+   ],
+   "minZuege": 16,
+   "notiz": "»Es ist *getarnt*«, sagt Sascha beeindruckt. »Nicht besonders gut«, sagt Bates. Vor dem Abflug erzählte man sich von einer vierten Welle, die uns heimlich folgen sollte. Siri hat nie einen Hinweis darauf gesehen."
+  }
+ ],
+ "aufloesung": "Aus dem Bild kroch ein Umriss hervor, voller Krümmungen und Stacheln. Dreißig Kilometer war das Ding breit. „Und es ist unsichtbar“, sagte Sascha. „Sollten wir da nicht ein bisschen mehr aufpassen?“ Im selben Moment traf uns ein Lichtstrahl. Es hatte bemerkt, dass wir es sahen. Und es redete mit uns.",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 12,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Dein blinder Fleck",
+  "text": "Jedes Auge hat eine Stelle, an der es nichts sieht: dort, wo der Sehnerv austritt. Du merkst es nicht, weil dein Gehirn die Lücke einfach ausfüllt. Dieses Kapitel hat davon seinen Trick, und das ist erst der Anfang."
+ },
+ "bildLoesung": "buecher/blindsicht/bilder/bs05_01b_die-zerbrochene-spur.webp"
+}

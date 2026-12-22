@@ -1,0 +1,92 @@
+{
+ "id": "bs01_l04",
+ "kapitel": 1,
+ "kapitelTitel": "Erwachen",
+ "level": 4,
+ "titel": "Einmal durchs ganze Schiff",
+ "buch": "Blindsicht (Peter Watts)",
+ "bild": "buecher/blindsicht/bilder/bs01_04_einmal-durchs-ganze-schiff.webp",
+ "szene": "Ich brauche Bewegung und schwebe einmal durchs ganze Schiff. Ganz hinten steht die Fab, eine Anlage, die fast alles bauen kann. Vor ihr geht es durch das Rückgrat, einen langen Gang voller Leitern. Hier klettert Sarasti aus einer Luke wie eine lange weiße Spinne. Er sieht mich nicht an, und ich bin froh darüber. Dann kommt die große Trommel, in der wir leben. Weiter vorn liegt die Gruft mit unseren Särgen und vier schlafenden Ersatzleuten. Danach zwänge ich mich durch die Brücke. Ganz vorn endet das Schiff in einer Kuppel aus Kristall.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Ordne die Räume des Schiffs von hinten nach vorn.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Fab"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Rückgrat"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Trommel"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Gruft"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Brücke"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Kuppel"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 3,
+   "tipps": [
+    "† Die Fab steht ganz hinten. Ganz vorn kann man die Sterne sehen."
+   ],
+   "notiz": "»Wir waren so unersetzlich, dass wir mit Ersatz geliefert wurden.« Für jeden Menschen liegt ein zweiter bereit. Nur für Sarasti gibt es keinen."
+  }
+ ],
+ "aufloesung": "Ich tippte auf das Feld, und die Kuppel öffnete sich wie ein Auge. Sterne, überall Sterne. Sonst nichts. Kein fremdes Schiff, kein Ziel. Die anderen würden hier draußen gebraucht. Mein Nutzen aber wurde kleiner, je weiter wir weg waren. Und bis nach Hause war es mehr als ein halbes Lichtjahr.",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 12,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Ein halbes Lichtjahr",
+  "text": "Ein Lichtjahr ist die Strecke, die das Licht in einem Jahr schafft, rund 9,5 Billionen Kilometer. Ein Funkspruch von der Theseus wäre also mehr als sechs Monate zur Erde unterwegs."
+ },
+ "bildLoesung": "buecher/blindsicht/bilder/bs01_04b_die-kuppel.webp"
+}

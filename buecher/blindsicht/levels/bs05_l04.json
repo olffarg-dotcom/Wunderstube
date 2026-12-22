@@ -1,0 +1,100 @@
+{
+ "id": "bs05_l04",
+ "kapitel": 5,
+ "kapitelTitel": "Etwas antwortet",
+ "level": 4,
+ "titel": "Das Chinesische Zimmer",
+ "buch": "Blindsicht (Peter Watts)",
+ "bild": "buecher/blindsicht/bilder/bs05_04_das-chinesische-zimmer.webp",
+ "szene": "Stell dir vor, du sitzt in einem geschlossenen Zimmer. Durch einen Schlitz kommen Zettel mit Zeichen herein, die du nicht lesen kannst. Du hast ein dickes Buch voller Regeln: Kommt dieses Zeichen, schreibe jenes. Du schiebst die Antwort hinaus. Draußen glaubt man, du sprichst Chinesisch. Dabei verstehst du kein Wort!\nSascha hat einen Verdacht. Sie baut Wörter ein, die es gar nicht gibt. Rorschach redet einfach weiter. Dann wirft sie ihm eine grobe Beleidigung an den Kopf. Die anderen halten den Atem an. Rorschach ist nicht gekränkt. Es hat nichts gemerkt.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Wer versteht, und wer folgt nur Regeln?",
+   "tafeln": [
+    {
+     "id": "t1",
+     "name": "Nur Regeln"
+    },
+    {
+     "id": "t2",
+     "name": "Echtes Verstehen"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Überhört erfundene Wörter",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Merkt keine Beleidigung",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Kennt die Zeichen, aber nicht ihren Sinn",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Fragt bei erfundenen Wörtern nach",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Ist gekränkt",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Weiß, was es gesagt hat",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 3,
+   "tipps": [
+    "† Wer nur Regeln folgt, merkt nicht, wenn etwas falsch oder gemein ist."
+   ],
+   "notiz": "»Mustererkennung ist nicht gleich Verstehen.« Das sagt Susan. Chelsea fragte Siri einmal, wie er etwas erklären kann, das er selbst nicht versteht. »Das *System* versteht es«, antwortete er. »Das ganze Zimmer, mit allen seinen Teilen.«"
+  }
+ ],
+ "aufloesung": "„Das Ding hat keinen Schimmer, was ich sage“, verkündete Sascha und grinste. „Es hat nicht mal einen Schimmer, was es antwortet.“ – „Man nennt das ein Chinesisches Zimmer“, sagte Szpindel langsam. Wird aber auch Zeit, dachte ich. Mit solchen Zimmern kannte ich mich aus. Ich war eins.",
+ "belohnung": {
+  "ep": 140,
+  "perlen": 14,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Ein Zimmer von 1980",
+  "text": "Der Philosoph John Searle dachte sich das Chinesische Zimmer aus. Er wollte zeigen: Ein Computer kann richtig antworten, ohne etwas zu verstehen. Über diesen Gedanken wird bis heute gestritten, auch bei Sprach-KI."
+ },
+ "bildLoesung": "buecher/blindsicht/bilder/bs05_04b_sascha-grinst.webp"
+}

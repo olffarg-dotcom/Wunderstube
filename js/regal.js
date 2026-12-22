@@ -483,7 +483,7 @@
     const st = K.stand(), l = Spiel.aktuellesLevel(), p = fortschritt(id), fertig = p >= 100;
     const anzahl = w.levels.length, geloest = w.levels.filter(x => (st.sterne[x.id] || 0) > 0).length;
     const hSpiel = (st.hoerPos || {})['spiel:' + id], hOrig = (st.hoerPos || {})['original:' + id];
-    const origFrei = !!((st.originalFrei || {})[id] || (anzahl && geloest === anzahl));
+    const origFrei = !!(w.originalOffen || (st.originalFrei || {})[id] || (anzahl && geloest === anzahl));
     const bild = (w.levels[0] || {}).bild;
     const zurueck = () => start();
     Spiel.zeige($('div', { class: 'schirm uebersicht buchseite' },
@@ -496,6 +496,7 @@
       $('p', { class: 'bs-autor', text: [w.autor, w.jahr].filter(Boolean).join(' · ') }),
       w.genre ? $('p', { class: 'bs-genre', text: w.genre }) : null,
       w.klappentext ? $('p', { class: 'bs-klappe', text: w.klappentext }) : $('p', { class: 'bs-klappe leer', text: w.untertitel || '' }),
+      w.altersHinweis ? $('p', { class: 'hinweis-klein', text: w.altersHinweis }) : null,
       $('div', { class: 'bs-knoepfe' },
         $('button', { class: 'haupt bs-breit', onclick: () => lesen(id, l) },
           $('span', { text: fertig ? 'Nochmal lesen' : geloest ? 'Weiterlesen' : 'Lesen beginnen' }),

@@ -1,0 +1,97 @@
+{
+ "id": "bs01_l03",
+ "kapitel": 1,
+ "kapitelTitel": "Erwachen",
+ "level": 3,
+ "titel": "Vom Kurs abgekommen",
+ "buch": "Blindsicht (Peter Watts)",
+ "bild": "buecher/blindsicht/bilder/bs01_03_vom-kurs-abgekommen.webp",
+ "szene": "Unsere Spur steht im Bordnetz, jeder kann sie sehen. Zuerst flogen wir geradeaus auf unser Ziel zu, wie geplant. Dann schreckte etwas das Schiff ab. Es bog nach Norden ab wie eine erschrockene Katze und stieg steil nach oben, weg von der Ebene der Planeten. In Stunden verbrannte es den Treibstoff von hundertvierzig Tagen. Danach glitt es jahrelang fast ohne Schub durch die Dunkelheit. Zuletzt wendete es und bremste mit aller Kraft. Wer das befohlen hat, steht nirgends. Die Funkprotokolle sind gesperrt.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Zeichne den Weg der Theseus nach.",
+   "breite": 7,
+   "hoehe": 10,
+   "wegpunkte": [
+    {
+     "x": 1,
+     "y": 9,
+     "name": "Abflug von der Erde"
+    },
+    {
+     "x": 2,
+     "y": 6,
+     "name": "Abbiegen nach Norden"
+    },
+    {
+     "x": 4,
+     "y": 3,
+     "name": "Langer Gleitflug"
+    },
+    {
+     "x": 2,
+     "y": 0,
+     "name": "Wende und Bremsen"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 1,
+     "y": 7,
+     "kurz": "J",
+     "name": "Jupiter†"
+    },
+    {
+     "x": 1,
+     "y": 6,
+     "kurz": "J",
+     "name": "Jupiter†"
+    },
+    {
+     "x": 0,
+     "y": 6,
+     "kurz": "J",
+     "name": "Jupiter†"
+    },
+    {
+     "x": 4,
+     "y": 6,
+     "kurz": "K",
+     "name": "Altes Ziel im Kuipergürtel†"
+    },
+    {
+     "x": 5,
+     "y": 6,
+     "kurz": "K",
+     "name": "Altes Ziel im Kuipergürtel†"
+    },
+    {
+     "x": 5,
+     "y": 5,
+     "kurz": "K",
+     "name": "Altes Ziel im Kuipergürtel†"
+    }
+   ],
+   "zuglimitPuffer": 4,
+   "rasterHinweis": "† Lage frei gezeichnet",
+   "tipps": [
+    "† Von unten nach oben. Am alten Ziel fliegt das Schiff vorbei."
+   ],
+   "minZuege": 14,
+   "notiz": "»Aber wie Gott nahm sie nie ab, wenn man anrief.« So denkt Siri über das Schiff. Sarasti ist der Kommandant und als Einziger an Bord ein Vampir."
+  }
+ ],
+ "aufloesung": "Das Schiff wusste, wohin es flog. Im Herzen der *Theseus* denkt eine Maschine. Sie nährte uns und trug uns, doch wer sie rief, bekam keine Antwort. Sie sprach nur mit einem von uns, mit Jukka Sarasti. Er nannte sie Captain. Das taten wir alle.",
+ "belohnung": {
+  "ep": 110,
+  "perlen": 11,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Die Ebene der Planeten",
+  "text": "Alle Planeten kreisen fast in derselben Ebene, wie auf einem Teller. Wer steil nach oben fliegt, trifft lange auf nichts. Fast alle Raumsonden bleiben in dieser Ebene, weil dort die Planeten sind und beim Schwungholen helfen."
+ },
+ "bildLoesung": "buecher/blindsicht/bilder/bs01_03b_die-theseus.webp"
+}

@@ -1,0 +1,58 @@
+{
+  "id": "blindsicht",
+  "titel": "Blindsicht",
+  "untertitel": "nach Peter Watts",
+  "uebersetzung": "Eigene Übersetzung, 2026",
+  "autor": "Peter Watts",
+  "gratisKapitel": [
+    1
+  ],
+  "levelQuelle": "buecher/blindsicht/levels",
+  "bilderOrdner": "buecher/blindsicht/bilder",
+  "weltkarte": false,
+  "raenge": [
+    [
+      0,
+      "Schläfer",
+      "🧊"
+    ],
+    [
+      1500,
+      "Beobachter",
+      "👁"
+    ],
+    [
+      4000,
+      "Synthesist",
+      "🧩"
+    ],
+    [
+      7500,
+      "Zeuge",
+      "🌌"
+    ]
+  ],
+  "quelleText": "„Blindsight“ von Peter Watts (2006), veröffentlicht unter der Lizenz CC BY-NC-SA 3.0. Übersetzung, Spieltexte, Bilder und Aufnahmen sind Bearbeitungen von 2026 und stehen unter derselben Lizenz. Peter Watts hat sie weder geprüft noch gebilligt.",
+  "quellen": [
+    {
+      "titel": "Blindsight (2006)",
+      "url": "https://www.rifters.com/real/Blindsight.htm"
+    },
+    {
+      "titel": "Lizenz CC BY-NC-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
+    }
+  ],
+  "autorId": "watts",
+  "jahr": "2006",
+  "kurztitel": "Blindsicht",
+  "klappentext": "Tausende Lichter fallen vom Himmel, und niemand weiß, wer sie geschickt hat. Ein Schiff mit einer seltsamen Mannschaft fliegt hinaus, um es herauszufinden. An Bord ist Siri, der Menschen liest wie andere ein Buch. Draußen wartet etwas, das antwortet. Aber versteht es auch?",
+  "genre": "Science-Fiction · Erster Kontakt",
+  "alter": 16,
+  "altersHinweis": "In dieser Geschichte kommen Folter, Gewalt, Tod und derbe Sprache vor. Sie steht unter der Lizenz CC BY-NC-SA 3.0.",
+  "ausgabe": "Eigene Übersetzung 2026, Lizenz CC BY-NC-SA 3.0",
+  "titelVerdeckt": [
+    11
+  ],
+  "originalOffen": true
+}
