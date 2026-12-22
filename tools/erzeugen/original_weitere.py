@@ -391,7 +391,7 @@ def robinson():
         '# Robinson Crusoe, Original-Hörbuch: Abweichungen von Altmüller 1869\n\n'
         '1. Das Buch hat keine Kapitel. Einteilung in 20 Kapitel nach der verbreiteten englischen Ausgabe (gutenberg.org #521); die Titel sind eigene '
         'Orientierungshilfen† und werden nicht vorgelesen.\n2. Zwei Tabellen (Gut und Böse, Bilanz des Kampfes) stehen als Fließtext.\n'
-        '3. Neun falsche Punkte mitten im Satz sind berichtigt; „&c.“ steht als „und so weiter“.\n'
+        '3. Neun falsche Punkte mitten im Satz und dreizehn Lesefehler der Abschrift (z. B. „Braudung“) sind berichtigt; „&c.“ steht als „und so weiter“.\n'
         f'4. N-Wort ersetzt, {len(stellen)} Stellen:\n\n| 1869 | jetzt | Umgebung (1869) |\n|---|---|---|\n'
         + ''.join(f'| {a} | {n} | …{u}… |\n' for a, n, u in stellen))
     print('N-Wort-Stellen:', len(stellen))
