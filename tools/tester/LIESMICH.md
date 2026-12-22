@@ -25,4 +25,4 @@ Geräte: `klein` 360×640, `handy` 412×915, `tablet` 800×1280.
 Hören, Schönheit und Spaß beurteilen, echte Android-Eigenheiten (Tastatur, Sperrbildschirm, wenig Speicher). Ob ein Rätsel aus Szene, Erklärung und Aufgabe lösbar ist, muss gelesen werden: `texte.cjs` stellt dafür alles zusammen, was vor dem Lösen sichtbar ist.
 
 ## Neue Mechanik
-In `spieler-buch.js` unter `M` einen Eintrag mit `loese` (richtig) und `fehler` (absichtlich falsch) anlegen; Minispiele entsprechend in `spieler-mini.js`.
+In `spieler-buch.js` unter `M` einen Eintrag mit `loese` (spielt richtig zu Ende) und `falsch` (macht genau einen Fehler) anlegen; Minispiele entsprechend in `spieler-mini.js`.
