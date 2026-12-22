@@ -1,0 +1,46 @@
+{
+ "id": "bs08_l02",
+ "kapitel": 8,
+ "kapitelTitel": "Die Scheidewand",
+ "level": 2,
+ "titel": "Die Wand schnappt zu",
+ "buch": "Blindsicht (Peter Watts)",
+ "bild": "buecher/blindsicht/bilder/bs08_02_die-wand-schnappt-zu.webp",
+ "szene": "Der sechste Vorstoß. Bates’ Roboter schweben mitten im Gang und passen auf. Ich starre auf die Wand und versuche, das Kriechen in meinen Augenwinkeln nicht zu beachten. „Es spricht mit uns“, sagt Susan. Sie sieht wieder ein Muster, stärker als früher. „Du halluzinierst“, sagt Szpindel. „Hol Michelle raus, vielleicht bringt die dich zur Vernunft.“ Susan lacht. „Du gibst wohl nie auf, was?“ Sie folgt dem Muster, tiefer in den dunklen Gang. Zeichen für Zeichen leuchtet vor ihr auf.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "abfolge",
+   "aufgabe": "Folge Susans Muster. Merke dir die Zeichen und tippe sie nach.",
+   "bewegungen": [
+    "Spirale",
+    "Gitter",
+    "Dreieck",
+    "Fischschuppe",
+    "Stern"
+   ],
+   "runden": [
+    3,
+    4,
+    5
+   ],
+   "anzeigeMs": 1600,
+   "tipps": [
+    "† Sprich leise mit: Spirale, Gitter, Dreieck, Fischschuppe, Stern."
+   ],
+   "wort": "Zeichen",
+   "notiz": "»Isaac Szpindel hatte es nun doch nicht ins Halbfinale geschafft.« Siri denkt an das Gespräch, das er heimlich belauscht hat. Seine Handschuhe lassen sie Szpindel an, »die Fingerspitzen für immer tastend«."
+  }
+ ],
+ "aufloesung": "Dann schnappte die Wand zu, schneller als ein Wimpernschlag, und Susan war auf der anderen Seite. Bates’ Roboter schossen mit Lasern. Die Wand warf das Licht zurück, uns entgegen. Ich wurde verletzt. Isaac Szpindel starb. Hinter der Wand fanden wir Michelle, zitternd wie ein kleines Mädchen. „Es hat mich gepackt“, sagte sie. „Man kann es nicht sehen.“",
+ "belohnung": {
+  "ep": 150,
+  "perlen": 15,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Licht zurückwerfen",
+  "text": "Ein Laser ist nur Licht, und Licht lässt sich spiegeln. Kleine Prismen werfen es dorthin zurück, woher es kommt. So arbeiten Katzenaugen am Fahrrad. Auf dem Mond stehen seit 1969 solche Spiegel, mit denen man seine Entfernung misst."
+ },
+ "bildLoesung": "buecher/blindsicht/bilder/bs08_02b_die-handschuhe.webp"
+}

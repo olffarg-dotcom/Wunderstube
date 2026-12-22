@@ -1,0 +1,113 @@
+{
+ "id": "bs01_l02",
+ "kapitel": 1,
+ "kapitelTitel": "Erwachen",
+ "level": 2,
+ "titel": "Auferstehung",
+ "buch": "Blindsicht (Peter Watts)",
+ "bild": "buecher/blindsicht/bilder/bs01_02_auferstehung.webp",
+ "szene": "Stell dir vor, du bist Siri Keeton. Du wachst in einem Sarg auf und bekommst keine Luft. Hundertvierzig Tage solltest du schlafen, so tief, dass du beinahe tot warst. Jeder Knochen schmerzt. Dann siehst du auf die Uhr des Schiffs und glaubst es nicht: Es waren achtzehnhundert Tage! Fast fünf Jahre. In der Spiegelwand gegenüber siehst du dich selbst, ausgedörrt wie ein Skelett. Rechts neben dir streckt Isaac Szpindel die Hand nach seinen Handschuhen aus. Dahinter liegt Susan James zusammengerollt. Amanda Bates ist schon angezogen und wirft einen Gummiball. Der letzte Sarg in der Reihe ist leer.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Finde fünf Dinge in der Gruft.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "Handschuhe",
+     "x": 63.5,
+     "y": 61.0,
+     "r": 14.5,
+     "flaechen": [
+      {
+       "x": 49,
+       "y": 52,
+       "w": 29,
+       "h": 18
+      }
+     ]
+    },
+    {
+     "id": "z2",
+     "name": "Zusammengerollte Susan",
+     "x": 34.0,
+     "y": 36.0,
+     "r": 13.0,
+     "flaechen": [
+      {
+       "x": 21,
+       "y": 26,
+       "w": 26,
+       "h": 20
+      }
+     ]
+    },
+    {
+     "id": "z3",
+     "name": "Gummiball",
+     "x": 65.5,
+     "y": 27.0,
+     "r": 4.5,
+     "flaechen": [
+      {
+       "x": 61,
+       "y": 24,
+       "w": 9,
+       "h": 6
+      }
+     ]
+    },
+    {
+     "id": "z4",
+     "name": "Leerer Sarg",
+     "x": 72.0,
+     "y": 26.0,
+     "r": 11.0,
+     "flaechen": [
+      {
+       "x": 61,
+       "y": 12,
+       "w": 22,
+       "h": 28
+      }
+     ]
+    },
+    {
+     "id": "z5",
+     "name": "Dein Spiegelbild",
+     "x": 94.0,
+     "y": 34.0,
+     "r": 6.0,
+     "flaechen": [
+      {
+       "x": 88,
+       "y": 20,
+       "w": 12,
+       "h": 28
+      }
+     ]
+    }
+   ],
+   "stoerer": [],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Hier ist nichts Gesuchtes.",
+   "tipps": [
+    "† Die Särge liegen in einer Reihe. Dich selbst siehst du in der Wand gegenüber."
+   ],
+   "notiz": "»Keiner kommt über Jupiter hinaus, ohne zum Teil Vampir zu werden.« Vampire gab es in dieser Welt wirklich, vor langer Zeit. Sie konnten monatelang wie tot schlafen. Menschen haben sie aus alten Genen zurückgeholt, und Raumfahrer tragen ein paar dieser Gene in sich."
+  }
+ ],
+ "aufloesung": "„Was ist passiert?“, krächzte ich. „Reingelegt“, zischte Szpindel. Wir waren nicht dort, wo wir sein sollten. Wir waren weit draußen, wo nur noch Kometen ziehen. Den Außerirdischen waren wir noch nicht einmal begegnet, und schon steckten sie uns in die Tasche.",
+ "belohnung": {
+  "ep": 100,
+  "perlen": 10,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Schlafen wie ein Bär",
+  "text": "Manche Tiere senken im Winter Herzschlag und Temperatur und kommen Monate ohne Futter aus. Forscher prüfen, ob Menschen auf langen Raumflügen etwas Ähnliches könnten. Bisher kann es niemand."
+ },
+ "bildLoesung": "buecher/blindsicht/bilder/bs01_02b_reingelegt.webp"
+}

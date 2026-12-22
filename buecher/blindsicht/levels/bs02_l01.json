@@ -1,0 +1,85 @@
+{
+ "id": "bs02_l01",
+ "kapitel": 2,
+ "kapitelTitel": "Der Tag der Feuerfliegen",
+ "level": 1,
+ "titel": "Besuch im Himmel",
+ "buch": "Blindsicht (Peter Watts)",
+ "bild": "buecher/blindsicht/bilder/bs02_01_besuch-im-himmel.webp",
+ "szene": "Fünf Jahre früher, auf der Erde. Mein Vater und ich besuchen meine Mutter. Helen ist nicht tot. Sie ist in den „Himmel“ gegangen, so nennt man das: Ihr Körper liegt mit einer Haube auf dem Bett, und ihr Geist lebt in einer Welt aus dem Computer. Wir setzen Kapuzen auf und treffen sie dort. Es gibt nichts zu sehen, nur eine leere beige Kugel und sie, zwanzig Jahre jünger. Mein Vater liebt sie noch immer. Mich nennt sie nie „mein Sohn“, immer nur Siri. Beim Abschied sagen wir „bis zum nächsten Mal“.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was weißt du über den Besuch bei Helen?",
+   "frage": "Was ist der „Himmel“ in dieser Welt?",
+   "optionen": [
+    {
+     "text": "eine Welt aus dem Computer",
+     "richtig": true
+    },
+    {
+     "text": "eine Raumstation"
+    },
+    {
+     "text": "eine Klinik für Todkranke"
+    }
+   ],
+   "tipps": [
+    "† Ihr Körper liegt auf einem Bett. Und ihr Geist?"
+   ],
+   "notiz": "»Nicht einmal Luzifer verließ den Himmel, bevor man ihn stieß.« Siri kennt niemanden, der zurückkam. Millionen Menschen leben inzwischen so, denn ihre Arbeit erledigen Maschinen."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was weißt du über den Besuch bei Helen?",
+   "frage": "Was zeigt Helen ihren Besuchern?",
+   "optionen": [
+    {
+     "text": "nur eine leere Kugel",
+     "richtig": true
+    },
+    {
+     "text": "einen Garten"
+    },
+    {
+     "text": "ihr altes Haus"
+    }
+   ],
+   "tipps": [
+    "† Es gibt fast nichts zu sehen."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was weißt du über den Besuch bei Helen?",
+   "frage": "Wie spricht Helen Siri an?",
+   "optionen": [
+    {
+     "text": "mit seinem Namen",
+     "richtig": true
+    },
+    {
+     "text": "als „mein Sohn“"
+    },
+    {
+     "text": "gar nicht"
+    }
+   ],
+   "tipps": [
+    "† Ein bestimmtes Wort benutzt sie nie."
+   ]
+  }
+ ],
+ "aufloesung": "„Sie ist meine Frau“, sagte mein Vater, als wir gingen. Er machte ihr keinen Vorwurf. Er glaubte, sie sei seinetwegen gegangen, weil er so oft fort war. Ich wusste es besser. Sie ging, weil sie das Ding nicht mehr sehen konnte, das an die Stelle ihres Sohnes getreten war. Mich.",
+ "belohnung": {
+  "ep": 100,
+  "perlen": 10,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Leben im Rechner",
+  "text": "Ob man einen Geist in einen Computer übertragen könnte, weiß niemand. Auch im Buch geht das noch nicht: Helens Gehirn liegt weiter in ihrem Körper, nur ihre Sinne sind angeschlossen."
+ },
+ "bildLoesung": "buecher/blindsicht/bilder/bs02_01b_auf-der-station.webp"
+}

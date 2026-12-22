@@ -1,0 +1,97 @@
+{
+ "id": "bs08_l01",
+ "kapitel": 8,
+ "kapitelTitel": "Die Scheidewand",
+ "level": 1,
+ "titel": "Fünf Vorstöße",
+ "buch": "Blindsicht (Peter Watts)",
+ "bild": "buecher/blindsicht/bilder/bs08_01_fuenf-vorstoesse.webp",
+ "szene": "Fünfmal gehen wir hinein, fünfmal flicken uns die Särge danach wieder zusammen. Jeder Weg ist gleich: vom Zelt in den Tunnel, dann zu den Messgeräten, dann an die Stelle, wo die Wände Wülste treiben, und zurück zum Schutzzelt, bevor die nächste Welle kommt. Zwei Dinge haben wir gelernt. Richtung Dorn wird die Strahlung so stark, dass niemand sie überlebt. Und wo die Wülste sich schon fast geschlossen haben, kommt man nicht mehr durch. Diese Wände heißen Scheidewände. Sie wachsen langsam wie warmes Kerzenwachs. Das glauben wir jedenfalls.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Gehe die Runde und komm rechtzeitig zurück.",
+   "breite": 7,
+   "hoehe": 10,
+   "wegpunkte": [
+    {
+     "x": 0,
+     "y": 0,
+     "name": "Zelt"
+    },
+    {
+     "x": 4,
+     "y": 2,
+     "name": "Messgeräte"
+    },
+    {
+     "x": 5,
+     "y": 7,
+     "name": "Wülste an der Wand"
+    },
+    {
+     "x": 1,
+     "y": 8,
+     "name": "Schutzzelt"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 6,
+     "y": 3,
+     "kurz": "D",
+     "name": "Gang zum Dorn"
+    },
+    {
+     "x": 6,
+     "y": 4,
+     "kurz": "D",
+     "name": "Gang zum Dorn"
+    },
+    {
+     "x": 6,
+     "y": 5,
+     "kurz": "D",
+     "name": "Gang zum Dorn"
+    },
+    {
+     "x": 3,
+     "y": 4,
+     "kurz": "S",
+     "name": "Fast geschlossene Scheidewand"
+    },
+    {
+     "x": 4,
+     "y": 4,
+     "kurz": "S",
+     "name": "Fast geschlossene Scheidewand"
+    },
+    {
+     "x": 2,
+     "y": 5,
+     "kurz": "S",
+     "name": "Fast geschlossene Scheidewand"
+    }
+   ],
+   "zuglimitPuffer": 4,
+   "rasterHinweis": "† Lage frei gezeichnet",
+   "tipps": [
+    "† Geh in der Mitte zwischen den Sperren hindurch."
+   ],
+   "minZuege": 17,
+   "notiz": "»Die Gespenster folgten uns zurück.« Siri liest nach, was ein Gehirn alles glauben kann. Es gibt Blinde, die darauf bestehen, dass sie sehen. Und wir alle blicken nie direkt nach draußen, sondern nur auf »die Simulation in unserem Kopf«."
+  }
+ ],
+ "aufloesung": "Wir sahen Gespenster und machten weiter. Zweimal sprach Bates mit Gott und verlor ihren Glauben wieder, sobald wir sie ins Zelt gezogen hatten. Eine Schrift fanden wir nicht. In den fünf Umläufen wuchs Rorschach um acht Prozent, so geistlos wie ein Kristall.",
+ "belohnung": {
+  "ep": 140,
+  "perlen": 14,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Der Gorilla im Ballspiel",
+  "text": "1999 ließen Forscher Menschen die Pässe in einem Ballspiel zählen. Mitten durchs Bild lief jemand im Gorillakostüm. Etwa die Hälfte bemerkte ihn nicht! Das heißt Unaufmerksamkeitsblindheit, und das Buch nennt dieses Wort auch."
+ },
+ "bildLoesung": "buecher/blindsicht/bilder/bs08_01b_bates-und-gott.webp"
+}

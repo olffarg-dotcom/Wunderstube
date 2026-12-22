@@ -1,0 +1,83 @@
+{
+ "id": "bs02_l03",
+ "kapitel": 2,
+ "kapitelTitel": "Der Tag der Feuerfliegen",
+ "level": 3,
+ "titel": "Das Signal aus dem Eis",
+ "buch": "Blindsicht (Peter Watts)",
+ "bild": "buecher/blindsicht/bilder/bs02_03_das-signal-aus-dem-eis.webp",
+ "szene": "Stell dir vor, du bist eine Maschine. Du bist eine Sonde und treibst jenseits des Neptuns. Deine Aufgabe ist es, Kometen zu untersuchen. Eines Tages fängst du einen Funkspruch auf, den du nicht verstehst. Du fragst zu Hause nach, was er bedeuten soll. Fast tausend Minuten später kommt die Antwort: Der Spruch stammt gar nicht von uns! Du sollst die Kometen vergessen und danach suchen. Du taumelst langsam im Kreis und horchst nach allen Seiten. Dann hast du ihn wieder und folgst ihm bis zur Quelle: ein Komet, zweihundert Kilometer groß. Dein neues Ziel bekommt den Namen Burns-Caulfield.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Ordne, was die Sonde erlebt.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Du untersuchst Kometen"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Du fängst einen fremden Funkspruch auf"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Du fragst zu Hause nach"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Du horchst nach allen Seiten"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Du findest den singenden Kometen"
+    }
+   ],
+   "minZuege": 5,
+   "zuglimitPuffer": 3,
+   "tipps": [
+    "† Zuerst tut sie nur ihre Arbeit. Erst nach der Antwort von zu Hause sucht sie."
+   ],
+   "notiz": "»Ich bin unendlich geduldig und zur Langeweile nicht fähig.« Siri kann sich eine Maschine mühelos vorstellen. Es fällt ihm leichter als bei Menschen."
+  }
+ ],
+ "aufloesung": "Der Komet funkte, aber nicht zur Erde. Er sprach mit jemand ganz anderem. Du bekamst Befehl, hinzufliegen und nichts anderes mehr anzusehen. Bei deinem Tempo dauert das neununddreißig Jahre. So lange konnten die Menschen nicht warten.",
+ "belohnung": {
+  "ep": 110,
+  "perlen": 11,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Funk mit Verspätung",
+  "text": "Funk ist so schnell wie das Licht. Bis über den Neptun hinaus braucht er trotzdem viele Stunden, und die Antwort noch einmal so lange. Eine Raumsonde muss deshalb vieles allein entscheiden."
+ },
+ "bildLoesung": "buecher/blindsicht/bilder/bs02_03b_burns-caulfield.webp"
+}

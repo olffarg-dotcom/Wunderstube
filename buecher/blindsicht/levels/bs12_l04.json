@@ -1,0 +1,118 @@
+{
+ "id": "bs12_l04",
+ "kapitel": 12,
+ "kapitelTitel": "Endspiel",
+ "level": 4,
+ "titel": "Das Rückgrat hinunter",
+ "buch": "Blindsicht (Peter Watts)",
+ "bild": "buecher/blindsicht/bilder/bs12_04_das-rueckgrat-hinunter.webp",
+ "szene": "Das Schiff bäumt sich auf. Susan hat sich in der Brücke eingeschlossen, doch die Stimme dort kenne ich nicht. Sie will fliehen und steuert uns geradewegs auf Rorschach zu! Sarasti bekommt einen Krampfanfall. Jemand hat seine Medizin vertauscht. Ein Roboter tötet ihn. Dann öffnet der Tote die Augen und greift nach mir. „Geh mit ihm“, befiehlt Bates. „Wir geben euch Deckung.“\nScrambler sind schon auf dem Rumpf. Der Tote schiebt mich das Rückgrat hinunter: von der Luke der Trommel zu den wartenden Robotern, vorbei an der Fab, bis zur Schleuse der Charybdis. Er spricht nicht. Er tippt nur Zeichen in ein Handpad. Damit öffnet sich das Shuttle.†",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Hinunter zum Shuttle!",
+   "breite": 7,
+   "hoehe": 10,
+   "wegpunkte": [
+    {
+     "x": 3,
+     "y": 0,
+     "name": "Luke der Trommel"
+    },
+    {
+     "x": 1,
+     "y": 3,
+     "name": "Wartende Roboter"
+    },
+    {
+     "x": 5,
+     "y": 5,
+     "name": "Fab"
+    },
+    {
+     "x": 3,
+     "y": 9,
+     "name": "Schleuse der Charybdis"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 2,
+     "y": 2,
+     "kurz": "N",
+     "name": "Zuschnappendes Notschott"
+    },
+    {
+     "x": 3,
+     "y": 2,
+     "kurz": "N",
+     "name": "Zuschnappendes Notschott"
+    },
+    {
+     "x": 4,
+     "y": 2,
+     "kurz": "N",
+     "name": "Zuschnappendes Notschott"
+    },
+    {
+     "x": 3,
+     "y": 7,
+     "kurz": "L",
+     "name": "Funkensprühende Leitungen†"
+    },
+    {
+     "x": 4,
+     "y": 7,
+     "kurz": "L",
+     "name": "Funkensprühende Leitungen†"
+    },
+    {
+     "x": 2,
+     "y": 7,
+     "kurz": "L",
+     "name": "Funkensprühende Leitungen†"
+    }
+   ],
+   "zuglimitPuffer": 4,
+   "rasterHinweis": "† Lage frei gezeichnet",
+   "tipps": [
+    "† Weiche dem Schott links aus. An den Leitungen geht es rechts vorbei."
+   ],
+   "minZuege": 17,
+   "notiz": "»Ihr mgt kne Befhle v Mschnen. So glcklchr.« Dem Captain fehlen Buchstaben, vermutlich weil Sarastis Sprachzentrum zerstört ist. Bates bleibt zurück: »Man darf sich keine Hintertür offen lassen, Keeton.« Und die Stimme auf der Brücke? »Ich glaube, da ist jetzt jemand Neues drin«, sagt sie über Susan."
+  },
+  {
+   "mechanik": "abfolge",
+   "aufgabe": "Tippe die Zeichen nach, die der Tote dir zeigt.",
+   "bewegungen": [
+    "Kreis",
+    "Dreieck",
+    "Stern",
+    "Welle",
+    "Punkt"
+   ],
+   "runden": [
+    3,
+    4,
+    5
+   ],
+   "anzeigeMs": 1600,
+   "tipps": [
+    "† Sprich leise mit: Kreis, Dreieck, Stern, Welle, Punkt."
+   ],
+   "wort": "Zeichen"
+  }
+ ],
+ "aufloesung": "Nicht Sarasti bewegte diesen Körper, sondern der Captain, das Schiff selbst. „Hat er jemals selbst entschieden?“, fragte ich. „Oder warst das die ganze Zeit nur du?“ Er tippte: Ihr mögt keine Befehle von Maschinen. So glücklicher. Dann schloss sich der Deckel. Hinter mir trafen sich die Theseus und Rorschach. Big Ben schob sich vor das Licht.",
+ "belohnung": {
+  "ep": 280,
+  "perlen": 28,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Ein Blitz über Hawaii",
+  "text": "1962 zündeten die USA eine Atombombe im Weltraum. Der elektrische Schlag reichte über 1.400 Kilometer weit. Auf Hawaii gingen Straßenlampen aus. So ein Schlag heißt EMP. Er trifft im Buch die Roboter."
+ },
+ "bildLoesung": "buecher/blindsicht/bilder/bs12_04b_wie-eine-muenze-vor-der-sonne.webp"
+}

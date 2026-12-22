@@ -1,0 +1,92 @@
+{
+ "id": "bs12_l05",
+ "kapitel": 12,
+ "kapitelTitel": "Endspiel",
+ "level": 5,
+ "titel": "Der lange Heimweg",
+ "buch": "Blindsicht (Peter Watts)",
+ "bild": "buecher/blindsicht/bilder/bs12_05_der-lange-heimweg.webp",
+ "szene": "Seit fast vierzehn Jahren treibe ich heimwärts, allein in einem Sarg. Eine Stunde wach, dann lange Jahre Schlaf. Ich fädele auf, was war. Zuerst fielen die Feuerfliegen vom Himmel. Dann suchten wir Burns-Caulfield und fanden nichts. Das Schiff brachte uns weiter, zu Big Ben, und dort wartete Rorschach. Wir gingen hinein. Wir fingen zwei Gefangene. Oder fingen sie uns? Dann verging alles in einem Licht, und nur ich blieb. Vielleicht hört niemand zu. Ich erzähle es trotzdem. Bring du die Bruchstücke in die richtige Reihenfolge.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Fädele die Geschichte auf. Was geschah wann?",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Die Feuerfliegen fallen"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Burns-Caulfield ist leer"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Rorschach wartet bei Big Ben"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Wir fangen zwei Scrambler"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Das große Licht"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Siri treibt heimwärts"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 3,
+   "tipps": [
+    "† Es beginnt am Himmel über der Erde. Am Ende ist Siri allein."
+   ],
+   "notiz": "»O Gott, wie teuer mir diese Sendung ist. Teuer ist mir jedes Wort.« So spricht kein Automat. Oder doch? »Und Cunningham hat gesagt, Zombies könnten es ziemlich gut vortäuschen.« Das Buch endet mit dem Satz: »Du wirst dir eben vorstellen müssen, du wärst Siri Keeton.«"
+  }
+ ],
+ "aufloesung": "Mein Vater hat mir geschrieben. Meine Mutter ist tot. Er sagte, dass er mich liebt, und ich glaube, er warnte mich davor heimzukommen. Im Radio höre ich keine Musik mehr, nur noch ein Schnalzen, wie Sarasti es machte. Ich glaube, die Vampire holen sich die Erde. Und ich fühle wieder. Vielleicht bin ich der letzte Mensch. Stell dir einfach vor, du bist Siri Keeton.",
+ "belohnung": {
+  "ep": 190,
+  "perlen": 19,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Musik im All",
+  "text": "Seit 1977 tragen die Sonden Voyager 1 und 2 goldene Schallplatten durch den Weltraum. Darauf sind Grüße in 55 Sprachen und Musik, von Bach bis Chuck Berry. Ein Funkspruch von Voyager 1 braucht inzwischen einen ganzen Tag bis zu uns."
+ },
+ "bildLoesung": "buecher/blindsicht/bilder/bs12_05b_stell-dir-vor.webp"
+}

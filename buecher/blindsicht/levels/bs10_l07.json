@@ -1,0 +1,85 @@
+{
+ "id": "bs10_l07",
+ "kapitel": 10,
+ "kapitelTitel": "Die Gefangenen",
+ "level": 7,
+ "titel": "Der letzte Anruf",
+ "buch": "Blindsicht (Peter Watts)",
+ "bild": "buecher/blindsicht/bilder/bs10_07_der-letzte-anruf.webp",
+ "szene": "In der Gruft steht Szpindels Sarg. Michelle kommt oft hierher. „Du hast nie jemanden verloren“, fährt Cruncher mich an. Er irrt sich. Damals, gut zwei Jahre nach unserer Trennung, ruft Chelsea an, ohne Bild. An ihrer Stimme höre ich, dass sie sehr krank ist. Sie wird sterben, und sie will sich verabschieden. Ich hebe nicht ab. Ich weiß nicht, wie man das macht. Stundenlang suche ich nach den richtigen Worten und lese Tausende Abschiede anderer Menschen. Keiner passt. Sie ruft wieder an. „Mach dir keine Vorwürfe“, sagt sie. „Bitte. Red einfach mit mir.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was geschieht bei Chelseas Anruf?",
+   "frage": "Warum ruft Chelsea an?",
+   "optionen": [
+    {
+     "text": "Sie will sich verabschieden.",
+     "richtig": true
+    },
+    {
+     "text": "Sie will Geld."
+    },
+    {
+     "text": "Sie will ihn anklagen."
+    }
+   ],
+   "tipps": [
+    "† Sie ist sehr krank."
+   ],
+   "notiz": "»Zehntausend Abschiede vom Sterbebett waren um mich aufgereiht«, erzählt Siri. Alle waren für andere gewesen. »Ich konnte bloß keinen Algorithmus finden, der passte.« Ein Algorithmus ist eine feste Folge von Schritten, die zu einem Ergebnis führt."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was geschieht bei Chelseas Anruf?",
+   "frage": "Warum hebt Siri nicht ab?",
+   "optionen": [
+    {
+     "text": "Er weiß nicht, was er sagen soll.",
+     "richtig": true
+    },
+    {
+     "text": "Er hat sie vergessen."
+    },
+    {
+     "text": "Er ist böse auf sie."
+    }
+   ],
+   "tipps": [
+    "† Er sucht und sucht und findet nichts Passendes."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was geschieht bei Chelseas Anruf?",
+   "frage": "Was wünscht sie sich von ihm?",
+   "optionen": [
+    {
+     "text": "dass er einfach mit ihr redet",
+     "richtig": true
+    },
+    {
+     "text": "dass er einen Arzt schickt"
+    },
+    {
+     "text": "dass er etwas Kluges sagt"
+    }
+   ],
+   "tipps": [
+    "† Lies ihren letzten Satz."
+   ]
+  }
+ ],
+ "aufloesung": "„Vergiss es“, sagte sie und legte auf. Ich flüsterte etwas in die tote Luft. Was, weiß ich nicht mehr. Ich wollte wirklich mit ihr reden. Mehr als alles andere wollte ich das. Ich konnte bloß keine Regel finden, die passte. Chelsea starb in dem Glauben, dass sie mir gleichgültig war.",
+ "belohnung": {
+  "ep": 190,
+  "perlen": 19,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Was sagt man?",
+  "text": "Menschen, die Sterbende begleiten, sagen: Die richtigen Worte braucht es nicht. Da sein reicht oft. Viele nennen vier einfache Sätze: Bitte verzeih mir. Ich verzeihe dir. Danke. Ich liebe dich. Sie stammen von dem Arzt Ira Byock."
+ },
+ "bildLoesung": "buecher/blindsicht/bilder/bs10_07b_die-tote-luft.webp"
+}

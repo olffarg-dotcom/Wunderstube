@@ -1,0 +1,85 @@
+{
+ "id": "bs03_l02",
+ "kapitel": 3,
+ "kapitelTitel": "Die Dritte Welle",
+ "level": 2,
+ "titel": "Burns-Caulfield ist weg",
+ "buch": "Blindsicht (Peter Watts)",
+ "bild": "buecher/blindsicht/bilder/bs03_02_burns-caulfield-ist-weg.webp",
+ "szene": "Die zweite Aufnahme. Ich bin eine von drei Sonden und bremse. Wir sehen das Eisenherz und hören den Gesang des Kometen. Unter dem Eis erkennen wir etwas Gebautes. Genauer geht es noch nicht. Da haben wir einen Plan: Wir tasten den Kometen alle drei zugleich mit Radar ab. Zusammen sehen wir siebenundzwanzigmal schärfer. Wir fangen an. Im selben Augenblick verstummt der Gesang. Dann bin ich blind. Nach Sekunden arbeitet alles wieder, und keiner von uns ist beschädigt. Nur schweben ringsum auf einmal viel mehr geladene Teilchen. Und Burns-Caulfield ist nicht mehr da.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was ist mit dem Kometen passiert?",
+   "frage": "Wozu tasten die Sonden den Kometen zu dritt ab?",
+   "optionen": [
+    {
+     "text": "um schärfer zu sehen",
+     "richtig": true
+    },
+    {
+     "text": "um ihn zu zerstören"
+    },
+    {
+     "text": "um mit ihm zu sprechen"
+    }
+   ],
+   "tipps": [
+    "† Drei Blicke zeigen mehr als einer."
+   ],
+   "notiz": "»Das einzige echte Problem ist, dass Burns-Caulfield anscheinend verschwunden ist …« Dass er explodiert ist, sagt Sarasti später in der Besprechung."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was ist mit dem Kometen passiert?",
+   "frage": "Wann hört der Gesang auf?",
+   "optionen": [
+    {
+     "text": "als das Abtasten beginnt",
+     "richtig": true
+    },
+    {
+     "text": "als die Sonden zu bremsen beginnen"
+    },
+    {
+     "text": "eine Stunde danach"
+    }
+   ],
+   "tipps": [
+    "† Es geschieht im selben Augenblick."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was ist mit dem Kometen passiert?",
+   "frage": "Der Komet ist fort, geladene Teilchen sind da. Was ist wahrscheinlich passiert?",
+   "optionen": [
+    {
+     "text": "Er ist explodiert.",
+     "richtig": true
+    },
+    {
+     "text": "Er ist weggeflogen."
+    },
+    {
+     "text": "Die Sonden haben sich verflogen."
+    }
+   ],
+   "tipps": [
+    "† Woher kommen auf einmal so viele Teilchen?"
+   ]
+  }
+ ],
+ "aufloesung": "Der Komet hatte sich selbst gesprengt, genau in dem Moment, als wir zu genau hinsahen. Er war ein Köder gewesen, damit wir in die falsche Richtung blickten. Aber jetzt suchte die ganze Erde den Himmel ab. Und in einer alten Messung fand sie etwas anderes.",
+ "belohnung": {
+  "ep": 110,
+  "perlen": 11,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Gemeinsam schärfer sehen",
+  "text": "Schaltet man mehrere Teleskope zusammen, sehen sie so scharf wie ein einziges, riesiges. So entstand 2019 das erste Bild vom Schatten eines schwarzen Lochs, mit Anlagen rund um die Erde."
+ },
+ "bildLoesung": "buecher/blindsicht/bilder/bs03_02b_leerer-himmel.webp"
+}

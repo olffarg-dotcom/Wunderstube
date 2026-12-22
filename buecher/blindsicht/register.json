@@ -1,0 +1,283 @@
+[
+ {
+  "name": "Siri Keeton",
+  "art": "person",
+  "suche": [
+   "Siri"
+  ],
+  "text": "Die Hauptfigur. Er erzählt die Geschichte selbst. Als Kind verlor er eine Hälfte seines Gehirns. Er beobachtet Menschen und berichtet.",
+  "sucheOriginal": [
+   "Siri",
+   "Keeton"
+  ]
+ },
+ {
+  "name": "Pag",
+  "art": "person",
+  "suche": [
+   "Pag"
+  ],
+  "text": "Robert Paglino, Siris bester Freund seit der Schulzeit.",
+  "sucheOriginal": [
+   "Pag",
+   "Paglino"
+  ]
+ },
+ {
+  "name": "Isaac Szpindel",
+  "art": "person",
+  "suche": [
+   "Szpindel"
+  ],
+  "text": "Der Biologe und Arzt an Bord. Er spürt seine Geräte wie eigene Glieder.",
+  "sucheOriginal": [
+   "Szpindel"
+  ]
+ },
+ {
+  "name": "Susan James",
+  "art": "person",
+  "suche": [
+   "Susan"
+  ],
+  "text": "Die Sprachforscherin. In ihrem Kopf leben vier Personen.",
+  "sucheOriginal": [
+   "Susan",
+   "James"
+  ]
+ },
+ {
+  "name": "Amanda Bates",
+  "art": "person",
+  "suche": [
+   "Bates"
+  ],
+  "text": "Majorin. Sie befehligt die Kampfroboter.",
+  "sucheOriginal": [
+   "Bates"
+  ]
+ },
+ {
+  "name": "Jukka Sarasti",
+  "art": "person",
+  "suche": [
+   "Sarasti"
+  ],
+  "text": "Der Leiter der Mission. Er ist ein Vampir und trägt ein dunkles Visier.",
+  "sucheOriginal": [
+   "Sarasti"
+  ]
+ },
+ {
+  "name": "Theseus",
+  "art": "ort",
+  "suche": [
+   "Theseus"
+  ],
+  "text": "Das Raumschiff, mit dem Siri unterwegs ist.",
+  "sucheOriginal": [
+   "Theseus"
+  ]
+ },
+ {
+  "name": "Der Captain",
+  "art": "person",
+  "suche": [
+   "Captain"
+  ],
+  "text": "Der Computer des Schiffs. Er spricht nur mit Sarasti.",
+  "sucheOriginal": [
+   "Captain"
+  ]
+ },
+ {
+  "name": "Helen",
+  "art": "person",
+  "suche": [
+   "Helen"
+  ],
+  "text": "Siris Mutter. Ihr Geist lebt in einer Welt aus dem Computer.",
+  "sucheOriginal": [
+   "Helen"
+  ]
+ },
+ {
+  "name": "Siris Vater",
+  "art": "person",
+  "suche": [
+   "Mein Vater",
+   "mein Vater"
+  ],
+  "text": "Jim Moore. Er arbeitet für das Militär und redet nicht darüber.",
+  "sucheOriginal": [
+   "Jim",
+   "Moore"
+  ]
+ },
+ {
+  "name": "Der Himmel",
+  "art": "ort",
+  "suche": [
+   "„Himmel“"
+  ],
+  "text": "So nennt man die Computerwelt, in der Helen lebt.",
+  "sucheOriginal": [
+   "Himmel"
+  ]
+ },
+ {
+  "name": "Burns-Caulfield",
+  "art": "ort",
+  "suche": [
+   "Burns-Caulfield"
+  ],
+  "text": "Ein Komet weit draußen, der Funksignale sendet.",
+  "sucheOriginal": [
+   "Burns-Caulfield"
+  ]
+ },
+ {
+  "name": "Big Ben",
+  "art": "ort",
+  "suche": [
+   "Big Ben"
+  ],
+  "text": "Ein riesiger dunkler Himmelskörper, größer als Jupiter, ohne Sonne.",
+  "sucheOriginal": [
+   "Big Ben"
+  ]
+ },
+ {
+  "name": "Chelsea",
+  "art": "person",
+  "suche": [
+   "Chelsea"
+  ],
+  "text": "Siris Freundin, früher auf der Erde.",
+  "sucheOriginal": [
+   "Chelsea"
+  ]
+ },
+ {
+  "name": "Sascha",
+  "art": "person",
+  "suche": [
+   "Sascha"
+  ],
+  "text": "Eine der vier Personen in Susans Kopf. Sie ist frech und schnell.",
+  "sucheOriginal": [
+   "Sascha"
+  ]
+ },
+ {
+  "name": "Michelle",
+  "art": "person",
+  "suche": [
+   "Michelle"
+  ],
+  "text": "Eine der vier Personen in Susans Kopf. Sie ist leise und freundlich.",
+  "sucheOriginal": [
+   "Michelle"
+  ]
+ },
+ {
+  "name": "Cruncher",
+  "art": "person",
+  "suche": [
+   "Cruncher"
+  ],
+  "text": "Eine der vier Personen in Susans Kopf. Er kann rechnen und redet wenig.",
+  "sucheOriginal": [
+   "Cruncher"
+  ]
+ },
+ {
+  "name": "Rorschach",
+  "art": "ort",
+  "suche": [
+   "Rorschach"
+  ],
+  "text": "So nennt sich das riesige Gebilde bei Big Ben.",
+  "sucheOriginal": [
+   "Rorschach"
+  ]
+ },
+ {
+  "name": "Jack",
+  "art": "person",
+  "suche": [
+   "Jack"
+  ],
+  "text": "Eine kleine Sonde des Schiffs.",
+  "sucheOriginal": [
+   "Jack"
+  ]
+ },
+ {
+  "name": "Die Grunts",
+  "art": "person",
+  "suche": [
+   "Grunt"
+  ],
+  "text": "Die Kampfroboter von Bates.",
+  "sucheOriginal": [
+   "Grunt"
+  ]
+ },
+ {
+  "name": "Scylla",
+  "art": "ort",
+  "suche": [
+   "Scylla"
+  ],
+  "text": "Eines der beiden Shuttles der Theseus.",
+  "sucheOriginal": [
+   "Scylla"
+  ]
+ },
+ {
+  "name": "Robert Cunningham",
+  "art": "person",
+  "suche": [
+   "Cunningham"
+  ],
+  "text": "Der Ersatzmann für Szpindel, ein Biologe. Er raucht und sagt zu Menschen „es“.",
+  "sucheOriginal": [
+   "Cunningham"
+  ]
+ },
+ {
+  "name": "Scrambler",
+  "art": "person",
+  "suche": [
+   "Scrambler"
+  ],
+  "text": "Die Wesen mit den vielen Armen.",
+  "sucheOriginal": [
+   "Scrambler"
+  ]
+ },
+ {
+  "name": "Streck und Klemm",
+  "art": "person",
+  "suche": [
+   "Streck"
+  ],
+  "text": "Die beiden gefangenen Scrambler.",
+  "sucheOriginal": [
+   "Streck",
+   "Klemm"
+  ]
+ },
+ {
+  "name": "Charybdis",
+  "art": "ort",
+  "suche": [
+   "Charybdis"
+  ],
+  "text": "Das zweite Shuttle der Theseus.",
+  "sucheOriginal": [
+   "Charybdis"
+  ]
+ }
+]

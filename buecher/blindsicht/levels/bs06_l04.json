@@ -1,0 +1,91 @@
+{
+ "id": "bs06_l04",
+ "kapitel": 6,
+ "kapitelTitel": "Vor dem Einstieg",
+ "level": 4,
+ "titel": "Warum Menschen hineinmüssen",
+ "buch": "Blindsicht (Peter Watts)",
+ "bild": "buecher/blindsicht/bilder/bs06_04_warum-menschen-hineinmuessen.webp",
+ "szene": "Einen Roboter nach dem anderen werfen wir in Rorschach hinein. Keiner kommt zurück. Die Strahlung brennt sie sofort durch, mit oder ohne Leine. „Wir können selbst hineingehen“, sagt Susan. Szpindel ist entsetzt. In fünfzig Minuten wären wir so gut wie tot! „Ja“, sagt sie, „aber es dauert länger.“ Menschen spüren drei Stunden lang nichts. Bis dahin sind wir zurück, und das Schiff kann uns heilen. Nur die Magnetfelder stören das Gehirn: Wir werden Dinge sehen, die nicht da sind. Sarasti entscheidet. Alle gehen, auch ich, der doch nur beobachten soll.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Was gilt für Roboter, was für Menschen?",
+   "tafeln": [
+    {
+     "id": "t1",
+     "name": "Roboter"
+    },
+    {
+     "id": "t2",
+     "name": "Menschen"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Brennen sofort durch",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Keiner kam zurück.",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Halten länger durch",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Das Schiff kann sie heilen.",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Sehen Dinge, die nicht da sind",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 5,
+   "zuglimitPuffer": 3,
+   "tipps": [
+    "† Einen Roboter kann die Strahlung sofort zerstören. Ein Kopf kann sich dafür irren."
+   ],
+   "notiz": "»Willkommen im großen Ganzen«, sagt Bates leise. Siri denkt auch an seinen Abschied von der Erde: Seinen Vater konnte er nicht erreichen. Seine Mutter im Himmel war nur noch ein Schwarm leuchtender Scheiben, und sie redete schlecht über den Vater."
+  }
+ ],
+ "aufloesung": "„Ich nehme nicht an Außeneinsätzen teil“, sagte ich. „Jetzt schon“, sagte Sarasti. „Hier sind Sie Masse. Tun Sie, was man Ihnen sagt.“ Bates wollte mich aufmuntern. Doch ich hatte verstanden. Drei wertvolle Leute gingen hinein. Mit mir hatte ein Feind ein Ziel mehr zur Auswahl.",
+ "belohnung": {
+  "ep": 140,
+  "perlen": 14,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Strahlung",
+  "text": "Starke Strahlung zerstört Zellen, aber man spürt sie nicht gleich. Erst Stunden später wird einem übel. Elektronik fällt dagegen oft sofort aus. Deshalb bauen Ingenieure für Raumsonden besonders geschützte Chips. Heilen wie im Buch kann das heute niemand."
+ },
+ "bildLoesung": "buecher/blindsicht/bilder/bs06_04b_sie-sind-masse.webp"
+}

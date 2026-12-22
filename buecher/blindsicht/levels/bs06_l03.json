@@ -1,0 +1,83 @@
+{
+ "id": "bs06_l03",
+ "kapitel": 6,
+ "kapitelTitel": "Vor dem Einstieg",
+ "level": 3,
+ "titel": "Durch die Haut",
+ "buch": "Blindsicht (Peter Watts)",
+ "bild": "buecher/blindsicht/bilder/bs06_03_durch-die-haut.webp",
+ "szene": "Wir kreisen jetzt über Rorschach. Unten sitzt Jack und wartet auf den Befehl. „Jetzt“, sagt Sarasti. Jack hat ein Zelt über sich aufgeblasen, damit nichts entweicht. Nun schneidet sein Laser in den Boden. Die Haut ist nur vierunddreißig Zentimeter dick. Durch! Gas aus dem Innern strömt herauf und bläht das Zelt prall. Nichts schießt auf uns. Jack schiebt eine Kamera an einem dünnen Schlauch durch das Loch. Unten ist es dunkel, aber warm. Wir sehen einen Tunnel mit Wänden wie versteinerte Därme. Und bewegt sich da nicht etwas?",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Bringe Jacks Arbeit in die richtige Reihenfolge.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Zelt aufblasen"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Mit dem Laser schneiden"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Gas bläht das Zelt"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Kamera hineinschieben"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Tunnel sehen"
+    }
+   ],
+   "minZuege": 5,
+   "zuglimitPuffer": 3,
+   "tipps": [
+    "† Erst das Zelt, sonst entweicht das Gas ins All."
+   ],
+   "notiz": "»Wir brannten uns *durch*.« Drinnen gibt es keinen Sauerstoff, nur Gase wie Methan und Ammoniak. So ähnlich war die Luft auf der Erde vor Milliarden Jahren. Baklava ist ein süßes Gebäck aus vielen hauchdünnen Teigblättern."
+  }
+ ],
+ "aufloesung": "„Meine Damen und Herren“, sagte Szpindel leise, „das Baklava des Teufels.“ Die Wände bestanden aus tausend dünnen Schichten. Ich hätte schwören können, dass sich dort etwas bewegte. Ich hätte schwören können, dass es mir bekannt vorkam. Dann erstarb die Kamera.",
+ "belohnung": {
+  "ep": 130,
+  "perlen": 13,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "281 Kelvin",
+  "text": "So warm ist es in Rorschach. Forscher zählen in Kelvin vom kältesten möglichen Punkt an. Zieht man 273 ab, erhält man Grad Celsius: rund acht Grad, wie an einem kühlen Frühlingstag. Rechnung"
+ },
+ "bildLoesung": "buecher/blindsicht/bilder/bs06_03b_das-baklava-des-teufels.webp"
+}

@@ -1,0 +1,104 @@
+{
+ "id": "bs06_l05",
+ "kapitel": 6,
+ "kapitelTitel": "Vor dem Einstieg",
+ "level": 5,
+ "titel": "Vier in einem Kopf",
+ "buch": "Blindsicht (Peter Watts)",
+ "bild": "buecher/blindsicht/bilder/bs06_05_vier-in-einem-kopf.webp",
+ "szene": "Allein in meinem Zelt denke ich über die Viererbande nach. So nennen wir die vier Personen in einem einzigen Kopf. Susan führt sie an. Sie ist sanft und hat als Einzige einen Nachnamen. Sascha ist frech, flucht und beschützt die anderen. Michelle ist die Zarte†, die Sterne auf der Haut spürt und Szpindel liebt. Cruncher, den wir selten hören, rechnet lieber. Szpindel hat gesagt, sie seien nur Teile von Susan. Da war Sascha eiskalt geworden. Früher hielten Ärzte so etwas für eine Krankheit. Sie behielten eine Person und löschten die anderen aus.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Drei der vier Personen: Wer ist wer?",
+   "tafeln": [
+    {
+     "id": "t1",
+     "name": "Susan"
+    },
+    {
+     "id": "t2",
+     "name": "Sascha"
+    },
+    {
+     "id": "t3",
+     "name": "Michelle"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Führt die vier an",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Hat als Einzige einen Nachnamen",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Flucht gern",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Wird schnell wütend",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Spürt Sterne auf der Haut",
+     "passt": [
+      {
+       "tafel": "t3",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Liebt Szpindel",
+     "passt": [
+      {
+       "tafel": "t3",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 3,
+   "tipps": [
+    "† Susan ist die Chefin. Sascha ist laut. Michelle ist leise."
+   ],
+   "notiz": "»Zehn Köpfe wissen mehr als einer«, sagt Siri zu Susan. Das Wort, das Sascha so hasst, heißt Alter Ego, anderes Ich. »Was die Erde betraf, war jeder auf der *Theseus* ein Alter Ego.«"
+  }
+ ],
+ "aufloesung": "„Nenn uns nicht so“, hatte Sascha gesagt. Jetzt verstand ich, warum. Teile, die man erschafft und wegwirft, wenn man sie nicht mehr braucht: So sah sie sich. Und noch etwas verstand ich. Für die Erde waren wir alle solche Teile. Jeder auf der Theseus.",
+ "belohnung": {
+  "ep": 150,
+  "perlen": 15,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Mehrere in einem",
+  "text": "Menschen mit einer dissoziativen Identitätsstörung erleben sich als mehrere Personen. Ärzte führen das oft auf schwere Erlebnisse in der Kindheit zurück, ganz einig sind sie sich nicht. Vier Personen durch eine Operation gibt es nur im Buch."
+ },
+ "bildLoesung": "buecher/blindsicht/bilder/bs06_05b_allein-im-zelt.webp"
+}

@@ -1,0 +1,85 @@
+{
+ "id": "bs06_l01",
+ "kapitel": 6,
+ "kapitelTitel": "Vor dem Einstieg",
+ "level": 1,
+ "titel": "Stein, Schere, Papier",
+ "buch": "Blindsicht (Peter Watts)",
+ "bild": "buecher/blindsicht/bilder/bs06_01_stein-schere-papier.webp",
+ "szene": "Ich verstecke mich in der Schleuse und lausche. Ja, ich spioniere meine Kameraden aus. In der Kuppel sagt Michelle: „Es hat Susan beim Namen bedroht.“ Szpindel tröstet sie. Den Namen hatte Susan ihm doch selbst genannt! Außerdem könne auch der Schwächere gewinnen. Rorschach ist wie Löwenzahnsamen: Der fliegt los und weiß nicht, wo er landet und was dort auf ihn wartet. Also muss er raten, und wer rät, der irrt sich manchmal. „Stein, Schere, Papier“, sagt Michelle, und Szpindel wiehert vor Lachen. „Gut, dass es nicht Schach ist“, sagt er. „Da hätten wir keine Chance.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was hast du im Dunkeln erlauscht?",
+   "frage": "Woher kennt Rorschach Susans Namen?",
+   "optionen": [
+    {
+     "text": "Sie hat ihn selbst gesagt.",
+     "richtig": true
+    },
+    {
+     "text": "Es liest Gedanken."
+    },
+    {
+     "text": "Er stand auf dem Schiff."
+    }
+   ],
+   "tipps": [
+    "† Rorschach musste ihn gar nicht herausfinden."
+   ],
+   "notiz": "»Wir kommen alle mitten in die Geschichte hinein, wir reimen uns alle zusammen, was vorher war, so gut wir können, und wir sterben alle, bevor sie zu Ende ist.« Szpindel nennt das fatalistisch vergnügt: Er rechnet mit dem Schlimmsten und lacht trotzdem."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was hast du im Dunkeln erlauscht?",
+   "frage": "Womit vergleicht Szpindel Rorschach?",
+   "optionen": [
+    {
+     "text": "mit Löwenzahnsamen",
+     "richtig": true
+    },
+    {
+     "text": "mit einem Wolf"
+    },
+    {
+     "text": "mit einem Schachspieler"
+    }
+   ],
+   "tipps": [
+    "† Der Wind trägt sie davon."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was hast du im Dunkeln erlauscht?",
+   "frage": "Warum hat auch der Schwächere eine Chance?",
+   "optionen": [
+    {
+     "text": "Der Stärkere muss raten und irrt sich manchmal.",
+     "richtig": true
+    },
+    {
+     "text": "Der Stärkere ist immer faul."
+    },
+    {
+     "text": "Beide kennen alle Karten."
+    }
+   ],
+   "tipps": [
+    "† Rorschach weiß nicht, wer auf es wartet."
+   ]
+  }
+ ],
+ "aufloesung": "Dann flackerte etwas hinter mir. Ich fuhr herum. Ein Ding wand sich um die Ecke, etwas mit Armen, und war schon fort. Das konnte gar nicht sein. „Hast du das gehört?“, fragte Szpindel in der Kuppel. Da floh ich bereits den Gang hinunter.",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 12,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Rechnen mit dem Zufall",
+  "text": "Bei Stein, Schere, Papier gibt es keinen besten Zug. Am sichersten fährt, wer ganz zufällig wählt, jedes Zeichen gleich oft. Das untersucht die Spieltheorie, ein Zweig der Mathematik."
+ },
+ "bildLoesung": "buecher/blindsicht/bilder/bs06_01b_etwas-mit-armen.webp"
+}

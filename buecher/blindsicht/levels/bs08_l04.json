@@ -1,0 +1,92 @@
+{
+ "id": "bs08_l04",
+ "kapitel": 8,
+ "kapitelTitel": "Die Scheidewand",
+ "level": 4,
+ "titel": "Fünfzehn Minuten",
+ "buch": "Blindsicht (Peter Watts)",
+ "bild": "buecher/blindsicht/bilder/bs08_04_fuenfzehn-minuten.webp",
+ "szene": "Sarasti will wissen, wie Rorschach sich wehrt. Bates ist dagegen: Das Ding ist bewohnt, wir könnten jemanden töten. Er hört nicht auf sie. Erst warten wir, bis die *Theseus* am höchsten Punkt ihrer Bahn steht, so weit weg wie möglich. Dann wird er unser Zelt über dem Loch platzen lassen. Die Luft aus Rorschachs Innern wird ins All schießen. Was dann? Vielleicht verdreht es sich, um das Leck abzuklemmen. Und irgendwann, sagt Cunningham†, heilt jede Wunde, auch wenn es langsam geht. Fünfzehn Minuten noch. Bates zählt mit und schweigt.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Ordne den Versuch von Anfang bis Ende.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Warten am höchsten Punkt"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Das Zelt platzt"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Luft schießt ins All"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Rorschach verdreht sich"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Das Leck ist zu"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Die Wunde heilt"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 3,
+   "tipps": [
+    "† Erst warten sie. Ganz am Schluss wächst etwas zu."
+   ],
+   "notiz": "»*Wollen wir das Risiko eingehen, sie zu* töten*?*«, hat Bates gefragt. Sarasti hat sie nicht einmal angesehen. Als er das Ding erbeben sieht, schnalzt er. »So ähnlich klangen Katzen, wenn sie auf der anderen Seite einer Fensterscheibe einen Vogel erspähten.«"
+  }
+ ],
+ "aufloesung": "Genau so kam es. Für kurze Zeit funkelte der Raum von gefrorener Luft, und es war beinahe schön. Dann bäumte sich Rorschach auf und schnürte sich ab wie ein Luftballon. Am Rand der Wunde sprossen graue Fäden. „Es benutzt keine Scheidewände“, sagte Sarasti. Die schnelle Falle hatte also nur uns gegolten.",
+ "belohnung": {
+  "ep": 160,
+  "perlen": 16,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Der höchste Punkt",
+  "text": "Auf einer langgezogenen Umlaufbahn ist man mal nah, mal fern. Am fernsten Punkt fliegt man am langsamsten und bleibt dort am längsten. Das fand Johannes Kepler vor über 400 Jahren heraus."
+ },
+ "bildLoesung": "buecher/blindsicht/bilder/bs08_04b_die-wunde-heilt.webp"
+}

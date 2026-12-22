@@ -1,0 +1,104 @@
+{
+ "id": "bs03_l03",
+ "kapitel": 3,
+ "kapitelTitel": "Die Dritte Welle",
+ "level": 3,
+ "titel": "Wer will was?",
+ "buch": "Blindsicht (Peter Watts)",
+ "bild": "buecher/blindsicht/bilder/bs03_03_wer-will-was.webp",
+ "szene": "Wir sitzen um den Tisch in der Trommel. In der Anzeige ist nur eine schwarze Scheibe: ein Himmelskörper, schwerer als zehn Jupiter, dunkel und nie zuvor gesehen. Man nennt ihn Big Ben. Dorthin hat uns der Captain gelenkt. Amanda Bates, die Soldatin, will erst Drohnen vorausschicken und warten. Susan James, die Sprachforscherin, glaubt, dass die Fremden trotz allem reden wollen. Verschiedene Lebensräume, sagt sie, da gebe es keinen Grund für Streit. „Wir gehen hinein“, sagt Sarasti. Der Vampir fragt niemanden um Erlaubnis.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Wer will was? Ordne die Meinungen zu.",
+   "tafeln": [
+    {
+     "id": "t1",
+     "name": "Amanda Bates"
+    },
+    {
+     "id": "t2",
+     "name": "Susan James"
+    },
+    {
+     "id": "t3",
+     "name": "Jukka Sarasti"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Erst Drohnen schicken.",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Mit der Annäherung warten.",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Sie werden mit uns reden wollen.",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Es gibt keinen Grund für Streit.",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Wir gehen hinein.",
+     "passt": [
+      {
+       "tafel": "t3",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Er fragt niemanden um Erlaubnis.",
+     "passt": [
+      {
+       "tafel": "t3",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 3,
+   "tipps": [
+    "† Die Soldatin ist vorsichtig. Die Sprachforscherin hofft. Der Vampir befiehlt."
+   ],
+   "notiz": "»Er konnte es einfach nicht lassen, mit seinem Essen zu spielen.« An Bord hat jeder eine Aufgabe: Szpindel soll die Fremden untersuchen, James mit ihnen sprechen, Bates notfalls kämpfen. Sarasti befiehlt. Siri schaut zu."
+  }
+ ],
+ "aufloesung": "„Wir wissen nicht einmal, ob dort jemand ist“, sagte Bates. „Dort ist jemand“, sagte Sarasti. „Sie erwarten uns.“ Vor fast fünf Stunden hatte uns ein Laserstrahl von dort berührt. Er hatte es die ganze Zeit gewusst. Nun lächelte er breit und zeigte alle Zähne.",
+ "belohnung": {
+  "ep": 110,
+  "perlen": 11,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Dunkler als ein Stern",
+  "text": "Solche Körper gibt es: zu schwer für einen Planeten, zu leicht für einen Stern. Sie leuchten kaum, und viele schweben allein durchs All. Man findet sie nur an ihrer schwachen Wärme."
+ },
+ "bildLoesung": "buecher/blindsicht/bilder/bs03_03b_sie-erwarten-uns.webp"
+}

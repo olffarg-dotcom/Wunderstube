@@ -1,0 +1,85 @@
+{
+ "id": "bs10_l04",
+ "kapitel": 10,
+ "kapitelTitel": "Die Gefangenen",
+ "level": 4,
+ "titel": "Neue Geschütze",
+ "buch": "Blindsicht (Peter Watts)",
+ "bild": "buecher/blindsicht/bilder/bs10_04_neue-geschuetze.webp",
+ "szene": "„Abgestimmt wird noch immer nicht“, sagt Sarasti. Freilassen will er die Gefangenen nicht, das sei zu riskant. Dafür bringt er unser Schiff ganz nah an Rorschach heran, bis auf neun Kilometer. Dort bekommen Streck und Klemm ein wenig von den Magnetfeldern ab, die sie zum Leben brauchen. Die Fab baut zwei riesige Geschütze. Bates sieht zu. „Hältst du sie für nötig?“, frage ich. „Im Moment brauchen wir allen Schutz, den wir kriegen können“, sagt sie. „Mich hat es schon einmal umgebracht.“ Unsere Computer im Kopf müssen wir abschalten. So nah könnte Rorschach sie zerstören.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was befiehlt Sarasti?",
+   "frage": "Warum fliegt das Schiff so nah an Rorschach heran?",
+   "optionen": [
+    {
+     "text": "damit die Gefangenen länger leben",
+     "richtig": true
+    },
+    {
+     "text": "um sie freizulassen"
+    },
+    {
+     "text": "um Treibstoff zu holen"
+    }
+   ],
+   "tipps": [
+    "† Sie brauchen Rorschachs Magnetfelder."
+   ],
+   "notiz": "»He, *mich* hat es schon einmal umgebracht.« Bates meint die Minuten, in denen sie wusste, dass es sie nicht gibt. »Es war wie überhaupt nichts. Das kannst du dir beim besten Willen nicht vorstellen.«"
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was befiehlt Sarasti?",
+   "frage": "Was baut die Fab?",
+   "optionen": [
+    {
+     "text": "zwei riesige Geschütze",
+     "richtig": true
+    },
+    {
+     "text": "ein neues Shuttle"
+    },
+    {
+     "text": "einen dritten Käfig"
+    }
+   ],
+   "tipps": [
+    "† Bates sieht dabei zu."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was befiehlt Sarasti?",
+   "frage": "Was müssen alle abschalten?",
+   "optionen": [
+    {
+     "text": "die Computer in ihren Köpfen",
+     "richtig": true
+    },
+    {
+     "text": "die Lichter im Schiff"
+    },
+    {
+     "text": "die Heizung"
+    }
+   ],
+   "tipps": [
+    "† So nah könnte Rorschach sie zerstören."
+   ]
+  }
+ ],
+ "aufloesung": "Von nun an saß Bates auf der Brücke und starrte hinaus. Dort draußen wuchs Rorschach, und in seinen Gängen wuchs eine Armee. Sarasti verließ sein Zelt nicht mehr. Ich dachte an Szpindels Warnung. Sobald wir ihn nicht mehr zu sehen kriegen, sollten wir aufpassen, was hinter unserem Rücken ist.",
+ "belohnung": {
+  "ep": 170,
+  "perlen": 17,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Magnetischer Sturm",
+  "text": "Starke Magnetstürme gefährden Elektronik auch bei uns. 1989 legte ein Ausbruch der Sonne in der kanadischen Provinz Québec das Stromnetz lahm. Rund sechs Millionen Menschen saßen stundenlang im Dunkeln."
+ },
+ "bildLoesung": "buecher/blindsicht/bilder/bs10_04b_geparkt.webp"
+}

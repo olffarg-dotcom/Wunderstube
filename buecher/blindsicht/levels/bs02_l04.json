@@ -1,0 +1,85 @@
+{
+ "id": "bs02_l04",
+ "kapitel": 2,
+ "kapitelTitel": "Der Tag der Feuerfliegen",
+ "level": 4,
+ "titel": "Der Vater ruft an",
+ "buch": "Blindsicht (Peter Watts)",
+ "bild": "buecher/blindsicht/bilder/bs02_04_der-vater-ruft-an.webp",
+ "szene": "Zwei Monate nach den Feuerfliegen verliere ich meine Arbeit. Dann ruft mein Vater an. Aus dem Einsatz ruft er sonst nie an! Und vor jedem Satz macht er eine Pause. Ich zähle mit. Fast drei Sekunden: So lange braucht der Funk zum Mond und zurück. „Du wirst einen Anruf bekommen“, sagt er. „Sie stellen ein Team zusammen. Sie brauchen einen Synthesisten.“ Das ist mein Beruf. Ich erkläre den Mächtigen, was die Klügsten herausfinden, auch wenn ich es selbst nicht verstehe. „Und wenn ich mich weigere?“ – „Ich kenne dich, mein Sohn. Das wirst du nicht.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was verrät der Anruf?",
+   "frage": "Woran merkt Siri, dass sein Vater auf dem Mond ist?",
+   "optionen": [
+    {
+     "text": "an den Pausen vor jedem Satz",
+     "richtig": true
+    },
+    {
+     "text": "an den Geräuschen im Hintergrund"
+    },
+    {
+     "text": "an der Farbe des Himmels"
+    }
+   ],
+   "tipps": [
+    "† Der Funk braucht Zeit für den weiten Weg."
+   ],
+   "notiz": "»Ich stehe zwischen dem Zauberer von Oz und dem Mann hinter dem Vorhang. Ich bin der Vorhang.« Wer die Synthesisten nicht mag, nennt sie Jargonauten oder Maulwürfe. Szpindel nennt Siri »Kommissar«, halb im Scherz."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was verrät der Anruf?",
+   "frage": "Was macht ein Synthesist?",
+   "optionen": [
+    {
+     "text": "Er erklärt, was die Klügsten herausfinden.",
+     "richtig": true
+    },
+    {
+     "text": "Er baut künstliche Menschen."
+    },
+    {
+     "text": "Er steuert Raumschiffe."
+    }
+   ],
+   "tipps": [
+    "† Er macht Schwieriges verständlich."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was verrät der Anruf?",
+   "frage": "Wie sicher ist sich der Vater, dass Siri mitfliegt?",
+   "optionen": [
+    {
+     "text": "ganz sicher",
+     "richtig": true
+    },
+    {
+     "text": "nur ein bisschen"
+    },
+    {
+     "text": "gar nicht"
+    }
+   ],
+   "tipps": [
+    "† Lies seinen letzten Satz."
+   ]
+  }
+ ],
+ "aufloesung": "Sie selbst hatten dafür gesorgt, dass ich meine Arbeit verlor. „Das ist noch das Wenigste, was wir getan haben“, sagte mein Vater. Dann wurde er leise. Wenn er könnte, würde er alles ungeschehen machen, was mich zu dem gemacht hat, was ich bin. „Ich hab dich lieb, mein Sohn.“ – „Danke“, sagte ich. „Gut zu wissen.“",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 12,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Drei Sekunden zum Mond",
+  "text": "Der Mond ist rund 384.000 Kilometer entfernt. Licht und Funk brauchen dafür etwa 1,3 Sekunden, hin und zurück also gut zweieinhalb. Bei den Mondlandungen hört man diese Pause in den alten Aufnahmen."
+ },
+ "bildLoesung": "buecher/blindsicht/bilder/bs02_04b_auf-dem-mond.webp"
+}
