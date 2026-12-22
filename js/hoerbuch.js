@@ -61,6 +61,18 @@
     // erscheint mit Knöpfen auf dem Sperrbildschirm (Media Session).
     const mitAudio = liste.some(a => a.audio);
     const ton = new Audio(); ton.preload = 'auto';
+    // Halteton: ein stiller, endlos laufender Ton. Beim Wechsel zwischen zwei Aufnahmen ist das Audio kurz „aus“; Android
+    // beendet dann den Mediendienst von Chrome und verweigert den Neustart aus dem Hintergrund (Ton stumm, Uhr läuft weiter).
+    // Der Halteton läuft ohne Unterbrechung, solange das Hörbuch läuft, und hält den Dienst am Leben.
+    const halter = new Audio(); halter.loop = true; halter.preload = 'auto';
+    try {
+      const n = 16000, b = new Uint8Array(44 + n), v = new DataView(b.buffer), w = (o, t) => { for (let k = 0; k < t.length; k++) b[o + k] = t.charCodeAt(k); };
+      w(0, 'RIFF'); v.setUint32(4, 36 + n, true); w(8, 'WAVEfmt '); v.setUint32(16, 16, true); v.setUint16(20, 1, true); v.setUint16(22, 1, true);
+      v.setUint32(24, 8000, true); v.setUint32(28, 8000, true); v.setUint16(32, 1, true); v.setUint16(34, 8, true); w(36, 'data'); v.setUint32(40, n, true);
+      b.fill(128, 44); halter.src = URL.createObjectURL(new Blob([b], { type: 'audio/wav' }));
+    } catch (e) { /* ohne Halteton weiter */ }
+    const halterAn = () => { if (halter.src && halter.paused) halter.play().catch(() => {}); };
+    const halterAus = () => { halter.pause(); };
     const ms = navigator.mediaSession;
     const { symbol, symbolKnopf, griffKnopf, lesefeld, satzFolgen } = Spiel.hilfen;
     let i = 0, satz = 0, imSatz = 0, laeuft = true, marke = 0, uhr = null, sperre = null, wechsel = 0, mini = null, beendet = false;
@@ -73,6 +85,12 @@
     const tempoKnopfText = () => `${Math.round(audioTempo() * 100)} %`;
     const tempoLeiste = $('div', { class: 'hb-tempo', hidden: true },
       $('span', { class: 'hinweis-klein', text: 'Tempo' }),
+      $('button', { class: 'hb-protokoll', text: 'Protokoll', 'aria-label': 'Ereignisprotokoll anzeigen', onclick: () => {
+        let l = []; try { l = JSON.parse(localStorage.getItem('hbProtokoll') || '[]'); } catch (e) { /* leer */ }
+        const pre = $('pre', { text: l.length ? l.map(r => r.join(' ')).join('\n') : 'Noch nichts aufgezeichnet.' });
+        pre.style.cssText = 'position:fixed;inset:0;z-index:9999;margin:0;padding:12px;background:#000d;color:#fff;font:11px/1.35 monospace;overflow:auto;white-space:pre-wrap';
+        pre.onclick = () => pre.remove(); document.body.append(pre);
+      } }),
       window.Menue && Menue.tempoRegler ? Menue.tempoRegler(audioTempo, v => { Einst.setzen('audioTempo', v); ton.playbackRate = v; tempoKnopf.textContent = tempoKnopfText(); }) : null);
     const tempoKnopf = $('button', { class: 'hb-tempo-knopf', 'aria-label': 'Tempo der Stimme', text: tempoKnopfText(), onclick: () => { tempoLeiste.hidden = !tempoLeiste.hidden; } });
     const kopf = $('div', { class: 'hb-oben' },
@@ -194,8 +212,9 @@
     // Wächter (auch bei dunklem Bildschirm): Das System kann die Wiedergabe anhalten oder das Laden hängen lassen,
     // ohne dass ein Fehler gemeldet wird. Alle 2 s prüfen; hängt sie > 4 s, Datei an gleicher Stelle neu laden / ▶ erneut senden.
     // Ereignisse landen zusätzlich in einem kleinen Protokoll (localStorage 'hbProtokoll') zur Fehlersuche.
-    const prot = (was) => { try { const l = JSON.parse(localStorage.getItem('hbProtokoll') || '[]'); l.push([new Date().toISOString().slice(11, 19), was, document.visibilityState[0], Math.round(ton.currentTime || 0), ton.readyState, i]); localStorage.setItem('hbProtokoll', JSON.stringify(l.slice(-60))); } catch (e) { /* egal */ } };
+    const prot = (was) => { try { const l = JSON.parse(localStorage.getItem('hbProtokoll') || '[]'); l.push([new Date().toISOString().slice(11, 19), was, document.visibilityState[0], Math.round(ton.currentTime || 0), ton.readyState, i, halter.paused ? 'H-' : 'H+']); localStorage.setItem('hbProtokoll', JSON.stringify(l.slice(-60))); } catch (e) { /* egal */ } };
     ['pause', 'waiting', 'stalled', 'suspend', 'error', 'ended', 'playing'].forEach(n => ton.addEventListener(n, () => prot(n)));
+    halter.addEventListener('pause', () => prot('halter-pause'));
     let wZeit = -1, wStill = 0;
     const waechter = setInterval(() => {
       const a = liste[i];
@@ -294,7 +313,7 @@
           const z = zeitNachFehler; tonGeladen = a.audio; ton.src = a.audio;
           if (z) ton.addEventListener('loadedmetadata', () => { try { ton.currentTime = z; } catch (e) { /* egal */ } }, { once: true });
         }
-        zeitNachFehler = 0;
+        zeitNachFehler = 0; halterAn();
         if (ms) ms.playbackState = 'playing';
         ton.defaultPlaybackRate = ton.playbackRate = audioTempo();
         tonStarten(a);
@@ -309,7 +328,7 @@
       uhr = setTimeout(fertig, 1500 + t.length * 75); // ohne Aufnahme: nach Lesezeit weiter
     }
 
-    function pause() { laeuft = false; merken(); halt(); if (ms) ms.playbackState = 'paused'; knopfPause.innerHTML = symbol('abspielen'); knopfPause.setAttribute('aria-label', 'Abspielen'); schirm.classList.add('pausiert'); miniKnopf(); }
+    function pause() { laeuft = false; merken(); halt(); halterAus(); if (ms) ms.playbackState = 'paused'; knopfPause.innerHTML = symbol('abspielen'); knopfPause.setAttribute('aria-label', 'Abspielen'); schirm.classList.add('pausiert'); miniKnopf(); }
     function weiter() { if (beendet) return; laeuft = true; box._frei = 0; knopfPause.innerHTML = symbol('pause'); knopfPause.setAttribute('aria-label', 'Pause'); schirm.classList.remove('pausiert'); miniKnopf(); sprich(); }
     // Mini-Player: Hörbuch läuft weiter, während man spielt (Leiste unten über allen Seiten)
     function miniKnopf() { if (mini) { mini.pause.innerHTML = symbol(laeuft ? 'pause' : 'abspielen'); mini.pause.setAttribute('aria-label', laeuft ? 'Pause' : 'Abspielen'); } }
@@ -335,14 +354,14 @@
     }
     function ende() {
       if (mini) { schliessen(false); Spiel.meldung('Hörbuch: Ende der freigespielten Geschichte', 3000); return; }
-      halt(); laeuft = false;
+      halt(); halterAus(); laeuft = false;
       text.replaceChildren($('p', { text: 'Ende der freigespielten Geschichte.' }),
         $('button', { class: 'haupt', text: 'Zur Kapitelübersicht', onclick: schliessen }));
       titel.textContent = ''; knopfPause.innerHTML = symbol('abspielen'); knopfPause.setAttribute('aria-label', 'Abspielen'); feld.oeffnen(); box.scrollTop = 0;
     }
     function schliessen(zurUebersicht = true) {
       if (beendet) return; beendet = true;
-      merken(); halt(); laeuft = false; ton.removeAttribute('src'); ton.load();
+      merken(); halt(); halterAus(); URL.revokeObjectURL(halter.src); halter.removeAttribute('src'); laeuft = false; ton.removeAttribute('src'); ton.load();
       if (mini) { mini.leiste.remove(); mini = null; document.body.classList.remove('hb-mini-an'); }
       if (Hoerbuch._lauf && Hoerbuch._lauf.schirm === schirm) Hoerbuch._lauf = null;
       if (ms) { ms.metadata = null; ['play', 'pause', 'previoustrack', 'nexttrack', 'seekbackward', 'seekforward', 'seekto'].forEach(a => { try { ms.setActionHandler(a, null); } catch (e) { /* egal */ } }); }
