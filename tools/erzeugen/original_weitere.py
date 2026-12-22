@@ -95,9 +95,10 @@ def anker_setzen(absaetze, levels):
     return {(absaetze[q][0], absaetze[q][1]): bilder[i][1] for i, q in enumerate(pos)}
 
 
-def schreiben(buch_id, kapitel, anker, quelle_hinweis, feste_teile=False):
+def schreiben(buch_id, kapitel, anker, quelle_hinweis, feste_teile=False, schluss_min=0):
     """feste_teile: Bildanker beginnen keinen neuen Teil (Teilgrenzen und damit die Aufnahmen bleiben, wenn Bilder erst
-    nach der Vertonung kommen); der Bildwechsel steht dann als Zeichenposition in „bilder“ und js/hoerbuch.js blättert mit."""
+    nach der Vertonung kommen); der Bildwechsel steht dann als Zeichenposition in „bilder“ und js/hoerbuch.js blättert mit.
+    schluss_min: Ein letzter Absatz unter dieser Länge (z. B. eine Unterschrift) bleibt beim vorigen Teil, auch über MAX hinaus."""
     odir = os.path.join(APP, 'buecher', buch_id, 'original'); os.makedirs(odir, exist_ok=True)
     for f in glob.glob(os.path.join(odir, 'b*k*.js')): os.remove(f)
     # Vor dem ersten Anker (Kapitelkopf, Anfang) schon das erste Bild des Buches zeigen
@@ -120,7 +121,7 @@ def schreiben(buch_id, kapitel, anker, quelle_hinweis, feste_teile=False):
         for idx, absatz in enumerate(k['absaetze']):
             if idx in an and idx > 0 and not feste_teile:
                 abschliessen(); puffer = []; bild = an[idx]; start_bild = bild
-            if puffer and sum(len(p) for p in puffer) + len(absatz) > MAX:
+            if puffer and sum(len(p) for p in puffer) + len(absatz) > MAX and not (idx == len(k['absaetze']) - 1 and len(absatz) < schluss_min):
                 abschliessen(); puffer, wechsel = [], []; start_bild = bild
             if feste_teile and idx in an and an[idx] != bild:
                 bild = an[idx]
@@ -414,7 +415,7 @@ def stolz_und_vorurteil():
                            'der sie ernährte. Deshalb geht es in dieser Geschichte so viel um Geld und Heirat.')
     lv = levels('stolz-und-vorurteil') if os.path.isdir(os.path.join(APP, 'buecher', 'stolz-und-vorurteil', 'levels')) else []
     anker = anker_setzen([(ki, a, t) for ki, k in enumerate(kapitel) for a, t in enumerate(k['absaetze'])], sorted(lv, key=lambda l: l['id']))
-    schreiben('stolz-und-vorurteil', kapitel, anker, 'eigene Übersetzung (Austen 1813)', feste_teile=True)
+    schreiben('stolz-und-vorurteil', kapitel, anker, 'eigene Übersetzung (Austen 1813)', feste_teile=True, schluss_min=60)
 
 
 ziel = sys.argv[2:] or ['poe', 'schatzinsel', 'silbersee', 'zeitmaschine']
