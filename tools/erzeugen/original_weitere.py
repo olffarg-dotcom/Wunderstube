@@ -400,6 +400,24 @@ def robinson():
     schreiben('robinson', kapitel, anker, 'Altmüller-Übersetzung 1869, N-Wort ersetzt, sonst', feste_teile=True)
 
 
+def jane_eyre():
+    """Marie von Borch (Reclam, um 1888), vollständig; Kapitel durchgezählt, Titel † (quelle/werkzeuge/bauen.py), Titel nicht vorgelesen."""
+    pfad = os.path.join(QUELLE, 'jane-eyre', 'quelle', 'jane-eyre-borch-1888.md')
+    if not os.path.exists(pfad): return
+    text = open(pfad, encoding='utf-8').read()
+    assert not re.search(r'[Nn]eger|Nigger', text)
+    koepfe = re.findall(r'\n## \d+\. ([^\n]+)\n', text)
+    kapitel = [{'nr': i, 'titel': t, 'kopf': f'Kapitel {i}.', 'absaetze': [z.strip() for z in a.split('\n') if absatz_ok(z.strip())]}
+               for i, (t, a) in enumerate(zip(koepfe, re.split(r'\n## [^\n]+\n', text)[1:]), 1)]
+    assert len(kapitel) == 38
+    kapitel[0]['vorab'] = ('Hinweis: Dieses Hörbuch folgt der deutschen Übersetzung von Marie von Borch, erschienen um 1888. Das Buch selbst '
+                           'erschien 1847. Es spricht abfällig über Menschen mit psychischen Krankheiten, über Menschen aus der Karibik und aus '
+                           'Indien und benutzt das Wort Zigeuner. So dachten und redeten damals viele. Diese Sicht teilen wir nicht.')
+    lv = levels('jane-eyre') if os.path.isdir(os.path.join(APP, 'buecher', 'jane-eyre', 'levels')) else []
+    anker = anker_setzen([(ki, a, t) for ki, k in enumerate(kapitel) for a, t in enumerate(k['absaetze'])], sorted(lv, key=lambda l: l['id']))
+    schreiben('jane-eyre', kapitel, anker, 'Übersetzung Marie von Borch (Reclam, um 1888), Lesefehler berichtigt, sonst', feste_teile=True)
+
+
 ziel = sys.argv[2:] or ['poe', 'schatzinsel', 'silbersee', 'zeitmaschine']
 if 'poe' in ziel: poe()
 if 'schatzinsel' in ziel: schatzinsel()
@@ -408,3 +426,4 @@ if 'lovecraft' in ziel: lovecraft()
 if 'zeitmaschine' in ziel: zeitmaschine()
 if 'tom-sawyer' in ziel: tom_sawyer()
 if 'robinson' in ziel: robinson()
+if 'jane-eyre' in ziel: jane_eyre()
