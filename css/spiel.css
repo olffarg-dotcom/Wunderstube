@@ -520,7 +520,10 @@ body.hb-mini-an #spiel .schirm { bottom: calc(58px + env(safe-area-inset-bottom)
 .hb-tempo button { background: rgba(0,0,0,.35); color: #f4ead2; border-color: rgba(244,234,210,.5); }
 .hb-tempo .link { color: #f4ead2; }
 /* Erklärung unter der Szene: eigener Vorlese-Knopf */
-.notiz .notiz-vorlesen { margin-top: 6px; font-size: .9rem; }
+.notiz { white-space: normal; }
+.notiz p { margin: 0 0 8px; }
+.notiz p:last-child { margin-bottom: 0; }
+.notiz .notiz-vorlesen { float: right; margin: -2px -2px 4px 10px; min-width: 44px; min-height: 44px; padding: 4px 8px; }
 .quelle-buch h3 { margin-bottom: 2px; }
 .hb-oben .hb-tempo-knopf { white-space: nowrap; font-size: .85rem; padding-left: .5rem; padding-right: .5rem; }
 .ueber h2 .abschnitt-vorlesen { font-size: .85rem; padding: .15rem .45rem; vertical-align: middle; margin-left: .3rem; }
