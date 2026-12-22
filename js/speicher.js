@@ -131,20 +131,15 @@
   // ---------- Anzeige ----------
   const offeneBuecher = new Set();
   const p = (t, k = 'hinweis-klein') => $('p', { class: k, text: t });
-  // Versteckter Zugang: viermal zügig tippen (Pausen unter 1,5 s)
-  function viermal(el, los) {
-    let n = 0, zuletzt = 0;
-    el.addEventListener('click', () => { const t = Date.now(); n = t - zuletzt < 1500 ? n + 1 : 1; zuletzt = t; if (n === 4) { n = 0; los(); } });
-  }
   function zeile(buch, teil, s, neu) {
     const key = buch.id + ':' + teil, lauf = laeufe.get(key), ton = teil !== 'spiel';
     const gesperrt = teil === 'original' && !originalFrei(buch), belegt = s.summe, da = s.da;
     const text = !s.fehlt.length ? `✓ Vollständig auf dem Gerät · ${mb(belegt)}`
       : da ? `${s.fertig ? `${s.fertig} von ${s.kapitel} Kapiteln` : 'Ein Teil'} auf dem Gerät · ${mb(belegt)}`
-        : gesperrt ? '🔒 Noch nicht freigeschaltet: erst die Geschichte durchspielen.'
+        : gesperrt ? '🔒 Noch nicht freigeschaltet: erst die Geschichte durchspielen. Antippen, um einen Code einzugeben.'
           : ton ? 'Nicht auf dem Gerät. Beim Hören kommt es aus dem Internet.' : 'Noch nichts auf dem Gerät. Wird beim Spielen geladen.';
     const stand = p(lauf ? lauf.text : text); if (lauf) lauf.anzeige = stand;
-    if (gesperrt && buch.originalCodeHash) viermal(stand, () => Hoerbuch.codeFenster(buch, neu)); // Freischaltcode, bewusst nirgends erwähnt
+    if (gesperrt && buch.originalCodeHash) stand.addEventListener('click', () => Hoerbuch.codeFenster(buch, neu));
     const knoepfe = lauf ? [$('button', { class: 'klein', text: 'Anhalten', onclick: e => { lauf.stopp = true; e.target.disabled = true; } })] : [
       s.fehlt.length && !gesperrt ? $('button', { class: 'klein', 'aria-label': `${NAMEN[teil]} laden`, text: `⤓ ${da ? 'Rest laden' : 'Laden'}${s.offen ? ` (${mb(s.offen)})` : ''}`, onclick: () => laden(buch, teil, neu) }) : null,
       da ? $('button', { class: 'klein', 'aria-label': `${NAMEN[teil]} löschen`, text: 'Löschen', onclick: () => frage(`${NAMEN[teil]} von „${buch.titel}“ vom Gerät löschen (${mb(belegt)})? Dein Spielstand bleibt.`,

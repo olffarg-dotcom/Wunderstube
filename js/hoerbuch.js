@@ -419,7 +419,8 @@
         $('div', { class: 'hb-liste' }, eintraege)];
     }
     function inhaltOriginal() {
-      if (!origFrei) return [$('p', { class: 'hinweis-klein', text: '🔒 Wird freigeschaltet, wenn du die ganze Geschichte durchgespielt hast: dann gibt es den vollständigen Originaltext als Hörbuch.' })];
+      if (!origFrei) return [$('p', { class: 'hinweis-klein', text: '🔒 Wird freigeschaltet, wenn du die ganze Geschichte durchgespielt hast: dann gibt es den vollständigen Originaltext als Hörbuch.' }),
+        $('button', { text: '🔑 Freischaltcode eingeben', onclick: () => { zu(); codeFenster(buch, () => auswahl('original')); } })];
       const p = gemerkt('original', buch.id), kapVon = p && buch.original.find(k => k.teile.includes(p.pos));
       return [kapVon ? weiterKnopf(p, () => original(buch, kapVon.id, p)) : null,
         $('p', { class: 'hinweis-klein', text: `Der vollständige Text von ${buch.autor || 'dem Autor'} (${buch.ausgabe || 'Übersetzung ' + (buch.uebersetzung || 'Hartleben')}), ${buch.original.length} Kapitel, ca. ${Math.round(buch.original.reduce((a, k) => a + k.zeichen, 0) / 16.3 / 3600)} Stunden, mit den Bildern an passender Stelle.` }),
@@ -439,9 +440,9 @@
     document.getElementById('spiel').append(o);
   }
 
-  // Freischaltcode für das Original-Hörbuch (z. B. für Tester). Im Paket steht nur der SHA-256-Hash von „<buchId>:<CODE>“;
-  // Bewusst versteckt (Florian 21.12.2026): Das Fenster öffnet sich nur unter Einstellungen → Speicherplatz, wenn man viermal
-  // auf „Noch nicht freigeschaltet“ tippt (js/speicher.js). Sonst wird der Code nirgends erwähnt.
+  // Freischaltcode für die Original-Hörbücher (z. B. für Tester). Im Paket steht nur der SHA-256-Hash von „<paket>:<CODE>“.
+  // Ein Code schaltet alle Bücher frei, deren Hash passt (Florian 22.12.2026: offen zugänglich, ein Tipp auf den gesperrten
+  // Eintrag der Buchseite, im Hörbuch-Fenster und unter Einstellungen → Spielstand).
   // Das Repo ist öffentlich, der Code schützt also nur vor zufälligem Finden, nicht vor gezieltem Suchen.
   async function hash(t) {
     const b = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(t));
@@ -452,11 +453,19 @@
     const pruefen = async () => {
       const code = feld.value.trim().toUpperCase();
       if (!code) return;
-      let ok = false;
-      try { ok = (await hash((buch.paket || buch.id) + ':' + code)) === buch.originalCodeHash; } catch (e) { /* ohne crypto.subtle */ }
-      if (!ok) { Spiel.meldung('Code passt nicht'); return; }
-      const st = Spiel.konto.stand(); st.originalFrei = st.originalFrei || {}; st.originalFrei[buch.id] = true; Spiel.konto.speichern();
-      Spiel.meldung('📖 Original-Hörbuch freigeschaltet', 2500); fertig();
+      const st = Spiel.konto.stand(), frei = st.originalFrei = st.originalFrei || {}, ergebnis = {};
+      let n = 0;
+      try {
+        for (const b of Buecher.alle()) {
+          if (!b.originalCodeHash) continue;
+          const pk = b.paket || b.id;
+          if (!(pk in ergebnis)) ergebnis[pk] = (await hash(pk + ':' + code)) === b.originalCodeHash;
+          if (ergebnis[pk]) { if (!frei[b.id]) n++; frei[b.id] = true; }
+        }
+      } catch (e) { /* ohne crypto.subtle */ }
+      if (!Object.values(ergebnis).some(Boolean)) { Spiel.meldung('Code passt nicht'); return; }
+      Spiel.konto.speichern();
+      Spiel.meldung(n > 1 ? `📖 ${n} Original-Hörbücher freigeschaltet` : '📖 Original-Hörbuch freigeschaltet', 2500); fertig();
     };
     feld.addEventListener('keydown', e => { if (e.key === 'Enter') pruefen(); });
     return $('div', { class: 'hb-code-zeile' }, feld, $('button', { text: 'Einlösen', onclick: pruefen }));
@@ -464,7 +473,7 @@
 
   function codeFenster(buch, fertig) {
     const o = $('div', { class: 'overlay', role: 'dialog', 'aria-label': 'Original-Hörbuch freischalten' });
-    o.append($('div', { class: 'karton' }, $('h2', { text: 'Original-Hörbuch freischalten' }), $('p', { class: 'hinweis-klein', text: buch.titel }),
+    o.append($('div', { class: 'karton' }, $('h2', { text: 'Original-Hörbücher freischalten' }), $('p', { class: 'hinweis-klein', text: 'Mit dem Code werden alle Original-Hörbücher freigeschaltet.' }),
       codeFeld(buch, () => { o.remove(); fertig(); }), $('button', { text: 'Abbrechen', onclick: () => o.remove() })));
     document.getElementById('spiel').append(o); o.querySelector('input').focus();
   }
