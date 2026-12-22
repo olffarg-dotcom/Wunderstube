@@ -1,0 +1,817 @@
+[
+{
+"id": "b1k01",
+"band": 1,
+"nr": 1,
+"titel": "Ein reicher Nachbar",
+"teile": [
+"b1k01_01",
+"b1k01_02",
+"b1k01_03"
+],
+"zeichen": 5289,
+"bilder": 0
+},
+{
+"id": "b1k02",
+"band": 1,
+"nr": 2,
+"titel": "Mr. Bennets Geheimnis",
+"teile": [
+"b1k02_01",
+"b1k02_02"
+],
+"zeichen": 4601,
+"bilder": 0
+},
+{
+"id": "b1k03",
+"band": 1,
+"nr": 3,
+"titel": "Der Ball in Meryton",
+"teile": [
+"b1k03_01",
+"b1k03_02",
+"b1k03_03"
+],
+"zeichen": 10009,
+"bilder": 0
+},
+{
+"id": "b1k04",
+"band": 1,
+"nr": 4,
+"titel": "Zwei Schwestern, zwei Meinungen",
+"teile": [
+"b1k04_01",
+"b1k04_02"
+],
+"zeichen": 6261,
+"bilder": 0
+},
+{
+"id": "b1k05",
+"band": 1,
+"nr": 5,
+"titel": "Stolz und Eitelkeit",
+"teile": [
+"b1k05_01",
+"b1k05_02"
+],
+"zeichen": 5841,
+"bilder": 0
+},
+{
+"id": "b1k06",
+"band": 1,
+"nr": 6,
+"titel": "Schöne Augen",
+"teile": [
+"b1k06_01",
+"b1k06_02",
+"b1k06_03",
+"b1k06_04"
+],
+"zeichen": 13774,
+"bilder": 0
+},
+{
+"id": "b1k07",
+"band": 1,
+"nr": 7,
+"titel": "Janes Ritt im Regen",
+"teile": [
+"b1k07_01",
+"b1k07_02",
+"b1k07_03"
+],
+"zeichen": 11701,
+"bilder": 0
+},
+{
+"id": "b1k08",
+"band": 1,
+"nr": 8,
+"titel": "Abend in Netherfield",
+"teile": [
+"b1k08_01",
+"b1k08_02",
+"b1k08_03"
+],
+"zeichen": 11942,
+"bilder": 0
+},
+{
+"id": "b1k09",
+"band": 1,
+"nr": 9,
+"titel": "Mrs. Bennet kommt zu Besuch",
+"teile": [
+"b1k09_01",
+"b1k09_02",
+"b1k09_03"
+],
+"zeichen": 10521,
+"bilder": 0
+},
+{
+"id": "b1k10",
+"band": 1,
+"nr": 10,
+"titel": "Ein Brief und ein Wortgefecht",
+"teile": [
+"b1k10_01",
+"b1k10_02",
+"b1k10_03",
+"b1k10_04"
+],
+"zeichen": 13298,
+"bilder": 0
+},
+{
+"id": "b1k11",
+"band": 1,
+"nr": 11,
+"titel": "Ein Spaziergang durchs Zimmer",
+"teile": [
+"b1k11_01",
+"b1k11_02",
+"b1k11_03"
+],
+"zeichen": 9581,
+"bilder": 0
+},
+{
+"id": "b1k12",
+"band": 1,
+"nr": 12,
+"titel": "Heimkehr nach Longbourn",
+"teile": [
+"b1k12_01"
+],
+"zeichen": 4128,
+"bilder": 0
+},
+{
+"id": "b1k13",
+"band": 1,
+"nr": 13,
+"titel": "Mr. Collins kündigt sich an",
+"teile": [
+"b1k13_01",
+"b1k13_02",
+"b1k13_03"
+],
+"zeichen": 10420,
+"bilder": 0
+},
+{
+"id": "b1k14",
+"band": 1,
+"nr": 14,
+"titel": "Mr. Collins liest vor",
+"teile": [
+"b1k14_01",
+"b1k14_02"
+],
+"zeichen": 7047,
+"bilder": 0
+},
+{
+"id": "b1k15",
+"band": 1,
+"nr": 15,
+"titel": "Begegnung in Meryton",
+"teile": [
+"b1k15_01",
+"b1k15_02",
+"b1k15_03"
+],
+"zeichen": 10643,
+"bilder": 0
+},
+{
+"id": "b1k16",
+"band": 1,
+"nr": 16,
+"titel": "Wickhams Geschichte",
+"teile": [
+"b1k16_01",
+"b1k16_02",
+"b1k16_03",
+"b1k16_04",
+"b1k16_05"
+],
+"zeichen": 20648,
+"bilder": 0
+},
+{
+"id": "b1k17",
+"band": 1,
+"nr": 17,
+"titel": "Janes Zweifel",
+"teile": [
+"b1k17_01",
+"b1k17_02"
+],
+"zeichen": 7816,
+"bilder": 0
+},
+{
+"id": "b1k18",
+"band": 1,
+"nr": 18,
+"titel": "Der Ball in Netherfield",
+"teile": [
+"b1k18_01",
+"b1k18_02",
+"b1k18_03",
+"b1k18_04",
+"b1k18_05",
+"b1k18_06",
+"b1k18_07",
+"b1k18_08"
+],
+"zeichen": 31038,
+"bilder": 0
+},
+{
+"id": "b1k19",
+"band": 1,
+"nr": 19,
+"titel": "Mr. Collins macht einen Antrag",
+"teile": [
+"b1k19_01",
+"b1k19_02",
+"b1k19_03"
+],
+"zeichen": 11627,
+"bilder": 0
+},
+{
+"id": "b1k20",
+"band": 1,
+"nr": 20,
+"titel": "Ein Nein bleibt ein Nein",
+"teile": [
+"b1k20_01",
+"b1k20_02",
+"b1k20_03"
+],
+"zeichen": 9785,
+"bilder": 0
+},
+{
+"id": "b1k21",
+"band": 1,
+"nr": 21,
+"titel": "Carolines Brief",
+"teile": [
+"b1k21_01",
+"b1k21_02",
+"b1k21_03",
+"b1k21_04"
+],
+"zeichen": 12266,
+"bilder": 0
+},
+{
+"id": "b1k22",
+"band": 1,
+"nr": 22,
+"titel": "Charlotte entscheidet sich",
+"teile": [
+"b1k22_01",
+"b1k22_02",
+"b1k22_03"
+],
+"zeichen": 10704,
+"bilder": 0
+},
+{
+"id": "b1k23",
+"band": 1,
+"nr": 23,
+"titel": "Eine Neuigkeit macht die Runde",
+"teile": [
+"b1k23_01",
+"b1k23_02",
+"b1k23_03"
+],
+"zeichen": 10003,
+"bilder": 0
+},
+{
+"id": "b1k24",
+"band": 1,
+"nr": 24,
+"titel": "Leere Hoffnung",
+"teile": [
+"b1k24_01",
+"b1k24_02",
+"b1k24_03"
+],
+"zeichen": 11935,
+"bilder": 0
+},
+{
+"id": "b1k25",
+"band": 1,
+"nr": 25,
+"titel": "Besuch der Gardiners",
+"teile": [
+"b1k25_01",
+"b1k25_02",
+"b1k25_03"
+],
+"zeichen": 9182,
+"bilder": 0
+},
+{
+"id": "b1k26",
+"band": 1,
+"nr": 26,
+"titel": "Der Rat der Tante",
+"teile": [
+"b1k26_01",
+"b1k26_02",
+"b1k26_03",
+"b1k26_04"
+],
+"zeichen": 14173,
+"bilder": 0
+},
+{
+"id": "b1k27",
+"band": 1,
+"nr": 27,
+"titel": "Abschied und Aufbruch",
+"teile": [
+"b1k27_01",
+"b1k27_02"
+],
+"zeichen": 8014,
+"bilder": 0
+},
+{
+"id": "b1k28",
+"band": 1,
+"nr": 28,
+"titel": "Ankunft in Hunsford",
+"teile": [
+"b1k28_01",
+"b1k28_02",
+"b1k28_03"
+],
+"zeichen": 8856,
+"bilder": 0
+},
+{
+"id": "b1k29",
+"band": 1,
+"nr": 29,
+"titel": "Zu Gast in Rosings",
+"teile": [
+"b1k29_01",
+"b1k29_02",
+"b1k29_03",
+"b1k29_04"
+],
+"zeichen": 14705,
+"bilder": 0
+},
+{
+"id": "b1k30",
+"band": 1,
+"nr": 30,
+"titel": "Mr. Darcy kommt",
+"teile": [
+"b1k30_01",
+"b1k30_02"
+],
+"zeichen": 7367,
+"bilder": 0
+},
+{
+"id": "b1k31",
+"band": 1,
+"nr": 31,
+"titel": "Am Klavier",
+"teile": [
+"b1k31_01",
+"b1k31_02",
+"b1k31_03"
+],
+"zeichen": 9616,
+"bilder": 0
+},
+{
+"id": "b1k32",
+"band": 1,
+"nr": 32,
+"titel": "Ein seltsamer Besuch",
+"teile": [
+"b1k32_01",
+"b1k32_02",
+"b1k32_03"
+],
+"zeichen": 9050,
+"bilder": 0
+},
+{
+"id": "b1k33",
+"band": 1,
+"nr": 33,
+"titel": "Was der Oberst verrät",
+"teile": [
+"b1k33_01",
+"b1k33_02",
+"b1k33_03"
+],
+"zeichen": 11187,
+"bilder": 0
+},
+{
+"id": "b1k34",
+"band": 1,
+"nr": 34,
+"titel": "Der erste Antrag",
+"teile": [
+"b1k34_01",
+"b1k34_02",
+"b1k34_03",
+"b1k34_04"
+],
+"zeichen": 12792,
+"bilder": 0
+},
+{
+"id": "b1k35",
+"band": 1,
+"nr": 35,
+"titel": "Darcys Brief",
+"teile": [
+"b1k35_01",
+"b1k35_02",
+"b1k35_03"
+],
+"zeichen": 18548,
+"bilder": 0
+},
+{
+"id": "b1k36",
+"band": 1,
+"nr": 36,
+"titel": "Zweimal gelesen",
+"teile": [
+"b1k36_01",
+"b1k36_02",
+"b1k36_03",
+"b1k36_04"
+],
+"zeichen": 12946,
+"bilder": 0
+},
+{
+"id": "b1k37",
+"band": 1,
+"nr": 37,
+"titel": "Abschied von Rosings",
+"teile": [
+"b1k37_01",
+"b1k37_02"
+],
+"zeichen": 8424,
+"bilder": 0
+},
+{
+"id": "b1k38",
+"band": 1,
+"nr": 38,
+"titel": "Heimreise",
+"teile": [
+"b1k38_01",
+"b1k38_02"
+],
+"zeichen": 6555,
+"bilder": 0
+},
+{
+"id": "b1k39",
+"band": 1,
+"nr": 39,
+"titel": "Lydias neuer Hut",
+"teile": [
+"b1k39_01",
+"b1k39_02",
+"b1k39_03"
+],
+"zeichen": 9816,
+"bilder": 0
+},
+{
+"id": "b1k40",
+"band": 1,
+"nr": 40,
+"titel": "Was Jane erfahren darf",
+"teile": [
+"b1k40_01",
+"b1k40_02",
+"b1k40_03"
+],
+"zeichen": 10084,
+"bilder": 0
+},
+{
+"id": "b1k41",
+"band": 1,
+"nr": 41,
+"titel": "Brighton",
+"teile": [
+"b1k41_01",
+"b1k41_02",
+"b1k41_03",
+"b1k41_04"
+],
+"zeichen": 13829,
+"bilder": 0
+},
+{
+"id": "b1k42",
+"band": 1,
+"nr": 42,
+"titel": "Reise nach Derbyshire",
+"teile": [
+"b1k42_01",
+"b1k42_02",
+"b1k42_03"
+],
+"zeichen": 11444,
+"bilder": 0
+},
+{
+"id": "b1k43",
+"band": 1,
+"nr": 43,
+"titel": "Pemberley",
+"teile": [
+"b1k43_01",
+"b1k43_02",
+"b1k43_03",
+"b1k43_04",
+"b1k43_05",
+"b1k43_06",
+"b1k43_07"
+],
+"zeichen": 29371,
+"bilder": 0
+},
+{
+"id": "b1k44",
+"band": 1,
+"nr": 44,
+"titel": "Besuch im Gasthof",
+"teile": [
+"b1k44_01",
+"b1k44_02",
+"b1k44_03",
+"b1k44_04"
+],
+"zeichen": 14231,
+"bilder": 0
+},
+{
+"id": "b1k45",
+"band": 1,
+"nr": 45,
+"titel": "Carolines Spitze",
+"teile": [
+"b1k45_01",
+"b1k45_02",
+"b1k45_03"
+],
+"zeichen": 10830,
+"bilder": 0
+},
+{
+"id": "b1k46",
+"band": 1,
+"nr": 46,
+"titel": "Zwei Briefe von Jane",
+"teile": [
+"b1k46_01",
+"b1k46_02",
+"b1k46_03",
+"b1k46_04",
+"b1k46_05"
+],
+"zeichen": 18946,
+"bilder": 0
+},
+{
+"id": "b1k47",
+"band": 1,
+"nr": 47,
+"titel": "Zurück nach Longbourn",
+"teile": [
+"b1k47_01",
+"b1k47_02",
+"b1k47_03",
+"b1k47_04",
+"b1k47_05",
+"b1k47_06"
+],
+"zeichen": 24207,
+"bilder": 0
+},
+{
+"id": "b1k48",
+"band": 1,
+"nr": 48,
+"titel": "Warten auf Nachricht",
+"teile": [
+"b1k48_01",
+"b1k48_02",
+"b1k48_03",
+"b1k48_04"
+],
+"zeichen": 13137,
+"bilder": 0
+},
+{
+"id": "b1k49",
+"band": 1,
+"nr": 49,
+"titel": "Mr. Gardiner schreibt",
+"teile": [
+"b1k49_01",
+"b1k49_02",
+"b1k49_03"
+],
+"zeichen": 13255,
+"bilder": 0
+},
+{
+"id": "b1k50",
+"band": 1,
+"nr": 50,
+"titel": "Bedingungen einer Heirat",
+"teile": [
+"b1k50_01",
+"b1k50_02",
+"b1k50_03",
+"b1k50_04"
+],
+"zeichen": 13316,
+"bilder": 0
+},
+{
+"id": "b1k51",
+"band": 1,
+"nr": 51,
+"titel": "Lydia verplappert sich",
+"teile": [
+"b1k51_01",
+"b1k51_02",
+"b1k51_03"
+],
+"zeichen": 12409,
+"bilder": 0
+},
+{
+"id": "b1k52",
+"band": 1,
+"nr": 52,
+"titel": "Der Brief der Tante",
+"teile": [
+"b1k52_01",
+"b1k52_02",
+"b1k52_03",
+"b1k52_04"
+],
+"zeichen": 17917,
+"bilder": 0
+},
+{
+"id": "b1k53",
+"band": 1,
+"nr": 53,
+"titel": "Zwei Reiter",
+"teile": [
+"b1k53_01",
+"b1k53_02",
+"b1k53_03",
+"b1k53_04",
+"b1k53_05"
+],
+"zeichen": 17421,
+"bilder": 0
+},
+{
+"id": "b1k54",
+"band": 1,
+"nr": 54,
+"titel": "Ein Abend voller Hoffnung",
+"teile": [
+"b1k54_01",
+"b1k54_02",
+"b1k54_03"
+],
+"zeichen": 9482,
+"bilder": 0
+},
+{
+"id": "b1k55",
+"band": 1,
+"nr": 55,
+"titel": "Fünf Minuten allein",
+"teile": [
+"b1k55_01",
+"b1k55_02",
+"b1k55_03",
+"b1k55_04"
+],
+"zeichen": 14111,
+"bilder": 0
+},
+{
+"id": "b1k56",
+"band": 1,
+"nr": 56,
+"titel": "Lady Catherine",
+"teile": [
+"b1k56_01",
+"b1k56_02",
+"b1k56_03",
+"b1k56_04"
+],
+"zeichen": 16623,
+"bilder": 0
+},
+{
+"id": "b1k57",
+"band": 1,
+"nr": 57,
+"titel": "Mr. Bennet lacht allein",
+"teile": [
+"b1k57_01",
+"b1k57_02",
+"b1k57_03"
+],
+"zeichen": 10250,
+"bilder": 0
+},
+{
+"id": "b1k58",
+"band": 1,
+"nr": 58,
+"titel": "Der Spaziergang",
+"teile": [
+"b1k58_01",
+"b1k58_02",
+"b1k58_03",
+"b1k58_04"
+],
+"zeichen": 15406,
+"bilder": 0
+},
+{
+"id": "b1k59",
+"band": 1,
+"nr": 59,
+"titel": "Die Einwilligung",
+"teile": [
+"b1k59_01",
+"b1k59_02",
+"b1k59_03",
+"b1k59_04"
+],
+"zeichen": 14941,
+"bilder": 0
+},
+{
+"id": "b1k60",
+"band": 1,
+"nr": 60,
+"titel": "Briefe und Glückwünsche",
+"teile": [
+"b1k60_01",
+"b1k60_02",
+"b1k60_03"
+],
+"zeichen": 9711,
+"bilder": 0
+},
+{
+"id": "b1k61",
+"band": 1,
+"nr": 61,
+"titel": "Was aus allen wurde",
+"teile": [
+"b1k61_01",
+"b1k61_02"
+],
+"zeichen": 7443,
+"bilder": 0
+}
+]

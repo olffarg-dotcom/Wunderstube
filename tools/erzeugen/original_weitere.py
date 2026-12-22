@@ -400,6 +400,23 @@ def robinson():
     schreiben('robinson', kapitel, anker, 'Altmüller-Übersetzung 1869, N-Wort ersetzt, sonst', feste_teile=True)
 
 
+def stolz_und_vorurteil():
+    """Eigene vollständige Übersetzung (Claude, 22.12.2026) aus Austen 1813; Kapiteltitel † (texte/entwurf/zusammenstellen.py), nicht vorgelesen."""
+    pfad = os.path.join(QUELLE, 'stolz-und-vorurteil', 'texte', 'entwurf', 'stolz-und-vorurteil-uebersetzung-v0.1.md')
+    if not os.path.exists(pfad): return
+    text = open(pfad, encoding='utf-8').read()
+    koepfe = re.findall(r'\n## \d+\. ([^\n]+)\n', text)
+    kapitel = [{'nr': i, 'titel': t, 'kopf': f'Kapitel {i}.', 'absaetze': [z.strip() for z in a.split('\n') if absatz_ok(z.strip())]}
+               for i, (t, a) in enumerate(zip(koepfe, re.split(r'\n## [^\n]+\n', text)[1:]), 1)]
+    assert len(kapitel) == 61
+    kapitel[0]['vorab'] = ('Hinweis: Dieses Hörbuch folgt einer neuen, vollständigen Übersetzung aus dem Englischen, die mit künstlicher Intelligenz '
+                           'erstellt wurde. Der Roman von Jane Austen erschien 1813. Frauen konnten damals oft weder erben noch einen Beruf wählen, '
+                           'der sie ernährte. Deshalb geht es in dieser Geschichte so viel um Geld und Heirat.')
+    lv = levels('stolz-und-vorurteil') if os.path.isdir(os.path.join(APP, 'buecher', 'stolz-und-vorurteil', 'levels')) else []
+    anker = anker_setzen([(ki, a, t) for ki, k in enumerate(kapitel) for a, t in enumerate(k['absaetze'])], sorted(lv, key=lambda l: l['id']))
+    schreiben('stolz-und-vorurteil', kapitel, anker, 'eigene Übersetzung (Austen 1813)', feste_teile=True)
+
+
 ziel = sys.argv[2:] or ['poe', 'schatzinsel', 'silbersee', 'zeitmaschine']
 if 'poe' in ziel: poe()
 if 'schatzinsel' in ziel: schatzinsel()
@@ -408,3 +425,4 @@ if 'lovecraft' in ziel: lovecraft()
 if 'zeitmaschine' in ziel: zeitmaschine()
 if 'tom-sawyer' in ziel: tom_sawyer()
 if 'robinson' in ziel: robinson()
+if 'stolz-und-vorurteil' in ziel: stolz_und_vorurteil()
