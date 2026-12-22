@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Der verschwiegene Brief",
  "buch": "Jane Eyre (Charlotte Brontë)",
- "bild": "buecher/jane-eyre/bilder/je08_03_der-verschwiegene-brief.svg",
+ "bild": "buecher/jane-eyre/bilder/je08_03_der-verschwiegene-brief.webp",
  "szene": "Meine Tante liegt im Bett und erkennt mich kaum. „Ich habe dir zweimal Unrecht getan“, sagt sie. „Zuerst habe ich das Versprechen an deinen Onkel gebrochen. Und dann … Geh an den Kasten und hol den Brief!“ Ich falte ihn auf. Er ist drei Jahre alt und von einem anderen Onkel, John Eyre aus Madeira. Er ist reich geworden und sucht mich. Ich soll zu ihm kommen und einmal alles erben! „Ich habe ihm geschrieben, du seist in Lowood am Fieber gestorben“, sagt meine Tante. „Das war meine Rache.“ Jetzt soll ich ihm schreiben.",
  "sternzeit": null,
  "schritte": [
@@ -88,5 +88,5 @@
   "titel": "Madeira",
   "text": "Madeira ist eine grüne Insel im Atlantik und gehört zu Portugal. Sie liegt näher an Afrika als an Europa. Von dort kommt ein berühmter süßer Wein. Viele englische Händler lebten davon."
  },
- "bildLoesung": "buecher/jane-eyre/bilder/je08_03b_jane-verzeiht.svg"
+ "bildLoesung": "buecher/jane-eyre/bilder/je08_03b_jane-verzeiht.webp"
 }

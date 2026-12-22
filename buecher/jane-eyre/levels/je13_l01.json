@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Besuch im Schneesturm",
  "buch": "Jane Eyre (Charlotte Brontë)",
- "bild": "buecher/jane-eyre/bilder/je13_01_besuch-im-schneesturm.svg",
+ "bild": "buecher/jane-eyre/bilder/je13_01_besuch-im-schneesturm.webp",
  "szene": "Draußen tobt ein Schneesturm. Da geht die Tür auf, und St. John steht da, weiß wie ein Gletscher. „Ich will Ihnen eine Geschichte erzählen“, sagt er. „Ein armer Pfarrer heiratete eine reiche Tochter. Bald starben beide. Ihr Baby kam zu einer Tante, zu Mrs. Reed.“ Ich erschrecke. Er redet ruhig weiter. „Mit zehn Jahren kam das Mädchen in die Schule von Lowood. Dort wurde sie später Lehrerin. Danach war sie Gouvernante bei einem Mr. Rochester. Doch am Tag ihrer Hochzeit kam heraus, dass er schon eine Frau hatte. In der Nacht darauf verschwand sie.“ Das ist ja mein Leben!",
  "sternzeit": null,
  "schritte": [
@@ -88,5 +88,5 @@
   "titel": "Gesucht!",
   "text": "Der Anwalt Mr. Briggs hatte Anzeigen in alle Zeitungen gesetzt, um Jane zu finden. Telefon und Radio gab es noch nicht. Wer jemanden suchte, schrieb Briefe und Anzeigen. Die Zeitungsanzeigen stehen so im Buch, der Rest ist"
  },
- "bildLoesung": "buecher/jane-eyre/bilder/je13_01b_der-papierstreifen.svg"
+ "bildLoesung": "buecher/jane-eyre/bilder/je13_01b_der-papierstreifen.webp"
 }

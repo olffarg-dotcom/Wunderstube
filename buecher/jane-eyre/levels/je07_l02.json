@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Die Wahrsagerin",
  "buch": "Jane Eyre (Charlotte Brontë)",
- "bild": "buecher/jane-eyre/bilder/je07_02_die-wahrsagerin.svg",
+ "bild": "buecher/jane-eyre/bilder/je07_02_die-wahrsagerin.webp",
  "szene": "In der Bibliothek sitzt eine alte Frau mit rotem Mantel und großem schwarzem Hut. Blanche kam wütend von ihr zurück, die anderen Mädchen aufgeregt kichernd. Nun will sie auch mich sehen! Angst habe ich nicht. Ich glaube nicht an Wahrsagerei, und das darf sie ruhig wissen. Frieren tue ich auch nicht. Aber neugierig bin ich. Ich passe gut auf. Bestimmt fragt sie nach Mr. Rochester. Über ihn verrate ich nichts! Und wenn sie nach meinen Träumen fragt, sage ich: Ich möchte Geld sparen und einmal eine kleine Schule aufmachen.",
  "sternzeit": null,
  "schritte": [
@@ -86,5 +86,5 @@
   "titel": "Wahrsagen",
   "text": "Wahrsager reden oft so allgemein, dass es auf fast jeden passt. „Sie sind manchmal einsam“, das stimmt bei jedem. Jane durchschaut diesen Trick sofort. Die Zukunft kann niemand voraussagen."
  },
- "bildLoesung": "buecher/jane-eyre/bilder/je07_02b_ein-blick-ins-gesicht.svg"
+ "bildLoesung": "buecher/jane-eyre/bilder/je07_02b_ein-blick-ins-gesicht.webp"
 }

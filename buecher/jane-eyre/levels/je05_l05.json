@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Feuer in der Nacht",
  "buch": "Jane Eyre (Charlotte Brontë)",
- "bild": "buecher/jane-eyre/bilder/je05_05_feuer-in-der-nacht.svg",
+ "bild": "buecher/jane-eyre/bilder/je05_05_feuer-in-der-nacht.webp",
  "szene": "Die Uhr schlägt zwei. Vor meiner Tür ist etwas, und dann höre ich ein Lachen, ganz tief, direkt am Schlüsselloch! Schritte schleichen zur Treppe nach oben. Ich ziehe mich an und öffne die Tür. Auf dem Teppich steht eine brennende Kerze. Es riecht nach Rauch! Er kommt aus Mr. Rochesters Zimmer. Die Vorhänge an seinem Bett brennen, und er schläft fest. „Wachen Sie auf!“ Er rührt sich nicht. Ich packe die Waschschüssel und kippe sie über das Bett. Dann den Krug. Dann renne ich und hole auch noch meinen eigenen Krug.",
  "sternzeit": null,
  "schritte": [
@@ -102,5 +102,5 @@
   "titel": "Wenn es brennt",
   "text": "Jane macht vieles richtig, denn sie handelt schnell. Heute gilt: Raus aus dem Zimmer, Tür zu, 112 rufen! Rauch ist gefährlicher als die Flammen. Rauchmelder wecken dich rechtzeitig."
  },
- "bildLoesung": "buecher/jane-eyre/bilder/je05_05b_gerettet.svg"
+ "bildLoesung": "buecher/jane-eyre/bilder/je05_05b_gerettet.webp"
 }

@@ -5,7 +5,7 @@
  "level": 6,
  "titel": "Der abgerissene Rand",
  "buch": "Jane Eyre (Charlotte Brontë)",
- "bild": "buecher/jane-eyre/bilder/je12_06_der-abgerissene-rand.svg",
+ "bild": "buecher/jane-eyre/bilder/je12_06_der-abgerissene-rand.webp",
  "szene": "St. John nimmt seinen Hut. Neben dem Bild liegt ein leeres Blatt Papier. Beim Malen lege ich meine Hand darauf, damit das Bild sauber bleibt. Er will es über Rosamonds Gesicht decken. Plötzlich hält er inne. Er hebt das Blatt hoch und starrt auf den Rand. Dann schaut er mich an, von Kopf bis Fuß, schnell wie ein Blitz. Er macht den Mund auf, sagt aber nichts. „Was ist?“, frage ich. „Gar nichts.“ Doch ich sehe, wie er ein kleines Stück vom Rand abreißt. Es verschwindet in seinem Handschuh. Er nickt mir hastig zu und geht. Auf dem Blatt finde ich nur ein paar Farbkleckse.",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Kleckse auf dem Papier",
   "text": "Viele Malerinnen und Maler probieren Farben erst auf einem Stück Papier aus. In Museen untersucht man solche Blätter genau. Denn am Rand stehen manchmal Notizen, die viel verraten."
  },
- "bildLoesung": "buecher/jane-eyre/bilder/je12_06b_nur-farbkleckse.svg"
+ "bildLoesung": "buecher/jane-eyre/bilder/je12_06b_nur-farbkleckse.webp"
 }

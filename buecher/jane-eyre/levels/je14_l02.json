@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Was der Wirt erzählt",
  "buch": "Jane Eyre (Charlotte Brontë)",
- "bild": "buecher/jane-eyre/bilder/je14_02_was-der-wirt-erzaehlt.svg",
+ "bild": "buecher/jane-eyre/bilder/je14_02_was-der-wirt-erzaehlt.webp",
  "szene": "„Im Herbst ist Thornfield abgebrannt“, erzählt der Wirt. „In der Nacht schlief die Pflegerin fest ein. Da nahm die kranke Mrs. Rochester ihr den Schlüssel weg. Sie lief durchs Haus und legte Feuer. Mr. Rochester wachte auf und brachte erst alle Diener hinaus. Dann stieg er aufs Dach, um seine Frau zu retten. Er rief sie noch, doch sie sprang und starb. Als er die Treppe herunterkam, stürzte das ganze Haus ein. Man zog ihn lebend heraus.“ Ich atme auf. „Aber er ist blind“, sagt der Wirt. „Und eine Hand hat er auch verloren.“",
  "sternzeit": null,
  "schritte": [
@@ -88,5 +88,5 @@
   "titel": "Feuerwehr",
   "text": "Auf dem Land gab es damals meist keine Feuerwehr. Nachbarn reichten Wassereimer von Hand zu Hand. Wenn es heute brennt: raus aus dem Haus, Tür zu, 112 rufen!"
  },
- "bildLoesung": "buecher/jane-eyre/bilder/je14_02b_die-brandnacht.svg"
+ "bildLoesung": "buecher/jane-eyre/bilder/je14_02b_die-brandnacht.webp"
 }

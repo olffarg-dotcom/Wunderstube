@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Hinter dem Vorhang",
  "buch": "Jane Eyre (Charlotte Brontë)",
- "bild": "buecher/jane-eyre/bilder/je01_01_hinter-dem-vorhang.svg",
+ "bild": "buecher/jane-eyre/bilder/je01_01_hinter-dem-vorhang.webp",
  "szene": "Ich heiße Jane Eyre und bin zehn Jahre alt. Draußen peitscht der Regen, an Spazierengehen ist nicht zu denken. Die drei Kinder meiner Tante sitzen bei ihr am Kamin. Ich darf nicht dazu. Da schleiche ich mich ins kleine Frühstückszimmer. Aus dem großen Bücherschrank hole ich mir ein dickes Buch mit Vogelbildern. Ich klettere auf den Sitz am Fenster, ziehe die Füße hoch und mache den roten Vorhang zu. Hier findet mich keiner! Auf den Bildern sehe ich einen Felsen im Meer, ein zerbrochenes Boot und den kalten Mond hinter Wolken.",
  "sternzeit": null,
  "schritte": [
@@ -16,37 +16,113 @@
     {
      "id": "z1",
      "name": "Roter Vorhang",
-     "x": 14,
-     "y": 30,
-     "r": 11
+     "x": 8.0,
+     "y": 15.0,
+     "r": 8.0,
+     "flaechen": [
+      {
+       "x": 0,
+       "y": 0,
+       "w": 16,
+       "h": 30
+      },
+      {
+       "x": 0,
+       "y": 30,
+       "w": 8,
+       "h": 36
+      },
+      {
+       "x": 50,
+       "y": 0,
+       "w": 26,
+       "h": 28
+      },
+      {
+       "x": 68,
+       "y": 28,
+       "w": 14,
+       "h": 40
+      }
+     ]
     },
     {
      "id": "z2",
      "name": "Bücherschrank",
-     "x": 86,
-     "y": 32,
-     "r": 11
+     "x": 88.5,
+     "y": 13.5,
+     "r": 11.5,
+     "flaechen": [
+      {
+       "x": 77,
+       "y": 0,
+       "w": 23,
+       "h": 27
+      },
+      {
+       "x": 83,
+       "y": 28,
+       "w": 17,
+       "h": 42
+      }
+     ]
     },
     {
      "id": "z3",
      "name": "Felsen im Meer",
-     "x": 36,
-     "y": 78,
-     "r": 7
+     "x": 40.0,
+     "y": 80.0,
+     "r": 9.8,
+     "flaechen": [
+      {
+       "x": 30,
+       "y": 74.5,
+       "w": 20,
+       "h": 11.0
+      },
+      {
+       "x": 30,
+       "y": 86.5,
+       "w": 15,
+       "h": 5.0
+      },
+      {
+       "x": 50.5,
+       "y": 78.5,
+       "w": 9.5,
+       "h": 5.5
+      }
+     ]
     },
     {
      "id": "z4",
      "name": "Zerbrochenes Boot",
-     "x": 64,
-     "y": 82,
-     "r": 7
+     "x": 74.2,
+     "y": 86.5,
+     "r": 8.0,
+     "flaechen": [
+      {
+       "x": 62,
+       "y": 82,
+       "w": 24.5,
+       "h": 9
+      }
+     ]
     },
     {
      "id": "z5",
      "name": "Mond",
-     "x": 58,
-     "y": 70,
-     "r": 5
+     "x": 77.0,
+     "y": 75.5,
+     "r": 5.3,
+     "flaechen": [
+      {
+       "x": 71,
+       "y": 72.5,
+       "w": 12,
+       "h": 6.0
+      }
+     ]
     }
    ],
    "stoerer": [],
@@ -69,5 +145,5 @@
   "titel": "Bewicks Vögel",
   "text": "Das Vogelbuch gab es wirklich. Der Engländer Thomas Bewick schnitt die Bilder um 1800 in Holz und druckte sie. Unter die Texte setzte er kleine Szenen, zum Beispiel Schiffe und Küsten."
  },
- "bildLoesung": "buecher/jane-eyre/bilder/je01_01b_eliza-findet-das-versteck.svg"
+ "bildLoesung": "buecher/jane-eyre/bilder/je01_01b_eliza-findet-das-versteck.webp"
 }

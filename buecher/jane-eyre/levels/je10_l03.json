@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Der Weg zur Kirche",
  "buch": "Jane Eyre (Charlotte Brontë)",
- "bild": "buecher/jane-eyre/bilder/je10_03_der-weg-zur-kirche.svg",
+ "bild": "buecher/jane-eyre/bilder/je10_03_der-weg-zur-kirche.webp",
  "szene": "Sophie steckt mir einen einfachen Schleier fest. Im Spiegel sehe ich eine Fremde in Weiß. „Jane!“, ruft es ungeduldig von unten. Mr. Rochester gibt mir nur zehn Minuten fürs Frühstück. Dann nimmt er meine Hand, so fest wie Eisen. Durch die Halle, an Mrs. Fairfax vorbei, den Fahrweg hinunter! Ich komme kaum mit. Warum hat er es so eilig? Hinter dem Parktor liegt gleich die kleine graue Kirche. Am Friedhofstor bleibt er endlich stehen, denn ich bekomme keine Luft mehr. Zwischen den Gräbern gehen zwei fremde Männer herum. Dann treten wir in die Kirche.",
  "sternzeit": null,
  "schritte": [
@@ -103,5 +103,5 @@
   "titel": "Warum so früh?",
   "text": "In England durfte man damals nur am Vormittag heiraten, zwischen acht und zwölf Uhr. Das sollte heimliche Hochzeiten im Dunkeln verhindern."
  },
- "bildLoesung": "buecher/jane-eyre/bilder/je10_03b_vor-dem-altar.svg"
+ "bildLoesung": "buecher/jane-eyre/bilder/je10_03b_vor-dem-altar.webp"
 }

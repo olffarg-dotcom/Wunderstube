@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Ein falscher Name",
  "buch": "Jane Eyre (Charlotte Brontë)",
- "bild": "buecher/jane-eyre/bilder/je12_03_ein-falscher-name.svg",
+ "bild": "buecher/jane-eyre/bilder/je12_03_ein-falscher-name.webp",
  "szene": "„Jane Elliott ist nicht mein richtiger Name“, sage ich beim Tee. „Den wahren verrate ich nicht. Niemand soll mich finden.“ „Dann behalten Sie Ihr Geheimnis!“, ruft Diana. St. John verspricht mir Arbeit zu suchen. Ein Monat vergeht. Diana und Mary müssen bald fort. Sie sind Gouvernanten in einer großen Stadt. Da frage ich St. John noch einmal. „Es ist nichts Feines“, sagt er. „Ich habe im Dorf Morton eine Schule für Jungen. Nun will ich eine für Mädchen aufmachen. Wollen Sie dort Lehrerin sein? Sie bekommen dreißig Pfund im Jahr und ein Häuschen.“ „Ja, von ganzem Herzen!“, sage ich.",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Schule für Mädchen",
   "text": "Auf dem Land gab es damals oft nur eine Schule für Jungen, manchmal gar keine. Erst 1880 mussten in England alle Kinder von fünf bis zehn Jahren zur Schule gehen."
  },
- "bildLoesung": "buecher/jane-eyre/bilder/je12_03b_der-brief.svg"
+ "bildLoesung": "buecher/jane-eyre/bilder/je12_03b_der-brief.webp"
 }

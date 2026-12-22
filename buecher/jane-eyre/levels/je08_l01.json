@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Bessies Mann bringt Nachricht",
  "buch": "Jane Eyre (Charlotte Brontë)",
- "bild": "buecher/jane-eyre/bilder/je08_01_bessies-mann-bringt-nachricht.svg",
+ "bild": "buecher/jane-eyre/bilder/je08_01_bessies-mann-bringt-nachricht.webp",
  "szene": "Besuch für mich! Es ist Robert, der Mann von Bessie, ganz in Schwarz. „Mr. John ist gestorben“, sagt er. Er hat Schulden gemacht und schlimme Freunde gehabt. „Und Ihre Tante ist vor Kummer sehr krank geworden. Sie ruft immer wieder nach Ihnen. Bringt Jane Eyre her, ich muss mit ihr sprechen!“ Meine Tante? Die mich eingesperrt hat? Trotzdem will ich sofort hin. Mr. Rochester gefällt das gar nicht. „Hundert Meilen für eine Frau, die Sie verstoßen hat?“ Er will, dass ich höchstens eine Woche bleibe. Ich verspreche nur: Ich komme zurück.",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Ein Jahreslohn",
   "text": "Jane verdient dreißig Pfund im Jahr, dazu Essen und Zimmer. Ein reicher Herr wie Mr. Rochester hatte Tausende. Mit fünfzig Pfund hätte Jane über anderthalb Jahre auskommen können."
  },
- "bildLoesung": "buecher/jane-eyre/bilder/je08_01b_abschied-an-der-tuer.svg"
+ "bildLoesung": "buecher/jane-eyre/bilder/je08_01b_abschied-an-der-tuer.webp"
 }

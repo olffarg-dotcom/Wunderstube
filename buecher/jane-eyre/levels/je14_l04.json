@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Wer bringt das Wasser?",
  "buch": "Jane Eyre (Charlotte Brontë)",
- "bild": "buecher/jane-eyre/bilder/je14_04_wer-bringt-das-wasser.svg",
+ "bild": "buecher/jane-eyre/bilder/je14_04_wer-bringt-das-wasser.webp",
  "szene": "In der Küche erschrickt Mary, als wäre ich ein Gespenst. Mr. Rochester hat nach Wasser und Kerzen geklingelt. „Geben Sie mir das Tablett“, sage ich. Meine Hände zittern so, dass die Hälfte verschüttet. Er lehnt am Kamin. Pilot spitzt die Ohren, winselt und springt an mir hoch. „Was ist denn los?“, fragt Mr. Rochester. „Bist du das, Mary?“ „Mary ist in der Küche“, sage ich leise. Er streckt die Hand aus, und ich nehme sie. „Das sind ihre Finger!“, ruft er. „Ihre kleinen Finger! Jane? Jane Eyre?“ „Ja. Ich bin zu Ihnen zurückgekommen.“",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Lesen mit den Fingern",
   "text": "Schon 1825 dachte sich der blinde Louis Braille in Frankreich eine Schrift aus, die man fühlen kann. Er war erst sechzehn. Sechs kleine Punkte reichen für alle Buchstaben."
  },
- "bildLoesung": "buecher/jane-eyre/bilder/je14_04b_ihre-kleinen-finger.svg"
+ "bildLoesung": "buecher/jane-eyre/bilder/je14_04b_ihre-kleinen-finger.webp"
 }

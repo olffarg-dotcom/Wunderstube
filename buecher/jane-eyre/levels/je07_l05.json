@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Wache bis zum Morgen",
  "buch": "Jane Eyre (Charlotte Brontë)",
- "bild": "buecher/jane-eyre/bilder/je07_05_wache-bis-zum-morgen.svg",
+ "bild": "buecher/jane-eyre/bilder/je07_05_wache-bis-zum-morgen.webp",
  "szene": "Im Lehnstuhl sitzt Mr. Mason, bleich und mit verletztem Arm. Mr. Rochester gibt mir einen Schwamm und Riechsalz. „Kümmern Sie sich um ihn. Aber sprechen Sie nicht miteinander!“ Dann reitet er los und holt den Arzt. Ich bin allein. Hinter einer zweiten Tür knurrt und murmelt etwas. Wird sie halten? Die Kerze brennt herunter und geht aus. Endlich wird das Fenster grau, und ich höre Pilot bellen. Der Arzt ist da! Er verbindet Mr. Mason. Bevor die Gäste aufwachen, helfen wir ihm leise in eine Kutsche. Da geht gerade die Sonne auf.",
  "sternzeit": null,
  "schritte": [
@@ -88,5 +88,5 @@
   "titel": "Riechsalz",
   "text": "Riechsalz riecht scharf nach Ammoniak. Man hielt es Ohnmächtigen unter die Nase, damit sie wieder zu sich kamen. Heute legt man die Beine hoch, prüft die Atmung und ruft im Notfall die 112."
  },
- "bildLoesung": "buecher/jane-eyre/bilder/je07_05b_die-rose.svg"
+ "bildLoesung": "buecher/jane-eyre/bilder/je07_05b_die-rose.webp"
 }

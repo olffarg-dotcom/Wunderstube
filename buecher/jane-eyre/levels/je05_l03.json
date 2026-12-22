@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Eine ehrliche Antwort",
  "buch": "Jane Eyre (Charlotte Brontë)",
- "bild": "buecher/jane-eyre/bilder/je05_03_eine-ehrliche-antwort.svg",
+ "bild": "buecher/jane-eyre/bilder/je05_03_eine-ehrliche-antwort.webp",
  "szene": "Tagelang sehe ich Mr. Rochester kaum. Dann ruft er mich wieder ans Feuer. Er schaut in die Flammen, und ich schaue ihn an. Er merkt es sofort. Gleich wird er mich etwas Unangenehmes fragen! Schön ist er nicht, das würde ich auch zugeben. Befehlen darf er mir nicht bloß deshalb, weil er älter ist und mehr von der Welt gesehen hat. Es kommt darauf an, was er daraus gemacht hat. Und Angst habe ich auch keine vor ihm. Ich verstehe nur nicht immer, was er meint.",
  "sternzeit": null,
  "schritte": [
@@ -86,5 +86,5 @@
   "titel": "Ehrlich und freundlich",
   "text": "Man kann die Wahrheit sagen, ohne jemanden zu kränken. Jane merkt selbst, dass ihr Nein sehr direkt war. Sie bleibt aber dabei. Beides zusammen macht ihr Gespräch so lebendig."
  },
- "bildLoesung": "buecher/jane-eyre/bilder/je05_03b_das-kleid-aus-paris.svg"
+ "bildLoesung": "buecher/jane-eyre/bilder/je05_03b_das-kleid-aus-paris.webp"
 }

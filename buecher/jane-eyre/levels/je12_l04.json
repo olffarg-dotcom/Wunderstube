@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Die Dorfschule",
  "buch": "Jane Eyre (Charlotte Brontë)",
- "bild": "buecher/jane-eyre/bilder/je12_04_die-dorfschule.svg",
+ "bild": "buecher/jane-eyre/bilder/je12_04_die-dorfschule.webp",
  "szene": "Heute Morgen habe ich die Schule aufgeschlossen. Zwanzig Mädchen saßen vor mir. Nur drei können lesen, und keine kann schreiben. Am Abend bekommt die kleine Alice eine Orange, denn sie hilft mir im Haushalt. Danach stehe ich an meiner Tür und schaue zu den Hügeln. Da muss ich weinen, weil ich an Mr. Rochester denke. St. John kommt mit einem Paket. Von seinen Schwestern! Es ist ein Malkasten. Dann hören wir eine helle Stimme: „Guten Abend, Mr. Rivers!“ Vor uns steht Rosamond Oliver, das schönste Mädchen der Gegend. Sie bezahlt für Alice Kleidung und Schule.",
  "sternzeit": null,
  "schritte": [
@@ -88,5 +88,5 @@
   "titel": "Orangen",
   "text": "Orangen wachsen nur, wo es warm ist. Nach England kamen sie mit dem Schiff, meist aus Spanien und Portugal. Für ein Dorfkind war eine ganze Orange ein tolles Geschenk."
  },
- "bildLoesung": "buecher/jane-eyre/bilder/je12_04b_rosamond-und-carlo.svg"
+ "bildLoesung": "buecher/jane-eyre/bilder/je12_04b_rosamond-und-carlo.webp"
 }

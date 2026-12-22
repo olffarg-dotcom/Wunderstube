@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Eine Stimme ruft",
  "buch": "Jane Eyre (Charlotte Brontë)",
- "bild": "buecher/jane-eyre/bilder/je13_05_eine-stimme-ruft.svg",
+ "bild": "buecher/jane-eyre/bilder/je13_05_eine-stimme-ruft.webp",
  "szene": "St. John fragt mich ein letztes Mal. Diesmal ist er sanft und legt mir die Hand auf den Kopf. Das ist viel schwerer als sein Zorn! Fast sage ich Ja. „Zeig mir den richtigen Weg“, bete ich. Das Haus ist still, die Kerze flackert, der Mond scheint ins Zimmer. Da bleibt mein Herz stehen. Ich höre eine Stimme rufen: „Jane! Jane! Jane!“ Sie kommt nicht aus dem Haus und nicht aus dem Garten. Aber ich kenne sie. Es ist die Stimme von Mr. Rochester, und sie klingt voller Schmerz. „Ich komme!“, rufe ich und renne hinaus.",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Ein Echo",
   "text": "Wenn du laut gegen einen Hügel oder eine Felswand rufst, kommt der Schall zurück. Er ist etwa 340 Meter in der Sekunde schnell. Kommt das Echo nach zwei Sekunden, ist die Wand etwa 340 Meter weit weg."
  },
- "bildLoesung": "buecher/jane-eyre/bilder/je13_05b_ich-komme.svg"
+ "bildLoesung": "buecher/jane-eyre/bilder/je13_05b_ich-komme.webp"
 }

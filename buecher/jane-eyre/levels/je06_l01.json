@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Das Rätsel um Grace Poole",
  "buch": "Jane Eyre (Charlotte Brontë)",
- "bild": "buecher/jane-eyre/bilder/je06_01_das-raetsel-um-grace-poole.svg",
+ "bild": "buecher/jane-eyre/bilder/je06_01_das-raetsel-um-grace-poole.webp",
  "szene": "Am Morgen reden alle über das Feuer. „Der Herr ist beim Lesen eingeschlafen“, heißt es, „und die Kerze hat den Vorhang angezündet.“ In seinem Zimmer sitzt Grace Poole und näht neue Ringe an die Vorhänge, als wäre nichts. Ich stelle sie auf die Probe. „Ich habe ein Lachen gehört“, sage ich leise. Sie fädelt ruhig den Faden ein. „Das haben Sie geträumt.“ Dann rät sie mir: „Riegeln Sie nachts Ihre Tür ab!“ Seltsam! Mr. Rochester hat doch gesagt, dass sie es war. Warum schickt er sie nicht fort? Und warum soll ich schweigen?",
  "sternzeit": null,
  "schritte": [
@@ -96,5 +96,5 @@
   "titel": "Himmelbetten",
   "text": "Früher hatten Betten oft Vorhänge ringsum. Das hielt warm und schützte vor Zugluft. Mit einer Kerze daneben war es aber gefährlich, denn Stoff brennt schnell."
  },
- "bildLoesung": "buecher/jane-eyre/bilder/je06_01b_nachricht-beim-tee.svg"
+ "bildLoesung": "buecher/jane-eyre/bilder/je06_01b_nachricht-beim-tee.webp"
 }

@@ -1,6 +1,6 @@
 // AUTOMATISCH ERZEUGT von tools/bilderliste.mjs – nicht von Hand ändern
 window.BILDERLISTE = {
- "erzeugt": "2026-12-22 12:44",
+ "erzeugt": "2026-12-22 17:45",
  "quellen": [
   "bildprompts-jane-eyre.md",
   "bildprompts-lovecraft.md",
@@ -21,6 +21,7 @@ window.BILDERLISTE = {
   "bildprompts-robinson.md",
   "bildprompts-schatzinsel.md",
   "bildprompts-silbersee.md",
+  "bildprompts-stolz-und-vorurteil.md",
   "bildprompts-tom-sawyer.md",
   "bildprompts-zeitmaschine.md",
   "bildstil-v0.2.md"
@@ -370,6 +371,240 @@ window.BILDERLISTE = {
    "notiz": "Motiv: Buch: achtundzwanzig bis dreißig, groß, schlank, griechisches Profil, blaue Augen, blondes Haar.",
    "prompt": "Wood engraving illustration in the style of classic 19th-century novel illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a warm, muted palette (slate grey-blue, moss green, deep wine red, candlelight gold, heather violet), warm aged-paper tone in the highlights. Quietly mysterious, warm-hearted mood, suitable for children. Character reference: full body, standing, front view, plain light paper background, no scenery. St. John Rivers, a tall, slim young clergyman of about twenty-nine with fair hair, blue eyes and a strikingly regular, statue-like face, cool serious expression, plain black coat and white neckcloth. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, electric light, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, corpses, skulls, smoking, pipes, nudity, low necklines, kissing, a frightening face, a monster or ghost, exaggerated facial features, stereotypes, additional people who are not mentioned in the scene, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces, cluttered composition.",
    "quelle": "bildprompts-jane-eyre.md",
+   "stand": "22.12.2026",
+   "abschnitt": "1. Referenzen",
+   "art": "Referenz",
+   "kapitel": 0,
+   "ordner": "bilder/kap00/",
+   "status": "fehlt"
+  },
+  {
+   "name": "ref_sv-bingley",
+   "info": "Referenzbilder: keine · Stolz und Vorurteil",
+   "notiz": "Motiv: Buch: gut aussehend, freundliches Gesicht, trägt einmal einen blauen Rock. Haarfarbe †.",
+   "prompt": "Wood engraving illustration in the style of classic 19th century novel illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a warm, muted palette (sage green, cream, dusty rose, slate blue, honey brown, candlelight gold), warm aged-paper tone in the highlights. Witty, warm-hearted mood, suitable for children. Character reference: full body, standing, front view, plain light paper background, no scenery. Period: rural England around 1811, Regency era (high-waisted long dresses, bonnets, tailcoats, breeches and boots, cravats, candlelight, horse-drawn carriages). Letters, books and signs show only unreadable squiggles. Mr. Bingley, a friendly, good-looking gentleman of twenty-two with tousled reddish-blond hair and a sunny open smile, light blue tailcoat, white cravat, buff breeches, boots. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, kissing, embracing couples, low necklines, crinolines, powdered wigs, smoking, pipes, additional main characters who are not described, the same person appearing twice, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces, cluttered composition.",
+   "quelle": "bildprompts-stolz-und-vorurteil.md",
+   "stand": "22.12.2026",
+   "abschnitt": "1. Referenzen",
+   "art": "Referenz",
+   "kapitel": 0,
+   "ordner": "bilder/kap00/",
+   "status": "fehlt"
+  },
+  {
+   "name": "ref_sv-caroline",
+   "info": "Referenzbilder: keine · Stolz und Vorurteil",
+   "notiz": "Motiv: Buch: elegant, vornehm, hochmütig. Aussehen sonst †.",
+   "prompt": "Wood engraving illustration in the style of classic 19th century novel illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a warm, muted palette (sage green, cream, dusty rose, slate blue, honey brown, candlelight gold), warm aged-paper tone in the highlights. Witty, warm-hearted mood, suitable for children. Character reference: full body, standing, front view, plain light paper background, no scenery. Period: rural England around 1811, Regency era (high-waisted long dresses, bonnets, tailcoats, breeches and boots, cravats, candlelight, horse-drawn carriages). Letters, books and signs show only unreadable squiggles. Caroline Bingley, a tall, elegant, haughty young lady of about twenty-four with sleek dark blonde hair piled high and a pointed smile, fashionable burnt-orange silk dress with fine jewellery. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, kissing, embracing couples, low necklines, crinolines, powdered wigs, smoking, pipes, additional main characters who are not described, the same person appearing twice, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces, cluttered composition.",
+   "quelle": "bildprompts-stolz-und-vorurteil.md",
+   "stand": "22.12.2026",
+   "abschnitt": "1. Referenzen",
+   "art": "Referenz",
+   "kapitel": 0,
+   "ordner": "bilder/kap00/",
+   "status": "fehlt"
+  },
+  {
+   "name": "ref_sv-charlotte",
+   "info": "Referenzbilder: keine · Stolz und Vorurteil",
+   "notiz": "Motiv: Buch: siebenundzwanzig, vernünftig, nie hübsch gewesen. Aussehen sonst †.",
+   "prompt": "Wood engraving illustration in the style of classic 19th century novel illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a warm, muted palette (sage green, cream, dusty rose, slate blue, honey brown, candlelight gold), warm aged-paper tone in the highlights. Witty, warm-hearted mood, suitable for children. Character reference: full body, standing, front view, plain light paper background, no scenery. Period: rural England around 1811, Regency era (high-waisted long dresses, bonnets, tailcoats, breeches and boots, cravats, candlelight, horse-drawn carriages). Letters, books and signs show only unreadable squiggles. Charlotte Lucas, a sensible, plain-looking woman of twenty-seven with ash-brown hair in a simple bun and a clever calm face, plain slate-blue dress with a white collar. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, kissing, embracing couples, low necklines, crinolines, powdered wigs, smoking, pipes, additional main characters who are not described, the same person appearing twice, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces, cluttered composition.",
+   "quelle": "bildprompts-stolz-und-vorurteil.md",
+   "stand": "22.12.2026",
+   "abschnitt": "1. Referenzen",
+   "art": "Referenz",
+   "kapitel": 0,
+   "ordner": "bilder/kap00/",
+   "status": "fehlt"
+  },
+  {
+   "name": "ref_sv-collins",
+   "info": "Referenzbilder: keine · Stolz und Vorurteil",
+   "notiz": "Motiv: Buch: fünfundzwanzig, groß, schwerfällig, feierlich. Kleidung †.",
+   "prompt": "Wood engraving illustration in the style of classic 19th century novel illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a warm, muted palette (sage green, cream, dusty rose, slate blue, honey brown, candlelight gold), warm aged-paper tone in the highlights. Witty, warm-hearted mood, suitable for children. Character reference: full body, standing, front view, plain light paper background, no scenery. Period: rural England around 1811, Regency era (high-waisted long dresses, bonnets, tailcoats, breeches and boots, cravats, candlelight, horse-drawn carriages). Letters, books and signs show only unreadable squiggles. Mr. Collins, a tall, heavy-looking young clergyman of twenty-five with flat brown hair and a solemn, self-important expression, black clerical coat and breeches, white neck bands. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, kissing, embracing couples, low necklines, crinolines, powdered wigs, smoking, pipes, additional main characters who are not described, the same person appearing twice, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces, cluttered composition.",
+   "quelle": "bildprompts-stolz-und-vorurteil.md",
+   "stand": "22.12.2026",
+   "abschnitt": "1. Referenzen",
+   "art": "Referenz",
+   "kapitel": 0,
+   "ordner": "bilder/kap00/",
+   "status": "fehlt"
+  },
+  {
+   "name": "ref_sv-darcy",
+   "info": "Referenzbilder: keine · Stolz und Vorurteil",
+   "notiz": "Motiv: Buch: groß, schöne Züge, vornehme Haltung, achtundzwanzig. Haarfarbe und Kleidung †.",
+   "prompt": "Wood engraving illustration in the style of classic 19th century novel illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a warm, muted palette (sage green, cream, dusty rose, slate blue, honey brown, candlelight gold), warm aged-paper tone in the highlights. Witty, warm-hearted mood, suitable for children. Character reference: full body, standing, front view, plain light paper background, no scenery. Period: rural England around 1811, Regency era (high-waisted long dresses, bonnets, tailcoats, breeches and boots, cravats, candlelight, horse-drawn carriages). Letters, books and signs show only unreadable squiggles. Mr. Darcy, a tall, handsome gentleman of twenty-eight with short wavy dark hair, noble serious face and dark eyes, black tailcoat, white cravat, dark grey waistcoat, light breeches, black boots. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, kissing, embracing couples, low necklines, crinolines, powdered wigs, smoking, pipes, additional main characters who are not described, the same person appearing twice, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces, cluttered composition.",
+   "quelle": "bildprompts-stolz-und-vorurteil.md",
+   "stand": "22.12.2026",
+   "abschnitt": "1. Referenzen",
+   "art": "Referenz",
+   "kapitel": 0,
+   "ordner": "bilder/kap00/",
+   "status": "fehlt"
+  },
+  {
+   "name": "ref_sv-elizabeth",
+   "info": "Referenzbilder: keine · Stolz und Vorurteil",
+   "notiz": "Motiv: Buch: zwanzig, schöne dunkle Augen, lebhaft, leichte Figur. Haarfarbe und Kleid †.",
+   "prompt": "Wood engraving illustration in the style of classic 19th century novel illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a warm, muted palette (sage green, cream, dusty rose, slate blue, honey brown, candlelight gold), warm aged-paper tone in the highlights. Witty, warm-hearted mood, suitable for children. Character reference: full body, standing, front view, plain light paper background, no scenery. Period: rural England around 1811, Regency era (high-waisted long dresses, bonnets, tailcoats, breeches and boots, cravats, candlelight, horse-drawn carriages). Letters, books and signs show only unreadable squiggles. Elizabeth Bennet, a slender, lively young woman of twenty with dark brown hair pinned up with a few loose curls, strikingly lively dark eyes and an amused, intelligent smile, simple cream-white high-waisted dress with a moss-green sash. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, kissing, embracing couples, low necklines, crinolines, powdered wigs, smoking, pipes, additional main characters who are not described, the same person appearing twice, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces, cluttered composition.",
+   "quelle": "bildprompts-stolz-und-vorurteil.md",
+   "stand": "22.12.2026",
+   "abschnitt": "1. Referenzen",
+   "art": "Referenz",
+   "kapitel": 0,
+   "ordner": "bilder/kap00/",
+   "status": "fehlt"
+  },
+  {
+   "name": "ref_sv-fitzwilliam",
+   "info": "Referenzbilder: keine · Stolz und Vorurteil",
+   "notiz": "Motiv: Buch: um die dreißig, nicht schön, aber ein Gentleman. Kleidung †.",
+   "prompt": "Wood engraving illustration in the style of classic 19th century novel illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a warm, muted palette (sage green, cream, dusty rose, slate blue, honey brown, candlelight gold), warm aged-paper tone in the highlights. Witty, warm-hearted mood, suitable for children. Character reference: full body, standing, front view, plain light paper background, no scenery. Period: rural England around 1811, Regency era (high-waisted long dresses, bonnets, tailcoats, breeches and boots, cravats, candlelight, horse-drawn carriages). Letters, books and signs show only unreadable squiggles. Colonel Fitzwilliam, a cheerful man of about thirty, not handsome but very likeable, with short sandy hair, dark blue civilian tailcoat, white cravat, riding boots. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, kissing, embracing couples, low necklines, crinolines, powdered wigs, smoking, pipes, additional main characters who are not described, the same person appearing twice, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces, cluttered composition.",
+   "quelle": "bildprompts-stolz-und-vorurteil.md",
+   "stand": "22.12.2026",
+   "abschnitt": "1. Referenzen",
+   "art": "Referenz",
+   "kapitel": 0,
+   "ordner": "bilder/kap00/",
+   "status": "fehlt"
+  },
+  {
+   "name": "ref_sv-georgiana",
+   "info": "Referenzbilder: keine · Stolz und Vorurteil",
+   "notiz": "Motiv: Buch: sechzehn, groß, sanft, schüchtern. Haarfarbe und Kleid †.",
+   "prompt": "Wood engraving illustration in the style of classic 19th century novel illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a warm, muted palette (sage green, cream, dusty rose, slate blue, honey brown, candlelight gold), warm aged-paper tone in the highlights. Witty, warm-hearted mood, suitable for children. Character reference: full body, standing, front view, plain light paper background, no scenery. Period: rural England around 1811, Regency era (high-waisted long dresses, bonnets, tailcoats, breeches and boots, cravats, candlelight, horse-drawn carriages). Letters, books and signs show only unreadable squiggles. Georgiana Darcy, a tall, shy girl of sixteen with dark hair, gentle face and lowered eyes, simple white muslin dress with a pale lilac ribbon. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, kissing, embracing couples, low necklines, crinolines, powdered wigs, smoking, pipes, additional main characters who are not described, the same person appearing twice, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces, cluttered composition.",
+   "quelle": "bildprompts-stolz-und-vorurteil.md",
+   "stand": "22.12.2026",
+   "abschnitt": "1. Referenzen",
+   "art": "Referenz",
+   "kapitel": 0,
+   "ordner": "bilder/kap00/",
+   "status": "fehlt"
+  },
+  {
+   "name": "ref_sv-jane",
+   "info": "Referenzbilder: keine · Stolz und Vorurteil",
+   "notiz": "Motiv: Buch: Anfang zwanzig, die Schönste, sanft. Haarfarbe und Kleid †.",
+   "prompt": "Wood engraving illustration in the style of classic 19th century novel illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a warm, muted palette (sage green, cream, dusty rose, slate blue, honey brown, candlelight gold), warm aged-paper tone in the highlights. Witty, warm-hearted mood, suitable for children. Character reference: full body, standing, front view, plain light paper background, no scenery. Period: rural England around 1811, Regency era (high-waisted long dresses, bonnets, tailcoats, breeches and boots, cravats, candlelight, horse-drawn carriages). Letters, books and signs show only unreadable squiggles. Jane Bennet, a beautiful, gentle young woman of twenty-two with honey-blonde pinned-up hair, soft blue eyes and a calm, kind smile, pale blue high-waisted dress. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, kissing, embracing couples, low necklines, crinolines, powdered wigs, smoking, pipes, additional main characters who are not described, the same person appearing twice, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces, cluttered composition.",
+   "quelle": "bildprompts-stolz-und-vorurteil.md",
+   "stand": "22.12.2026",
+   "abschnitt": "1. Referenzen",
+   "art": "Referenz",
+   "kapitel": 0,
+   "ordner": "bilder/kap00/",
+   "status": "fehlt"
+  },
+  {
+   "name": "ref_sv-kitty",
+   "info": "Referenzbilder: keine · Stolz und Vorurteil",
+   "notiz": "Motiv: Buch: zart, hustet. Aussehen sonst †.",
+   "prompt": "Wood engraving illustration in the style of classic 19th century novel illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a warm, muted palette (sage green, cream, dusty rose, slate blue, honey brown, candlelight gold), warm aged-paper tone in the highlights. Witty, warm-hearted mood, suitable for children. Character reference: full body, standing, front view, plain light paper background, no scenery. Period: rural England around 1811, Regency era (high-waisted long dresses, bonnets, tailcoats, breeches and boots, cravats, candlelight, horse-drawn carriages). Letters, books and signs show only unreadable squiggles. Kitty Bennet, a thin, delicate girl of about seventeen with light brown curls and a slightly plaintive face, pale yellow high-waisted dress. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, kissing, embracing couples, low necklines, crinolines, powdered wigs, smoking, pipes, additional main characters who are not described, the same person appearing twice, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces, cluttered composition.",
+   "quelle": "bildprompts-stolz-und-vorurteil.md",
+   "stand": "22.12.2026",
+   "abschnitt": "1. Referenzen",
+   "art": "Referenz",
+   "kapitel": 0,
+   "ordner": "bilder/kap00/",
+   "status": "fehlt"
+  },
+  {
+   "name": "ref_sv-lady-catherine",
+   "info": "Referenzbilder: keine · Stolz und Vorurteil",
+   "notiz": "Motiv: Buch: groß, stattlich, stark ausgeprägte Züge. Kleidung und Stock †.",
+   "prompt": "Wood engraving illustration in the style of classic 19th century novel illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a warm, muted palette (sage green, cream, dusty rose, slate blue, honey brown, candlelight gold), warm aged-paper tone in the highlights. Witty, warm-hearted mood, suitable for children. Character reference: full body, standing, front view, plain light paper background, no scenery. Period: rural England around 1811, Regency era (high-waisted long dresses, bonnets, tailcoats, breeches and boots, cravats, candlelight, horse-drawn carriages). Letters, books and signs show only unreadable squiggles. Lady Catherine de Bourgh, a tall, large, imperious lady of about fifty-five with strongly marked features and piled grey hair with a dark feather, magnificent dark violet silk gown, ebony walking stick. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, kissing, embracing couples, low necklines, crinolines, powdered wigs, smoking, pipes, additional main characters who are not described, the same person appearing twice, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces, cluttered composition.",
+   "quelle": "bildprompts-stolz-und-vorurteil.md",
+   "stand": "22.12.2026",
+   "abschnitt": "1. Referenzen",
+   "art": "Referenz",
+   "kapitel": 0,
+   "ordner": "bilder/kap00/",
+   "status": "fehlt"
+  },
+  {
+   "name": "ref_sv-lydia",
+   "info": "Referenzbilder: keine · Stolz und Vorurteil",
+   "notiz": "Motiv: Buch: fünfzehn, groß, kräftig, frische Farben, fröhlich. Haar und Kleid †.",
+   "prompt": "Wood engraving illustration in the style of classic 19th century novel illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a warm, muted palette (sage green, cream, dusty rose, slate blue, honey brown, candlelight gold), warm aged-paper tone in the highlights. Witty, warm-hearted mood, suitable for children. Character reference: full body, standing, front view, plain light paper background, no scenery. Period: rural England around 1811, Regency era (high-waisted long dresses, bonnets, tailcoats, breeches and boots, cravats, candlelight, horse-drawn carriages). Letters, books and signs show only unreadable squiggles. Lydia Bennet, a tall, sturdy, cheerful girl of fifteen with a fresh complexion, thick chestnut curls and a cheeky grin, dusty-rose high-waisted dress with many ribbons. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, kissing, embracing couples, low necklines, crinolines, powdered wigs, smoking, pipes, additional main characters who are not described, the same person appearing twice, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces, cluttered composition.",
+   "quelle": "bildprompts-stolz-und-vorurteil.md",
+   "stand": "22.12.2026",
+   "abschnitt": "1. Referenzen",
+   "art": "Referenz",
+   "kapitel": 0,
+   "ordner": "bilder/kap00/",
+   "status": "fehlt"
+  },
+  {
+   "name": "ref_sv-mary",
+   "info": "Referenzbilder: keine · Stolz und Vorurteil",
+   "notiz": "Motiv: Buch: die Unscheinbarste, liest viel. Brille und Kleid †.",
+   "prompt": "Wood engraving illustration in the style of classic 19th century novel illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a warm, muted palette (sage green, cream, dusty rose, slate blue, honey brown, candlelight gold), warm aged-paper tone in the highlights. Witty, warm-hearted mood, suitable for children. Character reference: full body, standing, front view, plain light paper background, no scenery. Period: rural England around 1811, Regency era (high-waisted long dresses, bonnets, tailcoats, breeches and boots, cravats, candlelight, horse-drawn carriages). Letters, books and signs show only unreadable squiggles. Mary Bennet, a plain, serious girl of about eighteen with smoothly parted mid-brown hair and small round spectacles, high-necked grey-brown dress. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, kissing, embracing couples, low necklines, crinolines, powdered wigs, smoking, pipes, additional main characters who are not described, the same person appearing twice, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces, cluttered composition.",
+   "quelle": "bildprompts-stolz-und-vorurteil.md",
+   "stand": "22.12.2026",
+   "abschnitt": "1. Referenzen",
+   "art": "Referenz",
+   "kapitel": 0,
+   "ordner": "bilder/kap00/",
+   "status": "fehlt"
+  },
+  {
+   "name": "ref_sv-mr-bennet",
+   "info": "Referenzbilder: keine · Stolz und Vorurteil",
+   "notiz": "Motiv: Buch: spöttisch, liest gern. Aussehen †.",
+   "prompt": "Wood engraving illustration in the style of classic 19th century novel illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a warm, muted palette (sage green, cream, dusty rose, slate blue, honey brown, candlelight gold), warm aged-paper tone in the highlights. Witty, warm-hearted mood, suitable for children. Character reference: full body, standing, front view, plain light paper background, no scenery. Period: rural England around 1811, Regency era (high-waisted long dresses, bonnets, tailcoats, breeches and boots, cravats, candlelight, horse-drawn carriages). Letters, books and signs show only unreadable squiggles. Mr. Bennet, a lean gentleman of about fifty-five with short grey hair, twinkling ironic eyes and small reading glasses, old-fashioned dark green coat, waistcoat, breeches and stockings. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, kissing, embracing couples, low necklines, crinolines, powdered wigs, smoking, pipes, additional main characters who are not described, the same person appearing twice, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces, cluttered composition.",
+   "quelle": "bildprompts-stolz-und-vorurteil.md",
+   "stand": "22.12.2026",
+   "abschnitt": "1. Referenzen",
+   "art": "Referenz",
+   "kapitel": 0,
+   "ordner": "bilder/kap00/",
+   "status": "fehlt"
+  },
+  {
+   "name": "ref_sv-mrs-bennet",
+   "info": "Referenzbilder: keine · Stolz und Vorurteil",
+   "notiz": "Motiv: Buch: war einmal schön, aufgeregt. Aussehen sonst †.",
+   "prompt": "Wood engraving illustration in the style of classic 19th century novel illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a warm, muted palette (sage green, cream, dusty rose, slate blue, honey brown, candlelight gold), warm aged-paper tone in the highlights. Witty, warm-hearted mood, suitable for children. Character reference: full body, standing, front view, plain light paper background, no scenery. Period: rural England around 1811, Regency era (high-waisted long dresses, bonnets, tailcoats, breeches and boots, cravats, candlelight, horse-drawn carriages). Letters, books and signs show only unreadable squiggles. Mrs. Bennet, a plump, still pretty woman of about forty-five with greying blonde curls under a frilly lace cap, excited face and restless hands, plum-coloured dress with a lace shawl. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, kissing, embracing couples, low necklines, crinolines, powdered wigs, smoking, pipes, additional main characters who are not described, the same person appearing twice, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces, cluttered composition.",
+   "quelle": "bildprompts-stolz-und-vorurteil.md",
+   "stand": "22.12.2026",
+   "abschnitt": "1. Referenzen",
+   "art": "Referenz",
+   "kapitel": 0,
+   "ordner": "bilder/kap00/",
+   "status": "fehlt"
+  },
+  {
+   "name": "ref_sv-onkel",
+   "info": "Referenzbilder: keine · Stolz und Vorurteil",
+   "notiz": "Motiv: Buch: vernünftig, Gentleman, Kaufmann. Aussehen †.",
+   "prompt": "Wood engraving illustration in the style of classic 19th century novel illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a warm, muted palette (sage green, cream, dusty rose, slate blue, honey brown, candlelight gold), warm aged-paper tone in the highlights. Witty, warm-hearted mood, suitable for children. Character reference: full body, standing, front view, plain light paper background, no scenery. Period: rural England around 1811, Regency era (high-waisted long dresses, bonnets, tailcoats, breeches and boots, cravats, candlelight, horse-drawn carriages). Letters, books and signs show only unreadable squiggles. Mr. Gardiner, a sensible, good-humoured London merchant of about forty with short brown hair and a round friendly face, brown coat, cream waistcoat, plain dark hat. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, kissing, embracing couples, low necklines, crinolines, powdered wigs, smoking, pipes, additional main characters who are not described, the same person appearing twice, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces, cluttered composition.",
+   "quelle": "bildprompts-stolz-und-vorurteil.md",
+   "stand": "22.12.2026",
+   "abschnitt": "1. Referenzen",
+   "art": "Referenz",
+   "kapitel": 0,
+   "ordner": "bilder/kap00/",
+   "status": "fehlt"
+  },
+  {
+   "name": "ref_sv-tante",
+   "info": "Referenzbilder: keine · Stolz und Vorurteil",
+   "notiz": "Motiv: Buch: einige Jahre jünger als Mrs. Bennet, klug, elegant. Aussehen sonst †.",
+   "prompt": "Wood engraving illustration in the style of classic 19th century novel illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a warm, muted palette (sage green, cream, dusty rose, slate blue, honey brown, candlelight gold), warm aged-paper tone in the highlights. Witty, warm-hearted mood, suitable for children. Character reference: full body, standing, front view, plain light paper background, no scenery. Period: rural England around 1811, Regency era (high-waisted long dresses, bonnets, tailcoats, breeches and boots, cravats, candlelight, horse-drawn carriages). Letters, books and signs show only unreadable squiggles. Mrs. Gardiner, an elegant, warm-hearted woman in her mid-thirties with brown hair under a neat bonnet, forest-green travelling dress. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, kissing, embracing couples, low necklines, crinolines, powdered wigs, smoking, pipes, additional main characters who are not described, the same person appearing twice, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces, cluttered composition.",
+   "quelle": "bildprompts-stolz-und-vorurteil.md",
+   "stand": "22.12.2026",
+   "abschnitt": "1. Referenzen",
+   "art": "Referenz",
+   "kapitel": 0,
+   "ordner": "bilder/kap00/",
+   "status": "fehlt"
+  },
+  {
+   "name": "ref_sv-wickham",
+   "info": "Referenzbilder: keine · Stolz und Vorurteil",
+   "notiz": "Motiv: Buch: sehr gut aussehend, angenehmes Benehmen, Offizier. Haarfarbe †.",
+   "prompt": "Wood engraving illustration in the style of classic 19th century novel illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a warm, muted palette (sage green, cream, dusty rose, slate blue, honey brown, candlelight gold), warm aged-paper tone in the highlights. Witty, warm-hearted mood, suitable for children. Character reference: full body, standing, front view, plain light paper background, no scenery. Period: rural England around 1811, Regency era (high-waisted long dresses, bonnets, tailcoats, breeches and boots, cravats, candlelight, horse-drawn carriages). Letters, books and signs show only unreadable squiggles. Mr. Wickham, a very handsome, charming officer of about twenty-eight with dark blond hair, side-whiskers and an engaging smile, red militia uniform coat with plain facings, white breeches, black boots. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, kissing, embracing couples, low necklines, crinolines, powdered wigs, smoking, pipes, additional main characters who are not described, the same person appearing twice, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces, cluttered composition.",
+   "quelle": "bildprompts-stolz-und-vorurteil.md",
    "stand": "22.12.2026",
    "abschnitt": "1. Referenzen",
    "art": "Referenz",
@@ -13654,27 +13889,27 @@ window.BILDERLISTE = {
    "name": "je01_01_hinter-dem-vorhang",
    "info": "Referenzbilder: ref_jane-kind · Jane Eyre Kapitel 1",
    "notiz": "",
-   "prompt": "Wood engraving illustration in the style of classic 19th-century novel illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a warm, muted palette (slate grey-blue, moss green, deep wine red, candlelight gold, heather violet), warm aged-paper tone in the highlights. Quietly mysterious, warm-hearted mood, suitable for children. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Period: northern England, about 1825 to 1840 (clothing, furniture, coaches and lamps of that time). Use the uploaded images as references for the characters. Characters: (1) Jane Eyre as a child of ten, small and thin, plain serious face with large attentive grey-green eyes, straight dark brown hair parted in the middle and tied back, simple grey wool dress with a white collar, dark stockings and shoes. Scene (described in German): Fenstersitz, Jane (10, schmal, dunkles Haar, schlichtes graues Kleid) mit angezogenen Beinen, tiefroter Vorhang halb um sie, Regen an der Scheibe; im Zimmer ein hoher Bücherschrank; auf ihren Knien ein großes offenes Buch mit gut erkennbarem Bild: Felsen im Meer, zerbrochenes Boot, Mond hinter Wolken. The large open book shows one single picture. Rain outside. This is a hidden-object picture: each of the following must be clearly visible exactly once, well separated from the others, large enough to tap with a finger and easy to point at (named in German): Roter Vorhang; Bücherschrank; Felsen im Meer; Zerbrochenes Boot; Mond. Camera and lighting as the scene suggests; one clear main subject, the background simple. The painted scene continues past all four edges of the picture: no brushed, faded or torn paper edge, no border line. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, electric light, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, corpses, skulls, smoking, pipes, nudity, low necklines, kissing, a frightening face, a monster or ghost, exaggerated facial features, stereotypes, additional people who are not mentioned in the scene, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces, cluttered composition.",
+   "prompt": "Wood engraving illustration in the style of classic 19th-century novel illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a warm, muted palette (slate grey-blue, moss green, deep wine red, candlelight gold, heather violet), warm aged-paper tone in the highlights. Quietly mysterious, warm-hearted mood, suitable for children. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Period: northern England, about 1825 to 1840 (clothing, furniture, coaches and lamps of that time). Use the uploaded images as references for the characters. Characters: (1) Jane Eyre as a child of ten, small and thin, plain serious face with large attentive grey-green eyes, straight dark brown hair parted in the middle and tied back, simple grey wool dress with a white collar, dark stockings and shoes. Scene (described in German): Fenstersitz, Jane (10, schmal, dunkles Haar, schlichtes graues Kleid) mit angezogenen Beinen, tiefroter Vorhang halb um sie, Regen an der Scheibe; im Zimmer ein hoher Bücherschrank; auf ihren Knien ein großes offenes Buch mit gut erkennbarem Bild: Felsen im Meer, zerbrochenes Boot, Mond hinter Wolken. The open book is very large and tilted towards the viewer in the lower half of the picture; it shows one single picture that is more than half as wide as the whole image, with the rocks, the broken boat and the moon each large and far apart. Rain outside. This is a hidden-object picture: each of the following must be clearly visible exactly once, well separated from the others, large enough to tap with a finger and easy to point at (named in German): Roter Vorhang; Bücherschrank; Felsen im Meer; Zerbrochenes Boot; Mond. Camera and lighting as the scene suggests; one clear main subject, the background simple. The painted scene continues past all four edges of the picture: no brushed, faded or torn paper edge, no border line. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, electric light, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, corpses, skulls, smoking, pipes, nudity, low necklines, kissing, a frightening face, a monster or ghost, exaggerated facial features, stereotypes, additional people who are not mentioned in the scene, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces, cluttered composition.",
    "quelle": "bildprompts-jane-eyre.md",
    "stand": "22.12.2026",
    "abschnitt": "Kapitel 1 – Das rote Zimmer",
    "art": "Szene",
    "kapitel": 801,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je01_01b_eliza-findet-das-versteck",
    "info": "Referenzbilder: keine · Jane Eyre Kapitel 1",
    "notiz": "",
-   "prompt": "Wood engraving illustration in the style of classic 19th-century novel illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a warm, muted palette (slate grey-blue, moss green, deep wine red, candlelight gold, heather violet), warm aged-paper tone in the highlights. Quietly mysterious, warm-hearted mood, suitable for children. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Period: northern England, about 1825 to 1840 (clothing, furniture, coaches and lamps of that time). Scene (described in German): Eliza (blond, streng) schiebt den Kopf zur Tür herein und zeigt auf den Vorhang, John (14, groß, schwerfällig) dreht sich um, Janes erschrockenes Gesicht schaut hervor. Camera and lighting as the scene suggests; one clear main subject, the background simple. The painted scene continues past all four edges of the picture: no brushed, faded or torn paper edge, no border line. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, electric light, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, corpses, skulls, smoking, pipes, nudity, low necklines, kissing, a frightening face, a monster or ghost, exaggerated facial features, stereotypes, additional people who are not mentioned in the scene, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces, cluttered composition.",
+   "prompt": "Wood engraving illustration in the style of classic 19th-century novel illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a warm, muted palette (slate grey-blue, moss green, deep wine red, candlelight gold, heather violet), warm aged-paper tone in the highlights. Quietly mysterious, warm-hearted mood, suitable for children. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Period: northern England, about 1825 to 1840 (clothing, furniture, coaches and lamps of that time). Scene (described in German): Eliza (blond, streng) schiebt den Kopf zur Tür herein und zeigt auf den Vorhang, John (14, groß, schwerfällig) dreht sich um, Janes erschrockenes Gesicht schaut hervor. Eliza is a blonde girl of about thirteen in a neat green dress, not a maid; John is a big, heavy boy of fourteen in a dark jacket; both are rich children in an elegant breakfast room. Jane peeps out from behind the red window curtain. Camera and lighting as the scene suggests; one clear main subject, the background simple. The painted scene continues past all four edges of the picture: no brushed, faded or torn paper edge, no border line. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, electric light, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, corpses, skulls, smoking, pipes, nudity, low necklines, kissing, a frightening face, a monster or ghost, exaggerated facial features, stereotypes, additional people who are not mentioned in the scene, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces, cluttered composition.",
    "quelle": "bildprompts-jane-eyre.md",
    "stand": "22.12.2026",
    "abschnitt": "Kapitel 1 – Das rote Zimmer",
    "art": "Szene",
    "kapitel": 801,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je01_02_ein-buch-fliegt",
@@ -13687,7 +13922,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 801,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je01_02b_mrs-reed-greift-ein",
@@ -13700,7 +13935,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 801,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je01_03_eingesperrt",
@@ -13713,7 +13948,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 801,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je01_03b_die-laterne-im-hof",
@@ -13726,7 +13961,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 801,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je01_04_mr-lloyd-fragt-nach",
@@ -13739,7 +13974,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 801,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je01_04b_fluestern-am-abend",
@@ -13752,7 +13987,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 801,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je01_05_der-schwarze-besucher",
@@ -13765,7 +14000,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 801,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je01_05b_das-heft",
@@ -13778,7 +14013,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 801,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je01_06_jane-sagt-die-wahrheit",
@@ -13791,7 +14026,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 801,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je01_06b_umarmung-im-garten",
@@ -13804,7 +14039,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 801,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je02_01_abreise-vor-sonnenaufgang",
@@ -13817,7 +14052,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 802,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je02_01b_ankunft-in-lowood",
@@ -13830,7 +14065,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 802,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je02_02_angebrannter-haferbrei",
@@ -13843,7 +14078,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 802,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je02_02b_brot-und-kaese",
@@ -13856,7 +14091,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 802,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je02_03_ein-tag-in-lowood",
@@ -13869,7 +14104,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 802,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je02_03b_eis-im-waschkrug",
@@ -13882,7 +14117,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 802,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je02_04_helen-denkt-anders",
@@ -13895,7 +14130,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 802,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je02_04b_die-schublade",
@@ -13908,20 +14143,20 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 802,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je02_05_die-tafel-zerbricht",
    "info": "Referenzbilder: ref_jane-kind, ref_mr-brocklehurst · Jane Eyre Kapitel 2",
    "notiz": "",
-   "prompt": "Wood engraving illustration in the style of classic 19th-century novel illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a warm, muted palette (slate grey-blue, moss green, deep wine red, candlelight gold, heather violet), warm aged-paper tone in the highlights. Quietly mysterious, warm-hearted mood, suitable for children. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Period: northern England, about 1825 to 1840 (clothing, furniture, coaches and lamps of that time). Use the uploaded images as references for the characters. Characters: (1) Jane Eyre as a child of ten, small and thin, plain serious face with large attentive grey-green eyes, straight dark brown hair parted in the middle and tied back; (2) Mr. Brocklehurst, a very tall, gaunt man of about fifty, stiff as a pillar, long grim face with a large nose and bushy eyebrows, all in black: tightly buttoned long coat, black gloves, black hat in hand. Scene (described in German): Schulzimmer, Jane auf der hintersten Bank duckt sich hinter eine Schiefertafel, vorn Mr. Brocklehurst (sehr groß, hager, schwarz, zugeknöpfter Mantel) mit suchendem Blick, neben ihm drei Damen in Samt, Pelz und Federhüten. Jane wears the brown wool school dress. The three ladies are elegantly dressed and proud. Camera and lighting as the scene suggests; one clear main subject, the background simple. The painted scene continues past all four edges of the picture: no brushed, faded or torn paper edge, no border line. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, electric light, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, corpses, skulls, smoking, pipes, nudity, low necklines, kissing, a frightening face, a monster or ghost, exaggerated facial features, stereotypes, additional people who are not mentioned in the scene, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces, cluttered composition.",
+   "prompt": "Wood engraving illustration in the style of classic 19th-century novel illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a warm, muted palette (slate grey-blue, moss green, deep wine red, candlelight gold, heather violet), warm aged-paper tone in the highlights. Quietly mysterious, warm-hearted mood, suitable for children. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Period: northern England, about 1825 to 1840 (clothing, furniture, coaches and lamps of that time). Use the uploaded images as references for the characters. Characters: (1) Jane Eyre as a child of ten, small and thin, plain serious face with large attentive grey-green eyes, straight dark brown hair parted in the middle and tied back; (2) Mr. Brocklehurst, a very tall, gaunt man of about fifty, stiff as a pillar, long grim face with a large nose and bushy eyebrows, all in black: tightly buttoned long coat, black gloves, black hat in hand. Scene (described in German): Schulzimmer, Jane auf der hintersten Bank duckt sich hinter eine Schiefertafel, vorn Mr. Brocklehurst (sehr groß, hager, schwarz, zugeknöpfter Mantel) mit suchendem Blick, neben ihm drei Damen in Samt, Pelz und Federhüten. Jane wears the brown wool school dress. She sits large in the foreground on the last bench and holds a slate in front of her face, only her worried eyes look over it. Mr. Brocklehurst and the three elegantly dressed, proud ladies stand at the front of the room in the background. It is a girls school: every pupil is a girl in a brown dress with long hair tied back, no boys at all. Camera and lighting as the scene suggests; one clear main subject, the background simple. The painted scene continues past all four edges of the picture: no brushed, faded or torn paper edge, no border line. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, electric light, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, corpses, skulls, smoking, pipes, nudity, low necklines, kissing, a frightening face, a monster or ghost, exaggerated facial features, stereotypes, additional people who are not mentioned in the scene, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces, cluttered composition.",
    "quelle": "bildprompts-jane-eyre.md",
    "stand": "22.12.2026",
    "abschnitt": "Kapitel 2 – Die Schule Lowood",
    "art": "Szene",
    "kapitel": 802,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je02_05b_helens-laecheln",
@@ -13934,7 +14169,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 802,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je03_01_tee-und-kuchen",
@@ -13947,7 +14182,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 803,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je03_01b_helen-erzaehlt",
@@ -13960,7 +14195,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 803,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je03_02_janes-unschuld",
@@ -13973,7 +14208,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 803,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je03_02b_alle-hoeren-es",
@@ -13986,7 +14221,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 803,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je03_03_fruehling-und-fieber",
@@ -13999,7 +14234,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 803,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je03_03b_frage-an-der-tuer",
@@ -14012,7 +14247,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 803,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je03_04_abschied-von-helen",
@@ -14025,7 +14260,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 803,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je03_04b_das-grab-im-gras",
@@ -14038,7 +14273,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 803,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je03_05_die-annonce",
@@ -14051,7 +14286,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 803,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je03_05b_bessie-zu-besuch",
@@ -14064,7 +14299,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 803,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je04_01_niemand-holt-mich-ab",
@@ -14077,7 +14312,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 804,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je04_01b_mrs-fairfax",
@@ -14090,7 +14325,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 804,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je04_02_wem-gehoert-das-haus",
@@ -14103,7 +14338,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 804,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je04_02b_adele-singt",
@@ -14116,7 +14351,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 804,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je04_03_hinauf-bis-aufs-dach",
@@ -14129,7 +14364,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 804,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je04_03b_ueber-den-zinnen",
@@ -14142,7 +14377,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 804,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je04_04_das-lachen-im-dritten-stock",
@@ -14155,7 +14390,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 804,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je04_04b_grace-poole",
@@ -14168,7 +14403,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 804,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je04_05_der-reiter-auf-dem-eis",
@@ -14181,7 +14416,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 804,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je04_05b_pilot-am-kamin",
@@ -14194,7 +14429,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 804,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je05_01_verhoer-beim-tee",
@@ -14207,7 +14442,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 805,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je05_01b_am-klavier",
@@ -14220,20 +14455,20 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 805,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je05_02_drei-seltsame-bilder",
    "info": "Referenzbilder: keine · Jane Eyre Kapitel 5",
    "notiz": "",
-   "prompt": "Wood engraving illustration in the style of classic 19th-century novel illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a warm, muted palette (slate grey-blue, moss green, deep wine red, candlelight gold, heather violet), warm aged-paper tone in the highlights. Quietly mysterious, warm-hearted mood, suitable for children. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Period: northern England, about 1825 to 1840 (clothing, furniture, coaches and lamps of that time). Scene (described in German): Tischplatte im Kerzenlicht von oben, drei Wasserfarbenbilder nebeneinander: wildes Meer mit Mast, schwarzem Vogel und goldenem Armband im Schnabel; Frau aus Abendwolken mit Stern auf der Stirn über einem Hügel; Eisberg unter Nordlicht; am Rand Mr. Rochesters Hände. Only two male hands are visible at the edge, no people. Exactly three separate watercolours, each filling a third of the picture height. This is a hidden-object picture: each of the following must be clearly visible exactly once, well separated from the others, large enough to tap with a finger and easy to point at (named in German): Schwarzer Vogel; Goldenes Armband; Stern auf der Stirn; Eisberg; Nordlicht. Camera and lighting as the scene suggests; one clear main subject, the background simple. The painted scene continues past all four edges of the picture: no brushed, faded or torn paper edge, no border line. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, electric light, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, corpses, skulls, smoking, pipes, nudity, low necklines, kissing, a frightening face, a monster or ghost, exaggerated facial features, stereotypes, additional people who are not mentioned in the scene, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces, cluttered composition.",
+   "prompt": "Wood engraving illustration in the style of classic 19th-century novel illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a warm, muted palette (slate grey-blue, moss green, deep wine red, candlelight gold, heather violet), warm aged-paper tone in the highlights. Quietly mysterious, warm-hearted mood, suitable for children. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Period: northern England, about 1825 to 1840 (clothing, furniture, coaches and lamps of that time). Scene (described in German): Tischplatte im Kerzenlicht von oben, drei Wasserfarbenbilder nebeneinander: wildes Meer mit Mast, schwarzem Vogel und goldenem Armband im Schnabel; Frau aus Abendwolken mit Stern auf der Stirn über einem Hügel; Eisberg unter Nordlicht; am Rand Mr. Rochesters Hände. First watercolour: the big black bird sits on top of the mast of a half-sunken ship and holds a wide golden bracelet in its beak. Second watercolour: the woman has one large, bright shining star in the middle of her forehead. Third watercolour: iceberg and northern lights. Only two male hands are visible at the edge, no people. Exactly three separate watercolours, each filling a third of the picture height. This is a hidden-object picture: each of the following must be clearly visible exactly once, well separated from the others, large enough to tap with a finger and easy to point at (named in German): Schwarzer Vogel; Goldenes Armband; Stern auf der Stirn; Eisberg; Nordlicht. Camera and lighting as the scene suggests; one clear main subject, the background simple. The painted scene continues past all four edges of the picture: no brushed, faded or torn paper edge, no border line. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, electric light, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, corpses, skulls, smoking, pipes, nudity, low necklines, kissing, a frightening face, a monster or ghost, exaggerated facial features, stereotypes, additional people who are not mentioned in the scene, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces, cluttered composition.",
    "quelle": "bildprompts-jane-eyre.md",
    "stand": "22.12.2026",
    "abschnitt": "Kapitel 5 – Der Hausherr",
    "art": "Szene",
    "kapitel": 805,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je05_02b_neun-uhr",
@@ -14246,7 +14481,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 805,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je05_03_eine-ehrliche-antwort",
@@ -14259,7 +14494,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 805,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je05_03b_das-kleid-aus-paris",
@@ -14272,7 +14507,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 805,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je05_04_woher-adele-kommt",
@@ -14285,7 +14520,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 805,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je05_04b_auf-janes-schoss",
@@ -14298,7 +14533,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 805,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je05_05_feuer-in-der-nacht",
@@ -14311,7 +14546,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 805,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je05_05b_gerettet",
@@ -14324,7 +14559,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 805,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je06_01_das-raetsel-um-grace-poole",
@@ -14337,7 +14572,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 806,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je06_01b_nachricht-beim-tee",
@@ -14350,7 +14585,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 806,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je06_02_zwei-portraets",
@@ -14363,7 +14598,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 806,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je06_02b_adele-bewundert-das-bild",
@@ -14376,7 +14611,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 806,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je06_03_das-haus-wird-herausgeputzt",
@@ -14389,7 +14624,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 806,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je06_03b_die-gaeste-reiten-ein",
@@ -14402,7 +14637,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 806,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je06_04_die-gaeste-kommen",
@@ -14415,7 +14650,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 806,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je06_04b_an-der-treppe",
@@ -14428,7 +14663,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 806,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je06_05_die-scharade",
@@ -14441,7 +14676,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 806,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je06_05b_bridewell",
@@ -14454,7 +14689,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 806,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je07_01_ein-fremder-aus-westindien",
@@ -14467,7 +14702,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 807,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je07_01b_die-nachricht-des-dieners",
@@ -14480,7 +14715,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 807,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je07_02_die-wahrsagerin",
@@ -14493,7 +14728,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 807,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je07_02b_ein-blick-ins-gesicht",
@@ -14506,7 +14741,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 807,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je07_03_wer-steckt-unter-dem-hut",
@@ -14519,20 +14754,20 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 807,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je07_03b_mr-rochester",
    "info": "Referenzbilder: ref_jane-eyre, ref_mr-rochester · Jane Eyre Kapitel 7",
    "notiz": "",
-   "prompt": "Wood engraving illustration in the style of classic 19th-century novel illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a warm, muted palette (slate grey-blue, moss green, deep wine red, candlelight gold, heather violet), warm aged-paper tone in the highlights. Quietly mysterious, warm-hearted mood, suitable for children. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Period: northern England, about 1825 to 1840 (clothing, furniture, coaches and lamps of that time). Use the uploaded images as references for the characters. Characters: (1) Jane Eyre, a petite, slender young woman of eighteen, plain, clever, calm face with large grey-green eyes, dark brown hair parted in the middle and tied in a simple low bun, simple high-necked black dress with a small white collar, no jewellery; (2) Mr. Rochester, a broad-shouldered, athletic man of medium height in his late thirties, thick black hair falling over a square forehead, heavy dark eyebrows, large dark eyes, a strong stern face that is not handsome, clean-shaven with side-whiskers, dark tailcoat, dark waistcoat, white shirt and black cravat. Scene (described in German): Mr. Rochester steht lachend da, roter Mantel und Hut liegen am Boden, Jane schaut halb streng, halb belustigt. Camera and lighting as the scene suggests; one clear main subject, the background simple. The painted scene continues past all four edges of the picture: no brushed, faded or torn paper edge, no border line. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, electric light, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, corpses, skulls, smoking, pipes, nudity, low necklines, kissing, a frightening face, a monster or ghost, exaggerated facial features, stereotypes, additional people who are not mentioned in the scene, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces, cluttered composition.",
+   "prompt": "Wood engraving illustration in the style of classic 19th-century novel illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a warm, muted palette (slate grey-blue, moss green, deep wine red, candlelight gold, heather violet), warm aged-paper tone in the highlights. Quietly mysterious, warm-hearted mood, suitable for children. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Period: northern England, about 1825 to 1840 (clothing, furniture, coaches and lamps of that time). Use the uploaded images as references for the characters. Characters: (1) Jane Eyre, a petite, slender young woman of eighteen, plain, clever, calm face with large grey-green eyes, dark brown hair parted in the middle and tied in a simple low bun, simple high-necked black dress with a small white collar, no jewellery; (2) Mr. Rochester, a broad-shouldered, athletic man of medium height in his late thirties, thick black hair falling over a square forehead, heavy dark eyebrows, large dark eyes, a strong stern face that is not handsome, clean-shaven with side-whiskers, dark tailcoat, dark waistcoat, white shirt and black cravat. Scene (described in German): Mr. Rochester steht lachend da, roter Mantel und Hut liegen am Boden, Jane schaut halb streng, halb belustigt. On the floor lie a wide red cloak and one broad-brimmed soft black hat, no top hat. Evening, candlelight, library with bookshelves. Camera and lighting as the scene suggests; one clear main subject, the background simple. The painted scene continues past all four edges of the picture: no brushed, faded or torn paper edge, no border line. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, electric light, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, corpses, skulls, smoking, pipes, nudity, low necklines, kissing, a frightening face, a monster or ghost, exaggerated facial features, stereotypes, additional people who are not mentioned in the scene, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces, cluttered composition.",
    "quelle": "bildprompts-jane-eyre.md",
    "stand": "22.12.2026",
    "abschnitt": "Kapitel 7 – Der Schrei in der Nacht",
    "art": "Szene",
    "kapitel": 807,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je07_04_ein-schrei",
@@ -14545,7 +14780,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 807,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je07_04b_die-kleine-schwarze-tuer",
@@ -14558,7 +14793,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 807,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je07_05_wache-bis-zum-morgen",
@@ -14571,7 +14806,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 807,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je07_05b_die-rose",
@@ -14584,7 +14819,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 807,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je08_01_bessies-mann-bringt-nachricht",
@@ -14597,7 +14832,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 808,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je08_01b_abschied-an-der-tuer",
@@ -14610,7 +14845,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 808,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je08_02_zwei-ungleiche-schwestern",
@@ -14623,7 +14858,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 808,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je08_02b_das-gezeichnete-gesicht",
@@ -14636,7 +14871,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 808,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je08_03_der-verschwiegene-brief",
@@ -14649,7 +14884,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 808,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je08_03b_jane-verzeiht",
@@ -14662,7 +14897,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 808,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je08_04_zu-fuss-nach-thornfield",
@@ -14675,7 +14910,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 808,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je08_04b_auf-den-steinstufen",
@@ -14688,7 +14923,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 808,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je09_01_johannisabend-im-garten",
@@ -14701,20 +14936,20 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 809,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je09_01b_der-nachtfalter",
    "info": "Referenzbilder: ref_mr-rochester, ref_jane-eyre · Jane Eyre Kapitel 9",
    "notiz": "",
-   "prompt": "Wood engraving illustration in the style of classic 19th-century novel illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a warm, muted palette (slate grey-blue, moss green, deep wine red, candlelight gold, heather violet), warm aged-paper tone in the highlights. Quietly mysterious, warm-hearted mood, suitable for children. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Period: northern England, about 1825 to 1840 (clothing, furniture, coaches and lamps of that time). Use the uploaded images as references for the characters. Characters: (1) Mr. Rochester, a broad-shouldered, athletic man of medium height in his late thirties, thick black hair falling over a square forehead, heavy dark eyebrows, large dark eyes, a strong stern face that is not handsome, clean-shaven with side-whiskers, dark tailcoat, dark waistcoat, white shirt and black cravat; (2) Jane Eyre, a petite, slender young woman of eighteen, plain, clever, calm face with large grey-green eyes, dark brown hair parted in the middle and tied in a simple low bun, simple high-necked black dress with a small white collar, no jewellery. Scene (described in German): beide beugen sich über den Falter, der gerade auffliegt. Camera and lighting as the scene suggests; one clear main subject, the background simple. The painted scene continues past all four edges of the picture: no brushed, faded or torn paper edge, no border line. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, electric light, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, corpses, skulls, smoking, pipes, nudity, low necklines, kissing, a frightening face, a monster or ghost, exaggerated facial features, stereotypes, additional people who are not mentioned in the scene, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces, cluttered composition.",
+   "prompt": "Wood engraving illustration in the style of classic 19th-century novel illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a warm, muted palette (slate grey-blue, moss green, deep wine red, candlelight gold, heather violet), warm aged-paper tone in the highlights. Quietly mysterious, warm-hearted mood, suitable for children. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Period: northern England, about 1825 to 1840 (clothing, furniture, coaches and lamps of that time). Use the uploaded images as references for the characters. Characters: (1) Mr. Rochester, a broad-shouldered, athletic man of medium height in his late thirties, thick black hair falling over a square forehead, heavy dark eyebrows, large dark eyes, a strong stern face that is not handsome, clean-shaven with side-whiskers, dark tailcoat, dark waistcoat, white shirt and black cravat; (2) Jane Eyre, a petite, slender young woman of eighteen, plain, clever, calm face with large grey-green eyes, dark brown hair parted in the middle and tied in a simple low bun, simple high-necked black dress with a small white collar, no jewellery. Scene (described in German): beide beugen sich über den Falter, der gerade auffliegt. Evening dusk with a deep red sunset sky and the first star, orchard garden in half-light. The large moth is clearly visible in the air between them. Camera and lighting as the scene suggests; one clear main subject, the background simple. The painted scene continues past all four edges of the picture: no brushed, faded or torn paper edge, no border line. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, electric light, photorealism, 3D render, anime, cartoon style, neon or saturated colors, blood, wounds, corpses, skulls, smoking, pipes, nudity, low necklines, kissing, a frightening face, a monster or ghost, exaggerated facial features, stereotypes, additional people who are not mentioned in the scene, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces, cluttered composition.",
    "quelle": "bildprompts-jane-eyre.md",
    "stand": "22.12.2026",
    "abschnitt": "Kapitel 9 – Unter der Kastanie",
    "art": "Szene",
    "kapitel": 809,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je09_02_bleiben-oder-gehen",
@@ -14727,7 +14962,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 809,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je09_02b_durch-den-regen",
@@ -14740,7 +14975,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 809,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je09_03_seide-und-edelsteine",
@@ -14753,7 +14988,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 809,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je09_03b_brief-nach-madeira",
@@ -14766,7 +15001,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 809,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je09_04_adele-und-der-mond",
@@ -14779,7 +15014,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 809,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je09_04b_die-geschichte-von-der-fee",
@@ -14792,7 +15027,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 809,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je10_01_der-gespaltene-baum",
@@ -14805,7 +15040,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 810,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je10_01b_auf-dem-pferd",
@@ -14818,7 +15053,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 810,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je10_02_der-zerrissene-schleier",
@@ -14831,7 +15066,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 810,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je10_02b_auf-dem-teppich",
@@ -14844,7 +15079,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 810,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je10_03_der-weg-zur-kirche",
@@ -14857,7 +15092,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 810,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je10_03b_vor-dem-altar",
@@ -14870,7 +15105,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 810,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je10_04_einspruch",
@@ -14883,7 +15118,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 810,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je10_04b_mr-mason-tritt-vor",
@@ -14896,7 +15131,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 810,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je10_05_das-geheimnis-im-dritten-stock",
@@ -14909,7 +15144,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 810,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je10_05b_das-weisse-kleid",
@@ -14922,7 +15157,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 810,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je11_01_rochesters-geschichte",
@@ -14935,7 +15170,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 811,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je11_01b_ein-haus-am-meer",
@@ -14948,7 +15183,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 811,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je11_02_jane-gegen-ihr-herz",
@@ -14961,7 +15196,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 811,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je11_02b_der-abschied",
@@ -14974,7 +15209,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 811,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je11_03_leise-aus-dem-haus",
@@ -14987,7 +15222,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 811,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je11_03b_thornfield-bleibt-zurueck",
@@ -15000,7 +15235,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 811,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je11_04_am-kreuzweg",
@@ -15013,7 +15248,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 811,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je11_04b_im-heidekraut",
@@ -15026,7 +15261,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 811,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je11_05_ein-licht-in-der-nacht",
@@ -15039,7 +15274,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 811,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je11_05b_durch-das-fenster",
@@ -15052,7 +15287,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 811,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je12_01_hannah-an-der-tuer",
@@ -15065,7 +15300,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 812,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je12_01b_brot-und-milch",
@@ -15078,7 +15313,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 812,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je12_02_drei-geschwister",
@@ -15091,7 +15326,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 812,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je12_02b_stachelbeeren",
@@ -15104,7 +15339,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 812,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je12_03_ein-falscher-name",
@@ -15117,7 +15352,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 812,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je12_03b_der-brief",
@@ -15130,7 +15365,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 812,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je12_04_die-dorfschule",
@@ -15143,7 +15378,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 812,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je12_04b_rosamond-und-carlo",
@@ -15156,7 +15391,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 812,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je12_05_rosamonds-bild",
@@ -15169,7 +15404,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 812,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je12_05b_die-uhr-ist-abgelaufen",
@@ -15182,7 +15417,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 812,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je12_06_der-abgerissene-rand",
@@ -15195,7 +15430,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 812,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je12_06b_nur-farbkleckse",
@@ -15208,7 +15443,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 812,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je13_01_besuch-im-schneesturm",
@@ -15221,7 +15456,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 813,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je13_01b_der-papierstreifen",
@@ -15234,7 +15469,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 813,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je13_02_zwanzigtausend-pfund",
@@ -15247,7 +15482,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 813,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je13_02b_gerecht-geteilt",
@@ -15260,7 +15495,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 813,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je13_03_weihnachtsputz",
@@ -15273,7 +15508,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 813,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je13_03b_sie-kommen",
@@ -15286,7 +15521,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 813,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je13_04_st-johns-antrag",
@@ -15299,7 +15534,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 813,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je13_04b_gute-nacht",
@@ -15312,7 +15547,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 813,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je13_05_eine-stimme-ruft",
@@ -15325,7 +15560,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 813,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je13_05b_ich-komme",
@@ -15338,7 +15573,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 813,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je14_01_die-ruine",
@@ -15351,7 +15586,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 814,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je14_01b_im-torbogen",
@@ -15364,7 +15599,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 814,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je14_02_was-der-wirt-erzaehlt",
@@ -15377,7 +15612,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 814,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je14_02b_die-brandnacht",
@@ -15390,7 +15625,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 814,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je14_03_der-weg-nach-ferndean",
@@ -15403,7 +15638,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 814,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je14_03b_ein-mann-im-regen",
@@ -15416,7 +15651,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 814,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je14_04_wer-bringt-das-wasser",
@@ -15429,7 +15664,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 814,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je14_04b_ihre-kleinen-finger",
@@ -15442,7 +15677,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 814,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je14_05_was-aus-allen-wurde",
@@ -15455,7 +15690,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 814,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "je14_05b_hand-in-hand",
@@ -15468,7 +15703,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 814,
    "ordner": "buecher/jane-eyre/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   }
  ]
 };

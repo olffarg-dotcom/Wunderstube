@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Ein Schrei",
  "buch": "Jane Eyre (Charlotte Brontë)",
- "bild": "buecher/jane-eyre/bilder/je07_04_ein-schrei.svg",
+ "bild": "buecher/jane-eyre/bilder/je07_04_ein-schrei.webp",
  "szene": "Der Vollmond weckt mich. Ich will gerade den Vorhang zuziehen, da gellt ein Schrei durchs ganze Haus! Er kommt von oben. Über meinem Zimmer poltert es, als ob jemand kämpft. „Hilfe! Rochester, komm!“ Türen schlagen, alle rennen im Nachthemd auf den Gang. „Brennt es? Sind Räuber da?“ Dann kommt Mr. Rochester mit einer Kerze die Treppe herunter. „Alles in Ordnung!“, ruft er. „Ein Dienstmädchen hat schlecht geträumt.“ Er schickt alle ins Bett. Ich glaube ihm kein Wort. Ich ziehe mich an und warte. Nach einer Stunde klopft es leise.",
  "sternzeit": null,
  "schritte": [
@@ -42,5 +42,5 @@
   "titel": "Viel Lärm um nichts",
   "text": "Shakespeare schrieb das Stück um 1598. Darin reden zwei Menschen dauernd schlecht übereinander und verlieben sich am Ende. Auch Jane und Mr. Rochester necken sich gern."
  },
- "bildLoesung": "buecher/jane-eyre/bilder/je07_04b_die-kleine-schwarze-tuer.svg"
+ "bildLoesung": "buecher/jane-eyre/bilder/je07_04b_die-kleine-schwarze-tuer.webp"
 }

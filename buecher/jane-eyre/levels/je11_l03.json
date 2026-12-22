@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Leise aus dem Haus",
  "buch": "Jane Eyre (Charlotte Brontë)",
- "bild": "buecher/jane-eyre/bilder/je11_03_leise-aus-dem-haus.svg",
+ "bild": "buecher/jane-eyre/bilder/je11_03_leise-aus-dem-haus.webp",
  "szene": "Es ist noch dunkel. Ich packe ein kleines Bündel und stecke meine zwanzig Schilling ein. Mit den Schuhen in der Hand schleiche ich los. „Leben Sie wohl, liebe Mrs. Fairfax“, flüstere ich an der ersten Tür. „Leb wohl, Adele“, an der zweiten. An der dritten bleibt mein Herz fast stehen. Drinnen geht Mr. Rochester auf und ab. Er schläft nicht. Ich will die Klinke drücken, aber ich ziehe die Hand zurück. Unten in der Küche öle ich den Schlüssel, damit er nicht quietscht. Ich nehme etwas Wasser und Brot. Dann geht die Tür auf, ganz ohne Geräusch.",
  "sternzeit": null,
  "schritte": [
@@ -42,5 +42,5 @@
   "titel": "Zwanzig Schilling",
   "text": "Zwanzig Schilling waren ein Pfund. Jane verdiente in Thornfield dreißig Pfund im ganzen Jahr. Der Kutscher wollte für die Fahrt dreißig Schilling und nahm am Ende zwanzig. Danach hatte sie nichts mehr. Das steht so im Buch."
  },
- "bildLoesung": "buecher/jane-eyre/bilder/je11_03b_thornfield-bleibt-zurueck.svg"
+ "bildLoesung": "buecher/jane-eyre/bilder/je11_03b_thornfield-bleibt-zurueck.webp"
 }

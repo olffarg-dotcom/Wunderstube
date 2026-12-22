@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Die Scharade",
  "buch": "Jane Eyre (Charlotte Brontë)",
- "bild": "buecher/jane-eyre/bilder/je06_05_die-scharade.svg",
+ "bild": "buecher/jane-eyre/bilder/je06_05_die-scharade.webp",
  "szene": "Bei Regen spielen die Gäste ein Ratespiel mit lebenden Bildern. Zwei Bilder ergeben zusammen ein englisches Wort. Der Vorhang geht auf. Erstes Bild: eine Hochzeit! Blanche trägt einen weißen Schleier, neben ihr steht Mr. Rochester. „Bride!“, ruft Oberst Dent. Das heißt Braut. Zweites Bild: Ein Mann sitzt an einem Brunnen, und Blanche gibt ihm Wasser aus einem Krug. Brunnen heißt auf Englisch „well“. Drittes Bild: ein Mann in Ketten in einer dunklen Zelle. „Bridewell!“, ruft der Oberst. So hieß ein berühmtes Gefängnis in London.",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Scharade",
   "text": "Man zerlegt ein Wort in Teile und spielt jeden Teil ohne zu sprechen vor. Das geht auch auf Deutsch: Regen und Schirm, Hand und Schuh. Probiert es einmal aus!"
  },
- "bildLoesung": "buecher/jane-eyre/bilder/je06_05b_bridewell.svg"
+ "bildLoesung": "buecher/jane-eyre/bilder/je06_05b_bridewell.webp"
 }

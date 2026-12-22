@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Weihnachtsputz",
  "buch": "Jane Eyre (Charlotte Brontë)",
- "bild": "buecher/jane-eyre/bilder/je13_03_weihnachtsputz.svg",
+ "bild": "buecher/jane-eyre/bilder/je13_03_weihnachtsputz.webp",
  "szene": "Bald ist Weihnachten, und Diana und Mary kommen nach Hause! Meine Schule in Morton habe ich abgegeben. Jetzt putze ich mit Hannah ganz Moorhouse, vom Keller bis zum Dach. Wir reiben alles mit Bienenwachs ein, bis es blitzt. Neben dem Kamin steht ein Korb voll Torf, damit in jedem Zimmer ein Feuer brennt. Auf dem Küchentisch warten Eier und Rosinen. Und dort ist schon der erste Weihnachtskuchen! St. John schaut kaum hin. „Wollen Sie nichts Größeres tun, als zu putzen?“, fragt er. Aber ich bin einfach glücklich.",
  "sternzeit": null,
  "schritte": [
@@ -16,37 +16,77 @@
     {
      "id": "z1",
      "name": "Bienenwachs",
-     "x": 22,
-     "y": 74,
-     "r": 7
+     "x": 18.8,
+     "y": 58.0,
+     "r": 4.4,
+     "flaechen": [
+      {
+       "x": 10.5,
+       "y": 55.5,
+       "w": 16.5,
+       "h": 5.0
+      }
+     ]
     },
     {
      "id": "z2",
      "name": "Korb mit Torf",
-     "x": 82,
-     "y": 80,
-     "r": 10
+     "x": 16.0,
+     "y": 90.5,
+     "r": 15.0,
+     "flaechen": [
+      {
+       "x": 1,
+       "y": 82,
+       "w": 30,
+       "h": 17
+      }
+     ]
     },
     {
      "id": "z3",
      "name": "Eier",
-     "x": 42,
-     "y": 62,
-     "r": 7
+     "x": 47.0,
+     "y": 44.8,
+     "r": 4.4,
+     "flaechen": [
+      {
+       "x": 40,
+       "y": 42.3,
+       "w": 14,
+       "h": 4.9
+      }
+     ]
     },
     {
      "id": "z4",
      "name": "Rosinen",
-     "x": 60,
-     "y": 66,
-     "r": 7
+     "x": 95.0,
+     "y": 66.3,
+     "r": 5.0,
+     "flaechen": [
+      {
+       "x": 90,
+       "y": 63.5,
+       "w": 10,
+       "h": 5.7
+      }
+     ]
     },
     {
      "id": "z5",
      "name": "Weihnachtskuchen",
-     "x": 74,
-     "y": 56,
-     "r": 9
+     "x": 91.5,
+     "y": 85.5,
+     "r": 8.5,
+     "flaechen": [
+      {
+       "x": 83,
+       "y": 80.5,
+       "w": 17,
+       "h": 10.0
+      }
+     ]
     }
    ],
    "stoerer": [],
@@ -69,5 +109,5 @@
   "titel": "Englischer Weihnachtskuchen",
   "text": "Er ist voll mit Rosinen und Gewürzen. Man backt ihn oft schon Wochen vorher, denn er schmeckt mit der Zeit immer besser."
  },
- "bildLoesung": "buecher/jane-eyre/bilder/je13_03b_sie-kommen.svg"
+ "bildLoesung": "buecher/jane-eyre/bilder/je13_03b_sie-kommen.webp"
 }

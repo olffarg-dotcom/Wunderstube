@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Drei Geschwister",
  "buch": "Jane Eyre (Charlotte Brontë)",
- "bild": "buecher/jane-eyre/bilder/je12_02_drei-geschwister.svg",
+ "bild": "buecher/jane-eyre/bilder/je12_02_drei-geschwister.webp",
  "szene": "Drei Tage bin ich krank. Dann gehe ich hinunter und helfe Hannah, Stachelbeeren auszulesen. Bald sind wir Freundinnen. Hannah erzählt mir von den drei Geschwistern. Ihr Vater ist gerade gestorben. Ich lerne sie immer besser kennen. Diana hat dunklere Locken und sagt gern, wo es langgeht. „Sie gehorchen mir jetzt und kommen ins Wohnzimmer!“, ruft sie. Mary hat hellbraunes Haar und ist leise und sanft. Beide mag ich sofort. St. John ist Pfarrer und schön wie eine Statue. Aber seine blauen Augen bleiben kühl. Er will alles über mich wissen.",
  "sternzeit": null,
  "schritte": [
@@ -100,5 +100,5 @@
   "titel": "St. John",
   "text": "Den Namen spricht man in England oft „Sindschen“ aus. Er bedeutet „Heiliger Johannes“. Als Vorname ist er heute sehr selten."
  },
- "bildLoesung": "buecher/jane-eyre/bilder/je12_02b_stachelbeeren.svg"
+ "bildLoesung": "buecher/jane-eyre/bilder/je12_02b_stachelbeeren.webp"
 }

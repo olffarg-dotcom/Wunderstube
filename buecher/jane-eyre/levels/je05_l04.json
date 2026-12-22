@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Woher Adele kommt",
  "buch": "Jane Eyre (Charlotte Brontë)",
- "bild": "buecher/jane-eyre/bilder/je05_04_woher-adele-kommt.svg",
+ "bild": "buecher/jane-eyre/bilder/je05_04_woher-adele-kommt.webp",
  "szene": "Adele spielt mit Pilot Federball. Mr. Rochester geht mit mir auf und ab. „Ich erzähle Ihnen von Adele“, sagt er. „In Paris liebte ich ihre Mutter, eine Tänzerin. Ich schenkte ihr Schmuck und Kleider. Eines Abends wartete ich auf dem Balkon. Da kam sie mit einem anderen Mann nach Hause. Die beiden lachten über mich! Ich trennte mich von ihr. Später lief sie fort nach Italien und ließ ihr Kind allein zurück. Da holte ich Adele nach England.“ Er sieht mich an. „Wollen Sie jetzt lieber eine andere Schülerin?“ „Nein“, sage ich. „Jetzt habe ich sie noch lieber.“",
  "sternzeit": null,
  "schritte": [
@@ -88,5 +88,5 @@
   "titel": "Federball",
   "text": "Beim alten Federball schlug man den Ball so oft wie möglich hin und her, ohne Netz. Daraus wurde um 1870 in England das Badminton, benannt nach einem Landhaus."
  },
- "bildLoesung": "buecher/jane-eyre/bilder/je05_04b_auf-janes-schoss.svg"
+ "bildLoesung": "buecher/jane-eyre/bilder/je05_04b_auf-janes-schoss.webp"
 }

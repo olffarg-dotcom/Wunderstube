@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Der Weg nach Ferndean",
  "buch": "Jane Eyre (Charlotte Brontë)",
- "bild": "buecher/jane-eyre/bilder/je14_03_der-weg-nach-ferndean.svg",
+ "bild": "buecher/jane-eyre/bilder/je14_03_der-weg-nach-ferndean.webp",
  "szene": "Es regnet, und es wird dunkel. Die letzte Meile gehe ich zu Fuß. Ferndean liegt tief im Wald, von hier sieht man es nicht. Ich gehe durch ein Eisentor zwischen zwei Steinpfeilern. Dahinter führt ein Pfad voller Gras unter alten Bäumen entlang. Er windet sich weiter und weiter. Habe ich mich verlaufen? Endlich kommt ein Gitter. Dann ein Kiesweg, er macht einen Bogen um eine Wiese. Und dahinter ein altes Haus mit Moos an den Mauern. Kein Licht, kein Laut, nur der Regen auf den Blättern. Da öffnet sich langsam die Haustür.",
  "sternzeit": null,
  "schritte": [
@@ -103,5 +103,5 @@
   "titel": "Moos",
   "text": "Moos hat keine echten Wurzeln. Es trinkt mit seinen Blättchen und mag es feucht und schattig. Ein Moospolster kann viel mehr Wasser aufsaugen, als es selbst wiegt."
  },
- "bildLoesung": "buecher/jane-eyre/bilder/je14_03b_ein-mann-im-regen.svg"
+ "bildLoesung": "buecher/jane-eyre/bilder/je14_03b_ein-mann-im-regen.webp"
 }

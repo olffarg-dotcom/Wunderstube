@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Der zerrissene Schleier",
  "buch": "Jane Eyre (Charlotte Brontë)",
- "bild": "buecher/jane-eyre/bilder/je10_02_der-zerrissene-schleier.svg",
+ "bild": "buecher/jane-eyre/bilder/je10_02_der-zerrissene-schleier.webp",
  "szene": "„Ich bin von einem Licht aufgewacht“, erzähle ich ihm. „Am Schrank stand eine Frau mit einer Kerze. Sie war groß und hatte langes, dunkles Haar. Es war nicht Sophie und nicht Leah und auch nicht Grace Poole. Ich hatte sie noch nie gesehen! Sie nahm meinen Hochzeitsschleier und setzte ihn auf. Dann schaute sie in den Spiegel. Sie riss ihn mitten durch und trat darauf. Danach sah sie aus dem Fenster und ging zur Tür. An meinem Bett blieb sie stehen und blies die Kerze aus. Mir wurde schwarz vor Augen.“",
  "sternzeit": null,
  "schritte": [
@@ -42,5 +42,5 @@
   "titel": "Hochzeit in Weiß",
   "text": "Früher heirateten Frauen einfach in ihrem besten Kleid, egal in welcher Farbe. Weiß wurde erst nach 1840 richtig beliebt, als Königin Victoria in Weiß heiratete."
  },
- "bildLoesung": "buecher/jane-eyre/bilder/je10_02b_auf-dem-teppich.svg"
+ "bildLoesung": "buecher/jane-eyre/bilder/je10_02b_auf-dem-teppich.webp"
 }

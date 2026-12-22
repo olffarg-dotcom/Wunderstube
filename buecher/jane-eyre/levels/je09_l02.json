@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Bleiben oder gehen?",
  "buch": "Jane Eyre (Charlotte Brontë)",
- "bild": "buecher/jane-eyre/bilder/je09_02_bleiben-oder-gehen.svg",
+ "bild": "buecher/jane-eyre/bilder/je09_02_bleiben-oder-gehen.webp",
  "szene": "Wir sitzen auf der Bank unter der Kastanie. Ich soll nach Irland, sagt er, zu fünf Schwestern. Irland ist so weit weg! Weit weg von ihm. Ich fange an zu weinen und kann nicht mehr still sein. Bleiben und zusehen, wie er Blanche heiratet? Niemals! Ich bin arm und klein, aber ich bin keine Maschine. Ich habe ein Herz wie er. Da sagt er: „Dich will ich heiraten, Jane, nicht Blanche!“ Macht er sich lustig? Ich will sein Gesicht im Mondlicht sehen. Wenn er es ernst meint, sage ich Ja.",
  "sternzeit": null,
  "schritte": [
@@ -86,5 +86,5 @@
   "titel": "Gleich viel wert",
   "text": "Jane sagt einem reichen Mann, dass sie als Mensch genauso viel zählt wie er. 1847 war das kühn. Frauen durften damals nicht wählen, und was sie besaßen, gehörte nach der Hochzeit meist ihrem Mann."
  },
- "bildLoesung": "buecher/jane-eyre/bilder/je09_02b_durch-den-regen.svg"
+ "bildLoesung": "buecher/jane-eyre/bilder/je09_02b_durch-den-regen.webp"
 }

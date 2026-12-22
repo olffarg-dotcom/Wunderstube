@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Ein Fremder aus Westindien",
  "buch": "Jane Eyre (Charlotte Brontë)",
- "bild": "buecher/jane-eyre/bilder/je07_01_ein-fremder-aus-westindien.svg",
+ "bild": "buecher/jane-eyre/bilder/je07_01_ein-fremder-aus-westindien.webp",
  "szene": "Mr. Rochester ist für einen Tag weggeritten, und ohne ihn langweilen sich alle. Es regnet. Da rollt eine Kutsche vor! „Er kommt!“, ruft Adele. Doch heraus steigt ein großer, blasser Fremder. „Ich bin ein alter Freund von Mr. Rochester“, sagt er höflich. „Ich warte hier auf ihn.“ Er rückt dicht ans Feuer und behält sogar den Mantel an, so sehr friert er. Sein Name ist Mr. Mason, höre ich, und er kommt aus Jamaika. Dort ist es immer heiß. Mr. Rochester war früher auch dort? Davon hat er mir nie erzählt.",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Jamaika",
   "text": "Jamaika ist eine Insel in der Karibik und war lange eine britische Kolonie. Auf den Zuckerfeldern mussten Menschen aus Afrika als Sklaven arbeiten. Viele reiche Engländer lebten davon. Seit 1962 ist Jamaika unabhängig."
  },
- "bildLoesung": "buecher/jane-eyre/bilder/je07_01b_die-nachricht-des-dieners.svg"
+ "bildLoesung": "buecher/jane-eyre/bilder/je07_01b_die-nachricht-des-dieners.webp"
 }

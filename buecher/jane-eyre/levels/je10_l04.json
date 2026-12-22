@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Einspruch!",
  "buch": "Jane Eyre (Charlotte Brontë)",
- "bild": "buecher/jane-eyre/bilder/je10_04_einspruch.svg",
+ "bild": "buecher/jane-eyre/bilder/je10_04_einspruch.webp",
  "szene": "„Kennt jemand einen Grund, warum die beiden nicht heiraten dürfen?“, fragt der Pfarrer. Das fragt man immer, und nie sagt jemand etwas. Doch heute ruft eine Stimme: „Ja! Diese Hochzeit darf nicht sein.“ Es ist Mr. Briggs, ein Anwalt aus London. „Mr. Rochester hat schon eine Frau. Er hat sie vor fünfzehn Jahren auf Jamaika geheiratet: Bertha Mason.“ Dann tritt der zweite Fremde aus dem Schatten. Es ist Mr. Mason! „Sie ist meine Schwester“, sagt er leise. „Und sie lebt, in Thornfield-Hall.“ Lange schweigt Mr. Rochester. „Es ist wahr“, sagt er dann.",
  "sternzeit": null,
  "schritte": [
@@ -148,5 +148,5 @@
   "titel": "Woher wusste er es?",
   "text": "Jane hatte ihrem Onkel auf Madeira von der Hochzeit geschrieben. Zufällig war Mr. Mason gerade bei ihm zu Besuch! So kam alles heraus. Janes eigener Brief hat sie also gerettet. Das steht so im Buch."
  },
- "bildLoesung": "buecher/jane-eyre/bilder/je10_04b_mr-mason-tritt-vor.svg"
+ "bildLoesung": "buecher/jane-eyre/bilder/je10_04b_mr-mason-tritt-vor.webp"
 }

@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Das Geheimnis im dritten Stock",
  "buch": "Jane Eyre (Charlotte Brontë)",
- "bild": "buecher/jane-eyre/bilder/je10_05_das-geheimnis-im-dritten-stock.svg",
+ "bild": "buecher/jane-eyre/bilder/je10_05_das-geheimnis-im-dritten-stock.webp",
  "szene": "Hinter dem Wandteppich im dritten Stock ist die zweite Tür. In dem Zimmer dahinter gibt es kein Fenster. Eine Lampe hängt an der Decke, und Grace Poole kocht am Feuer. Hinten im Schatten geht eine Frau mit langem grauem Haar ruhelos hin und her. Das ist Bertha. Sie ist seit vielen Jahren schwer krank im Kopf. Auf einmal verstehe ich alles! Grace hat nie so schaurig gelacht. Sie ist die Pflegerin. Bertha hat gelacht. Sie hat das Feuer gelegt und den Schleier zerrissen. Und Grace bekommt so viel Lohn, damit sie aufpasst und schweigt.",
  "sternzeit": null,
  "schritte": [
@@ -96,5 +96,5 @@
   "titel": "Krank, nicht böse",
   "text": "Manche Krankheiten verändern das Denken und Fühlen. Früher sperrte man solche Menschen oft weg. Heute gibt es Ärzte, Kliniken und Medikamente. 1966 schrieb Jean Rhys einen Roman, in dem Bertha ihre eigene Geschichte erzählt."
  },
- "bildLoesung": "buecher/jane-eyre/bilder/je10_05b_das-weisse-kleid.svg"
+ "bildLoesung": "buecher/jane-eyre/bilder/je10_05b_das-weisse-kleid.webp"
 }

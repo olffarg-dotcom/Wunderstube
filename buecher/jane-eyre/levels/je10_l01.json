@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Der gespaltene Baum",
  "buch": "Jane Eyre (Charlotte Brontë)",
- "bild": "buecher/jane-eyre/bilder/je10_01_der-gespaltene-baum.svg",
+ "bild": "buecher/jane-eyre/bilder/je10_01_der-gespaltene-baum.webp",
  "szene": "Morgen ist meine Hochzeit. Meine Koffer sind gepackt. Aber ich habe Angst und halte es drinnen nicht aus. Mr. Rochester ist noch nicht zurück, und es stürmt. Im Garten stehe ich vor der alten Kastanie. Der Blitz hat sie in zwei Hälften gespalten, doch unten halten die Wurzeln sie zusammen. „Gut, dass ihr euch nicht loslasst“, sage ich zu dem Baum. Durch den Spalt sehe ich den Mond, rot wie Blut. Im Gras liegen Äpfel, die der Wind abgerissen hat. Ich laufe zum Parktor. Da, Hufschläge! Vorneweg rennt Pilot.",
  "sternzeit": null,
  "schritte": [
@@ -16,37 +16,95 @@
     {
      "id": "z1",
      "name": "Gespaltener Baum",
-     "x": 34,
-     "y": 46,
-     "r": 15
+     "x": 44.0,
+     "y": 60.6,
+     "r": 14.0,
+     "flaechen": [
+      {
+       "x": 30,
+       "y": 41.3,
+       "w": 28,
+       "h": 38.7
+      },
+      {
+       "x": 62,
+       "y": 30,
+       "w": 38,
+       "h": 17
+      },
+      {
+       "x": 0,
+       "y": 0,
+       "w": 70,
+       "h": 26
+      }
+     ]
     },
     {
      "id": "z2",
      "name": "Roter Mond",
-     "x": 38,
-     "y": 20,
-     "r": 8
+     "x": 48.0,
+     "y": 33.9,
+     "r": 12.0,
+     "flaechen": [
+      {
+       "x": 36,
+       "y": 27,
+       "w": 24,
+       "h": 13.8
+      }
+     ]
     },
     {
      "id": "z3",
      "name": "Äpfel im Gras",
-     "x": 24,
-     "y": 86,
-     "r": 9
+     "x": 48.4,
+     "y": 93.0,
+     "r": 11.4,
+     "flaechen": [
+      {
+       "x": 37,
+       "y": 86,
+       "w": 22.8,
+       "h": 14
+      },
+      {
+       "x": 60,
+       "y": 90.7,
+       "w": 4,
+       "h": 9.3
+      }
+     ]
     },
     {
      "id": "z4",
      "name": "Parktor",
-     "x": 84,
-     "y": 48,
-     "r": 11
+     "x": 81.5,
+     "y": 61.5,
+     "r": 17.8,
+     "flaechen": [
+      {
+       "x": 63,
+       "y": 51.5,
+       "w": 37,
+       "h": 20.0
+      }
+     ]
     },
     {
      "id": "z5",
      "name": "Hund Pilot",
-     "x": 66,
-     "y": 78,
-     "r": 9
+     "x": 77.5,
+     "y": 81.4,
+     "r": 16.3,
+     "flaechen": [
+      {
+       "x": 60,
+       "y": 72.2,
+       "w": 35,
+       "h": 18.3
+      }
+     ]
     }
    ],
    "stoerer": [],
@@ -69,5 +127,5 @@
   "titel": "Blitz und Baum",
   "text": "Ein Blitz ist heißer als die Oberfläche der Sonne. Das Wasser im Baum verdampft schlagartig und sprengt das Holz. Stell dich bei Gewitter deshalb nie unter einen Baum!"
  },
- "bildLoesung": "buecher/jane-eyre/bilder/je10_01b_auf-dem-pferd.svg"
+ "bildLoesung": "buecher/jane-eyre/bilder/je10_01b_auf-dem-pferd.webp"
 }

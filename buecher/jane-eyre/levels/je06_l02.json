@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Zwei Porträts",
  "buch": "Jane Eyre (Charlotte Brontë)",
- "bild": "buecher/jane-eyre/bilder/je06_02_zwei-portraets.svg",
+ "bild": "buecher/jane-eyre/bilder/je06_02_zwei-portraets.webp",
  "szene": "Mr. Rochester ist auf einem Fest, zehn Meilen hinter Millcote. „Dort ist auch Blanche Ingram“, schwärmt Mrs. Fairfax. „Sie ist groß und hat schwarze Locken und große dunkle Augen. Sie trägt feinen Schmuck und singt herrlich.“ Es gibt mir einen Stich. Habe ich etwa gedacht, dass er mich mag? Ich bin streng mit mir. Mit Kreide male ich mich, so wie ich bin: klein, schlichtes Haar, einfaches Kleid. Dann male ich Blanche mit den schönsten Farben auf eine kleine Platte aus Elfenbein. So, Jane, das schaust du an, wenn du wieder träumst!",
  "sternzeit": null,
  "schritte": [
@@ -96,5 +96,5 @@
   "titel": "Elfenbein",
   "text": "Kleine Porträts malte man früher auf dünne Scheiben aus Elfenbein. Das kommt von den Stoßzähnen der Elefanten. Heute ist der Handel damit fast überall verboten, damit die Tiere geschützt sind."
  },
- "bildLoesung": "buecher/jane-eyre/bilder/je06_02b_adele-bewundert-das-bild.svg"
+ "bildLoesung": "buecher/jane-eyre/bilder/je06_02b_adele-bewundert-das-bild.webp"
 }

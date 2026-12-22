@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Jane gegen ihr eigenes Herz",
  "buch": "Jane Eyre (Charlotte Brontë)",
- "bild": "buecher/jane-eyre/bilder/je11_02_jane-gegen-ihr-herz.svg",
+ "bild": "buecher/jane-eyre/bilder/je11_02_jane-gegen-ihr-herz.webp",
  "szene": "„Bleib bei mir!“, bittet Mr. Rochester. Mein Herz schlägt für ihn und schreit: Bleib doch! Aber ich denke nach. Er hat eine Frau, und sie lebt. Wenn ich mitgehe, muss ich jeden Tag lügen. „Wen auf der Welt kümmert es, was du tust?“, flüstert es in mir. Du hast keine Familie, keinen, dem es wehtut. Da weiß ich plötzlich die Antwort: Mich kümmert es! Ich achte mich selbst. Regeln sind nicht nur für leichte Tage da. Gerade wenn es schwer wird, müssen sie halten. „Dann soll ich allein und unglücklich sein?“, ruft er. Ich wünsche ihm Frieden, aber ich muss gehen.",
  "sternzeit": null,
  "schritte": [
@@ -86,5 +86,5 @@
   "titel": "Verheiratet für immer",
   "text": "Heute kann man sich scheiden lassen. In England brauchte man dafür damals ein eigenes Gesetz des Parlaments. Das war sehr teuer, und wenn die Ehefrau krank war, half es gar nichts."
  },
- "bildLoesung": "buecher/jane-eyre/bilder/je11_02b_der-abschied.svg"
+ "bildLoesung": "buecher/jane-eyre/bilder/je11_02b_der-abschied.webp"
 }

@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Johannisabend im Garten",
  "buch": "Jane Eyre (Charlotte Brontë)",
- "bild": "buecher/jane-eyre/bilder/je09_01_johannisabend-im-garten.svg",
+ "bild": "buecher/jane-eyre/bilder/je09_01_johannisabend-im-garten.webp",
  "szene": "Es ist Johannisabend, mitten im Sommer. Adele schläft schon, sie hat den ganzen Tag Erdbeeren gesucht. Ich gehe in den Obstgarten. Alles duftet, und der erste Stern steht am Himmel. Da rieche ich Zigarrenrauch: Mr. Rochester! Ich verstecke mich im Schatten. Er hebt einen Zweig mit dicken Stachelbeeren hoch. Er pflückt eine reife Kirsche. Ein großer Nachtfalter landet vor seinen Füßen. Er dreht mir den Rücken zu. Jetzt schnell vorbei! „Jane“, sagt er, ohne sich umzudrehen, „kommen Sie und sehen Sie sich diesen Falter an.“",
  "sternzeit": null,
  "schritte": [
@@ -16,37 +16,95 @@
     {
      "id": "z1",
      "name": "Erster Stern",
-     "x": 68,
-     "y": 10,
-     "r": 7
+     "x": 11.5,
+     "y": 4.0,
+     "r": 5.5,
+     "flaechen": [
+      {
+       "x": 6,
+       "y": 0,
+       "w": 11,
+       "h": 8
+      }
+     ]
     },
     {
      "id": "z2",
      "name": "Stachelbeeren",
-     "x": 18,
-     "y": 60,
-     "r": 9
+     "x": 52.0,
+     "y": 75.0,
+     "r": 11.0,
+     "flaechen": [
+      {
+       "x": 41,
+       "y": 62,
+       "w": 22,
+       "h": 26
+      },
+      {
+       "x": 63.5,
+       "y": 77,
+       "w": 8.5,
+       "h": 7
+      }
+     ]
     },
     {
      "id": "z3",
      "name": "Kirschen",
-     "x": 30,
-     "y": 28,
-     "r": 9
+     "x": 10.0,
+     "y": 56.5,
+     "r": 10.0,
+     "flaechen": [
+      {
+       "x": 0,
+       "y": 48,
+       "w": 20,
+       "h": 17
+      },
+      {
+       "x": 0,
+       "y": 20,
+       "w": 28,
+       "h": 21
+      }
+     ]
     },
     {
      "id": "z4",
      "name": "Nachtfalter",
-     "x": 54,
-     "y": 82,
-     "r": 8
+     "x": 17.5,
+     "y": 92.0,
+     "r": 8.9,
+     "flaechen": [
+      {
+       "x": 5,
+       "y": 87,
+       "w": 25,
+       "h": 10
+      }
+     ]
     },
     {
      "id": "z5",
      "name": "Alte Kastanie mit Bank",
-     "x": 80,
-     "y": 44,
-     "r": 14
+     "x": 80.0,
+     "y": 23.0,
+     "r": 20.0,
+     "flaechen": [
+      {
+       "x": 60,
+       "y": 0,
+       "w": 40,
+       "h": 46
+      },
+      {
+       "x": 30,
+       "y": 0,
+       "w": 29,
+       "h": 18
+      }
+     ]
     }
    ],
    "stoerer": [],
@@ -69,5 +127,5 @@
   "titel": "Johannisabend",
   "text": "Der Johannistag ist der 24. Juni. Um diese Zeit sind die Nächte am kürzesten. In vielen Ländern zündet man am Abend davor Feuer an und feiert. Früher glaubte man, dann seien Elfen unterwegs."
  },
- "bildLoesung": "buecher/jane-eyre/bilder/je09_01b_der-nachtfalter.svg"
+ "bildLoesung": "buecher/jane-eyre/bilder/je09_01b_der-nachtfalter.webp"
 }

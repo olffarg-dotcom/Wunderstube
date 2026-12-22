@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Rosamonds Bild",
  "buch": "Jane Eyre (Charlotte Brontë)",
- "bild": "buecher/jane-eyre/bilder/je12_05_rosamonds-bild.svg",
+ "bild": "buecher/jane-eyre/bilder/je12_05_rosamonds-bild.webp",
  "szene": "Es ist der fünfte November, und ich habe frei. Der Boden ist geschrubbt, der Herd glänzt. Ich sitze mit meiner Palette am Tisch und male Rosamond Oliver. Sie hat mich darum gebeten. Da kommt St. John. Er legt mir ein neues Buch hin. Dann sieht er das Bild. Er kann nicht mehr wegschauen! „Es lächelt“, murmelt er. „Sie mag Sie sehr“, sage ich. „Heiraten Sie sie doch!“ Er zieht seine Taschenuhr heraus und legt sie auf den Tisch. „Reden Sie eine Viertelstunde weiter“, sagt er. „So lange darf ich davon träumen.“",
  "sternzeit": null,
  "schritte": [
@@ -16,37 +16,77 @@
     {
      "id": "z1",
      "name": "Bild von Rosamond",
-     "x": 48,
-     "y": 56,
-     "r": 9
+     "x": 61.0,
+     "y": 55.8,
+     "r": 6.0,
+     "flaechen": [
+      {
+       "x": 55,
+       "y": 52,
+       "w": 12,
+       "h": 7.5
+      }
+     ]
     },
     {
      "id": "z2",
      "name": "Palette",
-     "x": 24,
-     "y": 72,
-     "r": 9
+     "x": 77.6,
+     "y": 62.8,
+     "r": 4.5,
+     "flaechen": [
+      {
+       "x": 65.5,
+       "y": 60.2,
+       "w": 24.2,
+       "h": 5.1
+      }
+     ]
     },
     {
      "id": "z3",
      "name": "Neues Buch",
-     "x": 74,
-     "y": 74,
-     "r": 8
+     "x": 89.2,
+     "y": 57.5,
+     "r": 4.1,
+     "flaechen": [
+      {
+       "x": 79.5,
+       "y": 55.2,
+       "w": 19.5,
+       "h": 4.6
+      }
+     ]
     },
     {
      "id": "z4",
      "name": "Taschenuhr",
-     "x": 54,
-     "y": 80,
-     "r": 6
+     "x": 95.1,
+     "y": 63.6,
+     "r": 4.9,
+     "flaechen": [
+      {
+       "x": 90.2,
+       "y": 60.2,
+       "w": 9.8,
+       "h": 6.8
+      }
+     ]
     },
     {
      "id": "z5",
      "name": "Glänzender Herd",
-     "x": 82,
-     "y": 40,
-     "r": 12
+     "x": 94.0,
+     "y": 45.9,
+     "r": 6.0,
+     "flaechen": [
+      {
+       "x": 88,
+       "y": 37,
+       "w": 12,
+       "h": 17.8
+      }
+     ]
     }
    ],
    "stoerer": [],
@@ -69,5 +109,5 @@
   "titel": "Der fünfte November",
   "text": "An diesem Tag feiert man in England die Guy-Fawkes-Nacht mit Feuern und Feuerwerk. 1605 wollte Guy Fawkes das Parlament in die Luft sprengen. Der Plan flog rechtzeitig auf."
  },
- "bildLoesung": "buecher/jane-eyre/bilder/je12_05b_die-uhr-ist-abgelaufen.svg"
+ "bildLoesung": "buecher/jane-eyre/bilder/je12_05b_die-uhr-ist-abgelaufen.webp"
 }

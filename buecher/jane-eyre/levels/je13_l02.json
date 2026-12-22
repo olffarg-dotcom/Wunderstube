@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Zwanzigtausend Pfund",
  "buch": "Jane Eyre (Charlotte Brontë)",
- "bild": "buecher/jane-eyre/bilder/je13_02_zwanzigtausend-pfund.svg",
+ "bild": "buecher/jane-eyre/bilder/je13_02_zwanzigtausend-pfund.webp",
  "szene": "„Ihr Onkel John Eyre auf Madeira ist tot“, sagt St. John. „Er hat Ihnen alles vererbt. Sie sind reich! Es sind zwanzigtausend Pfund.“ Mir bleibt die Luft weg. Dann frage ich: „Aber warum hat der Anwalt Ihnen geschrieben?“ Er will nicht antworten. Ich stelle mich vor die Tür. „Na gut“, sagt er. „Meine Mutter hieß auch Eyre. Sie war die Schwester Ihres Vaters.“ Also sind St. John, Diana und Mary meine Cousins! Das macht mich froher als alles Geld. Ich weiß sofort, was ich tue. Wir sind vier, und wir teilen ganz gerecht. Jeder bekommt gleich viel.",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Wie viel ist das?",
   "text": "Als Lehrerin verdiente Jane dreißig Pfund im Jahr. Für zwanzigtausend Pfund hätte sie über sechshundert Jahre arbeiten müssen. Rechne nach: 20.000 geteilt durch 30. Die Zahlen stehen im Buch, die Rechnung ist"
  },
- "bildLoesung": "buecher/jane-eyre/bilder/je13_02b_gerecht-geteilt.svg"
+ "bildLoesung": "buecher/jane-eyre/bilder/je13_02b_gerecht-geteilt.webp"
 }

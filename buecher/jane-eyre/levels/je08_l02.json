@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Zwei ungleiche Schwestern",
  "buch": "Jane Eyre (Charlotte Brontë)",
- "bild": "buecher/jane-eyre/bilder/je08_02_zwei-ungleiche-schwestern.svg",
+ "bild": "buecher/jane-eyre/bilder/je08_02_zwei-ungleiche-schwestern.webp",
  "szene": "Bessie drückt mich fest und kocht mir Tee wie früher. Dann gehe ich ins Herrenhaus. Meine Cousinen begrüßen mich kühl. Eliza ist lang und dünn und trägt ein glattes schwarzes Kleid mit einem Kreuz. Sie hat für jede Stunde einen Plan, steht früh auf und spart. Georgiana ist rund, blond und hübsch. Den ganzen Tag liegt sie auf dem Sofa und liest Romane. Am liebsten redet sie von den Festen in London. Miteinander sprechen die beiden fast nie. Früher hätte mich ihr Spott gekränkt. Jetzt merke ich: Es macht mir nichts mehr aus!",
  "sternzeit": null,
  "schritte": [
@@ -96,5 +96,5 @@
   "titel": "Zwei Arten zu leben",
   "text": "Jane findet, dass beiden etwas fehlt. Eliza hat viel Verstand, aber kaum Gefühl. Georgiana hat viel Gefühl, denkt aber nur an sich. Am besten ist beides zusammen. Der Gedanke steht im Buch."
  },
- "bildLoesung": "buecher/jane-eyre/bilder/je08_02b_das-gezeichnete-gesicht.svg"
+ "bildLoesung": "buecher/jane-eyre/bilder/je08_02b_das-gezeichnete-gesicht.webp"
 }

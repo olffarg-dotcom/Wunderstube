@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Ein Licht in der Nacht",
  "buch": "Jane Eyre (Charlotte Brontë)",
- "bild": "buecher/jane-eyre/bilder/je11_05_ein-licht-in-der-nacht.svg",
+ "bild": "buecher/jane-eyre/bilder/je11_05_ein-licht-in-der-nacht.webp",
  "szene": "Es regnet und ist fast Nacht. Ich bin müde bis in die Knochen. Da leuchtet weit weg im Moor ein Licht! Ist es ein Irrlicht? Nein, es bleibt ganz still stehen. Also gehe ich darauf zu. Erst über den Hügel, dann durch den Sumpf. Zweimal falle ich hin, und zweimal stehe ich wieder auf. Danach kommt ein heller Weg. Er führt zu ein paar Tannen und einer niedrigen Mauer. Ich taste mich weiter, finde eine Pforte und stehe vor einem langen, niedrigen Haus. Das Licht kommt aus einem kleinen Fenster, halb versteckt hinter Efeu.",
  "sternzeit": null,
  "schritte": [
@@ -103,5 +103,5 @@
   "titel": "Irrlichter",
   "text": "Früher erzählte man, im Moor würden Geister mit Lampen die Menschen in die Irre führen. Vielleicht war es Gas aus dem Sumpf, das kurz aufleuchtet. Ganz sicher weiß man es bis heute nicht."
  },
- "bildLoesung": "buecher/jane-eyre/bilder/je11_05b_durch-das-fenster.svg"
+ "bildLoesung": "buecher/jane-eyre/bilder/je11_05b_durch-das-fenster.webp"
 }

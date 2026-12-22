@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Seide und Edelsteine",
  "buch": "Jane Eyre (Charlotte Brontë)",
- "bild": "buecher/jane-eyre/bilder/je09_03_seide-und-edelsteine.svg",
+ "bild": "buecher/jane-eyre/bilder/je09_03_seide-und-edelsteine.webp",
  "szene": "Am Morgen denke ich: Habe ich das nur geträumt? Nein! Mr. Rochester will in vier Wochen heiraten. Er fährt mit mir einkaufen. Im Seidenladen sucht er rosa Atlas und lila Seide aus. Beim Juwelier will er mir Diamanten kaufen. Mir wird ganz heiß. Ich bin doch keine Puppe! Ich nehme nur schwarzen Stoff und perlgraue Seide. „Ich bleibe Adeles Lehrerin und verdiene mein Geld selbst“, sage ich. „Davon kaufe ich mir meine Kleider.“ Er lacht laut. „Du bist einmalig, Jane!“",
  "sternzeit": null,
  "schritte": [
@@ -96,5 +96,5 @@
   "titel": "Atlas zum Anziehen",
   "text": "Atlas ist nicht nur ein Buch mit Landkarten. So heißt auch ein Stoff, der auf einer Seite stark glänzt, oft aus Seide. Man nennt ihn auch Satin."
  },
- "bildLoesung": "buecher/jane-eyre/bilder/je09_03b_brief-nach-madeira.svg"
+ "bildLoesung": "buecher/jane-eyre/bilder/je09_03b_brief-nach-madeira.webp"
 }

@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Die Gäste kommen",
  "buch": "Jane Eyre (Charlotte Brontë)",
- "bild": "buecher/jane-eyre/bilder/je06_04_die-gaeste-kommen.svg",
+ "bild": "buecher/jane-eyre/bilder/je06_04_die-gaeste-kommen.webp",
  "szene": "Heute Abend müssen Adele und ich in den Salon. Ich setze mich ans Fenster, halb hinter den Vorhang, und stricke. Der große Kronleuchter funkelt, überall stehen Vasen mit Blumen. Da rauschen acht Damen herein wie ein Schwarm weißer Vögel. Lady Ingram trägt einen Turban wie eine Königin. Blanche sieht genau so aus wie auf meinem Bild, nur ohne Freundlichkeit im Blick. „Was für eine kleine Puppe!“, spottet sie über Adele. Dann reden sie über Lehrerinnen, laut genug für mich. „Eine Plage!“, sagt Blanche und setzt sich ans Klavier.",
  "sternzeit": null,
  "schritte": [
@@ -16,37 +16,83 @@
     {
      "id": "z1",
      "name": "Kronleuchter",
-     "x": 50,
-     "y": 14,
-     "r": 12
+     "x": 66.5,
+     "y": 16.0,
+     "r": 18.5,
+     "flaechen": [
+      {
+       "x": 48,
+       "y": 3,
+       "w": 37,
+       "h": 26
+      }
+     ]
     },
     {
      "id": "z2",
      "name": "Vase mit Blumen",
-     "x": 18,
-     "y": 56,
-     "r": 9
+     "x": 67.0,
+     "y": 61.5,
+     "r": 9.0,
+     "flaechen": [
+      {
+       "x": 58,
+       "y": 54,
+       "w": 18,
+       "h": 15
+      }
+     ]
     },
     {
      "id": "z3",
      "name": "Lady Ingrams Turban",
-     "x": 62,
-     "y": 40,
-     "r": 7
+     "x": 95.8,
+     "y": 44.5,
+     "r": 4.2,
+     "flaechen": [
+      {
+       "x": 91.5,
+       "y": 41.5,
+       "w": 8.5,
+       "h": 6.0
+      }
+     ]
     },
     {
      "id": "z4",
      "name": "Klavier",
-     "x": 82,
-     "y": 62,
-     "r": 12
+     "x": 81.5,
+     "y": 45.6,
+     "r": 9.5,
+     "flaechen": [
+      {
+       "x": 72,
+       "y": 38,
+       "w": 19,
+       "h": 15.3
+      },
+      {
+       "x": 76.5,
+       "y": 53.8,
+       "w": 11.5,
+       "h": 11.2
+      }
+     ]
     },
     {
      "id": "z5",
      "name": "Jane hinter dem Vorhang",
-     "x": 12,
-     "y": 34,
-     "r": 9
+     "x": 9.5,
+     "y": 60.0,
+     "r": 9.5,
+     "flaechen": [
+      {
+       "x": 0,
+       "y": 45,
+       "w": 19,
+       "h": 30
+      }
+     ]
     }
    ],
    "stoerer": [],
@@ -69,5 +115,5 @@
   "titel": "Zwischen den Stühlen",
   "text": "Eine Gouvernante war zu gebildet für die Küche und zu arm für den Salon. Oft gehörte sie nirgends dazu. Charlotte Brontë hatte genau das selbst erlebt."
  },
- "bildLoesung": "buecher/jane-eyre/bilder/je06_04b_an-der-treppe.svg"
+ "bildLoesung": "buecher/jane-eyre/bilder/je06_04b_an-der-treppe.webp"
 }

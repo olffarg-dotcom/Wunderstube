@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Hannah an der Tür",
  "buch": "Jane Eyre (Charlotte Brontë)",
- "bild": "buecher/jane-eyre/bilder/je12_01_hannah-an-der-tuer.svg",
+ "bild": "buecher/jane-eyre/bilder/je12_01_hannah-an-der-tuer.webp",
  "szene": "Ich klopfe. Die alte Hannah macht auf und hält mir ihre Kerze ins Gesicht. „Bitte, darf ich im Stall schlafen?“, frage ich. „Und haben Sie ein Stück Brot?“ Sie schaut misstrauisch. „Hier ist ein Penny, und jetzt fort! Am Ende warten draußen noch Einbrecher.“ Einen Penny kann ich nicht essen! Aber die Tür ist schon zu, und der Riegel schnappt. Ich sinke auf die nassen Stufen. „Nun kann ich nur noch sterben“, sage ich laut. Da antwortet eine Stimme aus dem Dunkeln. Es ist St. John Rivers, der Herr des Hauses. Er hat alles gehört.",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Pfennig oder Penny?",
   "text": "Die alte Übersetzung macht aus dem englischen Penny einen Pfennig, damit deutsche Leser ihn kannten. Zwölf Pennys waren damals ein Schilling."
  },
- "bildLoesung": "buecher/jane-eyre/bilder/je12_01b_brot-und-milch.svg"
+ "bildLoesung": "buecher/jane-eyre/bilder/je12_01b_brot-und-milch.webp"
 }

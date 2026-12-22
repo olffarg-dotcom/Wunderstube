@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Was aus allen wurde",
  "buch": "Jane Eyre (Charlotte Brontë)",
- "bild": "buecher/jane-eyre/bilder/je14_05_was-aus-allen-wurde.svg",
+ "bild": "buecher/jane-eyre/bilder/je14_05_was-aus-allen-wurde.webp",
  "szene": "Liebe Leserin, lieber Leser, ich habe ihn geheiratet! Es war eine ganz stille Hochzeit. Zehn Jahre ist das jetzt her. Nach zwei Jahren fragte er plötzlich: „Jane, hast du ein blaues Kleid an?“ Er konnte auf einem Auge wieder sehen! Als wir einen Sohn bekamen, sah er, dass der Kleine seine schwarzen Augen hat. Diana und Mary sind auch verheiratet. Jedes Jahr kommt eine von ihnen zu Besuch. St. John ist nach Indien gegangen. Er blieb allein und arbeitet dort ohne Pause. Manchmal schreibt er mir einen Brief. Und Adele wohnt ganz in der Nähe.",
  "sternzeit": null,
  "schritte": [
@@ -100,5 +100,5 @@
   "titel": "Die Frau hinter dem Buch",
   "text": "„Jane Eyre“ erschien 1847. Auf dem Umschlag stand der Name Currer Bell. Dahinter versteckte sich Charlotte Brontë, eine Pfarrerstochter aus Yorkshire. Als Kind war sie selbst auf einer strengen Schule wie Lowood. Auch ihre Schwestern Emily und Anne schrieben Romane."
  },
- "bildLoesung": "buecher/jane-eyre/bilder/je14_05b_hand-in-hand.svg"
+ "bildLoesung": "buecher/jane-eyre/bilder/je14_05b_hand-in-hand.webp"
 }

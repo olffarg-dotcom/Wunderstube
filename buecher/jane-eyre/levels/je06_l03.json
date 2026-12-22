@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Das Haus wird herausgeputzt",
  "buch": "Jane Eyre (Charlotte Brontë)",
- "bild": "buecher/jane-eyre/bilder/je06_03_das-haus-wird-herausgeputzt.svg",
+ "bild": "buecher/jane-eyre/bilder/je06_03_das-haus-wird-herausgeputzt.webp",
  "szene": "Endlich kommt ein Brief: In drei Tagen kehrt Mr. Rochester heim, und zwar mit vielen Gästen! Nun wird geputzt wie noch nie. Zuerst werden die Teppiche geklopft und die Spiegel poliert. Ich helfe in der Küche und lerne, Pudding zu kochen. Am Mittwochabend ist alles fertig. Am Donnerstag stehen überall frische Blumen. Mrs. Fairfax zieht ihr bestes schwarzes Kleid an. Es wird sechs, und noch ist keiner da. „Sie kommen!“, ruft John vom Tor. Vier Reiter sprengen den Weg herauf. Zuletzt rollen zwei offene Wagen vor.",
  "sternzeit": null,
  "schritte": [
@@ -88,5 +88,5 @@
   "titel": "Viele Hände",
   "text": "In einem großen Herrenhaus arbeiteten oft mehr Diener, als Herrschaften darin wohnten. Es gab kein fließendes Wasser und keinen Strom. Jeder Eimer wurde getragen, jede Kerze einzeln angezündet."
  },
- "bildLoesung": "buecher/jane-eyre/bilder/je06_03b_die-gaeste-reiten-ein.svg"
+ "bildLoesung": "buecher/jane-eyre/bilder/je06_03b_die-gaeste-reiten-ein.webp"
 }

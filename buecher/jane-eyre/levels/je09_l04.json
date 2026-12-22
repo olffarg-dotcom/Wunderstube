@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Adele und der Mond",
  "buch": "Jane Eyre (Charlotte Brontë)",
- "bild": "buecher/jane-eyre/bilder/je09_04_adele-und-der-mond.svg",
+ "bild": "buecher/jane-eyre/bilder/je09_04_adele-und-der-mond.webp",
  "szene": "Adele darf mitfahren und sitzt neben mir in der Kutsche. „Muss ich in die Schule, wenn Sie heiraten?“, fragt sie. „Ja“, scherzt Mr. Rochester, „denn ich nehme Mademoiselle mit auf den Mond. Dort wohnen wir in einer Höhle.“ „Und was soll sie da essen?“ „Tag und Nacht sammle ich Manna für sie, das Himmelsbrot.“ „Und wenn ihr Kleid kaputtgeht?“ „Dann schneiden wir eins aus einer rosa Wolke.“ Adele denkt nach. „Sie langweilt sich dort“, sagt sie. „Und zum Mond führt gar keine Straße!“ Da muss ich laut lachen.",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Zum Mond",
   "text": "Adele hat recht, eine Straße gibt es nicht. Aber 1969 landeten zum ersten Mal Menschen auf dem Mond. Sie brauchten vier Tage für den Weg. Rosa Wolken fanden sie keine, denn der Mond hat keine Luft."
  },
- "bildLoesung": "buecher/jane-eyre/bilder/je09_04b_die-geschichte-von-der-fee.svg"
+ "bildLoesung": "buecher/jane-eyre/bilder/je09_04b_die-geschichte-von-der-fee.webp"
 }
