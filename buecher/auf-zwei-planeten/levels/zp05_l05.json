@@ -1,0 +1,85 @@
+{
+ "id": "zp05_l05",
+ "kapitel": 5,
+ "kapitelTitel": "Die Botschaft vom Mars",
+ "level": 5,
+ "titel": "Das heimliche Luftschiff",
+ "buch": "Auf zwei Planeten (Kurd Laßwitz)",
+ "bild": "buecher/auf-zwei-planeten/bilder/zp05_05_das-heimliche-luftschiff.svg",
+ "szene": "Mitten in der Nacht hört Grunthe ein Zischen. Was ist das? Er weckt Saltner. Aus einem leeren Korb und zwei Seilen bauen sie eine Schaukel unter dem Dachfenster und stecken die Köpfe hinaus. Da saust etwas über die Insel! Es hat Flügel und ein Steuer. Mit einem Ruck bleibt es in der Luft stehen, und die Flügel verschwinden. Zwölf Martier sind an Bord. „Ein Luftschiff“, flüstert Grunthe. Damit kommen sie vom Nordpol nach Berlin in sechs Stunden! Das Eis hält die Martier also nicht mehr auf.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was entdecken Grunthe und Saltner?",
+   "frage": "Wie schauen die beiden aus dem Dachfenster?",
+   "optionen": [
+    {
+     "text": "Sie bauen sich eine Schaukel.",
+     "richtig": true
+    },
+    {
+     "text": "Sie steigen auf einen Bären."
+    },
+    {
+     "text": "Sie bohren ein Loch in die Wand."
+    }
+   ],
+   "tipps": [
+    "† Das Fenster ist hoch oben, und sie haben Stricke."
+   ],
+   "notiz": "»Ihr habt gelauscht?«, fragt La. »Gesehen«, sagt Saltner. Er freut sich auf den Mars und hat doch ein komisches Gefühl. »Morgen geht unser Raumschiff nach dem Nu!«, tröstet ihn Se."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was entdecken Grunthe und Saltner?",
+   "frage": "Was passiert, wenn das Luftschiff anhält?",
+   "optionen": [
+    {
+     "text": "Seine Flügel verschwinden.",
+     "richtig": true
+    },
+    {
+     "text": "Es fängt an zu singen."
+    },
+    {
+     "text": "Es fällt ins Meer."
+    }
+   ],
+   "tipps": [
+    "† Schau, was sich am Luftschiff verändert."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was entdecken Grunthe und Saltner?",
+   "frage": "Wie lange braucht es bis Berlin?",
+   "optionen": [
+    {
+     "text": "sechs Stunden",
+     "richtig": true
+    },
+    {
+     "text": "sechs Wochen"
+    },
+    {
+     "text": "ein Jahr"
+    }
+   ],
+   "tipps": [
+    "† Es ist weniger als ein Tag."
+   ]
+  }
+ ],
+ "aufloesung": "Am Morgen kam La. „Einer von euch fährt mit uns zum Mars“, sagte sie, „dann bringen wir den anderen nach Hause.“ Saltner nickte. Genau das wollte er auch vorschlagen! Als Grunthe gepackt hatte, sah Doktor Hil ihm tief in die Augen: „Sie schlafen!“ So merkte er nichts von der Reise. Ein Wölkchen am Himmel, und fort war er. Saltner war jetzt der einzige Europäer am Nordpol.",
+ "belohnung": {
+  "ep": 190,
+  "perlen": 19,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Fliegen vor dem Flugzeug",
+  "text": "1897 gab es noch keine Motorflugzeuge. Otto Lilienthal war mit seinen Gleitern berühmt geworden, doch 1896 stürzte er ab und starb. Der erste Motorflug der Brüder Wright gelang erst 1903. Laßwitz war mit seinem Luftschiff also früh dran."
+ },
+ "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp05_05b_der-einzige-am-nordpol.svg"
+}

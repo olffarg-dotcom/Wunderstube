@@ -1,0 +1,73 @@
+{
+ "id": "zp13_l01",
+ "kapitel": 13,
+ "kapitelTitel": "Las Luftyacht",
+ "level": 1,
+ "titel": "Zwei Martierinnen in Berlin",
+ "buch": "Auf zwei Planeten (Kurd Laßwitz)",
+ "bild": "buecher/auf-zwei-planeten/bilder/zp13_01_zwei-martierinnen-in-berlin.svg",
+ "szene": "Wie ein goldener Pfeil fliegt Las eigenes Luftschiff nach Berlin. Ihr Vater hat es ihr geschenkt. Sie und ihre Freundin Se wollen ausprobieren, wie Menschen leben. Damit niemand sie erkennt, tragen sie riesige Hüte mit Schleiern. In den Hüten steckt ein Schutz gegen die Erdschwere. Wie laut es hier ist! Es klingelt und pfeift. „Was ist das für ein Tier mit einem Menschen obendrauf?“, fragt Se entsetzt. „Ein Pferd“, sagt La. Da scheut das Pferd vor einem Martier mit Glockenhelm und wirft ihn um! Ein Schutzmann eilt herbei. In den Schaufenstern glitzert es.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Finde fünf Dinge im Gewühl von Berlin.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "Zwei Damen mit Riesenhüten",
+     "x": 42,
+     "y": 62,
+     "r": 13
+    },
+    {
+     "id": "z2",
+     "name": "Reiter auf dem Pferd",
+     "x": 70,
+     "y": 44,
+     "r": 10
+    },
+    {
+     "id": "z3",
+     "name": "Martier mit Glockenhelm",
+     "x": 24,
+     "y": 46,
+     "r": 9
+    },
+    {
+     "id": "z4",
+     "name": "Schutzmann",
+     "x": 60,
+     "y": 78,
+     "r": 8
+    },
+    {
+     "id": "z5",
+     "name": "Glitzerndes Schaufenster",
+     "x": 86,
+     "y": 62,
+     "r": 11
+    }
+   ],
+   "stoerer": [],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Hier ist nichts Gesuchtes.",
+   "tipps": [
+    "† Der Glockenhelm macht dem Martier das Gehen leichter. Das Schaufenster ist am Rand der Straße."
+   ],
+   "notiz": "»Ein Paar Geselchte mit Kraut, die wenn i' hätt'«, macht Se Saltner nach. La beißt tapfer hinein: »Ich stelle mir jetzt vor, ein Mensch zu sein!«"
+  }
+ ],
+ "aufloesung": "Im Gasthaus bestellte La Würstchen mit Kraut. Davon hatte Saltner auf dem Mars immer geträumt! Vor allen Leuten nahm sie den Schleier ab und aß. Se schämte sich halb tot. Bei Isma lasen sie dann die Zeitung. La wurde bleich. Saltner wurde gesucht! Mit Luftschiffen wollte man ihn fangen.",
+ "belohnung": {
+  "ep": 285,
+  "perlen": 28,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Hüte wie Wagenräder",
+  "text": "Um 1900 wurden Damenhüte tatsächlich immer größer, mit Federn, Blumen und ganzen Vögeln darauf. Im Theater musste man sie abnehmen, damit die Leute dahinter etwas sehen konnten."
+ },
+ "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp13_01b_wuerstchen-mit-kraut.svg"
+}

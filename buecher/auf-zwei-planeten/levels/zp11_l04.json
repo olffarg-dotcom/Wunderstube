@@ -1,0 +1,100 @@
+{
+ "id": "zp11_l04",
+ "kapitel": 11,
+ "kapitelTitel": "Die Martier kommen",
+ "level": 4,
+ "titel": "Was sich in Europa geändert hat",
+ "buch": "Auf zwei Planeten (Kurd Laßwitz)",
+ "bild": "buecher/auf-zwei-planeten/bilder/zp11_04_was-sich-in-europa-geaendert-hat.svg",
+ "szene": "Torm staunt. Im Gasthaus fragt der Wirt: „Möchten Sie Gewachsenes oder Chemisches?“ Er bringt Kohlenwurst aus der Fabrik, und sie schmeckt sogar! „Früher kam die Wurst vom Metzger“, denkt Torm.† „Und wo sind die Soldaten?“ „Gibt es kaum noch“, sagt der Wirt. „Die Kasernen sind jetzt Schulen. Auch Erwachsene müssen hin, jeden Tag zwei Stunden. Dafür kriegt man Geld!“ Eines Tages waren Luftschiffe über Berlin aufgetaucht. Ein riesiger Magnet zog den Soldaten die Gewehre aus den Händen. Seitdem bestimmen die Martier über Europa.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Was war früher, was ist jetzt? Ordne die Karten zu.",
+   "tafeln": [
+    {
+     "id": "t1",
+     "name": "Früher"
+    },
+    {
+     "id": "t2",
+     "name": "Jetzt"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Kasernen voller Soldaten",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Wurst vom Metzger",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Schule nur für Kinder†.",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Kasernen als Schulen",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Wurst aus der Fabrik",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Geld fürs Lernen",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Soldaten gibt es jetzt kaum noch. Dafür lernen auch die Großen."
+   ],
+   "notiz": "Auf der Speisekarte stehen »Kohlenwurst, Retortenbraten, Mineralbutter, Kunstbrot«. Der Wirt lobt das neue Essen und schwärmt trotzdem: »ein richtiges Rührei, das ist das einzige Erdengut, wovon ich mich nicht trennen kann«."
+  }
+ ],
+ "aufloesung": "Frieden, genug Essen, Schulen für alle: Klang das nicht gut? „Wir sind Kinder geworden, die man erzieht“, sagte Grunthe bitter. Niemand hatte die Menschen gefragt. Und der oberste Lehrer für alle Deutschen, der mächtige Kultor, hieß Ell. Torm konnte in dieser Nacht nicht schlafen.",
+ "belohnung": {
+  "ep": 280,
+  "perlen": 28,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Essen aus der Fabrik",
+  "text": "Fleisch, das nicht vom Tier kommt, gibt es heute wirklich. Forscher lassen es aus wenigen Zellen wachsen. Der erste Burger daraus wurde 2013 gegessen. Er war so teuer wie ein ganzes Haus!"
+ },
+ "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp11_04b_der-luftmagnet.svg"
+}

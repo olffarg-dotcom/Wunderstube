@@ -1,0 +1,92 @@
+{
+ "id": "zp09_l03",
+ "kapitel": 9,
+ "kapitelTitel": "Der Blick in die Vergangenheit",
+ "level": 3,
+ "titel": "Wie das Retrospektiv arbeitet",
+ "buch": "Auf zwei Planeten (Kurd Laßwitz)",
+ "bild": "buecher/auf-zwei-planeten/bilder/zp09_03_wie-das-retrospektiv-arbeitet.svg",
+ "szene": "Die Maschine heißt Retrospektiv. Sie kann in die Vergangenheit schauen! „Wie geht denn das?“, fragt Saltner. La erklärt es ihm. „Wenn unter freiem Himmel etwas passiert, fliegt sein Licht hinaus ins All. Immer weiter, wie die Ringe auf einem Teich.† Unsere Maschine schickt dem Licht einen Strahl nach, der viel, viel schneller ist. Er holt das Licht ein und bringt es zurück. Hier im Haus machen wir es wieder hell, damit man es sieht. Und dann erscheint an der Wand ein Bild.“ Saltner setzt sich. Ihm schwirrt der Kopf.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Wie wird aus altem Licht ein Bild? Ordne die Karten.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Draußen passiert etwas"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Sein Licht fliegt ins All"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Ein schnellerer Strahl fliegt hinterher"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Er holt das Licht ein"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Er bringt es zurück zum Mars"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "An der Wand erscheint das Bild"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Erst muss etwas geschehen. Das Bild an der Wand kommt ganz am Schluss."
+   ],
+   "notiz": "Ell erklärt es so: »daß wir das Licht, welches damals von den Gegenständen ausgestrahlt wurde, auf seinem Laufe durch den Weltraum wieder einholen«. Nur Dinge im Freien und bei Helligkeit lassen sich so ansehen."
+  }
+ ],
+ "aufloesung": "„Medizin“, murmelte Saltner. „Zauberei!“ Aber so einfach war es nicht. Wochenlang rechneten die Gelehrten: Wo stand die Erde an jenem Tag? Wohin war ihr Licht geflogen? Erst im Oktober klappte es. „Kommen Sie, Isma“, rief Ell. „Der Steinturm ist gefunden!“",
+ "belohnung": {
+  "ep": 235,
+  "perlen": 23,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Blick in die Vergangenheit",
+  "text": "Etwas davon stimmt! Licht braucht Zeit. Das Licht der Sonne ist acht Minuten unterwegs, das mancher Sterne Tausende Jahre. Wer zu den Sternen schaut, sieht also Vergangenheit. Überholen kann das Licht aber niemand."
+ },
+ "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp09_03b_der-steinturm-ist-gefunden.svg"
+}

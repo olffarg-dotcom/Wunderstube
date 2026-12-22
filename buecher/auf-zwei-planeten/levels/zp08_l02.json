@@ -1,0 +1,125 @@
+{
+ "id": "zp08_l02",
+ "kapitel": 8,
+ "kapitelTitel": "Auf dem Mars",
+ "level": 2,
+ "titel": "Straßen, die fahren",
+ "buch": "Auf zwei Planeten (Kurd Laßwitz)",
+ "bild": "buecher/auf-zwei-planeten/bilder/zp08_02_strassen-die-fahren.svg",
+ "szene": "Ell holt Isma zu einem Ausflug ab. Sein kleiner Schlitten hat einen Motor unter dem Sitz. Sie gleiten durch einen Wald, dessen Bäume höher sind als Kirchtürme. Arbeiter sägen gerade einen uralten Baum ab. Er fällt nicht um! Ballons heben ihn hoch und tragen ihn davon. Ein kleiner Junge schenkt Isma ein Knäuel Spinnenseide. „Weil du kleine Augen hast“, sagt er mitleidig. Dann kommen sie zur großen Straße. Hier bewegt sich nicht nur der Schlitten, sondern die Straße selbst! Außen läuft sie langsam, in der Mitte rasend schnell. Ell muss einen Streifen nach dem anderen nehmen.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Lenke den Schlitten von Ills Haus zum Museum. Auf die schnelle Mitte kommst du nur Streifen für Streifen.",
+   "breite": 7,
+   "hoehe": 10,
+   "wegpunkte": [
+    {
+     "x": 0,
+     "y": 9,
+     "name": "Ills Haus"
+    },
+    {
+     "x": 1,
+     "y": 7,
+     "name": "Riesenbaum"
+    },
+    {
+     "x": 3,
+     "y": 6,
+     "name": "Langsamer Streifen"
+    },
+    {
+     "x": 4,
+     "y": 4,
+     "name": "Schneller Streifen"
+    },
+    {
+     "x": 2,
+     "y": 2,
+     "name": "Brücke†"
+    },
+    {
+     "x": 5,
+     "y": 0,
+     "name": "Museum"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 2,
+     "y": 7,
+     "kurz": "B",
+     "name": "Abgesperrter Baumstumpf†"
+    },
+    {
+     "x": 2,
+     "y": 6,
+     "kurz": "B",
+     "name": "Abgesperrter Baumstumpf†"
+    },
+    {
+     "x": 3,
+     "y": 7,
+     "kurz": "B",
+     "name": "Abgesperrter Baumstumpf†"
+    },
+    {
+     "x": 0,
+     "y": 2,
+     "kurz": "K",
+     "name": "Kanal†"
+    },
+    {
+     "x": 1,
+     "y": 2,
+     "kurz": "K",
+     "name": "Kanal†"
+    },
+    {
+     "x": 3,
+     "y": 2,
+     "kurz": "K",
+     "name": "Kanal†"
+    },
+    {
+     "x": 4,
+     "y": 2,
+     "kurz": "K",
+     "name": "Kanal†"
+    },
+    {
+     "x": 5,
+     "y": 2,
+     "kurz": "K",
+     "name": "Kanal†"
+    },
+    {
+     "x": 6,
+     "y": 2,
+     "kurz": "K",
+     "name": "Kanal†"
+    }
+   ],
+   "zuglimitPuffer": 3,
+   "rasterHinweis": "† Lage frei gezeichnet",
+   "tipps": [
+    "† Über den Kanal kommst du nur auf der Brücke."
+   ],
+   "minZuege": 20,
+   "notiz": "»Kleine Augen sind traurig, man schenkt ihnen«, erklärt der Junge. Über den Kuchen freut er sich trotzdem: »Diese Sprache verstehen die Kinder aller Planeten.«"
+  }
+ ],
+ "aufloesung": "Mit über zweihundert Kilometern in der Stunde sausten sie dahin, und Isma wurde ein bisschen schwindlig. Dem kleinen Jungen hatte sie ein Stück Kuchen geschenkt. Er gab keine Ruhe, bis auch sie eins hatte. „Große Augen dürfen nicht essen, wenn kleine hungern“, hatte er streng gesagt.",
+ "belohnung": {
+  "ep": 215,
+  "perlen": 21,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Rollende Gehwege",
+  "text": "Laßwitz hat sich das nicht nur ausgedacht. Im Jahr 1893 fuhr auf der Weltausstellung in Chicago der erste rollende Gehweg. Heute findest du sie an Flughäfen, nur viel langsamer."
+ },
+ "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp08_02b_kleine-augen.svg"
+}

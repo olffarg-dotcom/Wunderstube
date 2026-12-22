@@ -1,0 +1,92 @@
+{
+ "id": "zp03_l04",
+ "kapitel": 3,
+ "kapitelTitel": "Zu Gast bei den Numen",
+ "level": 4,
+ "titel": "Jos Abenteuer am Südpol",
+ "buch": "Auf zwei Planeten (Kurd Laßwitz)",
+ "bild": "buecher/auf-zwei-planeten/bilder/zp03_04_jos-abenteuer.svg",
+ "szene": "Jo fährt seit 25 Jahren mit dem Raumschiff. „Erzähl von deiner ersten Erdfahrt!“, bittet La. Jo grinst. „Wir landeten am Südpol, unser Kapitän hieß All. Der Wind trieb das Schiff ab. Da spannten wir ein langes Seil bis zum Pol und zogen uns daran heran. Plötzlich kamen zwei Bären angetrabt! So etwas kannten wir nicht. Einer packte meinen Freund Tam und lief mit ihm davon. All rannte hinterher und schoss. Der Bär fiel um. Aber die Kugel hatte auch unser Seil getroffen! Es riss. Der Sturm trug das Schiff fort, und All blieb mit den anderen im Eis zurück.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Bring Jos Geschichte in die richtige Reihenfolge.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Das Schiff landet am Südpol"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Sie spannen ein langes Seil"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Zwei Bären kommen angetrabt"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Ein Bär schleppt Tam davon"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Kapitän All schießt"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Das Seil reißt und das Schiff fliegt fort"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 3,
+   "tipps": [
+    "† Erst müssen sie landen. Das Seil reißt ganz am Schluss."
+   ],
+   "notiz": "Jo erzählt wie ein alter Seemann. »War damals siebzehn Jahr alt«, fängt er an, und La sagt leise dazu: »Marsjahre«. Ein Marsjahr ist fast doppelt so lang wie unseres. Bei uns wäre Jo also über dreißig gewesen!"
+  }
+ ],
+ "aufloesung": "Im Zimmer war es ganz still. „Habt ihr sie geholt?“, fragte Saltner. „Wir haben es versucht“, sagte Jo. „Nach einer Stunde sahen wir schon das Meer. Wir mussten hinauf in den Weltraum, sonst wäre das Schiff zerbrochen.“ Und Kapitän All? Jo hob die Schultern. Man hat später gesucht. Von All fand man keine Spur.",
+ "belohnung": {
+  "ep": 145,
+  "perlen": 14,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Eisbären am Südpol?",
+  "text": "Hier hat sich Laßwitz geirrt! Eisbären leben nur im Norden. Am Südpol gibt es keine, dort leben an den Küsten Pinguine. 1897 war noch nie jemand am Südpol gewesen. Der erste Mensch kam 1911 dort an."
+ },
+ "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp03_04b_das-seil-reisst.svg"
+}

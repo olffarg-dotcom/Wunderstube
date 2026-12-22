@@ -1,0 +1,107 @@
+{
+ "id": "zp13_l04",
+ "kapitel": 13,
+ "kapitelTitel": "Las Luftyacht",
+ "level": 4,
+ "titel": "Höher als das Kriegsschiff",
+ "buch": "Auf zwei Planeten (Kurd Laßwitz)",
+ "bild": "buecher/auf-zwei-planeten/bilder/zp13_04_hoeher-als-das-kriegsschiff.svg",
+ "szene": "Saltner sitzt in der Falle. Oben auf dem Berg suchen Martier, unten auf der Waldwiese liegt ein Luftschiff. Seine Mutter kann nicht weiter. „Nun ist alles verloren“, denkt er. Da steht jemand vor ihm, unter einem großen Hut. „La!“ Sie fällt ihm um den Hals. „Ich will bei dir bleiben, auf der Erde oder wo du willst.“ Es ist ihr eigenes Schiff! Schnell steigen alle ein. Doch schon rauscht ein Kriegsschiff heran. „Volle Kraft!“, ruft La. Sie schießen senkrecht hinauf, höher als alle Berge. Das Kriegsschiff schraubt sich hinterher.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Flieg mit Las Yacht dem Kriegsschiff davon: erst hoch hinauf, dann nach Westen.",
+   "breite": 7,
+   "hoehe": 10,
+   "wegpunkte": [
+    {
+     "x": 6,
+     "y": 9,
+     "name": "Waldwiese"
+    },
+    {
+     "x": 5,
+     "y": 6,
+     "name": "Wolken"
+    },
+    {
+     "x": 6,
+     "y": 3,
+     "name": "Gipfelhöhe"
+    },
+    {
+     "x": 4,
+     "y": 1,
+     "name": "Dünne Luft"
+    },
+    {
+     "x": 2,
+     "y": 3,
+     "name": "Frankreich"
+    },
+    {
+     "x": 0,
+     "y": 5,
+     "name": "Pyrenäen"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 3,
+     "y": 5,
+     "kurz": "K",
+     "name": "Kriegsschiff†"
+    },
+    {
+     "x": 3,
+     "y": 6,
+     "kurz": "K",
+     "name": "Kriegsschiff†"
+    },
+    {
+     "x": 4,
+     "y": 5,
+     "kurz": "K",
+     "name": "Kriegsschiff†"
+    },
+    {
+     "x": 5,
+     "y": 5,
+     "kurz": "S",
+     "name": "Kleines Suchschiff†"
+    },
+    {
+     "x": 5,
+     "y": 4,
+     "kurz": "S",
+     "name": "Kleines Suchschiff†"
+    },
+    {
+     "x": 5,
+     "y": 3,
+     "kurz": "S",
+     "name": "Kleines Suchschiff†"
+    }
+   ],
+   "zuglimitPuffer": 2,
+   "rasterHinweis": "† Lage frei gezeichnet",
+   "tipps": [
+    "† Steig ganz rechts nach oben. Erst danach geht es nach links."
+   ],
+   "minZuege": 20,
+   "notiz": "»Muß jetzt notwendig auf meine Hochzeitsreise. B'hüt euch Gott«, ruft Saltner seinem Verfolger zu. La flüstert ihm ein geheimes Wort ins Ohr, »was niemand wissen darf, außer uns beiden«."
+  }
+ ],
+ "aufloesung": "Die Yacht war schneller. Hinter ihnen wurde das Kriegsschiff zum Punkt und verschwand. Saltner jodelte vor Glück. „Willst du mich?“, fragte La. „Ich will!“, sagte Saltner. „Ich auch“, sagte La. Mehr brauchte es nicht, nach dem Gesetz des Mars waren sie nun verheiratet. Die Mutter hatte alles verschlafen.",
+ "belohnung": {
+  "ep": 310,
+  "perlen": 31,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Dünne Luft",
+  "text": "Je höher man steigt, desto dünner wird die Luft. In Flugzeugen, die über zehn Kilometer hoch fliegen, muss deshalb Luft in die Kabine gepumpt werden. Dafür bremst dünne Luft weniger, und man ist schneller. Das wusste Laßwitz schon."
+ },
+ "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp13_04b_ich-will.svg"
+}

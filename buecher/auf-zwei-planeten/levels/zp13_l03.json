@@ -1,0 +1,85 @@
+{
+ "id": "zp13_l03",
+ "kapitel": 13,
+ "kapitelTitel": "Las Luftyacht",
+ "level": 3,
+ "titel": "Der Assistent in der Sternwarte",
+ "buch": "Auf zwei Planeten (Kurd Laßwitz)",
+ "bild": "buecher/auf-zwei-planeten/bilder/zp13_03_der-assistent-in-der-sternwarte.svg",
+ "szene": "Spät am Abend empfängt Grunthe die beiden in der Sternwarte. Er lächelt sogar, jedenfalls fast. „Wo ist Saltner?“, fragt La. Er holt eine Karte von den Bergen bei Bozen. „Dort irgendwo. Morgen suchen ihn zwei Luftschiffe.“ La steckt die Karte ein. Am großen Fernrohr arbeitet ein stiller Mann. „Mein Assistent“, sagt Grunthe kurz. Se mustert ihn. Der Mann aus dem Gewitter! Den Kopf kennt sie doch von Ismas Bild. „Frau Torm wäre fast mitgekommen“, sagt sie plötzlich laut. Der Mann beugt sich tief über das Fernrohr. Seine Hand zittert.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was entdeckt Se?",
+   "frage": "Wer ist der stille Assistent?",
+   "optionen": [
+    {
+     "text": "Hugo Torm",
+     "richtig": true
+    },
+    {
+     "text": "Kapitän Keswick"
+    },
+    {
+     "text": "der Wirt aus Friedau"
+    }
+   ],
+   "tipps": [
+    "† Alle suchen ihn."
+   ],
+   "notiz": "Auf Las Karte steht: »Die Pflegerinnen von Ara bringen sich in Erinnerung«. Grunthe versucht freundlich zu sein: »sogar ein Lächeln machte einen Anlauf zum Erscheinen«."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was entdeckt Se?",
+   "frage": "Woran merkt Se es?",
+   "optionen": [
+    {
+     "text": "Seine Hand zittert, als sie Isma erwähnt.",
+     "richtig": true
+    },
+    {
+     "text": "Er trägt ein Namensschild."
+    },
+    {
+     "text": "Er singt ein Lied."
+    }
+   ],
+   "tipps": [
+    "† Schau auf seine Finger."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was entdeckt Se?",
+   "frage": "Was gibt Grunthe La mit?",
+   "optionen": [
+    {
+     "text": "eine Karte von den Bergen",
+     "richtig": true
+    },
+    {
+     "text": "ein Fernrohr"
+    },
+    {
+     "text": "einen Regenschirm"
+    }
+   ],
+   "tipps": [
+    "† La will wissen, wo sie landen kann."
+   ]
+  }
+ ],
+ "aufloesung": "„Warum sagt er seiner Frau nicht, dass er lebt?“, fragte Se. „Das ist unerhört!“ Grunthe wand sich. „Davon verstehe ich nichts“, sagte er. „Das kann man nicht berechnen.“ La und Se schliefen im Luftschiff auf dem Rasen. Noch vor Sonnenaufgang wollten sie aufbrechen, um Saltner zu retten.",
+ "belohnung": {
+  "ep": 300,
+  "perlen": 30,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Numenheit ohne Nume",
+  "text": "Grunthe und Torm haben heimlich einen Bund gegründet. Sein Plan: Die Menschen lernen das Gute von den Martiern und regieren sich trotzdem selbst. Millionen machen mit. Merk dir das gut!"
+ },
+ "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp13_03b_nacht-im-garten.svg"
+}

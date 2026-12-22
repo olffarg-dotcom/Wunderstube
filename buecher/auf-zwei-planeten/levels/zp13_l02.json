@@ -1,0 +1,92 @@
+{
+ "id": "zp13_l02",
+ "kapitel": 13,
+ "kapitelTitel": "Las Luftyacht",
+ "level": 2,
+ "titel": "Gewitter im Wald",
+ "buch": "Auf zwei Planeten (Kurd Laßwitz)",
+ "bild": "buecher/auf-zwei-planeten/bilder/zp13_02_gewitter-im-wald.svg",
+ "szene": "La will zu Grunthe nach Friedau. Er weiß vielleicht, wo Saltner steckt! Isma zeigt den beiden noch den stillen Wald und fliegt dann zurück. La und Se gehen zu Fuß den Berg hinunter. Da grollt es am Himmel. Auf dem Mars gibt es keine Gewitter! Der Wind reißt an den Hüten, ein Blitz zuckt. Se schreit auf. Regen prasselt herunter. Sie rennen in eine kleine Hütte. Ein fremder Mann steht dort und macht ihnen höflich Platz. Se zittert am ganzen Körper. Aber La stellt sich mitten ans offene Fenster.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Wie zieht das Gewitter über den Wald? Ordne die Karten.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "In der Ferne grollt es"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Der Wind reißt an den Hüten"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Ein Blitz zuckt"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Regen prasselt herunter"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Sie rennen in die Hütte"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "La stellt sich ans Fenster"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Erst hört man es nur von fern. Am Fenster steht La erst, als alle im Trockenen sind."
+   ],
+   "notiz": "»Ich will nichts mehr wissen von dieser Erde!«, jammert Se. La aber sagt: »Dieser junge Planet tobt wie ein Jüngling in Launen und Übermut«."
+  }
+ ],
+ "aufloesung": "Direkt vor ihr schlug ein Blitz ein. La blieb stehen. „Ich kann es!“, jubelte sie. „Ich kann auf der Erde leben!“ Der Regen wurde sanfter, und über dem Land leuchtete ein Regenbogen. „Ich liebe die Erde“, sagte La. Se lächelte. „Es wird wohl nicht die ganze Erde sein.“",
+ "belohnung": {
+  "ep": 290,
+  "perlen": 29,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Wie weit ist das Gewitter?",
+  "text": "Zähle die Sekunden zwischen Blitz und Donner und teile sie durch drei. So viele Kilometer ist es entfernt. Sind es weniger als dreißig Sekunden, dann schnell ins Haus oder ins Auto! Eine offene Hütte im Wald schützt nicht."
+ },
+ "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp13_02b_ich-liebe-die-erde.svg"
+}

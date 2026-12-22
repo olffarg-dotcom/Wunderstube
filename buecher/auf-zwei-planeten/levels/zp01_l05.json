@@ -1,0 +1,92 @@
+{
+ "id": "zp01_l05",
+ "kapitel": 1,
+ "kapitelTitel": "Zum Nordpol",
+ "level": 5,
+ "titel": "Der Ballon steigt und steigt",
+ "buch": "Auf zwei Planeten (Kurd Laßwitz)",
+ "bild": "buecher/auf-zwei-planeten/bilder/zp01_05_der-ballon-steigt.svg",
+ "szene": "Die Tauben fliegen davon. Grunthe schaut durch sein Fernrohr nach unten. Das Schleppseil berührt gleich die Insel! Ohne ein Wort wirft er die letzten Champagnerflaschen über Bord. „Unser guter Wein!“, ruft Saltner. Doch der Ballon steigt wieder. Er steigt sogar zu gut. Unten auf der Insel blinkt es, und jemand winkt: Weg von der Mitte! Aber wie? Schon stecken sie in den Wolken. Grunthe zieht an der Reißleine, damit das Gas ausströmt. Sie klemmt! Es wird eisig kalt. „Die Sauerstoffgeräte!“, befiehlt Torm. Und immer noch geht es nach oben, höher, als je ein Mensch gewesen ist.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Was geschieht beim Aufstieg? Ordne die Karten.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Die Brieftauben fliegen los"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Grunthe wirft die Flaschen hinaus"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Auf der Insel winkt jemand"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Der Ballon steckt in den Wolken"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Die Reißleine klemmt"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Alle nehmen die Sauerstoffgeräte"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 3,
+   "tipps": [
+    "† Zuerst dürfen die Tauben fort. Dünn wird die Luft erst ganz oben."
+   ],
+   "notiz": "»Sakri, was fällt ihnen ein«, schimpft Saltner, »werfen da unsern saubern Wein ins Wasser.« Dabei hat Grunthe den Ballon damit gerettet. Oder doch nicht? Vielleicht hätten die Fremden sie nur festhalten und schützen wollen."
+  }
+ ],
+ "aufloesung": "Die drei Männer rückten eng zusammen und machten den Korb zu, so gut es ging. Keiner redete mehr. Einem nach dem anderen fielen die Augen zu. Unter ihnen lag der Nordpol, genau unter ihnen. Sie hatten ihr Ziel erreicht und wussten es nicht.",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 12,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Dünne Luft",
+  "text": "Je höher man kommt, desto dünner wird die Luft. Schon auf den höchsten Bergen reicht sie kaum zum Atmen. Und ganz weit oben, wo der Weltraum beginnt, gibt es fast gar keine mehr."
+ },
+ "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp01_05b_ueber-den-wolken.svg"
+}

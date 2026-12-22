@@ -1,0 +1,107 @@
+{
+ "id": "zp14_l04",
+ "kapitel": 14,
+ "kapitelTitel": "Weltfrieden",
+ "level": 4,
+ "titel": "Ells letzte Fahrt",
+ "buch": "Auf zwei Planeten (Kurd Laßwitz)",
+ "bild": "buecher/auf-zwei-planeten/bilder/zp14_04_ells-letzte-fahrt.svg",
+ "szene": "Jemand muss zur Erde und den Frieden bringen. Aber dort hält man jedes Schiff vom Mars für einen Feind! Ell meldet sich. In rasender Fahrt fliegt er los. Über dem Südpol versperrt ihm ein amerikanisches Luftschiff den Weg. Hinter dem Fenster gibt Ell Zeichen: „Wir bringen den Frieden! Die Station stürzt ab!“ Der Kapitän glaubt ihm nicht. Die Zeit läuft davon. „Ich spreche hinüber“, sagt Ell. „Unmöglich!“, ruft Fru. So hoch oben kann man nicht atmen. Aber Ell öffnet die Luke und tritt hinaus in die eisige Luft.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "abfolge",
+   "aufgabe": "Hilf Ell, die Friedensbotschaft hinüberzuwinken: links, rechts, oben, unten. Merke dir die Zeichen und tippe sie nach.",
+   "bewegungen": [
+    "Unten",
+    "Rechts",
+    "Oben",
+    "Links",
+    "Rechts"
+   ],
+   "runden": [
+    3,
+    4,
+    5
+   ],
+   "anzeigeMs": 1600,
+   "tipps": [
+    "† Sprich leise mit: links, rechts, oben, unten."
+   ],
+   "wort": "Zeichen",
+   "notiz": "»Er war der Führer auf dem Wege, den die Welt nun wandeln kann zu Freiheit und Frieden«, sagt Saltner über Ell. Das sind die letzten Worte des Buches."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was tut Ell?",
+   "frage": "Was will Ell dem Kapitän sagen?",
+   "optionen": [
+    {
+     "text": "Er bringt den Frieden.",
+     "richtig": true
+    },
+    {
+     "text": "Er braucht Kohlen."
+    },
+    {
+     "text": "Er sucht den Nordpol."
+    }
+   ],
+   "tipps": [
+    "† Der Kapitän weiß noch nichts davon."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was tut Ell?",
+   "frage": "Warum hat er es so eilig?",
+   "optionen": [
+    {
+     "text": "Die Station stürzt sonst ab.",
+     "richtig": true
+    },
+    {
+     "text": "Das Essen wird kalt."
+    },
+    {
+     "text": "Es beginnt zu regnen."
+    }
+   ],
+   "tipps": [
+    "† Die Station über dem Pol wird angegriffen."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was tut Ell?",
+   "frage": "Was macht seinen Weg nach draußen so gefährlich?",
+   "optionen": [
+    {
+     "text": "die eisige, dünne Luft",
+     "richtig": true
+    },
+    {
+     "text": "ein Schwarm Vögel"
+    },
+    {
+     "text": "ein Gewitter"
+    }
+   ],
+   "tipps": [
+    "† Das Schiff fliegt sehr, sehr hoch."
+   ]
+  }
+ ],
+ "aufloesung": "Er rief durch ein Sprachrohr, und der Kapitän verstand. In letzter Stunde rettete Fru die Station. In Bozen donnerten die Kanonen vor Freude: Frieden! La und Saltner lagen sich in den Armen. Dann lasen sie das Telegramm zu Ende. Ell hatte sein Leben für die beiden Planeten gegeben. Still sahen sie zum Himmel.†",
+ "belohnung": {
+  "ep": 370,
+  "perlen": 37,
+  "hinweis": "† Platzhalter",
+  "titel": "Botschafterin oder Botschafter zweier Planeten"
+ },
+ "logbuch": {
+  "titel": "Ein Buch macht Raketen",
+  "text": "In seiner Jugend las Wernher von Braun dieses Buch mit Begeisterung. Er baute später die Rakete, die 1969 Menschen zum Mond brachte, vorher aber auch schlimme Kriegswaffen. Ein Krater auf dem Mars heißt heute Laßwitz."
+ },
+ "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp14_04b_frieden.svg"
+}

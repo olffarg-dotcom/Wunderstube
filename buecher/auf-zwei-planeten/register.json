@@ -1,0 +1,323 @@
+[
+ {
+  "name": "Hugo Torm",
+  "art": "person",
+  "suche": [
+   "Hugo Torm"
+  ],
+  "text": "Der Leiter der Fahrt zum Nordpol. Er ist mit Isma verheiratet.",
+  "sucheOriginal": [
+   "Hugo Torm",
+   "Torm"
+  ]
+ },
+ {
+  "name": "Isma Torm",
+  "art": "person",
+  "suche": [
+   "Isma"
+  ],
+  "text": "Die Frau von Hugo Torm. Sie wartet zu Hause auf ihn.",
+  "sucheOriginal": [
+   "Frau Isma"
+  ]
+ },
+ {
+  "name": "Grunthe",
+  "art": "person",
+  "suche": [
+   "Grunthe"
+  ],
+  "text": "Astronom im Ballon. Er rechnet sehr genau und redet wenig.",
+  "sucheOriginal": [
+   "Grunthe"
+  ]
+ },
+ {
+  "name": "Saltner",
+  "art": "person",
+  "suche": [
+   "Saltner"
+  ],
+  "text": "Naturforscher im Ballon. Er macht die Fotos und lacht gern.",
+  "sucheOriginal": [
+   "Saltner"
+  ]
+ },
+ {
+  "name": "Martier",
+  "art": "person",
+  "suche": [
+   "vom Mars",
+   "Martier"
+  ],
+  "text": "Die Bewohner des Mars. Sie sehen aus wie Menschen, haben aber sehr große Augen.",
+  "sucheOriginal": [
+   "waren Martier"
+  ]
+ },
+ {
+  "name": "La",
+  "art": "person",
+  "suche": [
+   "Sie heißt La"
+  ],
+  "text": "Eine junge Frau vom Mars. Sie lernt eine Sprache von der Erde.",
+  "sucheOriginal": [
+   "La war die Tochter"
+  ]
+ },
+ {
+  "name": "Se",
+  "art": "person",
+  "suche": [
+   "Freundin Se"
+  ],
+  "text": "Eine Freundin von La. Sie kommt auch vom Mars.",
+  "sucheOriginal": [
+   "Bist du es, Se?"
+  ]
+ },
+ {
+  "name": "Hil",
+  "art": "person",
+  "suche": [
+   "Hil "
+  ],
+  "text": "Der Arzt der Martier auf der Insel.",
+  "sucheOriginal": [
+   "Hil läßt dich"
+  ]
+ },
+ {
+  "name": "Ell",
+  "art": "person",
+  "suche": [
+   "Ell"
+  ],
+  "text": "Ein reicher Astronom in Deutschland. Er hat die Fahrt zum Nordpol bezahlt.",
+  "sucheOriginal": [
+   "Friedrich Ell"
+  ]
+ },
+ {
+  "name": "Ar",
+  "art": "person",
+  "suche": [
+   "namens Ar"
+  ],
+  "text": "Der erste Martier, der ins Weltall flog. Er kam nie zurück.",
+  "sucheOriginal": [
+   "Martiers Ar"
+  ]
+ },
+ {
+  "name": "Jo",
+  "art": "person",
+  "suche": [
+   "Jo fährt"
+  ],
+  "text": "Der Kapitän des Raumschiffs „Komet“. Er erzählt gern Abenteuer.",
+  "sucheOriginal": [
+   "Ingenieurs Jo"
+  ]
+ },
+ {
+  "name": "All",
+  "art": "person",
+  "suche": [
+   "hieß All"
+  ],
+  "text": "Ein Raumschiffkapitän vom Mars. Er war als Erster am Südpol der Erde.",
+  "sucheOriginal": [
+   "Kapitän All"
+  ]
+ },
+ {
+  "name": "Fru",
+  "art": "person",
+  "suche": [
+   "Las Vater Fru"
+  ],
+  "text": "Der Vater von La. Er leitet die Station hoch über dem Pol.",
+  "sucheOriginal": [
+   "namens Fru"
+  ]
+ },
+ {
+  "name": "Ill",
+  "art": "person",
+  "suche": [
+   "sitzt Ill"
+  ],
+  "text": "Er kommt von der Regierung des Mars.",
+  "sucheOriginal": [
+   "Ill, dies war sein Name"
+  ]
+ },
+ {
+  "name": "Leutnant Prim",
+  "art": "person",
+  "suche": [
+   "Leutnant Prim"
+  ],
+  "text": "Offizier auf dem englischen Kriegsschiff „Prevention“.",
+  "sucheOriginal": [
+   "Leutnant Prim"
+  ]
+ },
+ {
+  "name": "Kapitän Keswick",
+  "art": "person",
+  "suche": [
+   "Kapitän Keswick"
+  ],
+  "text": "Der Kapitän des englischen Kriegsschiffs „Prevention“.",
+  "sucheOriginal": [
+   "Keswick"
+  ]
+ },
+ {
+  "name": "Schti",
+  "art": "person",
+  "suche": [
+   "Schti"
+  ],
+  "text": "Das winzige Flügelpferd von La.",
+  "sucheOriginal": [
+   "Schti"
+  ]
+ },
+ {
+  "name": "Oß",
+  "art": "person",
+  "suche": [
+   "Oß"
+  ],
+  "text": "Ein Raumschiffkapitän vom Mars.",
+  "sucheOriginal": [
+   "Oß wird"
+  ]
+ },
+ {
+  "name": "Saltners Mutter",
+  "art": "person",
+  "suche": [
+   "meine Mutter"
+  ],
+  "text": "Sie wohnt in den Bergen in Tirol.",
+  "sucheOriginal": [
+   "Frau Saltner"
+  ]
+ },
+ {
+  "name": "Doktor Frank",
+  "art": "person",
+  "suche": [
+   "Doktor Frank"
+  ],
+  "text": "Der Arzt in der alten Kaserne in Bozen.",
+  "sucheOriginal": [
+   "Doktor Frank"
+  ]
+ },
+ {
+  "name": "Palaoro",
+  "art": "person",
+  "suche": [
+   "Palaoro"
+  ],
+  "text": "Ein Bergführer. Er kennt den Weg über die Grenze.",
+  "sucheOriginal": [
+   "Palaoro"
+  ]
+ },
+ {
+  "name": "Nume",
+  "art": "person",
+  "suche": [
+   "Nume"
+  ],
+  "text": "So nennen sich die Bewohner des Mars selbst. Ein Mensch heißt bei ihnen „Bat“.",
+  "sucheOriginal": [
+   "»Se, Nume.«"
+  ]
+ },
+ {
+  "name": "Die Insel am Nordpol",
+  "art": "ort",
+  "suche": [
+   "Insel ist rund"
+  ],
+  "text": "Eine kreisrunde Insel. Sie sieht aus wie gebaut.",
+  "sucheOriginal": [
+   "Insel"
+  ]
+ },
+ {
+  "name": "Friedau",
+  "art": "ort",
+  "suche": [
+   "Friedau"
+  ],
+  "text": "Eine kleine Stadt in Deutschland. Hier steht Ells Sternwarte.",
+  "sucheOriginal": [
+   "Friedau"
+  ]
+ },
+ {
+  "name": "Hammerfest",
+  "art": "ort",
+  "suche": [
+   "Hammerfest"
+  ],
+  "text": "Eine Stadt ganz im Norden von Norwegen.",
+  "sucheOriginal": [
+   "Hammerfest"
+  ]
+ },
+ {
+  "name": "Mari",
+  "art": "ort",
+  "suche": [
+   "nach Mari"
+  ],
+  "text": "Ein Ort auf dem Mars, am Rand der Wüste Gol.",
+  "sucheOriginal": [
+   "Mari, Sei"
+  ]
+ },
+ {
+  "name": "Lhasa",
+  "art": "ort",
+  "suche": [
+   "Lhasa"
+  ],
+  "text": "Die Hauptstadt von Tibet.",
+  "sucheOriginal": [
+   "Lhasa"
+  ]
+ },
+ {
+  "name": "Bozen",
+  "art": "ort",
+  "suche": [
+   "nach Bozen"
+  ],
+  "text": "Eine Stadt in Südtirol. Dort ist Saltner zu Hause.",
+  "sucheOriginal": [
+   "Bozen"
+  ]
+ },
+ {
+  "name": "Andrian",
+  "art": "ort",
+  "suche": [
+   "In Andrian"
+  ],
+  "text": "Ein Dorf bei Bozen, am Fuß des Gantkofels.",
+  "sucheOriginal": [
+   "Andrian"
+  ]
+ }
+]

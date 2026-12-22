@@ -1,0 +1,92 @@
+{
+ "id": "zp12_l03",
+ "kapitel": 12,
+ "kapitelTitel": "Flucht aus Bozen",
+ "level": 3,
+ "titel": "Die Mutter muss hinaus",
+ "buch": "Auf zwei Planeten (Kurd Laßwitz)",
+ "bild": "buecher/auf-zwei-planeten/bilder/zp12_03_die-mutter-muss-hinaus.svg",
+ "szene": "Saltners Mutter ist fast siebzig. Sie hatte schreckliche Angst vor der Impfung und ist nicht hingegangen. Nun sitzt sie eingesperrt in der alten Kaserne. „Ohne Schein lasse ich sie nicht gehen“, sagt der junge Aufseher und fährt los, um ihn zu holen. So lange kann Saltner nicht warten! Er findet seine Mutter. Sie betet. „Komm schnell“, flüstert er. Auf dem Flur steht Doktor Frank. „Halt, das geht nicht!“ Da zeigt Saltner ihm den Pass. „Darin steht, dass ich alle Rechte eines Martiers habe. Und Oß sagt: Jeder Befehl eines Martiers muss befolgt werden.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Wie bekommt Saltner seine Mutter frei? Ordne die Karten.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Der Aufseher fährt los"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Saltner findet seine Mutter"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Doktor Frank hält sie auf"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Saltner zeigt den Pass"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Sie gehen durch den Nebenausgang"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Der Wagen wartet"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Erst muss der Aufseher weg sein. Ohne den Pass lässt Doktor Frank niemanden gehen."
+   ],
+   "notiz": "»Das nenne ich den Jäger in seiner eignen Falle gefangen«, freut sich Doktor Frank. Der Weinhüter hat auch nichts gesehen: »hier ist niemand gewesen«."
+  }
+ ],
+ "aufloesung": "Doktor Frank lachte laut los. Mit seinem eigenen Befehl hatte Oß sich selbst hereingelegt! Da fuhr draußen ein Wagen vor. Oß kam! Schnell führte der Arzt die beiden zum Nebenausgang. Saltner nahm seine Mutter auf den Arm wie ein Kind und trug sie zwischen den Weinbergen zum Wagen.",
+ "belohnung": {
+  "ep": 285,
+  "perlen": 28,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Ein Befehl mit Loch",
+  "text": "Oß schrieb auf sein Plakat, man müsse jedem Martier gehorchen. An Saltner mit seinem Ehrenpass hat er dabei nicht gedacht. Wer genau liest, findet manchmal die Lücke."
+ },
+ "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp12_03b_auf-dem-arm.svg"
+}

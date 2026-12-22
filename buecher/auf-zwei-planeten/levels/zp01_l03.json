@@ -1,0 +1,73 @@
+{
+ "id": "zp01_l03",
+ "kapitel": 1,
+ "kapitelTitel": "Zum Nordpol",
+ "level": 3,
+ "titel": "Die kreisrunde Insel",
+ "buch": "Auf zwei Planeten (Kurd Laßwitz)",
+ "bild": "buecher/auf-zwei-planeten/bilder/zp01_03_die-kreisrunde-insel.svg",
+ "szene": "Saltner schaut durch das Fernrohr, schüttelt den Kopf und schaut noch einmal. „Es war schon jemand vor uns da“, sagt er. Die Insel ist rund wie ein Teller. Genau in der Mitte ist ein dunkles Loch mit einem Geländer. Am Rand stehen Säulen, zwölf große und viele kleine dazwischen. Torm hat sie gezählt: 144! Blanke Metallstreifen laufen von der Mitte zum Rand, wie die Speichen an einem Rad. Und auf dem Boden schimmern bunte Figuren. „Das waren keine Eisbären“, sagt Saltner. „Vielleicht ein riesiger Geysir?“ Doch er glaubt es selbst nicht.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Finde fünf Dinge auf der Insel.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "Dunkles Loch",
+     "x": 50,
+     "y": 48,
+     "r": 10
+    },
+    {
+     "id": "z2",
+     "name": "Geländer",
+     "x": 28,
+     "y": 44,
+     "r": 8
+    },
+    {
+     "id": "z3",
+     "name": "Große Säule",
+     "x": 78,
+     "y": 36,
+     "r": 9
+    },
+    {
+     "id": "z4",
+     "name": "Metallspeichen",
+     "x": 66,
+     "y": 62,
+     "r": 9
+    },
+    {
+     "id": "z5",
+     "name": "Bunte Figuren am Boden",
+     "x": 34,
+     "y": 74,
+     "r": 11
+    }
+   ],
+   "stoerer": [],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Hier ist nichts Gesuchtes.",
+   "tipps": [
+    "† Das Loch ist genau in der Mitte. Die Figuren sind auf den Boden gemalt."
+   ],
+   "notiz": "Saltner würde sich über nichts mehr wundern, sagt er, nicht einmal, »wenn gleich ein geflügelter Seehund käme«. Torm ist gar nicht zum Lachen: »so steht mir der Verstand still«."
+  }
+ ],
+ "aufloesung": "Torm setzte sich hin. Er war blass. „Was wir da sehen, ist der Nordpol der Erde“, sagte er. „Aber entdeckt haben ihn andere.“ „Und wer?“, fragte Saltner. Darauf hatte keiner eine Antwort. Da merkten sie, dass der Ballon seine Richtung änderte. Er flog jetzt im Kreis um die Insel.",
+ "belohnung": {
+  "ep": 110,
+  "perlen": 11,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Die Zwölf",
+  "text": "Zwölf große Säulen, dazwischen immer elf kleine: Das macht zwölfmal zwölf, also 144. Wer immer das gebaut hat, zählt anders als wir. Wir rechnen mit der Zehn, weil wir zehn Finger haben."
+ },
+ "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp01_03b_torm-ist-blass.svg"
+}

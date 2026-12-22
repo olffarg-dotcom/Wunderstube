@@ -1,0 +1,85 @@
+{
+ "id": "zp12_l01",
+ "kapitel": 12,
+ "kapitelTitel": "Flucht aus Bozen",
+ "level": 1,
+ "titel": "Kultor Ell",
+ "buch": "Auf zwei Planeten (Kurd Laßwitz)",
+ "bild": "buecher/auf-zwei-planeten/bilder/zp12_01_kultor-ell.svg",
+ "szene": "Ell wohnt jetzt in einem Palast in Berlin. Er ist der Kultor, der oberste Lehrer der Deutschen. Zwei Minister schimpfen über seine Gesetze. Er bleibt ganz ruhig. „Ich will den Menschen Freiheit bringen“, sagt er. Da kommt sein alter Freund Hil, der Arzt. Er geht gebückt und sieht krank aus. „Der Regen macht uns verrückt“, sagt er. „Viele von uns werden zornig und gemein. Und noch etwas: Eine Krankheit vom Mars könnte die Menschen anstecken. Eine Impfung hilft dagegen.“ „Dann müssen wir es ihnen sagen!“, ruft Ell. „Besser nicht“, flüstert Hil.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Wie leben die Menschen jetzt?",
+   "frage": "Was ist ein Kultor?",
+   "optionen": [
+    {
+     "text": "der oberste Lehrer",
+     "richtig": true
+    },
+    {
+     "text": "der oberste Koch"
+    },
+    {
+     "text": "der Kapitän eines Raumschiffs"
+    }
+   ],
+   "tipps": [
+    "† Er soll die Menschen klüger machen."
+   ],
+   "notiz": "»es darf kein Mensch ahnen, daß wir ihm nicht bloß Heilsames auf der Erde verbreiten«, warnt Hil. Gut zureden kann Ell sich nur noch selbst: »Nur den Mut nicht verloren!«"
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Wie leben die Menschen jetzt?",
+   "frage": "Was macht viele Martier so gereizt?",
+   "optionen": [
+    {
+     "text": "der Regen auf der Erde",
+     "richtig": true
+    },
+    {
+     "text": "das laute Lachen der Kinder"
+    },
+    {
+     "text": "der Vollmond"
+    }
+   ],
+   "tipps": [
+    "† Auf dem Mars ist es trocken."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Wie leben die Menschen jetzt?",
+   "frage": "Was hilft gegen die Marskrankheit?",
+   "optionen": [
+    {
+     "text": "eine Impfung",
+     "richtig": true
+    },
+    {
+     "text": "Kohlenwurst"
+    },
+    {
+     "text": "viel Schlaf"
+    }
+   ],
+   "tipps": [
+    "† Man bekommt sie, damit man gar nicht erst krank wird."
+   ]
+  }
+ ],
+ "aufloesung": "Bald mussten sich alle Menschen impfen lassen. Aber keiner erklärte ihnen, warum. Da wurden sie misstrauisch und wütend. Ell besuchte am Abend Isma. „Ich habe Zweifel“, sagte er. „Machen wir alles richtig?“ Isma glaubte noch an ihn. Von Hugo wussten beide nichts. Sie dachten, er sei tot.",
+ "belohnung": {
+  "ep": 270,
+  "perlen": 27,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Impfen",
+  "text": "Eine Impfung zeigt dem Körper, wie ein Krankheitserreger aussieht. Dann erkennt er ihn beim nächsten Mal sofort. Die erste Impfung gab es 1796 gegen die Pocken. Heute sind die Pocken ausgerottet. Wichtig ist, dass man erklärt, was man tut!"
+ },
+ "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp12_01b_drei-treppen-hoch.svg"
+}

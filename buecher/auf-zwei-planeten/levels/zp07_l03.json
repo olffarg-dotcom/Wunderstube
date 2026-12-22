@@ -1,0 +1,168 @@
+{
+ "id": "zp07_l03",
+ "kapitel": 7,
+ "kapitelTitel": "Luftschiff gegen Kanonenboot",
+ "level": 3,
+ "titel": "Der Kampf",
+ "buch": "Auf zwei Planeten (Kurd Laßwitz)",
+ "bild": "buecher/auf-zwei-planeten/bilder/zp07_03_der-kampf.svg",
+ "szene": "„Lasst unsere zwei Leute frei!“, ruft Ell durch das Sprachrohr. „Ergebt euch!“, ruft der Kapitän zurück und lässt schießen. Ill legt die Hand an einen Griff. Sein Gegenschuss trifft die Granate mitten in der Luft, und sie zerplatzt. Dann knickt er dem Schiff die Masten um wie Strohhalme. Er könnte es auch versenken. Das will er nicht. Der Dampfer flieht. Da schießt Ill ins Meer, und ein haushoher Wall aus Wasser rollt los. Das Schiff muss abdrehen. Noch ein Schuss, noch eine Welle! So treibt er es genau dorthin, wo das Wasser ruhig ist.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Treibe das Kanonenboot mit Wellen in die ruhige Bucht. Es darf nicht an die Felsen kommen.",
+   "breite": 7,
+   "hoehe": 10,
+   "wegpunkte": [
+    {
+     "x": 1,
+     "y": 1,
+     "name": "Kanonenboot"
+    },
+    {
+     "x": 3,
+     "y": 2,
+     "name": "Erste Welle"
+    },
+    {
+     "x": 5,
+     "y": 3,
+     "name": "Offenes Meer"
+    },
+    {
+     "x": 4,
+     "y": 5,
+     "name": "Zweite Welle"
+    },
+    {
+     "x": 2,
+     "y": 6,
+     "name": "Felsvorsprung"
+    },
+    {
+     "x": 4,
+     "y": 9,
+     "name": "Ruhige Bucht"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 2,
+     "y": 7,
+     "kurz": "K",
+     "name": "Klippen†"
+    },
+    {
+     "x": 2,
+     "y": 8,
+     "kurz": "K",
+     "name": "Klippen†"
+    },
+    {
+     "x": 3,
+     "y": 8,
+     "kurz": "K",
+     "name": "Klippen†"
+    },
+    {
+     "x": 4,
+     "y": 3,
+     "kurz": "E",
+     "name": "Eisberge†"
+    },
+    {
+     "x": 4,
+     "y": 4,
+     "kurz": "E",
+     "name": "Eisberge†"
+    },
+    {
+     "x": 3,
+     "y": 4,
+     "kurz": "E",
+     "name": "Eisberge†"
+    }
+   ],
+   "zuglimitPuffer": 3,
+   "rasterHinweis": "† Lage frei gezeichnet",
+   "tipps": [
+    "† Fahr rechts um die Eisberge herum. Zur Bucht geht es zwischen den Klippen und dem Rand hindurch."
+   ],
+   "minZuege": 17,
+   "notiz": "Die Masten knicken »wie Strohhalme, die mit einer scharfen Sense abgeschnitten werden«. Ill ist nicht stolz auf seinen Sieg: »Ich habe das Meinige getan, um Blutvergießen zu vermeiden.«"
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was geschieht im Kampf?",
+   "frage": "Was will Ill?",
+   "optionen": [
+    {
+     "text": "seine zwei Leute zurück",
+     "richtig": true
+    },
+    {
+     "text": "das Schiff behalten"
+    },
+    {
+     "text": "Kohlen für die Heizung"
+    }
+   ],
+   "tipps": [
+    "† Zwei Martier sind gefangen."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was geschieht im Kampf?",
+   "frage": "Was macht er mit der Granate?",
+   "optionen": [
+    {
+     "text": "Er lässt sie in der Luft zerplatzen.",
+     "richtig": true
+    },
+    {
+     "text": "Er fängt sie mit einem Netz."
+    },
+    {
+     "text": "Er wirft sie zurück."
+    }
+   ],
+   "tipps": [
+    "† Sie kommt nie bei ihm an."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was geschieht im Kampf?",
+   "frage": "Warum versenkt er das Schiff nicht?",
+   "optionen": [
+    {
+     "text": "Er will es nicht.",
+     "richtig": true
+    },
+    {
+     "text": "Er kann es nicht."
+    },
+    {
+     "text": "Er hat keine Zeit."
+    }
+   ],
+   "tipps": [
+    "† Er hätte die Macht dazu."
+   ]
+  }
+ ],
+ "aufloesung": "Noch einmal schoss der Kapitän. Ill wehrte sich, aber diesmal zu stark. Splitter fielen auf das Schiff zurück, und Männer wurden verwundet, auch Keswick. „Es ist schrecklich“, sagte Ill leise. Dann wurde ein Boot ausgesetzt. Die Engländer legten die beiden Martier auf eine Eisscholle und ruderten schnell zurück. Sie waren frei.",
+ "belohnung": {
+  "ep": 220,
+  "perlen": 22,
+  "hinweis": "† Platzhalter",
+  "titel": "Lotsin oder Lotse im Sturm"
+ },
+ "logbuch": {
+  "titel": "Wenn sich zwei nicht verstehen",
+  "text": "Ell sagt zu Ill, dass Menschen Freundlichkeit falsch verstehen könnten. Und Keswick denkt, die Fremden seien Seeräuber. Beide hatten Angst um ihre Leute. Mit einem gemeinsamen Wörterbuch wäre das nicht passiert!"
+ },
+ "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp07_03b_auf-der-eisscholle.svg"
+}

@@ -1,0 +1,90 @@
+{
+ "id": "zp05_l03",
+ "kapitel": 5,
+ "kapitelTitel": "Die Botschaft vom Mars",
+ "level": 3,
+ "titel": "Einspruch!",
+ "buch": "Auf zwei Planeten (Kurd Laßwitz)",
+ "bild": "buecher/auf-zwei-planeten/bilder/zp05_03_einspruch.svg",
+ "szene": "Ill hält ein Papier in der Hand. Se blitzt Saltner mit den Augen an: Jetzt! Er stupst Grunthe. „Reden Sie, bevor er liest!“ Grunthe springt auf. „Ich bitte ums Wort!“ Alle drehen sich um. So etwas hat noch keiner gewagt. Grunthes Herz klopft. Erst will er sich für die Rettung bedanken. Dann will er sagen, dass sie keine Vertreter der Erde sind, sondern einfache Leute. Und zum Schluss, dass die Martier hier kein Recht haben, über Menschen zu bestimmen. Denn der Pol liegt nicht auf dem Mars, sondern auf der Erde.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "ueberzeugen",
+   "aufgabe": "Hilf Grunthe, seine Gründe vorzubringen.",
+   "gegenueber": "Die Martier",
+   "anzeige": "Die Martier†",
+   "stufen": [
+    "verärgert†",
+    "aufmerksam†",
+    "nachdenklich†"
+   ],
+   "reaktion": "† Im Saal wird gemurmelt.",
+   "runden": [
+    {
+     "einwand": "Was wollen Sie uns sagen?",
+     "karten": [
+      {
+       "text": "Danke, dass Sie uns gerettet haben.",
+       "richtig": true
+      },
+      {
+       "text": "† Ihre Musik ist zu leise."
+      },
+      {
+       "text": "† Wir haben Hunger."
+      }
+     ],
+     "antwort": "† Einige Martier nicken."
+    },
+    {
+     "einwand": "Sprechen Sie für die ganze Erde?",
+     "karten": [
+      {
+       "text": "Nein, wir sind einfache Leute.",
+       "richtig": true
+      },
+      {
+       "text": "† Ja, ich bin der Kaiser der Welt."
+      },
+      {
+       "text": "† Nur für die Eisbären."
+      }
+     ],
+     "antwort": "† Im Saal wird es still."
+    },
+    {
+     "einwand": "Und warum hören Sie nicht auf uns?",
+     "karten": [
+      {
+       "text": "Der Pol gehört nicht zum Mars.",
+       "richtig": true
+      },
+      {
+       "text": "† Weil wir euch nicht verstehen."
+      },
+      {
+       "text": "† Weil heute Sonntag ist."
+      }
+     ],
+     "antwort": "† Alle Gesichter wenden sich Grunthe zu."
+    }
+   ],
+   "tipps": [
+    "† Grunthe bleibt höflich und ehrlich. Er sagt nur, was stimmt."
+   ],
+   "notiz": "»Wir sind einfache Privatleute«, sagt Grunthe. Ill antwortet ruhig, dass die Martier die Ersten am Pol waren: »wir also bestimmen über dieselbe«. Genau so hatten Europäer oft geredet, wenn sie fremde Länder besetzten."
+  }
+ ],
+ "aufloesung": "Ill stand auf, und seine Augen leuchteten. „Wir waren zuerst hier“, sagte er. „Deshalb gilt hier das Gesetz des Mars.“ Grunthe wusste keine Antwort. Da las Ill vor: „Die Menschen Grunthe und Saltner stehen unter unserem Schutz. Sie sind frei. Und sie werden eingeladen, zum Mars zu kommen.“ Eingeladen! Oder war das ein Befehl?",
+ "belohnung": {
+  "ep": 175,
+  "perlen": 17,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Wem gehört der Nordpol?",
+  "text": "Er gehört keinem Land. Er liegt mitten im Meer, und die hohe See ist für alle da. Auch den Weltraum, den Mond und den Mars darf sich kein Staat nehmen. Das steht in einem Vertrag von 1967."
+ },
+ "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp05_03b_die-einladung.svg"
+}

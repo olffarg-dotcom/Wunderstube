@@ -1,0 +1,100 @@
+{
+ "id": "zp11_l01",
+ "kapitel": 11,
+ "kapitelTitel": "Die Martier kommen",
+ "level": 1,
+ "titel": "Fünf Forderungen",
+ "buch": "Auf zwei Planeten (Kurd Laßwitz)",
+ "bild": "buecher/auf-zwei-planeten/bilder/zp11_01_fuenf-forderungen.svg",
+ "szene": "Es ist Januar. In Australien landen Luftschiffe. Alle Zeitungen schreien es heraus: Die Martier sind auf der Erde! Ihr Gesandter heißt Kal. Er schickt eine Liste nach London. Kapitän Keswick hat zwei Martier gefangen und auf ein Luftschiff geschossen. Dafür soll England sich entschuldigen, die Schuldigen bestrafen und viel Geld bezahlen. Aber die Liste geht noch weiter, und das betrifft alle Länder: Die beiden Pole sollen dem Mars gehören. Martier dürfen überall auf der Erde wohnen. Und sie dürfen mit allen Handel treiben. Die Regierungen reden und reden. Was soll man antworten?",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Wen betrifft welche Forderung? Ordne die Karten zu.",
+   "tafeln": [
+    {
+     "id": "t1",
+     "name": "Nur England"
+    },
+    {
+     "id": "t2",
+     "name": "Alle Länder"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Sich entschuldigen",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Die Schuldigen bestrafen",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Geld an die zwei Martier zahlen.",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Die Pole gehören dem Mars.",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Martier dürfen überall wohnen.",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Martier dürfen mit allen handeln.",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† England soll für den Kampf im Eis geradestehen. Der Rest gilt überall."
+   ],
+   "notiz": "Als Erstes verlangt Kal eine »Formelle Entschuldigung der englischen Regierung«. Für jeden der beiden Martier will er »hunderttausend Pfund«."
+  }
+ ],
+ "aufloesung": "England antwortete kühl und von oben herab: Nein. Da schickte Kal eine letzte Warnung. Zur gleichen Zeit standen auf einmal Luftschiffe in Berlin, Paris, Rom und Washington. Höflich fragten die Martier: Haltet ihr euch heraus? Und alle Länder sagten Ja. England war allein.",
+ "belohnung": {
+  "ep": 250,
+  "perlen": 25,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Wem gehört der Südpol?",
+  "text": "Niemandem! Seit 1961 gilt ein Vertrag: Die Antarktis ist für Forschung und Frieden da. Kämpfen und Waffentests sind dort verboten. Das haben sich die Menschen ganz ohne Martier ausgedacht."
+ },
+ "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp11_01b_luftschiffe-ueber-berlin.svg"
+}

@@ -1,0 +1,100 @@
+{
+ "id": "zp03_l01",
+ "kapitel": 3,
+ "kapitelTitel": "Zu Gast bei den Numen",
+ "level": 1,
+ "titel": "Schwer auf der Erde, leicht auf dem Mars",
+ "buch": "Auf zwei Planeten (Kurd Laßwitz)",
+ "bild": "buecher/auf-zwei-planeten/bilder/zp03_01_der-strich.svg",
+ "szene": "Auf dem Mars ist alles nur ein Drittel so schwer wie auf der Erde. Darum können die Martier im Flur der Insel nur gebückt schleichen. In ihren Zimmern aber stellen sie die Schwere ab. Für die Gäste haben sie ein Zimmer geteilt. Mitten über den Boden läuft eine Linie. Saltner nennt sie „den Strich“. Auf der einen Seite ist es wie auf der Erde. Dort steht er fest, und La kann sich kaum aufrecht halten. Auf der anderen Seite ist es wie auf dem Mars. Dort schwebt La wie eine Fee, ein kleiner Schritt wird zum Luftsprung, und Saltner hebt zwei Männer auf einmal hoch!",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Auf welcher Seite vom Strich ist das? Ordne zu.",
+   "tafeln": [
+    {
+     "id": "t1",
+     "name": "Erdseite"
+    },
+    {
+     "id": "t2",
+     "name": "Marsseite"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Saltner steht fest",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "La geht gebückt",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Alles ist dreimal so schwer",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "La schwebt beim Gehen",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Ein Schritt wird zum Luftsprung",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Saltner hebt zwei Männer hoch.",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 3,
+   "tipps": [
+    "† Auf der Marsseite ist alles leicht. Auf der Erdseite haben es die Martier schwer."
+   ],
+   "notiz": "Als Doktor Hil ihnen die Sache mit der Schwere erklärt, sagt Saltner nur ein Wort: »Medizin«. Dann hebt er Grunthe samt Stuhl über den Kopf. Die Martier halten ihn seitdem für einen Riesen."
+  }
+ ],
+ "aufloesung": "„Was machen Sie da über dem Strich?“, rief La und drohte mit dem Finger. Saltner sprang schnell zurück. Leider hielt er noch die beiden Männer in den Händen. Hier waren sie plötzlich dreimal so schwer. Plumps! Da saßen sie auf dem Boden. Alle lachten, am meisten Se.",
+ "belohnung": {
+  "ep": 130,
+  "perlen": 13,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Wie viel wiegst du auf dem Mars?",
+  "text": "Teile dein Gewicht ungefähr durch drei. Wer hier 30 Kilo wiegt, wäre auf dem Mars so leicht wie hier mit etwa 11 Kilo. Die Muskeln bleiben aber gleich stark, deshalb könntest du viel höher springen."
+ },
+ "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp03_01b_plumps.svg"
+}

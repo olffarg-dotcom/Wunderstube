@@ -1,0 +1,73 @@
+{
+ "id": "zp04_l03",
+ "kapitel": 4,
+ "kapitelTitel": "6356 Kilometer hoch",
+ "level": 3,
+ "titel": "Die Erde von oben",
+ "buch": "Auf zwei Planeten (Kurd Laßwitz)",
+ "bild": "buecher/auf-zwei-planeten/bilder/zp04_03_die-erde-von-oben.svg",
+ "szene": "Durch das Fernrohr der Martier schaut nicht einer allein. Es wirft ein großes Bild an die Wand, wie im Kino.† Las Vater Fru stellt es ein. Berlin ist grau vom Rauch. „Zeigen Sie uns meine Heimat!“, bittet Saltner. Das Bild wandert nach Süden. „München! Da steht die Bavaria, das ist eine riesige Frau aus Metall. Jetzt der Walchensee, ganz dunkel! Und da, der Ortler mit seinem Schnee!“ Saltner geht so nah heran, dass sein Schatten auf die Wand fällt. „Da ist die alte Burg! Und links daneben, der kleine weiße Punkt, das ist mein Haus. Da wohnt meine Mutter.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Finde fünf Dinge auf dem großen Bild an der Wand.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "Bavaria",
+     "x": 22,
+     "y": 40,
+     "r": 8
+    },
+    {
+     "id": "z2",
+     "name": "Dunkler Bergsee",
+     "x": 62,
+     "y": 52,
+     "r": 9
+    },
+    {
+     "id": "z3",
+     "name": "Berg voll Schnee",
+     "x": 70,
+     "y": 24,
+     "r": 12
+    },
+    {
+     "id": "z4",
+     "name": "Alte Burg",
+     "x": 36,
+     "y": 62,
+     "r": 8
+    },
+    {
+     "id": "z5",
+     "name": "Kleines weißes Haus",
+     "x": 58,
+     "y": 80,
+     "r": 7
+    }
+   ],
+   "stoerer": [],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Hier ist nichts Gesuchtes.",
+   "tipps": [
+    "† Die Bavaria ist eine riesige Statue. Das Haus ist klein und weiß."
+   ],
+   "notiz": "»Da wohnt mein Mutterl«, sagt Saltner. La fragt vorher, warum die Bavaria ein Denkmal hat: »Hat sie ein Problem gelöst?« »Die Bierfrage«, antwortet Saltner."
+  }
+ ],
+ "aufloesung": "Saltner setzte sich auf einen Stuhl und hielt die Hände vor die Augen. La setzte sich leise neben ihn. „Willst du den Mars jetzt nicht mehr sehen?“, fragte sie. „Doch“, sagte er. „Aber heute war es ein bisschen viel auf einmal.“ Heimweh kannte La nicht. Sie dachte lange darüber nach.",
+ "belohnung": {
+  "ep": 155,
+  "perlen": 15,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Satellitenbilder",
+  "text": "Was Laßwitz sich ausdachte, kannst du heute selbst machen: Auf Karten im Internet findest du dein eigenes Haus von oben. Die Bilder dafür kommen von Satelliten und Flugzeugen."
+ },
+ "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp04_03b_heimweh.svg"
+}

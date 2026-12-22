@@ -1,0 +1,92 @@
+{
+ "id": "zp07_l01",
+ "kapitel": 7,
+ "kapitelTitel": "Luftschiff gegen Kanonenboot",
+ "level": 1,
+ "titel": "Ein Missverständnis im Eis",
+ "buch": "Auf zwei Planeten (Kurd Laßwitz)",
+ "bild": "buecher/auf-zwei-planeten/bilder/zp07_01_ein-missverstaendnis-im-eis.svg",
+ "szene": "Hoch im Norden liegt das englische Kriegsschiff „Prevention“. Leutnant Prim baut mit zwei Matrosen einen Turm aus Steinen. Darin sollen Papiere für Polarforscher liegen. Prim geht kurz auf die Jagd. Da sehen die Matrosen einen riesigen Vogel heranfliegen! Es ist aber ein kleines Luftboot der Martier. Vor Schreck rennen die beiden los und stürzen in eine Schlucht. Sie sind tot. Die Martier bergen sie und tragen sie hinauf. Dann schauen sie sich die Papiere an. In diesem Moment kommt Prim zurück. Er sieht zwei Fremde und seine toten Freunde. „Mörder!“, ruft er.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Was ist wirklich geschehen? Ordne die Karten.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Die Matrosen bauen einen Steinturm"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Sie halten das Luftboot für einen Vogel"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Sie laufen weg und stürzen ab"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Die Martier bergen sie"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Prim kommt von der Jagd zurück"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Er hält die Martier für Mörder"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Am Anfang steht der Turm aus Steinen. Prim war nicht dabei und sieht nur das Ende."
+   ],
+   "notiz": "»Hierher, Leute, hier sind die Mörder! Faßt sie!«, schreit Prim. Die Martier rufen ihm zu, dass sie nur helfen wollten. Doch er versteht ihre Sprache nicht."
+  }
+ ],
+ "aufloesung": "Prim wollte schießen. Da wurden seine Hände plötzlich steif, denn einer der Martier hatte eine Waffe, die lähmt. Aber von hinten kamen schon die anderen Matrosen. Hier auf der Erde sind Martier schwach. Man band ihnen die Hände und schleppte sie aufs Schiff. Keiner verstand den anderen.",
+ "belohnung": {
+  "ep": 190,
+  "perlen": 19,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Steinmännchen",
+  "text": "Aufgeschichtete Steine zeigen Wanderern seit Jahrtausenden den Weg. Auf Englisch heißen sie „Cairn“. Polarforscher versteckten darin Briefe. Auch die Inuit bauen Steinzeichen, manche sehen aus wie Menschen."
+ },
+ "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp07_01b_hier-sind-die-moerder.svg"
+}

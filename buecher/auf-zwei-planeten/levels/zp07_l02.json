@@ -1,0 +1,85 @@
+{
+ "id": "zp07_l02",
+ "kapitel": 7,
+ "kapitelTitel": "Luftschiff gegen Kanonenboot",
+ "level": 2,
+ "titel": "Zwei Gefangene",
+ "buch": "Auf zwei Planeten (Kurd Laßwitz)",
+ "bild": "buecher/auf-zwei-planeten/bilder/zp07_02_zwei-gefangene.svg",
+ "szene": "Kapitän Keswick betrachtet die beiden Fremden. Sie können sich kaum auf den Beinen halten. Und die sollen zwei starke Matrosen besiegt haben? Er versucht es auf Englisch, auf Französisch und sogar auf Chinesisch. Nichts. Da öffnen die Martier zum ersten Mal ihre großen Augen und sehen ihn an, stolz und traurig. Der Kapitän weicht einen Schritt zurück. „Nehmen Sie den Leuten die Fesseln ab“, sagt er. „Und behandeln Sie sie anständig!“ Entscheiden will er die Sache nicht allein. Er nimmt die beiden mit nach England. Das Schiff dampft nach Süden.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was geschieht an Bord?",
+   "frage": "Was wundert den Kapitän?",
+   "optionen": [
+    {
+     "text": "Die Fremden sind viel zu schwach.",
+     "richtig": true
+    },
+    {
+     "text": "Sie sprechen Englisch."
+    },
+    {
+     "text": "Sie lachen immerzu."
+    }
+   ],
+   "tipps": [
+    "† Sie können kaum stehen."
+   ],
+   "notiz": "Ell hat auch an Ismas »Friedauer Morgenkaffee« gedacht und ihn mitgebracht. Sie muss lächeln: »was werde ich nicht alles vergessen haben!«"
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was geschieht an Bord?",
+   "frage": "Was befiehlt er?",
+   "optionen": [
+    {
+     "text": "ihnen die Fesseln abzunehmen",
+     "richtig": true
+    },
+    {
+     "text": "sie ins Meer zu werfen"
+    },
+    {
+     "text": "ihnen Haare abzuschneiden"
+    }
+   ],
+   "tipps": [
+    "† Er hat Mitleid mit ihnen."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was geschieht an Bord?",
+   "frage": "Wohin will er sie bringen?",
+   "optionen": [
+    {
+     "text": "nach England",
+     "richtig": true
+    },
+    {
+     "text": "zum Mars"
+    },
+    {
+     "text": "nach Friedau"
+    }
+   ],
+   "tipps": [
+    "† Dort ist er selbst zu Hause."
+   ]
+  }
+ ],
+ "aufloesung": "Hoch über Grönland flog Ills Luftschiff heran. Isma stand am Fenster. Unter ihr leuchteten die Gletscher, am Himmel zuckte ein buntes Nordlicht. In Friedau gab es jetzt Frühstück.† Ob ihr Mann irgendwo da unten durch den Schnee lief? Da rief der Wachposten. Am Horizont stand eine Rauchwolke.",
+ "belohnung": {
+  "ep": 200,
+  "perlen": 20,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Nordlicht",
+  "text": "Von der Sonne fliegen ständig winzige Teilchen zu uns. Am Nordpol und am Südpol treffen sie auf die Luft und bringen sie zum Leuchten, meist grün, manchmal rot."
+ },
+ "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp07_02b_ueber-groenland.svg"
+}

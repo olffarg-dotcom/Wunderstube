@@ -1,0 +1,51 @@
+{
+  "id": "auf-zwei-planeten",
+  "titel": "Auf zwei Planeten",
+  "untertitel": "nach Kurd Laßwitz",
+  "autor": "Kurd Laßwitz",
+  "gratisKapitel": [
+    1
+  ],
+  "levelQuelle": "buecher/auf-zwei-planeten/levels",
+  "bilderOrdner": "buecher/auf-zwei-planeten/bilder",
+  "weltkarte": false,
+  "raenge": [
+    [
+      0,
+      "Ballonfahrer",
+      "🎈"
+    ],
+    [
+      1500,
+      "Gast der Numen",
+      "🧊"
+    ],
+    [
+      4500,
+      "Marsreisender",
+      "🔴"
+    ],
+    [
+      8500,
+      "Friedensbote",
+      "🕊"
+    ]
+  ],
+  "quelleText": "„Auf zwei Planeten. Roman in zwei Büchern“ von Kurd Laßwitz, Verlag Emil Felber, Weimar 1897. Text nach der Abschrift des Deutschen Textarchivs (CC BY-SA 4.0), Schreibung angeglichen.",
+  "quellen": [
+    {
+      "titel": "Auf zwei Planeten, Band 1 (Deutsches Textarchiv)",
+      "url": "https://www.deutschestextarchiv.de/book/show/lasswitz_planeten01_1897"
+    },
+    {
+      "titel": "Auf zwei Planeten, Band 2 (Deutsches Textarchiv)",
+      "url": "https://www.deutschestextarchiv.de/book/show/lasswitz_planeten02_1897"
+    }
+  ],
+  "autorId": "lasswitz",
+  "jahr": "1897",
+  "kurztitel": "Auf zwei Planeten",
+  "klappentext": "Drei Männer fliegen im Ballon zum Nordpol. Doch dort ist schon jemand! Auf einer runden Insel wohnen Besucher vom Mars. Sie sind klug, freundlich und viel stärker als wir. Was wollen sie auf der Erde? Eine Reise bis zum roten Planeten beginnt.",
+  "genre": "Weltraum · Abenteuer",
+  "ausgabe": "Erstausgabe 1897, Schreibung angeglichen"
+}

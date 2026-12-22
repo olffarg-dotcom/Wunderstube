@@ -1,0 +1,73 @@
+{
+ "id": "zp09_l04",
+ "kapitel": 9,
+ "kapitelTitel": "Der Blick in die Vergangenheit",
+ "level": 4,
+ "titel": "Der Mann im Boot",
+ "buch": "Auf zwei Planeten (Kurd Laßwitz)",
+ "bild": "buecher/auf-zwei-planeten/bilder/zp09_04_der-mann-im-boot.svg",
+ "szene": "Im dunklen Saal leuchtet ein Bild, so hoch wie ein Haus. Alle sehen es: Die Matrosen sind keine Teufel. Sie haben sich geirrt! Der Streit war ein Missverständnis. Am Abend sucht die Maschine das Kriegsschiff. Felsen ziehen vorbei, Eisschollen, Buchten. Isma denkt an ihren Mann. Ist er irgendwo dort? Da taucht der Dampfer auf. Ein Ruderboot mit acht Matrosen fährt los. Von der anderen Seite kommt ein großes Boot der Inuit entgegen. Vorne steht ein Mann mit blondem Vollbart. Er schwenkt seine Mütze.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Finde fünf Dinge auf dem Bild aus der Vergangenheit.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "Kriegsschiff",
+     "x": 30,
+     "y": 24,
+     "r": 12
+    },
+    {
+     "id": "z2",
+     "name": "Ruderboot mit acht Matrosen",
+     "x": 58,
+     "y": 40,
+     "r": 10
+    },
+    {
+     "id": "z3",
+     "name": "Großes Boot der Inuit",
+     "x": 40,
+     "y": 66,
+     "r": 11
+    },
+    {
+     "id": "z4",
+     "name": "Mann mit der Mütze",
+     "x": 48,
+     "y": 60,
+     "r": 5
+    },
+    {
+     "id": "z5",
+     "name": "Eisscholle",
+     "x": 80,
+     "y": 76,
+     "r": 10
+    }
+   ],
+   "stoerer": [],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Hier ist nichts Gesuchtes.",
+   "tipps": [
+    "† Der Mann mit der Mütze sitzt bei den Inuit im Boot."
+   ],
+   "notiz": "Der Mann im Boot ist kein Inuk: »ein blonder Vollbart umrahmte das weiße Gesicht«. »Es ist Torm!«, ruft Ell und fängt Isma auf, die vor Schreck und Glück umsinkt."
+  }
+ ],
+ "aufloesung": "„Hugo!“, schrie Isma durch den Saal. Es war Torm! Das englische Schiff nahm ihn mit, er war gerettet. Isma lachte und weinte. Aber nun fuhr ihr Mann nach Hause, und dort war niemand. Sie selbst saß auf dem Mars fest. Man ließ sie nicht zurück, und nicht einmal einen geheimen Brief durfte sie schicken.",
+ "belohnung": {
+  "ep": 250,
+  "perlen": 25,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Das Umiak",
+  "text": "Ein Umiak ist ein großes offenes Boot aus Holz und Robbenhaut. Eine ganze Familie passt hinein, mit Zelt, Hunden und Gepäck. Es ist so leicht, dass ein paar Leute es über das Eis tragen können."
+ },
+ "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp09_04b_hugo.svg"
+}

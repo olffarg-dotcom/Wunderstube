@@ -1,0 +1,100 @@
+{
+ "id": "zp05_l01",
+ "kapitel": 5,
+ "kapitelTitel": "Die Botschaft vom Mars",
+ "level": 1,
+ "titel": "Mitkommen oder bleiben?",
+ "buch": "Auf zwei Planeten (Kurd Laßwitz)",
+ "bild": "buecher/auf-zwei-planeten/bilder/zp05_01_mitkommen-oder-bleiben.svg",
+ "szene": "Beim Frühstück schließt Grunthe die Klappe vom Telefon, damit keiner mithört. „Die Martier wollen uns zum Mars mitnehmen“, flüstert er. „Heute entscheidet es sich.“ Saltner findet das gar nicht schlimm. Dort gibt es Wunder zu sehen, und La und Se fahren auch mit. Außerdem ist der Ballon kaputt, und bald kommt der Polarwinter. Aber Grunthe schüttelt den Kopf. „Ich fahre nach Hause. Es ist unsere Pflicht! In Europa weiß niemand, dass die Martier kommen. Sie sind viel stärker als wir. Die Menschen müssen gewarnt werden, bevor es zu spät ist.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Was spricht wofür? Ordne die Gründe zu.",
+   "tafeln": [
+    {
+     "id": "t1",
+     "name": "Mit zum Mars"
+    },
+    {
+     "id": "t2",
+     "name": "Nach Hause"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Der Ballon ist kaputt",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Dort gibt es Wunder zu sehen",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "La und Se fahren auch mit.",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Es ist ihre Pflicht",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "In Europa weiß noch niemand Bescheid",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Die Menschen müssen gewarnt werden",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 3,
+   "tipps": [
+    "† Was lockt zum Mars? Und was erwartet Europa von den beiden?"
+   ],
+   "notiz": "»Ich gehe nach Europa zurück«, sagt Grunthe, und sein Mund wird zum Strich. Saltner macht sich Sorgen um das Essen auf dem Mars. Er will nicht jeden Tag »mittags und abends ein Pfund Fett« verschlingen."
+  }
+ ],
+ "aufloesung": "„Und wenn sie uns zwingen?“, fragte Saltner. Se lachte ihn aus. „Zwingen? Das können wir gar nicht“, sagte sie. „Man kann doch niemandem seine Freiheit nehmen! Das wäre Unrecht.“ Dann flüsterte sie ihm noch zu: „Kopf hoch! Lasst euch nicht einschüchtern!“",
+ "belohnung": {
+  "ep": 160,
+  "perlen": 16,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Stärker und trotzdem fair",
+  "text": "Als Laßwitz sein Buch schrieb, nahmen sich europäische Länder in Afrika und Asien einfach fremdes Land. Er drehte es um: Was, wenn plötzlich jemand kommt, der stärker ist als wir?"
+ },
+ "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp05_01b_kopf-hoch.svg"
+}

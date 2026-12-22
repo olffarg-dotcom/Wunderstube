@@ -1,0 +1,100 @@
+{
+ "id": "zp14_l03",
+ "kapitel": 14,
+ "kapitelTitel": "Weltfrieden",
+ "level": 3,
+ "titel": "Die Friedensbedingungen",
+ "buch": "Auf zwei Planeten (Kurd Laßwitz)",
+ "bild": "buecher/auf-zwei-planeten/bilder/zp14_03_die-friedensbedingungen.svg",
+ "szene": "Nun wird verhandelt. Kein Volk soll das andere mehr beherrschen. Alle Kriegsschiffe der Martier müssen die Erde verlassen. Ihre Beamten müssen heimfliegen. Und niemand bekommt mehr Vorrechte, nur weil er vom Mars ist. Aber die Menschen wollen auch gerecht sein. Die Martier behalten ihre Stationen an den Polen. Auch ihre Raumschiffe bekommen sie zurück. Und beide Planeten dürfen miteinander handeln. Im August fliegt das letzte Raumschiff ab. Fehlt nur noch die Unterschrift vom Mars. Dort streiten sie noch. Ein halbes Jahr haben sie Zeit.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Was gilt für die Martier? Ordne die Karten zu.",
+   "tafeln": [
+    {
+     "id": "t1",
+     "name": "Das müssen sie"
+    },
+    {
+     "id": "t2",
+     "name": "Das dürfen sie"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Die Kriegsschiffe abziehen",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Die Beamten heimholen",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Auf Vorrechte verzichten",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Die Polstationen behalten",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Die Raumschiffe behalten",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Handel treiben",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 1,
+   "tipps": [
+    "† Alles, was den Menschen die Freiheit nimmt, muss weg."
+   ],
+   "notiz": "Im Vertrag steht: »Das Recht der Menschen auf die Freiheit der Person wird anerkannt.« Bei der Wahl siegt Ell gegen Oß mit »über 312 Millionen Stimmen gegen etwa 40 Millionen«."
+  }
+ ],
+ "aufloesung": "Dann kam kein Lichtsignal mehr vom Mars. Unheimliche Gerüchte gingen um: Wollten die Martier etwa die Erde anhalten? In Wahrheit hatten sie längst gewählt. Ell war im Rat, und fast alle wollten Frieden! Bloß erfuhr es niemand. Denn die Station über dem Südpol war verrutscht und drohte abzustürzen.",
+ "belohnung": {
+  "ep": 330,
+  "perlen": 33,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Rechte für alle",
+  "text": "1948 beschlossen die Vereinten Nationen die Menschenrechte. Der erste Satz sagt: Alle Menschen sind frei und gleich an Würde und Rechten geboren. Das war 51 Jahre nach diesem Buch."
+ },
+ "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp14_03b_die-verrutschte-station.svg"
+}

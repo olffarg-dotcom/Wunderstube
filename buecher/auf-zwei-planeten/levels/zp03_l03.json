@@ -1,0 +1,85 @@
+{
+ "id": "zp03_l03",
+ "kapitel": 3,
+ "kapitelTitel": "Zu Gast bei den Numen",
+ "level": 3,
+ "titel": "Wie man die Schwerkraft abstellt",
+ "buch": "Auf zwei Planeten (Kurd Laßwitz)",
+ "bild": "buecher/auf-zwei-planeten/bilder/zp03_03_wie-man-die-schwerkraft-abstellt.svg",
+ "szene": "Wie sind die Martier überhaupt zur Erde gekommen? Saltner fragt nach.† Lange sahen sie die Erde nur als hellen Stern. Sie nannten sie „Ba“ und gaben ihr Zeichen, aber niemand antwortete. Dann entdeckten ihre Forscher das Geheimnis: Der Stoff Stellit lässt sich so verändern, dass die Schwere einfach durch ihn hindurchgeht, so wie Licht durch Glas. Wer in einer Kugel aus Stellit sitzt, wird nicht mehr festgehalten. Ein mutiger Martier namens Ar flog als Erster los. Er kam nie zurück. Aber andere lernten, die Kugeln zu lenken. Landen konnten sie nur an den Polen.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was erklärt Se?",
+   "frage": "Was ist das Besondere am Stellit?",
+   "optionen": [
+    {
+     "text": "Die Schwere geht durch ihn hindurch.",
+     "richtig": true
+    },
+    {
+     "text": "Es schmeckt nach Honig."
+    },
+    {
+     "text": "Es leuchtet im Dunkeln."
+    }
+   ],
+   "tipps": [
+    "† Die Erde zieht an allem. Nur daran nicht."
+   ],
+   "notiz": "Zum Andenken an Ar tragen die Marsleute seinen Namen weiter. Von seinem Flug wusste niemand, wie er endete: »War er in die Sonne gestürzt?« Laßwitz vergleicht ihn mit dem allerersten Seefahrer, der sich »Im gebrechlichen Boot hinaus« aufs Meer traute."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was erklärt Se?",
+   "frage": "Wer flog als Erster los?",
+   "optionen": [
+    {
+     "text": "Ar",
+     "richtig": true
+    },
+    {
+     "text": "Jo"
+    },
+    {
+     "text": "Saltner"
+    }
+   ],
+   "tipps": [
+    "† Sein Name ist ganz kurz."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was erklärt Se?",
+   "frage": "Wo können die Martier auf der Erde landen?",
+   "optionen": [
+    {
+     "text": "nur an den Polen",
+     "richtig": true
+    },
+    {
+     "text": "nur in Berlin"
+    },
+    {
+     "text": "nur auf hohen Bergen"
+    }
+   ],
+   "tipps": [
+    "† Dort stehen ihre Stationen: ganz im Norden und ganz im Süden."
+   ]
+  }
+ ],
+ "aufloesung": "„Warum nur an den Polen?“, fragte Saltner. „Die Erde dreht sich“, erklärte Grunthe, „und am Pol steht sie fast still. Auf einen fahrenden Zug springt auch keiner auf.“ So hatte es Ell immer gesagt. Saltner nickte. Zum Glück lag um den Pol lauter Eis. Weiter kamen die Martier nicht. Noch nicht!",
+ "belohnung": {
+  "ep": 140,
+  "perlen": 14,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Schwere abstellen?",
+  "text": "Einen Stoff wie Stellit gibt es nicht, die Schwerkraft kann man nicht ausschalten. In einer Raumstation schwebt man trotzdem. Sie fällt nämlich ständig um die Erde herum, und alle darin fallen mit."
+ },
+ "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp03_03b_nur-am-pol.svg"
+}

@@ -1,0 +1,85 @@
+{
+ "id": "zp04_l04",
+ "kapitel": 4,
+ "kapitelTitel": "6356 Kilometer hoch",
+ "level": 4,
+ "titel": "Was ist ein Spiel?",
+ "buch": "Auf zwei Planeten (Kurd Laßwitz)",
+ "bild": "buecher/auf-zwei-planeten/bilder/zp04_04_was-ist-ein-spiel.svg",
+ "szene": "Vorher auf dem Balkon des Rings: Der Himmel ist schwarz, die Sterne funkeln, und unter ihnen schwebt die Erde. La zeigt auf den hellsten Stern. „Dort ist meine Heimat.“ „Und dort ist meine“, sagt Saltner. Da gibt er ihr einen Kuss. Er hat sich verliebt! La lächelt. Aber sie wird auch ernst. „Vergiss nicht, dass ich eine Nume bin. Bei uns gilt eine Regel: Liebe darf niemals unfrei machen.“ Darum ist es für sie wie ein schönes Spiel. Jeder darf mitspielen, und jeder darf aufhören. Auf der Erde müsste sie immer gebückt gehen. Und er? Könnte er auf dem Mars leben?",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was sagt La?",
+   "frage": "Was zeigt La am Himmel?",
+   "optionen": [
+    {
+     "text": "ihre Heimat, den Mars",
+     "richtig": true
+    },
+    {
+     "text": "ein Raumschiff"
+    },
+    {
+     "text": "den Mond"
+    }
+   ],
+   "tipps": [
+    "† Er ist ein Planet und leuchtet rötlich."
+   ],
+   "notiz": "»Größer und schöner mag eure Erde sein«, sagt La, »aber ich müßte dort sterben in eurer Schwere.« Und Saltner fragt: »Ist es denn möglich, du Wunderbare, daß ein armer Mensch eine Nume lieben darf?«"
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was sagt La?",
+   "frage": "Welche Regel gilt bei den Numen?",
+   "optionen": [
+    {
+     "text": "Liebe darf niemals unfrei machen.",
+     "richtig": true
+    },
+    {
+     "text": "Wer liebt, muss gehorchen."
+    },
+    {
+     "text": "Küssen ist verboten."
+    }
+   ],
+   "tipps": [
+    "† Jeder soll frei bleiben, auch wer liebt."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was sagt La?",
+   "frage": "Warum kann La nicht auf der Erde leben?",
+   "optionen": [
+    {
+     "text": "Dort ist ihr alles zu schwer.",
+     "richtig": true
+    },
+    {
+     "text": "Dort ist es zu laut."
+    },
+    {
+     "text": "Sie mag keine Berge."
+    }
+   ],
+   "tipps": [
+    "† Auf der Erde muss sie gebückt gehen."
+   ]
+  }
+ ],
+ "aufloesung": "Saltner verstand das nicht ganz. Menschen sind da anders. Wer jemanden lieb hat, will ihn behalten. Da rief Fru vom Fernrohr: „Ein rotes Schiff! Es ist der Glo!“ Alle liefen zusammen. Mit dem Glo kamen Befehle vom Mars. Und in einem davon ging es um Grunthe und Saltner.",
+ "belohnung": {
+  "ep": 165,
+  "perlen": 16,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Die Erde als blaue Kugel",
+  "text": "Erst 1968 sahen Menschen mit eigenen Augen die ganze Erde aus der Ferne. Drei Astronauten von Apollo 8 fotografierten, wie sie über dem Mond aufging. Das Bild wurde weltberühmt."
+ },
+ "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp04_04b_das-rote-schiff.svg"
+}

@@ -1,0 +1,104 @@
+{
+ "id": "zp01_l01",
+ "kapitel": 1,
+ "kapitelTitel": "Zum Nordpol",
+ "level": 1,
+ "titel": "Drei Männer im Ballon",
+ "buch": "Auf zwei Planeten (Kurd Laßwitz)",
+ "bild": "buecher/auf-zwei-planeten/bilder/zp01_01_drei-maenner-im-ballon.svg",
+ "szene": "Ein Ballon jagt über das Eis. Sein langes Schleppseil springt von Scholle zu Scholle und streift einem Eisbären das Fell. Drei Männer sitzen im Korb. Hugo Torm leitet die Fahrt, die anderen nennen ihn Kapitän. Seine Frau Isma hat ihnen heimlich Champagner eingepackt. Grunthe ist Astronom. Er misst den Stand der Sonne und sagt nie ein Wort zu viel. Wenn er sich sicher ist, wird sein Mund ein gerader Strich. Saltner erforscht die Natur. Er macht die Fotos, reißt Witze und ist gerade schrecklich müde. „Noch zwei Stunden bis zum Nordpol“, ruft Torm. „Eine Stunde und 52 Minuten“, sagt Grunthe.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Wer ist wer im Ballon? Ordne die Karten den drei Männern zu.",
+   "tafeln": [
+    {
+     "id": "t1",
+     "name": "Torm"
+    },
+    {
+     "id": "t2",
+     "name": "Grunthe"
+    },
+    {
+     "id": "t3",
+     "name": "Saltner"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Leitet die Fahrt",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Ist mit Isma verheiratet",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Misst den Stand der Sonne",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Macht den Mund zum Strich",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Macht die Fotos",
+     "passt": [
+      {
+       "tafel": "t3",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Reißt Witze",
+     "passt": [
+      {
+       "tafel": "t3",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 3,
+   "tipps": [
+    "† Torm leitet die Fahrt. Grunthe rechnet. Saltner lacht gern."
+   ],
+   "notiz": "Laßwitz nennt das Schleppseil eine Schlange: »Eine Schlange jagt über das Eis.« Am Pol ist im August die ganze Nacht Tag. Es ist kurz nach Mitternacht, und trotzdem scheint die Sonne."
+  }
+ ],
+ "aufloesung": "Vor ihnen wuchs eine Felswand in die Höhe. „Ballast weg!“, rief Torm. Sack um Sack fiel hinunter, und der Ballon stieg ganz knapp darüber. „Hurra!“ Davon wurde Saltner wach. „Sind wir da?“ Hinter den Bergen lag, wo sie nur Eis erwartet hatten, ein blaues Meer.",
+ "belohnung": {
+  "ep": 100,
+  "perlen": 10,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Was am Pol wirklich ist",
+  "text": "Als das Buch 1897 erschien, war noch nie jemand am Nordpol gewesen. Viele glaubten an ein offenes Meer dort. Heute weiß man: Am Nordpol schwimmt Eis auf einem tiefen Ozean. Berge und Inseln gibt es dort nicht."
+ },
+ "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp01_01b_das-blaue-meer.svg"
+}

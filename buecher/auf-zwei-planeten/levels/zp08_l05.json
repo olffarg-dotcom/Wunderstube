@@ -1,0 +1,100 @@
+{
+ "id": "zp08_l05",
+ "kapitel": 8,
+ "kapitelTitel": "Auf dem Mars",
+ "level": 5,
+ "titel": "Die Erde im Museum",
+ "buch": "Auf zwei Planeten (Kurd Laßwitz)",
+ "bild": "buecher/auf-zwei-planeten/bilder/zp08_05_die-erde-im-museum.svg",
+ "szene": "„Sammlungen von der Erde“ steht über dem nächsten Haus. Isma will hinein. In einem Zimmer ist alles so schwer wie auf der Erde. Endlich tanzen! Draußen am Geländer lehnt eine Figur. „Da haben sie ja den Saltner hingestellt“, lacht Isma. „Grüß Gott!“, ruft die Figur und dreht sich um. Er ist es wirklich! Zusammen sehen sie ein Theaterstück aus Licht: der Streit am Steinturm. Aber die Engländer tanzen darin einen wilden Kriegstanz und sehen aus wie Teufel. „So benehmen die sich doch gar nicht!“, schimpft Saltner. Was war wirklich, was ist erfunden?",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Du warst dabei. Was stimmt, und was hat das Theater dazugedichtet? Ordne die Karten zu.",
+   "tafeln": [
+    {
+     "id": "t1",
+     "name": "So war es"
+    },
+    {
+     "id": "t2",
+     "name": "Erfunden"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Matrosen bauten einen Steinturm",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Martier wurden gefesselt",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Niemand verstand die Sprache der anderen",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Der wilde Kriegstanz",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Matrosen, die wie Teufel aussehen",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Die unmöglichen Kleider",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 3,
+   "tipps": [
+    "† Du hast in Kapitel 7 gesehen, was wirklich geschah."
+   ],
+   "notiz": "»Man bringt ja den Martiern ganz falsche Begriffe von den Menschen bei«, sagt Saltner. Auf den Bildern wirken die Matrosen wie »fratzenhafte Gestalten, wahre Teufel«."
+  }
+ ],
+ "aufloesung": "Zwanzigtausend Zuschauer schrien vor Wut. Sie glaubten jedes Wort. In den Zeitungen stand es schon: Die Erde soll bestraft werden! Noch in diesem Winter fliegt ein Schiff zum Südpol der Erde, und Ill wird der Chef. „Eine Riesendummheit“, sagte Saltner. Isma bekam Angst. Wie sollte sie da jemals nach Hause kommen?",
+ "belohnung": {
+  "ep": 235,
+  "perlen": 23,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Stimmt das wirklich?",
+  "text": "Bilder können lügen, wenn jemand etwas dazuerfindet oder weglässt. Frag dich immer: Wer zeigt mir das, und war er dabei? Kino gab es übrigens gerade erst zwei Jahre, als das Buch erschien."
+ },
+ "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp08_05b_gruess-gott.svg"
+}

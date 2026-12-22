@@ -1,0 +1,46 @@
+{
+ "id": "zp02_l04",
+ "kapitel": 2,
+ "kapitelTitel": "Die Insel der Martier",
+ "level": 4,
+ "titel": "Essen aus der Wand",
+ "buch": "Auf zwei Planeten (Kurd Laßwitz)",
+ "bild": "buecher/auf-zwei-planeten/bilder/zp02_04_essen-aus-der-wand.svg",
+ "szene": "Am nächsten Tag will Saltner sich waschen. An der Wand sind lauter Drehknöpfe. Er dreht am ersten. Rums! Ein Tisch springt heraus und boxt ihn in den Bauch, und hinter ihm wächst ein Sessel aus dem Boden. „Wasser war das nicht“, sagt Saltner. Der zweite Knopf: Eine Schublade mit Trinkröhrchen haut ihm auf die Hand. Der dritte: Kleine braune Stangen purzeln in eine Schale, und es hört gar nicht mehr auf! Überall liegt Gebäck. „Das ist also ein Frühstück“, lacht er. Aber wo ist nun das Wasser? Vorsichtig dreht er weiter.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "abfolge",
+   "aufgabe": "Die Knöpfe an der Wand leuchten der Reihe nach auf: links, rechts, oben, unten. Merke dir die Folge und drehe sie genauso.",
+   "bewegungen": [
+    "Rechts",
+    "Unten",
+    "Links",
+    "Oben",
+    "Rechts"
+   ],
+   "runden": [
+    3,
+    4,
+    5
+   ],
+   "anzeigeMs": 1600,
+   "tipps": [
+    "† Sprich leise mit: links, rechts, oben, unten."
+   ],
+   "wort": "Knöpfe",
+   "notiz": "»Wir sind hier im Lande der automatischen Bedienung«, erklärt Saltner. Das verstreute Gebäck sammelt er auf, bevor jemand kommt. Se soll ihn nicht für einen dummen Menschen halten."
+  }
+ ],
+ "aufloesung": "Ein Schrank ging auf, dann brannten Lampen, dann wurde eine Schüssel glühend heiß. Endlich sprang in der Ecke ein kleiner Springbrunnen los. Wasser! Frisch gewaschen ging Saltner zu Grunthe hinüber. Der lag gemütlich im Bett und trank aus einem Schlauch. „Wie haben Sie das gefunden?“ „Einfach durch Nachdenken“, sagte Grunthe.",
+ "belohnung": {
+  "ep": 130,
+  "perlen": 13,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Zukunft von gestern",
+  "text": "Türen, die von allein aufgehen, Licht beim Betreten, Bildtelefone und Bücher auf einer Tafel: Vieles, was Laßwitz sich 1897 für die Martier ausdachte oder ähnlich beschrieb, gibt es heute wirklich."
+ },
+ "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp02_04b_einfach-nachgedacht.svg"
+}

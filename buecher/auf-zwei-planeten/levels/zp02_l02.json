@@ -1,0 +1,100 @@
+{
+ "id": "zp02_l02",
+ "kapitel": 2,
+ "kapitelTitel": "Die Insel der Martier",
+ "level": 2,
+ "titel": "Saltner und Se",
+ "buch": "Auf zwei Planeten (Kurd Laßwitz)",
+ "bild": "buecher/auf-zwei-planeten/bilder/zp02_02_saltner-und-se.svg",
+ "szene": "Saltner macht die Augen auf. Neben ihm steht eine Frau in einem rosa Schleier, und ihr Haar schillert wie eine Seifenblase. Sie zeigt auf sich: „Se!“ Dann auf ihn: „Saltner!“ Sie holt einen Atlas. Ihre Hand liegt auf der Erdkarte. „Ba“, sagt sie. Sie tippt auf Saltner: „Bat!“ Also heißt „Bat“ wohl Mensch. Die Inuit nennt sie „Kalalek“. „Ich bin aber keiner“, ruft Saltner, „ich bin ein Deutscher!“ Se blättert um. Da sind die Sonne und die Bahnen der Planeten. Sie zeigt stolz auf einen davon und sagt „Nu“. Und auf sich selbst: „Nume!“ Saltner wird ganz still. Es ist der Mars.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Welche Wörter gehören zur Erde, welche zum Mars? Ordne zu.",
+   "tafeln": [
+    {
+     "id": "t1",
+     "name": "Erde"
+    },
+    {
+     "id": "t2",
+     "name": "Mars"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Ba",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Bat",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Kalalek",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Nu",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Nume",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Se",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 3,
+   "tipps": [
+    "† „Ba“ sagt Se, als ihre Hand auf der Erdkarte liegt. „Nu“ sagt sie erst beim anderen Planeten."
+   ],
+   "notiz": "Saltner fragt auf Deutsch, Französisch, Englisch, Italienisch und Latein. Nichts hilft. »Er spricht, er spricht!«, freut sich Se. Sie streichelt ihm über das Haar, »Wie man ein Schoßhündchen streichelt«. Das gefällt Saltner nicht so sehr."
+  }
+ ],
+ "aufloesung": "Da kam Doktor Hil herein. „Trinken – Wein – Bat gut Wein trinken“, sagte Saltner auf Martisch. Se lachte hell auf, und der Doktor staunte: „Sie haben ja schon viel gelernt!“ Mit den Händen erzählte Se, dass noch einer lebte. Es war Grunthe. Und Torm? Von Torm wusste niemand etwas.",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 12,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Reden ohne Wörter",
+  "text": "Zeigen und Namen sagen, so fangen alle an, die keine gemeinsame Sprache haben. Probiere es aus: Erkläre jemandem ohne Worte, dass du Hunger hast. Saltner und Se haben es genauso gemacht."
+ },
+ "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp02_02b_doktor-hil-staunt.svg"
+}

@@ -1,0 +1,107 @@
+{
+ "id": "zp03_l02",
+ "kapitel": 3,
+ "kapitelTitel": "Zu Gast bei den Numen",
+ "level": 2,
+ "titel": "La in Gefahr",
+ "buch": "Auf zwei Planeten (Kurd Laßwitz)",
+ "bild": "buecher/auf-zwei-planeten/bilder/zp03_02_la-in-gefahr.svg",
+ "szene": "Im Eis hat jemand etwas Dunkles gesehen. Ist es Torm? Saltner fährt sofort hin, mit Seil und Eispickel. Zwei Inuit helfen ihm, und La kommt mit, um zu übersetzen. Saltner klettert voraus. Aber was er findet, ist nur eine Decke aus dem Ballon. Da hört er Rufe. La wollte in eine Gletscherspalte schauen, und eine Stange ist weggerutscht. Jetzt liegt sie tief unten auf einem Felsblock, der im Eis klemmt. Ihr Kugelhelm hat sie gerettet. Aber hinaufklettern kann sie nicht. Hier ist sie viel zu schwer! Saltner bindet sich das Seil um.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Führe Saltner am Seil hinunter zu La und wieder hinauf ans Boot. Weiche den Eiszacken aus.",
+   "breite": 7,
+   "hoehe": 10,
+   "wegpunkte": [
+    {
+     "x": 1,
+     "y": 0,
+     "name": "Steg"
+    },
+    {
+     "x": 1,
+     "y": 3,
+     "name": "Eiswand"
+    },
+    {
+     "x": 3,
+     "y": 6,
+     "name": "Felsblock mit La"
+    },
+    {
+     "x": 5,
+     "y": 7,
+     "name": "Rand der Spalte"
+    },
+    {
+     "x": 5,
+     "y": 4,
+     "name": "Aufzug"
+    },
+    {
+     "x": 4,
+     "y": 0,
+     "name": "Boot"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 2,
+     "y": 1,
+     "kurz": "E",
+     "name": "Lose Eiszacken†"
+    },
+    {
+     "x": 2,
+     "y": 2,
+     "kurz": "E",
+     "name": "Lose Eiszacken†"
+    },
+    {
+     "x": 3,
+     "y": 2,
+     "kurz": "E",
+     "name": "Lose Eiszacken†"
+    },
+    {
+     "x": 4,
+     "y": 5,
+     "kurz": "S",
+     "name": "Tiefe Spalten†"
+    },
+    {
+     "x": 4,
+     "y": 6,
+     "kurz": "S",
+     "name": "Tiefe Spalten†"
+    },
+    {
+     "x": 3,
+     "y": 5,
+     "kurz": "S",
+     "name": "Tiefe Spalten†"
+    }
+   ],
+   "zuglimitPuffer": 4,
+   "rasterHinweis": "† Lage frei gezeichnet",
+   "tipps": [
+    "† Geh links an den Eiszacken vorbei hinunter und rechts wieder hinauf."
+   ],
+   "minZuege": 19,
+   "notiz": "La lernt Deutsch, und auch der jüngere der beiden Inuit kann ein paar Wörter: »Nicht hier. Warten. Nume kommen.« Ganz allein im Eis dachte La an ihren Planeten: »Noch einmal möcht' ich ihn sehen, meinen schönen Nu«."
+  }
+ ],
+ "aufloesung": "Saltner kniete neben ihr auf dem Felsen und wickelte sie in die Decke. „Ein zweites Seil!“, rief er nach oben. Dann zogen die anderen beide hinauf, ganz langsam. „Ich weiß, was ich Ihnen verdanke“, sagte La. Von da an hatten die Martier großen Respekt vor Saltner. Und La dachte öfter an ihn, als sie zugeben wollte.",
+ "belohnung": {
+  "ep": 135,
+  "perlen": 13,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Gletscherspalten",
+  "text": "Ein Gletscher fließt langsam ins Tal. Dabei reißt das Eis auf, und es entstehen Spalten. Manche sind unter Schnee versteckt. Darum gehen Bergsteiger auf Gletschern immer am Seil."
+ },
+ "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp03_02b_wieder-oben.svg"
+}

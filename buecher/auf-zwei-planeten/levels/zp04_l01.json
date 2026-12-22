@@ -1,0 +1,46 @@
+{
+ "id": "zp04_l01",
+ "kapitel": 4,
+ "kapitelTitel": "6356 Kilometer hoch",
+ "level": 1,
+ "titel": "Auffahrt im Flugwagen",
+ "buch": "Auf zwei Planeten (Kurd Laßwitz)",
+ "bild": "buecher/auf-zwei-planeten/bilder/zp04_01_auffahrt-im-flugwagen.svg",
+ "szene": "Über dem Pol schwebt ein riesiger Ring, so hoch, dass man ihn von unten nicht sieht: 6356 Kilometer! Dort ist der Bahnhof der Martier. Heute dürfen Grunthe und Saltner mit hinauf. Der Flugwagen ist eine Kugel ohne Fenster. „Stellen Sie sich in das Gestell und halten Sie sich fest“, sagt La. Eine tiefe Glocke, dann ein dumpfer Knall. Plötzlich ist nichts mehr schwer! La und zwei Freundinnen stoßen sich vom Boden und von den Wänden ab und tanzen durch die Luft. Grunthe lässt sein Fernrohr los. Es bleibt einfach schweben.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "abfolge",
+   "aufgabe": "La tanzt schwerelos durch den Wagen: links, rechts, oben, unten. Merke dir, wo sie sich abstößt, und tippe es nach.",
+   "bewegungen": [
+    "Unten",
+    "Oben",
+    "Rechts",
+    "Links",
+    "Oben"
+   ],
+   "runden": [
+    3,
+    4,
+    5
+   ],
+   "anzeigeMs": 1600,
+   "tipps": [
+    "† Sprich leise mit: links, rechts, oben, unten."
+   ],
+   "wort": "Sprünge",
+   "notiz": "Auf halbem Weg dreht sich die Kugel um. »Sie stehen jetzt auf dem Kopfe«, erklärt La. Saltner seufzt: »wollen Sie mich denn vollständig verdreht machen?«"
+  }
+ ],
+ "aufloesung": "Jetzt wollte Grunthe es selbst versuchen. Ein Schritt, und schon ruderte er mit Armen und Beinen in der Luft! Drei Martier mussten ihn wieder einfangen. „Man muss alles versuchen“, sagte er ernst. Dann hatte Saltner das Gefühl zu fallen. „Wir stürzen ab!“, rief er. „Ja“, lachte La, „aber nach oben!“",
+ "belohnung": {
+  "ep": 145,
+  "perlen": 14,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Fahrstuhl ins All",
+  "text": "Forscher überlegen heute wirklich, ob man einen Aufzug in den Weltraum bauen könnte, an einem sehr langen Seil. Das Seil müsste viel fester sein als alles, was man bisher herstellen kann."
+ },
+ "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp04_01b_grunthe-schwebt.svg"
+}

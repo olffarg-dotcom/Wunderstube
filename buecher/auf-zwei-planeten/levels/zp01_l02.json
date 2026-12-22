@@ -1,0 +1,85 @@
+{
+ "id": "zp01_l02",
+ "kapitel": 1,
+ "kapitelTitel": "Zum Nordpol",
+ "level": 2,
+ "titel": "Welcher Tag ist am Pol?",
+ "buch": "Auf zwei Planeten (Kurd Laßwitz)",
+ "bild": "buecher/auf-zwei-planeten/bilder/zp01_02_welcher-tag-ist-am-pol.svg",
+ "szene": "„Es lebe der Nordpol!“ Die drei stoßen mit Ismas Champagner an. Aber wo genau ist der Pol? Die Sonne hilft nicht weiter, und dem Kompass kann man hier nicht trauen. „Vermutlich ist es drei Uhr morgens am 19. August“, sagt Grunthe. „Vielleicht ist es aber auch schon Mittag. Hier oben treffen sich alle Tageszeiten.“ Er erklärt es so: „Gehen Sie nach Westen um den Pol herum, dann müssen Sie Ihren Kalender einen Tag zurückstellen. Gehen Sie nach Osten, einen Tag vor. In Wirklichkeit bleibt es natürlich derselbe Tag.“ Saltner stöhnt: „Dann brauche ich einen Kalender zum Ankleben!“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Denke nach wie Grunthe.",
+   "frage": "Warum weiß niemand genau, wo der Pol ist?",
+   "optionen": [
+    {
+     "text": "Kompass und Sonne helfen nicht.",
+     "richtig": true
+    },
+    {
+     "text": "Torm hat die Karte verloren."
+    },
+    {
+     "text": "Es ist stockdunkel."
+    }
+   ],
+   "tipps": [
+    "† Beides hilft sonst, die Richtung zu finden."
+   ],
+   "notiz": "Grunthe stößt auf Isma nicht mit an, denn mit Frauen will er nichts zu tun haben. Erst bei »Es lebe der Nordpol!« hebt er den Becher und setzt hinzu: »Es lebe die Menschheit!«"
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Denke nach wie Grunthe.",
+   "frage": "Du läufst nach Westen um den Pol. Was macht dein Kalender?",
+   "optionen": [
+    {
+     "text": "Er geht einen Tag zurück.",
+     "richtig": true
+    },
+    {
+     "text": "Er geht einen Tag vor."
+    },
+    {
+     "text": "Er springt um ein Jahr."
+    }
+   ],
+   "tipps": [
+    "† Grunthe erklärt, was beim Laufen nach Westen geschieht."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Denke nach wie Grunthe.",
+   "frage": "Welcher Tag ist es danach wirklich?",
+   "optionen": [
+    {
+     "text": "derselbe wie vorher",
+     "richtig": true
+    },
+    {
+     "text": "der 7. August"
+    },
+    {
+     "text": "Silvester"
+    }
+   ],
+   "tipps": [
+    "† Hast du durch das Laufen wirklich Zeit gewonnen oder verloren?"
+   ]
+  }
+ ],
+ "aufloesung": "„Zu dumm“, brummte Saltner. „Da sind wir vielleicht gerade am Nordpol und merken es nicht!“ Torm lachte. Der Ballon trieb langsam über das Wasser. Eine der Inseln da unten sah merkwürdig aus. Sie war klein, ganz glatt und viel zu regelmäßig.",
+ "belohnung": {
+  "ep": 105,
+  "perlen": 10,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Die Datumsgrenze",
+  "text": "Auch auf dem Meer gibt es eine Linie, an der sich das Datum ändert. Sie läuft durch den Pazifik. Wer sie nach Westen überquert, überspringt einen Tag. Wer nach Osten fährt, erlebt einen Tag doppelt."
+ },
+ "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp01_02b_die-seltsame-insel.svg"
+}

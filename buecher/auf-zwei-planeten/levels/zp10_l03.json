@@ -1,0 +1,107 @@
+{
+ "id": "zp10_l03",
+ "kapitel": 10,
+ "kapitelTitel": "Durch die Wüste Gol",
+ "level": 3,
+ "titel": "Aufstieg zur Wüste",
+ "buch": "Auf zwei Planeten (Kurd Laßwitz)",
+ "bild": "buecher/auf-zwei-planeten/bilder/zp10_03_aufstieg-zur-wueste.svg",
+ "szene": "Ein Bergmann nimmt Saltner in der Schwebebahn mit nach oben. „Gibt es auf der Erde denn Leute mit Vernunft?“, fragt er. „Ein bisschen“, sagt Saltner. Am Himmel strahlt ein heller Morgenstern. Es ist die Erde! Dann geht die Sonne auf, und schnell wird es glühend heiß. Saltner klettert trotzdem weiter, durch eine enge Schlucht hinauf. Unten rufen ihm Leute etwas nach. Er versteht sie nicht. Oben ist ein weißer Draht gespannt. Er steigt einfach darüber. Da steht ein seltsames Haus auf zwei Pfeilern. Schatten! Er klettert hinein und schläft ein.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Führe Saltner hinauf zur Wüste Gol. Bleib im Schatten, wo die Sonne die Felsen nicht glühend macht.",
+   "breite": 7,
+   "hoehe": 10,
+   "wegpunkte": [
+    {
+     "x": 1,
+     "y": 9,
+     "name": "Bahnhof"
+    },
+    {
+     "x": 3,
+     "y": 8,
+     "name": "Schwebebahn"
+    },
+    {
+     "x": 5,
+     "y": 6,
+     "name": "Felsterrasse"
+    },
+    {
+     "x": 3,
+     "y": 4,
+     "name": "Schlucht"
+    },
+    {
+     "x": 1,
+     "y": 3,
+     "name": "Weißer Draht"
+    },
+    {
+     "x": 3,
+     "y": 0,
+     "name": "Haus auf Pfeilern"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 3,
+     "y": 7,
+     "kurz": "H",
+     "name": "Heißer Felshang†"
+    },
+    {
+     "x": 3,
+     "y": 6,
+     "kurz": "H",
+     "name": "Heißer Felshang†"
+    },
+    {
+     "x": 4,
+     "y": 6,
+     "kurz": "H",
+     "name": "Heißer Felshang†"
+    },
+    {
+     "x": 2,
+     "y": 2,
+     "kurz": "G",
+     "name": "Glühender Felshang†"
+    },
+    {
+     "x": 3,
+     "y": 2,
+     "kurz": "G",
+     "name": "Glühender Felshang†"
+    },
+    {
+     "x": 2,
+     "y": 1,
+     "kurz": "G",
+     "name": "Glühender Felshang†"
+    }
+   ],
+   "zuglimitPuffer": 3,
+   "rasterHinweis": "† Lage frei gezeichnet",
+   "tipps": [
+    "† Geh erst rechts hinauf. Am weißen Draht entlang geht es links nach oben."
+   ],
+   "minZuege": 19,
+   "notiz": "Ein Haus wie zwei Boote: »auf das man ein zweites mit dem Kiel nach oben gesetzt hatte«. Beim Einschlafen denkt Saltner noch: »Jetzt nur nicht die Zeit verschlafen, bloß einen Augenblick ruhen.«"
+  }
+ ],
+ "aufloesung": "Das war kein Haus. Und der weiße Draht war eine Warnung: Betreten verboten! Saltner lag in einem Luftschiff, mitten auf dem Schießplatz der Martier. Hier probten sie nämlich, ob ihre Schiffe die Kanonen der Menschen aushalten. Auf einmal machte es: RUMMS!",
+ "belohnung": {
+  "ep": 250,
+  "perlen": 25,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Die Erde am Marshimmel",
+  "text": "Das hat Laßwitz richtig beschrieben. Vom Mars aus ist die Erde ein heller Morgenstern oder Abendstern. Im Jahr 2004 hat ein Marsroboter sie zum ersten Mal vom Boden aus fotografiert: ein winziger Lichtpunkt."
+ },
+ "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp10_03b_morgenstern-erde.svg"
+}
