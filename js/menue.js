@@ -364,7 +364,7 @@
         'Spieltexte: die Kürzungen und Nacherzählungen, die Aufgaben, Tipps und Erklärungen sind mit KI geschrieben (Claude von Anthropic).',
         'Spiele und Programm: die Rätsel, die Spiele der Wunderstube, die Klänge und die Musik sind mit KI entworfen und programmiert (Claude). Klänge und Musik entstehen im Gerät, es werden keine Musikdateien geladen.',
         'Stimmen: Hörbücher und Vorlesen sind von einer KI-Stimme gesprochen (Google Gemini).',
-        'Übersetzung: Die Geschichten von H. P. Lovecraft hat eine KI aus dem Englischen übersetzt (Claude), eine zweite hat die Übersetzung geprüft (Google Gemini).',
+        'Übersetzung: Die Geschichten von H. P. Lovecraft hat eine KI aus dem Englischen übersetzt (Claude), eine zweite hat die Übersetzung geprüft (Google Gemini). „Stolz und Vorurteil“ von Jane Austen hat ebenfalls eine KI übersetzt (Claude).',
         'Nicht von KI: alle anderen Originaltexte im Original-Hörbuch und die Fabeln. Sie stammen von den Autoren und ihren Übersetzern; die KI liest sie nur vor.'
       ]),
       $('h2', { text: 'Geschichten und Quellen' }),

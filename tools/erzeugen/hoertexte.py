@@ -8,7 +8,8 @@ import glob, json, os, re
 APP = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..')
 BUECHER = {'nautilus': 'levels', 'poe': 'buecher/poe/levels', 'schatzinsel': 'buecher/schatzinsel/levels',
            'silbersee': 'buecher/silbersee/levels', 'zeitmaschine': 'buecher/zeitmaschine/levels', 'lovecraft': 'buecher/lovecraft/levels',
-           'tom-sawyer': 'buecher/tom-sawyer/levels', 'robinson': 'buecher/robinson/levels'}
+           'tom-sawyer': 'buecher/tom-sawyer/levels', 'robinson': 'buecher/robinson/levels',
+           'stolz-und-vorurteil': 'buecher/stolz-und-vorurteil/levels'}
 GEHEIMSCHRIFT = re.compile(r':\s*„[0-9†‡*;:()?.+\-–¶\]\[I]{20,}“')
 
 
