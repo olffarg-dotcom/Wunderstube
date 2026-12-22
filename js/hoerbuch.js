@@ -417,6 +417,8 @@
       stand: `${baende ? (k.band === 1 ? 'Erster Band · ' : 'Zweiter Band · ') : ''}${erzaehlungen ? k.titel : 'Kapitel ' + k.nr} · ${n + 1}/${k.teile.length}`,
       meta: erzaehlungen ? k.titel : `${k.nr}. ${k.titel}`, album: baende ? `${k.band === 1 ? 'Erster' : 'Zweiter'} Band` : 'Original', buchTitel: buch.titel,
       audio: (buch.originalAudio || {})[t.id] }));
+    // Beginnt das Buch ohne Bild (Nautilus, erster Teil), gleich das erste folgende zeigen statt eines leeren Schirms
+    if (liste.length && !liste[0].bild && !liste[0].bilder) liste[0].bild = (liste.find(a => a.bild) || {}).bild;
     const start = fortsetzen ? Math.max(0, liste.findIndex(a => a.pos === fortsetzen.pos)) : 0;
     spielen(liste, { start, satz: fortsetzen && fortsetzen.satz, zeit: fortsetzen && fortsetzen.zeit, merke: merker('original', buch.id) });
   }
