@@ -17,4 +17,6 @@ jobs:
           git config user.name "github-actions"
           git config user.email "github-actions@users.noreply.github.com"
           git add js/version.js
-          git diff --cached --quiet || (git commit -m "Version stempeln [skip ci]" && git push)
+          # ohne [skip ci]: sonst baut Cloudflare den Stempel nicht und die App zeigt die Nummer der vorigen Fassung.
+          # Keine Schleife: Pushes mit GITHUB_TOKEN starten keine Workflows, und js/version.js ist oben ausgenommen.
+          git diff --cached --quiet || (git commit -m "Version stempeln" && git push)
