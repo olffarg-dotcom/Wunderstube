@@ -191,6 +191,26 @@
     function zurueck() {
       if (document.visibilityState === 'visible' && laeuft && !beendet && liste[i] && liste[i].audio && ton.paused && !ton.ended && ton.src) tonStarten(liste[i]);
     }
+    // Wächter (auch bei dunklem Bildschirm): Das System kann die Wiedergabe anhalten oder das Laden hängen lassen,
+    // ohne dass ein Fehler gemeldet wird. Alle 2 s prüfen; hängt sie > 4 s, Datei an gleicher Stelle neu laden / ▶ erneut senden.
+    // Ereignisse landen zusätzlich in einem kleinen Protokoll (localStorage 'hbProtokoll') zur Fehlersuche.
+    const prot = (was) => { try { const l = JSON.parse(localStorage.getItem('hbProtokoll') || '[]'); l.push([new Date().toISOString().slice(11, 19), was, document.visibilityState[0], Math.round(ton.currentTime || 0), ton.readyState, i]); localStorage.setItem('hbProtokoll', JSON.stringify(l.slice(-60))); } catch (e) { /* egal */ } };
+    ['pause', 'waiting', 'stalled', 'suspend', 'error', 'ended', 'playing'].forEach(n => ton.addEventListener(n, () => prot(n)));
+    let wZeit = -1, wStill = 0;
+    const waechter = setInterval(() => {
+      const a = liste[i];
+      if (beendet) return clearInterval(waechter);
+      if (!laeuft || !a || !a.audio || tonGeladen !== a.audio || !ton.src) { wStill = 0; wZeit = -1; return; }
+      const t = ton.currentTime;
+      if (t === wZeit && !ton.ended) wStill++; else wStill = 0;
+      wZeit = t;
+      if (wStill >= 2) {                       // 4 s ohne Fortschritt trotz „läuft“
+        wStill = 0; prot('wächter');
+        if (ton.paused) { tonStarten(a); return; }
+        const quelle = tonGeladen;             // hängt beim Laden: neu laden, gleiche Stelle
+        ton.src = quelle; ton.addEventListener('loadedmetadata', () => { try { ton.currentTime = t; } catch (e) { /* egal */ } }, { once: true }); tonStarten(a);
+      }
+    }, 2000);
     // Satzmarkierung beim Audio: grob nach Zeichenanteil
     ton.addEventListener('timeupdate', () => {
       if (!ton.duration || !teile.length) return;
