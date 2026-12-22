@@ -29,7 +29,7 @@ FIG = {
  'isma': "Isma Torm, a slender woman of about thirty with light brown hair pinned up, lively blue eyes, high-necked light blue travelling dress of about 1897",
  'ill': "Ill, an exceptionally tall, dignified elderly Martian with snow-white hair and very large dark eyes, clean-shaven, a long dark draped robe with a silver clasp",
  'hil': "Hil, an elderly friendly Martian physician with pale hair and very large eyes, slightly bent, light grey draped robe",
- 'fru': "Fru, a middle-aged Martian engineer with short brown hair, very large attentive eyes, plain dark blue draped robe with a tool belt",
+ 'fru': "Fru, a middle-aged Martian man, an engineer with a broad masculine face, short brown beard and short brown hair, very large attentive eyes, plain dark blue draped robe with a tool belt",
  'oss': "Oss, a strong Martian man of about forty with black hair and very large piercing eyes, a proud hard face, yellow and red official robe; on Earth he always wears a wide transparent bell-shaped glass helmet carried by thin struts on his shoulders",
  'mutter': "Saltner's mother, a petite old lady of nearly seventy with white hair in a bun, a kind wrinkled face, dark Tyrolean dress with a flowered shawl and apron",
  'keswick': "Captain Keswick, a British naval officer of about fifty with a short grey beard, upright, dark blue double-breasted uniform and peaked cap",
