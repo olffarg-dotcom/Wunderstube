@@ -1,0 +1,100 @@
+{
+ "id": "rc01_l04",
+ "kapitel": 1,
+ "kapitelTitel": "Fort von zu Hause",
+ "level": 4,
+ "titel": "Umkehren oder weiter?",
+ "buch": "Robinson Crusoe (Daniel Defoe)",
+ "bild": "buecher/robinson/bilder/rc01_04_umkehren-oder-weiter.svg",
+ "szene": "Robinson ist gerettet. Und nun? Sein Verstand sagt: Fahr heim! Dafür spricht viel. Der Vater wäre glücklich. Schon zweimal war Robinson in einem Sturm in Gefahr. Und der Vater seines Freundes, dem das Schiff gehörte, warnt ihn: Er sei nicht zum Seemann bestimmt. Aber etwas zieht ihn fort. Er hat noch Geld in der Tasche. Er schämt sich, denn die Nachbarn würden ihn auslachen. Und die Angst vor dem Sturm verblasst mit jedem Tag.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Was spricht wofür?",
+   "tafeln": [
+    {
+     "id": "t1",
+     "name": "Das spricht fürs Heimkehren"
+    },
+    {
+     "id": "t2",
+     "name": "Das zieht ihn fort"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Der Vater wäre glücklich",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Zweimal war er in Gefahr",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Der Schiffsbesitzer warnt ihn",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Er hat noch Geld",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Die Nachbarn würden lachen",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Die Angst verblasst",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 4,
+   "tipps": [
+    "† Der Vater und sein Rat ziehen Robinson nach Hause. Geld und Scham ziehen ihn fort."
+   ],
+   "notiz": "»Junger Mann, Ihr dürft niemals wieder zur See gehen«, hatte der Schiffsbesitzer gesagt. Als er hörte, dass Robinson von zu Hause weggelaufen war, wurde er zornig. Nicht »um tausend Pfund« wolle er noch einmal mit ihm auf demselben Schiff fahren."
+  }
+ ],
+ "aufloesung": "Robinson fuhr nicht heim. Er ging nach London und suchte sich ein neues Schiff. Seine Eltern hörten nur, dass sein erstes Schiff gesunken war. Lange glaubten sie, er sei ertrunken.",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 12,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Aberglaube auf See",
+  "text": "Viele Seeleute glaubten, dass manche Menschen einem Schiff Unglück bringen."
+ },
+ "bildLoesung": "buecher/robinson/bilder/rc01_04b_london.svg"
+}

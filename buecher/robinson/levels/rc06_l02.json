@@ -1,0 +1,92 @@
+{
+ "id": "rc06_l02",
+ "kapitel": 6,
+ "kapitelTitel": "Die Insel erkunden",
+ "level": 2,
+ "titel": "Trauben werden Rosinen",
+ "buch": "Robinson Crusoe (Daniel Defoe)",
+ "bild": "buecher/robinson/bilder/rc06_02_trauben-werden-rosinen.svg",
+ "szene": "So viele Trauben! Robinson pflückt einen großen Haufen und lässt ihn liegen, weil er ihn nicht tragen kann. Als er mit zwei Säcken zurückkommt, ist alles zertreten und halb aufgefressen. Das waren wohl wilde Tiere. Nun denkt er nach. Er pflückt neue Trauben und hängt sie an die Zweige der Bäume, hoch in die Sonne. Ein paar Wochen später sind daraus Rosinen geworden! Schnell nimmt er sie ab und trägt sie in seine Höhle. Kaum ist er fertig, beginnt der große Regen.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Bringe die Traubenernte in die richtige Reihenfolge.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Robinson häuft Trauben auf"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Tiere zertreten den Haufen"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Er hängt neue Trauben in die Bäume"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Die Sonne macht Rosinen daraus"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Er trägt sie in die Höhle"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Der große Regen beginnt"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 3,
+   "tipps": [
+    "† Der erste Versuch geht schief. Der Regen kommt erst, als alles in der Höhle ist."
+   ],
+   "notiz": "Über zweihundert große Trauben hatte Robinson »eingeheimst«. Mittags gab es Ziegenfleisch oder Schildkröte, abends Schildkröteneier. Suppe konnte er nicht kochen. Dafür fehlte ihm »ein taugliches Gefäß«."
+  }
+ ],
+ "aufloesung": "Zwei Monate lang regnete es fast jeden Tag. Robinson saß trocken in seiner Höhle und aß zum Frühstück Rosinen. Da kam seine verschwundene Katze zurück, mit drei Jungen! Später wurden es so viele Katzen, dass er kaum noch wusste, wohin damit.",
+ "belohnung": {
+  "ep": 170,
+  "perlen": 17,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Trocknen macht haltbar",
+  "text": "Schimmel und Bakterien brauchen Wasser. Trocknet man Obst in der Sonne, können sie sich kaum vermehren."
+ },
+ "bildLoesung": "buecher/robinson/bilder/rc06_02b_familienzuwachs.svg"
+}

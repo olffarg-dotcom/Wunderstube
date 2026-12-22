@@ -1,0 +1,92 @@
+{
+ "id": "rc09_l05",
+ "kapitel": 9,
+ "kapitelTitel": "Freitag",
+ "level": 5,
+ "titel": "Ein Name und die ersten Worte",
+ "buch": "Robinson Crusoe (Daniel Defoe)",
+ "bild": "buecher/robinson/bilder/rc09_05_ein-name-und-die-ersten-worte.svg",
+ "szene": "In der Höhle gibt Robinson dem jungen Mann Brot, Rosinen und Wasser. Danach schläft der Fremde tief und fest. Als er aufwacht, läuft er zu Robinson, der gerade die Ziegen melkt. Nun bekommt er einen Namen. Heute ist Freitag, also nennt Robinson ihn Freitag. Dann lernt Freitag seine ersten Wörter: „Herr“, „ja“ und „nein“. Danach tunken beide Brot in Milch. Freitag nickt, das schmeckt ihm! Am nächsten Tag näht Robinson ihm eine Jacke und eine Mütze. Freitag ist stolz.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Bringe Freitags erste Tage in die richtige Reihenfolge.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Brot, Rosinen und Wasser"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Tief schlafen"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Einen Namen bekommen"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "„ja“ und „nein“ lernen"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Brot in Milch tunken"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Neue Kleider"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Den Namen bekommt er erst nach dem Aufwachen. Die Kleider gibt es am nächsten Tag."
+   ],
+   "notiz": "»Er war ein stattlicher, hübscher Kerl«, schreibt Robinson, etwa sechsundzwanzig Jahre alt. Beim Lernen war Freitag »der aufgeweckteste Schüler, den man sich denken kann«. Robinson freute sich jeden Tag, endlich mit jemandem zu reden."
+  }
+ ],
+ "aufloesung": "Zuerst drückte die Jacke unter den Armen. Robinson machte sie weiter. Nachts schlief Freitag in einem kleinen Zelt zwischen den beiden Mauern. Robinson traute ihm noch nicht ganz. Bald schämte er sich dafür, denn einen treueren Freund konnte es nicht geben.",
+ "belohnung": {
+  "ep": 230,
+  "perlen": 23,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Wie hieß Freitag wirklich?",
+  "text": "Das erfahren wir nie. Robinson fragt nicht danach. Er gibt ihm einen neuen Namen und lässt sich „Herr“ nennen. Defoe fand das um 1719 normal. Heute wissen wir: Jeder Mensch hat ein Recht auf seinen eigenen Namen, und niemand gehört einem anderen."
+ },
+ "bildLoesung": "buecher/robinson/bilder/rc09_05b_die-neuen-kleider.svg"
+}

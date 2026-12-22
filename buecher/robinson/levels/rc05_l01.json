@@ -1,0 +1,85 @@
+{
+ "id": "rc05_l01",
+ "kapitel": 5,
+ "kapitelTitel": "Tagebuch, Beben, Fieber",
+ "level": 1,
+ "titel": "Der Kalender am Pfosten",
+ "buch": "Robinson Crusoe (Daniel Defoe)",
+ "bild": "buecher/robinson/bilder/rc05_01_der-kalender-am-pfosten.svg",
+ "szene": "Zwölf Tage ist Robinson nun auf der Insel. Bald wird er nicht mehr wissen, welcher Tag heute ist! Also stellt er am Strand einen großen Pfosten auf. Darauf schnitzt er: „Hier bin ich am 30. September 1659 gelandet.“ Jeden Tag kommt eine Kerbe dazu. An jedem siebten Tag macht er sie doppelt so lang, das ist der Sonntag. Und am ersten Tag jedes Monats schnitzt er eine noch größere Kerbe. So hat er Tage, Wochen und Monate im Griff.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Lies Robinsons Kalender.",
+   "frage": "Wann ist Robinson gelandet?",
+   "optionen": [
+    {
+     "text": "am 30. September 1659",
+     "richtig": true
+    },
+    {
+     "text": "am 1. September 1659"
+    },
+    {
+     "text": "am 30. Dezember 1659"
+    }
+   ],
+   "tipps": [
+    "† Das hat er in den Pfosten geschnitzt."
+   ],
+   "notiz": "»Ich armer unglückseliger Robinson Crusoe«, so beginnt das Tagebuch. Ohne Feder und Tinte, fürchtete er, würde er »den Sonntag nicht mehr von den Wochentagen« unterscheiden können. Die Tinte ging später zu Ende. Neue konnte er nicht machen."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Lies Robinsons Kalender.",
+   "frage": "Was bedeutet eine doppelt so lange Kerbe?",
+   "optionen": [
+    {
+     "text": "Es ist Sonntag.",
+     "richtig": true
+    },
+    {
+     "text": "Es hat geregnet."
+    },
+    {
+     "text": "Ein Schiff war da."
+    }
+   ],
+   "tipps": [
+    "† Diese Kerbe kommt an jedem siebten Tag."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Lies Robinsons Kalender.",
+   "frage": "Seit der letzten langen Kerbe sind sechs kurze dazugekommen. Was schnitzt Robinson morgen?",
+   "optionen": [
+    {
+     "text": "wieder eine lange",
+     "richtig": true
+    },
+    {
+     "text": "noch eine kurze"
+    },
+    {
+     "text": "gar keine"
+    }
+   ],
+   "tipps": [
+    "† Sechs und eins sind sieben. Was passiert an jedem siebten Tag?"
+   ]
+  }
+ ],
+ "aufloesung": "Auch Papier und Tinte hatte Robinson vom Schiff geholt. Damit schrieb er Tagebuch. Der erste Eintrag war traurig: Er nannte die Insel „das Eiland der Verzweiflung“. Seine Gefährten waren tot, er war allein. Nur ein Hund und zwei Katzen vom Schiff leisteten ihm Gesellschaft.",
+ "belohnung": {
+  "ep": 160,
+  "perlen": 16,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Kerben zählen",
+  "text": "Schon vor vielen Tausend Jahren ritzten Menschen Striche in Knochen und Holz, vermutlich um etwas zu zählen."
+ },
+ "bildLoesung": "buecher/robinson/bilder/rc05_01b_das-tagebuch.svg"
+}

@@ -1,0 +1,83 @@
+{
+ "id": "rc04_l02",
+ "kapitel": 4,
+ "kapitelTitel": "Das Wrack",
+ "level": 2,
+ "titel": "Das Floß",
+ "buch": "Robinson Crusoe (Daniel Defoe)",
+ "bild": "buecher/robinson/bilder/rc04_02_das-floss.svg",
+ "szene": "Wer kein Boot hat, baut sich eins. Robinson wirft große Hölzer über Bord und bindet jedes an ein Seil, damit es nicht wegtreibt. Dann klettert er hinab und verschnürt sie zu einem Floß. Quer darüber legt er Bretter. Jetzt trägt es ihn, aber noch keine schwere Last. Also sägt er einen Mast in drei Stücke und macht das Floß damit stärker. Zuletzt lässt er drei leere Matrosenkisten hinunter und füllt die erste mit Essen: Brot, Reis, Käse und getrocknetes Ziegenfleisch.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Baue das Floß in der richtigen Reihenfolge.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Hölzer über Bord werfen"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Die Hölzer zusammenbinden"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Bretter quer darüberlegen"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Das Floß mit Maststücken verstärken"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Die Kisten hinunterlassen"
+    }
+   ],
+   "minZuege": 5,
+   "zuglimitPuffer": 3,
+   "tipps": [
+    "† Erst schwimmt das Holz, dann wird es verbunden. Beladen wird ganz zum Schluss."
+   ],
+   "notiz": "Auch an Waffen dachte Robinson: Er fand zwei Vogelflinten, zwei Pistolen und zwei alte, rostige Säbel. Von drei Pulverfässchen waren zwei trocken geblieben. Das alles kam mit auf das Floß."
+  }
+ ],
+ "aufloesung": "Nun suchte Robinson nach Werkzeug. Lange fand er nichts. Endlich stand er vor der Kiste des Zimmermanns. Das war für ihn mehr wert als ein ganzes Schiff voller Gold!",
+ "belohnung": {
+  "ep": 150,
+  "perlen": 15,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Warum Holz schwimmt",
+  "text": "Holz ist leichter als die gleiche Menge Wasser. Viele Stämme zusammen tragen darum auch schwere Kisten."
+ },
+ "bildLoesung": "buecher/robinson/bilder/rc04_02b_die-zimmermannskiste.svg"
+}

@@ -1,0 +1,45 @@
+{
+ "id": "rc12_l02",
+ "kapitel": 12,
+ "kapitelTitel": "Heimkehr",
+ "level": 2,
+ "titel": "Freitag und der Bär",
+ "buch": "Robinson Crusoe (Daniel Defoe)",
+ "bild": "buecher/robinson/bilder/rc12_02_freitag-und-der-baer.svg",
+ "szene": "Robinson will auf dem Landweg nach Hause. In den Bergen liegt hoher Schnee. Freitag hat noch nie welchen gesehen! Da kommt ein großer Bär aus dem Wald. „Ich bringe euch zum Lachen!“, ruft Freitag. Er wirft dem Bären einen Stein an den Kopf. Der Bär rennt ihm nach. Schnell klettert Freitag auf einen Baum, bis ans dünne Ende eines Astes. Der Bär klettert hinterher. Da wippt Freitag auf dem Ast, und der Bär muss tanzen! Alle lachen. Dann springt Freitag leicht wie eine Feder hinunter.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "abfolge",
+   "aufgabe": "Merke dir Freitags Kunststück.",
+   "bewegungen": [
+    "Stein",
+    "Baum",
+    "Wippender Ast",
+    "Sprung"
+   ],
+   "runden": [
+    2,
+    3,
+    4
+   ],
+   "anzeigeMs": 1600,
+   "tipps": [
+    "† Erst ärgert Freitag den Bären, dann klettert er, dann wippt er, dann springt er."
+   ],
+   "wort": "Bilder",
+   "notiz": "»Aha!«, rief Freitag, »jetzt sehen, wie den Bären ich tanzen lehre.« Kurz vorher hatte er mutig den Führer der Gruppe gerettet, den zwei Wölfe angefallen hatten. Robinson hatte unterwegs große Angst, Freitag nie. Nur die Kälte gefiel ihm nicht."
+  }
+ ],
+ "aufloesung": "Der Bär kletterte langsam rückwärts den Stamm hinunter, eine Tatze nach der anderen. Unten wartete Freitag schon und erschoss ihn, bevor er den Boden berührte. So jage man bei ihm zu Hause Bären, sagte er, nur mit Pfeilen statt mit dem Gewehr.",
+ "belohnung": {
+  "ep": 250,
+  "perlen": 25,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Dem Bären begegnen",
+  "text": "Mach es nie wie Freitag! Bären klettern gut und rennen schneller als jeder Mensch. Besser ist es, ruhig zu bleiben, leise zu sprechen und langsam rückwärts zu gehen. In den Pyrenäen leben heute wieder über 100 Braunbären."
+ },
+ "bildLoesung": "buecher/robinson/bilder/rc12_02b_leicht-wie-eine-feder.svg"
+}

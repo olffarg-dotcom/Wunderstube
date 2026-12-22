@@ -1,0 +1,53 @@
+{
+  "id": "robinson",
+  "titel": "Robinson Crusoe",
+  "untertitel": "nach Daniel Defoe",
+  "uebersetzung": "Übersetzung von Karl Altmüller, 1869",
+  "autor": "Daniel Defoe",
+  "gratisKapitel": [
+    1
+  ],
+  "levelQuelle": "buecher/robinson/levels",
+  "bilderOrdner": "buecher/robinson/bilder",
+  "weltkarte": false,
+  "raenge": [
+    [
+      0,
+      "Schiffsjunge",
+      "⚓"
+    ],
+    [
+      1500,
+      "Schiffbrüchiger",
+      "🛶"
+    ],
+    [
+      4500,
+      "Inselbauer",
+      "🌾"
+    ],
+    [
+      8500,
+      "Gouverneur der Insel",
+      "🏝"
+    ]
+  ],
+  "quelleText": "„Robinson Crusoe“ von Daniel Defoe (1719), aus dem Englischen von Karl Altmüller, Bibliographisches Institut, Hildburghausen 1869. Das Buch hat keine Kapitel; die Einteilung ist ergänzt.",
+  "quellen": [
+    {
+      "titel": "Robinson Crusoe (Altmüller 1869)",
+      "url": "https://www.projekt-gutenberg.org/authors/daniel-defoe/books/daniel-defoe-robinson-crusoe/"
+    },
+    {
+      "titel": "The Life and Adventures of Robinson Crusoe (1719)",
+      "url": "https://www.gutenberg.org/ebooks/521"
+    }
+  ],
+  "autorId": "defoe",
+  "jahr": "1719",
+  "kurztitel": "Robinson Crusoe",
+  "klappentext": "Ein Sturm wirft Robinson Crusoe als einzigen Überlebenden an den Strand einer einsamen Insel. Er baut sich eine Festung, zähmt Ziegen, backt Brot und spricht mit seinem Papagei. Doch eines Tages findet er im Sand den Abdruck eines fremden Fußes.",
+  "genre": "Abenteuer · Insel",
+  "originalCodeHash": "a9ff591fe130e5247b9382a2557a6ce9c90a512bb01fcb832623b80d43c0eff0",
+  "ausgabe": "Übersetzung Karl Altmüller 1869, N-Wort ersetzt"
+}

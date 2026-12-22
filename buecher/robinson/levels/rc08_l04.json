@@ -1,0 +1,90 @@
+{
+ "id": "rc08_l04",
+ "kapitel": 8,
+ "kapitelTitel": "Der Fußabdruck",
+ "level": 4,
+ "titel": "Darf ich angreifen?",
+ "buch": "Robinson Crusoe (Daniel Defoe)",
+ "bild": "buecher/robinson/bilder/rc08_04_darf-ich-angreifen.svg",
+ "szene": "An einem fernen Strand macht Robinson einen schrecklichen Fund. Fremde Krieger haben dort ihre Gefangenen getötet und gegessen. Er ist entsetzt. Voller Wut will er sie überfallen und lauert ihnen wochenlang auf. Dann denkt er ruhiger nach. Wer hat ihn zum Richter über diese Menschen gemacht? Ihm haben sie nichts getan. Sie wissen nicht einmal, dass es ihn gibt. Und wenn nur einer entkommt, kehren sie zu Tausenden zurück.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "ueberzeugen",
+   "aufgabe": "Gib Robinsons Vernunft eine Stimme.",
+   "gegenueber": "Robinsons Wut",
+   "anzeige": "Robinsons Wut†",
+   "stufen": [
+    "wütend†",
+    "zögernd†",
+    "ruhig†"
+   ],
+   "reaktion": "† Robinson hört nicht hin.",
+   "runden": [
+    {
+     "einwand": "Ich muss sie bestrafen!",
+     "karten": [
+      {
+       "text": "Wer hat dich zum Richter über sie gemacht?",
+       "richtig": true
+      },
+      {
+       "text": "† Dann beeil dich!"
+      },
+      {
+       "text": "† Sie sehen freundlich aus."
+      }
+     ],
+     "antwort": "† Robinson senkt langsam das Gewehr."
+    },
+    {
+     "einwand": "Sie sind meine Feinde!",
+     "karten": [
+      {
+       "text": "Dir haben sie nichts getan. Sie kennen dich gar nicht.",
+       "richtig": true
+      },
+      {
+       "text": "† Dann lade sie zum Essen ein."
+      },
+      {
+       "text": "† Sie haben deine Ziegen gestohlen."
+      }
+     ],
+     "antwort": "† Robinson schaut lange aufs Meer."
+    },
+    {
+     "einwand": "Ich erwische sie alle!",
+     "karten": [
+      {
+       "text": "Entkommt nur einer, kehren Tausende zurück.",
+       "richtig": true
+      },
+      {
+       "text": "† Ja, du triffst immer."
+      },
+      {
+       "text": "† Dann gehört dir auch das Festland."
+      }
+     ],
+     "antwort": "† Robinson atmet tief durch."
+    }
+   ],
+   "tipps": [
+    "† In der Szene stehen drei Gründe: sein Recht, ihre Schuld und die Gefahr."
+   ],
+   "notiz": "»Was hatten diese Leute mir gethan?«, fragt sich Robinson. Er denkt auch an die spanischen Eroberer, die in Amerika Millionen Menschen umbrachten. Mit ihnen wollte er sich nicht »auf eine Stufe« stellen."
+  }
+ ],
+ "aufloesung": "Robinson legte das Gewehr weg. Nur wenn man ihn angriff, wollte er sich wehren. Er versteckte sein Boot und machte so wenig Lärm wie möglich. Kein Nagel wurde mehr eingeschlagen, kein Schuss mehr abgegeben. Fast ein Jahr lang stieg er nicht einmal mehr auf den Hügel.",
+ "belohnung": {
+  "ep": 220,
+  "perlen": 22,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Die Kariben und die Legende",
+  "text": "In der Karibik lebten damals die Kalinago, die Europäer „Kariben“ nannten. Dass sie regelmäßig Menschen aßen, behaupteten vor allem ihre Feinde und Eroberer. Belegt ist wenig, viele Forscher zweifeln daran. Defoe schrieb auf, was man in Europa glaubte."
+ },
+ "bildLoesung": "buecher/robinson/bilder/rc08_04b_das-gewehr-weggelegt.svg"
+}

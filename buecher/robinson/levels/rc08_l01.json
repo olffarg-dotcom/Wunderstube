@@ -1,0 +1,73 @@
+{
+ "id": "rc08_l01",
+ "kapitel": 8,
+ "kapitelTitel": "Der Fußabdruck",
+ "level": 1,
+ "titel": "Eine einzige Spur",
+ "buch": "Robinson Crusoe (Daniel Defoe)",
+ "bild": "buecher/robinson/bilder/rc08_01_eine-einzige-spur.svg",
+ "szene": "Es ist Mittag. Robinson geht zu seinem Boot, wie so oft. Plötzlich bleibt er stehen, als hätte ihn der Donner getroffen. Im Sand ist ein Abdruck, der Abdruck eines nackten Fußes! Man sieht genau die Zehen und die Ferse. Er lauscht. Nichts. Er steigt auf einen Hügel und schaut aufs Meer. Kein Boot, kein Mensch. Er läuft den Strand auf und ab. Es gibt keine zweite Spur, nur diese eine. Da rennt er nach Hause, und jeder Busch sieht aus wie ein Mann.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Untersuche den Strand. Finde fünf Dinge.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "Zehen im Abdruck",
+     "x": 40,
+     "y": 70,
+     "r": 6
+    },
+    {
+     "id": "z2",
+     "name": "Ferse im Abdruck",
+     "x": 44,
+     "y": 86,
+     "r": 6
+    },
+    {
+     "id": "z3",
+     "name": "Hügel zum Ausschauhalten",
+     "x": 80,
+     "y": 24,
+     "r": 12
+    },
+    {
+     "id": "z4",
+     "name": "Robinsons Boot",
+     "x": 24,
+     "y": 36,
+     "r": 10
+    },
+    {
+     "id": "z5",
+     "name": "Busch, der wie ein Mann aussieht",
+     "x": 78,
+     "y": 48,
+     "r": 9
+    }
+   ],
+   "stoerer": [],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Hier ist nichts Gesuchtes.",
+   "tipps": [
+    "† Der Abdruck ist vorn im Sand. Boot, Hügel und Busch sind weiter hinten."
+   ],
+   "notiz": "»Wie vom Donner gerührt, oder als hätte ich ein Gespenst gesehen, stand ich davor.« So beschreibt Robinson den berühmtesten Augenblick des Buches. Kein Hase und kein Fuchs sei je »in größerer Seelenangst« geflohen als er."
+  }
+ ],
+ "aufloesung": "Robinson stürzte in seine Festung. Später wusste er nicht mehr, ob er über die Leiter oder durch das Loch im Felsen hineingekommen war. In dieser Nacht schlief er nicht. Fünfzehn Jahre hatte er sich nach Menschen gesehnt. Und jetzt hatte er vor einem einzigen Fußabdruck Angst.",
+ "belohnung": {
+  "ep": 200,
+  "perlen": 20,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Spuren lesen",
+  "text": "Ein Fußabdruck verrät viel: wie groß jemand ist, wohin er ging und ob er rannte. Bei Flut verschwindet er in Minuten."
+ },
+ "bildLoesung": "buecher/robinson/bilder/rc08_01b_die-schlaflose-nacht.svg"
+}

@@ -1,0 +1,178 @@
+{
+ "id": "rc10_l04",
+ "kapitel": 10,
+ "kapitelTitel": "Zu zweit",
+ "level": 4,
+ "titel": "Die Gefangenen am Strand",
+ "buch": "Robinson Crusoe (Daniel Defoe)",
+ "bild": "buecher/robinson/bilder/rc10_04_die-gefangenen-am-strand.svg",
+ "szene": "„O Herr, o weh!“, ruft Freitag. Drei Boote sind gelandet! Einundzwanzig Krieger sitzen am Strand um ein Feuer. Robinson zögert: Darf er kämpfen? Freitag klettert auf einen Baum. „Sie haben einen Gefangenen mit Bart“, flüstert er. Nun ist es entschieden, sie wollen ihn retten. Durch den Wald schleichen sie bis zum großen Baum. Dann geht es gebückt weiter zum dichten Gebüsch und von dort auf den kleinen Hügel. Über den offenen Strand dürfen sie nicht. Der Mann ist an Händen und Füßen gefesselt. Robinson nimmt ein Messer mit und eine Flasche zur Stärkung.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Schleicht euch durch den Wald an.",
+   "breite": 7,
+   "hoehe": 10,
+   "wegpunkte": [
+    {
+     "x": 5,
+     "y": 0,
+     "name": "Wald"
+    },
+    {
+     "x": 1,
+     "y": 3,
+     "name": "Großer Baum"
+    },
+    {
+     "x": 5,
+     "y": 6,
+     "name": "Dichtes Gebüsch"
+    },
+    {
+     "x": 2,
+     "y": 9,
+     "name": "Kleiner Hügel"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 3,
+     "y": 1,
+     "kurz": "S",
+     "name": "Offener Strand"
+    },
+    {
+     "x": 3,
+     "y": 2,
+     "kurz": "S",
+     "name": "Offener Strand"
+    },
+    {
+     "x": 3,
+     "y": 3,
+     "kurz": "S",
+     "name": "Offener Strand"
+    },
+    {
+     "x": 2,
+     "y": 2,
+     "kurz": "S",
+     "name": "Offener Strand"
+    },
+    {
+     "x": 3,
+     "y": 7,
+     "kurz": "F",
+     "name": "Feuer der Krieger"
+    },
+    {
+     "x": 4,
+     "y": 7,
+     "kurz": "F",
+     "name": "Feuer der Krieger"
+    },
+    {
+     "x": 3,
+     "y": 8,
+     "kurz": "F",
+     "name": "Feuer der Krieger"
+    }
+   ],
+   "zuglimitPuffer": 3,
+   "rasterHinweis": "† Lage frei gezeichnet",
+   "tipps": [
+    "† Geht ganz oben am offenen Strand entlang. Am Feuer kommt ihr nur außen vorbei."
+   ],
+   "minZuege": 20,
+   "notiz": "»O Herr, o Herr, o weh, o weh!« So hatte Freitag seinen Freund geweckt. Robinson war wieder unsicher gewesen, ob er ein Recht zum Angriff habe. Erst der Gefangene gab den Ausschlag. Ohne Hilfe wäre der Mann noch am selben Tag getötet worden."
+  },
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Was hilft euch, was ist gefährlich?",
+   "tafeln": [
+    {
+     "id": "t1",
+     "name": "Das hilft beim Retten"
+    },
+    {
+     "id": "t2",
+     "name": "Das macht es gefährlich"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Freitags Blick vom Baum",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Das dichte Gebüsch",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Das Messer für die Fesseln",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Einundzwanzig Krieger",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Der offene Strand",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Die gefesselten Füße",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Freitag sieht viel, das Gebüsch versteckt euch. Wofür ist das Messer?"
+   ]
+  }
+ ],
+ "aufloesung": "Dann ging alles schnell. Schüsse krachten, und die Krieger liefen durcheinander. Es wurde ein schwerer Kampf, und viele von ihnen starben. Vier entkamen in einem Boot. Robinson rannte zu dem Gefangenen und schnitt die Fesseln durch. Er gab ihm zu trinken und ein Stück Brot. „Wer bist du?“ Der Mann war so schwach, dass er kaum sprechen konnte. „Ein Spanier“, sagte er.",
+ "belohnung": {
+  "ep": 300,
+  "perlen": 30,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Darf man kämpfen, um jemanden zu retten?",
+  "text": "Viele Gesetze erlauben es, einem Menschen in Lebensgefahr zu helfen, wenn es nicht anders geht. In Deutschland heißt das Nothilfe. Man darf aber nicht mehr tun als nötig."
+ },
+ "bildLoesung": "buecher/robinson/bilder/rc10_04b_befreit.svg"
+}

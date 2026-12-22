@@ -1,0 +1,83 @@
+{
+ "id": "rc02_l01",
+ "kapitel": 2,
+ "kapitelTitel": "Flucht aus Saleh",
+ "level": 1,
+ "titel": "Gefangen",
+ "buch": "Robinson Crusoe (Daniel Defoe)",
+ "bild": "buecher/robinson/bilder/rc02_01_gefangen.svg",
+ "szene": "In London lernt Robinson einen ehrlichen Kapitän kennen. Mit ihm fährt er nach Guinea in Afrika und verdient gutes Geld. Doch bald darauf stirbt der Freund. Robinson macht die Reise trotzdem ein zweites Mal. Zwischen den Kanarischen Inseln und Afrika jagt sie im Morgengrauen ein Seeräuber aus Saleh. Es kommt zum Kampf, und sie müssen sich ergeben. Der Hauptmann der Seeräuber behält Robinson als Sklaven. Zwei Jahre lang muss er im Garten und im Haus arbeiten.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Bringe Robinsons Weg in die richtige Reihenfolge.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Er trifft einen ehrlichen Kapitän"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Die erste Reise bringt Gewinn"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Der Freund stirbt"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Ein Seeräuber jagt das Schiff"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Robinson muss als Sklave arbeiten"
+    }
+   ],
+   "minZuege": 5,
+   "zuglimitPuffer": 4,
+   "tipps": [
+    "† Zuerst geht alles gut. Der Seeräuber kommt erst auf der zweiten Reise."
+   ],
+   "notiz": "Die erste Reise nennt Robinson die einzige, »die ich eine glückliche nennen kann«. Der Kapitän brachte ihm bei, wie man den Kurs berechnet. Beim Überfall hatte der Seeräuber achtzehn Kanonen, Robinsons Schiff nur zwölf. So wurde »aus einem stolzen Kaufmann« ein Sklave."
+  }
+ ],
+ "aufloesung": "Nun dachte Robinson an die Worte seines Vaters. Er hoffte, sein Herr nehme ihn einmal mit auf See, denn dann könnte ihn vielleicht ein anderes Schiff befreien. Aber er musste immer an Land bleiben. Jeden Tag dachte er an Flucht. Er fand nur keinen Weg.",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 12,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Saleh",
+  "text": "Heute heißt die Stadt Salé und liegt in Marokko. Im 17. Jahrhundert fuhren von dort Seeräuber aus. Auch europäische Schiffe raubten damals Menschen und verkauften sie."
+ },
+ "bildLoesung": "buecher/robinson/bilder/rc02_01b_im-garten.svg"
+}

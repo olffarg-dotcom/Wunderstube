@@ -1,0 +1,73 @@
+{
+ "id": "rc07_l04",
+ "kapitel": 7,
+ "kapitelTitel": "Krüge, Brot und Boote",
+ "level": 4,
+ "titel": "Kleider aus Fell",
+ "buch": "Robinson Crusoe (Daniel Defoe)",
+ "bild": "buecher/robinson/bilder/rc07_04_kleider-aus-fell.svg",
+ "szene": "Robinsons Kleider sind nur noch Lumpen. Nackt mag er nicht gehen, denn die Sonne brennt. Also näht er sich etwas aus Ziegenfellen: zuerst eine hohe Mütze, dann eine Jacke und eine weite, kurze Hose. Das Fell kommt nach außen, so läuft der Regen ab. Am Gürtel hängen eine kleine Säge und ein Beil, auf dem Rücken trägt er einen Korb. Am schwierigsten ist der Sonnenschirm. Nach vielen Versuchen kann er ihn sogar zusammenklappen! Robinson muss lachen: So sollte er mal durch York spazieren!",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Finde an Robinson fünf Dinge, die er bei sich trägt.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "Hohe Fellmütze",
+     "x": 50,
+     "y": 20,
+     "r": 9
+    },
+    {
+     "id": "z2",
+     "name": "Sonnenschirm",
+     "x": 74,
+     "y": 14,
+     "r": 13
+    },
+    {
+     "id": "z3",
+     "name": "Kleine Säge am Gürtel",
+     "x": 38,
+     "y": 56,
+     "r": 7
+    },
+    {
+     "id": "z4",
+     "name": "Korb auf dem Rücken",
+     "x": 72,
+     "y": 42,
+     "r": 10
+    },
+    {
+     "id": "z5",
+     "name": "Weite Fellhose",
+     "x": 50,
+     "y": 68,
+     "r": 11
+    }
+   ],
+   "stoerer": [],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Hier ist nichts Gesuchtes.",
+   "tipps": [
+    "† Schau von oben nach unten: Kopf, Hand, Rücken, Gürtel, Beine."
+   ],
+   "notiz": "Er sei »ein schlechter Zimmermann«, sagt Robinson über sich, aber ein noch schlechterer Schneider. Seine Mütze war hoch und hinten lang, damit ihm kein Regen in den Nacken lief. Der Schirm war »nächst meiner Flinte das Nützlichste«."
+  }
+ ],
+ "aufloesung": "Jetzt konnte die Sonne brennen und der Regen fallen, Robinson blieb kühl und trocken. Beim Essen saß er da wie ein König. Der Papagei durfte als Einziger mit ihm sprechen. Der alte Hund lag neben ihm, und die Katzen warteten darauf, dass etwas vom Tisch fiel.",
+ "belohnung": {
+  "ep": 190,
+  "perlen": 19,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Fell als Regenschutz",
+  "text": "Tierhaare sind leicht fettig. Darum perlt Wasser an vielen Fellen ab."
+ },
+ "bildLoesung": "buecher/robinson/bilder/rc07_04b_der-koenig-beim-essen.svg"
+}

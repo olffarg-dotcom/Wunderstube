@@ -1,0 +1,66 @@
+{
+ "id": "rc04_l01",
+ "kapitel": 4,
+ "kapitelTitel": "Das Wrack",
+ "level": 1,
+ "titel": "Hinüberschwimmen",
+ "buch": "Robinson Crusoe (Daniel Defoe)",
+ "bild": "buecher/robinson/bilder/rc04_01_hinueberschwimmen.svg",
+ "szene": "Am Morgen scheint die Sonne, das Meer ist ruhig. Robinson traut seinen Augen kaum: Die Flut hat das Schiff näher ans Land getragen, und es steht noch aufrecht! Er lässt Rock, Hemd und Weste am Strand liegen und schwimmt hinüber. Zweimal umrundet er das Schiff. Wie soll er nur hinaufkommen? Da entdeckt er ein kurzes Seil, das vorn herabhängt. Er zieht sich hoch. Das Vorderteil liegt im Wasser, das hintere Ende ragt hoch hinaus. An Deck ist alles trocken, auch der Kasten mit dem Zwieback.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Finde vier Dinge am Strand und am Schiff.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "Herabhängendes Seil",
+     "x": 40,
+     "y": 52,
+     "r": 8
+    },
+    {
+     "id": "z2",
+     "name": "Hoch aufragendes hinteres Ende",
+     "x": 74,
+     "y": 28,
+     "r": 13
+    },
+    {
+     "id": "z3",
+     "name": "Kleider am Strand",
+     "x": 24,
+     "y": 86,
+     "r": 10
+    },
+    {
+     "id": "z4",
+     "name": "Kasten mit Zwieback",
+     "x": 50,
+     "y": 38,
+     "r": 8
+    }
+   ],
+   "stoerer": [],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Hier ist nichts Gesuchtes.",
+   "tipps": [
+    "† Die Kleider liegen vorn im Sand. Die anderen drei Dinge gehören zum Schiff."
+   ],
+   "notiz": "Als Robinson das Schiff so sah, kamen ihm die Tränen. Wären sie alle an Bord geblieben, würden sie »sämmtlich gerettet sein«. Seine Kleider am Strand holte sich die Flut. Er behielt nur die kurze Hose und die Strümpfe."
+  }
+ ],
+ "aufloesung": "Robinson stopfte sich die Taschen voll Zwieback und aß beim Suchen weiter. Auch Rum fand er und nahm einen Schluck. Dann stand er da und dachte nach. So viele nützliche Dinge, und kein Boot, um sie an Land zu bringen!",
+ "belohnung": {
+  "ep": 150,
+  "perlen": 15,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Ebbe und Flut",
+  "text": "Der Mond zieht das Wasser der Meere an. Darum steigt und fällt es an den meisten Küsten zweimal am Tag."
+ },
+ "bildLoesung": "buecher/robinson/bilder/rc04_01b_an-bord.svg"
+}

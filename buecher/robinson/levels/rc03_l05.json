@@ -1,0 +1,108 @@
+{
+ "id": "rc03_l05",
+ "kapitel": 3,
+ "kapitelTitel": "Brasilien und Schiffbruch",
+ "level": 5,
+ "titel": "An Land geworfen",
+ "buch": "Robinson Crusoe (Daniel Defoe)",
+ "bild": "buecher/robinson/bilder/rc03_05_an-land-geworfen.svg",
+ "szene": "Eine Welle packt Robinson und trägt ihn weit nach vorn. Er bekommt Boden unter die Füße und rennt. Da holt ihn die nächste Welle ein. Beim nächsten Mal wirft ihn das Meer gegen einen Felsen. Ihm bleibt die Luft weg. Nun krallt er sich am Felsen fest, bis das Wasser zurückweicht. Dann läuft er weiter bis ans Ufer und klettert über die Klippen aufs Gras. Er lebt! In der Nähe findet er frisches Wasser. Für die Nacht steigt er auf einen dichten Baum.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Bring Robinson aus dem Wasser in Sicherheit.",
+   "breite": 7,
+   "hoehe": 10,
+   "wegpunkte": [
+    {
+     "x": 1,
+     "y": 0,
+     "name": "Welle"
+    },
+    {
+     "x": 4,
+     "y": 3,
+     "name": "Felsen"
+    },
+    {
+     "x": 2,
+     "y": 5,
+     "name": "Klippen"
+    },
+    {
+     "x": 5,
+     "y": 7,
+     "name": "Frisches Wasser"
+    },
+    {
+     "x": 2,
+     "y": 9,
+     "name": "Baum"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 2,
+     "y": 1,
+     "kurz": "B",
+     "name": "Brandung"
+    },
+    {
+     "x": 2,
+     "y": 2,
+     "kurz": "B",
+     "name": "Brandung"
+    },
+    {
+     "x": 3,
+     "y": 2,
+     "kurz": "B",
+     "name": "Brandung"
+    },
+    {
+     "x": 5,
+     "y": 2,
+     "kurz": "W",
+     "name": "Tiefes Wasser"
+    },
+    {
+     "x": 6,
+     "y": 3,
+     "kurz": "W",
+     "name": "Tiefes Wasser"
+    },
+    {
+     "x": 0,
+     "y": 4,
+     "kurz": "W",
+     "name": "Tiefes Wasser"
+    },
+    {
+     "x": 1,
+     "y": 4,
+     "kurz": "W",
+     "name": "Tiefes Wasser"
+    }
+   ],
+   "zuglimitPuffer": 5,
+   "rasterHinweis": "† Lage frei gezeichnet",
+   "tipps": [
+    "† Schwimm oben um die Brandung herum. Hinter dem Felsen geht es nach links zu den Klippen."
+   ],
+   "minZuege": 20,
+   "notiz": "»Gott, wie ist es möglich gewesen, daß ich das Land erreichen konnte!«, rief er, als er zum Schiff hinübersah. In der Tasche hatte er nur ein Messer, eine Pfeife und etwas Tabak. Auf dem Baum schlief er vor Erschöpfung tief und fest."
+  }
+ ],
+ "aufloesung": "Robinson suchte nach den anderen. Er rief und lief am Strand auf und ab. Niemand antwortete. Von seinen Gefährten fand er nur drei Hüte, eine Mütze und zwei Schuhe, die nicht zusammengehörten. Er allein hatte überlebt.",
+ "belohnung": {
+  "ep": 160,
+  "perlen": 16,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Das echte Vorbild",
+  "text": "Der Seemann Alexander Selkirk lebte von 1704 bis 1709 allein auf einer Insel im Pazifik. Viele vermuten, dass seine Geschichte Daniel Defoe auf die Idee brachte."
+ },
+ "bildLoesung": "buecher/robinson/bilder/rc03_05b_die-nacht-im-baum.svg"
+}

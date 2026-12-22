@@ -1,0 +1,85 @@
+{
+ "id": "rc05_l06",
+ "kapitel": 5,
+ "kapitelTitel": "Tagebuch, Beben, Fieber",
+ "level": 6,
+ "titel": "Tabak, Rum und die Bibel",
+ "buch": "Robinson Crusoe (Daniel Defoe)",
+ "bild": "buecher/robinson/bilder/rc05_06_tabak-rum-und-die-bibel.svg",
+ "szene": "Robinson sucht nach einer Medizin. In Brasilien hatte man Tabak gegen fast jede Krankheit genommen. In einer Kiste findet er Tabak und eine Bibel. Er probiert den Tabak auf drei Arten: Er kaut ein Blatt, er atmet den Rauch ein, und er legt etwas davon in Rum. Zwischendurch schlägt er die Bibel irgendwo auf. Dort steht: „Rufe mich an in der Not.“ Vor dem Einschlafen kniet er nieder und betet. Dann trinkt er den bitteren Rum und schläft bis zum nächsten Nachmittag.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was hilft Robinson?",
+   "frage": "Woher kennt Robinson Tabak als Medizin?",
+   "optionen": [
+    {
+     "text": "aus Brasilien",
+     "richtig": true
+    },
+    {
+     "text": "von seinem Vater"
+    },
+    {
+     "text": "vom Schiffsarzt"
+    }
+   ],
+   "tipps": [
+    "† In diesem Land hatte er eine Pflanzung."
+   ],
+   "notiz": "In seiner Bibel las er: »Rufe mich an in der Noth, so will ich dich erretten, und du sollst mich preisen«. Vor seiner Medizin warnt Robinson selbst. Er kann »das Experiment auch Niemandem empfehlen«, denn noch lange danach zitterte er."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was hilft Robinson?",
+   "frage": "Was findet er neben dem Tabak in der Kiste?",
+   "optionen": [
+    {
+     "text": "eine Bibel",
+     "richtig": true
+    },
+    {
+     "text": "einen Brief"
+    },
+    {
+     "text": "ein Fernglas"
+    }
+   ],
+   "tipps": [
+    "† In diesem Buch schlägt er etwas auf."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was hilft Robinson?",
+   "frage": "Was tut er, bevor er einschläft?",
+   "optionen": [
+    {
+     "text": "Er betet.",
+     "richtig": true
+    },
+    {
+     "text": "Er kocht Suppe."
+    },
+    {
+     "text": "Er schreibt an seine Eltern."
+    }
+   ],
+   "tipps": [
+    "† Er kniet nieder. Wozu?"
+   ]
+  }
+ ],
+ "aufloesung": "Als Robinson aufwachte, ging es ihm besser. Nach einigen Tagen war das Fieber weg. Erst nach Wochen war er wieder richtig bei Kräften. Von nun an las er jeden Morgen und jeden Abend ein Stück in der Bibel. Das machte ihn ruhiger.",
+ "belohnung": {
+  "ep": 180,
+  "perlen": 18,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Tabak ist keine Medizin",
+  "text": "Früher hielten viele Ärzte Tabak für heilsam. Heute weiß man: Er ist giftig und macht krank. Alkohol hilft auch nicht gegen Fieber."
+ },
+ "bildLoesung": "buecher/robinson/bilder/rc05_06b_es-geht-besser.svg"
+}

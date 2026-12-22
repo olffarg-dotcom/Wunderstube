@@ -1,0 +1,45 @@
+{
+ "id": "rc03_l04",
+ "kapitel": 3,
+ "kapitelTitel": "Brasilien und Schiffbruch",
+ "level": 4,
+ "titel": "Der Sturm",
+ "buch": "Robinson Crusoe (Daniel Defoe)",
+ "bild": "buecher/robinson/bilder/rc03_04_der-sturm.svg",
+ "szene": "Nach zwölf Tagen auf See bricht ein Orkan los. Zwölf weitere Tage treibt er das Schiff vor sich her. Drei Männer sterben. Das Schiff ist leck. Der Kapitän will es zu den englischen Inseln bringen und dort ausbessern. Doch ein zweiter Sturm drückt sie nach Westen. Eines Morgens ruft ein Matrose: „Land!“ Im selben Augenblick sitzt das Schiff auf einer Sandbank fest. Welle auf Welle schlägt darüber. Alle elf, die noch leben, müssen ins Boot.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "abfolge",
+   "aufgabe": "Merke dir, wo die Wellen auf das Deck schlagen.",
+   "bewegungen": [
+    "Vorn",
+    "Mitte",
+    "Hinten",
+    "Seitlich"
+   ],
+   "runden": [
+    2,
+    3,
+    4
+   ],
+   "anzeigeMs": 1600,
+   "tipps": [
+    "† Sie wandern von vorn nach hinten. Zuletzt kommt eine von der Seite."
+   ],
+   "wort": "Wellen",
+   "notiz": "Robinson schreibt, sie seien »mit eigenen Händen unserem Verderben entgegen« gerudert. Aber auf dem Schiff zu bleiben schien noch gefährlicher. Erst am nächsten Tag erkannte er, dass sie an Bord alle überlebt hätten."
+  }
+ ],
+ "aufloesung": "Das Boot kam ins Wasser. Die Männer ruderten auf die Küste zu, obwohl sie wussten, dass die Brandung es zerschlagen würde. Dann rollte von hinten eine Welle heran, hoch wie ein Berg. Sie warf das Boot um. Alle elf versanken im Meer.",
+ "belohnung": {
+  "ep": 150,
+  "perlen": 15,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Sandbank",
+  "text": "Eine flache Stelle im Meer aus angespültem Sand. Läuft ein Schiff darauf, sitzt es fest und die Wellen können es zerbrechen."
+ },
+ "bildLoesung": "buecher/robinson/bilder/rc03_04b_die-berghohe-welle.svg"
+}

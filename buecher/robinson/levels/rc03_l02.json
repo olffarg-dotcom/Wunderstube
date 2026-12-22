@@ -1,0 +1,83 @@
+{
+ "id": "rc03_l02",
+ "kapitel": 3,
+ "kapitelTitel": "Brasilien und Schiffbruch",
+ "level": 2,
+ "titel": "Der Pflanzer",
+ "buch": "Robinson Crusoe (Daniel Defoe)",
+ "bild": "buecher/robinson/bilder/rc03_02_der-pflanzer.svg",
+ "szene": "In Brasilien wohnt Robinson zuerst bei einem Mann mit einer Zuckerplantage und lernt, wie Zucker gemacht wird. Dann kauft er selbst Land. Zwei Jahre lang wächst dort kaum mehr, als er zum Leben braucht. Erst im dritten Jahr pflanzt er Tabak. Danach lässt er sich Waren aus England schicken: Werkzeug, Eisen und Stoffe. Die Stoffe verkauft er für das Vierfache. Im nächsten Jahr erntet er fünfzig große Rollen Tabak. Robinson wird reich. Und genau jetzt wird er unruhig.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Bringe Robinsons Jahre in Brasilien in die richtige Reihenfolge.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Er lernt, wie Zucker gemacht wird"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Er kauft Land"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Er pflanzt den ersten Tabak"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Waren aus England kommen an"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Er erntet fünfzig Rollen Tabak"
+    }
+   ],
+   "minZuege": 5,
+   "zuglimitPuffer": 3,
+   "tipps": [
+    "† Zuerst muss er lernen, dann braucht er Land. Der Tabak kommt im dritten Jahr."
+   ],
+   "notiz": "Robinson warnt vor sich selbst: »Wie aber der Mißbrauch des Glücks oftmals unser größtes Unglück herbeiführt, so war's auch bei mir.« Er sagt, er sei »der willfährige Schmied« seines eigenen Unglücks geworden."
+  }
+ ],
+ "aufloesung": "Eigentlich hatte Robinson nun genau das Leben, zu dem sein Vater geraten hatte. Er hätte es zu Hause leichter haben können. Freunde hatte er kaum, nur einen Nachbarn. Er kam sich vor wie auf einer einsamen Insel. Und er bezahlte Diener und kaufte sogar einen Sklaven, damit die Arbeit schneller ging.",
+ "belohnung": {
+  "ep": 140,
+  "perlen": 14,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Zuckerrohr",
+  "text": "Aus dem Saft des Rohrs wird durch langes Kochen Zucker. Die schwere Arbeit auf den Feldern in Brasilien mussten meist versklavte Menschen tun."
+ },
+ "bildLoesung": "buecher/robinson/bilder/rc03_02b_der-unruhige-blick.svg"
+}

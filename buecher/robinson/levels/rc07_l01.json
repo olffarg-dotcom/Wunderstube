@@ -1,0 +1,83 @@
+{
+ "id": "rc07_l01",
+ "kapitel": 7,
+ "kapitelTitel": "Krüge, Brot und Boote",
+ "level": 1,
+ "titel": "Der erste feste Topf",
+ "buch": "Robinson Crusoe (Daniel Defoe)",
+ "bild": "buecher/robinson/bilder/rc07_01_der-erste-feste-topf.svg",
+ "szene": "Robinson formt Töpfe aus Ton. Die Sonne trocknet sie, aber Suppe kann er darin nicht kochen. Eines Tages findet er in seinem Feuer eine Scherbe. Sie ist steinhart und rot wie ein Ziegel! Also probiert er es. Er stapelt Töpfe aufeinander und legt Holz ringsum. Er zündet es an, bis die Töpfe glühen. Fünf bis sechs Stunden lässt er sie in der Hitze. Dann macht er das Feuer ganz langsam kleiner und wacht die ganze Nacht. Am Morgen sind die Töpfe hart. Nun kann er Suppe kochen!",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Brenne den Topf in der richtigen Reihenfolge.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Eine harte Scherbe im Feuer finden"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Töpfe stapeln und Holz darumlegen"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Das Feuer anzünden, bis die Töpfe glühen"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Das Feuer langsam kleiner machen"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Suppe kochen"
+    }
+   ],
+   "minZuege": 5,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Die Scherbe bringt ihn auf die Idee. Gekocht wird erst, wenn alles kalt ist."
+   ],
+   "notiz": "Zuerst brauchte Robinson zwei Monate für »zwei große häßliche Dinger«, die er nicht einmal Krüge nennen mochte. Er habe getöpfert, »wie Kinder aus Sand Topfkuchen backen«. Einer der neuen Töpfe war sogar glasiert, denn der Sand im Ton war geschmolzen."
+  }
+ ],
+ "aufloesung": "Robinson konnte es kaum erwarten, bis ein Topf kalt war. Dann füllte er Wasser hinein, legte Ziegenfleisch dazu und stellte ihn aufs Feuer. Der Topf hielt! Es war die erste Suppe seit Jahren. Schön waren seine Töpfe nicht. Aber kein König hätte stolzer sein können.",
+ "belohnung": {
+  "ep": 180,
+  "perlen": 18,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Ton und Feuer",
+  "text": "Getrockneter Ton wird in Wasser wieder weich. Erst ab etwa 600 Grad verändert er sich für immer und bleibt hart."
+ },
+ "bildLoesung": "buecher/robinson/bilder/rc07_01b_die-erste-suppe.svg"
+}

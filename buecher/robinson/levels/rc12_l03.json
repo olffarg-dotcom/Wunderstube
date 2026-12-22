@@ -1,0 +1,115 @@
+{
+ "id": "rc12_l03",
+ "kapitel": 12,
+ "kapitelTitel": "Heimkehr",
+ "level": 3,
+ "titel": "Wölfe in den Pyrenäen",
+ "buch": "Robinson Crusoe (Daniel Defoe)",
+ "bild": "buecher/robinson/bilder/rc12_03_woelfe-in-den-pyrenaeen.svg",
+ "szene": "Die Sonne geht unter. Die Reiter überqueren eine Ebene, da heulen Wölfe! Ein Rudel kommt von links, eines von hinten, eines steht vorn am Weg. Robinson entdeckt gefällte Bäume am Waldrand. „Dorthin!“, ruft er. Die Stämme schützen sie wie eine Mauer. Robinson lässt Pulver auf das Holz streuen und zündet es an. Ein greller Blitz! Die Wölfe weichen zurück. Alle schreien, so laut sie können, und die Tiere fliehen. Jetzt nichts wie los, durch den Hohlweg und weiter ins Dorf!",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Bring die Reiter sicher ins Dorf.",
+   "breite": 7,
+   "hoehe": 10,
+   "wegpunkte": [
+    {
+     "x": 5,
+     "y": 0,
+     "name": "Ebene"
+    },
+    {
+     "x": 1,
+     "y": 3,
+     "name": "Gefällte Bäume"
+    },
+    {
+     "x": 5,
+     "y": 6,
+     "name": "Hohlweg"
+    },
+    {
+     "x": 2,
+     "y": 9,
+     "name": "Dorf"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 2,
+     "y": 1,
+     "kurz": "L",
+     "name": "Rudel links"
+    },
+    {
+     "x": 2,
+     "y": 2,
+     "kurz": "L",
+     "name": "Rudel links"
+    },
+    {
+     "x": 3,
+     "y": 1,
+     "kurz": "L",
+     "name": "Rudel links"
+    },
+    {
+     "x": 3,
+     "y": 4,
+     "kurz": "H",
+     "name": "Rudel hinten"
+    },
+    {
+     "x": 3,
+     "y": 5,
+     "kurz": "H",
+     "name": "Rudel hinten"
+    },
+    {
+     "x": 4,
+     "y": 4,
+     "kurz": "H",
+     "name": "Rudel hinten"
+    },
+    {
+     "x": 2,
+     "y": 7,
+     "kurz": "V",
+     "name": "Rudel vorn"
+    },
+    {
+     "x": 3,
+     "y": 7,
+     "kurz": "V",
+     "name": "Rudel vorn"
+    },
+    {
+     "x": 4,
+     "y": 7,
+     "kurz": "V",
+     "name": "Rudel vorn"
+    }
+   ],
+   "zuglimitPuffer": 3,
+   "rasterHinweis": "† Lage frei gezeichnet",
+   "tipps": [
+    "† Reitet dicht unter dem ersten Rudel hindurch. Die beiden anderen lassen außen eine Lücke."
+   ],
+   "minZuege": 20,
+   "notiz": "»In Thorheit war es begonnen«, sagt Robinson über sein Leben, doch es ging glücklicher aus, als er je zu hoffen gewagt hatte. Von weiteren Abenteuern wollte er »vielleicht noch einmal in Zukunft« erzählen. Das tat er auch: Noch 1719 erschien der zweite Band."
+  }
+ ],
+ "aufloesung": "Spät am Abend erreichten sie das Dorf. Alle waren gerettet! „Nie wieder über diese Berge“, schwor Robinson, „lieber tausend Meilen übers Meer!“ Im Januar kam er in England an. Er heiratete und bekam drei Kinder. War er nun zufrieden? Eine Weile. Dann lockte ihn das Meer noch einmal, und er besuchte seine Insel. Dort lebten jetzt Menschen, und auf den Feldern wuchs Korn.",
+ "belohnung": {
+  "ep": 300,
+  "perlen": 30,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Der echte Robinson",
+  "text": "Der Seemann Alexander Selkirk lebte von 1704 bis 1709 allein auf einer Insel vor Chile. Seine Geschichte könnte Defoe angeregt haben. Die Insel heißt heute Robinson Crusoe."
+ },
+ "bildLoesung": "buecher/robinson/bilder/rc12_03b_wieder-auf-der-insel.svg"
+}

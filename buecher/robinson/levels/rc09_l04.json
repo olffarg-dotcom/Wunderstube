@@ -1,0 +1,103 @@
+{
+ "id": "rc09_l04",
+ "kapitel": 9,
+ "kapitelTitel": "Freitag",
+ "level": 4,
+ "titel": "Die Rettung",
+ "buch": "Robinson Crusoe (Daniel Defoe)",
+ "bild": "buecher/robinson/bilder/rc09_04_die-rettung.svg",
+ "szene": "Fünf Boote liegen am Strand! Durchs Fernrohr sieht Robinson viele Krieger und einen Gefangenen. Plötzlich rennt der Gefangene los, über den Strand, genau auf die Festung zu. Drei Krieger verfolgen ihn. Er springt in die Bucht und schwimmt mit schnellen Zügen hindurch. Einer der Krieger kann nicht schwimmen und kehrt um. Die beiden anderen sind viel langsamer. „Jetzt!“, denkt Robinson. Er steigt die Leitern hinab und nimmt eine Abkürzung den Hügel hinunter. Er muss zwischen den Flüchtling und die Verfolger kommen!",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Führe den Flüchtling in Sicherheit.",
+   "breite": 7,
+   "hoehe": 10,
+   "wegpunkte": [
+    {
+     "x": 1,
+     "y": 0,
+     "name": "Strand"
+    },
+    {
+     "x": 4,
+     "y": 3,
+     "name": "Durch die Bucht"
+    },
+    {
+     "x": 1,
+     "y": 6,
+     "name": "Anderes Ufer"
+    },
+    {
+     "x": 5,
+     "y": 9,
+     "name": "Robinson"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 2,
+     "y": 1,
+     "kurz": "B",
+     "name": "Boote der Krieger"
+    },
+    {
+     "x": 3,
+     "y": 1,
+     "kurz": "B",
+     "name": "Boote der Krieger"
+    },
+    {
+     "x": 2,
+     "y": 2,
+     "kurz": "B",
+     "name": "Boote der Krieger"
+    },
+    {
+     "x": 2,
+     "y": 4,
+     "kurz": "V",
+     "name": "Die beiden Verfolger"
+    },
+    {
+     "x": 3,
+     "y": 4,
+     "kurz": "V",
+     "name": "Die beiden Verfolger"
+    },
+    {
+     "x": 3,
+     "y": 7,
+     "kurz": "V",
+     "name": "Die beiden Verfolger"
+    },
+    {
+     "x": 3,
+     "y": 8,
+     "kurz": "V",
+     "name": "Die beiden Verfolger"
+    }
+   ],
+   "zuglimitPuffer": 4,
+   "rasterHinweis": "† Lage frei gezeichnet",
+   "tipps": [
+    "† Lauf oben oder links an den Booten vorbei. Den Verfolgern weichst du außen aus."
+   ],
+   "minZuege": 19,
+   "notiz": "Es war »der erste Ton einer Menschenstimme«, den Robinson seit mehr als fünfundzwanzig Jahren hörte, außer seiner eigenen. Der junge Mann hatte die Bucht mit etwa dreißig Schwimmzügen durchquert. Die Verfolger brauchten doppelt so lang."
+  }
+ ],
+ "aufloesung": "Robinson stellte sich den Verfolgern in den Weg. Es kam zum Kampf, und beide Krieger starben. Der Flüchtling zitterte. Noch nie hatte er einen Schuss gehört. Robinson winkte ihm freundlich zu, einmal und noch einmal. Schritt für Schritt kam der junge Mann näher. Dann sagte er etwas. Robinson verstand kein Wort, und doch klang es herrlich.",
+ "belohnung": {
+  "ep": 230,
+  "perlen": 23,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Zeichensprache ohne Worte",
+  "text": "Ein Lächeln versteht man auf der ganzen Welt. Andere Zeichen bedeuten je nach Land etwas anderes, zum Beispiel Kopfnicken."
+ },
+ "bildLoesung": "buecher/robinson/bilder/rc09_04b_robinson-winkt.svg"
+}

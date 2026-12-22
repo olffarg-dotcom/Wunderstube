@@ -1,0 +1,73 @@
+{
+ "id": "rc06_l05",
+ "kapitel": 6,
+ "kapitelTitel": "Die Insel erkunden",
+ "level": 5,
+ "titel": "Quer über die Insel",
+ "buch": "Robinson Crusoe (Daniel Defoe)",
+ "bild": "buecher/robinson/bilder/rc06_05_quer-ueber-die-insel.svg",
+ "szene": "Mit Flinte, Beil und Hund macht sich Robinson auf den Weg zur anderen Seite der Insel. An einem klaren Tag sieht er weit im Westen Land! Ob es Amerika ist? Diese Inselseite ist viel schöner als seine. Es gibt Blumenwiesen und bunte Papageien. Am Strand kriechen unzählige Schildkröten. Nach vielen Versuchen fängt er einen jungen Papagei. Auf dem Heimweg packt der Hund ein Ziegenlamm. Robinson rettet es und nimmt es an einer Leine mit.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Finde fünf Dinge auf der anderen Seite der Insel.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "Papagei",
+     "x": 74,
+     "y": 28,
+     "r": 9
+    },
+    {
+     "id": "z2",
+     "name": "Schildkröte",
+     "x": 70,
+     "y": 76,
+     "r": 10
+    },
+    {
+     "id": "z3",
+     "name": "Land am Horizont",
+     "x": 28,
+     "y": 20,
+     "r": 12
+    },
+    {
+     "id": "z4",
+     "name": "Ziegenlamm",
+     "x": 26,
+     "y": 74,
+     "r": 9
+    },
+    {
+     "id": "z5",
+     "name": "Hund",
+     "x": 46,
+     "y": 84,
+     "r": 9
+    }
+   ],
+   "stoerer": [],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Hier ist nichts Gesuchtes.",
+   "tipps": [
+    "† Zwei Dinge sind weit oben, die drei anderen Tiere sind am Boden."
+   ],
+   "notiz": "Einen Monat war Robinson unterwegs. Den Papagei wollte er zähmen und »sprechen zu lehren«, das gelang ihm erst nach Jahren. Das ferne Land machte ihm auch Angst: Vielleicht war es dort gefährlicher als hier."
+  }
+ ],
+ "aufloesung": "Als Robinson wieder in seiner Hängematte lag, war er glücklich. Die Festung war wirklich sein Zuhause geworden. Er baute dem Papagei einen Käfig. Das Lamm holte er halb verhungert aus der Laube und fütterte es. Danach lief es ihm nach wie ein Hund.",
+ "belohnung": {
+  "ep": 190,
+  "perlen": 19,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Papageien",
+  "text": "Viele Papageien ahmen Geräusche und Wörter nach. Sie leben in Gruppen und lernen die Laute ihrer Gefährten, bei uns eben die der Menschen."
+ },
+ "bildLoesung": "buecher/robinson/bilder/rc06_05b_wieder-zu-hause.svg"
+}

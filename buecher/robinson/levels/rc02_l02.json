@@ -1,0 +1,100 @@
+{
+ "id": "rc02_l02",
+ "kapitel": 2,
+ "kapitelTitel": "Flucht aus Saleh",
+ "level": 2,
+ "titel": "Vorräte für die Flucht",
+ "buch": "Robinson Crusoe (Daniel Defoe)",
+ "bild": "buecher/robinson/bilder/rc02_02_vorraete-fuer-die-flucht.svg",
+ "szene": "Robinson darf für seinen Herrn fischen fahren, in einem Boot mit kleiner Kajüte. Eines Tages sagen die Gäste des Herrn ab. Er soll nun mit dem Mauren Muley und dem Jungen Xury allein Fische fürs Abendessen holen. Jetzt oder nie! Mit Ausreden lässt er Muley Zwieback, Wasser, Pulver und Schrot an Bord bringen. „Wir wollen doch auch Vögel schießen!“ Einen Klumpen Wachs, Bindfaden, ein Beil, eine Säge und einen Hammer trägt Robinson heimlich selbst hinein.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Wer bringt was ins Boot?",
+   "tafeln": [
+    {
+     "id": "t1",
+     "name": "Muley holt es"
+    },
+    {
+     "id": "t2",
+     "name": "Robinson trägt es heimlich hinein"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Zwieback",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Wasser",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Pulver und Schrot",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Ein Klumpen Wachs",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Säge und Hammer",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Bindfaden",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 3,
+   "tipps": [
+    "† Muley holt, was man zum Essen und Schießen braucht. Werkzeug nimmt Robinson selbst."
+   ],
+   "notiz": "»Hier hat's keine Art«, sagte Robinson zu Muley. Das Boot hatte sein Herr selbst so ausrüsten lassen. Er war einmal im Nebel aufs offene Meer geraten und fuhr seitdem nie mehr ohne Kompass und Proviant. Das Wachs brauchte Robinson, um daraus Kerzen zu machen."
+  }
+ ],
+ "aufloesung": "Alles war bereit, und niemand schöpfte Verdacht. Sie fuhren zum Fischen hinaus. Robinson spürte Fische an der Angel, aber er zog sie nicht hoch. „Hier fangen wir nichts“, sagte er, „wir müssen weiter hinaus!“ Und Muley setzte die Segel.",
+ "belohnung": {
+  "ep": 130,
+  "perlen": 13,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Schiffszwieback",
+  "text": "Zweimal gebackenes, steinhartes Brot. Es hielt monatelang, deshalb gab es ihn auf fast jedem Segelschiff."
+ },
+ "bildLoesung": "buecher/robinson/bilder/rc02_02b_weiter-hinaus.svg"
+}

@@ -1,0 +1,97 @@
+{
+ "id": "rc04_l04",
+ "kapitel": 4,
+ "kapitelTitel": "Das Wrack",
+ "level": 4,
+ "titel": "In die Bucht",
+ "buch": "Robinson Crusoe (Daniel Defoe)",
+ "bild": "buecher/robinson/bilder/rc04_04_in-die-bucht.svg",
+ "szene": "Zurück zum ersten Floß: Vollbeladen treibt es mit der Flut auf das Land zu. Robinson hat nur ein zerbrochenes Ruder. Nach einer Weile bemerkt er eine Strömung. Sie führt zu einer kleinen Flussmündung. Da stößt das Floß auf eine flache Stelle und kippt! Robinson stemmt sich gegen die Kisten und hält sie fest, eine halbe Stunde lang. Endlich hebt die Flut das Floß wieder an. Er steuert in die Mündung hinein, und rechts findet er eine kleine Bucht.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Steuere das Floß in die kleine Bucht.",
+   "breite": 7,
+   "hoehe": 10,
+   "wegpunkte": [
+    {
+     "x": 1,
+     "y": 0,
+     "name": "Wrack"
+    },
+    {
+     "x": 5,
+     "y": 3,
+     "name": "Strömung"
+    },
+    {
+     "x": 2,
+     "y": 6,
+     "name": "Flussmündung"
+    },
+    {
+     "x": 5,
+     "y": 9,
+     "name": "Kleine Bucht"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 3,
+     "y": 4,
+     "kurz": "F",
+     "name": "Flache Stelle"
+    },
+    {
+     "x": 4,
+     "y": 4,
+     "kurz": "F",
+     "name": "Flache Stelle"
+    },
+    {
+     "x": 5,
+     "y": 4,
+     "kurz": "F",
+     "name": "Flache Stelle"
+    },
+    {
+     "x": 3,
+     "y": 7,
+     "kurz": "U",
+     "name": "Steiles Ufer"
+    },
+    {
+     "x": 3,
+     "y": 8,
+     "kurz": "U",
+     "name": "Steiles Ufer"
+    },
+    {
+     "x": 4,
+     "y": 7,
+     "kurz": "U",
+     "name": "Steiles Ufer"
+    }
+   ],
+   "zuglimitPuffer": 5,
+   "rasterHinweis": "† Lage frei gezeichnet",
+   "tipps": [
+    "† Die flache Stelle lässt an beiden Seiten Platz. Von der Mündung geht es erst nach unten, dann nach rechts."
+   ],
+   "minZuege": 19,
+   "notiz": "Danach stieg Robinson auf einen Hügel und sah ringsum nur Meer. Er war auf einer Insel. Er schoss einen großen Vogel. Das war wohl »der erste Schuß«, der hier je zu hören war. Der ganze Wald wurde wach."
+  }
+ ],
+ "aufloesung": "Robinson wartete, bis das Wasser am höchsten stand. Dann schob er das Floß über einen flachen Uferstreifen und steckte seine Ruder in den Boden, damit es nicht wegtrieb. Als das Wasser sank, lagen Floß und Ladung sicher auf dem Trockenen.",
+ "belohnung": {
+  "ep": 160,
+  "perlen": 16,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Mit der Flut fahren",
+  "text": "Früher warteten Seeleute oft auf die Flut. Sie trägt Schiffe ganz ohne Wind in Flussmündungen und Häfen hinein."
+ },
+ "bildLoesung": "buecher/robinson/bilder/rc04_04b_eine-insel.svg"
+}

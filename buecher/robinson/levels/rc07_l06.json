@@ -1,0 +1,85 @@
+{
+ "id": "rc07_l06",
+ "kapitel": 7,
+ "kapitelTitel": "Krüge, Brot und Boote",
+ "level": 6,
+ "titel": "„Armer Robin Crusoe“",
+ "buch": "Robinson Crusoe (Daniel Defoe)",
+ "bild": "buecher/robinson/bilder/rc07_06_armer-robin-crusoe.svg",
+ "szene": "Robinson ist den ganzen Tag gerudert und gelaufen. Endlich erreicht er seine Laube, klettert über den Zaun und schläft im Schatten ein. Da ruft eine Stimme: „Robin! Robin Crusoe! Armer Robin Crusoe! Wo bist du gewesen?“ Er fährt hoch vor Schreck. Seit Jahren hat kein Mensch seinen Namen gesagt! Dann sieht er ihn: Auf der Hecke sitzt Pol, sein Papagei. Robinson hat ihm diese Worte selbst beigebracht. Aber wie kommt Pol hierher? Er ruft ihn, und Pol fliegt ihm auf den Daumen.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Wer ruft da?",
+   "frage": "Wer ruft Robinsons Namen?",
+   "optionen": [
+    {
+     "text": "sein Papagei Pol",
+     "richtig": true
+    },
+    {
+     "text": "ein Matrose"
+    },
+    {
+     "text": "ein Geist"
+    }
+   ],
+   "tipps": [
+    "† Er sitzt auf der Hecke."
+   ],
+   "notiz": "»Armer Robin Crusoe! Wo bist du? Wo bist du gewesen? Wie kommst du hierher?« So hatte Robinson oft mit dem Vogel geredet, wenn er traurig war. Auf einer Töpferscheibe machte er bald schönere Töpfe und zu seinem »Entzücken« sogar eine Pfeife."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Wer ruft da?",
+   "frage": "Woher kennt Pol diese Worte?",
+   "optionen": [
+    {
+     "text": "Robinson hat sie ihm beigebracht.",
+     "richtig": true
+    },
+    {
+     "text": "Er hat sie auf dem Schiff gelernt."
+    },
+    {
+     "text": "Ein anderer Papagei hat sie ihm gezeigt."
+    }
+   ],
+   "tipps": [
+    "† Wer hat in all den Jahren mit Pol gesprochen?"
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Wer ruft da?",
+   "frage": "Warum erschrickt Robinson so?",
+   "optionen": [
+    {
+     "text": "Lange hat kein Mensch seinen Namen gesagt.",
+     "richtig": true
+    },
+    {
+     "text": "Er hat Angst vor Vögeln."
+    },
+    {
+     "text": "Er hat schlecht geträumt."
+    }
+   ],
+   "tipps": [
+    "† Wie lange ist Robinson schon allein?"
+   ]
+  }
+ ],
+ "aufloesung": "Pol schien sich genauso zu freuen wie Robinson. Er plapperte immer weiter. Zusammen gingen sie nach Hause. Vom Bootfahren hatte Robinson erst einmal genug. In den nächsten Jahren fing er Ziegen und zog eine Herde auf. Nun gab es Milch, Butter und Käse.",
+ "belohnung": {
+  "ep": 200,
+  "perlen": 20,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Die Stimme der Papageien",
+  "text": "Papageien haben keine Stimmbänder. Sie erzeugen Töne in einem Organ tief in der Luftröhre und formen sie mit der Zunge."
+ },
+ "bildLoesung": "buecher/robinson/bilder/rc07_06b_pol-auf-dem-daumen.svg"
+}

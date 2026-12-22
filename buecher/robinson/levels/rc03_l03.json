@@ -1,0 +1,85 @@
+{
+ "id": "rc03_l03",
+ "kapitel": 3,
+ "kapitelTitel": "Brasilien und Schiffbruch",
+ "level": 3,
+ "titel": "Eine Reise mit schlechtem Zweck",
+ "buch": "Robinson Crusoe (Daniel Defoe)",
+ "bild": "buecher/robinson/bilder/rc03_03_das-angebot.svg",
+ "szene": "Drei Pflanzer besuchen Robinson. Sie machen ihm heimlich ein Angebot. Er soll mit einem Schiff nach Guinea in Afrika fahren. Dort will man Menschen gegen Glasperlen, Messer und Beile eintauschen und als Sklaven nach Brasilien bringen. Offen dürfen die Pflanzer das nicht, denn der König erlaubt diesen Handel nur wenigen. Robinson hat Geld und eine gute Pflanzung. Er braucht diese Reise nicht. Trotzdem sagt er ja. Vorher schreibt er noch sein Testament: Der portugiesische Kapitän soll alles erben.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Worum geht es bei dieser Reise?",
+   "frage": "Wozu soll das Schiff nach Guinea fahren?",
+   "optionen": [
+    {
+     "text": "um Menschen als Sklaven zu holen",
+     "richtig": true
+    },
+    {
+     "text": "um Gold zu suchen"
+    },
+    {
+     "text": "um Zucker zu verkaufen"
+    }
+   ],
+   "tipps": [
+    "† Was wollen die Pflanzer aus Guinea holen?"
+   ],
+   "notiz": "»Ich aber folgte blindlings den Lockungen meiner Einbildungskraft«, schreibt Robinson. Er bereut die Reise, weil sie ihn ins Unglück brachte. Dass ihr Zweck ein Unrecht war, sagt er an dieser Stelle nicht."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Worum geht es bei dieser Reise?",
+   "frage": "Warum bleibt der Plan geheim?",
+   "optionen": [
+    {
+     "text": "Der König erlaubt den Handel nur wenigen.",
+     "richtig": true
+    },
+    {
+     "text": "Seeräuber könnten zuhören."
+    },
+    {
+     "text": "Robinson schämt sich."
+    }
+   ],
+   "tipps": [
+    "† Wer bestimmt, wer diesen Handel treiben darf?"
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Worum geht es bei dieser Reise?",
+   "frage": "Wer soll Robinsons Besitz erben?",
+   "optionen": [
+    {
+     "text": "der portugiesische Kapitän",
+     "richtig": true
+    },
+    {
+     "text": "sein Nachbar"
+    },
+    {
+     "text": "die drei Pflanzer"
+    }
+   ],
+   "tipps": [
+    "† Er hat Robinson aus dem Meer gerettet."
+   ]
+  }
+ ],
+ "aufloesung": "Am 1. September 1659 ging Robinson an Bord. Genau acht Jahre vorher war er in Hull seinen Eltern davongelaufen. Das Schiff hatte vierzehn Mann Besatzung und sechs Kanonen. Zuerst war das Wetter gut. Das blieb nicht lange so.",
+ "belohnung": {
+  "ep": 140,
+  "perlen": 14,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Sklavenhandel",
+  "text": "Vom 16. bis ins 19. Jahrhundert verschleppten europäische Händler über zwölf Millionen Menschen aus Afrika nach Amerika. Fast zwei Millionen starben schon auf den Schiffen. Es war eines der größten Verbrechen der Geschichte."
+ },
+ "bildLoesung": "buecher/robinson/bilder/rc03_03b_an-bord.svg"
+}

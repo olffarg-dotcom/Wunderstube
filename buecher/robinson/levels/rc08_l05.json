@@ -1,0 +1,85 @@
+{
+ "id": "rc08_l05",
+ "kapitel": 8,
+ "kapitelTitel": "Der Fußabdruck",
+ "level": 5,
+ "titel": "Augen in der Höhle",
+ "buch": "Robinson Crusoe (Daniel Defoe)",
+ "bild": "buecher/robinson/bilder/rc08_05_augen-in-der-hoehle.svg",
+ "szene": "Rauch könnte Robinson verraten. Darum macht er im Wald Holzkohle. Dabei entdeckt er hinter dichtem Gebüsch ein Loch, den Eingang zu einer Höhle. Er kriecht hinein und sieht im Dunkeln zwei leuchtende Augen! Er rennt hinaus. „Du Narr“, schimpft er mit sich. „Wer zwanzig Jahre allein lebt, muss sich vor nichts fürchten.“ Mit einem brennenden Ast geht er zurück. Da seufzt jemand laut! Robinson hält das Feuer hoch. Vor ihm liegt ein riesiger, uralter Ziegenbock, der vor Schwäche nicht mehr aufstehen kann.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was steckt in der Höhle?",
+   "frage": "Warum macht Robinson Holzkohle?",
+   "optionen": [
+    {
+     "text": "Rauch könnte ihn verraten.",
+     "richtig": true
+    },
+    {
+     "text": "Er will sie verkaufen."
+    },
+    {
+     "text": "Ihm ist kalt."
+    }
+   ],
+   "tipps": [
+    "† Was sieht man bei einem Feuer schon von Weitem?"
+   ],
+   "notiz": "Die Augen »blitzten wie zwei Sterne«. Ob in den Wänden »Diamanten oder andere Edelsteine oder Gold« steckten, fand Robinson nie heraus. Der alte Bock starb am Tag darauf am Eingang, und Robinson begrub ihn."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was steckt in der Höhle?",
+   "frage": "Was nimmt er mit, als er zurückgeht?",
+   "optionen": [
+    {
+     "text": "einen brennenden Ast",
+     "richtig": true
+    },
+    {
+     "text": "seinen Hund"
+    },
+    {
+     "text": "einen Sonnenschirm"
+    }
+   ],
+   "tipps": [
+    "† Was hilft gegen die Dunkelheit?"
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was steckt in der Höhle?",
+   "frage": "Wem gehören die leuchtenden Augen?",
+   "optionen": [
+    {
+     "text": "einem alten Ziegenbock",
+     "richtig": true
+    },
+    {
+     "text": "einem Krieger"
+    },
+    {
+     "text": "einer wilden Katze"
+    }
+   ],
+   "tipps": [
+    "† Er ist riesig, uralt und kann nicht mehr aufstehen."
+   ]
+  }
+ ],
+ "aufloesung": "Am nächsten Tag kam Robinson mit sechs Kerzen wieder. Ganz hinten führte ein niedriger Gang weiter. Er kroch auf allen vieren hindurch und richtete sich auf. Was für ein Anblick! Die Wände funkelten hunderttausendfach im Kerzenlicht. In dieser trockenen Grotte versteckte er sein Pulver und seine Waffen.",
+ "belohnung": {
+  "ep": 220,
+  "perlen": 22,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Leuchtende Augen",
+  "text": "Viele Tiere haben hinter der Netzhaut eine Schicht, die Licht zurückwirft. So sehen sie im Dunkeln besser, und ihre Augen leuchten im Lichtschein."
+ },
+ "bildLoesung": "buecher/robinson/bilder/rc08_05b_die-funkelnde-grotte.svg"
+}

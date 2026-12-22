@@ -1,0 +1,45 @@
+{
+ "id": "rc09_l03",
+ "kapitel": 9,
+ "kapitelTitel": "Freitag",
+ "level": 3,
+ "titel": "Der Traum",
+ "buch": "Robinson Crusoe (Daniel Defoe)",
+ "bild": "buecher/robinson/bilder/rc09_03_der-traum.svg",
+ "szene": "Es regnet, und Robinson kann nicht einschlafen. Könnte ihm jemand helfen, die Insel zu verlassen? Endlich fallen ihm die Augen zu, und er träumt. Zwei Boote landen am Strand, darin sitzen elf Männer und ein Gefangener. Plötzlich springt der Gefangene auf und rennt um sein Leben. Er versteckt sich im kleinen Wald vor Robinsons Festung. Robinson lächelt ihm zu und zeigt ihm die Leiter. Der Mann steigt hinauf und wird sein Freund. „Jetzt habe ich einen Lotsen!“, jubelt Robinson. Da wacht er auf.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "abfolge",
+   "aufgabe": "Merke dir den Traum.",
+   "bewegungen": [
+    "Boote",
+    "Rennender Mann",
+    "Wald",
+    "Leiter"
+   ],
+   "runden": [
+    2,
+    3,
+    4
+   ],
+   "anzeigeMs": 1600,
+   "tipps": [
+    "† Erzähle dir den Traum: Sie landen, er rennt, er versteckt sich, er steigt hinauf."
+   ],
+   "wort": "Bilder",
+   "notiz": "Robinson hatte in dieser Nacht über sein ganzes Leben nachgedacht. Früher hatte er sorglos gelebt, ohne die Gefahr zu kennen. Jetzt kannte er sie und wollte trotzdem fort. Er nennt das selbst seine größte Schwäche: Nie war er zufrieden."
+  }
+ ],
+ "aufloesung": "Wie enttäuscht Robinson war! Aber der Traum ließ ihn nicht los. Wenn er einen Gefangenen rettete, hätte er einen Freund, der das Meer und die Küste kannte. Von nun an hielt er fast jeden Tag Ausschau. Er wartete anderthalb Jahre.",
+ "belohnung": {
+  "ep": 220,
+  "perlen": 22,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Lotse",
+  "text": "Ein Lotse kennt ein Gewässer ganz genau und hilft Schiffen, sicher hindurchzukommen. In großen Häfen steigen noch heute Lotsen an Bord."
+ },
+ "bildLoesung": "buecher/robinson/bilder/rc09_03b_warten-auf-dem-huegel.svg"
+}

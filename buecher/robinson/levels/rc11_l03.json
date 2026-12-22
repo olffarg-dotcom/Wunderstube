@@ -1,0 +1,103 @@
+{
+ "id": "rc11_l03",
+ "kapitel": 11,
+ "kapitelTitel": "Das englische Schiff",
+ "level": 3,
+ "titel": "Die Rufe im Wald",
+ "buch": "Robinson Crusoe (Daniel Defoe)",
+ "bild": "buecher/robinson/bilder/rc11_03_die-rufe-im-wald.svg",
+ "szene": "Ein zweites Boot kommt vom Schiff, mit zehn bewaffneten Männern. Sie suchen ihre Freunde. Das sind zu viele zum Kämpfen! Robinson hat eine Idee. Freitag und der Steuermann laufen nach Westen und rufen laut „Halloh!“. Die Seeleute antworten und rennen los. Eine Bucht versperrt ihnen den Weg, also setzen sie mit dem Boot hinüber. Zwei Mann bleiben dort. Die anderen folgen den Rufen zum ersten Hügel, dann zum zweiten und immer tiefer in den dichten Wald. In den Sumpf sollen sie nicht geraten!",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Locke die Seeleute mit Rufen tief in den Wald.",
+   "breite": 7,
+   "hoehe": 10,
+   "wegpunkte": [
+    {
+     "x": 6,
+     "y": 0,
+     "name": "Bucht"
+    },
+    {
+     "x": 2,
+     "y": 2,
+     "name": "Erster Hügel"
+    },
+    {
+     "x": 5,
+     "y": 5,
+     "name": "Zweiter Hügel"
+    },
+    {
+     "x": 1,
+     "y": 9,
+     "name": "Dichter Wald"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 3,
+     "y": 0,
+     "kurz": "F",
+     "name": "Die Festung"
+    },
+    {
+     "x": 3,
+     "y": 1,
+     "kurz": "F",
+     "name": "Die Festung"
+    },
+    {
+     "x": 4,
+     "y": 1,
+     "kurz": "F",
+     "name": "Die Festung"
+    },
+    {
+     "x": 2,
+     "y": 6,
+     "kurz": "S",
+     "name": "Der Sumpf†"
+    },
+    {
+     "x": 2,
+     "y": 7,
+     "kurz": "S",
+     "name": "Der Sumpf†"
+    },
+    {
+     "x": 3,
+     "y": 7,
+     "kurz": "S",
+     "name": "Der Sumpf†"
+    },
+    {
+     "x": 4,
+     "y": 7,
+     "kurz": "S",
+     "name": "Der Sumpf†"
+    }
+   ],
+   "zuglimitPuffer": 3,
+   "rasterHinweis": "† Lage frei gezeichnet",
+   "tipps": [
+    "† Die Festung lässt unten Platz. Den Sumpf umgeht man rechts oder ganz links."
+   ],
+   "minZuege": 20,
+   "notiz": "Die Männer glaubten, sie seien »auf ein verzaubertes Eiland gerathen«. Dabei saßen ihre beiden Kameraden längst bei Robinson. Den einen hatte der Kapitän niedergeschlagen. Der andere ergab sich sofort und wurde später ein treuer Helfer."
+  }
+ ],
+ "aufloesung": "Freitag und der Steuermann waren längst zurück, da irrten die Seeleute noch immer im Dunkeln umher. Erst nach Stunden fanden sie wieder heraus. Müde und humpelnd kamen sie zu ihrem Boot. Es lag auf dem Trockenen, und ihre zwei Freunde waren weg! „Hier spukt es!“, jammerten sie.",
+ "belohnung": {
+  "ep": 250,
+  "perlen": 25,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Woher kommt das Geräusch?",
+  "text": "Unsere Ohren hören einen Ton nicht genau gleichzeitig. Aus dem winzigen Unterschied errechnet das Gehirn die Richtung. Im Wald stören Bäume und Echo dabei."
+ },
+ "bildLoesung": "buecher/robinson/bilder/rc11_03b_hier-spukt-es.svg"
+}

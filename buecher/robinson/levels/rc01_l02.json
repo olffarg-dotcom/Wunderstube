@@ -1,0 +1,45 @@
+{
+ "id": "rc01_l02",
+ "kapitel": 1,
+ "kapitelTitel": "Fort von zu Hause",
+ "level": 2,
+ "titel": "Der erste Sturm",
+ "buch": "Robinson Crusoe (Daniel Defoe)",
+ "bild": "buecher/robinson/bilder/rc01_02_der-erste-sturm.svg",
+ "szene": "Kaum ist das Schiff auf dem Meer, erhebt sich der Wind. Robinson ist noch nie zur See gefahren. Ihm ist schlecht, und er hat furchtbare Angst. Zum ersten Mal denkt er daran, dass er seinen Eltern einfach davongelaufen ist. Jede Welle hebt das Schiff hoch, dann stürzt es tief ins Wellental. „Wenn ich je wieder an Land komme“, schwört er, „gehe ich heim zu meinem Vater!“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "abfolge",
+   "aufgabe": "Halte das Schiff im Gleichgewicht. Merke dir, woher die Wellen kommen.",
+   "bewegungen": [
+    "Welle von links",
+    "Welle von rechts",
+    "Welle von vorn",
+    "Welle von hinten"
+   ],
+   "runden": [
+    2,
+    3,
+    4
+   ],
+   "anzeigeMs": 1600,
+   "tipps": [
+    "† Sprich leise mit: links, rechts, vorn, hinten."
+   ],
+   "wort": "Wellen",
+   "notiz": "»Von jeder Woge meinte ich, sie würde uns verschlingen«, erzählt Robinson. Er gab sich »die besten Entschlüsse«, doch sie hielten nur so lange wie der Sturm und noch ein wenig darüber. Er wusste damals noch nicht, dass der schlimmere Sturm erst kommt."
+  }
+ ],
+ "aufloesung": "Am nächsten Tag legte sich der Wind. Der Abend war herrlich, und am Morgen lag das Meer glatt in der Sonne. Robinson staunte. Da klopfte ihm sein Freund auf die Schulter und lachte ihn aus: Das sei doch gar kein Sturm gewesen! Die Matrosen brauten Punsch, und Robinson trank mit. Am Ende hatte er alle seine Schwüre vergessen.",
+ "belohnung": {
+  "ep": 100,
+  "perlen": 10,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Seekrankheit",
+  "text": "Sie entsteht, wenn Augen und Gleichgewichtssinn dem Gehirn Verschiedenes melden. Der Blick auf den Horizont hilft vielen."
+ },
+ "bildLoesung": "buecher/robinson/bilder/rc01_02b_glatte-see.svg"
+}

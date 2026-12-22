@@ -1,0 +1,73 @@
+{
+ "id": "rc02_l04",
+ "kapitel": 2,
+ "kapitelTitel": "Flucht aus Saleh",
+ "level": 4,
+ "titel": "Der Löwe am Ufer",
+ "buch": "Robinson Crusoe (Daniel Defoe)",
+ "bild": "buecher/robinson/bilder/rc02_04_der-loewe-am-ufer.svg",
+ "szene": "Nachts brüllen wilde Tiere an der Küste. Eines schwimmt sogar bis dicht ans Boot, bis Robinson es mit einem Schuss vertreibt. Tagsüber holen die beiden Trinkwasser an Land. Eines Morgens ankern sie unter einem Hügel. Xury hat die schärferen Augen. „Fort von hier“, flüstert er, „da liegt ein schreckliches Ungeheuer und schläft!“ Robinson muss zweimal hinsehen. Es ist ein riesiger Löwe! Er liegt im Schatten eines Hügelvorsprungs, die Tatze über der Schnauze.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Finde fünf Dinge am Ufer und im Boot.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "Schlafender Löwe",
+     "x": 60,
+     "y": 34,
+     "r": 12
+    },
+    {
+     "id": "z2",
+     "name": "Tatze über der Schnauze",
+     "x": 40,
+     "y": 38,
+     "r": 6
+    },
+    {
+     "id": "z3",
+     "name": "Schatten des Hügelvorsprungs",
+     "x": 78,
+     "y": 22,
+     "r": 9
+    },
+    {
+     "id": "z4",
+     "name": "Wasserkrug",
+     "x": 28,
+     "y": 82,
+     "r": 8
+    },
+    {
+     "id": "z5",
+     "name": "Anker",
+     "x": 74,
+     "y": 80,
+     "r": 8
+    }
+   ],
+   "stoerer": [],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Hier ist nichts Gesuchtes.",
+   "tipps": [
+    "† Der Löwe liegt am Hügel. Krug und Anker sind vorn bei Robinson und Xury."
+   ],
+   "notiz": "Robinson wollte, dass Xury an Land geht und den Löwen tötet. Der Junge antwortete: »Ich mucksen? Er mich essen auf einen Bissen.« Am Ende nahm Xury wenigstens »eine ungeheure Tatze« mit."
+  }
+ ],
+ "aufloesung": "Robinson erschoss den Löwen. Gleich darauf tat es ihm leid um die Schüsse, denn essen konnten sie das Tier nicht. Aber das Fell war schön. Xury half geschickt beim Abziehen, und sie brauchten einen ganzen Tag dafür. In der Sonne trocknete es auf dem Dach der Kajüte. Danach schlief Robinson darauf.",
+ "belohnung": {
+  "ep": 140,
+  "perlen": 14,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Berberlöwe",
+  "text": "Im Norden Afrikas lebten früher Löwen mit besonders dunkler, großer Mähne. In freier Wildbahn sind sie ausgerottet."
+ },
+ "bildLoesung": "buecher/robinson/bilder/rc02_04b_das-fell.svg"
+}

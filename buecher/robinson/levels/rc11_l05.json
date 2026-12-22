@@ -1,0 +1,152 @@
+{
+ "id": "rc11_l05",
+ "kapitel": 11,
+ "kapitelTitel": "Das englische Schiff",
+ "level": 5,
+ "titel": "Das Schiff zurückgewinnen",
+ "buch": "Robinson Crusoe (Daniel Defoe)",
+ "bild": "buecher/robinson/bilder/rc11_05_das-schiff-zurueckgewinnen.svg",
+ "szene": "Zuerst stopfen die Männer das Loch in einem Boot. Dann rudern sie mit zwei Booten los. Um Mitternacht sind sie am Schiff. Ein Mann ruft hinauf: „Wir haben eure Freunde gefunden!“ So lenkt er die Wache ab. Währenddessen steigen die anderen leise an Bord und erobern das Deck. Danach schließen sie die Luken, damit von unten keiner heraufkommt. Zuletzt stürmen sie die Kajüte des falschen Kapitäns. Robinson wartet am Strand. Endlich hört er sieben Kanonenschüsse. Das ist das verabredete Zeichen: Das Schiff ist erobert!",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Hol das Schiff zurück! Bringe den Plan in die richtige Reihenfolge.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Das Loch im Boot stopfen"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Zum Schiff rudern"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Die Wache ablenken"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Das Deck erobern"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Die Luken schließen"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Die Kajüte stürmen"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Die Wache wird abgelenkt, bevor jemand an Bord steigt. Die Kajüte kommt zuletzt."
+   ],
+   "notiz": "»Herr Gouverneur, Herr Gouverneur!« Der Kapitän brachte Geschenke mit: Zwieback, Zucker, Limonen und einen ganzen Anzug. Nach so vielen Jahren im Ziegenfell fühlte sich Robinson darin anfangs sehr unbequem. Fünf Meuterer durften auf der Insel bleiben, statt in England vor Gericht zu kommen. Robinson zeigte ihnen, wie man Brot backt und Ziegen hält."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Hast du gut aufgepasst?",
+   "frage": "Wann erreichen sie das Schiff?",
+   "optionen": [
+    {
+     "text": "um Mitternacht",
+     "richtig": true
+    },
+    {
+     "text": "am Mittag"
+    },
+    {
+     "text": "bei Sonnenaufgang"
+    }
+   ],
+   "tipps": [
+    "† Es ist die dunkelste Stunde."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Hast du gut aufgepasst?",
+   "frage": "Warum schließen sie die Luken?",
+   "optionen": [
+    {
+     "text": "damit von unten keiner heraufkommt",
+     "richtig": true
+    },
+    {
+     "text": "weil es regnet"
+    },
+    {
+     "text": "damit das Licht nicht blendet"
+    }
+   ],
+   "tipps": [
+    "† Unter Deck sind noch mehr Leute."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Hast du gut aufgepasst?",
+   "frage": "Was bedeuten sieben Schüsse?",
+   "optionen": [
+    {
+     "text": "Das Schiff ist erobert.",
+     "richtig": true
+    },
+    {
+     "text": "Das Schiff sinkt."
+    },
+    {
+     "text": "Robinson soll fliehen."
+    }
+   ],
+   "tipps": [
+    "† Es ist ein verabredetes Zeichen für Robinson."
+   ]
+  }
+ ],
+ "aufloesung": "Todmüde schlief Robinson ein. Da weckte ihn ein Ruf: „Herr Gouverneur!“ Der Kapitän stand neben ihm, umarmte ihn und zeigte aufs Meer. „Dort liegt Euer Schiff!“ Robinson musste sich setzen und konnte lange nicht sprechen. Dann weinte er vor Glück. Der falsche Kapitän hatte den Kampf nicht überlebt, und dem Steuermann hatte eine Kugel den Arm verletzt. Sonst war keiner von ihnen gestorben.",
+ "belohnung": {
+  "ep": 330,
+  "perlen": 33,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Luke",
+  "text": "So heißt eine Öffnung im Deck, durch die man ins Innere des Schiffes kommt. Bei Sturm wird sie fest verschlossen."
+ },
+ "bildLoesung": "buecher/robinson/bilder/rc11_05b_dort-liegt-euer-schiff.svg"
+}

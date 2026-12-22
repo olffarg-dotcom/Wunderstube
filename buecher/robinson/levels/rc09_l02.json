@@ -1,0 +1,80 @@
+{
+ "id": "rc09_l02",
+ "kapitel": 9,
+ "kapitelTitel": "Freitag",
+ "level": 2,
+ "titel": "Das spanische Wrack",
+ "buch": "Robinson Crusoe (Daniel Defoe)",
+ "bild": "buecher/robinson/bilder/rc09_02_das-spanische-wrack.svg",
+ "szene": "Robinson fährt mit dem Boot zum Wrack. Es klemmt zwischen zwei Klippen. Ein halb verhungerter Hund springt ins Wasser und schwimmt zu ihm! Robinson gibt ihm Brot. Menschen leben hier nicht mehr. Was kann er brauchen? Er sieht zwei Kisten, eine Feuerschaufel, zwei Kessel aus Messing und einen Topf für Schokolade. In einer Kiste liegen Hemden. Darunter findet er Beutel voller Gold. Robinson lacht traurig. Das Gold würde er sofort für ein Paar Schuhe hergeben!",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Finde fünf Dinge, die Robinson mitnimmt.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "Hungriger Hund",
+     "x": 26,
+     "y": 74,
+     "r": 11
+    },
+    {
+     "id": "z2",
+     "name": "Feuerschaufel",
+     "x": 80,
+     "y": 60,
+     "r": 8
+    },
+    {
+     "id": "z3",
+     "name": "Messingkessel",
+     "x": 70,
+     "y": 82,
+     "r": 9
+    },
+    {
+     "id": "z4",
+     "name": "Schokoladentopf",
+     "x": 50,
+     "y": 70,
+     "r": 7
+    },
+    {
+     "id": "z5",
+     "name": "Hemden",
+     "x": 50,
+     "y": 50,
+     "r": 10
+    }
+   ],
+   "stoerer": [
+    {
+     "name": "Geldbeutel†",
+     "x": 32,
+     "y": 50,
+     "r": 6
+    }
+   ],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Hier ist nichts Gesuchtes.",
+   "tipps": [
+    "† Das Gold lässt Robinson kalt. Die Hemden liegen in der offenen Kiste."
+   ],
+   "notiz": "Das Geld war für Robinson »nicht mehr werth als der Sand« unter seinen Füßen. Wohin die anderen Seeleute verschwunden waren, wusste er noch nicht. Vielleicht waren sie in die Boote gestiegen."
+  }
+ ],
+ "aufloesung": "Robinson brachte alles in seine neue Grotte. Der Hund blieb bei ihm. Die frischen Hemden waren in der Hitze eine Wohltat. Das Gold trug er auch hinein. Aber er sah es kaum an, es war für ihn nur schwerer Sand.",
+ "belohnung": {
+  "ep": 220,
+  "perlen": 22,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Schokolade zum Trinken",
+  "text": "Schokolade war früher ein Getränk. Die Azteken und Maya in Amerika kannten sie zuerst. Spanier brachten sie nach Europa. Tafeln gibt es erst seit dem 19. Jahrhundert."
+ },
+ "bildLoesung": "buecher/robinson/bilder/rc09_02b_der-neue-hund.svg"
+}

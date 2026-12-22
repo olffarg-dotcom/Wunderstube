@@ -16,7 +16,7 @@
 "b1k01_09"
 ],
 "zeichen": 30683,
-"bilder": 0
+"bilder": 6
 },
 {
 "id": "b1k02",
@@ -33,7 +33,7 @@
 "b1k02_07"
 ],
 "zeichen": 27182,
-"bilder": 0
+"bilder": 10
 },
 {
 "id": "b1k03",
@@ -53,7 +53,7 @@
 "b1k03_10"
 ],
 "zeichen": 38014,
-"bilder": 0
+"bilder": 12
 },
 {
 "id": "b1k04",
@@ -75,7 +75,7 @@
 "b1k04_12"
 ],
 "zeichen": 46709,
-"bilder": 0
+"bilder": 13
 },
 {
 "id": "b1k05",
@@ -93,7 +93,7 @@
 "b1k05_08"
 ],
 "zeichen": 30056,
-"bilder": 0
+"bilder": 5
 },
 {
 "id": "b1k06",
@@ -110,7 +110,7 @@
 "b1k06_07"
 ],
 "zeichen": 28864,
-"bilder": 0
+"bilder": 6
 },
 {
 "id": "b1k07",
@@ -125,7 +125,7 @@
 "b1k07_05"
 ],
 "zeichen": 19580,
-"bilder": 0
+"bilder": 7
 },
 {
 "id": "b1k08",
@@ -141,7 +141,7 @@
 "b1k08_06"
 ],
 "zeichen": 23528,
-"bilder": 0
+"bilder": 3
 },
 {
 "id": "b1k09",
@@ -162,7 +162,7 @@
 "b1k09_11"
 ],
 "zeichen": 40177,
-"bilder": 0
+"bilder": 5
 },
 {
 "id": "b1k10",
@@ -180,7 +180,7 @@
 "b1k10_08"
 ],
 "zeichen": 29387,
-"bilder": 0
+"bilder": 6
 },
 {
 "id": "b1k11",
@@ -198,7 +198,7 @@
 "b1k11_08"
 ],
 "zeichen": 31574,
-"bilder": 0
+"bilder": 6
 },
 {
 "id": "b1k12",
@@ -218,7 +218,7 @@
 "b1k12_10"
 ],
 "zeichen": 37107,
-"bilder": 0
+"bilder": 5
 },
 {
 "id": "b1k13",
@@ -237,7 +237,7 @@
 "b1k13_09"
 ],
 "zeichen": 33556,
-"bilder": 0
+"bilder": 4
 },
 {
 "id": "b1k14",
@@ -256,7 +256,7 @@
 "b1k14_09"
 ],
 "zeichen": 33637,
-"bilder": 0
+"bilder": 6
 },
 {
 "id": "b1k15",
@@ -274,7 +274,7 @@
 "b1k15_08"
 ],
 "zeichen": 32393,
-"bilder": 0
+"bilder": 3
 },
 {
 "id": "b1k16",
@@ -294,7 +294,7 @@
 "b1k16_10"
 ],
 "zeichen": 36464,
-"bilder": 0
+"bilder": 7
 },
 {
 "id": "b1k17",
@@ -313,7 +313,7 @@
 "b1k17_09"
 ],
 "zeichen": 35240,
-"bilder": 0
+"bilder": 4
 },
 {
 "id": "b1k18",
@@ -333,7 +333,7 @@
 "b1k18_10"
 ],
 "zeichen": 40173,
-"bilder": 0
+"bilder": 6
 },
 {
 "id": "b1k19",
@@ -353,7 +353,7 @@
 "b1k19_10"
 ],
 "zeichen": 37870,
-"bilder": 0
+"bilder": 3
 },
 {
 "id": "b1k20",
@@ -372,6 +372,6 @@
 "b1k20_09"
 ],
 "zeichen": 32151,
-"bilder": 0
+"bilder": 3
 }
 ]

@@ -1,0 +1,85 @@
+{
+ "id": "rc07_l03",
+ "kapitel": 7,
+ "kapitelTitel": "Krüge, Brot und Boote",
+ "level": 3,
+ "titel": "Das zu schwere Boot",
+ "buch": "Robinson Crusoe (Daniel Defoe)",
+ "bild": "buecher/robinson/bilder/rc07_03_das-zu-schwere-boot.svg",
+ "szene": "Drüben am Horizont liegt Land. Robinson will dorthin! Er fällt im Wald einen riesigen Baum und schlägt mit dem Beil ein Boot daraus. Monatelang arbeitet er. „Erst muss es fertig sein“, denkt er, „dann finde ich schon einen Weg zum Wasser.“ Nun liegt es da, groß und schön, nur hundert Schritte vom Ufer. Aber es ist viel zu schwer. Er kann es nicht bewegen. Soll er einen Kanal graben, damit das Wasser zum Boot kommt? Er rechnet nach: Allein würde das zehn bis zwölf Jahre dauern!",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was ging beim Bootsbau schief?",
+   "frage": "Woraus baut Robinson das Boot?",
+   "optionen": [
+    {
+     "text": "aus einem einzigen Baum",
+     "richtig": true
+    },
+    {
+     "text": "aus Brettern vom Wrack"
+    },
+    {
+     "text": "aus Tierfellen"
+    }
+   ],
+   "tipps": [
+    "† Womit fängt die Arbeit im Wald an?"
+   ],
+   "notiz": "Robinson merkte, »wie thöricht es ist, ein Werk zu beginnen«, bevor man weiß, ob man es schaffen kann. Das alte Schiffsboot am Strand hatte er vorher auch umdrehen wollen. Auch dafür war er allein zu schwach."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was ging beim Bootsbau schief?",
+   "frage": "Warum kann er damit nicht losfahren?",
+   "optionen": [
+    {
+     "text": "Es ist zu schwer für ihn.",
+     "richtig": true
+    },
+    {
+     "text": "Es hat ein Loch."
+    },
+    {
+     "text": "Es ist zu klein."
+    }
+   ],
+   "tipps": [
+    "† Das Boot ist groß und schön, aber …"
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was ging beim Bootsbau schief?",
+   "frage": "Was hätte er zuerst überlegen sollen?",
+   "optionen": [
+    {
+     "text": "wie das Boot ins Wasser kommt",
+     "richtig": true
+    },
+    {
+     "text": "welche Farbe es bekommt"
+    },
+    {
+     "text": "wie es heißen soll"
+    }
+   ],
+   "tipps": [
+    "† Es liegt im Wald. Wo müsste es sein?"
+   ]
+  }
+ ],
+ "aufloesung": "Schweren Herzens gab Robinson auf. Das große Boot blieb im Wald liegen, und jedes Mal, wenn er es sah, dachte er: Erst rechnen, dann bauen! Beim zweiten Mal machte er es besser. Er baute ein kleineres Boot und grub einen Kanal zum Fluss. Fast zwei Jahre brauchte er, und es schwamm!",
+ "belohnung": {
+  "ep": 180,
+  "perlen": 18,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Einbaum",
+  "text": "Ein Boot aus einem einzigen ausgehöhlten Stamm. Der älteste bekannte Einbaum ist rund 10.000 Jahre alt und wurde in den Niederlanden gefunden."
+ },
+ "bildLoesung": "buecher/robinson/bilder/rc07_03b_das-kleine-boot.svg"
+}

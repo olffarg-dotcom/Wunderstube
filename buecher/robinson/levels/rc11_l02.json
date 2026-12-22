@@ -1,0 +1,85 @@
+{
+ "id": "rc11_l02",
+ "kapitel": 11,
+ "kapitelTitel": "Das englische Schiff",
+ "level": 2,
+ "titel": "Bedingungen des Kapitäns",
+ "buch": "Robinson Crusoe (Daniel Defoe)",
+ "bild": "buecher/robinson/bilder/rc11_02_bedingungen-des-kapitaens.svg",
+ "szene": "In der Mittagshitze schlafen die Seeleute im Wald. Die drei Gefangenen sitzen allein unter einem großen Baum. Robinson tritt vor sie. Sie erschrecken: Ist das ein Mensch oder ein Engel? „Ein Engel hätte bessere Kleider an“, sagt Robinson. Einer der drei ist der Kapitän. Seine eigenen Leute haben ihm das Schiff weggenommen! Robinson will helfen, aber er stellt zwei Bedingungen. Erstens: Auf der Insel gilt, was Robinson sagt. Zweitens: Der Kapitän bringt ihn und Freitag umsonst nach England. Der Kapitän verspricht alles.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was wird unter dem Baum verabredet?",
+   "frage": "Was ist dem Kapitän passiert?",
+   "optionen": [
+    {
+     "text": "Seine Leute haben ihm das Schiff weggenommen.",
+     "richtig": true
+    },
+    {
+     "text": "Sein Schiff ist gesunken."
+    },
+    {
+     "text": "Er hat sich verlaufen."
+    }
+   ],
+   "tipps": [
+    "† Was haben seine eigenen Leute getan?"
+   ],
+   "notiz": "Ein Engel, sagt Robinson, würde »in besseren Kleidern gekommen sein wie ich«. Er trug noch immer sein Ziegenfell. Der Kapitän wollte so wenig Blut vergießen wie möglich. Nur die zwei schlimmsten Anführer hielt er für gefährlich."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was wird unter dem Baum verabredet?",
+   "frage": "Wer bestimmt auf der Insel?",
+   "optionen": [
+    {
+     "text": "Robinson",
+     "richtig": true
+    },
+    {
+     "text": "der Kapitän"
+    },
+    {
+     "text": "die Seeleute"
+    }
+   ],
+   "tipps": [
+    "† Das ist die erste Bedingung."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was wird unter dem Baum verabredet?",
+   "frage": "Was verspricht der Kapitän noch?",
+   "optionen": [
+    {
+     "text": "die Fahrt nach England",
+     "richtig": true
+    },
+    {
+     "text": "einen Sack Gold"
+    },
+    {
+     "text": "ein neues Haus"
+    }
+   ],
+   "tipps": [
+    "† Das ist die zweite Bedingung."
+   ]
+  }
+ ],
+ "aufloesung": "Robinson gab jedem der drei ein Gewehr. Zwei Anführer der Meuterer wollten kämpfen. Einer starb, der andere wurde schwer verletzt. Die übrigen baten um Gnade und bekamen sie. Dann führte Robinson seine Gäste in die Festung und erzählte ihnen seine Geschichte. Der Kapitän staunte und weinte.",
+ "belohnung": {
+  "ep": 240,
+  "perlen": 24,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Meuterei",
+  "text": "So heißt es, wenn eine Mannschaft ihrem Kapitän nicht mehr gehorcht und das Schiff übernimmt. Darauf stand früher oft die Todesstrafe."
+ },
+ "bildLoesung": "buecher/robinson/bilder/rc11_02b_gaeste-in-der-festung.svg"
+}

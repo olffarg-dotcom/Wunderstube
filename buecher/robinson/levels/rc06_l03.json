@@ -1,0 +1,100 @@
+{
+ "id": "rc06_l03",
+ "kapitel": 6,
+ "kapitelTitel": "Die Insel erkunden",
+ "level": 3,
+ "titel": "Regenzeit und Trockenzeit",
+ "buch": "Robinson Crusoe (Daniel Defoe)",
+ "bild": "buecher/robinson/bilder/rc06_03_regenzeit-und-trockenzeit.svg",
+ "szene": "Robinson sät sein kostbares Korn, und nichts geht auf. Er hat zur falschen Zeit gesät! Nun beobachtet er das Wetter genau. Auf der Insel gibt es keinen Sommer und keinen Winter. Es gibt Regenzeit und Trockenzeit, jede zweimal im Jahr. Im März und im September regnet es viel. Dann muss das Korn schon in der Erde sein, und Robinson flicht drinnen Körbe. Im Juni und im Dezember ist es trocken. Dann wandert er über die Insel.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Was gehört in welche Zeit?",
+   "tafeln": [
+    {
+     "id": "t1",
+     "name": "Regenzeit"
+    },
+    {
+     "id": "t2",
+     "name": "Trockenzeit"
+    }
+   ],
+   "karten": [
+    {
+     "text": "März",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "September",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Drinnen Körbe flechten",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Juni",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Dezember",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Über die Insel wandern",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 3,
+   "tipps": [
+    "† Im März und September ist es nass. Was macht man dann lieber drinnen?"
+   ],
+   "notiz": "Von der ersten Aussaat ging »nicht ein einziges Korn« auf, solange es trocken war. Robinson gesteht, dass er »all meine Erfahrungen theuer erkaufen mußte«. Von da an blieb er in den nassen Monaten lieber zu Hause."
+  }
+ ],
+ "aufloesung": "Nun wusste Robinson, wann er säen musste. Er behielt immer etwas Korn zurück, falls etwas schiefging. Das war sein Glück, denn die erste Ernte war klein. Im November staunte er im Tal: Die Pfähle seiner Hecke hatten Zweige bekommen! Sie waren zu Bäumen geworden und gaben Schatten.",
+ "belohnung": {
+  "ep": 180,
+  "perlen": 18,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Jahreszeiten in den Tropen",
+  "text": "Nahe am Äquator ist es das ganze Jahr warm. Statt Sommer und Winter wechseln sich oft nasse und trockene Monate ab."
+ },
+ "bildLoesung": "buecher/robinson/bilder/rc06_03b_die-hecke-waechst.svg"
+}
