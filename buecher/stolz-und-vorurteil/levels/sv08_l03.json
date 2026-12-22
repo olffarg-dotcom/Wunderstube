@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Warnung an den Vater",
  "buch": "Stolz und Vorurteil (Jane Austen)",
- "bild": "buecher/stolz-und-vorurteil/bilder/sv08_03_warnung-an-den-vater.svg",
+ "bild": "buecher/stolz-und-vorurteil/bilder/sv08_03_warnung-an-den-vater.webp",
  "szene": "Lydia tanzt durchs Haus. Mrs. Forster, die junge Frau des Obersts, nimmt sie mit nach Brighton! Kitty weint vor Neid. Elizabeth geht heimlich zu ihrem Vater. Er sitzt in seiner Bibliothek und schmunzelt. „Lydia gibt sonst keine Ruhe“, sagt er. Elizabeth aber ist es ernst. Lydias wildes Benehmen fällt überall auf und schadet allen Schwestern. In Brighton sind die Verlockungen noch größer als hier. Und wenn der Vater sie nicht bremst, wird es bald niemand mehr können. „Sie sind ihr Vater“, denkt sie. „Bitte, tun Sie etwas!“",
  "sternzeit": null,
  "schritte": [
@@ -86,5 +86,5 @@
   "titel": "Brighton",
   "text": "Brighton war ein kleiner Fischerort, bis die Reichen das Baden im Meer entdeckten. Der Prinz von Wales baute sich dort sogar ein Schloss. Im Sommer lagerten Soldaten in der Nähe."
  },
- "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv08_03b_lydia-darf-fahren.svg"
+ "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv08_03b_lydia-darf-fahren.webp"
 }

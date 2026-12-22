@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Zweimal gelesen",
  "buch": "Stolz und Vorurteil (Jane Austen)",
- "bild": "buecher/stolz-und-vorurteil/bilder/sv07_04_zweimal-gelesen.svg",
+ "bild": "buecher/stolz-und-vorurteil/bilder/sv07_04_zweimal-gelesen.webp",
  "szene": "Beim zweiten Lesen prüft Elizabeth jedes Wort. Mr. Wickham hatte ihr nie erzählt, dass er dreitausend Pfund bekam. Er prahlte, er habe keine Angst vor Mr. Darcy, blieb dem Ball aber fern. Er versprach, nie schlecht über Mr. Darcy zu reden, und tat es überall, sobald der fort war. Und Mr. Darcy? Seine Freunde achten ihn. Sein Vetter, der Oberst, kann alles bezeugen. Liebevoll spricht er von seiner Schwester. Warum hat Elizabeth das nicht gesehen? Weil der eine ihr schmeichelte. Und weil der andere sie kränkte.",
  "sternzeit": null,
  "schritte": [
@@ -156,5 +156,5 @@
   "titel": "Vorurteil",
   "text": "Ein Vorurteil ist ein Urteil, das man fällt, bevor man genug weiß. Es fühlt sich an wie Wissen. Dagegen hilft nur, was Elizabeth tut: noch einmal hinschauen und nach Beweisen fragen."
  },
- "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv07_04b_die-gedanken-kippen.svg"
+ "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv07_04b_die-gedanken-kippen.webp"
 }

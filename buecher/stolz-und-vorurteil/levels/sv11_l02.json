@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Der Brief der Tante",
  "buch": "Stolz und Vorurteil (Jane Austen)",
- "bild": "buecher/stolz-und-vorurteil/bilder/sv11_02_der-brief-der-tante.svg",
+ "bild": "buecher/stolz-und-vorurteil/bilder/sv11_02_der-brief-der-tante.webp",
  "szene": "Auf einer Bank im Wäldchen liest Elizabeth die Antwort der Tante. Was für eine Geschichte! Gleich nach den Gardiners war Mr. Darcy nach London gereist. Dort fragte er eine Mrs. Younge aus, die Mr. Wickham kannte. Von ihr erfuhr er nach einigen Tagen die Adresse. Er bat Lydia, mit nach Hause zu kommen, aber sie wollte nicht. Da verhandelte er mit Mr. Wickham und bezahlte dessen Schulden. Erst dann ging er zum Onkel. Niemand sollte es erfahren.",
  "sternzeit": null,
  "schritte": [
@@ -79,5 +79,5 @@
   "titel": "Warum heimlich?",
   "text": "Mr. Darcy sagt, er sei mitschuldig. Er hatte aus Stolz verschwiegen, was Mr. Wickham für ein Mensch ist, und so konnte niemand gewarnt werden. Elizabeth hat aus Rücksicht dasselbe getan. Das steht so im Buch."
  },
- "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv11_02b_darcy-in-london.svg"
+ "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv11_02b_darcy-in-london.webp"
 }

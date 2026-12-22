@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Lydia verplappert sich",
  "buch": "Stolz und Vorurteil (Jane Austen)",
- "bild": "buecher/stolz-und-vorurteil/bilder/sv11_01_lydia-verplappert-sich.svg",
+ "bild": "buecher/stolz-und-vorurteil/bilder/sv11_01_lydia-verplappert-sich.webp",
  "szene": "Lydia ist verheiratet und kommt zu Besuch. Kein bisschen verlegen läuft sie herein und zeigt jedem ihren Ring. „Jane, jetzt sitze ich vor dir“, ruft sie, „denn ich bin eine verheiratete Frau!“ Dann erzählt sie von der Hochzeit in London. Der Onkel hätte sie fast verspätet zur Kirche gebracht. „Aber das hätte nichts gemacht“, sagt sie, „Mr. Darcy hätte es genauso gut machen können.“ Elizabeth fährt hoch. Mr. Darcy? Lydia schlägt die Hand vor den Mund. „Oh! Das sollte doch geheim bleiben!“",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Wer sitzt wo?",
   "text": "Bei Tisch ging es damals streng nach Rang. Eine verheiratete Frau kam vor ihren unverheirateten Schwestern, auch wenn sie die Jüngste war. Darum schiebt Lydia Jane einfach vom Platz."
  },
- "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv11_01b_brief-an-die-tante.svg"
+ "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv11_01b_brief-an-die-tante.webp"
 }

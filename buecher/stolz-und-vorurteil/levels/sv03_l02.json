@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Wer erbt Longbourn?",
  "buch": "Stolz und Vorurteil (Jane Austen)",
- "bild": "buecher/stolz-und-vorurteil/bilder/sv03_02_wer-erbt-longbourn.svg",
+ "bild": "buecher/stolz-und-vorurteil/bilder/sv03_02_wer-erbt-longbourn.webp",
  "szene": "Wenn Mr. Bennet einmal stirbt, bekommen seine fünf Töchter das Haus nicht. So ist es seit langem festgelegt: Nur ein Mann darf Longbourn erben. Einen Sohn gibt es nicht, also bekommt Mr. Collins alles. Mrs. Bennet findet das empörend. Doch Mr. Collins hat eine Idee. Er sucht eine Frau! Heiratet er eine der Töchter, bleibt Longbourn in der Familie. Zuerst denkt er an Jane. „Jane ist wohl bald verlobt“, flüstert Mrs. Bennet. Mr. Collins überlegt nicht lange. Dann nimmt er eben Elizabeth.",
  "sternzeit": null,
  "schritte": [
@@ -96,5 +96,5 @@
   "titel": "Nur für Männer",
   "text": "In vielen englischen Familien war festgelegt, dass ein Gut immer ungeteilt an einen männlichen Erben ging. So blieb der Besitz groß. Für Töchter und Witwen war das bitter: Sie konnten ihr Zuhause verlieren."
  },
- "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv03_02b_am-kamin-getauscht.svg"
+ "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv03_02b_am-kamin-getauscht.webp"
 }

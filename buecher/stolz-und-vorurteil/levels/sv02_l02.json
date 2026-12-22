@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Drei Meilen durch den Schlamm",
  "buch": "Stolz und Vorurteil (Jane Austen)",
- "bild": "buecher/stolz-und-vorurteil/bilder/sv02_02_durch-den-schlamm.svg",
+ "bild": "buecher/stolz-und-vorurteil/bilder/sv02_02_durch-den-schlamm.webp",
  "szene": "Elizabeth läuft zu Fuß los. Drei Meilen sind es, das ist mehr als eine Stunde. Bis Meryton kommen Kitty und Lydia mit, dann biegen sie zu den Offizieren ab. Allein eilt Elizabeth weiter über die Felder. Sie klettert über einen Zauntritt. Sie springt über große Pfützen. Die Schuhe sind schwer vor Schlamm, die Strümpfe schmutzig, und die Wangen glühen. Endlich sieht sie das Haus! Dort drinnen sitzt eine vornehme Gesellschaft beim Frühstück. Sollen die denken, was sie wollen. Elizabeth will zu Jane.",
  "sternzeit": null,
  "schritte": [
@@ -116,5 +116,5 @@
   "titel": "Eine Dame geht nicht allein",
   "text": "Feine Damen gingen selten ohne Begleitung aus. Wer allein über die Felder lief, bekam schnell einen schlechten Ruf. Jane Austen selbst ging sehr gern und viel zu Fuß."
  },
- "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv02_02b_ueberraschung-beim-fruehstueck.svg"
+ "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv02_02b_ueberraschung-beim-fruehstueck.webp"
 }

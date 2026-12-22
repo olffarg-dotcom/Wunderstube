@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Darcy hört zu",
  "buch": "Stolz und Vorurteil (Jane Austen)",
- "bild": "buecher/stolz-und-vorurteil/bilder/sv10_02_darcy-hoert-zu.svg",
+ "bild": "buecher/stolz-und-vorurteil/bilder/sv10_02_darcy-hoert-zu.webp",
  "szene": "„Meine jüngste Schwester ist fort“, schluchzt Elizabeth. „Mit Mr. Wickham!“ Mr. Darcy steht starr da. „Ich hätte es verhindern können“, sagt sie. „Ich wusste, was er für ein Mensch ist, und habe es niemandem zu Hause erzählt.“ Mr. Darcy läuft mit finsterer Miene im Zimmer auf und ab. Er sagt fast nichts. Jetzt schämt er sich für mich, denkt Elizabeth. Jetzt ist alles aus. Ernst schaut er sie noch einmal an, dann geht er. Und erst jetzt weiß sie: Sie hätte ihn lieben können.",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Eine ganze Familie in Verruf",
   "text": "Lief ein Mädchen damals mit einem Mann fort, ohne ihn zu heiraten, wollte kaum jemand mehr mit ihr zu tun haben, und auch ihre Schwestern fanden schwer einen Mann. Den Mann traf es viel weniger. Das war ungerecht."
  },
- "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv10_02b_heimfahrt-im-regen.svg"
+ "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv10_02b_heimfahrt-im-regen.webp"
 }

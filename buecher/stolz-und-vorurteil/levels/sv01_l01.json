@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Netherfield ist vermietet",
  "buch": "Stolz und Vorurteil (Jane Austen)",
- "bild": "buecher/stolz-und-vorurteil/bilder/sv01_01_netherfield-ist-vermietet.svg",
+ "bild": "buecher/stolz-und-vorurteil/bilder/sv01_01_netherfield-ist-vermietet.webp",
  "szene": "England, vor gut zweihundert Jahren. Mrs. Bennet stürmt mit einer Neuigkeit zu ihrem Mann. „Netherfield Park ist vermietet!“, ruft sie. Mr. Bennet blättert in seinem Buch und schweigt. Der neue Nachbar heißt Bingley. Er ist jung, reich und nicht verheiratet. „Was für ein Glück für unsere Mädchen!“, sagt Mrs. Bennet. Sie hat fünf Töchter, und alle fünf sollen heiraten. „Sie müssen ihn besuchen, sobald er kommt!“ Mr. Bennet schaut nicht einmal auf. „Das kann ich nicht versprechen“, sagt er.",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Reich ohne Beruf",
   "text": "Mr. Bingley hat vier- bis fünftausend Pfund im Jahr. Ein Landarbeiter bekam damals oft weniger als fünfzig. Reiche Familien lebten von Zinsen und Pacht und gingen keiner Arbeit nach."
  },
- "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv01_01b_vierspaennig-nach-netherfield.svg"
+ "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv01_01b_vierspaennig-nach-netherfield.webp"
 }

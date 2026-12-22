@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Abendessen in Rosings",
  "buch": "Stolz und Vorurteil (Jane Austen)",
- "bild": "buecher/stolz-und-vorurteil/bilder/sv06_02_abendessen-in-rosings.svg",
+ "bild": "buecher/stolz-und-vorurteil/bilder/sv06_02_abendessen-in-rosings.webp",
  "szene": "Lady Catherine lädt zum Essen ein! Mr. Collins ist ganz aufgeregt. „Machen Sie sich wegen Ihrer Kleidung keine Sorgen“, sagt er zu Elizabeth. Lady Catherine habe es gern, wenn man den Unterschied sehe. Unterwegs zählt er die Fenster von Rosings auf und weiß sogar, was das Glas gekostet hat. Maria zittert vor Angst. Elizabeth nicht. An der Tafel glänzt lauter Silber. Mr. Collins lobt jedes Gericht. Sir William spricht ihm alles nach. Und Lady Catherine lächelt, als könne sie nie genug Lob bekommen.",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Teure Fenster",
   "text": "Glas war damals kostbar, und in England musste man für Fenster sogar Steuern bezahlen. Viele Fenster hieß also: Hier wohnt jemand mit viel Geld. Darum prahlt Mr. Collins damit."
  },
- "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv06_02b_lady-catherine-bestimmt-das-wetter.svg"
+ "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv06_02b_lady-catherine-bestimmt-das-wetter.webp"
 }

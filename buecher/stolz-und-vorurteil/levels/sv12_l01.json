@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Lady Catherine verlangt ein Versprechen",
  "buch": "Stolz und Vorurteil (Jane Austen)",
- "bild": "buecher/stolz-und-vorurteil/bilder/sv12_01_lady-catherine-verlangt-ein-versprechen.svg",
+ "bild": "buecher/stolz-und-vorurteil/bilder/sv12_01_lady-catherine-verlangt-ein-versprechen.webp",
  "szene": "Eine vierspännige Kutsche hält vor Longbourn. Lady Catherine! Sie will mit Elizabeth in den Garten. Man hat ihr erzählt, dass Mr. Darcy Elizabeth heiraten will. Das verbietet sie! Er soll ihre eigene Tochter nehmen. Elizabeth bleibt ruhig. Mr. Darcy ist ein Gentleman, und sie ist die Tochter eines Gentlemans. Also sind sie gleich. „Sind Sie mit ihm verlobt?“, fragt Lady Catherine. „Nein“, sagt Elizabeth ehrlich. Aber versprechen, dass sie es nie sein wird? Das tut sie nicht. Niemand außer ihr selbst entscheidet über ihr Glück.",
  "sternzeit": null,
  "schritte": [
@@ -146,5 +146,5 @@
   "titel": "Was ist ein Gentleman?",
   "text": "Ein Gentleman lebte von eigenem Land und musste nicht arbeiten. So gesehen stehen Mr. Darcy und Mr. Bennet auf derselben Stufe. Für Elizabeth zählt aber noch mehr, wie sich jemand benimmt."
  },
- "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv12_01b_ohne-abschied.svg"
+ "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv12_01b_ohne-abschied.webp"
 }

@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Zwei Briefe von Jane",
  "buch": "Stolz und Vorurteil (Jane Austen)",
- "bild": "buecher/stolz-und-vorurteil/bilder/sv10_01_zwei-briefe-von-jane.svg",
+ "bild": "buecher/stolz-und-vorurteil/bilder/sv10_01_zwei-briefe-von-jane.webp",
  "szene": "Endlich Post von Jane, gleich zwei Briefe! Im ersten steht etwas Schlimmes. Lydia ist aus Brighton fortgelaufen, mit Mr. Wickham. Alle denken, die beiden wollen in Schottland heiraten. Dann öffnet Elizabeth den zweiten Brief. Oberst Forster hat Verdacht geschöpft und ist ihnen gefolgt. Aber in Clapham, kurz vor London, verliert er ihre Spur. In Schottland waren sie nie. Nun fährt der Vater selbst nach London, um Lydia zu suchen. „Bitte kommt sofort nach Hause“, schreibt Jane.",
  "sternzeit": null,
  "schritte": [
@@ -79,5 +79,5 @@
   "titel": "Warum Schottland?",
   "text": "In England durfte man unter einundzwanzig nur mit Erlaubnis der Eltern heiraten. In Schottland nicht. Darum liefen verliebte Paare oft in das Grenzdorf Gretna Green."
  },
- "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv10_01b_darcy-an-der-tuer.svg"
+ "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv10_01b_darcy-an-der-tuer.webp"
 }

@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Was der Oberst verrät",
  "buch": "Stolz und Vorurteil (Jane Austen)",
- "bild": "buecher/stolz-und-vorurteil/bilder/sv06_05_was-der-oberst-verraet.svg",
+ "bild": "buecher/stolz-und-vorurteil/bilder/sv06_05_was-der-oberst-verraet.webp",
  "szene": "Elizabeth trifft den Oberst im Park. „Darcy hat neulich einen Freund gerettet“, erzählt er stolz. „Der wollte eine unkluge Heirat eingehen. Ich vermute, es war Bingley.“ Elizabeth bleibt fast das Herz stehen. „Warum hat er sich eingemischt?“, fragt sie. „Es gab starke Einwände gegen die Dame“, sagt der Oberst. Welche, weiß er nicht. Elizabeth denkt an Jane. An ihr gibt es nichts auszusetzen! Bestimmt störte Mr. Darcy, dass ein Onkel Anwalt auf dem Land ist und der andere Kaufmann in London.",
  "sternzeit": null,
  "schritte": [
@@ -96,5 +96,5 @@
   "titel": "Gehört und vermutet",
   "text": "Der Oberst nennt keinen Namen und sagt selbst, dass er nur vermutet. Elizabeth zieht daraus Schlüsse. Einer davon stimmt, die anderen muss sie erst noch prüfen. Gute Detektive halten beides auseinander†."
  },
- "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv06_05b_elizabeth-bleibt-zu-hause.svg"
+ "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv06_05b_elizabeth-bleibt-zu-hause.webp"
 }

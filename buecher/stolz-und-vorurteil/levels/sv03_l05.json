@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Jane gibt keinem die Schuld",
  "buch": "Stolz und Vorurteil (Jane Austen)",
- "bild": "buecher/stolz-und-vorurteil/bilder/sv03_05_jane-gibt-keinem-die-schuld.svg",
+ "bild": "buecher/stolz-und-vorurteil/bilder/sv03_05_jane-gibt-keinem-die-schuld.webp",
  "szene": "Am nächsten Tag erzählt Elizabeth alles ihrer Schwester. Jane ist erschrocken. „Bestimmt sind beide getäuscht worden“, sagt sie. „Es muss ein Irrtum sein.“ Mr. Darcy ist Mr. Bingleys bester Freund. Wie kann er da so gemein sein? Elizabeth lacht. „Mr. Wickham hat Namen genannt und Tatsachen“, sagt sie. „Und man sieht ihm die Wahrheit im Gesicht an!“ Jane bleibt dabei: „Man weiß nicht, was man denken soll.“ Da kommt Besuch. Mr. Bingley lädt alle zu einem Ball ein, am Dienstag in Netherfield!",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Was heißt Vorurteil?",
   "text": "Ein Vorurteil ist ein Urteil, das man fällt, bevor man genug weiß. Es kann gegen jemanden sprechen oder auch für ihn. Elizabeth hat gleich zwei: eins gegen Mr. Darcy und eins für Mr. Wickham."
  },
- "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv03_05b_die-ersten-beiden-taenze.svg"
+ "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv03_05b_die-ersten-beiden-taenze.webp"
 }

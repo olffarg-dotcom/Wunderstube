@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Jane reitet in den Regen",
  "buch": "Stolz und Vorurteil (Jane Austen)",
- "bild": "buecher/stolz-und-vorurteil/bilder/sv02_01_jane-im-regen.svg",
+ "bild": "buecher/stolz-und-vorurteil/bilder/sv02_01_jane-im-regen.webp",
  "szene": "Beim Frühstück kommt ein Diener mit einem Briefchen. Es ist von Caroline Bingley. Sie lädt Jane zum Essen nach Netherfield ein. „Kann ich den Wagen haben?“, fragt Jane. „Nein, mein Kind“, sagt Mrs. Bennet vergnügt, „du reitest! Es sieht nach Regen aus, und dann musst du über Nacht bleiben.“ Jane steigt aufs Pferd. Kaum ist sie fort, da regnet es in Strömen. Am nächsten Morgen kommt ein neuer Brief: Jane ist nass geworden und liegt krank in Netherfield. Mrs. Bennet findet ihren Plan trotzdem wunderbar.",
  "sternzeit": null,
  "schritte": [
@@ -79,5 +79,5 @@
   "titel": "Pferde sind knapp",
   "text": "Die Pferde der Bennets ziehen die Kutsche und arbeiten auch auf dem Feld. Darum steht nicht immer ein Wagen bereit. Pferde und Kutschen waren teuer, und auf Kutschen musste man sogar Steuern zahlen."
  },
- "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv02_01b_elizabeth-bricht-auf.svg"
+ "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv02_01b_elizabeth-bricht-auf.webp"
 }

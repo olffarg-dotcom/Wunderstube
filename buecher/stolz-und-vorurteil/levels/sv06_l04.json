@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Am Klavier",
  "buch": "Stolz und Vorurteil (Jane Austen)",
- "bild": "buecher/stolz-und-vorurteil/bilder/sv06_04_am-klavier.svg",
+ "bild": "buecher/stolz-und-vorurteil/bilder/sv06_04_am-klavier.webp",
  "szene": "Zu Ostern kommen Lady Catherines Neffen nach Rosings: Mr. Darcy und sein Vetter Oberst Fitzwilliam. Der Oberst ist fröhlich und plaudert gern. Er bittet Elizabeth, Klavier zu spielen. Da stellt sich Mr. Darcy genau vor sie hin. „Sie wollen mich wohl einschüchtern?“, fragt sie. „Mein Mut wächst nur davon.“ Dann erzählt sie dem Oberst, dass Mr. Darcy auf dem Ball nur vier Tänze getanzt hat. „Ich kann mit Fremden nicht gut reden“, sagt Mr. Darcy. „Und ich nicht gut Klavier spielen“, sagt Elizabeth. „Weil ich nicht übe.“",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Schüchtern oder stolz?",
   "text": "Mr. Darcy sagt, ihm fehle die Gabe, leicht mit Fremden zu reden. Elizabeth meint, so etwas könne man üben wie ein Klavierstück. Beide haben ein wenig recht. Dass er schüchtern sein könnte, daran hat sie noch nie gedacht†."
  },
- "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv06_04b_wir-spielen-beide-nicht.svg"
+ "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv06_04b_wir-spielen-beide-nicht.webp"
 }

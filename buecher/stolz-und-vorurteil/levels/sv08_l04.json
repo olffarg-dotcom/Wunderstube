@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Abschied von Wickham",
  "buch": "Stolz und Vorurteil (Jane Austen)",
- "bild": "buecher/stolz-und-vorurteil/bilder/sv08_04_abschied-von-wickham.svg",
+ "bild": "buecher/stolz-und-vorurteil/bilder/sv08_04_abschied-von-wickham.webp",
  "szene": "Am letzten Abend isst Mr. Wickham noch einmal in Longbourn. Freundlich fragt er, wie es in Kent war. „Oberst Fitzwilliam und Mr. Darcy waren auch da“, sagt Elizabeth. „Ich habe sie fast jeden Tag gesehen.“ Mr. Wickhams Lächeln verschwindet. Er wird rot. Schnell lächelt er wieder. „Hat Darcy sich denn gebessert?“, fragt er. „O nein“, antwortet Elizabeth. „Er ist ganz derselbe wie immer. Aber wenn man ihn näher kennt, versteht man ihn besser.“ Da weiß Mr. Wickham: Sie hat etwas erfahren.",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Doppelter Boden",
   "text": "Elizabeth lügt nicht, und sie verrät auch nichts. Trotzdem versteht Mr. Wickham genau, was sie meint. So etwas nennt man Ironie: Man sagt das eine, und wer Bescheid weiß, hört noch etwas anderes."
  },
- "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv08_04b_lydia-winkt-laut.svg"
+ "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv08_04b_lydia-winkt-laut.webp"
 }

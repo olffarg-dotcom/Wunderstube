@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Fünf Schwestern",
  "buch": "Stolz und Vorurteil (Jane Austen)",
- "bild": "buecher/stolz-und-vorurteil/bilder/sv01_02_fuenf-schwestern.svg",
+ "bild": "buecher/stolz-und-vorurteil/bilder/sv01_02_fuenf-schwestern.webp",
  "szene": "Abends sitzen alle im Salon. Jane, die Älteste, ist die Schönste und Sanfteste. Elizabeth, genannt Lizzy, ist der Liebling ihres Vaters. Sie lacht gern und ist die Klügste. Mary liest dicke Bücher und schreibt sich Sätze heraus. Kitty hustet, und ihre Mutter schimpft. „Ich huste nicht zu meinem Vergnügen“, brummt Kitty. Lydia ist erst fünfzehn und keck wie keine andere. „Ich bin zwar die Jüngste“, sagt sie, „aber die Größte!“ Sie und Kitty haben nur eins im Kopf: den nächsten Ball.",
  "sternzeit": null,
  "schritte": [
@@ -96,5 +96,5 @@
   "titel": "Miss Bennet",
   "text": "Mit „Miss Bennet“ ist im Buch immer Jane gemeint, die Älteste. Die jüngeren Schwestern bekommen den Vornamen dazu: Miss Elizabeth, Miss Mary. So wusste jeder, wer zuerst an der Reihe war."
  },
- "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv01_02b_vater-und-lizzy.svg"
+ "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv01_02b_vater-und-lizzy.webp"
 }

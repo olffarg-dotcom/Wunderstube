@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Der zweite Antrag",
  "buch": "Stolz und Vorurteil (Jane Austen)",
- "bild": "buecher/stolz-und-vorurteil/bilder/sv12_03_der-zweite-antrag.svg",
+ "bild": "buecher/stolz-und-vorurteil/bilder/sv12_03_der-zweite-antrag.webp",
  "szene": "Mr. Darcy kommt doch! Er bringt Mr. Bingley nach Longbourn, und alle gehen spazieren. Zuerst biegt Kitty ab, um Maria zu besuchen. Nun sind die beiden allein. Elizabeth nimmt all ihren Mut zusammen und dankt ihm für Lydias Rettung. „Ich dachte dabei nur an Sie“, antwortet er. Dann sagt er leise: „Ich fühle noch immer wie im April. Ein Wort von Ihnen, und ich schweige für immer.“ Da gesteht Elizabeth, dass sie heute ganz anders fühlt als damals. Glücklich gehen sie weiter und weiter und merken gar nicht, wohin.",
  "sternzeit": null,
  "schritte": [
@@ -79,5 +79,5 @@
   "titel": "Zwei Anträge",
   "text": "Beim ersten Mal war Mr. Darcy sicher, dass Elizabeth ja sagt. Beim zweiten Mal fragt er und lässt ihr die Wahl. Beide haben sich geändert: Er hat seinen Stolz erkannt, sie ihr Vorurteil. Davon erzählt der Titel†."
  },
- "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv12_03b_sie-gehen-immer-weiter.svg"
+ "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv12_03b_sie-gehen-immer-weiter.webp"
 }

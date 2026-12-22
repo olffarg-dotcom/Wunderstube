@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Janes Glück",
  "buch": "Stolz und Vorurteil (Jane Austen)",
- "bild": "buecher/stolz-und-vorurteil/bilder/sv11_05_janes-glueck.svg",
+ "bild": "buecher/stolz-und-vorurteil/bilder/sv11_05_janes-glueck.webp",
  "szene": "Am nächsten Abend schreibt Elizabeth in einem anderen Zimmer einen Brief. Als sie zurückkommt, stehen Jane und Mr. Bingley dicht beieinander am Kamin. Schnell treten sie auseinander. Mr. Bingley flüstert Jane etwas zu und läuft hinaus, zu ihrem Vater. Jane fällt Elizabeth um den Hals. „Ich bin der glücklichste Mensch der Welt!“ Dann erzählt sie: Er wusste gar nicht, dass sie im Winter in London war. Seine Schwestern hatten es ihm verschwiegen. Und er hatte geglaubt, sie habe ihn nicht gern.",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Um die Hand bitten",
   "text": "Erst fragte der Mann die Frau, dann ihren Vater. Ohne dessen Zustimmung gab es in guten Familien keine Hochzeit. Mr. Bennets Antwort dauert nur ein paar Minuten. So steht es im Buch."
  },
- "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv11_05b_der-vater-gratuliert.svg"
+ "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv11_05b_der-vater-gratuliert.webp"
 }

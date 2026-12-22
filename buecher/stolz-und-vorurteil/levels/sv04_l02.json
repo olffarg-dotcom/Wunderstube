@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Tanz mit Mr. Darcy",
  "buch": "Stolz und Vorurteil (Jane Austen)",
- "bild": "buecher/stolz-und-vorurteil/bilder/sv04_02_tanz-mit-mr-darcy.svg",
+ "bild": "buecher/stolz-und-vorurteil/bilder/sv04_02_tanz-mit-mr-darcy.webp",
  "szene": "Sie wollte nie mit ihm tanzen, und nun steht sie mit ihm in der Reihe. Alle Nachbarn staunen. Mr. Darcy schweigt. Erst schweigt Elizabeth auch. Dann beschließt sie, ihn zu ärgern. Sie will ihm vorschlagen, etwas über den Saal zu sagen, denn ein wenig müsse man beim Tanzen ja reden. Sie will ihm sagen, dass Mr. Wickham durch ihn einen Freund verloren hat. Und sie will fragen, ob er sich je von einem Vorurteil blenden lässt. Wer nie seine Meinung ändert, muss schließlich gleich richtig urteilen!",
  "sternzeit": null,
  "schritte": [
@@ -86,5 +86,5 @@
   "titel": "Reden beim Tanzen",
   "text": "Man tanzte in zwei langen Reihen, Herren und Damen gegenüber. Oft standen zwei still und warteten, bis sie wieder an der Reihe waren. So hatte ein Paar viel Zeit zum Reden, oder zum Schweigen."
  },
- "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv04_02b_schweigend-getrennt.svg"
+ "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv04_02b_schweigend-getrennt.webp"
 }

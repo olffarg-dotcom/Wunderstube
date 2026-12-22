@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Besuch von Georgiana",
  "buch": "Stolz und Vorurteil (Jane Austen)",
- "bild": "buecher/stolz-und-vorurteil/bilder/sv09_04_besuch-von-georgiana.svg",
+ "bild": "buecher/stolz-und-vorurteil/bilder/sv09_04_besuch-von-georgiana.webp",
  "szene": "Am nächsten Tag hält ein Wagen vor dem Gasthof in Lambton. Mr. Darcy bringt seine Schwester mit! In der Stadt sagt man, Georgiana sei furchtbar stolz. Elizabeth merkt schnell, dass das nicht stimmt. Georgiana ist nur sehr schüchtern und bringt kaum ein Wort heraus. Dann poltert Mr. Bingley die Treppe herauf, fröhlich wie immer. Er weiß noch auf den Tag genau, wann er zuletzt mit Jane getanzt hat. Und Georgiana sieht er gar nicht verliebt an. Elizabeth freut sich. Hat Caroline sich also getäuscht?",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Der sechsundzwanzigste November",
   "text": "An diesem Tag war der Ball in Netherfield. Mr. Bingley nennt das Datum aus dem Kopf. Mehr sagt er nicht, aber Elizabeth versteht. Das steht so im Buch."
  },
- "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv09_04b_wach-in-der-nacht.svg"
+ "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv09_04b_wach-in-der-nacht.webp"
 }

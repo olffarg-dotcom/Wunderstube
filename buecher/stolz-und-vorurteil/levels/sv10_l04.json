@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Mr. Collins kondoliert",
  "buch": "Stolz und Vorurteil (Jane Austen)",
- "bild": "buecher/stolz-und-vorurteil/bilder/sv10_04_mr-collins-kondoliert.svg",
+ "bild": "buecher/stolz-und-vorurteil/bilder/sv10_04_mr-collins-kondoliert.webp",
  "szene": "Ein Brief von Mr. Collins trifft ein. Er bedauert die Familie sehr, schreibt er. Aber er tröstet nicht. Schuld sei die nachsichtige Erziehung. Lady Catherine habe er auch schon alles erzählt. Sie glaube, nun wolle keiner mehr eine der Schwestern heiraten. Zum Glück habe Elizabeth ihn im November abgewiesen, sonst müsste er sich jetzt mitschämen! Zuletzt rät er dem Vater, Lydia einfach zu verstoßen. Jane und Elizabeth sehen sich an. So einen Trost brauchen sie nicht.",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Trost, der keiner ist",
   "text": "Mr. Collins will gut dastehen, deshalb spricht er vor allem von sich. Jane Austen lässt ihn einfach reden, und der Leser merkt es selbst. So macht sie sich über Leute lustig, ohne ein böses Wort zu schreiben."
  },
- "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv10_04b_der-vater-kommt-heim.svg"
+ "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv10_04b_der-vater-kommt-heim.webp"
 }

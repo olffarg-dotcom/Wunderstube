@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Mr. Bennet macht ein Geheimnis daraus",
  "buch": "Stolz und Vorurteil (Jane Austen)",
- "bild": "buecher/stolz-und-vorurteil/bilder/sv01_03_das-geheimnis.svg",
+ "bild": "buecher/stolz-und-vorurteil/bilder/sv01_03_das-geheimnis.webp",
  "szene": "„Ich hoffe, dein Hut wird Mr. Bingley gefallen, Lizzy“, sagt Mr. Bennet. Seine Frau ist beleidigt. Wie soll das gehen? Sie kennen den Mann ja nicht! Doch Mr. Bennet hat ein Geheimnis: Er war heute Morgen schon in Netherfield und hat Mr. Bingley besucht. Das verrät er noch nicht. Lieber neckt er alle ein wenig. Er bietet an, Mr. Bingley den Nachbarn vorzustellen. Er fragt Mary nach ihrer klugen Meinung. Erst wenn seine Frau ruft, sie habe Mr. Bingley satt, will er mit der Wahrheit herausrücken.",
  "sternzeit": null,
  "schritte": [
@@ -86,5 +86,5 @@
   "titel": "Erst der Vater, dann die Töchter",
   "text": "Damen durften einen fremden Herrn nicht einfach ansprechen. Zuerst musste der Hausherr ihn besuchen. Danach durfte sich die ganze Familie mit ihm bekannt machen. Darum drängt Mrs. Bennet so."
  },
- "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv01_03b_jubel-im-salon.svg"
+ "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv01_03b_jubel-im-salon.webp"
 }

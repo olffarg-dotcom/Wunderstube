@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Lady Catherine fragt aus",
  "buch": "Stolz und Vorurteil (Jane Austen)",
- "bild": "buecher/stolz-und-vorurteil/bilder/sv06_03_lady-catherine-fragt-aus.svg",
+ "bild": "buecher/stolz-und-vorurteil/bilder/sv06_03_lady-catherine-fragt-aus.webp",
  "szene": "Beim Kaffee ist Elizabeth an der Reihe. Lady Catherine will alles wissen und fragt sehr direkt. Elizabeth bleibt höflich und sagt die Wahrheit. Nein, eine Gouvernante hatten sie nie. Aber wer lernen wollte, durfte lernen. Ja, alle fünf Schwestern gehen schon auf Bälle. Es wäre doch hart, wenn die Jüngeren warten müssten, bis die Älteren verheiratet sind! Nur bei der Frage nach dem Alter macht sie einen Scherz. Wer drei erwachsene jüngere Schwestern hat, gibt sein Alter nicht so gern zu.",
  "sternzeit": null,
  "schritte": [
@@ -86,5 +86,5 @@
   "titel": "Was ist eine Gouvernante?",
   "text": "Eine Gouvernante war eine Lehrerin, die im Haus der Familie wohnte und die Töchter unterrichtete. Die meisten Mädchen durften nicht auf eine gute Schule gehen und auf keine Universität."
  },
- "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv06_03b_sprachlose-lady-catherine.svg"
+ "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv06_03b_sprachlose-lady-catherine.webp"
 }

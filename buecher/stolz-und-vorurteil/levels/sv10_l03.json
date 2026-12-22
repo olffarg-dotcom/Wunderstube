@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Die Spur nach London",
  "buch": "Stolz und Vorurteil (Jane Austen)",
- "bild": "buecher/stolz-und-vorurteil/bilder/sv10_03_die-spur-nach-london.svg",
+ "bild": "buecher/stolz-und-vorurteil/bilder/sv10_03_die-spur-nach-london.webp",
  "szene": "Wo sind die beiden? Oberst Forster hat ihren Weg herausgefunden. In Brighton sind sie nachts losgefahren. Dann ging es nach Epsom. In Clapham stiegen sie aus dem Wagen in eine Mietkutsche um. Zuletzt sah man sie auf der Straße nach London. In Barnet, nördlich der Stadt, kam niemand vorbei. Also sind sie noch in London! Der Vater sucht dort in allen Gasthöfen. Onkel Gardiner fährt ihm nach, um zu helfen. London ist riesig. Wo versteckt man sich, wenn man nicht gefunden werden will?",
  "sternzeit": null,
  "schritte": [
@@ -110,5 +110,5 @@
   "titel": "Jemanden finden, um 1800",
   "text": "Es gab keine Telefone, keine Fotos und keine Polizei, wie wir sie kennen. Wer einen Menschen suchte, fragte an Schlagbäumen, in Gasthöfen und bei Kutschern. London hatte schon fast eine Million Einwohner."
  },
- "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv10_03b_der-vater-sucht.svg"
+ "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv10_03b_der-vater-sucht.webp"
 }

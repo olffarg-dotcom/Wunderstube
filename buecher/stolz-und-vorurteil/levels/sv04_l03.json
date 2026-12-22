@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Eine Familie blamiert sich",
  "buch": "Stolz und Vorurteil (Jane Austen)",
- "bild": "buecher/stolz-und-vorurteil/bilder/sv04_03_eine-familie-blamiert-sich.svg",
+ "bild": "buecher/stolz-und-vorurteil/bilder/sv04_03_eine-familie-blamiert-sich.webp",
  "szene": "Es ist wie verhext! Erst läuft Mr. Collins zu Mr. Darcy und hält ihm ungefragt eine Rede. Dann wird gegessen. Laut erzählt Mrs. Bennet, dass Jane bald Mr. Bingley heiratet. Mr. Darcy hört jedes Wort. „Leiser, Mama!“, fleht Elizabeth. Umsonst. Nach dem Essen singt Mary. Ihre Stimme ist schwach, aber sie hört nicht auf. Schließlich ruft Mr. Bennet: „Du hast uns lange genug entzückt!“ Zuletzt müssen alle auf den Wagen der Bennets warten, länger als jeder andere Gast. Das hat Mrs. Bennet so eingefädelt.",
  "sternzeit": null,
  "schritte": [
@@ -79,5 +79,5 @@
   "titel": "Lampenfieber und Mut",
   "text": "Mary übt viel und will endlich gelobt werden. Dafür kann man sie auslachen oder verstehen. Elizabeth tut beides: Sie schämt sich, und zugleich tut Mary ihr leid. Das steht so im Buch."
  },
- "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv04_03b_der-wagen-kommt-zuletzt.svg"
+ "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv04_03b_der-wagen-kommt-zuletzt.webp"
 }

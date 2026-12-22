@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Reise nach Norden",
  "buch": "Stolz und Vorurteil (Jane Austen)",
- "bild": "buecher/stolz-und-vorurteil/bilder/sv08_05_reise-nach-norden.svg",
+ "bild": "buecher/stolz-und-vorurteil/bilder/sv08_05_reise-nach-norden.webp",
  "szene": "Der Sommer wird schöner! Onkel und Tante Gardiner holen Elizabeth zu einer Reise ab. Ihre vier Kinder bleiben bei Jane. Für die Seen reicht die Zeit leider nicht, aber für Derbyshire. Von Longbourn geht es zuerst nach Oxford. Dann sehen sie das Schloss Warwick und die alte Burg Kenilworth. Weiter fahren sie über Birmingham bis in das Städtchen Lambton, wo die Tante früher gewohnt hat. Und ganz in der Nähe liegt Pemberley, Mr. Darcys Haus. Elizabeth erschrickt. Was, wenn er zu Hause ist?",
  "sternzeit": null,
  "schritte": [
@@ -121,5 +121,5 @@
   "titel": "Häuser besichtigen",
   "text": "Schon damals fuhren Reisende zu großen Landsitzen und schauten sie an. Man fragte an der Tür, und die Haushälterin führte herum. Dafür bekam sie ein Trinkgeld."
  },
- "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv08_05b_nach-pemberley.svg"
+ "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv08_05b_nach-pemberley.webp"
 }

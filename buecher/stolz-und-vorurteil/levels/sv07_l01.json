@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Ein unerwarteter Besucher",
  "buch": "Stolz und Vorurteil (Jane Austen)",
- "bild": "buecher/stolz-und-vorurteil/bilder/sv07_01_ein-unerwarteter-besucher.svg",
+ "bild": "buecher/stolz-und-vorurteil/bilder/sv07_01_ein-unerwarteter-besucher.webp",
  "szene": "Elizabeth ist allein im Pfarrhaus. Da klingelt es. Der Oberst? Nein, Mr. Darcy! Hastig fragt er, ob es ihr besser geht. Dann benimmt er sich höchst sonderbar. Erst setzt er sich hin. Dann steht er wieder auf. Dann läuft er im Zimmer umher. Dann bleibt er am Kamin stehen. Elizabeth ist überrascht, sagt aber kein Wort. Es ist so still, dass man die Uhr ticken hört†. Was will er nur? Und warum ist er so aufgeregt?",
  "sternzeit": null,
  "schritte": [
@@ -41,5 +41,5 @@
   "titel": "Spuren von früher",
   "text": "Mr. Darcy traf Elizabeth auffallend oft im Park, er kam ständig zu Besuch und saß dann schweigend da. Charlotte hat längst vermutet, dass er verliebt ist. Elizabeth lachte darüber. Das steht so im Buch."
  },
- "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv07_01b_er-gesteht-seine-liebe.svg"
+ "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv07_01b_er-gesteht-seine-liebe.webp"
 }

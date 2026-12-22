@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Charlotte entscheidet sich",
  "buch": "Stolz und Vorurteil (Jane Austen)",
- "bild": "buecher/stolz-und-vorurteil/bilder/sv05_02_charlotte-entscheidet-sich.svg",
+ "bild": "buecher/stolz-und-vorurteil/bilder/sv05_02_charlotte-entscheidet-sich.webp",
  "szene": "Drei Tage ist es her, dass Mr. Collins um Elizabeth warb. Nun hat er wieder einen Antrag gemacht, und Charlotte Lucas hat ja gesagt! Elizabeth ist entsetzt. „Verlobt mit Mr. Collins? Unmöglich!“ Charlotte bleibt ruhig. „Ich bin nicht romantisch“, sagt sie. Sie ist siebenundzwanzig, hat kein Vermögen und wünscht sich ein eigenes, behagliches Zuhause. Elizabeth würde niemals ohne Liebe heiraten. Sie hat Mr. Collins ausgelacht und abgewiesen. Lieber lebt sie mit einer ungewissen Zukunft als mit einem Mann, den sie nicht achten kann.",
  "sternzeit": null,
  "schritte": [
@@ -96,5 +96,5 @@
   "titel": "Warum heiraten?",
   "text": "Eine Tochter aus gutem Haus durfte damals kaum einen Beruf ergreifen. Wer kein Geld hatte und nicht heiratete, musste bei Eltern oder Brüdern leben. Für viele Frauen war die Ehe darum auch eine Frage der Sicherheit."
  },
- "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv05_02b_mr-collins-schleicht-davon.svg"
+ "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv05_02b_mr-collins-schleicht-davon.webp"
 }

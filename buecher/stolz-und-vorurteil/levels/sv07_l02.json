@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Der erste Antrag",
  "buch": "Stolz und Vorurteil (Jane Austen)",
- "bild": "buecher/stolz-und-vorurteil/bilder/sv07_02_der-erste-antrag.svg",
+ "bild": "buecher/stolz-und-vorurteil/bilder/sv07_02_der-erste-antrag.webp",
  "szene": "Mr. Darcy will Elizabeth heiraten! Aber er sagt auch, wie tief ihre Familie unter ihm steht. Er habe sich mit aller Vernunft gewehrt. Und er ist sicher, dass sie ja sagt. Da wird Elizabeth zornig. Danken kann sie ihm nicht, denn um seine gute Meinung hat sie nie gebeten. Dann nennt sie ihre Gründe. Er hat Jane und Mr. Bingley getrennt. Er hat Mr. Wickham um sein Geld gebracht. Und selbst wenn er freundlicher gefragt hätte: Er ist der letzte Mann, den sie heiraten würde.",
  "sternzeit": null,
  "schritte": [
@@ -86,5 +86,5 @@
   "titel": "Ein mutiges Nein",
   "text": "Mr. Darcy hat zehntausend Pfund im Jahr. Fast jede Familie hätte Elizabeth gedrängt, ja zu sagen. Sie sagt trotzdem nein, weil sie ihn nicht achten kann. Das war damals sehr mutig."
  },
- "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv07_02b_elizabeth-weint.svg"
+ "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv07_02b_elizabeth-weint.webp"
 }

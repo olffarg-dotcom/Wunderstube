@@ -21,7 +21,7 @@ T[2, 1] = [('leiste', '† Es regnet erst, als Jane schon unterwegs ist. Der Bri
 T[2, 2] = [kurs('Führe Elizabeth nach Netherfield.', 7, 10, [(1, 9, 'Longbourn'), (5, 8, 'Meryton'), (2, 5, 'Zauntritt'), (5, 3, 'Feldweg'), (1, 0, 'Netherfield')],
   sperren(('P', 'Große Pfütze', [(3, 7), (4, 7), (3, 6)]), ('G', 'Tiefer Graben†', [(3, 4), (4, 4), (4, 5)]), ('S', 'Noch eine Pfütze', [(2, 2), (3, 2), (3, 1)])), 6, '† Um die erste Pfütze kommst du nur unten und dann links herum. Am Ende ist oben Platz.', FREI)]
 T[2, 3] = [('fragen', 'Worüber reden sie im Salon?', ['† Ein halbes Dutzend: Wie viele sind das?', '† Mr. Darcy schaut dabei auf Elizabeths Buch.', '† Musik, Zeichnen, Tanzen, Sprachen und viel lesen: Schafft das jemand alles?'])]
-T[2, 4] = [such('Finde fünf Leute im Frühstückszimmer.', [('Mrs. Bennet mit erhobenem Zeigefinger', 50, 46, 12), ('Caroline lächelt spöttisch', 82, 38, 9), ('Elizabeth mit roten Wangen', 22, 44, 10), ('Die flüsternde Kitty', 26, 74, 11), ('Mr. Darcy wendet sich ab', 80, 66, 11)], [],
+T[2, 4] = [such('Finde fünf Leute im Frühstückszimmer.', [('Mrs. Bennet mit erhobener Hand', 50, 46, 12), ('Caroline lächelt spöttisch', 82, 38, 9), ('Elizabeth mit roten Wangen', 22, 44, 10), ('Die flüsternde Kitty', 26, 74, 11), ('Mr. Darcy wendet sich ab', 80, 66, 11)], [],
   '† Kitty steckt den Kopf mit Lydia zusammen. Mr. Darcy hat genug gehört und dreht sich weg.')]
 T[2, 5] = [('ue', ['† Mr. Darcy hebt die Augenbrauen.', '† Mr. Darcy schweigt einen Augenblick.', '† Mr. Darcy muss beinahe lächeln.'], '† Worüber lacht Elizabeth? Und welche zwei Schwächen nennt sie?', '† Mr. Darcy schaut wieder in sein Buch.')]
 # ---------------------------------------------------------------- 3
@@ -68,7 +68,7 @@ T[8, 5] = [kurs('Führe die Kutsche nach Norden.', 7, 10, [(5, 9, 'Longbourn'), 
   sperren(('S', 'Tiefer Schlamm†', [(3, 7), (4, 7), (5, 7)]), ('F', 'Fluss ohne Brücke†', [(1, 6), (1, 5), (2, 5)]), ('W', 'Dichter Wald†', [(4, 1), (5, 1), (4, 2)])), 5, '† Fahre unter dem Schlamm entlang. Den Wald vor Lambton umgehst du rechts.', FREI)]
 # ---------------------------------------------------------------- 9
 T[9, 1] = [such('Finde fünf Dinge in Pemberley.', [('Großes Haus aus Stein', 54, 40, 14), ('Breiter Bach', 30, 64, 11), ('Brücke', 62, 62, 10), ('Bewaldete Hügel', 50, 20, 13), ('Pförtnerhaus', 80, 82, 10)], [],
-  '† Die Hügel stehen hinter dem Haus. Das Pförtnerhaus ist unten am Eingang.')]
+  '† Die Hügel stehen hinter dem Haus. Das Pförtnerhaus steht links am Tor.')]
 T[9, 2] = [('brett', 'Zwei Meinungen über Mr. Darcy. Wer sagt was?', '† Mrs. Reynolds kennt ihn, seit er vier war. In Meryton kennt man ihn kaum.')]
 T[9, 3] = [reihe('Merke dir die verlegenen Blicke.', 'Blicke', ['Sie schaut weg', 'Er schaut weg', 'Beide schauen sich an', 'Beide schauen zu Boden'], '† Erst sie, dann er, dann beide.')]
 T[9, 4] = [('fragen', 'Was merkt Elizabeth bei dem Besuch?', ['† Sie bringt kaum ein Wort heraus. Ist das Stolz?', '† Es geschah auf einem Ball.', '† Achte darauf, wie er Georgiana ansieht.'])]
@@ -84,7 +84,7 @@ T[10, 5] = [('brett', 'Wer bezahlt was?', '† Der Vater zahlt nur, was in den B
 T[11, 1] = [('fragen', 'Was rutscht Lydia heraus?', ['† Sie trägt ihn an der Hand.', '† Bei seinem Namen fährt Elizabeth hoch.', '† Warum schlägt sie die Hand vor den Mund?'])]
 T[11, 2] = [('leiste', '† Er braucht zuerst die Adresse. Lydia fragt er vor Mr. Wickham, und zum Onkel geht er zuletzt.')]
 T[11, 3] = [such('Finde fünf Leute rund um das Fenster.', [('Mr. Bingley zu Pferd', 40, 26, 10), ('Mr. Darcy zu Pferd', 64, 26, 10), ('Mrs. Bennet am Fenster', 18, 48, 11), ('Kitty mit ausgestrecktem Finger', 82, 50, 11), ('Elizabeth mit ihrer Handarbeit', 50, 78, 12)], [],
-  '† Die Herren sind draußen. Elizabeth beugt sich tief über den Tisch.')]
+  '† Die Herren sind draußen. Elizabeth beugt sich tief über ihre Stickerei.')]
 T[11, 4] = [reihe('Merke dir Mrs. Bennets geheime Zeichen.', 'Zeichen', ['Elizabeth zuzwinkern', 'Kitty zuzwinkern', 'Zur Tür nicken', 'Laut husten†'], '† Erst zweimal zwinkern, dann nicken, dann husten.')]
 T[11, 5] = [('fragen', 'Wie kam das Glück zustande?', ['† Er will um Janes Hand bitten. Wen fragt er?', '† Wo war Jane im Winter?', '† Er hatte sich in Janes Gefühlen getäuscht.'])]
 # ---------------------------------------------------------------- 12
@@ -96,5 +96,14 @@ T[12, 4] = [('ue', ['† Mr. Bennet schaut sie überrascht an.', '† Mr. Bennet
 T[12, 5] = [('brett', 'Wo sind am Ende alle zu Hause?', '† Jane wohnt ganz in der Nähe von Elizabeth. Nur ein Paar bleibt nirgends lange.')]
 
 # ---------------------------------------------------------------- Suchbilder: Tippflächen nach den fertigen Bildern (Rechtecke x0, y0, x1, y1 in %), Form wie in rc_daten.py
-FLAECHEN = {}
+FLAECHEN = {
+  (1, 4): ([('Geiger', (0, 22, 25, 50)), ('Mr. Bingley tanzt mit Jane', (27, 28, 63, 73)), ('Zwei Schwestern in feinen Kleidern', (60, 40, 79, 98), (79, 43, 100, 100)), ('Mr. Darcy am Rand', (79, 27, 93, 42)), ('Elizabeth auf dem Stuhl', (0, 52, 27, 100), (27, 76, 49, 100))], []),
+  (2, 4): ([('Mrs. Bennet mit erhobener Hand', (27, 35, 45, 50), (15, 48, 55, 96), (52, 49, 59, 57)), ('Caroline lächelt spöttisch', (84, 30, 100, 82)), ('Elizabeth mit roten Wangen', (59, 40, 82, 98)), ('Die flüsternde Kitty', (45, 29, 57, 48)), ('Mr. Darcy wendet sich ab', (3, 28, 26, 55))], [('Lydia hört Kitty zu.', (57, 30, 68, 40)), ('Mr. Bingley lacht freundlich.', (70, 23, 84, 40))]),
+  (3, 3): ([('Offizier im roten Rock', (20, 43, 34, 77)), ('Mr. Wickham ohne Uniform', (34, 43, 49, 78)), ('Mr. Darcy zu Pferd', (66, 35, 81, 62), (66, 46, 95, 78)), ('Mr. Collins mit dem Pfarrershut', (44, 39, 56, 49)), ('Schaufenster mit Hüten', (2, 30, 29, 46))], [('Mr. Bingley grüßt mit dem Hut.', (83, 35, 100, 45))]),
+  (4, 1): ([('Mr. Denny im roten Rock', (0, 34, 20, 88)), ('Die lachende Lydia', (74, 39, 100, 94)), ('Mr. Bingley an der Tür', (15, 23, 35, 50)), ('Mr. Collins mit ausgestreckter Hand', (42, 50, 56, 56), (55, 33, 74, 83)), ('Mr. Darcy', (46, 22, 60, 50))], [('Elizabeth sucht selbst nach Mr. Wickham.', (18, 40, 44, 98))]),
+  (6, 1): ([('Mr. Collins mit ausgestrecktem Arm', (12, 39, 31, 72), (28, 43, 45, 50)), ('Charlotte an der Tür', (68, 39, 81, 55)), ('Rosings hinter den Bäumen', (14, 17, 46, 28)), ('Hühner', (54, 56, 100, 69)), ('Niedriger Wagen an der Pforte', (52, 69, 100, 98), (14, 79, 54, 100))], []),
+  (8, 1): ([('Lydias neuer Hut', (55, 20, 82, 34)), ('Schüssel mit Gurkensalat', (65, 61, 85, 70)), ('Kaltes Fleisch', (85, 61, 100, 70)), ('Leerer Geldbeutel†', (72, 70, 91, 79)), ('Wachtposten vor dem Fenster', (78, 28, 91, 41))], [('Kitty lacht hinter der Hand.', (74, 41, 100, 60))]),
+  (9, 1): ([('Großes Haus aus Stein', (43, 26, 100, 41)), ('Breiter Bach', (0, 39, 16, 50), (14, 46, 50, 55), (54, 57, 100, 63)), ('Brücke', (47, 49, 92, 57)), ('Bewaldete Hügel', (0, 11, 100, 26)), ('Pförtnerhaus', (0, 54, 26, 71))], []),
+  (11, 3): ([('Mr. Bingley zu Pferd', (27, 25, 43, 46)), ('Mr. Darcy zu Pferd', (43, 25, 58, 46)), ('Mrs. Bennet am Fenster', (4, 28, 27, 47), (2, 46, 17, 58)), ('Kitty mit ausgestrecktem Finger', (59, 30, 79, 75)), ('Elizabeth mit ihrer Handarbeit', (15, 47, 35, 62), (7, 60, 46, 98))], [('Jane sitzt still da.', (78, 40, 100, 66))]),
+}
 for (kap, nr), (ziele, stoerer) in FLAECHEN.items(): tippflaechen(dict(schritte=T[kap, nr]), ziele, stoerer)

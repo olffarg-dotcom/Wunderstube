@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Neuigkeit im Hause Bennet",
  "buch": "Stolz und Vorurteil (Jane Austen)",
- "bild": "buecher/stolz-und-vorurteil/bilder/sv05_03_neuigkeit-im-hause-bennet.svg",
+ "bild": "buecher/stolz-und-vorurteil/bilder/sv05_03_neuigkeit-im-hause-bennet.webp",
  "szene": "Sir William Lucas kommt feierlich ins Wohnzimmer. Er verkündet, dass seine Tochter Charlotte Mr. Collins heiratet. „Großer Gott!“, platzt Lydia heraus. „Wissen Sie denn nicht, dass Mr. Collins Lizzy heiraten will?“ Mrs. Bennet glaubt kein Wort. Dann glaubt sie es doch und schimpft. Elizabeth ist schuld an allem! Und eines Tages wird Charlotte hier in Longbourn die Hausherrin sein! Nur Mr. Bennet freut sich. Er hielt Charlotte immer für vernünftig. Nun findet er sie so töricht wie seine Frau. Das beruhigt ihn.",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Wer erbt Longbourn?",
   "text": "Longbourn darf nur ein Mann erben. Mr. Bennet hat fünf Töchter und keinen Sohn, darum bekommt es nach seinem Tod Mr. Collins, sein nächster männlicher Verwandter. Solche Erbregeln gab es wirklich. Heute gelten sie nicht mehr."
  },
- "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv05_03b_mrs-bennet-grollt.svg"
+ "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv05_03b_mrs-bennet-grollt.webp"
 }

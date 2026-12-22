@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Begegnung auf der Straße",
  "buch": "Stolz und Vorurteil (Jane Austen)",
- "bild": "buecher/stolz-und-vorurteil/bilder/sv03_03_begegnung-auf-der-strasse.svg",
+ "bild": "buecher/stolz-und-vorurteil/bilder/sv03_03_begegnung-auf-der-strasse.webp",
  "szene": "Die Schwestern gehen nach Meryton, Mr. Collins geht mit. Lydia und Kitty suchen die Straße nach Offizieren ab. Da ist einer im roten Rock: Mr. Denny! Neben ihm geht ein Fremder ohne Uniform. Er sieht gut aus, spricht freundlich und heißt Mr. Wickham. Bald will er auch Offizier werden. Alle sind entzückt. Da klappern Hufe. Mr. Bingley und Mr. Darcy reiten heran. Plötzlich starren sich Mr. Darcy und Mr. Wickham an. Einer wird weiß, der andere rot. Nur Elizabeth sieht es. Was hat das zu bedeuten?",
  "sternzeit": null,
  "schritte": [
@@ -16,40 +16,101 @@
     {
      "id": "z1",
      "name": "Offizier im roten Rock",
-     "x": 30,
-     "y": 52,
-     "r": 10
+     "x": 27.0,
+     "y": 60.0,
+     "r": 7.0,
+     "flaechen": [
+      {
+       "x": 20,
+       "y": 43,
+       "w": 14,
+       "h": 34
+      }
+     ]
     },
     {
      "id": "z2",
      "name": "Mr. Wickham ohne Uniform",
-     "x": 50,
-     "y": 54,
-     "r": 10
+     "x": 41.5,
+     "y": 60.5,
+     "r": 7.5,
+     "flaechen": [
+      {
+       "x": 34,
+       "y": 43,
+       "w": 15,
+       "h": 35
+      }
+     ]
     },
     {
      "id": "z3",
      "name": "Mr. Darcy zu Pferd",
-     "x": 78,
-     "y": 36,
-     "r": 13
+     "x": 73.5,
+     "y": 48.5,
+     "r": 7.5,
+     "flaechen": [
+      {
+       "x": 66,
+       "y": 35,
+       "w": 15,
+       "h": 27
+      },
+      {
+       "x": 66,
+       "y": 46,
+       "w": 29,
+       "h": 32
+      }
+     ]
     },
     {
      "id": "z4",
      "name": "Mr. Collins mit dem Pfarrershut",
-     "x": 18,
-     "y": 78,
-     "r": 11
+     "x": 50.0,
+     "y": 44.0,
+     "r": 6.0,
+     "flaechen": [
+      {
+       "x": 44,
+       "y": 39,
+       "w": 12,
+       "h": 10
+      }
+     ]
     },
     {
      "id": "z5",
      "name": "Schaufenster mit Hüten",
-     "x": 20,
-     "y": 26,
-     "r": 11
+     "x": 15.5,
+     "y": 38.0,
+     "r": 13.5,
+     "flaechen": [
+      {
+       "x": 2,
+       "y": 30,
+       "w": 27,
+       "h": 16
+      }
+     ]
     }
    ],
-   "stoerer": [],
+   "stoerer": [
+    {
+     "name": "Mr. Bingley grüßt mit dem Hut.",
+     "x": 91.5,
+     "y": 40.0,
+     "r": 8.5,
+     "flaechen": [
+      {
+       "x": 83,
+       "y": 35,
+       "w": 17,
+       "h": 10
+      }
+     ]
+    }
+   ],
    "freiflaechen": [],
    "freiText": "Hier ist nichts Besonderes.",
    "fehlText": "Hier ist nichts Gesuchtes.",
@@ -69,5 +130,5 @@
   "titel": "Rote Röcke",
   "text": "England führte damals Krieg gegen Napoleon. Überall lagen Regimenter der Miliz, die das Land schützen sollten. Die Offiziere trugen rote Röcke und waren auf jedem Ball willkommen."
  },
- "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv03_03b_der-kalte-gruss.svg"
+ "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv03_03b_der-kalte-gruss.webp"
 }

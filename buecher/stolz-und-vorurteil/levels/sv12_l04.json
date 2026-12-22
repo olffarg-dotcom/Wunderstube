@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Der Vater fragt nach",
  "buch": "Stolz und Vorurteil (Jane Austen)",
- "bild": "buecher/stolz-und-vorurteil/bilder/sv12_04_der-vater-fragt-nach.svg",
+ "bild": "buecher/stolz-und-vorurteil/bilder/sv12_04_der-vater-fragt-nach.webp",
  "szene": "Mr. Darcy hat beim Vater um Elizabeths Hand gebeten. Nun ruft der Vater sie zu sich. Er ist ernst und macht sich Sorgen. „Hast du ihn nicht immer gehasst?“ Elizabeth hat Tränen in den Augen. Nein, sie liebt ihn! Reich ist er, ja, aber das ist nicht der Grund. Er ist nicht falsch stolz, das weiß nur niemand. Und sie hat sich nicht plötzlich entschieden, sondern ihn nach und nach kennengelernt. Zum Schluss verrät sie das Geheimnis: Mr. Darcy hat Lydia gerettet und alles bezahlt.",
  "sternzeit": null,
  "schritte": [
@@ -86,5 +86,5 @@
   "titel": "Ein Vater lernt dazu",
   "text": "Mr. Bennet hat selbst jemanden geheiratet, den er nicht achten konnte. Das macht ihn traurig, auch wenn er darüber scherzt. Darum fragt er bei seiner Lieblingstochter so genau nach. Das steht so im Buch."
  },
- "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv12_04b_mrs-bennet-ist-sprachlos.svg"
+ "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv12_04b_mrs-bennet-ist-sprachlos.webp"
 }

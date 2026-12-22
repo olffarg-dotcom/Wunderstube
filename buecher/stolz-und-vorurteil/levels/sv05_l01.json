@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Carolines Brief",
  "buch": "Stolz und Vorurteil (Jane Austen)",
- "bild": "buecher/stolz-und-vorurteil/bilder/sv05_01_carolines-brief.svg",
+ "bild": "buecher/stolz-und-vorurteil/bilder/sv05_01_carolines-brief.webp",
  "szene": "Ein Brief aus Netherfield! Jane liest ihn und wird blass. Caroline Bingley schreibt, dass alle abgereist sind. Sie folgen Mr. Bingley nach London und kommen den ganzen Winter nicht zurück. Caroline hofft außerdem, dass ihr Bruder bald Mr. Darcys Schwester Georgiana heiratet. „Siehst du“, sagt Jane leise, „sie warnt mich freundlich.“ Elizabeth sieht etwas anderes. Caroline hat gemerkt, dass ihr Bruder Jane liebt. Und genau das will sie verhindern! Jane schüttelt den Kopf. So etwas traut sie Caroline nicht zu.",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Zwischen den Zeilen lesen",
   "text": "Briefe waren damals die einzige Verbindung zu Freunden, die weit weg wohnten. Man konnte nicht kurz nachfragen. Darum las man jeden Satz mehrmals und rätselte, was wirklich gemeint war."
  },
- "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv05_01b_leeres-netherfield.svg"
+ "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv05_01b_leeres-netherfield.webp"
 }

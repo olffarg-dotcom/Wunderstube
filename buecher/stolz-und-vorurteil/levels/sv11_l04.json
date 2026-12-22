@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Fünf Minuten allein",
  "buch": "Stolz und Vorurteil (Jane Austen)",
- "bild": "buecher/stolz-und-vorurteil/bilder/sv11_04_fuenf-minuten-allein.svg",
+ "bild": "buecher/stolz-und-vorurteil/bilder/sv11_04_fuenf-minuten-allein.webp",
  "szene": "Mr. Bingley kommt zum Abendessen. Mrs. Bennet hat einen Plan: Er soll mit Jane allein bleiben! Also zwinkert sie. Erst zwinkert sie Elizabeth zu. Dann zwinkert sie Kitty zu. Dann nickt sie zur Tür. Dann hustet sie laut†. „Was ist denn, Mama?“, fragt Kitty. „Warum zwinkern Sie immerzu?“ Mrs. Bennet hält still, aber nur fünf Minuten. Dann fängt sie wieder von vorne an. Jane wird rot. Elizabeth tut so, als sähe sie nichts.",
  "sternzeit": null,
  "schritte": [
@@ -41,5 +41,5 @@
   "titel": "Allein im Zimmer",
   "text": "Eine junge Dame und ein junger Mann durften nicht einfach allein sein. Das galt als unschicklich, außer wenn er um ihre Hand bitten wollte. Darum müssen alle anderen einen Vorwand finden."
  },
- "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv11_04b_kitty-wird-hinausgezogen.svg"
+ "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv11_04b_kitty-wird-hinausgezogen.webp"
 }

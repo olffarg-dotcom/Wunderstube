@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Was Jane erfahren darf",
  "buch": "Stolz und Vorurteil (Jane Austen)",
- "bild": "buecher/stolz-und-vorurteil/bilder/sv08_02_was-jane-erfahren-darf.svg",
+ "bild": "buecher/stolz-und-vorurteil/bilder/sv08_02_was-jane-erfahren-darf.webp",
  "szene": "Am nächsten Morgen kann Elizabeth nicht länger warten. Sie erzählt Jane von Mr. Darcys Antrag. Jane tut er sofort leid. Dann erzählt Elizabeth, was der Brief über Mr. Wickham verrät. Jane ist entsetzt und möchte am liebsten beide für gut halten. „Das geht nicht“, sagt Elizabeth. Eines aber verschweigt sie: dass Mr. Bingley Jane wirklich geliebt hat und Mr. Darcy die beiden getrennt hat. Sollen sie die Nachbarn vor Mr. Wickham warnen? Nein, beschließen sie. Niemand würde ihnen glauben, und er zieht ja bald fort.",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Ein schwieriges Geheimnis",
   "text": "Mr. Darcy hat Elizabeth Georgianas Geschichte anvertraut. Soll sie schweigen oder warnen? Beides hat gute Gründe. Die Schwestern wissen in diesem Augenblick nicht, was daraus wird†."
  },
- "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv08_02b_elizabeth-behaelt-etwas-fuer-sich.svg"
+ "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv08_02b_elizabeth-behaelt-etwas-fuer-sich.webp"
 }

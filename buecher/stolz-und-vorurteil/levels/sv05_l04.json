@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Jane in London",
  "buch": "Stolz und Vorurteil (Jane Austen)",
- "bild": "buecher/stolz-und-vorurteil/bilder/sv05_04_jane-in-london.svg",
+ "bild": "buecher/stolz-und-vorurteil/bilder/sv05_04_jane-in-london.webp",
  "szene": "Jane ist traurig. Da nimmt Tante Gardiner sie mit nach London. Eine Woche lang wartet Jane dort auf ein Zeichen von Caroline. Dann geht sie selbst zu ihr in die Grosvenor Street. Caroline scheint überrascht und hat wenig Zeit. Danach wartet Jane jeden Vormittag auf den Gegenbesuch. Erst nach zwei Wochen kommt Caroline, bleibt nur kurz und ist sehr kühl. Endlich versteht Jane. „Ich habe mich in ihr getäuscht“, schreibt sie an Elizabeth. Mr. Bingley hat sie kein einziges Mal gesehen.",
  "sternzeit": null,
  "schritte": [
@@ -79,5 +79,5 @@
   "titel": "Besuch und Gegenbesuch",
   "text": "Wer besucht wurde, musste bald einen Gegenbesuch machen. Das war eine feste Regel. Kam er spät oder dauerte er nur wenige Minuten, hieß das ohne Worte: Ich möchte dich nicht sehen."
  },
- "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv05_04b_caroline-bleibt-kuehl.svg"
+ "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv05_04b_caroline-bleibt-kuehl.webp"
 }

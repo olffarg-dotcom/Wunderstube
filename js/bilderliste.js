@@ -1,6 +1,6 @@
 // AUTOMATISCH ERZEUGT von tools/bilderliste.mjs – nicht von Hand ändern
 window.BILDERLISTE = {
- "erzeugt": "2026-12-22 13:12",
+ "erzeugt": "2026-12-22 17:40",
  "quellen": [
   "bildprompts-jane-eyre.md",
   "bildprompts-lovecraft.md",
@@ -13896,7 +13896,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 901,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv01_01b_vierspaennig-nach-netherfield",
@@ -13909,7 +13909,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 901,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv01_02_fuenf-schwestern",
@@ -13922,7 +13922,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 901,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv01_02b_vater-und-lizzy",
@@ -13935,7 +13935,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 901,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv01_03_das-geheimnis",
@@ -13948,7 +13948,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 901,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv01_03b_jubel-im-salon",
@@ -13961,7 +13961,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 901,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv01_04_ball-in-meryton",
@@ -13974,7 +13974,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 901,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv01_04b_zweimal-mit-jane",
@@ -13987,7 +13987,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 901,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv01_05_ganz-leidlich",
@@ -14000,7 +14000,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 901,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv01_05b_freundinnen-lachen",
@@ -14013,7 +14013,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 901,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv02_01_jane-im-regen",
@@ -14026,7 +14026,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 902,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv02_01b_elizabeth-bricht-auf",
@@ -14039,7 +14039,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 902,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv02_02_durch-den-schlamm",
@@ -14052,7 +14052,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 902,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv02_02b_ueberraschung-beim-fruehstueck",
@@ -14065,7 +14065,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 902,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv02_03_gebildete-dame",
@@ -14078,20 +14078,20 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 902,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv02_03b_caroline-schweigt",
    "info": "Referenzbilder: ref_sv-darcy, ref_sv-caroline · Stolz und Vorurteil Kapitel 2",
    "notiz": "",
-   "prompt": "Wood engraving illustration in the style of classic 19th century novel illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a warm, muted palette (sage green, cream, dusty rose, slate blue, honey brown, candlelight gold), warm aged-paper tone in the highlights. Witty, warm-hearted mood, suitable for children. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Period: rural England around 1811, Regency era (high-waisted long dresses, bonnets, tailcoats, breeches and boots, cravats, candlelight, horse-drawn carriages). Letters, books and signs show only unreadable squiggles. Use the uploaded images as references for the characters, in this order. Characters: (1) Mr. Darcy, a tall, handsome gentleman of twenty-eight with short wavy dark hair, noble serious face and dark eyes, black tailcoat, white cravat, dark grey waistcoat, light breeches, black boots; (2) Caroline Bingley, a tall, elegant, haughty young lady of about twenty-four with sleek dark blonde hair piled high and a pointed smile, fashionable burnt-orange silk dress with fine jewellery. Scene (described in German): Elizabeth ist fort, Mr. Darcy sieht Caroline kühl an, ihr Lächeln gefriert. Clothing follows the scene (coats and bonnets outdoors, ball gowns at balls) but keeps each person's colours. Camera and lighting as the scene suggests; one clear main subject, the background simple. The painted scene continues past all four edges of the picture: no brushed, faded or torn paper edge, no border line. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, kissing, embracing couples, low necklines, crinolines, powdered wigs, smoking, pipes, additional main characters who are not described, the same person appearing twice, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces, cluttered composition.",
+   "prompt": "Wood engraving illustration in the style of classic 19th century novel illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a warm, muted palette (sage green, cream, dusty rose, slate blue, honey brown, candlelight gold), warm aged-paper tone in the highlights. Witty, warm-hearted mood, suitable for children. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Period: rural England around 1811, Regency era (high-waisted long dresses, bonnets, tailcoats, breeches and boots, cravats, candlelight, horse-drawn carriages). Letters, books and signs show only unreadable squiggles. Use the uploaded images as references for the characters, in this order. Characters: (1) Mr. Darcy, a tall, handsome gentleman of twenty-eight with short wavy dark hair, noble serious face and dark eyes, black tailcoat, white cravat, dark grey waistcoat, light breeches, black boots; (2) Caroline Bingley, a tall, elegant, haughty young lady of about twenty-four with sleek dark blonde hair piled high and a pointed smile, fashionable burnt-orange silk dress with fine jewellery. Scene (described in German): Elizabeth ist fort, Mr. Darcy sieht Caroline kühl an, ihr Lächeln gefriert. Exactly two persons in the picture, nobody else, no figure in the background. Clothing follows the scene (coats and bonnets outdoors, ball gowns at balls) but keeps each person's colours. Camera and lighting as the scene suggests; one clear main subject, the background simple. The painted scene continues past all four edges of the picture: no brushed, faded or torn paper edge, no border line. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, kissing, embracing couples, low necklines, crinolines, powdered wigs, smoking, pipes, additional main characters who are not described, the same person appearing twice, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces, cluttered composition.",
    "quelle": "bildprompts-stolz-und-vorurteil.md",
    "stand": "22.12.2026",
    "abschnitt": "Kapitel 2 – Zu Gast in Netherfield",
    "art": "Szene",
    "kapitel": 902,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv02_04_mrs-bennet-zu-besuch",
@@ -14104,7 +14104,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 902,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv02_04b_lydia-fordert-einen-ball",
@@ -14117,7 +14117,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 902,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv02_05_wortgefecht",
@@ -14130,7 +14130,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 902,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv02_05b_heimfahrt",
@@ -14143,7 +14143,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 902,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv03_01_ein-sonderbarer-brief",
@@ -14156,7 +14156,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 903,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv03_01b_mr-collins-verneigt-sich",
@@ -14169,7 +14169,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 903,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv03_02_wer-erbt-longbourn",
@@ -14182,7 +14182,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 903,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv03_02b_am-kamin-getauscht",
@@ -14195,7 +14195,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 903,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv03_03_begegnung-auf-der-strasse",
@@ -14208,7 +14208,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 903,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv03_03b_der-kalte-gruss",
@@ -14221,7 +14221,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 903,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv03_04_wickhams-geschichte",
@@ -14234,7 +14234,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 903,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv03_04b_heimfahrt-im-wagen",
@@ -14247,7 +14247,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 903,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv03_05_jane-gibt-keinem-die-schuld",
@@ -14260,7 +14260,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 903,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv03_05b_die-ersten-beiden-taenze",
@@ -14273,7 +14273,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 903,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv04_01_wer-fehlt-auf-dem-ball",
@@ -14286,7 +14286,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 904,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv04_01b_falsche-richtung",
@@ -14299,7 +14299,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 904,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv04_02_tanz-mit-mr-darcy",
@@ -14312,7 +14312,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 904,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv04_02b_schweigend-getrennt",
@@ -14325,7 +14325,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 904,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv04_03_eine-familie-blamiert-sich",
@@ -14338,7 +14338,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 904,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv04_03b_der-wagen-kommt-zuletzt",
@@ -14351,7 +14351,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 904,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv04_04_mr-collins-zaehlt-auf",
@@ -14364,20 +14364,20 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 904,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv04_04b_lauscherin-an-der-tuer",
    "info": "Referenzbilder: ref_sv-mrs-bennet, ref_sv-kitty · Stolz und Vorurteil Kapitel 4",
    "notiz": "",
-   "prompt": "Wood engraving illustration in the style of classic 19th century novel illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a warm, muted palette (sage green, cream, dusty rose, slate blue, honey brown, candlelight gold), warm aged-paper tone in the highlights. Witty, warm-hearted mood, suitable for children. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Period: rural England around 1811, Regency era (high-waisted long dresses, bonnets, tailcoats, breeches and boots, cravats, candlelight, horse-drawn carriages). Letters, books and signs show only unreadable squiggles. Use the uploaded images as references for the characters, in this order. Characters: (1) Mrs. Bennet, a plump, still pretty woman of about forty-five with greying blonde curls under a frilly lace cap, excited face and restless hands, plum-coloured dress with a lace shawl; (2) Kitty Bennet, a thin, delicate girl of about seventeen with light brown curls and a slightly plaintive face, pale yellow high-waisted dress. Scene (described in German): Mrs. Bennet hält draußen das Ohr an die Tür und strahlt, Kitty steht verwundert daneben. Clothing follows the scene (coats and bonnets outdoors, ball gowns at balls) but keeps each person's colours. Camera and lighting as the scene suggests; one clear main subject, the background simple. The painted scene continues past all four edges of the picture: no brushed, faded or torn paper edge, no border line. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, kissing, embracing couples, low necklines, crinolines, powdered wigs, smoking, pipes, additional main characters who are not described, the same person appearing twice, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces, cluttered composition.",
+   "prompt": "Wood engraving illustration in the style of classic 19th century novel illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a warm, muted palette (sage green, cream, dusty rose, slate blue, honey brown, candlelight gold), warm aged-paper tone in the highlights. Witty, warm-hearted mood, suitable for children. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Period: rural England around 1811, Regency era (high-waisted long dresses, bonnets, tailcoats, breeches and boots, cravats, candlelight, horse-drawn carriages). Letters, books and signs show only unreadable squiggles. Use the uploaded images as references for the characters, in this order. Characters: (1) Mrs. Bennet, a plump, still pretty woman of about forty-five with greying blonde curls under a frilly lace cap, excited face and restless hands, plum-coloured dress with a lace shawl; (2) Kitty Bennet, a thin, delicate girl of about seventeen with light brown curls and a slightly plaintive face, pale yellow high-waisted dress. Scene (described in German): Mrs. Bennet hält draußen das Ohr an die Tür und strahlt, Kitty steht verwundert daneben. Indoors: a hallway inside the house, she presses her ear against a closed inner room door. Clothing follows the scene (coats and bonnets outdoors, ball gowns at balls) but keeps each person's colours. Camera and lighting as the scene suggests; one clear main subject, the background simple. The painted scene continues past all four edges of the picture: no brushed, faded or torn paper edge, no border line. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, kissing, embracing couples, low necklines, crinolines, powdered wigs, smoking, pipes, additional main characters who are not described, the same person appearing twice, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces, cluttered composition.",
    "quelle": "bildprompts-stolz-und-vorurteil.md",
    "stand": "22.12.2026",
    "abschnitt": "Kapitel 4 – Der Ball und der Antrag",
    "art": "Szene",
    "kapitel": 904,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv04_05_nein-heisst-nein",
@@ -14390,7 +14390,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 904,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv04_05b_in-der-bibliothek",
@@ -14403,7 +14403,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 904,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv05_01_carolines-brief",
@@ -14416,7 +14416,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 905,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv05_01b_leeres-netherfield",
@@ -14429,20 +14429,20 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 905,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv05_02_charlotte-entscheidet-sich",
    "info": "Referenzbilder: ref_sv-elizabeth, ref_sv-charlotte · Stolz und Vorurteil Kapitel 5",
    "notiz": "",
-   "prompt": "Wood engraving illustration in the style of classic 19th century novel illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a warm, muted palette (sage green, cream, dusty rose, slate blue, honey brown, candlelight gold), warm aged-paper tone in the highlights. Witty, warm-hearted mood, suitable for children. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Period: rural England around 1811, Regency era (high-waisted long dresses, bonnets, tailcoats, breeches and boots, cravats, candlelight, horse-drawn carriages). Letters, books and signs show only unreadable squiggles. Use the uploaded images as references for the characters, in this order. Characters: (1) Elizabeth Bennet, a slender, lively young woman of twenty with dark brown hair pinned up with a few loose curls, strikingly lively dark eyes and an amused, intelligent smile, simple cream-white high-waisted dress with a moss-green sash; (2) Charlotte Lucas, a sensible, plain-looking woman of twenty-seven with ash-brown hair in a simple bun and a clever calm face, plain slate-blue dress with a white collar. Scene (described in German): zwei Freundinnen am Fenster eines ländlichen Wohnzimmers, Charlotte (27, schlicht gekleidet) ruhig und gefasst, Elizabeth mit aufgerissenen Augen und halb erhobener Hand. Clothing follows the scene (coats and bonnets outdoors, ball gowns at balls) but keeps each person's colours. Camera and lighting as the scene suggests; one clear main subject, the background simple. The painted scene continues past all four edges of the picture: no brushed, faded or torn paper edge, no border line. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, kissing, embracing couples, low necklines, crinolines, powdered wigs, smoking, pipes, additional main characters who are not described, the same person appearing twice, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces, cluttered composition.",
+   "prompt": "Wood engraving illustration in the style of classic 19th century novel illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a warm, muted palette (sage green, cream, dusty rose, slate blue, honey brown, candlelight gold), warm aged-paper tone in the highlights. Witty, warm-hearted mood, suitable for children. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Period: rural England around 1811, Regency era (high-waisted long dresses, bonnets, tailcoats, breeches and boots, cravats, candlelight, horse-drawn carriages). Letters, books and signs show only unreadable squiggles. Use the uploaded images as references for the characters, in this order. Characters: (1) Elizabeth Bennet, a slender, lively young woman of twenty with dark brown hair pinned up with a few loose curls, strikingly lively dark eyes and an amused, intelligent smile, simple cream-white high-waisted dress with a moss-green sash; (2) Charlotte Lucas, a sensible, plain-looking woman of twenty-seven with ash-brown hair in a simple bun and a clever calm face, plain slate-blue dress with a white collar. Scene (described in German): zwei Freundinnen am Fenster eines ländlichen Wohnzimmers, Charlotte (27, schlicht gekleidet) ruhig und gefasst, Elizabeth mit aufgerissenen Augen und halb erhobener Hand. Elizabeth looks shocked and appalled, mouth slightly open, no smile. Clothing follows the scene (coats and bonnets outdoors, ball gowns at balls) but keeps each person's colours. Camera and lighting as the scene suggests; one clear main subject, the background simple. The painted scene continues past all four edges of the picture: no brushed, faded or torn paper edge, no border line. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, kissing, embracing couples, low necklines, crinolines, powdered wigs, smoking, pipes, additional main characters who are not described, the same person appearing twice, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces, cluttered composition.",
    "quelle": "bildprompts-stolz-und-vorurteil.md",
    "stand": "22.12.2026",
    "abschnitt": "Kapitel 5 – Abreise ohne Abschied",
    "art": "Szene",
    "kapitel": 905,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv05_02b_mr-collins-schleicht-davon",
@@ -14455,7 +14455,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 905,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv05_03_neuigkeit-im-hause-bennet",
@@ -14468,7 +14468,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 905,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv05_03b_mrs-bennet-grollt",
@@ -14481,7 +14481,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 905,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv05_04_jane-in-london",
@@ -14494,7 +14494,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 905,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv05_04b_caroline-bleibt-kuehl",
@@ -14507,7 +14507,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 905,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv05_05_der-rat-der-tante",
@@ -14520,7 +14520,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 905,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv05_05b_miss-king-hat-geerbt",
@@ -14533,7 +14533,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 905,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv06_01_das-pfarrhaus-in-hunsford",
@@ -14546,7 +14546,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 906,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv06_01b_nur-miss-de-bourgh",
@@ -14559,7 +14559,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 906,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv06_02_abendessen-in-rosings",
@@ -14572,7 +14572,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 906,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv06_02b_lady-catherine-bestimmt-das-wetter",
@@ -14585,7 +14585,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 906,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv06_03_lady-catherine-fragt-aus",
@@ -14598,7 +14598,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 906,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv06_03b_sprachlose-lady-catherine",
@@ -14611,7 +14611,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 906,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv06_04_am-klavier",
@@ -14624,7 +14624,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 906,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv06_04b_wir-spielen-beide-nicht",
@@ -14637,7 +14637,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 906,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv06_05_was-der-oberst-verraet",
@@ -14650,7 +14650,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 906,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv06_05b_elizabeth-bleibt-zu-hause",
@@ -14663,7 +14663,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 906,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv07_01_ein-unerwarteter-besucher",
@@ -14676,46 +14676,46 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 907,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv07_01b_er-gesteht-seine-liebe",
    "info": "Referenzbilder: ref_sv-elizabeth, ref_sv-darcy · Stolz und Vorurteil Kapitel 7",
    "notiz": "",
-   "prompt": "Wood engraving illustration in the style of classic 19th century novel illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a warm, muted palette (sage green, cream, dusty rose, slate blue, honey brown, candlelight gold), warm aged-paper tone in the highlights. Witty, warm-hearted mood, suitable for children. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Period: rural England around 1811, Regency era (high-waisted long dresses, bonnets, tailcoats, breeches and boots, cravats, candlelight, horse-drawn carriages). Letters, books and signs show only unreadable squiggles. Use the uploaded images as references for the characters, in this order. Characters: (1) Elizabeth Bennet, a slender, lively young woman of twenty with dark brown hair pinned up with a few loose curls, strikingly lively dark eyes and an amused, intelligent smile, simple cream-white high-waisted dress with a moss-green sash; (2) Mr. Darcy, a tall, handsome gentleman of twenty-eight with short wavy dark hair, noble serious face and dark eyes, black tailcoat, white cravat, dark grey waistcoat, light breeches, black boots. Scene (described in German): Mr. Darcy einen Schritt vor Elizabeth, eine Hand auf der Brust, sein Gesicht zum ersten Mal ungeschützt, sie mit großen Augen und roten Wangen (Abstand, keine Berührung). They keep a clear distance and do not touch. Clothing follows the scene (coats and bonnets outdoors, ball gowns at balls) but keeps each person's colours. Camera and lighting as the scene suggests; one clear main subject, the background simple. The painted scene continues past all four edges of the picture: no brushed, faded or torn paper edge, no border line. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, kissing, embracing couples, low necklines, crinolines, powdered wigs, smoking, pipes, additional main characters who are not described, the same person appearing twice, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces, cluttered composition.",
+   "prompt": "Wood engraving illustration in the style of classic 19th century novel illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a warm, muted palette (sage green, cream, dusty rose, slate blue, honey brown, candlelight gold), warm aged-paper tone in the highlights. Witty, warm-hearted mood, suitable for children. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Period: rural England around 1811, Regency era (high-waisted long dresses, bonnets, tailcoats, breeches and boots, cravats, candlelight, horse-drawn carriages). Letters, books and signs show only unreadable squiggles. Use the uploaded images as references for the characters, in this order. Characters: (1) Elizabeth Bennet, a slender, lively young woman of twenty with dark brown hair pinned up with a few loose curls, strikingly lively dark eyes and an amused, intelligent smile, simple cream-white high-waisted dress with a moss-green sash; (2) Mr. Darcy, a tall, handsome gentleman of twenty-eight with short wavy dark hair, noble serious face and dark eyes, black tailcoat, white cravat, dark grey waistcoat, light breeches, black boots. Scene (described in German): Mr. Darcy einen Schritt vor Elizabeth, eine Hand auf der Brust, sein Gesicht zum ersten Mal ungeschützt, sie mit großen Augen und roten Wangen (Abstand, keine Berührung). They keep a clear distance and do not touch. Indoors: the small parsonage sitting room at night, oil lamp, dark window. Not outdoors. Serious, tense mood, no smile. Clothing follows the scene (coats and bonnets outdoors, ball gowns at balls) but keeps each person's colours. Camera and lighting as the scene suggests; one clear main subject, the background simple. The painted scene continues past all four edges of the picture: no brushed, faded or torn paper edge, no border line. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, kissing, embracing couples, low necklines, crinolines, powdered wigs, smoking, pipes, additional main characters who are not described, the same person appearing twice, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces, cluttered composition.",
    "quelle": "bildprompts-stolz-und-vorurteil.md",
    "stand": "22.12.2026",
    "abschnitt": "Kapitel 7 – Der Brief",
    "art": "Szene",
    "kapitel": 907,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv07_02_der-erste-antrag",
    "info": "Referenzbilder: ref_sv-elizabeth, ref_sv-darcy · Stolz und Vorurteil Kapitel 7",
    "notiz": "",
-   "prompt": "Wood engraving illustration in the style of classic 19th century novel illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a warm, muted palette (sage green, cream, dusty rose, slate blue, honey brown, candlelight gold), warm aged-paper tone in the highlights. Witty, warm-hearted mood, suitable for children. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Period: rural England around 1811, Regency era (high-waisted long dresses, bonnets, tailcoats, breeches and boots, cravats, candlelight, horse-drawn carriages). Letters, books and signs show only unreadable squiggles. Use the uploaded images as references for the characters, in this order. Characters: (1) Elizabeth Bennet, a slender, lively young woman of twenty with dark brown hair pinned up with a few loose curls, strikingly lively dark eyes and an amused, intelligent smile, simple cream-white high-waisted dress with a moss-green sash; (2) Mr. Darcy, a tall, handsome gentleman of twenty-eight with short wavy dark hair, noble serious face and dark eyes, black tailcoat, white cravat, dark grey waistcoat, light breeches, black boots. Scene (described in German): dasselbe Zimmer, Mr. Darcy lehnt blass am Kaminsims, Elizabeth ist aufgestanden, aufrecht und zornig, zwischen ihnen ein leerer Stuhl. They keep a clear distance. Clothing follows the scene (coats and bonnets outdoors, ball gowns at balls) but keeps each person's colours. Camera and lighting as the scene suggests; one clear main subject, the background simple. The painted scene continues past all four edges of the picture: no brushed, faded or torn paper edge, no border line. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, kissing, embracing couples, low necklines, crinolines, powdered wigs, smoking, pipes, additional main characters who are not described, the same person appearing twice, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces, cluttered composition.",
+   "prompt": "Wood engraving illustration in the style of classic 19th century novel illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a warm, muted palette (sage green, cream, dusty rose, slate blue, honey brown, candlelight gold), warm aged-paper tone in the highlights. Witty, warm-hearted mood, suitable for children. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Period: rural England around 1811, Regency era (high-waisted long dresses, bonnets, tailcoats, breeches and boots, cravats, candlelight, horse-drawn carriages). Letters, books and signs show only unreadable squiggles. Use the uploaded images as references for the characters, in this order. Characters: (1) Elizabeth Bennet, a slender, lively young woman of twenty with dark brown hair pinned up with a few loose curls, strikingly lively dark eyes and an amused, intelligent smile, simple cream-white high-waisted dress with a moss-green sash; (2) Mr. Darcy, a tall, handsome gentleman of twenty-eight with short wavy dark hair, noble serious face and dark eyes, black tailcoat, white cravat, dark grey waistcoat, light breeches, black boots. Scene (described in German): dasselbe Zimmer, Mr. Darcy lehnt blass am Kaminsims, Elizabeth ist aufgestanden, aufrecht und zornig, zwischen ihnen ein leerer Stuhl. They keep a clear distance. Evening, oil lamp, dark window. Elizabeth is clearly angry, eyebrows drawn together, flushed cheeks. Clothing follows the scene (coats and bonnets outdoors, ball gowns at balls) but keeps each person's colours. Camera and lighting as the scene suggests; one clear main subject, the background simple. The painted scene continues past all four edges of the picture: no brushed, faded or torn paper edge, no border line. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, kissing, embracing couples, low necklines, crinolines, powdered wigs, smoking, pipes, additional main characters who are not described, the same person appearing twice, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces, cluttered composition.",
    "quelle": "bildprompts-stolz-und-vorurteil.md",
    "stand": "22.12.2026",
    "abschnitt": "Kapitel 7 – Der Brief",
    "art": "Szene",
    "kapitel": 907,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv07_02b_elizabeth-weint",
    "info": "Referenzbilder: ref_sv-elizabeth · Stolz und Vorurteil Kapitel 7",
    "notiz": "",
-   "prompt": "Wood engraving illustration in the style of classic 19th century novel illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a warm, muted palette (sage green, cream, dusty rose, slate blue, honey brown, candlelight gold), warm aged-paper tone in the highlights. Witty, warm-hearted mood, suitable for children. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Period: rural England around 1811, Regency era (high-waisted long dresses, bonnets, tailcoats, breeches and boots, cravats, candlelight, horse-drawn carriages). Letters, books and signs show only unreadable squiggles. Use the uploaded images as references for the characters, in this order. Characters: (1) Elizabeth Bennet, a slender, lively young woman of twenty with dark brown hair pinned up with a few loose curls, strikingly lively dark eyes and an amused, intelligent smile, simple cream-white high-waisted dress with a moss-green sash. Scene (described in German): Elizabeth allein im Sessel, das Taschentuch in der Hand, die Tür steht noch halb offen. Clothing follows the scene (coats and bonnets outdoors, ball gowns at balls) but keeps each person's colours. Camera and lighting as the scene suggests; one clear main subject, the background simple. The painted scene continues past all four edges of the picture: no brushed, faded or torn paper edge, no border line. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, kissing, embracing couples, low necklines, crinolines, powdered wigs, smoking, pipes, additional main characters who are not described, the same person appearing twice, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces, cluttered composition.",
+   "prompt": "Wood engraving illustration in the style of classic 19th century novel illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a warm, muted palette (sage green, cream, dusty rose, slate blue, honey brown, candlelight gold), warm aged-paper tone in the highlights. Witty, warm-hearted mood, suitable for children. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Period: rural England around 1811, Regency era (high-waisted long dresses, bonnets, tailcoats, breeches and boots, cravats, candlelight, horse-drawn carriages). Letters, books and signs show only unreadable squiggles. Use the uploaded images as references for the characters, in this order. Characters: (1) Elizabeth Bennet, a slender, lively young woman of twenty with dark brown hair pinned up with a few loose curls, strikingly lively dark eyes and an amused, intelligent smile, simple cream-white high-waisted dress with a moss-green sash. Scene (described in German): Elizabeth allein im Sessel, das Taschentuch in der Hand, die Tür steht noch halb offen. Night, oil lamp. She is crying, tears on her cheeks, handkerchief close to her face, no smile. Clothing follows the scene (coats and bonnets outdoors, ball gowns at balls) but keeps each person's colours. Camera and lighting as the scene suggests; one clear main subject, the background simple. The painted scene continues past all four edges of the picture: no brushed, faded or torn paper edge, no border line. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, kissing, embracing couples, low necklines, crinolines, powdered wigs, smoking, pipes, additional main characters who are not described, the same person appearing twice, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces, cluttered composition.",
    "quelle": "bildprompts-stolz-und-vorurteil.md",
    "stand": "22.12.2026",
    "abschnitt": "Kapitel 7 – Der Brief",
    "art": "Szene",
    "kapitel": 907,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv07_03_ein-brief-im-park",
@@ -14728,20 +14728,20 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 907,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv07_03b_noch-einmal-lesen",
    "info": "Referenzbilder: ref_sv-elizabeth · Stolz und Vorurteil Kapitel 7",
    "notiz": "",
-   "prompt": "Wood engraving illustration in the style of classic 19th century novel illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a warm, muted palette (sage green, cream, dusty rose, slate blue, honey brown, candlelight gold), warm aged-paper tone in the highlights. Witty, warm-hearted mood, suitable for children. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Period: rural England around 1811, Regency era (high-waisted long dresses, bonnets, tailcoats, breeches and boots, cravats, candlelight, horse-drawn carriages). Letters, books and signs show only unreadable squiggles. Use the uploaded images as references for the characters, in this order. Characters: (1) Elizabeth Bennet, a slender, lively young woman of twenty with dark brown hair pinned up with a few loose curls, strikingly lively dark eyes and an amused, intelligent smile, simple cream-white high-waisted dress with a moss-green sash. Scene (described in German): Elizabeth steht mitten auf dem Weg, den aufgefalteten Brief dicht vor den Augen, die zweite Seite flattert im Wind. Clothing follows the scene (coats and bonnets outdoors, ball gowns at balls) but keeps each person's colours. Camera and lighting as the scene suggests; one clear main subject, the background simple. The painted scene continues past all four edges of the picture: no brushed, faded or torn paper edge, no border line. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, kissing, embracing couples, low necklines, crinolines, powdered wigs, smoking, pipes, additional main characters who are not described, the same person appearing twice, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces, cluttered composition.",
+   "prompt": "Wood engraving illustration in the style of classic 19th century novel illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a warm, muted palette (sage green, cream, dusty rose, slate blue, honey brown, candlelight gold), warm aged-paper tone in the highlights. Witty, warm-hearted mood, suitable for children. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Period: rural England around 1811, Regency era (high-waisted long dresses, bonnets, tailcoats, breeches and boots, cravats, candlelight, horse-drawn carriages). Letters, books and signs show only unreadable squiggles. Use the uploaded images as references for the characters, in this order. Characters: (1) Elizabeth Bennet, a slender, lively young woman of twenty with dark brown hair pinned up with a few loose curls, strikingly lively dark eyes and an amused, intelligent smile, simple cream-white high-waisted dress with a moss-green sash. Scene (described in German): Elizabeth steht mitten auf dem Weg, den aufgefalteten Brief dicht vor den Augen, die zweite Seite flattert im Wind. She looks shaken and serious, wide eyes, no smile. Clothing follows the scene (coats and bonnets outdoors, ball gowns at balls) but keeps each person's colours. Camera and lighting as the scene suggests; one clear main subject, the background simple. The painted scene continues past all four edges of the picture: no brushed, faded or torn paper edge, no border line. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, kissing, embracing couples, low necklines, crinolines, powdered wigs, smoking, pipes, additional main characters who are not described, the same person appearing twice, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces, cluttered composition.",
    "quelle": "bildprompts-stolz-und-vorurteil.md",
    "stand": "22.12.2026",
    "abschnitt": "Kapitel 7 – Der Brief",
    "art": "Szene",
    "kapitel": 907,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv07_04_zweimal-gelesen",
@@ -14754,7 +14754,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 907,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv07_04b_die-gedanken-kippen",
@@ -14767,7 +14767,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 907,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv07_05_bis-heute-kannte-ich-mich-nicht",
@@ -14780,7 +14780,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 907,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv07_05b_zurueck-im-pfarrhaus",
@@ -14793,7 +14793,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 907,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv08_01_lydias-neuer-hut",
@@ -14806,20 +14806,20 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 908,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv08_01b_alle-in-einem-wagen",
    "info": "Referenzbilder: ref_sv-elizabeth, ref_sv-lydia · Stolz und Vorurteil Kapitel 8",
    "notiz": "",
-   "prompt": "Wood engraving illustration in the style of classic 19th century novel illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a warm, muted palette (sage green, cream, dusty rose, slate blue, honey brown, candlelight gold), warm aged-paper tone in the highlights. Witty, warm-hearted mood, suitable for children. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Period: rural England around 1811, Regency era (high-waisted long dresses, bonnets, tailcoats, breeches and boots, cravats, candlelight, horse-drawn carriages). Letters, books and signs show only unreadable squiggles. Use the uploaded images as references for the characters, in this order. Characters: (1) Elizabeth Bennet, a slender, lively young woman of twenty with dark brown hair pinned up with a few loose curls, strikingly lively dark eyes and an amused, intelligent smile, simple cream-white high-waisted dress with a moss-green sash; (2) Lydia Bennet, a tall, sturdy, cheerful girl of fifteen with a fresh complexion, thick chestnut curls and a cheeky grin, dusty-rose high-waisted dress with many ribbons. Scene (described in German): überfüllter Wagen mit fünf jungen Frauen, Hutschachteln und Paketen, Lydia redet mit beiden Händen, Elizabeth schaut aus dem Fenster. Clothing follows the scene (coats and bonnets outdoors, ball gowns at balls) but keeps each person's colours. Camera and lighting as the scene suggests; one clear main subject, the background simple. The painted scene continues past all four edges of the picture: no brushed, faded or torn paper edge, no border line. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, kissing, embracing couples, low necklines, crinolines, powdered wigs, smoking, pipes, additional main characters who are not described, the same person appearing twice, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces, cluttered composition.",
+   "prompt": "Wood engraving illustration in the style of classic 19th century novel illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a warm, muted palette (sage green, cream, dusty rose, slate blue, honey brown, candlelight gold), warm aged-paper tone in the highlights. Witty, warm-hearted mood, suitable for children. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Period: rural England around 1811, Regency era (high-waisted long dresses, bonnets, tailcoats, breeches and boots, cravats, candlelight, horse-drawn carriages). Letters, books and signs show only unreadable squiggles. Use the uploaded images as references for the characters, in this order. Characters: (1) Elizabeth Bennet, a slender, lively young woman of twenty with dark brown hair pinned up with a few loose curls, strikingly lively dark eyes and an amused, intelligent smile, simple cream-white high-waisted dress with a moss-green sash; (2) Lydia Bennet, a tall, sturdy, cheerful girl of fifteen with a fresh complexion, thick chestnut curls and a cheeky grin, dusty-rose high-waisted dress with many ribbons. Scene (described in German): überfüllter Wagen mit fünf jungen Frauen, Hutschachteln und Paketen, Lydia redet mit beiden Händen, Elizabeth schaut aus dem Fenster. Inside a plain horse-drawn coach with two facing benches, no luggage nets, no hanging straps. Exactly five young women of about sixteen to twenty-two squeezed together, all adults or teenagers, no children: Elizabeth, Lydia, Jane in pale blue, Kitty in pale yellow and Maria in grey. Clothing follows the scene (coats and bonnets outdoors, ball gowns at balls) but keeps each person's colours. Camera and lighting as the scene suggests; one clear main subject, the background simple. The painted scene continues past all four edges of the picture: no brushed, faded or torn paper edge, no border line. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, kissing, embracing couples, low necklines, crinolines, powdered wigs, smoking, pipes, additional main characters who are not described, the same person appearing twice, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces, cluttered composition.",
    "quelle": "bildprompts-stolz-und-vorurteil.md",
    "stand": "22.12.2026",
    "abschnitt": "Kapitel 8 – Zurück in Longbourn",
    "art": "Szene",
    "kapitel": 908,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv08_02_was-jane-erfahren-darf",
@@ -14832,7 +14832,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 908,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv08_02b_elizabeth-behaelt-etwas-fuer-sich",
@@ -14845,7 +14845,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 908,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv08_03_warnung-an-den-vater",
@@ -14858,7 +14858,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 908,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv08_03b_lydia-darf-fahren",
@@ -14871,7 +14871,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 908,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv08_04_abschied-von-wickham",
@@ -14884,7 +14884,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 908,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv08_04b_lydia-winkt-laut",
@@ -14897,7 +14897,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 908,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv08_05_reise-nach-norden",
@@ -14910,7 +14910,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 908,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv08_05b_nach-pemberley",
@@ -14923,20 +14923,20 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 908,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv09_01_das-haus-am-hang",
    "info": "Referenzbilder: ref_sv-elizabeth, ref_sv-tante, ref_sv-onkel · Stolz und Vorurteil Kapitel 9",
    "notiz": "",
-   "prompt": "Wood engraving illustration in the style of classic 19th century novel illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a warm, muted palette (sage green, cream, dusty rose, slate blue, honey brown, candlelight gold), warm aged-paper tone in the highlights. Witty, warm-hearted mood, suitable for children. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Period: rural England around 1811, Regency era (high-waisted long dresses, bonnets, tailcoats, breeches and boots, cravats, candlelight, horse-drawn carriages). Letters, books and signs show only unreadable squiggles. Use the uploaded images as references for the characters, in this order. Characters: (1) Elizabeth Bennet, a slender, lively young woman of twenty with dark brown hair pinned up with a few loose curls, strikingly lively dark eyes and an amused, intelligent smile, simple cream-white high-waisted dress with a moss-green sash; (2) Mrs. Gardiner, an elegant, warm-hearted woman in her mid-thirties with brown hair under a neat bonnet, forest-green travelling dress; (3) Mr. Gardiner, a sensible, good-humoured London merchant of about forty with short brown hair and a round friendly face, brown coat, cream waistcoat, plain dark hat. Scene (described in German): Blick von einer Anhöhe ins Sommertal, gegenüber auf ansteigendem Grund ein großes, schlichtes Steinhaus, dahinter bewaldete Hügel, davor ein breiter Bach mit steinerner Brücke, unten am Weg ein kleines Pförtnerhaus, vorn von hinten die offene Kutsche mit Elizabeth, Onkel und Tante (fünf Fundstücke deutlich getrennt, erfundenes Haus). An invented country house, not a real building. The travellers are small and seen from behind. This is a hidden-object picture: each of the following must be clearly visible exactly once, well separated from the others, large enough to tap with a finger and easy to point at (named in German): Großes Haus aus Stein; Breiter Bach; Brücke; Bewaldete Hügel; Pförtnerhaus. Clothing follows the scene (coats and bonnets outdoors, ball gowns at balls) but keeps each person's colours. Camera and lighting as the scene suggests; one clear main subject, the background simple. The painted scene continues past all four edges of the picture: no brushed, faded or torn paper edge, no border line. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, kissing, embracing couples, low necklines, crinolines, powdered wigs, smoking, pipes, additional main characters who are not described, the same person appearing twice, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces, cluttered composition.",
+   "prompt": "Wood engraving illustration in the style of classic 19th century novel illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a warm, muted palette (sage green, cream, dusty rose, slate blue, honey brown, candlelight gold), warm aged-paper tone in the highlights. Witty, warm-hearted mood, suitable for children. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Period: rural England around 1811, Regency era (high-waisted long dresses, bonnets, tailcoats, breeches and boots, cravats, candlelight, horse-drawn carriages). Letters, books and signs show only unreadable squiggles. Use the uploaded images as references for the characters, in this order. Characters: (1) Elizabeth Bennet, a slender, lively young woman of twenty with dark brown hair pinned up with a few loose curls, strikingly lively dark eyes and an amused, intelligent smile, simple cream-white high-waisted dress with a moss-green sash; (2) Mrs. Gardiner, an elegant, warm-hearted woman in her mid-thirties with brown hair under a neat bonnet, forest-green travelling dress; (3) Mr. Gardiner, a sensible, good-humoured London merchant of about forty with short brown hair and a round friendly face, brown coat, cream waistcoat, plain dark hat. Scene (described in German): Blick von einer Anhöhe ins Sommertal, gegenüber auf ansteigendem Grund ein großes, schlichtes Steinhaus, dahinter bewaldete Hügel, davor ein breiter Bach mit steinerner Brücke, unten am Weg ein kleines Pförtnerhaus, vorn von hinten die offene Kutsche mit Elizabeth, Onkel und Tante (fünf Fundstücke deutlich getrennt, erfundenes Haus). An invented country house, not a real building. The travellers are small and seen from behind. The house is large, wide and symmetrical, honey-coloured stone, three storeys, flat roof with balustrade, clearly the biggest building in the picture. This is a hidden-object picture: each of the following must be clearly visible exactly once, well separated from the others, large enough to tap with a finger and easy to point at (named in German): Großes Haus aus Stein; Breiter Bach; Brücke; Bewaldete Hügel; Pförtnerhaus. Clothing follows the scene (coats and bonnets outdoors, ball gowns at balls) but keeps each person's colours. Camera and lighting as the scene suggests; one clear main subject, the background simple. The painted scene continues past all four edges of the picture: no brushed, faded or torn paper edge, no border line. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, kissing, embracing couples, low necklines, crinolines, powdered wigs, smoking, pipes, additional main characters who are not described, the same person appearing twice, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces, cluttered composition.",
    "quelle": "bildprompts-stolz-und-vorurteil.md",
    "stand": "22.12.2026",
    "abschnitt": "Kapitel 9 – Pemberley",
    "art": "Szene",
    "kapitel": 909,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv09_01b_mrs-reynolds-oeffnet",
@@ -14949,7 +14949,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 909,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv09_02_was-die-haushaelterin-erzaehlt",
@@ -14962,7 +14962,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 909,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv09_02b_das-bild-in-der-galerie",
@@ -14975,7 +14975,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 909,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv09_03_ploetzlich-steht-er-da",
@@ -14988,7 +14988,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 909,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv09_03b_spaziergang-am-bach",
@@ -15001,7 +15001,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 909,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv09_04_besuch-von-georgiana",
@@ -15014,7 +15014,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 909,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv09_04b_wach-in-der-nacht",
@@ -15027,7 +15027,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 909,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv09_05_carolines-spitze-bemerkung",
@@ -15040,7 +15040,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 909,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv09_05b_eine-der-schoensten-frauen",
@@ -15053,7 +15053,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 909,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv10_01_zwei-briefe-von-jane",
@@ -15066,20 +15066,20 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 910,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv10_01b_darcy-an-der-tuer",
    "info": "Referenzbilder: ref_sv-elizabeth, ref_sv-darcy · Stolz und Vorurteil Kapitel 10",
    "notiz": "",
-   "prompt": "Wood engraving illustration in the style of classic 19th century novel illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a warm, muted palette (sage green, cream, dusty rose, slate blue, honey brown, candlelight gold), warm aged-paper tone in the highlights. Witty, warm-hearted mood, suitable for children. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Period: rural England around 1811, Regency era (high-waisted long dresses, bonnets, tailcoats, breeches and boots, cravats, candlelight, horse-drawn carriages). Letters, books and signs show only unreadable squiggles. Use the uploaded images as references for the characters, in this order. Characters: (1) Elizabeth Bennet, a slender, lively young woman of twenty with dark brown hair pinned up with a few loose curls, strikingly lively dark eyes and an amused, intelligent smile, simple cream-white high-waisted dress with a moss-green sash; (2) Mr. Darcy, a tall, handsome gentleman of twenty-eight with short wavy dark hair, noble serious face and dark eyes, black tailcoat, white cravat, dark grey waistcoat, light breeches, black boots. Scene (described in German): die Tür geht auf, Mr. Darcy bleibt erschrocken auf der Schwelle stehen, Elizabeth läuft ihm mit dem Brief entgegen. Clothing follows the scene (coats and bonnets outdoors, ball gowns at balls) but keeps each person's colours. Camera and lighting as the scene suggests; one clear main subject, the background simple. The painted scene continues past all four edges of the picture: no brushed, faded or torn paper edge, no border line. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, kissing, embracing couples, low necklines, crinolines, powdered wigs, smoking, pipes, additional main characters who are not described, the same person appearing twice, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces, cluttered composition.",
+   "prompt": "Wood engraving illustration in the style of classic 19th century novel illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a warm, muted palette (sage green, cream, dusty rose, slate blue, honey brown, candlelight gold), warm aged-paper tone in the highlights. Witty, warm-hearted mood, suitable for children. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Period: rural England around 1811, Regency era (high-waisted long dresses, bonnets, tailcoats, breeches and boots, cravats, candlelight, horse-drawn carriages). Letters, books and signs show only unreadable squiggles. Use the uploaded images as references for the characters, in this order. Characters: (1) Elizabeth Bennet, a slender, lively young woman of twenty with dark brown hair pinned up with a few loose curls, strikingly lively dark eyes and an amused, intelligent smile, simple cream-white high-waisted dress with a moss-green sash; (2) Mr. Darcy, a tall, handsome gentleman of twenty-eight with short wavy dark hair, noble serious face and dark eyes, black tailcoat, white cravat, dark grey waistcoat, light breeches, black boots. Scene (described in German): die Tür geht auf, Mr. Darcy bleibt erschrocken auf der Schwelle stehen, Elizabeth läuft ihm mit dem Brief entgegen. A simple timbered inn room, the door leads to an inn corridor. Elizabeth is pale and desperate, close to tears, no smile. Clothing follows the scene (coats and bonnets outdoors, ball gowns at balls) but keeps each person's colours. Camera and lighting as the scene suggests; one clear main subject, the background simple. The painted scene continues past all four edges of the picture: no brushed, faded or torn paper edge, no border line. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, kissing, embracing couples, low necklines, crinolines, powdered wigs, smoking, pipes, additional main characters who are not described, the same person appearing twice, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces, cluttered composition.",
    "quelle": "bildprompts-stolz-und-vorurteil.md",
    "stand": "22.12.2026",
    "abschnitt": "Kapitel 10 – Lydia ist fort",
    "art": "Szene",
    "kapitel": 910,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv10_02_darcy-hoert-zu",
@@ -15092,7 +15092,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 910,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv10_02b_heimfahrt-im-regen",
@@ -15105,7 +15105,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 910,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv10_03_die-spur-nach-london",
@@ -15118,7 +15118,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 910,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv10_03b_der-vater-sucht",
@@ -15131,7 +15131,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 910,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv10_04_mr-collins-kondoliert",
@@ -15144,7 +15144,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 910,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv10_04b_der-vater-kommt-heim",
@@ -15157,7 +15157,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 910,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv10_05_mr-gardiners-bedingungen",
@@ -15170,7 +15170,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 910,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv10_05b_mrs-bennet-ist-gesund",
@@ -15183,7 +15183,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 910,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv11_01_lydia-verplappert-sich",
@@ -15196,7 +15196,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 911,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv11_01b_brief-an-die-tante",
@@ -15209,7 +15209,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 911,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv11_02_der-brief-der-tante",
@@ -15222,7 +15222,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 911,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv11_02b_darcy-in-london",
@@ -15235,20 +15235,20 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 911,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv11_03_zwei-herren-zu-pferd",
    "info": "Referenzbilder: ref_sv-bingley, ref_sv-darcy, ref_sv-mrs-bennet, ref_sv-kitty, ref_sv-elizabeth · Stolz und Vorurteil Kapitel 11",
    "notiz": "",
-   "prompt": "Wood engraving illustration in the style of classic 19th century novel illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a warm, muted palette (sage green, cream, dusty rose, slate blue, honey brown, candlelight gold), warm aged-paper tone in the highlights. Witty, warm-hearted mood, suitable for children. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Period: rural England around 1811, Regency era (high-waisted long dresses, bonnets, tailcoats, breeches and boots, cravats, candlelight, horse-drawn carriages). Letters, books and signs show only unreadable squiggles. Use the uploaded images as references for characters 1 to 5, in this order; the others are only described. Characters: (1) Mr. Bingley, a friendly, good-looking gentleman of twenty-two with tousled reddish-blond hair and a sunny open smile, light blue tailcoat, white cravat, buff breeches, boots; (2) Mr. Darcy, a tall, handsome gentleman of twenty-eight with short wavy dark hair, noble serious face and dark eyes, black tailcoat, white cravat, dark grey waistcoat, light breeches, black boots; (3) Mrs. Bennet, a plump, still pretty woman of about forty-five with greying blonde curls under a frilly lace cap, excited face and restless hands, plum-coloured dress with a lace shawl; (4) Kitty Bennet, a thin, delicate girl of about seventeen with light brown curls and a slightly plaintive face, pale yellow high-waisted dress; (5) Elizabeth Bennet, a slender, lively young woman of twenty with dark brown hair pinned up with a few loose curls, strikingly lively dark eyes and an amused, intelligent smile, simple cream-white high-waisted dress with a moss-green sash; (6) Jane Bennet, a beautiful, gentle young woman of twenty-two with honey-blonde pinned-up hair, soft blue eyes and a calm, kind smile, pale blue high-waisted dress. Scene (described in German): Wohnzimmer in Longbourn mit großem Fenster, draußen reiten Mr. Bingley (heller Rock, winkt) und Mr. Darcy (dunkler Rock) über die Wiese, am Fenster Mrs. Bennet mit gefalteten Händen, daneben zeigt Kitty hinaus, vorn sitzt Elizabeth tief über eine Stickerei gebeugt, am Tisch die blasse Jane (fünf Fundstücke deutlich getrennt). The two riders are clearly visible outside through the large window. This is a hidden-object picture: each of the following must be clearly visible exactly once, well separated from the others, large enough to tap with a finger and easy to point at (named in German): Mr. Bingley zu Pferd; Mr. Darcy zu Pferd; Mrs. Bennet am Fenster; Kitty mit ausgestrecktem Finger; Elizabeth mit ihrer Handarbeit. Clothing follows the scene (coats and bonnets outdoors, ball gowns at balls) but keeps each person's colours. Camera and lighting as the scene suggests; one clear main subject, the background simple. The painted scene continues past all four edges of the picture: no brushed, faded or torn paper edge, no border line. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, kissing, embracing couples, low necklines, crinolines, powdered wigs, smoking, pipes, additional main characters who are not described, the same person appearing twice, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces, cluttered composition.",
+   "prompt": "Wood engraving illustration in the style of classic 19th century novel illustrations, delicately hand-colored: fine black engraved linework with parallel hatching and cross-hatching remains dominant, soft transparent watercolor washes in a warm, muted palette (sage green, cream, dusty rose, slate blue, honey brown, candlelight gold), warm aged-paper tone in the highlights. Witty, warm-hearted mood, suitable for children. Mobile game scene: vertical portrait format 9:16, full-bleed: the illustration fills the entire frame from edge to edge, no paper margin, no vignette. One clear main subject with a strong readable silhouette, large simple shapes, little fine detail. Period: rural England around 1811, Regency era (high-waisted long dresses, bonnets, tailcoats, breeches and boots, cravats, candlelight, horse-drawn carriages). Letters, books and signs show only unreadable squiggles. Use the uploaded images as references for characters 1 to 5, in this order; the others are only described. Characters: (1) Mr. Bingley, a friendly, good-looking gentleman of twenty-two with tousled reddish-blond hair and a sunny open smile, light blue tailcoat, white cravat, buff breeches, boots; (2) Mr. Darcy, a tall, handsome gentleman of twenty-eight with short wavy dark hair, noble serious face and dark eyes, black tailcoat, white cravat, dark grey waistcoat, light breeches, black boots; (3) Mrs. Bennet, a plump, still pretty woman of about forty-five with greying blonde curls under a frilly lace cap, excited face and restless hands, plum-coloured dress with a lace shawl; (4) Kitty Bennet, a thin, delicate girl of about seventeen with light brown curls and a slightly plaintive face, pale yellow high-waisted dress; (5) Elizabeth Bennet, a slender, lively young woman of twenty with dark brown hair pinned up with a few loose curls, strikingly lively dark eyes and an amused, intelligent smile, simple cream-white high-waisted dress with a moss-green sash; (6) Jane Bennet, a beautiful, gentle young woman of twenty-two with honey-blonde pinned-up hair, soft blue eyes and a calm, kind smile, pale blue high-waisted dress. Scene (described in German): Wohnzimmer in Longbourn mit großem Fenster, draußen reiten Mr. Bingley (heller Rock, winkt) und Mr. Darcy (dunkler Rock) über die Wiese, am Fenster Mrs. Bennet mit gefalteten Händen, daneben zeigt Kitty hinaus, vorn sitzt Elizabeth tief über eine Stickerei gebeugt, am Tisch die blasse Jane (fünf Fundstücke deutlich getrennt). The two riders are clearly visible outside through the large window. Kitty is a young woman of seventeen, as tall as her mother, no child. This is a hidden-object picture: each of the following must be clearly visible exactly once, well separated from the others, large enough to tap with a finger and easy to point at (named in German): Mr. Bingley zu Pferd; Mr. Darcy zu Pferd; Mrs. Bennet am Fenster; Kitty mit ausgestrecktem Finger; Elizabeth mit ihrer Handarbeit. Clothing follows the scene (coats and bonnets outdoors, ball gowns at balls) but keeps each person's colours. Camera and lighting as the scene suggests; one clear main subject, the background simple. The painted scene continues past all four edges of the picture: no brushed, faded or torn paper edge, no border line. All four corners show only scenery: no initials, no signatures, no marks. Avoid: text, letters, numbers, signatures, monograms, initials in the corners, watermarks, logos, frames, borders, paper margin, white edges, vignette, oval cut-out, speech bubbles, modern objects, photorealism, 3D render, anime, cartoon style, neon or saturated colors, kissing, embracing couples, low necklines, crinolines, powdered wigs, smoking, pipes, additional main characters who are not described, the same person appearing twice, resemblance to any film actor or film set, deformed hands, extra fingers, distorted faces, cluttered composition.",
    "quelle": "bildprompts-stolz-und-vorurteil.md",
    "stand": "22.12.2026",
    "abschnitt": "Kapitel 11 – Wer hat geholfen?",
    "art": "Szene",
    "kapitel": 911,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv11_03b_eisige-begruessung",
@@ -15261,7 +15261,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 911,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv11_04_fuenf-minuten-allein",
@@ -15274,7 +15274,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 911,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv11_04b_kitty-wird-hinausgezogen",
@@ -15287,7 +15287,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 911,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv11_05_janes-glueck",
@@ -15300,7 +15300,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 911,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv11_05b_der-vater-gratuliert",
@@ -15313,7 +15313,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 911,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv12_01_lady-catherine-verlangt-ein-versprechen",
@@ -15326,7 +15326,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 912,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv12_01b_ohne-abschied",
@@ -15339,7 +15339,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 912,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv12_02_mr-bennet-lacht-allein",
@@ -15352,7 +15352,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 912,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv12_02b_elizabeth-hofft-und-zweifelt",
@@ -15365,7 +15365,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 912,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv12_03_der-zweite-antrag",
@@ -15378,7 +15378,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 912,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv12_03b_sie-gehen-immer-weiter",
@@ -15391,7 +15391,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 912,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv12_04_der-vater-fragt-nach",
@@ -15404,7 +15404,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 912,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv12_04b_mrs-bennet-ist-sprachlos",
@@ -15417,7 +15417,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 912,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv12_05_was-aus-allen-wurde",
@@ -15430,7 +15430,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 912,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   },
   {
    "name": "sv12_05b_die-letzte-seite",
@@ -15443,7 +15443,7 @@ window.BILDERLISTE = {
    "art": "Szene",
    "kapitel": 912,
    "ordner": "buecher/stolz-und-vorurteil/bilder/",
-   "status": "fehlt"
+   "status": "spiel"
   }
  ]
 };

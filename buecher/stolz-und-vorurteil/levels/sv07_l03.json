@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Ein Brief im Park",
  "buch": "Stolz und Vorurteil (Jane Austen)",
- "bild": "buecher/stolz-und-vorurteil/bilder/sv07_03_ein-brief-im-park.svg",
+ "bild": "buecher/stolz-und-vorurteil/bilder/sv07_03_ein-brief-im-park.webp",
  "szene": "Am nächsten Morgen geht Elizabeth spazieren. Da kommt Mr. Darcy durch die Bäume. „Wollen Sie mir die Ehre erweisen, diesen Brief zu lesen?“ Schon ist er fort. In dem Brief steht, was mit Mr. Wickham war. Zuerst starb der alte Mr. Darcy und wünschte, dass Mr. Wickham Pfarrer wird. Der wollte aber lieber Geld und bekam dreitausend Pfund. Als das Geld weg war, verlangte er die Pfarrstelle doch noch. Mr. Darcy sagte nein. Danach wollte Mr. Wickham Georgiana heiraten, um an ihr Vermögen zu kommen. Mr. Darcy verhinderte es gerade noch.",
  "sternzeit": null,
  "schritte": [
@@ -79,5 +79,5 @@
   "titel": "Georgiana",
   "text": "Mr. Darcys Schwester war erst fünfzehn. Mr. Wickham redete ihr ein, dass er sie liebt, und wollte heimlich mit ihr fort. Sie erzählte es rechtzeitig ihrem Bruder. Schuld war nicht sie, sondern er. Mr. Darcy bittet Elizabeth, darüber zu schweigen. Das steht so im Buch."
  },
- "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv07_03b_noch-einmal-lesen.svg"
+ "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv07_03b_noch-einmal-lesen.webp"
 }
