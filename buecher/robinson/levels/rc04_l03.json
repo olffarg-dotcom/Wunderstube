@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Was zuerst mitnehmen?",
  "buch": "Robinson Crusoe (Daniel Defoe)",
- "bild": "buecher/robinson/bilder/rc04_03_was-zuerst-mitnehmen.svg",
+ "bild": "buecher/robinson/bilder/rc04_03_was-zuerst-mitnehmen.webp",
  "szene": "Jeden Tag schwimmt Robinson bei Ebbe zum Wrack. Bald kann der nächste Sturm es zerbrechen! Also nimmt er mit, was ihm beim Überleben hilft: Werkzeug, Seile und Segeltuch, Nägel, Pulver, Brot. Am dreizehnten Tag findet er in einer Schublade Rasiermesser, Messer und Gabeln. Und in einem anderen Fach liegt Geld: Goldmünzen und Silber. Robinson muss lachen. Hier gibt es keinen Laden und keinen Menschen. Eines der Messer nützt ihm mehr als der ganze Haufen Gold!",
  "sternzeit": null,
  "schritte": [
@@ -96,5 +96,5 @@
   "titel": "Was Geld wert ist",
   "text": "Geld hilft nur, wenn es andere Menschen gibt, die etwas dafür hergeben. Allein auf einer Insel ist es nur Metall."
  },
- "bildLoesung": "buecher/robinson/bilder/rc04_03b_das-schiff-ist-weg.svg"
+ "bildLoesung": "buecher/robinson/bilder/rc04_03b_das-schiff-ist-weg.webp"
 }

@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Immer nach Süden",
  "buch": "Robinson Crusoe (Daniel Defoe)",
- "bild": "buecher/robinson/bilder/rc02_05_immer-nach-sueden.svg",
+ "bild": "buecher/robinson/bilder/rc02_05_immer-nach-sueden.webp",
  "szene": "Tagelang segeln sie die Küste entlang. An Land gehen sie nur wegen des Wassers. Robinsons Plan: weiter bis zum grünen Vorgebirge, denn dort kommen europäische Schiffe vorbei. Der Proviant wird knapp. Da sehen sie Menschen am Ufer. Robinson bittet mit Zeichen um Essen, und sie bringen ihm Fleisch und Korn. Plötzlich rennen zwei wilde Tiere von den Bergen herab. Robinson trifft eines, einen Leoparden. Die Leute sind dankbar. Sie schenken ihm Wurzeln, Korn und Wasser. Weiter geht es, noch elf Tage bis zum grünen Vorgebirge!",
  "sternzeit": null,
  "schritte": [
@@ -88,5 +88,5 @@
   "titel": "Grünes Vorgebirge",
   "text": "So hieß auf Deutsch das Kap Verde im heutigen Senegal, der westlichste Punkt des afrikanischen Festlands."
  },
- "bildLoesung": "buecher/robinson/bilder/rc02_05b_ein-segelschiff.svg"
+ "bildLoesung": "buecher/robinson/bilder/rc02_05b_ein-segelschiff.webp"
 }

@@ -5,7 +5,7 @@
  "level": 6,
  "titel": "Gut und Böse",
  "buch": "Robinson Crusoe (Daniel Defoe)",
- "bild": "buecher/robinson/bilder/rc04_06_gut-und-boese.svg",
+ "bild": "buecher/robinson/bilder/rc04_06_gut-und-boese.webp",
  "szene": "Robinson ist oft verzweifelt. Eines Tages nimmt er Papier und Tinte vom Schiff und macht zwei Spalten. Links schreibt er, was schlimm ist: Ich sitze auf einer einsamen Insel fest. Ich habe keine Kleider. Ich habe niemanden zum Reden. Dann schreibt er rechts daneben, was gut ist: Aber ich lebe, und alle anderen sind ertrunken. Hier ist es so heiß, dass ich kaum Kleider brauche. Und das Schiff trieb so nah ans Land, dass ich alles Nötige holen konnte.",
  "sternzeit": null,
  "schritte": [
@@ -96,5 +96,5 @@
   "titel": "Eine Liste gegen Sorgen",
   "text": "Sorgen aufzuschreiben hilft vielen Menschen. Auf dem Papier kann man sie ordnen, im Kopf drehen sie sich oft im Kreis."
  },
- "bildLoesung": "buecher/robinson/bilder/rc04_06b_neuer-mut.svg"
+ "bildLoesung": "buecher/robinson/bilder/rc04_06b_neuer-mut.webp"
 }

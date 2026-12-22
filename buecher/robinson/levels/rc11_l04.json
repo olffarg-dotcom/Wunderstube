@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Der Gouverneur der Insel",
  "buch": "Robinson Crusoe (Daniel Defoe)",
- "bild": "buecher/robinson/bilder/rc11_04_der-gouverneur-der-insel.svg",
+ "bild": "buecher/robinson/bilder/rc11_04_der-gouverneur-der-insel.webp",
  "szene": "Es ist stockdunkel. „Ergebt euch!“, ruft es aus dem Gebüsch. „Hier ist unser Anführer mit fünfzig Mann!“ Das ist geschwindelt. In Wahrheit sind sie nur zu acht: Robinson, Freitag, der Kapitän und fünf andere. Die Seeleute werfen erschrocken die Waffen weg. Nun sagt der Kapitän, die Insel gehöre einem mächtigen Gouverneur. Der habe viele Soldaten! Gemeint ist Robinson. Er bleibt im Dunkeln, damit keiner sein Ziegenfell sieht. Die Gefangenen kommen in eine Höhle. Die gibt es wirklich, genau wie die Festung.",
  "sternzeit": null,
  "schritte": [
@@ -96,5 +96,5 @@
   "titel": "Gouverneur",
   "text": "Ein Gouverneur regiert ein Gebiet im Namen eines Königs oder Staates. In den USA heißt so noch heute der Regierungschef jedes Bundesstaates."
  },
- "bildLoesung": "buecher/robinson/bilder/rc11_04b_der-geheime-gouverneur.svg"
+ "bildLoesung": "buecher/robinson/bilder/rc11_04b_der-geheime-gouverneur.webp"
 }

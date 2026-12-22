@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Schüsse in der Nacht",
  "buch": "Robinson Crusoe (Daniel Defoe)",
- "bild": "buecher/robinson/bilder/rc09_01_schuesse-in-der-nacht.svg",
+ "bild": "buecher/robinson/bilder/rc09_01_schuesse-in-der-nacht.webp",
  "szene": "Draußen tobt ein Gewitter. Robinson sitzt in seiner Festung und liest in der Bibel. Bumm! War das ein Kanonenschuss? Er klettert auf den Felsen. Da blitzt es weit draußen auf dem Meer, und wieder kracht es. Ein Schiff ist in Not! Helfen kann Robinson nicht. Aber vielleicht können die Leute ihm helfen! Schnell trägt er trockenes Holz zusammen und zündet ein großes Feuer an. Auf dem Schiff sehen sie es und schießen noch einmal. Bis zum Morgen hält Robinson das Feuer am Brennen.",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Notsignal",
   "text": "Früher riefen Schiffe mit Kanonenschüssen und Feuer um Hilfe. Heute funken sie. Ein bekanntes Zeichen ist SOS, drei kurz, drei lang, drei kurz."
  },
- "bildLoesung": "buecher/robinson/bilder/rc09_01b_das-wrack-im-morgenlicht.svg"
+ "bildLoesung": "buecher/robinson/bilder/rc09_01b_das-wrack-im-morgenlicht.webp"
 }

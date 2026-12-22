@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Freitags schwere Frage",
  "buch": "Robinson Crusoe (Daniel Defoe)",
- "bild": "buecher/robinson/bilder/rc10_02_freitags-schwere-frage.svg",
+ "bild": "buecher/robinson/bilder/rc10_02_freitags-schwere-frage.webp",
  "szene": "Robinson erzählt Freitag von Gott und vom Teufel. Freitag hört genau zu und denkt nach. „Gott ist doch viel stärker als der Teufel“, sagt er. „Warum macht er ihn dann nicht einfach tot? Dann gäbe es nichts Böses mehr.“ Robinson staunt. „Gott bestraft ihn am Ende der Welt“, antwortet er. „Warum erst so spät?“, fragt Freitag. „Auch wir bekommen Zeit, damit wir uns ändern können.“ Freitag strahlt: „Dann bekommen alle Zeit, und Gott verzeiht am Ende allen!“ Darauf weiß Robinson keine Antwort.",
  "sternzeit": null,
  "schritte": [
@@ -86,5 +86,5 @@
   "titel": "Eine uralte Frage",
   "text": "Warum gibt es Böses, wenn Gott gut und mächtig ist? Darüber streiten kluge Menschen seit über 2.000 Jahren. Freitag findet die Frage ganz allein."
  },
- "bildLoesung": "buecher/robinson/bilder/rc10_02b_robinson-denkt-nach.svg"
+ "bildLoesung": "buecher/robinson/bilder/rc10_02b_robinson-denkt-nach.webp"
 }

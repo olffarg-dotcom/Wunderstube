@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Darf ich angreifen?",
  "buch": "Robinson Crusoe (Daniel Defoe)",
- "bild": "buecher/robinson/bilder/rc08_04_darf-ich-angreifen.svg",
+ "bild": "buecher/robinson/bilder/rc08_04_darf-ich-angreifen.webp",
  "szene": "An einem fernen Strand macht Robinson einen schrecklichen Fund. Fremde Krieger haben dort ihre Gefangenen getötet und gegessen. Er ist entsetzt. Voller Wut will er sie überfallen und lauert ihnen wochenlang auf. Dann denkt er ruhiger nach. Wer hat ihn zum Richter über diese Menschen gemacht? Ihm haben sie nichts getan. Sie wissen nicht einmal, dass es ihn gibt. Und wenn nur einer entkommt, kehren sie zu Tausenden zurück.",
  "sternzeit": null,
  "schritte": [
@@ -86,5 +86,5 @@
   "titel": "Die Kariben und die Legende",
   "text": "In der Karibik lebten damals die Kalinago, die Europäer „Kariben“ nannten. Dass sie regelmäßig Menschen aßen, behaupteten vor allem ihre Feinde und Eroberer. Belegt ist wenig, viele Forscher zweifeln daran. Defoe schrieb auf, was man in Europa glaubte."
  },
- "bildLoesung": "buecher/robinson/bilder/rc08_04b_das-gewehr-weggelegt.svg"
+ "bildLoesung": "buecher/robinson/bilder/rc08_04b_das-gewehr-weggelegt.webp"
 }

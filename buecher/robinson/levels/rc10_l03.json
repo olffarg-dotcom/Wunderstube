@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Ein Boot aus einem Stamm",
  "buch": "Robinson Crusoe (Daniel Defoe)",
- "bild": "buecher/robinson/bilder/rc10_03_ein-boot-aus-einem-stamm.svg",
+ "bild": "buecher/robinson/bilder/rc10_03_ein-boot-aus-einem-stamm.webp",
  "szene": "Vom Hügel aus sieht Freitag in der Ferne seine Heimat und hüpft vor Freude. „Willst du zurück?“, fragt Robinson. „Nur mit dir!“, sagt Freitag. Also bauen sie ein Boot. Diesmal sucht Freitag den Baum aus, ganz nah am Wasser. Sie fällen ihn und höhlen ihn einen Monat lang mit Äxten aus. Dann schieben sie das Boot auf Walzen langsam ins Wasser. Das dauert zwei Wochen. Danach baut Robinson Mast und Segel ein, und am Ende noch ein Steuerruder. Freitag lernt schnell, damit zu segeln.",
  "sternzeit": null,
  "schritte": [
@@ -88,5 +88,5 @@
   "titel": "Walzen",
   "text": "Ein schwerer Gegenstand rollt auf runden Hölzern viel leichter, als er sich ziehen lässt. So bewegten Menschen schon früh große Lasten."
  },
- "bildLoesung": "buecher/robinson/bilder/rc10_03b_freitag-segelt.svg"
+ "bildLoesung": "buecher/robinson/bilder/rc10_03b_freitag-segelt.webp"
 }

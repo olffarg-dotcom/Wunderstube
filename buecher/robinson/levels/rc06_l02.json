@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Trauben werden Rosinen",
  "buch": "Robinson Crusoe (Daniel Defoe)",
- "bild": "buecher/robinson/bilder/rc06_02_trauben-werden-rosinen.svg",
+ "bild": "buecher/robinson/bilder/rc06_02_trauben-werden-rosinen.webp",
  "szene": "So viele Trauben! Robinson pflückt einen großen Haufen und lässt ihn liegen, weil er ihn nicht tragen kann. Als er mit zwei Säcken zurückkommt, ist alles zertreten und halb aufgefressen. Das waren wohl wilde Tiere. Nun denkt er nach. Er pflückt neue Trauben und hängt sie an die Zweige der Bäume, hoch in die Sonne. Ein paar Wochen später sind daraus Rosinen geworden! Schnell nimmt er sie ab und trägt sie in seine Höhle. Kaum ist er fertig, beginnt der große Regen.",
  "sternzeit": null,
  "schritte": [
@@ -88,5 +88,5 @@
   "titel": "Trocknen macht haltbar",
   "text": "Schimmel und Bakterien brauchen Wasser. Trocknet man Obst in der Sonne, können sie sich kaum vermehren."
  },
- "bildLoesung": "buecher/robinson/bilder/rc06_02b_familienzuwachs.svg"
+ "bildLoesung": "buecher/robinson/bilder/rc06_02b_familienzuwachs.webp"
 }

@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Wessen Fuß?",
  "buch": "Robinson Crusoe (Daniel Defoe)",
- "bild": "buecher/robinson/bilder/rc08_02_wessen-fuss.svg",
+ "bild": "buecher/robinson/bilder/rc08_02_wessen-fuss.webp",
  "szene": "Drei Tage bleibt Robinson in der Festung. Dann hofft er: Vielleicht ist es mein eigener Fuß! Er geht ja oft zu seinem Boot. Er achtet nicht immer darauf, wohin er tritt. Und in fünfzehn Jahren war nie jemand hier. Er fasst Mut und geht zurück, um nachzumessen. Doch der Abdruck ist viel größer als sein Fuß! Beim Landen war er auch nie an dieser Stelle. Und er erinnert sich an das Land am Horizont. Dort wohnen vielleicht Menschen, die mit Booten übers Meer fahren.",
  "sternzeit": null,
  "schritte": [
@@ -96,5 +96,5 @@
   "titel": "Wunschdenken",
   "text": "Wir glauben leichter, was wir uns wünschen. Darum prüfen Forscher ihre Ideen und messen nach, so wie Robinson hier."
  },
- "bildLoesung": "buecher/robinson/bilder/rc08_02b_das-land-am-horizont.svg"
+ "bildLoesung": "buecher/robinson/bilder/rc08_02b_das-land-am-horizont.webp"
 }

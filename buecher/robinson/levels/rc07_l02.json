@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Vom Korn zum Brot",
  "buch": "Robinson Crusoe (Daniel Defoe)",
- "bild": "buecher/robinson/bilder/rc07_02_vom-korn-zum-brot.svg",
+ "bild": "buecher/robinson/bilder/rc07_02_vom-korn-zum-brot.webp",
  "szene": "Endlich hat Robinson genug Korn. Wie wird daraus Brot? Zuerst schneidet er die Ähren ab und reibt die Körner mit den Händen heraus. Einen Mühlstein findet er nicht. Also brennt er eine Mulde in einen harten Holzklotz und zerstößt die Körner darin zu Mehl. Danach siebt er das Mehl durch dünne Halstücher der Matrosen. Dann macht er mit Wasser Teig. Zuletzt legt er die Brote auf den heißen Herd, stülpt eine Tonschüssel darüber und häuft Glut darum. Es duftet!",
  "sternzeit": null,
  "schritte": [
@@ -88,5 +88,5 @@
   "titel": "Hefe",
   "text": "Hefe besteht aus winzigen Pilzen. Sie erzeugen im Teig Gasbläschen, und das Brot wird locker."
  },
- "bildLoesung": "buecher/robinson/bilder/rc07_02b_das-erste-brot.svg"
+ "bildLoesung": "buecher/robinson/bilder/rc07_02b_das-erste-brot.webp"
 }

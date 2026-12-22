@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Das portugiesische Schiff",
  "buch": "Robinson Crusoe (Daniel Defoe)",
- "bild": "buecher/robinson/bilder/rc03_01_das-portugiesische-schiff.svg",
+ "bild": "buecher/robinson/bilder/rc03_01_das-portugiesische-schiff.webp",
  "szene": "Robinson steuert auf das fremde Schiff zu, hisst eine Flagge und feuert einen Notschuss ab. Es wartet auf ihn. Die Seeleute fragen ihn auf Portugiesisch, Spanisch und Französisch, wer er ist. Robinson versteht kein Wort. Zum Glück ist ein schottischer Matrose an Bord, mit dem er Englisch reden kann. Der Kapitän ist freundlich. Robinson will ihm alles schenken, was er besitzt. „Ich nehme nichts“, sagt der Kapitän. „Ich habe Euch gerettet, wie ich selbst gerettet werden möchte.“ Das Schiff fährt nach Brasilien.",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Xury",
   "text": "Robinson wusste, wie schlimm Sklaverei ist, denn er war selbst Sklave. Trotzdem nahm er Geld für einen Menschen. Als das Buch 1719 erschien, fanden viele Europäer das normal. Unrecht war es auch damals."
  },
- "bildLoesung": "buecher/robinson/bilder/rc03_01b_abschied-von-xury.svg"
+ "bildLoesung": "buecher/robinson/bilder/rc03_01b_abschied-von-xury.webp"
 }

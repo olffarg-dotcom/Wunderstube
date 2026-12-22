@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Die Festung wird sicherer",
  "buch": "Robinson Crusoe (Daniel Defoe)",
- "bild": "buecher/robinson/bilder/rc08_03_die-festung-wird-sicherer.svg",
+ "bild": "buecher/robinson/bilder/rc08_03_die-festung-wird-sicherer.webp",
  "szene": "Robinson macht einen Plan. Vor seinem Zaun stehen schon viele Bäume. Zuerst schließt er die Lücken dazwischen mit Pfählen. So entsteht eine zweite Mauer. Dann bohrt er sieben Löcher hinein. Danach macht er die Mauer innen dick und fest, mit Erde aus seinem Keller. In die Löcher schiebt er sieben Gewehre, wie Kanonen. Zuletzt steckt er draußen Tausende Zweige in den Boden. Daraus wird in wenigen Jahren ein dichter Wald. Niemand soll sehen, dass hier jemand wohnt!",
  "sternzeit": null,
  "schritte": [
@@ -79,5 +79,5 @@
   "titel": "Steckling",
   "text": "Manche Bäume, etwa Weiden, wachsen aus einem abgeschnittenen Zweig. Steckt man ihn in feuchte Erde, bildet er neue Wurzeln."
  },
- "bildLoesung": "buecher/robinson/bilder/rc08_03b_der-geheime-wald.svg"
+ "bildLoesung": "buecher/robinson/bilder/rc08_03b_der-geheime-wald.webp"
 }

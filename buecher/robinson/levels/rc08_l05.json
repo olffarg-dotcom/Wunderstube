@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Augen in der Höhle",
  "buch": "Robinson Crusoe (Daniel Defoe)",
- "bild": "buecher/robinson/bilder/rc08_05_augen-in-der-hoehle.svg",
+ "bild": "buecher/robinson/bilder/rc08_05_augen-in-der-hoehle.webp",
  "szene": "Rauch könnte Robinson verraten. Darum macht er im Wald Holzkohle. Dabei entdeckt er hinter dichtem Gebüsch ein Loch, den Eingang zu einer Höhle. Er kriecht hinein und sieht im Dunkeln zwei leuchtende Augen! Er rennt hinaus. „Du Narr“, schimpft er mit sich. „Wer zwanzig Jahre allein lebt, muss sich vor nichts fürchten.“ Mit einem brennenden Ast geht er zurück. Da seufzt jemand laut! Robinson hält das Feuer hoch. Vor ihm liegt ein riesiger, uralter Ziegenbock, der vor Schwäche nicht mehr aufstehen kann.",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Leuchtende Augen",
   "text": "Viele Tiere haben hinter der Netzhaut eine Schicht, die Licht zurückwirft. So sehen sie im Dunkeln besser, und ihre Augen leuchten im Lichtschein."
  },
- "bildLoesung": "buecher/robinson/bilder/rc08_05b_die-funkelnde-grotte.svg"
+ "bildLoesung": "buecher/robinson/bilder/rc08_05b_die-funkelnde-grotte.webp"
 }

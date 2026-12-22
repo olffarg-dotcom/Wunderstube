@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Quer über die Insel",
  "buch": "Robinson Crusoe (Daniel Defoe)",
- "bild": "buecher/robinson/bilder/rc06_05_quer-ueber-die-insel.svg",
+ "bild": "buecher/robinson/bilder/rc06_05_quer-ueber-die-insel.webp",
  "szene": "Mit Flinte, Beil und Hund macht sich Robinson auf den Weg zur anderen Seite der Insel. An einem klaren Tag sieht er weit im Westen Land! Ob es Amerika ist? Diese Inselseite ist viel schöner als seine. Es gibt Blumenwiesen und bunte Papageien. Am Strand kriechen unzählige Schildkröten. Nach vielen Versuchen fängt er einen jungen Papagei. Auf dem Heimweg packt der Hund ein Ziegenlamm. Robinson rettet es und nimmt es an einer Leine mit.",
  "sternzeit": null,
  "schritte": [
@@ -16,37 +16,83 @@
     {
      "id": "z1",
      "name": "Papagei",
-     "x": 74,
-     "y": 28,
-     "r": 9
+     "x": 85.0,
+     "y": 14.5,
+     "r": 10.0,
+     "flaechen": [
+      {
+       "x": 75,
+       "y": 7,
+       "w": 20,
+       "h": 15
+      },
+      {
+       "x": 90,
+       "y": 22,
+       "w": 9,
+       "h": 6
+      }
+     ]
     },
     {
      "id": "z2",
      "name": "Schildkröte",
-     "x": 70,
-     "y": 76,
-     "r": 10
+     "x": 13.5,
+     "y": 83.0,
+     "r": 8.9,
+     "flaechen": [
+      {
+       "x": 0,
+       "y": 78,
+       "w": 27,
+       "h": 10
+      }
+     ]
     },
     {
      "id": "z3",
      "name": "Land am Horizont",
-     "x": 28,
-     "y": 20,
-     "r": 12
+     "x": 77.5,
+     "y": 28.2,
+     "r": 6.7,
+     "flaechen": [
+      {
+       "x": 67,
+       "y": 24.5,
+       "w": 21,
+       "h": 7.5
+      }
+     ]
     },
     {
      "id": "z4",
      "name": "Ziegenlamm",
-     "x": 26,
-     "y": 74,
-     "r": 9
+     "x": 13.0,
+     "y": 69.0,
+     "r": 12.4,
+     "flaechen": [
+      {
+       "x": 0,
+       "y": 62,
+       "w": 26,
+       "h": 14
+      }
+     ]
     },
     {
      "id": "z5",
      "name": "Hund",
-     "x": 46,
-     "y": 84,
-     "r": 9
+     "x": 79.0,
+     "y": 76.5,
+     "r": 17.0,
+     "flaechen": [
+      {
+       "x": 62,
+       "y": 62,
+       "w": 34,
+       "h": 29
+      }
+     ]
     }
    ],
    "stoerer": [],
@@ -69,5 +115,5 @@
   "titel": "Papageien",
   "text": "Viele Papageien ahmen Geräusche und Wörter nach. Sie leben in Gruppen und lernen die Laute ihrer Gefährten, bei uns eben die der Menschen."
  },
- "bildLoesung": "buecher/robinson/bilder/rc06_05b_wieder-zu-hause.svg"
+ "bildLoesung": "buecher/robinson/bilder/rc06_05b_wieder-zu-hause.webp"
 }

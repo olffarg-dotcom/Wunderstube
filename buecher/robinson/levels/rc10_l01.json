@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Freitag und das Gewehr",
  "buch": "Robinson Crusoe (Daniel Defoe)",
- "bild": "buecher/robinson/bilder/rc10_01_freitag-und-das-gewehr.svg",
+ "bild": "buecher/robinson/bilder/rc10_01_freitag-und-das-gewehr.webp",
  "szene": "Robinson nimmt Freitag mit auf die Jagd. Er zielt auf ein Zicklein. Peng! Freitag erschrickt furchtbar. Er reißt seine Jacke auf und sieht nach, ob er verletzt ist. Dann kniet er sich hin und bittet um sein Leben. Robinson lacht freundlich und hilft ihm auf. Er zeigt ihm das Tier, das er getroffen hat. Freitag hat aber nicht gesehen, dass Robinson etwas in das Gewehr gesteckt hat. Er glaubt, darin wohnt ein Zauber. Noch tagelang redet er mit dem Gewehr und bittet es, ihm nichts zu tun.",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Zauber oder Technik?",
   "text": "Was man nicht versteht, wirkt leicht wie Zauberei. Hättest du vor 200 Jahren ein Handy gezeigt, wäre es den Leuten genauso gegangen."
  },
- "bildLoesung": "buecher/robinson/bilder/rc10_01b_das-gemeinsame-essen.svg"
+ "bildLoesung": "buecher/robinson/bilder/rc10_01b_das-gemeinsame-essen.webp"
 }

@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Der Kalender am Pfosten",
  "buch": "Robinson Crusoe (Daniel Defoe)",
- "bild": "buecher/robinson/bilder/rc05_01_der-kalender-am-pfosten.svg",
+ "bild": "buecher/robinson/bilder/rc05_01_der-kalender-am-pfosten.webp",
  "szene": "Zwölf Tage ist Robinson nun auf der Insel. Bald wird er nicht mehr wissen, welcher Tag heute ist! Also stellt er am Strand einen großen Pfosten auf. Darauf schnitzt er: „Hier bin ich am 30. September 1659 gelandet.“ Jeden Tag kommt eine Kerbe dazu. An jedem siebten Tag macht er sie doppelt so lang, das ist der Sonntag. Und am ersten Tag jedes Monats schnitzt er eine noch größere Kerbe. So hat er Tage, Wochen und Monate im Griff.",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Kerben zählen",
   "text": "Schon vor vielen Tausend Jahren ritzten Menschen Striche in Knochen und Holz, vermutlich um etwas zu zählen."
  },
- "bildLoesung": "buecher/robinson/bilder/rc05_01b_das-tagebuch.svg"
+ "bildLoesung": "buecher/robinson/bilder/rc05_01b_das-tagebuch.webp"
 }

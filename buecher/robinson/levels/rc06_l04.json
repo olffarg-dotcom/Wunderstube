@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Körbe flechten",
  "buch": "Robinson Crusoe (Daniel Defoe)",
- "bild": "buecher/robinson/bilder/rc06_04_koerbe-flechten.svg",
+ "bild": "buecher/robinson/bilder/rc06_04_koerbe-flechten.webp",
  "szene": "Robinson braucht Körbe. Aber alle Zweige, die er probiert, brechen. Da erinnert er sich: Als Junge hat er in York oft einem Korbmacher zugeschaut und ihm geholfen. Der nahm Zweige von Weiden, weil sie sich biegen lassen. Vielleicht sind die Zweige von den Pfählen seiner Hecke genauso biegsam? Er geht ins Tal und schneidet einige ab. Es klappt! Er lässt sie hinter dem Zaun trocknen. In der nächsten Regenzeit flicht er einen Korb nach dem anderen.",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Weiden",
   "text": "Junge Weidenzweige sind lang und biegsam. Daraus flechten Menschen seit Jahrtausenden Körbe, Zäune und Möbel."
  },
- "bildLoesung": "buecher/robinson/bilder/rc06_04b_der-korbmacher.svg"
+ "bildLoesung": "buecher/robinson/bilder/rc06_04b_der-korbmacher.webp"
 }

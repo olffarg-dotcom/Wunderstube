@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Woher kommt die Gerste?",
  "buch": "Robinson Crusoe (Daniel Defoe)",
- "bild": "buecher/robinson/bilder/rc05_02_woher-kommt-die-gerste.svg",
+ "bild": "buecher/robinson/bilder/rc05_02_woher-kommt-die-gerste.webp",
  "szene": "Neben der Festung wachsen grüne Halme. Robinson beachtet sie kaum. Doch dann bekommen sie Ähren. Das ist Gerste, genau wie in England! Er ist sprachlos. Hat Gott ein Wunder für ihn getan? Da fällt ihm etwas ein. Er hatte ein altes Säckchen vom Schiff ausgeschüttelt, weil er es für sein Pulver brauchte. Darin war früher Hühnerfutter gewesen. Er dachte, es sei nur noch Staub darin. Und der Regen hat die letzten Körner keimen lassen, geschützt im Schatten der Felswand.",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Samen",
   "text": "Ein trockenes Getreidekorn schläft nur. Es kann jahrelang warten. Erst mit Wasser und Wärme beginnt es zu keimen."
  },
- "bildLoesung": "buecher/robinson/bilder/rc05_02b_jedes-korn-zaehlt.svg"
+ "bildLoesung": "buecher/robinson/bilder/rc05_02b_jedes-korn-zaehlt.webp"
 }

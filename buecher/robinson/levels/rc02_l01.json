@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Gefangen",
  "buch": "Robinson Crusoe (Daniel Defoe)",
- "bild": "buecher/robinson/bilder/rc02_01_gefangen.svg",
+ "bild": "buecher/robinson/bilder/rc02_01_gefangen.webp",
  "szene": "In London lernt Robinson einen ehrlichen Kapitän kennen. Mit ihm fährt er nach Guinea in Afrika und verdient gutes Geld. Doch bald darauf stirbt der Freund. Robinson macht die Reise trotzdem ein zweites Mal. Zwischen den Kanarischen Inseln und Afrika jagt sie im Morgengrauen ein Seeräuber aus Saleh. Es kommt zum Kampf, und sie müssen sich ergeben. Der Hauptmann der Seeräuber behält Robinson als Sklaven. Zwei Jahre lang muss er im Garten und im Haus arbeiten.",
  "sternzeit": null,
  "schritte": [
@@ -79,5 +79,5 @@
   "titel": "Saleh",
   "text": "Heute heißt die Stadt Salé und liegt in Marokko. Im 17. Jahrhundert fuhren von dort Seeräuber aus. Auch europäische Schiffe raubten damals Menschen und verkauften sie."
  },
- "bildLoesung": "buecher/robinson/bilder/rc02_01b_im-garten.svg"
+ "bildLoesung": "buecher/robinson/bilder/rc02_01b_im-garten.webp"
 }

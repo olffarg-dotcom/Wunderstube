@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "An Land geworfen",
  "buch": "Robinson Crusoe (Daniel Defoe)",
- "bild": "buecher/robinson/bilder/rc03_05_an-land-geworfen.svg",
+ "bild": "buecher/robinson/bilder/rc03_05_an-land-geworfen.webp",
  "szene": "Eine Welle packt Robinson und trägt ihn weit nach vorn. Er bekommt Boden unter die Füße und rennt. Da holt ihn die nächste Welle ein. Beim nächsten Mal wirft ihn das Meer gegen einen Felsen. Ihm bleibt die Luft weg. Nun krallt er sich am Felsen fest, bis das Wasser zurückweicht. Dann läuft er weiter bis ans Ufer und klettert über die Klippen aufs Gras. Er lebt! In der Nähe findet er frisches Wasser. Für die Nacht steigt er auf einen dichten Baum.",
  "sternzeit": null,
  "schritte": [
@@ -104,5 +104,5 @@
   "titel": "Das echte Vorbild",
   "text": "Der Seemann Alexander Selkirk lebte von 1704 bis 1709 allein auf einer Insel im Pazifik. Viele vermuten, dass seine Geschichte Daniel Defoe auf die Idee brachte."
  },
- "bildLoesung": "buecher/robinson/bilder/rc03_05b_die-nacht-im-baum.svg"
+ "bildLoesung": "buecher/robinson/bilder/rc03_05b_die-nacht-im-baum.webp"
 }

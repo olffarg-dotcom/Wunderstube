@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Das spanische Wrack",
  "buch": "Robinson Crusoe (Daniel Defoe)",
- "bild": "buecher/robinson/bilder/rc09_02_das-spanische-wrack.svg",
+ "bild": "buecher/robinson/bilder/rc09_02_das-spanische-wrack.webp",
  "szene": "Robinson fährt mit dem Boot zum Wrack. Es klemmt zwischen zwei Klippen. Ein halb verhungerter Hund springt ins Wasser und schwimmt zu ihm! Robinson gibt ihm Brot. Menschen leben hier nicht mehr. Was kann er brauchen? Er sieht zwei Kisten, eine Feuerschaufel, zwei Kessel aus Messing und einen Topf für Schokolade. In einer Kiste liegen Hemden. Darunter findet er Beutel voller Gold. Robinson lacht traurig. Das Gold würde er sofort für ein Paar Schuhe hergeben!",
  "sternzeit": null,
  "schritte": [
@@ -16,45 +16,99 @@
     {
      "id": "z1",
      "name": "Hungriger Hund",
-     "x": 26,
-     "y": 74,
-     "r": 11
+     "x": 83.0,
+     "y": 55.5,
+     "r": 8.0,
+     "flaechen": [
+      {
+       "x": 66,
+       "y": 51,
+       "w": 34,
+       "h": 9
+      },
+      {
+       "x": 78,
+       "y": 60,
+       "w": 22,
+       "h": 12
+      }
+     ]
     },
     {
      "id": "z2",
      "name": "Feuerschaufel",
-     "x": 80,
-     "y": 60,
-     "r": 8
+     "x": 62.0,
+     "y": 83.8,
+     "r": 12.0,
+     "flaechen": [
+      {
+       "x": 50,
+       "y": 73,
+       "w": 24,
+       "h": 21.5
+      }
+     ]
     },
     {
      "id": "z3",
      "name": "Messingkessel",
-     "x": 70,
-     "y": 82,
-     "r": 9
+     "x": 33.5,
+     "y": 83.5,
+     "r": 13.3,
+     "flaechen": [
+      {
+       "x": 19,
+       "y": 76,
+       "w": 29,
+       "h": 15
+      }
+     ]
     },
     {
      "id": "z4",
      "name": "Schokoladentopf",
-     "x": 50,
-     "y": 70,
-     "r": 7
+     "x": 90.5,
+     "y": 93.2,
+     "r": 8.5,
+     "flaechen": [
+      {
+       "x": 82,
+       "y": 86.5,
+       "w": 17,
+       "h": 13.5
+      }
+     ]
     },
     {
      "id": "z5",
      "name": "Hemden",
-     "x": 50,
-     "y": 50,
-     "r": 10
+     "x": 49.0,
+     "y": 69.8,
+     "r": 6.7,
+     "flaechen": [
+      {
+       "x": 39,
+       "y": 66,
+       "w": 20,
+       "h": 7.5
+      }
+     ]
     }
    ],
    "stoerer": [
     {
      "name": "Geldbeutel†",
-     "x": 32,
-     "y": 50,
-     "r": 6
+     "x": 65.5,
+     "y": 67.0,
+     "r": 5.5,
+     "flaechen": [
+      {
+       "x": 60,
+       "y": 63,
+       "w": 11,
+       "h": 8
+      }
+     ]
     }
    ],
    "freiflaechen": [],
@@ -76,5 +130,5 @@
   "titel": "Schokolade zum Trinken",
   "text": "Schokolade war früher ein Getränk. Die Azteken und Maya in Amerika kannten sie zuerst. Spanier brachten sie nach Europa. Tafeln gibt es erst seit dem 19. Jahrhundert."
  },
- "bildLoesung": "buecher/robinson/bilder/rc09_02b_der-neue-hund.svg"
+ "bildLoesung": "buecher/robinson/bilder/rc09_02b_der-neue-hund.webp"
 }

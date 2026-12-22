@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Das grüne Tal",
  "buch": "Robinson Crusoe (Daniel Defoe)",
- "bild": "buecher/robinson/bilder/rc06_01_das-gruene-tal.svg",
+ "bild": "buecher/robinson/bilder/rc06_01_das-gruene-tal.webp",
  "szene": "Zehn Monate ist Robinson schon hier und kennt kaum mehr als den Strand. Im Juli wandert er los. Von der kleinen Bucht aus folgt er dem Bach aufwärts. Zuerst kommen Wiesen, dann Wald. Dort wachsen Melonen, und Weinreben ranken sich voller reifer Trauben von Baum zu Baum! Er schläft auf einem Baum und geht am nächsten Tag weiter. Am Ende des Tals entspringt eine Quelle. Alles blüht wie in einem Garten. Dort stehen Kokospalmen, Orangen- und Zitronenbäume.",
  "sternzeit": null,
  "schritte": [
@@ -98,5 +98,5 @@
   "titel": "Dem Bach folgen",
   "text": "Wer Trinkwasser braucht, sucht einen Bach. An seinem Ufer wachsen viele Pflanzen, und oben liegt oft die Quelle."
  },
- "bildLoesung": "buecher/robinson/bilder/rc06_01b_die-laube.svg"
+ "bildLoesung": "buecher/robinson/bilder/rc06_01b_die-laube.webp"
 }

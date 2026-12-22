@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Vater und Sohn",
  "buch": "Robinson Crusoe (Daniel Defoe)",
- "bild": "buecher/robinson/bilder/rc10_05_vater-und-sohn.svg",
+ "bild": "buecher/robinson/bilder/rc10_05_vater-und-sohn.webp",
  "szene": "Robinson springt in ein Boot, das am Strand liegt. Darin liegt noch ein Gefangener, ein alter Mann, gefesselt und halb tot. „Freitag, sag ihm, dass er frei ist!“ Freitag beugt sich über ihn und starrt ihn an. Dann küsst und umarmt er ihn, weint, lacht, singt und tanzt! Er bringt lange kein Wort heraus. Endlich sagt er: „Das ist mein Vater!“ Er reibt ihm die kalten Arme und Füße warm. Er gibt ihm das ganze Brot und isst selbst nichts. Dann rennt er wie der Wind nach Hause und holt Wasser.",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Freudentränen",
   "text": "Bei sehr starken Gefühlen können wir gleichzeitig lachen und weinen. Weinen hilft dem Körper, sich wieder zu beruhigen, vermuten Forscher."
  },
- "bildLoesung": "buecher/robinson/bilder/rc10_05b_zu-viert-am-tisch.svg"
+ "bildLoesung": "buecher/robinson/bilder/rc10_05b_zu-viert-am-tisch.webp"
 }

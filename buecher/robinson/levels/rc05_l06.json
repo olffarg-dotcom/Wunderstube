@@ -5,7 +5,7 @@
  "level": 6,
  "titel": "Tabak, Rum und die Bibel",
  "buch": "Robinson Crusoe (Daniel Defoe)",
- "bild": "buecher/robinson/bilder/rc05_06_tabak-rum-und-die-bibel.svg",
+ "bild": "buecher/robinson/bilder/rc05_06_tabak-rum-und-die-bibel.webp",
  "szene": "Robinson sucht nach einer Medizin. In Brasilien hatte man Tabak gegen fast jede Krankheit genommen. In einer Kiste findet er Tabak und eine Bibel. Er probiert den Tabak auf drei Arten: Er kaut ein Blatt, er atmet den Rauch ein, und er legt etwas davon in Rum. Zwischendurch schlägt er die Bibel irgendwo auf. Dort steht: „Rufe mich an in der Not.“ Vor dem Einschlafen kniet er nieder und betet. Dann trinkt er den bitteren Rum und schläft bis zum nächsten Nachmittag.",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Tabak ist keine Medizin",
   "text": "Früher hielten viele Ärzte Tabak für heilsam. Heute weiß man: Er ist giftig und macht krank. Alkohol hilft auch nicht gegen Fieber."
  },
- "bildLoesung": "buecher/robinson/bilder/rc05_06b_es-geht-besser.svg"
+ "bildLoesung": "buecher/robinson/bilder/rc05_06b_es-geht-besser.webp"
 }

@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Kleider aus Fell",
  "buch": "Robinson Crusoe (Daniel Defoe)",
- "bild": "buecher/robinson/bilder/rc07_04_kleider-aus-fell.svg",
+ "bild": "buecher/robinson/bilder/rc07_04_kleider-aus-fell.webp",
  "szene": "Robinsons Kleider sind nur noch Lumpen. Nackt mag er nicht gehen, denn die Sonne brennt. Also näht er sich etwas aus Ziegenfellen: zuerst eine hohe Mütze, dann eine Jacke und eine weite, kurze Hose. Das Fell kommt nach außen, so läuft der Regen ab. Am Gürtel hängen eine kleine Säge und ein Beil, auf dem Rücken trägt er einen Korb. Am schwierigsten ist der Sonnenschirm. Nach vielen Versuchen kann er ihn sogar zusammenklappen! Robinson muss lachen: So sollte er mal durch York spazieren!",
  "sternzeit": null,
  "schritte": [
@@ -16,37 +16,77 @@
     {
      "id": "z1",
      "name": "Hohe Fellmütze",
-     "x": 50,
-     "y": 20,
-     "r": 9
+     "x": 50.0,
+     "y": 6.0,
+     "r": 10.7,
+     "flaechen": [
+      {
+       "x": 39,
+       "y": 0,
+       "w": 22,
+       "h": 12
+      }
+     ]
     },
     {
      "id": "z2",
      "name": "Sonnenschirm",
-     "x": 74,
-     "y": 14,
-     "r": 13
+     "x": 80.8,
+     "y": 10.5,
+     "r": 18.7,
+     "flaechen": [
+      {
+       "x": 61.5,
+       "y": 0,
+       "w": 38.5,
+       "h": 21
+      }
+     ]
     },
     {
      "id": "z3",
      "name": "Kleine Säge am Gürtel",
-     "x": 38,
-     "y": 56,
-     "r": 7
+     "x": 62.0,
+     "y": 55.0,
+     "r": 7.0,
+     "flaechen": [
+      {
+       "x": 55,
+       "y": 48.5,
+       "w": 14,
+       "h": 13.0
+      }
+     ]
     },
     {
      "id": "z4",
      "name": "Korb auf dem Rücken",
-     "x": 72,
-     "y": 42,
-     "r": 10
+     "x": 80.0,
+     "y": 33.2,
+     "r": 11.0,
+     "flaechen": [
+      {
+       "x": 69,
+       "y": 21.5,
+       "w": 22,
+       "h": 23.5
+      }
+     ]
     },
     {
      "id": "z5",
      "name": "Weite Fellhose",
-     "x": 50,
-     "y": 68,
-     "r": 11
+     "x": 53.5,
+     "y": 70.5,
+     "r": 15.1,
+     "flaechen": [
+      {
+       "x": 31,
+       "y": 62,
+       "w": 45,
+       "h": 17
+      }
+     ]
     }
    ],
    "stoerer": [],
@@ -69,5 +109,5 @@
   "titel": "Fell als Regenschutz",
   "text": "Tierhaare sind leicht fettig. Darum perlt Wasser an vielen Fellen ab."
  },
- "bildLoesung": "buecher/robinson/bilder/rc07_04b_der-koenig-beim-essen.svg"
+ "bildLoesung": "buecher/robinson/bilder/rc07_04b_der-koenig-beim-essen.webp"
 }

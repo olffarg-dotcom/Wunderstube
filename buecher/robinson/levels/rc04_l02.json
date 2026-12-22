@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Das Floß",
  "buch": "Robinson Crusoe (Daniel Defoe)",
- "bild": "buecher/robinson/bilder/rc04_02_das-floss.svg",
+ "bild": "buecher/robinson/bilder/rc04_02_das-floss.webp",
  "szene": "Wer kein Boot hat, baut sich eins. Robinson wirft große Hölzer über Bord und bindet jedes an ein Seil, damit es nicht wegtreibt. Dann klettert er hinab und verschnürt sie zu einem Floß. Quer darüber legt er Bretter. Jetzt trägt es ihn, aber noch keine schwere Last. Also sägt er einen Mast in drei Stücke und macht das Floß damit stärker. Zuletzt lässt er drei leere Matrosenkisten hinunter und füllt die erste mit Essen: Brot, Reis, Käse und getrocknetes Ziegenfleisch.",
  "sternzeit": null,
  "schritte": [
@@ -79,5 +79,5 @@
   "titel": "Warum Holz schwimmt",
   "text": "Holz ist leichter als die gleiche Menge Wasser. Viele Stämme zusammen tragen darum auch schwere Kisten."
  },
- "bildLoesung": "buecher/robinson/bilder/rc04_02b_die-zimmermannskiste.svg"
+ "bildLoesung": "buecher/robinson/bilder/rc04_02b_die-zimmermannskiste.webp"
 }

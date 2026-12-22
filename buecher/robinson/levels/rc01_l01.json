@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Der Rat des Vaters",
  "buch": "Robinson Crusoe (Daniel Defoe)",
- "bild": "buecher/robinson/bilder/rc01_01_der-rat-des-vaters.svg",
+ "bild": "buecher/robinson/bilder/rc01_01_der-rat-des-vaters.webp",
  "szene": "York in England, um 1650. Robinson Crusoe soll Jurist werden, aber er will nur eines: zur See fahren. Sein Vater hat Gicht und kann das Zimmer nicht verlassen. Er lässt Robinson zu sich rufen. „Bleib hier“, bittet er. „Du bist nicht arm und nicht reich. Wer in der Mitte lebt, dem geht es am besten. Sogar Könige haben das schon beneidet.“ Dann denkt er an Robinsons Bruder, der im Krieg gefallen ist. Er weint so sehr, dass er nicht weitersprechen kann.",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Gicht",
   "text": "Eine Krankheit, bei der die Gelenke stark schmerzen, oft zuerst am großen Zeh."
  },
- "bildLoesung": "buecher/robinson/bilder/rc01_01b_freie-fahrt.svg"
+ "bildLoesung": "buecher/robinson/bilder/rc01_01b_freie-fahrt.webp"
 }

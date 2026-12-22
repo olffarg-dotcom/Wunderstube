@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Wölfe in den Pyrenäen",
  "buch": "Robinson Crusoe (Daniel Defoe)",
- "bild": "buecher/robinson/bilder/rc12_03_woelfe-in-den-pyrenaeen.svg",
+ "bild": "buecher/robinson/bilder/rc12_03_woelfe-in-den-pyrenaeen.webp",
  "szene": "Die Sonne geht unter. Die Reiter überqueren eine Ebene, da heulen Wölfe! Ein Rudel kommt von links, eines von hinten, eines steht vorn am Weg. Robinson entdeckt gefällte Bäume am Waldrand. „Dorthin!“, ruft er. Die Stämme schützen sie wie eine Mauer. Robinson lässt Pulver auf das Holz streuen und zündet es an. Ein greller Blitz! Die Wölfe weichen zurück. Alle schreien, so laut sie können, und die Tiere fliehen. Jetzt nichts wie los, durch den Hohlweg und weiter ins Dorf!",
  "sternzeit": null,
  "schritte": [
@@ -111,5 +111,5 @@
   "titel": "Der echte Robinson",
   "text": "Der Seemann Alexander Selkirk lebte von 1704 bis 1709 allein auf einer Insel vor Chile. Seine Geschichte könnte Defoe angeregt haben. Die Insel heißt heute Robinson Crusoe."
  },
- "bildLoesung": "buecher/robinson/bilder/rc12_03b_wieder-auf-der-insel.svg"
+ "bildLoesung": "buecher/robinson/bilder/rc12_03b_wieder-auf-der-insel.webp"
 }

@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Bedingungen des Kapitäns",
  "buch": "Robinson Crusoe (Daniel Defoe)",
- "bild": "buecher/robinson/bilder/rc11_02_bedingungen-des-kapitaens.svg",
+ "bild": "buecher/robinson/bilder/rc11_02_bedingungen-des-kapitaens.webp",
  "szene": "In der Mittagshitze schlafen die Seeleute im Wald. Die drei Gefangenen sitzen allein unter einem großen Baum. Robinson tritt vor sie. Sie erschrecken: Ist das ein Mensch oder ein Engel? „Ein Engel hätte bessere Kleider an“, sagt Robinson. Einer der drei ist der Kapitän. Seine eigenen Leute haben ihm das Schiff weggenommen! Robinson will helfen, aber er stellt zwei Bedingungen. Erstens: Auf der Insel gilt, was Robinson sagt. Zweitens: Der Kapitän bringt ihn und Freitag umsonst nach England. Der Kapitän verspricht alles.",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Meuterei",
   "text": "So heißt es, wenn eine Mannschaft ihrem Kapitän nicht mehr gehorcht und das Schiff übernimmt. Darauf stand früher oft die Todesstrafe."
  },
- "bildLoesung": "buecher/robinson/bilder/rc11_02b_gaeste-in-der-festung.svg"
+ "bildLoesung": "buecher/robinson/bilder/rc11_02b_gaeste-in-der-festung.webp"
 }

@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Das Schiff sinkt vor Yarmouth",
  "buch": "Robinson Crusoe (Daniel Defoe)",
- "bild": "buecher/robinson/bilder/rc01_03_das-schiff-sinkt.svg",
+ "bild": "buecher/robinson/bilder/rc01_03_das-schiff-sinkt.webp",
  "szene": "Vor Yarmouth muss das Schiff ankern und auf Wind warten. Da bricht ein Sturm los, so schlimm, dass selbst die Seeleute Angst bekommen. Zuerst lässt der Kapitän die Masten kappen, damit das Schiff nicht umschlägt. Mitten in der Nacht ruft ein Matrose: „Wir haben ein Leck!“ Nun müssen alle an die Pumpen, auch Robinson. Das Wasser steigt trotzdem. Der Kapitän lässt Notschüsse abfeuern. Endlich wagt sich ein kleines Boot heran. Die Matrosen werfen ihm ein Seil mit einer Boje zu.",
  "sternzeit": null,
  "schritte": [
@@ -79,5 +79,5 @@
   "titel": "Masten kappen",
   "text": "Im schweren Sturm hackte man Masten ab. Ohne sie bietet das Schiff dem Wind weniger Angriffsfläche und schwankt weniger."
  },
- "bildLoesung": "buecher/robinson/bilder/rc01_03b_am-strand.svg"
+ "bildLoesung": "buecher/robinson/bilder/rc01_03b_am-strand.webp"
 }

@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Eine Reise mit schlechtem Zweck",
  "buch": "Robinson Crusoe (Daniel Defoe)",
- "bild": "buecher/robinson/bilder/rc03_03_das-angebot.svg",
+ "bild": "buecher/robinson/bilder/rc03_03_das-angebot.webp",
  "szene": "Drei Pflanzer besuchen Robinson. Sie machen ihm heimlich ein Angebot. Er soll mit einem Schiff nach Guinea in Afrika fahren. Dort will man Menschen gegen Glasperlen, Messer und Beile eintauschen und als Sklaven nach Brasilien bringen. Offen dürfen die Pflanzer das nicht, denn der König erlaubt diesen Handel nur wenigen. Robinson hat Geld und eine gute Pflanzung. Er braucht diese Reise nicht. Trotzdem sagt er ja. Vorher schreibt er noch sein Testament: Der portugiesische Kapitän soll alles erben.",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Sklavenhandel",
   "text": "Vom 16. bis ins 19. Jahrhundert verschleppten europäische Händler über zwölf Millionen Menschen aus Afrika nach Amerika. Fast zwei Millionen starben schon auf den Schiffen. Es war eines der größten Verbrechen der Geschichte."
  },
- "bildLoesung": "buecher/robinson/bilder/rc03_03b_an-bord.svg"
+ "bildLoesung": "buecher/robinson/bilder/rc03_03b_an-bord.webp"
 }

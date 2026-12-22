@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Xury bleibt an Bord",
  "buch": "Robinson Crusoe (Daniel Defoe)",
- "bild": "buecher/robinson/bilder/rc02_03_xury-bleibt-an-bord.svg",
+ "bild": "buecher/robinson/bilder/rc02_03_xury-bleibt-an-bord.webp",
  "szene": "Weit draußen gibt Robinson dem Jungen Xury das Steuer. Dann stößt er Muley ins Wasser! Muley schwimmt gut und will zurück ins Boot. Robinson holt ein Gewehr. „Ich tue dir nichts“, ruft er. „Die See ist ruhig, schwimm an Land! Aber komm nicht näher.“ Muley kehrt um. Nun sieht Robinson Xury an und droht auch ihm: Wenn er ihm nicht Treue schwört, muss er ebenfalls ins Wasser. Xury lächelt und verspricht, überallhin mitzukommen. Solange Muley sie sehen kann, steuert Robinson aufs hohe Meer, als wolle er nach Gibraltar. Als es dämmert, dreht er nach Süden.",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Meerenge von Gibraltar",
   "text": "Die schmale Durchfahrt zwischen Spanien und Marokko verbindet das Mittelmeer mit dem Atlantik. An der engsten Stelle ist sie nur etwa 14 Kilometer breit."
  },
- "bildLoesung": "buecher/robinson/bilder/rc02_03b_nach-sueden.svg"
+ "bildLoesung": "buecher/robinson/bilder/rc02_03b_nach-sueden.webp"
 }

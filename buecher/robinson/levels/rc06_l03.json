@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Regenzeit und Trockenzeit",
  "buch": "Robinson Crusoe (Daniel Defoe)",
- "bild": "buecher/robinson/bilder/rc06_03_regenzeit-und-trockenzeit.svg",
+ "bild": "buecher/robinson/bilder/rc06_03_regenzeit-und-trockenzeit.webp",
  "szene": "Robinson sät sein kostbares Korn, und nichts geht auf. Er hat zur falschen Zeit gesät! Nun beobachtet er das Wetter genau. Auf der Insel gibt es keinen Sommer und keinen Winter. Es gibt Regenzeit und Trockenzeit, jede zweimal im Jahr. Im März und im September regnet es viel. Dann muss das Korn schon in der Erde sein, und Robinson flicht drinnen Körbe. Im Juni und im Dezember ist es trocken. Dann wandert er über die Insel.",
  "sternzeit": null,
  "schritte": [
@@ -96,5 +96,5 @@
   "titel": "Jahreszeiten in den Tropen",
   "text": "Nahe am Äquator ist es das ganze Jahr warm. Statt Sommer und Winter wechseln sich oft nasse und trockene Monate ab."
  },
- "bildLoesung": "buecher/robinson/bilder/rc06_03b_die-hecke-waechst.svg"
+ "bildLoesung": "buecher/robinson/bilder/rc06_03b_die-hecke-waechst.webp"
 }

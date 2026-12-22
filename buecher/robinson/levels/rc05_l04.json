@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Das Wrack bewegt sich",
  "buch": "Robinson Crusoe (Daniel Defoe)",
- "bild": "buecher/robinson/bilder/rc05_04_das-wrack-bewegt-sich.svg",
+ "bild": "buecher/robinson/bilder/rc05_04_das-wrack-bewegt-sich.webp",
  "szene": "Nach Beben und Sturm sieht Robinson am Strand ein Fass und Trümmer vom Schiff. Er schaut hinaus und reibt sich die Augen. Das Wrack hat sich bewegt! Das Vorderteil steckte tief im Sand, nun ragt es sechs Fuß höher heraus. Das hintere Ende ist abgerissen und liegt umgekippt auf der Seite. Und wo früher tiefes Wasser war, liegt jetzt ein Sandhügel. Bei Ebbe kann Robinson zu Fuß zum Schiff gehen! Mit Säge und Brecheisen macht er sich an die Arbeit.",
  "sternzeit": null,
  "schritte": [
@@ -16,37 +16,77 @@
     {
      "id": "z1",
      "name": "Hoch ragendes Vorderteil",
-     "x": 34,
-     "y": 32,
-     "r": 13
+     "x": 27.0,
+     "y": 35.0,
+     "r": 23.0,
+     "flaechen": [
+      {
+       "x": 4,
+       "y": 17,
+       "w": 46,
+       "h": 36
+      }
+     ]
     },
     {
      "id": "z2",
      "name": "Umgekipptes hinteres Ende",
-     "x": 76,
-     "y": 40,
-     "r": 13
+     "x": 75.0,
+     "y": 56.0,
+     "r": 19.6,
+     "flaechen": [
+      {
+       "x": 50,
+       "y": 45,
+       "w": 50,
+       "h": 22
+      }
+     ]
     },
     {
      "id": "z3",
      "name": "Sandhügel",
-     "x": 54,
-     "y": 56,
-     "r": 10
+     "x": 34.0,
+     "y": 61.2,
+     "r": 13.8,
+     "flaechen": [
+      {
+       "x": 19,
+       "y": 53.5,
+       "w": 30,
+       "h": 15.5
+      }
+     ]
     },
     {
      "id": "z4",
      "name": "Angeschwemmtes Fass",
-     "x": 26,
-     "y": 78,
-     "r": 9
+     "x": 22.2,
+     "y": 83.0,
+     "r": 14.2,
+     "flaechen": [
+      {
+       "x": 6,
+       "y": 75,
+       "w": 32.5,
+       "h": 16
+      }
+     ]
     },
     {
      "id": "z5",
      "name": "Brecheisen",
-     "x": 70,
-     "y": 84,
-     "r": 8
+     "x": 72.0,
+     "y": 91.2,
+     "r": 13.8,
+     "flaechen": [
+      {
+       "x": 48,
+       "y": 83.5,
+       "w": 48,
+       "h": 15.5
+      }
+     ]
     }
    ],
    "stoerer": [],
@@ -69,5 +109,5 @@
   "titel": "Fuß als Maß",
   "text": "Früher maß man mit dem Körper. Ein englischer Fuß sind etwa 30 Zentimeter. Sechs Fuß sind also rund 1,80 Meter."
  },
- "bildLoesung": "buecher/robinson/bilder/rc05_04b_die-schildkroete.svg"
+ "bildLoesung": "buecher/robinson/bilder/rc05_04b_die-schildkroete.webp"
 }

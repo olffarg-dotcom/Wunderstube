@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Umkehren oder weiter?",
  "buch": "Robinson Crusoe (Daniel Defoe)",
- "bild": "buecher/robinson/bilder/rc01_04_umkehren-oder-weiter.svg",
+ "bild": "buecher/robinson/bilder/rc01_04_umkehren-oder-weiter.webp",
  "szene": "Robinson ist gerettet. Und nun? Sein Verstand sagt: Fahr heim! Dafür spricht viel. Der Vater wäre glücklich. Schon zweimal war Robinson in einem Sturm in Gefahr. Und der Vater seines Freundes, dem das Schiff gehörte, warnt ihn: Er sei nicht zum Seemann bestimmt. Aber etwas zieht ihn fort. Er hat noch Geld in der Tasche. Er schämt sich, denn die Nachbarn würden ihn auslachen. Und die Angst vor dem Sturm verblasst mit jedem Tag.",
  "sternzeit": null,
  "schritte": [
@@ -96,5 +96,5 @@
   "titel": "Aberglaube auf See",
   "text": "Viele Seeleute glaubten, dass manche Menschen einem Schiff Unglück bringen."
  },
- "bildLoesung": "buecher/robinson/bilder/rc01_04b_london.svg"
+ "bildLoesung": "buecher/robinson/bilder/rc01_04b_london.webp"
 }

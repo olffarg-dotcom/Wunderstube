@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Das Schiff zurückgewinnen",
  "buch": "Robinson Crusoe (Daniel Defoe)",
- "bild": "buecher/robinson/bilder/rc11_05_das-schiff-zurueckgewinnen.svg",
+ "bild": "buecher/robinson/bilder/rc11_05_das-schiff-zurueckgewinnen.webp",
  "szene": "Zuerst stopfen die Männer das Loch in einem Boot. Dann rudern sie mit zwei Booten los. Um Mitternacht sind sie am Schiff. Ein Mann ruft hinauf: „Wir haben eure Freunde gefunden!“ So lenkt er die Wache ab. Währenddessen steigen die anderen leise an Bord und erobern das Deck. Danach schließen sie die Luken, damit von unten keiner heraufkommt. Zuletzt stürmen sie die Kajüte des falschen Kapitäns. Robinson wartet am Strand. Endlich hört er sieben Kanonenschüsse. Das ist das verabredete Zeichen: Das Schiff ist erobert!",
  "sternzeit": null,
  "schritte": [
@@ -148,5 +148,5 @@
   "titel": "Luke",
   "text": "So heißt eine Öffnung im Deck, durch die man ins Innere des Schiffes kommt. Bei Sturm wird sie fest verschlossen."
  },
- "bildLoesung": "buecher/robinson/bilder/rc11_05b_dort-liegt-euer-schiff.svg"
+ "bildLoesung": "buecher/robinson/bilder/rc11_05b_dort-liegt-euer-schiff.webp"
 }

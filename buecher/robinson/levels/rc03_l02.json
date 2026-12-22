@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Der Pflanzer",
  "buch": "Robinson Crusoe (Daniel Defoe)",
- "bild": "buecher/robinson/bilder/rc03_02_der-pflanzer.svg",
+ "bild": "buecher/robinson/bilder/rc03_02_der-pflanzer.webp",
  "szene": "In Brasilien wohnt Robinson zuerst bei einem Mann mit einer Zuckerplantage und lernt, wie Zucker gemacht wird. Dann kauft er selbst Land. Zwei Jahre lang wächst dort kaum mehr, als er zum Leben braucht. Erst im dritten Jahr pflanzt er Tabak. Danach lässt er sich Waren aus England schicken: Werkzeug, Eisen und Stoffe. Die Stoffe verkauft er für das Vierfache. Im nächsten Jahr erntet er fünfzig große Rollen Tabak. Robinson wird reich. Und genau jetzt wird er unruhig.",
  "sternzeit": null,
  "schritte": [
@@ -79,5 +79,5 @@
   "titel": "Zuckerrohr",
   "text": "Aus dem Saft des Rohrs wird durch langes Kochen Zucker. Die schwere Arbeit auf den Feldern in Brasilien mussten meist versklavte Menschen tun."
  },
- "bildLoesung": "buecher/robinson/bilder/rc03_02b_der-unruhige-blick.svg"
+ "bildLoesung": "buecher/robinson/bilder/rc03_02b_der-unruhige-blick.webp"
 }

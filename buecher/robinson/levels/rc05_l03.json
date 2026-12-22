@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Das Erdbeben",
  "buch": "Robinson Crusoe (Daniel Defoe)",
- "bild": "buecher/robinson/bilder/rc05_03_das-erdbeben.svg",
+ "bild": "buecher/robinson/bilder/rc05_03_das-erdbeben.webp",
  "szene": "Endlich ist der Zaun fertig. Am nächsten Tag arbeitet Robinson am Eingang seiner Höhle. Plötzlich kracht es! Erde stürzt von der Decke, zwei Stützpfähle brechen. Er rennt zur Leiter und klettert hinaus. Da bebt der Boden unter seinen Füßen. Dreimal kommt ein Stoß, immer etwa acht Minuten nach dem anderen. Vom Berg am Meer bricht ein riesiges Felsstück ab und stürzt donnernd ins Wasser. Robinson wird so übel, als wäre er seekrank.",
  "sternzeit": null,
  "schritte": [
@@ -41,5 +41,5 @@
   "titel": "Erdbeben",
   "text": "Die Erdkruste besteht aus großen Platten, die sich langsam bewegen. Verhaken sie sich und rutschen dann ruckartig weiter, bebt die Erde."
  },
- "bildLoesung": "buecher/robinson/bilder/rc05_03b_der-sturm-danach.svg"
+ "bildLoesung": "buecher/robinson/bilder/rc05_03b_der-sturm-danach.webp"
 }

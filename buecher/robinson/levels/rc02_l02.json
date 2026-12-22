@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Vorräte für die Flucht",
  "buch": "Robinson Crusoe (Daniel Defoe)",
- "bild": "buecher/robinson/bilder/rc02_02_vorraete-fuer-die-flucht.svg",
+ "bild": "buecher/robinson/bilder/rc02_02_vorraete-fuer-die-flucht.webp",
  "szene": "Robinson darf für seinen Herrn fischen fahren, in einem Boot mit kleiner Kajüte. Eines Tages sagen die Gäste des Herrn ab. Er soll nun mit dem Mauren Muley und dem Jungen Xury allein Fische fürs Abendessen holen. Jetzt oder nie! Mit Ausreden lässt er Muley Zwieback, Wasser, Pulver und Schrot an Bord bringen. „Wir wollen doch auch Vögel schießen!“ Einen Klumpen Wachs, Bindfaden, ein Beil, eine Säge und einen Hammer trägt Robinson heimlich selbst hinein.",
  "sternzeit": null,
  "schritte": [
@@ -96,5 +96,5 @@
   "titel": "Schiffszwieback",
   "text": "Zweimal gebackenes, steinhartes Brot. Es hielt monatelang, deshalb gab es ihn auf fast jedem Segelschiff."
  },
- "bildLoesung": "buecher/robinson/bilder/rc02_02b_weiter-hinaus.svg"
+ "bildLoesung": "buecher/robinson/bilder/rc02_02b_weiter-hinaus.webp"
 }

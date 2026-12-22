@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Die Rufe im Wald",
  "buch": "Robinson Crusoe (Daniel Defoe)",
- "bild": "buecher/robinson/bilder/rc11_03_die-rufe-im-wald.svg",
+ "bild": "buecher/robinson/bilder/rc11_03_die-rufe-im-wald.webp",
  "szene": "Ein zweites Boot kommt vom Schiff, mit zehn bewaffneten Männern. Sie suchen ihre Freunde. Das sind zu viele zum Kämpfen! Robinson hat eine Idee. Freitag und der Steuermann laufen nach Westen und rufen laut „Halloh!“. Die Seeleute antworten und rennen los. Eine Bucht versperrt ihnen den Weg, also setzen sie mit dem Boot hinüber. Zwei Mann bleiben dort. Die anderen folgen den Rufen zum ersten Hügel, dann zum zweiten und immer tiefer in den dichten Wald. In den Sumpf sollen sie nicht geraten!",
  "sternzeit": null,
  "schritte": [
@@ -99,5 +99,5 @@
   "titel": "Woher kommt das Geräusch?",
   "text": "Unsere Ohren hören einen Ton nicht genau gleichzeitig. Aus dem winzigen Unterschied errechnet das Gehirn die Richtung. Im Wald stören Bäume und Echo dabei."
  },
- "bildLoesung": "buecher/robinson/bilder/rc11_03b_hier-spukt-es.svg"
+ "bildLoesung": "buecher/robinson/bilder/rc11_03b_hier-spukt-es.webp"
 }

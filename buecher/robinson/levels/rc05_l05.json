@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Fieber",
  "buch": "Robinson Crusoe (Daniel Defoe)",
- "bild": "buecher/robinson/bilder/rc05_05_fieber.svg",
+ "bild": "buecher/robinson/bilder/rc05_05_fieber.webp",
  "szene": "Es regnet, und Robinson friert. Am nächsten Tag ist ihm elend. Dann kommen Kopfschmerzen und Fieber. Mal zittert er vor Kälte, mal glüht er. Einmal schleppt er sich hinaus, schießt eine Ziege und isst ein kleines Stück gebratenes Fleisch. Danach wird es noch schlimmer. Den ganzen Tag liegt er im Bett und hat furchtbaren Durst. Aber er ist zu schwach, um Wasser zu holen. Da schläft er ein und träumt: Ein Mann aus Feuer steigt aus einer schwarzen Wolke und hebt einen Speer gegen ihn.",
  "sternzeit": null,
  "schritte": [
@@ -79,5 +79,5 @@
   "titel": "Fieber",
   "text": "Bei Fieber wird der Körper wärmer, um Krankheitserreger zu bekämpfen. Man verliert viel Wasser, darum ist Trinken so wichtig. Welche Krankheit Robinson hatte, sagt das Buch nicht."
  },
- "bildLoesung": "buecher/robinson/bilder/rc05_05b_der-traum.svg"
+ "bildLoesung": "buecher/robinson/bilder/rc05_05b_der-traum.webp"
 }

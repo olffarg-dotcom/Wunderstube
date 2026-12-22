@@ -107,5 +107,20 @@ T[12, 3] = [kurs('Bring die Reiter sicher ins Dorf.', 7, 10, [(5, 0, 'Ebene'), (
   3, '† Reitet dicht unter dem ersten Rudel hindurch. Die beiden anderen lassen außen eine Lücke.', FREI)]
 
 # ---------------------------------------------------------------- Suchbilder: Tippflächen nach den fertigen Bildern (Rechtecke x0, y0, x1, y1 in %)
-FLAECHEN = {}
+FLAECHEN = {
+ (2, 4): ([('Schlafender Löwe', (53, 46, 82, 58), (79, 42.5, 100, 52)), ('Tatze über der Schnauze', (83, 52.2, 100, 58.5)), ('Schatten des Hügelvorsprungs', (52, 21, 100, 42)),
+           ('Wasserkrug', (53, 82.5, 72, 100)), ('Anker', (8, 80, 42, 98.5))], []),
+ (4, 1): ([('Herabhängendes Seil', (85, 41, 96, 61)), ('Hoch aufragendes hinteres Ende', (9, 25, 31, 51)), ('Kleider am Strand', (37, 82, 100, 100)), ('Kasten mit Zwieback', (49, 38.5, 68, 50))], []),
+ (5, 4): ([('Hoch ragendes Vorderteil', (4, 17, 50, 53)), ('Umgekipptes hinteres Ende', (50, 45, 100, 67)), ('Sandhügel', (19, 53.5, 49, 69)),
+           ('Angeschwemmtes Fass', (6, 75, 38.5, 91)), ('Brecheisen', (48, 83.5, 96, 99))], []),
+ (6, 5): ([('Papagei', (75, 7, 95, 22), (90, 22, 99, 28)), ('Schildkröte', (0, 78, 27, 88)), ('Land am Horizont', (67, 24.5, 88, 32)), ('Ziegenlamm', (0, 62, 26, 76)), ('Hund', (62, 62, 96, 91))], []),
+ (7, 4): ([('Hohe Fellmütze', (39, 0, 61, 12)), ('Sonnenschirm', (61.5, 0, 100, 21)), ('Kleine Säge am Gürtel', (55, 48.5, 69, 61.5)), ('Korb auf dem Rücken', (69, 21.5, 91, 45)),
+           ('Weite Fellhose', (31, 62, 76, 79))], []),
+ (8, 1): ([('Zehen im Abdruck', (8, 89, 33, 99)), ('Ferse im Abdruck', (37, 82.5, 58, 91)), ('Hügel zum Ausschauhalten', (0, 7, 38, 29)), ('Robinsons Boot', (8, 29.5, 36, 38.5)),
+           ('Busch, der wie ein Mann aussieht', (84.5, 21, 100, 51))], []),
+ (9, 2): ([('Hungriger Hund', (66, 51, 100, 60), (78, 60, 100, 72)), ('Feuerschaufel', (50, 73, 74, 94.5)), ('Messingkessel', (19, 76, 48, 91)), ('Schokoladentopf', (82, 86.5, 99, 100)), ('Hemden', (39, 66, 59, 73.5))],
+          [('Geldbeutel†', (60, 63, 71, 71))]),
+ (11, 1): ([('Englisches Schiff vor Anker', (50, 3, 100, 35)), ('Drei Gefangene', (12, 62.5, 44, 80)), ('Flehende Hände', (37, 57.5, 49, 62.4)),
+           ('Boot auf dem Trockenen', (51, 60.2, 93, 68), (51, 47.5, 86, 53), (90, 47.5, 100, 60)), ('Schlafende Männer im Boot', (57, 53.2, 89.8, 60))], []),
+}
 for nr, (ziele, stoerer) in FLAECHEN.items(): tippflaechen(dict(schritte=T[nr]), ziele, stoerer)

@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Ein sicherer Platz",
  "buch": "Robinson Crusoe (Daniel Defoe)",
- "bild": "buecher/robinson/bilder/rc04_05_ein-sicherer-platz.svg",
+ "bild": "buecher/robinson/bilder/rc04_05_ein-sicherer-platz.webp",
  "szene": "Der Boden am Strand ist sumpfig. Hier kann Robinson nicht bleiben. Er überlegt, was sein Zuhause braucht: frisches Wasser, Schatten, Schutz vor Feinden und einen Blick aufs Meer, falls ein Schiff kommt. An einem Hügel findet er eine kleine Wiese vor einer steilen Felswand. Dort baut er sein Zelt. Rundherum schlägt er im Halbkreis zwei Reihen spitzer Pfähle ein. Eine Tür lässt er weg. Er steigt mit einer Leiter über den Zaun und zieht sie hinter sich hoch.",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Palisade",
   "text": "Ein Zaun aus dicken, oben zugespitzten Pfählen, die eng nebeneinander im Boden stecken. Schon die Römer schützten so ihre Lager."
  },
- "bildLoesung": "buecher/robinson/bilder/rc04_05b_der-blitz.svg"
+ "bildLoesung": "buecher/robinson/bilder/rc04_05b_der-blitz.webp"
 }

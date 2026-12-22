@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Eine einzige Spur",
  "buch": "Robinson Crusoe (Daniel Defoe)",
- "bild": "buecher/robinson/bilder/rc08_01_eine-einzige-spur.svg",
+ "bild": "buecher/robinson/bilder/rc08_01_eine-einzige-spur.webp",
  "szene": "Es ist Mittag. Robinson geht zu seinem Boot, wie so oft. Plötzlich bleibt er stehen, als hätte ihn der Donner getroffen. Im Sand ist ein Abdruck, der Abdruck eines nackten Fußes! Man sieht genau die Zehen und die Ferse. Er lauscht. Nichts. Er steigt auf einen Hügel und schaut aufs Meer. Kein Boot, kein Mensch. Er läuft den Strand auf und ab. Es gibt keine zweite Spur, nur diese eine. Da rennt er nach Hause, und jeder Busch sieht aus wie ein Mann.",
  "sternzeit": null,
  "schritte": [
@@ -16,37 +16,77 @@
     {
      "id": "z1",
      "name": "Zehen im Abdruck",
-     "x": 40,
-     "y": 70,
-     "r": 6
+     "x": 20.5,
+     "y": 94.0,
+     "r": 8.9,
+     "flaechen": [
+      {
+       "x": 8,
+       "y": 89,
+       "w": 25,
+       "h": 10
+      }
+     ]
     },
     {
      "id": "z2",
      "name": "Ferse im Abdruck",
-     "x": 44,
-     "y": 86,
-     "r": 6
+     "x": 47.5,
+     "y": 86.8,
+     "r": 7.6,
+     "flaechen": [
+      {
+       "x": 37,
+       "y": 82.5,
+       "w": 21,
+       "h": 8.5
+      }
+     ]
     },
     {
      "id": "z3",
      "name": "Hügel zum Ausschauhalten",
-     "x": 80,
-     "y": 24,
-     "r": 12
+     "x": 19.0,
+     "y": 18.0,
+     "r": 19.0,
+     "flaechen": [
+      {
+       "x": 0,
+       "y": 7,
+       "w": 38,
+       "h": 22
+      }
+     ]
     },
     {
      "id": "z4",
      "name": "Robinsons Boot",
-     "x": 24,
-     "y": 36,
-     "r": 10
+     "x": 22.0,
+     "y": 34.0,
+     "r": 8.0,
+     "flaechen": [
+      {
+       "x": 8,
+       "y": 29.5,
+       "w": 28,
+       "h": 9.0
+      }
+     ]
     },
     {
      "id": "z5",
      "name": "Busch, der wie ein Mann aussieht",
-     "x": 78,
-     "y": 48,
-     "r": 9
+     "x": 92.2,
+     "y": 36.0,
+     "r": 7.8,
+     "flaechen": [
+      {
+       "x": 84.5,
+       "y": 21,
+       "w": 15.5,
+       "h": 30
+      }
+     ]
     }
    ],
    "stoerer": [],
@@ -69,5 +109,5 @@
   "titel": "Spuren lesen",
   "text": "Ein Fußabdruck verrät viel: wie groß jemand ist, wohin er ging und ob er rannte. Bei Flut verschwindet er in Minuten."
  },
- "bildLoesung": "buecher/robinson/bilder/rc08_01b_die-schlaflose-nacht.svg"
+ "bildLoesung": "buecher/robinson/bilder/rc08_01b_die-schlaflose-nacht.webp"
 }

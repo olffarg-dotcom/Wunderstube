@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Die Rettung",
  "buch": "Robinson Crusoe (Daniel Defoe)",
- "bild": "buecher/robinson/bilder/rc09_04_die-rettung.svg",
+ "bild": "buecher/robinson/bilder/rc09_04_die-rettung.webp",
  "szene": "Fünf Boote liegen am Strand! Durchs Fernrohr sieht Robinson viele Krieger und einen Gefangenen. Plötzlich rennt der Gefangene los, über den Strand, genau auf die Festung zu. Drei Krieger verfolgen ihn. Er springt in die Bucht und schwimmt mit schnellen Zügen hindurch. Einer der Krieger kann nicht schwimmen und kehrt um. Die beiden anderen sind viel langsamer. „Jetzt!“, denkt Robinson. Er steigt die Leitern hinab und nimmt eine Abkürzung den Hügel hinunter. Er muss zwischen den Flüchtling und die Verfolger kommen!",
  "sternzeit": null,
  "schritte": [
@@ -99,5 +99,5 @@
   "titel": "Zeichensprache ohne Worte",
   "text": "Ein Lächeln versteht man auf der ganzen Welt. Andere Zeichen bedeuten je nach Land etwas anderes, zum Beispiel Kopfnicken."
  },
- "bildLoesung": "buecher/robinson/bilder/rc09_04b_robinson-winkt.svg"
+ "bildLoesung": "buecher/robinson/bilder/rc09_04b_robinson-winkt.webp"
 }

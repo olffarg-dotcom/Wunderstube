@@ -71,6 +71,8 @@ SONDER = {
  '03_01': 'No people recognisable in detail.', '03_01b': 'The captain from the reference is dignified. The boy looks serious; a sad, thoughtful farewell. Robinson wears a plain light tunic and trousers.',
  '03_02': 'Only Robinson works in the field.', '03_03': 'Only four men in the room. No enslaved people shown.', '03_05b': 'No bodies on the beach, only the hats, the cap and the shoes.',
  '04_01': 'He swims in his breeches. The ship lies close, large and slanting, its bow low in front, its stern high.', '04_02': 'He wears breeches and shirt, waist-deep in water.',
+ '04_04': 'Robinson is completely alone in the whole picture: exactly one single man stands on the raft and steers with a pole, there are no other people anywhere.',
+ '06_01': 'Robinson is a tiny lone figure in the foreground. The sea is completely empty: no ship, no boat, no sail anywhere in the picture.',
  '04_03': 'Interior of a slanting ship cabin.', '05_01': 'The marks on the post are only plain notches, no writing.', '05_05b': 'Dreamlike, solemn, not gory. The fiery figure has no clear face.',
  '05_04': 'No person in the picture. The crowbar is large and lies alone on the sand.', '06_04b': 'The boy is about ten years old with brown hair, clothes of about 1640.', '06_05': 'The turtle, the lamb and the dog are well apart from each other.',
  '07_03b': 'Robinson is bareheaded or wears the goatskin cap.', '07_04': 'The small saw hangs clearly visible at the front of the belt, the basket is visible beside the shoulder, the umbrella is closed or open in one raised hand, away from the cap.',
@@ -115,6 +117,7 @@ print('- Rahmen englisch, Motiv deutsch wörtlich aus der **Bild:**-Zeile des Dr
 print('- Dateinamen: `rcNN_MM_…` (Kapitel, Level), Lösungsbild mit `b`; Ordner buecher/robinson/bilder/.')
 print('- Für Kinder: keine Toten, kein Blut, keine Knochen am Strand, keine Pfeifen, keine toten Tiere.')
 print('- Freitag, sein Vater, Xury und Muley mit Würde, auf Augenhöhe, keine Klischees. Sklavenhandel wird nicht abgebildet.')
+print('- Schiffe am Horizont, die die KI ungefragt ergänzt hat, wurden in 16 Bildern nachträglich herausretuschiert (Robinson ist allein auf der Insel).')
 print('- Referenzbilder zuerst erzeugen.\n')
 print('## 1. Referenzen\n')
 for k in REF:

@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "In die Bucht",
  "buch": "Robinson Crusoe (Daniel Defoe)",
- "bild": "buecher/robinson/bilder/rc04_04_in-die-bucht.svg",
+ "bild": "buecher/robinson/bilder/rc04_04_in-die-bucht.webp",
  "szene": "Zurück zum ersten Floß: Vollbeladen treibt es mit der Flut auf das Land zu. Robinson hat nur ein zerbrochenes Ruder. Nach einer Weile bemerkt er eine Strömung. Sie führt zu einer kleinen Flussmündung. Da stößt das Floß auf eine flache Stelle und kippt! Robinson stemmt sich gegen die Kisten und hält sie fest, eine halbe Stunde lang. Endlich hebt die Flut das Floß wieder an. Er steuert in die Mündung hinein, und rechts findet er eine kleine Bucht.",
  "sternzeit": null,
  "schritte": [
@@ -93,5 +93,5 @@
   "titel": "Mit der Flut fahren",
   "text": "Früher warteten Seeleute oft auf die Flut. Sie trägt Schiffe ganz ohne Wind in Flussmündungen und Häfen hinein."
  },
- "bildLoesung": "buecher/robinson/bilder/rc04_04b_eine-insel.svg"
+ "bildLoesung": "buecher/robinson/bilder/rc04_04b_eine-insel.webp"
 }

@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "In der Strömung",
  "buch": "Robinson Crusoe (Daniel Defoe)",
- "bild": "buecher/robinson/bilder/rc07_05_in-der-stroemung.svg",
+ "bild": "buecher/robinson/bilder/rc07_05_in-der-stroemung.webp",
  "szene": "Robinson segelt mit dem kleinen Boot um die Insel. Weit draußen liegt eine Felsenspitze. Kaum ist er daran vorbei, packt ihn eine Strömung und reißt ihn aufs offene Meer! Rudern hilft nicht. Die Insel wird kleiner und kleiner. Mittags kommt endlich Wind auf. Er setzt das Segel und hält nach Norden. Da wird das Wasser klar. Ein Strudel an den Felsen fließt zurück und trägt ihn auf die Insel zu. Zwischen den Strömungen liegt stilles Wasser. Von dort segelt er in eine kleine Bucht.",
  "sternzeit": null,
  "schritte": [
@@ -111,5 +111,5 @@
   "titel": "Raus aus der Strömung",
   "text": "Wird man beim Schwimmen hinausgezogen, soll man nicht dagegen ankämpfen. Besser ist es, seitlich herauszuschwimmen und um Hilfe zu rufen."
  },
- "bildLoesung": "buecher/robinson/bilder/rc07_05b_gerettet.svg"
+ "bildLoesung": "buecher/robinson/bilder/rc07_05b_gerettet.webp"
 }

@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Ein Name und die ersten Worte",
  "buch": "Robinson Crusoe (Daniel Defoe)",
- "bild": "buecher/robinson/bilder/rc09_05_ein-name-und-die-ersten-worte.svg",
+ "bild": "buecher/robinson/bilder/rc09_05_ein-name-und-die-ersten-worte.webp",
  "szene": "In der Höhle gibt Robinson dem jungen Mann Brot, Rosinen und Wasser. Danach schläft der Fremde tief und fest. Als er aufwacht, läuft er zu Robinson, der gerade die Ziegen melkt. Nun bekommt er einen Namen. Heute ist Freitag, also nennt Robinson ihn Freitag. Dann lernt Freitag seine ersten Wörter: „Herr“, „ja“ und „nein“. Danach tunken beide Brot in Milch. Freitag nickt, das schmeckt ihm! Am nächsten Tag näht Robinson ihm eine Jacke und eine Mütze. Freitag ist stolz.",
  "sternzeit": null,
  "schritte": [
@@ -88,5 +88,5 @@
   "titel": "Wie hieß Freitag wirklich?",
   "text": "Das erfahren wir nie. Robinson fragt nicht danach. Er gibt ihm einen neuen Namen und lässt sich „Herr“ nennen. Defoe fand das um 1719 normal. Heute wissen wir: Jeder Mensch hat ein Recht auf seinen eigenen Namen, und niemand gehört einem anderen."
  },
- "bildLoesung": "buecher/robinson/bilder/rc09_05b_die-neuen-kleider.svg"
+ "bildLoesung": "buecher/robinson/bilder/rc09_05b_die-neuen-kleider.webp"
 }

@@ -5,7 +5,7 @@
  "level": 6,
  "titel": "„Armer Robin Crusoe“",
  "buch": "Robinson Crusoe (Daniel Defoe)",
- "bild": "buecher/robinson/bilder/rc07_06_armer-robin-crusoe.svg",
+ "bild": "buecher/robinson/bilder/rc07_06_armer-robin-crusoe.webp",
  "szene": "Robinson ist den ganzen Tag gerudert und gelaufen. Endlich erreicht er seine Laube, klettert über den Zaun und schläft im Schatten ein. Da ruft eine Stimme: „Robin! Robin Crusoe! Armer Robin Crusoe! Wo bist du gewesen?“ Er fährt hoch vor Schreck. Seit Jahren hat kein Mensch seinen Namen gesagt! Dann sieht er ihn: Auf der Hecke sitzt Pol, sein Papagei. Robinson hat ihm diese Worte selbst beigebracht. Aber wie kommt Pol hierher? Er ruft ihn, und Pol fliegt ihm auf den Daumen.",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Die Stimme der Papageien",
   "text": "Papageien haben keine Stimmbänder. Sie erzeugen Töne in einem Organ tief in der Luftröhre und formen sie mit der Zunge."
  },
- "bildLoesung": "buecher/robinson/bilder/rc07_06b_pol-auf-dem-daumen.svg"
+ "bildLoesung": "buecher/robinson/bilder/rc07_06b_pol-auf-dem-daumen.webp"
 }

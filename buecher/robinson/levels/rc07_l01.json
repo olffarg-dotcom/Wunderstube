@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Der erste feste Topf",
  "buch": "Robinson Crusoe (Daniel Defoe)",
- "bild": "buecher/robinson/bilder/rc07_01_der-erste-feste-topf.svg",
+ "bild": "buecher/robinson/bilder/rc07_01_der-erste-feste-topf.webp",
  "szene": "Robinson formt Töpfe aus Ton. Die Sonne trocknet sie, aber Suppe kann er darin nicht kochen. Eines Tages findet er in seinem Feuer eine Scherbe. Sie ist steinhart und rot wie ein Ziegel! Also probiert er es. Er stapelt Töpfe aufeinander und legt Holz ringsum. Er zündet es an, bis die Töpfe glühen. Fünf bis sechs Stunden lässt er sie in der Hitze. Dann macht er das Feuer ganz langsam kleiner und wacht die ganze Nacht. Am Morgen sind die Töpfe hart. Nun kann er Suppe kochen!",
  "sternzeit": null,
  "schritte": [
@@ -79,5 +79,5 @@
   "titel": "Ton und Feuer",
   "text": "Getrockneter Ton wird in Wasser wieder weich. Erst ab etwa 600 Grad verändert er sich für immer und bleibt hart."
  },
- "bildLoesung": "buecher/robinson/bilder/rc07_01b_die-erste-suppe.svg"
+ "bildLoesung": "buecher/robinson/bilder/rc07_01b_die-erste-suppe.webp"
 }

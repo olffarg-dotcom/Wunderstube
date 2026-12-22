@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Der erste Sturm",
  "buch": "Robinson Crusoe (Daniel Defoe)",
- "bild": "buecher/robinson/bilder/rc01_02_der-erste-sturm.svg",
+ "bild": "buecher/robinson/bilder/rc01_02_der-erste-sturm.webp",
  "szene": "Kaum ist das Schiff auf dem Meer, erhebt sich der Wind. Robinson ist noch nie zur See gefahren. Ihm ist schlecht, und er hat furchtbare Angst. Zum ersten Mal denkt er daran, dass er seinen Eltern einfach davongelaufen ist. Jede Welle hebt das Schiff hoch, dann stürzt es tief ins Wellental. „Wenn ich je wieder an Land komme“, schwört er, „gehe ich heim zu meinem Vater!“",
  "sternzeit": null,
  "schritte": [
@@ -41,5 +41,5 @@
   "titel": "Seekrankheit",
   "text": "Sie entsteht, wenn Augen und Gleichgewichtssinn dem Gehirn Verschiedenes melden. Der Blick auf den Horizont hilft vielen."
  },
- "bildLoesung": "buecher/robinson/bilder/rc01_02b_glatte-see.svg"
+ "bildLoesung": "buecher/robinson/bilder/rc01_02b_glatte-see.webp"
 }
