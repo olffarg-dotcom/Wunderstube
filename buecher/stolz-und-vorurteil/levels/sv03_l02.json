@@ -1,0 +1,100 @@
+{
+ "id": "sv03_l02",
+ "kapitel": 3,
+ "kapitelTitel": "Mr. Collins und Mr. Wickham",
+ "level": 2,
+ "titel": "Wer erbt Longbourn?",
+ "buch": "Stolz und Vorurteil (Jane Austen)",
+ "bild": "buecher/stolz-und-vorurteil/bilder/sv03_02_wer-erbt-longbourn.webp",
+ "szene": "Wenn Mr. Bennet einmal stirbt, bekommen seine fünf Töchter das Haus nicht. So ist es seit langem festgelegt: Nur ein Mann darf Longbourn erben. Einen Sohn gibt es nicht, also bekommt Mr. Collins alles. Mrs. Bennet findet das empörend. Doch Mr. Collins hat eine Idee. Er sucht eine Frau! Heiratet er eine der Töchter, bleibt Longbourn in der Familie. Zuerst denkt er an Jane. „Jane ist wohl bald verlobt“, flüstert Mrs. Bennet. Mr. Collins überlegt nicht lange. Dann nimmt er eben Elizabeth.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Was ist festgelegt, und was hat Mr. Collins vor?",
+   "tafeln": [
+    {
+     "id": "t1",
+     "name": "So ist es festgelegt"
+    },
+    {
+     "id": "t2",
+     "name": "Das hat Mr. Collins vor"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Nur ein Mann darf erben",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Die Töchter bekommen das Haus nicht",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Longbourn geht an den Vetter",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Eine der Töchter heiraten",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Longbourn in der Familie halten",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Elizabeth statt Jane nehmen",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 4,
+   "tipps": [
+    "† Festgelegt ist, wer das Haus bekommt. Der Rest ist die Idee von Mr. Collins."
+   ],
+   "notiz": "Mr. Bennet stellt seinen Vetter so vor: Er ist der, »der euch alle aus diesem Haus werfen kann, sobald es ihm beliebt, wenn ich tot bin«. Jane und Elizabeth wollten ihrer Mutter die Erbfolge schon oft erklären, doch »bei diesem Thema war Mrs. Bennet für Vernunftgründe unerreichbar«."
+  }
+ ],
+ "aufloesung": "Der Wechsel von Jane zu Elizabeth dauerte nicht länger, als Mrs. Bennet brauchte, um das Feuer zu schüren. Sie war begeistert. Gestern hatte sie den Vetter noch gehasst. Heute hoffte sie auf zwei Hochzeiten. Elizabeth ahnte von dem Plan nichts.",
+ "belohnung": {
+  "ep": 100,
+  "perlen": 10,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Nur für Männer",
+  "text": "In vielen englischen Familien war festgelegt, dass ein Gut immer ungeteilt an einen männlichen Erben ging. So blieb der Besitz groß. Für Töchter und Witwen war das bitter: Sie konnten ihr Zuhause verlieren."
+ },
+ "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv03_02b_am-kamin-getauscht.webp"
+}

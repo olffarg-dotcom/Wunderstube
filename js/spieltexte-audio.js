@@ -7,6 +7,7 @@ window.WUNDERSTUBE_SPIELTEXTE = {
  "Geschichten und Quellen": "audio/spiel/geschichten-und-quellen.m4a",
  "Danke": "audio/spiel/danke.m4a",
  "Hinweis zu den Geschichten": "audio/spiel/hinweis-zu-den-geschichten.m4a",
+ "Impressum": "audio/spiel/impressum.m4a",
  "Datenschutz": "audio/spiel/datenschutz.m4a",
  "Probe": "audio/spiel/probe.m4a"
 };

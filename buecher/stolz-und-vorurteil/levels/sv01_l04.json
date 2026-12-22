@@ -1,0 +1,125 @@
+{
+ "id": "sv01_l04",
+ "kapitel": 1,
+ "kapitelTitel": "Ein reicher Nachbar",
+ "level": 4,
+ "titel": "Der Ball in Meryton",
+ "buch": "Stolz und Vorurteil (Jane Austen)",
+ "bild": "buecher/stolz-und-vorurteil/bilder/sv01_04_ball-in-meryton.webp",
+ "szene": "Der Saal in Meryton ist voll. Kerzen leuchten, Geigen spielen, alle drehen die Köpfe zur Tür. Da kommt Mr. Bingley! Er lacht und fordert sofort jemanden zum Tanz auf. Neben ihm gehen seine zwei Schwestern in feinen Kleidern. Und dann ist da noch sein Freund, Mr. Darcy: groß, schön und doppelt so reich. „Zehntausend im Jahr!“, flüstern die Leute. Aber Mr. Darcy tanzt kaum. Mit ernstem Gesicht steht er am Rand. Mr. Bingley tanzt mit Jane, und Elizabeth sitzt auf einem Stuhl, weil es zu wenige Herren gibt.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Finde fünf Dinge im Ballsaal.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "Geiger",
+     "x": 12.5,
+     "y": 36.0,
+     "r": 12.5,
+     "flaechen": [
+      {
+       "x": 0,
+       "y": 22,
+       "w": 25,
+       "h": 28
+      }
+     ]
+    },
+    {
+     "id": "z2",
+     "name": "Mr. Bingley tanzt mit Jane",
+     "x": 45.0,
+     "y": 50.5,
+     "r": 18.0,
+     "flaechen": [
+      {
+       "x": 27,
+       "y": 28,
+       "w": 36,
+       "h": 45
+      }
+     ]
+    },
+    {
+     "id": "z3",
+     "name": "Zwei Schwestern in feinen Kleidern",
+     "x": 69.5,
+     "y": 69.0,
+     "r": 9.5,
+     "flaechen": [
+      {
+       "x": 60,
+       "y": 40,
+       "w": 19,
+       "h": 58
+      },
+      {
+       "x": 79,
+       "y": 43,
+       "w": 21,
+       "h": 57
+      }
+     ]
+    },
+    {
+     "id": "z4",
+     "name": "Mr. Darcy am Rand",
+     "x": 86.0,
+     "y": 34.5,
+     "r": 7.0,
+     "flaechen": [
+      {
+       "x": 79,
+       "y": 27,
+       "w": 14,
+       "h": 15
+      }
+     ]
+    },
+    {
+     "id": "z5",
+     "name": "Elizabeth auf dem Stuhl",
+     "x": 13.5,
+     "y": 76.0,
+     "r": 13.5,
+     "flaechen": [
+      {
+       "x": 0,
+       "y": 52,
+       "w": 27,
+       "h": 48
+      },
+      {
+       "x": 27,
+       "y": 76,
+       "w": 22,
+       "h": 24
+      }
+     ]
+    }
+   ],
+   "stoerer": [],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Hier ist nichts Gesuchtes.",
+   "tipps": [
+    "† Mr. Darcy steht am Rand und tanzt nicht. Elizabeth sitzt."
+   ],
+   "notiz": "Eben noch fanden alle Mr. Darcy schöner als Mr. Bingley, »bis sein Benehmen Anstoß erregte und das Blatt sich wendete«. Nun war er »der stolzeste, unangenehmste Mensch der Welt«. Ob ein Abend für so ein Urteil reicht?"
+  }
+ ],
+ "aufloesung": "Mr. Bingley tanzte jeden Tanz und mochte alle. Mr. Darcy tanzte nur zweimal, und nur mit den Schwestern seines Freundes. Bald stand das Urteil im Saal fest: der eine reizend, der andere unerträglich stolz. Nach einem einzigen Abend war man sich da ganz sicher.",
+ "belohnung": {
+  "ep": 110,
+  "perlen": 11,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Tanzen im Doppelpack",
+  "text": "Auf dem Ball tanzte man immer zwei Tänze hintereinander mit derselben Person. Das dauerte etwa eine halbe Stunde. Wer jemanden ein zweites Mal aufforderte, zeigte allen, dass er ihn mochte. Mr. Bingley tut es bei Jane."
+ },
+ "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv01_04b_zweimal-mit-jane.webp"
+}

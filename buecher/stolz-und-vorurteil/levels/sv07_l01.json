@@ -1,0 +1,45 @@
+{
+ "id": "sv07_l01",
+ "kapitel": 7,
+ "kapitelTitel": "Der Brief",
+ "level": 1,
+ "titel": "Ein unerwarteter Besucher",
+ "buch": "Stolz und Vorurteil (Jane Austen)",
+ "bild": "buecher/stolz-und-vorurteil/bilder/sv07_01_ein-unerwarteter-besucher.webp",
+ "szene": "Elizabeth ist allein im Pfarrhaus. Da klingelt es. Der Oberst? Nein, Mr. Darcy! Hastig fragt er, ob es ihr besser geht. Dann benimmt er sich höchst sonderbar. Erst setzt er sich hin. Dann steht er wieder auf. Dann läuft er im Zimmer umher. Dann bleibt er am Kamin stehen. Elizabeth ist überrascht, sagt aber kein Wort. Es ist so still, dass man die Uhr ticken hört†. Was will er nur? Und warum ist er so aufgeregt?",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "abfolge",
+   "aufgabe": "Merke dir, was Mr. Darcy tut.",
+   "bewegungen": [
+    "Hinsetzen",
+    "Aufstehen",
+    "Umhergehen",
+    "Stehen bleiben"
+   ],
+   "runden": [
+    2,
+    3,
+    4
+   ],
+   "anzeigeMs": 1600,
+   "tipps": [
+    "† Sprich leise mit: hin, auf, umher, stehen."
+   ],
+   "wort": "Bilder",
+   "notiz": "»Vergeblich habe ich gekämpft. Es geht nicht. Meine Gefühle lassen sich nicht unterdrücken«, sagt Mr. Darcy. »Elizabeths Erstaunen war nicht zu beschreiben.« Damit hatte sie als Letztes gerechnet. Und du?"
+  }
+ ],
+ "aufloesung": "Minutenlang schwieg er. Dann kam er erregt auf Elizabeth zu. „Vergeblich habe ich gekämpft“, sagte er. „Sie müssen mir erlauben, Ihnen zu sagen, wie glühend ich Sie bewundere und liebe.“ Elizabeth starrte ihn an. Sie wurde rot. Sie glaubte, sich verhört zu haben.",
+ "belohnung": {
+  "ep": 100,
+  "perlen": 10,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Spuren von früher",
+  "text": "Mr. Darcy traf Elizabeth auffallend oft im Park, er kam ständig zu Besuch und saß dann schweigend da. Charlotte hat längst vermutet, dass er verliebt ist. Elizabeth lachte darüber. Das steht so im Buch."
+ },
+ "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv07_01b_er-gesteht-seine-liebe.webp"
+}

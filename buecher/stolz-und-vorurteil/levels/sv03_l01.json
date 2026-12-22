@@ -1,0 +1,85 @@
+{
+ "id": "sv03_l01",
+ "kapitel": 3,
+ "kapitelTitel": "Mr. Collins und Mr. Wickham",
+ "level": 1,
+ "titel": "Ein sonderbarer Brief",
+ "buch": "Stolz und Vorurteil (Jane Austen)",
+ "bild": "buecher/stolz-und-vorurteil/bilder/sv03_01_ein-sonderbarer-brief.webp",
+ "szene": "„Heute kommt ein Gast“, sagt Mr. Bennet beim Frühstück. Er liest einen Brief vor. Der ist von Mr. Collins, einem Vetter, den noch niemand gesehen hat. Mr. Collins ist Pfarrer. In langen, feierlichen Sätzen lobt er seine Gönnerin, die reiche Lady Catherine de Bourgh. Er will sich mit der Familie versöhnen und reicht ihr einen Ölzweig, das Zeichen des Friedens. „Ob er ein vernünftiger Mann ist, Papa?“, fragt Elizabeth. „Nein, mein Kind“, sagt Mr. Bennet und reibt sich die Hände. „Ich hoffe auf das genaue Gegenteil!“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Wer kommt da zu Besuch?",
+   "frage": "Was ist Mr. Collins von Beruf?",
+   "optionen": [
+    {
+     "text": "Pfarrer",
+     "richtig": true
+    },
+    {
+     "text": "Offizier"
+    },
+    {
+     "text": "Gärtner"
+    }
+   ],
+   "tipps": [
+    "† In der Szene steht sein Beruf. Er hat mit der Kirche zu tun."
+   ],
+   "notiz": "Elizabeth staunt über den Brief: »Sein Stil hat etwas sehr Schwülstiges.« Ihr Vater findet darin »eine Mischung aus Unterwürfigkeit und Selbstgefälligkeit, die viel verspricht«. Schwülstig heißt: viele große Worte und wenig dahinter."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Wer kommt da zu Besuch?",
+   "frage": "Wen lobt er in seinem Brief?",
+   "optionen": [
+    {
+     "text": "Lady Catherine de Bourgh",
+     "richtig": true
+    },
+    {
+     "text": "Mr. Bingley"
+    },
+    {
+     "text": "die Königin"
+    }
+   ],
+   "tipps": [
+    "† Sie ist reich und seine Gönnerin."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Wer kommt da zu Besuch?",
+   "frage": "Was erhofft sich Mr. Bennet von dem Gast?",
+   "optionen": [
+    {
+     "text": "etwas zum Lachen",
+     "richtig": true
+    },
+    {
+     "text": "viel Geld"
+    },
+    {
+     "text": "einen neuen Lehrer für Mary"
+    }
+   ],
+   "tipps": [
+    "† Mr. Bennet hofft, dass der Gast gerade nicht vernünftig ist."
+   ]
+  }
+ ],
+ "aufloesung": "Punkt vier Uhr stand Mr. Collins vor der Tür: groß, steif und feierlich. Er lobte die Töchter, das Esszimmer und jeden Stuhl. Beim Essen verriet er, dass er sich seine Komplimente manchmal vorher ausdachte. Mr. Bennet verzog keine Miene. Sein Vetter war so albern, wie er gehofft hatte.",
+ "belohnung": {
+  "ep": 100,
+  "perlen": 10,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Der Ölzweig",
+  "text": "In der Bibel bringt eine Taube Noah nach der großen Flut ein Blatt vom Ölbaum. Seitdem ist der Ölzweig ein Zeichen für Frieden. Wer jemandem den Ölzweig reicht, will einen Streit beenden."
+ },
+ "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv03_01b_mr-collins-verneigt-sich.webp"
+}

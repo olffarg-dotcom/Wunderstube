@@ -1,0 +1,85 @@
+{
+ "id": "sv06_l04",
+ "kapitel": 6,
+ "kapitelTitel": "Bei Lady Catherine",
+ "level": 4,
+ "titel": "Am Klavier",
+ "buch": "Stolz und Vorurteil (Jane Austen)",
+ "bild": "buecher/stolz-und-vorurteil/bilder/sv06_04_am-klavier.webp",
+ "szene": "Zu Ostern kommen Lady Catherines Neffen nach Rosings: Mr. Darcy und sein Vetter Oberst Fitzwilliam. Der Oberst ist fröhlich und plaudert gern. Er bittet Elizabeth, Klavier zu spielen. Da stellt sich Mr. Darcy genau vor sie hin. „Sie wollen mich wohl einschüchtern?“, fragt sie. „Mein Mut wächst nur davon.“ Dann erzählt sie dem Oberst, dass Mr. Darcy auf dem Ball nur vier Tänze getanzt hat. „Ich kann mit Fremden nicht gut reden“, sagt Mr. Darcy. „Und ich nicht gut Klavier spielen“, sagt Elizabeth. „Weil ich nicht übe.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was geschieht am Klavier?",
+   "frage": "Wer bittet Elizabeth ans Klavier?",
+   "optionen": [
+    {
+     "text": "Oberst Fitzwilliam",
+     "richtig": true
+    },
+    {
+     "text": "Mr. Collins"
+    },
+    {
+     "text": "Lady Catherine"
+    }
+   ],
+   "tipps": [
+    "† Er ist fröhlich, plaudert gern und ist Mr. Darcys Vetter."
+   ],
+   "notiz": "»Mein Mut wächst jedes Mal, wenn man versucht, mich einzuschüchtern«, sagt Elizabeth. Und als Mr. Darcy behauptet, er habe auf dem Ball niemanden gekannt, spottet sie: »Wahr; und in einem Ballsaal kann man ja nie jemandem vorgestellt werden.«"
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was geschieht am Klavier?",
+   "frage": "Was wirft sie Mr. Darcy vor?",
+   "optionen": [
+    {
+     "text": "Er hat nur vier Tänze getanzt",
+     "richtig": true
+    },
+    {
+     "text": "Er hat falsch gesungen"
+    },
+    {
+     "text": "Er ist zu spät gekommen"
+    }
+   ],
+   "tipps": [
+    "† Auf dem Ball gab es viele Tänze. Wie oft hat er mitgemacht?"
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was geschieht am Klavier?",
+   "frage": "Was will sie ihm mit dem Klavier sagen?",
+   "optionen": [
+    {
+     "text": "Wer etwas nicht übt, kann es auch nicht",
+     "richtig": true
+    },
+    {
+     "text": "Musik ist Zeitverschwendung"
+    },
+    {
+     "text": "Er soll selbst spielen"
+    }
+   ],
+   "tipps": [
+    "† Sie übt nicht Klavier. Und was übt Mr. Darcy nicht?"
+   ]
+  }
+ ],
+ "aufloesung": "Mr. Darcy lächelte. „Sie haben vollkommen recht“, sagte er. „Wir spielen beide nicht vor Fremden.“ Da rief Lady Catherine herüber, was es dort zu reden gebe. Elizabeth spielte schnell weiter. Warum schaute Mr. Darcy sie nur so oft an? Wahrscheinlich gefiel ihm wieder etwas nicht.",
+ "belohnung": {
+  "ep": 110,
+  "perlen": 11,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Schüchtern oder stolz?",
+  "text": "Mr. Darcy sagt, ihm fehle die Gabe, leicht mit Fremden zu reden. Elizabeth meint, so etwas könne man üben wie ein Klavierstück. Beide haben ein wenig recht. Dass er schüchtern sein könnte, daran hat sie noch nie gedacht†."
+ },
+ "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv06_04b_wir-spielen-beide-nicht.webp"
+}

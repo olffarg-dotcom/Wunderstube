@@ -1,0 +1,45 @@
+{
+ "id": "sv09_l03",
+ "kapitel": 9,
+ "kapitelTitel": "Pemberley",
+ "level": 3,
+ "titel": "Plötzlich steht er da",
+ "buch": "Stolz und Vorurteil (Jane Austen)",
+ "bild": "buecher/stolz-und-vorurteil/bilder/sv09_03_ploetzlich-steht-er-da.webp",
+ "szene": "Auf dem Rasen dreht sich Elizabeth noch einmal zum Haus um. Da kommt jemand um die Ecke. Mr. Darcy! Er sollte doch erst morgen kommen! Beide werden rot. Erst schaut sie weg. Dann schaut er weg. Dann schauen sich beide an. Dann gucken beide auf den Boden. Er fragt höflich, wie es ihrer Familie geht. Kurz darauf fragt er es noch einmal. Dann weiß er gar nichts mehr zu sagen, verbeugt sich und geht. „Ach, wäre ich nur nicht hergekommen!“, denkt Elizabeth.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "abfolge",
+   "aufgabe": "Merke dir die verlegenen Blicke.",
+   "bewegungen": [
+    "Sie schaut weg",
+    "Er schaut weg",
+    "Beide schauen sich an",
+    "Beide schauen zu Boden"
+   ],
+   "runden": [
+    2,
+    3,
+    4
+   ],
+   "anzeigeMs": 1600,
+   "tipps": [
+    "† Erst sie, dann er, dann beide."
+   ],
+   "wort": "Blicke",
+   "notiz": "»Sofort trafen sich ihre Augen, und beiden stieg die tiefste Röte in die Wangen.« Später fragt sich Elizabeth: ›Warum ist er so verändert? Woher kann das kommen?‹"
+  }
+ ],
+ "aufloesung": "Bald darauf kam er wieder und ging mit ihnen am Bach entlang. Er bat Elizabeth, ihm Onkel und Tante vorzustellen. Und er war freundlich zu ihnen! Er lud den Onkel sogar zum Angeln ein. Elizabeth traute ihren Augen nicht. War das derselbe Mann, der über ihre Familie die Nase gerümpft hatte?",
+ "belohnung": {
+  "ep": 110,
+  "perlen": 11,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Angeln als Freundschaft",
+  "text": "Fischen durfte in einem Parkbach nur, wem es der Besitzer erlaubte. Mr. Gardiner ist Kaufmann in London. Dass Mr. Darcy ihm Angelgerät und die besten Stellen anbietet, ist darum mehr als höflich."
+ },
+ "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv09_03b_spaziergang-am-bach.webp"
+}

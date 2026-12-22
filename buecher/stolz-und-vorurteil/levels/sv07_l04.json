@@ -1,0 +1,160 @@
+{
+ "id": "sv07_l04",
+ "kapitel": 7,
+ "kapitelTitel": "Der Brief",
+ "level": 4,
+ "titel": "Zweimal gelesen",
+ "buch": "Stolz und Vorurteil (Jane Austen)",
+ "bild": "buecher/stolz-und-vorurteil/bilder/sv07_04_zweimal-gelesen.webp",
+ "szene": "Beim zweiten Lesen prüft Elizabeth jedes Wort. Mr. Wickham hatte ihr nie erzählt, dass er dreitausend Pfund bekam. Er prahlte, er habe keine Angst vor Mr. Darcy, blieb dem Ball aber fern. Er versprach, nie schlecht über Mr. Darcy zu reden, und tat es überall, sobald der fort war. Und Mr. Darcy? Seine Freunde achten ihn. Sein Vetter, der Oberst, kann alles bezeugen. Liebevoll spricht er von seiner Schwester. Warum hat Elizabeth das nicht gesehen? Weil der eine ihr schmeichelte. Und weil der andere sie kränkte.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Prüfe die Tatsachen wie Elizabeth.",
+   "tafeln": [
+    {
+     "id": "t1",
+     "name": "Spricht gegen Wickham"
+    },
+    {
+     "id": "t2",
+     "name": "Spricht für Darcy"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Er verschwieg die dreitausend Pfund",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Er blieb dem Ball fern",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Er redete doch schlecht über den anderen",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Seine Freunde achten ihn",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Der Oberst kann alles bezeugen",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Er spricht liebevoll von seiner Schwester",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 3,
+   "tipps": [
+    "† Wer hat etwas verschwiegen? Und wer hat Zeugen?"
+   ],
+   "notiz": "»Weder an Darcy noch an Wickham konnte sie denken, ohne zu fühlen, dass sie blind, parteiisch, voreingenommen und töricht gewesen war.« Das ist der wichtigste Augenblick im ganzen Buch†."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Warum hat sie sich so geirrt?",
+   "frage": "Warum glaubte Elizabeth Mr. Wickham so schnell?",
+   "optionen": [
+    {
+     "text": "Er schmeichelte ihr",
+     "richtig": true
+    },
+    {
+     "text": "Er zeigte ihr Beweise"
+    },
+    {
+     "text": "Jane hat ihr dazu geraten"
+    }
+   ],
+   "tipps": [
+    "† Der eine war sehr nett zu ihr."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Warum hat sie sich so geirrt?",
+   "frage": "Warum dachte sie schlecht über Mr. Darcy?",
+   "optionen": [
+    {
+     "text": "Er hatte sie gekränkt",
+     "richtig": true
+    },
+    {
+     "text": "Er hatte gestohlen"
+    },
+    {
+     "text": "Sie kannte ihn schon als Kind"
+    }
+   ],
+   "tipps": [
+    "† Denk an den ersten Ball in Meryton."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Warum hat sie sich so geirrt?",
+   "frage": "Wer kann bestätigen, was im Brief steht?",
+   "optionen": [
+    {
+     "text": "Oberst Fitzwilliam",
+     "richtig": true
+    },
+    {
+     "text": "Mr. Collins"
+    },
+    {
+     "text": "Lydia"
+    }
+   ],
+   "tipps": [
+    "† Er ist der Vetter von Mr. Darcy."
+   ]
+  }
+ ],
+ "aufloesung": "Elizabeth schämte sich. Sie hatte alles vor Augen gehabt und nichts gesehen. Immer war sie so stolz auf ihre Menschenkenntnis gewesen! Über Janes Gutmütigkeit hatte sie sogar gelacht. Und dabei hatte sie selbst nur geglaubt, was sie glauben wollte.",
+ "belohnung": {
+  "ep": 110,
+  "perlen": 11,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Vorurteil",
+  "text": "Ein Vorurteil ist ein Urteil, das man fällt, bevor man genug weiß. Es fühlt sich an wie Wissen. Dagegen hilft nur, was Elizabeth tut: noch einmal hinschauen und nach Beweisen fragen."
+ },
+ "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv07_04b_die-gedanken-kippen.webp"
+}

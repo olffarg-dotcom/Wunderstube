@@ -1,0 +1,45 @@
+{
+ "id": "sv11_l04",
+ "kapitel": 11,
+ "kapitelTitel": "Wer hat geholfen?",
+ "level": 4,
+ "titel": "Fünf Minuten allein",
+ "buch": "Stolz und Vorurteil (Jane Austen)",
+ "bild": "buecher/stolz-und-vorurteil/bilder/sv11_04_fuenf-minuten-allein.webp",
+ "szene": "Mr. Bingley kommt zum Abendessen. Mrs. Bennet hat einen Plan: Er soll mit Jane allein bleiben! Also zwinkert sie. Erst zwinkert sie Elizabeth zu. Dann zwinkert sie Kitty zu. Dann nickt sie zur Tür. Dann hustet sie laut†. „Was ist denn, Mama?“, fragt Kitty. „Warum zwinkern Sie immerzu?“ Mrs. Bennet hält still, aber nur fünf Minuten. Dann fängt sie wieder von vorne an. Jane wird rot. Elizabeth tut so, als sähe sie nichts.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "abfolge",
+   "aufgabe": "Merke dir Mrs. Bennets geheime Zeichen.",
+   "bewegungen": [
+    "Elizabeth zuzwinkern",
+    "Kitty zuzwinkern",
+    "Zur Tür nicken",
+    "Laut husten†"
+   ],
+   "runden": [
+    2,
+    3,
+    4
+   ],
+   "anzeigeMs": 1600,
+   "tipps": [
+    "† Erst zweimal zwinkern, dann nicken, dann husten."
+   ],
+   "wort": "Zeichen",
+   "notiz": "»Was ist denn, Mama? Warum zwinkern Sie mir immerzu zu? Was soll ich tun?«, fragt Kitty. »Nichts, Kind, nichts. Ich habe dir nicht zugezwinkert.«"
+  }
+ ],
+ "aufloesung": "Endlich holte sie Kitty aus dem Zimmer, und kurz darauf auch Elizabeth. Doch an diesem Abend geschah gar nichts. Mr. Bingley blieb nett und fröhlich und ging nach Hause. Am nächsten Morgen kam er wieder, um mit Mr. Bennet zu jagen. Mrs. Bennet gab nicht auf.",
+ "belohnung": {
+  "ep": 110,
+  "perlen": 11,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Allein im Zimmer",
+  "text": "Eine junge Dame und ein junger Mann durften nicht einfach allein sein. Das galt als unschicklich, außer wenn er um ihre Hand bitten wollte. Darum müssen alle anderen einen Vorwand finden."
+ },
+ "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv11_04b_kitty-wird-hinausgezogen.webp"
+}

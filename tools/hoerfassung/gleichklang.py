@@ -20,6 +20,8 @@ STIMME = 'Charon'
 ZEICHEN_JE_BATCH = 60000
 GRENZE_TON, GRENZE_TEMPO, RUNDEN = 0.10, 0.10, 2  # Silbersee 15.12.: bei 7/8 % wären 45 % Ausreißer, bei 10/10 % etwa 25 %
 LAUTHEIT = -19
+PREIS = 4.5 / 1e6  # $ je Audio-Token im Batch bis 31.12.2026, danach 9 $ je Million
+GRENZE_DOLLAR = float(os.environ.get('GRENZE_DOLLAR', 0))  # freigegebene Höchstsumme, 0 = ohne Grenze
 
 
 def tonhoehe(wav):
@@ -173,12 +175,21 @@ def main(quelle, ziel, arbeit, nur_messen=''):
         ton, tempo, beste, aus = bewerten(status)
         print(f'Ziel {ton:.0f} Hz, {tempo:.1f} Zeichen/s; Ausreißer nach Runde {runde - 1}: {len(aus)} von {len(status["stuecke"])}', flush=True)
         if not aus: break
+        if GRENZE_DOLLAR:  # nur so viel nachsprechen, wie die freigegebene Summe hergibt (25 Tokens/s, 10 % Reserve)
+            frei = GRENZE_DOLLAR / PREIS - status.get('tokens', 0); passt = []
+            for s in aus:
+                frei -= status['stuecke'][s]['zeichen'] / tempo * 25 * 1.1
+                if frei < 0: break
+                passt.append(s)
+            if len(passt) < len(aus): print(f'Kostengrenze {GRENZE_DOLLAR} $: nur {len(passt)} von {len(aus)} werden neu gesprochen', flush=True)
+            aus = passt
+            if not aus: break
         neu = [(f'{s}#{runde}', status['anfragen'][s]) for s in aus]
         senden_und_abholen(status, neu, statusdatei, roh, runde)
     ton, tempo, beste, aus = bewerten(status)
     print(f'Ende: Ziel {ton:.0f} Hz, {tempo:.1f} Zeichen/s, verbleibende Ausreißer {len(aus)}', flush=True)
     zusammensetzen(status, ziel, tempo, beste)
-    print(f'Tokens gesamt: {status.get("tokens", 0)} ≈ {status.get("tokens", 0) * 4.5 / 1e6:.2f} $', flush=True)
+    print(f'Tokens gesamt: {status.get("tokens", 0)} ≈ {status.get("tokens", 0) * PREIS:.2f} $', flush=True)
 
 
 if __name__ == '__main__':

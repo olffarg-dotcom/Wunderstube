@@ -1,0 +1,83 @@
+{
+ "id": "sv02_l01",
+ "kapitel": 2,
+ "kapitelTitel": "Zu Gast in Netherfield",
+ "level": 1,
+ "titel": "Jane reitet in den Regen",
+ "buch": "Stolz und Vorurteil (Jane Austen)",
+ "bild": "buecher/stolz-und-vorurteil/bilder/sv02_01_jane-im-regen.webp",
+ "szene": "Beim Frühstück kommt ein Diener mit einem Briefchen. Es ist von Caroline Bingley. Sie lädt Jane zum Essen nach Netherfield ein. „Kann ich den Wagen haben?“, fragt Jane. „Nein, mein Kind“, sagt Mrs. Bennet vergnügt, „du reitest! Es sieht nach Regen aus, und dann musst du über Nacht bleiben.“ Jane steigt aufs Pferd. Kaum ist sie fort, da regnet es in Strömen. Am nächsten Morgen kommt ein neuer Brief: Jane ist nass geworden und liegt krank in Netherfield. Mrs. Bennet findet ihren Plan trotzdem wunderbar.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Bringe Mrs. Bennets Plan in die richtige Reihenfolge.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Caroline lädt Jane ein"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Jane bittet um den Wagen"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Jane reitet los"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Es regnet in Strömen"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Ein Brief meldet, dass Jane krank ist"
+    }
+   ],
+   "minZuege": 5,
+   "zuglimitPuffer": 4,
+   "tipps": [
+    "† Es regnet erst, als Jane schon unterwegs ist. Der Brief kommt am nächsten Morgen."
+   ],
+   "notiz": "»Das war aber wirklich ein glücklicher Einfall von mir!«, sagt Mrs. Bennet mehr als einmal, »als wäre es allein ihr Verdienst, dass es regnete«. Mr. Bennet findet, sollte Jane sterben, dann geschehe das »bei der Jagd auf Mr. Bingley«."
+  }
+ ],
+ "aufloesung": "„An einer kleinen Erkältung stirbt man nicht“, sagte Mrs. Bennet. „Solange sie dortbleibt, ist alles in bester Ordnung.“ Elizabeth sah das anders. Sie machte sich Sorgen um ihre Schwester. Der Wagen war nicht zu haben, und reiten konnte sie nicht. Also zog sie feste Schuhe an.",
+ "belohnung": {
+  "ep": 100,
+  "perlen": 10,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Pferde sind knapp",
+  "text": "Die Pferde der Bennets ziehen die Kutsche und arbeiten auch auf dem Feld. Darum steht nicht immer ein Wagen bereit. Pferde und Kutschen waren teuer, und auf Kutschen musste man sogar Steuern zahlen."
+ },
+ "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv02_01b_elizabeth-bricht-auf.webp"
+}

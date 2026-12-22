@@ -1,0 +1,85 @@
+{
+ "id": "sv02_l03",
+ "kapitel": 2,
+ "kapitelTitel": "Zu Gast in Netherfield",
+ "level": 3,
+ "titel": "Was muss eine gebildete Dame können?",
+ "buch": "Stolz und Vorurteil (Jane Austen)",
+ "bild": "buecher/stolz-und-vorurteil/bilder/sv02_03_gebildete-dame.webp",
+ "szene": "Am Abend sitzen alle im Salon. „Junge Damen sind heute alle so gebildet“, sagt Mr. Bingley. „Alle bemalen Tischchen und knüpfen Geldbeutel!“ Mr. Darcy schüttelt den Kopf. Er kennt nur ein halbes Dutzend, die das Wort verdienen. Caroline stimmt ihm eifrig zu. Musik müsse eine Dame können, Zeichnen, Tanzen und Sprachen. „Und sie muss viel lesen“, sagt Mr. Darcy und schaut auf Elizabeths Buch. Elizabeth lacht. „Mich wundert nicht mehr, dass Sie nur sechs kennen“, sagt sie. „Mich wundert, dass Sie überhaupt eine kennen!“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Worüber reden sie im Salon?",
+   "frage": "Wie viele gebildete Damen kennt Mr. Darcy?",
+   "optionen": [
+    {
+     "text": "sechs",
+     "richtig": true
+    },
+    {
+     "text": "keine einzige"
+    },
+    {
+     "text": "mehr als hundert"
+    }
+   ],
+   "tipps": [
+    "† Ein halbes Dutzend: Wie viele sind das?"
+   ],
+   "notiz": "Caroline fragt, ob Elizabeths Augen Mr. Darcy nach dem Schlammlauf noch gefallen. »Keineswegs«, sagt er, »die Bewegung hatte sie noch leuchtender gemacht.« Elizabeth hört das nicht. Sie glaubt, dass er sie nicht leiden kann."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Worüber reden sie im Salon?",
+   "frage": "Was muss eine gebildete Dame nach Mr. Darcys Meinung vor allem?",
+   "optionen": [
+    {
+     "text": "viel lesen",
+     "richtig": true
+    },
+    {
+     "text": "gut kochen"
+    },
+    {
+     "text": "schnell reiten"
+    }
+   ],
+   "tipps": [
+    "† Mr. Darcy schaut dabei auf Elizabeths Buch."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Worüber reden sie im Salon?",
+   "frage": "Was meint Elizabeth mit ihrer Antwort?",
+   "optionen": [
+    {
+     "text": "So viel auf einmal kann niemand.",
+     "richtig": true
+    },
+    {
+     "text": "Sie kann das alles selbst."
+    },
+    {
+     "text": "Sechs sind viel zu wenig."
+    }
+   ],
+   "tipps": [
+    "† Musik, Zeichnen, Tanzen, Sprachen und viel lesen: Schafft das jemand alles?"
+   ]
+  }
+ ],
+ "aufloesung": "Kaum war Elizabeth aus der Tür, zog Caroline über sie her. Sie mache sich beliebt, indem sie andere Frauen schlechtmache, das sei ein billiger Trick. „Alles, was der List verwandt ist, ist verächtlich“, sagte Mr. Darcy. Dabei sah er Caroline an. Da wechselte sie lieber das Thema.",
+ "belohnung": {
+  "ep": 110,
+  "perlen": 11,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Mädchen und Schule",
+  "text": "Mädchen aus reichen Familien lernten Klavier, Zeichnen und Französisch. An eine Universität durften sie nicht. Mr. Darcy verlangt immerhin, dass eine Frau viel liest. Das sahen damals nicht alle so."
+ },
+ "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv02_03b_caroline-schweigt.webp"
+}

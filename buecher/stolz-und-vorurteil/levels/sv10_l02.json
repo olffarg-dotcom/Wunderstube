@@ -1,0 +1,85 @@
+{
+ "id": "sv10_l02",
+ "kapitel": 10,
+ "kapitelTitel": "Lydia ist fort",
+ "level": 2,
+ "titel": "Darcy hört zu",
+ "buch": "Stolz und Vorurteil (Jane Austen)",
+ "bild": "buecher/stolz-und-vorurteil/bilder/sv10_02_darcy-hoert-zu.webp",
+ "szene": "„Meine jüngste Schwester ist fort“, schluchzt Elizabeth. „Mit Mr. Wickham!“ Mr. Darcy steht starr da. „Ich hätte es verhindern können“, sagt sie. „Ich wusste, was er für ein Mensch ist, und habe es niemandem zu Hause erzählt.“ Mr. Darcy läuft mit finsterer Miene im Zimmer auf und ab. Er sagt fast nichts. Jetzt schämt er sich für mich, denkt Elizabeth. Jetzt ist alles aus. Ernst schaut er sie noch einmal an, dann geht er. Und erst jetzt weiß sie: Sie hätte ihn lieben können.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was denken die beiden?",
+   "frage": "Was wirft Elizabeth sich vor?",
+   "optionen": [
+    {
+     "text": "Sie hat zu Hause nichts von Mr. Wickham erzählt",
+     "richtig": true
+    },
+    {
+     "text": "Sie ist zu spät aufgestanden"
+    },
+    {
+     "text": "Sie hat Lydia den Hut geschenkt"
+    }
+   ],
+   "tipps": [
+    "† Elizabeth kannte die Wahrheit. Wem hat sie nichts gesagt?"
+   ],
+   "notiz": "»Hätte man seinen Charakter gekannt, dann hätte das nicht geschehen können«, klagt Elizabeth. Und der Erzähler sagt: »noch nie hatte sie so aufrichtig gefühlt, dass sie ihn hätte lieben können, wie jetzt, da alle Liebe vergeblich sein musste.«"
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was denken die beiden?",
+   "frage": "Wie verhält sich Mr. Darcy?",
+   "optionen": [
+    {
+     "text": "Er läuft mit finsterer Miene auf und ab",
+     "richtig": true
+    },
+    {
+     "text": "Er lacht sie aus"
+    },
+    {
+     "text": "Er schreibt sofort einen Brief"
+    }
+   ],
+   "tipps": [
+    "† Schau auf seine Füße und in sein Gesicht."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was denken die beiden?",
+   "frage": "Was glaubt Elizabeth über ihn?",
+   "optionen": [
+    {
+     "text": "Er will nichts mehr von ihr wissen",
+     "richtig": true
+    },
+    {
+     "text": "Er hat ihr nicht zugehört"
+    },
+    {
+     "text": "Er mag Mr. Wickham"
+    }
+   ],
+   "tipps": [
+    "† Sie glaubt, jetzt sei alles aus."
+   ]
+  }
+ ],
+ "aufloesung": "Eine Stunde später saßen Elizabeth, Onkel und Tante schon in der Kutsche. „Vielleicht heiraten sie doch noch“, sagte der Onkel unterwegs. Elizabeth schüttelte den Kopf. Mr. Wickham heiratete niemanden ohne Geld. Die ganze Fahrt über dachte sie: Hätte ich nur etwas gesagt!",
+ "belohnung": {
+  "ep": 100,
+  "perlen": 10,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Eine ganze Familie in Verruf",
+  "text": "Lief ein Mädchen damals mit einem Mann fort, ohne ihn zu heiraten, wollte kaum jemand mehr mit ihr zu tun haben, und auch ihre Schwestern fanden schwer einen Mann. Den Mann traf es viel weniger. Das war ungerecht."
+ },
+ "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv10_02b_heimfahrt-im-regen.webp"
+}

@@ -1,0 +1,134 @@
+{
+ "id": "sv04_l01",
+ "kapitel": 4,
+ "kapitelTitel": "Der Ball und der Antrag",
+ "level": 1,
+ "titel": "Wer fehlt auf dem Ball?",
+ "buch": "Stolz und Vorurteil (Jane Austen)",
+ "bild": "buecher/stolz-und-vorurteil/bilder/sv04_01_wer-fehlt-auf-dem-ball.webp",
+ "szene": "Netherfield strahlt im Kerzenlicht. Elizabeth hat sich besonders schön gemacht. Überall rote Röcke! Sie sucht Mr. Wickham. Da steht Mr. Denny, da lacht Lydia, dort begrüßt Mr. Bingley die Gäste. Mr. Collins kommt schon auf Elizabeth zu. Nur Mr. Wickham ist nirgends. „Er musste gestern nach London“, sagt Mr. Denny. Dann lächelt er vielsagend: „Er wollte wohl einem gewissen Herrn hier aus dem Weg gehen.“ Elizabeth schaut zu Mr. Darcy hinüber. Natürlich! Er ist wieder einmal an allem schuld.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Mr. Wickham fehlt. Finde die fünf anderen!",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "Mr. Denny im roten Rock",
+     "x": 10.0,
+     "y": 61.0,
+     "r": 10.0,
+     "flaechen": [
+      {
+       "x": 0,
+       "y": 34,
+       "w": 20,
+       "h": 54
+      }
+     ]
+    },
+    {
+     "id": "z2",
+     "name": "Die lachende Lydia",
+     "x": 87.0,
+     "y": 66.5,
+     "r": 13.0,
+     "flaechen": [
+      {
+       "x": 74,
+       "y": 39,
+       "w": 26,
+       "h": 55
+      }
+     ]
+    },
+    {
+     "id": "z3",
+     "name": "Mr. Bingley an der Tür",
+     "x": 25.0,
+     "y": 36.5,
+     "r": 10.0,
+     "flaechen": [
+      {
+       "x": 15,
+       "y": 23,
+       "w": 20,
+       "h": 27
+      }
+     ]
+    },
+    {
+     "id": "z4",
+     "name": "Mr. Collins mit ausgestreckter Hand",
+     "x": 49.0,
+     "y": 53.0,
+     "r": 5.3,
+     "flaechen": [
+      {
+       "x": 42,
+       "y": 50,
+       "w": 14,
+       "h": 6
+      },
+      {
+       "x": 55,
+       "y": 33,
+       "w": 19,
+       "h": 50
+      }
+     ]
+    },
+    {
+     "id": "z5",
+     "name": "Mr. Darcy",
+     "x": 53.0,
+     "y": 36.0,
+     "r": 7.0,
+     "flaechen": [
+      {
+       "x": 46,
+       "y": 22,
+       "w": 14,
+       "h": 28
+      }
+     ]
+    }
+   ],
+   "stoerer": [
+    {
+     "name": "Elizabeth sucht selbst nach Mr. Wickham.",
+     "x": 31.0,
+     "y": 69.0,
+     "r": 13.0,
+     "flaechen": [
+      {
+       "x": 18,
+       "y": 40,
+       "w": 26,
+       "h": 58
+      }
+     ]
+    }
+   ],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Hier ist nichts Gesuchtes.",
+   "tipps": [
+    "† Mr. Bingley begrüßt die Gäste an der Tür. Mr. Collins kommt nach vorn auf Elizabeth zu."
+   ],
+   "notiz": "Mr. Denny glaubt nicht, »dass seine Geschäfte ihn gerade jetzt fortgerufen hätten«, wenn Mr. Darcy nicht hier wäre. Dabei hatte Mr. Wickham zu Elizabeth gesagt: »Wenn er mir aus dem Weg gehen will, dann muss er gehen.« Nun ist er selbst gegangen."
+  }
+ ],
+ "aufloesung": "Zuerst musste sie mit Mr. Collins tanzen. Er bewegte sich feierlich in die falsche Richtung und entschuldigte sich, statt aufzupassen. Als es vorbei war, atmete Elizabeth auf. Da stand plötzlich Mr. Darcy vor ihr und bat sie um den nächsten Tanz. Vor lauter Überraschung sagte sie ja.",
+ "belohnung": {
+  "ep": 100,
+  "perlen": 10,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Weiße Suppe",
+  "text": "Mr. Bingley wartet mit dem Ball, bis genug weiße Suppe gekocht ist. So steht es im Buch. Sie bestand aus kräftiger Brühe, Mandeln und Sahne und gab den Tänzern neue Kraft."
+ },
+ "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv04_01b_falsche-richtung.webp"
+}

@@ -1,0 +1,83 @@
+{
+ "id": "sv04_l03",
+ "kapitel": 4,
+ "kapitelTitel": "Der Ball und der Antrag",
+ "level": 3,
+ "titel": "Eine Familie blamiert sich",
+ "buch": "Stolz und Vorurteil (Jane Austen)",
+ "bild": "buecher/stolz-und-vorurteil/bilder/sv04_03_eine-familie-blamiert-sich.webp",
+ "szene": "Es ist wie verhext! Erst läuft Mr. Collins zu Mr. Darcy und hält ihm ungefragt eine Rede. Dann wird gegessen. Laut erzählt Mrs. Bennet, dass Jane bald Mr. Bingley heiratet. Mr. Darcy hört jedes Wort. „Leiser, Mama!“, fleht Elizabeth. Umsonst. Nach dem Essen singt Mary. Ihre Stimme ist schwach, aber sie hört nicht auf. Schließlich ruft Mr. Bennet: „Du hast uns lange genug entzückt!“ Zuletzt müssen alle auf den Wagen der Bennets warten, länger als jeder andere Gast. Das hat Mrs. Bennet so eingefädelt.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Bringe die peinlichen Augenblicke in die richtige Reihenfolge.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Mr. Collins hält Mr. Darcy eine Rede"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Mrs. Bennet prahlt beim Essen"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Mary singt zu lange"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Mr. Bennet unterbricht sie"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Der Wagen kommt als letzter"
+    }
+   ],
+   "minZuege": 5,
+   "zuglimitPuffer": 3,
+   "tipps": [
+    "† Die Rede kommt vor dem Essen, das Singen danach. Zuletzt wollen alle nach Hause."
+   ],
+   "notiz": "»Um Himmels willen, Mama, sprechen Sie leiser«, bittet Elizabeth. Doch Mr. Darcy sitzt gegenüber. Sein Gesicht geht »von empörter Verachtung in gefassten, unbeweglichen Ernst über«. Was er wohl beschlossen hat?"
+  }
+ ],
+ "aufloesung": "Elizabeth wäre am liebsten im Boden versunken. Hätte sich ihre Familie verabredet, sich an diesem Abend zu blamieren, es hätte nicht besser klappen können. Nur Jane und Mr. Bingley hatten nichts gemerkt. Sie schauten einander an und waren glücklich. Mrs. Bennet dachte schon an Hochzeitskleider.",
+ "belohnung": {
+  "ep": 110,
+  "perlen": 11,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Lampenfieber und Mut",
+  "text": "Mary übt viel und will endlich gelobt werden. Dafür kann man sie auslachen oder verstehen. Elizabeth tut beides: Sie schämt sich, und zugleich tut Mary ihr leid. Das steht so im Buch."
+ },
+ "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv04_03b_der-wagen-kommt-zuletzt.webp"
+}

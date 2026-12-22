@@ -1,0 +1,85 @@
+{
+ "id": "sv08_l04",
+ "kapitel": 8,
+ "kapitelTitel": "Zurück in Longbourn",
+ "level": 4,
+ "titel": "Abschied von Wickham",
+ "buch": "Stolz und Vorurteil (Jane Austen)",
+ "bild": "buecher/stolz-und-vorurteil/bilder/sv08_04_abschied-von-wickham.webp",
+ "szene": "Am letzten Abend isst Mr. Wickham noch einmal in Longbourn. Freundlich fragt er, wie es in Kent war. „Oberst Fitzwilliam und Mr. Darcy waren auch da“, sagt Elizabeth. „Ich habe sie fast jeden Tag gesehen.“ Mr. Wickhams Lächeln verschwindet. Er wird rot. Schnell lächelt er wieder. „Hat Darcy sich denn gebessert?“, fragt er. „O nein“, antwortet Elizabeth. „Er ist ganz derselbe wie immer. Aber wenn man ihn näher kennt, versteht man ihn besser.“ Da weiß Mr. Wickham: Sie hat etwas erfahren.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was verraten Worte und Gesichter?",
+   "frage": "Wen hat Elizabeth in Kent fast täglich gesehen?",
+   "optionen": [
+    {
+     "text": "Mr. Darcy und Oberst Fitzwilliam",
+     "richtig": true
+    },
+    {
+     "text": "Miss King"
+    },
+    {
+     "text": "Mr. Bingley"
+    }
+   ],
+   "tipps": [
+    "† Es sind zwei Vettern."
+   ],
+   "notiz": "»Im Wesentlichen ist er, glaube ich, ganz derselbe, der er immer war«, sagt Elizabeth über Mr. Darcy. Und Mr. Wickham sieht aus, »als wüsste er kaum, ob er sich über ihre Worte freuen oder ihrem Sinn misstrauen sollte«."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was verraten Worte und Gesichter?",
+   "frage": "Woran merkt man, dass Mr. Wickham erschrickt?",
+   "optionen": [
+    {
+     "text": "Er wird rot, und sein Lächeln verschwindet",
+     "richtig": true
+    },
+    {
+     "text": "Er lässt den Teller fallen"
+    },
+    {
+     "text": "Er springt auf"
+    }
+   ],
+   "tipps": [
+    "† Schau auf seinen Mund und auf seine Wangen."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was verraten Worte und Gesichter?",
+   "frage": "Was meint Elizabeth wirklich?",
+   "optionen": [
+    {
+     "text": "Ich kenne jetzt die Wahrheit",
+     "richtig": true
+    },
+    {
+     "text": "Mr. Darcy tanzt jetzt besser"
+    },
+    {
+     "text": "Kent ist langweilig"
+    }
+   ],
+   "tipps": [
+    "† Sie hat Mr. Darcys Brief gelesen."
+   ]
+  }
+ ],
+ "aufloesung": "Mr. Wickham wechselte bald das Thema. Den Rest des Abends tat er fröhlich, aber er kam Elizabeth nicht mehr nahe. Sie trennten sich höflich. Beide wünschten sich wohl, einander nie wieder zu begegnen. Dann fuhr Lydia mit Mrs. Forster davon. Sie war so laut vor Glück, dass sie den leisen Abschied ihrer Schwestern nicht hörte.",
+ "belohnung": {
+  "ep": 110,
+  "perlen": 11,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Doppelter Boden",
+  "text": "Elizabeth lügt nicht, und sie verrät auch nichts. Trotzdem versteht Mr. Wickham genau, was sie meint. So etwas nennt man Ironie: Man sagt das eine, und wer Bescheid weiß, hört noch etwas anderes."
+ },
+ "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv08_04b_lydia-winkt-laut.webp"
+}
