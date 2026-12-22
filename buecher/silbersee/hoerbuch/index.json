@@ -549,8 +549,9 @@
 "sek": 24.7
 },
 "ss12_l04_szene.m4a": {
-"hash": "eeb16f2d3f79",
-"sek": 25.4
+"hash": "e2dbae76b3bd",
+"sek": 24.4,
+"gleichklang": true
 },
 "ss12_l04_aufloesung.m4a": {
 "hash": "4d8c66dd99a0",
@@ -706,8 +707,9 @@
 "sek": 22.9
 },
 "ss14_l08_aufloesung.m4a": {
-"hash": "65e49e8ff7ca",
-"sek": 37.0
+"hash": "b49a69939fed",
+"sek": 38.9,
+"gleichklang": true
 },
 "ss15_l01_szene.m4a": {
 "hash": "0106af99dbb6",
@@ -1387,8 +1389,8 @@
 "gleichklang": true
 },
 "ss12_l04_notiz.m4a": {
-"hash": "832ae628bab8",
-"sek": 37.6,
+"hash": "bba35c5e6803",
+"sek": 35.0,
 "gleichklang": true
 },
 "ss12_l05_notiz.m4a": {
