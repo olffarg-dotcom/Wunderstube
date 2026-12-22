@@ -43,6 +43,7 @@
   }
   function abspielen(abLevel, fortsetzen) {
     const geloeste = Spiel.levels().filter(geloest);
+    if (!abLevel || !geloeste.length) { Spiel.meldung('Noch kein Level gelöst'); return Promise.resolve(); }
     const ab = Math.max(0, geloeste.findIndex(l => l.id === abLevel.id));
     return Buecher.alleVoll(geloeste.slice(ab)).then(alle => {
       const liste = abschnitte(alle, abLevel);

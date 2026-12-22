@@ -30,7 +30,7 @@
     inp.addEventListener('change', async () => {
       const f = inp.files && inp.files[0]; inp.remove(); if (!f) return;
       let neu = null; try { neu = JSON.parse(await f.text()); } catch (e) { /* ungültig */ }
-      if (!neu || neu.version !== 1) { Spiel.meldung('Diese Datei ist kein Spielstand.', 3000); return; }
+      if (!neu || neu.version !== 1 || !neu.sterne || typeof neu.sterne !== 'object') { Spiel.meldung('Diese Datei ist kein Spielstand.', 3000); return; }
       frage('Spielstand laden?', [`In der Datei: ${zusammenfassung(neu)}`, `Auf diesem Gerät: ${zusammenfassung(K.stand())}`, 'Der Stand auf diesem Gerät wird ersetzt.'],
         [['Laden', () => { K.ersetzen(neu); Spiel.meldung('Spielstand geladen'); danach && danach(); }, true], ['Abbrechen', null]]);
     });

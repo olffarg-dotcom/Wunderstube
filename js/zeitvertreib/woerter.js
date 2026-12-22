@@ -10,7 +10,7 @@
     bloecke: ['Erste Wörter', 'Mehr Wörter', 'Schräg', 'Größere Tafel', 'Rückwärts', 'Große Tafel', 'Alle Richtungen', 'Viele Wörter', 'Riesentafel', 'Die letzte Prüfung',
       'Zweite Runde', 'Volle Tafel', 'Dichte Tafel', 'Wortgewirr', 'Buchstabenmeer', 'Wortmeister', 'Alte Schriften', 'Große Bibliothek', 'Wörterburg', 'Die große Prüfung'],
     dreiSterne: 'ohne die Lupe.',
-    regeln: 'In der Tafel sind die Wörter der Liste versteckt – waagrecht, senkrecht, später auch schräg und rückwärts.\n' +
+    regeln: 'In der Tafel sind die Wörter der Liste versteckt – waagerecht, senkrecht, später auch schräg und rückwärts.\n' +
       'Zieh mit dem Finger vom ersten bis zum letzten Buchstaben eines Wortes (oder tippe erst den ersten, dann den letzten Buchstaben).\n' +
       'Die Lupe zeigt den Anfangsbuchstaben eines noch fehlenden Wortes.\n' +
       '3 Sterne: ohne Lupe. 2 Sterne: einmal Lupe.',

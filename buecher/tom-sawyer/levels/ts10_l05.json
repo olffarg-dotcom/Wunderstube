@@ -35,7 +35,7 @@
        "text": "† Dafür hast du jetzt feine Schuhe."
       }
      ],
-     "antwort": "† Huck streckt den Kopf aus dem Fass."
+     "antwort": "† (Huck streckt den Kopf aus dem Fass.)"
     },
     {
      "einwand": "Du nimmst mich doch in deine Bande auf?",
@@ -51,7 +51,7 @@
        "text": "† Ja, bleib ruhig im Fass."
       }
      ],
-     "antwort": "† Huck kratzt sich am Kopf und überlegt."
+     "antwort": "† (Huck kratzt sich am Kopf und überlegt.)"
     },
     {
      "einwand": "Aber sie ist so furchtbar streng!",
@@ -67,7 +67,7 @@
        "text": "† Dann nehme ich dein Geld."
       }
      ],
-     "antwort": "† Huck will es noch einmal versuchen."
+     "antwort": "† (Huck will es noch einmal versuchen.)"
     }
    ],
    "tipps": [

@@ -35,7 +35,7 @@
        "text": "† »Sonst töten wir sie.«"
       }
      ],
-     "antwort": "Feuerherz zögert."
+     "antwort": "(Feuerherz zögert.)"
     },
     {
      "einwand": "»Und wenn wir kämpfen?«",
@@ -51,7 +51,7 @@
        "text": "† »Dann ergeben wir uns.«"
       }
      ],
-     "antwort": "Feuerherz denkt nach."
+     "antwort": "(Feuerherz denkt nach.)"
     },
     {
      "einwand": "»Wohin wollt ihr reiten?«",
@@ -67,7 +67,7 @@
        "text": "† »Das geht dich nichts an.«"
       }
      ],
-     "antwort": "Feuerherz willigt ein."
+     "antwort": "(Feuerherz willigt ein.)"
     }
    ],
    "tipps": [

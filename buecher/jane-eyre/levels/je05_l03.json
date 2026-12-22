@@ -35,7 +35,7 @@
        "text": "† Fragen Sie Pilot."
       }
      ],
-     "antwort": "† Er zieht die dunklen Brauen hoch."
+     "antwort": "† (Er zieht die dunklen Brauen hoch.)"
     },
     {
      "einwand": "Darf ich Ihnen befehlen, weil ich älter bin?",
@@ -51,7 +51,7 @@
        "text": "† Ich bin älter als Sie."
       }
      ],
-     "antwort": "† Er lacht leise."
+     "antwort": "† (Er lacht leise.)"
     },
     {
      "einwand": "Haben Sie Angst vor mir?",
@@ -67,7 +67,7 @@
        "text": "† Nur vor Ihrem Pferd."
       }
      ],
-     "antwort": "† Er sieht dich lange an."
+     "antwort": "† (Er sieht dich lange an.)"
     }
    ],
    "tipps": [

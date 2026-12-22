@@ -35,7 +35,7 @@
        "text": "† Da haben Sie recht, Filby."
       }
      ],
-     "antwort": "† Filby wird nachdenklich."
+     "antwort": "† (Filby wird nachdenklich.)"
     },
     {
      "einwand": "Der Arzt: »Warum können wir uns nicht in der Zeit umherbewegen wie im Raum?«",
@@ -51,7 +51,7 @@
        "text": "† Fragen Sie lieber den Psychologen."
       }
      ],
-     "antwort": "† Der Arzt hat noch einen Einwand."
+     "antwort": "† (Der Arzt hat noch einen Einwand.)"
     },
     {
      "einwand": "Der Arzt: »Es gibt Ballons.«",
@@ -67,7 +67,7 @@
        "text": "† Gut, dann fliegen wir eben alle Ballon."
       }
      ],
-     "antwort": "† Nun meldet sich der Psychologe."
+     "antwort": "† (Nun meldet sich der Psychologe.)"
     },
     {
      "einwand": "Der Psychologe: »Sie können sich nicht in der Zeit hin und her bewegen.«",
@@ -83,7 +83,7 @@
        "text": "† Sie haben recht, es geht nicht."
       }
      ],
-     "antwort": "† Die Gäste horchen auf."
+     "antwort": "† (Die Gäste horchen auf.)"
     }
    ],
    "tipps": [

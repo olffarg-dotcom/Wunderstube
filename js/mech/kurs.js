@@ -12,7 +12,7 @@
       this.sperren = new Map(sd.sperren.map(s => [key(s.x, s.y), s]));
       this.wp = new Map(sd.wegpunkte.map((p, i) => [key(p.x, p.y), i]));
       this.pfad = [{ x: sd.wegpunkte[0].x, y: sd.wegpunkte[0].y }]; this.ziel = 1;
-      this.elRaster = $('div', { class: 'kurs', style: `grid-template-columns:repeat(${this.w},1fr);aspect-ratio:${this.w}/${this.h}` });
+      this.elRaster = $('div', { class: 'kurs', style: `grid-template-columns:repeat(${this.w},minmax(0,1fr));grid-template-rows:repeat(${this.h},minmax(0,1fr));aspect-ratio:${this.w}/${this.h}` });
       this.zellen = {};
       for (let y = 0; y < this.h; y++) for (let x = 0; x < this.w; x++) {
         const k = key(x, y), s = this.sperren.get(k), i = this.wp.get(k);
@@ -100,8 +100,12 @@
       }
       return null;
     }
-    tipp2() { // Weg bis zum nächsten Wegpunkt legen
-      const w = this.weg(this.ende, this.sd.wegpunkte[this.ziel]);
+    get kannTipp2() { return this.ziel < this.sd.wegpunkte.length; }
+    tipp2() { // Weg bis zum nächsten Wegpunkt legen; verbaut die eigene Linie ihn, erst so weit wie nötig zurücknehmen
+      let w;
+      while (!(w = this.weg(this.ende, this.sd.wegpunkte[this.ziel])) && this.pfad.length > 1) {
+        const e = this.pfad.pop(), wi = this.wp.get(key(e.x, e.y)); if (wi != null && wi === this.ziel - 1) this.ziel--;
+      }
       if (w) for (const c of w.slice(1)) this.schritt(c);
     }
     stopp() { this.abbrechen && this.abbrechen(); }
@@ -137,7 +141,7 @@
         this.kacheln[k] = { typ, rot, soll, fest };
       }
       ctx.setzeZuglimit && ctx.setzeZuglimit(noetig + (sd.zuglimitPuffer || 0));
-      this.elRaster = $('div', { class: 'kurs weichenkurs', style: `grid-template-columns:repeat(${this.w},1fr);aspect-ratio:${this.w}/${this.h}` });
+      this.elRaster = $('div', { class: 'kurs weichenkurs', style: `grid-template-columns:repeat(${this.w},minmax(0,1fr));grid-template-rows:repeat(${this.h},minmax(0,1fr));aspect-ratio:${this.w}/${this.h}` });
       this.zellen = {};
       for (let y = 0; y < this.h; y++) for (let x = 0; x < this.w; x++) {
         const k = key(x, y), s = this.sperren.get(k), wi = this.wp.get(k);
@@ -230,6 +234,7 @@
       if (k) { this.zeichnen(k); setTimeout(() => this.zeichnen(), 900); }
       this.ctx.fehler(grund);
     }
+    get kannTipp2() { return !this.fertig && this.loesung.some(c => { const t = this.kacheln[key(c.x, c.y)]; return t.typ === 'gerade' ? t.rot % 2 !== t.soll % 2 : t.rot !== t.soll; }); }
     tipp2() { // ein falsch gedrehtes Stück des Lösungswegs richtig stellen
       for (const c of this.loesung) {
         const k = key(c.x, c.y), t = this.kacheln[k];

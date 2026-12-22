@@ -68,7 +68,7 @@
             $('div', { class: 'eig-kopf' }, $('b', { text: titel }), $('span', { class: 'eig-stufe', 'aria-label': `Stufe ${stufe} von 3`, text: '◆'.repeat(stufe) + '◇'.repeat(3 - stufe) })),
             $('div', { class: 'hinweis-klein', text }),
             preis != null ? $('button', { text: `Trainieren – ◉ ${preis}`, disabled: st.perlen < preis, onclick: () => {
-              if (st.perlen < preis) return;
+              if (st.perlen < preis || (a.eig[id] || 0) !== stufe) return; // Doppeltipp kauft nicht zweimal
               st.perlen -= preis; a.eig[id] = stufe + 1; K.speichern(); if (window.Klang) Klang.ereignis('erfolg');
               Spiel.meldung(`${titel} jetzt Stufe ${stufe + 1}`); neu();
             } }) : $('div', { class: 'hinweis-klein', text: 'Höchste Stufe erreicht.' }));

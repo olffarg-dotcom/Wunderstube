@@ -35,7 +35,7 @@
        "text": "† Ich werde leicht seekrank."
       }
      ],
-     "antwort": "† Er schweigt und hört zu."
+     "antwort": "† (Er schweigt und hört zu.)"
     },
     {
      "einwand": "Bleiben Sie doch einfach hier!",
@@ -51,7 +51,7 @@
        "text": "† Nur für doppelten Lohn."
       }
      ],
-     "antwort": "† Er nimmt deine Hand."
+     "antwort": "† (Er nimmt deine Hand.)"
     },
     {
      "einwand": "Ich will Sie heiraten, Jane.",
@@ -67,7 +67,7 @@
        "text": "† Fragen Sie Mrs. Fairfax."
       }
      ],
-     "antwort": "† Er dreht sein Gesicht ins Mondlicht."
+     "antwort": "† (Er dreht sein Gesicht ins Mondlicht.)"
     }
    ],
    "tipps": [

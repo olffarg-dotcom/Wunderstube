@@ -27,9 +27,9 @@
       if (k === 'class') el.className = v;
       else if (k === 'text') el.textContent = ohneDolch(v);
       else if (k.startsWith('on')) el.addEventListener(k.slice(2), v);
-      else if (v !== false && v != null) el.setAttribute(k, v === true ? '' : v);
+      else if (v !== false && v != null) el.setAttribute(k, v === true ? '' : k === 'aria-label' || k === 'title' ? ohneDolch(v) : v);
     }
-    for (const k of kinder.flat()) if (k != null) el.append(k.nodeType ? k : document.createTextNode(ohneDolch(k)));
+    for (const k of kinder.flat(Infinity)) if (k != null) el.append(k.nodeType ? k : document.createTextNode(ohneDolch(k)));
     return el;
   };
   const mischen = (arr) => { const a = arr.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
@@ -94,8 +94,20 @@
     return { version: 1, perlen: REGELN.startPerlen, sterne: {}, ruhig: true, ruhigStandard: true, buecher: {}, werke: 1 };
   }
   // Alter Stand (ep/avatar/kapitelOffen oben) → stand.buecher.nautilus. Einmalig; gilt auch für Stände aus Datei/Google.
+  // Beschädigte Werte (halb geschriebene oder veränderte Datei) auf gültige Zahlen zurückführen, damit das Spiel startet
+  function bereinigen(s) {
+    const ding = o => (o && typeof o === 'object' && !Array.isArray(o) ? o : {});
+    const ganz = (v, sonst) => { const n = Math.floor(Number(v)); return v != null && Number.isFinite(n) ? Math.max(0, n) : sonst; };
+    s.perlen = ganz(s.perlen, REGELN.startPerlen); s.sterne = ding(s.sterne); s.buecher = ding(s.buecher);
+    const sterne = o => { for (const k of Object.keys(o)) { const n = ganz(o[k], 0); if (n) o[k] = Math.min(3, n); else delete o[k]; } };
+    sterne(s.sterne);
+    for (const [k, b] of Object.entries(s.buecher)) { s.buecher[k] = ding(b); if ('ep' in s.buecher[k]) s.buecher[k].ep = ganz(b.ep, 0); }
+    if ('zv' in s) { s.zv = ding(s.zv); for (const [k, d] of Object.entries(s.zv)) { const z = s.zv[k] = ding(d); z.level = Math.max(1, ganz(z.level, 1)); z.rekord = ganz(z.rekord, 0); z.sterne = ding(z.sterne); sterne(z.sterne); } }
+    for (const k of ['gegenstaende', 'titel']) if (k in s && !Array.isArray(s[k])) delete s[k];
+    return s;
+  }
   function umziehen(s) {
-    s.buecher = s.buecher || {};
+    bereinigen(s);
     // Ruhige Fahrt ist seit 15.12.2026 Standard (Handytest): bestehende Stände einmalig umstellen, danach gilt die eigene Wahl.
     if (!s.ruhigStandard) { s.ruhig = true; s.ruhigStandard = true; }
     if ('ep' in s || 'avatar' in s || 'kapitelOffen' in s) {
@@ -217,7 +229,7 @@
   }
   // Ganzen Spielstand ersetzen (Datei laden, Google-Abgleich). Gibt false zurück, wenn der Stand ungültig ist.
   function ersetzen(neu) {
-    if (!neu || neu.version !== 1 || typeof neu.sterne !== 'object') return false;
+    if (!neu || neu.version !== 1 || !neu.sterne || typeof neu.sterne !== 'object') return false;
     stand = umziehen(neu);
     try { localStorage.setItem(SPEICHER, JSON.stringify(stand)); } catch (e) { /* voll/privat */ }
     return true;
@@ -484,7 +496,7 @@
         return det;
       }),
       window.Zeitvertreib ? $('button', { class: 'zv-knopf', text: '📖 Wunderstube – kleine Spiele', onclick: () => Zeitvertreib.sammlung() }) : null,
-      $('p', { class: 'hinweis-klein', text: 'Prototyp – Inhalte aus den Drehbüchern. Werte ohne Buchgrundlage (Perlen, Zeiten) sind Startwerte.' })
+      $('p', { class: 'hinweis-klein', text: 'Die Geschichte folgt dem Buch, gekürzt und nacherzählt. Die Rätsel sind für das Spiel dazugekommen.' })
     ));
     const j = wurzel.querySelector('.levelknopf.jetzt'); if (j && j.scrollIntoView) j.scrollIntoView({ block: 'center' });
   }
@@ -628,7 +640,7 @@
       const sd = this.aktSchritt;
       const Mech = Spiel.mechaniken[sd.mechanik];
       if (!Mech) throw new Error('Unbekannte Mechanik: ' + sd.mechanik);
-      this.elAufgabe.textContent = sd.aufgabe || '';
+      $(this.elAufgabe, { text: sd.aufgabe || '' });
       this.elFeld.replaceChildren();
       this.zuege = 0; this.zuglimit = null;
       if (sd.zuglimitPuffer != null && (!sd.zuglimitNurWiederholung || this.wiederholung))
@@ -637,7 +649,9 @@
       this.anzeigen();
     }
     kontext() {
-      const lauf = this;
+      const lauf = this, nr = this.schrittNr; let erledigt = false;
+      // Schritt nur einmal abschließen: Doppeltipp oder verspätete Rückmeldung (nach Überspringen, Neubeginn) zählt nicht
+      const einmal = f => { if (erledigt || lauf.vorbei || lauf.schrittNr !== nr) return; erledigt = true; f(); };
       return {
         ruhig: lauf.ruhig, mischen, $, meldung, bild: lauf.lv.bild, lv: lauf.lv,
         bonus: !!lauf.aktSchritt.bonus,
@@ -649,8 +663,8 @@
         setzeZuglimit(n) { lauf.zuglimit = n; lauf.anzeigen(); },
         zug() { lauf.zuege++; if (lauf.zuglimit != null && lauf.zuege > lauf.zuglimit) lauf.zuegeUeber = true; lauf.anzeigen(); },
         perle(n = 1, text) { lauf.bonusPerlen += n; meldung(text || `+${n} Bonusperle`); },
-        fertig() { lauf.schrittFertig(); },
-        auslassen() { lauf.schrittFertig(true); },
+        fertig() { einmal(() => lauf.schrittFertig()); },
+        auslassen() { einmal(() => lauf.schrittFertig()); },
         anzeigen() { lauf.anzeigen(); }
       };
     }

@@ -35,7 +35,7 @@
        "text": "† Fragen Sie bitte zuerst Mr. Collins."
       }
      ],
-     "antwort": "† Mr. Darcy wird blass."
+     "antwort": "† (Mr. Darcy wird blass.)"
     },
     {
      "einwand": "Warum weisen Sie mich so unhöflich ab?",
@@ -51,7 +51,7 @@
        "text": "† Weil ich Kopfschmerzen habe."
       }
      ],
-     "antwort": "† Mr. Darcy bleibt mitten im Zimmer stehen."
+     "antwort": "† (Mr. Darcy bleibt mitten im Zimmer stehen.)"
     },
     {
      "einwand": "So denken Sie also von mir?",
@@ -67,7 +67,7 @@
        "text": "† Fragen Sie mich morgen noch einmal."
       }
      ],
-     "antwort": "† Mr. Darcy greift nach seinem Hut."
+     "antwort": "† (Mr. Darcy greift nach seinem Hut.)"
     }
    ],
    "tipps": [

@@ -35,7 +35,7 @@
        "text": "† Hilf mir bitte, ich schaffe es nicht."
       }
      ],
-     "antwort": "† Ben bleibt stehen und schaut genauer hin."
+     "antwort": "† (Ben bleibt stehen und schaut genauer hin.)"
     },
     {
      "einwand": "Du willst doch nicht sagen, dass dir das Spaß macht?",
@@ -51,7 +51,7 @@
        "text": "† Tante Polly zwingt mich."
       }
      ],
-     "antwort": "† Ben hört auf, an seinem Apfel zu knabbern."
+     "antwort": "† (Ben hört auf, an seinem Apfel zu knabbern.)"
     },
     {
      "einwand": "Lass mich auch mal streichen!",
@@ -67,7 +67,7 @@
        "text": "† Es ist ganz leicht, das kann jeder."
       }
      ],
-     "antwort": "† Jetzt will Ben unbedingt streichen."
+     "antwort": "† (Jetzt will Ben unbedingt streichen.)"
     }
    ],
    "tipps": [

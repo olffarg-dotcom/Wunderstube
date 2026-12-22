@@ -35,7 +35,7 @@
        "text": "† Nein, ich singe lieber."
       }
      ],
-     "antwort": "† Mr. Darcy lächelt kurz."
+     "antwort": "† (Mr. Darcy lächelt kurz.)"
     },
     {
      "einwand": "Mr. Wickham gewinnt schnell Freunde. Ob er sie behält, weiß ich nicht.",
@@ -51,7 +51,7 @@
        "text": "† Wer ist denn Mr. Wickham?"
       }
      ],
-     "antwort": "† Mr. Darcy wird rot und schweigt."
+     "antwort": "† (Mr. Darcy wird rot und schweigt.)"
     },
     {
      "einwand": "Ich ändere meine Meinung nur schwer.",
@@ -67,7 +67,7 @@
        "text": "† Das finde ich großartig."
       }
      ],
-     "antwort": "† Mr. Darcy denkt lange nach."
+     "antwort": "† (Mr. Darcy denkt lange nach.)"
     }
    ],
    "tipps": [

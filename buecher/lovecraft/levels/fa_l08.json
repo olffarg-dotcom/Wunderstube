@@ -35,7 +35,7 @@
        "text": "† Es regnet draußen."
       }
      ],
-     "antwort": "† Er lässt die Klinke los."
+     "antwort": "† (Er lässt die Klinke los.)"
     },
     {
      "einwand": "Das ist doch nur ein bisschen Licht.†",
@@ -51,7 +51,7 @@
        "text": "† Da hat jemand eine Laterne vergessen."
       }
      ],
-     "antwort": "† Er starrt zum Brunnen hinaus."
+     "antwort": "† (Er starrt zum Brunnen hinaus.)"
     },
     {
      "einwand": "Wird es wieder schwächer?†",
@@ -67,7 +67,7 @@
        "text": "† Das hängt vom Wetter ab."
       }
      ],
-     "antwort": "† Er tritt von der Tür zurück."
+     "antwort": "† (Er tritt von der Tür zurück.)"
     }
    ],
    "tipps": [

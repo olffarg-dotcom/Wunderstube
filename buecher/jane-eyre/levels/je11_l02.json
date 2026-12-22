@@ -35,7 +35,7 @@
        "text": "† Ich habe keinen Koffer."
       }
      ],
-     "antwort": "† Dein Herz klopft und klopft."
+     "antwort": "† (Dein Herz klopft und klopft.)"
     },
     {
      "einwand": "Wen kümmert es, was du tust?",
@@ -51,7 +51,7 @@
        "text": "† Niemanden, du hast recht."
       }
      ],
-     "antwort": "† Dein Herz wird ruhiger."
+     "antwort": "† (Dein Herz wird ruhiger.)"
     },
     {
      "einwand": "Kannst du die Regel nicht einmal vergessen?",
@@ -67,7 +67,7 @@
        "text": "† Ja, bis zum Winter."
       }
      ],
-     "antwort": "† Dein Herz tut weh, aber es gibt dir recht."
+     "antwort": "† (Dein Herz tut weh, aber es gibt dir recht.)"
     }
    ],
    "tipps": [

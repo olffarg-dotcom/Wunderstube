@@ -35,7 +35,7 @@
        "text": "† Dann lade ich lieber den König ein."
       }
      ],
-     "antwort": "† Mrs. Bennet schnappt nach Luft."
+     "antwort": "† (Mrs. Bennet schnappt nach Luft.)"
     },
     {
      "einwand": "Unsinn, Unsinn!",
@@ -51,7 +51,7 @@
        "text": "† Dann gehe ich jetzt schlafen."
       }
      ],
-     "antwort": "† Mary denkt nach und weiß keine Antwort."
+     "antwort": "† (Mary denkt nach und weiß keine Antwort.)"
     },
     {
      "einwand": "Ich habe Mr. Bingley satt!",
@@ -67,7 +67,7 @@
        "text": "† Er ist gestern wieder ausgezogen."
       }
      ],
-     "antwort": "† Mrs. Bennet springt vor Freude auf."
+     "antwort": "† (Mrs. Bennet springt vor Freude auf.)"
     }
    ],
    "tipps": [

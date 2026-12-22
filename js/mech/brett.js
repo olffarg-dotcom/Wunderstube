@@ -62,6 +62,7 @@
         this.ctx.fehler(tid === '_nirgends' ? 'Diese Karte passt doch irgendwo' : 'Dieser Befund sagt über diese Erklärung nichts');
       }
     }
+    get kannTipp2() { return this.hand.length > 0; }
     tipp2() { const k = this.hand[0]; if (k) this.legen(k, this.passt(k).length ? this.passt(k)[0].tafel : '_nirgends', true); }
   }
 

@@ -35,7 +35,7 @@
        "text": "† Ich habe schreckliche Angst!"
       }
      ],
-     "antwort": "† Sie kichert unter ihrem Hut."
+     "antwort": "† (Sie kichert unter ihrem Hut.)"
     },
     {
      "einwand": "Welche geheime Hoffnung haben Sie?",
@@ -51,7 +51,7 @@
        "text": "† Ich will Blanche ärgern."
       }
      ],
-     "antwort": "† Sie beugt sich vor."
+     "antwort": "† (Sie beugt sich vor.)"
     },
     {
      "einwand": "Was denken Sie über Mr. Rochester?",
@@ -67,7 +67,7 @@
        "text": "† Fragen Sie Lady Ingram."
       }
      ],
-     "antwort": "† Sie schweigt einen Moment."
+     "antwort": "† (Sie schweigt einen Moment.)"
     }
    ],
    "tipps": [

@@ -35,7 +35,7 @@
        "text": "† »Dann fliehen wir!«"
       }
      ],
-     "antwort": "Die Krieger zögern."
+     "antwort": "(Die Krieger zögern.)"
     },
     {
      "einwand": "»Ihr seid unsere Gefangenen.«",
@@ -51,7 +51,7 @@
        "text": "† »Wir fliehen bei Nacht!«"
       }
      ],
-     "antwort": "Der Häuptling schweigt."
+     "antwort": "(Der Häuptling schweigt.)"
     },
     {
      "einwand": "»Gebt eure Waffen ab.«",
@@ -67,7 +67,7 @@
        "text": "† »Wer sie anrührt, stirbt!«"
       }
      ],
-     "antwort": "Der Häuptling erlaubt es."
+     "antwort": "(Der Häuptling erlaubt es.)"
     }
    ],
    "tipps": [
