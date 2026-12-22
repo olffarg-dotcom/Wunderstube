@@ -66,10 +66,11 @@
     // Der Halteton läuft ohne Unterbrechung, solange das Hörbuch läuft, und hält den Dienst am Leben.
     const halter = new Audio(); halter.loop = true; halter.preload = 'auto';
     try {
-      const n = 16000, b = new Uint8Array(44 + n), v = new DataView(b.buffer), w = (o, t) => { for (let k = 0; k < t.length; k++) b[o + k] = t.charCodeAt(k); };
+      // 48 kHz, 16 Bit: übliche Ausgaberate. (Ein 8-kHz-Halteton machte den Klang der Hörbuchstimme dumpf – Florian 22.12.)
+      const n = 96000, b = new Uint8Array(44 + n), v = new DataView(b.buffer), w = (o, t) => { for (let k = 0; k < t.length; k++) b[o + k] = t.charCodeAt(k); };
       w(0, 'RIFF'); v.setUint32(4, 36 + n, true); w(8, 'WAVEfmt '); v.setUint32(16, 16, true); v.setUint16(20, 1, true); v.setUint16(22, 1, true);
-      v.setUint32(24, 8000, true); v.setUint32(28, 8000, true); v.setUint16(32, 1, true); v.setUint16(34, 8, true); w(36, 'data'); v.setUint32(40, n, true);
-      b.fill(128, 44); halter.src = URL.createObjectURL(new Blob([b], { type: 'audio/wav' }));
+      v.setUint32(24, 48000, true); v.setUint32(28, 96000, true); v.setUint16(32, 2, true); v.setUint16(34, 16, true); w(36, 'data'); v.setUint32(40, n, true);
+      halter.src = URL.createObjectURL(new Blob([b], { type: 'audio/wav' }));
     } catch (e) { /* ohne Halteton weiter */ }
     const halterAn = () => { if (halter.src && halter.paused) halter.play().catch(() => {}); };
     const halterAus = () => { halter.pause(); };
@@ -314,10 +315,10 @@
           const z = zeitNachFehler; tonGeladen = a.audio; ton.src = a.audio;
           if (z) ton.addEventListener('loadedmetadata', () => { try { ton.currentTime = z; } catch (e) { /* egal */ } }, { once: true });
         }
-        zeitNachFehler = 0; halterAn();
+        zeitNachFehler = 0;
         if (ms) ms.playbackState = 'playing';
         ton.defaultPlaybackRate = ton.playbackRate = audioTempo();
-        tonStarten(a);
+        tonStarten(a); halterAn(); // Halteton erst nach dem Hörbuchton (gleiche Ausgabe-Eigenschaften wie die Stimme)
         return;
       }
       // Kapitelkarte ohne Ton: bei dunklem Bildschirm gleich weiter, sonst kurz zeigen
