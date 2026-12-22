@@ -74,15 +74,22 @@ FIGUREN = {
 ZIVIL = 'Mr. Wickham is not a soldier yet: he wears a dark blue civilian coat instead of the red uniform.'
 GEMALT = 'The two men are only soft, pale thought images above her, not real persons in the park.'
 SONDER = {
+ '10_01b': 'A simple timbered inn room, the door leads to an inn corridor. Elizabeth is pale and desperate, close to tears, no smile.',
+ '08_01b': 'Inside a plain horse-drawn coach with two facing benches, no luggage nets, no hanging straps. Exactly five young women of about sixteen to twenty-two squeezed together, all adults or teenagers, no children: Elizabeth, Lydia, Jane in pale blue, Kitty in pale yellow and Maria in grey.',
+ '07_03b': 'She looks shaken and serious, wide eyes, no smile.',
+ '07_02b': 'Night, oil lamp. She is crying, tears on her cheeks, handkerchief close to her face, no smile.',
+ '05_02': 'Elizabeth looks shocked and appalled, mouth slightly open, no smile.',
+ '04_04b': 'Indoors: a hallway inside the house, she presses her ear against a closed inner room door.',
+ '02_03b': 'Exactly two persons in the picture, nobody else, no figure in the background.',
  '01_03b': 'Only the two youngest daughters are hugged.', '01_04': 'The second Bingley sister resembles Caroline but wears a dark red dress.', '02_01': 'Jane wears a hooded travelling cloak.',
  '02_04': 'Seven persons in total.', '02_05': 'Mr. Hurst is a stout sleeping gentleman of about thirty-five.', '03_03': ZIVIL + ' Only Mr. Denny wears a red uniform coat.', '03_03b': ZIVIL,
  '04_01': 'Mr. Denny wears a red uniform coat and has dark hair. Elizabeth is seen from behind.', '05_01b': 'No person recognisable.', '05_05b': 'The young lady with the muff is freckled with red hair.',
  '06_01': 'The two ladies in the carriage are small.', '06_02': 'Sir William is a stout, beaming gentleman of about fifty-five; Maria is a frightened girl of about sixteen.',
- '07_01b': 'They keep a clear distance and do not touch.', '07_02': 'They keep a clear distance.', '07_04': GEMALT, '07_04b': GEMALT, '08_05b': 'The chambermaid is a friendly girl with a white cap.',
- '09_01': 'An invented country house, not a real building. The travellers are small and seen from behind.', '09_01b': 'Mrs. Reynolds is a dignified woman of about sixty with white hair, a white cap and a black dress. No other person.',
+ '07_01b': 'They keep a clear distance and do not touch. Indoors: the small parsonage sitting room at night, oil lamp, dark window. Not outdoors. Serious, tense mood, no smile.', '07_02': 'They keep a clear distance. Evening, oil lamp, dark window. Elizabeth is clearly angry, eyebrows drawn together, flushed cheeks.', '07_04': GEMALT, '07_04b': GEMALT, '08_05b': 'The chambermaid is a friendly girl with a white cap.',
+ '09_01': 'An invented country house, not a real building. The travellers are small and seen from behind. The house is large, wide and symmetrical, honey-coloured stone, three storeys, flat roof with balustrade, clearly the biggest building in the picture.', '09_01b': 'Mrs. Reynolds is a dignified woman of about sixty with white hair, a white cap and a black dress. No other person.',
  '09_02': 'Mrs. Reynolds is a dignified woman of about sixty with white hair, a white cap and a black dress.', '09_02b': 'Mr. Darcy appears only as a painted life-size portrait on the wall. Elizabeth is the only real person.',
  '10_03': 'Colonel Forster is an officer of about forty in a red uniform coat.', '11_02b': 'Mrs. Younge is a suspicious-looking woman of about forty in a worn dark dress.',
- '11_03': 'The two riders are clearly visible outside through the large window.', '12_03': 'No embrace.', '12_03b': 'Seen from behind, not touching.', '12_05b': 'No person in the picture.',
+ '11_03': 'The two riders are clearly visible outside through the large window. Kitty is a young woman of seventeen, as tall as her mother, no child.', '12_03': 'No embrace.', '12_03b': 'Seen from behind, not touching.', '12_05b': 'No person in the picture.',
 }
 SUCH = {}
 for f in glob.glob(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'buecher', 'stolz-und-vorurteil', 'levels', '*.json')):
