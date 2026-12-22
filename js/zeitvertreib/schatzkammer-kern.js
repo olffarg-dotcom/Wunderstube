@@ -3,7 +3,7 @@
    Kachel [x, y, l, s]: x, y in halben Kachelbreiten/-höhen (belegt x..x+2, y..y+2), l = Ebene, s = Symbol.
    Frei ist eine Kachel, wenn keine höhere Kachel sie überlappt und links oder rechts kein Nachbar derselben Ebene liegt.
    Zwei freie gleiche Kacheln werden abgeräumt. Ablage: eine freie Kachel kann auf einen Ablageplatz gelegt werden;
-   von dort verschwindet sie nur mit einer freien gleichen Kachel. Sondersteine: SCHLUESSEL-Paar öffnet einen weiteren
+   von dort verschwindet sie mit einer freien gleichen Kachel; kommt die gleiche Kachel ebenfalls in die Ablage, lösen sich beide auf. Sondersteine: SCHLUESSEL-Paar öffnet einen weiteren
    Ablageplatz, TALER-Paar (Sterntaler) bringt eine Perle extra, wenn es abgeräumt ist, bevor die Frist (Zahl der Paare) abläuft. */
 (function (wurzel) {
   'use strict';
@@ -55,10 +55,18 @@
   // Zug ausführen: ['p'|'a', a, b] oder ['z', a] (a auf die Ablage)
   function ziehen(z, zug) {
     const [art, a, b] = zug;
-    if (art === 'z') { z.weg[a] = 1; z.ablage.push(a); return; }
-    if (art === 'a') z.ablage.splice(z.ablage.indexOf(a), 1);
-    z.weg[a] = 1; z.weg[b] = 1; z.paare++;
-    const s = z.s[b];
+    if (art === 'z') {
+      z.weg[a] = 1;
+      // liegt das Gegenstück schon in der Ablage, lösen sich beide sofort auf (Florian 22.12.2026)
+      const j = z.ablage.findIndex(x => z.s[x] === z.s[a]);
+      if (j < 0) { z.ablage.push(a); return; }
+      z.ablage.splice(j, 1);
+    } else {
+      if (art === 'a') z.ablage.splice(z.ablage.indexOf(a), 1);
+      z.weg[a] = 1;
+    }
+    z.weg[b == null ? a : b] = 1; z.paare++;
+    const s = z.s[a];
     if (s === SCHLUESSEL) z.plaetze = Math.min(MAX_ABLAGE, z.plaetze + 1);
     if (s === TALER && z.taler && z.paare <= z.frist) z.talerGeholt = true;
   }

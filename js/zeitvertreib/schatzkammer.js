@@ -1,6 +1,6 @@
 /* Wunderstube: Schatzkammer – Märchen-Mahjong †. Level aus daten/schatzkammer.js (per Bauweise lösbar, Logik in schatzkammer-kern.js).
    Zwei freie gleiche Steine antippen → beide verschwinden. Frei = nichts liegt darauf und links oder rechts ist Platz.
-   Ablage: ein freier Stein kann abgelegt werden und verschwindet später mit einem freien gleichen Stein.
+   Ablage: ein freier Stein kann abgelegt werden und verschwindet später mit einem freien gleichen Stein (auch wenn dieser ebenfalls abgelegt wird).
    Sondersteine: Schlüsselpaar öffnet einen weiteren Ablageplatz; Sterntaler-Paar vor Ablauf der Frist = Perle extra. */
 (function () {
   'use strict';
@@ -45,7 +45,7 @@
     dreiSterne: 'ohne Rückholer und ohne Mischen.',
     regeln: 'Tippe zwei gleiche freie Steine an – sie verschwinden. Räume die ganze Kammer ab.\n' +
       'Frei ist ein Stein, wenn nichts auf ihm liegt und links oder rechts daneben Platz ist. Gesperrte Steine sind dunkler.\n' +
-      'Ablage: Wähle einen freien Stein und tippe einen leeren Ablageplatz an. Der abgelegte Stein verschwindet, sobald du ihn mit einem freien gleichen Stein paarst.\n' +
+      'Ablage: Wähle einen freien Stein und tippe einen leeren Ablageplatz an. Der abgelegte Stein verschwindet, sobald du ihn mit einem freien gleichen Stein paarst. Legst du den gleichen Stein ebenfalls ab, lösen sich beide sofort auf.\n' +
       'Schlüsselpaar: öffnet einen weiteren Ablageplatz. Sterntaler-Paar: Räumst du es ab, bevor die Zahl darauf 0 erreicht, gibt es eine Perle extra.\n' +
       'Später: Nebelsteine zeigen ihr Bild erst, wenn sie frei liegen.\n' +
       'Geht nichts mehr: Rückholer ↶ (3-mal) nimmt den letzten Zug zurück, Mischen (1-mal) verteilt die Bilder neu – lösbar.\n' +
@@ -142,6 +142,9 @@
       async function ablegen() {
         if (vorbei || laeuft) return;
         if (wahl == null || z.ablage.includes(wahl)) { ctx.meldung('Wähle zuerst einen freien Stein, dann den Ablageplatz.', 1800); return; }
+        // Gegenstück liegt schon in der Ablage: beide lösen sich sofort auf
+        const partner = z.ablage.find(x => z.s[x] === z.s[wahl]);
+        if (partner != null) { const b = wahl; wahl = null; return paaren('a', partner, b); }
         if (!K.kannParken(z)) return;
         laeuft = true;
         verlauf.push(merken());
