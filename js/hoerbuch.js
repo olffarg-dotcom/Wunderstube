@@ -211,6 +211,21 @@
         ton.src = quelle; ton.addEventListener('loadedmetadata', () => { try { ton.currentTime = t; } catch (e) { /* egal */ } }, { once: true }); tonStarten(a);
       }
     }, 2000);
+    // Vorladen: Die nächsten Abschnitte schon während des laufenden laden (der Service Worker legt sie im Zwischenspeicher ab).
+    // Sonst braucht der Wechsel bei dunklem Bildschirm eine frische Netzverbindung; Android drosselt sie dann, Text und Bild
+    // springen weiter, aber der Ton fehlt, bis das Display wieder an ist.
+    const vorgeladen = new Set();
+    function vorladen() {
+      if (!window.caches || navigator.onLine === false || !/^http/.test(location.protocol)) return;
+      for (let k = 1; k <= 2; k++) {
+        const u = liste[i + k] && liste[i + k].audio;
+        if (!u || vorgeladen.has(u)) continue;
+        vorgeladen.add(u);
+        caches.match(u, { ignoreSearch: true }).then(h => { if (!h) return fetch(u).then(r => { if (!r.ok) vorgeladen.delete(u); return r.arrayBuffer(); }); })
+          .catch(() => vorgeladen.delete(u)); // später noch einmal versuchen
+      }
+    }
+    ton.addEventListener('timeupdate', () => { if (!vorladen.t || Date.now() - vorladen.t > 15000) { vorladen.t = Date.now(); vorladen(); } });
     // Satzmarkierung beim Audio: grob nach Zeichenanteil
     ton.addEventListener('timeupdate', () => {
       if (!ton.duration || !teile.length) return;
