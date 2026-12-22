@@ -108,7 +108,7 @@ def prompt(name, motiv, quelle):
     return f"### {name}.png · Referenzbilder: {', '.join(refs) if refs else 'keine'} · {quelle}\n```\n" + ' '.join(teile) + '\n```\n'
 
 print('# Geschichten-Spiel – Bild-Prompts Stolz und Vorurteil')
-print('Stand: 22.12.2026 · Entwurf, Bilder noch nicht freigegeben · Gehört zu: bildstil-v0.2.md, spielplan-v0.1.md, drehbuch-kapitel-01 bis -12.md · erzeugt mit tools/erzeugen/bildprompts_stolz.py\n')
+print('Stand: 22.12.2026 · Bilder freigegeben 22.12. (mit Spiel-Hörbuch bis 9 $) · Gehört zu: bildstil-v0.2.md, spielplan-v0.1.md, drehbuch-kapitel-01 bis -12.md · erzeugt mit tools/erzeugen/bildprompts_stolz.py\n')
 print('## 0. Festlegungen')
 print('- Stil wie bildstil-v0.2 (dezent kolorierter Holzstich), England um 1811, gedämpfte Garten- und Stofffarben†. Keine Künstler- oder Filmnamen. Randlos 9:16.')
 print('- Rahmen englisch, Motiv deutsch wörtlich aus der **Bild:**-Zeile des Drehbuchs.')
