@@ -1,0 +1,945 @@
+[
+{
+"id": "b1k01",
+"band": 1,
+"nr": 1,
+"titel": "Am Nordpol",
+"teile": [
+"b1k01_01",
+"b1k01_02",
+"b1k01_03",
+"b1k01_04",
+"b1k01_05",
+"b1k01_06",
+"b1k01_07"
+],
+"zeichen": 23297,
+"bilder": 0
+},
+{
+"id": "b1k02",
+"band": 1,
+"nr": 2,
+"titel": "Das Geheimnis des Pols",
+"teile": [
+"b1k02_01",
+"b1k02_02",
+"b1k02_03",
+"b1k02_04",
+"b1k02_05",
+"b1k02_06"
+],
+"zeichen": 23400,
+"bilder": 0
+},
+{
+"id": "b1k03",
+"band": 1,
+"nr": 3,
+"titel": "Die Bewohner des Mars",
+"teile": [
+"b1k03_01",
+"b1k03_02",
+"b1k03_03",
+"b1k03_04"
+],
+"zeichen": 16083,
+"bilder": 0
+},
+{
+"id": "b1k04",
+"band": 1,
+"nr": 4,
+"titel": "Der Sturz des Ballons",
+"teile": [
+"b1k04_01",
+"b1k04_02",
+"b1k04_03"
+],
+"zeichen": 9950,
+"bilder": 0
+},
+{
+"id": "b1k05",
+"band": 1,
+"nr": 5,
+"titel": "Auf der künstlichen Insel",
+"teile": [
+"b1k05_01",
+"b1k05_02",
+"b1k05_03",
+"b1k05_04",
+"b1k05_05"
+],
+"zeichen": 20200,
+"bilder": 0
+},
+{
+"id": "b1k06",
+"band": 1,
+"nr": 6,
+"titel": "In der Pflege der Fee",
+"teile": [
+"b1k06_01",
+"b1k06_02",
+"b1k06_03",
+"b1k06_04",
+"b1k06_05"
+],
+"zeichen": 18491,
+"bilder": 0
+},
+{
+"id": "b1k07",
+"band": 1,
+"nr": 7,
+"titel": "Neue Rätsel",
+"teile": [
+"b1k07_01",
+"b1k07_02",
+"b1k07_03",
+"b1k07_04",
+"b1k07_05"
+],
+"zeichen": 18367,
+"bilder": 0
+},
+{
+"id": "b1k08",
+"band": 1,
+"nr": 8,
+"titel": "Die Herren des Weltraums",
+"teile": [
+"b1k08_01",
+"b1k08_02",
+"b1k08_03",
+"b1k08_04",
+"b1k08_05",
+"b1k08_06"
+],
+"zeichen": 21041,
+"bilder": 0
+},
+{
+"id": "b1k09",
+"band": 1,
+"nr": 9,
+"titel": "Die Gäste der Marsbewohner",
+"teile": [
+"b1k09_01",
+"b1k09_02",
+"b1k09_03",
+"b1k09_04",
+"b1k09_05"
+],
+"zeichen": 21601,
+"bilder": 0
+},
+{
+"id": "b1k10",
+"band": 1,
+"nr": 10,
+"titel": "La und Saltner",
+"teile": [
+"b1k10_01",
+"b1k10_02",
+"b1k10_03",
+"b1k10_04",
+"b1k10_05",
+"b1k10_06"
+],
+"zeichen": 25342,
+"bilder": 0
+},
+{
+"id": "b1k11",
+"band": 1,
+"nr": 11,
+"titel": "Martier und Menschen",
+"teile": [
+"b1k11_01",
+"b1k11_02",
+"b1k11_03",
+"b1k11_04",
+"b1k11_05",
+"b1k11_06",
+"b1k11_07"
+],
+"zeichen": 24273,
+"bilder": 0
+},
+{
+"id": "b1k12",
+"band": 1,
+"nr": 12,
+"titel": "Die Raumschiffer",
+"teile": [
+"b1k12_01",
+"b1k12_02",
+"b1k12_03",
+"b1k12_04",
+"b1k12_05",
+"b1k12_06",
+"b1k12_07",
+"b1k12_08"
+],
+"zeichen": 30403,
+"bilder": 0
+},
+{
+"id": "b1k13",
+"band": 1,
+"nr": 13,
+"titel": "Das Abenteuer am Südpol",
+"teile": [
+"b1k13_01",
+"b1k13_02",
+"b1k13_03",
+"b1k13_04",
+"b1k13_05"
+],
+"zeichen": 19165,
+"bilder": 0
+},
+{
+"id": "b1k14",
+"band": 1,
+"nr": 14,
+"titel": "Zwischen Erde und Mars",
+"teile": [
+"b1k14_01",
+"b1k14_02",
+"b1k14_03",
+"b1k14_04",
+"b1k14_05"
+],
+"zeichen": 19103,
+"bilder": 0
+},
+{
+"id": "b1k15",
+"band": 1,
+"nr": 15,
+"titel": "6356 Kilometer über dem Nordpol",
+"teile": [
+"b1k15_01",
+"b1k15_02",
+"b1k15_03",
+"b1k15_04",
+"b1k15_05",
+"b1k15_06",
+"b1k15_07"
+],
+"zeichen": 24401,
+"bilder": 0
+},
+{
+"id": "b1k16",
+"band": 1,
+"nr": 16,
+"titel": "Die Auslicht nach der Heimat",
+"teile": [
+"b1k16_01",
+"b1k16_02",
+"b1k16_03",
+"b1k16_04",
+"b1k16_05",
+"b1k16_06"
+],
+"zeichen": 24565,
+"bilder": 0
+},
+{
+"id": "b1k17",
+"band": 1,
+"nr": 17,
+"titel": "Pläne und Sorgen",
+"teile": [
+"b1k17_01",
+"b1k17_02",
+"b1k17_03",
+"b1k17_04",
+"b1k17_05",
+"b1k17_06",
+"b1k17_07",
+"b1k17_08"
+],
+"zeichen": 30305,
+"bilder": 0
+},
+{
+"id": "b1k18",
+"band": 1,
+"nr": 18,
+"titel": "Die Botschaft der Marsstaaten",
+"teile": [
+"b1k18_01",
+"b1k18_02",
+"b1k18_03",
+"b1k18_04"
+],
+"zeichen": 16789,
+"bilder": 0
+},
+{
+"id": "b1k19",
+"band": 1,
+"nr": 19,
+"titel": "Die Freiheit des Willens",
+"teile": [
+"b1k19_01",
+"b1k19_02",
+"b1k19_03",
+"b1k19_04",
+"b1k19_05"
+],
+"zeichen": 19982,
+"bilder": 0
+},
+{
+"id": "b1k20",
+"band": 1,
+"nr": 20,
+"titel": "Das neue Luftschiff",
+"teile": [
+"b1k20_01",
+"b1k20_02",
+"b1k20_03",
+"b1k20_04",
+"b1k20_05",
+"b1k20_06"
+],
+"zeichen": 21665,
+"bilder": 0
+},
+{
+"id": "b1k21",
+"band": 1,
+"nr": 21,
+"titel": "Der Sohn des Martiers",
+"teile": [
+"b1k21_01",
+"b1k21_02",
+"b1k21_03",
+"b1k21_04",
+"b1k21_05",
+"b1k21_06",
+"b1k21_07"
+],
+"zeichen": 26356,
+"bilder": 0
+},
+{
+"id": "b1k22",
+"band": 1,
+"nr": 22,
+"titel": "Schnelle Fahrt",
+"teile": [
+"b1k22_01",
+"b1k22_02",
+"b1k22_03",
+"b1k22_04",
+"b1k22_05"
+],
+"zeichen": 18322,
+"bilder": 0
+},
+{
+"id": "b1k23",
+"band": 1,
+"nr": 23,
+"titel": "Ismas Entschluß",
+"teile": [
+"b1k23_01",
+"b1k23_02",
+"b1k23_03",
+"b1k23_04",
+"b1k23_05",
+"b1k23_06",
+"b1k23_07"
+],
+"zeichen": 27913,
+"bilder": 0
+},
+{
+"id": "b1k24",
+"band": 1,
+"nr": 24,
+"titel": "Die Lichtdepelche",
+"teile": [
+"b1k24_01",
+"b1k24_02",
+"b1k24_03",
+"b1k24_04"
+],
+"zeichen": 17352,
+"bilder": 0
+},
+{
+"id": "b1k25",
+"band": 1,
+"nr": 25,
+"titel": "Engländer und Martier",
+"teile": [
+"b1k25_01",
+"b1k25_02",
+"b1k25_03",
+"b1k25_04",
+"b1k25_05"
+],
+"zeichen": 20232,
+"bilder": 0
+},
+{
+"id": "b1k26",
+"band": 1,
+"nr": 26,
+"titel": "Der Kampf mit dem Luftschiff",
+"teile": [
+"b1k26_01",
+"b1k26_02",
+"b1k26_03",
+"b1k26_04",
+"b1k26_05",
+"b1k26_06",
+"b1k26_07"
+],
+"zeichen": 26727,
+"bilder": 0
+},
+{
+"id": "b1k27",
+"band": 1,
+"nr": 27,
+"titel": "Auf dem Mars",
+"teile": [
+"b1k27_01",
+"b1k27_02",
+"b1k27_03",
+"b1k27_04",
+"b1k27_05",
+"b1k27_06",
+"b1k27_07"
+],
+"zeichen": 27655,
+"bilder": 0
+},
+{
+"id": "b1k28",
+"band": 1,
+"nr": 28,
+"titel": "Sehenswürdigkeiten des Mars",
+"teile": [
+"b1k28_01",
+"b1k28_02",
+"b1k28_03",
+"b1k28_04",
+"b1k28_05"
+],
+"zeichen": 18921,
+"bilder": 0
+},
+{
+"id": "b1k29",
+"band": 1,
+"nr": 29,
+"titel": "Das heimliche Frühstück",
+"teile": [
+"b1k29_01",
+"b1k29_02",
+"b1k29_03",
+"b1k29_04",
+"b1k29_05",
+"b1k29_06"
+],
+"zeichen": 23669,
+"bilder": 0
+},
+{
+"id": "b1k30",
+"band": 1,
+"nr": 30,
+"titel": "Das Erdmuseum",
+"teile": [
+"b1k30_01",
+"b1k30_02",
+"b1k30_03",
+"b1k30_04",
+"b1k30_05",
+"b1k30_06"
+],
+"zeichen": 20860,
+"bilder": 0
+},
+{
+"id": "b1k31",
+"band": 1,
+"nr": 31,
+"titel": "Mars-Politiker",
+"teile": [
+"b1k31_01",
+"b1k31_02",
+"b1k31_03",
+"b1k31_04",
+"b1k31_05",
+"b1k31_06"
+],
+"zeichen": 22683,
+"bilder": 0
+},
+{
+"id": "b1k32",
+"band": 1,
+"nr": 32,
+"titel": "Ideale",
+"teile": [
+"b1k32_01",
+"b1k32_02",
+"b1k32_03",
+"b1k32_04",
+"b1k32_05",
+"b1k32_06"
+],
+"zeichen": 19089,
+"bilder": 0
+},
+{
+"id": "b1k33",
+"band": 1,
+"nr": 33,
+"titel": "Fünfhundert Milliarden Steuern",
+"teile": [
+"b1k33_01",
+"b1k33_02",
+"b1k33_03",
+"b1k33_04",
+"b1k33_05"
+],
+"zeichen": 20578,
+"bilder": 0
+},
+{
+"id": "b1k34",
+"band": 1,
+"nr": 34,
+"titel": "Das Retrospektiv",
+"teile": [
+"b1k34_01",
+"b1k34_02",
+"b1k34_03",
+"b1k34_04",
+"b1k34_05",
+"b1k34_06",
+"b1k34_07"
+],
+"zeichen": 27214,
+"bilder": 0
+},
+{
+"id": "b1k35",
+"band": 1,
+"nr": 35,
+"titel": "Die Rente des Mars",
+"teile": [
+"b1k35_01",
+"b1k35_02",
+"b1k35_03",
+"b1k35_04",
+"b1k35_05",
+"b1k35_06"
+],
+"zeichen": 20595,
+"bilder": 0
+},
+{
+"id": "b1k36",
+"band": 1,
+"nr": 36,
+"titel": "Saltners Reise",
+"teile": [
+"b1k36_01",
+"b1k36_02",
+"b1k36_03",
+"b1k36_04",
+"b1k36_05"
+],
+"zeichen": 18727,
+"bilder": 0
+},
+{
+"id": "b1k37",
+"band": 1,
+"nr": 37,
+"titel": "Die Wüste Gol",
+"teile": [
+"b1k37_01",
+"b1k37_02",
+"b1k37_03",
+"b1k37_04",
+"b1k37_05"
+],
+"zeichen": 18656,
+"bilder": 0
+},
+{
+"id": "b1k38",
+"band": 1,
+"nr": 38,
+"titel": "Gefährlicher Ruheplatz",
+"teile": [
+"b1k38_01",
+"b1k38_02",
+"b1k38_03",
+"b1k38_04",
+"b1k38_05"
+],
+"zeichen": 17840,
+"bilder": 0
+},
+{
+"id": "b1k39",
+"band": 1,
+"nr": 39,
+"titel": "Die Martier sind auf der Erde!",
+"teile": [
+"b1k39_01",
+"b1k39_02",
+"b1k39_03",
+"b1k39_04",
+"b1k39_05"
+],
+"zeichen": 18796,
+"bilder": 0
+},
+{
+"id": "b1k40",
+"band": 1,
+"nr": 40,
+"titel": "Ismas Leiden",
+"teile": [
+"b1k40_01",
+"b1k40_02",
+"b1k40_03",
+"b1k40_04",
+"b1k40_05"
+],
+"zeichen": 19153,
+"bilder": 0
+},
+{
+"id": "b1k41",
+"band": 1,
+"nr": 41,
+"titel": "Die Schlacht bei Portsmouth",
+"teile": [
+"b1k41_01",
+"b1k41_02",
+"b1k41_03",
+"b1k41_04",
+"b1k41_05",
+"b1k41_06"
+],
+"zeichen": 22075,
+"bilder": 0
+},
+{
+"id": "b1k42",
+"band": 1,
+"nr": 42,
+"titel": "Das Protektorat über die Erde",
+"teile": [
+"b1k42_01",
+"b1k42_02",
+"b1k42_03",
+"b1k42_04",
+"b1k42_05"
+],
+"zeichen": 18242,
+"bilder": 0
+},
+{
+"id": "b1k43",
+"band": 1,
+"nr": 43,
+"titel": "Die Besiegten",
+"teile": [
+"b1k43_01",
+"b1k43_02",
+"b1k43_03",
+"b1k43_04"
+],
+"zeichen": 15614,
+"bilder": 0
+},
+{
+"id": "b1k44",
+"band": 1,
+"nr": 44,
+"titel": "Torms Flucht",
+"teile": [
+"b1k44_01",
+"b1k44_02",
+"b1k44_03",
+"b1k44_04",
+"b1k44_05",
+"b1k44_06",
+"b1k44_07"
+],
+"zeichen": 25760,
+"bilder": 0
+},
+{
+"id": "b1k45",
+"band": 1,
+"nr": 45,
+"titel": "Das Unglück des Vaterlands",
+"teile": [
+"b1k45_01",
+"b1k45_02",
+"b1k45_03",
+"b1k45_04",
+"b1k45_05"
+],
+"zeichen": 20374,
+"bilder": 0
+},
+{
+"id": "b1k46",
+"band": 1,
+"nr": 46,
+"titel": "Der Kultor der Deutschen",
+"teile": [
+"b1k46_01",
+"b1k46_02",
+"b1k46_03",
+"b1k46_04",
+"b1k46_05",
+"b1k46_06",
+"b1k46_07"
+],
+"zeichen": 28966,
+"bilder": 0
+},
+{
+"id": "b1k47",
+"band": 1,
+"nr": 47,
+"titel": "Isma",
+"teile": [
+"b1k47_01",
+"b1k47_02",
+"b1k47_03",
+"b1k47_04",
+"b1k47_05"
+],
+"zeichen": 20636,
+"bilder": 0
+},
+{
+"id": "b1k48",
+"band": 1,
+"nr": 48,
+"titel": "Der Justruktor von Bozen",
+"teile": [
+"b1k48_01",
+"b1k48_02",
+"b1k48_03",
+"b1k48_04",
+"b1k48_05",
+"b1k48_06",
+"b1k48_07"
+],
+"zeichen": 27718,
+"bilder": 0
+},
+{
+"id": "b1k49",
+"band": 1,
+"nr": 49,
+"titel": "Die Flucht in die Berge",
+"teile": [
+"b1k49_01",
+"b1k49_02",
+"b1k49_03",
+"b1k49_04",
+"b1k49_05"
+],
+"zeichen": 20933,
+"bilder": 0
+},
+{
+"id": "b1k50",
+"band": 1,
+"nr": 50,
+"titel": "Die Luft-Yacht",
+"teile": [
+"b1k50_01",
+"b1k50_02",
+"b1k50_03",
+"b1k50_04"
+],
+"zeichen": 15599,
+"bilder": 0
+},
+{
+"id": "b1k51",
+"band": 1,
+"nr": 51,
+"titel": "Martierinnen in Berlin",
+"teile": [
+"b1k51_01",
+"b1k51_02",
+"b1k51_03",
+"b1k51_04",
+"b1k51_05",
+"b1k51_06",
+"b1k51_07"
+],
+"zeichen": 26699,
+"bilder": 0
+},
+{
+"id": "b1k52",
+"band": 1,
+"nr": 52,
+"titel": "Im Erdgewitter",
+"teile": [
+"b1k52_01",
+"b1k52_02",
+"b1k52_03",
+"b1k52_04",
+"b1k52_05"
+],
+"zeichen": 17485,
+"bilder": 0
+},
+{
+"id": "b1k53",
+"band": 1,
+"nr": 53,
+"titel": "Schwankungen",
+"teile": [
+"b1k53_01",
+"b1k53_02",
+"b1k53_03",
+"b1k53_04",
+"b1k53_05"
+],
+"zeichen": 17161,
+"bilder": 0
+},
+{
+"id": "b1k54",
+"band": 1,
+"nr": 54,
+"titel": "Auf der Sternwarte",
+"teile": [
+"b1k54_01",
+"b1k54_02",
+"b1k54_03",
+"b1k54_04",
+"b1k54_05"
+],
+"zeichen": 19329,
+"bilder": 0
+},
+{
+"id": "b1k55",
+"band": 1,
+"nr": 55,
+"titel": "In höchster Not",
+"teile": [
+"b1k55_01",
+"b1k55_02",
+"b1k55_03",
+"b1k55_04",
+"b1k55_05"
+],
+"zeichen": 21121,
+"bilder": 0
+},
+{
+"id": "b1k56",
+"band": 1,
+"nr": 56,
+"titel": "Selbsthilfe",
+"teile": [
+"b1k56_01",
+"b1k56_02",
+"b1k56_03",
+"b1k56_04",
+"b1k56_05"
+],
+"zeichen": 18412,
+"bilder": 0
+},
+{
+"id": "b1k57",
+"band": 1,
+"nr": 57,
+"titel": "Das Spiel verloren",
+"teile": [
+"b1k57_01",
+"b1k57_02",
+"b1k57_03",
+"b1k57_04",
+"b1k57_05",
+"b1k57_06",
+"b1k57_07"
+],
+"zeichen": 27025,
+"bilder": 0
+},
+{
+"id": "b1k58",
+"band": 1,
+"nr": 58,
+"titel": "Lösung",
+"teile": [
+"b1k58_01",
+"b1k58_02",
+"b1k58_03",
+"b1k58_04",
+"b1k58_05",
+"b1k58_06"
+],
+"zeichen": 22895,
+"bilder": 0
+},
+{
+"id": "b1k59",
+"band": 1,
+"nr": 59,
+"titel": "Die Befreiung der Erde",
+"teile": [
+"b1k59_01",
+"b1k59_02",
+"b1k59_03",
+"b1k59_04",
+"b1k59_05",
+"b1k59_06",
+"b1k59_07",
+"b1k59_08"
+],
+"zeichen": 30302,
+"bilder": 0
+},
+{
+"id": "b1k60",
+"band": 1,
+"nr": 60,
+"titel": "Weltfrieden",
+"teile": [
+"b1k60_01",
+"b1k60_02",
+"b1k60_03",
+"b1k60_04",
+"b1k60_05",
+"b1k60_06",
+"b1k60_07",
+"b1k60_08"
+],
+"zeichen": 29827,
+"bilder": 0
+}
+]

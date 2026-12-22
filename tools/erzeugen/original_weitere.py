@@ -436,6 +436,25 @@ def stolz_und_vorurteil():
     schreiben('stolz-und-vorurteil', kapitel, anker, 'eigene Übersetzung (Austen 1813)', feste_teile=True, schluss_min=60)
 
 
+def auf_zwei_planeten():
+    """Laßwitz, Erstausgabe Felber 1897 (Deutsches Textarchiv), Schreibung angeglichen (quelle/werkzeuge/bauen.py); Titel aus dem Buch, vorgelesen."""
+    pfad = os.path.join(QUELLE, 'auf-zwei-planeten', 'quelle', 'auf-zwei-planeten-1897.md')
+    if not os.path.exists(pfad): return
+    text = open(pfad, encoding='utf-8').read()
+    assert not re.search(r'[Nn]eger|Nigger|[Zz]igeuner', text)
+    koepfe = re.findall(r'\n## \d+\. ([^\n]+)\n', text)
+    buch = {1: 'Erstes Buch. ', 27: 'Zweites Buch. '}
+    kapitel = [{'nr': i, 'titel': t, 'kopf': f'{buch.get(i, "")}Kapitel {i}. {t}.', 'absaetze': [z.strip() for z in a.split('\n') if absatz_ok(z.strip())]}
+               for i, (t, a) in enumerate(zip(koepfe, re.split(r'\n## [^\n]+\n', text)[1:]), 1)]
+    assert len(kapitel) == 60
+    kapitel[0]['vorab'] = ('Hinweis: Dieses Hörbuch folgt der Erstausgabe von 1897. Was darin über den Mars und den Nordpol steht, war damals '
+                           'eine Vermutung; am Nordpol war noch niemand gewesen. Die Inuit heißen im Buch Eskimos, und die Marsbewohner reden '
+                           'abfällig über sie. So redeten damals viele Europäer. Diese Sicht teilen wir nicht.')
+    lv = levels('auf-zwei-planeten') if os.path.isdir(os.path.join(APP, 'buecher', 'auf-zwei-planeten', 'levels')) else []
+    anker = anker_setzen([(ki, a, t) for ki, k in enumerate(kapitel) for a, t in enumerate(k['absaetze'])], sorted(lv, key=lambda l: l['id']))
+    schreiben('auf-zwei-planeten', kapitel, anker, 'Erstausgabe 1897, Schreibung angeglichen, sonst', feste_teile=True, schluss_min=60)
+
+
 ziel = sys.argv[2:] or ['poe', 'schatzinsel', 'silbersee', 'zeitmaschine']
 if 'poe' in ziel: poe()
 if 'schatzinsel' in ziel: schatzinsel()
@@ -446,3 +465,4 @@ if 'tom-sawyer' in ziel: tom_sawyer()
 if 'robinson' in ziel: robinson()
 if 'jane-eyre' in ziel: jane_eyre()
 if 'stolz-und-vorurteil' in ziel: stolz_und_vorurteil()
+if 'auf-zwei-planeten' in ziel: auf_zwei_planeten()
