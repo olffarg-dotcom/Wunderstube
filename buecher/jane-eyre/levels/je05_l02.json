@@ -1,0 +1,73 @@
+{
+ "id": "je05_l02",
+ "kapitel": 5,
+ "kapitelTitel": "Der Hausherr",
+ "level": 2,
+ "titel": "Drei seltsame Bilder",
+ "buch": "Jane Eyre (Charlotte Brontë)",
+ "bild": "buecher/jane-eyre/bilder/je05_02_drei-seltsame-bilder.svg",
+ "szene": "Er blättert in meiner Mappe. Drei Bilder legt er zur Seite. „Woher haben Sie das?“, fragt er. „Aus meinem Kopf.“ Auf dem ersten ist ein wildes Meer. Auf einem Mast sitzt ein schwarzer Vogel und hält ein goldenes Armband im Schnabel. Auf dem zweiten steigt über einem Hügel eine Frau aus dem Abendhimmel, mit einem Stern auf der Stirn. Auf dem dritten ragt ein Eisberg auf, und am Himmel leuchtet das Nordlicht. „Waren Sie glücklich, als Sie das malten?“ „Ja“, sage ich. „Aber in meinem Kopf waren die Bilder viel schöner.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Finde fünf Dinge auf Janes drei Bildern.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "Schwarzer Vogel",
+     "x": 24,
+     "y": 24,
+     "r": 8
+    },
+    {
+     "id": "z2",
+     "name": "Goldenes Armband",
+     "x": 32,
+     "y": 32,
+     "r": 5
+    },
+    {
+     "id": "z3",
+     "name": "Stern auf der Stirn",
+     "x": 64,
+     "y": 38,
+     "r": 5
+    },
+    {
+     "id": "z4",
+     "name": "Eisberg",
+     "x": 40,
+     "y": 78,
+     "r": 11
+    },
+    {
+     "id": "z5",
+     "name": "Nordlicht",
+     "x": 66,
+     "y": 66,
+     "r": 9
+    }
+   ],
+   "stoerer": [],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Hier ist nichts Gesuchtes.",
+   "tipps": [
+    "† Auf jedem der drei Bilder ist mindestens ein Fundstück."
+   ],
+   "notiz": "»Aus meinem eigenen Kopfe«, sagt Jane über ihre Einfälle. Mrs. Fairfax erzählt ihr danach, dass Mr. Rochester Kummer mit der Familie hatte. Sein Bruder ist vor neun Jahren gestorben. Mehr will oder kann sie nicht sagen."
+  }
+ ],
+ "aufloesung": "Er sah sich alles lange an. „Für ein Schulmädchen sind die Zeichnungen sehr eigen“, murmelte er. Dann schaute er plötzlich auf die Uhr. „Neun! Was fällt Ihnen ein, Adele so lange aufbleiben zu lassen?“ Und schon mussten wir alle gehen. Was für ein launischer Mensch!",
+ "belohnung": {
+  "ep": 170,
+  "perlen": 17,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Nordlicht",
+  "text": "Nordlichter leuchten hoch oben in der Luft. Teilchen von der Sonne treffen dort auf die Lufthülle der Erde. Meist sieht man sie weit im Norden, manchmal aber auch in Deutschland."
+ },
+ "bildLoesung": "buecher/jane-eyre/bilder/je05_02b_neun-uhr.svg"
+}

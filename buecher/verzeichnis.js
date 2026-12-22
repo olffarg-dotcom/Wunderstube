@@ -13,6 +13,7 @@ Buecher.verzeichnis([
   { id: 'zeitmaschine', titel: 'Die Zeitmaschine', autor: 'H. G. Wells', autorId: 'wells' },
   { id: 'tom-sawyer', titel: 'Tom Sawyers Abenteuer', autor: 'Mark Twain', autorId: 'twain' },
   { id: 'robinson', titel: 'Robinson Crusoe', autor: 'Daniel Defoe', autorId: 'defoe' },
+  { id: 'jane-eyre', titel: 'Jane Eyre', autor: 'Charlotte Brontë', autorId: 'bronte' },
   { id: 'cthulhu', titel: 'Der Ruf des Cthulhu', autor: 'H. P. Lovecraft', autorId: 'lovecraft' },
   { id: 'farbe', titel: 'Die Farbe aus dem All', autor: 'H. P. Lovecraft', autorId: 'lovecraft' },
   { id: 'dunwich', titel: 'Das Grauen von Dunwich', autor: 'H. P. Lovecraft', autorId: 'lovecraft' },

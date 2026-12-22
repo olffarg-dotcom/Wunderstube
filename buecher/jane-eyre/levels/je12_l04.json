@@ -1,0 +1,92 @@
+{
+ "id": "je12_l04",
+ "kapitel": 12,
+ "kapitelTitel": "Moorhouse",
+ "level": 4,
+ "titel": "Die Dorfschule",
+ "buch": "Jane Eyre (Charlotte Brontë)",
+ "bild": "buecher/jane-eyre/bilder/je12_04_die-dorfschule.svg",
+ "szene": "Heute Morgen habe ich die Schule aufgeschlossen. Zwanzig Mädchen saßen vor mir. Nur drei können lesen, und keine kann schreiben. Am Abend bekommt die kleine Alice eine Orange, denn sie hilft mir im Haushalt. Danach stehe ich an meiner Tür und schaue zu den Hügeln. Da muss ich weinen, weil ich an Mr. Rochester denke. St. John kommt mit einem Paket. Von seinen Schwestern! Es ist ein Malkasten. Dann hören wir eine helle Stimme: „Guten Abend, Mr. Rivers!“ Vor uns steht Rosamond Oliver, das schönste Mädchen der Gegend. Sie bezahlt für Alice Kleidung und Schule.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Ordne Janes ersten Schultag.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Jane schließt die Schule auf"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Sie zählt zwanzig Mädchen"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Alice bekommt eine Orange"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Jane weint an der Tür"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "St. John bringt den Malkasten"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Rosamond sagt Guten Abend"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Die Orange gibt es am Abend. Rosamond kommt nach St. John."
+   ],
+   "notiz": "Jane ist nicht sofort glücklich. Sie muss sich erst daran erinnern, dass ihre armen Schülerinnen »ebensogut von Fleisch und Blut sind« wie die Kinder der feinsten Familien. Bald lernen die Mädchen schnell, und im Dorf mögen sie alle."
+  }
+ ],
+ "aufloesung": "Rosamond streichelte Carlo, St. Johns alten Hund. „Mein Vater fragt, warum Sie nie mehr kommen“, sagte sie. St. John wurde rot. Er zertrat ein paar weiße Blumen. „Heute nicht, Miss Rosamond“, sagte er steif. Dabei sah doch jeder, wie gern er sie hatte!",
+ "belohnung": {
+  "ep": 260,
+  "perlen": 26,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Orangen",
+  "text": "Orangen wachsen nur, wo es warm ist. Nach England kamen sie mit dem Schiff, meist aus Spanien und Portugal. Für ein Dorfkind war eine ganze Orange ein tolles Geschenk."
+ },
+ "bildLoesung": "buecher/jane-eyre/bilder/je12_04b_rosamond-und-carlo.svg"
+}

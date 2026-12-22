@@ -1,0 +1,92 @@
+{
+ "id": "je02_l03",
+ "kapitel": 2,
+ "kapitelTitel": "Die Schule Lowood",
+ "level": 3,
+ "titel": "Ein Tag in Lowood",
+ "buch": "Jane Eyre (Charlotte Brontë)",
+ "bild": "buecher/jane-eyre/bilder/je02_03_ein-tag-in-lowood.svg",
+ "szene": "Hier läuft jeder Tag gleich ab, immer nach der Glocke. Wir stehen im Dunkeln auf. Vor dem Frühstück lesen wir in der Bibel. Dann lernen wir bis zwölf Uhr. Mittags riecht das Essen nach altem Fett. Danach lernen wir weiter bis fünf. Endlich gibt es einen kleinen Becher Kaffee und eine halbe Scheibe dunkles Brot. Ich könnte zwei davon essen! Eine halbe Stunde haben wir frei, dann wird wieder gelernt. Am Ende kommen ein Glas Wasser, ein Stück Haferkuchen und das Gebet. Und dann ab ins Bett!",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Bring den Schultag in die richtige Reihenfolge.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Im Dunkeln aufstehen"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Bibel lesen"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Frühstück"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Lernen bis zwölf"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Kaffee mit einer halben Scheibe Brot"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Haferkuchen, Gebet und Bett"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Vor dem Frühstück wird schon gelesen. Der Kaffee kommt am Nachmittag."
+   ],
+   "notiz": "»Das war mein erster Tag in Lowood.« Am Sonntag war es noch härter. Da liefen die Mädchen im Schnee ohne Stiefel zwei Meilen weit zur Kirche und saßen dort stundenlang mit nassen Füßen."
+  }
+ ],
+ "aufloesung": "So ging mein erster Tag in Lowood zu Ende. Am nächsten Morgen konnten wir uns nicht einmal waschen: Das Wasser in den Krügen war gefroren. Und der Haferbrei? Er war nicht angebrannt. Aber es war so wenig! Ich wünschte mir die doppelte Portion.",
+ "belohnung": {
+  "ep": 130,
+  "perlen": 13,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Die echte Schule",
+  "text": "Charlotte Brontë kannte so eine Schule. Mit acht Jahren kam sie mit ihren Schwestern nach Cowan Bridge. Dort war es kalt, und das Essen war schlecht. Zwei ihrer Schwestern wurden krank und starben. Daran dachte sie, als sie Lowood beschrieb."
+ },
+ "bildLoesung": "buecher/jane-eyre/bilder/je02_03b_eis-im-waschkrug.svg"
+}

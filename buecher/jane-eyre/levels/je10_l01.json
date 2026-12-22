@@ -1,0 +1,73 @@
+{
+ "id": "je10_l01",
+ "kapitel": 10,
+ "kapitelTitel": "Die Hochzeit",
+ "level": 1,
+ "titel": "Der gespaltene Baum",
+ "buch": "Jane Eyre (Charlotte Brontë)",
+ "bild": "buecher/jane-eyre/bilder/je10_01_der-gespaltene-baum.svg",
+ "szene": "Morgen ist meine Hochzeit. Meine Koffer sind gepackt. Aber ich habe Angst und halte es drinnen nicht aus. Mr. Rochester ist noch nicht zurück, und es stürmt. Im Garten stehe ich vor der alten Kastanie. Der Blitz hat sie in zwei Hälften gespalten, doch unten halten die Wurzeln sie zusammen. „Gut, dass ihr euch nicht loslasst“, sage ich zu dem Baum. Durch den Spalt sehe ich den Mond, rot wie Blut. Im Gras liegen Äpfel, die der Wind abgerissen hat. Ich laufe zum Parktor. Da, Hufschläge! Vorneweg rennt Pilot.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Finde fünf Dinge in dieser Sturmnacht.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "Gespaltener Baum",
+     "x": 34,
+     "y": 46,
+     "r": 15
+    },
+    {
+     "id": "z2",
+     "name": "Roter Mond",
+     "x": 38,
+     "y": 20,
+     "r": 8
+    },
+    {
+     "id": "z3",
+     "name": "Äpfel im Gras",
+     "x": 24,
+     "y": 86,
+     "r": 9
+    },
+    {
+     "id": "z4",
+     "name": "Parktor",
+     "x": 84,
+     "y": 48,
+     "r": 11
+    },
+    {
+     "id": "z5",
+     "name": "Hund Pilot",
+     "x": 66,
+     "y": 78,
+     "r": 9
+    }
+   ],
+   "stoerer": [],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Hier ist nichts Gesuchtes.",
+   "tipps": [
+    "† Der Mond scheint durch den Spalt im Baum. Pilot läuft vor dem Tor."
+   ],
+   "notiz": "Auf den Kofferschildern steht schon »Mrs. Rochester, Western Hotel, London«. Jane bringt es nicht fertig, sie anzunageln. Diese Mrs. Rochester gibt es ja noch gar nicht, findet sie."
+  }
+ ],
+ "aufloesung": "Mr. Rochester hob mich zu sich aufs Pferd. „Du kannst wohl nicht ohne mich sein!“, lachte er. Dann fühlte er meine heißen Hände. „Ist etwas passiert?“ „Jetzt habe ich keine Angst mehr“, sagte ich. „Aber gestern Nacht, als Sie weg waren, da war jemand in meinem Zimmer.“",
+ "belohnung": {
+  "ep": 240,
+  "perlen": 24,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Blitz und Baum",
+  "text": "Ein Blitz ist heißer als die Oberfläche der Sonne. Das Wasser im Baum verdampft schlagartig und sprengt das Holz. Stell dich bei Gewitter deshalb nie unter einen Baum!"
+ },
+ "bildLoesung": "buecher/jane-eyre/bilder/je10_01b_auf-dem-pferd.svg"
+}

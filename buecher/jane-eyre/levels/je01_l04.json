@@ -1,0 +1,85 @@
+{
+ "id": "je01_l04",
+ "kapitel": 1,
+ "kapitelTitel": "Das rote Zimmer",
+ "level": 4,
+ "titel": "Mr. Lloyd fragt nach",
+ "buch": "Jane Eyre (Charlotte Brontë)",
+ "bild": "buecher/jane-eyre/bilder/je01_04_mr-lloyd-fragt-nach.svg",
+ "szene": "Ich wache in meinem Bett auf. Am Rand sitzt Mr. Lloyd, der Apotheker. Er ist kein Verwandter und keiner aus dem Haus. Wie gut das tut! Am nächsten Tag kommt er wieder. „Du hast geweint“, sagt er. „Warum?“ Bessie meint, ich wolle in der Kutsche mitfahren. „Nein“, sage ich, „weil ich so unglücklich bin!“ Er schickt sie zum Essen und hört mir zu. Ich erzähle ihm von John und vom roten Zimmer. „Möchtest du denn in eine Schule gehen?“, fragt er. Eine Schule? Eine Reise, ein neues Leben! „Ja“, sage ich.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was erfährt Mr. Lloyd?",
+   "frage": "Was ist Mr. Lloyd von Beruf?",
+   "optionen": [
+    {
+     "text": "Apotheker",
+     "richtig": true
+    },
+    {
+     "text": "Lehrer"
+    },
+    {
+     "text": "Kutscher"
+    }
+   ],
+   "tipps": [
+    "† Er kennt sich mit Medizin aus."
+   ],
+   "notiz": "»Erstens habe ich keinen Vater, keine Mutter, keinen Bruder, keine Schwester.« So fing Jane an, Mr. Lloyd ihr Unglück zu erklären. Zu armen Verwandten wollte sie aber auch nicht. Dass Arme gütig sein können, wusste sie noch nicht."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was erfährt Mr. Lloyd?",
+   "frage": "Warum hat Jane geweint?",
+   "optionen": [
+    {
+     "text": "Sie ist unglücklich.",
+     "richtig": true
+    },
+    {
+     "text": "Sie wollte Kutsche fahren."
+    },
+    {
+     "text": "Sie hat ihr Buch verloren."
+    }
+   ],
+   "tipps": [
+    "† Es liegt nicht an der Kutsche."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was erfährt Mr. Lloyd?",
+   "frage": "Was wünscht sie sich?",
+   "optionen": [
+    {
+     "text": "eine Schule",
+     "richtig": true
+    },
+    {
+     "text": "ein eigenes Pferd"
+    },
+    {
+     "text": "ein größeres Zimmer"
+    }
+   ],
+   "tipps": [
+    "† Dort könnte sie lernen und neu anfangen."
+   ]
+  }
+ ],
+ "aufloesung": "Mr. Lloyd stand auf. „Das Kind braucht andere Luft“, murmelte er. Dann sprach er mit meiner Tante. Abends hörte ich die Mädchen flüstern: Meine Tante war froh, mich loszuwerden. Und ich erfuhr zum ersten Mal von meinen Eltern. Mein Vater war ein armer Pfarrer gewesen. Er und meine Mutter starben im selben Monat an Fieber.",
+ "belohnung": {
+  "ep": 110,
+  "perlen": 11,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Apotheker als Arzt",
+  "text": "Ein Arzt war im alten England teuer. Bei kleineren Leiden und für das Personal holte man oft den Apotheker. Mrs. Reed ruft ihn auch für Jane. Für ihre eigenen Kinder nimmt sie einen Arzt. Sachinfo† (die Regel im Haus Reed steht im Buch)."
+ },
+ "bildLoesung": "buecher/jane-eyre/bilder/je01_04b_fluestern-am-abend.svg"
+}

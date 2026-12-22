@@ -1,0 +1,85 @@
+{
+ "id": "je04_l04",
+ "kapitel": 4,
+ "kapitelTitel": "Thornfield-Hall",
+ "level": 4,
+ "titel": "Das Lachen im dritten Stock",
+ "buch": "Jane Eyre (Charlotte Brontë)",
+ "bild": "buecher/jane-eyre/bilder/je04_04_das-lachen-im-dritten-stock.svg",
+ "szene": "Ich bin allein im dunklen Flur. Da höre ich ein Lachen. Es klingt deutlich, aber kein bisschen froh. Dann wird es lauter, sodass es in allen leeren Zimmern hallt. „Mrs. Fairfax!“, rufe ich. „Haben Sie das gehört?“ „Das wird Grace Poole gewesen sein“, sagt sie ruhig. „Sie näht hier oben.“ Sie ruft den Namen, und gleich neben mir geht eine Tür auf. Heraus kommt eine Frau mit rotem Haar und einem harten Gesicht. Wie ein Gespenst sieht sie wirklich nicht aus. „Zu viel Lärm, Grace“, sagt Mrs. Fairfax. „Denk an deine Anweisungen!“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was ist im dritten Stock los?",
+   "frage": "Wie klingt das Lachen?",
+   "optionen": [
+    {
+     "text": "deutlich, aber freudlos",
+     "richtig": true
+    },
+    {
+     "text": "leise und lieb"
+    },
+    {
+     "text": "wie ein Kinderlachen"
+    }
+   ],
+   "tipps": [
+    "† Hört es sich froh an?"
+   ],
+   "notiz": "»Es war ein seltsames Lachen, deutlich, förmlich, freudlos.« Hätte Jane es nachts gehört, sie hätte an Gespenster geglaubt. In den nächsten Wochen hört sie es immer wieder. Grace selbst redet kaum ein Wort."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was ist im dritten Stock los?",
+   "frage": "Wer hat nach Meinung von Mrs. Fairfax gelacht?",
+   "optionen": [
+    {
+     "text": "Grace Poole",
+     "richtig": true
+    },
+    {
+     "text": "Adele"
+    },
+    {
+     "text": "ein Geist"
+    }
+   ],
+   "tipps": [
+    "† Mrs. Fairfax ruft gleich ihren Namen."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was ist im dritten Stock los?",
+   "frage": "Was macht Grace Poole hier oben?",
+   "optionen": [
+    {
+     "text": "Sie näht.",
+     "richtig": true
+    },
+    {
+     "text": "Sie füttert die Krähen."
+    },
+    {
+     "text": "Sie unterrichtet Adele."
+    }
+   ],
+   "tipps": [
+    "† Mrs. Fairfax sagt, woran sie arbeitet."
+   ]
+  }
+ ],
+ "aufloesung": "Grace knickste stumm und ging wieder hinein. Ich wunderte mich: So eine ruhige Frau und so ein unheimliches Lachen? Doch da lief uns unten schon Adele entgegen. „Das Essen ist fertig“, rief sie, „und ich habe großen Hunger!“",
+ "belohnung": {
+  "ep": 170,
+  "perlen": 17,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Unheimliche Häuser",
+  "text": "Dunkle Gänge, verschlossene Türen, seltsame Geräusche: Solche Geschichten nennt man Schauerromane. Sie waren vor zweihundert Jahren sehr beliebt. Charlotte Brontë kannte sie gut."
+ },
+ "bildLoesung": "buecher/jane-eyre/bilder/je04_04b_grace-poole.svg"
+}

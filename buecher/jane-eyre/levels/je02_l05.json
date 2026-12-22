@@ -1,0 +1,46 @@
+{
+ "id": "je02_l05",
+ "kapitel": 2,
+ "kapitelTitel": "Die Schule Lowood",
+ "level": 5,
+ "titel": "Die Tafel zerbricht",
+ "buch": "Jane Eyre (Charlotte Brontë)",
+ "bild": "buecher/jane-eyre/bilder/je02_05_die-tafel-zerbricht.svg",
+ "szene": "Drei Wochen bin ich schon hier. Da tritt eine schwarze Säule ein: Mr. Brocklehurst! Er schimpft über das Brot mit Käse. Dann entdeckt er ein Mädchen mit roten Locken. „Die Haare müssen ab!“, ruft er. Dabei sind die Locken echt. Seine Frau und seine Töchter kommen dazu, in Samt, Pelz und mit künstlichen Locken. Ich verstecke mein Gesicht hinter meiner Schiefertafel. Da rutscht sie mir aus der Hand. Krach! Alle sehen mich an. „Die mit der zerbrochenen Tafel soll vortreten!“ Ich muss auf einen hohen Stuhl. „Dieses Mädchen“, sagt er laut, „ist eine Lügnerin!“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "abfolge",
+   "aufgabe": "Mr. Brocklehursts Blick wandert. Halte die Tafel immer an die richtige Stelle.",
+   "bewegungen": [
+    "Links",
+    "Rechts",
+    "Oben",
+    "Unten",
+    "Mitte"
+   ],
+   "runden": [
+    3,
+    4,
+    5
+   ],
+   "anzeigeMs": 1600,
+   "tipps": [
+    "† Sprich leise mit: links, rechts, oben, unten, Mitte."
+   ],
+   "wort": "Blicke",
+   "notiz": "»Fürchte dich nicht, Jane, ich habe gesehen, daß es ein unglücklicher Zufall war«, flüstert Miss Temple noch. Sie kann Jane aber nicht schützen. Mr. Brocklehurst glaubt Mrs. Reed jedes Wort und fragt Jane gar nicht."
+  }
+ ],
+ "aufloesung": "Eine halbe Stunde musste ich dort oben stehen. Niemand durfte mit mir reden. Mir schnürte es die Kehle zu. Da ging ein Mädchen vorbei und sah mich an. Es war Helen, und sie lächelte. Plötzlich hatte ich Kraft. Ich schluckte die Tränen hinunter, hob den Kopf und stand fest.",
+ "belohnung": {
+  "ep": 150,
+  "perlen": 15,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Schiefertafeln",
+  "text": "Papier war teuer. Darum schrieben Schulkinder mit einem Griffel auf dünne Platten aus Schiefer. Mit einem Lappen war alles wieder weg. Fiel die Tafel herunter, zersprang sie leicht."
+ },
+ "bildLoesung": "buecher/jane-eyre/bilder/je02_05b_helens-laecheln.svg"
+}

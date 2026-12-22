@@ -1,0 +1,85 @@
+{
+ "id": "je01_l03",
+ "kapitel": 1,
+ "kapitelTitel": "Das rote Zimmer",
+ "level": 3,
+ "titel": "Eingesperrt",
+ "buch": "Jane Eyre (Charlotte Brontë)",
+ "bild": "buecher/jane-eyre/bilder/je01_03_eingesperrt.svg",
+ "szene": "Bessie und Miss Abbot setzen mich auf einen Hocker und schließen ab. Hier schläft nie jemand. Das Bett hat dunkelrote Vorhänge, auch der Teppich ist rot. Vor neun Jahren ist in diesem Zimmer mein Onkel gestorben. Er hat mich aufgenommen, als ich ein Baby war. Meine Tante musste ihm versprechen, gut für mich zu sorgen. Nun wird es dunkel. Im Spiegel sehe ich ein blasses kleines Gespenst: Das bin ich selbst! Plötzlich wandert ein Licht über die Wand. Kommt jetzt sein Geist? Ich schreie und rüttle an der Tür.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was weißt du über das rote Zimmer?",
+   "frage": "Wer ist in diesem Zimmer gestorben?",
+   "optionen": [
+    {
+     "text": "Janes Onkel",
+     "richtig": true
+    },
+    {
+     "text": "ihre Tante"
+    },
+    {
+     "text": "Miss Abbot"
+    }
+   ],
+   "tipps": [
+    "† Er hat Jane aufgenommen, als sie ein Baby war."
+   ],
+   "notiz": "»Ungerecht! – ungerecht!« Immer wieder dachte Jane dieses Wort. John wurde nie bestraft, sie immer. Sich selbst nannte sie »ein Mißton in Gateshead-Hall«: Sie passte zu niemandem dort."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was weißt du über das rote Zimmer?",
+   "frage": "Was hat die Tante ihm versprochen?",
+   "optionen": [
+    {
+     "text": "gut für Jane zu sorgen",
+     "richtig": true
+    },
+    {
+     "text": "das Haus zu verkaufen"
+    },
+    {
+     "text": "das Zimmer rot zu streichen"
+    }
+   ],
+   "tipps": [
+    "† Es geht darum, wie es Jane im Haus gehen soll."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was weißt du über das rote Zimmer?",
+   "frage": "Wen sieht Jane im Spiegel?",
+   "optionen": [
+    {
+     "text": "sich selbst",
+     "richtig": true
+    },
+    {
+     "text": "einen Geist"
+    },
+    {
+     "text": "John mit einer Lampe"
+    }
+   ],
+   "tipps": [
+    "† Wer steht vor dem Spiegel?"
+   ]
+  }
+ ],
+ "aufloesung": "Meine Tante kam, aber sie glaubte mir nicht. Sie schob mich zurück und schloß wieder zu. Mir wurde schwarz vor Augen. Heute weiß ich, was das Licht war: Jemand lief draußen mit einer Laterne über den Hof. Damals wusste ich es nicht.",
+ "belohnung": {
+  "ep": 110,
+  "perlen": 11,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Angst im Dunkeln",
+  "text": "Im Dunkeln sieht das Auge wenig, und das Gehirn ergänzt den Rest. So wird aus einem Lichtfleck schnell eine Gestalt. Dagegen hilft Licht, und dass jemand da ist."
+ },
+ "bildLoesung": "buecher/jane-eyre/bilder/je01_03b_die-laterne-im-hof.svg"
+}

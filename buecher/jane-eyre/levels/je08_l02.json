@@ -1,0 +1,100 @@
+{
+ "id": "je08_l02",
+ "kapitel": 8,
+ "kapitelTitel": "Zurück nach Gateshead",
+ "level": 2,
+ "titel": "Zwei ungleiche Schwestern",
+ "buch": "Jane Eyre (Charlotte Brontë)",
+ "bild": "buecher/jane-eyre/bilder/je08_02_zwei-ungleiche-schwestern.svg",
+ "szene": "Bessie drückt mich fest und kocht mir Tee wie früher. Dann gehe ich ins Herrenhaus. Meine Cousinen begrüßen mich kühl. Eliza ist lang und dünn und trägt ein glattes schwarzes Kleid mit einem Kreuz. Sie hat für jede Stunde einen Plan, steht früh auf und spart. Georgiana ist rund, blond und hübsch. Den ganzen Tag liegt sie auf dem Sofa und liest Romane. Am liebsten redet sie von den Festen in London. Miteinander sprechen die beiden fast nie. Früher hätte mich ihr Spott gekränkt. Jetzt merke ich: Es macht mir nichts mehr aus!",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Welche Karte gehört zu welcher Schwester?",
+   "tafeln": [
+    {
+     "id": "t1",
+     "name": "Eliza"
+    },
+    {
+     "id": "t2",
+     "name": "Georgiana"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Lang und dünn",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Ein Plan für jede Stunde",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Spart und steht früh auf",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Rund und blond",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Liegt auf dem Sofa",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Redet von Festen in London",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Eliza ist streng mit sich. Georgiana hat es gern bequem."
+   ],
+   "notiz": "»Georgina, ein dümmeres, eitleres und alberneres Tier als du hat sicherlich niemals auf Erden gewandelt«, schimpft Eliza. In der alten Übersetzung heißt Georgiana manchmal Georgina. Später heiratet sie einen reichen Mann, und Eliza geht ins Kloster."
+  }
+ ],
+ "aufloesung": "Ich setzte mich ans Fenster und zeichnete. Wie von selbst entstand ein Gesicht: breite Stirn, schwarze Brauen, dunkle Augen. „Ist das jemand, den Sie kennen?“, fragte Eliza. „Nur ausgedacht“, schwindelte ich. Dann malte ich auch die Schwestern. Da wurden sie gleich freundlicher.",
+ "belohnung": {
+  "ep": 220,
+  "perlen": 22,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Zwei Arten zu leben",
+  "text": "Jane findet, dass beiden etwas fehlt. Eliza hat viel Verstand, aber kaum Gefühl. Georgiana hat viel Gefühl, denkt aber nur an sich. Am besten ist beides zusammen. Der Gedanke steht im Buch."
+ },
+ "bildLoesung": "buecher/jane-eyre/bilder/je08_02b_das-gezeichnete-gesicht.svg"
+}

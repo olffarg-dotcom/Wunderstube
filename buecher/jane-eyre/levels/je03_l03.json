@@ -1,0 +1,100 @@
+{
+ "id": "je03_l03",
+ "kapitel": 3,
+ "kapitelTitel": "Helen und Miss Temple",
+ "level": 3,
+ "titel": "Frühling und Fieber",
+ "buch": "Jane Eyre (Charlotte Brontë)",
+ "bild": "buecher/jane-eyre/bilder/je03_03_fruehling-und-fieber.svg",
+ "szene": "Der Schnee ist weg. Im Garten blühen Krokusse und Schneeglöckchen, und im Mai wird der ganze Wald grün. Am schönsten ist mein Platz im Bach: ein breiter weißer Stein, zu dem ich barfuß wate. Doch in der Schule ist es still. Aus dem feuchten Tal ist ein Fieber gekommen. Fünfundvierzig von achtzig Mädchen liegen krank im Bett. Es riecht nach Medizin. Der Unterricht fällt aus, und Miss Temple bleibt Tag und Nacht bei den Kranken. Wir Gesunden dürfen draußen herumlaufen, so viel wir wollen. Der Arzt will es so.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Drinnen und draußen sind zwei Welten. Ordne zu.",
+   "tafeln": [
+    {
+     "id": "t1",
+     "name": "Draußen im Frühling"
+    },
+    {
+     "id": "t2",
+     "name": "Drinnen im Krankenhaus"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Der weiße Stein im Bach",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Der grüne Wald",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Krokusse und Schneeglöckchen",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Medizingeruch",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Fünfundvierzig kranke Mädchen",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Miss Temple wacht Tag und Nacht.",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Draußen wächst und blüht es. Drinnen wird gepflegt."
+   ],
+   "notiz": "»Diese Welt ist so schön«, denkt Jane an diesem Abend. Mr. Brocklehurst und seine Familie blieben der Schule fern, solange das Fieber da war. Auch die geizige Haushälterin lief weg. Mit der neuen wurden die Schüsseln voller."
+  }
+ ],
+ "aufloesung": "Auch Helen war krank. Seit Wochen lag sie in einem anderen Zimmer. Sie hatte kein Fieber, sondern Schwindsucht. Ich dachte, das sei etwas Leichtes, das bald vergeht. An einem Juniabend fragte ich die Pflegerin nach ihr. „Sie wird nicht mehr lange bei uns sein“, sagte sie. Da verstand ich.",
+ "belohnung": {
+  "ep": 150,
+  "perlen": 15,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Typhus",
+  "text": "Das Fieber heißt im Buch Typhus. Ob es dieselbe Krankheit war, die wir heute so nennen, ist unsicher. Schmutziges Wasser, Enge, Kälte und Hunger machen Seuchen schlimmer. Heute helfen sauberes Wasser und Medikamente."
+ },
+ "bildLoesung": "buecher/jane-eyre/bilder/je03_03b_frage-an-der-tuer.svg"
+}

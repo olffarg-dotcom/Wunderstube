@@ -1,0 +1,85 @@
+{
+ "id": "je12_l06",
+ "kapitel": 12,
+ "kapitelTitel": "Moorhouse",
+ "level": 6,
+ "titel": "Der abgerissene Rand",
+ "buch": "Jane Eyre (Charlotte Brontë)",
+ "bild": "buecher/jane-eyre/bilder/je12_06_der-abgerissene-rand.svg",
+ "szene": "St. John nimmt seinen Hut. Neben dem Bild liegt ein leeres Blatt Papier. Beim Malen lege ich meine Hand darauf, damit das Bild sauber bleibt. Er will es über Rosamonds Gesicht decken. Plötzlich hält er inne. Er hebt das Blatt hoch und starrt auf den Rand. Dann schaut er mich an, von Kopf bis Fuß, schnell wie ein Blitz. Er macht den Mund auf, sagt aber nichts. „Was ist?“, frage ich. „Gar nichts.“ Doch ich sehe, wie er ein kleines Stück vom Rand abreißt. Es verschwindet in seinem Handschuh. Er nickt mir hastig zu und geht. Auf dem Blatt finde ich nur ein paar Farbkleckse.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was macht St. John da?",
+   "frage": "Was reißt St. John ab?",
+   "optionen": [
+    {
+     "text": "ein Stück vom Papierrand",
+     "richtig": true
+    },
+    {
+     "text": "eine Seite aus dem Buch"
+    },
+    {
+     "text": "eine Ecke vom Bild"
+    }
+   ],
+   "tipps": [
+    "† Es ist nur ein schmaler Streifen."
+   ],
+   "notiz": "»Nichts, durchaus gar nichts«, behauptet St. John. Auch Jane, die sonst so vieles bemerkt, kommt nicht darauf. Und du? Hast du eine Idee, was auf dem Rand stand? Schon am nächsten Abend kommt St. John wieder."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was macht St. John da?",
+   "frage": "Wo versteckt er es?",
+   "optionen": [
+    {
+     "text": "in seinem Handschuh",
+     "richtig": true
+    },
+    {
+     "text": "in seinem Hut"
+    },
+    {
+     "text": "im Herd"
+    }
+   ],
+   "tipps": [
+    "† Er trägt ihn an der Hand."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was macht St. John da?",
+   "frage": "Was findet Jane auf dem Blatt?",
+   "optionen": [
+    {
+     "text": "ein paar Farbkleckse",
+     "richtig": true
+    },
+    {
+     "text": "einen Brief"
+    },
+    {
+     "text": "eine Landkarte"
+    }
+   ],
+   "tipps": [
+    "† Jane malt mit bunten Farben."
+   ]
+  }
+ ],
+ "aufloesung": "Ich drehte das Blatt hin und her und hielt es ans Licht. Nichts! Was konnte an einem schmutzigen Stück Papier so wichtig sein? Eine Weile grübelte ich noch. Dann dachte ich nicht mehr daran. Draußen fing es an zu schneien.",
+ "belohnung": {
+  "ep": 270,
+  "perlen": 27,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Kleckse auf dem Papier",
+  "text": "Viele Malerinnen und Maler probieren Farben erst auf einem Stück Papier aus. In Museen untersucht man solche Blätter genau. Denn am Rand stehen manchmal Notizen, die viel verraten."
+ },
+ "bildLoesung": "buecher/jane-eyre/bilder/je12_06b_nur-farbkleckse.svg"
+}

@@ -1,0 +1,107 @@
+{
+ "id": "je04_l03",
+ "kapitel": 4,
+ "kapitelTitel": "Thornfield-Hall",
+ "level": 3,
+ "titel": "Hinauf bis aufs Dach",
+ "buch": "Jane Eyre (Charlotte Brontë)",
+ "bild": "buecher/jane-eyre/bilder/je04_03_hinauf-bis-aufs-dach.svg",
+ "szene": "„Wollen Sie das ganze Haus sehen?“, fragt Mrs. Fairfax. Und ob! Wir starten unten in der Halle, wo die große Uhr tickt. Dann steigen wir die breite Eichentreppe hinauf in den ersten Stock mit seinen schönen Zimmern. Im dritten Stock stehen uralte Truhen und Betten. Hier ist es düster und still. „Wenn wir einen Geist hätten, würde er hier wohnen“, sagt sie und lächelt. Über eine enge Treppe kommen wir auf den Dachboden. Dort führen eine Leiter und eine Falltür hinaus aufs Dach. Ich beuge mich über die Zinnen. Wie weit man sieht!",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Zeichne den Weg durchs Haus, von ganz unten bis aufs Dach.",
+   "breite": 7,
+   "hoehe": 10,
+   "wegpunkte": [
+    {
+     "x": 1,
+     "y": 9,
+     "name": "Halle mit der Uhr"
+    },
+    {
+     "x": 4,
+     "y": 7,
+     "name": "Eichentreppe"
+    },
+    {
+     "x": 1,
+     "y": 5,
+     "name": "Dritter Stock"
+    },
+    {
+     "x": 5,
+     "y": 4,
+     "name": "Dachboden"
+    },
+    {
+     "x": 3,
+     "y": 2,
+     "name": "Leiter"
+    },
+    {
+     "x": 3,
+     "y": 0,
+     "name": "Dach"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 2,
+     "y": 7,
+     "kurz": "Z",
+     "name": "Verschlossenes Zimmer†"
+    },
+    {
+     "x": 2,
+     "y": 6,
+     "kurz": "Z",
+     "name": "Verschlossenes Zimmer†"
+    },
+    {
+     "x": 3,
+     "y": 6,
+     "kurz": "Z",
+     "name": "Verschlossenes Zimmer†"
+    },
+    {
+     "x": 2,
+     "y": 3,
+     "kurz": "D",
+     "name": "Dunkles Zimmer†"
+    },
+    {
+     "x": 3,
+     "y": 3,
+     "kurz": "D",
+     "name": "Dunkles Zimmer†"
+    },
+    {
+     "x": 4,
+     "y": 3,
+     "kurz": "D",
+     "name": "Dunkles Zimmer†"
+    }
+   ],
+   "zuglimitPuffer": 4,
+   "rasterHinweis": "† Lage frei gezeichnet",
+   "tipps": [
+    "† Geh von unten nach oben. Um die verschlossenen Zimmer musst du außen herum."
+   ],
+   "minZuege": 21,
+   "notiz": "Der dunkle Flur mit den kleinen schwarzen Türen kommt Jane vor wie »ein Korridor in Ritter Blaubarts Schloß«. In diesem Märchen gibt es ein Zimmer, das niemand betreten darf."
+  }
+ ],
+ "aufloesung": "Der Garten lag unter uns wie eine Landkarte. Ich sah die Wiesen, den Wald und die kleine Kirche. Mit den Krähen war ich auf einer Höhe und konnte in ihre Nester gucken. Als ich wieder hinunterstieg, war ich vom Licht ganz geblendet. Ich tastete mich in den Flur im dritten Stock.",
+ "belohnung": {
+  "ep": 160,
+  "perlen": 16,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Zinnen",
+  "text": "Zinnen sind die Zacken oben auf einer Burgmauer. Dahinter konnten sich Verteidiger ducken. Später setzte man sie nur noch zum Schmuck auf Häuser, weil es ritterlich aussah."
+ },
+ "bildLoesung": "buecher/jane-eyre/bilder/je04_03b_ueber-den-zinnen.svg"
+}

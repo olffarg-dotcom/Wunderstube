@@ -87,5 +87,15 @@ window.AUTOREN = {
       'Danach arbeitete er heimlich als Agent für die Regierung und schrieb fast allein eine eigene Zeitung.',
       '„Robinson Crusoe“ erschien 1719, als er schon fast 60 war. Sein Name stand nicht auf dem Buch: Dort hieß es, Robinson habe alles selbst geschrieben. Es wurde sofort ein Erfolg.'
     ]
+  },
+  bronte: {
+    name: 'Charlotte Brontë', leben: '1816 in Thornton (England) – 1855 in Haworth',
+    punkte: [
+      'Sie wuchs in einem Pfarrhaus am Rand des Moors auf. Ihre Schwestern Emily und Anne schrieben auch berühmte Romane.',
+      'Als Kinder erfanden die Geschwister eigene Königreiche und schrieben darüber winzige Büchlein in kleinster Schrift.',
+      'Mit acht Jahren kam sie auf eine strenge Schule für Pfarrerstöchter. Zwei ihrer Schwestern wurden dort krank und starben. Diese Schule war das Vorbild für Lowood.',
+      'Sie arbeitete als Lehrerin und als Gouvernante in fremden Häusern, so wie Jane.',
+      '„Jane Eyre“ erschien 1847 unter dem Namen „Currer Bell“, damit niemand merkte, dass eine Frau das Buch geschrieben hatte. Es wurde sofort ein Erfolg.'
+    ]
   }
 };

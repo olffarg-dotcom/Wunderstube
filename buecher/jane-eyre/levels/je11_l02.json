@@ -1,0 +1,90 @@
+{
+ "id": "je11_l02",
+ "kapitel": 11,
+ "kapitelTitel": "Allein im Moor",
+ "level": 2,
+ "titel": "Jane gegen ihr eigenes Herz",
+ "buch": "Jane Eyre (Charlotte Brontë)",
+ "bild": "buecher/jane-eyre/bilder/je11_02_jane-gegen-ihr-herz.svg",
+ "szene": "„Bleib bei mir!“, bittet Mr. Rochester. Mein Herz schlägt für ihn und schreit: Bleib doch! Aber ich denke nach. Er hat eine Frau, und sie lebt. Wenn ich mitgehe, muss ich jeden Tag lügen. „Wen auf der Welt kümmert es, was du tust?“, flüstert es in mir. Du hast keine Familie, keinen, dem es wehtut. Da weiß ich plötzlich die Antwort: Mich kümmert es! Ich achte mich selbst. Regeln sind nicht nur für leichte Tage da. Gerade wenn es schwer wird, müssen sie halten. „Dann soll ich allein und unglücklich sein?“, ruft er. Ich wünsche ihm Frieden, aber ich muss gehen.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "ueberzeugen",
+   "aufgabe": "Hilf Jane, ihrem Herzen zu antworten.",
+   "gegenueber": "Janes Herz",
+   "anzeige": "Janes Herz†",
+   "stufen": [
+    "stürmisch†",
+    "zitternd†",
+    "fest†"
+   ],
+   "reaktion": "† Dein Herz hört nicht auf dich.",
+   "runden": [
+    {
+     "einwand": "Geh doch mit ihm!",
+     "karten": [
+      {
+       "text": "Er hat eine Frau, und sie lebt.",
+       "richtig": true
+      },
+      {
+       "text": "† Ich mag kein warmes Wetter."
+      },
+      {
+       "text": "† Ich habe keinen Koffer."
+      }
+     ],
+     "antwort": "† Dein Herz klopft und klopft."
+    },
+    {
+     "einwand": "Wen kümmert es, was du tust?",
+     "karten": [
+      {
+       "text": "Mich kümmert es.",
+       "richtig": true
+      },
+      {
+       "text": "† Mrs. Reed."
+      },
+      {
+       "text": "† Niemanden, du hast recht."
+      }
+     ],
+     "antwort": "† Dein Herz wird ruhiger."
+    },
+    {
+     "einwand": "Kannst du die Regel nicht einmal vergessen?",
+     "karten": [
+      {
+       "text": "Regeln sind gerade für schwere Tage da.",
+       "richtig": true
+      },
+      {
+       "text": "† Nur, wenn es keiner merkt."
+      },
+      {
+       "text": "† Ja, bis zum Winter."
+      }
+     ],
+     "antwort": "† Dein Herz tut weh, aber es gibt dir recht."
+    }
+   ],
+   "tipps": [
+    "† Jane findet in der Szene drei Gründe: seine Frau, sich selbst und die schweren Tage."
+   ],
+   "notiz": "»Je einsamer, je verlassener, je unbeschützter ich bin, desto mehr werde ich mich selbst achten.« Das ist einer der berühmtesten Sätze des Buches. Jane liebt Mr. Rochester, und trotzdem sagt sie Nein."
+  }
+ ],
+ "aufloesung": "„Du gehst, Jane?“ „Ich gehe, Sir.“ Er warf sich aufs Sofa und vergrub das Gesicht in den Kissen. Ich war schon an der Tür. Doch ich lief noch einmal zurück, küsste ihn auf die Wange und strich ihm übers Haar. „Gott segne Sie“, sagte ich. Dann ging ich.",
+ "belohnung": {
+  "ep": 260,
+  "perlen": 26,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Verheiratet für immer",
+  "text": "Heute kann man sich scheiden lassen. In England brauchte man dafür damals ein eigenes Gesetz des Parlaments. Das war sehr teuer, und wenn die Ehefrau krank war, half es gar nichts."
+ },
+ "bildLoesung": "buecher/jane-eyre/bilder/je11_02b_der-abschied.svg"
+}

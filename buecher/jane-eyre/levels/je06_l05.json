@@ -1,0 +1,85 @@
+{
+ "id": "je06_l05",
+ "kapitel": 6,
+ "kapitelTitel": "Vornehme Gäste",
+ "level": 5,
+ "titel": "Die Scharade",
+ "buch": "Jane Eyre (Charlotte Brontë)",
+ "bild": "buecher/jane-eyre/bilder/je06_05_die-scharade.svg",
+ "szene": "Bei Regen spielen die Gäste ein Ratespiel mit lebenden Bildern. Zwei Bilder ergeben zusammen ein englisches Wort. Der Vorhang geht auf. Erstes Bild: eine Hochzeit! Blanche trägt einen weißen Schleier, neben ihr steht Mr. Rochester. „Bride!“, ruft Oberst Dent. Das heißt Braut. Zweites Bild: Ein Mann sitzt an einem Brunnen, und Blanche gibt ihm Wasser aus einem Krug. Brunnen heißt auf Englisch „well“. Drittes Bild: ein Mann in Ketten in einer dunklen Zelle. „Bridewell!“, ruft der Oberst. So hieß ein berühmtes Gefängnis in London.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Löse das Ratespiel der Gäste.",
+   "frage": "Was zeigt das erste Bild?",
+   "optionen": [
+    {
+     "text": "eine Hochzeit",
+     "richtig": true
+    },
+    {
+     "text": "ein Schiff"
+    },
+    {
+     "text": "einen Ball"
+    }
+   ],
+   "tipps": [
+    "† Es gibt einen weißen Schleier und eine Braut."
+   ],
+   "notiz": "Jane soll auch mitspielen, will aber nicht. »sie sieht zu dumm aus für irgend ein Spiel dieser Art«, sagt Lady Ingram. Eifersüchtig ist Jane nicht. Sie findet, Blanche sei ihrer Eifersucht gar nicht wert."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Löse das Ratespiel der Gäste.",
+   "frage": "Was heißt „well“?",
+   "optionen": [
+    {
+     "text": "Brunnen",
+     "richtig": true
+    },
+    {
+     "text": "Ring"
+    },
+    {
+     "text": "Kette"
+    }
+   ],
+   "tipps": [
+    "† Der Mann im zweiten Bild sitzt daran."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Löse das Ratespiel der Gäste.",
+   "frage": "Was war Bridewell?",
+   "optionen": [
+    {
+     "text": "ein Gefängnis",
+     "richtig": true
+    },
+    {
+     "text": "eine Kirche"
+    },
+    {
+     "text": "ein Kuchen"
+    }
+   ],
+   "tipps": [
+    "† Im dritten Bild siehst du einen Mann in Ketten."
+   ]
+  }
+ ],
+ "aufloesung": "Alle klatschten. „Vergessen Sie nicht, dass Sie nun meine Frau sind“, sagte Mr. Rochester im Scherz zu Blanche. Sie kicherte. Ich beobachtete die beiden genau. Er wollte sie wohl heiraten, das dachten alle. Aber ich sah etwas anderes: Sie gab sich große Mühe, und doch kam nichts davon in seinem Herzen an.",
+ "belohnung": {
+  "ep": 200,
+  "perlen": 20,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Scharade",
+  "text": "Man zerlegt ein Wort in Teile und spielt jeden Teil ohne zu sprechen vor. Das geht auch auf Deutsch: Regen und Schirm, Hand und Schuh. Probiert es einmal aus!"
+ },
+ "bildLoesung": "buecher/jane-eyre/bilder/je06_05b_bridewell.svg"
+}

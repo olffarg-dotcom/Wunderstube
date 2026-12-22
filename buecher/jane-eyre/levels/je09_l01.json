@@ -1,0 +1,73 @@
+{
+ "id": "je09_l01",
+ "kapitel": 9,
+ "kapitelTitel": "Unter der Kastanie",
+ "level": 1,
+ "titel": "Johannisabend im Garten",
+ "buch": "Jane Eyre (Charlotte Brontë)",
+ "bild": "buecher/jane-eyre/bilder/je09_01_johannisabend-im-garten.svg",
+ "szene": "Es ist Johannisabend, mitten im Sommer. Adele schläft schon, sie hat den ganzen Tag Erdbeeren gesucht. Ich gehe in den Obstgarten. Alles duftet, und der erste Stern steht am Himmel. Da rieche ich Zigarrenrauch: Mr. Rochester! Ich verstecke mich im Schatten. Er hebt einen Zweig mit dicken Stachelbeeren hoch. Er pflückt eine reife Kirsche. Ein großer Nachtfalter landet vor seinen Füßen. Er dreht mir den Rücken zu. Jetzt schnell vorbei! „Jane“, sagt er, ohne sich umzudrehen, „kommen Sie und sehen Sie sich diesen Falter an.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Finde fünf Dinge im abendlichen Garten.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "Erster Stern",
+     "x": 68,
+     "y": 10,
+     "r": 7
+    },
+    {
+     "id": "z2",
+     "name": "Stachelbeeren",
+     "x": 18,
+     "y": 60,
+     "r": 9
+    },
+    {
+     "id": "z3",
+     "name": "Kirschen",
+     "x": 30,
+     "y": 28,
+     "r": 9
+    },
+    {
+     "id": "z4",
+     "name": "Nachtfalter",
+     "x": 54,
+     "y": 82,
+     "r": 8
+    },
+    {
+     "id": "z5",
+     "name": "Alte Kastanie mit Bank",
+     "x": 80,
+     "y": 44,
+     "r": 14
+    }
+   ],
+   "stoerer": [],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Hier ist nichts Gesuchtes.",
+   "tipps": [
+    "† Der Stern ist am Himmel. Der Falter sitzt am Boden."
+   ],
+   "notiz": "»Es war die süßeste von allen vierundzwanzig Stunden«, so beginnt Jane von diesem Abend zu erzählen. Eine Nachtigall singt im Wald. Der Obstgarten kommt ihr vor wie ein Paradies."
+  }
+ ],
+ "aufloesung": "Wie hatte er mich bemerkt? Wir gingen zusammen den Weg entlang bis zur großen Kastanie. „Haben Sie Thornfield lieb, Jane?“, fragte er. „Ja, Sir.“ „Wie schade“, seufzte er. „Denn bald müssen Sie fort. Ich heirate in einem Monat.“ Mir blieb fast das Herz stehen.",
+ "belohnung": {
+  "ep": 230,
+  "perlen": 23,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Johannisabend",
+  "text": "Der Johannistag ist der 24. Juni. Um diese Zeit sind die Nächte am kürzesten. In vielen Ländern zündet man am Abend davor Feuer an und feiert. Früher glaubte man, dann seien Elfen unterwegs."
+ },
+ "bildLoesung": "buecher/jane-eyre/bilder/je09_01b_der-nachtfalter.svg"
+}

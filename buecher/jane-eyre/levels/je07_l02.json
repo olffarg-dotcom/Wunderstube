@@ -1,0 +1,90 @@
+{
+ "id": "je07_l02",
+ "kapitel": 7,
+ "kapitelTitel": "Der Schrei in der Nacht",
+ "level": 2,
+ "titel": "Die Wahrsagerin",
+ "buch": "Jane Eyre (Charlotte Brontë)",
+ "bild": "buecher/jane-eyre/bilder/je07_02_die-wahrsagerin.svg",
+ "szene": "In der Bibliothek sitzt eine alte Frau mit rotem Mantel und großem schwarzem Hut. Blanche kam wütend von ihr zurück, die anderen Mädchen aufgeregt kichernd. Nun will sie auch mich sehen! Angst habe ich nicht. Ich glaube nicht an Wahrsagerei, und das darf sie ruhig wissen. Frieren tue ich auch nicht. Aber neugierig bin ich. Ich passe gut auf. Bestimmt fragt sie nach Mr. Rochester. Über ihn verrate ich nichts! Und wenn sie nach meinen Träumen fragt, sage ich: Ich möchte Geld sparen und einmal eine kleine Schule aufmachen.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "ueberzeugen",
+   "aufgabe": "Lass dir nichts entlocken.",
+   "gegenueber": "Die Alte",
+   "anzeige": "Die Alte†",
+   "stufen": [
+    "überlegen†",
+    "verblüfft†",
+    "beeindruckt†"
+   ],
+   "reaktion": "† Die Alte schüttelt den großen Hut.",
+   "runden": [
+    {
+     "einwand": "Warum zittern Sie nicht?",
+     "karten": [
+      {
+       "text": "Mich friert nicht.",
+       "richtig": true
+      },
+      {
+       "text": "† Weil ich an alles glaube."
+      },
+      {
+       "text": "† Ich habe schreckliche Angst!"
+      }
+     ],
+     "antwort": "† Sie kichert unter ihrem Hut."
+    },
+    {
+     "einwand": "Welche geheime Hoffnung haben Sie?",
+     "karten": [
+      {
+       "text": "Eine eigene kleine Schule.",
+       "richtig": true
+      },
+      {
+       "text": "† Ich will ein Schloss."
+      },
+      {
+       "text": "† Ich will Blanche ärgern."
+      }
+     ],
+     "antwort": "† Sie beugt sich vor."
+    },
+    {
+     "einwand": "Was denken Sie über Mr. Rochester?",
+     "karten": [
+      {
+       "text": "Darüber spreche ich nicht.",
+       "richtig": true
+      },
+      {
+       "text": "† Ich verrate Ihnen alles."
+      },
+      {
+       "text": "† Fragen Sie Lady Ingram."
+      }
+     ],
+     "antwort": "† Sie schweigt einen Moment."
+    }
+   ],
+   "tipps": [
+    "† Jane hat sich vorher überlegt, was sie sagt und was nicht."
+   ],
+   "notiz": "»Weshalb werden Sie nicht blaß?« »Ich bin nicht krank.« So geht es Schlag auf Schlag. Die Alte will einen Schilling haben, bevor sie redet. Aber aus Janes Hand kann sie nichts lesen, sagt sie, die sei zu fein."
+  }
+ ],
+ "aufloesung": "Die Alte rauchte ihre Pfeife und sah mir lange ins Gesicht. „Ihre Stirn sagt: Ich kann allein leben, wenn es sein muss. Ich verkaufe meine Seele nicht für ein bisschen Glück.“ Das klang seltsam klug. Mir wurde ganz schwindlig, wie in einem Traum. Und diese Stimme! Woher kannte ich sie nur?",
+ "belohnung": {
+  "ep": 210,
+  "perlen": 21,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Wahrsagen",
+  "text": "Wahrsager reden oft so allgemein, dass es auf fast jeden passt. „Sie sind manchmal einsam“, das stimmt bei jedem. Jane durchschaut diesen Trick sofort. Die Zukunft kann niemand voraussagen."
+ },
+ "bildLoesung": "buecher/jane-eyre/bilder/je07_02b_ein-blick-ins-gesicht.svg"
+}

@@ -1,0 +1,90 @@
+{
+ "id": "je13_l04",
+ "kapitel": 13,
+ "kapitelTitel": "Das Erbe",
+ "level": 4,
+ "titel": "St. Johns Antrag",
+ "buch": "Jane Eyre (Charlotte Brontë)",
+ "bild": "buecher/jane-eyre/bilder/je13_04_st-johns-antrag.svg",
+ "szene": "Es wird Frühling. Von Mr. Rochester höre ich nichts, obwohl ich zweimal geschrieben habe. St. John geht mit mir in die Hügel. „In sechs Wochen reise ich nach Indien“, sagt er. „Komm mit, als meine Frau! Du bist für die Arbeit gemacht, nicht für die Liebe.“ Mir wird kalt. Er meint es ernst. Aber er liebt mich nicht, das weiß ich. Ich mag ihn wie einen Bruder. Als seine Schwester würde ich mitgehen und ihm helfen. Seine Frau werde ich nie. „Eine Schwester reicht mir nicht“, sagt er. „Gott will es so.“ Doch mein Herz sagt: Das will nur er.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "ueberzeugen",
+   "aufgabe": "Hilf Jane, standhaft zu bleiben.",
+   "gegenueber": "St. John",
+   "anzeige": "Janes Stimme†",
+   "stufen": [
+    "leise†",
+    "deutlich†",
+    "klar†"
+   ],
+   "reaktion": "† St. John hört darüber hinweg.",
+   "runden": [
+    {
+     "einwand": "Komm mit nach Indien, als meine Frau!",
+     "karten": [
+      {
+       "text": "Ich komme nur als Ihre Schwester.",
+       "richtig": true
+      },
+      {
+       "text": "† Ich mag keine Schiffe."
+      },
+      {
+       "text": "† Fragen Sie Rosamond."
+      }
+     ],
+     "antwort": "† Er schüttelt den Kopf."
+    },
+    {
+     "einwand": "Warum willst du mich nicht heiraten?",
+     "karten": [
+      {
+       "text": "Sie lieben mich ja nicht.",
+       "richtig": true
+      },
+      {
+       "text": "† Sie sind mir zu klein."
+      },
+      {
+       "text": "† Ich habe kein Kleid."
+      }
+     ],
+     "antwort": "† Seine Lippen werden schmal."
+    },
+    {
+     "einwand": "Gott will es so.",
+     "karten": [
+      {
+       "text": "Nein, das wollen nur Sie.",
+       "richtig": true
+      },
+      {
+       "text": "† Dann muss ich wohl."
+      },
+      {
+       "text": "† Das hat Carlo mir auch gesagt."
+      }
+     ],
+     "antwort": "† Er schweigt eisig."
+    }
+   ],
+   "tipps": [
+    "† Jane mag ihn wie einen Bruder. Sie weiß, was er fühlt und wer das alles will."
+   ],
+   "notiz": "»Ich verabscheue Ihre Idee von der Liebe«, sagt Jane. So deutlich redet sie mit ihm. Diana ist auf ihrer Seite. Sie findet Jane viel zu jung, »um in Calcutta lebendig gebraten zu werden«."
+  }
+ ],
+ "aufloesung": "Er wurde kalt wie Eis. Am Abend gab er seinen Schwestern einen Gutenachtkuss. Mir gab er nicht einmal die Hand. Ich lief ihm nach. „Gute Nacht, St. John.“ „Gute Nacht, Jane“, sagte er ruhig. Mir wäre es lieber gewesen, er hätte mich angeschrien.",
+ "belohnung": {
+  "ep": 280,
+  "perlen": 28,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Missionare",
+  "text": "Missionare wollten Menschen in fernen Ländern zu Christen machen. Viele meinten es gut und bauten Schulen. Aber Indien hatte längst eigene Religionen, Bücher und Schulen, und die Briten herrschten dort, ohne die Menschen zu fragen. Seit 1947 ist Indien unabhängig."
+ },
+ "bildLoesung": "buecher/jane-eyre/bilder/je13_04b_gute-nacht.svg"
+}

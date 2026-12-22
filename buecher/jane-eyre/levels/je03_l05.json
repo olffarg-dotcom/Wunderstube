@@ -1,0 +1,92 @@
+{
+ "id": "je03_l05",
+ "kapitel": 3,
+ "kapitelTitel": "Helen und Miss Temple",
+ "level": 5,
+ "titel": "Die Annonce",
+ "buch": "Jane Eyre (Charlotte Brontë)",
+ "bild": "buecher/jane-eyre/bilder/je03_05_die-annonce.svg",
+ "szene": "Acht Jahre sind vergangen. Lowood ist nun eine gute Schule. Sechs Jahre habe ich gelernt, zwei Jahre unterrichtet. Dann heiratet Miss Temple und zieht fort. Ich sehe ihrer Kutsche nach und möchte auch über die Berge! Aber wie findet man eine neue Stelle? Nachts habe ich die Idee: Ich schreibe eine Annonce für die Zeitung. „Eine junge Dame sucht eine Stelle in einer Familie.“ Ich bringe den Brief zur Post. Eine Woche später frage ich dort nach einer Antwort für J. E. Es ist genau eine da, von einer Mrs. Fairfax aus Thornfield!",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Wie kommt Jane zu ihrer neuen Stelle? Ordne die Schritte.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Miss Temple heiratet und zieht fort"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Jane hat nachts die Idee"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Sie schreibt die Annonce"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Sie bringt den Brief zur Post"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Sie wartet eine Woche"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Mrs. Fairfax antwortet"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Erst geht Miss Temple fort. Dann braucht Jane eine Idee, einen Brief und Geduld."
+   ],
+   "notiz": "»Sie sehen aus wie eine Dame«, sagt Bessie, »und mehr habe ich eigentlich nie von Ihnen erwartet.« Jane spielt ihr am Klavier einen Walzer vor. Eine Schönheit findet Bessie sie nicht. Jane muss darüber lächeln, ein bisschen kränkt es sie aber doch."
+  }
+ ],
+ "aufloesung": "Ein kleines Mädchen sollte ich unterrichten, für dreißig Pfund im Jahr. Das war doppelt so viel wie in Lowood! Mein Koffer war schnell gepackt. Kurz vor der Abreise kam Besuch: Bessie! Sie war jetzt verheiratet und hatte ihren kleinen Sohn dabei. Und sie wusste etwas Seltsames: Vor Jahren hatte mich ein Mr. Eyre gesucht, der Bruder meines Vaters. Dann war er mit dem Schiff nach Madeira gefahren.",
+ "belohnung": {
+  "ep": 160,
+  "perlen": 16,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Gouvernante",
+  "text": "Eine Gouvernante war eine Lehrerin, die bei einer reichen Familie wohnte. Für gebildete Frauen ohne Geld gab es damals kaum andere Berufe. Auch Charlotte Brontë hat so gearbeitet und fand es oft einsam."
+ },
+ "bildLoesung": "buecher/jane-eyre/bilder/je03_05b_bessie-zu-besuch.svg"
+}

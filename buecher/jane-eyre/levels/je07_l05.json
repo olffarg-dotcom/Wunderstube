@@ -1,0 +1,92 @@
+{
+ "id": "je07_l05",
+ "kapitel": 7,
+ "kapitelTitel": "Der Schrei in der Nacht",
+ "level": 5,
+ "titel": "Wache bis zum Morgen",
+ "buch": "Jane Eyre (Charlotte Brontë)",
+ "bild": "buecher/jane-eyre/bilder/je07_05_wache-bis-zum-morgen.svg",
+ "szene": "Im Lehnstuhl sitzt Mr. Mason, bleich und mit verletztem Arm. Mr. Rochester gibt mir einen Schwamm und Riechsalz. „Kümmern Sie sich um ihn. Aber sprechen Sie nicht miteinander!“ Dann reitet er los und holt den Arzt. Ich bin allein. Hinter einer zweiten Tür knurrt und murmelt etwas. Wird sie halten? Die Kerze brennt herunter und geht aus. Endlich wird das Fenster grau, und ich höre Pilot bellen. Der Arzt ist da! Er verbindet Mr. Mason. Bevor die Gäste aufwachen, helfen wir ihm leise in eine Kutsche. Da geht gerade die Sonne auf.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Was geschieht in dieser langen Nacht? Ordne die Karten.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Mr. Rochester gibt Jane den Schwamm"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Er reitet los und holt den Arzt"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Die Kerze geht aus"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Pilot bellt"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Der Arzt verbindet Mr. Mason"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Die Kutsche fährt ab"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Ohne Schwamm kann Jane nicht helfen. Pilot bellt, weil jemand kommt."
+   ],
+   "notiz": "»Dies war eine seltsame Nacht, Jane.« Mr. Rochester sagt, sein Leben sei wie auf einem Vulkan. Jane fragt, ob Grace Poole weiter im Haus bleibt. Er antwortet nur, sie solle nicht mehr an sie denken."
+  }
+ ],
+ "aufloesung": "„Pass gut auf sie auf“, bat Mr. Mason und weinte. „Ich tue, was ich kann“, sagte Mr. Rochester. Wen meinten sie? Im Garten pflückte er mir eine Rose. „Kleine Freundin“, begann er. Er wollte mir etwas Wichtiges sagen. Aber dann sprach er doch nur wieder von Blanche.",
+ "belohnung": {
+  "ep": 230,
+  "perlen": 23,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Riechsalz",
+  "text": "Riechsalz riecht scharf nach Ammoniak. Man hielt es Ohnmächtigen unter die Nase, damit sie wieder zu sich kamen. Heute legt man die Beine hoch, prüft die Atmung und ruft im Notfall die 112."
+ },
+ "bildLoesung": "buecher/jane-eyre/bilder/je07_05b_die-rose.svg"
+}

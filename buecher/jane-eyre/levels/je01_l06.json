@@ -1,0 +1,90 @@
+{
+ "id": "je01_l06",
+ "kapitel": 1,
+ "kapitelTitel": "Das rote Zimmer",
+ "level": 6,
+ "titel": "Jane sagt die Wahrheit",
+ "buch": "Jane Eyre (Charlotte Brontë)",
+ "bild": "buecher/jane-eyre/bilder/je01_06_jane-sagt-die-wahrheit.svg",
+ "szene": "Mr. Brocklehurst ist fort. Meine Tante näht. Ich sitze auf dem Schemel und halte das Heft über die Lügnerin in der Hand. „Geh hinaus!“, sagt sie. Ich gehe bis zur Tür. Dann drehe ich um. Jetzt muss ich sprechen! Ich will ihr sagen, dass ich keine Lügnerin bin. Würde ich lügen, dann würde ich ja sagen, dass ich sie lieb habe. Ich will ihr sagen, dass ich sie nie wieder Tante nenne. Und dass ich jedem erzähle, wie sie mich im roten Zimmer eingesperrt hat, denn das ist die Wahrheit.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "ueberzeugen",
+   "aufgabe": "Hilf Jane, alles zu sagen.",
+   "gegenueber": "Mrs. Reed",
+   "anzeige": "Mrs. Reed†",
+   "stufen": [
+    "kalt†",
+    "unsicher†",
+    "sprachlos†"
+   ],
+   "reaktion": "† Mrs. Reed näht einfach weiter.",
+   "runden": [
+    {
+     "einwand": "Du bist ein falsches Kind.",
+     "karten": [
+      {
+       "text": "Wäre ich falsch, würde ich sagen, dass ich Sie liebe.",
+       "richtig": true
+      },
+      {
+       "text": "† Ja, und John ist mein Freund."
+      },
+      {
+       "text": "† Das Heft gefällt mir gut."
+      }
+     ],
+     "antwort": "† Mrs. Reed lässt die Nadel sinken."
+    },
+    {
+     "einwand": "Hast du noch etwas zu sagen?",
+     "karten": [
+      {
+       "text": "Ich nenne Sie nie wieder Tante.",
+       "richtig": true
+      },
+      {
+       "text": "† Darf ich mit am Kamin sitzen?"
+      },
+      {
+       "text": "† Bitte schenken Sie mir ein Kleid."
+      }
+     ],
+     "antwort": "† Ihre Stimme wird leiser."
+    },
+    {
+     "einwand": "Wie kannst du das wagen?",
+     "karten": [
+      {
+       "text": "Weil es die Wahrheit ist.",
+       "richtig": true
+      },
+      {
+       "text": "† Weil John es gesagt hat."
+      },
+      {
+       "text": "† Weil heute Sonntag ist."
+      }
+     ],
+     "antwort": "† Sie steht hastig auf."
+    }
+   ],
+   "tipps": [
+    "† In der Szene steht, was Jane ihrer Tante sagen will."
+   ],
+   "notiz": "»Wie ich es wagen kann, Mrs. Reed?« ruft Jane. »Weil es die Wahrheit ist.« Danach fühlt sich ihr Sieg an wie Wein: erst süß, dann bitter. Aber mit Bessie teilt sie Tee und Kuchen, und »dann und wann ein Sonnenstrahl« fällt auch auf ihr Leben."
+  }
+ ],
+ "aufloesung": "Meine Tante sah aus, als wollte sie weinen. „Möchtest du ein Glas Wasser?“, fragte sie. „Nein, Mrs. Reed.“ Sie nahm ihre Näharbeit und lief hinaus. Ich hatte gewonnen! Doch das schöne Gefühl hielt nicht lange. Da rief mich Bessie. Ich umarmte sie, und zum ersten Mal sagte sie: „Ich habe Sie lieb, Fräulein.“ An diesem Abend sang sie nur für mich.",
+ "belohnung": {
+  "ep": 130,
+  "perlen": 13,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Ein neuer Ton",
+  "text": "Als das Buch 1847 erschien, staunten viele. Ein armes Kind sagt einer reichen Frau die Meinung! Charlotte Brontë veröffentlichte es unter dem Namen Currer Bell. Viele rätselten, ob das ein Mann oder eine Frau war."
+ },
+ "bildLoesung": "buecher/jane-eyre/bilder/je01_06b_umarmung-im-garten.svg"
+}

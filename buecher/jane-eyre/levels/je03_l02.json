@@ -1,0 +1,92 @@
+{
+ "id": "je03_l02",
+ "kapitel": 3,
+ "kapitelTitel": "Helen und Miss Temple",
+ "level": 2,
+ "titel": "Janes Unschuld",
+ "buch": "Jane Eyre (Charlotte Brontë)",
+ "bild": "buecher/jane-eyre/bilder/je03_02_janes-unschuld.svg",
+ "szene": "„Wer angeklagt wird, darf sich verteidigen“, sagt Miss Temple. „Erzähl mir alles. Aber übertreibe nichts.“ Also erzähle ich ruhig der Reihe nach. Mein Onkel nahm mich auf, und meine Tante versprach ihm, für mich zu sorgen. Dann warf John das Buch nach mir. Ich wurde ins rote Zimmer gesperrt. Danach kam Mr. Lloyd und hörte mir zu. „Den kenne ich“, sagt Miss Temple. „Ich schreibe ihm. Wenn er dasselbe sagt wie du, sollen es alle erfahren.“ Eine Woche später ist seine Antwort da. Miss Temple ruft die ganze Schule zusammen.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Lege Janes Geschichte der Reihe nach hin, damit Miss Temple sie prüfen kann.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Der Onkel nimmt Jane auf"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "John wirft das Buch"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Jane kommt ins rote Zimmer"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Mr. Lloyd hört ihr zu"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Miss Temple schreibt an Mr. Lloyd"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Seine Antwort trifft ein"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Ohne das Buch kein rotes Zimmer. Der Brief kommt am Schluss."
+   ],
+   "notiz": "»Eine schwere Last war mir vom Herzen genommen«, schreibt Jane. Helen dagegen musste einen ganzen Tag lang ein Schild mit dem Wort »Schlampe« an der Stirn tragen. Sie ertrug es still. Jane riss es am Abend herunter und warf es ins Feuer."
+  }
+ ],
+ "aufloesung": "„Jane Eyre ist unschuldig“, sagte Miss Temple vor allen. Die Lehrerinnen gaben mir die Hand und küssten mich. Durch die Reihen ging ein frohes Murmeln. Was für eine Last fiel von mir ab! Von da an lernte ich mit aller Kraft. Bald durfte ich auch Französisch und Zeichnen lernen.",
+ "belohnung": {
+  "ep": 140,
+  "perlen": 14,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Beide Seiten hören",
+  "text": "„Man höre auch die andere Seite“ ist ein sehr alter Satz aus dem Recht. Jeder, der beschuldigt wird, darf etwas dazu sagen. Mr. Brocklehurst hat das vergessen, Miss Temple nicht."
+ },
+ "bildLoesung": "buecher/jane-eyre/bilder/je03_02b_alle-hoeren-es.svg"
+}

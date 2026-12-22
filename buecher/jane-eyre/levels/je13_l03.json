@@ -1,0 +1,73 @@
+{
+ "id": "je13_l03",
+ "kapitel": 13,
+ "kapitelTitel": "Das Erbe",
+ "level": 3,
+ "titel": "Weihnachtsputz",
+ "buch": "Jane Eyre (Charlotte Brontë)",
+ "bild": "buecher/jane-eyre/bilder/je13_03_weihnachtsputz.svg",
+ "szene": "Bald ist Weihnachten, und Diana und Mary kommen nach Hause! Meine Schule in Morton habe ich abgegeben. Jetzt putze ich mit Hannah ganz Moorhouse, vom Keller bis zum Dach. Wir reiben alles mit Bienenwachs ein, bis es blitzt. Neben dem Kamin steht ein Korb voll Torf, damit in jedem Zimmer ein Feuer brennt. Auf dem Küchentisch warten Eier und Rosinen. Und dort ist schon der erste Weihnachtskuchen! St. John schaut kaum hin. „Wollen Sie nichts Größeres tun, als zu putzen?“, fragt er. Aber ich bin einfach glücklich.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Finde fünf Dinge in der Küche von Moorhouse.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "Bienenwachs",
+     "x": 22,
+     "y": 74,
+     "r": 7
+    },
+    {
+     "id": "z2",
+     "name": "Korb mit Torf",
+     "x": 82,
+     "y": 80,
+     "r": 10
+    },
+    {
+     "id": "z3",
+     "name": "Eier",
+     "x": 42,
+     "y": 62,
+     "r": 7
+    },
+    {
+     "id": "z4",
+     "name": "Rosinen",
+     "x": 60,
+     "y": 66,
+     "r": 7
+    },
+    {
+     "id": "z5",
+     "name": "Weihnachtskuchen",
+     "x": 74,
+     "y": 56,
+     "r": 9
+    }
+   ],
+   "stoerer": [],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Hier ist nichts Gesuchtes.",
+   "tipps": [
+    "† Der Torf steht am Boden. Die anderen Dinge liegen auf den Tischen."
+   ],
+   "notiz": "Mitten in der Feier bittet ein Junge um Hilfe, weil seine Mutter im Sterben liegt. Vier Meilen weit ist der Weg durch das dunkle Moor. St. John geht sofort. Müde, aber zufrieden kommt er zurück. Glücklich macht ihn nur seine Arbeit."
+  }
+ ],
+ "aufloesung": "„Sie kommen!“, rief Hannah. Carlo bellte wie verrückt. Diana und Mary sprangen aus der Kutsche und umarmten mich. Sie staunten über die neuen Vorhänge und den warmen Teppich. Die alten Stühle hatte ich behalten, weil sie die so mochten. Eine ganze Woche lang lachten und redeten wir.",
+ "belohnung": {
+  "ep": 260,
+  "perlen": 26,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Englischer Weihnachtskuchen",
+  "text": "Er ist voll mit Rosinen und Gewürzen. Man backt ihn oft schon Wochen vorher, denn er schmeckt mit der Zeit immer besser."
+ },
+ "bildLoesung": "buecher/jane-eyre/bilder/je13_03b_sie-kommen.svg"
+}

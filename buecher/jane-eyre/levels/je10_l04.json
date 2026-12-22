@@ -1,0 +1,152 @@
+{
+ "id": "je10_l04",
+ "kapitel": 10,
+ "kapitelTitel": "Die Hochzeit",
+ "level": 4,
+ "titel": "Einspruch!",
+ "buch": "Jane Eyre (Charlotte Brontë)",
+ "bild": "buecher/jane-eyre/bilder/je10_04_einspruch.svg",
+ "szene": "„Kennt jemand einen Grund, warum die beiden nicht heiraten dürfen?“, fragt der Pfarrer. Das fragt man immer, und nie sagt jemand etwas. Doch heute ruft eine Stimme: „Ja! Diese Hochzeit darf nicht sein.“ Es ist Mr. Briggs, ein Anwalt aus London. „Mr. Rochester hat schon eine Frau. Er hat sie vor fünfzehn Jahren auf Jamaika geheiratet: Bertha Mason.“ Dann tritt der zweite Fremde aus dem Schatten. Es ist Mr. Mason! „Sie ist meine Schwester“, sagt er leise. „Und sie lebt, in Thornfield-Hall.“ Lange schweigt Mr. Rochester. „Es ist wahr“, sagt er dann.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was kommt in der Kirche heraus?",
+   "frage": "Warum darf Mr. Rochester nicht heiraten?",
+   "optionen": [
+    {
+     "text": "Er hat schon eine Frau.",
+     "richtig": true
+    },
+    {
+     "text": "Er ist zu alt."
+    },
+    {
+     "text": "Er hat den Ring verloren."
+    }
+   ],
+   "tipps": [
+    "† Mr. Briggs nennt sogar ihren Namen."
+   ],
+   "notiz": "»Mr. Rochester hat eine Gattin, welche noch am Leben ist.« So ruhig sagt es der Anwalt. Zwei Frauen auf einmal zu haben, ist verboten. Mr. Rochester wusste das genau, und er hat Jane belogen."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was kommt in der Kirche heraus?",
+   "frage": "Wer ist Mr. Briggs?",
+   "optionen": [
+    {
+     "text": "ein Anwalt",
+     "richtig": true
+    },
+    {
+     "text": "ein Arzt"
+    },
+    {
+     "text": "der Küster"
+    }
+   ],
+   "tipps": [
+    "† Er kennt sich mit Gesetzen aus."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was kommt in der Kirche heraus?",
+   "frage": "Wer kann es bezeugen?",
+   "optionen": [
+    {
+     "text": "ihr Bruder, Mr. Mason",
+     "richtig": true
+    },
+    {
+     "text": "Adele"
+    },
+    {
+     "text": "Lady Ingram"
+    }
+   ],
+   "tipps": [
+    "† „Sie ist meine Schwester“, sagt er."
+   ]
+  },
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Was passiert in der Kirche? Ordne die Karten.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Der Pfarrer stellt die Frage"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Eine Stimme ruft: „Ja!“"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Mr. Briggs nennt den Grund"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Mr. Mason tritt aus dem Schatten"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Mr. Rochester schweigt"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Er gibt alles zu"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Mr. Mason zeigt sich erst nach dem Anwalt. Mr. Rochester spricht zuletzt."
+   ]
+  }
+ ],
+ "aufloesung": "Ich zitterte nicht und fiel nicht in Ohnmacht. Ich sah ihn nur an. Sein Gesicht war wie Stein. „Jane hat nichts davon gewusst“, sagte er laut zu allen. „Sie trifft keine Schuld.“ Dann nahm er wieder meine Hand. „Heute gibt es keine Hochzeit. Kommt alle mit! Ihr sollt sehen, wer meine Frau ist.“",
+ "belohnung": {
+  "ep": 300,
+  "perlen": 30,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Woher wusste er es?",
+  "text": "Jane hatte ihrem Onkel auf Madeira von der Hochzeit geschrieben. Zufällig war Mr. Mason gerade bei ihm zu Besuch! So kam alles heraus. Janes eigener Brief hat sie also gerettet. Das steht so im Buch."
+ },
+ "bildLoesung": "buecher/jane-eyre/bilder/je10_04b_mr-mason-tritt-vor.svg"
+}

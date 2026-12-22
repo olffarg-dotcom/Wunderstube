@@ -1,0 +1,92 @@
+{
+ "id": "je08_l03",
+ "kapitel": 8,
+ "kapitelTitel": "Zurück nach Gateshead",
+ "level": 3,
+ "titel": "Der verschwiegene Brief",
+ "buch": "Jane Eyre (Charlotte Brontë)",
+ "bild": "buecher/jane-eyre/bilder/je08_03_der-verschwiegene-brief.svg",
+ "szene": "Meine Tante liegt im Bett und erkennt mich kaum. „Ich habe dir zweimal Unrecht getan“, sagt sie. „Zuerst habe ich das Versprechen an deinen Onkel gebrochen. Und dann … Geh an den Kasten und hol den Brief!“ Ich falte ihn auf. Er ist drei Jahre alt und von einem anderen Onkel, John Eyre aus Madeira. Er ist reich geworden und sucht mich. Ich soll zu ihm kommen und einmal alles erben! „Ich habe ihm geschrieben, du seist in Lowood am Fieber gestorben“, sagt meine Tante. „Das war meine Rache.“ Jetzt soll ich ihm schreiben.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Was hat Mrs. Reed getan? Ordne, was zuerst und was später geschah.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Sie gibt ihrem Mann ein Versprechen"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Sie bricht es"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "John Eyre schreibt aus Madeira"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Sie antwortet, Jane sei tot"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Sie wird schwer krank"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Sie zeigt Jane den Brief"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Das Versprechen ist am ältesten. Den Brief zeigt sie erst ganz am Ende."
+   ],
+   "notiz": "»Sie haben meine volle Verzeihung«, sagt Jane zu ihrer Tante. Und über sich selbst: »ich bin leidenschaftlich aber nicht boshaft«. Als Kind hätte sie ihre Tante gern lieb gehabt, wenn sie gedurft hätte."
+  }
+ ],
+ "aufloesung": "„Denken Sie nicht mehr daran, Tante“, sagte ich. „Ich verzeihe Ihnen alles.“ Ich beugte mich zu ihr, doch sie wandte das Gesicht ab. Nett sein konnte sie nicht mehr lernen. In dieser Nacht starb sie. Keine von uns weinte. Aber ich war froh, dass ich gekommen war.",
+ "belohnung": {
+  "ep": 230,
+  "perlen": 23,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Madeira",
+  "text": "Madeira ist eine grüne Insel im Atlantik und gehört zu Portugal. Sie liegt näher an Afrika als an Europa. Von dort kommt ein berühmter süßer Wein. Viele englische Händler lebten davon."
+ },
+ "bildLoesung": "buecher/jane-eyre/bilder/je08_03b_jane-verzeiht.svg"
+}

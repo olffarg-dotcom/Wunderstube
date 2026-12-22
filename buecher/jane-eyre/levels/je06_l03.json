@@ -1,0 +1,92 @@
+{
+ "id": "je06_l03",
+ "kapitel": 6,
+ "kapitelTitel": "Vornehme Gäste",
+ "level": 3,
+ "titel": "Das Haus wird herausgeputzt",
+ "buch": "Jane Eyre (Charlotte Brontë)",
+ "bild": "buecher/jane-eyre/bilder/je06_03_das-haus-wird-herausgeputzt.svg",
+ "szene": "Endlich kommt ein Brief: In drei Tagen kehrt Mr. Rochester heim, und zwar mit vielen Gästen! Nun wird geputzt wie noch nie. Zuerst werden die Teppiche geklopft und die Spiegel poliert. Ich helfe in der Küche und lerne, Pudding zu kochen. Am Mittwochabend ist alles fertig. Am Donnerstag stehen überall frische Blumen. Mrs. Fairfax zieht ihr bestes schwarzes Kleid an. Es wird sechs, und noch ist keiner da. „Sie kommen!“, ruft John vom Tor. Vier Reiter sprengen den Weg herauf. Zuletzt rollen zwei offene Wagen vor.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Ordne die aufregenden Tage in Thornfield.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Ein Brief kündigt Gäste an"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Teppiche werden geklopft"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Alles steht voller frischer Blumen"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Mrs. Fairfax zieht ihr bestes Kleid an"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "John ruft: „Sie kommen!“"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Reiter und Wagen treffen ein"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Erst wird geputzt, dann geschmückt. Umgezogen wird sich kurz vor der Ankunft."
+   ],
+   "notiz": "Beim Putzen hört Jane, dass Grace Poole viel mehr Lohn bekommt als die anderen. »Weiß sie es nicht?«, flüstert eine Putzfrau. Leah schüttelt den Kopf. Da ist Jane klar: Es gibt in Thornfield ein Geheimnis, und sie soll es nicht erfahren."
+  }
+ ],
+ "aufloesung": "Neben Mr. Rochester ritt eine Dame mit einem langen Schleier. „Miss Ingram!“, rief Mrs. Fairfax und eilte hinunter. Adele wollte sofort hinterher, aber ich hielt sie zurück. Wir hatten beide Hunger. Also schlich ich über die Hintertreppe in die Küche und rettete ein Hühnchen und ein paar Törtchen.",
+ "belohnung": {
+  "ep": 200,
+  "perlen": 20,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Viele Hände",
+  "text": "In einem großen Herrenhaus arbeiteten oft mehr Diener, als Herrschaften darin wohnten. Es gab kein fließendes Wasser und keinen Strom. Jeder Eimer wurde getragen, jede Kerze einzeln angezündet."
+ },
+ "bildLoesung": "buecher/jane-eyre/bilder/je06_03b_die-gaeste-reiten-ein.svg"
+}

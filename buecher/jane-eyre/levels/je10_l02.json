@@ -1,0 +1,46 @@
+{
+ "id": "je10_l02",
+ "kapitel": 10,
+ "kapitelTitel": "Die Hochzeit",
+ "level": 2,
+ "titel": "Der zerrissene Schleier",
+ "buch": "Jane Eyre (Charlotte Brontë)",
+ "bild": "buecher/jane-eyre/bilder/je10_02_der-zerrissene-schleier.svg",
+ "szene": "„Ich bin von einem Licht aufgewacht“, erzähle ich ihm. „Am Schrank stand eine Frau mit einer Kerze. Sie war groß und hatte langes, dunkles Haar. Es war nicht Sophie und nicht Leah und auch nicht Grace Poole. Ich hatte sie noch nie gesehen! Sie nahm meinen Hochzeitsschleier und setzte ihn auf. Dann schaute sie in den Spiegel. Sie riss ihn mitten durch und trat darauf. Danach sah sie aus dem Fenster und ging zur Tür. An meinem Bett blieb sie stehen und blies die Kerze aus. Mir wurde schwarz vor Augen.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "abfolge",
+   "aufgabe": "Folge der Kerze durch das dunkle Zimmer. Merke dir ihren Weg.",
+   "bewegungen": [
+    "Am Schrank",
+    "Am Spiegel",
+    "Am Fenster",
+    "An der Tür",
+    "An Janes Bett"
+   ],
+   "runden": [
+    3,
+    4,
+    5
+   ],
+   "anzeigeMs": 1600,
+   "tipps": [
+    "† Es beginnt am Schrank. An Janes Bett geht die Kerze aus."
+   ],
+   "wort": "Orte",
+   "notiz": "In dieser Nacht soll Jane bei Adele schlafen und die Tür von innen verriegeln. Sie macht kein Auge zu. »Ich hielt die kleine Adele in den Armen«, erzählt sie, bis zum Morgen."
+  }
+ ],
+ "aufloesung": "„Das hast du geträumt“, sagte Mr. Rochester. „Nein“, sagte ich. „Am Morgen lag der Schleier zerrissen auf dem Teppich.“ Er zuckte zusammen und drückte mich fest an sich. „Dann war es Grace Poole“, sagte er. „Du hast sie im Halbschlaf nicht erkannt. In einem Jahr und einem Tag erkläre ich dir alles.“ Ich tat, als wäre ich zufrieden.",
+ "belohnung": {
+  "ep": 250,
+  "perlen": 25,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Hochzeit in Weiß",
+  "text": "Früher heirateten Frauen einfach in ihrem besten Kleid, egal in welcher Farbe. Weiß wurde erst nach 1840 richtig beliebt, als Königin Victoria in Weiß heiratete."
+ },
+ "bildLoesung": "buecher/jane-eyre/bilder/je10_02b_auf-dem-teppich.svg"
+}

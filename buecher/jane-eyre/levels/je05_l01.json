@@ -1,0 +1,85 @@
+{
+ "id": "je05_l01",
+ "kapitel": 5,
+ "kapitelTitel": "Der Hausherr",
+ "level": 1,
+ "titel": "Verhör beim Tee",
+ "buch": "Jane Eyre (Charlotte Brontë)",
+ "bild": "buecher/jane-eyre/bilder/je05_01_verhoer-beim-tee.svg",
+ "szene": "Mr. Rochester will uns heute beim Tee sehen. Sein Fuß liegt auf einem Kissen. Er schaut mich nicht einmal an. Gut so, dann muss ich nicht höflich tun! Nach dem Tee winkt er mich ans Feuer. „Woher kommen Sie?“ „Aus der Schule in Lowood.“ „Wie lange waren Sie dort?“ „Acht Jahre.“ „So lange! Kein Wunder, dass Sie aussehen wie aus einer anderen Welt. Haben Sie gestern am Zaun auf die Elfen gewartet und mein Pferd verhext?“ Ich bleibe ernst. „Die Elfen haben England schon vor hundert Jahren verlassen“, sage ich. Mrs. Fairfax lässt vor Staunen ihr Strickzeug sinken.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was wird beim Tee geredet?",
+   "frage": "Wie lange war Jane in Lowood?",
+   "optionen": [
+    {
+     "text": "acht Jahre",
+     "richtig": true
+    },
+    {
+     "text": "drei Wochen"
+    },
+    {
+     "text": "zwanzig Jahre"
+    }
+   ],
+   "tipps": [
+    "† Mr. Rochester staunt: So lange!"
+   ],
+   "notiz": "»Sie hat damit angefangen, mein Pferd zu Boden zu strecken«, sagt Mr. Rochester über Jane. Im Buch nennt er die Elfen die Männchen in Grün. Adele hofft auf ein Geschenk, und Jane sagt klug: »Ein Geschenk hat viele Gesichter.«"
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was wird beim Tee geredet?",
+   "frage": "Auf wen soll Jane am Zaun gewartet haben?",
+   "optionen": [
+    {
+     "text": "auf die Elfen",
+     "richtig": true
+    },
+    {
+     "text": "auf die Post"
+    },
+    {
+     "text": "auf Adele"
+    }
+   ],
+   "tipps": [
+    "† Es sind Wesen aus alten Geschichten."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was wird beim Tee geredet?",
+   "frage": "Was antwortet Jane?",
+   "optionen": [
+    {
+     "text": "Die Elfen sind längst fort.",
+     "richtig": true
+    },
+    {
+     "text": "Sie wohnen im Keller."
+    },
+    {
+     "text": "Sie haben gelacht."
+    }
+   ],
+   "tipps": [
+    "† Jane bleibt ernst und spielt sein Spiel mit."
+   ]
+  }
+ ],
+ "aufloesung": "„Spielen Sie Klavier?“, fragte er dann. „Ein wenig.“ Ich spielte ihm etwas vor. „Genug!“, rief er. „Sie spielen wirklich nur ein wenig.“ Beleidigt war ich nicht. Er war schroff, aber er hatte ja recht. Dann wollte er meine Bilder sehen.",
+ "belohnung": {
+  "ep": 170,
+  "perlen": 17,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Elfen",
+  "text": "In alten Geschichten aus England tanzen kleine grüne Leute nachts bei Mondschein im Kreis. Wo Pilze im Ring wachsen, soll so ein Tanzplatz sein. In Wahrheit wächst dort ein Pilzgeflecht nach außen."
+ },
+ "bildLoesung": "buecher/jane-eyre/bilder/je05_01b_am-klavier.svg"
+}

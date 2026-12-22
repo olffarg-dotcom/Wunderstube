@@ -1,0 +1,73 @@
+{
+ "id": "je03_l01",
+ "kapitel": 3,
+ "kapitelTitel": "Helen und Miss Temple",
+ "level": 1,
+ "titel": "Tee und Kuchen",
+ "buch": "Jane Eyre (Charlotte Brontë)",
+ "bild": "buecher/jane-eyre/bilder/je03_01_tee-und-kuchen.svg",
+ "szene": "Ich sitze auf dem Boden und weine. Da bringt Helen mir Brot und Kaffee. „Alle halten mich für eine Lügnerin“, sage ich. „Nein“, sagt sie, „die meisten haben Mitleid mit dir.“ Dann holt uns Miss Temple in ihr Zimmer. Wie gemütlich! Im Kamin brennt ein helles Feuer. Auf dem kleinen Tisch stehen eine glänzende Teekanne und Tassen aus Porzellan. Auf dem Teller liegt geröstetes Brot, aber viel zu wenig. Miss Temple lächelt. Sie schließt eine Schublade auf und holt ein Päckchen heraus. Darin steckt ein großer Kuchen!",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Finde fünf Dinge in Miss Temples Zimmer.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "Teekanne",
+     "x": 40,
+     "y": 62,
+     "r": 8
+    },
+    {
+     "id": "z2",
+     "name": "Porzellantassen",
+     "x": 62,
+     "y": 68,
+     "r": 8
+    },
+    {
+     "id": "z3",
+     "name": "Geröstetes Brot",
+     "x": 34,
+     "y": 78,
+     "r": 8
+    },
+    {
+     "id": "z4",
+     "name": "Offene Schublade",
+     "x": 82,
+     "y": 50,
+     "r": 10
+    },
+    {
+     "id": "z5",
+     "name": "Kuchen",
+     "x": 70,
+     "y": 82,
+     "r": 8
+    }
+   ],
+   "stoerer": [],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Hier ist nichts Gesuchtes.",
+   "tipps": [
+    "† Vier Dinge sind auf dem Tisch oder in Miss Temples Nähe. Die Schublade gehört zu einem Möbelstück."
+   ],
+   "notiz": "»Gott segne euch, meine Kinder!«, sagt Miss Temple. Der Tee war so knapp, weil die Haushälterin Mrs. Harden nicht mehr herausrückte. Jane sagt, sie bestehe »aus gleichen Teilen Fischbein und Eisen«."
+  }
+ ],
+ "aufloesung": "Wir aßen wie Königinnen. Danach redeten Helen und Miss Temple über ferne Länder und alte Bücher. Ich staunte. Helens Wangen glühten, ihre Augen leuchteten. So schön hatte ich sie noch nie gesehen. Zum Abschied umarmte uns Miss Temple. Helen hielt sie ein wenig länger fest als mich.",
+ "belohnung": {
+  "ep": 140,
+  "perlen": 14,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Teezeit",
+  "text": "Tee kam mit Schiffen aus China und war lange kostbar. Man schloss ihn sogar ein. In England trinkt man ihn oft mit Milch und isst etwas Kleines dazu."
+ },
+ "bildLoesung": "buecher/jane-eyre/bilder/je03_01b_helen-erzaehlt.svg"
+}

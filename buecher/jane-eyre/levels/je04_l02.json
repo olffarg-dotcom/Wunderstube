@@ -1,0 +1,104 @@
+{
+ "id": "je04_l02",
+ "kapitel": 4,
+ "kapitelTitel": "Thornfield-Hall",
+ "level": 2,
+ "titel": "Wem gehört das Haus?",
+ "buch": "Jane Eyre (Charlotte Brontë)",
+ "bild": "buecher/jane-eyre/bilder/je04_02_wem-gehoert-das-haus.svg",
+ "szene": "Am Morgen scheint die Sonne auf die grauen Zinnen von Thornfield. „Ihr Haus ist wunderschön“, sage ich zu Mrs. Fairfax. Sie lacht. „Meines? Gott segne Sie, Kind! Ich bin nur die Haushälterin. Das Haus gehört Mr. Rochester. Er ist oft auf Reisen und kommt immer ohne Ankündigung.“ Da läuft ein Mädchen mit langen Locken über den Rasen. Es ist Adele, meine Schülerin, etwa acht Jahre alt. Sie kommt aus Frankreich und singt und tanzt gern. Mr. Rochester sorgt für sie. „C’est là ma gouvernante?“, fragt sie. Ist das meine Lehrerin? Ich antworte auf Französisch, und sie strahlt.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Wer ist wer in Thornfield? Ordne die Karten zu.",
+   "tafeln": [
+    {
+     "id": "t1",
+     "name": "Mrs. Fairfax"
+    },
+    {
+     "id": "t2",
+     "name": "Mr. Rochester"
+    },
+    {
+     "id": "t3",
+     "name": "Adele"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Ist die Haushälterin",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Begrüßt Jane freundlich",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Ihm gehört das Haus",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Kommt ohne Ankündigung",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Kommt aus Frankreich",
+     "passt": [
+      {
+       "tafel": "t3",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Singt und tanzt gern",
+     "passt": [
+      {
+       "tafel": "t3",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Mrs. Fairfax arbeitet im Haus. Nur einem gehört es."
+   ],
+   "notiz": "»Sie sprechen meine Muttersprache ebenso gut wie Mr. Rochester«, freut sich Adele. Janes Namen kann sie aber nicht aussprechen: »Aire? Bah!« Ihre Mutter lebt nicht mehr bei ihr. Was Mr. Rochester für ein Mensch ist, kann Mrs. Fairfax nicht recht beschreiben."
+  }
+ ],
+ "aufloesung": "Mrs. Fairfax war also keine vornehme Dame, sondern eine Angestellte wie ich. Das gefiel mir umso besser! Adele plapperte beim Frühstück von ihrer Reise über das Meer. Dann setzte sie sich auf meinen Schoß und sang ein Lied aus der Oper. Danach begann unsere erste Stunde in der Bibliothek.",
+ "belohnung": {
+  "ep": 160,
+  "perlen": 16,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Mündel",
+  "text": "Ein Kind, für das ein Vormund sorgt, nannte man Mündel. Der Vormund entscheidet anstelle der Eltern. Auch Jane war eines, bei ihrer Tante. Adele hat mehr Glück mit ihrer Lehrerin."
+ },
+ "bildLoesung": "buecher/jane-eyre/bilder/je04_02b_adele-singt.svg"
+}

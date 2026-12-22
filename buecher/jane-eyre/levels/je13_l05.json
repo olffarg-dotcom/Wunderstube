@@ -1,0 +1,85 @@
+{
+ "id": "je13_l05",
+ "kapitel": 13,
+ "kapitelTitel": "Das Erbe",
+ "level": 5,
+ "titel": "Eine Stimme ruft",
+ "buch": "Jane Eyre (Charlotte Brontë)",
+ "bild": "buecher/jane-eyre/bilder/je13_05_eine-stimme-ruft.svg",
+ "szene": "St. John fragt mich ein letztes Mal. Diesmal ist er sanft und legt mir die Hand auf den Kopf. Das ist viel schwerer als sein Zorn! Fast sage ich Ja. „Zeig mir den richtigen Weg“, bete ich. Das Haus ist still, die Kerze flackert, der Mond scheint ins Zimmer. Da bleibt mein Herz stehen. Ich höre eine Stimme rufen: „Jane! Jane! Jane!“ Sie kommt nicht aus dem Haus und nicht aus dem Garten. Aber ich kenne sie. Es ist die Stimme von Mr. Rochester, und sie klingt voller Schmerz. „Ich komme!“, rufe ich und renne hinaus.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was hört Jane in dieser Nacht?",
+   "frage": "Was ruft die Stimme?",
+   "optionen": [
+    {
+     "text": "dreimal Janes Namen",
+     "richtig": true
+    },
+    {
+     "text": "„Hilfe, Feuer!“"
+    },
+    {
+     "text": "„Gute Nacht!“"
+    }
+   ],
+   "tipps": [
+    "† Es ist jedes Mal dasselbe Wort."
+   ],
+   "notiz": "Jane glaubt nicht an Zauberei. »dies ist das Werk der Natur«, sagt sie zu sich. Wie sie die Stimme so weit weg hören konnte, erklärt das Buch nicht. Aber im letzten Kapitel gibt es dazu noch eine Überraschung."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was hört Jane in dieser Nacht?",
+   "frage": "Wessen Stimme ist es?",
+   "optionen": [
+    {
+     "text": "die von Mr. Rochester",
+     "richtig": true
+    },
+    {
+     "text": "die von Onkel John"
+    },
+    {
+     "text": "die von Hannah"
+    }
+   ],
+   "tipps": [
+    "† Jane kennt sie und hat sie nie vergessen."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was hört Jane in dieser Nacht?",
+   "frage": "Was antwortet Jane?",
+   "optionen": [
+    {
+     "text": "„Ich komme!“",
+     "richtig": true
+    },
+    {
+     "text": "„Lass mich in Ruhe!“"
+    },
+    {
+     "text": "gar nichts"
+    }
+   ],
+   "tipps": [
+    "† Gleich danach rennt sie hinaus."
+   ]
+  }
+ ],
+ "aufloesung": "„Wo bist du?“, rief ich in die Nacht. Nur die Hügel antworteten. St. John wollte mich festhalten, aber ich machte mich los. Jetzt war ich stark. „Lassen Sie mich allein“, sagte ich, und er gehorchte sofort. Am Morgen wollte ich fort. Ich musste wissen, was mit Mr. Rochester geschehen war.",
+ "belohnung": {
+  "ep": 280,
+  "perlen": 28,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Ein Echo",
+  "text": "Wenn du laut gegen einen Hügel oder eine Felswand rufst, kommt der Schall zurück. Er ist etwa 340 Meter in der Sekunde schnell. Kommt das Echo nach zwei Sekunden, ist die Wand etwa 340 Meter weit weg."
+ },
+ "bildLoesung": "buecher/jane-eyre/bilder/je13_05b_ich-komme.svg"
+}

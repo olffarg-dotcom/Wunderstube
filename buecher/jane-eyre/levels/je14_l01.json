@@ -1,0 +1,73 @@
+{
+ "id": "je14_l01",
+ "kapitel": 14,
+ "kapitelTitel": "Heimkehr",
+ "level": 1,
+ "titel": "Die Ruine",
+ "buch": "Jane Eyre (Charlotte Brontë)",
+ "bild": "buecher/jane-eyre/bilder/je14_01_die-ruine.svg",
+ "szene": "Nach anderthalb Tagen in der Kutsche laufe ich über die Felder nach Thornfield. Mein Herz klopft. Ob er am Fenster steht? Krähen krächzen über den Bäumen. Da ist schon das Tor mit den zwei Steinkugeln! Ich verstecke mich dahinter und spähe um die Ecke. Aber da ist kein Haus mehr. Nur eine hohe, schwarze Mauer steht noch. Durch die leeren Fensterlöcher sehe ich den Himmel. Das Dach ist weg, die Schornsteine sind umgefallen. Zwischen den Steinen wächst schon Gras. Hier hat es gebrannt, und das ist lange her. Wo ist Mr. Rochester? Lebt er noch?",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Finde fünf Dinge an der Ruine.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "Krähen",
+     "x": 72,
+     "y": 12,
+     "r": 9
+    },
+    {
+     "id": "z2",
+     "name": "Steinkugel am Tor",
+     "x": 16,
+     "y": 50,
+     "r": 9
+    },
+    {
+     "id": "z3",
+     "name": "Leeres Fensterloch",
+     "x": 50,
+     "y": 32,
+     "r": 8
+    },
+    {
+     "id": "z4",
+     "name": "Umgefallener Schornstein",
+     "x": 66,
+     "y": 68,
+     "r": 13
+    },
+    {
+     "id": "z5",
+     "name": "Gras zwischen den Steinen",
+     "x": 40,
+     "y": 84,
+     "r": 9
+    }
+   ],
+   "stoerer": [],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Hier ist nichts Gesuchtes.",
+   "tipps": [
+    "† Die Krähen fliegen oben. Die Steinkugel sitzt auf einem Pfeiler."
+   ],
+   "notiz": "»Mit zitternder Freude hatte ich den Blick auf ein stattliches Haus gerichtet: ich sah nur von Rauch geschwärzte Ruinen.« Vor ihrer Hochzeit hatte Jane genau davon geträumt."
+  }
+ ],
+ "aufloesung": "Niemand war da, den ich fragen konnte. Alles war still. Jetzt wusste ich auch, warum keiner meiner Briefe eine Antwort bekommen hatte. Ich rannte zurück zum Gasthaus. Der Wirt musste wissen, was passiert war! Ich hatte große Angst vor seiner Antwort.",
+ "belohnung": {
+  "ep": 270,
+  "perlen": 27,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Pflanzen auf Ruinen",
+  "text": "Der Wind trägt Samen in jede Ritze. Nach einem Brand wachsen zuerst Gras und Kräuter, später Büsche und Bäume. In der Asche stecken Mineralstoffe, die den Pflanzen helfen."
+ },
+ "bildLoesung": "buecher/jane-eyre/bilder/je14_01b_im-torbogen.svg"
+}

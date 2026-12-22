@@ -1,0 +1,73 @@
+{
+ "id": "je06_l04",
+ "kapitel": 6,
+ "kapitelTitel": "Vornehme Gäste",
+ "level": 4,
+ "titel": "Die Gäste kommen",
+ "buch": "Jane Eyre (Charlotte Brontë)",
+ "bild": "buecher/jane-eyre/bilder/je06_04_die-gaeste-kommen.svg",
+ "szene": "Heute Abend müssen Adele und ich in den Salon. Ich setze mich ans Fenster, halb hinter den Vorhang, und stricke. Der große Kronleuchter funkelt, überall stehen Vasen mit Blumen. Da rauschen acht Damen herein wie ein Schwarm weißer Vögel. Lady Ingram trägt einen Turban wie eine Königin. Blanche sieht genau so aus wie auf meinem Bild, nur ohne Freundlichkeit im Blick. „Was für eine kleine Puppe!“, spottet sie über Adele. Dann reden sie über Lehrerinnen, laut genug für mich. „Eine Plage!“, sagt Blanche und setzt sich ans Klavier.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Finde fünf Dinge im Salon.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "Kronleuchter",
+     "x": 50,
+     "y": 14,
+     "r": 12
+    },
+    {
+     "id": "z2",
+     "name": "Vase mit Blumen",
+     "x": 18,
+     "y": 56,
+     "r": 9
+    },
+    {
+     "id": "z3",
+     "name": "Lady Ingrams Turban",
+     "x": 62,
+     "y": 40,
+     "r": 7
+    },
+    {
+     "id": "z4",
+     "name": "Klavier",
+     "x": 82,
+     "y": 62,
+     "r": 12
+    },
+    {
+     "id": "z5",
+     "name": "Jane hinter dem Vorhang",
+     "x": 12,
+     "y": 34,
+     "r": 9
+    }
+   ],
+   "stoerer": [],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Hier ist nichts Gesuchtes.",
+   "tipps": [
+    "† Einer davon hängt an der Decke. Jane macht sich ganz klein."
+   ],
+   "notiz": "»O, welch eine kleine Drahtpuppe!«, sagt Blanche im Buch zu Adele. Andere Gäste sind freundlicher: Mrs. Dent gibt dem Mädchen die Hand und einen Kuss. Jane merkt sich beides genau."
+  }
+ ],
+ "aufloesung": "Mr. Rochester sang, und Blanche spielte dazu. Seine Stimme ging mir ins Herz. Ich schlich zur Seitentür hinaus. Da stand er plötzlich vor mir. „Warum haben Sie nicht mit mir gesprochen? Sie sind blass. Sie sind traurig.“ Ich hatte Tränen in den Augen. „Gehen Sie schlafen“, sagte er. „Aber kommen Sie jeden Abend. Das wünsche ich mir.“",
+ "belohnung": {
+  "ep": 200,
+  "perlen": 20,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Zwischen den Stühlen",
+  "text": "Eine Gouvernante war zu gebildet für die Küche und zu arm für den Salon. Oft gehörte sie nirgends dazu. Charlotte Brontë hatte genau das selbst erlebt."
+ },
+ "bildLoesung": "buecher/jane-eyre/bilder/je06_04b_an-der-treppe.svg"
+}

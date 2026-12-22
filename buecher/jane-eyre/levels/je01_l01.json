@@ -1,0 +1,73 @@
+{
+ "id": "je01_l01",
+ "kapitel": 1,
+ "kapitelTitel": "Das rote Zimmer",
+ "level": 1,
+ "titel": "Hinter dem Vorhang",
+ "buch": "Jane Eyre (Charlotte Brontë)",
+ "bild": "buecher/jane-eyre/bilder/je01_01_hinter-dem-vorhang.svg",
+ "szene": "Ich heiße Jane Eyre und bin zehn Jahre alt. Draußen peitscht der Regen, an Spazierengehen ist nicht zu denken. Die drei Kinder meiner Tante sitzen bei ihr am Kamin. Ich darf nicht dazu. Da schleiche ich mich ins kleine Frühstückszimmer. Aus dem großen Bücherschrank hole ich mir ein dickes Buch mit Vogelbildern. Ich klettere auf den Sitz am Fenster, ziehe die Füße hoch und mache den roten Vorhang zu. Hier findet mich keiner! Auf den Bildern sehe ich einen Felsen im Meer, ein zerbrochenes Boot und den kalten Mond hinter Wolken.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Finde fünf Dinge in Janes Versteck und in ihrem Buch.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "Roter Vorhang",
+     "x": 14,
+     "y": 30,
+     "r": 11
+    },
+    {
+     "id": "z2",
+     "name": "Bücherschrank",
+     "x": 86,
+     "y": 32,
+     "r": 11
+    },
+    {
+     "id": "z3",
+     "name": "Felsen im Meer",
+     "x": 36,
+     "y": 78,
+     "r": 7
+    },
+    {
+     "id": "z4",
+     "name": "Zerbrochenes Boot",
+     "x": 64,
+     "y": 82,
+     "r": 7
+    },
+    {
+     "id": "z5",
+     "name": "Mond",
+     "x": 58,
+     "y": 70,
+     "r": 5
+    }
+   ],
+   "stoerer": [],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Hier ist nichts Gesuchtes.",
+   "tipps": [
+    "† Zwei Dinge sind im Zimmer. Die anderen drei sind auf den Bildern im Buch."
+   ],
+   "notiz": "Jane lebt bei ihrer Tante, Mrs. Reed, auf Gateshead-Hall. Das Buch ist »Bewicks Geschichte von Englands gefiederten Bewohnern«. Jane sitzt am liebsten darüber, »in einem doppelten Versteck«: vorn der Vorhang, hinten die Fensterscheibe."
+  }
+ ],
+ "aufloesung": "Mit dem Buch auf den Knien war ich glücklich. Ich fürchtete nur eins: dass mich jemand störte. Und das geschah viel zu bald. Die Tür ging auf. „Wo ist sie denn?“, rief mein Vetter John. Er sah mich nicht. Aber seine Schwester Eliza wusste sofort, wo ich steckte.",
+ "belohnung": {
+  "ep": 100,
+  "perlen": 10,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Bewicks Vögel",
+  "text": "Das Vogelbuch gab es wirklich. Der Engländer Thomas Bewick schnitt die Bilder um 1800 in Holz und druckte sie. Unter die Texte setzte er kleine Szenen, zum Beispiel Schiffe und Küsten."
+ },
+ "bildLoesung": "buecher/jane-eyre/bilder/je01_01b_eliza-findet-das-versteck.svg"
+}

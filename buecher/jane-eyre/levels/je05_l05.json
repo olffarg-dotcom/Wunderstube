@@ -1,0 +1,106 @@
+{
+ "id": "je05_l05",
+ "kapitel": 5,
+ "kapitelTitel": "Der Hausherr",
+ "level": 5,
+ "titel": "Feuer in der Nacht",
+ "buch": "Jane Eyre (Charlotte Brontë)",
+ "bild": "buecher/jane-eyre/bilder/je05_05_feuer-in-der-nacht.svg",
+ "szene": "Die Uhr schlägt zwei. Vor meiner Tür ist etwas, und dann höre ich ein Lachen, ganz tief, direkt am Schlüsselloch! Schritte schleichen zur Treppe nach oben. Ich ziehe mich an und öffne die Tür. Auf dem Teppich steht eine brennende Kerze. Es riecht nach Rauch! Er kommt aus Mr. Rochesters Zimmer. Die Vorhänge an seinem Bett brennen, und er schläft fest. „Wachen Sie auf!“ Er rührt sich nicht. Ich packe die Waschschüssel und kippe sie über das Bett. Dann den Krug. Dann renne ich und hole auch noch meinen eigenen Krug.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "abfolge",
+   "aufgabe": "Lösche das Feuer. Merke dir, wo die Flammen aufspringen, und gieße in derselben Reihenfolge.",
+   "bewegungen": [
+    "Links",
+    "Rechts",
+    "Oben",
+    "Unten",
+    "Mitte"
+   ],
+   "runden": [
+    3,
+    4,
+    5
+   ],
+   "anzeigeMs": 1600,
+   "tipps": [
+    "† Sprich leise mit: links, rechts, oben, unten, Mitte."
+   ],
+   "wort": "Stellen",
+   "notiz": "»Haben Sie sich verschworen, mich zu ertränken?«, fragt Mr. Rochester im ersten Schreck. Später sagt er: »Jane, die Dankbarkeit gegen Sie ist mir keine Last.« Schlafen kann Jane in dieser Nacht nicht mehr."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was hat Jane in dieser Nacht bemerkt?",
+   "frage": "Was hört Jane an ihrer Tür?",
+   "optionen": [
+    {
+     "text": "ein tiefes Lachen",
+     "richtig": true
+    },
+    {
+     "text": "Hundegebell"
+    },
+    {
+     "text": "Adeles Lied"
+    }
+   ],
+   "tipps": [
+    "† Es klingt tief und kommt vom Schlüsselloch."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was hat Jane in dieser Nacht bemerkt?",
+   "frage": "Wohin gehen die Schritte?",
+   "optionen": [
+    {
+     "text": "zur Treppe nach oben",
+     "richtig": true
+    },
+    {
+     "text": "in den Garten"
+    },
+    {
+     "text": "in die Küche"
+    }
+   ],
+   "tipps": [
+    "† Sie führt in den dritten Stock."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was hat Jane in dieser Nacht bemerkt?",
+   "frage": "Was steht auf dem Teppich?",
+   "optionen": [
+    {
+     "text": "eine brennende Kerze",
+     "richtig": true
+    },
+    {
+     "text": "ein Koffer"
+    },
+    {
+     "text": "ein Paar Stiefel"
+    }
+   ],
+   "tipps": [
+    "† Sie leuchtet noch."
+   ]
+  }
+ ],
+ "aufloesung": "„Ist das eine Überschwemmung?“, schrie Mr. Rochester. Ich erzählte ihm alles. Er wurde sehr ernst und ging allein nach oben. Als er zurückkam, war er blass. „Es war Grace Poole“, sagte er. „Sprechen Sie mit niemandem darüber.“ Dann nahm er meine Hand in seine beiden. „Sie haben mir das Leben gerettet!“ Er wollte mich gar nicht gehen lassen.",
+ "belohnung": {
+  "ep": 240,
+  "perlen": 24,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Wenn es brennt",
+  "text": "Jane macht vieles richtig, denn sie handelt schnell. Heute gilt: Raus aus dem Zimmer, Tür zu, 112 rufen! Rauch ist gefährlicher als die Flammen. Rauchmelder wecken dich rechtzeitig."
+ },
+ "bildLoesung": "buecher/jane-eyre/bilder/je05_05b_gerettet.svg"
+}
