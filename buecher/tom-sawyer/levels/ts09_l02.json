@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Huck folgt zwei Männern",
  "buch": "Tom Sawyers Abenteuer (Mark Twain)",
- "bild": "buecher/tom-sawyer/bilder/ts09_02_huck-folgt-zwei-maennern.svg",
+ "bild": "buecher/tom-sawyer/bilder/ts09_02_huck-folgt-zwei-maennern.webp",
  "szene": "In derselben Nacht wacht Huck am Gasthaus. Kurz nach elf schließt sich leise eine Tür. Zwei Männer huschen vorbei, und einer trägt etwas unter dem Arm. Der Schatz! Für Tom ist keine Zeit. Barfuß schleicht Huck hinterher. Zuerst geht es die Flussstraße entlang, dann den Berg hinauf am Haus des alten Herrn Jones vorbei. Danach kommt der Steinbruch. Doch auch dort halten sie nicht an. Ganz oben im Gebüsch, am Zaun der Witwe Douglas, bleiben sie stehen.",
  "sternzeit": null,
  "schritte": [
@@ -99,5 +99,5 @@
   "titel": "Barfuß",
   "text": "Kinder liefen damals im Sommer oft ohne Schuhe, denn Schuhe waren teuer. Barfuß kann man besonders leise gehen."
  },
- "bildLoesung": "buecher/tom-sawyer/bilder/ts09_02b_ein-zweig-knackt.svg"
+ "bildLoesung": "buecher/tom-sawyer/bilder/ts09_02b_ein-zweig-knackt.webp"
 }

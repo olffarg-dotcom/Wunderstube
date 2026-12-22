@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Schlacht und Stiefmütterchen",
  "buch": "Tom Sawyers Abenteuer (Mark Twain)",
- "bild": "buecher/tom-sawyer/bilder/ts01_05_schlacht-und-stiefmuetterchen.svg",
+ "bild": "buecher/tom-sawyer/bilder/ts01_05_schlacht-und-stiefmuetterchen.webp",
  "szene": "Tante Polly konnte es nicht fassen: Der Zaun war fertig, und wie! Sie schenkte Tom ihren schönsten Apfel. Draußen rechnete er noch mit Sid ab, mit ein paar Klumpen Erde. Dann musste er schnell verschwinden, bevor die Tante ihn erwischte. Auf Umwegen schlich er zuerst hinter den Stall. Von dort lief er zum Hauptplatz, wo zwei Jungenheere eine Schlacht verabredet hatten. Und auf dem Heimweg kam er am Garten des Bürgermeisters vorbei.",
  "sternzeit": null,
  "schritte": [
@@ -88,5 +88,5 @@
   "titel": "Stiefmütterchen",
   "text": "Eine kleine Gartenblume, die aussieht, als hätte sie ein Gesicht. Auf Englisch heißt sie „pansy“, nach dem französischen Wort für „Gedanke“."
  },
- "bildLoesung": "buecher/tom-sawyer/bilder/ts01_05b_das-stiefmuetterchen.svg"
+ "bildLoesung": "buecher/tom-sawyer/bilder/ts01_05b_das-stiefmuetterchen.webp"
 }

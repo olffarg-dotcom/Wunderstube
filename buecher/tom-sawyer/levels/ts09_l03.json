@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Hilfe vom alten Herrn Jones",
  "buch": "Tom Sawyers Abenteuer (Mark Twain)",
- "bild": "buecher/tom-sawyer/bilder/ts09_03_hilfe-vom-alten-herrn-jones.svg",
+ "bild": "buecher/tom-sawyer/bilder/ts09_03_hilfe-vom-alten-herrn-jones.webp",
  "szene": "Huck trommelt an die Tür von Herrn Jones, der mit zwei starken Söhnen am Berg wohnt. „Lasst mich ein!“ Dann bricht alles aus ihm heraus. Zwei Männer wollen der Witwe Douglas etwas antun! Sie war oft gut zu ihm, darum muss er es sagen. Nur eine Bitte hat er: Niemand darf erfahren, dass die Warnung von ihm kommt. Sonst bringt Joe ihn um. Herr Jones verspricht es und greift zur Flinte.",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Wales",
   "text": "Ein Land im Westen von Großbritannien, mit eigener Sprache. Viele Waliser wanderten nach Amerika aus. Jones ist dort ein besonders häufiger Name."
  },
- "bildLoesung": "buecher/tom-sawyer/bilder/ts09_03b_sei-willkommen.svg"
+ "bildLoesung": "buecher/tom-sawyer/bilder/ts09_03b_sei-willkommen.webp"
 }

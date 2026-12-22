@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Toms geheimes Loch",
  "buch": "Tom Sawyers Abenteuer (Mark Twain)",
- "bild": "buecher/tom-sawyer/bilder/ts10_02_toms-geheimes-loch.svg",
+ "bild": "buecher/tom-sawyer/bilder/ts10_02_toms-geheimes-loch.webp",
  "szene": "Tom verrät Huck, was er sich überlegt hat. Das Gold war nie im Gasthaus. Es ist in der Höhle! Und er kennt einen Weg, den sonst niemand kennt. Sie leihen sich ein Boot und packen kleine Säcke und ein Knäuel Schnur ein. Tom zeigt nach oben. Der helle Fleck am Ufer ist sein Merkzeichen, da ist die Erde abgerutscht. Und hinter den dichten Büschen versteckt sich das Loch, durch das er mit Becky gekrochen ist.",
  "sternzeit": null,
  "schritte": [
@@ -16,37 +16,77 @@
     {
      "id": "z1",
      "name": "Boot",
-     "x": 26,
-     "y": 76,
-     "r": 12
+     "x": 32.0,
+     "y": 87.0,
+     "r": 16.0,
+     "flaechen": [
+      {
+       "x": 4,
+       "y": 78,
+       "w": 56,
+       "h": 18
+      }
+     ]
     },
     {
      "id": "z2",
      "name": "Kleine Säcke",
-     "x": 56,
-     "y": 88,
-     "r": 9
+     "x": 74.5,
+     "y": 83.5,
+     "r": 9.8,
+     "flaechen": [
+      {
+       "x": 63,
+       "y": 78,
+       "w": 23,
+       "h": 11
+      }
+     ]
     },
     {
      "id": "z3",
      "name": "Knäuel Schnur",
-     "x": 80,
-     "y": 78,
-     "r": 8
+     "x": 58.0,
+     "y": 74.0,
+     "r": 5.0,
+     "flaechen": [
+      {
+       "x": 53,
+       "y": 71,
+       "w": 10,
+       "h": 6
+      }
+     ]
     },
     {
      "id": "z4",
      "name": "Heller Fleck am Hang",
-     "x": 68,
-     "y": 24,
-     "r": 11
+     "x": 66.5,
+     "y": 35.0,
+     "r": 21.3,
+     "flaechen": [
+      {
+       "x": 45,
+       "y": 23,
+       "w": 43,
+       "h": 24
+      }
+     ]
     },
     {
      "id": "z5",
      "name": "Loch hinter den Büschen",
-     "x": 30,
-     "y": 40,
-     "r": 10
+     "x": 70.5,
+     "y": 15.0,
+     "r": 8.9,
+     "flaechen": [
+      {
+       "x": 60,
+       "y": 10,
+       "w": 21,
+       "h": 10
+      }
+     ]
     }
    ],
    "stoerer": [],
@@ -69,5 +109,5 @@
   "titel": "Zündhölzer",
   "text": "Streichhölzer waren zu Toms Zeit ganz neu. Er nennt sie »neumodische« Dinger und nimmt diesmal welche mit. In der Höhle hätte er sie dringend gebraucht."
  },
- "bildLoesung": "buecher/tom-sawyer/bilder/ts10_02b_wieder-an-der-quelle.svg"
+ "bildLoesung": "buecher/tom-sawyer/bilder/ts10_02b_wieder-an-der-quelle.webp"
 }

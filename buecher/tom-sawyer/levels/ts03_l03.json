@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Neben Becky",
  "buch": "Tom Sawyers Abenteuer (Mark Twain)",
- "bild": "buecher/tom-sawyer/bilder/ts03_03_neben-becky.svg",
+ "bild": "buecher/tom-sawyer/bilder/ts03_03_neben-becky.webp",
  "szene": "Tom kommt zu spät. Schnell hängt er seinen Hut an den Nagel und wirft die Bücher auf den Tisch. Der Lehrer schreckt in seinem hohen Rohrsessel hoch. Warum zu spät? Tom will gerade schwindeln. Da sieht er zwei lange gelbe Zöpfe, und daneben den einzigen freien Platz, bei den Mädchen. Also sagt er laut die Wahrheit: Er habe mit Huckleberry Finn geredet. Dafür gibt es die Rute, und zur Strafe muss er zu den Mädchen. Genau das wollte er! Er schiebt seiner Nachbarin einen Pfirsich hin und zeichnet ein schiefes Haus auf seine Schiefertafel.",
  "sternzeit": null,
  "schritte": [
@@ -16,37 +16,77 @@
     {
      "id": "z1",
      "name": "Toms Hut am Nagel",
-     "x": 20,
-     "y": 24,
-     "r": 9
+     "x": 32.0,
+     "y": 19.0,
+     "r": 8.0,
+     "flaechen": [
+      {
+       "x": 24,
+       "y": 13,
+       "w": 16,
+       "h": 12
+      }
+     ]
     },
     {
      "id": "z2",
      "name": "Rohrsessel des Lehrers",
-     "x": 66,
-     "y": 34,
-     "r": 11
+     "x": 52.5,
+     "y": 35.5,
+     "r": 12.5,
+     "flaechen": [
+      {
+       "x": 40,
+       "y": 25,
+       "w": 25,
+       "h": 21
+      }
+     ]
     },
     {
      "id": "z3",
      "name": "Pfirsich",
-     "x": 38,
-     "y": 74,
-     "r": 7
+     "x": 59.2,
+     "y": 66.5,
+     "r": 4.8,
+     "flaechen": [
+      {
+       "x": 54.5,
+       "y": 63.5,
+       "w": 9.5,
+       "h": 6.0
+      }
+     ]
     },
     {
      "id": "z4",
      "name": "Schiefertafel mit dem schiefen Haus",
-     "x": 62,
-     "y": 82,
-     "r": 10
+     "x": 45.5,
+     "y": 60.2,
+     "r": 8.5,
+     "flaechen": [
+      {
+       "x": 37,
+       "y": 52.5,
+       "w": 17,
+       "h": 15.5
+      }
+     ]
     },
     {
      "id": "z5",
      "name": "Rute",
-     "x": 86,
-     "y": 44,
-     "r": 8
+     "x": 94.0,
+     "y": 35.5,
+     "r": 6.0,
+     "flaechen": [
+      {
+       "x": 88,
+       "y": 26,
+       "w": 12,
+       "h": 19
+      }
+     ]
     }
    ],
    "stoerer": [],
@@ -69,5 +109,5 @@
   "titel": "Schiefertafel",
   "text": "Eine kleine Tafel aus dunklem Stein mit Holzrahmen. Man schrieb darauf mit einem Griffel und wischte alles wieder weg. So sparte man teures Papier."
  },
- "bildLoesung": "buecher/tom-sawyer/bilder/ts03_03b_am-ohr-gepackt.svg"
+ "bildLoesung": "buecher/tom-sawyer/bilder/ts03_03b_am-ohr-gepackt.webp"
 }

@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Hucks Geheimnis ist heraus",
  "buch": "Tom Sawyers Abenteuer (Mark Twain)",
- "bild": "buecher/tom-sawyer/bilder/ts10_04_hucks-geheimnis-ist-heraus.svg",
+ "bild": "buecher/tom-sawyer/bilder/ts10_04_hucks-geheimnis-ist-heraus.webp",
  "szene": "Auf dem Heimweg fängt Herr Jones die beiden ab und schiebt sie ins Haus der Witwe. Die ganze Stadt ist da, fein angezogen! Und sie sind voller Lehm. Die Witwe gibt ihnen neue Anzüge. Kaum sind sie allein, will Huck aus dem Fenster klettern. So viele Leute hält er nicht aus. Dann kommt Sid und spottet: Hucks Geheimnis hat er schon überall verraten. Später am Tisch hält Herr Jones eine Rede. Huck hat die Witwe gerettet! Sie dankt ihm und will ihm ein Zuhause geben.",
  "sternzeit": null,
  "schritte": [
@@ -88,5 +88,5 @@
   "titel": "Zwölftausend Dollar",
   "text": "Jeder Junge bekam nun einen Dollar Zinsen am Tag. Im Buch reicht so viel für einen Pfarrer. Für Essen, Wohnung und Schule brauchte ein Junge nur etwa eineinviertel Dollar in der Woche."
  },
- "bildLoesung": "buecher/tom-sawyer/bilder/ts10_04b_gold-auf-dem-tisch.svg"
+ "bildLoesung": "buecher/tom-sawyer/bilder/ts10_04b_gold-auf-dem-tisch.webp"
 }

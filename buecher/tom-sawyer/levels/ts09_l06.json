@@ -5,7 +5,7 @@
  "level": 6,
  "titel": "An der Drachenleine zum Licht",
  "buch": "Tom Sawyers Abenteuer (Mark Twain)",
- "bild": "buecher/tom-sawyer/bilder/ts09_06_an-der-drachenleine-zum-licht.svg",
+ "bild": "buecher/tom-sawyer/bilder/ts09_06_an-der-drachenleine-zum-licht.webp",
  "szene": "Tom hat noch seine Drachenschnur! Er bindet sie an der Quelle fest und erkundet damit die Gänge. So findet er immer zurück. Im ersten Gang sieht er plötzlich eine Hand mit einem Licht. Joe! Zum Glück läuft Joe selbst erschrocken davon. Dort will Tom nie wieder hin. Doch der Hunger wird zu groß. Er versucht es anderswo. Der zweite Gang hilft nicht weiter. Der dritte auch nicht. Tom will schon umkehren, da schimmert an seinem Ende ein heller Fleck.",
  "sternzeit": null,
  "schritte": [
@@ -93,5 +93,5 @@
   "titel": "Der Faden im Labyrinth",
   "text": "Den Trick gibt es schon in einer alten griechischen Sage. Theseus fand mit dem Faden der Ariadne aus dem Labyrinth des Minotaurus zurück. Auch Höhlenforscher legen Leinen aus."
  },
- "bildLoesung": "buecher/tom-sawyer/bilder/ts09_06b_tageslicht.svg"
+ "bildLoesung": "buecher/tom-sawyer/bilder/ts09_06b_tageslicht.webp"
 }

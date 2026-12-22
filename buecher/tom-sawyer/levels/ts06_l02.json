@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Die Stadt trauert",
  "buch": "Tom Sawyers Abenteuer (Mark Twain)",
- "bild": "buecher/tom-sawyer/bilder/ts06_02_die-stadt-trauert.svg",
+ "bild": "buecher/tom-sawyer/bilder/ts06_02_die-stadt-trauert.webp",
  "szene": "Am Samstag ist es seltsam still im Städtchen. Becky schleicht um die Schule und sucht Toms Messingknopf. Dann kommen andere Kinder und streiten, wer Tom und Joe zuletzt gesehen hat. Am Sonntag schlägt die Glocke dumpf. Die Kirche ist so voll wie nie. Zuletzt kommen Tante Polly und die Harpers, ganz in Schwarz. Der Pfarrer predigt, wie gut und edel die Jungen waren. Alle weinen, am Ende sogar er selbst. Da knarrt eine Tür.",
  "sternzeit": null,
  "schritte": [
@@ -88,5 +88,5 @@
   "titel": "Totenglocke",
   "text": "Wenn jemand gestorben war, läutete die Glocke nicht fröhlich, sondern schlug langsam, Ton für Ton. So wussten alle im Ort Bescheid."
  },
- "bildLoesung": "buecher/tom-sawyer/bilder/ts06_02b_die-drei-kehren-heim.svg"
+ "bildLoesung": "buecher/tom-sawyer/bilder/ts06_02b_die-drei-kehren-heim.webp"
 }

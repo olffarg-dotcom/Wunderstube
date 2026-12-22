@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Drei Männer mit Laterne",
  "buch": "Tom Sawyers Abenteuer (Mark Twain)",
- "bild": "buecher/tom-sawyer/bilder/ts04_01_drei-maenner-mit-laterne.svg",
+ "bild": "buecher/tom-sawyer/bilder/ts04_01_drei-maenner-mit-laterne.webp",
  "szene": "Kurz nach elf miaut es vor Toms Fenster. Das ist Huck! Eine halbe Stunde später schleichen die beiden durch das hohe Gras des Friedhofs. Hinter drei großen Ulmen verstecken sie sich. Da schwankt ein Licht heran: eine alte Blechlaterne! Huck glaubt, es seien Teufel. Aber es sind Menschen: Muff Potter, Indianer-Joe und der junge Doktor Robinson. Zwei tragen eine Trage mit einem Seil und ein paar Schaufeln darauf. Der Mond ist fast ganz hinter Wolken.",
  "sternzeit": null,
  "schritte": [
@@ -16,37 +16,83 @@
     {
      "id": "z1",
      "name": "Blechlaterne",
-     "x": 50,
-     "y": 42,
-     "r": 8
+     "x": 71.0,
+     "y": 39.8,
+     "r": 5.0,
+     "flaechen": [
+      {
+       "x": 66,
+       "y": 35.5,
+       "w": 10,
+       "h": 8.5
+      }
+     ]
     },
     {
      "id": "z2",
      "name": "Schaufeln",
-     "x": 66,
-     "y": 62,
-     "r": 9
+     "x": 81.0,
+     "y": 55.2,
+     "r": 4.9,
+     "flaechen": [
+      {
+       "x": 74,
+       "y": 52.5,
+       "w": 14,
+       "h": 5.5
+      },
+      {
+       "x": 67,
+       "y": 58.5,
+       "w": 10,
+       "h": 3.5
+      }
+     ]
     },
     {
      "id": "z3",
      "name": "Seil",
-     "x": 40,
-     "y": 66,
-     "r": 8
+     "x": 65.5,
+     "y": 56.2,
+     "r": 4.0,
+     "flaechen": [
+      {
+       "x": 58,
+       "y": 54,
+       "w": 15,
+       "h": 4.5
+      }
+     ]
     },
     {
      "id": "z4",
      "name": "Mond hinter den Wolken",
-     "x": 74,
-     "y": 14,
-     "r": 10
+     "x": 74.0,
+     "y": 12.5,
+     "r": 9.0,
+     "flaechen": [
+      {
+       "x": 65,
+       "y": 7,
+       "w": 18,
+       "h": 11
+      }
+     ]
     },
     {
      "id": "z5",
      "name": "Versteck hinter den Ulmen",
-     "x": 20,
-     "y": 82,
-     "r": 12
+     "x": 25.0,
+     "y": 71.5,
+     "r": 25.0,
+     "flaechen": [
+      {
+       "x": 0,
+       "y": 46,
+       "w": 50,
+       "h": 51
+      }
+     ]
     }
    ],
    "stoerer": [],
@@ -69,5 +115,5 @@
   "titel": "Warum Ärzte Tote brauchten",
   "text": "Ärzte mussten lernen, wie der Körper innen gebaut ist. Erlaubt war das damals nur selten, darum ließen manche heimlich Gräber öffnen. Heute können Menschen ihren Körper freiwillig dafür spenden."
  },
- "bildLoesung": "buecher/tom-sawyer/bilder/ts04_01b_zum-greifen-nah.svg"
+ "bildLoesung": "buecher/tom-sawyer/bilder/ts04_01b_zum-greifen-nah.webp"
 }

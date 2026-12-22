@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Das Messer am Tatort",
  "buch": "Tom Sawyers Abenteuer (Mark Twain)",
- "bild": "buecher/tom-sawyer/bilder/ts04_04_das-messer-am-tatort.svg",
+ "bild": "buecher/tom-sawyer/bilder/ts04_04_das-messer-am-tatort.webp",
  "szene": "Am Mittag weiß es die ganze Stadt. Neben dem toten Doktor lag ein Messer, und jemand hat es erkannt: Es gehört Muff Potter! Außerdem hat ihn nachts ein Bürger gesehen, wie er sich am Bach wusch. Das tut Potter sonst fast nie. Alle halten ihn für den Mörder. Da kommt er selbst auf den Friedhof, und der Sheriff packt ihn am Arm. Tom und Huck kennen die Wahrheit. Aber sie haben geschworen, und sie fürchten Joe, der ruhig mitten in der Menge steht.",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Sheriff",
   "text": "So heißt in den USA der oberste Polizist eines Landkreises. Er wird von den Bürgern gewählt."
  },
- "bildLoesung": "buecher/tom-sawyer/bilder/ts04_04b_am-gitterfenster.svg"
+ "bildLoesung": "buecher/tom-sawyer/bilder/ts04_04b_am-gitterfenster.webp"
 }

@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Krank am Montag",
  "buch": "Tom Sawyers Abenteuer (Mark Twain)",
- "bild": "buecher/tom-sawyer/bilder/ts03_01_krank-am-montag.svg",
+ "bild": "buecher/tom-sawyer/bilder/ts03_01_krank-am-montag.webp",
  "szene": "Montagmorgen. Wenn Tom krank wäre, müsste er nicht zur Schule! Er liegt im Bett und sucht. Bauchweh? Das vergeht leider sofort wieder. Ein Zahn wackelt. Aber wenn Tante Polly das hört, zieht sie ihn heraus, und das tut weh. Da fällt ihm seine wunde Zehe ein. Daran könnte man doch schwer krank sein! Tom stöhnt laut. Sein Halbbruder Sid liegt im selben Zimmer und schnarcht. Nur wenn Sid aufwacht, kann er erschrocken die Tante holen.",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Zähneziehen mit Faden",
   "text": "Ein alter Hausbrauch für lockere Milchzähne: Faden um den Zahn, das andere Ende an die Türklinke oder den Bettpfosten. Heute hilft dir der Zahnarzt."
  },
- "bildLoesung": "buecher/tom-sawyer/bilder/ts03_01b_der-zahn-am-bettpfosten.svg"
+ "bildLoesung": "buecher/tom-sawyer/bilder/ts03_01b_der-zahn-am-bettpfosten.webp"
 }

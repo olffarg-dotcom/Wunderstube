@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Sturm über der Insel",
  "buch": "Tom Sawyers Abenteuer (Mark Twain)",
- "bild": "buecher/tom-sawyer/bilder/ts06_01_sturm-ueber-der-insel.svg",
+ "bild": "buecher/tom-sawyer/bilder/ts06_01_sturm-ueber-der-insel.webp",
  "szene": "Mitten in der Nacht wird es drückend heiß. Dann kracht der Donner! Ein greller Blitz zuckt über den Fluss, und auf dem Wasser tanzen weiße Schaumköpfe. Die Jungen stolpern zum Zelt. Da reißt der Sturm das alte Segel los, und es fliegt davon. Hand in Hand rennen sie zum Ufer, unter eine große, alte Eiche. Hinter ihnen, im Lager, glimmt am dicken Baumstamm noch ein Rest vom Feuer.",
  "sternzeit": null,
  "schritte": [
@@ -16,37 +16,89 @@
     {
      "id": "z1",
      "name": "Blitz über dem Fluss",
-     "x": 40,
-     "y": 16,
-     "r": 12
+     "x": 61.5,
+     "y": 29.0,
+     "r": 13.5,
+     "flaechen": [
+      {
+       "x": 48,
+       "y": 18,
+       "w": 27,
+       "h": 22
+      }
+     ]
     },
     {
      "id": "z2",
      "name": "Weiße Schaumköpfe",
-     "x": 50,
-     "y": 46,
-     "r": 10
+     "x": 52.5,
+     "y": 45.2,
+     "r": 8.4,
+     "flaechen": [
+      {
+       "x": 32,
+       "y": 40.5,
+       "w": 41,
+       "h": 9.5
+      }
+     ]
     },
     {
      "id": "z3",
      "name": "Fliegendes Segel",
-     "x": 74,
-     "y": 30,
-     "r": 10
+     "x": 31.0,
+     "y": 32.0,
+     "r": 8.9,
+     "flaechen": [
+      {
+       "x": 17,
+       "y": 27,
+       "w": 28,
+       "h": 10
+      }
+     ]
     },
     {
      "id": "z4",
      "name": "Große Eiche",
-     "x": 82,
-     "y": 60,
-     "r": 12
+     "x": 88.0,
+     "y": 31.5,
+     "r": 12.0,
+     "flaechen": [
+      {
+       "x": 76,
+       "y": 12,
+       "w": 24,
+       "h": 39
+      },
+      {
+       "x": 30,
+       "y": 0,
+       "w": 70,
+       "h": 11
+      }
+     ]
     },
     {
      "id": "z5",
      "name": "Glimmender Baumstamm",
-     "x": 22,
-     "y": 74,
-     "r": 11
+     "x": 15.5,
+     "y": 45.0,
+     "r": 12.4,
+     "flaechen": [
+      {
+       "x": 0,
+       "y": 38,
+       "w": 31,
+       "h": 14
+      },
+      {
+       "x": 24,
+       "y": 50.5,
+       "w": 22,
+       "h": 7.0
+      }
+     ]
     }
    ],
    "stoerer": [],
@@ -69,5 +121,5 @@
   "titel": "Gewitter",
   "text": "Unter Bäumen ist es bei Gewitter gefährlich, auch unter Eichen! Die Jungen hatten nur Glück. Besser: ein Haus oder ein Auto. Im Freien hockt man sich mit geschlossenen Füßen in eine Mulde, weg von Bäumen und Wasser."
  },
- "bildLoesung": "buecher/tom-sawyer/bilder/ts06_01b_der-gefaellte-baum.svg"
+ "bildLoesung": "buecher/tom-sawyer/bilder/ts06_01b_der-gefaellte-baum.webp"
 }

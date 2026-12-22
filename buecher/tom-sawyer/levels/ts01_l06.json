@@ -5,7 +5,7 @@
  "level": 6,
  "titel": "Die Zuckerdose",
  "buch": "Tom Sawyers Abenteuer (Mark Twain)",
- "bild": "buecher/tom-sawyer/bilder/ts01_06_die-zuckerdose.svg",
+ "bild": "buecher/tom-sawyer/bilder/ts01_06_die-zuckerdose.webp",
  "szene": "Beim Abendessen stibitzte Tom Zucker und bekam dafür einen Klaps auf die Finger. Dann ging Tante Polly in die Küche. Jetzt griff Sid nach der Dose, denn Sid wurde nie bestraft. Sie rutschte ihm aus der Hand und zerbrach! Tom schwieg vor Freude. Gleich würde der Musterjunge auch einmal Ärger bekommen. Die Tante kam herein, sah die Scherben und packte Tom. »Sid hat's ja gethan!«, rief er. Da ließ sie ihn verwirrt los.",
  "sternzeit": null,
  "schritte": [
@@ -89,5 +89,5 @@
   "titel": "Mark Twain",
   "text": "So nannte sich der Schriftsteller Samuel Clemens. Der Name ist ein Ruf der Lotsen auf dem Mississippi: „mark twain“ hieß, dass das Wasser zwei Faden tief war, also knapp vier Meter. Tief genug für ein Dampfschiff."
  },
- "bildLoesung": "buecher/tom-sawyer/bilder/ts01_06b_wasser-von-oben.svg"
+ "bildLoesung": "buecher/tom-sawyer/bilder/ts01_06b_wasser-von-oben.webp"
 }

@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Das zerrissene Bild",
  "buch": "Tom Sawyers Abenteuer (Mark Twain)",
- "bild": "buecher/tom-sawyer/bilder/ts07_01_das-zerrissene-bild.svg",
+ "bild": "buecher/tom-sawyer/bilder/ts07_01_das-zerrissene-bild.webp",
  "szene": "Der Lehrer hat ein geheimes Buch in seinem Pult. Heute steckt der Schlüssel! Becky blättert neugierig darin. Da kommt Tom herein, sie erschrickt, und ein Bild reißt mitten durch. Später schlägt der Lehrer das Buch auf. „Wer hat das zerrissen?“ Alle schweigen. Er fragt jedes Kind einzeln und schaut ihm ins Gesicht. Tom weiß: Becky wird man es sofort ansehen. Und nur wenn ein anderer sich meldet, bleibt sie verschont. Jetzt ist sie an der Reihe, bleich vor Angst.",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Prügelstrafe",
   "text": "Früher durften Lehrer Kinder schlagen. In Deutschland ist das heute verboten, in der Schule und zu Hause."
  },
- "bildLoesung": "buecher/tom-sawyer/bilder/ts07_01b_ich-habs-gethan.svg"
+ "bildLoesung": "buecher/tom-sawyer/bilder/ts07_01b_ich-habs-gethan.webp"
 }

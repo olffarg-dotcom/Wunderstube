@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Prüfungstag",
  "buch": "Tom Sawyers Abenteuer (Mark Twain)",
- "bild": "buecher/tom-sawyer/bilder/ts07_02_pruefungstag.svg",
+ "bild": "buecher/tom-sawyer/bilder/ts07_02_pruefungstag.webp",
  "szene": "Der letzte Schultag! Am Abend leuchtet das Schulhaus im Kerzenlicht. Alle Eltern sind da. Ein kleines Mädchen sagt sein Gedicht vom Lämmchen auf. Tom beginnt laut die Rede von der Freiheit und bleibt mittendrin stecken. Dann kommt das Buchstabieren. Alle Kinder denken nur an ein Wort: Ferien! F, E, R, I, E, N.",
  "sternzeit": null,
  "schritte": [
@@ -43,5 +43,5 @@
   "titel": "Buchstabier-Wettbewerb",
   "text": "In den USA ist das bis heute ein beliebter Wettkampf. Wer ein Wort falsch buchstabiert, scheidet aus. Das Finale läuft sogar im Fernsehen."
  },
- "bildLoesung": "buecher/tom-sawyer/bilder/ts07_02b_die-goldene-glatze.svg"
+ "bildLoesung": "buecher/tom-sawyer/bilder/ts07_02b_die-goldene-glatze.webp"
 }

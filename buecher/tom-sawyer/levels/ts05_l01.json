@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Drei Namen für drei Piraten",
  "buch": "Tom Sawyers Abenteuer (Mark Twain)",
- "bild": "buecher/tom-sawyer/bilder/ts05_01_drei-namen-fuer-drei-piraten.svg",
+ "bild": "buecher/tom-sawyer/bilder/ts05_01_drei-namen-fuer-drei-piraten.webp",
  "szene": "Niemand hat Tom lieb, findet Tom. Joe Harper geht es genauso. Also laufen sie fort und werden Seeräuber! Huck macht sofort mit. Um Mitternacht treffen sie sich am Fluss. Tom nennt sich „Schwarzer Rächer der spanischen Meere“ und bringt einen gekochten Schinken mit. Joe heißt „Schrecken der See“ und schleppt eine riesige Speckseite. Huck ist die „Blutige Hand“ und hat einen Kochkessel dabei. Das geheime Losungswort lautet: „Blut!“",
  "sternzeit": null,
  "schritte": [
@@ -100,5 +100,5 @@
   "titel": "Piraten auf dem Mississippi",
   "text": "Auf dem großen Fluss gab es wirklich Räuber. Sie überfielen Flöße und Boote mit Waren. Tom und seine Freunde kennen Piraten aber nur aus Büchern."
  },
- "bildLoesung": "buecher/tom-sawyer/bilder/ts05_01b_der-feuer-raubzug.svg"
+ "bildLoesung": "buecher/tom-sawyer/bilder/ts05_01b_der-feuer-raubzug.webp"
 }

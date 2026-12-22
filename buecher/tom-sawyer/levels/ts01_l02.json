@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Der fremde Junge",
  "buch": "Tom Sawyers Abenteuer (Mark Twain)",
- "bild": "buecher/tom-sawyer/bilder/ts01_02_der-fremde-junge.svg",
+ "bild": "buecher/tom-sawyer/bilder/ts01_02_der-fremde-junge.webp",
  "szene": "Pfeifend geht Tom die Hauptstraße hinunter. Plötzlich verstummt er. Vor ihm steht ein fremder Junge, ein kleines Stück größer als er, mit Mütze, blauer Jacke, seidenem Halstuch und sogar mit Schuhen! Dabei ist erst Freitag. Keiner sagt ein Wort. Bewegt sich der eine, dann bewegt sich auch der andere, immer seitwärts im Kreis.",
  "sternzeit": null,
  "schritte": [
@@ -41,5 +41,5 @@
   "titel": "Barfuß",
   "text": "Viele Kinder auf dem Land gingen damals im Sommer barfuß. Schuhe schonte man für den Sonntag. Deshalb staunt Tom so über den fremden Jungen."
  },
- "bildLoesung": "buecher/tom-sawyer/bilder/ts01_02b_die-linie-im-staub.svg"
+ "bildLoesung": "buecher/tom-sawyer/bilder/ts01_02b_die-linie-im-staub.webp"
 }

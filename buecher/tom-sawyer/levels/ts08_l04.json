@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Nummer Zwei",
  "buch": "Tom Sawyers Abenteuer (Mark Twain)",
- "bild": "buecher/tom-sawyer/bilder/ts08_04_nummer-zwei.svg",
+ "bild": "buecher/tom-sawyer/bilder/ts08_04_nummer-zwei.webp",
  "szene": "Was heißt „Nummer Zwei“? Vielleicht ein Zimmer im Gasthaus! Tom forscht nach. Zimmer zwei ist immer verschlossen, sogar der Sohn des Wirts darf nicht hinein. In einer stockdunklen Nacht holt Tom zuerst seine Laterne aus Hucks leerem Zuckerfass. Dann schleicht er durch den engen Gang hinter dem Gasthaus. An dessen Ende ist die Hintertür. Vorn an der Straße dürfen ihn die Leute nicht sehen.",
  "sternzeit": null,
  "schritte": [
@@ -94,5 +94,5 @@
   "titel": "Blechlaterne",
   "text": "Eine Kerze in einer Dose aus Blech mit vielen kleinen Löchern. Der Wind konnte sie nicht ausblasen. Deckte man sie zu, sah niemand das Licht."
  },
- "bildLoesung": "buecher/tom-sawyer/bilder/ts08_04b_fort.svg"
+ "bildLoesung": "buecher/tom-sawyer/bilder/ts08_04b_fort.webp"
 }

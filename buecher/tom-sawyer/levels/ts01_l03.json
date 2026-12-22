@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Eine Kunst für Auserwählte",
  "buch": "Tom Sawyers Abenteuer (Mark Twain)",
- "bild": "buecher/tom-sawyer/bilder/ts01_03_eine-kunst-fuer-auserwaehlte.svg",
+ "bild": "buecher/tom-sawyer/bilder/ts01_03_eine-kunst-fuer-auserwaehlte.webp",
  "szene": "Sonnabend, Sonne, blühende Akazien. Und Tom steht mit einem Eimer weißer Farbe vor einem Zaun, dreißig Meter lang und höher als ein Mann. Er versucht, dem Jungen Jim das Streichen gegen eine Murmel zu überlassen, aber Tante Polly kommt mit dem Pantoffel dazwischen. Da biegt Ben Rogers um die Ecke, der größte Spötter der Stadt. Tom hat eine herrliche Eingebung: Er streicht einfach weiter, ganz ruhig, wie ein Künstler. Ben soll denken, dass Streichen keine Strafe ist, sondern etwas Seltenes, das nicht jeder darf.",
  "sternzeit": null,
  "schritte": [
@@ -86,5 +86,5 @@
   "titel": "Jim",
   "text": "In Missouri gab es damals Sklaverei. Schwarze Menschen wie Jim gehörten vor dem Gesetz anderen Leuten und mussten ohne Lohn arbeiten. Erst 1865 wurde das in den ganzen USA verboten."
  },
- "bildLoesung": "buecher/tom-sawyer/bilder/ts01_03b_ben-streicht.svg"
+ "bildLoesung": "buecher/tom-sawyer/bilder/ts01_03b_ben-streicht.webp"
 }

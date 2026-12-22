@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Das Kreuzverhör",
  "buch": "Tom Sawyers Abenteuer (Mark Twain)",
- "bild": "buecher/tom-sawyer/bilder/ts01_01_das-kreuzverhoer.svg",
+ "bild": "buecher/tom-sawyer/bilder/ts01_01_das-kreuzverhoer.webp",
  "szene": "Tom Sawyer wohnt bei seiner Tante Polly in St. Petersburg, einem armen Städtchen am Mississippi. Heute, am Freitag, hat er die Schule geschwänzt und ist schwimmen gegangen. Tante Polly ahnt es. Beim Abendessen stellt sie ihm Fragen und hält sich dabei für sehr schlau. Toms Hemd ist längst wieder trocken, aber seine Haare sind noch nass. Dafür hat er eine Ausrede: die Pumpe, unter die manche Jungen in der Pause den Kopf halten. Und den Hemdkragen, den die Tante ihm angenäht hatte, hat er nach dem Baden selbst wieder angenäht.",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "St. Petersburg",
   "text": "Die Stadt im Buch ist erfunden. Ihr Vorbild ist Hannibal in Missouri, wo Mark Twain aufwuchs."
  },
- "bildLoesung": "buecher/tom-sawyer/bilder/ts01_01b_schwarzer-zwirn.svg"
+ "bildLoesung": "buecher/tom-sawyer/bilder/ts01_01b_schwarzer-zwirn.webp"
 }

@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Verlobt und verkracht",
  "buch": "Tom Sawyers Abenteuer (Mark Twain)",
- "bild": "buecher/tom-sawyer/bilder/ts03_04_verlobt-und-verkracht.svg",
+ "bild": "buecher/tom-sawyer/bilder/ts03_04_verlobt-und-verkracht.webp",
  "szene": "In der Mittagspause schleichen Tom und Becky in die leere Schule zurück. Sie malen zusammen auf der Tafel. Dann teilen sie sich ein Stück Süßholz. Tom schlägt vor, dass sie sich verloben. Das gehe ganz leicht, und Becky findet es sehr hübsch. Sie versprechen sich, nie jemand anderen zu heiraten. Alles ist wunderbar, bis Tom sich verplappert: So lustig sei es damals mit Anny Lorenz auch gewesen! Becky fängt an zu weinen. Tom bietet ihr seinen liebsten Schatz an, einen Messingknopf. Sie schlägt ihn zu Boden, und Tom läuft davon.",
  "sternzeit": null,
  "schritte": [
@@ -88,5 +88,5 @@
   "titel": "Hanswurst",
   "text": "Ein altes Wort für den Spaßmacher auf der Bühne oder im Zirkus. Heute sagt man meist Clown."
  },
- "bildLoesung": "buecher/tom-sawyer/bilder/ts03_04b_komm-zurueck.svg"
+ "bildLoesung": "buecher/tom-sawyer/bilder/ts03_04b_komm-zurueck.webp"
 }

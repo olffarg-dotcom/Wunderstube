@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Heimweh",
  "buch": "Tom Sawyers Abenteuer (Mark Twain)",
- "bild": "buecher/tom-sawyer/bilder/ts05_05_heimweh.svg",
+ "bild": "buecher/tom-sawyer/bilder/ts05_05_heimweh.webp",
  "szene": "Joe bohrt mit einem Stock im Sand. „Ich will heim“, sagt er. Tom lockt ihn mit Angeln. Das hilft nicht. Er lockt ihn mit Schwimmen. Das hilft auch nicht. Er nennt ihn ein Wickelkind, und da wird Joe erst recht böse. Schon watet er davon, und Huck geht mit. Tom ist ganz allein. Sein Stolz hält nur kurz. Eins hat er noch: seinen geheimen Plan! Den wollte er eigentlich bis zum Schluss aufheben. Er rennt den beiden nach.",
  "sternzeit": null,
  "schritte": [
@@ -86,5 +86,5 @@
   "titel": "Heimweh",
   "text": "Fast jeder kennt es, auch Erwachsene. Es hilft, darüber zu reden, so wie Joe es tat. Meist wird es nach einer Weile leichter."
  },
- "bildLoesung": "buecher/tom-sawyer/bilder/ts05_05b_der-geheime-plan.svg"
+ "bildLoesung": "buecher/tom-sawyer/bilder/ts05_05b_der-geheime-plan.webp"
 }

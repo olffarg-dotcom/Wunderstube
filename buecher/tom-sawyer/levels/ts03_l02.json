@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Hucks Mittel gegen Warzen",
  "buch": "Tom Sawyers Abenteuer (Mark Twain)",
- "bild": "buecher/tom-sawyer/bilder/ts03_02_hucks-mittel-gegen-warzen.svg",
+ "bild": "buecher/tom-sawyer/bilder/ts03_02_hucks-mittel-gegen-warzen.webp",
  "szene": "Auf dem Schulweg trifft Tom Huckleberry Finn. Huck muss nie zur Schule, schläft in leeren Fässern und trägt die alten Kleider von Erwachsenen. Alle Mütter fürchten ihn, alle Jungen beneiden ihn. Die beiden reden über Warzen. Tom schwört auf Wasser aus einem faulen Baumstumpf: Du gehst um Mitternacht allein in den Wald. Du stellst dich mit dem Rücken zum Stumpf. Du tauchst die Hand ein und sagst den Spruch. Dann gehst du mit geschlossenen Augen elf Schritte vor. Du drehst dich dreimal um. Zuletzt gehst du heim, ohne ein Wort zu reden.",
  "sternzeit": null,
  "schritte": [
@@ -88,5 +88,5 @@
   "titel": "Warzen",
   "text": "Warzen kommen von Viren, nicht von Fröschen. Oft verschwinden sie nach einer Weile von selbst. Darum glaubten viele an solche Zaubermittel."
  },
- "bildLoesung": "buecher/tom-sawyer/bilder/ts03_02b_ein-guter-tausch.svg"
+ "bildLoesung": "buecher/tom-sawyer/bilder/ts03_02b_ein-guter-tausch.webp"
 }

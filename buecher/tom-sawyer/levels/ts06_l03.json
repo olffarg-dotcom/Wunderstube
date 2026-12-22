@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Toms erstaunlicher Traum",
  "buch": "Tom Sawyers Abenteuer (Mark Twain)",
- "bild": "buecher/tom-sawyer/bilder/ts06_03_toms-erstaunlicher-traum.svg",
+ "bild": "buecher/tom-sawyer/bilder/ts06_03_toms-erstaunlicher-traum.webp",
  "szene": "Beim Frühstück ist Tante Polly gekränkt. Hätte Tom nicht wenigstens ein Zeichen geben können? Tom sagt nicht, dass er am Mittwochabend heimlich unter dem Bett lag. Er behauptet, er habe alles geträumt: wie das Licht flackerte, wie die Tür offen stand, wie Joes Mutter weinte. Jedes Wort stimmt! Tante Polly glaubt an ein Wunder. Sid sagt nichts. Aber er denkt sich: So ein langer Traum, und nicht ein einziger Fehler?",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Träume",
   "text": "Jeder Mensch träumt mehrmals in der Nacht. Die meisten Träume vergisst man gleich wieder, und was bleibt, ist lückenhaft. Darum ist Sid so misstrauisch."
  },
- "bildLoesung": "buecher/tom-sawyer/bilder/ts06_03b_das-bilderbuch.svg"
+ "bildLoesung": "buecher/tom-sawyer/bilder/ts06_03b_das-bilderbuch.webp"
 }
