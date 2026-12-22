@@ -65,5 +65,5 @@ if __name__ == '__main__':
     for stufe in (True, False):
         with ThreadPoolExecutor(4) as pool:
             list(pool.map(bild, [a for a in auftraege if a[0].startswith('ref_') == stufe and (stufe or MUSTER.search(a[0]))]))
-    offen = [a[0] for a in auftraege if not datei(a[0]) and MUSTER.search(a[0])]
-    print(f'{len(auftraege) - len(offen)} vorhanden, {len(offen)} offen, vorgemerkt {stand:.2f} $')
+    offen = [a[0] for a in auftraege if not datei(a[0])]
+    print(f'{len(auftraege) - len(offen)} von {len(auftraege)} vorhanden, {len(offen)} offen, vorgemerkt {stand:.2f} $')
