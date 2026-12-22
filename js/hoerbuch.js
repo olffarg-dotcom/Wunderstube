@@ -81,27 +81,28 @@
     const titel = $('div', { class: 'hb-titel' }), text = $('div', { class: 'vl-text vl-an' }), stand = $('div', { class: 'hb-stand' });
     const balkenInnen = $('div', { class: 'hb-balken-innen' }), balken = $('div', { class: 'hb-balken', role: 'progressbar', 'aria-label': 'Fortschritt' }, balkenInnen);
     const knopfPause = symbolKnopf('pause', 'Pause', () => laeuft ? pause() : weiter(), 'haupt'); knopfPause.removeAttribute('title');
-    // Tempo der KI-Stimme: Knopf unten in der Knopfreihe klappt − / Wert / + auf (5-%-Schritte, gespeichert für alle Hörbücher)
+    // Tempo der KI-Stimme: Knopf in der Kopfleiste klappt darunter − / Wert / + auf (5-%-Schritte, gespeichert für alle Hörbücher)
     const tempoKnopfText = () => `${Math.round(audioTempo() * 100)} %`;
     const tempoLeiste = $('div', { class: 'hb-tempo', hidden: true },
       $('span', { class: 'hinweis-klein', text: 'Tempo' }),
+      window.Menue && Menue.tempoRegler ? Menue.tempoRegler(audioTempo, v => { Einst.setzen('audioTempo', v); ton.playbackRate = v; tempoKnopf.textContent = tempoKnopfText(); }) : null,
       $('button', { class: 'hb-protokoll', text: 'Protokoll', 'aria-label': 'Ereignisprotokoll anzeigen', onclick: () => {
         let l = []; try { l = JSON.parse(localStorage.getItem('hbProtokoll') || '[]'); } catch (e) { /* leer */ }
         const pre = $('pre', { text: l.length ? l.map(r => r.join(' ')).join('\n') : 'Noch nichts aufgezeichnet.' });
         pre.style.cssText = 'position:fixed;inset:0;z-index:9999;margin:0;padding:12px;background:#000d;color:#fff;font:11px/1.35 monospace;overflow:auto;white-space:pre-wrap';
         pre.onclick = () => pre.remove(); document.body.append(pre);
-      } }),
-      window.Menue && Menue.tempoRegler ? Menue.tempoRegler(audioTempo, v => { Einst.setzen('audioTempo', v); ton.playbackRate = v; tempoKnopf.textContent = tempoKnopfText(); }) : null);
+      } }));
     const tempoKnopf = $('button', { class: 'hb-tempo-knopf', 'aria-label': 'Tempo der Stimme', text: tempoKnopfText(), onclick: () => { tempoLeiste.hidden = !tempoLeiste.hidden; } });
     const kopf = $('div', { class: 'hb-oben' },
       $('button', { 'aria-label': 'Hörbuch schließen', text: '✕', onclick: () => schliessen() }), $('div', { class: 'hb-stand-box' }, stand, balken),
       window.Regal && opt.buchId ? Regal.registerKnopf(opt.buchId, personen) : null,
       mitAudio ? tempoKnopf : null,
       // Nebenbei spielen: nur mit vertontem Audio
-      mitAudio ? $('button', { class: 'hb-mini-knopf', 'aria-label': 'Weiterhören und nebenbei spielen', text: '⌄ Spielen', onclick: verkleinern }) : null);
+      mitAudio ? $('button', { class: 'hb-mini-knopf', 'aria-label': 'Weiterhören und nebenbei spielen', text: '⌄ Spielen', onclick: verkleinern }) : null,
+      tempoLeiste);
     // Textfeld wie im Level: am Pfeil ziehbar, der gesprochene Satz läuft mit (Spiel.hilfen.lesefeld; Florian 22.12.2026)
     const griff = griffKnopf(), box = $('div', { class: 'text vl-rollen' }, titel, text);
-    const reihe = $('div', { class: 'hb-reihe' }, tempoLeiste,
+    const reihe = $('div', { class: 'hb-reihe' },
       $('div', { class: 'knopfreihe hb-knoepfe' },
         symbolKnopf('voriger', 'Voriger Abschnitt', () => springe(i - 1)),
         symbolKnopf('zurueck15', '15 Sekunden zurück', () => spulen(-15)),
