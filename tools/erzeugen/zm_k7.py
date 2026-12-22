@@ -2,7 +2,7 @@
 from zm_mech import *
 T = {}
 T[1] = dict(schritte=[
- leiste('Was in der Sphinx geschah: Lege die Reihenfolge.',
+ leiste('Was in der Sphinx geschah: Die Türen standen offen, das Brecheisen brauchte er nicht mehr. Lege die Reihenfolge.',
   ['Er wirft die Eisenstange fort.', 'Er tritt durch den Bronzerahmen zur Maschine.', 'Er findet sie geölt und gesäubert.',
    'Die Bronzetüren gleiten hoch und schlagen zu.', 'Im Dunkeln kommt murmelndes Lachen näher.', 'Er setzt die Hebel ein und drückt sie hinüber.'],
   [], '† Erst hinein, dann schließt sich die Falle – und zuletzt die Hebel.'),
@@ -14,7 +14,7 @@ T[2] = dict(schritte=[
  zuordnen('Die vier Zifferblätter: Was zählt jedes?', [
   ('Erstes Zifferblatt', 'Tage'), ('Zweites Zifferblatt', 'Tausend Tage'), ('Drittes Zifferblatt', 'Millionen Tage'), ('Viertes Zifferblatt', 'Tausend Millionen Tage')],
   '† Jedes Zifferblatt zählt tausendmal so viel wie das vorige.'),
- leiste('Was am Himmel geschah: Lege die Reihenfolge.',
+ leiste('Was am Himmel geschah: Der Mond verschwand, noch bevor die Sonne aufhörte unterzugehen. Danach wurde sie immer größer. Lege die Reihenfolge.',
   ['Tag und Nacht folgen wieder langsamer aufeinander', 'Der Mond verschwindet', 'Die Sonne geht nicht mehr unter, sie steigt und sinkt nur noch im Westen',
    'Sie wird immer breiter und röter', 'Sie bleibt riesig und reglos am Horizont stehen'],
   [], '† Die Tage werden länger und länger, bis die Sonne stillsteht.')])
@@ -31,7 +31,7 @@ T[4] = dict(schritte=[
   ('die riesige rote Sonne mit der Delle', 50, 25, 12), ('Schnee auf den fernen Hügeln', 20, 45, 7), ('ein Eissaum am Ufer', 30, 75, 7),
   ('treibende Eisblöcke', 70, 55, 6), ('eine seichte Sandbank', 60, 70, 7), ('ein schwarzes rundes Ding auf der Sandbank', 62, 66, 4)],
   [('ein Boot', 85, 60, 5), ('ein Baum', 10, 70, 5)], '† Such am Himmel, auf den Hügeln, am Ufer und draußen auf dem Wasser.'),
- wahl('Was schob sich vor die Sonne?', 'Er glaubte, es sei ein innerer Planet, der nahe an der Erde vorbeizog', ['Eine Wolke', 'Ein Vogel'],
+ wahl('Es war eine Sonnenfinsternis. Was schob sich vor die Sonne?', 'Er glaubte, es sei ein innerer Planet, der nahe an der Erde vorbeizog', ['Eine Wolke', 'Ein Vogel'],
   '† Es war etwas viel Größeres als eine Wolke.')])
 T[5] = dict(schritte=[
  brett('Er kehrte nie zurück: Was spricht für die Reise, was dagegen?', [('fuer', 'Spricht für die Reise'), ('gegen', 'Spricht dagegen')], [
@@ -40,7 +40,7 @@ T[5] = dict(schritte=[
   ('Der Herausgeber: »Wie schade es ist, dass Sie kein Geschichtenerzähler sind!«', 'gegen'), ('Der Herausgeber hält alles für eine »lustige Lüge«', 'gegen'),
   ('Der Arzt meint, er sei überarbeitet', 'gegen'), ('Der Zeitreisende selbst: »Ich glaube es selber kaum.«', 'gegen')],
   '† Dinge, die man sehen und anfassen kann, sprechen für die Reise. Meinungen und Zweifel sprechen dagegen.', art=St),
- wahl('Was nahm der Zeitreisende am nächsten Tag mit auf seine zweite Reise?', 'Eine kleine Kamera und einen Rucksack',
+ wahl('Er wollte Proben und Fotografien mitbringen. Was nahm er am nächsten Tag mit auf seine zweite Reise?', 'Eine kleine Kamera und einen Rucksack',
   ['Weenas Blumen', 'Die Eisenstange'], '† Diesmal wollte er Beweise mitbringen.'),
  wahl('Was trägt der Erzähler am Ende zum Trost bei sich?', 'Zwei fremdartige weiße Blumen, als Zeichen, dass Dankbarkeit und Liebe weiterlebten',
   ['Ein Modell der Zeitmaschine', 'Ein Foto aus der Zukunft'], '† Sie stammen von Weena.')])

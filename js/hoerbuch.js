@@ -353,8 +353,7 @@
         $('div', { class: 'hb-liste' }, eintraege)];
     }
     function inhaltOriginal() {
-      if (!origFrei) return [$('p', { class: 'hinweis-klein', text: '🔒 Wird freigeschaltet, wenn du die ganze Geschichte durchgespielt hast: dann gibt es den vollständigen Originaltext als Hörbuch.' }),
-        buch.originalCodeHash ? codeFeld(buch, () => { zu(); auswahl('original'); }) : null];
+      if (!origFrei) return [$('p', { class: 'hinweis-klein', text: '🔒 Wird freigeschaltet, wenn du die ganze Geschichte durchgespielt hast: dann gibt es den vollständigen Originaltext als Hörbuch.' })];
       const p = gemerkt('original', buch.id), kapVon = p && buch.original.find(k => k.teile.includes(p.pos));
       return [kapVon ? weiterKnopf(p, () => original(buch, kapVon.id, p)) : null,
         $('p', { class: 'hinweis-klein', text: `Der vollständige Text von ${buch.autor || 'dem Autor'} (${buch.ausgabe || 'Übersetzung ' + (buch.uebersetzung || 'Hartleben')}), ${buch.original.length} Kapitel, ca. ${Math.round(buch.original.reduce((a, k) => a + k.zeichen, 0) / 16.3 / 3600)} Stunden, mit den Bildern an passender Stelle.` }),
@@ -375,7 +374,9 @@
   }
 
   // Freischaltcode für das Original-Hörbuch (z. B. für Tester). Im Paket steht nur der SHA-256-Hash von „<buchId>:<CODE>“;
-  // das Repo ist öffentlich, der Code schützt also nur vor zufälligem Finden, nicht vor gezieltem Suchen.
+  // Bewusst versteckt (Florian 21.12.2026): Das Fenster öffnet sich nur unter Einstellungen → Speicherplatz, wenn man viermal
+  // auf „Noch nicht freigeschaltet“ tippt (js/speicher.js). Sonst wird der Code nirgends erwähnt.
+  // Das Repo ist öffentlich, der Code schützt also nur vor zufälligem Finden, nicht vor gezieltem Suchen.
   async function hash(t) {
     const b = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(t));
     return [...new Uint8Array(b)].map(x => x.toString(16).padStart(2, '0')).join('');
@@ -393,6 +394,13 @@
     };
     feld.addEventListener('keydown', e => { if (e.key === 'Enter') pruefen(); });
     return $('div', { class: 'hb-code-zeile' }, feld, $('button', { text: 'Einlösen', onclick: pruefen }));
+  }
+
+  function codeFenster(buch, fertig) {
+    const o = $('div', { class: 'overlay', role: 'dialog', 'aria-label': 'Original-Hörbuch freischalten' });
+    o.append($('div', { class: 'karton' }, $('h2', { text: 'Original-Hörbuch freischalten' }), $('p', { class: 'hinweis-klein', text: buch.titel }),
+      codeFeld(buch, () => { o.remove(); fertig(); }), $('button', { text: 'Abbrechen', onclick: () => o.remove() })));
+    document.getElementById('spiel').append(o); o.querySelector('input').focus();
   }
 
   // Original-Hörbuch ab Kapitel kapId bis zum Ende abspielen (Texte werden nachgeladen; vertonte Teile als Audio)
@@ -415,5 +423,5 @@
   const nebenbei = () => { const l = Hoerbuch._lauf; return !!(l && l.mini() && l.laeuft()); };
   // Tempo aus den Einstellungen sofort auf ein laufendes Hörbuch anwenden
   const tempo = v => { const l = Hoerbuch._lauf; if (l && l.ton) l.ton.playbackRate = v; };
-  window.Hoerbuch = { tempo, original, kopfknopf, auswahl, abspielen, spielen, saetze, stillHalten, nebenbei, _lauf: null };
+  window.Hoerbuch = { codeFenster, tempo, original, kopfknopf, auswahl, abspielen, spielen, saetze, stillHalten, nebenbei, _lauf: null };
 })();

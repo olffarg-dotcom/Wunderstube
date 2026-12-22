@@ -2,7 +2,7 @@
 from zm_mech import *
 T = {}
 T[1] = dict(schritte=[
- leiste('Die zwei Tage des Zögerns: Lege die Reihenfolge.',
+ leiste('Die zwei Tage des Zögerns: Zuerst kam eine unruhige Nacht, in der ihm der Mond Sorgen machte. Am Tag darauf wanderte er los. Lege die Reihenfolge.',
   ['Eine unruhige Nacht – er schleicht in die Halle zu den Schlafenden', 'Er denkt an den abnehmenden Mond', 'Er wandert nach Südwesten',
    'Er entdeckt den grünen Bau', 'Er verschiebt das Abenteuer auf morgen', 'Am Morgen bricht er zu einem Brunnen bei den Granit- und Aluminiumtrümmern auf'],
   [], '† Nacht, Wanderung, Entdeckung – und erst am nächsten Morgen der Brunnen.'),
@@ -14,14 +14,14 @@ T[2] = dict(schritte=[
   [(1, 1, 'X', 'Stange biegt sich†'), (2, 2, 'X', 'Stange biegt sich†'), (3, 1, 'X', 'Stange biegt sich†'), (1, 3, 'X', 'Stange biegt sich†'),
    (1, 5, 'X', 'Stange biegt sich†'), (3, 4, 'X', 'Stange biegt sich†'), (2, 6, 'X', 'Stange biegt sich†'), (4, 6, 'X', 'Stange biegt sich†'), (0, 7, 'X', 'Stange biegt sich†')],
   3, '† Prüfe jede Stange, ehe du dein Gewicht darauf legst: erst nach links hinüber, dann wieder nach rechts.', '† Schacht frei gezeichnet'),
- wahl('Was sah er, als er nach oben blickte?', 'Eine kleine blaue Scheibe mit einem Stern darin und Weenas Kopf als schwarzen Fleck',
+ wahl('Die Öffnung war schon weit weg und winzig, und Weena beugte sich über den Rand. Was sah er, als er nach oben blickte?', 'Eine kleine blaue Scheibe mit einem Stern darin und Weenas Kopf als schwarzen Fleck',
   ['Die Sonne', 'Gar nichts'], '† Von tief unten sieht der Himmel ganz klein aus.')])
 T[3] = dict(schritte=[
  suchbild('Im Schein eines Streichholzes: Finde die sechs Dinge, bevor es abbrennt.', [
   ('riesige Maschinen', 30, 40, 12), ('ihre schwarzen Schatten', 70, 35, 9), ('ein kleiner Tisch aus weißem Metall', 50, 70, 8),
   ('leuchtende Augen in einem Tunnel', 85, 55, 5), ('ein fliehender Morlock', 15, 68, 6), ('die Öffnung des Gangs', 85, 75, 7)],
   [('eine Lampe', 50, 15, 5), ('ein Fenster', 15, 20, 5)], '† Sieh auch an den Rand des Lichts, dort, wo es dunkel wird.'),
- wahl('Was hatte der Zeitreisende alles nicht mitgenommen?', 'Keine Waffen, keine Medizin, keinen Tabak, keinen Fotoapparat und nicht genug Streichhölzer',
+ wahl('Er war aufgebrochen, als wären uns die Menschen der Zukunft in allem voraus. Was hatte er deshalb nicht mitgenommen?', 'Keine Waffen, keine Medizin, keinen Tabak, keinen Fotoapparat und nicht genug Streichhölzer',
   ['Keine Uhr', 'Keine Schuhe'], '† Er war ganz unvorbereitet in die Zukunft gereist.')])
 T[4] = dict(schritte=[
  abfolge('Der Rückweg: Merke dir die Reihenfolge.',
@@ -29,10 +29,10 @@ T[4] = dict(schritte=[
    'Zweites Streichholz vor den geblendeten Gesichtern schwenken', 'Drittes Streichholz, fast abgebrannt an der Schachtöffnung',
    'Viertes Streichholz – es geht sofort aus', 'Die Hand an den Klettergriffen, losreißen und hinaufklettern'],
   [3, 5, 7], '† Vier Streichhölzer nacheinander – das letzte geht sofort aus.'),
- wahl('Was hätte ein kleiner Morlock fast als Beute davongetragen?', 'Seinen Stiefel', ['Seine Jacke', 'Seine Streichholzschachtel'],
+ wahl('Beim Klettern griff ein kleiner Morlock nach seinem Fuß. Was hätte er fast als Beute davongetragen?', 'Seinen Stiefel', ['Seine Jacke', 'Seine Streichholzschachtel'],
   '† Ein kleines Geschöpf folgte ihm beim Hinaufklettern ein Stück weit.')])
 T[5] = dict(schritte=[
- brett('Als die Nacht kam: Was dachte er früher, und was dachte er jetzt?', [('frueher', 'Was er früher dachte'), ('jetzt', 'Was er jetzt dachte')], [
+ brett('Als die Nacht kam: Früher hielt er die Eloi für die Herren. Jetzt begriff er: Ihre Macht ist vorbei. Was dachte er früher, und was dachte er jetzt?', [('frueher', 'Was er früher dachte'), ('jetzt', 'Was er jetzt dachte')], [
   ('Die Eloi sind die Herren, die Morlocken ihre Diener', 'frueher'), ('Die Eloi leben von der Arbeit der Morlocken', 'frueher'),
   ('Die Eloi sind nur noch eine schöne Nichtigkeit', 'jetzt'), ('Die Morlocken dienen ihnen nur noch aus alter Gewohnheit', 'jetzt'),
   ('Die alte Ordnung hat sich umgekehrt', 'jetzt'), ('Die Eloi lernen wieder die Furcht kennen', 'jetzt')],

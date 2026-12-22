@@ -90,7 +90,7 @@
   },
   {
    "mechanik": "sortieren-c",
-   "aufgabe": "Flottmachen: Wie bekommt man den Schoner später wieder vom Strand?",
+   "aufgabe": "Flottmachen: Wie bekommt man den Schoner später wieder vom Strand? Erst wird bei Niedrigwasser die Leine gelegt, dann hilft die Flut.",
    "plaetze": [
     {
      "id": "g1",

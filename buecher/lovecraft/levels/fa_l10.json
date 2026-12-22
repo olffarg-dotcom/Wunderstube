@@ -122,17 +122,17 @@
   {
    "mechanik": "auswahl",
    "aufgabe": "Die Farbe ist zum Himmel gefahren.",
-   "frage": "Ammi blickt als Einziger noch einmal zurück. Was sieht er?",
+   "frage": "Die Farbe ist zum Himmel gefahren. Ammi blickt als Einziger noch einmal zurück: Etwas Schwaches steigt am Brunnen auf und sinkt wieder hinein. Was hat er gesehen?",
    "optionen": [
     {
-     "text": "Ein kleiner Rest der Farbe steigt auf und sinkt zurück in den Brunnen.",
+     "text": "Ein kleiner Rest der Farbe ist noch da.",
      "richtig": true
     },
     {
-     "text": "Nahum winkt am Fenster."
+     "text": "Den toten Nahum.†"
     },
     {
-     "text": "Der Stein liegt wieder im Garten."
+     "text": "Den Stein vom Himmel.†"
     }
    ],
    "tipps": [

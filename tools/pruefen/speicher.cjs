@@ -28,6 +28,14 @@ let schlecht = 0; const pruefe = (name, ok, info = '') => { if (!ok) schlecht++;
   await p.evaluate(() => { const s = Spiel.konto.stand(); s.originalFrei = { goldkaefer: true, brief: true, nautilus1: true }; Spiel.konto.speichern(); });
 
   await auf(); pruefe('frisch: überall nichts geladen', (await p.locator('.speicher-buch summary .hinweis-klein').allTextContents()).every(t => t === 'Nichts geladen'));
+  // Freischaltcode: nirgends erwähnt, Fenster nur nach viermaligem Tippen auf „Noch nicht freigeschaltet“
+  await karte('Schatzinsel').locator('summary').click(); const zu = teil('Schatzinsel', 'Original').getByText('Noch nicht freigeschaltet');
+  pruefe('Code wird nicht erwähnt', !/code/i.test(await p.textContent('.einstellungen')) && !/code/i.test(await p.evaluate(() => { Buecher.waehlen('schatzinsel'); Hoerbuch.auswahl('original'); const o = document.querySelector('.overlay'), t = o.textContent; o.remove(); return t; })));
+  for (let i = 0; i < 3; i++) await zu.click(); pruefe('dreimal tippen: nichts', await p.locator('.hb-code').count() === 0);
+  await zu.click(); pruefe('viermal tippen: Fenster', await p.locator('.hb-code').count() === 1); await p.screenshot({ path: '/tmp/speicher-code.png' });
+  await p.fill('.hb-code', 'falsch'); await p.click('text=Einlösen'); await p.getByText('Code passt nicht').waitFor(); pruefe('falscher Code: bleibt gesperrt', !(await p.evaluate(() => (Spiel.konto.stand().originalFrei || {}).schatzinsel)));
+  await p.evaluate(async () => { const b = await crypto.subtle.digest('SHA-256', new TextEncoder().encode('schatzinsel:PROBE')); Buecher.get('schatzinsel').originalCodeHash = [...new Uint8Array(b)].map(x => x.toString(16).padStart(2, '0')).join(''); });
+  await p.fill('.hb-code', 'probe'); await p.click('text=Einlösen'); await teil('Schatzinsel', 'Original').getByText('⤓').waitFor(); pruefe('richtiger Code: freigeschaltet', await p.locator('.hb-code').count() === 0);
   // Kapitel 1 spielen (Texte und Bilder landen im Zwischenspeicher), Original hören (wird nicht gespeichert)
   await p.evaluate(async () => { for (const l of Buecher.get('nautilus1').levels.filter(l => l.kapitel === 1)) { await Buecher.voll(l); for (const u of [l.bild, l.bildLoesung]) await (await fetch(u)).blob(); }
     await Hoerbuch.original(Buecher.get('nautilus1'), 'b1k03'); });

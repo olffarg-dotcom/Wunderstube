@@ -44,7 +44,7 @@ T[8] = dict(schritte=[
   [(6, 2, 'Mündung der Nordbucht'), (3, 2, 'Zwischen den Landspitzen'), (2, 6, 'In der schmalen Bucht'), (2, 9, 'Flacher Sand vor dem Wrack')],
   [(4, 1, 'L', 'Landspitze'), (4, 3, 'L', 'Landspitze'), (5, 3, 'U', 'Untiefe'), (1, 4, 'U', 'Untiefe'), (3, 5, 'K', 'Klippe'), (1, 10, 'W', 'Das Wrack'), (2, 10, 'W', 'Das Wrack')],
   2, '† Die Einfahrt läuft von Osten nach Westen. Danach nach Süden zum Wrack.', '† Buchtform vereinfacht'),
- leiste('Flottmachen: Wie bekommt man den Schoner später wieder vom Strand?',
+ leiste('Flottmachen: Wie bekommt man den Schoner später wieder vom Strand? Erst wird bei Niedrigwasser die Leine gelegt, dann hilft die Flut.',
   ['Bei Niedrigwasser mit einer Leine an Land', 'Die Leine um eine große Fichte legen', 'Zurück an Bord, um die Ankerwinde', 'Auf die Flut warten', 'Bei Hochwasser ziehen alle'], [],
   '† Die Leine geht vom Baum zur Ankerwinde. Gezogen wird erst, wenn das Wasser hoch ist.')])
 

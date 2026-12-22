@@ -8,7 +8,7 @@ T[1] = dict(schritte=[brett('Der Reiter mit dem Korkhut: Lege jede Karte auf ihr
    ('Rechts und links je ein Gewehr am Steigbügel', 'aus'), ('Fernrohr in einer Blechrolle quer vor dem Sattel', 'aus'),
    ('Ein breiter Gürtel mit Beuteln und zwei Taschen hinten', 'aus'), ('Eine sehr teure Decke auf dem Pferd', 'aus')],
   '† Was er trägt, was man im Gesicht sieht, und was er mitführt. Die Vatermörder sind hohe Kragen bis an die Wangen.', art=St)])
-T[2] = dict(sternzeit=50, schritte=[stroemung('Wer ist wer? Wische jede Karte in ihr Fach – oder tippe das Fach an.',
+T[2] = dict(sternzeit=50, schritte=[stroemung('Wer ist wer? »Humply« heißt buckelig, »Gunstick« heißt Ladestock. Der Kleine mit der scharfen Nase redet für beide. Der Lange spricht wie auf der Bühne. Wische jede Karte in ihr Fach – oder tippe das Fach an.',
   [('bill', 'Humply-Bill', '🐪'), ('uncle', 'Gunstick-Uncle', '📏'), ('lord', 'Lord Castlepool', '🎩')],
   [('Buckelig', 'bill'), ('Eine Nase scharf wie ein Messer', 'bill'), ('Führt das Wort', 'bill'),
    ('Steif, als hätte er einen Ladestock verschluckt', 'uncle'), ('War Schauspieler', 'uncle'), ('Spricht fast nur in Reimen', 'uncle'),

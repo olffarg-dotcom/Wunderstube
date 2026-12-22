@@ -78,7 +78,7 @@ GK[5] = dict(schritte=[kurs('Zum Tulpenbaum: Ziehe den Weg von 1 bis 6 nach Nord
   5, '† Folge Legrand nach Nordwesten: von unten rechts nach oben links. Durch das Gestrüpp führt nur der Weg, den Jupiter mit der Sichel bahnt.', '† Wegzeichen und Lage der Hindernisse vereinfacht')])
 GK[6] = dict(schritte=[
  zahl('Jupiter zählt die Hauptäste.', 'Fünf große Äste sind unter Jupiter. Er steigt noch einen Ast höher. Auf dem wievielten Ast ist er jetzt?', '5 + 1 + 1 =', '. Ast', 7, 'Er sitzt auf dem sechsten, darunter sind fünf. Einer höher …'),
- auswahl('Legrand ruft: „Suche das linke Auge des Schädels!“', 'Woran findet Jupiter seine linke Seite?', 'Mit der linken Hand hackt er Holz.', ['An der Sonne, die links untergeht.', 'Am Käfer, der links hängt.'],
+ auswahl('Legrand ruft: „Suche das linke Auge des Schädels!“', 'Jupiter denkt an seine tägliche Arbeit. Woran findet er seine linke Seite?', 'Mit der linken Hand hackt er Holz.', ['An der Sonne, die links untergeht.', 'Am Käfer, der links hängt.'],
   '† Legrand fragt, ob er rechts und links unterscheiden kann. Jupiter denkt an seine Arbeit.')])
 GK[7] = dict(schritte=[
  leiste('Legrands Messung: Lege die Schritte in die richtige Reihenfolge.',
@@ -182,7 +182,7 @@ BR[6] = dict(sternzeit=90, schritte=[
  suchbild('Dupins zweiter Blick: Tippe das Versteck an.', [('Kartenhalter über dem Kaminsims', 64, 31, 10)],
   [('Schreibtisch', 50, 58, 8), ('Musikinstrumente', 70, 44, 5), ('Bücher', 56, 44, 5), ('Briefstapel auf dem Schreibtisch', 43, 54, 5)],
   '† Gesucht ist etwas Unauffälliges: ein zerfetzter Pappständer an einem blauen Band über dem Kamin.', fehl='Hier hat Dupin schon genau hingesehen.'),
- brett('Beschreibung oder Kartenhalter? Lege jede Karte auf den Brief, zu dem sie gehört.',
+ brett('Beschreibung oder Kartenhalter? Der Präfekt sucht einen sauberen Brief ans Königshaus mit vornehmem Siegel. Im Kartenhalter ist alles anders, nur die Größe passt. Ordne die Karten zu.',
   [('praefekt', 'Beschreibung des Präfekten'), ('halter', 'Brief im Kartenhalter'), ('beide', 'Bei beiden gleich')],
   [('Kleines rotes Siegel mit dem Wappen der Familie V.', 'praefekt'), ('Kräftige, kühne Schrift, an ein Mitglied des Königshauses', 'praefekt'),
    ('Großes schwarzes Siegel mit dem Buchstaben D.', 'halter'), ('Zierliche Damenhandschrift, an den Minister selbst', 'halter'), ('Schmutzig, zerknittert, fast durchgerissen', 'halter'),
