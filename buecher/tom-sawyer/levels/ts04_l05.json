@@ -1,0 +1,92 @@
+{
+ "id": "ts04_l05",
+ "kapitel": 4,
+ "kapitelTitel": "Nachts auf dem Friedhof",
+ "level": 5,
+ "titel": "Peter und der Schmerztöter",
+ "buch": "Tom Sawyers Abenteuer (Mark Twain)",
+ "bild": "buecher/tom-sawyer/bilder/ts04_05_peter-und-der-schmerztoeter.svg",
+ "szene": "Becky ist krank und fehlt in der Schule. Tom wird blass und traurig. Tante Polly will ihn heilen! Zuerst gibt es kaltes Wasser am frühen Morgen, danach heiße Bäder. Als das nicht hilft, kauft sie eine Medizin, die wie Feuer brennt. Sie heißt „Schmerzenstöter“. Tom gießt sie bald heimlich in eine Ritze im Fußboden. Eines Tages bettelt der Kater Peter um einen Löffel, und Tom gibt ihm einen. Peter springt in die Luft, wirft die Blumentöpfe um und saust durchs offene Fenster hinaus.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Bringe Tante Pollys Kur in die richtige Reihenfolge.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Kaltes Wasser am Morgen"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Heiße Bäder"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Die Tante kauft den „Schmerzenstöter“"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Tom gießt ihn in die Ritze"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Peter bekommt einen Löffel"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Peter saust aus dem Fenster"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 3,
+   "tipps": [
+    "† Die Medizin kauft die Tante erst, als Wasser und Bäder nicht helfen."
+   ],
+   "notiz": "Tom hatte Peter gewarnt: »Bitt' nicht drum, Peter, wenn du's nicht brauchst.« Tante Polly glaubte an jedes neue Wundermittel und merkte nie, dass ihre Hefte einander widersprachen. Endlich kam auch Becky wieder zur Schule. Tom schlug ein Rad und stellte sich auf den Kopf, um ihr zu gefallen. Sie rümpfte nur die Nase, und er schlich traurig davon."
+  }
+ ],
+ "aufloesung": "Die Tante fand den Löffel und zog Tom am Ohr. Warum quälte er das arme Tier? Aus Mitleid, sagte Tom, denn »Peter hat ja keine Tante«. Da wurde Tante Polly nachdenklich. Was für eine Katze schlimm war, war vielleicht auch für einen Jungen schlimm. Tom musste keine Medizin mehr nehmen.",
+ "belohnung": {
+  "ep": 160,
+  "perlen": 16,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Wundermittel",
+  "text": "Früher durfte fast jeder Medizin verkaufen, auch ohne zu sagen, was darin war. Oft war es viel Alkohol. Heute werden Medikamente streng geprüft. Tieren darf man nie Menschenmedizin geben."
+ },
+ "bildLoesung": "buecher/tom-sawyer/bilder/ts04_05b_durchs-offene-fenster.svg"
+}

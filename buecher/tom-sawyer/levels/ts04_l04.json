@@ -1,0 +1,85 @@
+{
+ "id": "ts04_l04",
+ "kapitel": 4,
+ "kapitelTitel": "Nachts auf dem Friedhof",
+ "level": 4,
+ "titel": "Das Messer am Tatort",
+ "buch": "Tom Sawyers Abenteuer (Mark Twain)",
+ "bild": "buecher/tom-sawyer/bilder/ts04_04_das-messer-am-tatort.svg",
+ "szene": "Am Mittag weiß es die ganze Stadt. Neben dem toten Doktor lag ein Messer, und jemand hat es erkannt: Es gehört Muff Potter! Außerdem hat ihn nachts ein Bürger gesehen, wie er sich am Bach wusch. Das tut Potter sonst fast nie. Alle halten ihn für den Mörder. Da kommt er selbst auf den Friedhof, und der Sheriff packt ihn am Arm. Tom und Huck kennen die Wahrheit. Aber sie haben geschworen, und sie fürchten Joe, der ruhig mitten in der Menge steht.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was weiß die Stadt, und was wissen Tom und Huck?",
+   "frage": "Woran erkennt die Stadt angeblich den Täter?",
+   "optionen": [
+    {
+     "text": "am Messer",
+     "richtig": true
+    },
+    {
+     "text": "an einem Hut"
+    },
+    {
+     "text": "an einem Brief"
+    }
+   ],
+   "tipps": [
+    "† Was lag neben dem Doktor?"
+   ],
+   "notiz": "Nachts redete Tom im Schlaf. »Was hast du auf dem Herzen, Tom?«, fragte Tante Polly. Tom behauptete, er habe Zahnweh, und band sich ein Tuch um den Kopf, damit er nichts verrät. Sid lockerte es heimlich und lauschte. Joe ließ man in Ruhe. Zu viele hatten Angst vor ihm."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was weiß die Stadt, und was wissen Tom und Huck?",
+   "frage": "Was fiel nachts am Bach auf?",
+   "optionen": [
+    {
+     "text": "Potter wusch sich.",
+     "richtig": true
+    },
+    {
+     "text": "Potter angelte."
+    },
+    {
+     "text": "Potter schlief."
+    }
+   ],
+   "tipps": [
+    "† Er tat etwas, das er sonst fast nie tut."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was weiß die Stadt, und was wissen Tom und Huck?",
+   "frage": "Warum sagen Tom und Huck nichts?",
+   "optionen": [
+    {
+     "text": "Sie haben geschworen und fürchten Joe.",
+     "richtig": true
+    },
+    {
+     "text": "Sie halten Potter für schuldig."
+    },
+    {
+     "text": "Niemand glaubt an einen Mord."
+    }
+   ],
+   "tipps": [
+    "† Denk an die Holzschindel aus der alten Gerberei."
+   ]
+  }
+ ],
+ "aufloesung": "»Ich hab's wahrhaftig nicht gethan, Freunde«, schluchzte Potter. Dann sah er das Messer und gab auf. Joe erzählte ganz ruhig seine Lüge. Die Jungen warteten darauf, dass ihn der Blitz trifft, aber nichts geschah. Potter kam ins Gefängnis. Tom schlich fast jeden Tag an das kleine Gitterfenster und brachte ihm heimlich Geschenke.",
+ "belohnung": {
+  "ep": 150,
+  "perlen": 15,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Sheriff",
+  "text": "So heißt in den USA der oberste Polizist eines Landkreises. Er wird von den Bürgern gewählt."
+ },
+ "bildLoesung": "buecher/tom-sawyer/bilder/ts04_04b_am-gitterfenster.svg"
+}

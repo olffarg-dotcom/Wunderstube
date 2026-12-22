@@ -1,0 +1,92 @@
+{
+ "id": "ts08_l03",
+ "kapitel": 8,
+ "kapitelTitel": "Schatzgräber",
+ "level": 3,
+ "titel": "Die Kiste mit Gold",
+ "buch": "Tom Sawyers Abenteuer (Mark Twain)",
+ "bild": "buecher/tom-sawyer/bilder/ts08_03_die-kiste-mit-gold.svg",
+ "szene": "Die Männer wollen ihr Geld vergraben, einen Beutel voll Silber. Joe wühlt mit dem Messer im Boden. Da stößt er auf etwas Hartes, eine alte Kiste! Sein Freund holt die Hacke aus der Ecke, und damit graben sie die Kiste aus. Sie ist voller Goldstücke! Tom und Huck können ihr Glück kaum fassen. Doch dann stutzt Joe. An der Hacke klebt ja frische Erde! Wer war hier? Langsam steigt er die Treppe hinauf.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Bringe alles in die richtige Reihenfolge.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Die Männer wollen ihr Silber vergraben"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Joes Messer stößt auf eine Kiste"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Der Freund holt die Hacke"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Sie finden das Gold"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Joe bemerkt die frische Erde"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Joe steigt die Treppe hinauf"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Die Erde klebt an der Hacke. Joe wird also erst misstrauisch, als er sie genauer ansieht."
+   ],
+   "notiz": "»Mensch, 's ist Geld!«, rief Joe, als er in die Kiste griff. Sein Freund meinte, das Gold stamme von einer Räuberbande: »Man hat immer gemunkelt, daß Murrells Bande sich mal 'nen Sommer hier herumgetrieben hätte«. Die Jungen ärgerten sich schrecklich. Hätten sie die Hacke mit nach oben genommen, wäre das Gold jetzt ihres."
+  }
+ ],
+ "aufloesung": "Krach! Die morsche Treppe brach zusammen, und Joe landete in den Trümmern. Fluchend gab er auf. Aber hier lassen wollte er das Gold nicht mehr. Er brachte es weg, nach »Nummer Zwei, unter dem Kreuz«. Vorher hatte er noch von Rache gesprochen. Wen meinte er damit? Tom wurde ganz kalt.",
+ "belohnung": {
+  "ep": 190,
+  "perlen": 19,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Murrells Bande",
+  "text": "John Murrell war ein echter Verbrecher, der um 1830 am Mississippi raubte. Um ihn entstanden viele Schauergeschichten. Die meisten sind wohl übertrieben."
+ },
+ "bildLoesung": "buecher/tom-sawyer/bilder/ts08_03b_die-treppe-kracht.svg"
+}

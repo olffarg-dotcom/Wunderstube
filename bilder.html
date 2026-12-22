@@ -123,9 +123,11 @@ a { color: inherit; }
   POE[400] = 'Zeitmaschine: Referenzen';
   for (let i = 1; i <= 7; i++) POE[400 + i] = 'Zeitmaschine: Kapitel ' + i;
   Object.assign(POE, { 500: 'Lovecraft: Referenzen', 501: 'Lovecraft: Der Ruf des Cthulhu', 502: 'Lovecraft: Die Farbe aus dem All', 503: 'Lovecraft: Das Grauen von Dunwich', 504: 'Lovecraft: Schatten über Innsmouth' });
+  POE[600] = 'Tom Sawyer: Referenzen';
+  for (let i = 1; i <= 10; i++) POE[600 + i] = 'Tom Sawyer: Kapitel ' + i;
   const kapName = k => POE[k] || (k === 0 ? 'Referenzen' : 'Kapitel ' + k);
-  const kapKurz = k => ({ 100: 'Poe Ref.', 101: 'Goldkäfer', 102: 'Brief', 103: 'Maelström', 200: 'Insel Ref.', 300: 'Silbersee Ref.', 400: 'Zeit Ref.', 500: 'Lovecraft Ref.', 501: 'Cthulhu', 502: 'Farbe', 503: 'Dunwich', 504: 'Innsmouth' })[k]
-    || (k > 400 ? 'Zeit ' + (k - 400) : k > 300 ? 'See ' + (k - 300) : k > 200 ? 'Insel ' + ['I', 'II', 'III', 'IV', 'V', 'VI'][k - 201] : k === 0 ? 'Ref.' : 'K' + k);
+  const kapKurz = k => ({ 100: 'Poe Ref.', 101: 'Goldkäfer', 102: 'Brief', 103: 'Maelström', 200: 'Insel Ref.', 300: 'Silbersee Ref.', 400: 'Zeit Ref.', 500: 'Lovecraft Ref.', 501: 'Cthulhu', 502: 'Farbe', 503: 'Dunwich', 504: 'Innsmouth', 600: 'Tom Ref.' })[k]
+    || (k > 600 ? 'Tom ' + (k - 600) : k > 400 ? 'Zeit ' + (k - 400) : k > 300 ? 'See ' + (k - 300) : k > 200 ? 'Insel ' + ['I', 'II', 'III', 'IV', 'V', 'VI'][k - 201] : k === 0 ? 'Ref.' : 'K' + k);
   function zeichnen() {
     const n = f => bilder.filter(f).length;
     document.getElementById('zahlen').replaceChildren(
@@ -153,7 +155,7 @@ a { color: inherit; }
   zeichnen();
 
   // Nachsehen, ob inzwischen weitere Bilder im Spiel liegen (z. B. nach einem Merge, ohne neue Liste).
-  if (location.protocol.startsWith('http')) Promise.all(bilder.filter(b => !imSpiel(b) && b.kapitel > 0 && b.kapitel !== 100 && b.kapitel !== 200 && b.kapitel !== 300 && b.kapitel !== 400 && b.kapitel !== 500).map(b =>
+  if (location.protocol.startsWith('http')) Promise.all(bilder.filter(b => !imSpiel(b) && b.kapitel > 0 && b.kapitel !== 100 && b.kapitel !== 200 && b.kapitel !== 300 && b.kapitel !== 400 && b.kapitel !== 500 && b.kapitel !== 600).map(b =>
     fetch((b.ordner || 'bilder/kap' + String(b.kapitel).padStart(2, '0') + '/') + b.name + '.webp', { method: 'HEAD', cache: 'no-store' })
       .then(r => { if (r.ok) { b.status = 'spiel'; return true; } }).catch(() => {})))
     .then(r => { if (r.some(Boolean)) zeichnen(); });

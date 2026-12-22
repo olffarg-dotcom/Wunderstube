@@ -1,0 +1,45 @@
+{
+ "id": "ts01_l02",
+ "kapitel": 1,
+ "kapitelTitel": "Der Zaun",
+ "level": 2,
+ "titel": "Der fremde Junge",
+ "buch": "Tom Sawyers Abenteuer (Mark Twain)",
+ "bild": "buecher/tom-sawyer/bilder/ts01_02_der-fremde-junge.svg",
+ "szene": "Pfeifend geht Tom die Hauptstraße hinunter. Plötzlich verstummt er. Vor ihm steht ein fremder Junge, ein kleines Stück größer als er, mit Mütze, blauer Jacke, seidenem Halstuch und sogar mit Schuhen! Dabei ist erst Freitag. Keiner sagt ein Wort. Bewegt sich der eine, dann bewegt sich auch der andere, immer seitwärts im Kreis.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "abfolge",
+   "aufgabe": "Der fremde Junge macht die Schritte vor. Mach sie wie Tom nach.",
+   "bewegungen": [
+    "Schritt nach links",
+    "Schritt nach rechts",
+    "Schulter vor",
+    "Schritt zurück"
+   ],
+   "runden": [
+    2,
+    3,
+    4
+   ],
+   "anzeigeMs": 1600,
+   "tipps": [
+    "† Sprich die Schritte leise mit: links, rechts, Schulter, zurück."
+   ],
+   "wort": "Schritte",
+   "notiz": "Beide drohten mit einem großen Bruder. »Beide Brüder existierten nur in der Einbildung«, verrät der Erzähler. Tom jagte den Steinewerfer bis nach Hause, wo dessen Mutter ihn fortschickte. Als er spät in der Nacht durchs Fenster klettern wollte, wartete dort Tante Polly. Sie sah seine Kleider, und ihr Entschluss stand fest: Aus dem freien Sonnabend wird ein Arbeitstag."
+  }
+ ],
+ "aufloesung": "Erst prahlten sie. Dann schoben sie. Schließlich zog Tom mit der Zehe eine Linie in den Staub: Wer darübertrat, bekam Prügel. Der Fremde sprang sofort hinüber. Kurz darauf wälzten sich beide am Boden, und am Ende saß Tom oben. »Schrei ›genug‹«, verlangte er, und der Fremde rief es. Doch kaum drehte Tom sich um, flog ihm ein Stein in den Rücken.",
+ "belohnung": {
+  "ep": 110,
+  "perlen": 11,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Barfuß",
+  "text": "Viele Kinder auf dem Land gingen damals im Sommer barfuß. Schuhe schonte man für den Sonntag. Deshalb staunt Tom so über den fremden Jungen."
+ },
+ "bildLoesung": "buecher/tom-sawyer/bilder/ts01_02b_die-linie-im-staub.svg"
+}

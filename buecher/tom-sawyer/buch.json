@@ -1,0 +1,53 @@
+{
+  "id": "tom-sawyer",
+  "titel": "Tom Sawyers Abenteuer",
+  "untertitel": "nach Mark Twain",
+  "uebersetzung": "Ausgabe Robert Lutz, 1908 (Übersetzer im Buch nicht genannt)",
+  "autor": "Mark Twain",
+  "gratisKapitel": [
+    1
+  ],
+  "levelQuelle": "buecher/tom-sawyer/levels",
+  "bilderOrdner": "buecher/tom-sawyer/bilder",
+  "weltkarte": false,
+  "raenge": [
+    [
+      0,
+      "Schulschwänzer",
+      "🎣"
+    ],
+    [
+      1500,
+      "Seeräuber vom Mississippi",
+      "🏴‍☠️"
+    ],
+    [
+      4000,
+      "Schatzgräber",
+      "⛏"
+    ],
+    [
+      7000,
+      "Räuberhauptmann",
+      "🗝"
+    ]
+  ],
+  "quelleText": "„Tom Sawyers Abenteuer und Streiche“, Verlag Robert Lutz, Stuttgart 1908. Zwei dort fehlende Kapitel (5 und 22) sind mit KI-Hilfe neu übersetzt. Wer die Ausgabe von 1908 übersetzt hat, steht nicht im Buch.",
+  "quellen": [
+    {
+      "titel": "Tom Sawyers Abenteuer und Streiche (Lutz, Stuttgart 1908)",
+      "url": "https://www.gutenberg.org/ebooks/64417"
+    },
+    {
+      "titel": "The Adventures of Tom Sawyer (1876)",
+      "url": "https://www.gutenberg.org/ebooks/74"
+    }
+  ],
+  "autorId": "twain",
+  "jahr": "1876",
+  "kurztitel": "Tom Sawyer",
+  "klappentext": "Tom Sawyer schwänzt die Schule, handelt mit Schätzen und lässt andere seinen Zaun streichen. Doch eines Nachts sehen er und sein Freund Huckleberry Finn auf dem Friedhof etwas, das sie niemandem erzählen dürfen. Ein Sommer am Mississippi, mit Piraten, einem Spukhaus und einer Höhle ohne Ende.",
+  "genre": "Abenteuer · Kindheit",
+  "originalCodeHash": "b0ab29c7f43fa497e835669b256e78e44928c42faad0b15dc12c8007be448417",
+  "ausgabe": "Ausgabe Robert Lutz 1908, zwei Kapitel neu übersetzt, N-Wort ersetzt"
+}

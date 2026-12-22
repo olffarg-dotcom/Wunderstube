@@ -1,0 +1,85 @@
+{
+ "id": "ts10_l01",
+ "kapitel": 10,
+ "kapitelTitel": "Der Schatz",
+ "level": 1,
+ "titel": "Die verschlossene Tür",
+ "buch": "Tom Sawyers Abenteuer (Mark Twain)",
+ "bild": "buecher/tom-sawyer/bilder/ts10_01_die-verschlossene-tuer.svg",
+ "szene": "Zwei Wochen sind vergangen, und Tom ist wieder gesund. Er besucht Becky. Ihr Vater, der Richter, ist sehr zufrieden mit sich. „In der Höhle geht keiner mehr verloren“, sagt er. „Ich habe die Tür mit Eisen beschlagen und dreifach verschließen lassen.“ Tom wird weiß wie ein Tuch. Damals, in dem dunklen Gang, hat er doch jemanden gesehen: Joe mit einem Licht in der Hand. Bis heute hat er das keinem gesagt.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Warum wird Tom so bleich?",
+   "frage": "Was hat der Richter getan?",
+   "optionen": [
+    {
+     "text": "Er hat die Höhle verschließen lassen.",
+     "richtig": true
+    },
+    {
+     "text": "Er hat Joe gefangen."
+    },
+    {
+     "text": "Er hat den Schatz gefunden."
+    }
+   ],
+   "tipps": [
+    "† Was hat er mit der Tür machen lassen?"
+   ],
+   "notiz": "Joe hatte einen Stein ausgehöhlt und darin Wasser aufgefangen, einen Tropfen alle zwanzig Minuten. »Jener Tropfen fiel schon, da die Pyramiden neu waren«, schreibt der Erzähler. Er fragt sich, ob dieser Tropfen fünftausend Jahre lang nur dafür gefallen ist. »Wer das wissen könnte!« Der Stein wurde das berühmteste Wunder der Höhle."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Warum wird Tom so bleich?",
+   "frage": "Wer ist vielleicht noch in der Höhle?",
+   "optionen": [
+    {
+     "text": "Joe",
+     "richtig": true
+    },
+    {
+     "text": "Huck"
+    },
+    {
+     "text": "Muff Potter"
+    }
+   ],
+   "tipps": [
+    "† Wen hat Tom dort mit einem Licht gesehen?"
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Warum wird Tom so bleich?",
+   "frage": "Woher weiß Tom das?",
+   "optionen": [
+    {
+     "text": "Er hat ihn dort gesehen.",
+     "richtig": true
+    },
+    {
+     "text": "Huck hat es erzählt."
+    },
+    {
+     "text": "Es stand in der Zeitung."
+    }
+   ],
+   "tipps": [
+    "† Denk an den ersten der drei Gänge."
+   ]
+  }
+ ],
+ "aufloesung": "Sofort fuhren viele Boote zur Höhle. Man öffnete die schwere Tür, aber es war zu spät: Joe war dahinter verhungert. Tom hatte Mitleid, denn er wusste, wie sich das anfühlt. Und zugleich war er so erleichtert wie seit dem Prozess nicht mehr. Nun musste er sich nicht mehr fürchten.",
+ "belohnung": {
+  "ep": 220,
+  "perlen": 22,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Verschlossene Höhlen",
+  "text": "Viele Höhlen haben heute ein Gitter statt einer Tür. So kommen keine Menschen hinein, aber die Fledermäuse können ein und aus fliegen."
+ },
+ "bildLoesung": "buecher/tom-sawyer/bilder/ts10_01b_boote-zur-hoehle.svg"
+}

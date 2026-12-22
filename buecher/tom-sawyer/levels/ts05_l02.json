@@ -1,0 +1,116 @@
+{
+ "id": "ts05_l02",
+ "kapitel": 5,
+ "kapitelTitel": "Die Seeräuber",
+ "level": 2,
+ "titel": "Mit dem Floß zur Insel",
+ "buch": "Tom Sawyers Abenteuer (Mark Twain)",
+ "bild": "buecher/tom-sawyer/bilder/ts05_02_mit-dem-floss-zur-insel.svg",
+ "szene": "Die Fahrt geht den Mississippi hinunter. Das Ziel ist die Jackson-Insel, die lang, schmal und unbewohnt ist. Zuerst steuern die Jungen das Floß in die Mitte des Stroms. Dann treibt es weit draußen am schlafenden Städtchen vorbei. Danach müssen sie auf die Insel zuhalten. An ihrer oberen Spitze liegt eine flache Sandbank, da wollen sie landen. Aber aufgepasst! Wer zu lange zurückschaut, den trägt die Strömung an der Insel vorbei.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Steuere das Floß zur Sandbank an der oberen Spitze der Insel.",
+   "breite": 7,
+   "hoehe": 10,
+   "wegpunkte": [
+    {
+     "x": 3,
+     "y": 0,
+     "name": "Mitte des Stroms"
+    },
+    {
+     "x": 4,
+     "y": 4,
+     "name": "Am Städtchen vorbei"
+    },
+    {
+     "x": 2,
+     "y": 8,
+     "name": "Sandbank"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 3,
+     "y": 2,
+     "kurz": "U",
+     "name": "Ufer am Städtchen"
+    },
+    {
+     "x": 4,
+     "y": 2,
+     "kurz": "U",
+     "name": "Ufer am Städtchen"
+    },
+    {
+     "x": 5,
+     "y": 2,
+     "kurz": "U",
+     "name": "Ufer am Städtchen"
+    },
+    {
+     "x": 5,
+     "y": 3,
+     "kurz": "U",
+     "name": "Ufer am Städtchen"
+    },
+    {
+     "x": 6,
+     "y": 3,
+     "kurz": "U",
+     "name": "Ufer am Städtchen"
+    },
+    {
+     "x": 6,
+     "y": 4,
+     "kurz": "U",
+     "name": "Ufer am Städtchen"
+    },
+    {
+     "x": 3,
+     "y": 6,
+     "kurz": "F",
+     "name": "Fahrwasser hinter der Insel"
+    },
+    {
+     "x": 4,
+     "y": 6,
+     "kurz": "F",
+     "name": "Fahrwasser hinter der Insel"
+    },
+    {
+     "x": 4,
+     "y": 7,
+     "kurz": "F",
+     "name": "Fahrwasser hinter der Insel"
+    },
+    {
+     "x": 4,
+     "y": 8,
+     "kurz": "F",
+     "name": "Fahrwasser hinter der Insel"
+    }
+   ],
+   "zuglimitPuffer": 5,
+   "rasterHinweis": "† Lage frei gezeichnet",
+   "tipps": [
+    "† Halte dich vom Ufer mit dem Städtchen fern. Danach geht es links zur Sandbank."
+   ],
+   "minZuege": 13,
+   "notiz": "Tom stand mit verschränkten Armen auf dem Floß und gab Befehle, die gar nichts bedeuteten: »Stet, Jungens, ste–e–et!« Er wünschte sich, Becky könnte ihn so sehen. Huck war rundum zufrieden: »Für gewöhnlich krieg' ich nicht satt«. Hier war das anders."
+  }
+ ],
+ "aufloesung": "Gegen zwei Uhr morgens saß das Floß auf der Sandbank. Die Jungen wateten hin und her und trugen ihre Vorräte an Land. Aus einem alten Segel bauten sie ein Zelt. Dann brieten sie Speck am Feuer und schworen sich, nie wieder heimzukehren. Nur beim Einschlafen wurde es still. Schinken und Speck waren schließlich gestohlen, und das drückte.",
+ "belohnung": {
+  "ep": 150,
+  "perlen": 15,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Mississippi",
+  "text": "Einer der längsten Flüsse Nordamerikas, fast 3.800 Kilometer lang. Mark Twain hat ihn als Lotse auf Dampfschiffen befahren."
+ },
+ "bildLoesung": "buecher/tom-sawyer/bilder/ts05_02b_am-lagerfeuer.svg"
+}

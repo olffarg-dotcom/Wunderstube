@@ -65,5 +65,16 @@ window.AUTOREN = {
       'Berühmt wurde er erst nach seinem Tod: Zwei Freunde gründeten 1939 einen eigenen Verlag, um seine Geschichten als Bücher herauszubringen.',
       'Von ihm stammt das Meeresungeheuer Cthulhu, das heute in Filmen, Spielen und Büchern auftaucht.'
     ]
+  },
+  twain: {
+    name: 'Mark Twain', leben: '1835 in Florida (Missouri) – 1910 in Redding (Connecticut)',
+    punkte: [
+      'Eigentlich hieß er Samuel Langhorne Clemens. Als er vier war, zog die Familie nach Hannibal am Mississippi. Das Städtchen wurde zum Vorbild für St. Petersburg in „Tom Sawyer“.',
+      'Als er elf war, starb sein Vater. Bald darauf ging er von der Schule ab und lernte in einer Druckerei.',
+      '1859 bekam er sein Patent als Lotse auf Mississippi-Dampfern. „Mark Twain“ war ein Ruf der Flussschiffer: zwei Faden, also etwa dreieinhalb Meter Wasser – tief genug zum Fahren.',
+      'Huckleberry Finn hatte ein echtes Vorbild: Tom Blankenship, einen armen Jungen aus Hannibal.',
+      'Er war auch Erfinder. Sein Sammelalbum mit selbstklebenden Seiten verkaufte sich gut. An einer Setzmaschine verlor er dagegen ein Vermögen. 1894 war er bankrott, ging auf Vortragsreise um die Welt und zahlte am Ende alle Schulden zurück.',
+      'Als er geboren wurde, war der Halleysche Komet zu sehen. Er sagte voraus, er werde mit ihm auch wieder gehen – und starb 1910, einen Tag nachdem der Komet der Sonne am nächsten war.'
+    ]
   }
 };

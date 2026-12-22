@@ -1,0 +1,85 @@
+{
+ "id": "ts03_l01",
+ "kapitel": 3,
+ "kapitelTitel": "Huck, Becky und Robin Hood",
+ "level": 1,
+ "titel": "Krank am Montag",
+ "buch": "Tom Sawyers Abenteuer (Mark Twain)",
+ "bild": "buecher/tom-sawyer/bilder/ts03_01_krank-am-montag.svg",
+ "szene": "Montagmorgen. Wenn Tom krank wäre, müsste er nicht zur Schule! Er liegt im Bett und sucht. Bauchweh? Das vergeht leider sofort wieder. Ein Zahn wackelt. Aber wenn Tante Polly das hört, zieht sie ihn heraus, und das tut weh. Da fällt ihm seine wunde Zehe ein. Daran könnte man doch schwer krank sein! Tom stöhnt laut. Sein Halbbruder Sid liegt im selben Zimmer und schnarcht. Nur wenn Sid aufwacht, kann er erschrocken die Tante holen.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Hilf Tom, krank zu sein.",
+   "frage": "Welche Krankheit taugt für Toms Plan?",
+   "optionen": [
+    {
+     "text": "die wunde Zehe",
+     "richtig": true
+    },
+    {
+     "text": "das Bauchweh"
+    },
+    {
+     "text": "der Wackelzahn"
+    }
+   ],
+   "tipps": [
+    "† Das Bauchweh ist schon fort, und den Zahn würde die Tante ziehen."
+   ],
+   "notiz": "Tom hatte vom Doktor den Ausdruck »kalten Brand« gehört und wusste nur ungefähr, was das ist. Sid vergab er großmütig alles und vermachte sogar »die schöne gelbe Thürklinke« und »die einäugige Katze« dem neuen Mädchen. Die Zahnlücke hatte auch ihr Gutes: Niemand konnte jetzt so schön ausspucken wie Tom. Er war »ein Gegenstand des Neides für alle Kameraden«."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Hilf Tom, krank zu sein.",
+   "frage": "Sid schnarcht weiter. Was muss Tom tun?",
+   "optionen": [
+    {
+     "text": "Sid wachrütteln",
+     "richtig": true
+    },
+    {
+     "text": "leiser stöhnen"
+    },
+    {
+     "text": "selbst weiterschlafen"
+    }
+   ],
+   "tipps": [
+    "† Nur wenn Sid wach ist, kann er die Tante holen."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Hilf Tom, krank zu sein.",
+   "frage": "Tante Polly kommt. Was darf Tom auf keinen Fall erwähnen?",
+   "optionen": [
+    {
+     "text": "den Wackelzahn",
+     "richtig": true
+    },
+    {
+     "text": "die Zehe"
+    },
+    {
+     "text": "die Schmerzen"
+    }
+   ],
+   "tipps": [
+    "† Was würde die Tante sofort herausziehen?"
+   ]
+  }
+ ],
+ "aufloesung": "»Tante Polly, komm schnell, Tom stirbt!«, schrie Sid. Die Tante stürzte die Treppe hinauf und lachte und weinte vor Erleichterung, als sie von der Zehe hörte. Leider verplapperte sich Tom: Die Zehe habe so wehgetan, dass er den Zahn ganz vergessen habe. »An deinen Zahn?«, fragte sie. Kurz darauf hing der Zahn an einem Seidenfaden am Bettpfosten, und Tom musste zur Schule.",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 12,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Zähneziehen mit Faden",
+  "text": "Ein alter Hausbrauch für lockere Milchzähne: Faden um den Zahn, das andere Ende an die Türklinke oder den Bettpfosten. Heute hilft dir der Zahnarzt."
+ },
+ "bildLoesung": "buecher/tom-sawyer/bilder/ts03_01b_der-zahn-am-bettpfosten.svg"
+}

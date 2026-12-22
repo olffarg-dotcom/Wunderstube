@@ -1,0 +1,73 @@
+{
+ "id": "ts10_l02",
+ "kapitel": 10,
+ "kapitelTitel": "Der Schatz",
+ "level": 2,
+ "titel": "Toms geheimes Loch",
+ "buch": "Tom Sawyers Abenteuer (Mark Twain)",
+ "bild": "buecher/tom-sawyer/bilder/ts10_02_toms-geheimes-loch.svg",
+ "szene": "Tom verrät Huck, was er sich überlegt hat. Das Gold war nie im Gasthaus. Es ist in der Höhle! Und er kennt einen Weg, den sonst niemand kennt. Sie leihen sich ein Boot und packen kleine Säcke und ein Knäuel Schnur ein. Tom zeigt nach oben. Der helle Fleck am Ufer ist sein Merkzeichen, da ist die Erde abgerutscht. Und hinter den dichten Büschen versteckt sich das Loch, durch das er mit Becky gekrochen ist.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Toms geheimer Weg. Finde fünf Dinge.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "Boot",
+     "x": 26,
+     "y": 76,
+     "r": 12
+    },
+    {
+     "id": "z2",
+     "name": "Kleine Säcke",
+     "x": 56,
+     "y": 88,
+     "r": 9
+    },
+    {
+     "id": "z3",
+     "name": "Knäuel Schnur",
+     "x": 80,
+     "y": 78,
+     "r": 8
+    },
+    {
+     "id": "z4",
+     "name": "Heller Fleck am Hang",
+     "x": 68,
+     "y": 24,
+     "r": 11
+    },
+    {
+     "id": "z5",
+     "name": "Loch hinter den Büschen",
+     "x": 30,
+     "y": 40,
+     "r": 10
+    }
+   ],
+   "stoerer": [],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Hier ist nichts Gesuchtes.",
+   "tipps": [
+    "† Boot, Säcke und Schnur sind unten am Wasser, die beiden anderen Dinge oben am Hang."
+   ],
+   "notiz": "Das Boot gehörte einem Mann, der gerade nicht daheim war, darum steht im Buch »›liehen‹« in Anführungszeichen. Räuber sind laut Tom vornehme Leute: »Niemand ist so höflich, wie die Räuber, das kannst du in jedem Buch lesen.« Und es ist praktischer als die Seeräuberei, »nicht so weit von Hause und näher beim Zirkus«."
+  }
+ ],
+ "aufloesung": "Huck stand direkt davor und fand es zuerst nicht. »'s ist das nettste Loch im ganzen Lande«, sagte Tom stolz. Hier sollte seine Räuberbande wohnen! Sie krochen hinein und banden die Schnur fest. An der Quelle klebte noch der Rest von Toms letzter Kerze. Er erzählte Huck davon, ganz leise.",
+ "belohnung": {
+  "ep": 230,
+  "perlen": 23,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Zündhölzer",
+  "text": "Streichhölzer waren zu Toms Zeit ganz neu. Er nennt sie »neumodische« Dinger und nimmt diesmal welche mit. In der Höhle hätte er sie dringend gebraucht."
+ },
+ "bildLoesung": "buecher/tom-sawyer/bilder/ts10_02b_wieder-an-der-quelle.svg"
+}

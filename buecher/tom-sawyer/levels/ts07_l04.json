@@ -1,0 +1,100 @@
+{
+ "id": "ts07_l04",
+ "kapitel": 7,
+ "kapitelTitel": "Schule, Ferien, Prozess",
+ "level": 4,
+ "titel": "Freunde am Gefängnisgitter",
+ "buch": "Tom Sawyers Abenteuer (Mark Twain)",
+ "bild": "buecher/tom-sawyer/bilder/ts07_04_freunde-am-gefaengnisgitter.svg",
+ "szene": "Bald beginnt der Prozess gegen Muff Potter. In der Stadt reden alle schlecht über ihn. Er sei der Mörder, heißt es, und furchtbar blutdürstig, und was Joe erzählt, stimme genau. Tom und Huck können das kaum anhören. Potter hat Tom die Drachen geflickt. Er hat den Jungen die besten Fischplätze gezeigt. Und einmal hat er Huck einen halben Fisch geschenkt, obwohl er selbst hungrig war. Am Abend schleichen die beiden zu seinem Gitterfenster.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Was reden die Leute, und was wissen Tom und Huck?",
+   "tafeln": [
+    {
+     "id": "t1",
+     "name": "Das reden die Leute"
+    },
+    {
+     "id": "t2",
+     "name": "Das wissen Tom und Huck"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Potter ist der Mörder",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Er ist blutdürstig",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Joe sagt die Wahrheit",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Er hat Drachen geflickt",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Er hat Fischplätze gezeigt",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Er hat seinen Fisch geteilt",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Tom und Huck kennen Potter von seiner freundlichen Seite."
+   ],
+   "notiz": "»Kleine Hände, – kleine, schwache Hände, haben dem alten Muff Potter 'ne Masse Gutes gethan«, sagte der Gefangene. Die Jungen hatten sich vorher noch einmal geschworen, zu schweigen. Huck war sicher, dass Joe sie sonst umbringt. Aber Tom seufzte: »Weiß Gott, ich wollt', wir könnten ihn freimachen!«"
+  }
+ ],
+ "aufloesung": "Potter bedankte sich gerührt. Alle hätten ihn vergessen, nur Tom und Huck nicht. Er glaubte selbst, dass er schuldig ist, und bat sie, nie zu trinken. Dann streckten sie ihm die Hände durchs Gitter. Tom fühlte sich wie ein Verräter. In dieser Nacht schlief er schlecht.",
+ "belohnung": {
+  "ep": 180,
+  "perlen": 18,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Unschuldsvermutung",
+  "text": "Heute gilt vor Gericht: Jeder ist unschuldig, bis seine Schuld bewiesen ist. Gerüchte zählen nicht als Beweis."
+ },
+ "bildLoesung": "buecher/tom-sawyer/bilder/ts07_04b_kleine-haende.svg"
+}

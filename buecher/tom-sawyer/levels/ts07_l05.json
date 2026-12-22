@@ -1,0 +1,143 @@
+{
+ "id": "ts07_l05",
+ "kapitel": 7,
+ "kapitelTitel": "Schule, Ferien, Prozess",
+ "level": 5,
+ "titel": "Tom sagt aus",
+ "buch": "Tom Sawyers Abenteuer (Mark Twain)",
+ "bild": "buecher/tom-sawyer/bilder/ts07_05_tom-sagt-aus.svg",
+ "szene": "Der dritte Tag vor Gericht. Ein Zeuge nach dem anderen spricht gegen Potter, und sein Verteidiger stellt keine einzige Frage. Hat er aufgegeben? Nein! Am Abend zuvor hat Tom es nicht mehr ausgehalten und ihm alles gestanden. Er war um Mitternacht auf dem Friedhof, versteckt hinter den Ulmen. Von dort sah er: Der Doktor schlug Joe nieder. Potter ließ sein Messer fallen und rang mit dem Doktor. Joe hob das Messer auf. Der Doktor schlug Potter mit dem Brett nieder. Potter lag ohnmächtig da, und erst dann stach Joe zu. Jetzt ruft der Verteidiger: „Thomas Sawyer!“ Joe sitzt im Saal und schaut Tom eiskalt an.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Tom ist Zeuge. Antworte dem Verteidiger.",
+   "frage": "Wo warst du um Mitternacht?",
+   "optionen": [
+    {
+     "text": "auf dem Friedhof",
+     "richtig": true
+    },
+    {
+     "text": "im Bett"
+    },
+    {
+     "text": "am Fluss"
+    }
+   ],
+   "tipps": [
+    "† Was hat Tom dem Verteidiger am Abend zuvor gestanden?"
+   ],
+   "notiz": "»Die Wahrheit zu reden ist immer ehrenhaft«, machte der Verteidiger ihm Mut. Als Tom gestand, dass er eine tote Katze dabeihatte, kicherte der Saal. Potter bekam Freunde, so schnell wie er sie verloren hatte. Ein Detektiv aus St. Louis suchte Joe und fand nur »den Schlüssel zum Rätsel«. Huck war enttäuscht, dass Tom den Schwur gebrochen hatte, und fürchtete sich mehr denn je."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Tom ist Zeuge. Antworte dem Verteidiger.",
+   "frage": "Wo warst du versteckt?",
+   "optionen": [
+    {
+     "text": "hinter den Ulmen",
+     "richtig": true
+    },
+    {
+     "text": "hinter dem Zaun"
+    },
+    {
+     "text": "in der Gerberei"
+    }
+   ],
+   "tipps": [
+    "† Es waren drei große Bäume."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Tom ist Zeuge. Antworte dem Verteidiger.",
+   "frage": "Konnte Potter zustechen?",
+   "optionen": [
+    {
+     "text": "Nein, er lag ohnmächtig da.",
+     "richtig": true
+    },
+    {
+     "text": "Ja, er hielt das Messer."
+    },
+    {
+     "text": "Nein, er war schon geflohen."
+    }
+   ],
+   "tipps": [
+    "† Was geschah mit Potter, bevor Joe zustach?"
+   ]
+  },
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Erzähle dem Gericht der Reihe nach, was du gesehen hast.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Der Doktor schlägt Joe nieder"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Potter lässt sein Messer fallen"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Joe hebt das Messer auf"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Der Doktor schlägt Potter nieder"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Joe sticht zu"
+    }
+   ],
+   "minZuege": 5,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Potter liegt schon ohnmächtig da, als Joe zusticht."
+   ]
+  }
+ ],
+ "aufloesung": "Zuerst brachte Tom kaum ein Wort heraus. Dann erzählte er immer freier, und der ganze Saal hielt den Atem an. Als er sagte, Joe sei mit dem Messer aufgesprungen, krachte es! Joe stürzte zum Fenster, sprang hindurch und war verschwunden. Potter war frei, und Tom war ein Held. Aber nachts lag er wach. Irgendwo da draußen lief Joe herum.",
+ "belohnung": {
+  "ep": 250,
+  "perlen": 25,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Geschworene",
+  "text": "In den USA entscheiden oft zwölf Bürger gemeinsam, ob jemand schuldig ist. Sie heißen Geschworene."
+ },
+ "bildLoesung": "buecher/tom-sawyer/bilder/ts07_05b_der-sprung-durchs-fenster.svg"
+}

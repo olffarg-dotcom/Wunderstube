@@ -1,0 +1,100 @@
+{
+ "id": "ts06_l04",
+ "kapitel": 6,
+ "kapitelTitel": "Das eigene Begräbnis",
+ "level": 4,
+ "titel": "Die Rinde in der Jacke",
+ "buch": "Tom Sawyers Abenteuer (Mark Twain)",
+ "bild": "buecher/tom-sawyer/bilder/ts06_04_die-rinde-in-der-jacke.svg",
+ "szene": "Tante Polly ist wütend. Joe hat seiner Mutter alles verraten! Tom hat den Traum nur erfunden. Er hat das flackernde Licht nicht im Schlaf gesehen, und kein Engel hat gelauscht. Jetzt schämt sich Tom und sagt endlich die Wahrheit: Er war wirklich im Haus. Er wollte der Tante sagen, dass sie nicht ertrunken sind. Und er hat sie geküsst, weil sie ihm so leidtat. Die Nachricht auf der Baumrinde steckte er wieder in seine Jacke.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Was hat Tom geschwindelt, und was ist wahr?",
+   "tafeln": [
+    {
+     "id": "t1",
+     "name": "Das war geschwindelt"
+    },
+    {
+     "id": "t2",
+     "name": "Das ist wahr"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Tom hat alles geträumt",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Er sah das Licht im Schlaf flackern",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Ein Engel hat gelauscht",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Tom war wirklich im Haus",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Er wollte die Tante trösten",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Er hat sie geküsst",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Alles, was nur zum Traum gehört, ist erfunden."
+   ],
+   "notiz": "Tante Polly schimpfte: »Ach, Kind, du denkst ja nie.« Von der Rinde wollte sie lieber nichts wissen, falls es wieder eine Lüge war, denn die war »so gut und lieb gelogen«. Danach sagte sie: »Jetzt könnt' ich dem Jungen verzeihen, und wenn er eine Million Sünden auf dem Gewissen hätte.«"
+  }
+ ],
+ "aufloesung": "»Küß mich noch einmal, Tom«, sagte Tante Polly und schickte ihn zur Schule. Dann stand sie vor seiner alten Jacke. Sollte sie nachsehen? Zweimal streckte sie die Hand aus, zweimal zog sie sie zurück. Schließlich griff sie doch in die Tasche. Da war die Rinde! Sie las sie unter Tränen. Tom hatte nicht gelogen.",
+ "belohnung": {
+  "ep": 180,
+  "perlen": 18,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Schreiben auf Rinde",
+  "text": "Glatte Baumrinde war ein altes Schreibmaterial. In Nowgorod in Russland fand man Briefe auf Birkenrinde aus dem Mittelalter, sogar Schreibübungen eines Jungen."
+ },
+ "bildLoesung": "buecher/tom-sawyer/bilder/ts06_04b_eine-million-suenden.svg"
+}

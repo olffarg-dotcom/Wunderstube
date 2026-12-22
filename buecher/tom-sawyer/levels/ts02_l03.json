@@ -1,0 +1,85 @@
+{
+ "id": "ts02_l03",
+ "kapitel": 2,
+ "kapitelTitel": "Ein Sonntag in St. Petersburg",
+ "level": 3,
+ "titel": "David und Goliath",
+ "buch": "Tom Sawyers Abenteuer (Mark Twain)",
+ "bild": "buecher/tom-sawyer/bilder/ts02_03_david-und-goliath.svg",
+ "szene": "Hoher Besuch in der Kirche: Kreisrichter Thatcher, ein mächtiger Mann, mit Frau und Tochter. Die Tochter ist das Mädchen mit den gelben Zöpfen! Der Vikar wünscht sich nur eins: heute eine Bibel zu verleihen. Die Regel ist einfach. Zehn blaue Zettel gelten so viel wie ein roter. Zehn rote gelten so viel wie ein gelber. Für zehn gelbe gibt es eine Bibel. Aber kein Schüler hat genug. Da tritt Tom vor. In der Hand hält er neun gelbe, neun rote und zehn blaue Zettel.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Reicht es für die Bibel? Rechne mit Toms Zetteln.",
+   "frage": "Zehn blaue Zettel tauscht der Vikar gegen …",
+   "optionen": [
+    {
+     "text": "einen roten",
+     "richtig": true
+    },
+    {
+     "text": "einen gelben"
+    },
+    {
+     "text": "zehn rote"
+    }
+   ],
+   "tipps": [
+    "† Die Regel steht in der Szene: Aus zehn blauen wird ein roter."
+   ],
+   "notiz": "Der Vikar hatte mit so etwas von Tom »für die nächsten zwanzig Jahre mindestens« nicht gerechnet. Die Jungen ärgerten sich, denn sie hatten Tom ihre Zettel selbst verkauft. Wie peinlich es weiterging, verschweigt der Erzähler: »Laßt uns den Schleier christlicher Barmherzigkeit über den Rest der Scene breiten.«"
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Reicht es für die Bibel? Rechne mit Toms Zetteln.",
+   "frage": "Neun rote hat Tom schon, einer kommt dazu. Was bekommt er dafür?",
+   "optionen": [
+    {
+     "text": "einen gelben",
+     "richtig": true
+    },
+    {
+     "text": "zehn blaue"
+    },
+    {
+     "text": "zwei gelbe"
+    }
+   ],
+   "tipps": [
+    "† Neun und eins sind zehn rote. Wofür gelten zehn rote?"
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Reicht es für die Bibel? Rechne mit Toms Zetteln.",
+   "frage": "Neun gelbe hat Tom schon, einer kommt dazu. Was heißt das?",
+   "optionen": [
+    {
+     "text": "Zehn gelbe: Tom bekommt die Bibel.",
+     "richtig": true
+    },
+    {
+     "text": "Es fehlt noch einer."
+    },
+    {
+     "text": "Es fehlen noch zehn."
+    }
+   ],
+   "tipps": [
+    "† Für wie viele gelbe Zettel gibt es eine Bibel?"
+   ]
+  }
+ ],
+ "aufloesung": "Der Vikar konnte es nicht glauben, aber die Zettel stimmten. Tom durfte zum Kreisrichter nach vorn. Der lobte ihn für zweitausend gelernte Verse und stellte eine ganz leichte Frage: Wie hießen die ersten beiden Jünger Jesu? Tom wurde rot, dann röter. Er drehte an seinem Jackenknopf. Schließlich platzte er heraus: »David und Goliath!«",
+ "belohnung": {
+  "ep": 130,
+  "perlen": 13,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "David und Goliath",
+  "text": "Keine Jünger, sondern zwei Gegner: Der Hirtenjunge David besiegt in der Bibel den Riesen Goliath mit einer Steinschleuder. Die ersten Jünger hießen nach dem Matthäusevangelium Simon Petrus und Andreas."
+ },
+ "bildLoesung": "buecher/tom-sawyer/bilder/ts02_03b_die-falsche-antwort.svg"
+}

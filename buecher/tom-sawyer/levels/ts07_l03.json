@@ -1,0 +1,92 @@
+{
+ "id": "ts07_l03",
+ "kapitel": 7,
+ "kapitelTitel": "Schule, Ferien, Prozess",
+ "level": 3,
+ "titel": "Masern und Mäßigkeit",
+ "buch": "Tom Sawyers Abenteuer (Mark Twain)",
+ "bild": "buecher/tom-sawyer/bilder/ts07_03_masern-und-maessigkeit.svg",
+ "szene": "Endlich Ferien, und Tom ist langweilig. Zuerst tritt er einem Verein bei, der „Kadetten der Mäßigkeit“ heißt. Dort bekommt man eine schöne rote Schärpe. Dafür darf man nicht fluchen und nicht rauchen. Nun hofft er auf einen großen Umzug, um die Schärpe zu zeigen. Als keiner kommt, tritt er wieder aus. In derselben Nacht stirbt der alte Richter, und die Kadetten dürfen feierlich mitmarschieren, ohne Tom! Danach bekommt er die Masern. Als er wieder aufsteht, sind alle seine Freunde furchtbar fromm geworden. Und dann wird er noch einmal krank.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Bringe Toms Ferien in die richtige Reihenfolge.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Tom wird Kadett"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Tom tritt wieder aus"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Die Kadetten marschieren ohne ihn"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Tom bekommt die Masern"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Die Freunde sind fromm geworden"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Tom wird noch einmal krank"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Der Umzug kommt genau dann, als Tom gerade ausgetreten ist."
+   ],
+   "notiz": "Auch dieses Kapitel fehlte 1908, wir haben es neu übersetzt. Tom merkte, dass man etwas nur zu verbieten braucht, damit er es unbedingt tun will. Kaum durfte er wieder fluchen, stellte er fest, »daß er es gar nicht wollte«. Einmal gab es ein Gewitter, und er glaubte, »daß dieser ganze Aufruhr ihm galt«. Sein Tagebuch gab er auf, denn drei Tage lang geschah nichts."
+  }
+ ],
+ "aufloesung": "Drei Wochen lag Tom diesmal im Bett. Als er wieder hinausdurfte, fühlte er sich ganz verlassen. Aber dann sah er Joe und Huck in einer Gasse. Sie aßen eine gestohlene Melone! Auch sie hatten also einen Rückfall gehabt, nur einen anderen.",
+ "belohnung": {
+  "ep": 180,
+  "perlen": 18,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Masern",
+  "text": "Eine sehr ansteckende Krankheit mit Fieber und roten Flecken. Sie kann gefährlich werden. Heute schützt eine Impfung davor, die es zu Toms Zeit noch nicht gab."
+ },
+ "bildLoesung": "buecher/tom-sawyer/bilder/ts07_03b_die-melone.svg"
+}

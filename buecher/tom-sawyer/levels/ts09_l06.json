@@ -1,0 +1,97 @@
+{
+ "id": "ts09_l06",
+ "kapitel": 9,
+ "kapitelTitel": "In der Höhle",
+ "level": 6,
+ "titel": "An der Drachenleine zum Licht",
+ "buch": "Tom Sawyers Abenteuer (Mark Twain)",
+ "bild": "buecher/tom-sawyer/bilder/ts09_06_an-der-drachenleine-zum-licht.svg",
+ "szene": "Tom hat noch seine Drachenschnur! Er bindet sie an der Quelle fest und erkundet damit die Gänge. So findet er immer zurück. Im ersten Gang sieht er plötzlich eine Hand mit einem Licht. Joe! Zum Glück läuft Joe selbst erschrocken davon. Dort will Tom nie wieder hin. Doch der Hunger wird zu groß. Er versucht es anderswo. Der zweite Gang hilft nicht weiter. Der dritte auch nicht. Tom will schon umkehren, da schimmert an seinem Ende ein heller Fleck.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Führe Tom an der Drachenschnur durch die Gänge zum Licht.",
+   "breite": 7,
+   "hoehe": 10,
+   "wegpunkte": [
+    {
+     "x": 3,
+     "y": 0,
+     "name": "Quelle"
+    },
+    {
+     "x": 0,
+     "y": 4,
+     "name": "Zweiter Gang"
+    },
+    {
+     "x": 6,
+     "y": 5,
+     "name": "Dritter Gang"
+    },
+    {
+     "x": 3,
+     "y": 9,
+     "name": "Heller Fleck"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 1,
+     "y": 1,
+     "kurz": "J",
+     "name": "Joes Gang"
+    },
+    {
+     "x": 1,
+     "y": 2,
+     "kurz": "J",
+     "name": "Joes Gang"
+    },
+    {
+     "x": 2,
+     "y": 2,
+     "kurz": "J",
+     "name": "Joes Gang"
+    },
+    {
+     "x": 3,
+     "y": 7,
+     "kurz": "S",
+     "name": "Tiefer Spalt"
+    },
+    {
+     "x": 4,
+     "y": 7,
+     "kurz": "S",
+     "name": "Tiefer Spalt"
+    },
+    {
+     "x": 5,
+     "y": 7,
+     "kurz": "S",
+     "name": "Tiefer Spalt"
+    }
+   ],
+   "zuglimitPuffer": 3,
+   "rasterHinweis": "† Lage frei gezeichnet",
+   "tipps": [
+    "† In Joes Gang willst du nicht noch einmal. Am Spalt kommst du nur ganz außen vorbei."
+   ],
+   "minZuege": 21,
+   "notiz": "Tom hatte Becky nichts von Joe gesagt, damit sie keine Angst bekam. Die Männer im Boot hielten alles für ein Märchen, »ihr seid ja fünf Meilen unterhalb der Bucht, in der die Höhle ist«. Wäre es gerade Nacht gewesen, hätte Tom den hellen Fleck nie gesehen. Drei Tage und drei Nächte waren sie in der Höhle gewesen."
+  }
+ ],
+ "aufloesung": "Tageslicht! Tom zwängte den Kopf durch ein kleines Loch und sah den Mississippi. Er kroch zurück und holte Becky. Sie konnte es erst nicht glauben. Dann saßen beide draußen und weinten vor Glück. Männer in einem Boot nahmen sie mit. Um Mitternacht läuteten im Städtchen alle Glocken: »heraus, heraus, sie kommen, sie kommen!«",
+ "belohnung": {
+  "ep": 230,
+  "perlen": 23,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Der Faden im Labyrinth",
+  "text": "Den Trick gibt es schon in einer alten griechischen Sage. Theseus fand mit dem Faden der Ariadne aus dem Labyrinth des Minotaurus zurück. Auch Höhlenforscher legen Leinen aus."
+ },
+ "bildLoesung": "buecher/tom-sawyer/bilder/ts09_06b_tageslicht.svg"
+}

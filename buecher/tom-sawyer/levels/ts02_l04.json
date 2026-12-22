@@ -1,0 +1,44 @@
+{
+ "id": "ts02_l04",
+ "kapitel": 2,
+ "kapitelTitel": "Ein Sonntag in St. Petersburg",
+ "level": 4,
+ "titel": "Der Kneifkäfer",
+ "buch": "Tom Sawyers Abenteuer (Mark Twain)",
+ "bild": "buecher/tom-sawyer/bilder/ts02_04_der-kneifkaefer.svg",
+ "szene": "Die Predigt ist lang und trocken. Tom holt seinen Schatz aus einer Schachtel: einen großen schwarzen Kneifkäfer. Der zwickt ihn sofort in den Finger und landet mitten im Gang auf dem Rücken. Da kommt ein gelangweilter Pudel vorbei. Er schnuppert an dem Käfer. Er springt zurück. Er schnappt danach. Er legt sich hin und stupst ihn mit der Pfote. Die ganze Kirche schaut heimlich zu.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "abfolge",
+   "aufgabe": "Merke dir, was der Pudel mit dem Käfer macht.",
+   "bewegungen": [
+    "Schnuppern",
+    "Zurückspringen",
+    "Schnappen",
+    "Mit der Pfote stupsen"
+   ],
+   "runden": [
+    2,
+    3,
+    4
+   ],
+   "anzeigeMs": 1600,
+   "tipps": [
+    "† Erst ist der Pudel vorsichtig. Das Stupsen kommt zuletzt, als er sich hinlegt."
+   ],
+   "notiz": "Dieses Kapitel fehlte in der deutschen Ausgabe von 1908, wir haben es neu übersetzt. Vor dem Käfer hatte Tom schon eine Fliege gefangen: »die Fliege eine Kriegsgefangene«, heißt es. Der rennende Pudel war »nur noch ein wolliger Komet«. Nur eins nahm Tom ihm übel. Dass er mit dem Käfer spielte, war in Ordnung, »aber anständig fand er es nicht von ihm, daß er ihn mitgenommen hatte«."
+  }
+ ],
+ "aufloesung": "Schließlich vergaß der Pudel den Käfer und setzte sich darauf. Ein wilder Schrei! Der Hund raste durch die Kirche, vor dem Altar vorbei, den anderen Gang hinunter und wieder herauf, immer schneller. Zuletzt sprang er seinem Herrn auf den Schoß, und der setzte ihn kurzerhand vors Fenster. Alle hatten rote Gesichter vom unterdrückten Lachen. Tom fand, ein Gottesdienst habe auch sein Gutes, wenn ein wenig Abwechslung dabei ist.",
+ "belohnung": {
+  "ep": 150,
+  "perlen": 15,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Kneifkäfer",
+  "text": "Gemeint ist wohl ein Hirschkäfer. Die Männchen haben große Zangen am Kopf. Damit kämpfen sie gegeneinander."
+ },
+ "bildLoesung": "buecher/tom-sawyer/bilder/ts02_04b_ein-wolliger-komet.svg"
+}

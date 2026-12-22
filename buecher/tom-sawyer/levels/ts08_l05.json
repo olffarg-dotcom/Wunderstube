@@ -1,0 +1,47 @@
+{
+ "id": "ts08_l05",
+ "kapitel": 8,
+ "kapitelTitel": "Schatzgräber",
+ "level": 5,
+ "titel": "Huck hält Wache",
+ "buch": "Tom Sawyers Abenteuer (Mark Twain)",
+ "bild": "buecher/tom-sawyer/bilder/ts08_05_huck-haelt-wache.svg",
+ "szene": "Huck verspricht, jede Nacht vor dem Gasthaus zu wachen. Tagsüber schläft er auf einem Heuboden. Wenn sich Joe zeigt, will er vor Toms Fenster miauen. Nun sitzt er im Dunkeln und passt auf. Im Städtchen geht ein Licht nach dem anderen aus. Huck merkt sich genau, welches Fenster wann dunkel wird. Denn erst wenn alle schlafen, wird es gefährlich.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "abfolge",
+   "aufgabe": "Ein Licht nach dem anderen geht aus. Merke dir die Reihenfolge der Fenster.",
+   "bewegungen": [
+    "Beim Bäcker",
+    "Im Pfarrhaus",
+    "Beim Schmied",
+    "Bei Tante Polly",
+    "Beim Richter",
+    "Im Gasthaus"
+   ],
+   "runden": [
+    4,
+    5,
+    6
+   ],
+   "anzeigeMs": 1600,
+   "tipps": [
+    "† Das Gasthaus wird zuletzt dunkel."
+   ],
+   "wort": "Fenster",
+   "notiz": "Huck meinte es ernst: »Bei Tag schlaf' ich und bei Nacht wach' ich.« Der Heuboden gehörte zum Haus von Ben Rogers. Dort lebte auch Onkel Jakob, ein versklavter Schwarzer. Huck trug ihm Wasser, und Onkel Jakob gab ihm zu essen, wenn er selbst etwas hatte. Huck sagt: »Der hat mich gern, weil ich nie thu', als ob ich was Besseres wär'.« Trotzdem soll Tom niemandem verraten, dass die beiden zusammen essen."
+  }
+ ],
+ "aufloesung": "In dieser Nacht blieb alles still. Tom hatte inzwischen anderes im Kopf. Becky war wieder da! Und sie durfte endlich ihr großes Picknick geben, gleich am nächsten Tag. Tom freute sich so sehr, dass er kaum an den Schatz dachte. Nur Huck dachte daran. Eingeladen war er nicht.",
+ "belohnung": {
+  "ep": 200,
+  "perlen": 20,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Sklaverei",
+  "text": "Zu Toms Zeit galten im Süden der USA, auch in Missouri, viele schwarze Menschen als Besitz. Sie mussten ohne Lohn arbeiten und konnten verkauft werden, auch Kinder. Viele Weiße hielten das für normal. Es war ein großes Unrecht. Erst 1865 wurde die Sklaverei in den ganzen USA verboten."
+ },
+ "bildLoesung": "buecher/tom-sawyer/bilder/ts08_05b_auf-dem-heuboden.svg"
+}

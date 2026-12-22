@@ -1,0 +1,90 @@
+{
+ "id": "ts01_l03",
+ "kapitel": 1,
+ "kapitelTitel": "Der Zaun",
+ "level": 3,
+ "titel": "Eine Kunst für Auserwählte",
+ "buch": "Tom Sawyers Abenteuer (Mark Twain)",
+ "bild": "buecher/tom-sawyer/bilder/ts01_03_eine-kunst-fuer-auserwaehlte.svg",
+ "szene": "Sonnabend, Sonne, blühende Akazien. Und Tom steht mit einem Eimer weißer Farbe vor einem Zaun, dreißig Meter lang und höher als ein Mann. Er versucht, dem Jungen Jim das Streichen gegen eine Murmel zu überlassen, aber Tante Polly kommt mit dem Pantoffel dazwischen. Da biegt Ben Rogers um die Ecke, der größte Spötter der Stadt. Tom hat eine herrliche Eingebung: Er streicht einfach weiter, ganz ruhig, wie ein Künstler. Ben soll denken, dass Streichen keine Strafe ist, sondern etwas Seltenes, das nicht jeder darf.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "ueberzeugen",
+   "aufgabe": "Mach Ben neugierig. Antworte wie Tom.",
+   "gegenueber": "Ben Rogers",
+   "anzeige": "Bens Neugier†",
+   "stufen": [
+    "spöttisch†",
+    "neugierig†",
+    "will unbedingt streichen†"
+   ],
+   "reaktion": "† Ben grinst nur.",
+   "runden": [
+    {
+     "einwand": "Na, Strafarbeit?",
+     "karten": [
+      {
+       "text": "Was nennst du eigentlich Arbeit?",
+       "richtig": true
+      },
+      {
+       "text": "† Ja, leider, den ganzen Tag."
+      },
+      {
+       "text": "† Hilf mir bitte, ich schaffe es nicht."
+      }
+     ],
+     "antwort": "† Ben bleibt stehen und schaut genauer hin."
+    },
+    {
+     "einwand": "Du willst doch nicht sagen, dass dir das Spaß macht?",
+     "karten": [
+      {
+       "text": "Darf man denn jeden Tag einen Zaun anstreichen?",
+       "richtig": true
+      },
+      {
+       "text": "† Nein, es ist schrecklich."
+      },
+      {
+       "text": "† Tante Polly zwingt mich."
+      }
+     ],
+     "antwort": "† Ben hört auf, an seinem Apfel zu knabbern."
+    },
+    {
+     "einwand": "Lass mich auch mal streichen!",
+     "karten": [
+      {
+       "text": "Das geht nicht. Vielleicht einer von hundert Jungen kann es richtig.",
+       "richtig": true
+      },
+      {
+       "text": "† Gern, hier hast du den Pinsel."
+      },
+      {
+       "text": "† Es ist ganz leicht, das kann jeder."
+      }
+     ],
+     "antwort": "† Jetzt will Ben unbedingt streichen."
+    }
+   ],
+   "tipps": [
+    "† Ben soll glauben, dass Streichen etwas Seltenes ist, das nicht jeder darf."
+   ],
+   "notiz": "Ben spielte gerade Dampfschiff, als er kam: »Er war Schiff, Kapitän, Mannschaft, Dampfmaschine, Glocke, alles in allem«. Sein Schiff hieß »Großer Missouri«. Toms Antwort im Buch: »Kann unser einer denn alle Tag 'nen Zaun anstreichen?« Und: »einer von hundert Jungen vielleicht, oder noch weniger, kann's so machen, wie's gemacht werden muß.«"
+  }
+ ],
+ "aufloesung": "Ben bot den Rest seines Apfels, dann noch einen ganzen Apfel dazu. Tom gab den Pinsel ab, »Widerstreben im Antlitz, Freude im Herzen«. Ben strich im Schweiße seines Angesichts. Tom saß im Schatten auf einem Fässchen, baumelte mit den Beinen und überlegte, wen er als Nächsten fangen könnte.",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 12,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Jim",
+  "text": "In Missouri gab es damals Sklaverei. Schwarze Menschen wie Jim gehörten vor dem Gesetz anderen Leuten und mussten ohne Lohn arbeiten. Erst 1865 wurde das in den ganzen USA verboten."
+ },
+ "bildLoesung": "buecher/tom-sawyer/bilder/ts01_03b_ben-streicht.svg"
+}

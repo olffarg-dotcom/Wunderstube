@@ -1,0 +1,98 @@
+{
+ "id": "ts08_l04",
+ "kapitel": 8,
+ "kapitelTitel": "Schatzgräber",
+ "level": 4,
+ "titel": "Nummer Zwei",
+ "buch": "Tom Sawyers Abenteuer (Mark Twain)",
+ "bild": "buecher/tom-sawyer/bilder/ts08_04_nummer-zwei.svg",
+ "szene": "Was heißt „Nummer Zwei“? Vielleicht ein Zimmer im Gasthaus! Tom forscht nach. Zimmer zwei ist immer verschlossen, sogar der Sohn des Wirts darf nicht hinein. In einer stockdunklen Nacht holt Tom zuerst seine Laterne aus Hucks leerem Zuckerfass. Dann schleicht er durch den engen Gang hinter dem Gasthaus. An dessen Ende ist die Hintertür. Vorn an der Straße dürfen ihn die Leute nicht sehen.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Führe Tom heimlich zur Hintertür von Zimmer zwei.",
+   "breite": 7,
+   "hoehe": 10,
+   "wegpunkte": [
+    {
+     "x": 0,
+     "y": 0,
+     "name": "Zuckerfass"
+    },
+    {
+     "x": 5,
+     "y": 4,
+     "name": "Enger Gang"
+    },
+    {
+     "x": 1,
+     "y": 8,
+     "name": "Hintertür von Zimmer zwei"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 2,
+     "y": 0,
+     "kurz": "S",
+     "name": "Die Straße"
+    },
+    {
+     "x": 2,
+     "y": 1,
+     "kurz": "S",
+     "name": "Die Straße"
+    },
+    {
+     "x": 2,
+     "y": 2,
+     "kurz": "S",
+     "name": "Die Straße"
+    },
+    {
+     "x": 3,
+     "y": 2,
+     "kurz": "S",
+     "name": "Die Straße"
+    },
+    {
+     "x": 2,
+     "y": 6,
+     "kurz": "V",
+     "name": "Vordertür des Gasthauses"
+    },
+    {
+     "x": 3,
+     "y": 6,
+     "kurz": "V",
+     "name": "Vordertür des Gasthauses"
+    },
+    {
+     "x": 4,
+     "y": 6,
+     "kurz": "V",
+     "name": "Vordertür des Gasthauses"
+    }
+   ],
+   "zuglimitPuffer": 3,
+   "rasterHinweis": "† Lage frei gezeichnet",
+   "tipps": [
+    "† Geh unter der Straße hindurch in den Gang. Um die Vordertür führt auf beiden Seiten ein Weg."
+   ],
+   "minZuege": 17,
+   "notiz": "»Fort«, schrie Tom, »fort, wenn dir dein Leben lieb ist.« Trotz der Angst vergaß er das Handtuch nicht, denn das gehörte Tante Polly. Komisch war nur eins: Der Wirt war in einem Verein gegen Alkohol! »Schnaps spukt drin, Schnaps!«, erklärte Tom."
+  }
+ ],
+ "aufloesung": "Kein Schlüssel passte. Aber die Tür war gar nicht abgeschlossen! Tom trat ein und wäre fast auf eine Hand getreten. Da lag Joe am Boden und schlief. Tom griff nach seinem Tuch und rannte um sein Leben, Huck gleich mit. Eine Kiste oder ein Kreuz hatte er nicht gesehen. Nur viele Schnapsflaschen.",
+ "belohnung": {
+  "ep": 190,
+  "perlen": 19,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Blechlaterne",
+  "text": "Eine Kerze in einer Dose aus Blech mit vielen kleinen Löchern. Der Wind konnte sie nicht ausblasen. Deckte man sie zu, sah niemand das Licht."
+ },
+ "bildLoesung": "buecher/tom-sawyer/bilder/ts08_04b_fort.svg"
+}

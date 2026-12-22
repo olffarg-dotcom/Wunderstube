@@ -1,0 +1,104 @@
+{
+ "id": "ts05_l01",
+ "kapitel": 5,
+ "kapitelTitel": "Die Seeräuber",
+ "level": 1,
+ "titel": "Drei Namen für drei Piraten",
+ "buch": "Tom Sawyers Abenteuer (Mark Twain)",
+ "bild": "buecher/tom-sawyer/bilder/ts05_01_drei-namen-fuer-drei-piraten.svg",
+ "szene": "Niemand hat Tom lieb, findet Tom. Joe Harper geht es genauso. Also laufen sie fort und werden Seeräuber! Huck macht sofort mit. Um Mitternacht treffen sie sich am Fluss. Tom nennt sich „Schwarzer Rächer der spanischen Meere“ und bringt einen gekochten Schinken mit. Joe heißt „Schrecken der See“ und schleppt eine riesige Speckseite. Huck ist die „Blutige Hand“ und hat einen Kochkessel dabei. Das geheime Losungswort lautet: „Blut!“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Wer ist wer, und wer bringt was mit?",
+   "tafeln": [
+    {
+     "id": "t1",
+     "name": "Tom"
+    },
+    {
+     "id": "t2",
+     "name": "Joe"
+    },
+    {
+     "id": "t3",
+     "name": "Huck"
+    }
+   ],
+   "karten": [
+    {
+     "text": "„Schwarzer Rächer“",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Der gekochte Schinken",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "„Schrecken der See“",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Die Speckseite",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "„Blutige Hand“",
+     "passt": [
+      {
+       "tafel": "t3",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Der Kochkessel",
+     "passt": [
+      {
+       "tafel": "t3",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 3,
+   "tipps": [
+    "† Jeder Pirat hat einen Namen und bringt eine Sache mit."
+   ],
+   "notiz": "Joe wollte zuerst Einsiedler werden, »von harten Brotkrusten und Wasser in einer finstern Höhle« leben. Toms Plan gefiel ihm dann doch besser. Er war gekränkt, weil seine Mutter ihn wegen verschwundener Sahne bestraft hatte. Statt des bequemen Pfads rutschte Tom den steilen Abhang hinunter, denn dem Pfad fehlten »Schwierigkeit und Gefahr«."
+  }
+ ],
+ "aufloesung": "Am Ufer lag ein kleines Holzfloß, und das nahmen sie sich. Dazu brauchten sie noch Feuer. Ein Stück weiter glimmte eins auf einem großen Floß. Die Piraten schlichen hin, legten die Finger auf die Lippen und griffen nach Schwertern, die es gar nicht gab. Dabei wussten sie genau, dass die Flößer in der Stadt waren.",
+ "belohnung": {
+  "ep": 140,
+  "perlen": 14,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Piraten auf dem Mississippi",
+  "text": "Auf dem großen Fluss gab es wirklich Räuber. Sie überfielen Flöße und Boote mit Waren. Tom und seine Freunde kennen Piraten aber nur aus Büchern."
+ },
+ "bildLoesung": "buecher/tom-sawyer/bilder/ts05_01b_der-feuer-raubzug.svg"
+}

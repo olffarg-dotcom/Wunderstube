@@ -1,0 +1,85 @@
+{
+ "id": "ts06_l03",
+ "kapitel": 6,
+ "kapitelTitel": "Das eigene Begräbnis",
+ "level": 3,
+ "titel": "Toms erstaunlicher Traum",
+ "buch": "Tom Sawyers Abenteuer (Mark Twain)",
+ "bild": "buecher/tom-sawyer/bilder/ts06_03_toms-erstaunlicher-traum.svg",
+ "szene": "Beim Frühstück ist Tante Polly gekränkt. Hätte Tom nicht wenigstens ein Zeichen geben können? Tom sagt nicht, dass er am Mittwochabend heimlich unter dem Bett lag. Er behauptet, er habe alles geträumt: wie das Licht flackerte, wie die Tür offen stand, wie Joes Mutter weinte. Jedes Wort stimmt! Tante Polly glaubt an ein Wunder. Sid sagt nichts. Aber er denkt sich: So ein langer Traum, und nicht ein einziger Fehler?",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was steckt hinter Toms Traum?",
+   "frage": "Woher weiß Tom das alles wirklich?",
+   "optionen": [
+    {
+     "text": "Er lag unter dem Bett.",
+     "richtig": true
+    },
+    {
+     "text": "Er hat es geträumt."
+    },
+    {
+     "text": "Joe hat es ihm erzählt."
+    }
+   ],
+   "tipps": [
+    "† Wo war Tom am Mittwochabend?"
+   ],
+   "notiz": "»Tom, Tom! Der Geist war über dir!«, staunte Tante Polly. Sie fand sogar: »Ein Engel muß uns belauscht haben«. Alfred merkte bald, dass Becky ihn nur benutzt hatte. Aus Rache goss er Tinte über Toms Lesebuch. Becky sah es durchs Fenster und wollte Tom erst warnen. Dann war sie doch zu gekränkt und schwieg."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was steckt hinter Toms Traum?",
+   "frage": "Wer glaubt an den Traum?",
+   "optionen": [
+    {
+     "text": "Tante Polly",
+     "richtig": true
+    },
+    {
+     "text": "Sid"
+    },
+    {
+     "text": "niemand"
+    }
+   ],
+   "tipps": [
+    "† Wer spricht von einem Wunder?"
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was steckt hinter Toms Traum?",
+   "frage": "Was macht Sid misstrauisch?",
+   "optionen": [
+    {
+     "text": "Der Traum hat keinen einzigen Fehler.",
+     "richtig": true
+    },
+    {
+     "text": "Der Traum ist zu kurz."
+    },
+    {
+     "text": "Tom lacht beim Erzählen."
+    }
+   ],
+   "tipps": [
+    "† Echte Träume sind meist ein bisschen durcheinander."
+   ]
+  }
+ ],
+ "aufloesung": "Zum Lohn bekam Tom einen schönen Apfel. Wohl war ihm dabei nicht. In der Schule war er ein Held, und die Kleinen liefen ihm nach. Aber Becky wollte er zeigen, dass er sie nicht braucht. Er redete nur mit Anny Lorenz. Da schaute Becky mit Alfred Tempel ein Bilderbuch an, und Tom platzte fast vor Eifersucht. Am Ende waren beide unglücklich.",
+ "belohnung": {
+  "ep": 170,
+  "perlen": 17,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Träume",
+  "text": "Jeder Mensch träumt mehrmals in der Nacht. Die meisten Träume vergisst man gleich wieder, und was bleibt, ist lückenhaft. Darum ist Sid so misstrauisch."
+ },
+ "bildLoesung": "buecher/tom-sawyer/bilder/ts06_03b_das-bilderbuch.svg"
+}

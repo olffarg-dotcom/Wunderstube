@@ -1,0 +1,97 @@
+{
+ "id": "ts05_l04",
+ "kapitel": 5,
+ "kapitelTitel": "Die Seeräuber",
+ "level": 4,
+ "titel": "Tom schleicht nach Hause",
+ "buch": "Tom Sawyers Abenteuer (Mark Twain)",
+ "bild": "buecher/tom-sawyer/bilder/ts05_04_tom-schleicht-nach-hause.svg",
+ "szene": "Huck und Joe schlafen. Tom schreibt mit Rotstift zwei Nachrichten auf Baumrinde. Eine legt er in Joes Hut, die andere steckt er ein. Dann bricht er auf. Er watet und schwimmt zuerst ans andere Ufer, nach Illinois. Dort geht er durch den Wald, bis er dem Städtchen gegenübersteht. Hier liegt die Fähre. Er versteckt sich im Beiboot und fährt so heimlich über den Fluss. Zuletzt klettert er über den hinteren Zaun zu Tante Pollys Haus.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Bring Tom heimlich über den Fluss nach Hause.",
+   "breite": 7,
+   "hoehe": 10,
+   "wegpunkte": [
+    {
+     "x": 6,
+     "y": 0,
+     "name": "Ufer von Illinois"
+    },
+    {
+     "x": 5,
+     "y": 5,
+     "name": "Fähre"
+    },
+    {
+     "x": 1,
+     "y": 6,
+     "name": "Hinterer Zaun"
+    },
+    {
+     "x": 2,
+     "y": 9,
+     "name": "Tante Pollys Haus"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 4,
+     "y": 2,
+     "kurz": "T",
+     "name": "Der tiefe Strom unterhalb der Insel"
+    },
+    {
+     "x": 5,
+     "y": 2,
+     "kurz": "T",
+     "name": "Der tiefe Strom unterhalb der Insel"
+    },
+    {
+     "x": 6,
+     "y": 2,
+     "kurz": "T",
+     "name": "Der tiefe Strom unterhalb der Insel"
+    },
+    {
+     "x": 3,
+     "y": 5,
+     "kurz": "S",
+     "name": "Straße mit späten Spaziergängern"
+    },
+    {
+     "x": 3,
+     "y": 6,
+     "kurz": "S",
+     "name": "Straße mit späten Spaziergängern"
+    },
+    {
+     "x": 3,
+     "y": 7,
+     "kurz": "S",
+     "name": "Straße mit späten Spaziergängern"
+    }
+   ],
+   "zuglimitPuffer": 4,
+   "rasterHinweis": "† Lage frei gezeichnet",
+   "tipps": [
+    "† Umgeh den tiefen Strom auf der linken Seite. Die Straße lässt sich oben umgehen."
+   ],
+   "minZuege": 21,
+   "notiz": "»Warum das Licht nur so flackert?«, wunderte sich Tante Polly, als Tom die Tür aufschob. Schlecht sei er nicht gewesen, sagte sie, »nur immer voller Tollheiten«. Joes Mutter war untröstlich. Sie hatte die Sahne selbst weggeschüttet und Joe dafür bestraft. Als Tom am Morgen auf die Insel zurückkam, sagte Joe gerade: »Nein, Tom ist treu wie Gold, Huck, der kommt wieder«."
+  }
+ ],
+ "aufloesung": "Drinnen saßen Tante Polly, Sid, Mary und Joes Mutter beisammen. Tom kroch unter das Bett und lauschte. Alle weinten um ihn! Wenn man die Jungen bis Sonntag nicht findet, soll es einen Trauergottesdienst geben. Als die Tante schlief, wollte Tom ihr die Rinde hinlegen. Da kam ihm eine Idee, und sein Gesicht leuchtete. Er steckte die Rinde wieder ein, küsste die Tante und schlich hinaus.",
+ "belohnung": {
+  "ep": 170,
+  "perlen": 17,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Zwei Ufer, zwei Staaten",
+  "text": "Der Mississippi ist hier eine Grenze. Auf der einen Seite liegt Missouri mit Toms Städtchen, auf der anderen Illinois."
+ },
+ "bildLoesung": "buecher/tom-sawyer/bilder/ts05_04b_unter-dem-bett.svg"
+}
