@@ -5,7 +5,10 @@
   "suche": [
    "Jim"
   ],
-  "text": "Ein Junge, dessen Vater den Gasthof „Admiral Benbow“ hält. Er erzählt die Geschichte."
+  "text": "Ein Junge, dessen Vater den Gasthof „Admiral Benbow“ hält. Er erzählt die Geschichte.",
+  "sucheOriginal": [
+   "Admiral Benbow"
+  ]
  },
  {
   "name": "Der Kaptein",

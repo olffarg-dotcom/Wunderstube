@@ -1,0 +1,130 @@
+[
+ {
+  "name": "Der Zeitreisende",
+  "art": "person",
+  "suche": [
+   "Zeitreisende"
+  ],
+  "text": "Erfinder in Richmond, bei dem sich donnerstags Gäste treffen. Er erklärt ihnen die Zeit als vierte Dimension."
+ },
+ {
+  "name": "Der Erzähler",
+  "art": "person",
+  "suche": [
+   "Erzähler"
+  ],
+  "text": "Einer der Gäste in Richmond. Er gibt weiter, was der Zeitreisende berichtet.",
+  "sucheOriginal": [
+   "mir",
+   "uns"
+  ]
+ },
+ {
+  "name": "Filby",
+  "art": "person",
+  "suche": [
+   "Filby"
+  ],
+  "text": "Gast, der gern widerspricht und nichts davon glaubt."
+ },
+ {
+  "name": "Der Psychologe",
+  "art": "person",
+  "suche": [
+   "Psychologe"
+  ],
+  "text": "Gast beim Zeitreisenden."
+ },
+ {
+  "name": "Der Arzt",
+  "art": "person",
+  "suche": [
+   "Arzt"
+  ],
+  "text": "Gast beim Zeitreisenden."
+ },
+ {
+  "name": "Herausgeber und Journalist",
+  "art": "person",
+  "suche": [
+   "Herausgeber"
+  ],
+  "text": "Zwei Gäste beim zweiten Abendessen."
+ },
+ {
+  "name": "Mrs. Watchett",
+  "art": "person",
+  "suche": [
+   "Watchett"
+  ],
+  "text": "Haushälterin des Zeitreisenden."
+ },
+ {
+  "name": "Die Eloi",
+  "art": "person",
+  "suche": [
+   "Eloi"
+  ],
+  "text": "Die kleinen, zarten Leute, die in der fernen Zukunft oben auf der Erde leben."
+ },
+ {
+  "name": "Weena",
+  "art": "person",
+  "suche": [
+   "Sie hieß Weena"
+  ],
+  "text": "Eine der kleinen Leute. Der Zeitreisende rettet sie aus dem Fluss, danach weicht sie ihm nicht mehr von der Seite.",
+  "sucheOriginal": [
+   "Weena hieß"
+  ]
+ },
+ {
+  "name": "Die Morlocken",
+  "art": "person",
+  "suche": [
+   "Morlock"
+  ],
+  "text": "Bleiche Wesen der fernen Zukunft, die unter der Erde leben und das Licht scheuen."
+ },
+ {
+  "name": "Richmond",
+  "art": "ort",
+  "suche": [
+   "Richmond"
+  ],
+  "text": "Ort, in dem der Zeitreisende wohnt und sein Laboratorium hat."
+ },
+ {
+  "name": "Die weiße Sphinx",
+  "art": "ort",
+  "suche": [
+   "Sphinx"
+  ],
+  "text": "Großes weißes Standbild auf einem Bronzesockel, neben dem der Zeitreisende landet."
+ },
+ {
+  "name": "Die Brunnen",
+  "art": "ort",
+  "suche": [
+   "Brunnen auf",
+   "runde Brunnen"
+  ],
+  "text": "Tiefe runde Schächte mit kleinen Kuppeln, überall in der Landschaft der Zukunft.",
+  "sucheOriginal": [
+   "kreisrunder Brunnen"
+  ]
+ },
+ {
+  "name": "Der grüne Porzellanpalast",
+  "art": "ort",
+  "suche": [
+   "Porzellanpalast",
+   "grünen Bau"
+  ],
+  "text": "Riesiger grüner Bau in der Ferne.",
+  "sucheOriginal": [
+   "blaßgrüne Färbung",
+   "grünen Porzellan"
+  ]
+ }
+]
