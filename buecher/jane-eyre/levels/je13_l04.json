@@ -35,7 +35,7 @@
        "text": "† Fragen Sie Rosamond."
       }
      ],
-     "antwort": "† Er schüttelt den Kopf."
+     "antwort": "† (Er schüttelt den Kopf.)"
     },
     {
      "einwand": "Warum willst du mich nicht heiraten?",
@@ -51,7 +51,7 @@
        "text": "† Ich habe kein Kleid."
       }
      ],
-     "antwort": "† Seine Lippen werden schmal."
+     "antwort": "† (Seine Lippen werden schmal.)"
     },
     {
      "einwand": "Gott will es so.",
@@ -67,7 +67,7 @@
        "text": "† Das hat Carlo mir auch gesagt."
       }
      ],
-     "antwort": "† Er schweigt eisig."
+     "antwort": "† (Er schweigt eisig.)"
     }
    ],
    "tipps": [

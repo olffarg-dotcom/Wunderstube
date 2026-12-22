@@ -35,7 +35,7 @@
        "text": "† Das geht Sie nichts an!"
       }
      ],
-     "antwort": "† Lady Catherine zieht die Augenbrauen hoch."
+     "antwort": "† (Lady Catherine zieht die Augenbrauen hoch.)"
     },
     {
      "einwand": "Alle fünf Schwestern auf einmal in Gesellschaft?",
@@ -51,7 +51,7 @@
        "text": "† Verzeihung, ich sperre sie sofort ein."
       }
      ],
-     "antwort": "† Lady Catherine stellt die Tasse ab."
+     "antwort": "† (Lady Catherine stellt die Tasse ab.)"
     },
     {
      "einwand": "Sagen Sie, wie alt sind Sie?",
@@ -67,7 +67,7 @@
        "text": "† Das weiß ich leider nicht."
       }
      ],
-     "antwort": "† Lady Catherine ist solche Antworten nicht gewohnt."
+     "antwort": "† (Lady Catherine ist solche Antworten nicht gewohnt.)"
     }
    ],
    "tipps": [

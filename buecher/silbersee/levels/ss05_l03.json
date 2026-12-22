@@ -12,7 +12,7 @@
   {
    "mechanik": "auswahl",
    "aufgabe": "Ergänze den Reim des Uncle.",
-   "frage": "»Es tragen ihn die Flügel – fort über Thal und …«",
+   "frage": "»Es tragen ihn die Flügel – fort über Tal und …«",
    "optionen": [
     {
      "text": "Hügel",
@@ -28,7 +28,7 @@
    "tipps": [
     "† Es muss sich auf „Flügel“ reimen."
    ],
-   "notiz": "Humply-Bill: »Er spricht blutwenig, aber wenn er einmal den Mund auftut, so redet er nur in Engelszungen, das heißt in Reimen.« Der Lord: »Ob er in Reimen oder in Gurkensalat redet, das ist nicht meine, sondern seine Sache.« Uncles Reime: »Es tragen ihn die Flügel – fort über Thal und Hügel.« – »Sei gegrüßt im Erdenthale – viele, viele tausendmale.« – »Getroffen ist der Geier – der Schuss war ungeheuer – ich muss auf Ruhm verzichten –« und der Lord: »Und höre auf, zu dichten!«"
+   "notiz": "Humply-Bill: »Er spricht blutwenig, aber wenn er einmal den Mund auftut, so redet er nur in Engelszungen, das heißt in Reimen.« Der Lord: »Ob er in Reimen oder in Gurkensalat redet, das ist nicht meine, sondern seine Sache.« Uncles Reime: »Es tragen ihn die Flügel – fort über Tal und Hügel.« – »Sei gegrüßt im Erdentale – viele, viele tausendmale.« – »Getroffen ist der Geier – der Schuss war ungeheuer – ich muss auf Ruhm verzichten –« und der Lord: »Und höre auf, zu dichten!«"
   },
   {
    "mechanik": "auswahl",
@@ -53,7 +53,7 @@
   {
    "mechanik": "auswahl",
    "aufgabe": "Ergänze den Reim des Uncle.",
-   "frage": "»Sei gegrüßt im Erdenthale – viele, viele tausend…«",
+   "frage": "»Sei gegrüßt im Erdentale – viele, viele tausend…«",
    "optionen": [
     {
      "text": "…male",
@@ -67,7 +67,7 @@
     }
    ],
    "tipps": [
-    "† Es muss sich auf „Erdenthale“ reimen."
+    "† Es muss sich auf „Erdentale“ reimen."
    ]
   },
   {

@@ -49,8 +49,8 @@ const WURZEL = path.join(__dirname, '..', '..');
   await bildPruefen('Original-Hörbuch, anderer Abschnitt');
   // Kopf mit Tempo-Leiste und Knöpfe unten liegen im Bildschirm
   await p.locator('.hb-tempo-knopf').click(); await p.waitForTimeout(300);
-  const da = await p.evaluate(() => ['.hb-tempo', '.hb-protokoll', '.hb-knoepfe'].every(s => { const r = document.querySelector(s).getBoundingClientRect(); return r.height > 0 && r.top >= 0 && r.bottom <= innerHeight + 1; }));
-  pruefe('Tempo, Protokoll und Abspielknöpfe im Bildschirm', da);
+  const da = await p.evaluate(() => ['.hb-tempo', '.hb-knoepfe'].every(s => { const r = document.querySelector(s).getBoundingClientRect(); return r.height > 0 && r.top >= 0 && r.bottom <= innerHeight + 1; }));
+  pruefe('Tempo und Abspielknöpfe im Bildschirm', da);
   await p.screenshot({ path: '/tmp/zoom-hoerbuch.png' });
   pruefe('keine Skriptfehler', !fehler.length, fehler.join('; '));
   await b.close(); process.exit(schlecht ? 1 : 0);

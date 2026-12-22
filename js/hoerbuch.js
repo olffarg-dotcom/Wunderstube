@@ -43,6 +43,7 @@
   }
   function abspielen(abLevel, fortsetzen) {
     const geloeste = Spiel.levels().filter(geloest);
+    if (!abLevel || !geloeste.length) { Spiel.meldung('Noch kein Level gelöst'); return Promise.resolve(); }
     const ab = Math.max(0, geloeste.findIndex(l => l.id === abLevel.id));
     return Buecher.alleVoll(geloeste.slice(ab)).then(alle => {
       const liste = abschnitte(alle, abLevel);
@@ -87,7 +88,8 @@
     const tempoLeiste = $('div', { class: 'hb-tempo', hidden: true },
       $('span', { class: 'hinweis-klein', text: 'Tempo' }),
       window.Menue && Menue.tempoRegler ? Menue.tempoRegler(audioTempo, v => { Einst.setzen('audioTempo', v); ton.playbackRate = v; tempoKnopf.textContent = tempoKnopfText(); }) : null,
-      $('button', { class: 'hb-protokoll', text: 'Protokoll', 'aria-label': 'Ereignisprotokoll anzeigen', onclick: () => {
+      // Ereignisprotokoll nur im Testmodus (Fehlersuche)
+      !(window.Einst && Einst.wert('testmodus')) ? null : $('button', { class: 'hb-protokoll', text: 'Protokoll', 'aria-label': 'Ereignisprotokoll anzeigen', onclick: () => {
         let l = []; try { l = JSON.parse(localStorage.getItem('hbProtokoll') || '[]'); } catch (e) { /* leer */ }
         const pre = $('pre', { text: l.length ? l.map(r => r.join(' ')).join('\n') : 'Noch nichts aufgezeichnet.' });
         pre.style.cssText = 'position:fixed;inset:0;z-index:9999;margin:0;padding:12px;background:#000d;color:#fff;font:11px/1.35 monospace;overflow:auto;white-space:pre-wrap';

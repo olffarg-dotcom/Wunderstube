@@ -86,6 +86,7 @@
         this.naechste();
       }
     }
+    get kannTipp2() { return !!this.akt; }
     tipp2() { if (this.akt) this.zuordnen(this.akt.fach, true); }
     stopp() { cancelAnimationFrame(this.schleife); }
   }
@@ -163,6 +164,7 @@
         this.elPruefen.disabled = true; setTimeout(() => this.ctx.fertig(), 500);
       }
     }
+    get kannTipp2() { return this.fest.size < this.sd.plaetze.length; }
     tipp2() {
       const p = this.sd.plaetze.find(x => !this.fest.has(x.id) && (!this.belegt[x.id] || this.belegt[x.id].platz !== x.id));
       if (!p) return;
@@ -221,6 +223,7 @@
         this.ctx.fehler('Falsche Weiche – die Karte springt zurück');
       }
     }
+    get kannTipp2() { return !this.fertig; }
     tipp2() { if (!this.fertig) this.waehlen(this.sd.weichen[this.nr].ausgaenge.find(a => a.richtig), true); }
     stopp() { cancelAnimationFrame(this.schleife); }
   }
@@ -285,6 +288,7 @@
       this.ctx.meldung(this.sd.abschluss || 'Richtig!', 3200);
       setTimeout(() => this.ctx.fertig(), 3200);
     }
+    get kannTipp2() { return !this.fertig; }
     tipp2() { // eine leere oder falsche Zelle passend zur ersten Zeile setzen
       const sd = this.sd, akt = sd.rollen[0].id, ruhe = sd.rollen[1].id;
       const erster = sd.bahnen.find(b => this.plan[this.schluessel(b.id, 0)] === akt) || sd.bahnen[sd.bahnen.length - 1];

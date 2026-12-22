@@ -265,7 +265,7 @@
 .em-karte.wandert .em-rueck { box-shadow: inset 0 0 0 3px #f3d36b, 0 0 12px #f3d36b; }
 @media (prefers-reduced-motion: reduce) { .em-innen { transition: none; } }
 /* Tagesrätsel */
-.zv-tages { display: flex; align-items: center; gap: 10px; width: 100%; text-align: left; margin: 10px 0 0; border: 3px double var(--gold); background: var(--gold-flaeche); }
+.zv-tages { flex: none; display: flex; align-items: center; gap: 10px; width: 100%; text-align: left; margin: 10px 0 0; border: 3px double var(--gold); background: var(--gold-flaeche); }
 .zv-tages-text { flex: 1; display: flex; flex-direction: column; }
 .zv-tages-lohn { font-size: .8rem; color: var(--schrift-hell); }
 :root[data-thema="dunkel"] .zv-tages-lohn { color: var(--schrift); } /* auf Goldfläche sonst 4,4:1 */

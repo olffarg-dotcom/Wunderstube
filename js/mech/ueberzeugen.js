@@ -19,6 +19,14 @@
     return lv && (lv.paket === 'nautilus' || /^k\d/.test(lv.id || '')) ? 'Arronax' : 'Du';
   }
 
+  const worte = t => new Set(String(t).toLowerCase().replace(/[^a-zäöüß ]/g, '').split(/\s+/).filter(Boolean));
+  // Sagt die Antwort dasselbe wie der nächste Einwand, erscheint sie nur einmal (als nächster Einwand).
+  function wieder(antwort, naechste) {
+    if (!naechste) return false;
+    const a = worte(antwort), b = worte(naechste.einwand); let n = 0; a.forEach(w => { if (b.has(w)) n++; });
+    return n / a.size > 0.6;
+  }
+
   class Ueberzeugen {
     constructor(feld, sd, ctx) {
       this.sd = sd; this.ctx = ctx; this.runde = 0; this.wert = 0;
@@ -42,7 +50,7 @@
       const r = this.sd.runden[this.runde];
       this.gesperrt = !!r.rechnung; this.gespielt = false;
       if (this.runde > 0) this.elBlase.append($('hr', { class: 'runde-trenner' }));
-      this.sag(this.sd.gegenueber, `„${r.einwand}“`);
+      this.zitat(this.sd.gegenueber, r.einwand);
       this.karten = this.ctx.mischen(r.karten);
       this.zeigeKarten();
       this.bedenkzeit(r);
@@ -77,13 +85,19 @@
       const z = $('p', { class: 'zeile' + (art ? ' ' + art : '') }, $('b', { text: wer + ': ' }), art === 'stumm' ? $('i', { text }) : $('span', { text }));
       this.elBlase.append(z); this.elBlase.scrollTop = this.elBlase.scrollHeight;
     }
+    // Rede in Anführungszeichen (schon vorhandene »…« nicht doppelt); eine Regieangabe in Klammern erscheint kursiv ohne Namen
+    zitat(wer, text, art) {
+      const t = String(text).replace(/^† ?/, '').replace(/ ?†$/, '');
+      if (/^\(.*\)$/.test(t)) { this.elBlase.append($('p', { class: 'zeile regie' }, $('i', { text: t.slice(1, -1) }))); this.elBlase.scrollTop = this.elBlase.scrollHeight; }
+      else this.sag(wer, `„${t.replace(/^[»„]([^»«„“]*)[«“]$/, '$1').replace(/[„»]/g, '‚').replace(/[“«]/g, '‘')}“`, art);
+    }
     rechnen() {
       if (this.ctx.pausiert) return;
       const kette = this.sd.runden[this.runde].rechnung; let i = 0;
       const box = $('div', { class: 'rechnung' });
       this.elKarten.replaceChildren(box);
       const naechste = () => {
-        if (i >= kette.length) { this.gesperrt = false; this.ctx.meldung('Beweiskarte freigeschaltet'); this.zeigeKarten(); return; }
+        if (i >= kette.length) { this.gesperrt = false; this.rad = null; this.ctx.meldung('Beweiskarte freigeschaltet'); this.zeigeKarten(); return; }
         box.replaceChildren($('div', { class: 'hinweis-klein', text: `Rechnung ${i + 1}/${kette.length}` }));
         const sub = Object.create(this.ctx);
         sub.fertig = () => { i++; naechste(); };
@@ -100,18 +114,18 @@
       clearInterval(this.uhr);
       this.elBlase.querySelectorAll('.bedenkzeit').forEach(e => e.remove());
       const wer = sprecher(this.sd, this.ctx);
-      const buchwort = (wer) => richtig.stumm ? this.sag(wer, richtig.stumm, 'stumm') : this.sag(wer, `„${richtig.text}“`, 'buch');
+      const buchwort = (wer) => richtig.stumm ? this.sag(wer, richtig.stumm, 'stumm') : this.zitat(wer, richtig.text, 'buch');
       if (k.richtig) {
         this.wert++; this.zeichneLeiste();
         buchwort(wer);
       } else {
         this.wert = Math.max(0, this.wert - 1); this.zeichneLeiste();
-        this.sag('Du', `„${k.text}“`, 'falsch');
+        this.zitat('Du', k.text, 'falsch');
         this.sag(this.sd.gegenueber, k.reaktion || this.sd.reaktion || '…', 'reaktion');
         this.ctx.fehler();
         buchwort(wer + ' (wie im Buch)');
       }
-      if (r.antwort) this.sag(this.sd.gegenueber, `„${r.antwort}“`);
+      if (r.antwort && !wieder(r.antwort, this.sd.runden[this.runde + 1])) this.zitat(this.sd.gegenueber, r.antwort);
       // Erst weiter, wenn man gelesen hat
       const letzte = this.runde + 1 >= this.sd.runden.length;
       this.elKarten.replaceChildren($('button', { class: 'haupt duell-weiter', text: letzte ? 'Gespräch beenden ▸' : 'Weiter ▸', onclick: () => {
@@ -120,7 +134,7 @@
         if (this.runde < this.sd.runden.length) this.starteRunde(); else this.ctx.fertig();
       } }));
     }
-    get kannTipp2() { return !this.gespielt; }
+    get kannTipp2() { return !this.gespielt && !(this.rad && !this.rad.kannTipp2); }
     stopp() { clearInterval(this.uhr); }
     tipp2() {
       if (this.rad) { this.rad.tipp2(); return; } // in der Rechnung: eine Ziffer richtig stellen

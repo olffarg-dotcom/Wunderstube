@@ -26,7 +26,7 @@
     verne: { bild: 'verne', hoehe: 0.88 }, poe: { bild: 'poe', hoehe: 0.93 }, stevenson: { bild: 'stevenson', hoehe: 0.84 },
     may: { bild: 'may', hoehe: 0.9 }, wells: { bild: 'wells', hoehe: 0.86 }, lovecraft: { bild: 'lovecraft', hoehe: 0.78 },
     twain: { bild: 'twain', hoehe: 0.86 }, defoe: { bild: 'defoe', hoehe: 0.9 }, lasswitz: { bild: 'lasswitz', hoehe: 0.9 },
-    austen: { bild: 'allgemein2', hoehe: 0.84 }, bronte: { bild: 'allgemein3', hoehe: 0.88 }, // noch ohne eigene Rücken
+    austen: { bild: 'austen', hoehe: 0.84 }, bronte: { bild: 'bronte', hoehe: 0.88 },
     _: { bild: 'allgemein1', hoehe: 0.86 } // allgemein1–3: Vorlagen für eigene Bücher
   };
   const art = w => BUCHART[w.autorId] || BUCHART._;

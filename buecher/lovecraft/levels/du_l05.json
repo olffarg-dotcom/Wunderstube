@@ -35,7 +35,7 @@
        "text": "† Das geht nur mit einer Büchereikarte."
       }
      ],
-     "antwort": "† Wilbur schiebt das Buch nur widerwillig zurück."
+     "antwort": "† (Wilbur schiebt das Buch nur widerwillig zurück.)"
     },
     {
      "einwand": "Ich passe gut darauf auf.†",
@@ -51,7 +51,7 @@
        "text": "† Es ist sehr schwer."
       }
      ],
-     "antwort": "† Wilbur überlegt."
+     "antwort": "† (Wilbur überlegt.)"
     },
     {
      "einwand": "Dann frage ich eben in Harvard.†",
@@ -67,7 +67,7 @@
        "text": "† Harvard hat heute geschlossen."
       }
      ],
-     "antwort": "† Wilbur geht ohne das Buch."
+     "antwort": "† (Wilbur geht ohne das Buch.)"
     }
    ],
    "tipps": [
