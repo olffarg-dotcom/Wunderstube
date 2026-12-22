@@ -1,0 +1,85 @@
+{
+ "id": "sv07_l05",
+ "kapitel": 7,
+ "kapitelTitel": "Der Brief",
+ "level": 5,
+ "titel": "„Bis heute kannte ich mich nicht“",
+ "buch": "Stolz und Vorurteil (Jane Austen)",
+ "bild": "buecher/stolz-und-vorurteil/bilder/sv07_05_bis-heute-kannte-ich-mich-nicht.webp",
+ "szene": "Zwei Stunden wandert Elizabeth umher. Dann liest sie noch einmal, was Mr. Darcy über Jane schreibt. Er hat Jane auf dem Ball beobachtet. Sie wirkte freundlich und ruhig, und er dachte, sie sei nicht verliebt. Charlotte hatte es auch gesagt: Jane zeigt ihre Gefühle zu wenig! Dann kommt der Teil über ihre Familie. Mutter, Schwestern und sogar der Vater hätten sich unmöglich benommen. Das tut weh, aber es stimmt. Nur Jane und Elizabeth lobt er. „Bis zu diesem Augenblick habe ich mich selbst nicht gekannt“, sagt sie.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was versteht Elizabeth jetzt?",
+   "frage": "Was dachte Mr. Darcy über Jane?",
+   "optionen": [
+    {
+     "text": "Sie sei nicht verliebt",
+     "richtig": true
+    },
+    {
+     "text": "Sie sei krank"
+    },
+    {
+     "text": "Sie sei unhöflich"
+    }
+   ],
+   "tipps": [
+    "† Jane wirkte freundlich, aber ruhig."
+   ],
+   "notiz": "»Eitelkeit, nicht Liebe, war meine Torheit«, erkennt Elizabeth. »Bis zu diesem Augenblick habe ich mich selbst nicht gekannt.«"
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was versteht Elizabeth jetzt?",
+   "frage": "Wer hatte schon früher gesagt, dass Jane zu wenig zeigt?",
+   "optionen": [
+    {
+     "text": "Charlotte",
+     "richtig": true
+    },
+    {
+     "text": "Lydia"
+    },
+    {
+     "text": "Mr. Collins"
+    }
+   ],
+   "tipps": [
+    "† Es war Elizabeths Freundin."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was versteht Elizabeth jetzt?",
+   "frage": "Wen kennt Elizabeth nach diesem Brief besser?",
+   "optionen": [
+    {
+     "text": "sich selbst",
+     "richtig": true
+    },
+    {
+     "text": "den König"
+    },
+    {
+     "text": "Caroline"
+    }
+   ],
+   "tipps": [
+    "† Lies den letzten Satz der Szene."
+   ]
+  }
+ ],
+ "aufloesung": "Als Elizabeth ins Pfarrhaus zurückkam, waren Mr. Darcy und der Oberst schon da gewesen, um sich zu verabschieden. Der Oberst hatte eine ganze Stunde auf sie gewartet. Elizabeth tat, als täte es ihr leid. In Wahrheit war sie froh. Sie konnte nur noch an ihren Brief denken.",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 12,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Einen Irrtum zugeben",
+  "text": "Elizabeth ist noch immer nicht verliebt in Mr. Darcy. Er war beim Antrag unhöflich, und das bleibt so. Aber sie gibt zu, dass sie ihm in einer Sache unrecht getan hat. Beides kann zugleich wahr sein. Das steht so im Buch."
+ },
+ "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv07_05b_zurueck-im-pfarrhaus.webp"
+}

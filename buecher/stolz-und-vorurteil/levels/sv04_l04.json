@@ -1,0 +1,83 @@
+{
+ "id": "sv04_l04",
+ "kapitel": 4,
+ "kapitelTitel": "Der Ball und der Antrag",
+ "level": 4,
+ "titel": "Mr. Collins zählt seine Gründe auf",
+ "buch": "Stolz und Vorurteil (Jane Austen)",
+ "bild": "buecher/stolz-und-vorurteil/bilder/sv04_04_mr-collins-zaehlt-auf.webp",
+ "szene": "Am Morgen nach dem Ball will Mr. Collins mit Elizabeth allein sprechen. Ihre Mutter schiebt schnell alle anderen hinaus. „Fast sobald ich das Haus betrat, habe ich Sie erwählt“, sagt er. Dann zählt er auf, warum er heiratet. Erstens soll ein Pfarrer ein gutes Beispiel geben. Zweitens wird es ihn sehr glücklich machen. Drittens hat Lady Catherine es ihm geraten. Außerdem erbt er Longbourn und will die Töchter trösten. Ganz zum Schluss fällt ihm noch seine Liebe ein. Elizabeth muss sich das Lachen verbeißen.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Bringe Mr. Collins' Gründe in die Reihenfolge seiner Rede.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Er will ein gutes Beispiel geben"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Es wird ihn glücklich machen"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Lady Catherine hat es ihm geraten"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Er erbt Longbourn"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Er liebt Elizabeth"
+    }
+   ],
+   "minZuege": 5,
+   "zuglimitPuffer": 3,
+   "tipps": [
+    "† Erstens, zweitens, drittens steht in der Szene. Das Wichtigste vergisst er bis zum Schluss."
+   ],
+   "notiz": "»Mr. Collins, Sie müssen heiraten«, hatte Lady Catherine befohlen. Die Frau solle »eine tätige, nützliche Person sein, nicht vornehm erzogen«. Dass Elizabeth gern liest, lacht und widerspricht, hat Mr. Collins offenbar übersehen."
+  }
+ ],
+ "aufloesung": "Dann versprach er noch, ihr nach der Hochzeit nie vorzuwerfen, dass sie so wenig Geld habe. Nach der Hochzeit? Er tat, als hätte sie längst ja gesagt! „Sie sind zu voreilig, Sir“, rief Elizabeth. „Sie vergessen, dass ich noch keine Antwort gegeben habe.“",
+ "belohnung": {
+  "ep": 110,
+  "perlen": 11,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Mitgift",
+  "text": "Wenn eine Frau heiratete, brachte sie Geld mit in die Ehe, die Mitgift. Danach gehörte es meist ihrem Mann. Die Bennet-Töchter haben nur sehr wenig. Darum hält Mr. Collins sein Angebot für ein Geschenk."
+ },
+ "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv04_04b_lauscherin-an-der-tuer.webp"
+}

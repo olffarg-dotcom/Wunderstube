@@ -1,0 +1,337 @@
+[
+ {
+  "name": "Elizabeth Bennet",
+  "art": "person",
+  "suche": [
+   "Elizabeth"
+  ],
+  "text": "Die Hauptfigur, genannt Lizzy. Zweite der fünf Schwestern, klug, schlagfertig und der Liebling ihres Vaters.",
+  "sucheOriginal": [
+   "Lizzy"
+  ]
+ },
+ {
+  "name": "Mr. Bennet",
+  "art": "person",
+  "suche": [
+   "Mr. Bennet"
+  ],
+  "text": "Vater der fünf Schwestern. Er liest gern, neckt gern und hat am liebsten seine Ruhe."
+ },
+ {
+  "name": "Mrs. Bennet",
+  "art": "person",
+  "suche": [
+   "Mrs. Bennet"
+  ],
+  "text": "Mutter der fünf Schwestern. Sie möchte alle fünf gut verheiraten.",
+  "sucheOriginal": [
+   "seine Gattin",
+   "Mrs. Bennet"
+  ]
+ },
+ {
+  "name": "Jane Bennet",
+  "art": "person",
+  "suche": [
+   "Jane, die Älteste"
+  ],
+  "text": "Die älteste Schwester, schön und sanft. Sie denkt von allen Menschen das Beste.",
+  "sucheOriginal": [
+   "Jane"
+  ]
+ },
+ {
+  "name": "Mary Bennet",
+  "art": "person",
+  "suche": [
+   "Mary liest"
+  ],
+  "text": "Die mittlere Schwester. Sie liest dicke Bücher, macht Musik und redet gern klug.",
+  "sucheOriginal": [
+   "Mary"
+  ]
+ },
+ {
+  "name": "Kitty Bennet",
+  "art": "person",
+  "suche": [
+   "Kitty hustet"
+  ],
+  "text": "Die vierte Schwester. Sie macht meistens nach, was Lydia vormacht.",
+  "sucheOriginal": [
+   "Kitty"
+  ]
+ },
+ {
+  "name": "Lydia Bennet",
+  "art": "person",
+  "suche": [
+   "Lydia ist erst"
+  ],
+  "text": "Die jüngste Schwester, fünfzehn Jahre alt, laut und unbekümmert. Sie schwärmt für Offiziere.",
+  "sucheOriginal": [
+   "Lydia"
+  ]
+ },
+ {
+  "name": "Mr. Bingley",
+  "art": "person",
+  "suche": [
+   "Bingley"
+  ],
+  "text": "Der reiche, fröhliche neue Nachbar in Netherfield."
+ },
+ {
+  "name": "Caroline Bingley",
+  "art": "person",
+  "suche": [
+   "Caroline Bingley"
+  ],
+  "text": "Mr. Bingleys Schwester. Sie ist elegant und schaut auf die Bennets herab. Im Buch heißt sie meist Miss Bingley.",
+  "sucheOriginal": [
+   "Miss Bingley"
+  ]
+ },
+ {
+  "name": "Mr. Darcy",
+  "art": "person",
+  "suche": [
+   "Mr. Darcy"
+  ],
+  "text": "Mr. Bingleys bester Freund, sehr reich. Er spricht wenig und wirkt stolz.",
+  "sucheOriginal": [
+   "Darcy"
+  ]
+ },
+ {
+  "name": "Charlotte Lucas",
+  "art": "person",
+  "suche": [
+   "Charlotte Lucas"
+  ],
+  "text": "Elizabeths beste Freundin, siebenundzwanzig Jahre alt und sehr nüchtern.",
+  "sucheOriginal": [
+   "Charlotte"
+  ]
+ },
+ {
+  "name": "Sir William Lucas",
+  "art": "person",
+  "suche": [
+   "Sir William"
+  ],
+  "text": "Nachbar der Bennets und Vater von Charlotte. Höflich und stolz auf seinen Titel."
+ },
+ {
+  "name": "Mr. Collins",
+  "art": "person",
+  "suche": [
+   "Mr. Collins"
+  ],
+  "text": "Vetter von Mr. Bennet und Pfarrer. Er wird einmal Longbourn erben und redet lang und feierlich."
+ },
+ {
+  "name": "Lady Catherine de Bourgh",
+  "art": "person",
+  "suche": [
+   "Lady Catherine"
+  ],
+  "text": "Reiche, vornehme Dame. Sie hat Mr. Collins seine Pfarrstelle gegeben und sagt gern allen, was sie tun sollen."
+ },
+ {
+  "name": "Mr. Denny",
+  "art": "person",
+  "suche": [
+   "Mr. Denny"
+  ],
+  "text": "Offizier in Meryton.",
+  "sucheOriginal": [
+   "Denny"
+  ]
+ },
+ {
+  "name": "Mr. Wickham",
+  "art": "person",
+  "suche": [
+   "heißt Mr. Wickham"
+  ],
+  "text": "Ein junger Mann mit angenehmem Benehmen. Er wird Offizier in Meryton.",
+  "sucheOriginal": [
+   "Wickham"
+  ]
+ },
+ {
+  "name": "Tante Philips",
+  "art": "person",
+  "suche": [
+   "Tante Philips"
+  ],
+  "text": "Schwester von Mrs. Bennet. Sie wohnt in Meryton und liebt Neuigkeiten.",
+  "sucheOriginal": [
+   "Mrs. Philips"
+  ]
+ },
+ {
+  "name": "Georgiana Darcy",
+  "art": "person",
+  "suche": [
+   "Georgiana"
+  ],
+  "text": "Mr. Darcys viel jüngere Schwester.",
+  "sucheOriginal": [
+   "Miss Darcy"
+  ]
+ },
+ {
+  "name": "Tante und Onkel Gardiner",
+  "art": "person",
+  "suche": [
+   "Tante Gardiner"
+  ],
+  "text": "Mrs. Bennets Bruder und seine Frau. Er ist Kaufmann in London, beide sind klug und herzlich.",
+  "sucheOriginal": [
+   "Mrs. Gardiner"
+  ]
+ },
+ {
+  "name": "Maria Lucas",
+  "art": "person",
+  "suche": [
+   "Maria"
+  ],
+  "text": "Charlottes jüngere Schwester.",
+  "sucheOriginal": [
+   "Maria Lucas",
+   "Maria"
+  ]
+ },
+ {
+  "name": "Oberst Fitzwilliam",
+  "art": "person",
+  "suche": [
+   "Oberst Fitzwilliam"
+  ],
+  "text": "Mr. Darcys Vetter, fröhlich und gesprächig."
+ },
+ {
+  "name": "Mr. Wickham: was der Brief verrät",
+  "art": "person",
+  "suche": [
+   "was mit Mr. Wickham war"
+  ],
+  "text": "Mr. Darcy schreibt: Mr. Wickham bekam dreitausend Pfund statt der Pfarrstelle und wollte später heimlich Georgiana heiraten, um an ihr Vermögen zu kommen.",
+  "sucheOriginal": [
+   "dreitausend Pfund"
+  ]
+ },
+ {
+  "name": "Oberst Forster",
+  "art": "person",
+  "suche": [
+   "Frau des Obersts",
+   "Oberst Forster"
+  ],
+  "text": "Er befehligt das Regiment. Seine junge Frau ist mit Lydia befreundet.",
+  "sucheOriginal": [
+   "Oberst Forster"
+  ]
+ },
+ {
+  "name": "Mrs. Reynolds",
+  "art": "person",
+  "suche": [
+   "Mrs. Reynolds"
+  ],
+  "text": "Haushälterin in Pemberley. Sie kennt Mr. Darcy, seit er vier Jahre alt war."
+ },
+ {
+  "name": "Mrs. Younge",
+  "art": "person",
+  "suche": [
+   "Mrs. Younge"
+  ],
+  "text": "Eine Bekannte von Mr. Wickham in London.",
+  "sucheOriginal": [
+   "Mrs. Younge"
+  ]
+ },
+ {
+  "name": "Netherfield",
+  "art": "ort",
+  "suche": [
+   "Netherfield"
+  ],
+  "text": "Großes Landhaus in der Nachbarschaft. Mr. Bingley hat es gemietet."
+ },
+ {
+  "name": "Longbourn",
+  "art": "ort",
+  "suche": [
+   "Longbourn"
+  ],
+  "text": "Das Haus und das Dorf der Familie Bennet."
+ },
+ {
+  "name": "Meryton",
+  "art": "ort",
+  "suche": [
+   "Meryton"
+  ],
+  "text": "Kleine Stadt, eine Meile von Longbourn. Hier gibt es Bälle, Läden und Offiziere."
+ },
+ {
+  "name": "Pemberley",
+  "art": "ort",
+  "suche": [
+   "in Pemberley"
+  ],
+  "text": "Mr. Darcys großes Landgut in Derbyshire.",
+  "sucheOriginal": [
+   "Pemberley"
+  ]
+ },
+ {
+  "name": "London",
+  "art": "ort",
+  "suche": [
+   "nach London"
+  ],
+  "text": "Die Hauptstadt. Dort wohnen die Gardiners, und dort haben die Bingleys ein Haus.",
+  "sucheOriginal": [
+   "London"
+  ]
+ },
+ {
+  "name": "Hunsford",
+  "art": "ort",
+  "suche": [
+   "Hunsford"
+  ],
+  "text": "Dorf in Kent. Hier steht das Pfarrhaus von Mr. Collins."
+ },
+ {
+  "name": "Rosings",
+  "art": "ort",
+  "suche": [
+   "Rosings"
+  ],
+  "text": "Das prächtige Haus von Lady Catherine, gleich bei Hunsford."
+ },
+ {
+  "name": "Brighton",
+  "art": "ort",
+  "suche": [
+   "Brighton"
+  ],
+  "text": "Badeort am Meer. Dorthin zieht das Regiment."
+ },
+ {
+  "name": "Lambton",
+  "art": "ort",
+  "suche": [
+   "Lambton"
+  ],
+  "text": "Kleine Stadt bei Pemberley. Tante Gardiner hat früher dort gewohnt."
+ }
+]

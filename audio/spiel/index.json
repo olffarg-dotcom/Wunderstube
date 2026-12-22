@@ -15,13 +15,13 @@
 "gleichklang": true
 },
 "mit-ki-gemacht.m4a": {
-"hash": "9d5e9effeb46",
-"sek": 55.6,
+"hash": "0c90f3191bc1",
+"sek": 57.9,
 "gleichklang": true
 },
 "geschichten-und-quellen.m4a": {
-"hash": "a9d01059c6a1",
-"sek": 237.5,
+"hash": "288eaee131d7",
+"sek": 269.6,
 "gleichklang": true
 },
 "danke.m4a": {
@@ -42,6 +42,11 @@
 "probe.m4a": {
 "hash": "f185a7dfaf7e",
 "sek": 2.9,
+"gleichklang": true
+},
+"impressum.m4a": {
+"hash": "564b4263cd9f",
+"sek": 15.5,
 "gleichklang": true
 }
 }

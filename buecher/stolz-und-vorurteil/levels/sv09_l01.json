@@ -1,0 +1,125 @@
+{
+ "id": "sv09_l01",
+ "kapitel": 9,
+ "kapitelTitel": "Pemberley",
+ "level": 1,
+ "titel": "Das Haus am Hang",
+ "buch": "Stolz und Vorurteil (Jane Austen)",
+ "bild": "buecher/stolz-und-vorurteil/bilder/sv09_01_das-haus-am-hang.webp",
+ "szene": "Die Kutsche rollt durch den Wald von Pemberley, immer bergauf. Oben hört der Wald auf, und Elizabeth hält den Atem an. Auf der anderen Seite des Tales liegt ein großes Haus aus Stein. Dahinter stehen bewaldete Hügel, davor glitzert ein breiter Bach. Eine Brücke führt hinüber. Unten am Eingang wartet das Pförtnerhaus. Nichts ist steif, nichts ist angeberisch. „Wie schön!“, rufen alle. Und Elizabeth denkt plötzlich: Hier hätte ich die Hausherrin sein können! Schnell schiebt sie den Gedanken weg.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Finde fünf Dinge in Pemberley.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "Großes Haus aus Stein",
+     "x": 71.5,
+     "y": 33.5,
+     "r": 13.3,
+     "flaechen": [
+      {
+       "x": 43,
+       "y": 26,
+       "w": 57,
+       "h": 15
+      }
+     ]
+    },
+    {
+     "id": "z2",
+     "name": "Breiter Bach",
+     "x": 8.0,
+     "y": 44.5,
+     "r": 8.0,
+     "flaechen": [
+      {
+       "x": 0,
+       "y": 39,
+       "w": 16,
+       "h": 11
+      },
+      {
+       "x": 14,
+       "y": 46,
+       "w": 36,
+       "h": 9
+      },
+      {
+       "x": 54,
+       "y": 57,
+       "w": 46,
+       "h": 6
+      }
+     ]
+    },
+    {
+     "id": "z3",
+     "name": "Brücke",
+     "x": 69.5,
+     "y": 53.0,
+     "r": 7.1,
+     "flaechen": [
+      {
+       "x": 47,
+       "y": 49,
+       "w": 45,
+       "h": 8
+      }
+     ]
+    },
+    {
+     "id": "z4",
+     "name": "Bewaldete Hügel",
+     "x": 50.0,
+     "y": 18.5,
+     "r": 13.3,
+     "flaechen": [
+      {
+       "x": 0,
+       "y": 11,
+       "w": 100,
+       "h": 15
+      }
+     ]
+    },
+    {
+     "id": "z5",
+     "name": "Pförtnerhaus",
+     "x": 13.0,
+     "y": 62.5,
+     "r": 13.0,
+     "flaechen": [
+      {
+       "x": 0,
+       "y": 54,
+       "w": 26,
+       "h": 17
+      }
+     ]
+    }
+   ],
+   "stoerer": [],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Hier ist nichts Gesuchtes.",
+   "tipps": [
+    "† Die Hügel stehen hinter dem Haus. Das Pförtnerhaus steht links am Tor."
+   ],
+   "notiz": "In diesem Augenblick fühlt Elizabeth, »dass es etwas bedeuten könnte, Herrin von Pemberley zu sein!« Dann fällt ihr ein, dass sie Onkel und Tante nicht hätte einladen dürfen. »Das war ein glücklicher Einfall; er bewahrte sie vor etwas, was dem Bedauern ähnlich war.«"
+  }
+ ],
+ "aufloesung": "Sie fuhren über die Brücke und hielten vor der Tür. Elizabeth bekam Herzklopfen. Was, wenn das Zimmermädchen sich geirrt hatte und der Hausherr doch da war? Eine ältere, freundliche Frau öffnete ihnen. Es war Mrs. Reynolds, die Haushälterin. Sie führte die Gäste gern herum.",
+ "belohnung": {
+  "ep": 100,
+  "perlen": 10,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Gärten wie Natur",
+  "text": "Damals waren in England Parks beliebt, die aussahen, als wären sie von selbst gewachsen. In Wahrheit wurden Bäche gestaut, Hügel aufgeschüttet und Bäume genau geplant."
+ },
+ "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv09_01b_mrs-reynolds-oeffnet.webp"
+}

@@ -97,5 +97,16 @@ window.AUTOREN = {
       'Sie arbeitete als Lehrerin und als Gouvernante in fremden Häusern, so wie Jane.',
       '„Jane Eyre“ erschien 1847 unter dem Namen „Currer Bell“, damit niemand merkte, dass eine Frau das Buch geschrieben hatte. Es wurde sofort ein Erfolg.'
     ]
+  },
+  austen: {
+    name: 'Jane Austen', leben: '1775 in Steventon – 1817 in Winchester',
+    punkte: [
+      'Sie war die Tochter eines Pfarrers und wuchs mit sechs Brüdern und ihrer Schwester Cassandra auf dem Land in Südengland auf.',
+      'Die erste Fassung von „Stolz und Vorurteil“ hieß „Erste Eindrücke“. Ihr Vater bot 1797 einem Verleger einen Roman von ihr an. Der schickte den Brief ungelesen zurück, mit dem Vermerk: abgelehnt.',
+      'Erst 1813 erschien das Buch. Sie verkaufte alle Rechte daran für 110 Pfund.',
+      'Ihr Name stand zu ihren Lebzeiten auf keinem ihrer Bücher. Auf dem ersten hieß es nur: „Von einer Dame“.',
+      '1802 nahm sie einen Heiratsantrag an und sagte am nächsten Morgen wieder ab. Sie blieb unverheiratet.',
+      'Seit 2017 ist sie auf der englischen Zehn-Pfund-Note zu sehen.'
+    ]
   }
 };

@@ -1,0 +1,100 @@
+{
+ "id": "sv01_l02",
+ "kapitel": 1,
+ "kapitelTitel": "Ein reicher Nachbar",
+ "level": 2,
+ "titel": "Fünf Schwestern",
+ "buch": "Stolz und Vorurteil (Jane Austen)",
+ "bild": "buecher/stolz-und-vorurteil/bilder/sv01_02_fuenf-schwestern.webp",
+ "szene": "Abends sitzen alle im Salon. Jane, die Älteste, ist die Schönste und Sanfteste. Elizabeth, genannt Lizzy, ist der Liebling ihres Vaters. Sie lacht gern und ist die Klügste. Mary liest dicke Bücher und schreibt sich Sätze heraus. Kitty hustet, und ihre Mutter schimpft. „Ich huste nicht zu meinem Vergnügen“, brummt Kitty. Lydia ist erst fünfzehn und keck wie keine andere. „Ich bin zwar die Jüngste“, sagt sie, „aber die Größte!“ Sie und Kitty haben nur eins im Kopf: den nächsten Ball.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Welche Schwester ist gemeint? Ordne die Hinweise.",
+   "tafeln": [
+    {
+     "id": "t1",
+     "name": "Die drei Älteren"
+    },
+    {
+     "id": "t2",
+     "name": "Die zwei Jüngsten"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Die Schönste und Sanfteste",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Vaters Liebling",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Liest dicke Bücher",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Hustet und bekommt Schimpfe",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Ist die Größte",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Denkt nur an den Ball",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 4,
+   "tipps": [
+    "† Jane, Elizabeth und Mary sind die Älteren. Kitty und Lydia sind die Jüngsten."
+   ],
+   "notiz": "»Kitty hustet ohne jedes Feingefühl«, spottet ihr Vater, »immer im falschen Augenblick.« Über seine Lizzy sagt er, sie sei »etwas aufgeweckter als ihre Schwestern«. Mehr Lob bekommt bei ihm keine."
+  }
+ ],
+ "aufloesung": "Mr. Bennet hielt seine jüngeren Töchter für albern und sagte es ihnen auch. Nur bei Lizzy machte er eine Ausnahme. Mrs. Bennet dagegen war stolz auf Jane und vernarrt in Lydia. So hatte jeder im Haus seinen Liebling, und niemand machte ein Geheimnis daraus.",
+ "belohnung": {
+  "ep": 100,
+  "perlen": 10,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Miss Bennet",
+  "text": "Mit „Miss Bennet“ ist im Buch immer Jane gemeint, die Älteste. Die jüngeren Schwestern bekommen den Vornamen dazu: Miss Elizabeth, Miss Mary. So wusste jeder, wer zuerst an der Reihe war."
+ },
+ "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv01_02b_vater-und-lizzy.webp"
+}

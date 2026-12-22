@@ -1,0 +1,150 @@
+{
+ "id": "sv12_l01",
+ "kapitel": 12,
+ "kapitelTitel": "Stolz und Vorurteil",
+ "level": 1,
+ "titel": "Lady Catherine verlangt ein Versprechen",
+ "buch": "Stolz und Vorurteil (Jane Austen)",
+ "bild": "buecher/stolz-und-vorurteil/bilder/sv12_01_lady-catherine-verlangt-ein-versprechen.webp",
+ "szene": "Eine vierspännige Kutsche hält vor Longbourn. Lady Catherine! Sie will mit Elizabeth in den Garten. Man hat ihr erzählt, dass Mr. Darcy Elizabeth heiraten will. Das verbietet sie! Er soll ihre eigene Tochter nehmen. Elizabeth bleibt ruhig. Mr. Darcy ist ein Gentleman, und sie ist die Tochter eines Gentlemans. Also sind sie gleich. „Sind Sie mit ihm verlobt?“, fragt Lady Catherine. „Nein“, sagt Elizabeth ehrlich. Aber versprechen, dass sie es nie sein wird? Das tut sie nicht. Niemand außer ihr selbst entscheidet über ihr Glück.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "ueberzeugen",
+   "aufgabe": "Halte Lady Catherine stand wie Elizabeth.",
+   "gegenueber": "Lady Catherine",
+   "anzeige": "Lady Catherine†",
+   "stufen": [
+    "befehlend†",
+    "empört†",
+    "machtlos†"
+   ],
+   "reaktion": "† Lady Catherine wird nur noch lauter.",
+   "runden": [
+    {
+     "einwand": "Sie gehören nicht in unsere Kreise!",
+     "karten": [
+      {
+       "text": "Er ist ein Gentleman, ich bin die Tochter eines Gentlemans. Wir sind gleich.",
+       "richtig": true
+      },
+      {
+       "text": "† Dann kaufe ich mir einen Titel."
+      },
+      {
+       "text": "† Ihre Kutsche gefällt mir auch nicht."
+      }
+     ],
+     "antwort": "† Lady Catherine klopft mit dem Stock auf den Boden."
+    },
+    {
+     "einwand": "Sagen Sie mir ein für alle Mal: Sind Sie mit ihm verlobt?",
+     "karten": [
+      {
+       "text": "Nein.",
+       "richtig": true
+      },
+      {
+       "text": "† Ja, seit gestern."
+      },
+      {
+       "text": "† Das haben Sie doch in der Zeitung gelesen."
+      }
+     ],
+     "antwort": "† Lady Catherine atmet kurz auf."
+    },
+    {
+     "einwand": "Dann versprechen Sie mir, es nie zu tun!",
+     "karten": [
+      {
+       "text": "Ich verspreche nichts dergleichen.",
+       "richtig": true
+      },
+      {
+       "text": "† Gut, wenn Sie mir Rosings schenken."
+      },
+      {
+       "text": "† Ich verspreche es, wenn Sie nur gehen."
+      }
+     ],
+     "antwort": "† Lady Catherine ist außer sich."
+    }
+   ],
+   "tipps": [
+    "† Elizabeth sagt die Wahrheit. Aber versprechen will sie nichts."
+   ],
+   "notiz": "»Er ist ein Gentleman; ich bin die Tochter eines Gentlemans; insofern sind wir gleich«, sagt Elizabeth. Und sie will »so zu handeln, wie es nach meiner eigenen Meinung mein Glück ausmacht«."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Worum geht es Lady Catherine?",
+   "frage": "Wen soll Mr. Darcy nach Lady Catherines Willen heiraten?",
+   "optionen": [
+    {
+     "text": "ihre Tochter",
+     "richtig": true
+    },
+    {
+     "text": "Caroline Bingley"
+    },
+    {
+     "text": "Mary Bennet"
+    }
+   ],
+   "tipps": [
+    "† Es ist jemand aus ihrer eigenen Familie."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Worum geht es Lady Catherine?",
+   "frage": "Warum sagt Elizabeth nein zur Frage nach der Verlobung?",
+   "optionen": [
+    {
+     "text": "Weil es die Wahrheit ist",
+     "richtig": true
+    },
+    {
+     "text": "Weil sie Angst hat"
+    },
+    {
+     "text": "Weil sie die Frage nicht versteht"
+    }
+   ],
+   "tipps": [
+    "† Elizabeth ist immer ehrlich."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Worum geht es Lady Catherine?",
+   "frage": "Wer entscheidet über Elizabeths Glück?",
+   "optionen": [
+    {
+     "text": "sie selbst",
+     "richtig": true
+    },
+    {
+     "text": "Lady Catherine"
+    },
+    {
+     "text": "Mr. Collins"
+    }
+   ],
+   "tipps": [
+    "† Lies den letzten Satz der Szene."
+   ]
+  }
+ ],
+ "aufloesung": "Lady Catherine stieg wütend in ihre Kutsche. „Ich nehme keinen Abschied von Ihnen!“, rief sie. Mrs. Bennet war begeistert von dem vornehmen Besuch. „Hatte sie dir etwas Besonderes zu sagen?“, fragte sie. Elizabeth musste ein kleines bisschen schwindeln. Heimlich machte sie sich Sorgen. Würde Mr. Darcy auf seine Tante hören?",
+ "belohnung": {
+  "ep": 100,
+  "perlen": 10,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Was ist ein Gentleman?",
+  "text": "Ein Gentleman lebte von eigenem Land und musste nicht arbeiten. So gesehen stehen Mr. Darcy und Mr. Bennet auf derselben Stufe. Für Elizabeth zählt aber noch mehr, wie sich jemand benimmt."
+ },
+ "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv12_01b_ohne-abschied.webp"
+}

@@ -1,0 +1,90 @@
+{
+ "id": "sv06_l03",
+ "kapitel": 6,
+ "kapitelTitel": "Bei Lady Catherine",
+ "level": 3,
+ "titel": "Lady Catherine fragt aus",
+ "buch": "Stolz und Vorurteil (Jane Austen)",
+ "bild": "buecher/stolz-und-vorurteil/bilder/sv06_03_lady-catherine-fragt-aus.webp",
+ "szene": "Beim Kaffee ist Elizabeth an der Reihe. Lady Catherine will alles wissen und fragt sehr direkt. Elizabeth bleibt höflich und sagt die Wahrheit. Nein, eine Gouvernante hatten sie nie. Aber wer lernen wollte, durfte lernen. Ja, alle fünf Schwestern gehen schon auf Bälle. Es wäre doch hart, wenn die Jüngeren warten müssten, bis die Älteren verheiratet sind! Nur bei der Frage nach dem Alter macht sie einen Scherz. Wer drei erwachsene jüngere Schwestern hat, gibt sein Alter nicht so gern zu.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "ueberzeugen",
+   "aufgabe": "Antworte Lady Catherine wie Elizabeth.",
+   "gegenueber": "Lady Catherine",
+   "anzeige": "Lady Catherine†",
+   "stufen": [
+    "herablassend†",
+    "verblüfft†",
+    "sprachlos†"
+   ],
+   "reaktion": "† Lady Catherine schaut streng.",
+   "runden": [
+    {
+     "einwand": "Keine Gouvernante? Wie haben Sie dann etwas gelernt?",
+     "karten": [
+      {
+       "text": "Wer von uns lernen wollte, dem fehlte nichts dazu.",
+       "richtig": true
+      },
+      {
+       "text": "† Gar nicht. Wir können nicht lesen."
+      },
+      {
+       "text": "† Das geht Sie nichts an!"
+      }
+     ],
+     "antwort": "† Lady Catherine zieht die Augenbrauen hoch."
+    },
+    {
+     "einwand": "Alle fünf Schwestern auf einmal in Gesellschaft?",
+     "karten": [
+      {
+       "text": "Es wäre hart, die Jüngeren warten zu lassen.",
+       "richtig": true
+      },
+      {
+       "text": "† Nein, vier davon verstecken wir im Keller."
+      },
+      {
+       "text": "† Verzeihung, ich sperre sie sofort ein."
+      }
+     ],
+     "antwort": "† Lady Catherine stellt die Tasse ab."
+    },
+    {
+     "einwand": "Sagen Sie, wie alt sind Sie?",
+     "karten": [
+      {
+       "text": "Bei drei erwachsenen jüngeren Schwestern gestehe ich das ungern.",
+       "richtig": true
+      },
+      {
+       "text": "† Hundert Jahre."
+      },
+      {
+       "text": "† Das weiß ich leider nicht."
+      }
+     ],
+     "antwort": "† Lady Catherine ist solche Antworten nicht gewohnt."
+    }
+   ],
+   "tipps": [
+    "† Elizabeth bleibt höflich und ehrlich. Beim Alter scherzt sie."
+   ],
+   "notiz": "»Sie äußern Ihre Meinung sehr entschieden für eine so junge Person. Sagen Sie, wie alt sind Sie?«, fragt Lady Catherine. »Bei drei erwachsenen jüngeren Schwestern«, antwortet Elizabeth, »kann Ihre Ladyschaft kaum erwarten, dass ich das eingestehe.«"
+  }
+ ],
+ "aufloesung": "Lady Catherine war ganz erstaunt. So hatte noch niemand mit ihr zu scherzen gewagt. „Sie können nicht älter als zwanzig sein“, sagte sie. Elizabeth gab es zu: Sie war noch nicht einundzwanzig.",
+ "belohnung": {
+  "ep": 110,
+  "perlen": 11,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Was ist eine Gouvernante?",
+  "text": "Eine Gouvernante war eine Lehrerin, die im Haus der Familie wohnte und die Töchter unterrichtete. Die meisten Mädchen durften nicht auf eine gute Schule gehen und auf keine Universität."
+ },
+ "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv06_03b_sprachlose-lady-catherine.webp"
+}

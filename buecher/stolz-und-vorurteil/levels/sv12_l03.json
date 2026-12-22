@@ -1,0 +1,83 @@
+{
+ "id": "sv12_l03",
+ "kapitel": 12,
+ "kapitelTitel": "Stolz und Vorurteil",
+ "level": 3,
+ "titel": "Der zweite Antrag",
+ "buch": "Stolz und Vorurteil (Jane Austen)",
+ "bild": "buecher/stolz-und-vorurteil/bilder/sv12_03_der-zweite-antrag.webp",
+ "szene": "Mr. Darcy kommt doch! Er bringt Mr. Bingley nach Longbourn, und alle gehen spazieren. Zuerst biegt Kitty ab, um Maria zu besuchen. Nun sind die beiden allein. Elizabeth nimmt all ihren Mut zusammen und dankt ihm für Lydias Rettung. „Ich dachte dabei nur an Sie“, antwortet er. Dann sagt er leise: „Ich fühle noch immer wie im April. Ein Wort von Ihnen, und ich schweige für immer.“ Da gesteht Elizabeth, dass sie heute ganz anders fühlt als damals. Glücklich gehen sie weiter und weiter und merken gar nicht, wohin.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Bringe den Spaziergang in die richtige Reihenfolge.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Alle gehen los"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Kitty biegt ab"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Elizabeth dankt Mr. Darcy"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Mr. Darcy sagt, dass er sie noch liebt"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Elizabeth gesteht, dass sie anders fühlt als damals"
+    }
+   ],
+   "minZuege": 5,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Erst müssen die beiden allein sein. Dann dankt sie, dann spricht er, dann sie."
+   ],
+   "notiz": "»Wenn Ihre Gefühle noch dieselben sind wie im letzten April, dann sagen Sie es mir sofort. Meine Liebe und meine Wünsche sind unverändert«, sagt Mr. Darcy. Vom Besuch seiner Tante erzählt er: »Es lehrte mich hoffen«."
+  }
+ ],
+ "aufloesung": "Und wem verdankten sie das? Lady Catherine! Sie hatte ihrem Neffen empört erzählt, dass Elizabeth nichts versprechen wollte. Da hatte er wieder zu hoffen begonnen. „Ihren Satz vom Gentleman habe ich nie vergessen“, sagte er. „Als Kind hat man mir beigebracht, stolz zu sein. Sie haben mir gezeigt, dass das falsch ist.“",
+ "belohnung": {
+  "ep": 110,
+  "perlen": 11,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Zwei Anträge",
+  "text": "Beim ersten Mal war Mr. Darcy sicher, dass Elizabeth ja sagt. Beim zweiten Mal fragt er und lässt ihr die Wahl. Beide haben sich geändert: Er hat seinen Stolz erkannt, sie ihr Vorurteil. Davon erzählt der Titel†."
+ },
+ "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv12_03b_sie-gehen-immer-weiter.webp"
+}

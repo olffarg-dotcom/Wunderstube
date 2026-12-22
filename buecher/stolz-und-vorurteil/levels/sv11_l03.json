@@ -1,0 +1,140 @@
+{
+ "id": "sv11_l03",
+ "kapitel": 11,
+ "kapitelTitel": "Wer hat geholfen?",
+ "level": 3,
+ "titel": "Zwei Herren zu Pferd",
+ "buch": "Stolz und Vorurteil (Jane Austen)",
+ "bild": "buecher/stolz-und-vorurteil/bilder/sv11_03_zwei-herren-zu-pferd.webp",
+ "szene": "Mr. Bingley ist wieder in Netherfield! Mrs. Bennet steht am Fenster und lauert. Da kommt er, zu Pferd quer über die Koppel! „Da ist noch ein Herr bei ihm“, sagt Kitty. „Dieser große, stolze.“ Elizabeth schaut hinaus und setzt sich schnell wieder hin. Mr. Darcy! Jane sitzt am Tisch und tut, als wäre nichts. Elizabeth beugt sich tief über ihre Handarbeit. Mr. Bennet hat sich in seine Bibliothek verzogen, denn diesmal wollte er niemanden besuchen gehen.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Finde fünf Leute rund um das Fenster.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "Mr. Bingley zu Pferd",
+     "x": 35.0,
+     "y": 35.5,
+     "r": 8.0,
+     "flaechen": [
+      {
+       "x": 27,
+       "y": 25,
+       "w": 16,
+       "h": 21
+      }
+     ]
+    },
+    {
+     "id": "z2",
+     "name": "Mr. Darcy zu Pferd",
+     "x": 50.5,
+     "y": 35.5,
+     "r": 7.5,
+     "flaechen": [
+      {
+       "x": 43,
+       "y": 25,
+       "w": 15,
+       "h": 21
+      }
+     ]
+    },
+    {
+     "id": "z3",
+     "name": "Mrs. Bennet am Fenster",
+     "x": 15.5,
+     "y": 37.5,
+     "r": 11.5,
+     "flaechen": [
+      {
+       "x": 4,
+       "y": 28,
+       "w": 23,
+       "h": 19
+      },
+      {
+       "x": 2,
+       "y": 46,
+       "w": 15,
+       "h": 12
+      }
+     ]
+    },
+    {
+     "id": "z4",
+     "name": "Kitty mit ausgestrecktem Finger",
+     "x": 69.0,
+     "y": 52.5,
+     "r": 10.0,
+     "flaechen": [
+      {
+       "x": 59,
+       "y": 30,
+       "w": 20,
+       "h": 45
+      }
+     ]
+    },
+    {
+     "id": "z5",
+     "name": "Elizabeth mit ihrer Handarbeit",
+     "x": 25.0,
+     "y": 54.5,
+     "r": 10.0,
+     "flaechen": [
+      {
+       "x": 15,
+       "y": 47,
+       "w": 20,
+       "h": 15
+      },
+      {
+       "x": 7,
+       "y": 60,
+       "w": 39,
+       "h": 38
+      }
+     ]
+    }
+   ],
+   "stoerer": [
+    {
+     "name": "Jane sitzt still da.",
+     "x": 89.0,
+     "y": 53.0,
+     "r": 11.0,
+     "flaechen": [
+      {
+       "x": 78,
+       "y": 40,
+       "w": 22,
+       "h": 26
+      }
+     ]
+    }
+   ],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Hier ist nichts Gesuchtes.",
+   "tipps": [
+    "† Die Herren sind draußen. Elizabeth beugt sich tief über ihre Stickerei."
+   ],
+   "notiz": "»Mr. Wie-heißt-er-noch, dieser große, stolze Mann«, sagt Kitty. Und Mrs. Bennet meint, »dass ich schon seinen Anblick hasse«. Elizabeth denkt: ›Erst will ich sehen, wie er sich benimmt‹."
+  }
+ ],
+ "aufloesung": "Mr. Bingley war froh und verlegen zugleich. Mr. Darcy sagte fast kein Wort. Mrs. Bennet behandelte ihn eiskalt. Elizabeth wäre am liebsten im Boden versunken. Ihre Mutter wusste ja nicht, dass er Lydia gerettet hatte! Warum war er gekommen, wenn er doch nur schwieg?",
+ "belohnung": {
+  "ep": 110,
+  "perlen": 11,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Jagdzeit",
+  "text": "Im September begann die Jagd auf Rebhühner. Dann zogen viele reiche Leute aus der Stadt aufs Land. Offiziell kommt Mr. Bingley zum Jagen nach Netherfield. Ob das der ganze Grund ist?"
+ },
+ "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv11_03b_eisige-begruessung.webp"
+}

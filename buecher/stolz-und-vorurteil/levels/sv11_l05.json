@@ -1,0 +1,85 @@
+{
+ "id": "sv11_l05",
+ "kapitel": 11,
+ "kapitelTitel": "Wer hat geholfen?",
+ "level": 5,
+ "titel": "Janes Glück",
+ "buch": "Stolz und Vorurteil (Jane Austen)",
+ "bild": "buecher/stolz-und-vorurteil/bilder/sv11_05_janes-glueck.webp",
+ "szene": "Am nächsten Abend schreibt Elizabeth in einem anderen Zimmer einen Brief. Als sie zurückkommt, stehen Jane und Mr. Bingley dicht beieinander am Kamin. Schnell treten sie auseinander. Mr. Bingley flüstert Jane etwas zu und läuft hinaus, zu ihrem Vater. Jane fällt Elizabeth um den Hals. „Ich bin der glücklichste Mensch der Welt!“ Dann erzählt sie: Er wusste gar nicht, dass sie im Winter in London war. Seine Schwestern hatten es ihm verschwiegen. Und er hatte geglaubt, sie habe ihn nicht gern.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Wie kam das Glück zustande?",
+   "frage": "Wohin läuft Mr. Bingley?",
+   "optionen": [
+    {
+     "text": "zu Janes Vater",
+     "richtig": true
+    },
+    {
+     "text": "nach London"
+    },
+    {
+     "text": "in den Stall"
+    }
+   ],
+   "tipps": [
+    "† Er will um Janes Hand bitten. Wen fragt er?"
+   ],
+   "notiz": "»Es ist zu viel!«, jubelt Jane. »Ich verdiene es nicht. Oh, warum ist nicht jeder so glücklich?« Elizabeth scherzt, sie selbst treffe »mit der Zeit vielleicht noch einen zweiten Mr. Collins«."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Wie kam das Glück zustande?",
+   "frage": "Was wusste Mr. Bingley nicht?",
+   "optionen": [
+    {
+     "text": "dass Jane in London war",
+     "richtig": true
+    },
+    {
+     "text": "dass Jane Schwestern hat"
+    },
+    {
+     "text": "wo Longbourn liegt"
+    }
+   ],
+   "tipps": [
+    "† Wo war Jane im Winter?"
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Wie kam das Glück zustande?",
+   "frage": "Warum war er im letzten Jahr fortgeblieben?",
+   "optionen": [
+    {
+     "text": "Er dachte, sie habe ihn nicht gern",
+     "richtig": true
+    },
+    {
+     "text": "Er war krank"
+    },
+    {
+     "text": "Er hatte sein Pferd verkauft"
+    }
+   ],
+   "tipps": [
+    "† Er hatte sich in Janes Gefühlen getäuscht."
+   ]
+  }
+ ],
+ "aufloesung": "Der Vater gratulierte Jane auf seine Art. „Ihr seid beide so gutmütig“, sagte er, „dass jeder Diener euch betrügen wird.“ Mrs. Bennet konnte vor Glück nicht schlafen. Elizabeth freute sich von Herzen. Dass auch Mr. Darcy die beiden getrennt hatte, sagte sie Jane lieber nicht.",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 12,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Um die Hand bitten",
+  "text": "Erst fragte der Mann die Frau, dann ihren Vater. Ohne dessen Zustimmung gab es in guten Familien keine Hochzeit. Mr. Bennets Antwort dauert nur ein paar Minuten. So steht es im Buch."
+ },
+ "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv11_05b_der-vater-gratuliert.webp"
+}

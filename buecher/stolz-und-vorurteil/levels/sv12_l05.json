@@ -1,0 +1,104 @@
+{
+ "id": "sv12_l05",
+ "kapitel": 12,
+ "kapitelTitel": "Stolz und Vorurteil",
+ "level": 5,
+ "titel": "Was aus allen wurde",
+ "buch": "Stolz und Vorurteil (Jane Austen)",
+ "bild": "buecher/stolz-und-vorurteil/bilder/sv12_05_was-aus-allen-wurde.webp",
+ "szene": "Zwei Hochzeiten an einem Tag! Elizabeth zieht mit Mr. Darcy nach Pemberley. Georgiana wohnt auch dort und lernt staunend, dass man ihren Bruder necken darf. Jane und Mr. Bingley kaufen ein Gut ganz in der Nähe. Dort sind auch Tante und Onkel Gardiner immer willkommen. Kitty besucht oft ihre großen Schwestern und wird vernünftiger. In Longbourn bleibt Mary bei ihrer Mutter. Der Vater reist am liebsten unangemeldet nach Pemberley. Nur Lydia und Mr. Wickham ziehen ständig um und geben zu viel Geld aus.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Wo sind am Ende alle zu Hause?",
+   "tafeln": [
+    {
+     "id": "t1",
+     "name": "Pemberley und Umgebung"
+    },
+    {
+     "id": "t2",
+     "name": "Longbourn"
+    },
+    {
+     "id": "t3",
+     "name": "Ständig unterwegs"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Elizabeth und ihr Mann",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Georgiana",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Jane und Bingley",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Mary",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Marys Mutter",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Lydia und Wickham",
+     "passt": [
+      {
+       "tafel": "t3",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Jane wohnt ganz in der Nähe von Elizabeth. Nur ein Paar bleibt nirgends lange."
+   ],
+   "notiz": "Als Elizabeth fragt, wann er sich in sie verliebt hat, sagt Mr. Darcy: »Ich war mittendrin, ehe ich wusste, dass ich angefangen hatte.« Und warum? »Wegen der Lebhaftigkeit Ihres Geistes, ja.«"
+  }
+ ],
+ "aufloesung": "Lady Catherine schrieb zuerst einen furchtbar groben Brief. Dann war sie doch zu neugierig und kam zu Besuch. Und Elizabeth? Sie brachte ihrem Mann bei, über sich selbst zu lachen. Er brauchte noch ein wenig Übung. Aber er lernte es gern†.",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 12,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Jane Austen",
+  "text": "Jane Austen war erst zwanzig, als sie dieses Buch begann. Siebzehn Jahre später, 1813, wurde es gedruckt. Ihr Name stand nicht darauf, nur: von der Verfasserin von „Verstand und Gefühl“. Heute kennt sie die ganze Welt."
+ },
+ "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv12_05b_die-letzte-seite.webp"
+}

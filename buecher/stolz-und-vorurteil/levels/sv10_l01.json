@@ -1,0 +1,83 @@
+{
+ "id": "sv10_l01",
+ "kapitel": 10,
+ "kapitelTitel": "Lydia ist fort",
+ "level": 1,
+ "titel": "Zwei Briefe von Jane",
+ "buch": "Stolz und Vorurteil (Jane Austen)",
+ "bild": "buecher/stolz-und-vorurteil/bilder/sv10_01_zwei-briefe-von-jane.webp",
+ "szene": "Endlich Post von Jane, gleich zwei Briefe! Im ersten steht etwas Schlimmes. Lydia ist aus Brighton fortgelaufen, mit Mr. Wickham. Alle denken, die beiden wollen in Schottland heiraten. Dann öffnet Elizabeth den zweiten Brief. Oberst Forster hat Verdacht geschöpft und ist ihnen gefolgt. Aber in Clapham, kurz vor London, verliert er ihre Spur. In Schottland waren sie nie. Nun fährt der Vater selbst nach London, um Lydia zu suchen. „Bitte kommt sofort nach Hause“, schreibt Jane.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Bringe die schlimmen Nachrichten in die richtige Reihenfolge.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Lydia läuft aus Brighton fort"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Alle denken an Schottland"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Der Oberst verliert die Spur in Clapham"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Der Vater fährt nach London"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Jane bittet um Hilfe"
+    }
+   ],
+   "minZuege": 5,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Alles beginnt in Brighton. Schottland ist nur eine Vermutung. Die Bitte steht ganz am Schluss."
+   ],
+   "notiz": "»Es tut mir so sehr, sehr leid«, schreibt Jane im ersten Brief. Im zweiten steht: »ich habe schlechte Nachrichten für dich, und sie dulden keinen Aufschub.«"
+  }
+ ],
+ "aufloesung": "„Wo ist mein Onkel?“, rief Elizabeth und rannte zur Tür. Da stand Mr. Darcy vor ihr. Er erschrak, denn sie war kreideweiß. Er schickte den Diener los, um die Gardiners zu holen. Elizabeth musste sich setzen. Dann begann sie zu weinen.",
+ "belohnung": {
+  "ep": 100,
+  "perlen": 10,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Warum Schottland?",
+  "text": "In England durfte man unter einundzwanzig nur mit Erlaubnis der Eltern heiraten. In Schottland nicht. Darum liefen verliebte Paare oft in das Grenzdorf Gretna Green."
+ },
+ "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv10_01b_darcy-an-der-tuer.webp"
+}

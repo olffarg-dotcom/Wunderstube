@@ -125,9 +125,11 @@ a { color: inherit; }
   Object.assign(POE, { 500: 'Lovecraft: Referenzen', 501: 'Lovecraft: Der Ruf des Cthulhu', 502: 'Lovecraft: Die Farbe aus dem All', 503: 'Lovecraft: Das Grauen von Dunwich', 504: 'Lovecraft: Schatten über Innsmouth' });
   POE[600] = 'Tom Sawyer: Referenzen';
   for (let i = 1; i <= 10; i++) POE[600 + i] = 'Tom Sawyer: Kapitel ' + i;
+  POE[900] = 'Stolz und Vorurteil: Referenzen';
+  for (let i = 1; i <= 12; i++) POE[900 + i] = 'Stolz und Vorurteil: Kapitel ' + i;
   const kapName = k => POE[k] || (k === 0 ? 'Referenzen' : 'Kapitel ' + k);
-  const kapKurz = k => ({ 100: 'Poe Ref.', 101: 'Goldkäfer', 102: 'Brief', 103: 'Maelström', 200: 'Insel Ref.', 300: 'Silbersee Ref.', 400: 'Zeit Ref.', 500: 'Lovecraft Ref.', 501: 'Cthulhu', 502: 'Farbe', 503: 'Dunwich', 504: 'Innsmouth', 600: 'Tom Ref.' })[k]
-    || (k > 600 ? 'Tom ' + (k - 600) : k > 400 ? 'Zeit ' + (k - 400) : k > 300 ? 'See ' + (k - 300) : k > 200 ? 'Insel ' + ['I', 'II', 'III', 'IV', 'V', 'VI'][k - 201] : k === 0 ? 'Ref.' : 'K' + k);
+  const kapKurz = k => ({ 100: 'Poe Ref.', 101: 'Goldkäfer', 102: 'Brief', 103: 'Maelström', 200: 'Insel Ref.', 300: 'Silbersee Ref.', 400: 'Zeit Ref.', 500: 'Lovecraft Ref.', 501: 'Cthulhu', 502: 'Farbe', 503: 'Dunwich', 504: 'Innsmouth', 600: 'Tom Ref.', 900: 'Stolz Ref.' })[k]
+    || (k > 900 ? 'Stolz ' + (k - 900) : k > 600 ? 'Tom ' + (k - 600) : k > 400 ? 'Zeit ' + (k - 400) : k > 300 ? 'See ' + (k - 300) : k > 200 ? 'Insel ' + ['I', 'II', 'III', 'IV', 'V', 'VI'][k - 201] : k === 0 ? 'Ref.' : 'K' + k);
   function zeichnen() {
     const n = f => bilder.filter(f).length;
     document.getElementById('zahlen').replaceChildren(

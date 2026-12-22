@@ -1,0 +1,83 @@
+{
+ "id": "sv07_l03",
+ "kapitel": 7,
+ "kapitelTitel": "Der Brief",
+ "level": 3,
+ "titel": "Ein Brief im Park",
+ "buch": "Stolz und Vorurteil (Jane Austen)",
+ "bild": "buecher/stolz-und-vorurteil/bilder/sv07_03_ein-brief-im-park.webp",
+ "szene": "Am nächsten Morgen geht Elizabeth spazieren. Da kommt Mr. Darcy durch die Bäume. „Wollen Sie mir die Ehre erweisen, diesen Brief zu lesen?“ Schon ist er fort. In dem Brief steht, was mit Mr. Wickham war. Zuerst starb der alte Mr. Darcy und wünschte, dass Mr. Wickham Pfarrer wird. Der wollte aber lieber Geld und bekam dreitausend Pfund. Als das Geld weg war, verlangte er die Pfarrstelle doch noch. Mr. Darcy sagte nein. Danach wollte Mr. Wickham Georgiana heiraten, um an ihr Vermögen zu kommen. Mr. Darcy verhinderte es gerade noch.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Bringe Mr. Wickhams Geschichte in die richtige Reihenfolge.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Der alte Mr. Darcy stirbt"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Mr. Wickham bekommt dreitausend Pfund"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Das Geld ist weg"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Er verlangt die Pfarrstelle doch noch"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Er will Georgianas Vermögen"
+    }
+   ],
+   "minZuege": 5,
+   "zuglimitPuffer": 3,
+   "tipps": [
+    "† Er nimmt zuerst das Geld. Die Pfarrstelle will er erst, als nichts mehr übrig ist."
+   ],
+   "notiz": "»Das muss falsch sein! Das kann nicht sein! Das muss die gröbste Lüge sein!«, ruft Elizabeth zuerst. Mr. Darcy bittet in seinem Brief nicht um ihre Zuneigung. Er fordert ihre Aufmerksamkeit »von Ihrer Gerechtigkeit«."
+  }
+ ],
+ "aufloesung": "„Das kann nicht sein!“, rief Elizabeth. Sie steckte den Brief weg und wollte ihn nie wieder ansehen. Es dauerte nicht einmal eine Minute, da hielt sie ihn schon wieder in der Hand. Diesmal las sie langsam, Satz für Satz.",
+ "belohnung": {
+  "ep": 110,
+  "perlen": 11,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Georgiana",
+  "text": "Mr. Darcys Schwester war erst fünfzehn. Mr. Wickham redete ihr ein, dass er sie liebt, und wollte heimlich mit ihr fort. Sie erzählte es rechtzeitig ihrem Bruder. Schuld war nicht sie, sondern er. Mr. Darcy bittet Elizabeth, darüber zu schweigen. Das steht so im Buch."
+ },
+ "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv07_03b_noch-einmal-lesen.webp"
+}

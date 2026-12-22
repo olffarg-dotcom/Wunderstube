@@ -1,0 +1,90 @@
+{
+ "id": "sv04_l02",
+ "kapitel": 4,
+ "kapitelTitel": "Der Ball und der Antrag",
+ "level": 2,
+ "titel": "Tanz mit Mr. Darcy",
+ "buch": "Stolz und Vorurteil (Jane Austen)",
+ "bild": "buecher/stolz-und-vorurteil/bilder/sv04_02_tanz-mit-mr-darcy.webp",
+ "szene": "Sie wollte nie mit ihm tanzen, und nun steht sie mit ihm in der Reihe. Alle Nachbarn staunen. Mr. Darcy schweigt. Erst schweigt Elizabeth auch. Dann beschließt sie, ihn zu ärgern. Sie will ihm vorschlagen, etwas über den Saal zu sagen, denn ein wenig müsse man beim Tanzen ja reden. Sie will ihm sagen, dass Mr. Wickham durch ihn einen Freund verloren hat. Und sie will fragen, ob er sich je von einem Vorurteil blenden lässt. Wer nie seine Meinung ändert, muss schließlich gleich richtig urteilen!",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "ueberzeugen",
+   "aufgabe": "Führe das Gespräch wie Elizabeth.",
+   "gegenueber": "Mr. Darcy",
+   "anzeige": "Mr. Darcy†",
+   "stufen": [
+    "stumm†",
+    "verlegen†",
+    "nachdenklich†"
+   ],
+   "reaktion": "† Mr. Darcy tanzt stumm weiter.",
+   "runden": [
+    {
+     "einwand": "Reden Sie beim Tanzen denn nach Regeln?",
+     "karten": [
+      {
+       "text": "Ein wenig muss man ja reden. Sagen Sie etwas über den Saal!",
+       "richtig": true
+      },
+      {
+       "text": "† Ja, und jetzt zähle ich bis hundert."
+      },
+      {
+       "text": "† Nein, ich singe lieber."
+      }
+     ],
+     "antwort": "† Mr. Darcy lächelt kurz."
+    },
+    {
+     "einwand": "Mr. Wickham gewinnt schnell Freunde. Ob er sie behält, weiß ich nicht.",
+     "karten": [
+      {
+       "text": "Ihre Freundschaft hat er jedenfalls verloren.",
+       "richtig": true
+      },
+      {
+       "text": "† Dann tanze ich lieber mit Mr. Collins."
+      },
+      {
+       "text": "† Wer ist denn Mr. Wickham?"
+      }
+     ],
+     "antwort": "† Mr. Darcy wird rot und schweigt."
+    },
+    {
+     "einwand": "Ich ändere meine Meinung nur schwer.",
+     "karten": [
+      {
+       "text": "Und lassen Sie sich nie durch ein Vorurteil blenden?",
+       "richtig": true
+      },
+      {
+       "text": "† Dann sind Sie wohl sehr müde."
+      },
+      {
+       "text": "† Das finde ich großartig."
+      }
+     ],
+     "antwort": "† Mr. Darcy denkt lange nach."
+    }
+   ],
+   "tipps": [
+    "† Drei Dinge hat Elizabeth sich vorgenommen: der Saal, der verlorene Freund und das Vorurteil."
+   ],
+   "notiz": "»Und lassen sich nie durch ein Vorurteil blenden?«, fragt Elizabeth. Sie sagt sehr klug: »Wer seine Meinung niemals ändert, hat die besondere Pflicht, sich zu vergewissern, dass er von Anfang an richtig urteilt.« Dass der Satz auch für sie selbst gilt, merkt sie nicht."
+  }
+ ],
+ "aufloesung": "„Ich hoffe nicht“, sagte Mr. Darcy ernst. Elizabeth schüttelte den Kopf. Sie hörte so verschiedene Dinge über ihn und wurde nicht klug daraus. Schweigend gingen sie auseinander, beide unzufrieden. Dann warnte sogar Caroline sie vor Mr. Wickham. Aber von Caroline glaubte Elizabeth kein Wort.",
+ "belohnung": {
+  "ep": 100,
+  "perlen": 10,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Reden beim Tanzen",
+  "text": "Man tanzte in zwei langen Reihen, Herren und Damen gegenüber. Oft standen zwei still und warteten, bis sie wieder an der Reihe waren. So hatte ein Paar viel Zeit zum Reden, oder zum Schweigen."
+ },
+ "bildLoesung": "buecher/stolz-und-vorurteil/bilder/sv04_02b_schweigend-getrennt.webp"
+}
