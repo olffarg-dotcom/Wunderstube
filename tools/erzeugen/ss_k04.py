@@ -38,4 +38,4 @@ T[6] = dict(schritte=[
    ('Überfall auf die Bahnkasse am Eagle-tail', 'nolley'), ('Ein Schatz am Silbersee, von alten Völkern versenkt', 'nolley'), ('Ein genauer Plan des Ortes, vielleicht vergraben', 'nolley')],
   '† Minen und Ingenieur gehören zu Old Firehand; Meeting, Bahnkasse und Schatz zum Cornel.', art=St),
  leiste('Die Stationen des Cornel: Lege sie in die richtige Reihenfolge.', ['Osage-nook', 'Eagle-tail', 'Silbersee'], [], '† Erst das Meeting, dann die Bahnkasse, zuletzt der Schatz.'),
- wahl('Wem gehörte der Plan, sagt Fred?', 'Freds Vater', ['Dem Cornel', 'Old Firehand'], '† Fred erkennt den Cornel wieder.')])
+ wahl('Fred springt auf: Er kennt diesen Plan von zu Hause! Wem gehörte er?', 'Freds Vater', ['Dem Cornel', 'Old Firehand'], '† Fred erkennt den Cornel wieder.')])

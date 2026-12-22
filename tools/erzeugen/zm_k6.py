@@ -6,7 +6,7 @@ T[1] = dict(schritte=[
   ('das Skelett eines Riesenfaultiers', 25, 45, 10), ('sein Schädel im Staub', 30, 72, 5), ('das Skelett eines Brontosaurus', 65, 30, 14),
   ('ein schräger Glaskasten', 80, 65, 7), ('Rohrfäden mit Fossilien', 55, 60, 6), ('Weena mit einem versteinerten Seeigel', 45, 82, 7)],
   [('ein Stuhl', 12, 80, 5), ('ein Bild an der Wand', 88, 18, 5)], '† Die beiden Skelette sind groß – such auch, was im Staub liegt und was Weena in der Hand hält.'),
- wahl('Konnte Weena ihm die Inschrift an der Fassade vorlesen?', 'Nein, der bloße Gedanke an Schrift war ihr noch nie in den Kopf gekommen',
+ wahl('Die Eloi wussten nichts mehr vom Lesen. Konnte Weena ihm die Inschrift an der Fassade vorlesen?', 'Nein, der bloße Gedanke an Schrift war ihr noch nie in den Kopf gekommen',
   ['Ja, aber nur die Hälfte', 'Ja, sie las sie laut vor'], '† Die Eloi hatten keine Bücher und keine Schrift mehr.')])
 T[2] = dict(schritte=[
  brett('Die Galerie ins Dunkel: Was ist ein Warnzeichen?', [('warn', 'Warnzeichen'), ('ruhig', 'Kein Grund zur Sorge')], [
@@ -14,7 +14,7 @@ T[2] = dict(schritte=[
   ('Der Staub ist weniger dick und uneben', 'warn'), ('Kleine, schmale Fußspuren im Staub', 'warn'), ('Ein sonderbares Klappern in der Ferne', 'warn'),
   ('Geräusche wie unten im Brunnen', 'warn'), ('Weiße Kugeln hängen von der Decke, früher Lampen', 'ruhig'), ('Die Maschinen sind alt und abgenagt', 'ruhig')],
   '† Alles, was auf Dunkel und auf Morlocken deutet, ist ein Warnzeichen.', art=St),
- wahl('Was machte sich der Zeitreisende aus einer der Maschinen?', 'Er brach einen langen Hebel heraus, als Eisenstange',
+ wahl('Er brauchte eine Waffe gegen die Morlocken. Was machte er sich aus einer der Maschinen?', 'Er brach einen langen Hebel heraus, als Eisenstange',
   ['Er baute einen Wagen', 'Er nahm ein Zahnrad mit'], '† Er brauchte eine Waffe.')])
 T[3] = dict(schritte=[
  stroemung('Fundstücke im Palast: Was ist brauchbar? Lenke jede Karte ins richtige Fach.',

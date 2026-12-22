@@ -24,7 +24,7 @@ T[4] = dict(schritte=[ue('Der Kapitän fragt, wie er die Bande strafen soll. Rat
   ('Dann setze ich sie ans Ufer?', 'Auch nicht.', ['Ja, mitten in der Wildnis.', 'Nur den Cornel.'], 'Aber Strafe muss doch sein!'),
   ('Aber Strafe muss doch sein!', 'Verzichtet darauf. Ihr fahrt noch lange auf dem Arkansas, und die Bande könnte sich heimlich rächen.', ['Ja, prügelt sie durch!', 'Gebt ihnen Waffen und lasst sie kämpfen.'], 'Der Kapitän gibt nach.')],
   '† Old Firehand denkt an später: Wer heimlich Rache nimmt, ist gefährlicher als ein offener Feind.', feste='Old Firehand: bedacht')])
-T[5] = dict(schritte=[brett('Lege jeden Namen zu der Person, die ihn trägt.',
+T[5] = dict(schritte=[brett('In der Sprache der Tonkawa heißt »hauey« groß und »homosch« klein. Lege jeden Namen zu der Person, die ihn trägt.',
   [('vater', 'Der Vater'), ('sohn', 'Der Sohn'), ('bart', 'Der Bärtige'), ('riese', 'Der Riese'), ('cornel', 'Der Cornel')],
   [('Nintropan-hauey', 'vater'), ('Großer Bär', 'vater'), ('Nintropan-homosch', 'sohn'), ('Kleiner Bär', 'sohn'), ('Thomas Großer', 'bart'),
    ('Der schwarze Tom, ein Rafter', 'bart'), ('Winter', 'riese'), ('Old Firehand', 'riese'), ('Brinkley', 'cornel'), ('Der rote Brinkley', 'cornel')],
@@ -41,5 +41,5 @@ T[7] = dict(schritte=blitz('Die Gestalt auf dem Floß ist kurz zu sehen. Merke d
  leiste('Wie Tante Droll dem Panther entkam: Lege die Schritte in die richtige Reihenfolge.',
   ['Rudert geschickt hin und her', 'Fragt, wohin man so ein Tier schießt', 'Old Firehand ruft: »Ins Auge!«', 'Greift zur Büchse', 'Treibt das Floß mit dem Ruder zurück'], [],
   '† Erst ausweichen, dann fragen, dann zielen.'),
- wahl('»Könnt Ihr Passage zahlen?«, fragt der Kapitän. Womit zahlt Tante Droll?', 'Mit gutem Geld oder gar mit Nuggets', ['Mit Biberfellen', 'Gar nicht, sie arbeitet an Bord'],
+ wahl('»Könnt Ihr Passage zahlen?«, fragt der Kapitän. Tante Droll ist reicher, als man denkt. Womit zahlt sie?', 'Mit gutem Geld oder gar mit Nuggets', ['Mit Biberfellen', 'Gar nicht, sie arbeitet an Bord'],
   '† Tante Droll ist nicht arm.')])

@@ -29,7 +29,7 @@ T[4] = dict(sternzeit=50, schritte=[
  suchbild('Was holt der Kapitän aus seinen Taschen? Tippe alles an.',
   [('Britische Flagge', 30, 30, 9), ('Bibel', 64, 34, 6), ('Knäuel Bindfaden', 20, 56, 6), ('Tinte', 50, 52, 5), ('Federn', 58, 58, 5), ('Logbuch', 76, 56, 7), ('Tabakpakete', 42, 72, 7)],
   [('Musketen an der Wand', 88, 30, 7), ('Brennholz', 80, 80, 8)], '† Gesucht sind die Dinge aus den Taschen – nicht Musketen und Holz.', fehl='Das kommt nicht aus seinen Taschen.'),
- auswahl('Die Flagge bleibt', 'Warum streicht der Kapitän die Flagge nicht, obwohl die Meuterer auf sie zielen?', 'Sie zeigt den Feinden, dass man ihre Kanonade verachtet.',
+ auswahl('Die Flagge bleibt', 'Der Kapitän ist stolz und will den Meuterern keine Schwäche zeigen. Warum streicht er die Flagge nicht, obwohl die Meuterer auf sie zielen?', 'Sie zeigt den Feinden, dass man ihre Kanonade verachtet.',
   ['Er hat vergessen, wie man sie einholt.', 'Ohne Flagge findet Jim nicht zurück.'], '† Der Doktor nennt es Seemannsmut und kluge Politik.')])
 
 T[5] = dict(schritte=[nirgends(brett('Bens Bedingungen: Lege jede Karte auf ihre Tafel. Eine Karte passt nirgends.',

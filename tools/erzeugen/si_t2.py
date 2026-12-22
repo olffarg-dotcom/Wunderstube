@@ -19,7 +19,7 @@ T[3] = dict(sternzeit=30, schritte=[
   [('Der Schwarze Hund (blass, zwei Finger fehlen)', 9, 46, 9)],
   [('Long John an der Krücke', 60, 45, 12), ('Ein Seemann am Tisch', 39, 44, 5), ('Ein Seemann mit Pfeife', 96, 47, 5)],
   '† Gesucht ist ein blasser Mann mit käsigem Gesicht, an dessen linker Hand zwei Finger fehlen.', fehl='Den kennt Jim nicht.'),
- auswahl('Silver lacht Tränen', 'Was hat Silver bei all der Aufregung vergessen?', 'Die Zeche: drei Lagen Rum', ['Seinen Dreispitz', 'Den Zettel des Squire'],
+ auswahl('Silver lacht Tränen', 'Der Gast lief hinaus, ohne zu zahlen. Was hat Silver bei all der Aufregung vergessen?', 'Die Zeche: drei Lagen Rum', ['Seinen Dreispitz', 'Den Zettel des Squire'],
   '† Er hatte geschrien, der Kerl habe seine Zeche nicht bezahlt.')])
 
 T[4] = dict(schritte=[brett('Der Kapitän spricht offen: Lege jede Karte auf ihre Tafel.',
@@ -51,7 +51,7 @@ T[7] = dict(schritte=[
  leiste('Die drei Berge: Ordne sie von Norden nach Süden. Eine Karte ist kein Berg.',
   ['Fockmast-Berg', 'Hauptmast-Berg, genannt das Fernrohr', 'Besanmast-Berg'], ['Skelettinsel'],
   '† Wie die Masten eines Schiffes von vorn nach hinten. Die Skelettinsel ist kein Berg.', schluss='Süden'),
- auswahl('Silvers Enttäuschung', 'Was fehlt auf der Karte, die der Kapitän Silver zeigt?', 'Die roten Kreuze und die handschriftlichen Erläuterungen',
+ auswahl('Silvers Enttäuschung', 'Von Flints Schatz soll niemand etwas merken. Was fehlt auf der Karte, die der Kapitän Silver zeigt?', 'Die roten Kreuze und die handschriftlichen Erläuterungen',
   ['Die Namen der Berge', 'Die Tiefenlotungen'], '† Es ist eine genaue Abschrift, aber ohne das, was den Schatz verrät.')])
 T[7]['schritte'][0]['plaetze'][0]['label'] = 'Norden'
 

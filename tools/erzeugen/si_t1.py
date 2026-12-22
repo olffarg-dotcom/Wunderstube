@@ -60,7 +60,7 @@ T[8] = dict(schritte=[
    ('In der nördlichen Grube', 'silber'), ('Zehn Faden südlich der schwarzen Klippe', 'silber'),
    ('Im Sandhügel', 'waffen'), ('Vom Vorsprung an der Flussmündung', 'waffen')],
   '† Die ersten drei Zeilen gehören zum Hauptschatz, dann kommt das Silber, zuletzt die Waffen.', art=St),
- auswahl('Kriegsrat in der Bibliothek', 'Vor wem hat Doktor Livesey Angst?', 'Vor dem Squire: Er kann seinen Mund nicht halten.',
+ auswahl('Kriegsrat in der Bibliothek', 'Der Schatz muss geheim bleiben. Doktor Livesey sagt einem Mann in der Bibliothek offen ins Gesicht, dass er Angst vor ihm hat. Vor wem?', 'Vor dem Squire: Er kann seinen Mund nicht halten.',
   ['Vor dem Schwarzen Hund: Er kennt das Versteck.', 'Vor Inspektor Dance: Er will die Karte.'], '† Der Doktor sagt es dem Squire ins Gesicht.')])
 
 # Tippflächen nach dem echten Bild s1_06 (Gemini, 14.12.2026)
