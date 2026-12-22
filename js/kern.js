@@ -377,6 +377,7 @@
     abspielen: '<path d="M8 5.5v13L18.5 12Z" fill="currentColor"/>',
     uebersicht: '<path d="M4.5 7h15M4.5 12h15M4.5 17h15"/>',
     vor: '<path d="M4 12h15M13 6l6 6-6 6"/>',
+    personen: '<circle cx="9" cy="8" r="3.4"/><path d="M2.8 19.5c0-3.8 2.6-6 6.2-6s6.2 2.2 6.2 6M15.5 4.9a3.4 3.4 0 0 1 0 6.2M17.6 13.9c2.3.8 3.6 2.8 3.6 5.6"/>',
     griff: '<path d="M4 9l8 6 8-6"/>',
     voriger: '<path d="M18 6v12l-9-6Z" fill="currentColor"/><path d="M6 6v12"/>',
     naechster: '<path d="M6 6v12l9-6Z" fill="currentColor"/><path d="M18 6v12"/>',
@@ -452,6 +453,7 @@
         $('button', { 'aria-label': 'Zur Buchseite', text: '←', onclick: () => window.Regal ? Regal.buchseite(aktivesBuch()) : window.Menue ? Menue.start() : null }),
         $('span'),
         $('span', { class: 'kopf-rechts' },
+          window.Regal ? Regal.registerKnopf(aktivesBuch()) : null,
           window.Hoerbuch ? Hoerbuch.kopfknopf() : null,
           $('button', { 'aria-label': 'Einstellungen', class: 'zahnrad', text: '⚙', onclick: einst }))),
       $('h1', { text: Buecher.aktiv().titel }),
@@ -499,6 +501,7 @@
     const reihe = $('div', { class: 'knopfreihe' },
       symbolKnopf('uebersicht', 'Zur Übersicht', uebersicht),
       vlKnopf(key, text, audio, true),
+      window.Regal ? Regal.registerKnopf(lv.buchId) : null,
       symbolKnopf('vor', knopfText, weiter, 'haupt'));
     const feld = $('div', { class: 'textfeld' }, griff, box, reihe);
     const bildEl = $('div', { class: 'bild', style: `background-image:url('${bild || lv.bild}')`, role: 'img', 'aria-label': lv.bildBeschreibung || '' });

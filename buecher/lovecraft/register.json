@@ -1,0 +1,460 @@
+[
+ {
+  "name": "Francis Thurston",
+  "art": "person",
+  "suche": [
+   "Thurston"
+  ],
+  "text": "Der Erzähler. Er ist der Großneffe und Erbe von Professor Angell, wohnt in Boston und geht dessen Papieren nach.",
+  "sucheOriginal": [
+   "Großonkel"
+  ],
+  "werk": "cthulhu"
+ },
+ {
+  "name": "Professor Angell",
+  "art": "person",
+  "suche": [
+   "Angell"
+  ],
+  "text": "George Gammell Angell, berühmter Professor in Providence und Thurstons Großonkel. Er starb im Winter 1926 auf 1927 nach einem Sturz. Seine Papiere bringen alles ins Rollen.",
+  "werk": "cthulhu"
+ },
+ {
+  "name": "Henry Wilcox",
+  "art": "person",
+  "suche": [
+   "Wilcox"
+  ],
+  "text": "Junger Bildhauer aus Providence. Er brachte dem Professor 1925 ein Tonrelief, das er nach einem Traum geformt hatte.",
+  "sucheOriginal": [
+   "Henry Anthony Wilcox"
+  ],
+  "werk": "cthulhu"
+ },
+ {
+  "name": "Inspektor Legrasse",
+  "art": "person",
+  "suche": [
+   "Legrasse"
+  ],
+  "text": "Polizist aus New Orleans. Er zeigte 1908 den Altertumsforschern in St. Louis eine kleine Steinfigur, die er im Sumpf beschlagnahmt hatte.",
+  "sucheOriginal": [
+   "Raymond Legrasse"
+  ],
+  "werk": "cthulhu"
+ },
+ {
+  "name": "Professor Webb",
+  "art": "person",
+  "suche": [
+   "Webb"
+  ],
+  "text": "Forscher, der auf der Tagung in St. Louis von einer Reise nach Westgrönland erzählt: Dort hatte er ein ähnliches Bild und ein ähnliches Lied gefunden.",
+  "sucheOriginal": [
+   "Channing Webb"
+  ],
+  "werk": "cthulhu"
+ },
+ {
+  "name": "Der alte Castro",
+  "art": "person",
+  "suche": [
+   "Castro"
+  ],
+  "text": "Einer der Gefangenen aus dem Sumpf, sehr alt und nach eigenen Worten weit gereist. Er erzählt am meisten über den Kult.",
+  "werk": "cthulhu"
+ },
+ {
+  "name": "Die Großen Alten",
+  "art": "person",
+  "suche": [
+   "Großen Alten"
+  ],
+  "text": "Die Wesen, die der Kult anbetet. Castro sagt, sie seien lange vor den ersten Menschen von den Sternen gekommen.",
+  "werk": "cthulhu"
+ },
+ {
+  "name": "Cthulhu",
+  "art": "person",
+  "suche": [
+   "der tote Cthulhu"
+  ],
+  "text": "Wesen aus dem Lied des Kults: »In seinem Haus in R'lyeh wartet der tote Cthulhu träumend.«",
+  "werk": "cthulhu"
+ },
+ {
+  "name": "Gustaf Johansen",
+  "art": "person",
+  "suche": [
+   "Johansen"
+  ],
+  "text": "Norweger, Zweiter Steuermann des Schoners Emma aus Auckland. Thurston liest von ihm in einer alten Zeitung: Er wurde auf dem Schiff Alert gefunden, eine Figur in den Händen.",
+  "werk": "cthulhu"
+ },
+ {
+  "name": "Briden",
+  "art": "person",
+  "suche": [
+   "Briden"
+  ],
+  "text": "Seemann von der Emma, einer von Johansens Leuten.",
+  "werk": "cthulhu"
+ },
+ {
+  "name": "Providence",
+  "art": "ort",
+  "suche": [
+   "Providence"
+  ],
+  "text": "Stadt, in der Professor Angell und der Bildhauer Wilcox lebten.",
+  "werk": "cthulhu"
+ },
+ {
+  "name": "R'lyeh",
+  "art": "ort",
+  "suche": [
+   "steinernen Stadt R'lyeh"
+  ],
+  "text": "Steinerne Stadt der Großen Alten. Castro erzählt, sie liege tief im Meer.",
+  "sucheOriginal": [
+   "Stadt R'lyeh"
+  ],
+  "werk": "cthulhu"
+ },
+ {
+  "name": "Emma und Alert",
+  "art": "ort",
+  "suche": [
+   "Alert"
+  ],
+  "text": "Zwei Schiffe aus dem Zeitungsbericht: Die Emma war Johansens Schoner. Auf der Alert, einer bewaffneten Jacht aus Dunedin, wurde er gefunden.",
+  "werk": "cthulhu"
+ },
+ {
+  "name": "Der Landvermesser",
+  "art": "person",
+  "suche": [
+   "Landvermesser"
+  ],
+  "text": "Der Erzähler, aus Boston. Er vermisst das Tal westlich von Arkham für einen neuen Stausee.",
+  "sucheOriginal": [
+   "Stausee"
+  ],
+  "werk": "farbe"
+ },
+ {
+  "name": "Ammi Pierce",
+  "art": "person",
+  "suche": [
+   "Ammi"
+  ],
+  "text": "Alter Mann aus der Gegend, Freund von Nahum Gardner. Er erzählt dem Landvermesser, was geschah.",
+  "werk": "farbe"
+ },
+ {
+  "name": "Nahum Gardner",
+  "art": "person",
+  "suche": [
+   "Nahum"
+  ],
+  "text": "Bauer im Tal, Ammis Freund. Auf seinem Hof fiel 1882 der Stein vom Himmel.",
+  "werk": "farbe"
+ },
+ {
+  "name": "Nabby Gardner",
+  "art": "person",
+  "suche": [
+   "Nabby"
+  ],
+  "text": "Nahums Frau.",
+  "sucheOriginal": [
+   "Mrs. Gardner",
+   "Nabby",
+   "Frau Gardner"
+  ],
+  "werk": "farbe"
+ },
+ {
+  "name": "Thaddeus, Zenas und Merwin",
+  "art": "person",
+  "suche": [
+   "Thaddeus"
+  ],
+  "text": "Die drei Söhne von Nahum und Nabby Gardner.",
+  "sucheOriginal": [
+   "Thaddeus",
+   "Zenas",
+   "Merwin"
+  ],
+  "werk": "farbe"
+ },
+ {
+  "name": "Die Professoren",
+  "art": "person",
+  "suche": [
+   "Professoren"
+  ],
+  "text": "Drei Gelehrte der Universität in Arkham, die den Stein untersuchen.",
+  "sucheOriginal": [
+   "drei Professoren"
+  ],
+  "werk": "farbe"
+ },
+ {
+  "name": "Arkham",
+  "art": "ort",
+  "suche": [
+   "Arkham"
+  ],
+  "text": "Stadt in der Nähe des Tals, mit einer Universität.",
+  "werk": "farbe"
+ },
+ {
+  "name": "Die versengte Heide",
+  "art": "ort",
+  "suche": [
+   "versengte Heide"
+  ],
+  "text": "Graue Fläche im Tal, auf der nichts wächst.",
+  "sucheOriginal": [
+   "versengte Heide",
+   "versengten Heide"
+  ],
+  "werk": "farbe"
+ },
+ {
+  "name": "Der alte Whateley",
+  "art": "person",
+  "suche": [
+   "Whateley"
+  ],
+  "text": "Großvater von Wilbur. Er lebt mit seiner Tochter auf einem Hof am Hang; die Leute nennen ihn einen Hexer.",
+  "sucheOriginal": [
+   "alten Whateley",
+   "alte Whateley"
+  ],
+  "werk": "dunwich"
+ },
+ {
+  "name": "Lavinia Whateley",
+  "art": "person",
+  "suche": [
+   "Lavinia"
+  ],
+  "text": "Tochter des alten Whateley und Mutter von Wilbur.",
+  "werk": "dunwich"
+ },
+ {
+  "name": "Wilbur Whateley",
+  "art": "person",
+  "suche": [
+   "Wilbur"
+  ],
+  "text": "Lavinias Sohn, geboren am 2. Februar 1913. Er wächst viel schneller als andere Kinder. Wer sein Vater ist, weiß keiner.",
+  "werk": "dunwich"
+ },
+ {
+  "name": "Dr. Armitage",
+  "art": "person",
+  "suche": [
+   "Armitage"
+  ],
+  "text": "Bibliothekar der Universität in Arkham, die das Necronomicon besitzt.",
+  "werk": "dunwich"
+ },
+ {
+  "name": "Professor Rice und Dr. Morgan",
+  "art": "person",
+  "suche": [
+   "Rice"
+  ],
+  "text": "Zwei Freunde von Dr. Armitage in Arkham.",
+  "werk": "dunwich"
+ },
+ {
+  "name": "Familie Frye",
+  "art": "person",
+  "suche": [
+   "Frye"
+  ],
+  "text": "Ihr Hof liegt in der Nähe der Schlucht Cold Spring Glen.",
+  "werk": "dunwich"
+ },
+ {
+  "name": "Zebulon Whateley",
+  "art": "person",
+  "suche": [
+   "Zebulon"
+  ],
+  "text": "Alter Mann aus Dunwich, der die Überlieferungen der Gegend noch kennt.",
+  "werk": "dunwich"
+ },
+ {
+  "name": "Curtis Whateley",
+  "art": "person",
+  "suche": [
+   "Curtis Whateley"
+  ],
+  "text": "Ein Mann aus Dunwich, aus der Verwandtschaft der Whateleys.",
+  "werk": "dunwich"
+ },
+ {
+  "name": "Dunwich",
+  "art": "ort",
+  "suche": [
+   "Dunwich"
+  ],
+  "text": "Abgelegenes, verfallenes Dorf in Massachusetts zwischen runden Hügeln.",
+  "sucheOriginal": [
+   "Dunwich"
+  ],
+  "werk": "dunwich"
+ },
+ {
+  "name": "Sentinel Hill",
+  "art": "ort",
+  "suche": [
+   "Sentinel Hill"
+  ],
+  "text": "Hügel bei Dunwich mit Steinsäulen und einem Altarstein.",
+  "werk": "dunwich"
+ },
+ {
+  "name": "Cold Spring Glen",
+  "art": "ort",
+  "suche": [
+   "Cold Spring Glen"
+  ],
+  "text": "Tiefe Schlucht bei Dunwich.",
+  "werk": "dunwich"
+ },
+ {
+  "name": "Arkham",
+  "art": "ort",
+  "suche": [
+   "nach Arkham"
+  ],
+  "text": "Universitätsstadt. In ihrer Bibliothek liegt das Necronomicon.",
+  "sucheOriginal": [
+   "Universität in Arkham"
+  ],
+  "werk": "dunwich"
+ },
+ {
+  "name": "Der Reisende",
+  "art": "person",
+  "suche": [
+   "Reisender"
+  ],
+  "text": "Der Erzähler, ein junger Mann auf Rundreise. Er will nach Arkham, woher die Familie seiner Mutter kommt.",
+  "sucheOriginal": [
+   "Neuengland"
+  ],
+  "werk": "innsmouth"
+ },
+ {
+  "name": "Der Mann am Schalter",
+  "art": "person",
+  "suche": [
+   "am Schalter"
+  ],
+  "text": "Bahnangestellter in Newburyport. Er nennt dem Reisenden den billigen Bus und erzählt, was man über Innsmouth redet.",
+  "sucheOriginal": [
+   "Schalterbeamte",
+   "am Schalter",
+   "Fahrkarten"
+  ],
+  "werk": "innsmouth"
+ },
+ {
+  "name": "Anna Tilton",
+  "art": "person",
+  "suche": [
+   "Tilton"
+  ],
+  "text": "Kuratorin der Historischen Gesellschaft in Newburyport. Sie zeigt dem Reisenden das Diadem.",
+  "werk": "innsmouth"
+ },
+ {
+  "name": "Joe Sargent",
+  "art": "person",
+  "suche": [
+   "Sargent"
+  ],
+  "text": "Fahrer des Busses nach Innsmouth.",
+  "werk": "innsmouth"
+ },
+ {
+  "name": "Der Ladenjunge",
+  "art": "person",
+  "suche": [
+   "siebzehn"
+  ],
+  "text": "Arbeitet im Lebensmittelladen in Innsmouth, stammt aber nicht von dort. Er zeichnet dem Reisenden einen Stadtplan.",
+  "werk": "innsmouth"
+ },
+ {
+  "name": "Zadok Allen",
+  "art": "person",
+  "suche": [
+   "Zadok"
+  ],
+  "text": "96 Jahre alter Trinker aus Innsmouth, der als Einziger über früher redet.",
+  "werk": "innsmouth"
+ },
+ {
+  "name": "Kapitän Obed Marsh",
+  "art": "person",
+  "suche": [
+   "Obed"
+  ],
+  "text": "Seefahrer aus Innsmouth, der früher in die Südsee fuhr.",
+  "werk": "innsmouth"
+ },
+ {
+  "name": "Walakea",
+  "art": "person",
+  "suche": [
+   "Walakea"
+  ],
+  "text": "Häuptling auf einer Südseeinsel, mit dem Kapitän Obed zu tun hatte.",
+  "werk": "innsmouth"
+ },
+ {
+  "name": "Innsmouth",
+  "art": "ort",
+  "suche": [
+   "Innsmouth"
+  ],
+  "text": "Verfallene Hafenstadt, die von den Nachbarn gemieden wird.",
+  "werk": "innsmouth"
+ },
+ {
+  "name": "Newburyport",
+  "art": "ort",
+  "suche": [
+   "Newburyport"
+  ],
+  "text": "Stadt, in der die Fahrt des Reisenden nach Innsmouth beginnt.",
+  "werk": "innsmouth"
+ },
+ {
+  "name": "Teufelsriff",
+  "art": "ort",
+  "suche": [
+   "Teufelsriff"
+  ],
+  "text": "Schwarzes Riff im Meer vor Innsmouth.",
+  "werk": "innsmouth"
+ },
+ {
+  "name": "Gilman House",
+  "art": "ort",
+  "suche": [
+   "Gilman House"
+  ],
+  "text": "Das Hotel in Innsmouth.",
+  "werk": "innsmouth"
+ }
+]

@@ -21,7 +21,10 @@
   "suche": [
    "Ned Land"
   ],
-  "text": "Kanadischer Harpunier, der König seines Fachs."
+  "text": "Kanadischer Harpunier, der König seines Fachs.",
+  "sucheOriginal": [
+   "Ned-Land"
+  ]
  },
  {
   "name": "Kommandant Farragut",
@@ -86,6 +89,10 @@
    "Roten Meer",
    "Rote Meer"
   ],
-  "text": "Schmales Meer zwischen Afrika und Arabien."
+  "text": "Schmales Meer zwischen Afrika und Arabien.",
+  "sucheOriginal": [
+   "Rothe Meer",
+   "Rothen Meer"
+  ]
  }
 ]

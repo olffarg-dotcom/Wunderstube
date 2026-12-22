@@ -442,7 +442,7 @@
           $('span', { text: '🎧 Hörbuch' }), $('span', { class: 'klein', text: !geloest ? 'erst ein Abschnitt lesen' : hSpiel ? `zuletzt: ${hSpiel.label || ''}` : 'so weit gespielt' })),
         w.original ? $('button', { class: origFrei ? '' : 'gesperrt', onclick: () => (origFrei && hOrig ? hoeren({ art: 'original', id, w, p: hOrig }) : Hoerbuch.auswahl('original')) },
           $('span', { text: (origFrei ? '' : '🔒 ') + 'Originalhörbuch' }), $('span', { class: 'klein', text: !origFrei ? 'noch nicht freigeschaltet' : hOrig ? `zuletzt: ${hOrig.label || ''}` : 'der ganze Buchtext' })) : null,
-        (w.register || []).length ? $('button', { class: 'bs-breit', onclick: () => register(w) },
+        (w.register || []).length ? $('button', { class: 'bs-breit', onclick: () => register(id) },
           $('span', { text: '👥 Personen & Orte' }), $('span', { class: 'klein', text: 'wer war das noch?' })) : null,
         (window.AUTOREN || {})[w.autorId] ? $('button', { class: 'bs-breit', onclick: () => autor(w.autorId) },
           $('span', { text: '✒ Über den Autor' }), $('span', { class: 'klein', text: AUTOREN[w.autorId].leben })) : null,
@@ -450,18 +450,26 @@
           $('span', { text: '🏛 Kabinett' }), $('span', { class: 'klein', text: w.autor })) : null)));
   }
 
-  // Personen- und Ortsregister: ein Eintrag erscheint erst, wenn man das Level erreicht hat, in dem er vorkommt (kein Vorgriff)
-  function register(w) {
+  // Personen- und Ortsregister: ein Eintrag erscheint erst, wenn man das Level erreicht hat, in dem er vorkommt, oder wenn das
+  // Original-Hörbuch an der Stelle vorbei ist (kein Vorgriff). Auch aus Szene, Kapitelübersicht und Hörbuch-Spieler;
+  // zu(): läuft nach dem Schließen.
+  function register(buchId, zu) {
+    const w = Buecher.get(buchId), pos = (K.stand().hoerPos || {})['original:' + buchId];
+    const teile = (w.original || []).flatMap(k => k.teile), hier = pos ? teile.indexOf(pos.pos) : -1;
+    const gehoert = h => { if (!h || hier < 0) return false; const n = teile.indexOf(h[0]);
+      return n < 0 ? !!w.fortsetzung : n < hier || (n === hier && h[1] < (pos.zeichen || 0)); }; // nicht in diesem Band = Band davor
+    const schliessen = () => { o.remove(); if (zu) zu(); };
     const st = K.stand(), lv = Buecher.alle().flatMap(x => x.levels);
     const erreicht = ab => { const i = lv.findIndex(l => l.id === ab); return i >= 0 && ((st.sterne[ab] || 0) > 0 || i === 0 || lv[i].level === 1 && lv[i].kapitel === 1 || (st.sterne[lv[i - 1].id] || 0) > 0); };
-    const da = w.register.filter(e => erreicht(e.ab)), fehlt = w.register.length - da.length;
+    const da = w.register.filter(e => erreicht(e.ab) || gehoert(e.hoer)), fehlt = w.register.filter(e => e.ab || pos).length - da.length;
     const gruppe = (art, titel) => { const l = da.filter(e => e.art === art); return l.length ? [$('h3', { text: titel }), ...l.map(e => $('div', { class: 'reg-eintrag' }, $('b', { text: e.name }), $('p', { text: e.text })))] : null; };
     const o = $('div', { class: 'overlay', role: 'dialog', 'aria-label': 'Personen und Orte' },
       $('div', { class: 'karton register' }, $('h2', { text: 'Personen & Orte' }), $('p', { class: 'hinweis-klein', text: w.titel }),
         ...(gruppe('person', 'Personen') || []), ...(gruppe('ort', 'Orte und Schiffe') || []),
         da.length ? null : $('p', { text: 'Noch niemand – beginne zu lesen.' }),
         fehlt ? $('p', { class: 'hinweis-klein', text: `${fehlt} weitere Einträge erscheinen, sobald sie in der Geschichte vorkommen.` }) : null,
-        $('button', { class: 'haupt', text: 'Schließen', onclick: () => o.remove() })));
+        $('button', { class: 'haupt', text: 'Schließen', onclick: schliessen })));
+    o.addEventListener('click', e => { if (e.target === o) schliessen(); });
     document.getElementById('spiel').append(o);
   }
 
@@ -475,5 +483,9 @@
     document.getElementById('spiel').append(o);
   }
 
-  window.Regal = { start, buchseite, autor, _regal: regal };
+  // Symbolknopf „Personen & Orte“ für andere Seiten (ohne Liste kein Knopf)
+  const hatRegister = buchId => ((Buecher.get(buchId) || {}).register || []).length > 0;
+  const registerKnopf = (buchId, los) => hatRegister(buchId) ? Spiel.hilfen.symbolKnopf('personen', 'Personen und Orte', los || (() => register(buchId))) : null;
+
+  window.Regal = { start, buchseite, autor, register, registerKnopf, _regal: regal };
 })();

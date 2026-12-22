@@ -1,0 +1,233 @@
+[
+ {
+  "name": "Tom Sawyer",
+  "art": "person",
+  "suche": [
+   "Tom Sawyer"
+  ],
+  "text": "Die Hauptfigur. Er wohnt bei seiner Tante Polly und hat immer einen Streich im Kopf.",
+  "sucheOriginal": [
+   "Tom"
+  ]
+ },
+ {
+  "name": "Tante Polly",
+  "art": "person",
+  "suche": [
+   "Tante Polly"
+  ],
+  "text": "Toms Tante, bei der er lebt. Sie ist streng, hat ihn aber sehr lieb.",
+  "sucheOriginal": [
+   "Polly",
+   "Tante"
+  ]
+ },
+ {
+  "name": "Sid",
+  "art": "person",
+  "suche": [
+   "Sid"
+  ],
+  "text": "Toms Halbbruder, ein Musterjunge, der ihn gern verpetzt."
+ },
+ {
+  "name": "Mary",
+  "art": "person",
+  "suche": [
+   "Mary"
+  ],
+  "text": "Tante Pollys Nichte. Sie wohnt mit im Haus und ist geduldig mit Tom."
+ },
+ {
+  "name": "Jim",
+  "art": "person",
+  "suche": [
+   "Jim"
+  ],
+  "text": "Der Junge, der in Tante Pollys Haushalt mitarbeitet."
+ },
+ {
+  "name": "Ben Rogers",
+  "art": "person",
+  "suche": [
+   "Ben Rogers"
+  ],
+  "text": "Der größte Spötter unter den Jungen der Stadt."
+ },
+ {
+  "name": "Joe Harper",
+  "art": "person",
+  "suche": [
+   "Joe Harper"
+  ],
+  "text": "Toms bester Freund.",
+  "sucheOriginal": [
+   "Joe Harper",
+   "Harper"
+  ]
+ },
+ {
+  "name": "Becky Thatcher",
+  "art": "person",
+  "suche": [
+   "Becky Thatcher"
+  ],
+  "text": "Das Mädchen mit den blauen Augen und den gelben Zöpfen, in das Tom sich verliebt. Tochter des Kreisrichters Thatcher.",
+  "sucheOriginal": [
+   "Becky"
+  ]
+ },
+ {
+  "name": "Kreisrichter Thatcher",
+  "art": "person",
+  "suche": [
+   "Kreisrichter"
+  ],
+  "text": "Hoch angesehener Richter. Das Mädchen mit den gelben Zöpfen ist seine Tochter.",
+  "sucheOriginal": [
+   "Kreisrichter Thatcher"
+  ]
+ },
+ {
+  "name": "Huckleberry Finn",
+  "art": "person",
+  "suche": [
+   "Huck"
+  ],
+  "text": "Junge ohne richtiges Zuhause. Er muss nie zur Schule, schläft in Fässern und wird von allen Jungen beneidet.",
+  "sucheOriginal": [
+   "Huckleberry"
+  ]
+ },
+ {
+  "name": "Anny Lorenz",
+  "art": "person",
+  "suche": [
+   "Anny"
+  ],
+  "text": "Ein Mädchen aus dem Städtchen, für das Tom früher schwärmte.",
+  "sucheOriginal": [
+   "Lorenz",
+   "Anny",
+   "Amy"
+  ]
+ },
+ {
+  "name": "Der Lehrer",
+  "art": "person",
+  "suche": [
+   "Der Lehrer schreckt"
+  ],
+  "text": "Strenger Schulmeister von Tom und Becky.",
+  "sucheOriginal": [
+   "Rohrsessel"
+  ]
+ },
+ {
+  "name": "Muff Potter",
+  "art": "person",
+  "suche": [
+   "Muff Potter"
+  ],
+  "text": "Ein Trinker aus der Stadt.",
+  "sucheOriginal": [
+   "Muff Potter",
+   "Potter"
+  ]
+ },
+ {
+  "name": "Indianer-Joe",
+  "art": "person",
+  "suche": [
+   "Indianer-Joe"
+  ],
+  "text": "Ein rachsüchtiger Mann, vor dem sich alle fürchten.",
+  "sucheOriginal": [
+   "Indianer-Joe",
+   "Indianer Joe",
+   "Indianerjoe"
+  ]
+ },
+ {
+  "name": "Doktor Robinson",
+  "art": "person",
+  "suche": [
+   "Robinson"
+  ],
+  "text": "Junger Arzt der Stadt."
+ },
+ {
+  "name": "Alfred Tempel",
+  "art": "person",
+  "suche": [
+   "Alfred"
+  ],
+  "text": "Ein Junge aus Toms Schule, immer gut angezogen."
+ },
+ {
+  "name": "Herr Jones",
+  "art": "person",
+  "suche": [
+   "Herr Jones"
+  ],
+  "text": "Alter Mann, der mit zwei kräftigen Söhnen am Berg wohnt. Im Original-Hörbuch heißt er meist „der alte Walliser“.",
+  "sucheOriginal": [
+   "Walliser"
+  ]
+ },
+ {
+  "name": "Witwe Douglas",
+  "art": "person",
+  "suche": [
+   "Witwe Douglas"
+  ],
+  "text": "Freundliche Witwe mit einem Haus oben am Berg.",
+  "sucheOriginal": [
+   "Douglas"
+  ]
+ },
+ {
+  "name": "St. Petersburg",
+  "art": "ort",
+  "suche": [
+   "St. Petersburg"
+  ],
+  "text": "Armes Städtchen am Mississippi, in dem Tom wohnt.",
+  "sucheOriginal": [
+   "Petersburg"
+  ]
+ },
+ {
+  "name": "Jackson-Insel",
+  "art": "ort",
+  "suche": [
+   "Jackson-Insel"
+  ],
+  "text": "Lange, schmale, unbewohnte Insel im Mississippi.",
+  "sucheOriginal": [
+   "Jackson"
+  ]
+ },
+ {
+  "name": "Das Spukhaus",
+  "art": "ort",
+  "suche": [
+   "Spukhaus"
+  ],
+  "text": "Verlassenes, halb verfallenes Haus im Tal.",
+  "sucheOriginal": [
+   "Gespensterhaus"
+  ]
+ },
+ {
+  "name": "Die Höhle",
+  "art": "ort",
+  "suche": [
+   "zur Höhle"
+  ],
+  "text": "Riesiges Gewirr aus Gängen im Berg am Fluss. Niemand kennt sie ganz.",
+  "sucheOriginal": [
+   "zur Höhle"
+  ]
+ }
+]
