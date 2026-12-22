@@ -56,7 +56,7 @@ button.haupt { background: var(--haupt-bg); color: var(--haupt-fg); font-weight:
 .textfeld .haupt { text-shadow: none; }
 .textfeld h2 { margin: 0 0 6px; font-size: 1.15rem; }
 .textfeld .quelle { font-size: .8rem; color: var(--schrift-hell); margin-bottom: 8px; }
-.knopfreihe { display: flex; gap: 8px; padding: 10px 16px calc(14px + env(safe-area-inset-bottom)); justify-content: space-between; }
+.knopfreihe { display: flex; gap: 8px; padding: 10px 16px 14px; justify-content: space-between; }
 .knopfreihe button { min-width: 64px; }
 .symbol { display: block; width: 26px; height: 26px; margin: 0 auto; }
 .logbuch { margin-top: 12px; padding: 10px; border: 1px solid var(--rand-hell); background: var(--flaeche2); font-size: .95rem; }
@@ -369,22 +369,15 @@ button.link { background: none; border: 0; padding: 0 .2em; font: inherit; text-
 @keyframes hb-fahrt-links { from { transform: scale(1.12) translate(1.5%, 1%); } to { transform: scale(1); } }
 .hoerbuch.pausiert .hb-bild.zoom { animation-play-state: paused; }
 @media (prefers-reduced-motion: reduce) { .hb-bild.zoom { animation: none; } .hb-bild { transition: none; } }
-.hb-oben { position: relative; z-index: 2; display: flex; align-items: center; gap: 10px; padding: 8px; background: linear-gradient(rgba(0,0,0,.6), transparent); }
-.hb-oben button, .hb-knoepfe button { background: rgba(0,0,0,.35); color: #f4ead2; border-color: rgba(244,234,210,.5); }
+.hb-oben { position: relative; z-index: 2; display: flex; align-items: center; gap: 10px; padding: calc(8px + env(safe-area-inset-top)) 8px 8px; background: linear-gradient(rgba(0,0,0,.6), transparent); }
+.hb-oben button { background: rgba(0,0,0,.35); color: #f4ead2; border-color: rgba(244,234,210,.5); }
 .hb-stand { font-size: .85rem; opacity: .85; }
-.hb-unten { position: absolute; left: 0; right: 0; bottom: 0; z-index: 2; padding: 40px 14px calc(10px + env(safe-area-inset-bottom)); background: linear-gradient(transparent, rgba(0,0,0,.82) 30%); }
+.hoerbuch .textfeld { z-index: 2; }
 .hb-titel { font-weight: bold; color: #e6c66a; margin-bottom: 4px; }
-.hb-text { max-height: 30vh; overflow-y: auto; line-height: 1.5; font-size: 1.02rem; }
-.hb-satz { opacity: .55; transition: opacity .4s; }
-.hb-satz.jetzt { opacity: 1; }
-.hoerbuch[data-text="aus"] .hb-text, .hoerbuch[data-text="aus"] .hb-titel { display: none; }
-.hoerbuch[data-text="untertitel"] .hb-satz:not(.jetzt) { display: none; }
-.hoerbuch[data-text="untertitel"] .hb-text { font-size: 1.15rem; min-height: 4.5em; }
-.hb-knoepfe { display: flex; justify-content: center; gap: 14px; margin-top: 10px; }
-.hb-knoepfe .hb-gross { min-width: 64px; font-size: 1.2rem; }
-.hb-knoepfe .hb-klein { font-size: .9rem; }
+.hoerbuch .hb-knoepfe { justify-content: center; gap: 8px; padding: 10px 10px calc(14px + env(safe-area-inset-bottom)); }
+.hoerbuch .hb-knoepfe button { flex: 0 1 64px; min-width: 48px; padding: 6px 4px; }
 .hoerbuch.kapitelkarte .hb-titel { font-size: 1.5rem; text-align: center; font-family: Georgia, serif; }
-.hoerbuch.kapitelkarte .hb-text { text-align: center; }
+.hoerbuch.kapitelkarte .vl-text { text-align: center; }
 .anleitung { margin: 4px 0 6px; padding-left: 22px; font-size: .9rem; line-height: 1.4; }
 .anleitung li { margin: 3px 0; }
 
@@ -473,8 +466,6 @@ html[data-bewegung="wenig"] *, html[data-bewegung="wenig"] *::before, html[data-
 .hb-balken { height: 3px; background: rgba(244,234,210,.25); border-radius: 2px; margin-top: 4px; overflow: hidden; }
 .hb-balken-innen { height: 100%; width: 0; background: #f4ead2; transition: width .4s; }
 .hb-stand-box { flex: 1; min-width: 0; }
-.hb-knoepfe { gap: 8px; flex-wrap: nowrap; }
-.hb-knoepfe button { padding-left: .55rem; padding-right: .55rem; }
 /* Einstellungen: Abschnitte und Bücher im Speicherplatz aufklappbar */
 details.einst-sek > summary { list-style: none; cursor: pointer; display: flex; align-items: center; justify-content: space-between; min-height: 44px; }
 details.einst-sek > summary::-webkit-details-marker, details.speicher-buch > summary::-webkit-details-marker { display: none; }

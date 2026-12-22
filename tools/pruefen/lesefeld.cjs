@@ -69,6 +69,21 @@ const ok = (n, w) => { if (!w) schlecht++; console.log((w ? '✓ ' : '✗ ') + n
   ok('… vom Zettel gestartet: läuft in derselben Leiste', e.an && e.leiste === nid);
   await p.evaluate(() => { document.querySelector('.vl-leiste.vl-an [aria-label="Vorlesen beenden"]').click(); Zeitvertreib.sammlung(); }); await p.waitForTimeout(300);
   ok('Fabelbuch steht über den Spielen', await p.evaluate(() => document.querySelector('.ws-fabelknopf').getBoundingClientRect().bottom <= document.querySelector('.zv-kacheln').getBoundingClientRect().top)); await foto('7-wunderstube');
+  // Hörbuch-Spieler: dasselbe Feld (erst Spiel-Hörbuch, dann Original)
+  const kopfUnten = () => p.evaluate(() => document.querySelector('.hb-oben').getBoundingClientRect().bottom);
+  for (const art of ['spiel', 'original']) {
+    await p.evaluate(a => { Einst.setzen('textHoehe', .4); const l = Spiel.levels()[0]; return a === 'spiel' ? Hoerbuch.abspielen(l) : Hoerbuch.original(Buecher.aktiv(), Buecher.aktiv().original[0].id); }, art);
+    await p.waitForTimeout(500); if (art === 'spiel') await p.tap('[aria-label="Nächster Abschnitt"]'); await p.waitForTimeout(1200); await foto('11-hoerbuch-' + art);
+    ok(`Hörbuch (${art}): nur Symbole, kein „Aa“`, await p.evaluate(() => [...document.querySelectorAll('.hoerbuch .knopfreihe button')].every(k => k.querySelector('svg') && !/Aa/.test(k.textContent) && k.getAttribute('aria-label') && k.getBoundingClientRect().right <= innerWidth)));
+    await ziehen(5); m = await mass(); ok(`… ganz oben, Kopfleiste bleibt frei (${m.feldOben | 0})`, m.feldOben >= await kopfUnten() - 1 && m.feldOben < await kopfUnten() + m.zeile);
+    await ziehen(795); ok('… ganz unten: nur Bild', (await mass()).hoch === 0); await p.tap('.griff'); await p.waitForTimeout(350);
+    const f = await p.locator('.griff').boundingBox(), h = (await mass()).hoch; await ziehen(f.y + f.height / 2 + h - 50); m = await mass(); ok('… zwei Zeilen', Math.abs(m.hoch - 2 * m.zeile) < 1.5);
+    alle = true; still = true; for (const a of [.1, .3, .55, .8]) { await springe(a); alle = await satzSichtbar('.textfeld') && alle; still = Math.abs((await mass()).feldOben - m.feldOben) < 1 && still; }
+    ok('… gesprochene Stelle sichtbar, Feld springt nicht', alle && still); await foto('12-hoerbuch-zwei-' + art);
+    await p.tap('.hb-tempo-knopf'); await p.waitForTimeout(350); const q = await mass(); ok('… Tempo-Leiste passt', q.unten <= 801 && Math.abs(q.hoch - m.hoch) < 1.5); await p.tap('.hb-tempo-knopf');
+    await p.tap('.hb-mini-knopf'); await p.waitForTimeout(300); if (art === 'spiel') await foto('13-mini'); await p.tap('.hb-mini-auf'); await p.waitForTimeout(400); ok('… nach Mini-Player gleiche Höhe', Math.abs((await mass()).hoch - m.hoch) < 1.5);
+    await p.tap('[aria-label="Hörbuch schließen"]'); await p.waitForTimeout(200);
+  }
   ok('keine Skriptfehler ' + fehler, !fehler.length);
   await b.close(); srv.close(); process.exit(schlecht ? 1 : 0);
 })().catch(e => { console.error(e); process.exit(1); });
