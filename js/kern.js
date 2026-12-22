@@ -334,24 +334,25 @@
   // das Feld, wandert der Ausschnitt mit. Rollt der Leser selbst, hält das Mitlaufen einige Sekunden still.
   const FOLGEN_PAUSE = 4000, KLEINES_FELD = 7; // ms; Zeilen
   function vlFolgen(sofort) {
-    if (!wurzel || !vl.key) return;
-    wurzel.querySelectorAll('.vl-an .vl-satz.jetzt').forEach(s => {
-      const box = s.closest('.vl-rollen');
-      if (!box || !box.clientHeight || Date.now() < (box._frei || 0)) return;
-      const zeile = parseFloat(getComputedStyle(s).lineHeight) || 24, hoch = box.clientHeight;
-      const oben = s.getBoundingClientRect().top - box.getBoundingClientRect().top + box.scrollTop, satzHoch = s.getBoundingClientRect().height;
-      let ziel;
-      if (satzHoch > hoch + 2) ziel = oben + Math.max(0, Math.min(satzHoch - hoch, Math.round((vl.anteil * satzHoch - hoch / 2) / zeile) * zeile));
-      else if (hoch < zeile * KLEINES_FELD) ziel = oben;
-      else if (oben < box.scrollTop || oben + satzHoch > box.scrollTop + hoch) ziel = oben - hoch / 4;
-      else return;
-      ziel = Math.round(Math.max(0, Math.min(ziel, box.scrollHeight - hoch)));
-      if (Math.abs(box.scrollTop - ziel) < 3) return;
-      const ruhig = sofort || document.documentElement.dataset.bewegung === 'wenig';
-      if (!ruhig && box._ziel === ziel && Date.now() - box._seit < 800) return; // sanftes Rollen dorthin läuft schon
-      box._ziel = ziel; box._seit = Date.now();
-      box.scrollTo({ top: ziel, behavior: ruhig ? 'auto' : 'smooth' });
-    });
+    if (wurzel && vl.key) wurzel.querySelectorAll('[data-vl].vl-an .vl-satz.jetzt').forEach(s => satzFolgen(s, vl.anteil, sofort));
+  }
+  // s = Satz-Element, anteil = wie weit im Satz (0–1); auch für das Hörbuch (js/hoerbuch.js)
+  function satzFolgen(s, anteil, sofort) {
+    const box = s.closest('.vl-rollen');
+    if (!box || !box.clientHeight || Date.now() < (box._frei || 0)) return;
+    const zeile = parseFloat(getComputedStyle(s).lineHeight) || 24, hoch = box.clientHeight;
+    const oben = s.getBoundingClientRect().top - box.getBoundingClientRect().top + box.scrollTop, satzHoch = s.getBoundingClientRect().height;
+    let ziel;
+    if (satzHoch > hoch + 2) ziel = oben + Math.max(0, Math.min(satzHoch - hoch, Math.round((anteil * satzHoch - hoch / 2) / zeile) * zeile));
+    else if (hoch < zeile * KLEINES_FELD) ziel = oben;
+    else if (oben < box.scrollTop || oben + satzHoch > box.scrollTop + hoch) ziel = oben - hoch / 4;
+    else return;
+    ziel = Math.round(Math.max(0, Math.min(ziel, box.scrollHeight - hoch)));
+    if (Math.abs(box.scrollTop - ziel) < 3) return;
+    const ruhig = sofort || document.documentElement.dataset.bewegung === 'wenig';
+    if (!ruhig && box._ziel === ziel && Date.now() - box._seit < 800) return; // sanftes Rollen dorthin läuft schon
+    box._ziel = ziel; box._seit = Date.now();
+    box.scrollTo({ top: ziel, behavior: ruhig ? 'auto' : 'smooth' });
   }
   // Alle sichtbaren Behälter, Knöpfe und Leisten auf den Stand bringen; rollen = aktuellen Satz ins Bild holen
   function vlAnzeigen(rollen) {
@@ -376,7 +377,11 @@
     abspielen: '<path d="M8 5.5v13L18.5 12Z" fill="currentColor"/>',
     uebersicht: '<path d="M4.5 7h15M4.5 12h15M4.5 17h15"/>',
     vor: '<path d="M4 12h15M13 6l6 6-6 6"/>',
-    griff: '<path d="M4 9l8 6 8-6"/>'
+    griff: '<path d="M4 9l8 6 8-6"/>',
+    voriger: '<path d="M18 6v12l-9-6Z" fill="currentColor"/><path d="M6 6v12"/>',
+    naechster: '<path d="M6 6v12l9-6Z" fill="currentColor"/><path d="M18 6v12"/>',
+    zurueck15: '<path d="M5.2 7.6A9 9 0 1 1 3 13M5 3v5h5"/><text x="12" y="16" text-anchor="middle" font-size="8.5" font-weight="bold" font-family="sans-serif" fill="currentColor" stroke="none">15</text>',
+    vor15: '<path d="M18.8 7.6A9 9 0 1 0 21 13M19 3v5h-5"/><text x="12" y="16" text-anchor="middle" font-size="8.5" font-weight="bold" font-family="sans-serif" fill="currentColor" stroke="none">15</text>'
   };
   const symbol = name => `<svg class="symbol" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">${SYMBOLE[name]}</svg>`;
   function symbolKnopf(name, beschriftung, onclick, klasse) {
@@ -490,7 +495,7 @@
       quelle ? $('div', { class: 'quelle', text: quelle }) : null,
       $('div', { class: 'vl-text', 'data-vl': key }, satzAbsaetze(text)),
       extra ? $('div', { class: 'vl-extra' }, extra) : null);
-    const griff = symbolKnopf('griff', 'Text ein- oder ausblenden', null, 'griff'); griff.removeAttribute('title');
+    const griff = griffKnopf();
     const reihe = $('div', { class: 'knopfreihe' },
       symbolKnopf('uebersicht', 'Zur Übersicht', uebersicht),
       vlKnopf(key, text, audio, true),
@@ -498,21 +503,24 @@
     const feld = $('div', { class: 'textfeld' }, griff, box, reihe);
     const bildEl = $('div', { class: 'bild', style: `background-image:url('${bild || lv.bild}')`, role: 'img', 'aria-label': lv.bildBeschreibung || '' });
     const schirm = $('div', { class: 'schirm' }, bildEl, feld);
-    lesefeld(schirm, { griff, box, reihe, bildEl });
+    lesefeld(schirm, { griff, box, reihe, bilder: [bildEl], folgen: vlFolgen });
     return schirm;
   }
   // Lesefeld stufenlos ziehen (Florian 21.12.2026): am Pfeil von ganz unten (nur Bild) bis ganz oben (nur Text). Antippen von
   // Pfeil oder Bild blendet den Text aus/ein. Die Höhe (Anteil des Platzes) gilt für alle Szenen und bleibt auf dem Gerät
   // gespeichert (Einst.textHoehe); war der Text ganz weg, beginnt die nächste Szene wieder mit der letzten Höhe.
-  function lesefeld(schirm, { griff, box, reihe, bildEl }) {
+  // Auch im Hörbuch: kopf = Leiste oben, die frei bleibt; bilder = Elemente, deren Antippen den Text aus-/einblendet;
+  // folgen(sofort) hält den gesprochenen Satz sichtbar. Gibt { oeffnen } zurück.
+  function griffKnopf() { const g = symbolKnopf('griff', 'Text ein- oder ausblenden', null, 'griff'); g.removeAttribute('title'); return g; }
+  function lesefeld(schirm, { griff, box, reihe, kopf, bilder, folgen }) {
     let anteil = (window.Einst && Einst.wert('textHoehe')) || .4, zu = false, zug = null, gezogen = false, getippt = 0;
-    const platz = () => Math.max(0, schirm.clientHeight - griff.offsetHeight - reihe.offsetHeight);
+    const platz = () => Math.max(0, schirm.clientHeight - griff.offsetHeight - reihe.offsetHeight - (kopf ? kopf.offsetHeight : 0));
     const zeile = () => parseFloat(getComputedStyle(box).lineHeight) || 24;
     const zeilen = h => Math.max(2, Math.round(h / zeile())) * zeile(); // ganze Zeilen, mindestens zwei
     function setzen(px) {
       box.style.height = Math.max(0, Math.min(platz(), px)) + 'px';
       griff.classList.toggle('zu', zu); griff.setAttribute('aria-expanded', String(!zu)); box.inert = zu;
-      vlFolgen(true);
+      folgen(true);
     }
     const stellen = () => setzen(zu ? 0 : zeilen(anteil * platz()));
     const umschalten = () => { zu = !zu; stellen(); };
@@ -543,9 +551,10 @@
       const r = { ArrowUp: 1, ArrowDown: -1 }[e.key]; if (!r) return;
       e.preventDefault(); loslassen(Math.min(platz(), (zu ? 0 : box.offsetHeight) + r * 2 * zeile()));
     });
-    bildEl.addEventListener('click', umschalten);
-    box.addEventListener('transitionend', e => { if (e.target === box) vlFolgen(true); });
-    new ResizeObserver(() => { if (!zug) stellen(); }).observe(schirm); // erste Höhe, Drehen, Mini-Player
+    bilder.forEach(b => b.addEventListener('click', umschalten));
+    box.addEventListener('transitionend', e => { if (e.target === box) folgen(true); });
+    const ro = new ResizeObserver(() => { if (!zug) stellen(); }); ro.observe(schirm); ro.observe(reihe); // erste Höhe, Drehen, Mini-Player, Tempo-Leiste
+    return { oeffnen() { zu = false; stellen(); } };
   }
   // Notizen der Rätselschritte: was man zum Lösen braucht und nicht in der Szene steht (immer aus dem Buch).
   // Jede Erklärung hat eine eigene Aufnahme (<levelId>_notiz.*, bei mehreren notiz2 …) und oben rechts einen Lautsprecher.
@@ -804,7 +813,7 @@
   // ---------- öffentlich ----------
   window.Spiel = {
     mechaniken: {},
-    hilfen: { $, mischen, zeit, ziehbar, warte, sterneText, vibrieren, saetze },
+    hilfen: { $, mischen, zeit, ziehbar, warte, sterneText, vibrieren, saetze, symbol, symbolKnopf, griffKnopf, lesefeld, satzFolgen },
     start() {
       wurzel = document.getElementById('spiel');
       // Rollt der Leser selbst im Text, läuft der Text kurz nicht mit (vlFolgen)

@@ -7,7 +7,6 @@
   const $ = (...a) => Spiel.hilfen.$(...a);
   const geloest = lv => (Spiel.konto.stand().sterne[lv.id] || 0) > 0;
   const PAUSE_ABSCHNITT = 1200, PAUSE_SATZ = 250;
-  const MODI = ['untertitel', 'ganz', 'aus'], MODI_NAME = ['Untertitel', 'Ganzer Text', 'Ohne Text'];
   const audioTempo = () => (window.Einst && Einst.wert('audioTempo')) || 1;
 
   function abschnitte(alle, abLevel) {
@@ -63,35 +62,37 @@
     const mitAudio = liste.some(a => a.audio);
     const ton = new Audio(); ton.preload = 'auto';
     const ms = navigator.mediaSession;
-    let modus = 0, i = 0, satz = 0, laeuft = true, marke = 0, uhr = null, sperre = null, wechsel = 0, mini = null, beendet = false;
+    const { symbol, symbolKnopf, griffKnopf, lesefeld, satzFolgen } = Spiel.hilfen;
+    let i = 0, satz = 0, imSatz = 0, laeuft = true, marke = 0, uhr = null, sperre = null, wechsel = 0, mini = null, beendet = false;
 
     const bildA = $('div', { class: 'hb-bild sichtbar' }), bildB = $('div', { class: 'hb-bild' });
-    const titel = $('div', { class: 'hb-titel' }), text = $('div', { class: 'hb-text' }), stand = $('div', { class: 'hb-stand' });
+    const titel = $('div', { class: 'hb-titel' }), text = $('div', { class: 'vl-text vl-an' }), stand = $('div', { class: 'hb-stand' });
     const balkenInnen = $('div', { class: 'hb-balken-innen' }), balken = $('div', { class: 'hb-balken', role: 'progressbar', 'aria-label': 'Fortschritt' }, balkenInnen);
-    const knopfPause = $('button', { class: 'hb-gross', 'aria-label': 'Pause', text: '❚❚', onclick: () => laeuft ? pause() : weiter() });
+    const knopfPause = symbolKnopf('pause', 'Pause', () => laeuft ? pause() : weiter(), 'haupt'); knopfPause.removeAttribute('title');
     // Tempo der KI-Stimme: Knopf unten in der Knopfreihe klappt − / Wert / + auf (5-%-Schritte, gespeichert für alle Hörbücher)
     const tempoKnopfText = () => `${Math.round(audioTempo() * 100)} %`;
     const tempoLeiste = $('div', { class: 'hb-tempo', hidden: true },
       $('span', { class: 'hinweis-klein', text: 'Tempo' }),
       window.Menue && Menue.tempoRegler ? Menue.tempoRegler(audioTempo, v => { Einst.setzen('audioTempo', v); ton.playbackRate = v; tempoKnopf.textContent = tempoKnopfText(); }) : null);
     const tempoKnopf = $('button', { class: 'hb-tempo-knopf', 'aria-label': 'Tempo der Stimme', text: tempoKnopfText(), onclick: () => { tempoLeiste.hidden = !tempoLeiste.hidden; } });
+    const kopf = $('div', { class: 'hb-oben' },
+      $('button', { 'aria-label': 'Hörbuch schließen', text: '✕', onclick: () => schliessen() }), $('div', { class: 'hb-stand-box' }, stand, balken),
+      mitAudio ? tempoKnopf : null,
+      // Nebenbei spielen: nur mit vertontem Audio
+      mitAudio ? $('button', { class: 'hb-mini-knopf', 'aria-label': 'Weiterhören und nebenbei spielen', text: '⌄ Spielen', onclick: verkleinern }) : null);
+    // Textfeld wie im Level: am Pfeil ziehbar, der gesprochene Satz läuft mit (Spiel.hilfen.lesefeld; Florian 22.12.2026)
+    const griff = griffKnopf(), box = $('div', { class: 'text vl-rollen' }, titel, text);
+    const reihe = $('div', { class: 'hb-reihe' }, tempoLeiste,
+      $('div', { class: 'knopfreihe hb-knoepfe' },
+        symbolKnopf('voriger', 'Voriger Abschnitt', () => springe(i - 1)),
+        symbolKnopf('zurueck15', '15 Sekunden zurück', () => spulen(-15)),
+        knopfPause,
+        symbolKnopf('vor15', '15 Sekunden vor', () => spulen(15)),
+        symbolKnopf('naechster', 'Nächster Abschnitt', () => springe(i + 1))));
     const schirm = $('div', { class: 'schirm hoerbuch', role: 'region', 'aria-label': 'Hörbuch' },
-      bildA, bildB,
-      $('div', { class: 'hb-oben' },
-        $('button', { 'aria-label': 'Hörbuch schließen', text: '✕', onclick: () => schliessen() }), $('div', { class: 'hb-stand-box' }, stand, balken),
-        mitAudio ? tempoKnopf : null,
-        // Nebenbei spielen: nur mit vertontem Audio
-        mitAudio ? $('button', { class: 'hb-mini-knopf', 'aria-label': 'Weiterhören und nebenbei spielen', text: '⌄ Spielen', onclick: verkleinern }) : null),
-      $('div', { class: 'hb-unten' }, titel, text, tempoLeiste,
-        $('div', { class: 'hb-knoepfe' },
-          $('button', { 'aria-label': 'Voriger Abschnitt', text: '⏮', onclick: () => springe(i - 1) }),
-          $('button', { 'aria-label': '15 Sekunden zurück', class: 'hb-klein', text: '↺15', onclick: () => spulen(-15) }),
-          knopfPause,
-          $('button', { 'aria-label': '15 Sekunden vor', class: 'hb-klein', text: '15↻', onclick: () => spulen(15) }),
-          $('button', { 'aria-label': 'Nächster Abschnitt', text: '⏭', onclick: () => springe(i + 1) }),
-          $('button', { 'aria-label': 'Text ein- oder ausblenden', class: 'hb-klein', text: 'Aa',
-            onclick: () => { modus = (modus + 1) % MODI.length; schirm.dataset.text = MODI[modus]; Spiel.meldung(MODI_NAME[modus], 1000); markiere(); } }))));
-    schirm.dataset.text = MODI[modus];
+      bildA, bildB, kopf, $('div', { class: 'textfeld' }, griff, box, reihe));
+    const folgen = sofort => { const s = text.children[satz]; if (s && s.classList.contains('vl-satz')) satzFolgen(s, imSatz, sofort); };
+    const feld = lesefeld(schirm, { griff, box, reihe, kopf, bilder: [bildA, bildB], folgen });
 
     function zeigeBild(url) {
       const alt = wechsel % 2 ? bildB : bildA, neu = wechsel % 2 ? bildA : bildB;
@@ -109,7 +110,8 @@
       schirm.classList.toggle('kapitelkarte', a.art === 'kapitel');
       titel.textContent = a.kopf || '';
       const teile = saetze(a.text);
-      text.replaceChildren(...teile.map(s => $('span', { class: 'hb-satz', text: s + ' ' })));
+      text.replaceChildren(...teile.map(s => $('span', { class: 'vl-satz', text: s + ' ' })));
+      box._frei = 0; box.scrollTop = 0;
       stand.textContent = a.stand || '';
       if (mini) mini.titel.textContent = a.meta || a.kopf || a.stand || '';
       return teile;
@@ -119,7 +121,7 @@
     let nachholen = null; // Fortsetzen: Satz bzw. Zeit im ersten Abschnitt
     function starte(n) {
       halt(laeuft && !!(liste[n] && liste[n].audio)); zeitNachFehler = 0;
-      i = n; satz = 0; teile = zeigeAbschnitt();
+      i = n; satz = 0; imSatz = 0; teile = zeigeAbschnitt();
       if (nachholen) {
         if (nachholen.satz) satz = Math.min(nachholen.satz, Math.max(0, teile.length - 1));
         if (nachholen.zeit && liste[i].audio) {
@@ -193,7 +195,8 @@
       if (!ton.duration || !teile.length) return;
       const ziel = ton.currentTime / ton.duration * teile.reduce((s, t) => s + t.length, 0);
       let n = 0, s = 0; while (n < teile.length - 1 && s + teile[n].length < ziel) s += teile[n++].length;
-      if (n !== satz) { satz = n; markiere(); }
+      imSatz = Math.max(0, Math.min(1, (ziel - s) / teile[n].length)); // wie weit im Satz (für lange Sätze im kleinen Feld)
+      if (n !== satz) { satz = n; markiere(); } else folgen();
       if (Date.now() - letztesMerken > 5000) merken();
     });
     function springe(n) { if (n < 0) n = 0; if (n >= liste.length) return ende(); starte(n); }
@@ -209,7 +212,7 @@
       const n = satz + (sek < 0 ? -1 : 1);
       if (n < 0) return springe(i - 1);
       if (n >= teile.length) return springe(i + 1);
-      halt(); satz = n; markiere(); merken(); if (laeuft) sprich();
+      halt(); satz = n; imSatz = 0; markiere(); merken(); if (laeuft) sprich();
     }
     // Position speichern (Abschnitt, Satz, Zeit) und Fortschrittsbalken
     let letztesMerken = 0;
@@ -238,8 +241,8 @@
     }
     function markiere() {
       bildZurStelle();
-      text.querySelectorAll('.hb-satz').forEach((s, k) => s.classList.toggle('jetzt', k === satz));
-      const s = text.children[satz]; if (s && s.scrollIntoView) s.scrollIntoView({ block: 'nearest' });
+      text.querySelectorAll('.vl-satz').forEach((s, k) => s.classList.toggle('jetzt', k === satz));
+      folgen();
     }
     function sprich() {
       const a = liste[i];
@@ -263,10 +266,10 @@
       uhr = setTimeout(fertig, 1500 + t.length * 75); // ohne Aufnahme: nach Lesezeit weiter
     }
 
-    function pause() { laeuft = false; merken(); halt(); if (ms) ms.playbackState = 'paused'; knopfPause.textContent = '▶'; knopfPause.setAttribute('aria-label', 'Abspielen'); schirm.classList.add('pausiert'); miniKnopf(); }
-    function weiter() { if (beendet) return; laeuft = true; knopfPause.textContent = '❚❚'; knopfPause.setAttribute('aria-label', 'Pause'); schirm.classList.remove('pausiert'); miniKnopf(); sprich(); }
+    function pause() { laeuft = false; merken(); halt(); if (ms) ms.playbackState = 'paused'; knopfPause.innerHTML = symbol('abspielen'); knopfPause.setAttribute('aria-label', 'Abspielen'); schirm.classList.add('pausiert'); miniKnopf(); }
+    function weiter() { if (beendet) return; laeuft = true; box._frei = 0; knopfPause.innerHTML = symbol('pause'); knopfPause.setAttribute('aria-label', 'Pause'); schirm.classList.remove('pausiert'); miniKnopf(); sprich(); }
     // Mini-Player: Hörbuch läuft weiter, während man spielt (Leiste unten über allen Seiten)
-    function miniKnopf() { if (mini) { mini.pause.textContent = laeuft ? '❚❚' : '▶'; mini.pause.setAttribute('aria-label', laeuft ? 'Pause' : 'Abspielen'); } }
+    function miniKnopf() { if (mini) { mini.pause.innerHTML = symbol(laeuft ? 'pause' : 'abspielen'); mini.pause.setAttribute('aria-label', laeuft ? 'Pause' : 'Abspielen'); } }
     function verkleinern() {
       if (mini) return;
       const a = liste[i] || {};
@@ -274,7 +277,7 @@
       const p = $('button', { 'aria-label': 'Pause', text: '❚❚', onclick: () => laeuft ? pause() : weiter() });
       const leiste = $('div', { class: 'hb-mini', role: 'region', 'aria-label': 'Hörbuch läuft' },
         $('button', { class: 'hb-mini-auf', 'aria-label': 'Hörbuch groß anzeigen', onclick: vergroessern }, $('span', { text: '🎧' }), t),
-        p, $('button', { 'aria-label': 'Nächster Abschnitt', text: '⏭', onclick: () => springe(i + 1) }),
+        p, symbolKnopf('naechster', 'Nächster Abschnitt', () => springe(i + 1)),
         $('button', { 'aria-label': 'Hörbuch beenden', text: '✕', onclick: () => schliessen(false) }));
       mini = { leiste, titel: t, pause: p }; miniKnopf();
       document.body.append(leiste); document.body.classList.add('hb-mini-an');
@@ -292,7 +295,7 @@
       halt(); laeuft = false;
       text.replaceChildren($('p', { text: 'Ende der freigespielten Geschichte.' }),
         $('button', { class: 'haupt', text: 'Zur Kapitelübersicht', onclick: schliessen }));
-      titel.textContent = ''; knopfPause.textContent = '▶';
+      titel.textContent = ''; knopfPause.innerHTML = symbol('abspielen'); knopfPause.setAttribute('aria-label', 'Abspielen'); feld.oeffnen(); box.scrollTop = 0;
     }
     function schliessen(zurUebersicht = true) {
       if (beendet) return; beendet = true;
