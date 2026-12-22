@@ -56,7 +56,18 @@ const ok = (n, w) => { if (!w) schlecht++; console.log((w ? '✓ ' : '✗ ') + n
   ok('Knopf wird Weiter', await p.locator('.knopfreihe [aria-label="Weiter vorlesen"]').count() === 1);
   await p.tap('.knopfreihe [aria-label="Weiter vorlesen"]'); await p.tap('[aria-label="Zur Aufgabe"]'); await springe(.6);
   ok('Leiste über der Aufgabe: Satz sichtbar', await satzSichtbar('.vl-leiste')); await foto('6-aufgabe');
-  await p.evaluate(() => { document.querySelector('[aria-label="Vorlesen beenden"]').click(); Zeitvertreib.sammlung(); }); await p.waitForTimeout(300);
+  // Erklärung: Lautsprecher oben im Fenster, läuft beim Wechsel zur Aufgabe weiter, egal von wo gestartet
+  const laeuft = () => p.evaluate(() => { const l = [...document.querySelectorAll('.vl-leiste')].filter(x => x.offsetParent); return { key: Spiel.vorlesen.aktiv(), an: Spiel.vorlesen.laeuft() && !window.__ton.paused, zeit: window.__ton.currentTime, leiste: l.map(x => x.dataset.vl).join() }; });
+  const nid = await p.evaluate(async () => { Spiel.vorlesen.stopp(); Einst.setzen('textHoehe', .6); const l = (await Buecher.alleVoll(Spiel.levels())).find(x => x.schritte.some(s => s.notiz)); await Spiel.reise(l); return l.id + ':notiz'; });
+  await p.waitForTimeout(400); await p.locator('.notiz').scrollIntoViewIfNeeded();
+  ok('Erklärung: Lautsprecher ohne Text oben rechts', await p.evaluate(() => { const n = document.querySelector('.notiz'), k = n.querySelector('.notiz-vorlesen'), a = n.getBoundingClientRect(), b = k.getBoundingClientRect(); return !k.textContent.trim() && b.top - a.top < 15 && a.right - b.right < 15 && b.height >= 44; }));
+  await p.tap('.notiz-vorlesen'); await p.waitForTimeout(1200); ok('… Satz markiert und sichtbar', await satzSichtbar('.notiz')); await foto('8-erklaerung');
+  const vorher = await laeuft(); await p.tap('[aria-label="Zur Aufgabe"]'); await p.waitForTimeout(700); let e = await laeuft();
+  ok('… liest beim Rätsel weiter', e.an && e.key === nid && e.leiste === nid && e.zeit > vorher.zeit); await foto('9-erklaerung-aufgabe');
+  await p.tap('.vl-leiste.vl-an [aria-label="Vorlesen beenden"]'); await p.tap('[aria-label="Szene nachlesen"]'); await p.locator('.overlay .notiz').scrollIntoViewIfNeeded(); await p.waitForTimeout(300); await foto('10-nachlesen');
+  await p.tap('.overlay .notiz-vorlesen'); await p.waitForTimeout(700); await p.getByText('Zurück zum Rätsel').tap(); await p.waitForTimeout(400); e = await laeuft();
+  ok('… vom Zettel gestartet: läuft in derselben Leiste', e.an && e.leiste === nid);
+  await p.evaluate(() => { document.querySelector('.vl-leiste.vl-an [aria-label="Vorlesen beenden"]').click(); Zeitvertreib.sammlung(); }); await p.waitForTimeout(300);
   ok('Fabelbuch steht über den Spielen', await p.evaluate(() => document.querySelector('.ws-fabelknopf').getBoundingClientRect().bottom <= document.querySelector('.zv-kacheln').getBoundingClientRect().top)); await foto('7-wunderstube');
   ok('keine Skriptfehler ' + fehler, !fehler.length);
   await b.close(); srv.close(); process.exit(schlecht ? 1 : 0);

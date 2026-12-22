@@ -31,13 +31,13 @@ const ok = (n, w) => { if (!w) schlecht++; console.log((w ? '✓ ' : '✗ ') + n
   const id = await p.evaluate(async () => { const l = (await Buecher.alleVoll(Spiel.levels())).find(x => x.schritte.some(s => s.notiz)); Spiel._stand().sterne[l.id] = 3; await Spiel.reise(l); return l.id; });
   await p.waitForSelector('.notiz-vorlesen');
   await p.click('.notiz-vorlesen'); await p.waitForTimeout(700);
-  ok('Erklärung spielt ihre Aufnahme', await letzte() === `${id}_notiz.m4a`); ok('Knopf zeigt Stopp', /Stopp/.test(await p.textContent('.notiz-vorlesen')));
-  await p.click('.notiz-vorlesen'); ok('zweites Antippen stoppt', /Erklärung/.test(await p.textContent('.notiz-vorlesen')));
+  ok('Erklärung spielt ihre Aufnahme', await letzte() === `${id}_notiz.m4a`); ok('Knopf zeigt Pause', /anhalten/.test(await p.getAttribute('.notiz-vorlesen', 'aria-label')));
+  await p.click('.notiz-vorlesen'); ok('zweites Antippen hält an', /Weiter/.test(await p.getAttribute('.notiz-vorlesen', 'aria-label')));
   // Fehlende Datei: Meldung, Knopf zurück, erneut antippen geht
-  sperre = true; const kn = p.locator('[data-vl-knopf]').first();
+  sperre = true; const kn = p.locator('.knopfreihe [data-vl-knopf]');
   await kn.click(); await p.waitForTimeout(700);
   ok('Datei fehlt: genau eine Meldung', await p.locator('.meldung', { hasText: 'lässt sich gerade nicht laden' }).count() === 1); ok('… Knopf „Weiter“', /Weiter/.test(await kn.getAttribute('aria-label')));
-  await p.click('.notiz-vorlesen'); await p.waitForTimeout(700); ok('… Erklärung: Knopf springt zurück', /Erklärung/.test(await p.textContent('.notiz-vorlesen')));
+  await p.click('.notiz-vorlesen'); await p.waitForTimeout(700); ok('… Erklärung: Knopf „Weiter“', /Weiter/.test(await p.getAttribute('.notiz-vorlesen', 'aria-label')));
   sperre = false; await kn.click(); await p.waitForTimeout(900); ok('… danach spielt es', /anhalten/.test(await kn.getAttribute('aria-label')));
   // Über das Spiel
   await p.evaluate(() => Menue.ueber()); const n = await p.locator('.ueber h2').count(), k = await p.locator('.abschnitt-vorlesen').count();

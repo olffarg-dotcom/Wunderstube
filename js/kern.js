@@ -76,7 +76,6 @@
     }
     out.push(t.slice(i)); return out;
   }
-  const absaetze = (text, schon = new Set()) => String(text).split(/\n\n+/).map(p => $('p', {}, mitBegriffen(p, schon)));
   const warte = ms => new Promise(r => setTimeout(r, ms));
   const vibrieren = ms => { if (navigator.vibrate && !(window.Einst && Einst.wert('vibration') === false)) navigator.vibrate(ms); };
   const KOMPASS = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M12 2.5 14 12 12 21.5 10 12Z" fill="currentColor"/><path d="M2.5 12 12 10 21.5 12 12 14Z" fill="currentColor" opacity=".6"/></svg>';
@@ -367,7 +366,7 @@
       const an = k.dataset.vlKnopf === vl.key;
       if ('symbol' in k.dataset) k.innerHTML = symbol(!an ? 'vorlesen' : vl.laeuft ? 'pause' : 'abspielen');
       else k.textContent = !an ? '🔊 Vorlesen' : vl.laeuft ? '⏸ Pause' : '▶ Weiter';
-      k.setAttribute('aria-label', !an ? 'Vorlesen' : vl.laeuft ? 'Vorlesen anhalten' : 'Weiter vorlesen');
+      k.setAttribute('aria-label', !an ? k.dataset.was : vl.laeuft ? 'Vorlesen anhalten' : 'Weiter vorlesen');
     });
   }
   // Einfarbige Zeichen für Knöpfe ohne Schrift (Emoji sehen je nach Gerät verschieden aus)
@@ -385,14 +384,15 @@
     k.innerHTML = symbol(name); return k;
   }
   // Knopf Vorlesen / Pause / Weiter für einen Schlüssel (ohne Aufnahme kein Knopf); nurSymbol = ohne Schrift
-  function vlKnopf(key, text, audio, nurSymbol) {
+  // was = Beschriftung für Vorleseprogramme
+  function vlKnopf(key, text, audio, nurSymbol, was = 'Vorlesen') {
     if (!audio) return null;
     const los = () => Vorlesen.umschalten(key, text, audio);
-    const k = nurSymbol ? symbolKnopf('vorlesen', 'Vorlesen', los) : $('button', { 'aria-label': 'Vorlesen', text: '🔊 Vorlesen', onclick: los });
-    k.removeAttribute('title'); k.dataset.vlKnopf = key; if (nurSymbol) k.dataset.symbol = '';
+    const k = nurSymbol ? symbolKnopf('vorlesen', was, los) : $('button', { 'aria-label': was, text: '🔊 Vorlesen', onclick: los });
+    k.removeAttribute('title'); k.dataset.vlKnopf = key; k.dataset.was = was; if (nurSymbol) k.dataset.symbol = '';
     return k;
   }
-  // Leiste über der Aufgabe: liest die Szene weiter, während man die Aufgabe ansieht (nur sichtbar, solange vorgelesen wird)
+  // Leiste über der Aufgabe: liest Szene bzw. Erklärung weiter, während man die Aufgabe ansieht (nur sichtbar, solange vorgelesen wird)
   function vlLeiste(key, text, audio) {
     return $('div', { class: 'vl-leiste', 'data-vl': key, role: 'region', 'aria-label': 'Vorlesen' },
       $('div', { class: 'vl-text vl-rollen' }, satzAbsaetze(text)),
@@ -483,17 +483,6 @@
   }
 
   // ---------- Szene ----------
-  // Vorlese-Knopf: startet die Aufnahme, zweites Antippen stoppt. Ohne Aufnahme kein Knopf.
-  function vorleseKnopf(audio, beschriftung = '🔊 Vorlesen', klasse) {
-    if (!audio) return null;
-    let laeuft = false;
-    const k = $('button', { class: klasse, 'aria-label': 'Vorlesen', text: beschriftung, onclick: () => {
-      if (laeuft) { Vorlesen.stopp(); zustand(false); return; }
-      zustand(true); Vorlesen.sprechen(audio, () => zustand(false));
-    } });
-    const zustand = an => { laeuft = an; k.textContent = an ? '⏹ Stopp' : beschriftung; k.setAttribute('aria-label', an ? 'Vorlesen stoppen' : 'Vorlesen'); };
-    return k;
-  }
   function textSchirm(lv, { titel, text, quelle, extra, knopfText, weiter, bild, art }) {
     const key = lv.id + ':' + art, audio = audioVon(lv, art);
     const box = $('div', { class: 'text vl-rollen' },
@@ -559,9 +548,13 @@
     new ResizeObserver(() => { if (!zug) stellen(); }).observe(schirm); // erste Höhe, Drehen, Mini-Player
   }
   // Notizen der Rätselschritte: was man zum Lösen braucht und nicht in der Szene steht (immer aus dem Buch).
-  // Jede Erklärung hat eine eigene Aufnahme (<levelId>_notiz.*, bei mehreren notiz2 …) und einen eigenen Knopf.
-  const notizen = lv => lv.schritte.filter(s => s.notiz).map((s, i) => $('div', { class: 'logbuch notiz' }, absaetze(s.notiz),
-    vorleseKnopf(audioVon(lv, i ? `notiz${i + 1}` : 'notiz'), '🔊 Erklärung vorlesen', 'notiz-vorlesen')));
+  // Jede Erklärung hat eine eigene Aufnahme (<levelId>_notiz.*, bei mehreren notiz2 …) und oben rechts einen Lautsprecher.
+  // Vorgelesen wird sie wie die Szene: mit Satzmarkierung, und sie läuft beim Wechsel zur Aufgabe weiter (Florian 21.12.2026).
+  const notizListe = lv => lv.schritte.filter(s => s.notiz).map((s, i) => { const art = i ? `notiz${i + 1}` : 'notiz'; return { key: `${lv.id}:${art}`, text: s.notiz, audio: audioVon(lv, art) }; });
+  const notizen = lv => notizListe(lv).map(n => {
+    const knopf = vlKnopf(n.key, n.text, n.audio, true, 'Erklärung vorlesen'); if (knopf) knopf.classList.add('notiz-vorlesen');
+    return $('div', { class: 'logbuch notiz', 'data-vl': n.key }, knopf, satzAbsaetze(n.text));
+  });
   function szene(lv) {
     if (!lv.schritte) {
       return Buecher.voll(lv).then(szene, () => meldung('Kapitel konnte nicht geladen werden. Bitte mit dem Internet verbinden.', 3500));
@@ -605,7 +598,8 @@
         $('div', { class: 'leiste' }, this.elFassung, this.elAnzeige,
           $('button', { 'aria-label': 'Szene nachlesen', text: '📜', onclick: () => this.nachlesen() }), this.elTipp,
           $('button', { 'aria-label': 'Pause', text: '⏸', onclick: () => this.pause() })),
-        vlLeiste(this.lv.id + ':szene', this.lv.szene, audioVon(this.lv, 'szene')), // Szene liest beim Wechsel zur Aufgabe weiter
+        vlLeiste(this.lv.id + ':szene', this.lv.szene, audioVon(this.lv, 'szene')), // Szene und Erklärungen lesen beim Wechsel zur Aufgabe weiter
+        notizListe(this.lv).map(n => vlLeiste(n.key, n.text, n.audio)),
         this.elAufgabe, this.elFeld);
       zeige(this.el);
       this.zeichneFassung();
