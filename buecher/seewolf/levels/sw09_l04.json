@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Feuer!",
  "buch": "Der Seewolf (Jack London)",
- "bild": "buecher/seewolf/bilder/sw09_04_feuer.svg",
+ "bild": "buecher/seewolf/bilder/sw09_04_feuer.webp",
  "szene": "Holz haben wir, Kaffee auch. Aber kein einziges Streichholz! „Ich Esel!“, rufe ich. Wir essen kalt, und der Wind reißt auch noch das Zelt um. In der Nacht kommt mir eine Idee. Früh am Morgen sammle ich trockenes Holz und schnitze Späne. Aus dem Notizbuch reiße ich ein Blatt Papier. Dann öffne ich eine Schrotpatrone und streue das Pulver auf einen flachen Stein. Mitten hinein lege ich das Zündhütchen. Maud schaut gespannt zu. Ich halte das Papier bereit und schlage mit einem Stein zu. Eine Flamme!",
  "sternzeit": null,
  "schritte": [
@@ -88,5 +88,5 @@
   "titel": "Prometheus",
   "text": "In einer griechischen Sage stiehlt Prometheus den Göttern das Feuer und schenkt es den Menschen. Bitte nicht nachmachen: Pulver und Patronen sind lebensgefährlich!"
  },
- "bildLoesung": "buecher/seewolf/bilder/sw09_04b_der-erste-kaffee.svg"
+ "bildLoesung": "buecher/seewolf/bilder/sw09_04b_der-erste-kaffee.webp"
 }

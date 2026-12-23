@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Das offene Boot",
  "buch": "Der Seewolf (Jack London)",
- "bild": "buecher/seewolf/bilder/sw08_05_das-offene-boot.svg",
+ "bild": "buecher/seewolf/bilder/sw08_05_das-offene-boot.webp",
  "szene": "Mitten in der Nacht wache ich auf. Etwas ist falsch! Ich reiße die Tür auf. Wolf Larsen hält Maud fest. Sie wehrt sich. Ohne nachzudenken stürze ich mich auf ihn und treffe ihn mit meinem Messer an der Schulter. „Nicht, bitte!“, ruft Maud. Da taumelt er plötzlich, die Hand vor den Augen. „Hump, wo sind Sie? Ich bin ein kranker Mann“, stöhnt er. Er kann nichts mehr sehen. Ich bringe ihn in seine Koje. „Trauen Sie sich eine Reise im offenen Boot zu?“, frage ich Maud. „Sechshundert Meilen?“ „Ja“, sagt sie ruhig.",
  "sternzeit": null,
  "schritte": [
@@ -16,37 +16,95 @@
     {
      "id": "z1",
      "name": "Wasserfässer",
-     "x": 26,
-     "y": 24,
-     "r": 11
+     "x": 30.7,
+     "y": 79.8,
+     "r": 6.2,
+     "flaechen": [
+      {
+       "x": 24.5,
+       "y": 75.5,
+       "w": 12.4,
+       "h": 8.5
+      },
+      {
+       "x": 35.5,
+       "y": 73.5,
+       "w": 11.5,
+       "h": 7.0
+      }
+     ]
     },
     {
      "id": "z2",
      "name": "Konserven",
-     "x": 72,
-     "y": 30,
-     "r": 11
+     "x": 42.2,
+     "y": 67.0,
+     "r": 11.2,
+     "flaechen": [
+      {
+       "x": 31,
+       "y": 60.5,
+       "w": 22.5,
+       "h": 12.9
+      }
+     ]
     },
     {
      "id": "z3",
      "name": "Decken",
-     "x": 47,
-     "y": 50,
-     "r": 11
+     "x": 45.5,
+     "y": 38.0,
+     "r": 9.8,
+     "flaechen": [
+      {
+       "x": 33,
+       "y": 32.5,
+       "w": 25,
+       "h": 11.0
+      }
+     ]
     },
     {
      "id": "z4",
      "name": "Handschuhe",
-     "x": 25,
-     "y": 74,
-     "r": 11
+     "x": 79.8,
+     "y": 63.8,
+     "r": 5.2,
+     "flaechen": [
+      {
+       "x": 74.5,
+       "y": 60.5,
+       "w": 10.5,
+       "h": 6.5
+      }
+     ]
     },
     {
      "id": "z5",
      "name": "Zusammengerolltes Segel",
-     "x": 74,
-     "y": 76,
-     "r": 11
+     "x": 46.5,
+     "y": 83.3,
+     "r": 4.8,
+     "flaechen": [
+      {
+       "x": 37,
+       "y": 80.6,
+       "w": 19,
+       "h": 5.4
+      },
+      {
+       "x": 56.1,
+       "y": 73.5,
+       "w": 13.9,
+       "h": 8.5
+      },
+      {
+       "x": 70.1,
+       "y": 69.8,
+       "w": 16.9,
+       "h": 7.2
+      }
+     ]
     }
    ],
    "stoerer": [],
@@ -136,5 +194,5 @@
   "titel": "Nein heißt nein",
   "text": "Niemand darf einen anderen gegen seinen Willen festhalten oder anfassen. Wem so etwas passiert, der hat keine Schuld. Hilfe holen ist richtig, zum Beispiel bei Eltern, Lehrern oder beim Hilfetelefon."
  },
- "bildLoesung": "buecher/seewolf/bilder/sw08_05b_allein-auf-dem-meer.svg"
+ "bildLoesung": "buecher/seewolf/bilder/sw08_05b_allein-auf-dem-meer.webp"
 }

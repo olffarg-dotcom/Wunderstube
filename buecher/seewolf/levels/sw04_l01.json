@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Die Erfindung",
  "buch": "Der Seewolf (Jack London)",
- "bild": "buecher/seewolf/bilder/sw04_01_die-erfindung.svg",
+ "bild": "buecher/seewolf/bilder/sw04_01_die-erfindung.webp",
  "szene": "Drei Tage lang lag Wolf Larsen mit schrecklichen Kopfschmerzen in der Koje. Er klagte nicht. Er litt wie ein Tier, ganz allein. Heute Morgen ist er wieder gesund. Auf Tisch und Bett liegen Pläne. Mit Zirkel und Winkel zeichnet er eine große Skala auf durchsichtiges Papier. „Das ist meine Erfindung“, sagt er fröhlich. „Du brauchst nur einen Stern am Himmel, dann findest du damit sofort heraus, wo dein Schiff ist. Ein Kind könnte es!“ „Wo haben Sie das gelernt?“, frage ich. „Ich war nie in einer Schule. Alles habe ich mir selbst beigebracht.“",
  "sternzeit": null,
  "schritte": [
@@ -16,37 +16,101 @@
     {
      "id": "z1",
      "name": "Zirkel",
-     "x": 26,
-     "y": 24,
-     "r": 11
+     "x": 34.5,
+     "y": 79.2,
+     "r": 6.6,
+     "flaechen": [
+      {
+       "x": 21,
+       "y": 75.5,
+       "w": 26.9,
+       "h": 7.4
+      },
+      {
+       "x": 36.1,
+       "y": 83,
+       "w": 11.9,
+       "h": 2
+      }
+     ]
     },
     {
      "id": "z2",
      "name": "Winkel",
-     "x": 72,
-     "y": 30,
-     "r": 11
+     "x": 22.0,
+     "y": 87.5,
+     "r": 8.0,
+     "flaechen": [
+      {
+       "x": 8,
+       "y": 83,
+       "w": 28,
+       "h": 9
+      }
+     ]
     },
     {
      "id": "z3",
      "name": "Große Skala",
-     "x": 47,
-     "y": 50,
-     "r": 11
+     "x": 71.8,
+     "y": 74.2,
+     "r": 12.0,
+     "flaechen": [
+      {
+       "x": 48,
+       "y": 67.5,
+       "w": 47.5,
+       "h": 13.5
+      }
+     ]
     },
     {
      "id": "z4",
-     "name": "Seekarte†",
-     "x": 25,
-     "y": 74,
-     "r": 11
+     "name": "Seekarte",
+     "x": 64.5,
+     "y": 85.5,
+     "r": 7.9,
+     "flaechen": [
+      {
+       "x": 49,
+       "y": 81.1,
+       "w": 31,
+       "h": 8.9
+      },
+      {
+       "x": 33,
+       "y": 64,
+       "w": 25,
+       "h": 3.4
+      },
+      {
+       "x": 20,
+       "y": 69.5,
+       "w": 27.5,
+       "h": 5.9
+      },
+      {
+       "x": 2,
+       "y": 70.5,
+       "w": 17.5,
+       "h": 7.0
+      }
+     ]
     },
     {
      "id": "z5",
-     "name": "Bleistift†",
-     "x": 74,
-     "y": 76,
-     "r": 11
+     "name": "Bleistift",
+     "x": 7.5,
+     "y": 80.2,
+     "r": 4.7,
+     "flaechen": [
+      {
+       "x": 0,
+       "y": 77.6,
+       "w": 15,
+       "h": 5.3
+      }
+     ]
     }
    ],
    "stoerer": [],
@@ -69,5 +133,5 @@
   "titel": "Mit Sternen den Weg finden",
   "text": "Seeleute maßen früher, wie hoch ein Stern oder die Sonne über dem Horizont stand. Dafür hatten sie ein Gerät, den Sextanten. Mit Uhr und Tabellen rechneten sie aus, wo ihr Schiff war. Heute macht das der Satellit."
  },
- "bildLoesung": "buecher/seewolf/bilder/sw04_01b_ein-stern-genuegt.svg"
+ "bildLoesung": "buecher/seewolf/bilder/sw04_01b_ein-stern-genuegt.webp"
 }

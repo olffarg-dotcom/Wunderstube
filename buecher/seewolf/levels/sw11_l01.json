@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Die Schere",
  "buch": "Der Seewolf (Jack London)",
- "bild": "buecher/seewolf/bilder/sw11_01_die-schere.svg",
+ "bild": "buecher/seewolf/bilder/sw11_01_die-schere.webp",
  "szene": "„Schade, dass die Ghost keine Masten mehr hat“, sagt Maud. „Sonst könnten wir mit ihr heimsegeln.“ Ich springe auf. Wir setzen die Masten wieder ein! Jeder wiegt so viel wie ein Nashorn, und wir sind nur zu zweit. Also brauchen wir einen Kran. Ich binde zwei lange Stangen oben über Kreuz zusammen. Unten nagle ich Klötze an Deck, damit nichts rutscht. Oben kommt ein Flaschenzug daran. Dann drehen wir an der Winde, und die Stangen richten sich auf wie ein umgekehrtes V. Seeleute nennen das eine Schere. Es klappt!",
  "sternzeit": null,
  "schritte": [
@@ -88,5 +88,5 @@
   "titel": "Flaschenzug",
   "text": "Bei einem Flaschenzug läuft das Seil über mehrere Rollen. So verteilt sich die Last. Man braucht weniger Kraft, muss dafür aber mehr Seil ziehen. Schon die alten Griechen hoben damit schwere Steine."
  },
- "bildLoesung": "buecher/seewolf/bilder/sw11_01b_alles-zerschnitten.svg"
+ "bildLoesung": "buecher/seewolf/bilder/sw11_01b_alles-zerschnitten.webp"
 }

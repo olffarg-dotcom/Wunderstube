@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Zusammenstoß",
  "buch": "Der Seewolf (Jack London)",
- "bild": "buecher/seewolf/bilder/sw01_02_zusammenstoss.svg",
+ "bild": "buecher/seewolf/bilder/sw01_02_zusammenstoss.webp",
  "szene": "„Holla! Da kommt einer direkt auf uns zu!“, ruft der Mann. Eine Pfeife tutet, ganz nah. Oben beugt sich unser Kapitän aus dem Lotsenhaus und starrt in den Nebel. Dann reißt der Nebel auf. Der Bug eines Dampfschiffs taucht vor uns auf! „Halten Sie sich fest!“, sagt der Mann. Da kracht es schon. Holz splittert, die Martinez neigt sich zur Seite. Männer wollen die Rettungsboote hinunterlassen, aber die Seile klemmen. „Wir sinken!“, schreit jemand. Alle springen, und ich springe mit. Das Wasser ist so kalt, dass es wehtut.",
  "sternzeit": null,
  "schritte": [
@@ -88,5 +88,5 @@
   "titel": "Ein echtes Unglück",
   "text": "Im November 1901 stieß in der Bucht von San Francisco die Fähre San Rafael im Nebel mit einer anderen Fähre zusammen und sank. Jack London kannte die Bucht gut. Wahrscheinlich dachte er daran, als er diesen Anfang schrieb."
  },
- "bildLoesung": "buecher/seewolf/bilder/sw01_02b_allein-im-wasser.svg"
+ "bildLoesung": "buecher/seewolf/bilder/sw01_02b_allein-im-wasser.webp"
 }

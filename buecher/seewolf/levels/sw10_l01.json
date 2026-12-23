@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Rund um die Insel",
  "buch": "Der Seewolf (Jack London)",
- "bild": "buecher/seewolf/bilder/sw10_01_rund-um-die-insel.svg",
+ "bild": "buecher/seewolf/bilder/sw10_01_rund-um-die-insel.webp",
  "szene": "„Hier muss es doch Menschen geben“, sage ich. „Jemand muss die Robben beschützen.“ Also segeln wir einmal um die ganze Insel. Wir suchen jeden Strand mit dem Fernglas ab. In der zweiten Bucht liegt ein altes, zerbrochenes Boot, halb voll Sand. Gazelle Nummer 2 steht darauf. Sonst finden wir niemanden. Weiter geht es um die Nordspitze. Überall Robben, wohl zweihunderttausend! Im Süden gibt es nur steile Felsen. Am Nachmittag umfahren wir das schwarze Vorgebirge und sind wieder da, wo wir angefangen haben.",
  "sternzeit": null,
  "schritte": [
@@ -133,5 +133,5 @@
   "titel": "Robbenkolonien",
   "text": "Pelzrobben kommen jeden Sommer zu denselben Stränden. Die großen Bullen sind zuerst da und verteidigen ihren Platz. Wochenlang fressen sie nichts. Im Herbst schwimmen die Robben nach Süden."
  },
- "bildLoesung": "buecher/seewolf/bilder/sw10_01b_das-alte-boot.svg"
+ "bildLoesung": "buecher/seewolf/bilder/sw10_01b_das-alte-boot.webp"
 }

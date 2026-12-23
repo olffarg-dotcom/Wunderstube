@@ -77,6 +77,21 @@ T[11, 4] = [('leiste', '† Der normale Puls hätte Humphrey warnen müssen.')]
 T[11, 5] = [('folge', 'Wolf Larsen antwortet mit der Hand. Merke dir, was er drückt, und gib es weiter.', 'Zeichen', ['Einmal', 'Zweimal', 'Einmal', 'Einmal', 'Zweimal'], '† Sprich leise mit: ja, nein, ja, ja, nein.')]
 T[11, 6] = [('leiste', '† Erst wenn der Anker los ist, bewegt sich das Schiff. Dann muss schnell einer ans Steuer.'),
   ('brett', '† Der Koch nahm seine Rache an den Masten. Der Bruder kam mit dem Dampfer.')]
-FLAECHEN = {}  # Suchbilder: Tippflächen nach den fertigen Bildern (Rechtecke x0, y0, x1, y1 in %), Muster in je_daten.py
+FLAECHEN = {  # Suchbilder: Tippflächen nach den fertigen Bildern (Rechtecke x0, y0, x1, y1 in %)
+ (1, 4): ([('Winzige Mütze', (18.5, 19, 35, 24)), ('Gestreifte Jacke', (7, 31, 40, 60)), ('Kurzes Hosenbein', (11, 60.1, 25.5, 81.5)),
+           ('Schwere Seestiefel', (10.5, 81.6, 25, 98), (25.6, 80, 45, 94)), ('Becher Kaffee', (46, 42.5, 57, 49.5))], []),
+ (2, 5): ([('Volles Bücherregal', (22, 16, 59, 26), (50.5, 26.1, 66, 57), (22, 26.1, 29, 37)), ('Buch im Bett', (56, 68, 91, 76.9), (62, 77, 84, 79)),
+           ('Blatt mit Figuren', (68, 79.1, 85.5, 84.5), (85.6, 77, 99, 82)), ('Bleistift', (85.6, 82.1, 100, 87.5)), ('Sternkarte', (74, 39, 100, 63))], []),
+ (4, 1): ([('Zirkel', (21, 75.5, 47.9, 82.9), (36.1, 83, 48, 85)), ('Winkel', (8, 83, 36, 92)), ('Große Skala', (48, 67.5, 95.5, 81)),
+           ('Seekarte', (49, 81.1, 80, 90), (33, 64, 58, 67.4), (20, 69.5, 47.5, 75.4), (2, 70.5, 19.5, 77.5)), ('Bleistift', (0, 77.6, 15, 82.9))], []),
+ (6, 2): ([('Schwarzer Punkt', (70, 48.5, 83, 55)), ('Sonnenstrahl', (58, 21, 92, 48.4)), ('Hohe Welle', (72, 56, 100, 65)),
+           ('Schaumstreifen', (63, 71, 100, 80), (60, 87, 80, 98)), ('Dunkle Wolke', (46, 10, 100, 20), (64, 0, 100, 9.9))], []),
+ (7, 2): ([('Regenhut', (53, 52.5, 64, 57.5)), ('Langer Mantel', (50, 57.6, 70, 73)), ('Umgelegter Mast', (13, 57, 22, 61.4), (37, 65, 47, 71), (57, 73.1, 69, 77), (69.1, 76, 92, 82.5)),
+           ('Ruder', (71, 59, 98, 63.5), (0, 66, 12, 72), (12.1, 61.5, 24.5, 66), (78, 70.5, 94, 75.9), (81, 83, 90, 95)), ('Wasserfass', (41, 74.5, 56.9, 82), (57, 77.1, 63, 82))], []),
+ (8, 5): ([('Wasserfässer', (24.5, 75.5, 36.9, 84), (35.5, 73.5, 47, 80.5)), ('Konserven', (31, 60.5, 53.5, 73.4)), ('Decken', (33, 32.5, 58, 43.5)), ('Handschuhe', (74.5, 60.5, 85, 67)),
+           ('Zusammengerolltes Segel', (37, 80.6, 56, 86), (56.1, 73.5, 70, 82), (70.1, 69.8, 87, 77))], []),
+ (10, 3): ([('Fettlampe', (7, 61, 23, 69.8)), ('Räucherfleisch', (2, 20, 37, 38)), ('Dosentöpfe', (8, 75.5, 21.5, 89), (25, 79.5, 36, 87)),
+            ('Moosbett', (24.5, 63, 40, 70.5), (92, 70, 100, 80), (42, 89, 100, 100)), ('Moos in den Ritzen', (85, 18.5, 100, 24), (50, 27, 64, 32.5), (82, 31, 98, 37), (91, 39.5, 100, 44), (24.5, 44.5, 32, 55), (15, 0, 27, 7))], []),
+}
 
 if __name__ == '__main__': bauen('seewolf', 'Der Seewolf (Jack London)', 'sw', T, 11, FLAECHEN)

@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Der blinde Kapitän",
  "buch": "Der Seewolf (Jack London)",
- "bild": "buecher/seewolf/bilder/sw10_05_der-blinde-kapitaen.svg",
+ "bild": "buecher/seewolf/bilder/sw10_05_der-blinde-kapitaen.webp",
  "szene": "Eine Woche lang wagen wir uns nicht auf die Ghost. „Vielleicht ist er krank“, sagt Maud. „Bitte sieh nach ihm.“ Ich ziehe die Schuhe aus und schleiche an Bord. Unter der Kajüte liegt die Vorratskammer. Ich hole Marmelade. Da kommt Wolf Larsen! Ich ducke mich hinter den Tisch. Er greift nach der Türklinke und fasst daneben. Er stolpert über die offene Luke. Dann schlägt er die Klappe zu und schiebt eine Kiste darauf. Er glaubt, ich bin noch da unten! Dabei stehe ich drei Schritte vor ihm. Er sieht mich nicht. Er ist blind!",
  "sternzeit": null,
  "schritte": [
@@ -163,5 +163,5 @@
   "titel": "Hören statt sehen",
   "text": "Blinde Menschen achten viel mehr auf Geräusche, Gerüche und Tasten. Manche schnalzen mit der Zunge und erkennen am Echo, wo eine Wand ist. Bessere Ohren haben sie nicht, aber sie nutzen sie besser."
  },
- "bildLoesung": "buecher/seewolf/bilder/sw10_05b_barfuss-zurueck.svg"
+ "bildLoesung": "buecher/seewolf/bilder/sw10_05b_barfuss-zurueck.webp"
 }

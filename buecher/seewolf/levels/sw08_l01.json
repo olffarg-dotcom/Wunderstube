@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Rauch ahoi!",
  "buch": "Der Seewolf (Jack London)",
- "bild": "buecher/seewolf/bilder/sw08_01_rauch-ahoi.svg",
+ "bild": "buecher/seewolf/bilder/sw08_01_rauch-ahoi.webp",
  "szene": "„Rauch ahoi!“, ruft der Mann am Steuer. Ein Dampfer! Alle laufen an Deck. „Ich wette, das ist die Macedonia“, sagt Wolf Larsen. „Mein Bruder.“ Er hat recht. Tod Larsen fährt an uns vorbei und setzt vor uns seine Boote ins Wasser. Es sind vierzehn! Wir haben nur noch fünf. Wie ein riesiger Besen fegt er alle Robben weg. Unsere Boote kommen fast leer zurück, und die Jäger schimpfen. „Das hat mich fünfzehnhundert Dollar gekostet“, rechnet Wolf Larsen vor. „Und das sagen Sie so ruhig?“, fragt Maud. „Ich bin nicht ruhig“, sagt er.",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Rauch am Horizont",
   "text": "Die Erde ist rund. Darum sieht man von einem fernen Dampfer zuerst nur den Rauch, dann den Schornstein und ganz zuletzt den Rumpf. Schon die alten Griechen kannten diesen Beweis für die Kugelform."
  },
- "bildLoesung": "buecher/seewolf/bilder/sw08_01b_larsen-traeumt.svg"
+ "bildLoesung": "buecher/seewolf/bilder/sw08_01b_larsen-traeumt.webp"
 }

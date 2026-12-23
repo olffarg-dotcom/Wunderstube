@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Durch die Brandung",
  "buch": "Der Seewolf (Jack London)",
- "bild": "buecher/seewolf/bilder/sw09_03_durch-die-brandung.svg",
+ "bild": "buecher/seewolf/bilder/sw09_03_durch-die-brandung.webp",
  "szene": "Viele Tage sind vergangen. Wieder tobt ein Sturm. Da sehe ich etwas: einen hohen schwarzen Felsen! Weiße Gischt spritzt an ihm hoch. „Maud“, sage ich. „Land!“ „Ist das etwa Alaska?“ „Nein. Können Sie schwimmen?“ „Nein.“ „Ich auch nicht.“ Der Wind treibt uns genau auf die Klippen zu. Wir halten uns an den Händen. Dann bemerke ich eine Landzunge, und dahinter öffnet sich eine Bucht! Dort brüllt es laut. Tausende Robben liegen am Strand. Und noch eine Landzunge weiter ist es ruhig. Ich greife zu den Rudern.",
  "sternzeit": null,
  "schritte": [
@@ -103,5 +103,5 @@
   "titel": "Landkrank",
   "text": "Nach einer langen Schiffsreise schwankt für viele Menschen der feste Boden. Das Gehirn hat sich an die Bewegung gewöhnt und gleicht sie weiter aus. Meist ist das nach ein paar Stunden vorbei."
  },
- "bildLoesung": "buecher/seewolf/bilder/sw09_03b_landkrank.svg"
+ "bildLoesung": "buecher/seewolf/bilder/sw09_03b_landkrank.webp"
 }

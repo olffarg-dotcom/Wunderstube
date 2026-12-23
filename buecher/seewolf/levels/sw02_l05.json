@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Bücher an der Wand",
  "buch": "Der Seewolf (Jack London)",
- "bild": "buecher/seewolf/bilder/sw02_05_buecher-an-der-wand.svg",
+ "bild": "buecher/seewolf/bilder/sw02_05_buecher-an-der-wand.webp",
  "szene": "Ich räume die Kajüte von Wolf Larsen auf. Dort steht ein ganzes Regal voller Bücher! Ich finde Theaterstücke von Shakespeare, Gedichte, Sternkunde und Darwin. Im Bett liegt ein aufgeschlagenes Buch mit Bleistiftstrichen. Heraus fällt ein Blatt voller Zahlen und Figuren. Ist dieser wilde Mann etwa klug? An Deck fragt er mich plötzlich: „Glauben Sie an eine unsterbliche Seele?“ „Ja“, sage ich. „Ich nicht“, sagt er. „Das Leben ist wie Hefe. Es bewegt sich eine Weile, dann hört es auf. Die Großen fressen die Kleinen. Ich bin nur ein größeres Stück Hefe als Sie.“",
  "sternzeit": null,
  "schritte": [
@@ -16,37 +16,101 @@
     {
      "id": "z1",
      "name": "Volles Bücherregal",
-     "x": 26,
-     "y": 24,
-     "r": 11
+     "x": 40.5,
+     "y": 21.0,
+     "r": 8.9,
+     "flaechen": [
+      {
+       "x": 22,
+       "y": 16,
+       "w": 37,
+       "h": 10
+      },
+      {
+       "x": 50.5,
+       "y": 26.1,
+       "w": 15.5,
+       "h": 30.9
+      },
+      {
+       "x": 22,
+       "y": 26.1,
+       "w": 7,
+       "h": 10.9
+      }
+     ]
     },
     {
      "id": "z2",
      "name": "Buch im Bett",
-     "x": 72,
-     "y": 30,
-     "r": 11
+     "x": 73.5,
+     "y": 72.5,
+     "r": 7.9,
+     "flaechen": [
+      {
+       "x": 56,
+       "y": 68,
+       "w": 35,
+       "h": 8.9
+      },
+      {
+       "x": 62,
+       "y": 77,
+       "w": 22,
+       "h": 2
+      }
+     ]
     },
     {
      "id": "z3",
      "name": "Blatt mit Figuren",
-     "x": 47,
-     "y": 50,
-     "r": 11
+     "x": 76.8,
+     "y": 81.8,
+     "r": 4.8,
+     "flaechen": [
+      {
+       "x": 68,
+       "y": 79.1,
+       "w": 17.5,
+       "h": 5.4
+      },
+      {
+       "x": 85.6,
+       "y": 77,
+       "w": 13.4,
+       "h": 5
+      }
+     ]
     },
     {
      "id": "z4",
      "name": "Bleistift",
-     "x": 25,
-     "y": 74,
-     "r": 11
+     "x": 92.8,
+     "y": 84.8,
+     "r": 4.8,
+     "flaechen": [
+      {
+       "x": 85.6,
+       "y": 82.1,
+       "w": 14.4,
+       "h": 5.4
+      }
+     ]
     },
     {
      "id": "z5",
-     "name": "Sternkarte†",
-     "x": 74,
-     "y": 76,
-     "r": 11
+     "name": "Sternkarte",
+     "x": 87.0,
+     "y": 51.0,
+     "r": 13.0,
+     "flaechen": [
+      {
+       "x": 74,
+       "y": 39,
+       "w": 26,
+       "h": 24
+      }
+     ]
     }
    ],
    "stoerer": [],
@@ -144,5 +208,5 @@
   "titel": "Hefe",
   "text": "Hefe besteht aus winzigen Pilzen. Sie fressen Zucker und machen daraus Gas. Darum geht ein Hefeteig auf und wirft Blasen. Diesen Vorgang nennt man Gärung."
  },
- "bildLoesung": "buecher/seewolf/bilder/sw02_05b_gespraech-an-deck.svg"
+ "bildLoesung": "buecher/seewolf/bilder/sw02_05b_gespraech-an-deck.webp"
 }

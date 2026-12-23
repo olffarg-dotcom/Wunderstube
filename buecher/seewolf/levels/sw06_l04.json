@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Boot Nummer vier",
  "buch": "Der Seewolf (Jack London)",
- "bild": "buecher/seewolf/bilder/sw06_04_boot-nummer-vier.svg",
+ "bild": "buecher/seewolf/bilder/sw06_04_boot-nummer-vier.webp",
  "szene": "Es ist fast dunkel. Ein drittes Boot treibt vorbei, mit dem Kiel nach oben. Es ist leer. „Nummer vier!“, ruft Oofty-Oofty. Von den Männern ist nichts zu sehen. „Das Boot hole ich mir trotzdem!“, brüllt Wolf Larsen. „Und wenn die ganze Hölle los ist!“ Die Jäger wollen nicht, aber keiner widerspricht ihm lange. Dreimal dreht er das Schiff im tobenden Sturm. Beim ersten Mal fährt er vierzig Fuß daneben. Beim nächsten Mal deckt eine Welle uns ganz zu. Dann trifft er das Boot im Stockdunkeln, als hätte er Katzenaugen.",
  "sternzeit": null,
  "schritte": [
@@ -170,5 +170,5 @@
   "titel": "Seenotretter",
   "text": "Heute helfen in Deutschland die Seenotretter der DGzRS Menschen auf dem Meer. Sie fahren auch bei schwerem Sturm hinaus. Gegründet wurde die Gesellschaft 1865. Sie lebt bis heute von Spenden."
  },
- "bildLoesung": "buecher/seewolf/bilder/sw06_04b_in-der-kajuete.svg"
+ "bildLoesung": "buecher/seewolf/bilder/sw06_04b_in-der-kajuete.webp"
 }

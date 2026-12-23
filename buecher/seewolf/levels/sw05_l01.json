@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Ein Brief nach zehn Jahren",
  "buch": "Der Seewolf (Jack London)",
- "bild": "buecher/seewolf/bilder/sw05_01_ein-brief-nach-zehn-jahren.svg",
+ "bild": "buecher/seewolf/bilder/sw05_01_ein-brief-nach-zehn-jahren.webp",
  "szene": "Heute Nacht steht Johansen am Steuer. Sonst redet er nie mit mir. Aber die Luft ist mild, und er wird gesprächig. „Mit achtzehn bin ich von Schweden fortgegangen“, sagt er. „Jetzt bin ich achtunddreißig. Ich war nie wieder zu Hause.“ „Lebt Ihre Mutter noch?“ „Ja. Sie muss um die siebzig sein. Sie arbeitet noch.“ „Und wann haben Sie ihr zuletzt geschrieben?“ Er rechnet lange. „Vor zehn Jahren. Jedes Jahr wollte ich heimfahren, aber immer kam etwas dazwischen. Nach dieser Reise fahre ich. Dann muss sie nicht mehr arbeiten.“",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Post für Seeleute",
   "text": "Ein Brief war damals oft Monate unterwegs. Seeleute holten ihre Post in den großen Häfen ab, manchmal erst nach einem Jahr. Telefon oder Funk gab es auf Schiffen noch nicht."
  },
- "bildLoesung": "buecher/seewolf/bilder/sw05_01b_decke-und-kissen.svg"
+ "bildLoesung": "buecher/seewolf/bilder/sw05_01b_decke-und-kissen.webp"
 }

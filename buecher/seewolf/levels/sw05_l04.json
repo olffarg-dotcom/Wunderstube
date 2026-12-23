@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Herr van Weyden",
  "buch": "Der Seewolf (Jack London)",
- "bild": "buecher/seewolf/bilder/sw05_04_herr-van-weyden.svg",
+ "bild": "buecher/seewolf/bilder/sw05_04_herr-van-weyden.webp",
  "szene": "Wolf Larsen wartet schon in der Kajüte auf mich. Ich mache Wasser warm, hole den Arzneikasten und verbinde ihn. Er lacht dabei, als wäre alles ein Spaß! „Sie sind ein brauchbarer Mensch, Hump“, sagt er. „Uns fehlt ein Steuermann. Ab heute sind Sie das. Sie bekommen fünfundsiebzig Dollar im Monat. Und alle sagen Herr van Weyden zu Ihnen.“ „Aber ich verstehe doch nichts vom Segeln!“ „Nicht nötig.“ „Ich will nicht Steuermann auf diesem Höllenschiff sein!“, rufe ich. Er sieht mich kalt an. „Gute Nacht, Herr van Weyden.“",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Hundewache",
   "text": "Auf Schiffen wechseln sich die Leute Tag und Nacht ab. Meist dauert eine Wache vier Stunden. Die Wache von Mitternacht bis vier Uhr früh nennen deutsche Seeleute Hundewache. Da ist man am müdesten."
  },
- "bildLoesung": "buecher/seewolf/bilder/sw05_04b_der-neue-steuermann.svg"
+ "bildLoesung": "buecher/seewolf/bilder/sw05_04b_der-neue-steuermann.webp"
 }

@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Das Schiff am Strand",
  "buch": "Der Seewolf (Jack London)",
- "bild": "buecher/seewolf/bilder/sw10_04_das-schiff-am-strand.svg",
+ "bild": "buecher/seewolf/bilder/sw10_04_das-schiff-am-strand.webp",
  "szene": "Am Morgen trete ich vor die Tür und erstarre. Dort am Strand liegt ein Schiff ohne Masten! Seile und zerfetzte Segel hängen über die Bordwand. Ich kenne dieses Schiff. Es ist die Ghost! Leise nehme ich mein Gewehr und klettere hinauf. Kein Mensch ist zu sehen. Die Boote fehlen, alle Kojen sind leer. Sind sie geflohen? Dann drehe ich mich um. Vor mir steht Wolf Larsen und starrt mich an. „Warum schießen Sie nicht?“, fragt er ruhig. Ich ziele auf ihn. Aber mein Finger bewegt sich nicht.",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Strandgut",
   "text": "Was macht man mit einem Schiff, das am Strand angespült wird? Schon im Mittelalter gab es darüber Streit. Heute gehört es weiter seinem Besitzer. Wer etwas findet, muss es melden und bekommt oft einen Finderlohn."
  },
- "bildLoesung": "buecher/seewolf/bilder/sw10_04b_warum-schiessen-sie-nicht.svg"
+ "bildLoesung": "buecher/seewolf/bilder/sw10_04b_warum-schiessen-sie-nicht.webp"
 }

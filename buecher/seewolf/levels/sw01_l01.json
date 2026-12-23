@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Stimmen im Nebel",
  "buch": "Der Seewolf (Jack London)",
- "bild": "buecher/seewolf/bilder/sw01_01_stimmen-im-nebel.svg",
+ "bild": "buecher/seewolf/bilder/sw01_01_stimmen-im-nebel.webp",
  "szene": "Ich heiße Humphrey van Weyden und schreibe über Bücher. Heute fahre ich mit der neuen Fähre Martinez über die Bucht von San Francisco. Der Nebel ist so dicht, dass ich nichts sehe. Aber ich höre viel! Ein Mann mit rotem Gesicht erklärt mir jeden Ton. „Rechts tutet eine große Fähre. Sie gibt ein Signal nach dem anderen. Und da bläst einer mit dem Mund in ein kleines Horn: ein kleiner Schoner! Und dieser hier klingt, als säße ihm ein Frosch im Hals. Das ist ein Motorschoner. Er kämpft gegen die Ebbe an.“",
  "sternzeit": null,
  "schritte": [
@@ -100,5 +100,5 @@
   "titel": "Signale im Nebel",
   "text": "Schiffe müssen im Nebel Schallsignale geben. So hören die anderen, dass da jemand ist. Das gilt bis heute, auch wenn es längst Radar gibt."
  },
- "bildLoesung": "buecher/seewolf/bilder/sw01_01b_die-kleine-pfeife.svg"
+ "bildLoesung": "buecher/seewolf/bilder/sw01_01b_die-kleine-pfeife.webp"
 }

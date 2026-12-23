@@ -529,6 +529,30 @@ def seewolf():
     schreiben('seewolf', kapitel, anker, 'Übersetzung Erwin Magnus, Lesefehler berichtigt, sonst', feste_teile=True, schluss_min=60, sprech=nummern_sprechen)
 
 
+def alice():
+    """Antonie Zimmermann 1869, Schreibung angeglichen; Kapiteltitel † (quelle/werkzeuge/berichtigen.py), nicht vorgelesen."""
+    pfad = os.path.join(QUELLE, 'alice', 'quelle', 'alice-berichtigt.md')
+    if not os.path.exists(pfad): return
+    kapitel = kapitel_lesen(pfad, 12)
+    kapitel[0]['vorab'] = ('Hinweis: Dieses Hörbuch folgt der deutschen Übersetzung von Antonie Zimmermann aus dem Jahr 1869. Das Buch von Lewis Carroll erschien 1865. '
+                           'Viele Gedichte darin sind Scherze über Verse, die damals jedes Schulkind kannte. Die Übersetzerin hat dafür deutsche Gedichte genommen.')
+    anker = anker_setzen([(ki, a, t) for ki, k in enumerate(kapitel) for a, t in enumerate(k['absaetze'])], sorted(levels('alice'), key=lambda l: l['id']))
+    schreiben('alice', kapitel, anker, 'Übersetzung Antonie Zimmermann 1869, Schreibung angeglichen, sonst', feste_teile=True, schluss_min=60,
+              sprech=lambda t: nummern_sprechen(t).replace('zu p Reisen allein', 'zu preisen allein').replace('etc.', 'et cetera'))
+
+
+def sturmhoehe():
+    """Alfred Wolfenstein († 1945); Kapiteltitel † (quelle/werkzeuge/berichtigen.py), nicht vorgelesen."""
+    pfad = os.path.join(QUELLE, 'sturmhoehe', 'quelle', 'umwitterte-hoehen-berichtigt.md')
+    if not os.path.exists(pfad): return
+    kapitel = kapitel_lesen(pfad, 34)
+    kapitel[0]['vorab'] = ('Hinweis: Dieses Hörbuch folgt der deutschen Übersetzung von Alfred Wolfenstein, die Umwitterte Höhen heißt. Der Roman von Emily Brontë '
+                           'erschien 1847. Er erzählt von Gewalt in der Familie, auch gegen Kinder und Tiere, von Trunksucht und vom Tod. Außerdem benutzt er das Wort Zigeuner '
+                           'als Schimpfwort. So redeten damals viele. Diese Sicht teilen wir nicht.')
+    anker = anker_setzen([(ki, a, t) for ki, k in enumerate(kapitel) for a, t in enumerate(k['absaetze'])], sorted(levels('sturmhoehe'), key=lambda l: l['id']))
+    schreiben('sturmhoehe', kapitel, anker, 'Übersetzung Alfred Wolfenstein, Lesefehler berichtigt, N-Wort ersetzt, sonst', feste_teile=True, schluss_min=60, sprech=nummern_sprechen)
+
+
 ziel = sys.argv[2:] or ['poe', 'schatzinsel', 'silbersee', 'zeitmaschine']
 if 'poe' in ziel: poe()
 if 'schatzinsel' in ziel: schatzinsel()
@@ -543,3 +567,5 @@ if 'auf-zwei-planeten' in ziel: auf_zwei_planeten()
 if 'blindsicht' in ziel: blindsicht()
 if 'sherlock-holmes' in ziel: sherlock_holmes()
 if 'seewolf' in ziel: seewolf()
+if 'alice' in ziel: alice()
+if 'sturmhoehe' in ziel: sturmhoehe()

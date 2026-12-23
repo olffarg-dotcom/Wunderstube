@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Bitte, bitte!",
  "buch": "Der Seewolf (Jack London)",
- "bild": "buecher/seewolf/bilder/sw09_01_bitte-bitte.svg",
+ "bild": "buecher/seewolf/bilder/sw09_01_bitte-bitte.webp",
  "szene": "Der Morgen ist grau und eiskalt. Ich habe die ganze Nacht gesteuert. Maud wacht unter ihren Decken auf. „Haben wir schon Land?“, fragt sie. „In fünf Tagen vielleicht, wenn der Wind so bleibt.“ Dann sieht sie, wie ich zittere. „Sie sind ja ganz durchgefroren! Zeigen Sie mir, wie man steuert.“ Zum Frühstück gibt es Zwieback, Zunge und kaltes Wasser. Dann übt sie am Ruder. Bald kann sie es so gut wie ich. „Jetzt schlafen Sie, Käptn“, sagt sie. „Bitte, bitte!“ Dagegen bin ich machtlos. Ich krieche in die warmen Decken.",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Zwieback",
   "text": "Schiffszwieback wurde zweimal gebacken und war steinhart. Dafür hielt er sich viele Monate. Matrosen klopften ihn oft auf den Tisch, damit die Käfer herausfielen."
  },
- "bildLoesung": "buecher/seewolf/bilder/sw09_01b_sieben-stunden.svg"
+ "bildLoesung": "buecher/seewolf/bilder/sw09_01b_sieben-stunden.webp"
 }

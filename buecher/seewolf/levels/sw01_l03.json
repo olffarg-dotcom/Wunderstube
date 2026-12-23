@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Ein Blick entscheidet",
  "buch": "Der Seewolf (Jack London)",
- "bild": "buecher/seewolf/bilder/sw01_03_ein-blick-entscheidet.svg",
+ "bild": "buecher/seewolf/bilder/sw01_03_ein-blick-entscheidet.webp",
  "szene": "Ich weiß nicht, wie lange ich schon treibe. Meine Hände sind starr. Da schiebt sich ein Schiff aus dem Nebel, mit drei dreieckigen Segeln vorn. Es rauscht so nah vorbei, dass mich eine Welle überspült. Ich will rufen, aber ich habe keine Stimme mehr. Am Heck stehen zwei Männer. Der eine steuert. Der andere tut gar nichts, er raucht nur eine Zigarre. Langsam dreht er den Kopf und schaut über das Wasser. Sieht er mich? Seine Augen treffen meine. Da springt er ans Ruder und reißt es herum!",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Kaltes Wasser",
   "text": "In kaltem Wasser verliert der Körper sehr schnell Wärme. Schon nach kurzer Zeit werden Arme und Beine schwach. Darum gehört eine Schwimmweste an Bord immer angezogen und nicht in den Schrank."
  },
- "bildLoesung": "buecher/seewolf/bilder/sw01_03b_ruder-im-nebel.svg"
+ "bildLoesung": "buecher/seewolf/bilder/sw01_03b_ruder-im-nebel.webp"
 }

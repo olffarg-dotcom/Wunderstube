@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Der Seeanker",
  "buch": "Der Seewolf (Jack London)",
- "bild": "buecher/seewolf/bilder/sw09_02_der-seeanker.svg",
+ "bild": "buecher/seewolf/bilder/sw09_02_der-seeanker.webp",
  "szene": "Der Wind dreht und wird zum Sturm. Unser Boot ist für solche Wellen viel zu klein. Wenn uns eine von der Seite trifft, kippen wir um! Da fällt mir ein, was die Jäger erzählt haben. Ich hole das Segel ein. Ich lege es zusammen und binde es fest an Mast und Ruder. Dieses Bündel verknote ich mit einer langen Leine vorn am Boot. Dann werfe ich es über Bord. Es schwimmt tief im Wasser und bremst. Jetzt zieht die Leine den Bug immer genau in den Wind. Die Wellen kommen von vorn.",
  "sternzeit": null,
  "schritte": [
@@ -88,5 +88,5 @@
   "titel": "Seeanker",
   "text": "Ein Seeanker berührt den Meeresboden nicht. Er bremst nur im Wasser, wie ein Fallschirm in der Luft. Bis heute haben viele Rettungsinseln einen Seeanker an Bord."
  },
- "bildLoesung": "buecher/seewolf/bilder/sw09_02b_endlich-sonne.svg"
+ "bildLoesung": "buecher/seewolf/bilder/sw09_02b_endlich-sonne.webp"
 }

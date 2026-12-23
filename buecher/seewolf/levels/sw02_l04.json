@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Der Dieb in der Küche",
  "buch": "Der Seewolf (Jack London)",
- "bild": "buecher/seewolf/bilder/sw02_04_der-dieb-in-der-kueche.svg",
+ "bild": "buecher/seewolf/bilder/sw02_04_der-dieb-in-der-kueche.webp",
  "szene": "Meine eigenen Kleider sind trocken! Der Koch hat sie über Nacht aufgehoben. Ich taste nach meiner Geldbörse. Sie ist noch da. Gestern waren 185 Dollar darin. Jetzt klimpern nur noch ein paar kleine Münzen. „Weißt du etwas davon?“, frage ich den Koch. Seine Augen werden böse. „Nennst du mich einen Dieb? Ich haue dir die Nase ein!“ Er hebt die Fäuste. Ich laufe weg, so schnell es mein Knie erlaubt. Später erzähle ich alles Wolf Larsen. Der lächelt nur. „Lernen Sie, selbst auf Ihr Geld aufzupassen!“",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Cockney",
   "text": "Thomas Mugridge ist ein Cockney. So heißen Leute aus dem Osten von London. Man sagt: Ein echter Cockney ist dort geboren, wo man die Glocken der Kirche St. Mary-le-Bow hören kann."
  },
- "bildLoesung": "buecher/seewolf/bilder/sw02_04b_larsen-merkt-sich-die-zahl.svg"
+ "bildLoesung": "buecher/seewolf/bilder/sw02_04b_larsen-merkt-sich-die-zahl.webp"
 }
