@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Was eine Uhr verrät",
  "buch": "Sherlock Holmes (Arthur Conan Doyle)",
- "bild": "buecher/sherlock-holmes/bilder/sh07_01_was-eine-uhr-verraet.svg",
+ "bild": "buecher/sherlock-holmes/bilder/sh07_01_was-eine-uhr-verraet.webp",
  "szene": "Holmes langweilt sich schrecklich. Kein Fall weit und breit, nur Nebel vor dem Fenster. Ich will ihn auf die Probe stellen und gebe ihm eine alte Uhr. „Wem hat sie gehört?“ Holmes dreht sie hin und her und nimmt die Lupe. „Ihrem älteren Bruder“, sagt er. „H. W. steht darauf, das W wie Watson. Und sie ist fünfzig Jahre alt, also ein Erbstück vom Vater. Der Deckel hat Beulen und Kratzer. Ihr Bruder war also nicht ordentlich. Und innen sind vier Nummern vom Pfandhaus eingeritzt. Er musste die Uhr viermal für Geld abgeben! Also war er oft arm. Doch er holte sie auch immer wieder zurück. Also hatte er dazwischen wieder Geld.“",
  "sternzeit": null,
  "schritte": [
@@ -100,5 +100,5 @@
   "titel": "Pfandhaus",
   "text": "Wer Geld brauchte, konnte eine Uhr oder einen Ring im Pfandhaus abgeben. Dafür bekam er Geld geliehen. Zahlte er es zurück, bekam er sein Stück wieder. Pfandhäuser gibt es noch heute."
  },
- "bildLoesung": "buecher/sherlock-holmes/bilder/sh07_01b_besuch.svg"
+ "bildLoesung": "buecher/sherlock-holmes/bilder/sh07_01b_besuch.webp"
 }

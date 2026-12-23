@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Das verschlossene Zimmer",
  "buch": "Sherlock Holmes (Arthur Conan Doyle)",
- "bild": "buecher/sherlock-holmes/bilder/sh08_03_das-verschlossene-zimmer.svg",
+ "bild": "buecher/sherlock-holmes/bilder/sh08_03_das-verschlossene-zimmer.webp",
  "szene": "Etwas ist geschehen! Die Haushälterin weint. „Der Herr hat sich eingeschlossen und antwortet nicht.“ Oben klopfen wir. Stille. Wir werfen uns gegen die Tür, bis sie aufspringt. Bartholomäus Scholto sitzt in seinem Stuhl und ist tot. „Mord“, sagt Holmes leise. In seiner Haut steckt ein langer schwarzer Dorn. „Vorsicht, giftig!“ Holmes schaut sich um. Eine Trittleiter steht unter dem Loch in der Decke. Daneben liegt ein dickes Seil. Eine Flasche ist gesprungen, und ihr Saft stinkt nach Teer. Auf dem Tisch liegt ein Zettel: Das Zeichen der Vier.",
  "sternzeit": null,
  "schritte": [
@@ -16,37 +16,89 @@
     {
      "id": "z1",
      "name": "Schwarzer Dorn",
-     "x": 26,
-     "y": 24,
-     "r": 11
+     "x": 79.2,
+     "y": 58.2,
+     "r": 4.0,
+     "flaechen": [
+      {
+       "x": 70,
+       "y": 56,
+       "w": 18.5,
+       "h": 4.5
+      }
+     ]
     },
     {
      "id": "z2",
      "name": "Trittleiter",
-     "x": 72,
-     "y": 30,
-     "r": 11
+     "x": 67.5,
+     "y": 41.0,
+     "r": 12.5,
+     "flaechen": [
+      {
+       "x": 55,
+       "y": 32,
+       "w": 25,
+       "h": 18
+      },
+      {
+       "x": 52,
+       "y": 50.1,
+       "w": 12,
+       "h": 11.9
+      }
+     ]
     },
     {
      "id": "z3",
      "name": "Seil",
-     "x": 47,
-     "y": 50,
-     "r": 11
+     "x": 5.0,
+     "y": 89.8,
+     "r": 4.9,
+     "flaechen": [
+      {
+       "x": 0,
+       "y": 87,
+       "w": 10,
+       "h": 5.5
+      },
+      {
+       "x": 10.1,
+       "y": 88.5,
+       "w": 31.9,
+       "h": 11.5
+      }
+     ]
     },
     {
      "id": "z4",
      "name": "Gesprungene Flasche",
-     "x": 25,
-     "y": 74,
-     "r": 11
+     "x": 88.0,
+     "y": 85.8,
+     "r": 10.0,
+     "flaechen": [
+      {
+       "x": 78,
+       "y": 76,
+       "w": 20,
+       "h": 19.5
+      }
+     ]
     },
     {
      "id": "z5",
      "name": "Zettel",
-     "x": 74,
-     "y": 76,
-     "r": 11
+     "x": 94.4,
+     "y": 60.2,
+     "r": 4.9,
+     "flaechen": [
+      {
+       "x": 88.7,
+       "y": 57.5,
+       "w": 11.3,
+       "h": 5.5
+      }
+     ]
     }
    ],
    "stoerer": [],
@@ -69,5 +121,5 @@
   "titel": "Kreosot",
   "text": "Die stinkende Flüssigkeit heißt Kreosot. Man machte sie aus Teer und strich damit Holz an, damit es nicht fault. Den Geruch wird man kaum wieder los. Das wird noch wichtig!"
  },
- "bildLoesung": "buecher/sherlock-holmes/bilder/sh08_03b_thaddaeus-hat-angst.svg"
+ "bildLoesung": "buecher/sherlock-holmes/bilder/sh08_03b_thaddaeus-hat-angst.webp"
 }

@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Um die halbe Welt",
  "buch": "Sherlock Holmes (Arthur Conan Doyle)",
- "bild": "buecher/sherlock-holmes/bilder/sh06_01_um-die-halbe-welt.svg",
+ "bild": "buecher/sherlock-holmes/bilder/sh06_01_um-die-halbe-welt.webp",
  "szene": "Zwanzig Jahre lang sucht Jefferson Hope die beiden Männer. Sein schwarzes Haar wird grau. Er zieht von Ort zu Ort und nimmt jede Arbeit an. In Cleveland sieht er Drebber endlich an einem Fenster! Doch Drebber erkennt ihn auch und flieht mit Stangerson nach Europa. Jefferson spart für die Überfahrt und reist hinterher. In Petersburg sind sie gerade nach Paris abgereist. In Paris sind sie gerade nach Kopenhagen gefahren. Auch dort kommt er ein paar Tage zu spät. Aber dann, in London, findet er sie.",
  "sternzeit": null,
  "schritte": [
@@ -109,5 +109,5 @@
   "titel": "Kutscher in London",
   "text": "Wer in London eine Droschke fahren wollte, musste eine schwere Prüfung über alle Straßen bestehen. Diese Prüfung gibt es für Taxifahrer noch heute. Sie heißt „The Knowledge“, das Wissen."
  },
- "bildLoesung": "buecher/sherlock-holmes/bilder/sh06_01b_der-kutscher.svg"
+ "bildLoesung": "buecher/sherlock-holmes/bilder/sh06_01b_der-kutscher.webp"
 }

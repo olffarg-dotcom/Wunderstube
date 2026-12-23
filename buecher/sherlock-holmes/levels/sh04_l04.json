@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Zwei graue Pillen",
  "buch": "Sherlock Holmes (Arthur Conan Doyle)",
- "bild": "buecher/sherlock-holmes/bilder/sh04_04_zwei-graue-pillen.svg",
+ "bild": "buecher/sherlock-holmes/bilder/sh04_04_zwei-graue-pillen.webp",
  "szene": "Die Wirtin hat einen alten, todkranken Hund. Sie hat mich gebeten, ihn von seinen Schmerzen zu erlösen. Holmes löst eine Pille in Milch auf und gibt sie ihm. Alle warten gespannt. Nichts geschieht! Holmes läuft hin und her und trommelt mit den Fingern. „Das ist unmöglich“, murmelt er. Lestrade und Gregson grinsen. Plötzlich ruft er: „Ich hab’s!“ Er nimmt die zweite Pille. Diesmal schläft das arme Tier sofort für immer ein. „In einer Pille war tödliches Gift“, sagt Holmes. „Die andere war ganz harmlos. Das hätte ich vorher wissen müssen.“",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Versuche mit Tieren",
   "text": "Uns tut der Hund heute leid. Er war schon sehr krank, und Doktor Watson sollte ihn ohnehin erlösen. Heute macht das der Tierarzt, mit einem Mittel, das nicht wehtut."
  },
- "bildLoesung": "buecher/sherlock-holmes/bilder/sh04_04b_wiggins-in-der-tuer.svg"
+ "bildLoesung": "buecher/sherlock-holmes/bilder/sh04_04b_wiggins-in-der-tuer.webp"
 }

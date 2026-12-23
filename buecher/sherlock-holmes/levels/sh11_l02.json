@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Vier Namen",
  "buch": "Sherlock Holmes (Arthur Conan Doyle)",
- "bild": "buecher/sherlock-holmes/bilder/sh11_02_vier-namen.svg",
+ "bild": "buecher/sherlock-holmes/bilder/sh11_02_vier-namen.webp",
  "szene": "„Wir waren vier“, sagt Small. „Mahomet Singh und Abdullah Khan standen mit mir am Tor. Dost Akbar brachte den Kaufmann zu uns. Wir mauerten den Schatz in eine Wand der Festung ein. Dann schworen wir: Keiner nimmt mehr als die anderen! Ich zeichnete vier Pläne, für jeden einen, mit vier Kreuzen darauf. Aber auch ein Fürst hatte aufgepasst. Er hatte den Kaufmann mit den Steinen losgeschickt. Und weil er ihm nicht traute, schickte er einen Spion hinterher. Der meldete, dass der Kaufmann verschwunden war. So hat man uns gefangen.“",
  "sternzeit": null,
  "schritte": [
@@ -96,5 +96,5 @@
   "titel": "Sikhs",
   "text": "Die Sikhs gehören zu einer Religion, die vor etwa 500 Jahren in Nordindien entstand. Viele gläubige Männer tragen einen Turban. Singh ist ein sehr häufiger Name und bedeutet Löwe. Khan und Akbar sind dagegen eher muslimische Namen. Das hat Doyle wohl verwechselt."
  },
- "bildLoesung": "buecher/sherlock-holmes/bilder/sh11_02b_die-insel.svg"
+ "bildLoesung": "buecher/sherlock-holmes/bilder/sh11_02b_die-insel.webp"
 }

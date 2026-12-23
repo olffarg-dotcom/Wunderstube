@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Die Zahlen an der Wand",
  "buch": "Sherlock Holmes (Arthur Conan Doyle)",
- "bild": "buecher/sherlock-holmes/bilder/sh05_03_die-zahlen-an-der-wand.svg",
+ "bild": "buecher/sherlock-holmes/bilder/sh05_03_die-zahlen-an-der-wand.webp",
  "szene": "In der Stadt herrscht ein geheimer Rat. Der befiehlt: „Lucy darf Jefferson nicht heiraten! Sie muss den Sohn von Drebber nehmen oder den Sohn von Stangerson. Ihr habt einen Monat Zeit.“ Die beiden haben schon mehrere Frauen. Ferrier wirft sie wütend aus dem Haus. Am nächsten Morgen steckt ein Zettel an seiner Bettdecke: noch neunundzwanzig Tage! Am Tag darauf steht eine 28 an der Zimmerdecke und danach eine 27 an der Haustür. Niemand sieht, wer die Zahlen schreibt. Aus der 27 wird eine 15, aus der 15 eine 10. Und Jefferson kommt nicht. Schließlich steht eine 2 an der Hauswand.",
  "sternzeit": null,
  "schritte": [
@@ -88,5 +88,5 @@
   "titel": "Wahr oder erfunden?",
   "text": "Doyle kannte Utah nur aus Büchern. Dort standen viele Schauergeschichten, die er geglaubt hat. Dass manche Männer mehrere Frauen hatten, stimmt; die Kirche verbot es ab 1890. Die Zahlen an der Wand aber hat Doyle erfunden."
  },
- "bildLoesung": "buecher/sherlock-holmes/bilder/sh05_03b_jefferson-kriecht-herein.svg"
+ "bildLoesung": "buecher/sherlock-holmes/bilder/sh05_03b_jefferson-kriecht-herein.webp"
 }

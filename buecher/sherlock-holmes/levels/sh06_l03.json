@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Rückwärts denken",
  "buch": "Sherlock Holmes (Arthur Conan Doyle)",
- "bild": "buecher/sherlock-holmes/bilder/sh06_03_rueckwaerts-denken.svg",
+ "bild": "buecher/sherlock-holmes/bilder/sh06_03_rueckwaerts-denken.webp",
  "szene": "Am Abend sitzen wir am Kamin. „Wie haben Sie das nur geschafft?“, frage ich. „Ich denke rückwärts“, sagt Holmes. „Vom Ergebnis zurück zum Anfang. Uhr und Geld waren noch da, also war es kein Raub. Da lag aber ein Ehering. Und an der Wand stand Rache. Also ging es um eine alte Liebe. In Cleveland fragte ich nach Drebbers Ehe, und man nannte mir den Namen Hope. Das Pferd vor dem Haus war allein umhergelaufen. Und außer den beiden Männern war niemand gekommen. Also war der Kutscher mit im Haus! Den mussten meine Jungen nur noch suchen.“",
  "sternzeit": null,
  "schritte": [
@@ -100,5 +100,5 @@
   "titel": "Der erste Fall",
   "text": "Dieses Buch von 1887 war die allererste Geschichte mit Sherlock Holmes. Doyle bekam dafür nur 25 Pfund. Später wurde sein Detektiv so berühmt, dass viele glaubten, es gebe ihn wirklich."
  },
- "bildLoesung": "buecher/sherlock-holmes/bilder/sh06_03b_watson-schreibt.svg"
+ "bildLoesung": "buecher/sherlock-holmes/bilder/sh06_03b_watson-schreibt.webp"
 }

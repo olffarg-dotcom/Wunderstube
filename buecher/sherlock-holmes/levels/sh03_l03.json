@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Eine Anzeige in der Zeitung",
  "buch": "Sherlock Holmes (Arthur Conan Doyle)",
- "bild": "buecher/sherlock-holmes/bilder/sh03_03_eine-anzeige-in-der-zeitung.svg",
+ "bild": "buecher/sherlock-holmes/bilder/sh03_03_eine-anzeige-in-der-zeitung.webp",
  "szene": "Am Abend reicht Holmes mir die Zeitung. „Gefunden“, steht da. „Ein goldener Trauring, heute früh in der Brixtonstraße. Abzuholen bei Dr. Watson, Bakerstraße 221b, zwischen 8 und 9 Uhr abends.“ „Aber ich habe doch gar keinen Ring!“, rufe ich. Holmes gibt mir einen, der genauso aussieht. „Meinen eigenen Namen konnte ich nicht nehmen“, sagt er. „Sonst mischt sich gleich die Polizei ein.“ „Und wer wird kommen?“ „Der Mann im braunen Mantel. Oder er schickt einen Freund. Er glaubt bestimmt, dass er den Ring auf der Straße verloren hat.“ Dann bittet er mich, meinen alten Revolver zu holen. Nur für alle Fälle.",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Zeitungen",
   "text": "In London erschienen damals viele Zeitungen, manche morgens, manche abends. Mit einer kleinen Anzeige erreichte man fast die ganze Stadt."
  },
- "bildLoesung": "buecher/sherlock-holmes/bilder/sh03_03b_es-klingelt.svg"
+ "bildLoesung": "buecher/sherlock-holmes/bilder/sh03_03b_es-klingelt.webp"
 }

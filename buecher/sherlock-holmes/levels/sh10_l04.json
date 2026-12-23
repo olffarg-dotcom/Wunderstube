@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Die Schatztruhe",
  "buch": "Sherlock Holmes (Arthur Conan Doyle)",
- "bild": "buecher/sherlock-holmes/bilder/sh10_04_die-schatztruhe.svg",
+ "bild": "buecher/sherlock-holmes/bilder/sh10_04_die-schatztruhe.webp",
  "szene": "Ich darf Fräulein Morstan den Schatz bringen! In der Droschke halte ich die schwere eiserne Truhe fest. Sie sitzt am offenen Fenster im weißen Kleid. „Hier ist Ihr Vermögen“, sage ich fröhlich. Dabei ist mir das Herz schwer. Sie sieht die Truhe kaum an. „Und Sie wären fast getroffen worden?“, fragt sie und wird blass. Der Schlüssel liegt in der Themse, Small hat ihn hineingeworfen. Also nehme ich den Schürhaken vom Ofen und breche das Schloss auf. Der Deckel klappt hoch. Wir starren hinein. Die Truhe ist leer!",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Schatztruhe",
   "text": "Auf dem Verschluss der Truhe ist ein sitzender Buddha zu sehen. Buddha lebte vor etwa 2500 Jahren in Indien. Er lehrte, dass Besitz allein nicht glücklich macht. Das passt gut zu dieser Geschichte!"
  },
- "bildLoesung": "buecher/sherlock-holmes/bilder/sh10_04b_ein-groesserer-schatz.svg"
+ "bildLoesung": "buecher/sherlock-holmes/bilder/sh10_04b_ein-groesserer-schatz.webp"
 }

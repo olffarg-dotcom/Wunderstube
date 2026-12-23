@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "In der Festung",
  "buch": "Sherlock Holmes (Arthur Conan Doyle)",
- "bild": "buecher/sherlock-holmes/bilder/sh11_01_in-der-festung.svg",
+ "bild": "buecher/sherlock-holmes/bilder/sh11_01_in-der-festung.webp",
  "szene": "„Den Schatz habe ich ins Wasser gestreut, Stein für Stein!“, ruft Jonathan Small. Dann erzählt er. „Mit achtzehn ging ich als Soldat nach Indien. Beim Baden im Ganges biss mir ein Krokodil das Bein ab. Danach arbeitete ich auf einer Pflanzung. Da brach der große Aufstand los, und ich floh in die alte Festung von Agra. Dort bewachte ich nachts ein kleines Tor. Zwei Sikhs standen mit mir Wache. Eines Nachts packten sie mich: ‚Ein Mann kommt mit einem Schatz. Mach mit, dann bekommst du ein Viertel. Sonst stirbst du!‘ Und ich machte mit.“",
  "sternzeit": null,
  "schritte": [
@@ -88,5 +88,5 @@
   "titel": "Agra",
   "text": "Die riesige Festung von Agra steht noch heute, aus rotem Sandstein gebaut. Ganz in der Nähe liegt das Taj Mahal, eines der schönsten Bauwerke der Welt."
  },
- "bildLoesung": "buecher/sherlock-holmes/bilder/sh11_01b_der-glanz-der-steine.svg"
+ "bildLoesung": "buecher/sherlock-holmes/bilder/sh11_01b_der-glanz-der-steine.webp"
 }

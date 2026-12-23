@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Die Truppe aus der Bakerstraße",
  "buch": "Sherlock Holmes (Arthur Conan Doyle)",
- "bild": "buecher/sherlock-holmes/bilder/sh04_01_die-truppe-aus-der-bakerstrasse.svg",
+ "bild": "buecher/sherlock-holmes/bilder/sh04_01_die-truppe-aus-der-bakerstrasse.webp",
  "szene": "Beim Frühstück trampeln viele Füße die Treppe herauf. Unsere Wirtin schimpft. Schon poltern sechs Jungen herein, zerlumpt und schmutzig von oben bis unten. „Achtung!“, ruft Holmes. Sofort stehen sie in einer Reihe wie Soldaten. „Habt ihr sie gefunden, Wiggins?“ „Nee, noch nicht“, sagt der größte. „Dann sucht weiter!“ Jeder bekommt einen Schilling. „Das ist meine eigene Polizei“, erklärt mir Holmes. „Vor einem echten Polizisten machen die Leute den Mund zu. Diese Jungen aber kommen überall hin und hören alles.“ Wen sie wohl suchen?",
  "sternzeit": null,
  "schritte": [
@@ -42,5 +42,5 @@
   "titel": "Straßenkinder",
   "text": "In London lebten damals sehr viele Kinder in großer Armut. Manche verkauften Streichhölzer oder putzten Schuhe. Seit 1880 mussten alle Kinder bis zehn Jahre zur Schule gehen."
  },
- "bildLoesung": "buecher/sherlock-holmes/bilder/sh04_01b_auf-die-strasse.svg"
+ "bildLoesung": "buecher/sherlock-holmes/bilder/sh04_01b_auf-die-strasse.webp"
 }

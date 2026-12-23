@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Das Freikorps sucht",
  "buch": "Sherlock Holmes (Arthur Conan Doyle)",
- "bild": "buecher/sherlock-holmes/bilder/sh09_05_das-freikorps-sucht.svg",
+ "bild": "buecher/sherlock-holmes/bilder/sh09_05_das-freikorps-sucht.webp",
  "szene": "Beim Frühstück trampelt es auf der Treppe. Ein Dutzend Straßenjungen stürmt herein und stellt sich in einer Reihe auf. Vorn steht Wiggins. „Ihr sollt ein Dampfboot finden“, sagt Holmes. „Es heißt Aurora. Merkt euch die Farben, von unten nach oben! Der Rumpf ist schwarz. Darauf sind zwei Streifen: rot und noch einmal rot. Der Schornstein ist schwarz, und um ihn herum ist ein Ring: weiß. Also schwarz, rot, rot, schwarz, weiß. Einer wartet bei Smiths Werft, die anderen suchen beide Ufer ab. Wer es findet, bekommt eine Guinee extra!“",
  "sternzeit": null,
  "schritte": [
@@ -42,5 +42,5 @@
   "titel": "Guinee",
   "text": "Eine Guinee war 21 Schillinge wert, einer mehr als ein Pfund. Für einen Straßenjungen war das ein kleines Vermögen."
  },
- "bildLoesung": "buecher/sherlock-holmes/bilder/sh09_05b_holmes-als-matrose.svg"
+ "bildLoesung": "buecher/sherlock-holmes/bilder/sh09_05b_holmes-als-matrose.webp"
 }

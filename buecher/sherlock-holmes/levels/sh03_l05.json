@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Hinten auf der Droschke",
  "buch": "Sherlock Holmes (Arthur Conan Doyle)",
- "bild": "buecher/sherlock-holmes/bilder/sh03_05_hinten-auf-der-droschke.svg",
+ "bild": "buecher/sherlock-holmes/bilder/sh03_05_hinten-auf-der-droschke.webp",
  "szene": "Es wird zehn, es wird elf. Erst kurz vor Mitternacht kommt Holmes zurück und lacht schallend. „Das darf die Polizei nie erfahren! Die Alte winkte eine Droschke heran. ‚Nach Houndsditch!‘, rief sie laut. Kaum war sie eingestiegen, da sprang ich hinten auf. Und los ging die wilde Fahrt.“ Hilf Holmes auf seinem Weg! Die Droschke rasselt von der Bakerstraße quer durch die Stadt bis nach Houndsditch.",
  "sternzeit": null,
  "schritte": [
@@ -103,5 +103,5 @@
   "titel": "Hinten aufspringen",
   "text": "Im Buch sagt Holmes, das müsse jeder Detektiv können. In Wirklichkeit war es sehr gefährlich, denn man konnte leicht unter die Räder kommen. Bitte nicht nachmachen!"
  },
- "bildLoesung": "buecher/sherlock-holmes/bilder/sh03_05b_die-leere-droschke.svg"
+ "bildLoesung": "buecher/sherlock-holmes/bilder/sh03_05b_die-leere-droschke.webp"
 }

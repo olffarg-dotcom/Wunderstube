@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Volle Fahrt voraus",
  "buch": "Sherlock Holmes (Arthur Conan Doyle)",
- "bild": "buecher/sherlock-holmes/bilder/sh10_03_volle-fahrt-voraus.svg",
+ "bild": "buecher/sherlock-holmes/bilder/sh10_03_volle-fahrt-voraus.webp",
  "szene": "Die Aurora schießt aus der Werft! „Hinterher!“, ruft Holmes. „Mehr Kohlen!“ Die Maschine stöhnt, Funken fliegen, das ganze Boot bebt. Wir jagen an Kähnen und Dampfern vorbei. Plötzlich ein Schlepper mit drei Kähnen, mitten im Weg! Wir weichen gerade noch aus. Wieder zieht die Aurora davon. Wir rasen vorbei an den West-India-Docks, um den Bogen bei Deptford, an Greenwich vorbei. Langsam kommen wir näher. Jetzt sehe ich den Mann mit dem Holzbein. Er ballt die Fäuste. Neben ihm steht sein kleiner Gefährte in einer dunklen Decke. Er hebt ein Rohr an den Mund.",
  "sternzeit": null,
  "schritte": [
@@ -124,5 +124,5 @@
   "titel": "Die Menschen der Andamanen",
   "text": "Doyle beschreibt den kleinen Mann im Buch wie ein Ungeheuer. Das ist falsch und verletzend. Solche Bücher prägten damals das Bild von fremden Völkern. Die Ureinwohner der Andamanen sind Jäger und Fischer. Viele starben nach der Ankunft der Briten an fremden Krankheiten."
  },
- "bildLoesung": "buecher/sherlock-holmes/bilder/sh10_03b_im-schlamm.svg"
+ "bildLoesung": "buecher/sherlock-holmes/bilder/sh10_03b_im-schlamm.webp"
 }

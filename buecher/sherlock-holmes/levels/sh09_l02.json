@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Quer durch London",
  "buch": "Sherlock Holmes (Arthur Conan Doyle)",
- "bild": "buecher/sherlock-holmes/bilder/sh09_02_quer-durch-london.svg",
+ "bild": "buecher/sherlock-holmes/bilder/sh09_02_quer-durch-london.webp",
  "szene": "Drei Uhr früh. Holmes ist barfuß über das Dach geklettert, genau wie der Kleine. Unten hält er Toby ein Tuch mit Kreosot vor die Nase. Der Hund schnuppert, den Kopf ganz schief. Dann bellt er los und zieht an der Leine! Wir rennen vom Wasserfass durch den Garten bis zur Mauer. Hinüber! Auf der Landstraße wird es langsam hell. Toby schaut nicht nach links und nicht nach rechts. Immer weiter geht es, durch die Kennington-Lane und durch viele kleine Seitenstraßen, bis zum Knights-Platz. Die Täter haben einen Zickzackweg genommen, damit sie keiner sieht.",
  "sternzeit": null,
  "schritte": [
@@ -103,5 +103,5 @@
   "titel": "Sechs Meilen",
   "text": "So weit laufen Holmes, Watson und Toby in dieser Nacht. Eine englische Meile hat etwa 1,6 Kilometer. Das sind fast zehn Kilometer, und zwar im Laufschritt!"
  },
- "bildLoesung": "buecher/sherlock-holmes/bilder/sh09_02b_toby-ist-ratlos.svg"
+ "bildLoesung": "buecher/sherlock-holmes/bilder/sh09_02b_toby-ist-ratlos.webp"
 }

@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Holmes hält einen Vortrag",
  "buch": "Sherlock Holmes (Arthur Conan Doyle)",
- "bild": "buecher/sherlock-holmes/bilder/sh08_05_holmes-haelt-einen-vortrag.svg",
+ "bild": "buecher/sherlock-holmes/bilder/sh08_05_holmes-haelt-einen-vortrag.webp",
  "szene": "„Es waren zwei“, sagt Holmes. „Am Fensterbrett ist ein Stiefelabdruck und daneben ein runder Kreis. Das ist die Spur von einem Holzbein! Der Mann kam an dem Seil herauf. Beim Hinunterrutschen riss er sich die Hände auf, denn am Seil klebt Blut. Der andere aber kletterte über das Dach. Er lief barfuß und hat winzige Füße. Und der giftige Dorn stammt nicht aus England.“ Da poltert der dicke Polizist Athelney Jones herein. „Alles klar!“, ruft er. „Der Bruder war es. Thaddäus Scholto, Sie sind verhaftet!“",
  "sternzeit": null,
  "schritte": [
@@ -156,5 +156,5 @@
   "titel": "Goethe",
   "text": "Holmes liest Goethe! Der Satz stammt aus dem „Faust“, dem berühmtesten Stück des deutschen Dichters. Auch im englischen Buch steht er auf Deutsch."
  },
- "bildLoesung": "buecher/sherlock-holmes/bilder/sh08_05b_thaddaeus-wird-verhaftet.svg"
+ "bildLoesung": "buecher/sherlock-holmes/bilder/sh08_05b_thaddaeus-wird-verhaftet.webp"
 }

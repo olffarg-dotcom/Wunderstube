@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Die rote Probe",
  "buch": "Sherlock Holmes (Arthur Conan Doyle)",
- "bild": "buecher/sherlock-holmes/bilder/sh01_02_die-rote-probe.svg",
+ "bild": "buecher/sherlock-holmes/bilder/sh01_02_die-rote-probe.webp",
  "szene": "Überall Flaschen, Gläser und blaue Flämmchen. Ganz hinten beugt sich ein großer Mann über einen Tisch. „Ich habe es gefunden!“, ruft er und rennt uns entgegen. Das ist Sherlock Holmes. „Ein Mittel, das Blut erkennt! Sehen Sie her.“ Er sticht sich mit einer Nadel in den Finger und fängt den Tropfen auf. Den rührt er in einen ganzen Liter Wasser. Man sieht nichts mehr davon. Nun wirft er weiße Kristalle hinein. Dann gießt er ein paar Tropfen einer klaren Flüssigkeit dazu. Sofort wird das Wasser dunkel, und brauner Staub sinkt zu Boden.",
  "sternzeit": null,
  "schritte": [
@@ -88,5 +88,5 @@
   "titel": "Blutspuren",
   "text": "Holmes’ Mittel ist erfunden. Erst 1901 konnte der deutsche Arzt Paul Uhlenhuth sicher zeigen, ob ein Fleck von einem Menschen oder von einem Tier stammt."
  },
- "bildLoesung": "buecher/sherlock-holmes/bilder/sh01_02b_haendedruck.svg"
+ "bildLoesung": "buecher/sherlock-holmes/bilder/sh01_02b_haendedruck.webp"
 }

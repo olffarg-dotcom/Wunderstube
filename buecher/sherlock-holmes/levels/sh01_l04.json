@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "„Sie kommen aus Afghanistan“",
  "buch": "Sherlock Holmes (Arthur Conan Doyle)",
- "bild": "buecher/sherlock-holmes/bilder/sh01_04_sie-kommen-aus-afghanistan.svg",
+ "bild": "buecher/sherlock-holmes/bilder/sh01_04_sie-kommen-aus-afghanistan.webp",
  "szene": "In einer Zeitschrift steht, man könne jedem Fremden den Beruf ansehen. „So ein Unsinn!“, schimpfe ich. „Das habe ich geschrieben“, sagt Holmes ruhig. „Ich bin Detektiv. Wenn die Polizei nicht weiterweiß, kommt sie zu mir. Bei Ihnen ging es so: Sie sehen aus wie ein Arzt, halten sich aber gerade wie ein Soldat. Also sind Sie Militärarzt. Ihr Gesicht ist braun, das Handgelenk aber weiß. Also kommen Sie aus einem heißen Land. Ihre Wangen sind eingefallen. Also waren Sie krank. Den linken Arm halten Sie steif. Also wurden Sie verwundet.“",
  "sternzeit": null,
  "schritte": [
@@ -100,5 +100,5 @@
   "titel": "Das Vorbild",
   "text": "Arthur Conan Doyle war selbst Arzt. Sein Lehrer Joseph Bell in Edinburgh erriet oft schon beim Eintreten, was ein Kranker von Beruf war. Nach ihm erfand Doyle seinen Detektiv."
  },
- "bildLoesung": "buecher/sherlock-holmes/bilder/sh01_04b_am-fenster.svg"
+ "bildLoesung": "buecher/sherlock-holmes/bilder/sh01_04b_am-fenster.webp"
 }

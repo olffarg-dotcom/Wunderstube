@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Was weiß dieser Mann?",
  "buch": "Sherlock Holmes (Arthur Conan Doyle)",
- "bild": "buecher/sherlock-holmes/bilder/sh01_03_was-weiss-dieser-mann.svg",
+ "bild": "buecher/sherlock-holmes/bilder/sh01_03_was-weiss-dieser-mann.webp",
  "szene": "Wir wohnen zusammen! Die Zimmer in der Bakerstraße 221b sind hell und gemütlich. Aber was macht Holmes eigentlich den ganzen Tag? Ich schreibe eine Liste. In Chemie weiß er sehr viel. Er kennt jedes Verbrechen aus hundert Jahren. Am Schmutz auf seiner Hose sieht er, aus welchem Stadtteil der Fleck stammt. Von den Sternen dagegen hat er keine Ahnung. Dass sich die Erde um die Sonne dreht, hat er noch nie gehört! Auch Philosophie kennt er nicht, und von Politik versteht er wenig. „Mein Kopf ist wie eine Dachkammer“, sagt er. „Ich räume nur hinein, was ich brauche.“",
  "sternzeit": null,
  "schritte": [
@@ -96,5 +96,5 @@
   "titel": "221b Baker Street",
   "text": "Die Hausnummer 221 gab es damals in der Baker Street noch gar nicht. Heute gibt es dort ein Museum für Sherlock Holmes, und Leute aus aller Welt schreiben ihm Briefe."
  },
- "bildLoesung": "buecher/sherlock-holmes/bilder/sh01_03b_die-liste-im-feuer.svg"
+ "bildLoesung": "buecher/sherlock-holmes/bilder/sh01_03b_die-liste-im-feuer.webp"
 }

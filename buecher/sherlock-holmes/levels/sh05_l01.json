@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Rettung in der Wüste",
  "buch": "Sherlock Holmes (Arthur Conan Doyle)",
- "bild": "buecher/sherlock-holmes/bilder/sh05_01_rettung-in-der-wueste.svg",
+ "bild": "buecher/sherlock-holmes/bilder/sh05_01_rettung-in-der-wueste.webp",
  "szene": "Viele Jahre früher, in Amerika. Durch eine Wüste aus Salz schleppt sich ein Mann. Er heißt John Ferrier. Auf der Schulter trägt er ein Bündel. Vorsichtig setzt er es ab, und heraus schaut ein kleines Mädchen mit goldenen Locken und rosa Röckchen. Sie waren einmal einundzwanzig Leute. Nun leben nur noch sie beide, und es gibt kein Wasser mehr. Müde schlafen sie auf einem Felsen ein. Da steigt am Horizont Staub auf. Wagen, Reiter, Tausende von Menschen! Es sind Mormonen, die eine neue Heimat suchen. Hoch oben sieht einer etwas Rosafarbenes flattern: das Röckchen!",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Der große Zug",
   "text": "Den Zug gab es wirklich. 1847 führte Brigham Young die ersten Mormonen an den Großen Salzsee. Viele waren vorher aus ihrer Heimat vertrieben worden. Aus ihrer Siedlung wurde die Stadt Salt Lake City."
  },
- "bildLoesung": "buecher/sherlock-holmes/bilder/sh05_01b_lucy-ferrier.svg"
+ "bildLoesung": "buecher/sherlock-holmes/bilder/sh05_01b_lucy-ferrier.webp"
 }

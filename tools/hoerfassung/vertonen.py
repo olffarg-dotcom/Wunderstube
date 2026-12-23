@@ -1,7 +1,7 @@
 """Alles, was im Spiel vorgelesen wird, mit Aufnahmen auf dem Stand halten (ein Sprecher, Gemini-Batch).
   python3 tools/hoerfassung/vertonen.py pruefen                     listet fehlende, veraltete und überzählige Aufnahmen (kostenlos, Exit 1 bei Lücken)
   python3 tools/hoerfassung/vertonen.py vertonen ARBEITSORDNER [N]   spricht genau das Fehlende und Veraltete neu (kostet Geld: vorher von Florian freigeben
-                                                                    lassen; braucht GEMINI_KEY_DATEI). N = Nachsprech-Runden für Ausreißer (Standard 1).
+                                                                    lassen; braucht GEMINI_KEY_DATEI; NUR=buch,buch beschränkt auf diese Bereiche). N = Nachsprech-Runden für Ausreißer (Standard 1).
 Danach node tools/bundle.mjs. Das Spiel hat keine Gerätestimme mehr: Was hier fehlt, hat im Spiel keinen Vorlese-Knopf.
 
 Geprüft werden
@@ -75,6 +75,7 @@ def vertonen(arbeit, runden=1):
     import gleichklang
     auftrag, ziel = {}, {}
     for name, ordner, texte in bereiche():
+        if os.environ.get('NUR') and name not in os.environ['NUR'].split(','): continue
         fehlt, alt, _ = stand(ordner, texte)
         for k in fehlt + alt: auftrag[f'{name}--{k}'] = texte[k]; ziel[f'{name}--{k}'] = (ordner, k)
     if not auftrag: print('Alles vertont.'); return

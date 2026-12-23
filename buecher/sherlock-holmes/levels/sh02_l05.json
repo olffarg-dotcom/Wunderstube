@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Der Mann, den keiner sah",
  "buch": "Sherlock Holmes (Arthur Conan Doyle)",
- "bild": "buecher/sherlock-holmes/bilder/sh02_05_der-mann-den-keiner-sah.svg",
+ "bild": "buecher/sherlock-holmes/bilder/sh02_05_der-mann-den-keiner-sah.webp",
  "szene": "„Der Täter ist groß und trägt breite Stiefel“, sagt Holmes. „Er kam mit dem Toten in einer Droschke. Das Pferd hatte drei alte Hufeisen und ein neues. Suchen Sie danach!“ Lestrade und Gregson lächeln ungläubig. In der Droschke frage ich: „Woher wissen Sie das?“ „Aus Spuren“, sagt Holmes. „Wer an eine Wand schreibt, schreibt in Höhe seiner Augen. Diese Schrift ist sehr weit oben. Auch seine Schritte sind lang. Also ist er groß. Das neue Eisen drückt sich scharf ein, und Räder gab es am Tor auch. Also kam eine Droschke. Und die Lippen des Toten rochen nach Säure. Eine Wunde hatte er nicht. Also war es Gift.“",
  "sternzeit": null,
  "schritte": [
@@ -160,5 +160,5 @@
   "titel": "Fuß und Meter",
   "text": "Holmes schätzt den Täter auf sechs Fuß. Ein englischer Fuß hat gut 30 Zentimeter. Der Mann war also etwa 1,83 Meter groß, für damals sehr groß."
  },
- "bildLoesung": "buecher/sherlock-holmes/bilder/sh02_05b_holmes-freut-sich.svg"
+ "bildLoesung": "buecher/sherlock-holmes/bilder/sh02_05b_holmes-freut-sich.webp"
 }

@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Der Weg über das Dach",
  "buch": "Sherlock Holmes (Arthur Conan Doyle)",
- "bild": "buecher/sherlock-holmes/bilder/sh08_04_der-weg-ueber-das-dach.svg",
+ "bild": "buecher/sherlock-holmes/bilder/sh08_04_der-weg-ueber-das-dach.webp",
  "szene": "„Wie kam der Täter herein?“, fragt Holmes. „Denken Sie mit, Watson! Die Tür war von innen verriegelt. Das Fenster auch. Und der Kamin ist viel zu eng. Verstecken konnte er sich hier nirgends. Was bleibt übrig?“ „Das Loch in der Decke!“, rufe ich. Wir klettern hinauf in die geheime Kammer. Dort ist eine Klappe, die auf das Dach führt. Holmes hält die Lampe tief. Im dicken Staub sind Abdrücke von nackten Füßen. Sie sind deutlich und ganz klein, nur halb so groß wie die eines Mannes. Mir läuft es kalt über den Rücken.",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Ausschließen",
   "text": "So wie Holmes arbeiten auch Ärzte. Sie prüfen, welche Krankheiten nicht infrage kommen, bis nur noch wenige übrig bleiben. Das heißt Ausschlussverfahren."
  },
- "bildLoesung": "buecher/sherlock-holmes/bilder/sh08_04b_die-kreosot-spur.svg"
+ "bildLoesung": "buecher/sherlock-holmes/bilder/sh08_04b_die-kreosot-spur.webp"
 }

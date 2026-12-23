@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Wer hat wen betrogen?",
  "buch": "Sherlock Holmes (Arthur Conan Doyle)",
- "bild": "buecher/sherlock-holmes/bilder/sh11_03_wer-hat-wen-betrogen.svg",
+ "bild": "buecher/sherlock-holmes/bilder/sh11_03_wer-hat-wen-betrogen.webp",
  "szene": "„Auf der Insel spielten die Offiziere jeden Abend Karten“, erzählt Small. „Major Scholto verlor sein ganzes Geld. Da verriet ich ihm und Hauptmann Morstan von dem Schatz. Wir machten einen Vertrag. Scholto sollte nachsehen, ob der Schatz noch da ist. Er sollte ihn aber liegen lassen und uns ein Boot schicken. Dafür bekämen die beiden ein Fünftel. Scholto fuhr nach Indien. Er nahm den ganzen Schatz mit und kam nie zurück! Ein Boot schickte er auch nicht. Morstan reiste nach Agra, um zu teilen, wie es verabredet war. Er fand nur ein leeres Loch in der Wand.“",
  "sternzeit": null,
  "schritte": [
@@ -96,5 +96,5 @@
   "titel": "Ein Fünftel",
   "text": "Eine halbe Million geteilt durch fünf sind 100.000 Pfund. Davon hätte jeder der beiden Offiziere die Hälfte bekommen, also 50.000 Pfund. Genau so rechnet es Small im Buch vor."
  },
- "bildLoesung": "buecher/sherlock-holmes/bilder/sh11_03b_das-leere-loch.svg"
+ "bildLoesung": "buecher/sherlock-holmes/bilder/sh11_03b_das-leere-loch.webp"
 }

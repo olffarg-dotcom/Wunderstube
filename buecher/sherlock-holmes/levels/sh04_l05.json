@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Die Falle schnappt zu",
  "buch": "Sherlock Holmes (Arthur Conan Doyle)",
- "bild": "buecher/sherlock-holmes/bilder/sh04_05_die-falle-schnappt-zu.svg",
+ "bild": "buecher/sherlock-holmes/bilder/sh04_05_die-falle-schnappt-zu.webp",
  "szene": "„Die Droschke steht unten, Herr“, meldet Wiggins. „Sehr gut!“ Holmes holt ein Paar Handschellen aus der Schublade. „Sehen Sie, wie schnell sie zuschnappen.“ Dann zieht er einen Koffer hervor. Will er verreisen? „Wiggins, der Kutscher soll heraufkommen und mir helfen.“ Schwere Schritte. Der Kutscher tritt ein, groß und mürrisch. Holmes kniet am Boden und dreht sich nicht einmal um. „Können Sie mir den Riemen fester ziehen?“, fragt er. Der Mann streckt die Hände nach dem Koffer aus. Es klickt. Holmes springt auf, seine Augen blitzen.",
  "sternzeit": null,
  "schritte": [
@@ -148,5 +148,5 @@
   "titel": "Handschellen",
   "text": "Alte Handschellen musste man mit einem Schlüssel zudrehen. Holmes benutzt eine neue Sorte, die von allein einrastet."
  },
- "bildLoesung": "buecher/sherlock-holmes/bilder/sh04_05b_jefferson-hope.svg"
+ "bildLoesung": "buecher/sherlock-holmes/bilder/sh04_05b_jefferson-hope.webp"
 }

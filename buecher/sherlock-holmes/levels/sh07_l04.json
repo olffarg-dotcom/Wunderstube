@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Fahrt ins Ungewisse",
  "buch": "Sherlock Holmes (Arthur Conan Doyle)",
- "bild": "buecher/sherlock-holmes/bilder/sh07_04_fahrt-ins-ungewisse.svg",
+ "bild": "buecher/sherlock-holmes/bilder/sh07_04_fahrt-ins-ungewisse.webp",
  "szene": "Am Theater drängen sich die Leute. An der dritten Säule spricht uns ein kleiner Mann in Kutscherkleidung an. „Ist auch keiner von der Polizei dabei?“ „Darauf gebe ich Ihnen mein Wort“, sagt Fräulein Morstan. Ein Pfiff, und eine Kutsche kommt. Los geht es durch den dichten Nebel! Bald weiß ich nicht mehr, wo wir sind. Aber Holmes kennt jede Straße. „Rochester Row“, murmelt er. „Vincent Square. Jetzt die Vauxhall-Brücke, sehen Sie, dort ist der Fluss! Wordsworth Road. Nun die Larkhall-Gasse.“ Dann halten wir vor einem dunklen Haus.",
  "sternzeit": null,
  "schritte": [
@@ -115,5 +115,5 @@
   "titel": "Londoner Nebel",
   "text": "Der gelbe Nebel kam vom Rauch der vielen Kohleöfen. Er brannte in den Augen und machte krank. Erst 1956 wurde das Heizen mit rauchender Kohle in vielen Stadtteilen verboten."
  },
- "bildLoesung": "buecher/sherlock-holmes/bilder/sh07_04b_der-diener-oeffnet.svg"
+ "bildLoesung": "buecher/sherlock-holmes/bilder/sh07_04b_der-diener-oeffnet.webp"
 }

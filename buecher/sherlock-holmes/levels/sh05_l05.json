@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Das erloschene Feuer",
  "buch": "Sherlock Holmes (Arthur Conan Doyle)",
- "bild": "buecher/sherlock-holmes/bilder/sh05_05_das-erloschene-feuer.svg",
+ "bild": "buecher/sherlock-holmes/bilder/sh05_05_das-erloschene-feuer.webp",
  "szene": "Am zweiten Tag geht das Essen aus. Jefferson zündet ein Feuer an, damit Lucy und ihr Vater es warm haben. Dann geht er jagen. Stunden vergehen, bis er mit seiner Beute zurückkommt. Er ruft. Nur das Echo antwortet. Das Feuer ist fast aus. Die Pferde sind fort und Lucy auch. Der Boden ist von vielen Hufen zertrampelt, und die Spuren führen zurück zur Stadt. Neben dem Feuer ist ein frischer kleiner Hügel. Darauf steckt ein Zettel mit einem Namen: John Ferrier. Einen zweiten Hügel gibt es nicht.",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Der Ring",
   "text": "Jetzt wissen wir, woher der goldene Ring im leeren Haus kam! Er gehörte Lucy. Darum wollte ihn der Mann im braunen Mantel unbedingt zurückhaben."
  },
- "bildLoesung": "buecher/sherlock-holmes/bilder/sh05_05b_der-schwur.svg"
+ "bildLoesung": "buecher/sherlock-holmes/bilder/sh05_05b_der-schwur.webp"
 }

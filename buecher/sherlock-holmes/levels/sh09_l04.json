@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Das verschwundene Boot",
  "buch": "Sherlock Holmes (Arthur Conan Doyle)",
- "bild": "buecher/sherlock-holmes/bilder/sh09_04_das-verschwundene-boot.svg",
+ "bild": "buecher/sherlock-holmes/bilder/sh09_04_das-verschwundene-boot.webp",
  "szene": "Am Ufer steht ein kleines Haus: Mordecai Smith, Boote zu vermieten. Eine Frau mit rotem Gesicht jagt ihren kleinen Sohn, der sich nicht waschen lassen will. Holmes schenkt dem Jungen zwei Schillinge. Die Frau lächelt. „Mein Mann ist seit gestern mit dem Dampfboot weg“, klagt sie. Holmes flüstert mir zu: „Solche Leute dürfen nie merken, dass etwas wichtig ist. Sonst sind sie stumm wie eine Auster. Man muss so tun, als höre man gar nicht richtig hin. Und wenn man etwas Falsches sagt, verbessern sie einen gern!“",
  "sternzeit": null,
  "schritte": [
@@ -86,5 +86,5 @@
   "titel": "Aurora",
   "text": "Aurora hieß bei den Römern die Göttin der Morgenröte. Der Name passt gut, denn das Boot ist früh am Morgen verschwunden. Auch das Polarlicht heißt so: Aurora borealis."
  },
- "bildLoesung": "buecher/sherlock-holmes/bilder/sh09_04b_die-aurora.svg"
+ "bildLoesung": "buecher/sherlock-holmes/bilder/sh09_04b_die-aurora.webp"
 }

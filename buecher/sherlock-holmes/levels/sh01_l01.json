@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Watson sucht ein Zimmer",
  "buch": "Sherlock Holmes (Arthur Conan Doyle)",
- "bild": "buecher/sherlock-holmes/bilder/sh01_01_watson-sucht-ein-zimmer.svg",
+ "bild": "buecher/sherlock-holmes/bilder/sh01_01_watson-sucht-ein-zimmer.webp",
  "szene": "Ich heiße Watson und bin Militärarzt. Im Krieg in Afghanistan traf mich eine Kugel in die Schulter. Danach bekam ich auch noch hohes Fieber. Jetzt bin ich zurück in London, mager wie eine Bohnenstange, und das Hotel ist mir zu teuer. Da treffe ich meinen alten Bekannten Stamford. „Ich suche eine billige Wohnung“, sage ich. Er staunt. „Du bist heute schon der Zweite, der das sagt! Ein Mann aus dem Labor im Krankenhaus will sich eine Wohnung teilen. Er heißt Sherlock Holmes. Aber ich warne dich, er ist ein wenig seltsam.“",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Droschke",
   "text": "Eine Droschke war ein Taxi mit Pferd. In London fuhren damals Tausende davon. Der Kutscher saß draußen auf dem Bock, bei Wind und Regen."
  },
- "bildLoesung": "buecher/sherlock-holmes/bilder/sh01_01b_in-der-droschke.svg"
+ "bildLoesung": "buecher/sherlock-holmes/bilder/sh01_01b_in-der-droschke.webp"
 }

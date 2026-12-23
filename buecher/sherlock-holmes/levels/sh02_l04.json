@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Das Wort an der Wand",
  "buch": "Sherlock Holmes (Arthur Conan Doyle)",
- "bild": "buecher/sherlock-holmes/bilder/sh02_04_das-wort-an-der-wand.svg",
+ "bild": "buecher/sherlock-holmes/bilder/sh02_04_das-wort-an-der-wand.webp",
  "szene": "Lestrade strahlt. In einer dunklen Ecke ist die Tapete abgerissen. Er zündet ein Streichholz an und hält es an die Wand. Dort steht in großen, roten Buchstaben ein Wort: RACHE. „Mit Blut geschrieben!“, flüstert er. „Beim Licht der Kerze!“ Mir läuft es kalt über den Rücken. Holmes holt Maßband und Lupe heraus. Er misst, kriecht über den Boden, legt sich flach hin, pfeift und murmelt vor sich hin. Wie ein Jagdhund auf der Fährte! Dann schaut er sich jeden Buchstaben genau an. Das Streichholz flackert. Gleich ist es aus.",
  "sternzeit": null,
  "schritte": [
@@ -42,5 +42,5 @@
   "titel": "Rache oder Rachel?",
   "text": "Auch im englischen Buch steht das deutsche Wort „Rache“ an der Wand. Dort glaubt Lestrade, jemand wollte „Rachel“ schreiben. In unserer alten Übersetzung fehlt dieser Witz."
  },
- "bildLoesung": "buecher/sherlock-holmes/bilder/sh02_04b_mit-der-lupe.svg"
+ "bildLoesung": "buecher/sherlock-holmes/bilder/sh02_04b_mit-der-lupe.webp"
 }

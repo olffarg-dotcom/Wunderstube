@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Was in den Taschen war",
  "buch": "Sherlock Holmes (Arthur Conan Doyle)",
- "bild": "buecher/sherlock-holmes/bilder/sh02_03_was-in-den-taschen-war.svg",
+ "bild": "buecher/sherlock-holmes/bilder/sh02_03_was-in-den-taschen-war.webp",
  "szene": "Im Flur liegt alles auf einem Haufen: eine goldene Uhr mit einer kurzen Kette, eine Anstecknadel mit einem Hundekopf und roten Augen, ein Täschchen aus Leder mit Visitenkarten und etwas Geld. Auf den Karten steht Enoch J. Drebber aus Cleveland in Amerika. Also war es kein Raub! Dazu ein kleines Buch, in dem der Name Joseph Stangerson steht. Und zwei Briefe, einer für Drebber und einer für Stangerson. Es geht um ein Schiff von Liverpool nach New York. „Er wollte nach Hause“, sagt Gregson. Aber wo steckt dieser Stangerson?",
  "sternzeit": null,
  "schritte": [
@@ -16,37 +16,83 @@
     {
      "id": "z1",
      "name": "Goldene Uhr",
-     "x": 26,
-     "y": 24,
-     "r": 11
+     "x": 25.1,
+     "y": 90.4,
+     "r": 5.5,
+     "flaechen": [
+      {
+       "x": 15,
+       "y": 87.3,
+       "w": 20.2,
+       "h": 6.2
+      }
+     ]
     },
     {
      "id": "z2",
      "name": "Nadel mit Hundekopf",
-     "x": 72,
-     "y": 30,
-     "r": 11
+     "x": 34.5,
+     "y": 85.2,
+     "r": 3.4,
+     "flaechen": [
+      {
+       "x": 31,
+       "y": 83.3,
+       "w": 7,
+       "h": 3.8
+      },
+      {
+       "x": 35.5,
+       "y": 87.2,
+       "w": 9.5,
+       "h": 5.3
+      }
+     ]
     },
     {
      "id": "z3",
      "name": "Visitenkarten",
-     "x": 47,
-     "y": 50,
-     "r": 11
+     "x": 48.6,
+     "y": 83.0,
+     "r": 7.1,
+     "flaechen": [
+      {
+       "x": 38.3,
+       "y": 79,
+       "w": 20.7,
+       "h": 8
+      }
+     ]
     },
     {
      "id": "z4",
      "name": "Kleines Buch",
-     "x": 25,
-     "y": 74,
-     "r": 11
+     "x": 69.2,
+     "y": 84.5,
+     "r": 6.2,
+     "flaechen": [
+      {
+       "x": 60.5,
+       "y": 81,
+       "w": 17.5,
+       "h": 7
+      }
+     ]
     },
     {
      "id": "z5",
      "name": "Zwei Briefe",
-     "x": 74,
-     "y": 76,
-     "r": 11
+     "x": 61.8,
+     "y": 92.4,
+     "r": 7.4,
+     "flaechen": [
+      {
+       "x": 47.5,
+       "y": 88.2,
+       "w": 28.5,
+       "h": 8.3
+      }
+     ]
     }
    ],
    "stoerer": [],
@@ -69,5 +115,5 @@
   "titel": "Telegramm",
   "text": "Seit 1866 lag ein Kabel dauerhaft auf dem Grund des Atlantiks. Damit kam eine Nachricht in Minuten von London nach Amerika. Ein Schiff brauchte über eine Woche."
  },
- "bildLoesung": "buecher/sherlock-holmes/bilder/sh02_03b_lestrade-ruft.svg"
+ "bildLoesung": "buecher/sherlock-holmes/bilder/sh02_03b_lestrade-ruft.webp"
 }

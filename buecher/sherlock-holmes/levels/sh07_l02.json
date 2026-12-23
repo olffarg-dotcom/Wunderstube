@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Fräulein Morstans Rätsel",
  "buch": "Sherlock Holmes (Arthur Conan Doyle)",
- "bild": "buecher/sherlock-holmes/bilder/sh07_02_fraeulein-morstans-raetsel.svg",
+ "bild": "buecher/sherlock-holmes/bilder/sh07_02_fraeulein-morstans-raetsel.webp",
  "szene": "Sie heißt Mary Morstan. Ihre Stimme zittert, aber sie erzählt der Reihe nach. „Mein Vater war Offizier in Indien. Vor fast zehn Jahren kam er nach London und wollte mich treffen. Er ging abends aus dem Hotel und verschwand. Vier Jahre später stand mein Name in der Zeitung: Jemand suchte meine Adresse. Ich gab sie an, und noch am selben Tag kam eine Perle mit der Post! Seitdem kommt jedes Jahr eine. Jetzt habe ich sechs. Und heute kam dieser Brief: ‚Seien Sie um sieben am Theater. Bringen Sie zwei Freunde mit. Aber keine Polizei!‘“",
  "sternzeit": null,
  "schritte": [
@@ -88,5 +88,5 @@
   "titel": "Perlen",
   "text": "Perlen wachsen in Muscheln, wenn etwas Fremdes hineingerät. Damals musste man danach tauchen, und nur in wenigen Muscheln war eine. Darum waren sie so kostbar. Heute züchtet man sie."
  },
- "bildLoesung": "buecher/sherlock-holmes/bilder/sh07_02b_die-weisse-feder.svg"
+ "bildLoesung": "buecher/sherlock-holmes/bilder/sh07_02b_die-weisse-feder.webp"
 }

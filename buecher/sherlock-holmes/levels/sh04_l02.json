@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Gregson hat einen Täter",
  "buch": "Sherlock Holmes (Arthur Conan Doyle)",
- "bild": "buecher/sherlock-holmes/bilder/sh04_02_gregson-hat-einen-taeter.svg",
+ "bild": "buecher/sherlock-holmes/bilder/sh04_02_gregson-hat-einen-taeter.webp",
  "szene": "„Gratulieren Sie mir!“, ruft Gregson. „Ich habe den Mörder! Es ging so: Neben dem Toten lag ein Hut. Ich ging in den Laden, der ihn verkauft hat. Dort gab man mir Drebbers Adresse, eine Pension. Die Wirtin, Frau Charpentier, sah ganz blass aus. Drebber hatte ihre Tochter bedrängt, und die Wirtin hatte ihn hinausgeworfen. Am selben Abend kam er betrunken zurück. Da jagte ihn ihr Sohn Arthur mit einem Stock aus dem Haus. Und wo war Arthur danach? Das weiß keiner. Also habe ich ihn verhaftet!“ Gregson reibt sich die Hände. Holmes sieht seltsam erleichtert aus.",
  "sternzeit": null,
  "schritte": [
@@ -88,5 +88,5 @@
   "titel": "Verdacht und Beweis",
   "text": "Ein Verdacht ist noch kein Beweis. Darum darf man heute niemanden bestrafen, solange seine Schuld nicht bewiesen ist."
  },
- "bildLoesung": "buecher/sherlock-holmes/bilder/sh04_02b_lestrade-bringt-schlimme-nachricht.svg"
+ "bildLoesung": "buecher/sherlock-holmes/bilder/sh04_02b_lestrade-bringt-schlimme-nachricht.webp"
 }

@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Die Flucht von der Insel",
  "buch": "Sherlock Holmes (Arthur Conan Doyle)",
- "bild": "buecher/sherlock-holmes/bilder/sh11_04_die-flucht-von-der-insel.svg",
+ "bild": "buecher/sherlock-holmes/bilder/sh11_04_die-flucht-von-der-insel.webp",
  "szene": "„Eines Tages lag ein junger Mann von der Insel todkrank im Wald“, sagt Small. „Er hieß Tonga. Ich pflegte ihn gesund, viele Wochen lang. Danach wich er nicht mehr von meiner Seite. Tonga hatte ein großes Kanu! Wir packten Wasser, Kokosnüsse und Süßkartoffeln ein. In einer dunklen Nacht ruderten wir los. Aus seinen Matten bauten wir ein Segel. Zehn Tage trieben wir auf dem Meer. Am elften nahm uns ein Schiff auf. Bis wir endlich nach England kamen, vergingen Jahre. Einen treueren Freund als Tonga hat kein Mensch je gehabt.“",
  "sternzeit": null,
  "schritte": [
@@ -88,5 +88,5 @@
   "titel": "Menschen als Schaustücke",
   "text": "Es stimmt leider: Im 19. Jahrhundert wurden Menschen aus fernen Ländern auf Jahrmärkten und in Zoos ausgestellt, auch in Deutschland. Heute weiß man, wie grausam das war."
  },
- "bildLoesung": "buecher/sherlock-holmes/bilder/sh11_04b_ein-schiff.svg"
+ "bildLoesung": "buecher/sherlock-holmes/bilder/sh11_04b_ein-schiff.webp"
 }

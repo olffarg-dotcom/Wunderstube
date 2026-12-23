@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Der singende Betrunkene",
  "buch": "Sherlock Holmes (Arthur Conan Doyle)",
- "bild": "buecher/sherlock-holmes/bilder/sh03_02_der-singende-betrunkene.svg",
+ "bild": "buecher/sherlock-holmes/bilder/sh03_02_der-singende-betrunkene.webp",
  "szene": "„War denn niemand auf der Straße?“, fragt Holmes. Rance grinst. „Nur ein Betrunkener. Der lehnte am Gitter und sang aus vollem Hals ein Lied vom Sternenbanner. Er konnte kaum stehen. Wir mussten ihn stützen.“ „Wie sah er aus?“ „Ein langer Kerl mit rotem Gesicht. Um das Kinn hatte er ein Tuch gewickelt, und er trug einen braunen Mantel.“ „Hatte er eine Peitsche?“ „Eine Peitsche? Nein.“ Holmes setzt den Hut auf. „Den Mann hätten Sie festhalten müssen, Rance. Er war gar nicht betrunken! Er war der, den wir suchen. Er kam zurück, um den Ring zu holen.“",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Peitsche",
   "text": "Wer trug damals immer eine Peitsche bei sich? Ein Kutscher! Holmes hat also schon einen Verdacht. Er sagt es aber nicht laut."
  },
- "bildLoesung": "buecher/sherlock-holmes/bilder/sh03_02b_eine-melodie.svg"
+ "bildLoesung": "buecher/sherlock-holmes/bilder/sh03_02b_eine-melodie.webp"
 }

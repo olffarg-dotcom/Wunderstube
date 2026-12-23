@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Zwischen den Hörnern",
  "buch": "Sherlock Holmes (Arthur Conan Doyle)",
- "bild": "buecher/sherlock-holmes/bilder/sh05_02_zwischen-den-hoernern.svg",
+ "bild": "buecher/sherlock-holmes/bilder/sh05_02_zwischen-den-hoernern.webp",
  "szene": "Zwölf Jahre sind vergangen. John Ferrier hat eine große Farm am Salzsee, und Lucy ist eine junge Frau. Niemand reitet so gut wie sie. Eines Morgens jagt sie auf ihrem Pferd Poncho zur Stadt. Da versperrt eine riesige Rinderherde die Straße. Lucy reitet mitten hinein, denn dort ist eine Lücke. Doch schon schließt sich die Herde um sie. Ein Stier stößt Poncho in die Seite. Das Pferd bäumt sich auf! Überall sind Hörner, und Staub nimmt ihr die Sicht. Fast fällt sie herunter. Da ruft eine Stimme neben ihr. Eine braune Hand greift nach den Zügeln.",
  "sternzeit": null,
  "schritte": [
@@ -42,5 +42,5 @@
   "titel": "Mustang",
   "text": "Mustangs sind wild lebende Pferde in Amerika. Ihre Vorfahren kamen vor etwa 500 Jahren mit den Spaniern über das Meer. Manche liefen davon und lebten frei weiter."
  },
- "bildLoesung": "buecher/sherlock-holmes/bilder/sh05_02b_jefferson-verabschiedet-sich.svg"
+ "bildLoesung": "buecher/sherlock-holmes/bilder/sh05_02b_jefferson-verabschiedet-sich.webp"
 }

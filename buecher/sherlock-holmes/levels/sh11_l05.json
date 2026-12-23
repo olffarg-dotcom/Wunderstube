@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Was aus allen wurde",
  "buch": "Sherlock Holmes (Arthur Conan Doyle)",
- "bild": "buecher/sherlock-holmes/bilder/sh11_05_was-aus-allen-wurde.svg",
+ "bild": "buecher/sherlock-holmes/bilder/sh11_05_was-aus-allen-wurde.webp",
  "szene": "Jones führt Small ab. Endlich ist es still bei uns. „Fräulein Morstan wird meine Frau!“, sage ich. Holmes stöhnt laut. „Das habe ich befürchtet. Ich gratuliere nicht. Liebe bringt nur das Denken durcheinander!“ Dann lächelt er doch. „Sie ist aber eine kluge junge Dame. Sie hat den alten Plan gut aufgehoben.“ Ich zähle zusammen: Ich bekomme eine liebe Frau. Jones bekommt den Ruhm und steht in allen Zeitungen. Thaddäus ist frei. Small muss wieder ins Gefängnis, und auch der Hausmeister Lal Rao wird bestraft, denn er hat ihm heimlich geholfen. Und der Schatz liegt im Fluss.",
  "sternzeit": null,
  "schritte": [
@@ -96,5 +96,5 @@
   "titel": "Wie es weiterging",
   "text": "Doyle schrieb insgesamt vier Romane und 56 kurze Geschichten über Sherlock Holmes. Einmal ließ er ihn sogar sterben. Da protestierten so viele Leser, dass er ihn wieder zurückholen musste."
  },
- "bildLoesung": "buecher/sherlock-holmes/bilder/sh11_05b_der-naechste-fall.svg"
+ "bildLoesung": "buecher/sherlock-holmes/bilder/sh11_05b_der-naechste-fall.webp"
 }

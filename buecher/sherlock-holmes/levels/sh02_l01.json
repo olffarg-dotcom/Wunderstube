@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Spuren im Lehm",
  "buch": "Sherlock Holmes (Arthur Conan Doyle)",
- "bild": "buecher/sherlock-holmes/bilder/sh02_01_spuren-im-lehm.svg",
+ "bild": "buecher/sherlock-holmes/bilder/sh02_01_spuren-im-lehm.webp",
  "szene": "Es ist neblig und grau. „Halt!“, ruft Holmes, obwohl wir noch gar nicht da sind. Den Rest gehen wir zu Fuß. Vor dem leeren Haus Nummer 3 hängen Zettel: Zu vermieten. Ich will gleich hinein. Holmes aber schlendert davor auf und ab und schaut auf den Boden. In der Nacht hat es geregnet, der Lehm ist weich. Am Tor haben sich zwei Radspuren eingedrückt. Daneben sind Hufe zu sehen, einer davon ganz scharf. Auf dem Gartenweg liegt eine große Pfütze. Auf der einen Seite sind schmale, feine Schuhe drum herum gegangen. Breite, grobe Stiefel sind einfach darübergestiegen. Zweimal lächelt Holmes.",
  "sternzeit": null,
  "schritte": [
@@ -16,37 +16,113 @@
     {
      "id": "z1",
      "name": "Radspuren",
-     "x": 26,
-     "y": 24,
-     "r": 11
+     "x": 67.5,
+     "y": 56.4,
+     "r": 5.5,
+     "flaechen": [
+      {
+       "x": 62,
+       "y": 51,
+       "w": 11,
+       "h": 10.8
+      },
+      {
+       "x": 52,
+       "y": 60,
+       "w": 14.5,
+       "h": 11
+      },
+      {
+       "x": 82,
+       "y": 50,
+       "w": 13,
+       "h": 20
+      },
+      {
+       "x": 68,
+       "y": 84,
+       "w": 16,
+       "h": 16
+      }
+     ]
     },
     {
      "id": "z2",
      "name": "Scharfer Hufabdruck",
-     "x": 72,
-     "y": 30,
-     "r": 11
+     "x": 34.5,
+     "y": 91.0,
+     "r": 7.1,
+     "flaechen": [
+      {
+       "x": 26,
+       "y": 87,
+       "w": 17,
+       "h": 8
+      }
+     ]
     },
     {
      "id": "z3",
      "name": "Große Pfütze",
-     "x": 47,
-     "y": 50,
-     "r": 11
+     "x": 78.5,
+     "y": 77.1,
+     "r": 10.5,
+     "flaechen": [
+      {
+       "x": 57,
+       "y": 71.2,
+       "w": 43,
+       "h": 11.8
+      },
+      {
+       "x": 42,
+       "y": 72,
+       "w": 14.9,
+       "h": 8.5
+      }
+     ]
     },
     {
      "id": "z4",
      "name": "Schmale Schuhabdrücke",
-     "x": 25,
-     "y": 74,
-     "r": 11
+     "x": 74.2,
+     "y": 65.5,
+     "r": 6.2,
+     "flaechen": [
+      {
+       "x": 67,
+       "y": 62,
+       "w": 14.5,
+       "h": 7
+      }
+     ]
     },
     {
      "id": "z5",
      "name": "Breite Stiefelabdrücke",
-     "x": 74,
-     "y": 76,
-     "r": 11
+     "x": 53.5,
+     "y": 96.0,
+     "r": 7.1,
+     "flaechen": [
+      {
+       "x": 46,
+       "y": 92,
+       "w": 15,
+       "h": 8
+      },
+      {
+       "x": 10,
+       "y": 78,
+       "w": 14,
+       "h": 10
+      },
+      {
+       "x": 29.5,
+       "y": 71.8,
+       "w": 11.5,
+       "h": 5.2
+      }
+     ]
     }
    ],
    "stoerer": [],
@@ -69,5 +145,5 @@
   "titel": "Fußspuren",
   "text": "Auch heute sichert die Polizei Abdrücke von Schuhen und Reifen. Sie werden fotografiert und mit Gips ausgegossen. So kann man sie später in Ruhe vergleichen."
  },
- "bildLoesung": "buecher/sherlock-holmes/bilder/sh02_01b_gregson-an-der-tuer.svg"
+ "bildLoesung": "buecher/sherlock-holmes/bilder/sh02_01b_gregson-an-der-tuer.webp"
 }

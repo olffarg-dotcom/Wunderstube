@@ -24,7 +24,7 @@ def drucken(ID, NAME, vor, kapitel, stil_text, zeit, fig, ref_text, namen, figur
         lv = json.load(open(f, encoding='utf-8'))
         for st in lv['schritte']:
             if st['mechanik'] == 'suchbild': such[lv['id'][2:].replace('_l', '_')] = [z['name'].replace('†', '') for z in st['ziele'] + st['stoerer']]
-    def prompt(name, motiv, quelle):
+    def prompt(name, motiv, quelle, vorher=None):
         nr = re.match(vor + r'(\d\d_\d\db?)_', name).group(1)
         wer = figuren[nr] if nr in figuren else [k for k, m in namen if re.search(m, motiv)][:5]
         teile = [stil_text, zeit]
@@ -35,6 +35,8 @@ def drucken(ID, NAME, vor, kapitel, stil_text, zeit, fig, ref_text, namen, figur
         if nr in such: zusatz.append('This is a hidden-object picture: each of the following must be clearly visible exactly once, well separated from the others, large enough to tap '
                                      'with a finger and easy to point at (named in German): ' + '; '.join(such[nr]) + '.')
         teile.append(f'Scene (described in German): {motiv}' + (' ' + ' '.join(zusatz) if zusatz else ''))
+        if vorher: teile.append(f'For orientation only, the moment just before (German; keep the same place, time of day and clothing unless the scene above says otherwise, but do NOT show this moment itself): {vorher}')
+        teile.append('Follow the scene exactly: a scene in a room or carriage shows that interior, a scene outdoors shows no room. Faces show the mood of the scene, no needless smiling. Each person appears only once.')
         teile.append('Camera and lighting as the scene suggests; one clear main subject, the background simple. The painted scene continues past all four edges of the picture: no brushed, faded or torn paper edge, no border line. All four corners show only scenery: no initials, no signatures, no marks.')
         n = neg.replace('text, letters, numbers, ', 'any other text, ', 1) if nr in erlaubt else neg
         teile.append(f'Avoid: {n}.')
@@ -57,8 +59,10 @@ def drucken(ID, NAME, vor, kapitel, stil_text, zeit, fig, ref_text, namen, figur
         text = open(f'/mnt/project-files/buecher/{ID}/texte/drehbuch-kapitel-{kap:02d}.md', encoding='utf-8').read()
         print(f'## Kapitel {kap} – ' + re.search(r'Drehbuch Kapitel \d+ „(.+)“', text).group(1) + '\n')
         for zeile in re.findall(r'\*\*Bild:\*\* (.+)', text):
+            vorher = None  # Lösungsbilder bekommen das Motiv des Szenenbildes zur Orientierung (gleicher Ort)
             for name, motiv in re.findall(r'`(' + vor + r'\d\d_\d\db?_[a-z0-9-]+)\.png` – (.+?)(?= · Lösungsbild |$)', zeile):
-                p = prompt(name, motiv.replace('†', '').rstrip('.') + '.', f'{NAME} Kapitel {kap}'); print(p); anzahl += 1
+                p = prompt(name, motiv.replace('†', '').rstrip('.') + '.', f'{NAME} Kapitel {kap}', vorher); print(p); anzahl += 1
+                vorher = motiv.replace('†', '').rstrip('.') + '.'
                 gesehen.add('_'.join(name[2:].split('_')[:2])); benutzt |= set(re.findall(rf'ref_{vor}-[a-z-]+', p))
     for menge in (figuren, sonder, anders, such, erlaubt): assert set(menge) <= gesehen, set(menge) - gesehen
     assert benutzt == set(ref.values()), set(ref.values()) - benutzt

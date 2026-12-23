@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Ein Hund wird gebraucht",
  "buch": "Sherlock Holmes (Arthur Conan Doyle)",
- "bild": "buecher/sherlock-holmes/bilder/sh09_01_ein-hund-wird-gebraucht.svg",
+ "bild": "buecher/sherlock-holmes/bilder/sh09_01_ein-hund-wird-gebraucht.webp",
  "szene": "Zuerst bringe ich Fräulein Morstan nach Hause. Gern würde ich ihr etwas Liebes sagen. Aber ich traue mich nicht, denn sie ist bald so reich! Um zwei Uhr nachts klopfe ich beim alten Sherman, der viele Tiere hat. Oben geht ein Fenster auf. „Weg da, oder ich lasse dreiundvierzig Hunde raus!“ „Ich brauche nur einen“, rufe ich. „Ich zähle bis drei, dann werfe ich eine Schlange!“ „Herr Sherlock Holmes …“, beginne ich. Da knallt das Fenster zu, und die Tür geht auf. „Ein Freund von Herrn Holmes ist immer willkommen“, sagt der Alte freundlich.",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Hundenasen",
   "text": "Ein Hund riecht viel besser als wir. Er hat bis zu 300 Millionen Riechzellen, ein Mensch nur einige Millionen. Darum helfen Hunde der Polizei bis heute."
  },
- "bildLoesung": "buecher/sherlock-holmes/bilder/sh09_01b_toby.svg"
+ "bildLoesung": "buecher/sherlock-holmes/bilder/sh09_01b_toby.webp"
 }

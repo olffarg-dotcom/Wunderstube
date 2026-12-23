@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Das Zimmer im Hotel",
  "buch": "Sherlock Holmes (Arthur Conan Doyle)",
- "bild": "buecher/sherlock-holmes/bilder/sh04_03_das-zimmer-im-hotel.svg",
+ "bild": "buecher/sherlock-holmes/bilder/sh04_03_das-zimmer-im-hotel.webp",
  "szene": "„Ich habe alle Hotels am Bahnhof abgesucht“, berichtet Lestrade. „Im letzten wohnte Stangerson. Doch er machte nicht auf, und wir mussten die Tür aufbrechen. Er war tot, erstochen. Wieder stand das Wort Rache an der Wand. Das Fenster war offen, und draußen lehnte eine Leiter. Ein Milchjunge hat den Täter gesehen: groß, rotes Gesicht, brauner Mantel. Er stieg ganz ruhig herunter, wie ein Handwerker.“ „Was lag im Zimmer?“, fragt Holmes. „Nichts Wichtiges. Ein Roman auf dem Bett, eine Pfeife auf dem Stuhl, ein Glas Wasser auf dem Tisch. Und auf dem Fensterbrett ein Schächtelchen mit zwei Pillen.“",
  "sternzeit": null,
  "schritte": [
@@ -16,37 +16,77 @@
     {
      "id": "z1",
      "name": "Roman",
-     "x": 26,
-     "y": 24,
-     "r": 11
+     "x": 17.8,
+     "y": 66.2,
+     "r": 6.7,
+     "flaechen": [
+      {
+       "x": 5.5,
+       "y": 62.5,
+       "w": 24.5,
+       "h": 7.5
+      }
+     ]
     },
     {
      "id": "z2",
      "name": "Pfeife",
-     "x": 72,
-     "y": 30,
-     "r": 11
+     "x": 57.5,
+     "y": 65.5,
+     "r": 3.6,
+     "flaechen": [
+      {
+       "x": 51,
+       "y": 63.5,
+       "w": 13,
+       "h": 4.0
+      }
+     ]
     },
     {
      "id": "z3",
      "name": "Glas Wasser",
-     "x": 47,
-     "y": 50,
-     "r": 11
+     "x": 79.0,
+     "y": 61.6,
+     "r": 4.0,
+     "flaechen": [
+      {
+       "x": 75,
+       "y": 58.3,
+       "w": 8,
+       "h": 6.7
+      }
+     ]
     },
     {
      "id": "z4",
      "name": "Schachtel mit Pillen",
-     "x": 25,
-     "y": 74,
-     "r": 11
+     "x": 71.0,
+     "y": 54.0,
+     "r": 4.4,
+     "flaechen": [
+      {
+       "x": 64.5,
+       "y": 51.5,
+       "w": 13.0,
+       "h": 5.0
+      }
+     ]
     },
     {
      "id": "z5",
      "name": "Leiter am Fenster",
-     "x": 74,
-     "y": 76,
-     "r": 11
+     "x": 59.5,
+     "y": 41.1,
+     "r": 8.0,
+     "flaechen": [
+      {
+       "x": 51.5,
+       "y": 31,
+       "w": 16.0,
+       "h": 20.3
+      }
+     ]
     }
    ],
    "stoerer": [],
@@ -69,5 +109,5 @@
   "titel": "Pillen",
   "text": "Tabletten aus der Fabrik waren damals noch neu. Meist rollte der Apotheker die Pillen mit der Hand, eine nach der anderen."
  },
- "bildLoesung": "buecher/sherlock-holmes/bilder/sh04_03b_zwei-graue-pillen.svg"
+ "bildLoesung": "buecher/sherlock-holmes/bilder/sh04_03b_zwei-graue-pillen.webp"
 }

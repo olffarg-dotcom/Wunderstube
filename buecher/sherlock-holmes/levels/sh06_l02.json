@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Der Kutscher erzählt",
  "buch": "Sherlock Holmes (Arthur Conan Doyle)",
- "bild": "buecher/sherlock-holmes/bilder/sh06_02_der-kutscher-erzaehlt.svg",
+ "bild": "buecher/sherlock-holmes/bilder/sh06_02_der-kutscher-erzaehlt.webp",
  "szene": "Jefferson Hope sitzt auf der Wache und spricht ganz ruhig. „Mein Herz ist krank“, sagt er. „Ich lebe nicht mehr lange, darum lüge ich nicht. In jener Nacht stieg Drebber betrunken in meine Droschke. Ich brachte ihn in das leere Haus und zündete eine Kerze an. Da erkannte er mich. Ich gab ihm zwei Pillen zur Wahl. Eine war giftig, und die andere schluckte ich selbst. Er starb, und ich lebte. Vor Aufregung blutete meine Nase. Mit dem Blut schrieb ich das Wort an die Wand. Unterwegs merkte ich, dass Lucys Ring fehlte. Ich kehrte um, aber da stand schon ein Polizist.“",
  "sternzeit": null,
  "schritte": [
@@ -88,5 +88,5 @@
   "titel": "Selbstjustiz",
   "text": "Wenn jemand einen Verbrecher auf eigene Faust bestraft, nennt man das Selbstjustiz. Sie ist verboten. Nur ein Gericht darf urteilen, denn es hört beide Seiten an."
  },
- "bildLoesung": "buecher/sherlock-holmes/bilder/sh06_02b_watson-hoert-das-herz.svg"
+ "bildLoesung": "buecher/sherlock-holmes/bilder/sh06_02b_watson-hoert-das-herz.webp"
 }

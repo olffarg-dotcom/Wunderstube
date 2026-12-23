@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Einlass nur für Freunde",
  "buch": "Sherlock Holmes (Arthur Conan Doyle)",
- "bild": "buecher/sherlock-holmes/bilder/sh08_02_einlass-nur-fuer-freunde.svg",
+ "bild": "buecher/sherlock-holmes/bilder/sh08_02_einlass-nur-fuer-freunde.webp",
  "szene": "Thaddäus klopft an die kleine eiserne Tür. Ein breiter Mann mit einer Laterne macht auf. „Herr Thaddäus darf herein“, brummt er. „Die anderen nicht. Ich habe meinen Befehl!“ Betteln hilft nicht. Da tritt Holmes ins Licht. „Mc. Murdo!“, sagt er freundlich. „Wissen Sie noch? Vor vier Jahren gab es einen Boxabend. Drei Runden hat einer mit Ihnen gekämpft. Das war ich!“ Der Mann reißt die Augen auf.",
  "sternzeit": null,
  "schritte": [
@@ -86,5 +86,5 @@
   "titel": "Boxen",
   "text": "Früher boxte man mit bloßen Fäusten. Seit 1867 gibt es Regeln, die Handschuhe und feste Runden von drei Minuten vorschreiben. Sie gelten im Kern noch heute."
  },
- "bildLoesung": "buecher/sherlock-holmes/bilder/sh08_02b_hand-in-hand.svg"
+ "bildLoesung": "buecher/sherlock-holmes/bilder/sh08_02b_hand-in-hand.webp"
 }

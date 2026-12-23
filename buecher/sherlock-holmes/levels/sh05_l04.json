@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Durch die Adlerschlucht",
  "buch": "Sherlock Holmes (Arthur Conan Doyle)",
- "bild": "buecher/sherlock-holmes/bilder/sh05_04_durch-die-adlerschlucht.svg",
+ "bild": "buecher/sherlock-holmes/bilder/sh05_04_durch-die-adlerschlucht.webp",
  "szene": "Leise klettern die drei aus dem Seitenfenster. Eine Wolke verdeckt den Mond. Sie huschen durch den Garten bis zur Hecke. Halt! Zwei Wächter treffen sich ganz nah. „Neun und sieben“, sagt der eine. „Sieben und fünf“, antwortet der andere. Das ist die Losung! Kaum sind die Männer fort, laufen die drei über die Felder zur Straße. Von dort geht es in die Adlerschlucht, wo zwei Pferde und ein Maultier warten. Dann hinauf in die Berge! Hoch oben auf einem Felsen steht noch ein letzter Posten.",
  "sternzeit": null,
  "schritte": [
@@ -103,5 +103,5 @@
   "titel": "Losung",
   "text": "Eine Losung ist ein geheimes Wort. Wer es nicht kennt, darf nicht vorbei. Heute benutzen wir dafür Passwörter. Und genau wie hier gilt: Sag sie nie laut, wenn jemand zuhören kann!"
  },
- "bildLoesung": "buecher/sherlock-holmes/bilder/sh05_04b_sonnenaufgang.svg"
+ "bildLoesung": "buecher/sherlock-holmes/bilder/sh05_04b_sonnenaufgang.webp"
 }

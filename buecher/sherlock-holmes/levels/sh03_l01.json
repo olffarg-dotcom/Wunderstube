@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Die Nacht des Schutzmanns",
  "buch": "Sherlock Holmes (Arthur Conan Doyle)",
- "bild": "buecher/sherlock-holmes/bilder/sh03_01_die-nacht-des-schutzmanns.svg",
+ "bild": "buecher/sherlock-holmes/bilder/sh03_01_die-nacht-des-schutzmanns.webp",
  "szene": "In einem engen Hof wohnt John Rance. Er war in der Nacht als Erster im leeren Haus. Müde sitzt er auf seinem Sofa. Holmes dreht ein Goldstück zwischen den Fingern, und plötzlich erzählt Rance gern. „Um elf gab es eine Schlägerei im Weißen Hirsch. Gegen eins fing es an zu regnen. Nach zwei Uhr kam ich in die Brixtonstraße. Da sah ich Licht im leeren Haus! Ich ging bis zur Tür. Aber dann bin ich erst einmal zum Gartentor zurück. Es war so unheimlich still. Endlich ging ich doch hinein und sah den Toten. Da lief ich hinaus und pfiff nach meinen Kameraden.“",
  "sternzeit": null,
  "schritte": [
@@ -88,5 +88,5 @@
   "titel": "Trillerpfeife",
   "text": "Funkgeräte gab es noch nicht. Die Londoner Polizisten riefen Hilfe mit einer Pfeife, die man weit hören konnte. Ab 1884 bekamen sie dafür ein neues, besonders lautes Modell."
  },
- "bildLoesung": "buecher/sherlock-holmes/bilder/sh03_01b_rance-springt-auf.svg"
+ "bildLoesung": "buecher/sherlock-holmes/bilder/sh03_01b_rance-springt-auf.webp"
 }

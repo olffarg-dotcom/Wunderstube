@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Der Schatz unter dem Dach",
  "buch": "Sherlock Holmes (Arthur Conan Doyle)",
- "bild": "buecher/sherlock-holmes/bilder/sh08_01_der-schatz-unter-dem-dach.svg",
+ "bild": "buecher/sherlock-holmes/bilder/sh08_01_der-schatz-unter-dem-dach.webp",
  "szene": "„Mein Bruder ist schlau!“, erzählt Thaddäus in der Kutsche. „Sechs Jahre haben wir den Garten umgegraben. Nichts! Da dachte er: Der Schatz muss im Haus sein. Er maß die Höhe des Hauses von außen: 74 Fuß. Dann maß er innen alle Zimmer und Decken zusammen: nur 70 Fuß. Vier Fuß fehlten! Die konnten nur ganz oben sein. Also schlug er ein Loch in die Decke des obersten Zimmers. Und tatsächlich, darüber war eine geheime Kammer. Dort stand die Schatzkiste auf zwei Balken. Gestern haben wir sie heruntergelassen.“",
  "sternzeit": null,
  "schritte": [
@@ -88,5 +88,5 @@
   "titel": "Rechne nach!",
   "text": "74 minus 70 ist 4. Vier Fuß sind etwa 1,20 Meter. So hoch ungefähr war die geheime Kammer. Nachmessen lohnt sich!"
  },
- "bildLoesung": "buecher/sherlock-holmes/bilder/sh08_01b_vor-der-mauer.svg"
+ "bildLoesung": "buecher/sherlock-holmes/bilder/sh08_01b_vor-der-mauer.webp"
 }

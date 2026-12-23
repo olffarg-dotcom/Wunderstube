@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Die alte Frau",
  "buch": "Sherlock Holmes (Arthur Conan Doyle)",
- "bild": "buecher/sherlock-holmes/bilder/sh03_04_die-alte-frau.svg",
+ "bild": "buecher/sherlock-holmes/bilder/sh03_04_die-alte-frau.webp",
  "szene": "Schlurfende Schritte auf der Treppe. Doch statt eines starken Mannes humpelt eine alte Frau herein! „Der Ring gehört meiner Tochter Sally“, sagt sie und macht einen tiefen Knicks. „Sie war gestern im Zirkus.“ „Wo wohnen Sie?“, frage ich. „In Houndsditch.“ „Von dort kommt man auf dem Weg zum Zirkus nicht durch die Brixtonstraße“, sagt Holmes. Die Alte sieht ihn scharf an. „Sally wohnt ja auch in Peckham! Ich heiße Sawyer, und sie heißt Dennis, weil sie Tom Dennis geheiratet hat.“ Holmes gibt mir ein Zeichen. Ich soll ihr den Ring geben und so tun, als glaubte ich ihr alles.",
  "sternzeit": null,
  "schritte": [
@@ -86,5 +86,5 @@
   "titel": "Beschatten",
   "text": "Wenn Detektive jemandem heimlich folgen, nennt man das beschatten. Sie bleiben dabei gern auf der anderen Straßenseite. Genau das macht Holmes hier auch."
  },
- "bildLoesung": "buecher/sherlock-holmes/bilder/sh03_04b_holmes-schleicht-hinterher.svg"
+ "bildLoesung": "buecher/sherlock-holmes/bilder/sh03_04b_holmes-schleicht-hinterher.webp"
 }

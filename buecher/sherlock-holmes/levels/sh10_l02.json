@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Wo versteckt man ein Schiff?",
  "buch": "Sherlock Holmes (Arthur Conan Doyle)",
- "bild": "buecher/sherlock-holmes/bilder/sh10_02_wo-versteckt-man-ein-schiff.svg",
+ "bild": "buecher/sherlock-holmes/bilder/sh10_02_wo-versteckt-man-ein-schiff.webp",
  "szene": "Beim Fahren erzählt Holmes: „Die Jungen haben jeden Steg abgesucht. Wo war die Aurora? Ich habe mich gefragt: Was würde ich tun? Ich würde das Boot zur Reparatur geben! In einer Werft steht es im Schuppen, und keiner sieht es. Aber man bekommt es in ein paar Stunden zurück. Also fragte ich als Matrose in allen Werften nach. Fünfzehnmal umsonst! In der sechzehnten stand sie. Ein Mann mit Holzbein hatte sie gebracht. Das Steuer sei kaputt, sagte er. Dabei war es völlig heil! Um acht Uhr heute Abend wird sie abgeholt.“",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Werften in London",
   "text": "London hatte damals den größten Hafen der Welt. Am Ufer der Themse reihten sich Werften, Lagerhäuser und Stege kilometerweit aneinander. Dort ein Boot zu finden war sehr schwer."
  },
- "bildLoesung": "buecher/sherlock-holmes/bilder/sh10_02b_das-weisse-tuch.svg"
+ "bildLoesung": "buecher/sherlock-holmes/bilder/sh10_02b_das-weisse-tuch.webp"
 }
