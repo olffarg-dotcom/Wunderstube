@@ -142,6 +142,10 @@
         $('button', { text: 'Abbrechen', onclick: schliessen })));
     document.getElementById('spiel').append(o);
   }
+  // E-Mail aus dem Aufruf „Welches Buch fehlt dir?“ (Über das Spiel), ohne Gerätedaten
+  function buchwunsch() {
+    location.href = `mailto:${KONTAKT}?subject=${encodeURIComponent('Wunderstube – Buchwunsch')}`;
+  }
   function symbol(name) {
     const e = $('span', { class: 'k-sym' });
     const s = window.WS_SYMBOL && WS_SYMBOL.svg(name);
@@ -388,6 +392,15 @@
       $('h3', { text: 'Fabelbuch der Wunderstube' }),
       p('Im Originalwortlaut, gesprochen von einer KI-Stimme. Texte von Project Gutenberg und Wikisource:'),
       $('ul', { class: 'anleitung' }, FABEL_QUELLEN.map(([t, u]) => $('li', {}, link(t, u)))),
+      // Aufruf zum Mitmachen (von Florian freigegeben 23.12.2026)
+      $('h2', { text: 'Welches Buch fehlt dir?' }),
+      p('Mit der Wunderstube möchte ich alte Geschichten und kleine Spiele verbinden. Am schönsten fände ich es, wenn daraus ein Gemeinschaftsprojekt wird, für alle, die gern lesen.'),
+      p('Dir fehlt ein Buch? Schreib mir, welches du dir wünschst. Titel und Autor genügen.'),
+      p('Wenn du magst, kannst du auch selbst an einem Buch mitarbeiten. Ich bereite die Spieltexte und Rätsel vor und schicke dir eine Anleitung mit fertigen Anweisungen (Prompts). Damit lässt du Bilder und Tonaufnahmen von einer KI erstellen. Das kostet beim KI-Anbieter etwas, je nach Umfang des Buchs meist zwischen 10 und 25 Euro. Diese Kosten kann ich leider nicht übernehmen, denn die Wunderstube ist ein Hobby, an dem ich nichts verdiene. Ich prüfe deine Dateien, und wenn alles passt, kommt das Buch ins Spiel.'),
+      p('Wichtig ist, dass wir das Buch verwenden dürfen. Gemeinfrei ist es in Deutschland in der Regel, wenn der Autor seit mehr als 70 Jahren tot ist, bei Übersetzungen auch der Übersetzer. Neuere Bücher gehen nur, wenn ihre Lizenz die Nutzung im Spiel erlaubt. Du bist unsicher? Schreib mir trotzdem, ich schaue nach.'),
+      p('Jeden Wunsch kann ich nicht erfüllen, und manches wird dauern. Aber ich freue mich über jede Nachricht.'),
+      p('Florian'),
+      $('button', { class: 'haupt', 'data-stumm': '', text: '✉ Florian schreiben', onclick: buchwunsch }),
       $('h2', { text: 'Danke' }),
       p('Dieses Spiel gäbe es nicht ohne die Menschen, die alte Bücher abschreiben, prüfen und frei ins Netz stellen. Herzlichen Dank an:'),
       $('ul', { class: 'anleitung' },

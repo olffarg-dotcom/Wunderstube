@@ -12,6 +12,8 @@
   const LEVEL = () => window.WUNDERSTUBE_LEVEL || {};
 
   // Belohnung († Startwerte): 1–2 Sterne = 1 Reisepunkt, 3 Sterne = 2; Perlen = Sterne. Meisterstück doppelt.
+  // Perlen gibt es je Level nur einmal (Florian 23.12.2026): Wer sich verbessert, bekommt nur die neuen Sterne bezahlt.
+  // Sind alle Level eines Spiels mit 3 Sternen gelöst, lässt es sich zurücksetzen und bringt noch einmal alle Perlen.
   const belohnung = (s, meister) => { const f = meister ? 2 : 1; return { rp: (s >= 3 ? 2 : s >= 1 ? 1 : 0) * f, perlen: s * f }; };
 
   function zufall(seed) {
@@ -28,6 +30,7 @@
     return st.zv[id];
   };
   const anzahl = sp => (LEVEL()[sp.id] || []).length;
+  const gemeistert = sp => { const d = daten(sp.id), n = anzahl(sp); if (!n) return false; for (let i = 1; i <= n; i++) if ((d.sterne[i] || 0) < 3) return false; return true; };
   const sterneSumme = d => Object.values(d.sterne || {}).reduce((a, b) => a + b, 0);
   const heute = () => new Date().toLocaleDateString('sv');
   // Symbol als eigene Zeichnung (js/zeitvertreib/symbole.js), sonst Zeichen
@@ -68,7 +71,7 @@
 
   // Fabelbuch: jede Seite wird durch ein Siegel (Meisterstück) freigeschaltet
   function siegelGesamt() {
-    let n = 0; for (const sp of spiele) { if (sp.art !== 'level') continue; const d = daten(sp.id); for (let b = 10; b <= anzahl(sp); b += 10) if (d.sterne[b]) n++; }
+    let n = 0; for (const sp of spiele) { if (sp.art !== 'level') continue; const d = daten(sp.id); for (let b = 10; b <= anzahl(sp); b += 10) if (d.sterne[b] || d.runden) n++; } // nach dem Zurücksetzen bleiben alle Siegel
     return n;
   }
   // Seitenzahl = vorhandene Fabeln (Siegel aus allen Blöcken zählen; mehr Siegel als Seiten bleiben gutgeschrieben)
@@ -125,7 +128,11 @@
         $('button', { 'aria-label': 'Zur Wunderstube', text: '←', onclick: sammlung }),
         $('h1', {}, symbol(sp, 'ws-h-sym'), ' ' + sp.titel),
         $('button', { 'aria-label': 'Spielregeln', text: '?', onclick: () => regelnZeigen(sp, seite) })),
-      $('p', { class: 'unter', text: `${sterneSumme(d)} von ${n * 3} Sternen` }),
+      $('p', { class: 'unter', text: `${sterneSumme(d)} von ${n * 3} Sternen${d.runden ? ` · schon ${d.runden}-mal gemeistert` : ''}` }),
+      gemeistert(sp)
+        ? $('div', { class: 'ws-block ws-neustart' }, $('p', { text: `Alle ${n} Level mit 3 Sternen! Du kannst das Spiel zurücksetzen und die Perlen noch einmal verdienen.` }),
+          $('button', { class: 'haupt', text: '↺ Zurücksetzen', onclick: () => zuruecksetzen(sp, seite) }))
+        : $('p', { class: 'hinweis-klein', text: `Perlen gibt es für jeden Stern einmal. Hast du alle ${n} Level mit 3 Sternen gelöst, kannst du das Spiel zurücksetzen und sie noch einmal verdienen.` }),
       Array.from({ length: bloecke }, (_, b) => {
         const von = b * 10 + 1, offen = von <= d.level, siegel = (d.sterne[von + 9] || 0) > 0;
         return $('section', { class: 'ws-block' + (offen ? '' : ' zu') + (b === aktBlock ? ' aktuell' : '') },
@@ -142,6 +149,20 @@
       }));
     Spiel.zeige(seite);
     const akt = seite.querySelector('.ws-block.aktuell'); if (akt && akt.scrollIntoView) akt.scrollIntoView({ block: 'center' });
+  }
+
+  function zuruecksetzen(sp, el) {
+    const o = $('div', { class: 'overlay', role: 'dialog', 'aria-label': `${sp.titel} zurücksetzen` },
+      $('div', { class: 'karton' }, $('h2', { text: `${sp.titel} zurücksetzen?` }),
+        $('p', { text: 'Du beginnst wieder bei Level 1, die Sterne dieses Spiels sind weg. Dafür bringt jedes Level noch einmal Perlen.' }),
+        $('p', { text: 'Deine Perlen, die Siegel und das Fabelbuch bleiben.' }),
+        $('button', { class: 'haupt', text: 'Ja, zurücksetzen', onclick: () => {
+          if (!gemeistert(sp)) return; // Doppeltipp
+          const d = daten(sp.id); d.runden = (d.runden || 0) + 1; d.level = 1; d.sterne = {}; d.taler = {};
+          K.speichern(); o.remove(); pfad(sp); Spiel.meldung(`${sp.titel} beginnt von vorn`, 2200);
+        } }),
+        $('button', { text: 'Abbrechen', onclick: () => o.remove() })));
+    el.append(o);
   }
 
   function regelnZeigen(sp, el, weiter) {
@@ -203,13 +224,14 @@
       el.append(o); if (window.WsFx) WsFx.auftauchen(o.firstChild, 340); return o;
     }
     let inst = null;
-    function abschluss(s, zeilen, knoepfe, extra, bonus = 0) {
+    // bezahlt: Sterne, für die es die Perlen schon gab; bonus: Perlen zusätzlich (z. B. Sterntaler in der Schatzkammer)
+    function abschluss(s, zeilen, knoepfe, extra, bonus = 0, bezahlt = 0) {
       vorbei = true; inst && inst.stopp && inst.stopp();
-      const soll = belohnung(s, meister || (tagesNeu && s > 0));
-      if (s > 0 && bonus > 0) soll.perlen += bonus; // z. B. Sterntaler in der Schatzkammer
+      const soll = belohnung(Math.max(0, s - bezahlt), meister || tagesNeu);
+      if (s > 0) soll.perlen += bonus;
       if (window.Klang) Klang.ereignis(s > 0 ? 'erfolg' : 'fehler');
       const b = s > 0 ? K.gutschrift(soll) : null;
-      const lohn = b ? `+${b.perlen} Perlen` : null;
+      const lohn = !b ? null : b.perlen ? `+${b.perlen} Perlen` : opt.tages ? 'Die Perlen für heute hast du schon.' : 'Die Perlen für dieses Level hast du schon.';
       overlay(s > 0 ? (meister ? 'Meisterstück!' : 'Geschafft') : 'Knapp daneben', [
         s > 0 ? sterneZeigen(s) : null,
         ...zeilen.filter(Boolean).map(z => $('p', { text: z })),
@@ -241,15 +263,19 @@
         if (vorbei) return;
         if (opt.tages) { // Tagesrätsel: Levelpfad bleibt unverändert
           if (tagesNeu) { const st = K.stand(); st.tages = { datum: heute(), anzahl: ((st.tages && st.tages.anzahl) || 0) + 1 }; K.speichern(); }
-          return abschluss(s, [tagesNeu ? 'Tagesrätsel gelöst – doppelte Belohnung!' : 'Tagesrätsel noch einmal gelöst.', text], [['Zur Wunderstube', sammlung, true]], null, mehr.perlen);
+          return abschluss(s, [tagesNeu ? 'Tagesrätsel gelöst – doppelte Belohnung!' : 'Tagesrätsel noch einmal gelöst.', text], [['Zur Wunderstube', sammlung, true]], null, tagesNeu ? mehr.perlen : 0, tagesNeu ? 0 : 3);
         }
-        const erstesMal = !d.sterne[level];
+        const bezahlt = d.sterne[level] || 0, erstesMal = !bezahlt;
+        // Zusatzperle (Sterntaler) einmal je Level; vor dem 23.12.2026 gelöste Level haben keinen Eintrag und gelten als bezahlt
+        d.taler = d.taler || {};
+        const zusatz = erstesMal || d.taler[level] === 0 ? mehr.perlen || 0 : 0;
+        if ('perlen' in mehr && (erstesMal || zusatz)) d.taler[level] = zusatz;
         d.sterne[level] = Math.max(d.sterne[level] || 0, s);
         if (level === d.level) d.level++;
         K.speichern();
-        const siegel = meister && erstesMal ? $('p', { class: 'ws-siegel-text' }, $('span', { class: 'ws-siegel', text: '❦' }), ` Siegel für Block ${level / 10}!${siegelGesamt() <= fabelSeiten() ? ' Neue Seite im Fabelbuch.' : ''}`) : null;
+        const siegel = meister && erstesMal && !d.runden ? $('p', { class: 'ws-siegel-text' }, $('span', { class: 'ws-siegel', text: '❦' }), ` Siegel für Block ${level / 10}!${siegelGesamt() <= fabelSeiten() ? ' Neue Seite im Fabelbuch.' : ''}`) : null;
         const weiter = level < alle.length ? [['Nächstes Level', () => starten(sp, level + 1), true]] : [];
-        abschluss(s, [text, s < 3 && sp.dreiSterne ? `3 Sterne: ${sp.dreiSterne}` : ''], [...weiter, ['Levelpfad', () => pfad(sp), !weiter.length]], siegel, mehr.perlen);
+        abschluss(s, [text, s < 3 && sp.dreiSterne ? `3 Sterne: ${sp.dreiSterne}` : '', bezahlt < 3 && gemeistert(sp) ? `Alle ${alle.length} Level mit 3 Sternen! Auf dem Levelpfad kannst du das Spiel zurücksetzen und die Perlen noch einmal verdienen.` : ''], [...weiter, ['Levelpfad', () => pfad(sp), !weiter.length]], siegel, zusatz, bezahlt);
       },
       // knapp: wie wenig gefehlt hat (z. B. „Nur noch 2 Steine!“)
       verloren(text, knapp) {
