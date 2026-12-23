@@ -649,7 +649,7 @@ body.hb-mini-an #spiel .schirm { bottom: calc(58px + env(safe-area-inset-bottom)
 .buchseite .bs-mehr summary::after { content: '▾'; }
 .buchseite .bs-mehr[open] summary::after { content: '▴'; }
 .buchseite .bs-mehr .bs-knoepfe { margin-top: 9px; }
-.melden { display: block; margin: 14px 0 0; font-size: 13px; color: inherit; opacity: .85; }
+button.link.melden { display: block; margin: 14px 0 0; font-size: 13px; color: inherit; opacity: .85; }
 /* Lösung nach dem Überspringen (js/loesung.js) */
 .loesung { max-height: 42vh; overflow-y: auto; border: 1px solid var(--rand); border-radius: 6px; padding: 8px 10px; text-align: left; }
 .loesung h3 { margin: 0 0 4px; }
