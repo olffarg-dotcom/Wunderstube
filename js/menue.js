@@ -119,7 +119,8 @@
   const fehlerLog = [];
   window.addEventListener('error', e => { fehlerLog.push(`${e.message} (${(e.filename || '').split('/').pop()}:${e.lineno})`); if (fehlerLog.length > 5) fehlerLog.shift(); });
   window.addEventListener('unhandledrejection', e => { fehlerLog.push('Promise: ' + (e.reason && e.reason.message || e.reason)); if (fehlerLog.length > 5) fehlerLog.shift(); });
-  function rueckmeldung(wo) {
+  // art: gemeldete Fehlerart (fehlerMelden), sonst allgemeine Rückmeldung
+  function rueckmeldung(wo, art) {
     const st = K.stand(), akt = Spiel.aktuellesLevel();
     const daten = [
       '', '', '— bitte oben schreiben; die Angaben unten helfen bei der Fehlersuche —',
@@ -128,7 +129,18 @@
       `Gerät: ${navigator.userAgent}`, `Bildschirm: ${screen.width}×${screen.height}, Fenster ${innerWidth}×${innerHeight}`,
       `Darstellung: ${einst.thema}, Schrift ${einst.schrift}`,
       fehlerLog.length ? 'Letzte Fehler: ' + fehlerLog.join(' | ') : ''].join('\n');
-    location.href = `mailto:${KONTAKT}?subject=${encodeURIComponent('Wunderstube – Rückmeldung')}&body=${encodeURIComponent(daten)}`;
+    location.href = `mailto:${KONTAKT}?subject=${encodeURIComponent('Wunderstube – ' + (art ? `Fehler: ${art}` : 'Rückmeldung'))}&body=${encodeURIComponent(daten)}`;
+  }
+  // Fehler direkt an der Szene oder am Rätsel melden: Art antippen, dann öffnet sich die E-Mail mit der genauen Stelle (Florian 23.12.2026)
+  const FEHLERARTEN = ['Text oder Schreibfehler', 'Rätsel unklar oder nicht lösbar', 'Bild passt nicht', 'Vorlesen oder Ton', 'Etwas anderes'];
+  function fehlerMelden(stelle, zu) {
+    const schliessen = () => { o.remove(); if (zu) zu(); };
+    const o = $('div', { class: 'overlay', role: 'dialog', 'aria-label': 'Fehler melden' },
+      $('div', { class: 'karton' }, $('h2', { text: 'Was stimmt hier nicht?' }),
+        FEHLERARTEN.map(a => $('button', { text: a, onclick: () => { schliessen(); rueckmeldung(stelle, a); } })),
+        $('p', { class: 'hinweis-klein', text: 'Danach öffnet sich deine E-Mail-App. Die Stelle und ein paar Angaben zum Gerät stehen schon darin.' }),
+        $('button', { text: 'Abbrechen', onclick: schliessen })));
+    document.getElementById('spiel').append(o);
   }
   // E-Mail aus dem Aufruf „Welches Buch fehlt dir?“ (Über das Spiel), ohne Gerätedaten
   function buchwunsch() {
@@ -438,5 +450,5 @@
     } });
   }
 
-  window.Menue = { tempoRegler, start, geschichten, einstellungen, ueber, get BUECHER() { return buecherListe(); }, einfuehrung, rueckmeldung, hinweis: hinweisZeigen, mitHinweis };
+  window.Menue = { tempoRegler, start, geschichten, einstellungen, ueber, get BUECHER() { return buecherListe(); }, einfuehrung, rueckmeldung, fehlerMelden, hinweis: hinweisZeigen, mitHinweis };
 })();

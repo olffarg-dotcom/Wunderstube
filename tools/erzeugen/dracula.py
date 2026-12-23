@@ -3,7 +3,7 @@
 from buchpaket import bauen
 T = {}
 # ---------------------------------------------------------------- 1 Die Reise nach Transsilvanien
-T[1, 1] = [('fragen', 'Was weißt du schon über Jonathans Reise?', ['† Er arbeitet für einen Anwalt.', '† Es steht im Brief.', '† „Mein Wagen wartet auf Sie.“'])]
+T[1, 1] = [('kurs', 'Reise mit Jonathan quer durch Europa bis zum Gasthaus „Goldene Krone“.', [(0, 0), (1, 3), (3, 4), (4, 6), (5, 8), (6, 9)], [('A', 'Alpen', [(1, 4), (2, 4), (2, 5)]), ('K', 'Karpaten', [(5, 6), (5, 7), (6, 6)])], '† Um die Alpen geht es oben herum, an den Karpaten links vorbei.')]
 T[1, 2] = [('ue', 'Beruhige die Wirtin. Sei freundlich, auch wenn du nicht an Geister glaubst.', 'Die Wirtin', 'Die Wirtin†', ('verzweifelt†', 'besorgt†', 'gefasst†'),
   ['† Du nimmst sie ernst und bleibst doch dabei.', '† Das hört sie gern.', '† Ein Geschenk aus Sorge schlägt man nicht aus.'], '† Sie meint es gut. Mach dich nicht lustig.', '† Sie wischt sich mit der Schürze über die Augen.')]
 T[1, 3] = [('folge', 'Was hört und sieht Jonathan nacheinander?', 'Zeichen', ['Hundegebell', 'Wolfsgeheul', 'Blaue Flamme', 'Mond', 'Wölfe im Kreis'], '† Die Wölfe sieht er erst im Mondlicht.')]

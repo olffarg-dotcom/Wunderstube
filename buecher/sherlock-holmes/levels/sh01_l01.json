@@ -10,65 +10,70 @@
  "sternzeit": null,
  "schritte": [
   {
-   "mechanik": "auswahl",
-   "aufgabe": "Wer ist Doktor Watson?",
-   "frage": "Wo wurde Watson verwundet?",
-   "optionen": [
+   "mechanik": "ueberzeugen",
+   "aufgabe": "Antworte wie Watson. Finde mit Stamfords Hilfe eine Wohnung.",
+   "gegenueber": "Stamford",
+   "anzeige": "Stamford†",
+   "stufen": [
+    "mitleidig†",
+    "erstaunt†",
+    "hilfsbereit†"
+   ],
+   "reaktion": "† Er sieht dich fragend an.",
+   "runden": [
     {
-     "text": "in Afghanistan",
-     "richtig": true
+     "einwand": "Armer Kerl! Und was hast du jetzt vor?",
+     "karten": [
+      {
+       "text": "Ich suche eine billige Wohnung.",
+       "richtig": true
+      },
+      {
+       "text": "† Ich bleibe im teuren Hotel."
+      },
+      {
+       "text": "† Ich gehe zurück in den Krieg."
+      }
+     ],
+     "antwort": "† Er hebt überrascht den Kopf."
     },
     {
-     "text": "in London"
+     "einwand": "Du bist heute schon der Zweite, der das sagt!",
+     "karten": [
+      {
+       "text": "Und wer war der Erste?",
+       "richtig": true
+      },
+      {
+       "text": "† Dann gebe ich auf."
+      },
+      {
+       "text": "† Das glaube ich dir nicht."
+      }
+     ],
+     "antwort": "Ein Bekannter. Er arbeitet im Labor des Krankenhauses."
     },
     {
-     "text": "auf einem Schiff"
+     "einwand": "Ich warne dich, er ist ein wenig seltsam.",
+     "karten": [
+      {
+       "text": "Ich möchte ihn trotzdem kennenlernen.",
+       "richtig": true
+      },
+      {
+       "text": "† Dann ziehe ich lieber allein aufs Land."
+      },
+      {
+       "text": "† Seltsame Leute mag ich nicht."
+      }
+     ],
+     "antwort": "† Gut, dann gehen wir zu ihm."
     }
    ],
    "tipps": [
-    "† Sein Gesicht ist braun gebrannt. Dort war es heiß."
+    "† Watson braucht ein billiges Zimmer, und er ist neugierig."
    ],
    "notiz": "»Du siehst braun aus wie eine Nuß«, sagt Stamford im Buch zu Watson. Watson hat nur wenig Geld am Tag und keine Verwandten in England. Von Holmes weiß Stamford selbst nicht, »was er eigentlich treibt«."
-  },
-  {
-   "mechanik": "auswahl",
-   "aufgabe": "Wer ist Doktor Watson?",
-   "frage": "Warum zieht er aus dem Hotel aus?",
-   "optionen": [
-    {
-     "text": "Es ist zu teuer.",
-     "richtig": true
-    },
-    {
-     "text": "Es brennt."
-    },
-    {
-     "text": "Es ist zu laut."
-    }
-   ],
-   "tipps": [
-    "† Denke an sein Geld."
-   ]
-  },
-  {
-   "mechanik": "auswahl",
-   "aufgabe": "Wer ist Doktor Watson?",
-   "frage": "Wo arbeitet Sherlock Holmes?",
-   "optionen": [
-    {
-     "text": "im Labor des Krankenhauses",
-     "richtig": true
-    },
-    {
-     "text": "im Hotel"
-    },
-    {
-     "text": "bei der Eisenbahn"
-    }
-   ],
-   "tipps": [
-    "† Dort stehen viele Glasflaschen, und kranke Leute sind auch nicht weit."
-   ]
   }
  ],
  "aufloesung": "Seltsam? Das machte mich neugierig. Ruhe brauchte ich, und ein stiller Forscher war mir als Nachbar gerade recht. „Bring mich zu ihm“, bat ich. „Gern“, sagte Stamford. „Aber beschwer dich später nicht bei mir!“ Und schon saßen wir in einer Droschke.",

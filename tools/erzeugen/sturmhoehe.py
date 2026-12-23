@@ -3,7 +3,8 @@
 from buchpaket import bauen
 T = {}
 # ---------------------------------------------------------------- 1 Das Haus im Sturm
-T[1, 1] = [('fragen', 'Was hast du über dieses Haus erfahren?', ['† Denk an den Namen des Hauses.', '† Das Haus ist etwa dreihundert Jahre alt.', '† Er hält es für einen Spaß.'])]
+T[1, 1] = [('such', 'Sieh dich vor Wuthering Heights um. Finde fünf Dinge.', ['Schiefer Baum', 'Stein über der Tür', 'Herr Heathcliff', 'Herrn Lockwoods Hut†', 'Heidekraut†'], '† Der Wind kommt immer von derselben Seite. Schau nach links zum Baum.'),
+  ('fragen', 'Was ging drinnen schief?', ['† Er hielt es für einen Spaß. Die Hündin nicht.'])]
 T[1, 2] = [('brett', '† Herr Lockwood rät falsch. Halte dich an das, was die Leute selbst sagen.')]
 T[1, 3] = [('folge', 'Die Namen leuchten im Dunkeln auf. Merke dir die Reihenfolge.', 'Namen', ['Earnshaw', 'Heathcliff', 'Linton', 'Heathcliff', 'Earnshaw'], '† Die Reihe ist vorwärts und rückwärts gleich.')]
 T[1, 4] = [('leiste', '† Der Name kommt, bevor die Bücher kommen.')]
@@ -85,6 +86,7 @@ T[11, 5] = [('kurs', 'Geh mit Heathcliff auf seinen letzten Weg durchs Moor und 
 T[11, 6] = [('brett', '† Catherine war erst eine Earnshaw und heiratete dann Edgar. Heathcliff wäre sie nur im Traum geworden.'),
   ('leiste', '† Denk an die Reihenfolge der Kapitel.')]
 FLAECHEN = {  # Suchbilder: Tippflächen nach den fertigen Bildern (Rechtecke x0, y0, x1, y1 in %)
+ (1, 1): ([('Schiefer Baum', (0, 29, 26, 42.9), (0, 43, 15, 58.5)), ('Stein über der Tür', (78, 30, 100, 40)), ('Herr Heathcliff', (52, 42.5, 84, 93)), ('Herrn Lockwoods Hut', (21, 42.5, 37, 50)), ('Heidekraut', (0, 77, 17, 89), (81, 86, 100, 99), (7, 68.5, 18, 74))], []),
  (2, 4): ([('Josefs Bibel', (75, 45, 96, 50.5)), ('Nellys Strickzeug', (57, 50, 74, 60)), ('Vaters Lehnstuhl', (10.1, 42, 36, 57.9), (10.1, 58, 35, 84)),
            ('Heathcliff am Boden', (51, 65, 100, 87)), ('Kaminfeuer', (0, 38, 10, 70))], []),
  (3, 1): ([('Roter Teppich', (69, 67, 97, 73.9), (82, 74, 97, 85)), ('Roter Sessel', (57, 40, 95, 66.9)), ('Goldene Leiste', (20, 4, 37, 11), (37.1, 7, 52.9, 14), (79, 6, 97, 12.4)),

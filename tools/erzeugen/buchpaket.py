@@ -44,7 +44,7 @@ def uebersetzen(eintrag, text):
     if art == 'fragen':
         aufgabe, tipps = rest
         gefunden = re.findall(r'^\d\. (.+?) → \*\*(.+?)\*\* · falsch: (.+?) · (.+)$', text, re.M)
-        assert len(gefunden) == len(tipps) == 3, text
+        assert 1 <= len(gefunden) == len(tipps) <= 3, text
         # Der Punkt am Zeilenende gehört nur dann zur Antwort, wenn auch die anderen Antworten Sätze sind
         ende = lambda a, b, r: b.strip() if b.strip()[-1] in '!?“' or r[-1] in '.!?' or a[-1] in '.!?' else b.strip().rstrip('.')
         return fragen(aufgabe, *[(f, r, [a, ende(a, b, r)], t) for (f, r, a, b), t in zip(gefunden, tipps)])

@@ -3,7 +3,8 @@
 from buchpaket import bauen
 T = {}
 # ---------------------------------------------------------------- 1 Ein Hund aus alten Zeiten
-T[1, 1] = [('fragen', 'Werde selbst Detektiv! Was verrät dir der Stock?', ['† Eisen nutzt sich auf der Straße ab.', '† Hunde tragen gern Stöcke im Maul.', '† Sie glänzt wie ein Spiegel.'])]
+T[1, 1] = [('such', 'Werde selbst Detektiv! Finde fünf Dinge im Zimmer.', ['Silberband', 'Eisenspitze', 'Blanke Kaffeekanne', 'Kerze†', 'Kaffeetasse†'], '† Das Silberband sitzt oben am Stock, die Spitze unten.'),
+  ('fragen', 'Was verrät dir der Stock?', ['† Eisen nutzt sich auf der Straße ab.', '† Sie tragen gern Stöcke im Maul.'])]
 T[1, 2] = [('leiste', '† Erst flieht sie, dann jagt er.')]
 T[1, 3] = [('brett', '† Eine Spur kann man sehen. Einen Geist hat niemand gesehen.')]
 T[1, 4] = [('kurs', 'Reise mit dem Finger über die Karte vom Moor.', [(3, 0), (5, 1), (6, 4), (3, 4), (0, 6), (2, 9)], [('D', 'Dichter Wald', [(3, 2), (4, 2), (4, 3)]), ('M', 'Moor von Grimpen', [(2, 7), (3, 7), (3, 6)])], '† Geh rechts am Wald vorbei. Um das Moor herum geht es links.'),
@@ -57,6 +58,7 @@ T[8, 2] = [('fragen', 'Verstehst du jetzt Holmes\' Beweise?', ['† Sir Henry ha
 T[8, 3] = [('leiste', '† Alles beginnt, bevor Holmes den Fall bekommt.'),
   ('brett', '† Wer steckte hinter dem Brief, wer hinter dem Licht, wer hinter dem Bart?')]
 FLAECHEN = {  # Suchbilder: Tippflächen nach den fertigen Bildern (Rechtecke x0, y0, x1, y1 in %)
+ (1, 1): ([('Silberband', (82, 21, 95, 28)), ('Eisenspitze', (53, 52.5, 62, 58)), ('Blanke Kaffeekanne', (71, 55.5, 97, 72.5)), ('Kerze', (8, 26.5, 18, 39.5)), ('Kaffeetasse', (53, 64, 66, 70), (76, 73, 95, 81))], []),
  (2, 1): ([('Brief', (0, 70, 38.9, 84.5), (39, 69, 57, 79)), ('Zeitung mit Löchern', (39, 79.1, 57, 90), (57.1, 78.6, 74, 97), (74.1, 76, 100, 97)), ('Nagelschere', (57.1, 72.5, 74, 78.5)),
            ('Klebstoff', (3, 84.6, 19.5, 95.5)), ('Tintenfass', (20, 90, 36, 100))], []),
  (3, 1): ([('Soldat zu Pferd', (20, 13, 32, 20)), ('Zwei Türme', (71, 17, 86, 25)), ('Steinhütte', (69, 36.5, 99, 49)), ('Moorpony', (1, 49.5, 24, 59)), ('Krummer Baum', (16, 29, 55, 49))], []),

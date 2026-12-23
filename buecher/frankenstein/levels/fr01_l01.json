@@ -10,65 +10,84 @@
  "sternzeit": null,
  "schritte": [
   {
-   "mechanik": "auswahl",
-   "aufgabe": "Was erfährst du über Kapitän Walton?",
-   "frage": "Wohin fährt er?",
-   "optionen": [
+   "mechanik": "sortieren-b",
+   "aufgabe": "Hilf Walton beim Brief an Margaret. Wohin gehört jeder Zettel?",
+   "tafeln": [
     {
-     "text": "zum Nordpol",
-     "richtig": true
+     "id": "t1",
+     "name": "Das hat er schon"
     },
     {
-     "text": "nach Afrika"
+     "id": "t2",
+     "name": "Das will er finden"
     },
     {
-     "text": "nach Hause"
+     "id": "t3",
+     "name": "Das fehlt ihm"
     }
    ],
+   "karten": [
+    {
+     "text": "Ein Schiff",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Mutige Männer",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Den Weg zum Nordpol",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Eine Durchfahrt durch das Eis",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Das Geheimnis der Kompassnadel",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Einen Freund zum Reden",
+     "passt": [
+      {
+       "tafel": "t3",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 3,
    "tipps": [
-    "† Dort war noch nie ein Mensch."
+    "† Nur eines fehlt ihm. Das steht ganz am Ende des Briefs."
    ],
    "notiz": "»Ich habe keinen Freund, Margaret«, schreibt Walton seiner Schwester. Er will berühmt werden und etwas entdecken, das keiner kennt. Merk dir das gut. Bald trifft er jemanden, der genauso war wie er."
-  },
-  {
-   "mechanik": "auswahl",
-   "aufgabe": "Was erfährst du über Kapitän Walton?",
-   "frage": "Was möchte er herausfinden?",
-   "optionen": [
-    {
-     "text": "warum der Kompass nach Norden zeigt",
-     "richtig": true
-    },
-    {
-     "text": "wo Pinguine wohnen"
-    },
-    {
-     "text": "wie tief das Meer ist"
-    }
-   ],
-   "tipps": [
-    "† Es hat mit einer Nadel zu tun."
-   ]
-  },
-  {
-   "mechanik": "auswahl",
-   "aufgabe": "Was erfährst du über Kapitän Walton?",
-   "frage": "Was fehlt ihm am meisten?",
-   "optionen": [
-    {
-     "text": "ein Freund",
-     "richtig": true
-    },
-    {
-     "text": "mehr Proviant"
-    },
-    {
-     "text": "ein größeres Schiff"
-    }
-   ],
-   "tipps": [
-    "† Er hat niemanden, mit dem er alles teilen kann."
-   ]
   }
  ],
  "aufloesung": "Ich mietete ein Schiff im Hafen von Archangelsk, ganz im Norden Russlands. Dort suchte ich mir Matrosen aus, einen nach dem anderen. Der eine war Walfänger, der andere hatte schon viele Stürme erlebt. „Mach dir keine Sorgen, Margaret“, schrieb ich. „Ich bin vorsichtig. Aber zurückhalten kann mich nichts mehr!“",

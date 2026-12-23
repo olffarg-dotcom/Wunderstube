@@ -10,7 +10,7 @@ def weg(aufgabe, punkte, zonen, tipp, puffer=4): return kurs(aufgabe, 7, 10, pun
 T = {}
 
 # ---------------------------------------------------------------- 1
-T[1, 1] = [('fragen', 'Was ist damals auf dem Spielplatz geschehen?', ['† Er hatte eine Krankheit.', '† Fühlen kann er es nicht. Also muss er anders darauf kommen.', '† Lies den letzten Satz der Szene.'])]
+T[1, 1] = [('leiste', 'Denke wie Siri. Wie hilft jemand, der nichts fühlt? Ordne, was geschah, von der Operation an.', '† Zuerst müsste er etwas fühlen. Erst als da nichts ist, fallen ihm die Geschichten ein.')]
 T[1, 2] = [('such', 'Finde fünf Dinge in der Gruft.', ['Handschuhe', 'Zusammengerollte Susan', 'Gummiball', 'Leerer Sarg', 'Dein Spiegelbild'],
   '† Die Särge liegen in einer Reihe. Dich selbst siehst du in der Wand gegenüber.')]
 T[1, 3] = [weg('Zeichne den Weg der Theseus nach.', [(1, 9, 'Abflug von der Erde'), (2, 6, 'Abbiegen nach Norden'), (4, 3, 'Langer Gleitflug'), (2, 0, 'Wende und Bremsen')],

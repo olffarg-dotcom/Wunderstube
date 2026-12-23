@@ -505,13 +505,16 @@
   }
 
   // ---------- Szene ----------
+  // Genaue Stelle für „Fehler melden“, z. B. „Sherlock Holmes, Kapitel 1, Level 2 „…“ (sh01_l02), Szene“
+  const stelle = (lv, teil) => `${(Buecher.get(lv.buchId) || {}).titel || ''}, Kapitel ${lv.kapitel}, Level ${lv.level} „${lv.titel}“ (${lv.id}), ${teil}`;
   function textSchirm(lv, { titel, text, quelle, extra, knopfText, weiter, bild, art }) {
     const key = lv.id + ':' + art, audio = audioVon(lv, art);
     const box = $('div', { class: 'text vl-rollen' },
       $('h2', { text: titel }),
       quelle ? $('div', { class: 'quelle', text: quelle }) : null,
       $('div', { class: 'vl-text', 'data-vl': key }, satzAbsaetze(text)),
-      extra ? $('div', { class: 'vl-extra' }, extra) : null);
+      extra ? $('div', { class: 'vl-extra' }, extra) : null,
+      window.Menue ? $('button', { class: 'link melden', 'data-stumm': '', text: '✉ Fehler an dieser Stelle melden', onclick: () => Menue.fehlerMelden(stelle(lv, art === 'szene' ? 'Szene' : 'Auflösung')) }) : null);
     const griff = griffKnopf();
     const reihe = $('div', { class: 'knopfreihe' },
       symbolKnopf('uebersicht', 'Zur Übersicht', uebersicht),
@@ -760,13 +763,15 @@
       grund.push(...this.verluste);
       const ti = this.lv.belohnung.titel; let neuTi = null;
       if (ti && !(stand.titel || []).includes(ti)) { stand.titel = [...(stand.titel || []), ti]; neuTi = ti; speichern(); }
-      this.overlay('Gelöst', [
+      const loesung = this.uebersprungen && window.Loesung ? Loesung.zeigen(this.lv.schritte.slice(this.schrittNr), this.lv) : null; // übersprungen: Lösung zeigen (Florian 23.12.2026)
+      this.overlay(this.uebersprungen ? 'Übersprungen' : 'Gelöst', [
         $('div', { class: 'grosse-sterne', 'aria-label': `${s} von 3 Sternen`, text: sterneText(s) }),
         $('p', { text: grund.length ? grund.join(' · ') : (this.ruhig ? 'Fehlerfrei (Ruhige Fahrt).' : 'Fehlerfrei und in der Zeit.') }),
         $('p', { text: perlen || ep ? `+${perlen} Perlen${ep ? ` · +${ep} EP` : ''}` : 'Die Perlen für dieses Level hast du schon.' }),
         neuGG ? $('p', { text: `Neuer Gegenstand: ${neuGG}` }) : null,
         neuTi ? $('p', { text: `Neuer Titel: ${neuTi}` }) : null,
-        neuMs.map(m => $('p', { class: 'meilenstein-neu', text: `🏅 Meilenstein: ${m.anteil === 100 ? 'Buch durchgespielt' : m.anteil + ' % des Buchs'} · +${m.perlen} Perlen` }))
+        neuMs.map(m => $('p', { class: 'meilenstein-neu', text: `🏅 Meilenstein: ${m.anteil === 100 ? 'Buch durchgespielt' : m.anteil + ' % des Buchs'} · +${m.perlen} Perlen` })),
+        loesung
       ], [['Weiter', () => aufloesung(this.lv), true], ['Nochmal', () => spielen(this.lv)]]);
     }
     overlay(titel, inhalt, knoepfe) {
@@ -810,7 +815,11 @@
       ], [['Fortsetzen', () => { this.pausiert = false; }, true],
           ['Neu beginnen', () => spielen(this.lv)],
           ['Szene nochmal lesen', () => szene(this.lv)],
-          ['Zur Übersicht', uebersicht]]);
+          ['Zur Übersicht', uebersicht],
+          ...(window.Menue ? [['✉ Fehler melden', () => {
+            const sd = this.aktSchritt, n = this.lv.schritte.length;
+            Menue.fehlerMelden(stelle(this.lv, `Rätsel${n > 1 ? ` Teil ${this.schrittNr + 1}/${n}` : ''} (${sd.mechanik}: ${sd.frage || sd.aufgabe || ''})`), () => this.pause());
+          }]] : [])]);
     }
     tippMenue() {
       if (this.vorbei) return;
@@ -826,7 +835,7 @@
         // Ganze Aufgabe überspringen (Florian 18.12.2026): Level zählt als gelöst, aber nur mit 1 Stern
         $('button', { text: `Aufgabe überspringen – ${tippPreis(2)} Perlen`, disabled: stand.perlen < tippPreis(2),
           onclick: () => { o.remove(); this.zahlen(2); this.uebersprungen = true; this.pausiert = false; this.mech.stopp && this.mech.stopp(); this.geschafft(); } }),
-        $('p', { class: 'hinweis-klein', text: 'Überspringen: Die Geschichte geht weiter, das Level zählt mit 1 Stern. Später kannst du es für mehr Sterne wiederholen.' })
+        $('p', { class: 'hinweis-klein', text: 'Überspringen: Du siehst die Lösung, die Geschichte geht weiter, und das Level zählt mit 1 Stern. Später kannst du es für mehr Sterne wiederholen.' })
       ], [['Abbrechen', () => { this.pausiert = false; }]]);
     }
     zahlen(stufe) { stand.perlen -= tippPreis(stufe); this.tippGenutzt = true; speichern(); this.anzeigen(); }

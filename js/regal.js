@@ -276,7 +276,7 @@
         seite ? null : $('button', { class: 'link bib-neu', text: '↺ Grundordnung (nach Genre und Autor)', onclick: () => {
           const r = regal(); grundordnung(r); r.sortiert = false; K.speichern(); start();
         } }))
-        : $('div', { class: 'bib-knoepfe' }, weiterlesenKnopf(st), weiterhoerenKnopf(st)));
+        : neuling(st) ? fangHierAn() : $('div', { class: 'bib-knoepfe' }, weiterlesenKnopf(st), weiterhoerenKnopf(st)));
     const d3 = will3d();
     if (d3) laden3d();
     B = d3 ? BILDER.d3 : BILDER.flach;
@@ -549,6 +549,19 @@
     regal().sortiert = true; K.speichern(); start();
   }
 
+  // ---------- „Fang hier an“ (Florian 23.12.2026) ----------
+  // Drei leichte Einstiege, solange noch kein Buch begonnen ist; alle anderen Bücher sind genauso offen.
+  const EINSTIEG = [['schatzinsel', 'Abenteuer'], ['sherlock-holmes', 'Krimi'], ['alice', 'Märchen', 'Alice']];
+  const neuling = st => !st.letztesBuch && !Object.keys(st.hoerPos || {}).length && !Object.values(st.sterne || {}).some(n => n > 0);
+  function fangHierAn() {
+    return $('div', { class: 'bib-anfang', role: 'group', 'aria-label': 'Fang hier an' },
+      $('p', { text: 'Fang hier an oder tippe ein anderes Buch an:' }),
+      $('div', { class: 'bib-knoepfe drei' }, EINSTIEG.filter(([id]) => Buecher.get(id)).map(([id, art, name]) => {
+        const w = Buecher.get(id);
+        return $('button', { class: 'bib-weiter', onclick: () => buchseite(id) }, $('b', { text: name || w.kurztitel || w.titel }), $('span', { class: 'klein', text: art }));
+      })));
+  }
+
   // ---------- Weiterlesen / Weiterhören ----------
   function aktuellesVon(id) { const vor = Buecher.aktiv(); Buecher.waehlen(id); const l = Spiel.aktuellesLevel(); if (vor) Buecher.waehlen(vor.id); return l; }
   function weiterlesenKnopf(st) {
@@ -591,6 +604,7 @@
   }
 
   // ---------- Buchseite ----------
+  let mehrOffen = false; // „Mehr“ bleibt offen, bis man es zuklappt
   function buchseite(id) {
     const w = Buecher.get(id); if (!w) return start();
     Buecher.waehlen(id);
@@ -601,6 +615,8 @@
     const origFrei = !!((st.originalFrei || {})[id] || (anzahl && geloest === anzahl));
     const bild = (w.levels[0] || {}).bild;
     const zurueck = () => start();
+    const original = w.original ? $('button', { class: origFrei ? '' : 'gesperrt bs-breit', onclick: () => (!origFrei ? Hoerbuch.codeFenster(w, () => buchseite(id)) : hOrig ? hoeren({ art: 'original', id, w, p: hOrig }) : Hoerbuch.auswahl('original')) },
+      $('span', { text: (origFrei ? '' : '🔒 ') + 'Originalhörbuch' }), $('span', { class: 'klein', text: !origFrei ? 'nach dem Durchspielen · oder Code eingeben' : hOrig ? `zuletzt: ${hOrig.label || ''}` : 'der ganze Buchtext' })) : null;
     Spiel.zeige($('div', { class: 'schirm uebersicht buchseite' },
       $('div', { class: 'kopfzeile' },
         $('button', { 'aria-label': 'Zur Bibliothek', text: '←', onclick: zurueck }),
@@ -618,21 +634,25 @@
           l ? $('span', { class: 'klein', text: `Kapitel ${l.kapitel} · ${l.titel}` }) : null),
         $('button', { class: 'bs-breit', onclick: () => { st.letztesBuch = id; K.speichern(); Spiel.uebersicht(); } },
           $('span', { text: '📜 Kapitel' }), $('span', { class: 'klein', text: fertig ? 'durchgespielt ✓' : `${p} % · ${geloest} von ${anzahl} Abschnitten` })),
-        $('button', { disabled: !geloest, onclick: () => (hSpiel ? hoeren({ art: 'spiel', id, w, p: hSpiel }) : Hoerbuch.auswahl('spiel')) },
+        $('button', { class: origFrei && w.original ? '' : 'bs-breit', disabled: !geloest, onclick: () => (hSpiel ? hoeren({ art: 'spiel', id, w, p: hSpiel }) : Hoerbuch.auswahl('spiel')) },
           $('span', { text: '🎧 Hörbuch' }), $('span', { class: 'klein', text: !geloest ? 'erst einen Abschnitt lesen' : hSpiel ? `zuletzt: ${hSpiel.label || ''}` : 'so weit gespielt' })),
-        w.original ? $('button', { class: origFrei ? '' : 'gesperrt', onclick: () => (!origFrei ? Hoerbuch.codeFenster(w, () => buchseite(id)) : hOrig ? hoeren({ art: 'original', id, w, p: hOrig }) : Hoerbuch.auswahl('original')) },
-          $('span', { text: (origFrei ? '' : '🔒 ') + 'Originalhörbuch' }), $('span', { class: 'klein', text: !origFrei ? 'nach dem Durchspielen · oder Code eingeben' : hOrig ? `zuletzt: ${hOrig.label || ''}` : 'der ganze Buchtext' })) : null,
-        (w.register || []).length ? $('button', { class: 'bs-breit', onclick: () => register(id) },
-          $('span', { text: '👥 Personen & Orte' }), $('span', { class: 'klein', text: 'wer war das noch?' })) : null,
-        (window.AUTOREN || {})[w.autorId] ? $('button', { class: 'bs-breit', onclick: () => autor(w.autorId) },
-          $('span', { text: '✒ Über den Autor' }), $('span', { class: 'klein', text: AUTOREN[w.autorId].leben })) : null,
-        imArchiv(id)
-          ? $('button', { class: 'bs-breit', onclick: () => { if (umstellen([id], 0)) { Spiel.meldung('Zurück im Regal'); buchseite(id); } } },
-            $('span', { text: '↩ Zurück ins Regal' }), $('span', { class: 'klein', text: 'steht jetzt im Archiv' }))
-          : $('button', { class: 'bs-breit', onclick: () => { if (umstellen([id], 1)) { Spiel.meldung('Ins Archiv gestellt'); buchseite(id); } } },
-            $('span', { text: '🗄 Ins Archiv stellen' }), $('span', { class: 'klein', text: 'zweites Regal, seitlich wischen' })),
-        window.Kabinett ? $('button', { class: 'bs-breit', onclick: () => Kabinett.zeigen(() => buchseite(id)) },
-          $('span', { text: '🏛 Kabinett' }), $('span', { class: 'klein', text: w.autor })) : null)));
+        origFrei ? original : null),
+      // Alles andere eingeklappt, damit Lesen, Kapitel und Hörbuch auffallen (Florian 23.12.2026)
+      $('details', { class: 'bs-mehr', open: mehrOffen ? '' : null, ontoggle: e => { mehrOffen = e.target.open; } },
+        $('summary', { text: 'Mehr' }),
+        $('div', { class: 'bs-knoepfe' },
+          origFrei ? null : original,
+          (w.register || []).length ? $('button', { class: 'bs-breit', onclick: () => register(id) },
+            $('span', { text: '👥 Personen & Orte' }), $('span', { class: 'klein', text: 'wer war das noch?' })) : null,
+          (window.AUTOREN || {})[w.autorId] ? $('button', { class: 'bs-breit', onclick: () => autor(w.autorId) },
+            $('span', { text: '✒ Über den Autor' }), $('span', { class: 'klein', text: AUTOREN[w.autorId].leben })) : null,
+          window.Kabinett ? $('button', { class: 'bs-breit', onclick: () => Kabinett.zeigen(() => buchseite(id)) },
+            $('span', { text: '🏛 Kabinett' }), $('span', { class: 'klein', text: w.autor })) : null,
+          imArchiv(id)
+            ? $('button', { class: 'bs-breit', onclick: () => { if (umstellen([id], 0)) { Spiel.meldung('Zurück im Regal'); buchseite(id); } } },
+              $('span', { text: '↩ Zurück ins Regal' }), $('span', { class: 'klein', text: 'steht jetzt im Archiv' }))
+            : $('button', { class: 'bs-breit', onclick: () => { if (umstellen([id], 1)) { Spiel.meldung('Ins Archiv gestellt'); buchseite(id); } } },
+              $('span', { text: '🗄 Ins Archiv stellen' }), $('span', { class: 'klein', text: 'zweites Regal, seitlich wischen' }))))));
   }
 
   // Personen- und Ortsregister: ein Eintrag erscheint erst, wenn man das Level erreicht hat, in dem er vorkommt, oder wenn das

@@ -32,7 +32,7 @@ let schlecht = 0; const ok = (n, w) => { if (!w) schlecht++; console.log((w ? '�
   ok('Hörbuch hält an', lief && !await p.evaluate(() => Hoerbuch._lauf.laeuft())); await zu();
   ok('… und läuft nach dem Schließen weiter', await p.evaluate(() => Hoerbuch._lauf.laeuft()));
   await p.evaluate(() => { Hoerbuch._lauf.beenden(false); Regal.buchseite('cthulhu'); });
-  await p.getByText('Personen & Orte').click(); ok('Buchseite kennt die Hörstelle', (await namen()).includes('Gustaf Johansen')); await zu();
+  await p.getByText('Mehr', { exact: true }).click(); await p.getByText('Personen & Orte').click(); ok('Buchseite kennt die Hörstelle', (await namen()).includes('Gustaf Johansen')); await zu();
   ok('andere Erzählung unberührt', await p.evaluate(() => { Regal.register('innsmouth'); const x = [...document.querySelectorAll('.register .reg-eintrag b')].map(y => y.textContent); document.querySelector('.register').parentNode.remove(); return !x.includes('Zadok Allen'); }));
   ok('keine Skriptfehler ' + fehler, !fehler.length);
   await b.close(); process.exit(schlecht ? 1 : 0);
