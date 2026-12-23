@@ -341,7 +341,7 @@
       const s = start; start = null;
       if (geist) { geist.remove(); geist = null; el.classList.remove('wird-gezogen'); zielZeigen(null); if (!abbruch && ziel) ablegen(e, n, ziel); else zeichnen3d(); ziel = null; return; }
       if (abbruch || zoomGeste) return;
-      if (ordnen) drehen(e, n, s.ziel); else oeffnen(ev);
+      if (ordnen) drehen(e, n, s.ziel); else oeffnen({ target: s.ziel }); // Ziel vom Antippen: pointerup trifft wegen setPointerCapture den Stapel
     };
     el.addEventListener('pointerup', ev => ende(ev, false));
     el.addEventListener('pointercancel', ev => ende(ev, true));
