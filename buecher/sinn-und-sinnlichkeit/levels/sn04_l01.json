@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Ein Reiter!",
  "buch": "Sinn und Sinnlichkeit (Jane Austen)",
- "bild": "buecher/sinn-und-sinnlichkeit/bilder/sn04_01_ein-reiter.svg",
+ "bild": "buecher/sinn-und-sinnlichkeit/bilder/sn04_01_ein-reiter.webp",
  "szene": "Marianne geht mit Elinor spazieren. Da kommt ein Reiter den Weg entlang! „Das ist er! Das ist Willoughby!“, ruft Marianne und rennt los. „Nein“, sagt Elinor, „der hier ist nicht so groß.“ Marianne bleibt stehen. Es ist Edward! Zum ersten Mal freut sie sich, dass jemand nicht Willoughby ist. Ihrer Schwester gönnt sie es von Herzen. Aber Edward ist seltsam. Er redet wenig, wird rot und schaut an Elinor vorbei. „Wie sieht es in Norland aus?“, fragt Marianne. „Wie immer im Herbst“, sagt er.",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Warum fallen die Blätter?",
   "text": "Im Winter kann der Baum aus dem gefrorenen Boden kaum Wasser holen. Über die Blätter würde er zu viel davon verlieren. Also wirft er sie ab. Vorher holt er das Grün heraus, dann sieht man Gelb und Rot."
  },
- "bildLoesung": "buecher/sinn-und-sinnlichkeit/bilder/sn04_01b_welkes-laub.svg"
+ "bildLoesung": "buecher/sinn-und-sinnlichkeit/bilder/sn04_01b_welkes-laub.webp"
 }

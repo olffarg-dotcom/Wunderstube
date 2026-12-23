@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Das Haus in London",
  "buch": "Dracula (Bram Stoker)",
- "bild": "buecher/dracula/bilder/dr02_02_das-haus-in-london.svg",
+ "bild": "buecher/dracula/bilder/dr02_02_das-haus-in-london.webp",
  "szene": "Jonathans Tagebuch. In der Bibliothek stehen lauter englische Bücher, sogar ein Fahrplan der Eisenbahn! Der Graf übt jeden Abend mit mir. „Ich will sprechen wie ein Engländer. Niemand in London soll merken, dass ich fremd bin.“ Dann erkläre ich ihm sein neues Haus. „Es heißt Carfax. Es ist uralt, aus dicken Steinen, mit hoher Mauer und dunklen Bäumen. Daneben steht eine Kapelle.“ „Sehr gut!“, sagt er. „Ich mag kein neues Haus.“ „Und nebenan ist eine Klinik für kranke Seelen.“ In seinem Atlas sind drei Orte eingekreist: London, Exeter und Whitby.",
  "sternzeit": null,
  "schritte": [
@@ -96,5 +96,5 @@
   "titel": "Fotos für alle",
   "text": "Jonathan fotografiert das Haus mit einem Kodak. Das war ab 1888 die erste einfache Kamera für jeden. Man drückte nur einen Knopf und schickte dann die ganze Kamera ein. Zurück kamen die fertigen Bilder."
  },
- "bildLoesung": "buecher/dracula/bilder/dr02_02b_der-graf-deckt-den-tisch.svg"
+ "bildLoesung": "buecher/dracula/bilder/dr02_02b_der-graf-deckt-den-tisch.webp"
 }

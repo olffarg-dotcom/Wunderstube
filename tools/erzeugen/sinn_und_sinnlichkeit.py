@@ -68,6 +68,15 @@ T[9, 3] = [('such', 'Was siehst du in diesem aufregenden Augenblick? Finde fünf
 T[9, 4] = [('leiste', '† Erst muss Robert reich sein.')]
 T[9, 5] = [('fragen', 'Was ist aus Mariannes Meinungen geworden?', ['† Denk an die Flanellweste.', '† Er fuhr sogar in der Nacht los.', '† Sie hat sich geirrt. Zum Glück!']),
   ('brett', '† Jede lernt etwas von der anderen. Edward ist der, der sein Wort hält.')]
-FLAECHEN = {}  # Suchbilder: Tippflächen nach den fertigen Bildern (Rechtecke x0, y0, x1, y1 in %), Muster in je_daten.py
+FLAECHEN = {  # Suchbilder: Tippflächen nach den fertigen Bildern (Rechtecke x0, y0, x1, y1 in %)
+ (1, 4): ([('Klavier', (0, 36, 42, 62.4)), ('Porzellan', (0, 62.5, 25, 76)), ('Bücherkiste', (1, 76.1, 47, 98)), ('Malkasten', (57, 61, 90, 75.5)), ('Kiste mit Bettwäsche', (64, 76, 100, 100))], []),
+ (3, 2): ([('Schere', (35, 38, 48, 46)), ('Haarlocke', (48.1, 39, 58, 52)), ('Weißes Papier', (15, 64, 42, 71)), ('Teetassen', (22, 57, 35.5, 62), (36, 59.5, 49, 63.9)), ('Margaret hinter dem Vorhang', (81, 23, 100, 76))], []),
+ (4, 2): ([('Ring', (48, 45, 58, 50)), ('Teekanne', (64.1, 46.5, 77, 55.5), (59, 46.5, 64, 51.9)), ('Zuckerdose', (54, 52, 64, 58.5)), ('Mariannes Notenheft', (53, 58.6, 86, 64.5), (65, 56.5, 86, 58.5)),
+           ('Elinors Zeichnung', (51, 27, 76, 41))], []),
+ (5, 5): ([('Oliven', (11, 74.5, 25, 80)), ('Süßigkeiten', (25.1, 76, 34, 80), (20, 80.1, 37, 84)), ('Weinglas', (37, 40.5, 46, 50)), ('Getrocknete Kirschen', (34.1, 75, 47, 80)), ('Platz am Feuer', (0, 60, 36, 74.4))], []),
+ (6, 1): ([('Etui aus Elfenbein', (85, 28.5, 96, 37.5)), ('Perlen', (71, 72, 99, 79.5)), ('Waage', (84, 57, 100, 71.9)), ('Handschuhe', (50, 75.5, 70.9, 87), (71, 79.6, 80, 86)),
+           ('Vergrößerungsglas', (80.1, 80, 100, 87), (75, 86.1, 80, 91), (80.1, 87.1, 90, 91))], []),
+ (9, 3): ([('Schere', (69, 39.5, 78.9, 47)), ('Zerschnittenes Etui', (79, 39.5, 86, 47)), ('Edwards Hut', (39, 82, 64, 93)), ('Nähkorb', (2, 81, 33, 98)), ('Pferd am Gartentor', (88, 32.5, 99, 42))], []),
+}
 
 if __name__ == '__main__': bauen('sinn-und-sinnlichkeit', 'Sinn und Sinnlichkeit (Jane Austen)', 'sn', T, 9, FLAECHEN)

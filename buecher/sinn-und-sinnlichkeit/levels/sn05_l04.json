@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Der kalte Brief",
  "buch": "Sinn und Sinnlichkeit (Jane Austen)",
- "bild": "buecher/sinn-und-sinnlichkeit/bilder/sn05_04_der-kalte-brief.svg",
+ "bild": "buecher/sinn-und-sinnlichkeit/bilder/sn05_04_der-kalte-brief.webp",
  "szene": "Früh am Morgen sitzt Marianne am Fenster. Es ist noch dunkel und eiskalt. Sie schreibt an Willoughby und weint dabei. Beim Frühstück kommt seine Antwort. Marianne rennt damit hinaus. Elinor findet sie auf dem Bett, den Brief in der Hand. „Verehrtes Fräulein“, steht darin, „falls ich etwas Falsches gesagt habe, tut es mir leid. Meine Liebe gehört schon lange einer anderen. Bald heirate ich. Anbei Ihre Briefe und die Locke, die Sie mir gütig überließen.“",
  "sternzeit": null,
  "schritte": [
@@ -88,5 +88,5 @@
   "titel": "Schlechte Nachrichten",
   "text": "Wenn du jemandem etwas Trauriges sagen musst, sag es ehrlich, freundlich und am besten selbst. Sich gar nicht mehr zu melden tut am meisten weh. Das war vor zweihundert Jahren genauso wie heute."
  },
- "bildLoesung": "buecher/sinn-und-sinnlichkeit/bilder/sn05_04b_elinor-liest.svg"
+ "bildLoesung": "buecher/sinn-und-sinnlichkeit/bilder/sn05_04b_elinor-liest.webp"
 }

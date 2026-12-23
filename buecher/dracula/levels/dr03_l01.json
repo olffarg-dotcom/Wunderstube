@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Drei Anträge an einem Tag",
  "buch": "Dracula (Bram Stoker)",
- "bild": "buecher/dracula/bilder/dr03_01_drei-antraege-an-einem-tag.svg",
+ "bild": "buecher/dracula/bilder/dr03_01_drei-antraege-an-einem-tag.webp",
  "szene": "Brief von Lucy. Liebste Mina, stell dir vor: Drei Heiratsanträge an einem Tag! Zuerst kam Doktor John Seward. Er leitet die Klinik für kranke Seelen und ist sehr klug. Vor Aufregung setzte er sich auf seinen Hut! Dann kam Quincey Morris aus Texas. Er erzählt herrliche Abenteuer. „Wollen wir nicht zusammen die lange Straße fahren?“, fragte er. Ich musste beiden Nein sagen und habe geweint. Sie waren so lieb! Quincey will trotzdem mein Freund bleiben. Und dann, ach Mina, kam Arthur Holmwood! Dem habe ich Ja gesagt.",
  "sternzeit": null,
  "schritte": [
@@ -100,5 +100,5 @@
   "titel": "Romane aus Briefen",
   "text": "Dracula besteht nur aus Tagebüchern, Briefen und Zeitungstexten. So etwas heißt Briefroman. Wir wissen immer nur so viel wie die Person, die gerade schreibt. Das macht es besonders spannend."
  },
- "bildLoesung": "buecher/dracula/bilder/dr03_01b_freunde-am-kamin.svg"
+ "bildLoesung": "buecher/dracula/bilder/dr03_01b_freunde-am-kamin.webp"
 }

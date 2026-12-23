@@ -59,6 +59,13 @@ T[8, 3] = [('ue', 'Du bist der Kapitän. Entscheide klug!', 'Die Matrosen', 'Die
   ['† Das hätte Viktor früher auch gebraucht.', '† Das vergessen sie dir nie.', '† So kommen alle lebend nach Hause.'], '† Denk an Viktors Geschichte: Wer zahlt für den Ruhm?', '† Sie drehen ihre Mützen in den Händen.')]
 T[8, 4] = [('fragen', 'Was hast du verstanden?', ['† Er war wie ein Vater, auch wenn er keiner sein wollte.', '† Es bittet um Verzeihung.', '† Denk an den blinden Vater De Lacey.']),
   ('leiste', '† Zuerst war es gut. Erst danach wurde es böse.')]
-FLAECHEN = {}  # Suchbilder: Tippflächen nach den fertigen Bildern (Rechtecke x0, y0, x1, y1 in %), Muster in je_daten.py
+FLAECHEN = {  # Suchbilder: Tippflächen nach den fertigen Bildern (Rechtecke x0, y0, x1, y1 in %)
+ (2, 4): ([('Glaskolben', (0, 46, 17, 61)), ('Fast abgebrannte Kerze', (10, 61.1, 20, 69), (3, 69.1, 25, 78)), ('Zeichnung', (20.1, 62.5, 62, 69), (25.1, 69.1, 57, 75)), ('Dachfenster', (56, 7, 100, 31)),
+           ('Ungeöffnete Briefe', (62, 88, 84, 100), (84.1, 93, 93, 100))], []),
+ (3, 3): ([('Riesige Gestalt', (58, 10, 83, 47.5)), ('Blitz', (10, 3, 57.9, 23.9), (27, 24, 41, 31)), ('Ruderboot', (1, 70, 49, 83)), ('Verschlossenes Stadttor', (83.1, 33, 100, 64), (74, 47.6, 83, 60)),
+           ('Schneeberg', (0, 24, 26.9, 41), (27, 31.1, 44, 41))], []),
+ (7, 1): ([('Burgruine', (1, 11, 39, 30)), ('Weinberg', (0, 37.5, 45, 56)), ('Kirchturm', (51, 34, 59, 49)), ('Weidenbaum', (52, 1, 100, 33.9), (62, 34, 100, 42.3), (66, 42.4, 80, 50)),
+           ('Dunkle Gestalt', (80.5, 42.4, 98, 68))], []),
+}
 
 if __name__ == '__main__': bauen('frankenstein', 'Frankenstein (Mary Shelley)', 'fr', T, 8, FLAECHEN)

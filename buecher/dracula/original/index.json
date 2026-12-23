@@ -1,0 +1,524 @@
+[
+{
+"id": "b1k01",
+"band": 1,
+"nr": 1,
+"titel": "Die Reise nach Transsilvanien",
+"teile": [
+"b1k01_01",
+"b1k01_02",
+"b1k01_03",
+"b1k01_04",
+"b1k01_05",
+"b1k01_06",
+"b1k01_07",
+"b1k01_08",
+"b1k01_09",
+"b1k01_10",
+"b1k01_11"
+],
+"zeichen": 34275,
+"bilder": 6
+},
+{
+"id": "b1k02",
+"band": 1,
+"nr": 2,
+"titel": "Das Schloss",
+"teile": [
+"b1k02_01",
+"b1k02_02",
+"b1k02_03",
+"b1k02_04",
+"b1k02_05",
+"b1k02_06",
+"b1k02_07",
+"b1k02_08"
+],
+"zeichen": 32083,
+"bilder": 4
+},
+{
+"id": "b1k03",
+"band": 1,
+"nr": 3,
+"titel": "Gefangen",
+"teile": [
+"b1k03_01",
+"b1k03_02",
+"b1k03_03",
+"b1k03_04",
+"b1k03_05",
+"b1k03_06",
+"b1k03_07",
+"b1k03_08",
+"b1k03_09"
+],
+"zeichen": 33427,
+"bilder": 4
+},
+{
+"id": "b1k04",
+"band": 1,
+"nr": 4,
+"titel": "Der Abgrund",
+"teile": [
+"b1k04_01",
+"b1k04_02",
+"b1k04_03",
+"b1k04_04",
+"b1k04_05",
+"b1k04_06",
+"b1k04_07",
+"b1k04_08",
+"b1k04_09"
+],
+"zeichen": 33680,
+"bilder": 4
+},
+{
+"id": "b1k05",
+"band": 1,
+"nr": 5,
+"titel": "Briefe zweier Freundinnen",
+"teile": [
+"b1k05_01",
+"b1k05_02",
+"b1k05_03",
+"b1k05_04",
+"b1k05_05",
+"b1k05_06"
+],
+"zeichen": 20434,
+"bilder": 1
+},
+{
+"id": "b1k06",
+"band": 1,
+"nr": 6,
+"titel": "Sommer in Whitby",
+"teile": [
+"b1k06_01",
+"b1k06_02",
+"b1k06_03",
+"b1k06_04",
+"b1k06_05",
+"b1k06_06",
+"b1k06_07",
+"b1k06_08",
+"b1k06_09"
+],
+"zeichen": 32287,
+"bilder": 4
+},
+{
+"id": "b1k07",
+"band": 1,
+"nr": 7,
+"titel": "Das Schiff im Sturm",
+"teile": [
+"b1k07_01",
+"b1k07_02",
+"b1k07_03",
+"b1k07_04",
+"b1k07_05",
+"b1k07_06",
+"b1k07_07",
+"b1k07_08",
+"b1k07_09"
+],
+"zeichen": 32845,
+"bilder": 5
+},
+{
+"id": "b1k08",
+"band": 1,
+"nr": 8,
+"titel": "Die Schlafwandlerin",
+"teile": [
+"b1k08_01",
+"b1k08_02",
+"b1k08_03",
+"b1k08_04",
+"b1k08_05",
+"b1k08_06",
+"b1k08_07",
+"b1k08_08",
+"b1k08_09",
+"b1k08_10"
+],
+"zeichen": 36224,
+"bilder": 3
+},
+{
+"id": "b1k09",
+"band": 1,
+"nr": 9,
+"titel": "Post aus Budapest",
+"teile": [
+"b1k09_01",
+"b1k09_02",
+"b1k09_03",
+"b1k09_04",
+"b1k09_05",
+"b1k09_06",
+"b1k09_07",
+"b1k09_08",
+"b1k09_09"
+],
+"zeichen": 34147,
+"bilder": 2
+},
+{
+"id": "b1k10",
+"band": 1,
+"nr": 10,
+"titel": "Van Helsing kommt",
+"teile": [
+"b1k10_01",
+"b1k10_02",
+"b1k10_03",
+"b1k10_04",
+"b1k10_05",
+"b1k10_06",
+"b1k10_07",
+"b1k10_08",
+"b1k10_09"
+],
+"zeichen": 34453,
+"bilder": 2
+},
+{
+"id": "b1k11",
+"band": 1,
+"nr": 11,
+"titel": "Der entlaufene Wolf",
+"teile": [
+"b1k11_01",
+"b1k11_02",
+"b1k11_03",
+"b1k11_04",
+"b1k11_05",
+"b1k11_06",
+"b1k11_07",
+"b1k11_08"
+],
+"zeichen": 29626,
+"bilder": 3
+},
+{
+"id": "b1k12",
+"band": 1,
+"nr": 12,
+"titel": "Nachtwachen",
+"teile": [
+"b1k12_01",
+"b1k12_02",
+"b1k12_03",
+"b1k12_04",
+"b1k12_05",
+"b1k12_06",
+"b1k12_07",
+"b1k12_08",
+"b1k12_09",
+"b1k12_10",
+"b1k12_11"
+],
+"zeichen": 41509,
+"bilder": 4
+},
+{
+"id": "b1k13",
+"band": 1,
+"nr": 13,
+"titel": "Begegnung in London",
+"teile": [
+"b1k13_01",
+"b1k13_02",
+"b1k13_03",
+"b1k13_04",
+"b1k13_05",
+"b1k13_06",
+"b1k13_07",
+"b1k13_08",
+"b1k13_09"
+],
+"zeichen": 37954,
+"bilder": 1
+},
+{
+"id": "b1k14",
+"band": 1,
+"nr": 14,
+"titel": "Minas Abschrift",
+"teile": [
+"b1k14_01",
+"b1k14_02",
+"b1k14_03",
+"b1k14_04",
+"b1k14_05",
+"b1k14_06",
+"b1k14_07",
+"b1k14_08",
+"b1k14_09",
+"b1k14_10"
+],
+"zeichen": 37011,
+"bilder": 4
+},
+{
+"id": "b1k15",
+"band": 1,
+"nr": 15,
+"titel": "Besuch in der Gruft",
+"teile": [
+"b1k15_01",
+"b1k15_02",
+"b1k15_03",
+"b1k15_04",
+"b1k15_05",
+"b1k15_06",
+"b1k15_07",
+"b1k15_08",
+"b1k15_09"
+],
+"zeichen": 33083,
+"bilder": 0
+},
+{
+"id": "b1k16",
+"band": 1,
+"nr": 16,
+"titel": "Nacht auf dem Friedhof",
+"teile": [
+"b1k16_01",
+"b1k16_02",
+"b1k16_03",
+"b1k16_04",
+"b1k16_05",
+"b1k16_06",
+"b1k16_07"
+],
+"zeichen": 26167,
+"bilder": 1
+},
+{
+"id": "b1k17",
+"band": 1,
+"nr": 17,
+"titel": "Die Tagebücher",
+"teile": [
+"b1k17_01",
+"b1k17_02",
+"b1k17_03",
+"b1k17_04",
+"b1k17_05",
+"b1k17_06",
+"b1k17_07",
+"b1k17_08",
+"b1k17_09"
+],
+"zeichen": 32481,
+"bilder": 2
+},
+{
+"id": "b1k18",
+"band": 1,
+"nr": 18,
+"titel": "Der Bund",
+"teile": [
+"b1k18_01",
+"b1k18_02",
+"b1k18_03",
+"b1k18_04",
+"b1k18_05",
+"b1k18_06",
+"b1k18_07",
+"b1k18_08",
+"b1k18_09",
+"b1k18_10",
+"b1k18_11"
+],
+"zeichen": 40233,
+"bilder": 8
+},
+{
+"id": "b1k19",
+"band": 1,
+"nr": 19,
+"titel": "Das Haus nebenan",
+"teile": [
+"b1k19_01",
+"b1k19_02",
+"b1k19_03",
+"b1k19_04",
+"b1k19_05",
+"b1k19_06",
+"b1k19_07",
+"b1k19_08",
+"b1k19_09",
+"b1k19_10"
+],
+"zeichen": 32324,
+"bilder": 6
+},
+{
+"id": "b1k20",
+"band": 1,
+"nr": 20,
+"titel": "Die Spur der Kisten",
+"teile": [
+"b1k20_01",
+"b1k20_02",
+"b1k20_03",
+"b1k20_04",
+"b1k20_05",
+"b1k20_06",
+"b1k20_07",
+"b1k20_08",
+"b1k20_09"
+],
+"zeichen": 34290,
+"bilder": 1
+},
+{
+"id": "b1k21",
+"band": 1,
+"nr": 21,
+"titel": "Der dritte Oktober",
+"teile": [
+"b1k21_01",
+"b1k21_02",
+"b1k21_03",
+"b1k21_04",
+"b1k21_05",
+"b1k21_06",
+"b1k21_07",
+"b1k21_08",
+"b1k21_09",
+"b1k21_10"
+],
+"zeichen": 35880,
+"bilder": 2
+},
+{
+"id": "b1k22",
+"band": 1,
+"nr": 22,
+"titel": "Aufbruch am Morgen",
+"teile": [
+"b1k22_01",
+"b1k22_02",
+"b1k22_03",
+"b1k22_04",
+"b1k22_05",
+"b1k22_06",
+"b1k22_07",
+"b1k22_08"
+],
+"zeichen": 31361,
+"bilder": 3
+},
+{
+"id": "b1k23",
+"band": 1,
+"nr": 23,
+"titel": "Warten auf den Grafen",
+"teile": [
+"b1k23_01",
+"b1k23_02",
+"b1k23_03",
+"b1k23_04",
+"b1k23_05",
+"b1k23_06",
+"b1k23_07",
+"b1k23_08",
+"b1k23_09"
+],
+"zeichen": 32696,
+"bilder": 3
+},
+{
+"id": "b1k24",
+"band": 1,
+"nr": 24,
+"titel": "Die Spur führt übers Meer",
+"teile": [
+"b1k24_01",
+"b1k24_02",
+"b1k24_03",
+"b1k24_04",
+"b1k24_05",
+"b1k24_06",
+"b1k24_07",
+"b1k24_08",
+"b1k24_09",
+"b1k24_10"
+],
+"zeichen": 36106,
+"bilder": 2
+},
+{
+"id": "b1k25",
+"band": 1,
+"nr": 25,
+"titel": "Die Fahrt nach Varna",
+"teile": [
+"b1k25_01",
+"b1k25_02",
+"b1k25_03",
+"b1k25_04",
+"b1k25_05",
+"b1k25_06",
+"b1k25_07",
+"b1k25_08",
+"b1k25_09",
+"b1k25_10"
+],
+"zeichen": 37144,
+"bilder": 3
+},
+{
+"id": "b1k26",
+"band": 1,
+"nr": 26,
+"titel": "Den Fluss hinauf",
+"teile": [
+"b1k26_01",
+"b1k26_02",
+"b1k26_03",
+"b1k26_04",
+"b1k26_05",
+"b1k26_06",
+"b1k26_07",
+"b1k26_08",
+"b1k26_09",
+"b1k26_10",
+"b1k26_11"
+],
+"zeichen": 41294,
+"bilder": 6
+},
+{
+"id": "b1k27",
+"band": 1,
+"nr": 27,
+"titel": "Das Ende der Jagd",
+"teile": [
+"b1k27_01",
+"b1k27_02",
+"b1k27_03",
+"b1k27_04",
+"b1k27_05",
+"b1k27_06",
+"b1k27_07",
+"b1k27_08",
+"b1k27_09",
+"b1k27_10",
+"b1k27_11",
+"b1k27_12"
+],
+"zeichen": 45720,
+"bilder": 6
+}
+]

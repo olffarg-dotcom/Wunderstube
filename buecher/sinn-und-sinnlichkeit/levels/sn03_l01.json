@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Das Pferd Queen Mab",
  "buch": "Sinn und Sinnlichkeit (Jane Austen)",
- "bild": "buecher/sinn-und-sinnlichkeit/bilder/sn03_01_das-pferd-queen-mab.svg",
+ "bild": "buecher/sinn-und-sinnlichkeit/bilder/sn03_01_das-pferd-queen-mab.webp",
  "szene": "„Stell dir vor, Elinor!“, jubelt Marianne. „Willoughby schenkt mir ein Pferd! Es heißt Queen Mab. Er schickt es, sobald ich will!“ Elinor bekommt einen Schreck. Sie haben keinen Stall, keinen Knecht und kein Geld für Futter. Ein so großes Geschenk von einem Mann, den sie erst wenige Wochen kennt? „Ich kenne ihn besser als jeden anderen auf der Welt!“, sagt Marianne. „Sieben Jahre reichen manchen Leuten nicht, um sich zu kennen. Und anderen reichen sieben Tage!“",
  "sternzeit": null,
  "schritte": [
@@ -86,5 +86,5 @@
   "titel": "Ein Pferd ist kein Geschenk",
   "text": "Ein Tier braucht Platz, Futter, Pflege und den Tierarzt, jeden Tag, viele Jahre lang. Darum soll man Tiere niemals als Überraschung verschenken. Elinor hat völlig recht!"
  },
- "bildLoesung": "buecher/sinn-und-sinnlichkeit/bilder/sn03_01b_nicht-das-pferd.svg"
+ "bildLoesung": "buecher/sinn-und-sinnlichkeit/bilder/sn03_01b_nicht-das-pferd.webp"
 }

@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Ein Haus ohne Schlüssel",
  "buch": "Dracula (Bram Stoker)",
- "bild": "buecher/dracula/bilder/dr08_02_ein-haus-ohne-schluessel.svg",
+ "bild": "buecher/dracula/bilder/dr08_02_ein-haus-ohne-schluessel.webp",
  "szene": "Jonathans Tagebuch. In Carfax haben wir alle Kisten für den Grafen unbrauchbar gemacht. Jetzt müssen wir in das Haus am Piccadilly. Aber wie? Einbrechen? Mitten in London, am hellen Tag? Der Professor lächelt. „Was macht ein Herr, der seinen Schlüssel verloren hat? Er holt einen Schlosser!“ Arthur ist ein echter Lord und zieht seinen besten Anzug an. Ein Schlosser kommt. Er arbeitet ganz in Ruhe, und ein Polizist schaut freundlich zu. Klick! Die Tür ist offen.",
  "sternzeit": null,
  "schritte": [
@@ -88,5 +88,5 @@
   "titel": "Schlosser",
   "text": "Sie öffnen Türen, wenn der Schlüssel weg ist. Ein seriöser Schlüsseldienst fragt nach, ob man dort wirklich wohnt. Der im Buch lässt sich vom feinen Anzug täuschen. Kleidung beweist gar nichts!"
  },
- "bildLoesung": "buecher/dracula/bilder/dr08_02b_acht-kisten.svg"
+ "bildLoesung": "buecher/dracula/bilder/dr08_02b_acht-kisten.webp"
 }

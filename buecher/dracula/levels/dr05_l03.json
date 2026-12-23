@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Er ist es!",
  "buch": "Dracula (Bram Stoker)",
- "bild": "buecher/dracula/bilder/dr05_03_er-ist-es.svg",
+ "bild": "buecher/dracula/bilder/dr05_03_er-ist-es.webp",
  "szene": "Minas Tagebuch. Jonathan und ich gehen in London spazieren, Arm in Arm. Die Straße heißt Piccadilly. Plötzlich drückt er meinen Arm so fest, dass es wehtut. „Mein Gott!“, flüstert er und wird weiß. Er starrt einen großen dünnen Mann an, mit einer Nase wie ein Schnabel, schwarzem Schnurrbart und spitzem Bart. Der Mann sieht eine Dame in einer Kutsche an und lächelt böse. Seine Zähne sind weiß und spitz. „Er ist es!“, sagt Jonathan. „Aber er ist jung geworden!“",
  "sternzeit": null,
  "schritte": [
@@ -16,37 +16,101 @@
     {
      "id": "z1",
      "name": "Mann mit Spitzbart",
-     "x": 26,
-     "y": 24,
-     "r": 11
+     "x": 79.5,
+     "y": 42.8,
+     "r": 7.5,
+     "flaechen": [
+      {
+       "x": 72,
+       "y": 28.5,
+       "w": 14.9,
+       "h": 28.5
+      }
+     ]
     },
     {
      "id": "z2",
      "name": "Dame in der Kutsche",
-     "x": 72,
-     "y": 30,
-     "r": 11
+     "x": 39.0,
+     "y": 42.5,
+     "r": 7.0,
+     "flaechen": [
+      {
+       "x": 32,
+       "y": 33,
+       "w": 14,
+       "h": 19
+      },
+      {
+       "x": 13,
+       "y": 38,
+       "w": 18.9,
+       "h": 14
+      }
+     ]
     },
     {
      "id": "z3",
      "name": "Riesiger Hut",
-     "x": 47,
-     "y": 50,
-     "r": 11
+     "x": 39.0,
+     "y": 29.4,
+     "r": 6.1,
+     "flaechen": [
+      {
+       "x": 31,
+       "y": 26,
+       "w": 16,
+       "h": 6.9
+      }
+     ]
     },
     {
      "id": "z4",
-     "name": "Blumenmädchen†",
-     "x": 25,
-     "y": 74,
-     "r": 11
+     "name": "Blumenmädchen",
+     "x": 93.5,
+     "y": 51.0,
+     "r": 6.5,
+     "flaechen": [
+      {
+       "x": 87,
+       "y": 38,
+       "w": 13,
+       "h": 26
+      }
+     ]
     },
     {
      "id": "z5",
-     "name": "Laterne†",
-     "x": 74,
-     "y": 76,
-     "r": 11
+     "name": "Laterne",
+     "x": 68.0,
+     "y": 11.5,
+     "r": 8.0,
+     "flaechen": [
+      {
+       "x": 60,
+       "y": 2,
+       "w": 16,
+       "h": 19
+      },
+      {
+       "x": 64,
+       "y": 21.1,
+       "w": 7.5,
+       "h": 37.9
+      },
+      {
+       "x": 16,
+       "y": 17,
+       "w": 8,
+       "h": 12
+      },
+      {
+       "x": 84,
+       "y": 20,
+       "w": 7,
+       "h": 8.4
+      }
+     ]
     }
    ],
    "stoerer": [],
@@ -69,5 +133,5 @@
   "titel": "Piccadilly",
   "text": "Das ist eine berühmte Straße mitten in London. Der Name kommt vermutlich von „Piccadill“, einem steifen Spitzenkragen. Ein Schneider wurde damit reich und baute hier um 1612 sein Haus."
  },
- "bildLoesung": "buecher/dracula/bilder/dr05_03b_schlaf-im-park.svg"
+ "bildLoesung": "buecher/dracula/bilder/dr05_03b_schlaf-im-park.webp"
 }

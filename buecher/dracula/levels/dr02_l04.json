@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Drei Briefe",
  "buch": "Dracula (Bram Stoker)",
- "bild": "buecher/dracula/bilder/dr02_04_drei-briefe.svg",
+ "bild": "buecher/dracula/bilder/dr02_04_drei-briefe.webp",
  "szene": "Jonathans Tagebuch. „Schreiben Sie drei Briefe nach Hause“, sagt der Graf freundlich. „Im ersten steht: Ich bin bald fertig. Im zweiten: Morgen reise ich ab. Im dritten: Ich habe das Schloss verlassen.“ „Und welches Datum soll ich schreiben?“ Er rechnet kurz. „Der erste: 12. Juni. Der zweite: 19. Juni. Der dritte: 29. Juni.“ Heute ist erst der 19. Mai! Mir wird eiskalt. Alle sollen denken, ich sei heil abgereist. Jetzt weiß ich, wie viel Zeit mir noch bleibt.",
  "sternzeit": null,
  "schritte": [
@@ -88,5 +88,5 @@
   "titel": "Kurzschrift",
   "text": "Jonathan und Mina können Stenografie. Dabei stehen kleine Striche und Bögen für ganze Silben oder Wörter. Geübte schreiben so schnell, wie andere sprechen. Wer sie nicht gelernt hat, sieht nur Gekritzel."
  },
- "bildLoesung": "buecher/dracula/bilder/dr02_04b_brief-in-der-flamme.svg"
+ "bildLoesung": "buecher/dracula/bilder/dr02_04b_brief-in-der-flamme.webp"
 }

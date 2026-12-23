@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Blaue Flammen",
  "buch": "Dracula (Bram Stoker)",
- "bild": "buecher/dracula/bilder/dr01_03_blaue-flammen.svg",
+ "bild": "buecher/dracula/bilder/dr01_03_blaue-flammen.webp",
  "szene": "Jonathans Tagebuch. Es ist stockfinster am Borgo-Pass. Plötzlich hält neben uns ein Wagen mit vier kohlschwarzen Pferden. Der Kutscher trägt einen langen braunen Bart und einen großen Hut. Seine Augen glänzen rot im Lampenlicht. Seine Hand ist stark wie Stahl. Ich steige um, und wir jagen in die Nacht. Erst bellt ein Hund. Dann heulen Wölfe, immer näher. Links flackert eine blaue Flamme! Der Kutscher springt ab und legt Steine daneben. Als er weg ist, kommt der Mond heraus. Rings um mich sitzen Wölfe, ganz still, in einem Kreis!",
  "sternzeit": null,
  "schritte": [
@@ -42,5 +42,5 @@
   "titel": "Wölfe",
   "text": "Wölfe heulen, um ihr Rudel zusammenzurufen. Menschen gehen sie fast immer aus dem Weg. In den Karpaten leben noch heute viele. Auch nach Deutschland sind sie seit dem Jahr 2000 zurückgekehrt."
  },
- "bildLoesung": "buecher/dracula/bilder/dr01_03b_der-kutscher-winkt.svg"
+ "bildLoesung": "buecher/dracula/bilder/dr01_03b_der-kutscher-winkt.webp"
 }

@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Die Bank auf der Klippe",
  "buch": "Dracula (Bram Stoker)",
- "bild": "buecher/dracula/bilder/dr03_03_die-bank-auf-der-klippe.svg",
+ "bild": "buecher/dracula/bilder/dr03_03_die-bank-auf-der-klippe.webp",
  "szene": "Minas Tagebuch. Ich besuche Lucy in Whitby am Meer. Unser Lieblingsplatz ist eine Bank oben auf der Klippe, auf dem alten Friedhof neben der Ruine. Dort sitzt oft der alte Herr Swales. Er ist fast hundert Jahre alt und war Seemann. „Die Grabsteine lügen alle!“, schimpft er. „Da steht: Hier ruht der Seemann. Aber der liegt doch im Meer!“ Ich lache. Aber innerlich habe ich Sorgen. Von Jonathan kam nur ein ganz kurzer Brief. Er klingt gar nicht nach ihm. Und Lucy steht nachts im Schlaf auf und läuft herum.",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Schlafwandeln",
   "text": "Manche Menschen stehen im Schlaf auf und gehen umher. Das passiert vor allem Kindern und ist meist harmlos. Man führt sie ruhig zurück ins Bett. Am Morgen wissen sie nichts davon."
  },
- "bildLoesung": "buecher/dracula/bilder/dr03_03b_schiff-am-horizont.svg"
+ "bildLoesung": "buecher/dracula/bilder/dr03_03b_schiff-am-horizont.webp"
 }

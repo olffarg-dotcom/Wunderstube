@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Das letzte Gespräch",
  "buch": "Frankenstein (Mary Shelley)",
- "bild": "buecher/frankenstein/bilder/fr08_04_das-letzte-gespraech.svg",
+ "bild": "buecher/frankenstein/bilder/fr08_04_das-letzte-gespraech.webp",
  "szene": "Kapitän Walton schreibt. Es ist Mitternacht. Ich hörte eine raue Stimme aus der Kajüte, in der Viktor lag. Ich öffnete die Tür. Da stand das Geschöpf, riesengroß, das lange Haar im Gesicht. Es beugte sich über ihn und weinte! „Ach, Frankenstein!“, sagte es. „Was hilft es, wenn ich dich jetzt um Verzeihung bitte?“ Es wollte aus dem Fenster springen. „Bleib!“, rief ich. „Glaubst du, es hat mir Spaß gemacht?“, fragte es mich. „Ich wollte einmal gut sein. Ich habe mich selbst mehr gehasst, als ihr es je könnt.“",
  "sternzeit": null,
  "schritte": [
@@ -148,5 +148,5 @@
   "titel": "Mary Shelley",
   "text": "Sie lebte von 1797 bis 1851 und erfand diese Geschichte mit achtzehn. 1818 erschien sie, erst ohne ihren Namen. Viele glaubten nicht, dass eine junge Frau so etwas schreibt. Heute gilt sie als Mutter der Science-Fiction."
  },
- "bildLoesung": "buecher/frankenstein/bilder/fr08_04b_verloren-in-der-ferne.svg"
+ "bildLoesung": "buecher/frankenstein/bilder/fr08_04b_verloren-in-der-ferne.webp"
 }

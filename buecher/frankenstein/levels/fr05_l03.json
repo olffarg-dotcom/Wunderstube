@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Ein Koffer voller Bücher",
  "buch": "Frankenstein (Mary Shelley)",
- "bild": "buecher/frankenstein/bilder/fr05_03_ein-koffer-voller-buecher.svg",
+ "bild": "buecher/frankenstein/bilder/fr05_03_ein-koffer-voller-buecher.webp",
  "szene": "Das Geschöpf erzählt. Eines Nachts fand ich im Wald einen Lederkoffer. Darin lagen Kleider und drei Bücher! Welch ein Schatz! Das erste erzählte von einem jungen Mann, der so unglücklich liebte. Ich weinte mit ihm. Das zweite erzählte von großen Helden aus alter Zeit, die Städte bauten und gerecht waren. Das dritte erzählte, wie Gott Adam erschuf. Adam war auch ganz allein, so wie ich. Aber sein Schöpfer kümmerte sich um ihn. Er bekam eine Gefährtin. Und ich?",
  "sternzeit": null,
  "schritte": [
@@ -100,5 +100,5 @@
   "titel": "Die drei Bücher",
   "text": "Es gibt sie wirklich. „Die Leiden des jungen Werther“ schrieb Goethe 1774. „Das verlorene Paradies“ ist von John Milton. Plutarch lebte vor fast zweitausend Jahren in Griechenland. Alle drei kann man heute noch lesen."
  },
- "bildLoesung": "buecher/frankenstein/bilder/fr05_03b_das-tagebuch.svg"
+ "bildLoesung": "buecher/frankenstein/bilder/fr05_03b_das-tagebuch.webp"
 }

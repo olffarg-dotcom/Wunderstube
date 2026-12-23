@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Der große Sturm",
  "buch": "Dracula (Bram Stoker)",
- "bild": "buecher/dracula/bilder/dr03_04_der-grosse-sturm.svg",
+ "bild": "buecher/dracula/bilder/dr03_04_der-grosse-sturm.webp",
  "szene": "Aus der Zeitung. So einen Sturm hat Whitby noch nie erlebt! Erst war es unheimlich still. Dann brach er los. Der Wind brüllte wie Donner, und Nebel zog vom Meer herein. Ein Suchscheinwerfer leuchtete über die Wellen. Da! Ein fremdes Segelschiff mit allen Segeln raste auf die Felsen zu! Alle hielten den Atem an. Wie durch ein Wunder schoss es genau in den Hafen. Aber kein lebender Mensch war an Bord. Krachend lief es auf den Sand. Im selben Moment sprang ein riesiger Hund von Deck und rannte die Klippe hinauf.",
  "sternzeit": null,
  "schritte": [
@@ -42,5 +42,5 @@
   "titel": "Whitby",
   "text": "Die kleine Hafenstadt an der Nordsee gibt es wirklich, auch die Ruine der Abtei. Zum Friedhof führen 199 Stufen hinauf. Viele Besucher zählen sie nach und denken dabei an Dracula."
  },
- "bildLoesung": "buecher/dracula/bilder/dr03_04b_der-hund-springt-an-land.svg"
+ "bildLoesung": "buecher/dracula/bilder/dr03_04b_der-hund-springt-an-land.webp"
 }

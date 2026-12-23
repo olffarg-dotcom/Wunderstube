@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Fünfzig Kisten",
  "buch": "Dracula (Bram Stoker)",
- "bild": "buecher/dracula/bilder/dr02_05_fuenfzig-kisten.svg",
+ "bild": "buecher/dracula/bilder/dr02_05_fuenfzig-kisten.webp",
  "szene": "Jonathans Tagebuch. Ich klettere die Mauer hinunter bis ins Zimmer des Grafen. Es ist leer. In der Ecke liegt ein Haufen altes Gold voller Staub. Eine Treppe führt tief hinab in eine alte Kapelle. Dort stehen fünfzig große Holzkisten voll Erde. Und in einer davon liegt der Graf! Seine Augen sind offen, aber er atmet nicht. Schläft er? Ich fliehe. Ende Juni kommen Männer mit Wagen und nageln die Kisten zu. Räder rollen fort. Jetzt bin ich ganz allein im verschlossenen Schloss. Ich muss hinaus, über die Mauer!",
  "sternzeit": null,
  "schritte": [
@@ -163,5 +163,5 @@
   "titel": "Heimaterde",
   "text": "Im Buch kann der Graf nur in Erde aus seiner Heimat ruhen. Darum braucht er die Kisten. In alten Sagen kommt das so nicht vor. Diese Regel hat sich vermutlich Bram Stoker ausgedacht."
  },
- "bildLoesung": "buecher/dracula/bilder/dr02_05b_ueber-die-mauer.svg"
+ "bildLoesung": "buecher/dracula/bilder/dr02_05b_ueber-die-mauer.webp"
 }

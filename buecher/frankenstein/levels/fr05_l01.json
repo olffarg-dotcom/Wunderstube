@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Die ersten Wörter",
  "buch": "Frankenstein (Mary Shelley)",
- "bild": "buecher/frankenstein/bilder/fr05_01_die-ersten-woerter.svg",
+ "bild": "buecher/frankenstein/bilder/fr05_01_die-ersten-woerter.webp",
  "szene": "Das Geschöpf erzählt. Die Menschen machten Töne mit dem Mund, und dann lachten sie oder wurden traurig. Das wollte ich auch können! Ich horchte Tag für Tag an der Wand. Die Töne waren schnell und schwer. Aber dann verstand ich: Jedes Ding hat seinen eigenen Ton! Feuer. Milch. Brot. Holz. Ich flüsterte sie im Dunkeln nach. Bald kannte ich auch ihre Namen. Der alte Mann hieß „Vater“. Das Mädchen hieß „Schwester“ oder „Agatha“. Der junge Mann hieß „Felix“.",
  "sternzeit": null,
  "schritte": [
@@ -42,5 +42,5 @@
   "titel": "Sprechen lernen",
   "text": "Babys hören erst viele Monate lang zu, bevor sie ihr erstes Wort sagen. Mit zwei Jahren kennen sie oft schon zweihundert Wörter. Eine neue Sprache lernt man am besten genauso: viel hören und nachsprechen."
  },
- "bildLoesung": "buecher/frankenstein/bilder/fr05_01b_brot-und-milch.svg"
+ "bildLoesung": "buecher/frankenstein/bilder/fr05_01b_brot-und-milch.webp"
 }

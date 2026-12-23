@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Vier Monate geschwiegen",
  "buch": "Sinn und Sinnlichkeit (Jane Austen)",
- "bild": "buecher/sinn-und-sinnlichkeit/bilder/sn06_05_vier-monate-geschwiegen.svg",
+ "bild": "buecher/sinn-und-sinnlichkeit/bilder/sn06_05_vier-monate-geschwiegen.webp",
  "szene": "Jetzt weiß es ganz London. Elinor muss es Marianne selbst sagen. „Edward ist verlobt. Mit Lucy.“ Marianne wird blass. „Seit wann weißt du das?“ „Seit vier Monaten.“ „Vier Monate!“, schreit Marianne. „Und du hast mich die ganze Zeit getröstet! Und ich habe gesagt, du bist glücklich!“ „Ich hatte es versprochen“, sagt Elinor. „Dann liebst du ihn wohl nicht richtig“, sagt Marianne. „Sonst wärst du nicht so ruhig.“ Da steht Elinor auf. Zum ersten Mal sagt sie alles.",
  "sternzeit": null,
  "schritte": [
@@ -146,5 +146,5 @@
   "titel": "Stille Traurigkeit",
   "text": "Nicht jeder zeigt, wenn es ihm schlecht geht. Achte auf kleine Zeichen: Jemand isst weniger, ist sehr still oder sehr brav. Dann hilft eine einfache Frage: „Wie geht es dir wirklich?“"
  },
- "bildLoesung": "buecher/sinn-und-sinnlichkeit/bilder/sn06_05b_marianne-versteht.svg"
+ "bildLoesung": "buecher/sinn-und-sinnlichkeit/bilder/sn06_05b_marianne-versteht.webp"
 }

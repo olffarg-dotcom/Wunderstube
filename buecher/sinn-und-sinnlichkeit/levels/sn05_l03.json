@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Das große Fest",
  "buch": "Sinn und Sinnlichkeit (Jane Austen)",
- "bild": "buecher/sinn-und-sinnlichkeit/bilder/sn05_03_das-grosse-fest.svg",
+ "bild": "buecher/sinn-und-sinnlichkeit/bilder/sn05_03_das-grosse-fest.webp",
  "szene": "Lady Middleton nimmt die Schwestern auf ein großes Fest mit. Es ist heiß und voll, man kann kaum laufen. Da sieht Elinor ihn: Willoughby! Er steht neben einer sehr vornehmen jungen Dame. Er sieht Elinor, verbeugt sich und redet weiter. „Er ist da!“, ruft Marianne, und ihr Gesicht leuchtet. „Warum schaut er nicht her?“ „Bleib ruhig“, bittet Elinor. Endlich dreht er sich um. „Willoughby! Willst du mir nicht die Hand geben?“ Er nimmt ihre Hand nur ganz kurz, als täte sie weh.",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Feste ohne Strom",
   "text": "Hunderte Kerzen beleuchteten so einen Saal. Sie machten es heiß, stickig und tropften Wachs auf die Kleider. Fächer waren deshalb nicht nur hübsch, sondern sehr nötig."
  },
- "bildLoesung": "buecher/sinn-und-sinnlichkeit/bilder/sn05_03b_heimfahrt.svg"
+ "bildLoesung": "buecher/sinn-und-sinnlichkeit/bilder/sn05_03b_heimfahrt.webp"
 }

@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Edward liest vor",
  "buch": "Sinn und Sinnlichkeit (Jane Austen)",
- "bild": "buecher/sinn-und-sinnlichkeit/bilder/sn01_03_edward-liest-vor.svg",
+ "bild": "buecher/sinn-und-sinnlichkeit/bilder/sn01_03_edward-liest-vor.webp",
  "szene": "Fannys Bruder Edward ist zu Besuch. Er ist still und schüchtern und nicht besonders schön. Aber wenn er lächelt, ist er sehr nett. Er und Elinor reden oft lange miteinander. „Er ist ganz anders als Fanny!“, freut sich die Mutter. „Den mag ich.“ Abends soll er ein Gedicht vorlesen. Er liest, als wäre es eine Einkaufsliste. Marianne kann kaum still sitzen! „Diese herrlichen Zeilen, und er bleibt so ruhig!“, klagt sie später. „So einen Mann könnte ich niemals lieben.“",
  "sternzeit": null,
  "schritte": [
@@ -86,5 +86,5 @@
   "titel": "Vorlesen",
   "text": "Ohne Fernsehen und Radio lasen sich Familien abends vor. Wer gut vorlesen konnte, war beliebt. Probier es selbst: Lies einen Satz einmal traurig, einmal wütend und einmal wie ein Geheimnis."
  },
- "bildLoesung": "buecher/sinn-und-sinnlichkeit/bilder/sn01_03b_gespraech-im-garten.svg"
+ "bildLoesung": "buecher/sinn-und-sinnlichkeit/bilder/sn01_03b_gespraech-im-garten.webp"
 }

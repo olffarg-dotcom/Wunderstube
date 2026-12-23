@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Der Spiegel",
  "buch": "Dracula (Bram Stoker)",
- "bild": "buecher/dracula/bilder/dr02_01_der-spiegel.svg",
+ "bild": "buecher/dracula/bilder/dr02_01_der-spiegel.webp",
  "szene": "Jonathans Tagebuch. Ich habe in diesem Schloss noch nie einen Diener gesehen. Und noch nie einen Spiegel! Darum hänge ich meinen eigenen kleinen Spiegel ans Fenster und rasiere mich. „Guten Morgen“, sagt jemand direkt hinter mir. Ich zucke zusammen und schneide mich ein wenig. Der Graf steht neben mir. Aber im Spiegel sehe ich nur das leere Zimmer und mich! Seine Augen funkeln. Seine Hand fährt zu meinem Hals. Da berührt er die Kette mit dem Kreuz, und sofort weicht er zurück.",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Wie ein Spiegel funktioniert",
   "text": "Licht prallt von dir ab, fliegt zum Spiegel und wieder zurück in dein Auge. Die glatte Metallschicht hinter dem Glas macht es möglich. Alles, was man sehen kann, sieht man auch im Spiegel. Nur Vampire in Geschichten nicht."
  },
- "bildLoesung": "buecher/dracula/bilder/dr02_01b_spiegel-in-der-tiefe.svg"
+ "bildLoesung": "buecher/dracula/bilder/dr02_01b_spiegel-in-der-tiefe.webp"
 }

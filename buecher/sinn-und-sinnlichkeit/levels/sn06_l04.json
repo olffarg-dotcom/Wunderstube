@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Nancy plaudert",
  "buch": "Sinn und Sinnlichkeit (Jane Austen)",
- "bild": "buecher/sinn-und-sinnlichkeit/bilder/sn06_04_nancy-plaudert.svg",
+ "bild": "buecher/sinn-und-sinnlichkeit/bilder/sn06_04_nancy-plaudert.webp",
  "szene": "Fanny hat Lucy und ihre Schwester Nancy zu sich eingeladen. Sie findet beide reizend. „So nette Mädchen!“, sagt sie. Nancy denkt: Alle mögen Lucy so gern. Dann darf ich es doch endlich sagen! Fanny sitzt ahnungslos an ihrer Stickerei. „Lucy und dein Bruder Edward sind verlobt!“, platzt Nancy heraus. Fanny schreit, fällt um und schreit weiter! Lucy fällt in Ohnmacht. Nancy kniet heulend am Boden. John läuft hin und her und weiß nicht, was er tun soll. Der Doktor muss kommen!",
  "sternzeit": null,
  "schritte": [
@@ -88,5 +88,5 @@
   "titel": "Riechsalz",
   "text": "Bei Ohnmacht hielt man früher ein Fläschchen mit scharfem Salz unter die Nase. Heute macht man es anders: Atmung prüfen und die Person auf die Seite drehen. Wacht sie nicht schnell wieder auf, ruft man die 112."
  },
- "bildLoesung": "buecher/sinn-und-sinnlichkeit/bilder/sn06_04b_rausgeworfen.svg"
+ "bildLoesung": "buecher/sinn-und-sinnlichkeit/bilder/sn06_04b_rausgeworfen.webp"
 }

@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Eine Nacht im November",
  "buch": "Frankenstein (Mary Shelley)",
- "bild": "buecher/frankenstein/bilder/fr02_05_eine-nacht-im-november.svg",
+ "bild": "buecher/frankenstein/bilder/fr02_05_eine-nacht-im-november.webp",
  "szene": "Viktor erzählt. Es war eine trübe Nacht im November. Um ein Uhr klopfte der Regen ans Fenster. Meine Kerze war fast heruntergebrannt. Da öffnete das Geschöpf ein gelbes Auge! Es atmete tief. Seine Arme zuckten. Es lebte! Ich hatte schöne Teile ausgesucht: langes schwarzes Haar, weiße Zähne. Aber zusammen sah alles furchtbar aus. Statt Freude spürte ich nur Schrecken. Ich rannte weg! Später stand das Geschöpf an meinem Bett. Es zog den Vorhang zur Seite und schaute mich an. Es wollte etwas sagen. Es lächelte. Es streckte die Hand aus.",
  "sternzeit": null,
  "schritte": [
@@ -148,5 +148,5 @@
   "titel": "Verantwortung",
   "text": "Wer etwas Neues schafft, muss sich auch darum kümmern. Das gilt für ein Haustier, für eine Erfindung und für kluge Computer. Forscher fragen deshalb heute vorher: Wem kann es schaden? Wer passt darauf auf?"
  },
- "bildLoesung": "buecher/frankenstein/bilder/fr02_05b_eine-ausgestreckte-hand.svg"
+ "bildLoesung": "buecher/frankenstein/bilder/fr02_05b_eine-ausgestreckte-hand.webp"
 }

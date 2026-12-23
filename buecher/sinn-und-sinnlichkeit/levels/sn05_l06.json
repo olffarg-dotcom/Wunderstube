@@ -5,7 +5,7 @@
  "level": 6,
  "titel": "Was Oberst Brandon weiß",
  "buch": "Sinn und Sinnlichkeit (Jane Austen)",
- "bild": "buecher/sinn-und-sinnlichkeit/bilder/sn05_06_was-oberst-brandon-weiss.svg",
+ "bild": "buecher/sinn-und-sinnlichkeit/bilder/sn05_06_was-oberst-brandon-weiss.webp",
  "szene": "Oberst Brandon kommt zu Elinor. Er geht unruhig auf und ab. „Vielleicht hilft es Ihrer Schwester, die Wahrheit zu kennen“, sagt er. „Als ich jung war, liebte ich Eliza. Man zwang sie, meinen Bruder zu heiraten. Sie wurde unglücklich und starb früh. Ihre kleine Tochter heißt auch Eliza. Ich sorge für sie. Voriges Jahr verschwand sie plötzlich. Ein Mann hatte ihr versprochen, sie zu heiraten. Dann ließ er sie allein, ohne Geld und ohne Adresse. Dieser Mann war Willoughby.“",
  "sternzeit": null,
  "schritte": [
@@ -156,5 +156,5 @@
   "titel": "Allein gelassen",
   "text": "Eine unverheiratete Mutter wurde damals verachtet, der Vater des Kindes meistens nicht. Das war sehr ungerecht. Jane Austen erzählt es leise, aber deutlich: Schuld ist hier Willoughby und nicht Eliza."
  },
- "bildLoesung": "buecher/sinn-und-sinnlichkeit/bilder/sn05_06b_eliza-in-sicherheit.svg"
+ "bildLoesung": "buecher/sinn-und-sinnlichkeit/bilder/sn05_06b_eliza-in-sicherheit.webp"
 }

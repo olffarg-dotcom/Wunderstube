@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Das Bild im Wasser",
  "buch": "Frankenstein (Mary Shelley)",
- "bild": "buecher/frankenstein/bilder/fr05_04_das-bild-im-wasser.svg",
+ "bild": "buecher/frankenstein/bilder/fr05_04_das-bild-im-wasser.webp",
  "szene": "Das Geschöpf erzählt. Neben dem Stall war ein klarer Teich. Als ich zum ersten Mal hineinschaute, sprang ich zurück. War das ich? Ich hatte so lange die schönen Gesichter meiner Freunde angeschaut. Nun sah ich gelbe Haut und wässrige Augen. Deshalb also schrien alle! Ich nahm mir vor, noch besser sprechen zu lernen. Vielleicht vergessen sie dann, wie ich aussehe. Dann hatte ich eine Idee. Der alte Vater ist blind! Er kann mich nicht sehen. Er kann mich nur hören.",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Sich im Spiegel erkennen",
   "text": "Kinder erkennen sich mit ungefähr anderthalb bis zwei Jahren. Auch Menschenaffen, Delfine und Elstern schaffen das. Forscher malen ihnen einen Punkt auf: Wer ihn am eigenen Körper sucht, hat sich erkannt."
  },
- "bildLoesung": "buecher/frankenstein/bilder/fr05_04b_es-uebt.svg"
+ "bildLoesung": "buecher/frankenstein/bilder/fr05_04b_es-uebt.webp"
 }

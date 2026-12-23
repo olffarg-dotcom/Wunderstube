@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Ein Brief von Elizabeth",
  "buch": "Frankenstein (Mary Shelley)",
- "bild": "buecher/frankenstein/bilder/fr03_02_ein-brief-von-elizabeth.svg",
+ "bild": "buecher/frankenstein/bilder/fr03_02_ein-brief-von-elizabeth.webp",
  "szene": "Viktor erzählt. Im Frühling ging es mir endlich besser. Henry legte einen Brief auf meine Decke. „Lieber Viktor“, schrieb Elizabeth, „schreib uns doch! Ein einziges Wort von dir genügt. Der kleine William ist so groß geworden! Er hat lachende blaue Augen und zwei Grübchen, wenn er lächelt. Und erinnerst du dich an Justine? Sie wohnt wieder bei uns und hilft im Haus. Sie ist so klug und sanft. Manchmal schaut sie genau wie deine liebe Mutter.“ Ich weinte vor Glück und schrieb sofort zurück.",
  "sternzeit": null,
  "schritte": [
@@ -96,5 +96,5 @@
   "titel": "Briefe früher",
   "text": "Von Genf nach Ingolstadt war ein Brief viele Tage unterwegs, mit Reitern und Postkutschen. Bezahlt hat oft nicht der Absender, sondern der Empfänger. Briefmarken gibt es erst seit 1840."
  },
- "bildLoesung": "buecher/frankenstein/bilder/fr03_02b_der-kleine-william.svg"
+ "bildLoesung": "buecher/frankenstein/bilder/fr03_02b_der-kleine-william.webp"
 }

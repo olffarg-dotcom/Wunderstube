@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Renfield will fort",
  "buch": "Dracula (Bram Stoker)",
- "bild": "buecher/dracula/bilder/dr07_01_renfield-will-fort.svg",
+ "bild": "buecher/dracula/bilder/dr07_01_renfield-will-fort.webp",
  "szene": "Doktor Sewards Tagebuch. Wir wollen gerade nach Carfax aufbrechen. Da lässt Renfield mich rufen. „Bitte schicken Sie mich weg von hier!“, sagt er. „Heute noch! Sofort!“ Er spricht ganz vernünftig. „Warum denn so eilig?“, frage ich. „Den wahren Grund darf ich nicht sagen.“ Er fällt auf die Knie und weint. „Sie wissen nicht, was Sie tun, wenn Sie mich hierbehalten! Ich bin kein Verrückter. Ich kämpfe um meine Seele! Hören Sie mich doch!“ Die Freunde sehen mich fragend an.",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Hilfe holen",
   "text": "Manchmal kann jemand nicht sagen, was ihn bedroht. Er sagt nur: „Bitte bring mich weg.“ Dann hilft es, ruhig nachzufragen: Vor wem hast du Angst? Geheimnisse, die Angst machen, darf man immer verraten."
  },
- "bildLoesung": "buecher/dracula/bilder/dr07_01b_renfield-am-bettrand.svg"
+ "bildLoesung": "buecher/dracula/bilder/dr07_01b_renfield-am-bettrand.webp"
 }

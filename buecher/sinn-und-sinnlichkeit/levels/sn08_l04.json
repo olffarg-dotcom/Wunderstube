@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Der Gast um acht Uhr",
  "buch": "Sinn und Sinnlichkeit (Jane Austen)",
- "bild": "buecher/sinn-und-sinnlichkeit/bilder/sn08_04_der-gast-um-acht-uhr.svg",
+ "bild": "buecher/sinn-und-sinnlichkeit/bilder/sn08_04_der-gast-um-acht-uhr.webp",
  "szene": "Es ist erst acht. Draußen tobt der Sturm. Da hört Elinor eine Kutsche! Vier Pferde, brennende Laternen! Ist das schon Mama? Sie rennt hinunter, reißt die Tür auf und erstarrt. Da steht Willoughby! „Lebt sie?“, fragt er heiser. „Ja, sie ist außer Gefahr.“ „Gott sei Dank! Bitte, hören Sie mich an. Nur zehn Minuten! Ich bin seit heute früh ohne Pause gefahren. Ich will, dass Sie mich ein kleines bisschen weniger hassen.“ Elinor schaut auf die Uhr. Dann setzt sie sich.",
  "sternzeit": null,
  "schritte": [
@@ -146,5 +146,5 @@
   "titel": "Sich entschuldigen",
   "text": "Eine gute Entschuldigung hat drei Teile. Sag, was du getan hast. Sag nicht „aber“. Und frag, was du tun kannst, um es besser zu machen. Prüfe Willoughby: Wie viele Teile schafft er?"
  },
- "bildLoesung": "buecher/sinn-und-sinnlichkeit/bilder/sn08_04b_mutter-kommt-an.svg"
+ "bildLoesung": "buecher/sinn-und-sinnlichkeit/bilder/sn08_04b_mutter-kommt-an.webp"
 }

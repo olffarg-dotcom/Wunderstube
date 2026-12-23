@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Keine Geheimnisse mehr",
  "buch": "Dracula (Bram Stoker)",
- "bild": "buecher/dracula/bilder/dr08_01_keine-geheimnisse-mehr.svg",
+ "bild": "buecher/dracula/bilder/dr08_01_keine-geheimnisse-mehr.webp",
  "szene": "Jonathans Tagebuch. Am Morgen sitzen wir alle beisammen. Mina hat zwei kleine Punkte am Hals, genau wie Lucy. Wir sagen ihr alles, und sie sagt uns alles. Ab jetzt gibt es keine Geheimnisse mehr! „Wenn ich eine Gefahr für euch werde, sagt es mir“, bittet sie. Der Professor will sie beschützen. Er berührt ihre Stirn mit einer geweihten Hostie. Mina schreit auf! Ein roter Fleck bleibt auf ihrer Haut, wie verbrannt. Sie versteckt ihr Gesicht hinter den Haaren und weint.",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Hostie",
   "text": "So heißt das dünne runde Brot, das in der Kirche beim Abendmahl geteilt wird. Für gläubige Christen ist es etwas Heiliges. Darum glaubt Van Helsing, dass das Böse es nicht ertragen kann."
  },
- "bildLoesung": "buecher/dracula/bilder/dr08_01b_aufbruch-am-morgen.svg"
+ "bildLoesung": "buecher/dracula/bilder/dr08_01b_aufbruch-am-morgen.webp"
 }

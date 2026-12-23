@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Mina und der Professor",
  "buch": "Dracula (Bram Stoker)",
- "bild": "buecher/dracula/bilder/dr05_04_mina-und-der-professor.svg",
+ "bild": "buecher/dracula/bilder/dr05_04_mina-und-der-professor.webp",
  "szene": "Minas Tagebuch. Professor Van Helsing besucht mich. Er will alles über Lucy wissen. Ich gebe ihm mein Tagebuch, sauber mit der Maschine geschrieben. Er liest und strahlt. „Dieses Papier ist wie Sonnenschein!“ Soll ich ihm auch von Jonathans Heft erzählen? Da steht so Unglaubliches drin: ein Graf ohne Spiegelbild, der an Mauern klettert! Vielleicht hält er Jonathan für verrückt. Oder er hält mich für dumm. Aber er hat gute Augen. Ich nehme meinen Mut zusammen.",
  "sternzeit": null,
  "schritte": [
@@ -86,5 +86,5 @@
   "titel": "Endlich glaubt mir jemand",
   "text": "Wenn etwas Schlimmes passiert ist, tut es gut, wenn jemand sagt: Ich glaube dir. Jonathan geht es sofort besser. Erzähl schlimme Dinge immer jemandem, dem du vertraust. Hört einer nicht zu, sag es dem Nächsten."
  },
- "bildLoesung": "buecher/dracula/bilder/dr05_04b_jonathan-ohne-angst.svg"
+ "bildLoesung": "buecher/dracula/bilder/dr05_04b_jonathan-ohne-angst.webp"
 }

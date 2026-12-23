@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Besuch bei Renfield",
  "buch": "Dracula (Bram Stoker)",
- "bild": "buecher/dracula/bilder/dr06_02_besuch-bei-renfield.svg",
+ "bild": "buecher/dracula/bilder/dr06_02_besuch-bei-renfield.webp",
  "szene": "Doktor Sewards Tagebuch. „Darf ich Ihren Patienten Renfield sehen?“, fragt Mina. Ich habe Bedenken. Renfield auch: „Warten Sie, ich räume erst auf!“ Dazu schluckt er schnell alle seine Fliegen und Spinnen hinunter. Dann setzt er sich höflich hin. Mina geht freundlich auf ihn zu und gibt ihm die Hand. Er schaut sie lange an. Und plötzlich redet er wie ein kluger, feiner Herr! So habe ich ihn in all den vielen Monaten wirklich noch nie erlebt.",
  "sternzeit": null,
  "schritte": [
@@ -86,5 +86,5 @@
   "titel": "Kranke Seelen",
   "text": "Auch Gedanken und Gefühle können krank werden, genau wie ein Bein oder der Bauch. Früher sperrte man solche Menschen oft nur ein. Heute gibt es Ärzte, Gespräche und Medikamente, die helfen. Dafür muss sich niemand schämen."
  },
- "bildLoesung": "buecher/dracula/bilder/dr06_02b_renfields-abschied.svg"
+ "bildLoesung": "buecher/dracula/bilder/dr06_02b_renfields-abschied.webp"
 }

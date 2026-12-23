@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Die Werkstatt unter dem Dach",
  "buch": "Frankenstein (Mary Shelley)",
- "bild": "buecher/frankenstein/bilder/fr02_04_die-werkstatt-unter-dem-dach.svg",
+ "bild": "buecher/frankenstein/bilder/fr02_04_die-werkstatt-unter-dem-dach.webp",
  "szene": "Viktor erzählt. Was ist Leben? Diese Frage ließ mich nicht los. Eines Nachts ging mir plötzlich ein Licht auf. Ich wusste, wie man etwas Totes lebendig macht! Nur ich allein, auf der ganzen Welt! Ich richtete mir ganz oben im Haus eine Kammer ein, weit weg von allen. Dort baute ich ein Wesen, so groß wie ein Riese, weil die kleinen Teile so schwer zu machen waren. Ich aß kaum. Ich schlief kaum. Draußen blühte ein wunderschöner Sommer. Ich sah ihn nicht.",
  "sternzeit": null,
  "schritte": [
@@ -15,38 +15,96 @@
    "ziele": [
     {
      "id": "z1",
-     "name": "Glaskolben†",
-     "x": 26,
-     "y": 24,
-     "r": 11
+     "name": "Glaskolben",
+     "x": 8.5,
+     "y": 53.5,
+     "r": 8.5,
+     "flaechen": [
+      {
+       "x": 0,
+       "y": 46,
+       "w": 17,
+       "h": 15
+      }
+     ]
     },
     {
      "id": "z2",
      "name": "Fast abgebrannte Kerze",
-     "x": 72,
-     "y": 30,
-     "r": 11
+     "x": 15.0,
+     "y": 65.0,
+     "r": 5.0,
+     "flaechen": [
+      {
+       "x": 10,
+       "y": 61.1,
+       "w": 10,
+       "h": 7.9
+      },
+      {
+       "x": 3,
+       "y": 69.1,
+       "w": 22,
+       "h": 8.9
+      }
+     ]
     },
     {
      "id": "z3",
-     "name": "Zeichnung†",
-     "x": 47,
-     "y": 50,
-     "r": 11
+     "name": "Zeichnung",
+     "x": 41.0,
+     "y": 65.8,
+     "r": 5.8,
+     "flaechen": [
+      {
+       "x": 20.1,
+       "y": 62.5,
+       "w": 41.9,
+       "h": 6.5
+      },
+      {
+       "x": 25.1,
+       "y": 69.1,
+       "w": 31.9,
+       "h": 5.9
+      }
+     ]
     },
     {
      "id": "z4",
      "name": "Dachfenster",
-     "x": 25,
-     "y": 74,
-     "r": 11
+     "x": 78.0,
+     "y": 19.0,
+     "r": 21.3,
+     "flaechen": [
+      {
+       "x": 56,
+       "y": 7,
+       "w": 44,
+       "h": 24
+      }
+     ]
     },
     {
      "id": "z5",
-     "name": "Ungeöffnete Briefe†",
-     "x": 74,
-     "y": 76,
-     "r": 11
+     "name": "Ungeöffnete Briefe",
+     "x": 73.0,
+     "y": 94.0,
+     "r": 10.7,
+     "flaechen": [
+      {
+       "x": 62,
+       "y": 88,
+       "w": 22,
+       "h": 12
+      },
+      {
+       "x": 84.1,
+       "y": 93,
+       "w": 8.9,
+       "h": 7
+      }
+     ]
     }
    ],
    "stoerer": [],
@@ -69,5 +127,5 @@
   "titel": "Pausen machen klug",
   "text": "Wer gar nicht schläft, macht mehr Fehler und wird krank. Im Schlaf sortiert das Gehirn, was es gelernt hat. Auch gute Forscher brauchen Freunde, frische Luft und jemanden, der fragt: „Ist das eine gute Idee?“"
  },
- "bildLoesung": "buecher/frankenstein/bilder/fr02_04b_sommer-vor-dem-fenster.svg"
+ "bildLoesung": "buecher/frankenstein/bilder/fr02_04b_sommer-vor-dem-fenster.webp"
 }

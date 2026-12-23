@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Die Schere",
  "buch": "Sinn und Sinnlichkeit (Jane Austen)",
- "bild": "buecher/sinn-und-sinnlichkeit/bilder/sn09_03_die-schere.svg",
+ "bild": "buecher/sinn-und-sinnlichkeit/bilder/sn09_03_die-schere.webp",
  "szene": "Ein Reiter hält am Gartentor. Ist es der Oberst? Nein. Es ist Edward! „Ich bleibe ruhig“, sagt sich Elinor. „Ich bleibe ganz ruhig.“ Er kommt herein, blass und verlegen. Alle reden vom Wetter. Dann ist es still. „Geht es Mrs. Ferrars gut?“, fragt Elinor tapfer. „Meiner Mutter? Ja.“ „Ich meine Mrs. Edward Ferrars.“ Edward steht auf und geht zum Fenster. Er nimmt eine Schere und schneidet, ohne es zu merken, das Etui kaputt. „Vielleicht meinen Sie … meinen Bruder. Lucy hat Robert geheiratet.“",
  "sternzeit": null,
  "schritte": [
@@ -16,37 +16,77 @@
     {
      "id": "z1",
      "name": "Schere",
-     "x": 26,
-     "y": 24,
-     "r": 11
+     "x": 74.0,
+     "y": 43.2,
+     "r": 5.0,
+     "flaechen": [
+      {
+       "x": 69,
+       "y": 39.5,
+       "w": 9.9,
+       "h": 7.5
+      }
+     ]
     },
     {
      "id": "z2",
      "name": "Zerschnittenes Etui",
-     "x": 72,
-     "y": 30,
-     "r": 11
+     "x": 82.5,
+     "y": 43.2,
+     "r": 3.5,
+     "flaechen": [
+      {
+       "x": 79,
+       "y": 39.5,
+       "w": 7,
+       "h": 7.5
+      }
+     ]
     },
     {
      "id": "z3",
-     "name": "Edwards Hut†",
-     "x": 47,
-     "y": 50,
-     "r": 11
+     "name": "Edwards Hut",
+     "x": 51.5,
+     "y": 87.5,
+     "r": 9.8,
+     "flaechen": [
+      {
+       "x": 39,
+       "y": 82,
+       "w": 25,
+       "h": 11
+      }
+     ]
     },
     {
      "id": "z4",
-     "name": "Nähkorb†",
-     "x": 25,
-     "y": 74,
-     "r": 11
+     "name": "Nähkorb",
+     "x": 17.5,
+     "y": 89.5,
+     "r": 15.1,
+     "flaechen": [
+      {
+       "x": 2,
+       "y": 81,
+       "w": 31,
+       "h": 17
+      }
+     ]
     },
     {
      "id": "z5",
      "name": "Pferd am Gartentor",
-     "x": 74,
-     "y": 76,
-     "r": 11
+     "x": 93.5,
+     "y": 37.2,
+     "r": 5.5,
+     "flaechen": [
+      {
+       "x": 88,
+       "y": 32.5,
+       "w": 11,
+       "h": 9.5
+      }
+     ]
     }
    ],
    "stoerer": [],
@@ -69,5 +109,5 @@
   "titel": "Freudentränen",
   "text": "Warum weinen wir, wenn wir froh sind? Ganz genau weiß das niemand. Eine Vermutung: Das Weinen hilft dem Körper, sich nach einem sehr starken Gefühl wieder zu beruhigen."
  },
- "bildLoesung": "buecher/sinn-und-sinnlichkeit/bilder/sn09_03b_freudentraenen.svg"
+ "bildLoesung": "buecher/sinn-und-sinnlichkeit/bilder/sn09_03b_freudentraenen.webp"
 }

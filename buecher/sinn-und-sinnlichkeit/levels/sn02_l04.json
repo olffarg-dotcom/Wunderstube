@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Der perfekte Mann?",
  "buch": "Sinn und Sinnlichkeit (Jane Austen)",
- "bild": "buecher/sinn-und-sinnlichkeit/bilder/sn02_04_der-perfekte-mann.svg",
+ "bild": "buecher/sinn-und-sinnlichkeit/bilder/sn02_04_der-perfekte-mann.webp",
  "szene": "„Wer ist dieser Willoughby?“, wollen alle Schwestern wissen. „Ein prima Kerl!“, sagt Sir John. „Er schießt gut, reitet kühn und tanzt bis vier Uhr morgens.“ Am nächsten Tag kommt er wirklich. Marianne fragt sofort nach seinen Lieblingsbüchern. Die gleichen wie ihre! Musik? Tanzen? Die gleiche Meinung! Oder sagt er einfach immer Ja? Nach einer Stunde reden sie, als hätten sie sich schon ihr ganzes Leben lang gekannt. „Na, Marianne“, sagt Elinor, „worüber wollt ihr morgen noch sprechen?“",
  "sternzeit": null,
  "schritte": [
@@ -102,5 +102,5 @@
   "titel": "Der erste Eindruck",
   "text": "In wenigen Sekunden entscheiden wir, ob uns jemand gefällt. Gutes Aussehen täuscht uns oft: Wir halten schöne Menschen automatisch für netter. Fachleute nennen das den Heiligenschein-Effekt."
  },
- "bildLoesung": "buecher/sinn-und-sinnlichkeit/bilder/sn02_04b_duett.svg"
+ "bildLoesung": "buecher/sinn-und-sinnlichkeit/bilder/sn02_04b_duett.webp"
 }

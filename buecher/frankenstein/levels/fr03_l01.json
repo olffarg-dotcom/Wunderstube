@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Henry kommt!",
  "buch": "Frankenstein (Mary Shelley)",
- "bild": "buecher/frankenstein/bilder/fr03_01_henry-kommt.svg",
+ "bild": "buecher/frankenstein/bilder/fr03_01_henry-kommt.webp",
  "szene": "Viktor erzählt. Die ganze Nacht irrte ich durch die nassen Straßen. Ich traute mich nicht in mein Zimmer zurück. Am Morgen hielt eine Postkutsche genau vor mir. Die Tür ging auf, und heraus sprang Henry Clerval! „Mein lieber Frankenstein!“, rief er. „Wie schön, dich zu sehen!“ Vor Freude vergaß ich alles. Dann fiel es mir wieder ein: Was, wenn das Geschöpf noch oben ist? Ich ließ Henry unten warten und stieß die Tür auf. Das Zimmer war leer! Ich lachte und klatschte, ich sprang über die Stühle.",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Freunde in der Not",
   "text": "Wenn ein Freund sich plötzlich anders benimmt, zu viel lacht oder gar nicht mehr redet, frag nach. Du musst nichts lösen. Dableiben und zuhören hilft schon. Und hol Erwachsene dazu, wenn du dir Sorgen machst."
  },
- "bildLoesung": "buecher/frankenstein/bilder/fr03_01b_henry-am-krankenbett.svg"
+ "bildLoesung": "buecher/frankenstein/bilder/fr03_01b_henry-am-krankenbett.webp"
 }

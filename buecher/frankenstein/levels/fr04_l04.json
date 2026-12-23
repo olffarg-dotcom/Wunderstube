@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Das Loch in der Wand",
  "buch": "Frankenstein (Mary Shelley)",
- "bild": "buecher/frankenstein/bilder/fr04_04_das-loch-in-der-wand.svg",
+ "bild": "buecher/frankenstein/bilder/fr04_04_das-loch-in-der-wand.webp",
  "szene": "Das Geschöpf erzählt. In der Wand meines Stalls war eine kleine Ritze. Ich schaute hindurch. Drüben wohnten drei Menschen. Ein alter Mann mit silbernem Haar machte wunderbare Töne mit einem Kasten aus Holz. Ein junges Mädchen hörte zu und weinte ein bisschen. Er hob sie auf und lächelte so lieb, dass mir ganz seltsam wurde. Dann kam ein junger Mann mit Holz auf den Schultern. Der alte Mann konnte nicht sehen. Und oft gaben die beiden Jungen ihm ihr Essen und sagten, sie hätten keinen Hunger. Da wollte ich helfen!",
  "sternzeit": null,
  "schritte": [
@@ -167,5 +167,5 @@
   "titel": "Heimlich helfen",
   "text": "Forscher haben gemessen: Wer anderen hilft, fühlt sich danach selbst besser. Das klappt sogar, wenn es keiner merkt. Probier es aus: Räum etwas weg oder leg jemandem einen netten Zettel hin."
  },
- "bildLoesung": "buecher/frankenstein/bilder/fr04_04b_holz-vor-der-tuer.svg"
+ "bildLoesung": "buecher/frankenstein/bilder/fr04_04b_holz-vor-der-tuer.webp"
 }

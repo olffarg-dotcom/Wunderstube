@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Oliven und alter Wein",
  "buch": "Sinn und Sinnlichkeit (Jane Austen)",
- "bild": "buecher/sinn-und-sinnlichkeit/bilder/sn05_05_oliven-und-alter-wein.svg",
+ "bild": "buecher/sinn-und-sinnlichkeit/bilder/sn05_05_oliven-und-alter-wein.webp",
  "szene": "„Er heiratet ein Fräulein Grey!“, schimpft Mrs. Jennings. „Die hat fünfzigtausend Pfund! Und unsere arme Marianne hat er sitzen lassen. Na warte!“ Dann will sie trösten. Beim Essen bekommt Marianne den allerbesten Platz am warmen Feuer. Sie bringt Süßigkeiten, Oliven und getrocknete Kirschen. Nichts hilft. Da fällt ihr etwas ein. „Mein alter Wein! Mein Mann trank ihn immer gegen seine Gicht. Der hilft bestimmt auch gegen Liebeskummer!“ Doch Marianne hält es nicht mehr aus und läuft weinend aus dem Zimmer.",
  "sternzeit": null,
  "schritte": [
@@ -16,37 +16,83 @@
     {
      "id": "z1",
      "name": "Oliven",
-     "x": 26,
-     "y": 24,
-     "r": 11
+     "x": 18.0,
+     "y": 77.2,
+     "r": 4.9,
+     "flaechen": [
+      {
+       "x": 11,
+       "y": 74.5,
+       "w": 14,
+       "h": 5.5
+      }
+     ]
     },
     {
      "id": "z2",
      "name": "Süßigkeiten",
-     "x": 72,
-     "y": 30,
-     "r": 11
+     "x": 29.6,
+     "y": 78.0,
+     "r": 3.6,
+     "flaechen": [
+      {
+       "x": 25.1,
+       "y": 76,
+       "w": 8.9,
+       "h": 4
+      },
+      {
+       "x": 20,
+       "y": 80.1,
+       "w": 17,
+       "h": 3.9
+      }
+     ]
     },
     {
      "id": "z3",
      "name": "Weinglas",
-     "x": 47,
-     "y": 50,
-     "r": 11
+     "x": 41.5,
+     "y": 45.2,
+     "r": 4.5,
+     "flaechen": [
+      {
+       "x": 37,
+       "y": 40.5,
+       "w": 9,
+       "h": 9.5
+      }
+     ]
     },
     {
      "id": "z4",
      "name": "Getrocknete Kirschen",
-     "x": 25,
-     "y": 74,
-     "r": 11
+     "x": 40.6,
+     "y": 77.5,
+     "r": 4.4,
+     "flaechen": [
+      {
+       "x": 34.1,
+       "y": 75,
+       "w": 12.9,
+       "h": 5
+      }
+     ]
     },
     {
      "id": "z5",
      "name": "Platz am Feuer",
-     "x": 74,
-     "y": 76,
-     "r": 11
+     "x": 18.0,
+     "y": 67.2,
+     "r": 12.8,
+     "flaechen": [
+      {
+       "x": 0,
+       "y": 60,
+       "w": 36,
+       "h": 14.4
+      }
+     ]
     }
    ],
    "stoerer": [],
@@ -69,5 +115,5 @@
   "titel": "Constantia",
   "text": "Dieser süße Wein kam aus Südafrika und war weltberühmt. Sogar Kaiser Napoleon ließ ihn sich auf seine Insel schicken. Gegen Kummer und Krankheit hilft Wein allerdings nicht. Zuhören hilft."
  },
- "bildLoesung": "buecher/sinn-und-sinnlichkeit/bilder/sn05_05b_elinor-trinkt.svg"
+ "bildLoesung": "buecher/sinn-und-sinnlichkeit/bilder/sn05_05b_elinor-trinkt.webp"
 }

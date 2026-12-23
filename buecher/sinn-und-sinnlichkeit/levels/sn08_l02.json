@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Wo ist Mama?",
  "buch": "Sinn und Sinnlichkeit (Jane Austen)",
- "bild": "buecher/sinn-und-sinnlichkeit/bilder/sn08_02_wo-ist-mama.svg",
+ "bild": "buecher/sinn-und-sinnlichkeit/bilder/sn08_02_wo-ist-mama.webp",
  "szene": "Marianne hat hohes Fieber. „Ansteckend“, sagt der Apotheker. Da packt Mrs. Palmer ihr Baby ein und fährt fort. Mrs. Jennings bleibt. „Ich gehe nicht, solange das Kind krank ist“, sagt sie. Auch Oberst Brandon bleibt. Am dritten Abend schläft Marianne unruhig. Plötzlich fährt sie hoch! „Kommt Mama?“ „Bald“, sagt Elinor. „Sie darf nicht über London fahren!“, ruft Marianne. „Dann sehe ich sie nie wieder!“ Ihre Augen glänzen. Sie weiß nicht mehr, wo sie ist. Elinor fühlt ihren Puls und erschrickt.",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Fieber",
   "text": "Der Körper macht sich selbst heiß, damit er Viren und Bakterien besser bekämpfen kann. Viel trinken und ausruhen! Wenn jemand verwirrt redet oder schwer wach wird, muss sofort ein Arzt helfen."
  },
- "bildLoesung": "buecher/sinn-und-sinnlichkeit/bilder/sn08_02b_brandon-faehrt-los.svg"
+ "bildLoesung": "buecher/sinn-und-sinnlichkeit/bilder/sn08_02b_brandon-faehrt-los.webp"
 }

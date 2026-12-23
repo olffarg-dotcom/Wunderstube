@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Auf nach London",
  "buch": "Sinn und Sinnlichkeit (Jane Austen)",
- "bild": "buecher/sinn-und-sinnlichkeit/bilder/sn05_01_auf-nach-london.svg",
+ "bild": "buecher/sinn-und-sinnlichkeit/bilder/sn05_01_auf-nach-london.webp",
  "szene": "„Kommt mit mir nach London!“, ruft Mrs. Jennings. „Ich habe Platz genug!“ Marianne strahlt. In London ist Willoughby! Elinor will zuerst nicht. In London könnte sie Edward und Lucy zusammen sehen. Aber allein lässt sie Marianne nicht fahren. Drei Tage schaukelt die Kutsche durch den Januar. Marianne sagt kaum ein Wort. Elinor plaudert für beide. Endlich sind sie da! Das Haus ist schön, ein großes Feuer brennt. Marianne setzt sich sofort hin und schreibt einen Brief.",
  "sternzeit": null,
  "schritte": [
@@ -103,5 +103,5 @@
   "titel": "Die Zwei-Penny-Post",
   "text": "In London wurde die Post mehrmals am Tag ausgetragen. Ein Brief kostete zwei Pennys, und meistens zahlte ihn der Empfänger! Briefmarken gibt es erst seit 1840. Die allererste war schwarz und kostete einen Penny."
  },
- "bildLoesung": "buecher/sinn-und-sinnlichkeit/bilder/sn05_01b_das-grosse-w.svg"
+ "bildLoesung": "buecher/sinn-und-sinnlichkeit/bilder/sn05_01b_das-grosse-w.webp"
 }

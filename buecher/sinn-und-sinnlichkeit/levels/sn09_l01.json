@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Mariannes neuer Plan",
  "buch": "Sinn und Sinnlichkeit (Jane Austen)",
- "bild": "buecher/sinn-und-sinnlichkeit/bilder/sn09_01_mariannes-neuer-plan.svg",
+ "bild": "buecher/sinn-und-sinnlichkeit/bilder/sn09_01_mariannes-neuer-plan.webp",
  "szene": "Marianne ist gesund und wieder daheim in Barton. Jeden Tag geht sie ein Stück weiter, auf Elinors Arm gestützt. Da liegt der Hügel vor ihnen. „Dort bin ich gestürzt“, sagt sie ruhig. „Dort habe ich ihn zum ersten Mal gesehen.“ Sie weint nicht. „Ich habe viel nachgedacht, Elinor. Ich war ungerecht, zu dir und zu allen. Ab jetzt stehe ich um sechs Uhr auf! Ich lese, ich spiele Klavier, ich gehe spazieren. Sechs Stunden lerne ich jeden Tag!“ Elinor lächelt. Typisch Marianne: gleich ganz viel!",
  "sternzeit": null,
  "schritte": [
@@ -42,5 +42,5 @@
   "titel": "Gute Vorsätze",
   "text": "Sechs Stunden am Tag? Das hält kaum jemand durch! Fachleute raten: klein anfangen und immer zur gleichen Zeit. Lieber jeden Tag zehn Minuten Klavier als einmal im Monat fünf Stunden."
  },
- "bildLoesung": "buecher/sinn-und-sinnlichkeit/bilder/sn09_01b_frueh-am-morgen.svg"
+ "bildLoesung": "buecher/sinn-und-sinnlichkeit/bilder/sn09_01b_frueh-am-morgen.webp"
 }

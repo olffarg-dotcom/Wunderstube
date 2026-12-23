@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Der Riese auf dem Schlitten",
  "buch": "Frankenstein (Mary Shelley)",
- "bild": "buecher/frankenstein/bilder/fr01_02_der-riese-auf-dem-schlitten.svg",
+ "bild": "buecher/frankenstein/bilder/fr01_02_der-riese-auf-dem-schlitten.webp",
  "szene": "Kapitän Walton schreibt. Liebe Margaret, etwas sehr Seltsames ist geschehen. Seit gestern sind wir ganz von Eis eingeschlossen. Dazu kam dichter Nebel. Um zwei Uhr hob sich der Nebel. Rundherum nur weiße, zackige Eisfelder ohne Ende. Einige Männer stöhnten. Da sahen wir ihn! Ein Schlitten, von Hunden gezogen, fuhr weit draußen nach Norden. Darauf saß eine Gestalt wie ein Mensch, aber riesengroß! Durch die Fernrohre schauten wir ihr nach, bis sie verschwand. In der Nacht krachte es laut. Das Eis zerbrach.",
  "sternzeit": null,
  "schritte": [
@@ -42,5 +42,5 @@
   "titel": "Eis auf dem Meer",
   "text": "Im hohen Norden friert das Meer zu. Wind und Strömung schieben die Schollen übereinander, bis sie sich türmen. Früher blieben viele Schiffe darin stecken, manchmal einen ganzen Winter lang."
  },
- "bildLoesung": "buecher/frankenstein/bilder/fr01_02b_das-eis-bricht.svg"
+ "bildLoesung": "buecher/frankenstein/bilder/fr01_02b_das-eis-bricht.webp"
 }

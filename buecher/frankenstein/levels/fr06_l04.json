@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Die Bitte",
  "buch": "Frankenstein (Mary Shelley)",
- "bild": "buecher/frankenstein/bilder/fr06_04_die-bitte.svg",
+ "bild": "buecher/frankenstein/bilder/fr06_04_die-bitte.webp",
  "szene": "Das Geschöpf erzählt zu Ende. „Jetzt weißt du alles, Viktor. Ich bin böse, weil ich unglücklich bin. Ich bitte dich um eins: Mach mir eine Gefährtin! Eine, die so ist wie ich. Dann bin ich nicht mehr allein. Wir gehen weit weg, nach Südamerika, wo niemand wohnt. Wir essen nur Beeren und Eicheln. Kein Mensch wird uns je wiedersehen.“ Ich, Viktor, saß da und schwieg. Er hatte mir so leidgetan. Und er hatte William getötet. Was sollte ich nur tun?",
  "sternzeit": null,
  "schritte": [
@@ -146,5 +146,5 @@
   "titel": "Einsamkeit",
   "text": "Menschen brauchen andere Menschen wie Essen und Schlaf. Wer lange allein ist, kann davon krank werden. Kennst du jemanden, der oft allein steht? Ein „Willst du mitspielen?“ kann viel verändern."
  },
- "bildLoesung": "buecher/frankenstein/bilder/fr06_04b_sterne-ueber-dem-gletscher.svg"
+ "bildLoesung": "buecher/frankenstein/bilder/fr06_04b_sterne-ueber-dem-gletscher.webp"
 }

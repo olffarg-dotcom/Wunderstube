@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Vier Freunde",
  "buch": "Dracula (Bram Stoker)",
- "bild": "buecher/dracula/bilder/dr05_01_vier-freunde.svg",
+ "bild": "buecher/dracula/bilder/dr05_01_vier-freunde.webp",
  "szene": "Doktor Sewards Tagebuch. Alle Türen sind verriegelt. Endlich brechen wir ein Küchenfenster auf. Lucy lebt noch, aber sie ist weiß wie Schnee! Van Helsing und ich sind selbst zu müde. Arthur ist bei seinem kranken Vater. Wer kann ihr jetzt Blut geben? „Wie wäre es mit mir?“, sagt eine Stimme vom Sofa. Quincey Morris! Er drückt dem Professor die Hand. „Ein tapferer Mann ist das Beste, wenn eine Frau in Not ist“, sagt Van Helsing. „Sie schickt der Himmel!“ So haben wir ihr alle geholfen: Arthur, ich, der Professor und nun Quincey.",
  "sternzeit": null,
  "schritte": [
@@ -100,5 +100,5 @@
   "titel": "Vampirfledermäuse",
   "text": "Es gibt sie wirklich, in Mittel- und Südamerika. Sie sind nur so groß wie ein Daumen und lecken ein paar Tropfen Blut von Rindern. Hungrigen Artgenossen geben sie etwas ab. In Europa leben keine."
  },
- "bildLoesung": "buecher/dracula/bilder/dr05_01b_eine-frage-im-garten.svg"
+ "bildLoesung": "buecher/dracula/bilder/dr05_01b_eine-frage-im-garten.webp"
 }

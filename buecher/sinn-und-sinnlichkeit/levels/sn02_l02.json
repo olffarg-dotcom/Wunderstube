@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Der Mann mit der Flanellweste",
  "buch": "Sinn und Sinnlichkeit (Jane Austen)",
- "bild": "buecher/sinn-und-sinnlichkeit/bilder/sn02_02_der-mann-mit-der-flanellweste.svg",
+ "bild": "buecher/sinn-und-sinnlichkeit/bilder/sn02_02_der-mann-mit-der-flanellweste.webp",
  "szene": "In Barton Park ist noch ein Gast: Oberst Brandon. Er ist ernst und still, über fünfunddreißig und sehr höflich. Als Marianne Klavier spielt, reden alle anderen weiter. Sir John klatscht laut, am falschen Ende. Nur Oberst Brandon hört richtig zu. Mrs. Jennings weiß sofort Bescheid: „Er ist verliebt in Marianne!“ Marianne lacht. „Der? Der ist doch uralt! Er hat Schmerzen in der Schulter und trägt eine Weste aus Flanell! Der braucht keine Frau, der braucht eine Krankenschwester.“",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Flanell",
   "text": "Das ist ein weicher, angerauter Stoff. Er hält viel Luft fest und wärmt darum gut. Schlafanzüge und Holzfällerhemden sind oft aus Flanell. In Häusern ohne Heizung war das sehr vernünftig."
  },
- "bildLoesung": "buecher/sinn-und-sinnlichkeit/bilder/sn02_02b_schwestern-lachen.svg"
+ "bildLoesung": "buecher/sinn-und-sinnlichkeit/bilder/sn02_02b_schwestern-lachen.webp"
 }

@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Der Mann, der Fliegen fing",
  "buch": "Dracula (Bram Stoker)",
- "bild": "buecher/dracula/bilder/dr03_02_der-mann-der-fliegen-fing.svg",
+ "bild": "buecher/dracula/bilder/dr03_02_der-mann-der-fliegen-fing.webp",
  "szene": "Doktor Sewards Tagebuch, auf Wachsrollen gesprochen. Mein seltsamster Patient heißt Renfield. Er ist freundlich und stark und fängt Fliegen. Immer mehr Fliegen! „Schaffen Sie die weg“, bitte ich. „Geben Sie mir drei Tage“, sagt er. Danach hat er Spinnen. Die fressen die Fliegen. Dann holt er sich Spatzen. Die fressen die Spinnen. Alles schreibt er in ein kleines Heft, mit langen Reihen von Zahlen. Heute läuft er mir entgegen. „Ich habe eine große Bitte! Ein Kätzchen! Ein kleines, süßes, verspieltes Kätzchen!“",
  "sternzeit": null,
  "schritte": [
@@ -88,5 +88,5 @@
   "titel": "Nahrungskette",
   "text": "Fliegen werden von Spinnen gefressen, Spinnen von Vögeln, Vögel von Katzen. So hängen Tiere zusammen. Verschwindet eine Art, merken es alle anderen. Darum sind auch Insekten sehr wichtig."
  },
- "bildLoesung": "buecher/dracula/bilder/dr03_02b_an-der-tuer-von-carfax.svg"
+ "bildLoesung": "buecher/dracula/bilder/dr03_02b_an-der-tuer-von-carfax.webp"
 }

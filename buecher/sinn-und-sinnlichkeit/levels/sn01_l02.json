@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Zwei Schwestern",
  "buch": "Sinn und Sinnlichkeit (Jane Austen)",
- "bild": "buecher/sinn-und-sinnlichkeit/bilder/sn01_02_zwei-schwestern.svg",
+ "bild": "buecher/sinn-und-sinnlichkeit/bilder/sn01_02_zwei-schwestern.webp",
  "szene": "Elinor ist neunzehn und die Älteste. Sie hat ein weiches Herz, aber sie denkt nach, bevor sie redet. Wenn sie traurig ist, merkt es keiner. Sie malt wunderschön. Marianne ist sechzehn und ganz anders! Sie spielt Klavier und singt. Wenn sie traurig ist, weint sie laut und lange. Wenn sie sich freut, tanzt sie durch das ganze Haus. „Gefühle zu verstecken ist doch feige!“, findet sie. Und dann gibt es noch Margaret, dreizehn Jahre alt. Sie ist fröhlich und plaudert gern alles aus.",
  "sternzeit": null,
  "schritte": [
@@ -100,5 +100,5 @@
   "titel": "Der Titel",
   "text": "Englisch heißt das Buch „Sense and Sensibility“, auf Deutsch etwa „Verstand und Gefühl“. „Sinnlichkeit“ passt heute nicht mehr gut, weil das Wort sich verändert hat. Es klingt aber fast wie das Original."
  },
- "bildLoesung": "buecher/sinn-und-sinnlichkeit/bilder/sn01_02b_elinor-troestet.svg"
+ "bildLoesung": "buecher/sinn-und-sinnlichkeit/bilder/sn01_02b_elinor-troestet.webp"
 }

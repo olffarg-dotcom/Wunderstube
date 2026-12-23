@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Drei Wege zum Schloss",
  "buch": "Dracula (Bram Stoker)",
- "bild": "buecher/dracula/bilder/dr10_01_drei-wege-zum-schloss.svg",
+ "bild": "buecher/dracula/bilder/dr10_01_drei-wege-zum-schloss.webp",
  "szene": "Minas Tagebuch. „Ich besorge ein Dampfboot und folge ihm auf dem Fluss“, sagt Arthur. „Ich fahre mit“, sagt Jonathan. „Und ich nehme Pferde“, ruft Quincey, „falls er an Land geht.“ „Dann reite ich mit dir“, sagt Doktor Seward. „Wie früher auf unseren Abenteuern!“ Der Professor legt die Hand auf meine Schulter. „Ich bin alt und kann nicht so schnell rennen. Aber ich kann denken. Frau Mina und ich fahren mit Zug und Kutsche direkt zum Schloss.“ Jonathan wird blass. Dann nickt er.",
  "sternzeit": null,
  "schritte": [
@@ -100,5 +100,5 @@
   "titel": "Dampfboote",
   "text": "Ein Feuer macht Wasser heiß, der Dampf treibt Kolben und Schraube an. So fuhr man zum ersten Mal schnell gegen die Strömung. Vorher mussten Pferde oder Menschen die Boote am Seil flussauf ziehen."
  },
- "bildLoesung": "buecher/dracula/bilder/dr10_01b_mina-im-zug.svg"
+ "bildLoesung": "buecher/dracula/bilder/dr10_01b_mina-im-zug.webp"
 }

@@ -1,0 +1,407 @@
+[
+{
+"id": "b1k01",
+"band": 1,
+"nr": 1,
+"titel": "Erster Brief",
+"teile": [
+"b1k01_01",
+"b1k01_02",
+"b1k01_03"
+],
+"zeichen": 7863,
+"bilder": 1
+},
+{
+"id": "b1k02",
+"band": 1,
+"nr": 2,
+"titel": "Zweiter Brief",
+"teile": [
+"b1k02_01",
+"b1k02_02",
+"b1k02_03"
+],
+"zeichen": 8176,
+"bilder": 0
+},
+{
+"id": "b1k03",
+"band": 1,
+"nr": 3,
+"titel": "Dritter Brief",
+"teile": [
+"b1k03_01"
+],
+"zeichen": 1911,
+"bilder": 1
+},
+{
+"id": "b1k04",
+"band": 1,
+"nr": 4,
+"titel": "Vierter Brief",
+"teile": [
+"b1k04_01",
+"b1k04_02",
+"b1k04_03",
+"b1k04_04"
+],
+"zeichen": 16493,
+"bilder": 4
+},
+{
+"id": "b1k05",
+"band": 1,
+"nr": 5,
+"titel": "Kindheit in Genf",
+"teile": [
+"b1k05_01",
+"b1k05_02",
+"b1k05_03"
+],
+"zeichen": 10866,
+"bilder": 1
+},
+{
+"id": "b1k06",
+"band": 1,
+"nr": 6,
+"titel": "Blitz und Eiche",
+"teile": [
+"b1k06_01",
+"b1k06_02",
+"b1k06_03",
+"b1k06_04"
+],
+"zeichen": 13821,
+"bilder": 3
+},
+{
+"id": "b1k07",
+"band": 1,
+"nr": 7,
+"titel": "Aufbruch nach Ingolstadt",
+"teile": [
+"b1k07_01",
+"b1k07_02",
+"b1k07_03",
+"b1k07_04"
+],
+"zeichen": 16838,
+"bilder": 1
+},
+{
+"id": "b1k08",
+"band": 1,
+"nr": 8,
+"titel": "Das Geheimnis des Lebens",
+"teile": [
+"b1k08_01",
+"b1k08_02",
+"b1k08_03",
+"b1k08_04",
+"b1k08_05"
+],
+"zeichen": 15706,
+"bilder": 3
+},
+{
+"id": "b1k09",
+"band": 1,
+"nr": 9,
+"titel": "Eine Nacht im November",
+"teile": [
+"b1k09_01",
+"b1k09_02",
+"b1k09_03",
+"b1k09_04"
+],
+"zeichen": 14090,
+"bilder": 4
+},
+{
+"id": "b1k10",
+"band": 1,
+"nr": 10,
+"titel": "Ein Brief von zu Hause",
+"teile": [
+"b1k10_01",
+"b1k10_02",
+"b1k10_03",
+"b1k10_04",
+"b1k10_05"
+],
+"zeichen": 16972,
+"bilder": 2
+},
+{
+"id": "b1k11",
+"band": 1,
+"nr": 11,
+"titel": "Trauer in Genf",
+"teile": [
+"b1k11_01",
+"b1k11_02",
+"b1k11_03",
+"b1k11_04",
+"b1k11_05",
+"b1k11_06"
+],
+"zeichen": 21928,
+"bilder": 2
+},
+{
+"id": "b1k12",
+"band": 1,
+"nr": 12,
+"titel": "Der Prozess",
+"teile": [
+"b1k12_01",
+"b1k12_02",
+"b1k12_03",
+"b1k12_04",
+"b1k12_05"
+],
+"zeichen": 19005,
+"bilder": 2
+},
+{
+"id": "b1k13",
+"band": 1,
+"nr": 13,
+"titel": "Zuflucht in den Bergen",
+"teile": [
+"b1k13_01",
+"b1k13_02",
+"b1k13_03",
+"b1k13_04"
+],
+"zeichen": 13601,
+"bilder": 0
+},
+{
+"id": "b1k14",
+"band": 1,
+"nr": 14,
+"titel": "Begegnung auf dem Eis",
+"teile": [
+"b1k14_01",
+"b1k14_02",
+"b1k14_03",
+"b1k14_04"
+],
+"zeichen": 14180,
+"bilder": 2
+},
+{
+"id": "b1k15",
+"band": 1,
+"nr": 15,
+"titel": "Das Geschöpf erzählt",
+"teile": [
+"b1k15_01",
+"b1k15_02",
+"b1k15_03",
+"b1k15_04"
+],
+"zeichen": 17346,
+"bilder": 5
+},
+{
+"id": "b1k16",
+"band": 1,
+"nr": 16,
+"titel": "Die Familie in der Hütte",
+"teile": [
+"b1k16_01",
+"b1k16_02",
+"b1k16_03",
+"b1k16_04"
+],
+"zeichen": 12608,
+"bilder": 3
+},
+{
+"id": "b1k17",
+"band": 1,
+"nr": 17,
+"titel": "Die Fremde",
+"teile": [
+"b1k17_01",
+"b1k17_02",
+"b1k17_03"
+],
+"zeichen": 12532,
+"bilder": 2
+},
+{
+"id": "b1k18",
+"band": 1,
+"nr": 18,
+"titel": "Die Geschichte der Familie",
+"teile": [
+"b1k18_01",
+"b1k18_02",
+"b1k18_03"
+],
+"zeichen": 10990,
+"bilder": 0
+},
+{
+"id": "b1k19",
+"band": 1,
+"nr": 19,
+"titel": "Der blinde alte Mann",
+"teile": [
+"b1k19_01",
+"b1k19_02",
+"b1k19_03",
+"b1k19_04",
+"b1k19_05"
+],
+"zeichen": 19027,
+"bilder": 6
+},
+{
+"id": "b1k20",
+"band": 1,
+"nr": 20,
+"titel": "Allein gegen alle",
+"teile": [
+"b1k20_01",
+"b1k20_02",
+"b1k20_03",
+"b1k20_04",
+"b1k20_05"
+],
+"zeichen": 19063,
+"bilder": 6
+},
+{
+"id": "b1k21",
+"band": 1,
+"nr": 21,
+"titel": "Eine Forderung",
+"teile": [
+"b1k21_01",
+"b1k21_02",
+"b1k21_03"
+],
+"zeichen": 11490,
+"bilder": 2
+},
+{
+"id": "b1k22",
+"band": 1,
+"nr": 22,
+"titel": "Reise nach England",
+"teile": [
+"b1k22_01",
+"b1k22_02",
+"b1k22_03",
+"b1k22_04",
+"b1k22_05"
+],
+"zeichen": 17554,
+"bilder": 1
+},
+{
+"id": "b1k23",
+"band": 1,
+"nr": 23,
+"titel": "Die Insel im Norden",
+"teile": [
+"b1k23_01",
+"b1k23_02",
+"b1k23_03",
+"b1k23_04"
+],
+"zeichen": 16038,
+"bilder": 2
+},
+{
+"id": "b1k24",
+"band": 1,
+"nr": 24,
+"titel": "Das zerstörte Werk",
+"teile": [
+"b1k24_01",
+"b1k24_02",
+"b1k24_03",
+"b1k24_04",
+"b1k24_05",
+"b1k24_06"
+],
+"zeichen": 20776,
+"bilder": 2
+},
+{
+"id": "b1k25",
+"band": 1,
+"nr": 25,
+"titel": "Unter Verdacht",
+"teile": [
+"b1k25_01",
+"b1k25_02",
+"b1k25_03",
+"b1k25_04",
+"b1k25_05",
+"b1k25_06"
+],
+"zeichen": 22059,
+"bilder": 3
+},
+{
+"id": "b1k26",
+"band": 1,
+"nr": 26,
+"titel": "Die Hochzeitsreise",
+"teile": [
+"b1k26_01",
+"b1k26_02",
+"b1k26_03",
+"b1k26_04",
+"b1k26_05"
+],
+"zeichen": 20844,
+"bilder": 1
+},
+{
+"id": "b1k27",
+"band": 1,
+"nr": 27,
+"titel": "Die Verfolgung beginnt",
+"teile": [
+"b1k27_01",
+"b1k27_02",
+"b1k27_03",
+"b1k27_04"
+],
+"zeichen": 15798,
+"bilder": 1
+},
+{
+"id": "b1k28",
+"band": 1,
+"nr": 28,
+"titel": "Im ewigen Eis",
+"teile": [
+"b1k28_01",
+"b1k28_02",
+"b1k28_03",
+"b1k28_04",
+"b1k28_05",
+"b1k28_06",
+"b1k28_07",
+"b1k28_08",
+"b1k28_09",
+"b1k28_10",
+"b1k28_11",
+"b1k28_12",
+"b1k28_13"
+],
+"zeichen": 50684,
+"bilder": 6
+}
+]

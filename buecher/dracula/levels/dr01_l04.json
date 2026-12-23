@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Willkommen im Schloss",
  "buch": "Dracula (Bram Stoker)",
- "bild": "buecher/dracula/bilder/dr01_04_willkommen-im-schloss.svg",
+ "bild": "buecher/dracula/bilder/dr01_04_willkommen-im-schloss.webp",
  "szene": "Jonathans Tagebuch. Der Wagen hält vor einer riesigen Burgruine. Kein Licht, keine Klingel. Der Kutscher ist fort. Da kommen Schritte. Ketten rasseln, Riegel knallen. Die Tür geht auf. Ein großer alter Mann steht da, glatt rasiert bis auf einen langen weißen Schnurrbart, ganz in Schwarz. „Willkommen in meinem Haus!“, sagt er. „Treten Sie frei und aus eigenem Willen ein!“ Seine Hand ist kalt wie Eis. Es gibt Brathuhn, Käse und Salat. „Verzeihen Sie, dass ich nicht mitesse“, sagt er. Seine Ohren laufen oben spitz zu, und seine Zähne sind sehr scharf. Draußen heulen die Wölfe. Er lächelt.",
  "sternzeit": null,
  "schritte": [
@@ -16,37 +16,83 @@
     {
      "id": "z1",
      "name": "Weißer Schnurrbart",
-     "x": 26,
-     "y": 24,
-     "r": 11
+     "x": 65.5,
+     "y": 36.8,
+     "r": 3.9,
+     "flaechen": [
+      {
+       "x": 59,
+       "y": 34.6,
+       "w": 13,
+       "h": 4.4
+      }
+     ]
     },
     {
      "id": "z2",
      "name": "Spitze Ohren",
-     "x": 72,
-     "y": 30,
-     "r": 11
+     "x": 72.2,
+     "y": 32.2,
+     "r": 3.8,
+     "flaechen": [
+      {
+       "x": 68.5,
+       "y": 30,
+       "w": 7.5,
+       "h": 4.5
+      }
+     ]
     },
     {
      "id": "z3",
      "name": "Schwarzer Anzug",
-     "x": 47,
-     "y": 50,
-     "r": 11
+     "x": 66.0,
+     "y": 49.8,
+     "r": 16.9,
+     "flaechen": [
+      {
+       "x": 49,
+       "y": 39.1,
+       "w": 33.9,
+       "h": 21.4
+      },
+      {
+       "x": 47,
+       "y": 60.6,
+       "w": 15,
+       "h": 17.4
+      }
+     ]
     },
     {
      "id": "z4",
      "name": "Silberne Lampe",
-     "x": 25,
-     "y": 74,
-     "r": 11
+     "x": 87.5,
+     "y": 39.2,
+     "r": 4.5,
+     "flaechen": [
+      {
+       "x": 83,
+       "y": 28,
+       "w": 9,
+       "h": 22.5
+      }
+     ]
     },
     {
      "id": "z5",
      "name": "Brathuhn",
-     "x": 74,
-     "y": 76,
-     "r": 11
+     "x": 91.0,
+     "y": 64.5,
+     "r": 7.0,
+     "flaechen": [
+      {
+       "x": 82,
+       "y": 60.6,
+       "w": 18,
+       "h": 7.9
+      }
+     ]
     }
    ],
    "stoerer": [],
@@ -129,5 +175,5 @@
   "titel": "Der echte Dracula",
   "text": "Im fünfzehnten Jahrhundert lebte Fürst Vlad, genannt Dracula. Das heißt „Sohn des Drachen“. Er war grausam, aber kein Vampir. Der Schriftsteller Bram Stoker hat sich vor allem den Namen von ihm geliehen."
  },
- "bildLoesung": "buecher/dracula/bilder/dr01_04b_kinder-der-nacht.svg"
+ "bildLoesung": "buecher/dracula/bilder/dr01_04b_kinder-der-nacht.webp"
 }

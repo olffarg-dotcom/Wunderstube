@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Allein auf dem Meer",
  "buch": "Frankenstein (Mary Shelley)",
- "bild": "buecher/frankenstein/bilder/fr07_03_allein-auf-dem-meer.svg",
+ "bild": "buecher/frankenstein/bilder/fr07_03_allein-auf-dem-meer.webp",
  "szene": "Viktor erzählt. In der nächsten Nacht packte ich die Reste meiner Arbeit in einen Korb. Ich ruderte hinaus und versenkte alles im Meer. Mir wurde leichter. Es war so still, und ich war so müde. Ich legte mich im Boot hin, nur ganz kurz … Als ich aufwachte, stand die Sonne hoch. Nirgends Land! Der Wind trieb mich immer weiter hinaus. Ich hatte kein Wasser und keinen Kompass. Aus meinem Hemd machte ich ein zweites Segel. Da! Eine Linie am Horizont!",
  "sternzeit": null,
  "schritte": [
@@ -103,5 +103,5 @@
   "titel": "Himmelsrichtungen ohne Kompass",
   "text": "Die Sonne geht im Osten auf und im Westen unter. Mittags steht sie bei uns im Süden. Nachts zeigt der Polarstern nach Norden. So fanden Seeleute Tausende von Jahren ihren Weg."
  },
- "bildLoesung": "buecher/frankenstein/bilder/fr07_03b_fremde-am-ufer.svg"
+ "bildLoesung": "buecher/frankenstein/bilder/fr07_03b_fremde-am-ufer.webp"
 }

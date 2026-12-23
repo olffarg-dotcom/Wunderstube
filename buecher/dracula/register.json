@@ -5,7 +5,10 @@
   "suche": [
    "Ich heiße Jonathan Harker"
   ],
-  "text": "Er arbeitet für einen Anwalt und reist mit Papieren zu einem Grafen."
+  "text": "Er arbeitet für einen Anwalt und reist mit Papieren zu einem Grafen.",
+  "sucheOriginal": [
+   "Jonathan Harker"
+  ]
  },
  {
   "name": "Graf Dracula",
@@ -13,7 +16,10 @@
   "suche": [
    "Ihr Freund, Dracula"
   ],
-  "text": "Ein Graf in Transsilvanien, der ein Haus in London kauft."
+  "text": "Ein Graf in Transsilvanien, der ein Haus in London kauft.",
+  "sucheOriginal": [
+   "Graf Dracula"
+  ]
  },
  {
   "name": "Der Borgo-Pass",
@@ -21,7 +27,10 @@
   "suche": [
    "Am Borgo-Pass wartet"
   ],
-  "text": "Ein Bergpass in den Karpaten, nahe am Schloss des Grafen."
+  "text": "Ein Bergpass in den Karpaten, nahe am Schloss des Grafen.",
+  "sucheOriginal": [
+   "Borgo-Pass"
+  ]
  },
  {
   "name": "Die Wirtin",
@@ -29,7 +38,10 @@
   "suche": [
    "Die Wirtin gibt mir"
   ],
-  "text": "Ihr gehört mit ihrem Mann das Gasthaus „Goldene Krone“."
+  "text": "Ihr gehört mit ihrem Mann das Gasthaus „Goldene Krone“.",
+  "sucheOriginal": [
+   "der Wirtin"
+  ]
  },
  {
   "name": "Das Schloss",
@@ -37,7 +49,10 @@
   "suche": [
    "vor einer riesigen Burgruine"
   ],
-  "text": "Das alte Schloss des Grafen über einer tiefen Schlucht."
+  "text": "Das alte Schloss des Grafen über einer tiefen Schlucht.",
+  "sucheOriginal": [
+   "Schloss Dracula"
+  ]
  },
  {
   "name": "Carfax",
@@ -45,7 +60,10 @@
   "suche": [
    "„Es heißt Carfax"
   ],
-  "text": "Das alte Haus bei London, das der Graf kauft. Daneben steht eine Klinik."
+  "text": "Das alte Haus bei London, das der Graf kauft. Daneben steht eine Klinik.",
+  "sucheOriginal": [
+   "Carfax"
+  ]
  },
  {
   "name": "Mina",
@@ -53,7 +71,10 @@
   "suche": [
    "an Mina, meine Verlobte"
   ],
-  "text": "Jonathans Verlobte. Sie ist klug und kann schnell tippen."
+  "text": "Jonathans Verlobte. Sie ist klug und kann schnell tippen.",
+  "sucheOriginal": [
+   "Mina"
+  ]
  },
  {
   "name": "Lucy Westenra",
@@ -69,7 +90,10 @@
   "suche": [
    "Zuerst kam Doktor John Seward"
   ],
-  "text": "Er leitet die Klinik für kranke Seelen."
+  "text": "Er leitet die Klinik für kranke Seelen.",
+  "sucheOriginal": [
+   "Dr. John Seward"
+  ]
  },
  {
   "name": "Quincey Morris",
@@ -77,7 +101,10 @@
   "suche": [
    "Dann kam Quincey Morris"
   ],
-  "text": "Ein Abenteurer aus Texas."
+  "text": "Ein Abenteurer aus Texas.",
+  "sucheOriginal": [
+   "Herr Morris"
+  ]
  },
  {
   "name": "Arthur Holmwood",
@@ -85,7 +112,10 @@
   "suche": [
    "kam Arthur Holmwood"
   ],
-  "text": "Lucys Verlobter."
+  "text": "Lucys Verlobter.",
+  "sucheOriginal": [
+   "Herr Holmwood"
+  ]
  },
  {
   "name": "Renfield",
@@ -93,7 +123,10 @@
   "suche": [
    "seltsamster Patient heißt Renfield"
   ],
-  "text": "Ein Patient von Doktor Seward. Er sammelt Fliegen und Spinnen."
+  "text": "Ein Patient von Doktor Seward. Er sammelt Fliegen und Spinnen.",
+  "sucheOriginal": [
+   "Renfield"
+  ]
  },
  {
   "name": "Whitby",
@@ -101,7 +134,10 @@
   "suche": [
    "Ich besuche Lucy in Whitby"
   ],
-  "text": "Eine Hafenstadt an der Nordsee mit einer Klosterruine."
+  "text": "Eine Hafenstadt an der Nordsee mit einer Klosterruine.",
+  "sucheOriginal": [
+   "Whitby"
+  ]
  },
  {
   "name": "Herr Swales",
@@ -117,7 +153,10 @@
   "suche": [
    "Das Schiff hieß „Demeter“"
   ],
-  "text": "Ein Segelschiff aus Russland."
+  "text": "Ein Segelschiff aus Russland.",
+  "sucheOriginal": [
+   "»Demeter«"
+  ]
  },
  {
   "name": "Professor Van Helsing",
@@ -125,7 +164,10 @@
   "suche": [
    "an meinen alten Lehrer in Amsterdam"
   ],
-  "text": "Doktor Sewards Lehrer. Er kennt seltene Krankheiten und alte Sagen."
+  "text": "Doktor Sewards Lehrer. Er kennt seltene Krankheiten und alte Sagen.",
+  "sucheOriginal": [
+   "Professor Van Helsing"
+  ]
  },
  {
   "name": "Berserker",
@@ -133,7 +175,10 @@
   "suche": [
    "Er heißt Berserker"
   ],
-  "text": "Ein grauer Wolf im Londoner Zoo."
+  "text": "Ein grauer Wolf im Londoner Zoo.",
+  "sucheOriginal": [
+   "Berserker"
+  ]
  },
  {
   "name": "Smollet und Bloxam",
@@ -141,7 +186,10 @@
   "suche": [
    "den Fuhrmann Smollet"
   ],
-  "text": "Zwei Fuhrleute in London. Sie haben Kisten gefahren."
+  "text": "Zwei Fuhrleute in London. Sie haben Kisten gefahren.",
+  "sucheOriginal": [
+   "Smollet"
+  ]
  },
  {
   "name": "Die Czarina Catherine",
@@ -149,7 +197,10 @@
   "suche": [
    "die „Czarina Catherine“"
   ],
-  "text": "Ein Schiff, das zum Schwarzen Meer fährt."
+  "text": "Ein Schiff, das zum Schwarzen Meer fährt.",
+  "sucheOriginal": [
+   "Czarina Catherine"
+  ]
  },
  {
   "name": "Varna",
@@ -157,7 +208,10 @@
   "suche": [
    "„Das Schiff fährt nach Varna"
   ],
-  "text": "Eine Hafenstadt am Schwarzen Meer."
+  "text": "Eine Hafenstadt am Schwarzen Meer.",
+  "sucheOriginal": [
+   "Varna"
+  ]
  },
  {
   "name": "Galatz",

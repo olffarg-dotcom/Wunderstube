@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Steine statt Brot",
  "buch": "Frankenstein (Mary Shelley)",
- "bild": "buecher/frankenstein/bilder/fr04_03_steine-statt-brot.svg",
+ "bild": "buecher/frankenstein/bilder/fr04_03_steine-statt-brot.webp",
  "szene": "Das Geschöpf erzählt. Der Winter kam, und ich hatte Hunger. Ich wanderte durch den Schnee, bis ich eine Hütte sah. Ein alter Mann kochte sein Frühstück. Als er mich sah, schrie er und rannte weg. Ich aß sein Brot, seinen Käse und die Milch. Abends kam ich in ein Dorf. Wie schön das war! Gärten, Häuser, Käse in den Fenstern! Ich ging durch eine Tür. Die Kinder kreischten. Alle liefen zusammen, und dann flogen Steine. Dabei hatte ich doch gar nichts getan!",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Vorurteile",
   "text": "Ein Vorurteil heißt: Ich weiß schon, wie du bist, bevor ich dich kenne. Unser Gehirn urteilt in weniger als einer Sekunde nach dem Aussehen. Zum Glück können wir danach noch einmal nachdenken und fragen."
  },
- "bildLoesung": "buecher/frankenstein/bilder/fr04_03b_der-niedrige-stall.svg"
+ "bildLoesung": "buecher/frankenstein/bilder/fr04_03b_der-niedrige-stall.webp"
 }
