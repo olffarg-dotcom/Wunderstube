@@ -131,7 +131,7 @@ window.AUTOREN = {
   stoker: {
     name: 'Bram Stoker', leben: '1847 in Clontarf bei Dublin – 1912 in London',
     punkte: [
-      'Als kleines Kind war er lange krank und lag viel im Bett. Seine Mutter erzählte ihm unheimliche irische Geschichten.',
+      'Als kleines Kind war er lange krank und lag viel im Bett. Seine Mutter kannte viele unheimliche Geschichten aus Irland.',
       'Er leitete viele Jahre lang das Lyceum-Theater in London für den berühmten Schauspieler Henry Irving.',
       '„Dracula“ erschien 1897. In Transsilvanien war er nie, er las darüber in Büchern.',
       'Ferien in der Hafenstadt Whitby brachten ihn auf die Idee mit dem gestrandeten Schiff.',
