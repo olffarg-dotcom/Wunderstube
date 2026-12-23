@@ -16,7 +16,7 @@
   const andereGroesse = u => (/\/klein\/[^/]+$/.test(u) ? u.replace(/\/klein\/([^/]+)$/, '/$1') : u.replace(/\/([^/]+)$/, '/klein/$1'));
 
   // ---------- Was gehört zu einem Buch? ----------
-  const originalFrei = buch => { const st = Spiel.konto.stand(); return !!buch.originalOffen || !!(st.originalFrei || {})[buch.id] || (buch.levels.length > 0 && buch.levels.every(l => (st.sterne[l.id] || 0) > 0)); };
+  const originalFrei = buch => { const st = Spiel.konto.stand(); return !!(st.originalFrei || {})[buch.id] || (buch.levels.length > 0 && buch.levels.every(l => (st.sterne[l.id] || 0) > 0)); };
   // Je Kapitel eine Dateiliste: [{ dateien, ids }]; ids = Level bzw. Abschnitte, um die Hörstelle zu finden
   function kapitelListen(buch, teil) {
     if (teil === 'original') return (buch.original || []).map(k => ({ ids: k.teile,

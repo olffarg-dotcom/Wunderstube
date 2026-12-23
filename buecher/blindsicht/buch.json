@@ -51,8 +51,13 @@
   "alter": 16,
   "altersHinweis": "In dieser Geschichte kommen Folter, Gewalt, Tod und derbe Sprache vor. Sie steht unter der Lizenz CC BY-NC-SA 3.0.",
   "ausgabe": "Eigene Übersetzung 2026, Lizenz CC BY-NC-SA 3.0",
-  "titelVerdeckt": [
-    11
-  ],
-  "originalOffen": true
+  "titelVorab": {
+    "11": {
+      "titel": "Stell dir vor",
+      "level": {
+        "3": "Wozu?",
+        "5": "Das Signal"
+      }
+    }
+  }
 }
