@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Das Hummerballett",
  "buch": "Alice im Wunderland (Lewis Carroll)",
- "bild": "buecher/alice/bilder/aw05_04_das-hummerballett.svg",
+ "bild": "buecher/alice/bilder/aw05_04_das-hummerballett.webp",
  "szene": "„Du hast noch nie ein Hummerballett gesehen?“, ruft die Falsche Schildkröte. „Zuerst stellt man sich am Strand auf“, sagt der Greif. „In zwei Reihen!“, ruft die Schildkröte. „Jeder tanzt mit einem Hummer. Zweimal vorwärts! Dann tauscht man die Hummer und geht zurück. Und dann wirft man –“ „Die Hummer!“, schreit der Greif und springt in die Luft. „So weit ins Meer, wie man kann!“ „Schwimmt hinterher!“ „Macht einen Purzelbaum im Wasser!“ „Tauscht die Hummer noch einmal!“ „Und zurück an Land“, sagt die Schildkröte plötzlich ganz leise. Beide setzen sich traurig hin.",
  "sternzeit": null,
  "schritte": [
@@ -88,5 +88,5 @@
   "titel": "Quadrille",
   "text": "Das Hummerballett macht sich über die Quadrille lustig. Das war damals ein beliebter Tanz, bei dem Paare in Reihen aufeinander zugingen und die Partner tauschten. Viele Kinder mussten die Schritte mühsam lernen."
  },
- "bildLoesung": "buecher/alice/bilder/aw05_04b_die-verhandlung-beginnt.svg"
+ "bildLoesung": "buecher/alice/bilder/aw05_04b_die-verhandlung-beginnt.webp"
 }

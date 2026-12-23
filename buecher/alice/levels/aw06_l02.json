@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Der Zeuge mit der Teetasse",
  "buch": "Alice im Wunderland (Lewis Carroll)",
- "bild": "buecher/alice/bilder/aw06_02_der-zeuge-mit-der-teetasse.svg",
+ "bild": "buecher/alice/bilder/aw06_02_der-zeuge-mit-der-teetasse.webp",
  "szene": "„Der erste Zeuge!“ Der Hutmacher kommt mit Teetasse und Butterbrot. „Nimm deinen Hut ab“, sagt der König. „Es ist nicht meiner.“ „Gestohlen!“, ruft der König. „Nein, ich verkaufe Hüte. Ich bin Hutmacher.“ „Wann hast du mit dem Tee angefangen?“ „Am vierzehnten März.“ „Am fünfzehnten!“, ruft der Faselhase. „Am sechzehnten!“, gähnt das Murmeltier. Die Königin starrt den Hutmacher an. Vor Angst beißt er ein Stück aus der Tasse statt aus dem Brot. Da merkt Alice etwas Seltsames: Sie wächst wieder! Das Murmeltier neben ihr beschwert sich: „Ich bekomme kaum Luft!“",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Zeugen",
   "text": "Ein Zeuge erzählt vor Gericht, was er gesehen oder gehört hat. Er muss die Wahrheit sagen. Drei Zeugen erinnern sich oft an drei verschiedene Dinge, obwohl keiner lügt. Unser Gedächtnis ist keine Kamera."
  },
- "bildLoesung": "buecher/alice/bilder/aw06_02b_alle-niesen.svg"
+ "bildLoesung": "buecher/alice/bilder/aw06_02b_alle-niesen.webp"
 }

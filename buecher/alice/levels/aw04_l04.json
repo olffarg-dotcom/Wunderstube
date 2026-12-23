@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Krocket mit Flamingo",
  "buch": "Alice im Wunderland (Lewis Carroll)",
- "bild": "buecher/alice/bilder/aw04_04_krocket-mit-flamingo.svg",
+ "bild": "buecher/alice/bilder/aw04_04_krocket-mit-flamingo.webp",
  "szene": "Was für ein Spiel! Die Schläger sind lebendige Flamingos, die Kugeln sind Igel, und Soldaten machen Brücken als Tore. Alice klemmt sich den Flamingo unter den Arm. Will sie zuschlagen, dreht er den Kopf und schaut sie verdutzt an. Hat sie seinen Hals wieder gerade, rollt sich der Igel auf und spaziert davon. Auch die Tore stehen auf und laufen weg! Alle spielen gleichzeitig und streiten. „Kopf ab!“, schreit die Königin ungefähr jede Minute. Da erscheint ein Grinsen in der Luft. „Wie gefällt dir die Königin?“, fragt die Katze.",
  "sternzeit": null,
  "schritte": [
@@ -182,5 +182,5 @@
   "titel": "Krocket",
   "text": "Krocket war um 1865 in England große Mode. Mit einem Holzhammer schlägt man Kugeln durch kleine Tore aus Draht. Männer, Frauen und Kinder spielten zusammen. Das war damals bei einem Sport etwas Besonderes."
  },
- "bildLoesung": "buecher/alice/bilder/aw04_04b_der-kopf-ohne-koerper.svg"
+ "bildLoesung": "buecher/alice/bilder/aw04_04b_der-kopf-ohne-koerper.webp"
 }

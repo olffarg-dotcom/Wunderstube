@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Der Tränenteich",
  "buch": "Alice im Wunderland (Lewis Carroll)",
- "bild": "buecher/alice/bilder/aw01_04_der-traenenteich.svg",
+ "bild": "buecher/alice/bilder/aw01_04_der-traenenteich.webp",
  "szene": "Platsch! Alice rutscht aus und fällt bis ans Kinn in Salzwasser. Ist das etwa das Meer? Nein, es ist der Teich aus ihren eigenen Tränen! Neben ihr plätschert etwas. Eine Maus! „Oh Maus, weißt du, wie man hier herauskommt?“, fragt Alice. Leider erzählt sie dann von ihrer Katze Dinah. Die Maus zittert bis zur Schwanzspitze und schwimmt weg. „Komm zurück! Ich rede nicht mehr von Katzen!“, ruft Alice. Da kommt die Maus wieder. Immer mehr Tiere fallen in den Teich: eine Ente, ein Dodo, ein Papagei und ein junger Adler. Alle schwimmen hinter Alice her.",
  "sternzeit": null,
  "schritte": [
@@ -103,5 +103,5 @@
   "titel": "Der Dodo",
   "text": "Der Dodo war ein großer Vogel, der nicht fliegen konnte. Er lebte nur auf der Insel Mauritius. Als Seeleute auf die Insel kamen, starb er in etwa hundert Jahren aus. Um 1700 gab es keinen mehr."
  },
- "bildLoesung": "buecher/alice/bilder/aw01_04b_triefend-am-ufer.svg"
+ "bildLoesung": "buecher/alice/bilder/aw01_04b_triefend-am-ufer.webp"
 }

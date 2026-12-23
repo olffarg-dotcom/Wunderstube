@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Die Grinse-Katze",
  "buch": "Alice im Wunderland (Lewis Carroll)",
- "bild": "buecher/alice/bilder/aw03_04_die-grinse-katze.svg",
+ "bild": "buecher/alice/bilder/aw03_04_die-grinse-katze.webp",
  "szene": "Die Katze sitzt auf einem Ast und grinst. „Grinse-Miez, welchen Weg soll ich nehmen?“, fragt Alice. „Wohin willst du denn?“ „Das ist mir egal.“ „Dann ist auch egal, welchen Weg du nimmst“, sagt die Katze. Mit der rechten Pfote zeigt sie: „Dort wohnt ein Hutmacher.“ Mit der anderen: „Und dort ein Faselhase. Beide sind verrückt. Hier sind alle verrückt. Ich auch und du auch!“ „Woher weißt du das?“ „Sonst wärst du nicht hier.“ Dann verschwindet sie, ganz langsam. Zuerst die Schwanzspitze, zuletzt das Grinsen.",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Grinsen wie eine Katze",
   "text": "In England sagte man schon vor Carroll: „Er grinst wie eine Katze aus Cheshire.“ Cheshire ist die Gegend, in der Carroll geboren wurde. Woher der Spruch kommt, weiß niemand genau."
  },
- "bildLoesung": "buecher/alice/bilder/aw03_04b_ein-grinsen-ohne-katze.svg"
+ "bildLoesung": "buecher/alice/bilder/aw03_04b_ein-grinsen-ohne-katze.webp"
 }

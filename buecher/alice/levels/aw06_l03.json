@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Das zweiundvierzigste Gesetz",
  "buch": "Alice im Wunderland (Lewis Carroll)",
- "bild": "buecher/alice/bilder/aw06_03_das-zweiundvierzigste-gesetz.svg",
+ "bild": "buecher/alice/bilder/aw06_03_das-zweiundvierzigste-gesetz.webp",
  "szene": "„Hier!“, ruft Alice und springt auf. Sie hat vergessen, wie groß sie ist! Ihr Rock fegt die Geschworenen von der Bank. Schnell setzt sie alle zurück. „Was weißt du über die Kuchen?“, fragt der König. „Nichts.“ „Sehr wichtig!“ Dann schreibt er etwas in sein Notizbuch und liest vor: „Gesetz Nummer zweiundvierzig: Wer größer ist als eine Meile, muss den Saal verlassen.“ „So groß bin ich nicht“, sagt Alice. „Und das haben Sie sich gerade ausgedacht!“ „Es ist das älteste Gesetz im Buch.“ „Dann müsste es Nummer eins sein.“ Der König wird blass.",
  "sternzeit": null,
  "schritte": [
@@ -86,5 +86,5 @@
   "titel": "Die Zahl 42",
   "text": "Carroll mochte die Zahl 42 und versteckte sie in mehreren Büchern. In dem Roman „Per Anhalter durch die Galaxis“ ist 42 sogar die Antwort auf alle Fragen. Dessen Autor sagte aber, er habe sie einfach so gewählt."
  },
- "bildLoesung": "buecher/alice/bilder/aw06_03b_geschworene-purzeln.svg"
+ "bildLoesung": "buecher/alice/bilder/aw06_03b_geschworene-purzeln.webp"
 }

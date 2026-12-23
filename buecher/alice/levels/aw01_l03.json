@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Lebt wohl, Füße!",
  "buch": "Alice im Wunderland (Lewis Carroll)",
- "bild": "buecher/alice/bilder/aw01_03_lebt-wohl-fuesse.svg",
+ "bild": "buecher/alice/bilder/aw01_03_lebt-wohl-fuesse.webp",
  "szene": "Nach dem Kuchen wächst Alice und wächst! Ihre Füße sind so weit weg, dass sie sie kaum noch sieht. „Lebt wohl, Füße! Wer zieht euch jetzt Schuhe an?“, ruft sie. „Ich schicke euch jedes Jahr zu Weihnachten neue Stiefel!“ Bums, da stößt ihr Kopf an die Decke. Sie nimmt den Schlüssel. Aber nun passt sie erst recht nicht durch die kleine Tür. Sie weint so große Tränen, dass ein Teich entsteht. Das weiße Kaninchen trippelt vorbei. Es erschrickt und lässt seine Handschuhe und seinen Fächer fallen.",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Wie schnell wächst du?",
   "text": "Kinder wachsen etwa fünf bis sechs Zentimeter im Jahr. Am schnellsten wachsen Babys. In der Pubertät gibt es noch einmal einen großen Schub. Abends bist du übrigens ein bisschen kleiner als morgens."
  },
- "bildLoesung": "buecher/alice/bilder/aw01_03b_der-handschuh-passt.svg"
+ "bildLoesung": "buecher/alice/bilder/aw01_03b_der-handschuh-passt.webp"
 }

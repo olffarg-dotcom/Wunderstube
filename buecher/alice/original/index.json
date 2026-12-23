@@ -1,0 +1,163 @@
+[
+{
+"id": "b1k01",
+"band": 1,
+"nr": 1,
+"titel": "Der Kaninchenbau",
+"teile": [
+"b1k01_01",
+"b1k01_02",
+"b1k01_03",
+"b1k01_04"
+],
+"zeichen": 11919,
+"bilder": 4
+},
+{
+"id": "b1k02",
+"band": 1,
+"nr": 2,
+"titel": "Der Tränenteich",
+"teile": [
+"b1k02_01",
+"b1k02_02",
+"b1k02_03"
+],
+"zeichen": 11471,
+"bilder": 4
+},
+{
+"id": "b1k03",
+"band": 1,
+"nr": 3,
+"titel": "Das Rennen ohne Sieger",
+"teile": [
+"b1k03_01",
+"b1k03_02",
+"b1k03_03"
+],
+"zeichen": 10191,
+"bilder": 2
+},
+{
+"id": "b1k04",
+"band": 1,
+"nr": 4,
+"titel": "Im Haus des Kaninchens",
+"teile": [
+"b1k04_01",
+"b1k04_02",
+"b1k04_03",
+"b1k04_04"
+],
+"zeichen": 14976,
+"bilder": 6
+},
+{
+"id": "b1k05",
+"band": 1,
+"nr": 5,
+"titel": "Die Raupe auf dem Pilz",
+"teile": [
+"b1k05_01",
+"b1k05_02",
+"b1k05_03"
+],
+"zeichen": 12003,
+"bilder": 4
+},
+{
+"id": "b1k06",
+"band": 1,
+"nr": 6,
+"titel": "Ferkel und Pfeffer",
+"teile": [
+"b1k06_01",
+"b1k06_02",
+"b1k06_03",
+"b1k06_04"
+],
+"zeichen": 14426,
+"bilder": 4
+},
+{
+"id": "b1k07",
+"band": 1,
+"nr": 7,
+"titel": "Die verrückte Teegesellschaft",
+"teile": [
+"b1k07_01",
+"b1k07_02",
+"b1k07_03"
+],
+"zeichen": 13296,
+"bilder": 4
+},
+{
+"id": "b1k08",
+"band": 1,
+"nr": 8,
+"titel": "Krocket mit der Königin",
+"teile": [
+"b1k08_01",
+"b1k08_02",
+"b1k08_03",
+"b1k08_04"
+],
+"zeichen": 14681,
+"bilder": 4
+},
+{
+"id": "b1k09",
+"band": 1,
+"nr": 9,
+"titel": "Die Falsche Schildkröte",
+"teile": [
+"b1k09_01",
+"b1k09_02",
+"b1k09_03",
+"b1k09_04"
+],
+"zeichen": 13883,
+"bilder": 6
+},
+{
+"id": "b1k10",
+"band": 1,
+"nr": 10,
+"titel": "Das Hummerballett",
+"teile": [
+"b1k10_01",
+"b1k10_02",
+"b1k10_03"
+],
+"zeichen": 10423,
+"bilder": 2
+},
+{
+"id": "b1k11",
+"band": 1,
+"nr": 11,
+"titel": "Wer hat die Kuchen gestohlen?",
+"teile": [
+"b1k11_01",
+"b1k11_02",
+"b1k11_03"
+],
+"zeichen": 11178,
+"bilder": 4
+},
+{
+"id": "b1k12",
+"band": 1,
+"nr": 12,
+"titel": "Alice sagt aus",
+"teile": [
+"b1k12_01",
+"b1k12_02",
+"b1k12_03"
+],
+"zeichen": 12876,
+"bilder": 4
+}
+]

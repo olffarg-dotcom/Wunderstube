@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Immer sechs Uhr",
  "buch": "Alice im Wunderland (Lewis Carroll)",
- "bild": "buecher/alice/bilder/aw04_02_immer-sechs-uhr.svg",
+ "bild": "buecher/alice/bilder/aw04_02_immer-sechs-uhr.webp",
  "szene": "„Früher war die Zeit meine Freundin“, erzählt der Hutmacher. „Dann habe ich bei der Königin gesungen. Sie rief: Er schlägt ja die Zeit tot! Seitdem ist die Zeit böse auf mich. Es ist immer sechs Uhr, immer Teezeit! Wir können nie abwaschen. Darum rutschen wir weiter.“ Und schon rückt er einen Platz auf, zum sauberen Gedeck. Das Murmeltier rückt auf den Platz vom Hutmacher. Der Hase nimmt den Platz vom Murmeltier. Alice bekommt den Platz vom Hasen. Dort ist gerade die Milch umgekippt! Nur einer hat etwas vom Rutschen: der Hutmacher.",
  "sternzeit": null,
  "schritte": [
@@ -100,5 +100,5 @@
   "titel": "Verrückte Hutmacher",
   "text": "Hutmacher arbeiteten früher mit Quecksilber, um Filz herzustellen. Das Metall ist giftig. Viele zitterten davon und wurden verwirrt. In England sagte man deshalb: „verrückt wie ein Hutmacher“. Ob der Spruch wirklich daher kommt, ist umstritten."
  },
- "bildLoesung": "buecher/alice/bilder/aw04_02b_in-die-teekanne.svg"
+ "bildLoesung": "buecher/alice/bilder/aw04_02b_in-die-teekanne.webp"
 }

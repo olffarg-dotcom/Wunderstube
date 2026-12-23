@@ -5,7 +5,10 @@
   "suche": [
    "Alice sitzt mit ihrer Schwester"
   ],
-  "text": "Ein neugieriges Mädchen. Sie redet gern mit sich selbst."
+  "text": "Ein neugieriges Mädchen. Sie redet gern mit sich selbst.",
+  "sucheOriginal": [
+   "Alice fing an sich zu langweilen"
+  ]
  },
  {
   "name": "Das weiße Kaninchen",
@@ -21,7 +24,10 @@
   "suche": [
    "ihrer Katze Dinah"
   ],
-  "text": "Alices Katze zu Hause."
+  "text": "Alices Katze zu Hause.",
+  "sucheOriginal": [
+   "Dinah"
+  ]
  },
  {
   "name": "Die Maus",
@@ -29,7 +35,10 @@
   "suche": [
    "Eine Maus!"
   ],
-  "text": "Sie schwimmt im Tränenteich und mag keine Katzen."
+  "text": "Sie schwimmt im Tränenteich und mag keine Katzen.",
+  "sucheOriginal": [
+   "eine Maus sei"
+  ]
  },
  {
   "name": "Der Dodo",
@@ -61,7 +70,10 @@
   "suche": [
    "große blaue Raupe"
   ],
-  "text": "Sie sitzt auf einem Pilz und stellt schwierige Fragen."
+  "text": "Sie sitzt auf einem Pilz und stellt schwierige Fragen.",
+  "sucheOriginal": [
+   "großen blauen Raupe"
+  ]
  },
  {
   "name": "Die Taube",
@@ -69,7 +81,10 @@
   "suche": [
    "eine Taube mit den Flügeln"
   ],
-  "text": "Sie bewacht ihr Nest."
+  "text": "Sie bewacht ihr Nest.",
+  "sucheOriginal": [
+   "eine große Taube"
+  ]
  },
  {
   "name": "Die Herzogin",
@@ -77,7 +92,10 @@
   "suche": [
    "Die Königin lädt die Herzogin"
   ],
-  "text": "In ihrer Küche gibt es zu viel Pfeffer."
+  "text": "In ihrer Küche gibt es zu viel Pfeffer.",
+  "sucheOriginal": [
+   "Oh! die Herzogin"
+  ]
  },
  {
   "name": "Die Köchin",
@@ -85,7 +103,10 @@
   "suche": [
    "Die Köchin schüttet"
   ],
-  "text": "Sie liebt Pfeffer und wirft mit Töpfen."
+  "text": "Sie liebt Pfeffer und wirft mit Töpfen.",
+  "sucheOriginal": [
+   "die Köchin stand"
+  ]
  },
  {
   "name": "Die Grinse-Katze",
@@ -101,7 +122,10 @@
   "suche": [
    "Dort wohnt ein Hutmacher"
   ],
-  "text": "Er wohnt in der Nähe und soll verrückt sein."
+  "text": "Er wohnt in der Nähe und soll verrückt sein.",
+  "sucheOriginal": [
+   "wohnt ein Hutmacher"
+  ]
  },
  {
   "name": "Der Faselhase",
@@ -109,7 +133,10 @@
   "suche": [
    "dort ein Faselhase"
   ],
-  "text": "Er wohnt in der Nähe und soll auch verrückt sein."
+  "text": "Er wohnt in der Nähe und soll auch verrückt sein.",
+  "sucheOriginal": [
+   "wohnt ein Faselhase"
+  ]
  },
  {
   "name": "Das Murmeltier",
@@ -117,7 +144,10 @@
   "suche": [
    "schläft ein Murmeltier"
   ],
-  "text": "Es schläft fast immer, sogar am Teetisch."
+  "text": "Es schläft fast immer, sogar am Teetisch.",
+  "sucheOriginal": [
+   "ein Murmeltier saß"
+  ]
  },
  {
   "name": "Zwei, Fünf und Sieben",
@@ -125,7 +155,10 @@
   "suche": [
    "Zwei, Fünf und Sieben"
   ],
-  "text": "Drei Gärtner. Sie sind Spielkarten."
+  "text": "Drei Gärtner. Sie sind Spielkarten.",
+  "sucheOriginal": [
+   "nimm dich in Acht, Fünf!"
+  ]
  },
  {
   "name": "Die Königin",
@@ -133,7 +166,10 @@
   "suche": [
    "zum Schluss König und Königin"
   ],
-  "text": "Die Herzkönigin. Sie brüllt gern: „Kopf ab!“"
+  "text": "Die Herzkönigin. Sie brüllt gern: „Kopf ab!“",
+  "sucheOriginal": [
+   "Einladung von der Königin"
+  ]
  },
  {
   "name": "Der König",
@@ -141,7 +177,10 @@
   "suche": [
    "zum Schluss König und Königin"
   ],
-  "text": "Der Herzkönig. Er ist viel freundlicher als seine Frau."
+  "text": "Der Herzkönig. Er ist viel freundlicher als seine Frau.",
+  "sucheOriginal": [
+   "Der König legte seine Hand"
+  ]
  },
  {
   "name": "Der Garten",
@@ -149,7 +188,10 @@
   "suche": [
    "einen wunderschönen Garten"
   ],
-  "text": "Alice sieht ihn durch eine winzige Tür und will unbedingt hinein."
+  "text": "Alice sieht ihn durch eine winzige Tür und will unbedingt hinein.",
+  "sucheOriginal": [
+   "in den reizendsten Garten"
+  ]
  },
  {
   "name": "Der Greif",
@@ -157,7 +199,10 @@
   "suche": [
    "einem schlafenden Greif"
   ],
-  "text": "Ein Fabeltier, halb Adler, halb Löwe."
+  "text": "Ein Fabeltier, halb Adler, halb Löwe.",
+  "sucheOriginal": [
+   "zu einem Greifen"
+  ]
  },
  {
   "name": "Die Falsche Schildkröte",
@@ -173,6 +218,9 @@
   "suche": [
    "der Herzbube in Ketten"
   ],
-  "text": "Er soll die Kuchen der Königin gestohlen haben."
+  "text": "Er soll die Kuchen der Königin gestohlen haben.",
+  "sucheOriginal": [
+   "der Coeur-Bube"
+  ]
  }
 ]

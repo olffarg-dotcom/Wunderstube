@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Ruhe im Saal!",
  "buch": "Alice im Wunderland (Lewis Carroll)",
- "bild": "buecher/alice/bilder/aw06_01_ruhe-im-saal.svg",
+ "bild": "buecher/alice/bilder/aw06_01_ruhe-im-saal.webp",
  "szene": "Der ganze Hof ist versammelt. Der König sitzt auf dem Thron und ist heute der Richter. Darum trägt er eine große Perücke, und obendrauf die Krone. Neben ihm steht das weiße Kaninchen mit einer Trompete. Vor ihm steht der Herzbube in Ketten. Hat er die Kuchen der Königin gestohlen? Die Kuchen stehen mitten im Saal auf einem Tisch. Alice bekommt richtig Hunger. Zwölf kleine Tiere sollen entscheiden, ob er schuldig ist. Das sind die Geschworenen. Eifrig schreiben sie auf ihre Schiefertafeln. Sie schreiben ihre eigenen Namen auf, damit sie sie nicht vergessen!",
  "sternzeit": null,
  "schritte": [
@@ -16,37 +16,125 @@
     {
      "id": "z1",
      "name": "Krone auf der Perücke",
-     "x": 26,
-     "y": 24,
-     "r": 11
+     "x": 21.5,
+     "y": 6.5,
+     "r": 9.8,
+     "flaechen": [
+      {
+       "x": 11,
+       "y": 1,
+       "w": 21,
+       "h": 11
+      }
+     ]
     },
     {
      "id": "z2",
      "name": "Trompete",
-     "x": 72,
-     "y": 30,
-     "r": 11
+     "x": 68.5,
+     "y": 25.8,
+     "r": 9.5,
+     "flaechen": [
+      {
+       "x": 59,
+       "y": 18.5,
+       "w": 19,
+       "h": 14.5
+      }
+     ]
     },
     {
      "id": "z3",
      "name": "Schüssel mit Kuchen",
-     "x": 47,
-     "y": 50,
-     "r": 11
+     "x": 53.0,
+     "y": 55.2,
+     "r": 10.2,
+     "flaechen": [
+      {
+       "x": 39,
+       "y": 49.5,
+       "w": 28,
+       "h": 11.5
+      }
+     ]
     },
     {
      "id": "z4",
      "name": "Schiefertafel",
-     "x": 25,
-     "y": 74,
-     "r": 11
+     "x": 16.0,
+     "y": 92.8,
+     "r": 6.0,
+     "flaechen": [
+      {
+       "x": 10,
+       "y": 88,
+       "w": 12,
+       "h": 9.5
+      },
+      {
+       "x": 27.5,
+       "y": 83,
+       "w": 10.5,
+       "h": 7.9
+      },
+      {
+       "x": 58,
+       "y": 81.5,
+       "w": 13,
+       "h": 9.5
+      },
+      {
+       "x": 16,
+       "y": 75,
+       "w": 8,
+       "h": 6
+      },
+      {
+       "x": 33,
+       "y": 70,
+       "w": 6,
+       "h": 6
+      },
+      {
+       "x": 42,
+       "y": 74,
+       "w": 6,
+       "h": 6
+      },
+      {
+       "x": 20,
+       "y": 56.5,
+       "w": 6,
+       "h": 6.0
+      },
+      {
+       "x": 5,
+       "y": 54,
+       "w": 7,
+       "h": 6
+      },
+      {
+       "x": 8,
+       "y": 62.5,
+       "w": 7,
+       "h": 5.5
+      }
+     ]
     },
     {
      "id": "z5",
      "name": "Kette",
-     "x": 74,
-     "y": 76,
-     "r": 11
+     "x": 81.0,
+     "y": 64.0,
+     "r": 8.0,
+     "flaechen": [
+      {
+       "x": 72,
+       "y": 59.5,
+       "w": 18,
+       "h": 9.0
+      }
+     ]
     }
    ],
    "stoerer": [],
@@ -69,5 +157,5 @@
   "titel": "Geschworene",
   "text": "In England entscheiden bei schweren Verbrechen zwölf ganz normale Bürger, ob jemand schuldig ist. Sie heißen Geschworene. In Deutschland sitzen in vielen Verfahren Schöffen neben den Richtern. Auch das sind Bürger ohne Jurastudium."
  },
- "bildLoesung": "buecher/alice/bilder/aw06_01b_der-griffel-quietscht.svg"
+ "bildLoesung": "buecher/alice/bilder/aw06_01b_der-griffel-quietscht.webp"
 }

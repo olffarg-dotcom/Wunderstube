@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Weiße Rosen, rote Farbe",
  "buch": "Alice im Wunderland (Lewis Carroll)",
- "bild": "buecher/alice/bilder/aw04_03_weisse-rosen-rote-farbe.svg",
+ "bild": "buecher/alice/bilder/aw04_03_weisse-rosen-rote-farbe.webp",
  "szene": "Im Garten streichen drei Gärtner weiße Rosen rot an. Die Gärtner sind Spielkarten: Zwei, Fünf und Sieben! „Es sollte ein roter Strauch sein“, flüstert Zwei. „Aber wir haben aus Versehen einen weißen gepflanzt. Wenn die Königin das merkt!“ „Die Königin!“, ruft Fünf. Alle drei werfen sich flach auf den Boden. Der Zug kommt: Soldaten, Hofleute, Kinder, Gäste und zum Schluss König und Königin. „Köpfe ab!“, brüllt die Königin, als sie die Rosen sieht. Schnell versteckt Alice die Gärtner in einem großen Blumentopf. Die Soldaten suchen kurz und gehen wieder.",
  "sternzeit": null,
  "schritte": [
@@ -88,5 +88,5 @@
   "titel": "Französische Karten",
   "text": "Der Hofstaat besteht aus vier Farben: Die Gärtner sind Pik, die Soldaten Kreuz, die Hofleute Karo und die Königskinder Herz. Auf Englisch passt das genau: Pik heißt dort „spade“, und das bedeutet auch Spaten."
  },
- "bildLoesung": "buecher/alice/bilder/aw04_03b_im-blumentopf.svg"
+ "bildLoesung": "buecher/alice/bilder/aw04_03b_im-blumentopf.webp"
 }

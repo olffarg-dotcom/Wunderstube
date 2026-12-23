@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Im Haus des Kaninchens",
  "buch": "Alice im Wunderland (Lewis Carroll)",
- "bild": "buecher/alice/bilder/aw02_02_im-haus-des-kaninchens.svg",
+ "bild": "buecher/alice/bilder/aw02_02_im-haus-des-kaninchens.webp",
  "szene": "„Marianne! Hol mir Handschuhe und Fächer!“, ruft das weiße Kaninchen. Es verwechselt Alice mit seinem Dienstmädchen. Alice läuft vor Schreck los und findet ein sauberes Häuschen. Oben im Zimmer liegen die Handschuhe. Daneben steht noch ein Fläschchen. „Immer wenn ich etwas trinke, passiert etwas Spannendes“, denkt Alice und nimmt einen Schluck. Schon wächst sie! Ihr Kopf stößt an die Decke. Sie muss sich hinknien, dann hinlegen. Ein Ellbogen drückt gegen die Tür. Einen Arm streckt sie zum Fenster hinaus, und ein Fuß steckt im Kamin.",
  "sternzeit": null,
  "schritte": [
@@ -100,5 +100,5 @@
   "titel": "Das Alice-Syndrom",
   "text": "Es gibt eine seltene Störung, bei der einem der eigene Körper oder die Dinge ringsum plötzlich viel zu groß oder zu klein vorkommen. Ärzte nennen sie Alice-im-Wunderland-Syndrom. Meist geht sie von allein vorbei."
  },
- "bildLoesung": "buecher/alice/bilder/aw02_02b_im-gurkenbeet.svg"
+ "bildLoesung": "buecher/alice/bilder/aw02_02b_im-gurkenbeet.webp"
 }

@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Trinke mich!",
  "buch": "Alice im Wunderland (Lewis Carroll)",
- "bild": "buecher/alice/bilder/aw01_02_trinke-mich.svg",
+ "bild": "buecher/alice/bilder/aw01_02_trinke-mich.webp",
  "szene": "Alice steht in einem langen Gang voller Türen. Alle sind verschlossen. Auf einem Tisch aus Glas findet sie ein winziges goldenes Schlüsselchen. Es passt nur in eine ganz kleine Tür hinter einem Vorhang. Dahinter sieht sie einen wunderschönen Garten! Aber Alice ist viel zu groß. Auf dem Tisch steht jetzt ein Fläschchen. „Trinke mich!“ steht auf dem Zettel. Alice schaut erst nach, ob ein Totenkopf darauf ist. Nein. Es schmeckt nach Kirschkuchen und Ananas. Und schon schrumpft sie zusammen wie ein Fernrohr, bis sie so klein ist wie ein Bleistift.",
  "sternzeit": null,
  "schritte": [
@@ -88,5 +88,5 @@
   "titel": "Nie einfach trinken!",
   "text": "Alice macht es fast richtig: Sie sucht zuerst nach dem Totenkopf, dem alten Zeichen für Gift. Heute warnt ein rot umrandetes Zeichen. Trink trotzdem nie aus einer Flasche, die du nicht kennst!"
  },
- "bildLoesung": "buecher/alice/bilder/aw01_02b_der-schluessel-liegt-oben.svg"
+ "bildLoesung": "buecher/alice/bilder/aw01_02b_der-schluessel-liegt-oben.webp"
 }

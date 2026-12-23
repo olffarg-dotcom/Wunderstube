@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Der tiefe Brunnen",
  "buch": "Alice im Wunderland (Lewis Carroll)",
- "bild": "buecher/alice/bilder/aw01_01_der-tiefe-brunnen.svg",
+ "bild": "buecher/alice/bilder/aw01_01_der-tiefe-brunnen.webp",
  "szene": "Alice sitzt mit ihrer Schwester am Ufer und langweilt sich. Da rennt ein weißes Kaninchen vorbei. „O weh, ich werde zu spät kommen!“, ruft es und zieht eine Uhr aus der Westentasche. Eine Uhr? Alice springt auf und läuft ihm nach, mitten hinein in ein großes Loch unter der Hecke. Und dann fällt sie! Hinunter, hinunter, hinunter. Aber sie fällt ganz langsam und kann sich umsehen. An den Wänden sind Küchenschränke und Bücherbretter. Landkarten und Bilder hängen an Haken. Alice schnappt sich im Vorbeifallen ein Töpfchen Apfelsinen. Schade, es ist leer.",
  "sternzeit": null,
  "schritte": [
@@ -16,37 +16,83 @@
     {
      "id": "z1",
      "name": "Küchenschrank",
-     "x": 26,
-     "y": 24,
-     "r": 11
+     "x": 16.5,
+     "y": 24.2,
+     "r": 15.5,
+     "flaechen": [
+      {
+       "x": 1,
+       "y": 11.5,
+       "w": 31,
+       "h": 25.5
+      }
+     ]
     },
     {
      "id": "z2",
      "name": "Bücherbrett",
-     "x": 72,
-     "y": 30,
-     "r": 11
+     "x": 84.0,
+     "y": 24.0,
+     "r": 16.0,
+     "flaechen": [
+      {
+       "x": 68,
+       "y": 15,
+       "w": 32,
+       "h": 18
+      }
+     ]
     },
     {
      "id": "z3",
      "name": "Landkarte",
-     "x": 47,
-     "y": 50,
-     "r": 11
+     "x": 8.5,
+     "y": 60.2,
+     "r": 8.5,
+     "flaechen": [
+      {
+       "x": 0,
+       "y": 50,
+       "w": 17,
+       "h": 20.5
+      },
+      {
+       "x": 17.1,
+       "y": 60,
+       "w": 11.9,
+       "h": 9
+      }
+     ]
     },
     {
      "id": "z4",
      "name": "Bild an einem Haken",
-     "x": 25,
-     "y": 74,
-     "r": 11
+     "x": 87.5,
+     "y": 66.2,
+     "r": 12.5,
+     "flaechen": [
+      {
+       "x": 75,
+       "y": 55.5,
+       "w": 25,
+       "h": 21.5
+      }
+     ]
     },
     {
      "id": "z5",
      "name": "Leeres Töpfchen",
-     "x": 74,
-     "y": 76,
-     "r": 11
+     "x": 16.0,
+     "y": 83.0,
+     "r": 10.7,
+     "flaechen": [
+      {
+       "x": 5,
+       "y": 77,
+       "w": 22,
+       "h": 12
+      }
+     ]
     }
    ],
    "stoerer": [],
@@ -69,5 +115,5 @@
   "titel": "Durch die Erde",
   "text": "Der Mittelpunkt der Erde ist rund 6.370 Kilometer unter dir. Ein Loch dorthin kann niemand graben, denn innen ist es so heiß wie auf der Sonne. Das tiefste Bohrloch der Welt ist gut zwölf Kilometer tief."
  },
- "bildLoesung": "buecher/alice/bilder/aw01_01b_im-trockenen-laub.svg"
+ "bildLoesung": "buecher/alice/bilder/aw01_01b_im-trockenen-laub.webp"
 }
