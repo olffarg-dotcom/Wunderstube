@@ -604,6 +604,10 @@
   }
 
   // ---------- Buchseite ----------
+  // Ausschnitt des Titelbilds (0 = oben, 100 = unten), damit niemandem der Kopf fehlt; ohne Eintrag 30.
+  // Neues Buch: Buchseite auf klein, handy und tablet ansehen (tools/tester).
+  const BILD_HOEHE = { nautilus1: 67, goldkaefer: 36, brief: 42, schatzinsel: 2, cthulhu: 10, farbe: 57, 'tom-sawyer': 20, 'stolz-und-vorurteil': 26,
+    'auf-zwei-planeten': 38, blindsicht: 45, 'sherlock-holmes': 50, seewolf: 38, alice: 22, sturmhoehe: 45, 'hund-der-baskervilles': 25, frankenstein: 60, 'sinn-und-sinnlichkeit': 20 };
   let mehrOffen = false; // „Mehr“ bleibt offen, bis man es zuklappt
   function buchseite(id) {
     const w = Buecher.get(id); if (!w) return start();
@@ -622,7 +626,7 @@
         $('button', { 'aria-label': 'Zur Bibliothek', text: '←', onclick: zurueck }),
         $('span', { class: 'kopf-titel', text: 'Bibliothek' }),
         $('button', { 'aria-label': 'Einstellungen', class: 'zahnrad', text: '⚙', onclick: () => Menue.einstellungen(() => buchseite(id)) })),
-      bild ? $('div', { class: 'bs-bild', role: 'img', 'aria-label': '', style: `background-image:url('${bild}')` }) : null,
+      bild ? $('div', { class: 'bs-bild', role: 'img', 'aria-label': '', style: `background-image:url('${bild}');background-position-y:${BILD_HOEHE[id] ?? 30}%` }) : null,
       $('h1', { class: 'bs-titel', text: w.titel }),
       $('p', { class: 'bs-autor', text: [w.autor, w.jahr].filter(Boolean).join(' · ') }),
       w.genre ? $('p', { class: 'bs-genre', text: w.genre }) : null,
