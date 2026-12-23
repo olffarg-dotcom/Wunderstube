@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Durch den Schnee nach Hause",
  "buch": "Sturmhöhe (Emily Brontë)",
- "bild": "buecher/sturmhoehe/bilder/wh01_05_durch-den-schnee-nach-hause.svg",
+ "bild": "buecher/sturmhoehe/bilder/wh01_05_durch-den-schnee-nach-hause.webp",
  "szene": "Am Morgen will ich nur noch weg. Aber das Moor sieht aus wie ein weißes Meer! Alle Gruben sind bis zum Rand voll Schnee. Zum Glück stehen am Weg aufrechte Steine, mit weißem Kalk angestrichen. Nur ihre dunklen Spitzen schauen hier und da heraus. Heathcliff geht voran. „Mehr nach rechts!“, ruft er. „Jetzt nach links!“ Am Tor von Thrushcross Grange dreht er um. Ab hier muss ich allein gehen. Zweimal verlaufe ich mich zwischen den Bäumen, und einmal versinke ich bis zum Hals.",
  "sternzeit": null,
  "schritte": [
@@ -163,5 +163,5 @@
   "titel": "Steinmänner und Stangen",
   "text": "Auch heute markieren Menschen in den Bergen ihre Wege mit Steinhaufen oder hohen Stangen. Im Winter schauen sie aus dem Schnee. So findet man den Weg, auch wenn er zugeschneit ist."
  },
- "bildLoesung": "buecher/sturmhoehe/bilder/wh01_05b_frau-dean-erzaehlt.svg"
+ "bildLoesung": "buecher/sturmhoehe/bilder/wh01_05b_frau-dean-erzaehlt.webp"
 }

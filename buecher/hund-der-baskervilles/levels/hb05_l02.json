@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Laura Lyons",
  "buch": "Der Hund der Baskervilles (Arthur Conan Doyle)",
- "bild": "buecher/hund-der-baskervilles/bilder/hb05_02_laura-lyons.svg",
+ "bild": "buecher/hund-der-baskervilles/bilder/hb05_02_laura-lyons.webp",
  "szene": "Ich fahre zu Laura Lyons. Sie sitzt an ihrer Schreibmaschine und lächelt. „Kannten Sie Sir Charles?“, frage ich. „Er hat mir sehr geholfen.“ „Haben Sie ihm geschrieben?“ Sie wird rot vor Ärger. „Was geht Sie das an?“ „Haben Sie ihn an jenem Abend um ein Treffen gebeten?“ „Nein!“ Aber sie wird dabei weiß wie Papier. Ich weiß, was in dem Brief stand. Soll ich es ihr sagen? Sie hat große Angst, glaube ich. Vor wem nur?",
  "sternzeit": null,
  "schritte": [
@@ -86,5 +86,5 @@
   "titel": "Schreibmaschinen",
   "text": "Um 1889 waren sie noch neu und teuer. Viele Frauen konnten damit zum ersten Mal eigenes Geld in einem Büro verdienen. Der Buchstabensalat auf unserer Tastatur stammt aus dieser Zeit."
  },
- "bildLoesung": "buecher/hund-der-baskervilles/bilder/hb05_02b_noch-eine-spur.svg"
+ "bildLoesung": "buecher/hund-der-baskervilles/bilder/hb05_02b_noch-eine-spur.webp"
 }

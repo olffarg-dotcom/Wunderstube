@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Treffen in der Heide",
  "buch": "Sturmhöhe (Emily Brontë)",
- "bild": "buecher/sturmhoehe/bilder/wh09_01_treffen-in-der-heide.svg",
+ "bild": "buecher/sturmhoehe/bilder/wh09_01_treffen-in-der-heide.webp",
  "szene": "Linton schreibt immer wieder: „Lieber Onkel, darf ich Cathy im Freien treffen?“ Edgar ist sehr krank. Er denkt: Vielleicht ist es gut, wenn sie nicht allein bleibt. Also erlaubt er es. Doch Linton ist nicht am Treffpunkt. Er liegt weit oben in der Heide, kurz vor Wuthering Heights. Er ist so schwach, dass er kaum stehen kann. „Geht es dir besser?“, fragt Cathy. „Ja, ja, viel besser“, sagt er und schläft fast ein. Dann schreckt er hoch. „Ist das mein Vater? Sag ihm, ich war lustig! Und komm am Donnerstag wieder!“",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Schwindsucht",
   "text": "So nannte man früher die Tuberkulose, eine Krankheit der Lunge. Die Menschen wurden immer dünner und schwächer. Heute kann man sie mit Medikamenten heilen, wenn man sie früh erkennt. Damals gab es noch kein Mittel."
  },
- "bildLoesung": "buecher/sturmhoehe/bilder/wh09_01b_ist-das-mein-vater.svg"
+ "bildLoesung": "buecher/sturmhoehe/bilder/wh09_01b_ist-das-mein-vater.webp"
 }

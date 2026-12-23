@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Fünf Tage hinter Schloss und Riegel",
  "buch": "Sturmhöhe (Emily Brontë)",
- "bild": "buecher/sturmhoehe/bilder/wh09_03_fuenf-tage-hinter-schloss.svg",
+ "bild": "buecher/sturmhoehe/bilder/wh09_03_fuenf-tage-hinter-schloss.webp",
  "szene": "„Ich muss zu Papa! Er stirbt vielleicht!“, bittet Cathy. Sie kniet vor Heathcliff nieder. „Ich heirate Linton, wenn es sein muss. Aber lass mich heute heim!“ Er schaut weg. „Dein Vater soll denken, du bist weggelaufen“, sagt er. Am Morgen holt er sie ab. Mich sperrt er in Zillahs Kammer. Jeden Morgen bringt Hareton mir Essen, stumm wie ein Stein. Fünf Nächte und vier Tage! Dann geht die Tür auf, und Zillah steht da. „Sie leben! Im Dorf sagen alle, Sie sind im Moor versunken!“",
  "sternzeit": null,
  "schritte": [
@@ -107,5 +107,5 @@
   "titel": "Allein in einem Zimmer",
   "text": "Ohne Uhr verliert man schnell das Gefühl für die Zeit. Gefangene haben oft Striche an die Wand gemacht, einen für jeden Tag. Nelly zählte wohl die Mahlzeiten und die Nächte."
  },
- "bildLoesung": "buecher/sturmhoehe/bilder/wh09_03b_linton-auf-dem-sofa.svg"
+ "bildLoesung": "buecher/sturmhoehe/bilder/wh09_03b_linton-auf-dem-sofa.webp"
 }

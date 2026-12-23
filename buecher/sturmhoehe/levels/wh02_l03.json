@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Zwei Pferde",
  "buch": "Sturmhöhe (Emily Brontë)",
- "bild": "buecher/sturmhoehe/bilder/wh02_03_zwei-pferde.svg",
+ "bild": "buecher/sturmhoehe/bilder/wh02_03_zwei-pferde.webp",
  "szene": "Der Vater mag Heathcliff sehr, fast mehr als seinen eigenen Sohn. Cathy und Heathcliff sind bald beste Freunde. Aber Hindley hasst ihn. Auf dem Markt kauft der Vater zwei junge Pferde. Jeder Junge bekommt eins. Heathcliff nimmt das schönere. Doch bald hinkt es. Da geht er in den Stall zu Hindley. „Tausch mit mir!“, sagt er ruhig. „Meins lahmt.“ „Niemals!“, schreit Hindley. „Dann erzähle ich dem Vater, dass du mich dreimal gehauen hast.“ Ich stehe an der Tür und halte die Luft an.",
  "sternzeit": null,
  "schritte": [
@@ -86,5 +86,5 @@
   "titel": "Wenn ein Pferd lahmt",
   "text": "Lahmen heißt: Das Pferd hinkt, weil ihm ein Bein wehtut. Oft ist ein Stein im Huf oder ein Muskel gezerrt. Dann darf man es nicht reiten. Meist hilft Ruhe, manchmal muss der Tierarzt kommen."
  },
- "bildLoesung": "buecher/sturmhoehe/bilder/wh02_03b_allein-im-heu.svg"
+ "bildLoesung": "buecher/sturmhoehe/bilder/wh02_03b_allein-im-heu.webp"
 }

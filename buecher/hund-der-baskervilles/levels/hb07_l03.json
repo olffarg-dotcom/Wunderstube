@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Kaltes Feuer",
  "buch": "Der Hund der Baskervilles (Arthur Conan Doyle)",
- "bild": "buecher/hund-der-baskervilles/bilder/hb07_03_kaltes-feuer.svg",
+ "bild": "buecher/hund-der-baskervilles/bilder/hb07_03_kaltes-feuer.webp",
  "szene": "Der Hund liegt da, so groß wie eine kleine Löwin. Sein Maul leuchtet immer noch bläulich. Ich fasse es vorsichtig an. Jetzt leuchten auch meine Finger! „Phosphor“, sage ich. „Sehr schlau gemacht“, sagt Holmes und schnuppert. „Es riecht nach nichts. Sonst hätte es seine Nase gestört.“ Also kein Höllenhund, nur ein armes Tier, bemalt mit leuchtender Farbe. „Sie haben mir das Leben gerettet“, sagt Sir Henry. „Nachdem ich es in Gefahr gebracht habe“, sagt Holmes. „Verzeihen Sie mir.“",
  "sternzeit": null,
  "schritte": [
@@ -96,5 +96,5 @@
   "titel": "Leuchtfarbe",
   "text": "Phosphor leuchtet im Dunkeln, weil er mit der Luft reagiert. Er ist sehr giftig und kann brennen. Einen echten Hund hätte er verletzt. Deine Leuchtsterne im Kinderzimmer sind harmlos: Sie speichern nur Licht."
  },
- "bildLoesung": "buecher/hund-der-baskervilles/bilder/hb07_03b_die-verschlossene-tuer.svg"
+ "bildLoesung": "buecher/hund-der-baskervilles/bilder/hb07_03b_die-verschlossene-tuer.webp"
 }

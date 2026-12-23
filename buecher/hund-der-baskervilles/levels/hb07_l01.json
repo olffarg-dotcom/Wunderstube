@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Das Haus im Nebel",
  "buch": "Der Hund der Baskervilles (Arthur Conan Doyle)",
- "bild": "buecher/hund-der-baskervilles/bilder/hb07_01_das-haus-im-nebel.svg",
+ "bild": "buecher/hund-der-baskervilles/bilder/hb07_01_das-haus-im-nebel.webp",
  "szene": "Leise schleichen wir auf Zehenspitzen zum Haus Merripit. Hinter Felsen verstecken wir uns. Ich krieche bis ans Fenster. Sir Henry und Stapleton sitzen am Tisch. Aber wo ist die Frau? Stapleton steht auf, geht in den Garten und schließt eine kleine Hütte auf. Drinnen scharrt etwas. Dann schließt er wieder ab. „Seltsam“, flüstert Holmes. Da sehe ich, wovor er sich wirklich fürchtet: Nebel! Eine weiße Wand kriecht vom Moor auf uns zu. „Das ist das Einzige, was meinen Plan zerstören kann“, sagt Holmes.",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Wie Nebel entsteht",
   "text": "Kühlt feuchte Luft nachts ab, bilden sich winzige Wassertröpfchen, eine Wolke am Boden. Über nassen Wiesen und Mooren passiert das besonders oft. Morgens löst die Sonne sie wieder auf."
  },
- "bildLoesung": "buecher/hund-der-baskervilles/bilder/hb07_01b_ohr-am-boden.svg"
+ "bildLoesung": "buecher/hund-der-baskervilles/bilder/hb07_01b_ohr-am-boden.webp"
 }

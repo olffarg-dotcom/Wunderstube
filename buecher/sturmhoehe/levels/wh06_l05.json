@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Wem gehört Hareton?",
  "buch": "Sturmhöhe (Emily Brontë)",
- "bild": "buecher/sturmhoehe/bilder/wh06_05_wem-gehoert-hareton.svg",
+ "bild": "buecher/sturmhoehe/bilder/wh06_05_wem-gehoert-hareton.webp",
  "szene": "Ein halbes Jahr später stirbt auch Hindley. Er ist nur siebenundzwanzig geworden. Ich laufe nach Wuthering Heights, zu meinem kleinen Hareton. „Das Haus gehört ihm“, sage ich. „Irrtum“, sagt der Anwalt. „Hindley hat beim Kartenspiel immer verloren. Für jedes Spiel brauchte er Geld. Heathcliff hat es ihm geliehen. Dafür gehört ihm jetzt alles: das Haus, das Land, jeder Stein.“ Ich will Hareton mitnehmen. Da hebt Heathcliff den Jungen auf den Tisch. „Nun gehörst du mir“, sagt er. „Mal sehen, ob ein Baum so schief wächst wie der andere, wenn derselbe Wind ihn biegt.“",
  "sternzeit": null,
  "schritte": [
@@ -148,5 +148,5 @@
   "titel": "Schulden und Pfand",
   "text": "Wer Geld leiht, muss es zurückgeben. Als Sicherheit kann man etwas versprechen, zum Beispiel ein Haus. Das nennt man Hypothek. Zahlt man nicht zurück, kann man das Haus verlieren. Darum: niemals um Geld spielen, das man braucht."
  },
- "bildLoesung": "buecher/sturmhoehe/bilder/wh06_05b_der-schiefe-baum.svg"
+ "bildLoesung": "buecher/sturmhoehe/bilder/wh06_05b_der-schiefe-baum.webp"
 }

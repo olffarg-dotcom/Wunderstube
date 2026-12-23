@@ -5,7 +5,7 @@
  "level": 6,
  "titel": "Drei Grabsteine im Moor",
  "buch": "Sturmhöhe (Emily Brontë)",
- "bild": "buecher/sturmhoehe/bilder/wh11_06_drei-grabsteine-im-moor.svg",
+ "bild": "buecher/sturmhoehe/bilder/wh11_06_drei-grabsteine-im-moor.webp",
  "szene": "Nelly ist fertig. „Am Neujahrstag heiraten Cathy und Hareton“, sagt sie. „Dann ziehen wir nach Thrushcross Grange. Die Leute erzählen, Heathcliff und Catherine gehen im Moor spazieren. Ein kleiner Junge mit seinen Schafen hat geweint, weil er sie gesehen haben will. Aber ich glaube, die Toten ruhen.“ Draußen kommen zwei Schatten durch das Gatter. Es sind Cathy und Hareton. Sie bleiben stehen und schauen den Mond an. „Die zwei fürchten sich vor nichts mehr“, brumme ich und schleiche durch die Küche hinaus.",
  "sternzeit": null,
  "schritte": [
@@ -167,5 +167,5 @@
   "titel": "Emily Brontë",
   "text": "Sie lebte von 1818 bis 1848 in einem Pfarrhaus am Moor. Mit ihren Schwestern Charlotte und Anne erfand sie schon als Kind Geschichten. „Wuthering Heights“ ist ihr einziger Roman. Er erschien 1847 unter dem Männernamen Ellis Bell."
  },
- "bildLoesung": "buecher/sturmhoehe/bilder/wh11_06b_cathy-und-hareton-im-mondlicht.svg"
+ "bildLoesung": "buecher/sturmhoehe/bilder/wh11_06b_cathy-und-hareton-im-mondlicht.webp"
 }

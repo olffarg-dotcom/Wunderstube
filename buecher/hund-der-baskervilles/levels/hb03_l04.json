@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Gehen Sie zurück!",
  "buch": "Der Hund der Baskervilles (Arthur Conan Doyle)",
- "bild": "buecher/hund-der-baskervilles/bilder/hb03_04_gehen-sie-zurueck.svg",
+ "bild": "buecher/hund-der-baskervilles/bilder/hb03_04_gehen-sie-zurueck.webp",
  "szene": "Stapleton ist noch hinter seinem Falter her. Da kommt eine Frau den Weg entlang, groß, schön und dunkelhaarig. Ich ziehe den Hut. „Gehen Sie zurück!“, sagt sie, bevor ich ein Wort sagen kann. „Fahren Sie sofort nach London!“ „Warum denn?“ „Das darf ich nicht erklären. Aber es ist zu Ihrem Besten. Setzen Sie nie wieder einen Fuß ins Moor!“ Sie stampft ungeduldig auf. „Still, mein Bruder kommt! Kein Wort davon!“ Sie hält mich für Sir Henry! Da muss ich etwas klarstellen.",
  "sternzeit": null,
  "schritte": [
@@ -86,5 +86,5 @@
   "titel": "Verwechslungen",
   "text": "Fräulein Stapleton hat Sir Henry noch nie gesehen. Sie trifft einen fremden Herrn beim Haus und zieht den falschen Schluss. Das passiert schnell. Darum fragt ein guter Detektiv immer nach dem Namen."
  },
- "bildLoesung": "buecher/hund-der-baskervilles/bilder/hb03_04b_zwischen-den-felsen.svg"
+ "bildLoesung": "buecher/hund-der-baskervilles/bilder/hb03_04b_zwischen-den-felsen.webp"
 }

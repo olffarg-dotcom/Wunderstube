@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Isabellas Brief",
  "buch": "Sturmhöhe (Emily Brontë)",
- "bild": "buecher/sturmhoehe/bilder/wh05_05_isabellas-brief.svg",
+ "bild": "buecher/sturmhoehe/bilder/wh05_05_isabellas-brief.webp",
  "szene": "Auf dem Weg zum Doktor finde ich etwas Weißes am Gartenhaken: Fanny, Isabellas Hündchen! Jemand hat es dort festgebunden. Ich mache es los. Am Morgen ist Isabella weg, fort mit Heathcliff. Zwei Monate später bekomme ich ihren Brief. „Liebe Nelly! Ich bin in Wuthering Heights. Niemand hat mich begrüßt. Hindley zeigte mir eine Pistole und sagte, ich soll meine Tür abschließen. Josef brachte mich in eine Kammer voller Säcke. Ich warf meinen Teller hin und weinte auf der Treppe. Ist Heathcliff ein Mensch? Bitte komm! Aber sag Edgar nichts.“",
  "sternzeit": null,
  "schritte": [
@@ -156,5 +156,5 @@
   "titel": "Ein Brief unterwegs",
   "text": "Um 1784 brachten Boten und Postkutschen die Briefe. Umschläge benutzte man selten. Man faltete das Blatt und klebte es mit Siegelwachs zu. Bezahlt hat meist, wer den Brief bekam."
  },
- "bildLoesung": "buecher/sturmhoehe/bilder/wh05_05b_goldene-krokusse.svg"
+ "bildLoesung": "buecher/sturmhoehe/bilder/wh05_05b_goldene-krokusse.webp"
 }

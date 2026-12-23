@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Warum zwei Stiefel?",
  "buch": "Der Hund der Baskervilles (Arthur Conan Doyle)",
- "bild": "buecher/hund-der-baskervilles/bilder/hb08_02_warum-zwei-stiefel.svg",
+ "bild": "buecher/hund-der-baskervilles/bilder/hb08_02_warum-zwei-stiefel.webp",
  "szene": "„Und der Stiefel?“, frage ich. „Der war mein bester Beweis“, sagt Holmes. „Ein Geisterhund braucht keinen Schuh. Ein echter Hund aber braucht den Geruch! Zuerst bekam Stapleton einen neuen Stiefel. Nie getragen, also nutzlos. Darum musste ein alter her. Je dümmer ein Diebstahl aussieht, desto genauer muss man hinschauen!“ „Und Sie wussten auch schon von der Frau?“ „Ja. Der geklebte Brief roch ganz leicht nach Jasmin. Ein Detektiv sollte fünfundsiebzig Düfte kennen. Also dachte ich an eine Dame. So kam ich früh auf die Stapletons.“",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Düfte erkennen",
   "text": "Fünfundsiebzig Düfte schafft kaum jemand ohne Übung. Übe es selbst: Verbinde dir die Augen und lass jemanden dir Zimt, Zitrone, Seife oder Minze reichen. Wie viele erkennst du?"
  },
- "bildLoesung": "buecher/hund-der-baskervilles/bilder/hb08_02b_ein-duft-nach-jasmin.svg"
+ "bildLoesung": "buecher/hund-der-baskervilles/bilder/hb08_02b_ein-duft-nach-jasmin.webp"
 }

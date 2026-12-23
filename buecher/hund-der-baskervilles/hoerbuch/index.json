@@ -1,0 +1,512 @@
+{
+"hb01_l01_szene.m4a": {
+"hash": "1fe71029fa68",
+"sek": 31.9,
+"gleichklang": true
+},
+"hb01_l01_aufloesung.m4a": {
+"hash": "7465a3f9cde7",
+"sek": 20.1,
+"gleichklang": true
+},
+"hb01_l01_notiz.m4a": {
+"hash": "23db118cce41",
+"sek": 13.9,
+"gleichklang": true
+},
+"hb01_l02_szene.m4a": {
+"hash": "aedb0bcfe7a5",
+"sek": 35.0,
+"gleichklang": true
+},
+"hb01_l02_aufloesung.m4a": {
+"hash": "0bf8f8e4039f",
+"sek": 21.1,
+"gleichklang": true
+},
+"hb01_l02_notiz.m4a": {
+"hash": "51ea1bb10383",
+"sek": 14.1,
+"gleichklang": true
+},
+"hb01_l03_szene.m4a": {
+"hash": "48c848341d43",
+"sek": 34.5,
+"gleichklang": true
+},
+"hb01_l03_aufloesung.m4a": {
+"hash": "3c1640641ae0",
+"sek": 18.4,
+"gleichklang": true
+},
+"hb01_l03_notiz.m4a": {
+"hash": "6dab6fae0de7",
+"sek": 12.2,
+"gleichklang": true
+},
+"hb01_l04_szene.m4a": {
+"hash": "0cf2e92834b1",
+"sek": 33.8,
+"gleichklang": true
+},
+"hb01_l04_aufloesung.m4a": {
+"hash": "7357b8c84ce2",
+"sek": 21.3,
+"gleichklang": true
+},
+"hb01_l04_notiz.m4a": {
+"hash": "beea0847b27b",
+"sek": 12.7,
+"gleichklang": true
+},
+"hb02_l01_szene.m4a": {
+"hash": "e52f0fc8c406",
+"sek": 32.3,
+"gleichklang": true
+},
+"hb02_l01_aufloesung.m4a": {
+"hash": "3facd6d3c277",
+"sek": 19.4,
+"gleichklang": true
+},
+"hb02_l01_notiz.m4a": {
+"hash": "b9b467b0af89",
+"sek": 13.1,
+"gleichklang": true
+},
+"hb02_l02_szene.m4a": {
+"hash": "2487376857a9",
+"sek": 31.8,
+"gleichklang": true
+},
+"hb02_l02_aufloesung.m4a": {
+"hash": "4af93f17684e",
+"sek": 18.4,
+"gleichklang": true
+},
+"hb02_l02_notiz.m4a": {
+"hash": "6102e227816b",
+"sek": 12.7,
+"gleichklang": true
+},
+"hb02_l03_szene.m4a": {
+"hash": "e1a733b3807b",
+"sek": 32.2,
+"gleichklang": true
+},
+"hb02_l03_aufloesung.m4a": {
+"hash": "7ca8371827bb",
+"sek": 21.2,
+"gleichklang": true
+},
+"hb02_l03_notiz.m4a": {
+"hash": "88a35dd72f7c",
+"sek": 13.6,
+"gleichklang": true
+},
+"hb02_l04_szene.m4a": {
+"hash": "7042988544ba",
+"sek": 29.8,
+"gleichklang": true
+},
+"hb02_l04_aufloesung.m4a": {
+"hash": "4eed4260fd17",
+"sek": 20.6,
+"gleichklang": true
+},
+"hb02_l04_notiz.m4a": {
+"hash": "31924f5ad35b",
+"sek": 13.6,
+"gleichklang": true
+},
+"hb03_l01_szene.m4a": {
+"hash": "cea9ed0c8a56",
+"sek": 35.4,
+"gleichklang": true
+},
+"hb03_l01_aufloesung.m4a": {
+"hash": "5658e60f9774",
+"sek": 21.0,
+"gleichklang": true
+},
+"hb03_l01_notiz.m4a": {
+"hash": "8b913a54caeb",
+"sek": 12.9,
+"gleichklang": true
+},
+"hb03_l02_szene.m4a": {
+"hash": "fe3abd03f794",
+"sek": 37.5,
+"gleichklang": true
+},
+"hb03_l02_aufloesung.m4a": {
+"hash": "b050123e7b38",
+"sek": 21.2,
+"gleichklang": true
+},
+"hb03_l02_notiz.m4a": {
+"hash": "9d05d8fafdd4",
+"sek": 14.6,
+"gleichklang": true
+},
+"hb03_l03_szene.m4a": {
+"hash": "6e67036d259d",
+"sek": 34.5,
+"gleichklang": true
+},
+"hb03_l03_aufloesung.m4a": {
+"hash": "f8d5b96093b7",
+"sek": 19.0,
+"gleichklang": true
+},
+"hb03_l03_notiz.m4a": {
+"hash": "73338b152453",
+"sek": 10.3,
+"gleichklang": true
+},
+"hb03_l04_szene.m4a": {
+"hash": "d42e4a6d0c34",
+"sek": 29.6,
+"gleichklang": true
+},
+"hb03_l04_aufloesung.m4a": {
+"hash": "f0afcf162801",
+"sek": 18.2,
+"gleichklang": true
+},
+"hb03_l04_notiz.m4a": {
+"hash": "147eba1bce70",
+"sek": 12.7,
+"gleichklang": true
+},
+"hb03_l05_szene.m4a": {
+"hash": "ff4509442ff5",
+"sek": 34.7,
+"gleichklang": true
+},
+"hb03_l05_aufloesung.m4a": {
+"hash": "1efb2ee03e12",
+"sek": 18.7,
+"gleichklang": true
+},
+"hb03_l05_notiz.m4a": {
+"hash": "d44127d32645",
+"sek": 12.1,
+"gleichklang": true
+},
+"hb04_l01_szene.m4a": {
+"hash": "d7038d926f96",
+"sek": 28.6,
+"gleichklang": true
+},
+"hb04_l01_aufloesung.m4a": {
+"hash": "2d711752df7c",
+"sek": 19.2,
+"gleichklang": true
+},
+"hb04_l01_notiz.m4a": {
+"hash": "d0771db43e7d",
+"sek": 12.7,
+"gleichklang": true
+},
+"hb04_l02_szene.m4a": {
+"hash": "5aca30d00a87",
+"sek": 30.5,
+"gleichklang": true
+},
+"hb04_l02_aufloesung.m4a": {
+"hash": "e34730d22e95",
+"sek": 19.1,
+"gleichklang": true
+},
+"hb04_l02_notiz.m4a": {
+"hash": "8f01bac4d926",
+"sek": 13.6,
+"gleichklang": true
+},
+"hb04_l03_szene.m4a": {
+"hash": "1efadbd254e0",
+"sek": 30.0,
+"gleichklang": true
+},
+"hb04_l03_aufloesung.m4a": {
+"hash": "f599885a53df",
+"sek": 21.0,
+"gleichklang": true
+},
+"hb04_l03_notiz.m4a": {
+"hash": "b7e708296438",
+"sek": 10.5,
+"gleichklang": true
+},
+"hb04_l04_szene.m4a": {
+"hash": "3c3f22779a04",
+"sek": 30.3,
+"gleichklang": true
+},
+"hb04_l04_aufloesung.m4a": {
+"hash": "aecbeea470d0",
+"sek": 19.8,
+"gleichklang": true
+},
+"hb04_l04_notiz.m4a": {
+"hash": "664375a0d8eb",
+"sek": 13.0,
+"gleichklang": true
+},
+"hb04_l05_szene.m4a": {
+"hash": "58b79a0f4915",
+"sek": 34.7,
+"gleichklang": true
+},
+"hb04_l05_aufloesung.m4a": {
+"hash": "461e84f71f80",
+"sek": 18.5,
+"gleichklang": true
+},
+"hb04_l05_notiz.m4a": {
+"hash": "1fae4967d385",
+"sek": 12.5,
+"gleichklang": true
+},
+"hb05_l01_szene.m4a": {
+"hash": "1efb90fcacd1",
+"sek": 31.4,
+"gleichklang": true
+},
+"hb05_l01_aufloesung.m4a": {
+"hash": "ef1e1b1ceb05",
+"sek": 20.0,
+"gleichklang": true
+},
+"hb05_l01_notiz.m4a": {
+"hash": "0490e654b069",
+"sek": 11.6,
+"gleichklang": true
+},
+"hb05_l02_szene.m4a": {
+"hash": "93b6e365b0f6",
+"sek": 26.2,
+"gleichklang": true
+},
+"hb05_l02_aufloesung.m4a": {
+"hash": "3e5fe75d9796",
+"sek": 19.3,
+"gleichklang": true
+},
+"hb05_l02_notiz.m4a": {
+"hash": "266390b05c07",
+"sek": 12.1,
+"gleichklang": true
+},
+"hb05_l03_szene.m4a": {
+"hash": "8b4edb22d12f",
+"sek": 30.6,
+"gleichklang": true
+},
+"hb05_l03_aufloesung.m4a": {
+"hash": "18ce5d853d3d",
+"sek": 17.6,
+"gleichklang": true
+},
+"hb05_l03_notiz.m4a": {
+"hash": "6276deec47c9",
+"sek": 13.9,
+"gleichklang": true
+},
+"hb05_l04_szene.m4a": {
+"hash": "ef9a614f72ef",
+"sek": 36.7,
+"gleichklang": true
+},
+"hb05_l04_aufloesung.m4a": {
+"hash": "70b113e256e3",
+"sek": 16.5,
+"gleichklang": true
+},
+"hb05_l04_notiz.m4a": {
+"hash": "2a860c106469",
+"sek": 13.1,
+"gleichklang": true
+},
+"hb06_l01_szene.m4a": {
+"hash": "626aab45d3c7",
+"sek": 30.9,
+"gleichklang": true
+},
+"hb06_l01_aufloesung.m4a": {
+"hash": "30c919842747",
+"sek": 19.8,
+"gleichklang": true
+},
+"hb06_l01_notiz.m4a": {
+"hash": "e93467795f39",
+"sek": 13.0,
+"gleichklang": true
+},
+"hb06_l02_szene.m4a": {
+"hash": "97e955cf23f1",
+"sek": 34.0,
+"gleichklang": true
+},
+"hb06_l02_aufloesung.m4a": {
+"hash": "a43239d73914",
+"sek": 19.5,
+"gleichklang": true
+},
+"hb06_l02_notiz.m4a": {
+"hash": "94409fdf8202",
+"sek": 12.7,
+"gleichklang": true
+},
+"hb06_l03_szene.m4a": {
+"hash": "13ee01f25563",
+"sek": 30.1,
+"gleichklang": true
+},
+"hb06_l03_aufloesung.m4a": {
+"hash": "d9b60bddd134",
+"sek": 18.9,
+"gleichklang": true
+},
+"hb06_l03_notiz.m4a": {
+"hash": "fc44ebe44e08",
+"sek": 11.9,
+"gleichklang": true
+},
+"hb06_l04_szene.m4a": {
+"hash": "1551aa01ee48",
+"sek": 31.5,
+"gleichklang": true
+},
+"hb06_l04_aufloesung.m4a": {
+"hash": "063e0e3a9334",
+"sek": 19.0,
+"gleichklang": true
+},
+"hb06_l04_notiz.m4a": {
+"hash": "050fd317e91c",
+"sek": 12.6,
+"gleichklang": true
+},
+"hb06_l05_szene.m4a": {
+"hash": "564ebc4f464f",
+"sek": 32.0,
+"gleichklang": true
+},
+"hb06_l05_aufloesung.m4a": {
+"hash": "ed8aec364417",
+"sek": 20.8,
+"gleichklang": true
+},
+"hb06_l05_notiz.m4a": {
+"hash": "307eafd22767",
+"sek": 13.2,
+"gleichklang": true
+},
+"hb07_l01_szene.m4a": {
+"hash": "48f6c9a3e860",
+"sek": 31.4,
+"gleichklang": true
+},
+"hb07_l01_aufloesung.m4a": {
+"hash": "e52ec09e5226",
+"sek": 20.6,
+"gleichklang": true
+},
+"hb07_l01_notiz.m4a": {
+"hash": "5e98118a3ee2",
+"sek": 13.0,
+"gleichklang": true
+},
+"hb07_l02_szene.m4a": {
+"hash": "be9556073e81",
+"sek": 29.8,
+"gleichklang": true
+},
+"hb07_l02_aufloesung.m4a": {
+"hash": "ed8e8d56383a",
+"sek": 20.2,
+"gleichklang": true
+},
+"hb07_l02_notiz.m4a": {
+"hash": "fef5e3fb40d7",
+"sek": 13.7,
+"gleichklang": true
+},
+"hb07_l03_szene.m4a": {
+"hash": "9ee6056afa93",
+"sek": 30.3,
+"gleichklang": true
+},
+"hb07_l03_aufloesung.m4a": {
+"hash": "dd9475d23a8b",
+"sek": 19.0,
+"gleichklang": true
+},
+"hb07_l03_notiz.m4a": {
+"hash": "b728c41cd403",
+"sek": 9.5,
+"gleichklang": true
+},
+"hb07_l04_szene.m4a": {
+"hash": "02f657442439",
+"sek": 35.9,
+"gleichklang": true
+},
+"hb07_l04_aufloesung.m4a": {
+"hash": "8b258b1ae9dd",
+"sek": 18.4,
+"gleichklang": true
+},
+"hb07_l04_notiz.m4a": {
+"hash": "14e7850a8d56",
+"sek": 11.8,
+"gleichklang": true
+},
+"hb08_l01_szene.m4a": {
+"hash": "ff3e502d3f76",
+"sek": 33.0,
+"gleichklang": true
+},
+"hb08_l01_aufloesung.m4a": {
+"hash": "bf4abe4b4547",
+"sek": 18.3,
+"gleichklang": true
+},
+"hb08_l01_notiz.m4a": {
+"hash": "63a536247b12",
+"sek": 10.1,
+"gleichklang": true
+},
+"hb08_l02_szene.m4a": {
+"hash": "c5c80249c6bd",
+"sek": 32.1,
+"gleichklang": true
+},
+"hb08_l02_aufloesung.m4a": {
+"hash": "f96e9f9523ca",
+"sek": 17.4,
+"gleichklang": true
+},
+"hb08_l02_notiz.m4a": {
+"hash": "6dc11b63da3c",
+"sek": 12.9,
+"gleichklang": true
+},
+"hb08_l03_szene.m4a": {
+"hash": "eef2d94677f0",
+"sek": 35.8,
+"gleichklang": true
+},
+"hb08_l03_aufloesung.m4a": {
+"hash": "a98295254a90",
+"sek": 16.2,
+"gleichklang": true
+},
+"hb08_l03_notiz.m4a": {
+"hash": "783be965c7de",
+"sek": 15.0,
+"gleichklang": true
+}
+}

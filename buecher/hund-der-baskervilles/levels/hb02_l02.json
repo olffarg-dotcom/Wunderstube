@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Der Mann mit dem Bart",
  "buch": "Der Hund der Baskervilles (Arthur Conan Doyle)",
- "bild": "buecher/hund-der-baskervilles/bilder/hb02_02_der-mann-mit-dem-bart.svg",
+ "bild": "buecher/hund-der-baskervilles/bilder/hb02_02_der-mann-mit-dem-bart.webp",
  "szene": "Kaum sind Sir Henry und Mortimer aus der Tür, springt Holmes auf. „Hut und Schuhe, Watson! Schnell!“ Wir folgen den beiden durch die volle Straße, immer hundert Schritte hinter ihnen. Sie bleiben vor einem Schaufenster stehen. Da sehe ich eine Kutsche, die ganz langsam mitfährt und auch anhält. „Das ist unser Mann!“, ruft Holmes. Hinter dem Fenster der Kutsche sehe ich einen dicken schwarzen Bart und zwei stechende Augen. Der Mann bemerkt uns. Er schreit dem Kutscher etwas zu, und schon rasen sie davon!",
  "sternzeit": null,
  "schritte": [
@@ -88,5 +88,5 @@
   "titel": "Taxis mit Pferd",
   "text": "In London fuhren damals Tausende kleiner Mietkutschen. Bei einer Sorte saß der Kutscher hinten oben. Durch eine Klappe im Dach konnte man ihm zurufen, wohin er fahren soll. Jede Kutsche hatte eine Nummer."
  },
- "bildLoesung": "buecher/hund-der-baskervilles/bilder/hb02_02b_holmes-rennt.svg"
+ "bildLoesung": "buecher/hund-der-baskervilles/bilder/hb02_02b_holmes-rennt.webp"
 }

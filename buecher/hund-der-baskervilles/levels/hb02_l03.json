@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Erst neu, dann alt",
  "buch": "Der Hund der Baskervilles (Arthur Conan Doyle)",
- "bild": "buecher/hund-der-baskervilles/bilder/hb02_03_erst-neu-dann-alt.svg",
+ "bild": "buecher/hund-der-baskervilles/bilder/hb02_03_erst-neu-dann-alt.webp",
  "szene": "Im Hotel steht Sir Henry auf der Treppe, rot vor Zorn, einen staubigen Stiefel in der Hand. „Hier klaut mir jemand die Schuhe!“, ruft er. „Gestern stellte ich meine neuen braunen Stiefel vor die Tür. Heute früh war nur noch einer da. Ich hatte sie nicht ein einziges Mal an!“ „Und jetzt ist der braune wieder da?“, fragt Holmes. „Nein! Jetzt fehlt auch noch ein alter schwarzer!“ Alle lachen ein bisschen. Nur Holmes nicht. „Das ist sehr merkwürdig“, sagt er leise. Nach dem Essen liegt der neue braune Stiefel plötzlich unter dem Schrank.",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Hunde und Gerüche",
   "text": "Hunde riechen viel besser als wir. In ihrer Nase sitzen über hundert Millionen Riechzellen, bei uns nur zehn bis dreißig. Ein getragener Schuh ist für sie so deutlich wie für uns ein Foto."
  },
- "bildLoesung": "buecher/hund-der-baskervilles/bilder/hb02_03b_unter-dem-schrank.svg"
+ "bildLoesung": "buecher/hund-der-baskervilles/bilder/hb02_03b_unter-dem-schrank.webp"
 }

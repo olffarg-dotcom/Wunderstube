@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Der Weg durch das Moor",
  "buch": "Der Hund der Baskervilles (Arthur Conan Doyle)",
- "bild": "buecher/hund-der-baskervilles/bilder/hb07_04_der-weg-durch-das-moor.svg",
+ "bild": "buecher/hund-der-baskervilles/bilder/hb07_04_der-weg-durch-das-moor.webp",
  "szene": "Im Zimmer hängen lauter Glaskästen voller Falter. In der Mitte steht ein Holzpfosten, und daran ist jemand mit Tüchern festgebunden: Frau Stapleton! Wir machen sie los. „Ist Sir Henry in Sicherheit?“, fragt sie zuerst. Dann bricht sie in Tränen aus. „Ich habe mitgelogen, weil ich hoffte, dass er mich liebt. Aber morden wollte ich nicht helfen. Darum hat er mich angebunden.“ „Wo ist er?“ „Mitten im Moor ist eine Insel mit einem alten Bergwerk. Dort versteckte er den Hund. Wir haben Stäbe in den Boden gesteckt, die den Weg zeigen. Aber in diesem Nebel sieht er sie nie!“",
  "sternzeit": null,
  "schritte": [
@@ -163,5 +163,5 @@
   "titel": "Zinn aus dem Moor",
   "text": "Im Dartmoor wurde schon im Mittelalter Zinn abgebaut. Man brauchte es für Geschirr und, mit Kupfer gemischt, für Bronze. Im Moor stehen noch viele Ruinen alter Bergwerke."
  },
- "bildLoesung": "buecher/hund-der-baskervilles/bilder/hb07_04b_holmes-und-der-stiefel.svg"
+ "bildLoesung": "buecher/hund-der-baskervilles/bilder/hb07_04b_holmes-und-der-stiefel.webp"
 }

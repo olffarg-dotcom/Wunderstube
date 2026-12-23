@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Bücher im Feuer",
  "buch": "Sturmhöhe (Emily Brontë)",
- "bild": "buecher/sturmhoehe/bilder/wh10_05_buecher-im-feuer.svg",
+ "bild": "buecher/sturmhoehe/bilder/wh10_05_buecher-im-feuer.webp",
  "szene": "„Hareton hat auch Bücher versteckt“, sagt Cathy. „Wie eine Elster, die silberne Löffel stiehlt!“ Hareton wird dunkelrot. „Er will nur etwas lernen“, sage ich. „Ja, und wie er liest! Voller Fehler! Ich habe zugehört, wie er im Wörterbuch suchte und schimpfte, weil er es nicht lesen konnte.“ Sie lacht. Hareton geht hinaus. Er kommt mit einem Arm voll Bücher zurück und wirft sie ihr in den Schoß. „Da! Ich will sie nie wieder sehen!“ Sie schlägt eins auf und macht sein Stottern nach. Da wirft er alle Bücher ins Feuer.",
  "sternzeit": null,
  "schritte": [
@@ -156,5 +156,5 @@
   "titel": "Elstern",
   "text": "Man sagt, sie stehlen glitzernde Dinge. Forscher haben das geprüft: Elstern mieden in Versuchen glänzende Gegenstände sogar eher. Sie sind aber sehr klug. Manche erkennen sich selbst im Spiegel."
  },
- "bildLoesung": "buecher/sturmhoehe/bilder/wh10_05b_heathcliff-schaut-hareton-nach.svg"
+ "bildLoesung": "buecher/sturmhoehe/bilder/wh10_05b_heathcliff-schaut-hareton-nach.webp"
 }

@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Das letzte Wiedersehen",
  "buch": "Sturmhöhe (Emily Brontë)",
- "bild": "buecher/sturmhoehe/bilder/wh06_02_das-letzte-wiedersehen.svg",
+ "bild": "buecher/sturmhoehe/bilder/wh06_02_das-letzte-wiedersehen.webp",
  "szene": "Es ist Sonntag. Alle anderen sind in der Kirche. Catherine sitzt in einem weißen Kleid am offenen Fenster. Man hört die Glocken von Gimmerton und das Plätschern des Baches. „Hier ist ein Brief für dich“, sage ich leise. Sie versteht mich kaum. Aber bei dem Namen Heathcliff hebt sie den Kopf. Da knurrt draußen der Hund und wird sofort wieder still. Schritte im Flur! Er hat die offene Tür gefunden. Mit drei Schritten ist er bei ihr und hält sie fest in den Armen.",
  "sternzeit": null,
  "schritte": [
@@ -42,5 +42,5 @@
   "titel": "Glocken über dem Moor",
   "text": "Wie weit man Glocken hört, hängt vom Wetter ab. Wind trägt den Schall in seine Richtung mit. An stillen Abenden klingt alles weiter. Darum sagen manche: Hört man die ferne Bahn oder Glocke, ändert sich der Wind."
  },
- "bildLoesung": "buecher/sturmhoehe/bilder/wh06_02b_die-leute-kommen-heim.svg"
+ "bildLoesung": "buecher/sturmhoehe/bilder/wh06_02b_die-leute-kommen-heim.webp"
 }

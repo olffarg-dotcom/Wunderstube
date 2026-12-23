@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Der vergessene Stock",
  "buch": "Der Hund der Baskervilles (Arthur Conan Doyle)",
- "bild": "buecher/hund-der-baskervilles/bilder/hb01_01_der-vergessene-stock.svg",
+ "bild": "buecher/hund-der-baskervilles/bilder/hb01_01_der-vergessene-stock.webp",
  "szene": "Gestern Abend war jemand hier, als wir nicht zu Hause waren. Er hat seinen Spazierstock vergessen. Ich, Doktor Watson, schaue ihn genau an. Er ist dick und schwer. Auf einem Silberband steht: „Für James Mortimer, von seinen Freunden vom C.C.H.“ Darunter die Jahreszahl 1884. Unten ist die Spitze aus Eisen ganz abgewetzt. In der Mitte sind viele kleine Zahnabdrücke. „Nun, Watson, was sagt Ihnen der Stock?“, fragt Holmes. Er sitzt mit dem Rücken zu mir! Er sieht mich in der blanken Kaffeekanne.",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Beobachten wie Holmes",
   "text": "Nimm einen alten Schuh von dir. Wo ist die Sohle abgelaufen, wo ist Farbe oder Erde? Jeder Gegenstand erzählt, was mit ihm passiert ist. Sherlock Holmes nennt das: beobachten und schließen."
  },
- "bildLoesung": "buecher/hund-der-baskervilles/bilder/hb01_01b_ein-spaniel-vor-der-tuer.svg"
+ "bildLoesung": "buecher/hund-der-baskervilles/bilder/hb01_01b_ein-spaniel-vor-der-tuer.webp"
 }

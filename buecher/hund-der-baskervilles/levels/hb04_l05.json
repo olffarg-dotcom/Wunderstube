@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Der Mann auf dem Felsen",
  "buch": "Der Hund der Baskervilles (Arthur Conan Doyle)",
- "bild": "buecher/hund-der-baskervilles/bilder/hb04_05_der-mann-auf-dem-felsen.svg",
+ "bild": "buecher/hund-der-baskervilles/bilder/hb04_05_der-mann-auf-dem-felsen.webp",
  "szene": "Wir klettern zwischen den Steinen hindurch. Da, hinter einem Felsen flackert eine Kerze! Plötzlich heult es über das Moor, lang und tief, ganz ohne Richtung. Sir Henry packt meinen Arm. „Das ist der Hund, Watson!“ Seine Hand ist eiskalt. Aber er geht weiter. Ein wildes Gesicht taucht über dem Felsen auf: Selden! Er wirft einen Stein und rennt davon. Wir rennen auch, aber er ist zu schnell. Da sehe ich etwas Seltsames. Auf dem höchsten Felsen, genau vor dem Mond, steht ein Mann. Er ist groß und schlank, mit verschränkten Armen. Das ist nicht Selden!",
  "sternzeit": null,
  "schritte": [
@@ -163,5 +163,5 @@
   "titel": "Schatten vor dem Mond",
   "text": "Steht jemand vor einem hellen Hintergrund, sieht man nur den Umriss. Man nennt das Silhouette. Größe und Haltung erkennt man gut, das Gesicht gar nicht. Genau das macht es so geheimnisvoll."
  },
- "bildLoesung": "buecher/hund-der-baskervilles/bilder/hb04_05b_selden-flieht.svg"
+ "bildLoesung": "buecher/hund-der-baskervilles/bilder/hb04_05b_selden-flieht.webp"
 }

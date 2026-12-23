@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Der blasse Vetter",
  "buch": "Sturmhöhe (Emily Brontë)",
- "bild": "buecher/sturmhoehe/bilder/wh07_04_der-blasse-vetter.svg",
+ "bild": "buecher/sturmhoehe/bilder/wh07_04_der-blasse-vetter.webp",
  "szene": "Isabella ist gestorben. Edgar bringt ihren Sohn Linton mit nach Hause. Cathy hüpft vor Freude durch den Park. „Er ist nur ein halbes Jahr jünger als ich! Ich habe seine Locke in einer Glasdose!“ Dann hält die Kutsche. Linton schläft, dick eingepackt in einen warmen Mantel. Er ist blass und zart und sehr müde. „Ich will ins Bett“, jammert er. Beim Tee weint er. „Ich kann nicht auf dem Stuhl sitzen!“ Er darf aufs Sofa. Cathy setzt sich zu ihm, streichelt seine Locken und reicht ihm Tee aus ihrer Untertasse, wie einem Baby.",
  "sternzeit": null,
  "schritte": [
@@ -16,37 +16,95 @@
     {
      "id": "z1",
      "name": "Sofa",
-     "x": 26,
-     "y": 24,
-     "r": 11
+     "x": 9.5,
+     "y": 65.5,
+     "r": 7.9,
+     "flaechen": [
+      {
+       "x": 0,
+       "y": 61,
+       "w": 19,
+       "h": 8.9
+      },
+      {
+       "x": 14,
+       "y": 70,
+       "w": 38,
+       "h": 27
+      },
+      {
+       "x": 36,
+       "y": 41,
+       "w": 14,
+       "h": 4.9
+      }
+     ]
     },
     {
      "id": "z2",
      "name": "Untertasse",
-     "x": 72,
-     "y": 30,
-     "r": 11
+     "x": 44.5,
+     "y": 49.5,
+     "r": 6.2,
+     "flaechen": [
+      {
+       "x": 37,
+       "y": 46,
+       "w": 15,
+       "h": 7
+      }
+     ]
     },
     {
      "id": "z3",
      "name": "Warmer Mantel",
-     "x": 47,
-     "y": 50,
-     "r": 11
+     "x": 79.0,
+     "y": 84.0,
+     "r": 11.0,
+     "flaechen": [
+      {
+       "x": 68,
+       "y": 76,
+       "w": 22,
+       "h": 16
+      },
+      {
+       "x": 77,
+       "y": 59,
+       "w": 20,
+       "h": 10
+      }
+     ]
     },
     {
      "id": "z4",
      "name": "Mütze",
-     "x": 25,
-     "y": 74,
-     "r": 11
+     "x": 86.0,
+     "y": 72.5,
+     "r": 6.0,
+     "flaechen": [
+      {
+       "x": 78,
+       "y": 69.1,
+       "w": 16,
+       "h": 6.8
+      }
+     ]
     },
     {
      "id": "z5",
-     "name": "Teekanne†",
-     "x": 74,
-     "y": 76,
-     "r": 11
+     "name": "Teekanne",
+     "x": 6.8,
+     "y": 74.5,
+     "r": 6.8,
+     "flaechen": [
+      {
+       "x": 0,
+       "y": 70,
+       "w": 13.5,
+       "h": 9
+      }
+     ]
     }
    ],
    "stoerer": [],
@@ -69,5 +127,5 @@
   "titel": "Tee aus der Untertasse",
   "text": "Früher goss man heißen Tee oft in die Untertasse und trank daraus, damit er schneller abkühlte. Untertassen waren damals tiefer als heute, fast wie kleine Schalen."
  },
- "bildLoesung": "buecher/sturmhoehe/bilder/wh07_04b_josef-an-der-tuer.svg"
+ "bildLoesung": "buecher/sturmhoehe/bilder/wh07_04b_josef-an-der-tuer.webp"
 }

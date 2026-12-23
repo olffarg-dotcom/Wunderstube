@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Der heimliche Erbe",
  "buch": "Der Hund der Baskervilles (Arthur Conan Doyle)",
- "bild": "buecher/hund-der-baskervilles/bilder/hb08_01_der-heimliche-erbe.svg",
+ "bild": "buecher/hund-der-baskervilles/bilder/hb08_01_der-heimliche-erbe.webp",
  "szene": "Es ist Ende November und neblig in London. Wir sitzen am Kamin in der Baker Street. „Erzählen Sie endlich alles, Holmes!“, bitte ich. „Das Bild an der Wand hat nicht gelogen“, sagt er. „Stapleton war der Sohn von Rodger Baskerville, dem jüngsten Bruder von Sir Charles. Alle dachten, Rodger hätte keine Kinder. Der Sohn wuchs in Südamerika auf, stahl Geld und floh nach England. Er gründete eine Schule, und die ging schief. Dann hörte er: Zwischen ihm und einem großen Erbe stehen nur zwei Menschen, Sir Charles und Sir Henry.“",
  "sternzeit": null,
  "schritte": [
@@ -100,5 +100,5 @@
   "titel": "Stammbäume",
   "text": "Ein Stammbaum zeigt, wer mit wem verwandt ist. Du stehst unten, darüber deine Eltern, dann vier Großeltern und acht Urgroßeltern. Mal doch deinen eigenen und frag, wem du ähnlich siehst!"
  },
- "bildLoesung": "buecher/hund-der-baskervilles/bilder/hb08_01b_der-hund-aus-london.svg"
+ "bildLoesung": "buecher/hund-der-baskervilles/bilder/hb08_01b_der-hund-aus-london.webp"
 }

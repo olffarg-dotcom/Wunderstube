@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Das Bild an der Wand",
  "buch": "Der Hund der Baskervilles (Arthur Conan Doyle)",
- "bild": "buecher/hund-der-baskervilles/bilder/hb06_04_das-bild-an-der-wand.svg",
+ "bild": "buecher/hund-der-baskervilles/bilder/hb06_04_das-bild-an-der-wand.webp",
  "szene": "Da kommt jemand durch die Nacht: Stapleton! „Wer ist das? Doch nicht Sir Henry?“ Als er Selden erkennt, zuckt er nur ganz kurz. Er hat sich gut im Griff. Dann gehen wir nach Baskerville Hall. Beim Essen starrt Holmes ständig auf ein altes Gemälde. „Wer ist der Herr mit dem Hut und der Feder?“ „Das ist der böse Hugo, der mit dem Hund“, sagt Sir Henry. Später holt Holmes mich mit der Kerze zurück. Er steigt auf einen Stuhl und hält den Arm vor Hut und Locken. Ich sehe nur noch das Gesicht. „Du meine Güte!“, rufe ich.",
  "sternzeit": null,
  "schritte": [
@@ -16,37 +16,95 @@
     {
      "id": "z1",
      "name": "Breiter Hut",
-     "x": 26,
-     "y": 24,
-     "r": 11
+     "x": 23.4,
+     "y": 21.0,
+     "r": 8.4,
+     "flaechen": [
+      {
+       "x": 15,
+       "y": 16,
+       "w": 16.9,
+       "h": 10
+      },
+      {
+       "x": 32,
+       "y": 22,
+       "w": 12,
+       "h": 2.9
+      }
+     ]
     },
     {
      "id": "z2",
      "name": "Lange Feder",
-     "x": 72,
-     "y": 30,
-     "r": 11
+     "x": 39.5,
+     "y": 18.4,
+     "r": 6.1,
+     "flaechen": [
+      {
+       "x": 32,
+       "y": 15,
+       "w": 15,
+       "h": 6.9
+      }
+     ]
     },
     {
      "id": "z3",
      "name": "Weißer Spitzenkragen",
-     "x": 47,
-     "y": 50,
-     "r": 11
+     "x": 29.2,
+     "y": 34.8,
+     "r": 4.8,
+     "flaechen": [
+      {
+       "x": 19,
+       "y": 32.1,
+       "w": 20.4,
+       "h": 5.4
+      },
+      {
+       "x": 25.1,
+       "y": 30,
+       "w": 8.8,
+       "h": 2
+      }
+     ]
     },
     {
      "id": "z4",
      "name": "Lange Locken",
-     "x": 25,
-     "y": 74,
-     "r": 11
+     "x": 22.5,
+     "y": 29.1,
+     "r": 3,
+     "flaechen": [
+      {
+       "x": 20,
+       "y": 26.1,
+       "w": 5,
+       "h": 5.9
+      },
+      {
+       "x": 34,
+       "y": 25,
+       "w": 5.4,
+       "h": 7
+      }
+     ]
     },
     {
      "id": "z5",
      "name": "Kerze",
-     "x": 74,
-     "y": 76,
-     "r": 11
+     "x": 42.8,
+     "y": 32.5,
+     "r": 3.2,
+     "flaechen": [
+      {
+       "x": 39.5,
+       "y": 27,
+       "w": 6.5,
+       "h": 11
+      }
+     ]
     }
    ],
    "stoerer": [],
@@ -69,5 +127,5 @@
   "titel": "Gesichter erkennen",
   "text": "Wir erkennen Menschen vor allem an Augen, Nase und Mund und an den Abständen dazwischen. Frisur und Bart verwirren uns. Probier es: Deck auf einem alten Familienfoto die Haare ab. Wem sieht die Person ähnlich?"
  },
- "bildLoesung": "buecher/hund-der-baskervilles/bilder/hb06_04b_nur-das-gesicht.svg"
+ "bildLoesung": "buecher/hund-der-baskervilles/bilder/hb06_04b_nur-das-gesicht.webp"
 }

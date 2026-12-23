@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Briefe in der Milchkanne",
  "buch": "Sturmhöhe (Emily Brontë)",
- "bild": "buecher/sturmhoehe/bilder/wh08_02_briefe-in-der-milchkanne.svg",
+ "bild": "buecher/sturmhoehe/bilder/wh08_02_briefe-in-der-milchkanne.webp",
  "szene": "„Du darfst Linton nicht mehr sehen“, sagt Edgar. „Heathcliff benutzt dich, um uns zu schaden.“ Cathy weint. Dann wird sie seltsam still. Jeden Morgen ist sie als Erste in der Küche, wenn der Milchjunge kommt. Ständig liest sie in kleinen Zetteln. Und ihre Schublade ist abgeschlossen! Früher lagen darin Spielsachen. Eines Abends probiere ich meine Schlüssel. Einer passt. Drinnen liegt ein ganzer Berg Briefe, alle von Linton! Am nächsten Morgen halte ich den Milchjungen auf. In seiner Tasche steckt Cathys Antwort.",
  "sternzeit": null,
  "schritte": [
@@ -88,5 +88,5 @@
   "titel": "Das Briefgeheimnis",
   "text": "Fremde Briefe zu öffnen, ist heute in Deutschland verboten. Das steht sogar im Grundgesetz. Nelly hat sich Sorgen gemacht. Aber hätte sie nicht zuerst mit Cathy reden können? Was meinst du?"
  },
- "bildLoesung": "buecher/sturmhoehe/bilder/wh08_02b_brief-fuer-brief.svg"
+ "bildLoesung": "buecher/sturmhoehe/bilder/wh08_02b_brief-fuer-brief.webp"
 }

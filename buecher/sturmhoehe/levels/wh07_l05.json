@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Lintons neues Zuhause",
  "buch": "Sturmhöhe (Emily Brontë)",
- "bild": "buecher/sturmhoehe/bilder/wh07_05_lintons-neues-zuhause.svg",
+ "bild": "buecher/sturmhoehe/bilder/wh07_05_lintons-neues-zuhause.webp",
  "szene": "Edgar muss den Jungen hergeben. Ganz früh am Morgen setze ich Linton auf Cathys Pony. „Wohin reiten wir?“ „Zu deinem Vater.“ „Ich habe einen Vater? Warum hat Mama nie von ihm erzählt?“ Er schaut sich ängstlich um. Oben stehen Heathcliff, Hareton und Josef in der Tür und starren ihn an. „Der sieht ja aus wie ein Mädchen“, sagt Josef. „Komm her!“, sagt Heathcliff und zieht Linton zu sich. „Du bist der Sohn deiner Mutter, ganz und gar. Wo ist mein Teil an dir, du piepsendes Küken?“",
  "sternzeit": null,
  "schritte": [
@@ -146,5 +146,5 @@
   "titel": "Umziehen",
   "text": "Ein neues Zuhause macht vielen Kindern Angst. Es hilft, vorher ehrlich darüber zu reden und etwas Vertrautes mitzunehmen. Linton hatte nichts davon, und keiner hat ihn gefragt."
  },
- "bildLoesung": "buecher/sturmhoehe/bilder/wh07_05b_lass-mich-nicht-hier.svg"
+ "bildLoesung": "buecher/sturmhoehe/bilder/wh07_05b_lass-mich-nicht-hier.webp"
 }

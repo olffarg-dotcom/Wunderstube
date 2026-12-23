@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Isabella läuft durch den Schnee",
  "buch": "Sturmhöhe (Emily Brontë)",
- "bild": "buecher/sturmhoehe/bilder/wh06_04_isabella-laeuft-durch-den-schnee.svg",
+ "bild": "buecher/sturmhoehe/bilder/wh06_04_isabella-laeuft-durch-den-schnee.webp",
  "szene": "Am Tag nach der Beerdigung schneit es plötzlich wieder. Ich sitze mit dem Baby am Fenster. Da stürzt jemand herein, lachend und atemlos. Es ist Isabella, in einem dünnen Seidenkleid, nass bis auf die Haut! „Ich bin den ganzen Weg gerannt!“, keucht sie. „Nelly, ich bin weggelaufen. Heathcliff und Hindley haben gekämpft. Er hat ein Messer nach mir geworfen. Da bin ich gesprungen, geflogen, den steilen Weg hinunter, quer durchs Moor, durch den Sumpf, immer auf euer Licht zu!“",
  "sternzeit": null,
  "schritte": [
@@ -103,5 +103,5 @@
   "titel": "Weggehen ist mutig",
   "text": "Niemand muss bei jemandem bleiben, der ihm wehtut. Isabella hat Hilfe gesucht und bekommen. Auch Kinder können Hilfe holen, bei Menschen, denen sie vertrauen, oder in Deutschland kostenlos unter 116 111."
  },
- "bildLoesung": "buecher/sturmhoehe/bilder/wh06_04b_der-ring-im-feuer.svg"
+ "bildLoesung": "buecher/sturmhoehe/bilder/wh06_04b_der-ring-im-feuer.webp"
 }

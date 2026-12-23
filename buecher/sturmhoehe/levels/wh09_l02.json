@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Die Falle",
  "buch": "Sturmhöhe (Emily Brontë)",
- "bild": "buecher/sturmhoehe/bilder/wh09_02_die-falle.svg",
+ "bild": "buecher/sturmhoehe/bilder/wh09_02_die-falle.webp",
  "szene": "Am Donnerstag zittert Linton am ganzen Körper. „Geh nicht weg, Cathy! Er bringt mich um, wenn du gehst!“ Da steht Heathcliff vor uns. „Bring ihn doch bis zur Haustür, Fräulein Linton. Er ist so schwach.“ Cathy nimmt Lintons Arm. „Nicht hineingehen!“, rufe ich. Aber sie ist schon im Haus. Hinter mir geht die Tür zu. Klack! Heathcliff dreht den Schlüssel um. „Trinkt erst mal Tee“, sagt er. Cathy greift nach dem Schlüssel. „Geben Sie her! Ich habe keine Angst vor Ihnen!“ Er hält sie grob fest und tut ihr weh.",
  "sternzeit": null,
  "schritte": [
@@ -88,5 +88,5 @@
   "titel": "Zwang ist verboten",
   "text": "Niemand darf einen Menschen einsperren oder zur Heirat zwingen. Heute ist beides in Deutschland eine Straftat. Und heiraten darf man erst mit achtzehn Jahren. Wer Angst davor hat, bekommt Hilfe, auch bei der Polizei."
  },
- "bildLoesung": "buecher/sturmhoehe/bilder/wh09_02b_fenster-zu-schmal.svg"
+ "bildLoesung": "buecher/sturmhoehe/bilder/wh09_02b_fenster-zu-schmal.webp"
 }

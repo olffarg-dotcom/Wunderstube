@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Der Schrei im Moor",
  "buch": "Der Hund der Baskervilles (Arthur Conan Doyle)",
- "bild": "buecher/hund-der-baskervilles/bilder/hb06_03_der-schrei-im-moor.svg",
+ "bild": "buecher/hund-der-baskervilles/bilder/hb06_03_der-schrei-im-moor.webp",
  "szene": "Ein furchtbarer Schrei! Er kommt aus der Dunkelheit. „Wo ist das, Watson?“ „Dort, glaube ich!“ „Nein, dort!“ Noch ein Schrei, lauter und näher. Und dazu ein tiefes Knurren, das auf- und abschwillt wie das Meer. „Der Hund!“, ruft Holmes. Wir rennen über Steine und durch Dornen. Ein letzter Schrei, dann ein dumpfer Schlag. Dann nichts mehr. Unter einem Felsen liegt ein Mann in Sir Henrys braunem Anzug. „Wir kommen zu spät!“, stöhnt Holmes. „Das verzeihe ich mir nie!“",
  "sternzeit": null,
  "schritte": [
@@ -42,5 +42,5 @@
   "titel": "Schall im Dunkeln",
   "text": "Nachts ist es schwer zu hören, woher ein Geräusch kommt. Unser Gehirn vergleicht, an welchem Ohr der Ton zuerst ankommt. Echos an Felsen bringen es durcheinander. Dreh den Kopf, dann geht es besser."
  },
- "bildLoesung": "buecher/hund-der-baskervilles/bilder/hb06_03b_der-mann-hat-einen-bart.svg"
+ "bildLoesung": "buecher/hund-der-baskervilles/bilder/hb06_03b_der-mann-hat-einen-bart.webp"
 }

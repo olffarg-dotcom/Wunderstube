@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Cathys Geheimnis",
  "buch": "Sturmhöhe (Emily Brontë)",
- "bild": "buecher/sturmhoehe/bilder/wh04_02_cathys-geheimnis.svg",
+ "bild": "buecher/sturmhoehe/bilder/wh04_02_cathys-geheimnis.webp",
  "szene": "Am Abend wiege ich Hareton in der Küche. Cathy kommt herein. „Nelly, bist du allein? Ich habe Edgar versprochen, ihn zu heiraten. War das richtig?“ „Warum willst du ihn denn?“, frage ich. „Weil er hübsch ist und reich und fröhlich.“ Sie legt die Hand aufs Herz. „Aber hier drin fühlt es sich falsch an. Meine Liebe zu Edgar ist wie das Laub im Wald. Der Winter verändert sie. Meine Liebe zu Heathcliff ist wie die Felsen darunter. Die bleiben immer. Er ist mehr ich als ich selbst!“",
  "sternzeit": null,
  "schritte": [
@@ -96,5 +96,5 @@
   "titel": "Laub und Fels",
   "text": "Im Herbst ziehen viele Bäume die grüne Farbe aus den Blättern zurück und werfen sie ab. Fels verändert sich auch, aber so langsam, dass ein Mensch es kaum bemerkt. Cathy hat den Vergleich gut gewählt."
  },
- "bildLoesung": "buecher/sturmhoehe/bilder/wh04_02b_laub-und-felsen.svg"
+ "bildLoesung": "buecher/sturmhoehe/bilder/wh04_02b_laub-und-felsen.webp"
 }

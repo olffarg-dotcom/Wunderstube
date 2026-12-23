@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Ist er ein Knecht?",
  "buch": "Sturmhöhe (Emily Brontë)",
- "bild": "buecher/sturmhoehe/bilder/wh07_03_ist-er-ein-knecht.svg",
+ "bild": "buecher/sturmhoehe/bilder/wh07_03_ist-er-ein-knecht.webp",
  "szene": "Da sitzt Cathy, im kleinen Schaukelstuhl, der früher ihrer Mutter gehörte! Sie lacht und redet. Vor ihr steht Hareton, achtzehn, groß und stark. Er staunt sie an. „Er hat mir die Feenhöhle gezeigt!“, ruft sie. „Ist das hier das Haus deines Vaters?“, fragt sie ihn. „Nein“, brummt er und wird rot. „Dann bist du wohl ein Knecht? Los, hol mein Pferd!“ Hareton wird dunkel im Gesicht wie eine Gewitterwolke. „Eher fress ich einen Besen!“ „Aber Fräulein“, sagt die Magd. „Er ist doch Ihr Vetter!“",
  "sternzeit": null,
  "schritte": [
@@ -96,5 +96,5 @@
   "titel": "Vettern und Cousinen",
   "text": "Vetter ist ein altes Wort für Cousin. Deine Cousins und Cousinen sind die Kinder von Tanten und Onkeln. Cathy hat zwei: Hareton von der Seite ihrer Mutter und Linton von der Seite ihres Vaters."
  },
- "bildLoesung": "buecher/sturmhoehe/bilder/wh07_03b_ein-terrier-zum-trost.svg"
+ "bildLoesung": "buecher/sturmhoehe/bilder/wh07_03b_ein-terrier-zum-trost.webp"
 }

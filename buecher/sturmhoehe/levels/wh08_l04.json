@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Zwei perfekte Sommertage",
  "buch": "Sturmhöhe (Emily Brontë)",
- "bild": "buecher/sturmhoehe/bilder/wh08_04_zwei-perfekte-sommertage.svg",
+ "bild": "buecher/sturmhoehe/bilder/wh08_04_zwei-perfekte-sommertage.webp",
  "szene": "Linton sitzt frierend am Feuer und hustet. Er jammert viel, aber er freut sich, dass Cathy da ist. Ich erkälte mich im Regen und liege drei Wochen im Bett. Erst später erfahre ich: Cathy ist fast jeden Abend heimlich zu ihm geritten! „Einmal haben wir uns fast gestritten“, erzählt sie. „Er will im Juli den ganzen Tag still in der Heide liegen. Bienen summen, und keine Wolke ist am Himmel. Ich will in einem Baum schaukeln, wenn der Wind weht. Alle Vögel sollen singen, und das Wasser soll rauschen! Er sagt, mein Himmel ist betrunken. Ich sage, seiner schläft.“",
  "sternzeit": null,
  "schritte": [
@@ -96,5 +96,5 @@
   "titel": "Laut oder leise?",
   "text": "Manche Menschen tanken Kraft, wenn viel los ist. Andere brauchen Ruhe. Beides ist normal. Gute Freunde fragen einander: Was brauchst du heute? Und dann wechselt man sich ab, so wie Cathy und Linton es vorhatten."
  },
- "bildLoesung": "buecher/sturmhoehe/bilder/wh08_04b_ballspiel-in-der-stube.svg"
+ "bildLoesung": "buecher/sturmhoehe/bilder/wh08_04b_ballspiel-in-der-stube.webp"
 }

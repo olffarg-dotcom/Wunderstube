@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Ein falsches Spiel",
  "buch": "Der Hund der Baskervilles (Arthur Conan Doyle)",
- "bild": "buecher/hund-der-baskervilles/bilder/hb06_02_ein-falsches-spiel.svg",
+ "bild": "buecher/hund-der-baskervilles/bilder/hb06_02_ein-falsches-spiel.webp",
  "szene": "„Jetzt sage ich Ihnen auch etwas“, meint Holmes. „Die Dame aus Merripit ist nicht Stapletons Schwester. Sie ist seine Frau!“ „Was?“, rufe ich. „Er hat Ihnen selbst erzählt, dass er Lehrer im Norden war. Lehrer kann man leicht finden. Dort hieß er anders. Er sammelte schon damals Falter.“ Mir wird kalt. „Darum war er so wütend auf Sir Henry! Aber wozu das Theater?“ „Als Bruder ist er ihr viel nützlicher. Auch Laura Lyons glaubt, er sei frei. Er hat versprochen, sie zu heiraten.“ „Dann ist er unser Gegner?“ „Ja. Er war der Mann mit dem Bart.“",
  "sternzeit": null,
  "schritte": [
@@ -96,5 +96,5 @@
   "titel": "Lügen strengen an",
   "text": "Wer lügt, muss sich merken, was er wem erzählt hat. Das Gehirn arbeitet dabei mehr als bei der Wahrheit. Sicher erkennen kann man Lügen aber nicht, auch nicht an den Augen."
  },
- "bildLoesung": "buecher/hund-der-baskervilles/bilder/hb06_02b_holmes-erklaert.svg"
+ "bildLoesung": "buecher/hund-der-baskervilles/bilder/hb06_02b_holmes-erklaert.webp"
 }

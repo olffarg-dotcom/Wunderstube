@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Spuren im Taxusgang",
  "buch": "Der Hund der Baskervilles (Arthur Conan Doyle)",
- "bild": "buecher/hund-der-baskervilles/bilder/hb01_03_spuren-im-taxusgang.svg",
+ "bild": "buecher/hund-der-baskervilles/bilder/hb01_03_spuren-im-taxusgang.webp",
  "szene": "„Sir Charles ging jeden Abend spazieren“, erzählt Mortimer, „in einem Gang zwischen zwei hohen Hecken. Auf halbem Weg ist eine Pforte zum Moor. Dort blieb er stehen, mindestens fünf Minuten. Dann ändern sich seine Fußspuren: Man sieht nur noch die Zehen! Er lag am Ende des Gangs. Sein Herz war schwach. Alle sagen: Er ist einfach umgefallen.“ Der Doktor schaut sich um und flüstert: „Aber ich habe noch andere Spuren gesehen. Zwanzig Meter neben ihm.“ „Von einem Mann oder einer Frau?“ „Herr Holmes, es waren die Spuren eines riesigen Hundes!“",
  "sternzeit": null,
  "schritte": [
@@ -96,5 +96,5 @@
   "titel": "Spuren lesen",
   "text": "Wer geht, setzt den ganzen Fuß auf. Wer schnell rennt, drückt vor allem die Zehen in den Boden, und die Schritte werden länger. Probier es im Sand oder im Schnee aus!"
  },
- "bildLoesung": "buecher/hund-der-baskervilles/bilder/hb01_03b_holmes-hoert-zu.svg"
+ "bildLoesung": "buecher/hund-der-baskervilles/bilder/hb01_03b_holmes-hoert-zu.webp"
 }

@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Licht in den Fenstern",
  "buch": "Sturmhöhe (Emily Brontë)",
- "bild": "buecher/sturmhoehe/bilder/wh11_01_licht-in-den-fenstern.svg",
+ "bild": "buecher/sturmhoehe/bilder/wh11_01_licht-in-den-fenstern.webp",
  "szene": "Es ist September, ein halbes Jahr später. Ich, Lockwood, bin wieder in der Gegend. In Thrushcross Grange sitzt nur eine alte Frau und raucht Pfeife. „Frau Dean? Die wohnt jetzt oben in Wuthering Heights.“ Ich gehe in der Abendsonne hinauf. Was ist hier los? Das Tor ist nicht verschlossen. Es duftet nach Blumen. Türen und Fenster stehen offen. Eine Stimme wie ein Silberglöckchen sagt: „Falsch! Noch einmal, du Dummkopf, oder ich zieh dich an den Haaren.“ „Also gut“, antwortet eine tiefe, freundliche Stimme.",
  "sternzeit": null,
  "schritte": [
@@ -16,37 +16,95 @@
     {
      "id": "z1",
      "name": "Offenes Tor",
-     "x": 26,
-     "y": 24,
-     "r": 11
+     "x": 10.5,
+     "y": 79.5,
+     "r": 8.5,
+     "flaechen": [
+      {
+       "x": 2,
+       "y": 68,
+       "w": 17,
+       "h": 23
+      }
+     ]
     },
     {
      "id": "z2",
      "name": "Blumenbeet",
-     "x": 72,
-     "y": 30,
-     "r": 11
+     "x": 41.0,
+     "y": 81.5,
+     "r": 8.0,
+     "flaechen": [
+      {
+       "x": 32,
+       "y": 77,
+       "w": 18,
+       "h": 9
+      },
+      {
+       "x": 50.1,
+       "y": 78.5,
+       "w": 37.8,
+       "h": 11.5
+      },
+      {
+       "x": 88,
+       "y": 79,
+       "w": 12,
+       "h": 9
+      }
+     ]
     },
     {
      "id": "z3",
      "name": "Offenes Fenster",
-     "x": 47,
-     "y": 50,
-     "r": 11
+     "x": 51.5,
+     "y": 64.5,
+     "r": 7.5,
+     "flaechen": [
+      {
+       "x": 44,
+       "y": 54,
+       "w": 15,
+       "h": 21
+      },
+      {
+       "x": 88,
+       "y": 54,
+       "w": 11.5,
+       "h": 24
+      }
+     ]
     },
     {
      "id": "z4",
      "name": "Kaminfeuer",
-     "x": 25,
-     "y": 74,
-     "r": 11
+     "x": 64.0,
+     "y": 63.0,
+     "r": 5.0,
+     "flaechen": [
+      {
+       "x": 59.1,
+       "y": 59,
+       "w": 9.9,
+       "h": 8
+      }
+     ]
     },
     {
      "id": "z5",
      "name": "Aufgeschlagenes Buch",
-     "x": 74,
-     "y": 76,
-     "r": 11
+     "x": 76.5,
+     "y": 70.5,
+     "r": 4.4,
+     "flaechen": [
+      {
+       "x": 70,
+       "y": 68,
+       "w": 13,
+       "h": 5
+      }
+     ]
     }
    ],
    "stoerer": [],
@@ -69,5 +127,5 @@
   "titel": "Woran man ein Zuhause erkennt",
   "text": "Beim ersten Besuch war das Tor mit einer Kette verschlossen, und Hunde sprangen los. Jetzt ist alles offen. Emily Brontë erzählt mit Türen und Fenstern, wie es den Menschen geht. Achte beim Lesen mal darauf!"
  },
- "bildLoesung": "buecher/sturmhoehe/bilder/wh11_01b_wieder-bei-nelly.svg"
+ "bildLoesung": "buecher/sturmhoehe/bilder/wh11_01b_wieder-bei-nelly.webp"
 }

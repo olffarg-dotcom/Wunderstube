@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Der Butler mit der Kerze",
  "buch": "Der Hund der Baskervilles (Arthur Conan Doyle)",
- "bild": "buecher/hund-der-baskervilles/bilder/hb04_01_der-butler-mit-der-kerze.svg",
+ "bild": "buecher/hund-der-baskervilles/bilder/hb04_01_der-butler-mit-der-kerze.webp",
  "szene": "Es ist zwei Uhr nachts. Schritte vor meiner Tür! Ich schaue hinaus. Ein langer schwarzer Schatten zieht über den Gang. Barrymore schleicht barfuß vorbei, eine Kerze in der Hand. Ich folge ihm leise. Er geht in ein leeres Zimmer, ganz am Ende. Durch den Türspalt sehe ich: Er hockt am Fenster und hält die Kerze dicht an die Scheibe. Lange starrt er hinaus ins dunkle Moor. Dann seufzt er tief und pustet das Licht aus. Schnell husche ich in mein Bett zurück.",
  "sternzeit": null,
  "schritte": [
@@ -88,5 +88,5 @@
   "titel": "Ein Licht im Dunkeln",
   "text": "Unser Auge ist nachts erstaunlich gut. Eine einzelne Kerze kann man bei klarer Luft aus mehr als zwei Kilometern Entfernung sehen. Darum mussten im Krieg nachts alle Fenster verdunkelt werden."
  },
- "bildLoesung": "buecher/hund-der-baskervilles/bilder/hb04_01b_das-leere-zimmer.svg"
+ "bildLoesung": "buecher/hund-der-baskervilles/bilder/hb04_01b_das-leere-zimmer.webp"
 }

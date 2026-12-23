@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Federn aus dem Kissen",
  "buch": "Sturmhöhe (Emily Brontë)",
- "bild": "buecher/sturmhoehe/bilder/wh05_04_federn-aus-dem-kissen.svg",
+ "bild": "buecher/sturmhoehe/bilder/wh05_04_federn-aus-dem-kissen.webp",
  "szene": "Am dritten Tag macht Cathy die Tür auf. Ich erschrecke. Sie hat Fieber und ist ganz blass. Sie hat ihr Kissen zerrissen und sortiert die Federn auf der Decke. „Die ist vom Truthahn“, murmelt sie. „Die ist von der Wildente. Und die von der Taube. Und hier: ein Kiebitz! Hübscher Vogel. Er kreiste über uns im Moor. Er wollte in sein Nest, weil Regen kam.“ Sie schaut in den Spiegel und erkennt sich nicht. „Ach, wäre ich doch wieder ein Mädchen, wild und frei! Mach das Fenster auf, Nelly!“",
  "sternzeit": null,
  "schritte": [
@@ -42,5 +42,5 @@
   "titel": "Der Kiebitz",
   "text": "Er hat einen lustigen Federschopf am Kopf und ruft „kie-wit“. Daher kommt sein Name. Er brütet auf dem Boden, auf nassen Wiesen. Weil viele davon verschwunden sind, ist er heute gefährdet."
  },
- "bildLoesung": "buecher/sturmhoehe/bilder/wh05_04b_am-offenen-fenster.svg"
+ "bildLoesung": "buecher/sturmhoehe/bilder/wh05_04b_am-offenen-fenster.webp"
 }

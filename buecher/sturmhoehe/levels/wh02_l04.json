@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Der letzte Abend des Vaters",
  "buch": "Sturmhöhe (Emily Brontë)",
- "bild": "buecher/sturmhoehe/bilder/wh02_04_der-letzte-abend-des-vaters.svg",
+ "bild": "buecher/sturmhoehe/bilder/wh02_04_der-letzte-abend-des-vaters.webp",
  "szene": "Hindley ist auf eine Schule weit weg geschickt worden. Der Vater ist alt und krank. An einem Oktoberabend heult der Wind im Schornstein. Wir sitzen alle zusammen in der Stube. Ich stricke, etwas abseits. Josef liest am Tisch in der Bibel. Cathy lehnt an Vaters Knie. Heathcliff liegt auf dem Boden, den Kopf in ihrem Schoß. Der Vater streichelt ihr Haar. „Warum kannst du nicht immer ein liebes Mädchen sein, Cathy?“, fragt er. Sie lacht. „Warum kannst du nicht immer ein lieber Mann sein, Vater?“ Dann singt sie ihn ganz leise in den Schlaf.",
  "sternzeit": null,
  "schritte": [
@@ -16,37 +16,83 @@
     {
      "id": "z1",
      "name": "Josefs Bibel",
-     "x": 26,
-     "y": 24,
-     "r": 11
+     "x": 85.5,
+     "y": 47.8,
+     "r": 4.9,
+     "flaechen": [
+      {
+       "x": 75,
+       "y": 45,
+       "w": 21,
+       "h": 5.5
+      }
+     ]
     },
     {
      "id": "z2",
      "name": "Nellys Strickzeug",
-     "x": 72,
-     "y": 30,
-     "r": 11
+     "x": 65.5,
+     "y": 55.0,
+     "r": 8.5,
+     "flaechen": [
+      {
+       "x": 57,
+       "y": 50,
+       "w": 17,
+       "h": 10
+      }
+     ]
     },
     {
      "id": "z3",
      "name": "Vaters Lehnstuhl",
-     "x": 47,
-     "y": 50,
-     "r": 11
+     "x": 23.0,
+     "y": 50.0,
+     "r": 12.9,
+     "flaechen": [
+      {
+       "x": 10.1,
+       "y": 42,
+       "w": 25.9,
+       "h": 15.9
+      },
+      {
+       "x": 10.1,
+       "y": 58,
+       "w": 24.9,
+       "h": 26
+      }
+     ]
     },
     {
      "id": "z4",
      "name": "Heathcliff am Boden",
-     "x": 25,
-     "y": 74,
-     "r": 11
+     "x": 75.5,
+     "y": 76.0,
+     "r": 19.6,
+     "flaechen": [
+      {
+       "x": 51,
+       "y": 65,
+       "w": 49,
+       "h": 22
+      }
+     ]
     },
     {
      "id": "z5",
      "name": "Kaminfeuer",
-     "x": 74,
-     "y": 76,
-     "r": 11
+     "x": 5.0,
+     "y": 54.0,
+     "r": 5.0,
+     "flaechen": [
+      {
+       "x": 0,
+       "y": 38,
+       "w": 10,
+       "h": 32
+      }
+     ]
     }
    ],
    "stoerer": [],
@@ -136,5 +182,5 @@
   "titel": "Trösten hilft beiden",
   "text": "Wenn jemand stirbt, kann es guttun, zusammen zu weinen und von ihm zu erzählen. Man muss nichts Kluges sagen. Einfach da zu sein, reicht oft schon. Das machen Cathy und Heathcliff genau richtig."
  },
- "bildLoesung": "buecher/sturmhoehe/bilder/wh02_04b_zwei-kinder-troesten-sich.svg"
+ "bildLoesung": "buecher/sturmhoehe/bilder/wh02_04b_zwei-kinder-troesten-sich.webp"
 }

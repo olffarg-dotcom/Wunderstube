@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Eine feine Dame kommt",
  "buch": "Sturmhöhe (Emily Brontë)",
- "bild": "buecher/sturmhoehe/bilder/wh03_03_eine-feine-dame-kommt.svg",
+ "bild": "buecher/sturmhoehe/bilder/wh03_03_eine-feine-dame-kommt.webp",
  "szene": "Fünf Wochen bleibt Cathy bei den Lintons, bis Weihnachten. Dann hält ein schwarzes Pony vor unserer Tür. Ist das unsere wilde Cathy? Sie trägt einen Hut mit Federn, schöne Locken und einen so langen Rock, dass sie ihn mit beiden Händen hochhalten muss. Die Hunde springen vor Freude. Sie streichelt sie kaum, wegen der Pfoten! Mich küsst sie vorsichtig, denn ich bin voll Mehl vom Weihnachtskuchen. „Wo ist Heathcliff?“ Er versteckt sich hinter der Bank. Seit Wochen hat er sich kaum gewaschen. „Warum bist du so schwarz und so böse?“, ruft sie und lacht.",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Ein Pony als Taxi",
   "text": "Auf dem Land waren die Wege oft schlecht. Darum ritt man, wenn man andere besuchen wollte. Frauen saßen damals meist im Damensattel, mit beiden Beinen auf einer Seite. Das war wegen der langen Röcke."
  },
- "bildLoesung": "buecher/sturmhoehe/bilder/wh03_03b_heathcliff-laeuft-weg.svg"
+ "bildLoesung": "buecher/sturmhoehe/bilder/wh03_03b_heathcliff-laeuft-weg.webp"
 }
