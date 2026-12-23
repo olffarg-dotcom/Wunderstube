@@ -127,7 +127,7 @@
       if (!await T.bis(() => l.vorbei || l.mech !== m, 6000)) return T.melde('Ablauf', `Schritt ${nr + 1} (${sd.mechanik}) endet nicht`);
     }
   }
-  const lies = d => { const t = d.textContent; return { sterne: (t.match(/★/g) || []).length, perlen: +((/\+(\d+) Perlen/.exec(t) || [])[1] ?? NaN), ms: [...t.matchAll(/Meilenstein:.*?\+(\d+) Perlen/g)].reduce((a, m) => a + +m[1], 0) }; };
+  const lies = d => { const t = d.textContent; return { sterne: (t.match(/★/g) || []).length, perlen: +((/\+(\d+) Perlen/.exec(t) || [])[1] ?? (/hast du schon/.test(t) ? 0 : NaN)), ms: [...t.matchAll(/Meilenstein:.*?\+(\d+) Perlen/g)].reduce((a, m) => a + +m[1], 0) }; };
 
   T.level = async (lv, art) => {
     T.wo = `${lv.id} ${art}`;
@@ -150,7 +150,7 @@
         const vor = st().perlen; T.tipp(T.knopf('Tipp')); if (n === 0) T.schirm(); const d = T.dialog(), b = d && [...d.querySelectorAll('button')].find(b => /^Einen Schritt/.test(b.textContent)); if (!b) return T.melde('Ablauf', 'Tipp-Menü öffnet nicht');
         if (b.disabled) { T.tipp(T.knopf('Abbrechen', d)); const w = q('.duell-weiter') || T.knopf('Gemerkt') || (l.aktSchritt.mechanik === 'entziffern' && T.knopf('Weiter')); if (w) T.tipp(w); await W(8); if (++zu > 2 && lauf().mech === m && !l.vorbei && !(/abfolge/.test(l.aktSchritt.mechanik) && m.sperre)) { zu = 0; await M[l.aktSchritt.mechanik].loese(m, l.aktSchritt); await T.bis(() => l.vorbei || l.mech !== m); } continue; }
         zu = 0;
-        const vorher = q('.feld').innerHTML + l.schrittNr; T.tipp(b); await W(1); kosten += vor - st().perlen;
+        const vorher = q('.feld').innerHTML + l.schrittNr; T.tipp(b); await W(1); kosten += l.vorbei ? 4 : vor - st().perlen; // schließt der Schritt das Level ab, ist die Belohnung schon dabei
         if (q('.feld') && q('.feld').innerHTML + l.schrittNr === vorher && !l.vorbei && !/abfolge|suchbild/.test(l.aktSchritt.mechanik) && !(l.aktSchritt.mechanik === 'auswahl' && !m.fertigGefragt)) { await W(60); if (lauf() === l && !l.vorbei && l.mech === m && q('.feld').innerHTML + l.schrittNr === vorher) { T.melde('Tipp', `„Einen Schritt lösen“ kostet Perlen, ändert aber nichts (${l.aktSchritt.mechanik})`); await M[l.aktSchritt.mechanik].loese(m, l.aktSchritt); } }
         if (l.aktSchritt.mechanik === 'kurs' || l.aktSchritt.mechanik === 'weichenkurs') { if (l.aktSchritt.mechanik === 'weichenkurs' && n > 60) { T.tipp(T.knopf('Volle Fahrt!')); } }
         await W(3); if (await T.bis(() => l.mech !== m || l.vorbei, 90)) continue;
