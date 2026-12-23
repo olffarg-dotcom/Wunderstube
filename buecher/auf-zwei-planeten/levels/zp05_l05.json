@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Das heimliche Luftschiff",
  "buch": "Auf zwei Planeten (Kurd Laßwitz)",
- "bild": "buecher/auf-zwei-planeten/bilder/zp05_05_das-heimliche-luftschiff.svg",
+ "bild": "buecher/auf-zwei-planeten/bilder/zp05_05_das-heimliche-luftschiff.webp",
  "szene": "Mitten in der Nacht hört Grunthe ein Zischen. Was ist das? Er weckt Saltner. Aus einem leeren Korb und zwei Seilen bauen sie eine Schaukel unter dem Dachfenster und stecken die Köpfe hinaus. Da saust etwas über die Insel! Es hat Flügel und ein Steuer. Mit einem Ruck bleibt es in der Luft stehen, und die Flügel verschwinden. Zwölf Martier sind an Bord. „Ein Luftschiff“, flüstert Grunthe. Damit kommen sie vom Nordpol nach Berlin in sechs Stunden! Das Eis hält die Martier also nicht mehr auf.",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Fliegen vor dem Flugzeug",
   "text": "1897 gab es noch keine Motorflugzeuge. Otto Lilienthal war mit seinen Gleitern berühmt geworden, doch 1896 stürzte er ab und starb. Der erste Motorflug der Brüder Wright gelang erst 1903. Laßwitz war mit seinem Luftschiff also früh dran."
  },
- "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp05_05b_der-einzige-am-nordpol.svg"
+ "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp05_05b_der-einzige-am-nordpol.webp"
 }

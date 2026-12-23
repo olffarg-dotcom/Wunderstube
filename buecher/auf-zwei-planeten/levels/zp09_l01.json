@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Was die Zeitung behauptet",
  "buch": "Auf zwei Planeten (Kurd Laßwitz)",
- "bild": "buecher/auf-zwei-planeten/bilder/zp09_01_was-die-zeitung-behauptet.svg",
+ "bild": "buecher/auf-zwei-planeten/bilder/zp09_01_was-die-zeitung-behauptet.webp",
  "szene": "La sitzt an der Schreibmaschine. Ihr winziges Flügelpferd Schti hockt auf dem Bücherbrett und lacht: „Ko Bate!“ Da stürmt Saltner herein, mit einer Zeitung in der Hand. „Lesen Sie das!“, ruft er. Ell liest vor. Die Menschen seien wilde Tiere, steht da. Sie hätten keine Ahnung von Ehrlichkeit. Und das Exemplar, das hier herumläuft, habe winzige Punkte statt Augen. Höchstens als Haustier könne man so etwas gebrauchen. Gemeint ist Saltner! Der wird rot vor Wut. Aber La nimmt seinen Kopf in die Hände und betrachtet ihn. „So, das ist also unser Haustierchen“, sagt sie.",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Verkehrte Welt",
   "text": "Als Laßwitz schrieb, redeten viele Europäer genau so über Menschen in Afrika und Asien: „wild“ und „ohne Vernunft“. Laßwitz dreht den Spieß um. Jetzt sind die Europäer die angeblich Wilden. Wie fühlt sich das an?"
  },
- "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp09_01b_unser-haustierchen.svg"
+ "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp09_01b_unser-haustierchen.webp"
 }

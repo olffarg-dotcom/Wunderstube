@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Botschaft auf einem Lichtstrahl",
  "buch": "Auf zwei Planeten (Kurd Laßwitz)",
- "bild": "buecher/auf-zwei-planeten/bilder/zp06_05_botschaft-auf-einem-lichtstrahl.svg",
+ "bild": "buecher/auf-zwei-planeten/bilder/zp06_05_botschaft-auf-einem-lichtstrahl.webp",
  "szene": "Es ist zwei Uhr nachts. Ell wacht auf, denn die Sonne scheint in sein Zimmer. Die Sonne, mitten in der Nacht? Schon ist sie weg. Dann wandert ein heller Fleck über die Felder. Ell begreift: Hoch über dem Nordpol dreht jemand einen riesigen Spiegel! Die Martier suchen Ills Luftschiff mit einem Lichtstrahl. Der Fleck gleitet am Fluss† entlang, über die Dächer, den Hügel hinauf in den Garten. Da, jetzt hat er das Schiff gefunden! Und auf diesem Strahl kann Ill sogar telefonieren. Es ist etwas Schlimmes passiert.",
  "sternzeit": null,
  "schritte": [
@@ -103,5 +103,5 @@
   "titel": "Telefonieren mit Licht",
   "text": "Alexander Graham Bell, einer der Erfinder des Telefons, übertrug schon 1880 eine Stimme auf einem Lichtstrahl. Heute saust das Internet als Licht durch dünne Fasern aus Glas."
  },
- "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp06_05b_heimlicher-aufbruch.svg"
+ "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp06_05b_heimlicher-aufbruch.webp"
 }

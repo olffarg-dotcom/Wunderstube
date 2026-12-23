@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Aufstieg zur Wüste",
  "buch": "Auf zwei Planeten (Kurd Laßwitz)",
- "bild": "buecher/auf-zwei-planeten/bilder/zp10_03_aufstieg-zur-wueste.svg",
+ "bild": "buecher/auf-zwei-planeten/bilder/zp10_03_aufstieg-zur-wueste.webp",
  "szene": "Ein Bergmann nimmt Saltner in der Schwebebahn mit nach oben. „Gibt es auf der Erde denn Leute mit Vernunft?“, fragt er. „Ein bisschen“, sagt Saltner. Am Himmel strahlt ein heller Morgenstern. Es ist die Erde! Dann geht die Sonne auf, und schnell wird es glühend heiß. Saltner klettert trotzdem weiter, durch eine enge Schlucht hinauf. Unten rufen ihm Leute etwas nach. Er versteht sie nicht. Oben ist ein weißer Draht gespannt. Er steigt einfach darüber. Da steht ein seltsames Haus auf zwei Pfeilern. Schatten! Er klettert hinein und schläft ein.",
  "sternzeit": null,
  "schritte": [
@@ -103,5 +103,5 @@
   "titel": "Die Erde am Marshimmel",
   "text": "Das hat Laßwitz richtig beschrieben. Vom Mars aus ist die Erde ein heller Morgenstern oder Abendstern. Im Jahr 2004 hat ein Marsroboter sie zum ersten Mal vom Boden aus fotografiert: ein winziger Lichtpunkt."
  },
- "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp10_03b_morgenstern-erde.svg"
+ "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp10_03b_morgenstern-erde.webp"
 }

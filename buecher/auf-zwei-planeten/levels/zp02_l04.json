@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Essen aus der Wand",
  "buch": "Auf zwei Planeten (Kurd Laßwitz)",
- "bild": "buecher/auf-zwei-planeten/bilder/zp02_04_essen-aus-der-wand.svg",
+ "bild": "buecher/auf-zwei-planeten/bilder/zp02_04_essen-aus-der-wand.webp",
  "szene": "Am nächsten Tag will Saltner sich waschen. An der Wand sind lauter Drehknöpfe. Er dreht am ersten. Rums! Ein Tisch springt heraus und boxt ihn in den Bauch, und hinter ihm wächst ein Sessel aus dem Boden. „Wasser war das nicht“, sagt Saltner. Der zweite Knopf: Eine Schublade mit Trinkröhrchen haut ihm auf die Hand. Der dritte: Kleine braune Stangen purzeln in eine Schale, und es hört gar nicht mehr auf! Überall liegt Gebäck. „Das ist also ein Frühstück“, lacht er. Aber wo ist nun das Wasser? Vorsichtig dreht er weiter.",
  "sternzeit": null,
  "schritte": [
@@ -42,5 +42,5 @@
   "titel": "Zukunft von gestern",
   "text": "Türen, die von allein aufgehen, Licht beim Betreten, Bildtelefone und Bücher auf einer Tafel: Vieles, was Laßwitz sich 1897 für die Martier ausdachte oder ähnlich beschrieb, gibt es heute wirklich."
  },
- "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp02_04b_einfach-nachgedacht.svg"
+ "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp02_04b_einfach-nachgedacht.webp"
 }

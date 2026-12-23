@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Die kreisrunde Insel",
  "buch": "Auf zwei Planeten (Kurd Laßwitz)",
- "bild": "buecher/auf-zwei-planeten/bilder/zp01_03_die-kreisrunde-insel.svg",
+ "bild": "buecher/auf-zwei-planeten/bilder/zp01_03_die-kreisrunde-insel.webp",
  "szene": "Saltner schaut durch das Fernrohr, schüttelt den Kopf und schaut noch einmal. „Es war schon jemand vor uns da“, sagt er. Die Insel ist rund wie ein Teller. Genau in der Mitte ist ein dunkles Loch mit einem Geländer. Am Rand stehen Säulen, zwölf große und viele kleine dazwischen. Torm hat sie gezählt: 144! Blanke Metallstreifen laufen von der Mitte zum Rand, wie die Speichen an einem Rad. Und auf dem Boden schimmern bunte Figuren. „Das waren keine Eisbären“, sagt Saltner. „Vielleicht ein riesiger Geysir?“ Doch er glaubt es selbst nicht.",
  "sternzeit": null,
  "schritte": [
@@ -16,37 +16,167 @@
     {
      "id": "z1",
      "name": "Dunkles Loch",
-     "x": 50,
-     "y": 48,
-     "r": 10
+     "x": 49.8,
+     "y": 47.5,
+     "r": 5.3,
+     "flaechen": [
+      {
+       "x": 38.5,
+       "y": 44.5,
+       "w": 22.5,
+       "h": 6.0
+      }
+     ]
     },
     {
      "id": "z2",
      "name": "Geländer",
-     "x": 28,
-     "y": 44,
-     "r": 8
+     "x": 50.0,
+     "y": 43.0,
+     "r": 3,
+     "flaechen": [
+      {
+       "x": 36.5,
+       "y": 41.5,
+       "w": 27.0,
+       "h": 3.0
+      },
+      {
+       "x": 38,
+       "y": 50.5,
+       "w": 24,
+       "h": 2.5
+      }
+     ]
     },
     {
      "id": "z3",
      "name": "Große Säule",
-     "x": 78,
-     "y": 36,
-     "r": 9
+     "x": 50.2,
+     "y": 62.1,
+     "r": 3.2,
+     "flaechen": [
+      {
+       "x": 47,
+       "y": 55.5,
+       "w": 6.5,
+       "h": 13.3
+      }
+     ]
     },
     {
      "id": "z4",
      "name": "Metallspeichen",
-     "x": 66,
-     "y": 62,
-     "r": 9
+     "x": 22.0,
+     "y": 48.4,
+     "r": 3,
+     "flaechen": [
+      {
+       "x": 10.5,
+       "y": 47.8,
+       "w": 23.0,
+       "h": 1.3
+      },
+      {
+       "x": 67,
+       "y": 47.7,
+       "w": 23,
+       "h": 1.4
+      },
+      {
+       "x": 48.5,
+       "y": 36,
+       "w": 3.0,
+       "h": 5.5
+      },
+      {
+       "x": 40,
+       "y": 55,
+       "w": 6,
+       "h": 7.5
+      },
+      {
+       "x": 60,
+       "y": 53.5,
+       "w": 7,
+       "h": 5.0
+      },
+      {
+       "x": 12,
+       "y": 45,
+       "w": 21,
+       "h": 1.2
+      }
+     ]
     },
     {
      "id": "z5",
      "name": "Bunte Figuren am Boden",
-     "x": 34,
-     "y": 74,
-     "r": 11
+     "x": 18.0,
+     "y": 47.0,
+     "r": 3,
+     "flaechen": [
+      {
+       "x": 12,
+       "y": 46.3,
+       "w": 12,
+       "h": 1.4
+      },
+      {
+       "x": 13.5,
+       "y": 49.2,
+       "w": 16.5,
+       "h": 1.8
+      },
+      {
+       "x": 41.8,
+       "y": 62.7,
+       "w": 5.2,
+       "h": 2.6
+      },
+      {
+       "x": 53.6,
+       "y": 62.6,
+       "w": 4.9,
+       "h": 2.8
+      },
+      {
+       "x": 77,
+       "y": 49.2,
+       "w": 13,
+       "h": 1.8
+      },
+      {
+       "x": 41.3,
+       "y": 36.5,
+       "w": 7.0,
+       "h": 3.5
+      },
+      {
+       "x": 32,
+       "y": 53,
+       "w": 7.5,
+       "h": 11
+      },
+      {
+       "x": 52,
+       "y": 37.5,
+       "w": 26,
+       "h": 6.5
+      },
+      {
+       "x": 24,
+       "y": 38.5,
+       "w": 16,
+       "h": 6.0
+      },
+      {
+       "x": 54,
+       "y": 56,
+       "w": 6,
+       "h": 6
+      }
+     ]
     }
    ],
    "stoerer": [],
@@ -69,5 +199,5 @@
   "titel": "Die Zwölf",
   "text": "Zwölf große Säulen, dazwischen immer elf kleine: Das macht zwölfmal zwölf, also 144. Wer immer das gebaut hat, zählt anders als wir. Wir rechnen mit der Zehn, weil wir zehn Finger haben."
  },
- "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp01_03b_torm-ist-blass.svg"
+ "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp01_03b_torm-ist-blass.webp"
 }

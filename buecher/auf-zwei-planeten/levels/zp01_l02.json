@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Welcher Tag ist am Pol?",
  "buch": "Auf zwei Planeten (Kurd Laßwitz)",
- "bild": "buecher/auf-zwei-planeten/bilder/zp01_02_welcher-tag-ist-am-pol.svg",
+ "bild": "buecher/auf-zwei-planeten/bilder/zp01_02_welcher-tag-ist-am-pol.webp",
  "szene": "„Es lebe der Nordpol!“ Die drei stoßen mit Ismas Champagner an. Aber wo genau ist der Pol? Die Sonne hilft nicht weiter, und dem Kompass kann man hier nicht trauen. „Vermutlich ist es drei Uhr morgens am 19. August“, sagt Grunthe. „Vielleicht ist es aber auch schon Mittag. Hier oben treffen sich alle Tageszeiten.“ Er erklärt es so: „Gehen Sie nach Westen um den Pol herum, dann müssen Sie Ihren Kalender einen Tag zurückstellen. Gehen Sie nach Osten, einen Tag vor. In Wirklichkeit bleibt es natürlich derselbe Tag.“ Saltner stöhnt: „Dann brauche ich einen Kalender zum Ankleben!“",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Die Datumsgrenze",
   "text": "Auch auf dem Meer gibt es eine Linie, an der sich das Datum ändert. Sie läuft durch den Pazifik. Wer sie nach Westen überquert, überspringt einen Tag. Wer nach Osten fährt, erlebt einen Tag doppelt."
  },
- "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp01_02b_die-seltsame-insel.svg"
+ "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp01_02b_die-seltsame-insel.webp"
 }

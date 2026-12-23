@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Ein Missverständnis im Eis",
  "buch": "Auf zwei Planeten (Kurd Laßwitz)",
- "bild": "buecher/auf-zwei-planeten/bilder/zp07_01_ein-missverstaendnis-im-eis.svg",
+ "bild": "buecher/auf-zwei-planeten/bilder/zp07_01_ein-missverstaendnis-im-eis.webp",
  "szene": "Hoch im Norden liegt das englische Kriegsschiff „Prevention“. Leutnant Prim baut mit zwei Matrosen einen Turm aus Steinen. Darin sollen Papiere für Polarforscher liegen. Prim geht kurz auf die Jagd. Da sehen die Matrosen einen riesigen Vogel heranfliegen! Es ist aber ein kleines Luftboot der Martier. Vor Schreck rennen die beiden los und stürzen in eine Schlucht. Sie sind tot. Die Martier bergen sie und tragen sie hinauf. Dann schauen sie sich die Papiere an. In diesem Moment kommt Prim zurück. Er sieht zwei Fremde und seine toten Freunde. „Mörder!“, ruft er.",
  "sternzeit": null,
  "schritte": [
@@ -88,5 +88,5 @@
   "titel": "Steinmännchen",
   "text": "Aufgeschichtete Steine zeigen Wanderern seit Jahrtausenden den Weg. Auf Englisch heißen sie „Cairn“. Polarforscher versteckten darin Briefe. Auch die Inuit bauen Steinzeichen, manche sehen aus wie Menschen."
  },
- "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp07_01b_hier-sind-die-moerder.svg"
+ "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp07_01b_hier-sind-die-moerder.webp"
 }

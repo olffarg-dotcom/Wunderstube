@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Eine Brieftaube",
  "buch": "Auf zwei Planeten (Kurd Laßwitz)",
- "bild": "buecher/auf-zwei-planeten/bilder/zp06_01_eine-brieftaube.svg",
+ "bild": "buecher/auf-zwei-planeten/bilder/zp06_01_eine-brieftaube.webp",
  "szene": "Weit weg vom Nordpol, in der Stadt Friedau in Deutschland, wartet Isma Torm auf Nachricht von ihrem Mann. Jeden Tag geht sie im Park spazieren, zusammen mit Doktor Ell. Er hat die Nordpolfahrt bezahlt und wohnt oben auf dem Hügel in der Sternwarte. Heute steht vor Ismas Haustür ein Telegrammbote. Isma reißt das Papier auf. „Von ihm!“, ruft sie. Ihr Mann hat am Pol eine Brieftaube losgeschickt. In Hammerfest, ganz oben in Norwegen, ist sie gelandet. Dort hat man seinen Zettel gelesen und die Nachricht nach Friedau telegrafiert. Ells Hände zittern beim Vorlesen.",
  "sternzeit": null,
  "schritte": [
@@ -88,5 +88,5 @@
   "titel": "Tauben als Briefträger",
   "text": "Brieftauben finden über Hunderte Kilometer nach Hause. Sie richten sich nach der Sonne und wohl auch nach dem Magnetfeld der Erde. Den Zettel tragen sie in einer kleinen Kapsel am Bein."
  },
- "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp06_01b_ell-liest-vor.svg"
+ "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp06_01b_ell-liest-vor.webp"
 }

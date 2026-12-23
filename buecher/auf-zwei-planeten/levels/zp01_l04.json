@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Eine Karte der Erde",
  "buch": "Auf zwei Planeten (Kurd Laßwitz)",
- "bild": "buecher/auf-zwei-planeten/bilder/zp01_04_eine-karte-der-erde.svg",
+ "bild": "buecher/auf-zwei-planeten/bilder/zp01_04_eine-karte-der-erde.webp",
  "szene": "„Schaut euch die bunten Figuren an“, sagt Torm leise. Saltner nimmt das Fernrohr. Da ist Grönland! Da ist Sibirien, da ganz Europa, unten sogar der Rand von Afrika. Jemand hat eine riesige Landkarte auf die Insel gezeichnet, so groß, dass man sie vom Himmel aus sieht. Saltner macht drei Fotos. „Wollen wir landen?“, fragt Torm. „Klar“, sagt Saltner. „Auf keinen Fall!“, sagt Grunthe. „Wer so etwas bauen kann, ist viel stärker als wir. Wir müssen unsere Nachricht nach Hause bringen. Wir sind Kundschafter und keine Eroberer.“ Torm denkt nach. Dann gibt er Grunthe recht.",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Karten vom Himmel",
   "text": "Eine Karte mit dem Nordpol in der Mitte heißt Polkarte. So eine Karte ist auf der Flagge der Vereinten Nationen. Als Laßwitz schrieb, hatte noch niemand die Erde von so weit oben gesehen."
  },
- "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp01_04b_brieftauben-fliegen-los.svg"
+ "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp01_04b_brieftauben-fliegen-los.webp"
 }

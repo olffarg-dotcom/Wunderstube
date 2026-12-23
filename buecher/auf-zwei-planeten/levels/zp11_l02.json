@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "England wird abgeriegelt",
  "buch": "Auf zwei Planeten (Kurd Laßwitz)",
- "bild": "buecher/auf-zwei-planeten/bilder/zp11_02_england-wird-abgeriegelt.svg",
+ "bild": "buecher/auf-zwei-planeten/bilder/zp11_02_england-wird-abgeriegelt.webp",
  "szene": "„Am 6. März um zwölf Uhr schließen wir England zu“, kündigen die Martier an. Man lacht darüber. Doch nachts sind plötzlich alle Telegrafenkabel im Meer unterbrochen. Jetzt lacht niemand mehr. Die fremden Schiffe laufen eilig aus. Vor Portsmouth wartet die größte Flotte der Welt. Es ist eine Minute vor zwölf. Am Himmel erscheinen sechs dunkle Punkte. Dann schlägt die Uhr, und das Meer beginnt zu toben. Eine Mauer aus Wellen sperrt die Ausfahrt! Sechs Luftboote gegen dreihundert Kriegsschiffe. Kein Schuss kann ihnen etwas anhaben.",
  "sternzeit": null,
  "schritte": [
@@ -88,5 +88,5 @@
   "titel": "Kabel im Meer",
   "text": "Schon 1866 lag ein Telegrafenkabel quer durch den Atlantik. Auch heute läuft fast das ganze Internet zwischen den Kontinenten durch Kabel am Meeresgrund, nicht über Satelliten."
  },
- "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp11_02b_still-liegt-die-flotte.svg"
+ "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp11_02b_still-liegt-die-flotte.webp"
 }

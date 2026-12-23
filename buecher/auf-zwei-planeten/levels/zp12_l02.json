@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Streit auf der Brücke",
  "buch": "Auf zwei Planeten (Kurd Laßwitz)",
- "bild": "buecher/auf-zwei-planeten/bilder/zp12_02_streit-auf-der-bruecke.svg",
+ "bild": "buecher/auf-zwei-planeten/bilder/zp12_02_streit-auf-der-bruecke.webp",
  "szene": "Saltner kommt mit dem Zug nach Bozen, denn seine Mutter braucht ihn. Am Bahnhof hängt ein gelbrotes Plakat: Niemand darf sich einem Martier auf mehr als sechs Schritte nähern. Jeder Befehl muss befolgt werden. Hunde sind verboten. Unterschrift: Oß. Den kennt Saltner doch! Auf der Brücke rollt ihm ein seltsamer Zug entgegen: vorn ein Riese auf dem Dreirad, dahinter Oß im Wagen, unter seinem Glockenhelm. „Kann der Bat nicht grüßen?“, schreit er. Mit funkelnden Augen will er Saltner einschüchtern. Aber Saltner reißt seine eigenen Augen auf und hält dem Blick stand.",
  "sternzeit": null,
  "schritte": [
@@ -42,5 +42,5 @@
   "titel": "Wenn einer zu viel Macht hat",
   "text": "Am Nordpol war Oß noch ein ganz normaler Kapitän. In Bozen darf ihm niemand widersprechen, und das tut ihm nicht gut. Darum gibt es heute Gerichte und Gesetze, an die sich auch die Chefs halten müssen."
  },
- "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp12_02b_der-pass.svg"
+ "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp12_02b_der-pass.webp"
 }

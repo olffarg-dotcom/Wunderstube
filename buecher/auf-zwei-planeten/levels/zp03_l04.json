@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Jos Abenteuer am Südpol",
  "buch": "Auf zwei Planeten (Kurd Laßwitz)",
- "bild": "buecher/auf-zwei-planeten/bilder/zp03_04_jos-abenteuer.svg",
+ "bild": "buecher/auf-zwei-planeten/bilder/zp03_04_jos-abenteuer.webp",
  "szene": "Jo fährt seit 25 Jahren mit dem Raumschiff. „Erzähl von deiner ersten Erdfahrt!“, bittet La. Jo grinst. „Wir landeten am Südpol, unser Kapitän hieß All. Der Wind trieb das Schiff ab. Da spannten wir ein langes Seil bis zum Pol und zogen uns daran heran. Plötzlich kamen zwei Bären angetrabt! So etwas kannten wir nicht. Einer packte meinen Freund Tam und lief mit ihm davon. All rannte hinterher und schoss. Der Bär fiel um. Aber die Kugel hatte auch unser Seil getroffen! Es riss. Der Sturm trug das Schiff fort, und All blieb mit den anderen im Eis zurück.“",
  "sternzeit": null,
  "schritte": [
@@ -88,5 +88,5 @@
   "titel": "Eisbären am Südpol?",
   "text": "Hier hat sich Laßwitz geirrt! Eisbären leben nur im Norden. Am Südpol gibt es keine, dort leben an den Küsten Pinguine. 1897 war noch nie jemand am Südpol gewesen. Der erste Mensch kam 1911 dort an."
  },
- "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp03_04b_das-seil-reisst.svg"
+ "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp03_04b_das-seil-reisst.webp"
 }

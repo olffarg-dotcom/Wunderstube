@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Kultor Ell",
  "buch": "Auf zwei Planeten (Kurd Laßwitz)",
- "bild": "buecher/auf-zwei-planeten/bilder/zp12_01_kultor-ell.svg",
+ "bild": "buecher/auf-zwei-planeten/bilder/zp12_01_kultor-ell.webp",
  "szene": "Ell wohnt jetzt in einem Palast in Berlin. Er ist der Kultor, der oberste Lehrer der Deutschen. Zwei Minister schimpfen über seine Gesetze. Er bleibt ganz ruhig. „Ich will den Menschen Freiheit bringen“, sagt er. Da kommt sein alter Freund Hil, der Arzt. Er geht gebückt und sieht krank aus. „Der Regen macht uns verrückt“, sagt er. „Viele von uns werden zornig und gemein. Und noch etwas: Eine Krankheit vom Mars könnte die Menschen anstecken. Eine Impfung hilft dagegen.“ „Dann müssen wir es ihnen sagen!“, ruft Ell. „Besser nicht“, flüstert Hil.",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Impfen",
   "text": "Eine Impfung zeigt dem Körper, wie ein Krankheitserreger aussieht. Dann erkennt er ihn beim nächsten Mal sofort. Die erste Impfung gab es 1796 gegen die Pocken. Heute sind die Pocken ausgerottet. Wichtig ist, dass man erklärt, was man tut!"
  },
- "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp12_01b_drei-treppen-hoch.svg"
+ "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp12_01b_drei-treppen-hoch.webp"
 }

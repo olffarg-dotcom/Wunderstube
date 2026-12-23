@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Freier Wille",
  "buch": "Auf zwei Planeten (Kurd Laßwitz)",
- "bild": "buecher/auf-zwei-planeten/bilder/zp05_04_freier-wille.svg",
+ "bild": "buecher/auf-zwei-planeten/bilder/zp05_04_freier-wille.webp",
  "szene": "„Sie kommen also mit“, sagt Ill freundlich. „Wir möchten nicht, dass die Menschen zu früh von uns erfahren. Sie könnten Dummheiten machen.“ Grunthe denkt nach. Er weiß nicht, ob die Martier Glück bringen oder Unglück. Aber genau deshalb müssen die Menschen Bescheid wissen und selbst entscheiden dürfen! Das sagt ihm sein Gewissen. Leise fragt er Saltner. „Ablehnen“, flüstert der zurück. Grunthe hat noch einen guten Trumpf: Die Martier sagen selbst, dass jeder frei ist. Also müssen sie ihn auch gehen lassen. Er steht auf.",
  "sternzeit": null,
  "schritte": [
@@ -86,5 +86,5 @@
   "titel": "Laßwitz und die Freiheit",
   "text": "Kurd Laßwitz war Lehrer für Mathematik und Physik in Gotha. Sein Lieblingsdenker war Immanuel Kant. Der schrieb, dass jeder Mensch frei ist und selbst herausfinden soll, was richtig ist. Das steckt auch in seinen Martiern."
  },
- "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp05_04b_niemand-haelt-sie-auf.svg"
+ "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp05_04b_niemand-haelt-sie-auf.webp"
 }

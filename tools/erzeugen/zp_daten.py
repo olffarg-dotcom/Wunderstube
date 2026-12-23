@@ -75,7 +75,7 @@ T[9, 1] = [('fragen', 'Was steht in der Zeitung?', ['† Er wird rot vor Wut, al
 T[9, 2] = [('brett', '† Ell will den Menschen helfen, auch gegen ihren Willen. Saltner will das nicht.')]
 T[9, 3] = [('leiste', '† Erst muss etwas geschehen. Das Bild an der Wand kommt ganz am Schluss.')]
 T[9, 4] = [such('Finde fünf Dinge auf dem Bild aus der Vergangenheit.', [('Kriegsschiff', 30, 24, 12), ('Ruderboot mit acht Matrosen', 58, 40, 10), ('Großes Boot der Inuit', 40, 66, 11), ('Mann mit der Mütze', 48, 60, 5), ('Eisscholle', 80, 76, 10)],
-  '† Der Mann mit der Mütze sitzt bei den Inuit im Boot.')]
+  '† Der Mann mit der Mütze steht bei den Inuit im Boot.')]
 # ---------------------------------------------------------------- 10 Durch die Wüste Gol
 T[10, 1] = [('fragen', 'Was ist hier geschehen?', ['† Auf dem Mars nimmt man sein Haus einfach mit.', '† Er will sie zur Erde schicken, und niemand darf es wissen.', '† Er hört ihre Stimme, obwohl sie nicht da ist.'])]
 T[10, 2] = [weg([(0, 1, 'Bahnhof'), (2, 0, 'Kanal'), (5, 2, 'Industriestraße'), (3, 5, 'Kreuzung'), (1, 7, 'Waldbezirk'), (5, 9, 'Mari')],
@@ -108,6 +108,22 @@ T[14, 2] = [('leiste', '† Ohne Luftschiffe geht nichts. Das falsche Telegramm 
 T[14, 3] = [('brett', '† Alles, was den Menschen die Freiheit nimmt, muss weg.')]
 T[14, 4] = [reihe('Zeichen', [U, R, O, L, R]), ('fragen', 'Was tut Ell?', ['† Der Kapitän weiß noch nichts davon.', '† Die Station über dem Pol wird angegriffen.', '† Das Schiff fliegt sehr, sehr hoch.'])]
 
-# Suchbilder: Tippflächen nach den fertigen Bildern (Rechtecke x0, y0, x1, y1 in %) – folgt mit den Bildern
-FLAECHEN = {}
+# Suchbilder: Tippflächen nach den fertigen Bildern (Rechtecke x0, y0, x1, y1 in %)
+FLAECHEN = {
+ (1, 3): ([('Dunkles Loch', (38.5, 44.5, 61, 50.5)), ('Geländer', (36.5, 41.5, 63.5, 44.5), (38, 50.5, 62, 53)), ('Große Säule', (47, 55.5, 53.5, 68.8)),
+           ('Metallspeichen', (10.5, 47.8, 33.5, 49.1), (67, 47.7, 90, 49.1), (48.5, 36, 51.5, 41.5), (40, 55, 46, 62.5), (60, 53.5, 67, 58.5), (12, 45, 33, 46.2)),
+           ('Bunte Figuren am Boden', (12, 46.3, 24, 47.7), (13.5, 49.2, 30, 51), (41.8, 62.7, 47, 65.3), (53.6, 62.6, 58.5, 65.4), (77, 49.2, 90, 51), (41.3, 36.5, 48.3, 40), (32, 53, 39.5, 64), (52, 37.5, 78, 44), (24, 38.5, 40, 44.5), (54, 56, 60, 62))], []),
+ (2, 3): ([('Erster Mond', (31.5, 9.5, 45.5, 18)), ('Zweiter Mond', (80, 28, 90, 34.5)), ('Heller Stern', (55, 13, 75.5, 28.5)),
+           ('Frau mit großen Augen', (27, 30, 45, 79), (45, 29, 60, 42)), ('Tafel mit dem Stern', (60.5, 49.5, 87.5, 72))], []),
+ (4, 3): ([('Bavaria', (60, 57.5, 74.5, 84)), ('Dunkler Bergsee', (33, 53, 60, 58), (15, 58, 60, 65), (60, 53, 98, 57.3)), ('Berg voll Schnee', (28, 4, 98, 27.5), (0, 12, 50, 33)),
+           ('Alte Burg', (53, 28, 84, 40), (49, 40, 83, 47)), ('Kleines weißes Haus', (31, 41, 41.5, 45.2))], []),
+ (5, 2): ([('Fahne mit dem Kranz', (34.5, 19, 65, 37.5)), ('Ill', (40, 38, 60, 59.8)), ('Las Schreibmaschine', (29.5, 57.5, 41.5, 64), (23.5, 62, 42, 76.5)),
+           ('Sprechapparat', (60.3, 50.5, 75, 59), (62.5, 59, 75, 77.8)), ('Zwei leere Stühle', (53.5, 78, 95, 99))], []),
+ (8, 3): ([('Becken mit duftender Luft', (53.5, 60.5, 72.5, 66.8), (54, 66.8, 68.5, 78), (61, 49, 67.5, 60.5)), ('Uhrwerk am Kasten', (81, 44, 100, 64)), ('Leerer Stuhl†', (69.5, 67, 90, 84), (53, 78.5, 89, 100)),
+           ('Dame mit den Armen im Kasten', (54, 45.8, 61, 60), (46, 51.5, 54, 57.5), (39.5, 60, 53, 71.5)), ('Schild mit dem Namen', (68, 53.5, 81.5, 60))], []),
+ (9, 4): ([('Kriegsschiff', (14.5, 21.5, 55.5, 41.2)), ('Ruderboot mit acht Matrosen', (8, 42.2, 38.5, 49.8)), ('Großes Boot der Inuit', (44, 48.7, 91, 54.8), (51, 43, 60.5, 48.7), (72.8, 42, 90.5, 48.7)),
+           ('Mann mit der Mütze', (59.5, 35.5, 72.5, 48.5)), ('Eisscholle', (11, 54, 49.5, 63.5))], []),
+ (13, 1): ([('Zwei Damen mit Riesenhüten', (3, 47.7, 50, 99)), ('Reiter auf dem Pferd', (2, 23.5, 29, 46.5)), ('Martier mit Glockenhelm', (64.5, 34.5, 78.5, 43), (58, 43, 98, 73.5)),
+            ('Schutzmann', (38.5, 30.5, 63, 47.5), (50.5, 47.5, 57.5, 60)), ('Glitzerndes Schaufenster', (69.5, 11.5, 100, 34), (78.7, 34, 100, 41.5))], []),
+}
 for nr, (ziele, stoerer) in FLAECHEN.items(): tippflaechen(dict(schritte=T[nr]), ziele, stoerer)

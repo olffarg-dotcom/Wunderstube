@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Ein kühner Plan",
  "buch": "Auf zwei Planeten (Kurd Laßwitz)",
- "bild": "buecher/auf-zwei-planeten/bilder/zp14_02_ein-kuehner-plan.svg",
+ "bild": "buecher/auf-zwei-planeten/bilder/zp14_02_ein-kuehner-plan.webp",
  "szene": "Zwei Jahre vergehen. Die neuen Chefs vom Mars sind streng. Sie verlangen immer mehr Geld. Dann verkünden sie ein böses Gesetz: Menschen haben kein Recht auf Freiheit. Doch tief im Urwald von Amerika bauen Ingenieure heimlich eigene Luftschiffe. Sie sehen genauso aus wie die vom Mars! Als die Flotte der Martier losfliegt, um Amerika zu besetzen, fliegen die Menschen in die andere Richtung: zum Nordpol. Dort hält man sie für Freunde. Blitzschnell besetzen sie die Insel. Dann schicken sie ein falsches Telegramm: „Bitte sofort zurückkommen!“ Und der oberste Martier kommt angeflogen.",
  "sternzeit": null,
  "schritte": [
@@ -88,5 +88,5 @@
   "titel": "Das Trojanische Pferd",
   "text": "Den Trick gibt es schon in einer uralten Sage. Griechische Krieger versteckten sich in einem riesigen Holzpferd. Die Trojaner zogen es selbst in ihre Stadt! Ein Computerprogramm, das nur so tut, als sei es nett, heißt heute „Trojaner“."
  },
- "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp14_02b_die-insel-gehoert-uns.svg"
+ "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp14_02b_die-insel-gehoert-uns.webp"
 }

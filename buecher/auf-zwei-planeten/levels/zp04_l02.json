@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Ein Raumschiff legt ab",
  "buch": "Auf zwei Planeten (Kurd Laßwitz)",
- "bild": "buecher/auf-zwei-planeten/bilder/zp04_02_ein-raumschiff-legt-ab.svg",
+ "bild": "buecher/auf-zwei-planeten/bilder/zp04_02_ein-raumschiff-legt-ab.webp",
  "szene": "Unter der durchsichtigen Decke der großen Halle liegen fünf Raumschiffe. Es sind riesige Kugeln, glatt wie Seifenblasen. Eine davon ist Jos „Komet“, und gleich geht es los zum Mars. Die Reisenden winken mit Tüchern. Die Luke wird geschlossen. Eine Hebemaschine schiebt das Schiff aus seinem Lager nach oben. Jo steht auf der Brücke und schaut auf die Uhr. Jetzt drückt er auf den Griff! Die Stütze sinkt weg, und die Kugel schwebt ganz frei. Sie zittert nicht, sie brummt nicht. Langsam, ganz langsam gleitet sie über den Rand hinaus.",
  "sternzeit": null,
  "schritte": [
@@ -88,5 +88,5 @@
   "titel": "Wie lange zum Mars?",
   "text": "In Laßwitz' Buch dauert die Reise bei guter Stellung der Planeten etwa dreißig Tage. Heutige Raumsonden brauchen sechs bis elf Monate. Menschen sind noch nie zum Mars geflogen."
  },
- "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp04_02b_ueber-dem-abgrund.svg"
+ "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp04_02b_ueber-dem-abgrund.webp"
 }

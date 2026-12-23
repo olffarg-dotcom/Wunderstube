@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Fünf Forderungen",
  "buch": "Auf zwei Planeten (Kurd Laßwitz)",
- "bild": "buecher/auf-zwei-planeten/bilder/zp11_01_fuenf-forderungen.svg",
+ "bild": "buecher/auf-zwei-planeten/bilder/zp11_01_fuenf-forderungen.webp",
  "szene": "Es ist Januar. In Australien landen Luftschiffe. Alle Zeitungen schreien es heraus: Die Martier sind auf der Erde! Ihr Gesandter heißt Kal. Er schickt eine Liste nach London. Kapitän Keswick hat zwei Martier gefangen und auf ein Luftschiff geschossen. Dafür soll England sich entschuldigen, die Schuldigen bestrafen und viel Geld bezahlen. Aber die Liste geht noch weiter, und das betrifft alle Länder: Die beiden Pole sollen dem Mars gehören. Martier dürfen überall auf der Erde wohnen. Und sie dürfen mit allen Handel treiben. Die Regierungen reden und reden. Was soll man antworten?",
  "sternzeit": null,
  "schritte": [
@@ -96,5 +96,5 @@
   "titel": "Wem gehört der Südpol?",
   "text": "Sieben Länder wollten Stücke davon haben. Aber ihre Ansprüche ruhen, denn seit 1961 gilt ein Vertrag: Die Antarktis ist für Forschung und Frieden da. Kämpfen und Waffentests sind dort verboten. Das haben sich die Menschen ganz ohne Martier ausgedacht."
  },
- "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp11_01b_luftschiffe-ueber-berlin.svg"
+ "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp11_01b_luftschiffe-ueber-berlin.webp"
 }

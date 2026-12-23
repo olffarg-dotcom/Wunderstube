@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Die Erde im Museum",
  "buch": "Auf zwei Planeten (Kurd Laßwitz)",
- "bild": "buecher/auf-zwei-planeten/bilder/zp08_05_die-erde-im-museum.svg",
+ "bild": "buecher/auf-zwei-planeten/bilder/zp08_05_die-erde-im-museum.webp",
  "szene": "„Sammlungen von der Erde“ steht über dem nächsten Haus. Isma will hinein. In einem Zimmer ist alles so schwer wie auf der Erde. Endlich tanzen! Draußen am Geländer lehnt eine Figur. „Da haben sie ja den Saltner hingestellt“, lacht Isma. „Grüß Gott!“, ruft die Figur und dreht sich um. Er ist es wirklich! Zusammen sehen sie ein Theaterstück aus Licht: der Streit am Steinturm. Aber die Engländer tanzen darin einen wilden Kriegstanz und sehen aus wie Teufel. „So benehmen die sich doch gar nicht!“, schimpft Saltner. Was war wirklich, was ist erfunden?",
  "sternzeit": null,
  "schritte": [
@@ -96,5 +96,5 @@
   "titel": "Stimmt das wirklich?",
   "text": "Bilder können lügen, wenn jemand etwas dazuerfindet oder weglässt. Frag dich immer: Wer zeigt mir das, und war er dabei? Kino gab es übrigens gerade erst zwei Jahre, als das Buch erschien."
  },
- "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp08_05b_gruess-gott.svg"
+ "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp08_05b_gruess-gott.webp"
 }

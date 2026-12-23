@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Zwei Martierinnen in Berlin",
  "buch": "Auf zwei Planeten (Kurd Laßwitz)",
- "bild": "buecher/auf-zwei-planeten/bilder/zp13_01_zwei-martierinnen-in-berlin.svg",
+ "bild": "buecher/auf-zwei-planeten/bilder/zp13_01_zwei-martierinnen-in-berlin.webp",
  "szene": "Wie ein goldener Pfeil fliegt Las eigenes Luftschiff nach Berlin. Ihr Vater hat es ihr geschenkt. Sie und ihre Freundin Se wollen ausprobieren, wie Menschen leben. Damit niemand sie erkennt, tragen sie riesige Hüte mit Schleiern. In den Hüten steckt ein Schutz gegen die Erdschwere. Wie laut es hier ist! Es klingelt und pfeift. „Was ist das für ein Tier mit einem Menschen obendrauf?“, fragt Se entsetzt. „Ein Pferd“, sagt La. Da scheut das Pferd vor einem Martier mit Glockenhelm und wirft ihn um! Ein Schutzmann eilt herbei. In den Schaufenstern glitzert es.",
  "sternzeit": null,
  "schritte": [
@@ -16,37 +16,95 @@
     {
      "id": "z1",
      "name": "Zwei Damen mit Riesenhüten",
-     "x": 42,
-     "y": 62,
-     "r": 13
+     "x": 26.5,
+     "y": 73.3,
+     "r": 23.5,
+     "flaechen": [
+      {
+       "x": 3,
+       "y": 47.7,
+       "w": 47,
+       "h": 51.3
+      }
+     ]
     },
     {
      "id": "z2",
      "name": "Reiter auf dem Pferd",
-     "x": 70,
-     "y": 44,
-     "r": 10
+     "x": 15.5,
+     "y": 35.0,
+     "r": 13.5,
+     "flaechen": [
+      {
+       "x": 2,
+       "y": 23.5,
+       "w": 27,
+       "h": 23.0
+      }
+     ]
     },
     {
      "id": "z3",
      "name": "Martier mit Glockenhelm",
-     "x": 24,
-     "y": 46,
-     "r": 9
+     "x": 71.5,
+     "y": 38.8,
+     "r": 7.0,
+     "flaechen": [
+      {
+       "x": 64.5,
+       "y": 34.5,
+       "w": 14.0,
+       "h": 8.5
+      },
+      {
+       "x": 58,
+       "y": 43,
+       "w": 40,
+       "h": 30.5
+      }
+     ]
     },
     {
      "id": "z4",
      "name": "Schutzmann",
-     "x": 60,
-     "y": 78,
-     "r": 8
+     "x": 50.8,
+     "y": 39.0,
+     "r": 12.2,
+     "flaechen": [
+      {
+       "x": 38.5,
+       "y": 30.5,
+       "w": 24.5,
+       "h": 17.0
+      },
+      {
+       "x": 50.5,
+       "y": 47.5,
+       "w": 7.0,
+       "h": 12.5
+      }
+     ]
     },
     {
      "id": "z5",
      "name": "Glitzerndes Schaufenster",
-     "x": 86,
-     "y": 62,
-     "r": 11
+     "x": 84.8,
+     "y": 22.8,
+     "r": 15.2,
+     "flaechen": [
+      {
+       "x": 69.5,
+       "y": 11.5,
+       "w": 30.5,
+       "h": 22.5
+      },
+      {
+       "x": 78.7,
+       "y": 34,
+       "w": 21.3,
+       "h": 7.5
+      }
+     ]
     }
    ],
    "stoerer": [],
@@ -69,5 +127,5 @@
   "titel": "Hüte wie Wagenräder",
   "text": "Um 1900 wurden Damenhüte tatsächlich immer größer, mit Federn, Blumen und ganzen Vögeln darauf. Im Theater musste man sie abnehmen, damit die Leute dahinter etwas sehen konnten."
  },
- "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp13_01b_wuerstchen-mit-kraut.svg"
+ "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp13_01b_wuerstchen-mit-kraut.webp"
 }

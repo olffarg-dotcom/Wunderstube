@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Straßen, die fahren",
  "buch": "Auf zwei Planeten (Kurd Laßwitz)",
- "bild": "buecher/auf-zwei-planeten/bilder/zp08_02_strassen-die-fahren.svg",
+ "bild": "buecher/auf-zwei-planeten/bilder/zp08_02_strassen-die-fahren.webp",
  "szene": "Ell holt Isma zu einem Ausflug ab. Sein kleiner Schlitten hat einen Motor unter dem Sitz. Sie gleiten durch einen Wald, dessen Bäume höher sind als Kirchtürme. Arbeiter sägen gerade einen uralten Baum ab. Er fällt nicht um! Ballons heben ihn hoch und tragen ihn davon. Ein kleiner Junge schenkt Isma ein Knäuel Spinnenseide. „Weil du kleine Augen hast“, sagt er mitleidig. Dann kommen sie zur großen Straße. Hier bewegt sich nicht nur der Schlitten, sondern die Straße selbst! Außen läuft sie langsam, in der Mitte rasend schnell. Ell muss einen Streifen nach dem anderen nehmen.",
  "sternzeit": null,
  "schritte": [
@@ -121,5 +121,5 @@
   "titel": "Rollende Gehwege",
   "text": "Laßwitz hat sich das nicht nur ausgedacht. Im Jahr 1893 fuhr auf der Weltausstellung in Chicago der erste rollende Gehweg. Heute findest du sie an Flughäfen, nur viel langsamer."
  },
- "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp08_02b_kleine-augen.svg"
+ "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp08_02b_kleine-augen.webp"
 }

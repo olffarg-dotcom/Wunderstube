@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Das heimliche Frühstück",
  "buch": "Auf zwei Planeten (Kurd Laßwitz)",
- "bild": "buecher/auf-zwei-planeten/bilder/zp08_04_das-heimliche-fruehstueck.svg",
+ "bild": "buecher/auf-zwei-planeten/bilder/zp08_04_das-heimliche-fruehstueck.webp",
  "szene": "Isma hat Hunger. Aber auf dem Mars isst man nur allein, bei geschlossener Tür. Zusammen essen gilt als furchtbar unanständig! „Ich habe Butterbrote dabei“, flüstert Ell. Ismas Augen blitzen. Tief im Wald, an einer Quelle, finden sie ein Versteck. Sie schauen sich um. Niemand da? Dann packen sie aus und essen zusammen wie zu Hause unter den Tannen. Isma trinkt aus dem Becher und gibt ihn Ell. Da braust es plötzlich in der Ferne. Kommt jemand? Nein, es ist nur das Mittagszeichen. Aber Ell wird auf einmal ernst.",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Andere Länder, andere Sitten",
   "text": "In Japan darf man Nudelsuppe laut schlürfen. In Indien essen viele Menschen mit der rechten Hand statt mit der Gabel. Was richtig ist, hängt davon ab, wo man lebt!"
  },
- "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp08_04b_das-mittagszeichen.svg"
+ "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp08_04b_das-mittagszeichen.webp"
 }

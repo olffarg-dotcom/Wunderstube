@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Reise im Schlafcoupé",
  "buch": "Auf zwei Planeten (Kurd Laßwitz)",
- "bild": "buecher/auf-zwei-planeten/bilder/zp10_02_reise-im-schlafcoupe.svg",
+ "bild": "buecher/auf-zwei-planeten/bilder/zp10_02_reise-im-schlafcoupe.webp",
  "szene": "Am Bahnhof gibt es keine Fahrkarten und keinen Schaffner. Es stehen dort nur lauter kleine Kammern in einer langen Reihe. Saltner wirft eine Goldmünze ein, und eine Tür springt auf. Drinnen gibt es einen Sessel, einen Tisch und einen Automaten mit Essen. Er schreibt sein Ziel auf ein Kärtchen und steckt es in den Rahmen. Dann zieht er an einem Griff. Schwupp, der Sessel wird zum Bett! Kein Rattern, kein Pfiff. Während Saltner schläft, wird seine Kammer von Zug zu Zug geschoben, wie ein Brief mit Adresse. Dreitausend Kilometer weit!",
  "sternzeit": null,
  "schritte": [
@@ -103,5 +103,5 @@
   "titel": "Schlafwagen",
   "text": "Den Orient-Express gab es schon seit 1883. Reiche Leute schliefen darin auf dem Weg von Paris nach Konstantinopel. Auch heute fahren in Europa wieder mehr Nachtzüge. Man steigt am Abend ein und wacht in einem anderen Land auf."
  },
- "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp10_02b_das-weck-kissen.svg"
+ "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp10_02b_das-weck-kissen.webp"
 }

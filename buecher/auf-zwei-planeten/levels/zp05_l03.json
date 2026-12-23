@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Einspruch!",
  "buch": "Auf zwei Planeten (Kurd Laßwitz)",
- "bild": "buecher/auf-zwei-planeten/bilder/zp05_03_einspruch.svg",
+ "bild": "buecher/auf-zwei-planeten/bilder/zp05_03_einspruch.webp",
  "szene": "Ill hält ein Papier in der Hand. Se blitzt Saltner mit den Augen an: Jetzt! Er stupst Grunthe. „Reden Sie, bevor er liest!“ Grunthe springt auf. „Ich bitte ums Wort!“ Alle drehen sich um. So etwas hat noch keiner gewagt. Grunthes Herz klopft. Erst will er sich für die Rettung bedanken. Dann will er sagen, dass sie keine Vertreter der Erde sind, sondern einfache Leute. Und zum Schluss, dass die Martier hier kein Recht haben, über Menschen zu bestimmen. Denn der Pol liegt nicht auf dem Mars, sondern auf der Erde.",
  "sternzeit": null,
  "schritte": [
@@ -86,5 +86,5 @@
   "titel": "Wem gehört der Nordpol?",
   "text": "Er gehört keinem Land. Er liegt mitten im Meer, und die hohe See ist für alle da. Auch den Weltraum, den Mond und den Mars darf sich kein Staat nehmen. Das steht in einem Vertrag von 1967."
  },
- "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp05_03b_die-einladung.svg"
+ "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp05_03b_die-einladung.webp"
 }

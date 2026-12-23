@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Über den Gantkofel",
  "buch": "Auf zwei Planeten (Kurd Laßwitz)",
- "bild": "buecher/auf-zwei-planeten/bilder/zp12_04_ueber-den-gantkofel.svg",
+ "bild": "buecher/auf-zwei-planeten/bilder/zp12_04_ueber-den-gantkofel.webp",
  "szene": "Der Wagen rumpelt durch die Nacht. Hinter ihnen leuchtet eine Laterne auf. Ein Riese auf dem Dreirad verfolgt sie! Saltner springt ab und versteckt sich hinter einem Baum. Mit der Marswaffe, die er noch hat, zielt er auf die dünnen Stützen des Glockenhelms. Knacks! Der Helm fällt herunter, und der Riese sackt unter der Erdschwere zusammen. Verletzt ist er nicht. Weiter! In Andrian warten der Bergführer Palaoro und zwei Maultiere. Um drei Uhr brechen sie auf, den steilen Berg hinauf. Rechts die Felswand, links der Abgrund. Oben ist die Grenze.",
  "sternzeit": null,
  "schritte": [
@@ -103,5 +103,5 @@
   "titel": "Der Gantkofel",
   "text": "Den Berg gibt es wirklich! Er steht bei Bozen in Südtirol und ist 1866 Meter hoch. Zur Etsch hin fällt er steil ab wie eine Wand. Laßwitz kannte sich mit Landkarten gut aus."
  },
- "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp12_04b_die-huette.svg"
+ "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp12_04b_die-huette.webp"
 }

@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Die Mutter muss hinaus",
  "buch": "Auf zwei Planeten (Kurd Laßwitz)",
- "bild": "buecher/auf-zwei-planeten/bilder/zp12_03_die-mutter-muss-hinaus.svg",
+ "bild": "buecher/auf-zwei-planeten/bilder/zp12_03_die-mutter-muss-hinaus.webp",
  "szene": "Saltners Mutter ist fast siebzig. Sie hatte schreckliche Angst vor der Impfung und ist nicht hingegangen. Nun sitzt sie eingesperrt in der alten Kaserne. „Ohne Schein lasse ich sie nicht gehen“, sagt der junge Aufseher und fährt los, um ihn zu holen. So lange kann Saltner nicht warten! Er findet seine Mutter. Sie betet. „Komm schnell“, flüstert er. Auf dem Flur steht Doktor Frank. „Halt, das geht nicht!“ Da zeigt Saltner ihm den Pass. „Darin steht, dass ich alle Rechte eines Martiers habe. Und Oß sagt: Jeder Befehl eines Martiers muss befolgt werden.“",
  "sternzeit": null,
  "schritte": [
@@ -88,5 +88,5 @@
   "titel": "Ein Befehl mit Loch",
   "text": "Oß schrieb auf sein Plakat, man müsse jedem Martier gehorchen. An Saltner mit seinem Ehrenpass hat er dabei nicht gedacht. Wer genau liest, findet manchmal die Lücke."
  },
- "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp12_03b_auf-dem-arm.svg"
+ "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp12_03b_auf-dem-arm.webp"
 }

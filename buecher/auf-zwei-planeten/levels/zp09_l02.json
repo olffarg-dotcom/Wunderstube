@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Zwei Meinungen über die Menschen",
  "buch": "Auf zwei Planeten (Kurd Laßwitz)",
- "bild": "buecher/auf-zwei-planeten/bilder/zp09_02_zwei-meinungen-ueber-die-menschen.svg",
+ "bild": "buecher/auf-zwei-planeten/bilder/zp09_02_zwei-meinungen-ueber-die-menschen.webp",
  "szene": "Aber dann wird es ernst. Eine zweite Zeitung rechnet vor, wie viel Geld die Menschen dem Mars zahlen sollen: fünfhundert Milliarden, jedes Jahr! „Meine Million bekommt keiner“, sagt Saltner. „Freiheit muss aus eigener Kraft kommen. Wir sind keine Haustiere.“ Ell widerspricht heftig. „Die Menschen sind wie Kinder, die ihre Medizin nicht nehmen wollen. Der Mars bringt ihnen Frieden und Wissen. Notfalls mit Gewalt.“ Die beiden starren sich an. Früher waren sie Freunde. La hört still zu. Auf wessen Seite steht sie?",
  "sternzeit": null,
  "schritte": [
@@ -96,5 +96,5 @@
   "titel": "Sonnenstrom",
   "text": "Die Martier im Buch zahlen mit Sonnenenergie. Das war 1897 eine verrückte Idee! Heute machen Solarzellen aus Sonnenlicht Strom. In zwei Stunden schickt die Sonne mehr Energie zur Erde, als alle Menschen in einem Jahr verbrauchen."
  },
- "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp09_02b_las-hand.svg"
+ "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp09_02b_las-hand.webp"
 }

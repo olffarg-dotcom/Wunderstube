@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Das kleine Wörterbuch",
  "buch": "Auf zwei Planeten (Kurd Laßwitz)",
- "bild": "buecher/auf-zwei-planeten/bilder/zp02_05_das-kleine-woerterbuch.svg",
+ "bild": "buecher/auf-zwei-planeten/bilder/zp02_05_das-kleine-woerterbuch.webp",
  "szene": "Die Martier haben einen Teil ihrer Sachen gerettet. Saltner räumt auf. Da liegt ja das Futteral, das Grunthe aus dem Ballon geworfen hat! Zwei Flaschen von Ismas Champagner sind sogar noch heil. Und ganz unten steckt ein Päckchen. Drinnen ist ein kleines Buch. „Frau Isma wird uns doch kein Fotoalbum mitgegeben haben?“ Er schlägt es auf. Sein Mund bleibt offen stehen. Es ist ein Wörterbuch: links Deutsch, rechts die Sprache der Martier! Wie kann es so etwas geben? Grunthe greift danach und wirft nur einen Blick hinein. „Das ist Ells Handschrift“, sagt er leise.",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Wörter der Martier",
   "text": "Laßwitz erfand einen kleinen Wortschatz: Nu ist der Mars, Ba die Erde, ein Nume ein Martier, ein Bat ein Mensch, zwei sind Bate. Und „Ko bate“ heißt „Arme Menschen“. Das sagte Ell gern, wenn ihn niemand verstand."
  },
- "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp02_05b_besuch-kommt.svg"
+ "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp02_05b_besuch-kommt.webp"
 }

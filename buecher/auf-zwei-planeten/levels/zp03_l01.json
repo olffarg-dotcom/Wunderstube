@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Schwer auf der Erde, leicht auf dem Mars",
  "buch": "Auf zwei Planeten (Kurd Laßwitz)",
- "bild": "buecher/auf-zwei-planeten/bilder/zp03_01_der-strich.svg",
+ "bild": "buecher/auf-zwei-planeten/bilder/zp03_01_der-strich.webp",
  "szene": "Auf dem Mars ist alles nur ein Drittel so schwer wie auf der Erde. Darum können die Martier im Flur der Insel nur gebückt schleichen. In ihren Zimmern aber stellen sie die Schwere ab. Für die Gäste haben sie ein Zimmer geteilt. Mitten über den Boden läuft eine Linie. Saltner nennt sie „den Strich“. Auf der einen Seite ist es wie auf der Erde. Dort steht er fest, und La kann sich kaum aufrecht halten. Auf der anderen Seite ist es wie auf dem Mars. Dort schwebt La wie eine Fee, ein kleiner Schritt wird zum Luftsprung, und Saltner hebt zwei Männer auf einmal hoch!",
  "sternzeit": null,
  "schritte": [
@@ -96,5 +96,5 @@
   "titel": "Wie viel wiegst du auf dem Mars?",
   "text": "Teile dein Gewicht ungefähr durch drei. Wer hier 30 Kilo wiegt, wäre auf dem Mars so leicht wie hier mit etwa 11 Kilo. Die Muskeln bleiben aber gleich stark, deshalb könntest du viel höher springen."
  },
- "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp03_01b_plumps.svg"
+ "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp03_01b_plumps.webp"
 }

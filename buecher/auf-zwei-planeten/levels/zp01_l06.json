@@ -5,7 +5,7 @@
  "level": 6,
  "titel": "Sturz ins Meer",
  "buch": "Auf zwei Planeten (Kurd Laßwitz)",
- "bild": "buecher/auf-zwei-planeten/bilder/zp01_06_sturz-ins-meer.svg",
+ "bild": "buecher/auf-zwei-planeten/bilder/zp01_06_sturz-ins-meer.webp",
  "szene": "Ein stechender Schmerz im Fuß weckt Grunthe. Der Ballon sinkt! Aber der Korb hängt ganz schief, und alles liegt durcheinander. „Liegen Sie still!“, ruft er Saltner zu. Zu spät. Saltner rollt über den Rand. Nur seine Knie hängen noch in einer Seilschlinge, tausend Meter über dem Meer! Grunthe reißt seinen Fuß los und klettert an den Tauen hoch. Dort löst er ein langes Seil und lässt es schwingen, hin und her, immer näher an Saltner heran. Saltner streckt die Hände aus. Jetzt!",
  "sternzeit": null,
  "schritte": [
@@ -42,5 +42,5 @@
   "titel": "Ballon ohne Steuer",
   "text": "Einen Ballon kann man kaum lenken, er fliegt mit dem Wind. Im Sommer 1897, im Jahr dieses Buches, wollte der Schwede Salomon Andrée mit zwei Begleitern wirklich im Ballon zum Nordpol. Sie kamen nicht zurück."
  },
- "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp01_06b_wie-eine-schildkroete.svg"
+ "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp01_06b_wie-eine-schildkroete.webp"
 }

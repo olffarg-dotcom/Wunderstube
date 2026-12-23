@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Auffahrt im Flugwagen",
  "buch": "Auf zwei Planeten (Kurd Laßwitz)",
- "bild": "buecher/auf-zwei-planeten/bilder/zp04_01_auffahrt-im-flugwagen.svg",
+ "bild": "buecher/auf-zwei-planeten/bilder/zp04_01_auffahrt-im-flugwagen.webp",
  "szene": "Über dem Pol schwebt ein riesiger Ring, so hoch, dass man ihn von unten nicht sieht: 6356 Kilometer! Dort ist der Bahnhof der Martier. Heute dürfen Grunthe und Saltner mit hinauf. Der Flugwagen ist eine Kugel ohne Fenster. „Stellen Sie sich in das Gestell und halten Sie sich fest“, sagt La. Eine tiefe Glocke, dann ein dumpfer Knall. Plötzlich ist nichts mehr schwer! La und zwei Freundinnen stoßen sich vom Boden und von den Wänden ab und tanzen durch die Luft. Grunthe lässt sein Fernrohr los. Es bleibt einfach schweben.",
  "sternzeit": null,
  "schritte": [
@@ -42,5 +42,5 @@
   "titel": "Fahrstuhl ins All",
   "text": "Forscher überlegen heute wirklich, ob man einen Aufzug in den Weltraum bauen könnte, an einem sehr langen Seil. Das Seil müsste viel fester sein als alles, was man bisher herstellen kann."
  },
- "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp04_01b_grunthe-schwebt.svg"
+ "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp04_01b_grunthe-schwebt.webp"
 }

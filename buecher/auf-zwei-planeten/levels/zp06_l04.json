@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Ismas Entschluss",
  "buch": "Auf zwei Planeten (Kurd Laßwitz)",
- "bild": "buecher/auf-zwei-planeten/bilder/zp06_04_ismas-entschluss.svg",
+ "bild": "buecher/auf-zwei-planeten/bilder/zp06_04_ismas-entschluss.webp",
  "szene": "Am Morgen steht Isma vor der Sternwarte. Eine zweite Taube ist gekommen! Ihr Mann hat sich mit dem Fallschirm gerettet. Er zieht mit Inuit nach Süden, durch Eis und Dunkelheit. Isma muss etwas tun. Da hört sie von dem Luftschiff: In sechs Stunden ist es am Pol! „Nehmt mich mit“, sagt sie. „Ich will meinen Mann suchen.“ Ell erschrickt. Die Reise ist gefährlich. Aber Isma hat gute Gründe. Sie will ihren Mann nicht im Stich lassen. Eine Frau erkennt den eigenen Mann, auch wenn andere ihn übersehen. Und es dauert ja vielleicht nur ein paar Tage.",
  "sternzeit": null,
  "schritte": [
@@ -86,5 +86,5 @@
   "titel": "Fallschirme",
   "text": "Schon vor über 200 Jahren sprangen Menschen mit Fallschirmen aus Ballons. Eine der mutigsten war Käthe Paulus. Sie sprang seit 1893 ab und erfand später einen Fallschirm, den man zu einem Paket falten konnte."
  },
- "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp06_04b_extrablatt.svg"
+ "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp06_04b_extrablatt.webp"
 }

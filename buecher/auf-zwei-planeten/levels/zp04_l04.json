@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Was ist ein Spiel?",
  "buch": "Auf zwei Planeten (Kurd Laßwitz)",
- "bild": "buecher/auf-zwei-planeten/bilder/zp04_04_was-ist-ein-spiel.svg",
+ "bild": "buecher/auf-zwei-planeten/bilder/zp04_04_was-ist-ein-spiel.webp",
  "szene": "Vorher auf dem Balkon des Rings: Der Himmel ist schwarz, die Sterne funkeln, und unter ihnen schwebt die Erde. La zeigt auf den hellsten Stern. „Dort ist meine Heimat.“ „Und dort ist meine“, sagt Saltner. Da gibt er ihr einen Kuss. Er hat sich verliebt! La lächelt. Aber sie wird auch ernst. „Vergiss nicht, dass ich eine Nume bin. Bei uns gilt eine Regel: Liebe darf niemals unfrei machen.“ Darum ist es für sie wie ein schönes Spiel. Jeder darf mitspielen, und jeder darf aufhören. Auf der Erde müsste sie immer gebückt gehen. Und er? Könnte er auf dem Mars leben?",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Die Erde als blaue Kugel",
   "text": "Erst 1968 sahen Menschen mit eigenen Augen die ganze Erde aus der Ferne. Drei Astronauten von Apollo 8 fotografierten, wie sie über dem Mond aufging. Das Bild wurde weltberühmt."
  },
- "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp04_04b_das-rote-schiff.svg"
+ "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp04_04b_das-rote-schiff.webp"
 }

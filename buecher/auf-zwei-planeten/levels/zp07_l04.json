@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Kein Rückweg",
  "buch": "Auf zwei Planeten (Kurd Laßwitz)",
- "bild": "buecher/auf-zwei-planeten/bilder/zp07_04_kein-rueckweg.svg",
+ "bild": "buecher/auf-zwei-planeten/bilder/zp07_04_kein-rueckweg.webp",
  "szene": "Endlich weiter zum Pol! Da klopft es hart gegen die Flügel. Die Engländer schießen ihnen nach, und eine Kugel trifft den Apparat, der das Schiff leicht macht. Schief und langsam humpelt es bis zur Insel. Isma wartet einen ganzen Tag. Dann kommt Ell mit ernstem Gesicht. „Das Luftschiff ist kaputt. Reparieren kann man es nur auf dem Mars.“ „Und Hugo?“, fragt Isma. „Wir können ihn jetzt nicht suchen. Und zurück nach Friedau können wir auch nicht mehr, nicht in diesem Jahr.“ Bald wird es am Pol für Monate dunkel. Alle müssen fort.",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Polarnacht",
   "text": "Am Nordpol gibt es im Jahr nur einen Sonnenaufgang, im März, und einen Sonnenuntergang, im September. Dazwischen liegt ein halbes Jahr Tag und ein halbes Jahr Nacht."
  },
- "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp07_04b_zum-mars.svg"
+ "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp07_04b_zum-mars.webp"
 }

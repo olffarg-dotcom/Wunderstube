@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Höher als das Kriegsschiff",
  "buch": "Auf zwei Planeten (Kurd Laßwitz)",
- "bild": "buecher/auf-zwei-planeten/bilder/zp13_04_hoeher-als-das-kriegsschiff.svg",
+ "bild": "buecher/auf-zwei-planeten/bilder/zp13_04_hoeher-als-das-kriegsschiff.webp",
  "szene": "Saltner sitzt in der Falle. Oben auf dem Berg suchen Martier, unten auf der Waldwiese liegt ein Luftschiff. Seine Mutter kann nicht weiter. „Nun ist alles verloren“, denkt er. Da steht jemand vor ihm, unter einem großen Hut. „La!“ Sie fällt ihm um den Hals. „Ich will bei dir bleiben, auf der Erde oder wo du willst.“ Es ist ihr eigenes Schiff! Schnell steigen alle ein. Doch schon rauscht ein Kriegsschiff heran. „Volle Kraft!“, ruft La. Sie schießen senkrecht hinauf, höher als alle Berge. Das Kriegsschiff schraubt sich hinterher.",
  "sternzeit": null,
  "schritte": [
@@ -103,5 +103,5 @@
   "titel": "Dünne Luft",
   "text": "Je höher man steigt, desto dünner wird die Luft. In Flugzeugen, die über zehn Kilometer hoch fliegen, muss deshalb Luft in die Kabine gepumpt werden. Dafür bremst dünne Luft weniger, und man ist schneller. Das wusste Laßwitz schon."
  },
- "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp13_04b_ich-will.svg"
+ "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp13_04b_ich-will.webp"
 }

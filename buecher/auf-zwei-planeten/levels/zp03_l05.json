@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Zu nah an der Sonne",
  "buch": "Auf zwei Planeten (Kurd Laßwitz)",
- "bild": "buecher/auf-zwei-planeten/bilder/zp03_05_zu-nah-an-der-sonne.svg",
+ "bild": "buecher/auf-zwei-planeten/bilder/zp03_05_zu-nah-an-der-sonne.webp",
  "szene": "„Wir wollten umkehren und All holen“, erzählt Jo weiter. „Aber dann bekam unsere Kugel Beulen, und der Mond zog uns vom Weg ab. Zur Erde zurück ging es nicht mehr. Und der Mars stand weit weg, hinter der Sonne. Da hatte unser Steuermann Mitt eine verrückte Idee: quer über die Erdbahn und ganz dicht an der Sonne vorbei! So nah war noch keiner. Wir haben alle Ja gesagt. Zwei Tage lang war es heiß wie in einem Ofen. Damit die Kugel nicht schmilzt, ließen wir sie sich schnell drehen, wie ein Hähnchen am Spieß.†“",
  "sternzeit": null,
  "schritte": [
@@ -109,5 +109,5 @@
   "titel": "Grillen im Weltraum",
   "text": "Den Trick mit dem Drehen gab es wirklich. Als die Apollo-Raumschiffe zum Mond flogen, drehten sie sich langsam. So wurde keine Seite zu heiß und keine zu kalt. Die Astronauten nannten das im Scherz „Grillen“."
  },
- "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp03_05b_gebunden.svg"
+ "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp03_05b_gebunden.webp"
 }

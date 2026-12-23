@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Mitkommen oder bleiben?",
  "buch": "Auf zwei Planeten (Kurd Laßwitz)",
- "bild": "buecher/auf-zwei-planeten/bilder/zp05_01_mitkommen-oder-bleiben.svg",
+ "bild": "buecher/auf-zwei-planeten/bilder/zp05_01_mitkommen-oder-bleiben.webp",
  "szene": "Beim Frühstück schließt Grunthe die Klappe vom Telefon, damit keiner mithört. „Die Martier wollen uns zum Mars mitnehmen“, flüstert er. „Heute entscheidet es sich.“ Saltner findet das gar nicht schlimm. Dort gibt es Wunder zu sehen, und La und Se fahren auch mit. Außerdem ist der Ballon kaputt, und bald kommt der Polarwinter. Aber Grunthe schüttelt den Kopf. „Ich fahre nach Hause. Es ist unsere Pflicht! In Europa weiß niemand, dass die Martier kommen. Sie sind viel stärker als wir. Die Menschen müssen gewarnt werden, bevor es zu spät ist.“",
  "sternzeit": null,
  "schritte": [
@@ -96,5 +96,5 @@
   "titel": "Stärker und trotzdem fair",
   "text": "Als Laßwitz sein Buch schrieb, nahmen sich europäische Länder in Afrika und Asien einfach fremdes Land. Er drehte es um: Was, wenn plötzlich jemand kommt, der stärker ist als wir?"
  },
- "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp05_01b_kopf-hoch.svg"
+ "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp05_01b_kopf-hoch.webp"
 }

@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Ells letzte Fahrt",
  "buch": "Auf zwei Planeten (Kurd Laßwitz)",
- "bild": "buecher/auf-zwei-planeten/bilder/zp14_04_ells-letzte-fahrt.svg",
+ "bild": "buecher/auf-zwei-planeten/bilder/zp14_04_ells-letzte-fahrt.webp",
  "szene": "Jemand muss zur Erde und den Frieden bringen. Aber dort hält man jedes Schiff vom Mars für einen Feind! Ell meldet sich. In rasender Fahrt fliegt er los. Über dem Südpol versperrt ihm ein amerikanisches Luftschiff den Weg. Hinter dem Fenster gibt Ell Zeichen: „Wir bringen den Frieden! Die Station stürzt ab!“ Der Kapitän glaubt ihm nicht. Die Zeit läuft davon. „Ich spreche hinüber“, sagt Ell. „Unmöglich!“, ruft Fru. So hoch oben kann man nicht atmen. Aber Ell öffnet die Luke und tritt hinaus in die eisige Luft.",
  "sternzeit": null,
  "schritte": [
@@ -103,5 +103,5 @@
   "titel": "Ein Buch macht Raketen",
   "text": "Als Junge las Wernher von Braun dieses Buch, wie viele Kinder damals. Er baute später die Rakete, die 1969 Menschen zum Mond brachte, vorher aber auch schlimme Kriegswaffen. Ein Krater auf dem Mars heißt heute Laßwitz."
  },
- "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp14_04b_frieden.svg"
+ "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp14_04b_frieden.webp"
 }

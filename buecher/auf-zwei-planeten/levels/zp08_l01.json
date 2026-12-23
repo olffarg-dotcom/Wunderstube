@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Landung am Südpol des Mars",
  "buch": "Auf zwei Planeten (Kurd Laßwitz)",
- "bild": "buecher/auf-zwei-planeten/bilder/zp08_01_landung-am-suedpol-des-mars.svg",
+ "bild": "buecher/auf-zwei-planeten/bilder/zp08_01_landung-am-suedpol-des-mars.webp",
  "szene": "Die Reise war schnell wie nie. Unter Isma und Ell liegt eine neue Welt: rote Wüsten, dunkle Wälder, weiße Morgennebel. Über dem Südpol des Mars schwebt ein riesiger Ring, größer als der auf der Erde. Mehr als siebzig Raumschiffe passen hinein! Ihr Schiff sinkt in die Halle. Hinter den Glaswänden stehen Tausende Martier. „Stimmt es, dass Menschen kleine Kinder fressen?“, hat eine Mutter gefragt. Isma zieht den Schleier vor ihr Gesicht. Dann geht sie an Ills Arm durch die Menge bis zum Fallwagen. Auf der Treppe schiebt sie den Schleier zurück und lächelt.",
  "sternzeit": null,
  "schritte": [
@@ -88,5 +88,5 @@
   "titel": "Der echte Mars",
   "text": "Als das Buch entstand, sahen manche Forscher durchs Fernrohr Linien auf dem Mars. Sie dachten an Kanäle! Heute fahren dort Roboter. Sie fanden Staub, Steine und Eis, aber keine Wälder und keine Martier."
  },
- "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp08_01b_sila-nu.svg"
+ "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp08_01b_sila-nu.webp"
 }

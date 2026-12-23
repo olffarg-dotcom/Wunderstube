@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Was sich in Europa geändert hat",
  "buch": "Auf zwei Planeten (Kurd Laßwitz)",
- "bild": "buecher/auf-zwei-planeten/bilder/zp11_04_was-sich-in-europa-geaendert-hat.svg",
+ "bild": "buecher/auf-zwei-planeten/bilder/zp11_04_was-sich-in-europa-geaendert-hat.webp",
  "szene": "Torm staunt. Im Gasthaus fragt der Wirt: „Möchten Sie Gewachsenes oder Chemisches?“ Er bringt Kohlenwurst aus der Fabrik, und sie schmeckt sogar! „Früher kam die Wurst vom Metzger“, denkt Torm.† „Und wo sind die Soldaten?“ „Gibt es kaum noch“, sagt der Wirt. „Die Kasernen sind jetzt Schulen. Auch Erwachsene müssen hin, jeden Tag zwei Stunden. Dafür kriegt man Geld!“ Eines Tages waren Luftschiffe über Berlin aufgetaucht. Ein riesiger Magnet zog den Soldaten die Gewehre aus den Händen. Seitdem bestimmen die Martier über Europa.",
  "sternzeit": null,
  "schritte": [
@@ -96,5 +96,5 @@
   "titel": "Essen aus der Fabrik",
   "text": "Fleisch, das nicht vom Tier kommt, gibt es heute wirklich. Forscher lassen es aus wenigen Zellen wachsen. Der erste Burger daraus wurde 2013 gegessen. Er war so teuer wie ein ganzes Haus!"
  },
- "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp11_04b_der-luftmagnet.svg"
+ "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp11_04b_der-luftmagnet.webp"
 }

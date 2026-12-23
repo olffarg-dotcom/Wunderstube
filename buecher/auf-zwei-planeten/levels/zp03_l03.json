@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Wie man die Schwerkraft abstellt",
  "buch": "Auf zwei Planeten (Kurd Laßwitz)",
- "bild": "buecher/auf-zwei-planeten/bilder/zp03_03_wie-man-die-schwerkraft-abstellt.svg",
+ "bild": "buecher/auf-zwei-planeten/bilder/zp03_03_wie-man-die-schwerkraft-abstellt.webp",
  "szene": "Wie sind die Martier überhaupt zur Erde gekommen? Saltner fragt nach.† Lange sahen sie die Erde nur als hellen Stern. Sie nannten sie „Ba“ und gaben ihr Zeichen, aber niemand antwortete. Dann entdeckten ihre Forscher das Geheimnis: Der Stoff Stellit lässt sich so verändern, dass die Schwere einfach durch ihn hindurchgeht, so wie Licht durch Glas. Wer in einer Kugel aus Stellit sitzt, wird nicht mehr festgehalten. Ein mutiger Martier namens Ar flog als Erster los. Er kam nie zurück. Aber andere lernten, die Kugeln zu lenken. Landen konnten sie nur an den Polen.",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Schwere abstellen?",
   "text": "Einen Stoff wie Stellit gibt es nicht, die Schwerkraft kann man nicht ausschalten. In einer Raumstation schwebt man trotzdem. Sie fällt nämlich ständig um die Erde herum, und alle darin fallen mit."
  },
- "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp03_03b_nur-am-pol.svg"
+ "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp03_03b_nur-am-pol.webp"
 }

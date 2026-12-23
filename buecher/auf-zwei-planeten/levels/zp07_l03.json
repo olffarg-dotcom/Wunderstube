@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Der Kampf",
  "buch": "Auf zwei Planeten (Kurd Laßwitz)",
- "bild": "buecher/auf-zwei-planeten/bilder/zp07_03_der-kampf.svg",
+ "bild": "buecher/auf-zwei-planeten/bilder/zp07_03_der-kampf.webp",
  "szene": "„Lasst unsere zwei Leute frei!“, ruft Ell durch das Sprachrohr. „Ergebt euch!“, ruft der Kapitän zurück und lässt schießen. Ill legt die Hand an einen Griff. Sein Gegenschuss trifft die Granate mitten in der Luft, und sie zerplatzt. Dann knickt er dem Schiff die Masten um wie Strohhalme. Er könnte es auch versenken. Das will er nicht. Der Dampfer flieht. Da schießt Ill ins Meer, und ein haushoher Wall aus Wasser rollt los. Das Schiff muss abdrehen. Noch ein Schuss, noch eine Welle! So treibt er es genau dorthin, wo das Wasser ruhig ist.",
  "sternzeit": null,
  "schritte": [
@@ -164,5 +164,5 @@
   "titel": "Wenn sich zwei nicht verstehen",
   "text": "Ell sagt zu Ill, dass Menschen Freundlichkeit falsch verstehen könnten. Und Keswick denkt, die Fremden seien Seeräuber. Beide hatten Angst um ihre Leute. Mit einem gemeinsamen Wörterbuch wäre das nicht passiert!"
  },
- "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp07_03b_auf-der-eisscholle.svg"
+ "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp07_03b_auf-der-eisscholle.webp"
 }

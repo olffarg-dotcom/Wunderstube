@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Der Saal der Martier",
  "buch": "Auf zwei Planeten (Kurd Laßwitz)",
- "bild": "buecher/auf-zwei-planeten/bilder/zp05_02_der-saal-der-martier.svg",
+ "bild": "buecher/auf-zwei-planeten/bilder/zp05_02_der-saal-der-martier.webp",
  "szene": "Punkt drei Uhr geht die Tür auf. Leise Musik spielt. Der Saal ist voller Martier in Festkleidung, und alle schweigen. Hinten leuchtet eine schwarze Fahne mit einer weißen Scheibe, das ist der Mars. In der Scheibe ist ein Kranz. Vor der Fahne sitzt Ill. Er ist der größte Martier, den Saltner je gesehen hat, und er kommt direkt von der Regierung. An der Seite sitzt La an einer Schreibmaschine und schreibt alles mit. Gegenüber steht ein Apparat, der jedes Wort aufnimmt. Und zwei Stühle an der Tür sind noch leer. Die sind für Grunthe und Saltner!",
  "sternzeit": null,
  "schritte": [
@@ -16,37 +16,89 @@
     {
      "id": "z1",
      "name": "Fahne mit dem Kranz",
-     "x": 50,
-     "y": 14,
-     "r": 11
+     "x": 49.8,
+     "y": 28.2,
+     "r": 15.2,
+     "flaechen": [
+      {
+       "x": 34.5,
+       "y": 19,
+       "w": 30.5,
+       "h": 18.5
+      }
+     ]
     },
     {
      "id": "z2",
      "name": "Ill",
-     "x": 50,
-     "y": 40,
-     "r": 9
+     "x": 50.0,
+     "y": 48.9,
+     "r": 10.0,
+     "flaechen": [
+      {
+       "x": 40,
+       "y": 38,
+       "w": 20,
+       "h": 21.8
+      }
+     ]
     },
     {
      "id": "z3",
      "name": "Las Schreibmaschine",
-     "x": 24,
-     "y": 54,
-     "r": 8
+     "x": 35.5,
+     "y": 60.8,
+     "r": 5.8,
+     "flaechen": [
+      {
+       "x": 29.5,
+       "y": 57.5,
+       "w": 12.0,
+       "h": 6.5
+      },
+      {
+       "x": 23.5,
+       "y": 62,
+       "w": 18.5,
+       "h": 14.5
+      }
+     ]
     },
     {
      "id": "z4",
      "name": "Sprechapparat",
-     "x": 74,
-     "y": 54,
-     "r": 8
+     "x": 67.6,
+     "y": 54.8,
+     "r": 7.3,
+     "flaechen": [
+      {
+       "x": 60.3,
+       "y": 50.5,
+       "w": 14.7,
+       "h": 8.5
+      },
+      {
+       "x": 62.5,
+       "y": 59,
+       "w": 12.5,
+       "h": 18.8
+      }
+     ]
     },
     {
      "id": "z5",
      "name": "Zwei leere Stühle",
-     "x": 50,
-     "y": 78,
-     "r": 11
+     "x": 74.2,
+     "y": 88.5,
+     "r": 18.7,
+     "flaechen": [
+      {
+       "x": 53.5,
+       "y": 78,
+       "w": 41.5,
+       "h": 21
+      }
+     ]
     }
    ],
    "stoerer": [],
@@ -69,5 +121,5 @@
   "titel": "Schreibmaschinen",
   "text": "1897 waren Schreibmaschinen noch neu und modern. Auch Apparate, die Stimmen aufnahmen, gab es erst seit zwanzig Jahren. Laßwitz gab den Martiern also das Neueste, was er kannte."
  },
- "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp05_02b_das-unsichtbare-zeichen.svg"
+ "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp05_02b_das-unsichtbare-zeichen.webp"
 }

@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "La in Gefahr",
  "buch": "Auf zwei Planeten (Kurd Laßwitz)",
- "bild": "buecher/auf-zwei-planeten/bilder/zp03_02_la-in-gefahr.svg",
+ "bild": "buecher/auf-zwei-planeten/bilder/zp03_02_la-in-gefahr.webp",
  "szene": "Im Eis hat jemand etwas Dunkles gesehen. Ist es Torm? Saltner fährt sofort hin, mit Seil und Eispickel. Zwei Inuit helfen ihm, und La kommt mit, um zu übersetzen. Saltner klettert voraus. Aber was er findet, ist nur eine Decke aus dem Ballon. Da hört er Rufe. La wollte in eine Gletscherspalte schauen, und eine Stange ist weggerutscht. Jetzt liegt sie tief unten auf einem Felsblock, der im Eis klemmt. Ihr Kugelhelm hat sie gerettet. Aber hinaufklettern kann sie nicht. Hier ist sie viel zu schwer! Saltner bindet sich das Seil um.",
  "sternzeit": null,
  "schritte": [
@@ -103,5 +103,5 @@
   "titel": "Gletscherspalten",
   "text": "Ein Gletscher fließt langsam ins Tal. Dabei reißt das Eis auf, und es entstehen Spalten. Manche sind unter Schnee versteckt. Darum gehen Bergsteiger auf Gletschern immer am Seil."
  },
- "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp03_02b_wieder-oben.svg"
+ "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp03_02b_wieder-oben.webp"
 }

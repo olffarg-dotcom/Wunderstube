@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Der Ballon steigt und steigt",
  "buch": "Auf zwei Planeten (Kurd Laßwitz)",
- "bild": "buecher/auf-zwei-planeten/bilder/zp01_05_der-ballon-steigt.svg",
+ "bild": "buecher/auf-zwei-planeten/bilder/zp01_05_der-ballon-steigt.webp",
  "szene": "Die Tauben fliegen davon. Grunthe schaut durch sein Fernrohr nach unten. Das Schleppseil berührt gleich die Insel! Ohne ein Wort wirft er die letzten Champagnerflaschen über Bord. „Unser guter Wein!“, ruft Saltner. Doch der Ballon steigt wieder. Er steigt sogar zu gut. Unten auf der Insel blinkt es, und jemand winkt: Weg von der Mitte! Aber wie? Schon stecken sie in den Wolken. Grunthe zieht an der Reißleine, damit das Gas ausströmt. Sie klemmt! Es wird eisig kalt. „Die Sauerstoffgeräte!“, befiehlt Torm. Und immer noch geht es nach oben, höher, als je ein Mensch gewesen ist.",
  "sternzeit": null,
  "schritte": [
@@ -88,5 +88,5 @@
   "titel": "Dünne Luft",
   "text": "Je höher man kommt, desto dünner wird die Luft. Schon auf den höchsten Bergen reicht sie kaum zum Atmen. Und ganz weit oben, wo der Weltraum beginnt, gibt es fast gar keine mehr."
  },
- "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp01_05b_ueber-den-wolken.svg"
+ "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp01_05b_ueber-den-wolken.webp"
 }

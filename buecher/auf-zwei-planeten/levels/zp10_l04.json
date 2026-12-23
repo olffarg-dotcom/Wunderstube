@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Granaten werden zu Asche",
  "buch": "Auf zwei Planeten (Kurd Laßwitz)",
- "bild": "buecher/auf-zwei-planeten/bilder/zp10_04_granaten-werden-zu-asche.svg",
+ "bild": "buecher/auf-zwei-planeten/bilder/zp10_04_granaten-werden-zu-asche.webp",
  "szene": "Krach! Steine spritzen hoch. „Eine Granate!“, begreift Saltner. „Die schießen auf mich!“ Hinausspringen kann er nicht mehr. Die nächste kommt genau auf ihn zu. Aber vor dem Schiff wird sie plötzlich ganz langsam. Sie schwebt, zerbröselt und sinkt als Häufchen Asche zu Boden. Ein unsichtbarer Panzer schützt das Schiff! Kein Geschütz der Menschen kann ihm etwas tun. Saltner wird traurig. Dann hört er Schritte und versteckt sich. Doch eine findet ihn: seine Freundin Se. Sie bewacht hier den Schutzpanzer. „Sal! Das durftest du nicht sehen“, sagt sie erschrocken.",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Unsichtbare Schilde",
   "text": "Einen Panzer aus reiner Kraft hat noch niemand gebaut. Aber die Erde hat etwas Ähnliches: Ihr Magnetfeld lenkt gefährliche Teilchen von der Sonne ab. Man sieht es nicht, und trotzdem beschützt es uns jeden Tag."
  },
- "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp10_04b_ses-entscheidung.svg"
+ "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp10_04b_ses-entscheidung.webp"
 }

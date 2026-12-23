@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Zwei Gefangene",
  "buch": "Auf zwei Planeten (Kurd Laßwitz)",
- "bild": "buecher/auf-zwei-planeten/bilder/zp07_02_zwei-gefangene.svg",
+ "bild": "buecher/auf-zwei-planeten/bilder/zp07_02_zwei-gefangene.webp",
  "szene": "Kapitän Keswick betrachtet die beiden Fremden. Sie können sich kaum auf den Beinen halten. Und die sollen zwei starke Matrosen besiegt haben? Er versucht es auf Englisch, auf Französisch und sogar auf Chinesisch. Nichts. Da öffnen die Martier zum ersten Mal ihre großen Augen und sehen ihn an, stolz und traurig. Der Kapitän weicht einen Schritt zurück. „Nehmen Sie den Leuten die Fesseln ab“, sagt er. „Und behandeln Sie sie anständig!“ Entscheiden will er die Sache nicht allein. Er nimmt die beiden mit nach England. Das Schiff dampft nach Süden.",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Nordlicht",
   "text": "Von der Sonne fliegen ständig winzige Teilchen zu uns. Am Nordpol und am Südpol treffen sie auf die Luft und bringen sie zum Leuchten, meist grün, manchmal rot."
  },
- "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp07_02b_ueber-groenland.svg"
+ "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp07_02b_ueber-groenland.webp"
 }

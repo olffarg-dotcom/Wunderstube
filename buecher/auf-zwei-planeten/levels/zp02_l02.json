@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Saltner und Se",
  "buch": "Auf zwei Planeten (Kurd Laßwitz)",
- "bild": "buecher/auf-zwei-planeten/bilder/zp02_02_saltner-und-se.svg",
+ "bild": "buecher/auf-zwei-planeten/bilder/zp02_02_saltner-und-se.webp",
  "szene": "Saltner macht die Augen auf. Neben ihm steht eine Frau in einem rosa Schleier, und ihr Haar schillert wie eine Seifenblase. Sie zeigt auf sich: „Se!“ Dann auf ihn: „Saltner!“ Sie holt einen Atlas. Ihre Hand liegt auf der Erdkarte. „Ba“, sagt sie. Sie tippt auf Saltner: „Bat!“ Also heißt „Bat“ wohl Mensch. Die Inuit nennt sie „Kalalek“. „Ich bin aber keiner“, ruft Saltner, „ich bin ein Deutscher!“ Se blättert um. Da sind die Sonne und die Bahnen der Planeten. Sie zeigt stolz auf einen davon und sagt „Nu“. Und auf sich selbst: „Nume!“ Saltner wird ganz still. Es ist der Mars.",
  "sternzeit": null,
  "schritte": [
@@ -96,5 +96,5 @@
   "titel": "Reden ohne Wörter",
   "text": "Zeigen und Namen sagen, so fangen alle an, die keine gemeinsame Sprache haben. Probiere es aus: Erkläre jemandem ohne Worte, dass du Hunger hast. Saltner und Se haben es genauso gemacht."
  },
- "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp02_02b_doktor-hil-staunt.svg"
+ "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp02_02b_doktor-hil-staunt.webp"
 }
