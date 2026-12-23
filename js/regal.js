@@ -305,10 +305,18 @@
     return el;
   }
 
+  function klickSchlucken() {
+    const weg = e => { e.preventDefault(); e.stopPropagation(); };
+    document.addEventListener('click', weg, true);
+    setTimeout(() => document.removeEventListener('click', weg, true), 450);
+  }
   // ---------- Bedienung: Tippen öffnet, langer Druck ordnet, Ziehen verschiebt ----------
   function bedienung(el, e, n, i) {
     let start = null, timer = null, geist = null, ziel = null, lang = false, griff = 0;
     const oeffnen = ev => {
+      // Geöffnet wird schon beim Loslassen (pointerup). Der Klick, den der Browser danach an derselben Stelle auslöst,
+      // träfe sonst den neuen Schirm, z. B. eine Spielkachel der Wunderstube (Florian 22.12.2026: „springt ins letzte Spiel“).
+      if (ev && ev.type === 'pointerup') klickSchlucken();
       const b = ev && ev.target.closest && ev.target.closest('.regal-buch');
       if (e[0] === TRUHE) { if (window.Zeitvertreib) Zeitvertreib.sammlung(); return; }
       buchseite(b ? b.dataset.id : e[0]);
