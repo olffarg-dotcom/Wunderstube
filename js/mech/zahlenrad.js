@@ -39,7 +39,7 @@
       const tol = this.sd.toleranz || 0;
       if (Math.abs(this.wert - this.sd.loesung) <= tol) {
         this.fertig = true; this.elMeldung.textContent = 'Richtig.';
-        if (this.sd.bonus) this.ctx.perle(this.sd.perlen || 1, `Richtig gerechnet! +${this.sd.perlen || 1} Perle`);
+        if (this.sd.bonus) this.ctx.perle(this.sd.perlen || 1, 'Richtig gerechnet!');
         setTimeout(() => this.ctx.fertig(), 600);
       } else {
         const t = this.wert > this.sd.loesung ? 'Zu hoch.' : 'Zu niedrig.';
