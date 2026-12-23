@@ -18,6 +18,7 @@ Buecher.verzeichnis([
   { id: 'sherlock-holmes', titel: 'Sherlock Holmes', autor: 'Arthur Conan Doyle', autorId: 'doyle' },
   { id: 'seewolf', titel: 'Der Seewolf', autor: 'Jack London', autorId: 'london' },
   { id: 'alice', titel: 'Alice im Wunderland', autor: 'Lewis Carroll', autorId: 'carroll' },
+  { id: 'sturmhoehe', titel: 'Sturmhöhe', autor: 'Emily Brontë', autorId: 'ebronte' },
   { id: 'cthulhu', titel: 'Der Ruf des Cthulhu', autor: 'H. P. Lovecraft', autorId: 'lovecraft' },
   { id: 'farbe', titel: 'Die Farbe aus dem All', autor: 'H. P. Lovecraft', autorId: 'lovecraft' },
   { id: 'dunwich', titel: 'Das Grauen von Dunwich', autor: 'H. P. Lovecraft', autorId: 'lovecraft' },

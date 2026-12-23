@@ -1,0 +1,92 @@
+{
+ "id": "wh05_l03",
+ "kapitel": 5,
+ "kapitelTitel": "Die Rückkehr",
+ "level": 3,
+ "titel": "Der Schlüssel im Feuer",
+ "buch": "Sturmhöhe (Emily Brontë)",
+ "bild": "buecher/sturmhoehe/bilder/wh05_03_der-schluessel-im-feuer.svg",
+ "szene": "Durchs Küchenfenster sehe ich, wie Heathcliff Isabella im Hof festhält. Ich sage es Cathy, und sie schimpft mit ihm. Da kommt Edgar in die Küche. „Verlassen Sie mein Haus!“, sagt er zu Heathcliff. Heimlich gibt er mir ein Zeichen: Ich soll die Diener holen. Aber Cathy merkt es! Sie schlägt die Tür zu und schließt ab. „Das ist nicht gerecht“, sagt sie zu Edgar. „Entweder du kämpfst allein, oder du entschuldigst dich.“ Edgar greift nach dem Schlüssel. Da wirft sie ihn mitten ins Feuer.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Was passiert nacheinander in der Küche?",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Nelly sieht die beiden im Hof"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Cathy schimpft mit Heathcliff"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Edgar will ihn hinauswerfen"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Edgar winkt heimlich nach Hilfe"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Cathy schließt die Tür ab"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Der Schlüssel fliegt ins Feuer"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Erst abschließen, dann werfen."
+   ],
+   "notiz": "»eher will ich den Schlüssel verschlucken, als daß du ihn bekommst!«, droht Cathy im Buch. Sie will beide behalten, Mann und Freund. Keiner der drei gibt nach. Nelly glaubt, Cathy spiele nur Theater. Das bereut sie bald."
+  }
+ ],
+ "aufloesung": "Edgar zitterte und wurde blass. „Das ist also dein Mann!“, spottete Heathcliff. Da schlug Edgar zu, schnell und fest, und lief durch die Hintertür nach draußen. Heathcliff musste fliehen, bevor die Diener kamen. „Du musst dich entscheiden“, sagte Edgar später zu Cathy. „Er oder ich.“ Sie rannte in ihr Zimmer und schloss sich ein, drei Tage lang.",
+ "belohnung": {
+  "ep": 180,
+  "perlen": 18,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Zu dritt streiten",
+  "text": "Wenn sich zwei streiten und beide wollen, dass du für sie bist, wird es schwer. Du musst dich nicht zerreißen. Man darf sagen: Klärt das bitte selbst, ich mag euch beide."
+ },
+ "bildLoesung": "buecher/sturmhoehe/bilder/wh05_03b_eingeschlossen.svg"
+}

@@ -1,0 +1,48 @@
+{
+  "id": "sturmhoehe",
+  "gratisKapitel": [
+    1
+  ],
+  "levelQuelle": "buecher/sturmhoehe/levels",
+  "bilderOrdner": "buecher/sturmhoehe/bilder",
+  "weltkarte": false,
+  "kurztitel": "Sturmhöhe",
+  "titel": "Sturmhöhe",
+  "untertitel": "nach Emily Brontë",
+  "uebersetzung": "Übersetzung von Alfred Wolfenstein",
+  "autor": "Emily Brontë",
+  "autorId": "ebronte",
+  "jahr": "1847",
+  "raenge": [
+    [
+      0,
+      "Wanderer",
+      "🥾"
+    ],
+    [
+      2000,
+      "Moorläufer",
+      "🌾"
+    ],
+    [
+      5000,
+      "Sturmfest",
+      "🌬️"
+    ],
+    [
+      9000,
+      "Herz der Sturmhöhe",
+      "❤️"
+    ]
+  ],
+  "quelleText": "„Umwitterte Höhen“ (Wuthering Heights, 1847) von Emily Brontë, aus dem Englischen von Alfred Wolfenstein.",
+  "quellen": [
+    {
+      "titel": "Wuthering Heights (1847)",
+      "url": "https://www.gutenberg.org/ebooks/768"
+    }
+  ],
+  "klappentext": "Ein einsames Haus im Moor, ein Sturm und eine Hand am Fenster. Wer war Catherine? Nelly erzählt von einem Jungen ohne Namen, von einer Freundschaft, stark wie Fels, und von einer Rache, die fast alles zerstört. Und von zwei jungen Leuten, die es besser machen.",
+  "genre": "Klassiker · Geheimnis",
+  "ausgabe": "Übersetzung Alfred Wolfenstein"
+}

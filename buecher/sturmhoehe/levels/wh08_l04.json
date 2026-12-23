@@ -1,0 +1,100 @@
+{
+ "id": "wh08_l04",
+ "kapitel": 8,
+ "kapitelTitel": "Heimliche Briefe",
+ "level": 4,
+ "titel": "Zwei perfekte Sommertage",
+ "buch": "Sturmhöhe (Emily Brontë)",
+ "bild": "buecher/sturmhoehe/bilder/wh08_04_zwei-perfekte-sommertage.svg",
+ "szene": "Linton sitzt frierend am Feuer und hustet. Er jammert viel, aber er freut sich, dass Cathy da ist. Ich erkälte mich im Regen und liege drei Wochen im Bett. Erst später erfahre ich: Cathy ist fast jeden Abend heimlich zu ihm geritten! „Einmal haben wir uns fast gestritten“, erzählt sie. „Er will im Juli den ganzen Tag still in der Heide liegen. Bienen summen, und keine Wolke ist am Himmel. Ich will in einem Baum schaukeln, wenn der Wind weht. Alle Vögel sollen singen, und das Wasser soll rauschen! Er sagt, mein Himmel ist betrunken. Ich sage, seiner schläft.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Wessen Sommertag ist das? Ordne zu.",
+   "tafeln": [
+    {
+     "id": "t1",
+     "name": "Lintons Sommertag"
+    },
+    {
+     "id": "t2",
+     "name": "Cathys Sommertag"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Still in der Heide liegen",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Bienen summen leise",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Der Himmel ganz ohne Wolken",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Im Baum schaukeln",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Alle Vögel singen",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Wind und rauschendes Wasser",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Linton mag es still. Cathy mag es wild."
+   ],
+   "notiz": "Cathy sagt: »Er wollte, daß alles im tiefsten Frieden daliegen sollte. Ich wünschte, alles sollte tanzen und funkeln«. Keiner von beiden hat unrecht. Menschen sind verschieden, und trotzdem kann man sich mögen."
+  }
+ ],
+ "aufloesung": "„Und wer hatte recht?“, fragte ich. „Wir haben beschlossen, beides auszuprobieren“, sagte sie. „Dann haben wir uns geküsst und waren wieder Freunde. Danach spielten wir Ball. Ich habe immer gewonnen, da wurde er böse.“ Sie lachte. Aber sie sah müde aus. Mit einem Kranken zu spielen, ist nicht leicht, wenn man selbst fast fliegen könnte.",
+ "belohnung": {
+  "ep": 240,
+  "perlen": 24,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Laut oder leise?",
+  "text": "Manche Menschen tanken Kraft, wenn viel los ist. Andere brauchen Ruhe. Beides ist normal. Gute Freunde fragen einander: Was brauchst du heute? Und dann wechselt man sich ab, so wie Cathy und Linton es vorhatten."
+ },
+ "bildLoesung": "buecher/sturmhoehe/bilder/wh08_04b_ballspiel-in-der-stube.svg"
+}

@@ -118,6 +118,16 @@ window.AUTOREN = {
       'Er liebte Rätsel und erfand selbst viele, auch Wortspiele, bei denen man Buchstabe für Buchstabe ein Wort in ein anderes verwandelt.'
     ]
   },
+  ebronte: {
+    name: 'Emily Brontë', leben: '1818 in Thornton (England) – 1848 in Haworth',
+    punkte: [
+      'Sie wuchs in einem Pfarrhaus am Rand des Hochmoors auf und war am liebsten draußen.',
+      'Mit ihren Geschwistern Charlotte, Anne und Branwell erfand sie als Kind ganze Länder mit eigenen Helden.',
+      '„Wuthering Heights“ (Sturmhöhe) erschien 1847 unter dem Männernamen Ellis Bell. Es ist ihr einziger Roman.',
+      'Ihre Schwester Charlotte schrieb „Jane Eyre“.',
+      'Sie schrieb auch Gedichte. Heute zählen sie zu den schönsten in englischer Sprache.'
+    ]
+  },
   bronte: {
     name: 'Charlotte Brontë', leben: '1816 in Thornton (England) – 1855 in Haworth',
     punkte: [

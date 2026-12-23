@@ -1,0 +1,92 @@
+{
+ "id": "wh04_l03",
+ "kapitel": 4,
+ "kapitelTitel": "Edgar oder Heathcliff",
+ "level": 3,
+ "titel": "Hinter der Bank",
+ "buch": "Sturmhöhe (Emily Brontë)",
+ "bild": "buecher/sturmhoehe/bilder/wh04_03_hinter-der-bank.svg",
+ "szene": "Heathcliff war die ganze Zeit in der Küche! Er lag auf der Bank an der Wand, im Dunkeln. Ich hatte ihn vergessen. Jetzt überlege ich: Was hat er gehört? Cathy sagte zuerst, dass sie Edgar heiratet. Dann sagte sie: „Heathcliff zu heiraten, wäre eine Schande für mich, so arm hat Hindley ihn gemacht.“ Genau da stand er leise auf und schlich hinaus. Erst danach sagte sie, wie sehr sie ihn liebt. Das Schönste hat er also gar nicht mehr gehört! Und nun ist er verschwunden.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Bringe den Abend in die richtige Reihenfolge.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Heathcliff legt sich auf die Bank"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Cathy kommt in die Küche"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Sie erzählt von Edgar"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Sie sagt, Heathcliff sei zu arm"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Er schleicht hinaus"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Sie sagt, dass sie ihn liebt"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Er hört nur den ersten Teil."
+   ],
+   "notiz": "Heathcliff geht bei dem Wort weg, dass eine Heirat mit ihm Cathy »entwürdigen« würde. Hätte er nur zwei Sätze länger zugehört! Viele Leser haben sich seitdem gefragt, wie das Buch dann weitergegangen wäre."
+  }
+ ],
+ "aufloesung": "„Hat er mich gehört?“, fragte Cathy und wurde blass. „Ich fürchte, ja“, sagte ich. „Bis zu der Stelle mit der Schande.“ Sie sprang auf und rannte zur Tür. „Heathcliff!“, rief sie in die Nacht. Niemand antwortete. Auch Josef fand ihn nicht. Das Gartentor stand weit offen, und das Pony war im Kornfeld.",
+ "belohnung": {
+  "ep": 160,
+  "perlen": 16,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Nur halb gehört",
+  "text": "Wer nur einen Teil eines Gesprächs hört, versteht oft etwas Falsches. Frag lieber nach, bevor du wütend oder traurig wegläufst: Wie hast du das gemeint?"
+ },
+ "bildLoesung": "buecher/sturmhoehe/bilder/wh04_03b_das-offene-tor.svg"
+}

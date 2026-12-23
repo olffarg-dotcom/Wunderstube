@@ -1,0 +1,160 @@
+{
+ "id": "wh10_l05",
+ "kapitel": 10,
+ "kapitelTitel": "Im Haus des Siegers",
+ "level": 5,
+ "titel": "Bücher im Feuer",
+ "buch": "Sturmhöhe (Emily Brontë)",
+ "bild": "buecher/sturmhoehe/bilder/wh10_05_buecher-im-feuer.svg",
+ "szene": "„Hareton hat auch Bücher versteckt“, sagt Cathy. „Wie eine Elster, die silberne Löffel stiehlt!“ Hareton wird dunkelrot. „Er will nur etwas lernen“, sage ich. „Ja, und wie er liest! Voller Fehler! Ich habe zugehört, wie er im Wörterbuch suchte und schimpfte, weil er es nicht lesen konnte.“ Sie lacht. Hareton geht hinaus. Er kommt mit einem Arm voll Bücher zurück und wirft sie ihr in den Schoß. „Da! Ich will sie nie wieder sehen!“ Sie schlägt eins auf und macht sein Stottern nach. Da wirft er alle Bücher ins Feuer.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was geht in Hareton vor?",
+   "frage": "Warum hatte er die Bücher versteckt?",
+   "optionen": [
+    {
+     "text": "Er übte heimlich lesen.",
+     "richtig": true
+    },
+    {
+     "text": "Er wollte sie verkaufen."
+    },
+    {
+     "text": "Er wollte Cathy ärgern."
+    }
+   ],
+   "tipps": [
+    "† Er suchte Wörter im Wörterbuch."
+   ],
+   "notiz": "»schleuderte sie ins Feuer« heißt es im Buch über Haretons Bücher. Für Cathy hatte er lesen gelernt, und gerade sie verspottet ihn. Herr Lockwood reitet davon und fährt nach London. Aber das Buch ist noch nicht zu Ende."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was geht in Hareton vor?",
+   "frage": "Warum verbrennt er sie?",
+   "optionen": [
+    {
+     "text": "Er schämt sich, weil sie ihn auslacht.",
+     "richtig": true
+    },
+    {
+     "text": "Ihm ist kalt."
+    },
+    {
+     "text": "Heathcliff befiehlt es."
+    }
+   ],
+   "tipps": [
+    "† Sie macht sein Stottern nach."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was geht in Hareton vor?",
+   "frage": "Wie sieht er dabei aus?",
+   "optionen": [
+    {
+     "text": "traurig",
+     "richtig": true
+    },
+    {
+     "text": "fröhlich"
+    },
+    {
+     "text": "gelangweilt"
+    }
+   ],
+   "tipps": [
+    "† Es tut ihm selbst weh."
+   ]
+  },
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Was hilft beim Lernen, und was schadet?",
+   "tafeln": [
+    {
+     "id": "t1",
+     "name": "Das hilft"
+    },
+    {
+     "id": "t2",
+     "name": "Das schadet"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Loben, wenn etwas klappt",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Geduldig wiederholen",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Gemeinsam lesen",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Fehler nachäffen",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Andere lachen lassen",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Ungeduldig werden",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Denk daran, wie es dir selbst geht, wenn du etwas Neues übst."
+   ]
+  }
+ ],
+ "aufloesung": "Die Bücher wurden zu Asche. Ich sah, wie weh es ihm tat. Er dachte wohl an die Abende, an denen er stolz auf ein neues Wort gewesen war. In der Tür stieß er mit Heathcliff zusammen. „Seltsam“, murmelte Heathcliff, als Hareton weg war. „Ich suche in seinem Gesicht seinen Vater. Aber jeden Tag sehe ich mehr Catherine darin.“",
+ "belohnung": {
+  "ep": 340,
+  "perlen": 34,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Elstern",
+  "text": "Man sagt, sie stehlen glitzernde Dinge. Forscher haben das geprüft: Elstern mieden in Versuchen glänzende Gegenstände sogar eher. Sie sind aber sehr klug. Manche erkennen sich selbst im Spiegel."
+ },
+ "bildLoesung": "buecher/sturmhoehe/bilder/wh10_05b_heathcliff-schaut-hareton-nach.svg"
+}

@@ -1,0 +1,152 @@
+{
+ "id": "wh06_l05",
+ "kapitel": 6,
+ "kapitelTitel": "Zwei Catherines",
+ "level": 5,
+ "titel": "Wem gehört Hareton?",
+ "buch": "Sturmhöhe (Emily Brontë)",
+ "bild": "buecher/sturmhoehe/bilder/wh06_05_wem-gehoert-hareton.svg",
+ "szene": "Ein halbes Jahr später stirbt auch Hindley. Er ist nur siebenundzwanzig geworden. Ich laufe nach Wuthering Heights, zu meinem kleinen Hareton. „Das Haus gehört ihm“, sage ich. „Irrtum“, sagt der Anwalt. „Hindley hat beim Kartenspiel immer verloren. Für jedes Spiel brauchte er Geld. Heathcliff hat es ihm geliehen. Dafür gehört ihm jetzt alles: das Haus, das Land, jeder Stein.“ Ich will Hareton mitnehmen. Da hebt Heathcliff den Jungen auf den Tisch. „Nun gehörst du mir“, sagt er. „Mal sehen, ob ein Baum so schief wächst wie der andere, wenn derselbe Wind ihn biegt.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Wie hat Heathcliff das Haus bekommen?",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Hindley spielt um Geld"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Hindley verliert immer"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Heathcliff leiht ihm Geld"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Hindley verpfändet Stück für Stück das Land"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Hindley stirbt voller Schulden"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Heathcliff gehört alles"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Erst wird verloren, dann geliehen."
+   ],
+   "notiz": "»In seinem eigenen Hause lebt er wie ein Knecht, der nicht einmal Lohn erhält«, sagt Nelly. Erinnerst du dich an die schiefen Bäume im ersten Kapitel? Der Wind biegt sie. Aber sie leben und wachsen trotzdem."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was meint Heathcliff mit dem Baum und dem Wind?",
+   "frage": "Wer ist der Baum?",
+   "optionen": [
+    {
+     "text": "Hareton",
+     "richtig": true
+    },
+    {
+     "text": "Josef"
+    },
+    {
+     "text": "das Haus"
+    }
+   ],
+   "tipps": [
+    "† Er ist noch klein und wächst erst."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was meint Heathcliff mit dem Baum und dem Wind?",
+   "frage": "Was ist der Wind?",
+   "optionen": [
+    {
+     "text": "schlechte Behandlung",
+     "richtig": true
+    },
+    {
+     "text": "ein echter Sturm"
+    },
+    {
+     "text": "viel Geld"
+    }
+   ],
+   "tipps": [
+    "† So wurde Heathcliff selbst als Kind behandelt."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was meint Heathcliff mit dem Baum und dem Wind?",
+   "frage": "Was hat er mit Hareton vor?",
+   "optionen": [
+    {
+     "text": "Er soll so verwildern wie er selbst.",
+     "richtig": true
+    },
+    {
+     "text": "Er soll Gärtner werden."
+    },
+    {
+     "text": "Er soll zur Schule gehen."
+    }
+   ],
+   "tipps": [
+    "† Das ist Heathcliffs Rache an Hindley."
+   ]
+  }
+ ],
+ "aufloesung": "Hareton lachte und spielte mit Heathcliffs Haar. Er verstand kein Wort. „Edgar will den Jungen aufnehmen“, sagte ich. „Dann hole ich mir meinen eigenen Sohn Linton zurück“, sagte Heathcliff. Da musste Edgar nachgeben. So wuchs Hareton in seinem eigenen Haus auf wie ein Knecht ohne Lohn. Niemand sagte ihm, dass das ungerecht war.",
+ "belohnung": {
+  "ep": 260,
+  "perlen": 26,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Schulden und Pfand",
+  "text": "Wer Geld leiht, muss es zurückgeben. Als Sicherheit kann man etwas versprechen, zum Beispiel ein Haus. Das nennt man Hypothek. Zahlt man nicht zurück, kann man das Haus verlieren. Darum: niemals um Geld spielen, das man braucht."
+ },
+ "bildLoesung": "buecher/sturmhoehe/bilder/wh06_05b_der-schiefe-baum.svg"
+}

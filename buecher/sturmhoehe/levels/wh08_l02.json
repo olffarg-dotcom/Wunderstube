@@ -1,0 +1,92 @@
+{
+ "id": "wh08_l02",
+ "kapitel": 8,
+ "kapitelTitel": "Heimliche Briefe",
+ "level": 2,
+ "titel": "Briefe in der Milchkanne",
+ "buch": "Sturmhöhe (Emily Brontë)",
+ "bild": "buecher/sturmhoehe/bilder/wh08_02_briefe-in-der-milchkanne.svg",
+ "szene": "„Du darfst Linton nicht mehr sehen“, sagt Edgar. „Heathcliff benutzt dich, um uns zu schaden.“ Cathy weint. Dann wird sie seltsam still. Jeden Morgen ist sie als Erste in der Küche, wenn der Milchjunge kommt. Ständig liest sie in kleinen Zetteln. Und ihre Schublade ist abgeschlossen! Früher lagen darin Spielsachen. Eines Abends probiere ich meine Schlüssel. Einer passt. Drinnen liegt ein ganzer Berg Briefe, alle von Linton! Am nächsten Morgen halte ich den Milchjungen auf. In seiner Tasche steckt Cathys Antwort.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Wie kommt Nelly hinter das Geheimnis?",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Edgar verbietet die Besuche"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Cathy ist früh in der Küche"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Nelly bemerkt die verschlossene Schublade"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Ein Schlüssel passt"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Sie findet den Berg Briefe"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Sie hält den Milchjungen auf"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Erst die Schublade, dann der Junge."
+   ],
+   "notiz": "Als Cathy die leere Schublade sieht, ist sie wie ein Vogel, der »zu seinem ausgeplünderten Nest« zurückkommt. Nelly glaubt nicht, dass Linton alles selbst geschrieben hat. Einige Sätze klingen nach einem Erwachsenen. Nach wem wohl?"
+  }
+ ],
+ "aufloesung": "Beim Lernen schaute Cathy heimlich in ihre Schublade. Leer! „Oh!“, sagte sie nur. Später fiel sie mir weinend um den Hals. „Sag Papa nichts!“ „Dann verbrennen wir sie“, sagte ich. „Darf ich nicht zwei behalten?“ „Nein.“ Brief für Brief flog ins Feuer. Und ich schrieb an Linton: „Bitte keine Briefe mehr.“",
+ "belohnung": {
+  "ep": 240,
+  "perlen": 24,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Das Briefgeheimnis",
+  "text": "Fremde Briefe zu öffnen, ist heute in Deutschland verboten. Das steht sogar im Grundgesetz. Nelly hat sich Sorgen gemacht. Aber hätte sie nicht zuerst mit Cathy reden können? Was meinst du?"
+ },
+ "bildLoesung": "buecher/sturmhoehe/bilder/wh08_02b_brief-fuer-brief.svg"
+}

@@ -1,0 +1,46 @@
+{
+ "id": "wh01_l03",
+ "kapitel": 1,
+ "kapitelTitel": "Das Haus im Sturm",
+ "level": 3,
+ "titel": "Drei Namen an der Fensterbank",
+ "buch": "Sturmhöhe (Emily Brontë)",
+ "bild": "buecher/sturmhoehe/bilder/wh01_03_drei-namen-an-der-fensterbank.svg",
+ "szene": "Das Zimmer hat einen seltsamen Schrank aus Eichenholz. Ich schiebe die Tür zur Seite. Drinnen ist ein Bett, dicht an einem Fenster! Ich krieche hinein und stelle meine Kerze auf die Fensterbank. In das Holz hat jemand Namen geritzt, große und kleine, immer wieder: Catherine Earnshaw. Catherine Heathcliff. Catherine Linton. Immer dieselbe Catherine, aber drei verschiedene Nachnamen. Wer war sie? Mir fallen die Augen zu. Da tanzen die weißen Buchstaben vor mir in der Dunkelheit.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "abfolge",
+   "aufgabe": "Die Namen leuchten im Dunkeln auf. Merke dir die Reihenfolge.",
+   "bewegungen": [
+    "Earnshaw",
+    "Heathcliff",
+    "Linton",
+    "Heathcliff",
+    "Earnshaw"
+   ],
+   "runden": [
+    3,
+    4,
+    5
+   ],
+   "anzeigeMs": 1600,
+   "tipps": [
+    "† Die Reihe ist vorwärts und rückwärts gleich."
+   ],
+   "wort": "Namen",
+   "notiz": "Drei Namen stehen auf der Fensterbank. Sie sind ein Rätsel, das du im Lauf des Buches löst. Herr Lockwood liest dort »überall Schriftzeichen«, alle von derselben Hand. Behalte die Namen gut im Kopf."
+  }
+ ],
+ "aufloesung": "Ich schreckte hoch. Meine Kerze hatte ein altes Buch angesengt. Es gehörte Catherine. Sie hatte überall auf die Ränder geschrieben, wie in ein Tagebuch. „Ein furchtbarer Sonntag!“, stand da. Ihr Bruder Hindley war gemein zu Heathcliff. Zusammen waren die beiden Kinder ins Moor weggelaufen. Das war vor vielen Jahren. Dann schlief ich wirklich ein.",
+ "belohnung": {
+  "ep": 100,
+  "perlen": 10,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Betten wie Schränke",
+  "text": "Früher schliefen viele Menschen in Schrankbetten mit Türen aus Holz. Darin blieb es im kalten Winter wärmer. In manchen alten Bauernhäusern kann man solche Betten noch anschauen."
+ },
+ "bildLoesung": "buecher/sturmhoehe/bilder/wh01_03b_das-alte-tagebuch.svg"
+}

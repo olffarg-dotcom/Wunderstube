@@ -1,0 +1,100 @@
+{
+ "id": "wh02_l01",
+ "kapitel": 2,
+ "kapitelTitel": "Ein Kind aus Liverpool",
+ "level": 1,
+ "titel": "Zwei Häuser",
+ "buch": "Sturmhöhe (Emily Brontë)",
+ "bild": "buecher/sturmhoehe/bilder/wh02_01_zwei-haeuser.svg",
+ "szene": "„Fangen wir vorne an“, sage ich, Nelly, und nehme meine Nadel. „Es gibt hier zwei Häuser. Oben auf dem Hügel steht Wuthering Heights. Dort lebten die Earnshaws: Vater, Mutter und ihre Kinder Hindley und Cathy. Es war laut, windig und fröhlich. Meine Mutter war Hindleys Kindermädchen, darum spielte ich jeden Tag mit. Unten im Tal liegt Thrushcross Grange, mit einem großen Park. Dort lebten die Lintons mit ihren Kindern Edgar und Isabella. Bei ihnen war alles fein und still. Lange hatten die zwei Familien kaum etwas miteinander zu tun.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Wer wohnt wo? Ordne zu.",
+   "tafeln": [
+    {
+     "id": "t1",
+     "name": "Wuthering Heights"
+    },
+    {
+     "id": "t2",
+     "name": "Thrushcross Grange"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Hindley und Cathy",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Hoch oben im Wind",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Laut und fröhlich",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Edgar und Isabella",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Unten im Tal",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Fein und still",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Das eine Haus steht im Wind, das andere im Park."
+   ],
+   "notiz": "Nelly erzählt Herrn Lockwood fast das ganze Buch. Sie sagt selbst, was sie gut und was sie schlecht findet. Darum muss man beim Lesen immer mitdenken: So hat Nelly es gesehen. Andere hätten es vielleicht anders erzählt."
+  }
+ ],
+ "aufloesung": "„Und Heathcliff?“, fragte Herr Lockwood. „Zu welcher Familie gehört er?“ „Zu keiner“, sagte ich. „Und genau das ist die ganze Geschichte. Er kam an einem Sommerabend, versteckt unter einem Mantel. Eigentlich hatten wir auf eine Geige und eine Peitsche gewartet.“ Herr Lockwood zog die Decke höher und machte große Augen.",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 12,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Geschichten in einer Geschichte",
+  "text": "Herr Lockwood schreibt auf, was Nelly ihm erzählt. Und Nelly erzählt oft, was andere ihr gesagt haben. So steckt eine Geschichte in der anderen, wie bei Puppen, die man ineinandersetzt."
+ },
+ "bildLoesung": "buecher/sturmhoehe/bilder/wh02_01b_nelly-als-kind.svg"
+}

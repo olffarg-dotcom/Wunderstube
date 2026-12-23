@@ -1,0 +1,92 @@
+{
+ "id": "wh11_l03",
+ "kapitel": 11,
+ "kapitelTitel": "Frühling auf der Sturmhöhe",
+ "level": 3,
+ "titel": "Josefs Johannisbeeren",
+ "buch": "Sturmhöhe (Emily Brontë)",
+ "bild": "buecher/sturmhoehe/bilder/wh11_03_josefs-johannisbeeren.svg",
+ "szene": "Am nächsten Morgen schaue ich in den Garten und schlage die Hände zusammen. Cathy hat Hareton überredet, die Beerensträucher auszugraben! Dort soll ein Blumenbeet hin. „Das sind Josefs schwarze Johannisbeeren!“, rufe ich. „Die liebt er wie seine Augäpfel!“ „Oh. Das hatte ich vergessen“, sagt Hareton. Beim Frühstück steckt Cathy ihm auch noch Schlüsselblumen in den Haferbrei. Er lacht laut los. Heathcliff schaut auf. Lachen ist hier selten. Da kommt Josef herein, zitternd vor Wut. „Ich gehe! Sechzig Jahre habe ich hier gearbeitet! Jetzt reißen sie mir meinen Garten aus!“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Wie kam es zum Streit um den Garten?",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Cathy wünscht sich ein Blumenbeet"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Hareton gräbt die Sträucher aus"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Nelly entdeckt den Schaden"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Blumen landen im Haferbrei"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Hareton lacht laut"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Josef will kündigen"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Der Haferbrei kommt vor Josefs Auftritt."
+   ],
+   "notiz": "»Die schwarzen Johannisbeersträucher waren Josefs Augäpfel!«, erzählt Nelly. Zum ersten Mal hält jemand zu Cathy, und zwar offen, vor Heathcliff. Später bittet Hareton sie, nicht schlecht über Heathcliff zu reden. Denn für ihn war er wie ein Vater."
+  }
+ ],
+ "aufloesung": "„War das Mädchen das?“, fragte Heathcliff. „Ich habe die Sträucher ausgegraben“, sagte Hareton sofort. „Und ich habe ihn darum gebeten“, sagte Cathy. „Sie haben mir mein ganzes Land genommen. Da können Sie mir ein paar Meter für Blumen lassen.“ Heathcliff packte sie wütend am Haar. Dann sah er ihr in die Augen und ließ plötzlich los.",
+ "belohnung": {
+  "ep": 300,
+  "perlen": 30,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Schlüsselblumen",
+  "text": "Sie heißen auch Himmelsschlüssel, weil die Blüten wie ein Schlüsselbund aussehen. Sie blühen schon im April. Viele Arten sind geschützt. Pflücke wilde Schlüsselblumen darum lieber nicht. Im Garten darfst du."
+ },
+ "bildLoesung": "buecher/sturmhoehe/bilder/wh11_03b_blumen-im-haferbrei.svg"
+}

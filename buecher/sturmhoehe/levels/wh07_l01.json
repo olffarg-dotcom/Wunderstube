@@ -1,0 +1,85 @@
+{
+ "id": "wh07_l01",
+ "kapitel": 7,
+ "kapitelTitel": "Die junge Cathy",
+ "level": 1,
+ "titel": "Die Felsen in der Sonne",
+ "buch": "Sturmhöhe (Emily Brontë)",
+ "bild": "buecher/sturmhoehe/bilder/wh07_01_die-felsen-in-der-sonne.svg",
+ "szene": "Zwölf Jahre vergehen, die glücklichsten in meinem Leben. Cathy ist fröhlich wie ein Sonnenstrahl. Sie hat die dunklen Augen ihrer Mutter und die blonden Locken ihres Vaters. Aber sie darf nie allein aus dem Park. Von Wuthering Heights weiß sie nichts. Eines Abends zeigt sie aus dem Fenster. „Nelly, was sind das für goldene Felsen dort oben?“ „Das sind die Felsen von Penistone.“ „Warum leuchten sie noch, wenn es hier schon dunkel ist?“ „Weil sie viel höher liegen. Im schwarzen Loch dahinter habe ich mitten im Sommer noch Schnee gefunden.“ „Da will ich hin!“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was weiß Cathy über die Felsen, und was weiß sie nicht?",
+   "frage": "Warum leuchten die Felsen länger?",
+   "optionen": [
+    {
+     "text": "Sie liegen höher, die Sonne erreicht sie noch.",
+     "richtig": true
+    },
+    {
+     "text": "Dort brennt ein Feuer."
+    },
+    {
+     "text": "Sie sind aus Gold."
+    }
+   ],
+   "tipps": [
+    "† Hinter dem Berg ist die Sonne noch nicht weg."
+   ],
+   "notiz": "Cathy »maß ihr Alter nach Monaten«, erzählt Nelly schmunzelnd. Edgar hat sie selbst unterrichtet. Sie ist klug, lieb und neugierig. Und wenn man ihr etwas verbietet, will sie es erst recht wissen."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was weiß Cathy über die Felsen, und was weiß sie nicht?",
+   "frage": "Was fand Nelly dort im Sommer?",
+   "optionen": [
+    {
+     "text": "Schnee",
+     "richtig": true
+    },
+    {
+     "text": "eine Höhle voll Gold"
+    },
+    {
+     "text": "ein Pony"
+    }
+   ],
+   "tipps": [
+    "† Im schwarzen Loch ist es immer kalt."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was weiß Cathy über die Felsen, und was weiß sie nicht?",
+   "frage": "Was verschweigt man Cathy?",
+   "optionen": [
+    {
+     "text": "dass es Wuthering Heights gibt",
+     "richtig": true
+    },
+    {
+     "text": "dass sie blond ist"
+    },
+    {
+     "text": "dass Sommer ist"
+    }
+   ],
+   "tipps": [
+    "† Der Weg zu den Felsen führt dort vorbei."
+   ]
+  }
+ ],
+ "aufloesung": "„Bin ich jetzt alt genug für die Felsen?“, fragte Cathy von da an jeden Monat. „Noch nicht, Liebling, noch nicht“, sagte Edgar jedes Mal. Er wusste: Der Weg führt dicht an Wuthering Heights vorbei. Dann kam ein Brief von Isabella. Sie war sehr krank. Edgar musste für drei Wochen verreisen. Und ich sollte gut auf Cathy aufpassen.",
+ "belohnung": {
+  "ep": 220,
+  "perlen": 22,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Wenn Berge glühen",
+  "text": "Abends ist das Tal oft schon dunkel, wenn die Gipfel noch leuchten. Die Sonne steht dann so tief, dass ihr Licht nur noch die Höhen trifft. In den Alpen nennt man das Alpenglühen."
+ },
+ "bildLoesung": "buecher/sturmhoehe/bilder/wh07_01b_edgar-reist-ab.svg"
+}

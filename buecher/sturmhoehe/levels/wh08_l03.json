@@ -1,0 +1,90 @@
+{
+ "id": "wh08_l03",
+ "kapitel": 8,
+ "kapitelTitel": "Heimliche Briefe",
+ "level": 3,
+ "titel": "Der Hut auf der falschen Seite",
+ "buch": "Sturmhöhe (Emily Brontë)",
+ "bild": "buecher/sturmhoehe/bilder/wh08_03_der-hut-auf-der-falschen-seite.svg",
+ "szene": "Es ist Herbst. Edgar ist krank, und Cathy macht sich Sorgen. Um sie aufzuheitern, gehe ich mit ihr spazieren. Sie klettert auf die Parkmauer und pflückt Hagebutten. Da fällt ihr Hut hinunter, auf die andere Seite! Sie klettert hinterher. Aber von draußen ist die Mauer glatt. „Nelly, du musst mir aufschließen!“, lacht sie. Kein Schlüssel passt. Da höre ich Pferdehufe. „Guten Tag, Fräulein Linton“, sagt eine tiefe Stimme. Heathcliff! „Mein Sohn stirbt vor Kummer, weil du ihm nicht mehr schreibst. Er wird den Sommer nicht erleben.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "ueberzeugen",
+   "aufgabe": "Heathcliff will Cathy ein schlechtes Gewissen machen. Was ruft Nelly über die Mauer?",
+   "gegenueber": "Heathcliff",
+   "anzeige": "Heathcliff†",
+   "stufen": [
+    "listig†",
+    "spöttisch†",
+    "ärgerlich†"
+   ],
+   "reaktion": "† Er beugt sich vom Pferd herunter.",
+   "runden": [
+    {
+     "einwand": "Linton stirbt wegen dir!",
+     "karten": [
+      {
+       "text": "„Glaub ihm nicht! An Kummer wegen Briefen stirbt man nicht.“",
+       "richtig": true
+      },
+      {
+       "text": "† „Dann lauf schnell hin!“"
+      },
+      {
+       "text": "† „Wer ist Linton?“"
+      }
+     ],
+     "antwort": "† Nelly weiß, dass er übertreibt."
+    },
+    {
+     "einwand": "Ich verreise eine Woche. Geh nur zu ihm!",
+     "karten": [
+      {
+       "text": "„Lassen Sie das Mädchen in Ruhe!“",
+       "richtig": true
+      },
+      {
+       "text": "† „Oh, gute Reise!“"
+      },
+      {
+       "text": "† „Dann komme ich auch mit.“"
+      }
+     ],
+     "antwort": "† Hier muss man ihn selbst ansprechen."
+    },
+    {
+     "einwand": "Frag sie doch, ob sie ihn lieb hat!",
+     "karten": [
+      {
+       "text": "„Ich schlage das Schloss auf. Bleib dort stehen, Cathy!“",
+       "richtig": true
+      },
+      {
+       "text": "† „Ja, frag sie das.“"
+      },
+      {
+       "text": "† „Ich gehe jetzt heim.“"
+      }
+     ],
+     "antwort": "† Reden hilft nicht mehr. Die Tür muss auf."
+    }
+   ],
+   "tipps": [
+    "† Lass dich nicht auf seine Geschichte ein. Hol Cathy zurück."
+   ],
+   "notiz": "Cathy pflückt Hagebutten, »die leuchtend rot zwischen den Spitzen der den Weg überschattenden Heckenrosen standen«. Dann fällt ein Hut über eine Mauer, und Heathcliff nutzt es sofort aus. Er weiß genau: Cathy hat ein weiches Herz."
+  }
+ ],
+ "aufloesung": "Mit einem Stein schlug ich das Schloss auf und zog Cathy herein. Es fing an zu regnen. Sie sagte nichts. In der Nacht weinte sie. „Nelly, ich muss Linton sagen, dass ich ihn nicht vergessen habe. Ich muss es wissen!“ Was sollte ich tun? Am nächsten Tag lief ich neben ihrem Pony durch den Regen nach Wuthering Heights.",
+ "belohnung": {
+  "ep": 240,
+  "perlen": 24,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Hagebutten",
+  "text": "Das sind die roten Früchte der wilden Rosen. Sie haben sehr viel Vitamin C. Man kocht daraus Tee oder Mus. Die feinen Härchen innen jucken auf der Haut. Früher machten Kinder daraus Juckpulver."
+ },
+ "bildLoesung": "buecher/sturmhoehe/bilder/wh08_03b_das-schloss-springt-auf.svg"
+}

@@ -1,0 +1,171 @@
+{
+ "id": "wh11_l06",
+ "kapitel": 11,
+ "kapitelTitel": "Frühling auf der Sturmhöhe",
+ "level": 6,
+ "titel": "Drei Grabsteine im Moor",
+ "buch": "Sturmhöhe (Emily Brontë)",
+ "bild": "buecher/sturmhoehe/bilder/wh11_06_drei-grabsteine-im-moor.svg",
+ "szene": "Nelly ist fertig. „Am Neujahrstag heiraten Cathy und Hareton“, sagt sie. „Dann ziehen wir nach Thrushcross Grange. Die Leute erzählen, Heathcliff und Catherine gehen im Moor spazieren. Ein kleiner Junge mit seinen Schafen hat geweint, weil er sie gesehen haben will. Aber ich glaube, die Toten ruhen.“ Draußen kommen zwei Schatten durch das Gatter. Es sind Cathy und Hareton. Sie bleiben stehen und schauen den Mond an. „Die zwei fürchten sich vor nichts mehr“, brumme ich und schleiche durch die Küche hinaus.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Drei Namen standen auf der Fensterbank. Wer trug welchen?",
+   "tafeln": [
+    {
+     "id": "t1",
+     "name": "Earnshaw"
+    },
+    {
+     "id": "t2",
+     "name": "Linton"
+    },
+    {
+     "id": "t3",
+     "name": "Heathcliff"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Hindley",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Hareton",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Edgar",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Isabella als Kind",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Das Kind aus Liverpool",
+     "passt": [
+      {
+       "tafel": "t3",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Isabellas Sohn",
+     "passt": [
+      {
+       "tafel": "t3",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Catherine war erst eine Earnshaw und heiratete dann Edgar. Heathcliff wäre sie nur im Traum geworden."
+   ],
+   "notiz": "Der letzte Satz des Buches ist berühmt. Herr Lockwood kann sich nicht vorstellen, dass etwas »die Ruhe der Schläfer in diesem stillen Winkel der Erde« stört. Das Buch begann mit einem Sturm. Es endet mit einem ganz leisen Wind."
+  },
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Wie ging die ganze Geschichte?",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Ein Junge kommt unter dem Mantel"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Cathy hört die Lintons durchs Fenster"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Heathcliff läuft im Gewitter fort"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Er kommt reich zurück"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Er gewinnt beide Häuser"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Hareton und Cathy lesen zusammen"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Denk an die Reihenfolge der Kapitel."
+   ]
+  }
+ ],
+ "aufloesung": "Auf dem Heimweg kam ich an der alten Kirche vorbei. Am Rand zum Moor fand ich drei Grabsteine. Der in der Mitte war grau und halb im Heidekraut versteckt. Auf Edgars Stein wuchs Moos. Heathcliffs war noch kahl. Nachtfalter flatterten um die Glockenblumen. Der Wind strich leise durch das Gras. Hier schlafen sie bestimmt ruhig, dachte ich.",
+ "belohnung": {
+  "ep": 360,
+  "perlen": 36,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Emily Brontë",
+  "text": "Sie lebte von 1818 bis 1848 in einem Pfarrhaus am Moor. Mit ihren Schwestern Charlotte und Anne erfand sie schon als Kind Geschichten. „Wuthering Heights“ ist ihr einziger Roman. Er erschien 1847 unter dem Männernamen Ellis Bell."
+ },
+ "bildLoesung": "buecher/sturmhoehe/bilder/wh11_06b_cathy-und-hareton-im-mondlicht.svg"
+}

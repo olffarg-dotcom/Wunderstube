@@ -1,0 +1,85 @@
+{
+ "id": "wh10_l02",
+ "kapitel": 10,
+ "kapitelTitel": "Im Haus des Siegers",
+ "level": 2,
+ "titel": "Niemand hilft",
+ "buch": "Sturmhöhe (Emily Brontë)",
+ "bild": "buecher/sturmhoehe/bilder/wh10_02_niemand-hilft.svg",
+ "szene": "Was jetzt kommt, weiß ich von Zillah. Cathy lief gleich nach oben zu Linton. Am Morgen kam sie mit zitternder Stimme herunter. „Mein Vetter ist sehr krank. Holt bitte den Doktor!“ „Für den gebe ich keinen Pfennig aus“, sagte Heathcliff. Hareton sagte, er wisse nicht, was er tun soll. Zillah durfte nicht helfen. Nacht für Nacht saß Cathy allein an seinem Bett. Einmal sah Zillah sie weinend auf der Treppe. Sie machte ihre Tür schnell wieder zu, um nicht mitzuweinen. Eines Nachts sagte Cathy: „Holt euren Herrn. Linton stirbt.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Wer hätte helfen können?",
+   "frage": "Worum bittet Cathy?",
+   "optionen": [
+    {
+     "text": "um einen Doktor",
+     "richtig": true
+    },
+    {
+     "text": "um Geld"
+    },
+    {
+     "text": "um ein Pferd"
+    }
+   ],
+   "tipps": [
+    "† Linton ist sehr krank."
+   ],
+   "notiz": "»Er ist geborgen. Und ich bin frei.«, sagt Cathy im Buch. Zillah erzählt offen, dass sie nicht geholfen hat, weil es ihr verboten war. Nelly ist darüber sehr böse. Wegschauen ist auch eine Entscheidung."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Wer hätte helfen können?",
+   "frage": "Was tut Zillah, als sie Cathy weinen sieht?",
+   "optionen": [
+    {
+     "text": "Sie macht die Tür wieder zu.",
+     "richtig": true
+    },
+    {
+     "text": "Sie tröstet sie."
+    },
+    {
+     "text": "Sie holt den Doktor."
+    }
+   ],
+   "tipps": [
+    "† Sie hat Mitleid, aber sie traut sich nicht."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Wer hätte helfen können?",
+   "frage": "Wer pflegt Linton?",
+   "optionen": [
+    {
+     "text": "nur Cathy",
+     "richtig": true
+    },
+    {
+     "text": "Hareton und Josef"
+    },
+    {
+     "text": "Nelly"
+    }
+   ],
+   "tipps": [
+    "† Sie sitzt jede Nacht bei ihm."
+   ]
+  }
+ ],
+ "aufloesung": "Linton starb. „Wie fühlst du dich, Cathy?“, fragte Heathcliff. „Er ist in Sicherheit, und ich bin frei“, sagte sie. „Ich sollte froh sein. Aber ihr habt mich so lange allein gelassen, dass ich mich selbst wie tot fühle.“ Hareton stand in der Ecke. Er schaute mehr auf sie als auf Linton. Er sah aus, als ob er sich schämte.",
+ "belohnung": {
+  "ep": 280,
+  "perlen": 28,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Hinsehen",
+  "text": "Wenn jemand allein weint, kannst du fragen: Brauchst du Hilfe? Du musst das Problem nicht selbst lösen. Es reicht, jemanden zu holen, der helfen kann. Schon das Fragen tröstet."
+ },
+ "bildLoesung": "buecher/sturmhoehe/bilder/wh10_02b_hareton-schaemt-sich.svg"
+}

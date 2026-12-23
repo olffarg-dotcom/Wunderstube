@@ -1,0 +1,46 @@
+{
+ "id": "wh05_l04",
+ "kapitel": 5,
+ "kapitelTitel": "Die Rückkehr",
+ "level": 4,
+ "titel": "Federn aus dem Kissen",
+ "buch": "Sturmhöhe (Emily Brontë)",
+ "bild": "buecher/sturmhoehe/bilder/wh05_04_federn-aus-dem-kissen.svg",
+ "szene": "Am dritten Tag macht Cathy die Tür auf. Ich erschrecke. Sie hat Fieber und ist ganz blass. Sie hat ihr Kissen zerrissen und sortiert die Federn auf der Decke. „Die ist vom Truthahn“, murmelt sie. „Die ist von der Wildente. Und die von der Taube. Und hier: ein Kiebitz! Hübscher Vogel. Er kreiste über uns im Moor. Er wollte in sein Nest, weil Regen kam.“ Sie schaut in den Spiegel und erkennt sich nicht. „Ach, wäre ich doch wieder ein Mädchen, wild und frei! Mach das Fenster auf, Nelly!“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "abfolge",
+   "aufgabe": "Cathy legt die Federn der Reihe nach hin. Merke dir die Vögel.",
+   "bewegungen": [
+    "Truthahn",
+    "Wildente",
+    "Taube",
+    "Kiebitz",
+    "Taube"
+   ],
+   "runden": [
+    3,
+    4,
+    5
+   ],
+   "anzeigeMs": 1600,
+   "tipps": [
+    "† Sprich leise mit: Truthahn, Wildente, Taube, Kiebitz, Taube."
+   ],
+   "wort": "Federn",
+   "notiz": "»Hübscher Vogel, kreiste mitten im Moor über unseren Köpfen«, sagt Cathy über den Kiebitz. Mit „uns“ meint sie sich und Heathcliff als Kinder. Im Fieber ist sie wieder dort, wo sie glücklich war."
+  }
+ ],
+ "aufloesung": "Sie beugte sich weit hinaus in die eiskalte Nacht. „Siehst du das Licht? Das ist mein altes Zimmer!“ Man konnte Wuthering Heights von hier gar nicht sehen. Da kam Edgar herein. Er erschrak furchtbar und nahm sie in die Arme. „Warum hast du mir nichts gesagt?“, fuhr er mich an. Ich lief los, um den Doktor zu holen.",
+ "belohnung": {
+  "ep": 180,
+  "perlen": 18,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Der Kiebitz",
+  "text": "Er hat einen lustigen Federschopf am Kopf und ruft „kie-wit“. Daher kommt sein Name. Er brütet auf dem Boden, auf nassen Wiesen. Weil viele davon verschwunden sind, ist er heute gefährdet."
+ },
+ "bildLoesung": "buecher/sturmhoehe/bilder/wh05_04b_am-offenen-fenster.svg"
+}

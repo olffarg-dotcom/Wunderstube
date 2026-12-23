@@ -1,0 +1,85 @@
+{
+ "id": "wh08_l01",
+ "kapitel": 8,
+ "kapitelTitel": "Heimliche Briefe",
+ "level": 1,
+ "titel": "Das Nest im Moor",
+ "buch": "Sturmhöhe (Emily Brontë)",
+ "bild": "buecher/sturmhoehe/bilder/wh08_01_das-nest-im-moor.svg",
+ "szene": "Heute wird Cathy sechzehn. „Komm, Nelly! Im Moor nisten die Moorhühner. Ich will ihre Nester sehen!“ Sie läuft vor mir her wie ein junger Windhund. Einen Hügel weiter, noch einen. „Cathy, wir müssen umkehren!“ Sie hört mich nicht. Als ich sie einhole, stehen zwei Männer vor ihr: Heathcliff und Hareton. „Das ist mein Land!“, sagt Heathcliff streng. „Ich habe nichts genommen!“, sagt Cathy und zeigt ihre leeren Hände. „Ich wollte nur die Eier anschauen.“ Da lächelt er, und das Lächeln gefällt mir nicht. „Kommt doch mit in mein Haus und ruht euch aus. Mein Sohn ist auch da.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was ist an diesem Treffen merkwürdig?",
+   "frage": "Was wollte Cathy im Moor?",
+   "optionen": [
+    {
+     "text": "Nester anschauen",
+     "richtig": true
+    },
+    {
+     "text": "Eier stehlen"
+    },
+    {
+     "text": "Heathcliff besuchen"
+    }
+   ],
+   "tipps": [
+    "† Sie zeigt ihre leeren Hände."
+   ],
+   "notiz": "»Ich habe keine genommen! Ich habe überhaupt keine gefunden!«, ruft Cathy im Buch. Zufällig begegnet sie Heathcliff wohl nicht. Er freut sich, dass sie da ist. Sie passt genau in seinen Plan."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was ist an diesem Treffen merkwürdig?",
+   "frage": "Warum hat Nelly Angst?",
+   "optionen": [
+    {
+     "text": "Heathcliff hat etwas vor.",
+     "richtig": true
+    },
+    {
+     "text": "Es wird bald dunkel."
+    },
+    {
+     "text": "Sie hat den Weg vergessen."
+    }
+   ],
+   "tipps": [
+    "† Achte auf sein Lächeln."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was ist an diesem Treffen merkwürdig?",
+   "frage": "Wer ist wohl Heathcliffs Sohn?",
+   "optionen": [
+    {
+     "text": "Linton",
+     "richtig": true
+    },
+    {
+     "text": "Hareton"
+    },
+    {
+     "text": "Edgar"
+    }
+   ],
+   "tipps": [
+    "† Cathy glaubt, er sei weit weg."
+   ]
+  }
+ ],
+ "aufloesung": "„Linton!“, jubelte Cathy, als sie ihn sah. „Du wohnst hier? So nah?“ Er war groß geworden, aber immer noch blass. „Warum hast du uns nie besucht, Onkel?“, fragte sie Heathcliff und küsste ihn. „Dein Vater und ich haben uns gestritten“, sagte er. Zu mir sagte er leise: „Die beiden sollen heiraten. Dann gehört mir alles.“",
+ "belohnung": {
+  "ep": 240,
+  "perlen": 24,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Nester in Ruhe lassen",
+  "text": "Moorhühner brüten am Boden, gut versteckt im Heidekraut. Wer zu nah kommt, verscheucht die Eltern, und die Eier werden kalt. Darum bleibt man in der Brutzeit auf den Wegen und nimmt Hunde an die Leine."
+ },
+ "bildLoesung": "buecher/sturmhoehe/bilder/wh08_01b_wiedersehen-mit-linton.svg"
+}

@@ -1,0 +1,73 @@
+{
+ "id": "wh11_l01",
+ "kapitel": 11,
+ "kapitelTitel": "Frühling auf der Sturmhöhe",
+ "level": 1,
+ "titel": "Licht in den Fenstern",
+ "buch": "Sturmhöhe (Emily Brontë)",
+ "bild": "buecher/sturmhoehe/bilder/wh11_01_licht-in-den-fenstern.svg",
+ "szene": "Es ist September, ein halbes Jahr später. Ich, Lockwood, bin wieder in der Gegend. In Thrushcross Grange sitzt nur eine alte Frau und raucht Pfeife. „Frau Dean? Die wohnt jetzt oben in Wuthering Heights.“ Ich gehe in der Abendsonne hinauf. Was ist hier los? Das Tor ist nicht verschlossen. Es duftet nach Blumen. Türen und Fenster stehen offen. Eine Stimme wie ein Silberglöckchen sagt: „Falsch! Noch einmal, du Dummkopf, oder ich zieh dich an den Haaren.“ „Also gut“, antwortet eine tiefe, freundliche Stimme.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Hier hat sich etwas verändert! Finde fünf Dinge.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "Offenes Tor",
+     "x": 26,
+     "y": 24,
+     "r": 11
+    },
+    {
+     "id": "z2",
+     "name": "Blumenbeet",
+     "x": 72,
+     "y": 30,
+     "r": 11
+    },
+    {
+     "id": "z3",
+     "name": "Offenes Fenster",
+     "x": 47,
+     "y": 50,
+     "r": 11
+    },
+    {
+     "id": "z4",
+     "name": "Kaminfeuer",
+     "x": 25,
+     "y": 74,
+     "r": 11
+    },
+    {
+     "id": "z5",
+     "name": "Aufgeschlagenes Buch",
+     "x": 74,
+     "y": 76,
+     "r": 11
+    }
+   ],
+   "stoerer": [],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Hier ist nichts Gesuchtes.",
+   "tipps": [
+    "† Drei Dinge siehst du draußen. Für zwei musst du durch das Fenster schauen."
+   ],
+   "notiz": "Herr Lockwood sieht »sein hübsches Gesicht«, das »vor Freude« glüht, und ärgert sich ein bisschen. Er hätte Cathy selbst kennenlernen können. Aber er war zu bequem dazu. Nun schaut er durchs Fenster zu."
+  }
+ ],
+ "aufloesung": "Am Tisch saß ein junger, gut gekleideter Mann mit einem Buch. Hinter ihm stand eine junge Frau. Ihre blonden Locken fielen auf seine braunen, wenn sie sich vorbeugte. Schaute er nicht ins Buch, bekam er einen kleinen Klaps. Es waren Hareton und Cathy! „Nelly!“, rief ich in der Küche. „Was ist passiert?“ „Setzen Sie sich“, sagte sie.",
+ "belohnung": {
+  "ep": 300,
+  "perlen": 30,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Woran man ein Zuhause erkennt",
+  "text": "Beim ersten Besuch war das Tor mit einer Kette verschlossen, und Hunde sprangen los. Jetzt ist alles offen. Emily Brontë erzählt mit Türen und Fenstern, wie es den Menschen geht. Achte beim Lesen mal darauf!"
+ },
+ "bildLoesung": "buecher/sturmhoehe/bilder/wh11_01b_wieder-bei-nelly.svg"
+}

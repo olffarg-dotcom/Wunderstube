@@ -1,0 +1,85 @@
+{
+ "id": "wh02_l02",
+ "kapitel": 2,
+ "kapitelTitel": "Ein Kind aus Liverpool",
+ "level": 2,
+ "titel": "Was steckt im Mantel?",
+ "buch": "Sturmhöhe (Emily Brontë)",
+ "bild": "buecher/sturmhoehe/bilder/wh02_02_was-steckt-im-mantel.svg",
+ "szene": "Herr Earnshaw geht zu Fuß nach Liverpool, sechzig Meilen hin und sechzig zurück! „Was soll ich euch mitbringen?“, fragt er. „Eine Geige!“, sagt Hindley. „Eine Peitsche!“, ruft Cathy. Sie ist noch keine sechs und reitet schon jedes Pferd. Mir verspricht er Äpfel und Birnen. Drei Tage warten wir. Endlich, um elf Uhr nachts, geht die Tür auf. Der Vater lacht und stöhnt zugleich. Etwas Großes bewegt sich unter seinem Mantel. „Schaut her!“, sagt er. „So müde war ich noch nie. Aber nehmt es als ein Geschenk von Gott.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was haben sich alle gewünscht, und was kommt nun?",
+   "frage": "Was möchte Cathy haben?",
+   "optionen": [
+    {
+     "text": "eine Peitsche",
+     "richtig": true
+    },
+    {
+     "text": "eine Geige"
+    },
+    {
+     "text": "Birnen"
+    }
+   ],
+   "tipps": [
+    "† Sie reitet so gern."
+   ],
+   "notiz": "»Uns allen schienen die drei Tage ohne ihn sehr lang«, erzählt Nelly. In der ersten Nacht war sie gemein: Sie legte den Jungen einfach auf die Treppe. Dafür schämt sie sich noch als alte Frau."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was haben sich alle gewünscht, und was kommt nun?",
+   "frage": "Wie lange war der Vater weg?",
+   "optionen": [
+    {
+     "text": "drei Tage",
+     "richtig": true
+    },
+    {
+     "text": "eine Nacht"
+    },
+    {
+     "text": "einen Monat"
+    }
+   ],
+   "tipps": [
+    "† Er ist die ganze Strecke gelaufen."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was haben sich alle gewünscht, und was kommt nun?",
+   "frage": "Was steckt wohl unter dem Mantel?",
+   "optionen": [
+    {
+     "text": "etwas Lebendiges",
+     "richtig": true
+    },
+    {
+     "text": "eine große Geige"
+    },
+    {
+     "text": "ein Sack Äpfel"
+    }
+   ],
+   "tipps": [
+    "† Es bewegt sich."
+   ]
+  }
+ ],
+ "aufloesung": "Unter dem Mantel kam ein Kind hervor! Ein Junge in Lumpen, mit schwarzem Haar. Der Vater hatte ihn auf der Straße gefunden, hungrig und allein. Niemand wusste, wem er gehörte. Hindleys Geige war unterwegs zerbrochen, Cathys Peitsche verloren. Hindley heulte laut. Cathy streckte dem Fremden die Zunge heraus. Wir nannten ihn Heathcliff, wie einen kleinen Sohn der Familie, der gestorben war.",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 12,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Ein Marsch von sechzig Meilen",
+  "text": "Sechzig Meilen sind fast hundert Kilometer. Ein geübter Wanderer schafft an einem Tag etwa dreißig bis vierzig. Herr Earnshaw war also sehr schnell unterwegs. Züge gab es damals noch nicht."
+ },
+ "bildLoesung": "buecher/sturmhoehe/bilder/wh02_02b_heathcliff-kommt-an.svg"
+}

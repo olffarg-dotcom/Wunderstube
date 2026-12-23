@@ -1,0 +1,174 @@
+{
+ "id": "wh03_l05",
+ "kapitel": 3,
+ "kapitelTitel": "Cathy und Heathcliff",
+ "level": 5,
+ "titel": "Weihnachten auf dem Dachboden",
+ "buch": "Sturmhöhe (Emily Brontë)",
+ "bild": "buecher/sturmhoehe/bilder/wh03_05_weihnachten-auf-dem-dachboden.svg",
+ "szene": "„Der hat ja Haare wie ein Pferd“, sagt Edgar über Heathcliff. Das war dumm! Heathcliff greift nach der Schüssel mit heißer Apfelsoße und kippt sie Edgar ins Gesicht. Edgar brüllt. Hindley zerrt Heathcliff weg und sperrt ihn oben ein. Beim Essen lässt Cathy ihre Gabel fallen. Unter dem Tisch wischt sie heimlich Tränen ab. Am Abend kommen Musikanten mit Trompete, Horn und Geigen. Alle tanzen. „Oben klingt es am schönsten“, sagt Cathy und läuft die dunkle Treppe hinauf. Und dann sehe ich sie nicht mehr.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Was geschieht an diesem Weihnachtstag?",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Edgar macht einen dummen Witz"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Heathcliff wirft die Apfelsoße"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Hindley sperrt ihn ein"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Cathy weint heimlich am Tisch"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Die Musikanten spielen"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Cathy läuft die Treppe hinauf"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Die Musik kommt erst am Abend."
+   ],
+   "notiz": "»Am Dach entlang war das Äffchen aus der Luke der einen Bodenkammer in die der anderen geklettert«, sagt Nelly über Cathy. Im nächsten Sommer kommt ein Baby zur Welt: Hareton. Seine Mutter Frances stirbt bald danach. Nelly zieht den Kleinen auf."
+  },
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Klettere mit Cathy über das Dach zu Heathcliff. Halte dich vom Rand fern.",
+   "breite": 7,
+   "hoehe": 10,
+   "wegpunkte": [
+    {
+     "x": 1,
+     "y": 9,
+     "name": "Dunkle Treppe"
+    },
+    {
+     "x": 3,
+     "y": 8,
+     "name": "Leiter"
+    },
+    {
+     "x": 5,
+     "y": 6,
+     "name": "Erste Luke"
+    },
+    {
+     "x": 6,
+     "y": 4,
+     "name": "Schornstein†"
+    },
+    {
+     "x": 4,
+     "y": 2,
+     "name": "Dachfirst†"
+    },
+    {
+     "x": 2,
+     "y": 0,
+     "name": "Zweite Luke"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 3,
+     "y": 6,
+     "kurz": "L",
+     "name": "Lockere Ziegel†"
+    },
+    {
+     "x": 3,
+     "y": 5,
+     "kurz": "L",
+     "name": "Lockere Ziegel†"
+    },
+    {
+     "x": 4,
+     "y": 5,
+     "kurz": "L",
+     "name": "Lockere Ziegel†"
+    },
+    {
+     "x": 2,
+     "y": 3,
+     "kurz": "E",
+     "name": "Eis†"
+    },
+    {
+     "x": 1,
+     "y": 3,
+     "kurz": "E",
+     "name": "Eis†"
+    },
+    {
+     "x": 2,
+     "y": 2,
+     "kurz": "E",
+     "name": "Eis†"
+    }
+   ],
+   "zuglimitPuffer": 4,
+   "rasterHinweis": "† Lage frei gezeichnet",
+   "tipps": [
+    "† Geh rechts an den lockeren Ziegeln vorbei. Oben geht es nach links."
+   ],
+   "minZuege": 18
+  }
+ ],
+ "aufloesung": "Ich stieg die Leiter hoch. Cathy war weg! Dann hörte ich ihre Stimme hinter der Wand. Sie war durch die eine Luke aufs Dach und durch die andere wieder hinein. Ich holte beide herunter in die warme Küche. Heathcliff aß nichts. „Ich denke nach“, sagte er, „wie ich es Hindley heimzahle. Egal, wie lange ich warten muss.“",
+ "belohnung": {
+  "ep": 200,
+  "perlen": 20,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Rache macht müde",
+  "text": "Heathcliff will sich rächen, statt zu essen und zu tanzen. Wut kostet viel Kraft. Besser ist es, jemandem davon zu erzählen oder sich Hilfe zu holen. Dann muss man sie nicht jahrelang mit sich herumtragen."
+ },
+ "bildLoesung": "buecher/sturmhoehe/bilder/wh03_05b_in-der-warmen-kueche.svg"
+}

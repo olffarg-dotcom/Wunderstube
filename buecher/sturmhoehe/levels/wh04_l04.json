@@ -1,0 +1,128 @@
+{
+ "id": "wh04_l04",
+ "kapitel": 4,
+ "kapitelTitel": "Edgar oder Heathcliff",
+ "level": 4,
+ "titel": "Suche im Gewitter",
+ "buch": "Sturmhöhe (Emily Brontë)",
+ "bild": "buecher/sturmhoehe/bilder/wh04_04_suche-im-gewitter.svg",
+ "szene": "Es ist ein sehr dunkler Sommerabend. Ein Gewitter kommt. „Der Regen treibt ihn schon nach Hause“, sage ich. Aber Cathy hört nicht auf mich. Sie läuft zwischen Tür und Tor hin und her. Sie steht an der Straße, im Donner und in den dicken Tropfen. Sie ruft und lauscht und weint. Um Mitternacht tobt der Sturm über uns. Ein Blitz kracht in den Baum am Haus! Ein großer Ast fällt aufs Dach und schlägt Steine aus dem Schornstein, bis ins Küchenfeuer. Josef betet laut. Cathy steht immer noch draußen.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "abfolge",
+   "aufgabe": "Zähl beim Gewitter mit. Merke dir, was nacheinander kommt.",
+   "bewegungen": [
+    "Blitz",
+    "Donner",
+    "Regen",
+    "Blitz",
+    "Wind"
+   ],
+   "runden": [
+    3,
+    4,
+    5
+   ],
+   "anzeigeMs": 1600,
+   "tipps": [
+    "† Sprich leise mit: Blitz, Donner, Regen, Blitz, Wind."
+   ],
+   "wort": "Gewitter",
+   "notiz": "»Sturm und Donner rasten um die Wette«, heißt es im Buch. In dieser Nacht zerbricht nicht nur ein Baum. Cathy hat Heathcliff verloren, und Hareton verliert mit fünf Jahren seine Nelly."
+  },
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Such mit Cathy nach Heathcliff und bring sie wieder heim.",
+   "breite": 7,
+   "hoehe": 10,
+   "wegpunkte": [
+    {
+     "x": 1,
+     "y": 0,
+     "name": "Haustür"
+    },
+    {
+     "x": 3,
+     "y": 1,
+     "name": "Gartentor"
+    },
+    {
+     "x": 5,
+     "y": 3,
+     "name": "Straße"
+    },
+    {
+     "x": 6,
+     "y": 5,
+     "name": "Kornfeld"
+    },
+    {
+     "x": 4,
+     "y": 7,
+     "name": "Stall"
+    },
+    {
+     "x": 2,
+     "y": 9,
+     "name": "Küchenfeuer"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 3,
+     "y": 3,
+     "kurz": "U",
+     "name": "Umgestürzter Baum"
+    },
+    {
+     "x": 3,
+     "y": 4,
+     "kurz": "U",
+     "name": "Umgestürzter Baum"
+    },
+    {
+     "x": 4,
+     "y": 4,
+     "kurz": "U",
+     "name": "Umgestürzter Baum"
+    },
+    {
+     "x": 2,
+     "y": 6,
+     "kurz": "T",
+     "name": "Tiefe Pfütze†"
+    },
+    {
+     "x": 1,
+     "y": 6,
+     "kurz": "T",
+     "name": "Tiefe Pfütze†"
+    },
+    {
+     "x": 2,
+     "y": 7,
+     "kurz": "T",
+     "name": "Tiefe Pfütze†"
+    }
+   ],
+   "zuglimitPuffer": 4,
+   "rasterHinweis": "† Lage frei gezeichnet",
+   "tipps": [
+    "† Geh rechts um den Baum herum und dann nach links unten."
+   ],
+   "minZuege": 18
+  }
+ ],
+ "aufloesung": "Die ganze Nacht blieb Cathy in den nassen Kleidern sitzen. Am Morgen hatte sie hohes Fieber. Wochenlang war sie sehr krank. Die Lintons pflegten sie in ihrem Haus. Heathcliff kam nicht zurück. Niemand wusste, wo er war. Drei Jahre später heiratete Cathy Edgar. Ich musste mit ihr gehen und den kleinen Hareton zurücklassen. Er weinte, und ich weinte auch.",
+ "belohnung": {
+  "ep": 220,
+  "perlen": 22,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Wie weit weg ist das Gewitter?",
+  "text": "Zähle die Sekunden zwischen Blitz und Donner und teile sie durch drei. Das Ergebnis sind ungefähr die Kilometer. Draußen bist du unter Bäumen nicht sicher. Geh ins Haus oder ins Auto."
+ },
+ "bildLoesung": "buecher/sturmhoehe/bilder/wh04_04b_abschied-von-hareton.svg"
+}

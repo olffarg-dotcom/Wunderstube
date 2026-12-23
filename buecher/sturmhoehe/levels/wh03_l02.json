@@ -1,0 +1,92 @@
+{
+ "id": "wh03_l02",
+ "kapitel": 3,
+ "kapitelTitel": "Cathy und Heathcliff",
+ "level": 2,
+ "titel": "Skulker!",
+ "buch": "Sturmhöhe (Emily Brontë)",
+ "bild": "buecher/sturmhoehe/bilder/wh03_02_skulker.svg",
+ "szene": "„Wir haben ganz schrecklich geheult, um sie zu erschrecken“, erzählt Heathcliff. „Da ging der Riegel auf. Ich nahm Cathys Hand, und wir rannten. Plötzlich fiel sie hin. ‚Lauf, Heathcliff!‘, flüsterte sie. ‚Der Hund hat mich!‘ Skulker, der große Wachhund, hielt sie am Knöchel fest. Sie schrie kein bisschen. Aber ich! Ich schob dem Hund einen Stein ins Maul. Dann kam der Diener mit der Laterne. Er trug Cathy ins Haus und schleppte mich hinterher. ‚Das ist ja Fräulein Earnshaw!‘, rief Edgar.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Was passiert nacheinander im Park?",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Die Kinder heulen vor dem Fenster"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Der Riegel geht auf"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Sie rennen Hand in Hand"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Skulker hält Cathy fest"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Heathcliff steckt ihm einen Stein ins Maul"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Der Diener kommt mit der Laterne"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Die Laterne kommt ganz zum Schluss."
+   ],
+   "notiz": "»Lauf, Heathcliff, lauf!«, flüstert Cathy im Buch. Sie denkt zuerst an ihn. Die Lintons machen einen großen Unterschied: Sie wird verwöhnt, er wird weggejagt. An diesem Abend trennen sich die Wege der beiden zum ersten Mal."
+  }
+ ],
+ "aufloesung": "„Und dann?“, fragte ich. „Cathy bekam warmes Wasser für die Füße, einen heißen Trank und einen Teller Kuchen“, sagte Heathcliff. „Mich nannten sie gemein und schickten mich fort. Ich habe noch durchs Fenster geschaut. Wenn Cathy heim wollte, hätte ich die Scheibe in tausend Stücke geschlagen. Aber sie lachte. Alle starrten sie an wie ein Wunder.“",
+ "belohnung": {
+  "ep": 140,
+  "perlen": 14,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Wenn ein fremder Hund kommt",
+  "text": "Renn nicht weg, denn Rennen weckt bei Hunden die Lust zum Jagen. Bleib stehen, lass die Arme hängen und schau zur Seite. Meist verliert der Hund dann das Interesse."
+ },
+ "bildLoesung": "buecher/sturmhoehe/bilder/wh03_02b_cathy-wird-verwoehnt.svg"
+}

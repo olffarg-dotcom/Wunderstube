@@ -1,0 +1,140 @@
+{
+ "id": "wh02_l04",
+ "kapitel": 2,
+ "kapitelTitel": "Ein Kind aus Liverpool",
+ "level": 4,
+ "titel": "Der letzte Abend des Vaters",
+ "buch": "Sturmhöhe (Emily Brontë)",
+ "bild": "buecher/sturmhoehe/bilder/wh02_04_der-letzte-abend-des-vaters.svg",
+ "szene": "Hindley ist auf eine Schule weit weg geschickt worden. Der Vater ist alt und krank. An einem Oktoberabend heult der Wind im Schornstein. Wir sitzen alle zusammen in der Stube. Ich stricke, etwas abseits. Josef liest am Tisch in der Bibel. Cathy lehnt an Vaters Knie. Heathcliff liegt auf dem Boden, den Kopf in ihrem Schoß. Der Vater streichelt ihr Haar. „Warum kannst du nicht immer ein liebes Mädchen sein, Cathy?“, fragt er. Sie lacht. „Warum kannst du nicht immer ein lieber Mann sein, Vater?“ Dann singt sie ihn ganz leise in den Schlaf.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Alle sind noch einmal zusammen. Finde fünf Dinge in der Stube.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "Josefs Bibel",
+     "x": 26,
+     "y": 24,
+     "r": 11
+    },
+    {
+     "id": "z2",
+     "name": "Nellys Strickzeug",
+     "x": 72,
+     "y": 30,
+     "r": 11
+    },
+    {
+     "id": "z3",
+     "name": "Vaters Lehnstuhl",
+     "x": 47,
+     "y": 50,
+     "r": 11
+    },
+    {
+     "id": "z4",
+     "name": "Heathcliff am Boden",
+     "x": 25,
+     "y": 74,
+     "r": 11
+    },
+    {
+     "id": "z5",
+     "name": "Kaminfeuer",
+     "x": 74,
+     "y": 76,
+     "r": 11
+    }
+   ],
+   "stoerer": [],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Hier ist nichts Gesuchtes.",
+   "tipps": [
+    "† Schau zuerst zum Kamin. Dort sind drei der Dinge ganz nah beieinander."
+   ],
+   "notiz": "Cathys letzte Worte an den Vater sind frech und zärtlich zugleich: »Warum kannst du nicht immer ein solch guter Mann sein, Vater?« Danach küsst sie seine Hand. Mit seinem Tod verliert Heathcliff den einzigen Erwachsenen, der ihn beschützt hat."
+  },
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Wie verläuft der Abend?",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Der Wind heult im Schornstein"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Cathy lehnt sich an Vaters Knie"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Der Vater streichelt ihr Haar"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Cathy singt ganz leise"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Eine halbe Stunde sind alle still"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Josef will den Vater wecken"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Erst das Lied, dann die Stille."
+   ]
+  }
+ ],
+ "aufloesung": "Josef hielt die Kerze vor Vaters Gesicht. Da merkten wir: Er schlief nicht. Er war ganz friedlich gestorben. Cathy und Heathcliff weinten bitterlich. Später schaute ich leise in ihr Zimmer. Da saßen die beiden und trösteten sich gegenseitig. Sie malten sich den Himmel aus, so schön, wie ihn kein Pfarrer beschreiben kann.",
+ "belohnung": {
+  "ep": 180,
+  "perlen": 18,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Trösten hilft beiden",
+  "text": "Wenn jemand stirbt, kann es guttun, zusammen zu weinen und von ihm zu erzählen. Man muss nichts Kluges sagen. Einfach da zu sein, reicht oft schon. Das machen Cathy und Heathcliff genau richtig."
+ },
+ "bildLoesung": "buecher/sturmhoehe/bilder/wh02_04b_zwei-kinder-troesten-sich.svg"
+}

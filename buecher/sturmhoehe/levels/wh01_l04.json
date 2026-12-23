@@ -1,0 +1,92 @@
+{
+ "id": "wh01_l04",
+ "kapitel": 1,
+ "kapitelTitel": "Das Haus im Sturm",
+ "level": 4,
+ "titel": "Die Hand am Fenster",
+ "buch": "Sturmhöhe (Emily Brontë)",
+ "bild": "buecher/sturmhoehe/bilder/wh01_04_die-hand-am-fenster.svg",
+ "szene": "Tock, tock! Etwas klopft an die Scheibe. Es ist nur ein Tannenzweig im Wind. Ich will ihn wegbiegen, aber der Haken klemmt. Da stoße ich mit der Faust durch das Glas und greife hinaus. Meine Finger berühren keinen Zweig. Sie berühren eine kleine, eiskalte Hand! „Lass mich ein!“, schluchzt eine Stimme. „Wer bist du?“ „Catherine Linton. Ich habe mich im Moor verirrt.“ Die Hand hält mich fest. „Lass erst los!“, rufe ich. Dann reiße ich den Arm zurück und staple Bücher vor das Loch. Ich schreie laut.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Was passiert nacheinander am Fenster?",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Ein Zweig klopft an die Scheibe"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Lockwood stößt durch das Glas"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Er berührt eine kalte Hand"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Die Stimme nennt ihren Namen"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Er stapelt Bücher vor das Loch"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Er schreit laut"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Der Name kommt, bevor die Bücher kommen."
+   ],
+   "notiz": "»Laß mich ein – laß mich ein!« Das ist eine der berühmtesten Stellen des Buches. War es ein Traum oder ein Gespenst? Emily Brontë verrät es nicht. Sicher ist nur: Heathcliff wartet auf Cathy."
+  }
+ ],
+ "aufloesung": "Von meinem Schrei wurde ich wach. Es war nur ein Traum gewesen. Heathcliff stand mit einer Kerze in der Tür, weiß wie die Wand. Als er meine Geschichte hörte, schickte er mich hinaus. Dann riss er das Fenster auf. „Komm herein, Cathy!“, rief er in den Sturm und weinte. „Ach, komm doch noch einmal!“ Aber da war nur Schnee.",
+ "belohnung": {
+  "ep": 100,
+  "perlen": 10,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Warum Träume Geräusche einbauen",
+  "text": "Unser Ohr schläft nie ganz. Ein echtes Geräusch, zum Beispiel ein Klopfen, kann in den Traum hineinrutschen. Das Gehirn erfindet dann schnell eine Geschichte dazu. Vielleicht ging es Herrn Lockwood auch so."
+ },
+ "bildLoesung": "buecher/sturmhoehe/bilder/wh01_04b_komm-herein-cathy.svg"
+}

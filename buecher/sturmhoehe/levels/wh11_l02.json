@@ -1,0 +1,90 @@
+{
+ "id": "wh11_l02",
+ "kapitel": 11,
+ "kapitelTitel": "Frühling auf der Sturmhöhe",
+ "level": 2,
+ "titel": "Das Geschenk in weißem Papier",
+ "buch": "Sturmhöhe (Emily Brontë)",
+ "bild": "buecher/sturmhoehe/bilder/wh11_02_das-geschenk-in-weissem-papier.svg",
+ "szene": "„Im Frühling holte Heathcliff mich her“, erzählt Nelly. „Cathy langweilte sich und tat, als sei Hareton Luft. Doch dann verletzte er sich an der Schulter und musste zu Hause bleiben. ‚Hareton, ich möchte jetzt gern, dass du mein Vetter bist‘, sagte sie. Er brummte nur. Da nahm sie ihm die Pfeife weg. Er schimpfte. Schließlich gab sie ihm schnell einen Kuss auf die Wange! Dann wickelte sie ein schönes Buch in weißes Papier, band eine Schnur darum und schrieb seinen Namen darauf. Ich musste die Botin sein.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "ueberzeugen",
+   "aufgabe": "Bring Hareton das Geschenk. Wie sprichst du mit ihm?",
+   "gegenueber": "Hareton",
+   "anzeige": "Hareton†",
+   "stufen": [
+    "misstrauisch†",
+    "verlegen†",
+    "gerührt†"
+   ],
+   "reaktion": "† Er dreht den Kopf weg.",
+   "runden": [
+    {
+     "einwand": "Was soll ich damit?",
+     "karten": [
+      {
+       "text": "„Es ist ein Geschenk von Cathy, für dich allein.“",
+       "richtig": true
+      },
+      {
+       "text": "† „Du sollst es verbrennen.“"
+      },
+      {
+       "text": "† „Es ist sicher zu schwer für dich.“"
+      }
+     ],
+     "antwort": "† Sein Name steht darauf."
+    },
+    {
+     "einwand": "Sie lacht mich ja doch nur aus.",
+     "karten": [
+      {
+       "text": "„Sie will dir das Lesen richtig beibringen.“",
+       "richtig": true
+      },
+      {
+       "text": "† „Na und? Lach mit!“"
+      },
+      {
+       "text": "† „Ja, das kann sein.“"
+      }
+     ],
+     "antwort": "† Cathy hat genau das versprochen."
+    },
+    {
+     "einwand": "Und wenn ich Nein sage?",
+     "karten": [
+      {
+       "text": "„Dann lässt sie dich in Ruhe und neckt dich nie wieder.“",
+       "richtig": true
+      },
+      {
+       "text": "† „Dann wird Heathcliff böse.“"
+      },
+      {
+       "text": "† „Dann gibt es keinen Tee.“"
+      }
+     ],
+     "antwort": "† Er darf frei entscheiden."
+    }
+   ],
+   "tipps": [
+    "† Hareton wurde oft ausgelacht. Er muss merken, dass es diesmal ehrlich ist."
+   ],
+   "notiz": "Im Buch lässt Cathy ausrichten: »wenn er es annimmt, will ich ihm beibringen, es richtig zu lesen«. Beide haben Fehler gemacht. Sie macht den ersten Schritt, und er macht den zweiten. Mehr braucht es manchmal nicht."
+  }
+ ],
+ "aufloesung": "Hareton nahm es nicht. Aber er schob es auch nicht weg. Ich ging an meine Arbeit. Da hörte ich leise das Papier knistern. Cathy setzte sich neben ihn. „Sag, dass du mir verzeihst! Bist du jetzt mein Freund?“ Ich verstand seine Antwort nicht. Aber als ich mich umdrehte, beugten sich zwei strahlende Gesichter über das Buch.",
+ "belohnung": {
+  "ep": 300,
+  "perlen": 30,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Entschuldigen",
+  "text": "Eine gute Entschuldigung sagt, was falsch war. Sie sucht keine Ausreden, und sie fragt: Was kann ich tun? Der andere darf sich Zeit lassen mit der Antwort. Cathy macht es ziemlich gut."
+ },
+ "bildLoesung": "buecher/sturmhoehe/bilder/wh11_02b_zwei-koepfe-ueber-einem-buch.svg"
+}

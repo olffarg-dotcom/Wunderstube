@@ -1,0 +1,85 @@
+{
+ "id": "wh04_l01",
+ "kapitel": 4,
+ "kapitelTitel": "Edgar oder Heathcliff",
+ "level": 1,
+ "titel": "Gefangen!",
+ "buch": "Sturmhöhe (Emily Brontë)",
+ "bild": "buecher/sturmhoehe/bilder/wh04_01_gefangen.svg",
+ "szene": "Seit Frances tot ist, trinkt Hindley zu viel. Dann ist er unberechenbar. Wenn ich ihn höre, verstecke ich den kleinen Hareton sofort im Schrank. Heute ist es zu spät. „Komm zu Papa!“, ruft Hindley, packt den Kleinen und trägt ihn die Treppe hinauf. Oben hält er ihn über das Geländer. Hareton zappelt und schreit. „Vorsicht!“, rufe ich. Da hört Hindley Schritte unten im Flur. Er beugt sich vor und passt nicht auf. Hareton rutscht ihm aus der Hand! Genau in diesem Moment kommt Heathcliff unten vorbei. Er streckt die Arme aus.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Hast du alles gesehen? Es ging sehr schnell.",
+   "frage": "Warum versteckt Nelly das Kind?",
+   "optionen": [
+    {
+     "text": "weil Hindley betrunken gefährlich ist",
+     "richtig": true
+    },
+    {
+     "text": "weil sie Verstecken spielen"
+    },
+    {
+     "text": "weil Besuch kommt"
+    }
+   ],
+   "tipps": [
+    "† Sie will Hareton schützen."
+   ],
+   "notiz": "»In der entscheidenden Sekunde war Heathcliff unten angelangt«, erzählt Nelly. Er hilft, ohne zu überlegen. Und ärgert sich danach darüber! Beides steckt in ihm: ein guter Kern und eine große Wut."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Hast du alles gesehen? Es ging sehr schnell.",
+   "frage": "Warum passt Hindley nicht auf?",
+   "optionen": [
+    {
+     "text": "Er hört Schritte im Flur.",
+     "richtig": true
+    },
+    {
+     "text": "Er schläft ein."
+    },
+    {
+     "text": "Er muss niesen."
+    }
+   ],
+   "tipps": [
+    "† Er beugt sich vor."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Hast du alles gesehen? Es ging sehr schnell.",
+   "frage": "Wer steht unten?",
+   "optionen": [
+    {
+     "text": "Heathcliff",
+     "richtig": true
+    },
+    {
+     "text": "Edgar"
+    },
+    {
+     "text": "Josef"
+    }
+   ],
+   "tipps": [
+    "† Er streckt die Arme aus, ohne nachzudenken."
+   ]
+  }
+ ],
+ "aufloesung": "Heathcliff fing den Kleinen auf und stellte ihn auf die Füße. Dann schaute er nach oben, wer das gewesen war. Als er Hindley sah, wurde sein Gesicht ganz starr. Er hatte aus Versehen den Sohn seines Feindes gerettet. „Schäm dich!“, sagte ich zu Hindley. Hareton war nichts passiert. Ich drückte ihn fest an mich.",
+ "belohnung": {
+  "ep": 160,
+  "perlen": 16,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Schnelle Hände",
+  "text": "Wenn etwas fällt, greifen wir oft zu, bevor wir denken. Das Auge sieht die Bewegung, und die Hände sind in etwa einer Fünftelsekunde unterwegs. Ballspiele trainieren das."
+ },
+ "bildLoesung": "buecher/sturmhoehe/bilder/wh04_01b_nelly-haelt-hareton.svg"
+}

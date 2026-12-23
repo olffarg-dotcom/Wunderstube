@@ -1,0 +1,73 @@
+{
+ "id": "wh10_l03",
+ "kapitel": 10,
+ "kapitelTitel": "Im Haus des Siegers",
+ "level": 3,
+ "titel": "Bücher auf dem Schrank",
+ "buch": "Sturmhöhe (Emily Brontë)",
+ "bild": "buecher/sturmhoehe/bilder/wh10_03_buecher-auf-dem-schrank.svg",
+ "szene": "Zwei Wochen bleibt Cathy krank in ihrem Zimmer. An einem kalten Sonntag kommt sie zum ersten Mal herunter, in Schwarz, die blonden Locken glatt hinter die Ohren gekämmt. Hareton hat sich extra gewaschen! Er bietet ihr den Platz am Feuer an. „Einen ganzen Monat habe ich oben gefroren“, sagt sie kalt und setzt sich weit weg. Dann sieht sie Bücher hoch auf dem Schrank. Sie kommt nicht heran. Hareton hilft ihr. Sie hält ihren Rock auf, und er füllt ihn mit Büchern. Sie sagt nicht einmal danke.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Sonntag in der Stube. Finde fünf Dinge.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "Bücher auf dem Schrank",
+     "x": 26,
+     "y": 24,
+     "r": 11
+    },
+    {
+     "id": "z2",
+     "name": "Buch in Cathys Rock",
+     "x": 72,
+     "y": 30,
+     "r": 11
+    },
+    {
+     "id": "z3",
+     "name": "Feuer",
+     "x": 47,
+     "y": 50,
+     "r": 11
+    },
+    {
+     "id": "z4",
+     "name": "Freier Platz auf der Bank",
+     "x": 25,
+     "y": 74,
+     "r": 11
+    },
+    {
+     "id": "z5",
+     "name": "Haretons Gewehr",
+     "x": 74,
+     "y": 76,
+     "r": 11
+    }
+   ],
+   "stoerer": [],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Hier ist nichts Gesuchtes.",
+   "tipps": [
+    "† Das Gewehr hat Hareton schnell weggestellt. Schau in die Ecke."
+   ],
+   "notiz": "Hareton hat nie gelernt, wie man freundlich ist. Darum macht er es heimlich, »wie ein Kind vom Licht einer Kerze angezogen wird«. Cathy ist hart zu ihm. Kannst du beide verstehen?"
+  }
+ ],
+ "aufloesung": "Hareton stand hinter ihr und schaute mit ins Buch. Dann schaute er nur noch auf ihre Locken. Vorsichtig streichelte er eine, als wäre sie ein kleiner Vogel. „Nimm die Hand weg!“, rief Cathy, als hätte er ein Messer. „Frag sie, ob sie uns vorliest“, flüsterte er Zillah zu. „Nein!“, sagte Cathy. „Ihr wart alle nicht für mich da.“",
+ "belohnung": {
+  "ep": 280,
+  "perlen": 28,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Bücher waren teuer",
+  "text": "Um 1800 wurde jedes Buch noch auf einer Presse mit der Hand gedruckt. Ein Roman kostete oft mehr, als ein Knecht in einer Woche verdiente. Viele Leute liehen sich Bücher darum in Leihbüchereien."
+ },
+ "bildLoesung": "buecher/sturmhoehe/bilder/wh10_03b_eine-locke-wie-ein-vogel.svg"
+}

@@ -13,7 +13,8 @@ BUECHER = {'nautilus': 'levels', 'poe': 'buecher/poe/levels', 'schatzinsel': 'bu
            'stolz-und-vorurteil': 'buecher/stolz-und-vorurteil/levels',
            'sherlock-holmes': 'buecher/sherlock-holmes/levels',
            'seewolf': 'buecher/seewolf/levels',
-           'alice': 'buecher/alice/levels'}
+           'alice': 'buecher/alice/levels',
+           'sturmhoehe': 'buecher/sturmhoehe/levels'}
 GEHEIMSCHRIFT = re.compile(r':\s*„[0-9†‡*;:()?.+\-–¶\]\[I]{20,}“')
 
 

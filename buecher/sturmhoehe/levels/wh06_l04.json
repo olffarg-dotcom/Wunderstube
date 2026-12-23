@@ -1,0 +1,107 @@
+{
+ "id": "wh06_l04",
+ "kapitel": 6,
+ "kapitelTitel": "Zwei Catherines",
+ "level": 4,
+ "titel": "Isabella läuft durch den Schnee",
+ "buch": "Sturmhöhe (Emily Brontë)",
+ "bild": "buecher/sturmhoehe/bilder/wh06_04_isabella-laeuft-durch-den-schnee.svg",
+ "szene": "Am Tag nach der Beerdigung schneit es plötzlich wieder. Ich sitze mit dem Baby am Fenster. Da stürzt jemand herein, lachend und atemlos. Es ist Isabella, in einem dünnen Seidenkleid, nass bis auf die Haut! „Ich bin den ganzen Weg gerannt!“, keucht sie. „Nelly, ich bin weggelaufen. Heathcliff und Hindley haben gekämpft. Er hat ein Messer nach mir geworfen. Da bin ich gesprungen, geflogen, den steilen Weg hinunter, quer durchs Moor, durch den Sumpf, immer auf euer Licht zu!“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Hilf Isabella, nach Hause zu laufen, immer auf das Licht zu.",
+   "breite": 7,
+   "hoehe": 10,
+   "wegpunkte": [
+    {
+     "x": 5,
+     "y": 0,
+     "name": "Wuthering Heights"
+    },
+    {
+     "x": 3,
+     "y": 1,
+     "name": "Steiler Weg"
+    },
+    {
+     "x": 1,
+     "y": 3,
+     "name": "Moor"
+    },
+    {
+     "x": 0,
+     "y": 5,
+     "name": "Abhang"
+    },
+    {
+     "x": 2,
+     "y": 7,
+     "name": "Parktor"
+    },
+    {
+     "x": 4,
+     "y": 9,
+     "name": "Licht von Grange"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 3,
+     "y": 3,
+     "kurz": "T",
+     "name": "Tiefer Sumpf"
+    },
+    {
+     "x": 3,
+     "y": 4,
+     "kurz": "T",
+     "name": "Tiefer Sumpf"
+    },
+    {
+     "x": 2,
+     "y": 4,
+     "kurz": "T",
+     "name": "Tiefer Sumpf"
+    },
+    {
+     "x": 4,
+     "y": 6,
+     "kurz": "S",
+     "name": "Schneewehe†"
+    },
+    {
+     "x": 5,
+     "y": 6,
+     "kurz": "S",
+     "name": "Schneewehe†"
+    },
+    {
+     "x": 4,
+     "y": 7,
+     "kurz": "S",
+     "name": "Schneewehe†"
+    }
+   ],
+   "zuglimitPuffer": 4,
+   "rasterHinweis": "† Lage frei gezeichnet",
+   "tipps": [
+    "† Lauf links am tiefen Sumpf vorbei. Dann geht es schräg nach rechts unten."
+   ],
+   "minZuege": 18,
+   "notiz": "Isabella eilt »wie einem Leuchtfeuer dem Licht von Grange entgegen«. Früher war sie verwöhnt und ängstlich. Jetzt rettet sie sich ganz allein. Sie kehrt nie wieder zurück und lebt noch zwölf Jahre."
+  }
+ ],
+ "aufloesung": "Ich verband sie und gab ihr trockene Kleider und Tee. „Bleib hier!“, bat ich. „Das geht nicht. Er würde mich holen.“ Sie zog ihren Ehering vom Finger und warf ihn ins Feuer. Dann küsste sie die Bilder an der Wand und ihren Hund Fanny und stieg in die Kutsche. Sie zog weit weg, in die Nähe von London. Ein paar Monate später bekam sie einen Sohn: Linton.",
+ "belohnung": {
+  "ep": 200,
+  "perlen": 20,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Weggehen ist mutig",
+  "text": "Niemand muss bei jemandem bleiben, der ihm wehtut. Isabella hat Hilfe gesucht und bekommen. Auch Kinder können Hilfe holen, bei Menschen, denen sie vertrauen, oder in Deutschland kostenlos unter 116 111."
+ },
+ "bildLoesung": "buecher/sturmhoehe/bilder/wh06_04b_der-ring-im-feuer.svg"
+}

@@ -1,0 +1,178 @@
+[
+ {
+  "name": "Herr Lockwood",
+  "art": "person",
+  "suche": [
+   "Ich heiße Lockwood"
+  ],
+  "text": "Der neue Mieter von Thrushcross Grange. Er erzählt den Anfang und den Schluss."
+ },
+ {
+  "name": "Heathcliff",
+  "art": "person",
+  "suche": [
+   "Herrn Heathcliff"
+  ],
+  "text": "Ihm gehört Wuthering Heights. Er ist finster und unfreundlich."
+ },
+ {
+  "name": "Wuthering Heights",
+  "art": "ort",
+  "suche": [
+   "heißt Wuthering Heights"
+  ],
+  "text": "Ein altes Steinhaus hoch oben im Wind. Der Name bedeutet ungefähr Sturmhöhe."
+ },
+ {
+  "name": "Thrushcross Grange",
+  "art": "ort",
+  "suche": [
+   "gemietet: Thrushcross Grange"
+  ],
+  "text": "Ein vornehmes Haus mit Park unten im Tal."
+ },
+ {
+  "name": "Hareton Earnshaw",
+  "art": "person",
+  "suche": [
+   "„Ich heiße Hareton Earnshaw“"
+  ],
+  "text": "Ein junger Mann in Wuthering Heights mit groben Händen."
+ },
+ {
+  "name": "Die junge Frau am Feuer",
+  "art": "person",
+  "suche": [
+   "sitzt eine hübsche junge Frau"
+  ],
+  "text": "Heathcliffs Schwiegertochter. Sie spricht kaum ein Wort."
+ },
+ {
+  "name": "Josef",
+  "art": "person",
+  "suche": [
+   "der alte Knecht Josef"
+  ],
+  "text": "Er arbeitet seit vielen Jahren in Wuthering Heights und schimpft gern."
+ },
+ {
+  "name": "Zillah",
+  "art": "person",
+  "suche": [
+   "Nur Zillah"
+  ],
+  "text": "Die Haushälterin in Wuthering Heights."
+ },
+ {
+  "name": "Catherine",
+  "art": "person",
+  "suche": [
+   "Catherine Earnshaw. Catherine Heathcliff"
+  ],
+  "text": "Ihr Name steht dreimal anders auf der Fensterbank. Als Kind heißt sie Cathy."
+ },
+ {
+  "name": "Nelly Dean",
+  "art": "person",
+  "suche": [
+   "„Frau Dean“"
+  ],
+  "text": "Sie hat fast alles miterlebt und erzählt die Geschichte."
+ },
+ {
+  "name": "Hindley Earnshaw",
+  "art": "person",
+  "suche": [
+   "ihre Kinder Hindley und Cathy"
+  ],
+  "text": "Catherines älterer Bruder."
+ },
+ {
+  "name": "Herr Earnshaw",
+  "art": "person",
+  "suche": [
+   "Herr Earnshaw geht zu Fuß"
+  ],
+  "text": "Der Vater von Hindley und Cathy."
+ },
+ {
+  "name": "Edgar Linton",
+  "art": "person",
+  "suche": [
+   "ihren Kindern Edgar und Isabella"
+  ],
+  "text": "Der Sohn aus Thrushcross Grange, blond und fein."
+ },
+ {
+  "name": "Isabella Linton",
+  "art": "person",
+  "suche": [
+   "ihren Kindern Edgar und Isabella"
+  ],
+  "text": "Edgars jüngere Schwester."
+ },
+ {
+  "name": "Skulker",
+  "art": "person",
+  "suche": [
+   "Skulker, der große Wachhund"
+  ],
+  "text": "Der Wachhund in Thrushcross Grange."
+ },
+ {
+  "name": "Frances",
+  "art": "person",
+  "suche": [
+   "eine Frau mitgebracht, Frances"
+  ],
+  "text": "Hindleys Frau."
+ },
+ {
+  "name": "Gimmerton",
+  "art": "ort",
+  "suche": [
+   "jemand aus Gimmerton"
+  ],
+  "text": "Das Dorf im Tal, mit Kirche und Doktor."
+ },
+ {
+  "name": "Fanny",
+  "art": "person",
+  "suche": [
+   "Fanny, Isabellas Hündchen"
+  ],
+  "text": "Isabellas kleiner Hund."
+ },
+ {
+  "name": "Linton",
+  "art": "person",
+  "suche": [
+   "bekam sie einen Sohn: Linton"
+  ],
+  "text": "Isabellas Sohn. Sein Vorname ist ihr Familienname."
+ },
+ {
+  "name": "Cathy, die Tochter",
+  "art": "person",
+  "suche": [
+   "Edgar nannte es Cathy"
+  ],
+  "text": "Catherines und Edgars Tochter. Sie heißt wie ihre Mutter."
+ },
+ {
+  "name": "Die Felsen von Penistone",
+  "art": "ort",
+  "suche": [
+   "die Felsen von Penistone"
+  ],
+  "text": "Hohe Felsen im Moor. In der Nähe liegt die Feenhöhle."
+ },
+ {
+  "name": "Minny",
+  "art": "person",
+  "suche": [
+   "Ihr Pony Minny"
+  ],
+  "text": "Cathys Pony."
+ }
+]

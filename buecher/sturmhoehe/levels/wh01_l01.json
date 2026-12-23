@@ -1,0 +1,85 @@
+{
+ "id": "wh01_l01",
+ "kapitel": 1,
+ "kapitelTitel": "Das Haus im Sturm",
+ "level": 1,
+ "titel": "Der unfreundliche Hausherr",
+ "buch": "Sturmhöhe (Emily Brontë)",
+ "bild": "buecher/sturmhoehe/bilder/wh01_01_der-unfreundliche-hausherr.svg",
+ "szene": "Ich heiße Lockwood und habe im Moor ein Haus gemietet: Thrushcross Grange. Heute besuche ich meinen Vermieter, Herrn Heathcliff. Sein Haus steht hoch oben auf dem Hügel und heißt Wuthering Heights. Das bedeutet ungefähr: Sturmhöhe. Alle Bäume hier sind schief, so stark weht der Wind. Über der Tür lese ich die Jahreszahl 1500 und den Namen Hareton Earnshaw. „Kommen Sie rein!“, knurrt Heathcliff. Es klingt wie: Gehen Sie weg! Drinnen liegt eine große Hündin mit ihren Jungen. Ich schneide ihr Grimassen. Das war dumm! Sofort springen sechs Hunde aus allen Ecken auf mich zu.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was hast du über dieses Haus erfahren?",
+   "frage": "Warum stehen die Bäume schief?",
+   "optionen": [
+    {
+     "text": "Der Wind weht hier so stark.",
+     "richtig": true
+    },
+    {
+     "text": "Jemand hat sie gebogen."
+    },
+    {
+     "text": "Sie sind krank."
+    }
+   ],
+   "tipps": [
+    "† Denk an den Namen des Hauses."
+   ],
+   "notiz": "Das Buch beginnt 1801 wie ein Tagebuch. Herr Lockwood nennt die Gegend »Ein Schlaraffenland für Menschenfeinde«. Er glaubt, Heathcliff und er passten gut zusammen. Schon am nächsten Tag merkt er, wie sehr er sich irrt."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was hast du über dieses Haus erfahren?",
+   "frage": "Was steht über der Tür?",
+   "optionen": [
+    {
+     "text": "1500 und Hareton Earnshaw",
+     "richtig": true
+    },
+    {
+     "text": "1801 und Heathcliff"
+    },
+    {
+     "text": "nur das Wort Willkommen"
+    }
+   ],
+   "tipps": [
+    "† Das Haus ist etwa dreihundert Jahre alt."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was hast du über dieses Haus erfahren?",
+   "frage": "Warum werden die Hunde wild?",
+   "optionen": [
+    {
+     "text": "Herr Lockwood schneidet Grimassen.",
+     "richtig": true
+    },
+    {
+     "text": "Sie haben Hunger."
+    },
+    {
+     "text": "Heathcliff ruft sie."
+    }
+   ],
+   "tipps": [
+    "† Er hält es für einen Spaß."
+   ]
+  }
+ ],
+ "aufloesung": "Mit dem Schüreisen hielt ich die Hunde ab. Heathcliff kam in aller Ruhe die Kellertreppe herauf. Erst dann schickte er sie fort. „Wir bekommen hier selten Besuch“, sagte er. „Ich und meine Hunde wissen kaum, wie man Gäste empfängt.“ Ein seltsamer Mann! Trotzdem beschloss ich, morgen wiederzukommen. Ich war einfach zu neugierig.",
+ "belohnung": {
+  "ep": 100,
+  "perlen": 10,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Das Hochmoor von Yorkshire",
+  "text": "Die Geschichte spielt in Yorkshire, im Norden Englands. Dort gibt es weite Hügel mit Heidekraut, Gras und Moor, aber wenige Bäume. Emily Brontë wohnte am Rand eines solchen Moors und ging fast täglich dort spazieren."
+ },
+ "bildLoesung": "buecher/sturmhoehe/bilder/wh01_01b_hunde-aus-allen-ecken.svg"
+}

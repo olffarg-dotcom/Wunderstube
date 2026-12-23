@@ -1,0 +1,85 @@
+{
+ "id": "wh03_l03",
+ "kapitel": 3,
+ "kapitelTitel": "Cathy und Heathcliff",
+ "level": 3,
+ "titel": "Eine feine Dame kommt",
+ "buch": "Sturmhöhe (Emily Brontë)",
+ "bild": "buecher/sturmhoehe/bilder/wh03_03_eine-feine-dame-kommt.svg",
+ "szene": "Fünf Wochen bleibt Cathy bei den Lintons, bis Weihnachten. Dann hält ein schwarzes Pony vor unserer Tür. Ist das unsere wilde Cathy? Sie trägt einen Hut mit Federn, schöne Locken und einen so langen Rock, dass sie ihn mit beiden Händen hochhalten muss. Die Hunde springen vor Freude. Sie streichelt sie kaum, wegen der Pfoten! Mich küsst sie vorsichtig, denn ich bin voll Mehl vom Weihnachtskuchen. „Wo ist Heathcliff?“ Er versteckt sich hinter der Bank. Seit Wochen hat er sich kaum gewaschen. „Warum bist du so schwarz und so böse?“, ruft sie und lacht.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was hat sich in fünf Wochen verändert?",
+   "frage": "Warum fasst Cathy die Hunde kaum an?",
+   "optionen": [
+    {
+     "text": "Sie will ihr Kleid schützen.",
+     "richtig": true
+    },
+    {
+     "text": "Sie hat Angst vor Hunden."
+    },
+    {
+     "text": "Sie kennt die Hunde nicht."
+    }
+   ],
+   "tipps": [
+    "† Pfoten sind schmutzig."
+   ],
+   "notiz": "Nelly erinnert sich genau: »eine vornehme Erscheinung« stieg vom Pferd statt der wilden Cathy. Aus zwei gleichen Kindern sind in fünf Wochen zwei verschiedene geworden. Dabei haben beide einander sehr vermisst."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was hat sich in fünf Wochen verändert?",
+   "frage": "Warum versteckt sich Heathcliff?",
+   "optionen": [
+    {
+     "text": "Er schämt sich, weil er schmutzig ist.",
+     "richtig": true
+    },
+    {
+     "text": "Er spielt Verstecken."
+    },
+    {
+     "text": "Er hat ein Geschenk."
+    }
+   ],
+   "tipps": [
+    "† Er vergleicht sich mit ihr."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was hat sich in fünf Wochen verändert?",
+   "frage": "Was verletzt ihn am meisten?",
+   "optionen": [
+    {
+     "text": "dass Cathy über ihn lacht",
+     "richtig": true
+    },
+    {
+     "text": "dass sie einen Hut trägt"
+    },
+    {
+     "text": "dass sie Mehl abbekommt"
+    }
+   ],
+   "tipps": [
+    "† Sie meint es nicht böse."
+   ]
+  }
+ ],
+ "aufloesung": "„Du brauchst mich ja nicht anzufassen!“, rief Heathcliff. „Ich bin schmutzig, so viel ich will!“ Und er rannte hinaus. Cathy war ganz erschrocken. Sie hatte es doch gar nicht böse gemeint! Am Abend stellte ich ihm sein Essen warm. Er kam nicht. Erst am nächsten Morgen stand er vor mir und holte tief Luft.",
+ "belohnung": {
+  "ep": 140,
+  "perlen": 14,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Ein Pony als Taxi",
+  "text": "Auf dem Land waren die Wege oft schlecht. Darum ritt man, wenn man andere besuchen wollte. Frauen saßen damals meist im Damensattel, mit beiden Beinen auf einer Seite. Das war wegen der langen Röcke."
+ },
+ "bildLoesung": "buecher/sturmhoehe/bilder/wh03_03b_heathcliff-laeuft-weg.svg"
+}
