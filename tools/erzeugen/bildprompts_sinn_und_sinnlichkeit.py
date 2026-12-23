@@ -5,7 +5,7 @@ STIL = stil('sage green, cream, rain blue, rosewood', 'Warm, witty, tender mood,
 ZEIT = 'Period: about 1800, southern England and London (candles, coaches, high-waisted long dresses, tailcoats, bonnets).'
 FIG = {
  'elinor': "Elinor, a calm, gentle young woman of nineteen with light brown hair in a neat bun, clear grey eyes and delicate fair skin, simple sage green high-waisted dress",
- 'marianne': "Marianne, a tall, lively young woman of seventeen with loose dark brown curls, brown complexion and sparkling dark eyes, cream dress with a rose-coloured ribbon",
+ 'marianne': "Marianne, a tall, lively young woman of seventeen with loose dark brown curls, a light, warm, slightly sun-tanned complexion with rosy cheeks and sparkling dark eyes, cream dress with a rose-coloured ribbon",
  'margaret': "Margaret, a cheerful girl of thirteen with two light brown plaits and freckles, light blue dress with a white apron",
  'mutter': "Mrs. Dashwood, a warm-hearted woman of about forty with dark brown hair under a small lace cap, dark grey dress",
  'john': "John Dashwood, a stout, self-important man of about thirty-five with thin brown hair, brown tailcoat and tight waistcoat",
@@ -24,7 +24,7 @@ FIG = {
  'robert': "Robert, a vain young dandy of twenty-three with carefully curled brown hair, extremely high collar, striped waistcoat and lilac tailcoat",
 }
 REF_TEXT = {
- 'elinor': 'Buch: neunzehn, zarte Haut, ebenmäßige Züge. Haar und Kleid †.', 'marianne': 'Buch: größer als Elinor, sehr brauner klarer Teint, dunkle lebhafte Augen. Haar †.', 'margaret': 'Buch: dreizehn. Aussehen †.', 'mutter': 'Buch: vierzig. Aussehen †.',
+ 'elinor': 'Buch: neunzehn, zarte Haut, ebenmäßige Züge. Haar und Kleid †.', 'marianne': 'Buch: größer als Elinor, sehr brauner klarer Teint (Florian 23.12.: nur leicht gebräunt malen), dunkle lebhafte Augen. Haar †.', 'margaret': 'Buch: dreizehn. Aussehen †.', 'mutter': 'Buch: vierzig. Aussehen †.',
  'john': 'Buch: Aussehen nicht beschrieben †.', 'fanny': 'Buch: Aussehen nicht beschrieben †.', 'edward': 'Buch: nicht schön, schüchtern, vierundzwanzig. Haar †.', 'sirjohn': 'Buch: gut aussehend, um vierzig, gutmütig. Kleidung †.', 'lady': 'Buch: groß, schön, elegant, 26 bis 27. Haar †.',
  'jennings': 'Buch: ältlich, dick, fröhlich, laut. Kleidung †.', 'brandon': 'Buch: still und ernst, über fünfunddreißig, nicht unangenehm; Flanellweste. Haar †.', 'willoughby': 'Buch: ungewöhnlich schön, anmutig, lebhaft, fünfundzwanzig, Jagdkleidung. Haar †.', 'mrpalmer': 'Buch: ernster junger Mann von 25 oder 26. Aussehen †.',
  'mrspalmer': 'Buch: klein, rundlich, sehr hübsches Gesicht, lacht ständig. Haar †.', 'lucy': 'Buch: 22 oder 23, hübsch, scharfe schnelle Augen. Haar †.', 'nancy': 'Buch: fast dreißig, unscheinbar, trägt gern rosa Bänder. Haar †.', 'ferrars': 'Buch: klein, dünn, aufrecht, fahle Haut, mürrisch.', 'robert': 'Buch: geschniegelt, eitel. Aussehen †.',
