@@ -5,6 +5,7 @@ window.WUNDERSTUBE_SPIELTEXTE = {
  "Hörbuch": "audio/spiel/hoerbuch.m4a",
  "Mit KI gemacht": "audio/spiel/mit-ki-gemacht.m4a",
  "Geschichten und Quellen": "audio/spiel/geschichten-und-quellen.m4a",
+ "Welches Buch fehlt dir?": "audio/spiel/welches-buch-fehlt-dir.m4a",
  "Danke": "audio/spiel/danke.m4a",
  "Hinweis zu den Geschichten": "audio/spiel/hinweis-zu-den-geschichten.m4a",
  "Impressum": "audio/spiel/impressum.m4a",
