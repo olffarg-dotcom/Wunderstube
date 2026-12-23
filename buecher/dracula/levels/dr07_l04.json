@@ -1,0 +1,92 @@
+{
+ "id": "dr07_l04",
+ "kapitel": 7,
+ "kapitelTitel": "Das Haus nebenan",
+ "level": 4,
+ "titel": "Nebel im Zimmer",
+ "buch": "Dracula (Bram Stoker)",
+ "bild": "buecher/dracula/bilder/dr07_04_nebel-im-zimmer.svg",
+ "szene": "Minas Tagebuch. Ich bin so müde. Alle sind fort, und keiner sagt mir etwas. In der Nacht bellen die Hunde. Dann ist es ganz still. Ich schaue aus dem Fenster. Ein dünner weißer Nebelstreif kriecht über das Gras auf das Haus zu, langsam, als wäre er lebendig. Ich lege mich hin und ziehe die Decke über den Kopf. Aber die Luft wird schwer und kalt. Der Nebel kommt durch die Türritzen! Er wird dichter, wie eine Säule. Oben leuchten zwei rote Punkte wie Augen.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Ordne, was Mina in dieser Nacht erlebt.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Alle Männer sind fort"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Die Hunde bellen"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Es wird ganz still"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Nebel kriecht über das Gras"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Er kommt durch die Türritzen"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Zwei rote Punkte leuchten"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Erst draußen, dann drinnen."
+   ],
+   "notiz": "»Ich muss vorsichtig sein mit solchen Träumen«, schreibt Mina. Du weißt es besser: Es war kein Traum. Hätten Mina und Jonathan einander alles erzählt, hätten sie es früher gemerkt."
+  }
+ ],
+ "aufloesung": "Ich dachte, es sei ein Traum. Ein weißes Gesicht beugte sich über mich. Am Morgen war ich müder als vorher. „Ich will Jonathan nicht beunruhigen“, dachte ich. Also sagte ich nichts. Und Jonathan wollte mich nicht beunruhigen. Also sagte er auch nichts. So merkte keiner von uns, was wirklich geschah.",
+ "belohnung": {
+  "ep": 220,
+  "perlen": 22,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Warum wir träumen",
+  "text": "Im Schlaf ordnet das Gehirn, was wir erlebt haben. Besonders lebhaft träumen wir gegen Morgen. Albträume sind normal. Es hilft, sie zu erzählen und sich ein gutes Ende auszudenken."
+ },
+ "bildLoesung": "buecher/dracula/bilder/dr07_04b_muede-am-morgen.svg"
+}

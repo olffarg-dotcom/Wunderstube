@@ -1,0 +1,46 @@
+{
+ "id": "dr07_l02",
+ "kapitel": 7,
+ "kapitelTitel": "Das Haus nebenan",
+ "level": 2,
+ "titel": "Ratten!",
+ "buch": "Dracula (Bram Stoker)",
+ "bild": "buecher/dracula/bilder/dr07_02_ratten.svg",
+ "szene": "Jonathans Tagebuch. Carfax ist staubig und stinkt. Unsere Lampen werfen riesige Schatten. In der alten Kapelle zählen wir die Kisten: Nur neunundzwanzig! Einundzwanzig fehlen. Da sehe ich im Dunkeln ein Gesicht mit roten Augen. Aber als ich leuchte, ist da nichts. Plötzlich glitzert der ganze Boden. Ratten! Hunderte, Tausende! Arthur hat damit gerechnet. Er läuft zur Tür und bläst in eine kleine silberne Pfeife. Hinter der Klinik bellen Hunde. Schon kommen drei kleine Terrier angerannt.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "abfolge",
+   "aufgabe": "Was passiert nacheinander in der Kapelle?",
+   "bewegungen": [
+    "Kisten zählen",
+    "Gesicht im Dunkeln",
+    "Ratten",
+    "Pfeife",
+    "Terrier"
+   ],
+   "runden": [
+    3,
+    4,
+    5
+   ],
+   "anzeigeMs": 1600,
+   "tipps": [
+    "† Die Pfeife ruft die Hunde."
+   ],
+   "wort": "Ereignisse",
+   "notiz": "Jonathan schreibt über die Kisten: »Es waren nur noch neunundzwanzig von den fünfzig übrig!« Wo ist der Rest? Der Graf hat sie heimlich weggeschafft. So hat er überall in London ein Versteck."
+  }
+ ],
+ "aufloesung": "An der Schwelle blieben die Hunde stehen und heulten. Sie fürchteten sich vor dem Ort. Arthur trug einen hinein und setzte ihn ab. Da bekam der kleine Kerl Mut und stürmte los! Die Ratten verschwanden so schnell, wie sie gekommen waren. Uns allen wurde leichter. Es war, als hätte jemand ein Fenster geöffnet.",
+ "belohnung": {
+  "ep": 220,
+  "perlen": 22,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Terrier",
+  "text": "Der Name kommt vom lateinischen Wort „terra“, Erde. Diese kleinen Hunde wurden gezüchtet, um Ratten und Füchse aus Löchern zu treiben. Darum sind sie so mutig und graben so gern."
+ },
+ "bildLoesung": "buecher/dracula/bilder/dr07_02b_drei-terrier.svg"
+}

@@ -1,0 +1,85 @@
+{
+ "id": "dr07_l01",
+ "kapitel": 7,
+ "kapitelTitel": "Das Haus nebenan",
+ "level": 1,
+ "titel": "Renfield will fort",
+ "buch": "Dracula (Bram Stoker)",
+ "bild": "buecher/dracula/bilder/dr07_01_renfield-will-fort.svg",
+ "szene": "Doktor Sewards Tagebuch. Wir wollen gerade nach Carfax aufbrechen. Da lässt Renfield mich rufen. „Bitte schicken Sie mich weg von hier!“, sagt er. „Heute noch! Sofort!“ Er spricht ganz vernünftig. „Warum denn so eilig?“, frage ich. „Den wahren Grund darf ich nicht sagen.“ Er fällt auf die Knie und weint. „Sie wissen nicht, was Sie tun, wenn Sie mich hierbehalten! Ich bin kein Verrückter. Ich kämpfe um meine Seele! Hören Sie mich doch!“ Die Freunde sehen mich fragend an.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Denk genau nach! Warum will Renfield fort?",
+   "frage": "Worum bittet Renfield?",
+   "optionen": [
+    {
+     "text": "dass man ihn wegbringt",
+     "richtig": true
+    },
+    {
+     "text": "um ein Kätzchen"
+    },
+    {
+     "text": "um mehr Zucker"
+    }
+   ],
+   "tipps": [
+    "† Diesmal geht es ihm nicht um Tiere."
+   ],
+   "notiz": "»Sie werden mir hoffentlich gerecht werden und später daran denken, dass ich tat, was ich konnte, um Sie heute Nacht zu überzeugen«, sagt Renfield. Quincey merkt als Einziger: Der Mann hatte einen ernsten Grund."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Denk genau nach! Warum will Renfield fort?",
+   "frage": "Warum sagt er den Grund nicht?",
+   "optionen": [
+    {
+     "text": "Er darf oder traut sich nicht.",
+     "richtig": true
+    },
+    {
+     "text": "Er hat ihn vergessen."
+    },
+    {
+     "text": "Er schläft."
+    }
+   ],
+   "tipps": [
+    "† Vor wem hat er wohl Angst?"
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Denk genau nach! Warum will Renfield fort?",
+   "frage": "Was wäre jetzt klug?",
+   "optionen": [
+    {
+     "text": "ihm genau zuhören",
+     "richtig": true
+    },
+    {
+     "text": "ihn auslachen"
+    },
+    {
+     "text": "ihn vergessen"
+    }
+   ],
+   "tipps": [
+    "† Seine Warnung ist echt."
+   ]
+  }
+ ],
+ "aufloesung": "„Genug jetzt“, sagte ich streng. „Gehen Sie ins Bett.“ Da wurde er ganz ruhig und setzte sich hin. „Sie werden sich später daran erinnern, Doktor“, sagte er leise. „Ich habe heute Nacht getan, was ich konnte, um Sie zu überzeugen.“ Ich ließ ihn allein. Hätte ich ihm nur geglaubt!",
+ "belohnung": {
+  "ep": 220,
+  "perlen": 22,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Hilfe holen",
+  "text": "Manchmal kann jemand nicht sagen, was ihn bedroht. Er sagt nur: „Bitte bring mich weg.“ Dann hilft es, ruhig nachzufragen: Vor wem hast du Angst? Geheimnisse, die Angst machen, darf man immer verraten."
+ },
+ "bildLoesung": "buecher/dracula/bilder/dr07_01b_renfield-am-bettrand.svg"
+}

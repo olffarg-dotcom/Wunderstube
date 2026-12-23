@@ -1,0 +1,90 @@
+{
+ "id": "dr01_l02",
+ "kapitel": 1,
+ "kapitelTitel": "Die Reise nach Transsilvanien",
+ "level": 2,
+ "titel": "Das Kreuz der Wirtin",
+ "buch": "Dracula (Bram Stoker)",
+ "bild": "buecher/dracula/bilder/dr01_02_das-kreuz-der-wirtin.svg",
+ "szene": "Jonathans Tagebuch. Kurz vor der Abfahrt kommt die Wirtin in mein Zimmer gelaufen. „Müssen Sie wirklich fahren? Ach, junger Herr!“, ruft sie. „Wissen Sie, was heute für ein Tag ist? Der Abend vor Sankt Georg! Um Mitternacht hat alles Böse auf der Welt freie Bahn!“ Sie fällt vor mir auf die Knie. „Warten Sie doch zwei Tage!“ „Ich muss“, sage ich. Da trocknet sie ihre Augen und nimmt ein kleines Kreuz von ihrem Hals. „Dann nehmen Sie das. Ihrer Mutter zuliebe.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "ueberzeugen",
+   "aufgabe": "Beruhige die Wirtin. Sei freundlich, auch wenn du nicht an Geister glaubst.",
+   "gegenueber": "Die Wirtin",
+   "anzeige": "Die Wirtin†",
+   "stufen": [
+    "verzweifelt†",
+    "besorgt†",
+    "gefasst†"
+   ],
+   "reaktion": "† Sie wischt sich mit der Schürze über die Augen.",
+   "runden": [
+    {
+     "einwand": "Fahren Sie nicht, junger Herr!",
+     "karten": [
+      {
+       "text": "„Danke für Ihre Sorge. Aber es ist meine Arbeit.“",
+       "richtig": true
+      },
+      {
+       "text": "† „Unsinn, Geister!“"
+      },
+      {
+       "text": "† „Lassen Sie mich in Ruhe.“"
+      }
+     ],
+     "antwort": "† Du nimmst sie ernst und bleibst doch dabei."
+    },
+    {
+     "einwand": "Um Mitternacht ist alles Böse frei!",
+     "karten": [
+      {
+       "text": "„Ich werde gut auf mich aufpassen.“",
+       "richtig": true
+      },
+      {
+       "text": "† „Dann feiere ich mit.“"
+      },
+      {
+       "text": "† „Das ist mir egal.“"
+      }
+     ],
+     "antwort": "† Das hört sie gern."
+    },
+    {
+     "einwand": "Nehmen Sie wenigstens dieses Kreuz!",
+     "karten": [
+      {
+       "text": "„Danke. Ich werde es tragen.“",
+       "richtig": true
+      },
+      {
+       "text": "† „Das brauche ich nicht.“"
+      },
+      {
+       "text": "† „Was ist es wert?“"
+      }
+     ],
+     "antwort": "† Ein Geschenk aus Sorge schlägt man nicht aus."
+    }
+   ],
+   "tipps": [
+    "† Sie meint es gut. Mach dich nicht lustig."
+   ],
+   "notiz": "Die Wirtin sagt nur: »Um Ihrer Mutter willen«. Jonathan findet das alles ein bisschen lächerlich, aber ihm ist nicht wohl dabei. Merk dir das Kreuz. Er wird noch sehr froh darüber sein."
+  }
+ ],
+ "aufloesung": "Sie hängte mir das Kreuz um den Hals und ging schnell hinaus. Draußen redeten die Leute über mich. Ich schlug die Wörter in meinem Wörterbuch nach: „Teufel“, „Hölle“, „Hexe“. Als die Kutsche losfuhr, streckten alle zwei Finger gegen mich aus. Ein Mann erklärte: „Das schützt vor dem bösen Blick.“",
+ "belohnung": {
+  "ep": 100,
+  "perlen": 10,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Aberglaube",
+  "text": "Früher erklärten sich Menschen Krankheit und Unglück oft mit bösen Mächten. Zeichen und Glücksbringer gaben ihnen Mut. Manches gibt es noch heute: Wir drücken die Daumen oder klopfen auf Holz."
+ },
+ "bildLoesung": "buecher/dracula/bilder/dr01_02b_zwei-finger.svg"
+}

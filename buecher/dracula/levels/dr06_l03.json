@@ -1,0 +1,100 @@
+{
+ "id": "dr06_l03",
+ "kapitel": 6,
+ "kapitelTitel": "Der Rat der Freunde",
+ "level": 3,
+ "titel": "Was kann ein Vampir?",
+ "buch": "Dracula (Bram Stoker)",
+ "bild": "buecher/dracula/bilder/dr06_03_was-kann-ein-vampir.svg",
+ "szene": "Minas Tagebuch. Wir sitzen alle um den großen Tisch. Professor Van Helsing steht auf. „Es gibt Vampire“, sagt er ernst. „Dieser ist so stark wie zwanzig Männer. Er kann als Wolf kommen, als Fledermaus oder als Nebel. Er wirft keinen Schatten, und kein Spiegel zeigt ihn. Aber er ist nicht frei! Er darf ein Haus nur betreten, wenn ihn jemand hereinbittet. Am Tag hat er keine Macht. Über fließendes Wasser kommt er nur bei Ebbe oder Flut. Knoblauch und das Kreuz halten ihn auf. Und er muss in Erde aus seiner Heimat ruhen.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Was kann er, und was kann er nicht?",
+   "tafeln": [
+    {
+     "id": "t1",
+     "name": "Das kann er"
+    },
+    {
+     "id": "t2",
+     "name": "Das hält ihn auf"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Als Nebel kommen",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Ein Wolf werden",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Stark sein wie zwanzig",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Knoblauch und Kreuz",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Keine Einladung",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Tageslicht nimmt die Macht",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Hör dem Professor genau zu. Einiges macht ihn stark, anderes hält ihn auf."
+   ],
+   "notiz": "Über den Vampir sagt Van Helsing: »Er kann das alles tun, und doch ist er nicht frei.« Denk an das Schloss: Darum sagte der Graf damals so feierlich, Jonathan solle aus eigenem Willen eintreten. Solche Regeln nimmt er ernst."
+  }
+ ],
+ "aufloesung": "„Dann wissen wir, was zu tun ist“, sagte Jonathan. „Wir müssen seine Kisten finden! Alle fünfzig. Dann hat er keinen Platz mehr zum Ausruhen.“ „Genau, Freund Jonathan!“, rief der Professor. „Er ist stark, aber er ist allein. Wir sind sechs und halten zusammen. Das hat er nicht.“",
+ "belohnung": {
+  "ep": 200,
+  "perlen": 20,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Vampirregeln",
+  "text": "Dass Vampire kein Spiegelbild haben, steht in keiner alten Sage. Das hat sich vermutlich Bram Stoker ausgedacht. Dass sie in der Sonne zerfallen, kam erst 1922 in einem Stummfilm dazu. Im Buch geht Dracula sogar am Tag spazieren."
+ },
+ "bildLoesung": "buecher/dracula/bilder/dr06_03b_nebel-wolf-fledermaus.svg"
+}

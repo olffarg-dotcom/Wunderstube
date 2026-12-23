@@ -1,0 +1,85 @@
+{
+ "id": "dr03_l03",
+ "kapitel": 3,
+ "kapitelTitel": "Sturm über Whitby",
+ "level": 3,
+ "titel": "Die Bank auf der Klippe",
+ "buch": "Dracula (Bram Stoker)",
+ "bild": "buecher/dracula/bilder/dr03_03_die-bank-auf-der-klippe.svg",
+ "szene": "Minas Tagebuch. Ich besuche Lucy in Whitby am Meer. Unser Lieblingsplatz ist eine Bank oben auf der Klippe, auf dem alten Friedhof neben der Ruine. Dort sitzt oft der alte Herr Swales. Er ist fast hundert Jahre alt und war Seemann. „Die Grabsteine lügen alle!“, schimpft er. „Da steht: Hier ruht der Seemann. Aber der liegt doch im Meer!“ Ich lache. Aber innerlich habe ich Sorgen. Von Jonathan kam nur ein ganz kurzer Brief. Er klingt gar nicht nach ihm. Und Lucy steht nachts im Schlaf auf und läuft herum.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was macht Mina Sorgen?",
+   "frage": "Was stimmt mit Jonathans Brief nicht?",
+   "optionen": [
+    {
+     "text": "Er ist kurz und klingt fremd.",
+     "richtig": true
+    },
+    {
+     "text": "Er ist zu lang."
+    },
+    {
+     "text": "Er ist nass."
+    }
+   ],
+   "tipps": [
+    "† Du weißt, wer ihn diktiert hat."
+   ],
+   "notiz": "Der alte Mann sagt über das Schiff: »Sie wird seltsam gesteuert«. Schiffe sind im Englischen weiblich. Er spürt als Erster, dass mit dem Sturm noch etwas anderes kommt."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was macht Mina Sorgen?",
+   "frage": "Was macht Lucy nachts?",
+   "optionen": [
+    {
+     "text": "Sie läuft im Schlaf herum.",
+     "richtig": true
+    },
+    {
+     "text": "Sie singt."
+    },
+    {
+     "text": "Sie schwimmt."
+    }
+   ],
+   "tipps": [
+    "† Mina schließt darum die Tür ab."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was macht Mina Sorgen?",
+   "frage": "Warum lügen die Grabsteine?",
+   "optionen": [
+    {
+     "text": "Manche Seeleute liegen gar nicht dort.",
+     "richtig": true
+    },
+    {
+     "text": "Sie sind aus Holz."
+    },
+    {
+     "text": "Sie sind zu neu."
+    }
+   ],
+   "tipps": [
+    "† Das Meer hat sie behalten."
+   ]
+  }
+ ],
+ "aufloesung": "Ein paar Tage später kam Herr Swales noch einmal zu uns. Er war ganz sanft. „Ich wollte euch neulich nicht erschrecken, Mädchen“, sagte er. „Ich habe keine Angst. Aber da draußen im Wind ist etwas.“ Weit auf dem Meer fuhr ein fremdes Schiff hin und her, als wüsste es nicht wohin. Der Himmel wurde schwarz.",
+ "belohnung": {
+  "ep": 140,
+  "perlen": 14,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Schlafwandeln",
+  "text": "Manche Menschen stehen im Schlaf auf und gehen umher. Das passiert vor allem Kindern und ist meist harmlos. Man führt sie ruhig zurück ins Bett. Am Morgen wissen sie nichts davon."
+ },
+ "bildLoesung": "buecher/dracula/bilder/dr03_03b_schiff-am-horizont.svg"
+}

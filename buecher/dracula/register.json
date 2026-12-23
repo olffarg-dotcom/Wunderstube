@@ -1,0 +1,170 @@
+[
+ {
+  "name": "Jonathan Harker",
+  "art": "person",
+  "suche": [
+   "Ich heiße Jonathan Harker"
+  ],
+  "text": "Er arbeitet für einen Anwalt und reist mit Papieren zu einem Grafen."
+ },
+ {
+  "name": "Graf Dracula",
+  "art": "person",
+  "suche": [
+   "Ihr Freund, Dracula"
+  ],
+  "text": "Ein Graf in Transsilvanien, der ein Haus in London kauft."
+ },
+ {
+  "name": "Der Borgo-Pass",
+  "art": "ort",
+  "suche": [
+   "Am Borgo-Pass wartet"
+  ],
+  "text": "Ein Bergpass in den Karpaten, nahe am Schloss des Grafen."
+ },
+ {
+  "name": "Die Wirtin",
+  "art": "person",
+  "suche": [
+   "Die Wirtin gibt mir"
+  ],
+  "text": "Ihr gehört mit ihrem Mann das Gasthaus „Goldene Krone“."
+ },
+ {
+  "name": "Das Schloss",
+  "art": "ort",
+  "suche": [
+   "vor einer riesigen Burgruine"
+  ],
+  "text": "Das alte Schloss des Grafen über einer tiefen Schlucht."
+ },
+ {
+  "name": "Carfax",
+  "art": "ort",
+  "suche": [
+   "„Es heißt Carfax"
+  ],
+  "text": "Das alte Haus bei London, das der Graf kauft. Daneben steht eine Klinik."
+ },
+ {
+  "name": "Mina",
+  "art": "person",
+  "suche": [
+   "an Mina, meine Verlobte"
+  ],
+  "text": "Jonathans Verlobte. Sie ist klug und kann schnell tippen."
+ },
+ {
+  "name": "Lucy Westenra",
+  "art": "person",
+  "suche": [
+   "Brief von Lucy"
+  ],
+  "text": "Minas beste Freundin."
+ },
+ {
+  "name": "Doktor John Seward",
+  "art": "person",
+  "suche": [
+   "Zuerst kam Doktor John Seward"
+  ],
+  "text": "Er leitet die Klinik für kranke Seelen."
+ },
+ {
+  "name": "Quincey Morris",
+  "art": "person",
+  "suche": [
+   "Dann kam Quincey Morris"
+  ],
+  "text": "Ein Abenteurer aus Texas."
+ },
+ {
+  "name": "Arthur Holmwood",
+  "art": "person",
+  "suche": [
+   "kam Arthur Holmwood"
+  ],
+  "text": "Lucys Verlobter."
+ },
+ {
+  "name": "Renfield",
+  "art": "person",
+  "suche": [
+   "seltsamster Patient heißt Renfield"
+  ],
+  "text": "Ein Patient von Doktor Seward. Er sammelt Fliegen und Spinnen."
+ },
+ {
+  "name": "Whitby",
+  "art": "ort",
+  "suche": [
+   "Ich besuche Lucy in Whitby"
+  ],
+  "text": "Eine Hafenstadt an der Nordsee mit einer Klosterruine."
+ },
+ {
+  "name": "Herr Swales",
+  "art": "person",
+  "suche": [
+   "der alte Herr Swales"
+  ],
+  "text": "Ein fast hundert Jahre alter Seemann."
+ },
+ {
+  "name": "Die Demeter",
+  "art": "ort",
+  "suche": [
+   "Das Schiff hieß „Demeter“"
+  ],
+  "text": "Ein Segelschiff aus Russland."
+ },
+ {
+  "name": "Professor Van Helsing",
+  "art": "person",
+  "suche": [
+   "an meinen alten Lehrer in Amsterdam"
+  ],
+  "text": "Doktor Sewards Lehrer. Er kennt seltene Krankheiten und alte Sagen."
+ },
+ {
+  "name": "Berserker",
+  "art": "person",
+  "suche": [
+   "Er heißt Berserker"
+  ],
+  "text": "Ein grauer Wolf im Londoner Zoo."
+ },
+ {
+  "name": "Smollet und Bloxam",
+  "art": "person",
+  "suche": [
+   "den Fuhrmann Smollet"
+  ],
+  "text": "Zwei Fuhrleute in London. Sie haben Kisten gefahren."
+ },
+ {
+  "name": "Die Czarina Catherine",
+  "art": "ort",
+  "suche": [
+   "die „Czarina Catherine“"
+  ],
+  "text": "Ein Schiff, das zum Schwarzen Meer fährt."
+ },
+ {
+  "name": "Varna",
+  "art": "ort",
+  "suche": [
+   "„Das Schiff fährt nach Varna"
+  ],
+  "text": "Eine Hafenstadt am Schwarzen Meer."
+ },
+ {
+  "name": "Galatz",
+  "art": "ort",
+  "suche": [
+   "in Galatz eingelaufen"
+  ],
+  "text": "Eine Hafenstadt an der Donau."
+ }
+]

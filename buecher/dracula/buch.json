@@ -1,0 +1,48 @@
+{
+  "id": "dracula",
+  "gratisKapitel": [
+    1
+  ],
+  "levelQuelle": "buecher/dracula/levels",
+  "bilderOrdner": "buecher/dracula/bilder",
+  "weltkarte": false,
+  "kurztitel": "Dracula",
+  "titel": "Dracula",
+  "untertitel": "nach Bram Stoker",
+  "uebersetzung": "Aus dem englischen Original",
+  "autor": "Bram Stoker",
+  "autorId": "stoker",
+  "jahr": "1897",
+  "raenge": [
+    [
+      0,
+      "Reisender",
+      "🧳"
+    ],
+    [
+      1500,
+      "Spurensucher",
+      "🔎"
+    ],
+    [
+      4000,
+      "Nachtwächter",
+      "🌙"
+    ],
+    [
+      8000,
+      "Vampirjäger",
+      "🦇"
+    ]
+  ],
+  "quelleText": "„Dracula“ (1897) von Bram Stoker. Spielfassung und Zitate sind für die Wunderstube direkt aus dem Englischen übertragen.",
+  "quellen": [
+    {
+      "titel": "Dracula (1897)",
+      "url": "https://www.gutenberg.org/ebooks/345"
+    }
+  ],
+  "klappentext": "Ein Schloss ohne Spiegel, ein Schiff ohne Mannschaft und fünfzig Kisten voll Erde. Jonathan, Mina und ihre Freunde kommen einem uralten Grafen auf die Spur. Er ist stark wie zwanzig Männer. Aber sie haben etwas, das er nicht hat: einander.",
+  "genre": "Grusel · Abenteuer",
+  "ausgabe": "Direkt aus dem Englischen"
+}

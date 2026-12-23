@@ -1,0 +1,73 @@
+{
+ "id": "dr02_l03",
+ "kapitel": 2,
+ "kapitelTitel": "Gefangen im Schloss",
+ "level": 3,
+ "titel": "Wie eine Eidechse",
+ "buch": "Dracula (Bram Stoker)",
+ "bild": "buecher/dracula/bilder/dr02_03_wie-eine-eidechse.svg",
+ "szene": "Jonathans Tagebuch. Ich schaue nachts aus einem Fenster. Der Mond scheint hell auf die Schlucht. Ein Stockwerk tiefer bewegt sich etwas. Der Kopf des Grafen kommt aus dem Fenster! Erst bin ich nur neugierig. Dann kriecht er ganz heraus. Und er klettert die Wand hinunter! Mit dem Kopf nach unten! Sein Mantel breitet sich aus wie große Flügel. Seine Finger und Zehen greifen in die Ritzen der Steine. So schnell wie eine Eidechse huscht er hinunter und verschwindet.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Finde fünf Dinge an der Burgmauer.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "Kletternder Graf",
+     "x": 26,
+     "y": 24,
+     "r": 11
+    },
+    {
+     "id": "z2",
+     "name": "Mantel wie Flügel",
+     "x": 72,
+     "y": 30,
+     "r": 11
+    },
+    {
+     "id": "z3",
+     "name": "Vollmond",
+     "x": 47,
+     "y": 50,
+     "r": 11
+    },
+    {
+     "id": "z4",
+     "name": "Fledermaus†",
+     "x": 25,
+     "y": 74,
+     "r": 11
+    },
+    {
+     "id": "z5",
+     "name": "Fenster mit Kerze†",
+     "x": 74,
+     "y": 76,
+     "r": 11
+    }
+   ],
+   "stoerer": [],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Hier ist nichts Gesuchtes.",
+   "tipps": [
+    "† Schau an der Mauer ganz nach unten. Die Fledermaus fliegt vor dem Mond."
+   ],
+   "notiz": "Jonathan schreibt: »Was für ein Mensch ist das, oder was für ein Geschöpf in Menschengestalt?« Er klettert später selbst an der Mauer entlang in das Zimmer des Grafen. Das ist sehr mutig."
+  }
+ ],
+ "aufloesung": "Was war das für ein Wesen in der Gestalt eines Menschen? Ich hatte furchtbare Angst. Aber dann dachte ich: Solange er weg ist, kann ich mich umsehen! Ich nahm meine Lampe und probierte jede Tür. Eine gab endlich nach. In dem Zimmer lag dicker Staub auf alten Möbeln. Und ich schrieb alles auf. Schreiben machte mich ruhig.",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 12,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Kletternde Eidechsen",
+  "text": "Eidechsen halten sich mit feinen Krallen an der Mauer fest. Geckos können es noch besser: Millionen winziger Härchen an ihren Zehen haften sogar an Glas. Forscher bauen nach diesem Vorbild Klebeband."
+ },
+ "bildLoesung": "buecher/dracula/bilder/dr02_03b_das-verstaubte-zimmer.svg"
+}

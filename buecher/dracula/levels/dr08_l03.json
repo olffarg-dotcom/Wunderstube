@@ -1,0 +1,94 @@
+{
+ "id": "dr08_l03",
+ "kapitel": 8,
+ "kapitelTitel": "Die Falle am Piccadilly",
+ "level": 3,
+ "titel": "Der Sprung durch das Fenster",
+ "buch": "Dracula (Bram Stoker)",
+ "bild": "buecher/dracula/bilder/dr08_03_der-sprung-durch-das-fenster.svg",
+ "szene": "Doktor Sewards Tagebuch. Ein Bote bringt ein Telegramm von Mina: „Vorsicht! Er ist gerade aus Carfax fort und läuft nach Süden.“ Er kommt! Quincey stellt jeden an seinen Platz: zwei an die Tür, zwei ans Fenster. Wir hören einen Schlüssel. Leise Schritte im Flur. Dann springt er herein, mit einem einzigen Satz, wie ein Panther! Jonathan stürzt auf ihn zu. Der Graf weicht aus. Aus seinem Mantel fallen Geldscheine und Goldstücke. Ich hebe das Kreuz. Er duckt sich, rafft das Geld zusammen und wirft sich gegen das Fenster!",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "abfolge",
+   "aufgabe": "Alles geht blitzschnell! Merke dir die Reihenfolge.",
+   "bewegungen": [
+    "Telegramm",
+    "Schlüssel",
+    "Sprung",
+    "Goldstücke",
+    "Fenster"
+   ],
+   "runden": [
+    3,
+    4,
+    5
+   ],
+   "anzeigeMs": 1600,
+   "tipps": [
+    "† Das Gold fällt, bevor die Scheibe zerbricht."
+   ],
+   "wort": "Ereignisse",
+   "notiz": "»Meine Rache hat eben erst begonnen! Ich breite sie über Jahrhunderte aus, und die Zeit ist auf meiner Seite«, droht der Graf. Aber es stimmt nicht mehr: Er hat nur noch eine Kiste."
+  },
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Der Graf ist fort. Finde fünf Dinge im Zimmer.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "Zerbrochenes Fenster",
+     "x": 26,
+     "y": 24,
+     "r": 11
+    },
+    {
+     "id": "z2",
+     "name": "Goldstücke",
+     "x": 72,
+     "y": 30,
+     "r": 11
+    },
+    {
+     "id": "z3",
+     "name": "Geldscheine",
+     "x": 47,
+     "y": 50,
+     "r": 11
+    },
+    {
+     "id": "z4",
+     "name": "Telegramm",
+     "x": 25,
+     "y": 74,
+     "r": 11
+    },
+    {
+     "id": "z5",
+     "name": "Kreuz",
+     "x": 74,
+     "y": 76,
+     "r": 11
+    }
+   ],
+   "stoerer": [],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Hier ist nichts Gesuchtes.",
+   "tipps": [
+    "† Das Kreuz hält Doktor Seward in der Hand. Das Telegramm liegt auf dem Tisch."
+   ]
+  }
+ ],
+ "aufloesung": "Unten im Hof drehte er sich um. Er war nicht einmal verletzt. „Ihr glaubt, ihr könnt mich aufhalten?“, rief er. „Meine Rache hat erst begonnen! Und ich habe Zeit!“ Dann war er weg. „Er hat Angst“, sagte Van Helsing ruhig. „Wozu braucht er sonst das Geld? Er will fliehen.“ Zum ersten Mal waren wir es, die jagten.",
+ "belohnung": {
+  "ep": 300,
+  "perlen": 30,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Bluff",
+  "text": "Der Graf droht laut, obwohl er gerade verliert. So etwas nennt man bluffen. Van Helsing achtet nicht auf die Worte, sondern auf das, was er tut: Er rafft Geld zusammen. Taten verraten mehr als Drohungen."
+ },
+ "bildLoesung": "buecher/dracula/bilder/dr08_03b_der-graf-droht.svg"
+}

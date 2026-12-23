@@ -1,0 +1,85 @@
+{
+ "id": "dr02_l01",
+ "kapitel": 2,
+ "kapitelTitel": "Gefangen im Schloss",
+ "level": 1,
+ "titel": "Der Spiegel",
+ "buch": "Dracula (Bram Stoker)",
+ "bild": "buecher/dracula/bilder/dr02_01_der-spiegel.svg",
+ "szene": "Jonathans Tagebuch. Ich habe in diesem Schloss noch nie einen Diener gesehen. Und noch nie einen Spiegel! Darum hänge ich meinen eigenen kleinen Spiegel ans Fenster und rasiere mich. „Guten Morgen“, sagt jemand direkt hinter mir. Ich zucke zusammen und schneide mich ein wenig. Der Graf steht neben mir. Aber im Spiegel sehe ich nur das leere Zimmer und mich! Seine Augen funkeln. Seine Hand fährt zu meinem Hals. Da berührt er die Kette mit dem Kreuz, und sofort weicht er zurück.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was hat Jonathan entdeckt?",
+   "frage": "Was sah er im Spiegel?",
+   "optionen": [
+    {
+     "text": "nur sich selbst",
+     "richtig": true
+    },
+    {
+     "text": "den Grafen"
+    },
+    {
+     "text": "einen Wolf"
+    }
+   ],
+   "tipps": [
+    "† Dabei stand der Graf direkt hinter ihm."
+   ],
+   "notiz": "Der Spiegel ist für den Grafen »ein übles Spielzeug der menschlichen Eitelkeit«. Danach sucht Jonathan nach einem Ausgang. Er findet »Türen, Türen, Türen überall«, und alle sind verschlossen."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was hat Jonathan entdeckt?",
+   "frage": "Was hielt den Grafen auf?",
+   "optionen": [
+    {
+     "text": "das kleine Kreuz",
+     "richtig": true
+    },
+    {
+     "text": "der Rasierer"
+    },
+    {
+     "text": "ein Geräusch"
+    }
+   ],
+   "tipps": [
+    "† Die Wirtin hat es ihm geschenkt."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was hat Jonathan entdeckt?",
+   "frage": "Was fehlt im Schloss?",
+   "optionen": [
+    {
+     "text": "Diener und Spiegel",
+     "richtig": true
+    },
+    {
+     "text": "Türen"
+    },
+    {
+     "text": "Bücher"
+    }
+   ],
+   "tipps": [
+    "† Bücher gibt es sogar sehr viele."
+   ]
+  }
+ ],
+ "aufloesung": "„Schneiden Sie sich nicht. In diesem Land ist das gefährlicher, als Sie denken“, sagte der Graf. Dann packte er meinen Spiegel. „Ein dummes Ding für eitle Leute!“ Er warf ihn aus dem Fenster. Tief unten zersprang er auf den Steinen. Und ich dachte an die gute alte Wirtin. Ihr Geschenk hatte mich beschützt.",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 12,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Wie ein Spiegel funktioniert",
+  "text": "Licht prallt von dir ab, fliegt zum Spiegel und wieder zurück in dein Auge. Die glatte Metallschicht hinter dem Glas macht es möglich. Alles, was man sehen kann, sieht man auch im Spiegel. Nur Vampire in Geschichten nicht."
+ },
+ "bildLoesung": "buecher/dracula/bilder/dr02_01b_spiegel-in-der-tiefe.svg"
+}

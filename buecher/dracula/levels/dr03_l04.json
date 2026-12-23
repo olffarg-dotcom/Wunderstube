@@ -1,0 +1,46 @@
+{
+ "id": "dr03_l04",
+ "kapitel": 3,
+ "kapitelTitel": "Sturm über Whitby",
+ "level": 4,
+ "titel": "Der große Sturm",
+ "buch": "Dracula (Bram Stoker)",
+ "bild": "buecher/dracula/bilder/dr03_04_der-grosse-sturm.svg",
+ "szene": "Aus der Zeitung. So einen Sturm hat Whitby noch nie erlebt! Erst war es unheimlich still. Dann brach er los. Der Wind brüllte wie Donner, und Nebel zog vom Meer herein. Ein Suchscheinwerfer leuchtete über die Wellen. Da! Ein fremdes Segelschiff mit allen Segeln raste auf die Felsen zu! Alle hielten den Atem an. Wie durch ein Wunder schoss es genau in den Hafen. Aber kein lebender Mensch war an Bord. Krachend lief es auf den Sand. Im selben Moment sprang ein riesiger Hund von Deck und rannte die Klippe hinauf.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "abfolge",
+   "aufgabe": "Was passiert in dieser Nacht nacheinander?",
+   "bewegungen": [
+    "Stille",
+    "Sturm",
+    "Nebel",
+    "Scheinwerfer",
+    "Hund"
+   ],
+   "runden": [
+    3,
+    4,
+    5
+   ],
+   "anzeigeMs": 1600,
+   "tipps": [
+    "† Der Hund springt erst ganz zum Schluss heraus."
+   ],
+   "wort": "Ereignisse",
+   "notiz": "»Ein riesiger Hund sprang von unten auf das Deck«, schreibt die Zeitung. Kisten voll Erde? Du weißt mehr als die Leute von Whitby! Bram Stoker machte hier selbst Ferien. Ein wirklich gestrandetes russisches Schiff brachte ihn auf die Idee."
+  }
+ ],
+ "aufloesung": "Der Steuermann war tot. Er hatte sich selbst am Steuerrad festgebunden, mit einem Kreuz in den Händen. Das Schiff hieß „Demeter“ und kam aus Russland. Es hatte nur Sand geladen und einige große Holzkisten voll Erde. Den Hund suchten alle. Tierfreunde wollten ihn aufnehmen. Doch niemand fand ihn.",
+ "belohnung": {
+  "ep": 140,
+  "perlen": 14,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Whitby",
+  "text": "Die kleine Hafenstadt an der Nordsee gibt es wirklich, auch die Ruine der Abtei. Zum Friedhof führen 199 Stufen hinauf. Viele Besucher zählen sie nach und denken dabei an Dracula."
+ },
+ "bildLoesung": "buecher/dracula/bilder/dr03_04b_der-hund-springt-an-land.svg"
+}

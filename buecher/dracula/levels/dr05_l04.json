@@ -1,0 +1,90 @@
+{
+ "id": "dr05_l04",
+ "kapitel": 5,
+ "kapitelTitel": "Abschied von Lucy",
+ "level": 4,
+ "titel": "Mina und der Professor",
+ "buch": "Dracula (Bram Stoker)",
+ "bild": "buecher/dracula/bilder/dr05_04_mina-und-der-professor.svg",
+ "szene": "Minas Tagebuch. Professor Van Helsing besucht mich. Er will alles über Lucy wissen. Ich gebe ihm mein Tagebuch, sauber mit der Maschine geschrieben. Er liest und strahlt. „Dieses Papier ist wie Sonnenschein!“ Soll ich ihm auch von Jonathans Heft erzählen? Da steht so Unglaubliches drin: ein Graf ohne Spiegelbild, der an Mauern klettert! Vielleicht hält er Jonathan für verrückt. Oder er hält mich für dumm. Aber er hat gute Augen. Ich nehme meinen Mut zusammen.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "ueberzeugen",
+   "aufgabe": "Erzähl dem Professor von Jonathans Heft. Was sagt Mina?",
+   "gegenueber": "Van Helsing",
+   "anzeige": "Van Helsing†",
+   "stufen": [
+    "neugierig†",
+    "aufmerksam†",
+    "begeistert†"
+   ],
+   "reaktion": "† Er rückt seinen Stuhl näher.",
+   "runden": [
+    {
+     "einwand": "Was bedrückt Sie, Frau Mina?",
+     "karten": [
+      {
+       "text": "„Mein Mann hat etwas Schlimmes erlebt. Es klingt unglaublich.“",
+       "richtig": true
+      },
+      {
+       "text": "† „Ach, nichts.“"
+      },
+      {
+       "text": "† „Das Wetter.“"
+      }
+     ],
+     "antwort": "† Ein ehrlicher Anfang."
+    },
+    {
+     "einwand": "Ich lache nie über das, was jemand glaubt.",
+     "karten": [
+      {
+       "text": "„Dann lesen Sie bitte sein Heft und sagen mir die Wahrheit.“",
+       "richtig": true
+      },
+      {
+       "text": "† „Sie dürfen ruhig lachen.“"
+      },
+      {
+       "text": "† „Dann glauben Sie wohl alles.“"
+      }
+     ],
+     "antwort": "† Mina bekommt endlich Hilfe."
+    },
+    {
+     "einwand": "Und wenn alles wahr ist?",
+     "karten": [
+      {
+       "text": "„Dann müssen wir etwas tun.“",
+       "richtig": true
+      },
+      {
+       "text": "† „Dann ziehe ich um.“"
+      },
+      {
+       "text": "† „Das darf nicht sein.“"
+      }
+     ],
+     "antwort": "† Mina ist sehr mutig."
+    }
+   ],
+   "tipps": [
+    "† Sei ehrlich. Er hört auch Seltsames ernst an."
+   ],
+   "notiz": "Van Helsing sagt zu Mina: »Ich habe gelernt, niemandes Glauben gering zu achten, wie seltsam er auch sei.« Genau so findet man die Wahrheit: zuhören, bevor man urteilt."
+  }
+ ],
+ "aufloesung": "Schon am Abend kam sein Brief: „So seltsam und schrecklich es ist, es ist wahr! Dafür setze ich mein Leben ein.“ Jonathan las es und war wie verwandelt. „Ich hatte nur Angst, dass ich verrückt bin!“, rief er. „Jetzt weiß ich: Es ist alles passiert. Und jetzt fürchte ich mich vor niemandem mehr, nicht einmal vor dem Grafen!“",
+ "belohnung": {
+  "ep": 180,
+  "perlen": 18,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Endlich glaubt mir jemand",
+  "text": "Wenn etwas Schlimmes passiert ist, tut es gut, wenn jemand sagt: Ich glaube dir. Jonathan geht es sofort besser. Erzähl schlimme Dinge immer jemandem, dem du vertraust. Hört einer nicht zu, sag es dem Nächsten."
+ },
+ "bildLoesung": "buecher/dracula/bilder/dr05_04b_jonathan-ohne-angst.svg"
+}

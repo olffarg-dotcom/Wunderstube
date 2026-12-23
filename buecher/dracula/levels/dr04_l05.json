@@ -1,0 +1,106 @@
+{
+ "id": "dr04_l05",
+ "kapitel": 4,
+ "kapitelTitel": "Lucy ist krank",
+ "level": 5,
+ "titel": "Der Wolf am Fenster",
+ "buch": "Dracula (Bram Stoker)",
+ "bild": "buecher/dracula/bilder/dr04_05_der-wolf-am-fenster.svg",
+ "szene": "Aus der Zeitung. Im Londoner Zoo ist ein Wolf ausgebrochen! Er heißt Berserker und war immer brav. „Gestern stand ein großer dünner Mann am Käfig“, erzählt der Wärter. „Er hatte rote Augen und weiße Handschuhe. Er streichelte dem Wolf die Ohren! Um Mitternacht heulten alle Tiere, und die Gitterstäbe waren verbogen.“ In derselben Nacht wacht Lucy auf. Etwas flattert ans Fenster. Ihre Mutter kommt zu ihr ins Bett. Da kracht es! Die Scheibe zerspringt, und der Kopf eines großen grauen Wolfs schaut herein!",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "abfolge",
+   "aufgabe": "Was geschieht in dieser Nacht nacheinander?",
+   "bewegungen": [
+    "Geheul im Zoo",
+    "Verbogene Gitter",
+    "Flattern",
+    "Scherben",
+    "Wolfskopf"
+   ],
+   "runden": [
+    3,
+    4,
+    5
+   ],
+   "anzeigeMs": 1600,
+   "tipps": [
+    "† Im Zoo beginnt es. Am Fenster endet es."
+   ],
+   "wort": "Ereignisse",
+   "notiz": "Lucy schreibt alles noch auf einen Zettel und steckt ihn in ihr Kleid. »Ich spüre, dass ich vor Schwäche sterbe«, steht dort. Van Helsing findet ihn. Nun weiß er sicher, mit wem er es zu tun hat."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Wer steckt hinter dem Ausbruch?",
+   "frage": "Wer stand vor dem Käfig?",
+   "optionen": [
+    {
+     "text": "ein dünner Mann mit roten Augen",
+     "richtig": true
+    },
+    {
+     "text": "Quincey"
+    },
+    {
+     "text": "ein Kind"
+    }
+   ],
+   "tipps": [
+    "† Du kennst ihn schon."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Wer steckt hinter dem Ausbruch?",
+   "frage": "Warum brauchte er den Wolf?",
+   "optionen": [
+    {
+     "text": "um das Fenster zu zerbrechen",
+     "richtig": true
+    },
+    {
+     "text": "zum Spielen"
+    },
+    {
+     "text": "um Geld zu verdienen"
+    }
+   ],
+   "tipps": [
+    "† Der Knoblauch hielt ihn selbst ab."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Wer steckt hinter dem Ausbruch?",
+   "frage": "Wie war Berserker sonst?",
+   "optionen": [
+    {
+     "text": "ganz brav",
+     "richtig": true
+    },
+    {
+     "text": "sehr wild"
+    },
+    {
+     "text": "krank"
+    }
+   ],
+   "tipps": [
+    "† Der Wärter hat ihn gern."
+   ]
+  }
+ ],
+ "aufloesung": "Am nächsten Abend trottete der Wolf ganz müde zum Zoo zurück. Er hatte Glassplitter im Fell. „Armer alter Kerl!“, sagte der Wärter und gab ihm Fleisch. Aber in Lucys Haus war etwas Schlimmes passiert. Vor Schreck war ihre kranke Mutter gestorben. Und Lucy lag allein im kalten Zimmer, ohne ihren Kranz.",
+ "belohnung": {
+  "ep": 220,
+  "perlen": 22,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Wölfe im Zoo",
+  "text": "Berserker nannte man wilde Krieger in nordischen Sagen. Der Londoner Zoo ist einer der ältesten der Welt. Seit 1828 leben dort Tiere. Früher saßen sie in engen Käfigen, heute haben sie mehr Platz."
+ },
+ "bildLoesung": "buecher/dracula/bilder/dr04_05b_berserker-kommt-heim.svg"
+}

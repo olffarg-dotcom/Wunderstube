@@ -1,0 +1,107 @@
+{
+ "id": "dr09_l03",
+ "kapitel": 9,
+ "kapitelTitel": "Die Jagd beginnt",
+ "level": 3,
+ "titel": "Überlistet!",
+ "buch": "Dracula (Bram Stoker)",
+ "bild": "buecher/dracula/bilder/dr09_03_ueberlistet.svg",
+ "szene": "Doktor Sewards Tagebuch. Wir warten in Varna. Tag für Tag fragt der Professor Mina bei Sonnenaufgang: „Was hörst du?“ „Wellen und rauschendes Wasser.“ Ein Telegramm nach dem anderen kommt: Das Schiff ist noch nicht da. Dann das nächste: „Czarina Catherine heute um ein Uhr in Galatz eingelaufen.“ Galatz? Das ist ein ganz anderer Hafen! Er hat uns überlistet und ist an Varna vorbeigefahren. „Wann fährt der nächste Zug nach Galatz?“, ruft der Professor. „Morgen früh um halb sieben“, sagt Mina sofort.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Bring die Freunde mit der Eisenbahn von Varna nach Galatz.",
+   "breite": 7,
+   "hoehe": 10,
+   "wegpunkte": [
+    {
+     "x": 3,
+     "y": 9,
+     "name": "Varna"
+    },
+    {
+     "x": 1,
+     "y": 8,
+     "name": "Kleiner Bahnhof†"
+    },
+    {
+     "x": 0,
+     "y": 5,
+     "name": "Brücke†"
+    },
+    {
+     "x": 3,
+     "y": 5,
+     "name": "Bukarest"
+    },
+    {
+     "x": 6,
+     "y": 3,
+     "name": "Weiter Bogen†"
+    },
+    {
+     "x": 4,
+     "y": 0,
+     "name": "Galatz"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 3,
+     "y": 7,
+     "kurz": "B",
+     "name": "Berge"
+    },
+    {
+     "x": 2,
+     "y": 7,
+     "kurz": "B",
+     "name": "Berge"
+    },
+    {
+     "x": 2,
+     "y": 6,
+     "kurz": "B",
+     "name": "Berge"
+    },
+    {
+     "x": 4,
+     "y": 2,
+     "kurz": "S",
+     "name": "Sumpfland†"
+    },
+    {
+     "x": 3,
+     "y": 2,
+     "kurz": "S",
+     "name": "Sumpfland†"
+    },
+    {
+     "x": 3,
+     "y": 3,
+     "kurz": "S",
+     "name": "Sumpfland†"
+    }
+   ],
+   "zuglimitPuffer": 3,
+   "rasterHinweis": "† Lage frei gezeichnet",
+   "tipps": [
+    "† Fahr links an den Bergen vorbei. Vor Galatz geht es rechts um den Sumpf."
+   ],
+   "minZuege": 20,
+   "notiz": "»Ich bin ein Eisenbahnnarr«, sagt Mina. Im Englischen nennt sie sich lustig „the train fiend“, also eine Art Zugteufel. Wer hätte gedacht, dass man mit einem Fahrplan gegen einen Vampir kämpfen kann?"
+  }
+ ],
+ "aufloesung": "„Woher wissen Sie das denn?“, staunte Arthur. „Ich liebe Fahrpläne“, sagte Mina. „Ich lerne sie auswendig. Das hilft meinem Mann auf Reisen.“ „Wunderbare Frau!“, murmelte der Professor. Er war gar nicht niedergeschlagen. „Der Graf denkt, er ist uns entkommen. Darum passt er jetzt nicht mehr auf. Das ist unsere Chance!“",
+ "belohnung": {
+  "ep": 260,
+  "perlen": 26,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Der Orient-Express",
+  "text": "Ein Teil der Reise führt mit diesem berühmten Zug. Ab 1883 fuhr er von Paris in Richtung Konstantinopel, das heute Istanbul heißt. Es gab Schlafwagen, feine Speisen und Lampen aus Messing."
+ },
+ "bildLoesung": "buecher/dracula/bilder/dr09_03b_zug-durch-die-ebene.svg"
+}

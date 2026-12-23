@@ -1,0 +1,90 @@
+{
+ "id": "dr04_l02",
+ "kapitel": 4,
+ "kapitelTitel": "Lucy ist krank",
+ "level": 2,
+ "titel": "Nachricht aus Budapest",
+ "buch": "Dracula (Bram Stoker)",
+ "bild": "buecher/dracula/bilder/dr04_02_nachricht-aus-budapest.svg",
+ "szene": "Minas Tagebuch. Endlich ein Brief! Eine Krankenschwester schreibt aus Budapest: „Herr Jonathan Harker liegt seit fast sechs Wochen bei uns. Er hat hohes Fieber und redet von Wölfen und Geistern. Es geht ihm besser.“ Er lebt! Ich reise sofort zu ihm. Wie dünn und blass er ist! „Mina“, sagt er, „in diesem Heft steht alles, was passiert ist. Ich weiß nicht, ob es wahr war oder nur Fieber. Lies es, wenn du willst. Aber sprich nie mit mir darüber, außer es muss sein.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "ueberzeugen",
+   "aufgabe": "Was sagst du dem kranken Jonathan?",
+   "gegenueber": "Jonathan",
+   "anzeige": "Jonathan†",
+   "stufen": [
+    "erschöpft†",
+    "unsicher†",
+    "erleichtert†"
+   ],
+   "reaktion": "† Er hält das Heft mit beiden Händen fest.",
+   "runden": [
+    {
+     "einwand": "Du glaubst sicher, dass ich verrückt bin.",
+     "karten": [
+      {
+       "text": "„Nein. Du warst krank, und ich bin bei dir.“",
+       "richtig": true
+      },
+      {
+       "text": "† „Ein bisschen schon.“"
+      },
+      {
+       "text": "† „Erzähl sofort alles!“"
+      }
+     ],
+     "antwort": "† Zuerst braucht er Sicherheit."
+    },
+    {
+     "einwand": "Willst du das Heft lesen?",
+     "karten": [
+      {
+       "text": "„Ich hebe es auf und lese es nur, wenn es sein muss.“",
+       "richtig": true
+      },
+      {
+       "text": "† „Ja, jetzt gleich!“"
+      },
+      {
+       "text": "† „Wirf es weg.“"
+      }
+     ],
+     "antwort": "† So zeigt Mina, dass sie ihm vertraut."
+    },
+    {
+     "einwand": "Willst du mich denn noch heiraten?",
+     "karten": [
+      {
+       "text": "„Ja. Am liebsten heute noch!“",
+       "richtig": true
+      },
+      {
+       "text": "† „Wenn du gesund bist, vielleicht.“"
+      },
+      {
+       "text": "† „Frag mich später.“"
+      }
+     ],
+     "antwort": "† Sie heiraten wirklich am selben Tag!"
+    }
+   ],
+   "tipps": [
+    "† Er braucht Ruhe und Vertrauen, keine Neugier."
+   ],
+   "notiz": "Jonathan sagt: »Hier ist das Buch. Nimm es und bewahre es auf, lies es, wenn du willst, aber lass es mich nie wissen«. In diesem Päckchen steckt die Lösung vieler Rätsel. Noch weiß das niemand."
+  }
+ ],
+ "aufloesung": "Wir heirateten noch an diesem Nachmittag, an seinem Bett. Er saß in vielen Kissen und sagte fest: „Ja, ich will!“ Danach wickelte ich das Heft in weißes Papier und band mein blaues Band darum. Als Siegel drückte ich meinen Ehering in das Wachs. „So bleibt es zu“, versprach ich, „bis wir es wirklich brauchen.“",
+ "belohnung": {
+  "ep": 160,
+  "perlen": 16,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Siegel",
+  "text": "Früher verschloss man Briefe mit heißem Wachs und drückte einen Stempel oder Ring hinein. War das Siegel zerbrochen, wusste man: Jemand hat heimlich gelesen. Eine Art Passwort aus Wachs!"
+ },
+ "bildLoesung": "buecher/dracula/bilder/dr04_02b_das-versiegelte-heft.svg"
+}

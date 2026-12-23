@@ -1,0 +1,107 @@
+{
+ "id": "dr04_l01",
+ "kapitel": 4,
+ "kapitelTitel": "Lucy ist krank",
+ "level": 1,
+ "titel": "Nachts auf der Klippe",
+ "buch": "Dracula (Bram Stoker)",
+ "bild": "buecher/dracula/bilder/dr04_01_nachts-auf-der-klippe.svg",
+ "szene": "Minas Tagebuch. Ich wache auf. Lucys Bett ist leer! Die Haustür steht offen. Ich werfe mir ein Tuch um und laufe hinaus. Die Uhr schlägt eins, keine Menschenseele ist zu sehen. Von der Westklippe schaue ich hinüber zu unserer Bank. Der Mond kommt heraus. Da liegt Lucy, ganz in Weiß! Und hinter ihr beugt sich etwas Langes, Schwarzes über sie. Ist es ein Mensch oder ein Tier? Ich muss zu ihr! Hinunter zum Hafen, über die Brücke und die vielen Stufen hinauf!",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Lauf durch die Stadt zu Lucy.",
+   "breite": 7,
+   "hoehe": 10,
+   "wegpunkte": [
+    {
+     "x": 0,
+     "y": 0,
+     "name": "Westklippe"
+    },
+    {
+     "x": 3,
+     "y": 1,
+     "name": "Fischmarkt"
+    },
+    {
+     "x": 6,
+     "y": 3,
+     "name": "Brücke"
+    },
+    {
+     "x": 3,
+     "y": 5,
+     "name": "Hafengasse"
+    },
+    {
+     "x": 1,
+     "y": 7,
+     "name": "Lange Treppe"
+    },
+    {
+     "x": 5,
+     "y": 9,
+     "name": "Bank auf der Klippe"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 3,
+     "y": 2,
+     "kurz": "H",
+     "name": "Hafenbecken"
+    },
+    {
+     "x": 3,
+     "y": 3,
+     "kurz": "H",
+     "name": "Hafenbecken"
+    },
+    {
+     "x": 4,
+     "y": 3,
+     "kurz": "H",
+     "name": "Hafenbecken"
+    },
+    {
+     "x": 2,
+     "y": 8,
+     "kurz": "S",
+     "name": "Steiler Abgrund"
+    },
+    {
+     "x": 3,
+     "y": 8,
+     "kurz": "S",
+     "name": "Steiler Abgrund"
+    },
+    {
+     "x": 3,
+     "y": 7,
+     "kurz": "S",
+     "name": "Steiler Abgrund"
+    }
+   ],
+   "zuglimitPuffer": 4,
+   "rasterHinweis": "† Lage frei gezeichnet",
+   "tipps": [
+    "† Über das Wasser kommst du nur auf der Brücke."
+   ],
+   "minZuege": 24,
+   "notiz": "Mina sieht »etwas Langes und Schwarzes, das sich über die halb liegende weiße Gestalt beugte«. Sie hält die Punkte für Nadelstiche. Aber sie heilen nicht. Du ahnst wohl schon, woher sie kommen."
+  }
+ ],
+ "aufloesung": "„Lucy! Lucy!“, rief ich. Etwas hob den Kopf. Ich sah ein weißes Gesicht und rote, glänzende Augen. Als ich oben ankam, war Lucy allein. Sie schlief und atmete schwer. Ich legte ihr mein Tuch um und machte es mit einer Nadel fest. Am nächsten Morgen hatte sie zwei winzige rote Punkte am Hals. „Da habe ich dich wohl gestochen“, sagte ich.",
+ "belohnung": {
+  "ep": 160,
+  "perlen": 16,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Der Mond und die Wolken",
+  "text": "In dieser Nacht verdecken Wolken immer wieder den Mond. Bei Vollmond ist er am hellsten. Trotzdem leuchtet er nicht selbst: Er wirft nur Sonnenlicht zurück wie ein grauer Spiegel."
+ },
+ "bildLoesung": "buecher/dracula/bilder/dr04_01b_mina-fuehrt-lucy-heim.svg"
+}

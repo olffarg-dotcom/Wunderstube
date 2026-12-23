@@ -1,0 +1,85 @@
+{
+ "id": "dr10_l03",
+ "kapitel": 10,
+ "kapitelTitel": "Wettlauf mit der Sonne",
+ "level": 3,
+ "titel": "Der Kreis im Schnee",
+ "buch": "Dracula (Bram Stoker)",
+ "bild": "buecher/dracula/bilder/dr10_03_der-kreis-im-schnee.svg",
+ "szene": "Der Professor schreibt. Wir sind nahe am Schloss. Frau Mina schläft den ganzen Tag, und nachts ist sie hellwach. Sie isst nichts. Das macht mir Angst! Am Abend mache ich ein Feuer. Dann ziehe ich rund um sie einen Kreis in den Schnee und streue Krümel der Hostie hinein. „Kommen Sie doch näher ans Feuer“, bitte ich. Sie steht auf, macht einen Schritt und bleibt stehen, als wäre da eine Wand. „Ich kann nicht!“, sagt sie. Und ich, ich freue mich!",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Warum freut sich der Professor?",
+   "frage": "Was passiert, wenn Mina hinausgehen will?",
+   "optionen": [
+    {
+     "text": "Sie kann nicht über den Kreis.",
+     "richtig": true
+    },
+    {
+     "text": "Sie fällt hin."
+    },
+    {
+     "text": "Sie läuft davon."
+    }
+   ],
+   "tipps": [
+    "† Es ist wie eine unsichtbare Wand."
+   ],
+   "notiz": "Van Helsing freut sich, »denn ich wusste, dass, was sie nicht konnte, keine von denen konnte, die wir fürchteten.« Ausgerechnet Minas Schwäche zeigt ihm, dass sie beide in Sicherheit sind."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Warum freut sich der Professor?",
+   "frage": "Was gilt dann auch für andere Vampire?",
+   "optionen": [
+    {
+     "text": "Sie können nicht hinein.",
+     "richtig": true
+    },
+    {
+     "text": "Sie können ihn wegwischen."
+    },
+    {
+     "text": "Sie sehen ihn nicht."
+    }
+   ],
+   "tipps": [
+    "† Was sie nicht kann, können die anderen auch nicht."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Warum freut sich der Professor?",
+   "frage": "Was ist der Kreis also?",
+   "optionen": [
+    {
+     "text": "ein sicherer Ort",
+     "richtig": true
+    },
+    {
+     "text": "ein Gefängnis"
+    },
+    {
+     "text": "ein Spiel"
+    }
+   ],
+   "tipps": [
+    "† Darin kann Mina nichts geschehen."
+   ]
+  }
+ ],
+ "aufloesung": "In der Nacht wirbelte der Schnee, und im Nebel tanzten seltsame Gestalten. Die Pferde zitterten. Aber niemand kam in unseren Kreis. „Gehen Sie nicht hinaus!“, bat Mina. „Hier sind Sie sicher.“ Am Morgen ging ich allein zum Schloss und machte es für den Grafen unbewohnbar. Nun hatte er wirklich kein Zuhause mehr.",
+ "belohnung": {
+  "ep": 280,
+  "perlen": 28,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Schutzkreise",
+  "text": "In vielen Märchen und Sagen zieht jemand einen Kreis, den Geister nicht betreten können. Ein Kreis hat keinen Anfang und kein Ende und keine Lücke. Darum galt er in vielen Ländern als besonders stark."
+ },
+ "bildLoesung": "buecher/dracula/bilder/dr10_03b_schloss-im-morgenlicht.svg"
+}

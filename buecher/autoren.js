@@ -128,6 +128,16 @@ window.AUTOREN = {
       'Sie schrieb auch Gedichte. Heute zählen sie zu den schönsten in englischer Sprache.'
     ]
   },
+  stoker: {
+    name: 'Bram Stoker', leben: '1847 in Clontarf bei Dublin – 1912 in London',
+    punkte: [
+      'Als kleines Kind war er lange krank und lag viel im Bett. Seine Mutter erzählte ihm unheimliche irische Geschichten.',
+      'Er leitete viele Jahre lang das Lyceum-Theater in London für den berühmten Schauspieler Henry Irving.',
+      '„Dracula“ erschien 1897. In Transsilvanien war er nie, er las darüber in Büchern.',
+      'Ferien in der Hafenstadt Whitby brachten ihn auf die Idee mit dem gestrandeten Schiff.',
+      'Weltberühmt wurde sein Graf erst nach seinem Tod, durch Theater und Kino.'
+    ]
+  },
   bronte: {
     name: 'Charlotte Brontë', leben: '1816 in Thornton (England) – 1855 in Haworth',
     punkte: [

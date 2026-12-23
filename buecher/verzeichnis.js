@@ -20,6 +20,7 @@ Buecher.verzeichnis([
   { id: 'alice', titel: 'Alice im Wunderland', autor: 'Lewis Carroll', autorId: 'carroll' },
   { id: 'sturmhoehe', titel: 'Sturmhöhe', autor: 'Emily Brontë', autorId: 'ebronte' },
   { id: 'hund-der-baskervilles', titel: 'Der Hund der Baskervilles', autor: 'Arthur Conan Doyle', autorId: 'doyle' },
+  { id: 'dracula', titel: 'Dracula', autor: 'Bram Stoker', autorId: 'stoker' },
   { id: 'cthulhu', titel: 'Der Ruf des Cthulhu', autor: 'H. P. Lovecraft', autorId: 'lovecraft' },
   { id: 'farbe', titel: 'Die Farbe aus dem All', autor: 'H. P. Lovecraft', autorId: 'lovecraft' },
   { id: 'dunwich', titel: 'Das Grauen von Dunwich', autor: 'H. P. Lovecraft', autorId: 'lovecraft' },

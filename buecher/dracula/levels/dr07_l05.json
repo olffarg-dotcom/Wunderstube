@@ -1,0 +1,106 @@
+{
+ "id": "dr07_l05",
+ "kapitel": 7,
+ "kapitelTitel": "Das Haus nebenan",
+ "level": 5,
+ "titel": "Renfields Geheimnis",
+ "buch": "Dracula (Bram Stoker)",
+ "bild": "buecher/dracula/bilder/dr07_05_renfields-geheimnis.svg",
+ "szene": "Doktor Sewards Tagebuch. Ein Schrei! Renfield liegt schwer verletzt in seinem Zimmer. „Ich muss es Ihnen sagen“, flüstert er. „Er kam mit dem Nebel ans Fenster. Er versprach mir Leben, viele, viele Leben. Da sagte ich: Kommen Sie herein, Meister!“ Er weint. „Dann besuchte er Frau Mina. Sie wurde so blass! Da war ich wütend. Als er heute wieder kam, hielt ich ihn fest. Ich wollte nicht, dass er ihr noch mehr wegnimmt. Aber er war zu stark.“ Van Helsing springt auf. „Schnell! Zu Mina!“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was hat Renfield verraten?",
+   "frage": "Wie kam der Graf ins Haus?",
+   "optionen": [
+    {
+     "text": "Renfield bat ihn herein.",
+     "richtig": true
+    },
+    {
+     "text": "Er hatte einen Schlüssel."
+    },
+    {
+     "text": "Durch den Kamin."
+    }
+   ],
+   "tipps": [
+    "† Ein Vampir braucht eine Einladung."
+   ],
+   "notiz": "»Ich dachte mir, dass ein Verrückter ungewöhnliche Kräfte hat«, erzählt Renfield, »ich beschloss, sie zu gebrauchen.« Er hat einen schlimmen Fehler gemacht. Dann hat er alles versucht, um ihn wiedergutzumachen."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was hat Renfield verraten?",
+   "frage": "Wen besuchte er jede Nacht?",
+   "optionen": [
+    {
+     "text": "Mina",
+     "richtig": true
+    },
+    {
+     "text": "Arthur"
+    },
+    {
+     "text": "den Professor"
+    }
+   ],
+   "tipps": [
+    "† Darum war sie so müde."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was hat Renfield verraten?",
+   "frage": "Was tat Renfield am Ende?",
+   "optionen": [
+    {
+     "text": "Er kämpfte für Mina.",
+     "richtig": true
+    },
+    {
+     "text": "Er lief weg."
+    },
+    {
+     "text": "Er half dem Grafen."
+    }
+   ],
+   "tipps": [
+    "† Sie war freundlich zu ihm gewesen."
+   ]
+  },
+  {
+   "mechanik": "abfolge",
+   "aufgabe": "Lauf mit den Freunden zu Mina! Merke dir, was geschieht.",
+   "bewegungen": [
+    "Tür aufbrechen",
+    "Der Graf",
+    "Kreuz",
+    "Dunkle Wolke",
+    "Nebel"
+   ],
+   "runden": [
+    3,
+    4,
+    5
+   ],
+   "anzeigeMs": 1600,
+   "tipps": [
+    "† Der Graf weicht vor dem Kreuz zurück und wird zu Nebel."
+   ],
+   "wort": "Ereignisse"
+  }
+ ],
+ "aufloesung": "Wir brachen die Tür auf. Da stand der Graf neben Mina, mit funkelnden Augen! Wir hoben unsere Kreuze und gingen Schritt für Schritt auf ihn zu. Er wich zurück. Eine Wolke zog vor den Mond. Als wir wieder Licht hatten, war da nur noch dünner Nebel. Jonathan hielt Mina fest im Arm. Renfield aber war gestorben, als ein tapferer Mann.",
+ "belohnung": {
+  "ep": 280,
+  "perlen": 28,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Fehler wiedergutmachen",
+  "text": "Renfield kann nichts ungeschehen machen. Aber er sagt die Wahrheit und schützt den Menschen, dem er geschadet hat. Das ist der wichtigste Schritt nach einem Fehler: zugeben, was war, und helfen."
+ },
+ "bildLoesung": "buecher/dracula/bilder/dr07_05b_der-graf-weicht-zurueck.svg"
+}

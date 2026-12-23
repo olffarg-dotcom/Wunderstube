@@ -1,0 +1,167 @@
+{
+ "id": "dr02_l05",
+ "kapitel": 2,
+ "kapitelTitel": "Gefangen im Schloss",
+ "level": 5,
+ "titel": "Fünfzig Kisten",
+ "buch": "Dracula (Bram Stoker)",
+ "bild": "buecher/dracula/bilder/dr02_05_fuenfzig-kisten.svg",
+ "szene": "Jonathans Tagebuch. Ich klettere die Mauer hinunter bis ins Zimmer des Grafen. Es ist leer. In der Ecke liegt ein Haufen altes Gold voller Staub. Eine Treppe führt tief hinab in eine alte Kapelle. Dort stehen fünfzig große Holzkisten voll Erde. Und in einer davon liegt der Graf! Seine Augen sind offen, aber er atmet nicht. Schläft er? Ich fliehe. Ende Juni kommen Männer mit Wagen und nageln die Kisten zu. Räder rollen fort. Jetzt bin ich ganz allein im verschlossenen Schloss. Ich muss hinaus, über die Mauer!",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Klettere an der Burgmauer hinunter in die Freiheit.",
+   "breite": 7,
+   "hoehe": 10,
+   "wegpunkte": [
+    {
+     "x": 1,
+     "y": 0,
+     "name": "Fenster"
+    },
+    {
+     "x": 3,
+     "y": 1,
+     "name": "Breiter Sims"
+    },
+    {
+     "x": 5,
+     "y": 3,
+     "name": "Alte Regenrinne"
+    },
+    {
+     "x": 6,
+     "y": 5,
+     "name": "Dicke Efeuranke"
+    },
+    {
+     "x": 4,
+     "y": 7,
+     "name": "Mauerloch"
+    },
+    {
+     "x": 2,
+     "y": 9,
+     "name": "Waldrand"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 3,
+     "y": 3,
+     "kurz": "G",
+     "name": "Glatte Wand"
+    },
+    {
+     "x": 3,
+     "y": 4,
+     "kurz": "G",
+     "name": "Glatte Wand"
+    },
+    {
+     "x": 4,
+     "y": 4,
+     "kurz": "G",
+     "name": "Glatte Wand"
+    },
+    {
+     "x": 2,
+     "y": 6,
+     "kurz": "T",
+     "name": "Tiefe Schlucht"
+    },
+    {
+     "x": 1,
+     "y": 6,
+     "kurz": "T",
+     "name": "Tiefe Schlucht"
+    },
+    {
+     "x": 2,
+     "y": 7,
+     "kurz": "T",
+     "name": "Tiefe Schlucht"
+    }
+   ],
+   "zuglimitPuffer": 4,
+   "rasterHinweis": "† Lage frei gezeichnet",
+   "tipps": [
+    "† Halte dich erst rechts. Unten geht es nach links zum Wald."
+   ],
+   "minZuege": 18,
+   "notiz": "»Leb wohl, Mina!«, sind Jonathans letzte Worte in diesem Heft. Das Buch lässt uns hier allein: Ob er es schafft, erfahren wir erst viele Kapitel später. Jetzt springt die Geschichte nach England."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was hat Jonathan unten in der Kapelle gesehen?",
+   "frage": "Was ist in den Kisten?",
+   "optionen": [
+    {
+     "text": "Erde",
+     "richtig": true
+    },
+    {
+     "text": "Gold"
+    },
+    {
+     "text": "Bücher"
+    }
+   ],
+   "tipps": [
+    "† Das Gold lag oben im Zimmer."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was hat Jonathan unten in der Kapelle gesehen?",
+   "frage": "Wie viele Kisten sind es?",
+   "optionen": [
+    {
+     "text": "fünfzig",
+     "richtig": true
+    },
+    {
+     "text": "fünf"
+    },
+    {
+     "text": "fünfhundert"
+    }
+   ],
+   "tipps": [
+    "† Merk dir die Zahl. Sie wird noch wichtig."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was hat Jonathan unten in der Kapelle gesehen?",
+   "frage": "Wohin werden sie wohl gebracht?",
+   "optionen": [
+    {
+     "text": "nach England",
+     "richtig": true
+    },
+    {
+     "text": "ins Gasthaus"
+    },
+    {
+     "text": "in den Wald"
+    }
+   ],
+   "tipps": [
+    "† Der Graf hat dort ein Haus gekauft."
+   ]
+  }
+ ],
+ "aufloesung": "Ich steckte etwas Gold ein, für die Heimreise. Die Mauer war steil und hoch. Aber lieber wollte ich klettern als hierbleiben. Weg von diesem verfluchten Ort! Heim zum schnellsten und nächsten Zug! Ich dachte ganz fest an Mina. Dann stieg ich über die Fensterbank.",
+ "belohnung": {
+  "ep": 180,
+  "perlen": 18,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Heimaterde",
+  "text": "Im Buch kann der Graf nur in Erde aus seiner Heimat ruhen. Darum braucht er die Kisten. In alten Sagen kommt das so nicht vor. Diese Regel hat sich vermutlich Bram Stoker ausgedacht."
+ },
+ "bildLoesung": "buecher/dracula/bilder/dr02_05b_ueber-die-mauer.svg"
+}

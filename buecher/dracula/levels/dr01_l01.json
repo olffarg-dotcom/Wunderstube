@@ -1,0 +1,85 @@
+{
+ "id": "dr01_l01",
+ "kapitel": 1,
+ "kapitelTitel": "Die Reise nach Transsilvanien",
+ "level": 1,
+ "titel": "Ein Brief vom Grafen",
+ "buch": "Dracula (Bram Stoker)",
+ "bild": "buecher/dracula/bilder/dr01_01_ein-brief-vom-grafen.svg",
+ "szene": "Jonathans Tagebuch. Ich heiße Jonathan Harker und komme aus England. Ich arbeite für einen Anwalt. Ein Graf in Transsilvanien will ein Haus in London kaufen, und ich bringe ihm die Papiere. Die Reise dauert Tage! Je weiter ich nach Osten komme, desto später fahren die Züge. Am Abend erreiche ich das Gasthaus „Goldene Krone“. Die Wirtin gibt mir einen Brief: „Mein Freund! Willkommen in den Karpaten. Morgen um drei fährt die Postkutsche. Am Borgo-Pass wartet mein Wagen auf Sie. Ihr Freund, Dracula.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was weißt du schon über Jonathans Reise?",
+   "frage": "Warum fährt Jonathan zum Grafen?",
+   "optionen": [
+    {
+     "text": "Er bringt Papiere für ein Haus.",
+     "richtig": true
+    },
+    {
+     "text": "Er macht Urlaub."
+    },
+    {
+     "text": "Er sucht einen Schatz."
+    }
+   ],
+   "tipps": [
+    "† Er arbeitet für einen Anwalt."
+   ],
+   "notiz": "Der Brief klingt freundlich: »Mein Freund, willkommen in den Karpaten. Ich erwarte Sie voller Ungeduld.« Warum haben dann alle Angst? Jonathan schreibt alles in sein Tagebuch, in geheimer Kurzschrift."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was weißt du schon über Jonathans Reise?",
+   "frage": "Wohin soll er morgen fahren?",
+   "optionen": [
+    {
+     "text": "zum Borgo-Pass",
+     "richtig": true
+    },
+    {
+     "text": "nach London"
+    },
+    {
+     "text": "ans Meer"
+    }
+   ],
+   "tipps": [
+    "† Es steht im Brief."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was weißt du schon über Jonathans Reise?",
+   "frage": "Wer holt ihn dort ab?",
+   "optionen": [
+    {
+     "text": "der Wagen des Grafen",
+     "richtig": true
+    },
+    {
+     "text": "die Wirtin"
+    },
+    {
+     "text": "die Eisenbahn"
+    }
+   ],
+   "tipps": [
+    "† „Mein Wagen wartet auf Sie.“"
+   ]
+  }
+ ],
+ "aufloesung": "Ich fragte den Wirt nach dem Grafen. Plötzlich verstand er mein Deutsch nicht mehr. Dabei hatte er mich vorher sehr gut verstanden! Er und seine Frau sahen sich erschrocken an und machten das Zeichen des Kreuzes. Mehr wollten sie nicht sagen. Das fand ich sehr geheimnisvoll und gar nicht gemütlich.",
+ "belohnung": {
+  "ep": 100,
+  "perlen": 10,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Transsilvanien",
+  "text": "Das Land gibt es wirklich. Es liegt in Rumänien und ist von hohen Bergen umgeben, den Karpaten. Der Name bedeutet „jenseits der Wälder“. Auf Deutsch heißt es auch Siebenbürgen."
+ },
+ "bildLoesung": "buecher/dracula/bilder/dr01_01b_das-zeichen-des-wirts.svg"
+}

@@ -1,0 +1,90 @@
+{
+ "id": "dr06_l02",
+ "kapitel": 6,
+ "kapitelTitel": "Der Rat der Freunde",
+ "level": 2,
+ "titel": "Besuch bei Renfield",
+ "buch": "Dracula (Bram Stoker)",
+ "bild": "buecher/dracula/bilder/dr06_02_besuch-bei-renfield.svg",
+ "szene": "Doktor Sewards Tagebuch. „Darf ich Ihren Patienten Renfield sehen?“, fragt Mina. Ich habe Bedenken. Renfield auch: „Warten Sie, ich räume erst auf!“ Dazu schluckt er schnell alle seine Fliegen und Spinnen hinunter. Dann setzt er sich höflich hin. Mina geht freundlich auf ihn zu und gibt ihm die Hand. Er schaut sie lange an. Und plötzlich redet er wie ein kluger, feiner Herr! So habe ich ihn in all den vielen Monaten wirklich noch nie erlebt.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "ueberzeugen",
+   "aufgabe": "Sprich mit Renfield. Was sagt Mina?",
+   "gegenueber": "Renfield",
+   "anzeige": "Renfield†",
+   "stufen": [
+    "misstrauisch†",
+    "höflich†",
+    "besorgt um dich†"
+   ],
+   "reaktion": "† Er verbeugt sich ein wenig.",
+   "runden": [
+    {
+     "einwand": "Warum wollen Sie mich sehen?",
+     "karten": [
+      {
+       "text": "„Doktor Seward hat von Ihnen erzählt. Ich wollte Sie kennenlernen.“",
+       "richtig": true
+      },
+      {
+       "text": "† „Weil Sie so komisch sind.“"
+      },
+      {
+       "text": "† „Aus Langeweile.“"
+      }
+     ],
+     "antwort": "† Höflichkeit öffnet Türen."
+    },
+    {
+     "einwand": "Warum bleiben Sie in diesem Haus?",
+     "karten": [
+      {
+       "text": "„Mein Mann und ich wollen Doktor Seward helfen.“",
+       "richtig": true
+      },
+      {
+       "text": "† „Das geht Sie nichts an.“"
+      },
+      {
+       "text": "† „Ich suche Fliegen.“"
+      }
+     ],
+     "antwort": "† Ehrlich und freundlich."
+    },
+    {
+     "einwand": "Hier ist es nicht gut für Sie.",
+     "karten": [
+      {
+       "text": "„Danke, dass Sie sich Sorgen machen.“",
+       "richtig": true
+      },
+      {
+       "text": "† „Sie sind doch nur krank.“"
+      },
+      {
+       "text": "† „Unsinn!“"
+      }
+     ],
+     "antwort": "† Er will Mina wirklich warnen."
+    }
+   ],
+   "tipps": [
+    "† Rede mit ihm wie mit jedem anderen Menschen."
+   ],
+   "notiz": "Renfield sagt: »Ich bitte Gott, dass ich Ihr liebes Gesicht nie wiedersehen möge.« Es ist kein böser Wunsch. Er weiß, wer nachts um das Haus schleicht, und möchte, dass Mina schnell weit wegfährt."
+  }
+ ],
+ "aufloesung": "Er redete über schwere Bücher und lachte über seine alte Idee mit den Fliegen. Beim Abschied nahm er Minas Hand. „Leben Sie wohl, meine Liebe“, sagte er. „Ich bitte Gott, dass ich Ihr liebes Gesicht nie wiedersehe. Er segne und behüte Sie!“ Das klang wie eine Warnung.",
+ "belohnung": {
+  "ep": 200,
+  "perlen": 20,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Kranke Seelen",
+  "text": "Auch Gedanken und Gefühle können krank werden, genau wie ein Bein oder der Bauch. Früher sperrte man solche Menschen oft nur ein. Heute gibt es Ärzte, Gespräche und Medikamente, die helfen. Dafür muss sich niemand schämen."
+ },
+ "bildLoesung": "buecher/dracula/bilder/dr06_02b_renfields-abschied.svg"
+}

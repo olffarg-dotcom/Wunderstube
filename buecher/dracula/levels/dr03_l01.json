@@ -1,0 +1,104 @@
+{
+ "id": "dr03_l01",
+ "kapitel": 3,
+ "kapitelTitel": "Sturm über Whitby",
+ "level": 1,
+ "titel": "Drei Anträge an einem Tag",
+ "buch": "Dracula (Bram Stoker)",
+ "bild": "buecher/dracula/bilder/dr03_01_drei-antraege-an-einem-tag.svg",
+ "szene": "Brief von Lucy. Liebste Mina, stell dir vor: Drei Heiratsanträge an einem Tag! Zuerst kam Doktor John Seward. Er leitet die Klinik für kranke Seelen und ist sehr klug. Vor Aufregung setzte er sich auf seinen Hut! Dann kam Quincey Morris aus Texas. Er erzählt herrliche Abenteuer. „Wollen wir nicht zusammen die lange Straße fahren?“, fragte er. Ich musste beiden Nein sagen und habe geweint. Sie waren so lieb! Quincey will trotzdem mein Freund bleiben. Und dann, ach Mina, kam Arthur Holmwood! Dem habe ich Ja gesagt.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Wer ist wer? Ordne den Männern zu, was Lucy erzählt.",
+   "tafeln": [
+    {
+     "id": "t1",
+     "name": "Doktor Seward"
+    },
+    {
+     "id": "t2",
+     "name": "Quincey Morris"
+    },
+    {
+     "id": "t3",
+     "name": "Arthur Holmwood"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Leitet eine Klinik",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Setzte sich auf seinen Hut",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Kommt aus Texas",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Erzählt Abenteuer",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Kam als Dritter",
+     "passt": [
+      {
+       "tafel": "t3",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Lucy sagte Ja",
+     "passt": [
+      {
+       "tafel": "t3",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Der erste ist Arzt, der zweite kommt aus Amerika."
+   ],
+   "notiz": "»DREI Heiratsanträge an einem Tag! Ist das nicht schrecklich!«, schreibt Lucy. Quincey sagt zu ihr, ihre Ehrlichkeit habe sie zu seinem Freund gemacht, und das sei seltener als ein Liebster."
+  }
+ ],
+ "aufloesung": "Die drei Männer kannten sich schon lange. Sie hatten zusammen am Lagerfeuer in fernen Ländern gesessen. Und sie blieben Freunde! Quincey lud die beiden ein, auf Arthurs Glück anzustoßen. Keiner war dem anderen böse. Das ist gar nicht so leicht. Es wird bald sehr wichtig sein, dass diese drei zusammenhalten.",
+ "belohnung": {
+  "ep": 140,
+  "perlen": 14,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Romane aus Briefen",
+  "text": "Dracula besteht nur aus Tagebüchern, Briefen und Zeitungstexten. So etwas heißt Briefroman. Wir wissen immer nur so viel wie die Person, die gerade schreibt. Das macht es besonders spannend."
+ },
+ "bildLoesung": "buecher/dracula/bilder/dr03_01b_freunde-am-kamin.svg"
+}

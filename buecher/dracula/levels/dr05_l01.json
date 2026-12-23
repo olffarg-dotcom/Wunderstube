@@ -1,0 +1,104 @@
+{
+ "id": "dr05_l01",
+ "kapitel": 5,
+ "kapitelTitel": "Abschied von Lucy",
+ "level": 1,
+ "titel": "Vier Freunde",
+ "buch": "Dracula (Bram Stoker)",
+ "bild": "buecher/dracula/bilder/dr05_01_vier-freunde.svg",
+ "szene": "Doktor Sewards Tagebuch. Alle Türen sind verriegelt. Endlich brechen wir ein Küchenfenster auf. Lucy lebt noch, aber sie ist weiß wie Schnee! Van Helsing und ich sind selbst zu müde. Arthur ist bei seinem kranken Vater. Wer kann ihr jetzt Blut geben? „Wie wäre es mit mir?“, sagt eine Stimme vom Sofa. Quincey Morris! Er drückt dem Professor die Hand. „Ein tapferer Mann ist das Beste, wenn eine Frau in Not ist“, sagt Van Helsing. „Sie schickt der Himmel!“ So haben wir ihr alle geholfen: Arthur, ich, der Professor und nun Quincey.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Wer kommt woher? Ordne zu.",
+   "tafeln": [
+    {
+     "id": "t1",
+     "name": "Van Helsing"
+    },
+    {
+     "id": "t2",
+     "name": "Quincey"
+    },
+    {
+     "id": "t3",
+     "name": "Arthur"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Kommt aus Amsterdam",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Kennt seltene Krankheiten",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Kommt aus Texas",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Wollte Lucy heiraten",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Ist Lucys Verlobter",
+     "passt": [
+      {
+       "tafel": "t3",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Sein Vater ist krank",
+     "passt": [
+      {
+       "tafel": "t3",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Der Professor ist Niederländer. Quincey hast du in Whitbys Kapitel kennengelernt."
+   ],
+   "notiz": "Quincey sagt über Lucy: »Das ganze Blut von vier starken Männern« sei in sie geflossen. Seine Frage nach der Fledermaus ist klüger, als er selbst weiß."
+  }
+ ],
+ "aufloesung": "Quincey nahm mich danach zur Seite. „Vier starke Männer haben ihr Blut gegeben“, flüsterte er. „Wo ist das alles hin, John? Was holt es wieder heraus?“ Ich wusste keine Antwort. Er erzählte von einer großen Fledermaus in Südamerika, die nachts sein Pferd so geschwächt hatte. Da wurde mir ganz kalt.",
+ "belohnung": {
+  "ep": 180,
+  "perlen": 18,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Vampirfledermäuse",
+  "text": "Es gibt sie wirklich, in Mittel- und Südamerika. Sie sind nur so groß wie ein Daumen und lecken ein paar Tropfen Blut von Rindern. Hungrigen Artgenossen geben sie etwas ab. In Europa leben keine."
+ },
+ "bildLoesung": "buecher/dracula/bilder/dr05_01b_eine-frage-im-garten.svg"
+}

@@ -1,0 +1,85 @@
+{
+ "id": "dr08_l01",
+ "kapitel": 8,
+ "kapitelTitel": "Die Falle am Piccadilly",
+ "level": 1,
+ "titel": "Keine Geheimnisse mehr",
+ "buch": "Dracula (Bram Stoker)",
+ "bild": "buecher/dracula/bilder/dr08_01_keine-geheimnisse-mehr.svg",
+ "szene": "Jonathans Tagebuch. Am Morgen sitzen wir alle beisammen. Mina hat zwei kleine Punkte am Hals, genau wie Lucy. Wir sagen ihr alles, und sie sagt uns alles. Ab jetzt gibt es keine Geheimnisse mehr! „Wenn ich eine Gefahr für euch werde, sagt es mir“, bittet sie. Der Professor will sie beschützen. Er berührt ihre Stirn mit einer geweihten Hostie. Mina schreit auf! Ein roter Fleck bleibt auf ihrer Haut, wie verbrannt. Sie versteckt ihr Gesicht hinter den Haaren und weint.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was hat sich verändert?",
+   "frage": "Was ist die neue Regel?",
+   "optionen": [
+    {
+     "text": "keine Geheimnisse mehr",
+     "richtig": true
+    },
+    {
+     "text": "nicht mehr reden"
+    },
+    {
+     "text": "nur noch schreiben"
+    }
+   ],
+   "tipps": [
+    "† Das Schweigen hat allen geschadet."
+   ],
+   "notiz": "Jonathan schreibt ganz für sich auf: Wenn Mina ein Vampir werden muss, »dann soll sie nicht allein in dieses unbekannte und schreckliche Land gehen.« So sehr liebt er sie."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was hat sich verändert?",
+   "frage": "Was zeigt der rote Fleck?",
+   "optionen": [
+    {
+     "text": "Der Graf hat Macht über Mina.",
+     "richtig": true
+    },
+    {
+     "text": "Mina hat Fieber."
+    },
+    {
+     "text": "Sie hat sich gestoßen."
+    }
+   ],
+   "tipps": [
+    "† Heilige Dinge tun jetzt auch ihr weh."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was hat sich verändert?",
+   "frage": "Wie kann der Fleck verschwinden?",
+   "optionen": [
+    {
+     "text": "wenn der Graf besiegt ist",
+     "richtig": true
+    },
+    {
+     "text": "mit Seife"
+    },
+    {
+     "text": "nie"
+    }
+   ],
+   "tipps": [
+    "† Darauf hoffen alle."
+   ]
+  }
+ ],
+ "aufloesung": "„Es kommt der Tag, da ist die Stirn wieder rein“, sagte der Professor fest. „So rein wie das Herz, das wir kennen. Bis dahin tragen wir es zusammen.“ Wir knieten uns im Kreis hin und fassten uns an den Händen. Wir versprachen, Mina niemals allein zu lassen, was auch geschieht. Dann nahmen wir unsere Mäntel und gingen los.",
+ "belohnung": {
+  "ep": 240,
+  "perlen": 24,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Hostie",
+  "text": "So heißt das dünne runde Brot, das in der Kirche beim Abendmahl geteilt wird. Für gläubige Christen ist es etwas Heiliges. Darum glaubt Van Helsing, dass das Böse es nicht ertragen kann."
+ },
+ "bildLoesung": "buecher/dracula/bilder/dr08_01b_aufbruch-am-morgen.svg"
+}

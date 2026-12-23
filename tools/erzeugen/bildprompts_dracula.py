@@ -27,6 +27,7 @@ REF_TEXT = {
 NAMEN = [('jonathan', r'\bJonathans?\b'), ('mina', r'\bMinas?\b'), ('graf', r'\bGraf(?:en)?\b'), ('lucy', r'\bLucy\b'), ('seward', r'Doktor Seward'), ('quincey', r'Quincey Morris'), ('arthur', r'\bArthur\b'), ('helsing', r'Van Helsing|der Professor\b'), ('renfield', r'\bRenfield\b'), ('swales', r'\bSwales\b'),
          ('schloss', r'verfallenes Schloss|altes Schloss|Schloss auf'), ('carfax', r'düsteres altes Haus')]
 FIGUREN = {'01_03b': [], '02_03': ['graf'], '03_01': ['lucy', 'seward', 'quincey'], '03_04b': [], '05_03': ['jonathan', 'mina', 'graf'], '05_05': ['helsing'], '05_05b': ['seward', 'quincey', 'arthur', 'helsing'], '06_04b': ['mina'], '08_01b': ['jonathan', 'seward', 'quincey', 'arthur', 'helsing'],
+            **{n: ['helsing', 'mina', 'jonathan', 'seward', 'quincey', 'arthur'] for n in ('06_03', '06_04', '08_01', '09_02b', '09_03', '10_01')}, '07_01': ['renfield', 'seward', 'helsing', 'arthur', 'quincey', 'jonathan'],
             '09_02': ['graf'], '10_05b': ['mina', 'jonathan', 'schloss']}
 SONDER = {
  '01_01b': 'Jonathan is young and slightly amused.', '01_02b': 'The villagers are shown with dignity.', '01_03': 'The coachman is not visible. The wolves sit still.', '01_03b': 'The coachman is tall, his face hidden by hat and beard.', '01_04': 'The Count smiles politely; his mouth is closed.', '01_04b': 'No blood, no attack.',
