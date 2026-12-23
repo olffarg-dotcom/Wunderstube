@@ -70,4 +70,4 @@ T[9, 5] = [('fragen', 'Was ist aus Mariannes Meinungen geworden?', ['† Denk an
   ('brett', '† Jede lernt etwas von der anderen. Edward ist der, der sein Wort hält.')]
 FLAECHEN = {}  # Suchbilder: Tippflächen nach den fertigen Bildern (Rechtecke x0, y0, x1, y1 in %), Muster in je_daten.py
 
-if __name__ == '__main__': bauen('sinn-und-sinnlichkeit', 'Sinn und Sinnlichkeit (Jane Austen)', 'ss', T, 9, FLAECHEN)
+if __name__ == '__main__': bauen('sinn-und-sinnlichkeit', 'Sinn und Sinnlichkeit (Jane Austen)', 'sn', T, 9, FLAECHEN)

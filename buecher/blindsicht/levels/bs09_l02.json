@@ -1,0 +1,85 @@
+{
+ "id": "bs09_l02",
+ "kapitel": 9,
+ "kapitelTitel": "Licht von unten",
+ "level": 2,
+ "titel": "Siebenunddreißig Minuten",
+ "buch": "Blindsicht (Peter Watts)",
+ "bild": "buecher/blindsicht/bilder/bs09_02_siebenunddreissig-minuten.webp",
+ "szene": "„Siebenunddreißig Minuten“, sagt Sarasti. So lange braucht Rorschach, um neue Fallen aufzustellen. Er erklärt es nicht. „Sie können nicht folgen.“ Diesmal kommen wir wie ein Stoßtrupp. Fünfzig Kilometer vor dem Ziel wirft uns das Shuttle ab, und wir stürzen auf einem nackten Gestell in die Tiefe. Wo wir landen, bestimmt der Zufall. Nicht einmal wir selbst wissen es, also kann Rorschach es auch nicht wissen. Cunningham bleibt an Bord, für ihn gibt es keinen Ersatz mehr. Wir sind zu dritt: Bates, Sascha und ich. Wenn einer getroffen wird, dann mit einer Chance von eins zu drei ich.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Wie sieht Sarastis Plan aus?",
+   "frage": "Wie viel Zeit haben sie laut Sarasti?",
+   "optionen": [
+    {
+     "text": "37 Minuten",
+     "richtig": true
+    },
+    {
+     "text": "3 Stunden"
+    },
+    {
+     "text": "73 Minuten"
+    }
+   ],
+   "tipps": [
+    "† Er nennt die Zahl im ersten Satz."
+   ],
+   "notiz": "»Vampirlogik. Von einer offensichtlichen Prämisse zu einem undurchsichtigen Schluss.« Eine Prämisse ist das, wovon man beim Denken ausgeht. »Unser Leben hing davon ab.«"
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Wie sieht Sarastis Plan aus?",
+   "frage": "Warum bestimmt der Zufall den Landeplatz?",
+   "optionen": [
+    {
+     "text": "damit Rorschach keine Falle stellen kann",
+     "richtig": true
+    },
+    {
+     "text": "weil der Pilot krank ist"
+    },
+    {
+     "text": "weil die Karte fehlt"
+    }
+   ],
+   "tipps": [
+    "† Was wir selbst nicht wissen, kann auch Rorschach nicht wissen."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Wie sieht Sarastis Plan aus?",
+   "frage": "Wie viele Menschen fliegen mit?",
+   "optionen": [
+    {
+     "text": "drei",
+     "richtig": true
+    },
+    {
+     "text": "fünf"
+    },
+    {
+     "text": "zwei"
+    }
+   ],
+   "tipps": [
+    "† Bates, Sascha und noch jemand."
+   ]
+  }
+ ],
+ "aufloesung": "Wir schlugen hart auf. Ein Sprengsatz öffnete die Haut, und Bates sprang als Erste. „Bewegung, Leute! Noch dreißig Minuten bis …“ Sie verstummte. Der erste Roboter hatte durch das Loch geschaut und ein Bild geschickt. Bisher war dort unten immer alles schwarz gewesen. Jetzt nicht. Licht von unten.",
+ "belohnung": {
+  "ep": 150,
+  "perlen": 15,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Würfeln als Strategie",
+  "text": "Wer sich nie an ein Muster hält, ist schwer auszurechnen. Elfmeterschützen wissen das. Forscher fanden heraus, dass gute Schützen ihre Ecke fast zufällig wählen."
+ },
+ "bildLoesung": "buecher/blindsicht/bilder/bs09_02b_licht-von-unten.webp"
+}

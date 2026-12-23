@@ -15,6 +15,8 @@ Buecher.verzeichnis([
   { id: 'robinson', titel: 'Robinson Crusoe', autor: 'Daniel Defoe', autorId: 'defoe' },
   { id: 'jane-eyre', titel: 'Jane Eyre', autor: 'Charlotte Brontë', autorId: 'bronte' },
   { id: 'stolz-und-vorurteil', titel: 'Stolz und Vorurteil', autor: 'Jane Austen', autorId: 'austen' },
+  { id: 'auf-zwei-planeten', titel: 'Auf zwei Planeten', autor: 'Kurd Laßwitz', autorId: 'lasswitz' },
+  { id: 'blindsicht', titel: 'Blindsicht', autor: 'Peter Watts', autorId: 'watts' },
   { id: 'sherlock-holmes', titel: 'Sherlock Holmes', autor: 'Arthur Conan Doyle', autorId: 'doyle' },
   { id: 'seewolf', titel: 'Der Seewolf', autor: 'Jack London', autorId: 'london' },
   { id: 'alice', titel: 'Alice im Wunderland', autor: 'Lewis Carroll', autorId: 'carroll' },

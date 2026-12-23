@@ -1,0 +1,92 @@
+{
+ "id": "bs10_l06",
+ "kapitel": 10,
+ "kapitelTitel": "Die Gefangenen",
+ "level": 6,
+ "titel": "Zwischen zwei Blicken",
+ "buch": "Blindsicht (Peter Watts)",
+ "bild": "buecher/blindsicht/bilder/bs10_06_zwischen-zwei-blicken.webp",
+ "szene": "In der Nacht finde ich Cunningham starr vor Angst. „Sie sind blind“, sagt er. „Ich auch. Wir alle.“ Dann erklärt er es mir. Deine Augen stehen nie still. Sie springen ständig von Punkt zu Punkt. Bei jedem Sprung schaltet das Gehirn das Bild kurz ab, und du merkst es nicht. Genau in dieser Lücke bewegt sich der Scrambler! Er spürt durch die Luft, wann deine Nerven feuern. Bevor das Bild wiederkommt, hält er still. Du siehst: nichts. „Und das war nur ein dummes Jungtier“, sagt Cunningham. „Wir haben keine Gefangenen. Wir haben Spione.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Wie wird der Scrambler unsichtbar? Ordne die Schritte.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Dein Auge springt"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Dein Gehirn schaltet das Bild ab"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Der Scrambler bewegt sich"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Er hält still"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Das Bild kommt wieder"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Du hast nichts gemerkt"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 3,
+   "tipps": [
+    "† Er bewegt sich nur, solange dein Bild abgeschaltet ist."
+   ],
+   "notiz": "»Das Sehen ist sowieso größtenteils gelogen«, sagt Cunningham. Die Sprünge der Augen heißen Sakkaden. Jetzt versteht Siri auch, warum er allein nichts sah und zu dritt alle etwas: »Weil die Augen verschiedener Menschen nicht im Gleichtakt flackern«."
+  }
+ ],
+ "aufloesung": "Sarasti hatte es längst gewusst. „Gehirne sind Überlebensmaschinen, keine Wahrheitsdetektoren“, sagte seine Stimme. „Rorschach tut Ihnen nichts an, was Sie sich nicht schon selbst antun.“ Ich glaube, das sollte uns Mut machen. Dann verkündete er, wann Rorschach fertig sei. „Wir haben fünfzehn Tage.“ Keiner fragte, woher er das wusste.",
+ "belohnung": {
+  "ep": 180,
+  "perlen": 18,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Drei Sprünge je Sekunde",
+  "text": "Unsere Augen machen etwa drei Sakkaden in der Sekunde. Zusammengerechnet sind wir jeden Tag über eine Stunde lang blind, ohne es zu bemerken. So einen Trick wie im Buch kennt man aber von keinem Tier."
+ },
+ "bildLoesung": "buecher/blindsicht/bilder/bs10_06b_fuenfzehn-tage.webp"
+}

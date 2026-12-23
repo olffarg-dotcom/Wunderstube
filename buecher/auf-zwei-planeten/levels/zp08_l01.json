@@ -1,0 +1,92 @@
+{
+ "id": "zp08_l01",
+ "kapitel": 8,
+ "kapitelTitel": "Auf dem Mars",
+ "level": 1,
+ "titel": "Landung am Südpol des Mars",
+ "buch": "Auf zwei Planeten (Kurd Laßwitz)",
+ "bild": "buecher/auf-zwei-planeten/bilder/zp08_01_landung-am-suedpol-des-mars.webp",
+ "szene": "Die Reise war schnell wie nie. Unter Isma und Ell liegt eine neue Welt: rote Wüsten, dunkle Wälder, weiße Morgennebel. Über dem Südpol des Mars schwebt ein riesiger Ring, größer als der auf der Erde. Mehr als siebzig Raumschiffe passen hinein! Ihr Schiff sinkt in die Halle. Hinter den Glaswänden stehen Tausende Martier. „Stimmt es, dass Menschen kleine Kinder fressen?“, hat eine Mutter gefragt. Isma zieht den Schleier vor ihr Gesicht. Dann geht sie an Ills Arm durch die Menge bis zum Fallwagen. Auf der Treppe schiebt sie den Schleier zurück und lächelt.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Wie kommt Isma auf den Mars? Ordne die Karten.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Das Raumschiff nähert sich dem Mars"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Es sinkt in den Ring"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Isma zieht den Schleier vor"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Sie geht durch die Menge"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Sie steigt zum Fallwagen hinauf"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Sie zeigt ihr Gesicht"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Den Schleier zieht sie vor, bevor sie unter die Leute geht. Am Ende hat sie genug davon."
+   ],
+   "notiz": "»Es war Sommer am Südpole des Mars«, schreibt Laßwitz. Mit »Sila Nu!« lässt Isma den Mars hochleben. Danach heißt es kurz: »Die Martier waren entzückt.«"
+  }
+ ],
+ "aufloesung": "„Es lebe die Erde!“, riefen die Martier. „Sila Ba!“ Da fasste Isma Mut. „Sila Nu!“, rief sie zurück, so laut und hell, dass sie selbst erschrak. Martier sprechen nämlich leise und tief. Aber alle waren begeistert. So sah also ein Mensch aus! Gar nicht zum Fürchten.",
+ "belohnung": {
+  "ep": 205,
+  "perlen": 20,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Der echte Mars",
+  "text": "Als das Buch entstand, sahen manche Forscher durchs Fernrohr Linien auf dem Mars. Sie dachten an Kanäle! Heute fahren dort Roboter. Sie fanden Staub, Steine und Eis, aber keine Wälder und keine Martier."
+ },
+ "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp08_01b_sila-nu.webp"
+}

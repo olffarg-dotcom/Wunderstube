@@ -1,0 +1,92 @@
+{
+ "id": "zp14_l02",
+ "kapitel": 14,
+ "kapitelTitel": "Weltfrieden",
+ "level": 2,
+ "titel": "Ein kühner Plan",
+ "buch": "Auf zwei Planeten (Kurd Laßwitz)",
+ "bild": "buecher/auf-zwei-planeten/bilder/zp14_02_ein-kuehner-plan.webp",
+ "szene": "Zwei Jahre vergehen. Die neuen Chefs vom Mars sind streng. Sie verlangen immer mehr Geld. Dann verkünden sie ein böses Gesetz: Menschen haben kein Recht auf Freiheit. Doch tief im Urwald von Amerika bauen Ingenieure heimlich eigene Luftschiffe. Sie sehen genauso aus wie die vom Mars! Als die Flotte der Martier losfliegt, um Amerika zu besetzen, fliegen die Menschen in die andere Richtung: zum Nordpol. Dort hält man sie für Freunde. Blitzschnell besetzen sie die Insel. Dann schicken sie ein falsches Telegramm: „Bitte sofort zurückkommen!“ Und der oberste Martier kommt angeflogen.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Wie gelingt der Plan? Ordne die Karten.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Ingenieure bauen heimlich Luftschiffe"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Die Flotte der Martier fliegt nach Amerika"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Die Menschen fliegen zum Nordpol"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Sie besetzen die Insel"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Sie schicken ein falsches Telegramm"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Der oberste Martier wird gefangen"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 1,
+   "tipps": [
+    "† Ohne Luftschiffe geht nichts. Das falsche Telegramm lockt den obersten Martier an."
+   ],
+   "notiz": "»Großer Sieg! Die Außenstation ist erobert«, meldet der General. Im Menschenbund hatten alle Völker mitgeholfen: »damit die Erde den Menschen gehöre!«"
+  }
+ ],
+ "aufloesung": "Es war ein harter Kampf, und viele kehrten nicht heim. Aber am Ende gehörten beide Pole den Menschen. Kein Martier auf der Erde konnte mehr nach Hause oder Hilfe holen. In allen Städten läuteten die Glocken.† Zum ersten Mal seit drei Jahren waren die Menschen wieder frei.",
+ "belohnung": {
+  "ep": 320,
+  "perlen": 32,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Das Trojanische Pferd",
+  "text": "Den Trick gibt es schon in einer uralten Sage. Griechische Krieger versteckten sich in einem riesigen Holzpferd. Die Trojaner zogen es selbst in ihre Stadt! Ein Computerprogramm, das nur so tut, als sei es nett, heißt heute „Trojaner“."
+ },
+ "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp14_02b_die-insel-gehoert-uns.webp"
+}

@@ -1,0 +1,85 @@
+{
+ "id": "bs11_l02",
+ "kapitel": 11,
+ "kapitelTitel": "Stell dir vor, du bist ein Scrambler",
+ "level": 2,
+ "titel": "Hören Sie zu",
+ "buch": "Blindsicht (Peter Watts)",
+ "bild": "buecher/blindsicht/bilder/bs11_02_hoeren-sie-zu.webp",
+ "szene": "„Sie sind als offizieller Beobachter hier“, sagt Sarasti. An der Wand schweben Streck und Klemm, krank und zerzaust. Er lässt die Folter noch einmal laufen. Sie lösen ihre Aufgaben, schneller als früher. Dann mischt er Sauerstoff in ihre Luft. Für sie ist das Gift. Trotzdem rechnen sie genauso gut weiter. Ich sage nichts. Ich beobachte ja nur. Da greift er mich an. Eine Klinge fährt mir durch die Hand. Ich schreie und fliehe. „Der Schmerz lenkt Sie ab“, sagt er und kommt mir nach. „So viel mehr Bewusstsein, so viel weniger Wahrnehmung. Hören Sie zu, Keeton? Ein einziges Mal: Verstehen Sie etwas!“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was will Sarasti zeigen?",
+   "frage": "Was tun die Gefangenen trotz des Giftes?",
+   "optionen": [
+    {
+     "text": "Sie rechnen genauso gut weiter.",
+     "richtig": true
+    },
+    {
+     "text": "Sie greifen Sarasti an."
+    },
+    {
+     "text": "Sie hören sofort auf."
+    }
+   ],
+   "tipps": [
+    "† Ihre Leistung ändert sich nicht."
+   ],
+   "notiz": "»Ein Automat könnte es besser«, sagt Sarasti, und leise: »*Die* könnten es besser«. Er meint die Gefangenen. Siri denkt in diesem Augenblick nur: Er ist wahnsinnig."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was will Sarasti zeigen?",
+   "frage": "Was macht der Schmerz mit Siri, sagt Sarasti?",
+   "optionen": [
+    {
+     "text": "Er lenkt ihn ab.",
+     "richtig": true
+    },
+    {
+     "text": "Er macht ihn klüger."
+    },
+    {
+     "text": "Er macht ihn stark."
+    }
+   ],
+   "tipps": [
+    "† Siri kann an nichts anderes mehr denken."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was will Sarasti zeigen?",
+   "frage": "Was verlangt Sarasti von Siri?",
+   "optionen": [
+    {
+     "text": "Er soll zuhören und verstehen.",
+     "richtig": true
+    },
+    {
+     "text": "Er soll kämpfen."
+    },
+    {
+     "text": "Er soll Bates holen."
+    }
+   ],
+   "tipps": [
+    "† „Hören Sie zu, Keeton?“"
+   ]
+  }
+ ],
+ "aufloesung": "Susan schrie, das sei nicht der Plan gewesen. Bates warf sich dazwischen, er schob sie einfach weg. Dann zerbrach etwas in mir. All meine Muster waren fort. Ich hörte nur noch eine Stimme. Ich kann dir nicht sagen, was sie gesagt hat. Ich kann dir nur sagen, was ich gehört habe.",
+ "belohnung": {
+  "ep": 180,
+  "perlen": 18,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Erst zucken, dann spüren",
+  "text": "Wer auf etwas Heißes fasst, zieht die Hand weg, bevor es wehtut. Den Befehl dazu gibt das Rückenmark, nicht das Gehirn. Das spart Zeit. Der Schmerz kommt erst danach im Kopf an."
+ },
+ "bildLoesung": "buecher/blindsicht/bilder/bs11_02b_eine-stimme.webp"
+}

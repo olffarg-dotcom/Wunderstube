@@ -1,0 +1,85 @@
+{
+ "id": "sn04_l01",
+ "kapitel": 4,
+ "kapitelTitel": "Besuch in Barton",
+ "level": 1,
+ "titel": "Ein Reiter!",
+ "buch": "Sinn und Sinnlichkeit (Jane Austen)",
+ "bild": "buecher/sinn-und-sinnlichkeit/bilder/sn04_01_ein-reiter.svg",
+ "szene": "Marianne geht mit Elinor spazieren. Da kommt ein Reiter den Weg entlang! „Das ist er! Das ist Willoughby!“, ruft Marianne und rennt los. „Nein“, sagt Elinor, „der hier ist nicht so groß.“ Marianne bleibt stehen. Es ist Edward! Zum ersten Mal freut sie sich, dass jemand nicht Willoughby ist. Ihrer Schwester gönnt sie es von Herzen. Aber Edward ist seltsam. Er redet wenig, wird rot und schaut an Elinor vorbei. „Wie sieht es in Norland aus?“, fragt Marianne. „Wie immer im Herbst“, sagt er.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was stimmt nicht mit Edward?",
+   "frage": "Wen erwartet Marianne?",
+   "optionen": [
+    {
+     "text": "Willoughby",
+     "richtig": true
+    },
+    {
+     "text": "Edward"
+    },
+    {
+     "text": "Sir John"
+    }
+   ],
+   "tipps": [
+    "† Sie rennt sofort los."
+   ],
+   "notiz": "»Nicht jeder hat deine Leidenschaft für welkes Laub«, sagt Elinor zu Marianne. So können die beiden Schwestern sein: völlig verschieden und trotzdem gute Freundinnen."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was stimmt nicht mit Edward?",
+   "frage": "Wie ist Edward heute?",
+   "optionen": [
+    {
+     "text": "still und verlegen",
+     "richtig": true
+    },
+    {
+     "text": "fröhlich"
+    },
+    {
+     "text": "wütend"
+    }
+   ],
+   "tipps": [
+    "† Er wird rot und redet wenig."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was stimmt nicht mit Edward?",
+   "frage": "Was denkt Elinor wohl?",
+   "optionen": [
+    {
+     "text": "Er ist anders als früher.",
+     "richtig": true
+    },
+    {
+     "text": "Er ist krank."
+    },
+    {
+     "text": "Er hat Hunger."
+    }
+   ],
+   "tipps": [
+    "† Früher haben sie so viel geredet."
+   ]
+  }
+ ],
+ "aufloesung": "„Oh, die Blätter von Norland!“, schwärmte Marianne. „Wie herrlich sie im Wind tanzten! Jetzt fegt man sie einfach weg.“ Edward fand Matsch auf dem Weg wichtiger als den schönen Blick ins Tal. Da musste sogar Marianne lachen. Doch Elinor war traurig. Erst schaute er sie lieb an, dann wieder kalt. Warum nur?",
+ "belohnung": {
+  "ep": 160,
+  "perlen": 16,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Warum fallen die Blätter?",
+  "text": "Im Winter kann der Baum aus dem gefrorenen Boden kaum Wasser holen. Über die Blätter würde er zu viel davon verlieren. Also wirft er sie ab. Vorher holt er das Grün heraus, dann sieht man Gelb und Rot."
+ },
+ "bildLoesung": "buecher/sinn-und-sinnlichkeit/bilder/sn04_01b_welkes-laub.svg"
+}

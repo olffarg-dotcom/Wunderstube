@@ -1,0 +1,107 @@
+{
+ "id": "zp12_l04",
+ "kapitel": 12,
+ "kapitelTitel": "Flucht aus Bozen",
+ "level": 4,
+ "titel": "Über den Gantkofel",
+ "buch": "Auf zwei Planeten (Kurd Laßwitz)",
+ "bild": "buecher/auf-zwei-planeten/bilder/zp12_04_ueber-den-gantkofel.webp",
+ "szene": "Der Wagen rumpelt durch die Nacht. Hinter ihnen leuchtet eine Laterne auf. Ein Riese auf dem Dreirad verfolgt sie! Saltner springt ab und versteckt sich hinter einem Baum. Mit der Marswaffe, die er noch hat, zielt er auf die dünnen Stützen des Glockenhelms. Knacks! Der Helm fällt herunter, und der Riese sackt unter der Erdschwere zusammen. Verletzt ist er nicht. Weiter! In Andrian warten der Bergführer Palaoro und zwei Maultiere. Um drei Uhr brechen sie auf, den steilen Berg hinauf. Rechts die Felswand, links der Abgrund. Oben ist die Grenze.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Führe die Maultiere über den Gantkofel. Oben hat Oß nichts mehr zu sagen.",
+   "breite": 7,
+   "hoehe": 10,
+   "wegpunkte": [
+    {
+     "x": 6,
+     "y": 6,
+     "name": "Bozen"
+    },
+    {
+     "x": 5,
+     "y": 8,
+     "name": "Landstraße"
+    },
+    {
+     "x": 3,
+     "y": 7,
+     "name": "Andrian"
+    },
+    {
+     "x": 1,
+     "y": 6,
+     "name": "Waldweg"
+    },
+    {
+     "x": 2,
+     "y": 3,
+     "name": "Felswand"
+    },
+    {
+     "x": 4,
+     "y": 0,
+     "name": "Bergrücken"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 3,
+     "y": 4,
+     "kurz": "A",
+     "name": "Abgrund†"
+    },
+    {
+     "x": 3,
+     "y": 3,
+     "kurz": "A",
+     "name": "Abgrund†"
+    },
+    {
+     "x": 3,
+     "y": 2,
+     "kurz": "A",
+     "name": "Abgrund†"
+    },
+    {
+     "x": 4,
+     "y": 7,
+     "kurz": "V",
+     "name": "Straße mit den Verfolgern†"
+    },
+    {
+     "x": 4,
+     "y": 6,
+     "kurz": "V",
+     "name": "Straße mit den Verfolgern†"
+    },
+    {
+     "x": 5,
+     "y": 6,
+     "kurz": "V",
+     "name": "Straße mit den Verfolgern†"
+    }
+   ],
+   "zuglimitPuffer": 3,
+   "rasterHinweis": "† Lage frei gezeichnet",
+   "tipps": [
+    "† Unten herum kommst du nach Andrian. Am Abgrund geht es links vorbei."
+   ],
+   "minZuege": 18,
+   "notiz": "Palaoro gibt dem Ortsvorsteher das Telegramm mit dem Haftbefehl erst, als alle fort sind. Der brummt nur: »Das hätte halt nachher schon vorher kommen gesollt.«"
+  }
+ ],
+ "aufloesung": "Die Sonne ging auf und machte die Berge golden. Vier Stunden stiegen sie, dann standen sie oben. „Jetzt sind wir frei!“, rief Saltner. In einem versteckten Tal lag eine kleine Hütte an einem Bach. Dort wollten sie bleiben, bis wieder Recht herrschte. „Wo könnte es schöner sein?“, sagte die Mutter.",
+ "belohnung": {
+  "ep": 295,
+  "perlen": 29,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Der Gantkofel",
+  "text": "Den Berg gibt es wirklich! Er steht bei Bozen in Südtirol und ist 1866 Meter hoch. Zur Etsch hin fällt er steil ab wie eine Wand. Laßwitz kannte sich mit Landkarten gut aus."
+ },
+ "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp12_04b_die-huette.webp"
+}

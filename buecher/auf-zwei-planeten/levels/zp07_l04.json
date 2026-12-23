@@ -1,0 +1,85 @@
+{
+ "id": "zp07_l04",
+ "kapitel": 7,
+ "kapitelTitel": "Luftschiff gegen Kanonenboot",
+ "level": 4,
+ "titel": "Kein Rückweg",
+ "buch": "Auf zwei Planeten (Kurd Laßwitz)",
+ "bild": "buecher/auf-zwei-planeten/bilder/zp07_04_kein-rueckweg.webp",
+ "szene": "Endlich weiter zum Pol! Da klopft es hart gegen die Flügel. Die Engländer schießen ihnen nach, und eine Kugel trifft den Apparat, der das Schiff leicht macht. Schief und langsam humpelt es bis zur Insel. Isma wartet einen ganzen Tag. Dann kommt Ell mit ernstem Gesicht. „Das Luftschiff ist kaputt. Reparieren kann man es nur auf dem Mars.“ „Und Hugo?“, fragt Isma. „Wir können ihn jetzt nicht suchen. Und zurück nach Friedau können wir auch nicht mehr, nicht in diesem Jahr.“ Bald wird es am Pol für Monate dunkel. Alle müssen fort.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Wie geht es weiter?",
+   "frage": "Warum fliegt das Luftschiff nicht mehr?",
+   "optionen": [
+    {
+     "text": "Eine Kugel hat es getroffen.",
+     "richtig": true
+    },
+    {
+     "text": "Es ist festgefroren."
+    },
+    {
+     "text": "Jemand hat es gestohlen."
+    }
+   ],
+   "tipps": [
+    "† Im Kampf wurde geschossen."
+   ],
+   "notiz": "»Ich habe das Geschick herausgefordert. Ich muß es tragen«, sagt Isma. Damit endet das Erste Buch von „Auf zwei Planeten“. Das zweite beginnt auf dem Mars."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Wie geht es weiter?",
+   "frage": "Wo kann man es reparieren?",
+   "optionen": [
+    {
+     "text": "nur auf dem Mars",
+     "richtig": true
+    },
+    {
+     "text": "in Berlin"
+    },
+    {
+     "text": "in Ells Sternwarte"
+    }
+   ],
+   "tipps": [
+    "† Dort ist Ill zu Hause."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Wie geht es weiter?",
+   "frage": "Warum müssen alle die Insel verlassen?",
+   "optionen": [
+    {
+     "text": "Der dunkle Polarwinter kommt.",
+     "richtig": true
+    },
+    {
+     "text": "Die Insel geht unter."
+    },
+    {
+     "text": "Das Essen schmeckt nicht."
+    }
+   ],
+   "tipps": [
+    "† Bald geht am Pol die Sonne unter."
+   ]
+  }
+ ],
+ "aufloesung": "Isma weinte. Wäre sie nur nicht so stur gewesen! Dann stand sie auf und gab Ell beide Hände. „Ich wollte es so“, sagte sie. „Jetzt muss ich es auch schaffen.“ Es blieb nur ein Weg. „Zum Mars!“, flüsterte sie. Im Frühjahr, versprach Ell, kommen wir mit neuen Luftschiffen zurück. Und dann finden wir ihn.",
+ "belohnung": {
+  "ep": 230,
+  "perlen": 23,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Polarnacht",
+  "text": "Am Nordpol gibt es im Jahr nur einen Sonnenaufgang, im März, und einen Sonnenuntergang, im September. Dazwischen liegt ein halbes Jahr Tag und ein halbes Jahr Nacht."
+ },
+ "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp07_04b_zum-mars.webp"
+}

@@ -1,0 +1,107 @@
+{
+ "id": "zp06_l05",
+ "kapitel": 6,
+ "kapitelTitel": "Die Sternwarte in Friedau",
+ "level": 5,
+ "titel": "Botschaft auf einem Lichtstrahl",
+ "buch": "Auf zwei Planeten (Kurd Laßwitz)",
+ "bild": "buecher/auf-zwei-planeten/bilder/zp06_05_botschaft-auf-einem-lichtstrahl.webp",
+ "szene": "Es ist zwei Uhr nachts. Ell wacht auf, denn die Sonne scheint in sein Zimmer. Die Sonne, mitten in der Nacht? Schon ist sie weg. Dann wandert ein heller Fleck über die Felder. Ell begreift: Hoch über dem Nordpol dreht jemand einen riesigen Spiegel! Die Martier suchen Ills Luftschiff mit einem Lichtstrahl. Der Fleck gleitet am Fluss† entlang, über die Dächer, den Hügel hinauf in den Garten. Da, jetzt hat er das Schiff gefunden! Und auf diesem Strahl kann Ill sogar telefonieren. Es ist etwas Schlimmes passiert.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Führe den Lichtstrahl zu Ills Luftschiff. Um die dunklen Wälder musst du außen herum.",
+   "breite": 7,
+   "hoehe": 10,
+   "wegpunkte": [
+    {
+     "x": 0,
+     "y": 8,
+     "name": "Felder"
+    },
+    {
+     "x": 2,
+     "y": 9,
+     "name": "Fluss†"
+    },
+    {
+     "x": 5,
+     "y": 8,
+     "name": "Dächer von Friedau"
+    },
+    {
+     "x": 6,
+     "y": 5,
+     "name": "Hügel"
+    },
+    {
+     "x": 2,
+     "y": 3,
+     "name": "Kuppel der Sternwarte"
+    },
+    {
+     "x": 4,
+     "y": 0,
+     "name": "Luftschiff"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 3,
+     "y": 8,
+     "kurz": "W",
+     "name": "Dichter Wald†"
+    },
+    {
+     "x": 3,
+     "y": 7,
+     "kurz": "W",
+     "name": "Dichter Wald†"
+    },
+    {
+     "x": 3,
+     "y": 6,
+     "kurz": "W",
+     "name": "Dichter Wald†"
+    },
+    {
+     "x": 3,
+     "y": 5,
+     "kurz": "D",
+     "name": "Dunkler Wald†"
+    },
+    {
+     "x": 3,
+     "y": 4,
+     "kurz": "D",
+     "name": "Dunkler Wald†"
+    },
+    {
+     "x": 3,
+     "y": 3,
+     "kurz": "D",
+     "name": "Dunkler Wald†"
+    }
+   ],
+   "zuglimitPuffer": 4,
+   "rasterHinweis": "† Lage frei gezeichnet",
+   "tipps": [
+    "† Der erste Wald lässt sich unten umgehen, der zweite oben."
+   ],
+   "minZuege": 26,
+   "notiz": "Ill spricht »vermittels der Strahlen« mit der Station über dem Pol. Beim Kofferpacken sagt Isma noch: »Es ist ja nur eine kurze Reise«. Sie irrt sich gewaltig."
+  }
+ ],
+ "aufloesung": "„Wir müssen sofort los“, sagte Ill. „Ein Kriegsschiff hat zwei von uns gefangen!“ Ell weckte Isma. Sie legte einen Zettel auf den Tisch und schlich aus dem Haus. Nur ein müder Nachtwächter sah ihnen nach. Im ersten Morgengrauen stieg das Luftschiff auf und flog nach Norden, so schnell es konnte.",
+ "belohnung": {
+  "ep": 205,
+  "perlen": 20,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Telefonieren mit Licht",
+  "text": "Alexander Graham Bell, einer der Erfinder des Telefons, übertrug schon 1880 eine Stimme auf einem Lichtstrahl. Heute saust das Internet als Licht durch dünne Fasern aus Glas."
+ },
+ "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp06_05b_heimlicher-aufbruch.webp"
+}

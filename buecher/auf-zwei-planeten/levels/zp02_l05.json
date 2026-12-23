@@ -1,0 +1,85 @@
+{
+ "id": "zp02_l05",
+ "kapitel": 2,
+ "kapitelTitel": "Die Insel der Martier",
+ "level": 5,
+ "titel": "Das kleine Wörterbuch",
+ "buch": "Auf zwei Planeten (Kurd Laßwitz)",
+ "bild": "buecher/auf-zwei-planeten/bilder/zp02_05_das-kleine-woerterbuch.webp",
+ "szene": "Die Martier haben einen Teil ihrer Sachen gerettet. Saltner räumt auf. Da liegt ja das Futteral, das Grunthe aus dem Ballon geworfen hat! Zwei Flaschen von Ismas Champagner sind sogar noch heil. Und ganz unten steckt ein Päckchen. Drinnen ist ein kleines Buch. „Frau Isma wird uns doch kein Fotoalbum mitgegeben haben?“ Er schlägt es auf. Sein Mund bleibt offen stehen. Es ist ein Wörterbuch: links Deutsch, rechts die Sprache der Martier! Wie kann es so etwas geben? Grunthe greift danach und wirft nur einen Blick hinein. „Das ist Ells Handschrift“, sagt er leise.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was hat es mit dem kleinen Buch auf sich?",
+   "frage": "Wo steckt das kleine Buch?",
+   "optionen": [
+    {
+     "text": "im Futteral der Champagnerflaschen",
+     "richtig": true
+    },
+    {
+     "text": "in Saltners Stiefel"
+    },
+    {
+     "text": "unter dem Bett"
+    }
+   ],
+   "tipps": [
+    "† Darin lagen die Champagnerflaschen."
+   ],
+   "notiz": "»Das ist die Handschrift von Ell«, sagt Grunthe. Saltner fragt: »wie kann ein deutsch-martisches Wörterbuch hierherkommen«? Auf dem Futteral stand: »Am Pol zu öffnen.« So war das Buch wohl als Überraschung für den Nordpol gedacht."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was hat es mit dem kleinen Buch auf sich?",
+   "frage": "Welche Sprachen stehen darin?",
+   "optionen": [
+    {
+     "text": "Deutsch und Martisch",
+     "richtig": true
+    },
+    {
+     "text": "Englisch und Latein"
+    },
+    {
+     "text": "Französisch und Deutsch"
+    }
+   ],
+   "tipps": [
+    "† Eine Sprache kennst du. Die andere spricht La."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was hat es mit dem kleinen Buch auf sich?",
+   "frage": "Wer hat es geschrieben?",
+   "optionen": [
+    {
+     "text": "Ell",
+     "richtig": true
+    },
+    {
+     "text": "Isma"
+    },
+    {
+     "text": "Doktor Hil"
+    }
+   ],
+   "tipps": [
+    "† Er ist Torms Freund und hat die Reise bezahlt."
+   ]
+  }
+ ],
+ "aufloesung": "Wie war Ell an die Wörter gekommen? Und warum hatte er ihnen nichts davon gesagt? Grunthe machte die Augen zu und grübelte. Er fand keine Antwort. Saltner lernte schon fleißig. Da lachte jemand nebenan. Die Martier kamen zu Besuch, und diesmal konnte er sie begrüßen.",
+ "belohnung": {
+  "ep": 135,
+  "perlen": 13,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Wörter der Martier",
+  "text": "Laßwitz erfand einen kleinen Wortschatz: Nu ist der Mars, Ba die Erde, ein Nume ein Martier, ein Bat ein Mensch, zwei sind Bate. Und „Ko bate“ heißt „Arme Menschen“. Das sagte Ell gern, wenn ihn niemand verstand."
+ },
+ "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp02_05b_besuch-kommt.webp"
+}

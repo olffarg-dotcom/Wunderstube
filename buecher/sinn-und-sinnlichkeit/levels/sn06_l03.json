@@ -1,0 +1,85 @@
+{
+ "id": "sn06_l03",
+ "kapitel": 6,
+ "kapitelTitel": "Vornehme Leute",
+ "level": 3,
+ "titel": "Drei in einem Zimmer",
+ "buch": "Sinn und Sinnlichkeit (Jane Austen)",
+ "bild": "buecher/sinn-und-sinnlichkeit/bilder/sn06_03_drei-in-einem-zimmer.svg",
+ "szene": "Lucy ist da und gibt an. „Haben Sie gesehen, wie freundlich Mrs. Ferrars zu mir war?“ Da geht die Tür auf. „Mr. Ferrars!“, ruft der Diener. Edward! Er sieht Elinor. Er sieht Lucy. Beide zusammen! Er wird rot und würde am liebsten wieder gehen. Keiner sagt ein Wort. Elinor muss retten, was zu retten ist. Da kommt Marianne herein und läuft fröhlich auf Edward zu. Sie weiß ja von nichts! „Wie schön! Elinor hat dich so vermisst!“ Oh nein.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was für ein Durcheinander!",
+   "frage": "Warum will Edward am liebsten gehen?",
+   "optionen": [
+    {
+     "text": "Elinor und Lucy sind beide da.",
+     "richtig": true
+    },
+    {
+     "text": "Er ist müde."
+    },
+    {
+     "text": "Er hat Zahnweh."
+    }
+   ],
+   "tipps": [
+    "† Eine liebt er, der anderen gehört sein Versprechen."
+   ],
+   "notiz": "»Sie sahen alle überaus dumm drein«, schreibt Jane Austen über diesen Augenblick. Drei Leute, ein Geheimnis und niemand weiß, wohin mit den Händen."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was für ein Durcheinander!",
+   "frage": "Warum macht Marianne alles schlimmer?",
+   "optionen": [
+    {
+     "text": "Sie kennt das Geheimnis nicht.",
+     "richtig": true
+    },
+    {
+     "text": "Sie mag Lucy."
+    },
+    {
+     "text": "Sie ist böse."
+    }
+   ],
+   "tipps": [
+    "† Elinor durfte ihr nichts sagen."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was für ein Durcheinander!",
+   "frage": "Wer bleibt am ruhigsten?",
+   "optionen": [
+    {
+     "text": "Elinor",
+     "richtig": true
+    },
+    {
+     "text": "Edward"
+    },
+    {
+     "text": "Marianne"
+    }
+   ],
+   "tipps": [
+    "† Sie fragt freundlich nach seiner Reise."
+   ]
+  }
+ ],
+ "aufloesung": "„Warum bist du nicht früher gekommen?“, fragte Marianne. „Ich hatte etwas vor“, stammelte Edward. „Männer halten wohl kein Versprechen, wenn sie keine Lust haben“, sagte Lucy spitz. „Edward schon!“, rief Marianne. „Er hält immer Wort, auch wenn es ihm schwerfällt!“ Damit traf sie es besser, als sie ahnte. Edward ging sehr schnell.",
+ "belohnung": {
+  "ep": 200,
+  "perlen": 20,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Peinliche Momente",
+  "text": "Warum werden wir rot? Bei Aufregung weiten sich die Adern im Gesicht, und mehr Blut fließt hindurch. Steuern kann man das nicht. Übrigens: Wer rot wird, wirkt auf andere sympathischer und ehrlicher!"
+ },
+ "bildLoesung": "buecher/sinn-und-sinnlichkeit/bilder/sn06_03b_edward-flieht.svg"
+}

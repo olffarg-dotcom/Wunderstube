@@ -1,0 +1,85 @@
+{
+ "id": "bs06_l02",
+ "kapitel": 6,
+ "kapitelTitel": "Vor dem Einstieg",
+ "level": 2,
+ "titel": "Die Grunts",
+ "buch": "Blindsicht (Peter Watts)",
+ "bild": "buecher/blindsicht/bilder/bs06_02_die-grunts.webp",
+ "szene": "Ich treffe Amanda Bates vor der Fab. Das Schiff baut für sie Kampfroboter, immer zwei auf einmal: gepanzert, eiförmig, voller Werkzeuge und Waffen. Sie nennt sie Grunts und prüft jeden mit eigenen Augen. „Könnten sie auch ohne dich kämpfen?“, frage ich. „Sogar schneller“, sagt sie. „Ich bin nur die Sicherung.“ Wozu dann so viele? „Wir begehen einen Einbruch, Siri. Da lässt man das eigene Haus nicht unbewacht.“ Sie ist höflich, aber ich lese sie. Sie glaubt, dass Sarasti nicht auf Rat hört und seine Leute nicht achtet. Und dass ich hier bin, weil man ihr nicht traut.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was erzählt Bates über die Grunts?",
+   "frage": "Was sind Grunts?",
+   "optionen": [
+    {
+     "text": "Kampfroboter",
+     "richtig": true
+    },
+    {
+     "text": "Ersatzleute aus den Särgen"
+    },
+    {
+     "text": "Raumanzüge"
+    }
+   ],
+   "tipps": [
+    "† Sie sind gepanzert und eiförmig."
+   ],
+   "notiz": "»Die neugeborenen Tötungsmaschinen klickten mich an. Sie rochen wie neue Autos.« Über Sarasti sagt Bates laut nur: »Könnte vielleicht etwas mehr Zeit mit der Truppe verbringen.« Vampire versteckten sich schon immer. Sie schliefen Jahrzehnte, bis die Menschen vergaßen, dass sie Beute waren."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was erzählt Bates über die Grunts?",
+   "frage": "Was würde ohne Bates geschehen?",
+   "optionen": [
+    {
+     "text": "Sie wären schneller.",
+     "richtig": true
+    },
+    {
+     "text": "Sie würden stehen bleiben."
+    },
+    {
+     "text": "Sie würden zerfallen."
+    }
+   ],
+   "tipps": [
+    "† Lies, was sie dazu sagt: „Ich bin nur die Sicherung.“"
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was erzählt Bates über die Grunts?",
+   "frage": "Warum baut Bates so viele?",
+   "optionen": [
+    {
+     "text": "um das eigene Schiff zu bewachen",
+     "richtig": true
+    },
+    {
+     "text": "um Rorschach zu sprengen"
+    },
+    {
+     "text": "um Sarasti zu ersetzen"
+    }
+   ],
+   "tipps": [
+    "† Wer einbricht, soll auch an sein Zuhause denken."
+   ]
+  }
+ ],
+ "aufloesung": "„Das Naheliegende hast du übersehen“, rief sie, schon am Ende des Gangs. Warum sollte uns etwas angreifen, das nichts von uns will? Ich las ihr die Antwort vom Gesicht ab: Wenn es gar nicht angreift. Wenn es sich verteidigt.",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 12,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Roboter mit Aufsicht",
+  "text": "Schon heute wird gestritten, ob eine Maschine allein über einen Schuss entscheiden darf. Viele Staaten fordern, dass immer ein Mensch das letzte Wort hat. Bates ist im Buch genau dieser Mensch."
+ },
+ "bildLoesung": "buecher/blindsicht/bilder/bs06_02b_wenn-es-sich-verteidigt.webp"
+}

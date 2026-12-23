@@ -1,0 +1,113 @@
+{
+ "id": "bs02_l02",
+ "kapitel": 2,
+ "kapitelTitel": "Der Tag der Feuerfliegen",
+ "level": 2,
+ "titel": "Die Lichter",
+ "buch": "Blindsicht (Peter Watts)",
+ "bild": "buecher/blindsicht/bilder/bs02_02_die-lichter.webp",
+ "szene": "Wir treten auf die Straße, mein Vater mit seinem Inhalator in der Hand. Ringsum bleiben die Leute stehen und starren nach oben. Zwischen den Türmen ist ein Streifen Himmel zu sehen, und dort fallen die Sterne! Sie bilden ein Gitter aus hellen Punkten mit leuchtenden Schweifen, als läge die ganze Erde in einem Netz. Es ist schön und grauenerregend. Nur eine geht einfach weiter: eine Vampirin, einen Kopf größer als alle anderen, mit Augen, die gelb leuchten wie bei einer Katze. Sie blickt kurz hinauf, dann ist es ihr gleichgültig. Über der Straße schweben Wachdrohnen.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Finde fünf Dinge auf der Straße.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "Gitter aus Lichtern",
+     "x": 54.5,
+     "y": 10.0,
+     "r": 16.5,
+     "flaechen": [
+      {
+       "x": 38,
+       "y": 0,
+       "w": 33,
+       "h": 20
+      }
+     ]
+    },
+    {
+     "id": "z2",
+     "name": "Vampirin",
+     "x": 79.5,
+     "y": 68.0,
+     "r": 10.5,
+     "flaechen": [
+      {
+       "x": 69,
+       "y": 45,
+       "w": 21,
+       "h": 46
+      }
+     ]
+    },
+    {
+     "id": "z3",
+     "name": "Inhalator des Vaters",
+     "x": 52.5,
+     "y": 55.0,
+     "r": 5.5,
+     "flaechen": [
+      {
+       "x": 47,
+       "y": 50,
+       "w": 11,
+       "h": 10
+      }
+     ]
+    },
+    {
+     "id": "z4",
+     "name": "Wachdrohne",
+     "x": 64.5,
+     "y": 35.0,
+     "r": 10.5,
+     "flaechen": [
+      {
+       "x": 54,
+       "y": 29,
+       "w": 21,
+       "h": 12
+      }
+     ]
+    },
+    {
+     "id": "z5",
+     "name": "Jemand mit offenem Mund",
+     "x": 63.0,
+     "y": 59.5,
+     "r": 5.0,
+     "flaechen": [
+      {
+       "x": 58,
+       "y": 53,
+       "w": 10,
+       "h": 13
+      }
+     ]
+    }
+   ],
+   "stoerer": [],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Hier ist nichts Gesuchtes.",
+   "tipps": [
+    "† Schau am Himmel, in der Luft und unter den Leuten."
+   ],
+   "notiz": "»Es war 10.35 Uhr Greenwicher Zeit am 13. Februar 2082.« Alle suchten jemanden, an dem sie sich festhalten konnten. Siri merkte, dass er niemanden hatte. Seine Freundin Chelsea war fort und sein Freund Pag auch."
+  }
+ ],
+ "aufloesung": "Es waren 65.536 Sonden. Sie verglühten alle im selben Augenblick und schrien dabei auf jedem Funkkanal. Man nannte sie die Feuerfliegen. Jemand hatte die ganze Erde fotografiert. Wer, und warum? Das wusste keiner. Mein Vater verschwand noch am selben Abend†, wie immer in Krisen.",
+ "belohnung": {
+  "ep": 110,
+  "perlen": 11,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Warum 65.536?",
+  "text": "Die Zahl ist zwei, sechzehnmal mit sich selbst malgenommen. Wer mit Computern arbeitet, erkennt sie sofort. Auf einem Gitter um die ganze Erde blieb kaum ein Fleck unbeobachtet. Rechnung"
+ },
+ "bildLoesung": "buecher/blindsicht/bilder/bs02_02b_rostrote-wolken.webp"
+}

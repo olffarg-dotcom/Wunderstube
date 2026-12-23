@@ -1,0 +1,97 @@
+{
+ "id": "bs07_l01",
+ "kapitel": 7,
+ "kapitelTitel": "Hier spukt es",
+ "level": 1,
+ "titel": "Hinunter mit der Scylla",
+ "buch": "Blindsicht (Peter Watts)",
+ "bild": "buecher/blindsicht/bilder/bs07_01_hinunter-mit-der-scylla.webp",
+ "szene": "Sarasti bleibt auf dem Schiff. Wir anderen zwängen uns in das Shuttle *Scylla*, in Anzügen so dick wie bei alten Tiefseetauchern. Fenster gibt es nicht. Ich spüre nur, wie Rorschach näher kommt, ein verbrannter Wald aus Stacheln, und zwischen seinen Ästen zucken Blitze. Aus manchen Spalten schießt tödliche Strahlung. Dorthin dürfen wir auf keinen Fall. Unser Weg führt zum Zelt, das Jack auf die Haut geklebt hat. Dort docken wir an. Bates geht als Erste durch das Loch hinunter. „Ein bisschen … merkwürdig“, sagt sie langsam. „Kommt runter. Die Uhr tickt.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Bringe die Scylla ans Ziel.",
+   "breite": 7,
+   "hoehe": 10,
+   "wegpunkte": [
+    {
+     "x": 5,
+     "y": 0,
+     "name": "Abflug von der Theseus"
+    },
+    {
+     "x": 2,
+     "y": 4,
+     "name": "Jacks Zelt"
+    },
+    {
+     "x": 2,
+     "y": 6,
+     "name": "Andocken"
+    },
+    {
+     "x": 4,
+     "y": 9,
+     "name": "Durch das Loch"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 3,
+     "y": 2,
+     "kurz": "B",
+     "name": "Blitze"
+    },
+    {
+     "x": 4,
+     "y": 2,
+     "kurz": "B",
+     "name": "Blitze"
+    },
+    {
+     "x": 5,
+     "y": 2,
+     "kurz": "B",
+     "name": "Blitze"
+    },
+    {
+     "x": 3,
+     "y": 7,
+     "kurz": "S",
+     "name": "Strahlende Spalte"
+    },
+    {
+     "x": 4,
+     "y": 7,
+     "kurz": "S",
+     "name": "Strahlende Spalte"
+    },
+    {
+     "x": 5,
+     "y": 7,
+     "kurz": "S",
+     "name": "Strahlende Spalte"
+    }
+   ],
+   "zuglimitPuffer": 4,
+   "rasterHinweis": "† Lage frei gezeichnet",
+   "tipps": [
+    "† Flieg links an den Blitzen vorbei. Um die Spalte musst du außen herum."
+   ],
+   "minZuege": 14,
+   "notiz": "»*Feldforschung*, Keeton. Erstkontakt«, jubelt Sascha. Und wenn niemand da ist? »Umso besser.« Die Kampfroboter hängen derweil an der Decke des Shuttles »wie große tödliche Kakerlaken«."
+  }
+ ],
+ "aufloesung": "Wir ließen uns hinunter, einer nach dem anderen. Unsere Lampen reichten zwanzig Meter weit, dahinter brodelte Nebel. In einem freundlicheren Universum hätten Maschinen das erledigt, und wir hätten oben Kaffee getrunken. In einem freundlicheren Universum wäre ich gar nicht dabei gewesen.",
+ "belohnung": {
+  "ep": 130,
+  "perlen": 13,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Skylla und Charybdis",
+  "text": "So heißen die beiden Shuttles der Theseus. In der griechischen Sage sind es zwei Ungeheuer an einer Meerenge. Wer dem einen ausweicht, gerät in die Fänge des anderen. Ein seltsamer Name für ein Rettungsboot!"
+ },
+ "bildLoesung": "buecher/blindsicht/bilder/bs07_01b_kommt-runter.webp"
+}

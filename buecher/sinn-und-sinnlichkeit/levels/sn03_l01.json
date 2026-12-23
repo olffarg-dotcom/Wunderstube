@@ -1,0 +1,90 @@
+{
+ "id": "sn03_l01",
+ "kapitel": 3,
+ "kapitelTitel": "Zu schnell verliebt",
+ "level": 1,
+ "titel": "Das Pferd Queen Mab",
+ "buch": "Sinn und Sinnlichkeit (Jane Austen)",
+ "bild": "buecher/sinn-und-sinnlichkeit/bilder/sn03_01_das-pferd-queen-mab.svg",
+ "szene": "„Stell dir vor, Elinor!“, jubelt Marianne. „Willoughby schenkt mir ein Pferd! Es heißt Queen Mab. Er schickt es, sobald ich will!“ Elinor bekommt einen Schreck. Sie haben keinen Stall, keinen Knecht und kein Geld für Futter. Ein so großes Geschenk von einem Mann, den sie erst wenige Wochen kennt? „Ich kenne ihn besser als jeden anderen auf der Welt!“, sagt Marianne. „Sieben Jahre reichen manchen Leuten nicht, um sich zu kennen. Und anderen reichen sieben Tage!“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "ueberzeugen",
+   "aufgabe": "Überzeuge Marianne, das Pferd nicht anzunehmen.",
+   "gegenueber": "Marianne",
+   "anzeige": "Marianne†",
+   "stufen": [
+    "begeistert†",
+    "trotzig†",
+    "einsichtig†"
+   ],
+   "reaktion": "† Sie wirbelt durch das Zimmer.",
+   "runden": [
+    {
+     "einwand": "Ein Stall kostet doch fast nichts!",
+     "karten": [
+      {
+       "text": "„Mama müsste einen Knecht bezahlen und noch ein Pferd für ihn.“",
+       "richtig": true
+      },
+      {
+       "text": "† „Du bist verrückt.“"
+      },
+      {
+       "text": "† „Dann schläft es bei dir.“"
+      }
+     ],
+     "antwort": "† So viel Geld haben sie nicht."
+    },
+    {
+     "einwand": "Willoughby meint es doch so lieb!",
+     "karten": [
+      {
+       "text": "„Das glaube ich. Aber es ist ein sehr großes Geschenk.“",
+       "richtig": true
+      },
+      {
+       "text": "† „Er will nur angeben.“"
+      },
+      {
+       "text": "† „Ich will auch eins!“"
+      }
+     ],
+     "antwort": "† Du sagst nichts gegen ihn. Das ist klug."
+    },
+    {
+     "einwand": "Mama erlaubt es bestimmt!",
+     "karten": [
+      {
+       "text": "„Ja, aus Liebe zu dir. Und dann muss sie überall sparen.“",
+       "richtig": true
+      },
+      {
+       "text": "† „Mama fragt keiner.“"
+      },
+      {
+       "text": "† „Sie sagt sicher Nein.“"
+      }
+     ],
+     "antwort": "† An die Mutter zu denken, wirkt bei Marianne immer."
+    }
+   ],
+   "tipps": [
+    "† Schimpf nicht über Willoughby. Denk an die Mutter."
+   ],
+   "notiz": "Marianne sagt: »Nicht die Zeit oder die Gelegenheit bestimmt die Vertrautheit; es ist allein die Veranlagung.« Klingt schön. Stimmt es auch? Du wirst es bald sehen."
+  }
+ ],
+ "aufloesung": "„Na gut“, seufzte Marianne. „Ich sage ihm, dass ich es nicht nehmen kann.“ Elinor war dabei, als sie es ihm sagte. „Aber Marianne“, flüsterte Willoughby, „das Pferd bleibt trotzdem deins. Ich hebe es auf, bis du ein eigenes Haus hast.“ Er sagte „Marianne“, ohne „Fräulein“! Sie mussten heimlich verlobt sein, dachte Elinor.",
+ "belohnung": {
+  "ep": 140,
+  "perlen": 14,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Ein Pferd ist kein Geschenk",
+  "text": "Ein Tier braucht Platz, Futter, Pflege und den Tierarzt, jeden Tag, viele Jahre lang. Darum soll man Tiere niemals als Überraschung verschenken. Elinor hat völlig recht!"
+ },
+ "bildLoesung": "buecher/sinn-und-sinnlichkeit/bilder/sn03_01b_nicht-das-pferd.svg"
+}

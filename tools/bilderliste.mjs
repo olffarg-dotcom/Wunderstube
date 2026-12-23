@@ -10,12 +10,13 @@ import { join, dirname, basename } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
-const NAME = /\b((?:k\d\d_\d\d[a-z]?|(?:gk|br|ms|ct|fa|du|in)_\d\d[a-z]?|s\d_\d\d[a-z]?|ss\d\d_\d\d[a-z]?|zm\d\d_\d\d[a-z]?|ts\d\d_\d\d[a-z]?|rc\d\d_\d\d[a-z]?|sv\d\d_\d\d[a-z]?|je\d\d_\d\d[a-z]?|(?:sh|ss|fr|dr|hb|wh|aw|sw)\d\d_\d\d[a-z]?|ref)_[a-z0-9-]+|ref_[a-z0-9_-]+)\.(?:png|jpe?g|webp)\b/i;
+const NAME = /\b((?:k\d\d_\d\d[a-z]?|(?:gk|br|ms|ct|fa|du|in)_\d\d[a-z]?|s\d_\d\d[a-z]?|ss\d\d_\d\d[a-z]?|zm\d\d_\d\d[a-z]?|ts\d\d_\d\d[a-z]?|rc\d\d_\d\d[a-z]?|sv\d\d_\d\d[a-z]?|je\d\d_\d\d[a-z]?|zp\d\d_\d\d[a-z]?|(?:sh|sn|fr|dr|hb|wh|aw|sw)\d\d_\d\d[a-z]?|ref)_[a-z0-9-]+|ref_[a-z0-9_-]+)\.(?:png|jpe?g|webp)\b/i;
 // Poe-Band: Kapitelnummern 100 (Referenzen), 101 Goldkäfer, 102 Brief, 103 Maelström; Bilder unter buecher/poe/bilder/.
 const POE = { gk: 101, br: 102, ms: 103 };
 // Lovecraft-Band: 500 (Referenzen), 501 Cthulhu, 502 Farbe, 503 Dunwich, 504 Innsmouth (Namen ct_/fa_/du_/in_NN_…); Bilder unter buecher/lovecraft/bilder/.
 const LOVECRAFT = { ct: 501, fa: 502, du: 503, in: 504 };
 // Jane Eyre: 800 (Referenzen), 801–814 Kapitel 1–14 (Namen jeNN_MM_…); Bilder unter buecher/jane-eyre/bilder/.
+// Auf zwei Planeten: 1000 (Referenzen), 1001–1014 Kapitel 1–14 (Namen zpNN_MM_…); Bilder unter buecher/auf-zwei-planeten/bilder/.
 // Ab Sherlock Holmes je Buch eine Zeile: Vorsilbe der Bildnamen (shNN_MM_…), Hunderter (1100 Referenzen, 1101 Kapitel 1 …), Ordner, Kennwort in der Quelle.
 const WEITERE = [
   { vor: 'sh', ab: 1100, id: 'sherlock-holmes', wort: /sherlock/i },
@@ -25,7 +26,7 @@ const WEITERE = [
   { vor: 'hb', ab: 1500, id: 'hund-der-baskervilles', wort: /baskerville/i },
   { vor: 'dr', ab: 1600, id: 'dracula', wort: /dracula/i },
   { vor: 'fr', ab: 1700, id: 'frankenstein', wort: /frankenstein/i },
-  { vor: 'ss', ab: 1800, id: 'sinn-und-sinnlichkeit', wort: /sinn/i }
+  { vor: 'sn', ab: 1800, id: 'sinn-und-sinnlichkeit', wort: /sinn/i }
 ];
 const weiteres = b => WEITERE.find(w => b.name.startsWith('ref_') ? w.wort.test(b.quelle) : new RegExp('^' + w.vor + '\\d\\d_').test(b.name));
 // Stolz und Vorurteil: 900 (Referenzen), 901–912 Kapitel 1–12 (Namen svNN_MM_…); Bilder unter buecher/stolz-und-vorurteil/bilder/.
@@ -34,9 +35,9 @@ const weiteres = b => WEITERE.find(w => b.name.startsWith('ref_') ? w.wort.test(
 // Zeitmaschine: 400 (Referenzen), 401–407 Kapitel 1–7 (Namen zmNN_MM_…); Bilder unter buecher/zeitmaschine/bilder/.
 // Silbersee: 300 (Referenzen), 301–316 Kapitel 1–16 (Namen ssNN_MM_…); Bilder unter buecher/silbersee/bilder/.
 // Schatzinsel: 200 (Referenzen), 201–206 Teil I–VI (Namen sN_MM_…); Bilder unter buecher/schatzinsel/bilder/.
-const kapitelVon = b => weiteres(b) ? weiteres(b).ab + (b.name.startsWith('ref_') ? 0 : +b.name.slice(2, 4)) : b.name.startsWith('ref_') ? (/poe/i.test(b.quelle) ? 100 : /schatzinsel/i.test(b.quelle) ? 200 : /silbersee/i.test(b.quelle) ? 300 : /zeitmaschine/i.test(b.quelle) ? 400 : /lovecraft/i.test(b.quelle) ? 500 : /tom sawyer/i.test(b.quelle) ? 600 : /robinson/i.test(b.quelle) ? 700 : /jane eyre/i.test(b.quelle) ? 800 : /stolz/i.test(b.quelle) ? 900 : 0)
-  : POE[b.name.slice(0, 2)] || LOVECRAFT[b.name.slice(0, 2)] || (/^je\d\d_/.test(b.name) ? 800 + +b.name.slice(2, 4) : /^sv\d\d_/.test(b.name) ? 900 + +b.name.slice(2, 4) : /^rc\d\d_/.test(b.name) ? 700 + +b.name.slice(2, 4) : /^ts\d\d_/.test(b.name) ? 600 + +b.name.slice(2, 4) : /^ss\d\d_/.test(b.name) ? 300 + +b.name.slice(2, 4) : /^zm\d\d_/.test(b.name) ? 400 + +b.name.slice(2, 4) : /^s\d_/.test(b.name) ? 200 + +b.name[1] : +b.name.slice(1, 3));
-const ordnerVon = k => k >= 1100 ? 'buecher/' + WEITERE.find(w => w.ab === Math.floor(k / 100) * 100).id + '/bilder/' : k >= 900 ? 'buecher/stolz-und-vorurteil/bilder/' : k >= 800 ? 'buecher/jane-eyre/bilder/' : k >= 700 ? 'buecher/robinson/bilder/' : k >= 600 ? 'buecher/tom-sawyer/bilder/' : k >= 500 ? 'buecher/lovecraft/bilder/' : k >= 400 ? 'buecher/zeitmaschine/bilder/' : k >= 300 ? 'buecher/silbersee/bilder/' : k >= 200 ? 'buecher/schatzinsel/bilder/' : k >= 100 ? 'buecher/poe/bilder/' : 'bilder/kap' + String(k).padStart(2, '0') + '/';
+const kapitelVon = b => weiteres(b) ? weiteres(b).ab + (b.name.startsWith('ref_') ? 0 : +b.name.slice(2, 4)) : b.name.startsWith('ref_') ? (/poe/i.test(b.quelle) ? 100 : /schatzinsel/i.test(b.quelle) ? 200 : /silbersee/i.test(b.quelle) ? 300 : /zeitmaschine/i.test(b.quelle) ? 400 : /lovecraft/i.test(b.quelle) ? 500 : /tom sawyer/i.test(b.quelle) ? 600 : /robinson/i.test(b.quelle) ? 700 : /jane eyre/i.test(b.quelle) ? 800 : /stolz/i.test(b.quelle) ? 900 : /zwei planeten/i.test(b.quelle) ? 1000 : 0)
+  : POE[b.name.slice(0, 2)] || LOVECRAFT[b.name.slice(0, 2)] || (/^zp\d\d_/.test(b.name) ? 1000 + +b.name.slice(2, 4) : /^je\d\d_/.test(b.name) ? 800 + +b.name.slice(2, 4) : /^sv\d\d_/.test(b.name) ? 900 + +b.name.slice(2, 4) : /^rc\d\d_/.test(b.name) ? 700 + +b.name.slice(2, 4) : /^ts\d\d_/.test(b.name) ? 600 + +b.name.slice(2, 4) : /^ss\d\d_/.test(b.name) ? 300 + +b.name.slice(2, 4) : /^zm\d\d_/.test(b.name) ? 400 + +b.name.slice(2, 4) : /^s\d_/.test(b.name) ? 200 + +b.name[1] : +b.name.slice(1, 3));
+const ordnerVon = k => k >= 1100 ? 'buecher/' + WEITERE.find(w => w.ab === Math.floor(k / 100) * 100).id + '/bilder/' : k >= 1000 ? 'buecher/auf-zwei-planeten/bilder/' : k >= 900 ? 'buecher/stolz-und-vorurteil/bilder/' : k >= 800 ? 'buecher/jane-eyre/bilder/' : k >= 700 ? 'buecher/robinson/bilder/' : k >= 600 ? 'buecher/tom-sawyer/bilder/' : k >= 500 ? 'buecher/lovecraft/bilder/' : k >= 400 ? 'buecher/zeitmaschine/bilder/' : k >= 300 ? 'buecher/silbersee/bilder/' : k >= 200 ? 'buecher/schatzinsel/bilder/' : k >= 100 ? 'buecher/poe/bilder/' : 'bilder/kap' + String(k).padStart(2, '0') + '/';
 
 function dokumente(ordner) {
   const liste = [];

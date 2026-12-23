@@ -1,0 +1,85 @@
+{
+ "id": "bs03_l05",
+ "kapitel": 3,
+ "kapitelTitel": "Die Dritte Welle",
+ "level": 5,
+ "titel": "Chelsea",
+ "buch": "Blindsicht (Peter Watts)",
+ "bild": "buecher/blindsicht/bilder/bs03_05_chelsea.webp",
+ "szene": "Wie ich Chelsea kennenlernte, ist Pags Schuld. „Du musst mal auftauen“, sagt er und schickt mich in eine Bar mit rotem Licht. Auf ihrer Wange leuchtet ein Schmetterling. Er bewegt die Flügel, wenn sie das Gesicht verzieht. Früher hat sie die Gehirne der Leute ein wenig nachgestellt, etwa ihren Geschmack. Menschen trifft sie am liebsten wirklich, nicht am Bildschirm. Ich lese in ihrem Gesicht wie in einem Datenblatt und suche nach einem höflichen Weg hinaus. Da spricht sie von meiner Operation, ganz sanft. „Bestimmt haben sie nur getan, was sie tun mussten.“ Und ich denke: Ich mag diese Frau.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was erfährst du über Chelsea?",
+   "frage": "Was leuchtet auf Chelseas Wange?",
+   "optionen": [
+    {
+     "text": "ein Schmetterling",
+     "richtig": true
+    },
+    {
+     "text": "ein Schwan"
+    },
+    {
+     "text": "ein Stern"
+    }
+   ],
+   "tipps": [
+    "† Er bewegt die Flügel."
+   ],
+   "notiz": "»Nur für eine Weile, sagte ich mir. Es wird eine Erfahrung sein.« Siri will ihr nicht wehtun. Also bleibt er. Von ihrem Tod hat Pag im vorigen Level gesprochen; das hier liegt Jahre davor."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was erfährst du über Chelsea?",
+   "frage": "Wie trifft Chelsea andere Menschen am liebsten?",
+   "optionen": [
+    {
+     "text": "von Angesicht zu Angesicht",
+     "richtig": true
+    },
+    {
+     "text": "am Bildschirm"
+    },
+    {
+     "text": "in einer erfundenen Welt"
+    }
+   ],
+   "tipps": [
+    "† Den Bildschirm mag sie nicht."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was erfährst du über Chelsea?",
+   "frage": "Wann ändert sich Siris Meinung über sie?",
+   "optionen": [
+    {
+     "text": "als sie von seiner Operation spricht",
+     "richtig": true
+    },
+    {
+     "text": "als sie ihre Arbeit erklärt"
+    },
+    {
+     "text": "als er den Schmetterling sieht"
+    }
+   ],
+   "tipps": [
+    "† Lies das Ende der Szene."
+   ]
+  }
+ ],
+ "aufloesung": "Sie sagte, ich brauche einen Namen, der etwas bedeutet. „Ich nenne dich Cygnus.“ – „Der Schwan?“ Sie schüttelte den Kopf. „Schwarzes Loch. Cygnus X-1.“ Etwas Dunkles sei an mir. Aber wenn sie eine Kleinigkeit oder zwei nachstellen dürfe, wachse ich da bestimmt heraus. Das hätte mir eine Warnung sein sollen.",
+ "belohnung": {
+  "ep": 130,
+  "perlen": 13,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Cygnus X-1",
+  "text": "So heißt ein echtes schwarzes Loch im Sternbild Schwan. Es saugt Gas von einem Nachbarstern ab. Bevor das Gas verschwindet, wird es so heiß, dass es Röntgenstrahlen aussendet. Daran hat man es entdeckt."
+ },
+ "bildLoesung": "buecher/blindsicht/bilder/bs03_05b_cygnus.webp"
+}

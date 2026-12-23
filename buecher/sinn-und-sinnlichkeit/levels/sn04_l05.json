@@ -1,0 +1,150 @@
+{
+ "id": "sn04_l05",
+ "kapitel": 4,
+ "kapitelTitel": "Besuch in Barton",
+ "level": 5,
+ "titel": "Lucys Geheimnis",
+ "buch": "Sinn und Sinnlichkeit (Jane Austen)",
+ "bild": "buecher/sinn-und-sinnlichkeit/bilder/sn04_05_lucys-geheimnis.svg",
+ "szene": "Lucy geht mit Elinor spazieren. „Kennen Sie Mrs. Ferrars, Edwards Mutter?“, fragt sie. „Nein. Warum?“ Lucy schaut sie von der Seite an. „Bald bin ich mit ihr verwandt. Ich heirate Edward!“ Elinor bleibt stehen. Das kann nicht sein! „Wir sind seit vier Jahren heimlich verlobt“, sagt Lucy. „Er war Schüler bei meinem Onkel.“ Sie holt ein kleines Bild hervor. Es ist Edward! Sie zeigt einen Brief. Es ist seine Schrift! „Und ich habe ihm eine Locke geschenkt“, sagt Lucy. „Er trägt sie im Ring.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Elinor sucht nach einem Ausweg. Was beweist die Sache?",
+   "frage": "Wessen Haar ist im Ring?",
+   "optionen": [
+    {
+     "text": "Lucys",
+     "richtig": true
+    },
+    {
+     "text": "Fannys"
+    },
+    {
+     "text": "Elinors"
+    }
+   ],
+   "tipps": [
+    "† Darum wurde Edward so rot."
+   ],
+   "notiz": "»Wir sind seit vier Jahren verlobt«, sagt Lucy. Elinor glaubt es erst nicht. Aber Bild, Brief und Ring passen zusammen. Nun muss sie ein Geheimnis hüten, das ihr selbst das Herz bricht."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Elinor sucht nach einem Ausweg. Was beweist die Sache?",
+   "frage": "Seit wann sind sie verlobt?",
+   "optionen": [
+    {
+     "text": "seit vier Jahren",
+     "richtig": true
+    },
+    {
+     "text": "seit gestern"
+    },
+    {
+     "text": "seit einer Woche"
+    }
+   ],
+   "tipps": [
+    "† Er war damals noch sehr jung."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Elinor sucht nach einem Ausweg. Was beweist die Sache?",
+   "frage": "Warum erzählt Lucy das ausgerechnet Elinor?",
+   "optionen": [
+    {
+     "text": "Sie ist eifersüchtig.",
+     "richtig": true
+    },
+    {
+     "text": "Sie ist einsam."
+    },
+    {
+     "text": "Sie hat sich verplappert."
+    }
+   ],
+   "tipps": [
+    "† Lucy hat scharfe kleine Augen."
+   ]
+  },
+  {
+   "mechanik": "ueberzeugen",
+   "aufgabe": "Lucy beobachtet dich genau. Lass dir nichts anmerken!",
+   "gegenueber": "Lucy",
+   "anzeige": "Lucy†",
+   "stufen": [
+    "lauernd†",
+    "misstrauisch†",
+    "enttäuscht†"
+   ],
+   "reaktion": "† Sie zieht die Augen zu schmalen Schlitzen.",
+   "runden": [
+    {
+     "einwand": "Sie sind ja ganz blass!",
+     "karten": [
+      {
+       "text": "„Es ist kalt heute. Erzählen Sie ruhig weiter.“",
+       "richtig": true
+      },
+      {
+       "text": "† „Das ist nicht wahr!“"
+      },
+      {
+       "text": "† „Ich mag ihn auch.“"
+      }
+     ],
+     "antwort": "† Lucy schaut noch genauer hin."
+    },
+    {
+     "einwand": "Sie sind doch nicht böse auf mich?",
+     "karten": [
+      {
+       "text": "„Warum denn? Sie haben mir ja nur vertraut.“",
+       "richtig": true
+      },
+      {
+       "text": "† „Doch, sehr!“"
+      },
+      {
+       "text": "† „Gehen Sie weg.“"
+      }
+     ],
+     "antwort": "† Lucy hat keinen Grund, sich zu freuen."
+    },
+    {
+     "einwand": "Sie dürfen es keinem Menschen sagen!",
+     "karten": [
+      {
+       "text": "„Ich verspreche es. Von mir erfährt es niemand.“",
+       "richtig": true
+      },
+      {
+       "text": "† „Ich sage es Marianne.“"
+      },
+      {
+       "text": "† „Ich sage es allen.“"
+      }
+     ],
+     "antwort": "† Dieses Versprechen wird noch schwer."
+    }
+   ],
+   "tipps": [
+    "† Bleib höflich und ruhig. Verrate nichts von deinen Gefühlen."
+   ]
+  }
+ ],
+ "aufloesung": "Elinors Knie zitterten, aber ihre Stimme blieb ruhig. Erst in ihrem Zimmer weinte sie. Nicht nur um sich. Auch um Edward! Er hatte mit neunzehn etwas versprochen und saß nun fest. Er liebte Lucy längst nicht mehr, da war Elinor sicher. Am Abend beim Essen merkte niemand etwas. Nicht einmal Marianne.",
+ "belohnung": {
+  "ep": 220,
+  "perlen": 22,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Verlobt ist verlobt",
+  "text": "Ein Heiratsversprechen galt damals als sehr ernst. Ein Mann, der es brach, verlor seine Ehre und konnte sogar vor Gericht kommen. Eine Frau durfte die Verlobung lösen. Lucy könnte Edward also freigeben. Will sie das?"
+ },
+ "bildLoesung": "buecher/sinn-und-sinnlichkeit/bilder/sn04_05b_elinor-allein.svg"
+}

@@ -1,0 +1,73 @@
+{
+ "id": "sn03_l02",
+ "kapitel": 3,
+ "kapitelTitel": "Zu schnell verliebt",
+ "level": 2,
+ "titel": "Die Haarlocke",
+ "buch": "Sinn und Sinnlichkeit (Jane Austen)",
+ "bild": "buecher/sinn-und-sinnlichkeit/bilder/sn03_02_die-haarlocke.svg",
+ "szene": "„Elinor, ich habe ein Geheimnis!“, platzt Margaret heraus. „Marianne und Willoughby heiraten bald!“ „Das hast du schon oft gesagt“, lächelt Elinor. „Neulich trug sie angeblich sein Bild um den Hals, und es war unser Großonkel.“ „Aber diesmal stimmt es! Gestern Abend, als du mit Mama draußen warst, haben sie geflüstert. Dann nahm er die Schere und schnitt ihr eine lange Locke ab! Er hat sie geküsst und in ein weißes Papier gewickelt! Ich habe es genau gesehen!“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Spiel Detektiv wie Margaret! Finde fünf Dinge.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "Schere",
+     "x": 26,
+     "y": 24,
+     "r": 11
+    },
+    {
+     "id": "z2",
+     "name": "Haarlocke",
+     "x": 72,
+     "y": 30,
+     "r": 11
+    },
+    {
+     "id": "z3",
+     "name": "Weißes Papier",
+     "x": 47,
+     "y": 50,
+     "r": 11
+    },
+    {
+     "id": "z4",
+     "name": "Teetassen",
+     "x": 25,
+     "y": 74,
+     "r": 11
+    },
+    {
+     "id": "z5",
+     "name": "Margaret hinter dem Vorhang†",
+     "x": 74,
+     "y": 76,
+     "r": 11
+    }
+   ],
+   "stoerer": [],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Hier ist nichts Gesuchtes.",
+   "tipps": [
+    "† Margaret schaut heimlich zu. Die Schere liegt neben dem Nähkorb."
+   ],
+   "notiz": "Margaret ist ganz sicher: »denn er hat eine Locke von ihrem Haar«. Eine Haarlocke schenkte man damals nur jemandem, den man sehr lieb hatte. Fast so ernst wie ein Ring."
+  }
+ ],
+ "aufloesung": "Jetzt glaubte Elinor es auch. Aber warum erzählte Marianne nichts? Warum schwieg Willoughby? „Fragen wir sie doch einfach!“, bat Elinor. „Auf keinen Fall!“, sagte die Mutter. „Sie wird es uns sagen, wenn sie will.“ Das war sehr zartfühlend. Und es war ein Fehler.",
+ "belohnung": {
+  "ep": 140,
+  "perlen": 14,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Haarlocken",
+  "text": "Fotos gab es noch nicht. Darum schenkte man sich zur Erinnerung eine Locke, oft in einem Medaillon oder Ring. Haare halten sehr lange. In Museen liegen noch Locken von Beethoven und Goethe."
+ },
+ "bildLoesung": "buecher/sinn-und-sinnlichkeit/bilder/sn03_02b_margaret-erzaehlt.svg"
+}

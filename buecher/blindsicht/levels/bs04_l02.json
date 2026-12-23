@@ -1,0 +1,85 @@
+{
+ "id": "bs04_l02",
+ "kapitel": 4,
+ "kapitelTitel": "Big Ben",
+ "level": 2,
+ "titel": "Fast vierhunderttausend",
+ "buch": "Blindsicht (Peter Watts)",
+ "bild": "buecher/blindsicht/bilder/bs04_02_fast-vierhunderttausend.webp",
+ "szene": "Zwei Tage lang zählen wir. Dann sind es fast vierhunderttausend Maschinen, jede vierhundert Meter lang, eine wie die andere. Sie tauchen in die Wolken, schöpfen, steigen auf und tauchen wieder. Nie stoßen zwei zusammen. Von uns nehmen sie keine Notiz. In der engsten Kurve drückt es sie mit mehr als dem Fünfzigfachen ihres Gewichts zusammen. „Das hält Fleisch nicht aus“, sagt Szpindel. „Ich sage, die sind unbemannt.“ Nachts finde ich ihn in der Kuppel. Er zeigt mir helle Zacken in einer Kurve: Die Taucher kippen Stoffe in die Wolken, Zucker und vielleicht Eiweiß.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was habt ihr herausgefunden?",
+   "frage": "Wie viele Maschinen zählt die *Theseus*?",
+   "optionen": [
+    {
+     "text": "fast 400.000",
+     "richtig": true
+    },
+    {
+     "text": "fast 400"
+    },
+    {
+     "text": "fast 4 Millionen"
+    }
+   ],
+   "tipps": [
+    "† Es sind fast vierhunderttausend."
+   ],
+   "notiz": "»Diesmal gestattete ich mir einen kleinen Verstoß.« Ein Synthesist darf bei der Arbeit keine Meinung haben. Siri sagt trotzdem, dass ihm das Rauschen des Planeten gefällt und das Kreischen nicht. »Wie alter Jazz«, schwärmt Szpindel."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was habt ihr herausgefunden?",
+   "frage": "Warum glaubt Szpindel, dass niemand darin sitzt?",
+   "optionen": [
+    {
+     "text": "Die Kurven sind zu hart für ein Lebewesen.",
+     "richtig": true
+    },
+    {
+     "text": "Es gibt keine Fenster."
+    },
+    {
+     "text": "Sie sind viel zu klein."
+    }
+   ],
+   "tipps": [
+    "† Es drückt sie in der Kurve zusammen."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was habt ihr herausgefunden?",
+   "frage": "Was machen die Taucher mit den Wolken?",
+   "optionen": [
+    {
+     "text": "Sie kippen Stoffe wie Zucker hinein.",
+     "richtig": true
+    },
+    {
+     "text": "Sie saugen sie leer."
+    },
+    {
+     "text": "Sie zünden sie an."
+    }
+   ],
+   "tipps": [
+    "† Szpindel sieht es an den Zacken in der Kurve."
+   ]
+  }
+ ],
+ "aufloesung": "„Klingt für mich nach Leben“, sagte ich. „Klingt nach Landwirtschaft“, sagte er. Sie machten aus dem ganzen Planeten ein Reisfeld. Und dann grinste er, dass einem angst werden konnte. Wer so ein großes Feld bestellt, hat großen Appetit. Und wir waren zu fünft.",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 12,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Fünfzig g",
+  "text": "Ein g ist das normale Gewicht auf der Erde. Kampfpiloten halten mit Spezialanzug etwa neun g aus, und das nur kurz. Bei fünfzig g wöge ein Mensch von siebzig Kilo so viel wie dreieinhalb Tonnen."
+ },
+ "bildLoesung": "buecher/blindsicht/bilder/bs04_02b_das-reisfeld.webp"
+}

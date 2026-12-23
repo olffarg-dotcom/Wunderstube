@@ -1,0 +1,119 @@
+{
+ "id": "zp02_l03",
+ "kapitel": 2,
+ "kapitelTitel": "Die Insel der Martier",
+ "level": 3,
+ "titel": "Grunthe deutet ein Bild",
+ "buch": "Auf zwei Planeten (Kurd Laßwitz)",
+ "bild": "buecher/auf-zwei-planeten/bilder/zp02_03_grunthe-deutet-ein-bild.webp",
+ "szene": "Auch Grunthe wacht auf. Er sagt nichts, er denkt. Vor seinem Bett steht ein Wandschirm mit einem Gemälde. Es zeigt eine Nacht. Am Himmel leuchten zwei Monde. Eine Frau mit großen Augen zeigt hinauf zu einem besonders hellen Stern. Vor ihr sitzt jemand in einem Anzug aus Metall. Er schaut auf eine Tafel, und darauf ist der Stern noch einmal zu sehen, ganz groß. Zwei Monde? Die Erde hat nur einen. Die Venus hat gar keinen. Aber ein Planet hat genau zwei!",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Finde auf dem Gemälde fünf Dinge, die Grunthe auffallen.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "Erster Mond",
+     "x": 38.5,
+     "y": 13.8,
+     "r": 7.0,
+     "flaechen": [
+      {
+       "x": 31.5,
+       "y": 9.5,
+       "w": 14.0,
+       "h": 8.5
+      }
+     ]
+    },
+    {
+     "id": "z2",
+     "name": "Zweiter Mond",
+     "x": 85.0,
+     "y": 31.2,
+     "r": 5.0,
+     "flaechen": [
+      {
+       "x": 80,
+       "y": 28,
+       "w": 10,
+       "h": 6.5
+      }
+     ]
+    },
+    {
+     "id": "z3",
+     "name": "Heller Stern",
+     "x": 65.2,
+     "y": 20.8,
+     "r": 10.2,
+     "flaechen": [
+      {
+       "x": 55,
+       "y": 13,
+       "w": 20.5,
+       "h": 15.5
+      }
+     ]
+    },
+    {
+     "id": "z4",
+     "name": "Frau mit großen Augen",
+     "x": 36.0,
+     "y": 54.5,
+     "r": 9.0,
+     "flaechen": [
+      {
+       "x": 27,
+       "y": 30,
+       "w": 18,
+       "h": 49
+      },
+      {
+       "x": 45,
+       "y": 29,
+       "w": 15,
+       "h": 13
+      }
+     ]
+    },
+    {
+     "id": "z5",
+     "name": "Tafel mit dem Stern",
+     "x": 74.0,
+     "y": 60.8,
+     "r": 13.5,
+     "flaechen": [
+      {
+       "x": 60.5,
+       "y": 49.5,
+       "w": 27.0,
+       "h": 22.5
+      }
+     ]
+    }
+   ],
+   "stoerer": [],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Hier ist nichts Gesuchtes.",
+   "tipps": [
+    "† Drei Dinge sind am Himmel. Die Tafel ist nicht weit von der Frau."
+   ],
+   "notiz": "Der helle Stern auf dem Bild ist die Erde, so wie man sie vom Mars aus sieht. Ell hatte zu Grunthe auch gesagt, warum sie am Pol landen würden: »Man springt auf einen Eisenbahnzug nicht, wo er in Fahrt ist, sondern wo er steht.«"
+  }
+ ],
+ "aufloesung": "„Mars?“, fragte Grunthe und zeigte auf das Bild. „Mars, Nu!“, sagte Se. Und sie zeigte auf La und sich: „La, Se, Nume!“ Grunthe erschrak. Dieses Wort kannte er. Ein Freund in Deutschland hatte es ihm vor der Reise gesagt: „Grüßen Sie mir die Nume!“ Der Freund hieß Ell. Woher hatte Ell das gewusst?",
+ "belohnung": {
+  "ep": 125,
+  "perlen": 12,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Angst und Schrecken",
+  "text": "Die beiden Monde des Mars heißen Phobos und Deimos. Das ist Griechisch und bedeutet Furcht und Schrecken. Sie sind winzig und sehen aus wie Kartoffeln."
+ },
+ "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp02_03b_gruesst-die-nume.webp"
+}

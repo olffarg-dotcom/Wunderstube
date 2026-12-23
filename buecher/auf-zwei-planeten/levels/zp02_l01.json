@@ -1,0 +1,85 @@
+{
+ "id": "zp02_l01",
+ "kapitel": 2,
+ "kapitelTitel": "Die Insel der Martier",
+ "level": 1,
+ "titel": "La lernt die falsche Sprache",
+ "buch": "Auf zwei Planeten (Kurd Laßwitz)",
+ "bild": "buecher/auf-zwei-planeten/bilder/zp02_01_la-lernt-die-falsche-sprache.webp",
+ "szene": "In einem Zimmer mit Blick aufs Meer liegt eine junge Frau auf dem Sofa. Sie heißt La und hat sehr große Augen. Ihr Buch sieht aus wie eine Schiefertafel, und die Seiten blättern sich von allein um. La lernt eine Sprache von der Erde, denn sie selbst kommt vom Mars. Es ist die Sprache der Inuit. Andere Menschen haben die Martier am Pol noch nicht getroffen. „Was für ein verrücktes Durcheinander von Wörtern!“, seufzt La. Da klappt an der Wand das Telefon auf. „Komm schnell in Zimmer 20!“, ruft ihre Freundin Se. Was ist passiert?",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Wer ist La?",
+   "frage": "Woher kommt La?",
+   "optionen": [
+    {
+     "text": "vom Mars",
+     "richtig": true
+    },
+    {
+     "text": "vom Mond"
+    },
+    {
+     "text": "aus Afrika"
+    }
+   ],
+   "tipps": [
+    "† Sie kommt von einem anderen Planeten."
+   ],
+   "notiz": "»Es ist doch ein närrisches Kauderwelsch«, schimpft La beim Lernen. Aufstehen mag sie auch nicht. Es ist eine »ungeschickt eingerichtete Welt«, findet sie, wenn das Grammophon nicht von allein zu einem hergelaufen kommt."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Wer ist La?",
+   "frage": "Welche Sprache lernt sie?",
+   "optionen": [
+    {
+     "text": "die Sprache der Inuit",
+     "richtig": true
+    },
+    {
+     "text": "Deutsch"
+    },
+    {
+     "text": "Englisch"
+    }
+   ],
+   "tipps": [
+    "† Sie glaubt, dass alle Menschen so sprechen wie die Leute, die sie im Norden getroffen hat."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Wer ist La?",
+   "frage": "Was ist an ihrem Buch besonders?",
+   "optionen": [
+    {
+     "text": "Die Seiten blättern sich von allein um.",
+     "richtig": true
+    },
+    {
+     "text": "Es kann fliegen."
+    },
+    {
+     "text": "Es ist aus Schokolade."
+    }
+   ],
+   "tipps": [
+    "† Sie muss beim Lesen nichts tun."
+   ]
+  }
+ ],
+ "aufloesung": "Ein Boot der Martier hatte zwei Männer aus dem Meer geholt. „Das sind keine Inuit“, sagte Jo, der Bootsführer. „Hoffentlich leben sie noch!“ Der Arzt Hil kämpfte eine halbe Stunde lang um sie. Dann richtete er sich auf. „Sie werden leben“, sagte er. Aber den dritten Mann hatte niemand gefunden.",
+ "belohnung": {
+  "ep": 115,
+  "perlen": 11,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Inuit",
+  "text": "Inuit leben seit Jahrhunderten in Grönland, Kanada und Alaska. Im Buch von 1897 steht das alte Wort „Eskimos“, und die Martier reden hochnäsig über sie. „Inuit“ heißt einfach „Menschen“."
+ },
+ "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp02_01b_sie-werden-leben.webp"
+}

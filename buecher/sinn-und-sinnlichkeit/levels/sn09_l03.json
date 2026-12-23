@@ -1,0 +1,73 @@
+{
+ "id": "sn09_l03",
+ "kapitel": 9,
+ "kapitelTitel": "Verstand und Gefühl",
+ "level": 3,
+ "titel": "Die Schere",
+ "buch": "Sinn und Sinnlichkeit (Jane Austen)",
+ "bild": "buecher/sinn-und-sinnlichkeit/bilder/sn09_03_die-schere.svg",
+ "szene": "Ein Reiter hält am Gartentor. Ist es der Oberst? Nein. Es ist Edward! „Ich bleibe ruhig“, sagt sich Elinor. „Ich bleibe ganz ruhig.“ Er kommt herein, blass und verlegen. Alle reden vom Wetter. Dann ist es still. „Geht es Mrs. Ferrars gut?“, fragt Elinor tapfer. „Meiner Mutter? Ja.“ „Ich meine Mrs. Edward Ferrars.“ Edward steht auf und geht zum Fenster. Er nimmt eine Schere und schneidet, ohne es zu merken, das Etui kaputt. „Vielleicht meinen Sie … meinen Bruder. Lucy hat Robert geheiratet.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Was siehst du in diesem aufregenden Augenblick? Finde fünf Dinge.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "Schere",
+     "x": 26,
+     "y": 24,
+     "r": 11
+    },
+    {
+     "id": "z2",
+     "name": "Zerschnittenes Etui",
+     "x": 72,
+     "y": 30,
+     "r": 11
+    },
+    {
+     "id": "z3",
+     "name": "Edwards Hut†",
+     "x": 47,
+     "y": 50,
+     "r": 11
+    },
+    {
+     "id": "z4",
+     "name": "Nähkorb†",
+     "x": 25,
+     "y": 74,
+     "r": 11
+    },
+    {
+     "id": "z5",
+     "name": "Pferd am Gartentor",
+     "x": 74,
+     "y": 76,
+     "r": 11
+    }
+   ],
+   "stoerer": [],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Hier ist nichts Gesuchtes.",
+   "tipps": [
+    "† Das Pferd siehst du durch das Fenster. Die Schere hat Edward in der Hand."
+   ],
+   "notiz": "Elinor »brach in Freudentränen aus, von denen sie zuerst glaubte, sie würden nie versiegen«. Ein ganzes Buch lang war sie ruhig. Jetzt endlich nicht mehr. Hast du dich mitgefreut?"
+  }
+ ],
+ "aufloesung": "Elinor hielt es nicht mehr aus. Sie lief aus dem Zimmer, machte die Tür zu und brach in Tränen aus. Vor Freude! Sie dachte, sie könnte nie wieder aufhören. Edward ging hinaus und lief ins Dorf. Alle sahen sich verblüfft an. Um vier Uhr saßen sie wieder zusammen am Tisch, und da war er schon mit Elinor verlobt.",
+ "belohnung": {
+  "ep": 260,
+  "perlen": 26,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Freudentränen",
+  "text": "Warum weinen wir, wenn wir froh sind? Ganz genau weiß das niemand. Eine Vermutung: Das Weinen hilft dem Körper, sich nach einem sehr starken Gefühl wieder zu beruhigen."
+ },
+ "bildLoesung": "buecher/sinn-und-sinnlichkeit/bilder/sn09_03b_freudentraenen.svg"
+}

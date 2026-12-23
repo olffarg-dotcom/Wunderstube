@@ -1,0 +1,107 @@
+{
+ "id": "zp10_l02",
+ "kapitel": 10,
+ "kapitelTitel": "Durch die Wüste Gol",
+ "level": 2,
+ "titel": "Reise im Schlafcoupé",
+ "buch": "Auf zwei Planeten (Kurd Laßwitz)",
+ "bild": "buecher/auf-zwei-planeten/bilder/zp10_02_reise-im-schlafcoupe.webp",
+ "szene": "Am Bahnhof gibt es keine Fahrkarten und keinen Schaffner. Es stehen dort nur lauter kleine Kammern in einer langen Reihe. Saltner wirft eine Goldmünze ein, und eine Tür springt auf. Drinnen gibt es einen Sessel, einen Tisch und einen Automaten mit Essen. Er schreibt sein Ziel auf ein Kärtchen und steckt es in den Rahmen. Dann zieht er an einem Griff. Schwupp, der Sessel wird zum Bett! Kein Rattern, kein Pfiff. Während Saltner schläft, wird seine Kammer von Zug zu Zug geschoben, wie ein Brief mit Adresse. Dreitausend Kilometer weit!",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Schicke Saltners Schlafkammer durch das Netz der Marsbahnen bis nach Mari.",
+   "breite": 7,
+   "hoehe": 10,
+   "wegpunkte": [
+    {
+     "x": 0,
+     "y": 1,
+     "name": "Bahnhof"
+    },
+    {
+     "x": 2,
+     "y": 0,
+     "name": "Kanal"
+    },
+    {
+     "x": 5,
+     "y": 2,
+     "name": "Industriestraße"
+    },
+    {
+     "x": 3,
+     "y": 5,
+     "name": "Kreuzung"
+    },
+    {
+     "x": 1,
+     "y": 7,
+     "name": "Waldbezirk"
+    },
+    {
+     "x": 5,
+     "y": 9,
+     "name": "Mari"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 3,
+     "y": 2,
+     "kurz": "W",
+     "name": "Wüste ohne Gleise†"
+    },
+    {
+     "x": 3,
+     "y": 3,
+     "kurz": "W",
+     "name": "Wüste ohne Gleise†"
+    },
+    {
+     "x": 4,
+     "y": 3,
+     "kurz": "W",
+     "name": "Wüste ohne Gleise†"
+    },
+    {
+     "x": 2,
+     "y": 8,
+     "kurz": "G",
+     "name": "Zweite Wüste ohne Gleise†"
+    },
+    {
+     "x": 3,
+     "y": 8,
+     "kurz": "G",
+     "name": "Zweite Wüste ohne Gleise†"
+    },
+    {
+     "x": 3,
+     "y": 7,
+     "kurz": "G",
+     "name": "Zweite Wüste ohne Gleise†"
+    }
+   ],
+   "zuglimitPuffer": 3,
+   "rasterHinweis": "† Lage frei gezeichnet",
+   "tipps": [
+    "† Um die erste Wüste geht es rechts herum. Zur Stadt Mari fährst du ganz unten entlang."
+   ],
+   "minZuege": 23,
+   "notiz": "Der Bahnhof kommt ohne alles aus: »Schalter, Billets, Schaffner, alles dies gab es nicht.« Und in der Nacht: »Kein Schienenrasseln, kein Pfiff«."
+  }
+ ],
+ "aufloesung": "Früh am Morgen rüttelte ihn das Kopfkissen wach. Es war ein Weck-Kissen! Draußen war es noch dunkel. Ein riesiger Berghang ragte neben dem Bahnhof auf, oben glühten die ersten Felsen. Für einen Besuch bei La war es viel zu früh. „Dann schaue ich mir den Sonnenaufgang an“, dachte Saltner.",
+ "belohnung": {
+  "ep": 245,
+  "perlen": 24,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Schlafwagen",
+  "text": "Den Orient-Express gab es schon seit 1883. Reiche Leute schliefen darin auf dem Weg von Paris nach Konstantinopel. Auch heute fahren in Europa wieder mehr Nachtzüge. Man steigt am Abend ein und wacht in einem anderen Land auf."
+ },
+ "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp10_02b_das-weck-kissen.webp"
+}

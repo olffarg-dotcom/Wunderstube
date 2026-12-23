@@ -1,0 +1,155 @@
+{
+ "id": "bs09_l06",
+ "kapitel": 9,
+ "kapitelTitel": "Licht von unten",
+ "level": 6,
+ "titel": "Die Falle",
+ "buch": "Blindsicht (Peter Watts)",
+ "bild": "buecher/blindsicht/bilder/bs09_06_die-falle.webp",
+ "szene": "Diesmal wollen wir einen Scrambler lebend fangen. Sascha soll am Loch das Netz aufstellen. Doch der Plan geht sofort schief: Kaum sind wir unten, zappelt einer vor uns und flieht! Unsere Roboter reißen Bates und mich hinterher. Eine Biegung, ein Seitengang. Dort wimmelt es von ihnen. Und sie greifen nicht uns an, sondern den, den wir jagen. Zurück! Der Seitengang ist versperrt, die Horde kommt hinter uns her.\nAm Loch wartet Sascha. Jetzt muss alles stimmen: Bates schärft im Vorbeiflug die Falle. Das Netz schießt los. Schaum verschließt das Loch. Dann starten wir.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Flieht aus dem Bau!",
+   "breite": 7,
+   "hoehe": 10,
+   "wegpunkte": [
+    {
+     "x": 0,
+     "y": 0,
+     "name": "Seitengang"
+    },
+    {
+     "x": 4,
+     "y": 1,
+     "name": "Biegung"
+    },
+    {
+     "x": 3,
+     "y": 5,
+     "name": "Haupttunnel"
+    },
+    {
+     "x": 5,
+     "y": 9,
+     "name": "Loch"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 1,
+     "y": 2,
+     "kurz": "G",
+     "name": "Gewimmel"
+    },
+    {
+     "x": 2,
+     "y": 2,
+     "kurz": "G",
+     "name": "Gewimmel"
+    },
+    {
+     "x": 3,
+     "y": 3,
+     "kurz": "G",
+     "name": "Gewimmel"
+    },
+    {
+     "x": 4,
+     "y": 7,
+     "kurz": "E",
+     "name": "Zackige Engstelle†"
+    },
+    {
+     "x": 5,
+     "y": 7,
+     "kurz": "E",
+     "name": "Zackige Engstelle†"
+    },
+    {
+     "x": 3,
+     "y": 7,
+     "kurz": "E",
+     "name": "Zackige Engstelle†"
+    }
+   ],
+   "zuglimitPuffer": 4,
+   "rasterHinweis": "† Lage frei gezeichnet",
+   "tipps": [
+    "† Bleib oben, bis du an der Biegung bist. Um die Engstelle herum geht es außen."
+   ],
+   "minZuege": 18,
+   "notiz": "»Du hast ein kleines bisschen Angst vor deiner eigenen Macht.« So denkt sich Siri in Bates hinein. Sie hat Sarasti widersprochen, laut und deutlich, und dann seinen Befehl ausgeführt. »Du weißt nur, dass du ihm dabei geholfen hast.«"
+  },
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Jetzt muss alles stimmen. Ordne die Schritte der Falle.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Sascha stellt das Netz auf"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Bates schärft die Falle"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Das Netz schießt los"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Schaum verschließt das Loch"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Start"
+    }
+   ],
+   "minZuege": 5,
+   "zuglimitPuffer": 3,
+   "tipps": [
+    "† Ohne Netz keine Falle. Ganz am Ende hebt ihr ab."
+   ]
+  }
+ ],
+ "aufloesung": "Zwei Scrambler hingen im Netz, eng umeinandergeschlungen, und zitterten. „Der Blutsauger hat’s vorausgesagt“, hauchte Sascha. Alles hatte er nicht vorausgesagt. Warum hatten sie einen der Ihren zerrissen? Oder er wusste es und verschwieg es. Mir wurde schwarz vor Augen. Und Amanda Bates begann über einen Wechsel im Kommando nachzudenken.",
+ "belohnung": {
+  "ep": 260,
+  "perlen": 26,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Netze aus der Kanone",
+  "text": "Netzwerfer gibt es wirklich. Tierärzte und Wildhüter fangen damit Tiere, ohne sie zu verletzen. Raumfahrtingenieure haben 2018 sogar im All ein Netz verschossen, um Weltraummüll einzufangen."
+ },
+ "bildLoesung": "buecher/blindsicht/bilder/bs09_06b_gefangen.webp"
+}

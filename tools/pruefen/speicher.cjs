@@ -22,12 +22,12 @@ let schlecht = 0; const pruefe = (name, ok, info = '') => { if (!ok) schlecht++;
   await p.goto(url); await p.evaluate(() => navigator.serviceWorker.ready); await p.waitForFunction(() => navigator.serviceWorker.controller); await p.reload();
   const auf = async () => { await p.evaluate(() => { Menue.einstellungen(); [...document.querySelectorAll('details.einst-sek')].find(d => /Speicherplatz/.test(d.querySelector('summary').textContent)).open = true; }); await p.waitForSelector('.speicher-buch'); };
   const karte = titel => p.locator('.speicher-buch', { has: p.locator('h3', { hasText: titel }) });
-  const kopf = titel => karte(titel).locator('summary .hinweis-klein').textContent();
+  const kopf = titel => karte(titel).locator('summary .speicher-belegt').textContent();
   const teil = (titel, name) => karte(titel).locator('.speicher-teil', { has: p.locator('b', { hasText: name }) });
   const zaehle = re => p.evaluate(async q => { let n = 0; for (const k of await caches.keys()) for (const r of await (await caches.open(k)).keys()) if (new RegExp(q).test(r.url)) n++; return n; }, re);
   await p.evaluate(() => { const s = Spiel.konto.stand(); s.originalFrei = { goldkaefer: true, brief: true, nautilus1: true }; Spiel.konto.speichern(); });
 
-  await auf(); pruefe('frisch: überall nichts geladen', (await p.locator('.speicher-buch summary .hinweis-klein').allTextContents()).every(t => t === 'Nichts geladen'));
+  await auf(); pruefe('frisch: überall nichts geladen', (await p.locator('.speicher-buch summary .speicher-belegt').allTextContents()).every(t => t === 'Nichts auf diesem Gerät'));
   // Freischaltcode (Florian 22.12.): offen angeboten, ein Tipp auf „Noch nicht freigeschaltet“ öffnet das Fenster
   await karte('Schatzinsel').locator('summary').click(); const zu = teil('Schatzinsel', 'Original').getByText('Noch nicht freigeschaltet');
   pruefe('Code wird angeboten', /code/i.test(await p.textContent('.einstellungen')) && /code/i.test(await p.evaluate(() => { Buecher.waehlen('schatzinsel'); Hoerbuch.auswahl('original'); const o = document.querySelector('.overlay'), t = o.textContent; o.remove(); return t; })));
@@ -35,15 +35,16 @@ let schlecht = 0; const pruefe = (name, ok, info = '') => { if (!ok) schlecht++;
   await p.fill('.hb-code', 'falsch'); await p.click('text=Einlösen'); await p.getByText('Code passt nicht').waitFor(); pruefe('falscher Code: bleibt gesperrt', !(await p.evaluate(() => (Spiel.konto.stand().originalFrei || {}).schatzinsel)));
   await p.evaluate(async () => { const b = await crypto.subtle.digest('SHA-256', new TextEncoder().encode('schatzinsel:PROBE')); Buecher.get('schatzinsel').originalCodeHash = [...new Uint8Array(b)].map(x => x.toString(16).padStart(2, '0')).join(''); });
   await p.fill('.hb-code', 'probe'); await p.click('text=Einlösen'); await teil('Schatzinsel', 'Original').getByText('⤓').waitFor(); pruefe('richtiger Code: freigeschaltet', await p.locator('.hb-code').count() === 0);
-  // Kapitel 1 spielen (Texte und Bilder landen im Zwischenspeicher), Original hören (wird nicht gespeichert)
+  // Kapitel 1 spielen (Texte und Bilder landen im Zwischenspeicher), Original hören (die nächsten Abschnitte werden vorgeladen)
   await p.evaluate(async () => { for (const l of Buecher.get('nautilus1').levels.filter(l => l.kapitel === 1)) { await Buecher.voll(l); for (const u of [l.bild, l.bildLoesung]) await (await fetch(u)).blob(); }
     await Hoerbuch.original(Buecher.get('nautilus1'), 'b1k03'); });
-  await p.waitForFunction(() => Hoerbuch._lauf && Hoerbuch._lauf.ton.currentTime > 0.3); await p.evaluate(() => Hoerbuch._lauf.beenden(false));
+  await p.waitForFunction(() => Hoerbuch._lauf && Hoerbuch._lauf.ton.currentTime > 0.3); await p.evaluate(() => Hoerbuch._lauf.beenden(false)); await p.waitForFunction(async () => { const c = await caches.open('buch-nautilus-original'); return (await c.keys()).some(k => /m4a$/.test(k.url)); });
   await auf(); await karte('Meer · Teil I').first().locator('summary').click();
   const g = await teil('Meer · Teil I', 'Geschichte').first().textContent();
   pruefe('gespieltes Kapitel wird gezählt', /1 von 6 Kapiteln auf dem Gerät/.test(g), g);
-  pruefe('Teil II bleibt leer', (await karte('Teil II').locator('summary .hinweis-klein').textContent()) === 'Nichts geladen');
-  pruefe('Hören speichert nichts und die Seite sagt es', /Beim Hören kommt es aus dem Internet/.test(await teil('Meer · Teil I', 'Original').first().textContent()));
+  pruefe('Teil II bleibt leer', (await karte('Teil II').locator('summary .speicher-belegt').textContent()) === 'Nichts auf diesem Gerät');
+  pruefe('beim Hören vorgeladene Abschnitte werden gezählt', /Ein Teil auf dem Gerät/.test(await teil('Meer · Teil I', 'Original').first().textContent()));
+  pruefe('Summe steht zugeklappt am Buch', /^\d+(,\d)? MB auf diesem Gerät$/.test(await karte('Meer · Teil I').first().locator('summary .speicher-belegt').textContent()));
   await p.screenshot({ path: '/tmp/speicher-1.png' });
 
   // Anhalten: Laden beginnt an der Hörstelle
@@ -65,14 +66,14 @@ let schlecht = 0; const pruefe = (name, ok, info = '') => { if (!ok) schlecht++;
   await p.evaluate(() => Hoerbuch.original(Buecher.get('goldkaefer'), Buecher.get('goldkaefer').original[0].id));
   pruefe('Original spielt offline', await p.waitForFunction(() => Hoerbuch._lauf && Hoerbuch._lauf.ton.currentTime > 0.3, null, { timeout: 15000 }).then(() => true, () => false));
   await p.evaluate(() => Hoerbuch._lauf && Hoerbuch._lauf.beenden(false)); await auf();
-  pruefe('Anzeige offline', /MB auf dem Gerät/.test(await kopf('Goldkäfer')), await kopf('Goldkäfer'));
+  pruefe('Anzeige offline', /MB auf diesem Gerät/.test(await kopf('Goldkäfer')), await kopf('Goldkäfer'));
   await karte('Maelström').locator('summary').click(); await teil('Maelström', 'Geschichte').getByText('⤓').click();
   await p.getByText('Es fehlt noch etwas').waitFor({ timeout: 30000 }); pruefe('Laden ohne Netz: Meldung', true); abgelehnt = false;
 
   // Löschen betrifft nur das eine Buch
   if (!(await karte('Goldkäfer').getAttribute('open') !== null)) await karte('Goldkäfer').locator('summary').click();
   const vorher = await zaehle('poe/original/.*m4a');
-  await teil('Goldkäfer', 'Original').getByText('Löschen').click(); await p.getByText('Ja, löschen').click(); await teil('Goldkäfer', 'Original').getByText('Nicht auf dem Gerät').waitFor();
+  await teil('Goldkäfer', 'Original').getByText('Löschen').click(); await p.getByText('Ja, löschen').click(); await teil('Goldkäfer', 'Original').getByText('Nicht auf diesem Gerät').waitFor();
   const nachher = await zaehle('poe/original/.*m4a'), brief = await p.evaluate(() => Object.keys(Buecher.get('brief').originalAudio).length);
   pruefe('Löschen lässt das Nachbarbuch stehen', vorher > nachher && nachher === brief, `${vorher} → ${nachher}`);
   pruefe('keine Seitenfehler', !fehler.length, fehler.join(' | '));

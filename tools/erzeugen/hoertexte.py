@@ -11,6 +11,8 @@ BUECHER = {'nautilus': 'levels', 'poe': 'buecher/poe/levels', 'schatzinsel': 'bu
            'tom-sawyer': 'buecher/tom-sawyer/levels', 'robinson': 'buecher/robinson/levels',
            'jane-eyre': 'buecher/jane-eyre/levels',
            'stolz-und-vorurteil': 'buecher/stolz-und-vorurteil/levels',
+           'auf-zwei-planeten': 'buecher/auf-zwei-planeten/levels',
+           'blindsicht': 'buecher/blindsicht/levels',
            'sherlock-holmes': 'buecher/sherlock-holmes/levels',
            'seewolf': 'buecher/seewolf/levels',
            'alice': 'buecher/alice/levels',

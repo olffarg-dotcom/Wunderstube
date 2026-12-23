@@ -45,6 +45,6 @@ SONDER = {
  '09_01b': 'Morning mood, dew on the meadow outside.', '09_02b': 'The man in the shadow is unrecognizable.', '09_03': 'Exactly one pair of scissors in his hand, one cut leather sheath, one sewing basket, one hat on the table, one horse outside the window at a garden gate.', '09_05': 'Exactly six people.',
 }
 ANDERS = {}
-drucken('sinn-und-sinnlichkeit', 'Sinn und Sinnlichkeit', 'ss', 9, STIL, ZEIT, FIG, REF_TEXT, NAMEN, FIGUREN, SONDER, ANDERS,
+drucken('sinn-und-sinnlichkeit', 'Sinn und Sinnlichkeit', 'sn', 9, STIL, ZEIT, FIG, REF_TEXT, NAMEN, FIGUREN, SONDER, ANDERS,
         ['Mode der Regency-Zeit wie in „Stolz und Vorurteil“, aber andere Gesichter und Farben. Keine Ähnlichkeit mit Schauspielern der Verfilmungen.', 'Oberst Brandon trägt immer eine helle Flanellweste, sie ist ein Scherz durch das ganze Buch.'],
         neg_dazu='resemblance to film actors, legible text on letters', erwartet=82)

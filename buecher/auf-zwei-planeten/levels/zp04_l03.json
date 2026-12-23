@@ -1,0 +1,137 @@
+{
+ "id": "zp04_l03",
+ "kapitel": 4,
+ "kapitelTitel": "6356 Kilometer hoch",
+ "level": 3,
+ "titel": "Die Erde von oben",
+ "buch": "Auf zwei Planeten (Kurd Laßwitz)",
+ "bild": "buecher/auf-zwei-planeten/bilder/zp04_03_die-erde-von-oben.webp",
+ "szene": "Durch das Fernrohr der Martier schaut nicht einer allein. Es wirft ein großes Bild an die Wand, wie im Kino.† Las Vater Fru stellt es ein. Berlin ist grau vom Rauch. „Zeigen Sie uns meine Heimat!“, bittet Saltner. Das Bild wandert nach Süden. „München! Da steht die Bavaria, das ist eine riesige Frau aus Metall. Jetzt der Walchensee, ganz dunkel! Und da, der Ortler mit seinem Schnee!“ Saltner geht so nah heran, dass sein Schatten auf die Wand fällt. „Da ist die alte Burg! Und links daneben, der kleine weiße Punkt, das ist mein Haus. Da wohnt meine Mutter.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Finde fünf Dinge auf dem großen Bild an der Wand.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "Bavaria",
+     "x": 67.2,
+     "y": 70.8,
+     "r": 7.2,
+     "flaechen": [
+      {
+       "x": 60,
+       "y": 57.5,
+       "w": 14.5,
+       "h": 26.5
+      }
+     ]
+    },
+    {
+     "id": "z2",
+     "name": "Dunkler Bergsee",
+     "x": 46.5,
+     "y": 55.5,
+     "r": 4.4,
+     "flaechen": [
+      {
+       "x": 33,
+       "y": 53,
+       "w": 27,
+       "h": 5
+      },
+      {
+       "x": 15,
+       "y": 58,
+       "w": 45,
+       "h": 7
+      },
+      {
+       "x": 60,
+       "y": 53,
+       "w": 38,
+       "h": 4.3
+      }
+     ]
+    },
+    {
+     "id": "z3",
+     "name": "Berg voll Schnee",
+     "x": 63.0,
+     "y": 15.8,
+     "r": 20.9,
+     "flaechen": [
+      {
+       "x": 28,
+       "y": 4,
+       "w": 70,
+       "h": 23.5
+      },
+      {
+       "x": 0,
+       "y": 12,
+       "w": 50,
+       "h": 21
+      }
+     ]
+    },
+    {
+     "id": "z4",
+     "name": "Alte Burg",
+     "x": 68.5,
+     "y": 34.0,
+     "r": 10.7,
+     "flaechen": [
+      {
+       "x": 53,
+       "y": 28,
+       "w": 31,
+       "h": 12
+      },
+      {
+       "x": 49,
+       "y": 40,
+       "w": 34,
+       "h": 7
+      }
+     ]
+    },
+    {
+     "id": "z5",
+     "name": "Kleines weißes Haus",
+     "x": 36.2,
+     "y": 43.1,
+     "r": 3.7,
+     "flaechen": [
+      {
+       "x": 31,
+       "y": 41,
+       "w": 10.5,
+       "h": 4.2
+      }
+     ]
+    }
+   ],
+   "stoerer": [],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Hier ist nichts Gesuchtes.",
+   "tipps": [
+    "† Die Bavaria ist eine riesige Statue. Das Haus ist klein und weiß."
+   ],
+   "notiz": "»Da wohnt mein Mutterl«, sagt Saltner. La fragt vorher, warum die Bavaria ein Denkmal hat: »Hat sie ein Problem gelöst?« »Die Bierfrage«, antwortet Saltner."
+  }
+ ],
+ "aufloesung": "Saltner setzte sich auf einen Stuhl und hielt die Hände vor die Augen. La setzte sich leise neben ihn. „Willst du den Mars jetzt nicht mehr sehen?“, fragte sie. „Doch“, sagte er. „Aber heute war es ein bisschen viel auf einmal.“ Heimweh kannte La nicht. Sie dachte lange darüber nach.",
+ "belohnung": {
+  "ep": 155,
+  "perlen": 15,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Satellitenbilder",
+  "text": "Was Laßwitz sich ausdachte, kannst du heute selbst machen: Auf Karten im Internet findest du dein eigenes Haus von oben. Die Bilder dafür kommen von Satelliten und Flugzeugen."
+ },
+ "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp04_03b_heimweh.webp"
+}

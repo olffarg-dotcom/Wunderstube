@@ -1,0 +1,85 @@
+{
+ "id": "zp01_l04",
+ "kapitel": 1,
+ "kapitelTitel": "Zum Nordpol",
+ "level": 4,
+ "titel": "Eine Karte der Erde",
+ "buch": "Auf zwei Planeten (Kurd Laßwitz)",
+ "bild": "buecher/auf-zwei-planeten/bilder/zp01_04_eine-karte-der-erde.webp",
+ "szene": "„Schaut euch die bunten Figuren an“, sagt Torm leise. Saltner nimmt das Fernrohr. Da ist Grönland! Da ist Sibirien, da ganz Europa, unten sogar der Rand von Afrika. Jemand hat eine riesige Landkarte auf die Insel gezeichnet, so groß, dass man sie vom Himmel aus sieht. Saltner macht drei Fotos. „Wollen wir landen?“, fragt Torm. „Klar“, sagt Saltner. „Auf keinen Fall!“, sagt Grunthe. „Wer so etwas bauen kann, ist viel stärker als wir. Wir müssen unsere Nachricht nach Hause bringen. Wir sind Kundschafter und keine Eroberer.“ Torm denkt nach. Dann gibt er Grunthe recht.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was sehen die drei Männer?",
+   "frage": "Was zeigen die bunten Figuren?",
+   "optionen": [
+    {
+     "text": "eine Karte der Erde",
+     "richtig": true
+    },
+    {
+     "text": "ein Spielfeld"
+    },
+    {
+     "text": "einen Sternenhimmel"
+    }
+   ],
+   "tipps": [
+    "† Saltner erkennt darauf Grönland und Europa."
+   ],
+   "notiz": "»Wir dürfen uns nicht als Eroberer betrachten, sondern nur als Kundschafter«, sagt Grunthe. Die Karte zeigt Gegenden, die damals noch kein Mensch gesehen hatte. Nur das Stück gleich um den Pol fehlt, denn da ist ja das Loch."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was sehen die drei Männer?",
+   "frage": "Wie viele Fotos macht Saltner?",
+   "optionen": [
+    {
+     "text": "drei",
+     "richtig": true
+    },
+    {
+     "text": "keins"
+    },
+    {
+     "text": "hundert"
+    }
+   ],
+   "tipps": [
+    "† Zähle mit, wie oft er abdrückt."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was sehen die drei Männer?",
+   "frage": "Warum will Grunthe nicht landen?",
+   "optionen": [
+    {
+     "text": "Die Fremden sind viel stärker.",
+     "richtig": true
+    },
+    {
+     "text": "Er hat Angst vor Eisbären."
+    },
+    {
+     "text": "Dort ist es ihm zu heiß."
+    }
+   ],
+   "tipps": [
+    "† Wer so eine Insel bauen kann, kann noch viel mehr."
+   ]
+  }
+ ],
+ "aufloesung": "„Erst müssen wir hier weg“, sagte Torm. Sie spannten das Segel auf, aber das half nicht. Etwas zog den Ballon zur Mitte der Insel, und immer schneller drehte er sich im Kreis. Torm schrieb eilig eine Nachricht auf einen Streifen Papier. Dann öffnete Saltner den Käfig mit den Brieftauben.",
+ "belohnung": {
+  "ep": 115,
+  "perlen": 11,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Karten vom Himmel",
+  "text": "Eine Karte mit dem Nordpol in der Mitte heißt Polkarte. So eine Karte ist auf der Flagge der Vereinten Nationen. Als Laßwitz schrieb, hatte noch niemand die Erde von so weit oben gesehen."
+ },
+ "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp01_04b_brieftauben-fliegen-los.webp"
+}

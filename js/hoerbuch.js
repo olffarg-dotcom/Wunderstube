@@ -411,11 +411,11 @@
     function inhaltSpiel() {
       const p = buch && gemerkt('spiel', buch.id), lv = p && Spiel.levels().find(l => l.id === p.pos.split(':')[0]);
       const eintraege = Object.entries(kapitel).map(([nr, k]) => {
-        const n = k.liste.filter(geloest).length;
+        const n = k.liste.filter(geloest).length, vorab = !n && buch && (buch.titelVorab || {})[nr]; // gekürzter Titel, solange der volle zu viel verrät
         return $('button', { class: 'levelknopf' + (n ? '' : ' gesperrt'), disabled: !n,
           'aria-label': `Ab Kapitel ${nr} hören${n ? '' : ', noch nicht freigespielt'}`,
           onclick: () => { zu(); abspielen(k.liste.find(geloest)); } },
-          $('span', { text: `${nr}. ${k.titel}` }), $('span', { class: 'sterne', text: n ? `${n}/${k.liste.length}` : '🔒' }));
+          $('span', { text: `${nr}. ${vorab ? vorab.titel : k.titel}` }), $('span', { class: 'sterne', text: n ? `${n}/${k.liste.length}` : '🔒' }));
       });
       return [lv && geloest(lv) ? weiterKnopf(p, () => abspielen(lv, p)) : null,
         $('p', { class: 'hinweis-klein', text: 'Die Geschichte, wie du sie im Spiel erlebst. Ab welchem Kapitel? Es läuft von selbst weiter, so weit du gespielt hast.' }),

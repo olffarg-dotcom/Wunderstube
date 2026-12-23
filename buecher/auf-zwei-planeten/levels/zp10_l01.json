@@ -1,0 +1,85 @@
+{
+ "id": "zp10_l01",
+ "kapitel": 10,
+ "kapitelTitel": "Durch die Wüste Gol",
+ "level": 1,
+ "titel": "Das Haus ist weg",
+ "buch": "Auf zwei Planeten (Kurd Laßwitz)",
+ "bild": "buecher/auf-zwei-planeten/bilder/zp10_01_das-haus-ist-weg.webp",
+ "szene": "Saltner hat zwei Briefe in der Tasche. Einer ist von Isma an ihren Mann. Der andere soll die Menschen vor den Martiern warnen. Ell wollte nicht helfen. Vielleicht hilft La! Saltner fährt zu ihrem Haus. Da steht das Nachbarhaus mit den Tulpen-Erkern, und hier ... ist nichts. Nur Rasen. Las Haus ist weg! Auf einem Schild steht: „Verzogen nach Mari, Sei 614.“ Auf dem Mars zieht man nämlich mitsamt dem Haus um, über Nacht, auf Rollschlitten. Daheim wartet eine Nachricht. La hat in einen Sprechapparat gesprochen. „Wo stecktest du denn?“, sagt ihre Stimme. „Komm mich bitte vorläufig nicht besuchen.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was ist hier geschehen?",
+   "frage": "Was ist mit Las Haus passiert?",
+   "optionen": [
+    {
+     "text": "Es ist umgezogen.",
+     "richtig": true
+    },
+    {
+     "text": "Es ist abgebrannt."
+    },
+    {
+     "text": "Es ist unsichtbar."
+    }
+   ],
+   "tipps": [
+    "† Auf dem Mars nimmt man sein Haus einfach mit."
+   ],
+   "notiz": "»Wo stecktest du denn, mein geliebter Sal«, sagt Las Stimme aus dem Grammophon. Am Morgen war Saltner noch sicher gewesen, dass sie ihm hilft."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was ist hier geschehen?",
+   "frage": "Was hat Saltner in der Tasche?",
+   "optionen": [
+    {
+     "text": "zwei geheime Briefe",
+     "richtig": true
+    },
+    {
+     "text": "Las Hausschlüssel"
+    },
+    {
+     "text": "eine Landkarte vom Pol"
+    }
+   ],
+   "tipps": [
+    "† Er will sie zur Erde schicken, und niemand darf es wissen."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was ist hier geschehen?",
+   "frage": "Wie hat La ihm Bescheid gesagt?",
+   "optionen": [
+    {
+     "text": "mit einer Sprachaufnahme",
+     "richtig": true
+    },
+    {
+     "text": "mit einer Brieftaube"
+    },
+    {
+     "text": "mit einem Schild am Baum"
+    }
+   ],
+   "tipps": [
+    "† Er hört ihre Stimme, obwohl sie nicht da ist."
+   ]
+  }
+ ],
+ "aufloesung": "Saltner hörte sich die Stimme noch einmal an. Warum sollte er nicht kommen? Hatte sie jemanden lieber als ihn? Er war müde und traurig und auch ein bisschen eifersüchtig. „Ich fahre hin“, beschloss er. „Sofort!“ Den warmen Pelz nahm er mit.",
+ "belohnung": {
+  "ep": 235,
+  "perlen": 23,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Grammophon",
+  "text": "Der erste Apparat, der Stimmen speichern konnte, war zwanzig Jahre alt, als das Buch erschien. Laßwitz benutzt ihn wie einen Anrufbeantworter. So etwas gab es damals noch gar nicht!"
+ },
+ "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp10_01b_las-stimme.webp"
+}

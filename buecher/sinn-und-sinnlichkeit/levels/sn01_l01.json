@@ -1,0 +1,92 @@
+{
+ "id": "sn01_l01",
+ "kapitel": 1,
+ "kapitelTitel": "Abschied von Norland",
+ "level": 1,
+ "titel": "Das schrumpfende Versprechen",
+ "buch": "Sinn und Sinnlichkeit (Jane Austen)",
+ "bild": "buecher/sinn-und-sinnlichkeit/bilder/sn01_01_das-schrumpfende-versprechen.svg",
+ "szene": "In Norland wohnen Mrs. Dashwood und ihre drei Töchter. Der Vater ist gestorben. Das große Haus erbt John, ihr Halbbruder. „Hilf deinen Schwestern“, hatte der Vater gebeten. „Ich gebe ihnen dreitausend Pfund“, sagt John zu seiner Frau Fanny. „So viel? Und unser armer kleiner Sohn?“, ruft Fanny. „Na gut, die Hälfte.“ „Vielleicht lieber jedes Jahr ein bisschen?“ „Nein, dann hört das nie auf! Ab und zu fünfzig Pfund.“ „Dein Vater dachte sicher gar nicht an Geld. Schick ihnen mal einen Fisch!“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Wie schrumpft Johns Versprechen? Ordne vom größten bis zum kleinsten.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Dreitausend Pfund für alle"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Die Hälfte davon"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Jedes Jahr hundert Pfund"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Ab und zu fünfzig Pfund"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Ein bisschen Hilfe beim Umzug"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Manchmal ein Fisch"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Es wird mit jedem Satz weniger."
+   ],
+   "notiz": "Fanny redet so lange, bis nichts mehr übrig ist. Am Ende behauptet sie, der Vater habe »überhaupt nicht daran gedacht, dass du ihnen Geld gibst«. Jane Austen sagt nie: Fanny ist gemein. Sie lässt sie einfach reden."
+  }
+ ],
+ "aufloesung": "„Du hast ganz recht“, sagte John erleichtert. „Mehr hat mein Vater bestimmt nicht gemeint.“ Er war kein böser Mensch. Er war nur geizig, und Fanny war noch geiziger. Dann fiel ihr ein: Die Dashwoods hatten ja das schöne Porzellan geerbt! „Viel zu fein für ihr neues Zuhause“, fand sie.",
+ "belohnung": {
+  "ep": 100,
+  "perlen": 10,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Wer erbt?",
+  "text": "In England bekam früher oft ein einziger Mann das Haus und das ganze Land. Töchter gingen fast leer aus und durften kaum einen Beruf lernen. Darum war es für sie so wichtig, wen sie heiraten."
+ },
+ "bildLoesung": "buecher/sinn-und-sinnlichkeit/bilder/sn01_01b_das-schoene-porzellan.svg"
+}

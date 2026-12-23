@@ -148,6 +148,16 @@ window.AUTOREN = {
       'Viele nennen sie die Mutter der Science-Fiction.'
     ]
   },
+  lasswitz: {
+    name: 'Kurd Laßwitz', leben: '1848 in Breslau – 1910 in Gotha',
+    punkte: [
+      'Er war Lehrer für Mathematik und Physik an einem Gymnasium in Gotha. Dort unterrichtete er mehr als dreißig Jahre lang.',
+      'Er gilt als Begründer der deutschen Science-Fiction. Schon 1871 erschien eine Zukunftsgeschichte von ihm.',
+      'Einer seiner Schüler war Hans Dominik. Der schrieb später selbst berühmte Zukunftsromane.',
+      '„Auf zwei Planeten“ erschien 1897 und wurde in viele Sprachen übersetzt.',
+      'Seit 1980 gibt es einen Preis mit seinem Namen. Ihn bekommen die besten deutschen Science-Fiction-Geschichten.'
+    ]
+  },
   bronte: {
     name: 'Charlotte Brontë', leben: '1816 in Thornton (England) – 1855 in Haworth',
     punkte: [
@@ -167,6 +177,15 @@ window.AUTOREN = {
       'Ihr Name stand zu ihren Lebzeiten auf keinem ihrer Bücher. Auf dem ersten hieß es nur: „Von einer Dame“.',
       '1802 nahm sie einen Heiratsantrag an und sagte am nächsten Morgen wieder ab. Sie blieb unverheiratet.',
       'Seit 2017 ist sie auf der englischen Zehn-Pfund-Note zu sehen.'
+    ]
+  },
+  watts: {
+    name: 'Peter Watts', leben: 'geboren 1958 in Kanada',
+    punkte: [
+      'Er ist Biologe und hat über Robben geforscht. Seine Doktorarbeit handelt davon, wann Seehunde an Land gehen.',
+      '„Blindsight“ erschien 2006 und war 2007 für den Hugo Award nominiert, einen der wichtigsten Preise für Science-Fiction.',
+      'Er stellte den Roman unter einer freien Lizenz kostenlos ins Netz. Er selbst sagt, das habe seine Laufbahn gerettet.',
+      '2010 gewann er den Hugo Award für eine längere Erzählung.'
     ]
   }
 };

@@ -1,0 +1,85 @@
+{
+ "id": "sn08_l02",
+ "kapitel": 8,
+ "kapitelTitel": "Regen in Cleveland",
+ "level": 2,
+ "titel": "Wo ist Mama?",
+ "buch": "Sinn und Sinnlichkeit (Jane Austen)",
+ "bild": "buecher/sinn-und-sinnlichkeit/bilder/sn08_02_wo-ist-mama.svg",
+ "szene": "Marianne hat hohes Fieber. „Ansteckend“, sagt der Apotheker. Da packt Mrs. Palmer ihr Baby ein und fährt fort. Mrs. Jennings bleibt. „Ich gehe nicht, solange das Kind krank ist“, sagt sie. Auch Oberst Brandon bleibt. Am dritten Abend schläft Marianne unruhig. Plötzlich fährt sie hoch! „Kommt Mama?“ „Bald“, sagt Elinor. „Sie darf nicht über London fahren!“, ruft Marianne. „Dann sehe ich sie nie wieder!“ Ihre Augen glänzen. Sie weiß nicht mehr, wo sie ist. Elinor fühlt ihren Puls und erschrickt.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Jetzt musst du schnell und klug sein.",
+   "frage": "Was bedeutet Mariannes seltsames Reden?",
+   "optionen": [
+    {
+     "text": "Das Fieber ist sehr hoch.",
+     "richtig": true
+    },
+    {
+     "text": "Sie macht Spaß."
+    },
+    {
+     "text": "Sie will verreisen."
+    }
+   ],
+   "tipps": [
+    "† Bei hohem Fieber sieht und sagt man wirre Dinge."
+   ],
+   "notiz": "»Kommt Mama?«, ruft Marianne im Fieber. Die Mutter ist viele Stunden weit weg, und es gibt kein Telefon. Elinor macht sich Vorwürfe: Sie hatte in ihren Briefen geschrieben, es sei nicht so schlimm."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Jetzt musst du schnell und klug sein.",
+   "frage": "Wen holt Elinor zuerst?",
+   "optionen": [
+    {
+     "text": "den Apotheker",
+     "richtig": true
+    },
+    {
+     "text": "Bruder John"
+    },
+    {
+     "text": "Lucy"
+    }
+   ],
+   "tipps": [
+    "† Er kennt sich mit Krankheiten aus."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Jetzt musst du schnell und klug sein.",
+   "frage": "Wer soll noch kommen?",
+   "optionen": [
+    {
+     "text": "die Mutter",
+     "richtig": true
+    },
+    {
+     "text": "Willoughby"
+    },
+    {
+     "text": "Fanny"
+    }
+   ],
+   "tipps": [
+    "† Marianne ruft nach ihr."
+   ]
+  }
+ ],
+ "aufloesung": "Elinor lief die Treppe hinunter zum Oberst. Kaum hatte sie angefangen, sagte er schon: „Ich hole Ihre Mutter. Ich fahre sofort!“ Keine Frage, kein Zögern. Er rechnete aus, wann er zurück sein konnte: morgen Abend gegen zehn. Um Mitternacht rollte sein Wagen in die Dunkelheit.",
+ "belohnung": {
+  "ep": 240,
+  "perlen": 24,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Fieber",
+  "text": "Der Körper macht sich selbst heiß, damit er Viren und Bakterien besser bekämpfen kann. Viel trinken und ausruhen! Wenn jemand verwirrt redet oder schwer wach wird, muss sofort ein Arzt helfen."
+ },
+ "bildLoesung": "buecher/sinn-und-sinnlichkeit/bilder/sn08_02b_brandon-faehrt-los.svg"
+}

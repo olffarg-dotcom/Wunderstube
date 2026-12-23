@@ -3,7 +3,7 @@
 const { chromium } = require('playwright');
 const path = require('path');
 const fs = require('fs');
-const BUECHER = process.argv.slice(2).length ? process.argv.slice(2) : ['nautilus', 'poe', 'schatzinsel', 'silbersee', 'zeitmaschine', 'lovecraft', 'tom-sawyer', 'robinson', 'jane-eyre', 'stolz-und-vorurteil', 'sherlock-holmes', 'seewolf', 'alice', 'sturmhoehe', 'hund-der-baskervilles', 'dracula', 'frankenstein', 'sinn-und-sinnlichkeit'];
+const BUECHER = process.argv.slice(2).length ? process.argv.slice(2) : ['nautilus', 'poe', 'schatzinsel', 'silbersee', 'zeitmaschine', 'lovecraft', 'tom-sawyer', 'robinson', 'jane-eyre', 'stolz-und-vorurteil', 'blindsicht', 'auf-zwei-planeten', 'sherlock-holmes', 'seewolf', 'alice', 'sturmhoehe', 'hund-der-baskervilles', 'dracula', 'frankenstein', 'sinn-und-sinnlichkeit'];
 // Suchbild-Level aus den Level-Dateien suchen (die Kapitel werden im Spiel erst beim Öffnen geladen)
 const wurzel = path.join(__dirname, '..', '..');
 const suchLevel = buch => { const dir = buch === 'nautilus' ? path.join(wurzel, 'levels') : path.join(wurzel, 'buecher', buch, 'levels');

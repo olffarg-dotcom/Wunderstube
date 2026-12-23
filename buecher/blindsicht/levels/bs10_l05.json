@@ -1,0 +1,85 @@
+{
+ "id": "bs10_l05",
+ "kapitel": 10,
+ "kapitelTitel": "Die Gefangenen",
+ "level": 5,
+ "titel": "Wissen, ohne es zu wissen",
+ "buch": "Blindsicht (Peter Watts)",
+ "bild": "buecher/blindsicht/bilder/bs10_05_wissen-ohne-zu-wissen.webp",
+ "szene": "Susan verständigt sich jetzt mit Bildzeichen. Sie zeigt Streck vier Dinge und bittet ihn, sie zu nennen: eine Pyramide, einen Stern, Rorschach und einen Scrambler. Streck nennt nur drei. Den Scrambler lässt er aus. „Ein dummer Fehler für etwas so Kluges“, sagt sie. Dann wird sie nachdenklich. „Du kennst doch Blindsicht. Man sieht etwas und merkt es nicht. Vielleicht sind sie mit allen Sinnen so. Sie wissen die Antworten, Siri. Aber es ist fast, als wüssten sie nicht, dass sie es wissen.“ Ich versuche, mir so ein Leben vorzustellen. Es gelingt mir nicht.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was fällt Susan auf?",
+   "frage": "Was lässt Streck in seiner Antwort aus?",
+   "optionen": [
+    {
+     "text": "den Scrambler",
+     "richtig": true
+    },
+    {
+     "text": "den Stern"
+    },
+    {
+     "text": "Rorschach"
+    }
+   ],
+   "tipps": [
+    "† Drei nennt er. Eines fehlt."
+   ],
+   "notiz": "»Und das würde heißen – eine andere Erklärung, die passt, finde ich nicht –, dass er mich einfach *mochte*, trotz allem.« Siri begreift das erst viel später, »viel zu spät, um noch etwas daran zu ändern«."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was fällt Susan auf?",
+   "frage": "Womit vergleicht Susan die Scrambler?",
+   "optionen": [
+    {
+     "text": "mit Menschen, die Blindsicht haben",
+     "richtig": true
+    },
+    {
+     "text": "mit Schlafwandlern"
+    },
+    {
+     "text": "mit kleinen Kindern"
+    }
+   ],
+   "tipps": [
+    "† Man sieht etwas und merkt es nicht."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was fällt Susan auf?",
+   "frage": "Was vermutet sie?",
+   "optionen": [
+    {
+     "text": "Sie wissen etwas und merken es selbst nicht.",
+     "richtig": true
+    },
+    {
+     "text": "Sie wissen gar nichts."
+    },
+    {
+     "text": "Sie lügen immer."
+    }
+   ],
+   "tipps": [
+    "† „Es ist fast, als wüssten sie nicht, dass …“"
+   ]
+  }
+ ],
+ "aufloesung": "Sie bat mich mit den Augen um eine Antwort. Ich hatte keine. Zum ersten Mal merkte ich, dass ich auch meine Kameraden kaum noch lesen konnte. Cunningham hatte die Hälfte seiner selbst in Maschinen versteckt. Nur Isaac war immer leicht zu lesen gewesen. Vielleicht, weil er mich ließ. Vielleicht war er ein Freund gewesen.",
+ "belohnung": {
+  "ep": 180,
+  "perlen": 18,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Können, ohne zu wissen",
+  "text": "Du weißt, wie man Fahrrad fährt. Aber kannst du genau erklären, wie du das Gleichgewicht hältst? Die meisten können es nicht. Der Philosoph Michael Polanyi schrieb: Wir wissen mehr, als wir zu sagen wissen."
+ },
+ "bildLoesung": "buecher/blindsicht/bilder/bs10_05b_ein-freund.webp"
+}

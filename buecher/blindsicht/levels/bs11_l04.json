@@ -1,0 +1,90 @@
+{
+ "id": "bs11_l04",
+ "kapitel": 11,
+ "kapitelTitel": "Stell dir vor, du bist ein Scrambler",
+ "level": 4,
+ "titel": "Cunninghams Fragen",
+ "buch": "Blindsicht (Peter Watts)",
+ "bild": "buecher/blindsicht/bilder/bs11_04_cunninghams-fragen.webp",
+ "szene": "Meine Hand ist geheilt. Cunningham hat sie zusammengeflickt. „Jedem von uns zeigen Sie ein anderes Gesicht“, sagt er. Dann hält er mir vor, was er in Szpindels Aufzeichnungen gefunden hat: Ich habe auf der Theseus etwas gesehen, Arme mit vielen Gelenken. Und zwar, bevor wir bei Rorschach waren! Seit ich weiß, wie Scrambler aussehen, sehe ich nichts mehr. „Ein Teil von Ihnen ist dahintergekommen“, sagt Cunningham. „Er durfte es Ihnen nicht sagen. Also hat er Ihnen Bilder geschickt.“ Stell dir vor, du bist Cunningham. Bring diesen Siri dazu, sich selbst zu verstehen.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "ueberzeugen",
+   "aufgabe": "Sprich für Cunningham.",
+   "gegenueber": "Siri",
+   "anzeige": "Siri†",
+   "stufen": [
+    "wütend†",
+    "unsicher†",
+    "er begreift†"
+   ],
+   "reaktion": "† Siri wird nur noch wütender.",
+   "runden": [
+    {
+     "einwand": "Ich spiele nicht mit Menschen. Ich beobachte nur.",
+     "karten": [
+      {
+       "text": "Jedem von uns zeigen Sie ein anderes Gesicht.",
+       "richtig": true
+      },
+      {
+       "text": "† Dann beobachten Sie eben besser."
+      },
+      {
+       "text": "† Sie sind an allem schuld."
+      }
+     ],
+     "antwort": "† Siri ballt die geheilte Hand."
+    },
+    {
+     "einwand": "Die Gestalten kamen von Rorschach.",
+     "karten": [
+      {
+       "text": "Sie haben sie schon vorher gesehen.",
+       "richtig": true
+      },
+      {
+       "text": "† Sie haben sich alles ausgedacht."
+      },
+      {
+       "text": "† Das Schiff ist verhext."
+      }
+     ],
+     "antwort": "† Siri will etwas sagen und lässt es."
+    },
+    {
+     "einwand": "Wie hätte ich das wissen können?",
+     "karten": [
+      {
+       "text": "Ein Teil von Ihnen wusste es und schickte Ihnen Bilder.",
+       "richtig": true
+      },
+      {
+       "text": "† Die Scrambler haben es Ihnen gesagt."
+      },
+      {
+       "text": "† Sie haben eben geraten."
+      }
+     ],
+     "antwort": "† Siri starrt in den Rauch."
+    }
+   ],
+   "tipps": [
+    "† Lies nach, was Cunningham in den Aufzeichnungen gefunden hat."
+   ],
+   "notiz": "»Selbst jetzt wissen Sie nicht, was Sie wissen.« Cunningham klingt hart, aber nicht grausam. Er schließt sich selbst mit ein: »Sehen Sie nur, was man aus uns allen gemacht hat«."
+  }
+ ],
+ "aufloesung": "„Blindsicht“, murmelte ich. Man hatte mir gesagt, ich dürfe nur mitschreiben. Trotzdem hatte ein Teil von mir das Rätsel längst gelöst und mir Zettel unter dem Tisch zugesteckt. Ich hatte sie nur nicht gelesen. „Sehen Sie nur, was man aus Ihnen gemacht hat“, sagte Cunningham. Dann berührte er sein eigenes Gesicht.",
+ "belohnung": {
+  "ep": 190,
+  "perlen": 19,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Im Schlaf gelöst",
+  "text": "Der Chemiker August Kekulé erzählte, im Halbschlaf habe er eine Schlange gesehen, die sich in den Schwanz biss. So sei er auf die Ringform des Benzols gekommen. Ob die Geschichte stimmt, ist umstritten."
+ },
+ "bildLoesung": "buecher/blindsicht/bilder/bs11_04b_zettel-unter-dem-tisch.webp"
+}
