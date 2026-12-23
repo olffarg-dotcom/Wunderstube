@@ -10,65 +10,70 @@
  "sternzeit": null,
  "schritte": [
   {
-   "mechanik": "auswahl",
-   "aufgabe": "Was gibt es Neues bei den Bennets?",
-   "frage": "Wie heißt der neue Nachbar?",
-   "optionen": [
+   "mechanik": "ueberzeugen",
+   "aufgabe": "Du bist Mrs. Bennet. Bring deinen Mann dazu, Mr. Bingley zu besuchen.",
+   "gegenueber": "Mr. Bennet",
+   "anzeige": "Mr. Bennet†",
+   "stufen": [
+    "liest weiter†",
+    "hört zu†",
+    "macht Scherze†"
+   ],
+   "reaktion": "† Mr. Bennet liest ungerührt weiter.",
+   "runden": [
     {
-     "text": "Bingley",
-     "richtig": true
+     "einwand": "Ist er verheiratet oder ledig?",
+     "karten": [
+      {
+       "text": "Oh, ledig, mein Lieber! Und er hat ein großes Vermögen.",
+       "richtig": true
+      },
+      {
+       "text": "† Das habe ich vergessen."
+      },
+      {
+       "text": "† Verheiratet, mit fünf Töchtern."
+      }
+     ],
+     "antwort": "† Mr. Bennet blättert um."
     },
     {
-     "text": "Netherfield"
+     "einwand": "Wieso ist das ein Glück für unsere Mädchen?",
+     "karten": [
+      {
+       "text": "Er könnte doch eine von ihnen heiraten!",
+       "richtig": true
+      },
+      {
+       "text": "† Er schenkt jeder ein Pferd."
+      },
+      {
+       "text": "† Er wird ihr neuer Lehrer."
+      }
+     ],
+     "antwort": "† Mr. Bennet tut, als verstehe er nichts."
     },
     {
-     "text": "Morris"
+     "einwand": "Lässt er sich deshalb hier nieder?",
+     "karten": [
+      {
+       "text": "Unsinn! Aber Sie müssen ihn besuchen, sobald er kommt.",
+       "richtig": true
+      },
+      {
+       "text": "† Dann reden wir nicht mehr davon."
+      },
+      {
+       "text": "† Ja, das hat er mir geschrieben."
+      }
+     ],
+     "antwort": "Das ist mehr, als ich versprechen kann."
     }
    ],
    "tipps": [
-    "† Netherfield ist das Haus. Wie heißt der Mann, der dort einzieht?"
+    "† Mrs. Bennet denkt nur an eines: ihre fünf Töchter und den reichen, ledigen Nachbarn."
    ],
    "notiz": "So beginnt das Buch: »Es ist eine allgemein anerkannte Wahrheit, dass ein alleinstehender Mann im Besitz eines schönen Vermögens eine Frau braucht.« Der Satz ist ein Scherz. In Wahrheit sind es die Mütter, die einen reichen Schwiegersohn suchen."
-  },
-  {
-   "mechanik": "auswahl",
-   "aufgabe": "Was gibt es Neues bei den Bennets?",
-   "frage": "Warum freut sich Mrs. Bennet so?",
-   "optionen": [
-    {
-     "text": "Er könnte eine ihrer Töchter heiraten.",
-     "richtig": true
-    },
-    {
-     "text": "Er bringt ihr Geschenke mit."
-    },
-    {
-     "text": "Er will ihr Haus kaufen."
-    }
-   ],
-   "tipps": [
-    "† Er ist reich und nicht verheiratet. Und wie viele Töchter hat Mrs. Bennet?"
-   ]
-  },
-  {
-   "mechanik": "auswahl",
-   "aufgabe": "Was gibt es Neues bei den Bennets?",
-   "frage": "Was soll Mr. Bennet tun?",
-   "optionen": [
-    {
-     "text": "den Nachbarn besuchen",
-     "richtig": true
-    },
-    {
-     "text": "ein größeres Haus mieten"
-    },
-    {
-     "text": "einen Brief nach London schreiben"
-    }
-   ],
-   "tipps": [
-    "† Mrs. Bennet sagt es ihm, und er will es nicht versprechen."
-   ]
   }
  ],
  "aufloesung": "Mrs. Bennet klagte über ihre armen Nerven. „Ich habe große Achtung vor Ihren Nerven“, sagte ihr Mann. „Sie sind alte Freunde von mir.“ Nach dreiundzwanzig Jahren Ehe wusste sie noch immer nicht, wann er Spaß machte.",

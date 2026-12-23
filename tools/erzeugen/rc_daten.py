@@ -11,7 +11,8 @@ def such(aufgabe, ziele, stoerer, tipp): return suchbild(aufgabe, ziele, stoerer
 T = {}
 
 # ---------------------------------------------------------------- 1
-T[1, 1] = [('fragen', 'Was ist im Haus Crusoe los?', ['† Der Vater wünscht sich etwas anderes als Robinson.', '† Wer lebt am besten: der Arme, der Reiche oder …?', '† An wen denkt der Vater, bevor er weint?'])]
+T[1, 1] = [('ue', 'Du bist der Vater. Halte Robinson zu Hause.', 'Robinson', 'Robinson†', ('will fort†', 'nachdenklich†', 'gerührt†'),
+  ['† Er schaut aus dem Fenster.', '† Er senkt den Blick.', '† Er sieht die Tränen in deinen Augen.'], '† Was wünscht sich der Vater, was lobt er, und um wen weint er?', '† Er schüttelt den Kopf.')]
 T[1, 2] = [reihe('Halte das Schiff im Gleichgewicht. Merke dir, woher die Wellen kommen.', 'Wellen', ['Welle von links', 'Welle von rechts', 'Welle von vorn', 'Welle von hinten'], '† Sprich leise mit: links, rechts, vorn, hinten.')]
 T[1, 3] = [('leiste', 'Bringe die Sturmnacht in die richtige Reihenfolge.', '† Die Masten fallen, bevor jemand das Leck bemerkt.')]
 T[1, 4] = [('brett', 'Was spricht wofür?', '† Der Vater und sein Rat ziehen Robinson nach Hause. Geld und Scham ziehen ihn fort.')]

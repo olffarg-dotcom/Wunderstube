@@ -10,9 +10,104 @@
  "sternzeit": null,
  "schritte": [
   {
+   "mechanik": "suchbild",
+   "aufgabe": "Werde selbst Detektiv! Finde fünf Dinge im Zimmer.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "Silberband",
+     "x": 88.5,
+     "y": 24.5,
+     "r": 6.2,
+     "flaechen": [
+      {
+       "x": 82,
+       "y": 21,
+       "w": 13,
+       "h": 7
+      }
+     ]
+    },
+    {
+     "id": "z2",
+     "name": "Eisenspitze",
+     "x": 57.5,
+     "y": 55.2,
+     "r": 4.5,
+     "flaechen": [
+      {
+       "x": 53,
+       "y": 52.5,
+       "w": 9,
+       "h": 5.5
+      }
+     ]
+    },
+    {
+     "id": "z3",
+     "name": "Blanke Kaffeekanne",
+     "x": 84.0,
+     "y": 64.0,
+     "r": 13.0,
+     "flaechen": [
+      {
+       "x": 71,
+       "y": 55.5,
+       "w": 26,
+       "h": 17.0
+      }
+     ]
+    },
+    {
+     "id": "z4",
+     "name": "Kerze",
+     "x": 13.0,
+     "y": 33.0,
+     "r": 5.0,
+     "flaechen": [
+      {
+       "x": 8,
+       "y": 26.5,
+       "w": 10,
+       "h": 13.0
+      }
+     ]
+    },
+    {
+     "id": "z5",
+     "name": "Kaffeetasse",
+     "x": 59.5,
+     "y": 67.0,
+     "r": 5.3,
+     "flaechen": [
+      {
+       "x": 53,
+       "y": 64,
+       "w": 13,
+       "h": 6
+      },
+      {
+       "x": 76,
+       "y": 73,
+       "w": 19,
+       "h": 8
+      }
+     ]
+    }
+   ],
+   "stoerer": [],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Hier ist nichts Gesuchtes.",
+   "tipps": [
+    "† Das Silberband sitzt oben am Stock, die Spitze unten."
+   ],
+   "notiz": "Holmes sagt zu Watson: »Sie sind vielleicht selbst kein Licht, aber Sie leiten das Licht weiter.« Das klingt frech. Er meint: Watsons falsche Ideen helfen ihm, die richtigen zu finden. Ein schönes Lob ist das nicht gerade!"
+  },
+  {
    "mechanik": "auswahl",
-   "aufgabe": "Werde selbst Detektiv! Was verrät dir der Stock?",
-   "frage": "Warum ist die Spitze abgewetzt?",
+   "aufgabe": "Was verrät dir der Stock?",
+   "frage": "Die Eisenspitze ist abgewetzt. Was schließt du daraus?",
    "optionen": [
     {
      "text": "Der Besitzer geht viel zu Fuß.",
@@ -27,13 +122,12 @@
    ],
    "tipps": [
     "† Eisen nutzt sich auf der Straße ab."
-   ],
-   "notiz": "Holmes sagt zu Watson: »Sie sind vielleicht selbst kein Licht, aber Sie leiten das Licht weiter.« Das klingt frech. Er meint: Watsons falsche Ideen helfen ihm, die richtigen zu finden. Ein schönes Lob ist das nicht gerade!"
+   ]
   },
   {
    "mechanik": "auswahl",
-   "aufgabe": "Werde selbst Detektiv! Was verrät dir der Stock?",
-   "frage": "Wer hat in den Stock gebissen?",
+   "aufgabe": "Was verrät dir der Stock?",
+   "frage": "Und wer hat die Zahnabdrücke hinterlassen?",
    "optionen": [
     {
      "text": "ein Hund",
@@ -47,27 +141,7 @@
     }
    ],
    "tipps": [
-    "† Hunde tragen gern Stöcke im Maul."
-   ]
-  },
-  {
-   "mechanik": "auswahl",
-   "aufgabe": "Werde selbst Detektiv! Was verrät dir der Stock?",
-   "frage": "Wie konnte Holmes Watson sehen?",
-   "optionen": [
-    {
-     "text": "in der blanken Kaffeekanne",
-     "richtig": true
-    },
-    {
-     "text": "durch das Schlüsselloch"
-    },
-    {
-     "text": "in einem Fernrohr"
-    }
-   ],
-   "tipps": [
-    "† Sie glänzt wie ein Spiegel."
+    "† Sie tragen gern Stöcke im Maul."
    ]
   }
  ],

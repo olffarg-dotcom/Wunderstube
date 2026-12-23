@@ -10,7 +10,7 @@ def reihe(aufgabe, wort, glieder, tipp): return zeichen(abfolge(aufgabe, glieder
 def such(aufgabe, ziele, stoerer, tipp): return suchbild(aufgabe, ziele, stoerer, tipp, fehl=SUCH)
 T = {}
 # ---------------------------------------------------------------- 1
-T[1, 1] = [('fragen', 'Was gibt es Neues bei den Bennets?', ['† Netherfield ist das Haus. Wie heißt der Mann, der dort einzieht?', '† Er ist reich und nicht verheiratet. Und wie viele Töchter hat Mrs. Bennet?', '† Mrs. Bennet sagt es ihm, und er will es nicht versprechen.'])]
+T[1, 1] = [('ue', ['† Mr. Bennet blättert um.', '† Mr. Bennet tut, als verstehe er nichts.', 'Das ist mehr, als ich versprechen kann.'], '† Mrs. Bennet denkt nur an eines: ihre fünf Töchter und den reichen, ledigen Nachbarn.', '† Mr. Bennet liest ungerührt weiter.')]
 T[1, 2] = [('brett', 'Welche Schwester ist gemeint? Ordne die Hinweise.', '† Jane, Elizabeth und Mary sind die Älteren. Kitty und Lydia sind die Jüngsten.')]
 T[1, 3] = [('ue', ['† Mrs. Bennet schnappt nach Luft.', '† Mary denkt nach und weiß keine Antwort.', '† Mrs. Bennet springt vor Freude auf.'], '† Lies noch einmal, was Mr. Bennet vorhat: erst vorstellen, dann Mary fragen, zuletzt die Wahrheit.', '† Mrs. Bennet schüttelt nur den Kopf.')]
 T[1, 4] = [such('Finde fünf Dinge im Ballsaal.', [('Geiger', 20, 20, 9), ('Mr. Bingley tanzt mit Jane', 50, 48, 13), ('Zwei Schwestern in feinen Kleidern', 80, 40, 11), ('Mr. Darcy am Rand', 16, 48, 10), ('Elizabeth auf dem Stuhl', 74, 74, 11)], [],

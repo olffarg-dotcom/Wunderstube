@@ -10,65 +10,70 @@
  "sternzeit": null,
  "schritte": [
   {
-   "mechanik": "auswahl",
-   "aufgabe": "Was ist im Haus Crusoe los?",
-   "frage": "Was will Robinson werden?",
-   "optionen": [
+   "mechanik": "ueberzeugen",
+   "aufgabe": "Du bist der Vater. Halte Robinson zu Hause.",
+   "gegenueber": "Robinson",
+   "anzeige": "Robinson†",
+   "stufen": [
+    "will fort†",
+    "nachdenklich†",
+    "gerührt†"
+   ],
+   "reaktion": "† Er schüttelt den Kopf.",
+   "runden": [
     {
-     "text": "Seemann",
-     "richtig": true
+     "einwand": "Ich will nur eines: zur See fahren!",
+     "karten": [
+      {
+       "text": "Bleib hier! Du sollst Jurist werden.",
+       "richtig": true
+      },
+      {
+       "text": "† Dann werde lieber Soldat."
+      },
+      {
+       "text": "† Gut, ich kaufe dir ein Schiff."
+      }
+     ],
+     "antwort": "† Er schaut aus dem Fenster."
     },
     {
-     "text": "Jurist"
+     "einwand": "Was habe ich denn hier?",
+     "karten": [
+      {
+       "text": "Du lebst in der Mitte, nicht arm und nicht reich. So geht es einem am besten.",
+       "richtig": true
+      },
+      {
+       "text": "† Nichts, wir sind bettelarm."
+      },
+      {
+       "text": "† Du wirst hier einmal König."
+      }
+     ],
+     "antwort": "† Er senkt den Blick."
     },
     {
-     "text": "Soldat"
+     "einwand": "Und wenn ich trotzdem gehe?",
+     "karten": [
+      {
+       "text": "Denk an deinen Bruder. Er ging fort und ist gefallen.",
+       "richtig": true
+      },
+      {
+       "text": "† Dann bring mir etwas Schönes mit."
+      },
+      {
+       "text": "† Dann komme ich mit."
+      }
+     ],
+     "antwort": "† Er sieht die Tränen in deinen Augen."
     }
    ],
    "tipps": [
-    "† Der Vater wünscht sich etwas anderes als Robinson."
+    "† Was wünscht sich der Vater, was lobt er, und um wen weint er?"
    ],
    "notiz": "Robinsons Vater stammte aus Bremen und war Kaufmann. Auch die Mutter sollte helfen, ihn umzustimmen, aber der Vater blieb hart. »Der Junge könnte nun zu Hause sein Glück machen«, seufzte er. In der Fremde werde er »der unglücklichste Mensch von der Welt«."
-  },
-  {
-   "mechanik": "auswahl",
-   "aufgabe": "Was ist im Haus Crusoe los?",
-   "frage": "Welches Leben lobt der Vater?",
-   "optionen": [
-    {
-     "text": "das in der Mitte, nicht arm und nicht reich",
-     "richtig": true
-    },
-    {
-     "text": "das Leben eines Königs"
-    },
-    {
-     "text": "das Leben auf Reisen"
-    }
-   ],
-   "tipps": [
-    "† Wer lebt am besten: der Arme, der Reiche oder …?"
-   ]
-  },
-  {
-   "mechanik": "auswahl",
-   "aufgabe": "Was ist im Haus Crusoe los?",
-   "frage": "Warum kann der Vater nicht weitersprechen?",
-   "optionen": [
-    {
-     "text": "Er weint um den gefallenen Bruder.",
-     "richtig": true
-    },
-    {
-     "text": "Er ist wütend."
-    },
-    {
-     "text": "Er schläft ein."
-    }
-   ],
-   "tipps": [
-    "† An wen denkt der Vater, bevor er weint?"
-   ]
   }
  ],
  "aufloesung": "Robinson war tief gerührt. Er nahm sich fest vor, zu Hause zu bleiben. Aber schon nach wenigen Tagen war der gute Vorsatz verflogen. Fast ein Jahr später traf er im Hafen von Hull einen Freund. Der fuhr mit dem Schiff seines Vaters nach London und bot ihm freie Fahrt an. Robinson ging an Bord, ohne seinen Eltern ein Wort zu sagen.",

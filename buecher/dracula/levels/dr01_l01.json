@@ -10,65 +10,87 @@
  "sternzeit": null,
  "schritte": [
   {
-   "mechanik": "auswahl",
-   "aufgabe": "Was weißt du schon über Jonathans Reise?",
-   "frage": "Warum fährt Jonathan zum Grafen?",
-   "optionen": [
+   "mechanik": "kurs",
+   "aufgabe": "Reise mit Jonathan quer durch Europa bis zum Gasthaus „Goldene Krone“.",
+   "breite": 7,
+   "hoehe": 10,
+   "wegpunkte": [
     {
-     "text": "Er bringt Papiere für ein Haus.",
-     "richtig": true
+     "x": 0,
+     "y": 0,
+     "name": "London"
     },
     {
-     "text": "Er macht Urlaub."
+     "x": 1,
+     "y": 3,
+     "name": "München"
     },
     {
-     "text": "Er sucht einen Schatz."
+     "x": 3,
+     "y": 4,
+     "name": "Wien"
+    },
+    {
+     "x": 4,
+     "y": 6,
+     "name": "Budapest"
+    },
+    {
+     "x": 5,
+     "y": 8,
+     "name": "Klausenburg"
+    },
+    {
+     "x": 6,
+     "y": 9,
+     "name": "Goldene Krone"
     }
    ],
-   "tipps": [
-    "† Er arbeitet für einen Anwalt."
+   "sperren": [
+    {
+     "x": 1,
+     "y": 4,
+     "kurz": "A",
+     "name": "Alpen"
+    },
+    {
+     "x": 2,
+     "y": 4,
+     "kurz": "A",
+     "name": "Alpen"
+    },
+    {
+     "x": 2,
+     "y": 5,
+     "kurz": "A",
+     "name": "Alpen"
+    },
+    {
+     "x": 5,
+     "y": 6,
+     "kurz": "K",
+     "name": "Karpaten"
+    },
+    {
+     "x": 5,
+     "y": 7,
+     "kurz": "K",
+     "name": "Karpaten"
+    },
+    {
+     "x": 6,
+     "y": 6,
+     "kurz": "K",
+     "name": "Karpaten"
+    }
    ],
+   "zuglimitPuffer": 4,
+   "rasterHinweis": "† Lage frei gezeichnet",
+   "tipps": [
+    "† Um die Alpen geht es oben herum, an den Karpaten links vorbei."
+   ],
+   "minZuege": 15,
    "notiz": "Der Brief klingt freundlich: »Mein Freund, willkommen in den Karpaten. Ich erwarte Sie voller Ungeduld.« Warum haben dann alle Angst? Jonathan schreibt alles in sein Tagebuch, in geheimer Kurzschrift."
-  },
-  {
-   "mechanik": "auswahl",
-   "aufgabe": "Was weißt du schon über Jonathans Reise?",
-   "frage": "Wohin soll er morgen fahren?",
-   "optionen": [
-    {
-     "text": "zum Borgo-Pass",
-     "richtig": true
-    },
-    {
-     "text": "nach London"
-    },
-    {
-     "text": "ans Meer"
-    }
-   ],
-   "tipps": [
-    "† Es steht im Brief."
-   ]
-  },
-  {
-   "mechanik": "auswahl",
-   "aufgabe": "Was weißt du schon über Jonathans Reise?",
-   "frage": "Wer holt ihn dort ab?",
-   "optionen": [
-    {
-     "text": "der Wagen des Grafen",
-     "richtig": true
-    },
-    {
-     "text": "die Wirtin"
-    },
-    {
-     "text": "die Eisenbahn"
-    }
-   ],
-   "tipps": [
-    "† „Mein Wagen wartet auf Sie.“"
-   ]
   }
  ],
  "aufloesung": "Ich fragte den Wirt nach dem Grafen. Plötzlich verstand er mein Deutsch nicht mehr. Dabei hatte er mich vorher sehr gut verstanden! Er und seine Frau sahen sich erschrocken an und machten das Zeichen des Kreuzes. Mehr wollten sie nicht sagen. Das fand ich sehr geheimnisvoll und gar nicht gemütlich.",

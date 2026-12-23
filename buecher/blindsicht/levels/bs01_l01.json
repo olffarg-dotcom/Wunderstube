@@ -10,65 +10,72 @@
  "sternzeit": null,
  "schritte": [
   {
-   "mechanik": "auswahl",
-   "aufgabe": "Was ist damals auf dem Spielplatz geschehen?",
-   "frage": "Warum hat man Siri operiert?",
-   "optionen": [
+   "mechanik": "sortieren-c",
+   "aufgabe": "Denke wie Siri. Wie hilft jemand, der nichts fühlt? Ordne, was geschah, von der Operation an.",
+   "plaetze": [
     {
-     "text": "wegen seiner Epilepsie",
-     "richtig": true
+     "id": "g1",
+     "label": "1."
     },
     {
-     "text": "wegen eines Unfalls"
+     "id": "g2",
+     "label": "2."
     },
     {
-     "text": "weil seine Eltern ihn klüger machen wollten"
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
     }
    ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Man nimmt mir das halbe Gehirn heraus"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Sechs Kinder schlagen Pag"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Ich fühle kein Mitleid"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Geschichten loben den, der Schwächeren hilft"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Ich hebe einen Stein auf"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Pag weicht vor mir zurück"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 3,
    "tipps": [
-    "† Er hatte eine Krankheit."
+    "† Zuerst müsste er etwas fühlen. Erst als da nichts ist, fallen ihm die Geschichten ein."
    ],
    "notiz": "»Aber diesen Teil von mir hatte man zusammen mit der schadhaften Verdrahtung herausgeschnitten.« Siri meint sein Mitgefühl. Er erzählt das alles viel später, allein, »gefangen in einem Sarg, der über den Rand des Sonnensystems hinausfällt«."
-  },
-  {
-   "mechanik": "auswahl",
-   "aufgabe": "Was ist damals auf dem Spielplatz geschehen?",
-   "frage": "Was bringt Siri dazu, Pag zu helfen?",
-   "optionen": [
-    {
-     "text": "Er erinnert sich an Geschichten.",
-     "richtig": true
-    },
-    {
-     "text": "Er hat Mitleid."
-    },
-    {
-     "text": "Er ist wütend auf die sechs."
-    }
-   ],
-   "tipps": [
-    "† Fühlen kann er es nicht. Also muss er anders darauf kommen."
-   ]
-  },
-  {
-   "mechanik": "auswahl",
-   "aufgabe": "Was ist damals auf dem Spielplatz geschehen?",
-   "frage": "Wie reagiert Pag?",
-   "optionen": [
-    {
-     "text": "Er hat Angst vor Siri.",
-     "richtig": true
-    },
-    {
-     "text": "Er bedankt sich."
-    },
-    {
-     "text": "Er lacht über die Angreifer."
-    }
-   ],
-   "tipps": [
-    "† Lies den letzten Satz der Szene."
-   ]
   }
  ],
  "aufloesung": "„Du bist nicht mehr derselbe“, sagte Pag. „Ich glaube, Siri ist gestorben, und du bist irgendein anderer Junge, der aus dem Rest nachgewachsen ist.“ Vielleicht hatte er recht. Ich wurde groß, ich sah den Menschen zu und ahmte sie nach. Unter meinesgleichen blieb ich ein Außerirdischer. Das wurde nützlich, als die echten vorbeikamen.",

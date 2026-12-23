@@ -10,64 +10,130 @@
  "sternzeit": null,
  "schritte": [
   {
-   "mechanik": "auswahl",
-   "aufgabe": "Was hast du über dieses Haus erfahren?",
-   "frage": "Warum stehen die Bäume schief?",
-   "optionen": [
+   "mechanik": "suchbild",
+   "aufgabe": "Sieh dich vor Wuthering Heights um. Finde fünf Dinge.",
+   "ziele": [
     {
-     "text": "Der Wind weht hier so stark.",
-     "richtig": true
+     "id": "z1",
+     "name": "Schiefer Baum",
+     "x": 13.0,
+     "y": 36.0,
+     "r": 12.4,
+     "flaechen": [
+      {
+       "x": 0,
+       "y": 29,
+       "w": 26,
+       "h": 13.9
+      },
+      {
+       "x": 0,
+       "y": 43,
+       "w": 15,
+       "h": 15.5
+      }
+     ]
     },
     {
-     "text": "Jemand hat sie gebogen."
+     "id": "z2",
+     "name": "Stein über der Tür",
+     "x": 89.0,
+     "y": 35.0,
+     "r": 8.9,
+     "flaechen": [
+      {
+       "x": 78,
+       "y": 30,
+       "w": 22,
+       "h": 10
+      }
+     ]
     },
     {
-     "text": "Sie sind krank."
+     "id": "z3",
+     "name": "Herr Heathcliff",
+     "x": 68.0,
+     "y": 67.8,
+     "r": 16.0,
+     "flaechen": [
+      {
+       "x": 52,
+       "y": 42.5,
+       "w": 32,
+       "h": 50.5
+      }
+     ]
+    },
+    {
+     "id": "z4",
+     "name": "Herrn Lockwoods Hut",
+     "x": 29.0,
+     "y": 46.2,
+     "r": 6.7,
+     "flaechen": [
+      {
+       "x": 21,
+       "y": 42.5,
+       "w": 16,
+       "h": 7.5
+      }
+     ]
+    },
+    {
+     "id": "z5",
+     "name": "Heidekraut",
+     "x": 8.5,
+     "y": 83.0,
+     "r": 8.5,
+     "flaechen": [
+      {
+       "x": 0,
+       "y": 77,
+       "w": 17,
+       "h": 12
+      },
+      {
+       "x": 81,
+       "y": 86,
+       "w": 19,
+       "h": 13
+      },
+      {
+       "x": 7,
+       "y": 68.5,
+       "w": 11,
+       "h": 5.5
+      }
+     ]
     }
    ],
+   "stoerer": [],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Hier ist nichts Gesuchtes.",
    "tipps": [
-    "† Denk an den Namen des Hauses."
+    "† Der Wind kommt immer von derselben Seite. Schau nach links zum Baum."
    ],
    "notiz": "Das Buch beginnt 1801 wie ein Tagebuch. Herr Lockwood nennt die Gegend »Ein Schlaraffenland für Menschenfeinde«. Er glaubt, Heathcliff und er passten gut zusammen. Schon am nächsten Tag merkt er, wie sehr er sich irrt."
   },
   {
    "mechanik": "auswahl",
-   "aufgabe": "Was hast du über dieses Haus erfahren?",
-   "frage": "Was steht über der Tür?",
+   "aufgabe": "Was ging drinnen schief?",
+   "frage": "Du bist Herr Lockwood und stehst vor der großen Hündin. Was hättest du besser gelassen?",
    "optionen": [
     {
-     "text": "1500 und Hareton Earnshaw",
+     "text": "Grimassen schneiden",
      "richtig": true
     },
     {
-     "text": "1801 und Heathcliff"
+     "text": "Heathcliff besuchen"
     },
     {
-     "text": "nur das Wort Willkommen"
+     "text": "über der Tür lesen"
     }
    ],
    "tipps": [
-    "† Das Haus ist etwa dreihundert Jahre alt."
-   ]
-  },
-  {
-   "mechanik": "auswahl",
-   "aufgabe": "Was hast du über dieses Haus erfahren?",
-   "frage": "Warum werden die Hunde wild?",
-   "optionen": [
-    {
-     "text": "Herr Lockwood schneidet Grimassen.",
-     "richtig": true
-    },
-    {
-     "text": "Sie haben Hunger."
-    },
-    {
-     "text": "Heathcliff ruft sie."
-    }
-   ],
-   "tipps": [
-    "† Er hält es für einen Spaß."
+    "† Er hielt es für einen Spaß. Die Hündin nicht."
    ]
   }
  ],

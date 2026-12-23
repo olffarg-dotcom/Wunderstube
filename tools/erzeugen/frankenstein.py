@@ -3,7 +3,7 @@
 from buchpaket import bauen
 T = {}
 # ---------------------------------------------------------------- 1 Im ewigen Eis
-T[1, 1] = [('fragen', 'Was erfährst du über Kapitän Walton?', ['† Dort war noch nie ein Mensch.', '† Es hat mit einer Nadel zu tun.', '† Er hat niemanden, mit dem er alles teilen kann.'])]
+T[1, 1] = [('brett', '† Nur eines fehlt ihm. Das steht ganz am Ende des Briefs.')]
 T[1, 2] = [('folge', 'Was geschah an diesem Tag nacheinander?', 'Ereignisse', ['Eis', 'Nebel', 'Hundeschlitten', 'Fernrohr', 'Krachen'], '† Zuerst waren wir eingeschlossen. Das Krachen kam in der Nacht.')]
 T[1, 3] = [('kurs', 'Steuere die Scholle mit dem Fremden sicher zum Schiff.', [(0, 9), (3, 8), (6, 6), (3, 4), (1, 2), (5, 0)], [('E', 'Eisberg', [(3, 7), (3, 6), (4, 6)]), ('S', 'Spitze Schollen', [(2, 1), (3, 1), (3, 2)])], '† Fahr rechts um den Eisberg, dann links an den spitzen Schollen vorbei.'),
   ('ue', 'Der Fremde ist traurig. Wie sprichst du mit ihm?', 'Der Fremde', 'Der Fremde†', ('stumm†', 'dankbar†', 'vertrauensvoll†'),

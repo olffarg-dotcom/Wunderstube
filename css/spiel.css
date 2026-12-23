@@ -561,6 +561,10 @@ body.hb-mini-an #spiel .schirm { bottom: calc(58px + env(safe-area-inset-bottom)
 .bib-weiter b { font-weight: normal; color: #f6deb0; font-size: 14px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; }
 .bib-weiter .klein { font-size: 11px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; }
 .bib-weiter:disabled { opacity: .55; }
+.bib-anfang p { margin: 4px 0 0; font-size: 13px; color: #e8d3a6; }
+.bib-knoepfe.drei { grid-template-columns: repeat(3, 1fr); gap: 6px; margin-top: 4px; }
+.bib-knoepfe.drei .bib-weiter { padding: 6px 7px; border-color: #d9b45c; }
+.bib-knoepfe.drei b { font-size: 13px; }
 .bib-hilfe { margin: 6px 0 0; font-size: 12px; color: #e8d3a6; }
 .bib-hilfe p { margin: 0; }
 .bib-hilfe .bib-neu { font-size: 12px; color: #d9c49a; margin-top: 2px; padding: 2px 0; min-height: 0; }
@@ -639,6 +643,26 @@ body.hb-mini-an #spiel .schirm { bottom: calc(58px + env(safe-area-inset-bottom)
 .buchseite .bs-knoepfe .klein { font-size: 12px; opacity: .8; }
 .buchseite .bs-breit { grid-column: 1 / 3; }
 .buchseite .gesperrt { opacity: .65; }
+.buchseite .bs-mehr { margin-top: 12px; }
+.buchseite .bs-mehr summary { min-height: var(--ziel); display: flex; align-items: center; justify-content: center; gap: 6px; cursor: pointer; list-style: none; border: 2px solid var(--rand); border-radius: 6px; }
+.buchseite .bs-mehr summary::-webkit-details-marker { display: none; }
+.buchseite .bs-mehr summary::after { content: '▾'; }
+.buchseite .bs-mehr[open] summary::after { content: '▴'; }
+.buchseite .bs-mehr .bs-knoepfe { margin-top: 9px; }
+.melden { display: block; margin: 14px 0 0; font-size: 13px; color: inherit; opacity: .85; }
+/* Lösung nach dem Überspringen (js/loesung.js) */
+.loesung { max-height: 42vh; overflow-y: auto; border: 1px solid var(--rand); border-radius: 6px; padding: 8px 10px; text-align: left; }
+.loesung h3 { margin: 0 0 4px; }
+.loesung-teil + .loesung-teil { margin-top: 10px; }
+.loesung-liste { margin: 4px 0 0; padding-left: 20px; line-height: 1.4; }
+.loesung-liste li { margin: 3px 0; }
+.loesung-bild { position: relative; width: 62%; margin: 6px auto; background-size: 100% 100%; border-radius: 4px; }
+.loesung-bild span { position: absolute; transform: translate(-50%, -50%); min-width: 20px; height: 20px; line-height: 20px; border-radius: 10px; text-align: center; font-size: 12px; font-weight: bold; color: #fff; background: #8c1d18; border: 1px solid #fff; }
+.loesung-karte svg { display: block; width: 62%; margin: 6px auto; border: 1px solid var(--rand); }
+.loesung-karte .sperre { fill: currentColor; opacity: .25; }
+.loesung-karte path { fill: none; stroke: #8c1d18; stroke-width: .22; stroke-linejoin: round; stroke-linecap: round; }
+.loesung-karte circle { fill: #8c1d18; }
+.loesung-karte text { fill: #fff; font-size: .62px; font-weight: bold; text-anchor: middle; }
 .karton.register { max-height: 82vh; overflow-y: auto; text-align: left; }
 .karton.register h3 { margin: 12px 0 4px; }
 .reg-eintrag { margin: 6px 0; } .reg-eintrag p { margin: 2px 0 0; font-size: 14px; line-height: 1.35; }

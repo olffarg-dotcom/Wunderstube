@@ -3,7 +3,8 @@
 from buchpaket import bauen
 T = {}
 # ---------------------------------------------------------------- 1 Bakerstraße 221b
-T[1, 1] = [('fragen', 'Wer ist Doktor Watson?', ['† Sein Gesicht ist braun gebrannt. Dort war es heiß.', '† Denke an sein Geld.', '† Dort stehen viele Glasflaschen, und kranke Leute sind auch nicht weit.'])]
+T[1, 1] = [('ue', 'Antworte wie Watson. Finde mit Stamfords Hilfe eine Wohnung.', 'Stamford', 'Stamford†', ('mitleidig†', 'erstaunt†', 'hilfsbereit†'),
+  ['† Er hebt überrascht den Kopf.', 'Ein Bekannter. Er arbeitet im Labor des Krankenhauses.', '† Gut, dann gehen wir zu ihm.'], '† Watson braucht ein billiges Zimmer, und er ist neugierig.', '† Er sieht dich fragend an.')]
 T[1, 2] = [('leiste', '† Erst braucht Holmes einen Tropfen Blut. Die Kristalle kommen vor der klaren Flüssigkeit.')]
 T[1, 3] = [('brett', '† Was Holmes für seine Arbeit braucht, weiß er. Alles andere vergisst er.')]
 T[1, 4] = [('brett', '† Braun wird man in der Sonne. Wer krank war, sieht mager aus.')]

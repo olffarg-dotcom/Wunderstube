@@ -116,7 +116,7 @@
     Spiel.reise(lv); const k = await T.bis(() => { const b = T.knopf('Zur Aufgabe'), x = q('.text'); return b && x && x.style.height ? b : null; }); if (!k) { T.melde('Ablauf', 'Szene öffnet nicht'); return false; } await new Promise(r => requestAnimationFrame(() => r()));
     return k;
   }
-  const ergebnis = async () => { const d = await T.bis(() => { const x = T.dialog(); return x && /Gelöst|Fassung verloren/.test(x.getAttribute('aria-label')) ? x : null; }, 6000); return d; };
+  const ergebnis = async () => { const d = await T.bis(() => { const x = T.dialog(); return x && /Gelöst|Übersprungen|Fassung verloren/.test(x.getAttribute('aria-label')) ? x : null; }, 6000); return d; };
   async function schritteSpielen(vorher) { // alle Schritte bis zum Ergebnis
     for (let n = 0; n < 12; n++) {
       const l = lauf(); if (!l || l.vorbei) return;
