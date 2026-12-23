@@ -33,7 +33,29 @@
 
   // ---------- Daten ----------
   const werke = () => (window.Buecher ? Buecher.alle() : []);
+  // Zwei Regale (Florian 23.12.2026): 0 = Hauptregal (stand.regal), 1 = Archiv (stand.regalArchiv, gleicher Aufbau,
+  // ohne Truhe). Neue Bücher kommen immer ins Hauptregal. Alle Funktionen unten arbeiten auf dem Regal `seite`.
+  let seite = 0;
+  const leer = () => ({ boeden: [[], [], [], [], []], liegend: {}, x: {} });
+  const daten = k => (k ? K.stand().regalArchiv : K.stand().regal) || { boeden: [], liegend: {}, x: {} };
+  function mitSeite(k, f) { const alt = seite; seite = k; try { return f(); } finally { seite = alt; } }
+  function archivPruefen(ids) {
+    const st = K.stand();
+    let a = st.regalArchiv;
+    if (!a || !Array.isArray(a.boeden) || a.boeden.length !== 5) a = st.regalArchiv = leer();
+    a.liegend = a.liegend && typeof a.liegend === 'object' ? a.liegend : {};
+    a.x = a.x && typeof a.x === 'object' ? a.x : {};
+    const da = new Set();
+    a.boeden = a.boeden.map(b => (Array.isArray(b) ? b : []).map(e => (Array.isArray(e) ? e : [e]).filter(id => id !== TRUHE && ids.has(id) && !da.has(id) && da.add(id))).filter(e => e.length));
+    for (const k of Object.keys(a.x)) if (!da.has(k) || !(a.x[k] >= 0 && a.x[k] <= 1)) delete a.x[k];
+    return da;
+  }
   function regal() {
+    const ids = new Set([...werke().map(w => w.id), TRUHE]), imArchiv = archivPruefen(ids);
+    const r = mitSeite(0, () => hauptregal(ids, imArchiv));
+    return seite ? K.stand().regalArchiv : r;
+  }
+  function hauptregal(ids, imArchiv) {
     const st = K.stand();
     let r = st.regal;
     if (!r || !Array.isArray(r.boeden) || r.boeden.length !== 5) r = st.regal = { boeden: [[], [], [], [], []], liegend: {}, x: {}, sortiert: false };
@@ -41,9 +63,9 @@
     r.liegend = r.liegend || {};
     r.x = r.x && typeof r.x === 'object' ? r.x : {};
     // aufräumen: Unbekanntes raus, Doppeltes raus
-    const da = new Set(), ids = new Set([...werke().map(w => w.id), TRUHE]);
+    const da = new Set(imArchiv);
     r.boeden = r.boeden.map(b => (Array.isArray(b) ? b : []).map(e => (Array.isArray(e) ? e : [e]).filter(id => ids.has(id) && !da.has(id) && da.add(id))).filter(e => e.length));
-    for (const k of Object.keys(r.x)) if (!da.has(k) || !(r.x[k] >= 0 && r.x[k] <= 1)) delete r.x[k];
+    for (const k of Object.keys(r.x)) if (!da.has(k) || imArchiv.has(k) || !(r.x[k] >= 0 && r.x[k] <= 1)) delete r.x[k];
     const fehlt = [...ids].filter(id => !da.has(id));
     if (fehlt.length) {
       // Hat der Leser noch nie selbst geordnet, wird alles neu und gleichmäßig verteilt (Florian 22.12.2026: neue
@@ -59,6 +81,27 @@
   }
   // Neue Bücher eines Autors zusammen in die größte Lücke (zwischen den Einträgen oder am Rand) eines Bodens,
   // links angelehnt an das Buch davor; passt die Gruppe nirgends am Stück, Buch für Buch
+  // Bücher ins andere Regal stellen (Buchseite oder im Ordnen-Modus an den Bildschirmrand ziehen)
+  function umstellen(ids, nach) {
+    if (ids.includes(TRUHE)) { Spiel.meldung('Die Truhe bleibt im Hauptregal'); return false; }
+    regal();
+    for (const k of [0, 1]) {
+      const r = daten(k);
+      r.boeden = r.boeden.map(b => b.map(e => e.filter(id => !ids.includes(id))).filter(e => e.length));
+      ids.forEach(id => { delete r.x[id]; delete r.liegend[id]; });
+    }
+    mitSeite(nach, () => einstellen(daten(nach), ids));
+    K.speichern(); return true;
+  }
+  const imArchiv = id => archivIds().has(id);
+  function wechseln(k, richtung) {
+    if (k === seite) return;
+    seite = k; start();
+    const rh = document.querySelector('.bibliothek .regal-rahmen');
+    if (rh && document.documentElement.dataset.bewegung !== 'wenig') rh.classList.add(richtung || (k ? 'von-rechts' : 'von-links'));
+  }
+
+  let voll = false;
   function einstellen(r, ids) {
     const W = nutzBreite(), g = LUECKE * skala();
     let best = null;
@@ -73,7 +116,9 @@
     if (!best) {
       if (ids.length > 1) return ids.forEach(id => einstellen(r, [id]));
       const n = r.boeden.reduce((m, b, k) => (b.length < r.boeden[m].length ? k : m), 0);
-      r.boeden[n].push([ids[0]]); lage(r.boeden[n], n); return;
+      r.boeden[n].push([ids[0]]); lage(r.boeden[n], n);
+      if (!seite) voll = true; // Hinweis beim nächsten Zeichnen: Platz schaffen mit dem Archiv
+      return;
     }
     let x = best.x;
     for (const id of ids) { r.boeden[best.n].push([id]); r.x[id] = Math.round(x / W * 10000) / 10000; x += breiteVon([id], best.n) + g; }
@@ -82,8 +127,9 @@
   // Anfangsordnung: Bücher eines Autors zusammen, die Autoren der Reihe nach so auf die 5 Böden verteilt, dass der
   // vollste Boden möglichst wenig voll ist (Florian 22.12.2026: unten war alles vollgestopft); die Truhe rechts auf
   // den Boden mit dem meisten Platz. Passt ein Autor nicht auf einen Boden, wird Buch für Buch verteilt.
+  const archivIds = () => new Set(daten(1).boeden.flat(2));
   function anfang() {
-    const ws = werke(), g = LUECKE * skala(), N = 5;
+    const imArchiv = archivIds(), ws = werke().filter(w => !imArchiv.has(w.id)), g = LUECKE * skala(), N = 5;
     const gruppen = [];
     for (const w of ws) { const l = gruppen[gruppen.length - 1]; if (l && l.autor === w.autorId) l.ids.push(w.id); else gruppen.push({ autor: w.autorId, ids: [w.id] }); }
     const teile = gruppen.every(gr => passt([], null, 0) && gr.ids.reduce((a, id) => a + dicke(id) + g, 0) <= innenBreite() - 4) ? gruppen : ws.map(w => ({ ids: [w.id] }));
@@ -116,13 +162,13 @@
   function hoehe(id, n) { const w = Buecher.get(id); return Math.round(fachHoehe(n) * (w ? art(w).hoehe : 0.86) * (B.buchFaktor || 1)); }
   // Breite eines Eintrags auf dem Boden: stehend = Dicke, liegend/Stapel = Höhe des längsten Buchs, Truhe fest
   function breiteVon(e, n) {
-    const r = K.stand().regal || { liegend: {} };
+    const r = daten(seite);
     if (e[0] === TRUHE) return Math.round(TRUHE_B * skala());
     if (e.length > 1 || r.liegend[e[0]]) return Math.max(...e.map(id => hoehe(id, n)));
     return dicke(e[0]);
   }
   function hoeheVon(e, n) {
-    const r = K.stand().regal || { liegend: {} };
+    const r = daten(seite);
     if (e[0] === TRUHE) return Math.round(TRUHE_B * skala() / TRUHE_SEITEN);
     if (e.length > 1 || r.liegend[e[0]]) return e.reduce((a, id) => a + dicke(id), 0);
     return hoehe(e[0], n);
@@ -139,7 +185,7 @@
   // abgelegt) behält seinen Platz, die Nachbarn weichen aus. Ordnet den Boden nach der Lage und speichert sie zurück.
   const nutzBreite = () => innenBreite() - 6;
   function lage(boden, n, fest) {
-    const r = K.stand().regal, W = nutzBreite(), g = LUECKE * skala();
+    const r = daten(seite), W = nutzBreite(), g = LUECKE * skala();
     let weiter = 0;
     const it = boden.map(e => {
       const w = breiteVon(e, n), x = r.x[e[0]] != null ? r.x[e[0]] * W : weiter;
@@ -190,18 +236,20 @@
         ordnen ? $('button', { class: 'haupt bib-fertig', text: 'Fertig', onclick: () => { ordnen = false; start(); } })
           : $('button', { 'aria-label': 'Einstellungen', class: 'zahnrad', text: '⚙', onclick: () => Menue.einstellungen(start) })),
       ordnen ? $('div', { class: 'bib-hilfe' },
-        $('p', { text: 'Ziehen zum Verschieben · Antippen zum Hinlegen oder Aufstellen · Liegende Bücher lassen sich stapeln' }),
-        $('button', { class: 'link bib-neu', text: '↺ Alle Bücher neu verteilen', onclick: () => {
+        $('p', { text: `Ziehen zum Verschieben · Antippen zum Hinlegen oder Aufstellen · Liegende Bücher lassen sich stapeln · An den Bildschirmrand ziehen: ${seite ? 'zurück ins Regal' : 'ins Archiv'}` }),
+        seite ? null : $('button', { class: 'link bib-neu', text: '↺ Alle Bücher neu verteilen', onclick: () => {
           const r = regal(); r.boeden = anfang(); r.x = { [TRUHE]: 1 }; r.liegend = {}; r.sortiert = false; K.speichern(); start();
         } }))
         : $('div', { class: 'bib-knoepfe' }, weiterlesenKnopf(st), weiterhoerenKnopf(st)));
     const d3 = will3d();
     if (d3) laden3d();
     B = d3 ? BILDER.d3 : BILDER.flach;
-    const bild = $('div', { class: 'regal-bild' + (d3 && R3 ? ' regal3d' : ''), role: 'list', 'aria-label': 'Bücherregal',
+    const bild = $('div', { class: 'regal-bild' + (d3 && R3 ? ' regal3d' : '') + (seite ? ' archiv' : ''), role: 'list', 'aria-label': seite ? 'Archiv' : 'Bücherregal',
       style: `background-image:url(${B.bild})` });
     const rahmen = $('div', { class: 'regal-rahmen' }, bild);
     schirm.append(kopf, rahmen, $('div', { class: 'bib-fuss' },
+      $('span', { class: 'bib-punkte' }, [0, 1].map(k => $('button', { class: 'bib-punkt' + (k === seite ? ' an' : ''),
+        'aria-label': k ? 'Archiv' : 'Hauptregal', 'aria-current': k === seite ? 'true' : null, onclick: () => wechseln(k) }))),
       $('button', { class: 'link', text: 'ⓘ Über das Spiel', onclick: () => Menue.ueber(start) }),
       $('button', { class: 'link', text: '✉ Rückmeldung', onclick: () => Menue.rueckmeldung('Bibliothek') })));
     Spiel.zeige(schirm);
@@ -212,18 +260,23 @@
     mass = { breite, hoehe: Math.max(Math.round(breite / B.seiten), Math.min(Math.floor(verfuegbar), Math.round(breite / B.seiten * 1.15))) };
     bild.style.width = rahmen.style.width = breite + 'px'; bild.style.height = rahmen.style.height = mass.hoehe + 'px';
     const r = regal(); // erst jetzt: Einsortieren neuer Bücher rechnet mit den Maßen dieses Regals
+    if (seite) {
+      bild.append($('div', { class: 'archiv-schild', text: 'Archiv' }));
+      if (!r.boeden.some(b => b.length)) bild.append($('p', { class: 'archiv-leer', text: 'Hier stehen die Bücher, die du ins Archiv stellst. Auf der Buchseite: „Ins Archiv stellen“.' }));
+    }
+    if (voll && !seite) { voll = false; setTimeout(() => Spiel.meldung('Das Regal ist voll. Stell Bücher ins Archiv, dann ist wieder Platz.'), 300); }
     bild.style.setProperty('--rs', skala().toFixed(3)); // Schrift auf den Rücken wächst mit dem Regal
     r.boeden.forEach((b, n) => bild.append(bodenEl(b, n)));
     einpassen(bild);
     if (d3 && R3) { R3.zeichnen(bild, B); R3.wackeln(ordnen && !(document.documentElement.dataset.bewegung === 'wenig')); }
-    if (!ordnen) zoombar(rahmen, bild);
+    if (!ordnen) zoombar(rahmen, bild, dx => wechseln(dx < 0 ? 1 : 0, dx < 0 ? 'von-rechts' : 'von-links'));
     if (!st.eingefuehrt && window.Menue) Menue.einfuehrung();
   }
   // ---------- Regal mit zwei Fingern vergrößern (Florian 21.12.2026: Titel auf dem Handy lesen) ----------
   // Bleibt vergrößert; mit einem Finger verschieben; „Ganzes Regal“ oder Zusammenziehen setzt zurück.
   // Nicht im Ordnen-Modus (Ziehen rechnet mit Bildschirmpunkten). Die Seite selbst zoomt nicht (viewport user-scalable=no).
   let zoomGeste = false; // während einer Zwei-Finger-Geste: Bücher nicht öffnen, kein langer Druck
-  function zoombar(rahmen, bild) {
+  function zoombar(rahmen, bild, wischen) {
     const W = rahmen.clientWidth, H = rahmen.clientHeight;
     let z = { s: 1, x: 0, y: 0 }, an = null;
     const zurueck = $('button', { class: 'regal-zoom-zurueck', hidden: true, text: '⤢ Ganzes Regal', onclick: () => setzen({ s: 1, x: 0, y: 0 }, true) });
@@ -242,9 +295,11 @@
       if (ev.target === zurueck) return;
       if (ev.touches.length >= 2) { zoomGeste = true; const l = lage2(ev.touches); an = { art: 2, z: { ...z }, ...l }; ev.preventDefault(); }
       else if (z.s > 1) an = { art: 1, z: { ...z }, p: punkt(ev.touches[0]) };
+      else an = { art: 'w', p: punkt(ev.touches[0]) }; // ungezoomt: seitlich wischen wechselt das Regal
     }, { passive: false });
     rahmen.addEventListener('touchmove', ev => {
       if (!an) return;
+      if (an.art === 'w') { an.q = punkt(ev.touches[0]); return; }
       if (an.art === 2 && ev.touches.length >= 2) {
         const l = lage2(ev.touches), s = Math.max(1, Math.min(4, an.z.s * l.d / an.d));
         const px = (an.m.x - an.z.x) / an.z.s, py = (an.m.y - an.z.y) / an.z.s; // Bildpunkt unter der Anfangsmitte
@@ -258,6 +313,10 @@
     const ende = ev => {
       if (ev.touches.length) { if (an && an.art === 2 && ev.touches.length === 1) an = { art: 1, z: { ...z }, p: punkt(ev.touches[0]), pinch: true }; return; }
       if (an && (an.art === 2 || an.pinch)) setzen(z.s < 1.08 ? { s: 1, x: 0, y: 0 } : z, true);
+      if (an && an.art === 'w' && an.q && wischen) {
+        const dx = an.q.x - an.p.x, dy = an.q.y - an.p.y;
+        if (Math.abs(dx) > 60 && Math.abs(dx) > 1.6 * Math.abs(dy)) { an = null; setTimeout(() => wischen(dx), 0); return; }
+      }
       an = null; setTimeout(() => { zoomGeste = false; }, 0);
     };
     rahmen.addEventListener('touchend', ende);
@@ -281,7 +340,7 @@
     return el;
   }
   function eintragEl(e, n, i) {
-    const r = K.stand().regal;
+    const r = daten(seite);
     let el;
     if (e[0] === TRUHE) {
       el = $('button', { class: 'regal-truhe', 'aria-label': 'Die Wunderstube öffnen', style: `width:${breiteVon(e, n)}px` },
@@ -311,8 +370,13 @@
     setTimeout(() => document.removeEventListener('click', weg, true), 450);
   }
   // ---------- Bedienung: Tippen öffnet, langer Druck ordnet, Ziehen verschiebt ----------
+  function randZeigen(an) {
+    let m = document.querySelector('.regal-randziel');
+    if (!an) { if (m) m.remove(); return; }
+    if (!m) document.body.append($('div', { class: 'regal-randziel', text: seite ? '↩ Zurück ins Regal' : '🗄 Ins Archiv' }));
+  }
   function bedienung(el, e, n, i) {
-    let start = null, timer = null, geist = null, ziel = null, lang = false, griff = 0;
+    let start = null, timer = null, geist = null, ziel = null, lang = false, griff = 0, rand = false;
     const oeffnen = ev => {
       // Geöffnet wird schon beim Loslassen (pointerup). Der Klick, den der Browser danach an derselben Stelle auslöst,
       // träfe sonst den neuen Schirm, z. B. eine Spielkachel der Wunderstube (Florian 22.12.2026: „springt ins letzte Spiel“).
@@ -339,7 +403,10 @@
       }
       if (geist) {
         geist.style.left = (ev.clientX - griff) + 'px'; geist.style.top = (ev.clientY - geist.offsetHeight / 2) + 'px';
-        ziel = zielBestimmen(ev.clientX - griff, ev.clientX, ev.clientY, e); zielZeigen(ziel, e);
+        // ganz an den Bildschirmrand gezogen: ins andere Regal (Archiv ↔ Hauptregal)
+        rand = e[0] !== TRUHE && (ev.clientX < 28 || ev.clientX > window.innerWidth - 28);
+        randZeigen(rand);
+        ziel = rand ? null : zielBestimmen(ev.clientX - griff, ev.clientX, ev.clientY, e); zielZeigen(ziel, e);
       }
     });
     const ende = (ev, abbruch) => {
@@ -347,9 +414,13 @@
       if (lang) { lang = false; return; }
       if (!start) return;
       const s = start; start = null;
-      if (geist) { geist.remove(); geist = null; el.classList.remove('wird-gezogen'); zielZeigen(null); if (!abbruch && ziel) ablegen(e, n, ziel); else zeichnen3d(); ziel = null; return; }
+      if (geist) {
+        geist.remove(); geist = null; el.classList.remove('wird-gezogen'); zielZeigen(null); randZeigen(false);
+        if (!abbruch && rand) { const nach = seite ? 0 : 1; if (umstellen(e.slice(), nach)) Spiel.meldung(nach ? 'Ins Archiv gestellt' : 'Zurück im Regal'); rand = false; return startNeu(); }
+        if (!abbruch && ziel) ablegen(e, n, ziel); else zeichnen3d(); ziel = null; return;
+      }
       if (abbruch || zoomGeste) return;
-      if (ordnen) drehen(e, n, s.ziel); else oeffnen({ target: s.ziel }); // Ziel vom Antippen: pointerup trifft wegen setPointerCapture den Stapel
+      if (ordnen) drehen(e, n, s.ziel); else oeffnen({ type: ev.type, target: s.ziel }); // Ziel vom Antippen: pointerup trifft wegen setPointerCapture den Stapel
     };
     el.addEventListener('pointerup', ev => ende(ev, false));
     el.addEventListener('pointercancel', ev => ende(ev, true));
@@ -369,7 +440,7 @@
     const boeden = [...document.querySelectorAll('.bibliothek .boden')];
     const bo = boeden.find(b => { const r = b.getBoundingClientRect(); return y >= r.top - 6 && y <= r.bottom + 10; });
     if (!bo) return null;
-    const n = +bo.dataset.boden, r = K.stand().regal;
+    const n = +bo.dataset.boden, r = daten(seite);
     const items = [...bo.querySelectorAll(':scope > .eintrag')].filter(x2 => !x2.classList.contains('wird-gezogen'));
     const liegt = e[0] !== TRUHE && e.every(id => e.length > 1 || r.liegend[id]);
     for (const it of items) if (it.classList.contains('stapel')) {
@@ -519,6 +590,11 @@
           $('span', { text: '👥 Personen & Orte' }), $('span', { class: 'klein', text: 'wer war das noch?' })) : null,
         (window.AUTOREN || {})[w.autorId] ? $('button', { class: 'bs-breit', onclick: () => autor(w.autorId) },
           $('span', { text: '✒ Über den Autor' }), $('span', { class: 'klein', text: AUTOREN[w.autorId].leben })) : null,
+        imArchiv(id)
+          ? $('button', { class: 'bs-breit', onclick: () => { if (umstellen([id], 0)) { Spiel.meldung('Zurück im Regal'); buchseite(id); } } },
+            $('span', { text: '↩ Zurück ins Regal' }), $('span', { class: 'klein', text: 'steht jetzt im Archiv' }))
+          : $('button', { class: 'bs-breit', onclick: () => { if (umstellen([id], 1)) { Spiel.meldung('Ins Archiv gestellt'); buchseite(id); } } },
+            $('span', { text: '🗄 Ins Archiv stellen' }), $('span', { class: 'klein', text: 'zweites Regal, seitlich wischen' })),
         window.Kabinett ? $('button', { class: 'bs-breit', onclick: () => Kabinett.zeigen(() => buchseite(id)) },
           $('span', { text: '🏛 Kabinett' }), $('span', { class: 'klein', text: w.autor })) : null)));
   }
