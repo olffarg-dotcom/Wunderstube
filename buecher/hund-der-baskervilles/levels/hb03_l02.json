@@ -1,0 +1,85 @@
+{
+ "id": "hb03_l02",
+ "kapitel": 3,
+ "kapitelTitel": "Baskerville Hall",
+ "level": 2,
+ "titel": "Weinen in der Nacht",
+ "buch": "Der Hund der Baskervilles (Arthur Conan Doyle)",
+ "bild": "buecher/hund-der-baskervilles/bilder/hb03_02_weinen-in-der-nacht.svg",
+ "szene": "Das Haus ist düster. Im Speisesaal schauen die Ahnen von den Wänden, eine lange Reihe dunkler Bilder. Wir sprechen wenig und gehen früh ins Bett. Ich kann nicht schlafen. Die Uhr schlägt jede Viertelstunde. Da höre ich es, mitten in der Nacht: eine Frau weint! Ganz in der Nähe, hier im Haus. Dann ist es wieder still. Am Morgen fragt Sir Henry den Butler. Barrymore wird noch blasser. „Hier gibt es nur zwei Frauen“, sagt er. „Das Küchenmädchen schläft drüben. Und meine Frau war es nicht.“ Kurz danach begegne ich Frau Barrymore im Flur. Ihre Augen sind rot und geschwollen.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Wer sagt hier nicht die Wahrheit?",
+   "frage": "Wer hat in der Nacht geweint?",
+   "optionen": [
+    {
+     "text": "Frau Barrymore",
+     "richtig": true
+    },
+    {
+     "text": "das Küchenmädchen"
+    },
+    {
+     "text": "Sir Henry"
+    }
+   ],
+   "tipps": [
+    "† Schau auf die Augen."
+   ],
+   "notiz": "Watson hört »das Schluchzen einer Frau, das unterdrückte, erstickte Keuchen« von jemandem mit großem Kummer. Er schreibt jede Kleinigkeit für Holmes auf. So sammelt ein guter Detektiv: Erst beobachten, dann urteilen."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Wer sagt hier nicht die Wahrheit?",
+   "frage": "Was behauptet der Butler?",
+   "optionen": [
+    {
+     "text": "Seine Frau war es nicht.",
+     "richtig": true
+    },
+    {
+     "text": "Er hat selbst geweint."
+    },
+    {
+     "text": "Es war der Wind."
+    }
+   ],
+   "tipps": [
+    "† Das passt nicht zu dem, was Watson sieht."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Wer sagt hier nicht die Wahrheit?",
+   "frage": "Was weiß Watson noch nicht?",
+   "optionen": [
+    {
+     "text": "warum sie weint",
+     "richtig": true
+    },
+    {
+     "text": "wo sie schläft"
+    },
+    {
+     "text": "wie der Butler heißt"
+    }
+   ],
+   "tipps": [
+    "† Das ist das Rätsel dieser Nacht."
+   ]
+  }
+ ],
+ "aufloesung": "Warum log er? Und warum weinte sie so bitterlich? Barrymore hatte Sir Charles gefunden. Er war groß und trug einen schwarzen Bart. War er vielleicht der Mann in der Kutsche? Ich ging zum Postmeister nach Grimpen. War Barrymore an jenem Tag zu Hause gewesen? „Seine Frau hat das gesagt“, meinte der Mann. Gesehen hatte ihn keiner.",
+ "belohnung": {
+  "ep": 140,
+  "perlen": 14,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Rote Augen",
+  "text": "Beim Weinen strömt mehr Blut in die feinen Adern der Augen und Lider. Darum werden sie rot und dick. Mit einem kühlen Tuch geht es schneller weg. Weinen ist übrigens gesund: Danach fühlen sich viele leichter."
+ },
+ "bildLoesung": "buecher/hund-der-baskervilles/bilder/hb03_02b_rote-augen.svg"
+}

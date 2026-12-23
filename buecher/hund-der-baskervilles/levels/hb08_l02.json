@@ -1,0 +1,85 @@
+{
+ "id": "hb08_l02",
+ "kapitel": 8,
+ "kapitelTitel": "Alle Fäden in der Hand",
+ "level": 2,
+ "titel": "Warum zwei Stiefel?",
+ "buch": "Der Hund der Baskervilles (Arthur Conan Doyle)",
+ "bild": "buecher/hund-der-baskervilles/bilder/hb08_02_warum-zwei-stiefel.svg",
+ "szene": "„Und der Stiefel?“, frage ich. „Der war mein bester Beweis“, sagt Holmes. „Ein Geisterhund braucht keinen Schuh. Ein echter Hund aber braucht den Geruch! Zuerst bekam Stapleton einen neuen Stiefel. Nie getragen, also nutzlos. Darum musste ein alter her. Je dümmer ein Diebstahl aussieht, desto genauer muss man hinschauen!“ „Und Sie wussten auch schon von der Frau?“ „Ja. Der geklebte Brief roch ganz leicht nach Jasmin. Ein Detektiv sollte fünfundsiebzig Düfte kennen. Also dachte ich an eine Dame. So kam ich früh auf die Stapletons.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Verstehst du jetzt Holmes' Beweise?",
+   "frage": "Warum war der neue Stiefel nutzlos?",
+   "optionen": [
+    {
+     "text": "Er roch nicht nach Sir Henry.",
+     "richtig": true
+    },
+    {
+     "text": "Er war zu klein."
+    },
+    {
+     "text": "Er war kaputt."
+    }
+   ],
+   "tipps": [
+    "† Sir Henry hatte ihn nie an."
+   ],
+   "notiz": "»Je ausgefallener und grotesker ein Vorfall ist, desto sorgfältiger verdient er untersucht zu werden«, sagt Holmes. Das ist sein bester Tipp für alle, die Rätsel lösen wollen: Achte auf das, was nicht passt!"
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Verstehst du jetzt Holmes' Beweise?",
+   "frage": "Was bewies der alte Stiefel?",
+   "optionen": [
+    {
+     "text": "Der Hund ist echt.",
+     "richtig": true
+    },
+    {
+     "text": "Der Hund ist ein Geist."
+    },
+    {
+     "text": "Der Kellner ist ein Dieb."
+    }
+   ],
+   "tipps": [
+    "† Geister brauchen keine Nase."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Verstehst du jetzt Holmes' Beweise?",
+   "frage": "Was verriet der Duft nach Jasmin?",
+   "optionen": [
+    {
+     "text": "Eine Frau hat den Brief geklebt.",
+     "richtig": true
+    },
+    {
+     "text": "Der Brief kam aus einem Garten."
+    },
+    {
+     "text": "Der Brief war alt."
+    }
+   ],
+   "tipps": [
+    "† Darum schwieg Holmes damals so geheimnisvoll."
+   ]
+  }
+ ],
+ "aufloesung": "„Sie haben am Papier gerochen und mir nichts gesagt!“, beschwerte ich mich. „Stimmt“, sagte Holmes und lächelte. „Das war nicht nett.“ Frau Stapleton hatte Sir Henry warnen wollen, ohne ihren Mann zu verraten. Sie hatte Angst vor ihm und mochte ihn doch. Darum schnitt sie die Wörter aus der Zeitung aus.",
+ "belohnung": {
+  "ep": 240,
+  "perlen": 24,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Düfte erkennen",
+  "text": "Fünfundsiebzig Düfte schafft kaum jemand ohne Übung. Übe es selbst: Verbinde dir die Augen und lass jemanden dir Zimt, Zitrone, Seife oder Minze reichen. Wie viele erkennst du?"
+ },
+ "bildLoesung": "buecher/hund-der-baskervilles/bilder/hb08_02b_ein-duft-nach-jasmin.svg"
+}

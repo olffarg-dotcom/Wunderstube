@@ -1,0 +1,92 @@
+{
+ "id": "hb01_l02",
+ "kapitel": 1,
+ "kapitelTitel": "Ein Hund aus alten Zeiten",
+ "level": 2,
+ "titel": "Die Sage vom Höllenhund",
+ "buch": "Der Hund der Baskervilles (Arthur Conan Doyle)",
+ "bild": "buecher/hund-der-baskervilles/bilder/hb01_02_die-sage-vom-hoellenhund.svg",
+ "szene": "Doktor Mortimer zieht ein altes, gelbes Papier aus der Tasche. „Das ist von 1742“, sagt er und liest vor. „Vor langer Zeit lebte in Baskerville Hall der böse Hugo. Er raubte ein Mädchen und sperrte es oben im Haus ein. Aber es kletterte mutig am Efeu hinunter und rannte über das Moor nach Hause. Hugo jagte ihm auf seinem schwarzen Pferd nach. Ein Hirte sah sie vorbeireiten. Und lautlos hinter Hugo lief ein riesiger schwarzer Hund. Bald kam das Pferd zurück, mit leerem Sattel. Seitdem fürchten alle Baskervilles das Moor bei Nacht.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Bringe die alte Sage in die richtige Reihenfolge.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Hugo raubt ein Mädchen"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Das Mädchen klettert am Efeu hinunter"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Hugo reitet ihm nach"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Der Hirte sieht den Hund"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Das Pferd kommt allein zurück"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Die Familie fürchtet das Moor"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Erst flieht sie, dann jagt er."
+   ],
+   "notiz": "In dem alten Papier steht »ein großes, schwarzes Tier, geformt wie ein Hund, doch größer als jeder Hund«. Der Schreiber warnt seine Söhne: Sie sollen das Moor meiden, wenn es dunkel ist. Ob man so etwas glauben soll?"
+  }
+ ],
+ "aufloesung": "„Na?“, fragte Mortimer. „Finden Sie das nicht interessant?“ „Für Märchensammler schon“, sagte Holmes und gähnte. Da holte der Doktor eine Zeitung hervor. „Dann etwas Neues. Vor drei Monaten ist Sir Charles Baskerville gestorben. Er lag draußen vor seinem Haus. Keine Wunde. Aber sein Gesicht war voller Angst.“ Holmes hörte auf zu gähnen.",
+ "belohnung": {
+  "ep": 100,
+  "perlen": 10,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Schwarze Hunde in Sagen",
+  "text": "In vielen Gegenden Englands erzählt man von riesigen schwarzen Geisterhunden. Solche Sagen kannte der Schriftsteller Arthur Conan Doyle. Ein Freund erzählte ihm davon, und so entstand dieses Buch."
+ },
+ "bildLoesung": "buecher/hund-der-baskervilles/bilder/hb01_02b_ein-altes-papier.svg"
+}

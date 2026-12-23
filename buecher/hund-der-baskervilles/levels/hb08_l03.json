@@ -1,0 +1,171 @@
+{
+ "id": "hb08_l03",
+ "kapitel": 8,
+ "kapitelTitel": "Alle Fäden in der Hand",
+ "level": 3,
+ "titel": "Der Fall ist gelöst",
+ "buch": "Der Hund der Baskervilles (Arthur Conan Doyle)",
+ "bild": "buecher/hund-der-baskervilles/bilder/hb08_03_der-fall-ist-geloest.svg",
+ "szene": "„Er war der gefährlichste Gegner, den wir je hatten“, sagt Holmes. „Fast hätte er gewonnen. Für Sir Charles gab es keinen Beweis: Er starb vor Schreck. Kein Gericht hätte uns geglaubt! Darum mussten wir Stapleton auf frischer Tat ertappen.“ „Und Sir Henry?“ „Er macht mit Doktor Mortimer eine Reise um die ganze Welt, um sich zu erholen. Danach zieht er in sein Haus.“ „Mit elektrischen Lampen!“, sage ich. Holmes lacht und steht auf. „Genug gearbeitet, Watson. Ich habe Karten für die Oper. Wenn Sie in einer halben Stunde fertig sind, essen wir vorher noch italienisch!“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Erzähle den ganzen Fall in der richtigen Reihenfolge.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Stapleton kauft den Hund"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Sir Charles stirbt an der Pforte"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Ein Stiefel verschwindet in London"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Watson sieht den Mann vor dem Mond"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Holmes erkennt das Gesicht auf dem Bild"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Der Hund springt aus dem Nebel"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Alles beginnt, bevor Holmes den Fall bekommt."
+   ],
+   "notiz": "Holmes gibt zu, dass ein Rätsel offen bleibt: Wie hätte Stapleton das Erbe verlangen wollen, ohne sich zu verraten? »Die Vergangenheit und die Gegenwart liegen im Bereich meiner Nachforschung«, sagt er, aber die Zukunft könne er nicht wissen."
+  },
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Welche Spur führte zu welcher Lösung?",
+   "tafeln": [
+    {
+     "id": "t1",
+     "name": "Stapleton"
+    },
+    {
+     "id": "t2",
+     "name": "Frau Stapleton"
+    },
+    {
+     "id": "t3",
+     "name": "Barrymore"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Der falsche Bart",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Der gestohlene Stiefel",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Der geklebte Brief",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Der Duft nach Jasmin",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Die Kerze am Fenster",
+     "passt": [
+      {
+       "tafel": "t3",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Die alten Kleider für Selden",
+     "passt": [
+      {
+       "tafel": "t3",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Wer steckte hinter dem Brief, wer hinter dem Licht, wer hinter dem Bart?"
+   ]
+  }
+ ],
+ "aufloesung": "So endete unser Abenteuer im Moor. Manchmal, wenn es neblig ist und irgendwo ein Hund bellt, schaue ich noch heute kurz über die Schulter. Dann lache ich über mich. Es war doch nur ein Hund! „Kommen Sie, Watson?“, ruft Holmes von unten. „Die Suppe wird kalt!“",
+ "belohnung": {
+  "ep": 300,
+  "perlen": 30,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Der berühmteste Fall",
+  "text": "„Der Hund der Baskervilles“ erschien 1901 und 1902 in Folgen in einer Zeitschrift. Vorher hatte Conan Doyle seinen Detektiv sterben lassen. Die Leser freuten sich so sehr, dass er ihn später ganz zurückholte."
+ },
+ "bildLoesung": "buecher/hund-der-baskervilles/bilder/hb08_03b_sir-henry-reist-ab.svg"
+}

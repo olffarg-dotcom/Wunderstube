@@ -1,0 +1,85 @@
+{
+ "id": "hb04_l02",
+ "kapitel": 4,
+ "kapitelTitel": "Licht am Fenster",
+ "level": 2,
+ "titel": "Streit am Moorweg",
+ "buch": "Der Hund der Baskervilles (Arthur Conan Doyle)",
+ "bild": "buecher/hund-der-baskervilles/bilder/hb04_02_streit-am-moorweg.svg",
+ "szene": "Sir Henry ist verliebt! Er trifft sich heimlich mit Fräulein Stapleton auf dem Moor. Ich soll ihn nie allein lassen, also schleiche ich hinterher. Das ist mir peinlich. Von einem Hügel sehe ich die beiden. Er nimmt ihre Hand. Sie schüttelt den Kopf. Plötzlich rennt Stapleton herbei, das Netz weht hinter ihm her. Er tobt und schreit und zieht sie fort. „Was hat er gegen mich?“, fragt Sir Henry später. „Ich habe sie gebeten, mich zu heiraten! Jeder Bruder wäre froh. Aber er war weiß vor Wut.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Warum ist das seltsam? Denk nach wie ein Detektiv.",
+   "frage": "Was wollte Sir Henry?",
+   "optionen": [
+    {
+     "text": "Fräulein Stapleton heiraten",
+     "richtig": true
+    },
+    {
+     "text": "ein Netz kaufen"
+    },
+    {
+     "text": "mit Stapleton kämpfen"
+    }
+   ],
+   "tipps": [
+    "† Er hat ihr die Hand gehalten."
+   ],
+   "notiz": "Sir Henry fragt Watson: »Sehen Sie irgendetwas, das mich hindern würde, der Frau, die ich liebe, ein guter Ehemann zu sein?« Watson weiß keine Antwort. Stapletons Wut passt einfach nicht zu einem Bruder. Merk dir das!"
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Warum ist das seltsam? Denk nach wie ein Detektiv.",
+   "frage": "Wie reagiert Stapleton?",
+   "optionen": [
+    {
+     "text": "rasend vor Wut",
+     "richtig": true
+    },
+    {
+     "text": "erfreut"
+    },
+    {
+     "text": "gleichgültig"
+    }
+   ],
+   "tipps": [
+    "† Er war ganz weiß."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Warum ist das seltsam? Denk nach wie ein Detektiv.",
+   "frage": "Was hat sie Sir Henry immer wieder gesagt?",
+   "optionen": [
+    {
+     "text": "Hier ist es gefährlich.",
+     "richtig": true
+    },
+    {
+     "text": "Hier ist es langweilig."
+    },
+    {
+     "text": "Hier ist es schön."
+    }
+   ],
+   "tipps": [
+    "† Sie warnt ihn wie schon Watson."
+   ]
+  }
+ ],
+ "aufloesung": "Am Nachmittag kam Stapleton zu uns und entschuldigte sich. „Meine Schwester ist alles, was ich habe“, sagte er. „Es war ein Schock für mich. Warten Sie drei Monate, dann bin ich einverstanden.“ Er lud Sir Henry für Freitag zum Essen ein. Alles wieder gut? Sir Henry glaubte es. Mir kam es übertrieben vor.",
+ "belohnung": {
+  "ep": 160,
+  "perlen": 16,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Watsons Zwickmühle",
+  "text": "Er soll seinen Freund beschützen, aber auch nicht ausspionieren. Beides geht nicht ganz. Er löst es ehrlich: Er sagt Sir Henry gleich danach, dass er ihm gefolgt ist. So bleibt das Vertrauen heil."
+ },
+ "bildLoesung": "buecher/hund-der-baskervilles/bilder/hb04_02b_die-entschuldigung.svg"
+}

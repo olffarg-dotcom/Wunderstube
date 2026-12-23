@@ -1,0 +1,46 @@
+{
+ "id": "hb04_l03",
+ "kapitel": 4,
+ "kapitelTitel": "Licht am Fenster",
+ "level": 3,
+ "titel": "Das Signal",
+ "buch": "Der Hund der Baskervilles (Arthur Conan Doyle)",
+ "bild": "buecher/hund-der-baskervilles/bilder/hb04_03_das-signal.svg",
+ "szene": "Zwei Nächte warten wir. In der zweiten knarrt der Boden. Barrymore! Auf Socken folgen wir ihm. Als er am Fenster hockt, springt Sir Henry ins Zimmer. „Was machen Sie da?“ Der Butler zittert so stark, dass die Schatten an den Wänden hüpfen. „Nichts, Herr! Ich prüfe die Fenster.“ „Im zweiten Stock?“ Da habe ich eine Idee. Ich nehme die Kerze und bewege sie selbst vor der Scheibe. Und tatsächlich! Draußen im schwarzen Moor leuchtet ein winziges gelbes Licht. Jemand antwortet!",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "abfolge",
+   "aufgabe": "Beobachte die Lichter zwischen Haus und Moor. Merke dir die Reihe.",
+   "bewegungen": [
+    "Kerze",
+    "Dunkel",
+    "Kerze",
+    "Moorlicht",
+    "Dunkel"
+   ],
+   "runden": [
+    3,
+    4,
+    5
+   ],
+   "anzeigeMs": 1600,
+   "tipps": [
+    "† Das Moorlicht antwortet erst nach der zweiten Kerze."
+   ],
+   "wort": "Lichter",
+   "notiz": "»Es war das Fenster, Sir«, stottert Barrymore. Er lügt schlecht, aber aus Liebe zu seiner Frau. Watsons Trick mit der Kerze ist richtig klug. Holmes wäre stolz auf ihn."
+  }
+ ],
+ "aufloesung": "„Das ist ein Zeichen!“, rief ich. „Reden Sie, Mann! Wer ist Ihr Komplize?“ „Das ist meine Sache und nicht Ihre“, sagte Barrymore trotzig. „Dann verlassen Sie mein Haus!“, rief Sir Henry. Da stand plötzlich Frau Barrymore in der Tür, blass und mit einem Schal um die Schultern. „Es ist meine Schuld“, sagte sie. „Er tut es nur für mich.“",
+ "belohnung": {
+  "ep": 160,
+  "perlen": 16,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Reden mit Licht",
+  "text": "Schiffe verständigten sich lange mit Lampen. Kurz und lang blinken bedeutet Buchstaben, das heißt Morsen. Dreimal kurz, dreimal lang, dreimal kurz ist SOS, der Hilferuf. Mit einer Taschenlampe kannst du es üben."
+ },
+ "bildLoesung": "buecher/hund-der-baskervilles/bilder/hb04_03b_frau-barrymore-in-der-tuer.svg"
+}

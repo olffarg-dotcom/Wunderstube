@@ -1,0 +1,157 @@
+{
+ "id": "hb06_l05",
+ "kapitel": 6,
+ "kapitelTitel": "Der Mann vom Felsen",
+ "level": 5,
+ "titel": "Der Plan",
+ "buch": "Der Hund der Baskervilles (Arthur Conan Doyle)",
+ "bild": "buecher/hund-der-baskervilles/bilder/hb06_05_der-plan.svg",
+ "szene": "„Ich fahre heute mit Watson nach London“, sagt Holmes am Morgen. Sir Henry ist enttäuscht. „Lassen Sie mich jetzt allein?“ „Vertrauen Sie mir. Gehen Sie heute Abend zu Stapleton zum Essen. Schicken Sie die Kutsche weg. Er soll wissen, dass Sie zu Fuß nach Hause gehen.“ „Durchs Moor? Davor haben Sie mich doch gewarnt!“ „Heute ist es sicher. Aber bleiben Sie genau auf dem geraden Weg!“ Am Bahnhof steigen wir gar nicht ein. Holmes schickt ein Telegramm. Um zwanzig vor sechs kommt Inspektor Lestrade aus London.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "ueberzeugen",
+   "aufgabe": "Hilf Holmes, Sir Henry Mut zu machen.",
+   "gegenueber": "Sir Henry",
+   "anzeige": "Sir Henry†",
+   "stufen": [
+    "enttäuscht†",
+    "unsicher†",
+    "entschlossen†"
+   ],
+   "reaktion": "† Er runzelt die Stirn.",
+   "runden": [
+    {
+     "einwand": "Sie lassen mich im Stich!",
+     "karten": [
+      {
+       "text": "„Vertrauen Sie mir und tun Sie genau, was ich sage.“",
+       "richtig": true
+      },
+      {
+       "text": "† „Na und?“"
+      },
+      {
+       "text": "† „Ich habe Heimweh.“"
+      }
+     ],
+     "antwort": "† Holmes hat einen Grund."
+    },
+    {
+     "einwand": "Soll ich absagen und mitkommen?",
+     "karten": [
+      {
+       "text": "„Nein, gehen Sie hin. Ihre Aufgabe ist sehr wichtig.“",
+       "richtig": true
+      },
+      {
+       "text": "† „Ja, packen Sie.“"
+      },
+      {
+       "text": "† „Schlafen Sie lieber.“"
+      }
+     ],
+     "antwort": "† Nur Sir Henry kann diesen Teil übernehmen."
+    },
+    {
+     "einwand": "Zu Fuß durch das Moor?",
+     "karten": [
+      {
+       "text": "„Ja, aber nur auf dem geraden Weg. Nie abbiegen!“",
+       "richtig": true
+      },
+      {
+       "text": "† „Ja, und singen Sie laut.“"
+      },
+      {
+       "text": "† „Nehmen Sie eine Abkürzung.“"
+      }
+     ],
+     "antwort": "† Seine Freunde warten genau an diesem Weg."
+    }
+   ],
+   "tipps": [
+    "† Du darfst den ganzen Plan nicht verraten. Aber du kannst ihm vertrauen helfen."
+   ],
+   "notiz": "»Haben Sie Waffen, Lestrade?«, fragt Holmes am Abend. Der kleine Inspektor lächelt nur: Solange er seine Hose anhabe, habe er auch eine Hosentasche, und in der sei immer etwas drin. Nun fehlt nur noch die Nacht."
+  },
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Bringe den Plan in die richtige Reihenfolge.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Holmes sagt, er reist ab"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Stapleton erfährt davon"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Lestrade kommt mit dem Zug"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Die Freunde verstecken sich"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Sir Henry geht allein heim"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Die Falle schnappt zu"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Der Zug kommt vor dem Versteck."
+   ]
+  }
+ ],
+ "aufloesung": "Vorher besuchten wir noch Laura Lyons. „Stapletons Schwester ist seine Ehefrau“, sagte Holmes und legte ein Foto hin. Sie wurde weiß. „Er hat mich belogen! Er hat mir den Brief an Sir Charles diktiert. Und dann sagte er, ich soll nicht hingehen.“ „Sie hatten großes Glück“, sagte Holmes. „Sie sind lange am Abgrund entlanggegangen.“",
+ "belohnung": {
+  "ep": 260,
+  "perlen": 26,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Telegramme",
+  "text": "Vor dem Telefon war das Telegramm die schnellste Nachricht. Man bezahlte nach Wörtern. Darum schrieb man so kurz wie möglich: „Ankomme 17 Uhr 40. Lestrade.“ Ein bisschen wie eine Kurznachricht heute."
+ },
+ "bildLoesung": "buecher/hund-der-baskervilles/bilder/hb06_05b_laura-erfaehrt-die-wahrheit.svg"
+}

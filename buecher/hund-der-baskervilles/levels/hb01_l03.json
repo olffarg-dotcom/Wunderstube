@@ -1,0 +1,100 @@
+{
+ "id": "hb01_l03",
+ "kapitel": 1,
+ "kapitelTitel": "Ein Hund aus alten Zeiten",
+ "level": 3,
+ "titel": "Spuren im Taxusgang",
+ "buch": "Der Hund der Baskervilles (Arthur Conan Doyle)",
+ "bild": "buecher/hund-der-baskervilles/bilder/hb01_03_spuren-im-taxusgang.svg",
+ "szene": "„Sir Charles ging jeden Abend spazieren“, erzählt Mortimer, „in einem Gang zwischen zwei hohen Hecken. Auf halbem Weg ist eine Pforte zum Moor. Dort blieb er stehen, mindestens fünf Minuten. Dann ändern sich seine Fußspuren: Man sieht nur noch die Zehen! Er lag am Ende des Gangs. Sein Herz war schwach. Alle sagen: Er ist einfach umgefallen.“ Der Doktor schaut sich um und flüstert: „Aber ich habe noch andere Spuren gesehen. Zwanzig Meter neben ihm.“ „Von einem Mann oder einer Frau?“ „Herr Holmes, es waren die Spuren eines riesigen Hundes!“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Was weiß man sicher, und was ist nur eine Vermutung?",
+   "tafeln": [
+    {
+     "id": "t1",
+     "name": "Das weiß man sicher"
+    },
+    {
+     "id": "t2",
+     "name": "Das ist nur vermutet"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Er blieb an der Pforte stehen",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Dort sind große Pfotenspuren",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Sein Herz war schwach",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Es war ein Geisterhund",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Er ging auf Zehenspitzen",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Die Familie ist verflucht",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Eine Spur kann man sehen. Einen Geist hat niemand gesehen."
+   ],
+   "notiz": "Der berühmteste Satz des Buches lautet: »Herr Holmes, es waren die Fußspuren eines riesigen Hundes!« So endet im Buch ein Kapitel. Damals mussten die Leser auf die nächste Folge in der Zeitschrift warten."
+  }
+ ],
+ "aufloesung": "„Auf Zehenspitzen?“, rief Holmes. „Unsinn! Er rannte, Watson! Er rannte um sein Leben, bis sein Herz stehen blieb.“ „Aber wovor?“, fragte ich. „Das ist die Frage. Und noch etwas: Er rannte vom Haus weg statt zum Haus hin. Das tut nur jemand, der vor Angst nicht mehr denken kann.“",
+ "belohnung": {
+  "ep": 100,
+  "perlen": 10,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Spuren lesen",
+  "text": "Wer geht, setzt den ganzen Fuß auf. Wer schnell rennt, drückt vor allem die Zehen in den Boden, und die Schritte werden länger. Probier es im Sand oder im Schnee aus!"
+ },
+ "bildLoesung": "buecher/hund-der-baskervilles/bilder/hb01_03b_holmes-hoert-zu.svg"
+}

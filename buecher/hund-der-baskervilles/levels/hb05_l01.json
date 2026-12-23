@@ -1,0 +1,85 @@
+{
+ "id": "hb05_l01",
+ "kapitel": 5,
+ "kapitelTitel": "Der Fremde in der Steinhütte",
+ "level": 1,
+ "titel": "Ein Brief in der Asche",
+ "buch": "Der Hund der Baskervilles (Arthur Conan Doyle)",
+ "bild": "buecher/hund-der-baskervilles/bilder/hb05_01_ein-brief-in-der-asche.svg",
+ "szene": "Der Butler ist dankbar, weil wir seine Frau nicht verraten. „Ich weiß noch etwas, Herr“, sagt er zu Sir Henry. „Ich weiß, warum Ihr Onkel an der Pforte stand. Er wollte eine Frau treffen!“ „Mein Onkel? Eine Frau? Wie heißt sie?“ „Das weiß ich nicht. Am Morgen bekam er einen Brief. Später fand meine Frau die Reste im Kamin. Alles war Asche, nur das Ende konnte man noch lesen: ‚Bitte, bitte, verbrennen Sie diesen Brief, und seien Sie um zehn Uhr an der Pforte.‘ Darunter standen zwei Buchstaben: L. L.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was verrät dir der verbrannte Brief?",
+   "frage": "Warum stand Sir Charles an der Pforte?",
+   "optionen": [
+    {
+     "text": "Er wartete auf jemanden.",
+     "richtig": true
+    },
+    {
+     "text": "Er wollte den Hund füttern."
+    },
+    {
+     "text": "Er hatte sich verlaufen."
+    }
+   ],
+   "tipps": [
+    "† Es war ein Treffen um zehn Uhr."
+   ],
+   "notiz": "Der Zettel ist zu Staub zerfallen, aber Barrymore hat sich den Satz gemerkt: »Bitte, bitte, da Sie ein Ehrenmann sind, verbrennen Sie diesen Brief«. Für Watson ist das die beste Spur seit Wochen."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was verrät dir der verbrannte Brief?",
+   "frage": "Was sollte er mit dem Brief tun?",
+   "optionen": [
+    {
+     "text": "ihn verbrennen",
+     "richtig": true
+    },
+    {
+     "text": "ihn verschenken"
+    },
+    {
+     "text": "ihn Holmes schicken"
+    }
+   ],
+   "tipps": [
+    "† Warum wohl? Jemand hat etwas zu verbergen."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was verrät dir der verbrannte Brief?",
+   "frage": "Wer hat den Brief geschrieben?",
+   "optionen": [
+    {
+     "text": "jemand mit den Buchstaben L. L.",
+     "richtig": true
+    },
+    {
+     "text": "der Butler"
+    },
+    {
+     "text": "Doktor Mortimer."
+    }
+   ],
+   "tipps": [
+    "† Mehr wissen wir noch nicht."
+   ]
+  }
+ ],
+ "aufloesung": "„L. L.“, überlegte ich laut. „Kennen Sie so jemanden, Doktor Mortimer?“ „Ja! Laura Lyons. Sie ist die Tochter vom alten Frankland. Sie hat einen schlechten Mann geheiratet, und ihr Vater redet nicht mehr mit ihr. Wir haben alle Geld für sie gesammelt. Jetzt schreibt sie für andere Leute Briefe auf der Schreibmaschine.“",
+ "belohnung": {
+  "ep": 180,
+  "perlen": 18,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Verbrannte Schrift",
+  "text": "Verkohltes Papier zerbricht leicht. Aber die Tinte glänzt oft anders als das verbrannte Papier. Mit schräg einfallendem Licht oder besonderen Kameras können Fachleute heute manchmal noch lesen, was dort stand."
+ },
+ "bildLoesung": "buecher/hund-der-baskervilles/bilder/hb05_01b_laura-an-der-schreibmaschine.svg"
+}

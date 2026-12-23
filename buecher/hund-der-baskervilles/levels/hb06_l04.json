@@ -1,0 +1,73 @@
+{
+ "id": "hb06_l04",
+ "kapitel": 6,
+ "kapitelTitel": "Der Mann vom Felsen",
+ "level": 4,
+ "titel": "Das Bild an der Wand",
+ "buch": "Der Hund der Baskervilles (Arthur Conan Doyle)",
+ "bild": "buecher/hund-der-baskervilles/bilder/hb06_04_das-bild-an-der-wand.svg",
+ "szene": "Da kommt jemand durch die Nacht: Stapleton! „Wer ist das? Doch nicht Sir Henry?“ Als er Selden erkennt, zuckt er nur ganz kurz. Er hat sich gut im Griff. Dann gehen wir nach Baskerville Hall. Beim Essen starrt Holmes ständig auf ein altes Gemälde. „Wer ist der Herr mit dem Hut und der Feder?“ „Das ist der böse Hugo, der mit dem Hund“, sagt Sir Henry. Später holt Holmes mich mit der Kerze zurück. Er steigt auf einen Stuhl und hält den Arm vor Hut und Locken. Ich sehe nur noch das Gesicht. „Du meine Güte!“, rufe ich.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Schau dir Hugos Bild genau an. Finde fünf Dinge.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "Breiter Hut",
+     "x": 26,
+     "y": 24,
+     "r": 11
+    },
+    {
+     "id": "z2",
+     "name": "Lange Feder",
+     "x": 72,
+     "y": 30,
+     "r": 11
+    },
+    {
+     "id": "z3",
+     "name": "Weißer Spitzenkragen",
+     "x": 47,
+     "y": 50,
+     "r": 11
+    },
+    {
+     "id": "z4",
+     "name": "Lange Locken",
+     "x": 25,
+     "y": 74,
+     "r": 11
+    },
+    {
+     "id": "z5",
+     "name": "Kerze",
+     "x": 74,
+     "y": 76,
+     "r": 11
+    }
+   ],
+   "stoerer": [],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Hier ist nichts Gesuchtes.",
+   "tipps": [
+    "† Vier Dinge sind auf dem Gemälde. Die Kerze hält Holmes davor."
+   ],
+   "notiz": "»Meine Augen sind darin geübt, Gesichter zu prüfen und nicht ihr Beiwerk«, sagt Holmes. Hut, Locken und Kragen lenken ab. Er hat alles zugedeckt, was man an- und ausziehen kann. Übrig bleibt der Mensch."
+  }
+ ],
+ "aufloesung": "Aus dem alten Bild schaute mich Stapleton an! „Er ist auch ein Baskerville“, sagte Holmes. „Das ist der fehlende Grund: Er will das Haus und das Geld erben. Zwischen ihm und dem Erbe steht nur noch Sir Henry.“ Holmes lachte laut. Das tut er selten. Es bedeutet immer, dass bald jemand in der Falle sitzt.",
+ "belohnung": {
+  "ep": 200,
+  "perlen": 20,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Gesichter erkennen",
+  "text": "Wir erkennen Menschen vor allem an Augen, Nase und Mund und an den Abständen dazwischen. Frisur und Bart verwirren uns. Probier es: Deck auf einem alten Familienfoto die Haare ab. Wem sieht die Person ähnlich?"
+ },
+ "bildLoesung": "buecher/hund-der-baskervilles/bilder/hb06_04b_nur-das-gesicht.svg"
+}

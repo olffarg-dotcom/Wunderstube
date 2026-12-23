@@ -1,0 +1,125 @@
+{
+ "id": "hb03_l05",
+ "kapitel": 3,
+ "kapitelTitel": "Baskerville Hall",
+ "level": 5,
+ "titel": "Die Nachbarn",
+ "buch": "Der Hund der Baskervilles (Arthur Conan Doyle)",
+ "bild": "buecher/hund-der-baskervilles/bilder/hb03_05_die-nachbarn.svg",
+ "szene": "Abends schreibe ich an Holmes: „Lieber Holmes, hier wohnen nur wenige Leute. Im Haus Merripit leben Stapleton und seine Schwester. Er war früher Lehrer im Norden und sammelt Falter. Sie warnt jeden, aber leise. In Lafter Hall wohnt der alte Herr Frankland. Er hat ein Fernrohr auf dem Dach und streitet gern vor Gericht. Doktor Mortimer sammelt alte Schädel und ist sehr nett. Und bei uns im Haus sind die Barrymores: Er schleicht, und sie weint. Heute Abend hörte ich das Moor. Erst ein leises Murmeln, dann ein tiefes Brüllen, dann wieder ein Murmeln.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Wer ist wer im Moor? Ordne die Hinweise zu.",
+   "tafeln": [
+    {
+     "id": "t1",
+     "name": "Stapleton"
+    },
+    {
+     "id": "t2",
+     "name": "Frankland"
+    },
+    {
+     "id": "t3",
+     "name": "Barrymore"
+    }
+   ],
+   "karten": [
+    {
+     "text": "War früher Lehrer",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Sammelt Falter",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Fernrohr auf dem Dach",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Streitet gern vor Gericht",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Schleicht herum",
+     "passt": [
+      {
+       "tafel": "t3",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Seine Frau weint",
+     "passt": [
+      {
+       "tafel": "t3",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Lies Watsons Brief noch einmal. Das Fernrohr steht auf einem Dach."
+   ],
+   "notiz": "Das Moor ist eine eigene kleine Welt. Fünf Haushalte, und in jedem steckt ein Geheimnis. Das ist ein beliebter Trick in Krimis: Es gibt nur wenige Verdächtige, und einer von ihnen muss es sein."
+  },
+  {
+   "mechanik": "abfolge",
+   "aufgabe": "Lausche auf das Moor. Merke dir die Geräusche der Reihe nach.",
+   "bewegungen": [
+    "Murmeln",
+    "Brüllen",
+    "Murmeln",
+    "Wind",
+    "Stille"
+   ],
+   "runden": [
+    3,
+    4,
+    5
+   ],
+   "anzeigeMs": 1600,
+   "tipps": [
+    "† Das Murmeln kommt vor und nach dem Brüllen."
+   ],
+   "wort": "Geräusche"
+  }
+ ],
+ "aufloesung": "Als ich den Brief zugeklebt hatte, fühlte ich mich weniger allein. Einer dieser Nachbarn spielte ein falsches Spiel. Aber wer? Sir Henry dachte inzwischen an etwas ganz anderes. „Diese Dame aus Merripit“, sagte er beim Essen verträumt, „ist sie nicht wunderschön?“ Oh weh, dachte ich. Auch das noch!",
+ "belohnung": {
+  "ep": 200,
+  "perlen": 20,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Wer war es?",
+  "text": "In einem guten Krimi stehen alle wichtigen Hinweise schon im Text. Man übersieht sie nur leicht. Schreib dir beim Lesen Namen und Besonderheiten auf, so wie Watson. Dann kannst du mitraten."
+ },
+ "bildLoesung": "buecher/hund-der-baskervilles/bilder/hb03_05b_sir-henry-traeumt.svg"
+}

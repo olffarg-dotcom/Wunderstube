@@ -1,0 +1,107 @@
+{
+ "id": "hb03_l03",
+ "kapitel": 3,
+ "kapitelTitel": "Baskerville Hall",
+ "level": 3,
+ "titel": "Das große Moor von Grimpen",
+ "buch": "Der Hund der Baskervilles (Arthur Conan Doyle)",
+ "bild": "buecher/hund-der-baskervilles/bilder/hb03_03_das-grosse-moor-von-grimpen.svg",
+ "szene": "„Doktor Watson!“ Ein kleiner, schmaler Mann mit Strohhut läuft mir nach. Er trägt ein Schmetterlingsnetz. „Ich bin Stapleton vom Haus Merripit. Sagt Sherlock Holmes schon etwas zu dem Fall?“ Woher weiß er davon? Dann zeigt er auf eine weite Fläche mit hellgrünen Flecken. „Schön, nicht? Das ist das Moor von Grimpen. Ein falscher Schritt, und man versinkt! Gestern ist ein Pony hineingelaufen. Es kam nicht mehr heraus. Aber ich kenne den Weg bis zur Mitte.“ Da ertönt ein langes, tiefes Stöhnen. „Die Leute sagen, das ist der Hund der Baskervilles“, sagt er.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Finde den sicheren Weg ins Moor. Die hellgrünen Flecken sind gefährlich.",
+   "breite": 7,
+   "hoehe": 10,
+   "wegpunkte": [
+    {
+     "x": 1,
+     "y": 0,
+     "name": "Fester Weg"
+    },
+    {
+     "x": 3,
+     "y": 1,
+     "name": "Großer Stein†"
+    },
+    {
+     "x": 5,
+     "y": 3,
+     "name": "Schilf†"
+    },
+    {
+     "x": 6,
+     "y": 5,
+     "name": "Seltene Orchidee"
+    },
+    {
+     "x": 4,
+     "y": 7,
+     "name": "Alter Pfosten†"
+    },
+    {
+     "x": 2,
+     "y": 9,
+     "name": "Insel im Moor"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 3,
+     "y": 3,
+     "kurz": "H",
+     "name": "Hellgrüner Fleck"
+    },
+    {
+     "x": 3,
+     "y": 4,
+     "kurz": "H",
+     "name": "Hellgrüner Fleck"
+    },
+    {
+     "x": 4,
+     "y": 4,
+     "kurz": "H",
+     "name": "Hellgrüner Fleck"
+    },
+    {
+     "x": 2,
+     "y": 6,
+     "kurz": "T",
+     "name": "Tiefer Schlamm"
+    },
+    {
+     "x": 1,
+     "y": 6,
+     "kurz": "T",
+     "name": "Tiefer Schlamm"
+    },
+    {
+     "x": 2,
+     "y": 7,
+     "kurz": "T",
+     "name": "Tiefer Schlamm"
+    }
+   ],
+   "zuglimitPuffer": 4,
+   "rasterHinweis": "† Lage frei gezeichnet",
+   "tipps": [
+    "† Bleib rechts vom ersten Fleck und geh dann schräg nach links unten."
+   ],
+   "minZuege": 18,
+   "notiz": "»Ein falscher Schritt dort drüben bedeutet den Tod für Mensch oder Tier«, warnt Stapleton. Er ist sehr stolz darauf, dass nur er die Wege kennt. Merk dir das. Es wird noch wichtig."
+  }
+ ],
+ "aufloesung": "„Moore machen komische Geräusche“, sagte Stapleton schnell. „Der Schlamm setzt sich, oder das Wasser steigt.“ Dann rief er: „Oh, ein Falter!“ und sprang mit seinem Netz mitten ins Moor hinein, von Grasbüschel zu Grasbüschel. Ich staunte, wie sicher er sich bewegte. Er kannte dort wirklich jeden Schritt.",
+ "belohnung": {
+  "ep": 140,
+  "perlen": 14,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Wie gefährlich ist ein Moor?",
+  "text": "Ein Moor ist nasser Boden aus alten Pflanzenresten. Man kann tief einsinken und stecken bleiben. Ganz verschluckt wird man meist nicht, aber allein kommt man schwer heraus. Bleib darum immer auf den Wegen."
+ },
+ "bildLoesung": "buecher/hund-der-baskervilles/bilder/hb03_03b_sprung-nach-dem-falter.svg"
+}

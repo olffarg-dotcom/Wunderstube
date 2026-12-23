@@ -1,0 +1,85 @@
+{
+ "id": "hb02_l03",
+ "kapitel": 2,
+ "kapitelTitel": "Zwei verschwundene Stiefel",
+ "level": 3,
+ "titel": "Erst neu, dann alt",
+ "buch": "Der Hund der Baskervilles (Arthur Conan Doyle)",
+ "bild": "buecher/hund-der-baskervilles/bilder/hb02_03_erst-neu-dann-alt.svg",
+ "szene": "Im Hotel steht Sir Henry auf der Treppe, rot vor Zorn, einen staubigen Stiefel in der Hand. „Hier klaut mir jemand die Schuhe!“, ruft er. „Gestern stellte ich meine neuen braunen Stiefel vor die Tür. Heute früh war nur noch einer da. Ich hatte sie nicht ein einziges Mal an!“ „Und jetzt ist der braune wieder da?“, fragt Holmes. „Nein! Jetzt fehlt auch noch ein alter schwarzer!“ Alle lachen ein bisschen. Nur Holmes nicht. „Das ist sehr merkwürdig“, sagt er leise. Nach dem Essen liegt der neue braune Stiefel plötzlich unter dem Schrank.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Holmes lacht nicht. Was fällt dir auf?",
+   "frage": "Welcher Stiefel ist am Ende noch weg?",
+   "optionen": [
+    {
+     "text": "ein alter schwarzer",
+     "richtig": true
+    },
+    {
+     "text": "ein neuer brauner"
+    },
+    {
+     "text": "beide braunen"
+    }
+   ],
+   "tipps": [
+    "† Der neue liegt unter dem Schrank."
+   ],
+   "notiz": "»Es scheint mir ein ganz sinnloser Diebstahl zu sein«, sagt Holmes zuerst über den Stiefel. Bald denkt er anders. Merke dir den alten schwarzen Schuh gut. Du begegnest ihm an einem sehr ungemütlichen Ort wieder."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Holmes lacht nicht. Was fällt dir auf?",
+   "frage": "Was unterscheidet die beiden?",
+   "optionen": [
+    {
+     "text": "Der alte wurde schon oft getragen.",
+     "richtig": true
+    },
+    {
+     "text": "Der neue ist größer."
+    },
+    {
+     "text": "Der alte ist teurer."
+    }
+   ],
+   "tipps": [
+    "† Den neuen hatte er noch nie an."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Holmes lacht nicht. Was fällt dir auf?",
+   "frage": "Was steckt nur in einem getragenen Schuh?",
+   "optionen": [
+    {
+     "text": "der Geruch seines Besitzers",
+     "richtig": true
+    },
+    {
+     "text": "ein Geldstück"
+    },
+    {
+     "text": "ein Name"
+    }
+   ],
+   "tipps": [
+    "† Welches Tier braucht so etwas?"
+   ]
+  }
+ ],
+ "aufloesung": "„Vorhin war hier kein Stiefel!“, sagte Mortimer. „Ich habe alles abgesucht.“ „Ich auch“, sagte Sir Henry. Der Kellner wusste von nichts. Holmes schwieg. Ich sah, dass er angestrengt nachdachte. Ein Dieb, der einen einzelnen Schuh stiehlt, ihn zurückbringt und dafür einen alten nimmt? Das ergab für mich überhaupt keinen Sinn.",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 12,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Hunde und Gerüche",
+  "text": "Hunde riechen viel besser als wir. In ihrer Nase sitzen über hundert Millionen Riechzellen, bei uns nur etwa zehn. Ein getragener Schuh ist für sie so deutlich wie für uns ein Foto."
+ },
+ "bildLoesung": "buecher/hund-der-baskervilles/bilder/hb02_03b_unter-dem-schrank.svg"
+}

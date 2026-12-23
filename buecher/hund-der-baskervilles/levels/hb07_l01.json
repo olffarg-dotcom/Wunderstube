@@ -1,0 +1,85 @@
+{
+ "id": "hb07_l01",
+ "kapitel": 7,
+ "kapitelTitel": "Der Hund im Nebel",
+ "level": 1,
+ "titel": "Das Haus im Nebel",
+ "buch": "Der Hund der Baskervilles (Arthur Conan Doyle)",
+ "bild": "buecher/hund-der-baskervilles/bilder/hb07_01_das-haus-im-nebel.svg",
+ "szene": "Leise schleichen wir auf Zehenspitzen zum Haus Merripit. Hinter Felsen verstecken wir uns. Ich krieche bis ans Fenster. Sir Henry und Stapleton sitzen am Tisch. Aber wo ist die Frau? Stapleton steht auf, geht in den Garten und schließt eine kleine Hütte auf. Drinnen scharrt etwas. Dann schließt er wieder ab. „Seltsam“, flüstert Holmes. Da sehe ich, wovor er sich wirklich fürchtet: Nebel! Eine weiße Wand kriecht vom Moor auf uns zu. „Das ist das Einzige, was meinen Plan zerstören kann“, sagt Holmes.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was macht diese Nacht so gefährlich?",
+   "frage": "Warum stört der Nebel den Plan?",
+   "optionen": [
+    {
+     "text": "Sie können Sir Henry darin nicht sehen.",
+     "richtig": true
+    },
+    {
+     "text": "Er ist giftig."
+    },
+    {
+     "text": "Er macht Lärm."
+    }
+   ],
+   "tipps": [
+    "† Er kriecht langsam über den Weg."
+   ],
+   "notiz": "»Er bewegt sich auf uns zu, Watson«, sagt Holmes über den Nebel, als wäre der ein lebendiges Tier. Nur wenige Minuten entscheiden jetzt über alles. Selbst der beste Plan der Welt kann das Wetter nicht ändern."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was macht diese Nacht so gefährlich?",
+   "frage": "Was könnte in der kleinen Hütte sein?",
+   "optionen": [
+    {
+     "text": "ein Tier",
+     "richtig": true
+    },
+    {
+     "text": "ein Schatz"
+    },
+    {
+     "text": "die Köchin"
+    }
+   ],
+   "tipps": [
+    "† Etwas scharrt dort."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was macht diese Nacht so gefährlich?",
+   "frage": "Wer fehlt am Tisch?",
+   "optionen": [
+    {
+     "text": "Frau Stapleton",
+     "richtig": true
+    },
+    {
+     "text": "Sir Henry"
+    },
+    {
+     "text": "Stapleton"
+    }
+   ],
+   "tipps": [
+    "† Watson hat zwei Männer gesehen."
+   ]
+  }
+ ],
+ "aufloesung": "Der Nebel verschluckte erst den Garten, dann das halbe Haus. Nur das Dach schaute noch heraus, wie ein Schiff auf einem weißen Meer. Wir mussten zurückgehen, immer weiter. „Wenn er nicht in einer Viertelstunde kommt, ist der Weg zu“, sagte Holmes. Er kniete sich hin und legte ein Ohr an den Boden. „Gott sei Dank, ich höre ihn!“",
+ "belohnung": {
+  "ep": 220,
+  "perlen": 22,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Wie Nebel entsteht",
+  "text": "Kühlt feuchte Luft nachts ab, bilden sich winzige Wassertröpfchen, eine Wolke am Boden. Über nassen Wiesen und Mooren passiert das besonders oft. Morgens löst die Sonne sie wieder auf."
+ },
+ "bildLoesung": "buecher/hund-der-baskervilles/bilder/hb07_01b_ohr-am-boden.svg"
+}

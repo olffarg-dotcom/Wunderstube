@@ -1,0 +1,73 @@
+{
+ "id": "hb02_l01",
+ "kapitel": 2,
+ "kapitelTitel": "Zwei verschwundene Stiefel",
+ "level": 1,
+ "titel": "Der Brief aus der Zeitung",
+ "buch": "Der Hund der Baskervilles (Arthur Conan Doyle)",
+ "bild": "buecher/hund-der-baskervilles/bilder/hb02_01_der-brief-aus-der-zeitung.svg",
+ "szene": "Sir Henry Baskerville ist klein, kräftig und fröhlich. „Etwas Komisches ist passiert“, sagt er und legt einen Brief auf den Tisch. „Niemand weiß, in welchem Hotel ich wohne. Trotzdem kam heute früh das hier.“ Auf dem Blatt kleben ausgeschnittene Wörter: „Wenn Ihnen Ihr Leben lieb ist, bleiben Sie weg vom Moor.“ Nur das Wort „Moor“ ist mit Tinte geschrieben. Holmes hält das Blatt dicht vor die Augen. Dann greift er nach der Zeitung von gestern. „Dieselben Buchstaben! Ausgeschnitten mit einer kleinen Nagelschere.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Hilf Holmes beim Untersuchen. Finde fünf Dinge auf dem Tisch.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "Brief",
+     "x": 26,
+     "y": 24,
+     "r": 11
+    },
+    {
+     "id": "z2",
+     "name": "Zeitung mit Löchern",
+     "x": 72,
+     "y": 30,
+     "r": 11
+    },
+    {
+     "id": "z3",
+     "name": "Nagelschere",
+     "x": 47,
+     "y": 50,
+     "r": 11
+    },
+    {
+     "id": "z4",
+     "name": "Klebstoff†",
+     "x": 25,
+     "y": 74,
+     "r": 11
+    },
+    {
+     "id": "z5",
+     "name": "Tintenfass†",
+     "x": 74,
+     "y": 76,
+     "r": 11
+    }
+   ],
+   "stoerer": [],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Hier ist nichts Gesuchtes.",
+   "tipps": [
+    "† Die Zeitung erkennst du an den kleinen Fenstern im Papier."
+   ],
+   "notiz": "Holmes erkennt die Zeitung an der Schrift: »Die Unterscheidung von Drucktypen gehört zu den einfachsten Kenntnissen« eines Detektivs. Jede Zeitung sieht für ihn anders aus. Dass er am Papier gerochen hat, erzählt er erst ganz am Schluss."
+  }
+ ],
+ "aufloesung": "„Warum ist nur ‚Moor‘ geschrieben?“, fragte Sir Henry. „Weil das Wort nicht in der Zeitung stand“, sagte Holmes. „Und die Tinte hat gespritzt. Feder und Tinte waren schlecht, also wurde der Brief in einem Hotel geschrieben.“ Dann hielt er das Papier noch näher an seine Nase, schnupperte kurz und sagte: nichts.",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 12,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Schriftarten",
+  "text": "Buchstaben gibt es in Tausenden Formen. Manche haben kleine Füßchen, die heißen Serifen. Vergleiche eine Zeitung und ein Straßenschild: Siehst du den Unterschied? Mit etwas Übung erkennst du viele Schriften wieder."
+ },
+ "bildLoesung": "buecher/hund-der-baskervilles/bilder/hb02_01b_holmes-schnuppert.svg"
+}

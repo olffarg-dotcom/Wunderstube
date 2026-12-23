@@ -1,0 +1,90 @@
+{
+ "id": "hb04_l04",
+ "kapitel": 4,
+ "kapitelTitel": "Licht am Fenster",
+ "level": 4,
+ "titel": "Der kleine Bruder",
+ "buch": "Der Hund der Baskervilles (Arthur Conan Doyle)",
+ "bild": "buecher/hund-der-baskervilles/bilder/hb04_04_der-kleine-bruder.svg",
+ "szene": "„Der Mann im Moor heißt Selden“, sagt Frau Barrymore leise. „Der geflohene Verbrecher?“ „Ja. Er ist mein kleiner Bruder.“ Sie weint. „Wir haben ihn als Kind verwöhnt. Er dachte, die ganze Welt gehört ihm. Dann kam er in schlechte Gesellschaft und wurde immer schlimmer. Aber für mich ist er immer noch der kleine Junge mit den Locken, mit dem ich gespielt habe. Er kam hungrig und frierend hierher. Was sollten wir tun? Mein Mann stellt das Licht ins Fenster. Antwortet er, bringen wir ihm Brot und Fleisch.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "ueberzeugen",
+   "aufgabe": "Frau Barrymore ist verzweifelt. Was antwortet Sir Henry?",
+   "gegenueber": "Frau Barrymore",
+   "anzeige": "Frau Barrymore†",
+   "stufen": [
+    "weinend†",
+    "hoffend†",
+    "dankbar†"
+   ],
+   "reaktion": "† Sie knetet ihren Schal.",
+   "runden": [
+    {
+     "einwand": "Er ist doch mein Bruder!",
+     "karten": [
+      {
+       "text": "„Ich verstehe, dass Sie ihn lieb haben.“",
+       "richtig": true
+      },
+      {
+       "text": "† „Dann sind Sie auch schlecht.“"
+      },
+      {
+       "text": "† „Ich mag keine Brüder.“"
+      }
+     ],
+     "antwort": "† Sie hat selbst nichts Böses getan."
+    },
+    {
+     "einwand": "Mein Mann hat es nur für mich getan.",
+     "karten": [
+      {
+       "text": "„Er hat zu Ihnen gehalten. Das ehrt ihn.“",
+       "richtig": true
+      },
+      {
+       "text": "† „Er muss sofort gehen!“"
+      },
+      {
+       "text": "† „Er hat schlecht gelogen.“"
+      }
+     ],
+     "antwort": "† Er hat sich selbst in Gefahr gebracht."
+    },
+    {
+     "einwand": "Müssen wir jetzt das Haus verlassen?",
+     "karten": [
+      {
+       "text": "„Nein. Gehen Sie schlafen, wir reden morgen.“",
+       "richtig": true
+      },
+      {
+       "text": "† „Ja, und zwar im Nachthemd.“"
+      },
+      {
+       "text": "† „Fragen Sie das Moor.“"
+      }
+     ],
+     "antwort": "† Sir Henry hat ein gutes Herz."
+    }
+   ],
+   "tipps": [
+    "† Du musst Seldens Taten nicht gut finden. Aber du kannst sie verstehen."
+   ],
+   "notiz": "Für Frau Barrymore ist Selden »immer der kleine lockige Junge, den ich gehegt und mit dem ich gespielt hatte«. Endlich ist klar, warum sie nachts weint. Ein Rätsel ist gelöst! Aber der Hund bleibt rätselhaft."
+  }
+ ],
+ "aufloesung": "Als die beiden gegangen waren, öffnete Sir Henry das Fenster. Das kleine Licht brannte noch. „Der Mann ist gefährlich, Watson. Er könnte den Leuten hier etwas antun, den Stapletons zum Beispiel. Ich hole ihn mir!“ „Ich komme mit“, sagte ich. Fünf Minuten später liefen wir durch die dunkle Nacht, dem Licht entgegen.",
+ "belohnung": {
+  "ep": 160,
+  "perlen": 16,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Zwei Seiten",
+  "text": "Man kann einen Menschen lieb haben und trotzdem falsch finden, was er tut. Beides darf gleichzeitig wahr sein. Vor Gericht müssen nahe Verwandte übrigens nicht gegeneinander aussagen, auch heute in Deutschland."
+ },
+ "bildLoesung": "buecher/hund-der-baskervilles/bilder/hb04_04b_junge-mit-locken.svg"
+}

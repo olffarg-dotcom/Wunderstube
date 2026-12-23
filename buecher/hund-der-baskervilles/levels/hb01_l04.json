@@ -1,0 +1,167 @@
+{
+ "id": "hb01_l04",
+ "kapitel": 1,
+ "kapitelTitel": "Ein Hund aus alten Zeiten",
+ "level": 4,
+ "titel": "Die Karte vom Moor",
+ "buch": "Der Hund der Baskervilles (Arthur Conan Doyle)",
+ "bild": "buecher/hund-der-baskervilles/bilder/hb01_04_die-karte-vom-moor.svg",
+ "szene": "„In einer Stunde kommt der Erbe an“, sagt Mortimer. „Sir Henry Baskerville, der Neffe. Er hat in Kanada auf einer Farm gelebt. Darf ich ihn in dieses Haus bringen?“ Holmes will nachdenken. Am Abend liegt eine große Karte auf seinen Knien. „Ich war heute im Moor, Watson!“, sagt er. „Mein Körper saß hier im Sessel, aber mein Geist war dort.“ Er zeigt mit dem Finger. „Hier ist Baskerville Hall. Hier das Dorf Grimpen. Hier wohnt ein Herr Stapleton, ein Naturforscher. Und dort hinten steht das große Gefängnis. Dazwischen: nichts als Moor.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Reise mit dem Finger über die Karte vom Moor.",
+   "breite": 7,
+   "hoehe": 10,
+   "wegpunkte": [
+    {
+     "x": 3,
+     "y": 0,
+     "name": "Baskerville Hall"
+    },
+    {
+     "x": 5,
+     "y": 1,
+     "name": "Taxusgang"
+    },
+    {
+     "x": 6,
+     "y": 4,
+     "name": "Pforte zum Moor"
+    },
+    {
+     "x": 3,
+     "y": 4,
+     "name": "Dorf Grimpen"
+    },
+    {
+     "x": 0,
+     "y": 6,
+     "name": "Haus Merripit"
+    },
+    {
+     "x": 2,
+     "y": 9,
+     "name": "Gefängnis"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 3,
+     "y": 2,
+     "kurz": "D",
+     "name": "Dichter Wald"
+    },
+    {
+     "x": 4,
+     "y": 2,
+     "kurz": "D",
+     "name": "Dichter Wald"
+    },
+    {
+     "x": 4,
+     "y": 3,
+     "kurz": "D",
+     "name": "Dichter Wald"
+    },
+    {
+     "x": 2,
+     "y": 7,
+     "kurz": "M",
+     "name": "Moor von Grimpen"
+    },
+    {
+     "x": 3,
+     "y": 7,
+     "kurz": "M",
+     "name": "Moor von Grimpen"
+    },
+    {
+     "x": 3,
+     "y": 6,
+     "kurz": "M",
+     "name": "Moor von Grimpen"
+    }
+   ],
+   "zuglimitPuffer": 4,
+   "rasterHinweis": "† Lage frei gezeichnet",
+   "tipps": [
+    "† Geh rechts am Wald vorbei. Um das Moor herum geht es links."
+   ],
+   "minZuege": 20,
+   "notiz": "Holmes erklärt seine Methode: »Wir müssen alle anderen Möglichkeiten ausschöpfen, bevor wir auf diese zurückgreifen.« Ein Geist kommt für ihn erst ganz zum Schluss. Das ist ein guter Rat, auch ohne Hunde."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was hat Holmes herausgefunden?",
+   "frage": "Wo war Holmes wirklich?",
+   "optionen": [
+    {
+     "text": "in seinem Sessel",
+     "richtig": true
+    },
+    {
+     "text": "im Moor"
+    },
+    {
+     "text": "in Kanada"
+    }
+   ],
+   "tipps": [
+    "† Nur sein Geist war unterwegs."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was hat Holmes herausgefunden?",
+   "frage": "Wer ist Sir Henry?",
+   "optionen": [
+    {
+     "text": "der Neffe von Sir Charles",
+     "richtig": true
+    },
+    {
+     "text": "der Naturforscher"
+    },
+    {
+     "text": "ein Gefangener"
+    }
+   ],
+   "tipps": [
+    "† Er erbt das Haus."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was hat Holmes herausgefunden?",
+   "frage": "Auf wen hat Sir Charles an der Pforte gewartet?",
+   "optionen": [
+    {
+     "text": "Das weiß noch niemand.",
+     "richtig": true
+    },
+    {
+     "text": "auf Holmes"
+    },
+    {
+     "text": "auf Hugo."
+    }
+   ],
+   "tipps": [
+    "† Mindestens fünf Minuten stand er dort."
+   ]
+  }
+ ],
+ "aufloesung": "„Glauben Sie an den Geisterhund?“, fragte ich. „Wenn es ein Geist ist, sind wir machtlos“, sagte Holmes. „Aber zuerst prüfen wir alles andere. Sir Charles hatte Angst vor dem Moor und ging trotzdem nie dorthin. Warum wartete er am Abend an der Pforte? Er wollte am nächsten Tag nach London reisen. Der Fall bekommt langsam Gestalt, Watson.“",
+ "belohnung": {
+  "ep": 160,
+  "perlen": 16,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Das Dartmoor",
+  "text": "Die Geschichte spielt im Dartmoor im Südwesten Englands. Dort gibt es wirklich Sümpfe, wilde Ponys, uralte Steinhütten und ein großes Gefängnis. Heute ist es ein Nationalpark."
+ },
+ "bildLoesung": "buecher/hund-der-baskervilles/bilder/hb01_04b_ein-geist-auf-reisen.svg"
+}

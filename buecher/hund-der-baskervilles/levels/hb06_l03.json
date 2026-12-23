@@ -1,0 +1,46 @@
+{
+ "id": "hb06_l03",
+ "kapitel": 6,
+ "kapitelTitel": "Der Mann vom Felsen",
+ "level": 3,
+ "titel": "Der Schrei im Moor",
+ "buch": "Der Hund der Baskervilles (Arthur Conan Doyle)",
+ "bild": "buecher/hund-der-baskervilles/bilder/hb06_03_der-schrei-im-moor.svg",
+ "szene": "Ein furchtbarer Schrei! Er kommt aus der Dunkelheit. „Wo ist das, Watson?“ „Dort, glaube ich!“ „Nein, dort!“ Noch ein Schrei, lauter und näher. Und dazu ein tiefes Knurren, das auf- und abschwillt wie das Meer. „Der Hund!“, ruft Holmes. Wir rennen über Steine und durch Dornen. Ein letzter Schrei, dann ein dumpfer Schlag. Dann nichts mehr. Unter einem Felsen liegt ein Mann in Sir Henrys braunem Anzug. „Wir kommen zu spät!“, stöhnt Holmes. „Das verzeihe ich mir nie!“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "abfolge",
+   "aufgabe": "Lausche in die Nacht und merke dir die Reihenfolge.",
+   "bewegungen": [
+    "Schrei",
+    "Knurren",
+    "Schrei",
+    "Schlag",
+    "Stille"
+   ],
+   "runden": [
+    3,
+    4,
+    5
+   ],
+   "anzeigeMs": 1600,
+   "tipps": [
+    "† Nach dem letzten Schrei kommt ein dumpfer Schlag."
+   ],
+   "wort": "Geräusche",
+   "notiz": "»Der Mann hat einen Bart!«, ruft Holmes. Jetzt ist klar, wozu jemand Sir Henrys alten Stiefel gestohlen hat: Der Hund sollte seinen Geruch lernen. In den alten Kleidern roch auch Selden so."
+  }
+ ],
+ "aufloesung": "Holmes beugte sich über den Mann. Plötzlich tanzte er vor Freude und schüttelte meine Hand. „Ein Bart, Watson! Der Mann hat einen Bart!“ Es war nicht Sir Henry. Es war Selden, der geflohene Verbrecher! Er war auf der Flucht vom Felsen gestürzt. Barrymore hatte ihm alte Kleider von Sir Henry geschenkt.",
+ "belohnung": {
+  "ep": 200,
+  "perlen": 20,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Schall im Dunkeln",
+  "text": "Nachts ist es schwer zu hören, woher ein Geräusch kommt. Unser Gehirn vergleicht, an welchem Ohr der Ton zuerst ankommt. Echos an Felsen bringen es durcheinander. Dreh den Kopf, dann geht es besser."
+ },
+ "bildLoesung": "buecher/hund-der-baskervilles/bilder/hb06_03b_der-mann-hat-einen-bart.svg"
+}

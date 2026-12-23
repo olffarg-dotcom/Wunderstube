@@ -1,0 +1,164 @@
+{
+ "id": "hb02_l04",
+ "kapitel": 2,
+ "kapitelTitel": "Zwei verschwundene Stiefel",
+ "level": 4,
+ "titel": "Der Kutscher weiß etwas",
+ "buch": "Der Hund der Baskervilles (Arthur Conan Doyle)",
+ "bild": "buecher/hund-der-baskervilles/bilder/hb02_04_der-kutscher-weiss-etwas.svg",
+ "szene": "„Nummer 2704!“, sagt der Kutscher und dreht seine Mütze in den Händen. „Ich bin sieben Jahre gefahren, und nie gab es Ärger!“ „Keine Sorge“, sagt Holmes. „Wer war heute Ihr Fahrgast?“ „Er sagte, er sei Detektiv. Er gab mir zwei Goldstücke. Wir folgten zwei Herren bis hierher. Dann rief er: Schnell zum Bahnhof Waterloo! Beim Aussteigen sagte er: Vielleicht möchten Sie wissen, wen Sie gefahren haben.“ „Und? Wie heißt er?“ Der Kutscher grinst. „Sein Name ist Sherlock Holmes.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was hat der Kutscher verraten?",
+   "frage": "Wohin fuhr der Fremde zuletzt?",
+   "optionen": [
+    {
+     "text": "zum Bahnhof",
+     "richtig": true
+    },
+    {
+     "text": "ins Hotel"
+    },
+    {
+     "text": "ins Gefängnis"
+    }
+   ],
+   "tipps": [
+    "† Er hatte es sehr eilig."
+   ],
+   "notiz": "»Ein Treffer, Watson, ein unleugbarer Treffer!«, ruft Holmes. So reden Fechter, wenn der Gegner sie erwischt hat. Zum ersten Mal muss Watson ohne ihn ermitteln. »Es ist eine hässliche Sache, Watson«, warnt Holmes ihn."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was hat der Kutscher verraten?",
+   "frage": "Welchen Namen nannte er?",
+   "optionen": [
+    {
+     "text": "Sherlock Holmes",
+     "richtig": true
+    },
+    {
+     "text": "Henry Baskerville"
+    },
+    {
+     "text": "Stapleton"
+    }
+   ],
+   "tipps": [
+    "† Er macht sich über den Detektiv lustig."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was hat der Kutscher verraten?",
+   "frage": "Was beweist das?",
+   "optionen": [
+    {
+     "text": "Er weiß, dass Holmes an dem Fall arbeitet.",
+     "richtig": true
+    },
+    {
+     "text": "Er heißt wirklich so."
+    },
+    {
+     "text": "Er ist ein Freund."
+    }
+   ],
+   "tipps": [
+    "† Er kennt also Holmes' Haus."
+   ]
+  },
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Drei Spuren, alle abgerissen! Was gehört zu welcher Spur?",
+   "tafeln": [
+    {
+     "id": "t1",
+     "name": "Der Brief"
+    },
+    {
+     "id": "t2",
+     "name": "Der Stiefel"
+    },
+    {
+     "id": "t3",
+     "name": "Der Bart"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Wörter aus der Zeitung",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Ein Wort mit Tinte",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Erst neu, dann alt",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Lag unter dem Schrank",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Kutsche Nummer 2704",
+     "passt": [
+      {
+       "tafel": "t3",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Zwei Goldstücke",
+     "passt": [
+      {
+       "tafel": "t3",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Der Brief war geklebt. Der Stiefel war alt. Der Bart fuhr Kutsche."
+   ]
+  }
+ ],
+ "aufloesung": "Holmes staunte. Dann lachte er laut. „Ein Treffer, Watson! Dieser Mann ist schnell und klug. Wir haben einen würdigen Gegner.“ Doch gleich wurde er ernst. „Ich muss in London bleiben. Aber Sir Henry darf nicht allein ins Moor. Fahren Sie mit, Watson! Weichen Sie nie von seiner Seite. Und schreiben Sie mir alles, was Sie sehen.“",
+ "belohnung": {
+  "ep": 180,
+  "perlen": 18,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Fechten",
+  "text": "Beim Fechten versucht man, den anderen mit der Waffe zu berühren, ohne selbst getroffen zu werden. Heute zeigt eine Lampe den Treffer an. Früher rief man ehrlich „Getroffen!“, wenn man erwischt wurde."
+ },
+ "bildLoesung": "buecher/hund-der-baskervilles/bilder/hb02_04b_abschied-am-bahnhof.svg"
+}
