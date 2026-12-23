@@ -1,0 +1,46 @@
+{
+ "id": "zp01_l06",
+ "kapitel": 1,
+ "kapitelTitel": "Zum Nordpol",
+ "level": 6,
+ "titel": "Sturz ins Meer",
+ "buch": "Auf zwei Planeten (Kurd Laßwitz)",
+ "bild": "buecher/auf-zwei-planeten/bilder/zp01_06_sturz-ins-meer.webp",
+ "szene": "Ein stechender Schmerz im Fuß weckt Grunthe. Der Ballon sinkt! Aber der Korb hängt ganz schief, und alles liegt durcheinander. „Liegen Sie still!“, ruft er Saltner zu. Zu spät. Saltner rollt über den Rand. Nur seine Knie hängen noch in einer Seilschlinge, tausend Meter über dem Meer! Grunthe reißt seinen Fuß los und klettert an den Tauen hoch. Dort löst er ein langes Seil und lässt es schwingen, hin und her, immer näher an Saltner heran. Saltner streckt die Hände aus. Jetzt!",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "abfolge",
+   "aufgabe": "Das Rettungsseil schwingt: links, rechts, oben, unten. Merke dir die Folge und tippe sie nach, damit Saltner es fassen kann.",
+   "bewegungen": [
+    "Links",
+    "Rechts",
+    "Oben",
+    "Unten",
+    "Links"
+   ],
+   "runden": [
+    3,
+    4,
+    5
+   ],
+   "anzeigeMs": 1600,
+   "tipps": [
+    "† Sprich leise mit: links, rechts, oben, unten."
+   ],
+   "wort": "Richtungen",
+   "notiz": "Im Fallen sucht Saltner noch einen Halt und setzt sich dabei auf eine zerbrochene Flasche. »Hätten wir nur das ganze Zeug gleich ausgetrunken«, brummt er. Wo Torm geblieben ist, erfährst du erst viel später."
+  }
+ ],
+ "aufloesung": "Saltner hatte das Seil! Hand über Hand zog er sich hoch. Da riss der Ballon mit lautem Zischen auf. „Wo ist Torm?“, schrie Saltner. Sie riefen und suchten. Torm war nicht mehr da, und der Fallschirm auch nicht. Dann schlug das Meer über ihnen zusammen. Die Ballonhülle schwamm auf dem Wasser wie eine riesige Schildkröte.",
+ "belohnung": {
+  "ep": 130,
+  "perlen": 13,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Ballon ohne Steuer",
+  "text": "Einen Ballon kann man kaum lenken, er fliegt mit dem Wind. Im Sommer 1897, im Jahr dieses Buches, wollte der Schwede Salomon Andrée mit zwei Begleitern wirklich im Ballon zum Nordpol. Sie kamen nicht zurück."
+ },
+ "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp01_06b_wie-eine-schildkroete.webp"
+}

@@ -1,0 +1,100 @@
+{
+ "id": "zp06_l02",
+ "kapitel": 6,
+ "kapitelTitel": "Die Sternwarte in Friedau",
+ "level": 2,
+ "titel": "Wer ist Ell?",
+ "buch": "Auf zwei Planeten (Kurd Laßwitz)",
+ "bild": "buecher/auf-zwei-planeten/bilder/zp06_02_wer-ist-ell.webp",
+ "szene": "„Woher wissen Sie das alles?“, fragt Isma. Ell holt tief Luft. „Mein Vater war ein Nume. Er hieß All und war Kapitän eines Raumschiffs. Am Südpol blieb er zurück. Er ganz allein schaffte es bis ans Meer, und ein Walfänger nahm ihn mit nach Australien. Dort lernte er unsere Sprache, wurde Erfinder und reich. Meine Mutter war eine deutsche Erzieherin. Niemand durfte sein Geheimnis kennen.“ Ell selbst ist auf der Erde geboren. Er hat große, dunkle Augen und graue Haare, obwohl er noch jung ist. Er baute eine Sternwarte. Denn sein ganzes Leben träumt er vom roten Planeten.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Wer ist das? Ordne die Karten dem Vater und dem Sohn zu.",
+   "tafeln": [
+    {
+     "id": "t1",
+     "name": "All, der Vater"
+    },
+    {
+     "id": "t2",
+     "name": "Ell, der Sohn"
+    }
+   ],
+   "karten": [
+    {
+     "text": "War Kapitän eines Raumschiffs",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Blieb am Südpol zurück",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Wurde in Australien Erfinder",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Ist auf der Erde geboren",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Hat eine Sternwarte gebaut",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Träumt vom roten Planeten",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 3,
+   "tipps": [
+    "† Der Vater kam von weit her. Der Sohn kennt nur die Erde."
+   ],
+   "notiz": "»Immer habe ich den roten Planeten als meine eigentliche Heimat betrachtet«, sagt Ell. Von den Menschen versteht ihn keiner. Was werden die nächsten Zeiten bringen? »Großes für die Menschen!«"
+  }
+ ],
+ "aufloesung": "Deshalb also konnte Ell das Wörterbuch schreiben! Und deshalb hatte er die Fahrt zum Nordpol bezahlt. Er hatte gehofft, dass dort die Martier sind. „Sie erzählen ein Märchen“, sagte Isma leise, „ein schönes Märchen.“ Aber sie glaubte ihm. Morgen wollte sie Martisch lernen.",
+ "belohnung": {
+  "ep": 180,
+  "perlen": 18,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "All und Ell",
+  "text": "Erinnerst du dich an Jo und den Eisbären? Der Kapitän, der damals am Südpol zurückblieb, war Ells Vater. Auf dem Mars dachten alle, er sei tot. So passen die Teile der Geschichte zusammen!"
+ },
+ "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp06_02b_die-sternwarte.webp"
+}

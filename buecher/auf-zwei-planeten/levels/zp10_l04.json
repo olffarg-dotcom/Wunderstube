@@ -1,0 +1,85 @@
+{
+ "id": "zp10_l04",
+ "kapitel": 10,
+ "kapitelTitel": "Durch die Wüste Gol",
+ "level": 4,
+ "titel": "Granaten werden zu Asche",
+ "buch": "Auf zwei Planeten (Kurd Laßwitz)",
+ "bild": "buecher/auf-zwei-planeten/bilder/zp10_04_granaten-werden-zu-asche.webp",
+ "szene": "Krach! Steine spritzen hoch. „Eine Granate!“, begreift Saltner. „Die schießen auf mich!“ Hinausspringen kann er nicht mehr. Die nächste kommt genau auf ihn zu. Aber vor dem Schiff wird sie plötzlich ganz langsam. Sie schwebt, zerbröselt und sinkt als Häufchen Asche zu Boden. Ein unsichtbarer Panzer schützt das Schiff! Kein Geschütz der Menschen kann ihm etwas tun. Saltner wird traurig. Dann hört er Schritte und versteckt sich. Doch eine findet ihn: seine Freundin Se. Sie bewacht hier den Schutzpanzer. „Sal! Das durftest du nicht sehen“, sagt sie erschrocken.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was sieht Saltner in der Wüste?",
+   "frage": "Was passiert mit den Granaten?",
+   "optionen": [
+    {
+     "text": "Sie zerfallen zu Asche.",
+     "richtig": true
+    },
+    {
+     "text": "Sie fliegen zurück."
+    },
+    {
+     "text": "Sie werden zu Schnee."
+    }
+   ],
+   "tipps": [
+    "† Übrig bleibt nur Staub."
+   ],
+   "notiz": "»Sie können nicht fort«, sagt Se. »Zürnen Sie mir nicht!« Saltner antwortet: »Ich zürne Ihnen nicht, geliebte Se«."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was sieht Saltner in der Wüste?",
+   "frage": "Warum ist Saltner so traurig?",
+   "optionen": [
+    {
+     "text": "Die Menschen können sich nicht wehren.",
+     "richtig": true
+    },
+    {
+     "text": "Er hat seinen Hut verloren."
+    },
+    {
+     "text": "Er hat Heimweh nach dem Pol."
+    }
+   ],
+   "tipps": [
+    "† Er denkt an die Erde."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was sieht Saltner in der Wüste?",
+   "frage": "Wer findet ihn?",
+   "optionen": [
+    {
+     "text": "seine Freundin Se",
+     "richtig": true
+    },
+    {
+     "text": "La mit dem Flügelpferd"
+    },
+    {
+     "text": "der Bergmann"
+    }
+   ],
+   "tipps": [
+    "† Du kennst sie von der Insel am Pol."
+   ]
+  }
+ ],
+ "aufloesung": "„Ich muss dich festhalten“, sagte Se. Ihre Augen waren voller Kummer. Saltner umarmte sie fest. Mit der anderen Hand drehte er heimlich den Panzer ab und sprang hinaus! Ein Griff, und Se hätte ihn aufhalten können. Aber dann wäre er zu Asche geworden. Sie ließ ihn laufen.",
+ "belohnung": {
+  "ep": 255,
+  "perlen": 25,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Unsichtbare Schilde",
+  "text": "Einen Panzer aus reiner Kraft hat noch niemand gebaut. Aber die Erde hat etwas Ähnliches: Ihr Magnetfeld lenkt gefährliche Teilchen von der Sonne ab. Man sieht es nicht, und trotzdem beschützt es uns jeden Tag."
+ },
+ "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp10_04b_ses-entscheidung.webp"
+}

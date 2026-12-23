@@ -1,0 +1,46 @@
+{
+ "id": "zp06_l03",
+ "kapitel": 6,
+ "kapitelTitel": "Die Sternwarte in Friedau",
+ "level": 3,
+ "titel": "Besuch in der Nacht",
+ "buch": "Auf zwei Planeten (Kurd Laßwitz)",
+ "bild": "buecher/auf-zwei-planeten/bilder/zp06_03_besuch-in-der-nacht.webp",
+ "szene": "Drei Tage später. Es ist Nacht, das Gartentor ist abgeschlossen. Ell sitzt am Schreibtisch und arbeitet. Da kommen Schritte über den Kies. Jemand steigt die Treppe hoch! Ell fährt herum. In der Tür steht ein Mann. „Ich bin es, Karl Grunthe.“ „Unmöglich! Wo kommen Sie her?“ „Vom Nordpol. Ich bin heute Mittag losgeflogen.“ Ell denkt, er träumt. Doch auf dem Rasen liegt wirklich ein Luftschiff. Grunthe nimmt die Laterne und führt ihn durch den dunklen Garten. Welcher Weg ist der richtige? Vor dem Schiff sagt er die Losung: „Bate. Grunthe it Ell.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "abfolge",
+   "aufgabe": "Folge der Laterne durch den dunklen Garten: links, rechts, oben, unten. Merke dir den Weg und tippe ihn nach.",
+   "bewegungen": [
+    "Rechts",
+    "Oben",
+    "Links",
+    "Unten",
+    "Oben"
+   ],
+   "runden": [
+    3,
+    4,
+    5
+   ],
+   "anzeigeMs": 1600,
+   "tipps": [
+    "† Sprich leise mit: links, rechts, oben, unten."
+   ],
+   "wort": "Schritte",
+   "notiz": "»Welch ein Glück, dich zu finden!«, sagt Ill zu seinem Neffen. »Nun habe ich die Hoffnung, daß sich die Planeten verstehen werden.« Grunthe bleibt lieber in Friedau. Er traut den Martiern noch immer nicht."
+  }
+ ],
+ "aufloesung": "Im Schiff wartete ein sehr großer Mann mit weißem Haar. Es war Ill. Ell wurde blass. „So sah mein Vater aus“, flüsterte er. „All war mein Bruder“, sagte Ill und nahm ihn in die Arme. Sie redeten die ganze Nacht. Als die Sonne aufging, flogen sie zusammen einmal nach Wien und zurück. „Ich fliege!“, jubelte Ell.",
+ "belohnung": {
+  "ep": 190,
+  "perlen": 19,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Wien in einer Stunde",
+  "text": "Mit dem Zug dauerte eine Reise von Mitteldeutschland nach Wien damals den ganzen Tag. Ills Luftschiff schaffte es hin und zurück, bevor die Sonne Ells Sternwarte beschien. Heute braucht ein Flugzeug für eine Strecke etwa eine Stunde."
+ },
+ "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp06_03b_onkel-und-neffe.webp"
+}

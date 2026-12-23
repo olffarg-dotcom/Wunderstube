@@ -1,0 +1,90 @@
+{
+ "id": "zp06_l04",
+ "kapitel": 6,
+ "kapitelTitel": "Die Sternwarte in Friedau",
+ "level": 4,
+ "titel": "Ismas Entschluss",
+ "buch": "Auf zwei Planeten (Kurd Laßwitz)",
+ "bild": "buecher/auf-zwei-planeten/bilder/zp06_04_ismas-entschluss.webp",
+ "szene": "Am Morgen steht Isma vor der Sternwarte. Eine zweite Taube ist gekommen! Ihr Mann hat sich mit dem Fallschirm gerettet. Er zieht mit Inuit nach Süden, durch Eis und Dunkelheit. Isma muss etwas tun. Da hört sie von dem Luftschiff: In sechs Stunden ist es am Pol! „Nehmt mich mit“, sagt sie. „Ich will meinen Mann suchen.“ Ell erschrickt. Die Reise ist gefährlich. Aber Isma hat gute Gründe. Sie will ihren Mann nicht im Stich lassen. Eine Frau erkennt den eigenen Mann, auch wenn andere ihn übersehen. Und es dauert ja vielleicht nur ein paar Tage.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "ueberzeugen",
+   "aufgabe": "Hilf Isma, Ell zu überzeugen.",
+   "gegenueber": "Ell",
+   "anzeige": "Ell†",
+   "stufen": [
+    "erschrocken†",
+    "unsicher†",
+    "einverstanden†"
+   ],
+   "reaktion": "† Ell schüttelt den Kopf.",
+   "runden": [
+    {
+     "einwand": "Warum bleiben Sie nicht zu Hause?",
+     "karten": [
+      {
+       "text": "Ich lasse meinen Mann nicht im Stich.",
+       "richtig": true
+      },
+      {
+       "text": "† Mir ist hier zu warm."
+      },
+      {
+       "text": "† Ich will Eisbären streicheln."
+      }
+     ],
+     "antwort": "† Ell geht unruhig auf und ab."
+    },
+    {
+     "einwand": "Was können Sie dort denn tun?",
+     "karten": [
+      {
+       "text": "Ich erkenne ihn, wenn andere ihn übersehen.",
+       "richtig": true
+      },
+      {
+       "text": "† Ich kann das Schiff steuern."
+      },
+      {
+       "text": "† Ich backe Kuchen."
+      }
+     ],
+     "antwort": "† Ell bleibt stehen."
+    },
+    {
+     "einwand": "Und Ihr Haus, Ihre Freunde?",
+     "karten": [
+      {
+       "text": "Es sind doch nur ein paar Tage.",
+       "richtig": true
+      },
+      {
+       "text": "† Die nehme ich alle mit."
+      },
+      {
+       "text": "† Die habe ich vergessen."
+      }
+     ],
+     "antwort": "† Ell seufzt und nickt."
+    }
+   ],
+   "tipps": [
+    "† Isma denkt nur an ihren Mann. Ihre Gründe stehen in der Szene."
+   ],
+   "notiz": "»Ich will zu meinem Manne«, sagt Isma. Torm schreibt in seiner Nachricht: »Hoffe auf glückliche Heimkehr. Sei unbesorgt. Ich bin unverletzt und bei Kräften.«"
+  }
+ ],
+ "aufloesung": "Ell gab nach. Er wollte selbst mitfliegen. „Gut“, sagte Ill, „aber nur bis zum 20. September. Dann bringe ich euch zurück.“ Isma drückte ihm die Hand. Auf einmal riefen die Zeitungsjungen in allen Straßen: „Die Bewohner des Mars auf der Erde!“ Ganz Europa war aus dem Häuschen.",
+ "belohnung": {
+  "ep": 195,
+  "perlen": 19,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Fallschirme",
+  "text": "Schon vor über 200 Jahren sprangen Menschen mit Fallschirmen aus Ballons. Eine der mutigsten war Käthe Paulus. Sie sprang seit 1893 ab und erfand später einen Fallschirm, den man zu einem Paket falten konnte."
+ },
+ "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp06_04b_extrablatt.webp"
+}

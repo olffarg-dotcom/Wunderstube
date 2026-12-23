@@ -88,6 +88,16 @@ window.AUTOREN = {
       '„Robinson Crusoe“ erschien 1719, als er schon fast 60 war. Sein Name stand nicht auf dem Buch: Dort hieß es, Robinson habe alles selbst geschrieben. Es wurde sofort ein Erfolg.'
     ]
   },
+  lasswitz: {
+    name: 'Kurd Laßwitz', leben: '1848 in Breslau – 1910 in Gotha',
+    punkte: [
+      'Er war Lehrer für Mathematik und Physik an einem Gymnasium in Gotha. Dort unterrichtete er mehr als dreißig Jahre lang.',
+      'Er gilt als Begründer der deutschen Science-Fiction. Schon 1871 erschien eine Zukunftsgeschichte von ihm.',
+      'Einer seiner Schüler war Hans Dominik. Der schrieb später selbst berühmte Zukunftsromane.',
+      '„Auf zwei Planeten“ erschien 1897 und wurde in viele Sprachen übersetzt.',
+      'Seit 1980 gibt es einen Preis mit seinem Namen. Ihn bekommen die besten deutschen Science-Fiction-Geschichten.'
+    ]
+  },
   bronte: {
     name: 'Charlotte Brontë', leben: '1816 in Thornton (England) – 1855 in Haworth',
     punkte: [

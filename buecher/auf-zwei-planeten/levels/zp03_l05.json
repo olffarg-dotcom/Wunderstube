@@ -1,0 +1,113 @@
+{
+ "id": "zp03_l05",
+ "kapitel": 3,
+ "kapitelTitel": "Zu Gast bei den Numen",
+ "level": 5,
+ "titel": "Zu nah an der Sonne",
+ "buch": "Auf zwei Planeten (Kurd Laßwitz)",
+ "bild": "buecher/auf-zwei-planeten/bilder/zp03_05_zu-nah-an-der-sonne.webp",
+ "szene": "„Wir wollten umkehren und All holen“, erzählt Jo weiter. „Aber dann bekam unsere Kugel Beulen, und der Mond zog uns vom Weg ab. Zur Erde zurück ging es nicht mehr. Und der Mars stand weit weg, hinter der Sonne. Da hatte unser Steuermann Mitt eine verrückte Idee: quer über die Erdbahn und ganz dicht an der Sonne vorbei! So nah war noch keiner. Wir haben alle Ja gesagt. Zwei Tage lang war es heiß wie in einem Ofen. Damit die Kugel nicht schmilzt, ließen wir sie sich schnell drehen, wie ein Hähnchen am Spieß.†“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Zeichne den Weg des Raumschiffs von der Erde zum Mars. Bleib aus der größten Hitze heraus.",
+   "breite": 7,
+   "hoehe": 10,
+   "wegpunkte": [
+    {
+     "x": 1,
+     "y": 9,
+     "name": "Erde"
+    },
+    {
+     "x": 2,
+     "y": 8,
+     "name": "Mond"
+    },
+    {
+     "x": 4,
+     "y": 7,
+     "name": "Erdbahn"
+    },
+    {
+     "x": 5,
+     "y": 4,
+     "name": "Sonnennähe"
+    },
+    {
+     "x": 2,
+     "y": 2,
+     "name": "Leerer Weltraum"
+    },
+    {
+     "x": 1,
+     "y": 0,
+     "name": "Mars"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 2,
+     "y": 4,
+     "kurz": "S",
+     "name": "Die Sonne†"
+    },
+    {
+     "x": 3,
+     "y": 4,
+     "kurz": "S",
+     "name": "Die Sonne†"
+    },
+    {
+     "x": 2,
+     "y": 5,
+     "kurz": "S",
+     "name": "Die Sonne†"
+    },
+    {
+     "x": 3,
+     "y": 5,
+     "kurz": "S",
+     "name": "Die Sonne†"
+    },
+    {
+     "x": 4,
+     "y": 4,
+     "kurz": "G",
+     "name": "Gluthitze†"
+    },
+    {
+     "x": 4,
+     "y": 5,
+     "kurz": "G",
+     "name": "Gluthitze†"
+    },
+    {
+     "x": 3,
+     "y": 6,
+     "kurz": "G",
+     "name": "Gluthitze†"
+    }
+   ],
+   "zuglimitPuffer": 4,
+   "rasterHinweis": "† Lage frei gezeichnet",
+   "tipps": [
+    "† Geh rechts um die Sonne herum."
+   ],
+   "minZuege": 17,
+   "notiz": "»Freunde, wollen wir in sechzig Tagen auf dem Mars sein?«, fragt Mitt mit glänzenden Augen. Jo sagt dazu: »in jedem rechten Raumschifferherzen steckt die Lust, das Ungewohnte zu wagen«. Morgen fährt er wieder heim zum Mars."
+  }
+ ],
+ "aufloesung": "„Wir sind heimgekommen“, sagte Jo. „Aber wenn ich daran denke, habe ich sofort Durst.“ Er nahm einen großen Schluck und ging schlafen. La und Se fassten Saltner jede an einem Finger. „Gebunden!“, sagten sie zugleich. „Was soll das sein?“, fragte er. „Ein Spiel!“, lachte La. Mehr verrieten sie nicht.",
+ "belohnung": {
+  "ep": 155,
+  "perlen": 15,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Grillen im Weltraum",
+  "text": "Den Trick mit dem Drehen gab es wirklich. Als die Apollo-Raumschiffe zum Mond flogen, drehten sie sich langsam. So wurde keine Seite zu heiß und keine zu kalt. Die Astronauten nannten das im Scherz „Grillen“."
+ },
+ "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp03_05b_gebunden.webp"
+}

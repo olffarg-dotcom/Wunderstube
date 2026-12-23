@@ -1,0 +1,85 @@
+{
+ "id": "zp08_l04",
+ "kapitel": 8,
+ "kapitelTitel": "Auf dem Mars",
+ "level": 4,
+ "titel": "Das heimliche Frühstück",
+ "buch": "Auf zwei Planeten (Kurd Laßwitz)",
+ "bild": "buecher/auf-zwei-planeten/bilder/zp08_04_das-heimliche-fruehstueck.webp",
+ "szene": "Isma hat Hunger. Aber auf dem Mars isst man nur allein, bei geschlossener Tür. Zusammen essen gilt als furchtbar unanständig! „Ich habe Butterbrote dabei“, flüstert Ell. Ismas Augen blitzen. Tief im Wald, an einer Quelle, finden sie ein Versteck. Sie schauen sich um. Niemand da? Dann packen sie aus und essen zusammen wie zu Hause unter den Tannen. Isma trinkt aus dem Becher und gibt ihn Ell. Da braust es plötzlich in der Ferne. Kommt jemand? Nein, es ist nur das Mittagszeichen. Aber Ell wird auf einmal ernst.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was machen Saltner und La im Wald?",
+   "frage": "Was ist auf dem Mars unanständig?",
+   "optionen": [
+    {
+     "text": "Zusammen zu essen.",
+     "richtig": true
+    },
+    {
+     "text": "Laut zu lachen."
+    },
+    {
+     "text": "Barfuß zu laufen."
+    }
+   ],
+   "tipps": [
+    "† Bei uns tun das Familien jeden Tag."
+   ],
+   "notiz": "»Wir wollen dem Nu ein Schnippchen schlagen«, sagt Isma. »Kein Liebespaar konnte sich besser verstecken«, schreibt Laßwitz und fügt hinzu: »Sie wollten nur frühstücken.«"
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was machen Saltner und La im Wald?",
+   "frage": "Wo essen die beiden?",
+   "optionen": [
+    {
+     "text": "versteckt im Wald an einer Quelle",
+     "richtig": true
+    },
+    {
+     "text": "mitten auf dem Marktplatz"
+    },
+    {
+     "text": "oben auf der Straße"
+    }
+   ],
+   "tipps": [
+    "† Niemand soll sie sehen."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was machen Saltner und La im Wald?",
+   "frage": "Was ist das Brausen?",
+   "optionen": [
+    {
+     "text": "das Mittagszeichen",
+     "richtig": true
+    },
+    {
+     "text": "ein Gewitter"
+    },
+    {
+     "text": "ein wilder Bär"
+    }
+   ],
+   "tipps": [
+    "† Es zeigt eine Tageszeit an."
+   ]
+  }
+ ],
+ "aufloesung": "Heimlich goss Ell das Wasser auf die Erde. Er mochte nicht aus Ismas Becher trinken, denn das tut man auf dem Mars nicht. Isma hatte es gesehen. „Wir sind auf dem Mars“, seufzte sie leise. Gerade war er noch ihr Freund aus Friedau gewesen. Jetzt war er wieder ein Martier.",
+ "belohnung": {
+  "ep": 225,
+  "perlen": 22,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Andere Länder, andere Sitten",
+  "text": "In Japan darf man Nudelsuppe laut schlürfen. In Indien essen viele Menschen mit der rechten Hand statt mit der Gabel. Was richtig ist, hängt davon ab, wo man lebt!"
+ },
+ "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp08_04b_das-mittagszeichen.webp"
+}

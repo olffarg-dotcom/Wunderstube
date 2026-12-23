@@ -1,0 +1,100 @@
+{
+ "id": "zp09_l02",
+ "kapitel": 9,
+ "kapitelTitel": "Der Blick in die Vergangenheit",
+ "level": 2,
+ "titel": "Zwei Meinungen über die Menschen",
+ "buch": "Auf zwei Planeten (Kurd Laßwitz)",
+ "bild": "buecher/auf-zwei-planeten/bilder/zp09_02_zwei-meinungen-ueber-die-menschen.webp",
+ "szene": "Aber dann wird es ernst. Eine zweite Zeitung rechnet vor, wie viel Geld die Menschen dem Mars zahlen sollen: fünfhundert Milliarden, jedes Jahr! „Meine Million bekommt keiner“, sagt Saltner. „Freiheit muss aus eigener Kraft kommen. Wir sind keine Haustiere.“ Ell widerspricht heftig. „Die Menschen sind wie Kinder, die ihre Medizin nicht nehmen wollen. Der Mars bringt ihnen Frieden und Wissen. Notfalls mit Gewalt.“ Die beiden starren sich an. Früher waren sie Freunde. La hört still zu. Auf wessen Seite steht sie?",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Wer denkt was? Ordne die Karten zu.",
+   "tafeln": [
+    {
+     "id": "t1",
+     "name": "Ell"
+    },
+    {
+     "id": "t2",
+     "name": "Saltner"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Der Mars bringt den Menschen Frieden.",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Die Menschen sind wie Kinder.",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Notfalls hilft Gewalt",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Freiheit muss aus eigener Kraft kommen.",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Wir sind keine Haustiere.",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Ich zahle meine Million nicht.",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 3,
+   "tipps": [
+    "† Ell will den Menschen helfen, auch gegen ihren Willen. Saltner will das nicht."
+   ],
+   "notiz": "»Ich glaub' nicht an die Freiheit, die nicht aus eigner Kraft kommt«, sagt Saltner. La wünscht sich, »daß Nume und Menschen Freunde werden«."
+  }
+ ],
+ "aufloesung": "„Nein, Ell“, sagte La langsam, „nicht wie ein Kind. Saltner hat wie ein Mann gesprochen.“ Sie gab Saltner die Hand. „Warum müssen wir uns überhaupt streiten? Wir müssten uns nur richtig kennenlernen.“ Da hatte Ell eine Idee. Es gab eine Maschine, die beweisen konnte, was am Steinturm wirklich geschehen war.",
+ "belohnung": {
+  "ep": 230,
+  "perlen": 23,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Sonnenstrom",
+  "text": "Die Martier im Buch zahlen mit Sonnenenergie. Das war 1897 eine verrückte Idee! Heute machen Solarzellen aus Sonnenlicht Strom. In zwei Stunden schickt die Sonne mehr Energie zur Erde, als alle Menschen in einem Jahr verbrauchen."
+ },
+ "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp09_02b_las-hand.webp"
+}

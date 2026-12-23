@@ -1,0 +1,92 @@
+{
+ "id": "zp04_l02",
+ "kapitel": 4,
+ "kapitelTitel": "6356 Kilometer hoch",
+ "level": 2,
+ "titel": "Ein Raumschiff legt ab",
+ "buch": "Auf zwei Planeten (Kurd Laßwitz)",
+ "bild": "buecher/auf-zwei-planeten/bilder/zp04_02_ein-raumschiff-legt-ab.webp",
+ "szene": "Unter der durchsichtigen Decke der großen Halle liegen fünf Raumschiffe. Es sind riesige Kugeln, glatt wie Seifenblasen. Eine davon ist Jos „Komet“, und gleich geht es los zum Mars. Die Reisenden winken mit Tüchern. Die Luke wird geschlossen. Eine Hebemaschine schiebt das Schiff aus seinem Lager nach oben. Jo steht auf der Brücke und schaut auf die Uhr. Jetzt drückt er auf den Griff! Die Stütze sinkt weg, und die Kugel schwebt ganz frei. Sie zittert nicht, sie brummt nicht. Langsam, ganz langsam gleitet sie über den Rand hinaus.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Bring den Start des Raumschiffs in die richtige Reihenfolge.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Die Luke wird geschlossen"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Eine Maschine hebt das Schiff an"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Jo schaut auf die Uhr"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Jo drückt auf den Griff"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Die Stütze sinkt weg"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Das Schiff gleitet über den Rand"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 3,
+   "tipps": [
+    "† Erst muss alles dicht sein. Jo wartet auf die richtige Sekunde."
+   ],
+   "notiz": "»Vel lo nu« steht über der Tür. Das heißt: »Zum Raumschiff nach dem Mars.« Wenn das Schiff keine Schwere mehr spürt, fliegt es einfach geradeaus, und die Erde läuft unter ihm davon."
+  }
+ ],
+ "aufloesung": "Saltner bekam eine Gänsehaut. Das große Schiff hing über dem Abgrund, und nichts hielt es fest! Nach einer Minute war es elf Meter weit weg. Nach zehn Minuten sah es so klein aus wie ein Ball.† „Mehr gibt es hier nicht zu sehen“, sagte Doktor Hil. „Kommen Sie! Jetzt zeige ich Ihnen die Erde.“",
+ "belohnung": {
+  "ep": 150,
+  "perlen": 15,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Wie lange zum Mars?",
+  "text": "In Laßwitz' Buch dauert die Reise bei guter Stellung der Planeten etwa dreißig Tage. Heutige Raumsonden brauchen sechs bis elf Monate. Menschen sind noch nie zum Mars geflogen."
+ },
+ "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp04_02b_ueber-dem-abgrund.webp"
+}

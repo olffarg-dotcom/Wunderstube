@@ -1,0 +1,92 @@
+{
+ "id": "zp11_l03",
+ "kapitel": 11,
+ "kapitelTitel": "Die Martier kommen",
+ "level": 3,
+ "titel": "Torms Flucht aus Tibet",
+ "buch": "Auf zwei Planeten (Kurd Laßwitz)",
+ "bild": "buecher/auf-zwei-planeten/bilder/zp11_03_torms-flucht-aus-tibet.webp",
+ "szene": "Eines Abends im Regen klopft ein müder Fremder an die Tür der Sternwarte. „Torm!“, ruft Grunthe. Seit über einem Jahr hatte ihn niemand gesehen. Torm erzählt: „Ich saß am Nordpol fest und wollte nach Hause. Also versteckte ich mich in einem Luftschiff. Zehn Stunden im Dunkeln! In der Nacht landete es in Tibet. Der Wächter hielt mich fest. Ich schlug zu und rannte weg. In einer Erdspalte fanden sie mich nicht. Freundliche Tibeter führten mich in ihre Stadt Lhasa. Mit einer Karawane kam ich über den Himalaja und schließlich hierher.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Wie kam Torm nach Hause? Ordne die Karten.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Er versteckt sich im Luftschiff"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Er schlägt den Wächter nieder"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Er verbirgt sich in einer Erdspalte"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Tibeter führen ihn nach Lhasa"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Er zieht über den Himalaja"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Er klopft bei Grunthe an"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Aus dem Schiff kommt er nur am Wächter vorbei. Grunthes Tür ist das Ziel."
+   ],
+   "notiz": "»Ich bin es. Zum zweiten Male von den Toten erstanden«, sagt Torm. Grunthe, der Rechner, fragt zuallererst nach seinem Kalender und den »Ortsbestimmungen«."
+  }
+ ],
+ "aufloesung": "„Die Martier suchen mich sicher“, sagte Torm leise. „Ich habe einen von ihnen verletzt, vielleicht sogar getötet.“ Grunthe wusste nichts davon. „Isma ist zurück. Sie lebt in Berlin“, sagte er. „Und Ell auch.“ Da wurde Torm ganz blass. War Isma jetzt mit Ell zusammen? Er traute sich nicht zu fragen.",
+ "belohnung": {
+  "ep": 270,
+  "perlen": 27,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Dach der Welt",
+  "text": "So nennt man Tibet. Das Land liegt höher als die Gipfel vieler Alpenberge, und die Luft ist dünn. Fremde durften damals kaum hinein. Darum passt es den Martiern im Buch so gut: hoch, trocken und viel Sonne."
+ },
+ "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp11_03b_der-fremde-im-regen.webp"
+}

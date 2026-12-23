@@ -1,0 +1,85 @@
+{
+ "id": "zp09_l01",
+ "kapitel": 9,
+ "kapitelTitel": "Der Blick in die Vergangenheit",
+ "level": 1,
+ "titel": "Was die Zeitung behauptet",
+ "buch": "Auf zwei Planeten (Kurd Laßwitz)",
+ "bild": "buecher/auf-zwei-planeten/bilder/zp09_01_was-die-zeitung-behauptet.webp",
+ "szene": "La sitzt an der Schreibmaschine. Ihr winziges Flügelpferd Schti hockt auf dem Bücherbrett und lacht: „Ko Bate!“ Da stürmt Saltner herein, mit einer Zeitung in der Hand. „Lesen Sie das!“, ruft er. Ell liest vor. Die Menschen seien wilde Tiere, steht da. Sie hätten keine Ahnung von Ehrlichkeit. Und das Exemplar, das hier herumläuft, habe winzige Punkte statt Augen. Höchstens als Haustier könne man so etwas gebrauchen. Gemeint ist Saltner! Der wird rot vor Wut. Aber La nimmt seinen Kopf in die Hände und betrachtet ihn. „So, das ist also unser Haustierchen“, sagt sie.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was steht in der Zeitung?",
+   "frage": "Wen meint die Zeitung mit dem „Haustier“?",
+   "optionen": [
+    {
+     "text": "Saltner",
+     "richtig": true
+    },
+    {
+     "text": "das Flügelpferd Schti"
+    },
+    {
+     "text": "Kapitän Keswick"
+    }
+   ],
+   "tipps": [
+    "† Er wird rot vor Wut, als er das hört."
+   ],
+   "notiz": "Die Zeitung behauptet: »Es sind wilde Tiere, die wir zu bändigen haben.« Und La antwortet: »Ich muß mir doch einmal unser Haustierchen betrachten«."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was steht in der Zeitung?",
+   "frage": "Was macht La, als sie das hört?",
+   "optionen": [
+    {
+     "text": "Sie macht einen Scherz daraus.",
+     "richtig": true
+    },
+    {
+     "text": "Sie wirft Saltner hinaus."
+    },
+    {
+     "text": "Sie glaubt jedes Wort."
+    }
+   ],
+   "tipps": [
+    "† La nimmt die Zeitung nicht ernst."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was steht in der Zeitung?",
+   "frage": "Was für ein Tier ist Schti?",
+   "optionen": [
+    {
+     "text": "ein winziges Flügelpferd",
+     "richtig": true
+    },
+    {
+     "text": "ein sprechender Hund"
+    },
+    {
+     "text": "eine dicke Katze"
+    }
+   ],
+   "tipps": [
+    "† Es hockt auf dem Bücherbrett und ist nicht groß."
+   ]
+  }
+ ],
+ "aufloesung": "Da mussten alle lachen. La gab Saltner einen Kuss, und seine Wut war weg. Aber sie machte sich Sorgen. So gemein hatte auf dem Mars früher niemand geschrieben. „Der Streit mit den Menschen macht uns selber böse“, sagte sie leise.",
+ "belohnung": {
+  "ep": 220,
+  "perlen": 22,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Verkehrte Welt",
+  "text": "Als Laßwitz schrieb, redeten viele Europäer genau so über Menschen in Afrika und Asien: „wild“ und „ohne Vernunft“. Laßwitz dreht den Spieß um. Jetzt sind die Europäer die angeblich Wilden. Wie fühlt sich das an?"
+ },
+ "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp09_01b_unser-haustierchen.webp"
+}

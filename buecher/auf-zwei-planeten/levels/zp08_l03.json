@@ -1,0 +1,143 @@
+{
+ "id": "zp08_l03",
+ "kapitel": 8,
+ "kapitelTitel": "Auf dem Mars",
+ "level": 3,
+ "titel": "Museum zum Anfassen",
+ "buch": "Auf zwei Planeten (Kurd Laßwitz)",
+ "bild": "buecher/auf-zwei-planeten/bilder/zp08_03_museum-zum-anfassen.webp",
+ "szene": "Das Museum der Künste ist riesig. Welche Tür nehmen sie? Isma liest: „Tastkunst.“ Was soll das sein? In einem kleinen fahrenden Zimmer kommen sie hin, zusammen mit einer dicken, aufgeregten Dame. Dann stehen sie in einem großen Saal. Bilder gibt es hier keine, nur lauter Kästen mit je zwei runden Löchern. Die Dame krempelt die Ärmel hoch. Zuerst hält sie die Arme in ein Becken, aus dem duftende Luft strömt. Dann zieht sie ein Uhrwerk auf, setzt sich auf den Stuhl vor dem Kasten und steckt die Arme hinein. Ihr Gesicht wird ganz selig.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Finde fünf Dinge im Saal der Tastkunst.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "Becken mit duftender Luft",
+     "x": 63.0,
+     "y": 63.6,
+     "r": 5.6,
+     "flaechen": [
+      {
+       "x": 53.5,
+       "y": 60.5,
+       "w": 19.0,
+       "h": 6.3
+      },
+      {
+       "x": 54,
+       "y": 66.8,
+       "w": 14.5,
+       "h": 11.2
+      },
+      {
+       "x": 61,
+       "y": 49,
+       "w": 6.5,
+       "h": 11.5
+      }
+     ]
+    },
+    {
+     "id": "z2",
+     "name": "Uhrwerk am Kasten",
+     "x": 90.5,
+     "y": 54.0,
+     "r": 9.5,
+     "flaechen": [
+      {
+       "x": 81,
+       "y": 44,
+       "w": 19,
+       "h": 20
+      }
+     ]
+    },
+    {
+     "id": "z3",
+     "name": "Leerer Stuhl†",
+     "x": 79.8,
+     "y": 75.5,
+     "r": 10.2,
+     "flaechen": [
+      {
+       "x": 69.5,
+       "y": 67,
+       "w": 20.5,
+       "h": 17
+      },
+      {
+       "x": 53,
+       "y": 78.5,
+       "w": 36,
+       "h": 21.5
+      }
+     ]
+    },
+    {
+     "id": "z4",
+     "name": "Dame mit den Armen im Kasten",
+     "x": 57.5,
+     "y": 52.9,
+     "r": 3.5,
+     "flaechen": [
+      {
+       "x": 54,
+       "y": 45.8,
+       "w": 7,
+       "h": 14.2
+      },
+      {
+       "x": 46,
+       "y": 51.5,
+       "w": 8,
+       "h": 6.0
+      },
+      {
+       "x": 39.5,
+       "y": 60,
+       "w": 13.5,
+       "h": 11.5
+      }
+     ]
+    },
+    {
+     "id": "z5",
+     "name": "Schild mit dem Namen",
+     "x": 74.8,
+     "y": 56.8,
+     "r": 5.8,
+     "flaechen": [
+      {
+       "x": 68,
+       "y": 53.5,
+       "w": 13.5,
+       "h": 6.5
+      }
+     ]
+    }
+   ],
+   "stoerer": [],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Hier ist nichts Gesuchtes.",
+   "tipps": [
+    "† Drei Dinge sind an oder bei den Kästen. Aus dem Becken riecht es gut."
+   ],
+   "notiz": "»Ich kann nichts spüren als ein abwechselndes Drücken, Ziehen, Prickeln, Reiben«, sagt Isma. Ell gibt ihr recht: »Mir ging es auch so.«"
+  }
+ ],
+ "aufloesung": "Isma probierte es auch. Es drückte, zog, prickelte und rieb. „Für mich ist das nur Massage“, flüsterte sie. Ell fühlte ebenso wenig. Leise schlichen sie hinaus, damit die Dame es nicht merkte. Man kann eben nicht jede Kunst verstehen. Aber die Dame saß noch da und träumte.",
+ "belohnung": {
+  "ep": 220,
+  "perlen": 22,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Mit den Fingern sehen",
+  "text": "In vielen Museen gibt es heute Dinge zum Anfassen, damit auch blinde Menschen sie erleben können. Blinde lesen mit den Fingern: Die Punktschrift erfand Louis Braille, als er erst 15 Jahre alt war."
+ },
+ "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp08_03b_nur-massage.webp"
+}
