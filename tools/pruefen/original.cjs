@@ -1,7 +1,7 @@
 // Prüft das Original-Hörbuch eines Buches: Reiter, Kapitelliste, Abspielen mit Audio und Bild.
-// Aufruf: node tools/pruefen/original.cjs [buch=poe]
+// Aufruf: node tools/pruefen/original.cjs [buch=goldkaefer] (Buch-ID aus buecher/verzeichnis.js, nicht der Paketordner)
 const { chromium } = require('playwright'); const path = require('path');
-const BUCH = process.argv[2] || 'poe';
+const BUCH = process.argv[2] || 'goldkaefer';
 (async () => {
   const b = await chromium.launch(); const p = await b.newPage({ viewport: { width: 400, height: 760 } });
   const fehler = []; p.on('pageerror', e => fehler.push(e.message)); p.on('console', m => m.type() === 'error' && fehler.push(m.text())); p.on('requestfailed', r => fehler.push('fehlt: ' + r.url().split('/').slice(-3).join('/')));
