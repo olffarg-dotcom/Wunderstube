@@ -1,0 +1,92 @@
+{
+ "id": "sh11_l04",
+ "kapitel": 11,
+ "kapitelTitel": "Jonathan Smalls Geschichte",
+ "level": 4,
+ "titel": "Die Flucht von der Insel",
+ "buch": "Sherlock Holmes (Arthur Conan Doyle)",
+ "bild": "buecher/sherlock-holmes/bilder/sh11_04_die-flucht-von-der-insel.svg",
+ "szene": "„Eines Tages lag ein junger Mann von der Insel todkrank im Wald“, sagt Small. „Er hieß Tonga. Ich pflegte ihn gesund, viele Wochen lang. Danach wich er nicht mehr von meiner Seite. Tonga hatte ein großes Kanu! Wir packten Wasser, Kokosnüsse und Süßkartoffeln ein. In einer dunklen Nacht ruderten wir los. Aus seinen Matten bauten wir ein Segel. Zehn Tage trieben wir auf dem Meer. Am elften nahm uns ein Schiff auf. Bis wir endlich nach England kamen, vergingen Jahre. Einen treueren Freund als Tonga hat kein Mensch je gehabt.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Wie gelang die Flucht? Bring es in die richtige Reihenfolge.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Small findet den kranken Tonga"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Er pflegt ihn gesund"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Sie packen das Kanu"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Sie rudern in der Nacht los"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Ein Schiff nimmt sie auf"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Sie kommen nach England"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Erst werden die beiden Freunde. England kommt ganz zum Schluss."
+   ],
+   "notiz": "»Der kleine Tonga war zuverlässig und treu«, sagt Small im Buch. »Einen ergebeneren Genossen hat kein Mensch je gehabt.« Dass Small den Jahrmarkt bereut und dass Watson um Tonga trauert, steht nicht im Buch†."
+  }
+ ],
+ "aufloesung": "Nun blickte Small traurig auf seine Hände. „In London zeigte ich ihn auf dem Jahrmarkt für Geld. Das hatte er nicht verdient. Und dass er auf Bartholomäus Scholto schoss, das wollte ich nicht. Er dachte, er hilft mir.“ Zum ersten Mal tat mir jemand in dieser Geschichte wirklich leid: Tonga, so weit weg von zu Hause.",
+ "belohnung": {
+  "ep": 300,
+  "perlen": 30,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Menschen als Schaustücke",
+  "text": "Es stimmt leider: Im 19. Jahrhundert wurden Menschen aus fernen Ländern auf Jahrmärkten und in Zoos ausgestellt, auch in Deutschland. Heute weiß man, wie grausam das war."
+ },
+ "bildLoesung": "buecher/sherlock-holmes/bilder/sh11_04b_ein-schiff.svg"
+}

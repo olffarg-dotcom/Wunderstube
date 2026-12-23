@@ -1,0 +1,85 @@
+{
+ "id": "sh09_l03",
+ "kapitel": 9,
+ "kapitelTitel": "Toby auf der Fährte",
+ "level": 3,
+ "titel": "Die falsche Spur",
+ "buch": "Sherlock Holmes (Arthur Conan Doyle)",
+ "bild": "buecher/sherlock-holmes/bilder/sh09_03_die-falsche-spur.svg",
+ "szene": "Toby stürmt in einen großen Holzhof. Sägespäne fliegen, Arbeiter springen zur Seite. Zwischen zwei Holzstapeln springt er auf einen Karren mit einem Fass und bellt stolz: Gefunden! Wir schnuppern. Das ganze Fass ist voll mit Kreosot! Holmes und ich sehen uns an. Dann lachen wir, bis uns die Tränen kommen. „Der arme Toby kann nichts dafür“, sagt Holmes. „Kreosot wird jeden Tag durch London gefahren. Am Knights-Platz haben sich zwei Spuren gekreuzt. Er ist der falschen gefolgt. Zurück zum Platz!“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was ist mit Tobys Nase los?",
+   "frage": "Was findet Toby im Holzhof?",
+   "optionen": [
+    {
+     "text": "ein Fass mit Kreosot",
+     "richtig": true
+    },
+    {
+     "text": "den Schatz"
+    },
+    {
+     "text": "einen Knochen"
+    }
+   ],
+   "tipps": [
+    "† Es riecht genauso stark wie die Spur."
+   ],
+   "notiz": "»Toby hat den Ruf der Unfehlbarkeit verloren«, neckt ihn Watson. Holmes nimmt den Hund in Schutz: »Er handelte nach seiner Einsicht.« Auch der klügste Spürhund kann sich eben einmal irren."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was ist mit Tobys Nase los?",
+   "frage": "Warum hat er sich geirrt?",
+   "optionen": [
+    {
+     "text": "Zwei Spuren haben sich gekreuzt.",
+     "richtig": true
+    },
+    {
+     "text": "Er hatte Hunger."
+    },
+    {
+     "text": "Es hat geschneit."
+    }
+   ],
+   "tipps": [
+    "† Am Knights-Platz wusste Toby nicht weiter."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was ist mit Tobys Nase los?",
+   "frage": "Wohin müssen sie jetzt?",
+   "optionen": [
+    {
+     "text": "zurück zum Knights-Platz",
+     "richtig": true
+    },
+    {
+     "text": "nach Hause"
+    },
+    {
+     "text": "zu Sherman"
+    }
+   ],
+   "tipps": [
+    "† Dort muss der richtige Weg noch zu finden sein."
+   ]
+  }
+ ],
+ "aufloesung": "Am Platz drehte Toby eine Runde und lief dann in die andere Richtung. Diesmal blieb er auf dem Gehweg, wo nie ein Karren fährt. „Jetzt stimmt es“, sagte Holmes. Die Spur führte hinunter zum Fluss, bis an den Rand eines Stegs. Dort stand Toby und winselte das schwarze Wasser an. Sie waren mit einem Boot geflohen!",
+ "belohnung": {
+  "ep": 260,
+  "perlen": 26,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Die Themse",
+  "text": "Die Themse fließt mitten durch London ins Meer. Weil Ebbe und Flut bis in die Stadt reichen, steigt und fällt sie zweimal am Tag um mehrere Meter."
+ },
+ "bildLoesung": "buecher/sherlock-holmes/bilder/sh09_03b_am-wasser.svg"
+}

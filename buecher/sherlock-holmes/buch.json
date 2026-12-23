@@ -1,0 +1,52 @@
+{
+  "id": "sherlock-holmes",
+  "titel": "Sherlock Holmes",
+  "untertitel": "nach Arthur Conan Doyle",
+  "uebersetzung": "Übersetzung von Margarethe Jacobi",
+  "autor": "Arthur Conan Doyle",
+  "gratisKapitel": [
+    1
+  ],
+  "levelQuelle": "buecher/sherlock-holmes/levels",
+  "bilderOrdner": "buecher/sherlock-holmes/bilder",
+  "weltkarte": false,
+  "raenge": [
+    [
+      0,
+      "Neugieriger",
+      "🔍"
+    ],
+    [
+      1500,
+      "Spurenleser",
+      "👣"
+    ],
+    [
+      4500,
+      "Detektiv",
+      "🎩"
+    ],
+    [
+      8500,
+      "Partner von Holmes",
+      "🎻"
+    ]
+  ],
+  "quelleText": "„Späte Rache“ (A Study in Scarlet, 1887) und „Das Zeichen der Vier“ (The Sign of the Four, 1890) von Arthur Conan Doyle, aus dem Englischen von Margarethe Jacobi, Verlag Robert Lutz, Stuttgart.",
+  "quellen": [
+    {
+      "titel": "A Study in Scarlet (1887)",
+      "url": "https://www.gutenberg.org/ebooks/244"
+    },
+    {
+      "titel": "The Sign of the Four (1890)",
+      "url": "https://www.gutenberg.org/ebooks/2097"
+    }
+  ],
+  "autorId": "doyle",
+  "jahr": "1887",
+  "kurztitel": "Sherlock Holmes",
+  "klappentext": "Doktor Watson sucht eine Wohnung und findet einen seltsamen Mitbewohner: Sherlock Holmes. Der sieht Spuren, wo andere nur Schmutz sehen. Ein leeres Haus, ein goldener Ring, ein alter Plan mit vier Namen: Wer löst die Rätsel zuerst, Holmes oder du?",
+  "genre": "Krimi · Rätsel",
+  "ausgabe": "Übersetzung Margarethe Jacobi: Späte Rache, Das Zeichen der Vier"
+}

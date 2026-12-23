@@ -1,0 +1,92 @@
+{
+ "id": "sh07_l02",
+ "kapitel": 7,
+ "kapitelTitel": "Sechs Perlen",
+ "level": 2,
+ "titel": "Fräulein Morstans Rätsel",
+ "buch": "Sherlock Holmes (Arthur Conan Doyle)",
+ "bild": "buecher/sherlock-holmes/bilder/sh07_02_fraeulein-morstans-raetsel.svg",
+ "szene": "Sie heißt Mary Morstan. Ihre Stimme zittert, aber sie erzählt der Reihe nach. „Mein Vater war Offizier in Indien. Vor fast zehn Jahren kam er nach London und wollte mich treffen. Er ging abends aus dem Hotel und verschwand. Vier Jahre später stand mein Name in der Zeitung: Jemand suchte meine Adresse. Ich gab sie an, und noch am selben Tag kam eine Perle mit der Post! Seitdem kommt jedes Jahr eine. Jetzt habe ich sechs. Und heute kam dieser Brief: ‚Seien Sie um sieben am Theater. Bringen Sie zwei Freunde mit. Aber keine Polizei!‘“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Was erlebte Mary Morstan? Bring es in die richtige Reihenfolge.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Der Vater kommt nach London"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Er verschwindet"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Jemand sucht Marys Adresse"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Sie gibt sie an"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Die erste Perle kommt"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Heute kommt der Brief"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Es fängt mit dem Vater an. Die Perlen kommen erst, als jemand Marys Adresse kennt."
+   ],
+   "notiz": "»Sie sind wirklich ein Automat – eine Rechenmaschine!«, ruft Watson auch im Buch. Holmes aber findet: »Gefühle sind dem klaren Denken feindlich.« Watson kann danach überhaupt nicht mehr lesen. Er denkt immer nur an ihren Besuch."
+  }
+ ],
+ "aufloesung": "„Zwei Freunde? Das sind Doktor Watson und ich“, sagte Holmes. Ich war stolz und glücklich. Als sie die Straße hinunterging, schaute ich ihr lange nach. „Was für eine nette junge Dame!“, sagte ich. „So?“, sagte Holmes. „Ist mir nicht aufgefallen.“ Manchmal ist er wirklich wie eine Rechenmaschine.",
+ "belohnung": {
+  "ep": 230,
+  "perlen": 23,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Perlen",
+  "text": "Perlen wachsen in Muscheln, wenn etwas Fremdes hineingerät. Damals musste man danach tauchen, und nur in wenigen Muscheln war eine. Darum waren sie so kostbar. Heute züchtet man sie."
+ },
+ "bildLoesung": "buecher/sherlock-holmes/bilder/sh07_02b_die-weisse-feder.svg"
+}

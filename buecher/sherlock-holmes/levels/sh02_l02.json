@@ -1,0 +1,85 @@
+{
+ "id": "sh02_l02",
+ "kapitel": 2,
+ "kapitelTitel": "Das leere Haus",
+ "level": 2,
+ "titel": "Das Zimmer ohne Möbel",
+ "buch": "Sherlock Holmes (Arthur Conan Doyle)",
+ "bild": "buecher/sherlock-holmes/bilder/sh02_02_das-zimmer-ohne-moebel.svg",
+ "szene": "Das Zimmer ist groß und leer. Die Tapete hängt in Fetzen herunter, und auf dem Boden liegt dicker Staub. Auf dem Kaminsims klebt der Stummel einer roten Kerze. Und da liegt er, der tote Mann. Neben ihm steht ein eleganter Hut. Gewohnt hat hier niemand. „Wir finden keine Wunde an ihm“, sagt Lestrade, der kleine Polizist. Trotzdem sind Blutstropfen auf dem Boden. „Dann ist es das Blut von einem anderen“, sagt Holmes. Er kniet sich hin und riecht an den Lippen des Toten. Als man den Mann hinausträgt, klirrt etwas. Ein goldener Ring rollt über die Dielen.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was gibt es in dem leeren Zimmer?",
+   "frage": "Was klebt auf dem Kaminsims?",
+   "optionen": [
+    {
+     "text": "eine rote Kerze",
+     "richtig": true
+    },
+    {
+     "text": "ein Brief"
+    },
+    {
+     "text": "eine Uhr"
+    }
+   ],
+   "tipps": [
+    "† Man kann sie anzünden."
+   ],
+   "notiz": "»Es giebt nichts Neues unter der Sonne, alles ist schon dagewesen«, findet Holmes. Er kennt einen ganz ähnlichen Fall aus Utrecht. Die Polizisten haben noch nie davon gehört."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was gibt es in dem leeren Zimmer?",
+   "frage": "Von wem ist das Blut?",
+   "optionen": [
+    {
+     "text": "von einem anderen",
+     "richtig": true
+    },
+    {
+     "text": "von dem Toten"
+    },
+    {
+     "text": "von Lestrade"
+    }
+   ],
+   "tipps": [
+    "† Der Tote hat keine Wunde."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was gibt es in dem leeren Zimmer?",
+   "frage": "Was rollt über den Boden?",
+   "optionen": [
+    {
+     "text": "ein goldener Ring",
+     "richtig": true
+    },
+    {
+     "text": "eine Münze"
+    },
+    {
+     "text": "ein Knopf"
+    }
+   ],
+   "tipps": [
+    "† Man trägt ihn am Finger."
+   ]
+  }
+ ],
+ "aufloesung": "Lestrade stürzte sich auf den Ring wie ein Raubvogel. „Ein Ehering! Von einer Frau!“ Alle starrten auf seine Hand. „Jetzt wird alles noch viel schwieriger“, stöhnte Gregson leise. „Oder einfacher“, sagte Holmes. „Was hatte der Mann denn in den Taschen?“",
+ "belohnung": {
+  "ep": 130,
+  "perlen": 13,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Tatort",
+  "text": "An einem Tatort darf heute niemand etwas anfassen. Die Fachleute tragen Schutzanzüge und Handschuhe, damit sie keine eigenen Spuren hinterlassen."
+ },
+ "bildLoesung": "buecher/sherlock-holmes/bilder/sh02_02b_der-ring.svg"
+}

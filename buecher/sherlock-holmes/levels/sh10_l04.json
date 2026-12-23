@@ -1,0 +1,85 @@
+{
+ "id": "sh10_l04",
+ "kapitel": 10,
+ "kapitelTitel": "Jagd auf der Themse",
+ "level": 4,
+ "titel": "Die Schatztruhe",
+ "buch": "Sherlock Holmes (Arthur Conan Doyle)",
+ "bild": "buecher/sherlock-holmes/bilder/sh10_04_die-schatztruhe.svg",
+ "szene": "Ich darf Fräulein Morstan den Schatz bringen! In der Droschke halte ich die schwere eiserne Truhe fest. Sie sitzt am offenen Fenster im weißen Kleid. „Hier ist Ihr Vermögen“, sage ich fröhlich. Dabei ist mir das Herz schwer. Sie sieht die Truhe kaum an. „Und Sie wären fast getroffen worden?“, fragt sie und wird blass. Der Schlüssel liegt in der Themse, Small hat ihn hineingeworfen. Also nehme ich den Schürhaken vom Ofen und breche das Schloss auf. Der Deckel klappt hoch. Wir starren hinein. Die Truhe ist leer!",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was ist mit der Truhe?",
+   "frage": "Wo ist der Schlüssel?",
+   "optionen": [
+    {
+     "text": "in der Themse",
+     "richtig": true
+    },
+    {
+     "text": "bei Holmes"
+    },
+    {
+     "text": "unter der Fußmatte"
+    }
+   ],
+   "tipps": [
+    "† Small hat ihn ins Wasser geworfen."
+   ],
+   "notiz": "»Weil Sie wieder in meinem Bereich sind«, antwortet Watson im Buch auf Marys Frage. Die Truhe war so schwer, weil ihre Wände »fast zolldick« waren. Den wütenden Polizisten in der Droschke tröstet Watson: Thaddäus Scholto wird sie alle belohnen."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was ist mit der Truhe?",
+   "frage": "Womit öffnet Watson die Truhe?",
+   "optionen": [
+    {
+     "text": "mit einem Schürhaken",
+     "richtig": true
+    },
+    {
+     "text": "mit einem Löffel"
+    },
+    {
+     "text": "mit Toby"
+    }
+   ],
+   "tipps": [
+    "† Damit stochert man sonst im Kamin."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was ist mit der Truhe?",
+   "frage": "Was ist in der Truhe?",
+   "optionen": [
+    {
+     "text": "nichts",
+     "richtig": true
+    },
+    {
+     "text": "Perlen"
+    },
+    {
+     "text": "Steine"
+    }
+   ],
+   "tipps": [
+    "† Watson ruft: „Der Schatz ist fort!“"
+   ]
+  }
+ ],
+ "aufloesung": "„Der Schatz ist verloren“, sagte sie ruhig. „Gott sei Dank!“, rief ich. Sie sah mich fragend an. „Weil ich Sie liebe, Mary. Dieser Schatz stand wie eine Mauer zwischen uns.“ „Dann sage ich auch: Gott sei Dank“, flüsterte sie. Ich nahm sie in die Arme. An diesem Abend hatte ich einen viel größeren Schatz gefunden.",
+ "belohnung": {
+  "ep": 290,
+  "perlen": 29,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Schatztruhe",
+  "text": "Auf dem Verschluss der Truhe ist ein sitzender Buddha zu sehen. Buddha lebte vor etwa 2500 Jahren in Indien. Er lehrte, dass Besitz allein nicht glücklich macht. Das passt gut zu dieser Geschichte!"
+ },
+ "bildLoesung": "buecher/sherlock-holmes/bilder/sh10_04b_ein-groesserer-schatz.svg"
+}

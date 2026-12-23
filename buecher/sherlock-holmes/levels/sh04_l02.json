@@ -1,0 +1,92 @@
+{
+ "id": "sh04_l02",
+ "kapitel": 4,
+ "kapitelTitel": "Falsche Fährten",
+ "level": 2,
+ "titel": "Gregson hat einen Täter",
+ "buch": "Sherlock Holmes (Arthur Conan Doyle)",
+ "bild": "buecher/sherlock-holmes/bilder/sh04_02_gregson-hat-einen-taeter.svg",
+ "szene": "„Gratulieren Sie mir!“, ruft Gregson. „Ich habe den Mörder! Es ging so: Neben dem Toten lag ein Hut. Ich ging in den Laden, der ihn verkauft hat. Dort gab man mir Drebbers Adresse, eine Pension. Die Wirtin, Frau Charpentier, sah ganz blass aus. Drebber hatte ihre Tochter bedrängt, und die Wirtin hatte ihn hinausgeworfen. Am selben Abend kam er betrunken zurück. Da jagte ihn ihr Sohn Arthur mit einem Stock aus dem Haus. Und wo war Arthur danach? Das weiß keiner. Also habe ich ihn verhaftet!“ Gregson reibt sich die Hände. Holmes sieht seltsam erleichtert aus.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Wie kam Gregson auf seinen Verdacht? Bring seine Spur in die richtige Reihenfolge.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Gregson findet den Hut"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Er geht in den Hutladen"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Er bekommt die Adresse"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Er befragt die Wirtin"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Er hört vom Streit mit Arthur"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Er verhaftet Arthur"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Ohne Hut kein Hutladen. Verhaftet wird erst ganz am Ende."
+   ],
+   "notiz": "»Für einen großen Geist ist selbst das Kleinste von Bedeutung«, sagt Holmes zu Gregson. Er selbst hatte sich den Namen im Hut längst gemerkt. Arthur hat nur einen alten Freund getroffen. Dessen Adresse weiß er aber nicht, und deshalb glaubt ihm niemand."
+  }
+ ],
+ "aufloesung": "„Sie machen Fortschritte, Gregson“, sagte Holmes freundlich. Es klang ein bisschen spöttisch. „Und Lestrade“, lachte Gregson, „der jagt immer noch diesen Stangerson!“ Da ging die Tür auf. Lestrade stand da, blass, mit zerknittertem Anzug. „Stangerson“, sagte er leise, „ist heute früh ermordet worden.“",
+ "belohnung": {
+  "ep": 170,
+  "perlen": 17,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Verdacht und Beweis",
+  "text": "Ein Verdacht ist noch kein Beweis. Darum darf man heute niemanden bestrafen, solange seine Schuld nicht bewiesen ist."
+ },
+ "bildLoesung": "buecher/sherlock-holmes/bilder/sh04_02b_lestrade-bringt-schlimme-nachricht.svg"
+}

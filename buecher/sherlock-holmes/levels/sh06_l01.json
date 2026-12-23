@@ -1,0 +1,113 @@
+{
+ "id": "sh06_l01",
+ "kapitel": 6,
+ "kapitelTitel": "Das letzte Glied der Kette",
+ "level": 1,
+ "titel": "Um die halbe Welt",
+ "buch": "Sherlock Holmes (Arthur Conan Doyle)",
+ "bild": "buecher/sherlock-holmes/bilder/sh06_01_um-die-halbe-welt.svg",
+ "szene": "Zwanzig Jahre lang sucht Jefferson Hope die beiden Männer. Sein schwarzes Haar wird grau. Er zieht von Ort zu Ort und nimmt jede Arbeit an. In Cleveland sieht er Drebber endlich an einem Fenster! Doch Drebber erkennt ihn auch und flieht mit Stangerson nach Europa. Jefferson spart für die Überfahrt und reist hinterher. In Petersburg sind sie gerade nach Paris abgereist. In Paris sind sie gerade nach Kopenhagen gefahren. Auch dort kommt er ein paar Tage zu spät. Aber dann, in London, findet er sie.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Folge der Spur um die halbe Welt.",
+   "breite": 7,
+   "hoehe": 10,
+   "wegpunkte": [
+    {
+     "x": 0,
+     "y": 6,
+     "name": "Salzsee"
+    },
+    {
+     "x": 1,
+     "y": 5,
+     "name": "Cleveland"
+    },
+    {
+     "x": 6,
+     "y": 2,
+     "name": "Petersburg"
+    },
+    {
+     "x": 5,
+     "y": 8,
+     "name": "Paris"
+    },
+    {
+     "x": 4,
+     "y": 5,
+     "name": "Kopenhagen"
+    },
+    {
+     "x": 3,
+     "y": 6,
+     "name": "London"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 2,
+     "y": 5,
+     "kurz": "S",
+     "name": "Sturm auf dem Atlantik†"
+    },
+    {
+     "x": 2,
+     "y": 6,
+     "kurz": "S",
+     "name": "Sturm auf dem Atlantik†"
+    },
+    {
+     "x": 2,
+     "y": 4,
+     "kurz": "S",
+     "name": "Sturm auf dem Atlantik†"
+    },
+    {
+     "x": 2,
+     "y": 3,
+     "kurz": "S",
+     "name": "Sturm auf dem Atlantik†"
+    },
+    {
+     "x": 2,
+     "y": 0,
+     "kurz": "P",
+     "name": "Packeis im Norden†"
+    },
+    {
+     "x": 3,
+     "y": 0,
+     "kurz": "P",
+     "name": "Packeis im Norden†"
+    },
+    {
+     "x": 4,
+     "y": 0,
+     "kurz": "P",
+     "name": "Packeis im Norden†"
+    }
+   ],
+   "zuglimitPuffer": 3,
+   "rasterHinweis": "† Lage frei gezeichnet",
+   "tipps": [
+    "† Fahr zwischen Sturm und Packeis hindurch nach rechts. London liegt am Ende in der Mitte."
+   ],
+   "minZuege": 23,
+   "notiz": "»Sie waren reich und ich arm«, erzählt Jefferson später. In den fremden Straßen findet er sich zuerst kaum zurecht. Einen Bart hat er sich auch wachsen lassen. Deshalb erkennen die beiden ihn nicht."
+  }
+ ],
+ "aufloesung": "In London hatte Jefferson keinen Penny mehr. Aber mit Pferden konnte er umgehen. Also wurde er Droschkenkutscher. Er kaufte sich einen Stadtplan und lernte die Straßen. So konnte er den beiden folgen, jeden Tag, und niemand achtete auf ihn. Wer schaut sich schon den Kutscher an?",
+ "belohnung": {
+  "ep": 220,
+  "perlen": 22,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Kutscher in London",
+  "text": "Wer in London eine Droschke fahren wollte, musste eine schwere Prüfung über alle Straßen bestehen. Diese Prüfung gibt es für Taxifahrer noch heute. Sie heißt „The Knowledge“, das Wissen."
+ },
+ "bildLoesung": "buecher/sherlock-holmes/bilder/sh06_01b_der-kutscher.svg"
+}

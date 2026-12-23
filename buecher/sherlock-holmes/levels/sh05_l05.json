@@ -1,0 +1,85 @@
+{
+ "id": "sh05_l05",
+ "kapitel": 5,
+ "kapitelTitel": "Im Land am Salzsee",
+ "level": 5,
+ "titel": "Das erloschene Feuer",
+ "buch": "Sherlock Holmes (Arthur Conan Doyle)",
+ "bild": "buecher/sherlock-holmes/bilder/sh05_05_das-erloschene-feuer.svg",
+ "szene": "Am zweiten Tag geht das Essen aus. Jefferson zündet ein Feuer an, damit Lucy und ihr Vater es warm haben. Dann geht er jagen. Stunden vergehen, bis er mit seiner Beute zurückkommt. Er ruft. Nur das Echo antwortet. Das Feuer ist fast aus. Die Pferde sind fort und Lucy auch. Der Boden ist von vielen Hufen zertrampelt, und die Spuren führen zurück zur Stadt. Neben dem Feuer ist ein frischer kleiner Hügel. Darauf steckt ein Zettel mit einem Namen: John Ferrier. Einen zweiten Hügel gibt es nicht.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was liest Jefferson aus den Spuren?",
+   "frage": "Was verraten die vielen Hufspuren?",
+   "optionen": [
+    {
+     "text": "Viele Reiter waren da.",
+     "richtig": true
+    },
+    {
+     "text": "Bären waren da."
+    },
+    {
+     "text": "Es hat geregnet."
+    }
+   ],
+   "tipps": [
+    "† Ein einzelnes Pferd macht nicht so viele Spuren."
+   ],
+   "notiz": "»John Ferrier aus der Salzseestadt, gestorben den 4ten August 1860«, steht auf dem Zettel. Stangerson hat ihn getötet. Jefferson lebt danach monatelang allein in den Bergen. Dann arbeitet er im Bergwerk und spart Geld für eine lange Reise."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was liest Jefferson aus den Spuren?",
+   "frage": "Wohin sind die Reiter verschwunden?",
+   "optionen": [
+    {
+     "text": "zurück zur Stadt",
+     "richtig": true
+    },
+    {
+     "text": "nach Carson City"
+    },
+    {
+     "text": "über das Meer"
+    }
+   ],
+   "tipps": [
+    "† Dort sind sie auch hergekommen."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was liest Jefferson aus den Spuren?",
+   "frage": "Es gibt keinen zweiten Hügel. Was heißt das?",
+   "optionen": [
+    {
+     "text": "Lucy lebt noch.",
+     "richtig": true
+    },
+    {
+     "text": "Lucy ist weggelaufen."
+    },
+    {
+     "text": "Lucy ist jagen gegangen."
+    }
+   ],
+   "tipps": [
+    "† Jefferson findet nur einen einzigen Hügel, den von John Ferrier."
+   ]
+  }
+ ],
+ "aufloesung": "Fünf Tage lief Jefferson zurück. Er kam zu spät. Man hatte Lucy gezwungen, Drebber zu heiraten. Vor Kummer starb sie, noch ehe ein Monat um war. Da ging er zu ihr, vorbei an allen, küsste sie auf die Stirn und nahm den Ring von ihrem Finger. Und er schwor sich, Drebber und Stangerson niemals davonkommen zu lassen.",
+ "belohnung": {
+  "ep": 220,
+  "perlen": 22,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Der Ring",
+  "text": "Jetzt wissen wir, woher der goldene Ring im leeren Haus kam! Er gehörte Lucy. Darum wollte ihn der Mann im braunen Mantel unbedingt zurückhaben."
+ },
+ "bildLoesung": "buecher/sherlock-holmes/bilder/sh05_05b_der-schwur.svg"
+}

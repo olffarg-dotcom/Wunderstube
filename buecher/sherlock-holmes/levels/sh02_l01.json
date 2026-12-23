@@ -1,0 +1,73 @@
+{
+ "id": "sh02_l01",
+ "kapitel": 2,
+ "kapitelTitel": "Das leere Haus",
+ "level": 1,
+ "titel": "Spuren im Lehm",
+ "buch": "Sherlock Holmes (Arthur Conan Doyle)",
+ "bild": "buecher/sherlock-holmes/bilder/sh02_01_spuren-im-lehm.svg",
+ "szene": "Es ist neblig und grau. „Halt!“, ruft Holmes, obwohl wir noch gar nicht da sind. Den Rest gehen wir zu Fuß. Vor dem leeren Haus Nummer 3 hängen Zettel: Zu vermieten. Ich will gleich hinein. Holmes aber schlendert davor auf und ab und schaut auf den Boden. In der Nacht hat es geregnet, der Lehm ist weich. Am Tor haben sich zwei Radspuren eingedrückt. Daneben sind Hufe zu sehen, einer davon ganz scharf. Auf dem Gartenweg liegt eine große Pfütze. Auf der einen Seite sind schmale, feine Schuhe drum herum gegangen. Breite, grobe Stiefel sind einfach darübergestiegen. Zweimal lächelt Holmes.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Finde fünf Spuren vor dem Haus.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "Radspuren",
+     "x": 26,
+     "y": 24,
+     "r": 11
+    },
+    {
+     "id": "z2",
+     "name": "Scharfer Hufabdruck",
+     "x": 72,
+     "y": 30,
+     "r": 11
+    },
+    {
+     "id": "z3",
+     "name": "Große Pfütze",
+     "x": 47,
+     "y": 50,
+     "r": 11
+    },
+    {
+     "id": "z4",
+     "name": "Schmale Schuhabdrücke",
+     "x": 25,
+     "y": 74,
+     "r": 11
+    },
+    {
+     "id": "z5",
+     "name": "Breite Stiefelabdrücke",
+     "x": 74,
+     "y": 76,
+     "r": 11
+    }
+   ],
+   "stoerer": [],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Hier ist nichts Gesuchtes.",
+   "tipps": [
+    "† Räder und Hufe waren am Tor. Die Schuhe gingen den Weg entlang."
+   ],
+   "notiz": "»Wo zwei Männer wie Sie und Lestrade an Ort und Stelle sind, hat ein Dritter nicht mehr viel zu suchen«, sagt Holmes spöttisch. Gregson merkt den Spott nicht. Er freut sich und reibt sich die Hände."
+  }
+ ],
+ "aufloesung": "„Sind Sie mit einer Droschke gekommen?“, fragte Holmes den blonden Polizisten Gregson. „Nein, zu Fuß.“ „Und Lestrade?“ „Auch zu Fuß.“ Holmes nickte zufrieden. Gregson und ich sahen uns an. Warum wollte er das wissen? „Eine Büffelherde hätte den Weg nicht schlimmer zertrampeln können“, brummte Holmes noch.",
+ "belohnung": {
+  "ep": 130,
+  "perlen": 13,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Fußspuren",
+  "text": "Auch heute sichert die Polizei Abdrücke von Schuhen und Reifen. Sie werden fotografiert und mit Gips ausgegossen. So kann man sie später in Ruhe vergleichen."
+ },
+ "bildLoesung": "buecher/sherlock-holmes/bilder/sh02_01b_gregson-an-der-tuer.svg"
+}

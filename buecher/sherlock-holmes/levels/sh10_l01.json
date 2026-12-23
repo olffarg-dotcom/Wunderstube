@@ -1,0 +1,73 @@
+{
+ "id": "sh10_l01",
+ "kapitel": 10,
+ "kapitelTitel": "Jagd auf der Themse",
+ "level": 1,
+ "titel": "Der alte Seemann",
+ "buch": "Sherlock Holmes (Arthur Conan Doyle)",
+ "bild": "buecher/sherlock-holmes/bilder/sh10_01_der-alte-seemann.svg",
+ "szene": "Besuch! Der dicke Polizist Athelney Jones sinkt in den Stuhl. „Thaddäus Scholto war es nicht“, gibt er zu. „Viele Zeugen haben ihn gesehen. Ich brauche Holmes!“ Da schnauft es auf der Treppe. Ein alter Seemann kommt herein. Er hat einen langen weißen Bart, buschige weiße Augenbrauen, ein buntes Tuch um den Hals und einen Knotenstock. Seine dicke Wolljacke ist bis oben zugeknöpft. „Ich weiß, wo das Boot ist“, krächzt er. „Aber das sage ich nur Herrn Holmes!“ Beleidigt will er wieder gehen. Jones stellt sich vor die Tür.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Sieh dir den alten Seemann genau an. Finde fünf Dinge.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "Weißer Bart",
+     "x": 26,
+     "y": 24,
+     "r": 11
+    },
+    {
+     "id": "z2",
+     "name": "Buschige Augenbrauen",
+     "x": 72,
+     "y": 30,
+     "r": 11
+    },
+    {
+     "id": "z3",
+     "name": "Buntes Tuch",
+     "x": 47,
+     "y": 50,
+     "r": 11
+    },
+    {
+     "id": "z4",
+     "name": "Knotenstock",
+     "x": 25,
+     "y": 74,
+     "r": 11
+    },
+    {
+     "id": "z5",
+     "name": "Dicke Wolljacke",
+     "x": 74,
+     "y": 76,
+     "r": 11
+    }
+   ],
+   "stoerer": [],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Hier ist nichts Gesuchtes.",
+   "tipps": [
+    "† Drei Dinge sind an Kopf und Hals."
+   ],
+   "notiz": "»Was für einen Schauspieler würden Sie abgegeben haben!«, staunt Jones. Allein der Husten und die zittrigen Beine seien zehn Pfund in der Woche wert. Dann lädt Holmes beide zum Essen ein."
+  }
+ ],
+ "aufloesung": "Murrend setzte sich der Alte auf das Sofa. Wir rauchten weiter. Plötzlich sagte jemand mit Holmes’ Stimme: „Mir könnten Sie auch eine Zigarre anbieten!“ Wir fuhren hoch. Da saß Holmes und lachte. In der Hand hielt er Perücke, Bart und Augenbrauen. „Ich wusste nicht, dass meine Verkleidung so gut ist!“",
+ "belohnung": {
+  "ep": 280,
+  "perlen": 28,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Alibi",
+  "text": "Thaddäus hatte ein Alibi. Das Wort kommt aus dem Lateinischen und heißt „anderswo“. Wer zur Tatzeit nachweislich woanders war, kann nicht der Täter sein."
+ },
+ "bildLoesung": "buecher/sherlock-holmes/bilder/sh10_01b_holmes-ohne-bart.svg"
+}

@@ -1,0 +1,100 @@
+{
+ "id": "sh11_l05",
+ "kapitel": 11,
+ "kapitelTitel": "Jonathan Smalls Geschichte",
+ "level": 5,
+ "titel": "Was aus allen wurde",
+ "buch": "Sherlock Holmes (Arthur Conan Doyle)",
+ "bild": "buecher/sherlock-holmes/bilder/sh11_05_was-aus-allen-wurde.svg",
+ "szene": "Jones führt Small ab. Endlich ist es still bei uns. „Fräulein Morstan wird meine Frau!“, sage ich. Holmes stöhnt laut. „Das habe ich befürchtet. Ich gratuliere nicht. Liebe bringt nur das Denken durcheinander!“ Dann lächelt er doch. „Sie ist aber eine kluge junge Dame. Sie hat den alten Plan gut aufgehoben.“ Ich zähle zusammen: Ich bekomme eine liebe Frau. Jones bekommt den Ruhm und steht in allen Zeitungen. Thaddäus ist frei. Small muss wieder ins Gefängnis, und auch der Hausmeister Lal Rao wird bestraft, denn er hat ihm heimlich geholfen. Und der Schatz liegt im Fluss.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Für wen ging es gut aus und für wen nicht?",
+   "tafeln": [
+    {
+     "id": "t1",
+     "name": "Gutes Ende"
+    },
+    {
+     "id": "t2",
+     "name": "Schlechtes Ende"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Watson",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Athelney Jones",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Thaddäus Scholto",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Jonathan Small",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Lal Rao",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Der Schatz",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Wer kam frei, wer wurde glücklich? Und was liegt für immer im Fluss?"
+   ],
+   "notiz": "»Ich selbst würde niemals heiraten«, erklärt Holmes. Über sich selbst zitiert er noch einmal Goethe: In ihm stecke der Stoff für einen Faulpelz und für einen tüchtigen Kerl. Im Buch greift er am Schluss nicht zur Geige, sondern zu einer Flasche mit Kokain. Watson hat ihn vor diesem gefährlichen Mittel gewarnt."
+  }
+ ],
+ "aufloesung": "„Und was bleibt für Sie?“, fragte ich. „Sie haben doch die ganze Arbeit gemacht!“ Holmes zuckte mit den Schultern und griff nach seiner Geige. „Für mich bleibt der nächste Fall“, sagte er. Draußen zog der Nebel durch die Bakerstraße. Irgendwo klapperte eine Droschke. Und ich war sicher: Bald würde es wieder an unserer Tür klingeln.",
+ "belohnung": {
+  "ep": 360,
+  "perlen": 36,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Wie es weiterging",
+  "text": "Doyle schrieb insgesamt vier Romane und 56 kurze Geschichten über Sherlock Holmes. Einmal ließ er ihn sogar sterben. Da protestierten so viele Leser, dass er ihn wieder zurückholen musste."
+ },
+ "bildLoesung": "buecher/sherlock-holmes/bilder/sh11_05b_der-naechste-fall.svg"
+}

@@ -1,0 +1,46 @@
+{
+ "id": "sh09_l05",
+ "kapitel": 9,
+ "kapitelTitel": "Toby auf der Fährte",
+ "level": 5,
+ "titel": "Das Freikorps sucht",
+ "buch": "Sherlock Holmes (Arthur Conan Doyle)",
+ "bild": "buecher/sherlock-holmes/bilder/sh09_05_das-freikorps-sucht.svg",
+ "szene": "Beim Frühstück trampelt es auf der Treppe. Ein Dutzend Straßenjungen stürmt herein und stellt sich in einer Reihe auf. Vorn steht Wiggins. „Ihr sollt ein Dampfboot finden“, sagt Holmes. „Es heißt Aurora. Merkt euch die Farben, von unten nach oben! Der Rumpf ist schwarz. Darauf sind zwei Streifen: rot und noch einmal rot. Der Schornstein ist schwarz, und um ihn herum ist ein Ring: weiß. Also schwarz, rot, rot, schwarz, weiß. Einer wartet bei Smiths Werft, die anderen suchen beide Ufer ab. Wer es findet, bekommt eine Guinee extra!“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "abfolge",
+   "aufgabe": "Die Farben der Aurora leuchten nacheinander auf. Merke sie dir und tippe sie nach.",
+   "bewegungen": [
+    "Schwarzes Boot",
+    "Erster roter Streifen",
+    "Zweiter roter Streifen",
+    "Schwarzer Schornstein",
+    "Weißer Ring"
+   ],
+   "runden": [
+    3,
+    4,
+    5
+   ],
+   "anzeigeMs": 1600,
+   "tipps": [
+    "† Von unten nach oben: Boot, zwei Streifen, Schornstein, Ring."
+   ],
+   "wort": "Farben",
+   "notiz": "Vorher spielt Holmes für den müden Watson Geige, »eine leise, träumerische Melodie«. Watson schläft ein und träumt von Mary Morstan. Holmes sagt von sich: »Nur das Nichtsthun erschöpft mich vollständig.«"
+  }
+ ],
+ "aufloesung": "Und weg waren sie. „Die finden alles“, sagte Holmes. Aber diesmal irrte er sich. Es wurde Abend, und es wurde wieder Morgen, und das Boot blieb verschwunden. Holmes lief die ganze Nacht auf und ab. Frau Hudson machte sich große Sorgen. Am nächsten Tag stand er plötzlich als Matrose verkleidet vor meinem Bett und ging fort.",
+ "belohnung": {
+  "ep": 280,
+  "perlen": 28,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Guinee",
+  "text": "Eine Guinee war 21 Schillinge wert, einer mehr als ein Pfund. Für einen Straßenjungen war das ein kleines Vermögen."
+ },
+ "bildLoesung": "buecher/sherlock-holmes/bilder/sh09_05b_holmes-als-matrose.svg"
+}

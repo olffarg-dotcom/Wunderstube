@@ -1,0 +1,100 @@
+{
+ "id": "sh11_l03",
+ "kapitel": 11,
+ "kapitelTitel": "Jonathan Smalls Geschichte",
+ "level": 3,
+ "titel": "Wer hat wen betrogen?",
+ "buch": "Sherlock Holmes (Arthur Conan Doyle)",
+ "bild": "buecher/sherlock-holmes/bilder/sh11_03_wer-hat-wen-betrogen.svg",
+ "szene": "„Auf der Insel spielten die Offiziere jeden Abend Karten“, erzählt Small. „Major Scholto verlor sein ganzes Geld. Da verriet ich ihm und Hauptmann Morstan von dem Schatz. Wir machten einen Vertrag. Scholto sollte nachsehen, ob der Schatz noch da ist. Er sollte ihn aber liegen lassen und uns ein Boot schicken. Dafür bekämen die beiden ein Fünftel. Scholto fuhr nach Indien. Er nahm den ganzen Schatz mit und kam nie zurück! Ein Boot schickte er auch nicht. Morstan reiste nach Agra, um zu teilen, wie es verabredet war. Er fand nur ein leeres Loch in der Wand.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Was war im Vertrag verabredet, und was tat Major Scholto wirklich?",
+   "tafeln": [
+    {
+     "id": "t1",
+     "name": "So war es verabredet"
+    },
+    {
+     "id": "t2",
+     "name": "Das tat Scholto wirklich"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Den Schatz liegen lassen",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Ein Boot schicken",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Ein Fünftel als Lohn",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Alles mitnehmen",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Kein Boot schicken",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Nie zurückkommen",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Verabredet war, fair zu teilen. Scholto behielt alles für sich."
+   ],
+   "notiz": "»Ein Fünftel! Das ist nicht sehr verlockend«, brummt der Major bei der Verhandlung. Hauptmann Morstan nennt das Ganze »ein unsauberes Geschäft«. Damit hat er recht, aber er macht trotzdem mit."
+  }
+ ],
+ "aufloesung": "„Von da an wollte ich nur noch eines“, sagte Small. „Rache!“ Ich musste an Jefferson Hope denken. Und an den Major, der den Schatz besaß und doch nie wieder froh wurde. Er hatte Angst vor jedem Mann mit Holzbein. Einen Teil des Schatzes auszugeben hatte er auch nie gewagt. Was für ein trauriger Reichtum!",
+ "belohnung": {
+  "ep": 300,
+  "perlen": 30,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Ein Fünftel",
+  "text": "Eine halbe Million geteilt durch fünf sind 100.000 Pfund. Davon hätte jeder der beiden Offiziere die Hälfte bekommen, also 50.000 Pfund. Genau so rechnet es Small im Buch vor."
+ },
+ "bildLoesung": "buecher/sherlock-holmes/bilder/sh11_03b_das-leere-loch.svg"
+}

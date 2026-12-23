@@ -1,0 +1,46 @@
+{
+ "id": "sh05_l02",
+ "kapitel": 5,
+ "kapitelTitel": "Im Land am Salzsee",
+ "level": 2,
+ "titel": "Zwischen den Hörnern",
+ "buch": "Sherlock Holmes (Arthur Conan Doyle)",
+ "bild": "buecher/sherlock-holmes/bilder/sh05_02_zwischen-den-hoernern.svg",
+ "szene": "Zwölf Jahre sind vergangen. John Ferrier hat eine große Farm am Salzsee, und Lucy ist eine junge Frau. Niemand reitet so gut wie sie. Eines Morgens jagt sie auf ihrem Pferd Poncho zur Stadt. Da versperrt eine riesige Rinderherde die Straße. Lucy reitet mitten hinein, denn dort ist eine Lücke. Doch schon schließt sich die Herde um sie. Ein Stier stößt Poncho in die Seite. Das Pferd bäumt sich auf! Überall sind Hörner, und Staub nimmt ihr die Sicht. Fast fällt sie herunter. Da ruft eine Stimme neben ihr. Eine braune Hand greift nach den Zügeln.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "abfolge",
+   "aufgabe": "Die Herde macht kurz Platz. Merke dir, wo die Lücken aufgehen, und führe Poncho hindurch.",
+   "bewegungen": [
+    "Links",
+    "Vorn",
+    "Rechts",
+    "Zurück",
+    "Vorn"
+   ],
+   "runden": [
+    3,
+    4,
+    5
+   ],
+   "anzeigeMs": 1600,
+   "tipps": [
+    "† Sprich leise mit: links, vorn, rechts, zurück."
+   ],
+   "wort": "Lücken",
+   "notiz": "»Natürlich sind Sie jetzt ein Freund unseres Hauses«, sagt Lucy zu ihm. Bald kommt Jefferson sehr oft. Als er wieder in die Berge muss, haben die beiden sich längst verlobt. Er will in zwei Monaten zurück sein."
+  }
+ ],
+ "aufloesung": "Der Fremde zog Poncho aus dem Gedränge. „Ich hoffe, Ihnen ist nichts passiert“, sagte er. Es war ein junger Jäger mit dunklen Augen. „Fragen Sie Ihren Vater, ob er sich an Jefferson Hope aus St. Louis erinnert.“ „Fragen Sie ihn doch selbst!“, lachte Lucy. Da strahlte er. Noch am selben Abend kam er zu Besuch.",
+ "belohnung": {
+  "ep": 190,
+  "perlen": 19,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Mustang",
+  "text": "Mustangs sind wild lebende Pferde in Amerika. Ihre Vorfahren kamen vor etwa 500 Jahren mit den Spaniern über das Meer. Manche liefen davon und lebten frei weiter."
+ },
+ "bildLoesung": "buecher/sherlock-holmes/bilder/sh05_02b_jefferson-verabschiedet-sich.svg"
+}

@@ -1,0 +1,92 @@
+{
+ "id": "sh11_l01",
+ "kapitel": 11,
+ "kapitelTitel": "Jonathan Smalls Geschichte",
+ "level": 1,
+ "titel": "In der Festung",
+ "buch": "Sherlock Holmes (Arthur Conan Doyle)",
+ "bild": "buecher/sherlock-holmes/bilder/sh11_01_in-der-festung.svg",
+ "szene": "„Den Schatz habe ich ins Wasser gestreut, Stein für Stein!“, ruft Jonathan Small. Dann erzählt er. „Mit achtzehn ging ich als Soldat nach Indien. Beim Baden im Ganges biss mir ein Krokodil das Bein ab. Danach arbeitete ich auf einer Pflanzung. Da brach der große Aufstand los, und ich floh in die alte Festung von Agra. Dort bewachte ich nachts ein kleines Tor. Zwei Sikhs standen mit mir Wache. Eines Nachts packten sie mich: ‚Ein Mann kommt mit einem Schatz. Mach mit, dann bekommst du ein Viertel. Sonst stirbst du!‘ Und ich machte mit.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Wie kam Small zu dem Schatz? Bring es in die richtige Reihenfolge.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Er wird Soldat"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Das Krokodil beißt zu"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Er arbeitet auf einer Pflanzung"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Der Aufstand beginnt"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Er bewacht das Tor"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Er macht beim Plan mit"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Soldat war er zuerst. Das Tor bewacht er erst, als der Aufstand schon tobt."
+   ],
+   "notiz": "»Es ist mein Schatz und weil ich ihn nicht behalten kann, habe ich dafür gesorgt, daß ihn niemand bekommt«, schreit Small. Unter den Steinen war auch ein berühmter Diamant, ›Groß-Mogul‹ genannt. Nun liegt er auf dem Grund der Themse."
+  }
+ ],
+ "aufloesung": "„Wir haben den Mann getötet“, sagte Small. „Er hieß Achmet und bat mich um Hilfe. Das war schlecht, ich weiß.“ Mir wurde kalt. So ruhig sprach er darüber! Auch Holmes sah ihn finster an. „Erzählen Sie weiter“, sagte er knapp. In dem Kasten hatten Diamanten, Rubine und Perlen geglänzt.",
+ "belohnung": {
+  "ep": 290,
+  "perlen": 29,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Agra",
+  "text": "Die riesige Festung von Agra steht noch heute, aus rotem Sandstein gebaut. Ganz in der Nähe liegt das Taj Mahal, eines der schönsten Bauwerke der Welt."
+ },
+ "bildLoesung": "buecher/sherlock-holmes/bilder/sh11_01b_der-glanz-der-steine.svg"
+}

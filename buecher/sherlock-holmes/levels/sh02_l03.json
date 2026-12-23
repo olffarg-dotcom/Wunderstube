@@ -1,0 +1,73 @@
+{
+ "id": "sh02_l03",
+ "kapitel": 2,
+ "kapitelTitel": "Das leere Haus",
+ "level": 3,
+ "titel": "Was in den Taschen war",
+ "buch": "Sherlock Holmes (Arthur Conan Doyle)",
+ "bild": "buecher/sherlock-holmes/bilder/sh02_03_was-in-den-taschen-war.svg",
+ "szene": "Im Flur liegt alles auf einem Haufen: eine goldene Uhr mit einer kurzen Kette, eine Anstecknadel mit einem Hundekopf und roten Augen, ein Täschchen aus Leder mit Visitenkarten und etwas Geld. Auf den Karten steht Enoch J. Drebber aus Cleveland in Amerika. Also war es kein Raub! Dazu ein kleines Buch, in dem der Name Joseph Stangerson steht. Und zwei Briefe, einer für Drebber und einer für Stangerson. Es geht um ein Schiff von Liverpool nach New York. „Er wollte nach Hause“, sagt Gregson. Aber wo steckt dieser Stangerson?",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Finde fünf Dinge aus Drebbers Taschen.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "Goldene Uhr",
+     "x": 26,
+     "y": 24,
+     "r": 11
+    },
+    {
+     "id": "z2",
+     "name": "Nadel mit Hundekopf",
+     "x": 72,
+     "y": 30,
+     "r": 11
+    },
+    {
+     "id": "z3",
+     "name": "Visitenkarten",
+     "x": 47,
+     "y": 50,
+     "r": 11
+    },
+    {
+     "id": "z4",
+     "name": "Kleines Buch",
+     "x": 25,
+     "y": 74,
+     "r": 11
+    },
+    {
+     "id": "z5",
+     "name": "Zwei Briefe",
+     "x": 74,
+     "y": 76,
+     "r": 11
+    }
+   ],
+   "stoerer": [],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Hier ist nichts Gesuchtes.",
+   "tipps": [
+    "† Alles liegt auf dem Tuch im Flur."
+   ],
+   "notiz": "»Liegt nicht eine Thatsache vor, um die sich der ganze Fall dreht?«, fragt Holmes. Er verrät aber nicht, welche er meint. In den Hut ist übrigens der Laden eingedruckt, aus dem er stammt. Das wird noch wichtig."
+  }
+ ],
+ "aufloesung": "„Haben Sie nach Cleveland telegrafiert?“, fragte Holmes. „Natürlich“, sagte Gregson. „Und nach dem Wichtigsten gefragt?“ „Ich habe nach Stangerson gefragt.“ „Sonst nichts?“ Holmes lachte leise in sich hinein. Gregson war beleidigt. Da rief Lestrade aus dem Zimmer: „Kommen Sie schnell! Ich habe etwas entdeckt!“",
+ "belohnung": {
+  "ep": 140,
+  "perlen": 14,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Telegramm",
+  "text": "Seit 1866 lag ein Kabel dauerhaft auf dem Grund des Atlantiks. Damit kam eine Nachricht in Minuten von London nach Amerika. Ein Schiff brauchte über eine Woche."
+ },
+ "bildLoesung": "buecher/sherlock-holmes/bilder/sh02_03b_lestrade-ruft.svg"
+}

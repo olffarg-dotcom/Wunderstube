@@ -1,0 +1,92 @@
+{
+ "id": "sh01_l02",
+ "kapitel": 1,
+ "kapitelTitel": "Bakerstraße 221b",
+ "level": 2,
+ "titel": "Die rote Probe",
+ "buch": "Sherlock Holmes (Arthur Conan Doyle)",
+ "bild": "buecher/sherlock-holmes/bilder/sh01_02_die-rote-probe.svg",
+ "szene": "Überall Flaschen, Gläser und blaue Flämmchen. Ganz hinten beugt sich ein großer Mann über einen Tisch. „Ich habe es gefunden!“, ruft er und rennt uns entgegen. Das ist Sherlock Holmes. „Ein Mittel, das Blut erkennt! Sehen Sie her.“ Er sticht sich mit einer Nadel in den Finger und fängt den Tropfen auf. Den rührt er in einen ganzen Liter Wasser. Man sieht nichts mehr davon. Nun wirft er weiße Kristalle hinein. Dann gießt er ein paar Tropfen einer klaren Flüssigkeit dazu. Sofort wird das Wasser dunkel, und brauner Staub sinkt zu Boden.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Bring den Versuch in die richtige Reihenfolge.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Holmes sticht sich in den Finger"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Er fängt den Tropfen auf"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Er rührt ihn ins Wasser"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Er wirft weiße Kristalle hinein"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Er gießt klare Flüssigkeit dazu"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Das Wasser wird dunkel"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Erst braucht Holmes einen Tropfen Blut. Die Kristalle kommen vor der klaren Flüssigkeit."
+   ],
+   "notiz": "»Er sah so glückstrahlend aus, als hätte er eine Goldmine entdeckt«, schreibt Watson. An Holmes’ Händen kleben viele Pflaster, und Säuren haben sie gefärbt. Er selbst nennt sein Mittel stolz »das Sherlock Holmessche Mittel«."
+  }
+ ],
+ "aufloesung": "Er klatschte in die Hände wie ein Kind. „Jetzt kann man endlich beweisen, ob ein Fleck Blut ist oder nur Rost!“ Dann gab er mir die Hand. „Sie kommen aus Afghanistan, wie ich sehe.“ Ich war sprachlos. Woher wusste er das? Er lachte nur. „Das tut nichts zur Sache.“",
+ "belohnung": {
+  "ep": 100,
+  "perlen": 10,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Blutspuren",
+  "text": "Holmes’ Mittel ist erfunden. Erst 1901 konnte der deutsche Arzt Paul Uhlenhuth sicher zeigen, ob ein Fleck von einem Menschen oder von einem Tier stammt."
+ },
+ "bildLoesung": "buecher/sherlock-holmes/bilder/sh01_02b_haendedruck.svg"
+}

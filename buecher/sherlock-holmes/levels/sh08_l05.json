@@ -1,0 +1,160 @@
+{
+ "id": "sh08_l05",
+ "kapitel": 8,
+ "kapitelTitel": "Pondicherry-Lodge",
+ "level": 5,
+ "titel": "Holmes hält einen Vortrag",
+ "buch": "Sherlock Holmes (Arthur Conan Doyle)",
+ "bild": "buecher/sherlock-holmes/bilder/sh08_05_holmes-haelt-einen-vortrag.svg",
+ "szene": "„Es waren zwei“, sagt Holmes. „Am Fensterbrett ist ein Stiefelabdruck und daneben ein runder Kreis. Das ist die Spur von einem Holzbein! Der Mann kam an dem Seil herauf. Beim Hinunterrutschen riss er sich die Hände auf, denn am Seil klebt Blut. Der andere aber kletterte über das Dach. Er lief barfuß und hat winzige Füße. Und der giftige Dorn stammt nicht aus England.“ Da poltert der dicke Polizist Athelney Jones herein. „Alles klar!“, ruft er. „Der Bruder war es. Thaddäus Scholto, Sie sind verhaftet!“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Zwei Täter, sechs Spuren. Wer hat was hinterlassen?",
+   "tafeln": [
+    {
+     "id": "t1",
+     "name": "Der Mann mit dem Holzbein"
+    },
+    {
+     "id": "t2",
+     "name": "Der Kleine"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Der runde Kreis",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Der Stiefelabdruck",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Das Blut am Seil",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Die nackten Füße",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Der Weg über das Dach",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Der Fuß im Kreosot",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Ein Holzbein macht einen runden Kreis. Der andere hatte keine Schuhe an."
+   ],
+   "notiz": "»Mir ist Tobys Beistand lieber als die Hilfe der ganzen Geheimpolizei von London«, sagt Holmes. Den Namen Jonathan Small kennt er vom alten Plan. Über Jones ärgert er sich und zitiert Goethe: »daß die Menschen verhöhnen, was sie nicht verstehen.«"
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was hat Holmes herausgefunden?",
+   "frage": "Wie viele Leute waren im Zimmer?",
+   "optionen": [
+    {
+     "text": "zwei",
+     "richtig": true
+    },
+    {
+     "text": "einer"
+    },
+    {
+     "text": "vier"
+    }
+   ],
+   "tipps": [
+    "† Einer hat ein Holzbein, einer ist klein."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was hat Holmes herausgefunden?",
+   "frage": "Woran kam der Mann mit dem Holzbein herauf?",
+   "optionen": [
+    {
+     "text": "an einem Seil",
+     "richtig": true
+    },
+    {
+     "text": "an einer Leiter"
+    },
+    {
+     "text": "an der Regenrinne"
+    }
+   ],
+   "tipps": [
+    "† Es liegt dick zusammengerollt am Boden."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was hat Holmes herausgefunden?",
+   "frage": "Wen verhaftet Jones?",
+   "optionen": [
+    {
+     "text": "Thaddäus Scholto",
+     "richtig": true
+    },
+    {
+     "text": "Mc. Murdo"
+    },
+    {
+     "text": "Doktor Watson"
+    }
+   ],
+   "tipps": [
+    "† Holmes muss ihn trösten."
+   ]
+  }
+ ],
+ "aufloesung": "„Er ist unschuldig“, sagte Holmes. „Und ich nenne Ihnen sogar den Täter. Er heißt Jonathan Small, hat ein Holzbein und war im Gefängnis.“ Jones lachte ihn aus, aber er staunte doch. Mich zog Holmes in den Flur. „Bringen Sie Fräulein Morstan nach Hause. Und dann holen Sie mir Toby!“",
+ "belohnung": {
+  "ep": 320,
+  "perlen": 32,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Goethe",
+  "text": "Holmes liest Goethe! Der Satz stammt aus dem „Faust“, dem berühmtesten Stück des deutschen Dichters. Auch im englischen Buch steht er auf Deutsch."
+ },
+ "bildLoesung": "buecher/sherlock-holmes/bilder/sh08_05b_thaddaeus-wird-verhaftet.svg"
+}

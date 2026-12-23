@@ -1,0 +1,85 @@
+{
+ "id": "sh09_l01",
+ "kapitel": 9,
+ "kapitelTitel": "Toby auf der Fährte",
+ "level": 1,
+ "titel": "Ein Hund wird gebraucht",
+ "buch": "Sherlock Holmes (Arthur Conan Doyle)",
+ "bild": "buecher/sherlock-holmes/bilder/sh09_01_ein-hund-wird-gebraucht.svg",
+ "szene": "Zuerst bringe ich Fräulein Morstan nach Hause. Gern würde ich ihr etwas Liebes sagen. Aber ich traue mich nicht, denn sie ist bald so reich! Um zwei Uhr nachts klopfe ich beim alten Sherman, der viele Tiere hat. Oben geht ein Fenster auf. „Weg da, oder ich lasse dreiundvierzig Hunde raus!“ „Ich brauche nur einen“, rufe ich. „Ich zähle bis drei, dann werfe ich eine Schlange!“ „Herr Sherlock Holmes …“, beginne ich. Da knallt das Fenster zu, und die Tür geht auf. „Ein Freund von Herrn Holmes ist immer willkommen“, sagt der Alte freundlich.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Wie kommt Watson an den Hund?",
+   "frage": "Womit droht Sherman zuerst?",
+   "optionen": [
+    {
+     "text": "mit dreiundvierzig Hunden",
+     "richtig": true
+    },
+    {
+     "text": "mit der Polizei"
+    },
+    {
+     "text": "mit einem Eimer Wasser"
+    }
+   ],
+   "tipps": [
+    "† Er zählt, was in seinem Haus alles bellt."
+   ],
+   "notiz": "»Fort mit Euch, betrunkener Ruhestörer«, begrüßt Sherman den armen Watson. Die Schlange sei »nur eine Ringelnatter«, erklärt er später. Auch ein Hermelin wohnt hier und schnappt nach Besuchern."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Wie kommt Watson an den Hund?",
+   "frage": "Welche Worte öffnen die Tür?",
+   "optionen": [
+    {
+     "text": "„Herr Sherlock Holmes“",
+     "richtig": true
+    },
+    {
+     "text": "„Bitte, bitte“"
+    },
+    {
+     "text": "„Feuer!“"
+    }
+   ],
+   "tipps": [
+    "† Es ist der Name eines Freundes."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Wie kommt Watson an den Hund?",
+   "frage": "Was braucht Watson?",
+   "optionen": [
+    {
+     "text": "einen Hund",
+     "richtig": true
+    },
+    {
+     "text": "eine Schlange"
+    },
+    {
+     "text": "eine Brille"
+    }
+   ],
+   "tipps": [
+    "† Er heißt Toby."
+   ]
+  }
+ ],
+ "aufloesung": "Überall funkelten Augen aus den Ecken. Eine Ringelnatter durfte frei herumkriechen, sie fraß die Käfer. „Toby wohnt in Nummer 7“, sagte Sherman. Toby war struppig, braun und weiß, mit Hängeohren und wackeligem Gang. Ich gab ihm ein Stück Zucker. Da war er mein Freund und stieg mit in die Droschke.",
+ "belohnung": {
+  "ep": 250,
+  "perlen": 25,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Hundenasen",
+  "text": "Ein Hund riecht viel besser als wir. Er hat bis zu 300 Millionen Riechzellen, ein Mensch nur einige Millionen. Darum helfen Hunde der Polizei bis heute."
+ },
+ "bildLoesung": "buecher/sherlock-holmes/bilder/sh09_01b_toby.svg"
+}

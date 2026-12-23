@@ -88,6 +88,16 @@ window.AUTOREN = {
       '„Robinson Crusoe“ erschien 1719, als er schon fast 60 war. Sein Name stand nicht auf dem Buch: Dort hieß es, Robinson habe alles selbst geschrieben. Es wurde sofort ein Erfolg.'
     ]
   },
+  doyle: {
+    name: 'Arthur Conan Doyle', leben: '1859 in Edinburgh – 1930 in Crowborough',
+    punkte: [
+      'Er war Arzt. Weil in seine Praxis nur wenige Kranke kamen, schrieb er in den langen Pausen Geschichten.',
+      'Das Vorbild für Sherlock Holmes war sein Lehrer Joseph Bell. Der erkannte an Kleinigkeiten, woher ein Mensch kam und was er arbeitete.',
+      'Die erste Geschichte mit Holmes erschien 1887. Doyle bekam dafür 25 Pfund.',
+      '1893 ließ er Holmes sterben, weil er lieber andere Bücher schreiben wollte. Die Leser waren so traurig und wütend, dass er ihn zurückholte.',
+      'Insgesamt gibt es vier Romane und 56 kurze Geschichten mit Sherlock Holmes.'
+    ]
+  },
   bronte: {
     name: 'Charlotte Brontë', leben: '1816 in Thornton (England) – 1855 in Haworth',
     punkte: [

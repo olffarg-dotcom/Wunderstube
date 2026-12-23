@@ -1,0 +1,73 @@
+{
+ "id": "sh07_l03",
+ "kapitel": 7,
+ "kapitelTitel": "Sechs Perlen",
+ "level": 3,
+ "titel": "Der alte Plan",
+ "buch": "Sherlock Holmes (Arthur Conan Doyle)",
+ "bild": "buecher/sherlock-holmes/bilder/sh07_03_der-alte-plan.svg",
+ "szene": "Am Abend holt uns Fräulein Morstan mit der Kutsche ab. „Das hier lag in Papas Schreibtisch“, sagt sie. „Niemand versteht es.“ Holmes faltet das Papier auseinander und hält seine Laterne darüber. „Papier aus Indien“, murmelt er. „Und kleine Löcher am Rand! Es war einmal mit Nadeln an ein Brett gesteckt. Das ist der Plan von einem riesigen Gebäude mit vielen Gängen. An einer Stelle ist ein rotes Kreuz. In der Ecke sind noch vier Kreuze nebeneinander, die sich berühren. Und darunter stehen vier Namen.“ Er liest vor: „Das Zeichen der Vier. Jonathan Small, Mahomet Singh, Abdullah Khan, Dost Akbar.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Finde fünf Dinge auf dem alten Plan.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "Rotes Kreuz",
+     "x": 26,
+     "y": 24,
+     "r": 11
+    },
+    {
+     "id": "z2",
+     "name": "Vier Kreuze",
+     "x": 72,
+     "y": 30,
+     "r": 11
+    },
+    {
+     "id": "z3",
+     "name": "Vier Namen",
+     "x": 47,
+     "y": 50,
+     "r": 11
+    },
+    {
+     "id": "z4",
+     "name": "Nadellöcher",
+     "x": 25,
+     "y": 74,
+     "r": 11
+    },
+    {
+     "id": "z5",
+     "name": "Langer Gang",
+     "x": 74,
+     "y": 76,
+     "r": 11
+    }
+   ],
+   "stoerer": [],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Hier ist nichts Gesuchtes.",
+   "tipps": [
+    "† Kreuze und Namen sind mit der Hand geschrieben. Die Löcher sind am Rand."
+   ],
+   "notiz": "»Ich muß meine Schlüsse von neuem ziehen«, gibt Holmes zu. Watson unterhält sich indessen leise mit Fräulein Morstan. Vor Aufregung bringt er alles durcheinander: Er hätte »mit einer doppelläufigen Tigerkatze« geschossen!"
+  }
+ ],
+ "aufloesung": "„Heben Sie das gut auf“, sagte Holmes. „Wir brauchen es bestimmt noch.“ Dann lehnte er sich zurück und schwieg. Er hatte schon etwas herausgefunden: Der einzige Freund des Vaters in London hieß Major Scholto. Er war gestorben, und genau eine Woche später war die erste Perle gekommen. Ein Zufall? Bestimmt nicht!",
+ "belohnung": {
+  "ep": 240,
+  "perlen": 24,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Indien",
+  "text": "Indien wurde damals von den Briten beherrscht. Viele Inder wollten das nicht. 1857 gab es einen großen Aufstand, von dem auch diese Geschichte handelt. Seit 1947 ist Indien ein freies Land."
+ },
+ "bildLoesung": "buecher/sherlock-holmes/bilder/sh07_03b_holmes-denkt-nach.svg"
+}

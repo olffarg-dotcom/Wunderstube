@@ -1,0 +1,85 @@
+{
+ "id": "sh04_l04",
+ "kapitel": 4,
+ "kapitelTitel": "Falsche Fährten",
+ "level": 4,
+ "titel": "Zwei graue Pillen",
+ "buch": "Sherlock Holmes (Arthur Conan Doyle)",
+ "bild": "buecher/sherlock-holmes/bilder/sh04_04_zwei-graue-pillen.svg",
+ "szene": "Die Wirtin hat einen alten, todkranken Hund. Sie hat mich gebeten, ihn von seinen Schmerzen zu erlösen. Holmes löst eine Pille in Milch auf und gibt sie ihm. Alle warten gespannt. Nichts geschieht! Holmes läuft hin und her und trommelt mit den Fingern. „Das ist unmöglich“, murmelt er. Lestrade und Gregson grinsen. Plötzlich ruft er: „Ich hab’s!“ Er nimmt die zweite Pille. Diesmal schläft das arme Tier sofort für immer ein. „In einer Pille war tödliches Gift“, sagt Holmes. „Die andere war ganz harmlos. Das hätte ich vorher wissen müssen.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was zeigt der Versuch mit den Pillen?",
+   "frage": "Was geschieht bei der ersten Pille?",
+   "optionen": [
+    {
+     "text": "nichts",
+     "richtig": true
+    },
+    {
+     "text": "Das Glas zerspringt."
+    },
+    {
+     "text": "Es raucht."
+    }
+   ],
+   "tipps": [
+    "† Alle warten und warten."
+   ],
+   "notiz": "»Wenn eine Thatsache durchaus nicht zu meinen Folgerungen passen will«, sagt Holmes, dann steckt etwas Besonderes dahinter. Aufgeben soll man seine Idee also nicht gleich. Man muss genauer hinsehen."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was zeigt der Versuch mit den Pillen?",
+   "frage": "Worin löst Holmes die Pille auf?",
+   "optionen": [
+    {
+     "text": "in Milch",
+     "richtig": true
+    },
+    {
+     "text": "in Tee"
+    },
+    {
+     "text": "in Tinte"
+    }
+   ],
+   "tipps": [
+    "† Sie ist weiß."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was zeigt der Versuch mit den Pillen?",
+   "frage": "Was war in der Schachtel?",
+   "optionen": [
+    {
+     "text": "eine giftige und eine harmlose Pille",
+     "richtig": true
+    },
+    {
+     "text": "zwei giftige Pillen"
+    },
+    {
+     "text": "zwei harmlose Pillen"
+    }
+   ],
+   "tipps": [
+    "† Die erste Pille tat nichts. Die zweite schon."
+   ]
+  }
+ ],
+ "aufloesung": "„Sagen Sie uns endlich, wer der Mörder ist!“, riefen Gregson und Lestrade. „Ich kenne seinen Namen“, sagte Holmes ruhig. „Und ich fange ihn bald. Aber wenn er etwas merkt, verschwindet er unter vier Millionen Menschen.“ Die beiden waren wütend. Da klopfte es. Wiggins stand in der Tür.",
+ "belohnung": {
+  "ep": 190,
+  "perlen": 19,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Versuche mit Tieren",
+  "text": "Uns tut der Hund heute leid. Er war schon sehr krank, und Doktor Watson sollte ihn ohnehin erlösen. Heute macht das der Tierarzt, mit einem Mittel, das nicht wehtut."
+ },
+ "bildLoesung": "buecher/sherlock-holmes/bilder/sh04_04b_wiggins-in-der-tuer.svg"
+}

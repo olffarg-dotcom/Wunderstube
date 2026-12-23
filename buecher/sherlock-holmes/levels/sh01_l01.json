@@ -1,0 +1,85 @@
+{
+ "id": "sh01_l01",
+ "kapitel": 1,
+ "kapitelTitel": "Bakerstraße 221b",
+ "level": 1,
+ "titel": "Watson sucht ein Zimmer",
+ "buch": "Sherlock Holmes (Arthur Conan Doyle)",
+ "bild": "buecher/sherlock-holmes/bilder/sh01_01_watson-sucht-ein-zimmer.svg",
+ "szene": "Ich heiße Watson und bin Militärarzt. Im Krieg in Afghanistan traf mich eine Kugel in die Schulter. Danach bekam ich auch noch hohes Fieber. Jetzt bin ich zurück in London, mager wie eine Bohnenstange, und das Hotel ist mir zu teuer. Da treffe ich meinen alten Bekannten Stamford. „Ich suche eine billige Wohnung“, sage ich. Er staunt. „Du bist heute schon der Zweite, der das sagt! Ein Mann aus dem Labor im Krankenhaus will sich eine Wohnung teilen. Er heißt Sherlock Holmes. Aber ich warne dich, er ist ein wenig seltsam.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Wer ist Doktor Watson?",
+   "frage": "Wo wurde Watson verwundet?",
+   "optionen": [
+    {
+     "text": "in Afghanistan",
+     "richtig": true
+    },
+    {
+     "text": "in London"
+    },
+    {
+     "text": "auf einem Schiff"
+    }
+   ],
+   "tipps": [
+    "† Sein Gesicht ist braun gebrannt. Dort war es heiß."
+   ],
+   "notiz": "»Du siehst braun aus wie eine Nuß«, sagt Stamford im Buch zu Watson. Watson hat nur wenig Geld am Tag und keine Verwandten in England. Von Holmes weiß Stamford selbst nicht, »was er eigentlich treibt«."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Wer ist Doktor Watson?",
+   "frage": "Warum zieht er aus dem Hotel aus?",
+   "optionen": [
+    {
+     "text": "Es ist zu teuer.",
+     "richtig": true
+    },
+    {
+     "text": "Es brennt."
+    },
+    {
+     "text": "Es ist zu laut."
+    }
+   ],
+   "tipps": [
+    "† Denke an sein Geld."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Wer ist Doktor Watson?",
+   "frage": "Wo arbeitet Sherlock Holmes?",
+   "optionen": [
+    {
+     "text": "im Labor des Krankenhauses",
+     "richtig": true
+    },
+    {
+     "text": "im Hotel"
+    },
+    {
+     "text": "bei der Eisenbahn"
+    }
+   ],
+   "tipps": [
+    "† Dort stehen viele Glasflaschen, und kranke Leute sind auch nicht weit."
+   ]
+  }
+ ],
+ "aufloesung": "Seltsam? Das machte mich neugierig. Ruhe brauchte ich, und ein stiller Forscher war mir als Nachbar gerade recht. „Bring mich zu ihm“, bat ich. „Gern“, sagte Stamford. „Aber beschwer dich später nicht bei mir!“ Und schon saßen wir in einer Droschke.",
+ "belohnung": {
+  "ep": 100,
+  "perlen": 10,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Droschke",
+  "text": "Eine Droschke war ein Taxi mit Pferd. In London fuhren damals Tausende davon. Der Kutscher saß draußen auf dem Bock, bei Wind und Regen."
+ },
+ "bildLoesung": "buecher/sherlock-holmes/bilder/sh01_01b_in-der-droschke.svg"
+}

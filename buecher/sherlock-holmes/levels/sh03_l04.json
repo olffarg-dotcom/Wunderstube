@@ -1,0 +1,90 @@
+{
+ "id": "sh03_l04",
+ "kapitel": 3,
+ "kapitelTitel": "Der Ring als Köder",
+ "level": 4,
+ "titel": "Die alte Frau",
+ "buch": "Sherlock Holmes (Arthur Conan Doyle)",
+ "bild": "buecher/sherlock-holmes/bilder/sh03_04_die-alte-frau.svg",
+ "szene": "Schlurfende Schritte auf der Treppe. Doch statt eines starken Mannes humpelt eine alte Frau herein! „Der Ring gehört meiner Tochter Sally“, sagt sie und macht einen tiefen Knicks. „Sie war gestern im Zirkus.“ „Wo wohnen Sie?“, frage ich. „In Houndsditch.“ „Von dort kommt man auf dem Weg zum Zirkus nicht durch die Brixtonstraße“, sagt Holmes. Die Alte sieht ihn scharf an. „Sally wohnt ja auch in Peckham! Ich heiße Sawyer, und sie heißt Dennis, weil sie Tom Dennis geheiratet hat.“ Holmes gibt mir ein Zeichen. Ich soll ihr den Ring geben und so tun, als glaubte ich ihr alles.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "ueberzeugen",
+   "aufgabe": "Die Alte darf nichts merken. Wähle, was Watson sagt.",
+   "gegenueber": "Die alte Frau",
+   "anzeige": "Die alte Frau†",
+   "stufen": [
+    "misstrauisch†",
+    "ruhig†",
+    "ganz sicher†"
+   ],
+   "reaktion": "† Sie blinzelt dich misstrauisch an.",
+   "runden": [
+    {
+     "einwand": "Der Ring gehört meiner Tochter!",
+     "karten": [
+      {
+       "text": "„Wie schön, dass Sie gekommen sind!“",
+       "richtig": true
+      },
+      {
+       "text": "† „Das glaube ich Ihnen nicht.“"
+      },
+      {
+       "text": "† „Wo ist der Mann im braunen Mantel?“"
+      }
+     ],
+     "antwort": "† Sie macht einen Knicks."
+    },
+    {
+     "einwand": "Sally wohnt in Peckham.",
+     "karten": [
+      {
+       "text": "„Ach so, das erklärt es.“",
+       "richtig": true
+      },
+      {
+       "text": "† „Sie erzählen ja jedes Mal etwas anderes!“"
+      },
+      {
+       "text": "† „Das prüft jetzt die Polizei.“"
+      }
+     ],
+     "antwort": "† Sie nickt eifrig."
+    },
+    {
+     "einwand": "Bekomme ich ihn nun?",
+     "karten": [
+      {
+       "text": "„Hier ist Ihr Ring, Frau Sawyer.“",
+       "richtig": true
+      },
+      {
+       "text": "† „Erst sagen Sie die Wahrheit!“"
+      },
+      {
+       "text": "† „Sie bleiben hier.“"
+      }
+     ],
+     "antwort": "† Sie wickelt den Ring ein und steckt ihn in die Tasche."
+    }
+   ],
+   "tipps": [
+    "† Bleib freundlich und stell keine schwierigen Fragen."
+   ],
+   "notiz": "»Hier ist Ihr Ring, Frau Sawyer«, sagt Watson auch im Buch. Die Alte jammert viel über den Mann ihrer Tochter. Der sei ein wackerer Bursche, »solange er auf See ist«."
+  }
+ ],
+ "aufloesung": "Die Alte murmelte tausend Dankesworte, steckte den Ring in die Tasche und schlurfte hinaus. Kaum war sie fort, sprang Holmes auf und holte Hut und Mantel. „Ich gehe ihr nach! Sie führt mich zu ihm.“ Vom Fenster aus sah ich, wie er hinter ihr herschlich.",
+ "belohnung": {
+  "ep": 170,
+  "perlen": 17,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Beschatten",
+  "text": "Wenn Detektive jemandem heimlich folgen, nennt man das beschatten. Sie bleiben dabei gern auf der anderen Straßenseite. Genau das macht Holmes hier auch."
+ },
+ "bildLoesung": "buecher/sherlock-holmes/bilder/sh03_04b_holmes-schleicht-hinterher.svg"
+}
