@@ -1,0 +1,92 @@
+{
+ "id": "aw04_l03",
+ "kapitel": 4,
+ "kapitelTitel": "Teezeit und Krocket",
+ "level": 3,
+ "titel": "Weiße Rosen, rote Farbe",
+ "buch": "Alice im Wunderland (Lewis Carroll)",
+ "bild": "buecher/alice/bilder/aw04_03_weisse-rosen-rote-farbe.svg",
+ "szene": "Im Garten streichen drei Gärtner weiße Rosen rot an. Die Gärtner sind Spielkarten: Zwei, Fünf und Sieben! „Es sollte ein roter Strauch sein“, flüstert Zwei. „Aber wir haben aus Versehen einen weißen gepflanzt. Wenn die Königin das merkt!“ „Die Königin!“, ruft Fünf. Alle drei werfen sich flach auf den Boden. Der Zug kommt: Soldaten, Hofleute, Kinder, Gäste und zum Schluss König und Königin. „Köpfe ab!“, brüllt die Königin, als sie die Rosen sieht. Schnell versteckt Alice die Gärtner in einem großen Blumentopf. Die Soldaten suchen kurz und gehen wieder.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Was geschieht im Rosengarten?",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Die Gärtner pflanzen den falschen Strauch"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Sie streichen die Rosen rot"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Die Gärtner werfen sich auf den Boden"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Die Königin entdeckt die Rosen"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Alice versteckt die Gärtner"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Die Soldaten finden niemanden"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Mit dem falschen Strauch hat alles angefangen."
+   ],
+   "notiz": "Auch Alice droht die Königin: »Ihren Kopf ab!« Doch Alice sagt nur sehr laut »Unsinn!«, und die Königin ist still. Der König legt ihr die Hand auf den Arm: »Bedenke, meine Liebe, es ist nur ein Kind!«"
+  }
+ ],
+ "aufloesung": "„Sind die Köpfe ab?“, schrie die Königin. „Die Köpfe sind weg, Majestät!“, riefen die Soldaten. Das stimmte sogar, denn man sah sie ja nicht mehr. „Gut! Kannst du Krocket spielen?“, brüllte die Königin. „Ja!“, brüllte Alice zurück. „Es sind ja nur Spielkarten“, dachte sie. „Vor denen brauche ich keine Angst zu haben.“",
+ "belohnung": {
+  "ep": 160,
+  "perlen": 16,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Französische Karten",
+  "text": "Der Hofstaat besteht aus vier Farben: Die Gärtner sind Pik, die Soldaten Kreuz, die Hofleute Karo und die Königskinder Herz. Auf Englisch passt das genau: Pik heißt dort „spade“, und das bedeutet auch Spaten."
+ },
+ "bildLoesung": "buecher/alice/bilder/aw04_03b_im-blumentopf.svg"
+}

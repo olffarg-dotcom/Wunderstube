@@ -1,0 +1,107 @@
+{
+ "id": "aw01_l04",
+ "kapitel": 1,
+ "kapitelTitel": "Hinunter in den Kaninchenbau",
+ "level": 4,
+ "titel": "Der Tränenteich",
+ "buch": "Alice im Wunderland (Lewis Carroll)",
+ "bild": "buecher/alice/bilder/aw01_04_der-traenenteich.svg",
+ "szene": "Platsch! Alice rutscht aus und fällt bis ans Kinn in Salzwasser. Ist das etwa das Meer? Nein, es ist der Teich aus ihren eigenen Tränen! Neben ihr plätschert etwas. Eine Maus! „Oh Maus, weißt du, wie man hier herauskommt?“, fragt Alice. Leider erzählt sie dann von ihrer Katze Dinah. Die Maus zittert bis zur Schwanzspitze und schwimmt weg. „Komm zurück! Ich rede nicht mehr von Katzen!“, ruft Alice. Da kommt die Maus wieder. Immer mehr Tiere fallen in den Teich: eine Ente, ein Dodo, ein Papagei und ein junger Adler. Alle schwimmen hinter Alice her.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Schwimm mit Alice zu allen Tieren und dann ans Ufer.",
+   "breite": 7,
+   "hoehe": 10,
+   "wegpunkte": [
+    {
+     "x": 0,
+     "y": 1,
+     "name": "Alice"
+    },
+    {
+     "x": 3,
+     "y": 0,
+     "name": "Maus"
+    },
+    {
+     "x": 6,
+     "y": 2,
+     "name": "Ente"
+    },
+    {
+     "x": 4,
+     "y": 4,
+     "name": "Dodo"
+    },
+    {
+     "x": 1,
+     "y": 5,
+     "name": "Papagei"
+    },
+    {
+     "x": 3,
+     "y": 9,
+     "name": "Ufer"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 2,
+     "y": 2,
+     "kurz": "S",
+     "name": "Strudel†"
+    },
+    {
+     "x": 3,
+     "y": 2,
+     "kurz": "S",
+     "name": "Strudel†"
+    },
+    {
+     "x": 2,
+     "y": 3,
+     "kurz": "S",
+     "name": "Strudel†"
+    },
+    {
+     "x": 3,
+     "y": 7,
+     "kurz": "T",
+     "name": "Treibholz†"
+    },
+    {
+     "x": 4,
+     "y": 7,
+     "kurz": "T",
+     "name": "Treibholz†"
+    },
+    {
+     "x": 4,
+     "y": 6,
+     "kurz": "T",
+     "name": "Treibholz†"
+    }
+   ],
+   "zuglimitPuffer": 4,
+   "rasterHinweis": "† Lage frei gezeichnet",
+   "tipps": [
+    "† Oben entlang zur Maus und zur Ente. Vom Papagei aus geht es links am Treibholz vorbei."
+   ],
+   "minZuege": 23,
+   "notiz": "»Ich wünschte, ich hätte nicht so sehr geweint!« sagt Alice beim Schwimmen. Sie fürchtet, dass sie nun zur Strafe »in meinen eigenen Tränen ertrinken« muss."
+  }
+ ],
+ "aufloesung": "Triefend nass kletterten alle an Land. Die Federn tropften, das Fell klebte, und alle hatten schlechte Laune. „Erst trocknen wir uns“, sagte die Maus. „Danach erzähle ich euch, warum ich Katzen und Hunde nicht leiden kann.“ Alice nahm sich fest vor, Dinah nicht mehr zu erwähnen. Das ging leider nicht lange gut.",
+ "belohnung": {
+  "ep": 100,
+  "perlen": 10,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Der Dodo",
+  "text": "Der Dodo war ein großer Vogel, der nicht fliegen konnte. Er lebte nur auf der Insel Mauritius. Als Seeleute auf die Insel kamen, starb er in etwa hundert Jahren aus. Um 1700 gab es keinen mehr."
+ },
+ "bildLoesung": "buecher/alice/bilder/aw01_04b_triefend-am-ufer.svg"
+}

@@ -1,0 +1,73 @@
+{
+ "id": "aw01_l01",
+ "kapitel": 1,
+ "kapitelTitel": "Hinunter in den Kaninchenbau",
+ "level": 1,
+ "titel": "Der tiefe Brunnen",
+ "buch": "Alice im Wunderland (Lewis Carroll)",
+ "bild": "buecher/alice/bilder/aw01_01_der-tiefe-brunnen.svg",
+ "szene": "Alice sitzt mit ihrer Schwester am Ufer und langweilt sich. Da rennt ein weißes Kaninchen vorbei. „O weh, ich werde zu spät kommen!“, ruft es und zieht eine Uhr aus der Westentasche. Eine Uhr? Alice springt auf und läuft ihm nach, mitten hinein in ein großes Loch unter der Hecke. Und dann fällt sie! Hinunter, hinunter, hinunter. Aber sie fällt ganz langsam und kann sich umsehen. An den Wänden sind Küchenschränke und Bücherbretter. Landkarten und Bilder hängen an Haken. Alice schnappt sich im Vorbeifallen ein Töpfchen Apfelsinen. Schade, es ist leer.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Schau dich beim Fallen um. Finde fünf Dinge an den Wänden.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "Küchenschrank",
+     "x": 26,
+     "y": 24,
+     "r": 11
+    },
+    {
+     "id": "z2",
+     "name": "Bücherbrett",
+     "x": 72,
+     "y": 30,
+     "r": 11
+    },
+    {
+     "id": "z3",
+     "name": "Landkarte",
+     "x": 47,
+     "y": 50,
+     "r": 11
+    },
+    {
+     "id": "z4",
+     "name": "Bild an einem Haken",
+     "x": 25,
+     "y": 74,
+     "r": 11
+    },
+    {
+     "id": "z5",
+     "name": "Leeres Töpfchen",
+     "x": 74,
+     "y": 76,
+     "r": 11
+    }
+   ],
+   "stoerer": [],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Hier ist nichts Gesuchtes.",
+   "tipps": [
+    "† Die Karte und das Bild hängen. Das Töpfchen steht auf einem Brett."
+   ],
+   "notiz": "»Und was nützen Bücher,« dachte Alice, »ohne Bilder und Gespräche?« So fängt alles an. Beim Fallen spricht sie laut mit sich selbst und mit ihrer Katze Dinah, die zu Hause geblieben ist."
+  }
+ ],
+ "aufloesung": "Alice wollte das Töpfchen nicht fallen lassen. Unten konnte ja jemand stehen! Also schob sie es in einen anderen Schrank. „Ob ich durch die ganze Erde falle?“, überlegte sie. „Dann komme ich bei Leuten heraus, die auf dem Kopf gehen.“ Plump! Sie landete auf einem Haufen trockener Blätter. Weh getan hatte sie sich nicht.",
+ "belohnung": {
+  "ep": 100,
+  "perlen": 10,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Durch die Erde",
+  "text": "Der Mittelpunkt der Erde ist rund 6.370 Kilometer unter dir. Ein Loch dorthin kann niemand graben, denn innen ist es so heiß wie auf der Sonne. Das tiefste Bohrloch der Welt ist gut zwölf Kilometer tief."
+ },
+ "bildLoesung": "buecher/alice/bilder/aw01_01b_im-trockenen-laub.svg"
+}

@@ -1,0 +1,104 @@
+{
+ "id": "aw02_l02",
+ "kapitel": 2,
+ "kapitelTitel": "Alle haben gewonnen",
+ "level": 2,
+ "titel": "Im Haus des Kaninchens",
+ "buch": "Alice im Wunderland (Lewis Carroll)",
+ "bild": "buecher/alice/bilder/aw02_02_im-haus-des-kaninchens.svg",
+ "szene": "„Marianne! Hol mir Handschuhe und Fächer!“, ruft das weiße Kaninchen. Es verwechselt Alice mit seinem Dienstmädchen. Alice läuft vor Schreck los und findet ein sauberes Häuschen. Oben im Zimmer liegen die Handschuhe. Daneben steht noch ein Fläschchen. „Immer wenn ich etwas trinke, passiert etwas Spannendes“, denkt Alice und nimmt einen Schluck. Schon wächst sie! Ihr Kopf stößt an die Decke. Sie muss sich hinknien, dann hinlegen. Ein Ellbogen drückt gegen die Tür. Einen Arm streckt sie zum Fenster hinaus, und ein Fuß steckt im Kamin.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Wo steckt was? Ordne Alices Körper den Stellen im Haus zu.",
+   "tafeln": [
+    {
+     "id": "t1",
+     "name": "Innen im Zimmer"
+    },
+    {
+     "id": "t2",
+     "name": "Aus dem Zimmer heraus"
+    },
+    {
+     "id": "t3",
+     "name": "Auf dem Tisch"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Der Kopf an der Decke",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Der Ellbogen an der Tür",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Ein Arm aus dem Fenster",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Ein Fuß im Kamin",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Ein leeres Fläschchen",
+     "passt": [
+      {
+       "tafel": "t3",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Der Fächer",
+     "passt": [
+      {
+       "tafel": "t3",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Die Tür geht nach innen auf, darum kommt niemand herein. Der Rauchabzug ist unten offen."
+   ],
+   "notiz": "»Sie wuchs und wuchs, und mußte sehr bald auf den Fußboden niederknien«, heißt es im Buch. Trotzdem findet Alice ihr Abenteuer eigentlich ganz spannend. Später will sie selbst ein Buch darüber schreiben."
+  }
+ ],
+ "aufloesung": "„Zu Hause war es gemütlicher“, seufzte Alice. „Da wurde man nicht dauernd größer und kleiner.“ Draußen rüttelte das Kaninchen an der Tür. Dann wollte es durch das Fenster. Alice griff mit ihrer großen Hand in die Luft. Ein Schrei, ein Klirren! Das Kaninchen war in ein Gurkenbeet mit Glasdach geplumpst.",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 12,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Das Alice-Syndrom",
+  "text": "Es gibt eine seltene Störung, bei der einem der eigene Körper oder die Dinge ringsum plötzlich viel zu groß oder zu klein vorkommen. Ärzte nennen sie Alice-im-Wunderland-Syndrom. Meist geht sie von allein vorbei."
+ },
+ "bildLoesung": "buecher/alice/bilder/aw02_02b_im-gurkenbeet.svg"
+}

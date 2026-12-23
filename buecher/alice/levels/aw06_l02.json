@@ -1,0 +1,85 @@
+{
+ "id": "aw06_l02",
+ "kapitel": 6,
+ "kapitelTitel": "Wer hat die Kuchen gestohlen?",
+ "level": 2,
+ "titel": "Der Zeuge mit der Teetasse",
+ "buch": "Alice im Wunderland (Lewis Carroll)",
+ "bild": "buecher/alice/bilder/aw06_02_der-zeuge-mit-der-teetasse.svg",
+ "szene": "„Der erste Zeuge!“ Der Hutmacher kommt mit Teetasse und Butterbrot. „Nimm deinen Hut ab“, sagt der König. „Es ist nicht meiner.“ „Gestohlen!“, ruft der König. „Nein, ich verkaufe Hüte. Ich bin Hutmacher.“ „Wann hast du mit dem Tee angefangen?“ „Am vierzehnten März.“ „Am fünfzehnten!“, ruft der Faselhase. „Am sechzehnten!“, gähnt das Murmeltier. Die Königin starrt den Hutmacher an. Vor Angst beißt er ein Stück aus der Tasse statt aus dem Brot. Da merkt Alice etwas Seltsames: Sie wächst wieder! Das Murmeltier neben ihr beschwert sich: „Ich bekomme kaum Luft!“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was hast du im Saal mitbekommen?",
+   "frage": "Wem gehört der Hut?",
+   "optionen": [
+    {
+     "text": "Er ist zu verkaufen.",
+     "richtig": true
+    },
+    {
+     "text": "dem Hutmacher selbst"
+    },
+    {
+     "text": "dem König."
+    }
+   ],
+   "tipps": [
+    "† Der Mann ist Hutmacher von Beruf."
+   ],
+   "notiz": "»Ich kann nichts mehr abtreten«, sagt der Hutmacher, als der König ihn gehen lässt: »ich stehe so schon auf den Strümpfen.« Seine Schuhe sind ihm vor lauter Zittern von den Füßen gefallen."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was hast du im Saal mitbekommen?",
+   "frage": "Worin sind sich die drei Freunde nicht einig?",
+   "optionen": [
+    {
+     "text": "über den Tag",
+     "richtig": true
+    },
+    {
+     "text": "über den Tee"
+    },
+    {
+     "text": "über den Hut"
+    }
+   ],
+   "tipps": [
+    "† Jeder nennt eine andere Zahl."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was hast du im Saal mitbekommen?",
+   "frage": "Warum bekommt das Murmeltier kaum Luft?",
+   "optionen": [
+    {
+     "text": "Alice wächst.",
+     "richtig": true
+    },
+    {
+     "text": "Es hat zu viel gegessen."
+    },
+    {
+     "text": "Die Königin sitzt auf ihm."
+    }
+   ],
+   "tipps": [
+    "† Es sitzt genau neben Alice."
+   ]
+  }
+ ],
+ "aufloesung": "Der Hutmacher rannte so schnell hinaus, dass er seine Schuhe vergaß. Als Nächste kam die Köchin. Alle niesten, bevor man sie sah. „Woraus macht man Kuchen?“, fragte der König. „Aus Pfeffer“, sagte die Köchin. „Aus Sirup“, murmelte das Murmeltier. „Der nächste Zeuge!“, rief der König. Das Kaninchen las den Namen vor: „Alice!“",
+ "belohnung": {
+  "ep": 200,
+  "perlen": 20,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Zeugen",
+  "text": "Ein Zeuge erzählt vor Gericht, was er gesehen oder gehört hat. Er muss die Wahrheit sagen. Drei Zeugen erinnern sich oft an drei verschiedene Dinge, obwohl keiner lügt. Unser Gedächtnis ist keine Kamera."
+ },
+ "bildLoesung": "buecher/alice/bilder/aw06_02b_alle-niesen.svg"
+}

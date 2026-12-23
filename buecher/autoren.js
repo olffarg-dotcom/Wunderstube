@@ -108,6 +108,16 @@ window.AUTOREN = {
       'Er ließ sich ein eigenes Segelschiff bauen, die Snark, und fuhr damit durch die Südsee.'
     ]
   },
+  carroll: {
+    name: 'Lewis Carroll', leben: '1832 in Daresbury (England) – 1898 in Guildford',
+    punkte: [
+      'Er hieß eigentlich Charles Lutwidge Dodgson und unterrichtete in Oxford Mathematik.',
+      'Die Geschichte von Alice erfand er 1862 auf einer Bootsfahrt für drei Schwestern. Eine von ihnen hieß Alice.',
+      '„Alice im Wunderland“ erschien 1865. Sechs Jahre später folgte „Alice hinter den Spiegeln“.',
+      'Er war einer der besten Fotografen seiner Zeit.',
+      'Er liebte Rätsel und erfand selbst viele, auch Wortspiele, bei denen man Buchstabe für Buchstabe ein Wort in ein anderes verwandelt.'
+    ]
+  },
   bronte: {
     name: 'Charlotte Brontë', leben: '1816 in Thornton (England) – 1855 in Haworth',
     punkte: [

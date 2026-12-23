@@ -1,0 +1,104 @@
+{
+ "id": "aw05_l03",
+ "kapitel": 5,
+ "kapitelTitel": "Schule unter Wasser",
+ "level": 3,
+ "titel": "Vervielfraßen und Stehlen",
+ "buch": "Alice im Wunderland (Lewis Carroll)",
+ "bild": "buecher/alice/bilder/aw05_03_vervielfrassen-und-stehlen.svg",
+ "szene": "„Ich hatte nur die normalen Fächer“, sagt die Falsche Schildkröte. „Zuerst Legen und Treiben. Dann Rechnen: Zusehen, Abziehen, Vervielfraßen und Stehlen.“ „Was ist denn Vervielfraßen?“, fragt Alice. „Weißt du, was Verhungern ist? Na also!“, sagt der Greif. „Außerdem hatten wir Seeographie“, erzählt die Schildkröte. „Und bei einem alten Barsch lernte man Zebräisch und Greifisch.“ „Wie viele wart ihr in der Klasse?“ „Am ersten Tag zehn, am nächsten neun, und so weiter. Ein Lehrer leert ja die Klasse! Darum heißt er so.“ „Dann hatten am elften Tag alle frei?“ „Natürlich!“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Welches Fach ist hier gemeint? Sortiere die Fächer der Meeresschule.",
+   "tafeln": [
+    {
+     "id": "t1",
+     "name": "Rechnen"
+    },
+    {
+     "id": "t2",
+     "name": "Sprachen"
+    },
+    {
+     "id": "t3",
+     "name": "Erdkunde"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Vervielfraßen",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Stehlen",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Zusehen",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Zebräisch",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Greifisch",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Seeographie",
+     "passt": [
+      {
+       "tafel": "t3",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Sprich die Wörter laut. Zusehen klingt fast wie zusammenzählen, Zebräisch wie Hebräisch."
+   ],
+   "notiz": "»Das war ein alter Barsch, ja, das war er«, sagt der Greif über seinen Lehrer. Der Lehrer ist wirklich ein Fisch, und zugleich ist er barsch, also unfreundlich. So spielt die Übersetzerin mit den Wörtern."
+  }
+ ],
+ "aufloesung": "„Und was passierte am zwölften Tag?“, wollte Alice wissen. Zehn, neun, acht, sieben … Am elften Tag war kein Schüler mehr übrig. Und am zwölften? Darauf wusste niemand eine Antwort. „Genug von der Schule!“, sagte der Greif schnell. „Erzähl ihr lieber von den Spielen!“ Beide seufzten tief. So schön war die Schulzeit gewesen.",
+ "belohnung": {
+  "ep": 180,
+  "perlen": 18,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Wortspiele übersetzen",
+  "text": "Antonie Zimmermann übersetzte das Buch schon 1869, vier Jahre nach dem Original. Wortspiele kann man nicht wörtlich übersetzen. Sie musste neue erfinden. Im Englischen heißt Rechnen hier „Ehrgeiz, Zerstreuung, Verhässlichung und Verspottung“."
+ },
+ "bildLoesung": "buecher/alice/bilder/aw05_03b_seufzend-am-strand.svg"
+}

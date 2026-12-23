@@ -1,0 +1,73 @@
+{
+ "id": "aw06_l01",
+ "kapitel": 6,
+ "kapitelTitel": "Wer hat die Kuchen gestohlen?",
+ "level": 1,
+ "titel": "Ruhe im Saal!",
+ "buch": "Alice im Wunderland (Lewis Carroll)",
+ "bild": "buecher/alice/bilder/aw06_01_ruhe-im-saal.svg",
+ "szene": "Der ganze Hof ist versammelt. Der König sitzt auf dem Thron und ist heute der Richter. Darum trägt er eine große Perücke, und obendrauf die Krone. Neben ihm steht das weiße Kaninchen mit einer Trompete. Vor ihm steht der Herzbube in Ketten. Hat er die Kuchen der Königin gestohlen? Die Kuchen stehen mitten im Saal auf einem Tisch. Alice bekommt richtig Hunger. Zwölf kleine Tiere sollen entscheiden, ob er schuldig ist. Das sind die Geschworenen. Eifrig schreiben sie auf ihre Schiefertafeln. Sie schreiben ihre eigenen Namen auf, damit sie sie nicht vergessen!",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Sieh dich im Gerichtssaal um. Finde fünf Dinge.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "Krone auf der Perücke",
+     "x": 26,
+     "y": 24,
+     "r": 11
+    },
+    {
+     "id": "z2",
+     "name": "Trompete",
+     "x": 72,
+     "y": 30,
+     "r": 11
+    },
+    {
+     "id": "z3",
+     "name": "Schüssel mit Kuchen",
+     "x": 47,
+     "y": 50,
+     "r": 11
+    },
+    {
+     "id": "z4",
+     "name": "Schiefertafel",
+     "x": 25,
+     "y": 74,
+     "r": 11
+    },
+    {
+     "id": "z5",
+     "name": "Kette",
+     "x": 74,
+     "y": 76,
+     "r": 11
+    }
+   ],
+   "stoerer": [],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Hier ist nichts Gesuchtes.",
+   "tipps": [
+    "† Zwei Dinge gehören zum König und zum Kaninchen. Eines trägt der Herzbube."
+   ],
+   "notiz": "Das Kaninchen liest die Anklage vor: »Coeur-Königin, sie buk Kuchen«. Coeur ist Französisch und heißt Herz. »Gebt euer Urteil ab!«, sagt der König sofort. »Noch nicht, noch nicht!«, ruft das Kaninchen."
+  }
+ ],
+ "aufloesung": "„So dumme Dinger!“, sagte Alice laut. Sofort schrieben alle zwölf „dumme Dinger“ auf ihre Tafeln. Ein Geschworener hatte einen Griffel, der quietschte. Es war Wabbel, die Eidechse! Alice nahm ihm den Griffel heimlich weg. Von da an schrieb er mit dem Finger. Das half wenig, denn man sah nichts davon.",
+ "belohnung": {
+  "ep": 200,
+  "perlen": 20,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Geschworene",
+  "text": "In England entscheiden bei schweren Verbrechen zwölf ganz normale Bürger, ob jemand schuldig ist. Sie heißen Geschworene. In Deutschland sitzen in vielen Verfahren Schöffen neben den Richtern. Auch das sind Bürger ohne Jurastudium."
+ },
+ "bildLoesung": "buecher/alice/bilder/aw06_01b_der-griffel-quietscht.svg"
+}

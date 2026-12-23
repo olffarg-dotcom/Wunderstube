@@ -1,0 +1,85 @@
+{
+ "id": "aw03_l04",
+ "kapitel": 3,
+ "kapitelTitel": "Ein Grinsen ohne Katze",
+ "level": 4,
+ "titel": "Die Grinse-Katze",
+ "buch": "Alice im Wunderland (Lewis Carroll)",
+ "bild": "buecher/alice/bilder/aw03_04_die-grinse-katze.svg",
+ "szene": "Die Katze sitzt auf einem Ast und grinst. „Grinse-Miez, welchen Weg soll ich nehmen?“, fragt Alice. „Wohin willst du denn?“ „Das ist mir egal.“ „Dann ist auch egal, welchen Weg du nimmst“, sagt die Katze. Mit der rechten Pfote zeigt sie: „Dort wohnt ein Hutmacher.“ Mit der anderen: „Und dort ein Faselhase. Beide sind verrückt. Hier sind alle verrückt. Ich auch und du auch!“ „Woher weißt du das?“ „Sonst wärst du nicht hier.“ Dann verschwindet sie, ganz langsam. Zuerst die Schwanzspitze, zuletzt das Grinsen.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was hat die Katze erklärt?",
+   "frage": "Wann ist es egal, welchen Weg man nimmt?",
+   "optionen": [
+    {
+     "text": "wenn man kein Ziel hat",
+     "richtig": true
+    },
+    {
+     "text": "wenn es dunkel ist"
+    },
+    {
+     "text": "wenn man rennt"
+    }
+   ],
+   "tipps": [
+    "† Alice weiß nicht, wohin sie will."
+   ],
+   "notiz": "Die Katze beweist, dass sie verrückt ist: »Ich hingegen knurre, wenn ich mich freue, und wedle mit dem Schwanze, wenn ich ärgerlich bin.« Bei einem Hund ist es ja genau umgekehrt."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was hat die Katze erklärt?",
+   "frage": "Wer wohnt in der Nähe?",
+   "optionen": [
+    {
+     "text": "Hutmacher und Faselhase",
+     "richtig": true
+    },
+    {
+     "text": "Raupe und Taube"
+    },
+    {
+     "text": "König und Königin"
+    }
+   ],
+   "tipps": [
+    "† Die Katze zeigt mit beiden Pfoten."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was hat die Katze erklärt?",
+   "frage": "Was bleibt am längsten sichtbar?",
+   "optionen": [
+    {
+     "text": "das Grinsen",
+     "richtig": true
+    },
+    {
+     "text": "der Schwanz"
+    },
+    {
+     "text": "die Ohren"
+    }
+   ],
+   "tipps": [
+    "† Das ist das Seltsamste daran."
+   ]
+  }
+ ],
+ "aufloesung": "„Eine Katze ohne Grinsen habe ich schon oft gesehen“, dachte Alice. „Aber ein Grinsen ohne Katze? Das ist das Merkwürdigste, was ich je erlebt habe!“ Dann ging sie zum Haus des Faselhasen. Man konnte es nicht verwechseln: Die Schornsteine sahen aus wie Ohren, und das Dach war mit Fell gedeckt.",
+ "belohnung": {
+  "ep": 140,
+  "perlen": 14,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Grinsen wie eine Katze",
+  "text": "In England sagte man schon vor Carroll: „Er grinst wie eine Katze aus Cheshire.“ Cheshire ist die Gegend, in der Carroll geboren wurde. Woher der Spruch kommt, weiß niemand genau."
+ },
+ "bildLoesung": "buecher/alice/bilder/aw03_04b_ein-grinsen-ohne-katze.svg"
+}
