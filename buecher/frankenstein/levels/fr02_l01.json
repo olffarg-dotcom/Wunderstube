@@ -1,0 +1,104 @@
+{
+ "id": "fr02_l01",
+ "kapitel": 2,
+ "kapitelTitel": "Viktors Geheimnis",
+ "level": 1,
+ "titel": "Kindheit am Genfer See",
+ "buch": "Frankenstein (Mary Shelley)",
+ "bild": "buecher/frankenstein/bilder/fr02_01_kindheit-am-genfer-see.svg",
+ "szene": "Viktor erzählt. Ich bin in Genf in der Schweiz aufgewachsen, zwischen hohen Bergen und einem blauen See. Kein Kind hatte es schöner als ich! Als ich klein war, brachte meine Mutter ein Mädchen mit nach Hause, das keine Eltern mehr hatte. Elizabeth! Sie war hell und fröhlich wie die Sonne und liebte Gedichte. Mein bester Freund hieß Henry Clerval. Er dachte sich Ritterstücke aus, und wir mussten alle mitspielen. Und ich? Ich wollte wissen, wie alles funktioniert. Die ganze Welt war für mich ein Geheimnis.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Wer liebt was? Ordne zu.",
+   "tafeln": [
+    {
+     "id": "t1",
+     "name": "Elizabeth"
+    },
+    {
+     "id": "t2",
+     "name": "Henry Clerval"
+    },
+    {
+     "id": "t3",
+     "name": "Viktor"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Liebt Gedichte",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Kam als Waisenkind in die Familie",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Spielt Ritterstücke",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Ist Viktors bester Freund",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Will wissen, wie alles funktioniert",
+     "passt": [
+      {
+       "tafel": "t3",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Sucht Geheimnisse",
+     "passt": [
+      {
+       "tafel": "t3",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Henry denkt sich Geschichten aus. Viktor stellt Fragen."
+   ],
+   "notiz": "»Die Welt war für mich ein Geheimnis, das ich zu enträtseln begehrte«, sagt Viktor. Das ist etwas Gutes, denn so fangen alle Forscher an. Es kommt nur darauf an, was man daraus macht."
+  }
+ ],
+ "aufloesung": "Später bekam ich noch kleine Brüder. Der jüngste hieß William, mit lachenden blauen Augen. Unser Vater war gütig, und niemand befahl uns etwas mit Strenge. Ich hatte alles, was man zum Glücklichsein braucht. Warum reichte mir das nicht? Das habe ich mich später oft gefragt.",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 12,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Der Genfer See",
+  "text": "Er liegt zwischen der Schweiz und Frankreich. Hier hatte Mary Shelley 1816 die Idee zu diesem Buch, mit nur achtzehn Jahren! Es regnete wochenlang, und die Freunde wetteten: Wer schreibt die beste Gruselgeschichte?"
+ },
+ "bildLoesung": "buecher/frankenstein/bilder/fr02_01b_elizabeth-kommt.svg"
+}

@@ -1,0 +1,171 @@
+{
+ "id": "fr04_l04",
+ "kapitel": 4,
+ "kapitelTitel": "Das Geschöpf erzählt",
+ "level": 4,
+ "titel": "Das Loch in der Wand",
+ "buch": "Frankenstein (Mary Shelley)",
+ "bild": "buecher/frankenstein/bilder/fr04_04_das-loch-in-der-wand.svg",
+ "szene": "Das Geschöpf erzählt. In der Wand meines Stalls war eine kleine Ritze. Ich schaute hindurch. Drüben wohnten drei Menschen. Ein alter Mann mit silbernem Haar machte wunderbare Töne mit einem Kasten aus Holz. Ein junges Mädchen hörte zu und weinte ein bisschen. Er hob sie auf und lächelte so lieb, dass mir ganz seltsam wurde. Dann kam ein junger Mann mit Holz auf den Schultern. Der alte Mann konnte nicht sehen. Und oft gaben die beiden Jungen ihm ihr Essen und sagten, sie hätten keinen Hunger. Da wollte ich helfen!",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Wie wird das Geschöpf zum heimlichen Helfer?",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Es schaut durch die Ritze"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Es sieht, dass sie arm sind"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Es nimmt kein Essen mehr von ihnen"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Nachts leiht es sich die Axt"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Es sammelt Holz im Wald"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Am Morgen liegt ein großer Stapel vor der Tür"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Erst sehen, dann verstehen, dann helfen."
+   ],
+   "notiz": "Felix staunt jeden Tag, dass sein Holz »von einer unsichtbaren Hand« aufgefüllt wird. Die Familie spricht von einem guten Geist. Wie gern hätte das Geschöpf gerufen: „Das bin ich!“"
+  },
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Wer ist wer in dem kleinen Haus?",
+   "tafeln": [
+    {
+     "id": "t1",
+     "name": "Der Vater De Lacey"
+    },
+    {
+     "id": "t2",
+     "name": "Agatha"
+    },
+    {
+     "id": "t3",
+     "name": "Felix"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Ist blind",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Spielt Gitarre",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Ist seine Tochter",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Arbeitet im Haus",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Ist sein Sohn",
+     "passt": [
+      {
+       "tafel": "t3",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Holt Holz aus dem Wald",
+     "passt": [
+      {
+       "tafel": "t3",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Der alte Mann ist blind und macht Musik."
+   ]
+  }
+ ],
+ "aufloesung": "Am Morgen öffnete Agatha die Tür und rief ganz laut vor Staunen. Felix kam gelaufen. So viel Holz! An diesem Tag musste er nicht in den Wald. Er reparierte das Dach und grub den Garten um. Und ich saß in meinem dunklen Stall und freute mich. Es war der schönste Morgen meines Lebens.",
+ "belohnung": {
+  "ep": 220,
+  "perlen": 22,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Heimlich helfen",
+  "text": "Forscher haben gemessen: Wer anderen hilft, fühlt sich danach selbst besser. Das klappt sogar, wenn es keiner merkt. Probier es aus: Räum etwas weg oder leg jemandem einen netten Zettel hin."
+ },
+ "bildLoesung": "buecher/frankenstein/bilder/fr04_04b_holz-vor-der-tuer.svg"
+}

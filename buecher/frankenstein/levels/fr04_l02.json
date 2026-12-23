@@ -1,0 +1,46 @@
+{
+ "id": "fr04_l02",
+ "kapitel": 4,
+ "kapitelTitel": "Das Geschöpf erzählt",
+ "level": 2,
+ "titel": "Die ersten Tage",
+ "buch": "Frankenstein (Mary Shelley)",
+ "bild": "buecher/frankenstein/bilder/fr04_02_die-ersten-tage.svg",
+ "szene": "Das Geschöpf erzählt. Ich weiß kaum noch, wie alles anfing. Licht, Lärm und Gerüche, alles auf einmal! Ich fror und wusste nicht, was Frieren ist. Ich lief in den Wald und setzte mich hin und weinte. Da stieg ein sanftes, rundes Licht zwischen den Bäumen auf. Der Mond! Ich staunte. Am Morgen sangen kleine Tiere mit Flügeln. Ich wollte auch so singen, aber meine Stimme machte mir selbst Angst. Dann fand ich etwas Warmes, Helles. Feuer! Ich freute mich so, dass ich hineinfasste. Aua!",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "abfolge",
+   "aufgabe": "Was entdeckt das Geschöpf nacheinander?",
+   "bewegungen": [
+    "Kälte",
+    "Mond",
+    "Vögel",
+    "Feuer",
+    "Schmerz"
+   ],
+   "runden": [
+    3,
+    4,
+    5
+   ],
+   "anzeigeMs": 1600,
+   "tipps": [
+    "† Erst wird es warm, dann tut es weh."
+   ],
+   "wort": "Entdeckungen",
+   "notiz": "Als es brennt, denkt das Geschöpf: »Wie seltsam, dachte ich, dass dieselbe Ursache so entgegengesetzte Wirkungen hervorbringt!« Ohne Lehrer, ohne Eltern findet es heraus, wie die Welt funktioniert."
+  }
+ ],
+ "aufloesung": "Wie konnte etwas Schönes so wehtun? Ich setzte mich hin und schaute genau zu. Das Feuer fraß Holz! Nasse Äste brannten nicht, trockene schon. Bald wusste ich, wie man es am Leben hält. Nachts war es mein Licht. Ich legte Nüsse in die Glut, und sie schmeckten viel besser. Alles lernte ich allein.",
+ "belohnung": {
+  "ep": 160,
+  "perlen": 16,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Feuer braucht drei Dinge",
+  "text": "Etwas Brennbares, Luft und genug Hitze. Fehlt eins davon, geht es aus. Nasses Holz brennt schlecht, weil die Hitze erst das Wasser verdampfen muss. Feuer machen nur mit Erwachsenen!"
+ },
+ "bildLoesung": "buecher/frankenstein/bilder/fr04_02b_das-erste-feuer.svg"
+}

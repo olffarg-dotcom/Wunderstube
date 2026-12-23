@@ -1,0 +1,100 @@
+{
+ "id": "fr03_l02",
+ "kapitel": 3,
+ "kapitelTitel": "Blitze über dem See",
+ "level": 2,
+ "titel": "Ein Brief von Elizabeth",
+ "buch": "Frankenstein (Mary Shelley)",
+ "bild": "buecher/frankenstein/bilder/fr03_02_ein-brief-von-elizabeth.svg",
+ "szene": "Viktor erzählt. Im Frühling ging es mir endlich besser. Henry legte einen Brief auf meine Decke. „Lieber Viktor“, schrieb Elizabeth, „schreib uns doch! Ein einziges Wort von dir genügt. Der kleine William ist so groß geworden! Er hat lachende blaue Augen und zwei Grübchen, wenn er lächelt. Und erinnerst du dich an Justine? Sie wohnt wieder bei uns und hilft im Haus. Sie ist so klug und sanft. Manchmal schaut sie genau wie deine liebe Mutter.“ Ich weinte vor Glück und schrieb sofort zurück.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Wer ist wer in Viktors Familie?",
+   "tafeln": [
+    {
+     "id": "t1",
+     "name": "William"
+    },
+    {
+     "id": "t2",
+     "name": "Justine"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Hat blaue Augen",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Hat zwei Grübchen",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Ist der Kleinste",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Hilft im Haus",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Ist sanft und klug",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Erinnert an die Mutter",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Der Kleinste hat Grübchen. Justine arbeitet im Haus."
+   ],
+   "notiz": "Elizabeth schreibt von »dem kleinen Liebling William«. Sie beschreibt alles ganz genau, damit Viktor sich wieder wie zu Hause fühlt. Merk dir auch Justine. Sie wird bald unsere Hilfe brauchen."
+  }
+ ],
+ "aufloesung": "Im nächsten Frühling wanderten Henry und ich zwei Wochen durch das Land. Ich atmete frische Luft. Ich hörte wieder Vögel und sah Blumen! Henry erzählte Geschichten und brachte mich zum Lachen. Das schreckliche Jahr war fast vergessen. Als wir zurückkamen, tanzten die Bauern auf der Wiese. Zu Hause lag ein Brief von meinem Vater.",
+ "belohnung": {
+  "ep": 140,
+  "perlen": 14,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Briefe früher",
+  "text": "Von Genf nach Ingolstadt war ein Brief viele Tage unterwegs, mit Reitern und Postkutschen. Bezahlt hat oft nicht der Absender, sondern der Empfänger. Briefmarken gibt es erst seit 1840."
+ },
+ "bildLoesung": "buecher/frankenstein/bilder/fr03_02b_der-kleine-william.svg"
+}

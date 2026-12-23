@@ -1,0 +1,107 @@
+{
+ "id": "fr08_l02",
+ "kapitel": 8,
+ "kapitelTitel": "Bis ans Ende der Welt",
+ "level": 2,
+ "titel": "Die Verfolgung",
+ "buch": "Frankenstein (Mary Shelley)",
+ "bild": "buecher/frankenstein/bilder/fr08_02_die-verfolgung.svg",
+ "szene": "Viktor erzählt. An den Gräbern meiner Familie schwor ich, ihn zu finden. Da lachte jemand in der Dunkelheit: „Ich bin zufrieden! Du willst also weiterleben!“ Ich rannte ihm nach. Und so begann eine lange Jagd. Die Rhone hinunter bis ans blaue Mittelmeer. Mit dem Schiff zum Schwarzen Meer. Durch die wilden Steppen und durch ganz Russland. Manchmal ließ er mir Zeichen da, in Bäume und Steine geritzt: „Folge mir! Ich gehe ins ewige Eis!“ Einmal legte er mir sogar etwas zu essen hin.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Folge der Spur quer durch die Welt nach Norden.",
+   "breite": 7,
+   "hoehe": 10,
+   "wegpunkte": [
+    {
+     "x": 0,
+     "y": 9,
+     "name": "Genf"
+    },
+    {
+     "x": 3,
+     "y": 8,
+     "name": "Mittelmeer"
+    },
+    {
+     "x": 6,
+     "y": 6,
+     "name": "Schwarzes Meer"
+    },
+    {
+     "x": 3,
+     "y": 4,
+     "name": "Steppe"
+    },
+    {
+     "x": 1,
+     "y": 2,
+     "name": "Russland"
+    },
+    {
+     "x": 5,
+     "y": 0,
+     "name": "Eismeer"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 3,
+     "y": 7,
+     "kurz": "H",
+     "name": "Hohes Gebirge†"
+    },
+    {
+     "x": 3,
+     "y": 6,
+     "kurz": "H",
+     "name": "Hohes Gebirge†"
+    },
+    {
+     "x": 4,
+     "y": 6,
+     "kurz": "H",
+     "name": "Hohes Gebirge†"
+    },
+    {
+     "x": 2,
+     "y": 1,
+     "kurz": "S",
+     "name": "Schneesturm†"
+    },
+    {
+     "x": 3,
+     "y": 1,
+     "kurz": "S",
+     "name": "Schneesturm†"
+    },
+    {
+     "x": 3,
+     "y": 2,
+     "kurz": "S",
+     "name": "Schneesturm†"
+    }
+   ],
+   "zuglimitPuffer": 3,
+   "rasterHinweis": "† Lage frei gezeichnet",
+   "tipps": [
+    "† Um das Gebirge geht es rechts herum, am Schneesturm links vorbei."
+   ],
+   "minZuege": 24,
+   "notiz": "Auf einem Stein steht: »Folge mir; ich suche das ewige Eis des Nordens«. Seltsam: Das Geschöpf will gar nicht entkommen. Viktor ist der einzige Mensch, der noch an es denkt."
+  }
+ ],
+ "aufloesung": "Nachts träumte ich von allen, die ich liebte: von Elizabeth, von Henry, von William. Dann war ich glücklich. Am Tag lief ich weiter. Mit Hunden und Schlitten kam ich ihm immer näher. Nur noch ein Tag Vorsprung! Dann krachte das Eis. Das Meer riss uns auseinander. So habt ihr mich gefunden, Kapitän.",
+ "belohnung": {
+  "ep": 240,
+  "perlen": 24,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Schlittenhunde",
+  "text": "Huskys können tagelang laufen und schlafen sogar im Schnee. Ihr dichtes Fell hält sie bei vierzig Grad unter null warm. Menschen im hohen Norden reisen seit Tausenden von Jahren mit ihnen."
+ },
+ "bildLoesung": "buecher/frankenstein/bilder/fr08_02b_zeichen-im-stein.svg"
+}

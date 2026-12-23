@@ -1,0 +1,90 @@
+{
+ "id": "fr08_l03",
+ "kapitel": 8,
+ "kapitelTitel": "Bis ans Ende der Welt",
+ "level": 3,
+ "titel": "Umkehren oder weiterfahren?",
+ "buch": "Frankenstein (Mary Shelley)",
+ "bild": "buecher/frankenstein/bilder/fr08_03_umkehren-oder-weiterfahren.svg",
+ "szene": "Kapitän Walton schreibt. Liebe Margaret, nun kennst du Viktors Geschichte. Wir sind wieder von Eis eingeschlossen. Einige meiner Männer sind schon gestorben. Heute kamen die Matrosen in meine Kajüte. „Wenn das Eis aufgeht, versprechen Sie uns, dass wir umkehren!“ Viktor richtete sich im Bett auf. „Seid Helden!“, rief er. „Kehrt nicht um!“ Alle schauten mich an. Mein großer Traum vom Nordpol! So nah! Aber da stehen Menschen, die mir vertrauen und die zu ihren Familien wollen.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "ueberzeugen",
+   "aufgabe": "Du bist der Kapitän. Entscheide klug!",
+   "gegenueber": "Die Matrosen",
+   "anzeige": "Die Matrosen†",
+   "stufen": [
+    "ängstlich†",
+    "erwartungsvoll†",
+    "erleichtert†"
+   ],
+   "reaktion": "† Sie drehen ihre Mützen in den Händen.",
+   "runden": [
+    {
+     "einwand": "Wir haben Frau und Kinder zu Hause!",
+     "karten": [
+      {
+       "text": "„Ich weiß. Euer Leben ist wichtiger als mein Ruhm.“",
+       "richtig": true
+      },
+      {
+       "text": "† „Das hättet ihr vorher wissen müssen.“"
+      },
+      {
+       "text": "† „Meins ist größer.“"
+      }
+     ],
+     "antwort": "† Das hätte Viktor früher auch gebraucht."
+    },
+    {
+     "einwand": "Halten Sie uns für Feiglinge?",
+     "karten": [
+      {
+       "text": "„Nein. Es ist mutig, die Wahrheit zu sagen.“",
+       "richtig": true
+      },
+      {
+       "text": "† „Ein bisschen.“"
+      },
+      {
+       "text": "† „Ja, ihr seid welche.“"
+      }
+     ],
+     "antwort": "† Das vergessen sie dir nie."
+    },
+    {
+     "einwand": "Und Ihr Traum vom Pol?",
+     "karten": [
+      {
+       "text": "„Der tut mir leid. Aber wir fahren heim, sobald das Eis aufgeht.“",
+       "richtig": true
+      },
+      {
+       "text": "† „Ich fahre allein weiter.“"
+      },
+      {
+       "text": "† „Ich denke noch ein Jahr nach.“"
+      }
+     ],
+     "antwort": "† So kommen alle lebend nach Hause."
+    }
+   ],
+   "tipps": [
+    "† Denk an Viktors Geschichte: Wer zahlt für den Ruhm?"
+   ],
+   "notiz": "»Suchen Sie das Glück in der Ruhe und meiden Sie den Ehrgeiz«, sind fast seine letzten Worte. Dann zweifelt er doch wieder: Vielleicht gelingt einem anderen, was ihm nicht gelang. Ganz gelernt hat er es nicht."
+  }
+ ],
+ "aufloesung": "Zwei Tage später brach das Eis mit einem Donnern auf. Die Männer jubelten: „Wir fahren nach Hause!“ Ich war enttäuscht und schämte mich ein bisschen. Viktor drückte meine Hand. Er war sehr schwach. „Suchen Sie Ihr Glück in der Ruhe, Walton“, flüsterte er, „nicht im Ruhm.“ Dann schloss er still die Augen.",
+ "belohnung": {
+  "ep": 240,
+  "perlen": 24,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Zum Nordpol",
+  "text": "Erst im zwanzigsten Jahrhundert kamen Menschen bis zum Pol. Dort ist kein Land, nur Eis auf tiefem Meer. Das U-Boot „Nautilus“ tauchte 1958 unter dem Eis hindurch, benannt nach Jules Vernes Unterseeboot!"
+ },
+ "bildLoesung": "buecher/frankenstein/bilder/fr08_03b_das-schiff-faehrt-heim.svg"
+}

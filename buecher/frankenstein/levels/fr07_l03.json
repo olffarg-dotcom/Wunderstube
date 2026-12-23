@@ -1,0 +1,107 @@
+{
+ "id": "fr07_l03",
+ "kapitel": 7,
+ "kapitelTitel": "Das Versprechen",
+ "level": 3,
+ "titel": "Allein auf dem Meer",
+ "buch": "Frankenstein (Mary Shelley)",
+ "bild": "buecher/frankenstein/bilder/fr07_03_allein-auf-dem-meer.svg",
+ "szene": "Viktor erzählt. In der nächsten Nacht packte ich die Reste meiner Arbeit in einen Korb. Ich ruderte hinaus und versenkte alles im Meer. Mir wurde leichter. Es war so still, und ich war so müde. Ich legte mich im Boot hin, nur ganz kurz … Als ich aufwachte, stand die Sonne hoch. Nirgends Land! Der Wind trieb mich immer weiter hinaus. Ich hatte kein Wasser und keinen Kompass. Aus meinem Hemd machte ich ein zweites Segel. Da! Eine Linie am Horizont!",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Segle ohne Kompass bis zur fremden Küste.",
+   "breite": 7,
+   "hoehe": 10,
+   "wegpunkte": [
+    {
+     "x": 0,
+     "y": 0,
+     "name": "Boot auf dem Meer"
+    },
+    {
+     "x": 3,
+     "y": 1,
+     "name": "Hohe Welle†"
+    },
+    {
+     "x": 6,
+     "y": 3,
+     "name": "Günstiger Wind"
+    },
+    {
+     "x": 3,
+     "y": 5,
+     "name": "Möwenfels†"
+    },
+    {
+     "x": 1,
+     "y": 7,
+     "name": "Ruhige See"
+    },
+    {
+     "x": 5,
+     "y": 9,
+     "name": "Kleiner Hafen"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 3,
+     "y": 2,
+     "kurz": "S",
+     "name": "Sturm†"
+    },
+    {
+     "x": 3,
+     "y": 3,
+     "kurz": "S",
+     "name": "Sturm†"
+    },
+    {
+     "x": 4,
+     "y": 3,
+     "kurz": "S",
+     "name": "Sturm†"
+    },
+    {
+     "x": 2,
+     "y": 8,
+     "kurz": "K",
+     "name": "Klippen"
+    },
+    {
+     "x": 3,
+     "y": 8,
+     "kurz": "K",
+     "name": "Klippen"
+    },
+    {
+     "x": 3,
+     "y": 7,
+     "kurz": "K",
+     "name": "Klippen"
+    }
+   ],
+   "zuglimitPuffer": 3,
+   "rasterHinweis": "† Lage frei gezeichnet",
+   "tipps": [
+    "† Weiche dem Sturm rechts aus und den Klippen links."
+   ],
+   "minZuege": 24,
+   "notiz": "»Es ist die Sitte der Iren, Schurken zu hassen«, antwortet der Mann am Ufer. Warum sind alle so zornig? In der Nacht ist an diesem Strand etwas Schreckliches geschehen. Viktor ahnt es nicht."
+  }
+ ],
+ "aufloesung": "Ich weinte vor Freude, als ich einen Kirchturm sah. Aber am Ufer standen Leute und flüsterten. Keiner half mir. „Wie heißt dieser Ort?“, fragte ich. „Das erfahren Sie noch früh genug“, sagte einer böse. „Sie müssen zum Richter!“ Ich war in Irland gelandet. Und man hielt mich für einen Verbrecher.",
+ "belohnung": {
+  "ep": 220,
+  "perlen": 22,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Himmelsrichtungen ohne Kompass",
+  "text": "Die Sonne geht im Osten auf und im Westen unter. Mittags steht sie bei uns im Süden. Nachts zeigt der Polarstern nach Norden. So fanden Seeleute Tausende von Jahren ihren Weg."
+ },
+ "bildLoesung": "buecher/frankenstein/bilder/fr07_03b_fremde-am-ufer.svg"
+}

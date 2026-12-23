@@ -1,0 +1,48 @@
+{
+  "id": "frankenstein",
+  "gratisKapitel": [
+    1
+  ],
+  "levelQuelle": "buecher/frankenstein/levels",
+  "bilderOrdner": "buecher/frankenstein/bilder",
+  "weltkarte": false,
+  "kurztitel": "Frankenstein",
+  "titel": "Frankenstein",
+  "untertitel": "nach Mary Shelley",
+  "uebersetzung": "Aus dem englischen Original",
+  "autor": "Mary Shelley",
+  "autorId": "mshelley",
+  "jahr": "1818",
+  "raenge": [
+    [
+      0,
+      "Fragender",
+      "❓"
+    ],
+    [
+      1000,
+      "Forscher",
+      "🔬"
+    ],
+    [
+      3000,
+      "Zuhörer",
+      "👂"
+    ],
+    [
+      6000,
+      "Freund des Geschöpfs",
+      "🤝"
+    ]
+  ],
+  "quelleText": "„Frankenstein oder Der moderne Prometheus“ (1818, Fassung von 1831) von Mary Shelley. Spielfassung und Zitate sind für die Wunderstube direkt aus dem Englischen übertragen.",
+  "quellen": [
+    {
+      "titel": "Frankenstein; or, The Modern Prometheus",
+      "url": "https://www.gutenberg.org/ebooks/84"
+    }
+  ],
+  "klappentext": "Ein junger Forscher erschafft ein lebendiges Wesen und läuft vor ihm davon. Das Geschöpf ist riesig, klug und ganz allein. Es lernt sprechen, lesen und lieben. Aber alle sehen nur ein Ungeheuer. Hörst du ihm zu?",
+  "genre": "Klassiker · Zum Nachdenken",
+  "ausgabe": "Direkt aus dem Englischen"
+}

@@ -1,0 +1,73 @@
+{
+ "id": "fr02_l04",
+ "kapitel": 2,
+ "kapitelTitel": "Viktors Geheimnis",
+ "level": 4,
+ "titel": "Die Werkstatt unter dem Dach",
+ "buch": "Frankenstein (Mary Shelley)",
+ "bild": "buecher/frankenstein/bilder/fr02_04_die-werkstatt-unter-dem-dach.svg",
+ "szene": "Viktor erzählt. Was ist Leben? Diese Frage ließ mich nicht los. Eines Nachts ging mir plötzlich ein Licht auf. Ich wusste, wie man etwas Totes lebendig macht! Nur ich allein, auf der ganzen Welt! Ich richtete mir ganz oben im Haus eine Kammer ein, weit weg von allen. Dort baute ich ein Wesen, so groß wie ein Riese, weil die kleinen Teile so schwer zu machen waren. Ich aß kaum. Ich schlief kaum. Draußen blühte ein wunderschöner Sommer. Ich sah ihn nicht.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Sieh dich in der Werkstatt um. Finde fünf Dinge.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "Glaskolben†",
+     "x": 26,
+     "y": 24,
+     "r": 11
+    },
+    {
+     "id": "z2",
+     "name": "Fast abgebrannte Kerze",
+     "x": 72,
+     "y": 30,
+     "r": 11
+    },
+    {
+     "id": "z3",
+     "name": "Zeichnung†",
+     "x": 47,
+     "y": 50,
+     "r": 11
+    },
+    {
+     "id": "z4",
+     "name": "Dachfenster",
+     "x": 25,
+     "y": 74,
+     "r": 11
+    },
+    {
+     "id": "z5",
+     "name": "Ungeöffnete Briefe†",
+     "x": 74,
+     "y": 76,
+     "r": 11
+    }
+   ],
+   "stoerer": [],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Hier ist nichts Gesuchtes.",
+   "tipps": [
+    "† Die Briefe liegen unter den Büchern. Viktor hat sie vergessen."
+   ],
+   "notiz": "»Lernen Sie von mir«, warnt Viktor den Kapitän, »wie gefährlich der Erwerb von Wissen ist«. Er meint nicht das Lernen in der Schule. Er meint: etwas tun, ohne an die Folgen zu denken und ohne jemanden zu fragen."
+  }
+ ],
+ "aufloesung": "Mein Vater schrieb: „Wenn du nicht schreibst, vergisst du wohl auch deine anderen Pflichten.“ Er hatte recht. Aber ich dachte: Erst wird alles fertig! Dann schreibe ich! Ich erschrak vor jedem Blatt, das vom Baum fiel. Ich ging allen Menschen aus dem Weg, als hätte ich etwas Böses getan.",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 12,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Pausen machen klug",
+  "text": "Wer gar nicht schläft, macht mehr Fehler und wird krank. Im Schlaf sortiert das Gehirn, was es gelernt hat. Auch gute Forscher brauchen Freunde, frische Luft und jemanden, der fragt: „Ist das eine gute Idee?“"
+ },
+ "bildLoesung": "buecher/frankenstein/bilder/fr02_04b_sommer-vor-dem-fenster.svg"
+}

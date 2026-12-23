@@ -1,0 +1,46 @@
+{
+ "id": "fr01_l02",
+ "kapitel": 1,
+ "kapitelTitel": "Im ewigen Eis",
+ "level": 2,
+ "titel": "Der Riese auf dem Schlitten",
+ "buch": "Frankenstein (Mary Shelley)",
+ "bild": "buecher/frankenstein/bilder/fr01_02_der-riese-auf-dem-schlitten.svg",
+ "szene": "Kapitän Walton schreibt. Liebe Margaret, etwas sehr Seltsames ist geschehen. Seit gestern sind wir ganz von Eis eingeschlossen. Dazu kam dichter Nebel. Um zwei Uhr hob sich der Nebel. Rundherum nur weiße, zackige Eisfelder ohne Ende. Einige Männer stöhnten. Da sahen wir ihn! Ein Schlitten, von Hunden gezogen, fuhr weit draußen nach Norden. Darauf saß eine Gestalt wie ein Mensch, aber riesengroß! Durch die Fernrohre schauten wir ihr nach, bis sie verschwand. In der Nacht krachte es laut. Das Eis zerbrach.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "abfolge",
+   "aufgabe": "Was geschah an diesem Tag nacheinander?",
+   "bewegungen": [
+    "Eis",
+    "Nebel",
+    "Hundeschlitten",
+    "Fernrohr",
+    "Krachen"
+   ],
+   "runden": [
+    3,
+    4,
+    5
+   ],
+   "anzeigeMs": 1600,
+   "tipps": [
+    "† Zuerst waren wir eingeschlossen. Das Krachen kam in der Nacht."
+   ],
+   "wort": "Ereignisse",
+   "notiz": "Walton beschreibt »ein Wesen, das die Gestalt eines Menschen hatte, aber offenbar von riesenhafter Größe war«. Mehr weiß er nicht. Du wirst es noch von ganz nah kennenlernen, und es wird dich überraschen."
+  }
+ ],
+ "aufloesung": "Woher kam dieser Riese? Wir dachten doch, das nächste Land sei Hunderte Meilen weit weg! Folgen konnten wir ihm nicht, denn das Eis hielt uns fest. Am Morgen war es aufgebrochen, und wir waren frei. Ich ging an Deck. Alle Matrosen standen auf einer Seite und redeten mit jemandem unten im Wasser.",
+ "belohnung": {
+  "ep": 100,
+  "perlen": 10,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Eis auf dem Meer",
+  "text": "Im hohen Norden friert das Meer zu. Wind und Strömung schieben die Schollen übereinander, bis sie sich türmen. Früher blieben viele Schiffe darin stecken, manchmal einen ganzen Winter lang."
+ },
+ "bildLoesung": "buecher/frankenstein/bilder/fr01_02b_das-eis-bricht.svg"
+}

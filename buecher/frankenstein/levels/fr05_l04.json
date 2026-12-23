@@ -1,0 +1,85 @@
+{
+ "id": "fr05_l04",
+ "kapitel": 5,
+ "kapitelTitel": "Worte",
+ "level": 4,
+ "titel": "Das Bild im Wasser",
+ "buch": "Frankenstein (Mary Shelley)",
+ "bild": "buecher/frankenstein/bilder/fr05_04_das-bild-im-wasser.svg",
+ "szene": "Das Geschöpf erzählt. Neben dem Stall war ein klarer Teich. Als ich zum ersten Mal hineinschaute, sprang ich zurück. War das ich? Ich hatte so lange die schönen Gesichter meiner Freunde angeschaut. Nun sah ich gelbe Haut und wässrige Augen. Deshalb also schrien alle! Ich nahm mir vor, noch besser sprechen zu lernen. Vielleicht vergessen sie dann, wie ich aussehe. Dann hatte ich eine Idee. Der alte Vater ist blind! Er kann mich nicht sehen. Er kann mich nur hören.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was denkt das Geschöpf?",
+   "frage": "Warum erschrickt es am Teich?",
+   "optionen": [
+    {
+     "text": "Es sieht zum ersten Mal sich selbst.",
+     "richtig": true
+    },
+    {
+     "text": "Es sieht einen Fisch."
+    },
+    {
+     "text": "Das Wasser ist kalt."
+    }
+   ],
+   "tipps": [
+    "† Der Teich ist wie ein Spiegel."
+   ],
+   "notiz": "»Wie entsetzt war ich, als ich mich selbst in einem durchsichtigen Teich erblickte!«, erzählt das Geschöpf. Vorher wusste es gar nicht, wie es aussieht. Erst die Schreie der anderen haben ihm Angst vor sich selbst gemacht."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was denkt das Geschöpf?",
+   "frage": "Warum will es gut sprechen können?",
+   "optionen": [
+    {
+     "text": "Damit man ihm zuhört.",
+     "richtig": true
+    },
+    {
+     "text": "Um zu singen."
+    },
+    {
+     "text": "Um zu befehlen."
+    }
+   ],
+   "tipps": [
+    "† Es will nicht nach dem Aussehen beurteilt werden."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was denkt das Geschöpf?",
+   "frage": "Wer soll es zuerst kennenlernen?",
+   "optionen": [
+    {
+     "text": "der blinde Vater",
+     "richtig": true
+    },
+    {
+     "text": "Felix"
+    },
+    {
+     "text": "Safie"
+    }
+   ],
+   "tipps": [
+    "† Er kann nur auf die Stimme achten."
+   ]
+  }
+ ],
+ "aufloesung": "Ich übte monatelang. „Guten Tag. Ich bin ein Reisender.“ Meine Stimme war rau, aber nicht böse. Ich wartete auf den richtigen Moment. Es wurde wieder Herbst, die Blätter wurden rot. Ich hatte solche Angst! An diesem einen Tag hing alles. Entweder bekam ich Freunde, oder ich blieb für immer allein.",
+ "belohnung": {
+  "ep": 180,
+  "perlen": 18,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Sich im Spiegel erkennen",
+  "text": "Kinder erkennen sich mit ungefähr anderthalb Jahren. Auch Menschenaffen, Delfine und Elstern schaffen das. Forscher malen ihnen einen Punkt auf: Wer ihn am eigenen Körper sucht, hat sich erkannt."
+ },
+ "bildLoesung": "buecher/frankenstein/bilder/fr05_04b_es-uebt.svg"
+}

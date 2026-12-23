@@ -1,0 +1,152 @@
+{
+ "id": "fr02_l05",
+ "kapitel": 2,
+ "kapitelTitel": "Viktors Geheimnis",
+ "level": 5,
+ "titel": "Eine Nacht im November",
+ "buch": "Frankenstein (Mary Shelley)",
+ "bild": "buecher/frankenstein/bilder/fr02_05_eine-nacht-im-november.svg",
+ "szene": "Viktor erzählt. Es war eine trübe Nacht im November. Um ein Uhr klopfte der Regen ans Fenster. Meine Kerze war fast heruntergebrannt. Da öffnete das Geschöpf ein gelbes Auge! Es atmete tief. Seine Arme zuckten. Es lebte! Ich hatte schöne Teile ausgesucht: langes schwarzes Haar, weiße Zähne. Aber zusammen sah alles furchtbar aus. Statt Freude spürte ich nur Schrecken. Ich rannte weg! Später stand das Geschöpf an meinem Bett. Es zog den Vorhang zur Seite und schaute mich an. Es wollte etwas sagen. Es lächelte. Es streckte die Hand aus.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Ordne diese Nacht.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Regen klopft ans Fenster"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Das gelbe Auge öffnet sich"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Das Geschöpf atmet"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Viktor rennt weg"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Das Geschöpf steht am Bett"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Es streckt die Hand aus"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Zuerst lebt es, dann läuft Viktor davon."
+   ],
+   "notiz": "»Es war in einer trüben Nacht im November«, so beginnt das berühmteste Kapitel. Frankenstein heißt übrigens der Forscher! Sein Geschöpf hat im ganzen Buch keinen Namen. Niemand hat ihm je einen gegeben."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Denk nach! Was hat Viktor falsch gemacht?",
+   "frage": "Was wollte das Geschöpf wohl am Bett?",
+   "optionen": [
+    {
+     "text": "Es suchte Hilfe.",
+     "richtig": true
+    },
+    {
+     "text": "Es wollte Geld."
+    },
+    {
+     "text": "Es war müde."
+    }
+   ],
+   "tipps": [
+    "† Es lächelte und streckte die Hand aus."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Denk nach! Was hat Viktor falsch gemacht?",
+   "frage": "Was tat Viktor?",
+   "optionen": [
+    {
+     "text": "Er lief davon.",
+     "richtig": true
+    },
+    {
+     "text": "Er begrüßte es."
+    },
+    {
+     "text": "Er gab ihm zu essen."
+    }
+   ],
+   "tipps": [
+    "† Schon zum zweiten Mal."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Denk nach! Was hat Viktor falsch gemacht?",
+   "frage": "Was hätte es gebraucht?",
+   "optionen": [
+    {
+     "text": "jemanden, der sich kümmert",
+     "richtig": true
+    },
+    {
+     "text": "ein Schloss"
+    },
+    {
+     "text": "eine Leiter"
+    }
+   ],
+   "tipps": [
+    "† Es ist gerade erst auf die Welt gekommen."
+   ]
+  }
+ ],
+ "aufloesung": "Ich lief die Treppe hinunter und verbrachte die Nacht im Hof. Bei jedem Geräusch zuckte ich zusammen. Fast zwei Jahre hatte ich gearbeitet, und nun war der schöne Traum vorbei. Ich dachte nur an mich und meinen Schrecken. An das Geschöpf, das ganz allein da oben stand, dachte ich nicht.",
+ "belohnung": {
+  "ep": 180,
+  "perlen": 18,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Verantwortung",
+  "text": "Wer etwas Neues schafft, muss sich auch darum kümmern. Das gilt für ein Haustier, für eine Erfindung und für kluge Computer. Forscher fragen deshalb heute vorher: Wem kann es schaden? Wer passt darauf auf?"
+ },
+ "bildLoesung": "buecher/frankenstein/bilder/fr02_05b_eine-ausgestreckte-hand.svg"
+}

@@ -1,0 +1,46 @@
+{
+ "id": "fr05_l01",
+ "kapitel": 5,
+ "kapitelTitel": "Worte",
+ "level": 1,
+ "titel": "Die ersten Wörter",
+ "buch": "Frankenstein (Mary Shelley)",
+ "bild": "buecher/frankenstein/bilder/fr05_01_die-ersten-woerter.svg",
+ "szene": "Das Geschöpf erzählt. Die Menschen machten Töne mit dem Mund, und dann lachten sie oder wurden traurig. Das wollte ich auch können! Ich horchte Tag für Tag an der Wand. Die Töne waren schnell und schwer. Aber dann verstand ich: Jedes Ding hat seinen eigenen Ton! Feuer. Milch. Brot. Holz. Ich flüsterte sie im Dunkeln nach. Bald kannte ich auch ihre Namen. Der alte Mann hieß „Vater“. Das Mädchen hieß „Schwester“ oder „Agatha“. Der junge Mann hieß „Felix“.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "abfolge",
+   "aufgabe": "Lerne die Wörter so, wie das Geschöpf sie lernt.",
+   "bewegungen": [
+    "Feuer",
+    "Milch",
+    "Brot",
+    "Holz",
+    "Vater"
+   ],
+   "runden": [
+    3,
+    4,
+    5
+   ],
+   "anzeigeMs": 1600,
+   "tipps": [
+    "† Zuerst lernt es Dinge, dann Namen."
+   ],
+   "wort": "Wörter",
+   "notiz": "»Feuer, Milch, Brot und Holz« sind seine ersten Wörter. Dann merkt es noch etwas: Felix schaut auf Papier und macht dabei dieselben Töne wie beim Sprechen. Er liest vor! Das will es auch lernen."
+  }
+ ],
+ "aufloesung": "Andere Wörter waren schwerer: gut, liebste, unglücklich. Die kann man nicht anfassen. Ich brauchte den ganzen Winter dafür. Wenn die drei traurig waren, war ich auch traurig. Wenn sie sich freuten, freute ich mich mit. Ich nannte sie meine Freunde. Sie wussten nicht einmal, dass es mich gab.",
+ "belohnung": {
+  "ep": 180,
+  "perlen": 18,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Sprechen lernen",
+  "text": "Babys hören erst viele Monate lang zu, bevor sie ihr erstes Wort sagen. Mit zwei Jahren kennen sie oft schon zweihundert Wörter. Eine neue Sprache lernt man am besten genauso: viel hören und nachsprechen."
+ },
+ "bildLoesung": "buecher/frankenstein/bilder/fr05_01b_brot-und-milch.svg"
+}

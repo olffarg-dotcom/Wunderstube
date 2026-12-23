@@ -1,0 +1,85 @@
+{
+ "id": "fr05_l02",
+ "kapitel": 5,
+ "kapitelTitel": "Worte",
+ "level": 2,
+ "titel": "Safie kommt",
+ "buch": "Frankenstein (Mary Shelley)",
+ "bild": "buecher/frankenstein/bilder/fr05_02_safie-kommt.svg",
+ "szene": "Das Geschöpf erzählt. Es wurde Frühling. Felix war immer noch traurig. Da klopfte es. Eine Dame auf einem Pferd! Sie hob ihren Schleier. Sie hatte schwarzes Haar und sanfte dunkle Augen. Felix leuchtete vor Freude. „Safie!“ Sie kam aus der Türkei und war den weiten Weg gereist, nur um ihn zu finden. Aber sie sprach eine ganz andere Sprache. Also fing Felix an, sie zu unterrichten, Wort für Wort. Und hinter der Wand saß noch ein Schüler!",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was für ein Glück! Warum hilft Safie dem Geschöpf?",
+   "frage": "Was lernt Safie von Felix?",
+   "optionen": [
+    {
+     "text": "die Sprache und das Lesen",
+     "richtig": true
+    },
+    {
+     "text": "Reiten"
+    },
+    {
+     "text": "Holz hacken"
+    }
+   ],
+   "tipps": [
+    "† Sie spricht noch eine andere Sprache."
+   ],
+   "notiz": "»Und was war ich?«, fragt sich das Geschöpf. Andere haben Eltern, Geschwister, einen Namen. Es erinnert sich an niemanden. Je mehr es lernt, desto einsamer fühlt es sich."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was für ein Glück! Warum hilft Safie dem Geschöpf?",
+   "frage": "Wer lernt heimlich mit?",
+   "optionen": [
+    {
+     "text": "das Geschöpf im Stall",
+     "richtig": true
+    },
+    {
+     "text": "der blinde Vater"
+    },
+    {
+     "text": "ein Nachbar"
+    }
+   ],
+   "tipps": [
+    "† Es sitzt hinter der Wand."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was für ein Glück! Warum hilft Safie dem Geschöpf?",
+   "frage": "Warum war Felix so traurig?",
+   "optionen": [
+    {
+     "text": "Er vermisste Safie.",
+     "richtig": true
+    },
+    {
+     "text": "Er war krank."
+    },
+    {
+     "text": "Er mochte den Winter nicht."
+    }
+   ],
+   "tipps": [
+    "† Schau, was passiert, als sie kommt."
+   ]
+  }
+ ],
+ "aufloesung": "Ich lernte sogar schneller als sie. Nach zwei Monaten verstand ich fast alles! Felix las aus einem dicken Buch vor. Da hörte ich von Königen und Kriegen, von Mut und von Bosheit. Wie können Menschen so gut sein und zugleich so grausam? Und ich fragte mich: Wo sind meine Freunde? Wo ist mein Vater?",
+ "belohnung": {
+  "ep": 180,
+  "perlen": 18,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Safies Mut",
+  "text": "Vor zweihundert Jahren reisten Frauen selten allein. Safie sucht sich ihr Leben selbst aus. Ihre Mutter hatte ihr gesagt, dass auch Mädchen lernen und frei denken sollen. Das dachte auch Mary Shelleys eigene Mutter."
+ },
+ "bildLoesung": "buecher/frankenstein/bilder/fr05_02b_zwei-schueler.svg"
+}

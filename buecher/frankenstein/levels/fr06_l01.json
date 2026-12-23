@@ -1,0 +1,85 @@
+{
+ "id": "fr06_l01",
+ "kapitel": 6,
+ "kapitelTitel": "Allein",
+ "level": 1,
+ "titel": "Das leere Haus",
+ "buch": "Frankenstein (Mary Shelley)",
+ "bild": "buecher/frankenstein/bilder/fr06_01_das-leere-haus.svg",
+ "szene": "Das Geschöpf erzählt. In der Nacht heulte ich im Wald wie ein wildes Tier. Dann wurde ich ruhiger. Der alte Vater war doch gut zu mir gewesen! Ich wollte zurück und alles erklären. Aber das Haus blieb dunkel. Am Morgen kam Felix mit einem fremden Mann. „Wir ziehen sofort aus“, sagte er. „Mein Vater ist in Gefahr. Meine Frau und meine Schwester haben sich so erschrocken. Wir können hier nie wieder wohnen.“ Ich sah sie nie wieder. Meine Freunde waren fort. Wegen mir.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was ist hier schiefgelaufen?",
+   "frage": "Was wollte das Geschöpf erklären?",
+   "optionen": [
+    {
+     "text": "dass es niemandem etwas tun wollte",
+     "richtig": true
+    },
+    {
+     "text": "dass es das Haus kaufen will"
+    },
+    {
+     "text": "dass es Hunger hat"
+    }
+   ],
+   "tipps": [
+    "† Es hatte ihnen immer geholfen."
+   ],
+   "notiz": "»Verfluchter, verfluchter Schöpfer! Warum lebte ich?«, ruft das Geschöpf in dieser Nacht. Man kann verstehen, warum es so wütend ist. Das Haus anzuzünden ist trotzdem falsch, und das weiß es auch."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was ist hier schiefgelaufen?",
+   "frage": "Warum zieht Felix weg?",
+   "optionen": [
+    {
+     "text": "Er glaubt, sein Vater ist in Gefahr.",
+     "richtig": true
+    },
+    {
+     "text": "Er hat ein Schloss gefunden."
+    },
+    {
+     "text": "Das Dach ist kaputt."
+    }
+   ],
+   "tipps": [
+    "† Er kennt nicht die ganze Geschichte."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was ist hier schiefgelaufen?",
+   "frage": "Was wusste Felix nicht?",
+   "optionen": [
+    {
+     "text": "wer immer das Holz gebracht hat",
+     "richtig": true
+    },
+    {
+     "text": "wie alt sein Vater ist"
+    },
+    {
+     "text": "wo Safie ist"
+    }
+   ],
+   "tipps": [
+    "† Der gute Geist und das Ungeheuer sind derselbe."
+   ]
+  }
+ ],
+ "aufloesung": "Da wurde meine Traurigkeit zu Zorn. Ich hatte noch nie jemandem etwas getan. Und nun hasste ich plötzlich alle Menschen! In dieser Nacht zündete ich das leere Haus an und tanzte um das Feuer. Danach war mir nicht besser. Mir war nur kälter. Ich dachte an dich, Viktor. Du hast mich gemacht. Du sollst mir helfen!",
+ "belohnung": {
+  "ep": 200,
+  "perlen": 20,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Wohin mit der Wut?",
+  "text": "Wut ist ein starkes Gefühl und darf sein. Kaputtmachen hilft aber nicht. Besser: laufen, in ein Kissen boxen, laut singen oder jemandem erzählen, was passiert ist. Hinter Wut steckt oft Traurigkeit."
+ },
+ "bildLoesung": "buecher/frankenstein/bilder/fr06_01b_ferner-feuerschein.svg"
+}

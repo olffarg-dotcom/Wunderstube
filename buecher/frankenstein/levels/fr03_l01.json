@@ -1,0 +1,85 @@
+{
+ "id": "fr03_l01",
+ "kapitel": 3,
+ "kapitelTitel": "Blitze über dem See",
+ "level": 1,
+ "titel": "Henry kommt!",
+ "buch": "Frankenstein (Mary Shelley)",
+ "bild": "buecher/frankenstein/bilder/fr03_01_henry-kommt.svg",
+ "szene": "Viktor erzählt. Die ganze Nacht irrte ich durch die nassen Straßen. Ich traute mich nicht in mein Zimmer zurück. Am Morgen hielt eine Postkutsche genau vor mir. Die Tür ging auf, und heraus sprang Henry Clerval! „Mein lieber Frankenstein!“, rief er. „Wie schön, dich zu sehen!“ Vor Freude vergaß ich alles. Dann fiel es mir wieder ein: Was, wenn das Geschöpf noch oben ist? Ich ließ Henry unten warten und stieß die Tür auf. Das Zimmer war leer! Ich lachte und klatschte, ich sprang über die Stühle.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Wie geht es Viktor wirklich?",
+   "frage": "Warum lässt er Henry unten warten?",
+   "optionen": [
+    {
+     "text": "Er hat Angst, was oben ist.",
+     "richtig": true
+    },
+    {
+     "text": "Er hat nicht aufgeräumt."
+    },
+    {
+     "text": "Er will ihn ärgern."
+    }
+   ],
+   "tipps": [
+    "† Henry weiß noch nichts."
+   ],
+   "notiz": "»Wie froh bin ich, dich zu sehen!«, ruft Henry. Er will selbst studieren, nämlich Sprachen. Stattdessen sitzt er den ganzen Winter an Viktors Bett und beklagt sich kein einziges Mal."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Wie geht es Viktor wirklich?",
+   "frage": "Was findet er in seinem Zimmer?",
+   "optionen": [
+    {
+     "text": "nichts, es ist leer",
+     "richtig": true
+    },
+    {
+     "text": "das Geschöpf"
+    },
+    {
+     "text": "einen Brief"
+    }
+   ],
+   "tipps": [
+    "† Darum springt er vor Freude."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Wie geht es Viktor wirklich?",
+   "frage": "Ist jetzt alles gut?",
+   "optionen": [
+    {
+     "text": "Nein. Das Geschöpf ist allein irgendwo draußen.",
+     "richtig": true
+    },
+    {
+     "text": "Ja, es hat sich aufgelöst."
+    },
+    {
+     "text": "Ja, es war ein Traum."
+    }
+   ],
+   "tipps": [
+    "† Es ist nur nicht mehr zu sehen."
+   ]
+  }
+ ],
+ "aufloesung": "„Viktor, was hast du?“, fragte Henry erschrocken. „Lach nicht so! Wie krank du aussiehst!“ Dann fiel ich um. Monatelang hatte ich Fieber. Henry blieb die ganze Zeit bei mir und pflegte mich. Meiner Familie schrieb er nur, dass es mir besser geht. Er war ein echter Freund. Aber ich erzählte ihm nichts von meinem Geheimnis.",
+ "belohnung": {
+  "ep": 140,
+  "perlen": 14,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Freunde in der Not",
+  "text": "Wenn ein Freund sich plötzlich anders benimmt, zu viel lacht oder gar nicht mehr redet, frag nach. Du musst nichts lösen. Dableiben und zuhören hilft schon. Und hol Erwachsene dazu, wenn du dir Sorgen machst."
+ },
+ "bildLoesung": "buecher/frankenstein/bilder/fr03_01b_henry-am-krankenbett.svg"
+}

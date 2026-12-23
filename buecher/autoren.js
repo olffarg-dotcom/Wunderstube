@@ -138,6 +138,16 @@ window.AUTOREN = {
       'Weltberühmt wurde sein Graf erst nach seinem Tod, durch Theater und Kino.'
     ]
   },
+  mshelley: {
+    name: 'Mary Shelley', leben: '1797 in London – 1851 in London',
+    punkte: [
+      'Ihre Mutter Mary Wollstonecraft schrieb eines der ersten Bücher über die Rechte der Frauen.',
+      '1816 war sie mit Freunden am Genfer See. Es regnete wochenlang, und alle dachten sich Gruselgeschichten aus. Mary war achtzehn.',
+      'So entstand „Frankenstein“. Das Buch erschien 1818, zuerst ohne ihren Namen.',
+      '1831 überarbeitete sie es noch einmal. Diese Fassung ist die Grundlage für das Spiel.',
+      'Viele nennen sie die Mutter der Science-Fiction.'
+    ]
+  },
   bronte: {
     name: 'Charlotte Brontë', leben: '1816 in Thornton (England) – 1855 in Haworth',
     punkte: [

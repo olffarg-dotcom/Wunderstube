@@ -1,0 +1,85 @@
+{
+ "id": "fr08_l01",
+ "kapitel": 8,
+ "kapitelTitel": "Bis ans Ende der Welt",
+ "level": 1,
+ "titel": "Hochzeit am See",
+ "buch": "Frankenstein (Mary Shelley)",
+ "bild": "buecher/frankenstein/bilder/fr08_01_hochzeit-am-see.svg",
+ "szene": "Viktor erzählt. „Liebst du mich wirklich?“, hatte Elizabeth geschrieben. „Oder ist da jemand anderes?“ „Nur dich!“, schrieb ich. „Aber ich habe ein furchtbares Geheimnis. Am Tag nach der Hochzeit erzähle ich es dir.“ Wir heirateten im Sommer. Dann fuhren wir mit dem Boot über den See. „Schau, wie die Wolken über den Mont Blanc ziehen!“, sagte sie. „Und die Fische im klaren Wasser!“ Am Abend kam Wind auf. Regen prasselte. Ich lief mit der Pistole durch das ganze Haus und suchte ihn. Da hörte ich einen Schrei.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Welchen Fehler hat Viktor gemacht?",
+   "frage": "Wen wollte das Geschöpf treffen?",
+   "optionen": [
+    {
+     "text": "Elizabeth",
+     "richtig": true
+    },
+    {
+     "text": "den Bootsmann"
+    },
+    {
+     "text": "niemanden"
+    }
+   ],
+   "tipps": [
+    "† Viktor dachte, er selbst sei gemeint."
+   ],
+   "notiz": "Auf dem See sagt Elizabeth: »Welch ein göttlicher Tag! Wie glücklich und heiter erscheint die ganze Natur!« Viktor nennt diese Fahrt die letzten Augenblicke seines Lebens, in denen er glücklich war."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Welchen Fehler hat Viktor gemacht?",
+   "frage": "Was hätte er Elizabeth früher sagen müssen?",
+   "optionen": [
+    {
+     "text": "sein Geheimnis",
+     "richtig": true
+    },
+    {
+     "text": "das Wetter"
+    },
+    {
+     "text": "nichts"
+    }
+   ],
+   "tipps": [
+    "† Er wollte es erst am nächsten Tag erzählen."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Welchen Fehler hat Viktor gemacht?",
+   "frage": "Was wollte das Geschöpf damit erreichen?",
+   "optionen": [
+    {
+     "text": "dass Viktor so allein ist wie es selbst",
+     "richtig": true
+    },
+    {
+     "text": "dass Viktor reich wird"
+    },
+    {
+     "text": "dass Viktor lacht"
+    }
+   ],
+   "tipps": [
+    "† Viktor hat ihm auch die Gefährtin genommen."
+   ]
+  }
+ ],
+ "aufloesung": "Ich kam zu spät. Meine Elizabeth lebte nicht mehr. Am offenen Fenster sah ich im Mondlicht das Geschöpf. Es zeigte auf sie, sprang in den See und war weg. Mein alter Vater starb bald danach vor Kummer. Nun hatte ich niemanden mehr. Genau so allein wie mein Geschöpf stand ich da.",
+ "belohnung": {
+  "ep": 240,
+  "perlen": 24,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Geheimnisse, die drücken",
+  "text": "Viktor trägt sein Geheimnis jahrelang allein. Erst schützt er sich, dann schadet es allen. Wenn dich ein Geheimnis bedrückt oder dir Angst macht, erzähl es jemandem. Das ist kein Petzen."
+ },
+ "bildLoesung": "buecher/frankenstein/bilder/fr08_01b_mond-ueber-dem-wasser.svg"
+}

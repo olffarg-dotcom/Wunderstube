@@ -1,0 +1,157 @@
+{
+ "id": "fr05_l05",
+ "kapitel": 5,
+ "kapitelTitel": "Worte",
+ "level": 5,
+ "titel": "Der blinde Mann",
+ "buch": "Frankenstein (Mary Shelley)",
+ "bild": "buecher/frankenstein/bilder/fr05_05_der-blinde-mann.svg",
+ "szene": "Das Geschöpf erzählt. Die Sonne schien auf die roten Blätter. Safie, Agatha und Felix gingen spazieren. Der alte Vater blieb allein und spielte Gitarre. Jetzt! Meine Knie zitterten, und ich fiel hin. Ich stand wieder auf. Ich klopfte. „Wer ist da? Kommen Sie herein!“ „Verzeihen Sie die Störung“, sagte ich. „Ich bin ein müder Reisender. Darf ich mich kurz an Ihr Feuer setzen?“ „Gern“, sagte er freundlich. „Meine Kinder sind fort. Und leider bin ich blind.“ Er lächelte in meine Richtung. Noch nie hatte mich jemand angelächelt.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "ueberzeugen",
+   "aufgabe": "Sprich mit dem blinden Vater. Was sagt das Geschöpf?",
+   "gegenueber": "Vater De Lacey",
+   "anzeige": "Vater De Lacey†",
+   "stufen": [
+    "höflich†",
+    "gerührt†",
+    "hilfsbereit†"
+   ],
+   "reaktion": "† Er legt die Gitarre zur Seite.",
+   "runden": [
+    {
+     "einwand": "Was führt Sie in diese Gegend?",
+     "karten": [
+      {
+       "text": "„Ich suche Freunde. Ich habe große Angst, dass sie mich ablehnen.“",
+       "richtig": true
+      },
+      {
+       "text": "† „Nichts Besonderes.“"
+      },
+      {
+       "text": "† „Ich will Ihr Haus.“"
+      }
+     ],
+     "antwort": "† Du sprichst über das, was wirklich wichtig ist."
+    },
+    {
+     "einwand": "Sind diese Freunde denn gute Menschen?",
+     "karten": [
+      {
+       "text": "„Die besten, die es gibt. Aber sie werden nur mein Äußeres sehen.“",
+       "richtig": true
+      },
+      {
+       "text": "† „Nein, eigentlich nicht.“"
+      },
+      {
+       "text": "† „Keine Ahnung.“"
+      }
+     ],
+     "antwort": "† Damit meinst du ihn und seine Kinder."
+    },
+    {
+     "einwand": "Ich kann Ihr Gesicht nicht sehen. Aber Ihre Stimme klingt ehrlich.",
+     "karten": [
+      {
+       "text": "„Danke! Sie sind der Erste, der freundlich zu mir ist.“",
+       "richtig": true
+      },
+      {
+       "text": "† „Dann ist ja alles gut.“"
+      },
+      {
+       "text": "† „Woher wollen Sie das wissen?“"
+      }
+     ],
+     "antwort": "† Er würde dir helfen."
+    }
+   ],
+   "tipps": [
+    "† Sag die Wahrheit, aber Schritt für Schritt."
+   ],
+   "notiz": "»Ich bin blind und kann nicht über Ihr Gesicht urteilen, aber in Ihren Worten liegt etwas, das mich überzeugt, dass Sie aufrichtig sind«, sagt De Lacey. Er sieht als Einziger, wer das Geschöpf wirklich ist."
+  },
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Was geschieht an diesem Herbsttag?",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Die Kinder gehen spazieren"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Das Geschöpf klopft an"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Der blinde Vater bittet es herein"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Sie reden am Feuer"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Die Tür geht auf"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Felix jagt das Geschöpf fort"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Erst ist es schön. Dann kommen die Kinder zurück."
+   ]
+  }
+ ],
+ "aufloesung": "„Ich helfe Ihnen gern“, sagte er. Da hörte ich Schritte! Ich ergriff seine Hand. „Jetzt! Retten Sie mich! Sie sind die Freunde, die ich suche!“ Die Tür ging auf. Agatha wurde ohnmächtig. Safie rannte weg. Felix schlug mit einem Stock auf mich ein. Ich hätte mich leicht wehren können. Aber ich tat es nicht. Ich lief hinaus.",
+ "belohnung": {
+  "ep": 240,
+  "perlen": 24,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Erschrecken",
+  "text": "Felix will seinen Vater beschützen. Er sieht nur einen Riesen, der den alten Mann festhält. Wer erschrickt, denkt nicht nach. Darum hilft es, einmal tief zu atmen und zu fragen: Was ist hier los?"
+ },
+ "bildLoesung": "buecher/frankenstein/bilder/fr05_05b_fort-in-den-wald.svg"
+}

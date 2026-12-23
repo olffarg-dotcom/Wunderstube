@@ -1,0 +1,90 @@
+{
+ "id": "fr02_l03",
+ "kapitel": 2,
+ "kapitelTitel": "Viktors Geheimnis",
+ "level": 3,
+ "titel": "Zwei Professoren",
+ "buch": "Frankenstein (Mary Shelley)",
+ "bild": "buecher/frankenstein/bilder/fr02_03_zwei-professoren.svg",
+ "szene": "Viktor erzählt. Mit siebzehn ging ich zum Studieren nach Ingolstadt. Kurz vorher starb meine liebe Mutter. Ich war traurig und ganz allein in der fremden Stadt. Professor Krempe war klein und dick und hatte eine raue Stimme. „Alte Zauberbücher haben Sie gelesen?“, rief er. „Jede Minute davon war verschwendet!“ Professor Waldman war ganz anders. Seine Stimme war die freundlichste, die ich je gehört hatte. „Die neuen Forscher versprechen wenig“, sagte er. „Aber sie vollbringen Wunder! Sie steigen in den Himmel hinauf. Sie wissen, wie das Blut fließt.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "ueberzeugen",
+   "aufgabe": "Sprich mit Professor Waldman. Was sagt Viktor?",
+   "gegenueber": "Professor Waldman",
+   "anzeige": "Professor Waldman†",
+   "stufen": [
+    "ernst†",
+    "freundlich†",
+    "begeistert†"
+   ],
+   "reaktion": "† Er zeigt auf seine Geräte.",
+   "runden": [
+    {
+     "einwand": "Was haben Sie bisher gelesen?",
+     "karten": [
+      {
+       "text": "„Alte Bücher über Zauberei. Jetzt will ich es richtig lernen.“",
+       "richtig": true
+      },
+      {
+       "text": "† „Alles, was es gibt.“"
+      },
+      {
+       "text": "† „Das wissen Sie doch nicht.“"
+      }
+     ],
+     "antwort": "† Er lacht nicht über dich."
+    },
+    {
+     "einwand": "Ein guter Forscher lernt nicht nur ein Fach.",
+     "karten": [
+      {
+       "text": "„Dann lerne ich alle, auch Mathematik.“",
+       "richtig": true
+      },
+      {
+       "text": "† „Mir reicht eins.“"
+      },
+      {
+       "text": "† „Mathematik ist langweilig.“"
+      }
+     ],
+     "antwort": "† Das ist genau sein Rat."
+    },
+    {
+     "einwand": "Möchten Sie meine Geräte benutzen?",
+     "karten": [
+      {
+       "text": "„Sehr gern. Zeigen Sie mir bitte, wie es geht.“",
+       "richtig": true
+      },
+      {
+       "text": "† „Ich kann das schon alles.“"
+      },
+      {
+       "text": "† „Darf ich sie mitnehmen?“"
+      }
+     ],
+     "antwort": "† Wer fragt, macht weniger kaputt."
+    }
+   ],
+   "tipps": [
+    "† Er mag ehrliche und neugierige Schüler."
+   ],
+   "notiz": "Waldman sagt über die Forscher: »Sie dringen in die Schlupfwinkel der Natur ein«. Er meint es gut. Aber Viktor hört nur, was er hören will: Er möchte das größte Geheimnis lösen, das es gibt."
+  }
+ ],
+ "aufloesung": "„Ich freue mich über einen neuen Schüler“, sagte er und zeigte mir seine Werkstatt. Von da an gab es für mich nur noch eins: Chemie! Ich lernte Tag und Nacht. Oft gingen die Sterne aus, während ich noch las. Nach zwei Jahren staunten sogar die Professoren. Nach Hause fuhr ich kein einziges Mal.",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 12,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Ingolstadt",
+  "text": "Die Stadt an der Donau gibt es wirklich. Dort war bis 1800 eine berühmte Universität. In der „Alten Anatomie“, wo früher Medizinstudenten lernten, ist heute ein Museum für die Geschichte der Medizin."
+ },
+ "bildLoesung": "buecher/frankenstein/bilder/fr02_03b_sterne-am-fenster.svg"
+}
