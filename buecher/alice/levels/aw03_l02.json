@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Bist du eine Schlange?",
  "buch": "Alice im Wunderland (Lewis Carroll)",
- "bild": "buecher/alice/bilder/aw03_02_bist-du-eine-schlange.svg",
+ "bild": "buecher/alice/bilder/aw03_02_bist-du-eine-schlange.webp",
  "szene": "Jetzt ist Alices Hals so lang wie ein Baumstamm! Unter ihr liegt der grüne Wald, und irgendwo da unten sind ihre Schultern. Sie kann den Hals biegen, wohin sie will. Da schlägt ihr eine Taube mit den Flügeln ins Gesicht. „Schlange!“, kreischt sie. „Seit drei Wochen schlafe ich nicht, weil ihr meine Eier fressen wollt! Ich habe extra den höchsten Baum genommen!“ „Ich bin keine Schlange. Ich bin ein kleines Mädchen“, sagt Alice. „Mit diesem Hals? Isst du etwa Eier?“ „Ja, aber nur gekocht. Und deine suche ich gar nicht.“",
  "sternzeit": null,
  "schritte": [
@@ -86,5 +86,5 @@
   "titel": "Falsch gefolgert",
   "text": "Schlangen essen Eier. Alice isst Eier. Ist Alice also eine Schlange? Natürlich nicht! Carroll war Mathematiker und unterrichtete Logik. Solche falschen Schlüsse machten ihm besonderen Spaß."
  },
- "bildLoesung": "buecher/alice/bilder/aw03_02b_zwischen-den-zweigen.svg"
+ "bildLoesung": "buecher/alice/bilder/aw03_02b_zwischen-den-zweigen.webp"
 }

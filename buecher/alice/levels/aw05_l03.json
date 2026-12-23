@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Vervielfraßen und Stehlen",
  "buch": "Alice im Wunderland (Lewis Carroll)",
- "bild": "buecher/alice/bilder/aw05_03_vervielfrassen-und-stehlen.svg",
+ "bild": "buecher/alice/bilder/aw05_03_vervielfrassen-und-stehlen.webp",
  "szene": "„Ich hatte nur die normalen Fächer“, sagt die Falsche Schildkröte. „Zuerst Legen und Treiben. Dann Rechnen: Zusehen, Abziehen, Vervielfraßen und Stehlen.“ „Was ist denn Vervielfraßen?“, fragt Alice. „Weißt du, was Verhungern ist? Na also!“, sagt der Greif. „Außerdem hatten wir Seeographie“, erzählt die Schildkröte. „Und bei einem alten Barsch lernte man Zebräisch und Greifisch.“ „Wie viele wart ihr in der Klasse?“ „Am ersten Tag zehn, am nächsten neun, und so weiter. Ein Lehrer leert ja die Klasse! Darum heißt er so.“ „Dann hatten am elften Tag alle frei?“ „Natürlich!“",
  "sternzeit": null,
  "schritte": [
@@ -100,5 +100,5 @@
   "titel": "Wortspiele übersetzen",
   "text": "Antonie Zimmermann übersetzte das Buch schon 1869, vier Jahre nach dem Original. Wortspiele kann man nicht wörtlich übersetzen. Sie musste neue erfinden. Im Englischen heißt Rechnen hier „Ehrgeiz, Zerstreuung, Verhässlichung und Verspottung“."
  },
- "bildLoesung": "buecher/alice/bilder/aw05_03b_seufzend-am-strand.svg"
+ "bildLoesung": "buecher/alice/bilder/aw05_03b_seufzend-am-strand.webp"
 }

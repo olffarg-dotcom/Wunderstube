@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Das Rennen ohne Sieger",
  "buch": "Alice im Wunderland (Lewis Carroll)",
- "bild": "buecher/alice/bilder/aw02_01_das-rennen-ohne-sieger.svg",
+ "bild": "buecher/alice/bilder/aw02_01_das-rennen-ohne-sieger.webp",
  "szene": "„Ich mache euch trocken!“, sagt die Maus. „Hört zu! Das ist das Trockenste, was ich kenne.“ Und sie erzählt aus der Geschichte: von Wilhelm dem Eroberer und vielen Grafen. Der Papagei gähnt. Niemand wird trocken. „Dann machen wir ein Rennen“, sagt der Dodo. Er malt eine Bahn auf den Boden, ungefähr einen Kreis. Keiner zählt bis drei. Jeder läuft los, wann er will, und hört auf, wann er will. Nach einer halben Stunde sind alle trocken. „Schluss!“, ruft der Dodo. „Aber wer hat gewonnen?“, fragen alle. Der Dodo denkt lange nach. „Alle! Und alle bekommen einen Preis.“",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Der Dichter als Dodo",
   "text": "Lewis Carroll hieß eigentlich Charles Dodgson. Er stotterte manchmal. Man erzählt, er habe sich als „Do-Do-Dodgson“ vorgestellt. Darum soll der Dodo im Buch er selbst sein. Bewiesen ist das nicht."
  },
- "bildLoesung": "buecher/alice/bilder/aw02_01b_der-fingerhut.svg"
+ "bildLoesung": "buecher/alice/bilder/aw02_01b_der-fingerhut.webp"
 }

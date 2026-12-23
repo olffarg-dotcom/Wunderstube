@@ -36,6 +36,12 @@ T[6, 3] = [('ue', 'Du bist Alice. Überzeuge den König, dass du bleiben darfst.
   ['† Er blinzelt zu dir hinauf.', '† Er hält schnell die Hand über die Seite.', '† Er klappt das Notizbuch zu.'], '† Hör genau hin. Mit Schreien kommst du nicht weiter, mit Nachdenken schon.', '† Er klopft auf sein Notizbuch.')]
 T[6, 4] = [('leiste', '† Die Karten fliegen erst, als Alice keine Angst mehr hat.'),
   ('brett', '† Denk an das Fläschchen, den Fächer und die beiden Seiten vom Pilz.')]
-FLAECHEN = {}  # Suchbilder: Tippflächen nach den fertigen Bildern (Rechtecke x0, y0, x1, y1 in %), Muster in je_daten.py
+FLAECHEN = {  # Suchbilder: Tippflächen nach den fertigen Bildern (Rechtecke x0, y0, x1, y1 in %)
+ (1, 1): ([('Küchenschrank', (1, 11.5, 32, 37)), ('Bücherbrett', (68, 15, 100, 33)), ('Landkarte', (0, 50, 17, 70.5), (17.1, 60, 29, 69)), ('Bild an einem Haken', (75, 55.5, 100, 77)),
+           ('Leeres Töpfchen', (5, 77, 27, 89))], []),
+ (6, 1): ([('Krone auf der Perücke', (11, 1, 32, 12)), ('Trompete', (59, 18.5, 78, 33)), ('Schüssel mit Kuchen', (39, 49.5, 67, 61)),
+           ('Schiefertafel', (10, 88, 22, 97.5), (27.5, 83, 38, 90.9), (58, 81.5, 71, 91), (16, 75, 24, 81), (33, 70, 39, 76), (42, 74, 48, 80), (20, 56.5, 26, 62.5), (5, 54, 12, 60), (8, 62.5, 15, 68)),
+           ('Kette', (72, 59.5, 90, 68.5))], []),
+}
 
 if __name__ == '__main__': bauen('alice', 'Alice im Wunderland (Lewis Carroll)', 'aw', T, 6, FLAECHEN)

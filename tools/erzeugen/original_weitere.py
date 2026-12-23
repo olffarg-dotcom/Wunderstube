@@ -553,6 +553,56 @@ def sturmhoehe():
     schreiben('sturmhoehe', kapitel, anker, 'Übersetzung Alfred Wolfenstein, Lesefehler berichtigt, N-Wort ersetzt, sonst', feste_teile=True, schluss_min=60, sprech=nummern_sprechen)
 
 
+EIGENE = {  # eigene Übersetzungen (Claude, 23.12.2026); Titel mit † hier ergänzt, nicht vorgelesen. Reihenfolge = Kapitel ohne eigenen Titel
+    'dracula': ['Die Reise nach Transsilvanien', 'Das Schloss', 'Gefangen', 'Der Abgrund', 'Briefe zweier Freundinnen', 'Sommer in Whitby', 'Das Schiff im Sturm', 'Die Schlafwandlerin',
+                'Post aus Budapest', 'Van Helsing kommt', 'Der entlaufene Wolf', 'Nachtwachen', 'Begegnung in London', 'Minas Abschrift', 'Besuch in der Gruft', 'Nacht auf dem Friedhof',
+                'Die Tagebücher', 'Der Bund', 'Das Haus nebenan', 'Die Spur der Kisten', 'Der dritte Oktober', 'Aufbruch am Morgen', 'Warten auf den Grafen', 'Die Spur führt übers Meer',
+                'Die Fahrt nach Varna', 'Den Fluss hinauf', 'Das Ende der Jagd'],
+    'frankenstein': ['Kindheit in Genf', 'Blitz und Eiche', 'Aufbruch nach Ingolstadt', 'Das Geheimnis des Lebens', 'Eine Nacht im November', 'Ein Brief von zu Hause', 'Trauer in Genf', 'Der Prozess',
+                     'Zuflucht in den Bergen', 'Begegnung auf dem Eis', 'Das Geschöpf erzählt', 'Die Familie in der Hütte', 'Die Fremde', 'Die Geschichte der Familie', 'Der blinde alte Mann',
+                     'Allein gegen alle', 'Eine Forderung', 'Reise nach England', 'Die Insel im Norden', 'Das zerstörte Werk', 'Unter Verdacht', 'Die Hochzeitsreise', 'Die Verfolgung beginnt', 'Im ewigen Eis'],
+    'sinn-und-sinnlichkeit': ['Norland Park', 'Ein Versprechen schrumpft', 'Edward Ferrars', 'Pläne für ein neues Heim', 'Abschied von Norland', 'Das Cottage in Barton', 'Abend in Barton Park',
+                              'Mrs. Jennings hat eine Vermutung', 'Sturz im Regen', 'Mariannes Retter', 'Viele Verabredungen', 'Das Pferd', 'Der geplatzte Ausflug', 'Rätsel um den Oberst',
+                              'Ein plötzlicher Abschied', 'Der Reiter im Tal', 'Edward in Barton', 'Der Ring', 'Neue Gäste', 'Die Palmers', 'Die Fräulein Steele', 'Lucys Geheimnis', 'Elinor denkt nach',
+                              'Gespräch am Kartentisch', 'Einladung nach London', 'Ankunft in London', 'Warten auf Willoughby', 'Der Ball', 'Der Brief', 'Trost von Mrs. Jennings', 'Oberst Brandon erzählt',
+                              'Neuigkeiten in der Stadt', 'Beim Juwelier', 'Ein Essen mit Mrs. Ferrars', 'Drei in einem Zimmer', 'Abende in Gesellschaft', 'Das Geheimnis kommt heraus', 'Edward bleibt standhaft',
+                              'Ein Angebot', 'Ein Missverständnis', 'Zwei Brüder', 'Fahrt nach Cleveland', 'Mariannes Krankheit', 'Ein Gast in der Nacht', 'Die Mutter kommt', 'Heimkehr nach Barton',
+                              'Nachricht vom Diener', 'Unerwarteter Besuch', 'Erklärungen', 'Frieden in der Familie'],
+    'hund-der-baskervilles': []}
+VORAB = {
+    'dracula': ('Der Roman von Bram Stoker erschien 1897. Er ist unheimlich und erzählt von Blut, Gewalt und Tod. Über Frauen, über Menschen mit psychischen Krankheiten und über die Völker '
+                'Osteuropas spricht er so, wie es damals viele taten, und er benutzt das Wort Zigeuner. Diese Sicht teilen wir nicht.'),
+    'frankenstein': ('Der Roman von Mary Shelley erschien 1818. Vorgelesen wird die Fassung, die sie 1831 selbst überarbeitet hat. Das Buch erzählt von Tod, Schuld und Einsamkeit. '
+                     'Über Menschen aus der Türkei und Arabien spricht es abfällig. So dachten damals viele. Diese Sicht teilen wir nicht.'),
+    'sinn-und-sinnlichkeit': ('Der Roman von Jane Austen erschien 1811. Frauen konnten damals oft weder erben noch einen Beruf wählen, der sie ernährte. Deshalb geht es in dieser Geschichte so viel um Geld und Heirat.'),
+    'hund-der-baskervilles': ('Der Roman von Arthur Conan Doyle erschien 1901 und 1902 in Fortsetzungen. Er benutzt das Wort Zigeuner und beurteilt Menschen nach der Form ihres Schädels. '
+                              'Das hielten damals viele für Wissenschaft, es ist aber falsch. Diese Sicht teilen wir nicht.')}
+
+
+def uhrzeit_sprechen(t):
+    return re.sub(r'\b(\d{1,2})\.(\d\d) Uhr', r'\1 Uhr \2', t).replace('17…', 'siebzehnhundert').replace(' & ', ' und ').replace('M.R.C.S.', 'M. R. C. S.').replace('C.C.H.', 'C. C. H.')
+
+
+def eigene_uebersetzung(buch):
+    """Eigene vollständige Übersetzung aus texte/uebersetzung/ („## Kapitel N. Titel“ oder „## Kapitel N“)."""
+    ordner = os.path.join(QUELLE, buch, 'texte', 'uebersetzung')
+    pfad = os.path.join(ordner, f'{buch}-uebersetzung-v0.1.md')
+    if not os.path.exists(pfad): return
+    text = open(pfad, encoding='utf-8').read(); vorn, *rest = re.split(r'\n## ', text)
+    titel, kapitel = iter(EIGENE[buch]), []
+    for i, a in enumerate(rest, 1):
+        kopf, _, inhalt = a.partition('\n'); m = re.fullmatch(r'Kapitel \d+(?:\. (.+))?', kopf.strip())
+        kapitel.append({'nr': i, 'titel': (m[1] or next(titel)) if m else kopf.strip(), 'kopf': kopf.strip() + '.',
+                        'absaetze': [z.strip() for z in inhalt.split('\n') if absatz_ok(z.strip())]})
+    assert next(titel, None) is None and len(kapitel) == {'dracula': 27, 'frankenstein': 28, 'sinn-und-sinnlichkeit': 50, 'hund-der-baskervilles': 15}[buch]
+    kapitel[0]['vorab'] = 'Hinweis: Dieses Hörbuch folgt einer neuen, vollständigen Übersetzung aus dem Englischen, die mit künstlicher Intelligenz erstellt wurde. ' + VORAB[buch]
+    if buch == 'dracula':
+        kapitel[0]['kopf'] = vorn.split('\n---\n')[1].strip() + '\nKapitel 1.'  # Stokers Vorbemerkung
+        kapitel[25]['vorab'] = re.search(r'^Hinweis: .+$', open(os.path.join(ordner, 'hoerbuch-hinweis-v0.1.md'), encoding='utf-8').read(), re.M)[0]  # Florian 23.12.2026
+    anker = anker_setzen([(ki, a, t) for ki, k in enumerate(kapitel) for a, t in enumerate(k['absaetze'])], sorted(levels(buch), key=lambda l: l['id']))
+    schreiben(buch, kapitel, anker, 'eigene Übersetzung aus dem Englischen (Claude, 2026),', feste_teile=True, schluss_min=60, sprech=uhrzeit_sprechen)
+
+
 ziel = sys.argv[2:] or ['poe', 'schatzinsel', 'silbersee', 'zeitmaschine']
 if 'poe' in ziel: poe()
 if 'schatzinsel' in ziel: schatzinsel()
@@ -569,3 +619,5 @@ if 'sherlock-holmes' in ziel: sherlock_holmes()
 if 'seewolf' in ziel: seewolf()
 if 'alice' in ziel: alice()
 if 'sturmhoehe' in ziel: sturmhoehe()
+for b in EIGENE:
+    if b in ziel: eigene_uebersetzung(b)

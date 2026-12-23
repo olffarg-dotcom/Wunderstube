@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Da fliegt Wabbel!",
  "buch": "Alice im Wunderland (Lewis Carroll)",
- "bild": "buecher/alice/bilder/aw02_03_da-fliegt-wabbel.svg",
+ "bild": "buecher/alice/bilder/aw02_03_da-fliegt-wabbel.webp",
  "szene": "„Was ist das da im Fenster?“, fragt das Kaninchen. „Ein Arm, Euer Gnaden!“, sagt der Gärtner Pat. „Unsinn! So große Arme gibt es nicht!“ Dann hört Alice viele Stimmen. Sie bringen Leitern und binden sie zusammen. „Wabbel soll durch den Schornstein steigen!“ Der arme Wabbel, denkt Alice. Immer muss er alles machen. Wabbel ist eine kleine Eidechse. Alice hört ihn im Kamin kratzen und klettern, ganz nah über ihrem Fuß. Da gibt sie einen kräftigen Tritt nach oben. „Da fliegt Wabbel!“, rufen draußen alle. „Fangt ihn auf!“",
  "sternzeit": null,
  "schritte": [
@@ -88,5 +88,5 @@
   "titel": "Kleine Schornsteinfeger",
   "text": "Damals mussten in England wirklich Kinder in die Schornsteine klettern, weil sie so klein waren. Das war sehr gefährlich. Erst 1875 wurde es durch ein strenges Gesetz beendet."
  },
- "bildLoesung": "buecher/alice/bilder/aw02_03b_steinchen-werden-kuchen.svg"
+ "bildLoesung": "buecher/alice/bilder/aw02_03b_steinchen-werden-kuchen.webp"
 }

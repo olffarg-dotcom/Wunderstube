@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Die Falsche Schildkröte",
  "buch": "Alice im Wunderland (Lewis Carroll)",
- "bild": "buecher/alice/bilder/aw05_02_die-falsche-schildkroete.svg",
+ "bild": "buecher/alice/bilder/aw05_02_die-falsche-schildkroete.webp",
  "szene": "„Kennst du schon die Falsche Schildkröte?“, fragt die Königin und bringt Alice zu einem schlafenden Greif. „Auf, du Faulpelz!“ Der Greif reibt sich die Augen. „Lustig, die Königin“, sagt er. „Alles Einbildung! In Wirklichkeit wird hier niemand geköpft.“ Er führt Alice zum Strand. Auf einem Felsen sitzt die Falsche Schildkröte und schluchzt. „Früher war ich eine echte Schildkröte“, seufzt sie. Dann schweigt sie sehr lange. Alice wartet geduldig. „Im Meer gingen wir zur Schule. Die Lehrerin hieß Mamsell Schaltier.“ „Warum denn das?“ „Weil sie schalt, hier und da!“",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Falsche Schildkrötensuppe",
   "text": "Echte Schildkrötensuppe war in England sehr teuer. Darum kochte man eine billige Suppe aus Kalbskopf und nannte sie Mock Turtle, falsche Schildkröte. Carroll erfand das passende Tier dazu: Schildkröte mit Kalbskopf."
  },
- "bildLoesung": "buecher/alice/bilder/aw05_02b_weiter-altes-haus.svg"
+ "bildLoesung": "buecher/alice/bilder/aw05_02b_weiter-altes-haus.webp"
 }

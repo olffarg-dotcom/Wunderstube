@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Und die Moral davon ist",
  "buch": "Alice im Wunderland (Lewis Carroll)",
- "bild": "buecher/alice/bilder/aw05_01_und-die-moral-davon-ist.svg",
+ "bild": "buecher/alice/bilder/aw05_01_und-die-moral-davon-ist.webp",
  "szene": "Die Herzogin ist auf einmal sehr freundlich. Vielleicht hat sie nur der viele Pfeffer so böse gemacht? Sie hakt sich bei Alice unter und bohrt ihr das spitze Kinn in die Schulter. „Alles hat eine Moral, man muss sie nur finden“, sagt sie. „Flamingos und Senf beißen beide. Und die Moral davon ist: Gleich und Gleich gesellt sich gern.“ „Aber Senf ist doch kein Vogel“, sagt Alice. „Ganz recht!“ „Ich glaube, er ist ein Mineral.“ „Natürlich“, sagt die Herzogin. „Nein, eine Pflanze!“ „Da bin ich ganz deiner Meinung.“",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Moral von der Geschicht",
   "text": "Viele alte Kinderbücher endeten mit einer Belehrung: Sei brav, sei fleißig! Carroll machte sich darüber lustig. Sein Buch wollte Kinder nicht erziehen, sondern zum Lachen bringen. Das war 1865 neu."
  },
- "bildLoesung": "buecher/alice/bilder/aw05_01b_die-koenigin-stampft-auf.svg"
+ "bildLoesung": "buecher/alice/bilder/aw05_01b_die-koenigin-stampft-auf.webp"
 }

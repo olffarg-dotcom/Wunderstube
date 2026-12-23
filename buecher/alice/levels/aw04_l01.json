@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Kein Platz!",
  "buch": "Alice im Wunderland (Lewis Carroll)",
- "bild": "buecher/alice/bilder/aw04_01_kein-platz.svg",
+ "bild": "buecher/alice/bilder/aw04_01_kein-platz.webp",
  "szene": "Vor dem Haus steht ein riesiger Teetisch. Der Faselhase und der Hutmacher sitzen dicht gedrängt an einer Ecke. Zwischen ihnen schläft ein Murmeltier. „Kein Platz! Kein Platz!“, rufen sie. „Hier ist doch massenhaft Platz“, sagt Alice und setzt sich in den Lehnstuhl. Der Hutmacher gibt ihr ein Rätsel auf: „Warum ist ein Rabe wie ein Reitersmann?“ Dann schaut er auf seine Uhr. Sie zeigt nur den Tag und nicht die Stunde. „Zwei Tage falsch! Ich habe doch gesagt, Butter ist nicht gut für das Uhrwerk!“ „Es war die beste Butter“, murmelt der Hase.",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Das Rätsel ohne Lösung",
   "text": "Im Englischen heißt das Rätsel: Warum ist ein Rabe wie ein Schreibtisch? So viele Leser fragten nach, dass Carroll sich später doch noch eine Antwort ausdachte. Bis heute erfinden Leute neue Lösungen."
  },
- "bildLoesung": "buecher/alice/bilder/aw04_01b_die-uhr-im-tee.svg"
+ "bildLoesung": "buecher/alice/bilder/aw04_01b_die-uhr-im-tee.webp"
 }
