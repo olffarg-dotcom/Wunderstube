@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Sieben Jahre später",
  "buch": "Dracula (Bram Stoker)",
- "bild": "buecher/dracula/bilder/dr10_05_sieben-jahre-spaeter.svg",
+ "bild": "buecher/dracula/bilder/dr10_05_sieben-jahre-spaeter.webp",
  "szene": "Jonathans Notiz. Sieben Jahre sind vergangen. Mina und ich haben einen kleinen Sohn. Er hat an dem Tag Geburtstag, an dem Quincey starb. Alle Freunde stecken in seinem Namen, aber wir rufen ihn Quincey. In diesem Sommer fuhren wir noch einmal nach Transsilvanien. Blumen blühen, wo damals Schnee lag. Das Schloss steht noch hoch oben, ganz leer. Doktor Seward und Arthur sind glücklich verheiratet. Und der Professor sitzt bei uns am Kamin, mit unserem Jungen auf den Knien.",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Bram Stoker",
   "text": "Er lebte von 1847 bis 1912, stammte aus Irland und leitete ein Theater in London. Für „Dracula“ las er jahrelang über Transsilvanien. Selbst war er nie dort! Berühmt wurde das Buch erst richtig durch das Kino."
  },
- "bildLoesung": "buecher/dracula/bilder/dr10_05b_blumen-am-pass.svg"
+ "bildLoesung": "buecher/dracula/bilder/dr10_05b_blumen-am-pass.webp"
 }

@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Der Sturz am Hügel",
  "buch": "Sinn und Sinnlichkeit (Jane Austen)",
- "bild": "buecher/sinn-und-sinnlichkeit/bilder/sn02_03_der-sturz-am-huegel.svg",
+ "bild": "buecher/sinn-und-sinnlichkeit/bilder/sn02_03_der-sturz-am-huegel.webp",
  "szene": "Zwei Tage hat es geregnet. Endlich blauer Himmel! „Heute bleibt es schön“, ruft Marianne. Mit Margaret läuft sie den Hügel hinauf. Der Wind bläst ihnen ins Gesicht. „Gibt es ein größeres Glück?“, lacht sie. Plötzlich zieht es zu. Regen, eiskalt und waagerecht! „Wer ist zuerst unten?“ Sie rennen den steilen Hang hinunter. Da tritt Marianne falsch und stürzt! Margaret kann nicht bremsen und rutscht weiter bis ans Gartentor. Ein junger Mann mit zwei Hunden kommt herbeigelaufen.",
  "sternzeit": null,
  "schritte": [
@@ -103,5 +103,5 @@
   "titel": "Verstauchter Fuß",
   "text": "Hinsetzen, Fuß hochlegen, kühlen und einen festen Verband anlegen. Das merkt man sich mit „PECH“: Pause, Eis, Compression, Hochlagern. Wird es dick und blau, soll eine Ärztin draufschauen."
  },
- "bildLoesung": "buecher/sinn-und-sinnlichkeit/bilder/sn02_03b_willoughby-traegt-marianne.svg"
+ "bildLoesung": "buecher/sinn-und-sinnlichkeit/bilder/sn02_03b_willoughby-traegt-marianne.webp"
 }

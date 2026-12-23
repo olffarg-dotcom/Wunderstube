@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Mit Volldampf flussauf",
  "buch": "Dracula (Bram Stoker)",
- "bild": "buecher/dracula/bilder/dr10_02_mit-volldampf-flussauf.svg",
+ "bild": "buecher/dracula/bilder/dr10_02_mit-volldampf-flussauf.webp",
  "szene": "Jonathans Tagebuch. Es ist Nacht. Arthur steuert, ich halte das Feuer am Brennen. Es ist so kalt, dass wir Pelze tragen. Schwarzes Wasser, schwarze Ufer, und überall rauscht es. Wir fragen jedes Boot. „Ja“, sagt einer, „ein großes Boot ist vorbeigefahren, mit doppelter Mannschaft! Sehr eilig hatten die es.“ Das muss es sein! Dann kommen Stromschnellen. Ein harter Schlag, das Boot steht still. Die Schraube! Wir reparieren, so schnell wir können. Stunden vergehen. Endlich geht es weiter!",
  "sternzeit": null,
  "schritte": [
@@ -103,5 +103,5 @@
   "titel": "Stromschnellen",
   "text": "Wo ein Fluss steil über Felsen fließt, wird er schnell und wild. Heute fahren Menschen dort zum Spaß mit Schlauchbooten und Helm. Für Schiffe baut man Schleusen, die wie Treppen aus Wasser funktionieren."
  },
- "bildLoesung": "buecher/dracula/bilder/dr10_02b_ritt-durch-den-schnee.svg"
+ "bildLoesung": "buecher/dracula/bilder/dr10_02b_ritt-durch-den-schnee.webp"
 }

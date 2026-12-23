@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Ein Brief vom Grafen",
  "buch": "Dracula (Bram Stoker)",
- "bild": "buecher/dracula/bilder/dr01_01_ein-brief-vom-grafen.svg",
+ "bild": "buecher/dracula/bilder/dr01_01_ein-brief-vom-grafen.webp",
  "szene": "Jonathans Tagebuch. Ich heiße Jonathan Harker und komme aus England. Ich arbeite für einen Anwalt. Ein Graf in Transsilvanien will ein Haus in London kaufen, und ich bringe ihm die Papiere. Die Reise dauert Tage! Je weiter ich nach Osten komme, desto später fahren die Züge. Am Abend erreiche ich das Gasthaus „Goldene Krone“. Die Wirtin gibt mir einen Brief: „Mein Freund! Willkommen in den Karpaten. Morgen um drei fährt die Postkutsche. Am Borgo-Pass wartet mein Wagen auf Sie. Ihr Freund, Dracula.“",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Transsilvanien",
   "text": "Das Land gibt es wirklich. Es liegt in Rumänien und ist von hohen Bergen umgeben, den Karpaten. Der Name bedeutet „jenseits der Wälder“. Auf Deutsch heißt es auch Siebenbürgen."
  },
- "bildLoesung": "buecher/dracula/bilder/dr01_01b_das-zeichen-des-wirts.svg"
+ "bildLoesung": "buecher/dracula/bilder/dr01_01b_das-zeichen-des-wirts.webp"
 }

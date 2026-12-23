@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Der Kreis im Schnee",
  "buch": "Dracula (Bram Stoker)",
- "bild": "buecher/dracula/bilder/dr10_03_der-kreis-im-schnee.svg",
+ "bild": "buecher/dracula/bilder/dr10_03_der-kreis-im-schnee.webp",
  "szene": "Der Professor schreibt. Wir sind nahe am Schloss. Frau Mina schläft den ganzen Tag, und nachts ist sie hellwach. Sie isst nichts. Das macht mir Angst! Am Abend mache ich ein Feuer. Dann ziehe ich rund um sie einen Kreis in den Schnee und streue Krümel der Hostie hinein. „Kommen Sie doch näher ans Feuer“, bitte ich. Sie steht auf, macht einen Schritt und bleibt stehen, als wäre da eine Wand. „Ich kann nicht!“, sagt sie. Und ich, ich freue mich!",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Schutzkreise",
   "text": "In vielen Märchen und Sagen zieht jemand einen Kreis, den Geister nicht betreten können. Ein Kreis hat keinen Anfang und kein Ende und keine Lücke. Darum galt er in vielen Ländern als besonders stark."
  },
- "bildLoesung": "buecher/dracula/bilder/dr10_03b_schloss-im-morgenlicht.svg"
+ "bildLoesung": "buecher/dracula/bilder/dr10_03b_schloss-im-morgenlicht.webp"
 }

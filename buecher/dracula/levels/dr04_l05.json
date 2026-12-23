@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Der Wolf am Fenster",
  "buch": "Dracula (Bram Stoker)",
- "bild": "buecher/dracula/bilder/dr04_05_der-wolf-am-fenster.svg",
+ "bild": "buecher/dracula/bilder/dr04_05_der-wolf-am-fenster.webp",
  "szene": "Aus der Zeitung. Im Londoner Zoo ist ein Wolf ausgebrochen! Er heißt Berserker und war immer brav. „Gestern stand ein großer dünner Mann am Käfig“, erzählt der Wärter. „Er hatte rote Augen und weiße Handschuhe. Er streichelte dem Wolf die Ohren! Um Mitternacht heulten alle Tiere, und die Gitterstäbe waren verbogen.“ In derselben Nacht wacht Lucy auf. Etwas flattert ans Fenster. Ihre Mutter kommt zu ihr ins Bett. Da kracht es! Die Scheibe zerspringt, und der Kopf eines großen grauen Wolfs schaut herein!",
  "sternzeit": null,
  "schritte": [
@@ -102,5 +102,5 @@
   "titel": "Wölfe im Zoo",
   "text": "Berserker nannte man wilde Krieger in nordischen Sagen. Der Londoner Zoo ist einer der ältesten der Welt. Seit 1828 leben dort Tiere. Früher saßen sie in engen Käfigen, heute haben sie mehr Platz."
  },
- "bildLoesung": "buecher/dracula/bilder/dr04_05b_berserker-kommt-heim.svg"
+ "bildLoesung": "buecher/dracula/bilder/dr04_05b_berserker-kommt-heim.webp"
 }

@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Umkehren oder weiterfahren?",
  "buch": "Frankenstein (Mary Shelley)",
- "bild": "buecher/frankenstein/bilder/fr08_03_umkehren-oder-weiterfahren.svg",
+ "bild": "buecher/frankenstein/bilder/fr08_03_umkehren-oder-weiterfahren.webp",
  "szene": "Kapitän Walton schreibt. Liebe Margaret, nun kennst du Viktors Geschichte. Wir sind wieder von Eis eingeschlossen. Einige meiner Männer sind schon gestorben. Heute kamen die Matrosen in meine Kajüte. „Wenn das Eis aufgeht, versprechen Sie uns, dass wir umkehren!“ Viktor richtete sich im Bett auf. „Seid Helden!“, rief er. „Kehrt nicht um!“ Alle schauten mich an. Mein großer Traum vom Nordpol! So nah! Aber da stehen Menschen, die mir vertrauen und die zu ihren Familien wollen.",
  "sternzeit": null,
  "schritte": [
@@ -86,5 +86,5 @@
   "titel": "Zum Nordpol",
   "text": "Erst im zwanzigsten Jahrhundert kamen Menschen bis zum Pol. Dort ist kein Land, nur Eis auf tiefem Meer. Das U-Boot „Nautilus“ tauchte 1958 unter dem Eis hindurch, benannt nach Jules Vernes Unterseeboot!"
  },
- "bildLoesung": "buecher/frankenstein/bilder/fr08_03b_das-schiff-faehrt-heim.svg"
+ "bildLoesung": "buecher/frankenstein/bilder/fr08_03b_das-schiff-faehrt-heim.webp"
 }

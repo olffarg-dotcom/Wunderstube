@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Lucy schläft ein",
  "buch": "Dracula (Bram Stoker)",
- "bild": "buecher/dracula/bilder/dr05_02_lucy-schlaeft-ein.svg",
+ "bild": "buecher/dracula/bilder/dr05_02_lucy-schlaeft-ein.webp",
  "szene": "Doktor Sewards Tagebuch. Wir konnten Lucy nicht retten. Arthur saß bei ihr und hielt ihre Hand. Einmal wollte sie ihn küssen, mit einer ganz fremden, weichen Stimme. Da riss Van Helsing ihn zurück, so stark, dass wir erschraken. „Nicht, wenn Ihnen Ihre Seele lieb ist!“ Dann war Lucy wieder sie selbst. Sie nahm die Hand des Professors. „Mein treuer Freund“, flüsterte sie. „Beschützen Sie ihn, und geben Sie mir Frieden.“ „Ich schwöre es“, sagte er. Dann schlief sie ein, ganz still.",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Wenn jemand stirbt",
   "text": "Trauer ist bei jedem anders. Manche weinen, manche werden still, manche sind wütend. Alles ist richtig. Es hilft, von dem Menschen zu erzählen und nicht allein zu bleiben. Du darfst immer jemanden fragen."
  },
- "bildLoesung": "buecher/dracula/bilder/dr05_02b_das-goldene-kreuz.svg"
+ "bildLoesung": "buecher/dracula/bilder/dr05_02b_das-goldene-kreuz.webp"
 }

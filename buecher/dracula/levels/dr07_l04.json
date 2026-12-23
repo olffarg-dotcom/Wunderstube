@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Nebel im Zimmer",
  "buch": "Dracula (Bram Stoker)",
- "bild": "buecher/dracula/bilder/dr07_04_nebel-im-zimmer.svg",
+ "bild": "buecher/dracula/bilder/dr07_04_nebel-im-zimmer.webp",
  "szene": "Minas Tagebuch. Ich bin so müde. Alle sind fort, und keiner sagt mir etwas. In der Nacht bellen die Hunde. Dann ist es ganz still. Ich schaue aus dem Fenster. Ein dünner weißer Nebelstreif kriecht über das Gras auf das Haus zu, langsam, als wäre er lebendig. Ich lege mich hin und ziehe die Decke über den Kopf. Aber die Luft wird schwer und kalt. Der Nebel kommt durch die Türritzen! Er wird dichter, wie eine Säule. Oben leuchten zwei rote Punkte wie Augen.",
  "sternzeit": null,
  "schritte": [
@@ -88,5 +88,5 @@
   "titel": "Warum wir träumen",
   "text": "Im Schlaf ordnet das Gehirn, was wir erlebt haben. Besonders lebhaft träumen wir gegen Morgen. Albträume sind normal. Es hilft, sie zu erzählen und sich ein gutes Ende auszudenken."
  },
- "bildLoesung": "buecher/dracula/bilder/dr07_04b_muede-am-morgen.svg"
+ "bildLoesung": "buecher/dracula/bilder/dr07_04b_muede-am-morgen.webp"
 }

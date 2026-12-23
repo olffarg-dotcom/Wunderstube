@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Zwei Professoren",
  "buch": "Frankenstein (Mary Shelley)",
- "bild": "buecher/frankenstein/bilder/fr02_03_zwei-professoren.svg",
+ "bild": "buecher/frankenstein/bilder/fr02_03_zwei-professoren.webp",
  "szene": "Viktor erzählt. Mit siebzehn ging ich zum Studieren nach Ingolstadt. Kurz vorher starb meine liebe Mutter. Ich war traurig und ganz allein in der fremden Stadt. Professor Krempe war klein und dick und hatte eine raue Stimme. „Alte Zauberbücher haben Sie gelesen?“, rief er. „Jede Minute davon war verschwendet!“ Professor Waldman war ganz anders. Seine Stimme war die freundlichste, die ich je gehört hatte. „Die neuen Forscher versprechen wenig“, sagte er. „Aber sie vollbringen Wunder! Sie steigen in den Himmel hinauf. Sie wissen, wie das Blut fließt.“",
  "sternzeit": null,
  "schritte": [
@@ -86,5 +86,5 @@
   "titel": "Ingolstadt",
   "text": "Die Stadt an der Donau gibt es wirklich. Dort war bis 1800 eine berühmte Universität. In der „Alten Anatomie“, wo früher Medizinstudenten lernten, ist heute ein Museum für die Geschichte der Medizin."
  },
- "bildLoesung": "buecher/frankenstein/bilder/fr02_03b_sterne-am-fenster.svg"
+ "bildLoesung": "buecher/frankenstein/bilder/fr02_03b_sterne-am-fenster.webp"
 }

@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Der freundliche Richter",
  "buch": "Frankenstein (Mary Shelley)",
- "bild": "buecher/frankenstein/bilder/fr07_04_der-freundliche-richter.svg",
+ "bild": "buecher/frankenstein/bilder/fr07_04_der-freundliche-richter.webp",
  "szene": "Viktor erzählt. Der Richter hieß Kirwin und hatte ein gütiges Gesicht. „Gestern Nacht fanden Fischer einen Toten am Strand“, sagte er. „Kennen Sie ihn?“ Er führte mich in ein Zimmer. Es war Henry! Mein lieber Henry! Ich schrie und fiel um. Zwei Monate lag ich mit Fieber im Gefängnis. Als ich aufwachte, saß Herr Kirwin an meinem Bett. „Ich habe Ihre Briefe gefunden und Ihrem Vater geschrieben“, sagte er. „Er ist hier.“ Ich streckte die Hand aus. „Vater!“",
  "sternzeit": null,
  "schritte": [
@@ -153,5 +153,5 @@
   "titel": "Alibi",
   "text": "Das ist ein lateinisches Wort und heißt „anderswo“. Wer beweisen kann, dass er zur Tatzeit an einem anderen Ort war, kann es nicht gewesen sein. Viktor hat ein Alibi, weil ihn Leute auf der Insel gesehen haben."
  },
- "bildLoesung": "buecher/frankenstein/bilder/fr07_04b_henrys-hut.svg"
+ "bildLoesung": "buecher/frankenstein/bilder/fr07_04b_henrys-hut.webp"
 }

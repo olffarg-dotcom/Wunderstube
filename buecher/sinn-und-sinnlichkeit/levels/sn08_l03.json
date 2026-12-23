@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Die lange Nacht",
  "buch": "Sinn und Sinnlichkeit (Jane Austen)",
- "bild": "buecher/sinn-und-sinnlichkeit/bilder/sn08_03_die-lange-nacht.svg",
+ "bild": "buecher/sinn-und-sinnlichkeit/bilder/sn08_03_die-lange-nacht.webp",
  "szene": "Elinor sitzt die ganze Nacht am Bett. Stunde um Stunde ruft Marianne nach der Mutter. Um fünf kommt endlich der Apotheker. „Ich probiere eine andere Medizin“, sagt er. Es hilft nicht! Am Morgen ist Marianne ganz schwach. Mrs. Jennings weint. Doch gegen Mittag fühlt Elinor wieder den Puls. Ist er kräftiger? Sie wartet. Sie wagt nicht zu hoffen. Eine halbe Stunde später schaut Marianne sie an, müde, aber klar. Um vier sagt der Apotheker: „Sie ist über den Berg!“",
  "sternzeit": null,
  "schritte": [
@@ -88,5 +88,5 @@
   "titel": "Der Puls",
   "text": "Lege zwei Finger innen ans Handgelenk unter dem Daumen. Jedes Klopfen ist ein Herzschlag. Kinder haben in Ruhe etwa 80 bis 100 Schläge in der Minute, Erwachsene etwas weniger. Zähl mal nach!"
  },
- "bildLoesung": "buecher/sinn-und-sinnlichkeit/bilder/sn08_03b_ueber-den-berg.svg"
+ "bildLoesung": "buecher/sinn-und-sinnlichkeit/bilder/sn08_03b_ueber-den-berg.webp"
 }

@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Was kann ein Vampir?",
  "buch": "Dracula (Bram Stoker)",
- "bild": "buecher/dracula/bilder/dr06_03_was-kann-ein-vampir.svg",
+ "bild": "buecher/dracula/bilder/dr06_03_was-kann-ein-vampir.webp",
  "szene": "Minas Tagebuch. Wir sitzen alle um den großen Tisch. Professor Van Helsing steht auf. „Es gibt Vampire“, sagt er ernst. „Dieser ist so stark wie zwanzig Männer. Er kann als Wolf kommen, als Fledermaus oder als Nebel. Er wirft keinen Schatten, und kein Spiegel zeigt ihn. Aber er ist nicht frei! Er darf ein Haus nur betreten, wenn ihn jemand hereinbittet. Am Tag hat er keine Macht. Über fließendes Wasser kommt er nur bei Ebbe oder Flut. Knoblauch und das Kreuz halten ihn auf. Und er muss in Erde aus seiner Heimat ruhen.“",
  "sternzeit": null,
  "schritte": [
@@ -96,5 +96,5 @@
   "titel": "Vampirregeln",
   "text": "Dass Vampire kein Spiegelbild haben, steht in keiner alten Sage. Das hat sich vermutlich Bram Stoker ausgedacht. Dass sie in der Sonne zerfallen, kam erst 1922 in einem Stummfilm dazu. Im Buch geht Dracula sogar am Tag spazieren."
  },
- "bildLoesung": "buecher/dracula/bilder/dr06_03b_nebel-wolf-fledermaus.svg"
+ "bildLoesung": "buecher/dracula/bilder/dr06_03b_nebel-wolf-fledermaus.webp"
 }

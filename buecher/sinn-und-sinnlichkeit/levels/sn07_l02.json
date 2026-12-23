@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Hinter der Tür",
  "buch": "Sinn und Sinnlichkeit (Jane Austen)",
- "bild": "buecher/sinn-und-sinnlichkeit/bilder/sn07_02_hinter-der-tuer.svg",
+ "bild": "buecher/sinn-und-sinnlichkeit/bilder/sn07_02_hinter-der-tuer.webp",
  "szene": "Sonntag im Park. Halb London geht spazieren. Da hakt sich Nancy bei Elinor ein. „Ich muss Ihnen etwas erzählen! Edward war gestern bei Lucy. Er hat gesagt: Ich bin jetzt arm. Du kannst unsere Verlobung lösen, wenn du willst. Aber Lucy hat gesagt: Niemals! Ich komme mit ganz wenig aus!“ „Hat er das vor dir gesagt?“, fragt Elinor. „Aber nein!“, kichert Nancy. „Die beiden waren im Wohnzimmer. Ich stand hinter der Tür und habe gelauscht.“ „Nancy!“, ruft Elinor entsetzt.",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Darf man lauschen?",
   "text": "Nein! Was andere hinter verschlossener Tür reden, gehört ihnen. Das gilt auch für Briefe, Tagebücher und Handys. In Deutschland steht das Briefgeheimnis sogar im Grundgesetz."
  },
- "bildLoesung": "buecher/sinn-und-sinnlichkeit/bilder/sn07_02b_nancy-lauscht.svg"
+ "bildLoesung": "buecher/sinn-und-sinnlichkeit/bilder/sn07_02b_nancy-lauscht.webp"
 }

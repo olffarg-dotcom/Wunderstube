@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Justine ist unschuldig!",
  "buch": "Frankenstein (Mary Shelley)",
- "bild": "buecher/frankenstein/bilder/fr03_04_justine-ist-unschuldig.svg",
+ "bild": "buecher/frankenstein/bilder/fr03_04_justine-ist-unschuldig.webp",
  "szene": "Viktor erzählt. „Wir wissen schon, wer es war“, sagte mein Bruder Ernst traurig. „Justine!“ „Die gute Justine? Niemals!“ Man hatte das Kettchen in ihrer Tasche gefunden. Sie konnte nicht erklären, wie es dorthin gekommen war. In jener Nacht hatte sie William gesucht und in einer Scheune geschlafen. Nun stand sie vor Gericht, ganz ruhig, in Schwarz. Alle starrten sie böse an. Elizabeth sprach tapfer für sie. Aber nur ich kannte die Wahrheit. Und ich schwieg.",
  "sternzeit": null,
  "schritte": [
@@ -146,5 +146,5 @@
   "titel": "Unschuldig verurteilt",
   "text": "Auch heute irren sich Gerichte manchmal. Darum gilt: Im Zweifel für den Angeklagten. Wer Zweifel an der Schuld hat, muss freisprechen. Jeder Angeklagte darf einen Anwalt haben, auch wenn er kein Geld hat."
  },
- "bildLoesung": "buecher/frankenstein/bilder/fr03_04b_viktor-in-den-bergen.svg"
+ "bildLoesung": "buecher/frankenstein/bilder/fr03_04b_viktor-in-den-bergen.webp"
 }

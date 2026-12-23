@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Was hörst du, Mina?",
  "buch": "Dracula (Bram Stoker)",
- "bild": "buecher/dracula/bilder/dr09_01_was-hoerst-du-mina.svg",
+ "bild": "buecher/dracula/bilder/dr09_01_was-hoerst-du-mina.webp",
  "szene": "Jonathans Tagebuch. Noch vor Sonnenaufgang weckt mich Mina. „Hol schnell den Professor! Er soll mich hypnotisieren. Ich glaube, dann kann ich sehen, wo der Graf ist!“ Seit dem Biss sind sie miteinander verbunden. Van Helsing bewegt langsam die Hände vor ihrem Gesicht. Ihre Augen schließen sich. „Wo bist du?“, fragt er leise. „Ich weiß nicht. Es ist alles dunkel.“ „Was hörst du?“ „Wasser. Kleine Wellen plätschern draußen. Männer laufen über mir. Und eine schwere Kette knarrt.“",
  "sternzeit": null,
  "schritte": [
@@ -42,5 +42,5 @@
   "titel": "Hypnose",
   "text": "Dabei ist man sehr entspannt und achtet nur noch auf eine Stimme. Ärzte nutzen das manchmal gegen Schmerzen oder Angst. Gedanken eines anderen lesen kann man damit nicht. Das geht nur in Geschichten."
  },
- "bildLoesung": "buecher/dracula/bilder/dr09_01b_kiste-im-schiffsbauch.svg"
+ "bildLoesung": "buecher/dracula/bilder/dr09_01b_kiste-im-schiffsbauch.webp"
 }

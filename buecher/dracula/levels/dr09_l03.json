@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Überlistet!",
  "buch": "Dracula (Bram Stoker)",
- "bild": "buecher/dracula/bilder/dr09_03_ueberlistet.svg",
+ "bild": "buecher/dracula/bilder/dr09_03_ueberlistet.webp",
  "szene": "Doktor Sewards Tagebuch. Wir warten in Varna. Tag für Tag fragt der Professor Mina bei Sonnenaufgang: „Was hörst du?“ „Wellen und rauschendes Wasser.“ Ein Telegramm nach dem anderen kommt: Das Schiff ist noch nicht da. Dann das nächste: „Czarina Catherine heute um ein Uhr in Galatz eingelaufen.“ Galatz? Das ist ein ganz anderer Hafen! Er hat uns überlistet und ist an Varna vorbeigefahren. „Wann fährt der nächste Zug nach Galatz?“, ruft der Professor. „Morgen früh um halb sieben“, sagt Mina sofort.",
  "sternzeit": null,
  "schritte": [
@@ -103,5 +103,5 @@
   "titel": "Der Orient-Express",
   "text": "Ein Teil der Reise führt mit diesem berühmten Zug. Ab 1883 fuhr er von Paris in Richtung Konstantinopel, das heute Istanbul heißt. Es gab Schlafwagen, feine Speisen und Lampen aus Messing."
  },
- "bildLoesung": "buecher/dracula/bilder/dr09_03b_zug-durch-die-ebene.svg"
+ "bildLoesung": "buecher/dracula/bilder/dr09_03b_zug-durch-die-ebene.webp"
 }

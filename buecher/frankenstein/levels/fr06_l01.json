@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Das leere Haus",
  "buch": "Frankenstein (Mary Shelley)",
- "bild": "buecher/frankenstein/bilder/fr06_01_das-leere-haus.svg",
+ "bild": "buecher/frankenstein/bilder/fr06_01_das-leere-haus.webp",
  "szene": "Das Geschöpf erzählt. In der Nacht heulte ich im Wald wie ein wildes Tier. Dann wurde ich ruhiger. Der alte Vater war doch gut zu mir gewesen! Ich wollte zurück und alles erklären. Aber das Haus blieb dunkel. Am Morgen kam Felix mit einem fremden Mann. „Wir ziehen sofort aus“, sagte er. „Mein Vater ist in Gefahr. Meine Frau und meine Schwester haben sich so erschrocken. Wir können hier nie wieder wohnen.“ Ich sah sie nie wieder. Meine Freunde waren fort. Wegen mir.",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Wohin mit der Wut?",
   "text": "Wut ist ein starkes Gefühl und darf sein. Kaputtmachen hilft aber nicht. Besser: laufen, in ein Kissen boxen, laut singen oder jemandem erzählen, was passiert ist. Hinter Wut steckt oft Traurigkeit."
  },
- "bildLoesung": "buecher/frankenstein/bilder/fr06_01b_ferner-feuerschein.svg"
+ "bildLoesung": "buecher/frankenstein/bilder/fr06_01b_ferner-feuerschein.webp"
 }

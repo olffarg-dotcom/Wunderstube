@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Die einsame Insel",
  "buch": "Frankenstein (Mary Shelley)",
- "bild": "buecher/frankenstein/bilder/fr07_02_die-einsame-insel.svg",
+ "bild": "buecher/frankenstein/bilder/fr07_02_die-einsame-insel.webp",
  "szene": "Viktor erzählt. Ganz im Norden Schottlands liegen die Orkney-Inseln. Ich suchte mir die kleinste aus, fast nur ein Fels im Meer. Fünf Leute wohnten dort. In einer schiefen Hütte arbeitete ich an dem zweiten Wesen. Eines Abends ging der Mond auf. Da dachte ich zum ersten Mal richtig nach. Was, wenn sie noch böser wird? Was, wenn sie ihn nicht mag? Was, wenn sie Kinder bekommen? Darf ich das allen Menschen antun, nur damit ich meine Ruhe habe? Ich schaute auf. Am Fenster stand er und grinste.",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Die Orkney-Inseln",
   "text": "Es sind etwa siebzig Inseln nördlich von Schottland, zwanzig davon bewohnt. Im Sommer wird es nachts kaum dunkel. Dort stehen Steinhäuser, die fünftausend Jahre alt sind, älter als die Pyramiden!"
  },
- "bildLoesung": "buecher/frankenstein/bilder/fr07_02b_das-geschoepf-geht.svg"
+ "bildLoesung": "buecher/frankenstein/bilder/fr07_02b_das-geschoepf-geht.webp"
 }

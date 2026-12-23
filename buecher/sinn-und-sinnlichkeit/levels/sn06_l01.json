@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Das Etui für Zahnstocher",
  "buch": "Sinn und Sinnlichkeit (Jane Austen)",
- "bild": "buecher/sinn-und-sinnlichkeit/bilder/sn06_01_das-etui-fuer-zahnstocher.svg",
+ "bild": "buecher/sinn-und-sinnlichkeit/bilder/sn06_01_das-etui-fuer-zahnstocher.webp",
  "szene": "Elinor muss mit Marianne zum Juwelier. Der Laden ist voll. Vor ihnen steht ein feiner Herr und bestellt ein Etui für seine Zahnstocher. Er prüft eins nach dem anderen. Zu groß! Zu klein! Zu rund! Eine Viertelstunde lang redet er nur darüber. Ab und zu starrt er die Schwestern frech an. Endlich steht es fest: aus Elfenbein, mit Gold und Perlen. „Aber beeilen Sie sich!“, sagt er, als ginge es um sein Leben. Dann stolziert er hinaus. Und wer kommt da herein? Bruder John!",
  "sternzeit": null,
  "schritte": [
@@ -16,37 +16,95 @@
     {
      "id": "z1",
      "name": "Etui aus Elfenbein",
-     "x": 26,
-     "y": 24,
-     "r": 11
+     "x": 90.5,
+     "y": 33.0,
+     "r": 5.5,
+     "flaechen": [
+      {
+       "x": 85,
+       "y": 28.5,
+       "w": 11,
+       "h": 9.0
+      }
+     ]
     },
     {
      "id": "z2",
      "name": "Perlen",
-     "x": 72,
-     "y": 30,
-     "r": 11
+     "x": 85.0,
+     "y": 75.8,
+     "r": 6.7,
+     "flaechen": [
+      {
+       "x": 71,
+       "y": 72,
+       "w": 28,
+       "h": 7.5
+      }
+     ]
     },
     {
      "id": "z3",
-     "name": "Waage†",
-     "x": 47,
-     "y": 50,
-     "r": 11
+     "name": "Waage",
+     "x": 92.0,
+     "y": 64.5,
+     "r": 8.0,
+     "flaechen": [
+      {
+       "x": 84,
+       "y": 57,
+       "w": 16,
+       "h": 14.9
+      }
+     ]
     },
     {
      "id": "z4",
      "name": "Handschuhe",
-     "x": 25,
-     "y": 74,
-     "r": 11
+     "x": 60.5,
+     "y": 81.2,
+     "r": 10.2,
+     "flaechen": [
+      {
+       "x": 50,
+       "y": 75.5,
+       "w": 20.9,
+       "h": 11.5
+      },
+      {
+       "x": 71,
+       "y": 79.6,
+       "w": 9,
+       "h": 6.4
+      }
+     ]
     },
     {
      "id": "z5",
-     "name": "Vergrößerungsglas†",
-     "x": 74,
-     "y": 76,
-     "r": 11
+     "name": "Vergrößerungsglas",
+     "x": 90.0,
+     "y": 83.5,
+     "r": 6.2,
+     "flaechen": [
+      {
+       "x": 80.1,
+       "y": 80,
+       "w": 19.9,
+       "h": 7
+      },
+      {
+       "x": 75,
+       "y": 86.1,
+       "w": 5,
+       "h": 4.9
+      },
+      {
+       "x": 80.1,
+       "y": 87.1,
+       "w": 9.9,
+       "h": 3.9
+      }
+     ]
     }
    ],
    "stoerer": [],
@@ -69,5 +127,5 @@
   "titel": "Elfenbein",
   "text": "Es stammt aus den Stoßzähnen von Elefanten. Dafür wurden Millionen Tiere getötet. Seit 1989 ist der Handel damit zwischen den Ländern der Welt verboten. Zahnstocher aus Holz gehen genauso gut, ganz ohne Etui."
  },
- "bildLoesung": "buecher/sinn-und-sinnlichkeit/bilder/sn06_01b_john-gibt-rat.svg"
+ "bildLoesung": "buecher/sinn-und-sinnlichkeit/bilder/sn06_01b_john-gibt-rat.webp"
 }

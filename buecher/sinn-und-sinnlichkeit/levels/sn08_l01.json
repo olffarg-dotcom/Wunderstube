@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Nasse Strümpfe",
  "buch": "Sinn und Sinnlichkeit (Jane Austen)",
- "bild": "buecher/sinn-und-sinnlichkeit/bilder/sn08_01_nasse-struempfe.svg",
+ "bild": "buecher/sinn-und-sinnlichkeit/bilder/sn08_01_nasse-struempfe.webp",
  "szene": "Es ist April. Endlich geht es nach Hause! Unterwegs bleiben sie bei Mrs. Palmer in Cleveland. Das ist nicht weit von Willoughbys Haus. Marianne läuft sofort hinaus in den Park. Auf einem Hügel steht ein kleiner Tempel wie in Griechenland. Von dort schaut sie in die Ferne und denkt an ihn. Es regnet, und sie geht trotzdem. Zwei Abende lang wandert sie dorthin, wo die Bäume am ältesten sind und das Gras am höchsten und am nassesten ist. Danach sitzt sie in ihren nassen Schuhen am Kamin.",
  "sternzeit": null,
  "schritte": [
@@ -103,5 +103,5 @@
   "titel": "Wird man von Kälte krank?",
   "text": "Eine Erkältung kommt von Viren, nicht vom Regen. Aber wer friert, kann sich schlechter gegen Viren wehren. Also: trockene Socken an! Und Hände waschen hilft noch mehr."
  },
- "bildLoesung": "buecher/sinn-und-sinnlichkeit/bilder/sn08_01b_am-kamin.svg"
+ "bildLoesung": "buecher/sinn-und-sinnlichkeit/bilder/sn08_01b_am-kamin.webp"
 }

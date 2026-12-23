@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Das Mädchen im Fluss",
  "buch": "Frankenstein (Mary Shelley)",
- "bild": "buecher/frankenstein/bilder/fr06_02_das-maedchen-im-fluss.svg",
+ "bild": "buecher/frankenstein/bilder/fr06_02_das-maedchen-im-fluss.webp",
  "szene": "Das Geschöpf erzählt. Ich wanderte viele Wochen nach Genf, immer nachts. Einmal schien im Frühling die Sonne so warm, dass ich am Tag weiterging. Ich war fast wieder froh. Da kam ein Mädchen lachend durch den Wald gelaufen. Es spielte Fangen! Am steilen Ufer rutschte es aus und fiel in den reißenden Fluss. Ich dachte nicht nach. Ich sprang hinein! Das eiskalte Wasser riss an mir. Dort! Ihr Arm! Halte durch, kleines Mädchen, gleich haben wir es geschafft!",
  "sternzeit": null,
  "schritte": [
@@ -103,5 +103,5 @@
   "titel": "Wenn jemand ins Wasser fällt",
   "text": "Spring nicht hinterher! Ruf laut um Hilfe, wähle den Notruf 112 und wirf etwas, das schwimmt: einen Ring, einen Ball, einen Kanister. Das Geschöpf ist riesig und stark. Wir sind es nicht."
  },
- "bildLoesung": "buecher/frankenstein/bilder/fr06_02b_der-mann-laeuft-davon.svg"
+ "bildLoesung": "buecher/frankenstein/bilder/fr06_02b_der-mann-laeuft-davon.webp"
 }

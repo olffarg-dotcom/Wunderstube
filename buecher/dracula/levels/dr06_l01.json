@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Alle Blätter in eine Reihe",
  "buch": "Dracula (Bram Stoker)",
- "bild": "buecher/dracula/bilder/dr06_01_alle-blaetter-in-eine-reihe.svg",
+ "bild": "buecher/dracula/bilder/dr06_01_alle-blaetter-in-eine-reihe.webp",
  "szene": "Minas Tagebuch. Jonathan und ich wohnen jetzt bei Doktor Seward in der Klinik. Er spricht sein Tagebuch auf Wachsrollen, in einen Apparat mit Trichter. „Wie finden Sie darin etwas wieder?“, frage ich. Er wird rot. „Daran habe ich nie gedacht!“ Also höre ich alles an und tippe es ab, Tag und Nacht. Jonathans Reise, meine Notizen aus Whitby, das Logbuch, die Zeitungen, Lucys letzte Tage. Jedes Blatt kommt nach dem Datum auf einen Stapel. Und plötzlich sehen wir eine ganze Geschichte!",
  "sternzeit": null,
  "schritte": [
@@ -88,5 +88,5 @@
   "titel": "Der Phonograph",
   "text": "Thomas Edison baute 1877 das erste Gerät, das Stimmen aufnehmen konnte. Eine Nadel ritzte den Ton in eine Rolle. Zuerst aus Folie, später aus Wachs. Es war der Urgroßvater unserer Sprachnachrichten."
  },
- "bildLoesung": "buecher/dracula/bilder/dr06_01b_blick-auf-carfax.svg"
+ "bildLoesung": "buecher/dracula/bilder/dr06_01b_blick-auf-carfax.webp"
 }

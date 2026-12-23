@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Nachricht aus Budapest",
  "buch": "Dracula (Bram Stoker)",
- "bild": "buecher/dracula/bilder/dr04_02_nachricht-aus-budapest.svg",
+ "bild": "buecher/dracula/bilder/dr04_02_nachricht-aus-budapest.webp",
  "szene": "Minas Tagebuch. Endlich ein Brief! Eine Krankenschwester schreibt aus Budapest: „Herr Jonathan Harker liegt seit fast sechs Wochen bei uns. Er hat hohes Fieber und redet von Wölfen und Geistern. Es geht ihm besser.“ Er lebt! Ich reise sofort zu ihm. Wie dünn und blass er ist! „Mina“, sagt er, „in diesem Heft steht alles, was passiert ist. Ich weiß nicht, ob es wahr war oder nur Fieber. Lies es, wenn du willst. Aber sprich nie mit mir darüber, außer es muss sein.“",
  "sternzeit": null,
  "schritte": [
@@ -86,5 +86,5 @@
   "titel": "Siegel",
   "text": "Früher verschloss man Briefe mit heißem Wachs und drückte einen Stempel oder Ring hinein. War das Siegel zerbrochen, wusste man: Jemand hat heimlich gelesen. Eine Art Passwort aus Wachs!"
  },
- "bildLoesung": "buecher/dracula/bilder/dr04_02b_das-versiegelte-heft.svg"
+ "bildLoesung": "buecher/dracula/bilder/dr04_02b_das-versiegelte-heft.webp"
 }

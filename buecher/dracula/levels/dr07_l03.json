@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Die Spur der Kisten",
  "buch": "Dracula (Bram Stoker)",
- "bild": "buecher/dracula/bilder/dr07_03_die-spur-der-kisten.svg",
+ "bild": "buecher/dracula/bilder/dr07_03_die-spur-der-kisten.webp",
  "szene": "Jonathans Tagebuch. Ich frage mich durch ganz London. Zuerst finde ich den Fuhrmann Smollet. Er hat ein dickes Notizbuch mit Eselsohren. „Sechs Kisten brachte ich nach Mile End, sechs nach Bermondsey“, liest er vor. Ein anderer, Bloxam, erinnert sich auch: „Neun Kisten! In ein staubiges altes Haus am Piccadilly, neben einer Kirche. Und so ein alter Herr half mir tragen. Der war stark! Der hob die Kisten wie ein Pfund Tee!“ Ich rechne im Kopf. Sechs und sechs und neun …",
  "sternzeit": null,
  "schritte": [
@@ -100,5 +100,5 @@
   "titel": "Rechnen wie Jonathan",
   "text": "Er weiß: Es waren fünfzig Kisten. Neunundzwanzig sind da. Fünfzig minus neunundzwanzig ergibt einundzwanzig. Dann sucht er, bis sechs plus sechs plus neun genau stimmt. So prüft man, ob nichts fehlt."
  },
- "bildLoesung": "buecher/dracula/bilder/dr07_03b_das-staubige-haus.svg"
+ "bildLoesung": "buecher/dracula/bilder/dr07_03b_das-staubige-haus.webp"
 }

@@ -71,6 +71,18 @@ T[10, 3] = [('fragen', 'Warum freut sich der Professor?', ['† Es ist wie eine 
 T[10, 4] = [('leiste', '† Erst muss der Wagen stehen, dann kommt die Kiste dran.'),
   ('folge', 'Fünf Zeichen am Himmel und auf der Erde. Merke sie dir!', 'Zeichen', ['Schnee', 'Hufschlag', 'Wolfsgeheul', 'Rote Sonne', 'Stille'], '† Erst fällt Schnee, dann hört man die Pferde. Am Ende ist es ganz still.')]
 T[10, 5] = [('fragen', 'Was ist aus allen geworden?', ['† So bleibt der tapfere Freund bei ihnen.', '† Niemand wohnt mehr dort.', '† Er ist wie ein Großvater für ihn.'])]
-FLAECHEN = {}  # Suchbilder: Tippflächen nach den fertigen Bildern (Rechtecke x0, y0, x1, y1 in %), Muster in je_daten.py
+FLAECHEN = {  # Suchbilder: Tippflächen nach den fertigen Bildern (Rechtecke x0, y0, x1, y1 in %)
+ (1, 4): ([('Weißer Schnurrbart', (59, 34.6, 72, 39)), ('Spitze Ohren', (68.5, 30, 76, 34.5)), ('Schwarzer Anzug', (49, 39.1, 82.9, 60.5), (47, 60.6, 62, 78)), ('Silberne Lampe', (83, 28, 92, 50.5)),
+           ('Brathuhn', (82, 60.6, 100, 68.5))], []),
+ (2, 3): ([('Kletternder Graf', (35, 55, 53, 69), (47.1, 69.1, 53, 75.9), (47.1, 76, 62, 91)), ('Mantel wie Flügel', (11, 69.1, 47, 82), (53.1, 61, 76, 75.9)),
+           ('Vollmond', (62, 1, 93, 5.9), (62, 14.1, 93, 19), (62, 6, 67.9, 14)), ('Fledermaus', (68, 6, 91, 14)), ('Fenster mit Kerze', (18, 7, 44, 30))], []),
+ (4, 3): ([('Schwarze Arzttasche', (7, 79.5, 41, 99)), ('Brille', (6, 66, 19, 71)), ('Wasserkrug', (0, 57, 11, 65.9), (0, 66, 5.9, 69.5)), ('Offenes Fenster', (0, 4, 23, 42)), ('Samtband', (25, 51.5, 35, 55))], []),
+ (5, 3): ([('Mann mit Spitzbart', (72, 28.5, 86.9, 57)), ('Dame in der Kutsche', (32, 33, 46, 52), (13, 38, 31.9, 52)), ('Riesiger Hut', (31, 26, 47, 32.9)), ('Blumenmädchen', (87, 38, 100, 64)),
+           ('Laterne', (60, 2, 76, 21), (64, 21.1, 71.5, 59), (16, 17, 24, 29), (84, 20, 91, 28.4))], []),
+ (6, 4): ([('Goldenes Kreuz', (37, 61.5, 57, 70.5)), ('Minas Schreibheft', (25, 66, 36.9, 74), (37, 70.6, 45, 73.5)), ('Lampe', (61, 55, 74, 69), (65, 16, 75, 27)),
+           ('Landkarte', (37, 73.6, 45, 80), (45.1, 70.6, 76, 81)), ('Fledermaus am Fenster', (26, 17.5, 46, 25.5))], []),
+ (8, 3): ([('Zerbrochenes Fenster', (10, 4, 36, 30), (30, 30.1, 42, 38)), ('Goldstücke', (18, 83, 49, 90.5)), ('Geldscheine', (49.1, 88, 80, 100), (46, 92, 49, 100)), ('Telegramm', (83, 66.5, 100, 76.5)), ('Kreuz', (65, 28.5, 74, 37))], []),
+ (9, 2): ([('Strohhut', (30.5, 56.5, 43, 61)), ('Große Kiste', (51, 62.5, 88, 82)), ('Pferdewagen', (6, 51, 30.4, 78), (48, 82.1, 98, 97), (88.1, 72, 99, 82)), ('Schimpfender Kapitän', (76, 40.5, 99, 52)), ('Nebelbank', (0, 29, 47, 43))], []),
+}
 
 if __name__ == '__main__': bauen('dracula', 'Dracula (Bram Stoker)', 'dr', T, 10, FLAECHEN)

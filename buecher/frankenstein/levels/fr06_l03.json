@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "William",
  "buch": "Frankenstein (Mary Shelley)",
- "bild": "buecher/frankenstein/bilder/fr06_03_william.svg",
+ "bild": "buecher/frankenstein/bilder/fr06_03_william.webp",
  "szene": "Das Geschöpf erzählt. Endlich war ich bei Genf. Müde legte ich mich zwischen die Büsche. Da kam ein kleiner Junge angehüpft, mit Locken und blauen Augen. Ich dachte: Er ist noch so klein! Vielleicht hat er noch nicht gelernt, sich zu fürchten. Vielleicht kann er mein Freund werden! Ich nahm seine Hand. „Hab keine Angst!“ Aber er schrie: „Lass mich los, du Ungeheuer! Mein Papa heißt Frankenstein! Der bestraft dich!“ Frankenstein? Dein Name, Viktor! Da wurde alles in mir schwarz.",
  "sternzeit": null,
  "schritte": [
@@ -88,5 +88,5 @@
   "titel": "Erklären und entschuldigen",
   "text": "Man kann verstehen, warum jemand etwas Böses getan hat, und es trotzdem falsch finden. Verstehen hilft uns, es beim nächsten Mal zu verhindern. Verantwortlich bleibt der, der es tut."
  },
- "bildLoesung": "buecher/frankenstein/bilder/fr06_03b_das-kettchen.svg"
+ "bildLoesung": "buecher/frankenstein/bilder/fr06_03b_das-kettchen.webp"
 }

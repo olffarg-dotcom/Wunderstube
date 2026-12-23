@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Der blinde Mann",
  "buch": "Frankenstein (Mary Shelley)",
- "bild": "buecher/frankenstein/bilder/fr05_05_der-blinde-mann.svg",
+ "bild": "buecher/frankenstein/bilder/fr05_05_der-blinde-mann.webp",
  "szene": "Das Geschöpf erzählt. Die Sonne schien auf die roten Blätter. Safie, Agatha und Felix gingen spazieren. Der alte Vater blieb allein und spielte Gitarre. Jetzt! Meine Knie zitterten, und ich fiel hin. Ich stand wieder auf. Ich klopfte. „Wer ist da? Kommen Sie herein!“ „Verzeihen Sie die Störung“, sagte ich. „Ich bin ein müder Reisender. Darf ich mich kurz an Ihr Feuer setzen?“ „Gern“, sagte er freundlich. „Meine Kinder sind fort. Und leider bin ich blind.“ Er lächelte in meine Richtung. Noch nie hatte mich jemand angelächelt.",
  "sternzeit": null,
  "schritte": [
@@ -153,5 +153,5 @@
   "titel": "Erschrecken",
   "text": "Felix will seinen Vater beschützen. Er sieht nur einen Riesen, der den alten Mann festhält. Wer erschrickt, denkt nicht nach. Darum hilft es, einmal tief zu atmen und zu fragen: Was ist hier los?"
  },
- "bildLoesung": "buecher/frankenstein/bilder/fr05_05b_fort-in-den-wald.svg"
+ "bildLoesung": "buecher/frankenstein/bilder/fr05_05b_fort-in-den-wald.webp"
 }

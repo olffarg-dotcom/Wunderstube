@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Die ersten Tage",
  "buch": "Frankenstein (Mary Shelley)",
- "bild": "buecher/frankenstein/bilder/fr04_02_die-ersten-tage.svg",
+ "bild": "buecher/frankenstein/bilder/fr04_02_die-ersten-tage.webp",
  "szene": "Das Geschöpf erzählt. Ich weiß kaum noch, wie alles anfing. Licht, Lärm und Gerüche, alles auf einmal! Ich fror und wusste nicht, was Frieren ist. Ich lief in den Wald und setzte mich hin und weinte. Da stieg ein sanftes, rundes Licht zwischen den Bäumen auf. Der Mond! Ich staunte. Am Morgen sangen kleine Tiere mit Flügeln. Ich wollte auch so singen, aber meine Stimme machte mir selbst Angst. Dann fand ich etwas Warmes, Helles. Feuer! Ich freute mich so, dass ich hineinfasste. Aua!",
  "sternzeit": null,
  "schritte": [
@@ -42,5 +42,5 @@
   "titel": "Feuer braucht drei Dinge",
   "text": "Etwas Brennbares, Luft und genug Hitze. Fehlt eins davon, geht es aus. Nasses Holz brennt schlecht, weil die Hitze erst das Wasser verdampfen muss. Feuer machen nur mit Erwachsenen!"
  },
- "bildLoesung": "buecher/frankenstein/bilder/fr04_02b_das-erste-feuer.svg"
+ "bildLoesung": "buecher/frankenstein/bilder/fr04_02b_das-erste-feuer.webp"
 }

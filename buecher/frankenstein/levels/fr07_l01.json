@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Reise mit Henry",
  "buch": "Frankenstein (Mary Shelley)",
- "bild": "buecher/frankenstein/bilder/fr07_01_reise-mit-henry.svg",
+ "bild": "buecher/frankenstein/bilder/fr07_01_reise-mit-henry.webp",
  "szene": "Viktor erzählt. Ich sagte zu Hause, dass ich nach England fahren muss. Den Grund verriet ich nicht. „Und wenn du zurückkommst, heiraten wir“, sagte Elizabeth. Henry durfte mit! Wir fuhren mit dem Boot den Rhein hinunter. Er war glücklich über alles: die Sonne, die Berge, die alten Burgen auf den Felsen, die Weinberge und die kleinen Dörfer. „Das ist schöner als die Schweiz!“, rief er. Ich lächelte. Aber in jedem Schatten am Ufer suchte ich eine riesige Gestalt.",
  "sternzeit": null,
  "schritte": [
@@ -16,37 +16,89 @@
     {
      "id": "z1",
      "name": "Burgruine",
-     "x": 26,
-     "y": 24,
-     "r": 11
+     "x": 20.0,
+     "y": 20.5,
+     "r": 16.9,
+     "flaechen": [
+      {
+       "x": 1,
+       "y": 11,
+       "w": 38,
+       "h": 19
+      }
+     ]
     },
     {
      "id": "z2",
      "name": "Weinberg",
-     "x": 72,
-     "y": 30,
-     "r": 11
+     "x": 22.5,
+     "y": 46.8,
+     "r": 16.4,
+     "flaechen": [
+      {
+       "x": 0,
+       "y": 37.5,
+       "w": 45,
+       "h": 18.5
+      }
+     ]
     },
     {
      "id": "z3",
      "name": "Kirchturm",
-     "x": 47,
-     "y": 50,
-     "r": 11
+     "x": 55.0,
+     "y": 41.5,
+     "r": 4.0,
+     "flaechen": [
+      {
+       "x": 51,
+       "y": 34,
+       "w": 8,
+       "h": 15
+      }
+     ]
     },
     {
      "id": "z4",
      "name": "Weidenbaum",
-     "x": 25,
-     "y": 74,
-     "r": 11
+     "x": 76.0,
+     "y": 17.4,
+     "r": 24.0,
+     "flaechen": [
+      {
+       "x": 52,
+       "y": 1,
+       "w": 48,
+       "h": 32.9
+      },
+      {
+       "x": 62,
+       "y": 34,
+       "w": 38,
+       "h": 8.3
+      },
+      {
+       "x": 66,
+       "y": 42.4,
+       "w": 14,
+       "h": 7.6
+      }
+     ]
     },
     {
      "id": "z5",
-     "name": "Dunkle Gestalt†",
-     "x": 74,
-     "y": 76,
-     "r": 11
+     "name": "Dunkle Gestalt",
+     "x": 89.2,
+     "y": 55.2,
+     "r": 8.8,
+     "flaechen": [
+      {
+       "x": 80.5,
+       "y": 42.4,
+       "w": 17.5,
+       "h": 25.6
+      }
+     ]
     }
    ],
    "stoerer": [],
@@ -69,5 +121,5 @@
   "titel": "Burg Frankenstein",
   "text": "Bei Darmstadt, nicht weit vom Rhein, steht wirklich eine Burg Frankenstein! Mary Shelley fuhr 1814 ganz in der Nähe auf dem Rhein. Ob sie den Namen von dort hat, weiß niemand sicher."
  },
- "bildLoesung": "buecher/frankenstein/bilder/fr07_01b_abschied-in-schottland.svg"
+ "bildLoesung": "buecher/frankenstein/bilder/fr07_01b_abschied-in-schottland.webp"
 }

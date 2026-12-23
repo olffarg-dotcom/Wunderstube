@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Lauter Einladungen",
  "buch": "Sinn und Sinnlichkeit (Jane Austen)",
- "bild": "buecher/sinn-und-sinnlichkeit/bilder/sn02_01_lauter-einladungen.svg",
+ "bild": "buecher/sinn-und-sinnlichkeit/bilder/sn02_01_lauter-einladungen.webp",
  "szene": "Barton Cottage ist klein, aber hell. Rundherum sind grüne Hügel, Wälder und Wiesen. Marianne stellt ihr Klavier auf, Elinor hängt ihre Bilder an die Wand. Da poltert schon Sir John herein! „Willkommen, willkommen! Ihr esst jeden Tag bei uns!“ Er schickt einen Korb voll Gemüse und Obst. Er liebt Gäste über alles. Je mehr Lärm, desto besser! Seine Frau, Lady Middleton, ist elegant und ziemlich langweilig. Sie redet nur über ihre vier Kinder. Und ihre Mutter, Mrs. Jennings, ist dick und lustig. Sie möchte alle Leute verheiraten.",
  "sternzeit": null,
  "schritte": [
@@ -100,5 +100,5 @@
   "titel": "Mit wem isst du?",
   "text": "Auf dem Land wohnten feine Familien oft weit auseinander. Man lud Nachbarn bei Vollmond ein, damit sie auf dem Heimweg etwas sehen konnten. Straßenlaternen gab es dort noch keine."
  },
- "bildLoesung": "buecher/sinn-und-sinnlichkeit/bilder/sn02_01b_margaret-platzt-heraus.svg"
+ "bildLoesung": "buecher/sinn-und-sinnlichkeit/bilder/sn02_01b_margaret-platzt-heraus.webp"
 }

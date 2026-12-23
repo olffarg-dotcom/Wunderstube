@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Die Verfolgung",
  "buch": "Frankenstein (Mary Shelley)",
- "bild": "buecher/frankenstein/bilder/fr08_02_die-verfolgung.svg",
+ "bild": "buecher/frankenstein/bilder/fr08_02_die-verfolgung.webp",
  "szene": "Viktor erzählt. An den Gräbern meiner Familie schwor ich, ihn zu finden. Da lachte jemand in der Dunkelheit: „Ich bin zufrieden! Du willst also weiterleben!“ Ich rannte ihm nach. Und so begann eine lange Jagd. Die Rhone hinunter bis ans blaue Mittelmeer. Mit dem Schiff zum Schwarzen Meer. Durch die wilden Steppen und durch ganz Russland. Manchmal ließ er mir Zeichen da, in Bäume und Steine geritzt: „Folge mir! Ich gehe ins ewige Eis!“ Einmal legte er mir sogar etwas zu essen hin.",
  "sternzeit": null,
  "schritte": [
@@ -103,5 +103,5 @@
   "titel": "Schlittenhunde",
   "text": "Huskys können tagelang laufen und schlafen sogar im Schnee. Ihr dichtes Fell hält sie bei vierzig Grad unter null warm. Menschen im hohen Norden reisen seit Tausenden von Jahren mit ihnen."
  },
- "bildLoesung": "buecher/frankenstein/bilder/fr08_02b_zeichen-im-stein.svg"
+ "bildLoesung": "buecher/frankenstein/bilder/fr08_02b_zeichen-im-stein.webp"
 }

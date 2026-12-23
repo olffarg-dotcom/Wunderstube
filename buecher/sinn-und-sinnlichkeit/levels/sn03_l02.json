@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Die Haarlocke",
  "buch": "Sinn und Sinnlichkeit (Jane Austen)",
- "bild": "buecher/sinn-und-sinnlichkeit/bilder/sn03_02_die-haarlocke.svg",
+ "bild": "buecher/sinn-und-sinnlichkeit/bilder/sn03_02_die-haarlocke.webp",
  "szene": "„Elinor, ich habe ein Geheimnis!“, platzt Margaret heraus. „Marianne und Willoughby heiraten bald!“ „Das hast du schon oft gesagt“, lächelt Elinor. „Neulich trug sie angeblich sein Bild um den Hals, und es war unser Großonkel.“ „Aber diesmal stimmt es! Gestern Abend, als du mit Mama draußen warst, haben sie geflüstert. Dann nahm er die Schere und schnitt ihr eine lange Locke ab! Er hat sie geküsst und in ein weißes Papier gewickelt! Ich habe es genau gesehen!“",
  "sternzeit": null,
  "schritte": [
@@ -16,37 +16,83 @@
     {
      "id": "z1",
      "name": "Schere",
-     "x": 26,
-     "y": 24,
-     "r": 11
+     "x": 41.5,
+     "y": 42.0,
+     "r": 6.5,
+     "flaechen": [
+      {
+       "x": 35,
+       "y": 38,
+       "w": 13,
+       "h": 8
+      }
+     ]
     },
     {
      "id": "z2",
      "name": "Haarlocke",
-     "x": 72,
-     "y": 30,
-     "r": 11
+     "x": 53.1,
+     "y": 45.5,
+     "r": 5.0,
+     "flaechen": [
+      {
+       "x": 48.1,
+       "y": 39,
+       "w": 9.9,
+       "h": 13
+      }
+     ]
     },
     {
      "id": "z3",
      "name": "Weißes Papier",
-     "x": 47,
-     "y": 50,
-     "r": 11
+     "x": 28.5,
+     "y": 67.5,
+     "r": 6.2,
+     "flaechen": [
+      {
+       "x": 15,
+       "y": 64,
+       "w": 27,
+       "h": 7
+      }
+     ]
     },
     {
      "id": "z4",
      "name": "Teetassen",
-     "x": 25,
-     "y": 74,
-     "r": 11
+     "x": 28.8,
+     "y": 59.5,
+     "r": 4.4,
+     "flaechen": [
+      {
+       "x": 22,
+       "y": 57,
+       "w": 13.5,
+       "h": 5
+      },
+      {
+       "x": 36,
+       "y": 59.5,
+       "w": 13,
+       "h": 4.4
+      }
+     ]
     },
     {
      "id": "z5",
-     "name": "Margaret hinter dem Vorhang†",
-     "x": 74,
-     "y": 76,
-     "r": 11
+     "name": "Margaret hinter dem Vorhang",
+     "x": 90.5,
+     "y": 49.5,
+     "r": 9.5,
+     "flaechen": [
+      {
+       "x": 81,
+       "y": 23,
+       "w": 19,
+       "h": 53
+      }
+     ]
     }
    ],
    "stoerer": [],
@@ -69,5 +115,5 @@
   "titel": "Haarlocken",
   "text": "Fotos gab es noch nicht. Darum schenkte man sich zur Erinnerung eine Locke, oft in einem Medaillon oder Ring. Haare halten sehr lange. In Museen liegen noch heute Locken, die von Beethoven stammen sollen."
  },
- "bildLoesung": "buecher/sinn-und-sinnlichkeit/bilder/sn03_02b_margaret-erzaehlt.svg"
+ "bildLoesung": "buecher/sinn-und-sinnlichkeit/bilder/sn03_02b_margaret-erzaehlt.webp"
 }

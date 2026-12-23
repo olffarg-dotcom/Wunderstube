@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Hochzeit am See",
  "buch": "Frankenstein (Mary Shelley)",
- "bild": "buecher/frankenstein/bilder/fr08_01_hochzeit-am-see.svg",
+ "bild": "buecher/frankenstein/bilder/fr08_01_hochzeit-am-see.webp",
  "szene": "Viktor erzählt. „Liebst du mich wirklich?“, hatte Elizabeth geschrieben. „Oder ist da jemand anderes?“ „Nur dich!“, schrieb ich. „Aber ich habe ein furchtbares Geheimnis. Am Tag nach der Hochzeit erzähle ich es dir.“ Wir heirateten im Sommer. Dann fuhren wir mit dem Boot über den See. „Schau, wie die Wolken über den Mont Blanc ziehen!“, sagte sie. „Und die Fische im klaren Wasser!“ Am Abend kam Wind auf. Regen prasselte. Ich lief mit der Pistole durch das ganze Haus und suchte ihn. Da hörte ich einen Schrei.",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Geheimnisse, die drücken",
   "text": "Viktor trägt sein Geheimnis jahrelang allein. Erst schützt er sich, dann schadet es allen. Wenn dich ein Geheimnis bedrückt oder dir Angst macht, erzähl es jemandem. Das ist kein Petzen."
  },
- "bildLoesung": "buecher/frankenstein/bilder/fr08_01b_mond-ueber-dem-wasser.svg"
+ "bildLoesung": "buecher/frankenstein/bilder/fr08_01b_mond-ueber-dem-wasser.webp"
 }

@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Ratten!",
  "buch": "Dracula (Bram Stoker)",
- "bild": "buecher/dracula/bilder/dr07_02_ratten.svg",
+ "bild": "buecher/dracula/bilder/dr07_02_ratten.webp",
  "szene": "Jonathans Tagebuch. Carfax ist staubig und stinkt. Unsere Lampen werfen riesige Schatten. In der alten Kapelle zählen wir die Kisten: Nur neunundzwanzig! Einundzwanzig fehlen. Da sehe ich im Dunkeln ein Gesicht mit roten Augen. Aber als ich leuchte, ist da nichts. Plötzlich glitzert der ganze Boden. Ratten! Hunderte, Tausende! Arthur hat damit gerechnet. Er läuft zur Tür und bläst in eine kleine silberne Pfeife. Hinter der Klinik bellen Hunde. Schon kommen drei kleine Terrier angerannt.",
  "sternzeit": null,
  "schritte": [
@@ -42,5 +42,5 @@
   "titel": "Terrier",
   "text": "Der Name kommt vom lateinischen Wort „terra“, Erde. Diese kleinen Hunde wurden gezüchtet, um Ratten und Füchse aus Löchern zu treiben. Darum sind sie so mutig und graben so gern."
  },
- "bildLoesung": "buecher/dracula/bilder/dr07_02b_drei-terrier.svg"
+ "bildLoesung": "buecher/dracula/bilder/dr07_02b_drei-terrier.webp"
 }

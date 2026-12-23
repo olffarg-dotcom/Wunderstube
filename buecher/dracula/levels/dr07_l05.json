@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Renfields Geheimnis",
  "buch": "Dracula (Bram Stoker)",
- "bild": "buecher/dracula/bilder/dr07_05_renfields-geheimnis.svg",
+ "bild": "buecher/dracula/bilder/dr07_05_renfields-geheimnis.webp",
  "szene": "Doktor Sewards Tagebuch. Ein Schrei! Renfield liegt schwer verletzt in seinem Zimmer. „Ich muss es Ihnen sagen“, flüstert er. „Er kam mit dem Nebel ans Fenster. Er versprach mir Leben, viele, viele Leben. Da sagte ich: Kommen Sie herein, Meister!“ Er weint. „Dann besuchte er Frau Mina. Sie wurde so blass! Da war ich wütend. Als er heute wieder kam, hielt ich ihn fest. Ich wollte nicht, dass er ihr noch mehr wegnimmt. Aber er war zu stark.“ Van Helsing springt auf. „Schnell! Zu Mina!“",
  "sternzeit": null,
  "schritte": [
@@ -102,5 +102,5 @@
   "titel": "Fehler wiedergutmachen",
   "text": "Renfield kann nichts ungeschehen machen. Aber er sagt die Wahrheit und schützt den Menschen, dem er geschadet hat. Das ist der wichtigste Schritt nach einem Fehler: zugeben, was war, und helfen."
  },
- "bildLoesung": "buecher/dracula/bilder/dr07_05b_der-graf-weicht-zurueck.svg"
+ "bildLoesung": "buecher/dracula/bilder/dr07_05b_der-graf-weicht-zurueck.webp"
 }

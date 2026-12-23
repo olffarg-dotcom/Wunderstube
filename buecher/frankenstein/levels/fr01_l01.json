@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Ein Schiff nach Norden",
  "buch": "Frankenstein (Mary Shelley)",
- "bild": "buecher/frankenstein/bilder/fr01_01_ein-schiff-nach-norden.svg",
+ "bild": "buecher/frankenstein/bilder/fr01_01_ein-schiff-nach-norden.webp",
  "szene": "Kapitän Walton schreibt an seine Schwester. Liebe Margaret, mein großer Traum wird wahr! Ich habe ein Schiff und mutige Männer. Wir fahren zum Nordpol. Dort war noch nie ein Mensch! Im Sommer geht die Sonne dort niemals unter. Vielleicht finden wir eine neue Durchfahrt durch das Eis. Vielleicht entdecke ich, warum die Kompassnadel nach Norden zeigt. Als Kind habe ich alle Bücher über Seereisen gelesen, die mein Onkel hatte. Nur eins fehlt mir: ein Freund, mit dem ich über alles reden kann.",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Der Kompass",
   "text": "Die Erde ist wie ein riesiger Magnet. In ihrem Inneren bewegt sich flüssiges Eisen. Darum dreht sich die Kompassnadel nach Norden. Zur Zeit des Romans wusste das noch niemand genau."
  },
- "bildLoesung": "buecher/frankenstein/bilder/fr01_01b_walton-schreibt.svg"
+ "bildLoesung": "buecher/frankenstein/bilder/fr01_01b_walton-schreibt.webp"
 }

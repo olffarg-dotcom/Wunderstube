@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Kindheit am Genfer See",
  "buch": "Frankenstein (Mary Shelley)",
- "bild": "buecher/frankenstein/bilder/fr02_01_kindheit-am-genfer-see.svg",
+ "bild": "buecher/frankenstein/bilder/fr02_01_kindheit-am-genfer-see.webp",
  "szene": "Viktor erzählt. Ich bin in Genf in der Schweiz aufgewachsen, zwischen hohen Bergen und einem blauen See. Kein Kind hatte es schöner als ich! Als ich klein war, brachte meine Mutter ein Mädchen mit nach Hause, das keine Eltern mehr hatte. Elizabeth! Sie war hell und fröhlich wie die Sonne und liebte Gedichte. Mein bester Freund hieß Henry Clerval. Er dachte sich Ritterstücke aus, und wir mussten alle mitspielen. Und ich? Ich wollte wissen, wie alles funktioniert. Die ganze Welt war für mich ein Geheimnis.",
  "sternzeit": null,
  "schritte": [
@@ -100,5 +100,5 @@
   "titel": "Der Genfer See",
   "text": "Er liegt zwischen der Schweiz und Frankreich. Hier hatte Mary Shelley 1816 die Idee zu diesem Buch, mit nur achtzehn Jahren! Es regnete wochenlang, und die Freunde wetteten: Wer schreibt die beste Gruselgeschichte?"
  },
- "bildLoesung": "buecher/frankenstein/bilder/fr02_01b_elizabeth-kommt.svg"
+ "bildLoesung": "buecher/frankenstein/bilder/fr02_01b_elizabeth-kommt.webp"
 }

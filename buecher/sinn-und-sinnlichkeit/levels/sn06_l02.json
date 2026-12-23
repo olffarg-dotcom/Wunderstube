@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Die bemalten Schirme",
  "buch": "Sinn und Sinnlichkeit (Jane Austen)",
- "bild": "buecher/sinn-und-sinnlichkeit/bilder/sn06_02_die-bemalten-schirme.svg",
+ "bild": "buecher/sinn-und-sinnlichkeit/bilder/sn06_02_die-bemalten-schirme.webp",
  "szene": "Fanny gibt ein Abendessen. Heute sehen sie zum ersten Mal Edwards Mutter! Mrs. Ferrars ist klein, dünn und blass und schaut sehr streng. Sie weiß, dass Edward Elinor mag. Darum ist sie eiskalt zu ihr. Zu Lucy ist sie zuckersüß! Wenn sie wüsste! John zeigt zwei hübsche Kaminschirme herum. „Die hat meine Schwester Elinor bemalt.“ „Hm“, macht Mrs. Ferrars und schaut nicht hin. „Fräulein Morton malt viel schöner.“ Da springt Marianne auf. „Wer ist Fräulein Morton? Wir reden von Elinor!“",
  "sternzeit": null,
  "schritte": [
@@ -100,5 +100,5 @@
   "titel": "Kaminschirme",
   "text": "Offenes Feuer ist sehr heiß. Kleine Schirme auf einem Ständer schützten das Gesicht beim Sitzen am Kamin. Viele Mädchen bemalten sie selbst mit Blumen und Landschaften. So konnte man seine Kunst zeigen."
  },
- "bildLoesung": "buecher/sinn-und-sinnlichkeit/bilder/sn06_02b_schwestern-halten-zusammen.svg"
+ "bildLoesung": "buecher/sinn-und-sinnlichkeit/bilder/sn06_02b_schwestern-halten-zusammen.webp"
 }

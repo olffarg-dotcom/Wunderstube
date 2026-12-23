@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Lucys Geheimnis",
  "buch": "Sinn und Sinnlichkeit (Jane Austen)",
- "bild": "buecher/sinn-und-sinnlichkeit/bilder/sn04_05_lucys-geheimnis.svg",
+ "bild": "buecher/sinn-und-sinnlichkeit/bilder/sn04_05_lucys-geheimnis.webp",
  "szene": "Lucy geht mit Elinor spazieren. „Kennen Sie Mrs. Ferrars, Edwards Mutter?“, fragt sie. „Nein. Warum?“ Lucy schaut sie von der Seite an. „Bald bin ich mit ihr verwandt. Ich heirate Edward!“ Elinor bleibt stehen. Das kann nicht sein! „Wir sind seit vier Jahren heimlich verlobt“, sagt Lucy. „Er war Schüler bei meinem Onkel.“ Sie holt ein kleines Bild hervor. Es ist Edward! Sie zeigt einen Brief. Es ist seine Schrift! „Und ich habe ihm eine Locke geschenkt“, sagt Lucy. „Er trägt sie im Ring.“",
  "sternzeit": null,
  "schritte": [
@@ -146,5 +146,5 @@
   "titel": "Verlobt ist verlobt",
   "text": "Ein Heiratsversprechen galt damals als sehr ernst. Ein Mann, der es brach, verlor seine Ehre und konnte sogar vor Gericht kommen. Eine Frau durfte die Verlobung lösen. Lucy könnte Edward also freigeben. Will sie das?"
  },
- "bildLoesung": "buecher/sinn-und-sinnlichkeit/bilder/sn04_05b_elinor-allein.svg"
+ "bildLoesung": "buecher/sinn-und-sinnlichkeit/bilder/sn04_05b_elinor-allein.webp"
 }

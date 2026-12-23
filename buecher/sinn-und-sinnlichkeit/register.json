@@ -5,7 +5,10 @@
   "suche": [
    "Elinor ist neunzehn und die Älteste"
   ],
-  "text": "Die älteste Schwester. Sie denkt nach, bevor sie redet."
+  "text": "Die älteste Schwester. Sie denkt nach, bevor sie redet.",
+  "sucheOriginal": [
+   "Elinor"
+  ]
  },
  {
   "name": "Marianne",
@@ -13,7 +16,10 @@
   "suche": [
    "Marianne ist sechzehn"
   ],
-  "text": "Die mittlere Schwester. Sie zeigt jedes Gefühl."
+  "text": "Die mittlere Schwester. Sie zeigt jedes Gefühl.",
+  "sucheOriginal": [
+   "Marianne"
+  ]
  },
  {
   "name": "Margaret",
@@ -21,7 +27,10 @@
   "suche": [
    "Margaret, dreizehn Jahre alt"
   ],
-  "text": "Die jüngste Schwester. Sie plaudert gern alles aus."
+  "text": "Die jüngste Schwester. Sie plaudert gern alles aus.",
+  "sucheOriginal": [
+   "Margaret"
+  ]
  },
  {
   "name": "Mrs. Dashwood",
@@ -29,7 +38,10 @@
   "suche": [
    "wohnen Mrs. Dashwood und ihre drei Töchter"
   ],
-  "text": "Die Mutter der drei Schwestern."
+  "text": "Die Mutter der drei Schwestern.",
+  "sucheOriginal": [
+   "Mrs. Dashwood"
+  ]
  },
  {
   "name": "John und Fanny",
@@ -37,7 +49,10 @@
   "suche": [
    "sagt John zu seiner Frau Fanny"
   ],
-  "text": "Der Halbbruder und seine geizige Frau."
+  "text": "Der Halbbruder und seine geizige Frau.",
+  "sucheOriginal": [
+   "Mr. John Dashwood"
+  ]
  },
  {
   "name": "Norland",
@@ -45,7 +60,10 @@
   "suche": [
    "In Norland wohnen"
   ],
-  "text": "Das große Haus der Familie. John erbt es."
+  "text": "Das große Haus der Familie. John erbt es.",
+  "sucheOriginal": [
+   "Norland"
+  ]
  },
  {
   "name": "Edward Ferrars",
@@ -53,7 +71,10 @@
   "suche": [
    "Fannys Bruder Edward ist zu Besuch"
   ],
-  "text": "Fannys Bruder. Er ist still und schüchtern."
+  "text": "Fannys Bruder. Er ist still und schüchtern.",
+  "sucheOriginal": [
+   "Edward Ferrars"
+  ]
  },
  {
   "name": "Barton Cottage",
@@ -61,7 +82,10 @@
   "suche": [
    "Barton Cottage ist klein, aber hell"
   ],
-  "text": "Das neue Zuhause der Dashwoods in Devonshire."
+  "text": "Das neue Zuhause der Dashwoods in Devonshire.",
+  "sucheOriginal": [
+   "Barton Cottage"
+  ]
  },
  {
   "name": "Sir John Middleton",
@@ -69,7 +93,10 @@
   "suche": [
    "Da poltert schon Sir John herein"
   ],
-  "text": "Ein fröhlicher Verwandter. Er liebt Gäste."
+  "text": "Ein fröhlicher Verwandter. Er liebt Gäste.",
+  "sucheOriginal": [
+   "Sir John Middleton"
+  ]
  },
  {
   "name": "Lady Middleton",
@@ -77,7 +104,10 @@
   "suche": [
    "Seine Frau, Lady Middleton"
   ],
-  "text": "Sir Johns elegante Frau. Sie redet über ihre Kinder."
+  "text": "Sir Johns elegante Frau. Sie redet über ihre Kinder.",
+  "sucheOriginal": [
+   "Lady Middleton"
+  ]
  },
  {
   "name": "Mrs. Jennings",
@@ -85,7 +115,10 @@
   "suche": [
    "Und ihre Mutter, Mrs. Jennings"
   ],
-  "text": "Sie lacht laut und will alle Leute verheiraten."
+  "text": "Sie lacht laut und will alle Leute verheiraten.",
+  "sucheOriginal": [
+   "Mrs. Jennings"
+  ]
  },
  {
   "name": "Oberst Brandon",
@@ -93,7 +126,10 @@
   "suche": [
    "ist noch ein Gast: Oberst Brandon"
   ],
-  "text": "Ein ernster, höflicher Mann. Er hört gut zu."
+  "text": "Ein ernster, höflicher Mann. Er hört gut zu.",
+  "sucheOriginal": [
+   "Oberst Brandon"
+  ]
  },
  {
   "name": "Willoughby",
@@ -101,7 +137,10 @@
   "suche": [
    "„Willoughby heiße ich“"
   ],
-  "text": "Ein junger Mann mit zwei Hunden. Er hilft Marianne."
+  "text": "Ein junger Mann mit zwei Hunden. Er hilft Marianne.",
+  "sucheOriginal": [
+   "Willoughby"
+  ]
  },
  {
   "name": "Mr. und Mrs. Palmer",
@@ -109,7 +148,10 @@
   "suche": [
    "Mrs. Palmer ist die jüngste Tochter"
   ],
-  "text": "Sie lacht über alles, er liest Zeitung."
+  "text": "Sie lacht über alles, er liest Zeitung.",
+  "sucheOriginal": [
+   "Mrs. Palmer war mehrere"
+  ]
  },
  {
   "name": "Lucy und Nancy Steele",
@@ -117,7 +159,10 @@
   "suche": [
    "die Schwestern Steele"
   ],
-  "text": "Zwei Gäste bei Sir John."
+  "text": "Zwei Gäste bei Sir John.",
+  "sucheOriginal": [
+   "die Fräulein Steele"
+  ]
  },
  {
   "name": "London",
@@ -125,7 +170,10 @@
   "suche": [
    "Kommt mit mir nach London!"
   ],
-  "text": "Die Hauptstadt. Dort hat Mrs. Jennings ein Haus."
+  "text": "Die Hauptstadt. Dort hat Mrs. Jennings ein Haus.",
+  "sucheOriginal": [
+   "London"
+  ]
  },
  {
   "name": "Mrs. Ferrars",
@@ -133,7 +181,10 @@
   "suche": [
    "Mrs. Ferrars ist klein, dünn und blass"
   ],
-  "text": "Edwards strenge, reiche Mutter."
+  "text": "Edwards strenge, reiche Mutter.",
+  "sucheOriginal": [
+   "Mrs. Ferrars"
+  ]
  },
  {
   "name": "Robert Ferrars",
@@ -141,7 +192,10 @@
   "suche": [
    "Es war Robert Ferrars, Edwards Bruder"
   ],
-  "text": "Edwards eitler Bruder."
+  "text": "Edwards eitler Bruder.",
+  "sucheOriginal": [
+   "Robert Ferrars"
+  ]
  },
  {
   "name": "Delaford",
@@ -149,7 +203,10 @@
   "suche": [
    "In meinem Dorf Delaford"
   ],
-  "text": "Das Dorf von Oberst Brandon."
+  "text": "Das Dorf von Oberst Brandon.",
+  "sucheOriginal": [
+   "Delaford"
+  ]
  },
  {
   "name": "Cleveland",
@@ -157,6 +214,9 @@
   "suche": [
    "bei Mrs. Palmer in Cleveland"
   ],
-  "text": "Das Landhaus der Palmers mit einem großen Park."
+  "text": "Das Landhaus der Palmers mit einem großen Park.",
+  "sucheOriginal": [
+   "Cleveland"
+  ]
  }
 ]

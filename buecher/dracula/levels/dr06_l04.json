@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Das Versprechen",
  "buch": "Dracula (Bram Stoker)",
- "bild": "buecher/dracula/bilder/dr06_04_das-versprechen.svg",
+ "bild": "buecher/dracula/bilder/dr06_04_das-versprechen.webp",
  "szene": "Minas Tagebuch. Der Professor legt sein kleines goldenes Kreuz auf den Tisch und streckt die Hände aus. Ich nehme seine rechte, Arthur die linke. Jonathan hält meine Hand und reicht hinüber zu Quincey. Doktor Seward schließt den Kreis. Mir ist ganz kalt, aber keiner will zurück. Da steht Quincey auf und geht hinaus, ohne ein Wort. Peng! Ein Schuss! Glas splittert. „Entschuldigung!“, ruft Quincey von draußen. „Auf dem Fensterbrett saß eine große Fledermaus. Ich glaube, ich habe sie nicht getroffen.“",
  "sternzeit": null,
  "schritte": [
@@ -16,37 +16,95 @@
     {
      "id": "z1",
      "name": "Goldenes Kreuz",
-     "x": 26,
-     "y": 24,
-     "r": 11
+     "x": 47.0,
+     "y": 66.0,
+     "r": 8.0,
+     "flaechen": [
+      {
+       "x": 37,
+       "y": 61.5,
+       "w": 20,
+       "h": 9.0
+      }
+     ]
     },
     {
      "id": "z2",
      "name": "Minas Schreibheft",
-     "x": 72,
-     "y": 30,
-     "r": 11
+     "x": 30.9,
+     "y": 70.0,
+     "r": 6.0,
+     "flaechen": [
+      {
+       "x": 25,
+       "y": 66,
+       "w": 11.9,
+       "h": 8
+      },
+      {
+       "x": 37,
+       "y": 70.6,
+       "w": 8,
+       "h": 2.9
+      }
+     ]
     },
     {
      "id": "z3",
-     "name": "Lampe†",
-     "x": 47,
-     "y": 50,
-     "r": 11
+     "name": "Lampe",
+     "x": 67.5,
+     "y": 62.0,
+     "r": 6.5,
+     "flaechen": [
+      {
+       "x": 61,
+       "y": 55,
+       "w": 13,
+       "h": 14
+      },
+      {
+       "x": 65,
+       "y": 16,
+       "w": 10,
+       "h": 11
+      }
+     ]
     },
     {
      "id": "z4",
-     "name": "Landkarte†",
-     "x": 25,
-     "y": 74,
-     "r": 11
+     "name": "Landkarte",
+     "x": 41.0,
+     "y": 76.8,
+     "r": 4.0,
+     "flaechen": [
+      {
+       "x": 37,
+       "y": 73.6,
+       "w": 8,
+       "h": 6.4
+      },
+      {
+       "x": 45.1,
+       "y": 70.6,
+       "w": 30.9,
+       "h": 10.4
+      }
+     ]
     },
     {
      "id": "z5",
      "name": "Fledermaus am Fenster",
-     "x": 74,
-     "y": 76,
-     "r": 11
+     "x": 36.0,
+     "y": 21.5,
+     "r": 7.1,
+     "flaechen": [
+      {
+       "x": 26,
+       "y": 17.5,
+       "w": 20,
+       "h": 8.0
+      }
+     ]
     }
    ],
    "stoerer": [],
@@ -129,5 +187,5 @@
   "titel": "Gemeinsam sind wir stark",
   "text": "In einer Gruppe weiß jeder etwas anderes. Der Arzt, die Lehrerin, der Jäger, der Anwalt: Zusammen finden sie mehr heraus als jeder allein. Das klappt aber nur, wenn alle alles erzählen."
  },
- "bildLoesung": "buecher/dracula/bilder/dr06_04b_mina-bleibt-zurueck.svg"
+ "bildLoesung": "buecher/dracula/bilder/dr06_04b_mina-bleibt-zurueck.webp"
 }

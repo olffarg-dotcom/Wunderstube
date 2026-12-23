@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Die weiße Dame",
  "buch": "Dracula (Bram Stoker)",
- "bild": "buecher/dracula/bilder/dr05_05_die-weisse-dame.svg",
+ "bild": "buecher/dracula/bilder/dr05_05_die-weisse-dame.webp",
  "szene": "Doktor Sewards Tagebuch. In der Zeitung steht Seltsames. Kinder verschwinden abends und kommen am Morgen müde zurück. „Eine schöne Dame hat mit uns gespielt!“, sagen sie. Alle haben zwei kleine Punkte am Hals. „John“, sagt Van Helsing leise, „das war Lucy.“ Ich springe auf. „Sind Sie verrückt?“ „Ich wünschte, ich wäre es!“ Nachts gehen wir vier zum Friedhof. Der Mond scheint. Da kommt eine weiße Gestalt mit einem Kind im Arm. Es ist Lucy. Und sie ist es doch nicht. Ihre Augen sind kalt.",
  "sternzeit": null,
  "schritte": [
@@ -148,5 +148,5 @@
   "titel": "Vampirsagen",
   "text": "Schon vor Jahrhunderten erzählte man in Osteuropa von Toten, die nachts umgehen. Damals verstand man viele Krankheiten nicht und suchte Schuldige. Heute weiß man: Vampire gibt es nur in Geschichten."
  },
- "bildLoesung": "buecher/dracula/bilder/dr05_05b_voegel-am-morgen.svg"
+ "bildLoesung": "buecher/dracula/bilder/dr05_05b_voegel-am-morgen.webp"
 }

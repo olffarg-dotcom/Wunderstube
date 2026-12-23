@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Auf dem Eismeer",
  "buch": "Frankenstein (Mary Shelley)",
- "bild": "buecher/frankenstein/bilder/fr04_01_auf-dem-eismeer.svg",
+ "bild": "buecher/frankenstein/bilder/fr04_01_auf-dem-eismeer.webp",
  "szene": "Viktor erzählt. Ich floh in die Berge, hinauf zum großen Gletscher bei Chamonix. Eis wie ein gefrorenes Meer, mit tiefen blauen Spalten. Plötzlich kam jemand auf mich zu, schneller als ein Mensch, in riesigen Sprüngen. Mein Geschöpf! „Verschwinde, du Teufel!“, schrie ich. Es blieb ganz ruhig stehen. „So habe ich mir das gedacht“, sagte es. „Alle hassen mich. Sogar du, und du hast mich gemacht! Ich war gut. Das Unglück hat mich böse gemacht. Hör mir nur einmal zu!“ Ich starrte es an. Es konnte sprechen!",
  "sternzeit": null,
  "schritte": [
@@ -86,5 +86,5 @@
   "titel": "Gletscher",
   "text": "Sie entstehen, wo viele Jahre lang mehr Schnee fällt als schmilzt. Unten wird er zu Eis, und das fließt ganz langsam talwärts. Das „Mer de Glace“ gibt es wirklich. Weil es wärmer wird, schrumpft es sehr schnell."
  },
- "bildLoesung": "buecher/frankenstein/bilder/fr04_01b_huette-am-gletscher.svg"
+ "bildLoesung": "buecher/frankenstein/bilder/fr04_01b_huette-am-gletscher.webp"
 }

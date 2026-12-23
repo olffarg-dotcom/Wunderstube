@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Edward hält Wort",
  "buch": "Sinn und Sinnlichkeit (Jane Austen)",
- "bild": "buecher/sinn-und-sinnlichkeit/bilder/sn07_01_edward-haelt-wort.svg",
+ "bild": "buecher/sinn-und-sinnlichkeit/bilder/sn07_01_edward-haelt-wort.webp",
  "szene": "Bruder John kommt mit ernster Miene. „Edward ist verrückt geworden!“, sagt er. „Seine Mutter hat ihm alles angeboten. Heirate Fräulein Morton, dann bekommst du ein großes Gut und tausend Pfund im Jahr! Er sagt Nein! Sie legt noch zweihundert drauf. Er sagt Nein! Sie droht: Dann bekommst du nichts mehr, und ich will dich nie wieder sehen! Er sagt immer noch Nein. Nur weil er es dieser Lucy versprochen hat!“ „Dann hat er gehandelt wie ein ehrlicher Mann“, ruft Mrs. Jennings.",
  "sternzeit": null,
  "schritte": [
@@ -86,5 +86,5 @@
   "titel": "Enterben",
   "text": "Früher konnten reiche Eltern ihr Kind ganz leer ausgehen lassen. In Deutschland geht das heute fast nie. Kinder bekommen dann immer noch einen Teil. Er heißt Pflichtteil."
  },
- "bildLoesung": "buecher/sinn-und-sinnlichkeit/bilder/sn07_01b_edward-geht.svg"
+ "bildLoesung": "buecher/sinn-und-sinnlichkeit/bilder/sn07_01b_edward-geht.webp"
 }

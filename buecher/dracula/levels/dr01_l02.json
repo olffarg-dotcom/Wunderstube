@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Das Kreuz der Wirtin",
  "buch": "Dracula (Bram Stoker)",
- "bild": "buecher/dracula/bilder/dr01_02_das-kreuz-der-wirtin.svg",
+ "bild": "buecher/dracula/bilder/dr01_02_das-kreuz-der-wirtin.webp",
  "szene": "Jonathans Tagebuch. Kurz vor der Abfahrt kommt die Wirtin in mein Zimmer gelaufen. „Müssen Sie wirklich fahren? Ach, junger Herr!“, ruft sie. „Wissen Sie, was heute für ein Tag ist? Der Abend vor Sankt Georg! Um Mitternacht hat alles Böse auf der Welt freie Bahn!“ Sie fällt vor mir auf die Knie. „Warten Sie doch zwei Tage!“ „Ich muss“, sage ich. Da trocknet sie ihre Augen und nimmt ein kleines Kreuz von ihrem Hals. „Dann nehmen Sie das. Ihrer Mutter zuliebe.“",
  "sternzeit": null,
  "schritte": [
@@ -86,5 +86,5 @@
   "titel": "Aberglaube",
   "text": "Früher erklärten sich Menschen Krankheit und Unglück oft mit bösen Mächten. Zeichen und Glücksbringer gaben ihnen Mut. Manches gibt es noch heute: Wir drücken die Daumen oder klopfen auf Holz."
  },
- "bildLoesung": "buecher/dracula/bilder/dr01_02b_zwei-finger.svg"
+ "bildLoesung": "buecher/dracula/bilder/dr01_02b_zwei-finger.webp"
 }

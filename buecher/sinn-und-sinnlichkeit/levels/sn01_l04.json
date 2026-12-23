@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Leb wohl, Norland!",
  "buch": "Sinn und Sinnlichkeit (Jane Austen)",
- "bild": "buecher/sinn-und-sinnlichkeit/bilder/sn01_04_leb-wohl-norland.svg",
+ "bild": "buecher/sinn-und-sinnlichkeit/bilder/sn01_04_leb-wohl-norland.webp",
  "szene": "„Wir müssen hier weg“, sagt Mrs. Dashwood. Da kommt ein Brief wie gerufen! Ein Verwandter, Sir John Middleton, bietet ihnen ein kleines Haus an, weit weg in Devonshire. „Es ist nur ein Cottage“, schreibt er, „aber ich lasse alles schön herrichten. Kommt bald!“ Sie packen: die Bücher, das Porzellan, Mariannes Klavier. Am letzten Abend geht Marianne allein um das Haus. „Liebes, liebes Norland!“, sagt sie. „Und ihr Bäume! Ihr merkt gar nicht, dass wir weg sind.“",
  "sternzeit": null,
  "schritte": [
@@ -16,37 +16,77 @@
     {
      "id": "z1",
      "name": "Klavier",
-     "x": 26,
-     "y": 24,
-     "r": 11
+     "x": 21.0,
+     "y": 49.2,
+     "r": 21.0,
+     "flaechen": [
+      {
+       "x": 0,
+       "y": 36,
+       "w": 42,
+       "h": 26.4
+      }
+     ]
     },
     {
      "id": "z2",
      "name": "Porzellan",
-     "x": 72,
-     "y": 30,
-     "r": 11
+     "x": 12.5,
+     "y": 69.2,
+     "r": 12.0,
+     "flaechen": [
+      {
+       "x": 0,
+       "y": 62.5,
+       "w": 25,
+       "h": 13.5
+      }
+     ]
     },
     {
      "id": "z3",
      "name": "Bücherkiste",
-     "x": 47,
-     "y": 50,
-     "r": 11
+     "x": 24.0,
+     "y": 87.0,
+     "r": 19.5,
+     "flaechen": [
+      {
+       "x": 1,
+       "y": 76.1,
+       "w": 46,
+       "h": 21.9
+      }
+     ]
     },
     {
      "id": "z4",
-     "name": "Malkasten†",
-     "x": 25,
-     "y": 74,
-     "r": 11
+     "name": "Malkasten",
+     "x": 73.5,
+     "y": 68.2,
+     "r": 12.9,
+     "flaechen": [
+      {
+       "x": 57,
+       "y": 61,
+       "w": 33,
+       "h": 14.5
+      }
+     ]
     },
     {
      "id": "z5",
      "name": "Kiste mit Bettwäsche",
-     "x": 74,
-     "y": 76,
-     "r": 11
+     "x": 82.0,
+     "y": 88.0,
+     "r": 18.0,
+     "flaechen": [
+      {
+       "x": 64,
+       "y": 76,
+       "w": 36,
+       "h": 24
+      }
+     ]
     }
    ],
    "stoerer": [],
@@ -129,5 +169,5 @@
   "titel": "Cottage",
   "text": "So heißt in England ein kleines Haus auf dem Land. Marianne stellt sich ein Strohdach, grüne Fensterläden und Rosen vor. Barton Cottage hat nichts davon. Es ist einfach ein ordentliches Haus mit Ziegeldach."
  },
- "bildLoesung": "buecher/sinn-und-sinnlichkeit/bilder/sn01_04b_abschied-von-den-baeumen.svg"
+ "bildLoesung": "buecher/sinn-und-sinnlichkeit/bilder/sn01_04b_abschied-von-den-baeumen.webp"
 }

@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Der Blitz und die Eiche",
  "buch": "Frankenstein (Mary Shelley)",
- "bild": "buecher/frankenstein/bilder/fr02_02_der-blitz-und-die-eiche.svg",
+ "bild": "buecher/frankenstein/bilder/fr02_02_der-blitz-und-die-eiche.webp",
  "szene": "Viktor erzählt. Ich war ungefähr fünfzehn. Von den Bergen zog ein gewaltiges Gewitter heran. Es donnerte von allen Seiten zugleich. Ich hatte keine Angst. Ich stand in der Tür und schaute begeistert zu. Plötzlich schoss Feuer aus einer schönen alten Eiche, zwanzig Schritte vor unserem Haus! Das Licht blendete mich. Als ich wieder etwas sah, war die Eiche weg. Nur ein verkohlter Stumpf stand noch da. Am Morgen lagen dort lauter dünne Holzstreifen, wie Bänder.",
  "sternzeit": null,
  "schritte": [
@@ -42,5 +42,5 @@
   "titel": "Gewitter",
   "text": "Ein Blitz ist heißer als die Oberfläche der Sonne. Der Saft im Baum wird schlagartig zu Dampf, und der Stamm platzt. Darum stell dich bei Gewitter nie unter einen Baum. Hock dich lieber in eine Mulde."
  },
- "bildLoesung": "buecher/frankenstein/bilder/fr02_02b_holzstreifen-am-morgen.svg"
+ "bildLoesung": "buecher/frankenstein/bilder/fr02_02b_holzstreifen-am-morgen.webp"
 }
