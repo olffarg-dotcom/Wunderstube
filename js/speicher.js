@@ -2,7 +2,7 @@
    Drei Zeilen je Buch: Geschichte (Kapiteltexte und Bilder), Hörbuch zum Spiel, Original-Hörbuch.
    Die Zwischenspeicher gehören zum Paket (js/speicherteil.js, z. B. buch-nautilus-original). Ein Paket kann mehrere
    Bücher enthalten (Nautilus Teil I und II), deshalb wird hier immer über die Dateiliste des Buches gezählt und gelöscht.
-   Dateigrößen: buecher/<paket>/groessen.json (tools/bundle.mjs). Hören allein speichert nichts (Audio kommt als Teilabruf, sw.js).
+   Dateigrößen: buecher/<paket>/groessen.json (tools/bundle.mjs). Beim Hören bleiben nur die vorgeladenen nächsten Abschnitte liegen (js/hoerbuch.js), das laufende Audio selbst kommt als Teilabruf (sw.js).
    Der Spielstand liegt getrennt (localStorage) und bleibt beim Löschen immer erhalten. */
 (function () {
   'use strict';
@@ -16,7 +16,7 @@
   const andereGroesse = u => (/\/klein\/[^/]+$/.test(u) ? u.replace(/\/klein\/([^/]+)$/, '/$1') : u.replace(/\/([^/]+)$/, '/klein/$1'));
 
   // ---------- Was gehört zu einem Buch? ----------
-  const originalFrei = buch => { const st = Spiel.konto.stand(); return !!buch.originalOffen || !!(st.originalFrei || {})[buch.id] || (buch.levels.length > 0 && buch.levels.every(l => (st.sterne[l.id] || 0) > 0)); };
+  const originalFrei = buch => { const st = Spiel.konto.stand(); return !!(st.originalFrei || {})[buch.id] || (buch.levels.length > 0 && buch.levels.every(l => (st.sterne[l.id] || 0) > 0)); };
   // Je Kapitel eine Dateiliste: [{ dateien, ids }]; ids = Level bzw. Abschnitte, um die Hörstelle zu finden
   function kapitelListen(buch, teil) {
     if (teil === 'original') return (buch.original || []).map(k => ({ ids: k.teile,
@@ -137,7 +137,7 @@
     const text = !s.fehlt.length ? `✓ Vollständig auf dem Gerät · ${mb(belegt)}`
       : da ? `${s.fertig ? `${s.fertig} von ${s.kapitel} Kapiteln` : 'Ein Teil'} auf dem Gerät · ${mb(belegt)}`
         : gesperrt ? '🔒 Noch nicht freigeschaltet: erst die Geschichte durchspielen. Antippen, um einen Code einzugeben.'
-          : ton ? 'Nicht auf dem Gerät. Beim Hören kommt es aus dem Internet.' : 'Noch nichts auf dem Gerät. Wird beim Spielen geladen.';
+          : ton ? 'Nicht auf diesem Gerät. Beim Hören kommt es aus dem Internet.' : 'Noch nichts auf diesem Gerät. Wird beim Spielen geladen.';
     const stand = p(lauf ? lauf.text : text); if (lauf) lauf.anzeige = stand;
     if (gesperrt && buch.originalCodeHash) stand.addEventListener('click', () => Hoerbuch.codeFenster(buch, neu));
     const knoepfe = lauf ? [$('button', { class: 'klein', text: 'Anhalten', onclick: e => { lauf.stopp = true; e.target.disabled = true; } })] : [
@@ -159,7 +159,7 @@
       const karten = buecher.map(({ buch, teile }) => {
         const summe = teile.reduce((a, s) => a + s.summe, 0);
         const karte = $('details', { class: 'speicher-buch', open: offeneBuecher.has(buch.id) },
-          $('summary', {}, $('h3', { text: buch.titel }), $('span', { class: 'hinweis-klein', text: summe ? `${mb(summe)} auf dem Gerät` : 'Nichts geladen' })),
+          $('summary', {}, $('h3', { text: buch.titel }), $('span', { class: 'speicher-belegt' + (summe ? '' : ' leer'), text: summe ? `${mb(summe)} auf diesem Gerät` : 'Nichts auf diesem Gerät' })),
           ...TEILE.map((t, i) => (teile[i].alle.length ? zeile(buch, t, teile[i], neu) : null)));
         karte.addEventListener('toggle', () => { if (karte.open) offeneBuecher.add(buch.id); else offeneBuecher.delete(buch.id); });
         return karte;
@@ -169,8 +169,8 @@
         $('input', { type: 'radio', name: 'bildgroesse', checked: g === wert, onchange: () => Buecher.setzeBildGroesse(wert) }), $('span', { text }));
       const alte = buecher.flatMap(b => b.teile[0].andere), alteBytes = buecher.reduce((a, b) => a + b.teile[0].belegtAndere, 0);
       box.replaceChildren(...[
-        schaetzung && schaetzung.usage ? p(`Das ganze Spiel belegt ${mb(schaetzung.usage)}${schaetzung.quota ? `, frei sind noch etwa ${mb(Math.max(0, schaetzung.quota - schaetzung.usage))}` : ''}.`, 'speicher-gesamt') : null,
-        p('Was hier als geladen steht, läuft auch ohne Internet. Hörbücher werden beim Hören nicht gespeichert: Für unterwegs vorher laden. Das Laden beginnt an deiner Hörstelle, du kannst es jederzeit anhalten.'),
+        schaetzung && schaetzung.usage ? p(`Das ganze Spiel belegt auf diesem Gerät ${mb(schaetzung.usage)}${schaetzung.quota ? `, frei sind noch etwa ${mb(Math.max(0, schaetzung.quota - schaetzung.usage))}` : ''}.`, 'speicher-gesamt') : null,
+        p('Handy und Tablet speichern getrennt: Hier steht nur, was auf diesem Gerät liegt. Beim Spielen und Hören bleibt ein Teil davon gespeichert. Für unterwegs lade ein Buch vorher ganz. Hörbücher laden ab deiner Hörstelle, du kannst jederzeit anhalten.'),
         ...karten,
         $('div', { class: 'speicher-wahl' }, $('b', { text: 'Bildgröße' }),
           wahl('klein', 'Sparsam, für Handys'), wahl('gross', 'Hoch, für Tablets (etwa dreimal so viel Platz)'),

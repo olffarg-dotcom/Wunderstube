@@ -484,7 +484,8 @@ details.einst-sek[open] > summary::after, details.speicher-buch[open] > summary:
 details.einst-sek[open] > summary { margin-bottom: 6px; }
 details.speicher-buch > summary { list-style: none; cursor: pointer; display: grid; grid-template-columns: 1fr auto; grid-template-rows: auto auto; column-gap: 8px; align-items: center; min-height: 44px; }
 details.speicher-buch > summary h3 { margin: 0; }
-details.speicher-buch > summary .hinweis-klein { grid-row: 2; }
+details.speicher-buch > summary .speicher-belegt { grid-row: 2; font-weight: bold; }
+details.speicher-buch > summary .speicher-belegt.leer { font-weight: normal; opacity: .75; }
 details.speicher-buch > summary::after { grid-row: 1 / 3; grid-column: 2; }
 details.speicher-buch[open] > summary { margin-bottom: .4rem; }
 html[data-bewegung="wenig"] details > summary::after { transition: none; }
