@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Mach mich fein, Nelly!",
  "buch": "Sturmhöhe (Emily Brontë)",
- "bild": "buecher/sturmhoehe/bilder/wh03_04_mach-mich-fein-nelly.svg",
+ "bild": "buecher/sturmhoehe/bilder/wh03_04_mach-mich-fein-nelly.webp",
  "szene": "„Nelly, mach mich fein! Ich will wieder brav sein“, sagt Heathcliff. Heute kommen Edgar und Isabella zu Besuch. „Das wurde Zeit“, sage ich. „Cathy hat deinetwegen geweint.“ „Ich habe auch geweint, und ich hatte mehr Grund!“ Ich hole Wasser und Kamm. Er schaut auf seine groben Hände. „Edgar hat blondes Haar und helle Haut. Er ist reich. Auch wenn ich ihn zwanzigmal umwerfe, werde ich nicht schöner.“ Da muss ich ihm Mut machen. Er soll nicht neidisch sein, sondern stolz.",
  "sternzeit": null,
  "schritte": [
@@ -86,5 +86,5 @@
   "titel": "Schön sein",
   "text": "Was als schön gilt, ändert sich mit der Zeit und ist überall anders. Damals war in England helle Haut Mode, weil reiche Leute nicht auf dem Feld arbeiteten. Heute lachen wir darüber. Freundliche Augen waren immer schön."
  },
- "bildLoesung": "buecher/sturmhoehe/bilder/wh03_04b_auf-den-dachboden.svg"
+ "bildLoesung": "buecher/sturmhoehe/bilder/wh03_04b_auf-den-dachboden.webp"
 }

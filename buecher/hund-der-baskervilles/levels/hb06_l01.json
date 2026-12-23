@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Schöner Abend, lieber Watson!",
  "buch": "Der Hund der Baskervilles (Arthur Conan Doyle)",
- "bild": "buecher/hund-der-baskervilles/bilder/hb06_01_schoener-abend-lieber-watson.svg",
+ "bild": "buecher/hund-der-baskervilles/bilder/hb06_01_schoener-abend-lieber-watson.webp",
  "szene": "„Holmes!“, rufe ich. „Holmes!“ Da sitzt er auf einem Stein vor der Hütte, braun gebrannt und mit Mütze wie ein Wanderer. Seine grauen Augen blitzen vor Vergnügen. „Woher wussten Sie, dass ich hier drin bin?“ „Am Weg lag etwas von Ihnen. Darauf stand der Name eines Ladens in der Oxford Street. Da dachte ich mir: Watson ist in der Nähe.“ Ich bin froh und wütend zugleich. „Sie waren die ganze Zeit hier? Und ich schreibe Ihnen lange Briefe nach London!“ „Ich habe jeden gelesen, sogar zweimal.“",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Verdeckt ermitteln",
   "text": "Auch echte Polizisten geben sich manchmal als jemand anderes aus. So können sie beobachten, ohne dass Täter gewarnt werden. Dafür gibt es strenge Regeln, und ein Gericht muss oft zustimmen."
  },
- "bildLoesung": "buecher/hund-der-baskervilles/bilder/hb06_01b_holmes-liest-briefe.svg"
+ "bildLoesung": "buecher/hund-der-baskervilles/bilder/hb06_01b_holmes-liest-briefe.webp"
 }

@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Eingeschneit",
  "buch": "Sturmhöhe (Emily Brontë)",
- "bild": "buecher/sturmhoehe/bilder/wh01_02_eingeschneit.svg",
+ "bild": "buecher/sturmhoehe/bilder/wh01_02_eingeschneit.webp",
  "szene": "Vier Meilen bin ich gelaufen. Jetzt beginnt es zu schneien. Die Kette am Tor geht nicht auf, also springe ich über den Zaun. Am Feuer sitzt eine hübsche junge Frau. Sie sagt kein Wort. „Ist sie Ihre Frau?“, frage ich Heathcliff. „Unsinn! Sie ist meine Schwiegertochter.“ Neben ihr steht ein junger Mann mit groben Händen. „Dann ist er wohl Ihr Sohn?“ „Mein Sohn ist tot“, sagt Heathcliff. „Ich heiße Hareton Earnshaw“, knurrt der junge Mann. Ich liege jedes Mal daneben! Draußen wird der Schnee immer dichter. Und niemand will mich nach Hause bringen.",
  "sternzeit": null,
  "schritte": [
@@ -100,5 +100,5 @@
   "titel": "Schneesturm im Moor",
   "text": "Bei dichtem Schneefall sehen im Moor alle Richtungen gleich aus. Wege, Gräben und Löcher verschwinden. Auch Leute, die sich auskennen, können sich verlaufen. Am sichersten ist es, im Haus zu bleiben."
  },
- "bildLoesung": "buecher/sturmhoehe/bilder/wh01_02b_zillah-hilft.svg"
+ "bildLoesung": "buecher/sturmhoehe/bilder/wh01_02b_zillah-hilft.webp"
 }

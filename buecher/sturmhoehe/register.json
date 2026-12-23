@@ -5,7 +5,10 @@
   "suche": [
    "Ich heiße Lockwood"
   ],
-  "text": "Der neue Mieter von Thrushcross Grange. Er erzählt den Anfang und den Schluss."
+  "text": "Der neue Mieter von Thrushcross Grange. Er erzählt den Anfang und den Schluss.",
+  "sucheOriginal": [
+   "Mr. Lockwood, Ihr neuer Pächter"
+  ]
  },
  {
   "name": "Heathcliff",
@@ -13,7 +16,10 @@
   "suche": [
    "Herrn Heathcliff"
   ],
-  "text": "Ihm gehört Wuthering Heights. Er ist finster und unfreundlich."
+  "text": "Ihm gehört Wuthering Heights. Er ist finster und unfreundlich.",
+  "sucheOriginal": [
+   "Mr. Heathcliff"
+  ]
  },
  {
   "name": "Wuthering Heights",
@@ -21,7 +27,10 @@
   "suche": [
    "heißt Wuthering Heights"
   ],
-  "text": "Ein altes Steinhaus hoch oben im Wind. Der Name bedeutet ungefähr Sturmhöhe."
+  "text": "Ein altes Steinhaus hoch oben im Wind. Der Name bedeutet ungefähr Sturmhöhe.",
+  "sucheOriginal": [
+   "Wuthering Heights nennt sich"
+  ]
  },
  {
   "name": "Thrushcross Grange",
@@ -29,7 +38,10 @@
   "suche": [
    "gemietet: Thrushcross Grange"
   ],
-  "text": "Ein vornehmes Haus mit Park unten im Tal."
+  "text": "Ein vornehmes Haus mit Park unten im Tal.",
+  "sucheOriginal": [
+   "Thrushcross Grange"
+  ]
  },
  {
   "name": "Hareton Earnshaw",
@@ -37,7 +49,10 @@
   "suche": [
    "„Ich heiße Hareton Earnshaw“"
   ],
-  "text": "Ein junger Mann in Wuthering Heights mit groben Händen."
+  "text": "Ein junger Mann in Wuthering Heights mit groben Händen.",
+  "sucheOriginal": [
+   "Hareton Earnshaw"
+  ]
  },
  {
   "name": "Die junge Frau am Feuer",
@@ -45,7 +60,10 @@
   "suche": [
    "sitzt eine hübsche junge Frau"
   ],
-  "text": "Heathcliffs Schwiegertochter. Sie spricht kaum ein Wort."
+  "text": "Heathcliffs Schwiegertochter. Sie spricht kaum ein Wort.",
+  "sucheOriginal": [
+   "zu der jungen Dame"
+  ]
  },
  {
   "name": "Josef",
@@ -53,7 +71,10 @@
   "suche": [
    "der alte Knecht Josef"
   ],
-  "text": "Er arbeitet seit vielen Jahren in Wuthering Heights und schimpft gern."
+  "text": "Er arbeitet seit vielen Jahren in Wuthering Heights und schimpft gern.",
+  "sucheOriginal": [
+   "»Josef, nimm das Pferd"
+  ]
  },
  {
   "name": "Zillah",
@@ -61,7 +82,10 @@
   "suche": [
    "Nur Zillah"
   ],
-  "text": "Die Haushälterin in Wuthering Heights."
+  "text": "Die Haushälterin in Wuthering Heights.",
+  "sucheOriginal": [
+   "Zillah"
+  ]
  },
  {
   "name": "Catherine",
@@ -69,7 +93,10 @@
   "suche": [
    "Catherine Earnshaw. Catherine Heathcliff"
   ],
-  "text": "Ihr Name steht dreimal anders auf der Fensterbank. Als Kind heißt sie Cathy."
+  "text": "Ihr Name steht dreimal anders auf der Fensterbank. Als Kind heißt sie Cathy.",
+  "sucheOriginal": [
+   "Catherine Earnshaw – hier und da"
+  ]
  },
  {
   "name": "Nelly Dean",
@@ -77,7 +104,10 @@
   "suche": [
    "„Frau Dean“"
   ],
-  "text": "Sie hat fast alles miterlebt und erzählt die Geschichte."
+  "text": "Sie hat fast alles miterlebt und erzählt die Geschichte.",
+  "sucheOriginal": [
+   "Mrs. Dean"
+  ]
  },
  {
   "name": "Hindley Earnshaw",
@@ -85,7 +115,10 @@
   "suche": [
    "ihre Kinder Hindley und Cathy"
   ],
-  "text": "Catherines älterer Bruder."
+  "text": "Catherines älterer Bruder.",
+  "sucheOriginal": [
+   "Hindley ist ein unerträglicher"
+  ]
  },
  {
   "name": "Herr Earnshaw",
@@ -93,7 +126,10 @@
   "suche": [
    "Herr Earnshaw geht zu Fuß"
   ],
-  "text": "Der Vater von Hindley und Cathy."
+  "text": "Der Vater von Hindley und Cathy.",
+  "sucheOriginal": [
+   "der alte Mr. Earnshaw"
+  ]
  },
  {
   "name": "Edgar Linton",
@@ -101,7 +137,10 @@
   "suche": [
    "ihren Kindern Edgar und Isabella"
   ],
-  "text": "Der Sohn aus Thrushcross Grange, blond und fein."
+  "text": "Der Sohn aus Thrushcross Grange, blond und fein.",
+  "sucheOriginal": [
+   "Edgar und seine Schwester"
+  ]
  },
  {
   "name": "Isabella Linton",
@@ -109,7 +148,10 @@
   "suche": [
    "ihren Kindern Edgar und Isabella"
   ],
-  "text": "Edgars jüngere Schwester."
+  "text": "Edgars jüngere Schwester.",
+  "sucheOriginal": [
+   "Isabella – ich glaube"
+  ]
  },
  {
   "name": "Skulker",
@@ -117,7 +159,10 @@
   "suche": [
    "Skulker, der große Wachhund"
   ],
-  "text": "Der Wachhund in Thrushcross Grange."
+  "text": "Der Wachhund in Thrushcross Grange.",
+  "sucheOriginal": [
+   "Skulker"
+  ]
  },
  {
   "name": "Frances",
@@ -125,7 +170,10 @@
   "suche": [
    "eine Frau mitgebracht, Frances"
   ],
-  "text": "Hindleys Frau."
+  "text": "Hindleys Frau.",
+  "sucheOriginal": [
+   "Frances"
+  ]
  },
  {
   "name": "Gimmerton",
@@ -141,7 +189,10 @@
   "suche": [
    "Fanny, Isabellas Hündchen"
   ],
-  "text": "Isabellas kleiner Hund."
+  "text": "Isabellas kleiner Hund.",
+  "sucheOriginal": [
+   "Hündchen Fanny"
+  ]
  },
  {
   "name": "Linton",
@@ -149,7 +200,10 @@
   "suche": [
    "bekam sie einen Sohn: Linton"
   ],
-  "text": "Isabellas Sohn. Sein Vorname ist ihr Familienname."
+  "text": "Isabellas Sohn. Sein Vorname ist ihr Familienname.",
+  "sucheOriginal": [
+   "Er wurde Linton getauft"
+  ]
  },
  {
   "name": "Cathy, die Tochter",
@@ -157,7 +211,10 @@
   "suche": [
    "Edgar nannte es Cathy"
   ],
-  "text": "Catherines und Edgars Tochter. Sie heißt wie ihre Mutter."
+  "text": "Catherines und Edgars Tochter. Sie heißt wie ihre Mutter.",
+  "sucheOriginal": [
+   "Die Kleine war nun immer Cathy"
+  ]
  },
  {
   "name": "Die Felsen von Penistone",
@@ -165,7 +222,10 @@
   "suche": [
    "die Felsen von Penistone"
   ],
-  "text": "Hohe Felsen im Moor. In der Nähe liegt die Feenhöhle."
+  "text": "Hohe Felsen im Moor. In der Nähe liegt die Feenhöhle.",
+  "sucheOriginal": [
+   "Klippen von Penistone"
+  ]
  },
  {
   "name": "Minny",
@@ -173,6 +233,9 @@
   "suche": [
    "Ihr Pony Minny"
   ],
-  "text": "Cathys Pony."
+  "text": "Cathys Pony.",
+  "sucheOriginal": [
+   "Pony Minny"
+  ]
  }
 ]

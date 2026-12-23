@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Der kleine Bruder",
  "buch": "Der Hund der Baskervilles (Arthur Conan Doyle)",
- "bild": "buecher/hund-der-baskervilles/bilder/hb04_04_der-kleine-bruder.svg",
+ "bild": "buecher/hund-der-baskervilles/bilder/hb04_04_der-kleine-bruder.webp",
  "szene": "„Der Mann im Moor heißt Selden“, sagt Frau Barrymore leise. „Der geflohene Verbrecher?“ „Ja. Er ist mein kleiner Bruder.“ Sie weint. „Wir haben ihn als Kind verwöhnt. Er dachte, die ganze Welt gehört ihm. Dann kam er in schlechte Gesellschaft und wurde immer schlimmer. Aber für mich ist er immer noch der kleine Junge mit den Locken, mit dem ich gespielt habe. Er kam hungrig und frierend hierher. Was sollten wir tun? Mein Mann stellt das Licht ins Fenster. Antwortet er, bringen wir ihm Brot und Fleisch.“",
  "sternzeit": null,
  "schritte": [
@@ -86,5 +86,5 @@
   "titel": "Zwei Seiten",
   "text": "Man kann einen Menschen lieb haben und trotzdem falsch finden, was er tut. Beides darf gleichzeitig wahr sein. Vor Gericht müssen nahe Verwandte übrigens nicht gegeneinander aussagen, auch heute in Deutschland."
  },
- "bildLoesung": "buecher/hund-der-baskervilles/bilder/hb04_04b_junge-mit-locken.svg"
+ "bildLoesung": "buecher/hund-der-baskervilles/bilder/hb04_04b_junge-mit-locken.webp"
 }

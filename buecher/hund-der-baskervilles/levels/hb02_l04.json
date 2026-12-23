@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Der Kutscher weiß etwas",
  "buch": "Der Hund der Baskervilles (Arthur Conan Doyle)",
- "bild": "buecher/hund-der-baskervilles/bilder/hb02_04_der-kutscher-weiss-etwas.svg",
+ "bild": "buecher/hund-der-baskervilles/bilder/hb02_04_der-kutscher-weiss-etwas.webp",
  "szene": "„Nummer 2704!“, sagt der Kutscher und dreht seine Mütze in den Händen. „Ich bin sieben Jahre gefahren, und nie gab es Ärger!“ „Keine Sorge“, sagt Holmes. „Wer war heute Ihr Fahrgast?“ „Er sagte, er sei Detektiv. Er gab mir zwei Goldstücke. Wir folgten zwei Herren bis hierher. Dann rief er: Schnell zum Bahnhof Waterloo! Beim Aussteigen sagte er: Vielleicht möchten Sie wissen, wen Sie gefahren haben.“ „Und? Wie heißt er?“ Der Kutscher grinst. „Sein Name ist Sherlock Holmes.“",
  "sternzeit": null,
  "schritte": [
@@ -160,5 +160,5 @@
   "titel": "Fechten",
   "text": "Beim Fechten versucht man, den anderen mit der Waffe zu berühren, ohne selbst getroffen zu werden. Heute zeigt eine Lampe den Treffer an. Früher rief man ehrlich „Getroffen!“, wenn man erwischt wurde."
  },
- "bildLoesung": "buecher/hund-der-baskervilles/bilder/hb02_04b_abschied-am-bahnhof.svg"
+ "bildLoesung": "buecher/hund-der-baskervilles/bilder/hb02_04b_abschied-am-bahnhof.webp"
 }

@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Der Brief auf dem Knie",
  "buch": "Sturmhöhe (Emily Brontë)",
- "bild": "buecher/sturmhoehe/bilder/wh10_04_der-brief-auf-dem-knie.svg",
+ "bild": "buecher/sturmhoehe/bilder/wh10_04_der-brief-auf-dem-knie.webp",
  "szene": "Hier endet Nellys Geschichte. Jetzt bin ich, Lockwood, wieder dran. Ich bin gesund und reite nach Wuthering Heights, um mich zu verabschieden. Cathy schneidet Vögel aus Rübenschalen. Sie schaut kaum auf. Heimlich lege ich ihr einen Brief von Nelly auf das Knie. „Was ist das?“, fragt sie laut und wirft ihn herunter. „Von Ihrer Freundin Nelly“, sage ich. Da greift Hareton schnell danach und steckt ihn ein. „Den muss erst Heathcliff sehen!“ Cathy dreht sich weg und wischt sich Tränen ab. Hareton kämpft mit sich.",
  "sternzeit": null,
  "schritte": [
@@ -88,5 +88,5 @@
   "titel": "Vögel aus Rüben",
   "text": "Rüben und Kürbisse lassen sich gut schnitzen. In Schottland und Irland höhlte man früher Rüben aus und stellte Lichter hinein. Daraus wurden später in Amerika die Halloween-Kürbisse."
  },
- "bildLoesung": "buecher/sturmhoehe/bilder/wh10_04b_cathy-liest-den-brief.svg"
+ "bildLoesung": "buecher/sturmhoehe/bilder/wh10_04b_cathy-liest-den-brief.webp"
 }

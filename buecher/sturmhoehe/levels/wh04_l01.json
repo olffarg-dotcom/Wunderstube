@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Gefangen!",
  "buch": "Sturmhöhe (Emily Brontë)",
- "bild": "buecher/sturmhoehe/bilder/wh04_01_gefangen.svg",
+ "bild": "buecher/sturmhoehe/bilder/wh04_01_gefangen.webp",
  "szene": "Seit Frances tot ist, trinkt Hindley zu viel. Dann ist er unberechenbar. Wenn ich ihn höre, verstecke ich den kleinen Hareton sofort im Schrank. Heute ist es zu spät. „Komm zu Papa!“, ruft Hindley, packt den Kleinen und trägt ihn die Treppe hinauf. Oben hält er ihn über das Geländer. Hareton zappelt und schreit. „Vorsicht!“, rufe ich. Da hört Hindley Schritte unten im Flur. Er beugt sich vor und passt nicht auf. Hareton rutscht ihm aus der Hand! Genau in diesem Moment kommt Heathcliff unten vorbei. Er streckt die Arme aus.",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Schnelle Hände",
   "text": "Wenn etwas fällt, greifen wir oft zu, bevor wir denken. Das Auge sieht die Bewegung, und die Hände sind in etwa einer Fünftelsekunde unterwegs. Ballspiele trainieren das."
  },
- "bildLoesung": "buecher/sturmhoehe/bilder/wh04_01b_nelly-haelt-hareton.svg"
+ "bildLoesung": "buecher/sturmhoehe/bilder/wh04_01b_nelly-haelt-hareton.webp"
 }

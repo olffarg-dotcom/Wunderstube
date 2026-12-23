@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Niemand hilft",
  "buch": "Sturmhöhe (Emily Brontë)",
- "bild": "buecher/sturmhoehe/bilder/wh10_02_niemand-hilft.svg",
+ "bild": "buecher/sturmhoehe/bilder/wh10_02_niemand-hilft.webp",
  "szene": "Was jetzt kommt, weiß ich von Zillah. Cathy lief gleich nach oben zu Linton. Am Morgen kam sie mit zitternder Stimme herunter. „Mein Vetter ist sehr krank. Holt bitte den Doktor!“ „Für den gebe ich keinen Pfennig aus“, sagte Heathcliff. Hareton sagte, er wisse nicht, was er tun soll. Zillah durfte nicht helfen. Nacht für Nacht saß Cathy allein an seinem Bett. Einmal sah Zillah sie weinend auf der Treppe. Sie machte ihre Tür schnell wieder zu, um nicht mitzuweinen. Eines Nachts sagte Cathy: „Holt euren Herrn. Linton stirbt.“",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Hinsehen",
   "text": "Wenn jemand allein weint, kannst du fragen: Brauchst du Hilfe? Du musst das Problem nicht selbst lösen. Es reicht, jemanden zu holen, der helfen kann. Schon das Fragen tröstet."
  },
- "bildLoesung": "buecher/sturmhoehe/bilder/wh10_02b_hareton-schaemt-sich.svg"
+ "bildLoesung": "buecher/sturmhoehe/bilder/wh10_02b_hareton-schaemt-sich.webp"
 }

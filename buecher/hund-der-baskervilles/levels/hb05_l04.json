@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Schritte vor der Hütte",
  "buch": "Der Hund der Baskervilles (Arthur Conan Doyle)",
- "bild": "buecher/hund-der-baskervilles/bilder/hb05_04_schritte-vor-der-huette.svg",
+ "bild": "buecher/hund-der-baskervilles/bilder/hb05_04_schritte-vor-der-huette.webp",
  "szene": "Die Sonne sinkt. Vor mir liegt ein Kreis aus uralten Steinhütten. Nur eine hat noch ein Dach. Mein Herz klopft. Ich schleiche hin und schaue hinein: leer! Aber hier wohnt jemand. Da liegen Decken, da ist kalte Asche, ein Eimer mit Wasser. Auf einem flachen Stein liegt das Bündel des Jungen: Brot, Fleisch und Obst in Dosen. Darunter ein Zettel: „Doktor Watson war heute in Coombe Tracey.“ Der Fremde beobachtet mich! Ich setze mich in die dunkelste Ecke und warte. Dann höre ich Schritte auf den Steinen. Sie kommen näher. Sie bleiben stehen. Ein Schatten fällt auf die Tür.",
  "sternzeit": null,
  "schritte": [
@@ -16,37 +16,83 @@
     {
      "id": "z1",
      "name": "Decken",
-     "x": 26,
-     "y": 24,
-     "r": 11
+     "x": 10.0,
+     "y": 75.0,
+     "r": 8.9,
+     "flaechen": [
+      {
+       "x": 0,
+       "y": 70,
+       "w": 20,
+       "h": 10
+      },
+      {
+       "x": 31,
+       "y": 61,
+       "w": 21,
+       "h": 8
+      }
+     ]
     },
     {
      "id": "z2",
      "name": "Kalte Asche",
-     "x": 72,
-     "y": 30,
-     "r": 11
+     "x": 24.5,
+     "y": 87.5,
+     "r": 13.2,
+     "flaechen": [
+      {
+       "x": 0,
+       "y": 80.1,
+       "w": 49,
+       "h": 14.9
+      }
+     ]
     },
     {
      "id": "z3",
      "name": "Eimer mit Wasser",
-     "x": 47,
-     "y": 50,
-     "r": 11
+     "x": 92.0,
+     "y": 66.2,
+     "r": 8.0,
+     "flaechen": [
+      {
+       "x": 84,
+       "y": 60,
+       "w": 16,
+       "h": 12.5
+      }
+     ]
     },
     {
      "id": "z4",
      "name": "Bündel mit Essen",
-     "x": 25,
-     "y": 74,
-     "r": 11
+     "x": 83.5,
+     "y": 80.7,
+     "r": 10.1,
+     "flaechen": [
+      {
+       "x": 70,
+       "y": 75,
+       "w": 27,
+       "h": 11.4
+      }
+     ]
     },
     {
      "id": "z5",
      "name": "Zettel",
-     "x": 74,
-     "y": 76,
-     "r": 11
+     "x": 90.0,
+     "y": 89.0,
+     "r": 4.4,
+     "flaechen": [
+      {
+       "x": 80,
+       "y": 86.5,
+       "w": 20,
+       "h": 5.0
+      }
+     ]
     }
    ],
    "stoerer": [],
@@ -136,5 +182,5 @@
   "titel": "Steinhütten der Bronzezeit",
   "text": "Im Dartmoor stehen noch Reste ganzer Dörfer aus runden Hütten. Menschen haben sie vor rund dreitausend Jahren gebaut. Die Dächer waren aus Holz und Gras und sind längst verschwunden. Die Steinkreise sieht man noch."
  },
- "bildLoesung": "buecher/hund-der-baskervilles/bilder/hb05_04b_abendsonne-auf-dem-moor.svg"
+ "bildLoesung": "buecher/hund-der-baskervilles/bilder/hb05_04b_abendsonne-auf-dem-moor.webp"
 }

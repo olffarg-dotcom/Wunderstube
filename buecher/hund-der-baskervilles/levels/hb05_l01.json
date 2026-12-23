@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Ein Brief in der Asche",
  "buch": "Der Hund der Baskervilles (Arthur Conan Doyle)",
- "bild": "buecher/hund-der-baskervilles/bilder/hb05_01_ein-brief-in-der-asche.svg",
+ "bild": "buecher/hund-der-baskervilles/bilder/hb05_01_ein-brief-in-der-asche.webp",
  "szene": "Der Butler ist dankbar, weil wir seine Frau nicht verraten. „Ich weiß noch etwas, Herr“, sagt er zu Sir Henry. „Ich weiß, warum Ihr Onkel an der Pforte stand. Er wollte eine Frau treffen!“ „Mein Onkel? Eine Frau? Wie heißt sie?“ „Das weiß ich nicht. Am Morgen bekam er einen Brief. Später fand meine Frau die Reste im Kamin. Alles war Asche, nur das Ende konnte man noch lesen: ‚Bitte, bitte, verbrennen Sie diesen Brief, und seien Sie um zehn Uhr an der Pforte.‘ Darunter standen zwei Buchstaben: L. L.“",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Verbrannte Schrift",
   "text": "Verkohltes Papier zerbricht leicht. Aber die Tinte glänzt oft anders als das verbrannte Papier. Mit schräg einfallendem Licht oder besonderen Kameras können Fachleute heute manchmal noch lesen, was dort stand."
  },
- "bildLoesung": "buecher/hund-der-baskervilles/bilder/hb05_01b_laura-an-der-schreibmaschine.svg"
+ "bildLoesung": "buecher/hund-der-baskervilles/bilder/hb05_01b_laura-an-der-schreibmaschine.webp"
 }

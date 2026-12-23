@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Bücher auf dem Schrank",
  "buch": "Sturmhöhe (Emily Brontë)",
- "bild": "buecher/sturmhoehe/bilder/wh10_03_buecher-auf-dem-schrank.svg",
+ "bild": "buecher/sturmhoehe/bilder/wh10_03_buecher-auf-dem-schrank.webp",
  "szene": "Zwei Wochen bleibt Cathy krank in ihrem Zimmer. An einem kalten Sonntag kommt sie zum ersten Mal herunter, in Schwarz, die blonden Locken glatt hinter die Ohren gekämmt. Hareton hat sich extra gewaschen! Er bietet ihr den Platz am Feuer an. „Einen ganzen Monat habe ich oben gefroren“, sagt sie kalt und setzt sich weit weg. Dann sieht sie Bücher hoch auf dem Schrank. Sie kommt nicht heran. Hareton hilft ihr. Sie hält ihren Rock auf, und er füllt ihn mit Büchern. Sie sagt nicht einmal danke.",
  "sternzeit": null,
  "schritte": [
@@ -16,37 +16,77 @@
     {
      "id": "z1",
      "name": "Bücher auf dem Schrank",
-     "x": 26,
-     "y": 24,
-     "r": 11
+     "x": 9.5,
+     "y": 20.0,
+     "r": 9.5,
+     "flaechen": [
+      {
+       "x": 0,
+       "y": 14,
+       "w": 19,
+       "h": 12
+      }
+     ]
     },
     {
      "id": "z2",
      "name": "Buch in Cathys Rock",
-     "x": 72,
-     "y": 30,
-     "r": 11
+     "x": 53.5,
+     "y": 60.0,
+     "r": 6.2,
+     "flaechen": [
+      {
+       "x": 45,
+       "y": 56.5,
+       "w": 17,
+       "h": 7.0
+      }
+     ]
     },
     {
      "id": "z3",
      "name": "Feuer",
-     "x": 47,
-     "y": 50,
-     "r": 11
+     "x": 80.5,
+     "y": 57.0,
+     "r": 9.5,
+     "flaechen": [
+      {
+       "x": 71,
+       "y": 48,
+       "w": 19,
+       "h": 18
+      }
+     ]
     },
     {
      "id": "z4",
      "name": "Freier Platz auf der Bank",
-     "x": 25,
-     "y": 74,
-     "r": 11
+     "x": 82.5,
+     "y": 77.0,
+     "r": 10.7,
+     "flaechen": [
+      {
+       "x": 65,
+       "y": 71,
+       "w": 35,
+       "h": 12
+      }
+     ]
     },
     {
      "id": "z5",
      "name": "Haretons Gewehr",
-     "x": 74,
-     "y": 76,
-     "r": 11
+     "x": 95.5,
+     "y": 61.0,
+     "r": 4.5,
+     "flaechen": [
+      {
+       "x": 91,
+       "y": 53,
+       "w": 9,
+       "h": 16
+      }
+     ]
     }
    ],
    "stoerer": [],
@@ -69,5 +109,5 @@
   "titel": "Bücher waren teuer",
   "text": "Um 1800 wurde jedes Buch noch auf einer Presse mit der Hand gedruckt. Ein Roman kostete oft mehr, als ein Knecht in einer Woche verdiente. Viele Leute liehen sich Bücher darum in Leihbüchereien."
  },
- "bildLoesung": "buecher/sturmhoehe/bilder/wh10_03b_eine-locke-wie-ein-vogel.svg"
+ "bildLoesung": "buecher/sturmhoehe/bilder/wh10_03b_eine-locke-wie-ein-vogel.webp"
 }

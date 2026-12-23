@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Josefs Johannisbeeren",
  "buch": "Sturmhöhe (Emily Brontë)",
- "bild": "buecher/sturmhoehe/bilder/wh11_03_josefs-johannisbeeren.svg",
+ "bild": "buecher/sturmhoehe/bilder/wh11_03_josefs-johannisbeeren.webp",
  "szene": "Am nächsten Morgen schaue ich in den Garten und schlage die Hände zusammen. Cathy hat Hareton überredet, die Beerensträucher auszugraben! Dort soll ein Blumenbeet hin. „Das sind Josefs schwarze Johannisbeeren!“, rufe ich. „Die liebt er wie seine Augäpfel!“ „Oh. Das hatte ich vergessen“, sagt Hareton. Beim Frühstück steckt Cathy ihm auch noch Schlüsselblumen in den Haferbrei. Er lacht laut los. Heathcliff schaut auf. Lachen ist hier selten. Da kommt Josef herein, zitternd vor Wut. „Ich gehe! Sechzig Jahre habe ich hier gearbeitet! Jetzt reißen sie mir meinen Garten aus!“",
  "sternzeit": null,
  "schritte": [
@@ -88,5 +88,5 @@
   "titel": "Schlüsselblumen",
   "text": "Sie heißen auch Himmelsschlüssel, weil die Blüten wie ein Schlüsselbund aussehen. Sie blühen schon im April. Viele Arten sind geschützt. Pflücke wilde Schlüsselblumen darum lieber nicht. Im Garten darfst du."
  },
- "bildLoesung": "buecher/sturmhoehe/bilder/wh11_03b_blumen-im-haferbrei.svg"
+ "bildLoesung": "buecher/sturmhoehe/bilder/wh11_03b_blumen-im-haferbrei.webp"
 }

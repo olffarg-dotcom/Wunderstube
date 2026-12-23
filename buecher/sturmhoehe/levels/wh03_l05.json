@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Weihnachten auf dem Dachboden",
  "buch": "Sturmhöhe (Emily Brontë)",
- "bild": "buecher/sturmhoehe/bilder/wh03_05_weihnachten-auf-dem-dachboden.svg",
+ "bild": "buecher/sturmhoehe/bilder/wh03_05_weihnachten-auf-dem-dachboden.webp",
  "szene": "„Der hat ja Haare wie ein Pferd“, sagt Edgar über Heathcliff. Das war dumm! Heathcliff greift nach der Schüssel mit heißer Apfelsoße und kippt sie Edgar ins Gesicht. Edgar brüllt. Hindley zerrt Heathcliff weg und sperrt ihn oben ein. Beim Essen lässt Cathy ihre Gabel fallen. Unter dem Tisch wischt sie heimlich Tränen ab. Am Abend kommen Musikanten mit Trompete, Horn und Geigen. Alle tanzen. „Oben klingt es am schönsten“, sagt Cathy und läuft die dunkle Treppe hinauf. Und dann sehe ich sie nicht mehr.",
  "sternzeit": null,
  "schritte": [
@@ -170,5 +170,5 @@
   "titel": "Rache macht müde",
   "text": "Heathcliff will sich rächen, statt zu essen und zu tanzen. Wut kostet viel Kraft. Besser ist es, jemandem davon zu erzählen oder sich Hilfe zu holen. Dann muss man sie nicht jahrelang mit sich herumtragen."
  },
- "bildLoesung": "buecher/sturmhoehe/bilder/wh03_05b_in-der-warmen-kueche.svg"
+ "bildLoesung": "buecher/sturmhoehe/bilder/wh03_05b_in-der-warmen-kueche.webp"
 }

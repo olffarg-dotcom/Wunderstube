@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Skulker!",
  "buch": "Sturmhöhe (Emily Brontë)",
- "bild": "buecher/sturmhoehe/bilder/wh03_02_skulker.svg",
+ "bild": "buecher/sturmhoehe/bilder/wh03_02_skulker.webp",
  "szene": "„Wir haben ganz schrecklich geheult, um sie zu erschrecken“, erzählt Heathcliff. „Da ging der Riegel auf. Ich nahm Cathys Hand, und wir rannten. Plötzlich fiel sie hin. ‚Lauf, Heathcliff!‘, flüsterte sie. ‚Der Hund hat mich!‘ Skulker, der große Wachhund, hielt sie am Knöchel fest. Sie schrie kein bisschen. Aber ich! Ich schob dem Hund einen Stein ins Maul. Dann kam der Diener mit der Laterne. Er trug Cathy ins Haus und schleppte mich hinterher. ‚Das ist ja Fräulein Earnshaw!‘, rief Edgar.“",
  "sternzeit": null,
  "schritte": [
@@ -88,5 +88,5 @@
   "titel": "Wenn ein fremder Hund kommt",
   "text": "Renn nicht weg, denn Rennen weckt bei Hunden die Lust zum Jagen. Bleib stehen, lass die Arme hängen und schau zur Seite. Meist verliert der Hund dann das Interesse."
  },
- "bildLoesung": "buecher/sturmhoehe/bilder/wh03_02b_cathy-wird-verwoehnt.svg"
+ "bildLoesung": "buecher/sturmhoehe/bilder/wh03_02b_cathy-wird-verwoehnt.webp"
 }

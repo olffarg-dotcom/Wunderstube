@@ -1,0 +1,524 @@
+[
+{
+"id": "b1k01",
+"band": 1,
+"nr": 1,
+"titel": "Der neue Pächter",
+"teile": [
+"b1k01_01",
+"b1k01_02",
+"b1k01_03",
+"b1k01_04"
+],
+"zeichen": 11941,
+"bilder": 2
+},
+{
+"id": "b1k02",
+"band": 1,
+"nr": 2,
+"titel": "Im Schneesturm",
+"teile": [
+"b1k02_01",
+"b1k02_02",
+"b1k02_03",
+"b1k02_04",
+"b1k02_05"
+],
+"zeichen": 18808,
+"bilder": 2
+},
+{
+"id": "b1k03",
+"band": 1,
+"nr": 3,
+"titel": "Die Hand am Fenster",
+"teile": [
+"b1k03_01",
+"b1k03_02",
+"b1k03_03",
+"b1k03_04",
+"b1k03_05",
+"b1k03_06",
+"b1k03_07"
+],
+"zeichen": 27939,
+"bilder": 6
+},
+{
+"id": "b1k04",
+"band": 1,
+"nr": 4,
+"titel": "Das Findelkind",
+"teile": [
+"b1k04_01",
+"b1k04_02",
+"b1k04_03",
+"b1k04_04"
+],
+"zeichen": 15187,
+"bilder": 6
+},
+{
+"id": "b1k05",
+"band": 1,
+"nr": 5,
+"titel": "Der alte Herr",
+"teile": [
+"b1k05_01",
+"b1k05_02"
+],
+"zeichen": 8080,
+"bilder": 2
+},
+{
+"id": "b1k06",
+"band": 1,
+"nr": 6,
+"titel": "Ein Blick durchs Fenster",
+"teile": [
+"b1k06_01",
+"b1k06_02",
+"b1k06_03",
+"b1k06_04"
+],
+"zeichen": 15374,
+"bilder": 4
+},
+{
+"id": "b1k07",
+"band": 1,
+"nr": 7,
+"titel": "Weihnachten",
+"teile": [
+"b1k07_01",
+"b1k07_02",
+"b1k07_03",
+"b1k07_04",
+"b1k07_05",
+"b1k07_06"
+],
+"zeichen": 23294,
+"bilder": 6
+},
+{
+"id": "b1k08",
+"band": 1,
+"nr": 8,
+"titel": "Der neue Herr im Haus",
+"teile": [
+"b1k08_01",
+"b1k08_02",
+"b1k08_03",
+"b1k08_04",
+"b1k08_05"
+],
+"zeichen": 20135,
+"bilder": 0
+},
+{
+"id": "b1k09",
+"band": 1,
+"nr": 9,
+"titel": "Ein Geständnis",
+"teile": [
+"b1k09_01",
+"b1k09_02",
+"b1k09_03",
+"b1k09_04",
+"b1k09_05",
+"b1k09_06",
+"b1k09_07",
+"b1k09_08"
+],
+"zeichen": 34655,
+"bilder": 8
+},
+{
+"id": "b1k10",
+"band": 1,
+"nr": 10,
+"titel": "Die Rückkehr",
+"teile": [
+"b1k10_01",
+"b1k10_02",
+"b1k10_03",
+"b1k10_04",
+"b1k10_05",
+"b1k10_06",
+"b1k10_07",
+"b1k10_08",
+"b1k10_09",
+"b1k10_10"
+],
+"zeichen": 38799,
+"bilder": 5
+},
+{
+"id": "b1k11",
+"band": 1,
+"nr": 11,
+"titel": "Streit in der Küche",
+"teile": [
+"b1k11_01",
+"b1k11_02",
+"b1k11_03",
+"b1k11_04",
+"b1k11_05",
+"b1k11_06"
+],
+"zeichen": 24508,
+"bilder": 1
+},
+{
+"id": "b1k12",
+"band": 1,
+"nr": 12,
+"titel": "Hinter verschlossener Tür",
+"teile": [
+"b1k12_01",
+"b1k12_02",
+"b1k12_03",
+"b1k12_04",
+"b1k12_05",
+"b1k12_06",
+"b1k12_07",
+"b1k12_08"
+],
+"zeichen": 29038,
+"bilder": 3
+},
+{
+"id": "b1k13",
+"band": 1,
+"nr": 13,
+"titel": "Isabellas Brief",
+"teile": [
+"b1k13_01",
+"b1k13_02",
+"b1k13_03",
+"b1k13_04",
+"b1k13_05",
+"b1k13_06"
+],
+"zeichen": 25715,
+"bilder": 2
+},
+{
+"id": "b1k14",
+"band": 1,
+"nr": 14,
+"titel": "Eine Bitte",
+"teile": [
+"b1k14_01",
+"b1k14_02",
+"b1k14_03",
+"b1k14_04",
+"b1k14_05",
+"b1k14_06"
+],
+"zeichen": 20384,
+"bilder": 1
+},
+{
+"id": "b1k15",
+"band": 1,
+"nr": 15,
+"titel": "Das Wiedersehen",
+"teile": [
+"b1k15_01",
+"b1k15_02",
+"b1k15_03",
+"b1k15_04",
+"b1k15_05"
+],
+"zeichen": 17867,
+"bilder": 2
+},
+{
+"id": "b1k16",
+"band": 1,
+"nr": 16,
+"titel": "Die Nacht im Park",
+"teile": [
+"b1k16_01",
+"b1k16_02",
+"b1k16_03"
+],
+"zeichen": 11137,
+"bilder": 2
+},
+{
+"id": "b1k17",
+"band": 1,
+"nr": 17,
+"titel": "Flucht durch den Schnee",
+"teile": [
+"b1k17_01",
+"b1k17_02",
+"b1k17_03",
+"b1k17_04",
+"b1k17_05",
+"b1k17_06",
+"b1k17_07",
+"b1k17_08",
+"b1k17_09",
+"b1k17_10"
+],
+"zeichen": 40334,
+"bilder": 4
+},
+{
+"id": "b1k18",
+"band": 1,
+"nr": 18,
+"titel": "Die Feengrotte",
+"teile": [
+"b1k18_01",
+"b1k18_02",
+"b1k18_03",
+"b1k18_04",
+"b1k18_05",
+"b1k18_06"
+],
+"zeichen": 21845,
+"bilder": 6
+},
+{
+"id": "b1k19",
+"band": 1,
+"nr": 19,
+"titel": "Der kleine Vetter",
+"teile": [
+"b1k19_01",
+"b1k19_02"
+],
+"zeichen": 8436,
+"bilder": 2
+},
+{
+"id": "b1k20",
+"band": 1,
+"nr": 20,
+"titel": "Linton muß fort",
+"teile": [
+"b1k20_01",
+"b1k20_02",
+"b1k20_03",
+"b1k20_04"
+],
+"zeichen": 13337,
+"bilder": 2
+},
+{
+"id": "b1k21",
+"band": 1,
+"nr": 21,
+"titel": "Begegnung in der Heide",
+"teile": [
+"b1k21_01",
+"b1k21_02",
+"b1k21_03",
+"b1k21_04",
+"b1k21_05",
+"b1k21_06",
+"b1k21_07",
+"b1k21_08",
+"b1k21_09"
+],
+"zeichen": 38784,
+"bilder": 3
+},
+{
+"id": "b1k22",
+"band": 1,
+"nr": 22,
+"titel": "An der Parkmauer",
+"teile": [
+"b1k22_01",
+"b1k22_02",
+"b1k22_03",
+"b1k22_04"
+],
+"zeichen": 14230,
+"bilder": 2
+},
+{
+"id": "b1k23",
+"band": 1,
+"nr": 23,
+"titel": "Besuch im Regen",
+"teile": [
+"b1k23_01",
+"b1k23_02",
+"b1k23_03",
+"b1k23_04",
+"b1k23_05"
+],
+"zeichen": 18489,
+"bilder": 1
+},
+{
+"id": "b1k24",
+"band": 1,
+"nr": 24,
+"titel": "Heimliche Ritte",
+"teile": [
+"b1k24_01",
+"b1k24_02",
+"b1k24_03",
+"b1k24_04",
+"b1k24_05",
+"b1k24_06"
+],
+"zeichen": 24132,
+"bilder": 4
+},
+{
+"id": "b1k25",
+"band": 1,
+"nr": 25,
+"titel": "Briefe aus der Ferne",
+"teile": [
+"b1k25_01",
+"b1k25_02",
+"b1k25_03"
+],
+"zeichen": 9152,
+"bilder": 1
+},
+{
+"id": "b1k26",
+"band": 1,
+"nr": 26,
+"titel": "Treffen im Freien",
+"teile": [
+"b1k26_01",
+"b1k26_02",
+"b1k26_03"
+],
+"zeichen": 10145,
+"bilder": 1
+},
+{
+"id": "b1k27",
+"band": 1,
+"nr": 27,
+"titel": "Die Falle",
+"teile": [
+"b1k27_01",
+"b1k27_02",
+"b1k27_03",
+"b1k27_04",
+"b1k27_05",
+"b1k27_06",
+"b1k27_07"
+],
+"zeichen": 29225,
+"bilder": 3
+},
+{
+"id": "b1k28",
+"band": 1,
+"nr": 28,
+"titel": "Der letzte Wille",
+"teile": [
+"b1k28_01",
+"b1k28_02",
+"b1k28_03",
+"b1k28_04"
+],
+"zeichen": 16371,
+"bilder": 2
+},
+{
+"id": "b1k29",
+"band": 1,
+"nr": 29,
+"titel": "Umzug in das alte Haus",
+"teile": [
+"b1k29_01",
+"b1k29_02",
+"b1k29_03",
+"b1k29_04"
+],
+"zeichen": 14443,
+"bilder": 2
+},
+{
+"id": "b1k30",
+"band": 1,
+"nr": 30,
+"titel": "Zillahs Bericht",
+"teile": [
+"b1k30_01",
+"b1k30_02",
+"b1k30_03",
+"b1k30_04"
+],
+"zeichen": 14597,
+"bilder": 6
+},
+{
+"id": "b1k31",
+"band": 1,
+"nr": 31,
+"titel": "Abschied des Pächters",
+"teile": [
+"b1k31_01",
+"b1k31_02",
+"b1k31_03",
+"b1k31_04"
+],
+"zeichen": 13399,
+"bilder": 4
+},
+{
+"id": "b1k32",
+"band": 1,
+"nr": 32,
+"titel": "Ein Jahr später",
+"teile": [
+"b1k32_01",
+"b1k32_02",
+"b1k32_03",
+"b1k32_04",
+"b1k32_05",
+"b1k32_06"
+],
+"zeichen": 24802,
+"bilder": 3
+},
+{
+"id": "b1k33",
+"band": 1,
+"nr": 33,
+"titel": "Eine seltsame Verwandlung",
+"teile": [
+"b1k33_01",
+"b1k33_02",
+"b1k33_03",
+"b1k33_04",
+"b1k33_05"
+],
+"zeichen": 20274,
+"bilder": 3
+},
+{
+"id": "b1k34",
+"band": 1,
+"nr": 34,
+"titel": "Friede in der Heide",
+"teile": [
+"b1k34_01",
+"b1k34_02",
+"b1k34_03",
+"b1k34_04",
+"b1k34_05",
+"b1k34_06",
+"b1k34_07"
+],
+"zeichen": 27192,
+"bilder": 5
+}
+]

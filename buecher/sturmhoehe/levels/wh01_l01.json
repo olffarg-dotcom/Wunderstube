@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Der unfreundliche Hausherr",
  "buch": "Sturmhöhe (Emily Brontë)",
- "bild": "buecher/sturmhoehe/bilder/wh01_01_der-unfreundliche-hausherr.svg",
+ "bild": "buecher/sturmhoehe/bilder/wh01_01_der-unfreundliche-hausherr.webp",
  "szene": "Ich heiße Lockwood und habe im Moor ein Haus gemietet: Thrushcross Grange. Heute besuche ich meinen Vermieter, Herrn Heathcliff. Sein Haus steht hoch oben auf dem Hügel und heißt Wuthering Heights. Das bedeutet ungefähr: Sturmhöhe. Alle Bäume hier sind schief, so stark weht der Wind. Über der Tür lese ich die Jahreszahl 1500 und den Namen Hareton Earnshaw. „Kommen Sie rein!“, knurrt Heathcliff. Es klingt wie: Gehen Sie weg! Drinnen liegt eine große Hündin mit ihren Jungen. Ich schneide ihr Grimassen. Das war dumm! Sofort springen sechs Hunde aus allen Ecken auf mich zu.",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Das Hochmoor von Yorkshire",
   "text": "Die Geschichte spielt in Yorkshire, im Norden Englands. Dort gibt es weite Hügel mit Heidekraut, Gras und Moor, aber wenige Bäume. Emily Brontë wohnte am Rand eines solchen Moors und ging fast täglich dort spazieren."
  },
- "bildLoesung": "buecher/sturmhoehe/bilder/wh01_01b_hunde-aus-allen-ecken.svg"
+ "bildLoesung": "buecher/sturmhoehe/bilder/wh01_01b_hunde-aus-allen-ecken.webp"
 }

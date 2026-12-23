@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Weinen in der Nacht",
  "buch": "Der Hund der Baskervilles (Arthur Conan Doyle)",
- "bild": "buecher/hund-der-baskervilles/bilder/hb03_02_weinen-in-der-nacht.svg",
+ "bild": "buecher/hund-der-baskervilles/bilder/hb03_02_weinen-in-der-nacht.webp",
  "szene": "Das Haus ist düster. Im Speisesaal schauen die Ahnen von den Wänden, eine lange Reihe dunkler Bilder. Wir sprechen wenig und gehen früh ins Bett. Ich kann nicht schlafen. Die Uhr schlägt jede Viertelstunde. Da höre ich es, mitten in der Nacht: eine Frau weint! Ganz in der Nähe, hier im Haus. Dann ist es wieder still. Am Morgen fragt Sir Henry den Butler. Barrymore wird noch blasser. „Hier gibt es nur zwei Frauen“, sagt er. „Das Küchenmädchen schläft drüben. Und meine Frau war es nicht.“ Kurz danach begegne ich Frau Barrymore im Flur. Ihre Augen sind rot und geschwollen.",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Rote Augen",
   "text": "Beim Weinen strömt mehr Blut in die feinen Adern der Augen und Lider. Darum werden sie rot und dick. Mit einem kühlen Tuch geht es schneller weg. Weinen ist übrigens gesund: Danach fühlen sich viele leichter."
  },
- "bildLoesung": "buecher/hund-der-baskervilles/bilder/hb03_02b_rote-augen.svg"
+ "bildLoesung": "buecher/hund-der-baskervilles/bilder/hb03_02b_rote-augen.webp"
 }

@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Der Hut auf der falschen Seite",
  "buch": "Sturmhöhe (Emily Brontë)",
- "bild": "buecher/sturmhoehe/bilder/wh08_03_der-hut-auf-der-falschen-seite.svg",
+ "bild": "buecher/sturmhoehe/bilder/wh08_03_der-hut-auf-der-falschen-seite.webp",
  "szene": "Es ist Herbst. Edgar ist krank, und Cathy macht sich Sorgen. Um sie aufzuheitern, gehe ich mit ihr spazieren. Sie klettert auf die Parkmauer und pflückt Hagebutten. Da fällt ihr Hut hinunter, auf die andere Seite! Sie klettert hinterher. Aber von draußen ist die Mauer glatt. „Nelly, du musst mir aufschließen!“, lacht sie. Kein Schlüssel passt. Da höre ich Pferdehufe. „Guten Tag, Fräulein Linton“, sagt eine tiefe Stimme. Heathcliff! „Mein Sohn stirbt vor Kummer, weil du ihm nicht mehr schreibst. Er wird den Sommer nicht erleben.“",
  "sternzeit": null,
  "schritte": [
@@ -86,5 +86,5 @@
   "titel": "Hagebutten",
   "text": "Das sind die roten Früchte der wilden Rosen. Sie haben sehr viel Vitamin C. Man kocht daraus Tee oder Mus. Die feinen Härchen innen jucken auf der Haut. Früher machten Kinder daraus Juckpulver."
  },
- "bildLoesung": "buecher/sturmhoehe/bilder/wh08_03b_das-schloss-springt-auf.svg"
+ "bildLoesung": "buecher/sturmhoehe/bilder/wh08_03b_das-schloss-springt-auf.webp"
 }

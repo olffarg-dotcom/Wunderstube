@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Keine Lust mehr auf Rache",
  "buch": "Sturmhöhe (Emily Brontë)",
- "bild": "buecher/sturmhoehe/bilder/wh11_04_keine-lust-mehr-auf-rache.svg",
+ "bild": "buecher/sturmhoehe/bilder/wh11_04_keine-lust-mehr-auf-rache.webp",
  "szene": "Am Abend kommt Heathcliff unerwartet herein. Cathy und Hareton sitzen am Feuer und lesen. Beide heben gleichzeitig den Kopf. Da sehe ich es: Sie haben genau dieselben Augen, die Augen von Catherine! Heathcliff sieht es auch. Er nimmt Hareton das Buch aus der Hand, schaut hinein und gibt es ihm wortlos zurück. Als wir allein sind, sagt er: „Ein komisches Ende, Nelly. Ich habe alles vorbereitet, um beide Familien zu zerstören. Jetzt könnte ich es tun, und keiner würde mich hindern. Aber ich habe keine Lust mehr.“",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Familienähnlichkeit",
   "text": "Augen, Haare oder die Form der Nase werden vererbt. Die Hälfte der Anlagen kommt von der Mutter, die Hälfte vom Vater. Darum können sich auch Cousins und Cousinen ähnlich sehen: Sie haben gemeinsame Großeltern."
  },
- "bildLoesung": "buecher/sturmhoehe/bilder/wh11_04b_ein-komisches-ende.svg"
+ "bildLoesung": "buecher/sturmhoehe/bilder/wh11_04b_ein-komisches-ende.webp"
 }

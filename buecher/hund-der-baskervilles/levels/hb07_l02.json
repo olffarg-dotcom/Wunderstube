@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Der Hund der Baskervilles",
  "buch": "Der Hund der Baskervilles (Arthur Conan Doyle)",
- "bild": "buecher/hund-der-baskervilles/bilder/hb07_02_der-hund-der-baskervilles.svg",
+ "bild": "buecher/hund-der-baskervilles/bilder/hb07_02_der-hund-der-baskervilles.webp",
  "szene": "Schnelle Schritte! Sir Henry kommt aus dem Nebel. Er schaut sich immer wieder um, wie jemand, dem unheimlich ist. Er geht an uns vorbei. „Still!“, flüstert Holmes. „Da kommt er!“ Ein leises Tapsen, irgendwo in der weißen Wand. Lestrade wirft sich auf den Boden. Dann springt es heraus: ein riesiger, kohlschwarzer Hund. Aber was für einer! Aus seinem Maul leuchtet Feuer. Seine Augen glühen. Flammen flackern um seinen Kopf! In langen Sprüngen jagt er hinter Sir Henry her.",
  "sternzeit": null,
  "schritte": [
@@ -88,5 +88,5 @@
   "titel": "Angst macht schnell",
   "text": "Bei Gefahr schickt der Körper Adrenalin ins Blut. Das Herz schlägt schneller, die Muskeln bekommen mehr Kraft. Darum kann man vor Schreck rennen wie nie zuvor. Danach zittert man oft. Das ist ganz normal."
  },
- "bildLoesung": "buecher/hund-der-baskervilles/bilder/hb07_02b_in-sicherheit.svg"
+ "bildLoesung": "buecher/hund-der-baskervilles/bilder/hb07_02b_in-sicherheit.webp"
 }

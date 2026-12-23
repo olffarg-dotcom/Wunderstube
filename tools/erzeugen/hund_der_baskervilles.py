@@ -56,6 +56,15 @@ T[8, 1] = [('brett', '† Sir Charles hatte zwei jüngere Brüder. Jeder von ihn
 T[8, 2] = [('fragen', 'Verstehst du jetzt Holmes\' Beweise?', ['† Sir Henry hatte ihn nie an.', '† Geister brauchen keine Nase.', '† Darum schwieg Holmes damals so geheimnisvoll.'])]
 T[8, 3] = [('leiste', '† Alles beginnt, bevor Holmes den Fall bekommt.'),
   ('brett', '† Wer steckte hinter dem Brief, wer hinter dem Licht, wer hinter dem Bart?')]
-FLAECHEN = {}  # Suchbilder: Tippflächen nach den fertigen Bildern (Rechtecke x0, y0, x1, y1 in %), Muster in je_daten.py
+FLAECHEN = {  # Suchbilder: Tippflächen nach den fertigen Bildern (Rechtecke x0, y0, x1, y1 in %)
+ (2, 1): ([('Brief', (0, 70, 38.9, 84.5), (39, 69, 57, 79)), ('Zeitung mit Löchern', (39, 79.1, 57, 90), (57.1, 78.6, 74, 97), (74.1, 76, 100, 97)), ('Nagelschere', (57.1, 72.5, 74, 78.5)),
+           ('Klebstoff', (3, 84.6, 19.5, 95.5)), ('Tintenfass', (20, 90, 36, 100))], []),
+ (3, 1): ([('Soldat zu Pferd', (20, 13, 32, 20)), ('Zwei Türme', (71, 17, 86, 25)), ('Steinhütte', (69, 36.5, 99, 49)), ('Moorpony', (1, 49.5, 24, 59)), ('Krummer Baum', (16, 29, 55, 49))], []),
+ (5, 3): ([('Junge', (33.1, 54.5, 47, 76), (24, 64.1, 33, 76)), ('Bündel auf der Schulter', (24, 55.5, 33, 64)), ('Steinhütte mit Dach', (59, 43, 94, 60)), ('Schafe', (26, 46.5, 51, 52.5)),
+           ('Großer Felsen', (36, 22, 98, 42))], []),
+ (5, 4): ([('Decken', (0, 70, 20, 80), (31, 61, 52, 69)), ('Kalte Asche', (0, 80.1, 49, 95)), ('Eimer mit Wasser', (84, 60, 100, 72.5)), ('Bündel mit Essen', (70, 75, 97, 86.4)), ('Zettel', (80, 86.5, 100, 91.5))], []),
+ (6, 4): ([('Breiter Hut', (15, 16, 31.9, 26), (32, 22, 44, 24.9)), ('Lange Feder', (32, 15, 47, 21.9)), ('Weißer Spitzenkragen', (19, 32.1, 39.4, 37.5), (25.1, 30, 33.9, 32)),
+           ('Lange Locken', (20, 26.1, 25, 32), (34, 25, 39.4, 32)), ('Kerze', (39.5, 27, 46, 38))], []),
+}
 
 if __name__ == '__main__': bauen('hund-der-baskervilles', 'Der Hund der Baskervilles (Arthur Conan Doyle)', 'hb', T, 8, FLAECHEN)

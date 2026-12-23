@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Durchs Fenster in die Nacht",
  "buch": "Sturmhöhe (Emily Brontë)",
- "bild": "buecher/sturmhoehe/bilder/wh09_04_durchs-fenster-in-die-nacht.svg",
+ "bild": "buecher/sturmhoehe/bilder/wh09_04_durchs-fenster-in-die-nacht.webp",
  "szene": "Edgar ist sehr schwach. Er flüstert nur einen Namen: Cathy. Ich schicke Männer los, aber sie kommen ohne sie zurück. Mitten in der Nacht klopft es leise. Vor der Tür scheint der Mond, und da steht sie! „Nelly! Lebt Papa noch?“ Linton hat ihr heimlich die Tür aufgemacht. Durch die Haustür konnte sie nicht, sonst hätten die Hunde gebellt. Da ging sie in das alte Zimmer ihrer Mutter. Das Fenster ließ sich öffnen! Draußen stand die Tanne. An ihr kletterte sie hinunter und lief los.",
  "sternzeit": null,
  "schritte": [
@@ -103,5 +103,5 @@
   "titel": "Klettern wie ein Eichhörnchen",
   "text": "Tannen und Föhren haben oft viele Äste in kurzen Abständen. Profis achten darauf, dass immer drei Punkte festen Halt haben: zwei Füße und eine Hand oder umgekehrt. Aber klettere nie allein und nie nachts!"
  },
- "bildLoesung": "buecher/sturmhoehe/bilder/wh09_04b_am-bett-des-vaters.svg"
+ "bildLoesung": "buecher/sturmhoehe/bilder/wh09_04b_am-bett-des-vaters.webp"
 }

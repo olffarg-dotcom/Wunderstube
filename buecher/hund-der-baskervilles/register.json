@@ -5,7 +5,10 @@
   "suche": [
    "fragt Holmes. Er sitzt"
   ],
-  "text": "Der berühmte Detektiv aus der Baker Street in London."
+  "text": "Der berühmte Detektiv aus der Baker Street in London.",
+  "sucheOriginal": [
+   "Sherlock Holmes"
+  ]
  },
  {
   "name": "Doktor Watson",
@@ -13,7 +16,10 @@
   "suche": [
    "Ich, Doktor Watson"
   ],
-  "text": "Er ist Holmes’ Freund und erzählt die Geschichte."
+  "text": "Er ist Holmes’ Freund und erzählt die Geschichte.",
+  "sucheOriginal": [
+   "Nun, Watson"
+  ]
  },
  {
   "name": "Doktor James Mortimer",
@@ -29,7 +35,10 @@
   "suche": [
    "lebte in Baskerville Hall"
   ],
-  "text": "Das alte Haus der Familie Baskerville mit zwei schmalen Türmen."
+  "text": "Das alte Haus der Familie Baskerville mit zwei schmalen Türmen.",
+  "sucheOriginal": [
+   "Baskerville Hall"
+  ]
  },
  {
   "name": "Hugo Baskerville",
@@ -45,7 +54,10 @@
   "suche": [
    "„Sir Charles ging"
   ],
-  "text": "Der letzte Besitzer von Baskerville Hall. Er lag tot im Heckengang."
+  "text": "Der letzte Besitzer von Baskerville Hall. Er lag tot im Heckengang.",
+  "sucheOriginal": [
+   "Sir Charles Baskerville"
+  ]
  },
  {
   "name": "Sir Henry Baskerville",
@@ -53,7 +65,10 @@
   "suche": [
    "„Sir Henry Baskerville, der Neffe"
   ],
-  "text": "Der Erbe. Er hat in Kanada auf einer Farm gelebt."
+  "text": "Der Erbe. Er hat in Kanada auf einer Farm gelebt.",
+  "sucheOriginal": [
+   "Sir Henry Baskerville"
+  ]
  },
  {
   "name": "Grimpen",
@@ -61,7 +76,10 @@
   "suche": [
    "Hier das Dorf Grimpen"
   ],
-  "text": "Ein kleines Dorf am Moor. Auch der große Sumpf heißt so."
+  "text": "Ein kleines Dorf am Moor. Auch der große Sumpf heißt so.",
+  "sucheOriginal": [
+   "Grimpen"
+  ]
  },
  {
   "name": "Selden",
@@ -69,7 +87,10 @@
   "suche": [
    "„Selden heißt er"
   ],
-  "text": "Ein Verbrecher, der aus dem Gefängnis geflohen ist."
+  "text": "Ein Verbrecher, der aus dem Gefängnis geflohen ist.",
+  "sucheOriginal": [
+   "Selden"
+  ]
  },
  {
   "name": "Barrymore",
@@ -77,7 +98,10 @@
   "suche": [
    "fragt Sir Henry den Butler. Barrymore"
   ],
-  "text": "Der Butler in Baskerville Hall, groß und blass, mit schwarzem Bart."
+  "text": "Der Butler in Baskerville Hall, groß und blass, mit schwarzem Bart.",
+  "sucheOriginal": [
+   "namens Barrymore"
+  ]
  },
  {
   "name": "Frau Barrymore",
@@ -85,7 +109,10 @@
   "suche": [
    "begegne ich Frau Barrymore"
   ],
-  "text": "Sie führt den Haushalt in Baskerville Hall."
+  "text": "Sie führt den Haushalt in Baskerville Hall.",
+  "sucheOriginal": [
+   "Frau Barrymore"
+  ]
  },
  {
   "name": "Stapleton",
@@ -93,7 +120,10 @@
   "suche": [
    "„Ich bin Stapleton"
   ],
-  "text": "Ein Naturforscher, der im Moor Falter fängt."
+  "text": "Ein Naturforscher, der im Moor Falter fängt.",
+  "sucheOriginal": [
+   "Herrn Stapleton"
+  ]
  },
  {
   "name": "Haus Merripit",
@@ -109,7 +139,10 @@
   "suche": [
    "Stapleton und seine Schwester"
   ],
-  "text": "Eine große, dunkelhaarige Frau aus dem Haus Merripit."
+  "text": "Eine große, dunkelhaarige Frau aus dem Haus Merripit.",
+  "sucheOriginal": [
+   "das Fräulein Stapleton"
+  ]
  },
  {
   "name": "Herr Frankland",
@@ -117,7 +150,10 @@
   "suche": [
    "der alte Herr Frankland"
   ],
-  "text": "Ein Nachbar mit einem Fernrohr auf dem Dach. Er streitet gern vor Gericht."
+  "text": "Ein Nachbar mit einem Fernrohr auf dem Dach. Er streitet gern vor Gericht.",
+  "sucheOriginal": [
+   "Herrn Frankland"
+  ]
  },
  {
   "name": "Laura Lyons",
@@ -125,7 +161,10 @@
   "suche": [
    "„Ja! Laura Lyons"
   ],
-  "text": "Franklands Tochter. Sie schreibt auf der Schreibmaschine Briefe für andere Leute."
+  "text": "Franklands Tochter. Sie schreibt auf der Schreibmaschine Briefe für andere Leute.",
+  "sucheOriginal": [
+   "Laura Lyons"
+  ]
  },
  {
   "name": "Coombe Tracey",
@@ -133,7 +172,10 @@
   "suche": [
    "war heute in Coombe Tracey"
   ],
-  "text": "Der kleine Ort, in dem Laura Lyons wohnt."
+  "text": "Der kleine Ort, in dem Laura Lyons wohnt.",
+  "sucheOriginal": [
+   "Coombe Tracey"
+  ]
  },
  {
   "name": "Inspektor Lestrade",
@@ -141,7 +183,10 @@
   "suche": [
    "Inspektor Lestrade aus London"
   ],
-  "text": "Ein Polizist aus London, klein und zäh."
+  "text": "Ein Polizist aus London, klein und zäh.",
+  "sucheOriginal": [
+   "Lestrade"
+  ]
  },
  {
   "name": "Rodger Baskerville",
@@ -149,6 +194,9 @@
   "suche": [
    "Sohn von Rodger Baskerville"
   ],
-  "text": "Der jüngste Bruder von Sir Charles. Er ging nach Südamerika."
+  "text": "Der jüngste Bruder von Sir Charles. Er ging nach Südamerika.",
+  "sucheOriginal": [
+   "war Rodger Baskerville"
+  ]
  }
 ]

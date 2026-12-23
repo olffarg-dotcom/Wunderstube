@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Streit am Moorweg",
  "buch": "Der Hund der Baskervilles (Arthur Conan Doyle)",
- "bild": "buecher/hund-der-baskervilles/bilder/hb04_02_streit-am-moorweg.svg",
+ "bild": "buecher/hund-der-baskervilles/bilder/hb04_02_streit-am-moorweg.webp",
  "szene": "Sir Henry ist verliebt! Er trifft sich heimlich mit Fräulein Stapleton auf dem Moor. Ich soll ihn nie allein lassen, also schleiche ich hinterher. Das ist mir peinlich. Von einem Hügel sehe ich die beiden. Er nimmt ihre Hand. Sie schüttelt den Kopf. Plötzlich rennt Stapleton herbei, das Netz weht hinter ihm her. Er tobt und schreit und zieht sie fort. „Was hat er gegen mich?“, fragt Sir Henry später. „Ich habe sie gebeten, mich zu heiraten! Jeder Bruder wäre froh. Aber er war weiß vor Wut.“",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Watsons Zwickmühle",
   "text": "Er soll seinen Freund beschützen, aber auch nicht ausspionieren. Beides geht nicht ganz. Er löst es ehrlich: Er sagt Sir Henry gleich danach, dass er ihm gefolgt ist. So bleibt das Vertrauen heil."
  },
- "bildLoesung": "buecher/hund-der-baskervilles/bilder/hb04_02b_die-entschuldigung.svg"
+ "bildLoesung": "buecher/hund-der-baskervilles/bilder/hb04_02b_die-entschuldigung.webp"
 }

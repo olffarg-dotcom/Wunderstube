@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Die Sage vom Höllenhund",
  "buch": "Der Hund der Baskervilles (Arthur Conan Doyle)",
- "bild": "buecher/hund-der-baskervilles/bilder/hb01_02_die-sage-vom-hoellenhund.svg",
+ "bild": "buecher/hund-der-baskervilles/bilder/hb01_02_die-sage-vom-hoellenhund.webp",
  "szene": "Doktor Mortimer zieht ein altes, gelbes Papier aus der Tasche. „Das ist von 1742“, sagt er und liest vor. „Vor langer Zeit lebte in Baskerville Hall der böse Hugo. Er raubte ein Mädchen und sperrte es oben im Haus ein. Aber es kletterte mutig am Efeu hinunter und rannte über das Moor nach Hause. Hugo jagte ihm auf seinem schwarzen Pferd nach. Ein Hirte sah sie vorbeireiten. Und lautlos hinter Hugo lief ein riesiger schwarzer Hund. Bald kam das Pferd zurück, mit leerem Sattel. Seitdem fürchten alle Baskervilles das Moor bei Nacht.“",
  "sternzeit": null,
  "schritte": [
@@ -88,5 +88,5 @@
   "titel": "Schwarze Hunde in Sagen",
   "text": "In vielen Gegenden Englands erzählt man von riesigen schwarzen Geisterhunden. Solche Sagen kannte der Schriftsteller Arthur Conan Doyle. Ein Freund erzählte ihm davon, und so entstand dieses Buch."
  },
- "bildLoesung": "buecher/hund-der-baskervilles/bilder/hb01_02b_ein-altes-papier.svg"
+ "bildLoesung": "buecher/hund-der-baskervilles/bilder/hb01_02b_ein-altes-papier.webp"
 }

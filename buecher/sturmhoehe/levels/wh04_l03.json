@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Hinter der Bank",
  "buch": "Sturmhöhe (Emily Brontë)",
- "bild": "buecher/sturmhoehe/bilder/wh04_03_hinter-der-bank.svg",
+ "bild": "buecher/sturmhoehe/bilder/wh04_03_hinter-der-bank.webp",
  "szene": "Heathcliff war die ganze Zeit in der Küche! Er lag auf der Bank an der Wand, im Dunkeln. Ich hatte ihn vergessen. Jetzt überlege ich: Was hat er gehört? Cathy sagte zuerst, dass sie Edgar heiratet. Dann sagte sie: „Heathcliff zu heiraten, wäre eine Schande für mich, so arm hat Hindley ihn gemacht.“ Genau da stand er leise auf und schlich hinaus. Erst danach sagte sie, wie sehr sie ihn liebt. Das Schönste hat er also gar nicht mehr gehört! Und nun ist er verschwunden.",
  "sternzeit": null,
  "schritte": [
@@ -88,5 +88,5 @@
   "titel": "Nur halb gehört",
   "text": "Wer nur einen Teil eines Gesprächs hört, versteht oft etwas Falsches. Frag lieber nach, bevor du wütend oder traurig wegläufst: Wie hast du das gemeint?"
  },
- "bildLoesung": "buecher/sturmhoehe/bilder/wh04_03b_das-offene-tor.svg"
+ "bildLoesung": "buecher/sturmhoehe/bilder/wh04_03b_das-offene-tor.webp"
 }

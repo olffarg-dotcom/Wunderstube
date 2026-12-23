@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Der Fall ist gelöst",
  "buch": "Der Hund der Baskervilles (Arthur Conan Doyle)",
- "bild": "buecher/hund-der-baskervilles/bilder/hb08_03_der-fall-ist-geloest.svg",
+ "bild": "buecher/hund-der-baskervilles/bilder/hb08_03_der-fall-ist-geloest.webp",
  "szene": "„Er war der gefährlichste Gegner, den wir je hatten“, sagt Holmes. „Fast hätte er gewonnen. Für Sir Charles gab es keinen Beweis: Er starb vor Schreck. Kein Gericht hätte uns geglaubt! Darum mussten wir Stapleton auf frischer Tat ertappen.“ „Und Sir Henry?“ „Er macht mit Doktor Mortimer eine Reise um die ganze Welt, um sich zu erholen. Danach zieht er in sein Haus.“ „Mit elektrischen Lampen!“, sage ich. Holmes lacht und steht auf. „Genug gearbeitet, Watson. Ich habe Karten für die Oper. Wenn Sie in einer halben Stunde fertig sind, essen wir vorher noch italienisch!“",
  "sternzeit": null,
  "schritte": [
@@ -167,5 +167,5 @@
   "titel": "Der berühmteste Fall",
   "text": "„Der Hund der Baskervilles“ erschien 1901 und 1902 in Folgen in einer Zeitschrift. Vorher hatte Conan Doyle seinen Detektiv sterben lassen. Die Leser freuten sich so sehr, dass er ihn später ganz zurückholte."
  },
- "bildLoesung": "buecher/hund-der-baskervilles/bilder/hb08_03b_sir-henry-reist-ab.svg"
+ "bildLoesung": "buecher/hund-der-baskervilles/bilder/hb08_03b_sir-henry-reist-ab.webp"
 }

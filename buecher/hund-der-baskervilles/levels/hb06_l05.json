@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Der Plan",
  "buch": "Der Hund der Baskervilles (Arthur Conan Doyle)",
- "bild": "buecher/hund-der-baskervilles/bilder/hb06_05_der-plan.svg",
+ "bild": "buecher/hund-der-baskervilles/bilder/hb06_05_der-plan.webp",
  "szene": "„Ich fahre heute mit Watson nach London“, sagt Holmes am Morgen. Sir Henry ist enttäuscht. „Lassen Sie mich jetzt allein?“ „Vertrauen Sie mir. Gehen Sie heute Abend zu Stapleton zum Essen. Schicken Sie die Kutsche weg. Er soll wissen, dass Sie zu Fuß nach Hause gehen.“ „Durchs Moor? Davor haben Sie mich doch gewarnt!“ „Heute ist es sicher. Aber bleiben Sie genau auf dem geraden Weg!“ Am Bahnhof steigen wir gar nicht ein. Holmes schickt ein Telegramm. Um zwanzig vor sechs kommt Inspektor Lestrade aus London.",
  "sternzeit": null,
  "schritte": [
@@ -153,5 +153,5 @@
   "titel": "Telegramme",
   "text": "Vor dem Telefon war das Telegramm die schnellste Nachricht. Man bezahlte nach Wörtern. Darum schrieb man so kurz wie möglich: „Ankomme 17 Uhr 40. Lestrade.“ Ein bisschen wie eine Kurznachricht heute."
  },
- "bildLoesung": "buecher/hund-der-baskervilles/bilder/hb06_05b_laura-erfaehrt-die-wahrheit.svg"
+ "bildLoesung": "buecher/hund-der-baskervilles/bilder/hb06_05b_laura-erfaehrt-die-wahrheit.webp"
 }

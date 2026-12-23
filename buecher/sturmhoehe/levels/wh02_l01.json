@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Zwei Häuser",
  "buch": "Sturmhöhe (Emily Brontë)",
- "bild": "buecher/sturmhoehe/bilder/wh02_01_zwei-haeuser.svg",
+ "bild": "buecher/sturmhoehe/bilder/wh02_01_zwei-haeuser.webp",
  "szene": "„Fangen wir vorne an“, sage ich, Nelly, und nehme meine Nadel. „Es gibt hier zwei Häuser. Oben auf dem Hügel steht Wuthering Heights. Dort lebten die Earnshaws: Vater, Mutter und ihre Kinder Hindley und Cathy. Es war laut, windig und fröhlich. Meine Mutter war Hindleys Kindermädchen, darum spielte ich jeden Tag mit. Unten im Tal liegt Thrushcross Grange, mit einem großen Park. Dort lebten die Lintons mit ihren Kindern Edgar und Isabella. Bei ihnen war alles fein und still. Lange hatten die zwei Familien kaum etwas miteinander zu tun.“",
  "sternzeit": null,
  "schritte": [
@@ -96,5 +96,5 @@
   "titel": "Geschichten in einer Geschichte",
   "text": "Herr Lockwood schreibt auf, was Nelly ihm erzählt. Und Nelly erzählt oft, was andere ihr gesagt haben. So steckt eine Geschichte in der anderen, wie bei Puppen, die man ineinandersetzt."
  },
- "bildLoesung": "buecher/sturmhoehe/bilder/wh02_01b_nelly-als-kind.svg"
+ "bildLoesung": "buecher/sturmhoehe/bilder/wh02_01b_nelly-als-kind.webp"
 }

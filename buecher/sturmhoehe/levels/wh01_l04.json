@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Die Hand am Fenster",
  "buch": "Sturmhöhe (Emily Brontë)",
- "bild": "buecher/sturmhoehe/bilder/wh01_04_die-hand-am-fenster.svg",
+ "bild": "buecher/sturmhoehe/bilder/wh01_04_die-hand-am-fenster.webp",
  "szene": "Tock, tock! Etwas klopft an die Scheibe. Es ist nur ein Tannenzweig im Wind. Ich will ihn wegbiegen, aber der Haken klemmt. Da stoße ich mit der Faust durch das Glas und greife hinaus. Meine Finger berühren keinen Zweig. Sie berühren eine kleine, eiskalte Hand! „Lass mich ein!“, schluchzt eine Stimme. „Wer bist du?“ „Catherine Linton. Ich habe mich im Moor verirrt.“ Die Hand hält mich fest. „Lass erst los!“, rufe ich. Dann reiße ich den Arm zurück und staple Bücher vor das Loch. Ich schreie laut.",
  "sternzeit": null,
  "schritte": [
@@ -88,5 +88,5 @@
   "titel": "Warum Träume Geräusche einbauen",
   "text": "Unser Ohr schläft nie ganz. Ein echtes Geräusch, zum Beispiel ein Klopfen, kann in den Traum hineinrutschen. Das Gehirn erfindet dann schnell eine Geschichte dazu. Vielleicht ging es Herrn Lockwood auch so."
  },
- "bildLoesung": "buecher/sturmhoehe/bilder/wh01_04b_komm-herein-cathy.svg"
+ "bildLoesung": "buecher/sturmhoehe/bilder/wh01_04b_komm-herein-cathy.webp"
 }

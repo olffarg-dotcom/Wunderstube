@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Der Schlüssel im Feuer",
  "buch": "Sturmhöhe (Emily Brontë)",
- "bild": "buecher/sturmhoehe/bilder/wh05_03_der-schluessel-im-feuer.svg",
+ "bild": "buecher/sturmhoehe/bilder/wh05_03_der-schluessel-im-feuer.webp",
  "szene": "Durchs Küchenfenster sehe ich, wie Heathcliff Isabella im Hof festhält. Ich sage es Cathy, und sie schimpft mit ihm. Da kommt Edgar in die Küche. „Verlassen Sie mein Haus!“, sagt er zu Heathcliff. Heimlich gibt er mir ein Zeichen: Ich soll die Diener holen. Aber Cathy merkt es! Sie schlägt die Tür zu und schließt ab. „Das ist nicht gerecht“, sagt sie zu Edgar. „Entweder du kämpfst allein, oder du entschuldigst dich.“ Edgar greift nach dem Schlüssel. Da wirft sie ihn mitten ins Feuer.",
  "sternzeit": null,
  "schritte": [
@@ -88,5 +88,5 @@
   "titel": "Zu dritt streiten",
   "text": "Wenn sich zwei streiten und beide wollen, dass du für sie bist, wird es schwer. Du musst dich nicht zerreißen. Man darf sagen: Klärt das bitte selbst, ich mag euch beide."
  },
- "bildLoesung": "buecher/sturmhoehe/bilder/wh05_03b_eingeschlossen.svg"
+ "bildLoesung": "buecher/sturmhoehe/bilder/wh05_03b_eingeschlossen.webp"
 }

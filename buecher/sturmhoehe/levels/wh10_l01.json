@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Heathcliff holt Cathy",
  "buch": "Sturmhöhe (Emily Brontë)",
- "bild": "buecher/sturmhoehe/bilder/wh10_01_heathcliff-holt-cathy.svg",
+ "bild": "buecher/sturmhoehe/bilder/wh10_01_heathcliff-holt-cathy.webp",
  "szene": "Edgar ist begraben. Cathy und ich sitzen in der Bibliothek. Da kommt Heathcliff herein, ohne anzuklopfen. Er ist jetzt der Herr. Vor achtzehn Jahren stand er hier als Gast, und derselbe Mond schien herein. „Hol deine Sachen“, sagt er zu Cathy. „Du wohnst ab jetzt bei uns und arbeitest für dein Brot.“ „Linton ist alles, was ich noch habe“, sagt sie. „Ich werde ihn lieb haben, auch wenn Sie es verhindern wollen. Aber Sie haben niemanden. Keiner wird weinen, wenn Sie sterben. Ich möchte nicht Sie sein!“",
  "sternzeit": null,
  "schritte": [
@@ -96,5 +96,5 @@
   "titel": "Wem gehörte was?",
   "text": "Damals gehörte in England fast alles, was eine Frau besaß, nach der Hochzeit ihrem Mann. Darum bekommt Heathcliff über Linton auch Cathys Sachen. Erst rund achtzig Jahre später änderte ein Gesetz das."
  },
- "bildLoesung": "buecher/sturmhoehe/bilder/wh10_01b_das-bild-der-mutter.svg"
+ "bildLoesung": "buecher/sturmhoehe/bilder/wh10_01b_das-bild-der-mutter.webp"
 }

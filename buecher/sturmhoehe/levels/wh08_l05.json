@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Cathys heimliche Ausritte",
  "buch": "Sturmhöhe (Emily Brontë)",
- "bild": "buecher/sturmhoehe/bilder/wh08_05_cathys-heimliche-ausritte.svg",
+ "bild": "buecher/sturmhoehe/bilder/wh08_05_cathys-heimliche-ausritte.webp",
  "szene": "Eines Abends ist Cathys Bett leer. Ich warte im Dunkeln. Da kommt sie durchs Fenster herein, mit Schnee an den Schuhen! „Ich habe dem Stallburschen Bücher geschenkt, damit er Minny sattelt“, gesteht sie. „Ich ritt durchs Parktor und übers Moor.“ Dann wird sie rot. „Neulich stand Hareton an der Tür. ‚Ich kann das da oben jetzt lesen!‘, sagte er stolz. Er buchstabierte seinen Namen: Hareton Earnshaw. ‚Und die Zahl?‘, fragte ich. Die konnte er nicht. Da habe ich ihn ausgelacht. Später hat er Linton gepackt und aus dem Zimmer geworfen.“",
  "sternzeit": null,
  "schritte": [
@@ -163,5 +163,5 @@
   "titel": "Lesen lernen",
   "text": "Um 1800 konnten viele Erwachsene nicht lesen. Eine Schulpflicht gab es in England erst rund achtzig Jahre später. Heute wissen wir: Lesen kann man in jedem Alter lernen. Auslachen macht es schwerer, Loben leichter."
  },
- "bildLoesung": "buecher/sturmhoehe/bilder/wh08_05b_hareton-kann-lesen.svg"
+ "bildLoesung": "buecher/sturmhoehe/bilder/wh08_05b_hareton-kann-lesen.webp"
 }

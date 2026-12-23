@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Die Karte vom Moor",
  "buch": "Der Hund der Baskervilles (Arthur Conan Doyle)",
- "bild": "buecher/hund-der-baskervilles/bilder/hb01_04_die-karte-vom-moor.svg",
+ "bild": "buecher/hund-der-baskervilles/bilder/hb01_04_die-karte-vom-moor.webp",
  "szene": "„In einer Stunde kommt der Erbe an“, sagt Mortimer. „Sir Henry Baskerville, der Neffe. Er hat in Kanada auf einer Farm gelebt. Darf ich ihn in dieses Haus bringen?“ Holmes will nachdenken. Am Abend liegt eine große Karte auf seinen Knien. „Ich war heute im Moor, Watson!“, sagt er. „Mein Körper saß hier im Sessel, aber mein Geist war dort.“ Er zeigt mit dem Finger. „Hier ist Baskerville Hall. Hier das Dorf Grimpen. Hier wohnt ein Herr Stapleton, ein Naturforscher. Und dort hinten steht das große Gefängnis. Dazwischen: nichts als Moor.“",
  "sternzeit": null,
  "schritte": [
@@ -163,5 +163,5 @@
   "titel": "Das Dartmoor",
   "text": "Die Geschichte spielt im Dartmoor im Südwesten Englands. Dort gibt es wirklich Sümpfe, wilde Ponys, uralte Steinhütten und ein großes Gefängnis. Heute ist es ein Nationalpark."
  },
- "bildLoesung": "buecher/hund-der-baskervilles/bilder/hb01_04b_ein-geist-auf-reisen.svg"
+ "bildLoesung": "buecher/hund-der-baskervilles/bilder/hb01_04b_ein-geist-auf-reisen.webp"
 }

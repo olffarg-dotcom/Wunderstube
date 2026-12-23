@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Der Brief aus der Zeitung",
  "buch": "Der Hund der Baskervilles (Arthur Conan Doyle)",
- "bild": "buecher/hund-der-baskervilles/bilder/hb02_01_der-brief-aus-der-zeitung.svg",
+ "bild": "buecher/hund-der-baskervilles/bilder/hb02_01_der-brief-aus-der-zeitung.webp",
  "szene": "Sir Henry Baskerville ist klein, kräftig und fröhlich. „Etwas Komisches ist passiert“, sagt er und legt einen Brief auf den Tisch. „Niemand weiß, in welchem Hotel ich wohne. Trotzdem kam heute früh das hier.“ Auf dem Blatt kleben ausgeschnittene Wörter: „Wenn Ihnen Ihr Leben lieb ist, bleiben Sie weg vom Moor.“ Nur das Wort „Moor“ ist mit Tinte geschrieben. Holmes hält das Blatt dicht vor die Augen. Dann greift er nach der Zeitung von gestern. „Dieselben Buchstaben! Ausgeschnitten mit einer kleinen Nagelschere.“",
  "sternzeit": null,
  "schritte": [
@@ -16,37 +16,95 @@
     {
      "id": "z1",
      "name": "Brief",
-     "x": 26,
-     "y": 24,
-     "r": 11
+     "x": 19.4,
+     "y": 77.2,
+     "r": 12.9,
+     "flaechen": [
+      {
+       "x": 0,
+       "y": 70,
+       "w": 38.9,
+       "h": 14.5
+      },
+      {
+       "x": 39,
+       "y": 69,
+       "w": 18,
+       "h": 10
+      }
+     ]
     },
     {
      "id": "z2",
      "name": "Zeitung mit Löchern",
-     "x": 72,
-     "y": 30,
-     "r": 11
+     "x": 48.0,
+     "y": 84.5,
+     "r": 9.0,
+     "flaechen": [
+      {
+       "x": 39,
+       "y": 79.1,
+       "w": 18,
+       "h": 10.9
+      },
+      {
+       "x": 57.1,
+       "y": 78.6,
+       "w": 16.9,
+       "h": 18.4
+      },
+      {
+       "x": 74.1,
+       "y": 76,
+       "w": 25.9,
+       "h": 21
+      }
+     ]
     },
     {
      "id": "z3",
      "name": "Nagelschere",
-     "x": 47,
-     "y": 50,
-     "r": 11
+     "x": 65.5,
+     "y": 75.5,
+     "r": 5.3,
+     "flaechen": [
+      {
+       "x": 57.1,
+       "y": 72.5,
+       "w": 16.9,
+       "h": 6.0
+      }
+     ]
     },
     {
      "id": "z4",
-     "name": "Klebstoff†",
-     "x": 25,
-     "y": 74,
-     "r": 11
+     "name": "Klebstoff",
+     "x": 11.2,
+     "y": 90.0,
+     "r": 8.2,
+     "flaechen": [
+      {
+       "x": 3,
+       "y": 84.6,
+       "w": 16.5,
+       "h": 10.9
+      }
+     ]
     },
     {
      "id": "z5",
-     "name": "Tintenfass†",
-     "x": 74,
-     "y": 76,
-     "r": 11
+     "name": "Tintenfass",
+     "x": 28.0,
+     "y": 95.0,
+     "r": 8.0,
+     "flaechen": [
+      {
+       "x": 20,
+       "y": 90,
+       "w": 16,
+       "h": 10
+      }
+     ]
     }
    ],
    "stoerer": [],
@@ -69,5 +127,5 @@
   "titel": "Schriftarten",
   "text": "Buchstaben gibt es in Tausenden Formen. Manche haben kleine Füßchen, die heißen Serifen. Vergleiche eine Zeitung und ein Straßenschild: Siehst du den Unterschied? Mit etwas Übung erkennst du viele Schriften wieder."
  },
- "bildLoesung": "buecher/hund-der-baskervilles/bilder/hb02_01b_holmes-schnuppert.svg"
+ "bildLoesung": "buecher/hund-der-baskervilles/bilder/hb02_01b_holmes-schnuppert.webp"
 }

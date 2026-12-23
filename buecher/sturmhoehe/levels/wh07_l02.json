@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Über die Hecke",
  "buch": "Sturmhöhe (Emily Brontë)",
- "bild": "buecher/sturmhoehe/bilder/wh07_02_ueber-die-hecke.svg",
+ "bild": "buecher/sturmhoehe/bilder/wh07_02_ueber-die-hecke.webp",
  "szene": "„Heute bin ich ein Händler aus Arabien!“, ruft Cathy. „Ich reise mit meiner Karawane durch die Wüste.“ Ihr Pony Minny ist das Kamel. Drei Hunde sind die anderen Kamele. Ich packe ihr einen Korb voll Proviant. „Bleib im Park!“ „Jaja!“ Zum Tee kommt sie nicht. Nur der alte Hund trottet heim. Ein Arbeiter am Zaun hat sie gesehen. „Sie ließ sich eine Haselrute schneiden. Dann sprang sie dort über die niedrige Hecke und galoppierte davon.“ Da weiß ich sofort: Sie ist zu den Felsen!",
  "sternzeit": null,
  "schritte": [
@@ -103,5 +103,5 @@
   "titel": "Karawanen",
   "text": "So heißt eine Gruppe von Händlern, die mit vielen Kamelen gemeinsam durch die Wüste zieht. Zusammen findet man leichter Wasser und ist besser geschützt. Ein Kamel kann oft mehrere Tage ohne Wasser auskommen."
  },
- "bildLoesung": "buecher/sturmhoehe/bilder/wh07_02b_nelly-findet-charlie.svg"
+ "bildLoesung": "buecher/sturmhoehe/bilder/wh07_02b_nelly-findet-charlie.webp"
 }

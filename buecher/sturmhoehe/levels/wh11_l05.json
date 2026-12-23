@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Das offene Fenster",
  "buch": "Sturmhöhe (Emily Brontë)",
- "bild": "buecher/sturmhoehe/bilder/wh11_05_das-offene-fenster.svg",
+ "bild": "buecher/sturmhoehe/bilder/wh11_05_das-offene-fenster.webp",
  "szene": "Heathcliff geht nachts allein ins Moor. Eines Morgens kommt er zurück, und etwas ist anders. Er lächelt! „In der Nacht stand ich am Tor der Hölle“, sagt er. „Heute sehe ich meinen Himmel. Kaum drei Schritte trennen mich davon.“ Er will essen, aber seine Hand bleibt mitten in der Luft stehen. Er schaut an mir vorbei, als stünde dort jemand. Vier Tage lang isst er nichts. In der letzten Nacht regnet es in Strömen. Am Morgen sehe ich: Sein Fenster steht weit offen. Es ist das Fenster am Schrankbett.",
  "sternzeit": null,
  "schritte": [
@@ -103,5 +103,5 @@
   "titel": "Drei Mal dasselbe Fenster",
   "text": "Lockwood hört dort ein Klopfen, die junge Cathy flieht hindurch, und Heathcliff stirbt daneben. In Romanen kommt oft ein Ding immer wieder vor. Man nennt es ein Motiv. Es hält die Geschichte zusammen."
  },
- "bildLoesung": "buecher/sturmhoehe/bilder/wh11_05b_hareton-trauert.svg"
+ "bildLoesung": "buecher/sturmhoehe/bilder/wh11_05b_hareton-trauert.webp"
 }

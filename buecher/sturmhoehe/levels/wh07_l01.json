@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Die Felsen in der Sonne",
  "buch": "Sturmhöhe (Emily Brontë)",
- "bild": "buecher/sturmhoehe/bilder/wh07_01_die-felsen-in-der-sonne.svg",
+ "bild": "buecher/sturmhoehe/bilder/wh07_01_die-felsen-in-der-sonne.webp",
  "szene": "Zwölf Jahre vergehen, die glücklichsten in meinem Leben. Cathy ist fröhlich wie ein Sonnenstrahl. Sie hat die dunklen Augen ihrer Mutter und die blonden Locken ihres Vaters. Aber sie darf nie allein aus dem Park. Von Wuthering Heights weiß sie nichts. Eines Abends zeigt sie aus dem Fenster. „Nelly, was sind das für goldene Felsen dort oben?“ „Das sind die Felsen von Penistone.“ „Warum leuchten sie noch, wenn es hier schon dunkel ist?“ „Weil sie viel höher liegen. Im schwarzen Loch dahinter habe ich mitten im Sommer noch Schnee gefunden.“ „Da will ich hin!“",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Wenn Berge glühen",
   "text": "Abends ist das Tal oft schon dunkel, wenn die Gipfel noch leuchten. Die Sonne steht dann so tief, dass ihr Licht nur noch die Höhen trifft. In den Alpen nennt man das Alpenglühen."
  },
- "bildLoesung": "buecher/sturmhoehe/bilder/wh07_01b_edgar-reist-ab.svg"
+ "bildLoesung": "buecher/sturmhoehe/bilder/wh07_01b_edgar-reist-ab.webp"
 }

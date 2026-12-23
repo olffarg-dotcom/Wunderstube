@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Das Versprechen",
  "buch": "Sturmhöhe (Emily Brontë)",
- "bild": "buecher/sturmhoehe/bilder/wh06_01_das-versprechen.svg",
+ "bild": "buecher/sturmhoehe/bilder/wh06_01_das-versprechen.webp",
  "szene": "In Wuthering Heights sieht es schrecklich aus. Alles ist schmutzig. Isabella kommt mir entgegen und streckt die Hand aus. „Hast du einen Brief von Edgar?“ Ich schüttle den Kopf. Da mischt sich Heathcliff ein. Er allein ist sauber und gut angezogen. „Nelly, du musst mir helfen! Ich muss Cathy sehen, nur einmal.“ „Nein! Sie ist sehr krank. Jede Aufregung schadet ihr.“ „Edgar pflegt sie nur aus Pflicht. Kein Mensch denkt so an sie wie ich! Wenn du nicht hilfst, behalte ich dich hier und gehe allein hin. Dann treffe ich vielleicht auf Edgar.“",
  "sternzeit": null,
  "schritte": [
@@ -86,5 +86,5 @@
   "titel": "Wenn dich jemand unter Druck setzt",
   "text": "Nein sagen ist schwer, wenn jemand droht oder bettelt. Du darfst dir Zeit nehmen und jemanden fragen, dem du vertraust. Ein Versprechen, zu dem man dich zwingt, musst du nicht allein tragen."
  },
- "bildLoesung": "buecher/sturmhoehe/bilder/wh06_01b_brief-in-der-tasche.svg"
+ "bildLoesung": "buecher/sturmhoehe/bilder/wh06_01b_brief-in-der-tasche.webp"
 }

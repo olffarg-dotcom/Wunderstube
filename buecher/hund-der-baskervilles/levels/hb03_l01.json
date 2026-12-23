@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Die Fahrt ins Moor",
  "buch": "Der Hund der Baskervilles (Arthur Conan Doyle)",
- "bild": "buecher/hund-der-baskervilles/bilder/hb03_01_die-fahrt-ins-moor.svg",
+ "bild": "buecher/hund-der-baskervilles/bilder/hb03_01_die-fahrt-ins-moor.webp",
  "szene": "Die Eisenbahn bringt uns in den Westen. Rote Erde, grüne Wiesen, dicke Kühe! „Da bin ich zu Hause!“, ruft Sir Henry. Dann zeigt Mortimer nach vorn. Hinter den Feldern liegt ein grauer Hügel mit seltsamen Zacken: das Moor. Eine Kutsche holt uns ab. Oben auf dem Hügel sitzt ein Soldat auf seinem Pferd, das Gewehr im Arm. „Was macht der hier?“ „Ein Verbrecher ist aus dem Gefängnis geflohen“, sagt der Kutscher. „Selden heißt er. Seit drei Tagen suchen sie ihn.“ Ein kalter Wind weht. Endlich sehen wir zwei schmale Türme über den Bäumen.",
  "sternzeit": null,
  "schritte": [
@@ -16,37 +16,77 @@
     {
      "id": "z1",
      "name": "Soldat zu Pferd",
-     "x": 26,
-     "y": 24,
-     "r": 11
+     "x": 26.0,
+     "y": 16.5,
+     "r": 6.0,
+     "flaechen": [
+      {
+       "x": 20,
+       "y": 13,
+       "w": 12,
+       "h": 7
+      }
+     ]
     },
     {
      "id": "z2",
      "name": "Zwei Türme",
-     "x": 72,
-     "y": 30,
-     "r": 11
+     "x": 78.5,
+     "y": 21.0,
+     "r": 7.1,
+     "flaechen": [
+      {
+       "x": 71,
+       "y": 17,
+       "w": 15,
+       "h": 8
+      }
+     ]
     },
     {
      "id": "z3",
      "name": "Steinhütte",
-     "x": 47,
-     "y": 50,
-     "r": 11
+     "x": 84.0,
+     "y": 42.8,
+     "r": 11.1,
+     "flaechen": [
+      {
+       "x": 69,
+       "y": 36.5,
+       "w": 30,
+       "h": 12.5
+      }
+     ]
     },
     {
      "id": "z4",
      "name": "Moorpony",
-     "x": 25,
-     "y": 74,
-     "r": 11
+     "x": 12.5,
+     "y": 54.2,
+     "r": 8.4,
+     "flaechen": [
+      {
+       "x": 1,
+       "y": 49.5,
+       "w": 23,
+       "h": 9.5
+      }
+     ]
     },
     {
      "id": "z5",
      "name": "Krummer Baum",
-     "x": 74,
-     "y": 76,
-     "r": 11
+     "x": 35.5,
+     "y": 39.0,
+     "r": 17.8,
+     "flaechen": [
+      {
+       "x": 16,
+       "y": 29,
+       "w": 39,
+       "h": 20
+      }
+     ]
     }
    ],
    "stoerer": [],
@@ -69,5 +109,5 @@
   "titel": "Granit",
   "text": "Die Zacken auf den Hügeln heißen „Tors“. Sie bestehen aus Granit, einem sehr harten Gestein. Es ist tief in der Erde aus heißer Schmelze entstanden. Regen und Frost haben die weichere Erde ringsum abgetragen."
  },
- "bildLoesung": "buecher/hund-der-baskervilles/bilder/hb03_01b_der-butler-mit-dem-bart.svg"
+ "bildLoesung": "buecher/hund-der-baskervilles/bilder/hb03_01b_der-butler-mit-dem-bart.webp"
 }

@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Das Signal",
  "buch": "Der Hund der Baskervilles (Arthur Conan Doyle)",
- "bild": "buecher/hund-der-baskervilles/bilder/hb04_03_das-signal.svg",
+ "bild": "buecher/hund-der-baskervilles/bilder/hb04_03_das-signal.webp",
  "szene": "Zwei Nächte warten wir. In der zweiten knarrt der Boden. Barrymore! Auf Socken folgen wir ihm. Als er am Fenster hockt, springt Sir Henry ins Zimmer. „Was machen Sie da?“ Der Butler zittert so stark, dass die Schatten an den Wänden hüpfen. „Nichts, Herr! Ich prüfe die Fenster.“ „Im zweiten Stock?“ Da habe ich eine Idee. Ich nehme die Kerze und bewege sie selbst vor der Scheibe. Und tatsächlich! Draußen im schwarzen Moor leuchtet ein winziges gelbes Licht. Jemand antwortet!",
  "sternzeit": null,
  "schritte": [
@@ -42,5 +42,5 @@
   "titel": "Reden mit Licht",
   "text": "Schiffe verständigten sich lange mit Lampen. Kurz und lang blinken bedeutet Buchstaben, das heißt Morsen. Dreimal kurz, dreimal lang, dreimal kurz ist SOS, der Hilferuf. Mit einer Taschenlampe kannst du es üben."
  },
- "bildLoesung": "buecher/hund-der-baskervilles/bilder/hb04_03b_frau-barrymore-in-der-tuer.svg"
+ "bildLoesung": "buecher/hund-der-baskervilles/bilder/hb04_03b_frau-barrymore-in-der-tuer.webp"
 }

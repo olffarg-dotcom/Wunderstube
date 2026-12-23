@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Isabella ist verliebt",
  "buch": "Sturmhöhe (Emily Brontë)",
- "bild": "buecher/sturmhoehe/bilder/wh05_02_isabella-ist-verliebt.svg",
+ "bild": "buecher/sturmhoehe/bilder/wh05_02_isabella-ist-verliebt.webp",
  "szene": "Heathcliff wohnt jetzt wieder in Wuthering Heights, bei Hindley! Er besucht uns oft. Da passiert etwas Dummes: Isabella, Edgars Schwester, verliebt sich in ihn. „Du kennst ihn nicht“, warnt Cathy. „Er ist wie eine wilde Gegend voller Dornen und Felsen. Eher setze ich unseren kleinen Kanarienvogel im Winter in den Park, als dass ich dir rate, ihn zu lieben!“ „Du gönnst ihn mir nur nicht!“, ruft Isabella. Ich sehe, wie Heathcliff sie anschaut. Nicht verliebt. Eher wie ein seltsames Tier. Und er fragt: „Erbt sie eigentlich das Geld ihres Bruders?“",
  "sternzeit": null,
  "schritte": [
@@ -96,5 +96,5 @@
   "titel": "Kanarienvögel",
   "text": "Kanarienvögel stammen von den Kanarischen Inseln, wo es immer mild ist. Seit Jahrhunderten hält man sie wegen ihres Gesangs. Einen englischen Winter im Freien würden sie nicht überleben. Genau das meint Cathy."
  },
- "bildLoesung": "buecher/sturmhoehe/bilder/wh05_02b_isabella-laeuft-hinaus.svg"
+ "bildLoesung": "buecher/sturmhoehe/bilder/wh05_02b_isabella-laeuft-hinaus.webp"
 }

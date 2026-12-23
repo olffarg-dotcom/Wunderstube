@@ -49,7 +49,7 @@ T[6, 5] = [('leiste', '† Erst wird verloren, dann geliehen.'),
 T[7, 1] = [('fragen', 'Was weiß Cathy über die Felsen, und was weiß sie nicht?', ['† Hinter dem Berg ist die Sonne noch nicht weg.', '† Im schwarzen Loch ist es immer kalt.', '† Der Weg zu den Felsen führt dort vorbei.'])]
 T[7, 2] = [('kurs', 'Folge Cathys Spur vom Park bis zu den Felsen.', [(3, 9), (5, 8), (6, 5), (3, 5), (0, 3), (2, 0)], [('D', 'Dorniges Gestrüpp†', [(3, 7), (4, 7), (4, 6)]), ('S', 'Sumpfloch†', [(2, 2), (3, 2), (3, 3)])], '† Spring rechts über die Hecke. Oben geht es links am Sumpfloch vorbei.')]
 T[7, 3] = [('brett', '† Hareton ist der Sohn von Hindley. Hindley war der Bruder von Cathys Mutter.')]
-T[7, 4] = [('such', 'Der kleine Gast ist da. Finde fünf Dinge im Zimmer.', ['Sofa', 'Untertasse', 'Warmer Mantel', 'Mütze', 'Teekanne†'], '† Mantel und Mütze hat Nelly ihm gerade abgenommen. Die Untertasse hält Cathy.')]
+T[7, 4] = [('such', 'Der kleine Gast ist da. Finde fünf Dinge im Zimmer.', ['Sofa', 'Untertasse', 'Warmer Mantel', 'Mütze', 'Teekanne'], '† Mantel und Mütze hat Nelly ihm gerade abgenommen. Die Untertasse hält Cathy.')]
 T[7, 5] = [('ue', 'Linton hat Angst. Was sagt Nelly unterwegs zu ihm?', 'Linton', 'Linton†', ('ängstlich†', 'weinerlich†', 'ruhiger†'),
   ['† Nelly bleibt bei ihm.', '† Es ist besser, wenn er vorbereitet ist.', '† Such etwas Gutes, das wahr ist.'], '† Lüg ihn nicht an, aber mach ihm auch nicht noch mehr Angst.', '† Er klammert sich an den Sattel.'),
   ('fragen', 'Was hat Heathcliff mit seinem Sohn vor?', ['† Er nennt ihn ein Küken.', '† Heathcliff will alles besitzen, was den Lintons gehört.', '† Edgar will nicht, dass sie weiß, wie nah Linton ist.'])]
@@ -84,6 +84,17 @@ T[11, 4] = [('fragen', 'Was ist mit Heathcliff geschehen?', ['† Sie war Cathys
 T[11, 5] = [('kurs', 'Geh mit Heathcliff auf seinen letzten Weg durchs Moor und zurück zum Fenster.', [(3, 9), (1, 8), (0, 5), (3, 5), (6, 3), (4, 0)], [('S', 'Sumpf', [(3, 7), (2, 7), (2, 6)]), ('T', 'Tiefe Gräben†', [(4, 2), (3, 2), (3, 3)])], '† Geh links am Sumpf vorbei. Zu den Felsen geht es nach rechts.')]
 T[11, 6] = [('brett', '† Catherine war erst eine Earnshaw und heiratete dann Edgar. Heathcliff wäre sie nur im Traum geworden.'),
   ('leiste', '† Denk an die Reihenfolge der Kapitel.')]
-FLAECHEN = {}  # Suchbilder: Tippflächen nach den fertigen Bildern (Rechtecke x0, y0, x1, y1 in %), Muster in je_daten.py
+FLAECHEN = {  # Suchbilder: Tippflächen nach den fertigen Bildern (Rechtecke x0, y0, x1, y1 in %)
+ (2, 4): ([('Josefs Bibel', (75, 45, 96, 50.5)), ('Nellys Strickzeug', (57, 50, 74, 60)), ('Vaters Lehnstuhl', (10.1, 42, 36, 57.9), (10.1, 58, 35, 84)),
+           ('Heathcliff am Boden', (51, 65, 100, 87)), ('Kaminfeuer', (0, 38, 10, 70))], []),
+ (3, 1): ([('Roter Teppich', (69, 67, 97, 73.9), (82, 74, 97, 85)), ('Roter Sessel', (57, 40, 95, 66.9)), ('Goldene Leiste', (20, 4, 37, 11), (37.1, 7, 52.9, 14), (79, 6, 97, 12.4)),
+           ('Leuchter aus Glas', (63, 3, 78, 12.4), (52, 19.1, 90, 28)), ('Kleine Kerzen', (53, 12.5, 90, 19))], []),
+ (7, 4): ([('Sofa', (0, 61, 19, 69.9), (14, 70, 52, 97), (36, 41, 50, 45.9)), ('Untertasse', (37, 46, 52, 53)), ('Warmer Mantel', (68, 76, 90, 92), (77, 59, 97, 69)),
+           ('Mütze', (78, 69.1, 94, 75.9)), ('Teekanne', (0, 70, 13.5, 79))], []),
+ (10, 3): ([('Bücher auf dem Schrank', (0, 14, 19, 26)), ('Buch in Cathys Rock', (45, 56.5, 62, 63.5)), ('Feuer', (71, 48, 90, 66)),
+            ('Freier Platz auf der Bank', (65, 71, 100, 83)), ('Haretons Gewehr', (91, 53, 100, 69))], []),
+ (11, 1): ([('Offenes Tor', (2, 68, 19, 91)), ('Blumenbeet', (32, 77, 50, 86), (50.1, 78.5, 87.9, 90), (88, 79, 100, 88)), ('Offenes Fenster', (44, 54, 59, 75), (88, 54, 99.5, 78)),
+            ('Kaminfeuer', (59.1, 59, 69, 67)), ('Aufgeschlagenes Buch', (70, 68, 83, 73))], []),
+}
 
 if __name__ == '__main__': bauen('sturmhoehe', 'Sturmhöhe (Emily Brontë)', 'wh', T, 11, FLAECHEN)

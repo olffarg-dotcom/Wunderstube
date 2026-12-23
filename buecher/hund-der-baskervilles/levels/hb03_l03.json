@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Das große Moor von Grimpen",
  "buch": "Der Hund der Baskervilles (Arthur Conan Doyle)",
- "bild": "buecher/hund-der-baskervilles/bilder/hb03_03_das-grosse-moor-von-grimpen.svg",
+ "bild": "buecher/hund-der-baskervilles/bilder/hb03_03_das-grosse-moor-von-grimpen.webp",
  "szene": "„Doktor Watson!“ Ein kleiner, schmaler Mann mit Strohhut läuft mir nach. Er trägt ein Schmetterlingsnetz. „Ich bin Stapleton vom Haus Merripit. Sagt Sherlock Holmes schon etwas zu dem Fall?“ Woher weiß er davon? Dann zeigt er auf eine weite Fläche mit hellgrünen Flecken. „Schön, nicht? Das ist das Moor von Grimpen. Ein falscher Schritt, und man versinkt! Gestern ist ein Pony hineingelaufen. Es kam nicht mehr heraus. Aber ich kenne den Weg bis zur Mitte.“ Da ertönt ein langes, tiefes Stöhnen. „Die Leute sagen, das ist der Hund der Baskervilles“, sagt er.",
  "sternzeit": null,
  "schritte": [
@@ -103,5 +103,5 @@
   "titel": "Wie gefährlich ist ein Moor?",
   "text": "Ein Moor ist nasser Boden aus alten Pflanzenresten. Man kann tief einsinken und stecken bleiben. Ganz verschluckt wird man meist nicht, aber allein kommt man schwer heraus. Bleib darum immer auf den Wegen."
  },
- "bildLoesung": "buecher/hund-der-baskervilles/bilder/hb03_03b_sprung-nach-dem-falter.svg"
+ "bildLoesung": "buecher/hund-der-baskervilles/bilder/hb03_03b_sprung-nach-dem-falter.webp"
 }

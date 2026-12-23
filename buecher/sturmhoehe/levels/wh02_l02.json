@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Was steckt im Mantel?",
  "buch": "Sturmhöhe (Emily Brontë)",
- "bild": "buecher/sturmhoehe/bilder/wh02_02_was-steckt-im-mantel.svg",
+ "bild": "buecher/sturmhoehe/bilder/wh02_02_was-steckt-im-mantel.webp",
  "szene": "Herr Earnshaw geht zu Fuß nach Liverpool, sechzig Meilen hin und sechzig zurück! „Was soll ich euch mitbringen?“, fragt er. „Eine Geige!“, sagt Hindley. „Eine Peitsche!“, ruft Cathy. Sie ist noch keine sechs und reitet schon jedes Pferd. Mir verspricht er Äpfel und Birnen. Drei Tage warten wir. Endlich, um elf Uhr nachts, geht die Tür auf. Der Vater lacht und stöhnt zugleich. Etwas Großes bewegt sich unter seinem Mantel. „Schaut her!“, sagt er. „So müde war ich noch nie. Aber nehmt es als ein Geschenk von Gott.“",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Ein Marsch von sechzig Meilen",
   "text": "Sechzig Meilen sind fast hundert Kilometer. Ein geübter Wanderer schafft an einem Tag etwa dreißig bis vierzig. Herr Earnshaw war also sehr schnell unterwegs. Züge gab es damals noch nicht."
  },
- "bildLoesung": "buecher/sturmhoehe/bilder/wh02_02b_heathcliff-kommt-an.svg"
+ "bildLoesung": "buecher/sturmhoehe/bilder/wh02_02b_heathcliff-kommt-an.webp"
 }
