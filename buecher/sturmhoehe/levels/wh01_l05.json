@@ -1,0 +1,167 @@
+{
+ "id": "wh01_l05",
+ "kapitel": 1,
+ "kapitelTitel": "Das Haus im Sturm",
+ "level": 5,
+ "titel": "Durch den Schnee nach Hause",
+ "buch": "Sturmhöhe (Emily Brontë)",
+ "bild": "buecher/sturmhoehe/bilder/wh01_05_durch-den-schnee-nach-hause.svg",
+ "szene": "Am Morgen will ich nur noch weg. Aber das Moor sieht aus wie ein weißes Meer! Alle Gruben sind bis zum Rand voll Schnee. Zum Glück stehen am Weg aufrechte Steine, mit weißem Kalk angestrichen. Nur ihre dunklen Spitzen schauen hier und da heraus. Heathcliff geht voran. „Mehr nach rechts!“, ruft er. „Jetzt nach links!“ Am Tor von Thrushcross Grange dreht er um. Ab hier muss ich allein gehen. Zweimal verlaufe ich mich zwischen den Bäumen, und einmal versinke ich bis zum Hals.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Finde den Weg durch den tiefen Schnee von Stein zu Stein.",
+   "breite": 7,
+   "hoehe": 10,
+   "wegpunkte": [
+    {
+     "x": 3,
+     "y": 0,
+     "name": "Wuthering Heights"
+    },
+    {
+     "x": 5,
+     "y": 1,
+     "name": "Erster Stein"
+    },
+    {
+     "x": 6,
+     "y": 4,
+     "name": "Zweiter Stein"
+    },
+    {
+     "x": 3,
+     "y": 4,
+     "name": "Dritter Stein"
+    },
+    {
+     "x": 0,
+     "y": 6,
+     "name": "Parktor"
+    },
+    {
+     "x": 2,
+     "y": 9,
+     "name": "Thrushcross Grange"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 3,
+     "y": 2,
+     "kurz": "V",
+     "name": "Verschneite Grube"
+    },
+    {
+     "x": 4,
+     "y": 2,
+     "kurz": "V",
+     "name": "Verschneite Grube"
+    },
+    {
+     "x": 4,
+     "y": 3,
+     "kurz": "V",
+     "name": "Verschneite Grube"
+    },
+    {
+     "x": 2,
+     "y": 7,
+     "kurz": "S",
+     "name": "Sumpf"
+    },
+    {
+     "x": 3,
+     "y": 7,
+     "kurz": "S",
+     "name": "Sumpf"
+    },
+    {
+     "x": 3,
+     "y": 6,
+     "kurz": "S",
+     "name": "Sumpf"
+    }
+   ],
+   "zuglimitPuffer": 4,
+   "rasterHinweis": "† Lage frei gezeichnet",
+   "tipps": [
+    "† Geh zuerst rechts um die Grube. Am Sumpf geht es links vorbei."
+   ],
+   "minZuege": 20,
+   "notiz": "Die Steine am Weg waren »mit Kalk angestrichen, um im Dunkeln als Führer zu dienen«. Ab jetzt erzählt Frau Dean. Sie heißt Ellen, aber alle nennen sie Nelly. Sie war bei fast allem selbst dabei."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was weiß Herr Lockwood jetzt über die Leute auf dem Hügel?",
+   "frage": "Wozu dienen die weißen Steine?",
+   "optionen": [
+    {
+     "text": "Sie zeigen den Weg.",
+     "richtig": true
+    },
+    {
+     "text": "Sie sind Grabsteine."
+    },
+    {
+     "text": "Sie halten Schafe fern."
+    }
+   ],
+   "tipps": [
+    "† Ohne sie fällt man in eine Grube."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was weiß Herr Lockwood jetzt über die Leute auf dem Hügel?",
+   "frage": "Wer hat Heathcliff zum Weinen gebracht?",
+   "optionen": [
+    {
+     "text": "Cathy, die nicht kommt",
+     "richtig": true
+    },
+    {
+     "text": "Hareton"
+    },
+    {
+     "text": "der alte Josef"
+    }
+   ],
+   "tipps": [
+    "† Er hat ihren Namen in den Sturm gerufen."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was weiß Herr Lockwood jetzt über die Leute auf dem Hügel?",
+   "frage": "Welcher Name steht nicht auf der Fensterbank?",
+   "optionen": [
+    {
+     "text": "Lockwood",
+     "richtig": true
+    },
+    {
+     "text": "Linton"
+    },
+    {
+     "text": "Earnshaw"
+    }
+   ],
+   "tipps": [
+    "† Es sind drei Namen, und Heathcliff gehört dazu."
+   ]
+  }
+ ],
+ "aufloesung": "Als ich ankam, schlug die Uhr zwölf. Alle dachten schon, ich sei im Schnee umgekommen. Halb erfroren kroch ich ans Feuer. Am Abend hatte ich Fieber. „Frau Dean“, sagte ich zu meiner Haushälterin, „Sie leben doch schon lange hier. Wer war Catherine?“ Sie holte ihr Nähzeug und setzte sich zu mir. „Das ist eine lange Geschichte“, sagte sie.",
+ "belohnung": {
+  "ep": 160,
+  "perlen": 16,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Steinmänner und Stangen",
+  "text": "Auch heute markieren Menschen in den Bergen ihre Wege mit Steinhaufen oder hohen Stangen. Im Winter schauen sie aus dem Schnee. So findet man den Weg, auch wenn er zugeschneit ist."
+ },
+ "bildLoesung": "buecher/sturmhoehe/bilder/wh01_05b_frau-dean-erzaehlt.svg"
+}

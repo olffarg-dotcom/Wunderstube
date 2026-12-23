@@ -1,0 +1,90 @@
+{
+ "id": "aw03_l02",
+ "kapitel": 3,
+ "kapitelTitel": "Ein Grinsen ohne Katze",
+ "level": 2,
+ "titel": "Bist du eine Schlange?",
+ "buch": "Alice im Wunderland (Lewis Carroll)",
+ "bild": "buecher/alice/bilder/aw03_02_bist-du-eine-schlange.svg",
+ "szene": "Jetzt ist Alices Hals so lang wie ein Baumstamm! Unter ihr liegt der grüne Wald, und irgendwo da unten sind ihre Schultern. Sie kann den Hals biegen, wohin sie will. Da schlägt ihr eine Taube mit den Flügeln ins Gesicht. „Schlange!“, kreischt sie. „Seit drei Wochen schlafe ich nicht, weil ihr meine Eier fressen wollt! Ich habe extra den höchsten Baum genommen!“ „Ich bin keine Schlange. Ich bin ein kleines Mädchen“, sagt Alice. „Mit diesem Hals? Isst du etwa Eier?“ „Ja, aber nur gekocht. Und deine suche ich gar nicht.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "ueberzeugen",
+   "aufgabe": "Du bist Alice. Überzeuge die Taube, dass du ihren Eiern nichts tust.",
+   "gegenueber": "die Taube",
+   "anzeige": "die Taube†",
+   "stufen": [
+    "wütend†",
+    "misstrauisch†",
+    "beruhigt†"
+   ],
+   "reaktion": "† Sie schlägt mit den Flügeln.",
+   "runden": [
+    {
+     "einwand": "Schlange! Was willst du hier?",
+     "karten": [
+      {
+       "text": "„Ich bin ein kleines Mädchen.“",
+       "richtig": true
+      },
+      {
+       "text": "† „Ich bin eine Wolke.“"
+      },
+      {
+       "text": "† „Zisch!“"
+      }
+     ],
+     "antwort": "† Sie legt den Kopf schief."
+    },
+    {
+     "einwand": "Mit so einem langen Hals?",
+     "karten": [
+      {
+       "text": "„Der kommt nur vom Pilz.“",
+       "richtig": true
+      },
+      {
+       "text": "† „Alle Mädchen haben so einen Hals.“"
+      },
+      {
+       "text": "† „Dein Hals ist auch zu lang.“"
+      }
+     ],
+     "antwort": "† Sie schaut nach unten auf den Pilz."
+    },
+    {
+     "einwand": "Aber du isst Eier, gib es zu!",
+     "karten": [
+      {
+       "text": "„Ja, aber deine suche ich nicht.“",
+       "richtig": true
+      },
+      {
+       "text": "† „Ja, und deine sehen gut aus.“"
+      },
+      {
+       "text": "† „Eier? Was ist das?“"
+      }
+     ],
+     "antwort": "† Sie setzt sich auf ihr Nest."
+    }
+   ],
+   "tipps": [
+    "† Bleib ehrlich. Am wichtigsten ist, was mit ihren Eiern geschieht."
+   ],
+   "notiz": "»Kleine Mädchen essen Eier eben so gut wie Schlangen«, gibt Alice zu, denn sie ist »ein sehr wahrheitsliebendes Kind«. Für die Taube ist die Sache klar: Dann sind Mädchen eben eine Art Schlange."
+  }
+ ],
+ "aufloesung": "„Dann geh weg!“, brummte die Taube und setzte sich wieder auf ihr Nest. Alice duckte sich vorsichtig durch die Zweige. Immer wieder verknotete sich ihr Hals. Sie knabberte mal rechts, mal links, bis sie wieder so groß war wie früher. Das fühlte sich fast komisch an.",
+ "belohnung": {
+  "ep": 140,
+  "perlen": 14,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Falsch gefolgert",
+  "text": "Schlangen essen Eier. Alice isst Eier. Ist Alice also eine Schlange? Natürlich nicht! Carroll war Mathematiker und unterrichtete Logik. Solche falschen Schlüsse machten ihm besonderen Spaß."
+ },
+ "bildLoesung": "buecher/alice/bilder/aw03_02b_zwischen-den-zweigen.svg"
+}

@@ -1,0 +1,148 @@
+{
+ "id": "sw02_l05",
+ "kapitel": 2,
+ "kapitelTitel": "Hump, der Kajütsjunge",
+ "level": 5,
+ "titel": "Bücher an der Wand",
+ "buch": "Der Seewolf (Jack London)",
+ "bild": "buecher/seewolf/bilder/sw02_05_buecher-an-der-wand.svg",
+ "szene": "Ich räume die Kajüte von Wolf Larsen auf. Dort steht ein ganzes Regal voller Bücher! Ich finde Theaterstücke von Shakespeare, Gedichte, Sternkunde und Darwin. Im Bett liegt ein aufgeschlagenes Buch mit Bleistiftstrichen. Heraus fällt ein Blatt voller Zahlen und Figuren. Ist dieser wilde Mann etwa klug? An Deck fragt er mich plötzlich: „Glauben Sie an eine unsterbliche Seele?“ „Ja“, sage ich. „Ich nicht“, sagt er. „Das Leben ist wie Hefe. Es bewegt sich eine Weile, dann hört es auf. Die Großen fressen die Kleinen. Ich bin nur ein größeres Stück Hefe als Sie.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Sieh dich in der Kajüte des Kapitäns um. Finde fünf Dinge.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "Volles Bücherregal",
+     "x": 26,
+     "y": 24,
+     "r": 11
+    },
+    {
+     "id": "z2",
+     "name": "Buch im Bett",
+     "x": 72,
+     "y": 30,
+     "r": 11
+    },
+    {
+     "id": "z3",
+     "name": "Blatt mit Figuren",
+     "x": 47,
+     "y": 50,
+     "r": 11
+    },
+    {
+     "id": "z4",
+     "name": "Bleistift",
+     "x": 25,
+     "y": 74,
+     "r": 11
+    },
+    {
+     "id": "z5",
+     "name": "Sternkarte†",
+     "x": 74,
+     "y": 76,
+     "r": 11
+    }
+   ],
+   "stoerer": [],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Hier ist nichts Gesuchtes.",
+   "tipps": [
+    "† Drei Dinge haben mit dem Bett zu tun. Das Regal hängt daneben an der Wand."
+   ],
+   "notiz": "»Ich glaube, daß das Leben ein wirres Durcheinander ist«, sagt Wolf Larsen. »Es ist wie Hefe, wie ein Ferment«. Humphrey antwortet »Sie haben Träume«, »strahlende, lichte Träume«."
+  },
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Was glaubt Wolf Larsen, was glaubt Humphrey?",
+   "tafeln": [
+    {
+     "id": "t1",
+     "name": "Wolf Larsen"
+    },
+    {
+     "id": "t2",
+     "name": "Humphrey"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Das Leben ist wie Hefe.",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Die Großen fressen die Kleinen.",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Am Ende hört alles auf.",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Der Mensch hat eine Seele.",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Die Seele stirbt nicht.",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Menschen haben schöne Träume.",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Larsen denkt an Hefe und ans Fressen. Humphrey denkt an etwas, das bleibt."
+   ]
+  }
+ ],
+ "aufloesung": "„Aber die Menschen haben doch Träume!“, rief ich. „Ja“, sagte er, „vom Essen.“ Dann drehte er sich um und ging. Verwirrt blieb ich zurück. Ich war Gefangener bei einem Mann, der schlug wie ein Raubtier und dachte wie ein Professor. Wer war dieser Wolf Larsen?",
+ "belohnung": {
+  "ep": 180,
+  "perlen": 18,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Hefe",
+  "text": "Hefe besteht aus winzigen Pilzen. Sie fressen Zucker und machen daraus Gas. Darum geht ein Hefeteig auf und wirft Blasen. Diesen Vorgang nennt man Gärung."
+ },
+ "bildLoesung": "buecher/seewolf/bilder/sw02_05b_gespraech-an-deck.svg"
+}

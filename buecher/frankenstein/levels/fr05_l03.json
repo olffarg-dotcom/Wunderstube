@@ -1,0 +1,104 @@
+{
+ "id": "fr05_l03",
+ "kapitel": 5,
+ "kapitelTitel": "Worte",
+ "level": 3,
+ "titel": "Ein Koffer voller Bücher",
+ "buch": "Frankenstein (Mary Shelley)",
+ "bild": "buecher/frankenstein/bilder/fr05_03_ein-koffer-voller-buecher.svg",
+ "szene": "Das Geschöpf erzählt. Eines Nachts fand ich im Wald einen Lederkoffer. Darin lagen Kleider und drei Bücher! Welch ein Schatz! Das erste erzählte von einem jungen Mann, der so unglücklich liebte. Ich weinte mit ihm. Das zweite erzählte von großen Helden aus alter Zeit, die Städte bauten und gerecht waren. Das dritte erzählte, wie Gott Adam erschuf. Adam war auch ganz allein, so wie ich. Aber sein Schöpfer kümmerte sich um ihn. Er bekam eine Gefährtin. Und ich?",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Welches Buch erzählt was?",
+   "tafeln": [
+    {
+     "id": "t1",
+     "name": "Werther"
+    },
+    {
+     "id": "t2",
+     "name": "Plutarch"
+    },
+    {
+     "id": "t3",
+     "name": "Das verlorene Paradies"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Ein unglücklich Verliebter",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Macht das Geschöpf traurig",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Helden aus alter Zeit",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Gerechte Herrscher",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Adam wird erschaffen",
+     "passt": [
+      {
+       "tafel": "t3",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Adam bekommt eine Gefährtin",
+     "passt": [
+      {
+       "tafel": "t3",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Werther ist traurig. Plutarch erzählt von Helden. Das dritte beginnt bei Adam."
+   ],
+   "notiz": "»Wer war ich? Was war ich? Woher kam ich? Was war meine Bestimmung?« Diese Fragen stellen sich Menschen seit Tausenden von Jahren. Das Geschöpf bekommt von seinem Schöpfer keine Antwort."
+  }
+ ],
+ "aufloesung": "Dann fand ich noch etwas in der Tasche des Mantels, den ich trug: dein Tagebuch, Viktor. Jetzt konnte ich lesen. Da stand, wie du mich gemacht hast. Und wie sehr du dich vor mir geekelt hast. Warum hast du etwas gemacht, von dem du dich dann abwendest? Selbst Adam hatte es besser als ich.",
+ "belohnung": {
+  "ep": 180,
+  "perlen": 18,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Die drei Bücher",
+  "text": "Es gibt sie wirklich. „Die Leiden des jungen Werther“ schrieb Goethe 1774. „Das verlorene Paradies“ ist von John Milton. Plutarch lebte vor fast zweitausend Jahren in Griechenland. Alle drei kann man heute noch lesen."
+ },
+ "bildLoesung": "buecher/frankenstein/bilder/fr05_03b_das-tagebuch.svg"
+}

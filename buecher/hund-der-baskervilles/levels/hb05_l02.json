@@ -1,0 +1,90 @@
+{
+ "id": "hb05_l02",
+ "kapitel": 5,
+ "kapitelTitel": "Der Fremde in der Steinhütte",
+ "level": 2,
+ "titel": "Laura Lyons",
+ "buch": "Der Hund der Baskervilles (Arthur Conan Doyle)",
+ "bild": "buecher/hund-der-baskervilles/bilder/hb05_02_laura-lyons.svg",
+ "szene": "Ich fahre zu Laura Lyons. Sie sitzt an ihrer Schreibmaschine und lächelt. „Kannten Sie Sir Charles?“, frage ich. „Er hat mir sehr geholfen.“ „Haben Sie ihm geschrieben?“ Sie wird rot vor Ärger. „Was geht Sie das an?“ „Haben Sie ihn an jenem Abend um ein Treffen gebeten?“ „Nein!“ Aber sie wird dabei weiß wie Papier. Ich weiß, was in dem Brief stand. Soll ich es ihr sagen? Sie hat große Angst, glaube ich. Vor wem nur?",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "ueberzeugen",
+   "aufgabe": "Bring Laura Lyons dazu, die Wahrheit zu sagen.",
+   "gegenueber": "Laura Lyons",
+   "anzeige": "Laura Lyons†",
+   "stufen": [
+    "abweisend†",
+    "erschrocken†",
+    "offener†"
+   ],
+   "reaktion": "† Sie tippt heftig auf eine Taste.",
+   "runden": [
+    {
+     "einwand": "Ich habe ihm an dem Tag nicht geschrieben!",
+     "karten": [
+      {
+       "text": "„In Ihrem Brief stand: Seien Sie um zehn Uhr an der Pforte.“",
+       "richtig": true
+      },
+      {
+       "text": "† „Sie lügen ja!“"
+      },
+      {
+       "text": "† „Dann gehe ich wieder.“"
+      }
+     ],
+     "antwort": "† Ein Beweis ist stärker als ein Vorwurf."
+    },
+    {
+     "einwand": "Hat er meinen Brief denn nicht verbrannt?",
+     "karten": [
+      {
+       "text": "„Doch. Aber einen Satz konnte man noch lesen.“",
+       "richtig": true
+      },
+      {
+       "text": "† „Nein, er hängt an der Wand.“"
+      },
+      {
+       "text": "† „Er hat ihn mir geschenkt.“"
+      }
+     ],
+     "antwort": "† Sir Charles hat sein Wort gehalten. Sag ihr das."
+    },
+    {
+     "einwand": "Ja, ich habe ihn darum gebeten. Aber ich bin nicht hingegangen!",
+     "karten": [
+      {
+       "text": "„Warum denn nicht? Ihre Antwort kann sehr helfen.“",
+       "richtig": true
+      },
+      {
+       "text": "† „Das glaubt Ihnen keiner.“"
+      },
+      {
+       "text": "† „War es zu kalt?“"
+      }
+     ],
+     "antwort": "† Eine offene Frage lässt sie erzählen."
+    }
+   ],
+   "tipps": [
+    "† Bleib ruhig und nenne einen Beweis. Drohen macht sie nur stumm."
+   ],
+   "notiz": "»Sie tun Sir Charles unrecht. Er hat den Brief wirklich verbrannt«, sagt Watson zu ihr. Das ist freundlich, und es öffnet ihr den Mund. Den Namen ihres Helfers verschweigt sie trotzdem. Den findet erst Holmes heraus."
+  }
+ ],
+ "aufloesung": "„Ich brauchte Geld, um endlich frei zu sein“, sagte sie. „Sir Charles hätte mir geholfen. Aber dann bekam ich Hilfe von jemand anderem. Darum ging ich nicht hin.“ „Von wem?“ Sie schwieg. „Und warum haben Sie ihm das nicht gleich geschrieben?“ Sie schwieg wieder. Etwas hielt sie zurück. Ich kam nicht weiter.",
+ "belohnung": {
+  "ep": 180,
+  "perlen": 18,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Schreibmaschinen",
+  "text": "Um 1889 waren sie noch neu und teuer. Viele Frauen konnten damit zum ersten Mal eigenes Geld in einem Büro verdienen. Der Buchstabensalat auf unserer Tastatur stammt aus dieser Zeit."
+ },
+ "bildLoesung": "buecher/hund-der-baskervilles/bilder/hb05_02b_noch-eine-spur.svg"
+}

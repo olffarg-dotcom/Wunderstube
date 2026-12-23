@@ -1,0 +1,73 @@
+{
+ "id": "fr03_l03",
+ "kapitel": 3,
+ "kapitelTitel": "Blitze über dem See",
+ "level": 3,
+ "titel": "Nacht am Genfer See",
+ "buch": "Frankenstein (Mary Shelley)",
+ "bild": "buecher/frankenstein/bilder/fr03_03_nacht-am-genfer-see.svg",
+ "szene": "Viktor erzählt. Der Brief war furchtbar. Mein kleiner Bruder William war tot! Jemand hatte ihm im Park etwas angetan. Sein Kettchen mit dem Bild unserer Mutter war verschwunden. Ich fuhr sofort heim. Es war dunkel, als ich am See ankam, und die Stadttore waren schon zu. Ein Gewitter tobte über den Bergen. Blitze machten den See zu Feuer. Da stand jemand hinter den Bäumen. Wieder ein Blitz! Riesengroß! Ich erkannte ihn sofort. Mein Geschöpf! Zwei Jahre war es her.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Schau genau hin, solange der Blitz leuchtet. Finde fünf Dinge.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "Riesige Gestalt",
+     "x": 26,
+     "y": 24,
+     "r": 11
+    },
+    {
+     "id": "z2",
+     "name": "Blitz",
+     "x": 72,
+     "y": 30,
+     "r": 11
+    },
+    {
+     "id": "z3",
+     "name": "Ruderboot",
+     "x": 47,
+     "y": 50,
+     "r": 11
+    },
+    {
+     "id": "z4",
+     "name": "Verschlossenes Stadttor",
+     "x": 25,
+     "y": 74,
+     "r": 11
+    },
+    {
+     "id": "z5",
+     "name": "Schneeberg",
+     "x": 74,
+     "y": 76,
+     "r": 11
+    }
+   ],
+   "stoerer": [],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Hier ist nichts Gesuchtes.",
+   "tipps": [
+    "† Die Gestalt steht zwischen den Bäumen. Der weiße Berg ist der Mont Blanc."
+   ],
+   "notiz": "»Ein Blitz erhellte die Gestalt und zeigte sie mir deutlich«, erzählt Viktor. Er ist sicher, dass sein Geschöpf schuld ist. Aber er sagt es niemandem. Wer würde ihm so etwas glauben?"
+  }
+ ],
+ "aufloesung": "In einem Augenblick war es verschwunden. Beim nächsten Blitz sah ich es schon hoch oben an einer steilen Felswand klettern. Kein Mensch kann das! Und da wusste ich es: Es war hier gewesen, bei William. Ich hatte dieses Wesen gemacht und alleingelassen. Die ganze Nacht saß ich im Regen und zitterte.",
+ "belohnung": {
+  "ep": 140,
+  "perlen": 14,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Wie weit ist das Gewitter weg?",
+  "text": "Zähl die Sekunden zwischen Blitz und Donner und teile durch drei. So viele Kilometer ist es ungefähr entfernt. Das Licht ist sofort da, der Schall braucht für einen Kilometer drei Sekunden."
+ },
+ "bildLoesung": "buecher/frankenstein/bilder/fr03_03b_an-der-felswand.svg"
+}

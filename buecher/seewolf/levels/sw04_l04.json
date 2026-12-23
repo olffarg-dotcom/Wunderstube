@@ -1,0 +1,85 @@
+{
+ "id": "sw04_l04",
+ "kapitel": 4,
+ "kapitelTitel": "Zwei Brüder",
+ "level": 4,
+ "titel": "Tommys Klage",
+ "buch": "Der Seewolf (Jack London)",
+ "bild": "buecher/seewolf/bilder/sw04_04_tommys-klage.svg",
+ "szene": "Jetzt hat der Koch selbst Prügel bekommen, von Leach. Drei Tage lang mache ich seine Arbeit mit. Die Matrosen loben mein sauberes Essen! Dann muss er wieder an den Herd, obwohl ihm alles wehtut. Er stolpert und verbrennt sich die Hand. Da sitzt er auf dem Kohlenkasten und weint. „Nie hatte ich Glück! Wer hat mich zur Schule geschickt? Wer gab mir Brot, als ich hungrig war?“ Ich lege ihm die Hand auf die Schulter. „Fass Mut, Tommy. Du kannst noch viel aus dir machen.“ „Das ist gelogen!“, schreit er.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Warum ist der Koch so bitter?",
+   "frage": "Was fehlte ihm als Kind?",
+   "optionen": [
+    {
+     "text": "Essen und Hilfe",
+     "richtig": true
+    },
+    {
+     "text": "Spielkarten"
+    },
+    {
+     "text": "ein Schiff"
+    }
+   ],
+   "tipps": [
+    "† Er war hungrig, und keiner half ihm."
+   ],
+   "notiz": "»Ich hab' nie Glück gehabt, nie auch nur das kleinste bißchen Glück!«, klagt der Koch. Humphrey antwortet: »Du hast noch ein langes Leben vor dir und kannst aus dir machen, was du willst.«"
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Warum ist der Koch so bitter?",
+   "frage": "Was tut Humphrey?",
+   "optionen": [
+    {
+     "text": "Er tröstet ihn.",
+     "richtig": true
+    },
+    {
+     "text": "Er lacht ihn aus."
+    },
+    {
+     "text": "Er wetzt sein Messer."
+    }
+   ],
+   "tipps": [
+    "† Er legt ihm die Hand auf die Schulter."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Warum ist der Koch so bitter?",
+   "frage": "Was sagen die Matrosen zu Humphreys Essen?",
+   "optionen": [
+    {
+     "text": "Sie loben es.",
+     "richtig": true
+    },
+    {
+     "text": "Sie werfen es ins Meer."
+    },
+    {
+     "text": "Sie merken nichts."
+    }
+   ],
+   "tipps": [
+    "† Es war sauber gekocht."
+   ]
+  }
+ ],
+ "aufloesung": "Eine Stunde lang schimpfte er auf die ganze Welt. Danach war er so gemein wie vorher. Aber ich konnte ihn nicht mehr nur hassen. „Louis will seine Mutter wiedersehen“, erzählte ich ihm. Da sah er mich mit leeren Augen an. „Ich hab nie eine gehabt“, sagte er.",
+ "belohnung": {
+  "ep": 160,
+  "perlen": 16,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Kinder in London",
+  "text": "Im London des 19. Jahrhunderts lebten viele tausend Kinder in Armut. Manche schliefen auf der Straße. Helfer gründeten Heime und Armenschulen. Thomas Mugridge hatte dieses Glück offenbar nicht."
+ },
+ "bildLoesung": "buecher/seewolf/bilder/sw04_04b_sauberes-essen.svg"
+}

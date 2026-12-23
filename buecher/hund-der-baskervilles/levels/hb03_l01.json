@@ -1,0 +1,73 @@
+{
+ "id": "hb03_l01",
+ "kapitel": 3,
+ "kapitelTitel": "Baskerville Hall",
+ "level": 1,
+ "titel": "Die Fahrt ins Moor",
+ "buch": "Der Hund der Baskervilles (Arthur Conan Doyle)",
+ "bild": "buecher/hund-der-baskervilles/bilder/hb03_01_die-fahrt-ins-moor.svg",
+ "szene": "Die Eisenbahn bringt uns in den Westen. Rote Erde, grüne Wiesen, dicke Kühe! „Da bin ich zu Hause!“, ruft Sir Henry. Dann zeigt Mortimer nach vorn. Hinter den Feldern liegt ein grauer Hügel mit seltsamen Zacken: das Moor. Eine Kutsche holt uns ab. Oben auf dem Hügel sitzt ein Soldat auf seinem Pferd, das Gewehr im Arm. „Was macht der hier?“ „Ein Verbrecher ist aus dem Gefängnis geflohen“, sagt der Kutscher. „Selden heißt er. Seit drei Tagen suchen sie ihn.“ Ein kalter Wind weht. Endlich sehen wir zwei schmale Türme über den Bäumen.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Schau aus der Kutsche. Finde fünf Dinge im Moor.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "Soldat zu Pferd",
+     "x": 26,
+     "y": 24,
+     "r": 11
+    },
+    {
+     "id": "z2",
+     "name": "Zwei Türme",
+     "x": 72,
+     "y": 30,
+     "r": 11
+    },
+    {
+     "id": "z3",
+     "name": "Steinhütte",
+     "x": 47,
+     "y": 50,
+     "r": 11
+    },
+    {
+     "id": "z4",
+     "name": "Moorpony",
+     "x": 25,
+     "y": 74,
+     "r": 11
+    },
+    {
+     "id": "z5",
+     "name": "Krummer Baum",
+     "x": 74,
+     "y": 76,
+     "r": 11
+    }
+   ],
+   "stoerer": [],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Hier ist nichts Gesuchtes.",
+   "tipps": [
+    "† Die Türme stehen ganz hinten über den Bäumen. Das Pony ist klein und braun."
+   ],
+   "notiz": "»wie eine phantastische Landschaft in einem Traum« sieht der graue Hügel für Watson aus. So fern und unheimlich kommt ihm das Moor vor. Der Butler hat genau so einen Bart wie der Mann in der Kutsche. Zufall?"
+  }
+ ],
+ "aufloesung": "Wir fuhren durch eine dunkle Allee. „War es hier?“, flüsterte Sir Henry. „Nein, der Taxusgang ist auf der anderen Seite“, sagte Mortimer. „In sechs Monaten hängen hier elektrische Lampen!“, sagte Sir Henry und schüttelte sich. Vor der Tür stand der Butler Barrymore, groß und blass, mit einem schwarzen Vollbart. Ich erschrak ein wenig.",
+ "belohnung": {
+  "ep": 140,
+  "perlen": 14,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Granit",
+  "text": "Die Zacken auf den Hügeln heißen „Tors“. Sie bestehen aus Granit, einem sehr harten Gestein. Es ist tief in der Erde aus heißer Schmelze entstanden. Regen und Frost haben die weichere Erde ringsum abgetragen."
+ },
+ "bildLoesung": "buecher/hund-der-baskervilles/bilder/hb03_01b_der-butler-mit-dem-bart.svg"
+}

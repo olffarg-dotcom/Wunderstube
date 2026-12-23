@@ -1,0 +1,149 @@
+{
+ "id": "sh07_l03",
+ "kapitel": 7,
+ "kapitelTitel": "Sechs Perlen",
+ "level": 3,
+ "titel": "Der alte Plan",
+ "buch": "Sherlock Holmes (Arthur Conan Doyle)",
+ "bild": "buecher/sherlock-holmes/bilder/sh07_03_der-alte-plan.webp",
+ "szene": "Am Abend holt uns Fräulein Morstan mit der Kutsche ab. „Das hier lag in Papas Schreibtisch“, sagt sie. „Niemand versteht es.“ Holmes faltet das Papier auseinander und hält seine Laterne darüber. „Papier aus Indien“, murmelt er. „Und kleine Löcher am Rand! Es war einmal mit Nadeln an ein Brett gesteckt. Das ist der Plan von einem riesigen Gebäude mit vielen Gängen. An einer Stelle ist ein rotes Kreuz. In der Ecke sind noch vier Kreuze nebeneinander, die sich berühren. Und darunter stehen vier Namen.“ Er liest vor: „Das Zeichen der Vier. Jonathan Small, Mahomet Singh, Abdullah Khan, Dost Akbar.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Finde fünf Dinge auf dem alten Plan.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "Rotes Kreuz",
+     "x": 51.5,
+     "y": 54.5,
+     "r": 4.4,
+     "flaechen": [
+      {
+       "x": 47,
+       "y": 52,
+       "w": 9,
+       "h": 5
+      }
+     ]
+    },
+    {
+     "id": "z2",
+     "name": "Vier Kreuze",
+     "x": 50.2,
+     "y": 33.2,
+     "r": 3.1,
+     "flaechen": [
+      {
+       "x": 47,
+       "y": 31.5,
+       "w": 6.4,
+       "h": 3.5
+      },
+      {
+       "x": 53.5,
+       "y": 29.3,
+       "w": 7.5,
+       "h": 3.1
+      }
+     ]
+    },
+    {
+     "id": "z3",
+     "name": "Vier Namen",
+     "x": 58.8,
+     "y": 35.6,
+     "r": 5.2,
+     "flaechen": [
+      {
+       "x": 53.6,
+       "y": 32.6,
+       "w": 10.4,
+       "h": 5.9
+      },
+      {
+       "x": 49,
+       "y": 35.2,
+       "w": 4.5,
+       "h": 3.8
+      }
+     ]
+    },
+    {
+     "id": "z4",
+     "name": "Nadellöcher",
+     "x": 5.2,
+     "y": 50.8,
+     "r": 4.8,
+     "flaechen": [
+      {
+       "x": 0.5,
+       "y": 47.5,
+       "w": 9.5,
+       "h": 6.5
+      },
+      {
+       "x": 9,
+       "y": 54.2,
+       "w": 7,
+       "h": 4.8
+      },
+      {
+       "x": 86,
+       "y": 46,
+       "w": 14,
+       "h": 10
+      },
+      {
+       "x": 77,
+       "y": 57.5,
+       "w": 13,
+       "h": 6.5
+      }
+     ]
+    },
+    {
+     "id": "z5",
+     "name": "Langer Gang",
+     "x": 35.0,
+     "y": 58.0,
+     "r": 5.3,
+     "flaechen": [
+      {
+       "x": 24,
+       "y": 55,
+       "w": 22,
+       "h": 6
+      },
+      {
+       "x": 57,
+       "y": 44.5,
+       "w": 14,
+       "h": 7.0
+      }
+     ]
+    }
+   ],
+   "stoerer": [],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Hier ist nichts Gesuchtes.",
+   "tipps": [
+    "† Kreuze und Namen sind mit der Hand geschrieben. Die Löcher sind am Rand."
+   ],
+   "notiz": "»Ich muß meine Schlüsse von neuem ziehen«, gibt Holmes zu. Watson unterhält sich indessen leise mit Fräulein Morstan. Vor Aufregung bringt er alles durcheinander: Er hätte »mit einer doppelläufigen Tigerkatze« geschossen!"
+  }
+ ],
+ "aufloesung": "„Heben Sie das gut auf“, sagte Holmes. „Wir brauchen es bestimmt noch.“ Dann lehnte er sich zurück und schwieg. Er hatte schon etwas herausgefunden: Der einzige Freund des Vaters in London hieß Major Scholto. Er war gestorben, und genau eine Woche später war die erste Perle gekommen. Ein Zufall? Bestimmt nicht!",
+ "belohnung": {
+  "ep": 240,
+  "perlen": 24,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Indien",
+  "text": "Indien wurde damals von den Briten beherrscht. Viele Inder wollten das nicht. 1857 gab es einen großen Aufstand, von dem auch diese Geschichte handelt. Seit 1947 ist Indien ein freies Land."
+ },
+ "bildLoesung": "buecher/sherlock-holmes/bilder/sh07_03b_holmes-denkt-nach.webp"
+}

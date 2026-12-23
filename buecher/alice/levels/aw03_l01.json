@@ -1,0 +1,85 @@
+{
+ "id": "aw03_l01",
+ "kapitel": 3,
+ "kapitelTitel": "Ein Grinsen ohne Katze",
+ "level": 1,
+ "titel": "Wer bist du?",
+ "buch": "Alice im Wunderland (Lewis Carroll)",
+ "bild": "buecher/alice/bilder/aw03_01_wer-bist-du.svg",
+ "szene": "Auf dem Pilz sitzt eine große blaue Raupe. Lange sagt sie nichts. Dann fragt sie langsam: „Wer bist du?“ „Das weiß ich gerade selbst nicht“, sagt Alice. „Heute früh wusste ich es noch. Aber ich war heute schon so oft groß und klein!“ „Na und?“, sagt die Raupe. Alice möchte gern größer sein. „Drei Zoll sind doch winzig!“ Oh je, die Raupe ist selbst genau drei Zoll groß und schwer beleidigt. Sie kriecht ins Gras. „Die eine Seite macht dich größer, die andere macht dich kleiner“, sagt sie noch. „Eine Seite wovon?“, denkt Alice. „Vom Pilz!“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was hat die Raupe gesagt?",
+   "frage": "Was will die Raupe wissen?",
+   "optionen": [
+    {
+     "text": "wer Alice ist",
+     "richtig": true
+    },
+    {
+     "text": "wie spät es ist"
+    },
+    {
+     "text": "wo der Garten ist"
+    }
+   ],
+   "tipps": [
+    "† Es ist ihre erste Frage."
+   ],
+   "notiz": "»Weil ich nicht ich bin, sehen Sie wohl?«, versucht Alice zu erklären. »Ich sehe nicht wohl«, sagt die Raupe. Dabei wird sie sich selbst einmal verwandeln, erst in eine Puppe und dann in einen Schmetterling."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was hat die Raupe gesagt?",
+   "frage": "Warum ist die Raupe beleidigt?",
+   "optionen": [
+    {
+     "text": "Sie ist selbst nur drei Zoll groß.",
+     "richtig": true
+    },
+    {
+     "text": "Alice hat den Pilz gegessen."
+    },
+    {
+     "text": "Alice mag kein Blau."
+    }
+   ],
+   "tipps": [
+    "† Alice nannte diese Größe winzig."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was hat die Raupe gesagt?",
+   "frage": "Was macht der Pilz?",
+   "optionen": [
+    {
+     "text": "größer oder kleiner",
+     "richtig": true
+    },
+    {
+     "text": "müde"
+    },
+    {
+     "text": "unsichtbar"
+    }
+   ],
+   "tipps": [
+    "† Es kommt auf die Seite an."
+   ]
+  }
+ ],
+ "aufloesung": "Aber welche Seite war welche? Der Pilz war doch rund! Alice breitete die Arme aus und brach rechts und links ein Stück ab. Sie biss in das rechte. Rums, ihr Kinn stieß an ihren Fuß! So klein war sie geworden. Schnell knabberte sie am linken Stück.",
+ "belohnung": {
+  "ep": 140,
+  "perlen": 14,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Von der Raupe zum Falter",
+  "text": "In der Puppe löst sich der Körper der Raupe zum großen Teil auf und baut sich völlig neu zusammen. Forscher haben entdeckt: Manche Falter erinnern sich trotzdem an Dinge, die sie als Raupe gelernt haben."
+ },
+ "bildLoesung": "buecher/alice/bilder/aw03_01b_von-beiden-seiten.svg"
+}

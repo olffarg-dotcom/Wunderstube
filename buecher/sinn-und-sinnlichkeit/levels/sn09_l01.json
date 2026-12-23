@@ -1,0 +1,46 @@
+{
+ "id": "sn09_l01",
+ "kapitel": 9,
+ "kapitelTitel": "Verstand und Gefühl",
+ "level": 1,
+ "titel": "Mariannes neuer Plan",
+ "buch": "Sinn und Sinnlichkeit (Jane Austen)",
+ "bild": "buecher/sinn-und-sinnlichkeit/bilder/sn09_01_mariannes-neuer-plan.svg",
+ "szene": "Marianne ist gesund und wieder daheim in Barton. Jeden Tag geht sie ein Stück weiter, auf Elinors Arm gestützt. Da liegt der Hügel vor ihnen. „Dort bin ich gestürzt“, sagt sie ruhig. „Dort habe ich ihn zum ersten Mal gesehen.“ Sie weint nicht. „Ich habe viel nachgedacht, Elinor. Ich war ungerecht, zu dir und zu allen. Ab jetzt stehe ich um sechs Uhr auf! Ich lese, ich spiele Klavier, ich gehe spazieren. Sechs Stunden lerne ich jeden Tag!“ Elinor lächelt. Typisch Marianne: gleich ganz viel!",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "abfolge",
+   "aufgabe": "Merke dir Mariannes Tagesplan.",
+   "bewegungen": [
+    "aufstehen",
+    "lesen",
+    "Klavier spielen",
+    "spazieren gehen",
+    "lernen"
+   ],
+   "runden": [
+    3,
+    4,
+    5
+   ],
+   "anzeigeMs": 1600,
+   "tipps": [
+    "† Zuerst muss sie aus dem Bett."
+   ],
+   "wort": "Plan",
+   "notiz": "»Ich vergleiche es mit dem, was es hätte sein sollen; ich vergleiche es mit deinem«, sagt Marianne über ihr Verhalten. Sie misst sich nicht an Willoughby. Sie misst sich an Elinor."
+  }
+ ],
+ "aufloesung": "Nun erzählte Elinor von Willoughbys Besuch in der Sturmnacht. Marianne hielt ihre Hand ganz fest. „Danke“, sagte sie endlich. „Jetzt weiß ich, dass er mich nicht nur angelogen hat. Mehr brauche ich nicht. Glücklich wäre ich mit ihm nie geworden.“ Dann ging sie nach oben und kam gefasst wieder herunter.",
+ "belohnung": {
+  "ep": 260,
+  "perlen": 26,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Gute Vorsätze",
+  "text": "Sechs Stunden am Tag? Das hält kaum jemand durch! Fachleute raten: klein anfangen und immer zur gleichen Zeit. Lieber jeden Tag zehn Minuten Klavier als einmal im Monat fünf Stunden."
+ },
+ "bildLoesung": "buecher/sinn-und-sinnlichkeit/bilder/sn09_01b_frueh-am-morgen.svg"
+}

@@ -1,0 +1,157 @@
+{
+ "id": "sw03_l05",
+ "kapitel": 3,
+ "kapitelTitel": "Macht ist Recht",
+ "level": 5,
+ "titel": "Wetzen, wetzen, wetzen",
+ "buch": "Der Seewolf (Jack London)",
+ "bild": "buecher/seewolf/bilder/sw03_05_wetzen.svg",
+ "szene": "Der Koch hasst mich, seit ich beim Kapitän sitzen durfte. Er wetzt sein Küchenmesser, jeden Tag, und schaut mich dabei an. Ich kann kaum noch schlafen. „Haben Sie Angst?“, fragt Wolf Larsen. „Ja“, sage ich ehrlich. Er hilft mir nicht. Also tausche ich bei Louis fünf Dosen Milch gegen einen alten Dolch. Am nächsten Morgen setzt sich der Koch auf die Türschwelle und wetzt. Da setze ich mich ihm gegenüber und wetze auch! Zwei Stunden lang. Die ganze Mannschaft schaut zu. Mein Herz klopft, aber ich stehe nicht auf.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Wie kommt Humphrey gegen den Koch an?",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Der Koch wetzt jeden Tag sein Messer"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Humphrey gibt zu, dass er Angst hat"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Er tauscht Milch gegen einen Dolch"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Er setzt sich dem Koch gegenüber"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Beide wetzen zwei Stunden lang"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Die Mannschaft schaut zu"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Ohne Dolch kann er nicht mitwetzen."
+   ],
+   "notiz": "Zwei Stunden lang »wetzten, wetzten, wetzten« die beiden. Der Koch gibt auf: »Komm, gib mir die Flosse.« Humphrey staunt über sich selbst. Er weiß nicht, ob er »stolz sein oder mich schämen sollte«."
+  },
+  {
+   "mechanik": "ueberzeugen",
+   "aufgabe": "Bleib ruhig und lass dir keine Angst machen. Wähle, was Humphrey sagt.",
+   "gegenueber": "Der Koch",
+   "anzeige": "Der Koch†",
+   "stufen": [
+    "drohend†",
+    "unsicher†",
+    "gibt auf†"
+   ],
+   "reaktion": "† Er grinst böse und wetzt schneller.",
+   "runden": [
+    {
+     "einwand": "Na, hast du Angst, Hump?",
+     "karten": [
+      {
+       "text": "„Ich bleibe hier sitzen.“",
+       "richtig": true
+      },
+      {
+       "text": "† „Bitte tu mir nichts!“"
+      },
+      {
+       "text": "† „Ich hole den Kapitän!“"
+      }
+     ],
+     "antwort": "† Er hört kurz auf zu wetzen."
+    },
+    {
+     "einwand": "Hör auf damit!",
+     "karten": [
+      {
+       "text": "„Erst hörst du auf.“",
+       "richtig": true
+      },
+      {
+       "text": "† „Entschuldigung, sofort!“"
+      },
+      {
+       "text": "† „Jetzt steche ich zu!“"
+      }
+     ],
+     "antwort": "† Er sieht sich nach den anderen um."
+    },
+    {
+     "einwand": "Komm, gib mir die Hand!",
+     "karten": [
+      {
+       "text": "„Nein, die gebe ich dir nicht.“",
+       "richtig": true
+      },
+      {
+       "text": "† „Ja, wir sind Freunde!“"
+      },
+      {
+       "text": "† „Nur für 185 Dollar!“"
+      }
+     ],
+     "antwort": "† Er steckt das Messer weg."
+    }
+   ],
+   "tipps": [
+    "† Schrei nicht und lauf nicht weg. Aber werde auch nicht sein Freund."
+   ]
+  }
+ ],
+ "aufloesung": "Der Koch legte das Messer hin und streckte mir die Hand entgegen. Ich nahm sie nicht. „Von jetzt an ist Hump der Herr in der Küche“, sagte ein Jäger. So war es auch. Keiner war verletzt. Und ich hatte etwas gelernt: Auch ein Feigling kann standhalten.",
+ "belohnung": {
+  "ep": 200,
+  "perlen": 20,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Mut",
+  "text": "Mut heißt nicht, keine Angst zu haben. Mutig ist, wer Angst hat und trotzdem das Richtige tut. Noch besser ist es, sich Hilfe zu holen. Auf der Ghost gab es leider niemanden, der half."
+ },
+ "bildLoesung": "buecher/seewolf/bilder/sw03_05b_der-koch-gibt-auf.svg"
+}

@@ -1,0 +1,104 @@
+{
+ "id": "aw04_l02",
+ "kapitel": 4,
+ "kapitelTitel": "Teezeit und Krocket",
+ "level": 2,
+ "titel": "Immer sechs Uhr",
+ "buch": "Alice im Wunderland (Lewis Carroll)",
+ "bild": "buecher/alice/bilder/aw04_02_immer-sechs-uhr.svg",
+ "szene": "„Früher war die Zeit meine Freundin“, erzählt der Hutmacher. „Dann habe ich bei der Königin gesungen. Sie rief: Er schlägt ja die Zeit tot! Seitdem ist die Zeit böse auf mich. Es ist immer sechs Uhr, immer Teezeit! Wir können nie abwaschen. Darum rutschen wir weiter.“ Und schon rückt er einen Platz auf, zum sauberen Gedeck. Das Murmeltier rückt auf den Platz vom Hutmacher. Der Hase nimmt den Platz vom Murmeltier. Alice bekommt den Platz vom Hasen. Dort ist gerade die Milch umgekippt! Nur einer hat etwas vom Rutschen: der Hutmacher.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Wer sitzt nach dem Rutschen wo, und wie sieht es dort aus?",
+   "tafeln": [
+    {
+     "id": "t1",
+     "name": "Hutmacher"
+    },
+    {
+     "id": "t2",
+     "name": "Faselhase"
+    },
+    {
+     "id": "t3",
+     "name": "Alice"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Sitzt am neuen Platz",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Hat eine saubere Tasse",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Sitzt am alten Platz vom Murmeltier",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Hat Milch verschüttet",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Sitzt am alten Platz vom Hasen",
+     "passt": [
+      {
+       "tafel": "t3",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Sitzt vor einer Pfütze aus Milch",
+     "passt": [
+      {
+       "tafel": "t3",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Jeder nimmt den Platz von dem, der vor ihm gerutscht ist."
+   ],
+   "notiz": "»Es ist die dümmste Teegesellschaft, in der ich in meinem ganzen Leben war!«, sagt Alice. Dann findet sie eine Tür in einem Baum. Diesmal nimmt sie zuerst den Schlüssel und kommt endlich in den schönen Garten."
+  }
+ ],
+ "aufloesung": "Das Murmeltier erzählte von drei Schwestern, die in einem Brunnen aus Sirup wohnten. Sie zeichneten alles, was mit M anfängt. „Warum mit M?“, fragte Alice. „Warum nicht?“, sagte der Hase. Das war Alice zu dumm. Sie stand auf und ging. Als sie sich umsah, versuchten die beiden gerade, das Murmeltier in die Teekanne zu stecken.",
+ "belohnung": {
+  "ep": 160,
+  "perlen": 16,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Verrückte Hutmacher",
+  "text": "Hutmacher arbeiteten früher mit Quecksilber, um Filz herzustellen. Das Metall ist giftig. Viele zitterten davon und wurden verwirrt. In England sagte man deshalb: „verrückt wie ein Hutmacher“. Ob der Spruch wirklich daher kommt, ist umstritten."
+ },
+ "bildLoesung": "buecher/alice/bilder/aw04_02b_in-die-teekanne.svg"
+}

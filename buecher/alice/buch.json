@@ -1,0 +1,48 @@
+{
+  "id": "alice",
+  "gratisKapitel": [
+    1
+  ],
+  "levelQuelle": "buecher/alice/levels",
+  "bilderOrdner": "buecher/alice/bilder",
+  "weltkarte": false,
+  "kurztitel": "Alice im Wunderland",
+  "titel": "Alice im Wunderland",
+  "untertitel": "nach Lewis Carroll",
+  "uebersetzung": "Übersetzung von Antonie Zimmermann",
+  "autor": "Lewis Carroll",
+  "autorId": "carroll",
+  "jahr": "1865",
+  "raenge": [
+    [
+      0,
+      "Träumer",
+      "💤"
+    ],
+    [
+      1000,
+      "Kaninchenjäger",
+      "🐇"
+    ],
+    [
+      2500,
+      "Teegast",
+      "🫖"
+    ],
+    [
+      4500,
+      "Kartenbezwinger",
+      "🃏"
+    ]
+  ],
+  "quelleText": "„Alice’s Abenteuer im Wunderland“ (Alice’s Adventures in Wonderland, 1865) von Lewis Carroll, aus dem Englischen von Antonie Zimmermann, 1869.",
+  "quellen": [
+    {
+      "titel": "Alice’s Adventures in Wonderland (1865)",
+      "url": "https://www.gutenberg.org/ebooks/11"
+    }
+  ],
+  "klappentext": "Ein weißes Kaninchen mit Taschenuhr? Alice läuft hinterher und fällt in eine Welt, in der nichts normal ist. Ein Fläschchen macht klein, ein Kuchen macht groß, eine Katze verschwindet bis auf ihr Grinsen. Und wer hat die Kuchen der Königin gestohlen?",
+  "genre": "Märchen · Unsinn",
+  "ausgabe": "Übersetzung Antonie Zimmermann, 1869"
+}

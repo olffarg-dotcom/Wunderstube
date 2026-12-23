@@ -1,0 +1,85 @@
+{
+ "id": "aw05_l02",
+ "kapitel": 5,
+ "kapitelTitel": "Schule unter Wasser",
+ "level": 2,
+ "titel": "Die Falsche Schildkröte",
+ "buch": "Alice im Wunderland (Lewis Carroll)",
+ "bild": "buecher/alice/bilder/aw05_02_die-falsche-schildkroete.svg",
+ "szene": "„Kennst du schon die Falsche Schildkröte?“, fragt die Königin und bringt Alice zu einem schlafenden Greif. „Auf, du Faulpelz!“ Der Greif reibt sich die Augen. „Lustig, die Königin“, sagt er. „Alles Einbildung! In Wirklichkeit wird hier niemand geköpft.“ Er führt Alice zum Strand. Auf einem Felsen sitzt die Falsche Schildkröte und schluchzt. „Früher war ich eine echte Schildkröte“, seufzt sie. Dann schweigt sie sehr lange. Alice wartet geduldig. „Im Meer gingen wir zur Schule. Die Lehrerin hieß Mamsell Schaltier.“ „Warum denn das?“ „Weil sie schalt, hier und da!“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was erfährt Alice am Strand?",
+   "frage": "Was verrät der Greif über die Königin?",
+   "optionen": [
+    {
+     "text": "Niemand wird wirklich geköpft.",
+     "richtig": true
+    },
+    {
+     "text": "Sie ist seine Schwester."
+    },
+    {
+     "text": "Sie kann nicht schwimmen."
+    }
+   ],
+   "tipps": [
+    "† Er findet sie lustig."
+   ],
+   "notiz": "»Ich begreife nicht, wie sie je fertig werden kann, wenn sie nicht anfängt«, denkt Alice, während alle schweigen. Der Greif aber weiß: »Es ist alles ihre Einbildung, das; sie hat keinen Kummer nicht.«"
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was erfährt Alice am Strand?",
+   "frage": "Was war die Falsche Schildkröte früher?",
+   "optionen": [
+    {
+     "text": "eine echte Schildkröte",
+     "richtig": true
+    },
+    {
+     "text": "ein Greif"
+    },
+    {
+     "text": "eine Lehrerin"
+    }
+   ],
+   "tipps": [
+    "† Darüber weint sie."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was erfährt Alice am Strand?",
+   "frage": "Warum hieß die Lehrerin Schaltier?",
+   "optionen": [
+    {
+     "text": "Sie schalt so viel.",
+     "richtig": true
+    },
+    {
+     "text": "Sie aß gern Muscheln."
+    },
+    {
+     "text": "Sie hatte keine Schale."
+    }
+   ],
+   "tipps": [
+    "† Schelten heißt schimpfen."
+   ]
+  }
+ ],
+ "aufloesung": "„So eine dumme Frage!“, sagte der Greif. Beide sahen Alice schweigend an, und sie wurde ganz rot. Dabei wollte sie nur höflich sein. „Weiter, altes Haus!“, sagte der Greif zur Schildkröte. „Sonst sitzen wir morgen noch hier.“ Da wischte sie sich die Tränen ab und erzählte von ihren Schulfächern.",
+ "belohnung": {
+  "ep": 180,
+  "perlen": 18,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Falsche Schildkrötensuppe",
+  "text": "Echte Schildkrötensuppe war in England sehr teuer. Darum kochte man eine billige Suppe aus Kalbskopf und nannte sie Mock Turtle, falsche Schildkröte. Carroll erfand das passende Tier dazu: Schildkröte mit Kalbskopf."
+ },
+ "bildLoesung": "buecher/alice/bilder/aw05_02b_weiter-altes-haus.svg"
+}

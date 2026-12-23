@@ -1,0 +1,92 @@
+{
+ "id": "hb02_l02",
+ "kapitel": 2,
+ "kapitelTitel": "Zwei verschwundene Stiefel",
+ "level": 2,
+ "titel": "Der Mann mit dem Bart",
+ "buch": "Der Hund der Baskervilles (Arthur Conan Doyle)",
+ "bild": "buecher/hund-der-baskervilles/bilder/hb02_02_der-mann-mit-dem-bart.svg",
+ "szene": "Kaum sind Sir Henry und Mortimer aus der Tür, springt Holmes auf. „Hut und Schuhe, Watson! Schnell!“ Wir folgen den beiden durch die volle Straße, immer hundert Schritte hinter ihnen. Sie bleiben vor einem Schaufenster stehen. Da sehe ich eine Kutsche, die ganz langsam mitfährt und auch anhält. „Das ist unser Mann!“, ruft Holmes. Hinter dem Fenster der Kutsche sehe ich einen dicken schwarzen Bart und zwei stechende Augen. Der Mann bemerkt uns. Er schreit dem Kutscher etwas zu, und schon rasen sie davon!",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Was passiert nacheinander auf der Straße?",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Die Besucher gehen aus der Tür"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Holmes zieht schnell Schuhe an"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Sie folgen den beiden heimlich"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Eine Kutsche fährt langsam mit"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Watson sieht einen schwarzen Bart"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Die Kutsche rast davon"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Erst wird leise verfolgt, dann wird es schnell."
+   ],
+   "notiz": "»War je so viel Pech und so viel Ungeschick beisammen?«, schimpft Holmes. Er ärgert sich über sich selbst: Er hätte langsam weitergehen sollen, dann hätte der Mann nichts gemerkt. Auch große Detektive machen Fehler."
+  }
+ ],
+ "aufloesung": "Holmes rannte der Kutsche nach, mitten durch den Verkehr. Vergeblich! Keuchend kam er zurück. „So ein Pech! Und so dumm von mir! Schreiben Sie das ruhig auf, Watson.“ „Haben Sie sein Gesicht gesehen?“ „Nur den Bart“, sagte ich. „Der ist bestimmt falsch. Aber ich habe die Nummer der Kutsche: 2704.“",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 12,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Taxis mit Pferd",
+  "text": "In London fuhren damals Tausende kleiner Mietkutschen. Bei einer Sorte saß der Kutscher hinten oben. Durch eine Klappe im Dach konnte man ihm zurufen, wohin er fahren soll. Jede Kutsche hatte eine Nummer."
+ },
+ "bildLoesung": "buecher/hund-der-baskervilles/bilder/hb02_02b_holmes-rennt.svg"
+}

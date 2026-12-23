@@ -88,6 +88,66 @@ window.AUTOREN = {
       '„Robinson Crusoe“ erschien 1719, als er schon fast 60 war. Sein Name stand nicht auf dem Buch: Dort hieß es, Robinson habe alles selbst geschrieben. Es wurde sofort ein Erfolg.'
     ]
   },
+  doyle: {
+    name: 'Arthur Conan Doyle', leben: '1859 in Edinburgh – 1930 in Crowborough',
+    punkte: [
+      'Er war Arzt. Weil in seine Praxis nur wenige Kranke kamen, schrieb er in den langen Pausen Geschichten.',
+      'Das Vorbild für Sherlock Holmes war sein Lehrer Joseph Bell. Der erkannte an Kleinigkeiten, woher ein Mensch kam und was er arbeitete.',
+      'Die erste Geschichte mit Holmes erschien 1887. Doyle bekam dafür 25 Pfund.',
+      '1893 ließ er Holmes sterben, weil er lieber andere Bücher schreiben wollte. Die Leser waren so traurig und wütend, dass er ihn zurückholte.',
+      'Insgesamt gibt es vier Romane und 56 kurze Geschichten mit Sherlock Holmes.'
+    ]
+  },
+  london: {
+    name: 'Jack London', leben: '1876 in San Francisco – 1916 in Glen Ellen (Kalifornien)',
+    punkte: [
+      'Er wuchs arm auf und musste schon als Junge in einer Fabrik arbeiten.',
+      'Mit 17 fuhr er als Matrose auf einem Robbenschoner bis vor Japan. Daraus wurde später „Der Seewolf“.',
+      '1897 suchte er in Kanada nach Gold. Gold fand er kaum, aber viele Geschichten.',
+      'Lange schickten ihm die Zeitungen seine Texte zurück. Berühmt wurde er 1903 mit „Ruf der Wildnis“.',
+      'Er ließ sich ein eigenes Segelschiff bauen, die Snark, und fuhr damit durch die Südsee.'
+    ]
+  },
+  carroll: {
+    name: 'Lewis Carroll', leben: '1832 in Daresbury (England) – 1898 in Guildford',
+    punkte: [
+      'Er hieß eigentlich Charles Lutwidge Dodgson und unterrichtete in Oxford Mathematik.',
+      'Die Geschichte von Alice erfand er 1862 auf einer Bootsfahrt für drei Schwestern. Eine von ihnen hieß Alice.',
+      '„Alice im Wunderland“ erschien 1865. Sechs Jahre später folgte „Alice hinter den Spiegeln“.',
+      'Er war einer der besten Fotografen seiner Zeit.',
+      'Er liebte Rätsel und erfand selbst viele, auch Wortspiele, bei denen man Buchstabe für Buchstabe ein Wort in ein anderes verwandelt.'
+    ]
+  },
+  ebronte: {
+    name: 'Emily Brontë', leben: '1818 in Thornton (England) – 1848 in Haworth',
+    punkte: [
+      'Sie wuchs in einem Pfarrhaus am Rand des Hochmoors auf und war am liebsten draußen.',
+      'Mit ihren Geschwistern Charlotte, Anne und Branwell erfand sie als Kind ganze Länder mit eigenen Helden.',
+      '„Wuthering Heights“ (Sturmhöhe) erschien 1847 unter dem Männernamen Ellis Bell. Es ist ihr einziger Roman.',
+      'Ihre Schwester Charlotte schrieb „Jane Eyre“.',
+      'Sie schrieb auch Gedichte. Heute zählen sie zu den schönsten in englischer Sprache.'
+    ]
+  },
+  stoker: {
+    name: 'Bram Stoker', leben: '1847 in Clontarf bei Dublin – 1912 in London',
+    punkte: [
+      'Als kleines Kind war er lange krank und lag viel im Bett. Seine Mutter kannte viele unheimliche Geschichten aus Irland.',
+      'Er leitete viele Jahre lang das Lyceum-Theater in London für den berühmten Schauspieler Henry Irving.',
+      '„Dracula“ erschien 1897. In Transsilvanien war er nie, er las darüber in Büchern.',
+      'Ferien in der Hafenstadt Whitby brachten ihn auf die Idee mit dem gestrandeten Schiff.',
+      'Weltberühmt wurde sein Graf erst nach seinem Tod, durch Theater und Kino.'
+    ]
+  },
+  mshelley: {
+    name: 'Mary Shelley', leben: '1797 in London – 1851 in London',
+    punkte: [
+      'Ihre Mutter Mary Wollstonecraft schrieb eines der ersten Bücher über die Rechte der Frauen.',
+      '1816 war sie mit Freunden am Genfer See. Es regnete wochenlang, und alle dachten sich Gruselgeschichten aus. Mary war achtzehn.',
+      'So entstand „Frankenstein“. Das Buch erschien 1818, zuerst ohne ihren Namen.',
+      '1831 überarbeitete sie es noch einmal. Diese Fassung ist die Grundlage für das Spiel.',
+      'Viele nennen sie die Mutter der Science-Fiction.'
+    ]
+  },
   lasswitz: {
     name: 'Kurd Laßwitz', leben: '1848 in Breslau – 1910 in Gotha',
     punkte: [

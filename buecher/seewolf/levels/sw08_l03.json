@@ -1,0 +1,107 @@
+{
+ "id": "sw08_l03",
+ "kapitel": 8,
+ "kapitelTitel": "Tod Larsen",
+ "level": 3,
+ "titel": "Hinein in den Nebel",
+ "buch": "Der Seewolf (Jack London)",
+ "bild": "buecher/seewolf/bilder/sw08_03_hinein-in-den-nebel.svg",
+ "szene": "Schwarzer Rauch! Die Macedonia kommt mit voller Kraft auf uns zu. Tod Larsen will seine Leute zurück. Ein Dampfer ist schneller als ein Segelschiff. Unsere einzige Rettung ist die Nebelbank dort vorn. Wer ist zuerst da? Wolf Larsen steuert und beobachtet jede Welle und jeden Windhauch. Eine Kanone donnert! Ein Loch klafft in unserem Segel. Noch eine halbe Meile. Ein zweites Loch! Dann wird es plötzlich grau und feucht um uns. Der Nebel hat uns verschluckt. „Kein lautes Wort!“, flüstert Wolf Larsen. Wir wenden, ganz leise, und schleichen davon.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Steuere die Ghost in den Nebel, wende dort und entwische dem Dampfer.",
+   "breite": 7,
+   "hoehe": 10,
+   "wegpunkte": [
+    {
+     "x": 6,
+     "y": 9,
+     "name": "Letztes Boot†"
+    },
+    {
+     "x": 5,
+     "y": 7,
+     "name": "Freies Meer"
+    },
+    {
+     "x": 3,
+     "y": 6,
+     "name": "Rand des Nebels"
+    },
+    {
+     "x": 1,
+     "y": 4,
+     "name": "Mitten im Nebel"
+    },
+    {
+     "x": 1,
+     "y": 2,
+     "name": "Wende"
+    },
+    {
+     "x": 5,
+     "y": 0,
+     "name": "Offene See"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 4,
+     "y": 3,
+     "kurz": "M",
+     "name": "Macedonia"
+    },
+    {
+     "x": 5,
+     "y": 3,
+     "kurz": "M",
+     "name": "Macedonia"
+    },
+    {
+     "x": 4,
+     "y": 4,
+     "kurz": "M",
+     "name": "Macedonia"
+    },
+    {
+     "x": 2,
+     "y": 8,
+     "kurz": "Z",
+     "name": "Zweiter Kanonenschuss†"
+    },
+    {
+     "x": 3,
+     "y": 8,
+     "kurz": "Z",
+     "name": "Zweiter Kanonenschuss†"
+    },
+    {
+     "x": 2,
+     "y": 7,
+     "kurz": "Z",
+     "name": "Zweiter Kanonenschuss†"
+    }
+   ],
+   "zuglimitPuffer": 3,
+   "rasterHinweis": "† Lage frei gezeichnet",
+   "tipps": [
+    "† Fahr von unten nach oben. An der Macedonia geht es links vorbei."
+   ],
+   "minZuege": 18,
+   "notiz": "Humphrey staunt, wie plötzlich alles verschwindet: »Eben noch waren wir in dem klaren Sonnenschein«, und nun hüllt sie der Nebel »mit dichten, feuchten Schleiern« ein. Befehle werden nur noch von Mann zu Mann geflüstert."
+  }
+ ],
+ "aufloesung": "Kurz kamen wir auf der anderen Seite in die Sonne. Das Meer war leer! Der Dampfer suchte uns irgendwo im Nebel. Schnell tauchten wir wieder ein. „Fünfhundert Dollar gäbe ich, um meinen Bruder jetzt fluchen zu hören“, lachte Wolf Larsen. So gut gelaunt hatte ich ihn selten gesehen.",
+ "belohnung": {
+  "ep": 240,
+  "perlen": 24,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Dampf gegen Segel",
+  "text": "Ein Segelschiff braucht Wind, ein Dampfer nur Kohle. Darum verdrängten die Dampfer im 19. Jahrhundert nach und nach die Segler. Bei gutem Wind konnte ein schneller Schoner aber noch lange mithalten."
+ },
+ "bildLoesung": "buecher/seewolf/bilder/sw08_03b_ganz-leise.svg"
+}

@@ -1,0 +1,100 @@
+{
+ "id": "wh05_l02",
+ "kapitel": 5,
+ "kapitelTitel": "Die Rückkehr",
+ "level": 2,
+ "titel": "Isabella ist verliebt",
+ "buch": "Sturmhöhe (Emily Brontë)",
+ "bild": "buecher/sturmhoehe/bilder/wh05_02_isabella-ist-verliebt.svg",
+ "szene": "Heathcliff wohnt jetzt wieder in Wuthering Heights, bei Hindley! Er besucht uns oft. Da passiert etwas Dummes: Isabella, Edgars Schwester, verliebt sich in ihn. „Du kennst ihn nicht“, warnt Cathy. „Er ist wie eine wilde Gegend voller Dornen und Felsen. Eher setze ich unseren kleinen Kanarienvogel im Winter in den Park, als dass ich dir rate, ihn zu lieben!“ „Du gönnst ihn mir nur nicht!“, ruft Isabella. Ich sehe, wie Heathcliff sie anschaut. Nicht verliebt. Eher wie ein seltsames Tier. Und er fragt: „Erbt sie eigentlich das Geld ihres Bruders?“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Wie sieht Isabella Heathcliff, und wie ist er wirklich?",
+   "tafeln": [
+    {
+     "id": "t1",
+     "name": "Isabella träumt"
+    },
+    {
+     "id": "t2",
+     "name": "Cathy und Nelly wissen"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Er ist ein edler Held",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Er liebt sie heimlich",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Cathy ist nur neidisch",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Er ist wild wie Dornen und Felsen",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Er denkt an ihr Geld",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Er liebt nur Cathy",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Isabella träumt. Cathy und Nelly schauen genau hin."
+   ],
+   "notiz": "»eine wüste Wildnis« nennt ihn Cathy im Buch. Sie kennt ihn besser als alle anderen, und sie lügt nicht. Trotzdem glaubt Isabella ihr kein Wort. Wer verliebt ist, hört Warnungen oft nicht."
+  }
+ ],
+ "aufloesung": "Cathy erzählte Heathcliff alles, direkt vor Isabella. Die wurde feuerrot und lief hinaus. „Ich mag Isabella zu gern, um sie dir zu überlassen“, sagte Cathy. „Ich mag sie zu wenig, um sie zu wollen“, sagte er. Aber als er sich allein glaubte, lächelte er in sich hinein. Dieses Lächeln machte mir Angst.",
+ "belohnung": {
+  "ep": 180,
+  "perlen": 18,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Kanarienvögel",
+  "text": "Kanarienvögel stammen von den Kanarischen Inseln, wo es immer mild ist. Seit Jahrhunderten hält man sie wegen ihres Gesangs. Einen englischen Winter im Freien würden sie nicht überleben. Genau das meint Cathy."
+ },
+ "bildLoesung": "buecher/sturmhoehe/bilder/wh05_02b_isabella-laeuft-hinaus.svg"
+}

@@ -1,0 +1,48 @@
+{
+  "id": "hund-der-baskervilles",
+  "gratisKapitel": [
+    1
+  ],
+  "levelQuelle": "buecher/hund-der-baskervilles/levels",
+  "bilderOrdner": "buecher/hund-der-baskervilles/bilder",
+  "weltkarte": false,
+  "kurztitel": "Der Hund der Baskervilles",
+  "titel": "Der Hund der Baskervilles",
+  "untertitel": "nach Arthur Conan Doyle",
+  "uebersetzung": "Aus dem englischen Original",
+  "autor": "Arthur Conan Doyle",
+  "autorId": "doyle",
+  "jahr": "1902",
+  "raenge": [
+    [
+      0,
+      "Moorgänger",
+      "🥾"
+    ],
+    [
+      1000,
+      "Fährtenleser",
+      "🐾"
+    ],
+    [
+      3000,
+      "Nebeldetektiv",
+      "🌫️"
+    ],
+    [
+      6000,
+      "Bezwinger des Hundes",
+      "🐕"
+    ]
+  ],
+  "quelleText": "„The Hound of the Baskervilles“ (1902) von Arthur Conan Doyle. Spielfassung und Zitate sind für die Wunderstube direkt aus dem Englischen übertragen.",
+  "quellen": [
+    {
+      "titel": "The Hound of the Baskervilles (1902)",
+      "url": "https://www.gutenberg.org/ebooks/2852"
+    }
+  ],
+  "klappentext": "Ein alter Fluch, ein einsames Haus im Moor und die Spuren eines riesigen Hundes. Gibt es das Ungeheuer wirklich? Doktor Watson soll den jungen Erben beschützen, ganz ohne Holmes. Aber im Moor ist er nicht allein. Traust du dich mit ihm in den Nebel?",
+  "genre": "Krimi · Grusel",
+  "ausgabe": "Direkt aus dem Englischen"
+}

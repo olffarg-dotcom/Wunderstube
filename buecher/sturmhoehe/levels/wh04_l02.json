@@ -1,0 +1,100 @@
+{
+ "id": "wh04_l02",
+ "kapitel": 4,
+ "kapitelTitel": "Edgar oder Heathcliff",
+ "level": 2,
+ "titel": "Cathys Geheimnis",
+ "buch": "Sturmhöhe (Emily Brontë)",
+ "bild": "buecher/sturmhoehe/bilder/wh04_02_cathys-geheimnis.svg",
+ "szene": "Am Abend wiege ich Hareton in der Küche. Cathy kommt herein. „Nelly, bist du allein? Ich habe Edgar versprochen, ihn zu heiraten. War das richtig?“ „Warum willst du ihn denn?“, frage ich. „Weil er hübsch ist und reich und fröhlich.“ Sie legt die Hand aufs Herz. „Aber hier drin fühlt es sich falsch an. Meine Liebe zu Edgar ist wie das Laub im Wald. Der Winter verändert sie. Meine Liebe zu Heathcliff ist wie die Felsen darunter. Die bleiben immer. Er ist mehr ich als ich selbst!“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Was sagt Cathy über Edgar, was über Heathcliff?",
+   "tafeln": [
+    {
+     "id": "t1",
+     "name": "Edgar"
+    },
+    {
+     "id": "t2",
+     "name": "Heathcliff"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Ist hübsch und reich",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Ist wie Laub im Wald",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Sie hat ihm Ja gesagt",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Ist wie Felsen",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Ist mehr ich als ich selbst",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Gehört zu ihr",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Das eine vergeht im Winter, das andere bleibt immer."
+   ],
+   "notiz": "»Nelly – ich bin Heathcliff!« Das ist der berühmteste Satz des Buches. Cathy meint: Ohne ihn wäre sie nicht mehr sie selbst. Trotzdem will sie den anderen heiraten. Nelly findet das unvernünftig und sagt es auch."
+  }
+ ],
+ "aufloesung": "„Du kannst nicht beide haben“, sagte ich. „Wenn du Edgar heiratest, verliert Heathcliff alles: seine Freundin, seine Liebe.“ „Niemals trenne ich mich von ihm!“, rief Cathy. „Ich bin doch Heathcliff!“ Da knarrte etwas hinter der Bank. Ich drehte mich um und erschrak. Sie hatte mich gefragt, ob ich allein bin. Ich war es nicht.",
+ "belohnung": {
+  "ep": 160,
+  "perlen": 16,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Laub und Fels",
+  "text": "Im Herbst ziehen viele Bäume die grüne Farbe aus den Blättern zurück und werfen sie ab. Fels verändert sich auch, aber so langsam, dass ein Mensch es kaum bemerkt. Cathy hat den Vergleich gut gewählt."
+ },
+ "bildLoesung": "buecher/sturmhoehe/bilder/wh04_02b_laub-und-felsen.svg"
+}

@@ -1,0 +1,85 @@
+{
+ "id": "aw01_l03",
+ "kapitel": 1,
+ "kapitelTitel": "Hinunter in den Kaninchenbau",
+ "level": 3,
+ "titel": "Lebt wohl, Füße!",
+ "buch": "Alice im Wunderland (Lewis Carroll)",
+ "bild": "buecher/alice/bilder/aw01_03_lebt-wohl-fuesse.svg",
+ "szene": "Nach dem Kuchen wächst Alice und wächst! Ihre Füße sind so weit weg, dass sie sie kaum noch sieht. „Lebt wohl, Füße! Wer zieht euch jetzt Schuhe an?“, ruft sie. „Ich schicke euch jedes Jahr zu Weihnachten neue Stiefel!“ Bums, da stößt ihr Kopf an die Decke. Sie nimmt den Schlüssel. Aber nun passt sie erst recht nicht durch die kleine Tür. Sie weint so große Tränen, dass ein Teich entsteht. Das weiße Kaninchen trippelt vorbei. Es erschrickt und lässt seine Handschuhe und seinen Fächer fallen.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was ist mit Alice los?",
+   "frage": "Was hat Alice so groß gemacht?",
+   "optionen": [
+    {
+     "text": "der Kuchen",
+     "richtig": true
+    },
+    {
+     "text": "der Schlüssel"
+    },
+    {
+     "text": "das Fläschchen"
+    }
+   ],
+   "tipps": [
+    "† Vom Trinken wurde sie klein."
+   ],
+   "notiz": "»Verquerer und verquerer!« ruft Alice. Vor lauter Staunen vergisst sie, wie man richtig spricht. Auf das Paket für ihre Füße will sie schreiben: »An Alices rechten Fuß, Wohlgeboren«."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was ist mit Alice los?",
+   "frage": "Was will sie ihren Füßen schenken?",
+   "optionen": [
+    {
+     "text": "neue Stiefel",
+     "richtig": true
+    },
+    {
+     "text": "einen Teppich"
+    },
+    {
+     "text": "Rosinen"
+    }
+   ],
+   "tipps": [
+    "† Sie sollen zu Weihnachten ankommen."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was ist mit Alice los?",
+   "frage": "Was lässt das Kaninchen fallen?",
+   "optionen": [
+    {
+     "text": "Handschuhe und Fächer",
+     "richtig": true
+    },
+    {
+     "text": "seine Uhr"
+    },
+    {
+     "text": "einen Kuchen"
+    }
+   ],
+   "tipps": [
+    "† Eines davon zieht man an."
+   ]
+  }
+ ],
+ "aufloesung": "„Gestern war noch alles normal“, sagte Alice. „Bin ich heute Nacht vertauscht worden? Aber wer bin ich dann?“ Sie wedelte sich mit dem Fächer Luft zu und merkte nicht, was geschah. Plötzlich passte ihr der winzige Handschuh des Kaninchens. Der Fächer machte sie klein! Schnell warf sie ihn weg. Beinahe wäre sie ganz verschwunden.",
+ "belohnung": {
+  "ep": 100,
+  "perlen": 10,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Wie schnell wächst du?",
+  "text": "Kinder wachsen etwa fünf bis sechs Zentimeter im Jahr. Am schnellsten wachsen Babys. In der Pubertät gibt es noch einmal einen großen Schub. Abends bist du übrigens ein bisschen kleiner als morgens."
+ },
+ "bildLoesung": "buecher/alice/bilder/aw01_03b_der-handschuh-passt.svg"
+}

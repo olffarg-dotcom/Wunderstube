@@ -1,0 +1,104 @@
+{
+ "id": "dr07_l03",
+ "kapitel": 7,
+ "kapitelTitel": "Das Haus nebenan",
+ "level": 3,
+ "titel": "Die Spur der Kisten",
+ "buch": "Dracula (Bram Stoker)",
+ "bild": "buecher/dracula/bilder/dr07_03_die-spur-der-kisten.svg",
+ "szene": "Jonathans Tagebuch. Ich frage mich durch ganz London. Zuerst finde ich den Fuhrmann Smollet. Er hat ein dickes Notizbuch mit Eselsohren. „Sechs Kisten brachte ich nach Mile End, sechs nach Bermondsey“, liest er vor. Ein anderer, Bloxam, erinnert sich auch: „Neun Kisten! In ein staubiges altes Haus am Piccadilly, neben einer Kirche. Und so ein alter Herr half mir tragen. Der war stark! Der hob die Kisten wie ein Pfund Tee!“ Ich rechne im Kopf. Sechs und sechs und neun …",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Wohin kamen die Kisten? Ordne zu.",
+   "tafeln": [
+    {
+     "id": "t1",
+     "name": "Mile End und Bermondsey"
+    },
+    {
+     "id": "t2",
+     "name": "Piccadilly"
+    },
+    {
+     "id": "t3",
+     "name": "Carfax"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Je sechs Kisten",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Der Fuhrmann Smollet",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Neun Kisten",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Der Fuhrmann Bloxam",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Ein altes Haus neben der Kirche",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Neunundzwanzig Kisten",
+     "passt": [
+      {
+       "tafel": "t3",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Sechs und sechs und neun sind einundzwanzig. Genau so viele fehlen in Carfax!"
+   ],
+   "notiz": "Der Fuhrmann staunt über den starken alten Herrn: »Der stärkste Kerl, der mir je begegnet ist«. Der Graf hat keine Diener. Er macht alles selbst, wie damals im Schloss."
+  }
+ ],
+ "aufloesung": "Einundzwanzig! Das waren alle. Ich fuhr sofort zum Piccadilly und sah das Haus: schmutzige Fenster, abgeblätterte Farbe, mittendrin im feinsten London. Abends erzählte ich es den Freunden. Nur Mina erzählte ich nichts. „Wir haben eine Abmachung“, dachte ich. Sie war so blass und so müde. Ich glaubte, das käme von der Aufregung.",
+ "belohnung": {
+  "ep": 220,
+  "perlen": 22,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Rechnen wie Jonathan",
+  "text": "Er weiß: Es waren fünfzig Kisten. Neunundzwanzig sind da. Fünfzig minus neunundzwanzig ergibt einundzwanzig. Dann sucht er, bis sechs plus sechs plus neun genau stimmt. So prüft man, ob nichts fehlt."
+ },
+ "bildLoesung": "buecher/dracula/bilder/dr07_03b_das-staubige-haus.svg"
+}

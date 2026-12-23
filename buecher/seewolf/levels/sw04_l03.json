@@ -1,0 +1,92 @@
+{
+ "id": "sw04_l03",
+ "kapitel": 4,
+ "kapitelTitel": "Zwei Brüder",
+ "level": 3,
+ "titel": "Johnson sagt, was er denkt",
+ "buch": "Der Seewolf (Jack London)",
+ "bild": "buecher/seewolf/bilder/sw04_03_johnson-sagt-was-er-denkt.svg",
+ "szene": "Der Koch hat gepetzt! Johnson hat sich eine Regenjacke aus der Schiffskiste gekauft. Sie taugt nichts, und das hat er laut gesagt. Jetzt muss er in die Kajüte. „Yonson“, sagt Wolf Larsen. „Ich heiße Johnson, Käptn.“ „Du bist nicht zufrieden mit der Jacke?“ „Nein. Sie taugt nichts.“ „Weißt du, was jetzt passiert?“ „Ja, Käptn.“ Johnson zittert nicht. „Was halten Sie von ihm, Hump?“, fragt der Kapitän. „Er ist ein besserer Mensch als Sie“, sage ich. Da springt Wolf Larsen auf. Er und Johansen schlagen Johnson zusammen. Ich darf nicht hinaus.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Wie kam es dazu?",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Johnson kauft eine schlechte Jacke"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Er sagt laut, dass sie nichts taugt"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Der Koch verpetzt ihn"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Er muss in die Kajüte kommen"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Er nennt seinen richtigen Namen"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Humphrey stellt sich auf seine Seite"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Der Koch kann erst petzen, wenn Johnson geschimpft hat."
+   ],
+   "notiz": "»Ich sage, was ich denke, Käptn«, antwortet Johnson. Und Humphrey sagt: »Ich finde, er ist ein besserer Mensch als Sie«. Nach diesem Tag hat Wolf Larsen zwei Feinde an Bord, die ihm nie verzeihen."
+  }
+ ],
+ "aufloesung": "Sie waren zu zweit, und er war allein. Trotzdem nahm er kein Wort zurück. Draußen nahm ihn George Leach in den Arm und verband ihn. Dann stellte sich der Junge vor alle hin und rief dem Kapitän ins Gesicht, was die anderen nur dachten: „Feigling!“ Keiner sonst hatte sich das je getraut.",
+ "belohnung": {
+  "ep": 160,
+  "perlen": 16,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Ölzeug",
+  "text": "Seeleute trugen bei Regen Jacken aus Stoff, der mit Öl getränkt war. So lief das Wasser ab. War das Ölzeug schlecht, wurde man bis auf die Haut nass. Auf See konnte das krank machen. Johnson hatte also allen Grund zur Klage."
+ },
+ "bildLoesung": "buecher/seewolf/bilder/sw04_03b_leach-hilft.svg"
+}

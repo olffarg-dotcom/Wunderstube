@@ -1,0 +1,73 @@
+{
+ "id": "sw07_l02",
+ "kapitel": 7,
+ "kapitelTitel": "Fünf Schiffbrüchige",
+ "level": 2,
+ "titel": "Eine Frau im Boot",
+ "buch": "Der Seewolf (Jack London)",
+ "bild": "buecher/seewolf/bilder/sw07_02_eine-frau-im-boot.svg",
+ "szene": "Das fremde Boot kommt näher. Vier Männer sitzen darin. Die fünfte Person ist in einen langen Mantel gewickelt. „Ich will nie wieder eine Robbe schießen, wenn das nicht eine Frau ist!“, sagt Smoke. Er hat recht. Unter ihrem Regenhut quillt hellbraunes Haar hervor. Ihr Gesicht ist von Sonne und Salz ganz rot, aber ihre braunen Augen leuchten. Ihr Dampfer ist gesunken. Vier Tage sind sie im Boot getrieben. Ich helfe ihr an Bord. Sie lächelt mich an. So ein freundliches Lächeln habe ich seit Monaten nicht gesehen.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Schau dir das Boot der Schiffbrüchigen an. Finde fünf Dinge.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "Regenhut",
+     "x": 26,
+     "y": 24,
+     "r": 11
+    },
+    {
+     "id": "z2",
+     "name": "Langer Mantel",
+     "x": 72,
+     "y": 30,
+     "r": 11
+    },
+    {
+     "id": "z3",
+     "name": "Umgelegter Mast",
+     "x": 47,
+     "y": 50,
+     "r": 11
+    },
+    {
+     "id": "z4",
+     "name": "Ruder",
+     "x": 25,
+     "y": 74,
+     "r": 11
+    },
+    {
+     "id": "z5",
+     "name": "Wasserfass†",
+     "x": 74,
+     "y": 76,
+     "r": 11
+    }
+   ],
+   "stoerer": [],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Hier ist nichts Gesuchtes.",
+   "tipps": [
+    "† Zwei Dinge gehören der Frau. Der Mast steht nicht mehr, er liegt."
+   ],
+   "notiz": "Humphrey bittet sie, »auf alles vorbereitet zu sein – verstehen Sie mich? Auf alles!« Dass er sich so freut, überrascht ihn selbst: »Sie erschien mir wie ein Wesen aus einer andern Welt.«"
+  }
+ ],
+ "aufloesung": "„Morgen sind wir doch sicher in Yokohama?“, fragte sie. Ich wurde verlegen. „Jeder andere Kapitän würde Sie hinbringen. Aber bei unserem müssen Sie auf alles gefasst sein.“ Sie war zu müde für mehr Fragen. Im Lehnstuhl schlief sie ein. Ich brachte sie in ihre Kajüte und deckte sie zu.",
+ "belohnung": {
+  "ep": 220,
+  "perlen": 22,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Yokohama",
+  "text": "Yokohama liegt südlich von Tokio. Um 1850 war es noch ein kleines Fischerdorf. 1859 wurde dort ein Hafen für fremde Schiffe geöffnet. Heute ist es eine der größten Städte Japans."
+ },
+ "bildLoesung": "buecher/seewolf/bilder/sw07_02b_maud-schlaeft-ein.svg"
+}

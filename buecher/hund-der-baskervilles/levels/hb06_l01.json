@@ -1,0 +1,85 @@
+{
+ "id": "hb06_l01",
+ "kapitel": 6,
+ "kapitelTitel": "Der Mann vom Felsen",
+ "level": 1,
+ "titel": "Schöner Abend, lieber Watson!",
+ "buch": "Der Hund der Baskervilles (Arthur Conan Doyle)",
+ "bild": "buecher/hund-der-baskervilles/bilder/hb06_01_schoener-abend-lieber-watson.svg",
+ "szene": "„Holmes!“, rufe ich. „Holmes!“ Da sitzt er auf einem Stein vor der Hütte, braun gebrannt und mit Mütze wie ein Wanderer. Seine grauen Augen blitzen vor Vergnügen. „Woher wussten Sie, dass ich hier drin bin?“ „Am Weg lag etwas von Ihnen. Darauf stand der Name eines Ladens in der Oxford Street. Da dachte ich mir: Watson ist in der Nähe.“ Ich bin froh und wütend zugleich. „Sie waren die ganze Zeit hier? Und ich schreibe Ihnen lange Briefe nach London!“ „Ich habe jeden gelesen, sogar zweimal.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was hat Holmes heimlich gemacht?",
+   "frage": "Wo wohnte Holmes die ganze Zeit?",
+   "optionen": [
+    {
+     "text": "in einer Hütte im Moor",
+     "richtig": true
+    },
+    {
+     "text": "in London"
+    },
+    {
+     "text": "bei Stapleton"
+    }
+   ],
+   "tipps": [
+    "† Er war der Mann vor dem Mond."
+   ],
+   "notiz": "Watson ist gekränkt: »Dann benutzen Sie mich und vertrauen mir doch nicht!« Holmes entschuldigt sich. Das macht er selten. Der Junge heißt übrigens Cartwright. Er hat Holmes sogar frische Hemdkragen gebracht."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was hat Holmes heimlich gemacht?",
+   "frage": "Warum hat er nichts gesagt?",
+   "optionen": [
+    {
+     "text": "Der Täter sollte nichts ahnen.",
+     "richtig": true
+    },
+    {
+     "text": "Er hatte es vergessen."
+    },
+    {
+     "text": "Er war krank."
+    }
+   ],
+   "tipps": [
+    "† Wäre er im Haus gewesen, hätte es jeder gewusst."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was hat Holmes heimlich gemacht?",
+   "frage": "Wer brachte ihm Essen?",
+   "optionen": [
+    {
+     "text": "ein Junge aus London",
+     "richtig": true
+    },
+    {
+     "text": "Frau Barrymore"
+    },
+    {
+     "text": "Selden"
+    }
+   ],
+   "tipps": [
+    "† Frankland hat ihn durch das Fernrohr gesehen."
+   ]
+  }
+ ],
+ "aufloesung": "„Ich habe Sie ein bisschen ausgetrickst. Bitte verzeihen Sie mir“, sagte Holmes. „Ihre Briefe waren sehr wertvoll. Sie waren so fleißig und so klug!“ Das tat gut. Da konnte ich ihm nicht mehr böse sein. Ich erzählte ihm von Laura Lyons. Er nickte. „Das ist wichtig. Es füllt eine Lücke, die ich nicht schließen konnte.“",
+ "belohnung": {
+  "ep": 200,
+  "perlen": 20,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Verdeckt ermitteln",
+  "text": "Auch echte Polizisten geben sich manchmal als jemand anderes aus. So können sie beobachten, ohne dass Täter gewarnt werden. Dafür gibt es strenge Regeln, und ein Gericht muss oft zustimmen."
+ },
+ "bildLoesung": "buecher/hund-der-baskervilles/bilder/hb06_01b_holmes-liest-briefe.svg"
+}

@@ -1,0 +1,92 @@
+{
+ "id": "dr08_l02",
+ "kapitel": 8,
+ "kapitelTitel": "Die Falle am Piccadilly",
+ "level": 2,
+ "titel": "Ein Haus ohne Schlüssel",
+ "buch": "Dracula (Bram Stoker)",
+ "bild": "buecher/dracula/bilder/dr08_02_ein-haus-ohne-schluessel.svg",
+ "szene": "Jonathans Tagebuch. In Carfax haben wir alle Kisten für den Grafen unbrauchbar gemacht. Jetzt müssen wir in das Haus am Piccadilly. Aber wie? Einbrechen? Mitten in London, am hellen Tag? Der Professor lächelt. „Was macht ein Herr, der seinen Schlüssel verloren hat? Er holt einen Schlosser!“ Arthur ist ein echter Lord und zieht seinen besten Anzug an. Ein Schlosser kommt. Er arbeitet ganz in Ruhe, und ein Polizist schaut freundlich zu. Klick! Die Tür ist offen.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Bringe Arthurs Trick in die richtige Reihenfolge.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Arthur zieht seinen besten Anzug an"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Er bestellt einen Schlosser"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Der Schlosser probiert Schlüssel"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Ein Polizist geht freundlich vorbei"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Die Tür springt auf"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Die Freunde gehen einzeln hinein"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Der Schlosser ist fertig, bevor die Freunde kommen."
+   ],
+   "notiz": "Jonathan zählt: »Acht Kisten nur von den neun, die wir suchten!« Eine einzige fehlt noch. Du kannst dir denken, wer sie versteckt hat. Mit dieser einen Kiste hat der Graf noch einen Ausweg."
+  }
+ ],
+ "aufloesung": "Im Haus roch es genauso modrig wie in Carfax. In einem Zimmer standen die Kisten. Eins, zwei, drei … acht! Nur acht? Es mussten neun sein! Auf dem Tisch lagen Schlüssel für die anderen Häuser. Arthur und Quincey nahmen sie und fuhren sofort los, um auch dort alles unbrauchbar zu machen. Wir anderen warteten.",
+ "belohnung": {
+  "ep": 240,
+  "perlen": 24,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Schlosser",
+  "text": "Sie öffnen Türen, wenn der Schlüssel weg ist. Ein seriöser Schlüsseldienst fragt nach, ob man dort wirklich wohnt. Der im Buch lässt sich vom feinen Anzug täuschen. Kleidung beweist gar nichts!"
+ },
+ "bildLoesung": "buecher/dracula/bilder/dr08_02b_acht-kisten.svg"
+}

@@ -1,0 +1,133 @@
+{
+ "id": "dr01_l04",
+ "kapitel": 1,
+ "kapitelTitel": "Die Reise nach Transsilvanien",
+ "level": 4,
+ "titel": "Willkommen im Schloss",
+ "buch": "Dracula (Bram Stoker)",
+ "bild": "buecher/dracula/bilder/dr01_04_willkommen-im-schloss.svg",
+ "szene": "Jonathans Tagebuch. Der Wagen hält vor einer riesigen Burgruine. Kein Licht, keine Klingel. Der Kutscher ist fort. Da kommen Schritte. Ketten rasseln, Riegel knallen. Die Tür geht auf. Ein großer alter Mann steht da, glatt rasiert bis auf einen langen weißen Schnurrbart, ganz in Schwarz. „Willkommen in meinem Haus!“, sagt er. „Treten Sie frei und aus eigenem Willen ein!“ Seine Hand ist kalt wie Eis. Es gibt Brathuhn, Käse und Salat. „Verzeihen Sie, dass ich nicht mitesse“, sagt er. Seine Ohren laufen oben spitz zu, und seine Zähne sind sehr scharf. Draußen heulen die Wölfe. Er lächelt.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Schau dir den Grafen genau an. Finde fünf Dinge.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "Weißer Schnurrbart",
+     "x": 26,
+     "y": 24,
+     "r": 11
+    },
+    {
+     "id": "z2",
+     "name": "Spitze Ohren",
+     "x": 72,
+     "y": 30,
+     "r": 11
+    },
+    {
+     "id": "z3",
+     "name": "Schwarzer Anzug",
+     "x": 47,
+     "y": 50,
+     "r": 11
+    },
+    {
+     "id": "z4",
+     "name": "Silberne Lampe",
+     "x": 25,
+     "y": 74,
+     "r": 11
+    },
+    {
+     "id": "z5",
+     "name": "Brathuhn",
+     "x": 74,
+     "y": 76,
+     "r": 11
+    }
+   ],
+   "stoerer": [],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Hier ist nichts Gesuchtes.",
+   "tipps": [
+    "† Die Lampe trägt er in der Hand. Das Huhn steht auf dem Tisch."
+   ],
+   "notiz": "Der Gruß ist berühmt: »Willkommen in meinem Haus! Treten Sie frei und aus eigenem Willen ein!« Der Graf bleibt dabei stehen wie eine Statue, bis Jonathan über die Schwelle ist. Warum wohl?"
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was ist am Grafen merkwürdig?",
+   "frage": "Wie fühlt sich seine Hand an?",
+   "optionen": [
+    {
+     "text": "kalt wie Eis",
+     "richtig": true
+    },
+    {
+     "text": "warm und weich"
+    },
+    {
+     "text": "nass"
+    }
+   ],
+   "tipps": [
+    "† Jonathan zuckt zusammen."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was ist am Grafen merkwürdig?",
+   "frage": "Was macht er beim Essen?",
+   "optionen": [
+    {
+     "text": "Er isst nichts.",
+     "richtig": true
+    },
+    {
+     "text": "Er isst alles auf."
+    },
+    {
+     "text": "Er schmatzt."
+    }
+   ],
+   "tipps": [
+    "† Er entschuldigt sich dafür."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was ist am Grafen merkwürdig?",
+   "frage": "Wessen Händedruck war genauso stark?",
+   "optionen": [
+    {
+     "text": "der des Kutschers",
+     "richtig": true
+    },
+    {
+     "text": "der der Wirtin"
+    },
+    {
+     "text": "der des Wirts"
+    }
+   ],
+   "tipps": [
+    "† Denk an die Hand wie Stahl."
+   ]
+  }
+ ],
+ "aufloesung": "„Hören Sie nur, die Kinder der Nacht!“, sagte der Graf. „Welche Musik sie machen!“ Mich schauderte. Kurz vor Sonnenaufgang ging er. „Schlafen Sie, so lange Sie wollen“, sagte er. „Ich bin bis zum Nachmittag fort.“ Mein Zimmer war warm und schön. Trotzdem lag ich lange wach und lauschte.",
+ "belohnung": {
+  "ep": 160,
+  "perlen": 16,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Der echte Dracula",
+  "text": "Im fünfzehnten Jahrhundert lebte Fürst Vlad, genannt Dracula. Das heißt „Sohn des Drachen“. Er war grausam, aber kein Vampir. Der Schriftsteller Bram Stoker hat sich vor allem den Namen von ihm geliehen."
+ },
+ "bildLoesung": "buecher/dracula/bilder/dr01_04b_kinder-der-nacht.svg"
+}

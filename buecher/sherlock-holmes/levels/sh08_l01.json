@@ -1,0 +1,92 @@
+{
+ "id": "sh08_l01",
+ "kapitel": 8,
+ "kapitelTitel": "Pondicherry-Lodge",
+ "level": 1,
+ "titel": "Der Schatz unter dem Dach",
+ "buch": "Sherlock Holmes (Arthur Conan Doyle)",
+ "bild": "buecher/sherlock-holmes/bilder/sh08_01_der-schatz-unter-dem-dach.webp",
+ "szene": "„Mein Bruder ist schlau!“, erzählt Thaddäus in der Kutsche. „Sechs Jahre haben wir den Garten umgegraben. Nichts! Da dachte er: Der Schatz muss im Haus sein. Er maß die Höhe des Hauses von außen: 74 Fuß. Dann maß er innen alle Zimmer und Decken zusammen: nur 70 Fuß. Vier Fuß fehlten! Die konnten nur ganz oben sein. Also schlug er ein Loch in die Decke des obersten Zimmers. Und tatsächlich, darüber war eine geheime Kammer. Dort stand die Schatzkiste auf zwei Balken. Gestern haben wir sie heruntergelassen.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Wie fand Bartholomäus den Schatz? Bring die Schritte in die richtige Reihenfolge.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Die Brüder graben im Garten"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Er misst das Haus von außen"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Er misst die Zimmer innen"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Er merkt, dass vier Fuß fehlen"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Er schlägt ein Loch in die Decke"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Die Kiste wird heruntergelassen"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Im Garten war nichts. Erst messen, dann rechnen, dann hämmern."
+   ],
+   "notiz": "»Bartholomäus ist ein gescheiter Kerl«, sagt Thaddäus stolz. Er selbst findet, sie hätten schon genug Geld. Seinen Bruder hält er für ein wenig geizig, genau wie den Vater."
+  }
+ ],
+ "aufloesung": "„Wir müssen noch heute zu ihm“, sagte Thaddäus. „Er ist böse auf mich, weil ich teilen will.“ Thaddäus redete und redete, auch über seine vielen Krankheiten. Ich hörte kaum zu. Um elf Uhr hielten wir vor einer hohen Mauer. Oben darauf glitzerten Glasscherben im Mondlicht.",
+ "belohnung": {
+  "ep": 240,
+  "perlen": 24,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Rechne nach!",
+  "text": "74 minus 70 ist 4. Vier Fuß sind etwa 1,20 Meter. So hoch ungefähr war die geheime Kammer. Nachmessen lohnt sich!"
+ },
+ "bildLoesung": "buecher/sherlock-holmes/bilder/sh08_01b_vor-der-mauer.webp"
+}

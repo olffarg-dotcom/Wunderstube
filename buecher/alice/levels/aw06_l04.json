@@ -1,0 +1,167 @@
+{
+ "id": "aw06_l04",
+ "kapitel": 6,
+ "kapitelTitel": "Wer hat die Kuchen gestohlen?",
+ "level": 4,
+ "titel": "Nur ein Kartenspiel!",
+ "buch": "Alice im Wunderland (Lewis Carroll)",
+ "bild": "buecher/alice/bilder/aw06_04_nur-ein-kartenspiel.svg",
+ "szene": "Das Kaninchen liest die Verse vor. Niemand versteht sie. „Darin ist kein bisschen Sinn!“, sagt Alice. „Prima, dann müssen wir ihn nicht suchen“, sagt der König. Er sucht aber doch. „Da steht: Wenn ich nur schwimmen könnt! Kannst du schwimmen?“ „Sehe ich so aus?“, sagt der Herzbube traurig. Er ist ja aus Papier. „Erst die Strafe, dann das Urteil!“, ruft die Königin. „So ein Unsinn!“, sagt Alice laut. „Kopf ab!“, brüllt die Königin. Niemand rührt sich. „Wer hat vor euch Angst?“, sagt Alice. „Ihr seid nur ein Kartenspiel!“ Da fliegen alle Karten in die Luft.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Wie endet die Verhandlung?",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Das Kaninchen liest die Verse vor"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Der König sucht einen Sinn"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Die Königin will zuerst die Strafe"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Alice nennt das Unsinn"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Die Königin brüllt „Kopf ab!“"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Die Karten fliegen in die Luft"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Die Karten fliegen erst, als Alice keine Angst mehr hat."
+   ],
+   "notiz": "Die Schwester bleibt noch sitzen. Mit geschlossenen Augen hört sie das Kaninchen huschen und die Teetassen klappern. Sie »glaubte fast, sie sei im Wunderlande«. Sie wünscht sich, dass Alice sich immer erinnern wird: an ihr »eigenes Kindesleben und die glücklichen Sommertage«."
+  },
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Was hast du im Wunderland gelernt? Ordne zu.",
+   "tafeln": [
+    {
+     "id": "t1",
+     "name": "Macht Alice kleiner"
+    },
+    {
+     "id": "t2",
+     "name": "Macht Alice größer"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Das erste Fläschchen",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Der Fächer",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Die Kuchen aus Steinchen",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Der Kuchen mit Rosinen",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Das Fläschchen im Kaninchenhaus",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Das linke Stück Pilz",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Denk an das Fläschchen, den Fächer und die beiden Seiten vom Pilz."
+   ]
+  }
+ ],
+ "aufloesung": "Alice schlug nach den Karten und öffnete die Augen. Sie lag am Ufer, den Kopf im Schoß ihrer Schwester. Auf ihrem Gesicht lagen trockene Blätter. „Wach auf! Du hast lange geschlafen“, sagte die Schwester. „Ich hatte einen so seltsamen Traum!“, rief Alice und erzählte alles. Dann lief sie nach Hause zum Tee.",
+ "belohnung": {
+  "ep": 260,
+  "perlen": 26,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Die echte Alice",
+  "text": "An einem Julitag 1862 ruderte Lewis Carroll mit drei Schwestern auf der Themse. Unterwegs erfand er für sie diese Geschichte. Eine der drei hieß Alice Liddell. Sie bat ihn, alles aufzuschreiben. 1865 erschien das Buch."
+ },
+ "bildLoesung": "buecher/alice/bilder/aw06_04b_am-ufer-erwacht.svg"
+}

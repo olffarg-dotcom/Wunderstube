@@ -1,0 +1,85 @@
+{
+ "id": "wh05_l01",
+ "kapitel": 5,
+ "kapitelTitel": "Die Rückkehr",
+ "level": 1,
+ "titel": "Ein Fremder im Garten",
+ "buch": "Sturmhöhe (Emily Brontë)",
+ "bild": "buecher/sturmhoehe/bilder/wh05_01_ein-fremder-im-garten.svg",
+ "szene": "Ein halbes Jahr lang ist alles friedlich. Cathy und Edgar sind freundlich zueinander. Eines Abends im September komme ich mit einem Korb voll Äpfel aus dem Garten. Der Mond schaut über die hohe Mauer und wirft seltsame Schatten. Ich stelle den Korb auf die Stufen. Da sagt hinter mir jemand leise: „Nelly, bist du das?“ Ich fahre herum. Unter dem Torbogen steht ein großer Mann in dunklen Kleidern, mit dunklem Haar. „Erkennst du mich nicht?“ Ein Mondstrahl fällt auf sein Gesicht. Diese tiefen, schwarzen Augen kenne ich!",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Wer steht da im Mondlicht?",
+   "frage": "Wer ist der Fremde?",
+   "optionen": [
+    {
+     "text": "Heathcliff",
+     "richtig": true
+    },
+    {
+     "text": "Hindley"
+    },
+    {
+     "text": "Herr Lockwood"
+    }
+   ],
+   "tipps": [
+    "† Nelly erkennt ihn an den schwarzen Augen."
+   ],
+   "notiz": "»Sind Sie Soldat gewesen?«, fragt Nelly. Niemand erfährt je, wo Heathcliff drei Jahre lang war und woher er sein Geld hat. Auch das Buch verrät es nicht. Darüber rätseln Leser bis heute."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Wer steht da im Mondlicht?",
+   "frage": "Wie sieht er jetzt aus?",
+   "optionen": [
+    {
+     "text": "groß und gut angezogen",
+     "richtig": true
+    },
+    {
+     "text": "klein und in Lumpen"
+    },
+    {
+     "text": "wie ein alter Mann"
+    }
+   ],
+   "tipps": [
+    "† Er war drei Jahre fort."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Wer steht da im Mondlicht?",
+   "frage": "Woran erkennt man die Jahreszeit?",
+   "optionen": [
+    {
+     "text": "Die Äpfel sind reif.",
+     "richtig": true
+    },
+    {
+     "text": "Es liegt Schnee."
+    },
+    {
+     "text": "Die Krokusse blühen."
+    }
+   ],
+   "tipps": [
+    "† Schau in Nellys Korb."
+   ]
+  }
+ ],
+ "aufloesung": "„Geh hinein und sag ihr, jemand aus Gimmerton will sie sprechen“, bat er. Seine Stimme zitterte. Cathy saß mit Edgar am offenen Fenster und schaute ins Tal. Ich brachte die Worte kaum heraus. Sie ging hinunter. Gleich darauf kam sie atemlos zurückgerannt und fiel Edgar um den Hals. „Heathcliff ist da!“ Edgar freute sich gar nicht.",
+ "belohnung": {
+  "ep": 180,
+  "perlen": 18,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Mondlicht",
+  "text": "Der Mond leuchtet nicht selbst. Er wirft das Licht der Sonne zurück wie ein grauer Stein. Bei Vollmond reicht das, um Gesichter zu erkennen. Farben sieht man dann aber kaum."
+ },
+ "bildLoesung": "buecher/sturmhoehe/bilder/wh05_01b_heathcliff-ist-da.svg"
+}

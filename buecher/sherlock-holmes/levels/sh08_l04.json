@@ -1,0 +1,85 @@
+{
+ "id": "sh08_l04",
+ "kapitel": 8,
+ "kapitelTitel": "Pondicherry-Lodge",
+ "level": 4,
+ "titel": "Der Weg über das Dach",
+ "buch": "Sherlock Holmes (Arthur Conan Doyle)",
+ "bild": "buecher/sherlock-holmes/bilder/sh08_04_der-weg-ueber-das-dach.webp",
+ "szene": "„Wie kam der Täter herein?“, fragt Holmes. „Denken Sie mit, Watson! Die Tür war von innen verriegelt. Das Fenster auch. Und der Kamin ist viel zu eng. Verstecken konnte er sich hier nirgends. Was bleibt übrig?“ „Das Loch in der Decke!“, rufe ich. Wir klettern hinauf in die geheime Kammer. Dort ist eine Klappe, die auf das Dach führt. Holmes hält die Lampe tief. Im dicken Staub sind Abdrücke von nackten Füßen. Sie sind deutlich und ganz klein, nur halb so groß wie die eines Mannes. Mir läuft es kalt über den Rücken.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Wie kam der Täter ins Zimmer?",
+   "frage": "Warum kam niemand durch den Kamin?",
+   "optionen": [
+    {
+     "text": "Er ist zu eng.",
+     "richtig": true
+    },
+    {
+     "text": "Es brennt ein Feuer."
+    },
+    {
+     "text": "Er ist zugemauert."
+    }
+   ],
+   "tipps": [
+    "† Dort passt kein Mensch hindurch."
+   ],
+   "notiz": "»Wie oft habe ich Ihnen gesagt, daß man nur alle Unmöglichkeiten zu beseitigen braucht«, sagt Holmes. Was dann übrig bleibt, muss die Wahrheit sein, auch wenn man es kaum glauben kann. Das ist einer seiner berühmtesten Sätze."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Wie kam der Täter ins Zimmer?",
+   "frage": "Wohin führt die Klappe in der Kammer?",
+   "optionen": [
+    {
+     "text": "auf das Dach",
+     "richtig": true
+    },
+    {
+     "text": "in den Keller"
+    },
+    {
+     "text": "in den Garten"
+    }
+   ],
+   "tipps": [
+    "† Durch die Klappe sieht man die Sterne."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Wie kam der Täter ins Zimmer?",
+   "frage": "Was ist an den Fußspuren besonders?",
+   "optionen": [
+    {
+     "text": "Sie sind sehr klein.",
+     "richtig": true
+    },
+    {
+     "text": "Sie sind riesig."
+    },
+    {
+     "text": "Sie sind von Schuhen."
+    }
+   ],
+   "tipps": [
+    "† Vergleiche sie mit Watsons Füßen."
+   ]
+  }
+ ],
+ "aufloesung": "„Holmes“, flüsterte ich, „war das etwa ein Kind?“ Er schüttelte den Kopf. „Nein. Denken Sie nach!“ Dann kroch er mit der Lupe durch das Zimmer, die lange Nase dicht am Boden. Plötzlich jubelte er. „Wir haben Glück! Der Kleine ist in das stinkende Kreosot getreten. Und ich kenne einen Hund, der dieser Spur bis ans Ende der Welt folgt.“",
+ "belohnung": {
+  "ep": 250,
+  "perlen": 25,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Ausschließen",
+  "text": "So wie Holmes arbeiten auch Ärzte. Sie prüfen, welche Krankheiten nicht infrage kommen, bis nur noch wenige übrig bleiben. Das heißt Ausschlussverfahren."
+ },
+ "bildLoesung": "buecher/sherlock-holmes/bilder/sh08_04b_die-kreosot-spur.webp"
+}

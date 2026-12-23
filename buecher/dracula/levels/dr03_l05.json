@@ -1,0 +1,152 @@
+{
+ "id": "dr03_l05",
+ "kapitel": 3,
+ "kapitelTitel": "Sturm über Whitby",
+ "level": 5,
+ "titel": "Das Logbuch der Demeter",
+ "buch": "Dracula (Bram Stoker)",
+ "bild": "buecher/dracula/bilder/dr03_05_das-logbuch-der-demeter.svg",
+ "szene": "Logbuch des Kapitäns. Fünfzig Kisten geladen, silberner Sand und Erde. Abfahrt am 6. Juli. Am 14. Juli: Die Männer haben Angst und sagen nicht, wovor. Am 16. Juli fehlt ein Matrose. Am 17. Juli hat jemand einen großen dünnen Fremden an Deck gesehen. Wir suchen das ganze Schiff ab und finden niemand. Am 24. Juli fehlt wieder einer. Dann noch einer. Immer nachts! Seit Tagen dicker Nebel. Am 4. August bin ich allein. Ich habe ihn gesehen! Aber ich verlasse mein Schiff nicht. Ich binde mich ans Steuer.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Ordne das Logbuch nach dem Datum.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Fünfzig Kisten werden geladen"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Die Männer bekommen Angst (14. Juli)"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Der erste Matrose fehlt (16. Juli)"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Ein Fremder wird gesehen (17. Juli)"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Dicker Nebel"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Der Kapitän bindet sich ans Steuer (4. August)"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Erst Juli, dann August."
+   ],
+   "notiz": "»Ich bin Kapitän, und ich darf mein Schiff nicht verlassen«, schreibt er. Bis zum Schluss bleibt er am Steuer. Die Leute von Whitby begraben ihn darum wie einen der Ihren."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was ist auf dem Schiff geschehen?",
+   "frage": "Wer war der große dünne Fremde?",
+   "optionen": [
+    {
+     "text": "der Graf",
+     "richtig": true
+    },
+    {
+     "text": "ein Matrose"
+    },
+    {
+     "text": "Jonathan"
+    }
+   ],
+   "tipps": [
+    "† Er reiste in einer der Kisten mit."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was ist auf dem Schiff geschehen?",
+   "frage": "Warum fanden sie ihn am Tag nicht?",
+   "optionen": [
+    {
+     "text": "Er lag in einer Kiste.",
+     "richtig": true
+    },
+    {
+     "text": "Er war an Land."
+    },
+    {
+     "text": "Er war unsichtbar."
+    }
+   ],
+   "tipps": [
+    "† In die Kisten schaute niemand."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was ist auf dem Schiff geschehen?",
+   "frage": "Was tat der Kapitän?",
+   "optionen": [
+    {
+     "text": "Er blieb auf seinem Posten.",
+     "richtig": true
+    },
+    {
+     "text": "Er sprang ins Boot."
+    },
+    {
+     "text": "Er schlief ein."
+    }
+   ],
+   "tipps": [
+    "† Dafür nennen ihn alle einen Helden."
+   ]
+  }
+ ],
+ "aufloesung": "Ganz Whitby kam zum Begräbnis des tapferen Kapitäns. Lange Reihen von Booten fuhren den Fluss hinauf. Der alte Herr Swales war in dieser Nacht auch gestorben, auf unserer Bank. Er hatte etwas gesehen, das ihn furchtbar erschreckte. Und Lucy wurde immer unruhiger. Etwas war mit dem Schiff an Land gekommen.",
+ "belohnung": {
+  "ep": 200,
+  "perlen": 20,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Logbücher",
+  "text": "Auf jedem Schiff wird aufgeschrieben, was passiert: Ort, Wetter und besondere Ereignisse. Früher warf man eine Leine mit Holzstück, dem „Log“, ins Wasser, um die Geschwindigkeit zu messen. Daher kommt der Name."
+ },
+ "bildLoesung": "buecher/dracula/bilder/dr03_05b_boote-auf-dem-fluss.svg"
+}

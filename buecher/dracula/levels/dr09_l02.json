@@ -1,0 +1,73 @@
+{
+ "id": "dr09_l02",
+ "kapitel": 9,
+ "kapitelTitel": "Die Jagd beginnt",
+ "level": 2,
+ "titel": "Der Mann mit dem Strohhut",
+ "buch": "Dracula (Bram Stoker)",
+ "bild": "buecher/dracula/bilder/dr09_02_der-mann-mit-dem-strohhut.svg",
+ "szene": "Minas Tagebuch. Die Männer haben sich am Hafen umgehört. Nur ein Schiff fuhr zum Schwarzen Meer: die „Czarina Catherine“. Gestern um fünf kam ein großer dünner Mann angelaufen, ganz in Schwarz, aber mit einem Strohhut! Der passte weder zu ihm noch zum Wetter. Er brachte eine große Kiste und hob sie ganz allein vom Wagen. Der Kapitän schimpfte in allen Sprachen. Er wollte los! Aber plötzlich stieg Nebel aus dem Fluss, immer dichter, nur rund um dieses Schiff. Dann war der Dünne weg, und der Nebel auch.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Such den Grafen am Hafen! Finde fünf Dinge.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "Strohhut",
+     "x": 26,
+     "y": 24,
+     "r": 11
+    },
+    {
+     "id": "z2",
+     "name": "Große Kiste",
+     "x": 72,
+     "y": 30,
+     "r": 11
+    },
+    {
+     "id": "z3",
+     "name": "Pferdewagen",
+     "x": 47,
+     "y": 50,
+     "r": 11
+    },
+    {
+     "id": "z4",
+     "name": "Schimpfender Kapitän",
+     "x": 25,
+     "y": 74,
+     "r": 11
+    },
+    {
+     "id": "z5",
+     "name": "Nebelbank",
+     "x": 74,
+     "y": 76,
+     "r": 11
+    }
+   ],
+   "stoerer": [],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Hier ist nichts Gesuchtes.",
+   "tipps": [
+    "† Der Strohhut leuchtet hell über dem schwarzen Mantel."
+   ],
+   "notiz": "Der Graf trägt »einen Hut aus Stroh, der weder zu ihm noch zu der Jahreszeit passt«. Er denkt an alles, nur nicht daran, dass sich Hafenleute gerade so etwas Komisches merken."
+  }
+ ],
+ "aufloesung": "„Das Schiff fährt nach Varna, das dauert ungefähr drei Wochen“, sagte der Professor. „Mit der Eisenbahn sind wir in drei Tagen dort. Wir warten auf ihn!“ „Ich komme mit“, sagte ich. „Er kann mich rufen, und dann muss ich heimlich zu ihm. Bei euch bin ich sicher. Und ihr könnt mich fragen, wo er ist.“ Da widersprach keiner mehr.",
+ "belohnung": {
+  "ep": 260,
+  "perlen": 26,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Das Schwarze Meer",
+  "text": "Es liegt zwischen Osteuropa und der Türkei. Varna ist eine Hafenstadt in Bulgarien. Mit dem Mittelmeer ist es nur durch eine schmale Wasserstraße verbunden, und an der liegt Istanbul."
+ },
+ "bildLoesung": "buecher/dracula/bilder/dr09_02b_sechs-fahrkarten.svg"
+}

@@ -1,0 +1,140 @@
+{
+ "id": "hb05_l04",
+ "kapitel": 5,
+ "kapitelTitel": "Der Fremde in der Steinhütte",
+ "level": 4,
+ "titel": "Schritte vor der Hütte",
+ "buch": "Der Hund der Baskervilles (Arthur Conan Doyle)",
+ "bild": "buecher/hund-der-baskervilles/bilder/hb05_04_schritte-vor-der-huette.svg",
+ "szene": "Die Sonne sinkt. Vor mir liegt ein Kreis aus uralten Steinhütten. Nur eine hat noch ein Dach. Mein Herz klopft. Ich schleiche hin und schaue hinein: leer! Aber hier wohnt jemand. Da liegen Decken, da ist kalte Asche, ein Eimer mit Wasser. Auf einem flachen Stein liegt das Bündel des Jungen: Brot, Fleisch und Obst in Dosen. Darunter ein Zettel: „Doktor Watson war heute in Coombe Tracey.“ Der Fremde beobachtet mich! Ich setze mich in die dunkelste Ecke und warte. Dann höre ich Schritte auf den Steinen. Sie kommen näher. Sie bleiben stehen. Ein Schatten fällt auf die Tür.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Durchsuche die Steinhütte. Finde fünf Dinge.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "Decken",
+     "x": 26,
+     "y": 24,
+     "r": 11
+    },
+    {
+     "id": "z2",
+     "name": "Kalte Asche",
+     "x": 72,
+     "y": 30,
+     "r": 11
+    },
+    {
+     "id": "z3",
+     "name": "Eimer mit Wasser",
+     "x": 47,
+     "y": 50,
+     "r": 11
+    },
+    {
+     "id": "z4",
+     "name": "Bündel mit Essen",
+     "x": 25,
+     "y": 74,
+     "r": 11
+    },
+    {
+     "id": "z5",
+     "name": "Zettel",
+     "x": 74,
+     "y": 76,
+     "r": 11
+    }
+   ],
+   "stoerer": [],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Hier ist nichts Gesuchtes.",
+   "tipps": [
+    "† Das Bündel liegt auf einem flachen Stein. Der Zettel steckt darunter."
+   ],
+   "notiz": "»Es ist ein schöner Abend, mein lieber Watson«, sagt eine bekannte Stimme. So endet im Buch das Kapitel, mitten in der Spannung. Man nennt das einen „Cliffhanger“: Die Geschichte hängt sozusagen an der Klippe."
+  },
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Was passiert nacheinander?",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Watson findet die Hütte mit Dach"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Er schaut hinein"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Er liest den Zettel"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Er setzt sich in die dunkle Ecke"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Draußen klackern Schritte"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Ein Schatten fällt auf die Tür"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Erst suchen, dann verstecken."
+   ]
+  }
+ ],
+ "aufloesung": "Ich hielt den Atem an. Draußen war es einen Moment lang ganz still. Dann sagte eine Stimme, die ich nur zu gut kannte: „Es ist ein schöner Abend, mein lieber Watson. Ich glaube wirklich, Sie haben es draußen gemütlicher als drinnen.“ Ich traute meinen Ohren nicht.",
+ "belohnung": {
+  "ep": 240,
+  "perlen": 24,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Steinhütten der Bronzezeit",
+  "text": "Im Dartmoor stehen noch Reste ganzer Dörfer aus runden Hütten. Menschen haben sie vor rund dreitausend Jahren gebaut. Die Dächer waren aus Holz und Gras und sind längst verschwunden. Die Steinkreise sieht man noch."
+ },
+ "bildLoesung": "buecher/hund-der-baskervilles/bilder/hb05_04b_abendsonne-auf-dem-moor.svg"
+}

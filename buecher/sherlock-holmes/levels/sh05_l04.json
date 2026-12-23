@@ -1,0 +1,107 @@
+{
+ "id": "sh05_l04",
+ "kapitel": 5,
+ "kapitelTitel": "Im Land am Salzsee",
+ "level": 4,
+ "titel": "Durch die Adlerschlucht",
+ "buch": "Sherlock Holmes (Arthur Conan Doyle)",
+ "bild": "buecher/sherlock-holmes/bilder/sh05_04_durch-die-adlerschlucht.webp",
+ "szene": "Leise klettern die drei aus dem Seitenfenster. Eine Wolke verdeckt den Mond. Sie huschen durch den Garten bis zur Hecke. Halt! Zwei Wächter treffen sich ganz nah. „Neun und sieben“, sagt der eine. „Sieben und fünf“, antwortet der andere. Das ist die Losung! Kaum sind die Männer fort, laufen die drei über die Felder zur Straße. Von dort geht es in die Adlerschlucht, wo zwei Pferde und ein Maultier warten. Dann hinauf in die Berge! Hoch oben auf einem Felsen steht noch ein letzter Posten.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Führe die drei ungesehen vom Haus bis über den Pass. Weiche den Wachen aus.",
+   "breite": 7,
+   "hoehe": 10,
+   "wegpunkte": [
+    {
+     "x": 1,
+     "y": 9,
+     "name": "Seitenfenster"
+    },
+    {
+     "x": 3,
+     "y": 8,
+     "name": "Hecke"
+    },
+    {
+     "x": 5,
+     "y": 6,
+     "name": "Felder"
+    },
+    {
+     "x": 3,
+     "y": 4,
+     "name": "Straße"
+    },
+    {
+     "x": 1,
+     "y": 2,
+     "name": "Adlerschlucht"
+    },
+    {
+     "x": 4,
+     "y": 0,
+     "name": "Pass"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 3,
+     "y": 7,
+     "kurz": "V",
+     "name": "Vordertür mit Wache†"
+    },
+    {
+     "x": 3,
+     "y": 6,
+     "kurz": "V",
+     "name": "Vordertür mit Wache†"
+    },
+    {
+     "x": 4,
+     "y": 7,
+     "kurz": "V",
+     "name": "Vordertür mit Wache†"
+    },
+    {
+     "x": 0,
+     "y": 7,
+     "kurz": "H",
+     "name": "Hintertür mit Wache†"
+    },
+    {
+     "x": 1,
+     "y": 7,
+     "kurz": "H",
+     "name": "Hintertür mit Wache†"
+    },
+    {
+     "x": 2,
+     "y": 2,
+     "kurz": "H",
+     "name": "Hintertür mit Wache†"
+    }
+   ],
+   "zuglimitPuffer": 3,
+   "rasterHinweis": "† Lage frei gezeichnet",
+   "tipps": [
+    "† Geh von unten nach oben. Um die Wachen musst du außen herum."
+   ],
+   "minZuege": 20,
+   "notiz": "»Passiert – der Herr sei mit euch!«, ruft der Posten im Buch. Als die Sonne aufgeht, leuchten die Berge »wie Lampen bei einem Fest«. Lucy und ihr Vater würden gern rasten. Jefferson aber will schnell weiter bis Carson City."
+  }
+ ],
+ "aufloesung": "„Wer da?“, rief der Posten von oben. „Reisende nach Nevada!“ „Neun und sieben!“ Jefferson dachte an den Garten. „Sieben und fünf!“, rief er schnell zurück. „Reitet weiter“, kam die Antwort. Lucy atmete auf. Hinter ihnen lag der letzte Wächter. Vor ihnen lag die Freiheit, so glaubten sie.",
+ "belohnung": {
+  "ep": 210,
+  "perlen": 21,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Losung",
+  "text": "Eine Losung ist ein geheimes Wort. Wer es nicht kennt, darf nicht vorbei. Heute benutzen wir dafür Passwörter. Und genau wie hier gilt: Sag sie nie laut, wenn jemand zuhören kann!"
+ },
+ "bildLoesung": "buecher/sherlock-holmes/bilder/sh05_04b_sonnenaufgang.webp"
+}

@@ -1,0 +1,85 @@
+{
+ "id": "sh10_l02",
+ "kapitel": 10,
+ "kapitelTitel": "Jagd auf der Themse",
+ "level": 2,
+ "titel": "Wo versteckt man ein Schiff?",
+ "buch": "Sherlock Holmes (Arthur Conan Doyle)",
+ "bild": "buecher/sherlock-holmes/bilder/sh10_02_wo-versteckt-man-ein-schiff.webp",
+ "szene": "Beim Fahren erzählt Holmes: „Die Jungen haben jeden Steg abgesucht. Wo war die Aurora? Ich habe mich gefragt: Was würde ich tun? Ich würde das Boot zur Reparatur geben! In einer Werft steht es im Schuppen, und keiner sieht es. Aber man bekommt es in ein paar Stunden zurück. Also fragte ich als Matrose in allen Werften nach. Fünfzehnmal umsonst! In der sechzehnten stand sie. Ein Mann mit Holzbein hatte sie gebracht. Das Steuer sei kaputt, sagte er. Dabei war es völlig heil! Um acht Uhr heute Abend wird sie abgeholt.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Wie hat Holmes das Boot gefunden?",
+   "frage": "Wo war die Aurora versteckt?",
+   "optionen": [
+    {
+     "text": "in einer Werft",
+     "richtig": true
+    },
+    {
+     "text": "auf dem Grund des Flusses"
+    },
+    {
+     "text": "unter einer Brücke"
+    }
+   ],
+   "tipps": [
+    "† Dort werden Schiffe gebaut und geflickt."
+   ],
+   "notiz": "»Eben diese allereinfachsten Dinge sind es, die so leicht übersehen werden«, sagt Holmes. Unterwegs vergoldet die Abendsonne das Kreuz auf der St.-Pauls-Kirche. Watson nimmt wieder seinen alten Revolver mit."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Wie hat Holmes das Boot gefunden?",
+   "frage": "In der wievielten Werft fand Holmes sie?",
+   "optionen": [
+    {
+     "text": "in der sechzehnten",
+     "richtig": true
+    },
+    {
+     "text": "in der ersten"
+    },
+    {
+     "text": "in der fünften"
+    }
+   ],
+   "tipps": [
+    "† Fünfzehnmal hat er umsonst gefragt."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Wie hat Holmes das Boot gefunden?",
+   "frage": "Was war an ihrem Steuer kaputt?",
+   "optionen": [
+    {
+     "text": "gar nichts",
+     "richtig": true
+    },
+    {
+     "text": "Es war zerbrochen."
+    },
+    {
+     "text": "Es fehlte."
+    }
+   ],
+   "tipps": [
+    "† Der Werkführer wundert sich darüber."
+   ]
+  }
+ ],
+ "aufloesung": "Um sieben stiegen wir in ein schnelles Polizeiboot. „Weg mit der grünen Lampe!“, befahl Holmes. „Sonst sieht jeder, dass wir von der Polizei sind.“ Gegenüber der Werft warteten wir im Dunkeln. Am Ufer stand einer seiner Jungen. Er sollte mit dem Taschentuch winken. Da! Etwas Weißes flatterte.",
+ "belohnung": {
+  "ep": 280,
+  "perlen": 28,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Werften in London",
+  "text": "London hatte damals den größten Hafen der Welt. Am Ufer der Themse reihten sich Werften, Lagerhäuser und Stege kilometerweit aneinander. Dort ein Boot zu finden war sehr schwer."
+ },
+ "bildLoesung": "buecher/sherlock-holmes/bilder/sh10_02b_das-weisse-tuch.webp"
+}

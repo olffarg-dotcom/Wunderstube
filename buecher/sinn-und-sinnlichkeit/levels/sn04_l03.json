@@ -1,0 +1,104 @@
+{
+ "id": "sn04_l03",
+ "kapitel": 4,
+ "kapitelTitel": "Besuch in Barton",
+ "level": 3,
+ "titel": "Herr Palmer liest Zeitung",
+ "buch": "Sinn und Sinnlichkeit (Jane Austen)",
+ "bild": "buecher/sinn-und-sinnlichkeit/bilder/sn04_03_herr-palmer-liest-zeitung.svg",
+ "szene": "Es klopft ans Fenster! Sir John bringt schon wieder Gäste. Mrs. Palmer ist die jüngste Tochter von Mrs. Jennings. Sie lacht über alles, sogar über ihren eigenen Mann. „Wie entzückend! Was für ein süßes Haus! Nicht wahr, Mr. Palmer?“ Mr. Palmer antwortet nicht. Er liest Zeitung. „Er hört mich nicht!“, kichert sie. „Ist das nicht lustig?“ „Steht etwas Neues darin?“, fragt Lady Middleton. „Nein“, brummt er und liest weiter. Zum Abschied steht er auf, streckt sich und schaut nach oben. „Die Decke ist schief“, sagt er.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Wer macht was? Ordne zu.",
+   "tafeln": [
+    {
+     "id": "t1",
+     "name": "Mrs. Palmer"
+    },
+    {
+     "id": "t2",
+     "name": "Mr. Palmer"
+    },
+    {
+     "id": "t3",
+     "name": "Sir John"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Lacht über alles",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Findet jedes Bild entzückend",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Liest Zeitung",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Findet die Decke schief",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Klopft ans Fenster",
+     "passt": [
+      {
+       "tafel": "t3",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Bringt neue Gäste mit",
+     "passt": [
+      {
+       "tafel": "t3",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Sie lacht. Er liest. Und Sir John bringt immer neue Gäste mit."
+   ],
+   "notiz": "»Mr. Palmer hört mich nicht«, sagt seine Frau lachend. »Das tut er manchmal nie.« Elinor merkt später: So böse ist er gar nicht. Er will nur schlauer wirken als alle anderen."
+  }
+ ],
+ "aufloesung": "„Er ist so komisch!“, flüsterte Mrs. Palmer. „Er hat immer schlechte Laune!“ Elinor fragte sie nach Willoughby. „Den kenne ich sehr gut!“, rief Mrs. Palmer. „Also, gesprochen habe ich nie mit ihm.“ Mehr wusste sie nicht. „Er heiratet deine Schwester, das sagen doch alle!“ Aber wer sagte es wirklich?",
+ "belohnung": {
+  "ep": 160,
+  "perlen": 16,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Gerüchte",
+  "text": "„Das sagen doch alle!“ ist kein Beweis. Frag lieber: Wer hat es gesagt? Woher weiß er es? Hat er es selbst gesehen? Mit diesen drei Fragen fällt fast jedes Gerücht in sich zusammen."
+ },
+ "bildLoesung": "buecher/sinn-und-sinnlichkeit/bilder/sn04_03b_die-schiefe-decke.svg"
+}

@@ -1,0 +1,90 @@
+{
+ "id": "sh09_l04",
+ "kapitel": 9,
+ "kapitelTitel": "Toby auf der Fährte",
+ "level": 4,
+ "titel": "Das verschwundene Boot",
+ "buch": "Sherlock Holmes (Arthur Conan Doyle)",
+ "bild": "buecher/sherlock-holmes/bilder/sh09_04_das-verschwundene-boot.webp",
+ "szene": "Am Ufer steht ein kleines Haus: Mordecai Smith, Boote zu vermieten. Eine Frau mit rotem Gesicht jagt ihren kleinen Sohn, der sich nicht waschen lassen will. Holmes schenkt dem Jungen zwei Schillinge. Die Frau lächelt. „Mein Mann ist seit gestern mit dem Dampfboot weg“, klagt sie. Holmes flüstert mir zu: „Solche Leute dürfen nie merken, dass etwas wichtig ist. Sonst sind sie stumm wie eine Auster. Man muss so tun, als höre man gar nicht richtig hin. Und wenn man etwas Falsches sagt, verbessern sie einen gern!“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "ueberzeugen",
+   "aufgabe": "Bring Frau Smith zum Reden, ohne dass sie etwas merkt.",
+   "gegenueber": "Frau Smith",
+   "anzeige": "Frau Smith†",
+   "stufen": [
+    "vorsichtig†",
+    "gesprächig†",
+    "plaudert alles aus†"
+   ],
+   "reaktion": "† Sie macht den Mund wieder zu.",
+   "runden": [
+    {
+     "einwand": "Ein Mann mit Holzbein hat meinen Mann geholt.",
+     "karten": [
+      {
+       "text": "„Ach, da haben Sie sich sicher verhört.“",
+       "richtig": true
+      },
+      {
+       "text": "† „Das ist ein Verbrecher!“"
+      },
+      {
+       "text": "† „Das ist sehr wichtig für uns!“"
+      }
+     ],
+     "antwort": "† Nein, sie hat es ganz genau gehört!"
+    },
+    {
+     "einwand": "Unser Boot heißt Aurora.",
+     "karten": [
+      {
+       "text": "„Das alte grüne mit gelben Streifen?“",
+       "richtig": true
+      },
+      {
+       "text": "† „Wir müssen es unbedingt finden!“"
+      },
+      {
+       "text": "† „Schreiben Sie mir das bitte genau auf.“"
+      }
+     ],
+     "antwort": "† Sie schüttelt den Kopf."
+    },
+    {
+     "einwand": "Nein, schwarz mit roten Streifen!",
+     "karten": [
+      {
+       "text": "„Und der Schornstein ist ganz schwarz?“",
+       "richtig": true
+      },
+      {
+       "text": "† „Danke, das melde ich der Polizei.“"
+      },
+      {
+       "text": "† „Aha! Jetzt haben wir ihn!“"
+      }
+     ],
+     "antwort": "† Nein, er hat einen weißen Ring!"
+    }
+   ],
+   "tipps": [
+    "† Tu so, als wäre dir alles egal. Dann will sie dich verbessern."
+   ],
+   "notiz": "Einen Schilling wünscht sich der kleine Jack. Ob es nichts gebe, was er noch lieber hätte? »Doch, zwei Schillinge!« Seine Mutter hatte das Holzbein »auf den Steinen klappern hören«."
+  }
+ ],
+ "aufloesung": "„Schwarz mit einem weißen Ring!“, rief Frau Smith. Nun wussten wir alles. Um drei Uhr nachts hatte der Mann mit dem Holzbein ihren Mann und ihren großen Sohn geweckt. Mit der Aurora waren sie davongefahren. „Guten Morgen, Frau Smith“, sagte Holmes freundlich, und wir setzten uns in die Fähre.",
+ "belohnung": {
+  "ep": 270,
+  "perlen": 27,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Aurora",
+  "text": "Aurora hieß bei den Römern die Göttin der Morgenröte. Der Name passt gut, denn das Boot ist früh am Morgen verschwunden. Auch das Polarlicht heißt so: Aurora borealis."
+ },
+ "bildLoesung": "buecher/sherlock-holmes/bilder/sh09_04b_die-aurora.webp"
+}

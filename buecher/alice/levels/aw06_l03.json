@@ -1,0 +1,90 @@
+{
+ "id": "aw06_l03",
+ "kapitel": 6,
+ "kapitelTitel": "Wer hat die Kuchen gestohlen?",
+ "level": 3,
+ "titel": "Das zweiundvierzigste Gesetz",
+ "buch": "Alice im Wunderland (Lewis Carroll)",
+ "bild": "buecher/alice/bilder/aw06_03_das-zweiundvierzigste-gesetz.svg",
+ "szene": "„Hier!“, ruft Alice und springt auf. Sie hat vergessen, wie groß sie ist! Ihr Rock fegt die Geschworenen von der Bank. Schnell setzt sie alle zurück. „Was weißt du über die Kuchen?“, fragt der König. „Nichts.“ „Sehr wichtig!“ Dann schreibt er etwas in sein Notizbuch und liest vor: „Gesetz Nummer zweiundvierzig: Wer größer ist als eine Meile, muss den Saal verlassen.“ „So groß bin ich nicht“, sagt Alice. „Und das haben Sie sich gerade ausgedacht!“ „Es ist das älteste Gesetz im Buch.“ „Dann müsste es Nummer eins sein.“ Der König wird blass.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "ueberzeugen",
+   "aufgabe": "Du bist Alice. Überzeuge den König, dass du bleiben darfst.",
+   "gegenueber": "Der König",
+   "anzeige": "Der König†",
+   "stufen": [
+    "streng†",
+    "unsicher†",
+    "verlegen†"
+   ],
+   "reaktion": "† Er klopft auf sein Notizbuch.",
+   "runden": [
+    {
+     "einwand": "Wer größer ist als eine Meile, muss gehen!",
+     "karten": [
+      {
+       "text": "„So groß bin ich gar nicht.“",
+       "richtig": true
+      },
+      {
+       "text": "† „Dann gehe ich eben.“"
+      },
+      {
+       "text": "† „Eine Meile ist doch klein.“"
+      }
+     ],
+     "antwort": "† Er blinzelt zu dir hinauf."
+    },
+    {
+     "einwand": "Gesetz ist Gesetz!",
+     "karten": [
+      {
+       "text": "„Das haben Sie sich eben ausgedacht.“",
+       "richtig": true
+      },
+      {
+       "text": "† „Ich mag keine Gesetze.“"
+      },
+      {
+       "text": "† „Ich habe auch ein Buch.“"
+      }
+     ],
+     "antwort": "† Er hält schnell die Hand über die Seite."
+    },
+    {
+     "einwand": "Es ist das älteste Gesetz im Buch!",
+     "karten": [
+      {
+       "text": "„Dann müsste es Nummer eins sein.“",
+       "richtig": true
+      },
+      {
+       "text": "† „Dann ist es zu alt.“"
+      },
+      {
+       "text": "† „Alte Sachen sind schön.“"
+      }
+     ],
+     "antwort": "† Er klappt das Notizbuch zu."
+    }
+   ],
+   "tipps": [
+    "† Hör genau hin. Mit Schreien kommst du nicht weiter, mit Nachdenken schon."
+   ],
+   "notiz": "Das Kaninchen fragt, wo es anfangen soll zu lesen. »Fange beim Anfang an,« sagt der König ernst, »und lies bis du ans Ende kommst, dann halte an.« Das ist einer der berühmtesten Sätze des Buchs."
+  }
+ ],
+ "aufloesung": "„Fällt euer Urteil!“, sagte der König leise zu den Geschworenen. „Halt, hier ist noch ein Beweis!“, rief das Kaninchen und zeigte ein Blatt mit Versen. „Ich habe das nicht geschrieben“, sagte der Herzbube. „Es steht kein Name darunter.“ „Umso schlimmer!“, sagte der König. „Ein ehrlicher Mensch hätte unterschrieben.“ Alle klatschten.",
+ "belohnung": {
+  "ep": 200,
+  "perlen": 20,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Die Zahl 42",
+  "text": "Carroll mochte die Zahl 42 und versteckte sie in mehreren Büchern. In dem Roman „Per Anhalter durch die Galaxis“ ist 42 sogar die Antwort auf alle Fragen. Dessen Autor sagte aber, er habe sie einfach so gewählt."
+ },
+ "bildLoesung": "buecher/alice/bilder/aw06_03b_geschworene-purzeln.svg"
+}

@@ -1,0 +1,311 @@
+[
+ {
+  "name": "Doktor Watson",
+  "art": "person",
+  "suche": [
+   "Ich heiße Watson"
+  ],
+  "text": "Arzt und Erzähler der Geschichte. Er war im Krieg in Afghanistan und wurde verwundet.",
+  "sucheOriginal": [
+   "Doktor Watson"
+  ]
+ },
+ {
+  "name": "Sherlock Holmes",
+  "art": "person",
+  "suche": [
+   "Sherlock Holmes"
+  ],
+  "text": "Er arbeitet im Labor des Krankenhauses und sucht jemanden für eine gemeinsame Wohnung."
+ },
+ {
+  "name": "Stamford",
+  "art": "person",
+  "suche": [
+   "Stamford"
+  ],
+  "text": "Ein alter Bekannter von Watson."
+ },
+ {
+  "name": "Bakerstraße 221b",
+  "art": "ort",
+  "suche": [
+   "Die Zimmer in der Bakerstraße 221b"
+  ],
+  "text": "Hier wohnen Holmes und Watson zusammen.",
+  "sucheOriginal": [
+   "Quartiers in der Bakerstraße"
+  ]
+ },
+ {
+  "name": "Lestrade",
+  "art": "person",
+  "suche": [
+   "Lestrade"
+  ],
+  "text": "Polizist bei Scotland Yard. Er ist klein und schmal."
+ },
+ {
+  "name": "Tobias Gregson",
+  "art": "person",
+  "suche": [
+   "Gregson"
+  ],
+  "text": "Polizist bei Scotland Yard. Er ist groß und blond und streitet gern mit Lestrade."
+ },
+ {
+  "name": "Das leere Haus",
+  "art": "ort",
+  "suche": [
+   "Vor dem leeren Haus Nummer 3"
+  ],
+  "text": "Haus Nummer 3 in Lauriston Gardens, nahe der Brixtonstraße. Es steht zum Vermieten.",
+  "sucheOriginal": [
+   "Brixtonstraße Nummer 3"
+  ]
+ },
+ {
+  "name": "Enoch Drebber",
+  "art": "person",
+  "suche": [
+   "Enoch J. Drebber"
+  ],
+  "text": "Ein Mann aus Cleveland in Amerika. Er wird tot im leeren Haus gefunden."
+ },
+ {
+  "name": "Joseph Stangerson",
+  "art": "person",
+  "suche": [
+   "Joseph Stangerson"
+  ],
+  "text": "Sein Name steht in dem kleinen Buch aus Drebbers Tasche."
+ },
+ {
+  "name": "John Rance",
+  "art": "person",
+  "suche": [
+   "John Rance"
+  ],
+  "text": "Der Schutzmann, der den Toten entdeckt hat."
+ },
+ {
+  "name": "Die alte Frau",
+  "art": "person",
+  "suche": [
+   "humpelt eine alte Frau herein"
+  ],
+  "text": "Sie nennt sich Frau Sawyer und will den Ring abholen.",
+  "sucheOriginal": [
+   "altes Mütterchen"
+  ]
+ },
+ {
+  "name": "Wiggins",
+  "art": "person",
+  "suche": [
+   "Wiggins"
+  ],
+  "text": "Der Anführer der Straßenjungen, die für Holmes die Augen offen halten."
+ },
+ {
+  "name": "Arthur Charpentier",
+  "art": "person",
+  "suche": [
+   "ihr Sohn Arthur"
+  ],
+  "text": "Der Sohn der Wirtin, bei der Drebber gewohnt hat.",
+  "sucheOriginal": [
+   "Charpentier"
+  ]
+ },
+ {
+  "name": "John Ferrier",
+  "art": "person",
+  "suche": [
+   "Er heißt John Ferrier"
+  ],
+  "text": "Er irrt durch eine Wüste in Amerika und trägt ein kleines Mädchen.",
+  "sucheOriginal": [
+   "John Ferrier"
+  ]
+ },
+ {
+  "name": "Lucy",
+  "art": "person",
+  "suche": [
+   "Lucy ist eine junge Frau"
+  ],
+  "text": "John Ferriers Tochter. Niemand reitet so gut wie sie.",
+  "sucheOriginal": [
+   "Lucy Ferrier wuchs"
+  ]
+ },
+ {
+  "name": "Die Stadt am Salzsee",
+  "art": "ort",
+  "suche": [
+   "große Farm am Salzsee"
+  ],
+  "text": "Die Stadt der Mormonen in Amerika. Heute heißt sie Salt Lake City.",
+  "sucheOriginal": [
+   "Stadt am Salzsee"
+  ]
+ },
+ {
+  "name": "Jefferson Hope",
+  "art": "person",
+  "suche": [
+   "Lucy darf Jefferson"
+  ],
+  "text": "Ein Jäger. Er und Lucy haben sich gern.",
+  "sucheOriginal": [
+   "Jefferson Hope aus St. Louis"
+  ]
+ },
+ {
+  "name": "Mary Morstan",
+  "art": "person",
+  "suche": [
+   "Sie heißt Mary Morstan"
+  ],
+  "text": "Sie sucht Hilfe bei Holmes. Ihr Vater war Offizier in Indien und ist verschwunden.",
+  "sucheOriginal": [
+   "Mary Morstan"
+  ]
+ },
+ {
+  "name": "Die vier Namen",
+  "art": "person",
+  "suche": [
+   "Das Zeichen der Vier. Jonathan Small"
+  ],
+  "text": "Jonathan Small, Mahomet Singh, Abdullah Khan und Dost Akbar. Die Namen stehen auf dem alten Plan.",
+  "sucheOriginal": [
+   "Jonathan Small, Mahomet Singh"
+  ]
+ },
+ {
+  "name": "Thaddäus Scholto",
+  "art": "person",
+  "suche": [
+   "Ich bin Thaddäus Scholto"
+  ],
+  "text": "Ein kleiner, nervöser Mann mit Glatze. Sein Vater kannte Marys Vater aus Indien.",
+  "sucheOriginal": [
+   "Thaddäus Scholto"
+  ]
+ },
+ {
+  "name": "Bartholomäus Scholto",
+  "art": "person",
+  "suche": [
+   "Bartholomäus"
+  ],
+  "text": "Der Bruder von Thaddäus. Die beiden sehen sich sehr ähnlich."
+ },
+ {
+  "name": "Pondicherry-Lodge",
+  "art": "ort",
+  "suche": [
+   "Pondicherry-Lodge"
+  ],
+  "text": "Das große, düstere Haus der Familie Scholto."
+ },
+ {
+  "name": "Mc. Murdo",
+  "art": "person",
+  "suche": [
+   "Mc. Murdo"
+  ],
+  "text": "Der Türsteher. Früher war er Boxer."
+ },
+ {
+  "name": "Athelney Jones",
+  "art": "person",
+  "suche": [
+   "Athelney Jones"
+  ],
+  "text": "Ein dicker Polizist, der schnell sicher ist."
+ },
+ {
+  "name": "Toby",
+  "art": "person",
+  "suche": [
+   "einen Hund namens Toby",
+   "Toby"
+  ],
+  "text": "Ein Hund mit einer besonders guten Nase."
+ },
+ {
+  "name": "Sherman",
+  "art": "person",
+  "suche": [
+   "beim alten Sherman"
+  ],
+  "text": "Er hat ein Haus voller Tiere.",
+  "sucheOriginal": [
+   "alten Sherman"
+  ]
+ },
+ {
+  "name": "Frau Smith",
+  "art": "person",
+  "suche": [
+   "Mordecai Smith"
+  ],
+  "text": "Ihr Mann Mordecai Smith vermietet Boote."
+ },
+ {
+  "name": "Die Aurora",
+  "art": "ort",
+  "suche": [
+   "Es heißt Aurora",
+   "heißt Aurora"
+  ],
+  "text": "Ein schnelles schwarzes Dampfboot mit zwei roten Streifen.",
+  "sucheOriginal": [
+   "›Aurora‹"
+  ]
+ },
+ {
+  "name": "Die Themse",
+  "art": "ort",
+  "suche": [
+   "dort ist der Fluss!"
+  ],
+  "text": "Der große Fluss, der durch London fließt.",
+  "sucheOriginal": [
+   "Wasser der Themse"
+  ]
+ },
+ {
+  "name": "Jonathan Small",
+  "art": "person",
+  "suche": [
+   "Jetzt sehe ich den Mann mit dem Holzbein"
+  ],
+  "text": "Der Mann mit dem Holzbein. Sein Name steht auf dem alten Plan.",
+  "sucheOriginal": [
+   "Jonathan Small heißt"
+  ]
+ },
+ {
+  "name": "Festung von Agra",
+  "art": "ort",
+  "suche": [
+   "Festung von Agra"
+  ],
+  "text": "Eine riesige alte Festung in Indien."
+ },
+ {
+  "name": "Tonga",
+  "art": "person",
+  "suche": [
+   "Er hieß Tonga"
+  ],
+  "text": "Ein junger Mann von den Andamanen-Inseln und ein treuer Freund.",
+  "sucheOriginal": [
+   "Tonga, – so hieß er"
+  ]
+ }
+]

@@ -1,0 +1,107 @@
+{
+ "id": "sw02_l03",
+ "kapitel": 2,
+ "kapitelTitel": "Hump, der Kajütsjunge",
+ "level": 3,
+ "titel": "Mit dem Teetopf durch den Sturm",
+ "buch": "Der Seewolf (Jack London)",
+ "bild": "buecher/seewolf/bilder/sw02_03_mit-dem-teetopf.svg",
+ "szene": "„Humphrey van Weyden“ ist den Männern zu lang. Sie nennen mich jetzt Hump. Zuerst haben wir den toten Steuermann dem Meer übergeben. Wolf Larsen sagte nur einen einzigen Satz dazu. Nun heult der Wind, und ich soll den Tee in die Kajüte tragen. In einer Hand halte ich den riesigen Teetopf, unter dem Arm frisches Brot. Das Deck schwankt wild. „Pass auf, sonst wirst du nass!“, ruft der Koch und kichert. Da knallt die Küchentür zu. Der Jäger Henderson klettert blitzschnell am Mast hoch. Über mir steht eine riesige Welle!",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Bring den Tee über das schwankende Deck in die Kajüte. Weiche den Wellen aus.",
+   "breite": 7,
+   "hoehe": 10,
+   "wegpunkte": [
+    {
+     "x": 1,
+     "y": 0,
+     "name": "Küchentür"
+    },
+    {
+     "x": 3,
+     "y": 1,
+     "name": "Großer Mast"
+    },
+    {
+     "x": 5,
+     "y": 3,
+     "name": "Luke†"
+    },
+    {
+     "x": 6,
+     "y": 5,
+     "name": "Reling"
+    },
+    {
+     "x": 4,
+     "y": 7,
+     "name": "Taue†"
+    },
+    {
+     "x": 2,
+     "y": 9,
+     "name": "Kajüte"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 3,
+     "y": 3,
+     "kurz": "R",
+     "name": "Riesenwelle"
+    },
+    {
+     "x": 3,
+     "y": 4,
+     "kurz": "R",
+     "name": "Riesenwelle"
+    },
+    {
+     "x": 4,
+     "y": 4,
+     "kurz": "R",
+     "name": "Riesenwelle"
+    },
+    {
+     "x": 2,
+     "y": 6,
+     "kurz": "N",
+     "name": "Nasses Deck†"
+    },
+    {
+     "x": 1,
+     "y": 6,
+     "kurz": "N",
+     "name": "Nasses Deck†"
+    },
+    {
+     "x": 2,
+     "y": 7,
+     "kurz": "N",
+     "name": "Nasses Deck†"
+    }
+   ],
+   "zuglimitPuffer": 4,
+   "rasterHinweis": "† Lage frei gezeichnet",
+   "tipps": [
+    "† Geh rechts an der großen Welle vorbei und dann schräg nach links unten."
+   ],
+   "minZuege": 18,
+   "notiz": "Wolf Larsen sagt nur: »An so etwas werden sie sich schnell gewöhnen.« Humphrey hinkt noch tagelang. In dieser Nacht liegt er wach im Lärm der Jäger, »ermüdend, unheimlich und endlos«."
+  }
+ ],
+ "aufloesung": "„Festhalten, Hump!“, brüllte Wolf Larsen. Zu spät! Das Wasser riss mich um und wirbelte mich über das Deck. Mein Knie schlug hart gegen etwas. Als ich wieder sehen konnte, hielt ich den Teetopf noch fest. Nur der Tee war weg. Der Koch schimpfte, und keiner fragte nach meinem Knie.",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 12,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Begräbnis auf See",
+  "text": "Starb früher jemand auf einer langen Seereise, konnte man ihn nicht bis an Land bringen. Man nähte ihn in Segeltuch und übergab ihn dem Meer. Sonst sprach der Kapitän dazu ein Gebet. Auch heute gibt es Seebestattungen."
+ },
+ "bildLoesung": "buecher/seewolf/bilder/sw02_03b_der-topf-ist-leer.svg"
+}

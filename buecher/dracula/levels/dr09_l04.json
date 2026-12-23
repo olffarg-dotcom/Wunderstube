@@ -1,0 +1,167 @@
+{
+ "id": "dr09_l04",
+ "kapitel": 9,
+ "kapitelTitel": "Die Jagd beginnt",
+ "level": 4,
+ "titel": "Mina denkt nach",
+ "buch": "Dracula (Bram Stoker)",
+ "bild": "buecher/dracula/bilder/dr09_04_mina-denkt-nach.svg",
+ "szene": "Minas Tagebuch. In Galatz ist die Kiste schon weg. Alle sind müde und mutlos. „Ruht euch aus“, sage ich. Dann breite ich die Karte aus und denke ganz genau nach. Der Graf will heim in sein Schloss. Auf der Straße gibt es Zollbeamte. In der Eisenbahn könnte jemand die Kiste öffnen. Und auf dem Wasser? Unter Hypnose habe ich Kühe muhen gehört, und Wasser ganz nah, und knarrendes Holz. Kühe gibt es nicht auf dem Meer! Er ist in einem offenen Boot auf einem Fluss. Der Fluss Sereth führt fast bis zum Borgo-Pass!",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Denk mit Mina! Warum gerade der Fluss?",
+   "frage": "Was verraten die Kühe?",
+   "optionen": [
+    {
+     "text": "Das Boot fährt nah am Ufer.",
+     "richtig": true
+    },
+    {
+     "text": "Der Graf hat eine Farm."
+    },
+    {
+     "text": "Es ist ein Traum."
+    }
+   ],
+   "tipps": [
+    "† Auf dem Meer hört man keine Kühe."
+   ],
+   "notiz": "»Ihre Augen haben gesehen, wo wir blind waren«, lobt Van Helsing. Früher wollten die Männer Mina aus allem heraushalten. Jetzt ist sie es, die den Weg findet."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Denk mit Mina! Warum gerade der Fluss?",
+   "frage": "Warum nicht die Eisenbahn?",
+   "optionen": [
+    {
+     "text": "Jemand könnte die Kiste öffnen.",
+     "richtig": true
+    },
+    {
+     "text": "Er mag keinen Rauch."
+    },
+    {
+     "text": "Sie ist zu langsam."
+    }
+   ],
+   "tipps": [
+    "† Das wäre für ihn am Tag sehr gefährlich."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Denk mit Mina! Warum gerade der Fluss?",
+   "frage": "Wohin will der Graf?",
+   "optionen": [
+    {
+     "text": "heim in sein Schloss",
+     "richtig": true
+    },
+    {
+     "text": "nach Amerika"
+    },
+    {
+     "text": "zurück nach London"
+    }
+   ],
+   "tipps": [
+    "† Dort ist er am stärksten."
+   ]
+  },
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Folge dem Fluss auf der Karte bis zum Borgo-Pass.",
+   "breite": 7,
+   "hoehe": 10,
+   "wegpunkte": [
+    {
+     "x": 6,
+     "y": 9,
+     "name": "Galatz"
+    },
+    {
+     "x": 3,
+     "y": 8,
+     "name": "Fluss Sereth"
+    },
+    {
+     "x": 0,
+     "y": 6,
+     "name": "Ort Fundu"
+    },
+    {
+     "x": 3,
+     "y": 4,
+     "name": "Fluss Bistritza"
+    },
+    {
+     "x": 5,
+     "y": 2,
+     "name": "Dorf Veresti"
+    },
+    {
+     "x": 1,
+     "y": 0,
+     "name": "Borgo-Pass"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 3,
+     "y": 7,
+     "kurz": "B",
+     "name": "Bergkette"
+    },
+    {
+     "x": 3,
+     "y": 6,
+     "kurz": "B",
+     "name": "Bergkette"
+    },
+    {
+     "x": 2,
+     "y": 6,
+     "kurz": "B",
+     "name": "Bergkette"
+    },
+    {
+     "x": 4,
+     "y": 1,
+     "kurz": "F",
+     "name": "Fels und Wald"
+    },
+    {
+     "x": 3,
+     "y": 1,
+     "kurz": "F",
+     "name": "Fels und Wald"
+    },
+    {
+     "x": 3,
+     "y": 2,
+     "kurz": "F",
+     "name": "Fels und Wald"
+    }
+   ],
+   "zuglimitPuffer": 3,
+   "rasterHinweis": "† Lage frei gezeichnet",
+   "tipps": [
+    "† Bleib links von der Bergkette. Oben geht es rechts um den Wald."
+   ],
+   "minZuege": 24
+  }
+ ],
+ "aufloesung": "Jonathan küsste mich. „Unsere liebe Frau Mina ist wieder einmal unsere Lehrerin!“, rief der Professor. „Ihre Augen haben gesehen, wo wir blind waren. Jetzt sind wir ihm wieder auf der Spur. Er ist auf dem Wasser, am Tag, und er ist allein.“ Dann hielten wir Kriegsrat.",
+ "belohnung": {
+  "ep": 320,
+  "perlen": 32,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Ausschließen",
+  "text": "Mina schreibt alle Möglichkeiten auf und streicht, was nicht sein kann. Übrig bleibt eine. So arbeiten auch Forscher und Detektive. Probier es, wenn du etwas verloren hast: Wo kann es auf keinen Fall sein?"
+ },
+ "bildLoesung": "buecher/dracula/bilder/dr09_04b_boot-auf-dem-fluss.svg"
+}

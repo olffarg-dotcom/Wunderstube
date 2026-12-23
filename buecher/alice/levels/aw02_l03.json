@@ -1,0 +1,92 @@
+{
+ "id": "aw02_l03",
+ "kapitel": 2,
+ "kapitelTitel": "Alle haben gewonnen",
+ "level": 3,
+ "titel": "Da fliegt Wabbel!",
+ "buch": "Alice im Wunderland (Lewis Carroll)",
+ "bild": "buecher/alice/bilder/aw02_03_da-fliegt-wabbel.svg",
+ "szene": "„Was ist das da im Fenster?“, fragt das Kaninchen. „Ein Arm, Euer Gnaden!“, sagt der Gärtner Pat. „Unsinn! So große Arme gibt es nicht!“ Dann hört Alice viele Stimmen. Sie bringen Leitern und binden sie zusammen. „Wabbel soll durch den Schornstein steigen!“ Der arme Wabbel, denkt Alice. Immer muss er alles machen. Wabbel ist eine kleine Eidechse. Alice hört ihn im Kamin kratzen und klettern, ganz nah über ihrem Fuß. Da gibt sie einen kräftigen Tritt nach oben. „Da fliegt Wabbel!“, rufen draußen alle. „Fangt ihn auf!“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Was passiert nacheinander?",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Pat sieht den Arm im Fenster"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Sie bringen zwei Leitern"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Sie binden die Leitern zusammen"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Wabbel steigt in den Schornstein"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Alice tritt nach oben"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Alle rufen „Da fliegt Wabbel!“"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Eine Leiter allein ist zu kurz."
+   ],
+   "notiz": "Wabbel erzählt: »da kommt ein Ding in die Höhe, wie'n Dosen-Stehauf«. Gemeint ist ein Springteufel, eine Schachtel, aus der eine Figur hüpft. Alice denkt: »ich möchte um alles nicht an Wabbel's Stelle sein«."
+  }
+ ],
+ "aufloesung": "Wabbel war nur erschrocken. „Ich flog hoch wie eine Rakete!“, quiekte er. Nun warfen die Tiere Steinchen durchs Fenster. Und was wurde daraus auf dem Boden? Kleine Kuchen! Alice aß einen und schrumpfte sofort. Sie rannte aus dem Haus, an allen Tieren vorbei, bis in den Wald.",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 12,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Kleine Schornsteinfeger",
+  "text": "Damals mussten in England wirklich Kinder in die Schornsteine klettern, weil sie so klein waren. Das war sehr gefährlich. Erst 1875 wurde es durch ein strenges Gesetz beendet."
+ },
+ "bildLoesung": "buecher/alice/bilder/aw02_03b_steinchen-werden-kuchen.svg"
+}

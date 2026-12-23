@@ -1,0 +1,73 @@
+{
+ "id": "sn04_l02",
+ "kapitel": 4,
+ "kapitelTitel": "Besuch in Barton",
+ "level": 2,
+ "titel": "Der Ring mit der Locke",
+ "buch": "Sinn und Sinnlichkeit (Jane Austen)",
+ "bild": "buecher/sinn-und-sinnlichkeit/bilder/sn04_02_der-ring-mit-der-locke.svg",
+ "szene": "Edward bleibt eine Woche im Cottage. Beim Tee streckt er die Hand nach seiner Tasse aus. Da sieht Marianne etwas glänzen! „Du trägst ja einen Ring, Edward! Mit einer geflochtenen Haarlocke darin. Ist das Haar von Fanny? Ihres ist doch dunkler.“ Edward wird feuerrot. Er schaut kurz zu Elinor. „Ja … das ist Fannys Haar“, murmelt er. „Es sieht im Ring immer heller aus.“ Elinor denkt: Das ist mein Haar! Er muss es heimlich genommen haben. Marianne denkt das Gleiche. Ob sie recht haben?",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Schau dir den Teetisch genau an. Finde fünf Dinge.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "Ring",
+     "x": 26,
+     "y": 24,
+     "r": 11
+    },
+    {
+     "id": "z2",
+     "name": "Teekanne",
+     "x": 72,
+     "y": 30,
+     "r": 11
+    },
+    {
+     "id": "z3",
+     "name": "Zuckerdose†",
+     "x": 47,
+     "y": 50,
+     "r": 11
+    },
+    {
+     "id": "z4",
+     "name": "Mariannes Notenheft†",
+     "x": 25,
+     "y": 74,
+     "r": 11
+    },
+    {
+     "id": "z5",
+     "name": "Elinors Zeichnung†",
+     "x": 74,
+     "y": 76,
+     "r": 11
+    }
+   ],
+   "stoerer": [],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Hier ist nichts Gesuchtes.",
+   "tipps": [
+    "† Der Ring steckt an Edwards Finger. Die Zeichnung lehnt an der Wand."
+   ],
+   "notiz": "»Ich habe dich noch nie einen Ring tragen sehen, Edward«, sagt Marianne. Sie plappert los, ohne nachzudenken. Gleich danach tut es ihr leid, weil er so verlegen wird."
+  }
+ ],
+ "aufloesung": "Elinor sagte nichts und redete schnell vom Wetter. Aber sie nahm sich vor, sein Haar und ihr Haar bei Tag zu vergleichen. In ihrem Bauch kribbelte es froh. Merk dir diesen Ring! Edward hatte nämlich geschwindelt. Es war nicht Fannys Haar. Und Elinors war es auch nicht.",
+ "belohnung": {
+  "ep": 160,
+  "perlen": 16,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Haarfarben täuschen",
+  "text": "Dieselbe Farbe sieht im Kerzenlicht anders aus als in der Sonne. Auch der Hintergrund spielt mit: Neben Gold wirkt Haar heller. Darum will Elinor bei Tageslicht nachsehen. Schlau!"
+ },
+ "bildLoesung": "buecher/sinn-und-sinnlichkeit/bilder/sn04_02b_edward-wird-rot.svg"
+}

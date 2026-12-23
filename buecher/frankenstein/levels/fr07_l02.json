@@ -1,0 +1,85 @@
+{
+ "id": "fr07_l02",
+ "kapitel": 7,
+ "kapitelTitel": "Das Versprechen",
+ "level": 2,
+ "titel": "Die einsame Insel",
+ "buch": "Frankenstein (Mary Shelley)",
+ "bild": "buecher/frankenstein/bilder/fr07_02_die-einsame-insel.svg",
+ "szene": "Viktor erzählt. Ganz im Norden Schottlands liegen die Orkney-Inseln. Ich suchte mir die kleinste aus, fast nur ein Fels im Meer. Fünf Leute wohnten dort. In einer schiefen Hütte arbeitete ich an dem zweiten Wesen. Eines Abends ging der Mond auf. Da dachte ich zum ersten Mal richtig nach. Was, wenn sie noch böser wird? Was, wenn sie ihn nicht mag? Was, wenn sie Kinder bekommen? Darf ich das allen Menschen antun, nur damit ich meine Ruhe habe? Ich schaute auf. Am Fenster stand er und grinste.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Hilf Viktor beim Nachdenken.",
+   "frage": "Was macht er diesmal besser als früher?",
+   "optionen": [
+    {
+     "text": "Er denkt über die Folgen nach.",
+     "richtig": true
+    },
+    {
+     "text": "Er arbeitet schneller."
+    },
+    {
+     "text": "Er lädt Gäste ein."
+    }
+   ],
+   "tipps": [
+    "† Beim ersten Mal hat er das nicht getan."
+   ],
+   "notiz": "»Ich werde in deiner Hochzeitsnacht bei dir sein«, droht das Geschöpf. Viktor denkt, dass es ihn selbst meint. Er irrt sich. Lies den Satz noch einmal und denk nach: Wer ist noch da?"
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Hilf Viktor beim Nachdenken.",
+   "frage": "Wen könnte das zweite Wesen treffen?",
+   "optionen": [
+    {
+     "text": "alle Menschen, auch später",
+     "richtig": true
+    },
+    {
+     "text": "nur Viktor"
+    },
+    {
+     "text": "niemanden"
+    }
+   ],
+   "tipps": [
+    "† Er denkt sogar an Kinder, die noch gar nicht geboren sind."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Hilf Viktor beim Nachdenken.",
+   "frage": "Wer schaut durch das Fenster?",
+   "optionen": [
+    {
+     "text": "das Geschöpf",
+     "richtig": true
+    },
+    {
+     "text": "Henry"
+    },
+    {
+     "text": "ein Fischer"
+    }
+   ],
+   "tipps": [
+    "† Es hat ihn die ganze Zeit beobachtet."
+   ]
+  }
+ ],
+ "aufloesung": "„Nein!“, sagte ich und zerstörte meine Arbeit. Das Geschöpf heulte auf. Später stand es in meiner Tür. „Du brichst dein Versprechen? Ich bin so weit für dich gewandert!“ „Ich mache nie wieder ein Wesen wie dich“, sagte ich. „Es ist gut“, sagte es leise. „Ich gehe. Aber in deiner Hochzeitsnacht werde ich bei dir sein.“",
+ "belohnung": {
+  "ep": 220,
+  "perlen": 22,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Die Orkney-Inseln",
+  "text": "Es sind etwa siebzig Inseln nördlich von Schottland, zwanzig davon bewohnt. Im Sommer wird es nachts kaum dunkel. Dort stehen Steinhäuser, die fünftausend Jahre alt sind, älter als die Pyramiden!"
+ },
+ "bildLoesung": "buecher/frankenstein/bilder/fr07_02b_das-geschoepf-geht.svg"
+}

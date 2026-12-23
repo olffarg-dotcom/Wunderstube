@@ -1,0 +1,73 @@
+{
+ "id": "sw01_l04",
+ "kapitel": 1,
+ "kapitelTitel": "Mann im Nebel",
+ "level": 4,
+ "titel": "Kleider vom Koch",
+ "buch": "Der Seewolf (Jack London)",
+ "bild": "buecher/seewolf/bilder/sw01_04_kleider-vom-koch.svg",
+ "szene": "Jemand schrubbt mir die Brust mit einem rauen Tuch. „Genug, Yonson!“, sagt eine Stimme. Ich liege in einer schmierigen Schiffsküche. „Ich heiße Johnson“, sagt der große Matrose ernst und gibt mir die Hand. Der Koch dagegen lächelt zu viel. Er heißt Thomas Mugridge und gibt mir einen Becher Schiffskaffee. Der Kaffee schmeckt scheußlich, aber er wärmt. Meine Kleider sind nass. Also leiht mir der Koch seine Sachen: schwere Seestiefel, eine hellblaue Hose mit einem kurzen und einem langen Bein, eine gestreifte Jacke mit zu kurzen Ärmeln und eine winzige Jungenmütze.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Humphrey sieht komisch aus! Finde fünf Dinge.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "Winzige Mütze",
+     "x": 26,
+     "y": 24,
+     "r": 11
+    },
+    {
+     "id": "z2",
+     "name": "Gestreifte Jacke",
+     "x": 72,
+     "y": 30,
+     "r": 11
+    },
+    {
+     "id": "z3",
+     "name": "Kurzes Hosenbein",
+     "x": 47,
+     "y": 50,
+     "r": 11
+    },
+    {
+     "id": "z4",
+     "name": "Schwere Seestiefel",
+     "x": 25,
+     "y": 74,
+     "r": 11
+    },
+    {
+     "id": "z5",
+     "name": "Becher Kaffee",
+     "x": 74,
+     "y": 76,
+     "r": 11
+    }
+   ],
+   "stoerer": [],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Hier ist nichts Gesuchtes.",
+   "tipps": [
+    "† Fang oben beim Kopf an und geh nach unten. Den Becher hält er in der Hand."
+   ],
+   "notiz": "»Ich heiße Johnson, nicht Yonson«, sagt der Matrose. Humphrey mag ihn sofort. Vor dem Kapitän warnt Johnson: »Käptn Wolf Larsen, wie er genannt wird. Seinen andern Namen habe ich nie gehört.«"
+  }
+ ],
+ "aufloesung": "„Und wem verdanke ich diese Herrlichkeit?“, fragte ich. Der Koch verbeugte sich. Er wartete wohl auf ein Trinkgeld. „Wo bin ich eigentlich?“, wollte ich von Johnson wissen. „Auf dem Schoner Ghost“, sagte er langsam. „Wir fahren nach Japan, auf Robbenfang.“ Nach Japan! Ich musste sofort mit dem Kapitän sprechen.",
+ "belohnung": {
+  "ep": 100,
+  "perlen": 10,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Ghost",
+  "text": "Das Schiff heißt Ghost. Das ist Englisch und bedeutet Geist oder Gespenst. Ein Schoner ist ein schnelles Segelschiff mit mindestens zwei Masten."
+ },
+ "bildLoesung": "buecher/seewolf/bilder/sw01_04b_johnson-gibt-die-hand.svg"
+}

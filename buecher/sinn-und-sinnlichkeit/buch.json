@@ -1,0 +1,48 @@
+{
+  "id": "sinn-und-sinnlichkeit",
+  "gratisKapitel": [
+    1
+  ],
+  "levelQuelle": "buecher/sinn-und-sinnlichkeit/levels",
+  "bilderOrdner": "buecher/sinn-und-sinnlichkeit/bilder",
+  "weltkarte": false,
+  "kurztitel": "Sinn und Sinnlichkeit",
+  "titel": "Sinn und Sinnlichkeit",
+  "untertitel": "nach Jane Austen",
+  "uebersetzung": "Aus dem englischen Original",
+  "autor": "Jane Austen",
+  "autorId": "austen",
+  "jahr": "1811",
+  "raenge": [
+    [
+      0,
+      "Teegast",
+      "☕"
+    ],
+    [
+      1200,
+      "Geheimnishüterin",
+      "🤫"
+    ],
+    [
+      3600,
+      "Trösterin",
+      "🤗"
+    ],
+    [
+      7000,
+      "Kluges Herz",
+      "💚"
+    ]
+  ],
+  "quelleText": "„Sinn und Sinnlichkeit“ (1811) von Jane Austen. Spielfassung und Zitate sind für die Wunderstube direkt aus dem Englischen übertragen.",
+  "quellen": [
+    {
+      "titel": "Sense and Sensibility",
+      "url": "https://www.gutenberg.org/ebooks/161"
+    }
+  ],
+  "klappentext": "Zwei Schwestern verlieben sich. Marianne zeigt jedem ihr Herz, Elinor verrät keinem etwas. Dann hütet plötzlich jeder ein Geheimnis: ein Ring, eine Haarlocke, ein Brief. Wer meint es ehrlich, und wer redet nur schön?",
+  "genre": "Klassiker · Liebe und Familie",
+  "ausgabe": "Direkt aus dem Englischen"
+}

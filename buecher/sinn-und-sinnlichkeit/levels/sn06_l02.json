@@ -1,0 +1,104 @@
+{
+ "id": "sn06_l02",
+ "kapitel": 6,
+ "kapitelTitel": "Vornehme Leute",
+ "level": 2,
+ "titel": "Die bemalten Schirme",
+ "buch": "Sinn und Sinnlichkeit (Jane Austen)",
+ "bild": "buecher/sinn-und-sinnlichkeit/bilder/sn06_02_die-bemalten-schirme.svg",
+ "szene": "Fanny gibt ein Abendessen. Heute sehen sie zum ersten Mal Edwards Mutter! Mrs. Ferrars ist klein, dünn und blass und schaut sehr streng. Sie weiß, dass Edward Elinor mag. Darum ist sie eiskalt zu ihr. Zu Lucy ist sie zuckersüß! Wenn sie wüsste! John zeigt zwei hübsche Kaminschirme herum. „Die hat meine Schwester Elinor bemalt.“ „Hm“, macht Mrs. Ferrars und schaut nicht hin. „Fräulein Morton malt viel schöner.“ Da springt Marianne auf. „Wer ist Fräulein Morton? Wir reden von Elinor!“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Wer steht hier auf wessen Seite?",
+   "tafeln": [
+    {
+     "id": "t1",
+     "name": "Mrs. Ferrars"
+    },
+    {
+     "id": "t2",
+     "name": "Marianne"
+    },
+    {
+     "id": "t3",
+     "name": "Oberst Brandon"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Ist eiskalt zu Elinor",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Lobt Fräulein Morton",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Springt wütend auf",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Nimmt Elinor in den Arm",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Bewundert die Schirme",
+     "passt": [
+      {
+       "tafel": "t3",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Mag Mariannes Mut",
+     "passt": [
+      {
+       "tafel": "t3",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Mrs. Ferrars will Fräulein Morton als Braut für Edward. Marianne hält zu Elinor."
+   ],
+   "notiz": "»Wer kennt sie, und wen kümmert sie?«, ruft Marianne über Fräulein Morton. Das ist unhöflich. Und es ist mutig. Elinor hätte so etwas nie gesagt. Gefreut hat sie sich bestimmt."
+  }
+ ],
+ "aufloesung": "„Fräulein Morton ist die Tochter eines Lords!“, zischte Mrs. Ferrars. Marianne lief zu Elinor und legte die Wange an ihre. „Liebe, liebe Elinor, hör nicht auf sie!“ Dann musste sie weinen. Alle starrten sie an. Nur Oberst Brandon sah, was sie wirklich war: ein Mensch, der seine Schwester sehr lieb hat.",
+ "belohnung": {
+  "ep": 200,
+  "perlen": 20,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Kaminschirme",
+  "text": "Offenes Feuer ist sehr heiß. Kleine Schirme auf einem Ständer schützten das Gesicht beim Sitzen am Kamin. Viele Mädchen bemalten sie selbst mit Blumen und Landschaften. So konnte man seine Kunst zeigen."
+ },
+ "bildLoesung": "buecher/sinn-und-sinnlichkeit/bilder/sn06_02b_schwestern-halten-zusammen.svg"
+}

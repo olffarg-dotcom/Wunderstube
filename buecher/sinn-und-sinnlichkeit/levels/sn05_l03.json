@@ -1,0 +1,85 @@
+{
+ "id": "sn05_l03",
+ "kapitel": 5,
+ "kapitelTitel": "Briefe in London",
+ "level": 3,
+ "titel": "Das große Fest",
+ "buch": "Sinn und Sinnlichkeit (Jane Austen)",
+ "bild": "buecher/sinn-und-sinnlichkeit/bilder/sn05_03_das-grosse-fest.svg",
+ "szene": "Lady Middleton nimmt die Schwestern auf ein großes Fest mit. Es ist heiß und voll, man kann kaum laufen. Da sieht Elinor ihn: Willoughby! Er steht neben einer sehr vornehmen jungen Dame. Er sieht Elinor, verbeugt sich und redet weiter. „Er ist da!“, ruft Marianne, und ihr Gesicht leuchtet. „Warum schaut er nicht her?“ „Bleib ruhig“, bittet Elinor. Endlich dreht er sich um. „Willoughby! Willst du mir nicht die Hand geben?“ Er nimmt ihre Hand nur ganz kurz, als täte sie weh.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Beobachte genau wie Elinor.",
+   "frage": "Wer steht neben Willoughby?",
+   "optionen": [
+    {
+     "text": "eine vornehme Dame",
+     "richtig": true
+    },
+    {
+     "text": "seine Tante"
+    },
+    {
+     "text": "Lucy"
+    }
+   ],
+   "tipps": [
+    "† Elinor kennt sie nicht."
+   ],
+   "notiz": "»Willst du mir nicht die Hand geben?«, fragt Marianne vor allen Leuten. Sie kann nicht so tun, als wäre nichts. Vielleicht ist das unklug. Aber wer hat sich hier eigentlich schlecht benommen?"
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Beobachte genau wie Elinor.",
+   "frage": "Wie ist er zu Marianne?",
+   "optionen": [
+    {
+     "text": "kühl und verlegen",
+     "richtig": true
+    },
+    {
+     "text": "herzlich"
+    },
+    {
+     "text": "wütend"
+    }
+   ],
+   "tipps": [
+    "† Er hält ihre Hand nur einen Moment."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Beobachte genau wie Elinor.",
+   "frage": "Was braucht Marianne jetzt?",
+   "optionen": [
+    {
+     "text": "dass Elinor sie heimbringt",
+     "richtig": true
+    },
+    {
+     "text": "mehr Musik"
+    },
+    {
+     "text": "ein Eis"
+    }
+   ],
+   "tipps": [
+    "† Sie wird blass und muss sich setzen."
+   ]
+  }
+ ],
+ "aufloesung": "„Haben Sie meine Briefe nicht bekommen?“, fragte Marianne. „Doch, danke“, murmelte er, „sehr freundlich.“ Dann ging er zurück zu der Dame. Marianne wurde kreideweiß. Elinor stellte sich vor sie, damit niemand sie anstarrte. „Bring mich nach Hause“, flüsterte Marianne. In der Kutsche konnte sie nicht einmal weinen.",
+ "belohnung": {
+  "ep": 180,
+  "perlen": 18,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Feste ohne Strom",
+  "text": "Hunderte Kerzen beleuchteten so einen Saal. Sie machten es heiß, stickig und tropften Wachs auf die Kleider. Fächer waren deshalb nicht nur hübsch, sondern sehr nötig."
+ },
+ "bildLoesung": "buecher/sinn-und-sinnlichkeit/bilder/sn05_03b_heimfahrt.svg"
+}

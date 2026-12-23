@@ -1,0 +1,171 @@
+{
+ "id": "sw11_l06",
+ "kapitel": 11,
+ "kapitelTitel": "Mit eigenen Händen",
+ "level": 6,
+ "titel": "Heimwärts",
+ "buch": "Der Seewolf (Jack London)",
+ "bild": "buecher/seewolf/bilder/sw11_06_heimwaerts.svg",
+ "szene": "Der Tag der Abreise ist da. Die Masten sind kürzer als früher, und die Segel sind voller Flicken. Aber alles hält! „Das haben wir gemacht“, sage ich. „Mit unseren eigenen Händen.“ Wir ziehen die Segel hoch. Ich schlage die Ankerkette los und renne ans Steuer. Maud setzt das vordere Segel. Die Ghost legt sich in den Wind und gleitet aus der Bucht. Lebt wohl, ihr Robben! In der Nacht kommt ein schwerer Sturm. Ich steuere, bis ich im Stehen einschlafe. Am Morgen sitzt Maud still neben Wolf Larsens Koje. Er ist gestorben.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Bring die Ghost aus der Bucht.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Die geflickten Segel festmachen"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Die Segel hochziehen"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Die Ankerkette losschlagen"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Ans Steuer rennen"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Das vordere Segel setzen"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Aus der Bucht gleiten"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Erst wenn der Anker los ist, bewegt sich das Schiff. Dann muss schnell einer ans Steuer."
+   ],
+   "notiz": "Humphrey spricht denselben Satz wie einst Wolf Larsen: »Ich erinnere mich nur eines Teils des Rituals«. Und Maud flüstert: »Leb wohl, Luzifer, du stolzer Geist«. Dann kommt der Zollkutter der Vereinigten Staaten."
+  },
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Wer hat was getan? Ordne zu.",
+   "tafeln": [
+    {
+     "id": "t1",
+     "name": "Humphrey und Maud"
+    },
+    {
+     "id": "t2",
+     "name": "Der Koch"
+    },
+    {
+     "id": "t3",
+     "name": "Tod Larsen"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Bauten den Kran",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Setzten die Masten wieder ein",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Schnitt die Halteseile der Masten an",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Verlor einen Fuß durch den Hai",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Überfiel die Ghost bei Nacht",
+     "passt": [
+      {
+       "tafel": "t3",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Lockte die Mannschaft fort",
+     "passt": [
+      {
+       "tafel": "t3",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Der Koch nahm seine Rache an den Masten. Der Bruder kam mit dem Dampfer."
+   ]
+  }
+ ],
+ "aufloesung": "Wir übergaben ihn dem Meer. „Leb wohl, stolzer Geist“, flüsterte Maud. Da sah ich am Horizont einen kleinen schwarzen Dampfer. Er kam genau auf uns zu. Gerettet! „Ich weiß nicht, ob ich mich freuen soll“, sagte ich. Unsere Insel war nun für immer vorbei. „Muss ich es sagen?“ „Du musst nicht“, sagte sie. „Aber es wäre schön.“ Da nahm ich sie in die Arme.",
+ "belohnung": {
+  "ep": 360,
+  "perlen": 36,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Der Zollkutter",
+  "text": "Die USA schickten damals bewaffnete Schiffe in den Nordpazifik. Sie sollten Schmuggler fangen, die Robben schützen und Schiffbrüchigen helfen. Aus dieser Flotte wurde 1915 die Küstenwache, die Coast Guard."
+ },
+ "bildLoesung": "buecher/seewolf/bilder/sw11_06b_gerettet.svg"
+}

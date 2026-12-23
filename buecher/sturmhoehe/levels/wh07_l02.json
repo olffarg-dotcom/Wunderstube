@@ -1,0 +1,107 @@
+{
+ "id": "wh07_l02",
+ "kapitel": 7,
+ "kapitelTitel": "Die junge Cathy",
+ "level": 2,
+ "titel": "Über die Hecke",
+ "buch": "Sturmhöhe (Emily Brontë)",
+ "bild": "buecher/sturmhoehe/bilder/wh07_02_ueber-die-hecke.svg",
+ "szene": "„Heute bin ich ein Händler aus Arabien!“, ruft Cathy. „Ich reise mit meiner Karawane durch die Wüste.“ Ihr Pony Minny ist das Kamel. Drei Hunde sind die anderen Kamele. Ich packe ihr einen Korb voll Proviant. „Bleib im Park!“ „Jaja!“ Zum Tee kommt sie nicht. Nur der alte Hund trottet heim. Ein Arbeiter am Zaun hat sie gesehen. „Sie ließ sich eine Haselrute schneiden. Dann sprang sie dort über die niedrige Hecke und galoppierte davon.“ Da weiß ich sofort: Sie ist zu den Felsen!",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Folge Cathys Spur vom Park bis zu den Felsen.",
+   "breite": 7,
+   "hoehe": 10,
+   "wegpunkte": [
+    {
+     "x": 3,
+     "y": 9,
+     "name": "Thrushcross Grange"
+    },
+    {
+     "x": 5,
+     "y": 8,
+     "name": "Niedrige Hecke"
+    },
+    {
+     "x": 6,
+     "y": 5,
+     "name": "Straße"
+    },
+    {
+     "x": 3,
+     "y": 5,
+     "name": "Moorweg"
+    },
+    {
+     "x": 0,
+     "y": 3,
+     "name": "Wuthering Heights"
+    },
+    {
+     "x": 2,
+     "y": 0,
+     "name": "Felsen von Penistone"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 3,
+     "y": 7,
+     "kurz": "D",
+     "name": "Dorniges Gestrüpp†"
+    },
+    {
+     "x": 4,
+     "y": 7,
+     "kurz": "D",
+     "name": "Dorniges Gestrüpp†"
+    },
+    {
+     "x": 4,
+     "y": 6,
+     "kurz": "D",
+     "name": "Dorniges Gestrüpp†"
+    },
+    {
+     "x": 2,
+     "y": 2,
+     "kurz": "S",
+     "name": "Sumpfloch†"
+    },
+    {
+     "x": 3,
+     "y": 2,
+     "kurz": "S",
+     "name": "Sumpfloch†"
+    },
+    {
+     "x": 3,
+     "y": 3,
+     "kurz": "S",
+     "name": "Sumpfloch†"
+    }
+   ],
+   "zuglimitPuffer": 3,
+   "rasterHinweis": "† Lage frei gezeichnet",
+   "tipps": [
+    "† Spring rechts über die Hecke. Oben geht es links am Sumpfloch vorbei."
+   ],
+   "minZuege": 20,
+   "notiz": "Ein Arbeiter hat genau gesehen, wie Cathy sich »eine Haselgerte abschneiden« ließ. Zu den Feen in der Höhle wollte sie, denn die „Fairy Cave“ liegt bei den Felsen. Nelly ist schuld: Sie hat nicht nachgesehen, ob Cathy im Park bleibt."
+  }
+ ],
+ "aufloesung": "Ich lief los, Meile um Meile. An Wuthering Heights wollte ich nur schnell vorbei. Da sah ich unter einem Fenster Charlie, einen unserer Hunde! Sein Kopf war geschwollen, und ein Ohr blutete ein wenig. Ich klopfte, so fest ich konnte. Eine Magd machte auf. „Kommen Sie nur herein“, sagte sie. „Ihrem Fräulein geht es gut.“",
+ "belohnung": {
+  "ep": 220,
+  "perlen": 22,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Karawanen",
+  "text": "So heißt eine Gruppe von Händlern, die mit vielen Kamelen gemeinsam durch die Wüste zieht. Zusammen findet man leichter Wasser und ist besser geschützt. Ein Kamel kann oft mehrere Tage ohne Wasser auskommen."
+ },
+ "bildLoesung": "buecher/sturmhoehe/bilder/wh07_02b_nelly-findet-charlie.svg"
+}

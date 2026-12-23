@@ -1,0 +1,46 @@
+{
+ "id": "dr01_l03",
+ "kapitel": 1,
+ "kapitelTitel": "Die Reise nach Transsilvanien",
+ "level": 3,
+ "titel": "Blaue Flammen",
+ "buch": "Dracula (Bram Stoker)",
+ "bild": "buecher/dracula/bilder/dr01_03_blaue-flammen.svg",
+ "szene": "Jonathans Tagebuch. Es ist stockfinster am Borgo-Pass. Plötzlich hält neben uns ein Wagen mit vier kohlschwarzen Pferden. Der Kutscher trägt einen langen braunen Bart und einen großen Hut. Seine Augen glänzen rot im Lampenlicht. Seine Hand ist stark wie Stahl. Ich steige um, und wir jagen in die Nacht. Erst bellt ein Hund. Dann heulen Wölfe, immer näher. Links flackert eine blaue Flamme! Der Kutscher springt ab und legt Steine daneben. Als er weg ist, kommt der Mond heraus. Rings um mich sitzen Wölfe, ganz still, in einem Kreis!",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "abfolge",
+   "aufgabe": "Was hört und sieht Jonathan nacheinander?",
+   "bewegungen": [
+    "Hundegebell",
+    "Wolfsgeheul",
+    "Blaue Flamme",
+    "Mond",
+    "Wölfe im Kreis"
+   ],
+   "runden": [
+    3,
+    4,
+    5
+   ],
+   "anzeigeMs": 1600,
+   "tipps": [
+    "† Die Wölfe sieht er erst im Mondlicht."
+   ],
+   "wort": "Zeichen",
+   "notiz": "Ein Mitreisender flüstert vorher eine Zeile aus einem Gedicht: »Denn die Toten reiten schnell.« Es stammt aus der deutschen Ballade „Lenore“ von Gottfried August Bürger. Der fremde Kutscher hört es und lächelt nur."
+  }
+ ],
+ "aufloesung": "Ich schrie und klopfte gegen den Wagen. Da hörte ich die Stimme des Kutschers. Er stand auf der Straße und bewegte seine langen Arme, als schiebe er etwas Unsichtbares weg. Und die Wölfe wichen zurück! Eine Wolke zog vor den Mond. Als es wieder hell wurde, waren sie verschwunden.",
+ "belohnung": {
+  "ep": 100,
+  "perlen": 10,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Wölfe",
+  "text": "Wölfe heulen, um ihr Rudel zusammenzurufen. Menschen gehen sie fast immer aus dem Weg. In den Karpaten leben noch heute viele. Auch nach Deutschland sind sie seit dem Jahr 2000 zurückgekehrt."
+ },
+ "bildLoesung": "buecher/dracula/bilder/dr01_03b_der-kutscher-winkt.svg"
+}

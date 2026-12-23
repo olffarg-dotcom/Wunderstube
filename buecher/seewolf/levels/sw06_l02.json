@@ -1,0 +1,73 @@
+{
+ "id": "sw06_l02",
+ "kapitel": 6,
+ "kapitelTitel": "Der große Sturm",
+ "level": 2,
+ "titel": "Ausschau vom Mast",
+ "buch": "Der Seewolf (Jack London)",
+ "bild": "buecher/seewolf/bilder/sw06_02_ausschau-vom-mast.svg",
+ "szene": "Der Sturm ist da! Die Wellen sind hoch wie Häuser. „Klettern Sie hinauf und suchen Sie die Boote!“, brüllt Wolf Larsen. Ich klettere, höher als je zuvor. Der Mast schwingt hin und her wie ein riesiges Pendel. Unter mir verschwindet das Schiff im Schaum. Ich klammere mich fest und zittere. Dann denke ich an die Männer da draußen und schaue. Eine Stunde lang sehe ich nur Wasser. Doch da! Im Licht eines Sonnenstrahls tanzt ein kleiner schwarzer Punkt. Er verschwindet und taucht wieder auf. Ich winke mit den Armen.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Such das Meer ab. Finde fünf Dinge.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "Schwarzer Punkt",
+     "x": 26,
+     "y": 24,
+     "r": 11
+    },
+    {
+     "id": "z2",
+     "name": "Sonnenstrahl",
+     "x": 72,
+     "y": 30,
+     "r": 11
+    },
+    {
+     "id": "z3",
+     "name": "Hohe Welle",
+     "x": 47,
+     "y": 50,
+     "r": 11
+    },
+    {
+     "id": "z4",
+     "name": "Schaumstreifen†",
+     "x": 25,
+     "y": 74,
+     "r": 11
+    },
+    {
+     "id": "z5",
+     "name": "Dunkle Wolke",
+     "x": 74,
+     "y": 76,
+     "r": 11
+    }
+   ],
+   "stoerer": [],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Hier ist nichts Gesuchtes.",
+   "tipps": [
+    "† Der schwarze Punkt ist ein Boot. Er tanzt dort, wo das Licht hinfällt."
+   ],
+   "notiz": "Oben im Mast »überwältigte mich das Entsetzen«, gibt Humphrey zu. »Aber der Gedanke an die Männer dort draußen rüttelte mich auf, und in der Suche nach ihnen vergaß ich mich selber.«"
+  }
+ ],
+ "aufloesung": "Wolf Larsen verstand mein Zeichen und änderte den Kurs. Der Punkt wuchs. Es war ein Boot mit drei Männern! Einer schöpfte Wasser, einer steuerte, und alle sahen uns entgegen. „Machen Sie sich darauf gefasst, dass die Hölle losbricht“, sagte Wolf Larsen. „Aber tun Sie Ihre Arbeit!“",
+ "belohnung": {
+  "ep": 200,
+  "perlen": 20,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Wellenhöhe",
+  "text": "Bei schwerem Sturm werden Wellen auf dem offenen Meer oft zehn Meter hoch und höher. Das ist so hoch wie ein Haus mit drei Stockwerken. Ein Ruderboot ist dazwischen fast unsichtbar."
+ },
+ "bildLoesung": "buecher/seewolf/bilder/sw06_02b_drei-maenner-im-boot.svg"
+}

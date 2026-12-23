@@ -1,0 +1,85 @@
+{
+ "id": "sw02_l01",
+ "kapitel": 2,
+ "kapitelTitel": "Hump, der Kajütsjunge",
+ "level": 1,
+ "titel": "Zeigen Sie mal Ihre Hände!",
+ "buch": "Der Seewolf (Jack London)",
+ "bild": "buecher/seewolf/bilder/sw02_01_zeigen-sie-mal-ihre-haende.svg",
+ "szene": "„Ich muss an Land“, sage ich. „Ich bezahle gern!“ Wolf Larsen mustert mich neugierig. „Womit verdienen Sie Ihr Brot?“ Ich stottere: „Ich – ich bin Gentleman.“ Er lacht. „Wer hat Ihr Geld verdient? Ihr Vater! Sie stehen auf den Füßen eines toten Mannes. Zeigen Sie mal Ihre Hände!“ Sein Griff ist wie aus Eisen. „Ganz weich“, sagt er. „Die taugen nur zum Geschirrspülen. Ich mache Ihnen einen Vorschlag. Mein Kajütsjunge Leach wird Matrose, und Sie bekommen seine Stelle. Dabei lernen Sie, auf eigenen Füßen zu stehen.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was will Wolf Larsen von Humphrey?",
+   "frage": "Woher hat Humphrey sein Geld?",
+   "optionen": [
+    {
+     "text": "von seinem Vater",
+     "richtig": true
+    },
+    {
+     "text": "aus einem Schatz"
+    },
+    {
+     "text": "vom Robbenfang"
+    }
+   ],
+   "tipps": [
+    "† Er hat es nicht selbst verdient."
+   ],
+   "notiz": "»Ich – ich bin Gentleman«, stammelt Humphrey. Larsens Antwort trifft ihn: »Sie stehen auf den Füßen eines toten Mannes.« Damit meint er: Alles, was du hast, hat ein anderer für dich verdient."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was will Wolf Larsen von Humphrey?",
+   "frage": "Was verraten seine Hände?",
+   "optionen": [
+    {
+     "text": "Er hat nie schwer gearbeitet.",
+     "richtig": true
+    },
+    {
+     "text": "Er ist Fischer."
+    },
+    {
+     "text": "Er spielt Geige."
+    }
+   ],
+   "tipps": [
+    "† Sie sind ganz weich."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was will Wolf Larsen von Humphrey?",
+   "frage": "Welche Arbeit bietet Larsen ihm an?",
+   "optionen": [
+    {
+     "text": "Kajütsjunge",
+     "richtig": true
+    },
+    {
+     "text": "Steuermann"
+    },
+    {
+     "text": "Koch"
+    }
+   ],
+   "tipps": [
+    "† Er soll die Stelle von Leach bekommen."
+   ]
+  }
+ ],
+ "aufloesung": "Ich sollte Geschirr spülen, bis Japan und zurück? Niemals! Leach wollte auch nicht. „Ich bin als Kajütsjunge an Bord gekommen“, sagte er trotzig. Da schlug Wolf Larsen ihn nieder. Alle sahen weg. Ich begriff: Auf diesem Schiff gab es nur einen, der bestimmte.",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 12,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Allein auf See",
+  "text": "Auf einem Schiff mitten im Meer gab es keine Polizei und kein Gericht. Der Kapitän hatte fast alle Macht. Schon damals gab es Gesetze zum Schutz der Matrosen, aber auf See half das oft wenig."
+ },
+ "bildLoesung": "buecher/seewolf/bilder/sw02_01b_leach-trotzt.svg"
+}

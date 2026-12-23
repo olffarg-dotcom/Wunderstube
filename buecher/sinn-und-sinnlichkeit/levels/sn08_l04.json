@@ -1,0 +1,150 @@
+{
+ "id": "sn08_l04",
+ "kapitel": 8,
+ "kapitelTitel": "Regen in Cleveland",
+ "level": 4,
+ "titel": "Der Gast um acht Uhr",
+ "buch": "Sinn und Sinnlichkeit (Jane Austen)",
+ "bild": "buecher/sinn-und-sinnlichkeit/bilder/sn08_04_der-gast-um-acht-uhr.svg",
+ "szene": "Es ist erst acht. Draußen tobt der Sturm. Da hört Elinor eine Kutsche! Vier Pferde, brennende Laternen! Ist das schon Mama? Sie rennt hinunter, reißt die Tür auf und erstarrt. Da steht Willoughby! „Lebt sie?“, fragt er heiser. „Ja, sie ist außer Gefahr.“ „Gott sei Dank! Bitte, hören Sie mich an. Nur zehn Minuten! Ich bin seit heute früh ohne Pause gefahren. Ich will, dass Sie mich ein kleines bisschen weniger hassen.“ Elinor schaut auf die Uhr. Dann setzt sie sich.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "ueberzeugen",
+   "aufgabe": "Willoughby will sich herausreden. Bleib gerecht und klar!",
+   "gegenueber": "Willoughby",
+   "anzeige": "Willoughby†",
+   "stufen": [
+    "aufgewühlt†",
+    "kleinlaut†",
+    "beschämt†"
+   ],
+   "reaktion": "† Er steht am Kamin und dreht seinen Hut.",
+   "runden": [
+    {
+     "einwand": "Ich hatte Schulden! Ich brauchte eine reiche Frau!",
+     "karten": [
+      {
+       "text": "„Dann hätten Sie Marianne die Wahrheit sagen müssen.“",
+       "richtig": true
+      },
+      {
+       "text": "† „Ach so, dann ist es gut.“"
+      },
+      {
+       "text": "† „Sie sind ein Dieb!“"
+      }
+     ],
+     "antwort": "† Er nickt und sieht zu Boden."
+    },
+    {
+     "einwand": "Den kalten Brief hat meine Frau geschrieben!",
+     "karten": [
+      {
+       "text": "„Aber Sie haben ihn abgeschickt.“",
+       "richtig": true
+      },
+      {
+       "text": "† „Dann ist sie schuld.“"
+      },
+      {
+       "text": "† „Der Brief war doch schön.“"
+      }
+     ],
+     "antwort": "† Darauf hat er keine Antwort."
+    },
+    {
+     "einwand": "Und Eliza? Sie war auch nicht vernünftig!",
+     "karten": [
+      {
+       "text": "„Sie waren der Ältere. Und Sie haben sie allein gelassen.“",
+       "richtig": true
+      },
+      {
+       "text": "† „Das ist lange her.“"
+      },
+      {
+       "text": "† „Welche Eliza?“"
+      }
+     ],
+     "antwort": "† Er wird rot und schweigt lange."
+    }
+   ],
+   "tipps": [
+    "† Er darf bereuen. Aber Ausreden lässt du nicht gelten."
+   ],
+   "notiz": "Willoughby sagt, er sei »zwar immer ein Dummkopf, aber nicht immer ein Schurke« gewesen. Jane Austen macht aus ihm kein Ungeheuer. Das ist schwerer auszuhalten: ein netter Mensch, der etwas Gemeines tut."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was weißt du jetzt über Willoughby?",
+   "frage": "Hat er Marianne geliebt?",
+   "optionen": [
+    {
+     "text": "Ja, aber das Geld war ihm wichtiger.",
+     "richtig": true
+    },
+    {
+     "text": "Nein, nie."
+    },
+    {
+     "text": "Ja, er heiratet sie noch."
+    }
+   ],
+   "tipps": [
+    "† Er sagt es selbst."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was weißt du jetzt über Willoughby?",
+   "frage": "Ist er jetzt glücklich?",
+   "optionen": [
+    {
+     "text": "nein",
+     "richtig": true
+    },
+    {
+     "text": "ja, sehr"
+    },
+    {
+     "text": "er weiß es nicht"
+    }
+   ],
+   "tipps": [
+    "† Er ist reich. Und er fährt durch die Sturmnacht."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was weißt du jetzt über Willoughby?",
+   "frage": "Macht eine Entschuldigung alles wieder gut?",
+   "optionen": [
+    {
+     "text": "Nein, aber sie ist ein Anfang.",
+     "richtig": true
+    },
+    {
+     "text": "Ja, sofort."
+    },
+    {
+     "text": "Nein, sie ist verboten."
+    }
+   ],
+   "tipps": [
+    "† Eliza und Marianne haben trotzdem gelitten."
+   ]
+  }
+ ],
+ "aufloesung": "„Erzählen Sie es ihr“, bat er. „Vielleicht verzeiht sie mir.“ „Sie hat Ihnen schon verziehen“, sagte Elinor. Dann fuhr er fort in den Sturm. Elinor saß lange still. Er war klug, schön und fröhlich gewesen. Und er hatte alles selbst kaputt gemacht. Er tat ihr leid. Da rollte die nächste Kutsche vor. Mama!",
+ "belohnung": {
+  "ep": 300,
+  "perlen": 30,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Sich entschuldigen",
+  "text": "Eine gute Entschuldigung hat drei Teile. Sag, was du getan hast. Sag nicht „aber“. Und frag, was du tun kannst, um es besser zu machen. Prüfe Willoughby: Wie viele Teile schafft er?"
+ },
+ "bildLoesung": "buecher/sinn-und-sinnlichkeit/bilder/sn08_04b_mutter-kommt-an.svg"
+}

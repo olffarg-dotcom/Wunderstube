@@ -1,0 +1,100 @@
+{
+ "id": "dr02_l02",
+ "kapitel": 2,
+ "kapitelTitel": "Gefangen im Schloss",
+ "level": 2,
+ "titel": "Das Haus in London",
+ "buch": "Dracula (Bram Stoker)",
+ "bild": "buecher/dracula/bilder/dr02_02_das-haus-in-london.svg",
+ "szene": "Jonathans Tagebuch. In der Bibliothek stehen lauter englische Bücher, sogar ein Fahrplan der Eisenbahn! Der Graf übt jeden Abend mit mir. „Ich will sprechen wie ein Engländer. Niemand in London soll merken, dass ich fremd bin.“ Dann erkläre ich ihm sein neues Haus. „Es heißt Carfax. Es ist uralt, aus dicken Steinen, mit hoher Mauer und dunklen Bäumen. Daneben steht eine Kapelle.“ „Sehr gut!“, sagt er. „Ich mag kein neues Haus.“ „Und nebenan ist eine Klinik für kranke Seelen.“ In seinem Atlas sind drei Orte eingekreist: London, Exeter und Whitby.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Was gehört wohin? Schloss oder Carfax?",
+   "tafeln": [
+    {
+     "id": "t1",
+     "name": "Das Schloss"
+    },
+    {
+     "id": "t2",
+     "name": "Carfax in London"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Verschlossene Türen",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Tiefe Schlucht",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Wölfe im Tal",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Hohe Mauer mit Bäumen",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Alte Kapelle",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Klinik nebenan",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Carfax ist das neue Haus bei London."
+   ],
+   "notiz": "Der Graf liebt seine englischen Bücher: »Diese Gefährten sind mir gute Freunde gewesen«. Er hat seine Reise lange geplant. Jonathan hilft ihm dabei, ohne es zu wissen."
+  }
+ ],
+ "aufloesung": "„Erzählen Sie mir alles über London!“, sagte er. Wir redeten, bis der Hahn krähte. Da sprang er auf und war weg. So war es jede Nacht. Am Tag sah ich ihn nie. Und einmal schaute ich durch einen Türspalt: Der Graf deckte selbst den Tisch und machte mein Bett! Also war sonst niemand hier. Dann war auch der Kutscher mit dem Bart … er selbst.",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 12,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Fotos für alle",
+  "text": "Jonathan fotografiert das Haus mit einem Kodak. Das war ab 1888 die erste einfache Kamera für jeden. Man drückte nur einen Knopf und schickte dann die ganze Kamera ein. Zurück kamen die fertigen Bilder."
+ },
+ "bildLoesung": "buecher/dracula/bilder/dr02_02b_der-graf-deckt-den-tisch.svg"
+}

@@ -1,0 +1,140 @@
+{
+ "id": "sw08_l05",
+ "kapitel": 8,
+ "kapitelTitel": "Tod Larsen",
+ "level": 5,
+ "titel": "Das offene Boot",
+ "buch": "Der Seewolf (Jack London)",
+ "bild": "buecher/seewolf/bilder/sw08_05_das-offene-boot.svg",
+ "szene": "Mitten in der Nacht wache ich auf. Etwas ist falsch! Ich reiße die Tür auf. Wolf Larsen hält Maud fest. Sie wehrt sich. Ohne nachzudenken stürze ich mich auf ihn und treffe ihn mit meinem Messer an der Schulter. „Nicht, bitte!“, ruft Maud. Da taumelt er plötzlich, die Hand vor den Augen. „Hump, wo sind Sie? Ich bin ein kranker Mann“, stöhnt er. Er kann nichts mehr sehen. Ich bringe ihn in seine Koje. „Trauen Sie sich eine Reise im offenen Boot zu?“, frage ich Maud. „Sechshundert Meilen?“ „Ja“, sagt sie ruhig.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Schnell, packt das Boot! Finde fünf Dinge für die Reise.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "Wasserfässer",
+     "x": 26,
+     "y": 24,
+     "r": 11
+    },
+    {
+     "id": "z2",
+     "name": "Konserven",
+     "x": 72,
+     "y": 30,
+     "r": 11
+    },
+    {
+     "id": "z3",
+     "name": "Decken",
+     "x": 47,
+     "y": 50,
+     "r": 11
+    },
+    {
+     "id": "z4",
+     "name": "Handschuhe",
+     "x": 25,
+     "y": 74,
+     "r": 11
+    },
+    {
+     "id": "z5",
+     "name": "Zusammengerolltes Segel",
+     "x": 74,
+     "y": 76,
+     "r": 11
+    }
+   ],
+   "stoerer": [],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Hier ist nichts Gesuchtes.",
+   "tipps": [
+    "† Denk an Durst, Hunger, Kälte und Wind."
+   ],
+   "notiz": "»Um meinetwillen!«, fleht Maud und hält Humphrey zurück, als er noch einmal zustechen will. Später ist er ihr dafür dankbar. Beim Abschied flüstert er durch die Tür: »Leb' wohl, Lucifer!«"
+  },
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Wie gelingt die Flucht?",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Humphrey bringt Larsen in die Koje"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Er schickt Louis vom Steuer weg"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Sie holen Essen und Decken"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Sie lassen ein Boot zu Wasser"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Humphrey hilft Maud über die Reling"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Er setzt das Segel"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Erst muss das Deck frei sein. Das Segel kommt ganz zuletzt."
+   ]
+  }
+ ],
+ "aufloesung": "Einmal kam ein Matrose an Deck, gähnte und ging wieder. Er hatte uns nicht gesehen! Zwanzig Minuten brauchte ich für das kleine Segel. „Dort liegt Japan“, sagte ich. „Sie sind ein mutiger Mann“, sagte Maud. „Und Sie sind eine mutige Frau.“ Hinter uns verschwand die Ghost in der Nacht.",
+ "belohnung": {
+  "ep": 300,
+  "perlen": 30,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Nein heißt nein",
+  "text": "Niemand darf einen anderen gegen seinen Willen festhalten oder anfassen. Wem so etwas passiert, der hat keine Schuld. Hilfe holen ist richtig, zum Beispiel bei Eltern, Lehrern oder beim Hilfetelefon."
+ },
+ "bildLoesung": "buecher/seewolf/bilder/sw08_05b_allein-auf-dem-meer.svg"
+}

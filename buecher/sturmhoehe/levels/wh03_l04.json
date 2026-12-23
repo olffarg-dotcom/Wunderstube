@@ -1,0 +1,90 @@
+{
+ "id": "wh03_l04",
+ "kapitel": 3,
+ "kapitelTitel": "Cathy und Heathcliff",
+ "level": 4,
+ "titel": "Mach mich fein, Nelly!",
+ "buch": "Sturmhöhe (Emily Brontë)",
+ "bild": "buecher/sturmhoehe/bilder/wh03_04_mach-mich-fein-nelly.svg",
+ "szene": "„Nelly, mach mich fein! Ich will wieder brav sein“, sagt Heathcliff. Heute kommen Edgar und Isabella zu Besuch. „Das wurde Zeit“, sage ich. „Cathy hat deinetwegen geweint.“ „Ich habe auch geweint, und ich hatte mehr Grund!“ Ich hole Wasser und Kamm. Er schaut auf seine groben Hände. „Edgar hat blondes Haar und helle Haut. Er ist reich. Auch wenn ich ihn zwanzigmal umwerfe, werde ich nicht schöner.“ Da muss ich ihm Mut machen. Er soll nicht neidisch sein, sondern stolz.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "ueberzeugen",
+   "aufgabe": "Mach Heathcliff Mut! Was sagt Nelly zu ihm?",
+   "gegenueber": "Heathcliff",
+   "anzeige": "Heathcliff†",
+   "stufen": [
+    "traurig†",
+    "hört zu†",
+    "lächelt†"
+   ],
+   "reaktion": "† Er lässt den Kopf hängen.",
+   "runden": [
+    {
+     "einwand": "Cathy ist jetzt eine feine Dame.",
+     "karten": [
+      {
+       "text": "„Geh freundlich auf sie zu, dann ist alles gut.“",
+       "richtig": true
+      },
+      {
+       "text": "† „Dann versteck dich lieber.“"
+      },
+      {
+       "text": "† „Sag ihr, ihr Kleid ist hässlich.“"
+      }
+     ],
+     "antwort": "† Sie hat ihn vermisst."
+    },
+    {
+     "einwand": "Ich hätte so gern blondes Haar!",
+     "karten": [
+      {
+       "text": "„Schau in den Spiegel: Du hast schöne dunkle Augen.“",
+       "richtig": true
+      },
+      {
+       "text": "† „Wir färben dein Haar mit Mehl.“"
+      },
+      {
+       "text": "† „Ja, das wäre viel besser.“"
+      }
+     ],
+     "antwort": "† Seine Augen sind dunkel. Lass sie fröhlich schauen."
+    },
+    {
+     "einwand": "Keiner weiß, woher ich komme.",
+     "karten": [
+      {
+       "text": "„Vielleicht war dein Vater ein Kaiser!“",
+       "richtig": true
+      },
+      {
+       "text": "† „Das ist ja auch schlimm.“"
+      },
+      {
+       "text": "† „Frag doch den Josef.“"
+      }
+     ],
+     "antwort": "† Stell dir etwas Wunderbares vor."
+    }
+   ],
+   "tipps": [
+    "† Schimpf nicht und mach keinen anderen schlecht. Zeig ihm, was an ihm selbst schön ist."
+   ],
+   "notiz": "»Nelly, mach mich fein, ich bin wieder vernünftig!«, bittet Heathcliff im Buch. Nelly denkt sich für ihn aus, sein Vater sei Kaiser von China und seine Mutter eine indische Königin. Ein einziger böser Satz von Hindley macht alles kaputt."
+  }
+ ],
+ "aufloesung": "Heathcliff strahlte. Er sah wirklich hübsch aus. Da hielten draußen die Kutschen. „Geh nur hin!“, sagte ich. Aber in der Tür stieß er mit Hindley zusammen. „Raus mit ihm!“, rief Hindley. „Auf den Dachboden, bis das Essen vorbei ist!“ Und er zog ihn an seinen frisch gekämmten Locken. Mir tat das Herz weh.",
+ "belohnung": {
+  "ep": 140,
+  "perlen": 14,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Schön sein",
+  "text": "Was als schön gilt, ändert sich mit der Zeit und ist überall anders. Damals war in England helle Haut Mode, weil reiche Leute nicht auf dem Feld arbeiteten. Heute lachen wir darüber. Freundliche Augen waren immer schön."
+ },
+ "bildLoesung": "buecher/sturmhoehe/bilder/wh03_04b_auf-den-dachboden.svg"
+}

@@ -1,0 +1,107 @@
+{
+ "id": "sh09_l02",
+ "kapitel": 9,
+ "kapitelTitel": "Toby auf der Fährte",
+ "level": 2,
+ "titel": "Quer durch London",
+ "buch": "Sherlock Holmes (Arthur Conan Doyle)",
+ "bild": "buecher/sherlock-holmes/bilder/sh09_02_quer-durch-london.webp",
+ "szene": "Drei Uhr früh. Holmes ist barfuß über das Dach geklettert, genau wie der Kleine. Unten hält er Toby ein Tuch mit Kreosot vor die Nase. Der Hund schnuppert, den Kopf ganz schief. Dann bellt er los und zieht an der Leine! Wir rennen vom Wasserfass durch den Garten bis zur Mauer. Hinüber! Auf der Landstraße wird es langsam hell. Toby schaut nicht nach links und nicht nach rechts. Immer weiter geht es, durch die Kennington-Lane und durch viele kleine Seitenstraßen, bis zum Knights-Platz. Die Täter haben einen Zickzackweg genommen, damit sie keiner sieht.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Folge Toby durch das schlafende London.",
+   "breite": 7,
+   "hoehe": 10,
+   "wegpunkte": [
+    {
+     "x": 1,
+     "y": 0,
+     "name": "Wasserfass"
+    },
+    {
+     "x": 3,
+     "y": 1,
+     "name": "Gartenmauer"
+    },
+    {
+     "x": 5,
+     "y": 3,
+     "name": "Landstraße"
+    },
+    {
+     "x": 3,
+     "y": 5,
+     "name": "Kennington-Lane"
+    },
+    {
+     "x": 1,
+     "y": 6,
+     "name": "Milesstraße"
+    },
+    {
+     "x": 3,
+     "y": 9,
+     "name": "Knights-Platz"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 3,
+     "y": 2,
+     "kurz": "F",
+     "name": "Hauptstraße mit Fuhrwerken†"
+    },
+    {
+     "x": 3,
+     "y": 3,
+     "kurz": "F",
+     "name": "Hauptstraße mit Fuhrwerken†"
+    },
+    {
+     "x": 4,
+     "y": 4,
+     "kurz": "F",
+     "name": "Hauptstraße mit Fuhrwerken†"
+    },
+    {
+     "x": 2,
+     "y": 7,
+     "kurz": "H",
+     "name": "Fremde Hunde†"
+    },
+    {
+     "x": 2,
+     "y": 8,
+     "kurz": "H",
+     "name": "Fremde Hunde†"
+    },
+    {
+     "x": 3,
+     "y": 8,
+     "kurz": "H",
+     "name": "Fremde Hunde†"
+    }
+   ],
+   "zuglimitPuffer": 3,
+   "rasterHinweis": "† Lage frei gezeichnet",
+   "tipps": [
+    "† Weiche den Fuhrwerken nach rechts aus. An den fremden Hunden geht es außen vorbei."
+   ],
+   "minZuege": 19,
+   "notiz": "»Guter, alter Toby!«, lockt Holmes den Hund. Unterwegs freut er sich über den Sonnenaufgang. Eine kleine rosa Wolke sehe aus wie die Feder »eines Riesenflamingos«."
+  }
+ ],
+ "aufloesung": "Am Knights-Platz blieb Toby plötzlich stehen. Er lief vor und zurück, ein Ohr oben, das andere unten. Er sah uns an, als wollte er sagen: Und nun? „Was hat er denn?“, brummte Holmes. „Die Täter sind doch nicht mit einem Ballon weggeflogen!“ Dann zog Toby wieder los, schneller als je zuvor.",
+ "belohnung": {
+  "ep": 260,
+  "perlen": 26,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Sechs Meilen",
+  "text": "So weit laufen Holmes, Watson und Toby in dieser Nacht. Eine englische Meile hat etwa 1,6 Kilometer. Das sind fast zehn Kilometer, und zwar im Laufschritt!"
+ },
+ "bildLoesung": "buecher/sherlock-holmes/bilder/sh09_02b_toby-ist-ratlos.webp"
+}

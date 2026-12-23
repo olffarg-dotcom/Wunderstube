@@ -1,0 +1,92 @@
+{
+ "id": "fr06_l03",
+ "kapitel": 6,
+ "kapitelTitel": "Allein",
+ "level": 3,
+ "titel": "William",
+ "buch": "Frankenstein (Mary Shelley)",
+ "bild": "buecher/frankenstein/bilder/fr06_03_william.svg",
+ "szene": "Das Geschöpf erzählt. Endlich war ich bei Genf. Müde legte ich mich zwischen die Büsche. Da kam ein kleiner Junge angehüpft, mit Locken und blauen Augen. Ich dachte: Er ist noch so klein! Vielleicht hat er noch nicht gelernt, sich zu fürchten. Vielleicht kann er mein Freund werden! Ich nahm seine Hand. „Hab keine Angst!“ Aber er schrie: „Lass mich los, du Ungeheuer! Mein Papa heißt Frankenstein! Der bestraft dich!“ Frankenstein? Dein Name, Viktor! Da wurde alles in mir schwarz.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Ordne, wie es dazu kam. Denk auch an vorher!",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Viktor lässt das Geschöpf allein"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Die Leute werfen Steine"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Felix jagt es fort"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Es rettet ein Mädchen, und jemand schießt"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Es trifft William"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Es hört den Namen Frankenstein"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Beginne ganz am Anfang, in der Werkstatt."
+   ],
+   "notiz": "Das Geschöpf hofft zuerst, dass »dieses kleine Geschöpf ohne Vorurteil war«. Es wollte einen Freund. Was es dann tut, ist durch nichts zu entschuldigen, auch wenn wir wissen, wie es so weit kam."
+  }
+ ],
+ "aufloesung": "Ich wollte nur, dass er still ist. Dann war er für immer still. Ich nahm sein Kettchen mit dem Bild deiner Mutter. In einer Scheune schlief eine junge Frau. Ihr steckte ich es in die Tasche. Alle sollten so unglücklich sein wie ich! Es war das Schlimmste, was ich je getan habe.",
+ "belohnung": {
+  "ep": 200,
+  "perlen": 20,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Erklären und entschuldigen",
+  "text": "Man kann verstehen, warum jemand etwas Böses getan hat, und es trotzdem falsch finden. Verstehen hilft uns, es beim nächsten Mal zu verhindern. Verantwortlich bleibt der, der es tut."
+ },
+ "bildLoesung": "buecher/frankenstein/bilder/fr06_03b_das-kettchen.svg"
+}

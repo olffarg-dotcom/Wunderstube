@@ -1,0 +1,107 @@
+{
+ "id": "sh03_l05",
+ "kapitel": 3,
+ "kapitelTitel": "Der Ring als Köder",
+ "level": 5,
+ "titel": "Hinten auf der Droschke",
+ "buch": "Sherlock Holmes (Arthur Conan Doyle)",
+ "bild": "buecher/sherlock-holmes/bilder/sh03_05_hinten-auf-der-droschke.webp",
+ "szene": "Es wird zehn, es wird elf. Erst kurz vor Mitternacht kommt Holmes zurück und lacht schallend. „Das darf die Polizei nie erfahren! Die Alte winkte eine Droschke heran. ‚Nach Houndsditch!‘, rief sie laut. Kaum war sie eingestiegen, da sprang ich hinten auf. Und los ging die wilde Fahrt.“ Hilf Holmes auf seinem Weg! Die Droschke rasselt von der Bakerstraße quer durch die Stadt bis nach Houndsditch.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Folge der Droschke durch die Straßen von der Bakerstraße nach Houndsditch.",
+   "breite": 7,
+   "hoehe": 10,
+   "wegpunkte": [
+    {
+     "x": 0,
+     "y": 1,
+     "name": "Bakerstraße"
+    },
+    {
+     "x": 2,
+     "y": 0,
+     "name": "Droschkenstand"
+    },
+    {
+     "x": 4,
+     "y": 2,
+     "name": "Marktplatz"
+    },
+    {
+     "x": 5,
+     "y": 5,
+     "name": "Brücke"
+    },
+    {
+     "x": 2,
+     "y": 6,
+     "name": "Kirche"
+    },
+    {
+     "x": 4,
+     "y": 9,
+     "name": "Houndsditch"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 2,
+     "y": 2,
+     "kurz": "B",
+     "name": "Baustelle†"
+    },
+    {
+     "x": 2,
+     "y": 3,
+     "kurz": "B",
+     "name": "Baustelle†"
+    },
+    {
+     "x": 3,
+     "y": 3,
+     "kurz": "B",
+     "name": "Baustelle†"
+    },
+    {
+     "x": 3,
+     "y": 7,
+     "kurz": "S",
+     "name": "Sackgasse†"
+    },
+    {
+     "x": 4,
+     "y": 7,
+     "kurz": "S",
+     "name": "Sackgasse†"
+    },
+    {
+     "x": 3,
+     "y": 6,
+     "kurz": "S",
+     "name": "Sackgasse†"
+    }
+   ],
+   "zuglimitPuffer": 4,
+   "rasterHinweis": "† Lage frei gezeichnet",
+   "tipps": [
+    "† Fahr oben an der Baustelle vorbei. Zum Ziel geht es ganz unten entlang."
+   ],
+   "minZuege": 20,
+   "notiz": "»Um nichts in der Welt möchte ich, daß die Geheimpolizisten von meinem Erlebnis Wind bekämen«, sagt Holmes. Wer der verkleidete junge Mann war, erfährt man übrigens nie. Auch das ganze Buch verrät es nicht."
+  }
+ ],
+ "aufloesung": "„Der Kutscher hielt, stieg ab und öffnete die Tür“, erzählte Holmes. „Und die Droschke war leer!“ „Die alte Frau ist aus dem fahrenden Wagen gesprungen?“, rief ich. „Alte Frau? Die alten Weiber waren wir! Das war ein junger Mann, flink und ein großartiger Schauspieler.“ Noch tief in der Nacht hörte ich seine Geige.",
+ "belohnung": {
+  "ep": 180,
+  "perlen": 18,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Hinten aufspringen",
+  "text": "Im Buch sagt Holmes, das müsse jeder Detektiv können. In Wirklichkeit war es sehr gefährlich, denn man konnte leicht unter die Räder kommen. Bitte nicht nachmachen!"
+ },
+ "bildLoesung": "buecher/sherlock-holmes/bilder/sh03_05b_die-leere-droschke.webp"
+}

@@ -1,0 +1,85 @@
+{
+ "id": "wh09_l01",
+ "kapitel": 9,
+ "kapitelTitel": "Gefangen",
+ "level": 1,
+ "titel": "Treffen in der Heide",
+ "buch": "Sturmhöhe (Emily Brontë)",
+ "bild": "buecher/sturmhoehe/bilder/wh09_01_treffen-in-der-heide.svg",
+ "szene": "Linton schreibt immer wieder: „Lieber Onkel, darf ich Cathy im Freien treffen?“ Edgar ist sehr krank. Er denkt: Vielleicht ist es gut, wenn sie nicht allein bleibt. Also erlaubt er es. Doch Linton ist nicht am Treffpunkt. Er liegt weit oben in der Heide, kurz vor Wuthering Heights. Er ist so schwach, dass er kaum stehen kann. „Geht es dir besser?“, fragt Cathy. „Ja, ja, viel besser“, sagt er und schläft fast ein. Dann schreckt er hoch. „Ist das mein Vater? Sag ihm, ich war lustig! Und komm am Donnerstag wieder!“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Etwas stimmt hier nicht. Was hast du bemerkt?",
+   "frage": "Wie geht es Linton wirklich?",
+   "optionen": [
+    {
+     "text": "sehr schlecht",
+     "richtig": true
+    },
+    {
+     "text": "viel besser"
+    },
+    {
+     "text": "so gut wie immer"
+    }
+   ],
+   "tipps": [
+    "† Er kann kaum stehen."
+   ],
+   "notiz": "»Hier ist es doch eigentlich so wie in deinem Paradies«, sagt Cathy zu Linton: Sonne, Heide, Stille. Aber sein perfekter Sommertag macht ihm keine Freude mehr. Die Angst ist stärker."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Etwas stimmt hier nicht. Was hast du bemerkt?",
+   "frage": "Vor wem hat er Angst?",
+   "optionen": [
+    {
+     "text": "vor seinem Vater",
+     "richtig": true
+    },
+    {
+     "text": "vor Cathy"
+    },
+    {
+     "text": "vor Nelly"
+    }
+   ],
+   "tipps": [
+    "† Er schreckt aus dem Schlaf hoch."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Etwas stimmt hier nicht. Was hast du bemerkt?",
+   "frage": "Warum sollen alle glauben, er sei gesund?",
+   "optionen": [
+    {
+     "text": "Sein Vater hat es ihm befohlen.",
+     "richtig": true
+    },
+    {
+     "text": "Er will angeben."
+    },
+    {
+     "text": "Er will heute reiten."
+    }
+   ],
+   "tipps": [
+    "† Edgar darf nicht merken, wie krank er ist."
+   ]
+  }
+ ],
+ "aufloesung": "„Er ist gar nicht froh, dass ich da bin“, sagte Cathy auf dem Heimweg. „Er tut nur so. Aber warum?“ Sie war gekränkt, und sie hatte Mitleid. Ich hätte Edgar sagen sollen, wie krank der Junge aussah. Aber ich wollte ihn nicht beunruhigen. So erfuhr er nichts, und das war ein Fehler.",
+ "belohnung": {
+  "ep": 260,
+  "perlen": 26,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Schwindsucht",
+  "text": "So nannte man früher die Tuberkulose, eine Krankheit der Lunge. Die Menschen wurden immer dünner und schwächer. Heute kann man sie mit Medikamenten heilen, wenn man sie früh erkennt. Damals gab es noch kein Mittel."
+ },
+ "bildLoesung": "buecher/sturmhoehe/bilder/wh09_01b_ist-das-mein-vater.svg"
+}

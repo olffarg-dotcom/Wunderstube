@@ -1,0 +1,85 @@
+{
+ "id": "sn02_l02",
+ "kapitel": 2,
+ "kapitelTitel": "Barton Cottage",
+ "level": 2,
+ "titel": "Der Mann mit der Flanellweste",
+ "buch": "Sinn und Sinnlichkeit (Jane Austen)",
+ "bild": "buecher/sinn-und-sinnlichkeit/bilder/sn02_02_der-mann-mit-der-flanellweste.svg",
+ "szene": "In Barton Park ist noch ein Gast: Oberst Brandon. Er ist ernst und still, über fünfunddreißig und sehr höflich. Als Marianne Klavier spielt, reden alle anderen weiter. Sir John klatscht laut, am falschen Ende. Nur Oberst Brandon hört richtig zu. Mrs. Jennings weiß sofort Bescheid: „Er ist verliebt in Marianne!“ Marianne lacht. „Der? Der ist doch uralt! Er hat Schmerzen in der Schulter und trägt eine Weste aus Flanell! Der braucht keine Frau, der braucht eine Krankenschwester.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Ist Marianne gerecht?",
+   "frage": "Wer hört Marianne wirklich zu?",
+   "optionen": [
+    {
+     "text": "Oberst Brandon",
+     "richtig": true
+    },
+    {
+     "text": "Sir John"
+    },
+    {
+     "text": "Lady Middleton"
+    }
+   ],
+   "tipps": [
+    "† Er klatscht nicht laut. Er lauscht."
+   ],
+   "notiz": "Marianne sagt: »eine Flanellweste ist für mich unweigerlich mit Schmerzen, Krämpfen, Rheumatismus verbunden«. Merk dir diese Weste! Sie kommt ganz am Ende des Buchs noch einmal vor."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Ist Marianne gerecht?",
+   "frage": "Warum findet Marianne ihn alt?",
+   "optionen": [
+    {
+     "text": "Er trägt eine Flanellweste.",
+     "richtig": true
+    },
+    {
+     "text": "Er hat keine Zähne."
+    },
+    {
+     "text": "Er schläft ein."
+    }
+   ],
+   "tipps": [
+    "† Dabei ist er erst Mitte dreißig."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Ist Marianne gerecht?",
+   "frage": "Was übersieht sie?",
+   "optionen": [
+    {
+     "text": "dass er sie versteht",
+     "richtig": true
+    },
+    {
+     "text": "dass er arm ist"
+    },
+    {
+     "text": "dass er singt"
+    }
+   ],
+   "tipps": [
+    "† Er mag ihre Musik mehr als alle anderen."
+   ]
+  }
+ ],
+ "aufloesung": "„Mama ist vierzig“, sagte Elinor. „Ist sie auch uralt?“ „Mama ist etwas anderes!“ Elinor musste lachen. „Hätte der Oberst Fieber, fändest du ihn gleich viel interessanter. Gib es zu!“ Marianne gab es nicht zu. Aber Elinor mochte den stillen Mann. Irgendetwas in seinem Leben hatte ihn sehr traurig gemacht.",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 12,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Flanell",
+  "text": "Das ist ein weicher, angerauter Stoff. Er hält viel Luft fest und wärmt darum gut. Schlafanzüge und Holzfällerhemden sind oft aus Flanell. In Häusern ohne Heizung war das sehr vernünftig."
+ },
+ "bildLoesung": "buecher/sinn-und-sinnlichkeit/bilder/sn02_02b_schwestern-lachen.svg"
+}

@@ -1,0 +1,46 @@
+{
+ "id": "sh02_l04",
+ "kapitel": 2,
+ "kapitelTitel": "Das leere Haus",
+ "level": 4,
+ "titel": "Das Wort an der Wand",
+ "buch": "Sherlock Holmes (Arthur Conan Doyle)",
+ "bild": "buecher/sherlock-holmes/bilder/sh02_04_das-wort-an-der-wand.webp",
+ "szene": "Lestrade strahlt. In einer dunklen Ecke ist die Tapete abgerissen. Er zündet ein Streichholz an und hält es an die Wand. Dort steht in großen, roten Buchstaben ein Wort: RACHE. „Mit Blut geschrieben!“, flüstert er. „Beim Licht der Kerze!“ Mir läuft es kalt über den Rücken. Holmes holt Maßband und Lupe heraus. Er misst, kriecht über den Boden, legt sich flach hin, pfeift und murmelt vor sich hin. Wie ein Jagdhund auf der Fährte! Dann schaut er sich jeden Buchstaben genau an. Das Streichholz flackert. Gleich ist es aus.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "abfolge",
+   "aufgabe": "Buchstaben leuchten im Licht des Streichholzes auf. Merke dir ihre Reihenfolge und tippe sie nach.",
+   "bewegungen": [
+    "R",
+    "A",
+    "C",
+    "H",
+    "E"
+   ],
+   "runden": [
+    3,
+    4,
+    5
+   ],
+   "anzeigeMs": 1600,
+   "tipps": [
+    "† Am Ende steht ein ganzes Wort da. Lies es leise mit."
+   ],
+   "wort": "Buchstaben",
+   "notiz": "»Man sagt, das Genie sei nichts als unermüdliche Ausdauer«, meint Holmes beim Suchen. Er hält das zwar für falsch. Zur Arbeit eines Detektivs aber passe es."
+  }
+ ],
+ "aufloesung": "Zwanzig Minuten lang suchte Holmes. Vom Boden kratzte er ein Häufchen graue Asche und steckte es in einen Umschlag. „Nun, was halten Sie davon?“, fragten die beiden Polizisten. „Ach, Sie machen das so gut“, sagte Holmes, „da will ich nicht stören.“ Dann drehte er sich an der Tür noch einmal um.",
+ "belohnung": {
+  "ep": 150,
+  "perlen": 15,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Rache oder Rachel?",
+  "text": "Auch im englischen Buch steht das deutsche Wort „Rache“ an der Wand. Dort glaubt Lestrade, jemand wollte „Rachel“ schreiben. In unserer alten Übersetzung fehlt dieser Witz."
+ },
+ "bildLoesung": "buecher/sherlock-holmes/bilder/sh02_04b_mit-der-lupe.webp"
+}

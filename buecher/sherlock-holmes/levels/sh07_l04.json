@@ -1,0 +1,119 @@
+{
+ "id": "sh07_l04",
+ "kapitel": 7,
+ "kapitelTitel": "Sechs Perlen",
+ "level": 4,
+ "titel": "Fahrt ins Ungewisse",
+ "buch": "Sherlock Holmes (Arthur Conan Doyle)",
+ "bild": "buecher/sherlock-holmes/bilder/sh07_04_fahrt-ins-ungewisse.webp",
+ "szene": "Am Theater drängen sich die Leute. An der dritten Säule spricht uns ein kleiner Mann in Kutscherkleidung an. „Ist auch keiner von der Polizei dabei?“ „Darauf gebe ich Ihnen mein Wort“, sagt Fräulein Morstan. Ein Pfiff, und eine Kutsche kommt. Los geht es durch den dichten Nebel! Bald weiß ich nicht mehr, wo wir sind. Aber Holmes kennt jede Straße. „Rochester Row“, murmelt er. „Vincent Square. Jetzt die Vauxhall-Brücke, sehen Sie, dort ist der Fluss! Wordsworth Road. Nun die Larkhall-Gasse.“ Dann halten wir vor einem dunklen Haus.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Folge der Kutsche durch den Nebel.",
+   "breite": 7,
+   "hoehe": 10,
+   "wegpunkte": [
+    {
+     "x": 1,
+     "y": 0,
+     "name": "Theater"
+    },
+    {
+     "x": 4,
+     "y": 1,
+     "name": "Rochester Row"
+    },
+    {
+     "x": 2,
+     "y": 3,
+     "name": "Vincent Square"
+    },
+    {
+     "x": 5,
+     "y": 5,
+     "name": "Vauxhall-Brücke"
+    },
+    {
+     "x": 2,
+     "y": 7,
+     "name": "Larkhall-Gasse"
+    },
+    {
+     "x": 4,
+     "y": 9,
+     "name": "Das dunkle Haus"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 0,
+     "y": 5,
+     "kurz": "T",
+     "name": "Themse abseits der Brücke†"
+    },
+    {
+     "x": 1,
+     "y": 5,
+     "kurz": "T",
+     "name": "Themse abseits der Brücke†"
+    },
+    {
+     "x": 2,
+     "y": 5,
+     "kurz": "T",
+     "name": "Themse abseits der Brücke†"
+    },
+    {
+     "x": 3,
+     "y": 5,
+     "kurz": "T",
+     "name": "Themse abseits der Brücke†"
+    },
+    {
+     "x": 4,
+     "y": 5,
+     "kurz": "T",
+     "name": "Themse abseits der Brücke†"
+    },
+    {
+     "x": 3,
+     "y": 8,
+     "kurz": "G",
+     "name": "Gesperrte Gasse†"
+    },
+    {
+     "x": 4,
+     "y": 8,
+     "kurz": "G",
+     "name": "Gesperrte Gasse†"
+    },
+    {
+     "x": 3,
+     "y": 7,
+     "kurz": "G",
+     "name": "Gesperrte Gasse†"
+    }
+   ],
+   "zuglimitPuffer": 3,
+   "rasterHinweis": "† Lage frei gezeichnet",
+   "tipps": [
+    "† Über die Themse kommst du nur auf der Brücke, rechts im Bild."
+   ],
+   "minZuege": 22,
+   "notiz": "»Unser Abenteuer scheint uns nicht gerade in vornehme Stadtteile zu führen«, sagt Holmes unterwegs. Die neuen Häuser am Stadtrand nennt Watson »die Riesenfühlhörner«, die London aufs Land hinausstreckt."
+  }
+ ],
+ "aufloesung": "Alle Häuser ringsum standen leer. Nur in einem Küchenfenster schimmerte Licht. Wir klopften. Sofort öffnete ein indischer Diener mit gelbem Turban und gelber Schärpe. „Der Herr erwartet Sie“, sagte er. Und aus dem Haus rief eine hohe, dünne Stimme: „Bring sie herein! Bring sie gleich zu mir herein!“",
+ "belohnung": {
+  "ep": 240,
+  "perlen": 24,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Londoner Nebel",
+  "text": "Der gelbe Nebel kam vom Rauch der vielen Kohleöfen. Er brannte in den Augen und machte krank. Erst 1956 wurde das Heizen mit rauchender Kohle in vielen Stadtteilen verboten."
+ },
+ "bildLoesung": "buecher/sherlock-holmes/bilder/sh07_04b_der-diener-oeffnet.webp"
+}

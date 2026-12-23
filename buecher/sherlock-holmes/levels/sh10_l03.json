@@ -1,0 +1,128 @@
+{
+ "id": "sh10_l03",
+ "kapitel": 10,
+ "kapitelTitel": "Jagd auf der Themse",
+ "level": 3,
+ "titel": "Volle Fahrt voraus",
+ "buch": "Sherlock Holmes (Arthur Conan Doyle)",
+ "bild": "buecher/sherlock-holmes/bilder/sh10_03_volle-fahrt-voraus.webp",
+ "szene": "Die Aurora schießt aus der Werft! „Hinterher!“, ruft Holmes. „Mehr Kohlen!“ Die Maschine stöhnt, Funken fliegen, das ganze Boot bebt. Wir jagen an Kähnen und Dampfern vorbei. Plötzlich ein Schlepper mit drei Kähnen, mitten im Weg! Wir weichen gerade noch aus. Wieder zieht die Aurora davon. Wir rasen vorbei an den West-India-Docks, um den Bogen bei Deptford, an Greenwich vorbei. Langsam kommen wir näher. Jetzt sehe ich den Mann mit dem Holzbein. Er ballt die Fäuste. Neben ihm steht sein kleiner Gefährte in einer dunklen Decke. Er hebt ein Rohr an den Mund.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Hol die Aurora ein! Steuere das Polizeiboot die Themse hinunter.",
+   "breite": 7,
+   "hoehe": 10,
+   "wegpunkte": [
+    {
+     "x": 0,
+     "y": 2,
+     "name": "Tower"
+    },
+    {
+     "x": 2,
+     "y": 2,
+     "name": "Werft"
+    },
+    {
+     "x": 5,
+     "y": 1,
+     "name": "West-India-Docks"
+    },
+    {
+     "x": 4,
+     "y": 5,
+     "name": "Bogen bei Deptford"
+    },
+    {
+     "x": 1,
+     "y": 6,
+     "name": "Greenwich"
+    },
+    {
+     "x": 5,
+     "y": 9,
+     "name": "Blackwall"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 3,
+     "y": 2,
+     "kurz": "K",
+     "name": "Schlepper mit Kähnen"
+    },
+    {
+     "x": 3,
+     "y": 3,
+     "kurz": "K",
+     "name": "Schlepper mit Kähnen"
+    },
+    {
+     "x": 4,
+     "y": 3,
+     "kurz": "K",
+     "name": "Schlepper mit Kähnen"
+    },
+    {
+     "x": 2,
+     "y": 7,
+     "kurz": "H",
+     "name": "Handelsschiff"
+    },
+    {
+     "x": 3,
+     "y": 7,
+     "kurz": "H",
+     "name": "Handelsschiff"
+    },
+    {
+     "x": 3,
+     "y": 8,
+     "kurz": "H",
+     "name": "Handelsschiff"
+    }
+   ],
+   "zuglimitPuffer": 3,
+   "rasterHinweis": "† Lage frei gezeichnet",
+   "tipps": [
+    "† Am Schlepper fährst du oben vorbei, am Handelsschiff ganz unten."
+   ],
+   "minZuege": 22,
+   "notiz": "»Mehr Kohlen, ihr Leute, mehr Kohlen!«, schreit Holmes in den Maschinenraum. Watson hat schon viel erlebt. Aber nichts hat ihn so aufgeregt »als diese wahnsinnige Menschenjagd auf dem Themsefluß«."
+  },
+  {
+   "mechanik": "abfolge",
+   "aufgabe": "Die Zeichen im Maschinenraum leuchten auf. Merke dir die Folge und gib sie weiter.",
+   "bewegungen": [
+    "Kohle",
+    "Dampf",
+    "Links",
+    "Kohle",
+    "Rechts"
+   ],
+   "runden": [
+    3,
+    4,
+    5
+   ],
+   "anzeigeMs": 1600,
+   "tipps": [
+    "† Sprich leise mit: Kohle, Dampf, links, Kohle, rechts."
+   ],
+   "wort": "Zeichen"
+  }
+ ],
+ "aufloesung": "Holmes und ich schossen im selben Moment. Der Kleine stürzte in den Fluss und tauchte nicht mehr auf. Die Aurora lief auf Grund. Der andere sprang ans Ufer, aber sein Holzbein sank tief in den Schlamm. Er steckte fest! Mit einem Seil zogen wir ihn an Bord. Dicht neben uns steckte ein schwarzer Dorn im Holz. Das war knapp.",
+ "belohnung": {
+  "ep": 340,
+  "perlen": 34,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Die Menschen der Andamanen",
+  "text": "Doyle beschreibt den kleinen Mann im Buch wie ein Ungeheuer. Das ist falsch und verletzend. Solche Bücher prägten damals das Bild von fremden Völkern. Die Ureinwohner der Andamanen sind Jäger und Fischer. Viele starben nach der Ankunft der Briten an fremden Krankheiten."
+ },
+ "bildLoesung": "buecher/sherlock-holmes/bilder/sh10_03b_im-schlamm.webp"
+}

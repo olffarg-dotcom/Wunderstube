@@ -1,0 +1,92 @@
+{
+ "id": "sw03_l02",
+ "kapitel": 3,
+ "kapitelTitel": "Macht ist Recht",
+ "level": 2,
+ "titel": "Achtzig Fuß über Deck",
+ "buch": "Der Seewolf (Jack London)",
+ "bild": "buecher/seewolf/bilder/sw03_02_achtzig-fuss-ueber-deck.svg",
+ "szene": "Harrison ist ein Bauernjunge und zum ersten Mal auf See. Hoch oben klemmt ein Tau. „Klettere hinaus!“, befiehlt Johansen. Er war erst Matrose und ist jetzt Steuermann. Harrison hat furchtbare Angst. Achtzig Fuß unter ihm ist das Deck! Trotzdem kriecht er los. Das Tau unter ihm schlägt hin und her. Auf halbem Weg fährt ein Windstoß in das Segel. Harrison rutscht ab und klammert sich im letzten Moment fest. Dann kommt er nicht mehr vor und nicht zurück. Johnson will ihn holen. „Runter!“, brüllt Wolf Larsen. „Der Mann gehört mir!“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Was geschieht mit Harrison?",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Hoch oben klemmt ein Tau"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Johansen schickt Harrison hinaus"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Harrison kriecht los"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Ein Windstoß fährt in das Segel"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Er klammert sich fest"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Johnson will ihn holen"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Geholfen wird erst, als Harrison schon festhängt."
+   ],
+   "notiz": "»Der Mann gehört mir, und wenn es mir paßt, kann ich Suppe aus ihm kochen und sie essen«, sagt Wolf Larsen. Humphrey fragt ihn später, ob ein Leben denn gar keinen Wert habe. »Wert? Was für Wert?«, antwortet er."
+  }
+ ],
+ "aufloesung": "Lange hing der Junge dort oben wie ein Käfer. Keiner durfte ihm helfen. Beim Abendbrot redeten alle über etwas anderes. Erst nach sechs Uhr sah ich ihn über das Deck wanken. Er hatte den Mut gefunden, allein herunterzuklettern. Ich hätte weinen können vor Freude.",
+ "belohnung": {
+  "ep": 140,
+  "perlen": 14,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Fuß als Maß",
+  "text": "Seeleute messen oft in Fuß. Ein englischer Fuß ist etwa dreißig Zentimeter lang. Achtzig Fuß sind gut vierundzwanzig Meter. So hoch ist ein Haus mit acht Stockwerken."
+ },
+ "bildLoesung": "buecher/seewolf/bilder/sw03_02b_johnson-will-helfen.svg"
+}

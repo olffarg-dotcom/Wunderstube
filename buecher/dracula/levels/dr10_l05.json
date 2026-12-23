@@ -1,0 +1,85 @@
+{
+ "id": "dr10_l05",
+ "kapitel": 10,
+ "kapitelTitel": "Wettlauf mit der Sonne",
+ "level": 5,
+ "titel": "Sieben Jahre später",
+ "buch": "Dracula (Bram Stoker)",
+ "bild": "buecher/dracula/bilder/dr10_05_sieben-jahre-spaeter.svg",
+ "szene": "Jonathans Notiz. Sieben Jahre sind vergangen. Mina und ich haben einen kleinen Sohn. Er hat an dem Tag Geburtstag, an dem Quincey starb. Alle Freunde stecken in seinem Namen, aber wir rufen ihn Quincey. In diesem Sommer fuhren wir noch einmal nach Transsilvanien. Blumen blühen, wo damals Schnee lag. Das Schloss steht noch hoch oben, ganz leer. Doktor Seward und Arthur sind glücklich verheiratet. Und der Professor sitzt bei uns am Kamin, mit unserem Jungen auf den Knien.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was ist aus allen geworden?",
+   "frage": "Nach wem heißt der kleine Junge?",
+   "optionen": [
+    {
+     "text": "nach Quincey Morris",
+     "richtig": true
+    },
+    {
+     "text": "nach dem Grafen"
+    },
+    {
+     "text": "nach Renfield"
+    }
+   ],
+   "tipps": [
+    "† So bleibt der tapfere Freund bei ihnen."
+   ],
+   "notiz": "Das Buch endet mit den Worten des Professors: »Wir wollen keine Beweise; wir verlangen von niemandem, dass er uns glaubt!« So kann jeder selbst entscheiden, ob er die Geschichte glaubt."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was ist aus allen geworden?",
+   "frage": "Was ist aus dem Schloss geworden?",
+   "optionen": [
+    {
+     "text": "Es steht leer.",
+     "richtig": true
+    },
+    {
+     "text": "Es ist ein Hotel."
+    },
+    {
+     "text": "Es ist verschwunden."
+    }
+   ],
+   "tipps": [
+    "† Niemand wohnt mehr dort."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was ist aus allen geworden?",
+   "frage": "Wer hält den Jungen auf den Knien?",
+   "optionen": [
+    {
+     "text": "Professor Van Helsing",
+     "richtig": true
+    },
+    {
+     "text": "Arthur"
+    },
+    {
+     "text": "die Wirtin"
+    }
+   ],
+   "tipps": [
+    "† Er ist wie ein Großvater für ihn."
+   ]
+  }
+ ],
+ "aufloesung": "Ich holte die alten Papiere hervor. Lauter getippte Blätter! Kein einziger echter Beweis. Wer sollte uns so etwas glauben? Der Professor lachte. „Wir brauchen keine Beweise“, sagte er. „Eines Tages wird dieser Junge wissen, wie tapfer seine Mutter ist. Er kennt schon jetzt ihre Liebe. Und später wird er verstehen, warum Männer für sie so viel gewagt haben.“",
+ "belohnung": {
+  "ep": 280,
+  "perlen": 28,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Bram Stoker",
+  "text": "Er lebte von 1847 bis 1912, stammte aus Irland und leitete ein Theater in London. Für „Dracula“ las er jahrelang über Transsilvanien. Selbst war er nie dort! Berühmt wurde das Buch erst richtig durch das Kino."
+ },
+ "bildLoesung": "buecher/dracula/bilder/dr10_05b_blumen-am-pass.svg"
+}

@@ -1,0 +1,85 @@
+{
+ "id": "sh03_l03",
+ "kapitel": 3,
+ "kapitelTitel": "Der Ring als Köder",
+ "level": 3,
+ "titel": "Eine Anzeige in der Zeitung",
+ "buch": "Sherlock Holmes (Arthur Conan Doyle)",
+ "bild": "buecher/sherlock-holmes/bilder/sh03_03_eine-anzeige-in-der-zeitung.webp",
+ "szene": "Am Abend reicht Holmes mir die Zeitung. „Gefunden“, steht da. „Ein goldener Trauring, heute früh in der Brixtonstraße. Abzuholen bei Dr. Watson, Bakerstraße 221b, zwischen 8 und 9 Uhr abends.“ „Aber ich habe doch gar keinen Ring!“, rufe ich. Holmes gibt mir einen, der genauso aussieht. „Meinen eigenen Namen konnte ich nicht nehmen“, sagt er. „Sonst mischt sich gleich die Polizei ein.“ „Und wer wird kommen?“ „Der Mann im braunen Mantel. Oder er schickt einen Freund. Er glaubt bestimmt, dass er den Ring auf der Straße verloren hat.“ Dann bittet er mich, meinen alten Revolver zu holen. Nur für alle Fälle.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was hat Holmes vor?",
+   "frage": "Wessen Name steht in der Anzeige?",
+   "optionen": [
+    {
+     "text": "Watsons",
+     "richtig": true
+    },
+    {
+     "text": "Holmes’"
+    },
+    {
+     "text": "Gregsons"
+    }
+   ],
+   "tipps": [
+    "† Holmes steckt selbst nicht drin. Er hat sich einen anderen Namen geliehen."
+   ],
+   "notiz": "»Er gleicht dem andern auf ein Haar«, sagt Holmes über den zweiten Ring. An diesem Abend kommt auch eine Antwort aus Amerika. »Das Netz zieht sich zusammen«, freut er sich. Mehr will er nicht verraten."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was hat Holmes vor?",
+   "frage": "Welchen Ring soll der Fremde bekommen?",
+   "optionen": [
+    {
+     "text": "einen, der genauso aussieht",
+     "richtig": true
+    },
+    {
+     "text": "den echten"
+    },
+    {
+     "text": "gar keinen"
+    }
+   ],
+   "tipps": [
+    "† Den echten hat die Polizei."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was hat Holmes vor?",
+   "frage": "Wen erwartet Holmes?",
+   "optionen": [
+    {
+     "text": "den Mann im braunen Mantel",
+     "richtig": true
+    },
+    {
+     "text": "den Schutzmann Rance"
+    },
+    {
+     "text": "einen Juwelier"
+    }
+   ],
+   "tipps": [
+    "† Rance hat ihn vor dem Haus gesehen."
+   ]
+  }
+ ],
+ "aufloesung": "Kurz nach acht. Holmes stimmte in aller Ruhe seine Geige. „Reden Sie ganz normal mit ihm“, sagte er, „und starren Sie ihn nicht an!“ Ich steckte den Schlüssel innen ins Schloss. Mein Herz klopfte. Da riss jemand unten kräftig an der Klingel.",
+ "belohnung": {
+  "ep": 160,
+  "perlen": 16,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Zeitungen",
+  "text": "In London erschienen damals viele Zeitungen, manche morgens, manche abends. Mit einer kleinen Anzeige erreichte man fast die ganze Stadt."
+ },
+ "bildLoesung": "buecher/sherlock-holmes/bilder/sh03_03b_es-klingelt.webp"
+}

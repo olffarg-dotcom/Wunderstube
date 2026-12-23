@@ -1,0 +1,92 @@
+{
+ "id": "sh05_l03",
+ "kapitel": 5,
+ "kapitelTitel": "Im Land am Salzsee",
+ "level": 3,
+ "titel": "Die Zahlen an der Wand",
+ "buch": "Sherlock Holmes (Arthur Conan Doyle)",
+ "bild": "buecher/sherlock-holmes/bilder/sh05_03_die-zahlen-an-der-wand.webp",
+ "szene": "In der Stadt herrscht ein geheimer Rat. Der befiehlt: „Lucy darf Jefferson nicht heiraten! Sie muss den Sohn von Drebber nehmen oder den Sohn von Stangerson. Ihr habt einen Monat Zeit.“ Die beiden haben schon mehrere Frauen. Ferrier wirft sie wütend aus dem Haus. Am nächsten Morgen steckt ein Zettel an seiner Bettdecke: noch neunundzwanzig Tage! Am Tag darauf steht eine 28 an der Zimmerdecke und danach eine 27 an der Haustür. Niemand sieht, wer die Zahlen schreibt. Aus der 27 wird eine 15, aus der 15 eine 10. Und Jefferson kommt nicht. Schließlich steht eine 2 an der Hauswand.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Die Zeit läuft ab! Bring die Zahlen in die Reihenfolge, in der sie auftauchten.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "29, Zettel an der Bettdecke"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "28, an der Zimmerdecke"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "27, an der Haustür"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "15"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "10"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "2, an der Hauswand"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Die Zahlen werden jeden Tag kleiner."
+   ],
+   "notiz": "»Du bist ein Mann unter Tausenden«, sagt Ferrier zu Jefferson. Der antwortet ehrlich: Für den Alten allein hätte er sich das zweimal überlegt. »Um Lucys willen bin ich hier.«"
+  }
+ ],
+ "aufloesung": "In der letzten Nacht klopfte es ganz leise. Ferrier öffnete. Auf dem Boden lag ein Mann! Wie eine Schlange kroch er ins Haus. Es war Jefferson. „Gebt mir etwas zu essen“, flüsterte er. „Ich habe seit zwei Tagen nichts gehabt. Das Haus ist umstellt. Wir müssen noch heute Nacht fliehen!“",
+ "belohnung": {
+  "ep": 200,
+  "perlen": 20,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Wahr oder erfunden?",
+  "text": "Doyle kannte Utah nur aus Büchern. Dort standen viele Schauergeschichten, die er geglaubt hat. Dass manche Männer mehrere Frauen hatten, stimmt; die Kirche verbot es ab 1890. Die Zahlen an der Wand aber hat Doyle erfunden."
+ },
+ "bildLoesung": "buecher/sherlock-holmes/bilder/sh05_03b_jefferson-kriecht-herein.webp"
+}

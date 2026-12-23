@@ -1,0 +1,138 @@
+[
+ {
+  "name": "Kapitän Walton",
+  "art": "person",
+  "suche": [
+   "Kapitän Walton schreibt an seine Schwester"
+  ],
+  "text": "Er fährt mit einem Schiff zum Nordpol und schreibt alles seiner Schwester."
+ },
+ {
+  "name": "Margaret",
+  "art": "person",
+  "suche": [
+   "Liebe Margaret, mein großer Traum"
+  ],
+  "text": "Waltons Schwester. Sie bekommt seine Briefe."
+ },
+ {
+  "name": "Viktor Frankenstein",
+  "art": "person",
+  "suche": [
+   "Er heißt Viktor Frankenstein"
+  ],
+  "text": "Ein Forscher aus Genf. Er erzählt dem Kapitän sein Leben."
+ },
+ {
+  "name": "Genf",
+  "art": "ort",
+  "suche": [
+   "Ich bin in Genf"
+  ],
+  "text": "Eine Stadt in der Schweiz an einem großen See."
+ },
+ {
+  "name": "Elizabeth",
+  "art": "person",
+  "suche": [
+   "brachte meine Mutter ein Mädchen"
+  ],
+  "text": "Sie wächst mit Viktor zusammen auf."
+ },
+ {
+  "name": "Henry Clerval",
+  "art": "person",
+  "suche": [
+   "Mein bester Freund hieß Henry Clerval"
+  ],
+  "text": "Viktors bester Freund. Er liebt Geschichten."
+ },
+ {
+  "name": "William",
+  "art": "person",
+  "suche": [
+   "Der jüngste hieß William"
+  ],
+  "text": "Viktors kleiner Bruder mit blauen Augen."
+ },
+ {
+  "name": "Ingolstadt",
+  "art": "ort",
+  "suche": [
+   "zum Studieren nach Ingolstadt"
+  ],
+  "text": "Eine Stadt an der Donau. Dort studiert Viktor."
+ },
+ {
+  "name": "Professor Krempe",
+  "art": "person",
+  "suche": [
+   "Professor Krempe war klein"
+  ],
+  "text": "Ein Lehrer in Ingolstadt mit rauer Stimme."
+ },
+ {
+  "name": "Professor Waldman",
+  "art": "person",
+  "suche": [
+   "Professor Waldman war ganz anders"
+  ],
+  "text": "Ein freundlicher Lehrer für Chemie."
+ },
+ {
+  "name": "Das Geschöpf",
+  "art": "person",
+  "suche": [
+   "Da öffnete das Geschöpf"
+  ],
+  "text": "Viktor hat es gemacht. Es hat keinen Namen."
+ },
+ {
+  "name": "Justine",
+  "art": "person",
+  "suche": [
+   "erinnerst du dich an Justine"
+  ],
+  "text": "Sie hilft im Haus der Familie Frankenstein."
+ },
+ {
+  "name": "Vater De Lacey",
+  "art": "person",
+  "suche": [
+   "Vater De Lacey"
+  ],
+  "text": "Ein blinder alter Mann, der Gitarre spielt."
+ },
+ {
+  "name": "Agatha und Felix",
+  "art": "person",
+  "suche": [
+   "öffnete Agatha die Tür"
+  ],
+  "text": "Die Kinder des blinden Vaters."
+ },
+ {
+  "name": "Safie",
+  "art": "person",
+  "suche": [
+   "„Safie!“ Sie kam aus der Türkei"
+  ],
+  "text": "Eine junge Frau aus der Türkei. Sie sucht Felix."
+ },
+ {
+  "name": "Orkney-Inseln",
+  "art": "ort",
+  "suche": [
+   "liegen die Orkney-Inseln"
+  ],
+  "text": "Kleine Inseln ganz im Norden Schottlands."
+ },
+ {
+  "name": "Richter Kirwin",
+  "art": "person",
+  "suche": [
+   "Der Richter hieß Kirwin"
+  ],
+  "text": "Ein gütiger Richter in Irland."
+ }
+]

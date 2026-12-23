@@ -1,0 +1,178 @@
+[
+ {
+  "name": "Alice",
+  "art": "person",
+  "suche": [
+   "Alice sitzt mit ihrer Schwester"
+  ],
+  "text": "Ein neugieriges Mädchen. Sie redet gern mit sich selbst."
+ },
+ {
+  "name": "Das weiße Kaninchen",
+  "art": "person",
+  "suche": [
+   "weißes Kaninchen"
+  ],
+  "text": "Es trägt eine Weste und hat es immer eilig."
+ },
+ {
+  "name": "Dinah",
+  "art": "person",
+  "suche": [
+   "ihrer Katze Dinah"
+  ],
+  "text": "Alices Katze zu Hause."
+ },
+ {
+  "name": "Die Maus",
+  "art": "person",
+  "suche": [
+   "Eine Maus!"
+  ],
+  "text": "Sie schwimmt im Tränenteich und mag keine Katzen."
+ },
+ {
+  "name": "Der Dodo",
+  "art": "person",
+  "suche": [
+   "ein Dodo"
+  ],
+  "text": "Ein großer Vogel mit guten Ideen."
+ },
+ {
+  "name": "Marianne",
+  "art": "person",
+  "suche": [
+   "Marianne!"
+  ],
+  "text": "Das Dienstmädchen des weißen Kaninchens. Man sieht sie nie."
+ },
+ {
+  "name": "Wabbel",
+  "art": "person",
+  "suche": [
+   "Wabbel"
+  ],
+  "text": "Eine kleine Eidechse, die alles machen muss."
+ },
+ {
+  "name": "Die Raupe",
+  "art": "person",
+  "suche": [
+   "große blaue Raupe"
+  ],
+  "text": "Sie sitzt auf einem Pilz und stellt schwierige Fragen."
+ },
+ {
+  "name": "Die Taube",
+  "art": "person",
+  "suche": [
+   "eine Taube mit den Flügeln"
+  ],
+  "text": "Sie bewacht ihr Nest."
+ },
+ {
+  "name": "Die Herzogin",
+  "art": "person",
+  "suche": [
+   "Die Königin lädt die Herzogin"
+  ],
+  "text": "In ihrer Küche gibt es zu viel Pfeffer."
+ },
+ {
+  "name": "Die Köchin",
+  "art": "person",
+  "suche": [
+   "Die Köchin schüttet"
+  ],
+  "text": "Sie liebt Pfeffer und wirft mit Töpfen."
+ },
+ {
+  "name": "Die Grinse-Katze",
+  "art": "person",
+  "suche": [
+   "Grinse-Katze"
+  ],
+  "text": "Die Katze der Herzogin. Sie grinst immer."
+ },
+ {
+  "name": "Der Hutmacher",
+  "art": "person",
+  "suche": [
+   "Dort wohnt ein Hutmacher"
+  ],
+  "text": "Er wohnt in der Nähe und soll verrückt sein."
+ },
+ {
+  "name": "Der Faselhase",
+  "art": "person",
+  "suche": [
+   "dort ein Faselhase"
+  ],
+  "text": "Er wohnt in der Nähe und soll auch verrückt sein."
+ },
+ {
+  "name": "Das Murmeltier",
+  "art": "person",
+  "suche": [
+   "schläft ein Murmeltier"
+  ],
+  "text": "Es schläft fast immer, sogar am Teetisch."
+ },
+ {
+  "name": "Zwei, Fünf und Sieben",
+  "art": "person",
+  "suche": [
+   "Zwei, Fünf und Sieben"
+  ],
+  "text": "Drei Gärtner. Sie sind Spielkarten."
+ },
+ {
+  "name": "Die Königin",
+  "art": "person",
+  "suche": [
+   "zum Schluss König und Königin"
+  ],
+  "text": "Die Herzkönigin. Sie brüllt gern: „Kopf ab!“"
+ },
+ {
+  "name": "Der König",
+  "art": "person",
+  "suche": [
+   "zum Schluss König und Königin"
+  ],
+  "text": "Der Herzkönig. Er ist viel freundlicher als seine Frau."
+ },
+ {
+  "name": "Der Garten",
+  "art": "ort",
+  "suche": [
+   "einen wunderschönen Garten"
+  ],
+  "text": "Alice sieht ihn durch eine winzige Tür und will unbedingt hinein."
+ },
+ {
+  "name": "Der Greif",
+  "art": "person",
+  "suche": [
+   "einem schlafenden Greif"
+  ],
+  "text": "Ein Fabeltier, halb Adler, halb Löwe."
+ },
+ {
+  "name": "Die Falsche Schildkröte",
+  "art": "person",
+  "suche": [
+   "Falsche Schildkröte"
+  ],
+  "text": "Sie ist sehr traurig und erzählt gern von früher."
+ },
+ {
+  "name": "Der Herzbube",
+  "art": "person",
+  "suche": [
+   "der Herzbube in Ketten"
+  ],
+  "text": "Er soll die Kuchen der Königin gestohlen haben."
+ }
+]

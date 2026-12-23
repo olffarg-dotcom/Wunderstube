@@ -1,0 +1,100 @@
+{
+ "id": "wh10_l01",
+ "kapitel": 10,
+ "kapitelTitel": "Im Haus des Siegers",
+ "level": 1,
+ "titel": "Heathcliff holt Cathy",
+ "buch": "Sturmhöhe (Emily Brontë)",
+ "bild": "buecher/sturmhoehe/bilder/wh10_01_heathcliff-holt-cathy.svg",
+ "szene": "Edgar ist begraben. Cathy und ich sitzen in der Bibliothek. Da kommt Heathcliff herein, ohne anzuklopfen. Er ist jetzt der Herr. Vor achtzehn Jahren stand er hier als Gast, und derselbe Mond schien herein. „Hol deine Sachen“, sagt er zu Cathy. „Du wohnst ab jetzt bei uns und arbeitest für dein Brot.“ „Linton ist alles, was ich noch habe“, sagt sie. „Ich werde ihn lieb haben, auch wenn Sie es verhindern wollen. Aber Sie haben niemanden. Keiner wird weinen, wenn Sie sterben. Ich möchte nicht Sie sein!“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Was hat Heathcliff, und was hat Cathy?",
+   "tafeln": [
+    {
+     "id": "t1",
+     "name": "Heathcliff hat"
+    },
+    {
+     "id": "t2",
+     "name": "Cathy hat"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Zwei Häuser",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Viel Geld",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Niemanden, der ihn mag",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Kein Zuhause mehr",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Kein Geld",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Mut und ein gutes Herz",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Er hat gewonnen, aber ist er glücklich? Sie hat verloren, aber was bleibt ihr?"
+   ],
+   "notiz": "»Mr. Heathcliff, Sie haben niemanden, der Sie gern hat«, sagt Cathy ihm ins Gesicht. Und sie erklärt auch, warum er so grausam ist: weil er selbst so unglücklich ist. Sie hat ihn besser verstanden als alle anderen."
+  }
+ ],
+ "aufloesung": "Cathy ging hinaus. Heathcliff blieb vor dem Bild ihrer Mutter stehen. „Achtzehn Jahre lang habe ich ihre Nähe gespürt“, sagte er leise. „Draußen im Moor, im Haus, überall. Immer dachte ich, gleich sehe ich sie. Und nie war sie da.“ Er nahm das Bild mit. Cathy umarmte mich. „Besuch mich, Nelly!“ „Das verbiete ich“, sagte er.",
+ "belohnung": {
+  "ep": 280,
+  "perlen": 28,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Wem gehörte was?",
+  "text": "Damals gehörte in England fast alles, was eine Frau besaß, nach der Hochzeit ihrem Mann. Darum bekommt Heathcliff über Linton auch Cathys Sachen. Erst rund achtzig Jahre später änderte ein Gesetz das."
+ },
+ "bildLoesung": "buecher/sturmhoehe/bilder/wh10_01b_das-bild-der-mutter.svg"
+}

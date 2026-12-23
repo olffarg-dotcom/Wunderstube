@@ -1,0 +1,73 @@
+{
+ "id": "dr05_l03",
+ "kapitel": 5,
+ "kapitelTitel": "Abschied von Lucy",
+ "level": 3,
+ "titel": "Er ist es!",
+ "buch": "Dracula (Bram Stoker)",
+ "bild": "buecher/dracula/bilder/dr05_03_er-ist-es.svg",
+ "szene": "Minas Tagebuch. Jonathan und ich gehen in London spazieren, Arm in Arm. Die Straße heißt Piccadilly. Plötzlich drückt er meinen Arm so fest, dass es wehtut. „Mein Gott!“, flüstert er und wird weiß. Er starrt einen großen dünnen Mann an, mit einer Nase wie ein Schnabel, schwarzem Schnurrbart und spitzem Bart. Der Mann sieht eine Dame in einer Kutsche an und lächelt böse. Seine Zähne sind weiß und spitz. „Er ist es!“, sagt Jonathan. „Aber er ist jung geworden!“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Schau dich auf der Straße um. Finde fünf Dinge.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "Mann mit Spitzbart",
+     "x": 26,
+     "y": 24,
+     "r": 11
+    },
+    {
+     "id": "z2",
+     "name": "Dame in der Kutsche",
+     "x": 72,
+     "y": 30,
+     "r": 11
+    },
+    {
+     "id": "z3",
+     "name": "Riesiger Hut",
+     "x": 47,
+     "y": 50,
+     "r": 11
+    },
+    {
+     "id": "z4",
+     "name": "Blumenmädchen†",
+     "x": 25,
+     "y": 74,
+     "r": 11
+    },
+    {
+     "id": "z5",
+     "name": "Laterne†",
+     "x": 74,
+     "y": 76,
+     "r": 11
+    }
+   ],
+   "stoerer": [],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Hier ist nichts Gesuchtes.",
+   "tipps": [
+    "† Der Hut sitzt auf dem Kopf der Dame."
+   ],
+   "notiz": "»Ich glaube, es ist der Graf, aber er ist jung geworden«, sagt Jonathan. In den Karpaten hatte der Graf weißes Haar. Jetzt ist es dunkel. Je mehr er trinkt, desto jünger wird er."
+  }
+ ],
+ "aufloesung": "Jonathan zitterte. Ich führte ihn in einen Park, und er schlief an meiner Schulter ein. Als er aufwachte, wusste er nichts mehr davon! „Bin ich eingeschlafen, Mina? Wie unhöflich von mir.“ Ich sagte nichts. Aber ich hatte solche Angst um ihn. Jetzt war es so weit. Zu Hause löste ich das blaue Band und las sein Heft.",
+ "belohnung": {
+  "ep": 180,
+  "perlen": 18,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Piccadilly",
+  "text": "Das ist eine berühmte Straße mitten in London. Der Name kommt vermutlich von „Piccadill“, einem steifen Spitzenkragen. Ein Schneider wurde damit reich und baute hier um 1612 sein Haus."
+ },
+ "bildLoesung": "buecher/dracula/bilder/dr05_03b_schlaf-im-park.svg"
+}

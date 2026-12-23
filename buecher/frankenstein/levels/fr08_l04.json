@@ -1,0 +1,152 @@
+{
+ "id": "fr08_l04",
+ "kapitel": 8,
+ "kapitelTitel": "Bis ans Ende der Welt",
+ "level": 4,
+ "titel": "Das letzte Gespräch",
+ "buch": "Frankenstein (Mary Shelley)",
+ "bild": "buecher/frankenstein/bilder/fr08_04_das-letzte-gespraech.svg",
+ "szene": "Kapitän Walton schreibt. Es ist Mitternacht. Ich hörte eine raue Stimme aus der Kajüte, in der Viktor lag. Ich öffnete die Tür. Da stand das Geschöpf, riesengroß, das lange Haar im Gesicht. Es beugte sich über ihn und weinte! „Ach, Frankenstein!“, sagte es. „Was hilft es, wenn ich dich jetzt um Verzeihung bitte?“ Es wollte aus dem Fenster springen. „Bleib!“, rief ich. „Glaubst du, es hat mir Spaß gemacht?“, fragte es mich. „Ich wollte einmal gut sein. Ich habe mich selbst mehr gehasst, als ihr es je könnt.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was hast du verstanden?",
+   "frage": "Warum weint das Geschöpf?",
+   "optionen": [
+    {
+     "text": "Viktor war der Einzige, den es hatte.",
+     "richtig": true
+    },
+    {
+     "text": "Es hat sich gestoßen."
+    },
+    {
+     "text": "Es friert."
+    }
+   ],
+   "tipps": [
+    "† Er war wie ein Vater, auch wenn er keiner sein wollte."
+   ],
+   "notiz": "»Selbst jener Feind Gottes und der Menschen hatte Freunde und Gefährten in seiner Verlassenheit; ich bin allein«, sagt das Geschöpf. Das Buch endet mit den Worten »verloren in Dunkelheit und Ferne«."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was hast du verstanden?",
+   "frage": "Tut ihm leid, was es getan hat?",
+   "optionen": [
+    {
+     "text": "Ja, sehr.",
+     "richtig": true
+    },
+    {
+     "text": "Nein, gar nicht."
+    },
+    {
+     "text": "Es hat alles vergessen."
+    }
+   ],
+   "tipps": [
+    "† Es bittet um Verzeihung."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was hast du verstanden?",
+   "frage": "Was hätte alles ändern können?",
+   "optionen": [
+    {
+     "text": "ein einziger Freund",
+     "richtig": true
+    },
+    {
+     "text": "mehr Geld"
+    },
+    {
+     "text": "ein schöneres Schloss"
+    }
+   ],
+   "tipps": [
+    "† Denk an den blinden Vater De Lacey."
+   ]
+  },
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Erzähle die ganze Geschichte in der richtigen Reihenfolge.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Viktor erschafft das Geschöpf"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Er lässt es allein"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Es lernt sprechen und lesen"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Alle jagen es fort"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Es wird böse"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Am Ende weint es um Viktor"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Zuerst war es gut. Erst danach wurde es böse."
+   ]
+  }
+ ],
+ "aufloesung": "„Ich gehe jetzt“, sagte es. „Ganz nach Norden, wo kein Mensch ist. Niemand muss sich mehr vor mir fürchten.“ Es sprang aus dem Fenster auf seine Eisscholle. Die Wellen trugen es fort. Bald war es in der Dunkelheit verschwunden. Und ich, Margaret, komme nach Hause. Ich habe viel nachzudenken.",
+ "belohnung": {
+  "ep": 300,
+  "perlen": 30,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Mary Shelley",
+  "text": "Sie lebte von 1797 bis 1851 und erfand diese Geschichte mit achtzehn. 1818 erschien sie, erst ohne ihren Namen. Viele glaubten nicht, dass eine junge Frau so etwas schreibt. Heute gilt sie als Mutter der Science-Fiction."
+ },
+ "bildLoesung": "buecher/frankenstein/bilder/fr08_04b_verloren-in-der-ferne.svg"
+}

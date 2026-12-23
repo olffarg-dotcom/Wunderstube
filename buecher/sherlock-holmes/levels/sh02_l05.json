@@ -1,0 +1,164 @@
+{
+ "id": "sh02_l05",
+ "kapitel": 2,
+ "kapitelTitel": "Das leere Haus",
+ "level": 5,
+ "titel": "Der Mann, den keiner sah",
+ "buch": "Sherlock Holmes (Arthur Conan Doyle)",
+ "bild": "buecher/sherlock-holmes/bilder/sh02_05_der-mann-den-keiner-sah.webp",
+ "szene": "„Der Täter ist groß und trägt breite Stiefel“, sagt Holmes. „Er kam mit dem Toten in einer Droschke. Das Pferd hatte drei alte Hufeisen und ein neues. Suchen Sie danach!“ Lestrade und Gregson lächeln ungläubig. In der Droschke frage ich: „Woher wissen Sie das?“ „Aus Spuren“, sagt Holmes. „Wer an eine Wand schreibt, schreibt in Höhe seiner Augen. Diese Schrift ist sehr weit oben. Auch seine Schritte sind lang. Also ist er groß. Das neue Eisen drückt sich scharf ein, und Räder gab es am Tor auch. Also kam eine Droschke. Und die Lippen des Toten rochen nach Säure. Eine Wunde hatte er nicht. Also war es Gift.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Welche Spur beweist was?",
+   "tafeln": [
+    {
+     "id": "t1",
+     "name": "Der Täter ist groß"
+    },
+    {
+     "id": "t2",
+     "name": "Eine Droschke war da"
+    },
+    {
+     "id": "t3",
+     "name": "Es war Gift"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Die Schrift steht weit oben",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Die Schritte sind lang",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Die Räder am Tor",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Der scharfe Hufabdruck",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Die Lippen rochen nach Säure",
+     "passt": [
+      {
+       "tafel": "t3",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Es gibt keine Wunde",
+     "passt": [
+      {
+       "tafel": "t3",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Lies die Schilder der Reihe nach: Größe, Droschke, Gift. Räder und Hufe gehören zusammen."
+   ],
+   "notiz": "»Mit dem Ansehen eines Taschenspielers ist es aus, sobald er sein Kunststück einmal erklärt hat«, sagt Holmes. An der grauen Asche hat er sogar die Zigarrensorte erkannt. Darüber hat er selbst einmal einen Aufsatz geschrieben."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was hat Holmes entdeckt?",
+   "frage": "In welcher Höhe schreibt man an eine Wand?",
+   "optionen": [
+    {
+     "text": "in Augenhöhe",
+     "richtig": true
+    },
+    {
+     "text": "in Kniehöhe"
+    },
+    {
+     "text": "ganz oben an der Decke"
+    }
+   ],
+   "tipps": [
+    "† Stell dir vor, du schreibst selbst an eine Wand."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was hat Holmes entdeckt?",
+   "frage": "Wie viele neue Hufeisen hatte das Pferd?",
+   "optionen": [
+    {
+     "text": "eines",
+     "richtig": true
+    },
+    {
+     "text": "drei"
+    },
+    {
+     "text": "vier"
+    }
+   ],
+   "tipps": [
+    "† Nur ein Abdruck war scharf."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was hat Holmes entdeckt?",
+   "frage": "Wie kamen die beiden Männer zum Haus?",
+   "optionen": [
+    {
+     "text": "in einer Droschke",
+     "richtig": true
+    },
+    {
+     "text": "mit der Bahn"
+    },
+    {
+     "text": "mit einem Boot"
+    }
+   ],
+   "tipps": [
+    "† Am Tor waren Räder und Hufe."
+   ]
+  }
+ ],
+ "aufloesung": "„Das ist ja kinderleicht!“, rief ich. „Sehen Sie“, sagte Holmes, „darum erkläre ich so ungern etwas. Sonst halten Sie mich noch für einen ganz gewöhnlichen Menschen.“ „Niemals!“, sagte ich. „Sie haben daraus eine Wissenschaft gemacht.“ Da wurde er rot vor Freude. „Das Wort an der Wand“, sagte er, „ist wohl nur ein Trick.“",
+ "belohnung": {
+  "ep": 190,
+  "perlen": 19,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Fuß und Meter",
+  "text": "Holmes schätzt den Täter auf sechs Fuß. Ein englischer Fuß hat gut 30 Zentimeter. Der Mann war also etwa 1,83 Meter groß, für damals sehr groß."
+ },
+ "bildLoesung": "buecher/sherlock-holmes/bilder/sh02_05b_holmes-freut-sich.webp"
+}

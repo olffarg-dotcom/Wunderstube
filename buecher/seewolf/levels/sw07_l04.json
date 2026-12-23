@@ -1,0 +1,100 @@
+{
+ "id": "sw07_l04",
+ "kapitel": 7,
+ "kapitelTitel": "Fünf Schiffbrüchige",
+ "level": 4,
+ "titel": "Papier und Tinte",
+ "buch": "Der Seewolf (Jack London)",
+ "bild": "buecher/seewolf/bilder/sw07_04_papier-und-tinte.svg",
+ "szene": "Die junge Frau isst mit uns zu Abend. „Wann sind wir in Yokohama?“, fragt sie. „In vier Monaten“, sagt Wolf Larsen. Sie wird blass. Dann will er wissen, ob sie überhaupt arbeiten kann. „Womit verdienen Sie Ihr Geld?“ „Mit Papier und Tinte“, antwortet sie ruhig. „Etwa achtzehnhundert Dollar im Jahr.“ Den Jägern fallen fast die Gabeln aus der Hand. Da begreife ich! „Sie sind Maud Brewster!“, rufe ich. „Die Dichterin!“ „Und Sie sind Humphrey van Weyden, der über meine Gedichte geschrieben hat!“ Wir reden und reden. Wolf Larsen sitzt stumm dabei.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Wer gehört wozu? Ordne zu.",
+   "tafeln": [
+    {
+     "id": "t1",
+     "name": "Maud Brewster"
+    },
+    {
+     "id": "t2",
+     "name": "Humphrey van Weyden"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Schreibt Gedichte",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Verdient achtzehnhundert Dollar im Jahr",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "War im Rettungsboot",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Schreibt über Bücher",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "War auf der Fähre Martinez",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Ist jetzt Steuermann",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Maud dichtet. Humphrey schreibt über Bücher von anderen."
+   ],
+   "notiz": "»Papier und Tinte«, lacht Maud auf die Frage nach ihrem Werkzeug. »Ach, und auch eine Schreibmaschine.« Als Humphrey seinen Namen bestätigt, seufzt sie erleichtert: »Wie mich das freut!«"
+  }
+ ],
+ "aufloesung": "„Nur keine Umstände“, sagte Wolf Larsen endlich und lachte verlegen. „Reden Sie ruhig weiter.“ Aber uns war das Lachen vergangen. Einen Augenblick lang hatten wir vergessen, wo wir waren. Nun fiel es uns beiden wieder ein. Trotzdem war etwas anders: Ich war nicht mehr allein.",
+ "belohnung": {
+  "ep": 220,
+  "perlen": 22,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Frauen, die schreiben",
+  "text": "Um 1890 konnten Frauen in vielen Berufen nicht arbeiten. Vom Schreiben zu leben war eine der wenigen Möglichkeiten. Achtzehnhundert Dollar im Jahr waren viel Geld. Ein Arbeiter verdiente oft nicht einmal ein Drittel davon."
+ },
+ "bildLoesung": "buecher/seewolf/bilder/sw07_04b_larsen-hoert-zu.svg"
+}

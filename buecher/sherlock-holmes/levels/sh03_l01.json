@@ -1,0 +1,92 @@
+{
+ "id": "sh03_l01",
+ "kapitel": 3,
+ "kapitelTitel": "Der Ring als Köder",
+ "level": 1,
+ "titel": "Die Nacht des Schutzmanns",
+ "buch": "Sherlock Holmes (Arthur Conan Doyle)",
+ "bild": "buecher/sherlock-holmes/bilder/sh03_01_die-nacht-des-schutzmanns.webp",
+ "szene": "In einem engen Hof wohnt John Rance. Er war in der Nacht als Erster im leeren Haus. Müde sitzt er auf seinem Sofa. Holmes dreht ein Goldstück zwischen den Fingern, und plötzlich erzählt Rance gern. „Um elf gab es eine Schlägerei im Weißen Hirsch. Gegen eins fing es an zu regnen. Nach zwei Uhr kam ich in die Brixtonstraße. Da sah ich Licht im leeren Haus! Ich ging bis zur Tür. Aber dann bin ich erst einmal zum Gartentor zurück. Es war so unheimlich still. Endlich ging ich doch hinein und sah den Toten. Da lief ich hinaus und pfiff nach meinen Kameraden.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Was geschah in dieser Nacht? Bring es in die richtige Reihenfolge.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Schlägerei im Weißen Hirsch"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Es fängt an zu regnen"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Rance sieht Licht"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Er geht zum Gartentor zurück"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Er geht ins Haus"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Er pfeift nach den Kameraden"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Zuerst ist der Lärm im Wirtshaus. Gepfiffen wird ganz am Schluss."
+   ],
+   "notiz": "»Ich bin nicht der Wolf, sondern nur einer von den Spürhunden«, erklärt Holmes. Rance fürchtet sich »wahrhaftig nicht«, wie er sagt. Nur wenn der verstorbene Mieter im Haus umginge, dann hätte er gern Gesellschaft gehabt."
+  }
+ ],
+ "aufloesung": "„Sie sind mehrmals um das Zimmer gegangen“, sagte Holmes, „haben sich hingekniet und es dann an der Küchentür versucht.“ Rance sprang vom Sofa auf. „Wo waren Sie versteckt?“, rief er. Holmes lachte und gab ihm seine Karte. „Ich bin nicht der Mörder“, sagte er. „Ich habe nur Ihre Fußspuren gelesen.“",
+ "belohnung": {
+  "ep": 140,
+  "perlen": 14,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Trillerpfeife",
+  "text": "Funkgeräte gab es noch nicht. Die Londoner Polizisten riefen Hilfe mit einer Pfeife, die man weit hören konnte. Ab 1884 bekamen sie dafür ein neues, besonders lautes Modell."
+ },
+ "bildLoesung": "buecher/sherlock-holmes/bilder/sh03_01b_rance-springt-auf.webp"
+}

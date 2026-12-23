@@ -1,0 +1,100 @@
+{
+ "id": "sw04_l02",
+ "kapitel": 4,
+ "kapitelTitel": "Zwei Brüder",
+ "level": 2,
+ "titel": "Wolf und Tod",
+ "buch": "Der Seewolf (Jack London)",
+ "bild": "buecher/seewolf/bilder/sw04_02_wolf-und-tod.svg",
+ "szene": "„Ich komme von der Küste Norwegens“, erzählt Wolf Larsen. „Meine Eltern waren arme Fischer. Mit zwölf fuhr ich als Kajütsjunge auf englischen Schiffen. Dort habe ich lesen gelernt.“ „Haben Sie Geschwister?“, frage ich. „Einen Bruder. Er ist Kapitän auf dem Dampfer Macedonia. Man nennt ihn Tod Larsen.“ „Ist er wie Sie?“ „Er ist genauso wild. Aber er kann weder lesen noch schreiben. Er denkt nie über das Leben nach.“ Dann wird seine Stimme traurig. „Darum ist er glücklich. Mein Fehler war, dass ich je ein Buch aufgeschlagen habe.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Wer ist wer? Ordne die Sätze den Brüdern zu.",
+   "tafeln": [
+    {
+     "id": "t1",
+     "name": "Wolf Larsen"
+    },
+    {
+     "id": "t2",
+     "name": "Tod Larsen"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Hat sich selbst alles beigebracht",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Denkt zu viel nach",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Fährt auf dem Segelschiff Ghost",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Kann nicht lesen",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Denkt nie über das Leben nach",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Fährt auf dem Dampfer Macedonia",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Der eine hat ein Regal voller Bücher. Der andere fährt mit Dampf."
+   ],
+   "notiz": "Wolf Larsen erzählt vom Sämann in der Bibel. Manche Körner fallen auf Stein und vertrocknen. »Ich war ein solches Samenkorn«, sagt er. Über seinen Bruder meint er: »Und er ist glücklich, da er sich nicht um das Leben kümmert.«"
+  }
+ ],
+ "aufloesung": "„Die beiden hassen sich“, flüsterte mir Louis später zu. „Und wir treffen Tod Larsen bestimmt vor Japan. Sein Dampfer hat vierzehn Boote, wir haben nur sechs. Er soll sogar Kanonen an Bord haben!“ Der dicke Louis hatte mich noch nie angelogen. Mir wurde bange.",
+ "belohnung": {
+  "ep": 160,
+  "perlen": 16,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Lesen lernen",
+  "text": "Um 1860 konnten in vielen Ländern noch sehr viele Menschen nicht lesen. Kinder aus armen Familien mussten früh arbeiten. Erst nach und nach wurde die Schule überall Pflicht."
+ },
+ "bildLoesung": "buecher/seewolf/bilder/sw04_02b_der-dampfer-des-bruders.svg"
+}

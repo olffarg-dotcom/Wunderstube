@@ -1,0 +1,125 @@
+{
+ "id": "sh01_l05",
+ "kapitel": 1,
+ "kapitelTitel": "Bakerstraße 221b",
+ "level": 5,
+ "titel": "Der Bote mit dem Anker",
+ "buch": "Sherlock Holmes (Arthur Conan Doyle)",
+ "bild": "buecher/sherlock-holmes/bilder/sh01_05_der-bote-mit-dem-anker.webp",
+ "szene": "„Was sucht der Mann da drüben?“, frage ich. Ein kräftiger Kerl liest eine Hausnummer nach der anderen. „Der frühere Sergeant der Marine?“, sagt Holmes. Das kann er doch gar nicht wissen! Schon steht der Mann in unserer Tür. Er hat einen blauen Anker auf dem Handrücken. Das passt zur See. Den Kopf hält er hoch, und seinen Stock schwingt er wie einer, der Befehle gibt. In der anderen Hand hat er einen großen blauen Umschlag. „Für Herrn Holmes“, sagt er. Jetzt lege ich Holmes herein! „Was waren Sie früher?“, frage ich.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Finde fünf Dinge, die Holmes und Watson sehen.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "Anker auf der Hand",
+     "x": 53.5,
+     "y": 49.2,
+     "r": 4.5,
+     "flaechen": [
+      {
+       "x": 49,
+       "y": 46.5,
+       "w": 9,
+       "h": 5.5
+      }
+     ]
+    },
+    {
+     "id": "z2",
+     "name": "Stock",
+     "x": 58.2,
+     "y": 40.8,
+     "r": 6.2,
+     "flaechen": [
+      {
+       "x": 52,
+       "y": 36.5,
+       "w": 12.5,
+       "h": 8.5
+      },
+      {
+       "x": 64.5,
+       "y": 44,
+       "w": 11.5,
+       "h": 9
+      },
+      {
+       "x": 71,
+       "y": 53.3,
+       "w": 13,
+       "h": 11.7
+      }
+     ]
+    },
+    {
+     "id": "z3",
+     "name": "Blauer Umschlag",
+     "x": 25.0,
+     "y": 59.4,
+     "r": 12.7,
+     "flaechen": [
+      {
+       "x": 9,
+       "y": 52.2,
+       "w": 32,
+       "h": 14.3
+      }
+     ]
+    },
+    {
+     "id": "z4",
+     "name": "Hausnummer",
+     "x": 23.2,
+     "y": 25.5,
+     "r": 5.3,
+     "flaechen": [
+      {
+       "x": 16.5,
+       "y": 22.5,
+       "w": 13.5,
+       "h": 6.0
+      }
+     ]
+    },
+    {
+     "id": "z5",
+     "name": "Hoch erhobener Kopf",
+     "x": 52.0,
+     "y": 24.2,
+     "r": 10.0,
+     "flaechen": [
+      {
+       "x": 42,
+       "y": 18.5,
+       "w": 20,
+       "h": 11.5
+      }
+     ]
+    }
+   ],
+   "stoerer": [],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Hier ist nichts Gesuchtes.",
+   "tipps": [
+    "† Vier Dinge sind bei dem Boten. Die Hausnummer ist an der Tür."
+   ],
+   "notiz": "Der Brief ist von Tobias Gregson von der Polizei. Gregson sei »der schlaueste Fuchs in der ganzen Polizeimannschaft«, sagt Holmes. Aber er und sein Kollege Lestrade gönnen einander nichts. Holmes will erst gar nicht hinfahren. Dann hat er es plötzlich eilig."
+  }
+ ],
+ "aufloesung": "„Sergeant bei der Marine“, sagte der Mann, schlug die Hacken zusammen und ging. Hereingelegt war nur ich. „Wunderbar!“, rief ich. „Höchst alltäglich“, sagte Holmes, aber er wurde ein bisschen rot. Dann schob er mir den Brief hin. Mir stockte der Atem. In einem leeren Haus lag ein toter Mann.",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 12,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Polizei in London",
+  "text": "Die Londoner Polizei gibt es seit 1829. Ihr Hauptsitz heißt Scotland Yard, nach der Straße, an der die erste Wache lag."
+ },
+ "bildLoesung": "buecher/sherlock-holmes/bilder/sh01_05b_der-brief.webp"
+}

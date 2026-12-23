@@ -1,0 +1,111 @@
+{
+ "id": "wh09_l03",
+ "kapitel": 9,
+ "kapitelTitel": "Gefangen",
+ "level": 3,
+ "titel": "Fünf Tage hinter Schloss und Riegel",
+ "buch": "Sturmhöhe (Emily Brontë)",
+ "bild": "buecher/sturmhoehe/bilder/wh09_03_fuenf-tage-hinter-schloss.svg",
+ "szene": "„Ich muss zu Papa! Er stirbt vielleicht!“, bittet Cathy. Sie kniet vor Heathcliff nieder. „Ich heirate Linton, wenn es sein muss. Aber lass mich heute heim!“ Er schaut weg. „Dein Vater soll denken, du bist weggelaufen“, sagt er. Am Morgen holt er sie ab. Mich sperrt er in Zillahs Kammer. Jeden Morgen bringt Hareton mir Essen, stumm wie ein Stein. Fünf Nächte und vier Tage! Dann geht die Tür auf, und Zillah steht da. „Sie leben! Im Dorf sagen alle, Sie sind im Moor versunken!“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "ueberzeugen",
+   "aufgabe": "Cathy bittet Heathcliff, sie gehen zu lassen. Was sagt sie?",
+   "gegenueber": "Heathcliff",
+   "anzeige": "Heathcliff†",
+   "stufen": [
+    "hart†",
+    "unsicher†",
+    "wendet sich ab†"
+   ],
+   "reaktion": "† Er schüttelt den Kopf.",
+   "runden": [
+    {
+     "einwand": "Du bleibst hier, bis du heiratest!",
+     "karten": [
+      {
+       "text": "„Mein Vater ist krank und hat Angst um mich.“",
+       "richtig": true
+      },
+      {
+       "text": "† „Dann laufe ich eben weg.“"
+      },
+      {
+       "text": "† „Mir ist langweilig hier.“"
+      }
+     ],
+     "antwort": "† Denk an Edgar, der zu Hause wartet."
+    },
+    {
+     "einwand": "Ich mag es, wenn dein Vater Angst hat.",
+     "karten": [
+      {
+       "text": "„Ich hasse Sie nicht. Haben Sie nie jemanden lieb gehabt?“",
+       "richtig": true
+      },
+      {
+       "text": "† „Sie sind dumm.“"
+      },
+      {
+       "text": "† „Ich auch nicht.“"
+      }
+     ],
+     "antwort": "† Eine Frage kann mehr bewegen als ein Vorwurf."
+    },
+    {
+     "einwand": "Schau mich nicht so an!",
+     "karten": [
+      {
+       "text": "„Ich stehe nicht auf, bis Sie mich ansehen.“",
+       "richtig": true
+      },
+      {
+       "text": "† „Gut, ich schaue weg.“"
+      },
+      {
+       "text": "† „Schöne Jacke.“"
+      }
+     ],
+     "antwort": "† Er fürchtet ihre Augen. Es sind die ihrer Mutter."
+    }
+   ],
+   "tipps": [
+    "† Bitte ehrlich und ruhig. Beschimpfe ihn nicht."
+   ],
+   "notiz": "Linton erzählt, Cathy habe geweint und er habe weggeschaut: »Ich kniff die Augen zu«. Er ist feige, aber auch selbst ein Opfer seines Vaters. Heathcliff hat ihm beigebracht, dass nur einer gewinnen kann."
+  },
+  {
+   "mechanik": "abfolge",
+   "aufgabe": "Nelly zählt in der Kammer die Schritte vor der Tür. Merke dir die Reihe.",
+   "bewegungen": [
+    "Hareton",
+    "Josef",
+    "Hareton",
+    "Zillah",
+    "Hareton"
+   ],
+   "runden": [
+    3,
+    4,
+    5
+   ],
+   "anzeigeMs": 1600,
+   "tipps": [
+    "† Hareton kommt am häufigsten."
+   ],
+   "wort": "Schritte"
+  }
+ ],
+ "aufloesung": "„Wo ist Cathy?“, rief ich unten. Linton lag auf dem Sofa und lutschte Zucker. „Sie ist jetzt meine Frau. Sie ist oben eingesperrt und weint. Es nervt.“ „Hast du kein Herz? Sie war immer gut zu dir!“ Er wurde rot. „Ich hole den Schlüssel nicht. Vater ist im Hof.“ Da lief ich heim, um Hilfe zu holen.",
+ "belohnung": {
+  "ep": 320,
+  "perlen": 32,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Allein in einem Zimmer",
+  "text": "Ohne Uhr verliert man schnell das Gefühl für die Zeit. Gefangene haben oft Striche an die Wand gemacht, einen für jeden Tag. Nelly zählte wohl die Mahlzeiten und die Nächte."
+ },
+ "bildLoesung": "buecher/sturmhoehe/bilder/wh09_03b_linton-auf-dem-sofa.svg"
+}

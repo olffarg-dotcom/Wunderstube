@@ -1,0 +1,107 @@
+{
+ "id": "aw02_l04",
+ "kapitel": 2,
+ "kapitelTitel": "Alle haben gewonnen",
+ "level": 4,
+ "titel": "Der riesige kleine Hund",
+ "buch": "Alice im Wunderland (Lewis Carroll)",
+ "bild": "buecher/alice/bilder/aw02_04_der-riesige-kleine-hund.svg",
+ "szene": "Im Wald bellt es, genau über Alices Kopf. Ein riesiger junger Hund schaut mit runden Augen auf sie herunter. Oder ist er ganz normal, und nur Alice ist winzig? Er will spielen! Alice hält ihm ein Stöckchen hin. Vor Freude springt er mit allen vier Pfoten gleichzeitig hoch. Er meint es lieb, aber er könnte sie zertreten. Schnell läuft sie hinter eine große Distel. Der Hund rennt los und überschlägt sich. Hin und her geht das Spiel, bis er müde ist und die Zunge heraushängt. Jetzt kann sie weglaufen, vorbei an der Butterblume, bis zum Pilz!",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Lauf vor dem verspielten Hund davon bis zum großen Pilz.",
+   "breite": 7,
+   "hoehe": 10,
+   "wegpunkte": [
+    {
+     "x": 3,
+     "y": 0,
+     "name": "Alice"
+    },
+    {
+     "x": 5,
+     "y": 1,
+     "name": "Stöckchen"
+    },
+    {
+     "x": 6,
+     "y": 4,
+     "name": "Hinter der Distel"
+    },
+    {
+     "x": 3,
+     "y": 4,
+     "name": "Farn†"
+    },
+    {
+     "x": 0,
+     "y": 6,
+     "name": "Butterblume"
+    },
+    {
+     "x": 2,
+     "y": 9,
+     "name": "Großer Pilz"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 3,
+     "y": 2,
+     "kurz": "D",
+     "name": "Der junge Hund"
+    },
+    {
+     "x": 4,
+     "y": 2,
+     "kurz": "D",
+     "name": "Der junge Hund"
+    },
+    {
+     "x": 4,
+     "y": 3,
+     "kurz": "D",
+     "name": "Der junge Hund"
+    },
+    {
+     "x": 2,
+     "y": 7,
+     "kurz": "P",
+     "name": "Pfütze†"
+    },
+    {
+     "x": 3,
+     "y": 7,
+     "kurz": "P",
+     "name": "Pfütze†"
+    },
+    {
+     "x": 3,
+     "y": 6,
+     "kurz": "P",
+     "name": "Pfütze†"
+    }
+   ],
+   "zuglimitPuffer": 4,
+   "rasterHinweis": "† Lage frei gezeichnet",
+   "tipps": [
+    "† Lauf rechts außen um den Hund herum. An der Pfütze geht es links vorbei."
+   ],
+   "minZuege": 20,
+   "notiz": "»Ein ungeheuer großer junger Hund« heißt er im Buch. Für Alice ist es, als spiele man Fangen mit einem Pferd. Hinterher sagt sie trotzdem: »Und doch war es ein lieber kleiner Hund!«"
+  }
+ ],
+ "aufloesung": "„Was für ein lieber kleiner Hund“, keuchte Alice und lehnte sich an eine Butterblume. „Ich hätte ihm gern Kunststücke beigebracht. Aber dazu müsste ich größer sein als er!“ Sie brauchte also etwas zum Essen oder Trinken. Nur was? Neben ihr stand ein Pilz, so hoch wie sie selbst. Sie stellte sich auf die Zehenspitzen und schaute über den Rand.",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 12,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Spielen will gelernt sein",
+  "text": "Junge Hunde spielen, um zu üben: rennen, fangen, vorsichtig zubeißen. Wenn ein Hund vorn tief geht und hinten hoch, heißt das: Komm, spiel mit mir! Frag aber immer erst den Besitzer."
+ },
+ "bildLoesung": "buecher/alice/bilder/aw02_04b_ueber-den-rand-geschaut.svg"
+}

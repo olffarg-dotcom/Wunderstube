@@ -1,0 +1,92 @@
+{
+ "id": "sn03_l03",
+ "kapitel": 3,
+ "kapitelTitel": "Zu schnell verliebt",
+ "level": 3,
+ "titel": "Der geplatzte Ausflug",
+ "buch": "Sinn und Sinnlichkeit (Jane Austen)",
+ "bild": "buecher/sinn-und-sinnlichkeit/bilder/sn03_03_der-geplatzte-ausflug.svg",
+ "szene": "Heute fahren alle nach Whitwell! Dort gibt es ein Schloss, einen See und Boote. Kaltes Essen ist eingepackt, die Kutschen warten. Zwölf Leute sitzen lachend beim Frühstück. Da bringt der Diener die Post. Oberst Brandon schaut auf einen Brief, wird bleich und läuft hinaus. „Ich muss sofort nach London“, sagt er, als er wiederkommt. „Jetzt? Und unser Ausflug?“, rufen alle. Ohne ihn darf niemand hinein, denn das Haus gehört seinem Schwager. „Es tut mir leid. Ich kann nicht einmal eine Stunde warten.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Bringe diesen Morgen in die richtige Reihenfolge.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Alle frühstücken lachend"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Der Diener bringt die Post"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Oberst Brandon wird bleich"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Er sagt den Ausflug ab"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Alle betteln und schimpfen"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Er reitet davon"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Erst ist es lustig, dann kommt die Post."
+   ],
+   "notiz": "Willoughby spottet: »Es gibt Leute, die ein Vergnügen nicht ertragen können. Brandon ist einer von ihnen.« Später wirst du verstehen, warum ausgerechnet Willoughby hier besser geschwiegen hätte."
+  }
+ ],
+ "aufloesung": "„Das hat er sich nur ausgedacht“, flüsterte Willoughby Marianne zu. „Er gönnt keinem ein Vergnügen!“ Oberst Brandon verbeugte sich still vor Marianne und ritt fort. Elinor sah, wie ernst er war. Er hatte einen wichtigen Grund. Aber er verriet ihn nicht. Merk dir diesen Brief!",
+ "belohnung": {
+  "ep": 140,
+  "perlen": 14,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Post vor zweihundert Jahren",
+  "text": "Eine schnelle Postkutsche schaffte ungefähr fünfzehn Kilometer in der Stunde. Von London nach Devonshire war ein Brief mindestens einen Tag und eine Nacht unterwegs. Hinten fuhr ein Wächter mit und blies ins Horn, damit alle Platz machten."
+ },
+ "bildLoesung": "buecher/sinn-und-sinnlichkeit/bilder/sn03_03b_brandon-reitet-fort.svg"
+}

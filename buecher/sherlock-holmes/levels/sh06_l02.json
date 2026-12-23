@@ -1,0 +1,92 @@
+{
+ "id": "sh06_l02",
+ "kapitel": 6,
+ "kapitelTitel": "Das letzte Glied der Kette",
+ "level": 2,
+ "titel": "Der Kutscher erzählt",
+ "buch": "Sherlock Holmes (Arthur Conan Doyle)",
+ "bild": "buecher/sherlock-holmes/bilder/sh06_02_der-kutscher-erzaehlt.webp",
+ "szene": "Jefferson Hope sitzt auf der Wache und spricht ganz ruhig. „Mein Herz ist krank“, sagt er. „Ich lebe nicht mehr lange, darum lüge ich nicht. In jener Nacht stieg Drebber betrunken in meine Droschke. Ich brachte ihn in das leere Haus und zündete eine Kerze an. Da erkannte er mich. Ich gab ihm zwei Pillen zur Wahl. Eine war giftig, und die andere schluckte ich selbst. Er starb, und ich lebte. Vor Aufregung blutete meine Nase. Mit dem Blut schrieb ich das Wort an die Wand. Unterwegs merkte ich, dass Lucys Ring fehlte. Ich kehrte um, aber da stand schon ein Polizist.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Was geschah in der Nacht wirklich? Bring es in die richtige Reihenfolge.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Drebber steigt in die Droschke"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Die Kerze wird angezündet"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Drebber erkennt Hope"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Hope schreibt an die Wand"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Er merkt, dass der Ring fehlt"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Er kehrt um und trifft den Polizisten"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Alles beginnt in der Droschke. Den Polizisten trifft er erst, als er zurückkommt."
+   ],
+   "notiz": "»Anderer Leute Geheimnisse darf ich nicht verraten«, antwortet Hope, als Holmes nach der alten Frau fragt. Nur so viel sagt er: Es war ein Freund. Und Holmes gibt lächelnd zu, dass der seine Sache gut gemacht hat."
+  }
+ ],
+ "aufloesung": "Lange sagte niemand etwas. Ich legte die Hand auf seine Brust. Sein Herz hämmerte wie eine Maschine in einem wackligen Haus. „Ich habe nur für Gerechtigkeit gesorgt“, meinte er. Er tat mir leid. Aber Rache und Recht sind nicht dasselbe. In der Nacht starb er friedlich in seiner Zelle, mit einem Lächeln.",
+ "belohnung": {
+  "ep": 230,
+  "perlen": 23,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Selbstjustiz",
+  "text": "Wenn jemand einen Verbrecher auf eigene Faust bestraft, nennt man das Selbstjustiz. Sie ist verboten. Nur ein Gericht darf urteilen, denn es hört beide Seiten an."
+ },
+ "bildLoesung": "buecher/sherlock-holmes/bilder/sh06_02b_watson-hoert-das-herz.webp"
+}

@@ -1,0 +1,113 @@
+{
+ "id": "dr10_l04",
+ "kapitel": 10,
+ "kapitelTitel": "Wettlauf mit der Sonne",
+ "level": 4,
+ "titel": "Sonnenuntergang",
+ "buch": "Dracula (Bram Stoker)",
+ "bild": "buecher/dracula/bilder/dr10_04_sonnenuntergang.svg",
+ "szene": "Minas Tagebuch. Der Professor und ich stehen auf einem Felsen. „Schauen Sie!“, ruft er. Unten im Schnee jagt ein Wagen heran. Darauf liegt eine große Kiste! Bewaffnete Fuhrleute reiten daneben. Die Sonne steht schon tief. Wenn sie untergeht, ist der Graf frei und stärker als alle! Da, von Süden: zwei Reiter! Quincey und Doktor Seward! Und von Norden: Jonathan und Arthur! Wölfe heulen. „Halt!“, rufen alle zugleich. Der Wagen steht. Jonathan springt hinauf. Quincey kämpft sich von der anderen Seite durch. Nur noch ein schmaler roter Streifen Sonne …",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Die Zeit läuft! Bringe alles in die richtige Reihenfolge.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Der Wagen jagt durch den Schnee"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Reiter kommen von Süden und Norden"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "„Halt!“, rufen alle"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Jonathan springt auf den Wagen"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Der Deckel fliegt auf"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Der Graf zerfällt zu Staub"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Erst muss der Wagen stehen, dann kommt die Kiste dran."
+   ],
+   "notiz": "»Seht! Der Schnee ist nicht makelloser als ihre Stirn! Der Fluch ist vorüber!«, ruft Quincey. Es sind seine letzten Worte. Er stirbt lächelnd, »ein tapferer Edelmann«, und seine Freunde knien um ihn herum."
+  },
+  {
+   "mechanik": "abfolge",
+   "aufgabe": "Fünf Zeichen am Himmel und auf der Erde. Merke sie dir!",
+   "bewegungen": [
+    "Schnee",
+    "Hufschlag",
+    "Wolfsgeheul",
+    "Rote Sonne",
+    "Stille"
+   ],
+   "runden": [
+    3,
+    4,
+    5
+   ],
+   "anzeigeMs": 1600,
+   "tipps": [
+    "† Erst fällt Schnee, dann hört man die Pferde. Am Ende ist es ganz still."
+   ],
+   "wort": "Zeichen"
+  }
+ ],
+ "aufloesung": "Der Deckel sprang auf. Der Graf sah die sinkende Sonne, und seine Augen blitzten vor Triumph. Aber Jonathan und Quincey waren schneller! In einem Augenblick zerfiel er zu Staub. Und ich schwöre: In seinem Gesicht lag zuletzt Frieden. Quincey sank in den Schnee. Er war schwer verletzt. „Es hat sich gelohnt“, lächelte er und zeigte auf mich. „Seht nur, ihre Stirn!“",
+ "belohnung": {
+  "ep": 340,
+  "perlen": 34,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Sonnenuntergang",
+  "text": "Die Sonne sieht abends rot aus, weil ihr Licht einen langen Weg durch die Luft nimmt. Das blaue Licht wird unterwegs gestreut, das rote kommt an. Von der Berührung des Horizonts bis zum Verschwinden dauert es nur wenige Minuten."
+ },
+ "bildLoesung": "buecher/dracula/bilder/dr10_04b_seht-ihre-stirn.svg"
+}

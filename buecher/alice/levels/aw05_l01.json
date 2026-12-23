@@ -1,0 +1,85 @@
+{
+ "id": "aw05_l01",
+ "kapitel": 5,
+ "kapitelTitel": "Schule unter Wasser",
+ "level": 1,
+ "titel": "Und die Moral davon ist",
+ "buch": "Alice im Wunderland (Lewis Carroll)",
+ "bild": "buecher/alice/bilder/aw05_01_und-die-moral-davon-ist.svg",
+ "szene": "Die Herzogin ist auf einmal sehr freundlich. Vielleicht hat sie nur der viele Pfeffer so böse gemacht? Sie hakt sich bei Alice unter und bohrt ihr das spitze Kinn in die Schulter. „Alles hat eine Moral, man muss sie nur finden“, sagt sie. „Flamingos und Senf beißen beide. Und die Moral davon ist: Gleich und Gleich gesellt sich gern.“ „Aber Senf ist doch kein Vogel“, sagt Alice. „Ganz recht!“ „Ich glaube, er ist ein Mineral.“ „Natürlich“, sagt die Herzogin. „Nein, eine Pflanze!“ „Da bin ich ganz deiner Meinung.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Wie ist die Herzogin heute?",
+   "frage": "Was hat sie vielleicht so böse gemacht?",
+   "optionen": [
+    {
+     "text": "der Pfeffer",
+     "richtig": true
+    },
+    {
+     "text": "der Flamingo"
+    },
+    {
+     "text": "der Regen"
+    }
+   ],
+   "tipps": [
+    "† Alice denkt an die Küche."
+   ],
+   "notiz": "»Sei was du zu scheinen wünschest!« heißt eine der Weisheiten der Herzogin. Danach sagt sie dasselbe noch einmal so umständlich, dass es kein Mensch versteht. Probiere, es laut vorzulesen!"
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Wie ist die Herzogin heute?",
+   "frage": "Was haben Flamingos und Senf gemeinsam?",
+   "optionen": [
+    {
+     "text": "Beide beißen.",
+     "richtig": true
+    },
+    {
+     "text": "Beide fliegen."
+    },
+    {
+     "text": "Beide sind rosa."
+    }
+   ],
+   "tipps": [
+    "† Senf brennt auf der Zunge."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Wie ist die Herzogin heute?",
+   "frage": "Was sagt sie zu Alices Meinung?",
+   "optionen": [
+    {
+     "text": "Sie gibt ihr immer recht.",
+     "richtig": true
+    },
+    {
+     "text": "Sie lacht sie aus."
+    },
+    {
+     "text": "Sie hört nicht zu."
+    }
+   ],
+   "tipps": [
+    "† Erst Mineral, dann Pflanze, und beides stimmt."
+   ]
+  }
+ ],
+ "aufloesung": "Mitten im Wort begann die Herzogin zu zittern. Vor ihnen stand die Königin, mit verschränkten Armen und finsterem Gesicht. „Entweder du verschwindest oder dein Kopf! Such es dir aus!“ Die Herzogin suchte es sich aus. In einer Sekunde war sie weg. „Und jetzt spielen wir weiter“, sagte die Königin zu Alice.",
+ "belohnung": {
+  "ep": 180,
+  "perlen": 18,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Moral von der Geschicht",
+  "text": "Viele alte Kinderbücher endeten mit einer Belehrung: Sei brav, sei fleißig! Carroll machte sich darüber lustig. Sein Buch wollte Kinder nicht erziehen, sondern zum Lachen bringen. Das war 1865 neu."
+ },
+ "bildLoesung": "buecher/alice/bilder/aw05_01b_die-koenigin-stampft-auf.svg"
+}

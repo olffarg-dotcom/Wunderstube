@@ -1,0 +1,73 @@
+{
+ "id": "wh03_l01",
+ "kapitel": 3,
+ "kapitelTitel": "Cathy und Heathcliff",
+ "level": 1,
+ "titel": "Das Fenster von Thrushcross Grange",
+ "buch": "Sturmhöhe (Emily Brontë)",
+ "bild": "buecher/sturmhoehe/bilder/wh03_01_das-fenster-von-thrushcross-grange.svg",
+ "szene": "Hindley ist jetzt der Herr im Haus. Er hat eine Frau mitgebracht, Frances. Heathcliff darf nicht mehr lernen. Er muss auf dem Feld arbeiten wie ein Knecht. Aber Cathy bringt ihm alles bei, was sie lernt. Eines Sonntags kommt er nachts allein nach Hause, klatschnass. „Wo ist Cathy?“, frage ich. „In Thrushcross Grange!“, sagt er. „Wir sind durch den Park geschlichen und haben ins Fenster geschaut. Oh Nelly, war das schön! Rote Teppiche, rote Sessel und eine weiße Decke mit goldenem Rand. In der Mitte hing ein Leuchter wie ein Regen aus Glas.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Schau mit durchs Fenster. Finde fünf Dinge im feinen Zimmer.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "Roter Teppich",
+     "x": 26,
+     "y": 24,
+     "r": 11
+    },
+    {
+     "id": "z2",
+     "name": "Roter Sessel",
+     "x": 72,
+     "y": 30,
+     "r": 11
+    },
+    {
+     "id": "z3",
+     "name": "Goldene Leiste",
+     "x": 47,
+     "y": 50,
+     "r": 11
+    },
+    {
+     "id": "z4",
+     "name": "Leuchter aus Glas",
+     "x": 25,
+     "y": 74,
+     "r": 11
+    },
+    {
+     "id": "z5",
+     "name": "Kleine Kerzen",
+     "x": 74,
+     "y": 76,
+     "r": 11
+    }
+   ],
+   "stoerer": [],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Hier ist nichts Gesuchtes.",
+   "tipps": [
+    "† Zwei Dinge hängen oben, eins liegt unten. Die Kerzen sitzen im Leuchter."
+   ],
+   "notiz": "»Wir wären uns wie im Himmel vorgekommen!«, sagt Heathcliff über das rote Zimmer. Die Lintonkinder haben alles und sind trotzdem unzufrieden. Cathy und Heathcliff haben nur sich. Das reicht ihnen, noch."
+  }
+ ],
+ "aufloesung": "„Und was machten die Kinder?“, fragte ich. „Sie heulten!“, sagte Heathcliff. „Edgar stand weinend am Kamin, und Isabella schrie. Sie hatten sich um ein Hündchen gestritten. Jeder wollte es haben, und dann wollte es keiner mehr. In so einem Zimmer! Wir haben laut gelacht. Ich würde nie mit ihnen tauschen. Aber dann haben sie uns gehört.“",
+ "belohnung": {
+  "ep": 140,
+  "perlen": 14,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Kerzen statt Lampen",
+  "text": "Elektrisches Licht gab es damals nicht. Ein Kronleuchter trug viele Kerzen. Geschliffenes Glas warf ihr Licht in alle Richtungen zurück. So wurde ein Zimmer heller, und es glitzerte wie Tau."
+ },
+ "bildLoesung": "buecher/sturmhoehe/bilder/wh03_01b_streit-um-ein-huendchen.svg"
+}

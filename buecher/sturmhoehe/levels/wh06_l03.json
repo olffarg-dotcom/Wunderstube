@@ -1,0 +1,85 @@
+{
+ "id": "wh06_l03",
+ "kapitel": 6,
+ "kapitelTitel": "Zwei Catherines",
+ "level": 3,
+ "titel": "Die Locke im Medaillon",
+ "buch": "Sturmhöhe (Emily Brontë)",
+ "bild": "buecher/sturmhoehe/bilder/wh06_03_die-locke-im-medaillon.svg",
+ "szene": "In dieser Nacht kommt ein kleines Mädchen zur Welt, zwei Monate zu früh. Zwei Stunden später stirbt seine Mutter. Sie sieht aus, als ob sie schläft. Im Garten steht Heathcliff unter einer alten Esche. Er hat die ganze Nacht dort gewartet. „Sie ist tot. Ich weiß es“, sagt er. Ein paar Tage später lasse ich für ihn heimlich ein Fenster offen. Er kommt lautlos wie ein Schatten. Am Morgen liegt eine blonde Haarlocke auf dem Boden, mit einem Silberfaden. Sie gehört in Catherines Medaillon. Jetzt ist dort eine schwarze Locke drin.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Findest du heraus, was in der Nacht geschehen ist?",
+   "frage": "Von wem ist die schwarze Locke?",
+   "optionen": [
+    {
+     "text": "von Heathcliff",
+     "richtig": true
+    },
+    {
+     "text": "von Edgar"
+    },
+    {
+     "text": "von Nelly"
+    }
+   ],
+   "tipps": [
+    "† Wer hat schwarzes Haar?"
+   ],
+   "notiz": "»Nun flocht ich beide zusammen und verschloß sie in dem Schmuckstück«, erzählt Nelly. Damit lässt sie Edgar und Heathcliff nebeneinander gelten. Mit Catherines Tod ist das Buch erst halb vorbei. Nun beginnt die Geschichte der Kinder."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Findest du heraus, was in der Nacht geschehen ist?",
+   "frage": "Von wem ist die blonde Locke?",
+   "optionen": [
+    {
+     "text": "von Edgar",
+     "richtig": true
+    },
+    {
+     "text": "von Hindley"
+    },
+    {
+     "text": "von Josef"
+    }
+   ],
+   "tipps": [
+    "† Er ist blond und war ihr Mann."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Findest du heraus, was in der Nacht geschehen ist?",
+   "frage": "Woher weiß Nelly, dass Heathcliff da war?",
+   "optionen": [
+    {
+     "text": "Die Locken sind vertauscht.",
+     "richtig": true
+    },
+    {
+     "text": "Er hat geklingelt."
+    },
+    {
+     "text": "Edgar hat ihn gesehen."
+    }
+   ],
+   "tipps": [
+    "† Er war leise, aber er hat etwas liegen lassen."
+   ]
+  }
+ ],
+ "aufloesung": "Ich hob die blonde Locke auf. Dann drehte ich beide zusammen, die helle und die dunkle, und schloss sie in das Medaillon ein. Catherine wurde am Rand des Friedhofs begraben, wo das Heidekraut vom Moor über die Mauer wächst. Das kleine Mädchen bekam ihren Namen: Catherine. Edgar nannte es Cathy.",
+ "belohnung": {
+  "ep": 200,
+  "perlen": 20,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Haare als Andenken",
+  "text": "Früher hob man oft eine Haarlocke von einem lieben Menschen auf, in einem Medaillon oder einem Ring. Haare verändern sich über viele Jahre kaum. Fotos gab es damals noch nicht."
+ },
+ "bildLoesung": "buecher/sturmhoehe/bilder/wh06_03b_unter-der-esche.svg"
+}

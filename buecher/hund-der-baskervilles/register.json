@@ -1,0 +1,154 @@
+[
+ {
+  "name": "Sherlock Holmes",
+  "art": "person",
+  "suche": [
+   "fragt Holmes. Er sitzt"
+  ],
+  "text": "Der berühmte Detektiv aus der Baker Street in London."
+ },
+ {
+  "name": "Doktor Watson",
+  "art": "person",
+  "suche": [
+   "Ich, Doktor Watson"
+  ],
+  "text": "Er ist Holmes’ Freund und erzählt die Geschichte."
+ },
+ {
+  "name": "Doktor James Mortimer",
+  "art": "person",
+  "suche": [
+   "Für James Mortimer"
+  ],
+  "text": "Ein Landarzt aus dem Moor mit einem Spaniel."
+ },
+ {
+  "name": "Baskerville Hall",
+  "art": "ort",
+  "suche": [
+   "lebte in Baskerville Hall"
+  ],
+  "text": "Das alte Haus der Familie Baskerville mit zwei schmalen Türmen."
+ },
+ {
+  "name": "Hugo Baskerville",
+  "art": "person",
+  "suche": [
+   "der böse Hugo"
+  ],
+  "text": "Ein Vorfahr aus der alten Sage."
+ },
+ {
+  "name": "Sir Charles Baskerville",
+  "art": "person",
+  "suche": [
+   "„Sir Charles ging"
+  ],
+  "text": "Der letzte Besitzer von Baskerville Hall. Er lag tot im Heckengang."
+ },
+ {
+  "name": "Sir Henry Baskerville",
+  "art": "person",
+  "suche": [
+   "„Sir Henry Baskerville, der Neffe"
+  ],
+  "text": "Der Erbe. Er hat in Kanada auf einer Farm gelebt."
+ },
+ {
+  "name": "Grimpen",
+  "art": "ort",
+  "suche": [
+   "Hier das Dorf Grimpen"
+  ],
+  "text": "Ein kleines Dorf am Moor. Auch der große Sumpf heißt so."
+ },
+ {
+  "name": "Selden",
+  "art": "person",
+  "suche": [
+   "„Selden heißt er"
+  ],
+  "text": "Ein Verbrecher, der aus dem Gefängnis geflohen ist."
+ },
+ {
+  "name": "Barrymore",
+  "art": "person",
+  "suche": [
+   "fragt Sir Henry den Butler. Barrymore"
+  ],
+  "text": "Der Butler in Baskerville Hall, groß und blass, mit schwarzem Bart."
+ },
+ {
+  "name": "Frau Barrymore",
+  "art": "person",
+  "suche": [
+   "begegne ich Frau Barrymore"
+  ],
+  "text": "Sie führt den Haushalt in Baskerville Hall."
+ },
+ {
+  "name": "Stapleton",
+  "art": "person",
+  "suche": [
+   "„Ich bin Stapleton"
+  ],
+  "text": "Ein Naturforscher, der im Moor Falter fängt."
+ },
+ {
+  "name": "Haus Merripit",
+  "art": "ort",
+  "suche": [
+   "vom Haus Merripit"
+  ],
+  "text": "Das einsame Haus der Stapletons am Rand des Sumpfs."
+ },
+ {
+  "name": "Fräulein Stapleton",
+  "art": "person",
+  "suche": [
+   "Stapleton und seine Schwester"
+  ],
+  "text": "Eine große, dunkelhaarige Frau aus dem Haus Merripit."
+ },
+ {
+  "name": "Herr Frankland",
+  "art": "person",
+  "suche": [
+   "der alte Herr Frankland"
+  ],
+  "text": "Ein Nachbar mit einem Fernrohr auf dem Dach. Er streitet gern vor Gericht."
+ },
+ {
+  "name": "Laura Lyons",
+  "art": "person",
+  "suche": [
+   "„Ja! Laura Lyons"
+  ],
+  "text": "Franklands Tochter. Sie schreibt auf der Schreibmaschine Briefe für andere Leute."
+ },
+ {
+  "name": "Coombe Tracey",
+  "art": "ort",
+  "suche": [
+   "war heute in Coombe Tracey"
+  ],
+  "text": "Der kleine Ort, in dem Laura Lyons wohnt."
+ },
+ {
+  "name": "Inspektor Lestrade",
+  "art": "person",
+  "suche": [
+   "Inspektor Lestrade aus London"
+  ],
+  "text": "Ein Polizist aus London, klein und zäh."
+ },
+ {
+  "name": "Rodger Baskerville",
+  "art": "person",
+  "suche": [
+   "Sohn von Rodger Baskerville"
+  ],
+  "text": "Der jüngste Bruder von Sir Charles. Er ging nach Südamerika."
+ }
+]

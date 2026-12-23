@@ -1,0 +1,73 @@
+{
+ "id": "fr07_l01",
+ "kapitel": 7,
+ "kapitelTitel": "Das Versprechen",
+ "level": 1,
+ "titel": "Reise mit Henry",
+ "buch": "Frankenstein (Mary Shelley)",
+ "bild": "buecher/frankenstein/bilder/fr07_01_reise-mit-henry.svg",
+ "szene": "Viktor erzählt. Ich sagte zu Hause, dass ich nach England fahren muss. Den Grund verriet ich nicht. „Und wenn du zurückkommst, heiraten wir“, sagte Elizabeth. Henry durfte mit! Wir fuhren mit dem Boot den Rhein hinunter. Er war glücklich über alles: die Sonne, die Berge, die alten Burgen auf den Felsen, die Weinberge und die kleinen Dörfer. „Das ist schöner als die Schweiz!“, rief er. Ich lächelte. Aber in jedem Schatten am Ufer suchte ich eine riesige Gestalt.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Was entdeckt Henry am Rhein? Finde fünf Dinge.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "Burgruine",
+     "x": 26,
+     "y": 24,
+     "r": 11
+    },
+    {
+     "id": "z2",
+     "name": "Weinberg",
+     "x": 72,
+     "y": 30,
+     "r": 11
+    },
+    {
+     "id": "z3",
+     "name": "Kirchturm",
+     "x": 47,
+     "y": 50,
+     "r": 11
+    },
+    {
+     "id": "z4",
+     "name": "Weidenbaum",
+     "x": 25,
+     "y": 74,
+     "r": 11
+    },
+    {
+     "id": "z5",
+     "name": "Dunkle Gestalt†",
+     "x": 74,
+     "y": 76,
+     "r": 11
+    }
+   ],
+   "stoerer": [],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Hier ist nichts Gesuchtes.",
+   "tipps": [
+    "† Eine Ruine steht hoch auf dem Felsen. Die dunkle Gestalt versteckt sich unten am Ufer."
+   ],
+   "notiz": "Viktor sagt über Henry: »Er war ein Wesen, gebildet in der wahren Poesie der Natur.« Er erzählt die Reise ganz ausführlich. Du merkst: Er möchte seinen Freund noch einmal ganz genau vor sich sehen."
+  }
+ ],
+ "aufloesung": "Lieber Henry! Er liebte die Welt wie ein Dichter und die Menschen noch mehr. In London besuchte er alle klugen Leute. Ich dagegen sammelte Geräte in Kisten und wurde immer stiller. „Lass mich ein, zwei Monate allein nach Schottland“, sagte ich schließlich. „Beeil dich“, bat er, „damit ich wieder richtig zu Hause bin.“",
+ "belohnung": {
+  "ep": 220,
+  "perlen": 22,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Burg Frankenstein",
+  "text": "Bei Darmstadt, nicht weit vom Rhein, steht wirklich eine Burg Frankenstein! Mary Shelley fuhr 1814 ganz in der Nähe auf dem Rhein. Ob sie den Namen von dort hat, weiß niemand sicher."
+ },
+ "bildLoesung": "buecher/frankenstein/bilder/fr07_01b_abschied-in-schottland.svg"
+}

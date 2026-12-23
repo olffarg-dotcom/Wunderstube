@@ -1,0 +1,85 @@
+{
+ "id": "sh07_l05",
+ "kapitel": 7,
+ "kapitelTitel": "Sechs Perlen",
+ "level": 5,
+ "titel": "Der kleine Mann mit der Glatze",
+ "buch": "Sherlock Holmes (Arthur Conan Doyle)",
+ "bild": "buecher/sherlock-holmes/bilder/sh07_05_der-kleine-mann-mit-der-glatze.webp",
+ "szene": "So ein Zimmer habe ich noch nie gesehen! Teppiche, Tigerfelle, eine Lampe wie eine silberne Taube. Mittendrin steht ein kleiner Mann mit Glatze und rotem Haarkranz. „Ich bin Thaddäus Scholto“, sagt er und reibt sich die Hände. „Ihr Vater, Fräulein Morstan, ist leider tot. Er und mein Vater hatten in Indien einen Schatz bekommen. Sie stritten, wie man ihn teilt. Da blieb das kranke Herz Ihres Vaters stehen. Mein Vater hatte Angst, man würde ihn für einen Mörder halten. Darum verschwieg er alles. Erst als er selbst im Sterben lag, erzählte er es uns. Die Perlen habe ich Ihnen geschickt!“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was erzählt Thaddäus Scholto?",
+   "frage": "Woran starb Marys Vater?",
+   "optionen": [
+    {
+     "text": "an seinem kranken Herzen",
+     "richtig": true
+    },
+    {
+     "text": "an einem Schuss"
+    },
+    {
+     "text": "an Gift"
+    }
+   ],
+   "tipps": [
+    "† Er wurde so aufgeregt, dass ihm die Hand an die Brust fuhr."
+   ],
+   "notiz": "»Laßt ihn nicht herein!«, schrie der alte Scholto kurz vor seinem Tod. Am Fenster war ein wildes, bärtiges Gesicht. Am nächsten Morgen lag ein Zettel da. Darauf stand: ›Das Zeichen der Vier.‹ Thaddäus’ Vater hatte sich immer vor Männern mit Holzbein gefürchtet. Das merken wir uns!"
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was erzählt Thaddäus Scholto?",
+   "frage": "Warum schwieg der alte Scholto?",
+   "optionen": [
+    {
+     "text": "Er hatte Angst vor einem Verdacht.",
+     "richtig": true
+    },
+    {
+     "text": "Er hatte es vergessen."
+    },
+    {
+     "text": "Er konnte nicht schreiben."
+    }
+   ],
+   "tipps": [
+    "† Er dachte, man würde ihm die Schuld geben."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was erzählt Thaddäus Scholto?",
+   "frage": "Wer schickte die Perlen?",
+   "optionen": [
+    {
+     "text": "Thaddäus Scholto",
+     "richtig": true
+    },
+    {
+     "text": "Marys Vater"
+    },
+    {
+     "text": "Sherlock Holmes"
+    }
+   ],
+   "tipps": [
+    "† Er wollte gerecht sein und teilen."
+   ]
+  }
+ ],
+ "aufloesung": "„Ein Teil des Schatzes gehört Ihnen“, sagte Thaddäus. „Mein Bruder Bartholomäus hat ihn gestern gefunden. Kommen Sie, wir holen ihn!“ Eine halbe Million Pfund! Fräulein Morstan würde die reichste Erbin Englands sein. Ich stammelte einen Glückwunsch. Aber mein Herz war schwer wie Blei. Eine so reiche Frau würde mich nie wollen.",
+ "belohnung": {
+  "ep": 250,
+  "perlen": 25,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Eine halbe Million Pfund",
+  "text": "Eine Erzieherin wie Mary verdiente damals vielleicht 50 Pfund im Jahr, dazu Zimmer und Essen. Für den Schatz hätte sie 10.000 Jahre arbeiten müssen!"
+ },
+ "bildLoesung": "buecher/sherlock-holmes/bilder/sh07_05b_auf-zum-schatz.webp"
+}

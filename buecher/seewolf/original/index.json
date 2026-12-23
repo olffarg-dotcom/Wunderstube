@@ -1,0 +1,554 @@
+[
+{
+"id": "b1k01",
+"band": 1,
+"nr": 1,
+"titel": "Nebel in der Bucht",
+"teile": [
+"b1k01_01",
+"b1k01_02",
+"b1k01_03",
+"b1k01_04",
+"b1k01_05",
+"b1k01_06"
+],
+"zeichen": 18459,
+"bilder": 6
+},
+{
+"id": "b1k02",
+"band": 1,
+"nr": 2,
+"titel": "An Bord der ›Ghost‹",
+"teile": [
+"b1k02_01",
+"b1k02_02",
+"b1k02_03",
+"b1k02_04"
+],
+"zeichen": 16084,
+"bilder": 3
+},
+{
+"id": "b1k03",
+"band": 1,
+"nr": 3,
+"titel": "Der neue Kajütsjunge",
+"teile": [
+"b1k03_01",
+"b1k03_02",
+"b1k03_03",
+"b1k03_04",
+"b1k03_05",
+"b1k03_06"
+],
+"zeichen": 22584,
+"bilder": 6
+},
+{
+"id": "b1k04",
+"band": 1,
+"nr": 4,
+"titel": "Hump",
+"teile": [
+"b1k04_01",
+"b1k04_02",
+"b1k04_03",
+"b1k04_04"
+],
+"zeichen": 13799,
+"bilder": 2
+},
+{
+"id": "b1k05",
+"band": 1,
+"nr": 5,
+"titel": "Hefe und Leben",
+"teile": [
+"b1k05_01",
+"b1k05_02",
+"b1k05_03",
+"b1k05_04"
+],
+"zeichen": 16049,
+"bilder": 3
+},
+{
+"id": "b1k06",
+"band": 1,
+"nr": 6,
+"titel": "Windstille",
+"teile": [
+"b1k06_01",
+"b1k06_02",
+"b1k06_03",
+"b1k06_04",
+"b1k06_05",
+"b1k06_06",
+"b1k06_07",
+"b1k06_08"
+],
+"zeichen": 28587,
+"bilder": 4
+},
+{
+"id": "b1k07",
+"band": 1,
+"nr": 7,
+"titel": "Im Passat",
+"teile": [
+"b1k07_01",
+"b1k07_02"
+],
+"zeichen": 6993,
+"bilder": 2
+},
+{
+"id": "b1k08",
+"band": 1,
+"nr": 8,
+"titel": "Kaliban liest",
+"teile": [
+"b1k08_01",
+"b1k08_02",
+"b1k08_03",
+"b1k08_04"
+],
+"zeichen": 14800,
+"bilder": 2
+},
+{
+"id": "b1k09",
+"band": 1,
+"nr": 9,
+"titel": "Das Küchenmesser",
+"teile": [
+"b1k09_01",
+"b1k09_02",
+"b1k09_03",
+"b1k09_04",
+"b1k09_05"
+],
+"zeichen": 18541,
+"bilder": 2
+},
+{
+"id": "b1k10",
+"band": 1,
+"nr": 10,
+"titel": "Der Mensch Wolf Larsen",
+"teile": [
+"b1k10_01",
+"b1k10_02",
+"b1k10_03",
+"b1k10_04"
+],
+"zeichen": 13388,
+"bilder": 3
+},
+{
+"id": "b1k11",
+"band": 1,
+"nr": 11,
+"titel": "Nach Norden",
+"teile": [
+"b1k11_01",
+"b1k11_02",
+"b1k11_03"
+],
+"zeichen": 10747,
+"bilder": 1
+},
+{
+"id": "b1k12",
+"band": 1,
+"nr": 12,
+"titel": "Ein böser Tag",
+"teile": [
+"b1k12_01",
+"b1k12_02",
+"b1k12_03",
+"b1k12_04",
+"b1k12_05"
+],
+"zeichen": 19948,
+"bilder": 2
+},
+{
+"id": "b1k13",
+"band": 1,
+"nr": 13,
+"titel": "Der Koch auf der Flucht",
+"teile": [
+"b1k13_01",
+"b1k13_02",
+"b1k13_03"
+],
+"zeichen": 9479,
+"bilder": 2
+},
+{
+"id": "b1k14",
+"band": 1,
+"nr": 14,
+"titel": "Mann über Bord",
+"teile": [
+"b1k14_01",
+"b1k14_02",
+"b1k14_03",
+"b1k14_04",
+"b1k14_05"
+],
+"zeichen": 17005,
+"bilder": 6
+},
+{
+"id": "b1k15",
+"band": 1,
+"nr": 15,
+"titel": "Im Zwischendeck",
+"teile": [
+"b1k15_01",
+"b1k15_02",
+"b1k15_03",
+"b1k15_04"
+],
+"zeichen": 12683,
+"bilder": 1
+},
+{
+"id": "b1k16",
+"band": 1,
+"nr": 16,
+"titel": "Herr Steuermann",
+"teile": [
+"b1k16_01",
+"b1k16_02",
+"b1k16_03",
+"b1k16_04"
+],
+"zeichen": 14655,
+"bilder": 3
+},
+{
+"id": "b1k17",
+"band": 1,
+"nr": 17,
+"titel": "Der große Sturm",
+"teile": [
+"b1k17_01",
+"b1k17_02",
+"b1k17_03",
+"b1k17_04",
+"b1k17_05",
+"b1k17_06",
+"b1k17_07",
+"b1k17_08"
+],
+"zeichen": 30766,
+"bilder": 8
+},
+{
+"id": "b1k18",
+"band": 1,
+"nr": 18,
+"titel": "Das fremde Boot",
+"teile": [
+"b1k18_01",
+"b1k18_02",
+"b1k18_03",
+"b1k18_04"
+],
+"zeichen": 14725,
+"bilder": 4
+},
+{
+"id": "b1k19",
+"band": 1,
+"nr": 19,
+"titel": "Ein Versprechen",
+"teile": [
+"b1k19_01",
+"b1k19_02",
+"b1k19_03"
+],
+"zeichen": 13055,
+"bilder": 2
+},
+{
+"id": "b1k20",
+"band": 1,
+"nr": 20,
+"titel": "Maud Brewster",
+"teile": [
+"b1k20_01",
+"b1k20_02",
+"b1k20_03",
+"b1k20_04"
+],
+"zeichen": 15823,
+"bilder": 2
+},
+{
+"id": "b1k21",
+"band": 1,
+"nr": 21,
+"titel": "Der Koch geht baden",
+"teile": [
+"b1k21_01",
+"b1k21_02",
+"b1k21_03"
+],
+"zeichen": 10024,
+"bilder": 1
+},
+{
+"id": "b1k22",
+"band": 1,
+"nr": 22,
+"titel": "Ein guter Rat",
+"teile": [
+"b1k22_01",
+"b1k22_02"
+],
+"zeichen": 8040,
+"bilder": 1
+},
+{
+"id": "b1k23",
+"band": 1,
+"nr": 23,
+"titel": "Eine Entdeckung",
+"teile": [
+"b1k23_01",
+"b1k23_02",
+"b1k23_03"
+],
+"zeichen": 8893,
+"bilder": 0
+},
+{
+"id": "b1k24",
+"band": 1,
+"nr": 24,
+"titel": "Die Versuchung",
+"teile": [
+"b1k24_01",
+"b1k24_02",
+"b1k24_03"
+],
+"zeichen": 11685,
+"bilder": 2
+},
+{
+"id": "b1k25",
+"band": 1,
+"nr": 25,
+"titel": "Die ›Macedonia‹",
+"teile": [
+"b1k25_01",
+"b1k25_02",
+"b1k25_03",
+"b1k25_04",
+"b1k25_05",
+"b1k25_06",
+"b1k25_07"
+],
+"zeichen": 28960,
+"bilder": 4
+},
+{
+"id": "b1k26",
+"band": 1,
+"nr": 26,
+"titel": "Die Flucht im Boot",
+"teile": [
+"b1k26_01",
+"b1k26_02",
+"b1k26_03",
+"b1k26_04",
+"b1k26_05",
+"b1k26_06",
+"b1k26_07"
+],
+"zeichen": 27116,
+"bilder": 4
+},
+{
+"id": "b1k27",
+"band": 1,
+"nr": 27,
+"titel": "Kurs auf Japan",
+"teile": [
+"b1k27_01",
+"b1k27_02",
+"b1k27_03",
+"b1k27_04"
+],
+"zeichen": 14951,
+"bilder": 3
+},
+{
+"id": "b1k28",
+"band": 1,
+"nr": 28,
+"titel": "Land in Sicht",
+"teile": [
+"b1k28_01",
+"b1k28_02",
+"b1k28_03",
+"b1k28_04"
+],
+"zeichen": 13685,
+"bilder": 3
+},
+{
+"id": "b1k29",
+"band": 1,
+"nr": 29,
+"titel": "Feuer ohne Streichhölzer",
+"teile": [
+"b1k29_01",
+"b1k29_02",
+"b1k29_03"
+],
+"zeichen": 12261,
+"bilder": 3
+},
+{
+"id": "b1k30",
+"band": 1,
+"nr": 30,
+"titel": "Robben und Hütten",
+"teile": [
+"b1k30_01",
+"b1k30_02",
+"b1k30_03",
+"b1k30_04"
+],
+"zeichen": 16131,
+"bilder": 2
+},
+{
+"id": "b1k31",
+"band": 1,
+"nr": 31,
+"titel": "Das Dach",
+"teile": [
+"b1k31_01",
+"b1k31_02"
+],
+"zeichen": 6284,
+"bilder": 3
+},
+{
+"id": "b1k32",
+"band": 1,
+"nr": 32,
+"titel": "Das Wrack am Strand",
+"teile": [
+"b1k32_01",
+"b1k32_02",
+"b1k32_03",
+"b1k32_04",
+"b1k32_05"
+],
+"zeichen": 16886,
+"bilder": 2
+},
+{
+"id": "b1k33",
+"band": 1,
+"nr": 33,
+"titel": "Der blinde Wolf",
+"teile": [
+"b1k33_01",
+"b1k33_02",
+"b1k33_03"
+],
+"zeichen": 11735,
+"bilder": 2
+},
+{
+"id": "b1k34",
+"band": 1,
+"nr": 34,
+"titel": "Neue Masten",
+"teile": [
+"b1k34_01",
+"b1k34_02",
+"b1k34_03"
+],
+"zeichen": 10053,
+"bilder": 2
+},
+{
+"id": "b1k35",
+"band": 1,
+"nr": 35,
+"titel": "Nächtliche Zerstörung",
+"teile": [
+"b1k35_01",
+"b1k35_02",
+"b1k35_03",
+"b1k35_04"
+],
+"zeichen": 13285,
+"bilder": 1
+},
+{
+"id": "b1k36",
+"band": 1,
+"nr": 36,
+"titel": "Der Kampf an Deck",
+"teile": [
+"b1k36_01",
+"b1k36_02",
+"b1k36_03",
+"b1k36_04",
+"b1k36_05"
+],
+"zeichen": 19232,
+"bilder": 4
+},
+{
+"id": "b1k37",
+"band": 1,
+"nr": 37,
+"titel": "Rauch im Schiff",
+"teile": [
+"b1k37_01",
+"b1k37_02",
+"b1k37_03",
+"b1k37_04"
+],
+"zeichen": 15364,
+"bilder": 2
+},
+{
+"id": "b1k38",
+"band": 1,
+"nr": 38,
+"titel": "Das letzte Wort",
+"teile": [
+"b1k38_01",
+"b1k38_02"
+],
+"zeichen": 5221,
+"bilder": 1
+},
+{
+"id": "b1k39",
+"band": 1,
+"nr": 39,
+"titel": "Die Heimfahrt",
+"teile": [
+"b1k39_01",
+"b1k39_02",
+"b1k39_03",
+"b1k39_04"
+],
+"zeichen": 13586,
+"bilder": 2
+}
+]

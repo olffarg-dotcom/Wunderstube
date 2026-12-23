@@ -1,0 +1,90 @@
+{
+ "id": "sn07_l01",
+ "kapitel": 7,
+ "kapitelTitel": "Ein Versprechen",
+ "level": 1,
+ "titel": "Edward hält Wort",
+ "buch": "Sinn und Sinnlichkeit (Jane Austen)",
+ "bild": "buecher/sinn-und-sinnlichkeit/bilder/sn07_01_edward-haelt-wort.svg",
+ "szene": "Bruder John kommt mit ernster Miene. „Edward ist verrückt geworden!“, sagt er. „Seine Mutter hat ihm alles angeboten. Heirate Fräulein Morton, dann bekommst du ein großes Gut und tausend Pfund im Jahr! Er sagt Nein! Sie legt noch zweihundert drauf. Er sagt Nein! Sie droht: Dann bekommst du nichts mehr, und ich will dich nie wieder sehen! Er sagt immer noch Nein. Nur weil er es dieser Lucy versprochen hat!“ „Dann hat er gehandelt wie ein ehrlicher Mann“, ruft Mrs. Jennings.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "ueberzeugen",
+   "aufgabe": "John findet Edward dumm. Verteidige ihn!",
+   "gegenueber": "John",
+   "anzeige": "John†",
+   "stufen": [
+    "empört†",
+    "verständnislos†",
+    "verlegen†"
+   ],
+   "reaktion": "† Er schüttelt den Kopf und seufzt.",
+   "runden": [
+    {
+     "einwand": "So viel Geld wirft doch keiner weg!",
+     "karten": [
+      {
+       "text": "„Er wirft kein Geld weg. Er hält sein Versprechen.“",
+       "richtig": true
+      },
+      {
+       "text": "† „Geld ist blöd.“"
+      },
+      {
+       "text": "† „Er hat sich verrechnet.“"
+      }
+     ],
+     "antwort": "† Das hat John noch nie so gesehen."
+    },
+    {
+     "einwand": "Seine Mutter meint es doch nur gut!",
+     "karten": [
+      {
+       "text": "„Wer es gut meint, wirft sein Kind nicht hinaus.“",
+       "richtig": true
+      },
+      {
+       "text": "† „Sie ist eine Hexe.“"
+      },
+      {
+       "text": "† „Ja, das stimmt.“"
+      }
+     ],
+     "antwort": "† Darauf fällt John nichts ein."
+    },
+    {
+     "einwand": "Jetzt bekommt sein Bruder Robert alles!",
+     "karten": [
+      {
+       "text": "„Das ist traurig. Aber Edward kann ruhig schlafen.“",
+       "richtig": true
+      },
+      {
+       "text": "† „Dann soll er teilen.“"
+      },
+      {
+       "text": "† „Robert ist netter.“"
+      }
+     ],
+     "antwort": "† John schaut auf seine Schuhspitzen."
+    }
+   ],
+   "tipps": [
+    "† Bei John geht es immer um Geld. Rede über das Versprechen."
+   ],
+   "notiz": "Mrs. Ferrars wollte ihm »das Gut in Norfolk überschreiben«, wenn er gehorcht. Vergleiche: Willoughby nimmt das Geld. Edward nimmt es nicht. Jane Austen stellt die beiden mit Absicht nebeneinander."
+  }
+ ],
+ "aufloesung": "„Das Gut hat jetzt Robert“, seufzte John. „Stell dir vor, wie sich Edward ärgern muss!“ Elinor ärgerte sich über ganz andere Leute. Edward tat ihr leid, und sie war stolz auf ihn. Er liebte Lucy nicht. Trotzdem ließ er sie nicht sitzen. Ganz anders als Willoughby.",
+ "belohnung": {
+  "ep": 220,
+  "perlen": 22,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Enterben",
+  "text": "Früher konnten reiche Eltern ihr Kind ganz leer ausgehen lassen. In Deutschland geht das heute fast nie. Kinder bekommen dann immer noch einen Teil. Er heißt Pflichtteil."
+ },
+ "bildLoesung": "buecher/sinn-und-sinnlichkeit/bilder/sn07_01b_edward-geht.svg"
+}

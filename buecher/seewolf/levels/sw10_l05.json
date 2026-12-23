@@ -1,0 +1,167 @@
+{
+ "id": "sw10_l05",
+ "kapitel": 10,
+ "kapitelTitel": "Die Mühsalinsel",
+ "level": 5,
+ "titel": "Der blinde Kapitän",
+ "buch": "Der Seewolf (Jack London)",
+ "bild": "buecher/seewolf/bilder/sw10_05_der-blinde-kapitaen.svg",
+ "szene": "Eine Woche lang wagen wir uns nicht auf die Ghost. „Vielleicht ist er krank“, sagt Maud. „Bitte sieh nach ihm.“ Ich ziehe die Schuhe aus und schleiche an Bord. Unter der Kajüte liegt die Vorratskammer. Ich hole Marmelade. Da kommt Wolf Larsen! Ich ducke mich hinter den Tisch. Er greift nach der Türklinke und fasst daneben. Er stolpert über die offene Luke. Dann schlägt er die Klappe zu und schiebt eine Kiste darauf. Er glaubt, ich bin noch da unten! Dabei stehe ich drei Schritte vor ihm. Er sieht mich nicht. Er ist blind!",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Woran merkt man, dass er blind ist? Ordne die Beobachtungen.",
+   "tafeln": [
+    {
+     "id": "t1",
+     "name": "Zeigt, dass er blind ist"
+    },
+    {
+     "id": "t2",
+     "name": "Zeigt, dass er noch gefährlich ist"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Greift neben die Türklinke",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Stolpert über die offene Luke",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Sieht Humphrey nicht",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Hört jedes Geräusch",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Schlägt die Klappe schnell zu",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Schiebt eine schwere Kiste",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Was man nicht sieht, muss man ertasten. Seine Ohren sind sehr gut."
+   ],
+   "notiz": "»Gott, Gott!«, stöhnt Larsen, als er sich allein glaubt. Humphrey hat noch nie so viel Verzweiflung gesehen. Er schreibt trotzdem auf, wie seine Rettung ausging: Er kam, »um barfuß Bericht zu erstatten«."
+  },
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Wie entwischt Humphrey?",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Er zieht die Schuhe aus"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Er holt Marmelade aus der Vorratskammer"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Er duckt sich hinter den Tisch"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Larsen schlägt die Klappe zu"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Larsen holt eine Kiste"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Humphrey schleicht die Treppe hinauf"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Während Larsen die Kiste holt, ist der Weg frei."
+   ]
+  }
+ ],
+ "aufloesung": "Auf Zehenspitzen schlich ich an ihm vorbei nach oben. Meine Schuhe fand er zuerst, aber die Marmelade holte ich mir wieder! Barfuß lief ich zu Maud. „Er ist blind“, sagte ich. Sie war nicht erleichtert. Sie war traurig. „Der arme Mensch“, sagte sie. „Ganz allein da drüben.“",
+ "belohnung": {
+  "ep": 340,
+  "perlen": 34,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Hören statt sehen",
+  "text": "Blinde Menschen achten viel mehr auf Geräusche, Gerüche und Tasten. Manche schnalzen mit der Zunge und erkennen am Echo, wo eine Wand ist. Bessere Ohren haben sie nicht, aber sie nutzen sie besser."
+ },
+ "bildLoesung": "buecher/seewolf/bilder/sw10_05b_barfuss-zurueck.svg"
+}

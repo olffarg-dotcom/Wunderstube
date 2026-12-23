@@ -1,0 +1,152 @@
+{
+ "id": "sh04_l05",
+ "kapitel": 4,
+ "kapitelTitel": "Falsche Fährten",
+ "level": 5,
+ "titel": "Die Falle schnappt zu",
+ "buch": "Sherlock Holmes (Arthur Conan Doyle)",
+ "bild": "buecher/sherlock-holmes/bilder/sh04_05_die-falle-schnappt-zu.webp",
+ "szene": "„Die Droschke steht unten, Herr“, meldet Wiggins. „Sehr gut!“ Holmes holt ein Paar Handschellen aus der Schublade. „Sehen Sie, wie schnell sie zuschnappen.“ Dann zieht er einen Koffer hervor. Will er verreisen? „Wiggins, der Kutscher soll heraufkommen und mir helfen.“ Schwere Schritte. Der Kutscher tritt ein, groß und mürrisch. Holmes kniet am Boden und dreht sich nicht einmal um. „Können Sie mir den Riemen fester ziehen?“, fragt er. Der Mann streckt die Hände nach dem Koffer aus. Es klickt. Holmes springt auf, seine Augen blitzen.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Wie stellt Holmes seine Falle? Bring die Schritte in die richtige Reihenfolge.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Wiggins bringt die Droschke"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Holmes holt die Handschellen"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Er zieht den Koffer hervor"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Der Kutscher kommt herauf"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Er greift nach dem Riemen"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Es klickt"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Zuerst muss die Droschke vor der Tür stehen. Es klickt ganz zum Schluss."
+   ],
+   "notiz": "»Mein kleines Geheimnis ist enthüllt«, sagt Holmes zum Schluss. Der Gefangene fährt in seiner eigenen Droschke zur Polizei. Warum er das alles getan hat, erzählt erst der nächste Teil. Er beginnt weit weg, in einer Wüste in Amerika."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Wie hat Holmes ihn gefangen?",
+   "frage": "Wen haben die Jungen gesucht?",
+   "optionen": [
+    {
+     "text": "den Kutscher",
+     "richtig": true
+    },
+    {
+     "text": "den Milchjungen"
+    },
+    {
+     "text": "die alte Frau"
+    }
+   ],
+   "tipps": [
+    "† Er fährt eine Droschke."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Wie hat Holmes ihn gefangen?",
+   "frage": "Wobei soll der Kutscher helfen?",
+   "optionen": [
+    {
+     "text": "beim Koffer",
+     "richtig": true
+    },
+    {
+     "text": "beim Kochen"
+    },
+    {
+     "text": "beim Geigespielen"
+    }
+   ],
+   "tipps": [
+    "† Er bückt sich nach dem Riemen."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Wie hat Holmes ihn gefangen?",
+   "frage": "Was klickt da?",
+   "optionen": [
+    {
+     "text": "die Handschellen",
+     "richtig": true
+    },
+    {
+     "text": "das Türschloss"
+    },
+    {
+     "text": "die Taschenuhr"
+    }
+   ],
+   "tipps": [
+    "† Holmes hatte sie vorher bereitgelegt."
+   ]
+  }
+ ],
+ "aufloesung": "„Meine Herren“, rief Holmes, „das ist Jefferson Hope, der Mörder von Drebber und Stangerson!“ Mit einem Schrei riss sich der Mann los und warf sich gegen das Fenster. Glas splitterte. Zu viert hielten wir ihn fest, und selbst das reichte kaum. Endlich gab er auf. „Und nun“, sagte Holmes, „dürfen Sie mich alles fragen.“",
+ "belohnung": {
+  "ep": 250,
+  "perlen": 25,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Handschellen",
+  "text": "Alte Handschellen musste man mit einem Schlüssel zudrehen. Holmes benutzt eine neue Sorte, die von allein einrastet."
+ },
+ "bildLoesung": "buecher/sherlock-holmes/bilder/sh04_05b_jefferson-hope.webp"
+}

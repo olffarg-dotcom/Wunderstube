@@ -1,0 +1,133 @@
+{
+ "id": "dr06_l04",
+ "kapitel": 6,
+ "kapitelTitel": "Der Rat der Freunde",
+ "level": 4,
+ "titel": "Das Versprechen",
+ "buch": "Dracula (Bram Stoker)",
+ "bild": "buecher/dracula/bilder/dr06_04_das-versprechen.svg",
+ "szene": "Minas Tagebuch. Der Professor legt sein kleines goldenes Kreuz auf den Tisch und streckt die Hände aus. Ich nehme seine rechte, Arthur die linke. Jonathan hält meine Hand und reicht hinüber zu Quincey. Doktor Seward schließt den Kreis. Mir ist ganz kalt, aber keiner will zurück. Da steht Quincey auf und geht hinaus, ohne ein Wort. Peng! Ein Schuss! Glas splittert. „Entschuldigung!“, ruft Quincey von draußen. „Auf dem Fensterbrett saß eine große Fledermaus. Ich glaube, ich habe sie nicht getroffen.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Was ist im Zimmer? Finde fünf Dinge.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "Goldenes Kreuz",
+     "x": 26,
+     "y": 24,
+     "r": 11
+    },
+    {
+     "id": "z2",
+     "name": "Minas Schreibheft",
+     "x": 72,
+     "y": 30,
+     "r": 11
+    },
+    {
+     "id": "z3",
+     "name": "Lampe†",
+     "x": 47,
+     "y": 50,
+     "r": 11
+    },
+    {
+     "id": "z4",
+     "name": "Landkarte†",
+     "x": 25,
+     "y": 74,
+     "r": 11
+    },
+    {
+     "id": "z5",
+     "name": "Fledermaus am Fenster",
+     "x": 74,
+     "y": 76,
+     "r": 11
+    }
+   ],
+   "stoerer": [],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Hier ist nichts Gesuchtes.",
+   "tipps": [
+    "† Die Fledermaus sitzt draußen auf dem Fensterbrett."
+   ],
+   "notiz": "»Sie sind zu kostbar für uns, um ein solches Wagnis einzugehen«, sagt Van Helsing. Lieb gemeint, aber falsch: Nun ist Mina allein, und die klügste der Gruppe weiß nicht mehr Bescheid. Bald tut es allen sehr leid."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was bedeutet das alles?",
+   "frage": "Wer saß wohl am Fenster?",
+   "optionen": [
+    {
+     "text": "der Graf als Fledermaus",
+     "richtig": true
+    },
+    {
+     "text": "ein Vogel"
+    },
+    {
+     "text": "Renfield"
+    }
+   ],
+   "tipps": [
+    "† Er kann viele Gestalten annehmen."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was bedeutet das alles?",
+   "frage": "Was versprechen sich die sechs?",
+   "optionen": [
+    {
+     "text": "dass sie zusammenhalten",
+     "richtig": true
+    },
+    {
+     "text": "dass sie wegfahren"
+    },
+    {
+     "text": "dass sie schweigen"
+    }
+   ],
+   "tipps": [
+    "† Darum halten sie sich an den Händen."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was bedeutet das alles?",
+   "frage": "Was ist ihr Plan?",
+   "optionen": [
+    {
+     "text": "die Kisten finden",
+     "richtig": true
+    },
+    {
+     "text": "das Schloss kaufen"
+    },
+    {
+     "text": "auf Wölfe warten"
+    }
+   ],
+   "tipps": [
+    "† Ohne seine Erde kann er nicht ruhen."
+   ]
+  }
+ ],
+ "aufloesung": "„Und nun, Frau Mina“, sagte der Professor, „sind Sie zu wertvoll für die Gefahr. Heute Nacht bleiben Sie hier. Und wir sagen Ihnen erst am Ende alles.“ Die anderen nickten erleichtert. Mir gefiel das gar nicht. Aber ich sagte nichts. Dabei war das ein großer Fehler, von uns allen.",
+ "belohnung": {
+  "ep": 260,
+  "perlen": 26,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Gemeinsam sind wir stark",
+  "text": "In einer Gruppe weiß jeder etwas anderes. Der Arzt, die Lehrerin, der Jäger, der Anwalt: Zusammen finden sie mehr heraus als jeder allein. Das klappt aber nur, wenn alle alles erzählen."
+ },
+ "bildLoesung": "buecher/dracula/bilder/dr06_04b_mina-bleibt-zurueck.svg"
+}

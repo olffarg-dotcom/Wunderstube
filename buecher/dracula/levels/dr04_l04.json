@@ -1,0 +1,92 @@
+{
+ "id": "dr04_l04",
+ "kapitel": 4,
+ "kapitelTitel": "Lucy ist krank",
+ "level": 4,
+ "titel": "Knoblauch für Lucy",
+ "buch": "Dracula (Bram Stoker)",
+ "bild": "buecher/dracula/bilder/dr04_04_knoblauch-fuer-lucy.svg",
+ "szene": "Doktor Sewards Tagebuch. Ein großes Paket ist aus Holland gekommen. „Das ist für Sie, Fräulein Lucy“, sagt Van Helsing. Weiße Blüten! Lucy riecht daran und lacht. „Professor, Sie machen einen Scherz! Das ist ja gewöhnlicher Knoblauch!“ Da wird er streng. „Ich scherze nie! Diese Blumen beschützen Sie.“ Er macht das Fenster fest zu und reibt es mit den Blüten ein. Dann die Tür und den Kamin. Zum Schluss flicht er einen Kranz und hängt ihn Lucy um. „Öffnen Sie heute Nacht nichts!“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Mach es wie der Professor. Was kommt zuerst?",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Das Paket aus Holland auspacken"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Das Fenster schließen"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Das Fenster einreiben"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Die Tür einreiben"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Den Kamin einreiben"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Lucy den Kranz umhängen"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Erst das Zimmer, dann Lucy."
+   ],
+   "notiz": "»Ich scherze nie! In allem, was ich tue, liegt ein ernster Sinn«, sagt Van Helsing. Er verrät Lucy nicht, wovor er sie schützt. Lucys Mutter öffnet darum ahnungslos das Fenster und trägt die stark riechenden Blumen hinaus."
+  }
+ ],
+ "aufloesung": "„Sieht aus wie ein Zauber gegen böse Geister“, sagte ich im Spaß. „Vielleicht ist es einer“, sagte Van Helsing ganz ruhig. In dieser Nacht schlief Lucy wunderbar. „Ich mag Knoblauch früher nie“, schrieb sie, „aber jetzt riecht er nach Frieden!“ Der Professor strahlte. Doch schon bald ging etwas schief.",
+ "belohnung": {
+  "ep": 160,
+  "perlen": 16,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Knoblauch gegen Vampire",
+  "text": "In vielen Ländern Osteuropas glaubte man, dass Knoblauch böse Geister vertreibt. Vielleicht, weil er so stark riecht und lange als Heilmittel galt. Gegen Mücken hilft er übrigens kaum."
+ },
+ "bildLoesung": "buecher/dracula/bilder/dr04_04b_die-mutter-lueftet.svg"
+}

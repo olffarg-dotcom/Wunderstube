@@ -1,0 +1,186 @@
+{
+ "id": "aw04_l04",
+ "kapitel": 4,
+ "kapitelTitel": "Teezeit und Krocket",
+ "level": 4,
+ "titel": "Krocket mit Flamingo",
+ "buch": "Alice im Wunderland (Lewis Carroll)",
+ "bild": "buecher/alice/bilder/aw04_04_krocket-mit-flamingo.svg",
+ "szene": "Was für ein Spiel! Die Schläger sind lebendige Flamingos, die Kugeln sind Igel, und Soldaten machen Brücken als Tore. Alice klemmt sich den Flamingo unter den Arm. Will sie zuschlagen, dreht er den Kopf und schaut sie verdutzt an. Hat sie seinen Hals wieder gerade, rollt sich der Igel auf und spaziert davon. Auch die Tore stehen auf und laufen weg! Alle spielen gleichzeitig und streiten. „Kopf ab!“, schreit die Königin ungefähr jede Minute. Da erscheint ein Grinsen in der Luft. „Wie gefällt dir die Königin?“, fragt die Katze.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Wer spielt beim Krocket welche Rolle?",
+   "tafeln": [
+    {
+     "id": "t1",
+     "name": "Schläger"
+    },
+    {
+     "id": "t2",
+     "name": "Kugel"
+    },
+    {
+     "id": "t3",
+     "name": "Tor"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Flamingo",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Dreht den Hals und schaut verdutzt",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Igel",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Rollt sich auf und spaziert davon",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Soldat",
+     "passt": [
+      {
+       "tafel": "t3",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Macht eine Brücke und läuft weg",
+     "passt": [
+      {
+       "tafel": "t3",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Mit dem Schläger trifft man die Kugel. Sie rollt durch das Tor."
+   ],
+   "notiz": "»Der Kater sieht den König an, der König sieht den Kater an«, sagt Alice. Die Königin kennt nur eine Lösung für alles. Der Greif verrät später, dass das nur ihre Einbildung ist: »niemand wird niemals nicht hingerichtet«."
+  },
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Roll den Igel durch die Tore bis zu Alices Freund, der Grinse-Katze.",
+   "breite": 7,
+   "hoehe": 10,
+   "wegpunkte": [
+    {
+     "x": 0,
+     "y": 0,
+     "name": "Alices Igel"
+    },
+    {
+     "x": 3,
+     "y": 1,
+     "name": "Erstes Tor"
+    },
+    {
+     "x": 6,
+     "y": 3,
+     "name": "Zweites Tor"
+    },
+    {
+     "x": 3,
+     "y": 5,
+     "name": "Drittes Tor"
+    },
+    {
+     "x": 1,
+     "y": 7,
+     "name": "Viertes Tor†"
+    },
+    {
+     "x": 5,
+     "y": 9,
+     "name": "Grinse-Katze"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 3,
+     "y": 2,
+     "kurz": "S",
+     "name": "Streitende Igel"
+    },
+    {
+     "x": 3,
+     "y": 3,
+     "kurz": "S",
+     "name": "Streitende Igel"
+    },
+    {
+     "x": 4,
+     "y": 3,
+     "kurz": "S",
+     "name": "Streitende Igel"
+    },
+    {
+     "x": 2,
+     "y": 8,
+     "kurz": "M",
+     "name": "Maulwurfshügel†"
+    },
+    {
+     "x": 3,
+     "y": 8,
+     "kurz": "M",
+     "name": "Maulwurfshügel†"
+    },
+    {
+     "x": 3,
+     "y": 7,
+     "kurz": "M",
+     "name": "Maulwurfshügel†"
+    }
+   ],
+   "zuglimitPuffer": 4,
+   "rasterHinweis": "† Lage frei gezeichnet",
+   "tipps": [
+    "† Am Anfang oben entlang. Zuletzt ganz unten nach rechts."
+   ],
+   "minZuege": 24
+  }
+ ],
+ "aufloesung": "Der König wollte die Katze köpfen lassen. „Ohne Körper kann man keinen Kopf abschneiden“, sagte der Henker. „Was einen Kopf hat, kann man köpfen“, sagte der König. „Fragt doch die Herzogin, es ist ihre Katze“, schlug Alice vor. Bis die Herzogin kam, war das Grinsen verschwunden. So ging der Streit einfach aus.",
+ "belohnung": {
+  "ep": 220,
+  "perlen": 22,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Krocket",
+  "text": "Krocket war um 1865 in England große Mode. Mit einem Holzhammer schlägt man Kugeln durch kleine Tore aus Draht. Männer, Frauen und Kinder spielten zusammen. Das war damals bei einem Sport etwas Besonderes."
+ },
+ "bildLoesung": "buecher/alice/bilder/aw04_04b_der-kopf-ohne-koerper.svg"
+}

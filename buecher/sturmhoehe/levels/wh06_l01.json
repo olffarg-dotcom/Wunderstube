@@ -1,0 +1,90 @@
+{
+ "id": "wh06_l01",
+ "kapitel": 6,
+ "kapitelTitel": "Zwei Catherines",
+ "level": 1,
+ "titel": "Das Versprechen",
+ "buch": "Sturmhöhe (Emily Brontë)",
+ "bild": "buecher/sturmhoehe/bilder/wh06_01_das-versprechen.svg",
+ "szene": "In Wuthering Heights sieht es schrecklich aus. Alles ist schmutzig. Isabella kommt mir entgegen und streckt die Hand aus. „Hast du einen Brief von Edgar?“ Ich schüttle den Kopf. Da mischt sich Heathcliff ein. Er allein ist sauber und gut angezogen. „Nelly, du musst mir helfen! Ich muss Cathy sehen, nur einmal.“ „Nein! Sie ist sehr krank. Jede Aufregung schadet ihr.“ „Edgar pflegt sie nur aus Pflicht. Kein Mensch denkt so an sie wie ich! Wenn du nicht hilfst, behalte ich dich hier und gehe allein hin. Dann treffe ich vielleicht auf Edgar.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "ueberzeugen",
+   "aufgabe": "Heathcliff will Nelly überreden. Wie antwortet sie ihm?",
+   "gegenueber": "Heathcliff",
+   "anzeige": "Heathcliff†",
+   "stufen": [
+    "drängend†",
+    "zornig†",
+    "bittend†"
+   ],
+   "reaktion": "† Er versperrt die Tür.",
+   "runden": [
+    {
+     "einwand": "Ich muss sie sehen!",
+     "karten": [
+      {
+       "text": "„Sie ist krank. Lass sie in Ruhe gesund werden.“",
+       "richtig": true
+      },
+      {
+       "text": "† „Dann komm doch heute zum Tee.“"
+      },
+      {
+       "text": "† „Sie mag dich nicht mehr.“"
+      }
+     ],
+     "antwort": "† Nelly sagt die Wahrheit, ohne zu lügen."
+    },
+    {
+     "einwand": "Sie denkt nur an mich!",
+     "karten": [
+      {
+       "text": "„Gerade darum wird ein Besuch sie zu sehr aufregen.“",
+       "richtig": true
+      },
+      {
+       "text": "† „Nein, sie denkt an ihr Pony.“"
+      },
+      {
+       "text": "† „Das ist mir egal.“"
+      }
+     ],
+     "antwort": "† Aufregung ist gefährlich für sie."
+    },
+    {
+     "einwand": "Dann gehe ich ohne dich, auch wenn Edgar da ist!",
+     "karten": [
+      {
+       "text": "„Gut, ich bringe ihr einen Brief. Aber keinen Streit!“",
+       "richtig": true
+      },
+      {
+       "text": "† „Dann kämpft eben.“"
+      },
+      {
+       "text": "† „Ich komme mit einer Leiter.“"
+      }
+     ],
+     "antwort": "† Ein Brief ist weniger schlimm als ein Kampf."
+    }
+   ],
+   "tipps": [
+    "† Nelly denkt zuerst an die kranke Cathy und nicht an ihn."
+   ],
+   "notiz": "Heathcliff droht: »ich will dich zwingen, daß du mir bei meinem Plan hilfst«. Nelly gibt nach und erzählt es Herrn Lockwood ganz offen. Nicht alles, was sie getan hat, findet sie im Rückblick gut."
+  }
+ ],
+ "aufloesung": "Ich sagte fünfzigmal Nein. Am Ende versprach ich doch, einen Brief mitzunehmen. War das richtig? Ich weiß es bis heute nicht. Ich dachte, ich verhindere damit einen Kampf. Auf dem Heimweg war mir schwer ums Herz. Drei Tage lang trug ich den Brief in meiner Tasche herum.",
+ "belohnung": {
+  "ep": 200,
+  "perlen": 20,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Wenn dich jemand unter Druck setzt",
+  "text": "Nein sagen ist schwer, wenn jemand droht oder bettelt. Du darfst dir Zeit nehmen und jemanden fragen, dem du vertraust. Ein Versprechen, zu dem man dich zwingt, musst du nicht allein tragen."
+ },
+ "bildLoesung": "buecher/sturmhoehe/bilder/wh06_01b_brief-in-der-tasche.svg"
+}

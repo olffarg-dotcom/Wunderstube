@@ -1,0 +1,150 @@
+{
+ "id": "wh07_l05",
+ "kapitel": 7,
+ "kapitelTitel": "Die junge Cathy",
+ "level": 5,
+ "titel": "Lintons neues Zuhause",
+ "buch": "Sturmhöhe (Emily Brontë)",
+ "bild": "buecher/sturmhoehe/bilder/wh07_05_lintons-neues-zuhause.svg",
+ "szene": "Edgar muss den Jungen hergeben. Ganz früh am Morgen setze ich Linton auf Cathys Pony. „Wohin reiten wir?“ „Zu deinem Vater.“ „Ich habe einen Vater? Warum hat Mama nie von ihm erzählt?“ Er schaut sich ängstlich um. Oben stehen Heathcliff, Hareton und Josef in der Tür und starren ihn an. „Der sieht ja aus wie ein Mädchen“, sagt Josef. „Komm her!“, sagt Heathcliff und zieht Linton zu sich. „Du bist der Sohn deiner Mutter, ganz und gar. Wo ist mein Teil an dir, du piepsendes Küken?“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "ueberzeugen",
+   "aufgabe": "Linton hat Angst. Was sagt Nelly unterwegs zu ihm?",
+   "gegenueber": "Linton",
+   "anzeige": "Linton†",
+   "stufen": [
+    "ängstlich†",
+    "weinerlich†",
+    "ruhiger†"
+   ],
+   "reaktion": "† Er klammert sich an den Sattel.",
+   "runden": [
+    {
+     "einwand": "Warum kommt Onkel Edgar nicht mit?",
+     "karten": [
+      {
+       "text": "„Er kann dich gerade nicht begleiten. Ich bin ja da.“",
+       "richtig": true
+      },
+      {
+       "text": "† „Weil er dich nicht mag.“"
+      },
+      {
+       "text": "† „Er wartet schon oben.“"
+      }
+     ],
+     "antwort": "† Nelly bleibt bei ihm."
+    },
+    {
+     "einwand": "Wie sieht mein Vater aus?",
+     "karten": [
+      {
+       "text": "„Er hat schwarzes Haar und ist groß und streng.“",
+       "richtig": true
+      },
+      {
+       "text": "† „Genau wie du.“"
+      },
+      {
+       "text": "† „Er ist ein Riese mit Bart.“"
+      }
+     ],
+     "antwort": "† Es ist besser, wenn er vorbereitet ist."
+    },
+    {
+     "einwand": "Ist es dort so schön wie in Grange?",
+     "karten": [
+      {
+       "text": "„Das Haus ist kleiner, aber die Luft ist frisch und gesund.“",
+       "richtig": true
+      },
+      {
+       "text": "† „Nein, es ist gruselig.“"
+      },
+      {
+       "text": "† „Ja, es hat goldene Decken.“"
+      }
+     ],
+     "antwort": "† Such etwas Gutes, das wahr ist."
+    }
+   ],
+   "tipps": [
+    "† Lüg ihn nicht an, aber mach ihm auch nicht noch mehr Angst."
+   ],
+   "notiz": "Heathcliff nennt den Jungen »mein Eigentum«, wie eine Sache. Er sieht nicht das Kind, sondern nur seinen Plan. Cathy weint sehr, als ihr Vetter am Morgen fort ist. Sie glaubt, er sei weit weg."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was hat Heathcliff mit seinem Sohn vor?",
+   "frage": "Freut er sich über Linton?",
+   "optionen": [
+    {
+     "text": "Nein, er ist enttäuscht.",
+     "richtig": true
+    },
+    {
+     "text": "Ja, sehr."
+    },
+    {
+     "text": "Er erkennt ihn nicht."
+    }
+   ],
+   "tipps": [
+    "† Er nennt ihn ein Küken."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was hat Heathcliff mit seinem Sohn vor?",
+   "frage": "Warum will er ihn trotzdem gut pflegen?",
+   "optionen": [
+    {
+     "text": "Linton soll einmal Thrushcross Grange erben.",
+     "richtig": true
+    },
+    {
+     "text": "Linton soll Lehrer werden."
+    },
+    {
+     "text": "Josef hat ihn darum gebeten."
+    }
+   ],
+   "tipps": [
+    "† Heathcliff will alles besitzen, was den Lintons gehört."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was hat Heathcliff mit seinem Sohn vor?",
+   "frage": "Wer sagt Cathy die Wahrheit?",
+   "optionen": [
+    {
+     "text": "niemand",
+     "richtig": true
+    },
+    {
+     "text": "Hareton"
+    },
+    {
+     "text": "Josef"
+    }
+   ],
+   "tipps": [
+    "† Edgar will nicht, dass sie weiß, wie nah Linton ist."
+   ]
+  }
+ ],
+ "aufloesung": "„Mein Sohn wird einmal Herr über euer Haus“, sagte Heathcliff zu mir. „Nur darum halte ich ihn aus. Er bekommt ein schönes Zimmer und einen Lehrer.“ Linton schob den Haferbrei weg. „Das kann ich nicht essen!“ Ich schlich hinaus, während er einen Schäferhund streichelte. Hinter mir hörte ich ihn rufen: „Lass mich nicht hier! Ich will nicht hierbleiben!“",
+ "belohnung": {
+  "ep": 280,
+  "perlen": 28,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Umziehen",
+  "text": "Ein neues Zuhause macht vielen Kindern Angst. Es hilft, vorher ehrlich darüber zu reden und etwas Vertrautes mitzunehmen. Linton hatte nichts davon, und keiner hat ihn gefragt."
+ },
+ "bildLoesung": "buecher/sturmhoehe/bilder/wh07_05b_lass-mich-nicht-hier.svg"
+}

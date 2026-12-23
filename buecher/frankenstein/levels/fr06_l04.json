@@ -1,0 +1,150 @@
+{
+ "id": "fr06_l04",
+ "kapitel": 6,
+ "kapitelTitel": "Allein",
+ "level": 4,
+ "titel": "Die Bitte",
+ "buch": "Frankenstein (Mary Shelley)",
+ "bild": "buecher/frankenstein/bilder/fr06_04_die-bitte.svg",
+ "szene": "Das Geschöpf erzählt zu Ende. „Jetzt weißt du alles, Viktor. Ich bin böse, weil ich unglücklich bin. Ich bitte dich um eins: Mach mir eine Gefährtin! Eine, die so ist wie ich. Dann bin ich nicht mehr allein. Wir gehen weit weg, nach Südamerika, wo niemand wohnt. Wir essen nur Beeren und Eicheln. Kein Mensch wird uns je wiedersehen.“ Ich, Viktor, saß da und schwieg. Er hatte mir so leidgetan. Und er hatte William getötet. Was sollte ich nur tun?",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "ueberzeugen",
+   "aufgabe": "Überlege gut, was Viktor antwortet.",
+   "gegenueber": "Das Geschöpf",
+   "anzeige": "Das Geschöpf†",
+   "stufen": [
+    "flehend†",
+    "unruhig†",
+    "erleichtert†"
+   ],
+   "reaktion": "† Es schaut dich mit feuchten Augen an.",
+   "runden": [
+    {
+     "einwand": "Warum soll ich Mitleid mit Menschen haben, wenn keiner es mit mir hat?",
+     "karten": [
+      {
+       "text": "„Was dir passiert ist, war Unrecht. Aber du hast auch Unrecht getan.“",
+       "richtig": true
+      },
+      {
+       "text": "† „Weil ich es befehle.“"
+      },
+      {
+       "text": "† „Mir egal.“"
+      }
+     ],
+     "antwort": "† Beides ist wahr."
+    },
+    {
+     "einwand": "Mach mir eine Gefährtin!",
+     "karten": [
+      {
+       "text": "„Und wenn sie gar nicht mit dir gehen will?“",
+       "richtig": true
+      },
+      {
+       "text": "† „Klar, bis morgen.“"
+      },
+      {
+       "text": "† „Niemals, geh!“"
+      }
+     ],
+     "antwort": "† Daran hat das Geschöpf noch nicht gedacht."
+    },
+    {
+     "einwand": "Ich schwöre, du siehst mich nie wieder!",
+     "karten": [
+      {
+       "text": "„Ich denke darüber nach, was ich dir schuldig bin.“",
+       "richtig": true
+      },
+      {
+       "text": "† „Das glaube ich dir sofort.“"
+      },
+      {
+       "text": "† „Schwören kann jeder.“"
+      }
+     ],
+     "antwort": "† Eine schwere Entscheidung braucht Zeit."
+    }
+   ],
+   "tipps": [
+    "† Versprich nichts, ohne nachzudenken. Aber nimm seinen Kummer ernst."
+   ],
+   "notiz": "»Ich bin böse, weil ich elend bin. Werde ich nicht von der ganzen Menschheit gemieden und gehasst?«, sagt das Geschöpf. Mary Shelley sagt uns nicht, wer recht hat. Sie lässt uns selbst nachdenken."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Versteh beide Seiten!",
+   "frage": "Was wünscht sich das Geschöpf am meisten?",
+   "optionen": [
+    {
+     "text": "nicht mehr allein zu sein",
+     "richtig": true
+    },
+    {
+     "text": "reich zu sein"
+    },
+    {
+     "text": "schön zu sein"
+    }
+   ],
+   "tipps": [
+    "† Das wollte es von Anfang an."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Versteh beide Seiten!",
+   "frage": "Wovor hat Viktor Angst?",
+   "optionen": [
+    {
+     "text": "dass zwei noch mehr Schaden machen",
+     "richtig": true
+    },
+    {
+     "text": "dass es teuer wird"
+    },
+    {
+     "text": "dass es regnet"
+    }
+   ],
+   "tipps": [
+    "† Niemand weiß, wie das zweite Wesen sein wird."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Versteh beide Seiten!",
+   "frage": "Was sagt Viktor am Ende?",
+   "optionen": [
+    {
+     "text": "Er verspricht es.",
+     "richtig": true
+    },
+    {
+     "text": "Er lacht."
+    },
+    {
+     "text": "Er schläft ein."
+    }
+   ],
+   "tipps": [
+    "† Er stimmt schließlich zu."
+   ]
+  }
+ ],
+ "aufloesung": "„Gut“, sagte ich endlich. „Ich mache es. Aber dann verlasst ihr Europa für immer.“ „Ich schwöre es!“, rief es. „Fang an! Ich werde dir zusehen.“ Dann lief es den Berg hinunter, schneller als ein Adler. Die Sterne gingen auf. Ich weinte bitterlich. Hatte ich gerade etwas Gutes versprochen oder etwas ganz Schlimmes?",
+ "belohnung": {
+  "ep": 260,
+  "perlen": 26,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Einsamkeit",
+  "text": "Menschen brauchen andere Menschen wie Essen und Schlaf. Wer lange allein ist, kann davon krank werden. Kennst du jemanden, der oft allein steht? Ein „Willst du mitspielen?“ kann viel verändern."
+ },
+ "bildLoesung": "buecher/frankenstein/bilder/fr06_04b_sterne-ueber-dem-gletscher.svg"
+}

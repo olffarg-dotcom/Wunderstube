@@ -1,0 +1,92 @@
+{
+ "id": "hb07_l02",
+ "kapitel": 7,
+ "kapitelTitel": "Der Hund im Nebel",
+ "level": 2,
+ "titel": "Der Hund der Baskervilles",
+ "buch": "Der Hund der Baskervilles (Arthur Conan Doyle)",
+ "bild": "buecher/hund-der-baskervilles/bilder/hb07_02_der-hund-der-baskervilles.svg",
+ "szene": "Schnelle Schritte! Sir Henry kommt aus dem Nebel. Er schaut sich immer wieder um, wie jemand, dem unheimlich ist. Er geht an uns vorbei. „Still!“, flüstert Holmes. „Da kommt er!“ Ein leises Tapsen, irgendwo in der weißen Wand. Lestrade wirft sich auf den Boden. Dann springt es heraus: ein riesiger, kohlschwarzer Hund. Aber was für einer! Aus seinem Maul leuchtet Feuer. Seine Augen glühen. Flammen flackern um seinen Kopf! In langen Sprüngen jagt er hinter Sir Henry her.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Halte die Reihenfolge fest, auch wenn dein Herz klopft!",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Sir Henry kommt aus dem Nebel"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Er geht an den Freunden vorbei"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Es tapst in der weißen Wand"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Der leuchtende Hund springt heraus"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Holmes und Watson schießen"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Holmes rennt schneller als je zuvor"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Erst hört man den Hund, dann sieht man ihn."
+   ],
+   "notiz": "»Ein Hund war es, ein riesiger, kohlschwarzer Hund, aber kein solcher Hund, wie ihn sterbliche Augen je gesehen haben«, schreibt Watson. »Wir haben das Familiengespenst ein für alle Mal zur Ruhe gebracht«, sagt Holmes danach."
+  }
+ ],
+ "aufloesung": "Der Hund heulte auf. Er war also kein Geist, denn ein Geist spürt nichts! Holmes rannte, wie ich noch nie einen Mann rennen sah. Der Hund warf Sir Henry zu Boden. Aber Holmes war rechtzeitig da und schoss. Dann war es still. Sir Henry öffnete die Augen. „Was war das?“, flüsterte er. Er hatte keine einzige Wunde.",
+ "belohnung": {
+  "ep": 220,
+  "perlen": 22,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Angst macht schnell",
+  "text": "Bei Gefahr schickt der Körper Adrenalin ins Blut. Das Herz schlägt schneller, die Muskeln bekommen mehr Kraft. Darum kann man vor Schreck rennen wie nie zuvor. Danach zittert man oft. Das ist ganz normal."
+ },
+ "bildLoesung": "buecher/hund-der-baskervilles/bilder/hb07_02b_in-sicherheit.svg"
+}

@@ -1,0 +1,92 @@
+{
+ "id": "dr02_l04",
+ "kapitel": 2,
+ "kapitelTitel": "Gefangen im Schloss",
+ "level": 4,
+ "titel": "Drei Briefe",
+ "buch": "Dracula (Bram Stoker)",
+ "bild": "buecher/dracula/bilder/dr02_04_drei-briefe.svg",
+ "szene": "Jonathans Tagebuch. „Schreiben Sie drei Briefe nach Hause“, sagt der Graf freundlich. „Im ersten steht: Ich bin bald fertig. Im zweiten: Morgen reise ich ab. Im dritten: Ich habe das Schloss verlassen.“ „Und welches Datum soll ich schreiben?“ Er rechnet kurz. „Der erste: 12. Juni. Der zweite: 19. Juni. Der dritte: 29. Juni.“ Heute ist erst der 19. Mai! Mir wird eiskalt. Alle sollen denken, ich sei heil abgereist. Jetzt weiß ich, wie viel Zeit mir noch bleibt.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Ordne nach dem Datum, vom frühesten bis zum spätesten.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Jonathan kommt im Schloss an (Anfang Mai)"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Er schreibt die Briefe (19. Mai)"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "„Ich bin bald fertig“ (12. Juni)"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "„Morgen reise ich ab“ (19. Juni)"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "„Ich bin abgereist“ (29. Juni)"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Er wäre für alle verschwunden (Juli)"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Schau auf die Monate, dann auf die Tage."
+   ],
+   "notiz": "»Ich weiß jetzt, wie lang mein Leben noch ist«, schreibt Jonathan. Einmal trägt der Graf sogar Jonathans Anzug, damit die Leute im Dorf ihn für Jonathan halten. Er denkt an alles."
+  }
+ ],
+ "aufloesung": "Ich schrieb die Briefe. Hätte ich Nein gesagt, hätte er mich durchschaut. Heimlich schrieb ich auch einen echten Brief an Mina, meine Verlobte, in unserer Geheimschrift. Ich warf ihn Männern im Hof zu. Doch sie gaben ihn dem Grafen. Er verbrannte ihn vor meinen Augen. Dann nahm er mir auch Papier, Anzug und Mantel weg.",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 12,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Kurzschrift",
+  "text": "Jonathan und Mina können Stenografie. Dabei stehen kleine Striche und Bögen für ganze Silben oder Wörter. Geübte schreiben so schnell, wie andere sprechen. Wer sie nicht gelernt hat, sieht nur Gekritzel."
+ },
+ "bildLoesung": "buecher/dracula/bilder/dr02_04b_brief-in-der-flamme.svg"
+}

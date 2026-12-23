@@ -1,0 +1,85 @@
+{
+ "id": "sh03_l02",
+ "kapitel": 3,
+ "kapitelTitel": "Der Ring als Köder",
+ "level": 2,
+ "titel": "Der singende Betrunkene",
+ "buch": "Sherlock Holmes (Arthur Conan Doyle)",
+ "bild": "buecher/sherlock-holmes/bilder/sh03_02_der-singende-betrunkene.webp",
+ "szene": "„War denn niemand auf der Straße?“, fragt Holmes. Rance grinst. „Nur ein Betrunkener. Der lehnte am Gitter und sang aus vollem Hals ein Lied vom Sternenbanner. Er konnte kaum stehen. Wir mussten ihn stützen.“ „Wie sah er aus?“ „Ein langer Kerl mit rotem Gesicht. Um das Kinn hatte er ein Tuch gewickelt, und er trug einen braunen Mantel.“ „Hatte er eine Peitsche?“ „Eine Peitsche? Nein.“ Holmes setzt den Hut auf. „Den Mann hätten Sie festhalten müssen, Rance. Er war gar nicht betrunken! Er war der, den wir suchen. Er kam zurück, um den Ring zu holen.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Wer war der Betrunkene?",
+   "frage": "Was für einen Mantel trug der Mann?",
+   "optionen": [
+    {
+     "text": "einen braunen",
+     "richtig": true
+    },
+    {
+     "text": "einen grünen"
+    },
+    {
+     "text": "einen weißen"
+    }
+   ],
+   "tipps": [
+    "† Er hat die Farbe von Schokolade."
+   ],
+   "notiz": "Holmes bedankt sich sogar bei Watson. Ohne ihn wäre er »um die schönste Gelegenheit gekommen«. Danach geht er erst einmal ins Konzert. »Tra–la–lira–lira–la«, singt er vor sich hin."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Wer war der Betrunkene?",
+   "frage": "Was wollte er in Wahrheit?",
+   "optionen": [
+    {
+     "text": "den Ring holen",
+     "richtig": true
+    },
+    {
+     "text": "ein Lied üben"
+    },
+    {
+     "text": "nach dem Weg fragen"
+    }
+   ],
+   "tipps": [
+    "† Lestrade hat es im Zimmer gefunden."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Wer war der Betrunkene?",
+   "frage": "Nach welchem Ding fragt Holmes?",
+   "optionen": [
+    {
+     "text": "nach einer Peitsche",
+     "richtig": true
+    },
+    {
+     "text": "nach einem Schirm"
+    },
+    {
+     "text": "nach einer Laterne"
+    }
+   ],
+   "tipps": [
+    "† Ein Kutscher hat so etwas in der Hand."
+   ]
+  }
+ ],
+ "aufloesung": "Rance blieb mit offenem Mund stehen. „So ein Dummkopf!“, schimpfte Holmes in der Droschke. „Das Glück fällt ihm in den Schoß, und er lässt es laufen.“ Dann wurde er wieder munter. „Aber der Ring, Watson! Mit dem Ring fangen wir ihn.“ Und er trillerte vergnügt eine Melodie.",
+ "belohnung": {
+  "ep": 150,
+  "perlen": 15,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Peitsche",
+  "text": "Wer trug damals immer eine Peitsche bei sich? Ein Kutscher! Holmes hat also schon einen Verdacht. Er sagt es aber nicht laut."
+ },
+ "bildLoesung": "buecher/sherlock-holmes/bilder/sh03_02b_eine-melodie.webp"
+}

@@ -1,0 +1,46 @@
+{
+ "id": "aw03_l03",
+ "kapitel": 3,
+ "kapitelTitel": "Ein Grinsen ohne Katze",
+ "level": 3,
+ "titel": "Zu viel Pfeffer",
+ "buch": "Alice im Wunderland (Lewis Carroll)",
+ "bild": "buecher/alice/bilder/aw03_03_zu-viel-pfeffer.svg",
+ "szene": "Ein Diener mit Fischgesicht bringt einen riesigen Brief: Die Königin lädt die Herzogin zum Krocket ein! Alice klopft an die Tür. Drinnen ist die Küche voller Rauch. Die Herzogin hält ein Baby im Arm und niest. Das Baby niest auch und schreit. Die Köchin schüttet Pfeffer in die Suppe, viel zu viel! Dann wirft sie mit allem, was sie findet: erst die Feuerzange, dann Töpfe, Teller und Schüsseln. Die Herzogin merkt es nicht einmal. Nur eine große Katze sitzt am Herd und grinst von einem Ohr zum anderen.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "abfolge",
+   "aufgabe": "Hatschi! Merke dir, in welcher Reihenfolge es scheppert, und tippe es nach.",
+   "bewegungen": [
+    "Feuerzange",
+    "Topf",
+    "Teller",
+    "Topf",
+    "Schüssel"
+   ],
+   "runden": [
+    3,
+    4,
+    5
+   ],
+   "anzeigeMs": 1600,
+   "tipps": [
+    "† Sprich leise mit: Zange, Topf, Teller, Topf, Schüssel."
+   ],
+   "wort": "Dinge",
+   "notiz": "»In der Suppe ist gewiß zu viel Pfeffer!«, denkt Alice, so gut sie das beim Niesen kann. Über das Ferkel sagt sie: »aber als Ferkel macht es sich recht nett, finde ich.«"
+  }
+ ],
+ "aufloesung": "„Warum grinst Ihre Katze so?“, fragte Alice. „Weil sie eine Grinse-Katze ist“, sagte die Herzogin. Dann drückte sie Alice das Baby in den Arm. „Halt mal, ich muss zum Krocket!“ Das Baby grunzte. Alice sah genauer hin. Die Nase war eine Schnauze. Es war ein Ferkel! Alice setzte es ab, und es trabte vergnügt in den Wald.",
+ "belohnung": {
+  "ep": 140,
+  "perlen": 14,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Warum Pfeffer niesen lässt",
+  "text": "Im Pfeffer steckt ein scharfer Stoff, das Piperin. Kommt er in die Nase, reizt er dort die Nerven. Der Körper will ihn schnell loswerden: Hatschi! Früher war Pfeffer in Europa ein teurer Schatz."
+ },
+ "bildLoesung": "buecher/alice/bilder/aw03_03b_das-ferkel.svg"
+}

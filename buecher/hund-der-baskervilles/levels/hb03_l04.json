@@ -1,0 +1,90 @@
+{
+ "id": "hb03_l04",
+ "kapitel": 3,
+ "kapitelTitel": "Baskerville Hall",
+ "level": 4,
+ "titel": "Gehen Sie zurück!",
+ "buch": "Der Hund der Baskervilles (Arthur Conan Doyle)",
+ "bild": "buecher/hund-der-baskervilles/bilder/hb03_04_gehen-sie-zurueck.svg",
+ "szene": "Stapleton ist noch hinter seinem Falter her. Da kommt eine Frau den Weg entlang, groß, schön und dunkelhaarig. Ich ziehe den Hut. „Gehen Sie zurück!“, sagt sie, bevor ich ein Wort sagen kann. „Fahren Sie sofort nach London!“ „Warum denn?“ „Das darf ich nicht erklären. Aber es ist zu Ihrem Besten. Setzen Sie nie wieder einen Fuß ins Moor!“ Sie stampft ungeduldig auf. „Still, mein Bruder kommt! Kein Wort davon!“ Sie hält mich für Sir Henry! Da muss ich etwas klarstellen.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "ueberzeugen",
+   "aufgabe": "Finde heraus, was die Frau weiß. Was sagt Watson?",
+   "gegenueber": "Fräulein Stapleton",
+   "anzeige": "Fräulein Stapleton†",
+   "stufen": [
+    "ängstlich†",
+    "erschrocken†",
+    "verschlossen†"
+   ],
+   "reaktion": "† Sie schaut sich nach ihrem Bruder um.",
+   "runden": [
+    {
+     "einwand": "Gehen Sie nach London zurück, Sir Henry!",
+     "karten": [
+      {
+       "text": "„Ich bin nicht Sir Henry. Ich bin Doktor Watson.“",
+       "richtig": true
+      },
+      {
+       "text": "† „Ich bin der König.“"
+      },
+      {
+       "text": "† „Dann gehe ich eben.“"
+      }
+     ],
+     "antwort": "† Kläre zuerst, wer du bist."
+    },
+    {
+     "einwand": "Oh! Dann vergessen Sie, was ich gesagt habe.",
+     "karten": [
+      {
+       "text": "„Ich bin sein Freund. Sein Wohl ist mir wichtig.“",
+       "richtig": true
+      },
+      {
+       "text": "† „Was für ein Quatsch!“"
+      },
+      {
+       "text": "† „Ich sage es Ihrem Bruder.“"
+      }
+     ],
+     "antwort": "† Sie soll dir vertrauen können."
+    },
+    {
+     "einwand": "Ich bin nur wegen der alten Sage besorgt.",
+     "karten": [
+      {
+       "text": "„Vor welcher Gefahr soll ich ihn denn warnen?“",
+       "richtig": true
+      },
+      {
+       "text": "† „Hunde sind doch süß.“"
+      },
+      {
+       "text": "† „Ich glaube Ihnen kein Wort.“"
+      }
+     ],
+     "antwort": "† Eine klare Frage hilft weiter."
+    }
+   ],
+   "tipps": [
+    "† Sei höflich und ehrlich. Dränge sie nicht zu sehr."
+   ],
+   "notiz": "»Gehen Sie zurück! Gehen Sie sofort zurück nach London!« Die Warnung erinnert Watson an den geklebten Brief: Auch dort stand, Sir Henry soll das Moor meiden. Hat vielleicht dieselbe Person beides gesagt?"
+  }
+ ],
+ "aufloesung": "„Vor dem Hund“, sagte sie. „Sagen Sie ihm, er soll weggehen.“ „Sir Henry geht nur, wenn er einen echten Grund hört.“ „Mehr kann ich nicht sagen. Mein Bruder möchte, dass jemand in dem Haus wohnt. Er wäre sehr böse auf mich.“ Und schnell verschwand sie zwischen den Felsen. Ich ging mit vielen Fragen heim.",
+ "belohnung": {
+  "ep": 140,
+  "perlen": 14,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Verwechslungen",
+  "text": "Fräulein Stapleton hat Sir Henry noch nie gesehen. Sie trifft einen fremden Herrn beim Haus und zieht den falschen Schluss. Das passiert schnell. Darum fragt ein guter Detektiv immer nach dem Namen."
+ },
+ "bildLoesung": "buecher/hund-der-baskervilles/bilder/hb03_04b_zwischen-den-felsen.svg"
+}

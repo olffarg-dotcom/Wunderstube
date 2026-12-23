@@ -1,0 +1,73 @@
+{
+ "id": "dr04_l03",
+ "kapitel": 4,
+ "kapitelTitel": "Lucy ist krank",
+ "level": 3,
+ "titel": "Professor Van Helsing",
+ "buch": "Dracula (Bram Stoker)",
+ "bild": "buecher/dracula/bilder/dr04_03_professor-van-helsing.svg",
+ "szene": "Doktor Sewards Tagebuch. Lucy ist jetzt zu Hause in London. Aber sie wird jeden Tag blasser und schwächer. Ich finde keine Krankheit! Arthur ist verzweifelt. Darum schreibe ich an meinen alten Lehrer in Amsterdam, Professor Van Helsing. Er weiß mehr über seltene Krankheiten als jeder andere. Und er kommt sofort! Er hat eine breite Stirn, rötliches Haar und buschige Augenbrauen. Er untersucht Lucy lange und wird sehr ernst. „Es ist kein Spiel, Freund John“, sagt er. „Es geht um Leben und Tod. Sie braucht Blut, sofort!“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Was ist im Krankenzimmer? Finde fünf Dinge.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "Schwarze Arzttasche",
+     "x": 26,
+     "y": 24,
+     "r": 11
+    },
+    {
+     "id": "z2",
+     "name": "Brille†",
+     "x": 72,
+     "y": 30,
+     "r": 11
+    },
+    {
+     "id": "z3",
+     "name": "Wasserkrug†",
+     "x": 47,
+     "y": 50,
+     "r": 11
+    },
+    {
+     "id": "z4",
+     "name": "Offenes Fenster",
+     "x": 25,
+     "y": 74,
+     "r": 11
+    },
+    {
+     "id": "z5",
+     "name": "Samtband",
+     "x": 74,
+     "y": 76,
+     "r": 11
+    }
+   ],
+   "stoerer": [],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Hier ist nichts Gesuchtes.",
+   "tipps": [
+    "† Das Samtband trägt Lucy um den Hals. Schau auch zum Vorhang."
+   ],
+   "notiz": "Van Helsing vergleicht sein Wissen mit Getreide: »Ich habe mein Korn gesät, und die Natur hat ihr Werk zu tun.« Nun wartet er, bis die Ähre wächst. Er hat einen Verdacht. Er sagt ihn nicht, weil ihm noch keiner glauben würde."
+  }
+ ],
+ "aufloesung": "Arthur kam gerade zur Tür herein. „Du bist jung und stark“, sagte der Professor. „Willst du Lucy helfen?“ „Ich gebe ihr alles, was ich habe!“, rief Arthur. Und so bekam Lucy Blut von ihm. Langsam wurden ihre Wangen wieder rosa. Da verrutschte ihr Halsband, und ich sah zwei kleine Punkte. „Was halten Sie davon?“, fragte Van Helsing.",
+ "belohnung": {
+  "ep": 160,
+  "perlen": 16,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Blut spenden",
+  "text": "Als das Buch erschien, waren Blutübertragungen sehr gefährlich. Erst um 1900 entdeckte Karl Landsteiner die Blutgruppen. Nicht jedes Blut passt zu jedem. Heute retten Blutspenden täglich viele Leben."
+ },
+ "bildLoesung": "buecher/dracula/bilder/dr04_03b_rosa-wangen.svg"
+}

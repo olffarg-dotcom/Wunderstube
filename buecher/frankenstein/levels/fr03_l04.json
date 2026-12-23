@@ -1,0 +1,150 @@
+{
+ "id": "fr03_l04",
+ "kapitel": 3,
+ "kapitelTitel": "Blitze über dem See",
+ "level": 4,
+ "titel": "Justine ist unschuldig!",
+ "buch": "Frankenstein (Mary Shelley)",
+ "bild": "buecher/frankenstein/bilder/fr03_04_justine-ist-unschuldig.svg",
+ "szene": "Viktor erzählt. „Wir wissen schon, wer es war“, sagte mein Bruder Ernst traurig. „Justine!“ „Die gute Justine? Niemals!“ Man hatte das Kettchen in ihrer Tasche gefunden. Sie konnte nicht erklären, wie es dorthin gekommen war. In jener Nacht hatte sie William gesucht und in einer Scheune geschlafen. Nun stand sie vor Gericht, ganz ruhig, in Schwarz. Alle starrten sie böse an. Elizabeth sprach tapfer für sie. Aber nur ich kannte die Wahrheit. Und ich schwieg.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "ueberzeugen",
+   "aufgabe": "Hilf Elizabeth, für Justine zu sprechen.",
+   "gegenueber": "Die Richter",
+   "anzeige": "Die Richter†",
+   "stufen": [
+    "streng†",
+    "unsicher†",
+    "nachdenklich†"
+   ],
+   "reaktion": "† Sie flüstern miteinander.",
+   "runden": [
+    {
+     "einwand": "Das Kettchen war in ihrer Tasche!",
+     "karten": [
+      {
+       "text": "„Jemand kann es hineingesteckt haben, als sie schlief.“",
+       "richtig": true
+      },
+      {
+       "text": "† „Na und?“"
+      },
+      {
+       "text": "† „Vielleicht wollte sie es verkaufen.“"
+      }
+     ],
+     "antwort": "† Genau so war es wirklich."
+    },
+    {
+     "einwand": "Warum war sie nachts draußen?",
+     "karten": [
+      {
+       "text": "„Sie hat William überall gesucht.“",
+       "richtig": true
+      },
+      {
+       "text": "† „Sie geht gern spazieren.“"
+      },
+      {
+       "text": "† „Das weiß keiner.“"
+      }
+     ],
+     "antwort": "† Das zeigt, wie lieb sie ihn hatte."
+    },
+    {
+     "einwand": "Kennen Sie sie denn gut?",
+     "karten": [
+      {
+       "text": "„Ja. Sie hat meine Tante gepflegt und William geliebt wie eine Mutter.“",
+       "richtig": true
+      },
+      {
+       "text": "† „Nicht besonders.“"
+      },
+      {
+       "text": "† „Sie kocht gut.“"
+      }
+     ],
+     "antwort": "† Elizabeth spricht mit ganzem Herzen."
+    }
+   ],
+   "tipps": [
+    "† Ruhige Gründe helfen mehr als Geschrei."
+   ],
+   "notiz": "»Gott weiß, wie ganz und gar unschuldig ich bin«, sagt Justine vor Gericht. Viktor fühlt sich schrecklich. Er hat nichts gesagt, als es darauf ankam. Das verzeiht er sich nie mehr."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was wäre jetzt richtig gewesen?",
+   "frage": "Wer kannte die Wahrheit?",
+   "optionen": [
+    {
+     "text": "Viktor",
+     "richtig": true
+    },
+    {
+     "text": "Ernst"
+    },
+    {
+     "text": "die Richter"
+    }
+   ],
+   "tipps": [
+    "† Er hatte das Geschöpf am See gesehen."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was wäre jetzt richtig gewesen?",
+   "frage": "Warum schwieg er?",
+   "optionen": [
+    {
+     "text": "Er hatte Angst, dass ihm keiner glaubt.",
+     "richtig": true
+    },
+    {
+     "text": "Er mochte Justine nicht."
+    },
+    {
+     "text": "Er hatte es vergessen."
+    }
+   ],
+   "tipps": [
+    "† Man hätte ihn für verrückt gehalten."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was wäre jetzt richtig gewesen?",
+   "frage": "Was hätte er tun sollen?",
+   "optionen": [
+    {
+     "text": "trotzdem die Wahrheit sagen",
+     "richtig": true
+    },
+    {
+     "text": "wegfahren"
+    },
+    {
+     "text": "abwarten"
+    }
+   ],
+   "tipps": [
+    "† Vielleicht hätte es ihr geholfen."
+   ]
+  }
+ ],
+ "aufloesung": "Es half nichts. Die Richter glaubten Justine nicht und verurteilten sie. Sie tröstete sogar noch Elizabeth: „Ich habe keine Angst. Ich weiß ja, dass ich unschuldig bin.“ So verlor ich auch sie. Ich ging allein in die Berge und weinte. Zwei liebe Menschen! Und an allem war ich schuld, weil ich geschwiegen hatte.",
+ "belohnung": {
+  "ep": 200,
+  "perlen": 20,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Unschuldig verurteilt",
+  "text": "Auch heute irren sich Gerichte manchmal. Darum gilt: Im Zweifel für den Angeklagten. Wer Zweifel an der Schuld hat, muss freisprechen. Jeder Angeklagte darf einen Anwalt haben, auch wenn er kein Geld hat."
+ },
+ "bildLoesung": "buecher/frankenstein/bilder/fr03_04b_viktor-in-den-bergen.svg"
+}

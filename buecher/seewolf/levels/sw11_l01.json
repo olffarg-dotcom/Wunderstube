@@ -1,0 +1,92 @@
+{
+ "id": "sw11_l01",
+ "kapitel": 11,
+ "kapitelTitel": "Mit eigenen Händen",
+ "level": 1,
+ "titel": "Die Schere",
+ "buch": "Der Seewolf (Jack London)",
+ "bild": "buecher/seewolf/bilder/sw11_01_die-schere.svg",
+ "szene": "„Schade, dass die Ghost keine Masten mehr hat“, sagt Maud. „Sonst könnten wir mit ihr heimsegeln.“ Ich springe auf. Wir setzen die Masten wieder ein! Jeder wiegt so viel wie ein Nashorn, und wir sind nur zu zweit. Also brauchen wir einen Kran. Ich binde zwei lange Stangen oben über Kreuz zusammen. Unten nagle ich Klötze an Deck, damit nichts rutscht. Oben kommt ein Flaschenzug daran. Dann drehen wir an der Winde, und die Stangen richten sich auf wie ein umgekehrtes V. Seeleute nennen das eine Schere. Es klappt!",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Baue den Kran, den die Seeleute Schere nennen.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Zwei lange Stangen aussuchen"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Die Stangen oben zusammenbinden"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Einen Flaschenzug daran festmachen"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Unten Klötze annageln"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Das Seil zur Winde führen"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Die Schere aufrichten"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Solange die Stangen liegen, kommt man an alles gut heran. Aufgerichtet wird zuletzt."
+   ],
+   "notiz": "»Er verdient den Tod!«, ruft Humphrey wütend und setzt sich verzweifelt hin. Maud streicht ihm über das Haar: »Still, still, es wird schon alles gut werden.« Dann fangen sie noch einmal von vorn an."
+  }
+ ],
+ "aufloesung": "„Hände weg von meinem Schiff!“, hatte Wolf Larsen gerufen. „Ich will hier sterben.“ Wir arbeiteten trotzdem weiter. Müde und stolz gingen wir abends an Land. Am nächsten Morgen rief Maud: „Humphrey! Die Schere ist weg!“ Er hatte im Dunkeln alles zerschnitten und die Masten ins Meer treiben lassen.",
+ "belohnung": {
+  "ep": 300,
+  "perlen": 30,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Flaschenzug",
+  "text": "Bei einem Flaschenzug läuft das Seil über mehrere Rollen. So verteilt sich die Last. Man braucht weniger Kraft, muss dafür aber mehr Seil ziehen. Schon die alten Griechen hoben damit schwere Steine."
+ },
+ "bildLoesung": "buecher/seewolf/bilder/sw11_01b_alles-zerschnitten.svg"
+}

@@ -1,0 +1,100 @@
+{
+ "id": "wh07_l03",
+ "kapitel": 7,
+ "kapitelTitel": "Die junge Cathy",
+ "level": 3,
+ "titel": "Ist er ein Knecht?",
+ "buch": "Sturmhöhe (Emily Brontë)",
+ "bild": "buecher/sturmhoehe/bilder/wh07_03_ist-er-ein-knecht.svg",
+ "szene": "Da sitzt Cathy, im kleinen Schaukelstuhl, der früher ihrer Mutter gehörte! Sie lacht und redet. Vor ihr steht Hareton, achtzehn, groß und stark. Er staunt sie an. „Er hat mir die Feenhöhle gezeigt!“, ruft sie. „Ist das hier das Haus deines Vaters?“, fragt sie ihn. „Nein“, brummt er und wird rot. „Dann bist du wohl ein Knecht? Los, hol mein Pferd!“ Hareton wird dunkel im Gesicht wie eine Gewitterwolke. „Eher fress ich einen Besen!“ „Aber Fräulein“, sagt die Magd. „Er ist doch Ihr Vetter!“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Was denkt Cathy über Hareton, und was stimmt wirklich?",
+   "tafeln": [
+    {
+     "id": "t1",
+     "name": "Cathy denkt"
+    },
+    {
+     "id": "t2",
+     "name": "Es stimmt"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Er ist ein Knecht",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Er muss ihr Pferd holen",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Ihr Vetter muss ein feiner Herr sein",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Er ist ihr Vetter",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Er zeigte ihr die Feenhöhle",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Sein Name steht über der Tür",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Hareton ist der Sohn von Hindley. Hindley war der Bruder von Cathys Mutter."
+   ],
+   "notiz": "Hareton kann nicht lesen, und keiner hat ihm Benehmen beigebracht. Aber Nelly sieht mehr: Er hat ein gutes Herz. »Er soll mein Vetter sein!«, ruft Cathy höhnisch. An diesen Satz wird sie später nicht gern denken."
+  }
+ ],
+ "aufloesung": "„Der? Mein Vetter?“, rief Cathy und weinte vor Schreck. „Mein Vetter ist ein feiner Junge in London!“ Hareton war gekränkt. Trotzdem holte er einen kleinen, krummbeinigen Terrier aus dem Stall und legte ihn ihr in den Arm. „Nicht weinen“, brummte er. „War nicht so gemeint.“ Sie schaute ihn entsetzt an und weinte noch mehr.",
+ "belohnung": {
+  "ep": 220,
+  "perlen": 22,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Vettern und Cousinen",
+  "text": "Vetter ist ein altes Wort für Cousin. Deine Cousins und Cousinen sind die Kinder von Tanten und Onkeln. Cathy hat zwei: Hareton von der Seite ihrer Mutter und Linton von der Seite ihres Vaters."
+ },
+ "bildLoesung": "buecher/sturmhoehe/bilder/wh07_03b_ein-terrier-zum-trost.svg"
+}

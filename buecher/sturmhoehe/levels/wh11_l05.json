@@ -1,0 +1,107 @@
+{
+ "id": "wh11_l05",
+ "kapitel": 11,
+ "kapitelTitel": "Frühling auf der Sturmhöhe",
+ "level": 5,
+ "titel": "Das offene Fenster",
+ "buch": "Sturmhöhe (Emily Brontë)",
+ "bild": "buecher/sturmhoehe/bilder/wh11_05_das-offene-fenster.svg",
+ "szene": "Heathcliff geht nachts allein ins Moor. Eines Morgens kommt er zurück, und etwas ist anders. Er lächelt! „In der Nacht stand ich am Tor der Hölle“, sagt er. „Heute sehe ich meinen Himmel. Kaum drei Schritte trennen mich davon.“ Er will essen, aber seine Hand bleibt mitten in der Luft stehen. Er schaut an mir vorbei, als stünde dort jemand. Vier Tage lang isst er nichts. In der letzten Nacht regnet es in Strömen. Am Morgen sehe ich: Sein Fenster steht weit offen. Es ist das Fenster am Schrankbett.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Geh mit Heathcliff auf seinen letzten Weg durchs Moor und zurück zum Fenster.",
+   "breite": 7,
+   "hoehe": 10,
+   "wegpunkte": [
+    {
+     "x": 3,
+     "y": 9,
+     "name": "Haustür"
+    },
+    {
+     "x": 1,
+     "y": 8,
+     "name": "Föhren"
+    },
+    {
+     "x": 0,
+     "y": 5,
+     "name": "Moorweg"
+    },
+    {
+     "x": 3,
+     "y": 5,
+     "name": "Kirche von Gimmerton"
+    },
+    {
+     "x": 6,
+     "y": 3,
+     "name": "Felsen von Penistone"
+    },
+    {
+     "x": 4,
+     "y": 0,
+     "name": "Offenes Fenster"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 3,
+     "y": 7,
+     "kurz": "S",
+     "name": "Sumpf"
+    },
+    {
+     "x": 2,
+     "y": 7,
+     "kurz": "S",
+     "name": "Sumpf"
+    },
+    {
+     "x": 2,
+     "y": 6,
+     "kurz": "S",
+     "name": "Sumpf"
+    },
+    {
+     "x": 4,
+     "y": 2,
+     "kurz": "T",
+     "name": "Tiefe Gräben†"
+    },
+    {
+     "x": 3,
+     "y": 2,
+     "kurz": "T",
+     "name": "Tiefe Gräben†"
+    },
+    {
+     "x": 3,
+     "y": 3,
+     "kurz": "T",
+     "name": "Tiefe Gräben†"
+    }
+   ],
+   "zuglimitPuffer": 3,
+   "rasterHinweis": "† Lage frei gezeichnet",
+   "tipps": [
+    "† Geh links am Sumpf vorbei. Zu den Felsen geht es nach rechts."
+   ],
+   "minZuege": 20,
+   "notiz": "»Heute blicke ich in den Himmel«, sagt Heathcliff. Das Fenster am Schrankbett kennst du: Dort rief er am Anfang nach Cathy. Ob sie ihn geholt hat? Nelly glaubt nicht an Gespenster. Aber abends geht sie nicht mehr gern allein übers Moor."
+  }
+ ],
+ "aufloesung": "Er lag in dem alten Schrankbett. Der Regen war hereingeweht. Er war tot, und er sah aus, als ob er lächelte. Ich schloss das Fenster und kämmte ihm die Haare aus der Stirn. Nur einer weinte um ihn: Hareton. Gerade ihm hatte Heathcliff am meisten Unrecht getan. Er saß die ganze Nacht bei ihm und hielt seine Hand.",
+ "belohnung": {
+  "ep": 300,
+  "perlen": 30,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Drei Mal dasselbe Fenster",
+  "text": "Lockwood hört dort ein Klopfen, die junge Cathy flieht hindurch, und Heathcliff stirbt daneben. In Romanen kommt oft ein Ding immer wieder vor. Man nennt es ein Motiv. Es hält die Geschichte zusammen."
+ },
+ "bildLoesung": "buecher/sturmhoehe/bilder/wh11_05b_hareton-trauert.svg"
+}

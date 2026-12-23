@@ -1,0 +1,85 @@
+{
+ "id": "dr05_l02",
+ "kapitel": 5,
+ "kapitelTitel": "Abschied von Lucy",
+ "level": 2,
+ "titel": "Lucy schläft ein",
+ "buch": "Dracula (Bram Stoker)",
+ "bild": "buecher/dracula/bilder/dr05_02_lucy-schlaeft-ein.svg",
+ "szene": "Doktor Sewards Tagebuch. Wir konnten Lucy nicht retten. Arthur saß bei ihr und hielt ihre Hand. Einmal wollte sie ihn küssen, mit einer ganz fremden, weichen Stimme. Da riss Van Helsing ihn zurück, so stark, dass wir erschraken. „Nicht, wenn Ihnen Ihre Seele lieb ist!“ Dann war Lucy wieder sie selbst. Sie nahm die Hand des Professors. „Mein treuer Freund“, flüsterte sie. „Beschützen Sie ihn, und geben Sie mir Frieden.“ „Ich schwöre es“, sagte er. Dann schlief sie ein, ganz still.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was hast du bemerkt?",
+   "frage": "Warum riss Van Helsing Arthur zurück?",
+   "optionen": [
+    {
+     "text": "Er wollte ihn beschützen.",
+     "richtig": true
+    },
+    {
+     "text": "Er war eifersüchtig."
+    },
+    {
+     "text": "Er war böse auf ihn."
+    }
+   ],
+   "tipps": [
+    "† Er weiß mehr, als er sagt."
+   ],
+   "notiz": "»Es ist erst der Anfang!«, sagt Van Helsing. Arthurs Vater stirbt in derselben Woche. Arthur erbt seinen Titel und heißt nun Lord Godalming. Wir nennen ihn weiter Arthur, so wie seine Freunde."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was hast du bemerkt?",
+   "frage": "Worum bat Lucy den Professor?",
+   "optionen": [
+    {
+     "text": "Beschützen Sie ihn.",
+     "richtig": true
+    },
+    {
+     "text": "Holen Sie Wasser."
+    },
+    {
+     "text": "Schreiben Sie Mina."
+    }
+   ],
+   "tipps": [
+    "† Sie dachte an Arthur, nicht an sich."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was hast du bemerkt?",
+   "frage": "Was versprach er noch?",
+   "optionen": [
+    {
+     "text": "ihr Frieden zu geben",
+     "richtig": true
+    },
+    {
+     "text": "nach Hause zu fahren"
+    },
+    {
+     "text": "Blumen zu bringen"
+    }
+   ],
+   "tipps": [
+    "† Dieses Versprechen wird noch wichtig."
+   ]
+  }
+ ],
+ "aufloesung": "„Armes Mädchen, jetzt hat sie Ruhe“, sagte ich. „Es ist zu Ende.“ Van Helsing schüttelte den Kopf. „Nein, leider nicht. Es ist erst der Anfang!“ Ich verstand ihn nicht. Er legte ihr Knoblauchblüten und ein kleines goldenes Kreuz auf. In der Nacht stahl jemand das Kreuz. Da wurde er sehr still.",
+ "belohnung": {
+  "ep": 180,
+  "perlen": 18,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Wenn jemand stirbt",
+  "text": "Trauer ist bei jedem anders. Manche weinen, manche werden still, manche sind wütend. Alles ist richtig. Es hilft, von dem Menschen zu erzählen und nicht allein zu bleiben. Du darfst immer jemanden fragen."
+ },
+ "bildLoesung": "buecher/dracula/bilder/dr05_02b_das-goldene-kreuz.svg"
+}

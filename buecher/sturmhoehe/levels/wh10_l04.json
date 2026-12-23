@@ -1,0 +1,92 @@
+{
+ "id": "wh10_l04",
+ "kapitel": 10,
+ "kapitelTitel": "Im Haus des Siegers",
+ "level": 4,
+ "titel": "Der Brief auf dem Knie",
+ "buch": "Sturmhöhe (Emily Brontë)",
+ "bild": "buecher/sturmhoehe/bilder/wh10_04_der-brief-auf-dem-knie.svg",
+ "szene": "Hier endet Nellys Geschichte. Jetzt bin ich, Lockwood, wieder dran. Ich bin gesund und reite nach Wuthering Heights, um mich zu verabschieden. Cathy schneidet Vögel aus Rübenschalen. Sie schaut kaum auf. Heimlich lege ich ihr einen Brief von Nelly auf das Knie. „Was ist das?“, fragt sie laut und wirft ihn herunter. „Von Ihrer Freundin Nelly“, sage ich. Da greift Hareton schnell danach und steckt ihn ein. „Den muss erst Heathcliff sehen!“ Cathy dreht sich weg und wischt sich Tränen ab. Hareton kämpft mit sich.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Was passiert mit dem Brief?",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Lockwood legt ihn auf Cathys Knie"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Cathy wirft ihn herunter"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Hareton steckt ihn ein"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Cathy weint heimlich"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Hareton wirft ihn neben sie"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Cathy liest ihn gierig"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Erst als sie weint, gibt er ihn her."
+   ],
+   "notiz": "»Ich besitze nicht einmal ein Buch, aus dem ich ein Blatt herausreißen könnte«, sagt Cathy. Früher hatte sie eine ganze Bibliothek. Herr Lockwood findet sie hübsch und stolz. Verstehen tut er wenig."
+  }
+ ],
+ "aufloesung": "Hareton zog den Brief heraus und warf ihn so grob wie möglich neben sie. Aber er gab ihn her! Cathy las jede Zeile. „Ich würde Nelly gern antworten“, sagte sie traurig. „Aber ich habe kein Papier. Nicht einmal ein Buch, aus dem ich ein Blatt reißen könnte. Heathcliff hat alle meine Bücher weggenommen.“",
+ "belohnung": {
+  "ep": 280,
+  "perlen": 28,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Vögel aus Rüben",
+  "text": "Rüben und Kürbisse lassen sich gut schnitzen. In Schottland und Irland höhlte man früher Rüben aus und stellte Lichter hinein. Daraus wurden später in Amerika die Halloween-Kürbisse."
+ },
+ "bildLoesung": "buecher/sturmhoehe/bilder/wh10_04b_cathy-liest-den-brief.svg"
+}

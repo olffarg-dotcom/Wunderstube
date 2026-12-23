@@ -1,0 +1,104 @@
+{
+ "id": "sw01_l01",
+ "kapitel": 1,
+ "kapitelTitel": "Mann im Nebel",
+ "level": 1,
+ "titel": "Stimmen im Nebel",
+ "buch": "Der Seewolf (Jack London)",
+ "bild": "buecher/seewolf/bilder/sw01_01_stimmen-im-nebel.svg",
+ "szene": "Ich heiße Humphrey van Weyden und schreibe über Bücher. Heute fahre ich mit der neuen Fähre Martinez über die Bucht von San Francisco. Der Nebel ist so dicht, dass ich nichts sehe. Aber ich höre viel! Ein Mann mit rotem Gesicht erklärt mir jeden Ton. „Rechts tutet eine große Fähre. Sie gibt ein Signal nach dem anderen. Und da bläst einer mit dem Mund in ein kleines Horn: ein kleiner Schoner! Und dieser hier klingt, als säße ihm ein Frosch im Hals. Das ist ein Motorschoner. Er kämpft gegen die Ebbe an.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Wer macht welches Geräusch? Ordne zu.",
+   "tafeln": [
+    {
+     "id": "t1",
+     "name": "Große Fähre"
+    },
+    {
+     "id": "t2",
+     "name": "Kleiner Schoner"
+    },
+    {
+     "id": "t3",
+     "name": "Motorschoner"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Tutet rechts",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Gibt ein Signal nach dem anderen",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Wird mit dem Mund geblasen",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Hat ein kleines Horn",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Klingt wie ein Frosch im Hals",
+     "passt": [
+      {
+       "tafel": "t3",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Kämpft gegen die Ebbe an",
+     "passt": [
+      {
+       "tafel": "t3",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Der Frosch gehört zum Schiff mit Motor. Wer klein ist, bläst selbst."
+   ],
+   "notiz": "»Scheußliches Wetter! Ein Wetter, das einem vorzeitig graue Haare verschafft!«, ruft der Mann. Humphrey findet das Steuern »so einfach aus wie das Abc«. Da schnaubt der andere nur: So einfach ist das nicht!"
+  }
+ ],
+ "aufloesung": "Vor uns pfiff eine schrille kleine Pfeife. Dann war sie vorbei. „Die passen nicht auf!“, schimpfte der Mann. Ich lächelte. Wie bequem, dachte ich: Der Kapitän versteht etwas vom Meer, ich verstehe etwas von Büchern. Ich ahnte nicht, wie bald ich beides brauchen würde.",
+ "belohnung": {
+  "ep": 100,
+  "perlen": 10,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Signale im Nebel",
+  "text": "Schiffe müssen im Nebel Schallsignale geben. So hören die anderen, dass da jemand ist. Das gilt bis heute, auch wenn es längst Radar gibt."
+ },
+ "bildLoesung": "buecher/seewolf/bilder/sw01_01b_die-kleine-pfeife.svg"
+}

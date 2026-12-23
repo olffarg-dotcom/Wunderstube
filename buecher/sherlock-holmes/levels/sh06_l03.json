@@ -1,0 +1,104 @@
+{
+ "id": "sh06_l03",
+ "kapitel": 6,
+ "kapitelTitel": "Das letzte Glied der Kette",
+ "level": 3,
+ "titel": "Rückwärts denken",
+ "buch": "Sherlock Holmes (Arthur Conan Doyle)",
+ "bild": "buecher/sherlock-holmes/bilder/sh06_03_rueckwaerts-denken.webp",
+ "szene": "Am Abend sitzen wir am Kamin. „Wie haben Sie das nur geschafft?“, frage ich. „Ich denke rückwärts“, sagt Holmes. „Vom Ergebnis zurück zum Anfang. Uhr und Geld waren noch da, also war es kein Raub. Da lag aber ein Ehering. Und an der Wand stand Rache. Also ging es um eine alte Liebe. In Cleveland fragte ich nach Drebbers Ehe, und man nannte mir den Namen Hope. Das Pferd vor dem Haus war allein umhergelaufen. Und außer den beiden Männern war niemand gekommen. Also war der Kutscher mit im Haus! Den mussten meine Jungen nur noch suchen.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Welche Spur führte Holmes zu welchem Schluss?",
+   "tafeln": [
+    {
+     "id": "t1",
+     "name": "Es war kein Raub"
+    },
+    {
+     "id": "t2",
+     "name": "Es ging um eine alte Liebe"
+    },
+    {
+     "id": "t3",
+     "name": "Der Kutscher war es"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Die Uhr war noch da",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Das Geld war noch da",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Der Ehering",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Das Wort Rache",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Das Pferd lief allein herum",
+     "passt": [
+      {
+       "tafel": "t3",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Es kamen nur zwei Männer",
+     "passt": [
+      {
+       "tafel": "t3",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Ein Räuber lässt kein Geld liegen. Ein Ring gehört zu einer Hochzeit."
+   ],
+   "notiz": "»Das nennen Sie einfach?!«, ruft Watson, als Holmes von einem einfachen Fall spricht. Für Holmes ist alles eine Kette, »in welcher ein Glied genau an das andere paßt«. Watson hält Wort. Das Buch, das er schreibt, ist dieses hier."
+  }
+ ],
+ "aufloesung": "Holmes warf mir lachend die Zeitung zu. Da stand: Den Fall haben die berühmten Detektive Lestrade und Gregson gelöst! Und Holmes könne noch viel von ihnen lernen. „Habe ich es nicht gesagt?“, rief er. „Warten Sie nur“, sagte ich. „Ich schreibe alles auf. Dann erfährt die ganze Welt, wie es wirklich war.“",
+ "belohnung": {
+  "ep": 260,
+  "perlen": 26,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Der erste Fall",
+  "text": "Dieses Buch von 1887 war die allererste Geschichte mit Sherlock Holmes. Doyle bekam dafür nur 25 Pfund. Später wurde sein Detektiv so berühmt, dass viele glaubten, es gebe ihn wirklich."
+ },
+ "bildLoesung": "buecher/sherlock-holmes/bilder/sh06_03b_watson-schreibt.webp"
+}

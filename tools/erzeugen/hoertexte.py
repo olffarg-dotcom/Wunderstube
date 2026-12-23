@@ -12,7 +12,15 @@ BUECHER = {'nautilus': 'levels', 'poe': 'buecher/poe/levels', 'schatzinsel': 'bu
            'jane-eyre': 'buecher/jane-eyre/levels',
            'stolz-und-vorurteil': 'buecher/stolz-und-vorurteil/levels',
            'auf-zwei-planeten': 'buecher/auf-zwei-planeten/levels',
-           'blindsicht': 'buecher/blindsicht/levels'}
+           'blindsicht': 'buecher/blindsicht/levels',
+           'sherlock-holmes': 'buecher/sherlock-holmes/levels',
+           'seewolf': 'buecher/seewolf/levels',
+           'alice': 'buecher/alice/levels',
+           'sturmhoehe': 'buecher/sturmhoehe/levels',
+           'hund-der-baskervilles': 'buecher/hund-der-baskervilles/levels',
+           'dracula': 'buecher/dracula/levels',
+           'frankenstein': 'buecher/frankenstein/levels',
+           'sinn-und-sinnlichkeit': 'buecher/sinn-und-sinnlichkeit/levels'}
 GEHEIMSCHRIFT = re.compile(r':\s*„[0-9†‡*;:()?.+\-–¶\]\[I]{20,}“')
 
 

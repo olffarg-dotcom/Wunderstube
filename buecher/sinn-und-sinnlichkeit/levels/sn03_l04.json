@@ -1,0 +1,150 @@
+{
+ "id": "sn03_l04",
+ "kapitel": 3,
+ "kapitelTitel": "Zu schnell verliebt",
+ "level": 4,
+ "titel": "Warum geht er fort?",
+ "buch": "Sinn und Sinnlichkeit (Jane Austen)",
+ "bild": "buecher/sinn-und-sinnlichkeit/bilder/sn03_04_warum-geht-er-fort.svg",
+ "szene": "Eine Woche später kommt Elinor mit der Mutter vom Spaziergang zurück. Vor dem Cottage steht Willoughbys Wagen. Marianne rennt weinend an ihnen vorbei, die Treppe hinauf! Willoughby steht im Wohnzimmer und starrt ins Feuer. „Ich muss nach London“, sagt er. „Meine reiche Tante, Mrs. Smith, schickt mich.“ „Aber Sie kommen doch bald wieder?“ Er wird rot. „Nein … ich glaube nicht. Nicht in diesem Jahr.“ Er schaut auf den Boden. „Ich quäle mich nicht länger“, ruft er und läuft hinaus.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was ist hier merkwürdig?",
+   "frage": "Was sagt Willoughby zuletzt?",
+   "optionen": [
+    {
+     "text": "Er kommt dieses Jahr nicht wieder.",
+     "richtig": true
+    },
+    {
+     "text": "Er kommt morgen."
+    },
+    {
+     "text": "Er bringt ein Pferd."
+    }
+   ],
+   "tipps": [
+    "† Dabei war er jeden Tag da."
+   ],
+   "notiz": "Marianne hätte sich geschämt, »wäre sie imstande gewesen, in der ersten Nacht nach der Trennung von Willoughby überhaupt zu schlafen«. Sie will so traurig sein wie im Roman. Elinor macht sich Sorgen. Und sie denkt an Edward."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was ist hier merkwürdig?",
+   "frage": "Wie benimmt er sich?",
+   "optionen": [
+    {
+     "text": "verlegen, er wird rot",
+     "richtig": true
+    },
+    {
+     "text": "fröhlich"
+    },
+    {
+     "text": "müde"
+    }
+   ],
+   "tipps": [
+    "† Wer nichts zu verbergen hat, schaut nicht auf den Boden."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was ist hier merkwürdig?",
+   "frage": "Was weiß keiner genau?",
+   "optionen": [
+    {
+     "text": "ob er und Marianne verlobt sind",
+     "richtig": true
+    },
+    {
+     "text": "wie er heißt"
+    },
+    {
+     "text": "wo London liegt"
+    }
+   ],
+   "tipps": [
+    "† Niemand hat gefragt."
+   ]
+  },
+  {
+   "mechanik": "ueberzeugen",
+   "aufgabe": "Die Mutter will nichts Böses glauben. Was sagt Elinor?",
+   "gegenueber": "Mrs. Dashwood",
+   "anzeige": "Mrs. Dashwood†",
+   "stufen": [
+    "empört†",
+    "nachdenklich†",
+    "unsicher†"
+   ],
+   "reaktion": "† Sie zupft an ihrem Taschentuch.",
+   "runden": [
+    {
+     "einwand": "Du denkst immer gleich das Schlimmste!",
+     "karten": [
+      {
+       "text": "„Nein. Ich wundere mich nur, dass er nichts erklärt.“",
+       "richtig": true
+      },
+      {
+       "text": "† „Ja, weil es stimmt.“"
+      },
+      {
+       "text": "† „Ich denke gar nichts.“"
+      }
+     ],
+     "antwort": "† Eine ruhige Antwort."
+    },
+    {
+     "einwand": "Seine Tante hat ihn eben weggeschickt!",
+     "karten": [
+      {
+       "text": "„Vielleicht. Aber warum sagt er uns das nicht ehrlich?“",
+       "richtig": true
+      },
+      {
+       "text": "† „Tanten sind immer böse.“"
+      },
+      {
+       "text": "† „Das glaube ich nie.“"
+      }
+     ],
+     "antwort": "† Darauf weiß auch die Mutter nichts."
+    },
+    {
+     "einwand": "Natürlich sind sie verlobt!",
+     "karten": [
+      {
+       "text": "„Dann frag Marianne doch bitte. Sie erzählt es dir bestimmt.“",
+       "richtig": true
+      },
+      {
+       "text": "† „Bestimmt nicht.“"
+      },
+      {
+       "text": "† „Mir egal.“"
+      }
+     ],
+     "antwort": "† Eine einfache Frage würde alles klären."
+    }
+   ],
+   "tipps": [
+    "† Beschuldige ihn nicht. Stell nur gute Fragen."
+   ]
+  }
+ ],
+ "aufloesung": "„Nein, das frage ich nicht“, sagte die Mutter. „Das wäre unhöflich.“ Marianne schlief die ganze Nacht nicht. Am Morgen hatte sie Kopfweh und aß nichts. Sie spielte jedes Lied, das sie mit Willoughby gesungen hatte, und weinte dabei. Ein Brief von ihm kam nicht. Und keiner traute sich zu fragen, warum.",
+ "belohnung": {
+  "ep": 200,
+  "perlen": 20,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Liebeskummer",
+  "text": "Er tut richtig weh. Im Gehirn sind dabei ähnliche Stellen aktiv wie bei Schmerzen. Was hilft: schlafen, essen, rausgehen, reden. Was nicht hilft: immer wieder dieselben traurigen Lieder hören."
+ },
+ "bildLoesung": "buecher/sinn-und-sinnlichkeit/bilder/sn03_04b_traurige-lieder.svg"
+}

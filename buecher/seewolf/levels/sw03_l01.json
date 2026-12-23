@@ -1,0 +1,85 @@
+{
+ "id": "sw03_l01",
+ "kapitel": 3,
+ "kapitelTitel": "Macht ist Recht",
+ "level": 1,
+ "titel": "Ein schnelles Schiff",
+ "buch": "Der Seewolf (Jack London)",
+ "bild": "buecher/seewolf/bilder/sw03_01_ein-schnelles-schiff.svg",
+ "szene": "Der Sturm ist vorbei. Alle machen die Boote für die Jagd fertig. Es sind sieben: das kleine Boot des Kapitäns und sechs für die Jäger. In jedem Jagdboot sitzen drei Mann: ein Jäger, ein Ruderer und einer am Steuer. „Die Ghost ist der schnellste Schoner von San Francisco“, sagt Johnson stolz. „Früher war sie die Jacht eines reichen Mannes. Wegen ihr habe ich hier angeheuert. Aber ich bereue es schon.“ Zweiundzwanzig Menschen leben auf diesem kleinen Schiff. Der dicke Louis flüstert mir zu: „Du hast dir das schlimmste Schiff ausgesucht. Er ist wirklich ein Wolf!“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was erfährst du über die Ghost?",
+   "frage": "Wie viele Männer sitzen in einem Jagdboot?",
+   "optionen": [
+    {
+     "text": "drei",
+     "richtig": true
+    },
+    {
+     "text": "sieben"
+    },
+    {
+     "text": "zwölf"
+    }
+   ],
+   "tipps": [
+    "† Einer jagt, einer rudert, einer steuert."
+   ],
+   "notiz": "Louis ist sicher: »Das ist ein Prachtkerl, dieser Johnson«. Aber wegen des Kapitäns macht er sich Sorgen: »Er trägt seinen Namen mit Recht!« Danach tut er so, als hätte er nichts gesagt."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was erfährst du über die Ghost?",
+   "frage": "Was war die Ghost früher?",
+   "optionen": [
+    {
+     "text": "eine Jacht",
+     "richtig": true
+    },
+    {
+     "text": "ein Kriegsschiff"
+    },
+    {
+     "text": "eine Fähre"
+    }
+   ],
+   "tipps": [
+    "† Sie gehörte einem reichen Mann."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was erfährst du über die Ghost?",
+   "frage": "Warum kam Johnson an Bord?",
+   "optionen": [
+    {
+     "text": "Er mochte das schöne Schiff.",
+     "richtig": true
+    },
+    {
+     "text": "Er mochte den Kapitän."
+    },
+    {
+     "text": "Er hatte sich verirrt."
+    }
+   ],
+   "tipps": [
+    "† Er redet voller Liebe von den Segeln."
+   ]
+  }
+ ],
+ "aufloesung": "„Johnson ist unser bester Seemann“, sagte Louis leise. „Aber er sagt immer, was er denkt. Er und der Wolf werden aneinandergeraten, so sicher wie zwei mal zwei vier ist.“ Ich hoffte, dass er sich irrte. Doch der dicke Louis kannte Wolf Larsen schon lange.",
+ "belohnung": {
+  "ep": 140,
+  "perlen": 14,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Robbenfang",
+  "text": "Damals jagten viele Schiffe die Pelzrobben im Nordpazifik. Ihr Fell wurde zu teuren Mänteln. Die Tiere wurden fast ausgerottet. 1911 vereinbarten Japan, Russland, die USA und Großbritannien, sie zu schützen. Es war einer der ersten Tierschutzverträge der Welt."
+ },
+ "bildLoesung": "buecher/seewolf/bilder/sw03_01b_louis-warnt.svg"
+}

@@ -1,0 +1,107 @@
+{
+ "id": "sw11_l02",
+ "kapitel": 11,
+ "kapitelTitel": "Mit eigenen Händen",
+ "level": 2,
+ "titel": "Blindekuh",
+ "buch": "Der Seewolf (Jack London)",
+ "bild": "buecher/seewolf/bilder/sw11_02_blindekuh.svg",
+ "szene": "„Er kommt“, flüstert Maud. Wolf Larsen steigt langsam über das Deck auf uns zu. „Schuhe aus!“, wispere ich. „Er will nur hören, ob wir uns ärgern.“ Barfuß schleichen wir zur Seite. „Guten Morgen“, sagt er laut in die leere Luft. Dann lauscht er. Kein Mucks! Kommt er nach links, huschen wir nach rechts. „Ich weiß, dass Sie da sind“, ruft er. Hand in Hand schleichen wir im Kreis um ihn herum, ganz leise, bis zur Leiter am Bug. Dort klettern wir hinunter und laufen zum Boot. Wir müssen die Masten suchen!",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Schleich mit Maud an Wolf Larsen vorbei bis zum Boot.",
+   "breite": 7,
+   "hoehe": 10,
+   "wegpunkte": [
+    {
+     "x": 3,
+     "y": 1,
+     "name": "Zerbrochene Winde"
+    },
+    {
+     "x": 6,
+     "y": 2,
+     "name": "Rechte Reling"
+    },
+    {
+     "x": 5,
+     "y": 5,
+     "name": "Küchentür†"
+    },
+    {
+     "x": 2,
+     "y": 5,
+     "name": "Luke†"
+    },
+    {
+     "x": 0,
+     "y": 7,
+     "name": "Leiter am Bug"
+    },
+    {
+     "x": 3,
+     "y": 9,
+     "name": "Boot"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 3,
+     "y": 3,
+     "kurz": "W",
+     "name": "Wolf Larsen"
+    },
+    {
+     "x": 4,
+     "y": 3,
+     "kurz": "W",
+     "name": "Wolf Larsen"
+    },
+    {
+     "x": 3,
+     "y": 4,
+     "kurz": "W",
+     "name": "Wolf Larsen"
+    },
+    {
+     "x": 2,
+     "y": 7,
+     "kurz": "K",
+     "name": "Knarrende Bretter†"
+    },
+    {
+     "x": 3,
+     "y": 7,
+     "kurz": "K",
+     "name": "Knarrende Bretter†"
+    },
+    {
+     "x": 2,
+     "y": 8,
+     "kurz": "K",
+     "name": "Knarrende Bretter†"
+    }
+   ],
+   "zuglimitPuffer": 3,
+   "rasterHinweis": "† Lage frei gezeichnet",
+   "tipps": [
+    "† Erst rechts um Larsen herum, dann unten nach links."
+   ],
+   "minZuege": 20,
+   "notiz": "»Und dann spielten wir Blindekuh mit dem Blinden«, erzählt Humphrey. »Ach, ich weiß gut, daß Sie an Bord sind«, ruft Larsen. Aber die beiden atmen kaum und verraten sich nicht."
+  }
+ ],
+ "aufloesung": "Drei Tage lang suchten wir die ganze Küste ab. Dann fanden wir die Masten, mitten in der Brandung zwischen gefährlichen Felsen. Stück für Stück schleppten wir sie zurück, jeden Tag bis zum Umfallen. Rudern mit so einer Last ist, als zöge man einen Berg hinter sich her.",
+ "belohnung": {
+  "ep": 300,
+  "perlen": 30,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Blindekuh",
+  "text": "Blindekuh ist ein sehr altes Spiel. Schon Kinder im alten Griechenland verbanden sich die Augen. In England spielten es vor fünfhundert Jahren sogar Erwachsene am Königshof. In England heißt es Blind Man’s Buff."
+ },
+ "bildLoesung": "buecher/seewolf/bilder/sw11_02b_die-masten-in-der-brandung.svg"
+}

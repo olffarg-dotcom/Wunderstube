@@ -1,0 +1,104 @@
+{
+ "id": "wh01_l02",
+ "kapitel": 1,
+ "kapitelTitel": "Das Haus im Sturm",
+ "level": 2,
+ "titel": "Eingeschneit",
+ "buch": "Sturmhöhe (Emily Brontë)",
+ "bild": "buecher/sturmhoehe/bilder/wh01_02_eingeschneit.svg",
+ "szene": "Vier Meilen bin ich gelaufen. Jetzt beginnt es zu schneien. Die Kette am Tor geht nicht auf, also springe ich über den Zaun. Am Feuer sitzt eine hübsche junge Frau. Sie sagt kein Wort. „Ist sie Ihre Frau?“, frage ich Heathcliff. „Unsinn! Sie ist meine Schwiegertochter.“ Neben ihr steht ein junger Mann mit groben Händen. „Dann ist er wohl Ihr Sohn?“ „Mein Sohn ist tot“, sagt Heathcliff. „Ich heiße Hareton Earnshaw“, knurrt der junge Mann. Ich liege jedes Mal daneben! Draußen wird der Schnee immer dichter. Und niemand will mich nach Hause bringen.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Wer ist wer? Ordne zu, was du über die drei weißt.",
+   "tafeln": [
+    {
+     "id": "t1",
+     "name": "Heathcliff"
+    },
+    {
+     "id": "t2",
+     "name": "Die junge Frau"
+    },
+    {
+     "id": "t3",
+     "name": "Hareton Earnshaw"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Ihm gehört das Haus",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Sein Sohn ist tot",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Ist Heathcliffs Schwiegertochter",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Sitzt stumm am Feuer",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Ist nicht Heathcliffs Sohn",
+     "passt": [
+      {
+       "tafel": "t3",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Hat grobe Hände",
+     "passt": [
+      {
+       "tafel": "t3",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Herr Lockwood rät falsch. Halte dich an das, was die Leute selbst sagen."
+   ],
+   "notiz": "Über Hareton steht der Name schon an der Haustür. Trotzdem behandelt man ihn wie einen Knecht. »Mein Name ist Hareton Earnshaw«, sagt er stolz, »und ich rate Ihnen, Achtung davor zu haben!« Was dahintersteckt, erfährst du später."
+  }
+ ],
+ "aufloesung": "Ich nahm eine Laterne und wollte allein los. „Er stiehlt die Laterne!“, schrie der alte Knecht Josef und hetzte die Hunde auf mich. Ich fiel in den Schnee. Meine Nase blutete vor Aufregung. Nur Zillah, die Haushälterin, hatte Mitleid. Sie brachte mich nach oben. „Seien Sie leise!“, flüsterte sie. „In dieses Zimmer darf eigentlich niemand.“",
+ "belohnung": {
+  "ep": 100,
+  "perlen": 10,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Schneesturm im Moor",
+  "text": "Bei dichtem Schneefall sehen im Moor alle Richtungen gleich aus. Wege, Gräben und Löcher verschwinden. Auch Leute, die sich auskennen, können sich verlaufen. Am sichersten ist es, im Haus zu bleiben."
+ },
+ "bildLoesung": "buecher/sturmhoehe/bilder/wh01_02b_zillah-hilft.svg"
+}

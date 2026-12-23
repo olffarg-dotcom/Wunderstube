@@ -1,0 +1,85 @@
+{
+ "id": "aw04_l01",
+ "kapitel": 4,
+ "kapitelTitel": "Teezeit und Krocket",
+ "level": 1,
+ "titel": "Kein Platz!",
+ "buch": "Alice im Wunderland (Lewis Carroll)",
+ "bild": "buecher/alice/bilder/aw04_01_kein-platz.svg",
+ "szene": "Vor dem Haus steht ein riesiger Teetisch. Der Faselhase und der Hutmacher sitzen dicht gedrängt an einer Ecke. Zwischen ihnen schläft ein Murmeltier. „Kein Platz! Kein Platz!“, rufen sie. „Hier ist doch massenhaft Platz“, sagt Alice und setzt sich in den Lehnstuhl. Der Hutmacher gibt ihr ein Rätsel auf: „Warum ist ein Rabe wie ein Reitersmann?“ Dann schaut er auf seine Uhr. Sie zeigt nur den Tag und nicht die Stunde. „Zwei Tage falsch! Ich habe doch gesagt, Butter ist nicht gut für das Uhrwerk!“ „Es war die beste Butter“, murmelt der Hase.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was ist an diesem Teetisch los?",
+   "frage": "Stimmt es, dass kein Platz ist?",
+   "optionen": [
+    {
+     "text": "Nein, fast alles ist frei.",
+     "richtig": true
+    },
+    {
+     "text": "Ja, alle Stühle sind besetzt."
+    },
+    {
+     "text": "Ja, der Tisch ist winzig."
+    }
+   ],
+   "tipps": [
+    "† Drei Leute sitzen an einer Ecke."
+   ],
+   "notiz": "»Ich sehe, was ich esse« ist nicht dasselbe wie »ich esse, was ich sehe.« Darauf besteht der Hutmacher. Probier es aus: Auch bei Sätzen kommt es auf die Reihenfolge an."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was ist an diesem Teetisch los?",
+   "frage": "Was zeigt die Uhr?",
+   "optionen": [
+    {
+     "text": "den Tag",
+     "richtig": true
+    },
+    {
+     "text": "die Stunde"
+    },
+    {
+     "text": "das Wetter"
+    }
+   ],
+   "tipps": [
+    "† Sie geht zwei Tage falsch."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was ist an diesem Teetisch los?",
+   "frage": "Was hat der Hase in die Uhr getan?",
+   "optionen": [
+    {
+     "text": "Butter",
+     "richtig": true
+    },
+    {
+     "text": "Tee"
+    },
+    {
+     "text": "Pfeffer"
+    }
+   ],
+   "tipps": [
+    "† Es war die beste."
+   ]
+  }
+ ],
+ "aufloesung": "„Und was ist die Lösung des Rätsels?“, fragte Alice nach langem Nachdenken. „Keine Ahnung“, sagte der Hutmacher. „Ich weiß es auch nicht“, sagte der Hase und tunkte die Uhr in seinen Tee. Alice seufzte. „Rätsel ohne Lösung! Ihr könntet eure Zeit wirklich besser nutzen.“ Da wurde der Hutmacher ganz traurig.",
+ "belohnung": {
+  "ep": 160,
+  "perlen": 16,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Das Rätsel ohne Lösung",
+  "text": "Im Englischen heißt das Rätsel: Warum ist ein Rabe wie ein Schreibtisch? So viele Leser fragten nach, dass Carroll sich später doch noch eine Antwort ausdachte. Bis heute erfinden Leute neue Lösungen."
+ },
+ "bildLoesung": "buecher/alice/bilder/aw04_01b_die-uhr-im-tee.svg"
+}

@@ -1,0 +1,73 @@
+{
+ "id": "sw10_l03",
+ "kapitel": 10,
+ "kapitelTitel": "Die Mühsalinsel",
+ "level": 3,
+ "titel": "Das Einzugsfest",
+ "buch": "Der Seewolf (Jack London)",
+ "bild": "buecher/seewolf/bilder/sw10_03_das-einzugsfest.svg",
+ "szene": "Nun steht auch die zweite Hütte! Draußen heult seit drei Tagen der Sturm. Das Dach bläht sich bei jedem Windstoß, und durch die Ritzen zieht es. Aber drinnen ist es warm. Unsere Lampe brennt mit Robbenfett. Das Fleisch hängt im Rauch, damit es den Winter über hält. Aus leeren Dosen sind Töpfe geworden. Für die Betten hat Maud so viel Moos gesammelt, dass wir weich wie Könige schlafen. Wir feiern, erzählen und lachen. Da wird Maud plötzlich ernst. „Es kommt etwas“, sagt sie. „Von dort draußen, vom Meer. Ich fühle es.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Sieh dich in der Hütte um. Finde fünf Dinge.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "Fettlampe",
+     "x": 26,
+     "y": 24,
+     "r": 11
+    },
+    {
+     "id": "z2",
+     "name": "Räucherfleisch",
+     "x": 72,
+     "y": 30,
+     "r": 11
+    },
+    {
+     "id": "z3",
+     "name": "Dosentöpfe",
+     "x": 47,
+     "y": 50,
+     "r": 11
+    },
+    {
+     "id": "z4",
+     "name": "Moosbett",
+     "x": 25,
+     "y": 74,
+     "r": 11
+    },
+    {
+     "id": "z5",
+     "name": "Moos in den Ritzen",
+     "x": 74,
+     "y": 76,
+     "r": 11
+    }
+   ],
+   "stoerer": [],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Hier ist nichts Gesuchtes.",
+   "tipps": [
+    "† Moos kommt zweimal vor: einmal zum Schlafen und einmal in der Wand."
+   ],
+   "notiz": "»Es wird etwas geschehen, etwas, das uns betrifft. Ich fühle es«, sagt Maud. Auf die Frage, ob sie sich wohlfühlt, antwortet sie: »Ich habe mich nie besser gefühlt«."
+  }
+ ],
+ "aufloesung": "„Etwas Gutes oder etwas Schlechtes?“, fragte ich. „Das weiß ich nicht.“ Ich lachte und brachte sie zur Tür. „Gute Nacht, Maud“, sagte ich. „Gute Nacht, Humphrey“, sagte sie. Zum ersten Mal nannten wir uns beim Vornamen. Glücklich schlief ich ein. Aber sie hatte recht behalten.",
+ "belohnung": {
+  "ep": 280,
+  "perlen": 28,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Haltbar machen",
+  "text": "Ohne Kühlschrank verdirbt Fleisch schnell. Rauch trocknet es und tötet viele Keime. Darum räuchern Menschen seit der Steinzeit Fleisch und Fisch."
+ },
+ "bildLoesung": "buecher/seewolf/bilder/sw10_03b_gute-nacht-maud.svg"
+}

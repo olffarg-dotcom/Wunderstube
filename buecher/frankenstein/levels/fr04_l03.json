@@ -1,0 +1,85 @@
+{
+ "id": "fr04_l03",
+ "kapitel": 4,
+ "kapitelTitel": "Das Geschöpf erzählt",
+ "level": 3,
+ "titel": "Steine statt Brot",
+ "buch": "Frankenstein (Mary Shelley)",
+ "bild": "buecher/frankenstein/bilder/fr04_03_steine-statt-brot.svg",
+ "szene": "Das Geschöpf erzählt. Der Winter kam, und ich hatte Hunger. Ich wanderte durch den Schnee, bis ich eine Hütte sah. Ein alter Mann kochte sein Frühstück. Als er mich sah, schrie er und rannte weg. Ich aß sein Brot, seinen Käse und die Milch. Abends kam ich in ein Dorf. Wie schön das war! Gärten, Häuser, Käse in den Fenstern! Ich ging durch eine Tür. Die Kinder kreischten. Alle liefen zusammen, und dann flogen Steine. Dabei hatte ich doch gar nichts getan!",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Versetz dich in das Geschöpf!",
+   "frage": "Was wollte es im Dorf?",
+   "optionen": [
+    {
+     "text": "etwas essen und sich wärmen",
+     "richtig": true
+    },
+    {
+     "text": "die Leute erschrecken"
+    },
+    {
+     "text": "etwas kaufen"
+    }
+   ],
+   "tipps": [
+    "† Es war Winter."
+   ],
+   "notiz": "Ihm ist jede Hütte recht, nach dem Wetter »und noch mehr vor der Barbarei der Menschen«, wie es sagt. Es ist nur wenige Wochen alt und hat schon gelernt, sich zu fürchten."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Versetz dich in das Geschöpf!",
+   "frage": "Warum warfen die Leute Steine?",
+   "optionen": [
+    {
+     "text": "Sie hatten Angst vor seinem Aussehen.",
+     "richtig": true
+    },
+    {
+     "text": "Es hatte sie bestohlen."
+    },
+    {
+     "text": "Es war ein Spiel."
+    }
+   ],
+   "tipps": [
+    "† Niemand fragte, wer es ist."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Versetz dich in das Geschöpf!",
+   "frage": "Was lernte das Geschöpf daraus?",
+   "optionen": [
+    {
+     "text": "sich zu verstecken",
+     "richtig": true
+    },
+    {
+     "text": "zu rechnen"
+    },
+    {
+     "text": "zu tanzen"
+    }
+   ],
+   "tipps": [
+    "† Es traut sich nicht mehr zu Menschen."
+   ]
+  }
+ ],
+ "aufloesung": "Ich rannte, bis ich nicht mehr konnte. Am Rand eines Waldes fand ich einen leeren Stall, so niedrig, dass ich kaum darin sitzen konnte. Er lehnte an einem kleinen Haus. Ich kroch hinein und zog Holz und Steine vor die Öffnung. Der Boden war trocken. „Hier bleibe ich“, dachte ich. „Hier sieht mich keiner.“",
+ "belohnung": {
+  "ep": 160,
+  "perlen": 16,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Vorurteile",
+  "text": "Ein Vorurteil heißt: Ich weiß schon, wie du bist, bevor ich dich kenne. Unser Gehirn urteilt in weniger als einer Sekunde nach dem Aussehen. Zum Glück können wir danach noch einmal nachdenken und fragen."
+ },
+ "bildLoesung": "buecher/frankenstein/bilder/fr04_03b_der-niedrige-stall.svg"
+}

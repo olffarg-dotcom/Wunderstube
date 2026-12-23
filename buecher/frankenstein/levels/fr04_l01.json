@@ -1,0 +1,90 @@
+{
+ "id": "fr04_l01",
+ "kapitel": 4,
+ "kapitelTitel": "Das Geschöpf erzählt",
+ "level": 1,
+ "titel": "Auf dem Eismeer",
+ "buch": "Frankenstein (Mary Shelley)",
+ "bild": "buecher/frankenstein/bilder/fr04_01_auf-dem-eismeer.svg",
+ "szene": "Viktor erzählt. Ich floh in die Berge, hinauf zum großen Gletscher bei Chamonix. Eis wie ein gefrorenes Meer, mit tiefen blauen Spalten. Plötzlich kam jemand auf mich zu, schneller als ein Mensch, in riesigen Sprüngen. Mein Geschöpf! „Verschwinde, du Teufel!“, schrie ich. Es blieb ganz ruhig stehen. „So habe ich mir das gedacht“, sagte es. „Alle hassen mich. Sogar du, und du hast mich gemacht! Ich war gut. Das Unglück hat mich böse gemacht. Hör mir nur einmal zu!“ Ich starrte es an. Es konnte sprechen!",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "ueberzeugen",
+   "aufgabe": "Gib dem Geschöpf eine Chance. Was sagst du?",
+   "gegenueber": "Das Geschöpf",
+   "anzeige": "Das Geschöpf†",
+   "stufen": [
+    "verzweifelt†",
+    "hoffnungsvoll†",
+    "dankbar†"
+   ],
+   "reaktion": "† Es hält sich die großen Hände vor das Gesicht.",
+   "runden": [
+    {
+     "einwand": "Du hasst mich, und du hast mich doch gemacht!",
+     "karten": [
+      {
+       "text": "„Das stimmt. Ich habe dich alleingelassen.“",
+       "richtig": true
+      },
+      {
+       "text": "† „Dafür kann ich nichts.“"
+      },
+      {
+       "text": "† „Geh weg!“"
+      }
+     ],
+     "antwort": "† Endlich sagt Viktor das Richtige."
+    },
+    {
+     "einwand": "Ich war nicht immer böse.",
+     "karten": [
+      {
+       "text": "„Dann erzähl mir, was passiert ist.“",
+       "richtig": true
+      },
+      {
+       "text": "† „Doch, von Anfang an.“"
+      },
+      {
+       "text": "† „Lügner!“"
+      }
+     ],
+     "antwort": "† Nur wer fragt, erfährt etwas."
+    },
+    {
+     "einwand": "Hörst du mich wirklich bis zum Ende an?",
+     "karten": [
+      {
+       "text": "„Ja. Ich bin es dir schuldig.“",
+       "richtig": true
+      },
+      {
+       "text": "† „Aber mach schnell.“"
+      },
+      {
+       "text": "† „Vielleicht morgen.“"
+      }
+     ],
+     "antwort": "† Es ist seine erste richtige Unterhaltung mit Viktor."
+    }
+   ],
+   "tipps": [
+    "† Zuhören heißt nicht, alles gut zu finden."
+   ],
+   "notiz": "»Ich war gütig und gut; das Elend machte mich zu einem Teufel«, sagt das Geschöpf. Es spricht klüger und schöner als jeder andere im Buch. Ganz anders als in den Filmen, wo es nur brummt!"
+  }
+ ],
+ "aufloesung": "Zum ersten Mal dachte ich nach: Was schuldet jemand dem Wesen, das er gemacht hat? Es zeigte auf eine kleine Hütte oben am Berg. „Hier ist es zu kalt für dich“, sagte es. „Komm ans Feuer.“ Ich folgte ihm über das Eis. Wir setzten uns, und es begann zu erzählen.",
+ "belohnung": {
+  "ep": 160,
+  "perlen": 16,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Gletscher",
+  "text": "Sie entstehen, wo viele Jahre lang mehr Schnee fällt als schmilzt. Unten wird er zu Eis, und das fließt ganz langsam talwärts. Das „Mer de Glace“ gibt es wirklich. Weil es wärmer wird, schrumpft es sehr schnell."
+ },
+ "bildLoesung": "buecher/frankenstein/bilder/fr04_01b_huette-am-gletscher.svg"
+}

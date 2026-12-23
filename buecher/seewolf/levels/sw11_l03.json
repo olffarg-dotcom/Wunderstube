@@ -1,0 +1,90 @@
+{
+ "id": "sw11_l03",
+ "kapitel": 11,
+ "kapitelTitel": "Mit eigenen Händen",
+ "level": 3,
+ "titel": "Nicht loslassen",
+ "buch": "Der Seewolf (Jack London)",
+ "bild": "buecher/seewolf/bilder/sw11_03_nicht-loslassen.svg",
+ "szene": "Es ist der dritte Tag. Wir ziehen den letzten Mast hinter uns her. Da wird es Nacht, und der Wind dreht. Statt nach Hause treiben wir hinaus aufs offene Meer! Ich bin am Ende meiner Kraft. „Ich schneide den Mast los“, sage ich. „Sonst sterben wir hier draußen.“ Maud hält meine Hand fest. „Bitte tun Sie es nicht! Ohne Masten kommen wir nie von der Insel fort. Vielleicht findet uns keiner, unser ganzes Leben lang. Ich halte die Kälte schon aus. Bitte, bitte!“ Da kann ich nicht mehr Nein sagen.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "ueberzeugen",
+   "aufgabe": "Du bist Maud. Überzeuge Humphrey, den Mast zu behalten.",
+   "gegenueber": "Humphrey",
+   "anzeige": "Humphrey†",
+   "stufen": [
+    "verzweifelt†",
+    "schwankt†",
+    "macht weiter†"
+   ],
+   "reaktion": "† Er greift nach dem Messer.",
+   "runden": [
+    {
+     "einwand": "Ich schneide den Mast los!",
+     "karten": [
+      {
+       "text": "„Ohne Masten bleiben wir für immer hier.“",
+       "richtig": true
+      },
+      {
+       "text": "† „Ja, weg damit!“"
+      },
+      {
+       "text": "† „Masten sind doch hässlich.“"
+      }
+     ],
+     "antwort": "† Er lässt das Messer sinken."
+    },
+    {
+     "einwand": "Aber Sie zittern ja schon vor Kälte.",
+     "karten": [
+      {
+       "text": "„Das halte ich aus.“",
+       "richtig": true
+      },
+      {
+       "text": "† „Dann werfen Sie mich auch über Bord.“"
+      },
+      {
+       "text": "† „Stimmt, ich gebe auf.“"
+      }
+     ],
+     "antwort": "† Er sieht dich besorgt an."
+    },
+    {
+     "einwand": "Und wenn wir es nicht schaffen?",
+     "karten": [
+      {
+       "text": "„Bitte, bitte, Humphrey!“",
+       "richtig": true
+      },
+      {
+       "text": "† „Dann ist es Ihre Schuld.“"
+      },
+      {
+       "text": "† „Das ist mir egal.“"
+      }
+     ],
+     "antwort": "† Er seufzt und legt das Messer weg."
+    }
+   ],
+   "tipps": [
+    "† Denk daran, wozu die Masten gut sind. Und du kennst ja Mauds stärkste Worte."
+   ],
+   "notiz": "»Lieber Jahre auf der Insel«, meint Humphrey, als in dieser Nacht zu sterben. Doch gegen Mauds »Ach bitte, bitte« ist er machtlos. Sie hat recht behalten: Ohne den Mast gäbe es keine Heimfahrt."
+  }
+ ],
+ "aufloesung": "Es war die schlimmste Nacht von allen. Immer wieder rieb ich ihr Hände und Füße warm. Am Morgen war die Insel nur noch ein schwarzer Punkt. Aber dann drehte der Wind! Er blies uns heim, mitsamt dem Mast. Wir konnten kaum noch gehen. Ich schlief bis zum Nachmittag, und Maud kochte schon wieder.",
+ "belohnung": {
+  "ep": 300,
+  "perlen": 30,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Unterkühlung",
+  "text": "Wer sehr friert, zittert. So macht der Körper Wärme. Hört das Zittern auf und wird jemand müde und verwirrt, ist das gefährlich. Dann schnell den Notruf 112 wählen, zudecken und nicht allein lassen."
+ },
+ "bildLoesung": "buecher/seewolf/bilder/sw11_03b_guenstiger-wind.svg"
+}

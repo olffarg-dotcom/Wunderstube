@@ -1,0 +1,152 @@
+{
+ "id": "dr05_l05",
+ "kapitel": 5,
+ "kapitelTitel": "Abschied von Lucy",
+ "level": 5,
+ "titel": "Die weiße Dame",
+ "buch": "Dracula (Bram Stoker)",
+ "bild": "buecher/dracula/bilder/dr05_05_die-weisse-dame.svg",
+ "szene": "Doktor Sewards Tagebuch. In der Zeitung steht Seltsames. Kinder verschwinden abends und kommen am Morgen müde zurück. „Eine schöne Dame hat mit uns gespielt!“, sagen sie. Alle haben zwei kleine Punkte am Hals. „John“, sagt Van Helsing leise, „das war Lucy.“ Ich springe auf. „Sind Sie verrückt?“ „Ich wünschte, ich wäre es!“ Nachts gehen wir vier zum Friedhof. Der Mond scheint. Da kommt eine weiße Gestalt mit einem Kind im Arm. Es ist Lucy. Und sie ist es doch nicht. Ihre Augen sind kalt.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was musst du jetzt verstehen?",
+   "frage": "Was ist mit Lucy geschehen?",
+   "optionen": [
+    {
+     "text": "Sie ist ein Vampir geworden.",
+     "richtig": true
+    },
+    {
+     "text": "Sie hat sich verkleidet."
+    },
+    {
+     "text": "Sie hat eine Schwester."
+    }
+   ],
+   "tipps": [
+    "† Der Graf hat sie gebissen."
+   ],
+   "notiz": "»Es war Freude und Heiterkeit und Friede überall«, schreibt Seward, als sie in die Sonne treten. Dann geben sich die vier Freunde die Hand: Sie wollen den finden, der das alles angerichtet hat."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was musst du jetzt verstehen?",
+   "frage": "Ist das noch die echte Lucy?",
+   "optionen": [
+    {
+     "text": "Nein, sie ist wie verzaubert.",
+     "richtig": true
+    },
+    {
+     "text": "Ja, sie spielt nur."
+    },
+    {
+     "text": "Niemand kennt sie."
+    }
+   ],
+   "tipps": [
+    "† Ihre Augen sind kalt und fremd."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was musst du jetzt verstehen?",
+   "frage": "Was hat der Professor ihr versprochen?",
+   "optionen": [
+    {
+     "text": "ihr Frieden zu geben",
+     "richtig": true
+    },
+    {
+     "text": "ihr zu folgen"
+    },
+    {
+     "text": "sie zu fangen"
+    }
+   ],
+   "tipps": [
+    "† Das war ihr letzter Wunsch."
+   ]
+  },
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Wie finden die Freunde die Wahrheit heraus?",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Kinder erzählen von der schönen Dame"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Van Helsing hat einen Verdacht"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Nachts gehen sie zum Friedhof"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Die weiße Gestalt kommt"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Der Professor hebt das goldene Kreuz"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Das Kind wird in Sicherheit gebracht"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Das Kreuz hält sie auf, danach ist das Kind sicher."
+   ]
+  }
+ ],
+ "aufloesung": "Van Helsing hob das goldene Kreuz, und sie wich zurück. Das Kind schlief und war gesund. Am nächsten Tag hielten wir unser Versprechen. Arthur war der Tapferste von uns. Danach lag dort nicht mehr das fremde Wesen, sondern unsere Lucy, mit ihrem lieben, friedlichen Gesicht. Der Zauber war gebrochen. Draußen sangen die Vögel.",
+ "belohnung": {
+  "ep": 240,
+  "perlen": 24,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Vampirsagen",
+  "text": "Schon vor Jahrhunderten erzählte man in Osteuropa von Toten, die nachts umgehen. Damals verstand man viele Krankheiten nicht und suchte Schuldige. Heute weiß man: Vampire gibt es nur in Geschichten."
+ },
+ "bildLoesung": "buecher/dracula/bilder/dr05_05b_voegel-am-morgen.svg"
+}

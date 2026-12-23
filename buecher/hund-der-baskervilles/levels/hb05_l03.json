@@ -1,0 +1,73 @@
+{
+ "id": "hb05_l03",
+ "kapitel": 5,
+ "kapitelTitel": "Der Fremde in der Steinhütte",
+ "level": 3,
+ "titel": "Das Fernrohr auf dem Dach",
+ "buch": "Der Hund der Baskervilles (Arthur Conan Doyle)",
+ "bild": "buecher/hund-der-baskervilles/bilder/hb05_03_das-fernrohr-auf-dem-dach.svg",
+ "szene": "Der alte Frankland winkt mir zu. Sein Gesicht ist rot, sein Bart weiß. „Kommen Sie herein! Ich weiß, wo der geflohene Verbrecher steckt!“ Ich erschrecke. „Ein Junge bringt ihm jeden Tag Essen“, flüstert er. „Immer zur gleichen Zeit, immer der gleiche Weg.“ Ein Junge? Das kann nicht Selden sein. Den versorgen ja die Barrymores! „Da! Sehen Sie selbst!“ Wir klettern auf das flache Dach. Dort steht ein großes Fernrohr auf drei Beinen. Weit draußen steigt ein kleiner Punkt den Hügel hinauf.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Schau durch Franklands Fernrohr. Finde fünf Dinge.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "Junge",
+     "x": 26,
+     "y": 24,
+     "r": 11
+    },
+    {
+     "id": "z2",
+     "name": "Bündel auf der Schulter",
+     "x": 72,
+     "y": 30,
+     "r": 11
+    },
+    {
+     "id": "z3",
+     "name": "Steinhütte mit Dach",
+     "x": 47,
+     "y": 50,
+     "r": 11
+    },
+    {
+     "id": "z4",
+     "name": "Schafe†",
+     "x": 25,
+     "y": 74,
+     "r": 11
+    },
+    {
+     "id": "z5",
+     "name": "Großer Felsen",
+     "x": 74,
+     "y": 76,
+     "r": 11
+    }
+   ],
+   "stoerer": [],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Hier ist nichts Gesuchtes.",
+   "tipps": [
+    "† Das Bündel trägt der Junge. Die Hütte liegt etwas versteckt zwischen den Hügeln."
+   ],
+   "notiz": "Frankland will sich nur wichtig machen, und er irrt sich auch noch. Trotzdem hilft er Watson sehr. »Das Glück war bei dieser Untersuchung immer wieder gegen uns gewesen, aber nun kam es mir endlich zu Hilfe«, schreibt der."
+  }
+ ],
+ "aufloesung": "„Er schaut sich um, als ob ihn jemand verfolgt!“, kicherte Frankland. „Aber der Polizei sage ich nichts. Die war nicht nett zu mir.“ Ich verabschiedete mich schnell. Solange er mir nachschaute, blieb ich brav auf der Straße. Dann bog ich ab und lief quer über das Moor zu den Felsen.",
+ "belohnung": {
+  "ep": 180,
+  "perlen": 18,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Fernrohre",
+  "text": "Ein Fernrohr sammelt mit einer großen Linse viel Licht. Eine kleine Linse macht das Bild groß. So sieht man Dinge, die kilometerweit weg sind. Schau nie damit in die Sonne, das kann dich blind machen!"
+ },
+ "bildLoesung": "buecher/hund-der-baskervilles/bilder/hb05_03b_frankland-freut-sich.svg"
+}

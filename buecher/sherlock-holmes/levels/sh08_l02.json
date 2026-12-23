@@ -1,0 +1,90 @@
+{
+ "id": "sh08_l02",
+ "kapitel": 8,
+ "kapitelTitel": "Pondicherry-Lodge",
+ "level": 2,
+ "titel": "Einlass nur für Freunde",
+ "buch": "Sherlock Holmes (Arthur Conan Doyle)",
+ "bild": "buecher/sherlock-holmes/bilder/sh08_02_einlass-nur-fuer-freunde.webp",
+ "szene": "Thaddäus klopft an die kleine eiserne Tür. Ein breiter Mann mit einer Laterne macht auf. „Herr Thaddäus darf herein“, brummt er. „Die anderen nicht. Ich habe meinen Befehl!“ Betteln hilft nicht. Da tritt Holmes ins Licht. „Mc. Murdo!“, sagt er freundlich. „Wissen Sie noch? Vor vier Jahren gab es einen Boxabend. Drei Runden hat einer mit Ihnen gekämpft. Das war ich!“ Der Mann reißt die Augen auf.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "ueberzeugen",
+   "aufgabe": "Bring den Türsteher dazu, dass er euch einlässt. Wähle, was Holmes sagt.",
+   "gegenueber": "Mc. Murdo",
+   "anzeige": "Mc. Murdo†",
+   "stufen": [
+    "stur†",
+    "neugierig†",
+    "begeistert†"
+   ],
+   "reaktion": "† Er verschränkt die Arme.",
+   "runden": [
+    {
+     "einwand": "Wer sind Sie denn?",
+     "karten": [
+      {
+       "text": "„Wir kennen uns, Mc. Murdo!“",
+       "richtig": true
+      },
+      {
+       "text": "† „Das geht Sie nichts an.“"
+      },
+      {
+       "text": "† „Machen Sie Platz!“"
+      }
+     ],
+     "antwort": "† Er hebt die Laterne und sieht genauer hin."
+    },
+    {
+     "einwand": "Woher denn?",
+     "karten": [
+      {
+       "text": "„Vom Boxabend vor vier Jahren.“",
+       "richtig": true
+      },
+      {
+       "text": "† „Aus der Zeitung.“"
+      },
+      {
+       "text": "† „Von der Polizei.“"
+      }
+     ],
+     "antwort": "† Er kratzt sich am Kopf."
+    },
+    {
+     "einwand": "Und wer war mein Gegner?",
+     "karten": [
+      {
+       "text": "„Ich! Drei Runden lang.“",
+       "richtig": true
+      },
+      {
+       "text": "† „Das weiß ich nicht mehr.“"
+      },
+      {
+       "text": "† „Doktor Watson.“"
+      }
+     ],
+     "antwort": "† Er strahlt über das ganze Gesicht."
+    }
+   ],
+   "tipps": [
+    "† Holmes und der Türsteher haben einmal gegeneinander geboxt."
+   ],
+   "notiz": "»Herein mit Ihnen, Herr – herein mit Ihnen und Ihren Freunden«, ruft Mc. Murdo. Im Garten liegen überall Erdhaufen. Watson denkt, »die Maulwürfe von ganz England« wären hier gewesen. Dabei haben nur die Brüder nach dem Schatz gegraben."
+  }
+ ],
+ "aufloesung": "„Herr Sherlock Holmes!“, brüllte er. „Hätten Sie mir gleich einen Kinnhaken gegeben, hätte ich Sie erkannt! Sie hätten ein großer Boxer werden können.“ „Sehen Sie, Watson“, lachte Holmes. „Falls alles schiefgeht, habe ich noch einen anderen Beruf.“ Und schon waren wir drin.",
+ "belohnung": {
+  "ep": 240,
+  "perlen": 24,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Boxen",
+  "text": "Früher boxte man mit bloßen Fäusten. Seit 1867 gibt es Regeln, die Handschuhe und feste Runden von drei Minuten vorschreiben. Sie gelten im Kern noch heute."
+ },
+ "bildLoesung": "buecher/sherlock-holmes/bilder/sh08_02b_hand-in-hand.webp"
+}

@@ -1,0 +1,46 @@
+{
+ "id": "wh06_l02",
+ "kapitel": 6,
+ "kapitelTitel": "Zwei Catherines",
+ "level": 2,
+ "titel": "Das letzte Wiedersehen",
+ "buch": "Sturmhöhe (Emily Brontë)",
+ "bild": "buecher/sturmhoehe/bilder/wh06_02_das-letzte-wiedersehen.svg",
+ "szene": "Es ist Sonntag. Alle anderen sind in der Kirche. Catherine sitzt in einem weißen Kleid am offenen Fenster. Man hört die Glocken von Gimmerton und das Plätschern des Baches. „Hier ist ein Brief für dich“, sage ich leise. Sie versteht mich kaum. Aber bei dem Namen Heathcliff hebt sie den Kopf. Da knurrt draußen der Hund und wird sofort wieder still. Schritte im Flur! Er hat die offene Tür gefunden. Mit drei Schritten ist er bei ihr und hält sie fest in den Armen.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "abfolge",
+   "aufgabe": "Lausche mit Catherine am Fenster. Merke dir, was du nacheinander hörst.",
+   "bewegungen": [
+    "Glocken",
+    "Bach",
+    "Glocken",
+    "Hund",
+    "Schritte"
+   ],
+   "runden": [
+    3,
+    4,
+    5
+   ],
+   "anzeigeMs": 1600,
+   "tipps": [
+    "† Die Glocken kommen zweimal. Am Ende kommen die Schritte."
+   ],
+   "wort": "Geräusche",
+   "notiz": "Beide wissen, dass es ihr letztes Treffen ist. »Ich wünschte nur, wir würden niemals getrennt«, sagt Catherine. Nelly steht daneben, schaut aus dem Fenster und zählt die Minuten, bis die Kirche aus ist."
+  }
+ ],
+ "aufloesung": "Sie weinten, sie machten sich Vorwürfe, und sie verziehen einander. „Ich wünschte nur, wir würden nie getrennt“, sagte sie. „Du hast dein Herz selbst gebrochen, und meines dazu“, sagte er. Dann kamen die Leute aus der Kirche zurück. „Geh nicht!“, bat sie. Als Edgar hereinkam, legte Heathcliff sie ihm in die Arme. Sie war ohnmächtig.",
+ "belohnung": {
+  "ep": 200,
+  "perlen": 20,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Glocken über dem Moor",
+  "text": "Wie weit man Glocken hört, hängt vom Wetter ab. Wind trägt den Schall in seine Richtung mit. An stillen Abenden klingt alles weiter. Darum sagen manche: Hört man die ferne Bahn oder Glocke, ändert sich der Wind."
+ },
+ "bildLoesung": "buecher/sturmhoehe/bilder/wh06_02b_die-leute-kommen-heim.svg"
+}

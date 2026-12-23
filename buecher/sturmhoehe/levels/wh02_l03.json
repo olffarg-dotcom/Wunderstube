@@ -1,0 +1,90 @@
+{
+ "id": "wh02_l03",
+ "kapitel": 2,
+ "kapitelTitel": "Ein Kind aus Liverpool",
+ "level": 3,
+ "titel": "Zwei Pferde",
+ "buch": "Sturmhöhe (Emily Brontë)",
+ "bild": "buecher/sturmhoehe/bilder/wh02_03_zwei-pferde.svg",
+ "szene": "Der Vater mag Heathcliff sehr, fast mehr als seinen eigenen Sohn. Cathy und Heathcliff sind bald beste Freunde. Aber Hindley hasst ihn. Auf dem Markt kauft der Vater zwei junge Pferde. Jeder Junge bekommt eins. Heathcliff nimmt das schönere. Doch bald hinkt es. Da geht er in den Stall zu Hindley. „Tausch mit mir!“, sagt er ruhig. „Meins lahmt.“ „Niemals!“, schreit Hindley. „Dann erzähle ich dem Vater, dass du mich dreimal gehauen hast.“ Ich stehe an der Tür und halte die Luft an.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "ueberzeugen",
+   "aufgabe": "Heathcliff will das gesunde Pferd. Was sagt er zu Hindley?",
+   "gegenueber": "Hindley",
+   "anzeige": "Hindley†",
+   "stufen": [
+    "wütend†",
+    "unsicher†",
+    "gibt nach†"
+   ],
+   "reaktion": "† Hindley ballt die Fäuste.",
+   "runden": [
+    {
+     "einwand": "Verschwinde aus dem Stall!",
+     "karten": [
+      {
+       "text": "„Erst, wenn wir die Pferde tauschen.“",
+       "richtig": true
+      },
+      {
+       "text": "† „Ich hole meine Geige.“"
+      },
+      {
+       "text": "† „Schenk mir beide!“"
+      }
+     ],
+     "antwort": "† Er weiß genau, was er will."
+    },
+    {
+     "einwand": "Und wenn ich Nein sage?",
+     "karten": [
+      {
+       "text": "„Dann erfährt der Vater von den drei Schlägen.“",
+       "richtig": true
+      },
+      {
+       "text": "† „Dann laufe ich nach Liverpool.“"
+      },
+      {
+       "text": "† „Dann weine ich ganz laut.“"
+      }
+     ],
+     "antwort": "† Der Vater hört immer auf ihn."
+    },
+    {
+     "einwand": "Dann schlage ich dich noch mal!",
+     "karten": [
+      {
+       "text": "„Dann sage ich ihm auch das.“",
+       "richtig": true
+      },
+      {
+       "text": "† „Dann hole ich Josef.“"
+      },
+      {
+       "text": "† „Dann schlage ich dein Pferd.“"
+      }
+     ],
+     "antwort": "† Er bleibt ganz ruhig."
+    }
+   ],
+   "tipps": [
+    "† Heathcliff schreit nicht. Er droht damit, die Wahrheit zu sagen."
+   ],
+   "notiz": "Nelly wundert sich über den stillen Jungen. Er weint nicht, er petzt selten, er merkt sich alles. Die alte Haushälterin glaubt später: An diesen Tagen im Stall begann die lange Feindschaft der beiden."
+  }
+ ],
+ "aufloesung": "„Nimm es und brich dir den Hals!“, brüllte Hindley und stieß ihn zu Boden, fast unter die Hufe. Heathcliff stand auf, legte seinen Sattel auf das gesunde Pferd und setzte sich erst mal ins Heu, bis ihm nicht mehr schwindlig war. „Sag dem Vater, es war das Pferd“, bat ich ihn. Er nickte. Er beschwerte sich fast nie. Ich dachte: Er vergisst es. Da irrte ich mich.",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 12,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Wenn ein Pferd lahmt",
+  "text": "Lahmen heißt: Das Pferd hinkt, weil ihm ein Bein wehtut. Oft ist ein Stein im Huf oder ein Muskel gezerrt. Dann darf man es nicht reiten. Meist hilft Ruhe, manchmal muss der Tierarzt kommen."
+ },
+ "bildLoesung": "buecher/sturmhoehe/bilder/wh02_03b_allein-im-heu.svg"
+}

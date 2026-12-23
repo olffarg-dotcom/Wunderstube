@@ -1,0 +1,90 @@
+{
+ "id": "sw08_l04",
+ "kapitel": 8,
+ "kapitelTitel": "Tod Larsen",
+ "level": 4,
+ "titel": "Der Wind der Versuchung",
+ "buch": "Der Seewolf (Jack London)",
+ "bild": "buecher/seewolf/bilder/sw08_04_der-wind-der-versuchung.svg",
+ "szene": "Am Abend feiert die Mannschaft und trinkt. Nur Wolf Larsen bleibt nüchtern. In der Kajüte streitet er mit Maud. „Der Mensch tut immer, was er am meisten will“, sagt er. „Nein“, sagt Maud, „seine Seele entscheidet, ob er das Gute oder das Böse will.“ Beide schauen mich an. „Sie haben beide ein bisschen unrecht“, sage ich. „Eine Versuchung ist wie ein Wind. Sie facht einen Wunsch an wie ein Feuer, bis er zu stark wird. Aber der Wind kann auch einen guten Wunsch anfachen. Man kann also auch zum Guten verführt werden!“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "ueberzeugen",
+   "aufgabe": "Vertritt Humphreys Meinung. Wähle, was er sagt.",
+   "gegenueber": "Wolf Larsen",
+   "anzeige": "Wolf Larsen†",
+   "stufen": [
+    "überlegen†",
+    "nachdenklich†",
+    "beeindruckt†"
+   ],
+   "reaktion": "† Er lächelt überlegen.",
+   "runden": [
+    {
+     "einwand": "Der Mensch folgt immer nur seinem stärksten Wunsch.",
+     "karten": [
+      {
+       "text": "„Aber was macht einen Wunsch stark?“",
+       "richtig": true
+      },
+      {
+       "text": "† „Ja, daran ist nichts zu ändern.“"
+      },
+      {
+       "text": "† „Wünsche sind verboten.“"
+      }
+     ],
+     "antwort": "† Er beugt sich vor."
+    },
+    {
+     "einwand": "Sagen Sie es mir!",
+     "karten": [
+      {
+       "text": "„Die Versuchung. Sie ist wie ein Wind im Feuer.“",
+       "richtig": true
+      },
+      {
+       "text": "† „Das weiß niemand.“"
+      },
+      {
+       "text": "† „Das Wetter ist schuld.“"
+      }
+     ],
+     "antwort": "† Er zieht die Stirn kraus."
+    },
+    {
+     "einwand": "Dann weht dieser Wind immer zum Bösen.",
+     "karten": [
+      {
+       "text": "„Nein, er kann auch einen guten Wunsch anfachen.“",
+       "richtig": true
+      },
+      {
+       "text": "† „Ja, leider immer.“"
+      },
+      {
+       "text": "† „Dann hilft nur Weglaufen.“"
+      }
+     ],
+     "antwort": "† Er nickt langsam."
+    }
+   ],
+   "tipps": [
+    "† Denk an den Wind und das Feuer."
+   ],
+   "notiz": "Es geht um den gestürzten Engel Luzifer aus einem alten Gedicht. »Dort lieber Herrscher, als im Himmel Knecht!«, ruft Wolf Larsen. Maud wird blass und antwortet leise: »Sie sind Lucifer.«"
+  }
+ ],
+ "aufloesung": "Ich war ganz stolz. Diesmal hatte ich das letzte Wort. Dann flüsterte Louis: „Leise! Ein Dampfer!“ Die Lichter der Macedonia glitten ganz nah vorbei. „Wenn einer ruft, breche ich ihm das Genick“, sagte Wolf Larsen. Wir schwiegen. Später sprach er von einem stolzen Engel, der sich gegen Gott auflehnt. Seine Augen glühten.",
+ "belohnung": {
+  "ep": 240,
+  "perlen": 24,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Das verlorene Paradies",
+  "text": "Der englische Dichter John Milton schrieb 1667 ein langes Gedicht über Luzifer, den Engel, der gegen Gott kämpft und verliert. Milton war damals blind. Er sagte seine Verse anderen zum Aufschreiben vor."
+ },
+ "bildLoesung": "buecher/seewolf/bilder/sw08_04b_die-lichter-des-dampfers.svg"
+}

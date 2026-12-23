@@ -1,0 +1,73 @@
+{
+ "id": "sn05_l05",
+ "kapitel": 5,
+ "kapitelTitel": "Briefe in London",
+ "level": 5,
+ "titel": "Oliven und alter Wein",
+ "buch": "Sinn und Sinnlichkeit (Jane Austen)",
+ "bild": "buecher/sinn-und-sinnlichkeit/bilder/sn05_05_oliven-und-alter-wein.svg",
+ "szene": "„Er heiratet ein Fräulein Grey!“, schimpft Mrs. Jennings. „Die hat fünfzigtausend Pfund! Und unsere arme Marianne hat er sitzen lassen. Na warte!“ Dann will sie trösten. Beim Essen bekommt Marianne den allerbesten Platz am warmen Feuer. Sie bringt Süßigkeiten, Oliven und getrocknete Kirschen. Nichts hilft. Da fällt ihr etwas ein. „Mein alter Wein! Mein Mann trank ihn immer gegen seine Gicht. Der hilft bestimmt auch gegen Liebeskummer!“ Doch Marianne hält es nicht mehr aus und läuft weinend aus dem Zimmer.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Womit will Mrs. Jennings trösten? Finde fünf Dinge.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "Oliven",
+     "x": 26,
+     "y": 24,
+     "r": 11
+    },
+    {
+     "id": "z2",
+     "name": "Süßigkeiten",
+     "x": 72,
+     "y": 30,
+     "r": 11
+    },
+    {
+     "id": "z3",
+     "name": "Weinglas",
+     "x": 47,
+     "y": 50,
+     "r": 11
+    },
+    {
+     "id": "z4",
+     "name": "Getrocknete Kirschen",
+     "x": 25,
+     "y": 74,
+     "r": 11
+    },
+    {
+     "id": "z5",
+     "name": "Platz am Feuer",
+     "x": 74,
+     "y": 76,
+     "r": 11
+    }
+   ],
+   "stoerer": [],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Hier ist nichts Gesuchtes.",
+   "tipps": [
+    "† Das Glas hält sie in der Hand. Vor dem Kamin steht ein Sessel."
+   ],
+   "notiz": "Mrs. Jennings besitzt »etwas vom besten alten Constantia-Wein, der je gekostet wurde«. Erst findet man diese Frau nur lästig. Je länger das Buch geht, desto lieber gewinnt man sie."
+  }
+ ],
+ "aufloesung": "„Sie schläft gerade“, sagte Elinor und lächelte. „Darf ich das Glas selbst trinken?“ Und sie dachte: Gegen Liebeskummer kann ich ihn auch gebrauchen. Mrs. Jennings war laut und neugierig. Aber sie meinte es wirklich gut. Marianne konnte das noch nicht sehen. Elinor sah es genau.",
+ "belohnung": {
+  "ep": 180,
+  "perlen": 18,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Constantia",
+  "text": "Dieser süße Wein kam aus Südafrika und war weltberühmt. Sogar Kaiser Napoleon ließ ihn sich auf seine Insel schicken. Gegen Kummer und Krankheit hilft Wein allerdings nicht. Zuhören hilft."
+ },
+ "bildLoesung": "buecher/sinn-und-sinnlichkeit/bilder/sn05_05b_elinor-trinkt.svg"
+}

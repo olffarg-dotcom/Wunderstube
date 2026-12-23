@@ -1,0 +1,104 @@
+{
+ "id": "sh01_l04",
+ "kapitel": 1,
+ "kapitelTitel": "Bakerstraße 221b",
+ "level": 4,
+ "titel": "„Sie kommen aus Afghanistan“",
+ "buch": "Sherlock Holmes (Arthur Conan Doyle)",
+ "bild": "buecher/sherlock-holmes/bilder/sh01_04_sie-kommen-aus-afghanistan.webp",
+ "szene": "In einer Zeitschrift steht, man könne jedem Fremden den Beruf ansehen. „So ein Unsinn!“, schimpfe ich. „Das habe ich geschrieben“, sagt Holmes ruhig. „Ich bin Detektiv. Wenn die Polizei nicht weiterweiß, kommt sie zu mir. Bei Ihnen ging es so: Sie sehen aus wie ein Arzt, halten sich aber gerade wie ein Soldat. Also sind Sie Militärarzt. Ihr Gesicht ist braun, das Handgelenk aber weiß. Also kommen Sie aus einem heißen Land. Ihre Wangen sind eingefallen. Also waren Sie krank. Den linken Arm halten Sie steif. Also wurden Sie verwundet.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Welche Spur führt zu welchem Schluss?",
+   "tafeln": [
+    {
+     "id": "t1",
+     "name": "Er ist Militärarzt"
+    },
+    {
+     "id": "t2",
+     "name": "Er war in einem heißen Land"
+    },
+    {
+     "id": "t3",
+     "name": "Er war krank und verwundet"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Sieht aus wie ein Arzt",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Hält sich gerade wie ein Soldat",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Das Gesicht ist braun",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Das Handgelenk ist weiß",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Die Wangen sind eingefallen",
+     "passt": [
+      {
+       "tafel": "t3",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Der linke Arm ist steif",
+     "passt": [
+      {
+       "tafel": "t3",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Braun wird man in der Sonne. Wer krank war, sieht mager aus."
+   ],
+   "notiz": "»In weniger als einer Sekunde« will Holmes das alles gedacht haben. Schade findet er nur, dass die Verbrecher solche »Stümper« sind. Für die leichten Fälle reiche ja die Polizei."
+  }
+ ],
+ "aufloesung": "„Und wo wird ein englischer Militärarzt in der Hitze krank und verwundet?“, fragte Holmes. „In Afghanistan!“ So einfach war das! Aber ganz schön eingebildet war er auch. Kein Mensch auf der Welt sei in seinem Fach so begabt wie er, erklärte er mir. Ich ging lieber ans Fenster.",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 12,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Das Vorbild",
+  "text": "Arthur Conan Doyle war selbst Arzt. Sein Lehrer Joseph Bell in Edinburgh erriet oft schon beim Eintreten, was ein Kranker von Beruf war. Nach ihm erfand Doyle seinen Detektiv."
+ },
+ "bildLoesung": "buecher/sherlock-holmes/bilder/sh01_04b_am-fenster.webp"
+}

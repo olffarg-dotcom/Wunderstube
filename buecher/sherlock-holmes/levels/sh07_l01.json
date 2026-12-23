@@ -1,0 +1,104 @@
+{
+ "id": "sh07_l01",
+ "kapitel": 7,
+ "kapitelTitel": "Sechs Perlen",
+ "level": 1,
+ "titel": "Was eine Uhr verrät",
+ "buch": "Sherlock Holmes (Arthur Conan Doyle)",
+ "bild": "buecher/sherlock-holmes/bilder/sh07_01_was-eine-uhr-verraet.webp",
+ "szene": "Holmes langweilt sich schrecklich. Kein Fall weit und breit, nur Nebel vor dem Fenster. Ich will ihn auf die Probe stellen und gebe ihm eine alte Uhr. „Wem hat sie gehört?“ Holmes dreht sie hin und her und nimmt die Lupe. „Ihrem älteren Bruder“, sagt er. „H. W. steht darauf, das W wie Watson. Und sie ist fünfzig Jahre alt, also ein Erbstück vom Vater. Der Deckel hat Beulen und Kratzer. Ihr Bruder war also nicht ordentlich. Und innen sind vier Nummern vom Pfandhaus eingeritzt. Er musste die Uhr viermal für Geld abgeben! Also war er oft arm. Doch er holte sie auch immer wieder zurück. Also hatte er dazwischen wieder Geld.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Welche Spur auf der Uhr verrät was?",
+   "tafeln": [
+    {
+     "id": "t1",
+     "name": "Sie ist ein Erbstück der Watsons"
+    },
+    {
+     "id": "t2",
+     "name": "Der Bruder war unordentlich"
+    },
+    {
+     "id": "t3",
+     "name": "Sein Geld kam und ging"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Der Buchstabe W",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Fünfzig Jahre alt",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Beulen im Deckel",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Viele Kratzer",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Vier Nummern vom Pfandhaus",
+     "passt": [
+      {
+       "tafel": "t3",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Immer wieder zurückgeholt",
+     "passt": [
+      {
+       "tafel": "t3",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† W steht für den Namen. Beulen und Kratzer kommen, wenn man nicht achtgibt."
+   ],
+   "notiz": "»Nein, nein: ich rate nie«, sagt Holmes. Raten sei »eine widerwärtige Gewohnheit«. Er sieht sich nur kleine Spuren an, die andere übersehen. Und dann denkt er nach."
+  }
+ ],
+ "aufloesung": "Alles stimmte. Zuerst wurde ich böse, denn mein Bruder war tot, und ich dachte, Holmes hätte heimlich nachgeforscht. „Verzeihung“, sagte er freundlich. „Ich wusste nicht einmal, dass Sie einen Bruder hatten.“ Da klopfte es. Unsere Wirtin, Frau Hudson, meldete Besuch: eine junge Dame.",
+ "belohnung": {
+  "ep": 230,
+  "perlen": 23,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Pfandhaus",
+  "text": "Wer Geld brauchte, konnte eine Uhr oder einen Ring im Pfandhaus abgeben. Dafür bekam er Geld geliehen. Zahlte er es zurück, bekam er sein Stück wieder. Pfandhäuser gibt es noch heute."
+ },
+ "bildLoesung": "buecher/sherlock-holmes/bilder/sh07_01b_besuch.webp"
+}

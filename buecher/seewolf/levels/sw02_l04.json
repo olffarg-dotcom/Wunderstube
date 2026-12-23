@@ -1,0 +1,85 @@
+{
+ "id": "sw02_l04",
+ "kapitel": 2,
+ "kapitelTitel": "Hump, der Kajütsjunge",
+ "level": 4,
+ "titel": "Der Dieb in der Küche",
+ "buch": "Der Seewolf (Jack London)",
+ "bild": "buecher/seewolf/bilder/sw02_04_der-dieb-in-der-kueche.svg",
+ "szene": "Meine eigenen Kleider sind trocken! Der Koch hat sie über Nacht aufgehoben. Ich taste nach meiner Geldbörse. Sie ist noch da. Gestern waren 185 Dollar darin. Jetzt klimpern nur noch ein paar kleine Münzen. „Weißt du etwas davon?“, frage ich den Koch. Seine Augen werden böse. „Nennst du mich einen Dieb? Ich haue dir die Nase ein!“ Er hebt die Fäuste. Ich laufe weg, so schnell es mein Knie erlaubt. Später erzähle ich alles Wolf Larsen. Der lächelt nur. „Lernen Sie, selbst auf Ihr Geld aufzupassen!“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was ist mit dem Geld passiert?",
+   "frage": "Wie viel Geld war in der Börse?",
+   "optionen": [
+    {
+     "text": "185 Dollar",
+     "richtig": true
+    },
+    {
+     "text": "5 Dollar"
+    },
+    {
+     "text": "tausend Dollar"
+    }
+   ],
+   "tipps": [
+    "† Die Zahl steht in der Geschichte. Sie ist wichtig für später."
+   ],
+   "notiz": "»Sieh mal, wie er laufen kann!«, spottet der Koch. Humphrey ärgert sich noch viel später darüber. Wolf Larsen nennt das gestohlene Geld spöttisch »Köchleins Nebeneinnahmen«."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was ist mit dem Geld passiert?",
+   "frage": "Wer hatte die Kleider über Nacht?",
+   "optionen": [
+    {
+     "text": "der Koch",
+     "richtig": true
+    },
+    {
+     "text": "Johnson"
+    },
+    {
+     "text": "Wolf Larsen"
+    }
+   ],
+   "tipps": [
+    "† In seiner Küche war es warm und trocken."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was ist mit dem Geld passiert?",
+   "frage": "Was tut der Kapitän?",
+   "optionen": [
+    {
+     "text": "Er hilft nicht.",
+     "richtig": true
+    },
+    {
+     "text": "Er bestraft den Koch."
+    },
+    {
+     "text": "Er schenkt Humphrey Geld."
+    }
+   ],
+   "tipps": [
+    "† Er findet, das sei nicht seine Sache."
+   ]
+  }
+ ],
+ "aufloesung": "Ich schämte mich. Ich war vor einem Koch davongelaufen! Aber ich hatte noch nie im Leben gekämpft. „Wie viel hat Köchlein Ihnen denn gemopst?“, fragte Wolf Larsen. „Hundertfünfundachtzig Dollar, Käptn.“ Er nickte langsam. Ich hatte das Gefühl, dass er sich die Zahl merkte.",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 12,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Cockney",
+  "text": "Thomas Mugridge ist ein Cockney. So heißen Leute aus dem Osten von London. Man sagt: Ein echter Cockney ist dort geboren, wo man die Glocken der Kirche St. Mary-le-Bow hören kann."
+ },
+ "bildLoesung": "buecher/seewolf/bilder/sw02_04b_larsen-merkt-sich-die-zahl.svg"
+}

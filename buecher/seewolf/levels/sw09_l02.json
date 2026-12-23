@@ -1,0 +1,92 @@
+{
+ "id": "sw09_l02",
+ "kapitel": 9,
+ "kapitelTitel": "Sechshundert Meilen",
+ "level": 2,
+ "titel": "Der Seeanker",
+ "buch": "Der Seewolf (Jack London)",
+ "bild": "buecher/seewolf/bilder/sw09_02_der-seeanker.svg",
+ "szene": "Der Wind dreht und wird zum Sturm. Unser Boot ist für solche Wellen viel zu klein. Wenn uns eine von der Seite trifft, kippen wir um! Da fällt mir ein, was die Jäger erzählt haben. Ich hole das Segel ein. Ich lege es zusammen und binde es fest an Mast und Ruder. Dieses Bündel verknote ich mit einer langen Leine vorn am Boot. Dann werfe ich es über Bord. Es schwimmt tief im Wasser und bremst. Jetzt zieht die Leine den Bug immer genau in den Wind. Die Wellen kommen von vorn.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Baue einen Seeanker.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Das Segel einholen"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Das Segel zusammenlegen"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Es an Mast und Ruder festbinden"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Das Bündel mit einer Leine verknoten"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Das Bündel über Bord werfen"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Der Bug dreht sich in den Wind"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Ohne Leine wäre das Bündel weg. Also erst knoten, dann werfen."
+   ],
+   "notiz": "»Das Meer ist der große Treulose«, sagt Humphrey. »Aber nicht der Wind!«, meint Maud. Nur wenige Millimeter Holz trennen sie von der Tiefe. Trotzdem schreibt er: »doch fürchtete ich mich nicht«."
+  }
+ ],
+ "aufloesung": "Das Boot hielt! Aber der Sturm dauerte Tage. Wir waren nass bis auf die Knochen. Mauds Lippen waren blau, doch sie schöpfte Wasser und klagte nie. Und der Wind trieb uns fort von Japan, immer weiter nach Nordosten. Als endlich die Sonne kam, wussten wir nicht mehr, wo wir waren.",
+ "belohnung": {
+  "ep": 260,
+  "perlen": 26,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Seeanker",
+  "text": "Ein Seeanker berührt den Meeresboden nicht. Er bremst nur im Wasser, wie ein Fallschirm in der Luft. Bis heute haben viele Rettungsinseln einen Seeanker an Bord."
+ },
+ "bildLoesung": "buecher/seewolf/bilder/sw09_02b_endlich-sonne.svg"
+}

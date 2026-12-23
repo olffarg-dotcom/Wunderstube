@@ -1,0 +1,100 @@
+{
+ "id": "sh11_l02",
+ "kapitel": 11,
+ "kapitelTitel": "Jonathan Smalls Geschichte",
+ "level": 2,
+ "titel": "Vier Namen",
+ "buch": "Sherlock Holmes (Arthur Conan Doyle)",
+ "bild": "buecher/sherlock-holmes/bilder/sh11_02_vier-namen.webp",
+ "szene": "„Wir waren vier“, sagt Small. „Mahomet Singh und Abdullah Khan standen mit mir am Tor. Dost Akbar brachte den Kaufmann zu uns. Wir mauerten den Schatz in eine Wand der Festung ein. Dann schworen wir: Keiner nimmt mehr als die anderen! Ich zeichnete vier Pläne, für jeden einen, mit vier Kreuzen darauf. Aber auch ein Fürst hatte aufgepasst. Er hatte den Kaufmann mit den Steinen losgeschickt. Und weil er ihm nicht traute, schickte er einen Spion hinterher. Der meldete, dass der Kaufmann verschwunden war. So hat man uns gefangen.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Wer tat was in jener Nacht und danach?",
+   "tafeln": [
+    {
+     "id": "t1",
+     "name": "Die Männer am Tor"
+    },
+    {
+     "id": "t2",
+     "name": "Die Leute um den Kaufmann"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Jonathan Small",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Mahomet Singh",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Abdullah Khan",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Dost Akbar, der ihn zum Tor brachte",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Der Fürst, der ihn losschickte",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Der Spion, der ihm folgte",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Am Tor standen drei Wächter. Die anderen hatten mit dem Kaufmann und seiner Reise zu tun."
+   ],
+   "notiz": "»Wir vier müssen immer zusammenhandeln«, sagt Small später. Jetzt ist auch klar, was das Zeichen der Vier bedeutet: vier Kreuze für vier Männer, die einander Treue geschworen haben."
+  }
+ ],
+ "aufloesung": "„Lebenslange Haft!“, sagte Small bitter. „Man brachte uns auf eine ferne Insel. Tagsüber gruben wir Gräben, nachts lagen wir in Ketten. Und die ganze Zeit wussten wir: In der Mauer von Agra liegt ein Vermögen und wartet auf uns. Verraten haben wir einander nie.“",
+ "belohnung": {
+  "ep": 290,
+  "perlen": 29,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Sikhs",
+  "text": "Die Sikhs gehören zu einer Religion, die vor etwa 500 Jahren in Nordindien entstand. Viele gläubige Männer tragen einen Turban. Singh ist ein sehr häufiger Name und bedeutet Löwe. Khan und Akbar sind dagegen eher muslimische Namen. Das hat Doyle wohl verwechselt."
+ },
+ "bildLoesung": "buecher/sherlock-holmes/bilder/sh11_02b_die-insel.webp"
+}

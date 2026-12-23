@@ -1,0 +1,107 @@
+{
+ "id": "fr06_l02",
+ "kapitel": 6,
+ "kapitelTitel": "Allein",
+ "level": 2,
+ "titel": "Das Mädchen im Fluss",
+ "buch": "Frankenstein (Mary Shelley)",
+ "bild": "buecher/frankenstein/bilder/fr06_02_das-maedchen-im-fluss.svg",
+ "szene": "Das Geschöpf erzählt. Ich wanderte viele Wochen nach Genf, immer nachts. Einmal schien im Frühling die Sonne so warm, dass ich am Tag weiterging. Ich war fast wieder froh. Da kam ein Mädchen lachend durch den Wald gelaufen. Es spielte Fangen! Am steilen Ufer rutschte es aus und fiel in den reißenden Fluss. Ich dachte nicht nach. Ich sprang hinein! Das eiskalte Wasser riss an mir. Dort! Ihr Arm! Halte durch, kleines Mädchen, gleich haben wir es geschafft!",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Schwimm durch den Fluss und bring das Mädchen ans Ufer.",
+   "breite": 7,
+   "hoehe": 10,
+   "wegpunkte": [
+    {
+     "x": 1,
+     "y": 0,
+     "name": "Steiles Ufer"
+    },
+    {
+     "x": 3,
+     "y": 1,
+     "name": "Umgestürzter Baum†"
+    },
+    {
+     "x": 5,
+     "y": 3,
+     "name": "Schnelles Wasser"
+    },
+    {
+     "x": 6,
+     "y": 5,
+     "name": "Das Mädchen"
+    },
+    {
+     "x": 4,
+     "y": 7,
+     "name": "Ruhige Bucht†"
+    },
+    {
+     "x": 2,
+     "y": 9,
+     "name": "Sicheres Ufer"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 3,
+     "y": 3,
+     "kurz": "F",
+     "name": "Felsen"
+    },
+    {
+     "x": 3,
+     "y": 4,
+     "kurz": "F",
+     "name": "Felsen"
+    },
+    {
+     "x": 4,
+     "y": 4,
+     "kurz": "F",
+     "name": "Felsen"
+    },
+    {
+     "x": 2,
+     "y": 6,
+     "kurz": "S",
+     "name": "Strudel†"
+    },
+    {
+     "x": 1,
+     "y": 6,
+     "kurz": "S",
+     "name": "Strudel†"
+    },
+    {
+     "x": 2,
+     "y": 7,
+     "kurz": "S",
+     "name": "Strudel†"
+    }
+   ],
+   "zuglimitPuffer": 4,
+   "rasterHinweis": "† Lage frei gezeichnet",
+   "tipps": [
+    "† Lass dich rechts um die Felsen treiben. Dann nach links ans Ufer."
+   ],
+   "minZuege": 18,
+   "notiz": "»Dies also war der Lohn für meine Güte!«, sagt das Geschöpf bitter. Es hat ein Leben gerettet. Der Mann hat nur gesehen: Da ist ein Ungeheuer mit einem Kind."
+  }
+ ],
+ "aufloesung": "Mit letzter Kraft zog ich sie ans Ufer. Sie atmete! Da kam ein Mann gerannt. Er riss mir das Kind aus den Armen und lief davon. Ich wollte nur sehen, ob es ihr gut geht. Er drehte sich um und schoss auf mich. Das war mein Dank! Wochenlang lag ich verletzt im Wald.",
+ "belohnung": {
+  "ep": 200,
+  "perlen": 20,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Wenn jemand ins Wasser fällt",
+  "text": "Spring nicht hinterher! Ruf laut um Hilfe, wähle den Notruf 112 und wirf etwas, das schwimmt: einen Ring, einen Ball, einen Kanister. Das Geschöpf ist riesig und stark. Wir sind es nicht."
+ },
+ "bildLoesung": "buecher/frankenstein/bilder/fr06_02b_der-mann-laeuft-davon.svg"
+}
