@@ -1,0 +1,390 @@
+[
+{
+"id": "b1k01",
+"band": 1,
+"nr": 1,
+"titel": "Eine neue Bekanntschaft",
+"teile": [
+"b1k01_01",
+"b1k01_02",
+"b1k01_03",
+"b1k01_04",
+"b1k01_05"
+],
+"zeichen": 15346,
+"bilder": 4
+},
+{
+"id": "b1k02",
+"band": 1,
+"nr": 2,
+"titel": "Die Kunst der Schlußfolgerung",
+"teile": [
+"b1k02_01",
+"b1k02_02",
+"b1k02_03",
+"b1k02_04",
+"b1k02_05"
+],
+"zeichen": 19073,
+"bilder": 5
+},
+{
+"id": "b1k03",
+"band": 1,
+"nr": 3,
+"titel": "Rache",
+"teile": [
+"b1k03_01",
+"b1k03_02",
+"b1k03_03",
+"b1k03_04",
+"b1k03_05"
+],
+"zeichen": 21075,
+"bilder": 10
+},
+{
+"id": "b1k04",
+"band": 1,
+"nr": 4,
+"titel": "Was der Schutzmann sah",
+"teile": [
+"b1k04_01",
+"b1k04_02",
+"b1k04_03",
+"b1k04_04"
+],
+"zeichen": 14145,
+"bilder": 5
+},
+{
+"id": "b1k05",
+"band": 1,
+"nr": 5,
+"titel": "Die Zeitungsanzeige",
+"teile": [
+"b1k05_01",
+"b1k05_02",
+"b1k05_03",
+"b1k05_04"
+],
+"zeichen": 13254,
+"bilder": 6
+},
+{
+"id": "b1k06",
+"band": 1,
+"nr": 6,
+"titel": "Gregsons große Stunde",
+"teile": [
+"b1k06_01",
+"b1k06_02",
+"b1k06_03",
+"b1k06_04",
+"b1k06_05"
+],
+"zeichen": 17376,
+"bilder": 4
+},
+{
+"id": "b1k07",
+"band": 1,
+"nr": 7,
+"titel": "Zwei Pillen",
+"teile": [
+"b1k07_01",
+"b1k07_02",
+"b1k07_03",
+"b1k07_04",
+"b1k07_05"
+],
+"zeichen": 17904,
+"bilder": 6
+},
+{
+"id": "b1k08",
+"band": 1,
+"nr": 8,
+"titel": "In der großen Wüste",
+"teile": [
+"b1k08_01",
+"b1k08_02",
+"b1k08_03",
+"b1k08_04",
+"b1k08_05"
+],
+"zeichen": 19441,
+"bilder": 2
+},
+{
+"id": "b1k09",
+"band": 1,
+"nr": 9,
+"titel": "Die Blume von Utah",
+"teile": [
+"b1k09_01",
+"b1k09_02",
+"b1k09_03",
+"b1k09_04"
+],
+"zeichen": 15812,
+"bilder": 2
+},
+{
+"id": "b1k10",
+"band": 1,
+"nr": 10,
+"titel": "Der Prophet kommt zu Besuch",
+"teile": [
+"b1k10_01",
+"b1k10_02",
+"b1k10_03"
+],
+"zeichen": 10940,
+"bilder": 0
+},
+{
+"id": "b1k11",
+"band": 1,
+"nr": 11,
+"titel": "Die Flucht",
+"teile": [
+"b1k11_01",
+"b1k11_02",
+"b1k11_03",
+"b1k11_04",
+"b1k11_05"
+],
+"zeichen": 19611,
+"bilder": 4
+},
+{
+"id": "b1k12",
+"band": 1,
+"nr": 12,
+"titel": "Die Würgengel",
+"teile": [
+"b1k12_01",
+"b1k12_02",
+"b1k12_03",
+"b1k12_04",
+"b1k12_05"
+],
+"zeichen": 19819,
+"bilder": 3
+},
+{
+"id": "b1k13",
+"band": 1,
+"nr": 13,
+"titel": "Doktor Watsons letzter Bericht",
+"teile": [
+"b1k13_01",
+"b1k13_02",
+"b1k13_03",
+"b1k13_04",
+"b1k13_05",
+"b1k13_06",
+"b1k13_07",
+"b1k13_08",
+"b1k13_09"
+],
+"zeichen": 36243,
+"bilder": 4
+},
+{
+"id": "b1k14",
+"band": 1,
+"nr": 14,
+"titel": "Beobachtung und Schlußfolgerung",
+"teile": [
+"b1k14_01",
+"b1k14_02",
+"b1k14_03",
+"b1k14_04"
+],
+"zeichen": 15403,
+"bilder": 3
+},
+{
+"id": "b1k15",
+"band": 1,
+"nr": 15,
+"titel": "Ein rätselhafter Fall",
+"teile": [
+"b1k15_01",
+"b1k15_02",
+"b1k15_03"
+],
+"zeichen": 11258,
+"bilder": 2
+},
+{
+"id": "b1k16",
+"band": 1,
+"nr": 16,
+"titel": "Wohin geht die Fahrt?",
+"teile": [
+"b1k16_01",
+"b1k16_02",
+"b1k16_03"
+],
+"zeichen": 10506,
+"bilder": 4
+},
+{
+"id": "b1k17",
+"band": 1,
+"nr": 17,
+"titel": "Die Erzählung des kahlköpfigen Herrn",
+"teile": [
+"b1k17_01",
+"b1k17_02",
+"b1k17_03",
+"b1k17_04",
+"b1k17_05",
+"b1k17_06"
+],
+"zeichen": 22263,
+"bilder": 3
+},
+{
+"id": "b1k18",
+"band": 1,
+"nr": 18,
+"titel": "Das Trauerspiel in Pondicherry-Lodge",
+"teile": [
+"b1k18_01",
+"b1k18_02",
+"b1k18_03",
+"b1k18_04"
+],
+"zeichen": 15182,
+"bilder": 5
+},
+{
+"id": "b1k19",
+"band": 1,
+"nr": 19,
+"titel": "Sherlock Holmes hält einen Vortrag",
+"teile": [
+"b1k19_01",
+"b1k19_02",
+"b1k19_03",
+"b1k19_04",
+"b1k19_05"
+],
+"zeichen": 18812,
+"bilder": 4
+},
+{
+"id": "b1k20",
+"band": 1,
+"nr": 20,
+"titel": "Toby auf der Fährte",
+"teile": [
+"b1k20_01",
+"b1k20_02",
+"b1k20_03",
+"b1k20_04",
+"b1k20_05",
+"b1k20_06"
+],
+"zeichen": 24523,
+"bilder": 5
+},
+{
+"id": "b1k21",
+"band": 1,
+"nr": 21,
+"titel": "Das Freikorps aus der Bakerstraße",
+"teile": [
+"b1k21_01",
+"b1k21_02",
+"b1k21_03",
+"b1k21_04",
+"b1k21_05"
+],
+"zeichen": 19868,
+"bilder": 4
+},
+{
+"id": "b1k22",
+"band": 1,
+"nr": 22,
+"titel": "Unwillkommener Stillstand",
+"teile": [
+"b1k22_01",
+"b1k22_02",
+"b1k22_03",
+"b1k22_04",
+"b1k22_05"
+],
+"zeichen": 19876,
+"bilder": 3
+},
+{
+"id": "b1k23",
+"band": 1,
+"nr": 23,
+"titel": "Das Ende des Insulaners",
+"teile": [
+"b1k23_01",
+"b1k23_02",
+"b1k23_03",
+"b1k23_04",
+"b1k23_05"
+],
+"zeichen": 17667,
+"bilder": 4
+},
+{
+"id": "b1k24",
+"band": 1,
+"nr": 24,
+"titel": "Der große Agra-Schatz",
+"teile": [
+"b1k24_01",
+"b1k24_02",
+"b1k24_03"
+],
+"zeichen": 12868,
+"bilder": 2
+},
+{
+"id": "b1k25",
+"band": 1,
+"nr": 25,
+"titel": "Jonathan Smalls seltsame Geschichte",
+"teile": [
+"b1k25_01",
+"b1k25_02",
+"b1k25_03",
+"b1k25_04",
+"b1k25_05",
+"b1k25_06",
+"b1k25_07",
+"b1k25_08",
+"b1k25_09",
+"b1k25_10",
+"b1k25_11",
+"b1k25_12",
+"b1k25_13",
+"b1k25_14"
+],
+"zeichen": 53112,
+"bilder": 8
+},
+{
+"id": "b1k26",
+"band": 1,
+"nr": 26,
+"titel": "Der Lohn",
+"teile": [
+"b1k26_01"
+],
+"zeichen": 2550,
+"bilder": 2
+}
+]

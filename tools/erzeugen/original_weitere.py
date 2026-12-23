@@ -95,9 +95,10 @@ def anker_setzen(absaetze, levels):
     return {(absaetze[q][0], absaetze[q][1]): bilder[i][1] for i, q in enumerate(pos)}
 
 
-def schreiben(buch_id, kapitel, anker, quelle_hinweis, feste_teile=False, schluss_min=0):
+def schreiben(buch_id, kapitel, anker, quelle_hinweis, feste_teile=False, schluss_min=0, sprech=lambda t: t):
     """feste_teile: Bildanker beginnen keinen neuen Teil (Teilgrenzen und damit die Aufnahmen bleiben, wenn Bilder erst
     nach der Vertonung kommen); der Bildwechsel steht dann als Zeichenposition in „bilder“ und js/hoerbuch.js blättert mit.
+    sprech: Änderungen nur für den Sprechtext (z. B. „Nro.“ → „Nummer“); der angezeigte Text bleibt.
     schluss_min: Ein letzter Absatz unter dieser Länge (z. B. eine Unterschrift) bleibt beim vorigen Teil, auch über MAX hinaus."""
     odir = os.path.join(APP, 'buecher', buch_id, 'original'); os.makedirs(odir, exist_ok=True)
     for f in glob.glob(os.path.join(odir, 'b*k*.js')): os.remove(f)
@@ -116,7 +117,7 @@ def schreiben(buch_id, kapitel, anker, quelle_hinweis, feste_teile=False, schlus
         def abschliessen():
             if puffer:
                 tid = f'{k["id"]}_{len(teile) + 1:02d}'
-                teile.append({'id': tid, 'bild': start_bild, 'text': '\n'.join(puffer)}); texte[tid] = sprechfassung(puffer)
+                teile.append({'id': tid, 'bild': start_bild, 'text': '\n'.join(puffer)}); texte[tid] = sprech(sprechfassung(puffer))
                 if wechsel: teile[-1]['bilder'] = wechsel
         for idx, absatz in enumerate(k['absaetze']):
             if idx in an and idx > 0 and not feste_teile:
@@ -487,6 +488,47 @@ def blindsicht():
     print(f'Original blindsicht: {len(index)} Kapitel, {len(texte)} Teile, {len(anker)} Bildanker')
 
 
+def kapitel_lesen(datei, anzahl):
+    """„## N. Titel †“ → Kapitel; † = eigener Titel, wird nicht vorgelesen."""
+    text = open(datei, encoding='utf-8').read()
+    koepfe = re.findall(r'\n## \d+\. ([^\n]+)\n', text)
+    kapitel = [{'nr': i, 'titel': t.removesuffix(' †'), 'kopf': f'Kapitel {i}.' + ('' if t.endswith('†') else f' {t}{"" if t[-1] in "?!" else "."}'),
+                'absaetze': [z.strip() for z in a.split('\n') if absatz_ok(z.strip())]}
+               for i, (t, a) in enumerate(zip(koepfe, re.split(r'\n## [^\n]+\n', text)[1:]), 1)]
+    assert len(kapitel) == anzahl
+    return kapitel
+
+
+def nummern_sprechen(t):
+    return re.sub(r'\b(?:Nro|No|Nr)\. ?(?=\d)', 'Nummer ', t).replace('97 163', '97163').replace('u. drgl.', 'und dergleichen.').replace('z. B.', 'zum Beispiel')
+
+
+def sherlock_holmes():
+    """Margarethe Jacobi (Lutz, Stuttgart); Kapitel 1–13 Späte Rache, 14–26 Das Zeichen der Vier (quelle/werkzeuge/berichtigen.py)."""
+    pfad = os.path.join(QUELLE, 'sherlock-holmes', 'quelle', 'sherlock-holmes-jacobi-berichtigt.md')
+    if not os.path.exists(pfad): return
+    kapitel = kapitel_lesen(pfad, 26)
+    for i, titel in ((0, 'Erster Fall: Späte Rache'), (13, 'Zweiter Fall: Das Zeichen der Vier')): kapitel[i]['kopf'] = f'{titel}. ' + kapitel[i]['kopf']
+    kapitel[0]['vorab'] = ('Hinweis: Dieses Hörbuch folgt der alten deutschen Übersetzung von Margarethe Jacobi. Die beiden Romane von Arthur Conan Doyle '
+                           'erschienen 1887 und 1890. Sie sprechen abfällig über Menschen aus Indien, von den Andamanen und über die Ureinwohner '
+                           'Amerikas. Sherlock Holmes nimmt darin Kokain, das damals noch erlaubt war. Es macht süchtig und ist gefährlich. '
+                           'So dachten und lebten damals viele. Diese Sicht teilen wir nicht.')
+    anker = anker_setzen([(ki, a, t) for ki, k in enumerate(kapitel) for a, t in enumerate(k['absaetze'])], sorted(levels('sherlock-holmes'), key=lambda l: l['id']))
+    schreiben('sherlock-holmes', kapitel, anker, 'Übersetzung Margarethe Jacobi (Lutz, Stuttgart), Lesefehler berichtigt, sonst', feste_teile=True, schluss_min=60, sprech=nummern_sprechen)
+
+
+def seewolf():
+    """Erwin Magnus († 1947); Kapiteltitel † (quelle/werkzeuge/berichtigen.py), nicht vorgelesen."""
+    pfad = os.path.join(QUELLE, 'seewolf', 'quelle', 'der-seewolf-berichtigt.md')
+    if not os.path.exists(pfad): return
+    kapitel = kapitel_lesen(pfad, 39)
+    kapitel[0]['vorab'] = ('Hinweis: Dieses Hörbuch folgt der deutschen Übersetzung von Erwin Magnus. Der Roman von Jack London erschien 1904. Er erzählt '
+                           'von roher Gewalt an Bord und von der Jagd auf Robben, und er spricht zuweilen abfällig über Frauen und über Menschen aus '
+                           'anderen Ländern. So dachten damals viele. Diese Sicht teilen wir nicht.')
+    anker = anker_setzen([(ki, a, t) for ki, k in enumerate(kapitel) for a, t in enumerate(k['absaetze'])], sorted(levels('seewolf'), key=lambda l: l['id']))
+    schreiben('seewolf', kapitel, anker, 'Übersetzung Erwin Magnus, Lesefehler berichtigt, sonst', feste_teile=True, schluss_min=60, sprech=nummern_sprechen)
+
+
 ziel = sys.argv[2:] or ['poe', 'schatzinsel', 'silbersee', 'zeitmaschine']
 if 'poe' in ziel: poe()
 if 'schatzinsel' in ziel: schatzinsel()
@@ -499,3 +541,5 @@ if 'jane-eyre' in ziel: jane_eyre()
 if 'stolz-und-vorurteil' in ziel: stolz_und_vorurteil()
 if 'auf-zwei-planeten' in ziel: auf_zwei_planeten()
 if 'blindsicht' in ziel: blindsicht()
+if 'sherlock-holmes' in ziel: sherlock_holmes()
+if 'seewolf' in ziel: seewolf()
