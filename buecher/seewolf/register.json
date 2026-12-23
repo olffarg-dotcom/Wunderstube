@@ -5,7 +5,10 @@
   "suche": [
    "Ich heiße Humphrey van Weyden"
   ],
-  "text": "Er erzählt die Geschichte. Er schreibt über Bücher und hat noch nie hart gearbeitet."
+  "text": "Er erzählt die Geschichte. Er schreibt über Bücher und hat noch nie hart gearbeitet.",
+  "sucheOriginal": [
+   "Humphrey van Weyden"
+  ]
  },
  {
   "name": "Die Martinez",
@@ -13,7 +16,10 @@
   "suche": [
    "Fähre Martinez"
   ],
-  "text": "Eine Dampffähre in der Bucht von San Francisco."
+  "text": "Eine Dampffähre in der Bucht von San Francisco.",
+  "sucheOriginal": [
+   "›Martinez‹"
+  ]
  },
  {
   "name": "Johnson",
@@ -29,7 +35,10 @@
   "suche": [
    "Er heißt Thomas Mugridge"
   ],
-  "text": "Der Koch auf dem Schiff. Er lächelt sehr viel."
+  "text": "Der Koch auf dem Schiff. Er lächelt sehr viel.",
+  "sucheOriginal": [
+   "»Mugridge, Herr«"
+  ]
  },
  {
   "name": "Wolf Larsen",
@@ -37,7 +46,10 @@
   "suche": [
    "Das muss der Kapitän sein: Wolf Larsen"
   ],
-  "text": "Der Kapitän. Er ist unglaublich stark."
+  "text": "Der Kapitän. Er ist unglaublich stark.",
+  "sucheOriginal": [
+   "Käptn Wolf Larsen"
+  ]
  },
  {
   "name": "George Leach",
@@ -45,7 +57,10 @@
   "suche": [
    "Mein Kajütsjunge Leach"
   ],
-  "text": "Der bisherige Kajütsjunge. Er soll jetzt Matrose werden."
+  "text": "Der bisherige Kajütsjunge. Er soll jetzt Matrose werden.",
+  "sucheOriginal": [
+   "George Leach"
+  ]
  },
  {
   "name": "Henderson",
@@ -53,7 +68,10 @@
   "suche": [
    "Der Jäger Henderson"
   ],
-  "text": "Einer der Robbenjäger."
+  "text": "Einer der Robbenjäger.",
+  "sucheOriginal": [
+   "namens Henderson"
+  ]
  },
  {
   "name": "Die Ghost",
@@ -61,7 +79,10 @@
   "suche": [
    "Die Ghost ist der schnellste Schoner"
   ],
-  "text": "Das Schiff von Wolf Larsen, ein schneller Segelschoner. Ghost heißt Gespenst."
+  "text": "Das Schiff von Wolf Larsen, ein schneller Segelschoner. Ghost heißt Gespenst.",
+  "sucheOriginal": [
+   "›Ghost‹"
+  ]
  },
  {
   "name": "Louis",
@@ -69,7 +90,10 @@
   "suche": [
    "Der dicke Louis"
   ],
-  "text": "Ein erfahrener Matrose. Er warnt Humphrey."
+  "text": "Ein erfahrener Matrose. Er warnt Humphrey.",
+  "sucheOriginal": [
+   "Louis"
+  ]
  },
  {
   "name": "Harrison",
@@ -77,7 +101,10 @@
   "suche": [
    "Harrison ist ein Bauernjunge"
   ],
-  "text": "Ein junger Matrose auf seiner ersten Reise."
+  "text": "Ein junger Matrose auf seiner ersten Reise.",
+  "sucheOriginal": [
+   "namens Harrison"
+  ]
  },
  {
   "name": "Johansen",
@@ -85,7 +112,10 @@
   "suche": [
    "befiehlt Johansen"
   ],
-  "text": "Er war Matrose und ist jetzt Steuermann."
+  "text": "Er war Matrose und ist jetzt Steuermann.",
+  "sucheOriginal": [
+   "Johansen"
+  ]
  },
  {
   "name": "Tod Larsen",
@@ -93,7 +123,10 @@
   "suche": [
    "Man nennt ihn Tod Larsen"
   ],
-  "text": "Der Bruder von Wolf Larsen."
+  "text": "Der Bruder von Wolf Larsen.",
+  "sucheOriginal": [
+   "ihn Tod Larsen"
+  ]
  },
  {
   "name": "Die Macedonia",
@@ -101,7 +134,10 @@
   "suche": [
    "dem Dampfer Macedonia"
   ],
-  "text": "Der Dampfer von Tod Larsen."
+  "text": "Der Dampfer von Tod Larsen.",
+  "sucheOriginal": [
+   "›Macedonia‹"
+  ]
  },
  {
   "name": "Oofty-Oofty",
@@ -109,7 +145,10 @@
   "suche": [
    "Der Seemann Oofty-Oofty"
   ],
-  "text": "Ein ausgezeichneter Seemann aus der Südsee."
+  "text": "Ein ausgezeichneter Seemann aus der Südsee.",
+  "sucheOriginal": [
+   "Oofty-Oofty"
+  ]
  },
  {
   "name": "Kelly",
@@ -117,7 +156,10 @@
   "suche": [
    "Harrison und Kelly"
   ],
-  "text": "Ein Matrose auf der Ghost."
+  "text": "Ein Matrose auf der Ghost.",
+  "sucheOriginal": [
+   "Kelly"
+  ]
  },
  {
   "name": "Yokohama",
@@ -125,7 +167,10 @@
   "suche": [
    "bis Yokohama"
   ],
-  "text": "Eine Hafenstadt in Japan."
+  "text": "Eine Hafenstadt in Japan.",
+  "sucheOriginal": [
+   "Yokohama"
+  ]
  },
  {
   "name": "Smoke",
@@ -133,7 +178,10 @@
   "suche": [
    "sagt Smoke"
   ],
-  "text": "Einer der Robbenjäger."
+  "text": "Einer der Robbenjäger.",
+  "sucheOriginal": [
+   "Smoke"
+  ]
  },
  {
   "name": "Maud Brewster",
@@ -141,7 +189,10 @@
   "suche": [
    "Sie sind Maud Brewster"
   ],
-  "text": "Eine Dichterin. Ihr Dampfer ist gesunken, und sie trieb vier Tage im Rettungsboot."
+  "text": "Eine Dichterin. Ihr Dampfer ist gesunken, und sie trieb vier Tage im Rettungsboot.",
+  "sucheOriginal": [
+   "Maud Brewster"
+  ]
  },
  {
   "name": "Die Mühsalinsel",
@@ -149,6 +200,9 @@
   "suche": [
    "taufen ihre Insel Mühsalinsel"
   ],
-  "text": "Eine einsame Insel im kalten Norden voller Robben."
+  "text": "Eine einsame Insel im kalten Norden voller Robben.",
+  "sucheOriginal": [
+   "Mühsalinsel"
+  ]
  }
 ]

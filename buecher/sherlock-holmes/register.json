@@ -5,7 +5,10 @@
   "suche": [
    "Ich heiße Watson"
   ],
-  "text": "Arzt und Erzähler der Geschichte. Er war im Krieg in Afghanistan und wurde verwundet."
+  "text": "Arzt und Erzähler der Geschichte. Er war im Krieg in Afghanistan und wurde verwundet.",
+  "sucheOriginal": [
+   "Doktor Watson"
+  ]
  },
  {
   "name": "Sherlock Holmes",
@@ -29,7 +32,10 @@
   "suche": [
    "Die Zimmer in der Bakerstraße 221b"
   ],
-  "text": "Hier wohnen Holmes und Watson zusammen."
+  "text": "Hier wohnen Holmes und Watson zusammen.",
+  "sucheOriginal": [
+   "Quartiers in der Bakerstraße"
+  ]
  },
  {
   "name": "Lestrade",
@@ -53,7 +59,10 @@
   "suche": [
    "Vor dem leeren Haus Nummer 3"
   ],
-  "text": "Haus Nummer 3 in Lauriston Gardens, nahe der Brixtonstraße. Es steht zum Vermieten."
+  "text": "Haus Nummer 3 in Lauriston Gardens, nahe der Brixtonstraße. Es steht zum Vermieten.",
+  "sucheOriginal": [
+   "Brixtonstraße Nummer 3"
+  ]
  },
  {
   "name": "Enoch Drebber",
@@ -85,7 +94,10 @@
   "suche": [
    "humpelt eine alte Frau herein"
   ],
-  "text": "Sie nennt sich Frau Sawyer und will den Ring abholen."
+  "text": "Sie nennt sich Frau Sawyer und will den Ring abholen.",
+  "sucheOriginal": [
+   "altes Mütterchen"
+  ]
  },
  {
   "name": "Wiggins",
@@ -101,7 +113,10 @@
   "suche": [
    "ihr Sohn Arthur"
   ],
-  "text": "Der Sohn der Wirtin, bei der Drebber gewohnt hat."
+  "text": "Der Sohn der Wirtin, bei der Drebber gewohnt hat.",
+  "sucheOriginal": [
+   "Charpentier"
+  ]
  },
  {
   "name": "John Ferrier",
@@ -109,7 +124,10 @@
   "suche": [
    "Er heißt John Ferrier"
   ],
-  "text": "Er irrt durch eine Wüste in Amerika und trägt ein kleines Mädchen."
+  "text": "Er irrt durch eine Wüste in Amerika und trägt ein kleines Mädchen.",
+  "sucheOriginal": [
+   "John Ferrier"
+  ]
  },
  {
   "name": "Lucy",
@@ -117,7 +135,10 @@
   "suche": [
    "Lucy ist eine junge Frau"
   ],
-  "text": "John Ferriers Tochter. Niemand reitet so gut wie sie."
+  "text": "John Ferriers Tochter. Niemand reitet so gut wie sie.",
+  "sucheOriginal": [
+   "Lucy Ferrier wuchs"
+  ]
  },
  {
   "name": "Die Stadt am Salzsee",
@@ -125,7 +146,10 @@
   "suche": [
    "große Farm am Salzsee"
   ],
-  "text": "Die Stadt der Mormonen in Amerika. Heute heißt sie Salt Lake City."
+  "text": "Die Stadt der Mormonen in Amerika. Heute heißt sie Salt Lake City.",
+  "sucheOriginal": [
+   "Stadt am Salzsee"
+  ]
  },
  {
   "name": "Jefferson Hope",
@@ -133,7 +157,10 @@
   "suche": [
    "Lucy darf Jefferson"
   ],
-  "text": "Ein Jäger. Er und Lucy haben sich gern."
+  "text": "Ein Jäger. Er und Lucy haben sich gern.",
+  "sucheOriginal": [
+   "Jefferson Hope aus St. Louis"
+  ]
  },
  {
   "name": "Mary Morstan",
@@ -141,7 +168,10 @@
   "suche": [
    "Sie heißt Mary Morstan"
   ],
-  "text": "Sie sucht Hilfe bei Holmes. Ihr Vater war Offizier in Indien und ist verschwunden."
+  "text": "Sie sucht Hilfe bei Holmes. Ihr Vater war Offizier in Indien und ist verschwunden.",
+  "sucheOriginal": [
+   "Mary Morstan"
+  ]
  },
  {
   "name": "Die vier Namen",
@@ -149,7 +179,10 @@
   "suche": [
    "Das Zeichen der Vier. Jonathan Small"
   ],
-  "text": "Jonathan Small, Mahomet Singh, Abdullah Khan und Dost Akbar. Die Namen stehen auf dem alten Plan."
+  "text": "Jonathan Small, Mahomet Singh, Abdullah Khan und Dost Akbar. Die Namen stehen auf dem alten Plan.",
+  "sucheOriginal": [
+   "Jonathan Small, Mahomet Singh"
+  ]
  },
  {
   "name": "Thaddäus Scholto",
@@ -157,7 +190,10 @@
   "suche": [
    "Ich bin Thaddäus Scholto"
   ],
-  "text": "Ein kleiner, nervöser Mann mit Glatze. Sein Vater kannte Marys Vater aus Indien."
+  "text": "Ein kleiner, nervöser Mann mit Glatze. Sein Vater kannte Marys Vater aus Indien.",
+  "sucheOriginal": [
+   "Thaddäus Scholto"
+  ]
  },
  {
   "name": "Bartholomäus Scholto",
@@ -206,7 +242,10 @@
   "suche": [
    "beim alten Sherman"
   ],
-  "text": "Er hat ein Haus voller Tiere."
+  "text": "Er hat ein Haus voller Tiere.",
+  "sucheOriginal": [
+   "alten Sherman"
+  ]
  },
  {
   "name": "Frau Smith",
@@ -223,7 +262,10 @@
    "Es heißt Aurora",
    "heißt Aurora"
   ],
-  "text": "Ein schnelles schwarzes Dampfboot mit zwei roten Streifen."
+  "text": "Ein schnelles schwarzes Dampfboot mit zwei roten Streifen.",
+  "sucheOriginal": [
+   "›Aurora‹"
+  ]
  },
  {
   "name": "Die Themse",
@@ -231,7 +273,10 @@
   "suche": [
    "dort ist der Fluss!"
   ],
-  "text": "Der große Fluss, der durch London fließt."
+  "text": "Der große Fluss, der durch London fließt.",
+  "sucheOriginal": [
+   "Wasser der Themse"
+  ]
  },
  {
   "name": "Jonathan Small",
@@ -239,7 +284,10 @@
   "suche": [
    "Jetzt sehe ich den Mann mit dem Holzbein"
   ],
-  "text": "Der Mann mit dem Holzbein. Sein Name steht auf dem alten Plan."
+  "text": "Der Mann mit dem Holzbein. Sein Name steht auf dem alten Plan.",
+  "sucheOriginal": [
+   "Jonathan Small heißt"
+  ]
  },
  {
   "name": "Festung von Agra",
@@ -255,6 +303,9 @@
   "suche": [
    "Er hieß Tonga"
   ],
-  "text": "Ein junger Mann von den Andamanen-Inseln und ein treuer Freund."
+  "text": "Ein junger Mann von den Andamanen-Inseln und ein treuer Freund.",
+  "sucheOriginal": [
+   "Tonga, – so hieß er"
+  ]
  }
 ]
