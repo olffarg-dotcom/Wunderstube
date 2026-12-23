@@ -1,0 +1,46 @@
+{
+ "id": "sw11_l05",
+ "kapitel": 11,
+ "kapitelTitel": "Mit eigenen Händen",
+ "level": 5,
+ "titel": "Ein Stückchen Hefe",
+ "buch": "Der Seewolf (Jack London)",
+ "bild": "buecher/seewolf/bilder/sw11_05_ein-stueckchen-hefe.svg",
+ "szene": "Rumms! Der große Mast steht wieder in seinem Loch. Wir jubeln. Da riecht es verbrannt! Dichter Rauch quillt aus dem Raum, in dem Wolf Larsen liegt. Ich taste mich hinein. Mit seiner gesunden Hand hat er sein eigenes Bett angezündet. Ich lösche das Feuer. „Sie sehen, ich bin immer noch ein Stückchen Hefe“, schreibt er auf ein Papier. Sprechen kann er nicht mehr. Nach ein paar Tagen kann er auch nicht mehr schreiben. Wir machen ein Zeichen aus: Einmal die Hand drücken heißt Ja, zweimal heißt Nein.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "abfolge",
+   "aufgabe": "Wolf Larsen antwortet mit der Hand. Merke dir, was er drückt, und gib es weiter.",
+   "bewegungen": [
+    "Einmal",
+    "Zweimal",
+    "Einmal",
+    "Einmal",
+    "Zweimal"
+   ],
+   "runden": [
+    3,
+    4,
+    5
+   ],
+   "anzeigeMs": 1600,
+   "tipps": [
+    "† Sprich leise mit: ja, nein, ja, ja, nein."
+   ],
+   "wort": "Zeichen",
+   "notiz": "»Ich habe nie so klar gedacht«, schreibt er, obwohl sein Körper ihm kaum noch gehorcht. Maud pflegt ihn trotz allem. Humphrey denkt: Sein Geist flattert noch in einem Grab, das einmal der stärkste Körper war."
+  }
+ ],
+ "aufloesung": "„Glauben Sie jetzt an eine unsterbliche Seele?“, rief ihm Maud ins Ohr. Langsam schrieb seine Hand noch einmal Buchstaben: Q, u, a, t, s, c, h. Quatsch! Das war sein letztes Wort. Er blieb sich treu bis zum Schluss. Danach bewegten sich nur noch seine Lippen ganz leicht. Er wollte Brühe.",
+ "belohnung": {
+  "ep": 300,
+  "perlen": 30,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Reden ohne Stimme",
+  "text": "Manche Menschen können nach einer Krankheit nicht mehr sprechen und sich kaum bewegen. Ihr Verstand ist aber völlig klar. Heute helfen Computer, die sich mit den Augen steuern lassen."
+ },
+ "bildLoesung": "buecher/seewolf/bilder/sw11_05b_der-mast-steht.svg"
+}

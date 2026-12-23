@@ -1,0 +1,107 @@
+{
+ "id": "sw05_l05",
+ "kapitel": 5,
+ "kapitelTitel": "Die Nacht im Vorschiff",
+ "level": 5,
+ "titel": "Wasser von der Insel",
+ "buch": "Der Seewolf (Jack London)",
+ "bild": "buecher/seewolf/bilder/sw05_05_wasser-von-der-insel.svg",
+ "szene": "Vor einer kleinen japanischen Insel werfen wir Anker. Wir brauchen frisches Trinkwasser. Boote fahren zwischen Strand und Schiff hin und her, mit leeren Fässern hin und mit vollen zurück. Hier könnte man fliehen! Hinter dem Vorgebirge liegen Dörfer. Aber Wolf Larsen steht selbst am Strand und lässt Leach und Johnson nicht aus den Augen. Harrison und Kelly wagen es trotzdem. Plötzlich rudern sie nach links, auf das Vorgebirge zu. Ich halte den Atem an. Werden sie es schaffen? Zwei Jäger an Deck greifen schon nach ihren Gewehren.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Rudere mit Harrison und Kelly vom Schiff um das Vorgebirge herum in Richtung Dorf.",
+   "breite": 7,
+   "hoehe": 10,
+   "wegpunkte": [
+    {
+     "x": 6,
+     "y": 0,
+     "name": "Schiff"
+    },
+    {
+     "x": 4,
+     "y": 1,
+     "name": "Leeres Fass†"
+    },
+    {
+     "x": 4,
+     "y": 3,
+     "name": "Boje†"
+    },
+    {
+     "x": 1,
+     "y": 4,
+     "name": "Vorgebirge"
+    },
+    {
+     "x": 1,
+     "y": 6,
+     "name": "Stilles Wasser†"
+    },
+    {
+     "x": 3,
+     "y": 9,
+     "name": "Dorf"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 5,
+     "y": 4,
+     "kurz": "B",
+     "name": "Brandung am Strand"
+    },
+    {
+     "x": 5,
+     "y": 5,
+     "kurz": "B",
+     "name": "Brandung am Strand"
+    },
+    {
+     "x": 4,
+     "y": 5,
+     "kurz": "B",
+     "name": "Brandung am Strand"
+    },
+    {
+     "x": 3,
+     "y": 7,
+     "kurz": "F",
+     "name": "Felsen†"
+    },
+    {
+     "x": 4,
+     "y": 7,
+     "kurz": "F",
+     "name": "Felsen†"
+    },
+    {
+     "x": 4,
+     "y": 8,
+     "kurz": "F",
+     "name": "Felsen†"
+    }
+   ],
+   "zuglimitPuffer": 4,
+   "rasterHinweis": "† Lage frei gezeichnet",
+   "tipps": [
+    "† Halte dich weit links, sonst kommst du in die Brandung."
+   ],
+   "minZuege": 16,
+   "notiz": "Leach bittet Humphrey, in San Francisco seinen Vater zu besuchen. Humphrey macht ihm Mut: »Wir werden alle nach San Francisco zurückkehren, Leach«. Doch der antwortet: »Ich möchte es gern glauben«."
+  }
+ ],
+ "aufloesung": "Sie schafften es nicht. Die Jäger zielten auf die Ruder und trafen eins nach dem anderen. Bald hielten die beiden nur noch Stümpfe in den Händen. Das Boot trieb hilflos, bis man es zurückholte. Am Abend fuhren wir weiter. „Ich komme nicht mehr heim“, sagte Leach leise zu mir. Ich drückte ihm die Hand.",
+ "belohnung": {
+  "ep": 180,
+  "perlen": 18,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Süßwasser auf See",
+  "text": "Mitten im Meer kann man verdursten. Salzwasser macht nur noch durstiger, weil der Körper das Salz mit noch mehr Wasser wieder loswerden muss. Darum war jedes Fass Trinkwasser ein Schatz."
+ },
+ "bildLoesung": "buecher/seewolf/bilder/sw05_05b_zerbrochene-ruder.svg"
+}

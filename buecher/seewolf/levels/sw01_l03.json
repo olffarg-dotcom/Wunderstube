@@ -1,0 +1,85 @@
+{
+ "id": "sw01_l03",
+ "kapitel": 1,
+ "kapitelTitel": "Mann im Nebel",
+ "level": 3,
+ "titel": "Ein Blick entscheidet",
+ "buch": "Der Seewolf (Jack London)",
+ "bild": "buecher/seewolf/bilder/sw01_03_ein-blick-entscheidet.svg",
+ "szene": "Ich weiß nicht, wie lange ich schon treibe. Meine Hände sind starr. Da schiebt sich ein Schiff aus dem Nebel, mit drei dreieckigen Segeln vorn. Es rauscht so nah vorbei, dass mich eine Welle überspült. Ich will rufen, aber ich habe keine Stimme mehr. Am Heck stehen zwei Männer. Der eine steuert. Der andere tut gar nichts, er raucht nur eine Zigarre. Langsam dreht er den Kopf und schaut über das Wasser. Sieht er mich? Seine Augen treffen meine. Da springt er ans Ruder und reißt es herum!",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was geschieht im Nebel?",
+   "frage": "Warum ruft Humphrey nicht?",
+   "optionen": [
+    {
+     "text": "Er hat keine Stimme mehr.",
+     "richtig": true
+    },
+    {
+     "text": "Er schläft."
+    },
+    {
+     "text": "Er will nicht stören."
+    }
+   ],
+   "tipps": [
+    "† Er versucht es ja."
+   ],
+   "notiz": "»Für mich aber bedeutete dieser Blick Leben oder Tod«, erzählt Humphrey. Der Mann mit der Zigarre schaut zuerst ganz gleichgültig. Fast hätte er ihn übersehen, denn er war in Gedanken."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was geschieht im Nebel?",
+   "frage": "Was macht der Mann am Heck, der nicht steuert?",
+   "optionen": [
+    {
+     "text": "Er raucht eine Zigarre.",
+     "richtig": true
+    },
+    {
+     "text": "Er angelt."
+    },
+    {
+     "text": "Er schläft."
+    }
+   ],
+   "tipps": [
+    "† Aus seinem Mund kommt Rauch."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was geschieht im Nebel?",
+   "frage": "Wie findet er Humphrey?",
+   "optionen": [
+    {
+     "text": "Er sieht ihn zufällig.",
+     "richtig": true
+    },
+    {
+     "text": "Er hört ihn rufen."
+    },
+    {
+     "text": "Ein Hund bellt."
+    }
+   ],
+   "tipps": [
+    "† Es war nur ein kurzer Blick."
+   ]
+  }
+ ],
+ "aufloesung": "Das Schiff verschwand im Nebel. War alles umsonst? Mir wurde schwarz vor Augen. Dann hörte ich Ruder ins Wasser schlagen, immer näher. „Zum Donnerwetter, warum rufst du nicht?“, brummte eine Stimme. Er meint mich, dachte ich noch. Dann wusste ich nichts mehr.",
+ "belohnung": {
+  "ep": 100,
+  "perlen": 10,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Kaltes Wasser",
+  "text": "In kaltem Wasser verliert der Körper sehr schnell Wärme. Schon nach kurzer Zeit werden Arme und Beine schwach. Darum gehört eine Schwimmweste an Bord immer angezogen und nicht in den Schrank."
+ },
+ "bildLoesung": "buecher/seewolf/bilder/sw01_03b_ruder-im-nebel.svg"
+}

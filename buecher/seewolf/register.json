@@ -1,0 +1,154 @@
+[
+ {
+  "name": "Humphrey van Weyden",
+  "art": "person",
+  "suche": [
+   "Ich heiße Humphrey van Weyden"
+  ],
+  "text": "Er erzählt die Geschichte. Er schreibt über Bücher und hat noch nie hart gearbeitet."
+ },
+ {
+  "name": "Die Martinez",
+  "art": "ort",
+  "suche": [
+   "Fähre Martinez"
+  ],
+  "text": "Eine Dampffähre in der Bucht von San Francisco."
+ },
+ {
+  "name": "Johnson",
+  "art": "person",
+  "suche": [
+   "Ich heiße Johnson"
+  ],
+  "text": "Ein großer, ernster Matrose. Er mag es nicht, wenn man seinen Namen falsch sagt."
+ },
+ {
+  "name": "Thomas Mugridge",
+  "art": "person",
+  "suche": [
+   "Er heißt Thomas Mugridge"
+  ],
+  "text": "Der Koch auf dem Schiff. Er lächelt sehr viel."
+ },
+ {
+  "name": "Wolf Larsen",
+  "art": "person",
+  "suche": [
+   "Das muss der Kapitän sein: Wolf Larsen"
+  ],
+  "text": "Der Kapitän. Er ist unglaublich stark."
+ },
+ {
+  "name": "George Leach",
+  "art": "person",
+  "suche": [
+   "Mein Kajütsjunge Leach"
+  ],
+  "text": "Der bisherige Kajütsjunge. Er soll jetzt Matrose werden."
+ },
+ {
+  "name": "Henderson",
+  "art": "person",
+  "suche": [
+   "Der Jäger Henderson"
+  ],
+  "text": "Einer der Robbenjäger."
+ },
+ {
+  "name": "Die Ghost",
+  "art": "ort",
+  "suche": [
+   "Die Ghost ist der schnellste Schoner"
+  ],
+  "text": "Das Schiff von Wolf Larsen, ein schneller Segelschoner. Ghost heißt Gespenst."
+ },
+ {
+  "name": "Louis",
+  "art": "person",
+  "suche": [
+   "Der dicke Louis"
+  ],
+  "text": "Ein erfahrener Matrose. Er warnt Humphrey."
+ },
+ {
+  "name": "Harrison",
+  "art": "person",
+  "suche": [
+   "Harrison ist ein Bauernjunge"
+  ],
+  "text": "Ein junger Matrose auf seiner ersten Reise."
+ },
+ {
+  "name": "Johansen",
+  "art": "person",
+  "suche": [
+   "befiehlt Johansen"
+  ],
+  "text": "Er war Matrose und ist jetzt Steuermann."
+ },
+ {
+  "name": "Tod Larsen",
+  "art": "person",
+  "suche": [
+   "Man nennt ihn Tod Larsen"
+  ],
+  "text": "Der Bruder von Wolf Larsen."
+ },
+ {
+  "name": "Die Macedonia",
+  "art": "ort",
+  "suche": [
+   "dem Dampfer Macedonia"
+  ],
+  "text": "Der Dampfer von Tod Larsen."
+ },
+ {
+  "name": "Oofty-Oofty",
+  "art": "person",
+  "suche": [
+   "Der Seemann Oofty-Oofty"
+  ],
+  "text": "Ein ausgezeichneter Seemann aus der Südsee."
+ },
+ {
+  "name": "Kelly",
+  "art": "person",
+  "suche": [
+   "Harrison und Kelly"
+  ],
+  "text": "Ein Matrose auf der Ghost."
+ },
+ {
+  "name": "Yokohama",
+  "art": "ort",
+  "suche": [
+   "bis Yokohama"
+  ],
+  "text": "Eine Hafenstadt in Japan."
+ },
+ {
+  "name": "Smoke",
+  "art": "person",
+  "suche": [
+   "sagt Smoke"
+  ],
+  "text": "Einer der Robbenjäger."
+ },
+ {
+  "name": "Maud Brewster",
+  "art": "person",
+  "suche": [
+   "Sie sind Maud Brewster"
+  ],
+  "text": "Eine Dichterin. Ihr Dampfer ist gesunken, und sie trieb vier Tage im Rettungsboot."
+ },
+ {
+  "name": "Die Mühsalinsel",
+  "art": "ort",
+  "suche": [
+   "taufen ihre Insel Mühsalinsel"
+  ],
+  "text": "Eine einsame Insel im kalten Norden voller Robben."
+ }
+]

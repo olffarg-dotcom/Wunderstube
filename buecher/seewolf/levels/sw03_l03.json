@@ -1,0 +1,46 @@
+{
+ "id": "sw03_l03",
+ "kapitel": 3,
+ "kapitelTitel": "Macht ist Recht",
+ "level": 3,
+ "titel": "Die Nacht im Passat",
+ "buch": "Der Seewolf (Jack London)",
+ "bild": "buecher/seewolf/bilder/sw03_03_die-nacht-im-passat.svg",
+ "szene": "Endlich weht der Passat, ein kräftiger Wind, der Tag und Nacht aus derselben Richtung bläst. Die Ghost fliegt nur so dahin. Eigentlich müsste ich schlafen. Aber ich liege vorn auf dem Schiff und schaue. Das Meer leuchtet! Unter mir glitzert der Schaum, über mir leuchten die Sterne. Plötzlich sagt hinter mir jemand ein Gedicht auf, leise und schön. Es ist Wolf Larsen! „Na, Hump, wie gefällt Ihnen das?“, fragt er. Seine Augen glänzen. „Das ist das Leben! Heute ist mir, als gehörte mir die ganze Welt.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "abfolge",
+   "aufgabe": "Schau in die Nacht. Merke dir, was nacheinander aufleuchtet.",
+   "bewegungen": [
+    "Stern",
+    "Welle",
+    "Segel",
+    "Stern",
+    "Schaum"
+   ],
+   "runden": [
+    3,
+    4,
+    5
+   ],
+   "anzeigeMs": 1600,
+   "tipps": [
+    "† Sprich leise mit: Stern, Welle, Segel, Stern, Schaum."
+   ],
+   "wort": "Lichter",
+   "notiz": "Der Matrose singt: »Ich bin der Wind, den der Seemann liebt – Ich bin die Stärke und Treue«. Wolf Larsen ruft: »Ja, Mann, das ist das Leben! Das Leben selbst!«"
+  }
+ ],
+ "aufloesung": "„Ich denke, das Leben ist wertlos?“, fragte ich ihn. Da lachte er, zum ersten Mal ganz ehrlich. „Morgen bezahle ich dafür“, sagte er. „Nach so einer Freude kommt immer der Katzenjammer.“ Dann sprang er davon, leise wie ein Tiger. Irgendwo sang ein Matrose das Lied vom Passat.",
+ "belohnung": {
+  "ep": 140,
+  "perlen": 14,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Meeresleuchten",
+  "text": "Manchmal leuchtet das Meer nachts wirklich. Schuld sind winzige Lebewesen im Wasser. Wenn eine Welle oder ein Schiff sie bewegt, blitzen sie blau auf."
+ },
+ "bildLoesung": "buecher/seewolf/bilder/sw03_03b_das-lied-des-matrosen.svg"
+}

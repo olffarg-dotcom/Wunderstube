@@ -1,0 +1,85 @@
+{
+ "id": "sw07_l05",
+ "kapitel": 7,
+ "kapitelTitel": "Fünf Schiffbrüchige",
+ "level": 5,
+ "titel": "Ist das ein Spiel?",
+ "buch": "Der Seewolf (Jack London)",
+ "bild": "buecher/seewolf/bilder/sw07_05_ist-das-ein-spiel.svg",
+ "szene": "Wolf Larsen ärgert sich noch immer. Heute muss der Koch dafür büßen. „Ich habe dich gewarnt! Deine Küche ist ein Dreckstall.“ Thomas Mugridge rennt davon, über das ganze Deck und den Mast hinauf. Es hilft nichts. Sie binden ihn an ein Seil und werfen ihn ins Meer. Alle lachen. Da kommt Maud an Deck. „Was machen Sie da? Fischen Sie?“, fragt sie. „Hai!“, schreit Oofty-Oofty. Eine schwarze Flosse schneidet durch das Wasser! Wolf Larsen reißt mit aller Kraft am Seil. Er zieht den Koch heraus, aber der Hai war schneller.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was ist geschehen?",
+   "frage": "Warum lässt Larsen den Koch ins Meer werfen?",
+   "optionen": [
+    {
+     "text": "Er lässt seine Wut an ihm aus.",
+     "richtig": true
+    },
+    {
+     "text": "Der Koch will baden."
+    },
+    {
+     "text": "Der Koch soll fischen."
+    }
+   ],
+   "tipps": [
+    "† Es geht gar nicht nur um die schmutzige Küche."
+   ],
+   "notiz": "Larsen nennt es »Männerspiel«. Maud ist entsetzt. Sie glaubt: »Es gibt einen sittlichen Mut«. Humphrey bittet sie, trotzdem vorsichtig zu sein. »Mir ist die Rolle des Schwachen zugeteilt«, sagt er. Noch!"
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was ist geschehen?",
+   "frage": "Wer sieht den Hai zuerst?",
+   "optionen": [
+    {
+     "text": "Oofty-Oofty",
+     "richtig": true
+    },
+    {
+     "text": "Maud"
+    },
+    {
+     "text": "Humphrey"
+    }
+   ],
+   "tipps": [
+    "† Er hält das Seil und schaut aufs Wasser."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was ist geschehen?",
+   "frage": "Was tut Wolf Larsen dann?",
+   "optionen": [
+    {
+     "text": "Er zieht mit aller Kraft.",
+     "richtig": true
+    },
+    {
+     "text": "Er läuft weg."
+    },
+    {
+     "text": "Er lacht."
+    }
+   ],
+   "tipps": [
+    "† Einen Hai hatte er nicht geplant."
+   ]
+  }
+ ],
+ "aufloesung": "Der Koch lebte, aber er hatte einen Fuß verloren. „Der Hai war nicht eingeplant“, sagte Wolf Larsen und zuckte mit den Schultern. Maud sah mich an, ganz weiß im Gesicht. „Bitte“, sagte sie leise. Ich holte den Arzneikasten und half ihm. „Warum verhindert das denn keiner?“, fragte sie mich später.",
+ "belohnung": {
+  "ep": 220,
+  "perlen": 22,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Haie",
+  "text": "Haie greifen Menschen nur sehr selten an. Weltweit sterben im Jahr meist weniger als zehn Menschen durch sie. Menschen dagegen töten jedes Jahr viele Millionen Haie. Einige Arten sind deshalb bedroht."
+ },
+ "bildLoesung": "buecher/seewolf/bilder/sw07_05b_humphrey-hilft.svg"
+}

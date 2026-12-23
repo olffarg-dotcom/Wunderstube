@@ -1,0 +1,92 @@
+{
+ "id": "sw08_l02",
+ "kapitel": 8,
+ "kapitelTitel": "Tod Larsen",
+ "level": 2,
+ "titel": "Zu Besuch an Bord",
+ "buch": "Der Seewolf (Jack London)",
+ "bild": "buecher/seewolf/bilder/sw08_02_zu-besuch-an-bord.svg",
+ "szene": "Am nächsten Morgen will Wolf Larsen sich rächen. „Ich gebe meinem Bruder seine eigene Medizin.“ Er segelt auf ein Boot der Macedonia zu und winkt freundlich. „Kommt auf ein Schwätzchen an Bord!“ Der Jäger ist ein Riese mit goldenem Bart. Er zögert, dann klettert er herauf. Wolf Larsen führt ihn in die Kajüte. Es poltert und kracht. Dann kommt Wolf Larsen allein heraus. „Euer Jäger bleibt ein Weilchen bei uns“, sagt er zu den Ruderern. „Ihr auch.“ So fängt er ein Boot nach dem anderen. Kugeln pfeifen. Maud bleibt trotzdem neben mir stehen.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Wie stellt Wolf Larsen seine Falle?",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Er segelt auf ein fremdes Boot zu"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Er winkt freundlich"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Der goldbärtige Jäger klettert herauf"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Die beiden gehen in die Kajüte"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Es poltert und kracht"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Larsen kommt allein heraus"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Erst ist er freundlich. Die Falle schnappt in der Kajüte zu."
+   ],
+   "notiz": "»Bücher, Verstand und Mut. Sie sind wirklich vollkommen«, sagt Wolf Larsen zu Maud. Humphrey zeigt auf sein zitterndes Knie: »Das kommt daher, daß ich mich fürchte«. Mutig ist, wer trotzdem bleibt. Larsen gibt zu: »Sie haben recht«."
+  }
+ ],
+ "aufloesung": "„Wir können Kapitän Larsen wenigstens zeigen, dass wir tapfer sind“, sagte Maud. „Ich bin tapferer als er“, antwortete ich. „Meine Knie zittern, und ich bleibe trotzdem.“ Wolf Larsen dachte nach. „Sie haben recht“, sagte er. Da mussten wir alle drei lachen, mitten im Kampf.",
+ "belohnung": {
+  "ep": 240,
+  "perlen": 24,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Entern",
+  "text": "Wer ein fremdes Schiff mit Gewalt nimmt, der entert es. Auf hoher See ist das Piraterie. Piraten gibt es auch heute noch, zum Beispiel vor einigen Küsten in Afrika und Asien."
+ },
+ "bildLoesung": "buecher/seewolf/bilder/sw08_02b_maud-bleibt-stehen.svg"
+}

@@ -1,0 +1,85 @@
+{
+ "id": "sw07_l01",
+ "kapitel": 7,
+ "kapitelTitel": "Fünf Schiffbrüchige",
+ "level": 1,
+ "titel": "Fünfhundert Meilen",
+ "buch": "Der Seewolf (Jack London)",
+ "bild": "buecher/seewolf/bilder/sw07_01_fuenfhundert-meilen.svg",
+ "szene": "Es ist Juni. Leach kommt im Dunkeln zu mir. „Herr van Weyden“, flüstert er, „wie weit ist es bis Yokohama? Und in welche Richtung?“ Mein Herz macht einen Sprung. Ich weiß, was er vorhat! „Fünfhundert Meilen nach Westnordwest“, sage ich leise. „Danke.“ Mehr sagt er nicht. Am Morgen fehlt ein Boot. Leach und Johnson sind weg, dazu alle Wasserfässer, das Essen aus den Booten und ihre Decken. Wolf Larsen tobt. „Hinterher!“, brüllt er. Mich lässt er nicht in den Ausguck. Er weiß, dass ich zu den beiden halte.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was weißt du über die Flucht?",
+   "frage": "Wohin wollen Leach und Johnson?",
+   "optionen": [
+    {
+     "text": "nach Yokohama",
+     "richtig": true
+    },
+    {
+     "text": "nach London"
+    },
+    {
+     "text": "nach Schweden"
+    }
+   ],
+   "tipps": [
+    "† Das ist eine Hafenstadt in Japan."
+   ],
+   "notiz": "Humphrey gibt Leach die Richtung an: »500 Meilen West-Nord-West.« Er weiß, wie klein die Hoffnung ist. Ein Boot in diesem Meer zu suchen ist wie eine »Stecknadel in einem Heuschober«."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was weißt du über die Flucht?",
+   "frage": "Was haben sie mitgenommen?",
+   "optionen": [
+    {
+     "text": "Wasser und Essen",
+     "richtig": true
+    },
+    {
+     "text": "den Kompass des Kapitäns"
+    },
+    {
+     "text": "den Koch"
+    }
+   ],
+   "tipps": [
+    "† Ohne das hält man es im Boot nicht aus."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was weißt du über die Flucht?",
+   "frage": "Warum darf Humphrey nicht Ausschau halten?",
+   "optionen": [
+    {
+     "text": "Er ist auf der Seite der beiden.",
+     "richtig": true
+    },
+    {
+     "text": "Er ist zu müde."
+    },
+    {
+     "text": "Er sieht schlecht."
+    }
+   ],
+   "tipps": [
+    "† Vielleicht würde er sie absichtlich übersehen."
+   ]
+  }
+ ],
+ "aufloesung": "Zwei Tage lang suchten wir. Ich hoffte die ganze Zeit, dass wir nichts finden. Am dritten Morgen rief der Jäger Smoke vom Mast: „Boot in Sicht!“ Mir wurde kalt. „Halt!“, rief er dann erstaunt. „Da sitzen ja fünf Leute drin!“ Fünf? Es waren gar nicht Leach und Johnson!",
+ "belohnung": {
+  "ep": 220,
+  "perlen": 22,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Seemeile",
+  "text": "Eine Seemeile ist 1852 Meter lang. Fünfhundert Seemeilen sind also über neunhundert Kilometer. Das ist ungefähr so weit wie von Hamburg nach Venedig, und das im offenen Boot."
+ },
+ "bildLoesung": "buecher/seewolf/bilder/sw07_01b_boot-in-sicht.svg"
+}

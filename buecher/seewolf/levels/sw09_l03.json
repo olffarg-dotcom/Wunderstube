@@ -1,0 +1,107 @@
+{
+ "id": "sw09_l03",
+ "kapitel": 9,
+ "kapitelTitel": "Sechshundert Meilen",
+ "level": 3,
+ "titel": "Durch die Brandung",
+ "buch": "Der Seewolf (Jack London)",
+ "bild": "buecher/seewolf/bilder/sw09_03_durch-die-brandung.svg",
+ "szene": "Viele Tage sind vergangen. Wieder tobt ein Sturm. Da sehe ich etwas: einen hohen schwarzen Felsen! Weiße Gischt spritzt an ihm hoch. „Maud“, sage ich. „Land!“ „Ist das etwa Alaska?“ „Nein. Können Sie schwimmen?“ „Nein.“ „Ich auch nicht.“ Der Wind treibt uns genau auf die Klippen zu. Wir halten uns an den Händen. Dann bemerke ich eine Landzunge, und dahinter öffnet sich eine Bucht! Dort brüllt es laut. Tausende Robben liegen am Strand. Und noch eine Landzunge weiter ist es ruhig. Ich greife zu den Rudern.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Bring das Boot an den Klippen vorbei in die stille kleine Bucht.",
+   "breite": 7,
+   "hoehe": 10,
+   "wegpunkte": [
+    {
+     "x": 0,
+     "y": 0,
+     "name": "Offenes Meer"
+    },
+    {
+     "x": 3,
+     "y": 0,
+     "name": "Schwarzer Felsen"
+    },
+    {
+     "x": 5,
+     "y": 2,
+     "name": "Erste Landzunge"
+    },
+    {
+     "x": 4,
+     "y": 5,
+     "name": "Strand der Robben"
+    },
+    {
+     "x": 2,
+     "y": 6,
+     "name": "Zweite Landzunge"
+    },
+    {
+     "x": 3,
+     "y": 9,
+     "name": "Stille Bucht"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 1,
+     "y": 2,
+     "kurz": "K",
+     "name": "Klippen"
+    },
+    {
+     "x": 2,
+     "y": 2,
+     "kurz": "K",
+     "name": "Klippen"
+    },
+    {
+     "x": 3,
+     "y": 2,
+     "kurz": "K",
+     "name": "Klippen"
+    },
+    {
+     "x": 4,
+     "y": 7,
+     "kurz": "B",
+     "name": "Brandung"
+    },
+    {
+     "x": 5,
+     "y": 7,
+     "kurz": "B",
+     "name": "Brandung"
+    },
+    {
+     "x": 5,
+     "y": 6,
+     "kurz": "B",
+     "name": "Brandung"
+    }
+   ],
+   "zuglimitPuffer": 3,
+   "rasterHinweis": "† Lage frei gezeichnet",
+   "tipps": [
+    "† Bleib oben, bis du rechts an den Klippen vorbei bist. Die stille Bucht ist ganz unten."
+   ],
+   "minZuege": 18,
+   "notiz": "»Wir werden auf dieser Insel landen und es warm und gemütlich haben, ehe der Tag vergeht«, verspricht Humphrey. Er glaubt selbst kein Wort davon. Minuten später jubelt er: »Bei Gott, wir kommen klar!«"
+  }
+ ],
+ "aufloesung": "Das Boot schrammte über Steine. Land! Ich half Maud heraus, und wir torkelten beide wie Betrunkene. Der Boden stand still, und genau das warf uns um! Nach so vielen Tagen auf dem Meer waren wir landkrank. Lachend setzten wir uns in den Sand. Wir lebten.",
+ "belohnung": {
+  "ep": 260,
+  "perlen": 26,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Landkrank",
+  "text": "Nach einer langen Schiffsreise schwankt für viele Menschen der feste Boden. Das Gehirn hat sich an die Bewegung gewöhnt und gleicht sie weiter aus. Meist ist das nach ein paar Stunden vorbei."
+ },
+ "bildLoesung": "buecher/seewolf/bilder/sw09_03b_landkrank.svg"
+}

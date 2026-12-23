@@ -1,0 +1,73 @@
+{
+ "id": "sw04_l01",
+ "kapitel": 4,
+ "kapitelTitel": "Zwei Brüder",
+ "level": 1,
+ "titel": "Die Erfindung",
+ "buch": "Der Seewolf (Jack London)",
+ "bild": "buecher/seewolf/bilder/sw04_01_die-erfindung.svg",
+ "szene": "Drei Tage lang lag Wolf Larsen mit schrecklichen Kopfschmerzen in der Koje. Er klagte nicht. Er litt wie ein Tier, ganz allein. Heute Morgen ist er wieder gesund. Auf Tisch und Bett liegen Pläne. Mit Zirkel und Winkel zeichnet er eine große Skala auf durchsichtiges Papier. „Das ist meine Erfindung“, sagt er fröhlich. „Du brauchst nur einen Stern am Himmel, dann findest du damit sofort heraus, wo dein Schiff ist. Ein Kind könnte es!“ „Wo haben Sie das gelernt?“, frage ich. „Ich war nie in einer Schule. Alles habe ich mir selbst beigebracht.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Wolf Larsen hat viel gearbeitet. Finde fünf Dinge auf seinem Tisch.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "Zirkel",
+     "x": 26,
+     "y": 24,
+     "r": 11
+    },
+    {
+     "id": "z2",
+     "name": "Winkel",
+     "x": 72,
+     "y": 30,
+     "r": 11
+    },
+    {
+     "id": "z3",
+     "name": "Große Skala",
+     "x": 47,
+     "y": 50,
+     "r": 11
+    },
+    {
+     "id": "z4",
+     "name": "Seekarte†",
+     "x": 25,
+     "y": 74,
+     "r": 11
+    },
+    {
+     "id": "z5",
+     "name": "Bleistift†",
+     "x": 74,
+     "y": 76,
+     "r": 11
+    }
+   ],
+   "stoerer": [],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Hier ist nichts Gesuchtes.",
+   "tipps": [
+    "† Die Skala ist rund und größer als alles andere. Der Zirkel hat zwei Beine."
+   ],
+   "notiz": "»Von heute an ist jedes Kind imstande, ein Schiff zu steuern«, sagt Wolf Larsen stolz. Und auf die Frage nach der Schule: »Ich hab' nie eine Schule von innen gesehen – leider.«"
+  }
+ ],
+ "aufloesung": "„Warum haben Sie das gemacht?“, fragte ich. „Um Geld zu verdienen“, sagte er. „Aber es hat mir auch Freude gemacht.“ Er sah beinahe glücklich aus. Seine Augen waren an diesem Morgen blau wie die See. Was hätte aus diesem Mann werden können!",
+ "belohnung": {
+  "ep": 160,
+  "perlen": 16,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Mit Sternen den Weg finden",
+  "text": "Seeleute maßen früher, wie hoch ein Stern oder die Sonne über dem Horizont stand. Dafür hatten sie ein Gerät, den Sextanten. Mit Uhr und Tabellen rechneten sie aus, wo ihr Schiff war. Heute macht das der Satellit."
+ },
+ "bildLoesung": "buecher/seewolf/bilder/sw04_01b_ein-stern-genuegt.svg"
+}

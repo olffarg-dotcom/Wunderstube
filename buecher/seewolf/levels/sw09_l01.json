@@ -1,0 +1,85 @@
+{
+ "id": "sw09_l01",
+ "kapitel": 9,
+ "kapitelTitel": "Sechshundert Meilen",
+ "level": 1,
+ "titel": "Bitte, bitte!",
+ "buch": "Der Seewolf (Jack London)",
+ "bild": "buecher/seewolf/bilder/sw09_01_bitte-bitte.svg",
+ "szene": "Der Morgen ist grau und eiskalt. Ich habe die ganze Nacht gesteuert. Maud wacht unter ihren Decken auf. „Haben wir schon Land?“, fragt sie. „In fünf Tagen vielleicht, wenn der Wind so bleibt.“ Dann sieht sie, wie ich zittere. „Sie sind ja ganz durchgefroren! Zeigen Sie mir, wie man steuert.“ Zum Frühstück gibt es Zwieback, Zunge und kaltes Wasser. Dann übt sie am Ruder. Bald kann sie es so gut wie ich. „Jetzt schlafen Sie, Käptn“, sagt sie. „Bitte, bitte!“ Dagegen bin ich machtlos. Ich krieche in die warmen Decken.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Wie teilen sich die beiden die Arbeit?",
+   "frage": "Was gibt es zum Frühstück?",
+   "optionen": [
+    {
+     "text": "Zwieback und Zunge",
+     "richtig": true
+    },
+    {
+     "text": "heiße Suppe"
+    },
+    {
+     "text": "frischen Fisch"
+    }
+   ],
+   "tipps": [
+    "† Kochen können sie im Boot nicht."
+   ],
+   "notiz": "»Dann müssen wir es gemeinsam lernen, Käptn«, sagt Maud. Als sie eine Haarnadel verliert und zwischen den Decken danach sucht, vergisst Humphrey vor lauter Zuschauen beinahe das Steuern."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Wie teilen sich die beiden die Arbeit?",
+   "frage": "Was lernt Maud?",
+   "optionen": [
+    {
+     "text": "steuern",
+     "richtig": true
+    },
+    {
+     "text": "schwimmen"
+    },
+    {
+     "text": "schießen"
+    }
+   ],
+   "tipps": [
+    "† Danach hält sie das Ruder."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Wie teilen sich die beiden die Arbeit?",
+   "frage": "Wie nennt Maud Humphrey im Spaß?",
+   "optionen": [
+    {
+     "text": "Käptn",
+     "richtig": true
+    },
+    {
+     "text": "Köchlein"
+    },
+    {
+     "text": "Wolf"
+    }
+   ],
+   "tipps": [
+    "† Auf jedem Schiff gibt es einen."
+   ]
+  }
+ ],
+ "aufloesung": "Als ich aufwachte, waren sieben Stunden vergangen. Sieben Stunden hatte sie gesteuert! Ich musste ihr die steifen Finger vom Ruder lösen. „Jetzt schimpfen Sie aber nicht“, sagte sie. „Versprechen Sie mir etwas“, sagte ich. „Sagen Sie nicht so oft bitte, bitte. Sonst hört hier keiner mehr auf den Kapitän.“ Da lachte sie müde.",
+ "belohnung": {
+  "ep": 260,
+  "perlen": 26,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Zwieback",
+  "text": "Schiffszwieback wurde zweimal gebacken und war steinhart. Dafür hielt er sich viele Monate. Matrosen klopften ihn oft auf den Tisch, damit die Käfer herausfielen."
+ },
+ "bildLoesung": "buecher/seewolf/bilder/sw09_01b_sieben-stunden.svg"
+}

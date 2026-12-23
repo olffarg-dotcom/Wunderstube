@@ -1,0 +1,121 @@
+{
+ "id": "sw05_l03",
+ "kapitel": 5,
+ "kapitelTitel": "Die Nacht im Vorschiff",
+ "level": 3,
+ "titel": "Wer schläft wirklich?",
+ "buch": "Der Seewolf (Jack London)",
+ "bild": "buecher/seewolf/bilder/sw05_03_wer-schlaeft-wirklich.svg",
+ "szene": "Unten im Vorschiff ist es eng und stickig. In den Kojen liegen die Matrosen. Wolf Larsen nimmt die Lampe und fühlt jedem den Puls. Wer ruhig atmet und wessen Herz langsam schlägt, der schläft wirklich. Louis murmelt im Traum von Lampen und Geld. Der Seemann Oofty-Oofty atmet sanft und wacht gleich auf, als man ihn berührt. In der nächsten Reihe liegt oben Leach. Seine Augen sind fest zugekniffen, und das Herz rast. Unter ihm liegt Johnson, steif wie ein Brett. Da schlägt jemand die Lampe weg. Alles ist finster!",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Woran erkennt man, wer wirklich schläft?",
+   "tafeln": [
+    {
+     "id": "t1",
+     "name": "Schläft wirklich"
+    },
+    {
+     "id": "t2",
+     "name": "Tut nur so"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Atmet ruhig",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Das Herz schlägt langsam",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Murmelt im Traum",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Kneift die Augen fest zu",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Das Herz rast",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Liegt steif wie ein Brett",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Wer nur so tut, ist aufgeregt. Das merkt man am Herzen."
+   ],
+   "notiz": "»Von heute an wird dieses Schiff ein Zuchthaus sein«, sagt einer der Matrosen. Leach ist wütend, dass ihm keiner geholfen hat. Aber als ein anderer Humphrey nicht hinauslassen will, befiehlt er: »Laß ihn gehen, sage ich!«"
+  },
+  {
+   "mechanik": "abfolge",
+   "aufgabe": "Zähle den Puls mit. Merke dir, wie das Herz schlägt.",
+   "bewegungen": [
+    "Langsam",
+    "Langsam",
+    "Schnell",
+    "Langsam",
+    "Stark"
+   ],
+   "runden": [
+    3,
+    4,
+    5
+   ],
+   "anzeigeMs": 1600,
+   "tipps": [
+    "† Sprich leise mit: langsam, langsam, schnell, langsam, stark."
+   ],
+   "wort": "Schläge"
+  }
+ ],
+ "aufloesung": "Im Dunkeln stürzten sich alle auf Wolf Larsen. Sieben oder acht Männer! Ich kroch in eine Koje und machte mich klein. Aber er war unglaublich stark. Stufe um Stufe zog er sich die Treppe hinauf, und die Männer hingen an ihm wie Kletten. Dann war er entkommen. Unten wurde es ganz still.",
+ "belohnung": {
+  "ep": 240,
+  "perlen": 24,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Puls",
+  "text": "Der Puls zeigt, wie schnell dein Herz schlägt. Du fühlst ihn am Handgelenk unter dem Daumen. Im Schlaf schlägt das Herz langsamer. Bei Angst oder beim Rennen schlägt es schneller."
+ },
+ "bildLoesung": "buecher/seewolf/bilder/sw05_03b_die-treppe-hinauf.svg"
+}

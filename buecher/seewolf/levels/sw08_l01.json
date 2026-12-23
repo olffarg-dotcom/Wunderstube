@@ -1,0 +1,85 @@
+{
+ "id": "sw08_l01",
+ "kapitel": 8,
+ "kapitelTitel": "Tod Larsen",
+ "level": 1,
+ "titel": "Rauch ahoi!",
+ "buch": "Der Seewolf (Jack London)",
+ "bild": "buecher/seewolf/bilder/sw08_01_rauch-ahoi.svg",
+ "szene": "„Rauch ahoi!“, ruft der Mann am Steuer. Ein Dampfer! Alle laufen an Deck. „Ich wette, das ist die Macedonia“, sagt Wolf Larsen. „Mein Bruder.“ Er hat recht. Tod Larsen fährt an uns vorbei und setzt vor uns seine Boote ins Wasser. Es sind vierzehn! Wir haben nur noch fünf. Wie ein riesiger Besen fegt er alle Robben weg. Unsere Boote kommen fast leer zurück, und die Jäger schimpfen. „Das hat mich fünfzehnhundert Dollar gekostet“, rechnet Wolf Larsen vor. „Und das sagen Sie so ruhig?“, fragt Maud. „Ich bin nicht ruhig“, sagt er.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was macht Tod Larsen?",
+   "frage": "Wie viele Boote setzt der Dampfer aus?",
+   "optionen": [
+    {
+     "text": "vierzehn",
+     "richtig": true
+    },
+    {
+     "text": "fünf"
+    },
+    {
+     "text": "drei"
+    }
+   ],
+   "tipps": [
+    "† Es sind viel mehr als bei uns."
+   ],
+   "notiz": "Wolf Larsen beneidet die beiden: »Ihr müßt glücklich sein mit eurer Sentimentalität, wahrhaft glücklich, weil ihr vom Guten träumt und das Gute findet«. An solchen Abenden ist er fast ein anderer Mensch."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was macht Tod Larsen?",
+   "frage": "Womit vergleicht Humphrey diese Boote?",
+   "optionen": [
+    {
+     "text": "mit einem Besen",
+     "richtig": true
+    },
+    {
+     "text": "mit einem Vogel"
+    },
+    {
+     "text": "mit einem Zug"
+    }
+   ],
+   "tipps": [
+    "† Sie lassen nichts übrig."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was macht Tod Larsen?",
+   "frage": "Wer ist der andere Kapitän?",
+   "optionen": [
+    {
+     "text": "Larsens Bruder",
+     "richtig": true
+    },
+    {
+     "text": "Larsens Vater"
+    },
+    {
+     "text": "Larsens Freund"
+    }
+   ],
+   "tipps": [
+    "† Louis hat vor ihm gewarnt."
+   ]
+  }
+ ],
+ "aufloesung": "„Finden Sie mich eigentlich gut?“, fragte Wolf Larsen plötzlich. „In Ihnen steckt alle Kraft, um gut zu sein“, sagte Maud. „Leere Worte!“, rief er. Dann wurde er leiser. „Manchmal wünschte ich, ich könnte auch so träumen wie Sie. Sie sind glücklicher.“ Lange starrte er aufs Meer.",
+ "belohnung": {
+  "ep": 240,
+  "perlen": 24,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Rauch am Horizont",
+  "text": "Die Erde ist rund. Darum sieht man von einem fernen Dampfer zuerst nur den Rauch, dann den Schornstein und ganz zuletzt den Rumpf. Schon die alten Griechen kannten diesen Beweis für die Kugelform."
+ },
+ "bildLoesung": "buecher/seewolf/bilder/sw08_01b_larsen-traeumt.svg"
+}

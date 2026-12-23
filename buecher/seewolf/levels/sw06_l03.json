@@ -1,0 +1,46 @@
+{
+ "id": "sw06_l03",
+ "kapitel": 6,
+ "kapitelTitel": "Der große Sturm",
+ "level": 3,
+ "titel": "Die Hölle bricht los",
+ "buch": "Der Seewolf (Jack London)",
+ "bild": "buecher/seewolf/bilder/sw06_03_die-hoelle-bricht-los.svg",
+ "szene": "Um das Boot zu erreichen, müssen wir das Schiff mitten im Sturm drehen. Eine Wand aus Wasser stürzt auf uns herab! Ich werde fortgerissen, verliere den Boden und bekomme keine Luft. Dann knalle ich gegen etwas Hartes und kann wieder atmen. Mast und Segel krachen herunter. Das Schiff scheint zu zerbrechen. Aber ich denke an Wolf Larsens Worte: Tun Sie Ihre Arbeit! Ich krieche nach vorn, packe das Tau und ziehe mit aller Kraft. Festhalten, ziehen, sichern! Die Ghost dreht sich, und das Boot hebt sich dicht neben uns.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "abfolge",
+   "aufgabe": "Im Sturm zählt jeder Handgriff. Merke dir die Reihenfolge und mach sie nach.",
+   "bewegungen": [
+    "Festhalten",
+    "Ziehen",
+    "Sichern",
+    "Ziehen",
+    "Werfen"
+   ],
+   "runden": [
+    3,
+    4,
+    5
+   ],
+   "anzeigeMs": 1600,
+   "tipps": [
+    "† Sprich leise mit: festhalten, ziehen, sichern, ziehen, werfen."
+   ],
+   "wort": "Handgriffe",
+   "notiz": "»Die Hölle brach los – alles geschah auf einmal«, erzählt Humphrey. Aber er tut, was er tun muss. Johnson ruft ihm später »Großartig!« ins Ohr. Er meint allerdings nicht den Kapitän, sondern das Schiff."
+  }
+ ],
+ "aufloesung": "Ich warf Oofty-Oofty das Seil zu, und er fing es. Einer nach dem anderen sprang an Bord, wie Affen so flink. Drei Männer gerettet! Kaum waren sie da, halfen sie mit. Und schon kletterte ich wieder in den Mast. Da draußen waren noch mehr. Kurz darauf fanden wir Louis, Johnson und den Jäger Horner. Sie klammerten sich an ein umgekipptes Boot.",
+ "belohnung": {
+  "ep": 200,
+  "perlen": 20,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Eine Hand für dich",
+  "text": "Unter Seeleuten gilt eine alte Regel: Eine Hand für das Schiff, eine Hand für dich selbst. Das heißt: Arbeite, aber halte dich immer mit einer Hand fest."
+ },
+ "bildLoesung": "buecher/seewolf/bilder/sw06_03b_das-seil-faengt-einer.svg"
+}

@@ -1,0 +1,85 @@
+{
+ "id": "sw05_l04",
+ "kapitel": 5,
+ "kapitelTitel": "Die Nacht im Vorschiff",
+ "level": 4,
+ "titel": "Herr van Weyden",
+ "buch": "Der Seewolf (Jack London)",
+ "bild": "buecher/seewolf/bilder/sw05_04_herr-van-weyden.svg",
+ "szene": "Wolf Larsen wartet schon in der Kajüte auf mich. Ich mache Wasser warm, hole den Arzneikasten und verbinde ihn. Er lacht dabei, als wäre alles ein Spaß! „Sie sind ein brauchbarer Mensch, Hump“, sagt er. „Uns fehlt ein Steuermann. Ab heute sind Sie das. Sie bekommen fünfundsiebzig Dollar im Monat. Und alle sagen Herr van Weyden zu Ihnen.“ „Aber ich verstehe doch nichts vom Segeln!“ „Nicht nötig.“ „Ich will nicht Steuermann auf diesem Höllenschiff sein!“, rufe ich. Er sieht mich kalt an. „Gute Nacht, Herr van Weyden.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was ändert sich für Humphrey?",
+   "frage": "Was wird er?",
+   "optionen": [
+    {
+     "text": "Steuermann",
+     "richtig": true
+    },
+    {
+     "text": "Koch"
+    },
+    {
+     "text": "Kapitän"
+    }
+   ],
+   "tipps": [
+    "† Johansen ist nicht mehr da."
+   ],
+   "notiz": "»Ich will nicht Steuermann auf diesem Höllenschiff sein!«, ruft Humphrey. Es nützt nichts. Wolf Larsen sagt nur: »Und jetzt, Herr van Weyden, gute Nacht.« Diese Nacht bringt ihm einen neuen Beruf."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was ändert sich für Humphrey?",
+   "frage": "Warum will er nicht?",
+   "optionen": [
+    {
+     "text": "Er versteht nichts vom Segeln.",
+     "richtig": true
+    },
+    {
+     "text": "Er ist zu müde."
+    },
+    {
+     "text": "Er will mehr Geld."
+    }
+   ],
+   "tipps": [
+    "† Er ist eine Landratte."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was ändert sich für Humphrey?",
+   "frage": "Wie nennen ihn jetzt alle?",
+   "optionen": [
+    {
+     "text": "Herr van Weyden",
+     "richtig": true
+    },
+    {
+     "text": "Köchlein"
+    },
+    {
+     "text": "Hump"
+    }
+   ],
+   "tipps": [
+    "† Das klingt viel vornehmer."
+   ]
+  }
+ ],
+ "aufloesung": "Nun musste ich keine Teller mehr spülen. Dafür sollte ich Befehle geben, die ich selbst nicht verstand! Aber die Matrosen halfen mir. Und ich lernte: Segel, Taue, Wind und Kompass. Bald konnte ich das Schiff allein steuern. Ich war sogar ein bisschen stolz.",
+ "belohnung": {
+  "ep": 180,
+  "perlen": 18,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Hundewache",
+  "text": "Auf Schiffen wechseln sich die Leute Tag und Nacht ab. Meist dauert eine Wache vier Stunden. Die Wache von Mitternacht bis vier Uhr früh nennen deutsche Seeleute Hundewache. Da ist man am müdesten."
+ },
+ "bildLoesung": "buecher/seewolf/bilder/sw05_04b_der-neue-steuermann.svg"
+}

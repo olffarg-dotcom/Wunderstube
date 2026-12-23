@@ -1,0 +1,90 @@
+{
+ "id": "sw07_l03",
+ "kapitel": 7,
+ "kapitelTitel": "Fünf Schiffbrüchige",
+ "level": 3,
+ "titel": "Das Versprechen",
+ "buch": "Der Seewolf (Jack London)",
+ "bild": "buecher/seewolf/bilder/sw07_03_das-versprechen.svg",
+ "szene": "Da ist ihr Boot! Leach und Johnson kämpfen gegen hohe Wellen. Johnson steuert, Leach schöpft Wasser. „Was haben Sie mit den beiden vor?“, frage ich Wolf Larsen. „Ich weiß es noch nicht.“ „Nehmen Sie sie auf! Sie sind nur wegen Ihnen geflohen.“ „Wegen mir?“ „Ja. Und ich warne Sie: Wenn Sie zu weit gehen, vergesse ich meine Angst vor Ihnen.“ Er lacht. „Bravo, Hump! Sie machen sich. Gut, ich verspreche, die beiden nicht anzurühren. Dafür tun Sie mir auch nichts. Abgemacht?“ Ich schlage ein. Warum blitzen seine Augen so spöttisch?",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "ueberzeugen",
+   "aufgabe": "Setz dich für Leach und Johnson ein. Wähle, was Humphrey sagt.",
+   "gegenueber": "Wolf Larsen",
+   "anzeige": "Wolf Larsen†",
+   "stufen": [
+    "spöttisch†",
+    "neugierig†",
+    "verspricht etwas†"
+   ],
+   "reaktion": "† Er dreht sich weg und raucht.",
+   "runden": [
+    {
+     "einwand": "Wir haben schon genug Leute.",
+     "karten": [
+      {
+       "text": "„Nehmen Sie die beiden trotzdem auf!“",
+       "richtig": true
+      },
+      {
+       "text": "† „Dann lassen wir sie eben.“"
+      },
+      {
+       "text": "† „Mir sind die beiden egal.“"
+      }
+     ],
+     "antwort": "† Er hebt eine Augenbraue."
+    },
+    {
+     "einwand": "Sie sind doch selbst weggelaufen.",
+     "karten": [
+      {
+       "text": "„Sie sind wegen Ihnen geflohen.“",
+       "richtig": true
+      },
+      {
+       "text": "† „Das war dumm von ihnen.“"
+      },
+      {
+       "text": "† „Das weiß ich nicht.“"
+      }
+     ],
+     "antwort": "† Er lacht überrascht."
+    },
+    {
+     "einwand": "Und wenn ich ihnen etwas tue?",
+     "karten": [
+      {
+       "text": "„Dann vergesse ich meine Angst vor Ihnen.“",
+       "richtig": true
+      },
+      {
+       "text": "† „Dann sage ich nichts.“"
+      },
+      {
+       "text": "† „Dann schaue ich weg.“"
+      }
+     ],
+     "antwort": "† Er streckt dir die Hand hin."
+    }
+   ],
+   "tipps": [
+    "† Bitte für die beiden. Sag mutig, wer schuld ist."
+   ],
+   "notiz": "»Ihr Versprechen?«, fragt Humphrey bitter. Wolf Larsen lacht: »Ich dachte gar nicht daran, sie an Bord zu nehmen, als ich es gab«. Humphrey schweigt. Er muss jetzt auch an die Frau in der Kajüte denken."
+  }
+ ],
+ "aufloesung": "Er hielt sein Wort, aber auf böse Art. Er rührte sie nicht an. Er fuhr ihnen einfach immer wieder davon. Zwei Stunden lang folgte uns das kleine Segel. Dann kam ein dichter Regen. Als er vorbei war, war das Meer leer. Leach und Johnson kamen nie wieder. An Bord sprach keiner ein Wort.",
+ "belohnung": {
+  "ep": 220,
+  "perlen": 22,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Pflicht zu helfen",
+  "text": "Wer auf See Menschen in Not sieht, muss helfen. Das ist ein uralter Brauch und heute auch Gesetz auf der ganzen Welt. Wolf Larsen hat also gegen die wichtigste Regel der Seeleute verstoßen."
+ },
+ "bildLoesung": "buecher/seewolf/bilder/sw07_03b_das-leere-meer.svg"
+}

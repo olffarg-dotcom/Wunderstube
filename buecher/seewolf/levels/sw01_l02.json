@@ -1,0 +1,92 @@
+{
+ "id": "sw01_l02",
+ "kapitel": 1,
+ "kapitelTitel": "Mann im Nebel",
+ "level": 2,
+ "titel": "Zusammenstoß",
+ "buch": "Der Seewolf (Jack London)",
+ "bild": "buecher/seewolf/bilder/sw01_02_zusammenstoss.svg",
+ "szene": "„Holla! Da kommt einer direkt auf uns zu!“, ruft der Mann. Eine Pfeife tutet, ganz nah. Oben beugt sich unser Kapitän aus dem Lotsenhaus und starrt in den Nebel. Dann reißt der Nebel auf. Der Bug eines Dampfschiffs taucht vor uns auf! „Halten Sie sich fest!“, sagt der Mann. Da kracht es schon. Holz splittert, die Martinez neigt sich zur Seite. Männer wollen die Rettungsboote hinunterlassen, aber die Seile klemmen. „Wir sinken!“, schreit jemand. Alle springen, und ich springe mit. Das Wasser ist so kalt, dass es wehtut.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Bring das Unglück in die richtige Reihenfolge.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Eine Pfeife tutet ganz nah"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Der Kapitän starrt in den Nebel"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Ein Dampfschiff taucht auf"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Es kracht und Holz splittert"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Die Seile der Rettungsboote klemmen"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Humphrey springt ins kalte Wasser"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Erst hört man das andere Schiff, dann sieht man es."
+   ],
+   "notiz": "Auf dem fremden Schiff steht ein weißbärtiger Mann in blauer Uniform und bleibt ganz ruhig. Unser Lotse ist blass vor Wut: »Nun habt ihr's fertiggebracht!« Im Buch sinkt die Fähre in wenigen Minuten."
+  }
+ ],
+ "aufloesung": "Zum Glück trug ich einen Schwimmgürtel. Er hielt mich oben. Schwimmen konnte ich nämlich nicht. Die Stimmen der anderen wurden leiser und leiser. Dann hörte ich nur noch das Plätschern der Wellen. Ich war ganz allein, und die Strömung zog mich hinaus aufs offene Meer.",
+ "belohnung": {
+  "ep": 100,
+  "perlen": 10,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Ein echtes Unglück",
+  "text": "Im November 1901 stieß in der Bucht von San Francisco die Fähre San Rafael im Nebel mit einer anderen Fähre zusammen und sank. Jack London kannte die Bucht gut. Wahrscheinlich dachte er daran, als er diesen Anfang schrieb."
+ },
+ "bildLoesung": "buecher/seewolf/bilder/sw01_02b_allein-im-wasser.svg"
+}

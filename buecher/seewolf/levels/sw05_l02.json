@@ -1,0 +1,92 @@
+{
+ "id": "sw05_l02",
+ "kapitel": 5,
+ "kapitelTitel": "Die Nacht im Vorschiff",
+ "level": 2,
+ "titel": "Die Hand an der Reling",
+ "buch": "Der Seewolf (Jack London)",
+ "bild": "buecher/seewolf/bilder/sw05_02_die-hand-an-der-reling.svg",
+ "szene": "Etwas stimmt nicht. Die Ghost fährt in die falsche Richtung! Am Steuer steht jetzt Harrison und starrt mit weit offenen Augen ins Leere. „Bist du krank?“, frage ich. Er schüttelt den Kopf. Da sehe ich es: Eine nasse Hand greift aus dem Dunkel nach der Reling. Dann eine zweite. Jemand klettert aus dem Meer! Triefendes Haar taucht auf, dann ein Gesicht. Es ist Wolf Larsen. Er ist am Kopf verletzt. „Wo ist der Steuermann?“, fragt er leise. „Johansen!“ Niemand antwortet. Jemand hat beide über Bord geworfen.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Was bemerkt Humphrey nacheinander?",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Das Schiff fährt in die falsche Richtung"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Harrison starrt ins Leere"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Eine nasse Hand greift nach der Reling"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Ein Gesicht taucht auf"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Es ist Wolf Larsen"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Johansen ist verschwunden"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Erst die Hand, dann das Gesicht. Dann weiß er, wer es ist."
+   ],
+   "notiz": "Humphrey sieht »eine sehnige, triefende Hand« an der Reling. »Was für einen Gast aus der dunklen Tiefe sollte ich sehen?«, fragt er sich. Wolf Larsen hatte im Wasser die Logleine erwischt und sich daran hochgezogen."
+  }
+ ],
+ "aufloesung": "„Kommen Sie mit, Hump“, sagte Wolf Larsen. „Still!“ Barfuß und tropfend schlich er über das Deck. Er wollte herausfinden, wer es gewesen war. Ich folgte ihm mit klopfendem Herzen zur Luke, unter der die Matrosen schliefen. Oder taten einige nur so?",
+ "belohnung": {
+  "ep": 180,
+  "perlen": 18,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Logleine",
+  "text": "Ein Schiff zog früher eine lange Leine hinter sich her. Daran hing ein kleiner Propeller. Er drehte sich umso schneller, je schneller das Schiff fuhr. So maß man den Weg. Hier wird die Leine zum Rettungsseil."
+ },
+ "bildLoesung": "buecher/seewolf/bilder/sw05_02b_hinab-durch-die-luke.svg"
+}

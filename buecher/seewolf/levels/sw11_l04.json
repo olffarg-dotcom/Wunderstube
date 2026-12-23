@@ -1,0 +1,92 @@
+{
+ "id": "sw11_l04",
+ "kapitel": 11,
+ "kapitelTitel": "Mit eigenen Händen",
+ "level": 4,
+ "titel": "Das letzte Spiel des Wolfes",
+ "buch": "Der Seewolf (Jack London)",
+ "bild": "buecher/seewolf/bilder/sw11_04_das-letzte-spiel-des-wolfes.svg",
+ "szene": "Die neue Schere steht. Nachts bewache ich sie. Wolf Larsen schleicht heran, aber ich bin schneller und warne ihn. Am Tag darauf sehen wir, wie er schwankt. Seine Beine knicken ein, er stürzt auf das Deck. „Wieder ein Anfall“, sagt Maud voller Mitleid. Sie schiebt ihm ein Kissen unter den Kopf. Ich fühle seinen Puls. Er schlägt ganz normal. Komisch! Da packt er mein Handgelenk wie eine Falle. Er hat uns getäuscht! Er drückt zu, ich bekomme keine Luft. Maud hebt eine Keule. Doch plötzlich wird seine Hand schlaff.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Was geschieht nacheinander?",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Wolf Larsen stürzt auf das Deck"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Maud bringt ihm ein Kissen"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Humphrey fühlt seinen Puls"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Der Puls schlägt ganz normal"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Larsen packt Humphreys Handgelenk"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Seine Hand wird schlaff"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Der normale Puls hätte Humphrey warnen müssen."
+   ],
+   "notiz": "»Das war das letzte Spiel des Wolfes«, sagt er mit einem schiefen Lächeln. Als Humphrey ihm sagt, dass sein Mund schief ist, verspricht er: »Denken Sie sich, daß ich jetzt lächle.«"
+  }
+ ],
+ "aufloesung": "Diesmal war der Anfall echt. „Das war das letzte Spiel des Wolfes“, sagte er, als er wieder sprechen konnte. Seine rechte Seite war gelähmt. In seinem Kopf saß eine schlimme Krankheit. Daher kamen all die Schmerzen. Maud weinte. Ab jetzt pflegten wir ihn, so gut wir konnten.",
+ "belohnung": {
+  "ep": 300,
+  "perlen": 30,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Schlaganfall",
+  "text": "Wird ein Teil des Gehirns plötzlich nicht mehr versorgt, können Mund, Arm oder Bein einer Seite gelähmt sein. Auch andere Krankheiten im Kopf können so etwas auslösen. Dann zählt jede Minute: sofort 112 rufen!"
+ },
+ "bildLoesung": "buecher/seewolf/bilder/sw11_04b_am-krankenbett.svg"
+}

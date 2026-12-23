@@ -98,6 +98,16 @@ window.AUTOREN = {
       'Insgesamt gibt es vier Romane und 56 kurze Geschichten mit Sherlock Holmes.'
     ]
   },
+  london: {
+    name: 'Jack London', leben: '1876 in San Francisco – 1916 in Glen Ellen (Kalifornien)',
+    punkte: [
+      'Er wuchs arm auf und musste schon als Junge in einer Fabrik arbeiten.',
+      'Mit 17 fuhr er als Matrose auf einem Robbenschoner bis vor Japan. Daraus wurde später „Der Seewolf“.',
+      '1897 suchte er in Kanada nach Gold. Gold fand er kaum, aber viele Geschichten.',
+      'Lange schickten ihm die Zeitungen seine Texte zurück. Berühmt wurde er 1903 mit „Ruf der Wildnis“.',
+      'Er ließ sich ein eigenes Segelschiff bauen, die Snark, und fuhr damit durch die Südsee.'
+    ]
+  },
   bronte: {
     name: 'Charlotte Brontë', leben: '1816 in Thornton (England) – 1855 in Haworth',
     punkte: [

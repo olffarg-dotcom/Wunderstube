@@ -1,0 +1,85 @@
+{
+ "id": "sw10_l04",
+ "kapitel": 10,
+ "kapitelTitel": "Die Mühsalinsel",
+ "level": 4,
+ "titel": "Das Schiff am Strand",
+ "buch": "Der Seewolf (Jack London)",
+ "bild": "buecher/seewolf/bilder/sw10_04_das-schiff-am-strand.svg",
+ "szene": "Am Morgen trete ich vor die Tür und erstarre. Dort am Strand liegt ein Schiff ohne Masten! Seile und zerfetzte Segel hängen über die Bordwand. Ich kenne dieses Schiff. Es ist die Ghost! Leise nehme ich mein Gewehr und klettere hinauf. Kein Mensch ist zu sehen. Die Boote fehlen, alle Kojen sind leer. Sind sie geflohen? Dann drehe ich mich um. Vor mir steht Wolf Larsen und starrt mich an. „Warum schießen Sie nicht?“, fragt er ruhig. Ich ziele auf ihn. Aber mein Finger bewegt sich nicht.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was findet Humphrey am Strand?",
+   "frage": "Was fehlt der Ghost?",
+   "optionen": [
+    {
+     "text": "die Masten",
+     "richtig": true
+    },
+    {
+     "text": "der Bug"
+    },
+    {
+     "text": "der Name"
+    }
+   ],
+   "tipps": [
+    "† Darum kann sie nicht segeln."
+   ],
+   "notiz": "»Sie können es nicht. Sie sind ohnmächtig«, sagt Larsen über Humphreys Gewissen. Vom Koch, der sich so gerächt hat, spricht er fast mit Achtung. Und Humphrey ruft: »Das hat Mugridge nicht schlecht gemacht!«"
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was findet Humphrey am Strand?",
+   "frage": "Wer ist noch an Bord?",
+   "optionen": [
+    {
+     "text": "nur Wolf Larsen",
+     "richtig": true
+    },
+    {
+     "text": "die ganze Mannschaft"
+    },
+    {
+     "text": "der Koch"
+    }
+   ],
+   "tipps": [
+    "† Alle Boote sind fort."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was findet Humphrey am Strand?",
+   "frage": "Warum schießt Humphrey nicht?",
+   "optionen": [
+    {
+     "text": "Er kann keinen Wehrlosen töten.",
+     "richtig": true
+    },
+    {
+     "text": "Er hat kein Gewehr."
+    },
+    {
+     "text": "Er mag Larsen."
+    }
+   ],
+   "tipps": [
+    "† Der Mann vor ihm hat keine Waffe."
+   ]
+  }
+ ],
+ "aufloesung": "„Sie können es nicht“, sagte er. „Sie sind eben ein anständiger Mensch.“ Dann erzählte er: Tod Larsen hatte ihn nachts überfallen, und die ganze Mannschaft lief zu seinem Bruder über. Der Koch hatte vorher heimlich die Halteseile der Masten angeschnitten. Beim ersten Sturm brachen sie ab. Seitdem war er allein mit dem Schiff getrieben.",
+ "belohnung": {
+  "ep": 280,
+  "perlen": 28,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Strandgut",
+  "text": "Was macht man mit einem Schiff, das am Strand angespült wird? Schon im Mittelalter gab es darüber Streit. Heute gehört es weiter seinem Besitzer. Wer etwas findet, muss es melden und bekommt oft einen Finderlohn."
+ },
+ "bildLoesung": "buecher/seewolf/bilder/sw10_04b_warum-schiessen-sie-nicht.svg"
+}

@@ -1,0 +1,48 @@
+{
+  "id": "seewolf",
+  "titel": "Der Seewolf",
+  "untertitel": "nach Jack London",
+  "uebersetzung": "Übersetzung von Erwin Magnus",
+  "autor": "Jack London",
+  "gratisKapitel": [
+    1
+  ],
+  "levelQuelle": "buecher/seewolf/levels",
+  "bilderOrdner": "buecher/seewolf/bilder",
+  "weltkarte": false,
+  "raenge": [
+    [
+      0,
+      "Kajütsjunge",
+      "🧹"
+    ],
+    [
+      1500,
+      "Matrose",
+      "⚓"
+    ],
+    [
+      4500,
+      "Steuermann",
+      "🧭"
+    ],
+    [
+      8500,
+      "Kapitän",
+      "⛵"
+    ]
+  ],
+  "quelleText": "„Der Seewolf“ (The Sea-Wolf, 1904) von Jack London, aus dem Englischen von Erwin Magnus.",
+  "quellen": [
+    {
+      "titel": "The Sea-Wolf (1904)",
+      "url": "https://www.gutenberg.org/ebooks/1074"
+    }
+  ],
+  "autorId": "london",
+  "jahr": "1904",
+  "kurztitel": "Der Seewolf",
+  "klappentext": "Humphrey liebt Bücher und hat noch nie hart gearbeitet. Dann sinkt seine Fähre im Nebel, und ein Robbenschoner fischt ihn auf. An Bord herrscht der Kapitän Wolf Larsen: stark, klug und grausam. Kann Humphrey lernen, auf eigenen Füßen zu stehen?",
+  "genre": "Abenteuer · Seefahrt",
+  "ausgabe": "Übersetzung Erwin Magnus, Ausgabe 1937"
+}

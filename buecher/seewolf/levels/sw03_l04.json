@@ -1,0 +1,85 @@
+{
+ "id": "sw03_l04",
+ "kapitel": 3,
+ "kapitelTitel": "Macht ist Recht",
+ "level": 4,
+ "titel": "Das Kartenspiel",
+ "buch": "Der Seewolf (Jack London)",
+ "bild": "buecher/seewolf/bilder/sw03_04_das-kartenspiel.svg",
+ "szene": "Wolf Larsen lädt den Koch zum Kartenspielen ein. Thomas Mugridge platzt fast vor Stolz! „Ich bin der Sohn eines feinen Herrn“, prahlt er. Der Kapitän füllt sein Glas immer wieder. Er selbst trinkt genauso viel, aber man merkt ihm nichts an. Der Koch verliert ein Spiel nach dem anderen. Am Ende legt er das letzte Geld auf den Tisch und weint. Die Jäger bringen ihn an Deck und kippen ihm kaltes Wasser über den Kopf. Wolf Larsen zählt das Geld. „Genau hundertfünfundachtzig Dollar!“, sagt er. „Wie ich mir dachte.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was steckt hinter dem Kartenspiel?",
+   "frage": "Woher kommt das Geld auf dem Tisch?",
+   "optionen": [
+    {
+     "text": "Es wurde Humphrey gestohlen.",
+     "richtig": true
+    },
+    {
+     "text": "Der Koch hat es gespart."
+    },
+    {
+     "text": "Es lag im Meer."
+    }
+   ],
+   "tipps": [
+    "† Denk an die Zahl 185."
+   ],
+   "notiz": "»Macht ist Recht, das ist alles, was darüber zu sagen ist«, behauptet Wolf Larsen. Humphrey hält dagegen: Er nennt ihn »eine Art Ungeheuer«. Der Kapitän ist nicht einmal beleidigt."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was steckt hinter dem Kartenspiel?",
+   "frage": "Womit prahlt der Koch?",
+   "optionen": [
+    {
+     "text": "mit seinem Vater",
+     "richtig": true
+    },
+    {
+     "text": "mit seinen Muskeln"
+    },
+    {
+     "text": "mit seinem Hund"
+    }
+   ],
+   "tipps": [
+    "† Er will aus einer feinen Familie sein."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was steckt hinter dem Kartenspiel?",
+   "frage": "Wer hat das Geld jetzt?",
+   "optionen": [
+    {
+     "text": "Wolf Larsen",
+     "richtig": true
+    },
+    {
+     "text": "Humphrey"
+    },
+    {
+     "text": "die Jäger"
+    }
+   ],
+   "tipps": [
+    "† Er hat alles gewonnen."
+   ]
+  }
+ ],
+ "aufloesung": "„Das Geld gehört mir, Käptn!“, sagte ich. Er grinste. „Sie meinen: Es hat Ihnen gehört.“ „Das ist nicht recht!“ „Macht ist Recht“, sagte er. „Wer stark ist, hat recht. Wer schwach ist, hat Pech gehabt.“ Dann ließ er sich von mir Gedichte vorlesen. Den ganzen Abend lang!",
+ "belohnung": {
+  "ep": 140,
+  "perlen": 14,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Recht des Stärkeren",
+  "text": "Hat immer der Stärkere recht? Darüber stritten schon die alten Griechen. Heute sorgen Gesetze und Gerichte dafür, dass auch Schwache zu ihrem Recht kommen. Auf der Ghost fehlt genau das."
+ },
+ "bildLoesung": "buecher/seewolf/bilder/sw03_04b_humphrey-liest-vor.svg"
+}

@@ -1,0 +1,174 @@
+{
+ "id": "sw06_l04",
+ "kapitel": 6,
+ "kapitelTitel": "Der große Sturm",
+ "level": 4,
+ "titel": "Boot Nummer vier",
+ "buch": "Der Seewolf (Jack London)",
+ "bild": "buecher/seewolf/bilder/sw06_04_boot-nummer-vier.svg",
+ "szene": "Es ist fast dunkel. Ein drittes Boot treibt vorbei, mit dem Kiel nach oben. Es ist leer. „Nummer vier!“, ruft Oofty-Oofty. Von den Männern ist nichts zu sehen. „Das Boot hole ich mir trotzdem!“, brüllt Wolf Larsen. „Und wenn die ganze Hölle los ist!“ Die Jäger wollen nicht, aber keiner widerspricht ihm lange. Dreimal dreht er das Schiff im tobenden Sturm. Beim ersten Mal fährt er vierzig Fuß daneben. Beim nächsten Mal deckt eine Welle uns ganz zu. Dann trifft er das Boot im Stockdunkeln, als hätte er Katzenaugen.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Steuere die Ghost durch die Wellen zum leeren Boot.",
+   "breite": 7,
+   "hoehe": 10,
+   "wegpunkte": [
+    {
+     "x": 0,
+     "y": 0,
+     "name": "Offenes Meer†"
+    },
+    {
+     "x": 3,
+     "y": 1,
+     "name": "Erster Anlauf"
+    },
+    {
+     "x": 6,
+     "y": 3,
+     "name": "Daneben"
+    },
+    {
+     "x": 4,
+     "y": 5,
+     "name": "Wende"
+    },
+    {
+     "x": 1,
+     "y": 6,
+     "name": "Zweiter Anlauf"
+    },
+    {
+     "x": 3,
+     "y": 9,
+     "name": "Boot vier"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 2,
+     "y": 3,
+     "kurz": "R",
+     "name": "Riesenwelle"
+    },
+    {
+     "x": 3,
+     "y": 3,
+     "kurz": "R",
+     "name": "Riesenwelle"
+    },
+    {
+     "x": 2,
+     "y": 4,
+     "kurz": "R",
+     "name": "Riesenwelle"
+    },
+    {
+     "x": 4,
+     "y": 7,
+     "kurz": "S",
+     "name": "Strudel†"
+    },
+    {
+     "x": 5,
+     "y": 7,
+     "kurz": "S",
+     "name": "Strudel†"
+    },
+    {
+     "x": 3,
+     "y": 7,
+     "kurz": "S",
+     "name": "Strudel†"
+    }
+   ],
+   "zuglimitPuffer": 4,
+   "rasterHinweis": "† Lage frei gezeichnet",
+   "tipps": [
+    "† Fahr rechts um die Riesenwelle und danach weit nach links."
+   ],
+   "minZuege": 22,
+   "notiz": "»Bei Gott! Ich lasse mir mein Boot nicht stehlen – und wenn die ganze Hölle los wäre!«, ruft Wolf Larsen. Humphrey kann den Mut nicht bewundern: »Ich finde nicht, daß es das wert war«."
+  },
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Was geschah an diesem Tag?",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Die Boote fahren zur Jagd"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Der Wind schläft ein"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Der Sturm bricht los"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Humphrey klettert auf den Mast"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Die ersten drei Männer kommen an Bord"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Boot vier wird leer gefunden"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Vor dem Sturm war es ganz still. Das leere Boot kam zum Schluss."
+   ]
+  }
+ ],
+ "aufloesung": "In der Nacht saßen alle in der Kajüte, nass und todmüde. Kelly fehlte. Eine Welle hatte ihn geholt, als wir das Boot retteten. „War das ein leeres Boot wert?“, fragte ich. „Kelly war nicht viel wert“, sagte Wolf Larsen. „Gute Nacht.“ Mir taten die Hände weh, aber sein Satz tat mehr weh.",
+ "belohnung": {
+  "ep": 260,
+  "perlen": 26,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Seenotretter",
+  "text": "Heute helfen in Deutschland die Seenotretter der DGzRS Menschen auf dem Meer. Sie fahren auch bei schwerem Sturm hinaus. Gegründet wurde die Gesellschaft 1865. Sie lebt bis heute von Spenden."
+ },
+ "bildLoesung": "buecher/seewolf/bilder/sw06_04b_in-der-kajuete.svg"
+}

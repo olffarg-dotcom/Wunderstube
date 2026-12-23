@@ -16,6 +16,7 @@ Buecher.verzeichnis([
   { id: 'jane-eyre', titel: 'Jane Eyre', autor: 'Charlotte Brontë', autorId: 'bronte' },
   { id: 'stolz-und-vorurteil', titel: 'Stolz und Vorurteil', autor: 'Jane Austen', autorId: 'austen' },
   { id: 'sherlock-holmes', titel: 'Sherlock Holmes', autor: 'Arthur Conan Doyle', autorId: 'doyle' },
+  { id: 'seewolf', titel: 'Der Seewolf', autor: 'Jack London', autorId: 'london' },
   { id: 'cthulhu', titel: 'Der Ruf des Cthulhu', autor: 'H. P. Lovecraft', autorId: 'lovecraft' },
   { id: 'farbe', titel: 'Die Farbe aus dem All', autor: 'H. P. Lovecraft', autorId: 'lovecraft' },
   { id: 'dunwich', titel: 'Das Grauen von Dunwich', autor: 'H. P. Lovecraft', autorId: 'lovecraft' },
