@@ -565,7 +565,7 @@ body.hb-mini-an #spiel .schirm { bottom: calc(58px + env(safe-area-inset-bottom)
 .bib-hilfe p { margin: 0; }
 .bib-hilfe .bib-neu { font-size: 12px; color: #d9c49a; margin-top: 2px; padding: 2px 0; min-height: 0; }
 .bib-fertig { padding: 6px 16px; }
-.bib-fuss { display: flex; gap: 18px; justify-content: center; padding: 2px 0 4px; }
+.bib-fuss { display: flex; gap: 18px; justify-content: center; padding: 2px 0 4px; align-items: center; }
 .bib-fuss .link { color: #d9c49a; font-size: 12px; }
 .regal-bild { position: relative; flex: none; background: url(../bilder/regal/regal.webp) center / 100% 100% no-repeat; }
 .boden { position: absolute; box-sizing: border-box; }
@@ -601,6 +601,20 @@ body.hb-mini-an #spiel .schirm { bottom: calc(58px + env(safe-area-inset-bottom)
 :root[data-bewegung="wenig"] .bibliothek.ordnen .eintrag { animation: none; outline: 1px dashed rgba(255, 225, 150, .6); }
 .wird-gezogen { opacity: .3; }
 /* 3D-Regal: three.js zeichnet die Bücher, die Knöpfe darüber tragen nur noch Schild und Etikett */
+/* Archiv: zweites Regal (Florian 23.12.2026) */
+.regal-bild.archiv::before { content: ''; position: absolute; inset: 0; background: rgba(25, 12, 0, .38); pointer-events: none; }
+.archiv-schild { position: absolute; left: 50%; top: 1.2%; transform: translateX(-50%); z-index: 2; padding: 2px 14px; font: 600 13px/1.3 Georgia, serif; letter-spacing: 2px;
+  font-variant: small-caps; color: #3a2208; background: linear-gradient(#e9cf8a, #b8913f 55%, #8c6a28); border: 1px solid #5a4012; border-radius: 3px; box-shadow: 0 1px 3px rgba(0,0,0,.6); pointer-events: none; }
+.archiv-leer { position: absolute; left: 18%; right: 18%; top: 40%; z-index: 2; text-align: center; font-size: 13px; color: #f3e6c8; background: rgba(25, 12, 4, .75); padding: 10px; border-radius: 6px; pointer-events: none; }
+.bib-punkte { display: inline-flex; gap: 8px; align-items: center; margin-right: 6px; }
+.bib-punkt { width: 12px; height: 12px; min-width: 0; min-height: 0; padding: 0; border-radius: 50%; border: 1px solid #d9c49a; background: transparent; }
+.bib-punkt.an { background: #d9c49a; }
+.regal-randziel { position: fixed; top: 30%; left: 50%; transform: translateX(-50%); z-index: 60; padding: 8px 16px; border-radius: 18px; background: rgba(42, 26, 14, .92); color: #f3e6c8; border: 1px solid #d9c49a; font-size: 14px; pointer-events: none; }
+.regal-rahmen.von-rechts > .regal-bild { animation: regal-rein-r .28s ease-out; }
+.regal-rahmen.von-links > .regal-bild { animation: regal-rein-l .28s ease-out; }
+@keyframes regal-rein-r { from { transform: translateX(35%); opacity: .3; } }
+@keyframes regal-rein-l { from { transform: translateX(-35%); opacity: .3; } }
+
 /* Regal zoomen (Zwei-Finger-Geste in regal.js) */
 .regal-rahmen { position: relative; flex: none; overflow: hidden; touch-action: none; }
 .regal-rahmen > .regal-bild { transform-origin: 0 0; }
