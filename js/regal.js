@@ -69,15 +69,13 @@
     r.boeden = r.boeden.map(b => (Array.isArray(b) ? b : []).map(e => (Array.isArray(e) ? e : [e]).filter(id => ids.has(id) && !da.has(id) && da.add(id))).filter(e => e.length));
     for (const k of Object.keys(r.x)) if (!da.has(k) || imArchiv.has(k) || !(r.x[k] >= 0 && r.x[k] <= 1)) delete r.x[k];
     const fehlt = [...ids].filter(id => !da.has(id));
-    if (fehlt.length) {
-      // Hat der Leser noch nie selbst geordnet, wird alles neu und gleichmäßig verteilt (Florian 22.12.2026: neue
-      // Bücher sahen oben „reingequetscht“ aus); sonst kommt jedes neue Buch in die größte freie Lücke des Regals.
-      if (!r.sortiert) { r.boeden = anfang(); r.x = { [TRUHE]: 1 }; r.liegend = {}; }
-      else {
-        const gruppen = new Map();
-        for (const id of fehlt) { const w = Buecher.get(id), k = w ? w.autorId : id; gruppen.set(k, [...(gruppen.get(k) || []), id]); }
-        for (const ids of gruppen.values()) einstellen(r, ids);
-      }
+    // Hat der Leser noch nie selbst geordnet, folgt das Regal immer der Grundordnung (auch neuen Fassungen davon;
+    // Florian 22.12.2026: neue Bücher sahen oben „reingequetscht“ aus); sonst kommt jedes neue Buch in die größte Lücke.
+    if (!r.sortiert && (fehlt.length || r.grund !== GRUND)) grundordnung(r);
+    else if (fehlt.length) {
+      const gruppen = new Map();
+      for (const id of fehlt) { const w = Buecher.get(id), k = w ? w.autorId : id; gruppen.set(k, [...(gruppen.get(k) || []), id]); }
+      for (const ids of gruppen.values()) einstellen(r, ids);
     }
     return r;
   }
@@ -126,38 +124,74 @@
     for (const id of ids) { r.boeden[best.n].push([id]); r.x[id] = Math.round(x / W * 10000) / 10000; x += breiteVon([id], best.n) + g; }
     lage(r.boeden[best.n], best.n);
   }
-  // Anfangsordnung: Bücher eines Autors zusammen, die Autoren der Reihe nach so auf die 5 Böden verteilt, dass der
-  // vollste Boden möglichst wenig voll ist (Florian 22.12.2026: unten war alles vollgestopft); die Truhe rechts auf
-  // den Boden mit dem meisten Platz. Passt ein Autor nicht auf einen Boden, wird Buch für Buch verteilt.
+  // Grundordnung (Florian 23.12.2026): nach Genre, darin nach Autor; die ersten drei Lovecraft-Bücher liegen als
+  // Stapel (damit man sieht, dass das geht); die Truhe steht unten rechts. Die Genres verteilen sich so auf die 5 Böden,
+  // dass der vollste Boden möglichst wenig voll ist; ein Autor bleibt zusammen, solange er auf einen Boden passt.
+  const GENRES = ['sf', 'abenteuer', 'krimi', 'grusel', 'klassiker'];
+  const GENRE_FEST = { frankenstein: 'grusel' };
+  function genreVon(w) {
+    if (GENRE_FEST[w.id]) return GENRE_FEST[w.id];
+    const g = w.genre || '';
+    return /science|weltraum/i.test(g) ? 'sf' : /krimi|detektiv|rätsel/i.test(g) ? 'krimi' : /grusel|schauer/i.test(g) ? 'grusel'
+      : /abenteuer|märchen/i.test(g) ? 'abenteuer' : 'klassiker';
+  }
+  const STAPEL_BEISPIEL = 'lovecraft';
   const archivIds = () => new Set(daten(1).boeden.flat(2));
   function anfang() {
     const imArchiv = archivIds(), ws = werke().filter(w => !imArchiv.has(w.id)), g = LUECKE * skala(), N = 5;
+    const liegend = {};
+    // Reihenfolge: Genre, dann Autor in der Reihenfolge des Verzeichnisses, dann Werk
+    const autorRang = new Map(); ws.forEach(w => { if (!autorRang.has(w.autorId)) autorRang.set(w.autorId, autorRang.size); });
+    const sortiert = ws.map((w, i) => ({ w, i, g: GENRES.indexOf(genreVon(w)) }))
+      .sort((a, b) => a.g - b.g || autorRang.get(a.w.autorId) - autorRang.get(b.w.autorId) || a.i - b.i);
     const gruppen = [];
-    for (const w of ws) { const l = gruppen[gruppen.length - 1]; if (l && l.autor === w.autorId) l.ids.push(w.id); else gruppen.push({ autor: w.autorId, ids: [w.id] }); }
-    const teile = gruppen.every(gr => passt([], null, 0) && gr.ids.reduce((a, id) => a + dicke(id) + g, 0) <= innenBreite() - 4) ? gruppen : ws.map(w => ({ ids: [w.id] }));
-    const bw = teile.map(t => t.ids.reduce((a, id) => a + dicke(id) + g, 0));
-    // dp[k][i]: kleinste größte Belegung, wenn die ersten i Teile auf k Böden stehen (Teile bleiben in Reihenfolge)
+    for (const { w, g: gi } of sortiert) {
+      const l = gruppen[gruppen.length - 1];
+      if (l && l.autor === w.autorId && l.genre === gi) l.eintraege.push([w.id]); else gruppen.push({ autor: w.autorId, genre: gi, eintraege: [[w.id]] });
+    }
+    const st = gruppen.find(gr => gr.autor === STAPEL_BEISPIEL && gr.eintraege.length >= 3);
+    if (st) {
+      const stapel = st.eintraege.splice(0, STAPEL_MAX).map(e => e[0]);
+      if (stapel.reduce((a, id) => a + dicke(id), 0) <= Math.min(...[0, 1, 2, 3, 4].map(fachHoehe)) - 2) st.eintraege.unshift(stapel);
+      else st.eintraege.unshift(...stapel.map(id => [id]));
+    }
+    const breite = e => breiteVon(e, 2) + g;
+    const W = innenBreite() - 4, truheW = breiteVon([TRUHE], 4) + g;
+    const teile = gruppen.flatMap(gr => (gr.eintraege.reduce((a, e) => a + breite(e), 0) <= W ? [gr.eintraege] : gr.eintraege.map(e => [e])));
+    const bw = teile.map(t => t.reduce((a, e) => a + breite(e), 0));
+    // dp[k][i]: kleinste größte Belegung, wenn die ersten i Teile auf k Böden stehen (Teile bleiben in Reihenfolge);
+    // auf dem untersten Boden steht zusätzlich die Truhe
     const M = teile.length, dp = [], wahl = [];
     const summe = (i, j) => bw.slice(i, j).reduce((a, x) => a + x, 0);
     for (let k = 0; k <= N; k++) { dp.push(Array(M + 1).fill(Infinity)); wahl.push(Array(M + 1).fill(0)); }
     dp[0][0] = 0;
     for (let k = 1; k <= N; k++) for (let i = 0; i <= M; i++) for (let j = 0; j <= i; j++) {
-      const v = Math.max(dp[k - 1][j], summe(j, i));
+      const v = Math.max(dp[k - 1][j], summe(j, i) + (k === N ? truheW : 0));
       if (v < dp[k][i]) { dp[k][i] = v; wahl[k][i] = j; }
     }
-    const b = [[], [], [], [], []];
-    for (let k = N, i = M; k > 0; k--) { const j = wahl[k][i]; for (let t = j; t < i; t++) b[k - 1].push(...teile[t].ids.map(id => [id])); i = j; }
-    const frei = k => innenBreite() - b[k].reduce((a, e) => a + breiteVon(e, k) + g, 0);
-    const t = [2, 1, 3, 0, 4].reduce((m, k) => (frei(k) > frei(m) + 1 ? k : m), 2);
-    b[t].push([TRUHE]);
-    return b;
+    let b = [[], [], [], [], []];
+    for (let k = N, i = M; k > 0; k--) { const j = wahl[k][i]; for (let t = j; t < i; t++) b[k - 1].push(...teile[t]); i = j; }
+    // Am schönsten: jedes Genre auf seinem eigenen Boden – wenn es höchstens 5 Genres gibt und jedes auf seinen Boden passt
+    const jeGenre = GENRES.map((_, gi) => gruppen.filter(gr => gr.genre === gi).flatMap(gr => gr.eintraege)).filter(l => l.length);
+    if (jeGenre.length <= N) {
+      const versuch = [[], [], [], [], []]; jeGenre.forEach((l, k) => { versuch[k] = l; });
+      if (versuch.every((l, k) => l.reduce((a, e) => a + breite(e), 0) + (k === N - 1 ? truheW : 0) <= W + g)) b = versuch;
+    }
+    b[4].push([TRUHE]);
+    return { boeden: b, liegend };
   }
+  // Regal in die Grundordnung bringen (Neuinstallation, „Alle Bücher neu verteilen“, nie selbst geordnet)
+  const GRUND = 2; // Fassung der Grundordnung: steigt sie, folgen nie selbst geordnete Regale von selbst
+  function grundordnung(r) { const a = anfang(); r.boeden = a.boeden; r.liegend = a.liegend; r.x = { [TRUHE]: 1 }; r.grund = GRUND; }
+
 
   // ---------- Maße (in px des aktuellen Regals) ----------
   let mass = { breite: 390, hoehe: 693 };
   const fachHoehe = n => (B.boeden[n][1] - B.boeden[n][0]) * mass.hoehe;
   const innenBreite = () => (B.innen[1] - B.innen[0]) * mass.breite;
-  const skala = () => fachHoehe(2) / 100; // Buchmaße wachsen mit der Fachhöhe
+  // Buchmaße wachsen mit dem Regal; gemessen an der ungestreckten Höhe, damit ein in die Länge gezogenes Regal
+  // (hohe Handys) nicht dickere Bücher bekommt, als in die Breite passen
+  const skala = () => (B.boeden[2][1] - B.boeden[2][0]) * Math.min(mass.hoehe, mass.breite / B.seiten) / 100;
   // Dicke nach Umfang; schmal genug, dass die Bücher wie Bücher aussehen (Florian 21.12.: Autor nicht mehr auf dem Rücken)
   function dicke(id) { const w = Buecher.get(id); return Math.round((27 + Math.min(9, (w ? w.levels.length : 20) / 6)) * skala()); }
   const TRUHE_B = 120, TRUHE_SEITEN = 251 / 184; // Truhenbild auf die Truhe zugeschnitten (steht so auf dem Boden)
@@ -239,8 +273,8 @@
           : $('button', { 'aria-label': 'Einstellungen', class: 'zahnrad', text: '⚙', onclick: () => Menue.einstellungen(start) })),
       ordnen ? $('div', { class: 'bib-hilfe' },
         $('p', { text: `Ziehen zum Verschieben · Antippen zum Hinlegen oder Aufstellen · Liegende Bücher lassen sich stapeln · An den Bildschirmrand ziehen: ${seite ? 'zurück ins Regal' : 'ins Archiv'}` }),
-        seite ? null : $('button', { class: 'link bib-neu', text: '↺ Alle Bücher neu verteilen', onclick: () => {
-          const r = regal(); r.boeden = anfang(); r.x = { [TRUHE]: 1 }; r.liegend = {}; r.sortiert = false; K.speichern(); start();
+        seite ? null : $('button', { class: 'link bib-neu', text: '↺ Grundordnung (nach Genre und Autor)', onclick: () => {
+          const r = regal(); grundordnung(r); r.sortiert = false; K.speichern(); start();
         } }))
         : $('div', { class: 'bib-knoepfe' }, weiterlesenKnopf(st), weiterhoerenKnopf(st)));
     const d3 = will3d();
