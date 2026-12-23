@@ -16,6 +16,7 @@ Buecher.verzeichnis([
   { id: 'jane-eyre', titel: 'Jane Eyre', autor: 'Charlotte Brontë', autorId: 'bronte' },
   { id: 'stolz-und-vorurteil', titel: 'Stolz und Vorurteil', autor: 'Jane Austen', autorId: 'austen' },
   { id: 'auf-zwei-planeten', titel: 'Auf zwei Planeten', autor: 'Kurd Laßwitz', autorId: 'lasswitz' },
+  { id: 'blindsicht', titel: 'Blindsicht', autor: 'Peter Watts', autorId: 'watts' },
   { id: 'cthulhu', titel: 'Der Ruf des Cthulhu', autor: 'H. P. Lovecraft', autorId: 'lovecraft' },
   { id: 'farbe', titel: 'Die Farbe aus dem All', autor: 'H. P. Lovecraft', autorId: 'lovecraft' },
   { id: 'dunwich', titel: 'Das Grauen von Dunwich', autor: 'H. P. Lovecraft', autorId: 'lovecraft' },

@@ -1,0 +1,100 @@
+{
+ "id": "bs09_l04",
+ "kapitel": 9,
+ "kapitelTitel": "Licht von unten",
+ "level": 4,
+ "titel": "Die Untersuchung",
+ "buch": "Blindsicht (Peter Watts)",
+ "bild": "buecher/blindsicht/bilder/bs09_04_die-untersuchung.webp",
+ "szene": "Cunningham hat das tote Wesen untersucht. Als Bild schwebt es über dem Tisch, die Arme gespreizt wie Wirbelsäulen. „Haut aus einer Art Plastik“, sagt er und raucht. „Keine Mitte, kein Kopf. Und Augen am ganzen Körper, Hunderttausende.“ So viel weiß er sicher. Doch warum konnte ich es nicht sehen? Das kann er nicht erklären. Auch nicht, wovon es lebt. Und woher nimmt es die Kraft, sich so schnell zu bewegen, ganz ohne Sauerstoff? Er zuckt die Achseln. Susan gibt dem Wesen einen Namen: Scrambler. „Dann ist es also intelligent“, flüstert sie.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Was ist sicher, was ist noch ein Rätsel?",
+   "tafeln": [
+    {
+     "id": "t1",
+     "name": "Gesichert"
+    },
+    {
+     "id": "t2",
+     "name": "Ungeklärt"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Haut wie aus Plastik",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Augen am ganzen Körper",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Kein Kopf und keine Mitte",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Warum Siri es nicht sah",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Wovon es lebt",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Woher es so viel Kraft hat",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 3,
+   "tipps": [
+    "† Was man an dem toten Wesen sehen kann, ist sicher."
+   ],
+   "notiz": "»Vielleicht nicht mehr als ein weißes Blutkörperchen mit Greifarmen.« Cunningham hält das Wesen für einen Teil von etwas Größerem. »Aber wenn ihr richtige Antworten wollt, dann holt mir ein lebendiges.«"
+  }
+ ],
+ "aufloesung": "„Nicht im Entferntesten“, sagte Cunningham. Alle seine Nerven brauche es zum Sehen und Bewegen. „Es ist ein Wunder. Und dumm wie Bohnenstroh.“ Ich sah, wie die anderen aufatmeten. Es war kein Jemand gewesen. Mit Sachbeschädigung lebt es sich leichter als mit Mord.",
+ "belohnung": {
+  "ep": 160,
+  "perlen": 16,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Denken mit den Armen",
+  "text": "Ein Krake hat etwa 500 Millionen Nervenzellen. Zwei Drittel davon sitzen nicht im Kopf, sondern in den Armen. Jeder Arm kann manches allein entscheiden. Kraken gelten trotzdem als recht klug."
+ },
+ "bildLoesung": "buecher/blindsicht/bilder/bs09_04b_sie-atmen-auf.webp"
+}

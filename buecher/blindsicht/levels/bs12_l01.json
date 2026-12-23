@@ -1,0 +1,125 @@
+{
+ "id": "bs12_l01",
+ "kapitel": 12,
+ "kapitelTitel": "Endspiel",
+ "level": 1,
+ "titel": "Der Schuss",
+ "buch": "Blindsicht (Peter Watts)",
+ "bild": "buecher/blindsicht/bilder/bs12_01_der-schuss.webp",
+ "szene": "Neun Tage zu früh! Alarm. Wir stürzen in die Trommel, dorthin, wo das Schiff am dicksten ist. Auf der Anzeige sehe ich, was geschehen ist: Rorschach hat geschossen, genau aus dem toten Winkel unserer zwei Geschütze. Die Laborkammer mit den Gefangenen ist aufgerissen wie ein Ballon. Zwei dünne, sternförmige Gestalten fliegen heraus, die Arme weit gespreizt. Sie wollen nach Hause. Auf Rorschachs Rumpf öffnen sich Münder. Hunderte Scrambler quellen hervor, haken sich unter und bilden lange Ketten. Sie strecken sich ihnen entgegen.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Finde fünf Dinge im All.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "Aufgerissene Laborkammer",
+     "x": 42.0,
+     "y": 22.0,
+     "r": 18.0,
+     "flaechen": [
+      {
+       "x": 24,
+       "y": 10,
+       "w": 36,
+       "h": 24
+      }
+     ]
+    },
+    {
+     "id": "z2",
+     "name": "Zwei fliehende Gestalten",
+     "x": 15.0,
+     "y": 13.0,
+     "r": 9.0,
+     "flaechen": [
+      {
+       "x": 6,
+       "y": 7,
+       "w": 18,
+       "h": 12
+      },
+      {
+       "x": 68,
+       "y": 0,
+       "w": 30,
+       "h": 19
+      }
+     ]
+    },
+    {
+     "id": "z3",
+     "name": "Kette aus Scramblern",
+     "x": 76.0,
+     "y": 41.5,
+     "r": 16.0,
+     "flaechen": [
+      {
+       "x": 60,
+       "y": 31,
+       "w": 32,
+       "h": 21
+      },
+      {
+       "x": 50,
+       "y": 52,
+       "w": 32,
+       "h": 11
+      }
+     ]
+    },
+    {
+     "id": "z4",
+     "name": "Offener Mund im Rumpf",
+     "x": 47.0,
+     "y": 72.5,
+     "r": 15.0,
+     "flaechen": [
+      {
+       "x": 32,
+       "y": 64,
+       "w": 30,
+       "h": 17
+      }
+     ]
+    },
+    {
+     "id": "z5",
+     "name": "Geschütz",
+     "x": 8.5,
+     "y": 28.5,
+     "r": 8.5,
+     "flaechen": [
+      {
+       "x": 0,
+       "y": 23,
+       "w": 17,
+       "h": 11
+      }
+     ]
+    }
+   ],
+   "stoerer": [],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Hier ist nichts Gesuchtes.",
+   "tipps": [
+    "† Die Kette wächst aus Rorschachs Rumpf. Das Geschütz ist kantig wie ein Würfel."
+   ],
+   "notiz": "»Die Abschlussfeier kam neun Tage zu früh.« So bitter nennt Siri den Kampf. Fünfzehn Tage hatte Sarasti vorausgesagt. Diesmal hat er sich geirrt."
+  }
+ ],
+ "aufloesung": "Unsere Geschütze waren schneller. Keiner der beiden kam lebend an. Aber die Ketten fingen auf, was von ihnen übrig war, und nahmen es mit. „Robert, Susan, Außeneinsatz“, befahl Sarasti. Sie sollten die Proben aus dem Labor retten. Susan zitterte vor Angst. Nicht einmischen, dachte ich. Nur beobachten. „Schon gut“, sagte ich. „Ich gehe.“",
+ "belohnung": {
+  "ep": 180,
+  "perlen": 18,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Brücken aus Ameisen",
+  "text": "Treiberameisen und Weberameisen haken sich aneinander und bilden Brücken und Ketten, über die die anderen laufen. Keine gibt dafür einen Befehl. Jede folgt nur einfachen Regeln."
+ },
+ "bildLoesung": "buecher/blindsicht/bilder/bs12_01b_ich-gehe.webp"
+}

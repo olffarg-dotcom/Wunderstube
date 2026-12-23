@@ -1,0 +1,92 @@
+{
+ "id": "bs11_l05",
+ "kapitel": 11,
+ "kapitelTitel": "Stell dir vor, du bist ein Scrambler",
+ "level": 5,
+ "titel": "Das Signal als Angriff",
+ "buch": "Blindsicht (Peter Watts)",
+ "bild": "buecher/blindsicht/bilder/bs11_05_das-signal-als-angriff.webp",
+ "szene": "„Stell dir vor, du bist ein Scrambler“, flüstert Sascha. Sie weint.\nDu bist klug. Du planst, du baust Schiffe. Aber da ist niemand in dir, der „Ich“ sagt. Du merkst nicht, dass es dich gibt. Eines Tages erreicht dich ein Signal, von Menschen. Es sieht klug aus, also entschlüsselst du es. Heraus kommen Sätze über Gefühle, über „ich“ und „wir“. Für dich ergeben sie keinen Sinn. Kein Nutzen, nichts. Aber sie haben dich Zeit und Kraft gekostet. Wer schickt so etwas? Kein Freund. Es kann nur eines sein: ein Angriff.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Denke wie ein Scrambler. Ordne die Schritte.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Ein Signal kommt an"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Es sieht klug aus"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Du entschlüsselst es"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Es ergibt keinen Sinn"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Es hat nur Kraft gekostet"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Es ist ein Angriff"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 3,
+   "tipps": [
+    "† Zuerst sieht das Signal nützlich aus. Der Schluss kommt erst, wenn die Kraft vergeudet ist."
+   ],
+   "notiz": "»Das Signal ist ein Virus.« Und etwas später: »Wie sagt man *Wir kommen in Frieden*, wenn schon die Worte ein kriegerischer Akt sind?« Susan wehrt sich noch gegen den Gedanken. Ihr ganzes Leben beruht darauf, dass Reden hilft."
+  }
+ ],
+ "aufloesung": "Unsere Worte selbst waren der Angriff. Darum redeten sie nicht mit uns. Und Streck? Susan hatte ihn gefragt, was da sei, und er ließ den Scrambler aus. Er hatte die Frage anders verstanden: Was hier weiß, dass es da ist? „O Gott“, flüsterte ich. „Ich glaube, Sarasti hat recht.“ Da begann die Theseus zu heulen.",
+ "belohnung": {
+  "ep": 190,
+  "perlen": 19,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Post an die Sterne",
+  "text": "1974 schickten Forscher vom Radioteleskop in Arecibo eine Botschaft ins All, ein Bild aus 1679 Zeichen. Ihr Ziel ist etwa 25.000 Lichtjahre entfernt. Manche Forscher warnen davor, so auf uns aufmerksam zu machen."
+ },
+ "bildLoesung": "buecher/blindsicht/bilder/bs11_05b_alarm.webp"
+}

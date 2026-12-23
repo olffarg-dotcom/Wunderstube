@@ -455,6 +455,38 @@ def auf_zwei_planeten():
     schreiben('auf-zwei-planeten', kapitel, anker, 'Erstausgabe 1897, Schreibung angeglichen, sonst', feste_teile=True, schluss_min=60)
 
 
+def blindsicht():
+    """Eigene Übersetzung (Claude, 22.12.2026) von Watts 2006, CC BY-NC-SA 3.0. Der Text kommt aus teile.json der Vertonung
+    (audio-original/arbeit): angezeigt wird genau, was gesprochen ist. Teile und Aufnahmen (b1kNN_NN.m4a) stehen fest."""
+    pfad = os.path.join(QUELLE, 'blindsight', 'audio-original', 'arbeit', 'teile.json')
+    if not os.path.exists(pfad): return
+    d = json.load(open(pfad, encoding='utf-8'))
+    text = {t: [a for s in ss for a in d['stuecke'][s].split('\n\n')] for t, ss in d['teile'].items()}
+    absaetze = [(t, i, a) for t in text for i, a in enumerate(text[t]) if t not in ('b1k01_01', 'b1k01_02') and not t.startswith('b1k25')]
+    anker = anker_setzen(absaetze, sorted(levels('blindsicht'), key=lambda l: l['id']))
+    odir = os.path.join(APP, 'buecher', 'blindsicht', 'original'); os.makedirs(odir, exist_ok=True)
+    bild, index, texte = min(anker.items(), key=lambda x: x[0])[1], [], {}
+    for nr, k in enumerate(d['kapitel'], 1):
+        teile = []
+        for t in k['teile']:
+            if (t, 0) in anker: bild = anker[t, 0]
+            teil, pos, wechsel = {'id': t, 'bild': bild, 'text': '\n'.join(text[t])}, 0, []
+            for i, a in enumerate(text[t]):
+                if i and (t, i) in anker: bild = anker[t, i]; wechsel.append([pos, bild])
+                pos += len(a) + 1
+            if wechsel: teil['bilder'] = wechsel
+            teile.append(teil); texte[t] = teil['text']
+        eintrag = {'id': k['id'], 'band': 1, 'nr': nr, 'titel': k['titel'], 'teile': teile}
+        open(os.path.join(odir, k['id'] + '.js'), 'w', encoding='utf-8').write(
+            '// AUTOMATISCH ERZEUGT von tools/erzeugen/original_weitere.py – Blindsight von Peter Watts (2006), eigene Übersetzung, CC BY-NC-SA 3.0\n'
+            'Buecher.original("blindsicht", ' + json.dumps(eintrag, ensure_ascii=False) + ');\n')
+        index.append({'id': k['id'], 'band': 1, 'nr': nr, 'titel': k['titel'], 'teile': k['teile'], 'zeichen': sum(len(t['text']) for t in teile),
+                      'bilder': sum(1 for t, _ in anker if t in k['teile'])})
+    json.dump(index, open(os.path.join(odir, 'index.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
+    json.dump(texte, open(os.path.join(APP, 'tools', 'hoerfassung', 'original-texte-blindsicht.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
+    print(f'Original blindsicht: {len(index)} Kapitel, {len(texte)} Teile, {len(anker)} Bildanker')
+
+
 ziel = sys.argv[2:] or ['poe', 'schatzinsel', 'silbersee', 'zeitmaschine']
 if 'poe' in ziel: poe()
 if 'schatzinsel' in ziel: schatzinsel()
@@ -466,3 +498,4 @@ if 'robinson' in ziel: robinson()
 if 'jane-eyre' in ziel: jane_eyre()
 if 'stolz-und-vorurteil' in ziel: stolz_und_vorurteil()
 if 'auf-zwei-planeten' in ziel: auf_zwei_planeten()
+if 'blindsicht' in ziel: blindsicht()

@@ -1,0 +1,97 @@
+{
+ "id": "bs05_l05",
+ "kapitel": 5,
+ "kapitelTitel": "Etwas antwortet",
+ "level": 5,
+ "titel": "Jack fliegt hinein",
+ "buch": "Blindsicht (Peter Watts)",
+ "bild": "buecher/blindsicht/bilder/bs05_05_jack-fliegt-hinein.webp",
+ "szene": "„Jetzt gehen wir hinein“, sagt Sarasti. Unsere Sonde heißt Jack. Leise löst sie sich vom Schiff und versteckt sich im Strom der fallenden Felsen. Dicht vor Rorschach bremst sie. Unsichtbare Ringe aus Magnetkraft liegen rund um das Ding. Wer ihnen zu nahe kommt, den trifft ein Schlag. „Hallo, Theseus“, sagt die Stimme freundlich. „Ich sehe euch.“ Wir antworten nicht. Sie wird lauter. Euer Kurs ist inakzeptabel! Wollt ihr einen Krieg anfangen? Bates beißt die Zähne zusammen und steuert. Jack muss auf der gerippten Haut zwischen den Stacheln landen.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Bringe die Sonde Jack ans Ziel.",
+   "breite": 7,
+   "hoehe": 10,
+   "wegpunkte": [
+    {
+     "x": 0,
+     "y": 0,
+     "name": "Vom Schiff lösen"
+    },
+    {
+     "x": 4,
+     "y": 2,
+     "name": "Im Felsenstrom"
+    },
+    {
+     "x": 5,
+     "y": 6,
+     "name": "Bremsen"
+    },
+    {
+     "x": 2,
+     "y": 8,
+     "name": "Gerippte Haut"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 2,
+     "y": 4,
+     "kurz": "E",
+     "name": "Erster Magnetring"
+    },
+    {
+     "x": 3,
+     "y": 4,
+     "kurz": "E",
+     "name": "Erster Magnetring"
+    },
+    {
+     "x": 4,
+     "y": 4,
+     "kurz": "E",
+     "name": "Erster Magnetring"
+    },
+    {
+     "x": 3,
+     "y": 7,
+     "kurz": "Z",
+     "name": "Zweiter Magnetring"
+    },
+    {
+     "x": 4,
+     "y": 7,
+     "kurz": "Z",
+     "name": "Zweiter Magnetring"
+    },
+    {
+     "x": 4,
+     "y": 8,
+     "kurz": "Z",
+     "name": "Zweiter Magnetring"
+    }
+   ],
+   "zuglimitPuffer": 4,
+   "rasterHinweis": "† Lage frei gezeichnet",
+   "tipps": [
+    "† Rechts am ersten Ring vorbei. Danach links um den zweiten herum."
+   ],
+   "minZuege": 16,
+   "notiz": "»Ihr denkt, wir sind bloß ein *Chinesisches Zimmer*«, höhnt Rorschach. »Euer Fehler, *Theseus*.« Woher kennt es den Ausdruck? »Stell dir eine Dornenkrone vor«, so beginnt Siri, »verdreht, dunkel, ohne jeden Glanz«."
+  }
+ ],
+ "aufloesung": "Jack blieb haften, und schlagartig war Rorschach sichtbar, nackt und schwarz. Es war kein bisschen schön. Eine verdrehte Dornenkrone, groß wie eine Stadt, durchzuckt von Blitzen. „Jetzt ist es zu spät“, sagte etwas tief aus dem Innern. „Jetzt seid ihr alle tot. Und Susan? Dich holen wir zuerst.“",
+ "belohnung": {
+  "ep": 150,
+  "perlen": 15,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Magnetfelder sichtbar machen",
+  "text": "Streust du Eisenspäne auf ein Papier über einem Magneten, zeichnen sie seine Linien nach. Genauso macht es Jack: Er wirft Millionen feiner Metallnadeln aus und sieht zu, wohin sie fliegen. Versuch"
+ },
+ "bildLoesung": "buecher/blindsicht/bilder/bs05_05b_die-dornenkrone.webp"
+}

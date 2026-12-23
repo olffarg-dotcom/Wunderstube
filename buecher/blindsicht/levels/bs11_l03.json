@@ -1,0 +1,104 @@
+{
+ "id": "bs11_l03",
+ "kapitel": 11,
+ "kapitelTitel": "Stell dir vor, du bist ein Scrambler",
+ "level": 3,
+ "titel": "Wozu Bewusstsein?",
+ "buch": "Blindsicht (Peter Watts)",
+ "bild": "buecher/blindsicht/bilder/bs11_03_wozu-bewusstsein.webp",
+ "szene": "Ich liege im Dunkeln in meinem Zelt. Meine Hand steckt in einem Verband. Draußen in der Trommel streiten sie, und ich höre heimlich mit. Wozu ist es gut, dass wir „Ich“ sagen? „Es muss nützlich sein“, sagt Susan, „sonst wäre es längst verschwunden. Und wir haben uns doch durchgesetzt!“ Sarasti widerspricht: „Sie sind wie Vögel auf einer einsamen Insel. Sie hatten nur nie echte Gegner. Ihr Bewusstsein macht Sie langsam.“† Cunningham denkt noch weiter: „Vielleicht ist es bloß ein Konstruktionsfehler. Ein kluger Automat würde gar nicht auffallen. Er würde einfach alle nachahmen.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Wer denkt was über das Bewusstsein?",
+   "tafeln": [
+    {
+     "id": "t1",
+     "name": "Susan"
+    },
+    {
+     "id": "t2",
+     "name": "Sarasti"
+    },
+    {
+     "id": "t3",
+     "name": "Cunningham"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Es muss nützlich sein.",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Wir haben uns durchgesetzt.",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Sie hatten nie echte Gegner.",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Es macht Sie langsam.",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Es ist ein Konstruktionsfehler.",
+     "passt": [
+      {
+       "tafel": "t3",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Ein kluger Automat fällt nicht auf.",
+     "passt": [
+      {
+       "tafel": "t3",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 3,
+   "tipps": [
+    "† Susan verteidigt es. Sarasti hält es für eine Bremse. Cunningham hält es für ein Versehen."
+   ],
+   "notiz": "»Nicht einmal bemerken, dass er existiert.« So beschreibt Cunningham den Automaten. Siri fragt sich beim Lesen: »Aber wer schaut aus *dessen* Augen heraus?« Er meint das kleine Ding hinter den eigenen Augen, das „Ich“ sagt."
+  }
+ ],
+ "aufloesung": "Dann sprach Cunningham von einem perfekten Schauspieler, der nichts fühlt und es nicht einmal merkt. „Klingt das nach jemandem, den wir kennen?“, fragte er. Meinte er mich? Tagelang las ich alles, was Menschen je über das Bewusstsein gedacht haben. Alle fragten, was es ist. Fast niemand fragte, wozu es gut ist.",
+ "belohnung": {
+  "ep": 180,
+  "perlen": 18,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Eine halbe Sekunde früher",
+  "text": "Benjamin Libet maß 1983 die Hirnströme von Menschen, die einen Finger bewegen sollten. Das Gehirn begann damit, bevor sie sich dazu entschlossen fühlten. Was das für den freien Willen bedeutet, ist bis heute umstritten."
+ },
+ "bildLoesung": "buecher/blindsicht/bilder/bs11_03b_wer-bin-ich.webp"
+}

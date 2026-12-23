@@ -305,10 +305,18 @@
     return el;
   }
 
+  function klickSchlucken() {
+    const weg = e => { e.preventDefault(); e.stopPropagation(); };
+    document.addEventListener('click', weg, true);
+    setTimeout(() => document.removeEventListener('click', weg, true), 450);
+  }
   // ---------- Bedienung: Tippen öffnet, langer Druck ordnet, Ziehen verschiebt ----------
   function bedienung(el, e, n, i) {
     let start = null, timer = null, geist = null, ziel = null, lang = false, griff = 0;
     const oeffnen = ev => {
+      // Geöffnet wird schon beim Loslassen (pointerup). Der Klick, den der Browser danach an derselben Stelle auslöst,
+      // träfe sonst den neuen Schirm, z. B. eine Spielkachel der Wunderstube (Florian 22.12.2026: „springt ins letzte Spiel“).
+      if (ev && ev.type === 'pointerup') klickSchlucken();
       const b = ev && ev.target.closest && ev.target.closest('.regal-buch');
       if (e[0] === TRUHE) { if (window.Zeitvertreib) Zeitvertreib.sammlung(); return; }
       buchseite(b ? b.dataset.id : e[0]);
@@ -341,7 +349,7 @@
       const s = start; start = null;
       if (geist) { geist.remove(); geist = null; el.classList.remove('wird-gezogen'); zielZeigen(null); if (!abbruch && ziel) ablegen(e, n, ziel); else zeichnen3d(); ziel = null; return; }
       if (abbruch || zoomGeste) return;
-      if (ordnen) drehen(e, n, s.ziel); else oeffnen(ev);
+      if (ordnen) drehen(e, n, s.ziel); else oeffnen({ target: s.ziel }); // Ziel vom Antippen: pointerup trifft wegen setPointerCapture den Stapel
     };
     el.addEventListener('pointerup', ev => ende(ev, false));
     el.addEventListener('pointercancel', ev => ende(ev, true));
@@ -483,7 +491,7 @@
     const st = K.stand(), l = Spiel.aktuellesLevel(), p = fortschritt(id), fertig = p >= 100;
     const anzahl = w.levels.length, geloest = w.levels.filter(x => (st.sterne[x.id] || 0) > 0).length;
     const hSpiel = (st.hoerPos || {})['spiel:' + id], hOrig = (st.hoerPos || {})['original:' + id];
-    const origFrei = !!((st.originalFrei || {})[id] || (anzahl && geloest === anzahl));
+    const origFrei = !!(w.originalOffen || (st.originalFrei || {})[id] || (anzahl && geloest === anzahl));
     const bild = (w.levels[0] || {}).bild;
     const zurueck = () => start();
     Spiel.zeige($('div', { class: 'schirm uebersicht buchseite' },
@@ -496,6 +504,7 @@
       $('p', { class: 'bs-autor', text: [w.autor, w.jahr].filter(Boolean).join(' · ') }),
       w.genre ? $('p', { class: 'bs-genre', text: w.genre }) : null,
       w.klappentext ? $('p', { class: 'bs-klappe', text: w.klappentext }) : $('p', { class: 'bs-klappe leer', text: w.untertitel || '' }),
+      w.altersHinweis ? $('p', { class: 'hinweis-klein', text: w.altersHinweis }) : null,
       $('div', { class: 'bs-knoepfe' },
         $('button', { class: 'haupt bs-breit', onclick: () => lesen(id, l) },
           $('span', { text: fertig ? 'Nochmal lesen' : geloest ? 'Weiterlesen' : 'Lesen beginnen' }),

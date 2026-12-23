@@ -1,0 +1,90 @@
+{
+ "id": "bs09_l05",
+ "kapitel": 9,
+ "kapitelTitel": "Licht von unten",
+ "level": 5,
+ "titel": "Pags Rat",
+ "buch": "Blindsicht (Peter Watts)",
+ "bild": "buecher/blindsicht/bilder/bs09_05_pags-rat.webp",
+ "szene": "Stell dir vor, du bist Pag. Dein Freund Siri sitzt dir in einer Bar gegenüber und versteht nicht, warum Chelsea weint. Er hat sich heimlich ein künstliches Ebenbild von ihr gemacht, eines, das nie streitet. „Alles ist Strategie“, sagt er. Du kennst ihn, seit ihr Kinder wart. Chelsea will keine Lügen hören. Sie will, dass es wahr ist, wenn er sagt, dass er sie liebt. Und kalt ist er nicht, auch wenn er das glaubt. Er hat sich das Mitgefühl selbst neu erfunden, fast aus dem Nichts. Damals auf dem Spielplatz hat er dir geholfen. Das zählt.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "ueberzeugen",
+   "aufgabe": "Sprich für Pag und hilf deinem Freund.",
+   "gegenueber": "Siri",
+   "anzeige": "Siri†",
+   "stufen": [
+    "abweisend†",
+    "nachdenklich†",
+    "berührt†"
+   ],
+   "reaktion": "† Siri verschränkt die Arme.",
+   "runden": [
+    {
+     "einwand": "Soll ich ihr sagen, dass mich ihr Anblick manchmal stört?",
+     "karten": [
+      {
+       "text": "Sie will nicht, dass du lügst. Sie will, dass es wahr ist.",
+       "richtig": true
+      },
+      {
+       "text": "† Lüg sie einfach besser an."
+      },
+      {
+       "text": "† Sag ihr gar nichts mehr."
+      }
+     ],
+     "antwort": "† Siri dreht sein Glas in den Händen."
+    },
+    {
+     "einwand": "Alles ist nur Strategie.",
+     "karten": [
+      {
+       "text": "Wir sind Fühlmaschinen, die zufällig denken.",
+       "richtig": true
+      },
+      {
+       "text": "† Stimmt, Gefühle gibt es nicht."
+      },
+      {
+       "text": "† Dann brauchst du eine bessere Strategie."
+      }
+     ],
+     "antwort": "† Siri schaut dich lange an."
+    },
+    {
+     "einwand": "Ich beobachte bloß. Mitgefühl habe ich nicht.",
+     "karten": [
+      {
+       "text": "Du hast es dir selbst gebaut, und du hast mir geholfen.",
+       "richtig": true
+      },
+      {
+       "text": "† Dann bist du eben kein Mensch."
+      },
+      {
+       "text": "† Das lernst du nie."
+      }
+     ],
+     "antwort": "† Siri sagt eine Weile nichts."
+    }
+   ],
+   "tipps": [
+    "† Pag kennt Siri seit der Kindheit. Er widerspricht ihm, aber er macht ihn nicht schlecht."
+   ],
+   "notiz": "»Menschen sind nicht *rational*. *Du* bist nicht rational.« Pag ist sicher, dass beide Siris ihm damals geholfen hätten: der alte aus Mitgefühl, der neue mit einem Flussdiagramm, zusammengebastelt »aus Ersatzteilen«. Umso größer sei seine Leistung."
+  }
+ ],
+ "aufloesung": "Wir stießen an. Pag fragte, ob ich mich an den anderen Siri erinnere, den vor der Operation. „Ich träume manchmal, dass ich er bin“, sagte ich. „Alles ist dann farbiger.“ Und woher ich das wisse, wenn ich die Träume vergesse? Ich musste nachdenken. „Ich wache lächelnd auf“, sagte ich.",
+ "belohnung": {
+  "ep": 170,
+  "perlen": 17,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Gehen mit den Augen",
+  "text": "Der Brite Ian Waterman verlor mit neunzehn Jahren durch eine Krankheit das Gefühl für seinen Körper. Er lernte wieder zu gehen, indem er jeden Schritt mit den Augen lenkte. Ging das Licht aus, fiel er hin. Von solchen Menschen erzählt Pag im Buch."
+ },
+ "bildLoesung": "buecher/blindsicht/bilder/bs09_05b_ich-wache-laechelnd-auf.webp"
+}

@@ -1,0 +1,104 @@
+{
+ "id": "bs07_l05",
+ "kapitel": 7,
+ "kapitelTitel": "Hier spukt es",
+ "level": 5,
+ "titel": "Muster im Kopf",
+ "buch": "Blindsicht (Peter Watts)",
+ "bild": "buecher/blindsicht/bilder/bs07_05_muster-im-kopf.webp",
+ "szene": "Ich wache in meinem Sarg auf und sehe einen Arm. Grau, glänzend, mit viel zu vielen Gelenken. Dann ist er weg. Szpindel zuckt nur die Achseln: Die Magnetfelder wirken nach. „Gewöhn dich dran.“ Er hat gerade Susan untersucht. Sie sah leuchtende Muster und hält sie für Rorschachs Sprache. „Solche Muster stecken in jedem Kopf“, sagt er. Bates wusste, dass sie tot war, so sicher, wie du weißt, dass du lebst. Sie sagte, sie sei nirgends. Und er selbst? Er war überzeugt, dass er blind war, und griff doch fast richtig nach der Batterie.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Wer hat was erlebt?",
+   "tafeln": [
+    {
+     "id": "t1",
+     "name": "Susan"
+    },
+    {
+     "id": "t2",
+     "name": "Bates"
+    },
+    {
+     "id": "t3",
+     "name": "Szpindel"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Sah leuchtende Muster",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Hielt sie für eine Sprache",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "War sicher, tot zu sein",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Sagte, sie sei nirgends",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Glaubte, er sei blind",
+     "passt": [
+      {
+       "tafel": "t3",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Griff fast richtig nach der Batterie",
+     "passt": [
+      {
+       "tafel": "t3",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 3,
+   "tipps": [
+    "† Eine sah etwas, einer sah nichts, und eine war sich sicher, dass sie nicht mehr da ist."
+   ],
+   "notiz": "»Sie hat's nicht geglaubt. Sie hat's *gewusst*.« So erklärt Szpindel, was mit Bates geschah. Und Siri fällt noch etwas ein: »*Der Spiegel hat es nicht gezeigt*.«"
+  }
+ ],
+ "aufloesung": "Das Gehirn hat Anzeigen, erklärte er, wie ein Auto. Klemmt die Anzeige, denkst du, der Tank ist leer. Reingehen und nachsehen kannst du nicht. Ich nickte. Eines sagte ich ihm nicht: dass ich solche Arme schon gesehen hatte, bevor wir überhaupt in Rorschach waren.",
+ "belohnung": {
+  "ep": 150,
+  "perlen": 15,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Lebende Tote",
+  "text": "Das Cotard-Syndrom ist sehr selten und wirklich beschrieben. Betroffene sind überzeugt, tot zu sein oder nicht zu existieren. Argumente helfen nicht. Benannt ist es nach einem französischen Arzt, der es um 1880 beschrieb."
+ },
+ "bildLoesung": "buecher/blindsicht/bilder/bs07_05b_der-arm.webp"
+}

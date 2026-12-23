@@ -1,0 +1,119 @@
+{
+ "id": "bs07_l02",
+ "kapitel": 7,
+ "kapitelTitel": "Hier spukt es",
+ "level": 2,
+ "titel": "Etwas am Rand des Blicks",
+ "buch": "Blindsicht (Peter Watts)",
+ "bild": "buecher/blindsicht/bilder/bs07_02_am-rand-des-blicks.webp",
+ "szene": "Hier spukt es. Die Wände glitzern schwarz, und immer kriecht etwas im Augenwinkel. Drehe ich mich um, ist da nichts. Das ist nur in deinem Kopf, sage ich mir. Starke Magnetfelder machen Gespenster. Dann wird es schlimmer. „Ich bin blind!“, ruft Szpindel. Cruncher starrt auf sein Bein und hält es nicht für seins. Bates wirft Szpindel eine Batterie zu, und er greift nur knapp daneben. Ich ziehe an der Leine, und unser Schutzzelt bläht sich auf. Zwei Roboter wachen. Alle hinein! Nur Bates bleibt draußen. „Ich bin sowieso tot“, sagt sie und schließt uns ein.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Was ist wirklich da? Finde fünf Dinge.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "Roboter",
+     "x": 24.0,
+     "y": 72.0,
+     "r": 18.0,
+     "flaechen": [
+      {
+       "x": 6,
+       "y": 57,
+       "w": 36,
+       "h": 30
+      }
+     ]
+    },
+    {
+     "id": "z2",
+     "name": "Aufgeblähtes Schutzzelt",
+     "x": 25.0,
+     "y": 40.5,
+     "r": 14.0,
+     "flaechen": [
+      {
+       "x": 11,
+       "y": 31,
+       "w": 28,
+       "h": 19
+      },
+      {
+       "x": 49,
+       "y": 34,
+       "w": 14,
+       "h": 16
+      }
+     ]
+    },
+    {
+     "id": "z3",
+     "name": "Fliegende Batterie",
+     "x": 72.5,
+     "y": 68.0,
+     "r": 6.5,
+     "flaechen": [
+      {
+       "x": 66,
+       "y": 64,
+       "w": 13,
+       "h": 8
+      }
+     ]
+    },
+    {
+     "id": "z4",
+     "name": "Leine",
+     "x": 77.5,
+     "y": 51.5,
+     "r": 11.6,
+     "flaechen": [
+      {
+       "x": 55,
+       "y": 45,
+       "w": 45,
+       "h": 13
+      }
+     ]
+    },
+    {
+     "id": "z5",
+     "name": "Bates vor dem Zelt",
+     "x": 44.0,
+     "y": 48.0,
+     "r": 5.0,
+     "flaechen": [
+      {
+       "x": 39,
+       "y": 41,
+       "w": 10,
+       "h": 14
+      }
+     ]
+    }
+   ],
+   "stoerer": [],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Da ist nichts.†",
+   "tipps": [
+    "† Alles, was nur ein Schatten ist, zählt nicht."
+   ],
+   "notiz": "»Du sagst dir, dass es größtenteils in deinem Kopf ist.« Susan findet, was sie sieht, wunderschön. Sie ist sicher, dass Rorschach durch diese Felder spricht. *Tesla* ist das Maß für die Stärke eines Magnetfelds."
+  }
+ ],
+ "aufloesung": "Im Zelt verstummten die Flüsterer. Szpindel konnte wieder sehen. Cruncher ließ von dem Bein ab. Draußen schwebte eine Gestalt in Amandas Anzug. Ich lese Menschen, so wie andere Leute Bücher lesen. An ihr war nichts mehr zu lesen, nicht mehr als an einer Schaufensterpuppe.",
+ "belohnung": {
+  "ep": 130,
+  "perlen": 13,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Gespenster aus Magnetkraft",
+  "text": "Magnetische Impulse von außen können das Gehirn anregen. Ärzte nutzen das gegen Depressionen. Manche Menschen sehen dabei Lichtblitze. Dass Magnetfelder auch das Gefühl einer fremden Nähe erzeugen, wurde behauptet, ist aber umstritten."
+ },
+ "bildLoesung": "buecher/blindsicht/bilder/bs07_02b_ich-bleibe-draussen.webp"
+}

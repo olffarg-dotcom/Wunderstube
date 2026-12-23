@@ -1,0 +1,113 @@
+{
+ "id": "bs10_l01",
+ "kapitel": 10,
+ "kapitelTitel": "Die Gefangenen",
+ "level": 1,
+ "titel": "Streck und Klemm",
+ "buch": "Blindsicht (Peter Watts)",
+ "bild": "buecher/blindsicht/bilder/bs10_01_streck-und-klemm.webp",
+ "szene": "Drei Tage brauchen die Särge, um mich zu heilen. Dann sehe ich unsere Gefangenen zum ersten Mal in Ruhe. Zwei Käfige in blassrotem Licht, dazwischen eine Trennwand. Im einen schwebt ein Scrambler mit weit ausgestreckten Armen und wiegt sie wie Seetang. Im anderen drückt sich einer in die Ecke. Cunningham nennt sie Streck und Klemm. Die Sensoren an den Wänden messen alles. Die Greifarme sind noch verhüllt, damit die zwei nicht erschrecken. „Rorschach lässt sie wachsen, in Stapeln“, erzählt Susan. „Das Schiff züchtet sich seine eigene Mannschaft“, sage ich.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Finde fünf Dinge in den Käfigen.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "Streck mit ausgestreckten Armen",
+     "x": 28.0,
+     "y": 57.5,
+     "r": 26.0,
+     "flaechen": [
+      {
+       "x": 2,
+       "y": 38,
+       "w": 52,
+       "h": 39
+      }
+     ]
+    },
+    {
+     "id": "z2",
+     "name": "Klemm in der Ecke",
+     "x": 84.0,
+     "y": 50.5,
+     "r": 15.0,
+     "flaechen": [
+      {
+       "x": 69,
+       "y": 38,
+       "w": 30,
+       "h": 25
+      }
+     ]
+    },
+    {
+     "id": "z3",
+     "name": "Trennwand",
+     "x": 59.0,
+     "y": 60.0,
+     "r": 4.0,
+     "flaechen": [
+      {
+       "x": 55,
+       "y": 29,
+       "w": 8,
+       "h": 62
+      }
+     ]
+    },
+    {
+     "id": "z4",
+     "name": "Verhüllter Greifarm",
+     "x": 66.0,
+     "y": 15.5,
+     "r": 10.0,
+     "flaechen": [
+      {
+       "x": 56,
+       "y": 3,
+       "w": 20,
+       "h": 25
+      }
+     ]
+    },
+    {
+     "id": "z5",
+     "name": "Sensor an der Wand",
+     "x": 35.0,
+     "y": 23.5,
+     "r": 8.0,
+     "flaechen": [
+      {
+       "x": 27,
+       "y": 19,
+       "w": 16,
+       "h": 9
+      }
+     ]
+    }
+   ],
+   "stoerer": [],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Hier ist nichts Gesuchtes.",
+   "tipps": [
+    "† Der eine macht sich groß, der andere drückt sich an die Wand."
+   ],
+   "notiz": "»Sieh mal an, Keeton. Du hast gerade einen *Vorschlag* gemacht.« Sascha merkt es sofort. Ein Synthesist darf nur zusehen und sich nie einmischen. Siri redet sich heraus."
+  }
+ ],
+ "aufloesung": "Beide hatten ihre Käfige abgesucht, Streifen für Streifen, keinen Fleck ausgelassen. Danach wiegten sie nur noch die Arme. Tiere, die nur ihrem Instinkt folgen, wiederholen sich. Diese nicht. „Habt ihr versucht, sie irgendwie zu motivieren?“, fragte ich. „Ihnen wehtun, meinst du?“, sagte Susan. Ich hätte den Mund halten sollen.†",
+ "belohnung": {
+  "ep": 160,
+  "perlen": 16,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Mannschaft vom Fließband",
+  "text": "Staatsquallen sehen aus wie ein Tier, bestehen aber aus vielen Einzelwesen, die auseinander hervorwachsen. Jedes hat eine Aufgabe: fressen, schwimmen oder jagen. Allein kann keines leben."
+ },
+ "bildLoesung": "buecher/blindsicht/bilder/bs10_01b_susan-erschrickt.webp"
+}

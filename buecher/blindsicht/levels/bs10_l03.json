@@ -1,0 +1,91 @@
+{
+ "id": "bs10_l03",
+ "kapitel": 10,
+ "kapitelTitel": "Die Gefangenen",
+ "level": 3,
+ "titel": "Das Verhör",
+ "buch": "Blindsicht (Peter Watts)",
+ "bild": "buecher/blindsicht/bilder/bs10_03_das-verhoer.webp",
+ "szene": "Sarasti befiehlt es. Aber den Gedanken hatte ich zuerst ausgesprochen. Susan muss den Gefangenen wehtun, damit sie miteinander reden und wir mithören können. Der eine sieht ein Zeichen, der andere kann damit den Schmerz abstellen. Das ist Folter. Susan weiß es, und sie tut es selbst, damit es keine der anderen in ihrem Kopf tun muss. Ich sehe zu und schreibe mit. „Sie sind klüger als wir“, sagt sie mit nassen Augen. „Und wir quälen sie.“ Cunningham widerspricht: „Das ist alles nur Rechnerei. Computer können das auch. Sie haben nicht einmal ein Gehirn.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Du bist Zeuge. Wer sagt was?",
+   "tafeln": [
+    {
+     "id": "t1",
+     "name": "Susan"
+    },
+    {
+     "id": "t2",
+     "name": "Cunningham"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Sie sind klüger als wir.",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Wir quälen sie.",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Das ist nur Rechnerei.",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Computer können das auch.",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Sie haben kein Gehirn.",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 5,
+   "zuglimitPuffer": 3,
+   "tipps": [
+    "† Susan tut es leid. Cunningham glaubt nicht, dass sie klug sind."
+   ],
+   "notiz": "»Du tust ihr weh und hörst nicht auf, ihr wehzutun, bis du die Sprache von den Schreien unterscheiden kannst.« So bitter fasst Siri zusammen, was sie taten. Susan nummeriert die beiden nur, Eins und Zwei. Auch das gehört zu den alten Tricks der Folterer: Gib deinem Opfer keinen Namen, dann schläfst du besser."
+  }
+ ],
+ "aufloesung": "Nach wenigen Minuten sagten sie Primzahlen mit zehn Stellen voraus. Ihre Sprache aber fand Susan nicht. Nicht einmal sagen konnte sie ihnen, dass es ihr leidtat. Dann kam Cunningham mit einer schlechten Nachricht. Die beiden starben. Ohne Rorschach fehlte ihnen etwas zum Leben. Ein paar Tage noch, vielleicht.",
+ "belohnung": {
+  "ep": 170,
+  "perlen": 17,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Folter ist verboten",
+  "text": "Fast alle Staaten haben ein Abkommen der Vereinten Nationen gegen Folter unterschrieben. Es gilt ohne Ausnahme, auch im Krieg und auch auf Befehl. Ob es für Fremde aus dem All gälte, hat noch niemand entschieden."
+ },
+ "bildLoesung": "buecher/blindsicht/bilder/bs10_03b_sie-sterben.webp"
+}

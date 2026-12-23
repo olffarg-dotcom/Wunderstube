@@ -1,0 +1,85 @@
+{
+ "id": "bs12_l03",
+ "kapitel": 12,
+ "kapitelTitel": "Endspiel",
+ "level": 3,
+ "titel": "Die Gesichter",
+ "buch": "Blindsicht (Peter Watts)",
+ "bild": "buecher/blindsicht/bilder/bs12_03_die-gesichter.webp",
+ "szene": "Unser Schiff ist gelähmt. Rorschach ist abgetaucht und kommt in gut einer Stunde wieder. Sarasti ruft mich zu sich. Um ihn schweben lauter gequälte Gesichter. „Statistik“, sagt er. Jedes zeigt Messwerte von Rorschach. Er liest sie so am schnellsten. „Können wir gewinnen?“, frage ich. „Nein.“ Da begreife ich: Wir haben die Tanks voller Antimaterie. Das ganze Schiff ist die Waffe. „Und ich?“ – „Sie überleben und legen Zeugnis ab“, sagt er. Eine Maschine kann der Erde Daten bringen. Überzeugen kann sie niemanden. „Es hängt alles an mir“, sage ich. „Ja. Vergeben Sie mir das.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was plant Sarasti?",
+   "frage": "Was zeigen die Gesichter?",
+   "optionen": [
+    {
+     "text": "Messwerte von Rorschach",
+     "richtig": true
+    },
+    {
+     "text": "Menschen auf der Erde"
+    },
+    {
+     "text": "Sarastis Familie"
+    }
+   ],
+   "tipps": [
+    "† „Statistik“, sagt er."
+   ],
+   "notiz": "»Vergeben Sie mir das.« Den Rest lässt Sarasti offen. Vorher hat Siri mit Bates gesprochen. »Was ist der Unterschied dazwischen, tot zu sein und bloß nicht zu wissen, dass man lebt?«, fragt sie. Siri hat gedacht, sie plane eine Meuterei. »Amanda plant keine Meuterei«, sagt Sarasti."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was plant Sarasti?",
+   "frage": "Was ist die Waffe der Theseus?",
+   "optionen": [
+    {
+     "text": "das ganze Schiff",
+     "richtig": true
+    },
+    {
+     "text": "Cunninghams Labor"
+    },
+    {
+     "text": "ein geheimer Laser"
+    }
+   ],
+   "tipps": [
+    "† Alle Tanks sind voller Antimaterie."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was plant Sarasti?",
+   "frage": "Was soll Siri tun?",
+   "optionen": [
+    {
+     "text": "überleben und der Erde berichten",
+     "richtig": true
+    },
+    {
+     "text": "Rorschach betreten"
+    },
+    {
+     "text": "das Kommando übernehmen"
+    }
+   ],
+   "tipps": [
+    "† Er soll „Zeugnis ablegen“."
+   ]
+  }
+ ],
+ "aufloesung": "Jetzt verstand ich auch den Angriff. Ein Bericht, den ich nur weitergebe, bewegt niemanden. Ich musste es selbst glauben, darum hatte er meine Mauern eingerissen. Ich sah ihm zum ersten Mal in die Augen und erkannte etwas wieder: den Jungen, der ich einmal war. Alle Gesichter verschwanden, bis auf zwei. „Ich weiß nicht, was ich tue“, sagte Sarasti.",
+ "belohnung": {
+  "ep": 190,
+  "perlen": 19,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Zahlen mit Gesicht",
+  "text": "Der Statistiker Herman Chernoff schlug 1973 vor, Messwerte als Gesichter zu zeichnen. Eine Zahl bestimmt die Augen, eine andere den Mund. Unser Gehirn ist auf Gesichter spezialisiert und bemerkt kleinste Unterschiede."
+ },
+ "bildLoesung": "buecher/blindsicht/bilder/bs12_03b_zwei-gesichter.webp"
+}

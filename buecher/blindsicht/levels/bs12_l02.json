@@ -1,0 +1,97 @@
+{
+ "id": "bs12_l02",
+ "kapitel": 12,
+ "kapitelTitel": "Endspiel",
+ "level": 2,
+ "titel": "Auf dem Rumpf",
+ "buch": "Blindsicht (Peter Watts)",
+ "bild": "buecher/blindsicht/bilder/bs12_02_auf-dem-rumpf.webp",
+ "szene": "Ich stehe in der offenen Luftschleuse. Vor mir ist nichts als Sterne. Ein Schritt, und ich falle für immer. Mit der Schubpistole in der Hand gleite ich hinaus. Mein Weg führt über den gewölbten Rückenpanzer der Theseus nach hinten, bis zum Rand des zerstörten Labors. Es hängt dort wie eine zerfetzte Schneewehe. Cunningham ist schon drin, durch einen Spalt im Gewebe. „Ich komme Ihnen helfen“, funke ich. Zwischen uns treiben scharfe Trümmer. Und hinter der Kante des Rumpfes liegt Rorschach. Dort darf ich nicht hin.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Schwebe über den Rumpf zum Labor.",
+   "breite": 7,
+   "hoehe": 10,
+   "wegpunkte": [
+    {
+     "x": 0,
+     "y": 1,
+     "name": "Luftschleuse"
+    },
+    {
+     "x": 2,
+     "y": 4,
+     "name": "Rückenpanzer"
+    },
+    {
+     "x": 5,
+     "y": 6,
+     "name": "Rand des Labors"
+    },
+    {
+     "x": 3,
+     "y": 9,
+     "name": "Spalt im Gewebe"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 3,
+     "y": 7,
+     "kurz": "T",
+     "name": "Treibende Trümmer†"
+    },
+    {
+     "x": 3,
+     "y": 6,
+     "kurz": "T",
+     "name": "Treibende Trümmer†"
+    },
+    {
+     "x": 2,
+     "y": 7,
+     "kurz": "T",
+     "name": "Treibende Trümmer†"
+    },
+    {
+     "x": 5,
+     "y": 2,
+     "kurz": "K",
+     "name": "Kante zu Rorschach†"
+    },
+    {
+     "x": 5,
+     "y": 3,
+     "kurz": "K",
+     "name": "Kante zu Rorschach†"
+    },
+    {
+     "x": 4,
+     "y": 3,
+     "kurz": "K",
+     "name": "Kante zu Rorschach†"
+    }
+   ],
+   "zuglimitPuffer": 4,
+   "rasterHinweis": "† Lage frei gezeichnet",
+   "tipps": [
+    "† Halte dich zuerst links. Hinter dem Rand des Labors geht es rechts um die Trümmer herum."
+   ],
+   "minZuege": 15,
+   "notiz": "»Es waren natürlich immer drei gewesen.« Neben Streck und Klemm lag im Labor noch der erste Scrambler, der tote. Welcher der drei am Leben blieb, hat Siri nie erfahren. Einer hatte sich versteckt, während die anderen flohen."
+  }
+ ],
+ "aufloesung": "In Cunninghams Licht entrollte sich etwas. Dann riss das Bild ab. Eine dunkle Gestalt brach aus dem Labor und trug ihn fort, auf Rorschach zu. Er bewegte sich nicht mehr. Ein Scrambler? Aber wir hatten nur zwei gehabt! „Komm zurück!“, schrie Bates. Da schoss Rorschach ein letztes Mal. Die Haut unseres Schiffes schmolz.",
+ "belohnung": {
+  "ep": 180,
+  "perlen": 18,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Rucksack mit Düsen",
+  "text": "Wer auf der Raumstation nach draußen geht, ist mit einem Seil gesichert. Reißt es, hilft ein kleiner Düsenrucksack namens SAFER. Er bläst Stickstoff aus und bringt die Astronautin zurück. Im Ernstfall wurde er bisher nie gebraucht."
+ },
+ "bildLoesung": "buecher/blindsicht/bilder/bs12_02b_zu-viele.webp"
+}

@@ -1,0 +1,113 @@
+{
+ "id": "bs05_l03",
+ "kapitel": 5,
+ "kapitelTitel": "Etwas antwortet",
+ "level": 3,
+ "titel": "Spiegel im All",
+ "buch": "Blindsicht (Peter Watts)",
+ "bild": "buecher/blindsicht/bilder/bs05_03_spiegel-im-all.webp",
+ "szene": "Rorschach ist für uns unsichtbar, solange wir nur aus einer Richtung schauen. Also schießen wir riesige Spiegel ins All, hauchdünn und nach allen Seiten verteilt. Jeder sieht die Stelle ein wenig anders verzerrt. Der Captain setzt die Blicke zu einem Bild zusammen, und da ist es: ein Gewirr aus Glas, so groß wie eine Stadt, voller Schleifen, Brücken und Stacheln. Unter ihm drückt es eine Mulde in die Wolken. An manchen Spitzen sitzen Kugeln wie Beulen. Ein Stachel ist aufgeplatzt. „Bitte sagt mir, dass das keine Samenkapsel ist“, sagt Bates.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Finde fünf Dinge im Bild der Spiegel.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "Ein Spiegel",
+     "x": 17.0,
+     "y": 90.0,
+     "r": 13.0,
+     "flaechen": [
+      {
+       "x": 4,
+       "y": 80,
+       "w": 26,
+       "h": 20
+      }
+     ]
+    },
+    {
+     "id": "z2",
+     "name": "Mulde in den Wolken",
+     "x": 52.0,
+     "y": 94.0,
+     "r": 10.7,
+     "flaechen": [
+      {
+       "x": 34,
+       "y": 88,
+       "w": 36,
+       "h": 12
+      }
+     ]
+    },
+    {
+     "id": "z3",
+     "name": "Spitze mit Kugel",
+     "x": 24.0,
+     "y": 8.0,
+     "r": 7.0,
+     "flaechen": [
+      {
+       "x": 17,
+       "y": 2,
+       "w": 14,
+       "h": 12
+      }
+     ]
+    },
+    {
+     "id": "z4",
+     "name": "Aufgeplatzter Stachel",
+     "x": 90.0,
+     "y": 20.0,
+     "r": 10.0,
+     "flaechen": [
+      {
+       "x": 80,
+       "y": 9,
+       "w": 20,
+       "h": 22
+      }
+     ]
+    },
+    {
+     "id": "z5",
+     "name": "Brücke zwischen zwei Türmen",
+     "x": 48.5,
+     "y": 18.0,
+     "r": 12.4,
+     "flaechen": [
+      {
+       "x": 31,
+       "y": 11,
+       "w": 35,
+       "h": 14
+      }
+     ]
+    }
+   ],
+   "stoerer": [],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Hier ist nichts Gesuchtes.",
+   "tipps": [
+    "† Die Mulde ist unten in den Wolken. Die Spiegel sind rund und dünn."
+   ],
+   "notiz": "»Ein Nest aus Obsidianschlangen und rauchigen Kristallstacheln.« So sieht es Siri, und auf eine dunkle Weise findet er es beinahe schön. Obsidian ist schwarzes Glas aus Vulkanen."
+  }
+ ],
+ "aufloesung": "Es wuchs. Felsen und Kiesel rieselten aus dem Gürtel herab und blieben an ihm kleben, ohne Pause. Rorschach wurde nie satt. Und während ich hinsah, störte mich etwas, hier bei uns im Schiff. War da nicht eben ein Rohr zu viel gewesen? Als ich genau hinsah, war alles in Ordnung.",
+ "belohnung": {
+  "ep": 130,
+  "perlen": 13,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Unsichtbar um die Ecke",
+  "text": "Forscher bauen wirklich Stoffe, die Licht um einen Gegenstand herumlenken. Bisher klappt das nur bei kleinen Dingen oder bestimmten Wellenlängen. Und oft nur aus einer Richtung. Genau das ist im Buch die Schwachstelle."
+ },
+ "bildLoesung": "buecher/blindsicht/bilder/bs05_03b_ein-rohr-zu-viel.webp"
+}

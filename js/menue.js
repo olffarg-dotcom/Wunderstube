@@ -143,7 +143,7 @@
     'Solche Stellen geben nicht die Meinung des Entwicklers wieder. Sie sind kein Vorbild und keine Anleitung für heutiges Handeln.',
     'Wir zeigen die Werke so, wie sie geschrieben wurden: zum Lesen, Staunen und Nachdenken.'
   ];
-  const ALTER = 'Empfohlen ab 13 Jahren.';
+  const ALTER = 'Empfohlen ab 16 Jahren.';
   function hinweisZeigen(weiter) {
     const o = $('div', { class: 'overlay', role: 'dialog', 'aria-label': 'Hinweis zu den Geschichten' },
       $('div', { class: 'karton einfuehrung hinweis-alt' },
@@ -178,7 +178,7 @@
           $('span', { class: 'b-titel', text: b.titel }),
           $('span', { class: 'b-autor', text: b.autor }),
           $('span', { class: 'b-stand', text: b.aktiv ? buchZeile(b) : 'in Vorbereitung' })))),
-      $('p', { class: 'hinweis-klein', text: 'Alle Geschichten sind gemeinfrei und folgen dem Originaltext. ' + ALTER },
+      $('p', { class: 'hinweis-klein', text: 'Die Geschichten folgen dem Originaltext. Fast alle sind gemeinfrei. ' + ALTER },
         $('button', { class: 'link', text: 'Hinweis lesen', onclick: () => hinweisZeigen() }))
     ));
   }
@@ -364,11 +364,11 @@
         'Spieltexte: die Kürzungen und Nacherzählungen, die Aufgaben, Tipps und Erklärungen sind mit KI geschrieben (Claude von Anthropic).',
         'Spiele und Programm: die Rätsel, die Spiele der Wunderstube, die Klänge und die Musik sind mit KI entworfen und programmiert (Claude). Klänge und Musik entstehen im Gerät, es werden keine Musikdateien geladen.',
         'Stimmen: Hörbücher und Vorlesen sind von einer KI-Stimme gesprochen (Google Gemini).',
-        'Übersetzung: Die Geschichten von H. P. Lovecraft hat eine KI aus dem Englischen übersetzt (Claude), eine zweite hat die Übersetzung geprüft (Google Gemini). „Stolz und Vorurteil“ von Jane Austen hat ebenfalls eine KI übersetzt (Claude).',
+        'Übersetzung: Die Geschichten von H. P. Lovecraft hat eine KI aus dem Englischen übersetzt (Claude), eine zweite hat die Übersetzung geprüft (Google Gemini). „Stolz und Vorurteil“ von Jane Austen hat ebenfalls eine KI übersetzt (Claude). „Blindsicht“ von Peter Watts hat eine KI übersetzt (Claude) und eine zweite geprüft (Google Gemini).',
         'Nicht von KI: alle anderen Originaltexte im Original-Hörbuch und die Fabeln. Sie stammen von den Autoren und ihren Übersetzern; die KI liest sie nur vor.'
       ]),
       $('h2', { text: 'Geschichten und Quellen' }),
-      p('Alle Geschichten sind gemeinfrei. Die Buchtexte stammen von den hier genannten Seiten, die meisten von Projekt Gutenberg-DE. Dort kannst du die Bücher auch selbst lesen:'),
+      p('Fast alle Geschichten sind gemeinfrei. „Blindsicht“ steht unter einer Creative-Commons-Lizenz. Die Buchtexte stammen von den hier genannten Seiten, die meisten von Projekt Gutenberg-DE. Dort kannst du die Bücher auch selbst lesen:'),
       buecher.map(b => $('div', { class: 'quelle-buch' },
         $('h3', { text: `${b.titel} – ${b.autor}` }),
         b.quelleText ? p(b.quelleText + (b.ausgabe && /ersetzt/.test(b.ausgabe) ? ' Im Original-Hörbuch ist nur das N-Wort ersetzt.' : '')) : null,
@@ -383,7 +383,7 @@
         $('li', {}, link('Project Gutenberg', 'https://www.gutenberg.org/'), ' – Fabeln von Lessing und Gellert, Max und Moritz, drei Geschichten von Lovecraft'),
         $('li', {}, link('Wikisource', 'https://de.wikisource.org/'), ' – Märchen der Brüder Grimm, Fabeln von Wilhelm Hey und eine Geschichte von Lovecraft')),
       $('h2', { text: 'Hinweis zu den Geschichten' }),
-      HINWEIS.map(p), p(ALTER),
+      HINWEIS.map(p), p(ALTER), buecher.filter(b => b.altersHinweis).map(b => p(`${b.titel}: ${b.altersHinweis}`)),
       $('h2', { text: 'Impressum' }),
       $('p', { style: 'white-space:pre-line', text: ANBIETER.join('\n') }),
       p(`E-Mail: ${KONTAKT}`),

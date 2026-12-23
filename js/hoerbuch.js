@@ -401,7 +401,7 @@
     for (const l of Spiel.levels()) (kapitel[l.kapitel] = kapitel[l.kapitel] || { titel: l.kapitelTitel, liste: [] }).liste.push(l);
     const o = $('div', { class: 'overlay', role: 'dialog', 'aria-label': 'Hörbuch' });
     const zu = () => o.remove();
-    const perCode = !!(buch && (st.originalFrei || {})[buch.id]);
+    const perCode = !!(buch && (buch.originalOffen || (st.originalFrei || {})[buch.id]));
     const origFrei = perCode || (Spiel.levels().length > 0 && Spiel.levels().every(geloest));
     const mitOriginal = !!(buch && buch.original);
     reiter = reiter || ((origFrei && gemerkt('original', buch.id) && (!gemerkt('spiel', buch.id) || gemerkt('original', buch.id).wann > gemerkt('spiel', buch.id).wann)) ? 'original' : 'spiel');

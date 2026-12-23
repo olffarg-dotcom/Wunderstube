@@ -1,0 +1,113 @@
+{
+ "id": "bs08_l03",
+ "kapitel": 8,
+ "kapitelTitel": "Die Scheidewand",
+ "level": 3,
+ "titel": "Jemand ist zu Hause",
+ "buch": "Blindsicht (Peter Watts)",
+ "bild": "buecher/blindsicht/bilder/bs08_03_jemand-ist-zu-hause.webp",
+ "szene": "Szpindels Ersatzmann wartet schon, frisch aufgetaut: Robert Cunningham, hohlwangig, mit einem Gesicht wie Wachs. „Sie. Mitkommen“, sagt er zu mir und versorgt meine Wunden. Sarasti fragt Michelle aus. Etwas hat sie gestupst und gepackt, sagt sie. Keiner glaubt ihr. Nur Sarasti. Er zeigt uns, was ein Roboter durch die halb verbrannte Wand gefilmt hat: das Licht von Susans Kopflampe, das hin und her schwankt. „Zwei dunkle Objekte, dicht beieinander“, sagt er. „Eins ist Susan. Das andere ist ungeklärt.“ Wir Menschen sehen nichts. Du vielleicht?",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Finde fünf Dinge auf dem Standbild.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "Licht der Kopflampe",
+     "x": 72.5,
+     "y": 36.5,
+     "r": 20.4,
+     "flaechen": [
+      {
+       "x": 47,
+       "y": 25,
+       "w": 51,
+       "h": 23
+      }
+     ]
+    },
+    {
+     "id": "z2",
+     "name": "Susans Umriss",
+     "x": 42.5,
+     "y": 58.5,
+     "r": 8.5,
+     "flaechen": [
+      {
+       "x": 34,
+       "y": 48,
+       "w": 17,
+       "h": 21
+      }
+     ]
+    },
+    {
+     "id": "z3",
+     "name": "Zweiter Umriss",
+     "x": 65.0,
+     "y": 59.5,
+     "r": 13.0,
+     "flaechen": [
+      {
+       "x": 52,
+       "y": 52,
+       "w": 26,
+       "h": 15
+      }
+     ]
+    },
+    {
+     "id": "z4",
+     "name": "Loch in der Wand",
+     "x": 34.0,
+     "y": 38.0,
+     "r": 10.0,
+     "flaechen": [
+      {
+       "x": 24,
+       "y": 30,
+       "w": 20,
+       "h": 16
+      }
+     ]
+    },
+    {
+     "id": "z5",
+     "name": "Kralle des Roboters",
+     "x": 77.5,
+     "y": 86.0,
+     "r": 22.5,
+     "flaechen": [
+      {
+       "x": 55,
+       "y": 72,
+       "w": 45,
+       "h": 28
+      }
+     ]
+    }
+   ],
+   "stoerer": [],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Hier ist nichts Gesuchtes.",
+   "tipps": [
+    "† Schau zuerst durch das Loch in der Wand. Dort steht Susan nicht allein."
+   ],
+   "notiz": "»Ich müsste trauern.« Das denkt Siri über Szpindel und merkt, dass er vor allem Angst um sich selbst hat. Dann wendet er sich an dich: So haben wir nie wirklich gesprochen, »also erzähle ich dir, was sie *gemeint* haben«."
+  }
+ ],
+ "aufloesung": "„Warum hat Michelle nichts gesehen?“, fragte Cunningham. „Sie sehen“, sagte Sarasti. „Michelle fühlt.“ Darum hatte sie als Einzige etwas gemerkt. Ich fröstelte. In irgendeiner Ecke sah mir etwas ohne Augen dabei zu, wie ich es ansah. Bates starrte auf das Bild. „Scheiße“, flüsterte sie. „Da ist jemand zu Hause.“",
+ "belohnung": {
+  "ep": 150,
+  "perlen": 15,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Farben hören, Töne schmecken",
+  "text": "Bei manchen Menschen sind die Sinne verbunden. Sie sehen Töne farbig oder schmecken Wörter. Das heißt Synästhesie und ist keine Krankheit. Nach einer oft genannten Schätzung haben etwa vier von hundert Menschen eine Form davon."
+ },
+ "bildLoesung": "buecher/blindsicht/bilder/bs08_03b_cunningham.webp"
+}

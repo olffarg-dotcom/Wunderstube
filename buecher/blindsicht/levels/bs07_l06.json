@@ -1,0 +1,85 @@
+{
+ "id": "bs07_l06",
+ "kapitel": 7,
+ "kapitelTitel": "Hier spukt es",
+ "level": 6,
+ "titel": "Bates und der Feind",
+ "buch": "Blindsicht (Peter Watts)",
+ "bild": "buecher/blindsicht/bilder/bs07_06_bates-und-der-feind.webp",
+ "szene": "Szpindel traut Bates nicht recht. Ich sehe in ihrer Akte nach. Als junge Leutnantin sitzt sie einer Gefangenen gegenüber, einer Feindin, die viele ihrer Leute auf dem Gewissen hat. Doch vier von Bates’ eigenen Soldaten haben Gefangene gequält und getötet. Sie sind Kriegsverbrecher. Bates legt ihre Waffe auf den Tisch. „Da drin sind sie“, sagt sie und zeigt auf eine Tür. „Sechzig Sekunden sieht niemand hin.“ Die Gefangene geht hinein. „Und was dann?“ – „Dann reden wir.“ Bates will zeigen, dass man ihr trauen kann, damit das Töten aufhört.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was tut Bates in jener Nacht?",
+   "frage": "Wer sind die vier hinter der Tür?",
+   "optionen": [
+    {
+     "text": "Kriegsverbrecher aus Bates’ eigener Truppe",
+     "richtig": true
+    },
+    {
+     "text": "Freunde der Gefangenen"
+    },
+    {
+     "text": "Generale der Feinde"
+    }
+   ],
+   "tipps": [
+    "† Sie tragen dieselbe Uniform wie Bates."
+   ],
+   "notiz": "»Und alles nur, weil Leutnant Amanda Bates, die sich durch ihr erstes Feldkommando tastete, auf *Mitgefühl* als militärische Strategie gesetzt hatte.« Drei Jahre später ist sie Majorin und unterwegs zu den Sternen."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was tut Bates in jener Nacht?",
+   "frage": "Was gibt Bates der Gefangenen?",
+   "optionen": [
+    {
+     "text": "ihre Waffe und sechzig Sekunden",
+     "richtig": true
+    },
+    {
+     "text": "Geld und einen Pass"
+    },
+    {
+     "text": "ein Funkgerät"
+    }
+   ],
+   "tipps": [
+    "† Sie legt etwas auf den Tisch und schaut weg."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was tut Bates in jener Nacht?",
+   "frage": "Was will Bates damit erreichen?",
+   "optionen": [
+    {
+     "text": "dass die Feindin ihr traut und mit ihr redet",
+     "richtig": true
+    },
+    {
+     "text": "dass die Feindin flieht"
+    },
+    {
+     "text": "dass sie selbst befördert wird"
+    }
+   ],
+   "tipps": [
+    "† „Dann reden wir“, sagt sie."
+   ]
+  }
+ ],
+ "aufloesung": "Vier Männer starben, und ein Waffenstillstand begann. Man stellte Bates vor Gericht, wegen Verrats. Dann wurde die Geschichte bekannt, und die Generale hatten plötzlich eine Heldin am Hals. War es richtig? Ich habe dazu keine Meinung. Aber ich verstehe, warum man so jemanden im Auge behält.",
+ "belohnung": {
+  "ep": 160,
+  "perlen": 16,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Regeln im Krieg",
+  "text": "Auch im Krieg gelten Gesetze. Die Genfer Abkommen von 1949 verbieten, Gefangene zu misshandeln oder zu töten. Wer es tut, gehört vor ein Gericht. Rache ist auch dann nicht erlaubt. Bates hat dieses Recht also selbst gebrochen."
+ },
+ "bildLoesung": "buecher/blindsicht/bilder/bs07_06b_dann-reden-wir.webp"
+}

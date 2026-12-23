@@ -1,0 +1,85 @@
+{
+ "id": "bs09_l01",
+ "kapitel": 9,
+ "kapitelTitel": "Licht von unten",
+ "level": 1,
+ "titel": "Du kannst so ein Reptil sein",
+ "buch": "Blindsicht (Peter Watts)",
+ "bild": "buecher/blindsicht/bilder/bs09_01_so-ein-reptil.webp",
+ "szene": "Früher, auf der Erde. Chelsea will mein Gehirn ein wenig nachstellen, schon zum achten oder neunten Mal fragt sie danach. „Ich will doch nur, dass du glücklich bist“, sagt sie. „Du willst mich maßgeschneidert“, sage ich. Ich erkläre es ihr freundlich: Menschen versuchen einander zu steuern, immer. Auch Liebe ist ein Wettkampf. Wir merken es bloß nicht, weil es sich richtig anfühlt. Sie setzt sich auf und dreht mir den Rücken zu. „Ich weiß, was ich fühle“, sagt sie. Ich will sie nicht verlieren. Ich will nur ein bisschen Luft zum Atmen.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Worum streiten Chelsea und Siri?",
+   "frage": "Was will Chelsea nach eigenen Worten?",
+   "optionen": [
+    {
+     "text": "Siri soll glücklich sein.",
+     "richtig": true
+    },
+    {
+     "text": "Siri soll reich werden."
+    },
+    {
+     "text": "Siri soll ausziehen."
+    }
+   ],
+   "tipps": [
+    "† „Ich will doch nur, dass du …“"
+   ],
+   "notiz": "»Ich wollte dieses Gefühl der Sicherheit nicht verlieren, das Gefühl, dass es einen Unterschied machte, ob ich lebte oder starb.« Das denkt Siri. Gesagt hat er es ihr nicht."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Worum streiten Chelsea und Siri?",
+   "frage": "Womit vergleicht Siri die Liebe?",
+   "optionen": [
+    {
+     "text": "mit einem Wettkampf",
+     "richtig": true
+    },
+    {
+     "text": "mit einem Traum"
+    },
+    {
+     "text": "mit einer Krankheit"
+    }
+   ],
+   "tipps": [
+    "† Einer gewinnt, einer verliert, denkt er."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Worum streiten Chelsea und Siri?",
+   "frage": "Was will Siri eigentlich?",
+   "optionen": [
+    {
+     "text": "ein bisschen Luft zum Atmen",
+     "richtig": true
+    },
+    {
+     "text": "eine Trennung"
+    },
+    {
+     "text": "mehr Geld"
+    }
+   ],
+   "tipps": [
+    "† Lies den letzten Satz der Szene."
+   ]
+  }
+ ],
+ "aufloesung": "„Du kannst manchmal so ein Reptil sein“, sagte sie. Mission erfüllt, dachte ich. Sie war ein Stück zurückgewichen, genau wie ich es wollte. Erst sehr viel später fragte ich mich, ob das ein Sieg gewesen war.†",
+ "belohnung": {
+  "ep": 140,
+  "perlen": 14,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Das Reptil im Kopf",
+  "text": "Lange hieß es, tief im Gehirn sitze noch ein uraltes Reptilienhirn. Forscher halten das heute für zu einfach. Gehirne wurden nicht wie ein Haus Stock um Stock aufgesetzt, sie haben sich als Ganzes umgebaut."
+ },
+ "bildLoesung": "buecher/blindsicht/bilder/bs09_01b_mission-erfuellt.webp"
+}

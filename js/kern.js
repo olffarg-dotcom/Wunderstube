@@ -480,16 +480,17 @@
         const s = k.liste.reduce((a, l) => a + (stand.sterne[l.id] || 0), 0), fertig = k.liste.filter(l => stand.sterne[l.id] > 0).length;
         const offen = kapOffen[nr] != null ? kapOffen[nr] : (akt && akt.kapitel == nr);
         const gesperrt = !freigeschaltet(k.liste[0]);
+        const verdeckt = gesperrt && (Buecher.aktiv().titelVerdeckt || []).includes(+nr); // Titel verrät zu viel, erst nach dem Freispielen
         const det = $('details', { class: 'kapitel' + (gesperrt ? ' gesperrt' : ''), open: !!offen },
           $('summary', {},
-            $('span', { class: 'kap-titel', text: `Kapitel ${nr}: ${k.titel}` }),
+            $('span', { class: 'kap-titel', text: verdeckt ? `Kapitel ${nr}` : `Kapitel ${nr}: ${k.titel}` }),
             $('span', { class: 'kap-stand', text: gesperrt ? '🔒' : `${fertig}/${k.liste.length} · ★ ${s}` })),
           $('div', { class: 'levelliste' }, k.liste.map(l => {
             const frei = freigeschaltet(l), st = stand.sterne[l.id] || 0;
             return $('button', { class: 'levelknopf' + (frei ? '' : ' gesperrt') + (l === akt && frei ? ' jetzt' : ''), disabled: !frei,
-              'aria-label': `Level ${l.level}: ${l.titel}${frei ? '' : ', gesperrt'}`,
+              'aria-label': `Level ${l.level}${verdeckt ? '' : ': ' + l.titel}${frei ? '' : ', gesperrt'}`,
               onclick: () => reise(l) },
-              $('span', { text: `${l.level}. ${l.titel}` }),
+              $('span', { text: verdeckt ? `Level ${l.level}` : `${l.level}. ${l.titel}` }),
               $('span', { class: 'sterne', text: frei ? sterneText(st) : '🔒' }));
           })));
         det.addEventListener('toggle', () => { kapOffen[nr] = det.open; speichern(); });

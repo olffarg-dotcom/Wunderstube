@@ -1,0 +1,85 @@
+{
+ "id": "bs07_l04",
+ "kapitel": 7,
+ "kapitelTitel": "Hier spukt es",
+ "level": 4,
+ "titel": "Blindsicht",
+ "buch": "Blindsicht (Peter Watts)",
+ "bild": "buecher/blindsicht/bilder/bs07_04_blindsicht.webp",
+ "szene": "Zurück in Rorschach, im Zelt. „Wann konntest du wieder sehen?“, frage ich Szpindel. „Sobald wir drin waren.“ Aber er hatte doch vorher schon nach der Batterie gegriffen, und beinahe hätte er sie gehabt! „Das war kein Zufall“, sagt er. „Das heißt Blindsicht. Die Augen arbeiten, und das Gehirn verarbeitet das Bild. Nur du selbst merkst nichts davon.“ Dann rufen wir nach Bates. „Bist du verletzt?“ – „Nein.“ – „Wo bist du?“ – „Nirgends.“ – „Und wer spricht dann mit uns?“, fragt Susan. Es dauert lange, bis die Antwort kommt. „Etwas anderes. Nicht ich.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was ist mit Szpindel und Bates geschehen?",
+   "frage": "Was ist Blindsicht?",
+   "optionen": [
+    {
+     "text": "Das Gehirn sieht, aber man merkt es nicht.",
+     "richtig": true
+    },
+    {
+     "text": "Man sieht nur im Dunkeln."
+    },
+    {
+     "text": "Man sieht Dinge, die es nicht gibt."
+    }
+   ],
+   "tipps": [
+    "† Die Augen arbeiten, das Gehirn auch."
+   ],
+   "notiz": "»Kein blinder Zufall. Blind*sicht*.« Nach diesem Wort heißt das ganze Buch. Behalte es im Kopf. Es geht darin nicht nur um Augen."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was ist mit Szpindel und Bates geschehen?",
+   "frage": "Woran hat Siri es gemerkt?",
+   "optionen": [
+    {
+     "text": "Szpindel griff fast richtig nach der Batterie.",
+     "richtig": true
+    },
+    {
+     "text": "Szpindel blinzelte."
+    },
+    {
+     "text": "Szpindel nannte die richtige Farbe."
+    }
+   ],
+   "tipps": [
+    "† Er hat eine Hand ausgestreckt."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was ist mit Szpindel und Bates geschehen?",
+   "frage": "Was glaubt Bates von sich?",
+   "optionen": [
+    {
+     "text": "dass es sie nicht gibt",
+     "richtig": true
+    },
+    {
+     "text": "dass sie blind ist"
+    },
+    {
+     "text": "dass sie ein Roboter ist"
+    }
+   ],
+   "tipps": [
+    "† „Wo bist du?“ – „Nirgends.“"
+   ]
+  }
+ ],
+ "aufloesung": "Dann ging der Riegel auf, und Bates sah zu uns herein. „Kommt schon, Leute. Die Pause ist vorbei.“ – „Existierst du?“, fragte ich. „Was ist denn das für eine dumme Frage?“ Wir taten unsere Arbeit und flohen nach Hause wie Kinder mit tapferen Gesichtern. Die Strahlung hatte uns krank gemacht. Unsere Särge heilten uns.",
+ "belohnung": {
+  "ep": 150,
+  "perlen": 15,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Blindsicht gibt es wirklich",
+  "text": "Bei manchen Menschen ist die Sehrinde im Gehirn verletzt. Sie sagen ehrlich, dass sie nichts sehen. Bittet man sie zu raten, zeigen sie trotzdem oft richtig auf ein Licht. Ein Mann lief 2008 sogar um Hindernisse im Flur herum."
+ },
+ "bildLoesung": "buecher/blindsicht/bilder/bs07_04b_die-pause-ist-vorbei.webp"
+}

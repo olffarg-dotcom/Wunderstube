@@ -1,0 +1,85 @@
+{
+ "id": "bs11_l01",
+ "kapitel": 11,
+ "kapitelTitel": "Stell dir vor, du bist ein Scrambler",
+ "level": 1,
+ "titel": "Die Theseus hortet Munition",
+ "buch": "Blindsicht (Peter Watts)",
+ "bild": "buecher/blindsicht/bilder/bs11_01_die-theseus-dreht-sich.webp",
+ "szene": "Etwas tippt mir auf den Rücken. Ich fahre hoch. Ich bin allein, schwerelos, mitten in meinem Zelt. Ein Traum? Da stößt es wieder. Es ist die Zeltwand! Nicht ich bewege mich, sondern das Schiff. Die Theseus dreht den Bauch zu den Sternen. Auf der Anzeige löst sich ein heller Punkt von uns und fliegt davon. Er soll weit draußen den Strom aus Antimaterie auffangen, den Ikarus uns von der Sonne schickt. Wir tanken auf. Für die Heimreise? Nein. Mir sinkt das Herz. „Siri“, sagt Sarastis Stimme, ganz nah. „In mein Quartier, bitte.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was geschieht in dieser Nacht?",
+   "frage": "Was hat Siri am Rücken berührt?",
+   "optionen": [
+    {
+     "text": "die Wand seines Zelts",
+     "richtig": true
+    },
+    {
+     "text": "ein Scrambler"
+    },
+    {
+     "text": "Sarastis Hand"
+    }
+   ],
+   "tipps": [
+    "† Das Schiff dreht sich um ihn herum."
+   ],
+   "notiz": "»Sie hatten gehofft, den Schlaf inzwischen für immer verbannt zu haben.« Zu Siris Zeit schlafen die Menschen weniger als wir. Ganz ohne geht es nicht: Auch ihr Gehirn braucht »noch immer Zeit abseits der Außenwelt«, um Erlebnisse zu ordnen."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was geschieht in dieser Nacht?",
+   "frage": "Wozu fliegt der helle Punkt davon?",
+   "optionen": [
+    {
+     "text": "Er soll Antimaterie auffangen.",
+     "richtig": true
+    },
+    {
+     "text": "Er soll Hilfe holen."
+    },
+    {
+     "text": "Er soll Rorschach beschießen."
+    }
+   ],
+   "tipps": [
+    "† Die Tanks sollen voll werden."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was geschieht in dieser Nacht?",
+   "frage": "Wer ruft Siri zu sich?",
+   "optionen": [
+    {
+     "text": "Sarasti",
+     "richtig": true
+    },
+    {
+     "text": "Cunningham"
+    },
+    {
+     "text": "Susan"
+    }
+   ],
+   "tipps": [
+    "† Seine Stimme klingt ganz nah."
+   ]
+  }
+ ],
+ "aufloesung": "Cunningham wünschte sich nichts mehr als fort von hier. Aber wir liefen nicht davon. Wir bereiteten uns auf einen Kampf vor. Antimaterie treibt ein Schiff an. Sie kann auch etwas ganz anderes. Ich stieß mich ab und schwebte durch das blassblaue Licht zu Sarastis Tür. Dahinter war es dunkel wie in einer Höhle.",
+ "belohnung": {
+  "ep": 170,
+  "perlen": 17,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Halb wach",
+  "text": "Delfine schlafen immer nur mit einer Hälfte des Gehirns. Die andere bleibt wach und sorgt dafür, dass sie zum Atmen auftauchen. Manche Zugvögel können das sogar im Flug."
+ },
+ "bildLoesung": "buecher/blindsicht/bilder/bs11_01b_die-offene-luke.webp"
+}

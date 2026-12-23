@@ -1,0 +1,104 @@
+{
+ "id": "bs03_l01",
+ "kapitel": 3,
+ "kapitelTitel": "Die Dritte Welle",
+ "level": 1,
+ "titel": "Drei Wellen",
+ "buch": "Blindsicht (Peter Watts)",
+ "bild": "buecher/blindsicht/bilder/bs03_01_drei-wellen.webp",
+ "szene": "Vor der Besprechung gibt Sarasti alte Aufnahmen frei. Jetzt erfahre ich, wer vor uns hier war. Kaum hatte man den singenden Kometen Burns-Caulfield entdeckt, schickte die Erde drei Wellen los. Die erste war die schnellste: zwei unbemannte Sonden, kaum mehr als ein Antrieb mit Kameras. Sie konnten nicht bremsen. Sie sahen einen Kometen mit einem Herzen aus Eisen, dann waren sie vorbei und flogen für immer weiter. Die zweite Welle war langsamer und klüger: drei Sonden, die bremsen und bleiben konnten. Die dritte und langsamste Welle sind wir, denn wir haben Menschen an Bord.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Welche Karte gehört zu welcher Welle?",
+   "tafeln": [
+    {
+     "id": "t1",
+     "name": "Erste Welle"
+    },
+    {
+     "id": "t2",
+     "name": "Zweite Welle"
+    },
+    {
+     "id": "t3",
+     "name": "Dritte Welle"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Zwei Sonden",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Fliegt vorbei und kann nicht bremsen",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Drei Sonden",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Bremst und will bleiben",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Hat Menschen an Bord",
+     "passt": [
+      {
+       "tafel": "t3",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Ist am langsamsten",
+     "passt": [
+      {
+       "tafel": "t3",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 3,
+   "tipps": [
+    "† Die Ersten waren am schnellsten, die Letzten am langsamsten."
+   ],
+   "notiz": "»Wir sehen eine astronomische Unmöglichkeit: einen Kometen mit einem Herzen aus raffiniertem Eisen.« Jemand hat ihn gebaut. »Aber Bremsen ist was für Memmen«, meint die Sonde."
+  }
+ ],
+ "aufloesung": "Die erste Welle verabschiedete sich fast fröhlich. Tschüs, Missionskontrolle. Wir sind unterwegs zu den Sternen. Ich kann diese Aufnahmen heute noch abrufen, so frisch wie am ersten Tag. Dann bin ich nicht mehr Siri. Dann bin ich die Sonde.",
+ "belohnung": {
+  "ep": 100,
+  "perlen": 10,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Vorbei ist schneller",
+  "text": "Auch echte Sonden müssen sich entscheiden. „New Horizons“ flog 2015 am Pluto vorbei, weil der Treibstoff zum Bremsen viel zu schwer gewesen wäre. Nach neun Jahren Flug blieben für die beste Sicht nur Stunden."
+ },
+ "bildLoesung": "buecher/blindsicht/bilder/bs03_01b_fuer-immer-weiter.webp"
+}

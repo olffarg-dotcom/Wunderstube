@@ -1,0 +1,46 @@
+{
+ "id": "bs10_l02",
+ "kapitel": 10,
+ "kapitelTitel": "Die Gefangenen",
+ "level": 2,
+ "titel": "Das Klopfen",
+ "buch": "Blindsicht (Peter Watts)",
+ "bild": "buecher/blindsicht/bilder/bs10_02_das-klopfen.webp",
+ "szene": "„Mein Gott, habt ihr das gehört?“ Susan springt durch die Trommel wie ein Kind. Ich höre nur die Lüftung. Sie spielt mir eine Aufnahme vor, langsam, immer langsamer. Streck ist an die Trennwand getrieben, scheinbar zufällig. Seine Armspitze berührt sie. Und auf der anderen Seite, hinter Klemms Körper versteckt, bewegt sich ein neunter Arm. Er klopft! In Wirklichkeit hat es nur eine halbe Sekunde gedauert, für uns war es ein kurzes Summen. „Sie reden“, sagt Susan. „Und sie wollen nicht, dass wir es merken.“ Hör noch einmal genau hin.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "abfolge",
+   "aufgabe": "Hör und schau genau hin. Klopfe nach, was durch die Wand kommt.",
+   "bewegungen": [
+    "Ein Punkt",
+    "Zwei Punkte",
+    "Drei Punkte",
+    "Strich",
+    "Kreis"
+   ],
+   "runden": [
+    3,
+    4,
+    5
+   ],
+   "anzeigeMs": 1600,
+   "tipps": [
+    "† Sprich leise mit: eins, zwei, drei, Strich, Kreis."
+   ],
+   "wort": "Klopfzeichen",
+   "notiz": "»Honigbienen verbergen nicht absichtlich, was sie sagen.« Damit widerspricht Susan Cunningham. Siri denkt in diesen Tagen auch an das Ende mit Chelsea. Er hätte sie zurückrufen können und schwieg. Der Schmetterling auf ihrer Hand verblasste, und »als ich wieder aufsah, war der Schmetterling fort und sie auch«."
+  }
+ ],
+ "aufloesung": "Wir hatten nun jedes Ticken, aber keine Ahnung, was es bedeutete. Wer reden kann und es verbirgt, der hat etwas zu verbergen. „Weißt du denn nicht, was das bedeutet?“, fragte Cunningham. Susan hörte auf zu lächeln. Über uns schwebte Sarasti und zeigte die Zähne. Er wusste es.",
+ "belohnung": {
+  "ep": 170,
+  "perlen": 17,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Klopfen durch die Wand",
+  "text": "Gefangene in aller Welt haben sich durch Klopfen verständigt. Beim Klopfcode stehen die Buchstaben in einem Quadrat. Man klopft erst die Zeile, dann die Spalte. So konnten Menschen reden, die sich nie sahen."
+ },
+ "bildLoesung": "buecher/blindsicht/bilder/bs10_02b_er-wusste-es.webp"
+}

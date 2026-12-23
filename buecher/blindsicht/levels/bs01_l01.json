@@ -1,0 +1,85 @@
+{
+ "id": "bs01_l01",
+ "kapitel": 1,
+ "kapitelTitel": "Erwachen",
+ "level": 1,
+ "titel": "Der andere Siri",
+ "buch": "Blindsicht (Peter Watts)",
+ "bild": "buecher/blindsicht/bilder/bs01_01_der-andere-siri.webp",
+ "szene": "Für mich begann es mit Robert Paglino. Wir waren acht, und Pag war mein einziger Freund. Auf dem Spielplatz stehen sechs Kinder um ihn herum und schlagen ihn. Ich müsste Mitleid haben, aber ich fühle nichts. Wegen meiner Epilepsie hat man mir das halbe Gehirn herausgenommen, und seitdem muss ich lernen, was andere einfach empfinden. Also erinnere ich mich: In allen Geschichten wird gelobt, wer den Schwächeren hilft. Ich hebe einen Stein auf. Danach laufen sie weg, und zwei bleiben liegen. Pag dankt mir nicht. Er weicht vor mir zurück.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was ist damals auf dem Spielplatz geschehen?",
+   "frage": "Warum hat man Siri operiert?",
+   "optionen": [
+    {
+     "text": "wegen seiner Epilepsie",
+     "richtig": true
+    },
+    {
+     "text": "wegen eines Unfalls"
+    },
+    {
+     "text": "weil seine Eltern ihn klüger machen wollten"
+    }
+   ],
+   "tipps": [
+    "† Er hatte eine Krankheit."
+   ],
+   "notiz": "»Aber diesen Teil von mir hatte man zusammen mit der schadhaften Verdrahtung herausgeschnitten.« Siri meint sein Mitgefühl. Er erzählt das alles viel später, allein, »gefangen in einem Sarg, der über den Rand des Sonnensystems hinausfällt«."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was ist damals auf dem Spielplatz geschehen?",
+   "frage": "Was bringt Siri dazu, Pag zu helfen?",
+   "optionen": [
+    {
+     "text": "Er erinnert sich an Geschichten.",
+     "richtig": true
+    },
+    {
+     "text": "Er hat Mitleid."
+    },
+    {
+     "text": "Er ist wütend auf die sechs."
+    }
+   ],
+   "tipps": [
+    "† Fühlen kann er es nicht. Also muss er anders darauf kommen."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was ist damals auf dem Spielplatz geschehen?",
+   "frage": "Wie reagiert Pag?",
+   "optionen": [
+    {
+     "text": "Er hat Angst vor Siri.",
+     "richtig": true
+    },
+    {
+     "text": "Er bedankt sich."
+    },
+    {
+     "text": "Er lacht über die Angreifer."
+    }
+   ],
+   "tipps": [
+    "† Lies den letzten Satz der Szene."
+   ]
+  }
+ ],
+ "aufloesung": "„Du bist nicht mehr derselbe“, sagte Pag. „Ich glaube, Siri ist gestorben, und du bist irgendein anderer Junge, der aus dem Rest nachgewachsen ist.“ Vielleicht hatte er recht. Ich wurde groß, ich sah den Menschen zu und ahmte sie nach. Unter meinesgleichen blieb ich ein Außerirdischer. Das wurde nützlich, als die echten vorbeikamen.",
+ "belohnung": {
+  "ep": 100,
+  "perlen": 10,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Leben mit halbem Gehirn",
+  "text": "Die Operation gibt es wirklich. Bei sehr schwerer Epilepsie wird eine Hirnhälfte entfernt oder abgetrennt, meist bei Kindern. Die andere Hälfte übernimmt erstaunlich viel. Dass dabei das Mitgefühl verschwindet, ist Watts’ Erfindung."
+ },
+ "bildLoesung": "buecher/blindsicht/bilder/bs01_01b_nicht-mehr-derselbe.webp"
+}

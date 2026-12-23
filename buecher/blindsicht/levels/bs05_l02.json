@@ -1,0 +1,85 @@
+{
+ "id": "bs05_l02",
+ "kapitel": 5,
+ "kapitelTitel": "Etwas antwortet",
+ "level": 2,
+ "titel": "„Hallo, Theseus“",
+ "buch": "Blindsicht (Peter Watts)",
+ "bild": "buecher/blindsicht/bilder/bs05_02_hallo-theseus.webp",
+ "szene": "Susan James hebt die Hände wie eine Dirigentin. Keine drei Minuten braucht sie, dann steht da Text: „Hallo Theseus. Willkommen in der Nachbarschaft.“ Das Ding nennt sich Rorschach. Ich höre mir den Ton an, und mir wird kalt: Es spricht wie ein Mensch, mal alt, mal jung, mal in dieser und mal in jener Sprache. „Wir bitten um Erlaubnis, näher zu kommen“, sendet Susan. „Ihr solltet wegbleiben“, antwortet Rorschach. „Dieser Ort ist gefährlich.“ Warum, verrät es nicht. Susan glaubt, dass es unseren Funk belauscht hat, jahrelang. So hat es unsere Sprache gelernt.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was weißt du über die Stimme?",
+   "frage": "Wie klingt die Stimme?",
+   "optionen": [
+    {
+     "text": "wie ein Mensch",
+     "richtig": true
+    },
+    {
+     "text": "wie eine Maschine"
+    },
+    {
+     "text": "wie ein Tier"
+    }
+   ],
+   "tipps": [
+    "† Mal klingt sie alt, mal jung."
+   ],
+   "notiz": "»Unaufmerksamkeit lässt auf Gleichgültigkeit schließen«, sagt Rorschach zu Susan. Ein Soziopath ist ein Mensch, der kein Mitgefühl kennt. Vampire müssen so sein, meint Szpindel. Sie essen ja Wesen, die ihnen ähnlich sind. Trotzdem tut Sarasti ihm leid: »Ein einsamer Wolf, mit nichts als Schafen zur Gesellschaft.«"
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was weißt du über die Stimme?",
+   "frage": "Was rät Rorschach den Menschen?",
+   "optionen": [
+    {
+     "text": "Sie sollen wegbleiben.",
+     "richtig": true
+    },
+    {
+     "text": "Sie sollen landen."
+    },
+    {
+     "text": "Sie sollen auf Hilfe warten."
+    }
+   ],
+   "tipps": [
+    "† „Dieser Ort ist gefährlich.“"
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was weißt du über die Stimme?",
+   "frage": "Woher kann es unsere Sprache?",
+   "optionen": [
+    {
+     "text": "Es hat unseren Funk belauscht.",
+     "richtig": true
+    },
+    {
+     "text": "Ein Mensch hat sie ihm beigebracht."
+    },
+    {
+     "text": "Susan hat ihm Bücher geschickt."
+    }
+   ],
+   "tipps": [
+    "† Susan hat eine Vermutung: Es hat jahrelang zugehört."
+   ]
+  }
+ ],
+ "aufloesung": "Vier Stunden redeten sie. Dann verschwand Rorschach hinter dem Planeten, und wir wussten immer noch nichts. „Es bringt die Pronomen durcheinander“, sagte Szpindel. „Schnellredner, kein Gewissen. Wäre es ein Mensch, würde ich es einen Soziopathen nennen.“ Da wurde es still, und keiner sah zu Sarasti hin.",
+ "belohnung": {
+  "ep": 120,
+  "perlen": 12,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Rorschachs Kleckse",
+  "text": "Hermann Rorschach war ein Schweizer Arzt. 1921 zeigte er Menschen symmetrische Tintenkleckse und fragte, was sie darin sehen. Der Klecks bedeutet nichts. Was man sieht, kommt aus einem selbst."
+ },
+ "bildLoesung": "buecher/blindsicht/bilder/bs05_02b_es-wurde-still.webp"
+}
