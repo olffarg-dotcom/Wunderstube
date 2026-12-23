@@ -73,7 +73,7 @@
         knopf.classList.add('blinken'); setTimeout(() => knopf.classList.remove('blinken'), 300);
         if (!perTipp) {
           this.combo++;
-          if (this.combo % 3 === 0) this.ctx.perle(1, 'Dreierfolge! +1 Bonusperle');
+          if (this.combo % 3 === 0) this.ctx.perle(1, 'Dreierfolge!');
         }
         this.elCombo.textContent = this.combo >= 2 ? `${this.combo}×` : '';
         this.naechste();

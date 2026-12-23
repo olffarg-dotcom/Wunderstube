@@ -7,7 +7,7 @@
     fassung: 3,            // Fassungspunkte je Level
     startPerlen: 10,       // † Startguthaben
     tippPreis: [2, 4, 12], // † Perlen für Tipp: Hinweis / einen Schritt lösen / ganze Aufgabe überspringen
-    perlenProExtraStern: 2, // † Zusatzperlen je Stern über 1
+    perlenProExtraStern: 2, // † Zusatzperlen je Stern über 1; jede Perle eines Levels gibt es nur einmal (Florian 23.12.2026)
     // Reisepunkte (konzept-v0.1 Abschn. 8): Energie, lädt sich auf; der erste Start eines Story-Levels kostet sie.
     rpMax: 10,             // † (Grundwert; Ausdauer erhöht ihn) Maximum durch Aufladen
     rpMinuten: 30,         // † +1 Reisepunkt je 30 Minuten (nur bis zum Maximum)
@@ -102,7 +102,8 @@
     const sterne = o => { for (const k of Object.keys(o)) { const n = ganz(o[k], 0); if (n) o[k] = Math.min(3, n); else delete o[k]; } };
     sterne(s.sterne);
     for (const [k, b] of Object.entries(s.buecher)) { s.buecher[k] = ding(b); if ('ep' in s.buecher[k]) s.buecher[k].ep = ganz(b.ep, 0); }
-    if ('zv' in s) { s.zv = ding(s.zv); for (const [k, d] of Object.entries(s.zv)) { const z = s.zv[k] = ding(d); z.level = Math.max(1, ganz(z.level, 1)); z.rekord = ganz(z.rekord, 0); z.sterne = ding(z.sterne); sterne(z.sterne); } }
+    if ('zv' in s) { s.zv = ding(s.zv); for (const [k, d] of Object.entries(s.zv)) { const z = s.zv[k] = ding(d); z.level = Math.max(1, ganz(z.level, 1)); z.rekord = ganz(z.rekord, 0); z.sterne = ding(z.sterne); sterne(z.sterne); if ('runden' in z) z.runden = ganz(z.runden, 0); if ('taler' in z) z.taler = ding(z.taler); } }
+    if ('bonus' in s) { s.bonus = ding(s.bonus); for (const k of Object.keys(s.bonus)) s.bonus[k] = ganz(s.bonus[k], 0); }
     for (const k of ['gegenstaende', 'titel']) if (k in s && !Array.isArray(s[k])) delete s[k];
     return s;
   }
@@ -664,7 +665,11 @@
         setzeZuege(n) { lauf.zuege = n; lauf.zuegeUeber = lauf.zuglimit != null && n > lauf.zuglimit; lauf.anzeigen(); },
         setzeZuglimit(n) { lauf.zuglimit = n; lauf.anzeigen(); },
         zug() { lauf.zuege++; if (lauf.zuglimit != null && lauf.zuege > lauf.zuglimit) lauf.zuegeUeber = true; lauf.anzeigen(); },
-        perle(n = 1, text) { lauf.bonusPerlen += n; meldung(text || `+${n} Bonusperle`); },
+        // Bonusperle: Schon früher erhaltene Bonusperlen dieses Levels gibt es nicht noch einmal
+        perle(n = 1, text = '') {
+          const vorher = lauf.bonusNeu(); lauf.bonusPerlen += n; const neu = lauf.bonusNeu() - vorher;
+          const t = [text, neu ? `+${neu} Bonusperle${neu > 1 ? 'n' : ''}` : ''].filter(Boolean).join(' '); if (t) meldung(t);
+        },
         fertig() { einmal(() => lauf.schrittFertig()); },
         auslassen() { einmal(() => lauf.schrittFertig()); },
         anzeigen() { lauf.anzeigen(); }
@@ -720,6 +725,13 @@
       if (this.schrittNr + 1 < this.lv.schritte.length) { this.schrittNr++; this.schritt(); }
       else this.geschafft();
     }
+    // Bonusperlen dieses Laufs, die es für das Level noch nicht gab (stand.bonus: je Level die bisher höchste Zahl).
+    // Levels, die vor dem 23.12.2026 gelöst wurden, haben keinen Eintrag; ihr Bonus gilt als erhalten.
+    bonusNeu() {
+      const b = (stand.bonus || {})[this.lv.id];
+      if (b == null && stand.sterne[this.lv.id]) return 0;
+      return Math.max(0, this.bonusPerlen - (b || 0));
+    }
     geschafft() {
       this.vorbei = true; clearInterval(this.takt);
       let s = 1;
@@ -728,7 +740,9 @@
       if (this.tippGenutzt) s = Math.min(s, 2);
       if (this.uebersprungen) s = 1;
       const alt = stand.sterne[this.lv.id] || 0;
-      let perlen = this.bonusPerlen, ep = 0;
+      const bonus = this.bonusNeu();
+      if (alt === 0 || bonus) { stand.bonus = stand.bonus || {}; stand.bonus[this.lv.id] = Math.max(stand.bonus[this.lv.id] || 0, this.bonusPerlen); }
+      let perlen = bonus, ep = 0;
       if (alt === 0) { perlen += this.lv.belohnung.perlen + (s - 1) * REGELN.perlenProExtraStern; ep = this.lv.belohnung.ep; }
       else if (s > alt) perlen += (s - alt) * REGELN.perlenProExtraStern;
       stand.sterne[this.lv.id] = Math.max(alt, s); stand.perlen += perlen; buchStand(this.lv.buchId).ep += ep;
@@ -749,7 +763,7 @@
       this.overlay('Gelöst', [
         $('div', { class: 'grosse-sterne', 'aria-label': `${s} von 3 Sternen`, text: sterneText(s) }),
         $('p', { text: grund.length ? grund.join(' · ') : (this.ruhig ? 'Fehlerfrei (Ruhige Fahrt).' : 'Fehlerfrei und in der Zeit.') }),
-        $('p', { text: `+${perlen} Perlen${ep ? ` · +${ep} EP` : ''}` }),
+        $('p', { text: perlen || ep ? `+${perlen} Perlen${ep ? ` · +${ep} EP` : ''}` : 'Die Perlen für dieses Level hast du schon.' }),
         neuGG ? $('p', { text: `Neuer Gegenstand: ${neuGG}` }) : null,
         neuTi ? $('p', { text: `Neuer Titel: ${neuTi}` }) : null,
         neuMs.map(m => $('p', { class: 'meilenstein-neu', text: `🏅 Meilenstein: ${m.anteil === 100 ? 'Buch durchgespielt' : m.anteil + ' % des Buchs'} · +${m.perlen} Perlen` }))

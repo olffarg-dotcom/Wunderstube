@@ -9,7 +9,7 @@ Skripte, die das Spiel im Browser (Playwright, Chromium) wie ein Mensch bedienen
 | `buecher.cjs --buch=poe --arten=perfekt` | dasselbe für einzelne Werke | unter 1 min |
 | `gruppen-mini.sh` | alle Minispiel-Level samt Belohnung | mehrere min, mit `--von/--bis` teilen |
 | `gewinnbar.cjs goldschmied\|edelsteine` | ob jedes Level überhaupt zu schaffen ist | etwa 1 min |
-| `rahmen.cjs --teil=neu,schirme,zurueck,konto,stand,doppelt,offline` | Neuinstallation, alle Menüs, Android-Zurück, Perlenkonto, alte und beschädigte Spielstände, Doppeltipps, Offline | je unter 1 min |
+| `rahmen.cjs --teil=neu,schirme,zurueck,konto,perlen,stand,doppelt,offline` | Neuinstallation, alle Menüs, Android-Zurück, Perlenkonto, Perlen nur einmal je Level und Zurücksetzen, alte und beschädigte Spielstände, Doppeltipps, Offline | je unter 1 min |
 | `affe.cjs` | Zufallstester: tippt wild herum, sucht Abstürze, Sackgassen, Perlensprünge | etwa 1 min |
 | `dateien.cjs` | ob jede genannte Bild-, Ton- und Programmdatei da ist | 2 s |
 | `texte.cjs --aus=/tmp/tx` | schreibt alle Spieltexte lesbar je Kapitel heraus und listet unbekannte Wörter | Sekunden |

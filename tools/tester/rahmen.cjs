@@ -56,8 +56,34 @@ const VOLL = { ...GRUND, perlen: 1234, leserName: 'Testleser', letztesBuch: 'sch
       if (r.perlen !== 1301 - 5 * 260) melde('Konto', `Kabinett: ${r.perlen} Perlen übrig, erwartet 1 (${JSON.stringify(r.eig)}, ${r.n} Käufe)`, 'Kabinett');
       if (Object.values(r.eig).some(x => x > 3)) melde('Konto', 'Eigenschaft über Stufe 3', 'Kabinett');
       const t = await p.evaluate(async () => { const st = Spiel._stand(), tr = Zeitvertreib.tagesRaetsel(); const aus = []; for (let i = 0; i < 2; i++) { const p0 = st.perlen; const sp = Zeitvertreib.spiele.find(x => x.id === tr.sp.id), alt = sp.starten; let c; sp.starten = (f, ctx) => { c = ctx; return alt(f, ctx); }; Zeitvertreib.starten(tr.sp.id, tr.nr, { tages: true }); c.gewonnen(3, ''); c.gewonnen(3, ''); sp.starten = alt; aus.push(st.perlen - p0); } return aus; });
-      if (t.join() !== '6,3') melde('Konto', `Tagesrätsel gibt ${t.join(' und ')} Perlen, erwartet 6 und 3`, 'Tagesrätsel');
+      if (t.join() !== '6,0') melde('Konto', `Tagesrätsel gibt ${t.join(' und ')} Perlen, erwartet 6 und 0`, 'Tagesrätsel');
       await holen(p, fehler, 'konto'); await kx.close();
+    },
+    async perlen() { // Perlen je Level nur einmal, Verbesserung zahlt nur neue Sterne, Bonusperlen einmal, Zurücksetzen nach lauter 3 Sternen
+      const alt = { ...GRUND, zv: { schatzkammer: { level: 6, rekord: 0, sterne: { 5: 2 }, v: 2 } }, sterne: { k01_l02: 3 } };
+      const { p, kx, fehler } = await neueSeite({ stand: alt });
+      const r = await p.evaluate(async () => {
+        const st = Spiel._stand(), aus = {};
+        const mini = (id, nr, s, mehr) => { const p0 = st.perlen, sp = Zeitvertreib.spiele.find(x => x.id === id), vorher = sp.starten; let c; sp.starten = (f, ctx) => { c = ctx; return vorher(f, ctx); }; Zeitvertreib.starten(id, nr); sp.starten = vorher; c.gewonnen(s, '', mehr); T.wo = `${id} ${nr}`; T.schirm(); return st.perlen - p0; };
+        aus.mini = [mini('traenke', 1, 2), mini('traenke', 1, 2), mini('traenke', 1, 3), mini('traenke', 1, 3)];
+        for (let i = 2; i < 10; i++) st.zv.traenke.sterne[i] = 3; st.zv.traenke.level = 10;
+        aus.meister = [mini('traenke', 10, 1), mini('traenke', 10, 3), mini('traenke', 10, 3)];
+        aus.taler = [mini('schatzkammer', 6, 3, { perlen: 0 }), mini('schatzkammer', 6, 3, { perlen: 1 }), mini('schatzkammer', 6, 3, { perlen: 1 }), mini('schatzkammer', 5, 2, { perlen: 1 }), mini('schatzkammer', 5, 3, { perlen: 1 })];
+        const buch = async (id, fehl, bonus) => { Spiel.reise(Spiel.levels().find(l => l.id === id)); const k = await T.bis(() => T.knopf('Zur Aufgabe')); T.tipp(k); await T.warte(2); const l = Spiel._lauf(), p0 = st.perlen; l.fehler = fehl; l.bonusPerlen = bonus; l.schrittNr = l.lv.schritte.length - 1; l.geschafft(); T.wo = id; T.schirm(); return st.perlen - p0; };
+        Buecher.waehlen(Buecher.alle().find(w => w.levels.some(l => l.id === 'k01_l01')).id); const lohn = Spiel.levels().find(l => l.id === 'k01_l01').belohnung.perlen;
+        aus.buch = [await buch('k01_l01', 1, 1) - lohn, await buch('k01_l01', 1, 1), await buch('k01_l01', 0, 3), await buch('k01_l01', 0, 3), await buch('k01_l02', 0, 2)];
+        // Zurücksetzen: erst mit lauter 3 Sternen, Siegel und Perlen bleiben
+        const d = st.zv.traenke; for (let i = 1; i <= 200; i++) d.sterne[i] = 3; d.sterne[77] = 2; d.level = 201;
+        Zeitvertreib.pfad('traenke'); aus.zuFrueh = !!T.knopf(/Zurücksetzen/);
+        aus.letzter = mini('traenke', 77, 3); aus.hinweis = /zurücksetzen/.test(T.dialog().textContent);
+        Zeitvertreib.pfad('traenke'); T.wo = 'Pfad gemeistert'; T.schirm(); T.tipp(T.knopf(/Zurücksetzen/)); T.schirm(); const p1 = st.perlen, ja = T.knopf('Ja, zurücksetzen'); T.tipp(ja); ja.click(); await T.warte(5); T.schirm();
+        aus.nach = [d.level, Object.keys(d.sterne).length, d.runden, st.perlen - p1, !!T.knopf(/Zurücksetzen/)]; Zeitvertreib.fabelbuch(); aus.seiten = [...document.querySelectorAll('.ws-seite:not(.zu)')].length;
+        aus.wieder = [mini('traenke', 1, 3), mini('traenke', 1, 3)]; aus.gespeichert = JSON.parse(localStorage.getItem('geschichten-spiel.stand.v1') || '{}').perlen === st.perlen;
+        return aus;
+      });
+      const soll = { mini: [2, 0, 1, 0], meister: [2, 4, 0], taler: [3, 1, 0, 0, 1], buch: [3, 0, 4, 0, 0], zuFrueh: false, letzter: 1, hinweis: true, nach: [1, 0, 1, 0, false], seiten: 20, wieder: [3, 0], gespeichert: true };
+      for (const [k, v] of Object.entries(soll)) if (JSON.stringify(r[k]) !== JSON.stringify(v)) melde('Konto', `${k}: ${JSON.stringify(r[k])}, erwartet ${JSON.stringify(v)}`, 'Perlen einmal');
+      await holen(p, fehler, 'perlen'); await kx.close();
     },
     async stand() { // beschädigte, alte und fremde Stände; sichern und laden; von vorn beginnen; Neuladen mitten im Level
       const FAELLE = { leer: '', Unsinn: '{kaputt', 'falsche Art': '[1,2]', null: 'null', 'ohne Felder': '{"version":1}', 'Perlen NaN': '{"version":1,"perlen":null,"sterne":{}}', 'Perlen Text': '{"version":1,"perlen":"viele","sterne":{"si01_l01":"x"},"buecher":{"schatzinsel":{"ep":"?"}},"werke":1}', negativ: '{"version":1,"perlen":-50,"sterne":{"a":9,"b":-1},"werke":1,"buecher":null,"zv":{"runen":{"level":-3}}}', alt: '{"version":1,"perlen":77,"ep":300,"sterne":{"k01_l01":2,"k01_l02":3},"avatar":{"name":"Alt","eig":{"ausdauer":2}},"kapitelOffen":{"1":true}}', 'neuere Fassung': '{"version":1,"perlen":5,"sterne":{},"unbekannt":{"x":1},"buecher":{"gibtsnicht":{"ep":4}},"werke":1,"letztesBuch":"gibtsnicht"}' };
