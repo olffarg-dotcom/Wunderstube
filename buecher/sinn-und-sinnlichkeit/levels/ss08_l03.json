@@ -1,0 +1,92 @@
+{
+ "id": "ss08_l03",
+ "kapitel": 8,
+ "kapitelTitel": "Regen in Cleveland",
+ "level": 3,
+ "titel": "Die lange Nacht",
+ "buch": "Sinn und Sinnlichkeit (Jane Austen)",
+ "bild": "buecher/sinn-und-sinnlichkeit/bilder/ss08_03_die-lange-nacht.svg",
+ "szene": "Elinor sitzt die ganze Nacht am Bett. Stunde um Stunde ruft Marianne nach der Mutter. Um fünf kommt endlich der Apotheker. „Ich probiere eine andere Medizin“, sagt er. Es hilft nicht! Am Morgen ist Marianne ganz schwach. Mrs. Jennings weint. Doch gegen Mittag fühlt Elinor wieder den Puls. Ist er kräftiger? Sie wartet. Sie wagt nicht zu hoffen. Eine halbe Stunde später schaut Marianne sie an, müde, aber klar. Um vier sagt der Apotheker: „Sie ist über den Berg!“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Ordne die langen Stunden.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Um Mitternacht fährt der Oberst los"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Um fünf kommt der Apotheker"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Am Morgen ist sie ganz schwach"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Mittags wird der Puls kräftiger"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Um vier ist die Gefahr vorbei"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Um sechs schläft sie ruhig"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Fang bei Mitternacht an und folge der Uhr."
+   ],
+   "notiz": "»Die Pferde kamen, noch ehe man sie erwartete«, heißt es über die Abfahrt in der Nacht. In diesem Kapitel zählt Jane Austen fast jede Stunde. So spürst du, wie lange Elinor warten muss."
+  }
+ ],
+ "aufloesung": "Elinor lachte nicht und jubelte nicht. Sie war so froh, dass sie gar nichts sagen konnte. Sie saß nur da, hielt Mariannes Hand und sah ihr beim Schlafen zu. Draußen heulte der Sturm, und Regen schlug an die Scheiben. Marianne hörte es nicht. Um zehn würde Mama da sein!",
+ "belohnung": {
+  "ep": 240,
+  "perlen": 24,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Der Puls",
+  "text": "Lege zwei Finger innen ans Handgelenk unter dem Daumen. Jedes Klopfen ist ein Herzschlag. Kinder haben in Ruhe etwa 70 bis 100 Schläge in der Minute, Erwachsene etwas weniger. Zähl mal nach!"
+ },
+ "bildLoesung": "buecher/sinn-und-sinnlichkeit/bilder/ss08_03b_ueber-den-berg.svg"
+}

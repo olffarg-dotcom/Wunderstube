@@ -1,0 +1,162 @@
+[
+ {
+  "name": "Elinor",
+  "art": "person",
+  "suche": [
+   "Elinor ist neunzehn und die Älteste"
+  ],
+  "text": "Die älteste Schwester. Sie denkt nach, bevor sie redet."
+ },
+ {
+  "name": "Marianne",
+  "art": "person",
+  "suche": [
+   "Marianne ist sechzehn"
+  ],
+  "text": "Die mittlere Schwester. Sie zeigt jedes Gefühl."
+ },
+ {
+  "name": "Margaret",
+  "art": "person",
+  "suche": [
+   "Margaret, dreizehn Jahre alt"
+  ],
+  "text": "Die jüngste Schwester. Sie plaudert gern alles aus."
+ },
+ {
+  "name": "Mrs. Dashwood",
+  "art": "person",
+  "suche": [
+   "wohnen Mrs. Dashwood und ihre drei Töchter"
+  ],
+  "text": "Die Mutter der drei Schwestern."
+ },
+ {
+  "name": "John und Fanny",
+  "art": "person",
+  "suche": [
+   "sagt John zu seiner Frau Fanny"
+  ],
+  "text": "Der Halbbruder und seine geizige Frau."
+ },
+ {
+  "name": "Norland",
+  "art": "ort",
+  "suche": [
+   "In Norland wohnen"
+  ],
+  "text": "Das große Haus der Familie. John erbt es."
+ },
+ {
+  "name": "Edward Ferrars",
+  "art": "person",
+  "suche": [
+   "Fannys Bruder Edward ist zu Besuch"
+  ],
+  "text": "Fannys Bruder. Er ist still und schüchtern."
+ },
+ {
+  "name": "Barton Cottage",
+  "art": "ort",
+  "suche": [
+   "Barton Cottage ist klein, aber hell"
+  ],
+  "text": "Das neue Zuhause der Dashwoods in Devonshire."
+ },
+ {
+  "name": "Sir John Middleton",
+  "art": "person",
+  "suche": [
+   "Da poltert schon Sir John herein"
+  ],
+  "text": "Ein fröhlicher Verwandter. Er liebt Gäste."
+ },
+ {
+  "name": "Lady Middleton",
+  "art": "person",
+  "suche": [
+   "Seine Frau, Lady Middleton"
+  ],
+  "text": "Sir Johns elegante Frau. Sie redet über ihre Kinder."
+ },
+ {
+  "name": "Mrs. Jennings",
+  "art": "person",
+  "suche": [
+   "Und ihre Mutter, Mrs. Jennings"
+  ],
+  "text": "Sie lacht laut und will alle Leute verheiraten."
+ },
+ {
+  "name": "Oberst Brandon",
+  "art": "person",
+  "suche": [
+   "ist noch ein Gast: Oberst Brandon"
+  ],
+  "text": "Ein ernster, höflicher Mann. Er hört gut zu."
+ },
+ {
+  "name": "Willoughby",
+  "art": "person",
+  "suche": [
+   "„Willoughby heiße ich“"
+  ],
+  "text": "Ein junger Mann mit zwei Hunden. Er hilft Marianne."
+ },
+ {
+  "name": "Mr. und Mrs. Palmer",
+  "art": "person",
+  "suche": [
+   "Mrs. Palmer ist die jüngste Tochter"
+  ],
+  "text": "Sie lacht über alles, er liest Zeitung."
+ },
+ {
+  "name": "Lucy und Nancy Steele",
+  "art": "person",
+  "suche": [
+   "die Schwestern Steele"
+  ],
+  "text": "Zwei Gäste bei Sir John."
+ },
+ {
+  "name": "London",
+  "art": "ort",
+  "suche": [
+   "Kommt mit mir nach London!"
+  ],
+  "text": "Die Hauptstadt. Dort hat Mrs. Jennings ein Haus."
+ },
+ {
+  "name": "Mrs. Ferrars",
+  "art": "person",
+  "suche": [
+   "Mrs. Ferrars ist klein, dünn und blass"
+  ],
+  "text": "Edwards strenge, reiche Mutter."
+ },
+ {
+  "name": "Robert Ferrars",
+  "art": "person",
+  "suche": [
+   "Es war Robert Ferrars, Edwards Bruder"
+  ],
+  "text": "Edwards eitler Bruder."
+ },
+ {
+  "name": "Delaford",
+  "art": "ort",
+  "suche": [
+   "In meinem Dorf Delaford"
+  ],
+  "text": "Das Dorf von Oberst Brandon."
+ },
+ {
+  "name": "Cleveland",
+  "art": "ort",
+  "suche": [
+   "bei Mrs. Palmer in Cleveland"
+  ],
+  "text": "Das Landhaus der Palmers mit einem großen Park."
+ }
+]

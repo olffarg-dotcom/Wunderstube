@@ -1,0 +1,92 @@
+{
+ "id": "ss04_l04",
+ "kapitel": 4,
+ "kapitelTitel": "Besuch in Barton",
+ "level": 4,
+ "titel": "Bonbons gegen Tränen",
+ "buch": "Sinn und Sinnlichkeit (Jane Austen)",
+ "bild": "buecher/sinn-und-sinnlichkeit/bilder/ss04_04_bonbons-gegen-traenen.svg",
+ "szene": "Sir John hat zwei neue Gäste gefunden: die Schwestern Steele. Anne, genannt Nancy, ist fast dreißig und redet nur von Verehrern. Lucy ist jung, hübsch und schlau. Lady Middletons Kinder ziehen ihr den Gürtel ab, wühlen in ihrer Tasche und werfen ihr Taschentuch aus dem Fenster! „Wie lebhaft sie sind!“, säuselt Lucy. Da piekst eine Nadel die kleine Annamaria. Sie brüllt! Sofort bekommt sie Küsse, Lavendelwasser und den Mund voller Bonbons. Warum sollte sie jetzt aufhören zu brüllen?",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Was passiert der Reihe nach?",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Die Kinder werfen das Taschentuch hinaus"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Lucy lobt sie trotzdem"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Eine Nadel piekst Annamaria"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Annamaria brüllt los"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Sie bekommt lauter Bonbons"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Sie brüllt noch lauter"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Erst toben alle Kinder, dann kommt die Nadel."
+   ],
+   "notiz": "Eine Schwester Steele kniet mit Lavendelwasser neben dem Kind, die andere stopft ihm »den Mund mit Zuckerpflaumen« voll. Annamaria ist drei Jahre alt und klüger als alle Großen im Raum."
+  }
+ ],
+ "aufloesung": "„Was für reizende Kinder!“, sagte Lucy, als es ruhig war. „Finden Sie nicht auch?“ „Ich mag auch ruhige Kinder“, sagte Elinor. Marianne sagte gar nichts, denn sie log nie. So musste Elinor immer die höflichen Sätze für beide finden. Lucy aber wusste genau, wie man Lady Middleton glücklich macht.",
+ "belohnung": {
+  "ep": 160,
+  "perlen": 16,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Was sind Zuckerpflaumen?",
+  "text": "Trotz des Namens steckt meist keine Pflaume darin. Es waren kleine runde Bonbons: ein Samenkorn oder eine Mandel mit vielen Schichten Zucker. Man brauchte Tage, um sie herzustellen."
+ },
+ "bildLoesung": "buecher/sinn-und-sinnlichkeit/bilder/ss04_04b_hoefliche-saetze.svg"
+}

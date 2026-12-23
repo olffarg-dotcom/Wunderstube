@@ -10,7 +10,7 @@ import { join, dirname, basename } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
-const NAME = /\b((?:k\d\d_\d\d[a-z]?|(?:gk|br|ms|ct|fa|du|in)_\d\d[a-z]?|s\d_\d\d[a-z]?|ss\d\d_\d\d[a-z]?|zm\d\d_\d\d[a-z]?|ts\d\d_\d\d[a-z]?|rc\d\d_\d\d[a-z]?|sv\d\d_\d\d[a-z]?|je\d\d_\d\d[a-z]?|(?:sh|fr|dr|hb|wh|aw|sw)\d\d_\d\d[a-z]?|ref)_[a-z0-9-]+|ref_[a-z0-9_-]+)\.(?:png|jpe?g|webp)\b/i;
+const NAME = /\b((?:k\d\d_\d\d[a-z]?|(?:gk|br|ms|ct|fa|du|in)_\d\d[a-z]?|s\d_\d\d[a-z]?|ss\d\d_\d\d[a-z]?|zm\d\d_\d\d[a-z]?|ts\d\d_\d\d[a-z]?|rc\d\d_\d\d[a-z]?|sv\d\d_\d\d[a-z]?|je\d\d_\d\d[a-z]?|(?:sh|ss|fr|dr|hb|wh|aw|sw)\d\d_\d\d[a-z]?|ref)_[a-z0-9-]+|ref_[a-z0-9_-]+)\.(?:png|jpe?g|webp)\b/i;
 // Poe-Band: Kapitelnummern 100 (Referenzen), 101 Goldkäfer, 102 Brief, 103 Maelström; Bilder unter buecher/poe/bilder/.
 const POE = { gk: 101, br: 102, ms: 103 };
 // Lovecraft-Band: 500 (Referenzen), 501 Cthulhu, 502 Farbe, 503 Dunwich, 504 Innsmouth (Namen ct_/fa_/du_/in_NN_…); Bilder unter buecher/lovecraft/bilder/.
@@ -24,7 +24,8 @@ const WEITERE = [
   { vor: 'wh', ab: 1400, id: 'sturmhoehe', wort: /sturmh(ö|oe)he/i },
   { vor: 'hb', ab: 1500, id: 'hund-der-baskervilles', wort: /baskerville/i },
   { vor: 'dr', ab: 1600, id: 'dracula', wort: /dracula/i },
-  { vor: 'fr', ab: 1700, id: 'frankenstein', wort: /frankenstein/i }
+  { vor: 'fr', ab: 1700, id: 'frankenstein', wort: /frankenstein/i },
+  { vor: 'ss', ab: 1800, id: 'sinn-und-sinnlichkeit', wort: /sinn/i }
 ];
 const weiteres = b => WEITERE.find(w => b.name.startsWith('ref_') ? w.wort.test(b.quelle) : new RegExp('^' + w.vor + '\\d\\d_').test(b.name));
 // Stolz und Vorurteil: 900 (Referenzen), 901–912 Kapitel 1–12 (Namen svNN_MM_…); Bilder unter buecher/stolz-und-vorurteil/bilder/.

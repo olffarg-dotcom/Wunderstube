@@ -1,0 +1,46 @@
+{
+ "id": "ss05_l02",
+ "kapitel": 5,
+ "kapitelTitel": "Briefe in London",
+ "level": 2,
+ "titel": "Kein Brief für Marianne",
+ "buch": "Sinn und Sinnlichkeit (Jane Austen)",
+ "bild": "buecher/sinn-und-sinnlichkeit/bilder/ss05_02_kein-brief-fuer-marianne.svg",
+ "szene": "Tag für Tag wartet Marianne. „Das Wetter ist zu mild“, sagt sie. „Da bleiben alle Jäger auf dem Land.“ Sie schaut ständig in den Himmel. „Findest du nicht, dass es kälter wird, Elinor? Morgen friert es bestimmt! Dann kommt er!“ Am nächsten Tag liegt eine Karte auf dem Tisch: Willoughby war da! Und sie waren gerade spazieren. Von nun an geht Marianne nicht mehr aus dem Haus. Sie fährt bei jedem Klopfen hoch. Aber er kommt nicht. „Ist ein Brief für mich da?“ „Nein, Fräulein.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "abfolge",
+   "aufgabe": "Merke dir, was Marianne an diesem Tag alles tut.",
+   "bewegungen": [
+    "warten",
+    "lauschen",
+    "schreiben",
+    "seufzen",
+    "aus dem Fenster schauen"
+   ],
+   "runden": [
+    3,
+    4,
+    5
+   ],
+   "anzeigeMs": 1600,
+   "tipps": [
+    "† Zuerst wartet sie."
+   ],
+   "wort": "Taten",
+   "notiz": "»Findest du es nicht kälter als heute Morgen, Elinor?« Marianne will das Wetter überreden. Das kennst du bestimmt: Wer sich etwas sehr wünscht, sieht überall Zeichen dafür."
+  }
+ ],
+ "aufloesung": "„Hast du mir nichts zu erzählen, Marianne?“, fragte Elinor sanft. „Du bist gut!“, rief Marianne. „Du erzählst ja selbst nie etwas! Ich verstecke nichts, und du sagst nichts!“ Das tat weh. Elinor durfte ja nicht. Sie hatte es Lucy versprochen. Also schwiegen sie beide, jede mit ihrem Kummer.",
+ "belohnung": {
+  "ep": 180,
+  "perlen": 18,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Visitenkarten",
+  "text": "Wer jemanden besuchte und nicht antraf, ließ eine kleine Karte mit seinem Namen da. Oft kam man nur vorbei, um die Karte abzugeben. Das zählte als Besuch! So ähnlich wie heute eine kurze Nachricht."
+ },
+ "bildLoesung": "buecher/sinn-und-sinnlichkeit/bilder/ss05_02b_zwei-die-schweigen.svg"
+}

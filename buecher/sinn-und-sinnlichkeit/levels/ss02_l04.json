@@ -1,0 +1,106 @@
+{
+ "id": "ss02_l04",
+ "kapitel": 2,
+ "kapitelTitel": "Barton Cottage",
+ "level": 4,
+ "titel": "Der perfekte Mann?",
+ "buch": "Sinn und Sinnlichkeit (Jane Austen)",
+ "bild": "buecher/sinn-und-sinnlichkeit/bilder/ss02_04_der-perfekte-mann.svg",
+ "szene": "„Wer ist dieser Willoughby?“, wollen alle Schwestern wissen. „Ein prima Kerl!“, sagt Sir John. „Er schießt gut, reitet kühn und tanzt bis vier Uhr morgens.“ Am nächsten Tag kommt er wirklich. Marianne fragt sofort nach seinen Lieblingsbüchern. Die gleichen wie ihre! Musik? Tanzen? Die gleiche Meinung! Oder sagt er einfach immer Ja? Nach einer Stunde reden sie, als hätten sie sich schon ihr ganzes Leben lang gekannt. „Na, Marianne“, sagt Elinor, „worüber wollt ihr morgen noch sprechen?“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Sei klug wie Elinor. Was weißt du wirklich über Willoughby?",
+   "frage": "Was hat Sir John über ihn erzählt?",
+   "optionen": [
+    {
+     "text": "dass er reitet und tanzt",
+     "richtig": true
+    },
+    {
+     "text": "dass er gutherzig ist"
+    },
+    {
+     "text": "dass er reich ist"
+    }
+   ],
+   "tipps": [
+    "† Vom Charakter hat er nichts gesagt."
+   ],
+   "notiz": "Willoughby und Marianne machen sich über Oberst Brandon lustig. Er sei ein Mann, sagt Willoughby, »über den jeder gut spricht und um den sich niemand kümmert«. Elinor verteidigt ihn. Warum mag Willoughby ihn wohl nicht?"
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Sei klug wie Elinor. Was weißt du wirklich über Willoughby?",
+   "frage": "Warum passen sie so gut zusammen?",
+   "optionen": [
+    {
+     "text": "Er stimmt Marianne bei allem zu.",
+     "richtig": true
+    },
+    {
+     "text": "Sie streiten viel."
+    },
+    {
+     "text": "Er spielt Klavier."
+    }
+   ],
+   "tipps": [
+    "† Vielleicht zu gut?"
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Sei klug wie Elinor. Was weißt du wirklich über Willoughby?",
+   "frage": "Wie lange kennen sie sich?",
+   "optionen": [
+    {
+     "text": "einen Tag",
+     "richtig": true
+    },
+    {
+     "text": "ein Jahr"
+    },
+    {
+     "text": "seit der Kindheit"
+    }
+   ],
+   "tipps": [
+    "† Es fühlt sich nur länger an."
+   ]
+  },
+  {
+   "mechanik": "abfolge",
+   "aufgabe": "Merke dir, was Marianne und Willoughby alles gemeinsam lieben.",
+   "bewegungen": [
+    "Musik",
+    "Tanzen",
+    "Bücher",
+    "Gedichte",
+    "Reiten†"
+   ],
+   "runden": [
+    3,
+    4,
+    5
+   ],
+   "anzeigeMs": 1600,
+   "tipps": [
+    "† Sie fangen mit der Musik an."
+   ],
+   "wort": "Dinge"
+  }
+ ],
+ "aufloesung": "„Ich war zu offen, meinst du?“, rief Marianne. „Hätte ich nur über das Wetter reden sollen?“ „Sei nicht böse“, sagte die Mutter, „Elinor macht nur Spaß.“ Von nun an kam Willoughby jeden Tag. Erst fragte er noch nach dem Fuß. Bald brauchte er keinen Grund mehr. Sie lasen, sangen und lachten zusammen.",
+ "belohnung": {
+  "ep": 180,
+  "perlen": 18,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Der erste Eindruck",
+  "text": "In wenigen Sekunden entscheiden wir, ob uns jemand gefällt. Gutes Aussehen täuscht uns oft: Wir halten schöne Menschen automatisch für netter. Fachleute nennen das den Heiligenschein-Effekt."
+ },
+ "bildLoesung": "buecher/sinn-und-sinnlichkeit/bilder/ss02_04b_duett.svg"
+}

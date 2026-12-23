@@ -1,0 +1,150 @@
+{
+ "id": "ss06_l05",
+ "kapitel": 6,
+ "kapitelTitel": "Vornehme Leute",
+ "level": 5,
+ "titel": "Vier Monate geschwiegen",
+ "buch": "Sinn und Sinnlichkeit (Jane Austen)",
+ "bild": "buecher/sinn-und-sinnlichkeit/bilder/ss06_05_vier-monate-geschwiegen.svg",
+ "szene": "Jetzt weiß es ganz London. Elinor muss es Marianne selbst sagen. „Edward ist verlobt. Mit Lucy.“ Marianne wird blass. „Seit wann weißt du das?“ „Seit vier Monaten.“ „Vier Monate!“, schreit Marianne. „Und du hast mich die ganze Zeit getröstet! Und ich habe gesagt, du bist glücklich!“ „Ich hatte es versprochen“, sagt Elinor. „Dann liebst du ihn wohl nicht richtig“, sagt Marianne. „Sonst wärst du nicht so ruhig.“ Da steht Elinor auf. Zum ersten Mal sagt sie alles.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "ueberzeugen",
+   "aufgabe": "Marianne glaubt, Elinor fühlt nichts. Erkläre es ihr!",
+   "gegenueber": "Marianne",
+   "anzeige": "Marianne†",
+   "stufen": [
+    "ungläubig†",
+    "erschrocken†",
+    "beschämt†"
+   ],
+   "reaktion": "† Sie sieht Elinor mit großen Augen an.",
+   "runden": [
+    {
+     "einwand": "Warum hast du nicht geweint?",
+     "karten": [
+      {
+       "text": "„Ich habe geweint. Aber nur, wenn es keiner sah.“",
+       "richtig": true
+      },
+      {
+       "text": "† „Weinen ist dumm.“"
+      },
+      {
+       "text": "† „Ich hatte keine Zeit.“"
+      }
+     ],
+     "antwort": "† Daran hat Marianne nie gedacht."
+    },
+    {
+     "einwand": "Warum hast du mir nichts gesagt?",
+     "karten": [
+      {
+       "text": "„Ich hatte es versprochen. Und du warst schon so traurig.“",
+       "richtig": true
+      },
+      {
+       "text": "† „Du hättest es verraten.“"
+      },
+      {
+       "text": "† „Du hast nie gefragt.“"
+      }
+     ],
+     "antwort": "† Sie hat aus Liebe geschwiegen."
+    },
+    {
+     "einwand": "Tat es denn gar nicht weh?",
+     "karten": [
+      {
+       "text": "„Doch, jeden Tag. Und Lucy hat es mir immer wieder erzählt.“",
+       "richtig": true
+      },
+      {
+       "text": "† „Nein.“"
+      },
+      {
+       "text": "† „Nicht so wie bei dir.“"
+      }
+     ],
+     "antwort": "† Jetzt versteht Marianne alles."
+    }
+   ],
+   "tipps": [
+    "† Sag ehrlich, wie es dir ging. Mach ihr keine Vorwürfe."
+   ],
+   "notiz": "»Vier Monate! Du weißt es seit vier Monaten?« Das ist der wichtigste Augenblick im ganzen Buch. Der Verstand hat auch ein Herz. Man muss nur nachfragen."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was hat Marianne gelernt?",
+   "frage": "Wer war die ganze Zeit traurig?",
+   "optionen": [
+    {
+     "text": "beide Schwestern",
+     "richtig": true
+    },
+    {
+     "text": "nur Marianne"
+    },
+    {
+     "text": "nur Lucy"
+    }
+   ],
+   "tipps": [
+    "† Man sah es nur einer an."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was hat Marianne gelernt?",
+   "frage": "Was bedeutet ruhig sein?",
+   "optionen": [
+    {
+     "text": "nicht, dass man nichts fühlt",
+     "richtig": true
+    },
+    {
+     "text": "dass man kalt ist"
+    },
+    {
+     "text": "dass man schläft"
+    }
+   ],
+   "tipps": [
+    "† Schau dir Elinor an."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Was hat Marianne gelernt?",
+   "frage": "Was tut Marianne jetzt?",
+   "optionen": [
+    {
+     "text": "Sie nimmt Elinor in den Arm.",
+     "richtig": true
+    },
+    {
+     "text": "Sie läuft weg."
+    },
+    {
+     "text": "Sie schreibt an Edward."
+    }
+   ],
+   "tipps": [
+    "† Sie schämt sich sehr."
+   ]
+  }
+ ],
+ "aufloesung": "„Oh Elinor!“, rief Marianne und fiel ihr um den Hals. „Ich hasse mich! Du warst mein einziger Trost, und ich habe nur an mich gedacht!“ Nun musste Elinor sie schon wieder trösten. Aber Marianne versprach: „Ich werde höflich zu Lucy sein. Und zu Edward wie immer.“ Und sie hielt ihr Wort.",
+ "belohnung": {
+  "ep": 260,
+  "perlen": 26,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Stille Traurigkeit",
+  "text": "Nicht jeder zeigt, wenn es ihm schlecht geht. Achte auf kleine Zeichen: Jemand isst weniger, ist sehr still oder sehr brav. Dann hilft eine einfache Frage: „Wie geht es dir wirklich?“"
+ },
+ "bildLoesung": "buecher/sinn-und-sinnlichkeit/bilder/ss06_05b_marianne-versteht.svg"
+}

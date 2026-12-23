@@ -1,0 +1,85 @@
+{
+ "id": "ss09_l02",
+ "kapitel": 9,
+ "kapitelTitel": "Verstand und Gefühl",
+ "level": 2,
+ "titel": "Thomas bringt eine Nachricht",
+ "buch": "Sinn und Sinnlichkeit (Jane Austen)",
+ "bild": "buecher/sinn-und-sinnlichkeit/bilder/ss09_02_thomas-bringt-eine-nachricht.svg",
+ "szene": "Thomas, der Diener, war in Exeter. Beim Essen sagt er: „Sie wissen sicher schon, dass Mr. Ferrars verheiratet ist.“ Marianne zuckt zusammen. Elinor wird weiß wie das Tischtuch. „Wer hat das gesagt, Thomas?“, fragt die Mutter schnell. „Ich habe sie selbst gesehen! Miss Lucy saß in einer Kutsche. Sie hat mich gerufen und gelacht. Sie heiße jetzt anders, hat sie gesagt. Ich soll alle grüßen.“ „Und Mr. Ferrars?“ „Der lehnte hinten in der Kutsche. Er schaute nicht heraus.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Hör genau hin. Was hat Thomas wirklich gesehen?",
+   "frage": "Wen hat er sicher erkannt?",
+   "optionen": [
+    {
+     "text": "Lucy",
+     "richtig": true
+    },
+    {
+     "text": "Edward"
+    },
+    {
+     "text": "Fanny"
+    }
+   ],
+   "tipps": [
+    "† Sie hat mit ihm geredet."
+   ],
+   "notiz": "»Sie wissen sicher, gnädige Frau, dass Mr. Ferrars verheiratet ist«, sagt Thomas ganz nebenbei. Alles, was er erzählt, stimmt. Und trotzdem glauben alle etwas Falsches. Hast du einen Verdacht?"
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Hör genau hin. Was hat Thomas wirklich gesehen?",
+   "frage": "Was hat er vom Mann gesehen?",
+   "optionen": [
+    {
+     "text": "fast nichts",
+     "richtig": true
+    },
+    {
+     "text": "sein Gesicht"
+    },
+    {
+     "text": "seinen Ring"
+    }
+   ],
+   "tipps": [
+    "† Er lehnte hinten und schaute nicht heraus."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Hör genau hin. Was hat Thomas wirklich gesehen?",
+   "frage": "Was denken nun alle?",
+   "optionen": [
+    {
+     "text": "Edward hat Lucy geheiratet.",
+     "richtig": true
+    },
+    {
+     "text": "Lucy ist krank."
+    },
+    {
+     "text": "Edward kommt bald."
+    }
+   ],
+   "tipps": [
+    "† Mr. Ferrars, so heißt Edward."
+   ]
+  }
+ ],
+ "aufloesung": "Niemand aß weiter. Nur Margaret bekam an diesem Abend genug Nachtisch. Die Mutter sah Elinor an und erschrak. Wie hatte sie nur so blind sein können? Immer hatte sie Marianne getröstet, nie Elinor. Denn Elinor hatte ja nie geklagt. Elinor aber dachte an ein kleines Pfarrhaus und an Lucy darin.",
+ "belohnung": {
+  "ep": 260,
+  "perlen": 26,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Zeugen",
+  "text": "Auch ehrliche Zeugen ergänzen, was sie nicht gesehen haben. Darum fragt die Polizei genau: Was haben Sie gesehen? Was haben Sie nur gedacht? Thomas hat einen Mann gesehen und sich den Rest gedacht."
+ },
+ "bildLoesung": "buecher/sinn-und-sinnlichkeit/bilder/ss09_02b_lucy-in-der-kutsche.svg"
+}

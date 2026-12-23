@@ -1,0 +1,160 @@
+{
+ "id": "ss05_l06",
+ "kapitel": 5,
+ "kapitelTitel": "Briefe in London",
+ "level": 6,
+ "titel": "Was Oberst Brandon weiß",
+ "buch": "Sinn und Sinnlichkeit (Jane Austen)",
+ "bild": "buecher/sinn-und-sinnlichkeit/bilder/ss05_06_was-oberst-brandon-weiss.svg",
+ "szene": "Oberst Brandon kommt zu Elinor. Er geht unruhig auf und ab. „Vielleicht hilft es Ihrer Schwester, die Wahrheit zu kennen“, sagt er. „Als ich jung war, liebte ich Eliza. Man zwang sie, meinen Bruder zu heiraten. Sie wurde unglücklich und starb früh. Ihre kleine Tochter heißt auch Eliza. Ich sorge für sie. Voriges Jahr verschwand sie plötzlich. Ein Mann hatte ihr versprochen, sie zu heiraten. Dann ließ er sie allein, ohne Geld und ohne Adresse. Dieser Mann war Willoughby.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Jetzt passt alles zusammen. Denk an das Frühstück in Barton!",
+   "frage": "Was stand damals in dem Brief?",
+   "optionen": [
+    {
+     "text": "dass Eliza gefunden wurde",
+     "richtig": true
+    },
+    {
+     "text": "eine Einladung"
+    },
+    {
+     "text": "eine Rechnung"
+    }
+   ],
+   "tipps": [
+    "† Darum ritt der Oberst sofort los."
+   ],
+   "notiz": "»Ich kann mich an keine Zeit erinnern, in der ich Eliza nicht geliebt habe«, sagt der Oberst. Darum also ist er so ernst! Marianne erinnert ihn an sie. Und er hat Angst, dass sich alles wiederholt."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Jetzt passt alles zusammen. Denk an das Frühstück in Barton!",
+   "frage": "Was hat Willoughby getan?",
+   "optionen": [
+    {
+     "text": "Er hat Eliza im Stich gelassen.",
+     "richtig": true
+    },
+    {
+     "text": "Er hat Geld gestohlen."
+    },
+    {
+     "text": "Er hat gelogen, wie er heißt."
+    }
+   ],
+   "tipps": [
+    "† Er hatte ihr die Heirat versprochen."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Jetzt passt alles zusammen. Denk an das Frühstück in Barton!",
+   "frage": "Warum schwieg der Oberst bisher?",
+   "optionen": [
+    {
+     "text": "Er dachte, Willoughby liebt Marianne ehrlich.",
+     "richtig": true
+    },
+    {
+     "text": "Er hatte es vergessen."
+    },
+    {
+     "text": "Er hatte Angst vor ihm."
+    }
+   ],
+   "tipps": [
+    "† Er wollte ihr Glück nicht zerstören."
+   ]
+  },
+  {
+   "mechanik": "sortieren-b",
+   "aufgabe": "Zwei Männer, zwei Arten zu lieben. Ordne zu.",
+   "tafeln": [
+    {
+     "id": "t1",
+     "name": "Willoughby"
+    },
+    {
+     "id": "t2",
+     "name": "Oberst Brandon"
+    }
+   ],
+   "karten": [
+    {
+     "text": "Verspricht viel",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Läuft weg, wenn es schwer wird",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Heiratet für Geld",
+     "passt": [
+      {
+       "tafel": "t1",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Redet wenig",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Kümmert sich um Eliza",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    },
+    {
+     "text": "Sagt Elinor die Wahrheit",
+     "passt": [
+      {
+       "tafel": "t2",
+       "art": "stuetzt"
+      }
+     ]
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Einer redet schön. Einer hilft wirklich."
+   ]
+  }
+ ],
+ "aufloesung": "Elinor erzählte Marianne alles. Marianne weinte still. Nun wusste sie: Der Willoughby, den sie geliebt hatte, den gab es gar nicht. Das war fast schlimmer als sein Brief. Aber sie lief nicht mehr weg, wenn der Oberst kam. Sie sprach leise und freundlich mit ihm. Eliza war mit ihrem kleinen Kind in Sicherheit.",
+ "belohnung": {
+  "ep": 240,
+  "perlen": 24,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Allein gelassen",
+  "text": "Eine unverheiratete Mutter wurde damals verachtet, der Vater des Kindes meistens nicht. Das war sehr ungerecht. Jane Austen erzählt es leise, aber deutlich: Schuld ist hier Willoughby und nicht Eliza."
+ },
+ "bildLoesung": "buecher/sinn-und-sinnlichkeit/bilder/ss05_06b_eliza-in-sicherheit.svg"
+}

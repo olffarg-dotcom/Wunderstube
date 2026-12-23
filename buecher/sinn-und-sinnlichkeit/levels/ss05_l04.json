@@ -1,0 +1,92 @@
+{
+ "id": "ss05_l04",
+ "kapitel": 5,
+ "kapitelTitel": "Briefe in London",
+ "level": 4,
+ "titel": "Der kalte Brief",
+ "buch": "Sinn und Sinnlichkeit (Jane Austen)",
+ "bild": "buecher/sinn-und-sinnlichkeit/bilder/ss05_04_der-kalte-brief.svg",
+ "szene": "Früh am Morgen sitzt Marianne am Fenster. Es ist noch dunkel und eiskalt. Sie schreibt an Willoughby und weint dabei. Beim Frühstück kommt seine Antwort. Marianne rennt damit hinaus. Elinor findet sie auf dem Bett, den Brief in der Hand. „Verehrtes Fräulein“, steht darin, „falls ich etwas Falsches gesagt habe, tut es mir leid. Meine Liebe gehört schon lange einer anderen. Bald heirate ich. Anbei Ihre Briefe und die Locke, die Sie mir gütig überließen.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "sortieren-c",
+   "aufgabe": "Erzähle Willoughbys Geschichte in der richtigen Reihenfolge.",
+   "plaetze": [
+    {
+     "id": "g1",
+     "label": "1."
+    },
+    {
+     "id": "g2",
+     "label": "2."
+    },
+    {
+     "id": "g3",
+     "label": "3."
+    },
+    {
+     "id": "g4",
+     "label": "4."
+    },
+    {
+     "id": "g5",
+     "label": "5."
+    },
+    {
+     "id": "g6",
+     "label": "6."
+    }
+   ],
+   "karten": [
+    {
+     "id": "k1",
+     "platz": "g1",
+     "text": "Er trägt Marianne den Hügel hinunter"
+    },
+    {
+     "id": "k2",
+     "platz": "g2",
+     "text": "Er schneidet die Locke ab"
+    },
+    {
+     "id": "k3",
+     "platz": "g3",
+     "text": "Er reist plötzlich nach London"
+    },
+    {
+     "id": "k4",
+     "platz": "g4",
+     "text": "Er antwortet nicht auf ihre Briefe"
+    },
+    {
+     "id": "k5",
+     "platz": "g5",
+     "text": "Er ist auf dem Fest ganz kalt"
+    },
+    {
+     "id": "k6",
+     "platz": "g6",
+     "text": "Er schickt die Locke zurück"
+    }
+   ],
+   "minZuege": 6,
+   "zuglimitPuffer": 2,
+   "tipps": [
+    "† Alles beginnt am Hügel im Regen."
+   ],
+   "notiz": "Willoughby schickt »die Haarlocke, mit der Sie mich so gütig beschenkt haben« zurück. Dabei hatte er um sie gebettelt! Elinor findet den Brief so gemein, dass sie ihn immer wieder liest."
+  }
+ ],
+ "aufloesung": "„Wart ihr denn verlobt?“, fragte Elinor. „Nein“, schluchzte Marianne. „Er hat es nie gesagt. Aber ich habe es jeden Tag gespürt!“ Elinor nahm ihre Hand und weinte mit. „Du Glückliche“, sagte Marianne. „Du weißt nicht, wie weh das tut.“ Elinor antwortete nicht. Sie wusste es sehr genau.",
+ "belohnung": {
+  "ep": 180,
+  "perlen": 18,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Schlechte Nachrichten",
+  "text": "Wenn du jemandem etwas Trauriges sagen musst, sag es ehrlich, freundlich und am besten selbst. Sich gar nicht mehr zu melden tut am meisten weh. Das war vor zweihundert Jahren genauso wie heute."
+ },
+ "bildLoesung": "buecher/sinn-und-sinnlichkeit/bilder/ss05_04b_elinor-liest.svg"
+}

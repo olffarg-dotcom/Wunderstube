@@ -22,6 +22,7 @@ Buecher.verzeichnis([
   { id: 'hund-der-baskervilles', titel: 'Der Hund der Baskervilles', autor: 'Arthur Conan Doyle', autorId: 'doyle' },
   { id: 'dracula', titel: 'Dracula', autor: 'Bram Stoker', autorId: 'stoker' },
   { id: 'frankenstein', titel: 'Frankenstein', autor: 'Mary Shelley', autorId: 'mshelley' },
+  { id: 'sinn-und-sinnlichkeit', titel: 'Sinn und Sinnlichkeit', autor: 'Jane Austen', autorId: 'austen' },
   { id: 'cthulhu', titel: 'Der Ruf des Cthulhu', autor: 'H. P. Lovecraft', autorId: 'lovecraft' },
   { id: 'farbe', titel: 'Die Farbe aus dem All', autor: 'H. P. Lovecraft', autorId: 'lovecraft' },
   { id: 'dunwich', titel: 'Das Grauen von Dunwich', autor: 'H. P. Lovecraft', autorId: 'lovecraft' },

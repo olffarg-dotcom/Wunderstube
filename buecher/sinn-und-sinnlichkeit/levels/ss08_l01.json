@@ -1,0 +1,107 @@
+{
+ "id": "ss08_l01",
+ "kapitel": 8,
+ "kapitelTitel": "Regen in Cleveland",
+ "level": 1,
+ "titel": "Nasse Strümpfe",
+ "buch": "Sinn und Sinnlichkeit (Jane Austen)",
+ "bild": "buecher/sinn-und-sinnlichkeit/bilder/ss08_01_nasse-struempfe.svg",
+ "szene": "Es ist April. Endlich geht es nach Hause! Unterwegs bleiben sie bei Mrs. Palmer in Cleveland. Das ist nicht weit von Willoughbys Haus. Marianne läuft sofort hinaus in den Park. Auf einem Hügel steht ein kleiner Tempel wie in Griechenland. Von dort schaut sie in die Ferne und denkt an ihn. Es regnet, und sie geht trotzdem. Zwei Abende lang wandert sie dorthin, wo die Bäume am ältesten sind und das Gras am höchsten und am nassesten ist. Danach sitzt sie in ihren nassen Schuhen am Kamin.",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "kurs",
+   "aufgabe": "Begleite Marianne durch den Park zum Tempel.",
+   "breite": 7,
+   "hoehe": 10,
+   "wegpunkte": [
+    {
+     "x": 0,
+     "y": 0,
+     "name": "Haus"
+    },
+    {
+     "x": 3,
+     "y": 1,
+     "name": "Rosenweg†"
+    },
+    {
+     "x": 6,
+     "y": 3,
+     "name": "Weiße Bank†"
+    },
+    {
+     "x": 3,
+     "y": 5,
+     "name": "Alte Bäume"
+    },
+    {
+     "x": 1,
+     "y": 7,
+     "name": "Hohes Gras"
+    },
+    {
+     "x": 5,
+     "y": 9,
+     "name": "Tempel"
+    }
+   ],
+   "sperren": [
+    {
+     "x": 3,
+     "y": 2,
+     "kurz": "T",
+     "name": "Teich†"
+    },
+    {
+     "x": 3,
+     "y": 3,
+     "kurz": "T",
+     "name": "Teich†"
+    },
+    {
+     "x": 4,
+     "y": 3,
+     "kurz": "T",
+     "name": "Teich†"
+    },
+    {
+     "x": 2,
+     "y": 8,
+     "kurz": "D",
+     "name": "Dornenhecke†"
+    },
+    {
+     "x": 3,
+     "y": 8,
+     "kurz": "D",
+     "name": "Dornenhecke†"
+    },
+    {
+     "x": 3,
+     "y": 7,
+     "kurz": "D",
+     "name": "Dornenhecke†"
+    }
+   ],
+   "zuglimitPuffer": 3,
+   "rasterHinweis": "† Lage frei gezeichnet",
+   "tipps": [
+    "† Geh zuerst nach rechts zur weißen Bank."
+   ],
+   "minZuege": 24,
+   "notiz": "Marianne beging »die noch größere Unvernunft, in ihren nassen Schuhen und Strümpfen dazusitzen«. Jane Austen schimpft hier fast wie eine Tante. Marianne passt nicht auf sich auf, weil ihr alles egal ist."
+  }
+ ],
+ "aufloesung": "„Zieh doch die nassen Strümpfe aus!“, sagte Elinor. „Es ist nichts“, sagte Marianne. Am nächsten Tag hustete sie. Hals und Kopf taten ihr weh. Alle hatten einen Rat: Tee, Pillen, Hustensaft. „Eine Nacht Schlaf, dann bin ich gesund“, sagte Marianne. Aber sie schlief nicht. Und sie wurde nicht gesund.",
+ "belohnung": {
+  "ep": 240,
+  "perlen": 24,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Wird man von Kälte krank?",
+  "text": "Eine Erkältung kommt von Viren, nicht vom Regen. Aber wer friert, kann sich schlechter gegen Viren wehren. Also: trockene Socken an! Und Hände waschen hilft noch mehr."
+ },
+ "bildLoesung": "buecher/sinn-und-sinnlichkeit/bilder/ss08_01b_am-kamin.svg"
+}

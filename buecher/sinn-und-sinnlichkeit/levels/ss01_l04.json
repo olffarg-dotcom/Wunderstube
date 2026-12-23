@@ -1,0 +1,133 @@
+{
+ "id": "ss01_l04",
+ "kapitel": 1,
+ "kapitelTitel": "Abschied von Norland",
+ "level": 4,
+ "titel": "Leb wohl, Norland!",
+ "buch": "Sinn und Sinnlichkeit (Jane Austen)",
+ "bild": "buecher/sinn-und-sinnlichkeit/bilder/ss01_04_leb-wohl-norland.svg",
+ "szene": "„Wir müssen hier weg“, sagt Mrs. Dashwood. Da kommt ein Brief wie gerufen! Ein Verwandter, Sir John Middleton, bietet ihnen ein kleines Haus an, weit weg in Devonshire. „Es ist nur ein Cottage“, schreibt er, „aber ich lasse alles schön herrichten. Kommt bald!“ Sie packen: die Bücher, das Porzellan, Mariannes Klavier. Am letzten Abend geht Marianne allein um das Haus. „Liebes, liebes Norland!“, sagt sie. „Und ihr Bäume! Ihr merkt gar nicht, dass wir weg sind.“",
+ "sternzeit": null,
+ "schritte": [
+  {
+   "mechanik": "suchbild",
+   "aufgabe": "Hilf beim Packen. Finde fünf Dinge.",
+   "ziele": [
+    {
+     "id": "z1",
+     "name": "Klavier",
+     "x": 26,
+     "y": 24,
+     "r": 11
+    },
+    {
+     "id": "z2",
+     "name": "Porzellan",
+     "x": 72,
+     "y": 30,
+     "r": 11
+    },
+    {
+     "id": "z3",
+     "name": "Bücherkiste",
+     "x": 47,
+     "y": 50,
+     "r": 11
+    },
+    {
+     "id": "z4",
+     "name": "Malkasten†",
+     "x": 25,
+     "y": 74,
+     "r": 11
+    },
+    {
+     "id": "z5",
+     "name": "Kiste mit Bettwäsche",
+     "x": 74,
+     "y": 76,
+     "r": 11
+    }
+   ],
+   "stoerer": [],
+   "freiflaechen": [],
+   "freiText": "Hier ist nichts Besonderes.",
+   "fehlText": "Hier ist nichts Gesuchtes.",
+   "tipps": [
+    "† Der Malkasten gehört Elinor. Das Klavier ist schon halb zugedeckt."
+   ],
+   "notiz": "»Liebes, liebes Norland!«, ruft Marianne. Selbst mit den Bäumen redet sie. Elinor lächelt später über sie. Aber sie ist genauso traurig. Man sieht es ihr nur nicht an."
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Warum ziehen sie um?",
+   "frage": "Wer hat ihnen das Haus angeboten?",
+   "optionen": [
+    {
+     "text": "Sir John Middleton",
+     "richtig": true
+    },
+    {
+     "text": "John Dashwood"
+    },
+    {
+     "text": "Edward"
+    }
+   ],
+   "tipps": [
+    "† Er ist ein Verwandter und sehr herzlich."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Warum ziehen sie um?",
+   "frage": "Warum wollen sie weg?",
+   "optionen": [
+    {
+     "text": "Fanny ist unfreundlich zu ihnen.",
+     "richtig": true
+    },
+    {
+     "text": "Norland ist abgebrannt."
+    },
+    {
+     "text": "Sie wollen ans Meer."
+    }
+   ],
+   "tipps": [
+    "† Mrs. Dashwood reicht es."
+   ]
+  },
+  {
+   "mechanik": "auswahl",
+   "aufgabe": "Warum ziehen sie um?",
+   "frage": "Was hilft John beim Umzug?",
+   "optionen": [
+    {
+     "text": "fast nichts",
+     "richtig": true
+    },
+    {
+     "text": "sehr viel"
+    },
+    {
+     "text": "mit seinen Pferden"
+    }
+   ],
+   "tipps": [
+    "† Denk an das schrumpfende Versprechen."
+   ]
+  }
+ ],
+ "aufloesung": "„Besuchen Sie uns!“, sagte Mrs. Dashwood zu Edward und meinte es so. Elinor sagte nichts und schaute auf ihre Hände. Dann rollte die Kutsche an. Bruder John winkte. Er war froh, dass das Haus so weit weg lag. „Wie schade“, sagte er, „da kann ich euch beim Umzug leider gar nicht helfen.“",
+ "belohnung": {
+  "ep": 160,
+  "perlen": 16,
+  "hinweis": "† Platzhalter"
+ },
+ "logbuch": {
+  "titel": "Cottage",
+  "text": "So heißt in England ein kleines Haus auf dem Land. Marianne stellt sich ein Strohdach, grüne Fensterläden und Rosen vor. Barton Cottage hat nichts davon. Es ist einfach ein ordentliches Haus mit Ziegeldach."
+ },
+ "bildLoesung": "buecher/sinn-und-sinnlichkeit/bilder/ss01_04b_abschied-von-den-baeumen.svg"
+}
