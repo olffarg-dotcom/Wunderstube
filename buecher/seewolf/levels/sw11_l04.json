@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Das letzte Spiel des Wolfes",
  "buch": "Der Seewolf (Jack London)",
- "bild": "buecher/seewolf/bilder/sw11_04_das-letzte-spiel-des-wolfes.svg",
+ "bild": "buecher/seewolf/bilder/sw11_04_das-letzte-spiel-des-wolfes.webp",
  "szene": "Die neue Schere steht. Nachts bewache ich sie. Wolf Larsen schleicht heran, aber ich bin schneller und warne ihn. Am Tag darauf sehen wir, wie er schwankt. Seine Beine knicken ein, er stürzt auf das Deck. „Wieder ein Anfall“, sagt Maud voller Mitleid. Sie schiebt ihm ein Kissen unter den Kopf. Ich fühle seinen Puls. Er schlägt ganz normal. Komisch! Da packt er mein Handgelenk wie eine Falle. Er hat uns getäuscht! Er drückt zu, ich bekomme keine Luft. Maud hebt eine Keule. Doch plötzlich wird seine Hand schlaff.",
  "sternzeit": null,
  "schritte": [
@@ -88,5 +88,5 @@
   "titel": "Schlaganfall",
   "text": "Wird ein Teil des Gehirns plötzlich nicht mehr versorgt, können Mund, Arm oder Bein einer Seite gelähmt sein. Auch andere Krankheiten im Kopf können so etwas auslösen. Dann zählt jede Minute: sofort 112 rufen!"
  },
- "bildLoesung": "buecher/seewolf/bilder/sw11_04b_am-krankenbett.svg"
+ "bildLoesung": "buecher/seewolf/bilder/sw11_04b_am-krankenbett.webp"
 }

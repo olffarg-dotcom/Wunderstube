@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Zu Besuch an Bord",
  "buch": "Der Seewolf (Jack London)",
- "bild": "buecher/seewolf/bilder/sw08_02_zu-besuch-an-bord.svg",
+ "bild": "buecher/seewolf/bilder/sw08_02_zu-besuch-an-bord.webp",
  "szene": "Am nächsten Morgen will Wolf Larsen sich rächen. „Ich gebe meinem Bruder seine eigene Medizin.“ Er segelt auf ein Boot der Macedonia zu und winkt freundlich. „Kommt auf ein Schwätzchen an Bord!“ Der Jäger ist ein Riese mit goldenem Bart. Er zögert, dann klettert er herauf. Wolf Larsen führt ihn in die Kajüte. Es poltert und kracht. Dann kommt Wolf Larsen allein heraus. „Euer Jäger bleibt ein Weilchen bei uns“, sagt er zu den Ruderern. „Ihr auch.“ So fängt er ein Boot nach dem anderen. Kugeln pfeifen. Maud bleibt trotzdem neben mir stehen.",
  "sternzeit": null,
  "schritte": [
@@ -88,5 +88,5 @@
   "titel": "Entern",
   "text": "Wer ein fremdes Schiff mit Gewalt nimmt, der entert es. Auf hoher See ist das Piraterie. Piraten gibt es auch heute noch, zum Beispiel vor einigen Küsten in Afrika und Asien."
  },
- "bildLoesung": "buecher/seewolf/bilder/sw08_02b_maud-bleibt-stehen.svg"
+ "bildLoesung": "buecher/seewolf/bilder/sw08_02b_maud-bleibt-stehen.webp"
 }

@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Wetzen, wetzen, wetzen",
  "buch": "Der Seewolf (Jack London)",
- "bild": "buecher/seewolf/bilder/sw03_05_wetzen.svg",
+ "bild": "buecher/seewolf/bilder/sw03_05_wetzen.webp",
  "szene": "Der Koch hasst mich, seit ich beim Kapitän sitzen durfte. Er wetzt sein Küchenmesser, jeden Tag, und schaut mich dabei an. Ich kann kaum noch schlafen. „Haben Sie Angst?“, fragt Wolf Larsen. „Ja“, sage ich ehrlich. Er hilft mir nicht. Also tausche ich bei Louis fünf Dosen Milch gegen einen alten Dolch. Am nächsten Morgen setzt sich der Koch auf die Türschwelle und wetzt. Da setze ich mich ihm gegenüber und wetze auch! Zwei Stunden lang. Die ganze Mannschaft schaut zu. Mein Herz klopft, aber ich stehe nicht auf.",
  "sternzeit": null,
  "schritte": [
@@ -153,5 +153,5 @@
   "titel": "Mut",
   "text": "Mut heißt nicht, keine Angst zu haben. Mutig ist, wer Angst hat und trotzdem das Richtige tut. Noch besser ist es, sich Hilfe zu holen. Auf der Ghost gab es leider niemanden, der half."
  },
- "bildLoesung": "buecher/seewolf/bilder/sw03_05b_der-koch-gibt-auf.svg"
+ "bildLoesung": "buecher/seewolf/bilder/sw03_05b_der-koch-gibt-auf.webp"
 }

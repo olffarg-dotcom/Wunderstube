@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Nicht loslassen",
  "buch": "Der Seewolf (Jack London)",
- "bild": "buecher/seewolf/bilder/sw11_03_nicht-loslassen.svg",
+ "bild": "buecher/seewolf/bilder/sw11_03_nicht-loslassen.webp",
  "szene": "Es ist der dritte Tag. Wir ziehen den letzten Mast hinter uns her. Da wird es Nacht, und der Wind dreht. Statt nach Hause treiben wir hinaus aufs offene Meer! Ich bin am Ende meiner Kraft. „Ich schneide den Mast los“, sage ich. „Sonst sterben wir hier draußen.“ Maud hält meine Hand fest. „Bitte tun Sie es nicht! Ohne Masten kommen wir nie von der Insel fort. Vielleicht findet uns keiner, unser ganzes Leben lang. Ich halte die Kälte schon aus. Bitte, bitte!“ Da kann ich nicht mehr Nein sagen.",
  "sternzeit": null,
  "schritte": [
@@ -86,5 +86,5 @@
   "titel": "Unterkühlung",
   "text": "Wer sehr friert, zittert. So macht der Körper Wärme. Hört das Zittern auf und wird jemand müde und verwirrt, ist das gefährlich. Dann schnell den Notruf 112 wählen, zudecken und nicht allein lassen."
  },
- "bildLoesung": "buecher/seewolf/bilder/sw11_03b_guenstiger-wind.svg"
+ "bildLoesung": "buecher/seewolf/bilder/sw11_03b_guenstiger-wind.webp"
 }

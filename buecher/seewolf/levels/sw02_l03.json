@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Mit dem Teetopf durch den Sturm",
  "buch": "Der Seewolf (Jack London)",
- "bild": "buecher/seewolf/bilder/sw02_03_mit-dem-teetopf.svg",
+ "bild": "buecher/seewolf/bilder/sw02_03_mit-dem-teetopf.webp",
  "szene": "„Humphrey van Weyden“ ist den Männern zu lang. Sie nennen mich jetzt Hump. Zuerst haben wir den toten Steuermann dem Meer übergeben. Wolf Larsen sagte nur einen einzigen Satz dazu. Nun heult der Wind, und ich soll den Tee in die Kajüte tragen. In einer Hand halte ich den riesigen Teetopf, unter dem Arm frisches Brot. Das Deck schwankt wild. „Pass auf, sonst wirst du nass!“, ruft der Koch und kichert. Da knallt die Küchentür zu. Der Jäger Henderson klettert blitzschnell am Mast hoch. Über mir steht eine riesige Welle!",
  "sternzeit": null,
  "schritte": [
@@ -103,5 +103,5 @@
   "titel": "Begräbnis auf See",
   "text": "Starb früher jemand auf einer langen Seereise, konnte man ihn nicht bis an Land bringen. Man nähte ihn in Segeltuch und übergab ihn dem Meer. Sonst sprach der Kapitän dazu ein Gebet. Auch heute gibt es Seebestattungen."
  },
- "bildLoesung": "buecher/seewolf/bilder/sw02_03b_der-topf-ist-leer.svg"
+ "bildLoesung": "buecher/seewolf/bilder/sw02_03b_der-topf-ist-leer.webp"
 }

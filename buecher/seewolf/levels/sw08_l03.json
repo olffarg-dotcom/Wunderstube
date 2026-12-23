@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Hinein in den Nebel",
  "buch": "Der Seewolf (Jack London)",
- "bild": "buecher/seewolf/bilder/sw08_03_hinein-in-den-nebel.svg",
+ "bild": "buecher/seewolf/bilder/sw08_03_hinein-in-den-nebel.webp",
  "szene": "Schwarzer Rauch! Die Macedonia kommt mit voller Kraft auf uns zu. Tod Larsen will seine Leute zurück. Ein Dampfer ist schneller als ein Segelschiff. Unsere einzige Rettung ist die Nebelbank dort vorn. Wer ist zuerst da? Wolf Larsen steuert und beobachtet jede Welle und jeden Windhauch. Eine Kanone donnert! Ein Loch klafft in unserem Segel. Noch eine halbe Meile. Ein zweites Loch! Dann wird es plötzlich grau und feucht um uns. Der Nebel hat uns verschluckt. „Kein lautes Wort!“, flüstert Wolf Larsen. Wir wenden, ganz leise, und schleichen davon.",
  "sternzeit": null,
  "schritte": [
@@ -103,5 +103,5 @@
   "titel": "Dampf gegen Segel",
   "text": "Ein Segelschiff braucht Wind, ein Dampfer nur Kohle. Darum verdrängten die Dampfer im 19. Jahrhundert nach und nach die Segler. Bei gutem Wind konnte ein schneller Schoner aber noch lange mithalten."
  },
- "bildLoesung": "buecher/seewolf/bilder/sw08_03b_ganz-leise.svg"
+ "bildLoesung": "buecher/seewolf/bilder/sw08_03b_ganz-leise.webp"
 }

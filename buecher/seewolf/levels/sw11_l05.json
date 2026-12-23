@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Ein Stückchen Hefe",
  "buch": "Der Seewolf (Jack London)",
- "bild": "buecher/seewolf/bilder/sw11_05_ein-stueckchen-hefe.svg",
+ "bild": "buecher/seewolf/bilder/sw11_05_ein-stueckchen-hefe.webp",
  "szene": "Rumms! Der große Mast steht wieder in seinem Loch. Wir jubeln. Da riecht es verbrannt! Dichter Rauch quillt aus dem Raum, in dem Wolf Larsen liegt. Ich taste mich hinein. Mit seiner gesunden Hand hat er sein eigenes Bett angezündet. Ich lösche das Feuer. „Sie sehen, ich bin immer noch ein Stückchen Hefe“, schreibt er auf ein Papier. Sprechen kann er nicht mehr. Nach ein paar Tagen kann er auch nicht mehr schreiben. Wir machen ein Zeichen aus: Einmal die Hand drücken heißt Ja, zweimal heißt Nein.",
  "sternzeit": null,
  "schritte": [
@@ -42,5 +42,5 @@
   "titel": "Reden ohne Stimme",
   "text": "Manche Menschen können nach einer Krankheit nicht mehr sprechen und sich kaum bewegen. Ihr Verstand ist aber völlig klar. Heute helfen Computer, die sich mit den Augen steuern lassen."
  },
- "bildLoesung": "buecher/seewolf/bilder/sw11_05b_der-mast-steht.svg"
+ "bildLoesung": "buecher/seewolf/bilder/sw11_05b_der-mast-steht.webp"
 }

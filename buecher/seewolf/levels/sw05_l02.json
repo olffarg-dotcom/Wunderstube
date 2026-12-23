@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Die Hand an der Reling",
  "buch": "Der Seewolf (Jack London)",
- "bild": "buecher/seewolf/bilder/sw05_02_die-hand-an-der-reling.svg",
+ "bild": "buecher/seewolf/bilder/sw05_02_die-hand-an-der-reling.webp",
  "szene": "Etwas stimmt nicht. Die Ghost fährt in die falsche Richtung! Am Steuer steht jetzt Harrison und starrt mit weit offenen Augen ins Leere. „Bist du krank?“, frage ich. Er schüttelt den Kopf. Da sehe ich es: Eine nasse Hand greift aus dem Dunkel nach der Reling. Dann eine zweite. Jemand klettert aus dem Meer! Triefendes Haar taucht auf, dann ein Gesicht. Es ist Wolf Larsen. Er ist am Kopf verletzt. „Wo ist der Steuermann?“, fragt er leise. „Johansen!“ Niemand antwortet. Jemand hat beide über Bord geworfen.",
  "sternzeit": null,
  "schritte": [
@@ -88,5 +88,5 @@
   "titel": "Logleine",
   "text": "Ein Schiff zog früher eine lange Leine hinter sich her. Daran hing ein kleiner Propeller. Er drehte sich umso schneller, je schneller das Schiff fuhr. So maß man den Weg. Hier wird die Leine zum Rettungsseil."
  },
- "bildLoesung": "buecher/seewolf/bilder/sw05_02b_hinab-durch-die-luke.svg"
+ "bildLoesung": "buecher/seewolf/bilder/sw05_02b_hinab-durch-die-luke.webp"
 }

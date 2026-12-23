@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Das Versprechen",
  "buch": "Der Seewolf (Jack London)",
- "bild": "buecher/seewolf/bilder/sw07_03_das-versprechen.svg",
+ "bild": "buecher/seewolf/bilder/sw07_03_das-versprechen.webp",
  "szene": "Da ist ihr Boot! Leach und Johnson kämpfen gegen hohe Wellen. Johnson steuert, Leach schöpft Wasser. „Was haben Sie mit den beiden vor?“, frage ich Wolf Larsen. „Ich weiß es noch nicht.“ „Nehmen Sie sie auf! Sie sind nur wegen Ihnen geflohen.“ „Wegen mir?“ „Ja. Und ich warne Sie: Wenn Sie zu weit gehen, vergesse ich meine Angst vor Ihnen.“ Er lacht. „Bravo, Hump! Sie machen sich. Gut, ich verspreche, die beiden nicht anzurühren. Dafür tun Sie mir auch nichts. Abgemacht?“ Ich schlage ein. Warum blitzen seine Augen so spöttisch?",
  "sternzeit": null,
  "schritte": [
@@ -86,5 +86,5 @@
   "titel": "Pflicht zu helfen",
   "text": "Wer auf See Menschen in Not sieht, muss helfen. Das ist ein uralter Brauch und heute auch Gesetz auf der ganzen Welt. Wolf Larsen hat also gegen die wichtigste Regel der Seeleute verstoßen."
  },
- "bildLoesung": "buecher/seewolf/bilder/sw07_03b_das-leere-meer.svg"
+ "bildLoesung": "buecher/seewolf/bilder/sw07_03b_das-leere-meer.webp"
 }

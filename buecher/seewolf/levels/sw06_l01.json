@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Zu still",
  "buch": "Der Seewolf (Jack London)",
- "bild": "buecher/seewolf/bilder/sw06_01_zu-still.svg",
+ "bild": "buecher/seewolf/bilder/sw06_01_zu-still.webp",
  "szene": "Wir sind im Jagdgebiet vor Japan. Am Morgen rudern alle Boote hinaus. Nur Wolf Larsen, der Koch und ich bleiben auf der Ghost. Dann schläft der Wind ein. Wolf Larsen schaut immer wieder zum Himmel. Der Luftdruck fällt. Um elf ist das Meer glatt wie Glas. Mittags wird es heiß und schwül. Im Osten wachsen schwarze Wolken wie Berge. Um zwei Uhr verschwindet die Sonne, und alles leuchtet in purpurnem Licht. Kein Lüftchen regt sich. Achtzehn Männer sind da draußen in kleinen Booten! Da spüre ich einen ersten Hauch auf dem Gesicht.",
  "sternzeit": null,
  "schritte": [
@@ -88,5 +88,5 @@
   "titel": "Barometer",
   "text": "Ein Barometer misst den Luftdruck. Fällt er schnell, kommt meist schlechtes Wetter mit viel Wind. Für Seeleute war das Barometer eines der wichtigsten Geräte an Bord."
  },
- "bildLoesung": "buecher/seewolf/bilder/sw06_01b_larsen-lacht.svg"
+ "bildLoesung": "buecher/seewolf/bilder/sw06_01b_larsen-lacht.webp"
 }

@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Kleider vom Koch",
  "buch": "Der Seewolf (Jack London)",
- "bild": "buecher/seewolf/bilder/sw01_04_kleider-vom-koch.svg",
+ "bild": "buecher/seewolf/bilder/sw01_04_kleider-vom-koch.webp",
  "szene": "Jemand schrubbt mir die Brust mit einem rauen Tuch. „Genug, Yonson!“, sagt eine Stimme. Ich liege in einer schmierigen Schiffsküche. „Ich heiße Johnson“, sagt der große Matrose ernst und gibt mir die Hand. Der Koch dagegen lächelt zu viel. Er heißt Thomas Mugridge und gibt mir einen Becher Schiffskaffee. Der Kaffee schmeckt scheußlich, aber er wärmt. Meine Kleider sind nass. Also leiht mir der Koch seine Sachen: schwere Seestiefel, eine hellblaue Hose mit einem kurzen und einem langen Bein, eine gestreifte Jacke mit zu kurzen Ärmeln und eine winzige Jungenmütze.",
  "sternzeit": null,
  "schritte": [
@@ -16,37 +16,83 @@
     {
      "id": "z1",
      "name": "Winzige Mütze",
-     "x": 26,
-     "y": 24,
-     "r": 11
+     "x": 26.8,
+     "y": 21.5,
+     "r": 4.4,
+     "flaechen": [
+      {
+       "x": 18.5,
+       "y": 19,
+       "w": 16.5,
+       "h": 5
+      }
+     ]
     },
     {
      "id": "z2",
      "name": "Gestreifte Jacke",
-     "x": 72,
-     "y": 30,
-     "r": 11
+     "x": 23.5,
+     "y": 45.5,
+     "r": 16.5,
+     "flaechen": [
+      {
+       "x": 7,
+       "y": 31,
+       "w": 33,
+       "h": 29
+      }
+     ]
     },
     {
      "id": "z3",
      "name": "Kurzes Hosenbein",
-     "x": 47,
-     "y": 50,
-     "r": 11
+     "x": 18.2,
+     "y": 70.8,
+     "r": 7.2,
+     "flaechen": [
+      {
+       "x": 11,
+       "y": 60.1,
+       "w": 14.5,
+       "h": 21.4
+      }
+     ]
     },
     {
      "id": "z4",
      "name": "Schwere Seestiefel",
-     "x": 25,
-     "y": 74,
-     "r": 11
+     "x": 17.8,
+     "y": 89.8,
+     "r": 7.2,
+     "flaechen": [
+      {
+       "x": 10.5,
+       "y": 81.6,
+       "w": 14.5,
+       "h": 16.4
+      },
+      {
+       "x": 25.6,
+       "y": 80,
+       "w": 19.4,
+       "h": 14
+      }
+     ]
     },
     {
      "id": "z5",
      "name": "Becher Kaffee",
-     "x": 74,
-     "y": 76,
-     "r": 11
+     "x": 51.5,
+     "y": 46.0,
+     "r": 5.5,
+     "flaechen": [
+      {
+       "x": 46,
+       "y": 42.5,
+       "w": 11,
+       "h": 7.0
+      }
+     ]
     }
    ],
    "stoerer": [],
@@ -69,5 +115,5 @@
   "titel": "Ghost",
   "text": "Das Schiff heißt Ghost. Das ist Englisch und bedeutet Geist oder Gespenst. Ein Schoner ist ein schnelles Segelschiff mit mindestens zwei Masten."
  },
- "bildLoesung": "buecher/seewolf/bilder/sw01_04b_johnson-gibt-die-hand.svg"
+ "bildLoesung": "buecher/seewolf/bilder/sw01_04b_johnson-gibt-die-hand.webp"
 }

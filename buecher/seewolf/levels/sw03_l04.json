@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Das Kartenspiel",
  "buch": "Der Seewolf (Jack London)",
- "bild": "buecher/seewolf/bilder/sw03_04_das-kartenspiel.svg",
+ "bild": "buecher/seewolf/bilder/sw03_04_das-kartenspiel.webp",
  "szene": "Wolf Larsen lädt den Koch zum Kartenspielen ein. Thomas Mugridge platzt fast vor Stolz! „Ich bin der Sohn eines feinen Herrn“, prahlt er. Der Kapitän füllt sein Glas immer wieder. Er selbst trinkt genauso viel, aber man merkt ihm nichts an. Der Koch verliert ein Spiel nach dem anderen. Am Ende legt er das letzte Geld auf den Tisch und weint. Die Jäger bringen ihn an Deck und kippen ihm kaltes Wasser über den Kopf. Wolf Larsen zählt das Geld. „Genau hundertfünfundachtzig Dollar!“, sagt er. „Wie ich mir dachte.“",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Recht des Stärkeren",
   "text": "Hat immer der Stärkere recht? Darüber stritten schon die alten Griechen. Heute sorgen Gesetze und Gerichte dafür, dass auch Schwache zu ihrem Recht kommen. Auf der Ghost fehlt genau das."
  },
- "bildLoesung": "buecher/seewolf/bilder/sw03_04b_humphrey-liest-vor.svg"
+ "bildLoesung": "buecher/seewolf/bilder/sw03_04b_humphrey-liest-vor.webp"
 }

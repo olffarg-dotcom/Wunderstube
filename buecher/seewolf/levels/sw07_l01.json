@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Fünfhundert Meilen",
  "buch": "Der Seewolf (Jack London)",
- "bild": "buecher/seewolf/bilder/sw07_01_fuenfhundert-meilen.svg",
+ "bild": "buecher/seewolf/bilder/sw07_01_fuenfhundert-meilen.webp",
  "szene": "Es ist Juni. Leach kommt im Dunkeln zu mir. „Herr van Weyden“, flüstert er, „wie weit ist es bis Yokohama? Und in welche Richtung?“ Mein Herz macht einen Sprung. Ich weiß, was er vorhat! „Fünfhundert Meilen nach Westnordwest“, sage ich leise. „Danke.“ Mehr sagt er nicht. Am Morgen fehlt ein Boot. Leach und Johnson sind weg, dazu alle Wasserfässer, das Essen aus den Booten und ihre Decken. Wolf Larsen tobt. „Hinterher!“, brüllt er. Mich lässt er nicht in den Ausguck. Er weiß, dass ich zu den beiden halte.",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Seemeile",
   "text": "Eine Seemeile ist 1852 Meter lang. Fünfhundert Seemeilen sind also über neunhundert Kilometer. Das ist ungefähr so weit wie von Hamburg nach Venedig, und das im offenen Boot."
  },
- "bildLoesung": "buecher/seewolf/bilder/sw07_01b_boot-in-sicht.svg"
+ "bildLoesung": "buecher/seewolf/bilder/sw07_01b_boot-in-sicht.webp"
 }

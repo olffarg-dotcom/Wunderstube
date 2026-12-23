@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Tausend Dollar!",
  "buch": "Der Seewolf (Jack London)",
- "bild": "buecher/seewolf/bilder/sw02_02_tausend-dollar.svg",
+ "bild": "buecher/seewolf/bilder/sw02_02_tausend-dollar.webp",
  "szene": "Ein Segel! Der kleine Schoner Lady Mine bringt Lotsen zu großen Schiffen. Er fährt heute noch zurück nach San Francisco. Schon ist er ganz nah. Ich renne an die Reling. „Bringt mich an Land!“, schreie ich. „Tausend Dollar!“ Drüben hebt ein Mann das Sprachrohr. „Was ist los?“ „Leben oder Tod!“, rufe ich. Da antwortet Wolf Larsen laut: „Meine Leute vertragen das Wetter nicht. Der hier sieht überall Seeschlangen und Affen!“ Drüben lachen sie. „Schickt ihn zum Teufel!“ Sie winken, und die Lady Mine segelt davon.",
  "sternzeit": null,
  "schritte": [
@@ -88,5 +88,5 @@
   "titel": "Lotsen",
   "text": "Ein Lotse kennt eine Hafeneinfahrt ganz genau, jede Sandbank und jede Strömung. Er kommt mit einem kleinen Boot an Bord und führt das große Schiff sicher hinein. Lotsen gibt es bis heute."
  },
- "bildLoesung": "buecher/seewolf/bilder/sw02_02b_das-segel-wird-klein.svg"
+ "bildLoesung": "buecher/seewolf/bilder/sw02_02b_das-segel-wird-klein.webp"
 }

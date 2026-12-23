@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Wer schläft wirklich?",
  "buch": "Der Seewolf (Jack London)",
- "bild": "buecher/seewolf/bilder/sw05_03_wer-schlaeft-wirklich.svg",
+ "bild": "buecher/seewolf/bilder/sw05_03_wer-schlaeft-wirklich.webp",
  "szene": "Unten im Vorschiff ist es eng und stickig. In den Kojen liegen die Matrosen. Wolf Larsen nimmt die Lampe und fühlt jedem den Puls. Wer ruhig atmet und wessen Herz langsam schlägt, der schläft wirklich. Louis murmelt im Traum von Lampen und Geld. Der Seemann Oofty-Oofty atmet sanft und wacht gleich auf, als man ihn berührt. In der nächsten Reihe liegt oben Leach. Seine Augen sind fest zugekniffen, und das Herz rast. Unter ihm liegt Johnson, steif wie ein Brett. Da schlägt jemand die Lampe weg. Alles ist finster!",
  "sternzeit": null,
  "schritte": [
@@ -117,5 +117,5 @@
   "titel": "Puls",
   "text": "Der Puls zeigt, wie schnell dein Herz schlägt. Du fühlst ihn am Handgelenk unter dem Daumen. Im Schlaf schlägt das Herz langsamer. Bei Angst oder beim Rennen schlägt es schneller."
  },
- "bildLoesung": "buecher/seewolf/bilder/sw05_03b_die-treppe-hinauf.svg"
+ "bildLoesung": "buecher/seewolf/bilder/sw05_03b_die-treppe-hinauf.webp"
 }

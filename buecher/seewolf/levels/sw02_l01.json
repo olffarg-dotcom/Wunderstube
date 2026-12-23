@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Zeigen Sie mal Ihre Hände!",
  "buch": "Der Seewolf (Jack London)",
- "bild": "buecher/seewolf/bilder/sw02_01_zeigen-sie-mal-ihre-haende.svg",
+ "bild": "buecher/seewolf/bilder/sw02_01_zeigen-sie-mal-ihre-haende.webp",
  "szene": "„Ich muss an Land“, sage ich. „Ich bezahle gern!“ Wolf Larsen mustert mich neugierig. „Womit verdienen Sie Ihr Brot?“ Ich stottere: „Ich – ich bin Gentleman.“ Er lacht. „Wer hat Ihr Geld verdient? Ihr Vater! Sie stehen auf den Füßen eines toten Mannes. Zeigen Sie mal Ihre Hände!“ Sein Griff ist wie aus Eisen. „Ganz weich“, sagt er. „Die taugen nur zum Geschirrspülen. Ich mache Ihnen einen Vorschlag. Mein Kajütsjunge Leach wird Matrose, und Sie bekommen seine Stelle. Dabei lernen Sie, auf eigenen Füßen zu stehen.“",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Allein auf See",
   "text": "Auf einem Schiff mitten im Meer gab es keine Polizei und kein Gericht. Der Kapitän hatte fast alle Macht. Schon damals gab es Gesetze zum Schutz der Matrosen, aber auf See half das oft wenig."
  },
- "bildLoesung": "buecher/seewolf/bilder/sw02_01b_leach-trotzt.svg"
+ "bildLoesung": "buecher/seewolf/bilder/sw02_01b_leach-trotzt.webp"
 }

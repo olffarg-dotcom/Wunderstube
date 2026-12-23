@@ -5,7 +5,7 @@
  "level": 1,
  "titel": "Ein schnelles Schiff",
  "buch": "Der Seewolf (Jack London)",
- "bild": "buecher/seewolf/bilder/sw03_01_ein-schnelles-schiff.svg",
+ "bild": "buecher/seewolf/bilder/sw03_01_ein-schnelles-schiff.webp",
  "szene": "Der Sturm ist vorbei. Alle machen die Boote für die Jagd fertig. Es sind sieben: das kleine Boot des Kapitäns und sechs für die Jäger. In jedem Jagdboot sitzen drei Mann: ein Jäger, ein Ruderer und einer am Steuer. „Die Ghost ist der schnellste Schoner von San Francisco“, sagt Johnson stolz. „Früher war sie die Jacht eines reichen Mannes. Wegen ihr habe ich hier angeheuert. Aber ich bereue es schon.“ Zweiundzwanzig Menschen leben auf diesem kleinen Schiff. Der dicke Louis flüstert mir zu: „Du hast dir das schlimmste Schiff ausgesucht. Er ist wirklich ein Wolf!“",
  "sternzeit": null,
  "schritte": [
@@ -81,5 +81,5 @@
   "titel": "Robbenfang",
   "text": "Damals jagten viele Schiffe die Pelzrobben im Nordpazifik. Ihr Fell wurde zu teuren Mänteln. Die Tiere wurden fast ausgerottet. 1911 vereinbarten Japan, Russland, die USA und Großbritannien, sie zu schützen. Es war einer der ersten Tierschutzverträge der Welt."
  },
- "bildLoesung": "buecher/seewolf/bilder/sw03_01b_louis-warnt.svg"
+ "bildLoesung": "buecher/seewolf/bilder/sw03_01b_louis-warnt.webp"
 }

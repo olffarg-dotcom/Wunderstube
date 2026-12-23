@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Ausschau vom Mast",
  "buch": "Der Seewolf (Jack London)",
- "bild": "buecher/seewolf/bilder/sw06_02_ausschau-vom-mast.svg",
+ "bild": "buecher/seewolf/bilder/sw06_02_ausschau-vom-mast.webp",
  "szene": "Der Sturm ist da! Die Wellen sind hoch wie Häuser. „Klettern Sie hinauf und suchen Sie die Boote!“, brüllt Wolf Larsen. Ich klettere, höher als je zuvor. Der Mast schwingt hin und her wie ein riesiges Pendel. Unter mir verschwindet das Schiff im Schaum. Ich klammere mich fest und zittere. Dann denke ich an die Männer da draußen und schaue. Eine Stunde lang sehe ich nur Wasser. Doch da! Im Licht eines Sonnenstrahls tanzt ein kleiner schwarzer Punkt. Er verschwindet und taucht wieder auf. Ich winke mit den Armen.",
  "sternzeit": null,
  "schritte": [
@@ -16,37 +16,89 @@
     {
      "id": "z1",
      "name": "Schwarzer Punkt",
-     "x": 26,
-     "y": 24,
-     "r": 11
+     "x": 76.5,
+     "y": 51.8,
+     "r": 5.8,
+     "flaechen": [
+      {
+       "x": 70,
+       "y": 48.5,
+       "w": 13,
+       "h": 6.5
+      }
+     ]
     },
     {
      "id": "z2",
      "name": "Sonnenstrahl",
-     "x": 72,
-     "y": 30,
-     "r": 11
+     "x": 75.0,
+     "y": 34.7,
+     "r": 17.0,
+     "flaechen": [
+      {
+       "x": 58,
+       "y": 21,
+       "w": 34,
+       "h": 27.4
+      }
+     ]
     },
     {
      "id": "z3",
      "name": "Hohe Welle",
-     "x": 47,
-     "y": 50,
-     "r": 11
+     "x": 86.0,
+     "y": 60.5,
+     "r": 8.0,
+     "flaechen": [
+      {
+       "x": 72,
+       "y": 56,
+       "w": 28,
+       "h": 9
+      }
+     ]
     },
     {
      "id": "z4",
-     "name": "Schaumstreifen†",
-     "x": 25,
-     "y": 74,
-     "r": 11
+     "name": "Schaumstreifen",
+     "x": 81.5,
+     "y": 75.5,
+     "r": 8.0,
+     "flaechen": [
+      {
+       "x": 63,
+       "y": 71,
+       "w": 37,
+       "h": 9
+      },
+      {
+       "x": 60,
+       "y": 87,
+       "w": 20,
+       "h": 11
+      }
+     ]
     },
     {
      "id": "z5",
      "name": "Dunkle Wolke",
-     "x": 74,
-     "y": 76,
-     "r": 11
+     "x": 73.0,
+     "y": 15.0,
+     "r": 8.9,
+     "flaechen": [
+      {
+       "x": 46,
+       "y": 10,
+       "w": 54,
+       "h": 10
+      },
+      {
+       "x": 64,
+       "y": 0,
+       "w": 36,
+       "h": 9.9
+      }
+     ]
     }
    ],
    "stoerer": [],
@@ -69,5 +121,5 @@
   "titel": "Wellenhöhe",
   "text": "Bei schwerem Sturm werden Wellen auf dem offenen Meer oft zehn Meter hoch und höher. Das ist so hoch wie ein Haus mit drei Stockwerken. Ein Ruderboot ist dazwischen fast unsichtbar."
  },
- "bildLoesung": "buecher/seewolf/bilder/sw06_02b_drei-maenner-im-boot.svg"
+ "bildLoesung": "buecher/seewolf/bilder/sw06_02b_drei-maenner-im-boot.webp"
 }

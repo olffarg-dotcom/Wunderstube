@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Eine Frau im Boot",
  "buch": "Der Seewolf (Jack London)",
- "bild": "buecher/seewolf/bilder/sw07_02_eine-frau-im-boot.svg",
+ "bild": "buecher/seewolf/bilder/sw07_02_eine-frau-im-boot.webp",
  "szene": "Das fremde Boot kommt näher. Vier Männer sitzen darin. Die fünfte Person ist in einen langen Mantel gewickelt. „Ich will nie wieder eine Robbe schießen, wenn das nicht eine Frau ist!“, sagt Smoke. Er hat recht. Unter ihrem Regenhut quillt hellbraunes Haar hervor. Ihr Gesicht ist von Sonne und Salz ganz rot, aber ihre braunen Augen leuchten. Ihr Dampfer ist gesunken. Vier Tage sind sie im Boot getrieben. Ich helfe ihr an Bord. Sie lächelt mich an. So ein freundliches Lächeln habe ich seit Monaten nicht gesehen.",
  "sternzeit": null,
  "schritte": [
@@ -16,37 +16,125 @@
     {
      "id": "z1",
      "name": "Regenhut",
-     "x": 26,
-     "y": 24,
-     "r": 11
+     "x": 58.5,
+     "y": 55.0,
+     "r": 4.4,
+     "flaechen": [
+      {
+       "x": 53,
+       "y": 52.5,
+       "w": 11,
+       "h": 5.0
+      }
+     ]
     },
     {
      "id": "z2",
      "name": "Langer Mantel",
-     "x": 72,
-     "y": 30,
-     "r": 11
+     "x": 60.0,
+     "y": 65.3,
+     "r": 10.0,
+     "flaechen": [
+      {
+       "x": 50,
+       "y": 57.6,
+       "w": 20,
+       "h": 15.4
+      }
+     ]
     },
     {
      "id": "z3",
      "name": "Umgelegter Mast",
-     "x": 47,
-     "y": 50,
-     "r": 11
+     "x": 17.5,
+     "y": 59.2,
+     "r": 3.9,
+     "flaechen": [
+      {
+       "x": 13,
+       "y": 57,
+       "w": 9,
+       "h": 4.4
+      },
+      {
+       "x": 37,
+       "y": 65,
+       "w": 10,
+       "h": 6
+      },
+      {
+       "x": 57,
+       "y": 73.1,
+       "w": 12,
+       "h": 3.9
+      },
+      {
+       "x": 69.1,
+       "y": 76,
+       "w": 22.9,
+       "h": 6.5
+      }
+     ]
     },
     {
      "id": "z4",
      "name": "Ruder",
-     "x": 25,
-     "y": 74,
-     "r": 11
+     "x": 84.5,
+     "y": 61.2,
+     "r": 4.0,
+     "flaechen": [
+      {
+       "x": 71,
+       "y": 59,
+       "w": 27,
+       "h": 4.5
+      },
+      {
+       "x": 0,
+       "y": 66,
+       "w": 12,
+       "h": 6
+      },
+      {
+       "x": 12.1,
+       "y": 61.5,
+       "w": 12.4,
+       "h": 4.5
+      },
+      {
+       "x": 78,
+       "y": 70.5,
+       "w": 16,
+       "h": 5.4
+      },
+      {
+       "x": 81,
+       "y": 83,
+       "w": 9,
+       "h": 12
+      }
+     ]
     },
     {
      "id": "z5",
-     "name": "Wasserfass†",
-     "x": 74,
-     "y": 76,
-     "r": 11
+     "name": "Wasserfass",
+     "x": 49.0,
+     "y": 78.2,
+     "r": 6.7,
+     "flaechen": [
+      {
+       "x": 41,
+       "y": 74.5,
+       "w": 15.9,
+       "h": 7.5
+      },
+      {
+       "x": 57,
+       "y": 77.1,
+       "w": 6,
+       "h": 4.9
+      }
+     ]
     }
    ],
    "stoerer": [],
@@ -69,5 +157,5 @@
   "titel": "Yokohama",
   "text": "Yokohama liegt südlich von Tokio. Um 1850 war es noch ein kleines Fischerdorf. 1859 wurde dort ein Hafen für fremde Schiffe geöffnet. Heute ist es eine der größten Städte Japans."
  },
- "bildLoesung": "buecher/seewolf/bilder/sw07_02b_maud-schlaeft-ein.svg"
+ "bildLoesung": "buecher/seewolf/bilder/sw07_02b_maud-schlaeft-ein.webp"
 }

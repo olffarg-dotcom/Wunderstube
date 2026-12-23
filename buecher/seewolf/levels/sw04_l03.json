@@ -5,7 +5,7 @@
  "level": 3,
  "titel": "Johnson sagt, was er denkt",
  "buch": "Der Seewolf (Jack London)",
- "bild": "buecher/seewolf/bilder/sw04_03_johnson-sagt-was-er-denkt.svg",
+ "bild": "buecher/seewolf/bilder/sw04_03_johnson-sagt-was-er-denkt.webp",
  "szene": "Der Koch hat gepetzt! Johnson hat sich eine Regenjacke aus der Schiffskiste gekauft. Sie taugt nichts, und das hat er laut gesagt. Jetzt muss er in die Kajüte. „Yonson“, sagt Wolf Larsen. „Ich heiße Johnson, Käptn.“ „Du bist nicht zufrieden mit der Jacke?“ „Nein. Sie taugt nichts.“ „Weißt du, was jetzt passiert?“ „Ja, Käptn.“ Johnson zittert nicht. „Was halten Sie von ihm, Hump?“, fragt der Kapitän. „Er ist ein besserer Mensch als Sie“, sage ich. Da springt Wolf Larsen auf. Er und Johansen schlagen Johnson zusammen. Ich darf nicht hinaus.",
  "sternzeit": null,
  "schritte": [
@@ -88,5 +88,5 @@
   "titel": "Ölzeug",
   "text": "Seeleute trugen bei Regen Jacken aus Stoff, der mit Öl getränkt war. So lief das Wasser ab. War das Ölzeug schlecht, wurde man bis auf die Haut nass. Auf See konnte das krank machen. Johnson hatte also allen Grund zur Klage."
  },
- "bildLoesung": "buecher/seewolf/bilder/sw04_03b_leach-hilft.svg"
+ "bildLoesung": "buecher/seewolf/bilder/sw04_03b_leach-hilft.webp"
 }

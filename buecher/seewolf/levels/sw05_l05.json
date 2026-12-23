@@ -5,7 +5,7 @@
  "level": 5,
  "titel": "Wasser von der Insel",
  "buch": "Der Seewolf (Jack London)",
- "bild": "buecher/seewolf/bilder/sw05_05_wasser-von-der-insel.svg",
+ "bild": "buecher/seewolf/bilder/sw05_05_wasser-von-der-insel.webp",
  "szene": "Vor einer kleinen japanischen Insel werfen wir Anker. Wir brauchen frisches Trinkwasser. Boote fahren zwischen Strand und Schiff hin und her, mit leeren Fässern hin und mit vollen zurück. Hier könnte man fliehen! Hinter dem Vorgebirge liegen Dörfer. Aber Wolf Larsen steht selbst am Strand und lässt Leach und Johnson nicht aus den Augen. Harrison und Kelly wagen es trotzdem. Plötzlich rudern sie nach links, auf das Vorgebirge zu. Ich halte den Atem an. Werden sie es schaffen? Zwei Jäger an Deck greifen schon nach ihren Gewehren.",
  "sternzeit": null,
  "schritte": [
@@ -103,5 +103,5 @@
   "titel": "Süßwasser auf See",
   "text": "Mitten im Meer kann man verdursten. Salzwasser macht nur noch durstiger, weil der Körper das Salz mit noch mehr Wasser wieder loswerden muss. Darum war jedes Fass Trinkwasser ein Schatz."
  },
- "bildLoesung": "buecher/seewolf/bilder/sw05_05b_zerbrochene-ruder.svg"
+ "bildLoesung": "buecher/seewolf/bilder/sw05_05b_zerbrochene-ruder.webp"
 }

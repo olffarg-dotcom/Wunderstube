@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Blindekuh",
  "buch": "Der Seewolf (Jack London)",
- "bild": "buecher/seewolf/bilder/sw11_02_blindekuh.svg",
+ "bild": "buecher/seewolf/bilder/sw11_02_blindekuh.webp",
  "szene": "„Er kommt“, flüstert Maud. Wolf Larsen steigt langsam über das Deck auf uns zu. „Schuhe aus!“, wispere ich. „Er will nur hören, ob wir uns ärgern.“ Barfuß schleichen wir zur Seite. „Guten Morgen“, sagt er laut in die leere Luft. Dann lauscht er. Kein Mucks! Kommt er nach links, huschen wir nach rechts. „Ich weiß, dass Sie da sind“, ruft er. Hand in Hand schleichen wir im Kreis um ihn herum, ganz leise, bis zur Leiter am Bug. Dort klettern wir hinunter und laufen zum Boot. Wir müssen die Masten suchen!",
  "sternzeit": null,
  "schritte": [
@@ -103,5 +103,5 @@
   "titel": "Blindekuh",
   "text": "Blindekuh ist ein sehr altes Spiel. Schon Kinder im alten Griechenland verbanden sich die Augen. In England spielten es vor fünfhundert Jahren sogar Erwachsene am Königshof. In England heißt es Blind Man’s Buff."
  },
- "bildLoesung": "buecher/seewolf/bilder/sw11_02b_die-masten-in-der-brandung.svg"
+ "bildLoesung": "buecher/seewolf/bilder/sw11_02b_die-masten-in-der-brandung.webp"
 }

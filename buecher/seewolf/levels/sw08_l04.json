@@ -5,7 +5,7 @@
  "level": 4,
  "titel": "Der Wind der Versuchung",
  "buch": "Der Seewolf (Jack London)",
- "bild": "buecher/seewolf/bilder/sw08_04_der-wind-der-versuchung.svg",
+ "bild": "buecher/seewolf/bilder/sw08_04_der-wind-der-versuchung.webp",
  "szene": "Am Abend feiert die Mannschaft und trinkt. Nur Wolf Larsen bleibt nüchtern. In der Kajüte streitet er mit Maud. „Der Mensch tut immer, was er am meisten will“, sagt er. „Nein“, sagt Maud, „seine Seele entscheidet, ob er das Gute oder das Böse will.“ Beide schauen mich an. „Sie haben beide ein bisschen unrecht“, sage ich. „Eine Versuchung ist wie ein Wind. Sie facht einen Wunsch an wie ein Feuer, bis er zu stark wird. Aber der Wind kann auch einen guten Wunsch anfachen. Man kann also auch zum Guten verführt werden!“",
  "sternzeit": null,
  "schritte": [
@@ -86,5 +86,5 @@
   "titel": "Das verlorene Paradies",
   "text": "Der englische Dichter John Milton schrieb 1667 ein langes Gedicht über Luzifer, den Engel, der gegen Gott kämpft und verliert. Milton war damals blind. Er sagte seine Verse anderen zum Aufschreiben vor."
  },
- "bildLoesung": "buecher/seewolf/bilder/sw08_04b_die-lichter-des-dampfers.svg"
+ "bildLoesung": "buecher/seewolf/bilder/sw08_04b_die-lichter-des-dampfers.webp"
 }

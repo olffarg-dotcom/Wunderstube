@@ -5,7 +5,7 @@
  "level": 2,
  "titel": "Ein Dach über dem Kopf",
  "buch": "Der Seewolf (Jack London)",
- "bild": "buecher/seewolf/bilder/sw10_02_ein-dach-ueber-dem-kopf.svg",
+ "bild": "buecher/seewolf/bilder/sw10_02_ein-dach-ueber-dem-kopf.webp",
  "szene": "Der Winter kommt, wir brauchen eine Hütte. Zwei Wochen lang schleppen wir Steine und bauen Wände. Aber woraus machen wir das Dach? Moos lässt den Regen durch, und das Segel brauchen wir noch. „Aus Robbenfell“, schlägt Maud vor. Wir wollen es beide nicht gern. Beim ersten Versuch jagt mich ein großer Robbenbulle zurück ins Boot und beißt in unser Ruder! Dann erinnert sich Maud: Die jungen Robben leben abseits von den großen. So gelingt es. Wir nehmen nur, was wir brauchen. Bald spannt sich ein festes Dach über den Mauern.",
  "sternzeit": null,
  "schritte": [
@@ -88,5 +88,5 @@
   "titel": "Leben mit der Natur",
   "text": "Die Menschen im hohen Norden nutzen Robben seit Jahrtausenden. Sie jagen nur so viele, wie sie brauchen, und verwerten alles: Fleisch, Fett und Fell. Die Pelzjäger dagegen warfen das Fleisch einfach weg."
  },
- "bildLoesung": "buecher/seewolf/bilder/sw10_02b_das-fenster-fehlt.svg"
+ "bildLoesung": "buecher/seewolf/bilder/sw10_02b_das-fenster-fehlt.webp"
 }
