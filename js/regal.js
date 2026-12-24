@@ -621,6 +621,9 @@
     const zurueck = () => start();
     const original = w.original ? $('button', { class: origFrei ? '' : 'gesperrt bs-breit', onclick: () => (!origFrei ? Hoerbuch.codeFenster(w, () => buchseite(id)) : hOrig ? hoeren({ art: 'original', id, w, p: hOrig }) : Hoerbuch.auswahl('original')) },
       $('span', { text: (origFrei ? '' : '🔒 ') + 'Originalhörbuch' }), $('span', { class: 'klein', text: !origFrei ? 'nach dem Durchspielen · oder Code eingeben' : hOrig ? `zuletzt: ${hOrig.label || ''}` : 'der ganze Buchtext' })) : null;
+    const lp = w.lesen && Lesen.gemerkt(id);
+    const ganzesBuch = w.lesen ? $('button', { class: 'bs-breit' + (origFrei ? '' : ' gesperrt'), onclick: () => (origFrei ? Lesen.oeffnen(w, () => buchseite(id)) : Hoerbuch.codeFenster(w, () => buchseite(id))) },
+      $('span', { text: (origFrei ? '📖 ' : '🔒 ') + 'Das ganze Buch lesen' }), $('span', { class: 'klein', text: !origFrei ? 'nach dem Durchspielen · oder Code eingeben' : lp ? `zuletzt: ${lp.label || ''}` : 'der vollständige Text mit Bildern' })) : null;
     Spiel.zeige($('div', { class: 'schirm uebersicht buchseite' },
       $('div', { class: 'kopfzeile' },
         $('button', { 'aria-label': 'Zur Bibliothek', text: '←', onclick: zurueck }),
@@ -640,12 +643,14 @@
           $('span', { text: '📜 Kapitel' }), $('span', { class: 'klein', text: fertig ? 'durchgespielt ✓' : `${p} % · ${geloest} von ${anzahl} Abschnitten` })),
         $('button', { class: origFrei && w.original ? '' : 'bs-breit', disabled: !geloest, onclick: () => (hSpiel ? hoeren({ art: 'spiel', id, w, p: hSpiel }) : Hoerbuch.auswahl('spiel')) },
           $('span', { text: '🎧 Hörbuch' }), $('span', { class: 'klein', text: !geloest ? 'erst einen Abschnitt lesen' : hSpiel ? `zuletzt: ${hSpiel.label || ''}` : 'so weit gespielt' })),
-        origFrei ? original : null),
+        origFrei ? original : null, origFrei ? ganzesBuch : null),
       // Alles andere eingeklappt, damit Lesen, Kapitel und Hörbuch auffallen (Florian 23.12.2026)
       $('details', { class: 'bs-mehr', open: mehrOffen ? '' : null, ontoggle: e => { mehrOffen = e.target.open; } },
         $('summary', { text: 'Mehr' }),
         $('div', { class: 'bs-knoepfe' },
-          origFrei ? null : original,
+          origFrei ? null : original, origFrei ? null : ganzesBuch,
+          origFrei && w.lesen && (w.lesen.pdf || w.lesen.epub) ? $('button', { class: 'bs-breit', onclick: () => Lesen.herunterladen(w) },
+            $('span', { text: '⤓ Buch herunterladen' }), $('span', { class: 'klein', text: 'als PDF oder ePub' })) : null,
           (w.register || []).length ? $('button', { class: 'bs-breit', onclick: () => register(id) },
             $('span', { text: '👥 Personen & Orte' }), $('span', { class: 'klein', text: 'wer war das noch?' })) : null,
           (window.AUTOREN || {})[w.autorId] ? $('button', { class: 'bs-breit', onclick: () => autor(w.autorId) },
@@ -662,7 +667,8 @@
   // Personen- und Ortsregister: ein Eintrag erscheint erst, wenn man das Level erreicht hat, in dem er vorkommt, oder wenn das
   // Original-Hörbuch an der Stelle vorbei ist (kein Vorgriff). Auch aus Szene, Kapitelübersicht und Hörbuch-Spieler;
   // zu(): läuft nach dem Schließen.
-  function register(buchId, zu) {
+  // alles: ganze Liste ohne Rücksicht auf den Spielstand (js/lesen.js: Wer das ganze Buch liest, hat es freigeschaltet)
+  function register(buchId, zu, alles) {
     const w = Buecher.get(buchId), pos = (K.stand().hoerPos || {})['original:' + buchId];
     const teile = (w.original || []).flatMap(k => k.teile), hier = pos ? teile.indexOf(pos.pos) : -1;
     const gehoert = h => { if (!h || hier < 0) return false; const n = teile.indexOf(h[0]);
@@ -670,7 +676,7 @@
     const schliessen = () => { o.remove(); if (zu) zu(); };
     const st = K.stand(), lv = Buecher.alle().flatMap(x => x.levels);
     const erreicht = ab => { const i = lv.findIndex(l => l.id === ab); return i >= 0 && ((st.sterne[ab] || 0) > 0 || i === 0 || lv[i].level === 1 && lv[i].kapitel === 1 || (st.sterne[lv[i - 1].id] || 0) > 0); };
-    const da = w.register.filter(e => erreicht(e.ab) || gehoert(e.hoer)), fehlt = w.register.filter(e => e.ab || pos).length - da.length;
+    const da = w.register.filter(e => alles || erreicht(e.ab) || gehoert(e.hoer)), fehlt = alles ? 0 : w.register.filter(e => e.ab || pos).length - da.length;
     const gruppe = (art, titel) => { const l = da.filter(e => e.art === art); return l.length ? [$('h3', { text: titel }), ...l.map(e => $('div', { class: 'reg-eintrag' }, $('b', { text: e.name }), $('p', { text: e.text })))] : null; };
     const o = $('div', { class: 'overlay', role: 'dialog', 'aria-label': 'Personen und Orte' },
       $('div', { class: 'karton register' }, $('h2', { text: 'Personen & Orte' }), $('p', { class: 'hinweis-klein', text: w.titel }),

@@ -79,8 +79,13 @@ for (const id of readdirSync(join(root, 'buecher'))) {
     if (originalTeile.length && !hoer) console.log(`Register ${id}: „${e.name}“ kommt im Original-Hörbuch nicht vor (sucheOriginal ergänzen)`);
     return l || hoer ? Object.assign({ name: e.name, art: e.art, text: e.text }, l ? { ab: l.id } : {}, hoer ? { hoer } : {}) : null;
   }).filter(Boolean) : null;
+  // Buch zum Lesen: Kapitelliste aus lesen/index.json (tools/erzeugen/lesetext.py), fertige Bücher lesen/<werk>.pdf|.epub
+  // (tools/lesen/buecher_bauen.py) mit ihrer Größe in Bytes; ohne Dateien bleibt nur das Lesen in der App
+  const ldir = join(root, 'buecher', id, 'lesen'), lPfad = join(ldir, 'index.json'), dateien = {};
+  if (existsSync(lPfad)) for (const f of readdirSync(ldir).sort()) { const m = f.match(/^([a-z0-9-]+)\.(pdf|epub)$/); if (m) (dateien[m[1]] = dateien[m[1]] || {})[m[2]] = statSync(join(ldir, f)).size; }
+  const lesen = existsSync(lPfad) ? { kapitel: JSON.parse(readFileSync(lPfad, 'utf8')), dateien } : null;
   const buch = Object.assign({}, meta, register ? { register } : {}, {
-    audio, bilderKlein, original, originalAudio,
+    audio, bilderKlein, original, originalAudio, ...(lesen ? { lesen } : {}),
     levels: levels.map(l => Object.fromEntries(UEBERSICHT.filter(k => l[k] != null).map(k => [k, l[k]])))
   });
   delete buch.levelQuelle;
@@ -89,7 +94,8 @@ for (const id of readdirSync(join(root, 'buecher'))) {
   const originalTexte = (original || []).map(k => `buecher/${id}/original/${k.id}.js`);
   const ladbar = [...Object.keys(kapitel).map(n => `buecher/${id}/kapitel/k${String(n).padStart(2, '0')}.js`),
     ...[...webp].flatMap(b => [b, b.replace(/\/([^/]+)$/, '/klein/$1')]),
-    ...Object.values(audio).flatMap(a => Object.values(a)), ...Object.values(originalAudio), ...originalTexte].filter(f => existsSync(join(root, f))).sort();
+    ...Object.values(audio).flatMap(a => Object.values(a)), ...Object.values(originalAudio), ...originalTexte,
+    ...(lesen ? lesen.kapitel.map(k => `buecher/${id}/lesen/${k.id}.js`) : [])].filter(f => existsSync(join(root, f))).sort();
   writeFileSync(join(root, 'buecher', id, 'groessen.json'), JSON.stringify(Object.fromEntries(ladbar.map(f => [f, statSync(join(root, f)).size]))) + '\n');
   console.log(`${id}: ${levels.length} Level in ${Object.keys(kapitel).length} Kapiteln gebündelt`);
 }

@@ -1,0 +1,30 @@
+[
+{
+"id": "b1k01",
+"band": 1,
+"nr": 1,
+"titel": "Der Ruf des Cthulhu",
+"zeichen": 80992
+},
+{
+"id": "b1k02",
+"band": 1,
+"nr": 2,
+"titel": "Die Farbe aus dem All",
+"zeichen": 77311
+},
+{
+"id": "b1k03",
+"band": 1,
+"nr": 3,
+"titel": "Das Grauen von Dunwich",
+"zeichen": 112786
+},
+{
+"id": "b1k04",
+"band": 1,
+"nr": 4,
+"titel": "Schatten über Innsmouth",
+"zeichen": 172849
+}
+]

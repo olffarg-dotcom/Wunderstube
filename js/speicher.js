@@ -1,5 +1,5 @@
 /* Einstellungen → Speicherplatz: je Buch sehen, was auf dem Gerät liegt und offline läuft; laden oder löschen.
-   Drei Zeilen je Buch: Geschichte (Kapiteltexte und Bilder), Hörbuch zum Spiel, Original-Hörbuch.
+   Vier Zeilen je Buch: Geschichte (Kapiteltexte und Bilder), Hörbuch zum Spiel, Original-Hörbuch, Buch zum Lesen (Text; Bilder zählen zur Geschichte).
    Die Zwischenspeicher gehören zum Paket (js/speicherteil.js, z. B. buch-nautilus-original). Ein Paket kann mehrere
    Bücher enthalten (Nautilus Teil I und II), deshalb wird hier immer über die Dateiliste des Buches gezählt und gelöscht.
    Dateigrößen: buecher/<paket>/groessen.json (tools/bundle.mjs). Beim Hören bleiben nur die vorgeladenen nächsten Abschnitte liegen (js/hoerbuch.js), das laufende Audio selbst kommt als Teilabruf (sw.js).
@@ -7,8 +7,8 @@
 (function () {
   'use strict';
   const $ = (...a) => Spiel.hilfen.$(...a);
-  const TEILE = ['spiel', 'hoerbuch', 'original'];
-  const NAMEN = { spiel: 'Geschichte mit Bildern', hoerbuch: 'Hörbuch zum Spiel', original: 'Original-Hörbuch' };
+  const TEILE = ['spiel', 'hoerbuch', 'original', 'lesen'];
+  const NAMEN = { spiel: 'Geschichte mit Bildern', hoerbuch: 'Hörbuch zum Spiel', original: 'Original-Hörbuch', lesen: 'Buch zum Lesen' };
   const NENNENSWERT = 100 * 1024; // darunter „nichts geladen“: einzelne Textdateien, die das Spiel ohnehin mitbringt
   const zahl = (n, stellen) => n.toFixed(stellen).replace('.', ',');
   const mb = b => { const m = b / 1048576; return m >= 1024 ? `${zahl(m / 1024, 1)} GB` : m >= 10 ? `${Math.round(m)} MB` : `${zahl(m, 1)} MB`; };
@@ -22,6 +22,7 @@
     if (teil === 'original') return (buch.original || []).map(k => ({ ids: k.teile,
       dateien: [`buecher/${buch.paket}/original/${k.id}.js`, ...k.teile.map(t => (buch.originalAudio || {})[t]).filter(Boolean)] }))
       .filter(k => k.dateien.length > 1);
+    if (teil === 'lesen') return ((buch.lesen || {}).kapitel || []).map(k => ({ ids: [k.id], dateien: [`buecher/${buch.paket}/lesen/${k.id}.js`] }));
     const kap = new Map();
     for (const l of buch.levels) {
       if (!kap.has(l.kapitel)) kap.set(l.kapitel, { ids: [], dateien: teil === 'spiel' ? [Buecher.pfad(buch.id, l.kapitel)] : [] });
@@ -34,7 +35,7 @@
   // weil das Hörbuch beim Start die Texte aller folgenden Kapitel braucht.
   function ladeliste(buch, teil) {
     let kap = kapitelListen(buch, teil);
-    const pos = ((Spiel.konto.stand().hoerPos || {})[(teil === 'original' ? 'original:' : 'spiel:') + buch.id] || {}).pos;
+    const pos = teil === 'lesen' ? null : ((Spiel.konto.stand().hoerPos || {})[(teil === 'original' ? 'original:' : 'spiel:') + buch.id] || {}).pos;
     const ab = teil !== 'spiel' && pos ? kap.findIndex(k => k.ids.includes(pos.split(':')[0])) : 0;
     if (ab > 0) kap = [...kap.slice(ab), ...kap.slice(0, ab)];
     const alle = [...new Set(kap.flatMap(k => k.dateien))];
@@ -70,7 +71,7 @@
     const andere = teil === 'spiel' ? alle.map(andereGroesse).filter(u => da.has(u) && !alle.includes(u)) : [];
     const belegt = await bytes(hier, karte), belegtAndere = await bytes(andere, karte);
     // Hörbuch zählt erst mit einer Aufnahme: Die Texte des Originals lädt das Spiel schon beim Hören
-    const merklich = belegt + belegtAndere >= NENNENSWERT && (teil === 'spiel' || hier.some(u => !/\.js$/.test(u)));
+    const merklich = belegt + belegtAndere >= NENNENSWERT && (teil === 'spiel' || teil === 'lesen' || hier.some(u => !/\.js$/.test(u)));
     return { alle, fehlt, andere, da: merklich, summe: merklich ? belegt + belegtAndere : 0, belegtAndere, kapitel: kap.length, fertig: kap.filter(k => k.dateien.every(u => da.has(u))).length,
       offen: fehlt.every(u => karte[u] != null) ? fehlt.reduce((s, u) => s + karte[u], 0) : 0 };
   }
@@ -132,12 +133,12 @@
   const offeneBuecher = new Set();
   const p = (t, k = 'hinweis-klein') => $('p', { class: k, text: t });
   function zeile(buch, teil, s, neu) {
-    const key = buch.id + ':' + teil, lauf = laeufe.get(key), ton = teil !== 'spiel';
-    const gesperrt = teil === 'original' && !originalFrei(buch), belegt = s.summe, da = s.da;
+    const key = buch.id + ':' + teil, lauf = laeufe.get(key), ton = teil === 'hoerbuch' || teil === 'original';
+    const gesperrt = (teil === 'original' || teil === 'lesen') && !originalFrei(buch), belegt = s.summe, da = s.da;
     const text = !s.fehlt.length ? `✓ Vollständig auf dem Gerät · ${mb(belegt)}`
       : da ? `${s.fertig ? `${s.fertig} von ${s.kapitel} Kapiteln` : 'Ein Teil'} auf dem Gerät · ${mb(belegt)}`
         : gesperrt ? '🔒 Noch nicht freigeschaltet: erst die Geschichte durchspielen. Antippen, um einen Code einzugeben.'
-          : ton ? 'Nicht auf diesem Gerät. Beim Hören kommt es aus dem Internet.' : 'Noch nichts auf diesem Gerät. Wird beim Spielen geladen.';
+          : ton ? 'Nicht auf diesem Gerät. Beim Hören kommt es aus dem Internet.' : `Noch nichts auf diesem Gerät. Wird beim ${teil === 'lesen' ? 'Lesen' : 'Spielen'} geladen.`;
     const stand = p(lauf ? lauf.text : text); if (lauf) lauf.anzeige = stand;
     if (gesperrt && buch.originalCodeHash) stand.addEventListener('click', () => Hoerbuch.codeFenster(buch, neu));
     const knoepfe = lauf ? [$('button', { class: 'klein', text: 'Anhalten', onclick: e => { lauf.stopp = true; e.target.disabled = true; } })] : [

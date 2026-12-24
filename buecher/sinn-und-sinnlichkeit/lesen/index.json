@@ -1,0 +1,352 @@
+[
+{
+"id": "b1k01",
+"band": 1,
+"nr": 1,
+"titel": "Norland Park",
+"zeichen": 9426
+},
+{
+"id": "b1k02",
+"band": 1,
+"nr": 2,
+"titel": "Ein Versprechen schrumpft",
+"zeichen": 11118
+},
+{
+"id": "b1k03",
+"band": 1,
+"nr": 3,
+"titel": "Edward Ferrars",
+"zeichen": 9335
+},
+{
+"id": "b1k04",
+"band": 1,
+"nr": 4,
+"titel": "Pläne für ein neues Heim",
+"zeichen": 11309
+},
+{
+"id": "b1k05",
+"band": 1,
+"nr": 5,
+"titel": "Abschied von Norland",
+"zeichen": 5956
+},
+{
+"id": "b1k06",
+"band": 1,
+"nr": 6,
+"titel": "Das Cottage in Barton",
+"zeichen": 7766
+},
+{
+"id": "b1k07",
+"band": 1,
+"nr": 7,
+"titel": "Abend in Barton Park",
+"zeichen": 7712
+},
+{
+"id": "b1k08",
+"band": 1,
+"nr": 8,
+"titel": "Mrs. Jennings hat eine Vermutung",
+"zeichen": 7297
+},
+{
+"id": "b1k09",
+"band": 1,
+"nr": 9,
+"titel": "Sturz im Regen",
+"zeichen": 10763
+},
+{
+"id": "b1k10",
+"band": 1,
+"nr": 10,
+"titel": "Mariannes Retter",
+"zeichen": 12665
+},
+{
+"id": "b1k11",
+"band": 1,
+"nr": 11,
+"titel": "Viele Verabredungen",
+"zeichen": 8680
+},
+{
+"id": "b1k12",
+"band": 1,
+"nr": 12,
+"titel": "Das Pferd",
+"zeichen": 9678
+},
+{
+"id": "b1k13",
+"band": 1,
+"nr": 13,
+"titel": "Der geplatzte Ausflug",
+"zeichen": 12566
+},
+{
+"id": "b1k14",
+"band": 1,
+"nr": 14,
+"titel": "Rätsel um den Oberst",
+"zeichen": 8807
+},
+{
+"id": "b1k15",
+"band": 1,
+"nr": 15,
+"titel": "Ein plötzlicher Abschied",
+"zeichen": 14962
+},
+{
+"id": "b1k16",
+"band": 1,
+"nr": 16,
+"titel": "Der Reiter im Tal",
+"zeichen": 12136
+},
+{
+"id": "b1k17",
+"band": 1,
+"nr": 17,
+"titel": "Edward in Barton",
+"zeichen": 9975
+},
+{
+"id": "b1k18",
+"band": 1,
+"nr": 18,
+"titel": "Der Ring",
+"zeichen": 9137
+},
+{
+"id": "b1k19",
+"band": 1,
+"nr": 19,
+"titel": "Neue Gäste",
+"zeichen": 17128
+},
+{
+"id": "b1k20",
+"band": 1,
+"nr": 20,
+"titel": "Die Palmers",
+"zeichen": 13858
+},
+{
+"id": "b1k21",
+"band": 1,
+"nr": 21,
+"titel": "Die Fräulein Steele",
+"zeichen": 17619
+},
+{
+"id": "b1k22",
+"band": 1,
+"nr": 22,
+"titel": "Lucys Geheimnis",
+"zeichen": 16338
+},
+{
+"id": "b1k23",
+"band": 1,
+"nr": 23,
+"titel": "Elinor denkt nach",
+"zeichen": 14240
+},
+{
+"id": "b1k24",
+"band": 1,
+"nr": 24,
+"titel": "Gespräch am Kartentisch",
+"zeichen": 12209
+},
+{
+"id": "b1k25",
+"band": 1,
+"nr": 25,
+"titel": "Einladung nach London",
+"zeichen": 11140
+},
+{
+"id": "b1k26",
+"band": 1,
+"nr": 26,
+"titel": "Ankunft in London",
+"zeichen": 14997
+},
+{
+"id": "b1k27",
+"band": 1,
+"nr": 27,
+"titel": "Warten auf Willoughby",
+"zeichen": 14876
+},
+{
+"id": "b1k28",
+"band": 1,
+"nr": 28,
+"titel": "Der Ball",
+"zeichen": 8807
+},
+{
+"id": "b1k29",
+"band": 1,
+"nr": 29,
+"titel": "Der Brief",
+"zeichen": 22519
+},
+{
+"id": "b1k30",
+"band": 1,
+"nr": 30,
+"titel": "Trost von Mrs. Jennings",
+"zeichen": 17595
+},
+{
+"id": "b1k31",
+"band": 1,
+"nr": 31,
+"titel": "Oberst Brandon erzählt",
+"zeichen": 23014
+},
+{
+"id": "b1k32",
+"band": 1,
+"nr": 32,
+"titel": "Neuigkeiten in der Stadt",
+"zeichen": 15306
+},
+{
+"id": "b1k33",
+"band": 1,
+"nr": 33,
+"titel": "Beim Juwelier",
+"zeichen": 17677
+},
+{
+"id": "b1k34",
+"band": 1,
+"nr": 34,
+"titel": "Ein Essen mit Mrs. Ferrars",
+"zeichen": 15812
+},
+{
+"id": "b1k35",
+"band": 1,
+"nr": 35,
+"titel": "Drei in einem Zimmer",
+"zeichen": 13866
+},
+{
+"id": "b1k36",
+"band": 1,
+"nr": 36,
+"titel": "Abende in Gesellschaft",
+"zeichen": 18302
+},
+{
+"id": "b1k37",
+"band": 1,
+"nr": 37,
+"titel": "Das Geheimnis kommt heraus",
+"zeichen": 26002
+},
+{
+"id": "b1k38",
+"band": 1,
+"nr": 38,
+"titel": "Edward bleibt standhaft",
+"zeichen": 17995
+},
+{
+"id": "b1k39",
+"band": 1,
+"nr": 39,
+"titel": "Ein Angebot",
+"zeichen": 11957
+},
+{
+"id": "b1k40",
+"band": 1,
+"nr": 40,
+"titel": "Ein Missverständnis",
+"zeichen": 15269
+},
+{
+"id": "b1k41",
+"band": 1,
+"nr": 41,
+"titel": "Zwei Brüder",
+"zeichen": 15619
+},
+{
+"id": "b1k42",
+"band": 1,
+"nr": 42,
+"titel": "Fahrt nach Cleveland",
+"zeichen": 11168
+},
+{
+"id": "b1k43",
+"band": 1,
+"nr": 43,
+"titel": "Mariannes Krankheit",
+"zeichen": 21041
+},
+{
+"id": "b1k44",
+"band": 1,
+"nr": 44,
+"titel": "Ein Gast in der Nacht",
+"zeichen": 33665
+},
+{
+"id": "b1k45",
+"band": 1,
+"nr": 45,
+"titel": "Die Mutter kommt",
+"zeichen": 13331
+},
+{
+"id": "b1k46",
+"band": 1,
+"nr": 46,
+"titel": "Heimkehr nach Barton",
+"zeichen": 18247
+},
+{
+"id": "b1k47",
+"band": 1,
+"nr": 47,
+"titel": "Nachricht vom Diener",
+"zeichen": 14708
+},
+{
+"id": "b1k48",
+"band": 1,
+"nr": 48,
+"titel": "Unerwarteter Besuch",
+"zeichen": 7913
+},
+{
+"id": "b1k49",
+"band": 1,
+"nr": 49,
+"titel": "Erklärungen",
+"zeichen": 26049
+},
+{
+"id": "b1k50",
+"band": 1,
+"nr": 50,
+"titel": "Frieden in der Familie",
+"zeichen": 15616
+}
+]
