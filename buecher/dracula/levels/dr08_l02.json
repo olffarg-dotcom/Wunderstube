@@ -6,7 +6,7 @@
  "titel": "Ein Haus ohne Schlüssel",
  "buch": "Dracula (Bram Stoker)",
  "bild": "buecher/dracula/bilder/dr08_02_ein-haus-ohne-schluessel.webp",
- "szene": "Jonathans Tagebuch. In Carfax haben wir alle Kisten für den Grafen unbrauchbar gemacht. Jetzt müssen wir in das Haus am Piccadilly. Aber wie? Einbrechen? Mitten in London, am hellen Tag? Der Professor lächelt. „Was macht ein Herr, der seinen Schlüssel verloren hat? Er holt einen Schlosser!“ Arthur ist ein echter Lord und zieht seinen besten Anzug an. Ein Schlosser kommt. Er arbeitet ganz in Ruhe, und ein Polizist schaut freundlich zu. Klick! Die Tür ist offen.",
+ "szene": "Jonathans Tagebuch. In Carfax haben wir alle Kisten für den Grafen unbrauchbar gemacht. Jetzt müssen wir in das Haus am Piccadilly. Aber wie? Einbrechen? Mitten in London, am hellen Tag? Der Professor lächelt. „Was macht ein Herr, der seinen Schlüssel verloren hat? Er holt einen Schlosser!“ Arthur ist ein echter Lord. Das macht Eindruck! Er und Quincey holen einen Schlosser. Ein Polizist kommt vorbei und nickt nur. Der Schlosser probiert einen Schlüssel, noch einen, noch einen. Klick! Die Tür ist offen. Als er fort ist, gehen auch wir anderen hinein.",
  "sternzeit": null,
  "schritte": [
   {
@@ -42,12 +42,12 @@
     {
      "id": "k1",
      "platz": "g1",
-     "text": "Arthur zieht seinen besten Anzug an"
+     "text": "Arthur und Quincey holen einen Schlosser"
     },
     {
      "id": "k2",
      "platz": "g2",
-     "text": "Er bestellt einen Schlosser"
+     "text": "Ein Polizist kommt vorbei und nickt"
     },
     {
      "id": "k3",
@@ -57,23 +57,23 @@
     {
      "id": "k4",
      "platz": "g4",
-     "text": "Ein Polizist geht freundlich vorbei"
+     "text": "Die Tür springt auf"
     },
     {
      "id": "k5",
      "platz": "g5",
-     "text": "Die Tür springt auf"
+     "text": "Der Schlosser geht fort"
     },
     {
      "id": "k6",
      "platz": "g6",
-     "text": "Die Freunde gehen einzeln hinein"
+     "text": "Die anderen Freunde kommen herein"
     }
    ],
    "minZuege": 6,
    "zuglimitPuffer": 2,
    "tipps": [
-    "† Der Schlosser ist fertig, bevor die Freunde kommen."
+    "† Der Schlosser ist schon fort, wenn die anderen Freunde kommen."
    ],
    "notiz": "Jonathan zählt: »Acht Kisten nur von den neun, die wir suchten!« Eine einzige fehlt noch. Du kannst dir denken, wer sie versteckt hat. Mit dieser einen Kiste hat der Graf noch einen Ausweg."
   }
@@ -86,7 +86,7 @@
  },
  "logbuch": {
   "titel": "Schlosser",
-  "text": "Sie öffnen Türen, wenn der Schlüssel weg ist. Ein seriöser Schlüsseldienst fragt nach, ob man dort wirklich wohnt. Der im Buch lässt sich vom feinen Anzug täuschen. Kleidung beweist gar nichts!"
+  "text": "Sie öffnen Türen, wenn der Schlüssel weg ist. Ein seriöser Schlüsseldienst fragt nach, ob man dort wirklich wohnt. Der im Buch lässt sich von einem Lord täuschen. Ein Titel beweist gar nichts!"
  },
  "bildLoesung": "buecher/dracula/bilder/dr08_02b_acht-kisten.webp"
 }

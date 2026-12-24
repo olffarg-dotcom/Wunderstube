@@ -6,7 +6,7 @@
  "titel": "Sieben Jahre später",
  "buch": "Dracula (Bram Stoker)",
  "bild": "buecher/dracula/bilder/dr10_05_sieben-jahre-spaeter.webp",
- "szene": "Jonathans Notiz. Sieben Jahre sind vergangen. Mina und ich haben einen kleinen Sohn. Er hat an dem Tag Geburtstag, an dem Quincey starb. Alle Freunde stecken in seinem Namen, aber wir rufen ihn Quincey. In diesem Sommer fuhren wir noch einmal nach Transsilvanien. Blumen blühen, wo damals Schnee lag. Das Schloss steht noch hoch oben, ganz leer. Doktor Seward und Arthur sind glücklich verheiratet. Und der Professor sitzt bei uns am Kamin, mit unserem Jungen auf den Knien.",
+ "szene": "Jonathans Notiz. Sieben Jahre sind vergangen. Mina und ich haben einen kleinen Sohn. Er hat an dem Tag Geburtstag, an dem Quincey starb. Alle Freunde stecken in seinem Namen, aber wir rufen ihn Quincey. In diesem Sommer fuhren wir noch einmal nach Transsilvanien. Kaum etwas erinnert noch an damals. Nur das Schloss steht wie früher hoch oben über der Einöde. Doktor Seward und Arthur sind glücklich verheiratet. Und der Professor sitzt bei uns am Kamin, mit unserem Jungen auf den Knien.",
  "sternzeit": null,
  "schritte": [
   {
@@ -36,7 +36,7 @@
    "frage": "Was ist aus dem Schloss geworden?",
    "optionen": [
     {
-     "text": "Es steht leer.",
+     "text": "Es steht noch wie früher.",
      "richtig": true
     },
     {
@@ -47,7 +47,7 @@
     }
    ],
    "tipps": [
-    "† Niemand wohnt mehr dort."
+    "† Es ragt hoch über der Einöde auf."
    ]
   },
   {

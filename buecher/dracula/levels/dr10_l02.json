@@ -6,7 +6,7 @@
  "titel": "Mit Volldampf flussauf",
  "buch": "Dracula (Bram Stoker)",
  "bild": "buecher/dracula/bilder/dr10_02_mit-volldampf-flussauf.webp",
- "szene": "Jonathans Tagebuch. Es ist Nacht. Arthur steuert, ich halte das Feuer am Brennen. Es ist so kalt, dass wir Pelze tragen. Schwarzes Wasser, schwarze Ufer, und überall rauscht es. Wir fragen jedes Boot. „Ja“, sagt einer, „ein großes Boot ist vorbeigefahren, mit doppelter Mannschaft! Sehr eilig hatten die es.“ Das muss es sein! Dann kommen Stromschnellen. Ein harter Schlag, das Boot steht still. Die Schraube! Wir reparieren, so schnell wir können. Stunden vergehen. Endlich geht es weiter!",
+ "szene": "Jonathans Tagebuch. Es ist Nacht. Arthur und ich wechseln uns ab: Einer schläft, einer wacht. Es ist so kalt, dass wir Pelze tragen. Schwarzes Wasser, schwarze Ufer, und überall rauscht es. Wir fragen jedes Boot. „Ja“, sagt einer, „ein großes Boot ist vorbeigefahren, mit doppelter Mannschaft! Sehr eilig hatten die es.“ Das muss es sein! Dann kommen Stromschnellen. Wir wollen mit aller Kraft hindurch. Da passiert ein Unfall! Zum Glück kennt Arthur sich mit Booten aus. Er repariert es selbst, und Leute aus der Gegend helfen uns. Endlich geht es weiter!",
  "sternzeit": null,
  "schritte": [
   {
@@ -93,7 +93,7 @@
    "notiz": "Jonathan ist unheimlich zumute auf dem nächtlichen Fluss: »Wir scheinen in einen unbekannten Ort und auf unbekannten Wegen zu treiben«. Nur der Gedanke an Mina hält ihn wach."
   }
  ],
- "aufloesung": "Am Ende kamen wir mit dem Boot nicht mehr weiter. Das Wasser war zu wild und voller Eis. Also kauften wir Pferde und ritten los, am Ufer entlang, durch Schnee und Wind. Irgendwo da vorne war der Graf. Und irgendwo da vorne war auch Mina. Ich dachte an nichts anderes mehr.",
+ "aufloesung": "Der Unfall mit dem Boot war schlimm für uns. Ohne ihn hätten wir den Grafen längst eingeholt. Nun besorgten wir uns Pferde und ritten los, am Ufer entlang, durch Schnee und Wind. Irgendwo da vorne war der Graf. Und irgendwo da vorne war auch Mina. Ich dachte an nichts anderes mehr.",
  "belohnung": {
   "ep": 280,
   "perlen": 28,
