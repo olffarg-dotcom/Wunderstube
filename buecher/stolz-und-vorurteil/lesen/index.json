@@ -1,0 +1,429 @@
+[
+{
+"id": "b1k01",
+"band": 1,
+"nr": 1,
+"titel": "Ein reicher Nachbar",
+"zeichen": 5236
+},
+{
+"id": "b1k02",
+"band": 1,
+"nr": 2,
+"titel": "Mr. Bennets Geheimnis",
+"zeichen": 4565
+},
+{
+"id": "b1k03",
+"band": 1,
+"nr": 3,
+"titel": "Der Ball in Meryton",
+"zeichen": 9981
+},
+{
+"id": "b1k04",
+"band": 1,
+"nr": 4,
+"titel": "Zwei Schwestern, zwei Meinungen",
+"zeichen": 6236
+},
+{
+"id": "b1k05",
+"band": 1,
+"nr": 5,
+"titel": "Stolz und Eitelkeit",
+"zeichen": 5809
+},
+{
+"id": "b1k06",
+"band": 1,
+"nr": 6,
+"titel": "Schöne Augen",
+"zeichen": 13713
+},
+{
+"id": "b1k07",
+"band": 1,
+"nr": 7,
+"titel": "Janes Ritt im Regen",
+"zeichen": 11646
+},
+{
+"id": "b1k08",
+"band": 1,
+"nr": 8,
+"titel": "Abend in Netherfield",
+"zeichen": 11875
+},
+{
+"id": "b1k09",
+"band": 1,
+"nr": 9,
+"titel": "Mrs. Bennet kommt zu Besuch",
+"zeichen": 10474
+},
+{
+"id": "b1k10",
+"band": 1,
+"nr": 10,
+"titel": "Ein Brief und ein Wortgefecht",
+"zeichen": 13224
+},
+{
+"id": "b1k11",
+"band": 1,
+"nr": 11,
+"titel": "Ein Spaziergang durchs Zimmer",
+"zeichen": 9530
+},
+{
+"id": "b1k12",
+"band": 1,
+"nr": 12,
+"titel": "Heimkehr nach Longbourn",
+"zeichen": 4110
+},
+{
+"id": "b1k13",
+"band": 1,
+"nr": 13,
+"titel": "Mr. Collins kündigt sich an",
+"zeichen": 10382
+},
+{
+"id": "b1k14",
+"band": 1,
+"nr": 14,
+"titel": "Mr. Collins liest vor",
+"zeichen": 7020
+},
+{
+"id": "b1k15",
+"band": 1,
+"nr": 15,
+"titel": "Begegnung in Meryton",
+"zeichen": 10623
+},
+{
+"id": "b1k16",
+"band": 1,
+"nr": 16,
+"titel": "Wickhams Geschichte",
+"zeichen": 20581
+},
+{
+"id": "b1k17",
+"band": 1,
+"nr": 17,
+"titel": "Janes Zweifel",
+"zeichen": 7798
+},
+{
+"id": "b1k18",
+"band": 1,
+"nr": 18,
+"titel": "Der Ball in Netherfield",
+"zeichen": 30963
+},
+{
+"id": "b1k19",
+"band": 1,
+"nr": 19,
+"titel": "Mr. Collins macht einen Antrag",
+"zeichen": 11626
+},
+{
+"id": "b1k20",
+"band": 1,
+"nr": 20,
+"titel": "Ein Nein bleibt ein Nein",
+"zeichen": 9741
+},
+{
+"id": "b1k21",
+"band": 1,
+"nr": 21,
+"titel": "Carolines Brief",
+"zeichen": 12230
+},
+{
+"id": "b1k22",
+"band": 1,
+"nr": 22,
+"titel": "Charlotte entscheidet sich",
+"zeichen": 10681
+},
+{
+"id": "b1k23",
+"band": 1,
+"nr": 23,
+"titel": "Eine Neuigkeit macht die Runde",
+"zeichen": 9969
+},
+{
+"id": "b1k24",
+"band": 1,
+"nr": 24,
+"titel": "Leere Hoffnung",
+"zeichen": 11895
+},
+{
+"id": "b1k25",
+"band": 1,
+"nr": 25,
+"titel": "Besuch der Gardiners",
+"zeichen": 9153
+},
+{
+"id": "b1k26",
+"band": 1,
+"nr": 26,
+"titel": "Der Rat der Tante",
+"zeichen": 14129
+},
+{
+"id": "b1k27",
+"band": 1,
+"nr": 27,
+"titel": "Abschied und Aufbruch",
+"zeichen": 7981
+},
+{
+"id": "b1k28",
+"band": 1,
+"nr": 28,
+"titel": "Ankunft in Hunsford",
+"zeichen": 8835
+},
+{
+"id": "b1k29",
+"band": 1,
+"nr": 29,
+"titel": "Zu Gast in Rosings",
+"zeichen": 14655
+},
+{
+"id": "b1k30",
+"band": 1,
+"nr": 30,
+"titel": "Mr. Darcy kommt",
+"zeichen": 7345
+},
+{
+"id": "b1k31",
+"band": 1,
+"nr": 31,
+"titel": "Am Klavier",
+"zeichen": 9557
+},
+{
+"id": "b1k32",
+"band": 1,
+"nr": 32,
+"titel": "Ein seltsamer Besuch",
+"zeichen": 9010
+},
+{
+"id": "b1k33",
+"band": 1,
+"nr": 33,
+"titel": "Was der Oberst verrät",
+"zeichen": 11137
+},
+{
+"id": "b1k34",
+"band": 1,
+"nr": 34,
+"titel": "Der erste Antrag",
+"zeichen": 12753
+},
+{
+"id": "b1k35",
+"band": 1,
+"nr": 35,
+"titel": "Darcys Brief",
+"zeichen": 18533
+},
+{
+"id": "b1k36",
+"band": 1,
+"nr": 36,
+"titel": "Zweimal gelesen",
+"zeichen": 12925
+},
+{
+"id": "b1k37",
+"band": 1,
+"nr": 37,
+"titel": "Abschied von Rosings",
+"zeichen": 8398
+},
+{
+"id": "b1k38",
+"band": 1,
+"nr": 38,
+"titel": "Heimreise",
+"zeichen": 6539
+},
+{
+"id": "b1k39",
+"band": 1,
+"nr": 39,
+"titel": "Lydias neuer Hut",
+"zeichen": 9794
+},
+{
+"id": "b1k40",
+"band": 1,
+"nr": 40,
+"titel": "Was Jane erfahren darf",
+"zeichen": 10040
+},
+{
+"id": "b1k41",
+"band": 1,
+"nr": 41,
+"titel": "Brighton",
+"zeichen": 13780
+},
+{
+"id": "b1k42",
+"band": 1,
+"nr": 42,
+"titel": "Reise nach Derbyshire",
+"zeichen": 11417
+},
+{
+"id": "b1k43",
+"band": 1,
+"nr": 43,
+"titel": "Pemberley",
+"zeichen": 29287
+},
+{
+"id": "b1k44",
+"band": 1,
+"nr": 44,
+"titel": "Besuch im Gasthof",
+"zeichen": 14204
+},
+{
+"id": "b1k45",
+"band": 1,
+"nr": 45,
+"titel": "Carolines Spitze",
+"zeichen": 10801
+},
+{
+"id": "b1k46",
+"band": 1,
+"nr": 46,
+"titel": "Zwei Briefe von Jane",
+"zeichen": 18908
+},
+{
+"id": "b1k47",
+"band": 1,
+"nr": 47,
+"titel": "Zurück nach Longbourn",
+"zeichen": 24128
+},
+{
+"id": "b1k48",
+"band": 1,
+"nr": 48,
+"titel": "Warten auf Nachricht",
+"zeichen": 13096
+},
+{
+"id": "b1k49",
+"band": 1,
+"nr": 49,
+"titel": "Mr. Gardiner schreibt",
+"zeichen": 13192
+},
+{
+"id": "b1k50",
+"band": 1,
+"nr": 50,
+"titel": "Bedingungen einer Heirat",
+"zeichen": 13285
+},
+{
+"id": "b1k51",
+"band": 1,
+"nr": 51,
+"titel": "Lydia verplappert sich",
+"zeichen": 12359
+},
+{
+"id": "b1k52",
+"band": 1,
+"nr": 52,
+"titel": "Der Brief der Tante",
+"zeichen": 17871
+},
+{
+"id": "b1k53",
+"band": 1,
+"nr": 53,
+"titel": "Zwei Reiter",
+"zeichen": 17355
+},
+{
+"id": "b1k54",
+"band": 1,
+"nr": 54,
+"titel": "Ein Abend voller Hoffnung",
+"zeichen": 9438
+},
+{
+"id": "b1k55",
+"band": 1,
+"nr": 55,
+"titel": "Fünf Minuten allein",
+"zeichen": 14047
+},
+{
+"id": "b1k56",
+"band": 1,
+"nr": 56,
+"titel": "Lady Catherine",
+"zeichen": 16539
+},
+{
+"id": "b1k57",
+"band": 1,
+"nr": 57,
+"titel": "Mr. Bennet lacht allein",
+"zeichen": 10220
+},
+{
+"id": "b1k58",
+"band": 1,
+"nr": 58,
+"titel": "Der Spaziergang",
+"zeichen": 15349
+},
+{
+"id": "b1k59",
+"band": 1,
+"nr": 59,
+"titel": "Die Einwilligung",
+"zeichen": 14877
+},
+{
+"id": "b1k60",
+"band": 1,
+"nr": 60,
+"titel": "Briefe und Glückwünsche",
+"zeichen": 9673
+},
+{
+"id": "b1k61",
+"band": 1,
+"nr": 61,
+"titel": "Was aus allen wurde",
+"zeichen": 7420
+}
+]

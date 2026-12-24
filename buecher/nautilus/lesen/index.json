@@ -1,0 +1,331 @@
+[
+{
+"id": "b1k01",
+"band": 1,
+"nr": 1,
+"titel": "Eine schweifende Klippe",
+"zeichen": 11953
+},
+{
+"id": "b1k02",
+"band": 1,
+"nr": 2,
+"titel": "Für und Wider",
+"zeichen": 11787
+},
+{
+"id": "b1k03",
+"band": 1,
+"nr": 3,
+"titel": "Wie es meinem Herrn beliebt",
+"zeichen": 10997
+},
+{
+"id": "b1k04",
+"band": 1,
+"nr": 4,
+"titel": "Ned-Land",
+"zeichen": 14343
+},
+{
+"id": "b1k05",
+"band": 1,
+"nr": 5,
+"titel": "Auf gut Glück!",
+"zeichen": 12393
+},
+{
+"id": "b1k06",
+"band": 1,
+"nr": 6,
+"titel": "Mit vollem Dampf",
+"zeichen": 16000
+},
+{
+"id": "b1k07",
+"band": 1,
+"nr": 7,
+"titel": "Ein Wallfisch unbekannter Art",
+"zeichen": 13763
+},
+{
+"id": "b1k08",
+"band": 1,
+"nr": 8,
+"titel": "Mobilis in Mobile",
+"zeichen": 14263
+},
+{
+"id": "b1k09",
+"band": 1,
+"nr": 9,
+"titel": "Ned-Land's Zorn",
+"zeichen": 14204
+},
+{
+"id": "b1k10",
+"band": 1,
+"nr": 10,
+"titel": "Der Mann des Meeres",
+"zeichen": 18390
+},
+{
+"id": "b1k11",
+"band": 1,
+"nr": 11,
+"titel": "Der Nautilus",
+"zeichen": 11033
+},
+{
+"id": "b1k12",
+"band": 1,
+"nr": 12,
+"titel": "Alles durch Elektricität",
+"zeichen": 14281
+},
+{
+"id": "b1k13",
+"band": 1,
+"nr": 13,
+"titel": "Einige Zahlen",
+"zeichen": 14021
+},
+{
+"id": "b1k14",
+"band": 1,
+"nr": 14,
+"titel": "Der schwarze Strom",
+"zeichen": 21372
+},
+{
+"id": "b1k15",
+"band": 1,
+"nr": 15,
+"titel": "Eine briefliche Einladung",
+"zeichen": 15985
+},
+{
+"id": "b1k16",
+"band": 1,
+"nr": 16,
+"titel": "Spaziergang im Freien",
+"zeichen": 11682
+},
+{
+"id": "b1k17",
+"band": 1,
+"nr": 17,
+"titel": "Ein unterseeischer Wald",
+"zeichen": 13281
+},
+{
+"id": "b1k18",
+"band": 1,
+"nr": 18,
+"titel": "Viertausend Meilen unter'm Stillen Ocean",
+"zeichen": 14006
+},
+{
+"id": "b1k19",
+"band": 1,
+"nr": 19,
+"titel": "Vanikoro",
+"zeichen": 20128
+},
+{
+"id": "b1k20",
+"band": 1,
+"nr": 20,
+"titel": "Die Torres-Straße",
+"zeichen": 15965
+},
+{
+"id": "b1k21",
+"band": 1,
+"nr": 21,
+"titel": "Einige Tage auf dem Lande",
+"zeichen": 21902
+},
+{
+"id": "b1k22",
+"band": 1,
+"nr": 22,
+"titel": "Des Kapitän Nemo Blitzstrahl",
+"zeichen": 18227
+},
+{
+"id": "b1k23",
+"band": 1,
+"nr": 23,
+"titel": "Fieberträume",
+"zeichen": 18076
+},
+{
+"id": "b1k24",
+"band": 1,
+"nr": 24,
+"titel": "Das Korallenreich",
+"zeichen": 14409
+},
+{
+"id": "b2k01",
+"band": 2,
+"nr": 1,
+"titel": "Der Indische Ocean",
+"zeichen": 17168
+},
+{
+"id": "b2k02",
+"band": 2,
+"nr": 2,
+"titel": "Ein neuer Vorschlag des Kapitän Nemo",
+"zeichen": 18207
+},
+{
+"id": "b2k03",
+"band": 2,
+"nr": 3,
+"titel": "Eine Perle von zehn Millionen",
+"zeichen": 22710
+},
+{
+"id": "b2k04",
+"band": 2,
+"nr": 4,
+"titel": "Das Rothe Meer",
+"zeichen": 23688
+},
+{
+"id": "b2k05",
+"band": 2,
+"nr": 5,
+"titel": "Der Arabische Tunnel",
+"zeichen": 17252
+},
+{
+"id": "b2k06",
+"band": 2,
+"nr": 6,
+"titel": "Der griechische Archipel",
+"zeichen": 20012
+},
+{
+"id": "b2k07",
+"band": 2,
+"nr": 7,
+"titel": "Das Mittelländische Meer in achtundvierzig Stunden",
+"zeichen": 10621
+},
+{
+"id": "b2k08",
+"band": 2,
+"nr": 8,
+"titel": "Die Bai von Vigo",
+"zeichen": 21542
+},
+{
+"id": "b2k09",
+"band": 2,
+"nr": 9,
+"titel": "Ein verschwundener Continent",
+"zeichen": 19510
+},
+{
+"id": "b2k10",
+"band": 2,
+"nr": 10,
+"titel": "Unterseeische Kohlenminen",
+"zeichen": 21693
+},
+{
+"id": "b2k11",
+"band": 2,
+"nr": 11,
+"titel": "Das Tang-Meer",
+"zeichen": 18923
+},
+{
+"id": "b2k12",
+"band": 2,
+"nr": 12,
+"titel": "Pottfische und Wallfische",
+"zeichen": 18880
+},
+{
+"id": "b2k13",
+"band": 2,
+"nr": 13,
+"titel": "Die Eisdecke",
+"zeichen": 19631
+},
+{
+"id": "b2k14",
+"band": 2,
+"nr": 14,
+"titel": "Der Südpol",
+"zeichen": 23401
+},
+{
+"id": "b2k15",
+"band": 2,
+"nr": 15,
+"titel": "Unfall oder Zwischenfall",
+"zeichen": 15541
+},
+{
+"id": "b2k16",
+"band": 2,
+"nr": 16,
+"titel": "Luftmangel",
+"zeichen": 19469
+},
+{
+"id": "b2k17",
+"band": 2,
+"nr": 17,
+"titel": "Vom Cap Horn nach dem Amazonenstrom",
+"zeichen": 17755
+},
+{
+"id": "b2k18",
+"band": 2,
+"nr": 18,
+"titel": "Riesenpolypen",
+"zeichen": 19716
+},
+{
+"id": "b2k19",
+"band": 2,
+"nr": 19,
+"titel": "Der Golfstrom",
+"zeichen": 20184
+},
+{
+"id": "b2k20",
+"band": 2,
+"nr": 20,
+"titel": "Unter 47° 24' Breite und 17° 28' Länge",
+"zeichen": 14617
+},
+{
+"id": "b2k21",
+"band": 2,
+"nr": 21,
+"titel": "Eine Hekatombe",
+"zeichen": 17758
+},
+{
+"id": "b2k22",
+"band": 2,
+"nr": 22,
+"titel": "Letzte Worte des Kapitän Nemo",
+"zeichen": 12704
+},
+{
+"id": "b2k23",
+"band": 2,
+"nr": 23,
+"titel": "Schluß",
+"zeichen": 2790
+}
+]

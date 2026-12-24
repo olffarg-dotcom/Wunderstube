@@ -1,0 +1,121 @@
+[
+{
+"id": "b1k01",
+"band": 1,
+"nr": 1,
+"titel": "Einführung",
+"zeichen": 10855
+},
+{
+"id": "b1k02",
+"band": 1,
+"nr": 2,
+"titel": "Die Maschine",
+"zeichen": 8106
+},
+{
+"id": "b1k03",
+"band": 1,
+"nr": 3,
+"titel": "Der Zeitreisende kehrt zurück",
+"zeichen": 12163
+},
+{
+"id": "b1k04",
+"band": 1,
+"nr": 4,
+"titel": "Das Reisen in der Zeit",
+"zeichen": 12945
+},
+{
+"id": "b1k05",
+"band": 1,
+"nr": 5,
+"titel": "In der goldenen Zeit",
+"zeichen": 9991
+},
+{
+"id": "b1k06",
+"band": 1,
+"nr": 6,
+"titel": "Der Sonnenuntergang der Menschheit",
+"zeichen": 13740
+},
+{
+"id": "b1k07",
+"band": 1,
+"nr": 7,
+"titel": "Ein plötzlicher Schlag",
+"zeichen": 14086
+},
+{
+"id": "b1k08",
+"band": 1,
+"nr": 8,
+"titel": "Erklärung",
+"zeichen": 25599
+},
+{
+"id": "b1k09",
+"band": 1,
+"nr": 9,
+"titel": "Die Morlocken",
+"zeichen": 12980
+},
+{
+"id": "b1k10",
+"band": 1,
+"nr": 10,
+"titel": "Als die Nacht kam",
+"zeichen": 15062
+},
+{
+"id": "b1k11",
+"band": 1,
+"nr": 11,
+"titel": "Der grüne Porzellanpalast",
+"zeichen": 14864
+},
+{
+"id": "b1k12",
+"band": 1,
+"nr": 12,
+"titel": "Im Dunkel",
+"zeichen": 15404
+},
+{
+"id": "b1k13",
+"band": 1,
+"nr": 13,
+"titel": "Die Falle in der weissen Sphinx",
+"zeichen": 6599
+},
+{
+"id": "b1k14",
+"band": 1,
+"nr": 14,
+"titel": "Die weitere Vision",
+"zeichen": 11329
+},
+{
+"id": "b1k15",
+"band": 1,
+"nr": 15,
+"titel": "Die Rückkehr des Zeitreisenden",
+"zeichen": 2891
+},
+{
+"id": "b1k16",
+"band": 1,
+"nr": 16,
+"titel": "Nach der Erzählung",
+"zeichen": 8092
+},
+{
+"id": "b1k17",
+"band": 1,
+"nr": 17,
+"titel": "Epilog",
+"zeichen": 1692
+}
+]

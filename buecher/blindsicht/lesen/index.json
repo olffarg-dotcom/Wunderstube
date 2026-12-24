@@ -1,0 +1,184 @@
+[
+{
+"id": "b1k01",
+"band": 1,
+"nr": 1,
+"titel": "Prolog",
+"zeichen": 11022
+},
+{
+"id": "b1k02",
+"band": 1,
+"nr": 2,
+"titel": "Theseus 1",
+"zeichen": 22496
+},
+{
+"id": "b1k03",
+"band": 1,
+"nr": 3,
+"titel": "Theseus 2",
+"zeichen": 35437
+},
+{
+"id": "b1k04",
+"band": 1,
+"nr": 4,
+"titel": "Theseus 3",
+"zeichen": 38070
+},
+{
+"id": "b1k05",
+"band": 1,
+"nr": 5,
+"titel": "Theseus 4",
+"zeichen": 42120
+},
+{
+"id": "b1k06",
+"band": 1,
+"nr": 6,
+"titel": "Theseus 5",
+"zeichen": 30485
+},
+{
+"id": "b1k07",
+"band": 1,
+"nr": 7,
+"titel": "Theseus 6",
+"zeichen": 30950
+},
+{
+"id": "b1k08",
+"band": 1,
+"nr": 8,
+"titel": "Theseus 7",
+"zeichen": 27244
+},
+{
+"id": "b1k09",
+"band": 1,
+"nr": 9,
+"titel": "Rorschach 1",
+"zeichen": 21625
+},
+{
+"id": "b1k10",
+"band": 1,
+"nr": 10,
+"titel": "Rorschach 2",
+"zeichen": 29716
+},
+{
+"id": "b1k11",
+"band": 1,
+"nr": 11,
+"titel": "Rorschach 3",
+"zeichen": 35706
+},
+{
+"id": "b1k12",
+"band": 1,
+"nr": 12,
+"titel": "Rorschach 4",
+"zeichen": 19893
+},
+{
+"id": "b1k13",
+"band": 1,
+"nr": 13,
+"titel": "Rorschach 5",
+"zeichen": 20679
+},
+{
+"id": "b1k14",
+"band": 1,
+"nr": 14,
+"titel": "Rorschach 6",
+"zeichen": 37758
+},
+{
+"id": "b1k15",
+"band": 1,
+"nr": 15,
+"titel": "Rorschach 7",
+"zeichen": 12296
+},
+{
+"id": "b1k16",
+"band": 1,
+"nr": 16,
+"titel": "Rorschach 8",
+"zeichen": 40188
+},
+{
+"id": "b1k17",
+"band": 1,
+"nr": 17,
+"titel": "Rorschach 9",
+"zeichen": 24436
+},
+{
+"id": "b1k18",
+"band": 1,
+"nr": 18,
+"titel": "Rorschach 10",
+"zeichen": 23917
+},
+{
+"id": "b1k19",
+"band": 1,
+"nr": 19,
+"titel": "Rorschach 11",
+"zeichen": 26663
+},
+{
+"id": "b1k20",
+"band": 1,
+"nr": 20,
+"titel": "Rorschach 12",
+"zeichen": 19185
+},
+{
+"id": "b1k21",
+"band": 1,
+"nr": 21,
+"titel": "Rorschach 13",
+"zeichen": 19491
+},
+{
+"id": "b1k22",
+"band": 1,
+"nr": 22,
+"titel": "Rorschach 14",
+"zeichen": 34532
+},
+{
+"id": "b1k23",
+"band": 1,
+"nr": 23,
+"titel": "Rorschach 15",
+"zeichen": 42372
+},
+{
+"id": "b1k24",
+"band": 1,
+"nr": 24,
+"titel": "Charybdis",
+"zeichen": 12863
+},
+{
+"id": "b1k25",
+"band": 1,
+"nr": 25,
+"titel": "Danksagung",
+"zeichen": 4269
+},
+{
+"id": "b1k26",
+"band": 1,
+"nr": 26,
+"titel": "Anmerkungen und Quellen",
+"zeichen": 54515
+}
+]

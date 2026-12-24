@@ -1,0 +1,115 @@
+{
+ "_": "Verszeilen für tools/erzeugen/lesetext.py. umbruch: Absätze, in denen die Zeilen zusammengezogen sind („|“ = neue Zeile, Wortlaut unverändert). ergaenzt: Strophen, die in der Vorlage fehlen; Quelle: Zimmermann 1869, gutenberg.org #19778, Schreibung angeglichen.",
+ "umbruch": {
+  "alice": [
+   "»Bei einem Wirte, wunderwild,|Da war ich jüngst zu Gaste,|Ein Bienennest das war sein Schild|In einer braunen Tatze.",
+   "Es war der grimme Zottelbär,|Bei dem ich eingekehret;|Mit süßem Honigseim hat er|Sich selber wohl genähret!«",
+   "Filax sprach zu der Maus,|die er traf in dem Haus:|»Geh' mit mir vor Gericht,|daß ich dich verklage.|Komm und wehr' dich nicht mehr;|ich muß haben ein Verhör,|denn ich habe nichts zu tun|schon zwei Tage.«|Sprach die Maus zum Köter:|»Solch Verhör lieber Herr,|ohne Richter, ohne Zeugen|tut nicht Not.«|»Ich bin Zeuge, ich bin Richter.«|sprach er schlau und schnitt Gesichter|»das Verhör leite ich|und verdamme dich zum Tod!«",
+   "»Als ich jung war,« der Vater zur Antwort gab,|»Da glaubt' ich, fürs Hirn sei's nicht gut;|Doch seit ich entdeckt, daß ich gar keines hab',|So tu' ich's mit fröhlichem Mut.«",
+   "»Ihr seid alt,« sprach der Sohn, »wie vorhin schon gesagt,|Und geworden ein gar dicker Mann;|Drum sprecht, wie ihr rücklings den Purzelbaum schlagt.|Potz tausend! wie fangt ihr's nur an?«",
+   "»Als ich jung war,« der Alte mit Kopfschütteln sagt',|»Da rieb ich die Glieder mir ein|Mit der Salbe hier, die sie geschmeidig macht.|Für zwei Groschen Courant ist sie dein.«",
+   "»Ihr seid alt,« sprach der Bub', »und könnt nicht recht kau'n,|Und solltet euch nehmen in Acht;|Doch aßt ihr die Gans mit Schnabel und Klau'n;|Wie habt ihr das nur gemacht?«",
+   "»Ich war früher Jurist und hab' viel disputiert|Besonders mit meiner Frau;|Das hat so mir die Kinnbacken einexerciert,|Daß ich jetzt noch mit Leichtigkeit kau!«",
+   "»Ihr seid alt,« sagt der Sohn, »und habt nicht viel Witz,|Und doch seid ihr so geschickt;|Balanciert einen Aal auf der Nasenspitz'!|Wie ist euch das nur geglückt?«",
+   "»Drei Antworten hast du, und damit genug,|Nun laß mich kein Wort mehr hören;|Du Guck in die Welt tust so überklug,|Ich werde dich Mores lehren!«",
+   "›O Papagei, o Papagei!|Wie grün sind deine Federn!‹",
+   "»Du grünst nicht nur zur Friedenszeit,|Auch wenn es Teller und Töpfe schneit.|O Papagei, o Papagei –«",
+   "»Seht mein Land und grüne Fluten,« sprach ein fetter Lachs vom Rhein;|»Goldne Schuppen meine Rüstung, und mit Austern trink' ich Wein.«",
+   "»Schöne Suppe, so schwer und so grün,|Dampfend in der heißen Terrin'!|Wem nach einem so schönen Gericht|Wässerte denn der Mund wohl nicht?|Kön'gin der Suppen, du schönste Supp'!|Kön'gin der Suppen, du schönste Supp'!|Wu–underschöne Su–uppe!|Wu–underschöne Su–uppe!|Kö–önigin der Su–uppen,|Wunder-wunderschöne Supp'!",
+   "Schöne Suppe, wer fragt noch nach Fisch,|Wildpret oder was sonst auf dem Tisch?|Alles lassen wir stehen zu p|Reisen allein die wunderschöne Supp',|Preisen allein die wunderschöne Supp'!|Wu–underschöne Su–uppe!|Wu–underschöne Su–uppe!|Kö–önigin der Su–uppen,|Wunder-wunderschöne Supp'!«",
+   "»Kö–önigin der Su–uppen,|Wunder-wunderschöne Supp'!«",
+   "»Coeur-Königin, sie buk Kuchen,|Juchheisasah, juchhe!|Coeur-Bube kam, die Kuchen nahm.|Wo sind sie nun? O weh!«",
+   "»Ich höre ja du warst bei ihr,|Und daß er mir es gönnt;|Sie sprach, sie hielte viel von mir,|Wenn ich nur schwimmen könnt'!",
+   "Er schrieb an sie, ich ginge nicht|(Nur wußten wir es gleich):|Wenn ihr viel an der Sache liegt,|Was würde dann aus euch?",
+   "Ich gab ihr eins, sie gab ihm zwei,|Ihr gabt uns drei Mal vier;|Jetzt sind sie hier, er steht dabei;|Doch alle gehörten erst mir.",
+   "Würd' ich und sie vielleicht darein|Verwickelt und verfahren,|Vertraut er dir, sie zu befrei'n|Gerade wie wir waren.",
+   "Ich dachte schon in meinem Sinn,|Eh' sie den Anfall hätt',|Ihr wär't derjenige, der ihn,|Es und uns hindertet.",
+   "Sag' ihm um keinen Preis, daß ihr|Die andern lieber war'n;|Denn keine Seele außer dir|Und mir darf dies erfahr'n.«",
+   "Zu der Schnecke sprach ein Weißfisch: »Kannst du denn nicht schneller gehen?|Siehst du denn nicht die Schildkröten und die Hummer alle stehen?|Hinter uns da kommt ein Meerschwein, und es tritt mir auf den Schwanz;|Und sie warten an dem Strande, daß wir kommen zu dem Tanz.|Willst du denn nicht, willst du denn nicht, willst du kommen zu dem Tanz?|Willst du denn nicht, willst du denn nicht, willst du kommen zu dem Tanz?«|»Nein, du kannst es nicht ermessen, wie so herrlich es wird sein,|Nehmen sie uns mit den Hummern, werfen uns ins Meer hinein!«|Doch die Schnecke tät nicht trauen. »Das gefällt mir doch nicht ganz!|Viel zu weit, zu weit! ich danke – gehe nicht mit euch zum Tanz!|Nein, ich kann, ich mag, ich will nicht, kann nicht kommen zu dem Tanz!|Nein, ich kann, ich mag, ich will nicht, mag nicht kommen zu dem Tanz!«|Und der Weißfisch sprach dagegen: »'s kommt ja nicht drauf an, wie weit!|Ist doch wohl ein andres Ufer, drüben auf der andren Seit'!|Und noch viele schöne Küsten gibt es außer Engelland's;|Nur nicht blöde, liebe Schnecke, komm' geschwind mit mir zum Tanz!|Willst du denn nicht, willst du denn nicht, willst du kommen zu dem Tanz?|Willst du denn nicht, willst du denn nicht, willst nicht kommen zu dem Tanz?«"
+  ],
+  "jane-eyre": [
+   "Mein Körper ist müd und wund ist mein Fuß,|Weit ist der Weg, den ich wandern muß.|Bald wird es Nacht, und den Weg ich nicht find'.|Den ich wandern muß, armes Waisenkind!",
+   "Weshalb sandten sie mich so weit, so weit,|Durch Feld und Wald, auf die Berg', wo es schneit?|Die Menschen sind hart! Doch Engel so lind.|Bewachen mich armes Waisenkind.",
+   "Die Sterne, sie scheinen herab so klar.|Die Luft ist mild! Es ist doch wahr:|Gott ist barmherzig, er steuert dem Wind,|Daß er nicht erfasse das Waisenkind.",
+   "Und wenn ich nun strauchle am Waldesrand|Oder ins Meer versink, wo mich führt keine Hand',|So weiß ich doch, daß den Vater ich find',|Er nimmt an sein Herz das Waisenkind!",
+   "Das ist meine Hoffnung, die Kraft mir giebt.|Daß Gott da droben sein Kind doch liebt.|Bei ihm dort oben die Heimat ich find'.|Er liebt auch das arme Waisenkind!",
+   "Die treuste Lieb', die je ein Herz|Mit Allgewalt bewegt,|Das höchste Leid, den größten Schmerz|Hab' ich um sie gehegt.",
+   "Mein Glück, ihr Kommen war's allein,|Ihr Scheiden meine Qual,|Und der Gedanke herbe Pein,|Sie bleibe fort einmal.",
+   "Es war ein Traum voll Seligkeit,|Von ihr geliebt zu sein.|Du schöner Traum, wie weit, wie weit|Liegst du im Dämmerschein.",
+   "Denn dunkel war der weite Raum,|Der unser Leben trennt,|Und voll Gefahr und Not, wie kaum|Das Schiff im Sturm sie kennt.",
+   "Doch ich, ich trotzte der Gefahr,|Ich stürmte dran vorbei.|Und nahm, was drohend, warnend war,|Als ob's für mich nicht sei.",
+   "Denn hin durch Dunkelheit und Nacht,|Durch Wolken schwer und wild,|Strahlt mir in glänzend heller Pracht|Ihr liebes, süßes Bild.",
+   "Was kümmert mich nun Haß und Wut,|Was mein vergang'nes Leid!|Was kümmert mich der Rache Glut,|Sie komm' – ich bin bereit!",
+   "Denn sie, sie gab die weiße Hand|Mir still vertrauensvoll,|Und flüstert, daß ein heil'ges Band|Uns bald vereinen soll.",
+   "Ein Kuß besiegelt, daß sie sich|Mir ganz zu eigen giebt!|In heiliger Freude juble ich:|Ich lieb', und werd' geliebt!"
+  ],
+  "seewolf": [
+   "Ich bin der Wind, den der Seemann liebt –|Ich bin die Stärke und Treue,|Er folgt meiner Spur in den Wolken hoch|Über die unergründliche Bläue.",
+   "Durch Licht und Dunkelheit folg' ich der Spur|Des Schiffes wie ein Hund,|Morgens und mittags und mitternachts|Blas ich die Segel ihm rund.",
+   "O die Tropennacht! Sie glüht,|Und das Meer von Funken sprüht|Und den Himmel kühlt.|Stetig zieht der Bug voran|Seine sternbesäte Bahn,|Wo der Wal, der wilde, spielt.|Dein Rumpf ist zernarbt von der Sonne, mein Schiff,|Deine Falle sind straff vor Tau,|Denn wir brausen hinab unsern alten Weg, abseits von den andern,|Den langen Weg nach Süden wir wandern.|Den Weg, der stets neu, ins leuchtende Blau!",
+   "»Traumbilder waren viele Jahre lang|Genossen statt der Frau'n und Männer mir;|Die besten Kameraden seid doch ihr.|Kein süßer Lied ein andrer je mir sang.«",
+   "»Hier endlich|Winkt uns die Freiheit, hat der Allmächtige|Die Zelte seines Neides nicht gebaut|Und wird uns nicht vertreiben. Unsre Herrschaft|Ist sicher hier; und herrschen, wie man will,|Ist schon den Ehrgeiz wert auch in der Hölle:|Dort lieber Herrscher, als im Himmel Knecht!«"
+  ],
+  "tom-sawyer": [
+   "»Leb' wohl, Alabama, dich liebe ich,|Und doch muß lassen, muß meiden ich dich.|Es naget die Trauer am Herzen mein,|In heißer Sehnsucht gedenk' ich dein.|Wie hab' ich die blum'gen Wälder durchstreift,|Längs den Ufern deiner Gewässer geschweift,|Dem Murmeln der Wellen träumend gelauscht,|In Aurorens Strahl mich wonnig berauscht.|Nicht scheu verberg' ich mein übervoll Herz,|Erröt' nicht, zu zeigen den brennenden Schmerz.|Er gilt ja nicht Fremden im fernen Land,|Den Freunden, den Lieben nur, die ich gekannt.|Sie waren mein Trost mir, mein ganzes Glück;|Alabamas Thäler ersehn' ich zurück.|Ach, nun ich's verloren, erkenn' ich's zu spät:|Dort wurzelt mein Leben, mein Herz, – zu spät!«",
+   "›Erschien sie, die mein Trost, mein Führer und mein Rat,|Mein Glück im Gram, mein All' an meine Seite trat.‹"
+  ],
+  "sturmhoehe": [
+   "»Es war spät in der Nacht, und die Kinder schrein,|Und im Grab hörts die Mutter tief unter dem Stein ...«"
+  ],
+  "schatzinsel": [
+   "»Dies auf uns selber, und haltet euch steif!|'nen Haufen Geld, und was Gutes in 'n Bauch!«"
+  ]
+ },
+ "titel": {
+  "alice": ["Hinunter in den Kaninchenbau", "Der Tränenpfuhl", "Caucus-Rennen und was daraus wird", "Die Wohnung des Kaninchens", "Guter Rat von einer Raupe", "Ferkel und Pfeffer", "Die tolle Teegesellschaft", "Das Croquetfeld der Königin", "Die Geschichte der falschen Schildkröte", "Das Hummerballett", "Wer hat die Kuchen gestohlen?", "Alice ist die Klügste"]
+ },
+ "hinweis": {
+  "alice": "Das Gedicht am Anfang und vier Strophen sowie die Kapiteltitel fehlten in unserer Textvorlage. Sie sind aus dem Text bei Project Gutenberg (Nr. 19778) ergänzt."
+ },
+ "ergaenzt": {
+  "alice": [
+   {
+    "kapitel": "b1k01",
+    "vor": "",
+    "zeilen": [
+     "O schöner, goldner Nachmittag,|Wo Flut und Himmel lacht!|Von schwacher Kindeshand bewegt,|Die Ruder plätschern sacht –|Das Steuer hält ein Kindesarm|Und lenket unsre Fahrt.",
+     "So fuhren wir gemächlich hin|Auf träumerischen Wellen –|Doch ach! die drei vereinten sich,|Den müden Freund zu quälen –|Sie trieben ihn, sie drängten ihn,|Ein Märchen zu erzählen.",
+     "Die erste gab's Commandowort;|O schnell, o fange an!|Und mach' es so, die Zweite bat,|Daß man recht lachen kann!|Die Dritte ließ ihm keine Ruh|Mit wie? und wo? und wann?",
+     "Jetzt lauschen sie vom Zauberland|Der wunderbaren Mär;|Mit Tier und Vogel sind sie bald|In freundlichem Verkehr,|Und fühlen sich so heimisch dort,|Als ob es Wahrheit wär'. –",
+     "Und jedes Mal, wenn Fantasie|Dem Freunde ganz versiegt: –|»Das Übrige ein ander Mal!«|O nein, sie leiden's nicht.|»Es ist ja schon ein ander Mal!« –|So rufen sie vergnügt.",
+     "So ward vom schönen Wunderland|Das Märchen ausgedacht,|So langsam Stück für Stück erzählt,|Beplaudert und belacht,|Und froh, als es zu Ende war,|Der Weg nach Haus gemacht.",
+     "Alice! o nimm es freundlich an!|Leg' es mit güt'ger Hand|Zum Strauße, den Erinnerung|Aus Kindheitsträumen band,|Gleich welken Blüten, mitgebracht|Aus liebem, fernen Land."
+    ]
+   },
+   {
+    "kapitel": "b1k05",
+    "vor": "»Als ich jung war,« der Vater zur Antwort gab",
+    "zeilen": [
+     "»Ihr seid alt, Vater Martin,« so sprach Junker Tropf,|»Euer Haar ist schon lange ganz weiß;|Doch steht ihr so gerne noch auf dem Kopf.|Macht euch denn das nicht zu heiß?«"
+    ]
+   },
+   {
+    "kapitel": "b1k06",
+    "vor": "Chor (in welchen",
+    "zeilen": [
+     "»Schilt deinen kleinen Jungen aus,|Und schlag' ihn, wenn er niest;|Er macht es gar so bunt und kraus,|Nur weil es uns verdrießt.«"
+    ]
+   },
+   {
+    "kapitel": "b1k06",
+    "vor": "Chor. »Wau!",
+    "zeilen": [
+     "»Ich schelte meinen kleinen Wicht,|Und schlag' ihn, wenn er niest;|Ich weiß, wie gern er Pfeffer riecht,|Wenn's ihm gefällig ist.«"
+    ]
+   },
+   {
+    "kapitel": "b1k10",
+    "nach": "»Wie die Geschöpfe alle einen kommandieren",
+    "zeilen": [
+     "»Preisend mit viel schönen Kniffen seiner Scheren Wert und Zahl,|Stand der Hummer vor dem Spiegel in der schönen roten Schal'!|»Herrlich,« sprach der Fürst der Krebse, »steht mir dieser lange Bart!«|Rückt die Füße mit der Nase auswärts, als er dieses sagt.«"
+    ]
+   }
+  ]
+ }
+}

@@ -6,7 +6,7 @@
    Level-IDs sind über alle Bücher eindeutig (20.000 Meilen: kNN_lMM, weitere Bücher mit eigenem Präfix). */
 (function () {
   'use strict';
-  const buecher = {}, pakete = {}, verzeichnis = [], kapitelDaten = {}, ladend = {}, originalDaten = {};
+  const buecher = {}, pakete = {}, verzeichnis = [], kapitelDaten = {}, ladend = {}, originalDaten = {}, leseDaten = {};
   let aktivId = null;
 
   // Bildgröße: „klein“ (540×960, Handy, ca. ein Drittel des Platzes) oder „gross“ (756×1344, Tablet).
@@ -55,6 +55,10 @@
           werk.original = b.original.filter(k => k.id.startsWith(w.original));
           const teile = new Set(werk.original.flatMap(k => k.teile)); werk.originalAudio = nur(b.originalAudio || {}, k => teile.has(k));
         }
+        if (b.lesen) { // Buch zum Lesen: Kapitel dieses Werks und seine Dateien (PDF, ePub)
+          const kap = w.original ? b.lesen.kapitel.filter(k => k.id.startsWith(w.original)) : b.lesen.kapitel;
+          werk.lesen = Object.assign({ kapitel: kap }, (b.lesen.dateien || {})[w.id]);
+        }
         if (b.register) { // Einträge dieses Werks und der Werke davor (Teil II kennt die Figuren aus Teil I)
           const bisher = new Set(b.levels.filter(l => l.kapitel <= bis && (w.fortsetzung || l.kapitel >= von)).map(l => l.id));
           const teile = (b.original || []).map(k => k.id), letztes = teile.findLastIndex(k => k.startsWith(w.original || ''));
@@ -76,6 +80,15 @@
       const p = (buecher[id] && buecher[id].paket) || id, k = p + ':' + kapId;
       if (!originalDaten[k]) await skript(`buecher/${p}/original/${kapId}.js`);
       return originalDaten[k];
+    },
+    // aus buecher/<id>/lesen/bXkNN.js (ganzer Buchtext zum Lesen, js/lesen.js)
+    lesetext(id, kap) {
+      for (const a of kap.abs) if (a[0] === 'b' && Array.isArray(a)) a[1] = bilderAnpassen({ bild: a[1] }, pakete[id]).bild;
+      leseDaten[id + ':' + kap.id] = kap; },
+    async ladeLesetext(id, kapId) {
+      const p = (buecher[id] && buecher[id].paket) || id, k = p + ':' + kapId;
+      if (!leseDaten[k]) await skript(`buecher/${p}/lesen/${kapId}.js`);
+      return leseDaten[k];
     },
     kapitel(id, n, levels) { for (const l of levels) kapitelDaten[l.id] = bilderAnpassen(l, pakete[id]); ladend[id + ':' + n] = Promise.resolve(); },
 

@@ -666,3 +666,25 @@ button.link.melden { display: block; margin: 14px 0 0; font-size: 13px; color: i
 .karton.register { max-height: 82vh; overflow-y: auto; text-align: left; }
 .karton.register h3 { margin: 12px 0 4px; }
 .reg-eintrag { margin: 6px 0; } .reg-eintrag p { margin: 2px 0 0; font-size: 14px; line-height: 1.35; }
+
+/* ---------- Das ganze Buch lesen (js/lesen.js) ---------- */
+.leser { background: var(--flaeche); color: var(--schrift); }
+.ls-leiste { flex: none; display: flex; align-items: center; gap: 6px; padding: 6px 10px; border-bottom: 1px solid var(--rand-hell); }
+.ls-leiste button { padding: 4px 10px; font-size: 1.1rem; }
+.ls-stand { flex: 1; text-align: center; color: var(--schrift-hell); font-variant-numeric: tabular-nums; }
+.ls-seite { flex: 1; min-height: 0; overflow-y: auto; padding: 20px 22px 40px; line-height: 1.55; outline: none; user-select: text; -webkit-user-select: text; hyphens: auto; -webkit-hyphens: auto; overflow-wrap: break-word; }
+.ls-seite h2 { font-size: 1.4em; line-height: 1.25; text-align: center; margin: .6em 0 1.2em; hyphens: manual; -webkit-hyphens: manual; }
+.ls-seite h3 { font-size: 1.1em; text-align: center; margin: 1.6em 0 .8em; }
+.ls-seite p { margin: 0; text-indent: 1.3em; }
+.ls-seite p.ls-erster, .ls-seite .ls-hinweis, .ls-seite blockquote p { text-indent: 0; }
+.ls-seite p.ls-teil { text-indent: 0; text-align: center; font-style: italic; color: var(--schrift-hell); margin-top: .6em; }
+.ls-seite .ls-vers { text-indent: 0; margin: .9em 0 .9em 1.3em; hyphens: manual; -webkit-hyphens: manual; }
+.ls-seite .ls-hinweis { font-size: .85em; color: var(--schrift-hell); margin: .8em 0; }
+.ls-seite blockquote { margin: 1em 1.3em 1.6em; font-style: italic; } .ls-seite blockquote footer { text-align: right; font-style: normal; font-size: .9em; }
+.ls-trenner { text-align: center; text-indent: 0 !important; margin: 1em 0 !important; color: var(--gold-schrift); }
+.ls-bild { display: block; height: min(78vh, 160vw); max-width: 100%; aspect-ratio: 9 / 16; object-fit: contain; margin: 1.2em auto; border-radius: 4px; }
+.ls-bild[src*="/lesen/"] { height: auto; aspect-ratio: auto; background: #fff; }
+.ls-ende { display: grid; gap: 10px; margin-top: 2.4em; font-size: 1rem; }
+.ls-ende button, .ls-datei { display: flex; flex-direction: column; align-items: center; gap: 2px; }
+.ls-ende .klein, .ls-datei .klein { font-size: .85rem; opacity: .85; }
+.ls-datei { border: 2px solid var(--rand); border-radius: 6px; padding: 10px; color: var(--schrift); text-decoration: none; text-align: center; }

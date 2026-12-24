@@ -475,8 +475,8 @@
   }
 
   function codeFenster(buch, fertig) {
-    const o = $('div', { class: 'overlay', role: 'dialog', 'aria-label': 'Original-Hörbuch freischalten' });
-    o.append($('div', { class: 'karton' }, $('h2', { text: 'Original-Hörbücher freischalten' }), $('p', { class: 'hinweis-klein', text: 'Mit dem Code werden alle Original-Hörbücher freigeschaltet.' }),
+    const o = $('div', { class: 'overlay', role: 'dialog', 'aria-label': 'Originale freischalten' });
+    o.append($('div', { class: 'karton' }, $('h2', { text: 'Originale freischalten' }), $('p', { class: 'hinweis-klein', text: 'Mit dem Code werden alle Original-Hörbücher und alle Bücher zum Lesen freigeschaltet.' }),
       codeFeld(buch, () => { o.remove(); fertig(); }), $('button', { text: 'Abbrechen', onclick: () => o.remove() })));
     document.getElementById('spiel').append(o); o.querySelector('input').focus();
   }

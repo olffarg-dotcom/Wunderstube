@@ -1,0 +1,424 @@
+[
+{
+"id": "b1k01",
+"band": 1,
+"nr": 1,
+"titel": "Am Nordpol",
+"teil": "Erstes Buch",
+"zeichen": 23166
+},
+{
+"id": "b1k02",
+"band": 1,
+"nr": 2,
+"titel": "Das Geheimnis des Pols",
+"zeichen": 23263
+},
+{
+"id": "b1k03",
+"band": 1,
+"nr": 3,
+"titel": "Die Bewohner des Mars",
+"zeichen": 16020
+},
+{
+"id": "b1k04",
+"band": 1,
+"nr": 4,
+"titel": "Der Sturz des Ballons",
+"zeichen": 9895
+},
+{
+"id": "b1k05",
+"band": 1,
+"nr": 5,
+"titel": "Auf der künstlichen Insel",
+"zeichen": 20114
+},
+{
+"id": "b1k06",
+"band": 1,
+"nr": 6,
+"titel": "In der Pflege der Fee",
+"zeichen": 18390
+},
+{
+"id": "b1k07",
+"band": 1,
+"nr": 7,
+"titel": "Neue Rätsel",
+"zeichen": 18283
+},
+{
+"id": "b1k08",
+"band": 1,
+"nr": 8,
+"titel": "Die Herren des Weltraums",
+"zeichen": 20983
+},
+{
+"id": "b1k09",
+"band": 1,
+"nr": 9,
+"titel": "Die Gäste der Marsbewohner",
+"zeichen": 21475
+},
+{
+"id": "b1k10",
+"band": 1,
+"nr": 10,
+"titel": "La und Saltner",
+"zeichen": 25253
+},
+{
+"id": "b1k11",
+"band": 1,
+"nr": 11,
+"titel": "Martier und Menschen",
+"zeichen": 24178
+},
+{
+"id": "b1k12",
+"band": 1,
+"nr": 12,
+"titel": "Die Raumschiffer",
+"zeichen": 30287
+},
+{
+"id": "b1k13",
+"band": 1,
+"nr": 13,
+"titel": "Das Abenteuer am Südpol",
+"zeichen": 19083
+},
+{
+"id": "b1k14",
+"band": 1,
+"nr": 14,
+"titel": "Zwischen Erde und Mars",
+"zeichen": 19013
+},
+{
+"id": "b1k15",
+"band": 1,
+"nr": 15,
+"titel": "6356 Kilometer über dem Nordpol",
+"zeichen": 24292
+},
+{
+"id": "b1k16",
+"band": 1,
+"nr": 16,
+"titel": "Die Auslicht nach der Heimat",
+"zeichen": 24432
+},
+{
+"id": "b1k17",
+"band": 1,
+"nr": 17,
+"titel": "Pläne und Sorgen",
+"zeichen": 30167
+},
+{
+"id": "b1k18",
+"band": 1,
+"nr": 18,
+"titel": "Die Botschaft der Marsstaaten",
+"zeichen": 16706
+},
+{
+"id": "b1k19",
+"band": 1,
+"nr": 19,
+"titel": "Die Freiheit des Willens",
+"zeichen": 19919
+},
+{
+"id": "b1k20",
+"band": 1,
+"nr": 20,
+"titel": "Das neue Luftschiff",
+"zeichen": 21574
+},
+{
+"id": "b1k21",
+"band": 1,
+"nr": 21,
+"titel": "Der Sohn des Martiers",
+"zeichen": 26197
+},
+{
+"id": "b1k22",
+"band": 1,
+"nr": 22,
+"titel": "Schnelle Fahrt",
+"zeichen": 18224
+},
+{
+"id": "b1k23",
+"band": 1,
+"nr": 23,
+"titel": "Ismas Entschluß",
+"zeichen": 27722
+},
+{
+"id": "b1k24",
+"band": 1,
+"nr": 24,
+"titel": "Die Lichtdepelche",
+"zeichen": 17275
+},
+{
+"id": "b1k25",
+"band": 1,
+"nr": 25,
+"titel": "Engländer und Martier",
+"zeichen": 20160
+},
+{
+"id": "b1k26",
+"band": 1,
+"nr": 26,
+"titel": "Der Kampf mit dem Luftschiff",
+"zeichen": 26591
+},
+{
+"id": "b1k27",
+"band": 1,
+"nr": 27,
+"titel": "Auf dem Mars",
+"teil": "Zweites Buch",
+"zeichen": 27585
+},
+{
+"id": "b1k28",
+"band": 1,
+"nr": 28,
+"titel": "Sehenswürdigkeiten des Mars",
+"zeichen": 18803
+},
+{
+"id": "b1k29",
+"band": 1,
+"nr": 29,
+"titel": "Das heimliche Frühstück",
+"zeichen": 23546
+},
+{
+"id": "b1k30",
+"band": 1,
+"nr": 30,
+"titel": "Das Erdmuseum",
+"zeichen": 20779
+},
+{
+"id": "b1k31",
+"band": 1,
+"nr": 31,
+"titel": "Mars-Politiker",
+"zeichen": 22588
+},
+{
+"id": "b1k32",
+"band": 1,
+"nr": 32,
+"titel": "Ideale",
+"zeichen": 19039
+},
+{
+"id": "b1k33",
+"band": 1,
+"nr": 33,
+"titel": "Fünfhundert Milliarden Steuern",
+"zeichen": 20474
+},
+{
+"id": "b1k34",
+"band": 1,
+"nr": 34,
+"titel": "Das Retrospektiv",
+"zeichen": 27146
+},
+{
+"id": "b1k35",
+"band": 1,
+"nr": 35,
+"titel": "Die Rente des Mars",
+"zeichen": 20525
+},
+{
+"id": "b1k36",
+"band": 1,
+"nr": 36,
+"titel": "Saltners Reise",
+"zeichen": 18683
+},
+{
+"id": "b1k37",
+"band": 1,
+"nr": 37,
+"titel": "Die Wüste Gol",
+"zeichen": 18602
+},
+{
+"id": "b1k38",
+"band": 1,
+"nr": 38,
+"titel": "Gefährlicher Ruheplatz",
+"zeichen": 17726
+},
+{
+"id": "b1k39",
+"band": 1,
+"nr": 39,
+"titel": "Die Martier sind auf der Erde!",
+"zeichen": 18731
+},
+{
+"id": "b1k40",
+"band": 1,
+"nr": 40,
+"titel": "Ismas Leiden",
+"zeichen": 19090
+},
+{
+"id": "b1k41",
+"band": 1,
+"nr": 41,
+"titel": "Die Schlacht bei Portsmouth",
+"zeichen": 22011
+},
+{
+"id": "b1k42",
+"band": 1,
+"nr": 42,
+"titel": "Das Protektorat über die Erde",
+"zeichen": 18111
+},
+{
+"id": "b1k43",
+"band": 1,
+"nr": 43,
+"titel": "Die Besiegten",
+"zeichen": 15504
+},
+{
+"id": "b1k44",
+"band": 1,
+"nr": 44,
+"titel": "Torms Flucht",
+"zeichen": 25676
+},
+{
+"id": "b1k45",
+"band": 1,
+"nr": 45,
+"titel": "Das Unglück des Vaterlands",
+"zeichen": 20295
+},
+{
+"id": "b1k46",
+"band": 1,
+"nr": 46,
+"titel": "Der Kultor der Deutschen",
+"zeichen": 28840
+},
+{
+"id": "b1k47",
+"band": 1,
+"nr": 47,
+"titel": "Isma",
+"zeichen": 20547
+},
+{
+"id": "b1k48",
+"band": 1,
+"nr": 48,
+"titel": "Der Justruktor von Bozen",
+"zeichen": 27601
+},
+{
+"id": "b1k49",
+"band": 1,
+"nr": 49,
+"titel": "Die Flucht in die Berge",
+"zeichen": 20807
+},
+{
+"id": "b1k50",
+"band": 1,
+"nr": 50,
+"titel": "Die Luft-Yacht",
+"zeichen": 15494
+},
+{
+"id": "b1k51",
+"band": 1,
+"nr": 51,
+"titel": "Martierinnen in Berlin",
+"zeichen": 26554
+},
+{
+"id": "b1k52",
+"band": 1,
+"nr": 52,
+"titel": "Im Erdgewitter",
+"zeichen": 17393
+},
+{
+"id": "b1k53",
+"band": 1,
+"nr": 53,
+"titel": "Schwankungen",
+"zeichen": 17105
+},
+{
+"id": "b1k54",
+"band": 1,
+"nr": 54,
+"titel": "Auf der Sternwarte",
+"zeichen": 19202
+},
+{
+"id": "b1k55",
+"band": 1,
+"nr": 55,
+"titel": "In höchster Not",
+"zeichen": 21017
+},
+{
+"id": "b1k56",
+"band": 1,
+"nr": 56,
+"titel": "Selbsthilfe",
+"zeichen": 18285
+},
+{
+"id": "b1k57",
+"band": 1,
+"nr": 57,
+"titel": "Das Spiel verloren",
+"zeichen": 26935
+},
+{
+"id": "b1k58",
+"band": 1,
+"nr": 58,
+"titel": "Lösung",
+"zeichen": 22757
+},
+{
+"id": "b1k59",
+"band": 1,
+"nr": 59,
+"titel": "Die Befreiung der Erde",
+"zeichen": 30229
+},
+{
+"id": "b1k60",
+"band": 1,
+"nr": 60,
+"titel": "Weltfrieden",
+"zeichen": 29741
+}
+]

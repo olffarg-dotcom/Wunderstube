@@ -621,6 +621,9 @@
     const zurueck = () => start();
     const original = w.original ? $('button', { class: origFrei ? '' : 'gesperrt bs-breit', onclick: () => (!origFrei ? Hoerbuch.codeFenster(w, () => buchseite(id)) : hOrig ? hoeren({ art: 'original', id, w, p: hOrig }) : Hoerbuch.auswahl('original')) },
       $('span', { text: (origFrei ? '' : '🔒 ') + 'Originalhörbuch' }), $('span', { class: 'klein', text: !origFrei ? 'nach dem Durchspielen · oder Code eingeben' : hOrig ? `zuletzt: ${hOrig.label || ''}` : 'der ganze Buchtext' })) : null;
+    const lp = w.lesen && Lesen.gemerkt(id);
+    const ganzesBuch = w.lesen ? $('button', { class: 'bs-breit' + (origFrei ? '' : ' gesperrt'), onclick: () => (origFrei ? Lesen.oeffnen(w, () => buchseite(id)) : Hoerbuch.codeFenster(w, () => buchseite(id))) },
+      $('span', { text: (origFrei ? '📖 ' : '🔒 ') + 'Das ganze Buch lesen' }), $('span', { class: 'klein', text: !origFrei ? 'nach dem Durchspielen · oder Code eingeben' : lp ? `zuletzt: ${lp.label || ''}` : 'der vollständige Text mit Bildern' })) : null;
     Spiel.zeige($('div', { class: 'schirm uebersicht buchseite' },
       $('div', { class: 'kopfzeile' },
         $('button', { 'aria-label': 'Zur Bibliothek', text: '←', onclick: zurueck }),
@@ -640,12 +643,14 @@
           $('span', { text: '📜 Kapitel' }), $('span', { class: 'klein', text: fertig ? 'durchgespielt ✓' : `${p} % · ${geloest} von ${anzahl} Abschnitten` })),
         $('button', { class: origFrei && w.original ? '' : 'bs-breit', disabled: !geloest, onclick: () => (hSpiel ? hoeren({ art: 'spiel', id, w, p: hSpiel }) : Hoerbuch.auswahl('spiel')) },
           $('span', { text: '🎧 Hörbuch' }), $('span', { class: 'klein', text: !geloest ? 'erst einen Abschnitt lesen' : hSpiel ? `zuletzt: ${hSpiel.label || ''}` : 'so weit gespielt' })),
-        origFrei ? original : null),
+        origFrei ? original : null, origFrei ? ganzesBuch : null),
       // Alles andere eingeklappt, damit Lesen, Kapitel und Hörbuch auffallen (Florian 23.12.2026)
       $('details', { class: 'bs-mehr', open: mehrOffen ? '' : null, ontoggle: e => { mehrOffen = e.target.open; } },
         $('summary', { text: 'Mehr' }),
         $('div', { class: 'bs-knoepfe' },
-          origFrei ? null : original,
+          origFrei ? null : original, origFrei ? null : ganzesBuch,
+          origFrei && w.lesen && (w.lesen.pdf || w.lesen.epub) ? $('button', { class: 'bs-breit', onclick: () => Lesen.herunterladen(w) },
+            $('span', { text: '⤓ Buch herunterladen' }), $('span', { class: 'klein', text: 'als PDF oder ePub' })) : null,
           (w.register || []).length ? $('button', { class: 'bs-breit', onclick: () => register(id) },
             $('span', { text: '👥 Personen & Orte' }), $('span', { class: 'klein', text: 'wer war das noch?' })) : null,
           (window.AUTOREN || {})[w.autorId] ? $('button', { class: 'bs-breit', onclick: () => autor(w.autorId) },
