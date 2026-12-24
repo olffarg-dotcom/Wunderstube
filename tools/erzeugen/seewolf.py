@@ -7,12 +7,12 @@ T[1, 1] = [('brett', '† Der Frosch gehört zum Schiff mit Motor. Wer klein ist
 T[1, 2] = [('leiste', '† Erst hört man das andere Schiff, dann sieht man es.')]
 T[1, 3] = [('fragen', 'Was geschieht im Nebel?', ['† Er versucht es ja.', '† Aus seinem Mund kommt Rauch.', '† Es war nur ein kurzer Blick.'])]
 T[1, 4] = [('such', 'Humphrey sieht komisch aus! Finde fünf Dinge.', ['Winzige Mütze', 'Gestreifte Jacke', 'Kurzes Hosenbein', 'Schwere Seestiefel', 'Becher Kaffee'], '† Fang oben beim Kopf an und geh nach unten. Den Becher hält er in der Hand.')]
-T[1, 5] = [('fragen', 'Was erlebt Humphrey an Deck?', ['† Land ist nicht mehr da.', '† Er denkt an ein starkes Tier.', '† Der Mann auf der Luke hatte eine wichtige Aufgabe.'])]
+T[1, 5] = [('fragen', 'Was erlebt Humphrey an Deck?', ['† Er warnt die Schiffe vor den Felsen.', '† Er denkt an ein starkes Tier.', '† Der Mann auf der Luke hatte eine wichtige Aufgabe.'])]
 # ---------------------------------------------------------------- 2 Hump, der Kajütsjunge
 T[2, 1] = [('fragen', 'Was will Wolf Larsen von Humphrey?', ['† Er hat es nicht selbst verdient.', '† Sie sind ganz weich.', '† Er soll die Stelle von Leach bekommen.'])]
 T[2, 2] = [('leiste', '† Gelacht wird erst, als Larsen von Seeschlangen erzählt.')]
 T[2, 3] = [('kurs', 'Bring den Tee über das schwankende Deck in die Kajüte. Weiche den Wellen aus.', [(1, 0), (3, 1), (5, 3), (6, 5), (4, 7), (2, 9)], [('R', 'Riesenwelle', [(3, 3), (3, 4), (4, 4)]), ('N', 'Nasses Deck†', [(2, 6), (1, 6), (2, 7)])], '† Geh rechts an der großen Welle vorbei und dann schräg nach links unten.')]
-T[2, 4] = [('fragen', 'Was ist mit dem Geld passiert?', ['† Die Zahl steht in der Geschichte. Sie ist wichtig für später.', '† In seiner Küche war es warm und trocken.', '† Er findet, das sei nicht seine Sache.'])]
+T[2, 4] = [('fragen', 'Was ist mit dem Geld passiert?', ['† Die Zahl steht in der Geschichte. Sie ist wichtig für später.', '† Auf seiner Küche hingen die nassen Kleider.', '† Er findet, das sei nicht seine Sache.'])]
 T[2, 5] = [('such', 'Sieh dich in der Kajüte des Kapitäns um. Finde fünf Dinge.', ['Volles Bücherregal', 'Buch im Bett', 'Blatt mit Figuren', 'Bleistift', 'Sternkarte†'], '† Drei Dinge haben mit dem Bett zu tun. Das Regal hängt daneben an der Wand.'),
   ('brett', '† Larsen denkt an Hefe und ans Fressen. Humphrey denkt an etwas, das bleibt.')]
 # ---------------------------------------------------------------- 3 Macht ist Recht
@@ -31,7 +31,7 @@ T[4, 4] = [('fragen', 'Warum ist der Koch so bitter?', ['† Er war hungrig, und
 # ---------------------------------------------------------------- 5 Die Nacht im Vorschiff
 T[5, 1] = [('fragen', 'Was erzählt Johansen?', ['† Dort ging er mit achtzehn Jahren fort.', '† Er muss lange nachrechnen.', '† Seine Mutter soll nicht mehr arbeiten müssen.'])]
 T[5, 2] = [('leiste', '† Erst die Hand, dann das Gesicht. Dann weiß er, wer es ist.')]
-T[5, 3] = [('brett', '† Wer nur so tut, ist aufgeregt. Das merkt man am Herzen.'),
+T[5, 3] = [('brett', '† Wer wirklich schläft, kann nicht heimlich zuschauen.'),
   ('folge', 'Zähle den Puls mit. Merke dir, wie das Herz schlägt.', 'Schläge', ['Langsam', 'Langsam', 'Schnell', 'Langsam', 'Stark'], '† Sprich leise mit: langsam, langsam, schnell, langsam, stark.')]
 T[5, 4] = [('fragen', 'Was ändert sich für Humphrey?', ['† Johansen ist nicht mehr da.', '† Er ist eine Landratte.', '† Das klingt viel vornehmer.'])]
 T[5, 5] = [('kurs', 'Rudere mit Harrison und Kelly vom Schiff um das Vorgebirge herum in Richtung Dorf.', [(6, 0), (4, 1), (4, 3), (1, 4), (1, 6), (3, 9)], [('B', 'Brandung am Strand', [(5, 4), (5, 5), (4, 5)]), ('F', 'Felsen†', [(3, 7), (4, 7), (4, 8)])], '† Halte dich weit links, sonst kommst du in die Brandung.')]
@@ -66,7 +66,7 @@ T[10, 1] = [('kurs', 'Umsegle die Insel und such nach Menschen.', [(1, 8), (0, 5
 T[10, 2] = [('leiste', '† Ohne Wände braucht man kein Dach. Der erste Versuch ging schief.')]
 T[10, 3] = [('such', 'Sieh dich in der Hütte um. Finde fünf Dinge.', ['Fettlampe', 'Räucherfleisch', 'Dosentöpfe', 'Moosbett', 'Moos in den Ritzen'], '† Moos kommt zweimal vor: einmal zum Schlafen und einmal in der Wand.')]
 T[10, 4] = [('fragen', 'Was findet Humphrey am Strand?', ['† Darum kann sie nicht segeln.', '† Alle Boote sind fort.', '† Der Mann vor ihm hat keine Waffe.'])]
-T[10, 5] = [('brett', '† Was man nicht sieht, muss man ertasten. Seine Ohren sind sehr gut.'),
+T[10, 5] = [('brett', '† Was man nicht sieht, muss man ertasten. Schnell und stark ist er immer noch.'),
   ('leiste', '† Während Larsen die Kiste holt, ist der Weg frei.')]
 # ---------------------------------------------------------------- 11 Mit eigenen Händen
 T[11, 1] = [('leiste', '† Solange die Stangen liegen, kommt man an alles gut heran. Aufgerichtet wird zuletzt.')]

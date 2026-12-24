@@ -6,7 +6,7 @@
  "titel": "Blindekuh",
  "buch": "Der Seewolf (Jack London)",
  "bild": "buecher/seewolf/bilder/sw11_02_blindekuh.webp",
- "szene": "„Er kommt“, flüstert Maud. Wolf Larsen steigt langsam über das Deck auf uns zu. „Schuhe aus!“, wispere ich. „Er will nur hören, ob wir uns ärgern.“ Barfuß schleichen wir zur Seite. „Guten Morgen“, sagt er laut in die leere Luft. Dann lauscht er. Kein Mucks! Kommt er nach links, huschen wir nach rechts. „Ich weiß, dass Sie da sind“, ruft er. Hand in Hand schleichen wir im Kreis um ihn herum, ganz leise, bis zur Leiter am Bug. Dort klettern wir hinunter und laufen zum Boot. Wir müssen die Masten suchen!",
+ "szene": "„Er kommt“, flüstert Maud. Wolf Larsen steigt langsam über das Deck auf uns zu. „Schuhe aus!“, wispere ich. „Er will nur hören, ob wir uns ärgern.“ Barfuß schleichen wir zur Seite. „Guten Morgen“, sagt er laut in die leere Luft. Dann lauscht er. Kein Mucks! Kommt er nach links, huschen wir nach rechts. „Ich weiß, dass Sie da sind“, ruft er. Hand in Hand huschen wir über das Deck, ganz leise, immer um ihn herum. Endlich hat er genug und geht in die Kajüte. Wir ziehen die Schuhe wieder an und klettern in unser Boot. Wir müssen die Masten suchen!",
  "sternzeit": null,
  "schritte": [
   {
@@ -38,7 +38,7 @@
     {
      "x": 0,
      "y": 7,
-     "name": "Leiter am Bug"
+     "name": "Leiter am Bug†"
     },
     {
      "x": 3,

@@ -6,7 +6,7 @@
  "titel": "Der blinde Kapitän",
  "buch": "Der Seewolf (Jack London)",
  "bild": "buecher/seewolf/bilder/sw10_05_der-blinde-kapitaen.webp",
- "szene": "Eine Woche lang wagen wir uns nicht auf die Ghost. „Vielleicht ist er krank“, sagt Maud. „Bitte sieh nach ihm.“ Ich ziehe die Schuhe aus und schleiche an Bord. Unter der Kajüte liegt die Vorratskammer. Ich hole Marmelade. Da kommt Wolf Larsen! Ich ducke mich hinter den Tisch. Er greift nach der Türklinke und fasst daneben. Er stolpert über die offene Luke. Dann schlägt er die Klappe zu und schiebt eine Kiste darauf. Er glaubt, ich bin noch da unten! Dabei stehe ich drei Schritte vor ihm. Er sieht mich nicht. Er ist blind!",
+ "szene": "Einmal habe ich auf Mauds Bitte schon nach Wolf Larsen gesehen. Nun steigt kein Rauch mehr aus der Schiffsküche. Diesmal gehe ich von selbst. Ich ziehe die Schuhe aus und schleiche an Bord. Unter der Kajüte liegt die Vorratskammer. Ich hole Marmelade. Da kommt Wolf Larsen! Ich ducke mich hinter den Tisch. Er stolpert in die offene Luke und fängt sich gerade noch. Sofort schlägt er die Klappe zu. Er glaubt, ich bin noch da unten! Er will eine schwere Kiste holen, greift nach der Türklinke und fasst daneben. Dabei stehe ich vor ihm. Er sieht mich nicht. Er ist blind!",
  "sternzeit": null,
  "schritte": [
   {
@@ -33,7 +33,7 @@
      ]
     },
     {
-     "text": "Stolpert über die offene Luke",
+     "text": "Stolpert in die offene Luke",
      "passt": [
       {
        "tafel": "t1",
@@ -51,7 +51,7 @@
      ]
     },
     {
-     "text": "Hört jedes Geräusch",
+     "text": "Fängt sich beim Sturz",
      "passt": [
       {
        "tafel": "t2",
@@ -69,7 +69,7 @@
      ]
     },
     {
-     "text": "Schiebt eine schwere Kiste",
+     "text": "Holt eine schwere Kiste",
      "passt": [
       {
        "tafel": "t2",
@@ -81,7 +81,7 @@
    "minZuege": 6,
    "zuglimitPuffer": 2,
    "tipps": [
-    "† Was man nicht sieht, muss man ertasten. Seine Ohren sind sehr gut."
+    "† Was man nicht sieht, muss man ertasten. Schnell und stark ist er immer noch."
    ],
    "notiz": "»Gott, Gott!«, stöhnt Larsen, als er sich allein glaubt. Humphrey hat noch nie so viel Verzweiflung gesehen. Er schreibt trotzdem auf, wie seine Rettung ausging: Er kam, »um barfuß Bericht zu erstatten«."
   },
@@ -153,7 +153,7 @@
    ]
   }
  ],
- "aufloesung": "Auf Zehenspitzen schlich ich an ihm vorbei nach oben. Meine Schuhe fand er zuerst, aber die Marmelade holte ich mir wieder! Barfuß lief ich zu Maud. „Er ist blind“, sagte ich. Sie war nicht erleichtert. Sie war traurig. „Der arme Mensch“, sagte sie. „Ganz allein da drüben.“",
+ "aufloesung": "Auf Zehenspitzen lief ich nach oben. Meine Schuhe fand er, aber die Marmelade holte ich mir wieder! Barfuß kam ich zu Maud zurück und erzählte ihr alles. Schon Tage vorher hatte sie sich um ihn gesorgt. „Denken Sie, ein Mitmensch in seiner letzten einsamen Stunde!“, hatte sie gesagt.",
  "belohnung": {
   "ep": 340,
   "perlen": 34,

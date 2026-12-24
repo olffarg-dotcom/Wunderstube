@@ -6,7 +6,7 @@
  "titel": "Das offene Boot",
  "buch": "Der Seewolf (Jack London)",
  "bild": "buecher/seewolf/bilder/sw08_05_das-offene-boot.webp",
- "szene": "Mitten in der Nacht wache ich auf. Etwas ist falsch! Ich reiße die Tür auf. Wolf Larsen hält Maud fest. Sie wehrt sich. Ohne nachzudenken stürze ich mich auf ihn und treffe ihn mit meinem Messer an der Schulter. „Nicht, bitte!“, ruft Maud. Da taumelt er plötzlich, die Hand vor den Augen. „Hump, wo sind Sie? Ich bin ein kranker Mann“, stöhnt er. Er kann nichts mehr sehen. Ich bringe ihn in seine Koje. „Trauen Sie sich eine Reise im offenen Boot zu?“, frage ich Maud. „Sechshundert Meilen?“ „Ja“, sagt sie ruhig.",
+ "szene": "Mitten in der Nacht wache ich auf. Etwas ist falsch! Ich reiße die Tür auf. Wolf Larsen hält Maud fest. Sie wehrt sich. Ich stürze mich auf ihn, aber er schleudert mich weg. Da lässt er sie plötzlich los und taumelt, die Hand vor den Augen. Blind vor Wut treffe ich ihn mit meinem Messer an der Schulter. „Bitte nicht!“, ruft Maud und hält mich fest. „Van Weyden, wo sind Sie?“, stöhnt er. „Ich bin ein kranker Mann.“ Er kann nichts mehr sehen. Ich bringe ihn in seine Koje. „Uns bleibt nur das offene Boot“, sage ich zu Maud. „Sechshundert Meilen!“ Sofort packt sie ihre Sachen.",
  "sternzeit": null,
  "schritte": [
   {
@@ -114,7 +114,7 @@
    "tipps": [
     "† Denk an Durst, Hunger, Kälte und Wind."
    ],
-   "notiz": "»Um meinetwillen!«, fleht Maud und hält Humphrey zurück, als er noch einmal zustechen will. Später ist er ihr dafür dankbar. Beim Abschied flüstert er durch die Tür: »Leb' wohl, Lucifer!«"
+   "notiz": "»Um meinetwillen!«, fleht Maud und hält Humphrey zurück, als er noch einmal zustechen will. Da steckt er das Messer weg. Beim Abschied flüstert er durch die Tür: »Leb' wohl, Lucifer!«"
   },
   {
    "mechanik": "sortieren-c",

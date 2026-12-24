@@ -6,7 +6,7 @@
  "titel": "Der Dieb in der Küche",
  "buch": "Der Seewolf (Jack London)",
  "bild": "buecher/seewolf/bilder/sw02_04_der-dieb-in-der-kueche.webp",
- "szene": "Meine eigenen Kleider sind trocken! Der Koch hat sie über Nacht aufgehoben. Ich taste nach meiner Geldbörse. Sie ist noch da. Gestern waren 185 Dollar darin. Jetzt klimpern nur noch ein paar kleine Münzen. „Weißt du etwas davon?“, frage ich den Koch. Seine Augen werden böse. „Nennst du mich einen Dieb? Ich haue dir die Nase ein!“ Er hebt die Fäuste. Ich laufe weg, so schnell es mein Knie erlaubt. Später erzähle ich alles Wolf Larsen. Der lächelt nur. „Lernen Sie, selbst auf Ihr Geld aufzupassen!“",
+ "szene": "Seit der großen Welle heiße ich bei allen nur noch Hump. So hat mich Wolf Larsen gerufen. Aber meine eigenen Kleider sind trocken! Gestern hingen sie noch oben auf der Küche. Ich taste nach meiner Geldbörse. Sie ist noch da. 185 Dollar waren darin. Jetzt klimpern nur noch ein paar kleine Münzen. „Weißt du etwas davon?“, frage ich den Koch. Seine Augen werden böse. „Nennst du mich einen Dieb? Ich haue dir die Nase ein!“ Er hebt die Fäuste. Ich laufe weg, so schnell es mein Knie erlaubt. Später erzähle ich alles Wolf Larsen. Der lächelt nur. „Lernen Sie, selbst auf Ihr Geld aufzupassen!“",
  "sternzeit": null,
  "schritte": [
   {
@@ -33,21 +33,21 @@
   {
    "mechanik": "auswahl",
    "aufgabe": "Was ist mit dem Geld passiert?",
-   "frage": "Wer hatte die Kleider über Nacht?",
+   "frage": "Wen fragt Humphrey nach dem Geld?",
    "optionen": [
     {
-     "text": "der Koch",
+     "text": "den Koch",
      "richtig": true
     },
     {
      "text": "Johnson"
     },
     {
-     "text": "Wolf Larsen"
+     "text": "Leach"
     }
    ],
    "tipps": [
-    "† In seiner Küche war es warm und trocken."
+    "† Auf seiner Küche hingen die nassen Kleider."
    ]
   },
   {

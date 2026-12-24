@@ -6,7 +6,7 @@
  "titel": "Wer schläft wirklich?",
  "buch": "Der Seewolf (Jack London)",
  "bild": "buecher/seewolf/bilder/sw05_03_wer-schlaeft-wirklich.webp",
- "szene": "Unten im Vorschiff ist es eng und stickig. In den Kojen liegen die Matrosen. Wolf Larsen nimmt die Lampe und fühlt jedem den Puls. Wer ruhig atmet und wessen Herz langsam schlägt, der schläft wirklich. Louis murmelt im Traum von Lampen und Geld. Der Seemann Oofty-Oofty atmet sanft und wacht gleich auf, als man ihn berührt. In der nächsten Reihe liegt oben Leach. Seine Augen sind fest zugekniffen, und das Herz rast. Unter ihm liegt Johnson, steif wie ein Brett. Da schlägt jemand die Lampe weg. Alles ist finster!",
+ "szene": "Unten im Vorschiff ist es eng und stickig. In den Kojen liegen die Matrosen. Wolf Larsen nimmt die Lampe und fühlt jedem den Puls. Wer ruhig atmet und wessen Herz langsam schlägt, der schläft wirklich. Louis murmelt im Traum von Lampen und Geld. Der Seemann Oofty-Oofty atmet sanft und wacht gleich auf, als man ihn berührt. In den nächsten Kojen liegt oben Leach und unten Johnson. Wolf Larsen beugt sich zu Johnson hinunter. Da hebt Leach heimlich den Kopf und späht über den Rand. Schon fliegt mir die Lampe aus der Hand. Alles ist finster!",
  "sternzeit": null,
  "schritte": [
   {
@@ -51,7 +51,7 @@
      ]
     },
     {
-     "text": "Kneift die Augen fest zu",
+     "text": "Hebt heimlich den Kopf",
      "passt": [
       {
        "tafel": "t2",
@@ -60,7 +60,7 @@
      ]
     },
     {
-     "text": "Das Herz rast",
+     "text": "Späht über den Rand",
      "passt": [
       {
        "tafel": "t2",
@@ -69,7 +69,7 @@
      ]
     },
     {
-     "text": "Liegt steif wie ein Brett",
+     "text": "Schlägt die Lampe weg",
      "passt": [
       {
        "tafel": "t2",
@@ -81,7 +81,7 @@
    "minZuege": 6,
    "zuglimitPuffer": 2,
    "tipps": [
-    "† Wer nur so tut, ist aufgeregt. Das merkt man am Herzen."
+    "† Wer wirklich schläft, kann nicht heimlich zuschauen."
    ],
    "notiz": "»Von heute an wird dieses Schiff ein Zuchthaus sein«, sagt einer der Matrosen. Leach ist wütend, dass ihm keiner geholfen hat. Aber als ein anderer Humphrey nicht hinauslassen will, befiehlt er: »Laß ihn gehen, sage ich!«"
   },
@@ -107,7 +107,7 @@
    "wort": "Schläge"
   }
  ],
- "aufloesung": "Im Dunkeln stürzten sich alle auf Wolf Larsen. Sieben oder acht Männer! Ich kroch in eine Koje und machte mich klein. Aber er war unglaublich stark. Stufe um Stufe zog er sich die Treppe hinauf, und die Männer hingen an ihm wie Kletten. Dann war er entkommen. Unten wurde es ganz still.",
+ "aufloesung": "Im Dunkeln stürzten sich alle auf Wolf Larsen. Sieben oder acht Männer! Ich kroch in eine Koje und machte mich klein. Aber er war unglaublich stark. Stufe um Stufe zog er sich die Treppe hinauf, und die Männer hingen an ihm wie Kletten. Dann war er entkommen. Unten hörte man nur noch Fluchen und Jammern.",
  "belohnung": {
   "ep": 240,
   "perlen": 24,

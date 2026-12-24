@@ -6,7 +6,7 @@
  "titel": "Ausschau vom Mast",
  "buch": "Der Seewolf (Jack London)",
  "bild": "buecher/seewolf/bilder/sw06_02_ausschau-vom-mast.webp",
- "szene": "Der Sturm ist da! Die Wellen sind hoch wie Häuser. „Klettern Sie hinauf und suchen Sie die Boote!“, brüllt Wolf Larsen. Ich klettere, höher als je zuvor. Der Mast schwingt hin und her wie ein riesiges Pendel. Unter mir verschwindet das Schiff im Schaum. Ich klammere mich fest und zittere. Dann denke ich an die Männer da draußen und schaue. Eine Stunde lang sehe ich nur Wasser. Doch da! Im Licht eines Sonnenstrahls tanzt ein kleiner schwarzer Punkt. Er verschwindet und taucht wieder auf. Ich winke mit den Armen.",
+ "szene": "Der Sturm ist da! Die Wellen sind hoch wie Häuser. „Klettern Sie hinauf und suchen Sie die Boote!“, brüllt Wolf Larsen. Ich war schon oft dort oben, aber noch nie bei so einem Sturm. Der Mast schwingt hin und her wie ein riesiges Pendel. Unter mir verschwindet das Schiff im Schaum. Ich klammere mich fest und zittere. Dann denke ich an die Männer da draußen und schaue. Eine Stunde lang sehe ich nur Wasser. Doch da! Im Licht eines Sonnenstrahls tanzt ein kleiner schwarzer Punkt. Er verschwindet und taucht wieder auf. Ich winke mit den Armen.",
  "sternzeit": null,
  "schritte": [
   {
@@ -111,7 +111,7 @@
    "notiz": "Oben im Mast »überwältigte mich das Entsetzen«, gibt Humphrey zu. »Aber der Gedanke an die Männer dort draußen rüttelte mich auf, und in der Suche nach ihnen vergaß ich mich selber.«"
   }
  ],
- "aufloesung": "Wolf Larsen verstand mein Zeichen und änderte den Kurs. Der Punkt wuchs. Es war ein Boot mit drei Männern! Einer schöpfte Wasser, einer steuerte, und alle sahen uns entgegen. „Machen Sie sich darauf gefasst, dass die Hölle losbricht“, sagte Wolf Larsen. „Aber tun Sie Ihre Arbeit!“",
+ "aufloesung": "Wolf Larsen verstand mein Zeichen und änderte den Kurs. Der Punkt wuchs. Es war ein Boot mit drei Männern! Alle drei schöpften Wasser. Immer wieder verschwanden sie hinter den Wellen. „Machen Sie sich darauf gefasst, dass die Hölle losbricht“, sagte Wolf Larsen. „Aber tun Sie Ihre Arbeit!“",
  "belohnung": {
   "ep": 200,
   "perlen": 20,

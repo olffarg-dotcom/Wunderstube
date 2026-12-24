@@ -6,29 +6,29 @@
  "titel": "Der Mann mit der Zigarre",
  "buch": "Der Seewolf (Jack London)",
  "bild": "buecher/seewolf/bilder/sw01_05_der-mann-mit-der-zigarre.webp",
- "szene": "Ich wanke an Deck. Der Nebel ist weg, die Sonne scheint. Aber wo ist das Land? Ringsum nur Meer! Ein Mann geht auf und ab und kaut an seiner Zigarre. Das muss der Kapitän sein: Wolf Larsen. Er ist nicht riesig, aber breit und schwer. In jeder Bewegung steckt Kraft, wie bei einem Löwen. Auf einer Luke liegt der Steuermann. Er ist sehr krank und stirbt, noch während ich dort stehe. Niemand betet. Wolf Larsen schimpft laut: Wie kann der Mann ihn gleich am Anfang der Reise im Stich lassen!",
+ "szene": "Ich wanke an Deck. Die Sonne scheint, der Nebel liegt nur noch in der Ferne. Im Norden ragen nackte Felsen mit einem Leuchtturm aus dem Meer. Weit weg sehe ich ein Segel. Sonst ist da nur Wasser. Ein Mann geht auf und ab und kaut an seiner Zigarre. Das muss der Kapitän sein: Wolf Larsen. Er ist nicht riesig, aber sehr breit gebaut. In jeder Bewegung steckt Kraft, wie bei einem Löwen. Auf einer Luke liegt der Steuermann. Er ist sehr krank und stirbt, noch während ich dort stehe. Niemand betet. Wolf Larsen schimpft laut: Wie kann der Mann ihn gleich am Anfang der Reise im Stich lassen!",
  "sternzeit": null,
  "schritte": [
   {
    "mechanik": "auswahl",
    "aufgabe": "Was erlebt Humphrey an Deck?",
-   "frage": "Was sieht Humphrey ringsum?",
+   "frage": "Was sieht Humphrey im Norden?",
    "optionen": [
     {
-     "text": "nur Meer",
+     "text": "Felsen mit einem Leuchtturm",
      "richtig": true
     },
     {
-     "text": "die Golden-Gate-Brücke"
+     "text": "eine große Stadt"
     },
     {
-     "text": "den Strand"
+     "text": "einen Strand mit Palmen"
     }
    ],
    "tipps": [
-    "† Land ist nicht mehr da."
+    "† Er warnt die Schiffe vor den Felsen."
    ],
-   "notiz": "Humphrey ist entsetzt. Der Tod war für ihn immer »etwas Feierliches, Würdevolles«. An Bord der Ghost ist das anders. Er merkt: Dieser Mann ist »Herr der Situation«."
+   "notiz": "Humphrey ist entsetzt. Der Tod war für ihn immer »etwas Feierliches, Würdevolles«. An Bord der Ghost ist das anders. Wolf Larsen flucht und tobt, aber den toten Steuermann stört das nicht. Es sieht aus, als würde er spöttisch grinsen: »Er war Herr der Situation.«"
   },
   {
    "mechanik": "auswahl",
