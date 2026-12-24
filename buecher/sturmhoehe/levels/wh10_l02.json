@@ -6,7 +6,7 @@
  "titel": "Niemand hilft",
  "buch": "Sturmhöhe (Emily Brontë)",
  "bild": "buecher/sturmhoehe/bilder/wh10_02_niemand-hilft.webp",
- "szene": "Was jetzt kommt, weiß ich von Zillah. Cathy lief gleich nach oben zu Linton. Am Morgen kam sie mit zitternder Stimme herunter. „Mein Vetter ist sehr krank. Holt bitte den Doktor!“ „Für den gebe ich keinen Pfennig aus“, sagte Heathcliff. Hareton sagte, er wisse nicht, was er tun soll. Zillah durfte nicht helfen. Nacht für Nacht saß Cathy allein an seinem Bett. Einmal sah Zillah sie weinend auf der Treppe. Sie machte ihre Tür schnell wieder zu, um nicht mitzuweinen. Eines Nachts sagte Cathy: „Holt euren Herrn. Linton stirbt.“",
+ "szene": "Was jetzt kommt, weiß ich von Zillah. Cathy lief gleich nach oben zu Linton. Am Morgen kam sie mit zitternder Stimme herunter. „Mein Vetter ist sehr krank. Holt bitte den Doktor!“ „Für den gebe ich keinen Pfennig aus“, sagte Heathcliff. „Ich weiß nicht, was ich tun soll“, sagte Cathy. „Wenn mir niemand hilft, stirbt er!“ Zillah durfte nicht helfen. Nacht für Nacht saß Cathy allein an seinem Bett. Einmal sah Zillah sie weinend auf der Treppe. Sie machte ihre Tür schnell wieder zu. Sie hatte Angst um ihre Stelle. Eines Nachts sagte Cathy: „Holt euren Herrn. Linton stirbt.“",
  "sternzeit": null,
  "schritte": [
   {
@@ -71,7 +71,7 @@
    ]
   }
  ],
- "aufloesung": "Linton starb. „Wie fühlst du dich, Cathy?“, fragte Heathcliff. „Er ist in Sicherheit, und ich bin frei“, sagte sie. „Ich sollte froh sein. Aber ihr habt mich so lange allein gelassen, dass ich mich selbst wie tot fühle.“ Hareton stand in der Ecke. Er schaute mehr auf sie als auf Linton. Er sah aus, als ob er sich schämte.",
+ "aufloesung": "Linton starb. „Wie fühlst du dich, Cathy?“, fragte Heathcliff. „Er ist in Sicherheit, und ich bin frei“, sagte sie. „Ich sollte froh sein. Aber ihr habt mich so lange allein gelassen, dass ich mich selbst wie tot fühle.“ Hareton und Josef kamen herein. Hareton war unruhig. Er schaute mehr auf Cathy als auf Linton.",
  "belohnung": {
   "ep": 280,
   "perlen": 28,

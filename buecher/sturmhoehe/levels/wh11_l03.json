@@ -6,7 +6,7 @@
  "titel": "Josefs Johannisbeeren",
  "buch": "Sturmhöhe (Emily Brontë)",
  "bild": "buecher/sturmhoehe/bilder/wh11_03_josefs-johannisbeeren.webp",
- "szene": "Am nächsten Morgen schaue ich in den Garten und schlage die Hände zusammen. Cathy hat Hareton überredet, die Beerensträucher auszugraben! Dort soll ein Blumenbeet hin. „Das sind Josefs schwarze Johannisbeeren!“, rufe ich. „Die liebt er wie seine Augäpfel!“ „Oh. Das hatte ich vergessen“, sagt Hareton. Beim Frühstück steckt Cathy ihm auch noch Schlüsselblumen in den Haferbrei. Er lacht laut los. Heathcliff schaut auf. Lachen ist hier selten. Da kommt Josef herein, zitternd vor Wut. „Ich gehe! Sechzig Jahre habe ich hier gearbeitet! Jetzt reißen sie mir meinen Garten aus!“",
+ "szene": "Am nächsten Morgen schaue ich in den Garten und schlage die Hände zusammen. Cathy hat Hareton überredet, die Beerensträucher auszugraben! Dort soll ein Blumenbeet hin. „Das sind Josefs schwarze Johannisbeeren!“, rufe ich. „Die liebt er wie seine Augäpfel!“ „Oh. Das hatte ich vergessen“, sagt Hareton. Beim Frühstück steckt Cathy ihm auch noch Schlüsselblumen in den Haferbrei. Er muss lachen, ganz leise. Heathcliff schaut auf. Lachen ist hier selten. Da kommt Josef herein, zitternd vor Wut. „Ich gehe! Sechzig Jahre habe ich hier gearbeitet! Jetzt reißen sie mir meinen Garten aus!“",
  "sternzeit": null,
  "schritte": [
   {
@@ -62,7 +62,7 @@
     {
      "id": "k5",
      "platz": "g5",
-     "text": "Hareton lacht laut"
+     "text": "Hareton muss lachen"
     },
     {
      "id": "k6",
@@ -75,10 +75,10 @@
    "tipps": [
     "† Der Haferbrei kommt vor Josefs Auftritt."
    ],
-   "notiz": "»Die schwarzen Johannisbeersträucher waren Josefs Augäpfel!«, erzählt Nelly. Zum ersten Mal hält jemand zu Cathy, und zwar offen, vor Heathcliff. Später bittet Hareton sie, nicht schlecht über Heathcliff zu reden. Denn für ihn war er wie ein Vater."
+   "notiz": "»Die schwarzen Johannisbeersträucher waren Josefs Augäpfel!«, erzählt Nelly. Hareton hat schon oft zu Cathy gehalten. Jetzt stehen die beiden zusammen vor Heathcliff. Später bittet Hareton sie, nicht schlecht über Heathcliff zu reden. Denn für ihn war er wie ein Vater."
   }
  ],
- "aufloesung": "„War das Mädchen das?“, fragte Heathcliff. „Ich habe die Sträucher ausgegraben“, sagte Hareton sofort. „Und ich habe ihn darum gebeten“, sagte Cathy. „Sie haben mir mein ganzes Land genommen. Da können Sie mir ein paar Meter für Blumen lassen.“ Heathcliff packte sie wütend am Haar. Dann sah er ihr in die Augen und ließ plötzlich los.",
+ "aufloesung": "„Hareton, warum schimpft er auf dich?“, fragte Heathcliff. „Ich habe ein paar Sträucher ausgegraben“, sagte Hareton. „Und ich habe ihn darum gebeten“, sagte Cathy. „Sie haben mir mein ganzes Land genommen. Da können Sie mir ein paar Meter für Blumen lassen.“ Heathcliff packte sie wütend am Haar. Dann sah er ihr in die Augen und ließ plötzlich los.",
  "belohnung": {
   "ep": 300,
   "perlen": 30,
