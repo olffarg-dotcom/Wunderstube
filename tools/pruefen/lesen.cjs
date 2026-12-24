@@ -42,6 +42,11 @@ let schlecht = 0; const ok = (n, w) => { if (!w) schlecht++; console.log((w ? '�
   ok('Nach Neustart an derselben Stelle', await stelle() === vor); ok('Schriftgröße bleibt', await p.evaluate(() => getComputedStyle(document.querySelector('.ls-seite')).fontSize) === '24px');
   await p.locator('[aria-label="Schrift kleiner"]').click();
 
+  // Personen & Orte: ganze Liste auch ohne gespielte Level, Lesestelle bleibt
+  const hier = await stelle(); await p.locator('.ls-leiste [aria-label="Personen und Orte"]').click(); await foto('5-personen');
+  ok('Personen & Orte vollständig', await p.locator('.register .reg-eintrag').count() === await p.evaluate(() => Buecher.get('schatzinsel').register.length));
+  await p.locator('.register button.haupt').click(); ok('Danach dieselbe Stelle', await stelle() === hier);
+
   // Blättern und Inhalt
   await klick('Weiter'); await p.waitForFunction(() => document.querySelector('.ls-seite h2').textContent.startsWith('2. '));
   ok('Weiter: Kapitel 2 von oben', await p.evaluate(() => document.querySelector('.ls-seite').scrollTop) === 0);

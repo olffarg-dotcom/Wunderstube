@@ -667,7 +667,8 @@
   // Personen- und Ortsregister: ein Eintrag erscheint erst, wenn man das Level erreicht hat, in dem er vorkommt, oder wenn das
   // Original-Hörbuch an der Stelle vorbei ist (kein Vorgriff). Auch aus Szene, Kapitelübersicht und Hörbuch-Spieler;
   // zu(): läuft nach dem Schließen.
-  function register(buchId, zu) {
+  // alles: ganze Liste ohne Rücksicht auf den Spielstand (js/lesen.js: Wer das ganze Buch liest, hat es freigeschaltet)
+  function register(buchId, zu, alles) {
     const w = Buecher.get(buchId), pos = (K.stand().hoerPos || {})['original:' + buchId];
     const teile = (w.original || []).flatMap(k => k.teile), hier = pos ? teile.indexOf(pos.pos) : -1;
     const gehoert = h => { if (!h || hier < 0) return false; const n = teile.indexOf(h[0]);
@@ -675,7 +676,7 @@
     const schliessen = () => { o.remove(); if (zu) zu(); };
     const st = K.stand(), lv = Buecher.alle().flatMap(x => x.levels);
     const erreicht = ab => { const i = lv.findIndex(l => l.id === ab); return i >= 0 && ((st.sterne[ab] || 0) > 0 || i === 0 || lv[i].level === 1 && lv[i].kapitel === 1 || (st.sterne[lv[i - 1].id] || 0) > 0); };
-    const da = w.register.filter(e => erreicht(e.ab) || gehoert(e.hoer)), fehlt = w.register.filter(e => e.ab || pos).length - da.length;
+    const da = w.register.filter(e => alles || erreicht(e.ab) || gehoert(e.hoer)), fehlt = alles ? 0 : w.register.filter(e => e.ab || pos).length - da.length;
     const gruppe = (art, titel) => { const l = da.filter(e => e.art === art); return l.length ? [$('h3', { text: titel }), ...l.map(e => $('div', { class: 'reg-eintrag' }, $('b', { text: e.name }), $('p', { text: e.text })))] : null; };
     const o = $('div', { class: 'overlay', role: 'dialog', 'aria-label': 'Personen und Orte' },
       $('div', { class: 'karton register' }, $('h2', { text: 'Personen & Orte' }), $('p', { class: 'hinweis-klein', text: w.titel }),

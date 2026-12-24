@@ -105,7 +105,7 @@
       $('div', { class: 'ls-leiste' },
         $('button', { 'aria-label': 'Zur Buchseite', text: '←', onclick: () => { merken(); zurueck(); } }),
         alle.length > 1 ? $('button', { 'aria-label': 'Inhalt', text: '☰', onclick: inhalt }) : null,
-        stand, kleiner, groesser), seite));
+        Regal.registerKnopf(buch.id, () => Regal.register(buch.id, null, true)), stand, kleiner, groesser), seite));
     setzeGroesse(); hin(stelle); anzeigen(); merken(); seite.focus({ preventScroll: true });
   }
 
@@ -118,6 +118,7 @@
     const o = $('div', { class: 'overlay', role: 'dialog', 'aria-label': 'Buch herunterladen', onclick: e => { if (e.target === o) zu(); } },
       $('div', { class: 'karton' }, $('h2', { text: 'Buch herunterladen' }), $('p', { class: 'hinweis-klein', text: `„${buch.titel}“ mit dem ganzen Text und allen Bildern.` }),
         datei('pdf', 'PDF', 'festes Seitenbild, für jedes Gerät'), datei('epub', 'ePub', 'für Lese-Apps und die meisten E-Book-Reader'),
+        $('p', { class: 'hinweis-klein', text: 'Du darfst das Buch weitergeben, aber kein Geld damit verdienen. Die genaue Lizenz steht vorn im Buch.' }),
         $('button', { text: 'Schließen', onclick: zu })));
     document.getElementById('spiel').append(o);
   }

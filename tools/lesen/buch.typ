@@ -81,6 +81,8 @@
     if d.kapitel.len() > 1 { zeile(label("k" + str(i)), k.nummer, k.titel) }
     else { for (j, a) in k.abs.filter(a => a.at(0) == "h").enumerate() { zeile(label("k0-" + str(j)), "", a.at(1)) } }
   }
+  v(0.8em)
+  zeile(<register>, "", "Personen und Orte")
 }
 
 // ---------- Text ----------
@@ -147,3 +149,18 @@
 }
 #v(8mm)
 #zierde(g: 15pt)
+
+// ---------- Personen und Orte ----------
+#if d.register.len() > 0 {
+  pagebreak(weak: true)
+  v(12mm)
+  align(center, [#heading(level: 1, "Personen und Orte")<register>])
+  v(5mm, weak: true)
+  set par(justify: false, first-line-indent: 0em)
+  set text(hyphenate: false)
+  align(center, text(size: 9.5pt, style: "italic", d.registerHinweis))
+  for (titel, liste) in d.register {
+    block(above: 2em, below: 1em, sticky: true, text(size: 13pt, fill: akzent, titel))
+    for (name, was) in liste { block(above: 0.9em, below: 0.9em, breakable: false, { text(weight: "bold", name); linebreak(); was }) }
+  }
+}

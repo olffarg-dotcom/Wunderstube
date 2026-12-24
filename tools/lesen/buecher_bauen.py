@@ -21,9 +21,20 @@ QUELLE = {  # Angaben zum Buchtext, wo der Satz aus buch.json nur für das Spiel
     'lovecraft': 'Vollständige eigene Übersetzung der englischen Erstdrucke, 2026 mit künstlicher Intelligenz erstellt (Claude) und geprüft (Google Gemini).',
     'blindsicht': '„Blindsight“ © 2006 Peter Watts, veröffentlicht unter der Lizenz Creative Commons Namensnennung – Nicht kommerziell – Weitergabe unter gleichen Bedingungen 3.0 (CC BY-NC-SA 3.0). Vollständige deutsche Übersetzung, 2026 mit künstlicher Intelligenz erstellt (Claude) und geprüft (Google Gemini). Peter Watts hat sie weder geprüft noch gebilligt.',
 }
+NC4 = 'CC BY-NC-SA 4.0, https://creativecommons.org/licenses/by-nc-sa/4.0/deed.de'
+BEDINGUNGEN = 'Du darfst dieses Buch weitergeben und bearbeiten, wenn du die Wunderstube als Quelle nennst, kein Geld damit verdienst und Bearbeitungen unter dieselbe Lizenz stellst.'
+UEBERSETZT = {'lovecraft', 'stolz-und-vorurteil', 'hund-der-baskervilles', 'dracula', 'frankenstein', 'sinn-und-sinnlichkeit'}  # Übersetzung der Wunderstube
+def lizenz(paket):  # Florian 24.12.2026: wie bei Blindsicht, jeder darf es nutzen, aber kein Geld damit verdienen
+    if paket in LIZENZ: return LIZENZ[paket]
+    frei = 'Das Original ist gemeinfrei, seine Nutzung bleibt frei.' if paket in UEBERSETZT else 'Der alte Buchtext selbst ist gemeinfrei, seine Nutzung bleibt frei.'
+    was = 'Übersetzung, Bilder, Ergänzungen und Gestaltung' if paket in UEBERSETZT else 'Bilder, Ergänzungen und Gestaltung'
+    return [f'Lizenz für {was}, soweit daran Rechte bestehen: {NC4}. {BEDINGUNGEN} {frei}']
+
+
 LIZENZ = {
     'blindsicht': ['Diese Ausgabe ist eine Bearbeitung und steht mit Text und Bildern unter derselben Lizenz: CC BY-NC-SA 3.0, https://creativecommons.org/licenses/by-nc-sa/3.0/deed.de. Du darfst sie weitergeben und bearbeiten, wenn du Peter Watts und die Wunderstube nennst, kein Geld damit verdienst und dieselbe Lizenz verwendest.', 'Original: https://www.rifters.com/real/Blindsight.htm'],
-    'auf-zwei-planeten': ['Abschrift: Deutsches Textarchiv, https://www.deutschestextarchiv.de, Lizenz CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/deed.de). Der hier angeglichene Text steht unter derselben Lizenz.'],
+    'auf-zwei-planeten': ['Abschrift: Deutsches Textarchiv, https://www.deutschestextarchiv.de, Lizenz CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/deed.de). Der hier angeglichene Text steht unter derselben Lizenz.',
+                          f'Lizenz für Bilder, Personenverzeichnis und Gestaltung, soweit daran Rechte bestehen: {NC4}. Du darfst sie weitergeben und bearbeiten, wenn du die Wunderstube als Quelle nennst, kein Geld damit verdienst und Bearbeitungen unter dieselbe Lizenz stellst.'],
 }
 FARBEN = {'nautilus': '#1f5c66', 'poe': '#6b4a1e', 'silbersee': '#8a4a22', 'lovecraft': '#2f5a4a', 'blindsicht': '#2c4a78', 'dracula': '#7d1f24', 'jane-eyre': '#5d3a5e', 'alice': '#2f6b8a'}
 
@@ -71,6 +82,19 @@ def titel_ergaenzt(paket, praefix):
     return n > 3 and ohne > n / 2
 
 
+REGISTER_TITEL = 'Personen und Orte'
+REGISTER_HINWEIS = 'Zum Nachschlagen. Hier steht nur, was man beim ersten Auftreten erfährt.'
+def register(paket, w):
+    """[[Überschrift, [[Name, Text]]]] aus buch.js; bei mehreren Werken dieselbe Auswahl wie in js/buecher.js."""
+    s = open(os.path.join(APP, 'buecher', paket, 'buch.js'), encoding='utf-8').read(); b = json.loads(s[s.index('buch(') + 5:s.rindex(')')])
+    von, bis = w.get('kapitel') or [1, 999]; r = b['register']
+    if b.get('werke'):
+        kap = {l['id']: l['kapitel'] for l in b['levels']}
+        r = [e for e in r if ((w.get('fortsetzung') or kap[e['ab']] >= von) and kap[e['ab']] <= bis if e.get('ab') else e['hoer'][0].startswith(w['original']))]
+    gruppen = [(t, [[e['name'], e['text']] for e in r if e['art'] == a]) for a, t in (('person', 'Personen'), ('ort', 'Orte und Schiffe' if any(e['art'] == 'ort' and re.search(r'[Ss]chiff|Schoner|Fregatte|boot\b|Jacht|Dampfer', e['text']) for e in r) else 'Orte'))]
+    return [[t, l] for t, l in gruppen if l]
+
+
 def lauf(t):
     """Text → [[Stück, kursiv]]; Punkte mit Leerzeichen („. . .“) bleiben zusammen."""
     t = re.sub(r'(?<=\.) (?=\.)', '\u00a0', t)
@@ -114,12 +138,12 @@ def bauen(paket, b, w, ziel):
     if paket not in ('blindsicht',) and jahr and str(jahr) not in impressum[0]: impressum.insert(0, f'Das Original erschien {jahr}.')
     if paket == 'silbersee': impressum[0] = '„Der Schatz im Silbersee“ von Karl May erschien 1890/91 in Fortsetzungen, als Buch 1894. Text nach der Ausgabe von 1894.'; impressum = impressum[:1]
     if titel_ergaenzt(paket, praefix) and 'Kapiteltitel' not in impressum[-1]: impressum.append('Die Kapiteltitel stehen nicht im Buch, sie sind ergänzt.')
-    impressum += LIZENZ.get(paket, [])
+    impressum += lizenz(paket)
     impressum += ['Alle Bilder sind für das Spiel „Wunderstube“ mit künstlicher Intelligenz (Google Gemini) erzeugt.', 'Buchausgabe der Wunderstube, 2026. https://wunderstube.fabelfunk.de']
     nur_eins = len(kapitel) == 1; teile = any(k['teil'] for k in kapitel)
     stand = {'titel': titel, 'band': band, 'autor': b['autor'], 'farbe': FARBEN.get(paket, '#7a4a1c'),
              'titelgroesse': 34 if len(titel) < 16 else 28 if len(titel) < 28 else 24, 'umschlag': namen[next((p for p in haupt if p.endswith(UMSCHLAG.get(wid, '-'))), haupt[0])],
-             'titelzeilen': titelzeilen, 'impressum': impressum, 'vorbemerkung': vorbem, 'teile': teile, 'kapitel': []}
+             'titelzeilen': titelzeilen, 'impressum': impressum, 'vorbemerkung': vorbem, 'teile': teile, 'kapitel': [], 'register': register(paket, w), 'registerHinweis': REGISTER_HINWEIS}
     for k in kapitel:
         nummer = re.fullmatch(r'(Erster|Zweiter|Dritter|Vierter) Brief|Prolog|Epilog|Danksagung|Charybdis|Anmerkungen und Quellen|(Theseus|Rorschach) \d+', k['titel'])
         nr = k['nr'] - (4 if paket == 'frankenstein' else 13 if paket == 'sherlock-holmes' and k['nr'] > 13 and 'Kapitel 1.' in open(os.path.join(APP, 'buecher', paket, 'original', 'b1k14.js'), encoding='utf-8').read()[:400] else 0)
@@ -138,7 +162,7 @@ def bauen(paket, b, w, ziel):
         os.link(os.path.join(HIER, 'buch.typ'), os.path.join(tmp, 'buch.typ')) if os.stat(tmp).st_dev == os.stat(HIER).st_dev else open(os.path.join(tmp, 'buch.typ'), 'w').write(open(os.path.join(HIER, 'buch.typ')).read())
         pdf = typst.compile(os.path.join(tmp, 'buch.typ'), root=tmp, sys_inputs={'daten': 'buch.json'})
         # Umschlag allein als Bild für das ePub
-        kurz = dict(stand, kapitel=[], inhalt=False, vorbemerkung=[]); json.dump(kurz, open(os.path.join(tmp, 'kurz.json'), 'w', encoding='utf-8'), ensure_ascii=False)
+        kurz = dict(stand, kapitel=[], inhalt=False, vorbemerkung=[], register=[]); json.dump(kurz, open(os.path.join(tmp, 'kurz.json'), 'w', encoding='utf-8'), ensure_ascii=False)
         png = typst.compile(os.path.join(tmp, 'buch.typ'), root=tmp, sys_inputs={'daten': 'kurz.json'}, format='png', ppi=200)
         f = io.BytesIO(); Image.open(io.BytesIO(png[0] if isinstance(png, list) else png)).convert('RGB').save(f, 'JPEG', quality=82, optimize=True); umschlag = f.getvalue()
     os.makedirs(ziel, exist_ok=True)
@@ -158,6 +182,7 @@ h3{font-size:1.2em;margin:1.8em 0 .9em}.t{text-align:center;text-indent:0;margin
 .b img{max-width:100%;max-height:97vh}.k{text-align:center;margin:1em 0}.k img{width:55%}
 blockquote{margin:.8em 6% 1.8em 14%;font-style:italic;font-size:.92em}blockquote p{text-indent:0;text-align:left}blockquote .q{text-align:right;font-style:normal}
 .v{margin:1em 0 1em 8%}.v p{text-indent:-1.5em;padding-left:1.5em;text-align:left}.n{font-style:italic;font-size:.92em;margin:.6em 6% 1.6em}.n p{text-indent:0}
+.r{text-indent:0;text-align:left;margin:0 0 .8em;break-inside:avoid}
 .titel{text-align:center;margin-top:18%}.titel p{text-align:center;text-indent:0;margin:.6em 0}.imp p{text-indent:0;text-align:left;font-size:.88em;margin:0 0 .8em}
 nav ol{list-style:none;padding-left:0}nav ol ol{padding-left:1.2em}nav li{margin:.4em 0}'''
 
@@ -187,6 +212,8 @@ def epub(datei, wid, d, bilder, umschlag):
             elif a[0] == 'v': aus.append('<div class="v">' + ''.join(f'<p>{L(z)}</p>' for z in a[1]) + '</div>'); anfang = False
             elif a[0] == 'n': aus.append(f'<div class="n"><p>{e(a[1])}</p></div>')
         dateien.append((name, seite(k['titel'], '\n'.join(aus)))); liste.append((k['titel'], name, unter))
+    dateien.append(('personen-und-orte.xhtml', seite(REGISTER_TITEL, f'<h1>{REGISTER_TITEL}</h1><div class="n"><p>{REGISTER_HINWEIS}</p></div>'
+        + ''.join(f'<h3>{t}</h3>' + ''.join(f'<p class="r"><b>{e(n)}</b><br/>{e(z)}</p>' for n, z in l) for t, l in d['register'])))); toc.append((REGISTER_TITEL, 'personen-und-orte.xhtml', []))
     ol = lambda l: '<ol>' + ''.join(f'<li><a href="{z}">{e(t)}</a>{ol(u) if u else ""}</li>' for t, z, u in l) + '</ol>'
     nav = seite('Inhalt', f'<nav epub:type="toc" id="toc"><h1>Inhalt</h1>{ol(toc)}</nav>')
     kennung = 'urn:uuid:' + str(uuid.uuid5(uuid.NAMESPACE_URL, 'https://wunderstube.fabelfunk.de/' + wid)); zaehler = [0]
