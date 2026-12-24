@@ -103,7 +103,8 @@
   ];
   // Englischer Hinweis für Tester aus aller Welt (Florian 24.12.2026): einmal je Gerät, wenn die Gerätesprache nicht Deutsch ist.
   // Kommt vor der Einführung; wer direkt zu den Spielen geht, überspringt sie, denn sie ist nur auf Deutsch.
-  const fremdsprachig = () => !einst.englischGesehen && !/^de\b/i.test(navigator.language || 'de');
+  const nichtDeutsch = () => !/^de\b/i.test(navigator.language || 'de'); // auch für die englischen Spielregeln (js/zeitvertreib/englisch.js)
+  const fremdsprachig = () => !einst.englischGesehen && nichtDeutsch();
   function englischerHinweis() {
     const zu = () => { o.remove(); einst.englischGesehen = true; merken(); };
     const o = $('div', { class: 'overlay', role: 'dialog', lang: 'en', 'aria-label': 'Welcome' },
@@ -464,5 +465,5 @@
     } });
   }
 
-  window.Menue = { tempoRegler, start, geschichten, einstellungen, ueber, get BUECHER() { return buecherListe(); }, einfuehrung, fremdsprachig, englischerHinweis, rueckmeldung, fehlerMelden, hinweis: hinweisZeigen, mitHinweis };
+  window.Menue = { tempoRegler, start, geschichten, einstellungen, ueber, get BUECHER() { return buecherListe(); }, einfuehrung, nichtDeutsch, fremdsprachig, englischerHinweis, rueckmeldung, fehlerMelden, hinweis: hinweisZeigen, mitHinweis };
 })();

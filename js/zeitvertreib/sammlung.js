@@ -62,7 +62,7 @@
         return $('button', { class: 'zv-kachel' + (sp.art === 'endlos' ? ' bonus' : ''), onclick: () => sp.art === 'level' ? pfad(sp) : starten(sp) },
           symbol(sp),
           $('span', { class: 'zv-titel', text: sp.titel }),
-          $('span', { class: 'zv-kurz', text: sp.kurz }),
+          $('span', { class: 'zv-kurz', lang: en(sp) ? 'en' : null, text: (en(sp) || sp).kurz }),
           $('span', { class: 'zv-stand', text: stand }));
       })),
       $('p', { class: 'hinweis-klein', text: 'Die Spiele sind eigene Entwürfe, nicht aus den Büchern.' })
@@ -165,10 +165,13 @@
     el.append(o);
   }
 
+  const en = sp => Zeitvertreib.englisch ? Zeitvertreib.englisch(sp.id) : null; // englische Kurzregeln, nur bei nicht-deutscher Gerätesprache
   function regelnZeigen(sp, el, weiter) {
-    const o = $('div', { class: 'overlay', role: 'dialog', 'aria-label': sp.titel },
-      $('div', { class: 'karton' }, $('h2', { text: sp.titel }), sp.regeln.split('\n').map(z => $('p', { text: z })),
-        $('button', { class: 'haupt', text: 'Verstanden', onclick: () => { o.remove(); weiter && weiter(); } })));
+    const e = en(sp);
+    const o = $('div', { class: 'overlay', role: 'dialog', 'aria-label': sp.titel, lang: e ? 'en' : null },
+      $('div', { class: 'karton' }, $('h2', { lang: 'de', text: sp.titel }), e ? $('p', { class: 'hinweis-klein', text: e.titel }) : null,
+        (e ? e.regeln : sp.regeln.split('\n')).map(z => $('p', { text: z })),
+        $('button', { class: 'haupt', text: e ? 'Got it' : 'Verstanden', onclick: () => { o.remove(); weiter && weiter(); } })));
     el.append(o);
   }
 
