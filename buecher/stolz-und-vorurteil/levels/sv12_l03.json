@@ -6,7 +6,7 @@
  "titel": "Der zweite Antrag",
  "buch": "Stolz und Vorurteil (Jane Austen)",
  "bild": "buecher/stolz-und-vorurteil/bilder/sv12_03_der-zweite-antrag.webp",
- "szene": "Mr. Darcy kommt doch! Mr. Bingley bringt ihn mit nach Longbourn, und alle gehen spazieren. Zuerst biegt Kitty ab, um Maria zu besuchen. Nun sind die beiden allein. Elizabeth nimmt all ihren Mut zusammen und dankt ihm für Lydias Rettung. „Ich dachte dabei nur an Sie“, antwortet er. Dann sagt er leise: „Ich fühle noch immer wie im April. Ein Wort von Ihnen, und ich schweige für immer.“ Da gesteht Elizabeth, dass sie heute ganz anders fühlt als damals. Glücklich gehen sie weiter und weiter und merken gar nicht, wohin.",
+ "szene": "Mr. Darcy kommt doch! Mr. Bingley bringt ihn mit nach Longbourn, und sie gehen zusammen spazieren. Jane und Mr. Bingley bleiben zurück. Dann biegt Kitty ab, um Maria zu besuchen. Nun sind Elizabeth und Mr. Darcy allein. Elizabeth nimmt all ihren Mut zusammen und dankt ihm für Lydias Rettung. „Ich dachte dabei nur an Sie“, antwortet er. Dann sagt er: „Ich fühle noch immer wie im April. Ein Wort von Ihnen, und ich schweige für immer.“ Da gesteht Elizabeth, dass sie heute ganz anders fühlt als damals. Glücklich gehen sie weiter und weiter und merken gar nicht, wohin.",
  "sternzeit": null,
  "schritte": [
   {
@@ -69,7 +69,7 @@
    "notiz": "»Wenn Ihre Gefühle noch dieselben sind wie im letzten April, dann sagen Sie es mir sofort. Meine Liebe und meine Wünsche sind unverändert«, sagt Mr. Darcy. Vom Besuch seiner Tante erzählt er: »Es lehrte mich hoffen«."
   }
  ],
- "aufloesung": "Und wem verdankten sie das? Lady Catherine! Sie hatte ihrem Neffen empört erzählt, dass Elizabeth nichts versprechen wollte. Da hatte er wieder zu hoffen begonnen. „Ihren Satz vom Gentleman habe ich nie vergessen“, sagte er. „Als Kind hat man mir beigebracht, was richtig ist. Aber niemand hat mir gesagt, dass ich zu stolz war. Das haben erst Sie getan.“",
+ "aufloesung": "Und wem verdankten sie das? Lady Catherine! Sie hatte ihrem Neffen empört erzählt, dass Elizabeth nichts versprechen wollte. Da hatte er wieder zu hoffen begonnen. „Ihren Satz vom Gentleman habe ich nie vergessen“, sagte er. „Als Kind hat man mir beigebracht, was richtig ist. Aber man ließ mich dabei stolz und eingebildet sein. Sie haben mir eine Lehre erteilt.“",
  "belohnung": {
   "ep": 110,
   "perlen": 11,
