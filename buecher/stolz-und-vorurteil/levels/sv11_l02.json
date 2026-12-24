@@ -6,7 +6,7 @@
  "titel": "Der Brief der Tante",
  "buch": "Stolz und Vorurteil (Jane Austen)",
  "bild": "buecher/stolz-und-vorurteil/bilder/sv11_02_der-brief-der-tante.webp",
- "szene": "Auf einer Bank im Wäldchen liest Elizabeth die Antwort der Tante. Was für eine Geschichte! Gleich nach den Gardiners war Mr. Darcy nach London gereist. Dort fragte er eine Mrs. Younge aus, die Mr. Wickham kannte. Von ihr erfuhr er nach einigen Tagen die Adresse. Er bat Lydia, mit nach Hause zu kommen, aber sie wollte nicht. Da verhandelte er mit Mr. Wickham und bezahlte dessen Schulden. Erst dann ging er zum Onkel. Niemand sollte es erfahren.",
+ "szene": "Auf einer Bank im Wäldchen liest Elizabeth die Antwort der Tante. Was für eine Geschichte! Gleich nach den Gardiners war Mr. Darcy nach London gereist. Dort fragte er eine Mrs. Younge aus, die Mr. Wickham kannte. Von ihr erfuhr er nach einigen Tagen die Adresse. Er suchte die beiden auf und bat Lydia, nach Hause zu kommen, aber sie wollte nicht. Da verhandelte er mit Mr. Wickham über die Hochzeit. Erst dann ging er zum Onkel. Mr. Wickhams Schulden wollte er ganz allein bezahlen. Niemand sollte es erfahren.",
  "sternzeit": null,
  "schritte": [
   {
@@ -64,7 +64,7 @@
    "minZuege": 5,
    "zuglimitPuffer": 2,
    "tipps": [
-    "† Er braucht zuerst die Adresse. Lydia fragt er vor Mr. Wickham, und zum Onkel geht er zuletzt."
+    "† Er braucht zuerst die Adresse. Verhandelt wird erst, als Lydia nicht nach Hause will. Zum Onkel geht er zuletzt."
    ],
    "notiz": "»Ihr Herz flüsterte ihr zu, dass er es für sie getan hatte.« Die Tante schreibt nur ganz vorsichtig, wie gern sie Mr. Darcy mag: »es fehlt ihm nichts als ein wenig mehr Lebhaftigkeit, und die kann ihm, wenn er klug heiratet, seine Frau beibringen.«"
   }

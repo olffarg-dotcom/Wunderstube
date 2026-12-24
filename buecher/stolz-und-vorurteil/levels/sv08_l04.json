@@ -6,7 +6,7 @@
  "titel": "Abschied von Wickham",
  "buch": "Stolz und Vorurteil (Jane Austen)",
  "bild": "buecher/stolz-und-vorurteil/bilder/sv08_04_abschied-von-wickham.webp",
- "szene": "Am letzten Abend isst Mr. Wickham noch einmal in Longbourn. Freundlich fragt er, wie es in Kent war. „Oberst Fitzwilliam und Mr. Darcy waren auch da“, sagt Elizabeth. „Ich habe sie fast jeden Tag gesehen.“ Mr. Wickhams Lächeln verschwindet. Er wird rot. Schnell lächelt er wieder. „Hat Darcy sich denn gebessert?“, fragt er. „O nein“, antwortet Elizabeth. „Er ist ganz derselbe wie immer. Aber wenn man ihn näher kennt, versteht man ihn besser.“ Da weiß Mr. Wickham: Sie hat etwas erfahren.",
+ "szene": "Am letzten Abend isst Mr. Wickham noch einmal in Longbourn. Freundlich fragt er, wie es in Kent war. „Oberst Fitzwilliam und Mr. Darcy waren auch da“, sagt Elizabeth. „Den Oberst habe ich fast jeden Tag gesehen.“ Mr. Wickhams Lächeln verschwindet. Er wird rot. Schnell lächelt er wieder. „Hat Darcy sich denn gebessert?“, fragt er. „O nein“, antwortet Elizabeth. „Er ist ganz derselbe wie immer. Aber wenn man ihn näher kennt, versteht man ihn besser.“ Da weiß Mr. Wickham: Sie hat etwas erfahren.",
  "sternzeit": null,
  "schritte": [
   {
@@ -15,7 +15,7 @@
    "frage": "Wen hat Elizabeth in Kent fast täglich gesehen?",
    "optionen": [
     {
-     "text": "Mr. Darcy und Oberst Fitzwilliam",
+     "text": "Oberst Fitzwilliam",
      "richtig": true
     },
     {
@@ -26,7 +26,7 @@
     }
    ],
    "tipps": [
-    "† Es sind zwei Vettern."
+    "† Es ist Mr. Darcys Vetter."
    ],
    "notiz": "»Im Wesentlichen ist er, glaube ich, ganz derselbe, der er immer war«, sagt Elizabeth über Mr. Darcy. Und Mr. Wickham sieht aus, »als wüsste er kaum, ob er sich über ihre Worte freuen oder ihrem Sinn misstrauen sollte«."
   },

@@ -6,7 +6,7 @@
  "titel": "Plötzlich steht er da",
  "buch": "Stolz und Vorurteil (Jane Austen)",
  "bild": "buecher/stolz-und-vorurteil/bilder/sv09_03_ploetzlich-steht-er-da.webp",
- "szene": "Auf dem Rasen dreht sich Elizabeth noch einmal zum Haus um. Da kommt jemand um die Ecke. Mr. Darcy! Er sollte doch erst morgen kommen! Beide werden rot. Erst schaut sie weg. Dann schaut er weg. Dann schauen sich beide an. Dann gucken beide auf den Boden. Er fragt höflich, wie es ihrer Familie geht. Kurz darauf fragt er es noch einmal. Dann weiß er gar nichts mehr zu sagen, verbeugt sich und geht. „Ach, wäre ich nur nicht hergekommen!“, denkt Elizabeth.",
+ "szene": "Auf dem Rasen dreht sich Elizabeth noch einmal zum Haus um. Da kommt jemand um die Ecke. Mr. Darcy! Er sollte doch erst morgen kommen! Beide werden rot. Erst schaut sie weg. Dann schaut er weg†. Dann schauen sich beide an. Dann gucken beide auf den Boden. Er fragt höflich, wie es ihrer Familie geht. Kurz darauf fragt er es noch einmal. Dann weiß er gar nichts mehr zu sagen, verbeugt sich und geht. „Ach, wäre ich nur nicht hergekommen!“, denkt Elizabeth.",
  "sternzeit": null,
  "schritte": [
   {
@@ -14,7 +14,7 @@
    "aufgabe": "Merke dir die verlegenen Blicke.",
    "bewegungen": [
     "Sie schaut weg",
-    "Er schaut weg",
+    "Er schaut weg†",
     "Beide schauen sich an",
     "Beide schauen zu Boden"
    ],

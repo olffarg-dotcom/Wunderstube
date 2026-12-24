@@ -57,20 +57,20 @@ T[7, 2] = [('ue', ['† Mr. Darcy wird blass.', '† Mr. Darcy bleibt mitten im 
 T[7, 3] = [('leiste', '† Er nimmt zuerst das Geld. Die Pfarrstelle will er erst, als nichts mehr übrig ist.')]
 T[7, 4] = [('brett', 'Prüfe die Tatsachen wie Elizabeth.', '† Wer hat etwas verschwiegen? Und wer hat Zeugen?'),
  ('fragen', 'Warum hat sie sich so geirrt?', ['† Der eine war sehr nett zu ihr.', '† Denk an den ersten Ball in Meryton.', '† Er ist der Vetter von Mr. Darcy.'])]
-T[7, 5] = [('fragen', 'Was versteht Elizabeth jetzt?', ['† Jane wirkte freundlich, aber ruhig.', '† Es war Elizabeths Freundin.', '† Lies den letzten Satz der Szene.'])]
+T[7, 5] = [('fragen', 'Was versteht Elizabeth jetzt?', ['† Jane wirkte freundlich, aber ruhig.', '† Es war Elizabeths Freundin.', '† Lies den ersten Satz der Szene.'])]
 # ---------------------------------------------------------------- 8
 T[8, 1] = [such('Finde fünf Dinge im Gasthof.', [('Lydias neuer Hut', 28, 38, 10), ('Schüssel mit Gurkensalat', 40, 72, 9), ('Kaltes Fleisch', 66, 70, 9), ('Leerer Geldbeutel†', 24, 84, 8), ('Wachtposten vor dem Fenster', 78, 28, 11)], [],
   '† Das Essen steht auf dem Tisch. Der Wachtposten ist draußen.')]
 T[8, 2] = [('fragen', 'Was erzählt Elizabeth, und was nicht?', ['† Jane denkt zuerst an den, der abgewiesen wurde.', '† Es würde Jane sehr traurig machen.', '† Würden die Nachbarn ihnen glauben?'])]
 T[8, 3] = [('ue', ['† Mr. Bennet legt sein Buch weg.', '† Mr. Bennet hört auf zu schmunzeln.', '† Mr. Bennet nimmt ihre Hand.'], '† Drei Gründe: Es schadet allen, Brighton ist gefährlicher, und bald ist es zu spät.', '† Mr. Bennet blättert weiter in seinem Buch.')]
-T[8, 4] = [('fragen', 'Was verraten Worte und Gesichter?', ['† Es sind zwei Vettern.', '† Schau auf seinen Mund und auf seine Wangen.', '† Sie hat Mr. Darcys Brief gelesen.'])]
+T[8, 4] = [('fragen', 'Was verraten Worte und Gesichter?', ['† Es ist Mr. Darcys Vetter.', '† Schau auf seinen Mund und auf seine Wangen.', '† Sie hat Mr. Darcys Brief gelesen.'])]
 T[8, 5] = [kurs('Führe die Kutsche nach Norden.', 7, 10, [(5, 9, 'Longbourn'), (1, 8, 'Oxford'), (3, 6, 'Warwick'), (1, 4, 'Kenilworth'), (4, 3, 'Birmingham'), (5, 0, 'Lambton')],
   sperren(('S', 'Tiefer Schlamm†', [(3, 7), (4, 7), (5, 7)]), ('F', 'Fluss ohne Brücke†', [(1, 6), (1, 5), (2, 5)]), ('W', 'Dichter Wald†', [(4, 1), (5, 1), (4, 2)])), 5, '† Fahre unter dem Schlamm entlang. Den Wald vor Lambton umgehst du rechts.', FREI)]
 # ---------------------------------------------------------------- 9
 T[9, 1] = [such('Finde fünf Dinge in Pemberley.', [('Großes Haus aus Stein', 54, 40, 14), ('Breiter Bach', 30, 64, 11), ('Brücke', 62, 62, 10), ('Bewaldete Hügel', 50, 20, 13), ('Pförtnerhaus', 80, 82, 10)], [],
   '† Die Hügel stehen hinter dem Haus. Das Pförtnerhaus steht links am Tor.')]
 T[9, 2] = [('brett', 'Zwei Meinungen über Mr. Darcy. Wer sagt was?', '† Mrs. Reynolds kennt ihn, seit er vier war. In Meryton kennt man ihn kaum.')]
-T[9, 3] = [reihe('Merke dir die verlegenen Blicke.', 'Blicke', ['Sie schaut weg', 'Er schaut weg', 'Beide schauen sich an', 'Beide schauen zu Boden'], '† Erst sie, dann er, dann beide.')]
+T[9, 3] = [reihe('Merke dir die verlegenen Blicke.', 'Blicke', ['Sie schaut weg', 'Er schaut weg†', 'Beide schauen sich an', 'Beide schauen zu Boden'], '† Erst sie, dann er, dann beide.')]
 T[9, 4] = [('fragen', 'Was merkt Elizabeth bei dem Besuch?', ['† Sie bringt kaum ein Wort heraus. Ist das Stolz?', '† Es geschah auf einem Ball.', '† Achte darauf, wie er Georgiana ansieht.'])]
 T[9, 5] = [('ue', ['† Caroline beißt in eine Traube.', '† Georgiana atmet auf.', '† Mr. Darcy schaut Elizabeth dankbar an.'], '† Nenne den Namen nicht. Bleib freundlich und lenke ab.', '† Caroline lächelt spitz, und Georgiana wird noch verlegener.')]
 # ---------------------------------------------------------------- 10
@@ -82,10 +82,10 @@ T[10, 4] = [('fragen', 'Was für ein Trost ist das?', ['† Es ist seine reiche 
 T[10, 5] = [('brett', 'Wer bezahlt was?', '† Der Vater zahlt nur, was in den Bedingungen steht. Das ist nicht viel.')]
 # ---------------------------------------------------------------- 11
 T[11, 1] = [('fragen', 'Was rutscht Lydia heraus?', ['† Sie trägt ihn an der Hand.', '† Bei seinem Namen fährt Elizabeth hoch.', '† Warum schlägt sie die Hand vor den Mund?'])]
-T[11, 2] = [('leiste', '† Er braucht zuerst die Adresse. Lydia fragt er vor Mr. Wickham, und zum Onkel geht er zuletzt.')]
+T[11, 2] = [('leiste', '† Er braucht zuerst die Adresse. Verhandelt wird erst, als Lydia nicht nach Hause will. Zum Onkel geht er zuletzt.')]
 T[11, 3] = [such('Finde fünf Leute rund um das Fenster.', [('Mr. Bingley zu Pferd', 40, 26, 10), ('Mr. Darcy zu Pferd', 64, 26, 10), ('Mrs. Bennet am Fenster', 18, 48, 11), ('Kitty mit ausgestrecktem Finger', 82, 50, 11), ('Elizabeth mit ihrer Handarbeit', 50, 78, 12)], [],
   '† Die Herren sind draußen. Elizabeth beugt sich tief über ihre Stickerei.')]
-T[11, 4] = [reihe('Merke dir Mrs. Bennets geheime Zeichen.', 'Zeichen', ['Elizabeth zuzwinkern', 'Kitty zuzwinkern', 'Zur Tür nicken', 'Laut husten†'], '† Erst zweimal zwinkern, dann nicken, dann husten.')]
+T[11, 4] = [reihe('Merke dir Mrs. Bennets geheime Zeichen.', 'Zeichen', ['Elizabeth zuzwinkern', 'Kitty zuzwinkern', 'Zur Tür nicken†', 'Laut husten†'], '† Erst zweimal zwinkern, dann nicken, dann husten.')]
 T[11, 5] = [('fragen', 'Wie kam das Glück zustande?', ['† Er will um Janes Hand bitten. Wen fragt er?', '† Wo war Jane im Winter?', '† Er hatte sich in Janes Gefühlen getäuscht.'])]
 # ---------------------------------------------------------------- 12
 T[12, 1] = [('ue', ['† Lady Catherine klopft mit dem Stock auf den Boden.', '† Lady Catherine atmet kurz auf.', '† Lady Catherine ist außer sich.'], '† Elizabeth sagt die Wahrheit. Aber versprechen will sie nichts.', '† Lady Catherine wird nur noch lauter.'),
