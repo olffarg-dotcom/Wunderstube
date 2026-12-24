@@ -101,6 +101,20 @@
     ['Die Wunderstube', 'In den kleinen Spielen verdienst du Perlen. Mit Perlen kaufst du Tipps und trainierst im Kabinett eines Autors die Eigenschaften deines Lesers.'],
     ['Einstellungen ⚙', 'Dort findest du Ruhige Fahrt (ohne Zeitdruck), Hell/Dunkel, Töne, Musik und das Sichern deines Spielstands.']
   ];
+  // Englischer Hinweis für Tester aus aller Welt (Florian 24.12.2026): einmal je Gerät, wenn die Gerätesprache nicht Deutsch ist.
+  // Kommt vor der Einführung; wer direkt zu den Spielen geht, überspringt sie, denn sie ist nur auf Deutsch.
+  const fremdsprachig = () => !einst.englischGesehen && !/^de\b/i.test(navigator.language || 'de');
+  function englischerHinweis() {
+    const zu = () => { o.remove(); einst.englischGesehen = true; merken(); };
+    const o = $('div', { class: 'overlay', role: 'dialog', lang: 'en', 'aria-label': 'Welcome' },
+      $('div', { class: 'karton einfuehrung' },
+        $('h2', { text: 'Welcome!' }),
+        $('p', { text: 'The books are in German only for now. The puzzle games in the treasure chest on the shelf can be played without German.' }),
+        $('p', { text: 'Please send us your feedback, in English if you like: tap “✉ Rückmeldung” below the bookshelf.' }),
+        $('button', { class: 'haupt', text: 'Play the puzzle games', onclick: () => { zu(); K.stand().eingefuehrt = true; K.speichern(); Zeitvertreib.sammlung(); } }),
+        $('button', { text: 'Continue in German', onclick: () => { zu(); if (!K.stand().eingefuehrt) einfuehrung(); } })));
+    document.getElementById('spiel').append(o);
+  }
   function einfuehrung(i = 0) {
     const [titel, text] = EINFUEHRUNG[i], letzte = i === EINFUEHRUNG.length - 1;
     const fertig = () => { K.stand().eingefuehrt = true; K.speichern(); };
@@ -450,5 +464,5 @@
     } });
   }
 
-  window.Menue = { tempoRegler, start, geschichten, einstellungen, ueber, get BUECHER() { return buecherListe(); }, einfuehrung, rueckmeldung, fehlerMelden, hinweis: hinweisZeigen, mitHinweis };
+  window.Menue = { tempoRegler, start, geschichten, einstellungen, ueber, get BUECHER() { return buecherListe(); }, einfuehrung, fremdsprachig, englischerHinweis, rueckmeldung, fehlerMelden, hinweis: hinweisZeigen, mitHinweis };
 })();

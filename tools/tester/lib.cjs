@@ -24,7 +24,7 @@ const GERAETE = { klein: [360, 640], handy: [412, 915], tablet: [800, 1280] };
 /* opt: geraet, raffer (Zeitraffer für setTimeout/setInterval), sw (Service Worker zulassen), stand (Spielstand vorab), einst */
 async function seite(browser, url, opt = {}) {
   const [width, height] = GERAETE[opt.geraet || 'handy'];
-  const kx = await browser.newContext({ viewport: { width, height }, hasTouch: true, isMobile: true, reducedMotion: opt.bewegung ? 'no-preference' : 'reduce', serviceWorkers: opt.sw ? 'allow' : 'block', colorScheme: opt.dunkel ? 'dark' : 'light', locale: 'de-DE', timezoneId: 'Europe/Berlin' });
+  const kx = await browser.newContext({ viewport: { width, height }, hasTouch: true, isMobile: true, reducedMotion: opt.bewegung ? 'no-preference' : 'reduce', serviceWorkers: opt.sw ? 'allow' : 'block', colorScheme: opt.dunkel ? 'dark' : 'light', locale: opt.sprache || 'de-DE', timezoneId: 'Europe/Berlin' });
   const p = await kx.newPage(), fehler = [];
   p.on('pageerror', e => fehler.push('Programmfehler: ' + e.message + ' ' + String(e.stack || '').split('\n').slice(1, 3).join(' ').replace(/http:\/\/[^/]+\//g, '')));
   p.on('console', m => { if (m.type() === 'error' && !/Failed to load resource|google|gsi|ERR_/i.test(m.text())) fehler.push('Konsole: ' + m.text().slice(0, 300)); });

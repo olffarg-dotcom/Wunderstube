@@ -306,7 +306,8 @@
     einpassen(bild);
     if (d3 && R3) { R3.zeichnen(bild, B); R3.wackeln(ordnen && !(document.documentElement.dataset.bewegung === 'wenig')); }
     if (!ordnen) zoombar(rahmen, bild, dx => wechseln(dx < 0 ? 1 : 0, dx < 0 ? 'von-rechts' : 'von-links'));
-    if (!st.eingefuehrt && window.Menue) Menue.einfuehrung();
+    if (window.Menue && Menue.fremdsprachig()) Menue.englischerHinweis();
+    else if (!st.eingefuehrt && window.Menue) Menue.einfuehrung();
   }
   // ---------- Regal mit zwei Fingern vergrößern (Florian 21.12.2026: Titel auf dem Handy lesen) ----------
   // Bleibt vergrößert; mit einem Finger verschieben; „Ganzes Regal“ oder Zusammenziehen setzt zurück.
