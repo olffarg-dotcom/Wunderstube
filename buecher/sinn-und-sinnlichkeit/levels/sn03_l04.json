@@ -6,7 +6,7 @@
  "titel": "Warum geht er fort?",
  "buch": "Sinn und Sinnlichkeit (Jane Austen)",
  "bild": "buecher/sinn-und-sinnlichkeit/bilder/sn03_04_warum-geht-er-fort.webp",
- "szene": "Eine Woche später kommt Elinor mit der Mutter vom Spaziergang zurück. Vor dem Cottage steht Willoughbys Wagen. Marianne rennt weinend an ihnen vorbei, die Treppe hinauf! Willoughby steht im Wohnzimmer und starrt ins Feuer. „Ich muss nach London“, sagt er. „Meine reiche Tante, Mrs. Smith, schickt mich.“ „Aber Sie kommen doch bald wieder?“ Er wird rot. „Nein … ich glaube nicht. Nicht in diesem Jahr.“ Er schaut auf den Boden. „Ich quäle mich nicht länger“, ruft er und läuft hinaus.",
+ "szene": "Eine Woche später kommt Elinor mit der Mutter vom Spaziergang zurück. Vor dem Cottage steht Willoughbys Wagen. Marianne rennt weinend an ihnen vorbei, die Treppe hinauf! Willoughby steht im Wohnzimmer und starrt ins Feuer. „Ich muss nach London“, sagt er. „Meine reiche Verwandte, Mrs. Smith, schickt mich.“ „Aber Sie kommen doch bald wieder?“ Er wird rot. „Nein … ich glaube nicht. Nicht in diesem Jahr.“ Er schaut auf den Boden. „Ich quäle mich nicht länger“, ruft er und läuft hinaus.",
  "sternzeit": null,
  "schritte": [
   {
@@ -99,14 +99,14 @@
      "antwort": "† Eine ruhige Antwort."
     },
     {
-     "einwand": "Seine Tante hat ihn eben weggeschickt!",
+     "einwand": "Mrs. Smith hat ihn eben weggeschickt!",
      "karten": [
       {
        "text": "„Vielleicht. Aber warum sagt er uns das nicht ehrlich?“",
        "richtig": true
       },
       {
-       "text": "† „Tanten sind immer böse.“"
+       "text": "† „Mrs. Smith ist böse.“"
       },
       {
        "text": "† „Das glaube ich nie.“"

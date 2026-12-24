@@ -37,7 +37,7 @@ T[5, 2] = [('folge', 'Merke dir, was Marianne an diesem Tag alles tut.', 'Taten'
 T[5, 3] = [('fragen', 'Beobachte genau wie Elinor.', ['† Elinor kennt sie nicht.', '† Er hält ihre Hand nur einen Moment.', '† Sie wird blass und muss sich setzen.'])]
 T[5, 4] = [('leiste', '† Alles beginnt am Hügel im Regen.')]
 T[5, 5] = [('such', 'Womit will Mrs. Jennings trösten? Finde fünf Dinge.', ['Oliven', 'Süßigkeiten', 'Weinglas', 'Getrocknete Kirschen', 'Platz am Feuer'], '† Das Glas hält sie in der Hand. Vor dem Kamin steht ein Sessel.')]
-T[5, 6] = [('fragen', 'Jetzt passt alles zusammen. Denk an das Frühstück in Barton!', ['† Darum ritt der Oberst sofort los.', '† Er hatte ihr die Heirat versprochen.', '† Er wollte ihr Glück nicht zerstören.']),
+T[5, 6] = [('fragen', 'Jetzt passt alles zusammen. Denk an das Frühstück in Barton!', ['† Darum ritt der Oberst sofort los.', '† Er hatte ihr die Heirat versprochen.', '† Er glaubte auch nicht, dass er etwas ändern kann.']),
   ('brett', '† Einer redet schön. Einer hilft wirklich.')]
 # ---------------------------------------------------------------- 6 Vornehme Leute
 T[6, 1] = [('such', 'Schau dich beim Juwelier um. Finde fünf Dinge.', ['Etui aus Elfenbein', 'Perlen', 'Waage†', 'Handschuhe', 'Vergrößerungsglas†'], '† Das Etui hält der feine Herr hoch. Die Waage steht auf dem Ladentisch.')]
@@ -53,7 +53,7 @@ T[7, 1] = [('ue', 'John findet Edward dumm. Verteidige ihn!', 'John', 'John†',
 T[7, 2] = [('fragen', 'Was erfährst du von Nancy, und wie?', ['† Er will sie nicht mit in die Armut ziehen.', '† Ob sie das ernst meint?', '† Sie stand hinter der Tür.'])]
 T[7, 3] = [('leiste', '† Zuerst hört der Oberst davon, zuletzt kommt der Dank.')]
 T[7, 4] = [('fragen', 'Kläre die Missverständnisse auf.', ['† Sie hat nur halbe Sätze gehört.', '† Er bekommt das Pfarrhaus.', '† Merk dir das. Es wird noch lustig!']),
-  ('folge', 'Merke dir die Wörter, die Mrs. Jennings aufgeschnappt hat.', 'Wörter', ['Haus', 'klein', 'Garten†', 'Freude†', 'heiraten'], '† Das erste Wort ist Haus.')]
+  ('folge', 'Merke dir die Wörter, die Mrs. Jennings aufgeschnappt hat.', 'Wörter', ['Haus', 'klein', 'Garten†', 'Freude†', 'bald'], '† Das erste Wort ist Haus.')]
 # ---------------------------------------------------------------- 8 Regen in Cleveland
 T[8, 1] = [('kurs', 'Begleite Marianne durch den Park zum Tempel.', [(0, 0), (3, 1), (6, 3), (3, 5), (1, 7), (5, 9)], [('T', 'Teich†', [(3, 2), (3, 3), (4, 3)]), ('D', 'Dornenhecke†', [(2, 8), (3, 8), (3, 7)])], '† Geh zuerst nach rechts zur weißen Bank.')]
 T[8, 2] = [('fragen', 'Jetzt musst du schnell und klug sein.', ['† Bei hohem Fieber sieht und sagt man wirre Dinge.', '† Er kennt sich mit Krankheiten aus.', '† Marianne ruft nach ihr.'])]

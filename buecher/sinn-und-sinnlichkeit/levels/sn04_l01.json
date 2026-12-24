@@ -6,7 +6,7 @@
  "titel": "Ein Reiter!",
  "buch": "Sinn und Sinnlichkeit (Jane Austen)",
  "bild": "buecher/sinn-und-sinnlichkeit/bilder/sn04_01_ein-reiter.webp",
- "szene": "Marianne geht mit Elinor spazieren. Da kommt ein Reiter den Weg entlang! „Das ist er! Das ist Willoughby!“, ruft Marianne und rennt los. „Nein“, sagt Elinor, „der hier ist nicht so groß.“ Marianne bleibt stehen. Es ist Edward! Zum ersten Mal freut sie sich, dass jemand nicht Willoughby ist. Ihrer Schwester gönnt sie es von Herzen. Aber Edward ist seltsam. Er redet wenig, wird rot und schaut an Elinor vorbei. „Wie sieht es in Norland aus?“, fragt Marianne. „Wie immer im Herbst“, sagt er.",
+ "szene": "Marianne geht mit Elinor spazieren. Da kommt ein Reiter den Weg entlang! „Das ist er! Das ist Willoughby!“, ruft Marianne und rennt los. „Nein“, sagt Elinor, „der hier ist nicht so groß.“ Marianne bleibt stehen. Es ist Edward! Zum ersten Mal freut sie sich, dass jemand nicht Willoughby ist. Ihrer Schwester gönnt sie es von Herzen. Aber Edward ist seltsam. Er redet wenig, wird rot und schaut an Elinor vorbei. „Wie sieht es in Norland aus?“, fragt Marianne. „Wahrscheinlich wie immer im Herbst“, sagt Elinor.",
  "sternzeit": null,
  "schritte": [
   {
@@ -71,7 +71,7 @@
    ]
   }
  ],
- "aufloesung": "„Oh, die Blätter von Norland!“, schwärmte Marianne. „Wie herrlich sie im Wind tanzten! Jetzt fegt man sie einfach weg.“ Edward fand Matsch auf dem Weg wichtiger als den schönen Blick ins Tal. Da musste sogar Marianne lachen. Doch Elinor war traurig. Erst schaute er sie lieb an, dann wieder kalt. Warum nur?",
+ "aufloesung": "„Oh, die Blätter von Norland!“, schwärmte Marianne. „Wie herrlich sie im Wind tanzten! Jetzt fegt man sie einfach weg.“ Edward fand Matsch auf dem Weg wichtiger als den schönen Blick ins Tal. „Wie seltsam!“, dachte Marianne. Und Elinor war traurig. Erst schaute er sie lieb an, dann wieder kalt. Warum nur?",
  "belohnung": {
   "ep": 160,
   "perlen": 16,
