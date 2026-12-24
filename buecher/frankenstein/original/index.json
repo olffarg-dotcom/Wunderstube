@@ -10,7 +10,7 @@
 "b1k01_03"
 ],
 "zeichen": 7863,
-"bilder": 1
+"bilder": 2
 },
 {
 "id": "b1k02",
@@ -34,7 +34,7 @@
 "b1k03_01"
 ],
 "zeichen": 1911,
-"bilder": 1
+"bilder": 0
 },
 {
 "id": "b1k04",
@@ -378,7 +378,7 @@
 "b1k27_03",
 "b1k27_04"
 ],
-"zeichen": 15798,
+"zeichen": 15817,
 "bilder": 1
 },
 {
