@@ -51,7 +51,7 @@
         'Tray: tap a free tile, then an empty tray slot, to set it aside. It disappears once you pair it with a matching free tile.',
         'A pair of keys opens another tray slot. Clear a pair of star coins before its number reaches 0 to earn an extra pearl.',
         'Later: misty tiles show their picture only when they are free.',
-        'Stuck? ↶ takes back the last move (3 times). “Mischen” (shuffle) rearranges the pictures (once).',
+        'Stuck? ↶ takes back the last move (3 times). 🔀 shuffles the pictures (once).',
         '3 stars: no undo and no shuffle.']],
     spiegel: ['Magic Mirrors', 'Guide the light to the crystals',
       ['Every lantern sends out a beam of light. Tap a mirror to tilt it (/ or \\).',
