@@ -6,7 +6,7 @@
  "titel": "Charlotte entscheidet sich",
  "buch": "Stolz und Vorurteil (Jane Austen)",
  "bild": "buecher/stolz-und-vorurteil/bilder/sv05_02_charlotte-entscheidet-sich.webp",
- "szene": "Drei Tage ist es her, dass Mr. Collins um Elizabeth warb. Nun hat er wieder einen Antrag gemacht, und Charlotte Lucas hat ja gesagt! Elizabeth ist entsetzt. „Verlobt mit Mr. Collins? Unmöglich!“ Charlotte bleibt ruhig. „Ich bin nicht romantisch“, sagt sie. Sie ist siebenundzwanzig, hat kein Vermögen und wünscht sich ein eigenes, behagliches Zuhause. Elizabeth würde niemals ohne Liebe heiraten. Sie hat Mr. Collins abgewiesen und nimmt lieber eine ungewisse Zukunft in Kauf.",
+ "szene": "Drei Tage ist es her, dass Mr. Collins um Elizabeth warb. Nun hat er wieder einen Antrag gemacht, und Charlotte Lucas hat ja gesagt! Elizabeth ist entsetzt. „Verlobt mit Mr. Collins? Unmöglich!“ Charlotte bleibt ruhig. „Ich bin nicht romantisch“, sagt sie. Sie ist siebenundzwanzig, hat kaum Vermögen und wünscht sich ein eigenes, behagliches Zuhause. Elizabeth denkt über die Ehe ganz anders. Sie hat Mr. Collins abgewiesen, weil ihre Gefühle es ihr verbieten.",
  "sternzeit": null,
  "schritte": [
   {
@@ -60,7 +60,7 @@
      ]
     },
     {
-     "text": "Heiratet nur aus Liebe",
+     "text": "Hört auf ihre Gefühle",
      "passt": [
       {
        "tafel": "t2",
@@ -69,7 +69,7 @@
      ]
     },
     {
-     "text": "Nimmt eine ungewisse Zukunft in Kauf",
+     "text": "Ist entsetzt über die Verlobung",
      "passt": [
       {
        "tafel": "t2",
