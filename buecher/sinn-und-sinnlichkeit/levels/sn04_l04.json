@@ -6,7 +6,7 @@
  "titel": "Bonbons gegen Tränen",
  "buch": "Sinn und Sinnlichkeit (Jane Austen)",
  "bild": "buecher/sinn-und-sinnlichkeit/bilder/sn04_04_bonbons-gegen-traenen.webp",
- "szene": "Sir John hat zwei neue Gäste gefunden: die Schwestern Steele. Anne, genannt Nancy, ist fast dreißig und redet nur von Verehrern. Lucy ist jung, hübsch und schlau. Lady Middletons Kinder ziehen den beiden die Gürtel auf, wühlen in ihren Taschen und werfen Nancys Taschentuch aus dem Fenster! „John ist heute so lebhaft!“, sagt Lady Middleton nur. Da piekst eine Nadel die kleine Annamaria. Sie brüllt! Sofort bekommt sie Küsse, Lavendelwasser und den Mund voller Bonbons. Warum sollte sie jetzt aufhören zu brüllen?",
+ "szene": "Sir John hat zwei neue Gäste gefunden: die Schwestern Steele. Anne, genannt Nancy, ist fast dreißig und redet nur von Verehrern. Lucy ist jung, hübsch und schlau. Lady Middletons Kinder ziehen den beiden die Schleifen auf, zerzausen ihnen die Haare und durchwühlen ihre Taschen. John wirft Nancys Taschentuch aus dem Fenster! „John ist heute so übermütig!“, sagt seine Mutter nur. Dann drückt sie die kleine Annamaria an sich. Dabei kratzt eine Nadel das Kind ein wenig am Hals. Annamaria brüllt los! Sofort bekommt sie Küsse, Lavendelwasser und den Mund voller Bonbons. Warum sollte sie jetzt aufhören zu brüllen?",
  "sternzeit": null,
  "schritte": [
   {
@@ -67,7 +67,7 @@
     {
      "id": "k6",
      "platz": "g6",
-     "text": "Sie brüllt noch lauter"
+     "text": "Sie brüllt trotzdem weiter"
     }
    ],
    "minZuege": 6,

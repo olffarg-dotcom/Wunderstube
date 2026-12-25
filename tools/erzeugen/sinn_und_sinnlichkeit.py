@@ -24,7 +24,7 @@ T[3, 4] = [('fragen', 'Was ist hier merkwürdig?', ['† Dabei war er jeden Tag 
   ('ue', 'Die Mutter will nichts Böses glauben. Was sagt Elinor?', 'Mrs. Dashwood', 'Mrs. Dashwood†', ('empört†', 'nachdenklich†', 'unsicher†'),
   ['† Eine ruhige Antwort.', '† Darauf weiß auch die Mutter nichts.', '† Eine einfache Frage würde alles klären.'], '† Beschuldige ihn nicht. Stell nur gute Fragen.', '† Sie zupft an ihrem Taschentuch.')]
 # ---------------------------------------------------------------- 4 Besuch in Barton
-T[4, 1] = [('fragen', 'Was stimmt nicht mit Edward?', ['† Sie rennt sofort los.', '† Er wird rot und redet wenig.', '† Früher haben sie so viel geredet.'])]
+T[4, 1] = [('fragen', 'Was stimmt nicht mit Edward?', ['† Sie will dem Reiter gleich entgegen.', '† Er sieht nicht fröhlich aus und redet wenig.', '† Früher haben sie so viel geredet.'])]
 T[4, 2] = [('such', 'Schau dir den Teetisch genau an. Finde fünf Dinge.', ['Ring', 'Teekanne', 'Zuckerdose†', 'Mariannes Notenheft†', 'Elinors Zeichnung†'], '† Der Ring steckt an Edwards Finger. Die Zeichnung lehnt an der Wand.')]
 T[4, 3] = [('brett', '† Sie lacht. Er liest. Und Sir John bringt immer neue Gäste mit.')]
 T[4, 4] = [('leiste', '† Erst toben alle Kinder, dann kommt die Nadel.')]
@@ -42,7 +42,7 @@ T[5, 6] = [('fragen', 'Jetzt passt alles zusammen. Denk an das Frühstück in Ba
 # ---------------------------------------------------------------- 6 Vornehme Leute
 T[6, 1] = [('such', 'Schau dich beim Juwelier um. Finde fünf Dinge.', ['Etui aus Elfenbein', 'Perlen', 'Waage†', 'Handschuhe', 'Vergrößerungsglas†'], '† Das Etui hält der feine Herr hoch. Die Waage steht auf dem Ladentisch.')]
 T[6, 2] = [('brett', '† Mrs. Ferrars will Fräulein Morton als Braut für Edward. Marianne hält zu Elinor.')]
-T[6, 3] = [('fragen', 'Was für ein Durcheinander!', ['† Eine liebt er, der anderen gehört sein Versprechen.', '† Elinor durfte ihr nichts sagen.', '† Sie fragt freundlich nach seiner Reise.'])]
+T[6, 3] = [('fragen', 'Was für ein Durcheinander!', ['† Eine liebt er, der anderen gehört sein Versprechen.', '† Elinor durfte ihr nichts sagen.', '† Sie begrüßt ihn freundlich und redet für alle.'])]
 T[6, 4] = [('leiste', '† Zuerst ist noch alles friedlich.')]
 T[6, 5] = [('ue', 'Marianne glaubt, Elinor fühlt nichts. Erkläre es ihr!', 'Marianne', 'Marianne†', ('ungläubig†', 'erschrocken†', 'beschämt†'),
   ['† Daran hat Marianne nie gedacht.', '† Sie hat aus Liebe geschwiegen.', '† Jetzt versteht Marianne alles.'], '† Sag ehrlich, wie es dir ging. Mach ihr keine Vorwürfe.', '† Sie sieht Elinor mit großen Augen an.'),
@@ -53,7 +53,7 @@ T[7, 1] = [('ue', 'John findet Edward dumm. Verteidige ihn!', 'John', 'John†',
 T[7, 2] = [('fragen', 'Was erfährst du von Nancy, und wie?', ['† Er will sie nicht mit in die Armut ziehen.', '† Ob sie das ernst meint?', '† Sie stand hinter der Tür.'])]
 T[7, 3] = [('leiste', '† Zuerst hört der Oberst davon, zuletzt kommt der Dank.')]
 T[7, 4] = [('fragen', 'Kläre die Missverständnisse auf.', ['† Sie hat nur halbe Sätze gehört.', '† Er bekommt das Pfarrhaus.', '† Merk dir das. Es wird noch lustig!']),
-  ('folge', 'Merke dir die Wörter, die Mrs. Jennings aufgeschnappt hat.', 'Wörter', ['Haus', 'klein', 'Garten†', 'Freude†', 'bald'], '† Das erste Wort ist Haus.')]
+  ('folge', 'Merke dir die Wörter, die Mrs. Jennings aufgeschnappt hat.', 'Wörter', ['Haus', 'schlecht', 'leider', 'nicht', 'bald'], '† Das erste Wort ist Haus.')]
 # ---------------------------------------------------------------- 8 Regen in Cleveland
 T[8, 1] = [('kurs', 'Begleite Marianne durch den Park zum Tempel.', [(0, 0), (3, 1), (6, 3), (3, 5), (1, 7), (5, 9)], [('T', 'Teich†', [(3, 2), (3, 3), (4, 3)]), ('D', 'Dornenhecke†', [(2, 8), (3, 8), (3, 7)])], '† Geh zuerst nach rechts zur weißen Bank.')]
 T[8, 2] = [('fragen', 'Jetzt musst du schnell und klug sein.', ['† Bei hohem Fieber sieht und sagt man wirre Dinge.', '† Er kennt sich mit Krankheiten aus.', '† Marianne ruft nach ihr.'])]

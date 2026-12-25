@@ -6,23 +6,23 @@
  "titel": "Warum geht er fort?",
  "buch": "Sinn und Sinnlichkeit (Jane Austen)",
  "bild": "buecher/sinn-und-sinnlichkeit/bilder/sn03_04_warum-geht-er-fort.webp",
- "szene": "Eine Woche später kommt Elinor mit der Mutter vom Spaziergang zurück. Vor dem Cottage steht Willoughbys Wagen. Marianne rennt weinend an ihnen vorbei, die Treppe hinauf! Willoughby steht im Wohnzimmer und starrt ins Feuer. „Ich muss nach London“, sagt er. „Meine reiche Verwandte, Mrs. Smith, schickt mich.“ „Aber Sie kommen doch bald wieder?“ Er wird rot. „Nein … ich glaube nicht. Nicht in diesem Jahr.“ Er schaut auf den Boden. „Ich quäle mich nicht länger“, ruft er und läuft hinaus.",
+ "szene": "Elinor kommt mit der Mutter von einem Besuch bei Lady Middleton zurück. Vor dem Cottage wartet Willoughbys Wagen. Da läuft Marianne weinend an ihnen vorbei, die Treppe hinauf! Im Wohnzimmer lehnt Willoughby am Kamin und dreht ihnen den Rücken zu. „Mrs. Smith schickt mich geschäftlich nach London“, sagt er. Von dieser reichen Verwandten hängt er ab. „Aber Sie bleiben doch hoffentlich nicht lange fort?“, fragt die Mutter. Er wird rot. So bald komme er nicht wieder. Mrs. Smith besuche er höchstens einmal im Jahr. Die Mutter meint, er könne doch bei ihnen zu Gast sein. Er schaut nur auf den Boden. „Ich will mich nicht länger quälen“, sagt er, verabschiedet sich hastig und geht.",
  "sternzeit": null,
  "schritte": [
   {
    "mechanik": "auswahl",
    "aufgabe": "Was ist hier merkwürdig?",
-   "frage": "Was sagt Willoughby zuletzt?",
+   "frage": "Wann will Willoughby wiederkommen?",
    "optionen": [
     {
-     "text": "Er kommt dieses Jahr nicht wieder.",
+     "text": "so bald nicht",
      "richtig": true
     },
     {
-     "text": "Er kommt morgen."
+     "text": "morgen"
     },
     {
-     "text": "Er bringt ein Pferd."
+     "text": "nächste Woche"
     }
    ],
    "tipps": [

@@ -6,7 +6,7 @@
  "titel": "Ein Reiter!",
  "buch": "Sinn und Sinnlichkeit (Jane Austen)",
  "bild": "buecher/sinn-und-sinnlichkeit/bilder/sn04_01_ein-reiter.webp",
- "szene": "Marianne geht mit Elinor spazieren. Da kommt ein Reiter den Weg entlang! „Das ist er! Das ist Willoughby!“, ruft Marianne und rennt los. „Nein“, sagt Elinor, „der hier ist nicht so groß.“ Marianne bleibt stehen. Es ist Edward! Zum ersten Mal freut sie sich, dass jemand nicht Willoughby ist. Ihrer Schwester gönnt sie es von Herzen. Aber Edward ist seltsam. Er redet wenig, wird rot und schaut an Elinor vorbei. „Wie sieht es in Norland aus?“, fragt Marianne. „Wahrscheinlich wie immer im Herbst“, sagt Elinor.",
+ "szene": "Marianne geht mit ihren Schwestern spazieren. Da kommt ein Reiter auf sie zu! „Er ist es! Ich weiß es!“, ruft Marianne und will ihm entgegen. „Das ist nicht Willoughby“, sagt Elinor. „Er ist nicht groß genug.“ Marianne schaut noch einmal hin und will traurig umkehren. Doch der Reiter bittet sie zu bleiben. Es ist Edward! Er ist der Einzige, dem sie verzeiht, dass er nicht Willoughby ist. Sie lächelt sogar und freut sich für ihre Schwester. Aber Edward ist seltsam. Er ist verlegen, redet wenig und sieht nicht fröhlich aus. „Wie sieht das liebe Norland aus?“, ruft Marianne. „Wahrscheinlich wie immer um diese Jahreszeit“, sagt Elinor. „Überall liegen tote Blätter.“",
  "sternzeit": null,
  "schritte": [
   {
@@ -26,7 +26,7 @@
     }
    ],
    "tipps": [
-    "† Sie rennt sofort los."
+    "† Sie will dem Reiter gleich entgegen."
    ],
    "notiz": "»Nicht jeder hat deine Leidenschaft für welkes Laub«, sagt Elinor zu Marianne. So können die beiden Schwestern sein: völlig verschieden und trotzdem gute Freundinnen."
   },
@@ -47,7 +47,7 @@
     }
    ],
    "tipps": [
-    "† Er wird rot und redet wenig."
+    "† Er sieht nicht fröhlich aus und redet wenig."
    ]
   },
   {
@@ -71,7 +71,7 @@
    ]
   }
  ],
- "aufloesung": "„Oh, die Blätter von Norland!“, schwärmte Marianne. „Wie herrlich sie im Wind tanzten! Jetzt fegt man sie einfach weg.“ Edward fand Matsch auf dem Weg wichtiger als den schönen Blick ins Tal. „Wie seltsam!“, dachte Marianne. Und Elinor war traurig. Erst schaute er sie lieb an, dann wieder kalt. Warum nur?",
+ "aufloesung": "„Wie habe ich es geliebt, wenn der Wind die Blätter um mich herumtrieb!“, rief Marianne. „Jetzt fegt man sie einfach weg.“ Dann zeigte sie Edward das schöne Tal. „Im Winter ist es da unten bestimmt schmutzig“, sagte er. „Wie kannst du jetzt an Schmutz denken?“ Edward lächelte: Er sah eben auch einen sehr schmutzigen Weg. „Wie seltsam!“, sagte Marianne zu sich selbst. Elinor kränkte es, dass er so kühl war. Aber sie ließ sich nichts anmerken.",
  "belohnung": {
   "ep": 160,
   "perlen": 16,

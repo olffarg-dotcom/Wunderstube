@@ -6,7 +6,7 @@
  "titel": "Was Edward erzählt",
  "buch": "Sinn und Sinnlichkeit (Jane Austen)",
  "bild": "buecher/sinn-und-sinnlichkeit/bilder/sn09_04_was-edward-erzaehlt.webp",
- "szene": "Wie konnte das nur passieren? „Ich weiß es selbst nicht“, sagt Edward. „Vielleicht haben sie sich zufällig getroffen, und Lucy hat ihm geschmeichelt.“ Erst später kommt alles heraus: Robert wollte Lucy ausreden, Edward zu heiraten. Ein Gespräch reichte nicht. Also kam er wieder und wieder. Bald redeten sie nur noch über Robert, und das gefiel ihm sehr. Und das ganze Geld hatte er nun auch! „Eines Tages kam ein Brief von Lucy“, erzählt Edward. „Sie sei jetzt mit meinem Bruder verheiratet. Den Ring mit ihrer Locke dürfe ich gern behalten.“",
+ "szene": "Wie konnte das nur passieren? Edward kann es nur vermuten. Vielleicht haben sich die beiden zufällig getroffen, und Lucy hat Robert geschmeichelt. Wir Leser erfahren später mehr: Robert wollte Lucy die Verlobung ausreden. Ein oder zwei Gespräche sollten reichen. Aber immer war noch ein Besuch nötig. Bald redeten sie nur noch über Robert. Darüber sprach er am allerliebsten. Edward ahnte nichts, bis ein Brief von Lucy kam. Er gibt ihn Elinor. Lucy schreibt, sie komme gerade mit seinem Bruder vom Altar. Den Ring mit ihrem Haar dürfe er gern behalten.",
  "sternzeit": null,
  "schritte": [
   {
@@ -52,7 +52,7 @@
     {
      "id": "k3",
      "platz": "g3",
-     "text": "Robert besucht Lucy, um sie zu warnen"
+     "text": "Robert will Lucy die Verlobung ausreden"
     },
     {
      "id": "k4",
