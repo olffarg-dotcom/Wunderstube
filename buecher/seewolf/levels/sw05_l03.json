@@ -6,7 +6,7 @@
  "titel": "Wer schläft wirklich?",
  "buch": "Der Seewolf (Jack London)",
  "bild": "buecher/seewolf/bilder/sw05_03_wer-schlaeft-wirklich.webp",
- "szene": "Unten im Vorschiff ist es eng und stickig. In den Kojen liegen die Matrosen. Wolf Larsen nimmt die Lampe und fühlt jedem den Puls. Wer ruhig atmet und wessen Herz langsam schlägt, der schläft wirklich. Louis murmelt im Traum von Lampen und Geld. Der Seemann Oofty-Oofty atmet sanft und wacht gleich auf, als man ihn berührt. In den nächsten Kojen liegt oben Leach und unten Johnson. Wolf Larsen beugt sich zu Johnson hinunter. Da hebt Leach heimlich den Kopf und späht über den Rand. Schon fliegt mir die Lampe aus der Hand. Alles ist finster!",
+ "szene": "Unten im Vorschiff ist es eng und stickig. In den Kojen liegen acht Matrosen. Aber schlafen sie wirklich? Wolf Larsen will den finden, der sich nur schlafend stellt. Ich halte die Lampe, und er fühlt den Männern den Puls. Der Seemann Oofty-Oofty atmet sanft und wacht dabei gleich auf. Louis schläft schwer und murmelt im Traum von Lampen und Geld. In den nächsten Kojen liegen oben Leach und unten Johnson. Wolf Larsen beugt sich zu Johnson hinunter. Da hebt Leach heimlich den Kopf und späht über den Rand. Schon fliegt mir die Lampe aus der Hand. Alles ist finster!",
  "sternzeit": null,
  "schritte": [
   {
@@ -33,7 +33,7 @@
      ]
     },
     {
-     "text": "Das Herz schlägt langsam",
+     "text": "Schnarcht und seufzt",
      "passt": [
       {
        "tafel": "t1",
@@ -107,7 +107,7 @@
    "wort": "Schläge"
   }
  ],
- "aufloesung": "Im Dunkeln stürzten sich alle auf Wolf Larsen. Sieben oder acht Männer! Ich kroch in eine Koje und machte mich klein. Aber er war unglaublich stark. Stufe um Stufe zog er sich die Treppe hinauf, und die Männer hingen an ihm wie Kletten. Dann war er entkommen. Unten hörte man nur noch Fluchen und Jammern.",
+ "aufloesung": "Im Dunkeln stürzte sich Leach auf Wolf Larsen. Johnson und andere kamen dazu, bis es sieben starke Männer waren! Ich kroch in eine leere Koje. Aber Wolf Larsen war unglaublich stark. Stufe um Stufe zog er sich die Treppe hinauf, und die Männer hingen an ihm. Oben reichte ihm der Jäger Latimer die Hand. Dann war er entkommen. Unten hörte man Fluchen und Jammern.",
  "belohnung": {
   "ep": 240,
   "perlen": 24,

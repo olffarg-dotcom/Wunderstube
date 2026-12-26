@@ -6,7 +6,7 @@
  "titel": "Ausschau vom Mast",
  "buch": "Der Seewolf (Jack London)",
  "bild": "buecher/seewolf/bilder/sw06_02_ausschau-vom-mast.webp",
- "szene": "Der Sturm ist da! Die Wellen sind hoch wie Häuser. „Klettern Sie hinauf und suchen Sie die Boote!“, brüllt Wolf Larsen. Ich war schon oft dort oben, aber noch nie bei so einem Sturm. Der Mast schwingt hin und her wie ein riesiges Pendel. Unter mir verschwindet das Schiff im Schaum. Ich klammere mich fest und zittere. Dann denke ich an die Männer da draußen und schaue. Eine Stunde lang sehe ich nur Wasser. Doch da! Im Licht eines Sonnenstrahls tanzt ein kleiner schwarzer Punkt. Er verschwindet und taucht wieder auf. Ich winke mit den Armen.",
+ "szene": "Der Sturm ist da! „Gehen Sie mit dem Fernglas nach oben und suchen Sie die Boote!“, sagt Wolf Larsen. Ich klettere siebzig Fuß hoch in den Mast. Er schwingt hin und her wie ein riesiges Pendel. Tief unter mir schäumt das Meer über das Deck. Ich klammere mich mit Händen und Füßen fest, schwach und zitternd. Dann denke ich an die Männer da draußen und suche weiter. Eine Stunde lang sehe ich nur Wasser. Doch da! In einem Lichtstrahl tanzt ein kleiner schwarzer Punkt. Er verschwindet und taucht wieder auf. Ich schwinge die Arme, damit Wolf Larsen es sieht.",
  "sternzeit": null,
  "schritte": [
   {
@@ -111,7 +111,7 @@
    "notiz": "Oben im Mast »überwältigte mich das Entsetzen«, gibt Humphrey zu. »Aber der Gedanke an die Männer dort draußen rüttelte mich auf, und in der Suche nach ihnen vergaß ich mich selber.«"
   }
  ],
- "aufloesung": "Wolf Larsen verstand mein Zeichen und änderte den Kurs. Der Punkt wuchs. Es war ein Boot mit drei Männern! Alle drei schöpften Wasser. Immer wieder verschwanden sie hinter den Wellen. „Machen Sie sich darauf gefasst, dass die Hölle losbricht“, sagte Wolf Larsen. „Aber tun Sie Ihre Arbeit!“",
+ "aufloesung": "Wolf Larsen änderte den Kurs, und der Punkt wuchs schnell. Dann winkte er mich herunter. „Machen Sie sich darauf gefasst, dass die ganze Hölle losbricht“, warnte er mich. „Aber kümmern Sie sich nicht darum. Sie haben Ihre Arbeit zu tun.“ Nun war das Boot ganz nahe. Drei Männer schöpften Wasser. Jede Welle verdeckte sie, und ich hatte Angst, sie nie wieder zu sehen.",
  "belohnung": {
   "ep": 200,
   "perlen": 20,

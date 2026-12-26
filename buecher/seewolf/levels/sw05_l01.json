@@ -6,7 +6,7 @@
  "titel": "Ein Brief nach zehn Jahren",
  "buch": "Der Seewolf (Jack London)",
  "bild": "buecher/seewolf/bilder/sw05_01_ein-brief-nach-zehn-jahren.webp",
- "szene": "Heute Nacht steuert Harrison, und Johansen passt auf den Kurs auf. Sonst redet der Steuermann nie mit mir. Aber die Luft ist mild, und er wird gesprächig. „Mit achtzehn bin ich von Schweden fortgegangen“, sagt er. „Jetzt bin ich achtunddreißig. Ich war nie wieder zu Hause.“ „Lebt Ihre Mutter noch?“ „Ja. Sie muss um die siebzig sein. Sie arbeitet noch.“ „Und wann haben Sie ihr zuletzt geschrieben?“ Er rechnet lange. „Vor zehn Jahren. Jedes Jahr wollte ich heimfahren, aber immer kam etwas dazwischen. Nach dieser Reise fahre ich. Dann muss sie nicht mehr arbeiten.“",
+ "szene": "Es ist Nacht. Harrison steuert, und der Steuermann Johansen achtet auf den Kurs. Zum ersten Mal auf dieser Reise unterhält er sich mit mir. Mit achtzehn Jahren hat er Schweden verlassen. Jetzt ist er achtunddreißig und war nie wieder zu Hause. „Wann haben Sie Ihrer Mutter zuletzt geschrieben?“, frage ich. Er rechnet laut. „Vor zehn Jahren. Jedes Jahr wollte ich heimfahren. Und jedes Jahr kam etwas dazwischen. Aber jetzt bin ich Steuermann.“ Wenn er seine Schulden bezahlt hat, will er nach Hause fahren. „Dann braucht sie nicht mehr zu arbeiten.“ „Wie alt ist sie denn?“ „Um die siebzig.“",
  "sternzeit": null,
  "schritte": [
   {
@@ -47,7 +47,7 @@
     }
    ],
    "tipps": [
-    "† Er muss lange nachrechnen."
+    "† Er muss erst laut nachrechnen."
    ]
   },
   {

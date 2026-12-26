@@ -29,7 +29,7 @@ T[4, 2] = [('brett', '† Der eine hat ein Regal voller Bücher. Der andere fäh
 T[4, 3] = [('leiste', '† Der Koch kann erst petzen, wenn Johnson geschimpft hat.')]
 T[4, 4] = [('fragen', 'Warum ist der Koch so bitter?', ['† Er war hungrig, und keiner half ihm.', '† Er legt ihm die Hand auf die Schulter.', '† Es war sauber gekocht.'])]
 # ---------------------------------------------------------------- 5 Die Nacht im Vorschiff
-T[5, 1] = [('fragen', 'Was erzählt Johansen?', ['† Dort ging er mit achtzehn Jahren fort.', '† Er muss lange nachrechnen.', '† Seine Mutter soll nicht mehr arbeiten müssen.'])]
+T[5, 1] = [('fragen', 'Was erzählt Johansen?', ['† Dort ging er mit achtzehn Jahren fort.', '† Er muss erst laut nachrechnen.', '† Seine Mutter soll nicht mehr arbeiten müssen.'])]
 T[5, 2] = [('leiste', '† Erst die Hand, dann das Gesicht. Dann weiß er, wer es ist.')]
 T[5, 3] = [('brett', '† Wer wirklich schläft, kann nicht heimlich zuschauen.'),
   ('folge', 'Zähle den Puls mit. Merke dir, wie das Herz schlägt.', 'Schläge', ['Langsam', 'Langsam', 'Schnell', 'Langsam', 'Stark'], '† Sprich leise mit: langsam, langsam, schnell, langsam, stark.')]
