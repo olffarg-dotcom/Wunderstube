@@ -6,7 +6,7 @@
  "titel": "Sieben Jahre später",
  "buch": "Dracula (Bram Stoker)",
  "bild": "buecher/dracula/bilder/dr10_05_sieben-jahre-spaeter.webp",
- "szene": "Jonathans Notiz. Sieben Jahre sind vergangen. Mina und ich haben einen kleinen Sohn. Er hat an dem Tag Geburtstag, an dem Quincey starb. Alle Freunde stecken in seinem Namen, aber wir rufen ihn Quincey. In diesem Sommer fuhren wir noch einmal nach Transsilvanien. Kaum etwas erinnert noch an damals. Nur das Schloss steht wie früher hoch oben über der Einöde. Doktor Seward und Arthur sind glücklich verheiratet. Und der Professor sitzt bei uns am Kamin, mit unserem Jungen auf den Knien.",
+ "szene": "Jonathans Notiz. Sieben Jahre sind vergangen. Mina und ich haben einen kleinen Sohn. Er hat an dem Tag Geburtstag, an dem Quincey starb. Alle Freunde stecken in seinem Namen, aber wir rufen ihn Quincey. In diesem Sommer fuhren wir noch einmal nach Transsilvanien. Kaum etwas erinnert noch an damals. Nur das Schloss steht wie früher hoch oben über der Einöde. Doktor Seward und Arthur sind glücklich verheiratet. Und der Professor sitzt bei uns, mit unserem Jungen auf den Knien.",
  "sternzeit": null,
  "schritte": [
   {
@@ -71,7 +71,7 @@
    ]
   }
  ],
- "aufloesung": "Ich holte die alten Papiere hervor. Lauter getippte Blätter! Kein einziger echter Beweis. Wer sollte uns so etwas glauben? Der Professor lachte. „Wir brauchen keine Beweise“, sagte er. „Eines Tages wird dieser Junge wissen, wie tapfer seine Mutter ist. Er kennt schon jetzt ihre Liebe. Und später wird er verstehen, warum Männer für sie so viel gewagt haben.“",
+ "aufloesung": "Ich holte die alten Papiere hervor. Lauter getippte Blätter! Kein einziger echter Beweis. Wer sollte uns so etwas glauben? „Wir brauchen keine Beweise“, sagte der Professor. „Eines Tages wird dieser Junge wissen, wie tapfer seine Mutter ist. Er kennt schon jetzt ihre Liebe. Und später wird er verstehen, warum Männer für sie so viel gewagt haben.“",
  "belohnung": {
   "ep": 280,
   "perlen": 28,

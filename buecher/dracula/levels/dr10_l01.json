@@ -6,7 +6,7 @@
  "titel": "Drei Wege zum Schloss",
  "buch": "Dracula (Bram Stoker)",
  "bild": "buecher/dracula/bilder/dr10_01_drei-wege-zum-schloss.webp",
- "szene": "Minas Tagebuch. „Ich besorge ein Dampfboot und folge ihm auf dem Fluss“, sagt Arthur. „Und ich nehme Pferde“, ruft Quincey, „falls er an Land geht.“ „Dann reite ich mit dir“, sagt Doktor Seward. „Wie früher auf unseren Abenteuern!“ „Freund Jonathan, Sie fahren mit Arthur“, sagt der Professor. „Ich bin alt und kann nicht so schnell rennen. Aber ich bringe Frau Mina mit Zug und Kutsche direkt zum Schloss.“ „Nein!“, ruft Jonathan. „Um nichts in der Welt!“ Verzweifelt sinkt er aufs Sofa. Ruhig erklärt der Professor, warum es sein muss. Da schluchzt Jonathan: „Tun Sie, was Sie wollen. Wir sind in Gottes Hand!“",
+ "szene": "Minas Tagebuch. „Ich besorge ein Dampfboot und folge ihm auf dem Fluss“, sagt Arthur. „Und ich nehme Pferde“, sagt Quincey, „falls er an Land geht.“ „Ich gehe mit Quincey“, sagt Doktor Seward. „Wir sind es gewohnt, zusammen zu jagen.“ „Freund Jonathan, Sie fahren mit Arthur“, sagt der Professor. „Ich bin alt und kann nicht so schnell rennen. Aber ich bringe Frau Mina mit Zug und Kutsche direkt zum Schloss.“ „Um nichts in der Welt!“, ruft Jonathan. Verzweifelt sinkt er aufs Sofa. Ruhig erklärt der Professor, warum es sein muss. Da schluchzt Jonathan: „Tun Sie, was Sie wollen. Wir sind in Gottes Hand!“",
  "sternzeit": null,
  "schritte": [
   {
@@ -90,7 +90,7 @@
    "notiz": "»Ich werde ein Dampfboot nehmen und ihm folgen«, sagt Arthur. Geld hilft jetzt sehr, schreibt Mina: Was kann es alles tun, wenn man es richtig benutzt! Arthur und Quincey bezahlen alles gern."
   }
  ],
- "aufloesung": "Der Abschied von Jonathan kostete mich allen Mut. Würden wir uns wiedersehen? Ich weinte nicht. Dann stieg ich mit dem Professor in den Zug. Er kaufte Decken, Körbe voll Essen und warme Pelze. Später tauschten wir an jedem Hof die Pferde. Die Berge kamen immer näher.",
+ "aufloesung": "Der Abschied von Jonathan kostete mich allen Mut. Würden wir uns wiedersehen? Ich weinte nicht. Dann stieg ich mit dem Professor in den Zug. Später kaufte er eine Kutsche, Pferde und warme Pelze. Eine Wirtin packte uns einen riesigen Korb voll Essen ein. Unterwegs tauschten wir bei Bauern die Pferde.",
  "belohnung": {
   "ep": 280,
   "perlen": 28,
