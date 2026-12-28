@@ -41,9 +41,9 @@ T[7] = dict(sternzeit=45, schritte=[suchbild('Der Keller der Insel: Finde die f�
   [('Ein Wasserkrug', 70, 75, 5), ('Eine Fackel', 12, 35, 5)],
   '† Oben, an der Wand, am Boden – und die Gefangenen.', fehl='Hier klingt nichts hohl.')])
 T[8] = dict(schritte=[ue('Der „alte Donner“ soll Frieden schließen. Sprich wie Old Shatterhand – und lass dich nicht hinreißen.', 'Der alte Donner', [
-  ('»Ihr habt unsere Krieger getötet!«', '»Wir haben uns nur gewehrt. Der große Wolf hat uns ohne Grund gefangen und mehrfach sein Wort gebrochen.«', ['»Pshaw! Wozu die Worte, wenn wir Waffen haben!«', '»Das ist uns gleich.«'], '»Wo sind meine Häuptlinge?«'),
+  ('»Ihr seid die Freunde unserer Feinde!«', '»Wir haben uns nur gewehrt. Der große Wolf hat uns ohne Grund gefangen und mehrfach sein Wort gebrochen.«', ['»Pshaw! Wozu die Worte, wenn wir Waffen haben!«', '»Das ist uns gleich.«'], '»Wo sind meine Häuptlinge?«'),
   ('»Wo sind meine Häuptlinge?«', '»Wir waren im Tal der Hirsche mitten unter euch. Hier sind drei Wampumgürtel.«', ['»Pshaw! Wozu die Worte, wenn wir Waffen haben!«', '»Das sagen wir nicht.«'], '»Uff! Der Wampum der gelben Sonne!«'),
-  ('»Was verlangt ihr?«', '»Leben gegen Leben: Frieden mit Navajos und Timbabatschen, dann geben wir die Gefangenen heraus.«', ['»Ergebt euch!«', '»Krieg oder Frieden? Schnell!«'], '»Auch wir haben Gefangene gemacht. Tauschen wir sie um, Mann für Mann.«'),
+  ('»Leben die drei Häuptlinge noch? Was wollt ihr mit ihnen tun?«', '»Leben gegen Leben: Frieden mit Navajos und Timbabatschen, dann geben wir die Gefangenen heraus.«', ['»Ergebt euch!«', '»Krieg oder Frieden? Schnell!«'], '»Auch wir haben Gefangene gemacht. Tauschen wir sie um, Mann für Mann.«'),
   ('»Auch wir haben Gefangene gemacht. Tauschen wir sie um, Mann für Mann.«', '»Hältst du mich für einen Knaben? Einen Häuptling tauscht man für wenigstens dreißig Krieger aus.«', ['»Pshaw! Wozu die Worte, wenn wir Waffen haben!«', '»Dann eben nicht.«'], '(Der alte Donner denkt nach.)')],
   '† Geduld und Beweise. Wer ungeduldig droht, verliert den Häuptling.', feste='Der alte Donner: finster')])
 T[9] = dict(schritte=[

@@ -16,7 +16,7 @@ T[3] = dict(schritte=[
  wahl('Droll hat genau hingehört: Kein einziges Gewehr war dabei. Was folgert er aus den Schüssen?', 'Es waren nur Revolver – die Utahs schossen nicht, sie wollen die Weißen lebendig fangen.', ['Alle sind tot', 'Die Weißen haben gesiegt'], '† Wer hat geschossen – und wer nicht?')])
 T[4] = dict(schritte=[ue('Frank ist empört. Beruhige ihn wie Droll.', 'Hobble-Frank', [
   ('»Wir hätten uns auf diese Utahs werfen müssen!«', '»Da hätten wir nichts erreicht, als dass wir auch gefangen worden wären.«', ['»Gegen dreihundert kann man nichts machen, also lassen wir sie.«', '»Die anderen sind selbst schuld.«'], '»Meinst du etwa, dass unsere Gefährten nur gefangen und nicht erschossen sind?«'),
-  ('»Meinst du etwa, dass unsere Gefährten nur gefangen und nicht erschossen sind?«', '»Es fielen nur Revolverschüsse – die Gefährten leben.«', ['»Dann ist es eben so.«', '»Die anderen sind selbst schuld.«'], '»Das könnte mich beruhigen!«'),
+  ('»Meinst du etwa, dass unsere Gefährten nur gefangen und nicht erschossen sind?«', '»Umgebracht hat man sie nicht, das steht fest. Ich weiß es genau.«', ['»Dann ist es eben so.«', '»Die anderen sind selbst schuld.«'], '»Das könnte mich beruhigen!«'),
   ('»Das könnte mich beruhigen!«', '»Frei können wir mehr für sie tun. Bei Tag suchen wir die Fährte.«', ['»Wir reiten heim.«', '»Gegen dreihundert kann man nichts machen.«'], '(Frank fällt ein Stein vom Herzen.)')],
   '† Mitgefangen hilft keinem; frei kann man retten.', stufen=('empört†', 'unsicher†', 'beruhigt†'))])
 T[5] = dict(schritte=[kurs('Dem Mond nach: Ziehe den Weg den Hauptcanon hinab bis zur Biegung, über das Wasser ins Seitental und im Bachbett nach Westen zum Wald.', 7, 9,

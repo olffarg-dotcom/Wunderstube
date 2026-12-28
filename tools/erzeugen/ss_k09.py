@@ -43,7 +43,7 @@ T[7] = dict(schritte=[
   ('»Ich bin ja keinen Augenblick aus diesem Haus gekommen!«', '»Ich habe über Euch auf dem Dach gelegen und jedes Wort gehört.«', ['»Ihr seht aus wie ein Tramp.«', '»Faller hat alles verraten.«'], '† (Er sieht den Zettel in Old Firehands Hand.)'),
   ('† (Er sieht den Zettel in Old Firehands Hand.)', '»Auf diesem Zettel steht die Antwort, die Euch der rote Cornel sendet.«', ['»Ihr habt ein schlechtes Gesicht.«', '»Das ist nur eine alte Tüte.«'], '»Ich bin ein ehrlicher Mann!«'),
   ('»Ich bin ein ehrlicher Mann!«', '»Ein ehrlicher Mann mordet nicht. Haller wurde erschossen, weil Ihr seinen Brief brauchtet.«', ['»Ihr schreibt zu schlecht.«', '»Ihr seid zu jung.«'], '»Ich weiß kein – kein Wort von alledem!«')],
-  '† Old Firehand hat gelauscht, den Zettel gefunden – und kennt den echten Haller. Faller hat geschwiegen.', feste='Der Schreiber: leugnet'),
+  '† Old Firehand hat gelauscht, den Zettel gefunden – und weiß, dass der echte Haller tot ist. Faller hat geschwiegen.', feste='Der Schreiber: leugnet'),
  wahl('Wer erkennt die beiden sicher wieder?', 'Hartley, der verwundet im Nebenzimmer liegt', ['Charoy', 'Bill'], '† Wer hat sie beim Überfall gesehen?')])
 # Tippflächen nach dem echten Bild
 tippflaechen(T[6],
