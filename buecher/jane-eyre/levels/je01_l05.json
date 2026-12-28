@@ -6,7 +6,7 @@
  "titel": "Der schwarze Besucher",
  "buch": "Jane Eyre (Charlotte Brontë)",
  "bild": "buecher/jane-eyre/bilder/je01_05_der-schwarze-besucher.webp",
- "szene": "Drei Monate später werde ich ins Frühstückszimmer gerufen. Da steht etwas wie eine schwarze Säule: ein langer Mann mit buschigen Augenbrauen. Es ist Mr. Brocklehurst. Ihm gehört die Schule Lowood. „Bist du ein gutes Kind?“, fragt er. Meine Tante schüttelt für mich den Kopf. Er fragt mich aus: nach der Hölle, nach meinen Gebeten, nach der Bibel. Ich will nicht lügen. Und ich nehme mir vor: Ich sage einfach genau das, was ich denke. Gesund bleiben will ich, beten tue ich morgens und abends, und Psalmen finde ich langweilig.",
+ "szene": "Drei Monate später werde ich ins Frühstückszimmer gerufen. Da steht etwas wie eine schwarze Säule: ein langer Mann mit buschigen Augenbrauen. Es ist Mr. Brocklehurst. Er verwaltet die Schule Lowood. „Bist du ein gutes Kind?“, fragt er. Meine Tante schüttelt für mich den Kopf. Er fragt mich aus: nach der Hölle, nach meinen Gebeten, nach der Bibel. Ich will gesund bleiben und nicht sterben. Morgens und abends spreche ich mein Gebet. Psalmen finde ich nicht interessant.",
  "sternzeit": null,
  "schritte": [
   {
@@ -71,12 +71,12 @@
     }
    ],
    "tipps": [
-    "† Jane hat sich vorgenommen, genau das zu sagen, was sie denkt."
+    "† Jane antwortet geradeheraus. Am Ende der Szene steht, was sie denkt."
    ],
    "notiz": "»Psalmen sind nicht interessant«, sagt Jane zu Mr. Brocklehurst. Zum Abschied gibt er ihr ein Heft mit dem Titel »Des Kindes Führer«. Darin stirbt ein Mädchen plötzlich, weil es gelogen hat."
   }
  ],
- "aufloesung": "„Dann hast du ein böses Herz“, sagte Mr. Brocklehurst. Er erzählte von seinem kleinen Sohn, der sechs Psalmen auswendig konnte. Dann sagte meine Tante: „Passen Sie gut auf. Dieses Kind lügt!“ Das tat mehr weh als jeder Schlag. Er versprach, es allen in Lowood zu sagen.",
+ "aufloesung": "Mr. Brocklehurst erzählte von seinem kleinen Sohn, der sechs Psalmen auswendig konnte. Ich sagte: „Psalmen sind nicht interessant.“ „Dann hast du ein böses Herz“, sagte er. Meine Tante bat ihn, in Lowood gut auf mich aufpassen zu lassen. Mein schlimmster Fehler sei das Lügen. Das schnitt mir tief ins Herz. Er versprach, mit Miss Temple und den Lehrerinnen zu sprechen.",
  "belohnung": {
   "ep": 120,
   "perlen": 12,

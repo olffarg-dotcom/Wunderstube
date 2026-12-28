@@ -6,7 +6,7 @@
  "titel": "St. Johns Antrag",
  "buch": "Jane Eyre (Charlotte Brontë)",
  "bild": "buecher/jane-eyre/bilder/je13_04_st-johns-antrag.webp",
- "szene": "Es wird Frühling. Von Mr. Rochester höre ich nichts, obwohl ich zweimal geschrieben habe. St. John geht mit mir in die Hügel. „In sechs Wochen reise ich nach Indien“, sagt er. „Komm mit, als meine Frau! Du bist für die Arbeit gemacht, nicht für die Liebe.“ Mir wird kalt. Er meint es ernst. Aber er liebt mich nicht, das weiß ich. Ich mag ihn wie einen Bruder. Als seine Schwester würde ich mitgehen und ihm helfen. Seine Frau werde ich nie. „Eine Schwester reicht mir nicht“, sagt er. „Gott will es so.“ Doch mein Herz sagt: Das will nur er.",
+ "szene": "Es wird Frühling. Von Mr. Rochester höre ich nichts, obwohl ich zweimal geschrieben habe. St. John geht mit mir in die Hügel. „In sechs Wochen reise ich nach Indien“, sagt er. „Komm mit! Gott hat dich zur Frau eines Missionars bestimmt. Du bist für die Arbeit gemacht, nicht für die Liebe.“ Er meint es ernst. Aber er liebt mich nicht, das weiß ich. Ich mag ihn wie einen Bruder. Als seine Schwester würde ich mitgehen und ihm helfen. Seine Frau werde ich nicht. „Eine Schwester reicht mir nicht“, sagt er. „Gott gibt sich nicht mit einem halben Opfer zufrieden.“ Gott will ich mein Herz gern geben. St. John braucht es ja nicht.",
  "sternzeit": null,
  "schritte": [
   {
@@ -54,10 +54,10 @@
      "antwort": "† (Seine Lippen werden schmal.)"
     },
     {
-     "einwand": "Gott will es so.",
+     "einwand": "Gott will kein halbes Opfer.",
      "karten": [
       {
-       "text": "Nein, das wollen nur Sie.",
+       "text": "Gott gebe ich mein Herz. Sie brauchen es ja nicht.",
        "richtig": true
       },
       {
@@ -67,11 +67,11 @@
        "text": "† Das hat Carlo mir auch gesagt."
       }
      ],
-     "antwort": "† (Er schweigt eisig.)"
+     "antwort": "(Er schweigt erstaunt.)"
     }
    ],
    "tipps": [
-    "† Jane mag ihn wie einen Bruder. Sie weiß, was er fühlt und wer das alles will."
+    "† Jane mag ihn wie einen Bruder. Sie weiß, dass er sie nicht liebt. Und ihr Herz will sie Gott geben, nicht ihm."
    ],
    "notiz": "»Ich verabscheue Ihre Idee von der Liebe«, sagt Jane. So deutlich redet sie mit ihm. Diana ist auf ihrer Seite. Sie findet Jane viel zu jung, »um in Calcutta lebendig gebraten zu werden«."
   }
