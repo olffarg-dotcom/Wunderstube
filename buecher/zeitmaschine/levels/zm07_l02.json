@@ -61,7 +61,7 @@
   },
   {
    "mechanik": "sortieren-c",
-   "aufgabe": "Was auf der Fahrt geschah: Erst ging die Sonne nicht mehr unter, dann wurde sie immer größer. Lege die Reihenfolge.",
+   "aufgabe": "Was auf der Fahrt geschah: Lege die Reihenfolge.",
    "plaetze": [
     {
      "id": "g1",
@@ -88,17 +88,17 @@
     {
      "id": "k1",
      "platz": "g1",
-     "text": "Tag und Nacht folgen wieder langsamer aufeinander"
+     "text": "Das pochende Grau wird dunkler"
     },
     {
      "id": "k2",
      "platz": "g2",
-     "text": "Die Sonne geht nicht mehr unter, sie steigt und sinkt nur noch im Westen"
+     "text": "Tag und Nacht folgen wieder langsamer aufeinander"
     },
     {
      "id": "k3",
      "platz": "g3",
-     "text": "Sie wird immer breiter und röter"
+     "text": "Die Sonne geht nicht mehr unter und wird immer breiter und röter"
     },
     {
      "id": "k4",

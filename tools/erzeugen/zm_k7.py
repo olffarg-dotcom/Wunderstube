@@ -14,9 +14,9 @@ T[2] = dict(schritte=[
  zuordnen('Die vier Zifferblätter: Was zählt jedes?', [
   ('Erstes Zifferblatt', 'Tage'), ('Zweites Zifferblatt', 'Tausend Tage'), ('Drittes Zifferblatt', 'Millionen Tage'), ('Viertes Zifferblatt', 'Tausend Millionen Tage')],
   '† Jedes Zifferblatt zählt tausendmal so viel wie das vorige.'),
- leiste('Was auf der Fahrt geschah: Erst ging die Sonne nicht mehr unter, dann wurde sie immer größer. Lege die Reihenfolge.',
-  ['Tag und Nacht folgen wieder langsamer aufeinander', 'Die Sonne geht nicht mehr unter, sie steigt und sinkt nur noch im Westen',
-   'Sie wird immer breiter und röter', 'Sie bleibt riesig und reglos am Horizont stehen', 'Der Umriss eines öden Strandes wird sichtbar'],
+ leiste('Was auf der Fahrt geschah: Lege die Reihenfolge.',
+  ['Das pochende Grau wird dunkler', 'Tag und Nacht folgen wieder langsamer aufeinander',
+   'Die Sonne geht nicht mehr unter und wird immer breiter und röter', 'Sie bleibt riesig und reglos am Horizont stehen', 'Der Umriss eines öden Strandes wird sichtbar'],
   [], '† Die Tage werden länger und länger, bis die Sonne stillsteht.')])
 T[3] = dict(schritte=[
  blitzbild('Das Krebswesen ist kurz zu sehen. Präge dir ein, wie es aussieht.', 'Präge dir das Krebswesen ein.',
