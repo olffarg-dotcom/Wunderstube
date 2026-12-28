@@ -144,7 +144,7 @@
    "frage": "Was hilft John beim Umzug?",
    "optionen": [
     {
-     "text": "fast nichts",
+     "text": "gar nichts",
      "richtig": true
     },
     {
@@ -159,7 +159,7 @@
    ]
   }
  ],
- "aufloesung": "„Besuchen Sie uns!“, sagte Mrs. Dashwood zu Edward und meinte es so. Elinor sagte nichts und schaute auf ihre Hände. Dann rollte die Kutsche an. Bruder John winkte. Er war froh, dass das Haus so weit weg lag. „Wie schade“, sagte er, „da kann ich euch beim Umzug leider gar nicht helfen.“",
+ "aufloesung": "Mrs. Dashwood lud John und Fanny nach Barton ein. Noch viel herzlicher war ihre Einladung an Edward. John sagte ihr immer wieder, wie leid es ihm tat, dass das neue Haus so weit weg lag. Nun konnte er ihr nicht einmal beim Umzug helfen. Dabei war das alles, was von seinem Versprechen an den Vater noch übrig war! Beim Abschied flossen viele Tränen.",
  "belohnung": {
   "ep": 160,
   "perlen": 16,

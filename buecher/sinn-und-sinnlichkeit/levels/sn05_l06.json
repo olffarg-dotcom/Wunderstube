@@ -12,17 +12,17 @@
   {
    "mechanik": "auswahl",
    "aufgabe": "Jetzt passt alles zusammen. Denk an das Frühstück in Barton!",
-   "frage": "Was stand damals in dem Brief?",
+   "frage": "Von wem kam damals der Brief?",
    "optionen": [
     {
-     "text": "dass Eliza gefunden wurde",
+     "text": "von der jungen Eliza",
      "richtig": true
     },
     {
-     "text": "eine Einladung"
+     "text": "von Willoughby"
     },
     {
-     "text": "eine Rechnung"
+     "text": "von Mrs. Jennings"
     }
    ],
    "tipps": [
@@ -56,7 +56,7 @@
    "frage": "Warum schwieg der Oberst bisher?",
    "optionen": [
     {
-     "text": "Er dachte, Willoughby liebt Marianne ehrlich.",
+     "text": "Er hoffte, Marianne macht aus ihm einen besseren Menschen.",
      "richtig": true
     },
     {
@@ -67,7 +67,7 @@
     }
    ],
    "tipps": [
-    "† Er wollte ihr Glück nicht zerstören."
+    "† Er glaubte auch nicht, dass er etwas ändern kann."
    ]
   },
   {
