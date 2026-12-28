@@ -52,22 +52,6 @@
       }
      ],
      "antwort": "† (Huck kommt neugierig näher.)"
-    },
-    {
-     "einwand": "Warum sagst du das erst jetzt?",
-     "karten": [
-      {
-       "text": "Ich wollte ihn bis zum Schluss aufheben.",
-       "richtig": true
-      },
-      {
-       "text": "† Weil du sowieso nur heulst."
-      },
-      {
-       "text": "† Weil mir Angeln wichtiger war."
-      }
-     ],
-     "antwort": "† (Joe strahlt und will bleiben.)"
     }
    ],
    "tipps": [

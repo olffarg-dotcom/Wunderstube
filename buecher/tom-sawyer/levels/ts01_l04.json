@@ -11,7 +11,7 @@
  "schritte": [
   {
    "mechanik": "suchbild",
-   "aufgabe": "Was gehört alles zu Toms Reichtum? Finde sechs Dinge.",
+   "aufgabe": "Was gehört alles zu Toms Reichtum? Finde sieben Dinge.",
    "ziele": [
     {
      "id": "z1",
@@ -102,11 +102,10 @@
        "h": 24
       }
      ]
-    }
-   ],
-   "stoerer": [
+    },
     {
-     "name": "Türgriff†",
+     "id": "z7",
+     "name": "Türgriff aus Messing",
      "x": 85.0,
      "y": 80.8,
      "r": 10.2,
@@ -120,6 +119,7 @@
      ]
     }
    ],
+   "stoerer": [],
    "freiflaechen": [],
    "freiText": "Hier ist nichts Besonderes.",
    "fehlText": "Hier ist nichts Gesuchtes.",
