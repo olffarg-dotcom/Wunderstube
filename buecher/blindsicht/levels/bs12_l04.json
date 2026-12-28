@@ -6,7 +6,7 @@
  "titel": "Das Rückgrat hinunter",
  "buch": "Blindsicht (Peter Watts)",
  "bild": "buecher/blindsicht/bilder/bs12_04_das-rueckgrat-hinunter.webp",
- "szene": "Das Schiff bäumt sich auf. Susan hat sich in der Brücke eingeschlossen, doch die Stimme dort kenne ich nicht. Sie will fliehen und steuert uns geradewegs auf Rorschach zu! Sarasti bekommt einen Krampfanfall. Jemand hat seine Medizin vertauscht. Ein Roboter tötet ihn. Dann öffnet der Tote die Augen und greift nach mir. „Geh mit ihm“, befiehlt Bates. „Wir geben euch Deckung.“\nScrambler sind schon auf dem Rumpf. Der Tote schiebt mich das Rückgrat hinunter: von der Luke der Trommel zu den wartenden Robotern, vorbei an der Fab, bis zur Schleuse der Charybdis. Er spricht nicht. Er tippt nur Zeichen in ein Handpad. Damit öffnet sich das Shuttle.†",
+ "szene": "Das Schiff bäumt sich auf. Susan hat sich in der Brücke eingeschlossen, doch die Stimme dort kenne ich nicht. Sie will fliehen und steuert uns geradewegs auf Rorschach zu! Sarasti bekommt einen Krampfanfall. Jemand hat seine Medizin vertauscht. Ein Roboter tötet ihn. Scrambler sind schon auf dem Rumpf. Von hinten packt mich eine Hand: Es ist der Tote. „Geh mit ihm“, befiehlt Bates. „Wir geben euch Deckung.“\nDer Tote schiebt mich das Rückgrat hinunter, von der Luke der Trommel bis zur Schleuse der Charybdis. Vier Kampfroboter gleiten an uns vorbei und decken uns den Rücken. Vor den Shuttles lassen uns Robotersoldaten durch. Der Tote spricht nicht. Er tippt nur Zeichen in ein Handpad. Damit öffnet sich das Shuttle.†",
  "sternzeit": null,
  "schritte": [
   {
@@ -23,12 +23,12 @@
     {
      "x": 1,
      "y": 3,
-     "name": "Wartende Roboter"
+     "name": "Vier Kampfroboter"
     },
     {
      "x": 5,
      "y": 5,
-     "name": "Fab"
+     "name": "Robotersoldaten"
     },
     {
      "x": 3,
