@@ -47,7 +47,7 @@
     {
      "id": "k2",
      "platz": "g2",
-     "text": "Sir Charles stirbt an der Pforte"
+     "text": "Sir Charles stirbt im Taxusgang"
     },
     {
      "id": "k3",
@@ -157,7 +157,7 @@
    ]
   }
  ],
- "aufloesung": "So endete unser Abenteuer im Moor. Manchmal, wenn es neblig ist und irgendwo ein Hund bellt, schaue ich noch heute kurz über die Schulter. Dann lache ich über mich. Es war doch nur ein Hund! „Kommen Sie, Watson?“, ruft Holmes von unten. „Die Suppe wird kalt!“",
+ "aufloesung": "So endete unser Abenteuer im Moor. Hinter uns lagen Wochen harter Arbeit. Für einen Abend durften wir nun an etwas Schöneres denken. Eine halbe Stunde hatte ich Zeit, um mich fertig zu machen. Dann warteten ein kleines Essen bei Marcini und eine Loge in der Oper auf uns. Gespielt wurden „Die Hugenotten“.",
  "belohnung": {
   "ep": 300,
   "perlen": 30,

@@ -12,7 +12,7 @@ T[1, 4] = [('kurs', 'Reise mit dem Finger über die Karte vom Moor.', [(3, 0), (
 # ---------------------------------------------------------------- 2 Zwei verschwundene Stiefel
 T[2, 1] = [('such', 'Hilf Holmes beim Untersuchen. Finde fünf Dinge auf dem Tisch.', ['Brief', 'Zeitung mit Löchern', 'Nagelschere', 'Klebstoff†', 'Tintenfass†'], '† Die Zeitung erkennst du an den kleinen Fenstern im Papier.')]
 T[2, 2] = [('leiste', '† Erst wird leise verfolgt, dann wird es schnell.')]
-T[2, 3] = [('fragen', 'Holmes lacht nicht. Was fällt dir auf?', ['† Der neue liegt unter dem Schrank.', '† Den neuen hatte er noch nie an.', '† Welches Tier braucht so etwas?'])]
+T[2, 3] = [('fragen', 'Holmes wird ernst. Was fällt dir auf?', ['† Der neue liegt unter dem Schrank.', '† Den neuen hatte er noch nie an.', '† Welches Tier braucht so etwas?'])]
 T[2, 4] = [('fragen', 'Was hat der Kutscher verraten?', ['† Er hatte es sehr eilig.', '† Er macht sich über den Detektiv lustig.', '† Er kennt also Holmes\' Haus.']),
   ('brett', '† Der Brief war geklebt. Der Stiefel war alt. Der Bart fuhr Kutsche.')]
 # ---------------------------------------------------------------- 3 Baskerville Hall
@@ -25,7 +25,7 @@ T[3, 5] = [('brett', '† Lies Watsons Brief noch einmal. Das Fernrohr steht auf
   ('folge', 'Lausche auf das Moor. Merke dir die Geräusche der Reihe nach.', 'Geräusche', ['Murmeln', 'Brüllen', 'Murmeln', 'Wind', 'Stille'], '† Das Murmeln kommt vor und nach dem Brüllen.')]
 # ---------------------------------------------------------------- 4 Licht am Fenster
 T[4, 1] = [('leiste', '† Das Licht geht ganz am Schluss aus.')]
-T[4, 2] = [('fragen', 'Warum ist das seltsam? Denk nach wie ein Detektiv.', ['† Er hat ihr die Hand gehalten.', '† Er war ganz weiß.', '† Sie warnt ihn wie schon Watson.'])]
+T[4, 2] = [('fragen', 'Warum ist das seltsam? Denk nach wie ein Detektiv.', ['† Er hat den Arm um sie gelegt.', '† Er war ganz weiß.', '† Sie warnt ihn wie schon Watson.'])]
 T[4, 3] = [('folge', 'Beobachte die Lichter zwischen Haus und Moor. Merke dir die Reihe.', 'Lichter', ['Kerze', 'Dunkel', 'Kerze', 'Moorlicht', 'Dunkel'], '† Das Moorlicht antwortet erst nach der zweiten Kerze.')]
 T[4, 4] = [('ue', 'Frau Barrymore ist verzweifelt. Was antwortet Sir Henry?', 'Frau Barrymore', 'Frau Barrymore†', ('weinend†', 'hoffend†', 'dankbar†'),
   ['† Sie hat selbst nichts Böses getan.', '† Er hat sich selbst in Gefahr gebracht.', '† Sir Henry hat ein gutes Herz.'], '† Du musst Seldens Taten nicht gut finden. Aber du kannst sie verstehen.', '† Sie knetet ihren Schal.')]
