@@ -36,8 +36,9 @@
 "sek": 33.8
 },
 "s1_l05_aufloesung.m4a": {
-"hash": "a787f9e64576",
-"sek": 31.6
+"hash": "a590b8a4ee2e",
+"sek": 32.1,
+"gleichklang": true
 },
 "s1_l06_szene.m4a": {
 "hash": "d811310ff752",
@@ -213,8 +214,9 @@
 "sek": 31.5
 },
 "s4_l06_aufloesung.m4a": {
-"hash": "b464b8ccf999",
-"sek": 31.8
+"hash": "f0fbdd480d19",
+"sek": 33.0,
+"gleichklang": true
 },
 "s4_l07_szene.m4a": {
 "hash": "b96dd169ff7f",
@@ -229,12 +231,14 @@
 "sek": 29.7
 },
 "s4_l08_aufloesung.m4a": {
-"hash": "17b6eba7119d",
-"sek": 31.6
+"hash": "b95162d7a022",
+"sek": 30.8,
+"gleichklang": true
 },
 "s5_l01_szene.m4a": {
-"hash": "2920574c0586",
-"sek": 35.0
+"hash": "efcc81f8ab5d",
+"sek": 38.3,
+"gleichklang": true
 },
 "s5_l01_aufloesung.m4a": {
 "hash": "7ed42b5c1485",

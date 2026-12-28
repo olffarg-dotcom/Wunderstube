@@ -26,8 +26,8 @@ T[4] = dict(schritte=[ueberzeugen('Antworte dem Doktor so, wie Jim es tut. Antwo
   ('Komm rüber, Jim, und wir laufen, so schnell wir können!', 'Ich habe mein Wort gegeben.', ['Gut, ich springe!', 'Erst muss Silver schlafen.'],
    'Ich nehme alles auf meinen Buckel, Schimpf und Schande!'),
   ('Ich nehme alles auf meinen Buckel, Schimpf und Schande!', 'Sie würden Ihr Wort auch nicht brechen, Sie nicht und der Squire nicht und der Kapitän nicht.',
-   ['Dann laufen wir eben doch.', 'Silver ist doch ein Pirat, dem schuldet man nichts.'], 'Aber was sollen wir tun, Jim?'),
-  ('Aber was sollen wir tun, Jim?', 'Das Schiff liegt in der Nordbucht auf dem Strand.', ['Sucht das Schiff am Ankerplatz.', 'Das Schiff ist untergegangen.'],
+   ['Dann laufen wir eben doch.', 'Silver ist doch ein Pirat, dem schuldet man nichts.'], '(Der Doktor hört schweigend zu.)'),
+  ('(Der Doktor hört schweigend zu.)', 'Das Schiff liegt in der Nordbucht auf dem Strand.', ['Sucht das Schiff am Ankerplatz.', 'Das Schiff ist untergegangen.'],
    'Immer wieder bist du es, der uns das Leben rettet.')],
   '† Jim bleibt bei seinem Wort, aber er sagt dem Doktor schnell, wo das Schiff ist.', feste='Jim: Ich habe mein Wort gegeben')])
 
