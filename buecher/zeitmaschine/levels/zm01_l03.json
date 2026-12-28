@@ -6,12 +6,12 @@
  "titel": "Wohin ist das Modell gereist?",
  "buch": "Die Zeitmaschine (H. G. Wells)",
  "bild": "buecher/zeitmaschine/bilder/zm01_03_das-laboratorium.webp",
- "szene": "Die Gäste starrten auf den leeren Tisch. Wo war das Modell jetzt? »Es muss in die Vergangenheit gewandert sein, wenn es irgendwohin gewandert ist«, sagte der Psychologe. Aber da gab es ein Problem. Dann hätte man es doch schon früher auf dem Tisch sehen müssen. Der Zeitreisende lächelte nur. »Sie können das erklären«, sagte er zum Psychologen.",
+ "szene": "Die Gäste starrten auf den leeren Tisch. Wo war das Modell jetzt? »Es muss in die Vergangenheit gewandert sein, wenn es irgendwohin gewandert ist«, sagte der Psychologe. Aber da gab es ein Problem. Dann hätte man es doch schon früher auf dem Tisch sehen müssen. »Ernste Einwände«, bemerkte der Bürgermeister aus der Provinz. »Keine Spur«, sagte der Zeitreisende. Und zum Psychologen: »Sie können das erklären.«",
  "sternzeit": null,
  "schritte": [
   {
    "mechanik": "sortieren-b",
-   "aufgabe": "Wohin ist das Modell gereist? Ordne: Was spricht dagegen, und wie erklärt es der Zeitreisende?",
+   "aufgabe": "Wohin ist das Modell gereist? Ordne: Was spricht dagegen, und wie erklären es der Zeitreisende und der Psychologe?",
    "tafeln": [
     {
      "id": "ein",
@@ -99,7 +99,7 @@
    "minZuege": 8,
    "zuglimitPuffer": 2,
    "tipps": [
-    "† Die Gäste fragen „Wo ist es dann?“ – der Zeitreisende vergleicht mit Dingen, die zu schnell sind, um sie zu sehen."
+    "† Die Gäste fragen „Wo ist es dann?“ – der Psychologe vergleicht mit Dingen, die zu schnell sind, um sie zu sehen."
    ],
    "notiz": "Der Psychologe: »Wir können diese Maschine so wenig sehen, wie wir die Speiche eines wirbelnden Rades oder eine Kugel, die durch die Luft fliegt, sehen können. Wenn sie fünfzig- oder hundertmal so schnell durch die Zeit wandert wie wir, so wird der Eindruck, den sie macht, natürlich auch nur ein Fünfzigstel oder ein Hundertstel sein.« Im Laboratorium waren Teile der großen Maschine aus Nickel, Teile aus Elfenbein, und andere waren aus Felskristall geschliffen. Nur die gewundenen Kristallstangen lagen noch unfertig auf der Bank neben einigen Zeichnungen. Eine davon schien aus Quarz zu sein."
   },

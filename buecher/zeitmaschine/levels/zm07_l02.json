@@ -61,7 +61,7 @@
   },
   {
    "mechanik": "sortieren-c",
-   "aufgabe": "Was am Himmel geschah: Der Mond verschwand, noch bevor die Sonne aufhörte unterzugehen. Danach wurde sie immer größer. Lege die Reihenfolge.",
+   "aufgabe": "Was auf der Fahrt geschah: Erst ging die Sonne nicht mehr unter, dann wurde sie immer größer. Lege die Reihenfolge.",
    "plaetze": [
     {
      "id": "g1",
@@ -93,22 +93,22 @@
     {
      "id": "k2",
      "platz": "g2",
-     "text": "Der Mond verschwindet"
+     "text": "Die Sonne geht nicht mehr unter, sie steigt und sinkt nur noch im Westen"
     },
     {
      "id": "k3",
      "platz": "g3",
-     "text": "Die Sonne geht nicht mehr unter, sie steigt und sinkt nur noch im Westen"
+     "text": "Sie wird immer breiter und röter"
     },
     {
      "id": "k4",
      "platz": "g4",
-     "text": "Sie wird immer breiter und röter"
+     "text": "Sie bleibt riesig und reglos am Horizont stehen"
     },
     {
      "id": "k5",
      "platz": "g5",
-     "text": "Sie bleibt riesig und reglos am Horizont stehen"
+     "text": "Der Umriss eines öden Strandes wird sichtbar"
     }
    ],
    "minZuege": 5,
