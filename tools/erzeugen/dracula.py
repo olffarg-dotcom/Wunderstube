@@ -55,14 +55,14 @@ T[7, 5] = [('fragen', 'Was hat Renfield verraten?', ['† Ein Vampir braucht ein
   ('folge', 'Lauf mit den Freunden zu Mina! Merke dir, was geschieht.', 'Ereignisse', ['Tür aufbrechen', 'Der Graf', 'Kreuz', 'Dunkle Wolke', 'Nebel'], '† Der Graf weicht vor dem Kreuz zurück und wird zu Nebel.')]
 # ---------------------------------------------------------------- 8 Die Falle am Piccadilly
 T[8, 1] = [('fragen', 'Was hat sich verändert?', ['† Das Schweigen hat allen geschadet.', '† Heilige Dinge tun jetzt auch ihr weh.', '† Darauf hoffen alle.'])]
-T[8, 2] = [('leiste', '† Der Schlosser ist fertig, bevor die Freunde kommen.')]
+T[8, 2] = [('leiste', '† Der Schlosser ist schon fort, wenn die anderen Freunde kommen.')]
 T[8, 3] = [('folge', 'Alles geht blitzschnell! Merke dir die Reihenfolge.', 'Ereignisse', ['Telegramm', 'Schlüssel', 'Sprung', 'Goldstücke', 'Fenster'], '† Das Gold fällt, bevor die Scheibe zerbricht.'),
   ('such', 'Der Graf ist fort. Finde fünf Dinge im Zimmer.', ['Zerbrochenes Fenster', 'Goldstücke', 'Geldscheine', 'Telegramm', 'Kreuz'], '† Das Kreuz hält Doktor Seward in der Hand. Das Telegramm liegt auf dem Tisch.')]
 # ---------------------------------------------------------------- 9 Die Jagd beginnt
 T[9, 1] = [('folge', 'Schließ die Augen und höre, was Mina hört.', 'Geräusche', ['Wellen', 'Schritte', 'Kette', 'Klirren†', 'Stille'], '† Zuerst hört sie das Wasser, zuletzt gar nichts mehr.')]
 T[9, 2] = [('such', 'Such den Grafen am Hafen! Finde fünf Dinge.', ['Strohhut', 'Große Kiste', 'Pferdewagen', 'Schimpfender Kapitän', 'Nebelbank'], '† Der Strohhut leuchtet hell über dem schwarzen Mantel.')]
 T[9, 3] = [('kurs', 'Bring die Freunde mit der Eisenbahn von Varna nach Galatz.', [(3, 9), (1, 8), (0, 5), (3, 5), (6, 3), (4, 0)], [('B', 'Berge', [(3, 7), (2, 7), (2, 6)]), ('S', 'Sumpfland†', [(4, 2), (3, 2), (3, 3)])], '† Fahr links an den Bergen vorbei. Vor Galatz geht es rechts um den Sumpf.')]
-T[9, 4] = [('fragen', 'Denk mit Mina! Warum gerade der Fluss?', ['† Auf dem Meer hört man keine Kühe.', '† Das wäre für ihn am Tag sehr gefährlich.', '† Dort ist er am stärksten.']),
+T[9, 4] = [('fragen', 'Denk mit Mina! Warum gerade der Fluss?', ['† Auf dem Meer hört man keine Kühe.', '† Seine Verfolger sind ihm schon auf der Spur.', '† Dort ist er am stärksten.']),
   ('kurs', 'Folge dem Fluss auf der Karte bis zum Borgo-Pass.', [(6, 9), (3, 8), (0, 6), (3, 4), (5, 2), (1, 0)], [('B', 'Bergkette', [(3, 7), (3, 6), (2, 6)]), ('F', 'Fels und Wald', [(4, 1), (3, 1), (3, 2)])], '† Bleib links von der Bergkette. Oben geht es rechts um den Wald.')]
 # ---------------------------------------------------------------- 10 Wettlauf mit der Sonne
 T[10, 1] = [('brett', '† Drei Paare, drei Wege. Der Professor passt auf Mina auf.')]
@@ -70,7 +70,7 @@ T[10, 2] = [('kurs', 'Steuere das Dampfboot sicher den Fluss hinauf.', [(2, 9), 
 T[10, 3] = [('fragen', 'Warum freut sich der Professor?', ['† Es ist wie eine unsichtbare Wand.', '† Was sie nicht kann, können die anderen auch nicht.', '† Darin kann Mina nichts geschehen.'])]
 T[10, 4] = [('leiste', '† Erst muss der Wagen stehen, dann kommt die Kiste dran.'),
   ('folge', 'Fünf Zeichen am Himmel und auf der Erde. Merke sie dir!', 'Zeichen', ['Schnee', 'Hufschlag', 'Wolfsgeheul', 'Rote Sonne', 'Stille'], '† Erst fällt Schnee, dann hört man die Pferde. Am Ende ist es ganz still.')]
-T[10, 5] = [('fragen', 'Was ist aus allen geworden?', ['† So bleibt der tapfere Freund bei ihnen.', '† Niemand wohnt mehr dort.', '† Er ist wie ein Großvater für ihn.'])]
+T[10, 5] = [('fragen', 'Was ist aus allen geworden?', ['† So bleibt der tapfere Freund bei ihnen.', '† Es ragt hoch über der Einöde auf.', '† Er ist wie ein Großvater für ihn.'])]
 FLAECHEN = {  # Suchbilder: Tippflächen nach den fertigen Bildern (Rechtecke x0, y0, x1, y1 in %)
  (1, 4): ([('Weißer Schnurrbart', (59, 34.6, 72, 39)), ('Spitze Ohren', (68.5, 30, 76, 34.5)), ('Schwarzer Anzug', (49, 39.1, 82.9, 60.5), (47, 60.6, 62, 78)), ('Silberne Lampe', (83, 28, 92, 50.5)),
            ('Brathuhn', (82, 60.6, 100, 68.5))], []),
