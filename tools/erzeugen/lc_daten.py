@@ -49,7 +49,7 @@ CT[7] = dict(schritte=[ue('Widerlege Thurstons Verdacht gegen Wilcox.', 'Thursto
   ('Er hat die Figur irgendwo abgeschaut.†', 'Er hat sie nur in seinem Traum gesehen, und sie entstand wie von selbst unter seinen Händen.', ['Er hat sie in einem Museum gesehen.', 'Er hat sie gekauft.'], '† Thurston wird nachdenklich.'),
   ('Er weiß alles über den Kult.†', 'Er weiß nur, was er aus den Fragen des Professors erraten hat.', ['Er will es nicht sagen.', 'Er hat ein Buch darüber.'], '† Thurston hält Wilcox nun für ehrlich.')],
   '† Achte darauf, was wirklich etwas über Wilcox’ Ehrlichkeit sagt.', anzeige='Thurstons Urteil†', stufen=('misstrauisch†', 'nachdenklich†', 'von Wilcox’ Ehrlichkeit überzeugt†'),
-  reaktion='† Das überzeugt Thurston nicht.', feste='An den Kult selbst glaubt Thurston noch nicht')])
+  reaktion='† Das überzeugt Thurston nicht.', feste='An Übernatürliches glaubt Thurston noch nicht')])
 CT[8] = dict(schritte=[tafeln('Füge zusammen, was am selben Tag geschah.', [
   ('1. März', ['Ein Erdbeben und ein Sturm erschüttern das Meer', 'Wilcox zeigt dem Professor das feuchte Relief']),
   ('23. März', ['Seeleute betreten eine unbekannte Insel', 'Wilcox fällt ins Fieber']),
@@ -161,7 +161,7 @@ DU[12] = dict(schritte=[suchbild('Alle starren zum Gipfel hinauf. Finde fünf Di
   ('Taschenfernrohr', 26, 60, 7), ('Altarstein auf dem Gipfel', 56, 14, 8), ('Metallener Zerstäuber', 52, 72, 8), ('Großer runder Abdruck', 74, 88, 10), ('Büsche, die sich gerade biegen', 66, 38, 9)], [],
   '† Drei Dinge sind unten bei den Männern. Dann folge der Schneise den Hang hinauf.', fehl=SUCH)])
 DU[13] = dict(schritte=[abfolge('Was geschieht auf dem Hügel? Merke dir die Reihenfolge.', [
-  'Die drei heben die Arme', 'Die Ziegenmelker pfeifen wild', 'Das Sonnenlicht wird schwach', 'Der Himmel wird purpurn', 'Eine Stimme ruft vom Altarstein', 'Ein Blitz schlägt in den Stein'], [2, 4, 6],
+  'Eine Gestalt hebt die Arme', 'Die Ziegenmelker pfeifen wild', 'Das Sonnenlicht wird schwach', 'Der Himmel wird purpurn', 'Eine Stimme ruft vom Altarstein', 'Ein Blitz schlägt in den Stein'], [2, 4, 6],
   '† Erst wird es dunkler und dunkler, dann kommt die Stimme, ganz zuletzt der Blitz.'),
  wahl('»VATER! VATER!«, brüllt das Ding vom Berg. Der alte Whateley hatte einst prophezeit, dass ein Kind von Lavinia dort oben nach seinem Vater rufen würde. Was war das unsichtbare Ding?', 'Wilburs Zwillingsbruder.', ['Der Geist des alten Whateley.', 'Ein Tier aus dem Zoo von Arkham.'],
   '† Denk daran, wen Lavinia damals auf die Welt brachte und wer im vernagelten Haus wuchs.', aufgabe='Armitage kennt die Antwort.')])
