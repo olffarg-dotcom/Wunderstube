@@ -27,7 +27,7 @@
 "zp01_l06": {
 "szene": "Ein stechender Schmerz im Fuß weckt Grunthe. Der Ballon sinkt! Aber der Korb hängt ganz schief, und alles liegt durcheinander. „Liegen Sie still!“, ruft er Saltner zu. Zu spät. Saltner rollt über den Rand. Nur seine Knie hängen noch in einer Seilschlinge, tausend Meter über dem Meer! Grunthe reißt seinen Fuß los und klettert an den Tauen hoch. Dort löst er ein langes Seil und lässt es schwingen, hin und her, immer näher an Saltner heran. Saltner streckt die Hände aus. Jetzt!",
 "aufloesung": "Saltner hatte das Seil! Hand über Hand zog er sich hoch. Da riss der Ballon mit lautem Zischen auf. „Wo ist Torm?“, schrie Saltner. Sie riefen und suchten. Torm war nicht mehr da, und der Fallschirm auch nicht. Dann schlug das Meer über ihnen zusammen. Die Ballonhülle schwamm auf dem Wasser wie eine riesige Schildkröte.",
-"notiz": "Unter der Ballonhülle sitzt Saltner auf einer zerbrochenen Champagnerflasche. »Hätten wir nur das ganze Zeug gleich ausgetrunken«, brummt er. Dann rollt er zur Seite und über den Rand. Wo Torm geblieben ist, erfährst du erst viel später."
+"notiz": "Unter einem Haufen Decken sitzt Saltner auf einer zerbrochenen Champagnerflasche. »Hätten wir nur das ganze Zeug gleich ausgetrunken«, brummt er. Dann rollt er zur Seite und über den Rand. Wo Torm geblieben ist, erfährst du erst viel später."
 },
 "zp02_l01": {
 "szene": "In einem Zimmer mit Blick aufs Meer liegt eine junge Frau auf dem Sofa. Sie heißt La und hat sehr große Augen. Ihr Buch sieht aus wie eine Schiefertafel mit einem Griff. Drückt sie mit dem Finger darauf, legt sich die nächste Seite um. La lernt eine Sprache von der Erde, denn sie selbst kommt vom Mars. Es ist die Sprache der Inuit. Andere Menschen haben die Martier am Pol noch nicht getroffen. „Was für ein verrücktes Durcheinander von Wörtern!“, seufzt La. Da klappt an der Wand das Telefon auf. „Komm schnell in Zimmer 20!“, ruft ihre Freundin Se. Was ist passiert?",
@@ -61,7 +61,7 @@
 },
 "zp03_l02": {
 "szene": "Die Martier haben im Eis den Fallschirm des Ballons gefunden. Lebt Torm noch? Saltner will sofort hin, mit Seil und Eispickel. Zwei Inuit helfen ihm, und La kommt mit, um zu übersetzen. Oben auf dem Gletscher sieht Saltner etwas zwischen den Steinen liegen. Er klettert hin. Aber es ist nur eine Decke aus dem Ballon. Inzwischen wollte La in eine Gletscherspalte schauen, und eine Stange ist weggerutscht. Jetzt liegt sie tief unten auf einem Felsblock, der im Eis klemmt. Ihr Kugelhelm hat sie gerettet. Aber hinaufklettern kann sie nicht. Hier ist sie viel zu schwer! Da kommt Saltner zurück und bindet sich das Seil um.",
-"aufloesung": "Saltner kniete neben ihr auf dem Felsen und wickelte sie in die Decke. „Ein zweites Seil!“, rief er nach oben. Dann zogen die anderen beide hinauf, ganz langsam. „Ich weiß, was ich Ihnen verdanke“, sagte La. Von da an hatten die Martier großen Respekt vor Saltner. Und La dachte öfter an ihn, als sie zugeben wollte.",
+"aufloesung": "Saltner kniete neben ihr auf dem Felsen. „Ein zweites Seil!“, rief er nach oben. Dann ließ er sich die Decke herunterwerfen und wickelte La hinein. Endlich zogen die anderen beide hinauf, ganz langsam. „Ich weiß, was ich Ihnen verdanke“, sagte La. Von da an hatten die Martier großen Respekt vor Saltner. Und La dachte öfter an ihn, als sie zugeben wollte.",
 "notiz": "La lernt Deutsch, und auch der jüngere der beiden Inuit kann ein paar Wörter: »Nicht hier. Warten. Nume kommen.« Ganz allein im Eis dachte La an ihren Planeten: »Noch einmal möcht' ich ihn sehen, meinen schönen Nu«."
 },
 "zp03_l03": {
@@ -75,7 +75,7 @@
 "notiz": "Jo erzählt wie ein alter Seemann. »War damals siebzehn Jahr alt«, fängt er an, und La sagt leise dazu: »Marsjahre«. Ein Marsjahr ist fast doppelt so lang wie unseres. Bei uns wäre Jo also über dreißig gewesen!"
 },
 "zp03_l05": {
-"szene": "„Wir wollten umkehren und All holen“, erzählt Jo weiter. „Aber unsere Kugel war verbeult. Erst am dritten Tag war sie repariert. Dann kamen wir vom Weg ab, und keiner weiß bis heute, warum. Zur Erde zurück ging es nicht mehr. Und der Mars stand hinter der Sonne. Da hatte unser Steuermann Mitt eine verrückte Idee: quer über die Erdbahn und ganz dicht an der Sonne vorbei! So nah war noch keiner. Wir haben es gewagt. Zwei Tage lang war es heiß wie in einem Ofen. Damit die Kugel nicht schmilzt, ließen wir sie sich schnell drehen, wie ein Hähnchen am Spieß.“",
+"szene": "„Wir wollten umkehren und All holen“, erzählt Jo weiter. „Aber unsere Kugel war verbeult. Erst am dritten Tag war sie repariert. Dann kamen wir vom Weg ab, und keiner weiß bis heute, warum. Zur Erde zurück ging es nicht mehr. Und der Mars stand hinter der Sonne. Da hatte unser Steuermann Mitt eine verrückte Idee: quer über die Erdbahn und ganz dicht an der Sonne vorbei! So nah war noch keiner. Wir haben es gewagt. Zwei Tage lang war es heiß wie in einem Ofen. Damit die Kugel nicht schmilzt, ließen wir sie sich schnell drehen.“",
 "aufloesung": "„Wir sind heimgekommen“, sagte Jo. „Aber wenn ich daran denke, habe ich sofort Durst.“ Er nahm einen großen Schluck und ging schlafen. La und Se fassten Saltner jede an einem Finger. „Gebunden!“, sagten sie zugleich. „Was soll das sein?“, fragte er. „Ein Spiel!“, lachte La. Mehr verrieten sie nicht.",
 "notiz": "»Freunde, wollen wir in sechzig Tagen auf dem Mars sein?«, fragt Mitt mit glänzenden Augen. Jo sagt dazu: »in jedem rechten Raumschifferherzen steckt die Lust, das Ungewohnte zu wagen«. Morgen fährt er wieder heim zum Mars."
 },
@@ -195,7 +195,7 @@
 "notiz": "»Man bringt ja den Martiern ganz falsche Begriffe von den Menschen bei«, sagt Saltner. Auf den Bildern wirken die Matrosen wie »fratzenhafte Gestalten, wahre Teufel«."
 },
 "zp09_l01": {
-"szene": "La sitzt an der Schreibmaschine. Ihr winziges Flügelpferd Schti hockt auf dem Bücherbrett und lacht: „Ko Bate!“ Da stürmt Saltner herein, mit einer Zeitung in der Hand. „Lesen Sie das!“, ruft er. Ell liest vor. „Erdgesindel“ nennt die Zeitung die Menschen. „Da soll doch gleich ...“, ruft Saltner, aber La hält ihn an der Hand fest. Ell liest weiter: Die Menschen seien wilde Tiere. Und das Exemplar, das man angeschaut habe, sei höchstens als Haustier zu gebrauchen. Gemeint ist Saltner! Da lacht La leise los, und Saltner lacht mit. Sie nimmt seinen Kopf zwischen die Hände. „Ich muss mir doch einmal unser Haustierchen betrachten“, sagt sie.",
+"szene": "La sitzt an der Schreibmaschine. Ihr winziges Flügelpferd Schti hockt auf dem Bücherbrett und lacht: „Ko Bate!“ Da stürmt Saltner herein, mit einer Zeitung in der Hand. „Lesen Sie das!“, ruft er. Ell ist auch da und liest vor. „Erdgesindel“ nennt die Zeitung die Menschen. „Da soll doch gleich ...“, ruft Saltner, aber La hält ihn an der Hand fest. Ell liest weiter: Die Menschen seien wilde Tiere. Und das Exemplar, das man angeschaut habe, sei höchstens als Haustier zu gebrauchen. Gemeint ist Saltner! Da lacht La leise los, und Saltner lacht mit. Sie nimmt seinen Kopf zwischen die Hände. „Ich muss mir doch einmal unser Haustierchen betrachten“, sagt sie.",
 "aufloesung": "Da mussten alle lachen. La gab Saltner einen Kuss, und seine Wut war weg. Aber sie machte sich Sorgen. So gemein hatte auf dem Mars früher niemand geschrieben. „Der Streit mit den Menschen macht uns selber böse“, sagte sie leise.",
 "notiz": "Die Zeitung behauptet: »Es sind wilde Tiere, die wir zu bändigen haben.« Und La antwortet: »Ich muß mir doch einmal unser Haustierchen betrachten«."
 },
@@ -235,7 +235,7 @@
 "notiz": "»Sie können nicht fort«, sagt Se. »Zürnen Sie mir nicht!« Saltner antwortet: »Ich zürne Ihnen nicht, geliebte Se«."
 },
 "zp10_l05": {
-"szene": "Endlich ist Saltner bei La. „Ich habe eine große Bitte“, sagt er. La weicht zurück. „Sprich sie nicht aus!“ Sie weiß es schon: Seine Briefe sollen heimlich zur Erde. „Am Nordpol hast du deine Pflicht getan“, sagt sie. „Genauso wenig kann ich jetzt für dich das Gesetz brechen.“ Saltner blickt finster vor sich hin. „Du liebst also Ell?“, fragt er. La sieht ihn mit flammenden Augen an. „Wie darfst du das fragen?“ Doch gleich wird ihr Blick traurig und zärtlich. Sie nimmt seine Hände. Wie kann sie es ihm bloß erklären?",
+"szene": "Endlich ist Saltner bei La. „Ich habe eine große Bitte“, sagt er. La weicht zurück. „Sprich sie nicht aus!“ Sie weiß es schon: Seine Briefe sollen heimlich zur Erde. „Am Nordpol hast du deine Pflicht getan“, sagt sie. „Genauso wenig kann ich jetzt für dich das Gesetz brechen.“ Saltner blickt finster vor sich hin. „Du liebst also Ell?“, fragt er. La sieht ihn mit flammenden Augen an. „Wie darfst du das fragen?“ Doch gleich wird ihr Blick traurig und zärtlich. Sie nimmt seine Hände. „Wie kann ich dir böse sein?“, sagt sie.",
 "aufloesung": "„Ich liebe nur dich“, sagte La. „Und genau darum müssen wir uns trennen.“ Denn bei ihm hätte sie ihre Heimat und ihre Freiheit aufgeben müssen. Sie küssten sich zum letzten Mal. Dann schloss sich die Tür. Ohne zu wissen, wohin, ging Saltner die Straße hinunter.",
 "notiz": "»Und dies ist das Schicksal, das uns trennt«, sagt La. »Ob wir uns wiedersehen, weiß ich nicht.«"
 },
@@ -281,7 +281,7 @@
 },
 "zp13_l01": {
 "szene": "Wie ein goldener Pfeil fliegt Las eigenes Luftschiff nach Berlin. Ihr Vater hat es ihr geschenkt. Sie und ihre Freundin Se wollen ausprobieren, wie Menschen leben. Damit niemand sie erkennt, tragen sie riesige Hüte mit Schleiern. In den Hüten steckt ein Schutz gegen die Erdschwere. Wie laut es hier ist! Es klingelt und pfeift. „Was ist das für ein Tier mit einem Menschen obendrauf?“, fragt Se entsetzt. „Ein Pferd“, sagt La. Da scheut das Pferd vor einem Martier mit Glockenhelm und wirft ihn um! Ein Schutzmann eilt herbei. In den Schaufenstern glitzert es.",
-"aufloesung": "Im Gasthaus zeigte La auf der Speisekarte auf Würstchen mit Kraut. Die hatte sich Saltner bei der Landung auf dem Mars gewünscht! Se bestellte. Vor all den Leuten schämte sie sich halb tot. Aber La drehte ihnen den Rücken zu, nahm den Schleier ab und aß. Bei Isma stand es dann in der Zeitung: Saltner wurde gesucht! Mit Luftschiffen wollte man ihn fangen. La wurde bleich.",
+"aufloesung": "Im Gasthaus zeigte La auf der Speisekarte auf Würstchen mit Kraut. Die hatte sich Saltner kurz vor der Landung auf dem Mars gewünscht! Se bestellte. Vor all den Leuten schämte sie sich halb tot. Aber La drehte ihnen den Rücken zu, nahm den Schleier ab und aß. Bei Isma stand es dann in der Zeitung: Saltner wurde gesucht! Mit Luftschiffen wollte man ihn fangen. La wurde bleich.",
 "notiz": "»Ein Paar Geselchte mit Kraut, die wenn i' hätt'«, macht Se Saltner nach. La beißt tapfer hinein: »Ich stelle mir jetzt vor, ein Mensch zu sein!«"
 },
 "zp13_l02": {
