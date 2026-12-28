@@ -6,7 +6,7 @@
  "titel": "La lernt die falsche Sprache",
  "buch": "Auf zwei Planeten (Kurd Laßwitz)",
  "bild": "buecher/auf-zwei-planeten/bilder/zp02_01_la-lernt-die-falsche-sprache.webp",
- "szene": "In einem Zimmer mit Blick aufs Meer liegt eine junge Frau auf dem Sofa. Sie heißt La und hat sehr große Augen. Ihr Buch sieht aus wie eine Schiefertafel, und die Seiten blättern sich von allein um. La lernt eine Sprache von der Erde, denn sie selbst kommt vom Mars. Es ist die Sprache der Inuit. Andere Menschen haben die Martier am Pol noch nicht getroffen. „Was für ein verrücktes Durcheinander von Wörtern!“, seufzt La. Da klappt an der Wand das Telefon auf. „Komm schnell in Zimmer 20!“, ruft ihre Freundin Se. Was ist passiert?",
+ "szene": "In einem Zimmer mit Blick aufs Meer liegt eine junge Frau auf dem Sofa. Sie heißt La und hat sehr große Augen. Ihr Buch sieht aus wie eine Schiefertafel mit einem Griff. Drückt sie mit dem Finger darauf, legt sich die nächste Seite um. La lernt eine Sprache von der Erde, denn sie selbst kommt vom Mars. Es ist die Sprache der Inuit. Andere Menschen haben die Martier am Pol noch nicht getroffen. „Was für ein verrücktes Durcheinander von Wörtern!“, seufzt La. Da klappt an der Wand das Telefon auf. „Komm schnell in Zimmer 20!“, ruft ihre Freundin Se. Was ist passiert?",
  "sternzeit": null,
  "schritte": [
   {
@@ -47,7 +47,7 @@
     }
    ],
    "tipps": [
-    "† Sie glaubt, dass alle Menschen so sprechen wie die Leute, die sie im Norden getroffen hat."
+    "† Am Pol haben die Martier bisher nur Menschen aus dem hohen Norden getroffen."
    ]
   },
   {
@@ -56,7 +56,7 @@
    "frage": "Was ist an ihrem Buch besonders?",
    "optionen": [
     {
-     "text": "Die Seiten blättern sich von allein um.",
+     "text": "Ein Druck auf den Griff, und die Seite legt sich um.",
      "richtig": true
     },
     {
@@ -67,7 +67,7 @@
     }
    ],
    "tipps": [
-    "† Sie muss beim Lesen nichts tun."
+    "† Sie braucht dafür nur einen Finger."
    ]
   }
  ],
