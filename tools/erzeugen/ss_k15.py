@@ -38,7 +38,7 @@ T[7] = dict(schritte=[abfolge('Der kleine Held: Merke dir Franks Bericht.',
   '† Lärm, Angst, hinaus – dann der Häuptling, dann der Krieger.')])
 T[8] = dict(schritte=[
  brett('Der Navajo: Wer sagt die Wahrheit? Lege jede Beobachtung zu ihrer Erklärung.',
-  [('farbe', 'Er wollte nicht gleich als Feind erkannt werden'), ('rache', 'Er wollte seinen gefallenen Bruder rächen'), ('ziel', 'Er wollte einen Häuptling treffen, keinen Weißen'), ('verrat', 'Ein echter Gefährte würde ihn nicht verraten')],
+  [('farbe', 'Er wollte nicht gleich als Feind erkannt werden'), ('rache', 'Er wollte seinen gefallenen Bruder rächen'), ('ziel', 'Er war entdeckt und fühlte sich verraten'), ('verrat', 'Ein echter Gefährte würde ihn nicht verraten')],
   [('Keine Kriegsfarben im Gesicht', 'farbe'), ('Er war noch da, als die Navajos längst gewichen waren', 'rache'),
    ('Er sah Frank neben dem bewusstlosen Häuptling und wollte schießen', 'ziel'), ('T’ab-wahgare will ihn verderben', 'verrat')],
   '† Zu jeder Beobachtung gehört eine Erklärung. Am Ende steht: Er ist ein Navajo.', art=St),

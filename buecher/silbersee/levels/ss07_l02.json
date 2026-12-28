@@ -35,10 +35,10 @@
        "text": "† Ihr kamt zu Fuß."
       }
      ],
-     "antwort": "»Das war Neugier!«"
+     "antwort": "(Er tut schwer gekränkt.)"
     },
     {
-     "einwand": "»Wir suchen nur Arbeit!«",
+     "einwand": "»Wir suchen Beschäftigung!«",
      "karten": [
       {
        "text": "Ihr wolltet unbedingt nahe am Tor sitzen.",
@@ -54,7 +54,7 @@
      "antwort": "»Dort ist Schatten!«"
     },
     {
-     "einwand": "»Ihr verdächtigt uns ohne Grund!«",
+     "einwand": "»Uns zu solchem Gesindel zu zählen, ist eine Beleidigung für uns!«",
      "karten": [
       {
        "text": "Ihr habt Haus und Hof scharf gemustert und euch bedeutungsvoll angesehen – und eben lugt einer zu den Reitern an der Furt hinaus.",

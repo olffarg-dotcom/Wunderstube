@@ -86,12 +86,12 @@
     "† Bleib unter den Bäumen am Ufer – dort ist das trübe Wasser nicht vom Boden zu unterscheiden."
    ],
    "minZuege": 13,
-   "notiz": "Droll: »Ich habe mich bis an den Fluss geschlichen und den Ort erkannt, an dem der Kanal mündet, an den großen Steinen im Wasser.« – »Von dem gestrigen Regen ist das Wasser so getrübt, dass es unter den Bäumen am Ufer gar nicht vom festen Erdboden zu unterscheiden ist. Wir schaffen das Boot hin; ich gehe allein an Land, löse den Gefangenen die Bande und bringe sie zu euch.« Zum Farmer: »Ihr kennt mich vom Arkansas her. Droll, den sie die Tante nennen. Old Firehand ist auch da, und der schwarze Tom. Wenn Ihr mir noch nicht traut, so will ich Euch losbinden.« Das Zeichen zum Angriff war der Geierschrei."
+   "notiz": "Droll: »Ich habe mich bis an den Fluss geschlichen und den Ort erkannt, an dem der Kanal mündet, an den großen Steinen im Wasser.« – »Von dem gestrigen Regen ist das Wasser so getrübt, dass es unter den Bäumen am Ufer gar nicht vom festen Erdboden zu unterscheiden ist. Wir schaffen das Boot hin; ich gehe allein an Land, löse den Gefangenen die Bande und bringe sie zu euch.« Zum Ingenieur Butler: »Ihr kennt mich vom Arkansas her. Droll, den sie die Tante nennen. Old Firehand ist auch da, und der schwarze Tom. Wenn Ihr mir noch nicht traut, so will ich Euch losbinden.« Das Zeichen zum Angriff war der Geierschrei."
   },
   {
    "mechanik": "ueberzeugen",
-   "aufgabe": "Der Farmer glaubt Droll nicht. Wähle, was Droll flüstert.",
-   "gegenueber": "Farmer Butler",
+   "aufgabe": "Der Ingenieur Butler glaubt Droll nicht. Wähle, was Droll flüstert.",
+   "gegenueber": "Ingenieur Butler",
    "anzeige": "Haltung†",
    "stufen": [
     "ablehnend†",
@@ -114,13 +114,13 @@
        "text": "† Den Wächter holen, damit er es bezeugt."
       }
      ],
-     "antwort": "(Der Farmer zögert.)"
+     "antwort": "»Mein Gott! Ist’s wahr?«"
     },
     {
-     "einwand": "»Und wer soll Euch geschickt haben?«",
+     "einwand": "»Mein Gott! Ist’s wahr?«",
      "karten": [
       {
-       "text": "»Old Firehand ist auch da, und der schwarze Tom.«",
+       "text": "»Leiser, leiser, Sir! Old Firehand ist auch da, und der schwarze Tom.«",
        "richtig": true
       },
       {
@@ -130,10 +130,10 @@
        "text": "† »Das darf ich nicht sagen.«"
       }
      ],
-     "antwort": "(Der Farmer ist noch misstrauisch.)"
+     "antwort": "(Butler kann Drolls Gesicht nicht sehen.)"
     },
     {
-     "einwand": "»Wie soll ich Euch trauen?«",
+     "einwand": "(Butler kann Drolls Gesicht nicht sehen.)",
      "karten": [
       {
        "text": "Droll schneidet die Fesseln durch.",
@@ -146,11 +146,11 @@
        "text": "† Droll geht wieder fort."
       }
      ],
-     "antwort": "(Nun glaubt er ihm.)"
+     "antwort": "(Nun glaubt man ihm.)"
     }
    ],
    "tipps": [
-    "† Leise, mit Namen, die der Farmer kennt – und mit einer Tat."
+    "† Leise, mit Namen, die Butler kennt – und mit einer Tat."
    ],
    "festeHaltung": "Droll: flüstert"
   },
@@ -162,7 +162,7 @@
     "Die Butlers nehmen die Waffen der Tramps",
     "Alle fünf suchen Deckung hinter Bäumen am Ufer",
     "Droll gibt den Geierschrei",
-    "Rechts die Rafters, links die Osagen"
+    "Rechts greifen die Rafters an, links der Osagenhäuptling mit seinen Kriegern"
    ],
    "runden": [
     5
@@ -173,7 +173,7 @@
    ]
   }
  ],
- "aufloesung": "Droll schlich bis hinter den Wächter, und der gab keinen Laut mehr von sich.† Auch einen Anführer, der nachsah, ob alles in Ordnung sei, machte Droll lautlos unschädlich. Die Butlers wollten nicht fliehen: »Glaubt Ihr, mein Bruder und ich sind solche Memmen?« Bill und der Uncle brachten Ellen im Boot in den Kanal. Dann ließ Droll ein müdes Krächzen hören wie ein Raubvogel. Von rechts und links brachen Rafters und Osagen herein; die Tramps flohen in die Nacht. Der rote Cornel aber war im Gebüsch verschwunden. Ellen hatte sich nicht gefürchtet. »Nun habe ich nichts mehr dagegen, dass sie mit zum Silbersee kommt«, sagte Old Firehand.",
+ "aufloesung": "Droll schlich bis hinter den Wächter, und der gab keinen Laut mehr von sich.† Die Butlers wollten nicht fliehen: »Glaubt Ihr, mein Bruder und ich sind solche Memmen?« Auch einen Anführer, der nachsah, ob alles in Ordnung sei, machte Droll lautlos unschädlich. Bill und der Uncle brachten Ellen im Boot in den Kanal. Dann ließ Droll ein müdes Krächzen hören wie ein Raubvogel. Von rechts griffen die Rafters an, von links der Osagenhäuptling mit den Kriegern der Cheyenne und Arapaho; die Tramps flohen in die Nacht. Der rote Cornel aber war im Gebüsch verschwunden. Ellen hatte sich nicht gefürchtet. »Nun habe ich nichts mehr dagegen, dass sie mit zum Silbersee kommt«, sagte Old Firehand.",
  "belohnung": {
   "ep": 300,
   "perlen": 30,

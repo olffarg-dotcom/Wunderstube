@@ -22,7 +22,7 @@
    "reaktion": "† Er hört zu.",
    "runden": [
     {
-     "einwand": "»Bindet sie!«",
+     "einwand": "(Die Frauen tanzen um euch wie um Gefangene.)",
      "karten": [
       {
        "text": "»Sind wir gezwungen worden, mit euch zu reiten, oder haben wir es freiwillig getan?«",
@@ -35,13 +35,13 @@
        "text": "† »Dann fliehen wir!«"
       }
      ],
-     "antwort": "(Die Krieger zögern.)"
+     "antwort": "† (Alle hören zu.)"
     },
     {
-     "einwand": "»Ihr seid unsere Gefangenen.«",
+     "einwand": "† Erinnere den großen Wolf an sein Versprechen.",
      "karten": [
       {
-       "text": "»Ich habe mit dem großen Wolf die Pfeife geraucht.«",
+       "text": "»Ich habe mit dem großen Wolf die Pfeife der Beratung geraucht.«",
        "richtig": true
       },
       {
@@ -51,27 +51,27 @@
        "text": "† »Wir fliehen bei Nacht!«"
       }
      ],
-     "antwort": "(Der Häuptling schweigt.)"
+     "antwort": "»Der Häuptling achtet das Calumet der Beratung und weiß, was er versprochen hat.«"
     },
     {
-     "einwand": "»Gebt eure Waffen ab.«",
+     "einwand": "»Bis zum Morgen sollt ihr in dem Zelt bleiben, das ich euch anweise. Ist Old Shatterhand einverstanden?«",
      "karten": [
       {
-       "text": "»Wir behalten unsere Waffen, das ist abgemacht. Und unsere Pferde bleiben beim Zelt.«",
+       "text": "»Ja. Doch verlange ich, dass unsere Pferde in der Nähe unseres Zeltes bleiben.«",
        "richtig": true
       },
       {
-       "text": "† »Nehmt sie, wir brauchen sie nicht.«"
+       "text": "† »Ja. Behaltet unsere Pferde.«"
       },
       {
-       "text": "† »Wer sie anrührt, stirbt!«"
+       "text": "† »Nein, bindet uns lieber.«"
       }
      ],
-     "antwort": "(Der Häuptling erlaubt es.)"
+     "antwort": "»Auch das will ich erlauben.«"
     }
    ],
    "tipps": [
-    "† Old Shatterhand bittet nicht und droht nicht. Er hält sich ans Versprechen und verlangt dasselbe."
+    "† Old Shatterhand bittet nicht. Er erinnert an die Pfeife der Beratung und verlangt, dass sie geachtet wird."
    ],
    "notiz": "Old Shatterhand: »Was ist das? Sind wir gezwungen worden, mit euch zu reiten, oder haben wir es freiwillig getan? Wie können die Utahs uns als Gefangene behandeln? Ich habe mit dem großen Wolf die Pfeife der Beratung geraucht.« – »Doch verlange ich, dass unsere Pferde in der Nähe unseres Zeltes bleiben.« Es galt bei den Utahs als Ehrlosigkeitserklärung, Gefangene von den Frauen umtanzen zu lassen."
   }
