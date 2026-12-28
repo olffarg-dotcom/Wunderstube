@@ -22,55 +22,55 @@
    "reaktion": "† Er hört zu.",
    "runden": [
     {
-     "einwand": "Was würdest du tun, wenn man uns hier vertreibt?",
+     "einwand": "Ich hasse die Indianer doppelt, wenn ich an den Marterpfahl denke.",
      "karten": [
       {
-       "text": "Ich würde mich wehren.",
+       "text": "Wenn jetzt jemand käme, um uns von hier zu vertreiben, was würdest du tun?",
        "richtig": true
       },
       {
-       "text": "† Ich würde sofort gehen."
+       "text": "† Das kann ich verstehen."
       },
       {
        "text": "† Das ist mir gleich."
       }
      ],
-     "antwort": "Und die Indianer dürfen das nicht?"
+     "antwort": "Mich wehren, und sollte es mein Leben kosten."
     },
     {
-     "einwand": "Gehört dir dieser Ort denn?",
+     "einwand": "Mich wehren, und sollte es mein Leben kosten.",
      "karten": [
       {
-       "text": "Nein. Dieser Wald ist nicht unser Eigentum.",
+       "text": "Und ist dieser Ort etwa dein Eigentum?",
        "richtig": true
       },
       {
-       "text": "† Ja, ich habe ihn gefunden."
+       "text": "† Das würde ich nicht wagen."
+      },
+      {
+       "text": "† Dann gehört er also dir."
+      }
+     ],
+     "antwort": "Weiß nicht, wem er gehört. Ich habe ihn gewiss nicht bezahlt."
+    },
+    {
+     "einwand": "Weiß nicht, wem er gehört. Ich habe ihn gewiss nicht bezahlt.",
+     "karten": [
+      {
+       "text": "Den Indianern gehörte alles Land. Es ist ihnen von uns genommen worden. Und wenn sie sich wehren, verurteilst du sie?",
+       "richtig": true
       },
       {
        "text": "† Er gehört dem, der die Bäume fällt."
-      }
-     ],
-     "antwort": "Wem gehörte dann alles Land?"
-    },
-    {
-     "einwand": "Wem gehörte alles Land?",
-     "karten": [
-      {
-       "text": "Den Indianern. Es ist ihnen genommen worden.",
-       "richtig": true
       },
       {
-       "text": "† Niemandem, es war leer."
-      },
-      {
-       "text": "† Den Weißen, schon immer."
+       "text": "† Niemandem, das Land war leer."
       }
      ],
-     "antwort": "Aber sie lernen nichts!"
+     "antwort": "Ist schon richtig, was du sagst, aber sie müssen fort."
     },
     {
-     "einwand": "Die Indianer lernen ja doch nichts.",
+     "einwand": "Ist schon richtig, was du sagst, aber sie müssen fort.",
      "karten": [
       {
        "text": "»Schickst du einen sechsjährigen Jungen in die Schule und schlägst ihn, wenn er nach einer Viertelstunde noch kein Professor ist?«",
@@ -83,7 +83,7 @@
        "text": "† Davon verstehe ich nichts."
       }
      ],
-     "antwort": "(Der Rafter schweigt nachdenklich.)"
+     "antwort": "† (Der Rafter hört zu.)"
     }
    ],
    "tipps": [

@@ -24,15 +24,15 @@ T[4] = dict(schritte=[brett('Pferde mit indianischer Dressur: Lege jede Karte au
   '† Knox redet, die Pferde verraten ihn.', art=St)])
 T[4]['schritte'][0]['zuglimitPuffer'] = 1
 T[5] = dict(schritte=[ue('Der große Wolf ist zornig. Antworte wie Old Shatterhand.', 'Der große Wolf', [
-  ('»Ihr habt unsere Pferde geraubt!«', '»Nur zwei der Räuber sind hier. Ich habe sie niedergeschlagen, ihr könnt sie holen.«', ['»Wir sind Weiße, uns dürft ihr nichts tun.«', '»Kommt nur, wir schießen euch nieder!«'], '»Das kann jeder sagen.«'),
-  ('»Das kann jeder sagen.«', '»Seht unsere Tiere an: ein Maultier und mein Rapphengst. Haben die Utahs je so ein Pferd besessen?«', ['»Unsere Pferde gehen euch nichts an.«', '»Wir sind Weiße, uns dürft ihr nichts tun.«'], '»Zeige dich!«'),
-  ('»Wer bist du, dass du dich versteckst?«', 'Er tritt offen auf die höchste Stelle des Felsens, damit alle ihn sehen.', ['Er bleibt in Deckung und droht.', 'Er schießt in die Luft.'], 'Die Krieger staunen.'),
-  ('»Vielleicht gehören die beiden doch zu euch.«', '»Schickt einen Mann auf unserer Spur zurück: Die beiden kamen erst nach uns.«', ['»Glaubt es oder lasst es.«', '»Dann kämpfen wir eben.«'], 'Der Häuptling überlegt.')],
+  ('»Ihr habt unsere Pferde geraubt!«', '»Nur zwei der Räuber sind hier. Ich habe sie niedergeschlagen, ihr könnt sie holen.«', ['»Wir sind Weiße, uns dürft ihr nichts tun.«', '»Kommt nur, wir schießen euch nieder!«'], '»Ich glaube dir nicht.«'),
+  ('»Ich glaube dir nicht.«', '»Seht unsere Tiere an: ein Maultier und mein Rapphengst. Haben die Utahs je so ein Pferd besessen?«', ['»Unsere Pferde gehen euch nichts an.«', '»Wir sind Weiße, uns dürft ihr nichts tun.«'], '»Dir hat die Angst den Mut genommen, dich uns zu zeigen.«'),
+  ('»Old Shatterhand kennt keine Furcht; dir aber hat die Angst den Mut genommen, dich uns zu zeigen.«', 'Er tritt offen auf die höchste Stelle des Felsens, damit alle ihn sehen.', ['Er bleibt in Deckung und droht.', 'Er schießt in die Luft.'], '(Mehrere Krieger erkennen ihn.)'),
+  ('»Du bist mit den Mördern geritten.«', '»Das ist nicht wahr. Sende einen deiner Leute auf unserer Spur zurück: Die beiden kamen erst nach uns.«', ['»Glaubt es oder lasst es.«', '»Dann kämpfen wir eben.«'], '»Das ändert nichts. Du bist ein Weißer.«')],
   '† Beweise statt Drohungen: die Gefangenen, die Pferde, die Spur – und Mut.', stufen=('zornig†', 'misstrauisch†', 'nachdenklich†'))])
 ziele = [(f'Einschuss {i}', 50, 30 + 4 * i, 3) for i in range(1, 11)]
 T[6] = dict(sternzeit=45, schritte=[suchbild('Das Zaubergewehr: Finde alle zehn Einschüsse im Ahornbäumchen.', ziele,
   [('Ein Astloch', 58, 22, 4), ('Ein Stein am Bach', 30, 85, 6), ('Ein Blatt', 65, 40, 4)],
-  '† Jede Kugel sitzt genau einen Daumen breit unter der vorigen.', fehl='Das ist kein Einschuss.')])
+  '† Jede Kugel sitzt genau einen Daumen breit über der vorigen.', fehl='Das ist kein Einschuss.')])
 T[7] = dict(schritte=[
  brett('Was ist vereinbart? Lege jede Karte auf ihre Tafel.',
   [('behalten', 'Was die Weißen behalten'), ('versprechen', 'Was sie versprechen'), ('nicht', 'Was nicht dazugehört')],

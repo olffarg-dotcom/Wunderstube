@@ -40,9 +40,9 @@ T[7] = dict(schritte=[
    'Am Fenster warten, bis der Schreiber den Zettel holt', 'Ihn mit dem Zettel in der Hand hereinrufen'], [5],
   '† Erst Faller, dann der Schreiber mit dem Zettel.'),
  ue('Der Schreiber leugnet. Überführe ihn wie Old Firehand.', 'Der falsche Haller', [
-  ('»Ich bin keinen Augenblick aus diesem Haus gekommen!«', '»Ich habe über Euch auf dem Dach gelegen und jedes Wort gehört.«', ['»Ihr seht aus wie ein Tramp.«', '»Faller hat alles verraten.«'], '»Das beweist nichts!«'),
-  ('»Das beweist nichts!«', 'Der Zettel des Cornel steckt in Eurer Tasche.', ['»Ihr habt ein schlechtes Gesicht.«', '»Faller hat alles verraten.«'], '»Den hat mir einer gegeben!«'),
-  ('»Ich bin der Schreiber Haller!«', 'Der Brief gehörte dem erschossenen Haller.', ['»Ihr schreibt zu schlecht.«', '»Ihr seid zu jung.«'], 'Der Schreiber erbleicht.')],
+  ('»Ich bin ja keinen Augenblick aus diesem Haus gekommen!«', '»Ich habe über Euch auf dem Dach gelegen und jedes Wort gehört.«', ['»Ihr seht aus wie ein Tramp.«', '»Faller hat alles verraten.«'], '† (Er sieht den Zettel in Old Firehands Hand.)'),
+  ('† (Er sieht den Zettel in Old Firehands Hand.)', '»Auf diesem Zettel steht die Antwort, die Euch der rote Cornel sendet.«', ['»Ihr habt ein schlechtes Gesicht.«', '»Das ist nur eine alte Tüte.«'], '»Ich bin ein ehrlicher Mann!«'),
+  ('»Ich bin ein ehrlicher Mann!«', '»Ein ehrlicher Mann mordet nicht. Haller wurde erschossen, weil Ihr seinen Brief brauchtet.«', ['»Ihr schreibt zu schlecht.«', '»Ihr seid zu jung.«'], '»Ich weiß kein – kein Wort von alledem!«')],
   '† Old Firehand hat gelauscht, den Zettel gefunden – und kennt den echten Haller. Faller hat geschwiegen.', feste='Der Schreiber: leugnet'),
  wahl('Wer erkennt die beiden sicher wieder?', 'Hartley, der verwundet im Nebenzimmer liegt', ['Charoy', 'Bill'], '† Wer hat sie beim Überfall gesehen?')])
 # Tippflächen nach dem echten Bild

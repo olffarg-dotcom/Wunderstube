@@ -22,10 +22,10 @@
    "reaktion": "† Er hört zu.",
    "runden": [
     {
-     "einwand": "»Wir sind geflohen wie Hasen!«",
+     "einwand": "»Wir hätten uns auf diese Utahs werfen müssen!«",
      "karten": [
       {
-       "text": "»Hätten wir uns auf die Utahs geworfen, wären wir nur mitgefangen worden.«",
+       "text": "»Da hätten wir nichts erreicht, als dass wir auch gefangen worden wären.«",
        "richtig": true
       },
       {
@@ -35,10 +35,10 @@
        "text": "† »Die anderen sind selbst schuld.«"
       }
      ],
-     "antwort": "»Aber vielleicht sind sie tot!«"
+     "antwort": "»Meinst du etwa, dass unsere Gefährten nur gefangen und nicht erschossen sind?«"
     },
     {
-     "einwand": "»Vielleicht sind sie alle tot!«",
+     "einwand": "»Meinst du etwa, dass unsere Gefährten nur gefangen und nicht erschossen sind?«",
      "karten": [
       {
        "text": "»Es fielen nur Revolverschüsse – die Gefährten leben.«",
@@ -51,10 +51,10 @@
        "text": "† »Die anderen sind selbst schuld.«"
       }
      ],
-     "antwort": "»Und was nützt uns das?«"
+     "antwort": "»Das könnte mich beruhigen!«"
     },
     {
-     "einwand": "»Was nützt es, dass wir frei sind?«",
+     "einwand": "»Das könnte mich beruhigen!«",
      "karten": [
       {
        "text": "»Frei können wir mehr für sie tun. Bei Tag suchen wir die Fährte.«",

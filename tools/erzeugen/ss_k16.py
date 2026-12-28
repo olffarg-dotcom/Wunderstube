@@ -43,8 +43,8 @@ T[7] = dict(sternzeit=45, schritte=[suchbild('Der Keller der Insel: Finde die f�
 T[8] = dict(schritte=[ue('Der „alte Donner“ soll Frieden schließen. Sprich wie Old Shatterhand – und lass dich nicht hinreißen.', 'Der alte Donner', [
   ('»Ihr habt unsere Krieger getötet!«', '»Wir haben uns nur gewehrt. Der große Wolf hat uns ohne Grund gefangen und mehrfach sein Wort gebrochen.«', ['»Pshaw! Wozu die Worte, wenn wir Waffen haben!«', '»Das ist uns gleich.«'], '»Wo sind meine Häuptlinge?«'),
   ('»Wo sind meine Häuptlinge?«', '»Wir waren im Tal der Hirsche mitten unter euch. Hier sind drei Wampumgürtel.«', ['»Pshaw! Wozu die Worte, wenn wir Waffen haben!«', '»Das sagen wir nicht.«'], '»Uff! Der Wampum der gelben Sonne!«'),
-  ('»Was verlangt ihr?«', '»Leben gegen Leben: Frieden mit Navajos und Timbabatschen, dann geben wir die Gefangenen heraus.«', ['»Ergebt euch!«', '»Krieg oder Frieden? Schnell!«'], '»Ein Häuptling gegen einen Krieger?«'),
-  ('»Hältst du mich für einen Knaben?«', '»Nein. Ein Häuptling ist nicht Mann gegen Mann zu tauschen.«', ['»Pshaw! Wozu die Worte, wenn wir Waffen haben!«', '»Dann eben nicht.«'], 'Der alte Donner denkt nach.')],
+  ('»Was verlangt ihr?«', '»Leben gegen Leben: Frieden mit Navajos und Timbabatschen, dann geben wir die Gefangenen heraus.«', ['»Ergebt euch!«', '»Krieg oder Frieden? Schnell!«'], '»Auch wir haben Gefangene gemacht. Tauschen wir sie um, Mann für Mann.«'),
+  ('»Auch wir haben Gefangene gemacht. Tauschen wir sie um, Mann für Mann.«', '»Hältst du mich für einen Knaben? Einen Häuptling tauscht man für wenigstens dreißig Krieger aus.«', ['»Pshaw! Wozu die Worte, wenn wir Waffen haben!«', '»Dann eben nicht.«'], '(Der alte Donner denkt nach.)')],
   '† Geduld und Beweise. Wer ungeduldig droht, verliert den Häuptling.', feste='Der alte Donner: finster')])
 T[9] = dict(schritte=[
  nirgends(brett('Wo ist das lange Ohr? Lege jede Karte auf ihre Tafel. Eine Karte passt nirgends.',
@@ -63,10 +63,10 @@ T[10] = dict(schritte=[
   ['»Er hat es verdient.«', '»Das geht uns nichts an.«'], '† »Er wird seine Sünde eingestehen.«'),
  wahl('Und die gefangenen Häuptlinge im Keller nebenan?', 'Sofort herausholen, ehe die dünne Mauer bricht.', ['Sie sind dort sicher.', 'Morgen holen.'], '† Die Mauer hält nur eine Zeit lang.'),
  ue('Bei Tagesanbruch: Sprich mit dem Anführer der übrigen Utahs wie Old Shatterhand.', 'Der Anführer der Utahs', [
-  ('»Wo sind unsere Häuptlinge?«', '»Deine Häuptlinge sind unsere Geiseln.«', ['»Ergebt euch, oder wir rächen uns!«', '»Das sagen wir dir nicht.«'], '»Und unsere Krieger?«'),
-  ('»Und die Krieger im Gang?«', '»Sie sind umgekommen. Nur das lange Ohr entkam.«', ['»Die kommen bald.«', '»Ergebt euch, oder wir rächen uns!«'], '»Dann kämpfen wir!«'),
-  ('»Dann kämpfen wir!«', '»Die zweihundert Navajos sind eingetroffen. Wir sind euch weit überlegen – aber wir wünschen nicht euer Blut, sondern wollen euch Frieden geben.«', ['»Ergebt euch, oder wir rächen uns!«', '»Ja, kämpfen wir.«'], '»Wie soll ich dir trauen?«'),
-  ('»Wie soll ich dir trauen?«', '»Komm mit und sprich selbst mit deinen Häuptlingen. Danach kannst du zurückkehren.«', ['»Das musst du eben.«', '»Gar nicht.«'], 'Der Anführer willigt ein.')],
+  ('»Ich weiß, dass unsere Häuptlinge eure Geiseln sind. Es sind die berühmtesten unserer Männer.«', '»Und weißt du, was mit euren Kriegern im Gang geschehen ist?«', ['»Ergebt euch, oder wir rächen uns!«', '»Ihr seht sie nie wieder.«'], '»Nein.«'),
+  ('»Nein. Ich weiß nicht, was mit unseren Kriegern im Gang geschehen ist.«', '»Der Gang stürzte ein, und das Wasser kam. Sie sind alle ertrunken. Nur das lange Ohr ist entkommen.«', ['»Die kommen bald.«', '»Das sagen wir dir nicht.«'], '† (Er hört zu.)'),
+  ('† (Er wartet, was Old Shatterhand noch sagt.)', '»Zweihundert Navajos sind eingetroffen. Wir sind euch weit überlegen, aber wir wünschen nicht euer Blut, sondern wir wollen euch Frieden geben.«', ['»Ergebt euch, oder wir rächen uns!«', '»Nun kämpfen wir.«'], '† (Er hört noch immer zu.)'),
+  ('† (Wie gewinnst du sein Vertrauen?)', '»Geh jetzt mit mir. Sprich mit deinen Häuptlingen, und dann kannst du wieder hierher zurückkehren.«', ['»Das musst du eben glauben.«', '»Leg dich gefesselt zu ihnen.«'], '»Old Shatterhand kennt keine Hinterlist. Ich traue dir und gehe mit.«')],
   '† Ehrlich, stark – und friedlich.', stufen=('misstrauisch†', 'zögernd†', 'friedlich†'))])
 # Tippflächen nach dem echten Bild
 tippflaechen(T[7],
