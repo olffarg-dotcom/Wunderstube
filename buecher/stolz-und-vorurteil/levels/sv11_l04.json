@@ -6,7 +6,7 @@
  "titel": "Fünf Minuten allein",
  "buch": "Stolz und Vorurteil (Jane Austen)",
  "bild": "buecher/stolz-und-vorurteil/bilder/sv11_04_fuenf-minuten-allein.webp",
- "szene": "Mr. Bingley kommt zum Abendessen. Mrs. Bennet hat einen Plan: Er soll mit Jane allein bleiben! Also zwinkert sie. Erst zwinkert sie Elizabeth zu. Dann zwinkert sie Kitty zu. Dann nickt sie zur Tür. Dann hustet sie laut†. „Was ist denn, Mama?“, fragt Kitty. „Warum zwinkern Sie immerzu?“ Mrs. Bennet hält still, aber nur fünf Minuten. Dann fängt sie wieder von vorne an. Jane wird rot. Elizabeth tut so, als sähe sie nichts.",
+ "szene": "Mr. Bingley kommt zum Abendessen. Mrs. Bennet hat einen Plan: Er soll mit Jane allein bleiben! Also zwinkert sie. Erst zwinkert sie Elizabeth zu. Dann zwinkert sie Kitty zu. Dann nickt sie zur Tür†. Dann hustet sie laut†. „Was ist denn, Mama?“, fragt Kitty. „Warum zwinkern Sie immerzu?“ Mrs. Bennet hält still, aber nur fünf Minuten. Dann fängt sie wieder von vorne an. Jane wird rot. Elizabeth tut so, als sähe sie nichts.",
  "sternzeit": null,
  "schritte": [
   {
@@ -15,7 +15,7 @@
    "bewegungen": [
     "Elizabeth zuzwinkern",
     "Kitty zuzwinkern",
-    "Zur Tür nicken",
+    "Zur Tür nicken†",
     "Laut husten†"
    ],
    "runden": [
