@@ -19,7 +19,7 @@ T[2] = dict(schritte=[
  wahl('Wer schickte das Modell auf seine Reise?', 'Der Psychologe', ['Der Zeitreisende', 'Filby'],
   '† Der Zeitreisende führte nur den Finger eines anderen an den Hebel.')])
 T[3] = dict(schritte=[
- brett('Wohin ist das Modell gereist? Ordne: Was spricht dagegen, und wie erklärt es der Zeitreisende?', [('ein', 'Einwand'), ('erk', 'Erklärung')], [
+ brett('Wohin ist das Modell gereist? Ordne: Was spricht dagegen, und wie erklären es der Zeitreisende und der Psychologe?', [('ein', 'Einwand'), ('erk', 'Erklärung')], [
   ('Wäre es in die Zukunft gereist, stünde es noch hier, weil es diese Zeit hätte durchwandern müssen.', 'ein'),
   ('Wäre es in die Vergangenheit gereist, hätten wir es letzten Donnerstag sehen müssen.', 'ein'),
   ('… und schon, als wir ins Zimmer kamen.', 'ein'),
@@ -28,7 +28,7 @@ T[3] = dict(schritte=[
   ('Das Modell reist fünfzig- oder hundertmal so schnell durch die Zeit wie wir.', 'erk'),
   ('Darum ist sein Eindruck auch nur ein Fünfzigstel oder Hundertstel so stark.', 'erk'),
   ('Eine Wahrnehmung unter der Schwelle.', 'erk')],
-  '† Die Gäste fragen „Wo ist es dann?“ – der Zeitreisende vergleicht mit Dingen, die zu schnell sind, um sie zu sehen.', art=St),
+  '† Die Gäste fragen „Wo ist es dann?“ – der Psychologe vergleicht mit Dingen, die zu schnell sind, um sie zu sehen.', art=St),
  suchbild('Im Laboratorium: Finde die sechs Dinge.', [
   ('die große Maschine', 50, 55, 14), ('Teile aus Nickel', 36, 48, 5), ('Teile aus Elfenbein', 62, 50, 5),
   ('gewundene Kristallstangen', 22, 70, 6), ('Zeichnungen', 78, 72, 6), ('die hochgehaltene Lampe', 70, 20, 6)],
