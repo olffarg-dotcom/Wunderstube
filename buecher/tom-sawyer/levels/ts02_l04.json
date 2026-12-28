@@ -6,17 +6,17 @@
  "titel": "Der Kneifkäfer",
  "buch": "Tom Sawyers Abenteuer (Mark Twain)",
  "bild": "buecher/tom-sawyer/bilder/ts02_04_der-kneifkaefer.webp",
- "szene": "Die Predigt ist lang und trocken. Tom holt seinen Schatz aus einer Schachtel: einen großen schwarzen Kneifkäfer. Der zwickt ihn sofort in den Finger und landet mitten im Gang auf dem Rücken. Da kommt ein gelangweilter Pudel vorbei. Er schnuppert an dem Käfer. Er springt zurück. Er schnappt danach. Er legt sich hin und stupst ihn mit der Pfote. Die ganze Kirche schaut heimlich zu.",
+ "szene": "Die Predigt ist lang und trocken. Tom holt seinen Schatz aus einer Schachtel: einen großen schwarzen Kneifkäfer. Der zwickt ihn sofort in den Finger und landet mitten im Gang auf dem Rücken. Auch andere Leute, die sich nicht für die Predigt interessieren, beäugen ihn. Da kommt ein gelangweilter Pudel vorbei. Er geht um den Käfer herum. Er schnuppert an ihm. Er schnappt danach, noch einmal und noch einmal. Dann legt er sich auf den Bauch, den Käfer zwischen den Pfoten.",
  "sternzeit": null,
  "schritte": [
   {
    "mechanik": "abfolge",
    "aufgabe": "Merke dir, was der Pudel mit dem Käfer macht.",
    "bewegungen": [
+    "Herumgehen",
     "Schnuppern",
-    "Zurückspringen",
     "Schnappen",
-    "Mit der Pfote stupsen"
+    "Hinlegen"
    ],
    "runden": [
     2,
@@ -25,7 +25,7 @@
    ],
    "anzeigeMs": 1600,
    "tipps": [
-    "† Erst ist der Pudel vorsichtig. Das Stupsen kommt zuletzt, als er sich hinlegt."
+    "† Erst ist der Pudel vorsichtig und geht um den Käfer herum. Das Hinlegen kommt zuletzt."
    ],
    "notiz": "Dieses Kapitel fehlte in der deutschen Ausgabe von 1908, wir haben es neu übersetzt. Vor dem Käfer hatte Tom schon eine Fliege gefangen: »die Fliege eine Kriegsgefangene«, heißt es. Der rennende Pudel war »nur noch ein wolliger Komet«. Nur eins nahm Tom ihm übel. Dass er mit dem Käfer spielte, war in Ordnung, »aber anständig fand er es nicht von ihm, dass er ihn mitgenommen hatte«."
   }
