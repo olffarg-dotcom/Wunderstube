@@ -72,6 +72,7 @@ const google = { entzogen: false, scope: SCOPE, erneuert: 0, drive: null, schrei
   google.anmeldung = 'ja'; google.scope = ''; await h.verbinden(); await h.einst();
   pruefe('ohne Haken für den App-Ordner: nicht verbunden', /Mit Google verbinden/.test(await h.text()));
   google.scope = SCOPE; await h.verbinden();
+  const t0 = Date.now(); await warteBis(() => google.drive); if (process.env.LAUT) console.log('hochgeladen nach', 700 + Date.now() - t0, 'ms');
   pruefe('verbunden, Stand hochgeladen', google.drive && google.drive.perlen === 11, JSON.stringify(google.drive && google.drive.perlen));
   pruefe('Gerät steht im Online-Stand', google.drive && google.drive.geraet === 'Android-Handy');
   pruefe('Adresse ohne Reste', h.p.url() === url, h.p.url());
