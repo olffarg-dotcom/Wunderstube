@@ -74,7 +74,8 @@ export async function onRequest({ request, env, params }) {
     if (!geheimnis || !vorgang || vorgang !== url.searchParams.get('state')) return ende('fehler');
     if (url.searchParams.get('error')) return ende(url.searchParams.get('error') === 'access_denied' ? 'abgebrochen' : 'fehler');
     const { ok, j } = await google({ grant_type: 'authorization_code', code: url.searchParams.get('code') || '', redirect_uri: zurueck }, geheimnis);
-    if (!ok) { console.log('Google lehnt den Code ab:', j.error); return ende(j.error === 'invalid_client' ? 'schluessel' : 'fehler'); // schluessel: GOOGLE_CLIENT_SECRET stimmt nicht }
+    // schluessel: GOOGLE_CLIENT_SECRET stimmt nicht
+    if (!ok) { console.log('Google lehnt den Code ab:', j.error); return ende(j.error === 'invalid_client' ? 'schluessel' : 'fehler'); }
     if (!(j.scope || '').split(' ').includes(SCOPE)) return ende('ohne-ordner');
     if (!j.refresh_token) return ende('fehler');
     return ende('verbunden', [cookie(DAUER, await verschluesseln(j.refresh_token, geheimnis), TAGE_400, 'Strict')]);
