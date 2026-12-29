@@ -50,5 +50,5 @@ T[8] = dict(schritte=[
 
 # Tippflächen nach dem echten Bild s5_01 (Gemini, 14.12.2026): Silver und die rote Mütze sind im Boot zu klein, darum nur die Gig
 tippflaechen(T[1],
-  [('Die Hispaniola', (43, 33, 95, 58)), ('Der Jolly Roger am Mast', (55, 26, 65, 32.5)), ('Die Gig an der Schiffsseite', (49, 58.5, 64, 66.5)), ('Der Papagei', (79, 68, 94, 83)), ('Die weiße Klippe', (4, 12, 45, 39.5))],
+  [('Die Hispaniola', (45.1, 33, 95, 58)), ('Der Jolly Roger am Mast', (55, 26, 65, 32.5)), ('Die Gig an der Schiffsseite', (49, 58.5, 64, 66.5)), ('Der Papagei', (79, 68, 94, 83)), ('Die weiße Klippe', (4, 12, 45, 39.5))],
   [('Nebel', (0, 39, 16, 50)), ('das Fernrohr', (18, 70, 47, 80))])

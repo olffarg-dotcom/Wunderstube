@@ -47,6 +47,6 @@ T[4] = dict(schritte=[
   '† Er war müde und wollte die Geschichte in einem Zug erzählen.')])
 # Tippflächen nach dem echten Bild zm01_03_das-laboratorium (Prozent, Rechtecke um die ganzen Gegenstände)
 tippflaechen(T[3], [
-  ('die große Maschine', [(10, 36, 90, 62), (12, 62, 62, 70)]), ('Teile aus Nickel', (40, 78, 67, 86)), ('Teile aus Elfenbein', [(55, 81, 75, 93), (75, 81, 83, 86)]),
-  ('gewundene Kristallstangen', [(63, 69.5, 86, 75), (86, 69, 100, 77)]), ('Zeichnungen', [(60, 62, 100, 69), (0, 39, 15, 44)]), ('die hochgehaltene Lampe', (43, 19, 53, 32))],
-  [('Pfeife', (75, 86, 85, 92)), ('Weinglas', (87, 82, 98, 98))])
+  ('die große Maschine', [(53, 52.1, 74, 61.9), (24, 58.6, 52.9, 66.7), (5, 72.3, 95, 94)]), ('Teile aus Nickel', (69, 62, 90, 66), (9, 64.5, 23.9, 72.2), (24, 66.8, 37, 72.2)), ('Teile aus Elfenbein', [(59, 64.3, 68.9, 69.5), (42.5, 66.8, 51, 70.4), (58, 47.6, 61.2, 51.8)]),
+  ('gewundene Kristallstangen', [(69, 30, 87, 42.9), (48, 41.8, 68.9, 46)]), ('Zeichnungen', [(70.1, 43, 86.4, 52), (61.4, 46.1, 70.1, 50)]), ('die hochgehaltene Lampe', (56, 19, 67, 35))],
+  [('Pfeife', (86.5, 47.1, 98.5, 50)), ('Weinglas', (91.1, 38.5, 97.5, 47))])

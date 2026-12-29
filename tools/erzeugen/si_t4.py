@@ -68,5 +68,5 @@ T[8] = dict(schritte=[
 
 # Tippflächen nach dem echten Bild s4_04 (Gemini, 14.12.2026)
 tippflaechen(T[4],
-  [('Britische Flagge', (29, 7, 75, 30)), ('Bibel', (63, 58.5, 76, 65.5)), ('Knäuel Bindfaden', (14, 69, 27, 77)), ('Tinte', (33.5, 76.5, 40, 81)), ('Federn', (33, 80, 49.5, 84)), ('Logbuch', (40.5, 74.5, 67, 82.5)), ('Tabakpakete', (67, 71, 88, 80))],
+  [('Britische Flagge', (29, 7, 75, 30)), ('Bibel', (63, 58.5, 76, 65.5)), ('Knäuel Bindfaden', (14, 69, 27, 77)), ('Tinte', (33.5, 76.5, 40, 79.9)), ('Federn', (33, 80, 49.5, 84)), ('Logbuch', (40.5, 74.5, 67, 79.9), (49.6, 79.9, 67, 82.5)), ('Tabakpakete', (67, 71, 88, 80))],
   [('Musketen an der Wand', (76, 48, 97, 69)), ('Brennholz', (0, 60, 24, 69))])
