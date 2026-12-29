@@ -19,12 +19,107 @@
   "text": "Ein alter, rauer Seemann mit Seekiste, der im „Admiral Benbow“ wohnt. Auf seinem Arm steht „Billy Bones“."
  },
  {
+  "name": "Jims Vater",
+  "art": "person",
+  "suche": [
+   "Jims Vater hielt den Gasthof"
+  ],
+  "text": "Ihm gehört der Gasthof „Admiral Benbow“.",
+  "sucheOriginal": [
+   "mein Vater den Gasthof"
+  ]
+ },
+ {
+  "name": "Der Seemann mit nur einem Bein",
+  "art": "person",
+  "suche": [
+   "einem Seemann mit nur einem Bein"
+  ],
+  "text": "Der Kaptein lässt Jim nach ihm Ausschau halten.",
+  "sucheOriginal": [
+   "einem Bein«, und wenn"
+  ]
+ },
+ {
   "name": "Doktor Livesey",
   "art": "person",
   "suche": [
    "Livesey"
   ],
   "text": "Arzt aus der Gegend, ruhig und bestimmt."
+ },
+ {
+  "name": "Taylor",
+  "art": "person",
+  "suche": [
+   "mit dem alten Gärtner Taylor"
+  ],
+  "text": "Ein alter Gärtner.",
+  "sucheOriginal": [
+   "Taylor fortfuhr, mit"
+  ]
+ },
+ {
+  "name": "Der Schwarze Hund",
+  "art": "person",
+  "suche": [
+   "Der Schwarze Hund!"
+  ],
+  "text": "Ein Mann mit blassem, käsigem Gesicht. Zwei Finger fehlen ihm. Er kennt den Kaptein.",
+  "sucheOriginal": [
+   "Schwarze Hund erscheint"
+  ]
+ },
+ {
+  "name": "Kapitän Flint",
+  "art": "person",
+  "suche": [
+   "dem alten Flint sein erster Steuermann"
+  ],
+  "text": "Der Kaptein war sein erster Steuermann.",
+  "sucheOriginal": [
+   "alten Flint ganze Mannschaft"
+  ]
+ },
+ {
+  "name": "Jims Mutter",
+  "art": "person",
+  "suche": [
+   "Später ging er mit seiner Mutter ins Dorf"
+  ],
+  "text": "Sie geht mit Jim ins Dorf.",
+  "sucheOriginal": [
+   "meiner Mutter sofort"
+  ]
+ },
+ {
+  "name": "Pew",
+  "art": "person",
+  "suche": [
+   "der Pew hieß"
+  ],
+  "text": "Der Blinde. Seine Gefährten lassen ihn allein zurück.",
+  "sucheOriginal": [
+   "Pew! Sie sind uns zuvorgekommen"
+  ],
+  "zuerst": {
+   "suche": [
+    "kam ein Blinder die Straße entlang"
+   ],
+   "text": "Er greift nach Jims Hand und hält sie fest wie ein Schraubstock.",
+   "name": "Der Blinde"
+  }
+ },
+ {
+  "name": "Inspektor Dance",
+  "art": "person",
+  "suche": [
+   "Zollbeamte unter Inspektor Dance"
+  ],
+  "text": "Er führt die Zollbeamten an.",
+  "sucheOriginal": [
+   "Dance hatte Nachricht"
+  ]
  },
  {
   "name": "Squire Trelawney",
@@ -51,6 +146,61 @@
   "text": "Ein Seemann mit nur einem Bein, der in Bristol eine Schenke hat."
  },
  {
+  "name": "Blandly",
+  "art": "person",
+  "suche": [
+   "Blandly hat sie gefunden"
+  ],
+  "text": "Er hat für den Squire das Schiff und den Kapitän gefunden.",
+  "sucheOriginal": [
+   "Blandly, der mir die"
+  ]
+ },
+ {
+  "name": "Steuermann Arrow",
+  "art": "person",
+  "suche": [
+   "einen Steuermann namens Arrow"
+  ],
+  "text": "Der Steuermann der Hispaniola.",
+  "sucheOriginal": [
+   "Arrow. Ich habe einen"
+  ]
+ },
+ {
+  "name": "Der Lehrjunge",
+  "art": "person",
+  "suche": [
+   "Als er den fremden Lehrjungen sah"
+  ],
+  "text": "Er soll an Jims Stelle im Gasthof helfen.",
+  "sucheOriginal": [
+   "diesen Jungen sah,"
+  ]
+ },
+ {
+  "name": "Morgan",
+  "art": "person",
+  "suche": [
+   "Dann fragte er den alten Morgan aus"
+  ],
+  "text": "Ein alter Matrose.",
+  "sucheOriginal": [
+   "Morgan! Ihr habt ja"
+  ]
+ },
+ {
+  "name": "Harry",
+  "art": "person",
+  "suche": [
+   "»Harry, lauf ihm nach!«"
+  ],
+  "text": "Silver schickt ihn dem Flüchtenden hinterher.",
+  "sucheOriginal": [
+   "Harry, lauf ihm nach"
+  ]
+ },
+ {
   "name": "Kapitän Smollett",
   "art": "person",
   "suche": [
@@ -67,12 +217,111 @@
   "text": "Ein erfahrener Seemann an Bord der Hispaniola."
  },
  {
+  "name": "Käpp'n Flint, der Papagei",
+  "art": "person",
+  "suche": [
+   "Ich nenne ihn Käpp"
+  ],
+  "text": "Silvers Papagei. Er heißt nach dem berühmten Seeräuber.",
+  "sucheOriginal": [
+   "sein Papagei in einem"
+  ]
+ },
+ {
+  "name": "Hiob Anderson",
+  "art": "person",
+  "suche": [
+   "Hiob Anderson"
+  ],
+  "text": "Der Bootsmann der Hispaniola.",
+  "sucheOriginal": [
+   "Hiob Andersen schien"
+  ]
+ },
+ {
+  "name": "Dick",
+  "art": "person",
+  "suche": [
+   "einen jungen Matrosen namens Dick"
+  ],
+  "text": "Ein junger Matrose. Silver hat ihn überredet.",
+  "sucheOriginal": [
+   "Dick ist unser,« sagte"
+  ]
+ },
+ {
+  "name": "Joyce und Hunter",
+  "art": "person",
+  "suche": [
+   "Redruth, Joyce und Hunter"
+  ],
+  "text": "Zwei Diener des Squire.",
+  "sucheOriginal": [
+   "Joyce und Hunter mit"
+  ]
+ },
+ {
+  "name": "Tom",
+  "art": "person",
+  "suche": [
+   "ein Matrose namens Tom"
+  ],
+  "text": "Ein ehrlicher Matrose. Er will nicht gegen seine Pflicht handeln.",
+  "sucheOriginal": [
+   "Tom war bei dem Schrei"
+  ]
+ },
+ {
+  "name": "Alan",
+  "art": "person",
+  "suche": [
+   "Das wird Alan sein"
+  ],
+  "text": "Ein anderer ehrlicher Matrose.",
+  "sucheOriginal": [
+   "nehme an, das wird Alan"
+  ]
+ },
+ {
   "name": "Ben Gunn",
   "art": "person",
   "suche": [
    "Ben Gunn"
   ],
   "text": "Ein seltsamer, verwilderter Mann, dem Jim auf der Insel begegnet."
+ },
+ {
+  "name": "Abraham Gray",
+  "art": "person",
+  "suche": [
+   "Ich meine dich, Abraham Gray"
+  ],
+  "text": "Ein Matrose. Der Kapitän ruft ihn, und er läuft zu ihm.",
+  "sucheOriginal": [
+   "meine dich, Abraham Gray"
+  ]
+ },
+ {
+  "name": "Der Mann mit der roten Mütze",
+  "art": "person",
+  "suche": [
+   "der Mann mit der roten Mütze"
+  ],
+  "text": "Er streitet betrunken mit Israel Hands.",
+  "sucheOriginal": [
+   "roten Nachtmütze auf"
+  ]
+ },
+ {
+  "name": "George Merry",
+  "art": "person",
+  "suche": [
+   "Der lange George Merry"
+  ],
+  "text": "Ein langer Mann mit gelben Augen. Er spricht für die Mannschaft gegen Silver.",
+  "sucheOriginal": [
+   "Merry! Und du, der"
+  ]
  },
  {
   "name": "Admiral Benbow",

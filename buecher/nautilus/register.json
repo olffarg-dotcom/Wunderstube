@@ -1,5 +1,17 @@
 [
  {
+  "name": "Kapitän Baker",
+  "art": "person",
+  "suche": [
+   "hält Kapitän Baker vom Dampfer"
+  ],
+  "text": "Er begegnet dem gewaltigen Gegenstand vor Australien.",
+  "werk": "nautilus1",
+  "sucheOriginal": [
+   "Baker glaubte anfangs"
+  ]
+ },
+ {
   "name": "Pierre Arronax",
   "art": "person",
   "suche": [
@@ -35,12 +47,120 @@
   "text": "Kommandant der Fregatte Abraham Lincoln."
  },
  {
+  "name": "Marinesekretär Hobson",
+  "art": "person",
+  "suche": [
+   "Marinesekretär J. B. Hobson"
+  ],
+  "text": "Er schreibt Arronax, dass an Bord eine Kabine für ihn bereitsteht.",
+  "werk": "nautilus1",
+  "sucheOriginal": [
+   "J. B. Hobson"
+  ]
+ },
+ {
+  "name": "Der Steward",
+  "art": "person",
+  "suche": [
+   "Ein Steward, stumm"
+  ],
+  "text": "Er bringt den drei Gefangenen Kleider und Essen und sagt kein Wort.",
+  "werk": "nautilus1",
+  "sucheOriginal": [
+   "Steward trat ein und"
+  ]
+ },
+ {
   "name": "Kapitän Nemo",
   "art": "person",
   "suche": [
    "Nemo"
   ],
   "text": "Der Kommandant des Nautilus."
+ },
+ {
+  "name": "Der Lieutenant",
+  "art": "person",
+  "suche": [
+   "sondern sein Lieutenant"
+  ],
+  "text": "Er dient unter Nemo. Jeden Morgen sucht er den Horizont ab und sagt denselben Satz.",
+  "werk": "nautilus1",
+  "sucheOriginal": [
+   "Nautron respoc lorni"
+  ]
+ },
+ {
+  "name": "La Pérouse",
+  "art": "person",
+  "suche": [
+   "die Schiffe von La Pérouse"
+  ],
+  "text": "Ein Seefahrer. Er kehrte mit seinen beiden Schiffen nie zurück.",
+  "werk": "nautilus1",
+  "sucheOriginal": [
+   "La Pérouse's Freund"
+  ]
+ },
+ {
+  "name": "Kapitän Dillon und Dumont d'Urville",
+  "art": "person",
+  "suche": [
+   "Kapitän Dillon"
+  ],
+  "text": "Zwei Seefahrer. Sie haben bei Vanikoro Reste der Schiffe gefunden.",
+  "werk": "nautilus1",
+  "sucheOriginal": [
+   "Dillon, welcher zuerst"
+  ]
+ },
+ {
+  "name": "Der Inder",
+  "art": "person",
+  "suche": [
+   "Dieser Inder, Herr Professor"
+  ],
+  "text": "Nemo sagt von ihm, dass er in einem Land von Unterdrückten lebt.",
+  "werk": "nautilus2",
+  "sucheOriginal": [
+   "ein Indier, ein Schwarzer"
+  ]
+ },
+ {
+  "name": "Herr Lesseps",
+  "art": "person",
+  "suche": [
+   "Herr Lesseps"
+  ],
+  "text": "Er baut den Kanal von Suez.",
+  "werk": "nautilus2",
+  "sucheOriginal": [
+   "Lesseps zu Stande gebracht"
+  ]
+ },
+ {
+  "name": "Nicolas, der Taucher",
+  "art": "person",
+  "suche": [
+   "Taucher Nicolas vom Kap Matapan"
+  ],
+  "text": "Ein kühner Taucher vom Kap Matapan. Man kennt ihn auf allen Kykladen.",
+  "werk": "nautilus2",
+  "sucheOriginal": [
+   "Nicolas, vom Cap Matapan"
+  ]
+ },
+ {
+  "name": "Die Frau auf dem Bild",
+  "art": "person",
+  "suche": [
+   "das Bild einer jungen Frau mit zwei kleinen Kindern"
+  ],
+  "text": "Ihr Bild hängt in Nemos Zimmer. Zwei kleine Kinder sind bei ihr.",
+  "werk": "nautilus2",
+  "sucheOriginal": [
+   "noch jungen Frau nebst"
+  ]
  },
  {
   "name": "Abraham Lincoln",

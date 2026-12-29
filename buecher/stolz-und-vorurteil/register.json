@@ -91,7 +91,14 @@
   "text": "Mr. Bingleys Schwester. Sie ist elegant und schaut auf die Bennets herab. Im Buch heißt sie meist Miss Bingley.",
   "sucheOriginal": [
    "Miss Bingley"
-  ]
+  ],
+  "zuerst": {
+   "suche": [
+    "seine zwei Schwestern in feinen Kleidern"
+   ],
+   "text": "Sie kommen in feinen Kleidern mit Mr. Bingley zum Ball.",
+   "name": "Mr. Bingleys zwei Schwestern"
+  }
  },
  {
   "name": "Mr. Darcy",
@@ -113,6 +120,17 @@
   "text": "Elizabeths beste Freundin, siebenundzwanzig Jahre alt und sehr nüchtern.",
   "sucheOriginal": [
    "Charlotte"
+  ]
+ },
+ {
+  "name": "Der Diener aus Netherfield",
+  "art": "person",
+  "suche": [
+   "kommt ein Diener mit einem Briefchen"
+  ],
+  "text": "Er bringt beim Frühstück einen Brief für Jane.",
+  "sucheOriginal": [
+   "der Diener trat mit"
   ]
  },
  {
@@ -173,6 +191,28 @@
   ]
  },
  {
+  "name": "Der alte Mr. Darcy",
+  "art": "person",
+  "suche": [
+   "Der alte Mr. Darcy hatte ihn lieb"
+  ],
+  "text": "Mr. Darcys Vater. Mr. Wickham erzählt, dass er ihn lieb hatte wie einen Sohn.",
+  "sucheOriginal": [
+   "der verstorbene Mr. Darcy"
+  ]
+ },
+ {
+  "name": "Mr. Wickhams Vater",
+  "art": "person",
+  "suche": [
+   "sein Vater war dort Verwalter"
+  ],
+  "text": "Er war Verwalter in Pemberley.",
+  "sucheOriginal": [
+   "er gab alles auf, um"
+  ]
+ },
+ {
   "name": "Georgiana Darcy",
   "art": "person",
   "suche": [
@@ -195,6 +235,17 @@
   ]
  },
  {
+  "name": "Miss King",
+  "art": "person",
+  "suche": [
+   "einer Miss King schöne Augen"
+  ],
+  "text": "Sie hat gerade zehntausend Pfund geerbt.",
+  "sucheOriginal": [
+   "plötzlich zehntausend"
+  ]
+ },
+ {
   "name": "Maria Lucas",
   "art": "person",
   "suche": [
@@ -207,12 +258,45 @@
   ]
  },
  {
+  "name": "Miss de Bourgh",
+  "art": "person",
+  "suche": [
+   "Miss de Bourgh sah blass"
+  ],
+  "text": "Lady Catherines Tochter. Sie sieht blass und schlecht gelaunt aus.",
+  "sucheOriginal": [
+   "Miss de Bourgh, was"
+  ]
+ },
+ {
+  "name": "Miss de Bourghs Begleiterin",
+  "art": "person",
+  "suche": [
+   "Tochter und deren Begleiterin"
+  ],
+  "text": "Sie sitzt mit Miss de Bourgh im Wagen.",
+  "sucheOriginal": [
+   "Jenkinson Miss de Bourghs"
+  ]
+ },
+ {
   "name": "Oberst Fitzwilliam",
   "art": "person",
   "suche": [
    "Oberst Fitzwilliam"
   ],
   "text": "Mr. Darcys Vetter, fröhlich und gesprächig."
+ },
+ {
+  "name": "Der Onkel auf dem Land",
+  "art": "person",
+  "suche": [
+   "ein Onkel Anwalt auf dem Land"
+  ],
+  "text": "Ein Onkel von Elizabeth. Er ist Anwalt.",
+  "sucheOriginal": [
+   "ihr Onkel sei Anwalt"
+  ]
  },
  {
   "name": "Mr. Wickham: was der Brief verrät",
@@ -238,12 +322,45 @@
   ]
  },
  {
+  "name": "Das Zimmermädchen",
+  "art": "person",
+  "suche": [
+   "Heimlich fragte sie am Abend das Zimmermädchen"
+  ],
+  "text": "Elizabeth fragt sie, ob die Familie in Pemberley ist.",
+  "sucheOriginal": [
+   "Zimmermädchen, ob Pemberley"
+  ]
+ },
+ {
+  "name": "Die vier Kinder der Gardiners",
+  "art": "person",
+  "suche": [
+   "Ihre vier Kinder bleiben bei Jane"
+  ],
+  "text": "Sie bleiben während der Reise bei Jane.",
+  "sucheOriginal": [
+   "vier Kindern in Longbourn"
+  ]
+ },
+ {
   "name": "Mrs. Reynolds",
   "art": "person",
   "suche": [
    "Mrs. Reynolds"
   ],
   "text": "Haushälterin in Pemberley. Sie kennt Mr. Darcy, seit er vier Jahre alt war."
+ },
+ {
+  "name": "Der Eilbote",
+  "art": "person",
+  "suche": [
+   "Ein Eilbote bringt einen Brief"
+  ],
+  "text": "Er bringt den Brief von Onkel Gardiner.",
+  "sucheOriginal": [
+   "ein Eilbote von Mr"
+  ]
  },
  {
   "name": "Mrs. Younge",

@@ -677,7 +677,8 @@
     const schliessen = () => { o.remove(); if (zu) zu(); };
     const st = K.stand(), lv = Buecher.alle().flatMap(x => x.levels);
     const erreicht = ab => { const i = lv.findIndex(l => l.id === ab); return i >= 0 && ((st.sterne[ab] || 0) > 0 || i === 0 || lv[i].level === 1 && lv[i].kapitel === 1 || (st.sterne[lv[i - 1].id] || 0) > 0); };
-    const da = w.register.filter(e => alles || erreicht(e.ab) || gehoert(e.hoer)), fehlt = alles ? 0 : w.register.filter(e => e.ab || pos).length - da.length;
+    // frueh: schon erwähnt, aber noch nicht vorgestellt → nur, was bis dahin bekannt ist (evtl. noch ohne Namen)
+    const da = w.register.map(e => alles || erreicht(e.ab) || gehoert(e.hoer) ? e : e.frueh && erreicht(e.frueh.ab) ? Object.assign({}, e, { name: e.frueh.name || e.name, text: e.frueh.text }) : null).filter(Boolean), fehlt = alles ? 0 : w.register.filter(e => e.ab || pos).length - da.length;
     const gruppe = (art, titel) => { const l = da.filter(e => e.art === art); return l.length ? [$('h3', { text: titel }), ...l.map(e => $('div', { class: 'reg-eintrag' }, $('b', { text: e.name }), $('p', { text: e.text })))] : null; };
     const o = $('div', { class: 'overlay', role: 'dialog', 'aria-label': 'Personen und Orte' },
       $('div', { class: 'karton register' }, $('h2', { text: 'Personen & Orte' }), $('p', { class: 'hinweis-klein', text: w.titel }),

@@ -120,7 +120,13 @@
   "text": "Der Kapitän des Raumschiffs „Komet“. Er erzählt gern Abenteuer.",
   "sucheOriginal": [
    "Ingenieurs Jo"
-  ]
+  ],
+  "zuerst": {
+   "suche": [
+    "sagte Jo, der Bootsführer"
+   ],
+   "text": "Der Bootsführer der Martier, die zwei Männer aus dem Meer geholt haben."
+  }
  },
  {
   "name": "All",
@@ -241,6 +247,160 @@
   "text": "So nennen sich die Bewohner des Mars selbst. Ein Mensch heißt bei ihnen „Bat“.",
   "sucheOriginal": [
    "»Se, Nume.«"
+  ]
+ },
+ {
+  "name": "Tam",
+  "art": "person",
+  "suche": [
+   "meinen Freund Tam"
+  ],
+  "text": "Ein Freund von Jo. Bei der ersten Erdfahrt packte ihn ein Eisbär.",
+  "sucheOriginal": [
+   "Tam vom Schlitten gerissen"
+  ]
+ },
+ {
+  "name": "Mitt",
+  "art": "person",
+  "suche": [
+   "unser Steuermann Mitt"
+  ],
+  "text": "Der Steuermann auf Jos erster Erdfahrt.",
+  "sucheOriginal": [
+   "Mitt hieß er, der später"
+  ]
+ },
+ {
+  "name": "Der Telegrammbote",
+  "art": "person",
+  "suche": [
+   "ein Telegrammbote"
+  ],
+  "text": "Er bringt Isma ein Telegramm.",
+  "sucheOriginal": [
+   "Telegraphenbote kam"
+  ]
+ },
+ {
+  "name": "Ells Mutter",
+  "art": "person",
+  "suche": [
+   "Meine Mutter war eine deutsche Erzieherin"
+  ],
+  "text": "Eine deutsche Erzieherin. Ell erzählt von ihr.",
+  "sucheOriginal": [
+   "deutsche Erzieherin"
+  ]
+ },
+ {
+  "name": "Der Nachtwächter",
+  "art": "person",
+  "suche": [
+   "müder Nachtwächter"
+  ],
+  "text": "Er sieht dem Luftschiff müde nach.",
+  "sucheOriginal": [
+   "Nachtwächter sah ihnen"
+  ]
+ },
+ {
+  "name": "Die Matrosen der „Prevention“",
+  "art": "person",
+  "suche": [
+   "baut mit zwei Matrosen"
+  ],
+  "text": "Seeleute auf dem englischen Kriegsschiff. Zwei von ihnen bauen mit Leutnant Prim einen Turm aus Steinen.",
+  "sucheOriginal": [
+   "zwei Matrosen den Hügel"
+  ]
+ },
+ {
+  "name": "Der kleine Junge",
+  "art": "person",
+  "suche": [
+   "Ein kleiner Junge schenkt Isma"
+  ],
+  "text": "Er schenkt Isma ein Knäuel Spinnenseide.",
+  "sucheOriginal": [
+   "»Weil du kleine Augen"
+  ]
+ },
+ {
+  "name": "Der Bergmann",
+  "art": "person",
+  "suche": [
+   "Ein Bergmann nimmt Saltner"
+  ],
+  "text": "Er nimmt Saltner in der Schwebebahn mit nach oben.",
+  "sucheOriginal": [
+   "Arbeitskleid eines Bergmanns"
+  ]
+ },
+ {
+  "name": "Kal",
+  "art": "person",
+  "suche": [
+   "Ihr Gesandter heißt Kal"
+  ],
+  "text": "Der Gesandte der Martier auf der Erde.",
+  "sucheOriginal": [
+   "Kal, ging hierauf ohne"
+  ]
+ },
+ {
+  "name": "Der Wächter in Tibet",
+  "art": "person",
+  "suche": [
+   "Der Wächter hielt mich fest"
+  ],
+  "text": "Er wollte Torm festhalten, als das Luftschiff in Tibet landete.",
+  "sucheOriginal": [
+   "dessen Wächter in einer"
+  ]
+ },
+ {
+  "name": "Der Wirt",
+  "art": "person",
+  "suche": [
+   "Im Gasthaus fragt der Wirt"
+  ],
+  "text": "Er fragt Torm: „Möchten Sie Gewachsenes oder Chemisches?“",
+  "sucheOriginal": [
+   "nicht viel Zeit. Also chemisch"
+  ]
+ },
+ {
+  "name": "Zwei Minister",
+  "art": "person",
+  "suche": [
+   "Zwei Minister schimpfen"
+  ],
+  "text": "Sie schimpfen über die Gesetze des Kultors.",
+  "sucheOriginal": [
+   "der Minister des Innern"
+  ]
+ },
+ {
+  "name": "Kathrin",
+  "art": "person",
+  "suche": [
+   "schluchzte Kathrin"
+  ],
+  "text": "Die Magd bei Saltners Mutter.",
+  "sucheOriginal": [
+   "Kathrin, waren zu finden"
+  ]
+ },
+ {
+  "name": "Der Schutzmann",
+  "art": "person",
+  "suche": [
+   "Ein Schutzmann eilt herbei"
+  ],
+  "text": "Er eilt herbei, als ein Pferd vor einem Martier scheut.",
+  "sucheOriginal": [
+   "Schutzmann hatte sich"
   ]
  },
  {

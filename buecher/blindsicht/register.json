@@ -24,6 +24,17 @@
   ]
  },
  {
+  "name": "Die sechs Kinder auf dem Spielplatz",
+  "art": "person",
+  "suche": [
+   "stehen sechs Kinder um ihn herum"
+  ],
+  "text": "Sie schlagen Pag.",
+  "sucheOriginal": [
+   "sechs größeren Kindern"
+  ]
+ },
+ {
   "name": "Isaac Szpindel",
   "art": "person",
   "suche": [
@@ -267,6 +278,28 @@
   "sucheOriginal": [
    "Streck",
    "Klemm"
+  ]
+ },
+ {
+  "name": "Die Gefangene",
+  "art": "person",
+  "suche": [
+   "sitzt sie einer Gefangenen gegenüber"
+  ],
+  "text": "Eine Feindin, die der jungen Leutnantin Bates gegenübersitzt.",
+  "sucheOriginal": [
+   "irgendeiner Terroristenschlampe"
+  ]
+ },
+ {
+  "name": "Vier Soldaten",
+  "art": "person",
+  "suche": [
+   "vier von Bates’ eigenen Soldaten"
+  ],
+  "text": "Sie gehörten zu Bates und haben Gefangene gequält und getötet.",
+  "sucheOriginal": [
+   "die vier Toten der"
   ]
  },
  {

@@ -57,6 +57,34 @@
   "text": "Der letzte Besitzer von Baskerville Hall. Er lag tot im Heckengang.",
   "sucheOriginal": [
    "Sir Charles Baskerville"
+  ],
+  "zuerst": {
+   "suche": [
+    "ist Sir Charles Baskerville gestorben"
+   ],
+   "text": "Er ist vor drei Monaten gestorben."
+  }
+ },
+ {
+  "name": "Das geraubte Mädchen",
+  "art": "person",
+  "suche": [
+   "Er raubte ein Mädchen"
+  ],
+  "text": "In der alten Geschichte sperrt der böse Hugo es ein. Es klettert am Efeu hinunter und flieht.",
+  "sucheOriginal": [
+   "das Mädchen ins Herrenhaus"
+  ]
+ },
+ {
+  "name": "Der Hirte",
+  "art": "person",
+  "suche": [
+   "Ein Hirte sah sie"
+  ],
+  "text": "In der alten Geschichte sieht er Hugo und das Mädchen vorbeireiten.",
+  "sucheOriginal": [
+   "Hirten vorbei, die"
   ]
  },
  {
@@ -101,7 +129,13 @@
   "text": "Der Butler in Baskerville Hall, groß und blass, mit schwarzem Bart.",
   "sucheOriginal": [
    "namens Barrymore"
-  ]
+  ],
+  "zuerst": {
+   "suche": [
+    "stand der Butler Barrymore"
+   ],
+   "text": "Der Butler in Baskerville Hall. Groß und blass, mit schwarzem Vollbart."
+  }
  },
  {
   "name": "Frau Barrymore",
@@ -123,6 +157,67 @@
   "text": "Ein Naturforscher, der im Moor Falter fängt.",
   "sucheOriginal": [
    "Herrn Stapleton"
+  ],
+  "zuerst": {
+   "suche": [
+    "ein Herr Stapleton, ein Naturforscher"
+   ],
+   "text": "Ein Naturforscher, der am Moor wohnt."
+  }
+ },
+ {
+  "name": "Der Kutscher",
+  "art": "person",
+  "suche": [
+   "Er schreit dem Kutscher etwas zu"
+  ],
+  "text": "Er fährt den Mann mit dem schwarzen Bart.",
+  "sucheOriginal": [
+   "Kutscher wurde etwas"
+  ]
+ },
+ {
+  "name": "Der Mann mit dem schwarzen Bart",
+  "art": "person",
+  "suche": [
+   "einen dicken schwarzen Bart"
+  ],
+  "text": "Er sitzt in der Kutsche, die Sir Henry folgt.",
+  "sucheOriginal": [
+   "buschigen schwarzen"
+  ]
+ },
+ {
+  "name": "Der Kellner",
+  "art": "person",
+  "suche": [
+   "Der Kellner wusste von nichts"
+  ],
+  "text": "Er arbeitet im Hotel und weiß nichts über den verschwundenen Schuh.",
+  "sucheOriginal": [
+   "Kellner war auf dem"
+  ]
+ },
+ {
+  "name": "Der Soldat auf dem Hügel",
+  "art": "person",
+  "suche": [
+   "sitzt ein Soldat auf seinem Pferd"
+  ],
+  "text": "Er hält auf einem Hügel am Moor Wache, das Gewehr im Arm.",
+  "sucheOriginal": [
+   "Soldat, dunkel und"
+  ]
+ },
+ {
+  "name": "Das Küchenmädchen",
+  "art": "person",
+  "suche": [
+   "Das Küchenmädchen schläft drüben"
+  ],
+  "text": "Sie arbeitet in Baskerville Hall und schläft auf der anderen Seite des Hauses.",
+  "sucheOriginal": [
+   "Küchenmagd, sie schläft"
   ]
  },
  {
@@ -142,7 +237,14 @@
   "text": "Eine große, dunkelhaarige Frau aus dem Haus Merripit.",
   "sucheOriginal": [
    "das Fräulein Stapleton"
-  ]
+  ],
+  "zuerst": {
+   "suche": [
+    "Da kommt eine Frau den Weg entlang"
+   ],
+   "text": "Groß, schön und dunkelhaarig. Sie warnt Watson auf dem Moor.",
+   "name": "Die Frau auf dem Moor"
+  }
  },
  {
   "name": "Herr Frankland",
@@ -165,6 +267,24 @@
   "sucheOriginal": [
    "Laura Lyons"
   ]
+ },
+ {
+  "name": "Cartwright",
+  "art": "person",
+  "suche": [
+   "heißt übrigens Cartwright"
+  ],
+  "text": "Der Junge, der jeden Tag Essen ins Moor bringt.",
+  "sucheOriginal": [
+   "Junge ist beobachtet"
+  ],
+  "zuerst": {
+   "suche": [
+    "Ein Junge bringt ihm jeden Tag Essen"
+   ],
+   "text": "Er bringt jemandem im Moor jeden Tag Essen. Der alte Frankland hat ihn gesehen.",
+   "name": "Der Junge mit dem Essen"
+  }
  },
  {
   "name": "Coombe Tracey",

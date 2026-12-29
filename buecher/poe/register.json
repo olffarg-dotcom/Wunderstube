@@ -27,6 +27,54 @@
   "werk": "goldkaefer"
  },
  {
+  "name": "Leutnant G.",
+  "art": "person",
+  "suche": [
+   "Leutnant G."
+  ],
+  "text": "Er dient im Fort. Legrand hat ihm den Käfer geliehen.",
+  "werk": "goldkaefer",
+  "sucheOriginal": [
+   "Leutnant G. von der"
+  ]
+ },
+ {
+  "name": "Legrands Neufundländer",
+  "art": "person",
+  "suche": [
+   "großer Neufundländer"
+  ],
+  "text": "Ein großer Hund. Er begrüßt den Erzähler stürmisch.",
+  "werk": "goldkaefer",
+  "sucheOriginal": [
+   "Neufundländer, der"
+  ]
+ },
+ {
+  "name": "Kapitän Kidd",
+  "art": "person",
+  "suche": [
+   "Kidd habe hier einen Schatz vergraben"
+  ],
+  "text": "An der Küste erzählt man sich, dass er dort einen Schatz vergraben hat.",
+  "werk": "goldkaefer",
+  "sucheOriginal": [
+   "Kidd und seine Genossen"
+  ]
+ },
+ {
+  "name": "Die alte Frau",
+  "art": "person",
+  "suche": [
+   "führt ihn eine alte Frau"
+  ],
+  "text": "Sie zeigt Legrand „Bessops Schloss“.",
+  "werk": "goldkaefer",
+  "sucheOriginal": [
+   "bejahrte Frau, daß"
+  ]
+ },
+ {
   "name": "Sullivans Insel",
   "art": "ort",
   "suche": [
@@ -84,6 +132,66 @@
   "werk": "brief"
  },
  {
+  "name": "Die hohe Dame",
+  "art": "person",
+  "suche": [
+   "Die hohe Persönlichkeit"
+  ],
+  "text": "Ihr wurde der Brief gestohlen.",
+  "werk": "brief",
+  "sucheOriginal": [
+   "Persönlichkeit in ein"
+  ]
+ },
+ {
+  "name": "Die andere hohe Person",
+  "art": "person",
+  "suche": [
+   "eine andere hohe Person"
+  ],
+  "text": "Vor ihr sollte der Brief geheim bleiben.",
+  "werk": "brief",
+  "sucheOriginal": [
+   "wurde sie plötzlich durch den Eintritt"
+  ]
+ },
+ {
+  "name": "Doktor Abernethy",
+  "art": "person",
+  "suche": [
+   "den berühmten Arzt Abernethy"
+  ],
+  "text": "Ein berühmter Arzt. Dupin erzählt eine Geschichte über ihn.",
+  "werk": "brief",
+  "sucheOriginal": [
+   "Abernethy erzählt?"
+  ]
+ },
+ {
+  "name": "Der Junge beim Ratespiel",
+  "art": "person",
+  "suche": [
+   "Ich kannte einen Jungen, acht Jahre alt"
+  ],
+  "text": "Er gewinnt immer bei „Gerade oder ungerade“. Dupin erzählt von ihm.",
+  "werk": "brief",
+  "sucheOriginal": [
+   "achtjährigen Jungen"
+  ]
+ },
+ {
+  "name": "Der Mann mit dem Schuss",
+  "art": "person",
+  "suche": [
+   "Den Lärm hatte ein Mann gemacht"
+  ],
+  "text": "Dupin hat ihn für den Lärm auf der Straße bezahlt.",
+  "werk": "brief",
+  "sucheOriginal": [
+   "eines Mannes verursacht"
+  ]
+ },
+ {
   "name": "Rue Donot",
   "art": "ort",
   "suche": [
@@ -106,6 +214,18 @@
   ]
  },
  {
+  "name": "Jonas Ramus",
+  "art": "person",
+  "suche": [
+   "Der Gelehrte Jonas Ramus"
+  ],
+  "text": "Ein Gelehrter, der über den Maelström geschrieben hat.",
+  "werk": "maelstroem",
+  "sucheOriginal": [
+   "Ramus gibt und die"
+  ]
+ },
+ {
   "name": "Die Brüder des Fischers",
   "art": "person",
   "suche": [
@@ -115,6 +235,18 @@
   "werk": "maelstroem",
   "sucheOriginal": [
    "beiden Brüder"
+  ]
+ },
+ {
+  "name": "Die Söhne der Fischer",
+  "art": "person",
+  "suche": [
+   "einen achtzehnjährigen Sohn"
+  ],
+  "text": "Der älteste Bruder hat einen Sohn, der Fischer selbst zwei.",
+  "werk": "maelstroem",
+  "sucheOriginal": [
+   "achtzehnjährigen Sohn"
   ]
  },
  {

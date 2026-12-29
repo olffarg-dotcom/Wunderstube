@@ -14,7 +14,14 @@
    "Kleiner Bär",
    "Großer Bär"
   ],
-  "text": "Vater und Sohn vom Volk der Tonkawa."
+  "text": "Vater und Sohn vom Volk der Tonkawa.",
+  "zuerst": {
+   "suche": [
+    "zwei Indianer, ein Vater und sein Sohn"
+   ],
+   "text": "Ein Vater und sein Sohn. Sie kommen in Lewisburg an Bord.",
+   "name": "Zwei Indianer"
+  }
  },
  {
   "name": "Old Firehand",
@@ -22,7 +29,69 @@
   "suche": [
    "Old Firehand"
   ],
-  "text": "Ein riesiger, berühmter Westmann, vor dessen Namen selbst Tramps zurückweichen."
+  "text": "Ein riesiger, berühmter Westmann, vor dessen Namen selbst Tramps zurückweichen.",
+  "zuerst": {
+   "suche": [
+    "ein großer Weißer mit dichtem schwarzem Vollbart"
+   ],
+   "text": "Er kommt in Lewisburg an Bord. Dichter schwarzer Vollbart.",
+   "name": "Der große Mann mit dem Vollbart"
+  }
+ },
+ {
+  "name": "Der Kapitän des „Dogfish“",
+  "art": "person",
+  "suche": [
+   "sagte der Kapitän"
+  ],
+  "text": "Er führt den Dampfer auf dem Arkansas.",
+  "sucheOriginal": [
+   "Kapitän unter einer"
+  ]
+ },
+ {
+  "name": "Der Steuermann",
+  "art": "person",
+  "suche": [
+   "Der Steuermann sah zu ihnen hinüber"
+  ],
+  "text": "Er arbeitet auf dem Dampfer und hält die Männer an Deck für Tramps.",
+  "sucheOriginal": [
+   "Steuermann gegangen"
+  ]
+ },
+ {
+  "name": "Jonathan Boyler",
+  "art": "person",
+  "suche": [
+   "Menageriebesitzer Jonathan Boyler"
+  ],
+  "text": "Ihm gehört der schwarze Panther auf dem Dampfer.",
+  "sucheOriginal": [
+   "Boyler und befinde"
+  ]
+ },
+ {
+  "name": "Der Tierbändiger",
+  "art": "person",
+  "suche": [
+   "Tierbändiger"
+  ],
+  "text": "Er arbeitet für Boyler.",
+  "sucheOriginal": [
+   "Tierbändiger dorthin"
+  ]
+ },
+ {
+  "name": "Der schwarze Tom",
+  "art": "person",
+  "suche": [
+   "Ihr seid der schwarze Tom"
+  ],
+  "text": "Ein berühmter Rafter. Der Cornel soll seinen Namen nicht hören.",
+  "sucheOriginal": [
+   "Tom, und weil ich einen"
+  ]
  },
  {
   "name": "Tante Droll",
@@ -73,6 +142,193 @@
   "text": "Ein berühmter Westmann, Winnetous Freund."
  },
  {
+  "name": "Fred",
+  "art": "person",
+  "suche": [
+   "der kleine Fred"
+  ],
+  "text": "Er hat auf dem Dampfer die Kabine neben Tante Droll.",
+  "sucheOriginal": [
+   "fünf der kleine Fred"
+  ]
+ },
+ {
+  "name": "Der Heizer",
+  "art": "person",
+  "suche": [
+   "den Heizer des Dampfers"
+  ],
+  "text": "Er arbeitet auf dem Dampfer und spricht mit dem Cornel.",
+  "sucheOriginal": [
+   "Im Feuerraume unten"
+  ]
+ },
+ {
+  "name": "Frau Butler",
+  "art": "person",
+  "suche": [
+   "Butler mit Frau und Tochter"
+  ],
+  "text": "Butlers Frau und Ellens Mutter.",
+  "sucheOriginal": [
+   "Frau und Tochter ans"
+  ]
+ },
+ {
+  "name": "Der Offizier",
+  "art": "person",
+  "suche": [
+   "Der Offizier kam"
+  ],
+  "text": "Er hat nachts Wache auf dem Dampfer.",
+  "sucheOriginal": [
+   "spazierende Offizier"
+  ]
+ },
+ {
+  "name": "Der alte Blenter",
+  "art": "person",
+  "suche": [
+   "Der alte, graubärtige Blenter"
+  ],
+  "text": "Ein Rafter mit grauem Bart. Er verdankt dem schwarzen Tom sein Leben.",
+  "sucheOriginal": [
+   "Blenter? Warum?«"
+  ]
+ },
+ {
+  "name": "Der Kundschafter der Tramps",
+  "art": "person",
+  "suche": [
+   "Ein Kundschafter der Tramps"
+  ],
+  "text": "Er hat das Lager der Rafter belauscht.",
+  "sucheOriginal": [
+   "Kundschafter der Tramps"
+  ]
+ },
+ {
+  "name": "Woodward",
+  "art": "person",
+  "suche": [
+   "Woodward, der Unteranführer"
+  ],
+  "text": "Der Unteranführer der Tramps.",
+  "sucheOriginal": [
+   "Woodward, bist du des"
+  ]
+ },
+ {
+  "name": "Nolley",
+  "art": "person",
+  "suche": [
+   "Er hieß Nolley"
+  ],
+  "text": "Ein junger Gefangener. Nur seinem Bruder zuliebe war er bei den Tramps.",
+  "sucheOriginal": [
+   "Nolley heiße ich, Sir"
+  ]
+ },
+ {
+  "name": "Der Häuptling der Osagen",
+  "art": "person",
+  "suche": [
+   "ein Häuptling der Osagen"
+  ],
+  "text": "Er hat mit Bill und Uncle die Pfeife der Bruderschaft geraucht.",
+  "sucheOriginal": [
+   "Osagenhäuptling.«"
+  ]
+ },
+ {
+  "name": "Haller",
+  "art": "person",
+  "suche": [
+   "Sein Name war Haller"
+  ],
+  "text": "Er kommt hungrig an und hat einen Brief in der Tasche.",
+  "sucheOriginal": [
+   "Haller; meine Eltern"
+  ]
+ },
+ {
+  "name": "Charoy",
+  "art": "person",
+  "suche": [
+   "Liebster Charoy"
+  ],
+  "text": "Ein Ingenieur in Sheridan. An ihn ist Hallers Brief gerichtet.",
+  "sucheOriginal": [
+   "Liebster Charoy."
+  ]
+ },
+ {
+  "name": "Jefferson Hartley",
+  "art": "person",
+  "suche": [
+   "Doktor Jefferson Hartley"
+  ],
+  "text": "Er nennt sich Doktor und Arzt für Menschen und Tiere.",
+  "sucheOriginal": [
+   "Hartley, Physician"
+  ]
+ },
+ {
+  "name": "Die Frau auf der Farm",
+  "art": "person",
+  "suche": [
+   "Die Frau dort ist die Schwester des Sheriffs"
+  ],
+  "text": "Sie ist die Schwester des Sheriffs von Kinsley.",
+  "sucheOriginal": [
+   "Schwester des Sheriffs"
+  ]
+ },
+ {
+  "name": "Charoys Diener",
+  "art": "person",
+  "suche": [
+   "schwarzer Diener versteckte die Pferde"
+  ],
+  "text": "Er arbeitet bei Charoy und versteckt die Pferde.",
+  "sucheOriginal": [
+   "Diener, welcher treu"
+  ]
+ },
+ {
+  "name": "Watson",
+  "art": "person",
+  "suche": [
+   "Schichtmeister Watson"
+  ],
+  "text": "Der Schichtmeister der Bahnarbeiter.",
+  "sucheOriginal": [
+   "Watson hieß, war außerordentlich"
+  ]
+ },
+ {
+  "name": "Engel",
+  "art": "person",
+  "suche": [
+   "Engel hatte die Abzeichnung in seinen Jagdrock"
+  ],
+  "text": "Watsons Gefährte. Er hatte eine Zeichnung in seinen Jagdrock eingenäht.",
+  "sucheOriginal": [
+   "Engel hieß, droben"
+  ]
+ },
+ {
+  "name": "Freds Vater",
+  "art": "person",
+  "suche": [
+   "Ein Fremder hatte sich bei Freds Vater"
+  ],
+  "text": "Ein Fremder hat sich bei ihm als Gast eingeschlichen.",
+  "sucheOriginal": [
+   "sein Vater ermordet"
+  ]
+ },
+ {
   "name": "Hobble-Frank",
   "art": "person",
   "suche": [
@@ -80,6 +336,83 @@
    "Frank"
   ],
   "text": "Ein Westmann aus Moritzburg in Sachsen, der gern gelehrt redet."
+ },
+ {
+  "name": "Jemmy und Davy",
+  "art": "person",
+  "suche": [
+   "Davy und Jemmy ritten"
+  ],
+  "text": "Zwei unzertrennliche Jäger. Jemmy ist klein und dick, Davy sehr lang.",
+  "sucheOriginal": [
+   "Davy« und der »dicke"
+  ]
+ },
+ {
+  "name": "Der Lieutenant",
+  "art": "person",
+  "suche": [
+   "unter einem Lieutenant"
+  ],
+  "text": "Er führt zwölf Kavalleristen an und warnt die vier Jäger vor den Utahs.",
+  "sucheOriginal": [
+   "einem Lieutenant angeführt"
+  ]
+ },
+ {
+  "name": "Knox und Hilton",
+  "art": "person",
+  "suche": [
+   "Sie hießen Knox und Hilton"
+  ],
+  "text": "Zwei Männer, auf die die vier Jäger treffen.",
+  "sucheOriginal": [
+   "Knox?« fragte der eine"
+  ]
+ },
+ {
+  "name": "Der große Wolf",
+  "art": "person",
+  "suche": [
+   "der »große Wolf«, Häuptling"
+  ],
+  "text": "Häuptling der Yampa-Utahs. Ein Riese mit einer Adlerfeder im Schopf.",
+  "sucheOriginal": [
+   "Ovuts-avaht wird gehen"
+  ]
+ },
+ {
+  "name": "Nanap neav",
+  "art": "person",
+  "suche": [
+   "Nanap neav"
+  ],
+  "text": "Ein Häuptling, gewiss achtzig Jahre alt. Er sitzt sehr aufrecht.",
+  "sucheOriginal": [
+   "Nanap neav« zu. Diese"
+  ]
+ },
+ {
+  "name": "Kunpui",
+  "art": "person",
+  "suche": [
+   "Kunpui, genannt Feuerherz"
+  ],
+  "text": "Der älteste Häuptling. Man nennt ihn auch Feuerherz.",
+  "sucheOriginal": [
+   "Kunpui ist mein Name"
+  ]
+ },
+ {
+  "name": "Langes Ohr",
+  "art": "person",
+  "suche": [
+   "Tschia-nitsas"
+  ],
+  "text": "Der Häuptling der Timbabatschen.",
+  "sucheOriginal": [
+   "Tschia-nitsas"
+  ]
  },
  {
   "name": "Arkansas",

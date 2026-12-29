@@ -100,12 +100,41 @@
   ]
  },
  {
+  "name": "Sally und Tom Dennis",
+  "art": "person",
+  "suche": [
+   "Der Ring gehört meiner Tochter Sally"
+  ],
+  "text": "Die alte Frau erzählt von ihnen: ihre Tochter und deren Mann.",
+  "sucheOriginal": [
+   "Sally; erst seit elf"
+  ]
+ },
+ {
   "name": "Wiggins",
   "art": "person",
   "suche": [
    "Wiggins"
   ],
   "text": "Der Anführer der Straßenjungen, die für Holmes die Augen offen halten."
+ },
+ {
+  "name": "Frau Hudson",
+  "art": "person",
+  "suche": [
+   "Unsere Wirtin, Frau Hudson"
+  ],
+  "text": "Holmes und Watson wohnen bei ihr zur Miete.",
+  "sucheOriginal": [
+   "Hudson. Gehen Sie nicht"
+  ],
+  "zuerst": {
+   "suche": [
+    "Unsere Wirtin schimpft"
+   ],
+   "text": "Sie schimpft über die Jungen auf der Treppe.",
+   "name": "Die Wirtin von Holmes und Watson"
+  }
  },
  {
   "name": "Arthur Charpentier",
@@ -116,6 +145,39 @@
   "text": "Der Sohn der Wirtin, bei der Drebber gewohnt hat.",
   "sucheOriginal": [
    "Charpentier"
+  ]
+ },
+ {
+  "name": "Frau Charpentier und ihre Tochter",
+  "art": "person",
+  "suche": [
+   "Die Wirtin, Frau Charpentier"
+  ],
+  "text": "Ihnen gehört die Pension, in der Drebber gewohnt hat.",
+  "sucheOriginal": [
+   "Charpentier in Torquay"
+  ]
+ },
+ {
+  "name": "Der Milchjunge",
+  "art": "person",
+  "suche": [
+   "Ein Milchjunge hat den Täter gesehen"
+  ],
+  "text": "Er hat an der Leiter einen großen Mann mit rotem Gesicht gesehen.",
+  "sucheOriginal": [
+   "Milchjunge, der vom"
+  ]
+ },
+ {
+  "name": "Der kranke Hund",
+  "art": "person",
+  "suche": [
+   "einen alten, todkranken Hund"
+  ],
+  "text": "Er gehört der Wirtin.",
+  "sucheOriginal": [
+   "der Hund leckte die"
   ]
  },
  {
@@ -138,7 +200,13 @@
   "text": "John Ferriers Tochter. Niemand reitet so gut wie sie.",
   "sucheOriginal": [
    "Lucy Ferrier wuchs"
-  ]
+  ],
+  "zuerst": {
+   "suche": [
+    "ein kleines Mädchen mit goldenen Locken"
+   ],
+   "text": "Goldene Locken und ein rosa Röckchen. John Ferrier trägt sie durch die Wüste."
+  }
  },
  {
   "name": "Die Stadt am Salzsee",
@@ -160,6 +228,56 @@
   "text": "Ein Jäger. Er und Lucy haben sich gern.",
   "sucheOriginal": [
    "Jefferson Hope aus St. Louis"
+  ],
+  "zuerst": {
+   "suche": [
+    "das ist Jefferson Hope, der Mörder"
+   ],
+   "text": "Holmes nennt ihn den Mörder von Drebber und Stangerson."
+  }
+ },
+ {
+  "name": "Die Mormonen",
+  "art": "person",
+  "suche": [
+   "Es sind Mormonen"
+  ],
+  "text": "Tausende von Menschen, die eine neue Heimat suchen.",
+  "sucheOriginal": [
+   "»seid ihr nicht die Mormonen"
+  ]
+ },
+ {
+  "name": "Der geheime Rat",
+  "art": "person",
+  "suche": [
+   "herrscht ein geheimer Rat"
+  ],
+  "text": "Er befiehlt in der Stadt, wen Lucy heiraten soll.",
+  "sucheOriginal": [
+   "heiligen Rat der Vier"
+  ]
+ },
+ {
+  "name": "Die Wächter",
+  "art": "person",
+  "suche": [
+   "Zwei Wächter treffen sich"
+  ],
+  "text": "Sie bewachen nachts die Farm und sagen sich eine Losung.",
+  "sucheOriginal": [
+   "Neun und sieben.«"
+  ]
+ },
+ {
+  "name": "Watsons Bruder",
+  "art": "person",
+  "suche": [
+   "Ihrem älteren Bruder"
+  ],
+  "text": "Ihm gehörte die Uhr, die Watson bei sich trägt.",
+  "sucheOriginal": [
+   "älteren Bruder gehört"
   ]
  },
  {
@@ -171,6 +289,17 @@
   "text": "Sie sucht Hilfe bei Holmes. Ihr Vater war Offizier in Indien und ist verschwunden.",
   "sucheOriginal": [
    "Mary Morstan"
+  ]
+ },
+ {
+  "name": "Hauptmann Morstan",
+  "art": "person",
+  "suche": [
+   "Mein Vater war Offizier in Indien"
+  ],
+  "text": "Marys Vater, ein Offizier aus Indien. Vor fast zehn Jahren ist er in London verschwunden.",
+  "sucheOriginal": [
+   "Mein Vater war Offizier"
   ]
  },
  {
@@ -287,6 +416,89 @@
   "text": "Der Mann mit dem Holzbein. Sein Name steht auf dem alten Plan.",
   "sucheOriginal": [
    "Jonathan Small heißt"
+  ],
+  "zuerst": {
+   "suche": [
+    "Jonathan Small, Mahomet Singh"
+   ],
+   "text": "Einer der vier Namen auf dem Papier."
+  }
+ },
+ {
+  "name": "Major Scholto",
+  "art": "person",
+  "suche": [
+   "hieß Major Scholto"
+  ],
+  "text": "Der einzige Freund von Marys Vater in London. Er ist gestorben.",
+  "sucheOriginal": [
+   "Major Scholto von seinem"
+  ]
+ },
+ {
+  "name": "Der indische Diener",
+  "art": "person",
+  "suche": [
+   "ein indischer Diener mit gelbem Turban"
+  ],
+  "text": "Er öffnet die Tür. Gelber Turban, gelbe Schärpe.",
+  "sucheOriginal": [
+   "Turban, weite, faltige"
+  ]
+ },
+ {
+  "name": "Die Haushälterin",
+  "art": "person",
+  "suche": [
+   "Die Haushälterin weint"
+  ],
+  "text": "Sie arbeitet in Pondicherry-Lodge. Sie weint, weil etwas geschehen ist.",
+  "sucheOriginal": [
+   "Haushälterin, der alten"
+  ]
+ },
+ {
+  "name": "Mordecai Smith",
+  "art": "person",
+  "suche": [
+   "Mordecai Smith, Boote zu vermieten"
+  ],
+  "text": "Er vermietet Boote. Seit gestern ist er mit dem Dampfboot weg.",
+  "sucheOriginal": [
+   "Mordecai Smith‹ und"
+  ]
+ },
+ {
+  "name": "Jack Smith",
+  "art": "person",
+  "suche": [
+   "ihren kleinen Sohn"
+  ],
+  "text": "Der kleine Sohn von Frau Smith. Er will sich nicht waschen lassen.",
+  "sucheOriginal": [
+   "Jack,« schrie sie;"
+  ]
+ },
+ {
+  "name": "Der alte Seemann",
+  "art": "person",
+  "suche": [
+   "Ein alter Seemann kommt herein"
+  ],
+  "text": "Langer weißer Bart, buntes Halstuch und Knotenstock. Er sagt, er weiß, wo das Boot ist.",
+  "sucheOriginal": [
+   "ein alter Mann in Matrosentracht"
+  ]
+ },
+ {
+  "name": "Achmet",
+  "art": "person",
+  "suche": [
+   "Er hieß Achmet"
+  ],
+  "text": "Er bat Small um Hilfe.",
+  "sucheOriginal": [
+   "Achmet erblickten,"
   ]
  },
  {
@@ -306,6 +518,17 @@
   "text": "Ein junger Mann von den Andamanen-Inseln und ein treuer Freund.",
   "sucheOriginal": [
    "Tonga, – so hieß er"
+  ]
+ },
+ {
+  "name": "Lal Rao",
+  "art": "person",
+  "suche": [
+   "der Hausmeister Lal Rao"
+  ],
+  "text": "Der Hausmeister in Pondicherry-Lodge.",
+  "sucheOriginal": [
+   "Lal Rao, von dem sie"
   ]
  }
 ]

@@ -22,6 +22,17 @@
   ]
  },
  {
+  "name": "Waltons Leutnant und der Schiffsmeister",
+  "art": "person",
+  "suche": [
+   "Meinen Leutnant kannte ich"
+  ],
+  "text": "Zwei Männer aus Waltons Mannschaft. Der Schiffsmeister ist sanft und trotzdem mutig.",
+  "sucheOriginal": [
+   "Leutnant zum Beispiel"
+  ]
+ },
+ {
   "name": "Viktor Frankenstein",
   "art": "person",
   "suche": [
@@ -74,6 +85,28 @@
   "text": "Viktors kleiner Bruder mit blauen Augen.",
   "sucheOriginal": [
    "Liebling William"
+  ]
+ },
+ {
+  "name": "Viktors Mutter",
+  "art": "person",
+  "suche": [
+   "brachte meine Mutter ein Mädchen"
+  ],
+  "text": "Sie bringt Elizabeth mit nach Hause.",
+  "sucheOriginal": [
+   "Meine Mutter hatte"
+  ]
+ },
+ {
+  "name": "Viktors Vater",
+  "art": "person",
+  "suche": [
+   "Unser Vater war gütig"
+  ],
+  "text": "Er ist gütig und befiehlt seinen Kindern nichts mit Strenge.",
+  "sucheOriginal": [
+   "mein Vater hatte mehrere"
   ]
  },
  {
@@ -132,6 +165,17 @@
   ]
  },
  {
+  "name": "Ernst",
+  "art": "person",
+  "suche": [
+   "mein Bruder Ernst"
+  ],
+  "text": "Viktors Bruder.",
+  "sucheOriginal": [
+   "William und Ernst,"
+  ]
+ },
+ {
   "name": "Vater De Lacey",
   "art": "person",
   "suche": [
@@ -165,6 +209,28 @@
   ]
  },
  {
+  "name": "Safies Vater",
+  "art": "person",
+  "suche": [
+   "Tochter eines türkischen Kaufmanns"
+  ],
+  "text": "Ein türkischer Kaufmann.",
+  "sucheOriginal": [
+   "türkischer Kaufmann"
+  ]
+ },
+ {
+  "name": "Das Mädchen am Fluss",
+  "art": "person",
+  "suche": [
+   "Da kam ein Mädchen lachend durch den Wald"
+  ],
+  "text": "Es spielt Fangen und fällt in den reißenden Fluss.",
+  "sucheOriginal": [
+   "junges Mädchen auf"
+  ]
+ },
+ {
   "name": "Orkney-Inseln",
   "art": "ort",
   "suche": [
@@ -184,6 +250,28 @@
   "text": "Ein gütiger Richter in Irland.",
   "sucheOriginal": [
    "Herrn Kirwin"
+  ]
+ },
+ {
+  "name": "Die alte Wärterin",
+  "art": "person",
+  "suche": [
+   "eine alte Wärterin"
+  ],
+  "text": "Sie sitzt im Gefängnis an Viktors Bett.",
+  "sucheOriginal": [
+   "eine alte Frau, die"
+  ]
+ },
+ {
+  "name": "Die Fischer",
+  "art": "person",
+  "suche": [
+   "Fischer erzählten ihm"
+  ],
+  "text": "Sie haben in der Nacht einen Toten am Strand gefunden.",
+  "sucheOriginal": [
+   "zum Fischen draußen"
   ]
  }
 ]

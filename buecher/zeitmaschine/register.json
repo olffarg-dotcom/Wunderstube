@@ -44,12 +44,45 @@
   "text": "Gast beim Zeitreisenden."
  },
  {
+  "name": "Der sehr junge Mann",
+  "art": "person",
+  "suche": [
+   "Ein sehr junger Mann"
+  ],
+  "text": "Ein Gast. Er träumt davon, Griechisch von Homer selbst zu lernen.",
+  "sucheOriginal": [
+   "sehr junger Mann, der"
+  ]
+ },
+ {
+  "name": "Der Bürgermeister aus der Provinz",
+  "art": "person",
+  "suche": [
+   "der Bürgermeister aus der Provinz"
+  ],
+  "text": "Ein Gast. Er hat ernste Einwände.",
+  "sucheOriginal": [
+   "Bürgermeister aus der"
+  ]
+ },
+ {
   "name": "Herausgeber und Journalist",
   "art": "person",
   "suche": [
    "Herausgeber"
   ],
   "text": "Zwei Gäste beim zweiten Abendessen."
+ },
+ {
+  "name": "Der stille Mann mit Bart",
+  "art": "person",
+  "suche": [
+   "ein stiller Mann mit Bart"
+  ],
+  "text": "Ein neuer Gast in der zweiten Woche.",
+  "sucheOriginal": [
+   "mit einem Bart — den"
+  ]
  },
  {
   "name": "Mrs. Watchett",
@@ -65,7 +98,14 @@
   "suche": [
    "Eloi"
   ],
-  "text": "Die kleinen, zarten Leute, die in der fernen Zukunft oben auf der Erde leben."
+  "text": "Die kleinen, zarten Leute, die in der fernen Zukunft oben auf der Erde leben.",
+  "zuerst": {
+   "suche": [
+    "acht oder zehn dieser kleinen Leute"
+   ],
+   "text": "Kleine, schöne und sehr zarte Menschen aus der Zukunft. Sie lachen und haben keine Angst.",
+   "name": "Die kleinen Leute"
+  }
  },
  {
   "name": "Weena",
@@ -84,7 +124,25 @@
   "suche": [
    "Morlock"
   ],
-  "text": "Bleiche Wesen der fernen Zukunft, die unter der Erde leben und das Licht scheuen."
+  "text": "Bleiche Wesen der fernen Zukunft, die unter der Erde leben und das Licht scheuen.",
+  "zuerst": {
+   "suche": [
+    "dreimal weiße Gestalten am Hang"
+   ],
+   "text": "Der Zeitreisende sieht sie im Halblicht. Mehr weiß er noch nicht.",
+   "name": "Die weißen Gestalten"
+  }
+ },
+ {
+  "name": "Die Riesenkrebse",
+  "art": "person",
+  "suche": [
+   "Dutzende der Krebse"
+  ],
+  "text": "Sie kriechen am Strand der fernen Zukunft umher.",
+  "sucheOriginal": [
+   "krebsartiges Geschöpf"
+  ]
  },
  {
   "name": "Richmond",

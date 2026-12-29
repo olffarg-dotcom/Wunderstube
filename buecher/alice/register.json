@@ -30,6 +30,17 @@
   ]
  },
  {
+  "name": "Alices Schwester",
+  "art": "person",
+  "suche": [
+   "mit ihrer Schwester am Ufer"
+  ],
+  "text": "Sie sitzt mit Alice am Ufer.",
+  "sucheOriginal": [
+   "ihrer Schwester am"
+  ]
+ },
+ {
   "name": "Die Maus",
   "art": "person",
   "suche": [
@@ -49,6 +60,17 @@
   "text": "Ein großer Vogel mit guten Ideen."
  },
  {
+  "name": "Ente, Papagei und junger Adler",
+  "art": "person",
+  "suche": [
+   "eine Ente, ein Dodo"
+  ],
+  "text": "Drei Tiere, die auch in den Teich gefallen sind.",
+  "sucheOriginal": [
+   "Papagei und ein junger"
+  ]
+ },
+ {
   "name": "Marianne",
   "art": "person",
   "suche": [
@@ -63,6 +85,28 @@
    "Wabbel"
   ],
   "text": "Eine kleine Eidechse, die alles machen muss."
+ },
+ {
+  "name": "Pat",
+  "art": "person",
+  "suche": [
+   "der Gärtner Pat"
+  ],
+  "text": "Ein Gärtner. Er sieht den riesigen Arm im Fenster.",
+  "sucheOriginal": [
+   "Pat! Pat! wo bist du"
+  ]
+ },
+ {
+  "name": "Der riesige junge Hund",
+  "art": "person",
+  "suche": [
+   "riesiger junger Hund"
+  ],
+  "text": "Er schaut mit runden Augen auf die kleine Alice herunter.",
+  "sucheOriginal": [
+   "junger Hund sah mit"
+  ]
  },
  {
   "name": "Die Raupe",
@@ -117,6 +161,28 @@
   "text": "Die Katze der Herzogin. Sie grinst immer."
  },
  {
+  "name": "Der Diener mit dem Fischgesicht",
+  "art": "person",
+  "suche": [
+   "Diener mit Fischgesicht"
+  ],
+  "text": "Er bringt der Herzogin einen riesigen Brief von der Königin.",
+  "sucheOriginal": [
+   "Fisch-Lackei fing damit"
+  ]
+ },
+ {
+  "name": "Das Baby",
+  "art": "person",
+  "suche": [
+   "hat ein Baby auf dem Schoß"
+  ],
+  "text": "Es sitzt bei der Herzogin auf dem Schoß, niest und schreit.",
+  "sucheOriginal": [
+   "Wickelkinde auf dem"
+  ]
+ },
+ {
   "name": "Der Hutmacher",
   "art": "person",
   "suche": [
@@ -169,7 +235,13 @@
   "text": "Die Herzkönigin. Sie brüllt gern: „Kopf ab!“",
   "sucheOriginal": [
    "Einladung von der Königin"
-  ]
+  ],
+  "zuerst": {
+   "suche": [
+    "Die Königin lädt die Herzogin"
+   ],
+   "text": "Sie lädt die Herzogin zum Krocket ein."
+  }
  },
  {
   "name": "Der König",
@@ -180,6 +252,28 @@
   "text": "Der Herzkönig. Er ist viel freundlicher als seine Frau.",
   "sucheOriginal": [
    "Der König legte seine Hand"
+  ]
+ },
+ {
+  "name": "Die Soldaten",
+  "art": "person",
+  "suche": [
+   "Der Zug kommt: Soldaten"
+  ],
+  "text": "Sie gehen im Zug der Königin mit.",
+  "sucheOriginal": [
+   "Soldaten, mit Keulen"
+  ]
+ },
+ {
+  "name": "Der Henker",
+  "art": "person",
+  "suche": [
+   "sagte der Henker"
+  ],
+  "text": "Er sagt: Ohne Körper kann man keinen Kopf abschneiden.",
+  "sucheOriginal": [
+   "Henker selbst holen"
   ]
  },
  {
@@ -213,6 +307,17 @@
   "text": "Sie ist sehr traurig und erzählt gern von früher."
  },
  {
+  "name": "Mamsell Schaltier",
+  "art": "person",
+  "suche": [
+   "Mamsell Schaltier"
+  ],
+  "text": "Eine Lehrerin aus der Schulzeit der Falschen Schildkröte.",
+  "sucheOriginal": [
+   "Mamsell Schaltier"
+  ]
+ },
+ {
   "name": "Der Herzbube",
   "art": "person",
   "suche": [
@@ -221,6 +326,17 @@
   "text": "Er soll die Kuchen der Königin gestohlen haben.",
   "sucheOriginal": [
    "der Coeur-Bube"
+  ]
+ },
+ {
+  "name": "Die Geschworenen",
+  "art": "person",
+  "suche": [
+   "Das sind die Geschworenen"
+  ],
+  "text": "Sie sitzen bei der Gerichtsverhandlung auf ihrer Bank.",
+  "sucheOriginal": [
+   "Geschwornen,« dachte"
   ]
  }
 ]

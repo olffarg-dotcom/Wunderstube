@@ -55,6 +55,28 @@
   ]
  },
  {
+  "name": "Mr. Dashwood",
+  "art": "person",
+  "suche": [
+   "Der Vater ist gestorben"
+  ],
+  "text": "Der Vater von John, Elinor, Marianne und Margaret. Er ist gestorben.",
+  "sucheOriginal": [
+   "Mr. Henry Dashwood"
+  ]
+ },
+ {
+  "name": "Der kleine Harry",
+  "art": "person",
+  "suche": [
+   "unser armer kleiner Sohn"
+  ],
+  "text": "Der Sohn von John und Fanny.",
+  "sucheOriginal": [
+   "kleinen Harry zugrunde"
+  ]
+ },
+ {
   "name": "Norland",
   "art": "ort",
   "suche": [
@@ -96,7 +118,13 @@
   "text": "Ein fröhlicher Verwandter. Er liebt Gäste.",
   "sucheOriginal": [
    "Sir John Middleton"
-  ]
+  ],
+  "zuerst": {
+   "suche": [
+    "Ein Verwandter, Sir John Middleton"
+   ],
+   "text": "Ein Verwandter. Er bietet den Dashwoods ein kleines Haus in Devonshire an."
+  }
  },
  {
   "name": "Lady Middleton",
@@ -143,6 +171,17 @@
   ]
  },
  {
+  "name": "Mrs. Smith",
+  "art": "person",
+  "suche": [
+   "Mrs. Smith schickt mich"
+  ],
+  "text": "Eine Verwandte von Willoughby. Sie schickt ihn nach London.",
+  "sucheOriginal": [
+   "Mrs. Smith hat heute"
+  ]
+ },
+ {
   "name": "Mr. und Mrs. Palmer",
   "art": "person",
   "suche": [
@@ -165,6 +204,61 @@
   ]
  },
  {
+  "name": "Annamaria",
+  "art": "person",
+  "suche": [
+   "die kleine Annamaria"
+  ],
+  "text": "Die kleine Tochter von Lady Middleton.",
+  "sucheOriginal": [
+   "Annamaria«, fügte sie"
+  ]
+ },
+ {
+  "name": "Lucys Onkel",
+  "art": "person",
+  "suche": [
+   "Schüler bei meinem Onkel"
+  ],
+  "text": "Bei ihm war Edward früher Schüler.",
+  "sucheOriginal": [
+   "meinem Onkel in Weymouth"
+  ]
+ },
+ {
+  "name": "Fräulein Grey",
+  "art": "person",
+  "suche": [
+   "Fräulein Grey hat fünfzigtausend Pfund"
+  ],
+  "text": "Sie hat fünfzigtausend Pfund.",
+  "sucheOriginal": [
+   "Miss Grey selbst, sonst"
+  ]
+ },
+ {
+  "name": "Eliza",
+  "art": "person",
+  "suche": [
+   "liebte ich Eliza"
+  ],
+  "text": "Oberst Brandon hat sie geliebt, als er jung war.",
+  "sucheOriginal": [
+   "Eliza nicht geliebt"
+  ]
+ },
+ {
+  "name": "Elizas Tochter",
+  "art": "person",
+  "suche": [
+   "Ihre kleine Tochter heißt auch Eliza"
+  ],
+  "text": "Sie heißt wie ihre Mutter Eliza.",
+  "sucheOriginal": [
+   "einziges Kind, ein kleines"
+  ]
+ },
+ {
   "name": "London",
   "art": "ort",
   "suche": [
@@ -184,7 +278,13 @@
   "text": "Edwards strenge, reiche Mutter.",
   "sucheOriginal": [
    "Mrs. Ferrars"
-  ]
+  ],
+  "zuerst": {
+   "suche": [
+    "Mrs. Ferrars, Edwards Mutter"
+   ],
+   "text": "Edwards Mutter."
+  }
  },
  {
   "name": "Robert Ferrars",
@@ -195,6 +295,50 @@
   "text": "Edwards eitler Bruder.",
   "sucheOriginal": [
    "Robert Ferrars"
+  ]
+ },
+ {
+  "name": "Fräulein Morton",
+  "art": "person",
+  "suche": [
+   "„Fräulein Morton malt viel schöner"
+  ],
+  "text": "Die Tochter eines Lords. Mrs. Ferrars lobt sie.",
+  "sucheOriginal": [
+   "Miss Morton, die einzige"
+  ]
+ },
+ {
+  "name": "Der Doktor",
+  "art": "person",
+  "suche": [
+   "Der Doktor muss kommen"
+  ],
+  "text": "Er wird gerufen, weil es in Johns Haus große Aufregung gibt.",
+  "sucheOriginal": [
+   "nach Mr. Donavan schickte"
+  ]
+ },
+ {
+  "name": "Der Apotheker",
+  "art": "person",
+  "suche": [
+   "„Ansteckend“, sagt der Apotheker"
+  ],
+  "text": "Er kommt in Cleveland zur kranken Marianne.",
+  "sucheOriginal": [
+   "Apotheker der Palmers"
+  ]
+ },
+ {
+  "name": "Thomas",
+  "art": "person",
+  "suche": [
+   "Thomas, der Diener"
+  ],
+  "text": "Der Diener in Barton Cottage.",
+  "sucheOriginal": [
+   "Ihr Diener war eines"
   ]
  },
  {

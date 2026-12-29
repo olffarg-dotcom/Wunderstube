@@ -34,6 +34,11 @@ let schlecht = 0; const ok = (n, w) => { if (!w) schlecht++; console.log((w ? '�
   await p.evaluate(() => { Hoerbuch._lauf.beenden(false); Regal.buchseite('cthulhu'); });
   await p.getByText('Mehr', { exact: true }).click(); await p.getByText('Personen & Orte').click(); ok('Buchseite kennt die Hörstelle', (await namen()).includes('Gustaf Johansen')); await zu();
   ok('andere Erzählung unberührt', await p.evaluate(() => { Regal.register('innsmouth'); const x = [...document.querySelectorAll('.register .reg-eintrag b')].map(y => y.textContent); document.querySelector('.register').parentNode.remove(); return !x.includes('Zadok Allen'); }));
+  // Stufenweise Beschreibung (register.json „zuerst“): Sturmhöhe, Hareton steht anfangs nur als Name über der Tür
+  const sturm = async sterne => { await p.evaluate(sterne => { const s = Spiel._stand(); for (const l of Buecher.get('sturmhoehe').levels) delete s.sterne[l.id]; sterne.forEach(i => { s.sterne[i] = 1; }); Regal.register('sturmhoehe'); }, sterne);
+    await p.waitForTimeout(300); return p.evaluate(() => Object.fromEntries([...document.querySelectorAll('.register .reg-eintrag')].map(x => [x.querySelector('b').textContent, x.querySelector('p').textContent]))); };
+  let s = await sturm([]); await foto('5-sturmhoehe-anfang'); ok('Hareton im ersten Level: nur der Name über der Tür', /Haustür/.test(s['Hareton Earnshaw'] || '') && !!s['Die Magd mit der Bratpfanne'] && !s['Frau Earnshaw']); await zu();
+  s = await sturm(await p.evaluate(() => Buecher.get('sturmhoehe').levels.map(l => l.id))); ok('… am Ende die volle Beschreibung', !!s['Hareton Earnshaw'] && !/Haustür/.test(s['Hareton Earnshaw'])); await zu();
   ok('keine Skriptfehler ' + fehler, !fehler.length);
   await b.close(); process.exit(schlecht ? 1 : 0);
 })().catch(e => { console.error(e); process.exit(1); });
