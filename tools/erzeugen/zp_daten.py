@@ -21,8 +21,8 @@ T[1, 4] = [('fragen', 'Was sehen die drei Männer?', ['† Saltner erkennt darau
 T[1, 5] = [('leiste', '† Zuerst dürfen die Tauben fort. Dünn wird die Luft erst ganz oben.')]
 T[1, 6] = [reihe('Richtungen', [L, R, O, U, L])]
 # ---------------------------------------------------------------- 2 Die Insel der Martier
-T[2, 1] = [('fragen', 'Wer ist La?', ['† Sie kommt von einem anderen Planeten.', '† Sie glaubt, dass alle Menschen so sprechen wie die Leute, die sie im Norden getroffen hat.', '† Sie muss beim Lesen nichts tun.'])]
-T[2, 2] = [('brett', '† „Ba“ sagt Se, als ihre Hand auf der Erdkarte liegt. „Nu“ sagt sie erst beim anderen Planeten.')]
+T[2, 1] = [('fragen', 'Wer ist La?', ['† Sie kommt von einem anderen Planeten.', '† Am Pol haben die Martier bisher nur Menschen aus dem hohen Norden getroffen.', '† Sie braucht dafür nur einen Finger.'])]
+T[2, 2] = [('brett', '† „Ba“ sagt Se bei der Erde. „Nu“ sagt sie erst beim anderen Planeten.')]
 T[2, 3] = [such('Finde auf dem Gemälde fünf Dinge, die Grunthe auffallen.', [('Erster Mond', 26, 18, 7), ('Zweiter Mond', 68, 14, 6), ('Heller Stern', 48, 26, 5), ('Frau mit großen Augen', 38, 60, 12), ('Tafel mit dem Stern', 72, 64, 9)],
   '† Drei Dinge sind am Himmel. Die Tafel ist nicht weit von der Frau.')]
 T[2, 4] = [reihe('Knöpfe', [R, U, L, O, R])]
@@ -68,10 +68,10 @@ T[8, 2] = [weg([(0, 9, 'Ills Haus'), (1, 7, 'Riesenbaum'), (3, 6, 'Langsamer Str
   [('B', 'Abgesperrter Baumstumpf†', [(2, 7), (2, 6), (3, 7)]), ('K', 'Kanal†', [(0, 2), (1, 2), (3, 2), (4, 2), (5, 2), (6, 2)])], 3, '† Über den Kanal kommst du nur auf der Brücke.')]
 T[8, 3] = [such('Finde fünf Dinge im Saal der Tastkunst.', [('Becken mit duftender Luft', 24, 74, 10), ('Uhrwerk am Kasten', 62, 46, 7), ('Leerer Stuhl†', 78, 72, 9), ('Dame mit den Armen im Kasten', 44, 50, 11), ('Schild mit dem Namen', 70, 32, 7)],
   '† Drei Dinge sind an oder bei den Kästen. Aus dem Becken riecht es gut.')]
-T[8, 4] = [('fragen', 'Was machen Saltner und La im Wald?', ['† Bei uns tun das Familien jeden Tag.', '† Niemand soll sie sehen.', '† Es zeigt eine Tageszeit an.'])]
+T[8, 4] = [('fragen', 'Was machen Isma und Ell im Wald?', ['† Bei uns tun das Familien jeden Tag.', '† Niemand soll sie sehen.', '† Es zeigt eine Tageszeit an.'])]
 T[8, 5] = [('brett', '† Du hast in Kapitel 7 gesehen, was wirklich geschah.')]
 # ---------------------------------------------------------------- 9 Der Blick in die Vergangenheit
-T[9, 1] = [('fragen', 'Was steht in der Zeitung?', ['† Er wird rot vor Wut, als er das hört.', '† La nimmt die Zeitung nicht ernst.', '† Es hockt auf dem Bücherbrett und ist nicht groß.'])]
+T[9, 1] = [('fragen', 'Was steht in der Zeitung?', ['† La nimmt seinen Kopf zwischen die Hände.', '† La nimmt die Zeitung nicht ernst.', '† Es hockt auf dem Bücherbrett und ist nicht groß.'])]
 T[9, 2] = [('brett', '† Ell will den Menschen helfen, auch gegen ihren Willen. Saltner will das nicht.')]
 T[9, 3] = [('leiste', '† Erst muss etwas geschehen. Das Bild an der Wand kommt ganz am Schluss.')]
 T[9, 4] = [such('Finde fünf Dinge auf dem Bild aus der Vergangenheit.', [('Kriegsschiff', 30, 24, 12), ('Ruderboot mit acht Matrosen', 58, 40, 10), ('Großes Boot der Inuit', 40, 66, 11), ('Mann mit der Mütze', 48, 60, 5), ('Eisscholle', 80, 76, 10)],
@@ -106,7 +106,7 @@ T[13, 4] = [weg([(6, 9, 'Waldwiese'), (5, 6, 'Wolken'), (6, 3, 'Gipfelhöhe'), (
 T[14, 1] = [('fragen', 'Was bereden Isma und Torm?', ['† Sie hat ihn auf zwei Planeten gesucht.', '† Es geschah auf seiner Flucht aus Tibet.', '† Es ist der schwerste und der ehrlichste Weg.'])]
 T[14, 2] = [('leiste', '† Ohne Luftschiffe geht nichts. Das falsche Telegramm lockt den obersten Martier an.')]
 T[14, 3] = [('brett', '† Alles, was den Menschen die Freiheit nimmt, muss weg.')]
-T[14, 4] = [reihe('Zeichen', [U, R, O, L, R]), ('fragen', 'Was tut Ell?', ['† Der Kapitän weiß noch nichts davon.', '† Die Station über dem Pol wird angegriffen.', '† Das Schiff fliegt sehr, sehr hoch.'])]
+T[14, 4] = [reihe('Zeichen', [U, R, O, L, R]), ('fragen', 'Was tut Ell?', ['† Der Kapitän weiß noch nichts davon.', '† Die Station über dem Pol ist aus dem Gleichgewicht geraten.', '† Das Schiff fliegt sehr, sehr hoch.'])]
 
 # Suchbilder: Tippflächen nach den fertigen Bildern (Rechtecke x0, y0, x1, y1 in %)
 FLAECHEN = {
