@@ -57,12 +57,13 @@ Die Liste steht in `js/bilderliste.js` und wird von `node tools/bilderliste.mjs 
 Mit † markierte Werte (Perlen, Tipp-Preise, Tipp-Texte) sind Startwerte ohne Buchgrundlage.
 
 ## Google-Synchronisation einrichten
-Spielstand über den versteckten App-Ordner in Google Drive (Berechtigung `drive.appdata`, von Google als „nicht sensibel“ eingestuft). Kein eigener Server nötig.
-1. https://console.cloud.google.com → neues Projekt „Wunderstube“ (eigenes Projekt, nicht das von Wohlzeit).
-2. APIs & Dienste → Bibliothek → **Google Drive API** aktivieren.
-3. Google Auth Platform (früher „OAuth-Zustimmungsbildschirm“): Branding = App-Name „Wunderstube“ + Support-E-Mail; Zielgruppe = **Extern**, eigene Gmail-Adresse als **Testnutzer**; Datenzugriff → Bereich `https://www.googleapis.com/auth/drive.appdata` hinzufügen.
-4. Clients → Client erstellen → **Webanwendung** → Autorisierte JavaScript-Quellen: `https://olffarg-dotcom.github.io` (zum Testen am PC zusätzlich `http://localhost:8000`). Weiterleitungs-URIs: keine.
-5. Die **Client-ID** (endet auf `.apps.googleusercontent.com`) in `js/sync.js` bei `GOOGLE_CLIENT_ID` eintragen. Sie ist nicht geheim. Das Client-Secret wird nicht gebraucht.
-6. Für alle Spieler später: Zielgruppe „In Produktion“ veröffentlichen; Datenschutz-Link `https://olffarg-dotcom.github.io/Wunderstube/datenschutz.html`.
-Regel: Es gilt der zuletzt geänderte Stand; haben sich seit dem letzten Abgleich beide Seiten geändert, fragt das Spiel. Abgleich beim ersten Antippen nach dem Start, danach 8 s nach jeder Änderung und beim Verlassen der App.
+Spielstand im versteckten App-Ordner in Google Drive (Berechtigung `drive.appdata`, von Google als „nicht sensibel“ eingestuft). Einmal verbinden, danach von selbst.
+- `js/sync.js` (im Spiel) gleicht ab: beim Start, bei der Rückkehr in die App, 8 s nach jeder Änderung und beim Verlassen. Es gilt der zuletzt geänderte Stand; haben sich beide Seiten geändert, fragt das Spiel. Die Datei enthält zusätzlich `geraet` (Name des Geräts, Anzeige unter Einstellungen → Spielstand).
+- `functions/api/google/[aktion].js` (Cloudflare Pages Function) hält die Verbindung: Dauer-Erlaubnis verschlüsselt im Cookie, der Server speichert nichts. Der Spielstand läuft nicht darüber.
+
+Einrichtung (Google-Projekt „Wunderstube“ unter wohlzeit.app@gmail.com, Zielgruppe „In Produktion“, sonst endet die Verbindung nach 7 Tagen):
+1. Google Auth Platform → Clients → „Wunderstube Web“ → Autorisierte Weiterleitungs-URIs: `https://wunderstube.fabelfunk.de/api/google/rueckkehr`.
+2. Dort einen Clientschlüssel erzeugen und in Cloudflare (Pages-Projekt wunderstube → Settings → Variables and Secrets, Production) als Geheimnis `GOOGLE_CLIENT_SECRET` ablegen, danach neu veröffentlichen. Nie ins Repo oder in einen Chat. Wird er ersetzt, müssen sich alle Spieler einmal neu verbinden.
+
+Prüfen: `node tools/pruefen/sync.cjs` (mit nachgestelltem Google).
 Hinweis Capacitor (App-Store-Fassung): In einer eingebetteten WebView blockiert Google diese Anmeldung; dort braucht es ein natives Anmelde-Plugin und einen Android-/iOS-Client.
