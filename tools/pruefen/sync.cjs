@@ -128,6 +128,9 @@ const google = { entzogen: false, scope: SCOPE, erneuert: 0, drive: null, schrei
   const f = (aktion, o) => onRequest({ request: new Request('https://x.de/api/google/' + aktion, o), env, params: { aktion: aktion.split('?')[0] } });
   pruefe('fremde Seite wird abgewiesen', (await f('erneuern', { method: 'POST', headers: { 'X-Requested-With': 'Wunderstube', Origin: 'https://boese.de' } })).status === 403);
   pruefe('falscher Vorgang wird abgewiesen', /fehler/.test((await f('rueckkehr?code=gut&state=a', { headers: { Cookie: 'ws_vorgang=b' } })).headers.get('location')));
+  const probe = async () => (await f('rueckkehr?code=falsch&state=a', { headers: { Cookie: 'ws_vorgang=a' } })).headers.get('location');
+  pruefe('falscher Code → fehler', /google=fehler$/.test(await probe())); env = { GOOGLE_CLIENT_SECRET: 'verkehrt' };
+  pruefe('falsches Geheimnis ist erkennbar', /google=schluessel$/.test(await probe())); env = { GOOGLE_CLIENT_SECRET: 'geheim' };
   pruefe('verändertes Cookie → neu verbinden', (await f('erneuern', { method: 'POST', headers: { 'X-Requested-With': 'Wunderstube', Origin: 'https://x.de', Cookie: 'ws_google=AAAA.BBBB' } })).status === 401);
   pruefe('keine Skriptfehler', !fehler.length, fehler.join(' | '));
   await b.close(); server.close(); console.log(schlecht ? `${schlecht} Fehler` : 'Alles in Ordnung'); process.exit(schlecht ? 1 : 0);
