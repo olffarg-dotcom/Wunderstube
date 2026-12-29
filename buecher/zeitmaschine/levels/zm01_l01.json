@@ -6,7 +6,7 @@
  "titel": "Die vierte Dimension",
  "buch": "Die Zeitmaschine (H. G. Wells)",
  "bild": "buecher/zeitmaschine/bilder/zm01_01_die-vierte-dimension.webp",
- "szene": "Es war Donnerstagabend in Richmond. Das Feuer brannte hell, und die Gäste saßen bequem nach dem Essen. Da erklärte der Zeitreisende ihnen eine geheimnisvolle Sache. Seine grauen Augen leuchteten. »Die Geometrie, die man Sie auf der Schule gelehrt hat, gründet sich auf einem Irrtum.« Ein Würfel, sagte er, habe nicht nur Länge, Breite und Tiefe. Er müsse auch eine Weile dauern. »Es gibt wirklich vier Dimensionen: wir nennen sie die drei Ebenen des Raumes und eine vierte, die Zeit.« Die Gäste glaubten kein Wort. Einer nach dem anderen widersprach.",
+ "szene": "Es war Donnerstagabend in Richmond. Das Feuer brannte hell, und die Gäste saßen bequem nach dem Essen. Da erklärte der Zeitreisende ihnen eine geheimnisvolle Sache. Seine grauen Augen leuchteten. »Die Geometrie, die man Sie auf der Schule gelehrt hat, gründet sich auf einem Irrtum.« Ein Würfel, sagte er, habe nicht nur Länge, Breite und Tiefe. Er müsse auch eine Weile dauern. »Es gibt wirklich vier Dimensionen: wir nennen sie die drei Ebenen des Raumes und eine vierte, die Zeit.« Ein sehr junger Mann fand das ganz klar. Filby dagegen hatte schon Einspruch erhoben, und auch der Arzt und der Psychologe brachten Einwände.",
  "sternzeit": null,
  "schritte": [
   {
@@ -92,7 +92,7 @@
    "notiz": "Der Zeitreisende: »Offenbar muss jeder wirkliche Körper in vier Dimensionen Ausdehnung haben: er muss Länge, Breite, Tiefe und – Dauer haben.« Er zeigte das Bild eines Mannes mit acht, fünfzehn, siebzehn und dreiundzwanzig Jahren und eine Wetterkurve: Das Barometer zieht seine Linie nicht im Raum, sondern die Zeit entlang. Der Psychologe meinte, ein Historiker könnte zurückreisen und den Bericht über die Schlacht bei Hastings prüfen. Der Arzt antwortete: »Unsere Vorfahren waren nicht sehr duldsam gegen Anachronismen.«"
   }
  ],
- "aufloesung": "»Gegen welche Vernunft?«, fragte der Zeitreisende. »Sie können beweisen, dass Weiß Schwarz ist«, sagte Filby, »aber Sie werden mich nie überzeugen.« Der sehr junge Mann träumte schon laut: Man könnte Griechisch von Homer selbst lernen! Man könnte sein Geld auf Zinsen anlegen und in die Zukunft vorauseilen! »Schon vor langer Zeit«, sagte der Zeitreisende, »ahnte ich etwas von einer Maschine, die in jeder Richtung des Raumes und der Zeit fährt, wie es ihr Führer will. Und ich habe einen Beweis.« Lächelnd ging er hinaus. Man hörte seine Schritte den langen Gang hinunter zum Laboratorium.",
+ "aufloesung": "»Gegen welche Vernunft?«, fragte der Zeitreisende. »Sie können beweisen, dass Weiß Schwarz ist«, sagte Filby, »aber Sie werden mich nie überzeugen.« – »Schon vor langer Zeit«, sagte der Zeitreisende, »ahnte ich etwas von einer Maschine, die in jeder Richtung des Raumes und der Zeit fährt, wie es ihr Führer will.« Filby lachte nur. Aber der Zeitreisende sagte, er habe einen Beweis durch ein Experiment. Der sehr junge Mann träumte schon laut: Man könnte Griechisch von Homer selbst lernen! Man könnte sein Geld auf Zinsen anlegen und in die Zukunft vorauseilen! »Lassen Sie uns Ihr Experiment immerhin sehen«, sagte der Psychologe. Lächelnd ging der Zeitreisende hinaus. Man hörte seine Schritte den langen Gang hinunter zum Laboratorium.",
  "belohnung": {
   "ep": 100,
   "perlen": 10,

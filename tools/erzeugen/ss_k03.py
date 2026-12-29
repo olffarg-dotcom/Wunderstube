@@ -8,10 +8,10 @@ T[1] = dict(sternzeit=50, schritte=[stroemung('Farmer, Rafter oder Trapper? Wisc
    ('Stellt Fallen', 'trapper'), ('Führt ein fast ganz wildes Leben', 'trapper'), ('Zieht allein durch die Wildnis†', 'trapper')],
   '† Der Farmer bleibt, der Rafter fällt Bäume, der Trapper jagt mit Fallen.', tempo=3)])
 T[2] = dict(schritte=[ue('Antworte wie der alte Blenter.', 'Ein Rafter', [
-  ('Was würdest du tun, wenn man uns hier vertreibt?', 'Ich würde mich wehren.', ['Ich würde sofort gehen.', 'Das ist mir gleich.'], 'Und die Indianer dürfen das nicht?'),
-  ('Gehört dir dieser Ort denn?', 'Nein. Dieser Wald ist nicht unser Eigentum.', ['Ja, ich habe ihn gefunden.', 'Er gehört dem, der die Bäume fällt.'], 'Wem gehörte dann alles Land?'),
-  ('Wem gehörte alles Land?', 'Den Indianern. Es ist ihnen genommen worden.', ['Niemandem, es war leer.', 'Den Weißen, schon immer.'], 'Aber sie lernen nichts!'),
-  ('Die Indianer lernen ja doch nichts.', '»Schickst du einen sechsjährigen Jungen in die Schule und schlägst ihn, wenn er nach einer Viertelstunde noch kein Professor ist?«', ['Da hast du recht, man muss sie vertreiben.', 'Davon verstehe ich nichts.'], 'Der Rafter schweigt nachdenklich.')],
+  ('Ich hasse die Indianer doppelt, wenn ich an den Marterpfahl denke.', 'Wenn jetzt jemand käme, um uns von hier zu vertreiben, was würdest du tun?', ['Das kann ich verstehen.', 'Das ist mir gleich.'], 'Mich wehren, und sollte es mein Leben kosten.'),
+  ('Mich wehren, und sollte es mein Leben kosten.', 'Und ist dieser Ort etwa dein Eigentum?', ['Das würde ich nicht wagen.', 'Dann gehört er also dir.'], 'Weiß nicht, wem er gehört. Ich habe ihn gewiss nicht bezahlt.'),
+  ('Weiß nicht, wem er gehört. Ich habe ihn gewiss nicht bezahlt.', 'Den Indianern gehörte alles Land. Es ist ihnen von uns genommen worden. Und wenn sie sich wehren, verurteilst du sie?', ['Er gehört dem, der die Bäume fällt.', 'Niemandem, das Land war leer.'], 'Ist schon richtig, was du sagst, aber sie müssen fort.'),
+  ('Ist schon richtig, was du sagst, aber sie müssen fort.', '»Schickst du einen sechsjährigen Jungen in die Schule und schlägst ihn, wenn er nach einer Viertelstunde noch kein Professor ist?«', ['Da hast du recht, man muss sie vertreiben.', 'Davon verstehe ich nichts.'], '† (Der Rafter hört zu.)')],
   '† Blenter verteidigt die Indianer: Das Land war ihres, und Lernen braucht Zeit.', feste='Blenter: ruhig')])
 T[3] = dict(sternzeit=45, schritte=[stroemung('Wie man im Wald lagert: Wische jede Karte in ihr Fach – oder tippe das Fach an.',
   [('rafters', 'Wie die Rafters es machten', '🔥'), ('baer', 'Wie der große Bär es macht', '🪶')],

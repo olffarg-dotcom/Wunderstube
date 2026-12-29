@@ -6,7 +6,7 @@
  "titel": "Streit am Moorweg",
  "buch": "Der Hund der Baskervilles (Arthur Conan Doyle)",
  "bild": "buecher/hund-der-baskervilles/bilder/hb04_02_streit-am-moorweg.webp",
- "szene": "Sir Henry ist verliebt! Er trifft sich heimlich mit Fräulein Stapleton auf dem Moor. Ich soll ihn nie allein lassen, also schleiche ich hinterher. Das ist mir peinlich. Von einem Hügel sehe ich die beiden. Er nimmt ihre Hand. Sie schüttelt den Kopf. Plötzlich rennt Stapleton herbei, das Netz weht hinter ihm her. Er tobt und schreit und zieht sie fort. „Was hat er gegen mich?“, fragt Sir Henry später. „Ich habe sie gebeten, mich zu heiraten! Jeder Bruder wäre froh. Aber er war weiß vor Wut.“",
+ "szene": "Sir Henry ist verliebt! Er trifft sich heimlich mit Fräulein Stapleton auf dem Moor. Ich soll ihn nie allein lassen, also schleiche ich hinterher. Das ist mir peinlich. Von einem Hügel sehe ich die beiden. Er legt den Arm um sie. Sie weicht zurück. Plötzlich rennt Stapleton herbei, das Netz weht hinter ihm her. Er fuchtelt wild, schimpft und winkt sie mit sich fort. „Was hat er gegen mich?“, fragt Sir Henry später. „Sie sagte immer wieder, hier sei es gefährlich. Da habe ich sie gebeten, mich zu heiraten! Aber da kam schon ihr Bruder, weiß vor Wut.“",
  "sternzeit": null,
  "schritte": [
   {
@@ -26,9 +26,9 @@
     }
    ],
    "tipps": [
-    "† Er hat ihr die Hand gehalten."
+    "† Er hat den Arm um sie gelegt."
    ],
-   "notiz": "Sir Henry fragt Watson: »Sehen Sie irgendetwas, das mich hindern würde, der Frau, die ich liebe, ein guter Ehemann zu sein?« Watson weiß keine Antwort. Stapletons Wut passt einfach nicht zu einem Bruder. Merk dir das!"
+   "notiz": "Sir Henry fragt Watson: »Sehen Sie irgendetwas, das mich hindern würde, der Frau, die ich liebe, ein guter Ehemann zu sein?« Nein, findet Watson, da ist nichts. Passt so viel Wut zu einem Bruder? Merk dir das!"
   },
   {
    "mechanik": "auswahl",
@@ -71,7 +71,7 @@
    ]
   }
  ],
- "aufloesung": "Am Nachmittag kam Stapleton zu uns und entschuldigte sich. „Meine Schwester ist alles, was ich habe“, sagte er. „Es war ein Schock für mich. Warten Sie drei Monate, dann bin ich einverstanden.“ Er lud Sir Henry für Freitag zum Essen ein. Alles wieder gut? Sir Henry glaubte es. Mir kam es übertrieben vor.",
+ "aufloesung": "Am Nachmittag kam Stapleton zu uns und entschuldigte sich. „Meine Schwester ist alles, was ich habe“, sagte er. „Es war ein Schock für mich. Warten Sie drei Monate, dann bin ich einverstanden.“ Er lud uns für Freitag zum Essen ein. Alles wieder gut? „Seinen wilden Blick vergesse ich nicht“, sagte Sir Henry. Ich aber dachte: Wieder ein kleines Rätsel gelöst!",
  "belohnung": {
   "ep": 160,
   "perlen": 16,

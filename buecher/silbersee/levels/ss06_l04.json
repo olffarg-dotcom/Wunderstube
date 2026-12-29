@@ -11,21 +11,21 @@
  "schritte": [
   {
    "mechanik": "ueberzeugen",
-   "aufgabe": "Zieh Old Firehands Schluss.",
-   "gegenueber": "Der Lord",
-   "anzeige": "Haltung†",
+   "aufgabe": "Old Firehand fragt. Antworte wie Humply-Bill.",
+   "gegenueber": "Old Firehand",
+   "anzeige": "Old Firehands Schluss†",
    "stufen": [
-    "ablehnend†",
-    "zögernd†",
-    "überzeugt†"
+    "offen†",
+    "fast klar†",
+    "klar†"
    ],
-   "reaktion": "† Er hört zu.",
+   "reaktion": "† Er fragt weiter.",
    "runden": [
     {
      "einwand": "Wo waren die gefangenen Osagen angebunden?",
      "karten": [
       {
-       "text": "Nahe beim Feuer des Cornel.",
+       "text": "In der Nähe des Feuers, an dem der Cornel saß.",
        "richtig": true
       },
       {
@@ -35,13 +35,13 @@
        "text": "† Im Wald, wo niemand sprach."
       }
      ],
-     "antwort": "Und weiter?"
+     "antwort": "Haben sie gehört, was gesprochen wurde?"
     },
     {
      "einwand": "Haben sie gehört, was gesprochen wurde?",
      "karten": [
       {
-       "text": "Ja, auch vom Überfall auf die Farm.",
+       "text": "Ja, auch dass Butlers Farm überfallen werden soll.",
        "richtig": true
       },
       {
@@ -51,39 +51,23 @@
        "text": "† Nur vom Wetter."
       }
      ],
-     "antwort": "Und was ist nun geschehen?"
+     "antwort": "Und jetzt sind sie entflohen."
     },
     {
-     "einwand": "Was ist nun geschehen?",
+     "einwand": "Jetzt sind sie entflohen. Muss der Cornel da nicht denken, dass sie zu Butler eilen, um ihn zu benachrichtigen?",
      "karten": [
       {
-       "text": "Sie sind entflohen.",
+       "text": "Teufel, das ist richtig! Das versteht sich ja von selbst!",
        "richtig": true
       },
       {
-       "text": "† Sie wurden verbrannt."
+       "text": "† Nein, er denkt, sie reiten nach Hause."
       },
       {
-       "text": "† Sie sind Tramps geworden."
+       "text": "† Nein, er hat sie längst vergessen."
       }
      ],
-     "antwort": "Und was folgt daraus?"
-    },
-    {
-     "einwand": "Was muss der Cornel daraus schließen?",
-     "karten": [
-      {
-       "text": "Dass sie Butler warnen. Also bricht er früher auf.",
-       "richtig": true
-      },
-      {
-       "text": "† Dass es morgen regnet."
-      },
-      {
-       "text": "† Dass seine Leute zu müde sind."
-      }
-     ],
-     "antwort": "(Der Lord will wetten.)"
+     "antwort": "Um den Schaden zu verringern, werden sie also zeitiger aufbrechen."
     }
    ],
    "tipps": [

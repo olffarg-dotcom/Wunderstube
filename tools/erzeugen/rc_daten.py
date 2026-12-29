@@ -77,7 +77,7 @@ T[8, 5] = [('fragen', 'Was steckt in der Höhle?', ['† Was sieht man bei einem
 # ---------------------------------------------------------------- 9
 T[9, 1] = [('fragen', 'Was geschieht da draußen?', ['† Es blitzt auf dem Meer, dann kracht es.', '† Warum würde jemand mitten im Sturm schießen?', '† Was hört Robinson, nachdem das Feuer brennt?'])]
 T[9, 2] = [such('Finde fünf Dinge, die Robinson mitnimmt.', [('Hungriger Hund', 26, 74, 11), ('Feuerschaufel', 80, 60, 8), ('Messingkessel', 70, 82, 9), ('Schokoladentopf', 50, 70, 7), ('Hemden', 50, 50, 10)], [('Geldbeutel†', 32, 50, 6)],
-  '† Das Gold lässt Robinson kalt. Die Hemden liegen in der offenen Kiste.')]
+  '† Das Geld nützt Robinson hier nichts. Die Hemden liegen in der offenen Kiste.')]
 T[9, 3] = [reihe('Merke dir den Traum.', 'Bilder', ['Boote', 'Rennender Mann', 'Wald', 'Leiter'], '† Erzähle dir den Traum: Sie landen, er rennt, er versteckt sich, er steigt hinauf.')]
 T[9, 4] = [kurs('Führe den Flüchtling in Sicherheit.', 7, 10, [(1, 0, 'Strand'), (4, 3, 'Durch die Bucht'), (1, 6, 'Anderes Ufer'), (5, 9, 'Robinson')],
   sperren(('B', 'Boote der Krieger', [(2, 1), (3, 1), (2, 2)]), ('V', 'Die beiden Verfolger', [(2, 4), (3, 4), (3, 7), (3, 8)])), 4, '† Lauf oben oder links an den Booten vorbei. Den Verfolgern weichst du außen aus.', FREI)]

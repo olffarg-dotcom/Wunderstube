@@ -29,7 +29,7 @@ S[1] = dict(schritte=[
               dict(id='e', platz='d17', text='Der Nautilus liegt still, Nemo wartet im Salon.')],
       minZuege=5, zuglimitPuffer=2, tipps=['† Der Brief kommt am Abend vor dem Ausflug, das Tagebuch beginnt am zweiten Tag.'])])
 S[2] = dict(schritte=[
- dict(mechanik='sortieren-b', aufgabe='Streiche Arronax’ Einwände: Lege jede Antwort Nemos auf den Einwand, den sie widerlegt.',
+ dict(mechanik='sortieren-b', aufgabe='Wie löst Nemo diese Schwierigkeiten? Lege jede Antwort Nemos auf die Schwierigkeit, die sie beseitigt.',
       tafeln=[dict(id='pumpe', name='An die Pumpe gefesselt'), dict(id='luft', name='Die Luft verbraucht sich'),
               dict(id='druck', name='Der Druck auf dem Meeresgrund'), dict(id='licht', name='Dunkel in der Tiefe')],
       karten=[dict(text='Ein Behälter aus dickem Blech, mit Tragriemen wie ein Tornister auf dem Rücken', passt=[dict(tafel='pumpe', art='widerlegt')]),

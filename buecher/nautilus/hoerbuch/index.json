@@ -10,8 +10,8 @@
 "gleichklang": true
 },
 "k01_l02_szene.m4a": {
-"hash": "c96537a6b757",
-"sek": 55.3,
+"hash": "aa2e8209d212",
+"sek": 59.5,
 "gleichklang": true
 },
 "k01_l02_aufloesung.m4a": {
@@ -20,8 +20,8 @@
 "gleichklang": true
 },
 "k01_l03_szene.m4a": {
-"hash": "be087cf3f35b",
-"sek": 57.1,
+"hash": "acd49129a1b7",
+"sek": 63.3,
 "gleichklang": true
 },
 "k01_l03_aufloesung.m4a": {
@@ -130,13 +130,13 @@
 "gleichklang": true
 },
 "k02_l07_szene.m4a": {
-"hash": "33dced1f4246",
-"sek": 61.8,
+"hash": "694e9b2bdd51",
+"sek": 58.5,
 "gleichklang": true
 },
 "k02_l07_aufloesung.m4a": {
-"hash": "80f1be848e88",
-"sek": 60.6,
+"hash": "aea3d2d2f4f3",
+"sek": 67.3,
 "gleichklang": true
 },
 "k03_l01_szene.m4a": {
@@ -230,8 +230,8 @@
 "gleichklang": true
 },
 "k04_l02_szene.m4a": {
-"hash": "c0f83a6196f7",
-"sek": 67.1,
+"hash": "8964140850e8",
+"sek": 70.9,
 "gleichklang": true
 },
 "k04_l02_aufloesung.m4a": {
@@ -350,8 +350,8 @@
 "gleichklang": true
 },
 "k05_l07_szene.m4a": {
-"hash": "42dcf0279ec7",
-"sek": 49.0,
+"hash": "cbcbdc120e37",
+"sek": 49.1,
 "gleichklang": true
 },
 "k05_l07_aufloesung.m4a": {
@@ -430,8 +430,8 @@
 "gleichklang": true
 },
 "k07_l01_szene.m4a": {
-"hash": "127d713d8998",
-"sek": 50.8,
+"hash": "7cb990ee1781",
+"sek": 50.7,
 "gleichklang": true
 },
 "k07_l01_aufloesung.m4a": {
@@ -625,8 +625,8 @@
 "gleichklang": true
 },
 "k09_l06_aufloesung.m4a": {
-"hash": "92eda57fa0ee",
-"sek": 27.7,
+"hash": "51b550d0865e",
+"sek": 30.7,
 "gleichklang": true
 },
 "k09_l07_szene.m4a": {
@@ -890,8 +890,8 @@
 "gleichklang": true
 },
 "k13_l02_szene.m4a": {
-"hash": "f5c6c4180260",
-"sek": 26.0,
+"hash": "fbc79fe25ada",
+"sek": 26.9,
 "gleichklang": true
 },
 "k13_l02_aufloesung.m4a": {
@@ -975,8 +975,8 @@
 "gleichklang": true
 },
 "k14_l01_aufloesung.m4a": {
-"hash": "9affd6b3744b",
-"sek": 26.3,
+"hash": "84c26fd5e6cd",
+"sek": 28.0,
 "gleichklang": true
 },
 "k14_l02_szene.m4a": {
@@ -1530,8 +1530,8 @@
 "gleichklang": true
 },
 "k14_l06_notiz.m4a": {
-"hash": "bb7379d4deb2",
-"sek": 28.6,
+"hash": "77e7269cf5d6",
+"sek": 34.1,
 "gleichklang": true
 },
 "k14_l07_notiz.m4a": {
@@ -1540,8 +1540,8 @@
 "gleichklang": true
 },
 "k14_l08_notiz.m4a": {
-"hash": "600e18ce7418",
-"sek": 41.3,
+"hash": "8234450721b7",
+"sek": 42.5,
 "gleichklang": true
 }
 }

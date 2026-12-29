@@ -181,5 +181,45 @@
     neu().catch(() => box.replaceChildren(p('Der Speicherplatz lässt sich gerade nicht berechnen.')));
     return box;
   }
-  window.Speicher = { bereich };
+  // ---------- Geändertes nachladen ----------
+  // Neu aufgenommene oder berichtigte Dateien behalten ihren Namen, und gespeichertes Audio kommt immer aus dem Zwischenspeicher (sw.js).
+  // Deshalb beim Start die gespeicherte Größe mit groessen.json vergleichen und Abweichendes ersetzen. Die alte Datei
+  // bleibt liegen, bis die neue vollständig da ist (ohne Netz ändert sich nichts). cache: 'reload' geht am Service Worker vorbei.
+  async function groesseVon(r) {
+    const n = r.headers.get('content-encoding') ? 0 : +r.headers.get('content-length');
+    return n || (await r.blob()).size;
+  }
+  // Je Zwischenspeicher merken, mit welcher Größenliste er schon verglichen wurde: Alles Nachmessen bei jedem Start wäre bei Stunden von Audio zu viel.
+  const GEPRUEFT = 'wunderstube-frisch';
+  const kennung = k => { let h = 5381; for (const z of JSON.stringify(k)) h = (h * 33 ^ z.charCodeAt(0)) >>> 0; return h; };
+  let frischt = false;
+  async function auffrischen() {
+    if (frischt || !window.caches || navigator.onLine === false || !/^http/.test(location.protocol)) return;
+    frischt = true; let ersetzt = 0, geprueft = {};
+    try { geprueft = JSON.parse(localStorage.getItem(GEPRUEFT)) || {}; } catch (e) { /* von vorn */ }
+    try {
+      for (const name of await caches.keys()) {
+        const m = name.match(/^buch-(.+)-(bilder|hoerbuch|original)$/); if (!m) continue;
+        const karte = await groessenVon(m[1]), jetzt = kennung(karte); if (geprueft[name] === jetzt) continue;
+        const c = await caches.open(name); let offen = 0;
+        for (const k of await c.keys()) {
+          const u = k.url.replace(BASIS, '').replace(/[?#].*$/, ''), soll = karte[u];
+          if (!soll || /\.js$/.test(u)) continue; // Textdateien überträgt der Server gepackt, sie werden ohnehin frisch geholt
+          const alt = await c.match(k); if (!alt || await groesseVon(alt) === soll) continue;
+          const lauf = window.Hoerbuch && Hoerbuch._lauf;
+          if (lauf && lauf.ton && lauf.ton.src === k.url) { offen++; continue; } // läuft gerade: beim nächsten Start
+          try {
+            const r = await fetch(u, { cache: 'reload' }); if (r.status !== 200) { offen++; continue; }
+            const b = await r.blob(); if (b.size !== soll) { offen++; continue; } // Server oder Liste noch nicht auf demselben Stand
+            await c.put(k, new Response(b, { headers: { 'content-type': r.headers.get('content-type') || b.type, 'content-length': String(b.size) } })); ersetzt++;
+          } catch (e) { offen++; /* kein Netz oder Speicher voll: alte Fassung bleibt */ }
+        }
+        if (!offen) try { geprueft[name] = jetzt; localStorage.setItem(GEPRUEFT, JSON.stringify(geprueft)); } catch (e) { /* dann beim nächsten Start noch einmal */ }
+      }
+    } catch (e) { /* Zwischenspeicher nicht lesbar */ }
+    frischt = false; window.Speicher.aufgefrischt = { ersetzt };
+  }
+  window.addEventListener('load', () => setTimeout(auffrischen, 2000));
+  window.addEventListener('online', () => setTimeout(auffrischen, 2000));
+  window.Speicher = { bereich, auffrischen };
 })();

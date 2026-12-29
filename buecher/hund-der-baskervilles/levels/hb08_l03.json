@@ -6,7 +6,7 @@
  "titel": "Der Fall ist gelöst",
  "buch": "Der Hund der Baskervilles (Arthur Conan Doyle)",
  "bild": "buecher/hund-der-baskervilles/bilder/hb08_03_der-fall-ist-geloest.webp",
- "szene": "„Er war der gefährlichste Gegner, den wir je hatten“, sagt Holmes. „Fast hätte er gewonnen. Für Sir Charles gab es keinen Beweis: Er starb vor Schreck. Kein Gericht hätte uns geglaubt! Darum mussten wir Stapleton auf frischer Tat ertappen.“ „Und Sir Henry?“ „Er macht mit Doktor Mortimer eine Reise um die ganze Welt, um sich zu erholen. Danach zieht er in sein Haus.“ „Mit elektrischen Lampen!“, sage ich. Holmes lacht und steht auf. „Genug gearbeitet, Watson. Ich habe Karten für die Oper. Wenn Sie in einer halben Stunde fertig sind, essen wir vorher noch italienisch!“",
+ "szene": "„Er war der gefährlichste Mann, den wir je gejagt haben“, sagt Holmes. „Den Mord an Sir Charles konnten wir ihm kaum beweisen: Der alte Herr starb vor Schreck, und sein Herz war krank. Für ein Gericht reichte das nicht! Darum mussten wir Stapleton auf frischer Tat ertappen.“ Heute Nachmittag waren Sir Henry und Doktor Mortimer bei uns. Die beiden reisen zusammen um die ganze Welt, damit Sir Henry sich erholt. „Wir haben genug gearbeitet, Watson“, sagt Holmes. „Ich habe eine Loge in der Oper. Wenn Sie in einer halben Stunde fertig sind, gehen wir vorher noch essen!“",
  "sternzeit": null,
  "schritte": [
   {
@@ -47,7 +47,7 @@
     {
      "id": "k2",
      "platz": "g2",
-     "text": "Sir Charles stirbt an der Pforte"
+     "text": "Sir Charles stirbt im Taxusgang"
     },
     {
      "id": "k3",
@@ -157,7 +157,7 @@
    ]
   }
  ],
- "aufloesung": "So endete unser Abenteuer im Moor. Manchmal, wenn es neblig ist und irgendwo ein Hund bellt, schaue ich noch heute kurz über die Schulter. Dann lache ich über mich. Es war doch nur ein Hund! „Kommen Sie, Watson?“, ruft Holmes von unten. „Die Suppe wird kalt!“",
+ "aufloesung": "So endete unser Abenteuer im Moor. Hinter uns lagen Wochen harter Arbeit. Für einen Abend durften wir nun an etwas Schöneres denken. Eine halbe Stunde hatte ich Zeit, um mich fertig zu machen. Dann warteten ein kleines Essen bei Marcini und eine Loge in der Oper auf uns. Gespielt wurden „Die Hugenotten“.",
  "belohnung": {
   "ep": 300,
   "perlen": 30,

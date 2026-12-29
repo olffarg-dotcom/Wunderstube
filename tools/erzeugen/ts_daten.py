@@ -45,9 +45,9 @@ T[1, 3] = [ue('Mach Ben neugierig. Antworte wie Tom.', 'Ben Rogers', [
   ('Du willst doch nicht sagen, dass dir das Spaß macht?', 'Darf man denn jeden Tag einen Zaun anstreichen?', ['Nein, es ist schrecklich.', 'Tante Polly zwingt mich.'], '† Ben hört auf, an seinem Apfel zu knabbern.'),
   ('Lass mich auch mal streichen!', 'Das geht nicht. Vielleicht einer von hundert Jungen kann es richtig.', ['Gern, hier hast du den Pinsel.', 'Es ist ganz leicht, das kann jeder.'], '† Jetzt will Ben unbedingt streichen.')],
   '† Ben soll glauben, dass Streichen etwas Seltenes ist, das nicht jeder darf.', anzeige='Bens Neugier†', stufen=('spöttisch†', 'neugierig†', 'will unbedingt streichen†'), reaktion='† Ben grinst nur.')]
-T[1, 4] = [suchbild('Was gehört alles zu Toms Reichtum? Finde sechs Dinge.', [
-  ('Drachen', 24, 48, 10), ('Mundharmonika', 60, 60, 8), ('Blaues Glas', 24, 68, 7), ('Alter Schlüssel', 50, 74, 7), ('Bleisoldat', 78, 72, 7), ('Kätzchen', 74, 86, 9)],
-  [('Türgriff†', 24, 86, 7)], '† Alles liegt vor dem Zaun im Gras. Das Kätzchen hat nur ein Auge.', fehl=SUCH)]
+T[1, 4] = [suchbild('Was gehört alles zu Toms Reichtum? Finde sieben Dinge.', [
+  ('Drachen', 24, 48, 10), ('Mundharmonika', 60, 60, 8), ('Blaues Glas', 24, 68, 7), ('Alter Schlüssel', 50, 74, 7), ('Bleisoldat', 78, 72, 7), ('Kätzchen', 74, 86, 9), ('Türgriff aus Messing', 24, 86, 7)],
+  [], '† Alles liegt vor dem Zaun im Gras. Das Kätzchen hat nur ein Auge.', fehl=SUCH)]
 T[1, 5] = [kurs('Führe Tom vom Stall über den Hauptplatz zum Garten des Bürgermeisters.', 6, 9,
   [(5, 0, 'Hinter dem Stall'), (1, 4, 'Hauptplatz'), (4, 8, 'Garten des Bürgermeisters')],
   sperren(('H', 'Tante Pollys Haustür', [(3, 1), (3, 2), (2, 2)]), ('S', 'Der Hof mit Sid', [(2, 6), (3, 6), (4, 6)])),
@@ -68,8 +68,8 @@ T[2, 3] = fragen('Reicht es für die Bibel? Rechne mit Toms Zetteln.',
   ('Zehn blaue Zettel tauscht der Vikar gegen …', 'einen roten', ['einen gelben', 'zehn rote'], '† Die Regel steht in der Szene: Aus zehn blauen wird ein roter.'),
   ('Neun rote hat Tom schon, einer kommt dazu. Was bekommt er dafür?', 'einen gelben', ['zehn blaue', 'zwei gelbe'], '† Neun und eins sind zehn rote. Wofür gelten zehn rote?'),
   ('Neun gelbe hat Tom schon, einer kommt dazu. Was heißt das?', 'Zehn gelbe: Tom bekommt die Bibel.', ['Es fehlt noch einer.', 'Es fehlen noch zehn.'], '† Für wie viele gelbe Zettel gibt es eine Bibel?'))
-T[2, 4] = [abfolge('Merke dir, was der Pudel mit dem Käfer macht.', ['Schnuppern', 'Zurückspringen', 'Schnappen', 'Mit der Pfote stupsen'], [2, 3, 4],
-  '† Erst ist der Pudel vorsichtig. Das Stupsen kommt zuletzt, als er sich hinlegt.')]
+T[2, 4] = [abfolge('Merke dir, was der Pudel mit dem Käfer macht.', ['Herumgehen', 'Schnuppern', 'Schnappen', 'Hinlegen'], [2, 3, 4],
+  '† Erst ist der Pudel vorsichtig und geht um den Käfer herum. Das Hinlegen kommt zuletzt.')]
 
 # ---------------------------------------------------------------- 3 Huck, Becky und Robin Hood
 T[3, 1] = fragen('Hilf Tom, krank zu sein.',
@@ -126,8 +126,7 @@ T[5, 4] = [kurs('Bring Tom heimlich über den Fluss nach Hause.', 7, 10,
   4, '† Umgeh den tiefen Strom auf der linken Seite. Die Straße lässt sich oben umgehen.', FREI)]
 T[5, 5] = [ue('Halte die Freunde auf. Antworte wie Tom.', 'Joe und Huck', [
   ('Lass mich, ich will heim.', 'Wartet, ich muss euch etwas sagen!', ['Denk doch an das Angeln!', 'Na geh doch, du Wickelkind!'], '† Joe bleibt im flachen Wasser stehen.'),
-  ('Was gibt es denn noch?', 'Ich habe einen geheimen Plan.', ['Wir könnten wieder schwimmen.', 'Gar nichts. Ihr seid mir egal.'], '† Huck kommt neugierig näher.'),
-  ('Warum sagst du das erst jetzt?', 'Ich wollte ihn bis zum Schluss aufheben.', ['Weil du sowieso nur heulst.', 'Weil mir Angeln wichtiger war.'], '† Joe strahlt und will bleiben.')],
+  ('Was gibt es denn noch?', 'Ich habe einen geheimen Plan.', ['Wir könnten wieder schwimmen.', 'Gar nichts. Ihr seid mir egal.'], '† Huck kommt neugierig näher.')],
   '† Angeln, Schwimmen und Spott haben nicht geholfen. Was hat Tom noch?', anzeige='Abenteuerlust†', stufen=('Heimweh†', 'neugierig†', 'begeistert†'), reaktion='† Die beiden waten weiter.')]
 
 # ---------------------------------------------------------------- 6 Das eigene Begräbnis
@@ -152,10 +151,10 @@ T[7, 1] = fragen('Wie kommt Becky aus dieser Klemme?',
   ('Warum hilft Schweigen Becky nicht?', 'Man sieht ihr die Schuld an.', ['Der Lehrer hat zugeschaut.', 'Ihr Name steht im Buch.'], '† Der Lehrer schaut jedem Kind ins Gesicht.'),
   ('Wie kann Tom sie retten?', 'Er sagt, er sei es gewesen.', ['Er sagt, es war Alfred.', 'Er lenkt mit einer Frage zum Rechnen ab.'], '† Becky bleibt nur verschont, wenn ein anderer sich meldet.'))
 T[7, 2] = [zeichen(abfolge('Buchstabiere mit. Merke dir die Buchstaben der Reihe nach.', ['F', 'E', 'R', 'I', 'E', 'N'], [3, 4, 6],
-  '† Das Wort, an das alle Kinder denken, steht in der Szene. Das E kommt zweimal vor.'), 'Buchstaben')]
+  '† Was beginnt nach diesem Abend? Das Wort steht in der Szene. Das E kommt zweimal vor.'), 'Buchstaben')]
 T[7, 3] = [reihe('Bringe Toms Ferien in die richtige Reihenfolge.', [
   'Tom wird Kadett', 'Tom tritt wieder aus', 'Die Kadetten marschieren ohne ihn', 'Tom bekommt die Masern', 'Die Freunde sind fromm geworden', 'Tom wird noch einmal krank'],
-  '† Der Umzug kommt genau dann, als Tom gerade ausgetreten ist.', 2)]
+  '† Die Kadetten marschieren erst, als Tom schon ausgetreten ist.', 2)]
 T[7, 4] = [tafeln('Was reden die Leute, und was wissen Tom und Huck?', [
   ('Das reden die Leute', ['Potter ist der Mörder', 'Er ist blutdürstig', 'Joe sagt die Wahrheit']),
   ('Das wissen Tom und Huck', ['Er hat Drachen geflickt', 'Er hat Fischplätze gezeigt', 'Er hat seinen Fisch geteilt'])],
@@ -176,7 +175,7 @@ T[8, 2] = [suchbild('Sieh dich im Spukhaus um. Finde fünf Dinge.', [
   ('Eingesunkener Kamin', 48, 46, 12), ('Morsche Treppe', 82, 48, 12), ('Spinnweben', 56, 12, 11), ('Leeres Fenster', 16, 36, 10), ('Hacke und Schaufel', 22, 82, 11)], [],
   '† Hacke und Schaufel haben die Jungen in eine Ecke geworfen. Die Spinnweben hängen oben.', fehl=SUCH)]
 T[8, 3] = [reihe('Bringe alles in die richtige Reihenfolge.', [
-  'Die Männer wollen ihr Silber vergraben', 'Joes Messer stößt auf eine Kiste', 'Der Freund holt die Hacke', 'Sie finden das Gold', 'Joe bemerkt die frische Erde', 'Joe steigt die Treppe hinauf'],
+  'Die Männer wollen ihr Silber vergraben', 'Joes Messer stößt auf eine Kiste', 'Joe holt Goldstücke heraus', 'Der Freund holt die Hacke', 'Joe bemerkt die frische Erde', 'Joe steigt die Treppe hinauf'],
   '† Die Erde klebt an der Hacke. Joe wird also erst misstrauisch, als er sie genauer ansieht.', 2)]
 T[8, 4] = [kurs('Führe Tom heimlich zur Hintertür von Zimmer zwei.', 7, 10,
   [(0, 0, 'Zuckerfass'), (5, 4, 'Enger Gang'), (1, 8, 'Hintertür von Zimmer zwei')],
@@ -237,7 +236,7 @@ T[10, 5] = [ue('Hol Huck zurück. Antworte wie Tom.', 'Huck', [
 # ---------------------------------------------------------------- Suchbilder: Tippflächen nach den fertigen Bildern (Rechtecke x0, y0, x1, y1 in %)
 FLAECHEN = {
  (1, 4): ([('Drachen', (14, 53, 51, 72)), ('Mundharmonika', (17, 72.5, 53, 81.5)), ('Blaues Glas', (30, 82, 46.5, 88.5)), ('Alter Schlüssel', (8, 86, 50, 99.5)),
-           ('Bleisoldat', (47, 80, 67, 91.5)), ('Kätzchen', (60, 50, 99, 74))], [('Türgriff†', (71, 75, 99, 86.5))]),
+           ('Bleisoldat', (47, 80, 67, 91.5)), ('Kätzchen', (60, 50, 99, 74)), ('Türgriff aus Messing', (71, 75, 99, 86.5))], []),
  (3, 3): ([('Toms Hut am Nagel', (24, 13, 40, 25)), ('Rohrsessel des Lehrers', (40, 25, 65, 46)), ('Pfirsich', (54.5, 63.5, 64, 69.5)),
            ('Schiefertafel mit dem schiefen Haus', (37, 52.5, 54, 68)), ('Rute', (88, 26, 100, 45))], []),
  (4, 1): ([('Blechlaterne', (66, 35.5, 76, 44)), ('Schaufeln', (74, 52.5, 88, 58), (67, 58.5, 77, 62)), ('Seil', (58, 54, 73, 58.5)), ('Mond hinter den Wolken', (65, 7, 83, 18)),

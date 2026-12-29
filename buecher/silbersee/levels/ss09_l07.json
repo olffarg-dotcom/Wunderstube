@@ -41,7 +41,7 @@
    "reaktion": "† Er hört zu.",
    "runden": [
     {
-     "einwand": "»Ich bin keinen Augenblick aus diesem Haus gekommen!«",
+     "einwand": "»Ich bin ja keinen Augenblick aus diesem Haus gekommen!«",
      "karten": [
       {
        "text": "»Ich habe über Euch auf dem Dach gelegen und jedes Wort gehört.«",
@@ -54,29 +54,29 @@
        "text": "† »Faller hat alles verraten.«"
       }
      ],
-     "antwort": "»Das beweist nichts!«"
+     "antwort": "† (Er sieht den Zettel in Old Firehands Hand.)"
     },
     {
-     "einwand": "»Das beweist nichts!«",
+     "einwand": "† (Er sieht den Zettel in Old Firehands Hand.)",
      "karten": [
       {
-       "text": "Der Zettel des Cornel steckt in Eurer Tasche.",
+       "text": "»Auf diesem Zettel steht die Antwort, die Euch der rote Cornel sendet.«",
        "richtig": true
       },
       {
        "text": "† »Ihr habt ein schlechtes Gesicht.«"
       },
       {
-       "text": "† »Faller hat alles verraten.«"
+       "text": "† »Das ist nur eine alte Tüte.«"
       }
      ],
-     "antwort": "»Den hat mir einer gegeben!«"
+     "antwort": "»Ich bin ein ehrlicher Mann!«"
     },
     {
-     "einwand": "»Ich bin der Schreiber Haller!«",
+     "einwand": "»Ich bin ein ehrlicher Mann!«",
      "karten": [
       {
-       "text": "Der Brief gehörte dem erschossenen Haller.",
+       "text": "»Ein ehrlicher Mann mordet nicht. Haller wurde erschossen, weil Ihr seinen Brief brauchtet.«",
        "richtig": true
       },
       {
@@ -86,11 +86,11 @@
        "text": "† »Ihr seid zu jung.«"
       }
      ],
-     "antwort": "(Der Schreiber erbleicht.)"
+     "antwort": "»Ich weiß kein – kein Wort von alledem!«"
     }
    ],
    "tipps": [
-    "† Old Firehand hat gelauscht, den Zettel gefunden – und kennt den echten Haller. Faller hat geschwiegen."
+    "† Old Firehand hat gelauscht, den Zettel gefunden – und weiß, dass der echte Haller tot ist. Faller hat geschwiegen."
    ],
    "festeHaltung": "Der Schreiber: leugnet"
   },
@@ -115,7 +115,7 @@
    ]
   }
  ],
- "aufloesung": "»Old Fi–!«, schrie der Schreiber. Die letzten Silben ließ der Schreck nicht heraus. Als er zur Tür sprang, riss Old Firehand ihn zurück, und Charoy band ihm die Hände. Im Nebenzimmer fuhr Hartley auf: »Ich erkenne sie ganz genau wieder! Aber wie steht es mit meinem Geld?« In ihren Taschen fand sich ihr Anteil, und Hartley bekam ihn zurück; den Rest hatte der rote Cornel. Gefesselt lagen die beiden auf den Dielen. Am Abend meldete Fort Wallace: Um Mitternacht würden Soldaten am Treffpunkt sein.",
+ "aufloesung": "»Old Fi–!«, schrie der Schreiber. Die letzten Silben ließ der Schreck nicht heraus. Als er zur Tür sprang, riss Old Firehand ihn zurück, und Charoy band ihm die Hände. Im Nebenzimmer fuhr Hartley auf: »Ich erkenne sie ganz genau wieder! Aber wie steht es mit meinem Geld?« In ihren Taschen fand sich ihr Anteil, und Hartley bekam ihn zurück; den Rest hatte der rote Cornel. Gefesselt lagen die beiden auf den Dielen. Noch am Nachmittag meldete Fort Wallace: Um Mitternacht würden Soldaten am Treffpunkt sein.",
  "belohnung": {
   "ep": 300,
   "perlen": 30,

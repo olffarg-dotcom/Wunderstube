@@ -6,7 +6,7 @@
  "titel": "Das spanische Wrack",
  "buch": "Robinson Crusoe (Daniel Defoe)",
  "bild": "buecher/robinson/bilder/rc09_02_das-spanische-wrack.webp",
- "szene": "Robinson fährt mit dem Boot zum Wrack. Es klemmt zwischen zwei Klippen. Ein halb verhungerter Hund springt ins Wasser und schwimmt zu ihm! Robinson gibt ihm Brot. Menschen leben hier nicht mehr. Was kann er brauchen? Er sieht zwei Kisten, eine Feuerschaufel, zwei Kessel aus Messing und einen Topf für Schokolade. In einer Kiste liegen Hemden. Darunter findet er Beutel voller Gold. Robinson lacht traurig. Das Gold würde er sofort für ein Paar Schuhe hergeben!",
+ "szene": "Robinson fährt mit dem Boot zum Wrack. Es klemmt zwischen zwei Klippen. Ein halb verhungerter Hund springt ins Wasser und schwimmt zu ihm! Robinson gibt ihm Brot. Menschen leben hier nicht mehr. Was kann er brauchen? Er nimmt zwei Kisten mit, eine Feuerschaufel, zwei Kessel aus Messing und einen Topf für Schokolade. An Land öffnet er die Kisten. In einer liegen Hemden. Ganz unten findet er drei Beutel voller Münzen und etwas Gold. Was soll er damit anfangen? Das alles würde er gern für ein paar englische Schuhe und Strümpfe hergeben!",
  "sternzeit": null,
  "schritte": [
   {
@@ -115,12 +115,12 @@
    "freiText": "Hier ist nichts Besonderes.",
    "fehlText": "Hier ist nichts Gesuchtes.",
    "tipps": [
-    "† Das Gold lässt Robinson kalt. Die Hemden liegen in der offenen Kiste."
+    "† Das Geld nützt Robinson hier nichts. Die Hemden liegen in der offenen Kiste."
    ],
    "notiz": "Das Geld war für Robinson »nicht mehr wert als der Sand« unter seinen Füßen. Wohin die anderen Seeleute verschwunden waren, wusste er noch nicht. Vielleicht waren sie in die Boote gestiegen."
   }
  ],
- "aufloesung": "Robinson brachte alles in seine neue Grotte. Der Hund blieb bei ihm. Die frischen Hemden waren in der Hitze eine Wohltat. Das Gold trug er auch hinein. Aber er sah es kaum an, es war für ihn nur schwerer Sand.",
+ "aufloesung": "Robinson brachte alles in seine neue Grotte. Auch den Hund hatte er mitgebracht. In der Kiste waren auch weiße Taschentücher. Wenn er sich damit an heißen Tagen das Gesicht abwischte, erfrischte ihn das sehr. Auch das Geld brachte er in der Grotte in Sicherheit, obwohl es ihm hier nichts nützte.",
  "belohnung": {
   "ep": 220,
   "perlen": 22,

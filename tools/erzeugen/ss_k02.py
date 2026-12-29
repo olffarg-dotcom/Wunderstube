@@ -23,10 +23,10 @@ T[4] = dict(schritte=[brett('Der Heizer hat gehört: Butlers Geld steckt in eine
   [('butler', 'Butler'), ('tom', 'Tom'), ('droll', 'Droll')],
   [('Ingenieur, Vater des geretteten Mädchens', 'butler'), ('Bringt seinem Bruder in Kansas das Geld für Vieh und Getreide', 'butler'), ('Neuntausend Dollar in Papier', 'butler'),
    ('Im hohlen Griff eines alten Bowiemessers', 'butler'), ('Hat Geld für seine Rafters', 'tom'), ('Seine Leute fällen Bäume am Black-bear-Fluss', 'tom'),
-   ('Will lange in den Bergen bleiben und Blockhäuser bauen', 'tom'), ('Hat eine Menge Nuggets bei sich', 'droll'), ('Reist mit dem Jungen Fred', 'droll')],
+   ('Will lange in den Bergen bleiben und Blockhäuser bauen', 'butler'), ('Hat eine Menge Nuggets bei sich', 'droll'), ('Reist mit dem Jungen Fred', 'droll')],
   '† Das Messer gehört zu Butler, die Rafters zu Tom, die Nuggets und Fred zu Droll.', art=St)])
 T[5] = dict(schritte=[leiste('Der Plan des Cornel: Lege die Schritte in die richtige Reihenfolge.',
-  ['Im Kielraum unter der Wasserlinie bohren', 'Das Schiff zieht Wasser', 'Der Kapitän muss ans Ufer', 'Im Lärm das Messer aus Kabine eins holen',
+  ['Im Kielraum unter der Wasserlinie bohren', 'Heimlich das Messer aus Kabine eins holen', 'Das Schiff zieht Wasser', 'Der Kapitän muss ans Ufer',
    'An Land verschwinden', 'Pferde besorgen und zum Black-bear-Fluss, um Tom das Geld abzunehmen', 'Später die Eisenbahnkasse'], [],
   '† Erst das Leck, dann der Diebstahl, dann die Flucht – und danach die nächsten Raubzüge.')])
 T[6] = dict(schritte=[ue('Butler will dem kleinen Bären danken. Berate ihn wie Old Firehand.', 'Butler', [
