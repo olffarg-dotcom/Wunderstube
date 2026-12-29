@@ -23,6 +23,94 @@
   ]
  },
  {
+  "name": "Robinsons Bruder",
+  "art": "person",
+  "suche": [
+   "Dann denkt er an Robinsons Bruder"
+  ],
+  "text": "Er ist im Krieg gefallen.",
+  "sucheOriginal": [
+   "Bruders vor. Den habe"
+  ]
+ },
+ {
+  "name": "Robinsons Mutter",
+  "art": "person",
+  "suche": [
+   "Auch die Mutter sollte helfen"
+  ],
+  "text": "Robinson bittet sie, den Vater umzustimmen.",
+  "sucheOriginal": [
+   "Mutter, eine geborene"
+  ]
+ },
+ {
+  "name": "Der Freund aus Hull",
+  "art": "person",
+  "suche": [
+   "im Hafen von Hull einen Freund"
+  ],
+  "text": "Er fährt mit dem Schiff seines Vaters.",
+  "sucheOriginal": [
+   "meiner Kameraden, der"
+  ]
+ },
+ {
+  "name": "Der Kapitän vor Yarmouth",
+  "art": "person",
+  "suche": [
+   "Erst will der Kapitän nicht"
+  ],
+  "text": "Er lässt im Sturm die Masten kappen und Notschüsse abfeuern.",
+  "sucheOriginal": [
+   "unser Kapitän sogleich"
+  ]
+ },
+ {
+  "name": "Der Bootsmann",
+  "art": "person",
+  "suche": [
+   "Der Bootsmann drängt"
+  ],
+  "text": "Er drängt im Sturm darauf, den vorderen Mast zu kappen.",
+  "sucheOriginal": [
+   "Hochbootsmann den Kapitän"
+  ]
+ },
+ {
+  "name": "Der Vater des Freundes",
+  "art": "person",
+  "suche": [
+   "Und der Vater seines Freundes"
+  ],
+  "text": "Ihm gehörte das Schiff. Er warnt Robinson vor der See.",
+  "sucheOriginal": [
+   "seinem Vater mitgetheilt"
+  ]
+ },
+ {
+  "name": "Der ehrliche Kapitän",
+  "art": "person",
+  "suche": [
+   "lernt Robinson einen ehrlichen Kapitän kennen"
+  ],
+  "text": "Mit ihm fährt Robinson zum ersten Mal nach Guinea.",
+  "sucheOriginal": [
+   "Guineafahrers. Jedoch"
+  ]
+ },
+ {
+  "name": "Der Hauptmann der Seeräuber",
+  "art": "person",
+  "suche": [
+   "Der Hauptmann der Seeräuber"
+  ],
+  "text": "Er behält Robinson als Sklaven.",
+  "sucheOriginal": [
+   "Korsar aus Saleh überraschte"
+  ]
+ },
+ {
   "name": "Muley",
   "art": "person",
   "suche": [
@@ -51,6 +139,39 @@
   ]
  },
  {
+  "name": "Der Mann mit der Zuckerplantage",
+  "art": "person",
+  "suche": [
+   "bei einem Mann mit einer Zuckerplantage"
+  ],
+  "text": "Bei ihm wohnt Robinson zuerst in Brasilien.",
+  "sucheOriginal": [
+   "Zuckerplantage. Auf"
+  ]
+ },
+ {
+  "name": "Der Nachbar",
+  "art": "person",
+  "suche": [
+   "nur einen Nachbarn"
+  ],
+  "text": "Fast Robinsons einziger Freund in Brasilien.",
+  "sucheOriginal": [
+   "zum Nachbar, der sich"
+  ]
+ },
+ {
+  "name": "Der Hund und die Katzen",
+  "art": "person",
+  "suche": [
+   "Nur ein Hund und zwei Katzen vom Schiff"
+  ],
+  "text": "Sie sind vom Schiff und leisten Robinson auf der Insel Gesellschaft.",
+  "sucheOriginal": [
+   "zwei Katzen gewesen"
+  ]
+ },
+ {
   "name": "Pol, der Papagei",
   "art": "person",
   "suche": [
@@ -60,6 +181,17 @@
   "sucheOriginal": [
    "jungen Papagei",
    "Papagei"
+  ]
+ },
+ {
+  "name": "Die fremden Krieger",
+  "art": "person",
+  "suche": [
+   "Fremde Krieger"
+  ],
+  "text": "Sie landen an einem fernen Strand der Insel.",
+  "sucheOriginal": [
+   "mit Schädeln, Händen"
   ]
  },
  {
@@ -97,6 +229,17 @@
   ]
  },
  {
+  "name": "Die englischen Seeleute",
+  "art": "person",
+  "suche": [
+   "Elf Männer kommen an den Strand"
+  ],
+  "text": "Sie kommen von einem englischen Schiff. Sie bringen drei Gefesselte an den Strand.",
+  "sucheOriginal": [
+   "ich das Boot nach meiner"
+  ]
+ },
+ {
   "name": "Der englische Kapitän",
   "art": "person",
   "suche": [
@@ -105,6 +248,39 @@
   "text": "Seine Mannschaft hat ihm das Schiff weggenommen.",
   "sucheOriginal": [
    "Wer seid Ihr, Leute"
+  ]
+ },
+ {
+  "name": "Der Steuermann",
+  "art": "person",
+  "suche": [
+   "Freitag und der Steuermann"
+  ],
+  "text": "Er lockt mit Freitag die Seeleute in den Wald.",
+  "sucheOriginal": [
+   "den Steuermann des"
+  ]
+ },
+ {
+  "name": "Tom Smith",
+  "art": "person",
+  "suche": [
+   "Tom Smith"
+  ],
+  "text": "Einer der Seeleute. Ein Gefangener ruft in der Nacht nach ihm.",
+  "sucheOriginal": [
+   "Tom Smith, Tom Smith"
+  ]
+ },
+ {
+  "name": "Die Witwe",
+  "art": "person",
+  "suche": [
+   "und auch die Witwe"
+  ],
+  "text": "Sie hat früher auf Robinsons Geld aufgepasst.",
+  "sucheOriginal": [
+   "Wittwe meines Freundes"
   ]
  },
  {

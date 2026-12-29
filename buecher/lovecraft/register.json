@@ -21,6 +21,18 @@
   "werk": "cthulhu"
  },
  {
+  "name": "Der Seemann am Hafen",
+  "art": "person",
+  "suche": [
+   "Ein Seemann hatte ihn auf dem steilen Heimweg"
+  ],
+  "text": "Er hat Professor Angell angerempelt. Danach stürzte der Professor.",
+  "werk": "cthulhu",
+  "sucheOriginal": [
+   "Seemann. Ich hatte"
+  ]
+ },
+ {
   "name": "Henry Wilcox",
   "art": "person",
   "suche": [
@@ -84,6 +96,18 @@
   "werk": "cthulhu"
  },
  {
+  "name": "Joseph Galvez",
+  "art": "person",
+  "suche": [
+   "Joseph Galvez"
+  ],
+  "text": "Einer der Polizisten im Sumpf.",
+  "werk": "cthulhu",
+  "sucheOriginal": [
+   "Galvez, habe ich später"
+  ]
+ },
+ {
   "name": "Gustaf Johansen",
   "art": "person",
   "suche": [
@@ -93,6 +117,42 @@
   "werk": "cthulhu"
  },
  {
+  "name": "Johansens Frau",
+  "art": "person",
+  "suche": [
+   "öffnete eine Frau in Schwarz die Tür"
+  ],
+  "text": "Sie trägt Schwarz und öffnet Thurston in Oslo die Tür.",
+  "werk": "cthulhu",
+  "sucheOriginal": [
+   "Frau mit traurigem"
+  ]
+ },
+ {
+  "name": "Rodriguez",
+  "art": "person",
+  "suche": [
+   "Da rief Rodriguez"
+  ],
+  "text": "Einer der Männer, die mit Johansen auf die Insel klettern.",
+  "werk": "cthulhu",
+  "sucheOriginal": [
+   "Rodriguez, der Portugiese"
+  ]
+ },
+ {
+  "name": "Hawkins",
+  "art": "person",
+  "suche": [
+   "Hawkins hörte tief unten"
+  ],
+  "text": "Einer der Männer, die mit Johansen auf der Insel sind.",
+  "werk": "cthulhu",
+  "sucheOriginal": [
+   "Hawkins, dort unten"
+  ]
+ },
+ {
   "name": "Briden",
   "art": "person",
   "suche": [
@@ -100,6 +160,18 @@
   ],
   "text": "Seemann von der Emma, einer von Johansens Leuten.",
   "werk": "cthulhu"
+ },
+ {
+  "name": "Parker",
+  "art": "person",
+  "suche": [
+   "Parker rutschte aus"
+  ],
+  "text": "Einer der Männer, die mit Johansen auf der Insel sind.",
+  "werk": "cthulhu",
+  "sucheOriginal": [
+   "Parker rutschte aus"
+  ]
  },
  {
   "name": "Providence",
@@ -202,6 +274,42 @@
   "werk": "farbe"
  },
  {
+  "name": "Der Vertreter aus Bolton",
+  "art": "person",
+  "suche": [
+   "Da kam ein fremder Vertreter vorbei"
+  ],
+  "text": "Er verkauft Windmühlen und fährt nachts an Nahums Hof vorbei.",
+  "werk": "farbe",
+  "sucheOriginal": [
+   "Windmühlenvertreter"
+  ]
+ },
+ {
+  "name": "Die sechs Männer aus Arkham",
+  "art": "person",
+  "suche": [
+   "Sechs Männer fuhren mit ihm zurück"
+  ],
+  "text": "Sie fahren mit Ammi zum Hof. Ein Arzt und ein Tierarzt sind dabei.",
+  "werk": "farbe",
+  "sucheOriginal": [
+   "Die sechs Männer fuhren"
+  ]
+ },
+ {
+  "name": "Der Pfarrer von 1747",
+  "art": "person",
+  "suche": [
+   "1747 hielt der Pfarrer"
+  ],
+  "text": "Er hielt eine Predigt über die Geräusche in den Hügeln.",
+  "werk": "dunwich",
+  "sucheOriginal": [
+   "Hoadley, der neu an"
+  ]
+ },
+ {
   "name": "Arkham",
   "art": "ort",
   "suche": [
@@ -255,6 +363,42 @@
   "werk": "dunwich"
  },
  {
+  "name": "Der Fischhändler",
+  "art": "person",
+  "suche": [
+   "Ein Fischhändler hörte über sich"
+  ],
+  "text": "Er hört im Haus der Whateleys ein Stampfen über sich.",
+  "werk": "dunwich",
+  "sucheOriginal": [
+   "Fischhändler die verschlossene"
+  ]
+ },
+ {
+  "name": "Earl Sawyer",
+  "art": "person",
+  "suche": [
+   "Earl Sawyer"
+  ],
+  "text": "Ein Mann aus Dunwich.",
+  "werk": "dunwich",
+  "sucheOriginal": [
+   "Earl Sawyers Frau ohne"
+  ]
+ },
+ {
+  "name": "Der Arzt",
+  "art": "person",
+  "suche": [
+   "rief Wilbur eilig den Arzt"
+  ],
+  "text": "Er kommt zum sterbenden alten Whateley.",
+  "werk": "dunwich",
+  "sucheOriginal": [
+   "Dr. Houghton aus Aylesbury"
+  ]
+ },
+ {
   "name": "Dr. Armitage",
   "art": "person",
   "suche": [
@@ -264,6 +408,18 @@
   "werk": "dunwich"
  },
  {
+  "name": "Der Wachhund der Universität",
+  "art": "person",
+  "suche": [
+   "Der Wachhund der Universität"
+  ],
+  "text": "Er zerrt wie rasend an seiner Kette, als Wilbur kommt.",
+  "werk": "dunwich",
+  "sucheOriginal": [
+   "Wachhund mit den weißen"
+  ]
+ },
+ {
   "name": "Professor Rice und Dr. Morgan",
   "art": "person",
   "suche": [
@@ -271,6 +427,30 @@
   ],
   "text": "Zwei Freunde von Dr. Armitage in Arkham.",
   "werk": "dunwich"
+ },
+ {
+  "name": "Luther Brown",
+  "art": "person",
+  "suche": [
+   "der Knecht Luther Brown"
+  ],
+  "text": "Ein Knecht. Er kommt schreiend vom Feld gerannt.",
+  "werk": "dunwich",
+  "sucheOriginal": [
+   "Luther Brown, der Knecht"
+  ]
+ },
+ {
+  "name": "Chauncey",
+  "art": "person",
+  "suche": [
+   "lief der Junge Chauncey"
+  ],
+  "text": "Ein Junge. Er läuft zum Hof der Whateleys.",
+  "werk": "dunwich",
+  "sucheOriginal": [
+   "Chauncey, der schlecht"
+  ]
  },
  {
   "name": "Familie Frye",
@@ -289,6 +469,30 @@
   ],
   "text": "Alter Mann aus Dunwich, der die Überlieferungen der Gegend noch kennt.",
   "werk": "dunwich"
+ },
+ {
+  "name": "Sally vom Hof der Bishops",
+  "art": "person",
+  "suche": [
+   "Dann rief Sally vom Hof der Bishops"
+  ],
+  "text": "Sie ruft um Hilfe.",
+  "werk": "dunwich",
+  "sucheOriginal": [
+   "Sally Sawyer erreichte"
+  ]
+ },
+ {
+  "name": "Joe Osborn",
+  "art": "person",
+  "suche": [
+   "Joe Osborn"
+  ],
+  "text": "Ein Mann aus Dunwich. Er führt die Gruppe ein Stück.",
+  "werk": "dunwich",
+  "sucheOriginal": [
+   "Joe Osborn und ging"
+  ]
  },
  {
   "name": "Curtis Whateley",
@@ -386,6 +590,18 @@
   "werk": "innsmouth"
  },
  {
+  "name": "Der Mann mit dem Diadem",
+  "art": "person",
+  "suche": [
+   "Doch auf dem Kopf trug er so ein goldenes Diadem"
+  ],
+  "text": "Er ging in der dunklen Kirche vorbei.",
+  "werk": "innsmouth",
+  "sucheOriginal": [
+   "das hohe Diadem, das"
+  ]
+ },
+ {
   "name": "Der Ladenjunge",
   "art": "person",
   "suche": [
@@ -410,7 +626,14 @@
    "Obed"
   ],
   "text": "Seefahrer aus Innsmouth, der früher in die Südsee fuhr.",
-  "werk": "innsmouth"
+  "werk": "innsmouth",
+  "zuerst": {
+   "suche": [
+    "der alte Kapitän Marsh"
+   ],
+   "text": "Am Schalter erzählt man, er habe Geschäfte mit dem Teufel gemacht.",
+   "name": "Kapitän Marsh"
+  }
  },
  {
   "name": "Walakea",
@@ -420,6 +643,66 @@
   ],
   "text": "Häuptling auf einer Südseeinsel, mit dem Kapitän Obed zu tun hatte.",
   "werk": "innsmouth"
+ },
+ {
+  "name": "Matt Eliot",
+  "art": "person",
+  "suche": [
+   "Der Erste Maat Matt Eliot"
+  ],
+  "text": "Der Erste Maat von Kapitän Obed Marsh.",
+  "werk": "innsmouth",
+  "sucheOriginal": [
+   "Matt Eliot, sein Erster"
+  ]
+ },
+ {
+  "name": "Der freundliche Mann in Arkham",
+  "art": "person",
+  "suche": [
+   "Ein freundlicher Mann half ihm"
+  ],
+  "text": "Er hilft dem Reisenden bei den alten Papieren.",
+  "werk": "innsmouth",
+  "sucheOriginal": [
+   "Peabody – half mir"
+  ]
+ },
+ {
+  "name": "Die Großmutter des Reisenden",
+  "art": "person",
+  "suche": [
+   "Eliza, die Großmutter des Reisenden"
+  ],
+  "text": "Sie hieß Eliza und war das einzige Kind der rätselhaften Urgroßmutter.",
+  "werk": "innsmouth",
+  "sucheOriginal": [
+   "Großmutter war Gegenstand"
+  ]
+ },
+ {
+  "name": "Die Urgroßmutter des Reisenden",
+  "art": "person",
+  "suche": [
+   "Die Urgroßmutter sei ein Rätsel"
+  ],
+  "text": "Sie hieß Marsh. Niemand weiß, woher sie kam.",
+  "werk": "innsmouth",
+  "sucheOriginal": [
+   "Urgroßmutter stammten"
+  ]
+ },
+ {
+  "name": "Der Vetter",
+  "art": "person",
+  "suche": [
+   "Er wollte seinen Vetter holen"
+  ],
+  "text": "Ein Vetter des Reisenden.",
+  "werk": "innsmouth",
+  "sucheOriginal": [
+   "kleiner Vetter eingesperrt"
+  ]
  },
  {
   "name": "Innsmouth",

@@ -58,12 +58,45 @@
   "text": "Das Kindermädchen in Gateshead. Sie ist oft freundlich zu Jane."
  },
  {
+  "name": "Miss Abbot",
+  "art": "person",
+  "suche": [
+   "Bessie und Miss Abbot"
+  ],
+  "text": "Sie setzt Jane zusammen mit Bessie auf den Hocker und schließt ab.",
+  "sucheOriginal": [
+   "Miß Abbot in der schlechten"
+  ]
+ },
+ {
+  "name": "Janes Onkel Reed",
+  "art": "person",
+  "suche": [
+   "in diesem Zimmer mein Onkel gestorben"
+  ],
+  "text": "Er hat Jane als Baby aufgenommen. Vor neun Jahren ist er gestorben.",
+  "sucheOriginal": [
+   "mein Onkel gewesen"
+  ]
+ },
+ {
   "name": "Mr. Lloyd",
   "art": "person",
   "suche": [
    "Mr. Lloyd"
   ],
   "text": "Der Apotheker. Er hört Jane zu."
+ },
+ {
+  "name": "Janes Eltern",
+  "art": "person",
+  "suche": [
+   "Mein Vater war ein armer Pfarrer"
+  ],
+  "text": "Der Vater war ein armer Pfarrer. Beide starben im selben Monat an Fieber.",
+  "sucheOriginal": [
+   "mein Vater ein armer"
+  ]
  },
  {
   "name": "Mr. Brocklehurst",
@@ -100,12 +133,89 @@
   ]
  },
  {
+  "name": "Miss Scatcherd",
+  "art": "person",
+  "suche": [
+   "Miss Scatcherd"
+  ],
+  "text": "Sie schimpft im Unterricht mit Helen.",
+  "sucheOriginal": [
+   "Miß Scatcherds Stuhl"
+  ]
+ },
+ {
+  "name": "Frau Brocklehurst und ihre Töchter",
+  "art": "person",
+  "suche": [
+   "Seine Frau und seine Töchter"
+  ],
+  "text": "Sie kommen in Samt und Pelz, mit künstlichen Locken.",
+  "sucheOriginal": [
+   "Mrs. Brocklehurst und"
+  ]
+ },
+ {
+  "name": "Mrs. Harden",
+  "art": "person",
+  "suche": [
+   "Mrs. Harden"
+  ],
+  "text": "Die Haushälterin der Schule in Lowood.",
+  "sucheOriginal": [
+   "Mrs. Harden sagt, sie"
+  ]
+ },
+ {
+  "name": "Die Pflegerin in Lowood",
+  "art": "person",
+  "suche": [
+   "fragte ich die Pflegerin"
+  ],
+  "text": "Jane fragt sie nach Helen.",
+  "sucheOriginal": [
+   "Zimmer,« sagte die Wärterin"
+  ]
+ },
+ {
+  "name": "Der Arzt in Lowood",
+  "art": "person",
+  "suche": [
+   "Der Arzt will es so"
+  ],
+  "text": "Er will, dass die gesunden Mädchen viel draußen sind.",
+  "sucheOriginal": [
+   "der Arzt bestand auf"
+  ]
+ },
+ {
   "name": "Mrs. Fairfax",
   "art": "person",
   "suche": [
    "Mrs. Fairfax"
   ],
   "text": "Ältere Dame in Thornfield. Sie sucht eine Lehrerin."
+ },
+ {
+  "name": "Mr. Eyre",
+  "art": "person",
+  "suche": [
+   "hatte mich ein Mr. Eyre gesucht"
+  ],
+  "text": "Der Bruder von Janes Vater. Er hat Jane vor Jahren gesucht.",
+  "sucheOriginal": [
+   "ein Mr. Eyre nach Gateshead"
+  ]
+ },
+ {
+  "name": "Der Mann mit dem Wagen",
+  "art": "person",
+  "suche": [
+   "ein Mann mit einem Wagen und einem Pferd"
+  ],
+  "text": "Er holt Jane in Millcote am Gasthof ab.",
+  "sucheOriginal": [
+   "Mann stand in der offenen"
+  ]
  },
  {
   "name": "Adele",
@@ -152,6 +262,28 @@
   ]
  },
  {
+  "name": "Leah",
+  "art": "person",
+  "suche": [
+   "„Unserem Herrn“, sagte Leah"
+  ],
+  "text": "Das Hausmädchen in Thornfield.",
+  "sucheOriginal": [
+   "Leah, bereite ein wenig"
+  ]
+ },
+ {
+  "name": "Adeles Mutter",
+  "art": "person",
+  "suche": [
+   "ihre Mutter, eine Tänzerin"
+  ],
+  "text": "Eine Tänzerin aus Paris. Mr. Rochester hat sie einmal geliebt.",
+  "sucheOriginal": [
+   "Celine Varens, wie"
+  ]
+ },
+ {
   "name": "Blanche Ingram",
   "art": "person",
   "suche": [
@@ -161,6 +293,39 @@
   "sucheOriginal": [
    "Blanche",
    "Miß Ingram"
+  ]
+ },
+ {
+  "name": "Lady Ingram",
+  "art": "person",
+  "suche": [
+   "Lady Ingram trägt einen Turban"
+  ],
+  "text": "Sie trägt einen Turban wie eine Königin.",
+  "sucheOriginal": [
+   "Lady Ingram und ihre"
+  ]
+ },
+ {
+  "name": "Mrs. Dent",
+  "art": "person",
+  "suche": [
+   "Mrs. Dent"
+  ],
+  "text": "Ein Gast in Thornfield. Sie ist freundlich zu Adele.",
+  "sucheOriginal": [
+   "Mrs. Dent ein Gespräch"
+  ]
+ },
+ {
+  "name": "Oberst Dent",
+  "art": "person",
+  "suche": [
+   "ruft Oberst Dent"
+  ],
+  "text": "Ein Gast in Thornfield.",
+  "sucheOriginal": [
+   "Oberst Dent ist ein"
   ]
  },
  {
@@ -175,6 +340,39 @@
   ]
  },
  {
+  "name": "Die alte Frau in der Bibliothek",
+  "art": "person",
+  "suche": [
+   "eine alte Frau mit rotem Mantel"
+  ],
+  "text": "Sie trägt einen roten Mantel und einen großen schwarzen Hut und will die Gäste einzeln sehen.",
+  "sucheOriginal": [
+   "altes Weib« und, »ganz"
+  ]
+ },
+ {
+  "name": "Der Arzt für Mr. Mason",
+  "art": "person",
+  "suche": [
+   "holt den Arzt"
+  ],
+  "text": "Mr. Rochester holt ihn mitten in der Nacht.",
+  "sucheOriginal": [
+   "der Wundarzt, welchen"
+  ]
+ },
+ {
+  "name": "Sophie",
+  "art": "person",
+  "suche": [
+   "Es war nicht Sophie und nicht Leah"
+  ],
+  "text": "Sie lebt auch in Thornfield, wie Leah und Grace Poole.",
+  "sucheOriginal": [
+   "Sophie kann es auch"
+  ]
+ },
+ {
   "name": "Mr. Briggs",
   "art": "person",
   "suche": [
@@ -183,6 +381,24 @@
   "text": "Ein Anwalt aus London.",
   "sucheOriginal": [
    "Briggs"
+  ],
+  "zuerst": {
+   "suche": [
+    "die beiden Fremden"
+   ],
+   "text": "Zwei Männer in der Kirche, die Jane nicht kennt.",
+   "name": "Die beiden Fremden"
+  }
+ },
+ {
+  "name": "Der Pfarrer in der Kirche",
+  "art": "person",
+  "suche": [
+   "wartete der Pfarrer in seinem weißen Gewand"
+  ],
+  "text": "Er wartet am Altar auf Jane und Mr. Rochester.",
+  "sucheOriginal": [
+   "der Geistliche, Mr"
   ]
  },
  {
@@ -194,6 +410,34 @@
   "text": "Mr. Rochesters Frau aus Jamaika. Sie ist seit vielen Jahren schwer krank.",
   "sucheOriginal": [
    "Bertha Mason ist wahnsinnig"
+  ],
+  "zuerst": {
+   "suche": [
+    "auf Jamaika geheiratet: Bertha Mason"
+   ],
+   "text": "Mr. Rochester hat sie vor fünfzehn Jahren auf Jamaika geheiratet."
+  }
+ },
+ {
+  "name": "Der Kutscher",
+  "art": "person",
+  "suche": [
+   "fragte, wohin er fuhr. Der Kutscher nannte"
+  ],
+  "text": "Er nimmt Jane mit, so weit ihr Geld reicht.",
+  "sucheOriginal": [
+   "Der Kutscher nannte"
+  ]
+ },
+ {
+  "name": "Die Frau im Laden und der Bauer",
+  "art": "person",
+  "suche": [
+   "doch die Frau im Laden schüttelte den Kopf"
+  ],
+  "text": "Die Frau will nicht tauschen. Der Bauer gibt Jane ein Stück Brot.",
+  "sucheOriginal": [
+   "der Pächter saß und"
   ]
  },
  {
@@ -239,6 +483,28 @@
   "sucheOriginal": [
    "Rosamond",
    "Miß Oliver"
+  ]
+ },
+ {
+  "name": "Alice",
+  "art": "person",
+  "suche": [
+   "die kleine Alice"
+  ],
+  "text": "Ein Mädchen aus der Schule. Sie hilft Jane im Haushalt.",
+  "sucheOriginal": [
+   "Alice Wood zu Ihrer"
+  ]
+ },
+ {
+  "name": "Der Wirt",
+  "art": "person",
+  "suche": [
+   "Der Wirt musste wissen"
+  ],
+  "text": "Jane fragt ihn, was in Thornfield geschehen ist.",
+  "sucheOriginal": [
+   "Der Wirt selbst brachte"
   ]
  },
  {

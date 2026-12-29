@@ -31,6 +31,17 @@
   "text": "Toms Halbbruder, ein Musterjunge, der ihn gern verpetzt."
  },
  {
+  "name": "Der fremde Junge",
+  "art": "person",
+  "suche": [
+   "Vor ihm steht ein fremder Junge"
+  ],
+  "text": "Etwas größer als Tom, mit Mütze, Halstuch und sogar mit Schuhen.",
+  "sucheOriginal": [
+   "Der neue Junge springt"
+  ]
+ },
+ {
   "name": "Mary",
   "art": "person",
   "suche": [
@@ -55,6 +66,17 @@
   "text": "Ein Junge aus der Stadt. Seinen Spott fürchtet Tom am meisten."
  },
  {
+  "name": "Billy Fischer und Johnny Miller",
+  "art": "person",
+  "suche": [
+   "Billy Fischer zahlte mit einem Drachen"
+  ],
+  "text": "Zwei Jungen, die bezahlen, um Toms Zaun streichen zu dürfen.",
+  "sucheOriginal": [
+   "Billy Fischer, der"
+  ]
+ },
+ {
   "name": "Joe Harper",
   "art": "person",
   "suche": [
@@ -75,6 +97,24 @@
   "text": "Das Mädchen mit den blauen Augen und den gelben Zöpfen, in das Tom sich verliebt. Tochter des Kreisrichters Thatcher.",
   "sucheOriginal": [
    "Becky"
+  ],
+  "zuerst": {
+   "suche": [
+    "stand ein fremdes Mädchen mit blauen Augen"
+   ],
+   "text": "Sie hat blaue Augen und lange gelbe Zöpfe. Tom sieht sie im Garten des Bürgermeisters.",
+   "name": "Das fremde Mädchen"
+  }
+ },
+ {
+  "name": "Die Magd",
+  "art": "person",
+  "suche": [
+   "eine Magd goss einen Schwall Wasser"
+  ],
+  "text": "Sie gießt Wasser aus dem Fenster, unter dem Tom liegt.",
+  "sucheOriginal": [
+   "Fenster des zweiten"
   ]
  },
  {
@@ -86,6 +126,17 @@
   "text": "Hoch angesehener Richter. Das Mädchen mit den gelben Zöpfen ist seine Tochter.",
   "sucheOriginal": [
    "Kreisrichter Thatcher"
+  ]
+ },
+ {
+  "name": "Der Pudel",
+  "art": "person",
+  "suche": [
+   "ein gelangweilter Pudel"
+  ],
+  "text": "Er entdeckt in der Kirche Toms Kneifkäfer.",
+  "sucheOriginal": [
+   "Pudel dahergetrottet"
   ]
  },
  {
@@ -157,12 +208,133 @@
   "text": "Junger Arzt der Stadt."
  },
  {
+  "name": "Der alte Williams",
+  "art": "person",
+  "suche": [
+   "den alten Williams"
+  ],
+  "text": "Ein Toter auf dem Friedhof.",
+  "sucheOriginal": [
+   "alten Williams holen"
+  ]
+ },
+ {
+  "name": "Der Sheriff",
+  "art": "person",
+  "suche": [
+   "und der Sheriff packt ihn am Arm"
+  ],
+  "text": "Er nimmt Muff Potter fest.",
+  "sucheOriginal": [
+   "der Sheriff war überzeugt"
+  ]
+ },
+ {
+  "name": "Kater Peter",
+  "art": "person",
+  "suche": [
+   "der Kater Peter"
+  ],
+  "text": "Tante Pollys Kater. Er bettelt um einen Löffel von Toms Medizin.",
+  "sucheOriginal": [
+   "Peter, wenn du's nicht"
+  ]
+ },
+ {
+  "name": "Joes Mutter",
+  "art": "person",
+  "suche": [
+   "Joes Mutter"
+  ],
+  "text": "Sie sitzt bei Tante Polly, während die Jungen fort sind.",
+  "sucheOriginal": [
+   "Frau Harper schluchzte"
+  ]
+ },
+ {
+  "name": "Der Pfarrer",
+  "art": "person",
+  "suche": [
+   "Der Pfarrer predigt"
+  ],
+  "text": "Er predigt, wie gut und edel die Jungen waren.",
+  "sucheOriginal": [
+   "der Geistliche ein"
+  ]
+ },
+ {
   "name": "Alfred Tempel",
   "art": "person",
   "suche": [
    "Alfred"
   ],
   "text": "Ein Junge aus Toms Schule, immer gut angezogen."
+ },
+ {
+  "name": "Das Mädchen mit dem Lämmchen-Gedicht",
+  "art": "person",
+  "suche": [
+   "sagt sein Gedicht vom Lämmchen auf"
+  ],
+  "text": "Sie sagt am Prüfungstag ein Gedicht auf.",
+  "sucheOriginal": [
+   "verschüchtertes Mädchen"
+  ]
+ },
+ {
+  "name": "Der Lehrling des Malers",
+  "art": "person",
+  "suche": [
+   "Der Lehrling des Malers"
+  ],
+  "text": "Er hat die Glatze des Lehrers heimlich golden angestrichen.",
+  "sucheOriginal": [
+   "Anstreichers in's Vertrauen"
+  ]
+ },
+ {
+  "name": "Richter Frazer",
+  "art": "person",
+  "suche": [
+   "Der alte Richter Frazer"
+  ],
+  "text": "Ein alter Richter. Er ist schwer krank.",
+  "sucheOriginal": [
+   "Frazer, den Friedensrichter"
+  ]
+ },
+ {
+  "name": "Der Verteidiger",
+  "art": "person",
+  "suche": [
+   "sein Verteidiger stellt keine einzige Frage"
+  ],
+  "text": "Er verteidigt Muff Potter vor Gericht.",
+  "sucheOriginal": [
+   "Verteidiger hat das"
+  ]
+ },
+ {
+  "name": "Der Sohn des Wirts",
+  "art": "person",
+  "suche": [
+   "sogar der Sohn des Wirts"
+  ],
+  "text": "Nicht einmal er darf im Gasthaus in Zimmer zwei.",
+  "sucheOriginal": [
+   "Sohn des Hauses ein"
+  ]
+ },
+ {
+  "name": "Onkel Jakob",
+  "art": "person",
+  "suche": [
+   "Onkel Jakob, ein versklavter Schwarzer"
+  ],
+  "text": "Er lebt bei der Familie von Ben Rogers und gibt Huck zu essen.",
+  "sucheOriginal": [
+   "Onkel Jakob, – weißt"
+  ]
  },
  {
   "name": "Herr Jones",
@@ -173,7 +345,13 @@
   "text": "Alter Mann, der mit zwei kräftigen Söhnen am Berg wohnt. Im Original-Hörbuch heißt er meist „der alte Walliser“.",
   "sucheOriginal": [
    "Walliser"
-  ]
+  ],
+  "zuerst": {
+   "suche": [
+    "am Haus des alten Herrn Jones vorbei"
+   ],
+   "text": "Ein alter Mann, der am Berg wohnt."
+  }
  },
  {
   "name": "Witwe Douglas",
@@ -184,6 +362,17 @@
   "text": "Freundliche Witwe mit einem Haus oben am Berg.",
   "sucheOriginal": [
    "Douglas"
+  ]
+ },
+ {
+  "name": "Die Söhne von Herrn Jones",
+  "art": "person",
+  "suche": [
+   "mit zwei starken Söhnen"
+  ],
+  "text": "Zwei starke Männer. Sie wohnen mit ihrem Vater am Berg.",
+  "sucheOriginal": [
+   "Söhne am Fenster."
   ]
  },
  {

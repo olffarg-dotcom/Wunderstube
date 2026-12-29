@@ -44,6 +44,28 @@
   ]
  },
  {
+  "name": "Der Wirt",
+  "art": "person",
+  "suche": [
+   "Ich fragte den Wirt"
+  ],
+  "text": "Der Mann der Wirtin. Er erschrickt, als Jonathan nach dem Grafen fragt.",
+  "sucheOriginal": [
+   "Wirt vom Grafen einen"
+  ]
+ },
+ {
+  "name": "Der fremde Kutscher",
+  "art": "person",
+  "suche": [
+   "Der Kutscher trägt einen langen braunen Bart"
+  ],
+  "text": "Er holt Jonathan am Borgo-Pass ab. Langer brauner Bart, großer Hut.",
+  "sucheOriginal": [
+   "braunem Bart und einem"
+  ]
+ },
+ {
   "name": "Das Schloss",
   "art": "ort",
   "suche": [
@@ -148,6 +170,39 @@
   "text": "Ein fast hundert Jahre alter Seemann."
  },
  {
+  "name": "Der Steuermann der Demeter",
+  "art": "person",
+  "suche": [
+   "Der Steuermann war tot"
+  ],
+  "text": "Ein Toter. Er hatte sich selbst am Steuerrad festgebunden.",
+  "sucheOriginal": [
+   "Leichnam mit herabhängendem"
+  ]
+ },
+ {
+  "name": "Der Kapitän der Demeter",
+  "art": "person",
+  "suche": [
+   "Logbuch des Kapitäns"
+  ],
+  "text": "Er schreibt das Logbuch des Schiffs.",
+  "sucheOriginal": [
+   "Logbuch der »Demeter"
+  ]
+ },
+ {
+  "name": "Die Krankenschwester in Budapest",
+  "art": "person",
+  "suche": [
+   "Eine Krankenschwester schreibt aus Budapest"
+  ],
+  "text": "Sie schreibt, dass Jonathan seit fast sechs Wochen bei ihnen liegt.",
+  "sucheOriginal": [
+   "Schwester Agatha, Hospital"
+  ]
+ },
+ {
   "name": "Die Demeter",
   "art": "ort",
   "suche": [
@@ -170,6 +225,17 @@
   ]
  },
  {
+  "name": "Lucys Mutter",
+  "art": "person",
+  "suche": [
+   "Lucys Mutter"
+  ],
+  "text": "Sie hat nachts Lucys Blumen weggenommen und das Fenster geöffnet.",
+  "sucheOriginal": [
+   "Frau Westenra war natürlich"
+  ]
+ },
+ {
   "name": "Berserker",
   "art": "person",
   "suche": [
@@ -181,6 +247,39 @@
   ]
  },
  {
+  "name": "Der Wärter im Zoo",
+  "art": "person",
+  "suche": [
+   "erzählt der Wärter"
+  ],
+  "text": "Er erzählt der Zeitung vom Wolf Berserker.",
+  "sucheOriginal": [
+   "Gespräch mit dem Wärter"
+  ]
+ },
+ {
+  "name": "Arthurs Vater",
+  "art": "person",
+  "suche": [
+   "bei seinem kranken Vater"
+  ],
+  "text": "Er ist krank, und Arthur ist bei ihm.",
+  "sucheOriginal": [
+   "seinem Vater geht es"
+  ]
+ },
+ {
+  "name": "Das Kind auf dem Friedhof",
+  "art": "person",
+  "suche": [
+   "mit einem Kind im Arm"
+  ],
+  "text": "Die weiße Gestalt trägt es im Arm.",
+  "sucheOriginal": [
+   "winzigen Kind in den"
+  ]
+ },
+ {
   "name": "Smollet und Bloxam",
   "art": "person",
   "suche": [
@@ -189,6 +288,50 @@
   "text": "Zwei Fuhrleute in London. Sie haben Kisten gefahren.",
   "sucheOriginal": [
    "Smollet"
+  ]
+ },
+ {
+  "name": "Der Schlosser",
+  "art": "person",
+  "suche": [
+   "holen einen Schlosser"
+  ],
+  "text": "Er probiert an der Haustür einen Schlüssel nach dem anderen.",
+  "sucheOriginal": [
+   "Schlosser holen und"
+  ]
+ },
+ {
+  "name": "Der Kapitän der Czarina Catherine",
+  "art": "person",
+  "suche": [
+   "Der Kapitän schimpfte in allen Sprachen"
+  ],
+  "text": "Er will ablegen und schimpft über die Verspätung.",
+  "sucheOriginal": [
+   "der Kapitän möge zu"
+  ]
+ },
+ {
+  "name": "Die bewaffneten Fuhrleute",
+  "art": "person",
+  "suche": [
+   "Bewaffnete Fuhrleute"
+  ],
+  "text": "Sie reiten neben dem Wagen mit der großen Kiste.",
+  "sucheOriginal": [
+   "irgendwelche Zigeuner"
+  ]
+ },
+ {
+  "name": "Der kleine Sohn",
+  "art": "person",
+  "suche": [
+   "haben einen kleinen Sohn"
+  ],
+  "text": "Das Kind von Mina und Jonathan.",
+  "sucheOriginal": [
+   "Geburtstag unseres"
   ]
  },
  {

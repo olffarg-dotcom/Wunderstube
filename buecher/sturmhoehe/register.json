@@ -52,6 +52,34 @@
   "text": "Ein junger Mann in Wuthering Heights mit groben Händen.",
   "sucheOriginal": [
    "Hareton Earnshaw"
+  ],
+  "zuerst": {
+   "suche": [
+    "den Namen Hareton Earnshaw"
+   ],
+   "text": "Sein Name steht über der Haustür, neben der Jahreszahl 1500."
+  }
+ },
+ {
+  "name": "Die Magd mit der Bratpfanne",
+  "art": "person",
+  "suche": [
+   "Da rannte eine Magd aus der Küche herbei"
+  ],
+  "text": "Sie bringt die Hunde in Wuthering Heights zur Ruhe.",
+  "sucheOriginal": [
+   "geschwungener Bratpfanne"
+  ]
+ },
+ {
+  "name": "Heathcliffs Hunde",
+  "art": "person",
+  "suche": [
+   "springen sechs Hunde aus allen Ecken"
+  ],
+  "text": "Eine große Hündin mit ihren Jungen und sechs andere. Sie springen auf Lockwood zu.",
+  "sucheOriginal": [
+   "Hündin zu streicheln"
   ]
  },
  {
@@ -118,7 +146,13 @@
   "text": "Catherines älterer Bruder.",
   "sucheOriginal": [
    "Hindley ist ein unerträglicher"
-  ]
+  ],
+  "zuerst": {
+   "suche": [
+    "Ihr Bruder Hindley"
+   ],
+   "text": "Catherines Bruder. In ihrem Tagebuch steht, dass er gemein zu Heathcliff war."
+  }
  },
  {
   "name": "Herr Earnshaw",
@@ -154,6 +188,39 @@
   ]
  },
  {
+  "name": "Nellys Mutter",
+  "art": "person",
+  "suche": [
+   "Meine Mutter war Hindleys Kindermädchen"
+  ],
+  "text": "Sie war Hindleys Kindermädchen.",
+  "sucheOriginal": [
+   "meine Mutter war Hindley"
+  ]
+ },
+ {
+  "name": "Frau Earnshaw",
+  "art": "person",
+  "suche": [
+   "lebten die Earnshaws: Vater, Mutter"
+  ],
+  "text": "Die Mutter von Hindley und Cathy.",
+  "sucheOriginal": [
+   "Mrs. Earnshaw erwartete"
+  ]
+ },
+ {
+  "name": "Herr und Frau Linton",
+  "art": "person",
+  "suche": [
+   "lebten die Lintons mit ihren Kindern"
+  ],
+  "text": "Die Eltern von Edgar und Isabella. Sie wohnen in Thrushcross Grange.",
+  "sucheOriginal": [
+   "Mrs. Linton nahm ihr"
+  ]
+ },
+ {
   "name": "Skulker",
   "art": "person",
   "suche": [
@@ -173,6 +240,28 @@
   "text": "Hindleys Frau.",
   "sucheOriginal": [
    "Frances"
+  ]
+ },
+ {
+  "name": "Der Diener der Lintons",
+  "art": "person",
+  "suche": [
+   "Dann kam der Diener mit der Laterne"
+  ],
+  "text": "Er kommt mit der Laterne zu Skulker und Cathy.",
+  "sucheOriginal": [
+   "Lümmel von Knecht mit"
+  ]
+ },
+ {
+  "name": "Der Doktor",
+  "art": "person",
+  "suche": [
+   "um den Doktor zu holen"
+  ],
+  "text": "Nelly läuft los, um ihn für Cathy zu holen.",
+  "sucheOriginal": [
+   "Doktor Kenneth trat"
   ]
  },
  {
@@ -217,6 +306,17 @@
   ]
  },
  {
+  "name": "Der Anwalt",
+  "art": "person",
+  "suche": [
+   "sagt der Anwalt"
+  ],
+  "text": "Er weiß, was Hindley beim Kartenspielen verloren hat.",
+  "sucheOriginal": [
+   "Dem Anwalt wies er"
+  ]
+ },
+ {
   "name": "Die Felsen von Penistone",
   "art": "ort",
   "suche": [
@@ -236,6 +336,50 @@
   "text": "Cathys Pony.",
   "sucheOriginal": [
    "Pony Minny"
+  ]
+ },
+ {
+  "name": "Die Magd in Wuthering Heights",
+  "art": "person",
+  "suche": [
+   "Eine Magd machte auf"
+  ],
+  "text": "Sie öffnet Nelly die Tür.",
+  "sucheOriginal": [
+   "Eine Magd machte auf"
+  ]
+ },
+ {
+  "name": "Der Milchjunge",
+  "art": "person",
+  "suche": [
+   "wenn der Milchjunge kommt"
+  ],
+  "text": "Er kommt morgens in die Küche von Thrushcross Grange.",
+  "sucheOriginal": [
+   "Milchjungen, der täglich"
+  ]
+ },
+ {
+  "name": "Der Stallbursche",
+  "art": "person",
+  "suche": [
+   "Ich habe dem Stallburschen Bücher geschenkt"
+  ],
+  "text": "Cathy schenkt ihm Bücher, damit er Minny sattelt.",
+  "sucheOriginal": [
+   "Michael allerhand Bücher"
+  ]
+ },
+ {
+  "name": "Der kleine Junge mit den Schafen",
+  "art": "person",
+  "suche": [
+   "Ein kleiner Junge mit seinen Schafen"
+  ],
+  "text": "Er weint, weil er etwas gesehen haben will.",
+  "sucheOriginal": [
+   "kleinen Jungen mit"
   ]
  }
 ]

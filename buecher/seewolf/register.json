@@ -11,6 +11,28 @@
   ]
  },
  {
+  "name": "Der Mann mit dem roten Gesicht",
+  "art": "person",
+  "suche": [
+   "Ein Mann mit rotem Gesicht"
+  ],
+  "text": "Ein Fahrgast auf der Martinez. Er erklärt Humphrey jeden Ton im Nebel.",
+  "sucheOriginal": [
+   "rotem Gesicht unterbrach"
+  ]
+ },
+ {
+  "name": "Der Kapitän der Martinez",
+  "art": "person",
+  "suche": [
+   "unser Kapitän aus dem Lotsenhaus"
+  ],
+  "text": "Er starrt aus dem Lotsenhaus in den Nebel.",
+  "sucheOriginal": [
+   "Der Kapitän hatte Kopf"
+  ]
+ },
+ {
   "name": "Die Martinez",
   "art": "ort",
   "suche": [
@@ -41,15 +63,32 @@
   ]
  },
  {
+  "name": "Der Steuermann der Ghost",
+  "art": "person",
+  "suche": [
+   "liegt der Steuermann und ringt nach Luft"
+  ],
+  "text": "Er liegt sterbend auf einer Luke.",
+  "sucheOriginal": [
+   "der der Steuermann war"
+  ]
+ },
+ {
   "name": "Wolf Larsen",
   "art": "person",
   "suche": [
-   "Das muss der Kapitän sein: Wolf Larsen"
+   "Das ist der Kapitän, Wolf Larsen"
   ],
   "text": "Der Kapitän. Er ist unglaublich stark.",
   "sucheOriginal": [
    "Käptn Wolf Larsen"
-  ]
+  ],
+  "zuerst": {
+   "suche": [
+    "»Käptn Wolf Larsen"
+   ],
+   "text": "Der Kapitän. Der Matrose Johnson warnt vor ihm."
+  }
  },
  {
   "name": "George Leach",
@@ -110,7 +149,7 @@
   "name": "Johansen",
   "art": "person",
   "suche": [
-   "befiehlt Johansen"
+   "Johansen, der neue Steuermann"
   ],
   "text": "Er war Matrose und ist jetzt Steuermann.",
   "sucheOriginal": [
@@ -151,6 +190,17 @@
   ]
  },
  {
+  "name": "Latimer",
+  "art": "person",
+  "suche": [
+   "der Jäger Latimer"
+  ],
+  "text": "Ein Jäger auf der Ghost.",
+  "sucheOriginal": [
+   "Latimer, ein magerer"
+  ]
+ },
+ {
   "name": "Kelly",
   "art": "person",
   "suche": [
@@ -159,6 +209,17 @@
   "text": "Ein Matrose auf der Ghost.",
   "sucheOriginal": [
    "Kelly"
+  ]
+ },
+ {
+  "name": "Horner",
+  "art": "person",
+  "suche": [
+   "der Jäger Horner"
+  ],
+  "text": "Ein Jäger auf der Ghost.",
+  "sucheOriginal": [
+   "Horner. ›Jock‹ Horner"
   ]
  },
  {
@@ -176,7 +237,7 @@
   "name": "Smoke",
   "art": "person",
   "suche": [
-   "sagt Smoke"
+   "Jäger Smoke"
   ],
   "text": "Einer der Robbenjäger.",
   "sucheOriginal": [
@@ -184,15 +245,33 @@
   ]
  },
  {
+  "name": "Der Jäger mit dem goldenen Bart",
+  "art": "person",
+  "suche": [
+   "ein Riese mit goldenem Bart"
+  ],
+  "text": "Ein Jäger von der Macedonia.",
+  "sucheOriginal": [
+   "neben diesem Riesen"
+  ]
+ },
+ {
   "name": "Maud Brewster",
   "art": "person",
   "suche": [
-   "Sie sind Maud Brewster"
+   "Sie sind Fräulein Maud Brewster"
   ],
   "text": "Eine Dichterin. Ihr Dampfer ist gesunken, und sie trieb vier Tage im Rettungsboot.",
   "sucheOriginal": [
    "Maud Brewster"
-  ]
+  ],
+  "zuerst": {
+   "suche": [
+    "wenn das nicht eine Frau ist"
+   ],
+   "text": "Hellbraunes Haar und braune Augen. Sie trieb vier Tage im Boot.",
+   "name": "Die Frau aus dem fremden Boot"
+  }
  },
  {
   "name": "Die Mühsalinsel",

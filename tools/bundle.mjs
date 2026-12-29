@@ -68,7 +68,8 @@ for (const id of readdirSync(join(root, 'buecher'))) {
   });
   const register = existsSync(rPfad) ? JSON.parse(readFileSync(rPfad, 'utf8')).map(e => {
     const w = e.werk && (meta.werke || []).find(x => x.id === e.werk); // nur in den Kapiteln dieses Werks suchen
-    const l = levels.find(x => { if (w && (x.kapitel < w.kapitel[0] || x.kapitel > w.kapitel[1])) return false; const t = JSON.stringify(x); return e.suche.some(s => t.includes(s)); });
+    const finde = suche => levels.find(x => { if (w && (x.kapitel < w.kapitel[0] || x.kapitel > w.kapitel[1])) return false; const t = JSON.stringify(x); return suche.some(s => t.includes(s)); });
+    const l = finde(e.suche);
     if (!l) console.log(`Register ${id}: „${e.name}“ kommt in keinem Level vor`);
     let hoer = null;
     for (const t of originalTeile) {
@@ -77,7 +78,11 @@ for (const id of readdirSync(join(root, 'buecher'))) {
       if (st.length) { hoer = [t.id, Math.min(...st)]; break; }
     }
     if (originalTeile.length && !hoer) console.log(`Register ${id}: „${e.name}“ kommt im Original-Hörbuch nicht vor (sucheOriginal ergänzen)`);
-    return l || hoer ? Object.assign({ name: e.name, art: e.art, text: e.text }, l ? { ab: l.id } : {}, hoer ? { hoer } : {}) : null;
+    // „zuerst“: kürzere Beschreibung (evtl. ohne Namen) für die Level vor der eigentlichen Vorstellung → „frueh“
+    const f = e.zuerst && finde(e.zuerst.suche);
+    if (e.zuerst && (!f || !l || levels.indexOf(f) >= levels.indexOf(l))) console.log(`Register ${id}: „zuerst“ von „${e.name}“ liegt nicht vor der Vorstellung`);
+    const frueh = f ? Object.assign({ ab: f.id, text: e.zuerst.text }, e.zuerst.name ? { name: e.zuerst.name } : {}) : null;
+    return l || hoer ? Object.assign({ name: e.name, art: e.art, text: e.text }, l ? { ab: l.id } : {}, frueh ? { frueh } : {}, hoer ? { hoer } : {}) : null;
   }).filter(Boolean) : null;
   // Buch zum Lesen: Kapitelliste aus lesen/index.json (tools/erzeugen/lesetext.py), fertige Bücher lesen/<werk>.pdf|.epub
   // (tools/lesen/buecher_bauen.py) mit ihrer Größe in Bytes; ohne Dateien bleibt nur das Lesen in der App
