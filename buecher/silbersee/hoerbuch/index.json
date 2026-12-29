@@ -1,11 +1,13 @@
 {
 "ss03_l01_szene.m4a": {
-"hash": "3e5f33bed8bf",
-"sek": 29.3
+"hash": "bf5b8393a968",
+"sek": 30.0,
+"gleichklang": true
 },
 "ss03_l01_aufloesung.m4a": {
-"hash": "29a0fdbdee81",
-"sek": 27.4
+"hash": "bfb9190c35d6",
+"sek": 29.0,
+"gleichklang": true
 },
 "ss03_l02_szene.m4a": {
 "hash": "88807fb200fb",
@@ -32,8 +34,9 @@
 "sek": 24.7
 },
 "ss03_l05_szene.m4a": {
-"hash": "ed3b92c4bf96",
-"sek": 20.5
+"hash": "e715e95c94e6",
+"sek": 21.8,
+"gleichklang": true
 },
 "ss03_l05_aufloesung.m4a": {
 "hash": "787c11656df9",
@@ -41,8 +44,9 @@
 "gleichklang": true
 },
 "ss03_l06_szene.m4a": {
-"hash": "b42949e06058",
-"sek": 32.3
+"hash": "1ff2902931d2",
+"sek": 32.3,
+"gleichklang": true
 },
 "ss03_l06_aufloesung.m4a": {
 "hash": "d788a0e1d7c3",
@@ -90,8 +94,9 @@
 "sek": 28.9
 },
 "ss04_l05_szene.m4a": {
-"hash": "31418ff678c2",
-"sek": 20.8
+"hash": "f5b2606cadc8",
+"sek": 21.5,
+"gleichklang": true
 },
 "ss04_l05_aufloesung.m4a": {
 "hash": "a8bcb0462c49",
@@ -116,8 +121,9 @@
 "sek": 28.5
 },
 "ss05_l02_szene.m4a": {
-"hash": "d2b8111a6802",
-"sek": 30.0
+"hash": "2af1d401c2f8",
+"sek": 31.4,
+"gleichklang": true
 },
 "ss05_l02_aufloesung.m4a": {
 "hash": "2c5f07ada53b",
@@ -155,8 +161,9 @@
 "gleichklang": true
 },
 "ss05_l06_aufloesung.m4a": {
-"hash": "58d7df90872c",
-"sek": 28.5
+"hash": "17b54db520bf",
+"sek": 29.0,
+"gleichklang": true
 },
 "ss05_l07_szene.m4a": {
 "hash": "cea116e5bf83",
@@ -253,12 +260,14 @@
 "sek": 23.4
 },
 "ss07_l05_aufloesung.m4a": {
-"hash": "a153738d2324",
-"sek": 28.4
+"hash": "3a9a6f4a5ad9",
+"sek": 27.5,
+"gleichklang": true
 },
 "ss07_l06_szene.m4a": {
-"hash": "94c410a8084e",
-"sek": 26.2
+"hash": "92cf9684eae5",
+"sek": 24.8,
+"gleichklang": true
 },
 "ss07_l06_aufloesung.m4a": {
 "hash": "006e34ff88a2",
@@ -273,8 +282,9 @@
 "sek": 27.5
 },
 "ss07_l08_szene.m4a": {
-"hash": "833fe1810d03",
-"sek": 30.3
+"hash": "cae9d797ba54",
+"sek": 31.8,
+"gleichklang": true
 },
 "ss07_l08_aufloesung.m4a": {
 "hash": "aa717d0e3646",
@@ -332,8 +342,9 @@
 "sek": 23.3
 },
 "ss08_l07_szene.m4a": {
-"hash": "dba7aeb81b3e",
-"sek": 32.6
+"hash": "7e5fb3bbdcc7",
+"sek": 30.4,
+"gleichklang": true
 },
 "ss08_l07_aufloesung.m4a": {
 "hash": "1fd0f6919e28",
@@ -350,8 +361,9 @@
 "gleichklang": true
 },
 "ss09_l01_szene.m4a": {
-"hash": "ce405a9343e3",
-"sek": 33.1
+"hash": "87d96b10715c",
+"sek": 34.0,
+"gleichklang": true
 },
 "ss09_l01_aufloesung.m4a": {
 "hash": "340edaa2553e",
@@ -465,12 +477,14 @@
 "gleichklang": true
 },
 "ss10_l07_aufloesung.m4a": {
-"hash": "8b3535ea8879",
-"sek": 30.8
+"hash": "248970c8d88f",
+"sek": 30.0,
+"gleichklang": true
 },
 "ss10_l08_szene.m4a": {
-"hash": "6de8cee2338a",
-"sek": 27.1
+"hash": "a25a58933b4e",
+"sek": 28.5,
+"gleichklang": true
 },
 "ss10_l08_aufloesung.m4a": {
 "hash": "5ef1f307a163",
@@ -623,8 +637,9 @@
 "sek": 29.4
 },
 "ss13_l04_szene.m4a": {
-"hash": "d05e679c4d46",
-"sek": 19.5
+"hash": "2a665c9a5826",
+"sek": 18.9,
+"gleichklang": true
 },
 "ss13_l04_aufloesung.m4a": {
 "hash": "1ca0763a4d6a",
@@ -679,8 +694,9 @@
 "sek": 20.9
 },
 "ss14_l03_szene.m4a": {
-"hash": "5deffdc1249b",
-"sek": 18.4
+"hash": "740b7102b55a",
+"sek": 18.3,
+"gleichklang": true
 },
 "ss14_l03_aufloesung.m4a": {
 "hash": "b5f1e668407e",
@@ -719,8 +735,9 @@
 "sek": 27.6
 },
 "ss14_l08_szene.m4a": {
-"hash": "dc4f902added",
-"sek": 22.9
+"hash": "f9894af531bb",
+"sek": 24.3,
+"gleichklang": true
 },
 "ss14_l08_aufloesung.m4a": {
 "hash": "b49a69939fed",
@@ -752,8 +769,9 @@
 "sek": 23.4
 },
 "ss15_l04_szene.m4a": {
-"hash": "12dca75b2fa8",
-"sek": 20.5
+"hash": "8955d5d5c18f",
+"sek": 21.2,
+"gleichklang": true
 },
 "ss15_l04_aufloesung.m4a": {
 "hash": "427c0517a5a1",
@@ -806,16 +824,18 @@
 "sek": 29.8
 },
 "ss16_l02_aufloesung.m4a": {
-"hash": "c7ea826f051d",
-"sek": 28.0
+"hash": "1a2a269ea38a",
+"sek": 23.1,
+"gleichklang": true
 },
 "ss16_l03_szene.m4a": {
 "hash": "9d874c9faf6c",
 "sek": 22.4
 },
 "ss16_l03_aufloesung.m4a": {
-"hash": "4fa39610194e",
-"sek": 32.0
+"hash": "a8e06fd68979",
+"sek": 33.2,
+"gleichklang": true
 },
 "ss16_l04_szene.m4a": {
 "hash": "204902ac3b2d",
@@ -826,8 +846,9 @@
 "sek": 32.7
 },
 "ss16_l05_szene.m4a": {
-"hash": "4cc0788fefa0",
-"sek": 22.6
+"hash": "d27eaa430f6c",
+"sek": 22.2,
+"gleichklang": true
 },
 "ss16_l05_aufloesung.m4a": {
 "hash": "e6d7f27db546",
@@ -842,8 +863,9 @@
 "sek": 21.5
 },
 "ss16_l07_szene.m4a": {
-"hash": "edb913562bda",
-"sek": 16.7
+"hash": "be52ff7e1ded",
+"sek": 17.9,
+"gleichklang": true
 },
 "ss16_l07_aufloesung.m4a": {
 "hash": "712d03c451c7",
@@ -875,8 +897,9 @@
 "gleichklang": true
 },
 "ss01_l01_szene.m4a": {
-"hash": "bbb02119bcf4",
-"sek": 37.1
+"hash": "0006beb52375",
+"sek": 37.6,
+"gleichklang": true
 },
 "ss01_l01_aufloesung.m4a": {
 "hash": "f9d7060c6fde",
@@ -892,8 +915,9 @@
 "sek": 27.7
 },
 "ss01_l03_szene.m4a": {
-"hash": "58fd32c3c045",
-"sek": 24.3
+"hash": "13162cd6c927",
+"sek": 27.3,
+"gleichklang": true
 },
 "ss01_l03_aufloesung.m4a": {
 "hash": "a9226a90a3b9",
@@ -1134,7 +1158,7 @@
 },
 "ss04_l06_notiz.m4a": {
 "hash": "6969f621ef20",
-"sek": 44.4,
+"sek": 45.5,
 "gleichklang": true
 },
 "ss05_l01_notiz.m4a": {
@@ -1264,7 +1288,7 @@
 },
 "ss08_l05_notiz.m4a": {
 "hash": "e7b3ad0fe917",
-"sek": 23.7,
+"sek": 23.2,
 "gleichklang": true
 },
 "ss08_l06_notiz.m4a": {
@@ -1334,7 +1358,7 @@
 },
 "ss10_l04_notiz.m4a": {
 "hash": "88d0511f9b3d",
-"sek": 28.8,
+"sek": 30.0,
 "gleichklang": true
 },
 "ss10_l05_notiz.m4a": {
@@ -1374,7 +1398,7 @@
 },
 "ss11_l04_notiz.m4a": {
 "hash": "ea4249877b66",
-"sek": 24.5,
+"sek": 25.0,
 "gleichklang": true
 },
 "ss11_l05_notiz.m4a": {
@@ -1414,7 +1438,7 @@
 },
 "ss12_l05_notiz.m4a": {
 "hash": "44d4cc6f6d63",
-"sek": 38.2,
+"sek": 37.8,
 "gleichklang": true
 },
 "ss12_l06_notiz.m4a": {
@@ -1534,12 +1558,12 @@
 },
 "ss15_l06_notiz.m4a": {
 "hash": "65c90d2e1a12",
-"sek": 32.3,
+"sek": 33.4,
 "gleichklang": true
 },
 "ss15_l07_notiz.m4a": {
 "hash": "032296aeeb93",
-"sek": 41.0,
+"sek": 40.9,
 "gleichklang": true
 },
 "ss15_l08_notiz.m4a": {
@@ -1594,7 +1618,7 @@
 },
 "ss16_l10_notiz.m4a": {
 "hash": "e7ad10820ff9",
-"sek": 44.3,
+"sek": 45.8,
 "gleichklang": true
 }
 }
