@@ -65,5 +65,5 @@ T[8] = dict(schritte=[
 
 # Tippflächen nach dem echten Bild s1_06 (Gemini, 14.12.2026)
 tippflaechen(T[6],
-  [('Tuchanzug', (44, 64.5, 58, 70.5)), ('Quadrant', (49, 60, 64, 68.5)), ('Zinnkännchen', (13, 77, 29, 88.5)), ('Silberbarren', (64, 66, 75, 70.5)), ('Spanische Taschenuhr', (29, 73.5, 40, 81)), ('Kompass', (41, 74, 57, 84)), ('Westindische Muscheln', (57, 77, 95, 93.5)), ('Wachstuchpaket', (35.5, 60.5, 49, 66))],
+  [('Tuchanzug', (43.5, 65.7, 50, 69)), ('Quadrant', (50.2, 60.2, 63.8, 68.4)), ('Zinnkännchen', (13, 77, 29, 88.5)), ('Silberbarren', (64, 66, 75, 70.5)), ('Spanische Taschenuhr', (29, 73.5, 40, 81)), ('Kompass', (41, 74, 57, 84)), ('Westindische Muscheln', (57, 77, 95, 93.5)), ('Wachstuchpaket', (35.5, 60.5, 49.4, 65.4))],
   [('eine Kerze', (44, 42, 52, 52)), ('der Fenstervorhang', (36, 10, 50, 40))])

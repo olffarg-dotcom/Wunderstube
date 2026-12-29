@@ -50,7 +50,7 @@ T[5, 5] = [('leiste', 'Bringe Robinsons Krankheit in die richtige Reihenfolge.',
 T[5, 6] = [('fragen', 'Was hilft Robinson?', ['† In diesem Land hatte er eine Pflanzung.', '† In diesem Buch schlägt er etwas auf.', '† Er kniet nieder. Wozu?'])]
 # ---------------------------------------------------------------- 6
 T[6, 1] = [kurs('Führe Robinson durch die Insel ins grüne Tal.', 7, 10, [(1, 0, 'Kleine Bucht'), (4, 2, 'Bach'), (1, 5, 'Wiesen'), (5, 7, 'Wald mit Trauben'), (2, 9, 'Quelle im grünen Tal')],
-  sperren(('F', 'Felsen†', [(2, 1), (2, 2), (2, 3)]), ('D', 'Dickicht†', [(3, 6), (3, 7), (4, 5)])), 5, '† An den Felsen kommst du ganz oben vorbei. Um das Dickicht geht es oben herum oder unten entlang.', FREI)]
+  sperren(('F', 'Felsen†', [(2, 1), (2, 2), (2, 3)]), ('D', 'Dickicht†', [(3, 6), (3, 7), (4, 5)])), 7, '† An den Felsen kommst du ganz oben vorbei. Um das Dickicht geht es oben herum oder unten entlang.', FREI)]
 T[6, 2] = [('leiste', 'Bringe die Traubenernte in die richtige Reihenfolge.', '† Der erste Versuch geht schief. Der Regen kommt erst, als alles in der Höhle ist.')]
 T[6, 3] = [('brett', 'Was gehört in welche Zeit?', '† Im März und September ist es nass. Was macht man dann lieber drinnen?')]
 T[6, 4] = [('fragen', 'Wie gelingt der Korb?', ['† Denk an York.', '† Was passierte mit den Zweigen, die er zuerst nahm?', '† Er hat sie selbst in den Boden gesteckt.'])]

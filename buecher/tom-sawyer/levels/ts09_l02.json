@@ -80,12 +80,12 @@
      "name": "Trockenes Reisig"
     }
    ],
-   "zuglimitPuffer": 3,
+   "zuglimitPuffer": 5,
    "rasterHinweis": "† Lage und Sperren frei gezeichnet",
    "tipps": [
     "† Geh oberhalb des Mondflecks vorbei. Das Reisig umgehst du ganz oben."
    ],
-   "minZuege": 26,
+   "minZuege": 24,
    "notiz": "»Sein Herz schien ihm in die Kehle zu fahren«, heißt es über Huck. Zuerst dachte er noch, die Männer wollten den Schatz vergraben. Joes Gefährte bat für die Witwe: »'n gutes Herz hat sie auch für die Armen!« Joe ging es nicht um ihr Geld. Ihr Mann war Richter gewesen und hatte ihn oft ins Gefängnis gesteckt. Nun war der Richter tot, und Joe wollte sich an ihr rächen."
   }
  ],
