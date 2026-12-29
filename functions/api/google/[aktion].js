@@ -56,7 +56,7 @@ async function google(felder, geheimnis) {
 }
 
 export async function onRequest({ request, env, params }) {
-  const url = new URL(request.url), geheimnis = env.GOOGLE_CLIENT_SECRET, aktion = params.aktion, art = request.method;
+  const url = new URL(request.url), geheimnis = (env.GOOGLE_CLIENT_SECRET || '').trim(), aktion = params.aktion, art = request.method;
   const zurueck = `${url.origin}${PFAD}/rueckkehr`;
 
   if (art === 'GET' && aktion === 'verbinden') {
@@ -74,8 +74,8 @@ export async function onRequest({ request, env, params }) {
     if (!geheimnis || !vorgang || vorgang !== url.searchParams.get('state')) return ende('fehler');
     if (url.searchParams.get('error')) return ende(url.searchParams.get('error') === 'access_denied' ? 'abgebrochen' : 'fehler');
     const { ok, j } = await google({ grant_type: 'authorization_code', code: url.searchParams.get('code') || '', redirect_uri: zurueck }, geheimnis);
-    // schluessel: GOOGLE_CLIENT_SECRET stimmt nicht
-    if (!ok) { console.log('Google lehnt den Code ab:', j.error); return ende(j.error === 'invalid_client' ? 'schluessel' : 'fehler'); }
+    // schluessel: GOOGLE_CLIENT_SECRET stimmt nicht; schluessel-form: sieht nicht wie ein Google-Schlüssel aus (z. B. verdeckt mit Sternchen kopiert)
+    if (!ok) { console.log('Google lehnt den Code ab:', j.error); return ende(j.error === 'invalid_client' ? (/^GOCSPX-[\w-]{20,}$/.test(geheimnis) ? 'schluessel' : 'schluessel-form') : 'fehler'); }
     if (!(j.scope || '').split(' ').includes(SCOPE)) return ende('ohne-ordner');
     if (!j.refresh_token) return ende('fehler');
     return ende('verbunden', [cookie(DAUER, await verschluesseln(j.refresh_token, geheimnis), TAGE_400, 'Strict')]);
