@@ -88,7 +88,7 @@ T[3, 4] = [reihe('Bringe die Mittagspause in die richtige Reihenfolge.', [
 T[3, 5] = [kurs('Führe Tom über Umwege in den Wald und zur großen Ulme.', 7, 10,
   [(0, 1, 'Bach'), (5, 2, 'Oberstes Haus'), (1, 5, 'Alte Eiche'), (5, 9, 'Große Ulme')],
   sperren(('S', 'Der Schulweg mit den Kindern', [(2, 0), (2, 1), (2, 2)]), ('N', 'Nesselbusch', [(3, 6), (3, 7), (4, 7), (2, 6)])),
-  5, '† Geh unter dem Schulweg hindurch zum obersten Haus. Von der Eiche führt der Weg unten um die Nesseln.', FREI)]
+  7, '† Geh unter dem Schulweg hindurch zum obersten Haus. Von der Eiche führt der Weg unten um die Nesseln.', FREI)]
 
 # ---------------------------------------------------------------- 4 Nachts auf dem Friedhof
 T[4, 1] = [suchbild('Wer kommt da durch die Nacht? Finde fünf Dinge.', [
@@ -192,7 +192,7 @@ T[9, 1] = [suchbild('Ein herrlicher Ausflug! Finde fünf Dinge.', [
 T[9, 2] = [kurs('Folge den Männern leise den Berg hinauf.', 7, 10,
   [(0, 9, 'Flussstraße'), (5, 7, 'Haus von Herrn Jones'), (1, 4, 'Steinbruch'), (5, 0, 'Zaun der Witwe Douglas')],
   sperren(('M', 'Heller Mondfleck', [(2, 9), (2, 8), (2, 7)]), ('R', 'Trockenes Reisig', [(3, 4), (3, 3), (3, 2), (4, 2)])),
-  3, '† Geh oberhalb des Mondflecks vorbei. Das Reisig umgehst du ganz oben.', '† Lage und Sperren frei gezeichnet')]
+  5, '† Geh oberhalb des Mondflecks vorbei. Das Reisig umgehst du ganz oben.', '† Lage und Sperren frei gezeichnet')]
 T[9, 3] = fragen('Was hat Huck auf dem Herzen?',
   ('Wer ist in Gefahr?', 'die Witwe Douglas', ['Herr Jones', 'Tante Polly'], '† An wessen Zaun sind die Männer stehen geblieben?'),
   ('Warum hilft Huck ihr?', 'Sie war oft gut zu ihm.', ['Er hofft auf eine Belohnung.', 'Tom hat es befohlen.'], '† Huck sagt selbst, warum er sprechen muss.'),
