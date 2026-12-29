@@ -68,5 +68,5 @@ T[8] = dict(schritte=[
 
 # Tippflächen nach dem echten Bild s6_07 (Gemini, 14.12.2026)
 tippflaechen(T[7],
-  [('Der zerbrochene Pickenschaft', (44, 83, 79, 93.5)), ('Bretter zerschlagener Kisten', [(4, 84, 40, 95.5), (37, 78.5, 54, 84.5)]), ('Das Brett mit „Walroß“', (64, 76.5, 96, 85)), ('Gras auf dem Grund', (20, 75, 62, 82.5)), ('Die eingesunkenen Ränder', (0, 65, 72, 75)), ('Die doppelte Guinee', (63.5, 89, 71.5, 93))],
+  [('Der zerbrochene Pickenschaft', (44, 85.1, 63.4, 93.5), (63.4, 85.1, 79, 88.9)), ('Bretter zerschlagener Kisten', [(4, 84, 40, 95.5), (37, 78.5, 54, 84.5)]), ('Das Brett mit „Walroß“', (64, 76.5, 96, 85)), ('Gras auf dem Grund', (20, 75, 36.9, 82.5), (54.1, 75, 62, 82.5)), ('Die eingesunkenen Ränder', (0, 65, 72, 75)), ('Die doppelte Guinee', (63.5, 89, 71.5, 93))],
   [('die Wurzeln der Fichte', (78, 42, 97, 56)), ('ein Spaten der Piraten', (74, 58, 92, 72))])

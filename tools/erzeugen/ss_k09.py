@@ -47,5 +47,5 @@ T[7] = dict(schritte=[
  wahl('Wer erkennt die beiden sicher wieder?', 'Hartley, der verwundet im Nebenzimmer liegt', ['Charoy', 'Bill'], '† Wer hat sie beim Überfall gesehen?')])
 # Tippflächen nach dem echten Bild
 tippflaechen(T[6],
-  [('Das Regenfass neben der Tür', (69, 51, 92, 71)), ('Der Stein dahinter', (85, 68.5, 99, 75)), ('Das gefaltete Papier darunter', (76, 73, 88, 78))],
+  [('Das Regenfass neben der Tür', (69, 51, 92, 71)), ('Der Stein dahinter', (88.1, 71.1, 99, 75), (80, 71.1, 88.1, 73.7)), ('Das gefaltete Papier darunter', (76, 73.8, 88, 78))],
   [('die Haustür', (37, 24, 66, 70)), ('das Fenster', (0, 20, 20, 46)), ('die Bank', (0, 52, 40, 78))])

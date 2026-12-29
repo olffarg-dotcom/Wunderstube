@@ -33,5 +33,5 @@ T[5] = dict(schritte=[
  auswahl('Bens Botschaft', 'Was soll Jim dem Squire von Ben Gunn ausrichten?', '„Er war es auch nicht“, und er vertraut einem geborenen Gentleman mehr als den Glücksgentlemen.',
   ['Er will Kapitän der Hispaniola werden.', 'Er schenkt dem Squire den ganzen Schatz.'], '† Ben zwinkert: Er ist kein gewöhnlicher Matrose. Und er vertraut lieber dem Squire als Silver.')])
 tippflaechen(T[3],
-  [('Binsen', [(0, 70, 28, 96), (55, 60, 78, 90)]), ('Weiden', (78, 62, 100, 92)), ('Fichte', (2, 24, 32, 46)), ('Lebenseiche', (76, 32, 100, 48)), ('Berg mit zwei Felsspitzen', (40, 20, 90, 34))],
+  [('Binsen', [(0, 70, 28, 96), (55, 60, 78, 90)]), ('Weiden', (78, 62, 100, 92)), ('Fichte', (2, 24, 32, 46)), ('Lebenseiche', (76, 32, 100, 48)), ('Berg mit zwei Felsspitzen', (40, 20, 90, 31.9))],
   [('der Himmel', (0, 0, 100, 18)), ('Jim', (28, 57, 54, 93))])

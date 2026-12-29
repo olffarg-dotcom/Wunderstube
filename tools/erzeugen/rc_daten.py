@@ -50,7 +50,7 @@ T[5, 5] = [('leiste', 'Bringe Robinsons Krankheit in die richtige Reihenfolge.',
 T[5, 6] = [('fragen', 'Was hilft Robinson?', ['† In diesem Land hatte er eine Pflanzung.', '† In diesem Buch schlägt er etwas auf.', '† Er kniet nieder. Wozu?'])]
 # ---------------------------------------------------------------- 6
 T[6, 1] = [kurs('Führe Robinson durch die Insel ins grüne Tal.', 7, 10, [(1, 0, 'Kleine Bucht'), (4, 2, 'Bach'), (1, 5, 'Wiesen'), (5, 7, 'Wald mit Trauben'), (2, 9, 'Quelle im grünen Tal')],
-  sperren(('F', 'Felsen†', [(2, 1), (2, 2), (2, 3)]), ('D', 'Dickicht†', [(3, 6), (3, 7), (4, 5)])), 5, '† An den Felsen kommst du ganz oben vorbei. Um das Dickicht geht es oben herum oder unten entlang.', FREI)]
+  sperren(('F', 'Felsen†', [(2, 1), (2, 2), (2, 3)]), ('D', 'Dickicht†', [(3, 6), (3, 7), (4, 5)])), 7, '† An den Felsen kommst du ganz oben vorbei. Um das Dickicht geht es oben herum oder unten entlang.', FREI)]
 T[6, 2] = [('leiste', 'Bringe die Traubenernte in die richtige Reihenfolge.', '† Der erste Versuch geht schief. Der Regen kommt erst, als alles in der Höhle ist.')]
 T[6, 3] = [('brett', 'Was gehört in welche Zeit?', '† Im März und September ist es nass. Was macht man dann lieber drinnen?')]
 T[6, 4] = [('fragen', 'Wie gelingt der Korb?', ['† Denk an York.', '† Was passierte mit den Zweigen, die er zuerst nahm?', '† Er hat sie selbst in den Boden gesteckt.'])]
@@ -119,7 +119,7 @@ FLAECHEN = {
            ('Weite Fellhose', (31, 62, 76, 79))], []),
  (8, 1): ([('Zehen im Abdruck', (8, 89, 33, 99)), ('Ferse im Abdruck', (37, 82.5, 58, 91)), ('Hügel zum Ausschauhalten', (0, 7, 38, 29)), ('Robinsons Boot', (8, 29.5, 36, 38.5)),
            ('Busch, der wie ein Mann aussieht', (84.5, 21, 100, 51))], []),
- (9, 2): ([('Hungriger Hund', (66, 51, 100, 60), (78, 60, 100, 72)), ('Feuerschaufel', (50, 73, 74, 94.5)), ('Messingkessel', (19, 76, 48, 91)), ('Schokoladentopf', (82, 86.5, 99, 100)), ('Hemden', (39, 66, 59, 73.5))],
+ (9, 2): ([('Hungriger Hund', (66, 51, 100, 60), (78, 60, 100, 72)), ('Feuerschaufel', (50, 73, 74, 94.5)), ('Messingkessel', (19, 76, 48, 91)), ('Schokoladentopf', (82, 86.5, 99, 100)), ('Hemden', (39, 66, 59, 72.9))],
           [('Geldbeutel†', (60, 63, 71, 71))]),
  (11, 1): ([('Englisches Schiff vor Anker', (50, 3, 100, 35)), ('Drei Gefangene', (12, 62.5, 44, 80)), ('Flehende Hände', (37, 57.5, 49, 62.4)),
            ('Boot auf dem Trockenen', (51, 60.2, 93, 68), (51, 47.5, 86, 53), (90, 47.5, 100, 60)), ('Schlafende Männer im Boot', (57, 53.2, 89.8, 60))], []),

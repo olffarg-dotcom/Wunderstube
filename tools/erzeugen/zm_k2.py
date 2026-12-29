@@ -35,7 +35,7 @@ T[4] = dict(schritte=[
   [], '† Erst die Zeichen, dann die Blumen, zuletzt die Halle.')])
 # Tippflächen nach dem echten Bild zm02_03_die-weisse-sphinx (Prozent, Rechtecke um die ganzen Gegenstände)
 tippflaechen(T[3], [
-  ('die weiße Sphinx', (8, 8, 62, 46)), ('die Silberbirke', [(62, 9, 100, 40), (89, 40, 98, 55)]),
-  ('der Bronzesockel mit Grünspan', [(10, 46, 63, 53), (30, 53, 63, 66)]), ('Rhododendronbüsche mit violetten Blüten', [(0, 51, 30, 70), (60, 53, 76, 64)]),
+  ('die weiße Sphinx', (8, 8, 62, 46)), ('die Silberbirke', [(62, 9, 100, 40), (90.5, 40, 98, 55)]),
+  ('der Bronzesockel mit Grünspan', [(10, 46, 63, 50.9), (30.1, 50.9, 61.9, 66)]), ('Rhododendronbüsche mit violetten Blüten', [(0, 51, 30, 70), (62, 53, 76, 64)]),
   ('die umgestürzte Zeitmaschine', [(9, 70, 77, 92), (30, 66, 70, 70)]), ('die Hagelwolke', (0, 0, 100, 8))],
   [('ein Weg', (77, 64, 100, 80)), ('eine Laterne', (82, 42, 88.5, 62))])

@@ -47,5 +47,5 @@ T[5] = dict(schritte=[
 tippflaechen(T[3], [
   ('riesige Maschinen', [(0, 22, 50, 72), (0, 72, 26, 85), (37, 72, 50, 78)]), ('ihre schwarzen Schatten', (0, 8, 45, 22)),
   ('ein kleiner Tisch aus weißem Metall', (72, 79, 97, 97)), ('leuchtende Augen in einem Tunnel', (81, 51, 95, 59)),
-  ('ein fliehender Morlock', (77, 59.5, 93, 74)), ('die Öffnung des Gangs', [(68, 46, 96, 51), (68, 51, 78, 75)])],
+  ('ein fliehender Morlock', (77, 59.5, 93, 74)), ('die Öffnung des Gangs', [(68, 46, 96, 51), (68, 51, 76.9, 75)])],
   [('eine Lampe', (26, 72, 37, 83)), ('ein Fenster', (63, 16, 86, 36))])
