@@ -153,7 +153,7 @@
    ]
   }
  ],
- "aufloesung": "Noch einmal schoss der Kapitän. Ill wehrte sich, aber diesmal zu stark. Splitter fielen auf das Schiff zurück, und Männer wurden verwundet, auch Keswick. „Es ist schrecklich“, sagte Ill leise. Dann wurde ein Boot ausgesetzt. Die Engländer legten die beiden Martier auf eine Eisscholle und ruderten schnell zurück. Sie waren frei.",
+ "aufloesung": "Noch einmal schoss der Kapitän. Ill wehrte sich, aber diesmal zu stark. Splitter fielen auf das Schiff zurück, und Männer wurden verwundet, auch Keswick. „Es ist schrecklich“, sagte Ill. Dann wurde ein Boot ausgesetzt. Die Engländer warfen die beiden Martier grob auf eine Eisscholle, schossen als Zeichen in die Luft und ruderten schnell zurück. Die zwei waren frei.",
  "belohnung": {
   "ep": 220,
   "perlen": 22,
@@ -162,7 +162,7 @@
  },
  "logbuch": {
   "titel": "Wenn sich zwei nicht verstehen",
-  "text": "Ell sagt zu Ill, dass Menschen Freundlichkeit falsch verstehen könnten. Und Keswick denkt, die Fremden seien Seeräuber. Beide hatten Angst um ihre Leute. Mit einem gemeinsamen Wörterbuch wäre das nicht passiert!"
+  "text": "Ell spricht Englisch, Keswick versteht also jedes Wort. Trotzdem gibt er nicht nach. Unter einem drohenden Luftschiff will er nicht verhandeln, das verbietet ihm seine Ehre. Ell warnt Ill: Die Menschen könnten Freundlichkeit falsch verstehen. Und wirklich nennt Keswick die Martier »Freibeuter«, also Seeräuber."
  },
  "bildLoesung": "buecher/auf-zwei-planeten/bilder/zp07_03b_auf-der-eisscholle.webp"
 }

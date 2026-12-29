@@ -6,7 +6,7 @@
  "titel": "Die kreisrunde Insel",
  "buch": "Auf zwei Planeten (Kurd Laßwitz)",
  "bild": "buecher/auf-zwei-planeten/bilder/zp01_03_die-kreisrunde-insel.webp",
- "szene": "Saltner schaut durch das Fernrohr, schüttelt den Kopf und schaut noch einmal. „Es war schon jemand vor uns da“, sagt er. Die Insel ist rund wie ein Teller. Genau in der Mitte ist ein dunkles Loch mit einem Geländer. Am Rand stehen Säulen, zwölf große und viele kleine dazwischen. Torm hat sie gezählt: 144! Blanke Metallstreifen laufen von der Mitte zum Rand, wie die Speichen an einem Rad. Und auf dem Boden schimmern bunte Figuren. „Das waren keine Eisbären“, sagt Saltner. „Vielleicht ein riesiger Geysir?“ Doch er glaubt es selbst nicht.",
+ "szene": "Saltner schaut durch das Fernrohr, schüttelt den Kopf und schaut noch einmal. „Es war schon jemand vor uns da“, sagt er. Die Insel ist rund wie ein Teller. Genau in der Mitte ist ein dunkles Loch mit einem Geländer. Am Rand stehen Säulen, zwölf große und viele kleine dazwischen. Torm hat sie gezählt: 144! Blanke Metallstreifen laufen von der Mitte zum Rand, wie die Speichen an einem Rad. Und auf dem Boden schimmern bunte Figuren. Wer baut denn so etwas?†",
  "sternzeit": null,
  "schritte": [
   {
@@ -189,7 +189,7 @@
    "notiz": "Saltner würde sich über nichts mehr wundern, sagt er, nicht einmal, »wenn gleich ein geflügelter Seehund käme«. Torm ist gar nicht zum Lachen: »so steht mir der Verstand still«."
   }
  ],
- "aufloesung": "Torm setzte sich hin. Er war blass. „Was wir da sehen, ist der Nordpol der Erde“, sagte er. „Aber entdeckt haben ihn andere.“ „Und wer?“, fragte Saltner. Darauf hatte keiner eine Antwort. Da merkten sie, dass der Ballon seine Richtung änderte. Er flog jetzt im Kreis um die Insel.",
+ "aufloesung": "Torm musste sich setzen. „Das ist der Nordpol der Erde“, sagte er heiser. „Aber wir haben ihn nicht entdeckt.“ „Doch, Kapitän!“, rief Saltner. „Und was wir da sehen, ist kein Menschenwerk.“ Dann hatte er eine Idee: „Das ist ein riesiger Geysir!“ „Nein“, sagte Torm. Inzwischen war der Ballon fast einmal ganz um die Insel herumgeflogen.",
  "belohnung": {
   "ep": 110,
   "perlen": 11,
