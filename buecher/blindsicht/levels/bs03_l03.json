@@ -6,7 +6,7 @@
  "titel": "Wer will was?",
  "buch": "Blindsicht (Peter Watts)",
  "bild": "buecher/blindsicht/bilder/bs03_03_wer-will-was.webp",
- "szene": "Wir sitzen um den Tisch in der Trommel. In der Anzeige ist nur eine schwarze Scheibe: ein Himmelskörper, schwerer als zehn Jupiter, dunkel und nie zuvor gesehen. Man nennt ihn Big Ben. Dorthin hat uns der Captain gelenkt. Amanda Bates, die Soldatin, will erst Drohnen vorausschicken und warten. Susan James, die Sprachforscherin, glaubt, dass die Fremden trotz allem reden wollen. Verschiedene Lebensräume, sagt sie, da gebe es keinen Grund für Streit. „Wir gehen hinein“, sagt Sarasti. Der Vampir fragt niemanden um Erlaubnis.",
+ "szene": "Wir sitzen um den Tisch in der Trommel. In der Anzeige ist nur eine schwarze Scheibe: ein Himmelskörper, schwerer als zehn Jupiter, dunkel und nie zuvor gesehen. Man nennt ihn Big Ben. Dorthin hat uns der Captain gelenkt. Amanda Bates, die Soldatin, will erst Drohnen vorausschicken und warten. Susan James, die Sprachforscherin, schüttelt den Kopf: Wären die Fremden Feinde, hätten sie uns längst auslöschen können. Sie ist sicher, dass die Fremden reden wollen. „Wir gehen hinein“, sagt Sarasti. Der Vampir fragt niemanden um Erlaubnis.",
  "sternzeit": null,
  "schritte": [
   {
@@ -55,7 +55,7 @@
      ]
     },
     {
-     "text": "Es gibt keinen Grund für Streit.",
+     "text": "Feinde hätten uns längst auslöschen können.",
      "passt": [
       {
        "tafel": "t2",

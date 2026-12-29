@@ -6,7 +6,7 @@
  "titel": "Die Nachbarn",
  "buch": "Der Hund der Baskervilles (Arthur Conan Doyle)",
  "bild": "buecher/hund-der-baskervilles/bilder/hb03_05_die-nachbarn.webp",
- "szene": "Abends schreibe ich an Holmes: „Lieber Holmes, hier wohnen nur wenige Leute. Im Haus Merripit leben Stapleton und seine Schwester. Er war früher Lehrer im Norden und sammelt Falter. Sie warnt jeden, aber leise. In Lafter Hall wohnt der alte Herr Frankland. Er hat ein Fernrohr auf dem Dach und streitet gern vor Gericht. Doktor Mortimer sammelt alte Schädel und ist sehr nett. Und bei uns im Haus sind die Barrymores: Er schleicht, und sie weint. Heute Abend hörte ich das Moor. Erst ein leises Murmeln, dann ein tiefes Brüllen, dann wieder ein Murmeln.“",
+ "szene": "Abends schreibe ich an Holmes: „Lieber Holmes, hier wohnen nur wenige Leute. Im Haus Merripit leben Stapleton und seine Schwester. Er war früher Lehrer im Norden und sammelt Falter. Sie hielt mich für Sir Henry und warnte mich leise. In Lafter Hall wohnt der alte Herr Frankland. Er hat ein Fernrohr auf dem Dach und streitet gern vor Gericht. Doktor Mortimer sammelt alte Schädel und ist sehr nett. Und bei uns im Haus sind die Barrymores: Er trägt einen schwarzen Vollbart, und sie weint nachts. Neulich hörte ich das Moor. Erst ein leises Murmeln, dann ein tiefes Brüllen, dann wieder ein Murmeln.“",
  "sternzeit": null,
  "schritte": [
   {
@@ -64,7 +64,7 @@
      ]
     },
     {
-     "text": "Schleicht herum",
+     "text": "Schwarzer Vollbart",
      "passt": [
       {
        "tafel": "t3",

@@ -6,7 +6,7 @@
  "titel": "Der freundliche Richter",
  "buch": "Frankenstein (Mary Shelley)",
  "bild": "buecher/frankenstein/bilder/fr07_04_der-freundliche-richter.webp",
- "szene": "Viktor erzählt. Der Richter hieß Kirwin und hatte ein gütiges Gesicht. „Gestern Nacht fanden Fischer einen Toten am Strand“, sagte er. „Kennen Sie ihn?“ Er führte mich in ein Zimmer. Es war Henry! Mein lieber Henry! Ich schrie und fiel um. Zwei Monate lag ich mit Fieber im Gefängnis. Als ich aufwachte, saß Herr Kirwin an meinem Bett. „Ich habe Ihre Briefe gefunden und Ihrem Vater geschrieben“, sagte er. „Er ist hier.“ Ich streckte die Hand aus. „Vater!“",
+ "szene": "Viktor erzählt. Der Richter hieß Kirwin und hatte ein gütiges Gesicht. Fischer erzählten ihm, dass sie in der Nacht einen Toten am Strand gefunden hatten. Man führte mich in ein Zimmer. Da lag Henry! Mein lieber Henry! Ich brach zusammen. Zwei Monate lag ich mit Fieber im Gefängnis. Als ich aufwachte, saß eine alte Wärterin an meinem Bett. Später kam auch Herr Kirwin. Er hatte bei mir einen Brief von meinem Vater gefunden und sofort nach Genf geschrieben. Und nun war mein Vater da! Ich streckte ihm die Hand entgegen.",
  "sternzeit": null,
  "schritte": [
   {
@@ -75,7 +75,7 @@
    "tipps": [
     "† Erst die Krankheit, dann kommt Hilfe."
    ],
-   "notiz": "Viktor nennt sein Leben im Gefängnis einen Traum: »Die Vergangenheit erschien mir im Lichte eines schrecklichen Traumes«. Herr Kirwin ist einer der wenigen im Buch, die erst zuhören und dann urteilen."
+   "notiz": "Auf dem Schiff nach Hause denkt Viktor an sein ganzes Leben zurück: »Die Vergangenheit erschien mir im Lichte eines schrecklichen Traumes«. Herr Kirwin hat ihm sehr geholfen: Er suchte Zeugen und bereitete die Verteidigung vor."
   },
   {
    "mechanik": "ueberzeugen",
@@ -143,7 +143,7 @@
    ]
   }
  ],
- "aufloesung": "Ich war frei. Aber was half mir das? Henry, der fröhlichste Mensch der Welt, lebte nicht mehr. Und wieder wusste nur ich, wer es gewesen war. „Komm nach Hause“, sagte mein Vater. Er dachte, ich sei nur krank und traurig. Mein Geheimnis erzählte ich ihm immer noch nicht.",
+ "aufloesung": "Ich war frei. Aber was half mir das? Mein Freund Henry lebte nicht mehr. Und wieder wusste nur ich, wer es gewesen war. Ich wollte schnell nach Hause, um meine Familie zu beschützen. Mein Vater wollte noch warten, weil ich so schwach war. Dann gab er nach. Mein Geheimnis erzählte ich ihm immer noch nicht.",
  "belohnung": {
   "ep": 280,
   "perlen": 28,

@@ -18,14 +18,13 @@ T[3] = dict(schritte=[brett('Das Land ohne Gesetz: Lege jede Karte auf ihre Tafe
    ('Bei der Vermessung übersehen', 'warum'), ('Ein Fehler bei den Grenzlinien', 'warum'), ('Keinem Gericht unterworfen, Gesetz und Steuern unbekannt', 'warum'),
    ('Sehr fruchtbar, gut für Viehzucht und Ackerbau', 'wer'), ('Banden von Pferdedieben und flüchtigen Verbrechern', 'wer'), ('Schrecken der Viehzüchter in der Nachbarschaft', 'wer')],
   '† Zahlen und Grenzen gehören zur Lage; der Vermessungsfehler zum Grund; die Banden zu den Bewohnern.', art=St)])
-T[4] = dict(schritte=[ue('Zieh Old Firehands Schluss.', 'Der Lord', [
-  ('Wo waren die gefangenen Osagen angebunden?', 'Nahe beim Feuer des Cornel.', ['Weit draußen bei den Pferden.', 'Im Wald, wo niemand sprach.'], 'Und weiter?'),
-  ('Haben sie gehört, was gesprochen wurde?', 'Ja, auch vom Überfall auf die Farm.', ['Nein, sie schliefen.', 'Nur vom Wetter.'], 'Und was ist nun geschehen?'),
-  ('Was ist nun geschehen?', 'Sie sind entflohen.', ['Sie wurden verbrannt.', 'Sie sind Tramps geworden.'], 'Und was folgt daraus?'),
-  ('Was muss der Cornel daraus schließen?', 'Dass sie Butler warnen. Also bricht er früher auf.', ['Dass es morgen regnet.', 'Dass seine Leute zu müde sind.'], 'Der Lord will wetten.')],
-  '† Die Osagen haben alles gehört und sind fort. Also eilt der Cornel.', feste='Old Firehand: ernst')])
+T[4] = dict(schritte=[ue('Old Firehand fragt. Antworte wie Humply-Bill.', 'Old Firehand', [
+  ('Wo waren die gefangenen Osagen angebunden?', 'In der Nähe des Feuers, an dem der Cornel saß.', ['Weit draußen bei den Pferden.', 'Im Wald, wo niemand sprach.'], 'Haben sie gehört, was gesprochen wurde?'),
+  ('Haben sie gehört, was gesprochen wurde?', 'Ja, auch dass Butlers Farm überfallen werden soll.', ['Nein, sie schliefen.', 'Nur vom Wetter.'], 'Und jetzt sind sie entflohen.'),
+  ('Jetzt sind sie entflohen. Muss der Cornel da nicht denken, dass sie zu Butler eilen, um ihn zu benachrichtigen?', 'Teufel, das ist richtig! Das versteht sich ja von selbst!', ['Nein, er denkt, sie reiten nach Hause.', 'Nein, er hat sie längst vergessen.'], 'Um den Schaden zu verringern, werden sie also zeitiger aufbrechen.')],
+  '† Die Osagen haben alles gehört und sind fort. Also eilt der Cornel.', feste='Old Firehand: ernst', anzeige='Old Firehands Schluss†', stufen=('offen†', 'fast klar†', 'klar†'), reaktion='† Er fragt weiter.')])
 T[5] = dict(schritte=[
- wahl('Was hängt an Old Firehands Biberhut herab?', 'Ein Biberschwanz', ['Eine Adlerfeder', 'Ein Fuchsschwanz'], '† Er schützt den Nacken.', aufgabe='Old Firehand steht kurz vor dem Tor. Merke dir, wie er aussieht.',
+ wahl('Was hängt an Old Firehands Biberhut herab?', 'Ein Biberschwanz', ['Eine Adlerfeder', 'Ein Fuchsschwanz'], '† Er schützt den Nacken.', aufgabe='Old Firehand kommt herein. Merke dir, wie er aussieht.',
   merktext='Biberhut mit breiter Krempe und herabhängendem Biberschwanz. Weste aus weißgegerbtem Rehleder, kurze Jagdjacke aus Hirschleder, Rock aus Büffelbauch mit Grislykrallen an den Nähten, breiter Ledergürtel mit den kurzen Waffen. Bestickte Leggins bis ans Knie, hohe Aufschlagstiefel. Um den Hals eine Kette aus Bärenzähnen und eine Friedenspfeife aus heiligem Ton.', merkMs=9000),
  brett('Old Firehands Jägeranzug: Lege jede Karte auf ihre Tafel.',
   [('kopf', 'Kopf'), ('ober', 'Oberkörper'), ('beine', 'Beine'), ('hals', 'Um den Hals')],

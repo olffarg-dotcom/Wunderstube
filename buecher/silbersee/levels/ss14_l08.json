@@ -22,7 +22,7 @@
    "reaktion": "† Er hört zu.",
    "runden": [
     {
-     "einwand": "»Unsere Häuptlinge sollen Geiseln sein? Welche Schande!«",
+     "einwand": "»Das ist zu viel verlangt. Kein tapferer Krieger wird als Geisel mit den weißen Männern gehen.«",
      "karten": [
       {
        "text": "»Eine Geisel, die freigelassen wird, ist weniger beschämt als ein Gefangener. Wir waren eure Gefangenen, und unsere Ehre hat nicht gelitten.«",
@@ -35,26 +35,26 @@
        "text": "† »Sonst töten wir sie.«"
       }
      ],
-     "antwort": "(Feuerherz zögert.)"
+     "antwort": "»Es ist eine große Schande.«"
     },
     {
-     "einwand": "»Und wenn wir kämpfen?«",
+     "einwand": "»Es ist eine große Schande. Nun sind wir die Gefesselten, und ihr schreibt uns Gesetze vor!«",
      "karten": [
       {
-       "text": "»Bei einem Kampf sterben eure Häuptlinge zuerst. Denkt an meine Zauberbüchse!«",
+       "text": "»Wird die Schande geringer, wenn es zum Kampf kommt? Eure Häuptlinge sterben von unseren ersten Schüssen. Denkt an meine Zauberbüchse!«",
        "richtig": true
       },
       {
-       "text": "† »Dann fliehen wir.«"
+       "text": "† »Dann reiten wir ohne Geiseln.«"
       },
       {
-       "text": "† »Dann ergeben wir uns.«"
+       "text": "† »Die Schande ist uns gleich.«"
       }
      ],
-     "antwort": "(Feuerherz denkt nach.)"
+     "antwort": "»Wohin sollen wir euch begleiten?«"
     },
     {
-     "einwand": "»Wohin wollt ihr reiten?«",
+     "einwand": "»Wohin sollen wir euch begleiten? Nach welcher Gegend werdet ihr reiten?«",
      "karten": [
       {
        "text": "»Ich sage es dir ehrlich: in die Book-Mountains, hinauf zum Silbersee.«",

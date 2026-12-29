@@ -35,10 +35,10 @@
        "text": "† »Kommt nur, wir schießen euch nieder!«"
       }
      ],
-     "antwort": "»Das kann jeder sagen.«"
+     "antwort": "»Ich glaube dir nicht.«"
     },
     {
-     "einwand": "»Das kann jeder sagen.«",
+     "einwand": "»Ich glaube dir nicht.«",
      "karten": [
       {
        "text": "»Seht unsere Tiere an: ein Maultier und mein Rapphengst. Haben die Utahs je so ein Pferd besessen?«",
@@ -51,10 +51,10 @@
        "text": "† »Wir sind Weiße, uns dürft ihr nichts tun.«"
       }
      ],
-     "antwort": "»Zeige dich!«"
+     "antwort": "»Dir hat die Angst den Mut genommen, dich uns zu zeigen.«"
     },
     {
-     "einwand": "»Wer bist du, dass du dich versteckst?«",
+     "einwand": "»Old Shatterhand kennt keine Furcht; dir aber hat die Angst den Mut genommen, dich uns zu zeigen.«",
      "karten": [
       {
        "text": "Er tritt offen auf die höchste Stelle des Felsens, damit alle ihn sehen.",
@@ -67,13 +67,13 @@
        "text": "† Er schießt in die Luft."
       }
      ],
-     "antwort": "(Die Krieger staunen.)"
+     "antwort": "(Mehrere Krieger erkennen ihn.)"
     },
     {
-     "einwand": "»Vielleicht gehören die beiden doch zu euch.«",
+     "einwand": "»Du bist mit den Mördern geritten.«",
      "karten": [
       {
-       "text": "»Schickt einen Mann auf unserer Spur zurück: Die beiden kamen erst nach uns.«",
+       "text": "»Das ist nicht wahr. Sende einen deiner Leute auf unserer Spur zurück: Die beiden kamen erst nach uns.«",
        "richtig": true
       },
       {
@@ -83,7 +83,7 @@
        "text": "† »Dann kämpfen wir eben.«"
       }
      ],
-     "antwort": "(Der Häuptling überlegt.)"
+     "antwort": "»Das ändert nichts. Du bist ein Weißer.«"
     }
    ],
    "tipps": [

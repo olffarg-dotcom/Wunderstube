@@ -12,10 +12,10 @@
   {
    "mechanik": "auswahl",
    "aufgabe": "Was hat Holmes heimlich gemacht?",
-   "frage": "Wo wohnte Holmes die ganze Zeit?",
+   "frage": "Wo war Holmes wirklich?",
    "optionen": [
     {
-     "text": "in einer Hütte im Moor",
+     "text": "heimlich ganz in der Nähe",
      "richtig": true
     },
     {

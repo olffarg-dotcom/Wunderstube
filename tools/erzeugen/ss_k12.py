@@ -2,10 +2,10 @@
 from ss_mech import *
 T = {}
 T[1] = dict(schritte=[ue('Gäste, nicht Gefangene: Wehre dich wie Old Shatterhand.', 'Der große Wolf', [
-  ('»Bindet sie!«', '»Sind wir gezwungen worden, mit euch zu reiten, oder haben wir es freiwillig getan?«', ['»Bitte, schont uns!«', '»Dann fliehen wir!«'], 'Die Krieger zögern.'),
-  ('»Ihr seid unsere Gefangenen.«', '»Ich habe mit dem großen Wolf die Pfeife geraucht.«', ['»Bitte, schont uns!«', '»Wir fliehen bei Nacht!«'], 'Der Häuptling schweigt.'),
-  ('»Gebt eure Waffen ab.«', '»Wir behalten unsere Waffen, das ist abgemacht. Und unsere Pferde bleiben beim Zelt.«', ['»Nehmt sie, wir brauchen sie nicht.«', '»Wer sie anrührt, stirbt!«'], 'Der Häuptling erlaubt es.')],
-  '† Old Shatterhand bittet nicht und droht nicht. Er hält sich ans Versprechen und verlangt dasselbe.', stufen=('ablehnend†', 'zögernd†', 'einverstanden†'))])
+  ('(Die Frauen tanzen um euch wie um Gefangene.)', '»Sind wir gezwungen worden, mit euch zu reiten, oder haben wir es freiwillig getan?«', ['»Bitte, schont uns!«', '»Dann fliehen wir!«'], '† (Alle hören zu.)'),
+  ('† Erinnere den großen Wolf an sein Versprechen.', '»Ich habe mit dem großen Wolf die Pfeife der Beratung geraucht.«', ['»Bitte, schont uns!«', '»Wir fliehen bei Nacht!«'], '»Der Häuptling achtet das Calumet der Beratung und weiß, was er versprochen hat.«'),
+  ('»Bis zum Morgen sollt ihr in dem Zelt bleiben, das ich euch anweise. Ist Old Shatterhand einverstanden?«', '»Ja. Doch verlange ich, dass unsere Pferde in der Nähe unseres Zeltes bleiben.«', ['»Ja. Behaltet unsere Pferde.«', '»Nein, bindet uns lieber.«'], '»Auch das will ich erlauben.«')],
+  '† Old Shatterhand bittet nicht. Er erinnert an die Pfeife der Beratung und verlangt, dass sie geachtet wird.', stufen=('ablehnend†', 'zögernd†', 'einverstanden†'))])
 T[2] = dict(schritte=[abfolge('Elkbraten à la Moritzburg: Merke dir Franks Kochkunst.',
   ['Die Pfanne ans Feuer tragen', 'Das Feuer gerät in die Pfanne', 'Holzasche darüber, „denn Holzkohle ersetzt das Salz“', 'Die Asche an der Zeltwand abreiben',
    'Hineinbeißen: »Das schnorpst und prasselt wie gebratene Scheuerbürste!«', 'Ein paar noch essbare Stücke heraussuchen'], [3, 6],

@@ -8,15 +8,15 @@ T[1] = dict(schritte=[brett('Eine Farm wie eine Festung: Lege jede Karte auf ihr
    ('Eine hölzerne Falltür hinter dem Haus', 'geheim'), ('Ein überwölbter Kanal zum Fluss, das Wasser reicht bis an die Brust', 'geheim'), ('Die Mündung mit Büschen und Schlinggewächsen versteckt', 'geheim')],
   '† Mauer und Furt schützen, der Keller versorgt – und die Falltür führt heimlich zum Fluss.', art=St)])
 T[2] = dict(schritte=[ue('Überführe den Mann an der Schießscharte wie Old Firehand.', 'Der fremde Arbeiter', [
-  ('»Wir sind ehrliche und fleißige Arbeiter!«', 'Draußen hob einer den andern hoch, damit er durch eine Schießscharte in den Hof blicken konnte.', ['Ihr hattet Hunger.', 'Ihr kamt zu Fuß.'], '»Das war Neugier!«'),
-  ('»Wir suchen nur Arbeit!«', 'Ihr wolltet unbedingt nahe am Tor sitzen.', ['Ihr seht müde aus.', 'Ihr habt keine Pferde.'], '»Dort ist Schatten!«'),
-  ('»Ihr verdächtigt uns ohne Grund!«', 'Ihr habt Haus und Hof scharf gemustert und euch bedeutungsvoll angesehen – und eben lugt einer zu den Reitern an der Furt hinaus.', ['Ihr esst zu viel.', 'Ihr seid zu dritt.'], 'Er greift in die Tasche.')],
+  ('»Wir sind ehrliche und fleißige Arbeiter!«', 'Draußen hob einer den andern hoch, damit er durch eine Schießscharte in den Hof blicken konnte.', ['Ihr hattet Hunger.', 'Ihr kamt zu Fuß.'], '(Er tut schwer gekränkt.)'),
+  ('»Wir suchen Beschäftigung!«', 'Ihr wolltet unbedingt nahe am Tor sitzen.', ['Ihr seht müde aus.', 'Ihr habt keine Pferde.'], '»Dort ist Schatten!«'),
+  ('»Uns zu solchem Gesindel zu zählen, ist eine Beleidigung für uns!«', 'Ihr habt Haus und Hof scharf gemustert und euch bedeutungsvoll angesehen – und eben lugt einer zu den Reitern an der Furt hinaus.', ['Ihr esst zu viel.', 'Ihr seid zu dritt.'], '(Er greift in die Tasche.)')],
   '† Hunger und Fußmarsch beweisen nichts. Was sie heimlich taten, verrät sie.', feste='Der Tramp: leugnet')])
 T[3] = dict(schritte=[abfolge('Der Angriff vom Fluss und aufs Tor: Merke dir, was nacheinander geschah.',
-  ['Die Kundschafter werden abgewiesen', 'Die Tramps schwimmen an der Furt herüber und werden zurückgeschlagen', 'Die Anführer beraten sich',
+  ['Die Kundschafter werden abgewiesen', 'Die Tramps reiten ein Stück am Wasser hin, schwimmen herüber und werden zurückgeschlagen', 'Die Anführer beraten sich',
    'Die Tramps ziehen flussaufwärts, außer Schussweite, und kommen ans diesseitige Ufer', 'Die Verteidiger besetzen die Nordseite und ducken sich',
    'Die Tramps galoppieren auf das Tor zu', 'Auf achtzig Schritt zwei Salven, die Tramps fliehen'], [3, 5, 7],
-  '† Erst die Furt, dann der Umweg flussaufwärts, dann der Sturm aufs Tor.')])
+  '† Erst der Versuch am Fluss, dann der Umweg flussaufwärts, dann der Sturm aufs Tor.')])
 T[4] = dict(schritte=[kurs('Von Busch zu Busch: Führe den Trupp über das Weideland bis zur breiten Strauchgruppe im Rücken der Tramps. Wo die Tramps hinsehen, darfst du nicht hin.', 7, 9,
   [(0, 8, 'Aufbruch'), (2, 6, 'Buschinsel'), (1, 3, 'Buschinsel'), (4, 2, 'Buschinsel'), (6, 0, 'Breite Strauchgruppe')],
   [(4, 7, 'S', 'Sichtweite der Tramps'), (5, 7, 'S', 'Sichtweite der Tramps'), (6, 7, 'S', 'Sichtweite der Tramps'), (4, 6, 'S', 'Sichtweite der Tramps'), (5, 6, 'S', 'Sichtweite der Tramps'), (6, 6, 'S', 'Sichtweite der Tramps'),
@@ -43,11 +43,11 @@ T[8] = dict(schritte=[
   [(0, 7, 'Falltür'), (0, 4, 'Kanalmündung an den großen Steinen'), (2, 4, 'Boot – Laterne löschen'), (5, 1, 'Ufer beim Lager der Gefangenen')],
   [(1, 6, 'M', 'Mauer'), (2, 6, 'M', 'Mauer'), (3, 3, 'W', 'Offenes Wasser'), (4, 3, 'W', 'Offenes Wasser'), (2, 2, 'W', 'Offenes Wasser'), (3, 2, 'W', 'Offenes Wasser'), (5, 3, 'F', 'Feuerschein der Tramps')],
   2, '† Bleib unter den Bäumen am Ufer – dort ist das trübe Wasser nicht vom Boden zu unterscheiden.', '† Flussufer frei gezeichnet'),
- ue('Der Farmer glaubt Droll nicht. Wähle, was Droll flüstert.', 'Farmer Butler', [
-  ('»Ihr seid der Wächter selbst!«', '»Ihr kennt mich vom Arkansas her. Droll, den sie die Tante nennen.«', ['Laut rufen: „Ich bin es!“', 'Den Wächter holen, damit er es bezeugt.'], 'Der Farmer zögert.'),
-  ('»Und wer soll Euch geschickt haben?«', '»Old Firehand ist auch da, und der schwarze Tom.«', ['»Die Tramps schicken mich.«', '»Das darf ich nicht sagen.«'], 'Der Farmer ist noch misstrauisch.'),
-  ('»Wie soll ich Euch trauen?«', 'Droll schneidet die Fesseln durch.', ['Droll ruft laut nach Old Firehand.', 'Droll geht wieder fort.'], 'Nun glaubt er ihm.')],
-  '† Leise, mit Namen, die der Farmer kennt – und mit einer Tat.', feste='Droll: flüstert'),
+ ue('Der Ingenieur Butler glaubt Droll nicht. Wähle, was Droll flüstert.', 'Ingenieur Butler', [
+  ('»Ihr seid der Wächter selbst!«', '»Ihr kennt mich vom Arkansas her. Droll, den sie die Tante nennen.«', ['Laut rufen: „Ich bin es!“', 'Den Wächter holen, damit er es bezeugt.'], '»Mein Gott! Ist’s wahr?«'),
+  ('»Mein Gott! Ist’s wahr?«', '»Leiser, leiser, Sir! Old Firehand ist auch da, und der schwarze Tom.«', ['»Die Tramps schicken mich.«', '»Das darf ich nicht sagen.«'], '(Butler kann Drolls Gesicht nicht sehen.)'),
+  ('(Butler kann Drolls Gesicht nicht sehen.)', 'Droll schneidet die Fesseln durch.', ['Droll ruft laut nach Old Firehand.', 'Droll geht wieder fort.'], '(Nun glaubt man ihm.)')],
+  '† Leise, mit Namen, die Butler kennt – und mit einer Tat.', feste='Droll: flüstert'),
  abfolge('Drolls Plan: Merke dir die Schritte.',
-  ['Ellen ins Boot und zum Kanal', 'Die Butlers nehmen die Waffen der Tramps', 'Alle fünf suchen Deckung hinter Bäumen am Ufer', 'Droll gibt den Geierschrei', 'Rechts die Rafters, links die Osagen'], [5],
+  ['Ellen ins Boot und zum Kanal', 'Die Butlers nehmen die Waffen der Tramps', 'Alle fünf suchen Deckung hinter Bäumen am Ufer', 'Droll gibt den Geierschrei', 'Rechts greifen die Rafters an, links der Osagenhäuptling mit seinen Kriegern'], [5],
   '† Erst Ellen in Sicherheit, dann Waffen und Deckung, dann das Zeichen.')])

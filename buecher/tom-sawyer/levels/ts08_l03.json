@@ -6,7 +6,7 @@
  "titel": "Die Kiste mit Gold",
  "buch": "Tom Sawyers Abenteuer (Mark Twain)",
  "bild": "buecher/tom-sawyer/bilder/ts08_03_die-kiste-mit-gold.webp",
- "szene": "Die Männer wollen ihr Geld vergraben, einen Beutel voll Silber. Joe wühlt mit dem Messer im Boden. Da stößt er auf etwas Hartes, eine alte Kiste! Sein Freund holt die Hacke aus der Ecke, und damit graben sie die Kiste aus. Sie ist voller Goldstücke! Tom und Huck können ihr Glück kaum fassen. Doch dann stutzt Joe. An der Hacke klebt ja frische Erde! Wer war hier? Langsam steigt er die Treppe hinauf.",
+ "szene": "Die Männer wollen ihr Geld vergraben, einen Beutel voll Silber. Joe wühlt mit dem Messer im Boden. Da stößt er auf etwas Hartes, eine alte Kiste! Er bricht ein Loch hinein, greift in die Kiste und holt Goldstücke heraus! Tom und Huck können ihr Glück kaum fassen. Joes Freund holt die Hacke aus der Ecke, und damit gräbt Joe die Kiste aus. Doch dann stutzt Joe. An der Hacke klebt ja frische Erde! Wer war hier? Er steigt die Treppe hinauf.",
  "sternzeit": null,
  "schritte": [
   {
@@ -52,12 +52,12 @@
     {
      "id": "k3",
      "platz": "g3",
-     "text": "Der Freund holt die Hacke"
+     "text": "Joe holt Goldstücke heraus"
     },
     {
      "id": "k4",
      "platz": "g4",
-     "text": "Sie finden das Gold"
+     "text": "Der Freund holt die Hacke"
     },
     {
      "id": "k5",
