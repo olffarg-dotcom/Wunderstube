@@ -119,7 +119,7 @@ FLAECHEN = {
            ('Weite Fellhose', (31, 62, 76, 79))], []),
  (8, 1): ([('Zehen im Abdruck', (8, 89, 33, 99)), ('Ferse im Abdruck', (37, 82.5, 58, 91)), ('Hügel zum Ausschauhalten', (0, 7, 38, 29)), ('Robinsons Boot', (8, 29.5, 36, 38.5)),
            ('Busch, der wie ein Mann aussieht', (84.5, 21, 100, 51))], []),
- (9, 2): ([('Hungriger Hund', (66, 51, 100, 60), (78, 60, 100, 72)), ('Feuerschaufel', (50, 73, 74, 94.5)), ('Messingkessel', (19, 76, 48, 91)), ('Schokoladentopf', (82, 86.5, 99, 100)), ('Hemden', (39, 66, 59, 73.5))],
+ (9, 2): ([('Hungriger Hund', (66, 51, 100, 60), (78, 60, 100, 72)), ('Feuerschaufel', (50, 73, 74, 94.5)), ('Messingkessel', (19, 76, 48, 91)), ('Schokoladentopf', (82, 86.5, 99, 100)), ('Hemden', (39, 66, 59, 72.9))],
           [('Geldbeutel†', (60, 63, 71, 71))]),
  (11, 1): ([('Englisches Schiff vor Anker', (50, 3, 100, 35)), ('Drei Gefangene', (12, 62.5, 44, 80)), ('Flehende Hände', (37, 57.5, 49, 62.4)),
            ('Boot auf dem Trockenen', (51, 60.2, 93, 68), (51, 47.5, 86, 53), (90, 47.5, 100, 60)), ('Schlafende Männer im Boot', (57, 53.2, 89.8, 60))], []),

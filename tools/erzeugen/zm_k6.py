@@ -51,6 +51,6 @@ T[5] = dict(schritte=[
 # Tippflächen nach dem echten Bild zm06_01_das-museum
 tippflaechen(T[1], [
   ('das Skelett eines Riesenfaultiers', [(0, 44, 55, 83), (38, 39, 55, 44)]), ('sein Schädel im Staub', (23, 83, 44, 93)),
-  ('das Skelett eines Brontosaurus', [(43, 13, 85, 39), (56, 39, 85, 56)]), ('ein schräger Glaskasten', (82, 61, 100, 80)),
+  ('das Skelett eines Brontosaurus', [(43, 13, 85, 39), (56, 39, 85, 50), (56, 50, 74, 56)]), ('ein schräger Glaskasten', (82, 61, 100, 80)),
   ('Rohrfäden mit Fossilien', (91, 37, 100, 59)), ('Weena mit einem versteinerten Seeigel', (66, 64, 80, 92))],
   [('ein Stuhl', (77, 53, 88, 61)), ('ein Bild an der Wand', (17, 32, 26, 44))])

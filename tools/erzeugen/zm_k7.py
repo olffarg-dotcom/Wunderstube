@@ -46,7 +46,7 @@ T[5] = dict(schritte=[
   ['Ein Modell der Zeitmaschine', 'Ein Foto aus der Zukunft'], '† Sie stammen von Weena.')])
 # Tippflächen nach dem echten Bild zm07_04_das-grosse-dunkel
 tippflaechen(T[4], [
-  ('die riesige rote Sonne mit der Delle', (25, 3, 74, 21)), ('Schnee auf den fernen Hügeln', (55, 17, 78, 27)),
+  ('die riesige rote Sonne mit der Delle', (25, 3, 74, 16.9), (25, 16.9, 54.9, 21)), ('Schnee auf den fernen Hügeln', (55, 17, 78, 27)),
   ('ein Eissaum am Ufer', (56, 35, 100, 40)), ('treibende Eisblöcke', [(0, 40, 26, 48), (22, 38, 34, 41)]),
-  ('eine seichte Sandbank', [(25, 33, 60, 37), (46, 30, 60, 33), (25, 30, 39, 33)]), ('ein schwarzes rundes Ding auf der Sandbank', (39, 29.5, 45, 33.5))],
+  ('eine seichte Sandbank', [(25, 33, 55.9, 37), (46, 30, 60, 33), (25, 30, 39, 33)]), ('ein schwarzes rundes Ding auf der Sandbank', (39, 29.5, 45, 32.9))],
   [('ein Boot', (64, 40, 94, 47)), ('ein Baum', (78, 16, 96, 34.5))])

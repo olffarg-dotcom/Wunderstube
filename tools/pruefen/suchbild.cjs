@@ -1,4 +1,4 @@
-// Prüft die Tippflächen aller Suchbilder: Mitte und Ecken jeder Fläche müssen ihr Ziel finden, Störer dürfen kein Ziel finden.
+// Prüft die Tippflächen aller Suchbilder: Mitte und Ecken jeder Fläche müssen ihr Ziel finden, Störer dürfen kein Ziel finden, Flächen verschiedener Ziele dürfen sich nicht überlappen.
 // Aufruf: node tools/pruefen/suchbild.cjs [buch …]   (Standard: alle Bücher)
 const { chromium } = require('playwright');
 const path = require('path');
@@ -40,7 +40,7 @@ const suchLevel = buch => { const dir = buch === 'nautilus' ? path.join(wurzel, 
         for (const s of sd.stoerer || []) { const g = probe(s.x, s.y); if (g) aus.push(`Störer „${s.name}“ findet Ziel „${g.name}“`); }
         return aus;
       });
-      const ernst = erg.filter(t => !t.includes('Überlappung'));
+      const ernst = erg; // auch Überlappungen zählen (seit 29.12.2026 gibt es keine mehr)
       console.log(id, ernst.length ? 'PROBLEM' : 'ok', erg.length ? '\n  ' + erg.join('\n  ') : '');
       probleme += ernst.length;
     }

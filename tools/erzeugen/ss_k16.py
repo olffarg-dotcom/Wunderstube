@@ -70,5 +70,5 @@ T[10] = dict(schritte=[
   '† Ehrlich, stark – und friedlich.', stufen=('misstrauisch†', 'zögernd†', 'friedlich†'))])
 # Tippflächen nach dem echten Bild
 tippflaechen(T[7],
-  [('Die Öffnung mit dem eingekerbten Baumstamm', [(15, 7, 42, 15), (12, 15, 30, 40), (24, 40, 50, 72)]), ('Die Luftziegelmauer ohne Tür, die hohl klingt', [(58, 20, 85, 76), (85, 36, 100, 76)]), ('Die Luftlöcher unter der Decke', (55, 12, 90, 20)), ('Die gefesselten Häuptlinge', (0, 55, 46, 80)), ('Die Stelle am Boden, die hohl klingt', (35, 79, 95, 96))],
+  [('Die Öffnung mit dem eingekerbten Baumstamm', [(15, 7, 42, 15), (12, 15, 30, 40), (24, 40, 50, 54.9), (34.1, 54.9, 50, 67.9)]), ('Die Luftziegelmauer ohne Tür, die hohl klingt', [(58, 20, 85, 76), (85, 36, 100, 76)]), ('Die Luftlöcher unter der Decke', (55, 12, 90, 20)), ('Die gefesselten Häuptlinge', (0, 55, 34, 78.9), (34, 68, 46, 78.9)), ('Die Stelle am Boden, die hohl klingt', (35, 79, 95, 96))],
   [('ein Wasserkrug', (6, 82, 22, 96)), ('eine Fackel', (85, 17, 97, 36))])
