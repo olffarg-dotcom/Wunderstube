@@ -24,6 +24,7 @@ self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(k => Pro
 self.addEventListener('fetch', e => {
   const r = e.request, url = new URL(r.url);
   if (r.method !== 'GET' || url.origin !== location.origin) return; // Google-Anmeldung und Drive nie zwischenspeichern
+  if (url.pathname.startsWith('/api/')) return; // Serverfunktion (Google-Verbindung)
   if (/\/lesen\/[^/]+\.(pdf|epub)$/.test(url.pathname)) return; // Bücher zum Herunterladen landen bei den Downloads, nicht zusätzlich hier
   if (r.cache === 'reload' && /\/buecher\/[^/]+\/(bilder|hoerbuch|original)\//.test(url.pathname)) return; // js/speicher.js, auffrischen: speichert selbst
   if (r.headers.has('range')) { e.respondWith(teilabruf(r)); return; } // Audio: Spulen, auch offline aus dem Zwischenspeicher
