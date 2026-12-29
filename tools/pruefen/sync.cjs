@@ -17,7 +17,7 @@ const google = { entzogen: false, scope: SCOPE, erneuert: 0, drive: null, schrei
     if (google.entzogen || f.get('refresh_token') !== 'DAUER-123') return j(400, { error: 'invalid_grant' });
     google.erneuert++; return j(200, { access_token: 'kurz' + google.erneuert, expires_in: 3599 });
   };
-  let env = { GOOGLE_CLIENT_SECRET: 'geheim' };
+  let env = { GOOGLE_CLIENT_SECRET: ' geheim\n' }; // Leerzeichen vom Kopieren dürfen nicht stören
   const server = http.createServer(async (q, s) => {
     const u = new URL(q.url, 'http://' + q.headers.host), m = /^\/api\/google\/([a-z]+)$/.exec(u.pathname);
     if (m) {
@@ -129,7 +129,8 @@ const google = { entzogen: false, scope: SCOPE, erneuert: 0, drive: null, schrei
   pruefe('fremde Seite wird abgewiesen', (await f('erneuern', { method: 'POST', headers: { 'X-Requested-With': 'Wunderstube', Origin: 'https://boese.de' } })).status === 403);
   pruefe('falscher Vorgang wird abgewiesen', /fehler/.test((await f('rueckkehr?code=gut&state=a', { headers: { Cookie: 'ws_vorgang=b' } })).headers.get('location')));
   const probe = async () => (await f('rueckkehr?code=falsch&state=a', { headers: { Cookie: 'ws_vorgang=a' } })).headers.get('location');
-  pruefe('falscher Code → fehler', /google=fehler$/.test(await probe())); env = { GOOGLE_CLIENT_SECRET: 'verkehrt' };
+  pruefe('falscher Code → fehler', /google=fehler$/.test(await probe())); env = { GOOGLE_CLIENT_SECRET: '****abcd' };
+  pruefe('unvollständig kopiertes Geheimnis ist erkennbar', /google=schluessel-form$/.test(await probe())); env = { GOOGLE_CLIENT_SECRET: 'GOCSPX-verkehrtverkehrtverkehrt' };
   pruefe('falsches Geheimnis ist erkennbar', /google=schluessel$/.test(await probe())); env = { GOOGLE_CLIENT_SECRET: 'geheim' };
   pruefe('verändertes Cookie → neu verbinden', (await f('erneuern', { method: 'POST', headers: { 'X-Requested-With': 'Wunderstube', Origin: 'https://x.de', Cookie: 'ws_google=AAAA.BBBB' } })).status === 401);
   pruefe('keine Skriptfehler', !fehler.length, fehler.join(' | '));
