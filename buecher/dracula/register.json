@@ -66,6 +66,17 @@
   ]
  },
  {
+  "name": "Der Mitreisende",
+  "art": "person",
+  "suche": [
+   "Ein Mitreisender"
+  ],
+  "text": "Er fährt mit Jonathan in der Kutsche und flüstert eine Zeile aus einem Gedicht.",
+  "sucheOriginal": [
+   "Denn die Toten reiten"
+  ]
+ },
+ {
   "name": "Das Schloss",
   "art": "ort",
   "suche": [
@@ -192,6 +203,17 @@
   ]
  },
  {
+  "name": "Die Matrosen der Demeter",
+  "art": "person",
+  "suche": [
+   "fehlt ein Matrose"
+  ],
+  "text": "Sie haben Angst und sagen nicht, wovor. Einer nach dem anderen verschwindet.",
+  "sucheOriginal": [
+   "Mannschaft fünf Matrosen"
+  ]
+ },
+ {
   "name": "Die Krankenschwester in Budapest",
   "art": "person",
   "suche": [
@@ -299,6 +321,28 @@
   "text": "Er probiert an der Haustür einen Schlüssel nach dem anderen.",
   "sucheOriginal": [
    "Schlosser holen und"
+  ]
+ },
+ {
+  "name": "Der Polizist",
+  "art": "person",
+  "suche": [
+   "Ein Polizist kommt vorbei"
+  ],
+  "text": "Er kommt am Haus vorbei und nickt nur.",
+  "sucheOriginal": [
+   "etwas zu einem Polizisten, der eben"
+  ]
+ },
+ {
+  "name": "Der Bote",
+  "art": "person",
+  "suche": [
+   "Ein Bote bringt ein Telegramm"
+  ],
+  "text": "Er bringt ein Telegramm von Mina.",
+  "sucheOriginal": [
+   "Telegrammboten. Wie"
   ]
  },
  {

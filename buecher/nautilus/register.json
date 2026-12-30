@@ -115,6 +115,18 @@
   ]
  },
  {
+  "name": "Kat Tender",
+  "art": "person",
+  "suche": [
+   "seiner Braut Kat Tender"
+  ],
+  "text": "Neds frühere Braut. Er hat ihr einmal ein Perlenhalsband gekauft.",
+  "werk": "nautilus2",
+  "sucheOriginal": [
+   "Kat Tender – die übrigens"
+  ]
+ },
+ {
   "name": "Der Inder",
   "art": "person",
   "suche": [
@@ -148,6 +160,30 @@
   "werk": "nautilus2",
   "sucheOriginal": [
    "Nicolas, vom Cap Matapan"
+  ]
+ },
+ {
+  "name": "Admiral Château-Renaud",
+  "art": "person",
+  "suche": [
+   "Admiral Château-Renaud"
+  ],
+  "text": "Er befehligt 1702 eine französische Flotte. Nemo erzählt von ihm.",
+  "werk": "nautilus2",
+  "sucheOriginal": [
+   "Renaud, denn die Flotten"
+  ]
+ },
+ {
+  "name": "Cyrus Field",
+  "art": "person",
+  "suche": [
+   "Cyrus Field"
+  ],
+  "text": "Er setzte sein ganzes Vermögen für das Telegrafenkabel im Atlantik ein.",
+  "werk": "nautilus2",
+  "sucheOriginal": [
+   "Cyrus Field, welcher"
   ]
  },
  {

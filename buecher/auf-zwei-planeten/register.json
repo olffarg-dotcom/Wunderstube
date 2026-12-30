@@ -404,6 +404,17 @@
   ]
  },
  {
+  "name": "Der General",
+  "art": "person",
+  "suche": [
+   "meldet der General"
+  ],
+  "text": "Er meldet, dass die Außenstation erobert ist.",
+  "sucheOriginal": [
+   "Bundesfeldherrn Miller"
+  ]
+ },
+ {
   "name": "Die Insel am Nordpol",
   "art": "ort",
   "suche": [

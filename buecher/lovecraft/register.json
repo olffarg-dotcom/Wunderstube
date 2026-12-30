@@ -45,6 +45,18 @@
   "werk": "cthulhu"
  },
  {
+  "name": "Der Maler in Paris",
+  "art": "person",
+  "suche": [
+   "In Paris stellte ein Maler"
+  ],
+  "text": "Er stellte eine „Traumlandschaft“ aus.",
+  "werk": "cthulhu",
+  "sucheOriginal": [
+   "Traumlandschaft aus"
+  ]
+ },
+ {
   "name": "Inspektor Legrasse",
   "art": "person",
   "suche": [
@@ -295,6 +307,18 @@
   "werk": "farbe",
   "sucheOriginal": [
    "Die sechs Männer fuhren"
+  ]
+ },
+ {
+  "name": "Ammis Pferd Hero",
+  "art": "person",
+  "suche": [
+   "Ammis treuer Hero"
+  ],
+  "text": "Es steht vor Nahums Haus und bricht tot zusammen.",
+  "werk": "farbe",
+  "sucheOriginal": [
+   "Hero ungebunden in"
   ]
  },
  {
@@ -690,6 +714,18 @@
   "werk": "innsmouth",
   "sucheOriginal": [
    "Urgroßmutter stammten"
+  ]
+ },
+ {
+  "name": "Onkel Douglas",
+  "art": "person",
+  "suche": [
+   "ihr Sohn Douglas"
+  ],
+  "text": "Der Sohn der Großmutter. Er ist früh gestorben.",
+  "werk": "innsmouth",
+  "sucheOriginal": [
+   "Douglas, ihres ältesten"
   ]
  },
  {

@@ -121,6 +121,17 @@
   ]
  },
  {
+  "name": "Mr. Brocklehursts kleiner Sohn",
+  "art": "person",
+  "suche": [
+   "von seinem kleinen Sohn"
+  ],
+  "text": "Sein Vater erzählt, dass er sechs Psalmen auswendig kann.",
+  "sucheOriginal": [
+   "sechs Psalmen auswendig"
+  ]
+ },
+ {
   "name": "Helen Burns",
   "art": "person",
   "suche": [
@@ -293,6 +304,17 @@
   "sucheOriginal": [
    "Blanche",
    "Miß Ingram"
+  ]
+ },
+ {
+  "name": "Die Putzfrau",
+  "art": "person",
+  "suche": [
+   "flüstert eine Putzfrau"
+  ],
+  "text": "Sie spricht beim Putzen mit Leah über Grace Poole.",
+  "sucheOriginal": [
+   "kann,« sagte die Scheuerfrau"
   ]
  },
  {

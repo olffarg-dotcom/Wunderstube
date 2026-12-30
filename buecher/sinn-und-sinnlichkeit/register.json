@@ -331,6 +331,17 @@
   ]
  },
  {
+  "name": "Mrs. Palmers Baby",
+  "art": "person",
+  "suche": [
+   "packt Mrs. Palmer ihr Baby ein"
+  ],
+  "text": "Seine Mutter fährt mit ihm fort, weil Marianne krank ist.",
+  "sucheOriginal": [
+   "hatte ihr Kind und"
+  ]
+ },
+ {
   "name": "Thomas",
   "art": "person",
   "suche": [

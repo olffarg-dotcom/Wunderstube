@@ -122,6 +122,17 @@
   ]
  },
  {
+  "name": "Pews Gefährten",
+  "art": "person",
+  "suche": [
+   "Sieben oder acht Männer"
+  ],
+  "text": "Sie laufen mit dem Blinden auf den Gasthof zu.",
+  "sucheOriginal": [
+   "sieben oder acht Männer"
+  ]
+ },
+ {
   "name": "Squire Trelawney",
   "art": "person",
   "suche": [
@@ -176,6 +187,17 @@
   "text": "Er soll an Jims Stelle im Gasthof helfen.",
   "sucheOriginal": [
    "diesen Jungen sah,"
+  ]
+ },
+ {
+  "name": "Silvers Frau",
+  "art": "person",
+  "suche": [
+   "und seine Frau führt die Wirtschaft"
+  ],
+  "text": "Sie führt Silvers Gastwirtschaft, solange er fort ist.",
+  "sucheOriginal": [
+   "seiner Frau führen"
   ]
  },
  {
@@ -321,6 +343,28 @@
   "text": "Ein langer Mann mit gelben Augen. Er spricht für die Mannschaft gegen Silver.",
   "sucheOriginal": [
    "Merry! Und du, der"
+  ]
+ },
+ {
+  "name": "Der Tote unter der Fichte",
+  "art": "person",
+  "suche": [
+   "lag ein Gerippe"
+  ],
+  "text": "Ein Gerippe. Es liegt schnurgerade am Fuß einer Fichte.",
+  "sucheOriginal": [
+   "Gerippe, an welchem"
+  ]
+ },
+ {
+  "name": "Darby McGraw",
+  "art": "person",
+  "suche": [
+   "Darby McGraw"
+  ],
+  "text": "Eine Stimme ruft ihn: Er soll den Rum bringen.",
+  "sucheOriginal": [
+   "Darby Mac Graw,« winselte"
   ]
  },
  {

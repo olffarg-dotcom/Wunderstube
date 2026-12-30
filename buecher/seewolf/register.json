@@ -102,6 +102,17 @@
   ]
  },
  {
+  "name": "Humphreys Vater",
+  "art": "person",
+  "suche": [
+   "Ihr Vater! Sie stehen"
+  ],
+  "text": "Von ihm hat Humphrey sein Geld. Er lebt nicht mehr.",
+  "sucheOriginal": [
+   "Ihr Vater. Sie stehen"
+  ]
+ },
+ {
   "name": "Henderson",
   "art": "person",
   "suche": [
@@ -165,6 +176,17 @@
   "text": "Der Bruder von Wolf Larsen.",
   "sucheOriginal": [
    "ihn Tod Larsen"
+  ]
+ },
+ {
+  "name": "Wolf Larsens Eltern",
+  "art": "person",
+  "suche": [
+   "Meine Eltern waren arme Fischer"
+  ],
+  "text": "Arme Leute von der Küste Norwegens. Sie lebten vom Fischen.",
+  "sucheOriginal": [
+   "Mein Vater und meine Mutter"
   ]
  },
  {
