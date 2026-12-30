@@ -1,7 +1,8 @@
 /* Klang – Tippgeräusche und ruhige Hintergrundmusik, vollständig im Browser erzeugt (Web Audio, keine Audiodateien).
    Alle Klänge und Stücke sind Eigenentwürfe ohne Buchgrundlage †, keine Zitate bekannter Lieder. Je Buch ein Stück (BUCH_STUECK):
+   Klavier, Abendruhe, Gemütlicher Takt, Blues und Klangschalen stammen aus Florians App Wohlzeit (30.12.2026), an diese Klangwege angepasst.
    Nautilus Tiefsee, Silbersee Prärie (Western), Schatzinsel Seemannslied (Piraten), Poe Nebel (gruselig).
-   Öffentlich: Klang.tipp(), Klang.ereignis('erfolg'|'fehler'|'stern'), Klang.spiel(art, n) für Spielgeräusche, Klang.ort('start'|'geschichte'|'wunderstube', buchId?),
+   Öffentlich: Klang.tipp(), Klang.ereignis('erfolg'|'fehler'|'stern'), Klang.spiel(art, n) für Spielgeräusche, Klang.ort('start'|'geschichte'|'wunderstube'|'spiel', buchId|spielId?),
    Klang.einstellen({ ton, tonLaut, musik, musikLaut }), Klang.ducken(an), Klang.probe(ton), Klang.TOENE, Klang.STUECKE. */
 (function () {
   'use strict';
@@ -13,16 +14,23 @@
     ['aus', 'Aus', 'keine Tippgeräusche']
   ];
   const STUECKE = [
-    ['ort', 'Passend zum Ort', 'Start: Tiefsee · Wunderstube: Spieluhr · Geschichte: Lied des Buchs'],
+    ['ort', 'Passend zum Ort', 'Start: Tiefsee · Wunderstube: Spieluhr · Geschichte: Lied des Buchs · Spiele ohne Punkte: je ein Stück'],
     ['tiefsee', 'Tiefsee', 'Wellen, weite Klangflächen, ferne Glocken'],
     ['praerie', 'Prärie', 'Gitarre und Mundharmonika, wie am Lagerfeuer'],
     ['seemann', 'Seemannslied', 'Ziehharmonika und Fiedel im Wiegeschritt, Wellen'],
     ['nebel', 'Nebel', 'gruselig, aber ruhig: Wind, tiefe Töne, verstimmte Spieluhr'],
     ['spieluhr', 'Spieluhr', 'neutral, sanft, verspielt'],
+    ['klavier', 'Klavier', 'sanft und ruhig, leise perlende Akkorde'],
+    ['abend', 'Abendruhe', 'warme Klangflächen, einzelne helle Töne'],
+    ['takt', 'Gemütlicher Takt', 'entspannter Rhythmus mit weichem E-Piano'],
+    ['blues', 'Blues', 'langsamer Blues mit Bass, Orgel und Besen'],
+    ['schalen', 'Klangschalen', 'sehr still, lange nachklingend'],
     ['aus', 'Aus', 'keine Musik']
   ];
   const ORT_STUECK = { start: 'tiefsee', geschichte: 'tiefsee', wunderstube: 'spieluhr' };
   const BUCH_STUECK = { nautilus: 'tiefsee', silbersee: 'praerie', schatzinsel: 'seemann', poe: 'nebel', zeitmaschine: 'spieluhr', lovecraft: 'nebel', 'tom-sawyer': 'praerie', robinson: 'seemann', 'jane-eyre': 'spieluhr', 'stolz-und-vorurteil': 'spieluhr', blindsicht: 'nebel', 'auf-zwei-planeten': 'spieluhr', 'sherlock-holmes': 'nebel', seewolf: 'seemann', 'alice': 'spieluhr', 'sturmhoehe': 'nebel', 'hund-der-baskervilles': 'nebel', 'dracula': 'nebel', 'frankenstein': 'nebel', 'sinn-und-sinnlichkeit': 'spieluhr' };
+
+  const SPIEL_STUECK = { solitaer: 'klavier', maulwurf: 'takt', wuerfel: 'abend', schlange: 'tiefsee' }; // Spiele ohne Punkte
 
   let ctx = null, master, tonBus, musikBus, hall, duckGain;
   const e = { ton: 'holz', tonLaut: 0.6, musik: 'ort', musikLaut: 0.35 };
@@ -350,11 +358,88 @@
     }, 0.2, 1);
     return { stopp };
   }
-  const STUECK = { tiefsee, praerie, seemann, nebel, spieluhr };
+  // ---------- Stücke aus der App Wohlzeit ----------
+  // Gemeinsam: Grundton 60, vier Akkorde zu je 16 Achteln, dazu eine wandernde Melodie aus der Fünftonleiter; starke Zeiten treffen einen Akkordton.
+  const WZ = { grund: 60, akk: [[0, 4, 7, 11], [-3, 0, 4, 7], [-7, -3, 0, 4], [-5, -1, 2, 5]], leiter: [0, 2, 4, 7, 9, 12, 14, 16, 19, 21] };
+  function wohlzeit(bpm, spielen) {
+    let b = 0, mi = 5; const achtel = 30 / bpm;
+    const melodie = (akk, stark) => {
+      mi = Math.max(0, Math.min(WZ.leiter.length - 1, mi + wahl([-2, -1, -1, 1, 1, 2]))); const n = WZ.leiter[mi];
+      return WZ.grund + (stark ? akk.flatMap(k => [k, k + 12]).reduce((a, k) => (Math.abs(k - n) < Math.abs(a - n) ? k : a)) : n);
+    };
+    return { stopp: planer(t => { spielen(b, t, achtel * 2, WZ.akk[Math.floor(b / 16) % 4], melodie); b++; return t + achtel; }, 0.2, 1.2) };
+  }
+  // Ton aus Teiltönen [Vielfaches, Anteil, Dauer]
+  const klangTon = (m, t, g, teile, ziel, a = 0.005) => teile.forEach(([x, k, d]) => note({ f: mtof(m) * x, t, a, d, g: g * k, ziel }));
+  function flaeche(m, t, dauer, g, ziel, an = 1.8) {
+    for (const [typ, verst] of [['sine', -3], ['triangle', 6]]) {
+      const o = ctx.createOscillator(), v = ctx.createGain(); o.type = typ; o.frequency.value = mtof(m); o.detune.value = verst;
+      v.gain.setValueAtTime(0, t); v.gain.linearRampToValueAtTime(g, t + an); v.gain.setValueAtTime(g, Math.max(t + an + 0.05, t + dauer - 2.6)); v.gain.linearRampToValueAtTime(0, t + dauer);
+      o.connect(v); v.connect(ziel); o.start(t); o.stop(t + dauer + 0.1);
+    }
+  }
+  const E_PIANO = d => [[1, 1, d], [2, 0.35, d * 0.35], [3.01, 0.12, d * 0.12]];
+  const bass = (m, t, d, g, ziel) => note({ f: mtof(m), t, a: 0.015, d, g, typ: 'triangle', ziel });
+  const trommel = (t, g, ziel) => note({ f: 115, t, a: 0.003, d: 0.28, g, ziel, gleit: 45 });
+  const besen = (t, g, ziel) => rauschStoss({ t, d: 0.16, g, f: 1800, q: 0.8, ziel });
+  const becken = (t, g, ziel) => rauschStoss({ t, d: 0.05, g, filter: 'highpass', f: 6500, ziel });
+
+  function klavier(aus, h) {
+    const z = ausgaenge(aus, h, 2600, 1, 0.35), T = [[1, 1, 2.8], [2, 0.45, 1.6], [3, 0.18, 0.9], [4.01, 0.08, 0.6]], MUSTER = [0, 2, 1, 3, 4, 3, 2, 1];
+    return wohlzeit(56, (b, t, viertel, akk, melodie) => {
+      const s = b % 16, g = WZ.grund, lagen = [g + akk[0] - 12, g + akk[1] - 12, g + akk[2] - 12, g + akk[3] - 12, g + akk[1]], ts = t + Math.random() * 0.012;
+      if (s === 0) { klangTon(g - 24 + akk[0], t, 0.07, T, z); klangTon(g - 12 + akk[0], t + 0.02, 0.04, T, z); }
+      if (s === 8) klangTon(g - 17 + akk[0], t, 0.045, T, z);
+      klangTon(lagen[MUSTER[b % 8]], ts, 0.034, T, z);
+      if (b % 4 === 0 && Math.random() < 0.57) klangTon(melodie(akk, true), t + 0.01, 0.05, T, z);
+    });
+  }
+  function abend(aus, h) {
+    const z = ausgaenge(aus, h, 2200, 0.8, 0.5);
+    return wohlzeit(60, (b, t, viertel, akk, melodie) => {
+      if (b % 16 === 0) { const d = viertel * 8 + 2.6; akk.forEach((n, k) => flaeche(WZ.grund - 12 + n, t, d, k ? 0.017 : 0.025, z)); flaeche(WZ.grund - 24 + akk[0], t, viertel * 7, 0.03, z, 0.6); }
+      const stark = b % 4 === 0;
+      if (Math.random() < (stark ? 0.6 : 0.18)) klangTon(melodie(akk, stark), t, stark ? 0.06 : 0.042, [[1, 1, 1.5], [2, 0.25, 0.6]], z, 0.01);
+    });
+  }
+  function takt(aus, h) {
+    const z = ausgaenge(aus, h, 2400, 1, 0.25), tr = ctx.createGain(); tr.gain.value = 0.55; tr.connect(aus);
+    return wohlzeit(66, (b, t0, viertel, akk, melodie) => {
+      const s = b % 8, t = t0 + (b % 2 ? viertel * 0.09 : 0), g = WZ.grund;
+      if (s === 0) { akk.forEach(n => klangTon(g - 12 + n, t, b % 16 ? 0.035 : 0.045, E_PIANO(viertel * 3.6), z)); bass(g - 24 + akk[0], t, viertel * 1.6, 0.09, z); }
+      if (s === 5 && Math.random() < 0.5) akk.slice(1).forEach(n => klangTon(g - 12 + n, t, 0.022, E_PIANO(viertel * 0.9), z));
+      if (s === 6) bass(g - 24 + akk[0] + wahl([7, 12]), t, viertel * 0.8, 0.06, z);
+      if (s === 0 || (s === 5 && Math.random() < 0.6)) trommel(t, 0.2, tr);
+      if (s === 2 || s === 6) besen(t, 0.12, tr);
+      becken(t, s === 7 ? 0.05 : 0.03, tr);
+      if (b % 4 === 2 && Math.random() < 0.35) klangTon(melodie(akk, false), t, 0.035, E_PIANO(viertel * 1.2), z);
+    });
+  }
+  function blues(aus, h) {
+    // Zwölf Takte in A: wandernder Bass, Orgel auf 2 und 4, sparsame Einwürfe aus der Bluestonleiter
+    const z = ausgaenge(aus, h, 2200, 1, 0.3), tr = ctx.createGain(); tr.gain.value = 0.5; tr.connect(aus);
+    const mund = welle(1, 0.6, 0.4, 0.25, 0.12), STUFE = [0, 0, 0, 0, 5, 5, 0, 0, 7, 5, 0, 7], LAUF = [0, 4, 7, 9, 10, 9, 7, 4], TON = [0, 3, 5, 6, 7, 10, 12, 15]; let i = 3, still = 0;
+    return wohlzeit(70, (b, t0, viertel) => {
+      const s = b % 8, m = 57 + STUFE[Math.floor(b / 8) % 12], t = t0 + (b % 2 ? viertel / 6 : 0);
+      bass(m - 24 + LAUF[s], t, viertel * 0.5, 0.11, z);
+      if (s === 0 || s === 4) trommel(t, 0.14, tr); if (s === 2 || s === 6) { besen(t, 0.08, tr); [4, 10, 14].forEach(n => klangTon(m - 12 + n, t, 0.022, [[1, 1, viertel * 0.8], [2, 0.5, viertel * 0.7], [3, 0.25, viertel * 0.5]], z, 0.03)); }
+      becken(t, b % 2 ? 0.02 : 0.035, tr);
+      if (still > 0) still--; else if (b % 2 === 0 && Math.random() < 0.35) { i = Math.max(0, Math.min(TON.length - 1, i + wahl([-2, -1, 1, 2]))); blasen(mtof(57 + TON[i]), t, viertel * wahl([0.8, 1.6]), 0.022, z, mund); if (Math.random() < 0.25) still = 8; }
+    });
+  }
+  function schalen(aus, h) {
+    const z = ausgaenge(aus, h, 3000, 0.7, 0.5), T = [[1, 1, 9], [2.76, 0.42, 6], [5.4, 0.18, 3.8], [8.93, 0.07, 2.2]];
+    return wohlzeit(40, (b, t, viertel) => {
+      if (b % 32 === 0) { flaeche(38, t, viertel * 16 + 4, 0.02, z, 4); flaeche(45, t, viertel * 16 + 4, 0.013, z, 4); }
+      if (b % 10 === 0 || (b % 10 === 5 && Math.random() < 0.25)) { const m = wahl([50, 57, 62, 45]); klangTon(m, t, 0.045, T, z, 0.03); klangTon(m + 0.07, t, 0.027, T, z, 0.03); }
+    });
+  }
+  const STUECK = { tiefsee, praerie, seemann, nebel, spieluhr, klavier, abend, takt, blues, schalen };
 
   function sollStueck() {
     if (e.musik !== 'ort') return STUECK[e.musik] || e.musik === 'aus' ? e.musik : 'tiefsee'; // alte Wahl „salon“ → Tiefsee
     if (ort === 'geschichte' && BUCH_STUECK[ortBuch]) return BUCH_STUECK[ortBuch];
+    if (ort === 'spiel') return SPIEL_STUECK[ortBuch] || ORT_STUECK.wunderstube;
     return ORT_STUECK[ort] || 'tiefsee';
   }
   function musikPruefen() {
@@ -368,7 +453,7 @@
     }
     if (soll === 'aus' || !STUECK[soll]) return;
     // Blende für das Stück: direkter Anteil (g) und Hallanteil (gh) werden gemeinsam ein- und ausgeblendet
-    const PEGEL = { tiefsee: 0.45, praerie: 1.2, seemann: 1, nebel: 0.5, spieluhr: 1.1 }; // gemessen angeglichen (RMS ≈ 0,03–0,04 bei Standardlautstärke)
+    const PEGEL = { tiefsee: 0.45, praerie: 1.2, seemann: 1, nebel: 0.5, spieluhr: 1.1, klavier: 0.8, abend: 0.5, takt: 0.9, blues: 0.8 }; // gemessen angeglichen (RMS ≈ 0,03–0,04 bei Standardlautstärke)
     const blende = () => { const x = ctx.createGain(); x.gain.setValueAtTime(0.0001, ctx.currentTime); x.gain.setTargetAtTime(PEGEL[soll] || 1, ctx.currentTime + 0.2, 1.2); return x; };
     const g = blende(), gh = blende(); g.connect(musikBus); gh.connect(hall);
     const s = STUECK[soll](g, gh);

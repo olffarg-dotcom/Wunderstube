@@ -2,8 +2,12 @@
    Frei spielbar, verdient Perlen. Alle Spiele sind Eigenentwürfe ohne Buchgrundlage †.
    Level-Spiele haben feste, vorab erzeugte und per Löser geprüfte Level (window.WUNDERSTUBE_LEVEL[id], tools/wunderstube/).
    Je 10 Level ein Block: Level 1 führt eine Regel ein, Level 10 ist das Meisterstück (doppelte Belohnung, Siegel).
-   Anmeldung: Zeitvertreib.registrieren({ id, titel, sym, kurz, regeln, art: 'level'|'endlos', bloecke?: [Text je Block],
-   dreiSterne?: Text, sternPunkte? (endlos), starten(feld, ctx) → { stopp() } }). */
+   Anmeldung: Zeitvertreib.registrieren({ id, titel, sym, kurz, regeln, art: 'level'|'endlos'|'frei', bloecke?: [Text je Block],
+   dreiSterne?: Text, sternPunkte? (endlos), starten(feld, ctx) → { stopp() } }).
+   art 'frei' = Rubrik „Spiele ohne Punkte“ (Florian 30.12.2026, Vorbilder aus seiner App Wohlzeit): keine Perlen, keine Sterne.
+   Dafür: stand(daten) → Text auf der Kachel, ctx.merken(obj) speichert das laufende Spiel (daten.spiel; null = keins),
+   ctx.bestwert(schluessel, wert, 'min'|'max') → true bei neuem Bestwert (daten.best), ctx.schluss(titel, zeilen, knoepfe);
+   starten liefert zusätzlich neu() für ↺. Gespeichertes immer prüfen, bevor es weiterverwendet wird. */
 (function () {
   'use strict';
   const { $, sterneText } = Spiel.hilfen;
@@ -39,16 +43,28 @@
   let laufend = null;
   const anhalten = () => { vorlesenStopp(); if (laufend) { laufend.stopp && laufend.stopp(); laufend = null; } };
 
-  function sammlung() {
+  const kacheln = art => $('div', { class: 'zv-kacheln' }, spiele.filter(sp => (sp.art === 'frei') === (art === 'frei')).map(sp => {
+    const d = daten(sp.id), n = anzahl(sp);
+    const stand = sp.art === 'frei' ? sp.stand(d) : sp.art === 'level' ? `Level ${Math.min(d.level, n)} von ${n} · ${sterneSumme(d)} ★` : (d.rekord ? `Rekord ${d.rekord}` : 'Bonusspiel ohne Ende');
+    return $('button', { class: 'zv-kachel' + (sp.art === 'endlos' ? ' bonus' : sp.art === 'frei' ? ' frei' : ''), onclick: () => sp.art === 'level' ? pfad(sp) : starten(sp) },
+      symbol(sp),
+      $('span', { class: 'zv-titel', text: sp.titel }),
+      $('span', { class: 'zv-kurz', lang: en(sp) ? 'en' : null, text: (en(sp) || sp).kurz }),
+      $('span', { class: 'zv-stand', text: stand }));
+  }));
+  function sammlung(zu) { // zu === 'frei': gleich bei „Spiele ohne Punkte“ öffnen
     anhalten();
     if (window.Klang) Klang.ort('wunderstube');
-    const st = K.stand();
-    const tag = st.rpTag && st.rpTag.datum === heute() ? st.rpTag.n : 0;
+    const st = K.stand(), freie = spiele.filter(sp => sp.art === 'frei');
+    const abschnitt = freie.length ? $('section', { class: 'zv-frei' },
+      $('h2', { text: 'Spiele ohne Punkte' }),
+      $('p', { class: 'unter', text: 'Einfach so zum Spielen: ohne Perlen, ohne Sterne, ohne Ende. Dein Bestwert und ein angefangenes Spiel bleiben gespeichert.' }),
+      kacheln('frei')) : null;
     Spiel.zeige($('div', { class: 'schirm uebersicht ws-sammlung' },
       $('div', { class: 'kopfzeile' },
         $('button', { 'aria-label': 'Zur Startseite', text: '←', onclick: () => window.Menue ? Menue.start() : Spiel.uebersicht() }),
         $('span'),
-        window.Menue ? $('button', { 'aria-label': 'Einstellungen', class: 'zahnrad', text: '⚙', onclick: () => Menue.einstellungen(sammlung) }) : $('span')),
+        window.Menue ? $('button', { 'aria-label': 'Einstellungen', class: 'zahnrad', text: '⚙', onclick: () => Menue.einstellungen(() => sammlung()) }) : $('span')),
       $('h1', { text: 'Die Wunderstube' }),
       $('p', { class: 'unter', text: 'Kleine Spiele aus Märchen und Abenteuern – sie bringen Perlen' }),
       $('div', { class: 'konto' },
@@ -56,17 +72,12 @@
         null),
       tagesKachel(),
       $('button', { class: 'ws-fabelknopf', text: `Fabelbuch – ${Math.min(siegelGesamt(), fabelSeiten())} von ${fabelSeiten()} Seiten`, onclick: fabelbuch }),
-      $('div', { class: 'zv-kacheln' }, spiele.map(sp => {
-        const d = daten(sp.id), n = anzahl(sp);
-        const stand = sp.art === 'level' ? `Level ${Math.min(d.level, n)} von ${n} · ${sterneSumme(d)} ★` : (d.rekord ? `Rekord ${d.rekord}` : 'Bonusspiel ohne Ende');
-        return $('button', { class: 'zv-kachel' + (sp.art === 'endlos' ? ' bonus' : ''), onclick: () => sp.art === 'level' ? pfad(sp) : starten(sp) },
-          symbol(sp),
-          $('span', { class: 'zv-titel', text: sp.titel }),
-          $('span', { class: 'zv-kurz', lang: en(sp) ? 'en' : null, text: (en(sp) || sp).kurz }),
-          $('span', { class: 'zv-stand', text: stand }));
-      })),
+      freie.length ? $('button', { class: 'ws-fabelknopf', text: 'Spiele ohne Punkte ↓', onclick: () => abschnitt.scrollIntoView({ block: 'start' }) }) : null,
+      kacheln(),
+      abschnitt,
       $('p', { class: 'hinweis-klein', text: 'Die Spiele sind eigene Entwürfe, nicht aus den Büchern.' })
     ));
+    if (zu === 'frei' && abschnitt) abschnitt.scrollIntoView({ block: 'start' });
   }
 
   // Fabelbuch: jede Seite wird durch ein Siegel (Meisterstück) freigeschaltet
@@ -81,7 +92,7 @@
     const fab = window.WUNDERSTUBE_FABELN || [], gesamt = fabelSeiten(), offen = Math.min(siegelGesamt(), gesamt);
     const seite = $('div', { class: 'schirm uebersicht ws-fabelbuch' });
     $(seite, {},
-      $('div', { class: 'ws-kopf' }, $('button', { 'aria-label': 'Zur Wunderstube', text: '←', onclick: sammlung }), $('h1', {}, (() => { const e = $('span', { class: 'ws-h-sym' }); e.innerHTML = WS_SYMBOL.svg('buch'); return e; })(), ' Fabelbuch'), $('span')),
+      $('div', { class: 'ws-kopf' }, $('button', { 'aria-label': 'Zur Wunderstube', text: '←', onclick: () => sammlung() }), $('h1', {}, (() => { const e = $('span', { class: 'ws-h-sym' }); e.innerHTML = WS_SYMBOL.svg('buch'); return e; })(), ' Fabelbuch'), $('span')),
       $('p', { class: 'unter', text: `Jedes Siegel aus einem Meisterstück öffnet eine Seite. ${offen} von ${gesamt} Seiten offen.` }),
       $('div', { class: 'ws-seiten' }, Array.from({ length: gesamt }, (_, i) => {
         const f = fab[i], frei = i < offen;
@@ -125,7 +136,7 @@
     const seite = $('div', { class: 'schirm uebersicht ws-pfad' });
     $(seite, {},
       $('div', { class: 'ws-kopf' },
-        $('button', { 'aria-label': 'Zur Wunderstube', text: '←', onclick: sammlung }),
+        $('button', { 'aria-label': 'Zur Wunderstube', text: '←', onclick: () => sammlung() }),
         $('h1', {}, symbol(sp, 'ws-h-sym'), ' ' + sp.titel),
         $('button', { 'aria-label': 'Spielregeln', text: '?', onclick: () => regelnZeigen(sp, seite) })),
       $('p', { class: 'unter', text: `${sterneSumme(d)} von ${n * 3} Sternen${d.runden ? ` · schon ${d.runden}-mal gemeistert` : ''}` }),
@@ -207,26 +218,28 @@
     const elRueck = $('button', { 'aria-label': 'Zug zurücknehmen', text: '↶', disabled: true, hidden: true });
     const elAufgabe = $('div', { class: 'aufgabe zv-aufgabe' });
     const feld = $('div', { class: 'feld zv-feld', 'data-still': true }); // Spiele spielen ihre eigenen Geräusche (Klang.spiel)
-    const zurueck = () => level && !opt.tages ? pfad(sp) : sammlung();
+    const frei = sp.art === 'frei';
+    const zurueck = () => level && !opt.tages ? pfad(sp) : sammlung(sp.art);
     const el = $('div', { class: `schirm zv ws zv-${sp.id}` },
       $('div', { class: 'leiste' },
         $('button', { 'aria-label': level ? 'Zum Levelpfad' : 'Zur Wunderstube', text: '☰', onclick: zurueck }),
         $('span', { class: 'zv-name' }, symbol(sp, 'ws-l-sym'), level ? ` ${level}${meister ? ' ♛' : ''}` : ' ' + sp.titel),
         elAnzeige, elRueck,
-        $('button', { 'aria-label': 'Neu beginnen', text: '↺', onclick: () => starten(sp, level, opt) }),
+        $('button', { 'aria-label': 'Neu beginnen', text: '↺', onclick: () => frei ? inst.neu() : starten(sp, level, opt) }),
         $('button', { 'aria-label': 'Spielregeln', text: '?', onclick: () => regelnZeigen(sp, el) })),
       elAufgabe, feld);
     Spiel.zeige(el);
     let rueckFn = null;
     elRueck.addEventListener('click', () => { if (rueckFn && !vorbei) rueckFn(); });
 
+    let inst = null;
+    if (frei && window.Klang) Klang.ort('spiel', sp.id);
     function overlay(titel, inhalt, knoepfe) {
       const o = $('div', { class: 'overlay', role: 'dialog', 'aria-label': titel },
         $('div', { class: 'karton' }, $('h2', { text: titel }), inhalt,
           knoepfe.map(([t, f, haupt]) => $('button', { class: haupt ? 'haupt' : '', text: t, onclick: () => { o.remove(); f && f(); } }))));
       el.append(o); if (window.WsFx) WsFx.auftauchen(o.firstChild, 340); return o;
     }
-    let inst = null;
     // bezahlt: Sterne, für die es die Perlen schon gab; bonus: Perlen zusätzlich (z. B. Sterntaler in der Schatzkammer)
     function abschluss(s, zeilen, knoepfe, extra, bonus = 0, bezahlt = 0) {
       vorbei = true; inst && inst.stopp && inst.stopp();
@@ -292,7 +305,17 @@
         abschluss(s, [text || '', `${punkte} Punkte${neu ? ' – neuer Rekord!' : ` (Rekord ${d.rekord})`}`,
           s < 3 ? `Nächster Stern ab ${g[s]} Punkten.` : ''], [['Neue Runde', () => starten(sp), true], ['Zur Wunderstube', sammlung]]);
       },
-      overlay
+      overlay,
+      // Spiele ohne Punkte
+      merken(spiel) { if (spiel) d.spiel = spiel; else delete d.spiel; K.speichern(); },
+      bestwert(k, wert, art) {
+        const b = d.best = d.best && typeof d.best === 'object' ? d.best : {}, alt = b[k], neu = !Number.isFinite(alt) || (art === 'min' ? wert < alt : wert > alt);
+        if (neu) b[k] = wert; K.speichern(); return neu;
+      },
+      schluss(titel, zeilen, knoepfe) {
+        if (window.Klang) Klang.ereignis('erfolg');
+        return overlay(titel, zeilen.filter(Boolean).map(z => $('p', { text: z })), knoepfe || [['Neues Spiel', () => inst.neu(true), true], ['Zur Wunderstube', () => sammlung('frei')]]);
+      }
     };
     inst = sp.starten(feld, ctx);
     laufend = inst;

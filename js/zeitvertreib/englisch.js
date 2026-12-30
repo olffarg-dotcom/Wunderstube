@@ -84,7 +84,28 @@
       ['Drag the pieces at the bottom into the hold. They cannot be rotated.',
         'A completely full row or column is cleared. Clearing several at once, or one after another, gives bonus points.',
         'Once all three pieces are placed, you get three new ones. The round ends when none of them fits.',
-        'Stars at 300 / 900 / 2000 points.']]
+        'Stars at 300 / 900 / 2000 points.']],
+    solitaer: ['Solitaire', 'Sort the cards, with characters from the books',
+      ['Build up each of the four signs at the top: A (ace), 2, 3 … 10, B (jack), D (queen), K (king).',
+        'In the columns, cards go down in rank and alternate between red and dark. Only a king may go to an empty column.',
+        'Tap a card and it finds a place by itself, or drag it (several at once if you like). Tap the pile to turn over a card.',
+        'Every deal can be solved, but not every way leads there. ↶ takes back as many moves as you like.',
+        'You can stop at any time: the game is saved.']],
+    maulwurf: ['Moles', 'Dig up the castle garden without waking a mole',
+      ['Moles sleep under the lawn. Dig up all other squares.',
+        'A number tells you how many moles sleep on the 8 squares around it. Squares without a number open their neighbours by themselves.',
+        'Use “Fähnchen” (flag) or a long press to mark a mole. When enough flags stand around a number, tap the number to dig up the other neighbours.',
+        'The first tap is always safe. Every garden is new, and you can stop at any time.']],
+    wuerfel: ['Magic Cube', 'Six sides, six symbols, many ways',
+      ['Each side belongs to one symbol. Arrange the cube so that every side shows only one symbol.',
+        'Swipe across the cube to turn a row or column. Swipe beside it to look at it from all sides.',
+        '“Mischen” scrambles the cube, “Hilfe” shows the next move step by step.',
+        'You can stop at any time: the cube is saved.']],
+    schlange: ['Sea Serpent', 'Swim across the old sea chart and catch fish',
+      ['Swipe in the direction you want to swim, or use the arrows.',
+        'Every fish makes the serpent longer. The round ends when it bites itself.',
+        'The edge of the map is harmless: you come out on the other side.',
+        'There are four speeds, each with its own best score. The round is saved when you stop.']]
   };
   Zeitvertreib.englisch = id => {
     const t = TEXTE[id]; if (!t || !window.Menue || !Menue.nichtDeutsch()) return null;
