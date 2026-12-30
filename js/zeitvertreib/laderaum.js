@@ -1,5 +1,5 @@
-/* Zeitvertreib: Laderaum (Block-Puzzle) †. Drei Frachtstücke auf ein 8×8-Feld ziehen; volle Reihen und Spalten werden geräumt.
-   Runde endet, wenn keines der Stücke mehr passt. */
+/* Spiele ohne Punkte: Laderaum (Block-Puzzle) †. Drei Frachtstücke auf ein 8×8-Feld ziehen; volle Reihen und Spalten werden geräumt.
+   Runde endet, wenn keines der Stücke mehr passt. Bis 30.12.2026 Bonusspiel mit Perlen (daten.rekord stammt noch daher). */
 (function () {
   'use strict';
   const N = 8;
@@ -15,28 +15,39 @@
   const HOLZ = ['#8a5a32', '#6f7d4a', '#7a3f3a', '#4d6a80', '#a07b3a', '#5b4a6e']; // † Kistenfarben
 
   Zeitvertreib.registrieren({
-    id: 'laderaum', titel: 'Laderaum', sym: '📦', art: 'endlos', sternPunkte: [300, 900, 2000],
+    id: 'laderaum', titel: 'Laderaum', sym: '📦', art: 'frei',
     kurz: 'Frachtstücke stauen – volle Reihen werden geräumt',
     regeln: 'Zieh die Frachtstücke unten in den Laderaum. Drehen geht nicht.\n' +
       'Ist eine Reihe oder Spalte ganz voll, wird sie geräumt. Mehrere auf einmal und Räumungen hintereinander geben Zusatzpunkte.\n' +
       'Sind alle drei Stücke gesetzt, kommen drei neue. Die Runde endet, wenn keines mehr passt.\n' +
-      'Sterne ab 300 / 900 / 2000 Punkten.',
+      'Du kannst jederzeit aufhören: Der Laderaum bleibt, wie er ist.',
+    stand(d) { return [d.spiel ? 'angefangen' : '', d.rekord ? `Rekord ${d.rekord}` : ''].filter(Boolean).join(' · ') || 'noch kein Rekord'; },
     starten(feld, ctx) {
-      const { $ } = ctx, rnd = ctx.zufall;
+      const { $ } = ctx, rnd = ctx.zufall, d = ctx.daten;
       const g = Array.from({ length: N * N }, () => null);
       let punkte = 0, serie = 0, vorbei = false, hand = [];
       const raum = $('div', { class: 'lr-raum', style: `grid-template-columns:repeat(${N},1fr)` });
       const ablage = $('div', { class: 'lr-hand' });
       feld.append(raum, ablage);
-      ctx.aufgabe('Frachtstücke in den Laderaum ziehen.');
 
       function neueHand() {
         hand = [0, 1, 2].map(() => ({ form: FORMEN[Math.floor(rnd() * FORMEN.length)], farbe: HOLZ[Math.floor(rnd() * HOLZ.length)] }));
       }
+      // Gespeichert: { g '0…6' je Feld (0 leer, sonst Farbe + 1), h [[Form, Farbe]|0 ×3], p Punkte, s Serie }
+      const sichern = () => { ctx.merken(vorbei || (!punkte && !g.some(Boolean)) ? null : { g: g.map(c => (c ? HOLZ.indexOf(c) + 1 : 0)).join(''), h: hand.map(h => (h ? [FORMEN.indexOf(h.form), HOLZ.indexOf(h.farbe)] : 0)), p: punkte, s: serie }); };
+      function laden(sp) {
+        if (!sp || typeof sp.g !== 'string' || !/^[0-6]{64}$/.test(sp.g) || !Array.isArray(sp.h) || sp.h.length !== 3 || !sp.h.some(Boolean) || !sp.h.every(h => h === 0 || (Array.isArray(h) && FORMEN[h[0]] && HOLZ[h[1]]))) return false;
+        [...sp.g].forEach((c, i) => { g[i] = +c ? HOLZ[c - 1] : null; }); hand = sp.h.map(h => (h ? { form: FORMEN[h[0]], farbe: HOLZ[h[1]] } : null));
+        punkte = Math.max(0, sp.p | 0); serie = Math.max(0, sp.s | 0); return true;
+      }
+      function neu(sofort) {
+        const los = () => { g.fill(null); punkte = serie = 0; vorbei = laeuft = false; lauf++; neueHand(); sichern(); zeichnen(); };
+        if (sofort || vorbei || !punkte) los(); else ctx.overlay('Neue Runde?', [$('p', { text: 'Die angefangene Runde ist dann weg.' })], [['Neue Runde', los, true], ['Abbrechen', null]]);
+      }
       const passt = (form, ox, oy) => form.every(([x, y]) => { const a = ox + x, b = oy + y; return a >= 0 && b >= 0 && a < N && b < N && !g[b * N + a]; });
       const irgendwo = form => { for (let y = 0; y < N; y++) for (let x = 0; x < N; x++) if (passt(form, x, y)) return true; return false; };
 
-      let laeuft = false;
+      let laeuft = false, lauf = 0, an = true;
       function setzen(i, ox, oy) {
         const st = hand[i]; if (laeuft || !st || !passt(st.form, ox, oy)) return false;
         for (const [x, y] of st.form) g[(oy + y) * N + ox + x] = st.farbe;
@@ -57,7 +68,8 @@
           const zellen = new Set();
           for (const y of reihen) for (let x = 0; x < N; x++) zellen.add(y * N + x);
           for (const x of spalten) for (let y = 0; y < N; y++) zellen.add(y * N + x);
-          laeuft = true;
+          { const vor = g.slice(); for (const q of zellen) g[q] = null; sichern(); vor.forEach((c, q) => { g[q] = c; }); }
+          laeuft = true; const meins = lauf;
           (async () => {
             await WsFx.warte(140);
             WsFx.ton('reihe', n + serie - 1);
@@ -69,6 +81,7 @@
               setTimeout(() => WsFx.funkenAn(el, '#e3b740', 2, 22), WsFx.ruhig ? 0 : d + 120); });
             WsFx.text(els[Math.floor(els.length / 2)], `+${plus}${serie > 1 ? ` · Serie ${serie}` : ''}`, '#f3e2a9');
             await WsFx.warte(380 + N * 35);
+            if (meins !== lauf || !an) return;
             for (const q of zellen) g[q] = null;
             laeuft = false;
             zeichnen(); pruefe();
@@ -76,8 +89,10 @@
         } else { serie = 0; pruefe(); }
         return true;
       }
-      function pruefe() {
-        if (!hand.some(h => h && irgendwo(h.form))) { vorbei = true; setTimeout(() => ctx.runde(punkte, 'Kein Frachtstück passt mehr.'), 500); }
+      function pruefe() { // nach jedem Zug: sichern oder Runde beenden
+        if (hand.some(h => h && irgendwo(h.form))) return sichern();
+        vorbei = true; const neuBest = punkte > (d.rekord || 0), meins = lauf; if (neuBest) d.rekord = punkte; sichern();
+        setTimeout(() => { if (an && meins === lauf) ctx.schluss('Der Laderaum ist voll', ['Kein Frachtstück passt mehr.', `${punkte} Punkte${neuBest ? ' – neuer Rekord!' : ` (Rekord ${d.rekord})`}`], [['Neue Runde', () => neu(true), true], ['Zur Wunderstube', () => Zeitvertreib.sammlung('frei')]]); }, 500);
       }
 
       function stueckEl(st, gr) {
@@ -87,7 +102,7 @@
         return el;
       }
       function zeichnen() {
-        ctx.anzeige(`${punkte} Punkte`);
+        ctx.anzeige(`${punkte} Punkte`); ctx.aufgabe('Frachtstücke in den Laderaum ziehen.' + (d.rekord ? ` Rekord ${d.rekord}` : ''));
         raum.replaceChildren(...g.map(c => $('div', { class: 'lr-zelle' + (c ? ' voll' : ''), style: c ? `background:${c}` : '' })));
         ablage.replaceChildren(...hand.map((st, i) => {
           const fach = $('div', { class: 'lr-fach' });
@@ -126,8 +141,9 @@
           el.style.opacity = '.3'; bewegen(e);
         });
       }
-      neueHand(); zeichnen();
-      return { stopp() { vorbei = true; }, _setzen: setzen, _hand: () => hand };
+      if (!laden(d.spiel)) { g.fill(null); neueHand(); }
+      zeichnen(); pruefe();
+      return { neu, stopp() { an = false; }, _setzen: setzen, _hand: () => hand, _test: { g, neu, get punkte() { return punkte; }, irgendwo, passt } };
     }
   });
 })();

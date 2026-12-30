@@ -1,16 +1,10 @@
-/* Wunderstube, Spiele ohne Punkte: Maulwürfe im Schlossgarten †. Suchen nach dem Prinzip von Minesweeper, nach der Igel-Suche aus Florians App Wohlzeit.
-   Anders als der Drachenhort (200 feste Level, bringt Perlen): immer neue Gärten in drei Größen, Bestzeiten.
-   Jeder Garten entsteht beim ersten Tippen und wird per Löser geprüft (ohne Raten lösbar). */
+/* Wunderstube, Spiele ohne Punkte: Drachenhort ohne Ende †. Dasselbe Spiel wie der Drachenhort (drachen.js, 200 feste Level mit Perlen),
+   aber immer neue Horte in drei Größen, mit Uhr und Bestzeiten (Florian 30.12.2026: aus „Maulwürfe“ und Drachenhort wird ein Spiel).
+   Jeder Hort entsteht beim ersten Tippen und wird per Löser geprüft (ohne Raten lösbar). Zeichen kommen aus drachen.js. */
 (function () {
   'use strict';
-  const GROESSEN = [['Beet', 8, 10, 10], ['Garten', 10, 15, 24], ['Park', 13, 20, 45]]; // Name, Breite, Höhe, Maulwürfe
-  const T = 'stroke="#2a2118" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"';
-  const MAULWURF = wach => `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 21c1-4 5-5 10-5s9 1 10 5Z" fill="#7a5634" ${T}/><path d="M6 18c-1-7 1-13 6-13s7 6 6 13Z" fill="#4c443f" ${T}/><ellipse cx="12" cy="12.5" rx="3" ry="2.3" fill="#e8a0a0" ${T}/>` +
-    (wach ? '<circle cx="9" cy="8.8" r="1.5" fill="#f3e2a9"/><circle cx="15" cy="8.8" r="1.5" fill="#f3e2a9"/><circle cx="9" cy="8.8" r=".6" fill="#2a2118"/><circle cx="15" cy="8.8" r=".6" fill="#2a2118"/>' : '<path d="M7.8 9q1.2 1 2.4 0M13.8 9q1.2 1 2.4 0" fill="none" stroke="#f3e2a9" stroke-width="1.2" stroke-linecap="round"/>') +
-    `<path d="M5 18.5q2-2.5 4 0M15 18.5q2-2.5 4 0" fill="#e8a0a0" ${T}/></svg>`;
-  const FAHNE = `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 21V4" fill="none" stroke="#2a2118" stroke-width="2.4" stroke-linecap="round"/><path d="M8 4l11 4-11 5Z" fill="#b8443a" ${T}/><path d="M4 21h8" ${T}/></svg>`;
-  const LUPE = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M15 15l6 6" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>';
-  const FARBEN = ['', '#2f5d8a', '#3f7a2e', '#b8443a', '#7a3f7d', '#8a5a32', '#2a7f7c', '#2a2118', '#6f665a'];
+  const GROESSEN = [['Nest', 8, 10, 10], ['Hort', 10, 15, 24], ['Drachenberg', 13, 20, 45]]; // Name, Breite, Höhe, Drachen
+  const { DRACHE, SCHILD, LUPE, FARBEN } = window.DRACHEN_ZEICHEN;
   const uhr = s => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
 
   function nachbarn(w, h) {
@@ -44,7 +38,7 @@
       return false;
     }
   }
-  // Garten mit freiem Startfeld; sucht bis zu ms Millisekunden nach einem, der ohne Raten geht
+  // Hort mit freiem Startfeld; sucht bis zu ms Millisekunden nach einem, der ohne Raten geht
   function anlegen(w, h, n, start, ms = 1500) {
     const NB = nachbarn(w, h), frei = new Set([start, ...NB[start]]), t0 = Date.now(); let m, sicher = false;
     do {
@@ -57,21 +51,21 @@
   }
 
   Zeitvertreib.registrieren({
-    id: 'maulwurf', titel: 'Maulwürfe', sym: '⛏', art: 'frei',
-    kurz: 'Den Schlossgarten umgraben, ohne einen Maulwurf zu wecken',
-    regeln: 'Unter dem Rasen schlafen Maulwürfe. Grab alle anderen Felder um.\n' +
-      'Eine Zahl sagt, wie viele Maulwürfe auf den 8 Feldern rundherum schlafen. Felder ohne Zahl öffnen ihre Nachbarn von selbst.\n' +
-      'Mit „Fähnchen“ (oder langem Drücken) markierst du ein Feld, unter dem sicher ein Maulwurf schläft. Tippst du auf eine Zahl, um die genug Fähnchen stehen, werden die übrigen Nachbarn umgegraben.\n' +
-      'Der erste Tipp ist immer sicher. Es gibt drei Größen, und jeder Garten ist neu.\n' +
-      'Du kannst jederzeit aufhören: Der Garten bleibt so liegen, die Uhr hält an.',
+    id: 'drachenfrei', titel: 'Drachenhort ohne Ende', sym: '🐉', art: 'frei',
+    kurz: 'Immer neue Horte in drei Größen, mit Bestzeiten',
+    regeln: 'Unter dem Nebel schlafen Drachen. Deck alle anderen Felder auf.\n' +
+      'Eine Zahl sagt, wie viele Drachen auf den 8 Feldern rundherum schlafen. Felder ohne Zahl öffnen ihre Nachbarn von selbst.\n' +
+      'Mit „Schild“ (oder langem Drücken) markierst du ein Feld, unter dem sicher ein Drache schläft. Tippst du auf eine Zahl, um die genug Schilde stehen, öffnen sich die übrigen Nachbarn.\n' +
+      'Der erste Tipp ist immer sicher. Es gibt drei Größen, und jeder Hort ist neu.\n' +
+      'Du kannst jederzeit aufhören: Der Hort bleibt so liegen, die Uhr hält an.',
     stand(d) {
       const b = d.best || {}, i = [2, 1, 0].find(i => b['g' + i] != null);
-      return [d.spiel && d.spiel.m ? 'angefangen' : '', i != null ? `${GROESSEN[i][0]} ${uhr(b['g' + i])}` : ''].filter(Boolean).join(' · ') || 'neuer Garten';
+      return [d.spiel && d.spiel.m ? 'angefangen' : '', i != null ? `${GROESSEN[i][0]} ${uhr(b['g' + i])}` : ''].filter(Boolean).join(' · ') || 'neuer Hort';
     },
     starten(feld, ctx) {
       const { $ } = ctx, d = ctx.daten;
-      let G, NB, zahl, W, H, zellen = [], fahneModus = false, sperre = false;
-      // Gespeichert: { g Größe, m '0101…' Maulwürfe ('' = noch keiner Tipp), o '012…' (0 Rasen, 1 offen, 2 Fähnchen), t Sekunden, s ohne Raten, w geweckte }
+      let G, NB, zahl, W, H, zellen = [], schildModus = false, sperre = false;
+      // Gespeichert: { g Größe, m '0101…' Drachen ('' = noch keiner Tipp), o '012…' (0 Nebel, 1 offen, 2 Schild), t Sekunden, s ohne Raten, w geweckte }
       const leer = g => ({ g, m: '', o: '0'.repeat(GROESSEN[g][1] * GROESSEN[g][2]), t: 0, s: true, w: 0 });
       const gueltig = s => { if (!s || !GROESSEN[s.g]) return false; const [, w, h, n] = GROESSEN[s.g], L = w * h; return typeof s.o === 'string' && s.o.length === L && /^[012]+$/.test(s.o) && typeof s.m === 'string' && (s.m === '' ? !/1/.test(s.o) : s.m.length === L && /^[01]+$/.test(s.m) && s.m.split('1').length - 1 === n && ![...s.m].some((v, i) => v === '1' && s.o[i] === '1')) && Number.isFinite(s.t) && s.t >= 0; };
       const laden = s => { G = { g: s.g, m: [...s.m].map(Number), o: [...s.o].map(Number), t: Math.floor(s.t), s: s.s !== false, w: s.w || 0, ende: false }; [, W, H] = GROESSEN[G.g]; NB = nachbarn(W, H); zahlen(); };
@@ -80,25 +74,25 @@
       const n = () => GROESSEN[G.g][3];
 
       const wahl = $('div', { class: 'fr-wahl', role: 'group', 'aria-label': 'Größe' }, GROESSEN.map(([name], i) => $('button', { text: name, onclick: () => { if (i !== G.g) neu(false, i); } })));
-      const beet = $('div', { class: 'mw-beet' }), rahmen = $('div', { class: 'mw-rahmen' }, beet);
-      const knFahne = $('button', { class: 'mw-modus', 'aria-pressed': 'false', onclick: () => { fahneModus = !fahneModus; knFahne.setAttribute('aria-pressed', String(fahneModus)); if (window.Klang) Klang.tipp(); } });
-      knFahne.innerHTML = FAHNE + ' Fähnchen';
-      const knLupe = $('button', { class: 'mw-modus', 'aria-pressed': String(!!d.lupe), onclick: () => { d.lupe = !d.lupe; knLupe.setAttribute('aria-pressed', String(d.lupe)); groesse(); sichern(); if (window.Klang) Klang.tipp(); } });
+      const hort = $('div', { class: 'df-hort' }), rahmen = $('div', { class: 'df-rahmen' }, hort);
+      const knSchild = $('button', { class: 'df-modus', 'aria-pressed': 'false', onclick: () => { schildModus = !schildModus; knSchild.setAttribute('aria-pressed', String(schildModus)); if (window.Klang) Klang.tipp(); } });
+      knSchild.innerHTML = SCHILD + ' Schild';
+      const knLupe = $('button', { class: 'df-modus', 'aria-pressed': String(!!d.lupe), onclick: () => { d.lupe = !d.lupe; knLupe.setAttribute('aria-pressed', String(d.lupe)); groesse(); sichern(); if (window.Klang) Klang.tipp(); } });
       knLupe.innerHTML = LUPE + ' Lupe';
-      feld.append(wahl, rahmen, $('div', { class: 'fr-knoepfe' }, knFahne, knLupe));
+      feld.append(wahl, rahmen, $('div', { class: 'fr-knoepfe' }, knSchild, knLupe));
 
       function neu(sofort, g = G.g) {
         const los = () => { d.g = g; sperre = false; laden(leer(g)); sichern(); aufbauen(); };
-        if (sofort || G.ende || !G.m.length) los(); else ctx.overlay('Neuer Garten?', [$('p', { text: 'Der angefangene Garten ist dann weg.' })], [['Neuer Garten', los, true], ['Abbrechen', null]]);
+        if (sofort || G.ende || !G.m.length) los(); else ctx.overlay('Neuer Hort?', [$('p', { text: 'Der angefangene Hort ist dann weg.' })], [['Neuer Hort', los, true], ['Abbrechen', null]]);
       }
       function groesse() {
         const b = rahmen.clientWidth - 8, h = rahmen.clientHeight - 8, passt = Math.floor(Math.min(b / W, h / H)), z = d.lupe ? Math.max(38, Math.round(passt * 1.5)) : Math.max(21, Math.min(46, passt));
-        beet.style.setProperty('--z', z + 'px'); beet.style.gridTemplateColumns = `repeat(${W},${z}px)`;
+        hort.style.setProperty('--z', z + 'px'); hort.style.gridTemplateColumns = `repeat(${W},${z}px)`;
       }
       function aufbauen() {
         [...wahl.children].forEach((k, i) => k.setAttribute('aria-pressed', String(i === G.g)));
         zellen = Array.from({ length: W * H }, (_, p) => {
-          const z = $('button', { class: 'mw-feld' }); let halte = null, lang = false, x0, y0;
+          const z = $('button', { class: 'df-feld' }); let halte = null, lang = false, x0, y0;
           const weg = () => { clearTimeout(halte); };
           z.addEventListener('pointerdown', e => { lang = false; x0 = e.clientX; y0 = e.clientY; weg(); halte = setTimeout(() => { lang = true; markieren(p); if (navigator.vibrate) try { navigator.vibrate(12); } catch (_) { /* nicht erlaubt */ } }, 400); });
           z.addEventListener('pointermove', e => { if (Math.hypot(e.clientX - x0, e.clientY - y0) > 10) weg(); });
@@ -107,24 +101,24 @@
           z.addEventListener('contextmenu', e => { e.preventDefault(); if (e.pointerType === 'mouse' || !e.pointerType) if (!lang) markieren(p); });
           return z;
         });
-        beet.replaceChildren(...zellen); groesse(); zeichnen();
+        hort.replaceChildren(...zellen); groesse(); zeichnen();
       }
       function kopf() {
         ctx.anzeige(`⏱ ${uhr(G.t)}`);
         const b = d.best && d.best['g' + G.g];
-        ctx.aufgabe(`Noch ${n() - G.o.filter(v => v === 2).length} Maulwürfe${b != null ? ` · Bestzeit ${uhr(b)}` : ''}`);
+        ctx.aufgabe(`Noch ${n() - G.o.filter(v => v === 2).length} Drachen${b != null ? ` · Bestzeit ${uhr(b)}` : ''}`);
       }
       function zeichnen() {
         kopf();
         zellen.forEach((z, p) => {
           const o = G.o[p], hell = (p % W + Math.floor(p / W)) % 2 ? ' hell' : '';
           const art = o + (o === 1 ? ':' + zahl[p] : '') + hell; if (z._art === art) return; z._art = art;
-          z.className = 'mw-feld' + (o === 1 ? ' offen' : '') + hell;
-          if (o === 1) { z.textContent = zahl[p] || ''; z.style.color = FARBEN[zahl[p]]; z.setAttribute('aria-label', zahl[p] ? `${zahl[p]} Maulwürfe nebenan` : 'leer'); }
-          else { z.innerHTML = o === 2 ? FAHNE : ''; z.setAttribute('aria-label', o === 2 ? 'Fähnchen' : 'Rasen'); }
+          z.className = 'df-feld' + (o === 1 ? ' offen' : '') + hell;
+          if (o === 1) { z.textContent = zahl[p] || ''; z.style.color = FARBEN[zahl[p]]; z.setAttribute('aria-label', zahl[p] ? `${zahl[p]} Drachen nebenan` : 'leer'); }
+          else { z.innerHTML = o === 2 ? SCHILD : ''; z.setAttribute('aria-label', o === 2 ? 'markiert' : 'Nebel'); }
         });
       }
-      function graben(start) { // deckt auf und lässt es in Wellen erscheinen
+      function aufdecken(start) { // deckt auf und lässt es in Wellen erscheinen
         const neue = [], q = [[start, 0]];
         while (q.length) { const [a, w] = q.shift(); if (G.o[a]) continue; G.o[a] = 1; neue.push([a, w]); if (!zahl[a]) for (const b of NB[a]) if (!G.o[b]) q.push([b, w + 1]); }
         return neue;
@@ -140,34 +134,34 @@
       }
       function tippen(p) {
         if (G.ende || sperre) return;
-        if (G.o[p] === 1) { // Zahl antippen: übrige Nachbarn umgraben, wenn genug Fähnchen stehen
+        if (G.o[p] === 1) { // Zahl antippen: übrige Nachbarn öffnen, wenn genug Schilde stehen
           const ns = NB[p]; if (!zahl[p] || ns.filter(q => G.o[q] === 2).length !== zahl[p]) return;
           const rest = ns.filter(q => !G.o[q]), falsch = rest.find(q => G.m[q]); if (falsch != null) return wecken(falsch);
-          zeigen(rest.flatMap(graben)); return pruefen();
+          zeigen(rest.flatMap(aufdecken)); return pruefen();
         }
-        if (fahneModus) return markieren(p);
+        if (schildModus) return markieren(p);
         if (G.o[p] === 2) return;
-        if (!G.m.length) { const r = anlegen(W, H, n(), p); G.m = r.m; G.s = r.sicher; zahlen(); if (!r.sicher) ctx.meldung('In diesem Garten musst du vielleicht einmal raten.', 2600); }
+        if (!G.m.length) { const r = anlegen(W, H, n(), p); G.m = r.m; G.s = r.sicher; zahlen(); if (!r.sicher) ctx.meldung('In diesem Hort musst du vielleicht einmal raten.', 2600); }
         if (G.m[p]) return wecken(p);
-        zeigen(graben(p)); pruefen();
+        zeigen(aufdecken(p)); pruefen();
       }
       function wecken(p) {
-        sperre = true; WsFx.ton('nein'); const z = zellen[p]; z._art = 'wach'; z.className = 'mw-feld offen wach'; z.innerHTML = MAULWURF(true); WsFx.auftauchen(z.firstChild, 320); WsFx.wackeln(beet);
+        sperre = true; WsFx.ton('nein'); const z = zellen[p]; z._art = 'wach'; z.className = 'df-feld offen wach'; z.innerHTML = DRACHE(true); WsFx.auftauchen(z.firstChild, 320); WsFx.wackeln(hort);
         const g = G;
         setTimeout(() => {
           if (!feld.isConnected || g !== G) return;
           const weiter = () => { sperre = false; G.o[p] = 2; G.w++; zeichnen(); sichern(); };
-          ctx.overlay('Ein Maulwurf ist aufgewacht', [$('p', { text: 'Er gähnt und dreht sich gleich wieder um. Du kannst weitergraben (dann zählt die Bestzeit nicht) oder einen neuen Garten beginnen.' })],
-            [['Weitergraben', weiter, true], ['Neuer Garten', () => { sperre = false; neu(true); }]]);
+          ctx.overlay('Ein Drache ist erwacht', [$('p', { text: 'Er gähnt und dreht sich gleich wieder um. Du kannst weitersuchen (dann zählt die Bestzeit nicht) oder einen neuen Hort beginnen.' })],
+            [['Weitersuchen', weiter, true], ['Neuer Hort', () => { sperre = false; neu(true); }]]);
         }, WsFx.ruhig ? 200 : 700);
       }
       function pruefen() {
         if (G.o.filter(v => v === 1).length !== W * H - n()) { sichern(); return; }
         G.ende = true; WsFx.ton('fertig');
-        G.m.forEach((v, p) => { if (v) { const z = zellen[p]; z._art = 'schlaf'; z.className = 'mw-feld offen'; z.innerHTML = MAULWURF(false); WsFx.auftauchen(z.firstChild, 300, 100 + (p % W) * 30); } });
+        G.m.forEach((v, p) => { if (v) { const z = zellen[p]; z._art = 'schlaf'; z.className = 'df-feld offen'; z.innerHTML = DRACHE(false); WsFx.auftauchen(z.firstChild, 300, 100 + (p % W) * 30); } });
         const ohne = !G.w, neuBest = ohne && ctx.bestwert('g' + G.g, G.t, 'min'); ctx.merken(null); kopf();
         const b = d.best && d.best['g' + G.g], g = G;
-        setTimeout(() => { if (feld.isConnected && g === G) ctx.schluss('Der Garten ist umgegraben!', [`${GROESSEN[G.g][0]} in ${uhr(G.t)}${neuBest ? ' – neue Bestzeit!' : b != null ? ` (Bestzeit ${uhr(b)})` : ''}`, ohne ? 'Alle Maulwürfe schlafen weiter.' : 'Bestzeiten zählen nur, wenn kein Maulwurf aufwacht.']); }, WsFx.ruhig ? 300 : 1300);
+        setTimeout(() => { if (feld.isConnected && g === G) ctx.schluss('Der ganze Hort liegt offen!', [`${GROESSEN[G.g][0]} in ${uhr(G.t)}${neuBest ? ' – neue Bestzeit!' : b != null ? ` (Bestzeit ${uhr(b)})` : ''}`, ohne ? 'Alle Drachen schlafen weiter.' : 'Bestzeiten zählen nur, wenn kein Drache erwacht.']); }, WsFx.ruhig ? 300 : 1300);
       }
       const takt = setInterval(() => { // Uhr steht bei offenem Fenster und wenn die App im Hintergrund ist
         if (!G.m.length || G.ende || sperre || document.hidden || document.querySelector('.overlay')) return;

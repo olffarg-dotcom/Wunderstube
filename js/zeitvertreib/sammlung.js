@@ -2,8 +2,8 @@
    Frei spielbar, verdient Perlen. Alle Spiele sind Eigenentwürfe ohne Buchgrundlage †.
    Level-Spiele haben feste, vorab erzeugte und per Löser geprüfte Level (window.WUNDERSTUBE_LEVEL[id], tools/wunderstube/).
    Je 10 Level ein Block: Level 1 führt eine Regel ein, Level 10 ist das Meisterstück (doppelte Belohnung, Siegel).
-   Anmeldung: Zeitvertreib.registrieren({ id, titel, sym, kurz, regeln, art: 'level'|'endlos'|'frei', bloecke?: [Text je Block],
-   dreiSterne?: Text, sternPunkte? (endlos), starten(feld, ctx) → { stopp() } }).
+   Anmeldung: Zeitvertreib.registrieren({ id, titel, sym, kurz, regeln, art: 'level'|'frei', bloecke?: [Text je Block],
+   dreiSterne?: Text, neben?: id eines Spiels ohne Punkte (Knopf auf dem Levelpfad), starten(feld, ctx) → { stopp() } }).
    art 'frei' = Rubrik „Spiele ohne Punkte“ (Florian 30.12.2026, Vorbilder aus seiner App Wohlzeit): keine Perlen, keine Sterne.
    Dafür: stand(daten) → Text auf der Kachel, ctx.merken(obj) speichert das laufende Spiel (daten.spiel; null = keins),
    ctx.bestwert(schluessel, wert, 'min'|'max') → true bei neuem Bestwert (daten.best), ctx.schluss(titel, zeilen, knoepfe);
@@ -27,8 +27,10 @@
   // Spielstand-Fassung je Spiel: Wird ein Spiel grundlegend neu (Schatzkammer 21.12.2026: Kacheln → Mahjong),
   // beginnt sein Levelpfad einmalig neu. Verdiente Perlen bleiben.
   const STAND_FASSUNG = { schatzkammer: 2 };
+  const UMZUG = { drachenfrei: 'maulwurf' }; // neue Id: alte Id (Bestzeiten und angefangenes Spiel gehen mit)
   const daten = id => {
     const st = K.stand(); st.zv = st.zv || {};
+    const alt = UMZUG[id]; if (alt && st.zv[alt]) { if (!st.zv[id]) st.zv[id] = st.zv[alt]; delete st.zv[alt]; }
     const f = STAND_FASSUNG[id] || 1, d = st.zv[id];
     if (!d || (d.v || 1) < f) { st.zv[id] = { level: 1, rekord: 0, sterne: {}, v: f }; if (d) K.speichern(); }
     return st.zv[id];
@@ -45,8 +47,8 @@
 
   const kacheln = art => $('div', { class: 'zv-kacheln' }, spiele.filter(sp => (sp.art === 'frei') === (art === 'frei')).map(sp => {
     const d = daten(sp.id), n = anzahl(sp);
-    const stand = sp.art === 'frei' ? sp.stand(d) : sp.art === 'level' ? `Level ${Math.min(d.level, n)} von ${n} · ${sterneSumme(d)} ★` : (d.rekord ? `Rekord ${d.rekord}` : 'Bonusspiel ohne Ende');
-    return $('button', { class: 'zv-kachel' + (sp.art === 'endlos' ? ' bonus' : sp.art === 'frei' ? ' frei' : ''), onclick: () => sp.art === 'level' ? pfad(sp) : starten(sp) },
+    const stand = sp.art === 'frei' ? sp.stand(d) : `Level ${Math.min(d.level, n)} von ${n} · ${sterneSumme(d)} ★`;
+    return $('button', { class: 'zv-kachel' + (sp.art === 'frei' ? ' frei' : ''), onclick: () => sp.art === 'level' ? pfad(sp) : starten(sp) },
       symbol(sp),
       $('span', { class: 'zv-titel', text: sp.titel }),
       $('span', { class: 'zv-kurz', lang: en(sp) ? 'en' : null, text: (en(sp) || sp).kurz }),
@@ -140,6 +142,7 @@
         $('h1', {}, symbol(sp, 'ws-h-sym'), ' ' + sp.titel),
         $('button', { 'aria-label': 'Spielregeln', text: '?', onclick: () => regelnZeigen(sp, seite) })),
       $('p', { class: 'unter', text: `${sterneSumme(d)} von ${n * 3} Sternen${d.runden ? ` · schon ${d.runden}-mal gemeistert` : ''}` }),
+      sp.neben ? $('button', { class: 'ws-fabelknopf', text: `${spiele.find(s => s.id === sp.neben).titel} (ohne Punkte)`, onclick: () => starten(spiele.find(s => s.id === sp.neben)) }) : null,
       gemeistert(sp)
         ? $('div', { class: 'ws-block ws-neustart' }, $('p', { text: `Alle ${n} Level mit 3 Sternen! Du kannst das Spiel zurücksetzen und die Perlen noch einmal verdienen.` }),
           $('button', { class: 'haupt', text: '↺ Zurücksetzen', onclick: () => zuruecksetzen(sp, seite) }))
@@ -225,7 +228,7 @@
         $('button', { 'aria-label': level ? 'Zum Levelpfad' : 'Zur Wunderstube', text: '☰', onclick: zurueck }),
         $('span', { class: 'zv-name' }, symbol(sp, 'ws-l-sym'), level ? ` ${level}${meister ? ' ♛' : ''}` : ' ' + sp.titel),
         elAnzeige, elRueck,
-        $('button', { 'aria-label': 'Neu beginnen', text: '↺', onclick: () => frei ? inst.neu() : starten(sp, level, opt) }),
+        $('button', { 'aria-label': 'Neu beginnen', text: '↺', onclick: () => frei ? inst.neu() : starten(sp, level, { ...opt, frisch: true }) }),
         $('button', { 'aria-label': 'Spielregeln', text: '?', onclick: () => regelnZeigen(sp, el) })),
       elAufgabe, feld);
     Spiel.zeige(el);
@@ -268,7 +271,7 @@
     }
     const ctx = {
       $, level, lv, meister, zufall: zufall((level || Date.now()) * 7919 + sp.id.length),
-      daten: d,
+      daten: d, tages: !!opt.tages, frisch: !!opt.frisch, // frisch: ausdrücklich neu begonnen, Gespeichertes nicht laden
       get vorbei() { return vorbei; },
       anzeige(t) { elAnzeige.textContent = t; },
       aufgabe(t) { elAufgabe.textContent = t; },
@@ -297,13 +300,6 @@
       verloren(text, knapp) {
         if (vorbei) return;
         abschluss(0, [knapp, text || 'Nicht geschafft.', 'Neu versuchen kostet nichts.'], [['Nochmal', () => starten(sp, level, opt), true], opt.tages ? ['Zur Wunderstube', sammlung] : ['Levelpfad', () => pfad(sp)]]);
-      },
-      runde(punkte, text) {
-        if (vorbei) return;
-        const g = sp.sternPunkte, s = punkte >= g[2] ? 3 : punkte >= g[1] ? 2 : punkte >= g[0] ? 1 : 0;
-        const neu = punkte > (d.rekord || 0); if (neu) d.rekord = punkte; K.speichern();
-        abschluss(s, [text || '', `${punkte} Punkte${neu ? ' – neuer Rekord!' : ` (Rekord ${d.rekord})`}`,
-          s < 3 ? `Nächster Stern ab ${g[s]} Punkten.` : ''], [['Neue Runde', () => starten(sp), true], ['Zur Wunderstube', sammlung]]);
       },
       overlay,
       // Spiele ohne Punkte
