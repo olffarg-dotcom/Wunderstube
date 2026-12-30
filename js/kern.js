@@ -268,14 +268,14 @@
     },
     stopp() {
       const warAn = !!vl.key;
-      vl.key = null; vl.laeuft = false; vl.marke++;
+      vl.key = vl.kette = null; vl.laeuft = false; vl.marke++;
       vorleseTon.onended = vorleseTon.onerror = null; vorleseTon.pause();
       if (window.Klang) Klang.ducken(false);
       if (warAn) vlAnzeigen();
     },
     // Szene/Auflösung mit Satzmarkierung: erstes Antippen startet, dann Pause/Weiter (Florian 19.12.2026)
-    umschalten(key, text, audio) {
-      if (vl.key !== key) return vlStarten(key, text, audio);
+    umschalten(key, text, audio, danach) {
+      if (!vlGilt(key)) return vlStarten(key, text, audio, danach);
       if (vl.laeuft) vlPause(); else vlWeiter();
       return true;
     },
@@ -287,7 +287,10 @@
   // gelesen wird, ist in allen Behältern mit diesem Schlüssel markiert: Textschirm, „Szene nachlesen“ und die
   // Vorlese-Leiste über der Aufgabe. So liest es beim Wechsel zur Aufgabe weiter. Der gesprochene Satz bleibt immer
   // sichtbar (vlFolgen); wie viel Text zu sehen ist, bestimmt die gezogene Höhe des Lesefelds (textSchirm).
-  const vl = { key: null, saetze: [], satz: 0, anteil: 0, laeuft: false, audio: null, marke: 0 };
+  const vl = { key: null, saetze: [], satz: 0, anteil: 0, laeuft: false, audio: null, marke: 0, danach: [], kette: null };
+  // Mit einem Tippen alles Nötige hören (Florian 30.12.2026): Nach der Szene laufen die zum Lösen nötigen Erklärungen von selbst
+  // weiter (danach). kette = Schlüssel des Textes, der gestartet wurde; sein Knopf bedient auch, was von selbst folgt.
+  const vlGilt = key => !!vl.key && (vl.key === key || vl.kette === key);
   // Text in Sätze teilen (Satzzeichen, auch vor schließenden Anführungszeichen). Auch für das Hörbuch (js/hoerbuch.js).
   function saetze(text) {
     const roh = (String(text).replace(/\s+/g, ' ').match(/[^.!?…]+(?:[.!?…]+[“”"‘’»«)]*|$)/g) || []).map(s => s.trim()).filter(Boolean);
@@ -304,11 +307,11 @@
   // Absätze mit Satz-Spans (Begriffe bleiben antippbar); die Reihenfolge entspricht satzListe(text)
   const satzAbsaetze = (text, schon = new Set()) => absatzListe(text).map(p => $('p', {}, saetze(p).map(s => $('span', { class: 'vl-satz' }, mitBegriffen(s, schon), ' '))));
 
-  function vlStarten(key, text, audio) {
+  function vlStarten(key, text, audio, danach = [], kette = null) {
     Vorlesen.stopp();
     if (!audio) return false;
     if (window.Hoerbuch && Hoerbuch.stillHalten) Hoerbuch.stillHalten(); // Hörbuch im Hintergrund anhalten
-    Object.assign(vl, { key, saetze: satzListe(text), satz: 0, anteil: 0, zeit: 0, audio });
+    Object.assign(vl, { key, saetze: satzListe(text), satz: 0, anteil: 0, zeit: 0, audio, danach, kette });
     vorleseTon.onended = vorleseTon.onerror = null;
     vorleseTon.src = audio; vorleseTon.currentTime = 0;
     vlWeiter();
@@ -333,7 +336,11 @@
     if (window.Klang) Klang.ducken(false);
     vlAnzeigen();
   }
-  function vlEnde() { Vorlesen.stopp(); }
+  function vlEnde() {
+    const [n, ...rest] = vl.danach, kette = vl.kette || vl.key, l = aktuellerLauf;
+    const geloest = l && l.vorbei && wurzel.contains(l.el); // Rätsel schon fertig: Erklärung nicht mehr nötig
+    if (n && n.audio && !geloest) vlStarten(n.key, n.text, n.audio, rest, kette); else Vorlesen.stopp();
+  }
   // Satz grob nach Zeichenanteil (wie im Hörbuch)
   vorleseTon.addEventListener('timeupdate', () => {
     if (!vl.key || !vorleseTon.duration || !vl.saetze.length) return;
@@ -377,7 +384,7 @@
     });
     if (rollen) vlFolgen();
     wurzel.querySelectorAll('[data-vl-knopf]').forEach(k => {
-      const an = k.dataset.vlKnopf === vl.key;
+      const an = vlGilt(k.dataset.vlKnopf);
       if ('symbol' in k.dataset) k.innerHTML = symbol(!an ? 'vorlesen' : vl.laeuft ? 'pause' : 'abspielen');
       else k.textContent = !an ? '🔊 Vorlesen' : vl.laeuft ? '⏸ Pause' : '▶ Weiter';
       k.setAttribute('aria-label', !an ? k.dataset.was : vl.laeuft ? 'Vorlesen anhalten' : 'Weiter vorlesen');
@@ -403,10 +410,10 @@
     k.innerHTML = symbol(name); return k;
   }
   // Knopf Vorlesen / Pause / Weiter für einen Schlüssel (ohne Aufnahme kein Knopf); nurSymbol = ohne Schrift
-  // was = Beschriftung für Vorleseprogramme
-  function vlKnopf(key, text, audio, nurSymbol, was = 'Vorlesen') {
+  // was = Beschriftung für Vorleseprogramme; danach = Texte { key, text, audio }, die von selbst folgen
+  function vlKnopf(key, text, audio, nurSymbol, was = 'Vorlesen', danach = []) {
     if (!audio) return null;
-    const los = () => Vorlesen.umschalten(key, text, audio);
+    const los = () => Vorlesen.umschalten(key, text, audio, danach);
     const k = nurSymbol ? symbolKnopf('vorlesen', was, los) : $('button', { 'aria-label': was, text: '🔊 Vorlesen', onclick: los });
     k.removeAttribute('title'); k.dataset.vlKnopf = key; k.dataset.was = was; if (nurSymbol) k.dataset.symbol = '';
     return k;
@@ -518,7 +525,7 @@
     const griff = griffKnopf();
     const reihe = $('div', { class: 'knopfreihe' },
       symbolKnopf('uebersicht', 'Zur Übersicht', uebersicht),
-      vlKnopf(key, text, audio, true),
+      vlKnopf(key, text, audio, true, 'Vorlesen', art === 'szene' ? noetig(lv) : []),
       window.Regal ? Regal.registerKnopf(lv.buchId) : null,
       symbolKnopf('vor', knopfText, weiter, 'haupt'));
     const feld = $('div', { class: 'textfeld' }, griff, box, reihe);
@@ -581,9 +588,12 @@
   // Jede Erklärung hat eine eigene Aufnahme (<levelId>_notiz.*, bei mehreren notiz2 …) und oben rechts einen Lautsprecher.
   // Vorgelesen wird sie wie die Szene: mit Satzmarkierung, und sie läuft beim Wechsel zur Aufgabe weiter (Florian 21.12.2026).
   const notizListe = lv => lv.schritte.filter(s => s.notiz).map((s, i) => { const art = i ? `notiz${i + 1}` : 'notiz'; return { key: `${lv.id}:${art}`, text: s.notiz, audio: audioVon(lv, art) }; });
+  // Einordnung aus buecher/<id>/erklaerung.json: „noetig“ = ohne sie ist das Rätsel nicht lösbar (läuft nach der Szene von selbst), „mehr“ = Zugabe
+  const ERKLAERUNG = { noetig: 'Wichtig fürs Rätsel', mehr: 'Mehr aus dem Buch' };
+  const noetig = lv => lv.erklaerung === 'noetig' ? notizListe(lv) : [];
   const notizen = lv => notizListe(lv).map(n => {
     const knopf = vlKnopf(n.key, n.text, n.audio, true, 'Erklärung vorlesen'); if (knopf) knopf.classList.add('notiz-vorlesen');
-    return $('div', { class: 'logbuch notiz', 'data-vl': n.key }, knopf, satzAbsaetze(n.text));
+    return $('div', { class: 'logbuch notiz', 'data-vl': n.key }, knopf, ERKLAERUNG[lv.erklaerung] ? $('h3', { text: ERKLAERUNG[lv.erklaerung] }) : null, satzAbsaetze(n.text));
   });
   function szene(lv) {
     if (!lv.schritte) {
@@ -787,7 +797,7 @@
       this.overlay('So funktioniert ein Rätsel', [
         $('div', { class: 'erkl-zeile' }, kompass, $('span', { text: 'Fassung: Jeder Fehler kostet eine Kompassrose. Sind alle weg, beginnt das Level neu – ohne Kosten.' })),
         z('⏱', 'Ruhige Fahrt (Standard): ohne Zeitdruck, fehlerfrei gibt es 3 Sterne. Wer es schneller mag, schaltet sie unter Einstellungen aus; dann zählt die Sternzeit.'),
-        z('📜', 'Szene nachlesen: Alles, was du zum Lösen brauchst, steht in der Szene. Die Uhr steht beim Lesen.'),
+        z('📜', 'Szene nachlesen: Alles, was du zum Lösen brauchst, steht in der Szene oder in der Erklärung darunter. Die Uhr steht beim Lesen.'),
         z('💡', 'Tipp: kostet Perlen. Mit Tipp sind höchstens 2 Sterne möglich.'),
         z('⏸', 'Pause: anhalten, neu beginnen, zurück zur Szene oder zur Übersicht. Die Zurück-Taste des Handys öffnet ebenfalls die Pause.')
       ], [['Los geht’s', () => { this.pausiert = false; }, true]]);
@@ -798,7 +808,7 @@
       const key = this.lv.id + ':szene', audio = audioVon(this.lv, 'szene');
       const o = this.overlay('Szene nachlesen', [
         $('div', { class: 'nachlesen vl-rollen' }, $('div', { class: 'vl-text', 'data-vl': key }, satzAbsaetze(this.lv.szene)), notizen(this.lv)),
-        $('div', { class: 'knopf-zeile' }, vlKnopf(key, this.lv.szene, audio))
+        $('div', { class: 'knopf-zeile' }, vlKnopf(key, this.lv.szene, audio, false, 'Vorlesen', noetig(this.lv)))
       ], [['Zurück zum Rätsel', () => { this.pausiert = false; vlAnzeigen(); }, true]]); // Vorlesen läuft in der Leiste weiter
       o.classList.add('lesen'); vlAnzeigen(true);
     }
