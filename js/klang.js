@@ -30,7 +30,7 @@
   const ORT_STUECK = { start: 'tiefsee', geschichte: 'tiefsee', wunderstube: 'spieluhr' };
   const BUCH_STUECK = { nautilus: 'tiefsee', silbersee: 'praerie', schatzinsel: 'seemann', poe: 'nebel', zeitmaschine: 'spieluhr', lovecraft: 'nebel', 'tom-sawyer': 'praerie', robinson: 'seemann', 'jane-eyre': 'spieluhr', 'stolz-und-vorurteil': 'spieluhr', blindsicht: 'nebel', 'auf-zwei-planeten': 'spieluhr', 'sherlock-holmes': 'nebel', seewolf: 'seemann', 'alice': 'spieluhr', 'sturmhoehe': 'nebel', 'hund-der-baskervilles': 'nebel', 'dracula': 'nebel', 'frankenstein': 'nebel', 'sinn-und-sinnlichkeit': 'spieluhr' };
 
-  const SPIEL_STUECK = { solitaer: 'klavier', drachenfrei: 'abend', wuerfel: 'abend', schlange: 'tiefsee', laderaum: 'schalen', katersprung: 'takt', turmbau: 'blues' }; // Spiele ohne Punkte
+  const SPIEL_STUECK = { solitaer: 'klavier', drachenfrei: 'abend', wuerfel: 'abend', schlange: 'tiefsee', laderaum: 'schalen', katersprung: 'takt', turmbau: 'blues', flipper: 'seemann' }; // Spiele ohne Punkte
 
   let ctx = null, master, tonBus, musikBus, hall, duckGain;
   const e = { ton: 'holz', tonLaut: 0.6, musik: 'ort', musikLaut: 0.35 };
