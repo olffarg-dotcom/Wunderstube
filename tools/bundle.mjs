@@ -1,5 +1,5 @@
 // Baut die Buchpakete aus den Quellen (damit das Spiel auch per Doppelklick ohne Server läuft):
-//   buecher/<id>/buch.json (Hand) + levels/*.json + buecher/<id>/hoertexte.json  →
+//   buecher/<id>/buch.json (Hand) + levels/*.json + buecher/<id>/hoertexte.json + erklaerung.json (Hand)  →
 //   buecher/<id>/buch.js (Übersicht, klein) und buecher/<id>/kapitel/kNN.js (volle Level je Kapitel)
 // Aufruf: node tools/bundle.mjs [--schnell]   (--schnell: nur bündeln, ohne Hörtexte, Original-Hörbuch und Handy-Bilder)
 import { readdirSync, readFileSync, writeFileSync, mkdirSync, existsSync, rmSync, statSync } from 'node:fs';
@@ -36,8 +36,13 @@ for (const id of readdirSync(join(root, 'buecher'))) {
   const dir = join(root, meta.levelQuelle || join('buecher', id, 'levels'));
   const hPfad = join(root, 'buecher', id, 'hoertexte.json');
   const hoer = existsSync(hPfad) ? JSON.parse(readFileSync(hPfad, 'utf8')) : {};
+  // Einordnung der Erklärungen (Feld „notiz“), von Hand: „noetig“ = zum Lösen nötig, „mehr“ = Zugabe
+  const ePfad = join(root, 'buecher', id, 'erklaerung.json');
+  const erkl = existsSync(ePfad) ? JSON.parse(readFileSync(ePfad, 'utf8')) : {};
   const levels = readdirSync(dir).filter(f => f.endsWith('.json')).sort()
-    .map(f => { const l = JSON.parse(readFileSync(join(dir, f), 'utf8')); l.datei = f; if (hoer[l.id]) { const { szene, aufloesung } = hoer[l.id]; l.hoer = { szene, aufloesung }; } return l; });
+    .map(f => { const l = JSON.parse(readFileSync(join(dir, f), 'utf8')); l.datei = f; if (hoer[l.id]) { const { szene, aufloesung } = hoer[l.id]; l.hoer = { szene, aufloesung }; } if (erkl[l.id]) l.erklaerung = erkl[l.id]; return l; });
+  const offen = levels.filter(l => (l.schritte || []).some(s => s.notiz) && !['noetig', 'mehr'].includes(l.erklaerung)).map(l => l.id);
+  if (offen.length) console.log(`⚠ ${id}: Erklärung nicht eingeordnet (buecher/${id}/erklaerung.json, „noetig“ oder „mehr“): ${offen.join(', ')}`);
   const kapitel = {};
   for (const l of levels) (kapitel[l.kapitel] = kapitel[l.kapitel] || []).push(l);
   const kdir = join(root, 'buecher', id, 'kapitel');
