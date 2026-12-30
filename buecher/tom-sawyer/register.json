@@ -31,6 +31,17 @@
   "text": "Toms Halbbruder, ein Musterjunge, der ihn gern verpetzt."
  },
  {
+  "name": "Toms Mutter",
+  "art": "person",
+  "suche": [
+   "der Sohn ihrer toten Schwester"
+  ],
+  "text": "Tante Pollys Schwester. Sie lebt nicht mehr.",
+  "sucheOriginal": [
+   "toten Schwester einziger"
+  ]
+ },
+ {
   "name": "Der fremde Junge",
   "art": "person",
   "suche": [
@@ -312,6 +323,17 @@
   "text": "Er verteidigt Muff Potter vor Gericht.",
   "sucheOriginal": [
    "Verteidiger hat das"
+  ]
+ },
+ {
+  "name": "Der stumme Spanier",
+  "art": "person",
+  "suche": [
+   "der stumme alte Spanier"
+  ],
+  "text": "Ein alter Mann, den man seit Kurzem in der Stadt sieht. Er gilt als stumm.",
+  "sucheOriginal": [
+   "Spanier, den man in"
   ]
  },
  {

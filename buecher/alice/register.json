@@ -244,6 +244,17 @@
   }
  },
  {
+  "name": "Die drei Schwestern im Brunnen",
+  "art": "person",
+  "suche": [
+   "erzählte von drei Schwestern"
+  ],
+  "text": "Sie kommen in der Geschichte des Murmeltiers vor. Dort wohnen sie in einem Brunnen aus Sirup.",
+  "sucheOriginal": [
+   "drei kleine Schwestern"
+  ]
+ },
+ {
   "name": "Der König",
   "art": "person",
   "suche": [
@@ -315,6 +326,17 @@
   "text": "Eine Lehrerin aus der Schulzeit der Falschen Schildkröte.",
   "sucheOriginal": [
    "Mamsell Schaltier"
+  ]
+ },
+ {
+  "name": "Der alte Barsch",
+  "art": "person",
+  "suche": [
+   "bei einem alten Barsch"
+  ],
+  "text": "Ein Lehrer. Bei ihm lernte die Falsche Schildkröte Zebräisch und Greifisch.",
+  "sucheOriginal": [
+   "Barsch, ja, das war"
   ]
  },
  {

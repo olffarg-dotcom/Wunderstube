@@ -83,6 +83,17 @@
   ]
  },
  {
+  "name": "Der kleine Gelehrte",
+  "art": "person",
+  "suche": [
+   "Ein kleiner Gelehrter mit Brille"
+  ],
+  "text": "Er trägt eine Brille und hat Angst vor dem schwarzen Panther.",
+  "sucheOriginal": [
+   "mit der Brille, indem"
+  ]
+ },
+ {
   "name": "Der schwarze Tom",
   "art": "person",
   "suche": [
@@ -197,6 +208,17 @@
   ]
  },
  {
+  "name": "Blenters Familie",
+  "art": "person",
+  "suche": [
+   "eine Farm, eine Frau und zwei Söhne"
+  ],
+  "text": "Seine Frau und zwei Söhne. Sechs Rafters haben sie getötet.",
+  "sucheOriginal": [
+   "meine Söhne waren bei"
+  ]
+ },
+ {
   "name": "Der Kundschafter der Tramps",
   "art": "person",
   "suche": [
@@ -205,6 +227,17 @@
   "text": "Er hat das Lager der Rafter belauscht.",
   "sucheOriginal": [
    "Kundschafter der Tramps"
+  ]
+ },
+ {
+  "name": "Bruns",
+  "art": "person",
+  "suche": [
+   "»Bruns ist tot.«"
+  ],
+  "text": "Der Cornel sagt, dass er tot ist.",
+  "sucheOriginal": [
+   "Bruns? Warum kommt"
   ]
  },
  {
@@ -241,6 +274,17 @@
   ]
  },
  {
+  "name": "Butlers Bruder und dessen Tochter",
+  "art": "person",
+  "suche": [
+   "der Farmer, sein Bruder und dessen Tochter"
+  ],
+  "text": "Sie reiten mit dem Farmer auf die Farm zu und werden von den Tramps umringt.",
+  "sucheOriginal": [
+   "Bruder nebst dessen"
+  ]
+ },
+ {
   "name": "Haller",
   "art": "person",
   "suche": [
@@ -263,6 +307,17 @@
   ]
  },
  {
+  "name": "Bent Norton",
+  "art": "person",
+  "suche": [
+   "Bent Norton"
+  ],
+  "text": "Haller war sein Schreiber. Er hat Haller den Brief mitgegeben.",
+  "sucheOriginal": [
+   "Norton.«"
+  ]
+ },
+ {
   "name": "Jefferson Hartley",
   "art": "person",
   "suche": [
@@ -271,6 +326,28 @@
   "text": "Er nennt sich Doktor und Arzt für Menschen und Tiere.",
   "sucheOriginal": [
    "Hartley, Physician"
+  ]
+ },
+ {
+  "name": "Der Farmer mit der kranken Kuh",
+  "art": "person",
+  "suche": [
+   "Ich habe eine kranke Kuh im Stall"
+  ],
+  "text": "Er erzählt Hartley von seiner kranken Kuh.",
+  "sucheOriginal": [
+   "eine Kuh im Stalle"
+  ]
+ },
+ {
+  "name": "Der Faller",
+  "art": "person",
+  "suche": [
+   "nimmst du den Faller mit"
+  ],
+  "text": "Einer der Tramps. Er soll mit nach Sheridan gehen.",
+  "sucheOriginal": [
+   "Faller mitnimmst. Du"
   ]
  },
  {
@@ -293,6 +370,17 @@
   "text": "Er arbeitet bei Charoy und versteckt die Pferde.",
   "sucheOriginal": [
    "Diener, welcher treu"
+  ]
+ },
+ {
+  "name": "Der Kassenbeamte",
+  "art": "person",
+  "suche": [
+   "ein Kassenbeamter aus Kansas City"
+  ],
+  "text": "Er fährt im Geldzug mit und hat das Geld in einem Koffer.",
+  "sucheOriginal": [
+   "Kassenbeamter aus Kansas"
   ]
  },
  {
@@ -326,6 +414,17 @@
   "text": "Ein Fremder hat sich bei ihm als Gast eingeschlichen.",
   "sucheOriginal": [
    "sein Vater ermordet"
+  ]
+ },
+ {
+  "name": "Engels Schwester",
+  "art": "person",
+  "suche": [
+   "eine Schwester, die Frau eines reichen Flussreeders"
+  ],
+  "text": "Sie bietet zehntausend Dollar für die Ergreifung des Mörders.",
+  "sucheOriginal": [
+   "zehntausend Dollar"
   ]
  },
  {
@@ -382,6 +481,50 @@
   ]
  },
  {
+  "name": "Pagu-angare",
+  "art": "person",
+  "suche": [
+   "Hier steht Pagu-angare"
+  ],
+  "text": "Ein Krieger der Utahs. Er soll um sein Leben schwimmen.",
+  "sucheOriginal": [
+   "Pagu-angare, welcher"
+  ]
+ },
+ {
+  "name": "Namboh-avaht",
+  "art": "person",
+  "suche": [
+   "Namboh-avaht, der mit"
+  ],
+  "text": "Ein Krieger der Utahs. Er soll mit dem dicken Jemmy ringen.",
+  "sucheOriginal": [
+   "Namboh-avaht, welcher"
+  ]
+ },
+ {
+  "name": "To-ok-tey",
+  "art": "person",
+  "suche": [
+   "Und hier steht To-ok-tey"
+  ],
+  "text": "Ein Krieger der Utahs. Er soll um sein Leben laufen.",
+  "sucheOriginal": [
+   "To-ok-tey, welcher"
+  ]
+ },
+ {
+  "name": "Die Familie des roten Fischs",
+  "art": "person",
+  "suche": [
+   "umarmte seine Frau und seine beiden Kinder"
+  ],
+  "text": "Seine Frau und zwei Kinder. Nach dem Schwimmen umarmt er sie am Ufer.",
+  "sucheOriginal": [
+   "Weib mit den Kindern"
+  ]
+ },
+ {
   "name": "Nanap neav",
   "art": "person",
   "suche": [
@@ -401,6 +544,28 @@
   "text": "Der älteste Häuptling. Man nennt ihn auch Feuerherz.",
   "sucheOriginal": [
    "Kunpui ist mein Name"
+  ]
+ },
+ {
+  "name": "T’ab-wahgare",
+  "art": "person",
+  "suche": [
+   "wahgare"
+  ],
+  "text": "Der Häuptling der Capote-Utahs. Sein Oberkörper ist grellgelb bemalt.",
+  "sucheOriginal": [
+   "wahgare!« flüsterte"
+  ]
+ },
+ {
+  "name": "Tsu-in-kuts",
+  "art": "person",
+  "suche": [
+   "Tsu-in-kuts"
+  ],
+  "text": "Ein Häuptling. Er hat vier Büffelstiere mit vier Pfeilschüssen getötet.",
+  "sucheOriginal": [
+   "Tsu-in-kuts«, erklärte"
   ]
  },
  {

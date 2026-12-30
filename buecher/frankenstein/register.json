@@ -33,6 +33,17 @@
   ]
  },
  {
+  "name": "Waltons Onkel",
+  "art": "person",
+  "suche": [
+   "die mein Onkel hatte"
+  ],
+  "text": "Er hatte viele Bücher über Seereisen.",
+  "sucheOriginal": [
+   "Onkels Thomas ausmachte"
+  ]
+ },
+ {
   "name": "Viktor Frankenstein",
   "art": "person",
   "suche": [
@@ -41,6 +52,17 @@
   "text": "Ein Forscher aus Genf. Er erzählt dem Kapitän sein Leben.",
   "sucheOriginal": [
    "meinen Viktor"
+  ]
+ },
+ {
+  "name": "Der Offizier",
+  "art": "person",
+  "suche": [
+   "fragte ein Offizier"
+  ],
+  "text": "Er fragt den Fremden, warum er so weit über das Eis gefahren ist.",
+  "sucheOriginal": [
+   "fragte ihn der Leutnant"
   ]
  },
  {
@@ -107,6 +129,17 @@
   "text": "Er ist gütig und befiehlt seinen Kindern nichts mit Strenge.",
   "sucheOriginal": [
    "mein Vater hatte mehrere"
+  ]
+ },
+ {
+  "name": "Der Gelehrte zu Besuch",
+  "art": "person",
+  "suche": [
+   "Ein Gelehrter war gerade zu Besuch"
+  ],
+  "text": "Er erklärt, was Elektrizität ist.",
+  "sucheOriginal": [
+   "Diesmal war ein Mann bei uns"
   ]
  },
  {

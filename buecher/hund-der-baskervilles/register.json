@@ -88,6 +88,17 @@
   ]
  },
  {
+  "name": "Der Schreiber der alten Geschichte",
+  "art": "person",
+  "suche": [
+   "Der Schreiber warnt"
+  ],
+  "text": "Er warnt seine Söhne: Sie sollen das Moor meiden, wenn es dunkel ist.",
+  "sucheOriginal": [
+   "Söhne, dass ihr glaubt"
+  ]
+ },
+ {
   "name": "Sir Henry Baskerville",
   "art": "person",
   "suche": [
@@ -221,6 +232,17 @@
   ]
  },
  {
+  "name": "Der Postmeister von Grimpen",
+  "art": "person",
+  "suche": [
+   "zum Postmeister nach Grimpen"
+  ],
+  "text": "Watson fragt ihn nach Barrymore.",
+  "sucheOriginal": [
+   "Postmeister in Grimpen"
+  ]
+ },
+ {
   "name": "Haus Merripit",
   "art": "ort",
   "suche": [
@@ -266,6 +288,17 @@
   "text": "Franklands Tochter. Sie schreibt auf der Schreibmaschine Briefe für andere Leute.",
   "sucheOriginal": [
    "Laura Lyons"
+  ]
+ },
+ {
+  "name": "Laura Lyons’ Mann",
+  "art": "person",
+  "suche": [
+   "einen schlechten Mann geheiratet"
+  ],
+  "text": "Doktor Mortimer nennt ihn einen schlechten Mann.",
+  "sucheOriginal": [
+   "Lyons. Ihre Anfangsbuchstaben"
   ]
  },
  {
