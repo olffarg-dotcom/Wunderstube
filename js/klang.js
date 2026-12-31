@@ -3,7 +3,7 @@
    Klavier, Abendruhe, Gemütlicher Takt, Blues und Klangschalen stammen aus Florians App Wohlzeit (30.12.2026), an diese Klangwege angepasst.
    Nautilus Tiefsee, Silbersee Prärie (Western), Schatzinsel Seemannslied (Piraten), Poe Nebel (gruselig).
    Öffentlich: Klang.tipp(), Klang.ereignis('erfolg'|'fehler'|'stern'), Klang.spiel(art, n) für Spielgeräusche, Klang.ort('start'|'geschichte'|'wunderstube'|'spiel', buchId|spielId?),
-   Klang.einstellen({ ton, tonLaut, musik, musikLaut }), Klang.ducken(an), Klang.probe(ton), Klang.TOENE, Klang.STUECKE. */
+   Klang.einstellen({ ton, tonLaut, musik, musikLaut }), Klang.ducken(an), Klang.erneuern() (Tonausgang neu aufbauen), Klang.probe(ton), Klang.TOENE, Klang.STUECKE. */
 (function () {
   'use strict';
   const TOENE = [
@@ -48,14 +48,43 @@
     tonBus = ctx.createGain(); tonBus.connect(master);
     duckGain = ctx.createGain(); duckGain.connect(master);
     musikBus = ctx.createGain(); musikBus.connect(duckGain);
-    hall = ctx.createConvolver(); hall.buffer = hallImpuls(3.2); hall.connect(musikBus);
+    const hz = ctx.sampleRate; if (hz !== pufferHz) { pufferHz = hz; rauschPuffer = hallPuffer = null; } // Klangvorräte überstehen einen Neuaufbau
+    hall = ctx.createConvolver(); hall.buffer = hallPuffer || (hallPuffer = hallImpuls(3.2)); hall.connect(musikBus);
     lautAnwenden();
-    document.addEventListener('visibilitychange', () => {
-      if (!ctx) return;
-      if (document.hidden) ctx.suspend(); else ctx.resume();
-    });
+    const c = ctx; if (c.addEventListener) c.addEventListener('error', () => { if (c === ctx) defekt = true; }); // Gerätefehler: bei der nächsten Berührung neu
     return true;
   }
+  // Tonausgang neu aufbauen. Android kann ihn dauerhaft verstummen lassen (z. B. nach dem Hörbuch, Florian 31.12.2026);
+  // früher half dann nur ein Neustart der App.
+  let pufferHz = 0, hallPuffer = null, defekt = false, wegSeit = 0, pruefUhr = 0, letzterBau = -1e9;
+  function erneuern(grund) {
+    if (!ctx) return;
+    if (document.hidden) { defekt = true; return; } // nicht im Hintergrund losspielen
+    const alt = ctx, stueck = aktiv;
+    ctx = null; aktiv = null; defekt = false; letzterBau = performance.now(); letzterTipp = 0;
+    if (stueck) stueck.stopp();
+    try { alt.close().catch(() => {}); } catch (_) { /* schon zu */ }
+    try { const l = JSON.parse(localStorage.getItem('hbProtokoll') || '[]'); l.push([new Date().toISOString().slice(11, 19), 'klang-neu', grund || '', alt.state]); localStorage.setItem('hbProtokoll', JSON.stringify(l.slice(-60))); } catch (_) { /* egal */ }
+    if (aufbauen()) { anwerfen(); musikPruefen(); }
+  }
+  // „suspended“ und (Chrome ab 136) „interrupted“: beides wieder anwerfen
+  function anwerfen() { if (ctx.state !== 'running') { try { ctx.resume().catch(() => {}); } catch (_) { /* egal */ } } }
+  // Kurz nach einer Berührung nachsehen, ob der Ausgang wirklich läuft: Zustand „running“ und die Uhr geht voran
+  function nachsehen() {
+    if (pruefUhr) return;
+    const c = ctx, t = c.currentTime;
+    pruefUhr = setTimeout(() => {
+      pruefUhr = 0;
+      if (c !== ctx || document.hidden || performance.now() - letzterBau < 5000) return;
+      if (navigator.userActivation && !navigator.userActivation.hasBeenActive) return; // Browser erlaubt noch keinen Ton
+      if (c.state !== 'running') erneuern('steht'); else if (c.currentTime === t) erneuern('uhr');
+    }, 700);
+  }
+  document.addEventListener('visibilitychange', () => {
+    if (!ctx) return;
+    if (document.hidden) { wegSeit = Date.now(); ctx.suspend().catch(() => {}); }
+    else if (defekt || Date.now() - wegSeit > 10000) erneuern('zurück'); else anwerfen();
+  });
   // Hall: Rauschen mit abklingender Hüllkurve, je Kanal eigenes Rauschen
   function hallImpuls(sek) {
     const n = Math.floor(ctx.sampleRate * sek), b = ctx.createBuffer(2, n, ctx.sampleRate);
@@ -80,7 +109,8 @@
   // Erst nach einer Berührung darf Ton erklingen (Browser-Regel)
   function wecken() {
     if (!aufbauen()) return false;
-    if (ctx.state === 'suspended') ctx.resume();
+    if (defekt) erneuern('fehler');
+    anwerfen(); nachsehen();
     musikPruefen();
     return true;
   }
@@ -167,8 +197,8 @@
   // ---------- Musik ----------
   // Jedes Stück: starten(ausgang) → { stopp() }; plant mit Vorlauf über einen Takt-Zeitgeber.
   function planer(schritt, intervall = 0.25, vorlauf = 1.2) {
-    let naechste = ctx.currentTime + 0.1, an = true;
-    const id = setInterval(() => { if (!an) return; while (naechste < ctx.currentTime + vorlauf) naechste = schritt(naechste); }, intervall * 1000);
+    const c = ctx; let naechste = ctx.currentTime + 0.1, an = true;
+    const id = setInterval(() => { if (c !== ctx) clearInterval(id); if (!an || c !== ctx) return; while (naechste < ctx.currentTime + vorlauf) naechste = schritt(naechste); }, intervall * 1000);
     return () => { an = false; clearInterval(id); };
   }
   const wahl = arr => arr[Math.floor(Math.random() * arr.length)];
@@ -467,15 +497,15 @@
     ort(o, buch) { ort = o; ortBuch = buch || null; musikPruefen(); },
     einstellen(neu) { Object.assign(e, neu); lautAnwenden(); musikPruefen(); },
     ducken(an) { geduckt = !!an; lautAnwenden(); },
-    wecken,
+    wecken, erneuern,
     // Testhilfe: Pegel am Ausgang messen (Spitze und RMS über ms Millisekunden)
     _messen(ms = 3000) {
       if (!aufbauen()) return Promise.resolve(null);
-      const an = ctx.createAnalyser(); an.fftSize = 2048; master.connect(an);
+      const an = ctx.createAnalyser(), m = master; an.fftSize = 2048; m.connect(an);
       const buf = new Float32Array(an.fftSize); let spitze = 0, summe = 0, n = 0;
       return new Promise(ok => {
         const id = setInterval(() => { an.getFloatTimeDomainData(buf); for (const x of buf) { spitze = Math.max(spitze, Math.abs(x)); summe += x * x; n++; } }, 40);
-        setTimeout(() => { clearInterval(id); master.disconnect(an); ok({ spitze, rms: Math.sqrt(summe / Math.max(1, n)) }); }, ms);
+        setTimeout(() => { clearInterval(id); m.disconnect(an); ok({ spitze, rms: Math.sqrt(summe / Math.max(1, n)) }); }, ms);
       });
     },
     _zustand: () => ({ ctx: ctx && ctx.state, stueck: aktiv && aktiv.id, ...e, ort })

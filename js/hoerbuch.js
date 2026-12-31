@@ -348,7 +348,7 @@
       mini = { leiste, titel: t, pause: p }; miniKnopf();
       document.body.append(leiste); document.body.classList.add('hb-mini-an');
       Spiel.uebersicht();
-      if (window.Klang) Klang.ducken(true);
+      if (window.Klang) { Klang.ducken(true); Klang.erneuern('hörbuch-klein'); }
     }
     function vergroessern() {
       if (!mini) return;
@@ -370,7 +370,7 @@
       if (Hoerbuch._lauf && Hoerbuch._lauf.schirm === schirm) Hoerbuch._lauf = null;
       if (ms) { ms.metadata = null; ['play', 'pause', 'previoustrack', 'nexttrack', 'seekbackward', 'seekforward', 'seekto'].forEach(a => { try { ms.setActionHandler(a, null); } catch (e) { /* egal */ } }); }
       if (sperre) { sperre.release().catch(() => {}); sperre = null; }
-      if (window.Klang) Klang.ducken(false);
+      if (window.Klang) { Klang.ducken(false); Klang.erneuern('hörbuch-zu'); } // sonst können Spielgeräusche danach stumm bleiben
       document.removeEventListener('visibilitychange', sichtbar);
       document.removeEventListener('visibilitychange', zurueck);
       if (zurUebersicht) Spiel.uebersicht();
