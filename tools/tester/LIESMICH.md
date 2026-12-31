@@ -12,6 +12,7 @@ Skripte, die das Spiel im Browser (Playwright, Chromium) wie ein Mensch bedienen
 | `rahmen.cjs --teil=neu,schirme,zurueck,konto,perlen,stand,doppelt,offline` | Neuinstallation, alle Menüs, Android-Zurück, Perlenkonto, Perlen nur einmal je Level und Zurücksetzen, alte und beschädigte Spielstände, Doppeltipps, Offline | je unter 1 min |
 | `affe.cjs` | Zufallstester: tippt wild herum, sucht Abstürze, Sackgassen, Perlensprünge | etwa 1 min |
 | `dauerspiele.cjs` | Spiele ohne Punkte: spielen, neu laden, weiterspielen, gewinnen, Bestwert, kaputte Stände | etwa 1 min |
+| `klang.cjs` | ob Geräusche und Musik nach Hörbuch, Unterbrechung, stehender Uhr, Gerätefehler und langem Hintergrund wiederkommen (Störungen nachgebildet) | 15 s |
 | `dateien.cjs` | ob jede genannte Bild-, Ton- und Programmdatei da ist | 2 s |
 | `texte.cjs --aus=/tmp/tx` | schreibt alle Spieltexte lesbar je Kapitel heraus und listet unbekannte Wörter | Sekunden |
 
