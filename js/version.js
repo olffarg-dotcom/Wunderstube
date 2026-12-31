@@ -1,2 +1,2 @@
 // beim Veröffentlichen von tools/version-stempeln.mjs gesetzt (im PR bleibt 'Entwurf')
-window.SPIEL_VERSION = '2026.12.30-1553-e03dbe0';
+window.SPIEL_VERSION = '2026.12.31-1233-6b3dcd1';
