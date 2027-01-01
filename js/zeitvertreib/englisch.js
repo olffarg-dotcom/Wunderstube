@@ -102,6 +102,7 @@
         'Jump into the sacks: the red stone makes him big and strong, the blue one small, the boots fast. Three diamonds call the dragon: hold to rise, let go to sink.',
         'Cross ponds by jumping from water lily to water lily. Red mushrooms throw him high into the air. Uphill he runs slower, downhill faster.',
         'The sign at the top right shows where the path leads: a tower, a raft, a hollow tree … There he goes inside and the game changes for a short while. A board tells you what to do.',
+        'The button “Ⅱ” at the top right pauses the game. Afterwards there is a short countdown.',
         'At every fourth station a boss is waiting. Dodge the attacks, then jump into the fortune cookie on the balloon to hit him.',
         '“Geschichte” (story) tells in eight chapters how he rescues a little mouse from a raven. Your progress is saved after every station.',
         'After every three defeated bosses there is something new to wear in the “Kleiderkammer” (wardrobe). It is yours for ever.',

@@ -53,6 +53,7 @@
       'Drei Diamanten rufen den Drachen. Halten steigt, loslassen sinkt.\n' +
       'Über Teiche springst du von Seerose zu Seerose. Rote Pilze werfen den Kater hoch in die Luft. Bergauf läuft er langsamer, bergab schneller.\n' +
       'Oben rechts steht, wohin der Weg führt und wie weit es noch ist. Dort geht der Kater hinein: in den Turm, aufs Floß, in den hohlen Baum … Eine Tafel sagt jedes Mal, was zu tun ist.\n' +
+      'Oben rechts „Ⅱ“ macht Pause. Danach zählt das Spiel kurz herunter.\n' +
       'An jeder vierten Station wartet ein Endgegner. Weich seinen Angriffen aus und spring dann gegen den Glückskeks am Ballon, der trifft ihn.\n' +
       '„Geschichte“ erzählt in acht Kapiteln, wie der Kater die kleine Maus Krümel rettet. Nach jeder Station wird gespeichert, auch wenn die Herzen ausgehen.\n' +
       'Nach je drei besiegten Endgegnern liegt etwas Neues in der Kleiderkammer. Es gehört dir für immer.\n' +
@@ -62,9 +63,10 @@
     starten(feld, ctx) {
       const { $ } = ctx, d = ctx.daten; if (!d.kennt || typeof d.kennt !== 'object') d.kennt = {}; if (!(d.siege >= 0)) d.siege = 0;
       const gesch = () => { const g = d.gesch && typeof d.gesch === 'object' ? d.gesch : {}, z = v => Math.max(0, Math.min(31, Math.floor(+v) || 0)); return (d.gesch = { n: z(g.n), max: Math.min(7, Math.max(z(g.max), Math.floor(z(g.n) / 4))), fertig: Math.max(0, Math.floor(+g.fertig) || 0) }); };
-      let G = null, an = true, laeuft = false, ende = false, halten = false, richtung = 0, neuKleid = '', letzte = 0, breite = 0, H = 0, k = 1, dichte = 1, B = 380, hoch = 400, GY = 300, tempo = TEMPO[d.tempo] ? d.tempo : 1, uhr = 0, kopfText = '', probe = false, teile = [], rufe = [], ruck = 0, duckFinger = null, finger = null;
+      let G = null, an = true, laeuft = false, ende = false, halten = false, richtung = 0, pause = false, zaehl = 0, neuKleid = '', letzte = 0, breite = 0, H = 0, k = 1, dichte = 1, B = 380, hoch = 400, GY = 300, tempo = TEMPO[d.tempo] ? d.tempo : 1, uhr = 0, kopfText = '', probe = false, teile = [], rufe = [], ruck = 0, duckFinger = null, finger = null;
       const wahl = $('div', { class: 'fr-wahl', role: 'group', 'aria-label': 'Geschwindigkeit' }, TEMPO.map(([t], i) => $('button', { text: t, class: i === GESCH ? 'ks-gesch' : '', onclick: () => { if (i !== tempo || i === GESCH) neu(false, i); } })));
-      const cv = $('canvas', { class: 'sl-bild', role: 'img', 'aria-label': 'Der gestiefelte Kater läuft durch die Landschaft' }), x = cv.getContext('2d'), schrank = $('button', { class: 'ks-schrank', text: '👢 Kleiderkammer', onclick: () => K.kammer(ctx, d, () => { ctx.merken(d.spiel); malen(); }) }), kasten = $('div', { class: 'sl-kasten ks-kasten' }, [cv, schrank]);
+      const cv = $('canvas', { class: 'sl-bild', role: 'img', 'aria-label': 'Der gestiefelte Kater läuft durch die Landschaft' }), x = cv.getContext('2d'), halt = $('button', { class: 'ks-pause', 'aria-label': 'Pause', text: 'Ⅱ', onclick: () => pausieren() }), schrank = $('button', { class: 'ks-schrank', text: '👢 Kleiderkammer', onclick: () => K.kammer(ctx, d, () => { ctx.merken(d.spiel); malen(); }) }), kasten = $('div', { class: 'sl-kasten ks-kasten' }, [cv, schrank, halt]);
+      halt.addEventListener('pointerdown', e => { e.stopPropagation(); e.preventDefault(); pausieren(); });
       schrank.addEventListener('pointerdown', e => e.stopPropagation());
       feld.append(wahl, kasten);
       const M = KaterBilder(x), { form, vieleck } = M;
@@ -86,8 +88,9 @@
         const e = Math.floor(G.m / 150); if (s.b === undefined) { G.etappe = s.n === undefined ? e : Math.min(e, Math.max(e - 1, zahl(s.n, 1e5))); G.von = G.etappe * 150; } else { G.etappe = zahl(s.n, G.gesch ? 31 : 1e5); G.von = zahl(s.b, G.m); } // ältere Stände kennen n oder b nicht
         const [lo, hi] = grenzen(); G.v = Math.min(hi, Math.max(lo, +s.v || 0)); G.runde = rundeVon(); if (G.gesch && G.etappe % 4 === 0 && G.m - G.von < 5) G.seiten.push({ was: 'start', kap: etp().kap, t: 0 }); return true;
       }
+      function pausieren() { if (!laeuft || ende) return; laeuft = halten = false; richtung = 0; duckFinger = finger = null; pause = true; zaehl = 0; sichern(); kopf(); malen(); }
       function anlaufen() { laeuft = true; letzte = 0; requestAnimationFrame(takt); }
-      const leeren = () => { ende = laeuft = halten = false; richtung = 0; duckFinger = finger = null; teile = []; rufe = []; };
+      const leeren = () => { pause = false; zaehl = 0; ende = laeuft = halten = false; richtung = 0; duckFinger = finger = null; teile = []; rufe = []; };
       const erster = () => { G = frisch(); if (G.gesch) { G.etappe = gesch().n; G.v = grenzen()[0]; G.runde = rundeVon(); if (G.etappe % 4 === 0) G.seiten.push({ was: 'start', kap: etp().kap, t: 0 }); } };
       function geschichteAb(n) { // Station der Geschichte mit drei Herzen beginnen
         tempo = GESCH; leeren(); G = frisch(); G.etappe = n; G.v = grenzen()[0]; G.runde = rundeVon(); if (n % 4 === 0) G.seiten.push({ was: 'start', kap: n / 4, t: 0 }); sichern(); kopf(); malen(); if (G.seiten.length) anlaufen();
@@ -105,9 +108,9 @@
       function kopf() {
         const E0 = etp(), wo = (G.gesch ? `Kapitel ${E0.kap + 1}: ` : '') + W.LAND[E0.land].name, b = !G.gesch && d.best && d.best['v' + tempo], t = `${'♥'.repeat(G.herzen)}${'♡'.repeat(3 - G.herzen)} · ${G.gesch ? `Station ${E0.teil + 1}/4` : `${meter()} m`}`;
         if (t !== kopfText) { kopfText = t; ctx.anzeige(t); }
-        const a = (G.tafel && laeuft ? `${G.tafel.titel} ${G.tafel.text}` : (laeuft ? (G.modus === 'lauf' ? wo : STRECKEN[G.modus].titel) : ende ? 'Der Lauf ist vorbei.' : (G.gesch ? wo + '. ' : '') + 'Tippen, dann läuft der Kater los.') + (b ? ` · Bestwert ${b} m` : ''));
+        const a = (pause ? 'Pause. Tippen, dann geht es weiter.' : G.tafel && laeuft ? `${G.tafel.titel} ${G.tafel.text}` : (laeuft ? (G.modus === 'lauf' ? wo : STRECKEN[G.modus].titel) : ende ? 'Der Lauf ist vorbei.' : (G.gesch ? wo + '. ' : '') + 'Tippen, dann läuft der Kater los.') + (b ? ` · Bestwert ${b} m` : ''));
         if (a !== kopf.a) { kopf.a = a; ctx.aufgabe(a); }
-        [...wahl.children].forEach((e, i) => e.setAttribute('aria-pressed', String(i === tempo))); schrank.hidden = laeuft;
+        [...wahl.children].forEach((e, i) => e.setAttribute('aria-pressed', String(i === tempo))); schrank.hidden = laeuft; halt.hidden = !laeuft;
       }
 
       // ---------- Werkbank für die Strecken ----------
@@ -119,7 +122,8 @@
         lauf() { G.modus = 'lauf'; G.s = null; G.ob = []; G.ta = []; G.naechst = 1.1; }, // ohne Blende
         weiter() { G.fertig = true; wechsel('lauf'); }, // die nächste Etappe beginnt, sobald die Blende zu ist
         sieg() { if (probe) return; const vor = W.frei(d.siege); d.siege++; if (W.frei(d.siege) > vor) { const k = W.KLEIDER[vor]; neuKleid = k.id; d.kleider = { ...(d.kleider || {}), [k.teil]: k.id }; } },
-        tafel(id) { const t = TAFELN[id] || STRECKEN[id]; if (probe) return; G.tafel = { titel: t.titel, text: (GRUND[id] ? GRUND[id] + ' ' : '') + t.text, geste: t.geste, t: 0, warte: !d.kennt[id] }; d.kennt[id] = 1; ton('licht'); },
+        tafel(id) { const t = TAFELN[id] || STRECKEN[id]; if (probe) return; const mal = +d.kennt[id] || 0; if (mal >= 2) { if (STRECKEN[id]) E.ruf(t.titel, B / 2, GY - 150); return; } G.tafel = { // jede Erklärung nur zweimal: erst wartet sie, dann ist sie kurz zu sehen
+          titel: t.titel, text: (GRUND[id] ? GRUND[id] + ' ' : '') + t.text, geste: t.geste, t: 0, warte: !mal }; d.kennt[id] = mal + 1; ton('licht'); },
         taler(X, Y) { G.taler++; ton('treffer', G.taler % 10); E.fliegen('taler', X, Y); if (G.taler % 10) return; if (G.herzen < 3) { G.herzen++; ton('funkeln'); E.ruf('Ein Herz zurück!'); } else if (G.modus === 'lauf') { G.schweben = 6; ton('funkeln'); E.ruf('Der Kater schwebt!'); } },
         diamant(X, Y) { if (G.edel >= 3) return; G.edel++; ton('reihe', G.edel); E.fliegen('diamant', X, Y); E.funken(X, Y, '#a0e8f0', 10); E.ruf(G.edel < 3 ? `${G.edel} von 3 Diamanten` : 'Der Drache kommt!'); },
         fliegen(art, X, Y) { if (probe || WsFx.ruhig) return; if (G.modus === 'zauberer' && STRECKEN.zauberer.spiegel(G.s)) X = B - X; teile.push({ art, x: X, y: Y, x0: X, y0: Y, zu: art === 'taler' ? [20, 21] : [88 + (G.edel - 1) * 22, 20], t: 0, d: 0.5 }); },
@@ -139,6 +143,8 @@
       const duckFeld = (px, py) => duckt() && px < 112 && py > GY + 20;
       function druck(px, py, r) {
         if (ende || !an || document.querySelector('.overlay')) return;
+        if (pause) { pause = false; zaehl = G.tafel || G.seiten.length ? 0 : 1.5; anlaufen(); kopf(); return; } // nach der Pause kurz herunterzählen
+        if (zaehl > 0) return;
         if (!laeuft) { anlaufen(); kopf(); if (G.seiten.length || (G.modus === 'lauf' && !G.tafel && !G.bl)) return; }
         if (G.seiten.length) { if (G.seiten[0].t > 0.5 && !G.bl) { const S = G.seiten.shift(); ton('schieben'); if (S.was === 'danach' && W.KAPITEL[S.kap].ende) gerettet(); else if (G.seiten.length) G.seiten[0].t = 0; kopf(); } return; }
         if (G.tafel) { if (G.tafel.t > 0.35) { G.tafel = null; kopf(); } return; }
@@ -265,7 +271,7 @@
       function takt(t) {
         if (!an || !laeuft) return;
         const dt = letzte ? Math.min(0.05, (t - letzte) / 1000) : 0; letzte = t;
-        if (!document.querySelector('.overlay')) { for (let i = 0; i < 2 && laeuft; i++) schritt(dt / 2); if (laeuft) kopf(); malen(); }
+        if (!document.querySelector('.overlay')) { if (zaehl > 0) zaehl = Math.max(0, zaehl - dt); else for (let i = 0; i < 2 && laeuft; i++) schritt(dt / 2); if (laeuft) kopf(); malen(); }
         if (laeuft) requestAnimationFrame(takt);
       }
 
@@ -365,12 +371,16 @@
           M.an(X, D - 6, () => form('#e8c49a', () => { x.moveTo(-4, -6); x.arc(0, -6, 4, Math.PI, 0); x.lineTo(4, 6); x.quadraticCurveTo(14, 6, 13, 15); x.lineTo(10, 25); x.lineTo(-7, 25); x.quadraticCurveTo(-13, 15, -9, 10); x.lineTo(-4, 13); x.closePath(); }, 2)); });
         if (T.warte) { schrift(13.5, 'italic '); x.fillStyle = '#6b5138'; x.fillText('Tippen, dann geht es weiter', 0, h / 2 - 20); } x.restore();
       }
+      function pauseMalen() {
+        if (!pause && !(zaehl > 0)) return; x.fillStyle = pause ? 'rgba(24,18,12,.5)' : 'rgba(24,18,12,.2)'; x.fillRect(0, 0, B, hoch);
+        if (pause) { schrift(38); umriss('Pause', B / 2, hoch * 0.4, '#fff3c4'); schrift(17); umriss('Tippen, dann geht es weiter', B / 2, hoch * 0.4 + 38, '#fff3c4'); } else { schrift(64); umriss(String(Math.ceil(zaehl * 2)), B / 2, hoch * 0.4, '#ffd95e'); }
+      }
       function blende() {
         const t = G.bl.t, r = t < ZU ? 1 - t / ZU : (t - ZU) / AUF, [X, Y] = G.modus === 'lauf' ? (G.rein ? [G.tor.x, yb(G.tor.x) - (G.rein.art === 'mond' ? 160 : 24)] : [KX, yb(KX) - G.y - 24]) : STRECKEN[G.modus].ort(G.s), gr = Math.hypot(Math.max(X, B - X), Math.max(Y, hoch - Y)); x.fillStyle = '#1d1610'; if (WsFx.ruhig) { x.globalAlpha = 1 - r; x.fillRect(0, 0, B, hoch); x.globalAlpha = 1; return; }
         x.beginPath(); x.rect(-20, -20, B + 40, hoch + 40); x.arc(X, Y, Math.max(0, gr * r * r), 0, Math.PI * 2, true); x.fill('evenodd');
       }
       function malen() {
-        if (!G || !breite) return; if (G.seiten.length && (!G.bl || G.modus === 'lauf')) { K.malen(G.seiten[0]); if (G.bl) blende(); x.textBaseline = 'alphabetic'; return; } x.save(); if (ruck > 0) x.translate(Math.sin(uhr * 90) * ruck * 14, Math.cos(uhr * 70) * ruck * 10);
+        if (!G || !breite) return; if (G.seiten.length && (!G.bl || G.modus === 'lauf')) { K.malen(G.seiten[0]); if (G.bl) blende(); pauseMalen(); x.textBaseline = 'alphabetic'; return; } x.save(); if (ruck > 0) x.translate(Math.sin(uhr * 90) * ruck * 14, Math.cos(uhr * 70) * ruck * 10);
         if (G.modus === 'lauf') {
           landschaft(); if (G.schild) M.an(G.schild.x, yb(G.schild.x), () => GE.EINGANG.schild(ZIEL[etp().ziel])); if (G.tor) torMalen(); dinge(); if (G.rein) reinMalen(); else figur(KX);
           if (G.abflug) { const t = G.abflug.t / 1.6; M.an(KX + t * t * B * 1.2, GY - G.abflug.y - t * 190, () => M.drache(uhr, -0.3)); }
@@ -378,7 +388,7 @@
         for (const p of teile) { const t = p.t / p.d; if (p.art) { const q = t * t * (3 - 2 * t); M.an(p.x0 + (p.zu[0] - p.x0) * q, p.y0 + (p.zu[1] - p.y0) * q - Math.sin(q * Math.PI) * 24, () => M.TAND[p.art](uhr, 0, true), 1 - 0.25 * q); } else { x.globalAlpha = 1 - t; x.fillStyle = p.farbe; x.beginPath(); x.arc(p.x, p.y, p.r * (1 - t * 0.5), 0, 7); x.fill(); } } x.globalAlpha = 1;
         x.restore();
         rufe.forEach((r, i) => { schrift(18); x.globalAlpha = Math.min(1, (1.3 - r.t) * 3); const b = x.measureText(r.text).width / 2 + 8; umriss(r.text, Math.max(b, Math.min(B - b, r.x)), r.y - r.t * 26 + i * 24, '#fff3c4'); x.globalAlpha = 1; });
-        sammelAnzeige(); if (G.modus === 'lauf') wegweiser(); if (duckt() && laeuft && !G.bl) duckKnopf(); if (G.bl) blende(); if (G.tafel && !G.bl) tafelMalen(); x.textBaseline = 'alphabetic';
+        sammelAnzeige(); if (G.modus === 'lauf') wegweiser(); if (duckt() && laeuft && !G.bl) duckKnopf(); if (G.bl) blende(); if (G.tafel && !G.bl) tafelMalen(); pauseMalen(); x.textBaseline = 'alphabetic';
       }
 
       const stelle = e => { const q = kasten.getBoundingClientRect(); return [(e.clientX - q.left - kasten.clientLeft) / k, (e.clientY - q.top - kasten.clientTop) / k]; };
@@ -391,11 +401,12 @@
       const los = e => { if (e && e.pointerId !== undefined && e.pointerId === duckFinger) { duckFinger = null; return; } if (e && e.pointerId !== undefined && finger && finger.id !== e.pointerId) return; finger = null; halten = false; richtung = 0; };
       kasten.addEventListener('pointerup', los); kasten.addEventListener('pointercancel', los);
       const taste = e => {
+        if ((e.key === 'p' || e.key === 'P' || e.key === 'Pause') && e.type === 'keydown' && laeuft) { pausieren(); return; }
         const r = { ArrowLeft: -1, ArrowRight: 1 }[e.key], runter = e.key === 'ArrowDown'; if (!r && !runter && e.key !== ' ' && e.key !== 'ArrowUp') return; if (e.key === ' ' && e.target.closest && e.target.closest('button')) return; e.preventDefault();
         if (e.type === 'keyup') { if (runter) duckFinger = null; else if (!r) los(); else if (richtung === r) { richtung = 0; halten = false; } return; } if (e.repeat) return;
         if (runter) { if (laeuft && duckt() && !G.tafel && !G.bl) { duckFinger = 'taste'; ducken(); } } else if (!r || G.tafel || G.seiten.length || (G.modus !== 'lauf' && STRECKEN[G.modus].geste === 'seiten')) { druck(B / 2, 0, r); if (r) halten = false; }
       };
-      const versteckt = () => { if (document.hidden && laeuft) { laeuft = halten = false; richtung = 0; duckFinger = finger = null; sichern(); kopf(); } };
+      const versteckt = () => { if (document.hidden && laeuft) pausieren(); };
       document.addEventListener('keydown', taste); document.addEventListener('keyup', taste); document.addEventListener('visibilitychange', versteckt);
       const waechter = window.ResizeObserver ? new ResizeObserver(messen) : null; if (waechter) waechter.observe(kasten); else window.addEventListener('resize', messen);
       if (!G && !laden(d.spiel)) erster(); messen(); if (G.seiten.length && !laeuft) anlaufen();
@@ -403,7 +414,7 @@
         neu,
         stopp() { if (!an) return; laeuft = false; if (G) sichern(); an = false; document.removeEventListener('keydown', taste); document.removeEventListener('keyup', taste); document.removeEventListener('visibilitychange', versteckt); if (waechter) waechter.disconnect(); else window.removeEventListener('resize', messen); },
         // probieren(f): rechnet auf einer Kopie voraus, ohne Töne, Tafeln und Ende (Mitspieler im Test)
-        _test: { get G() { return G; }, get laeuft() { return laeuft; }, set laeuft(v) { laeuft = v; }, set halten(v) { halten = v; }, get richtung() { return richtung; }, set richtung(v) { richtung = v; }, geschichteAb, etp, STRECKEN, d, druck, ducken, los, schritt, malen, stolpern, start, wechsel, abfolge, ABFOLGEN, ORTE, FLACH, KX, TEMPO, get B() { return B; }, get hoch() { return hoch; }, probieren(f) { const g = G, h = halten, q = richtung, df = duckFinger; G = structuredClone(g); probe = true; try { return f(G); } finally { G = g; halten = h; richtung = q; duckFinger = df; probe = false; } } }
+        _test: { get G() { return G; }, get laeuft() { return laeuft; }, set laeuft(v) { laeuft = v; }, set halten(v) { halten = v; }, get richtung() { return richtung; }, set richtung(v) { richtung = v; }, geschichteAb, etp, STRECKEN, d, pausieren, get pause() { return pause; }, get zaehl() { return zaehl; }, druck, ducken, los, schritt, malen, stolpern, start, wechsel, abfolge, ABFOLGEN, ORTE, FLACH, KX, TEMPO, get B() { return B; }, get hoch() { return hoch; }, probieren(f) { const g = G, h = halten, q = richtung, df = duckFinger; G = structuredClone(g); probe = true; try { return f(G); } finally { G = g; halten = h; richtung = q; duckFinger = df; probe = false; } } }
       };
     }
   });
