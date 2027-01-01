@@ -245,16 +245,18 @@
       $('button', { class: 'link', text: 'Normal', onclick: () => { setzen(1); wert.textContent = tempoText(1); } }));
   }
 
+  // Aufklappbarer Abschnitt (Einstellungen, Über das Spiel); offene Abschnitte bleiben beim Neuzeichnen (z. B. nach Löschen) offen.
   const offeneAbschnitte = new Set();
+  function klappe(seite, titel, ...inhalt) {
+    const key = seite + ':' + titel;
+    const d = $('details', { class: 'einst-sek', open: offeneAbschnitte.has(key) }, $('summary', {}, $('h2', { text: titel })), inhalt);
+    d.addEventListener('toggle', () => { if (d.open) offeneAbschnitte.add(key); else offeneAbschnitte.delete(key); });
+    return d;
+  }
   function einstellungen(zurueck) {
     zurueck = zurueck || start;
     const st = K.stand();
-    // Jeder Abschnitt klappt auf und zu; offene Abschnitte bleiben beim Neuzeichnen (z. B. nach Löschen) offen.
-    const sek = (titel, ...inhalt) => {
-      const d = $('details', { class: 'einst-sek', open: offeneAbschnitte.has(titel) }, $('summary', {}, $('h2', { text: titel })), inhalt);
-      d.addEventListener('toggle', () => { if (d.open) offeneAbschnitte.add(titel); else offeneAbschnitte.delete(titel); });
-      return d;
-    };
+    const sek = (titel, ...inhalt) => klappe('einst', titel, ...inhalt);
     Spiel.zeige($('div', { class: 'schirm uebersicht einstellungen' },
       kopf(zurueck, 'Einstellungen'),
       sek('Dein Name',
@@ -367,91 +369,103 @@
     return [
       `Sterne: Wer ein Level fehlerfrei und ohne Tipp löst, bekommt 3 Sterne. Ist die Ruhige Fahrt ausgeschaltet, zählt zusätzlich die Zeit. Mit Tipp gibt es höchstens 2 Sterne.`,
       `Fassung: Jedes Level hat ${R.fassung || 3} Kompassrosen. Jeder Fehler kostet eine. Sind alle weg, beginnt das Level neu, ohne Kosten.`,
-      `Perlen: Du bekommst sie für gelöste Level (mehr Sterne, mehr Perlen) und in der Wunderstube (so viele wie Sterne, ohne Tagesgrenze). Du gibst sie für Tipps aus (${(R.tippPreis || [2, 4, 12]).join(', ').replace(/, (\d+)$/, ' oder $1')} Perlen) und im Kabinett für Eigenschaften.`,
+      `Perlen: Du bekommst sie für gelöste Level (mehr Sterne, mehr Perlen) und in der Wunderstube (so viele wie Sterne, ohne Tagesgrenze). Jede Perle gibt es nur einmal; verbesserst du dich, zählen nur die neuen Sterne. Du gibst sie für Tipps aus (${(R.tippPreis || [2, 4, 12]).join(', ').replace(/, (\d+)$/, ' oder $1')} Perlen) und im Kabinett für Eigenschaften.`,
       'Erfahrung und Rang: Jedes Level bringt beim ersten Lösen Erfahrungspunkte. Mit ihnen steigt dein Rang, je Autor eigens. Für 25, 50, 75 und 100 % eines Buchs gibt es Meilensteine mit Perlen.',
       'Kabinett: Dort kaufst du mit Perlen fünf Eigenschaften in je drei Stufen, die dir in den Rätseln helfen, zum Beispiel langsamer treibende Karten. Jeder Autor hat sein eigenes Kabinett.',
-      'Wunderstube: kleine Spiele und das Fabelbuch, frei spielbar. Jedes Spiel erklärt sich beim Start selbst. Das Tagesrätsel gibt es einmal am Tag; beim ersten Lösen zählt die Belohnung doppelt.'
+      'Wunderstube: kleine Spiele mit vielen Leveln und das Fabelbuch, frei spielbar. Jedes Spiel erklärt sich beim Start selbst. Dazu kommen Spiele ohne Punkte, zum Beispiel Solitär, Zauberwürfel, Katersprung und Flipper: ohne Sterne und Perlen, einfach zum Spielen. Das Tagesrätsel gibt es einmal am Tag; beim ersten Lösen zählt die Belohnung doppelt.'
     ];
   }
   function ueber(zurueck) {
     const p = t => $('p', { text: t });
     const liste = punkte => $('ul', { class: 'anleitung' }, punkte.map(t => $('li', { text: t })));
     const buecher = window.Buecher ? Buecher.alle() : [];
+    const sek = (titel, ...inhalt) => klappe('ueber', titel, $('div', { class: 'ueber-inhalt' }, inhalt));
     const schirm = $('div', { class: 'schirm uebersicht ueber' },
       kopf(zurueck || start, 'Über das Spiel'),
-      $('h2', { text: 'So funktioniert das Spiel' }),
-      p('Du spielst eine Geschichte Kapitel für Kapitel durch. Jedes Level beginnt mit einer Szene aus dem Buch, danach löst du eine kleine Aufgabe. Alles, was du dafür brauchst, steht in der Szene; mit 📜 kannst du sie jederzeit nachlesen.'),
-      p('Für das Spiel haben wir die Texte der Bücher gekürzt und eng am Original nacherzählt. Die Aufgaben, die falschen Antwortmöglichkeiten, die Tipps und kurze Erklärungen sind für das Spiel hinzugefügt und stehen so nicht im Buch.'),
-      $('h2', { text: 'Spielregeln kurz erklärt' }),
-      liste(spielregeln()),
-      $('h2', { text: 'Hörbuch' }),
-      p('Über 🎧 kannst du dir jederzeit die Texte aus dem Spiel als Hörbuch anhören – so weit, wie du gespielt hast.'),
-      p('Als Bonus bekommst du, wenn du eine Geschichte ganz durchgespielt hast, das vollständige Original als Hörbuch: Der Text ist der unveränderte Originaltext, gesprochen von einer KI-Stimme.'),
-      p('Das Tempo der KI-Stimme stellst du unter ⚙ Einstellungen → Vorlesen ein oder direkt im Hörbuch.'),
-      $('h2', { text: 'Mit KI gemacht' }),
-      p('Dieses Spiel ist mit künstlicher Intelligenz (KI) entstanden:'),
-      liste([
-        'Bilder: mit KI erzeugt (Google Gemini).',
-        'Spieltexte: die Kürzungen und Nacherzählungen, die Aufgaben, Tipps und Erklärungen sind mit KI geschrieben (Claude von Anthropic).',
-        'Spiele und Programm: die Rätsel, die Spiele der Wunderstube, die Klänge und die Musik sind mit KI entworfen und programmiert (Claude). Klänge und Musik entstehen im Gerät, es werden keine Musikdateien geladen.',
-        'Stimmen: Hörbücher und Vorlesen sind von einer KI-Stimme gesprochen (Google Gemini).',
-        'Übersetzung: Die Geschichten von H. P. Lovecraft hat eine KI aus dem Englischen übersetzt (Claude), eine zweite hat die Übersetzung geprüft (Google Gemini). „Stolz und Vorurteil“ von Jane Austen hat ebenfalls eine KI übersetzt (Claude). „Blindsicht“ von Peter Watts hat eine KI übersetzt (Claude) und eine zweite geprüft (Google Gemini).',
-        'Nicht von KI: alle anderen Originaltexte im Original-Hörbuch und die Fabeln. Sie stammen von den Autoren und ihren Übersetzern; die KI liest sie nur vor.'
-      ]),
-      $('h2', { text: 'Geschichten und Quellen' }),
-      p('Fast alle Geschichten sind gemeinfrei. „Blindsicht“ steht unter einer Creative-Commons-Lizenz. Die Buchtexte stammen von den hier genannten Seiten, die meisten von Projekt Gutenberg-DE. Dort kannst du die Bücher auch selbst lesen:'),
-      buecher.map(b => $('div', { class: 'quelle-buch' },
-        $('h3', { text: `${b.titel} – ${b.autor}` }),
-        b.quelleText ? p(b.quelleText + (b.ausgabe && /ersetzt/.test(b.ausgabe) ? ' Im Original-Hörbuch ist nur das N-Wort ersetzt.' : '')) : null,
-        (b.quellen || []).length ? $('ul', { class: 'anleitung' }, b.quellen.map(q => $('li', {}, link(q.titel, q.url)))) : null)),
-      $('h3', { text: 'Fabelbuch der Wunderstube' }),
-      p('Im Originalwortlaut, gesprochen von einer KI-Stimme. Texte von Project Gutenberg und Wikisource:'),
-      $('ul', { class: 'anleitung' }, FABEL_QUELLEN.map(([t, u]) => $('li', {}, link(t, u)))),
+      sek('So funktioniert das Spiel',
+        p('Du spielst eine Geschichte Kapitel für Kapitel durch. Jedes Level beginnt mit einer Szene aus dem Buch, danach löst du eine kleine Aufgabe. Alles, was du dafür brauchst, steht in der Szene oder in der Erklärung „Wichtig fürs Rätsel“. Mit 📜 kannst du die Szene jederzeit nachlesen.'),
+        p('Für das Spiel haben wir die Texte der Bücher gekürzt und eng am Original nacherzählt. Die Aufgaben, die falschen Antwortmöglichkeiten, die Tipps und kurze Erklärungen sind für das Spiel hinzugefügt und stehen so nicht im Buch.'),
+        p('Auf der Seite jedes Buchs findest du unter „Mehr“ auch eine Liste der Personen und Orte. Sie wächst mit, während du spielst, und verrät nichts im Voraus. Dort steht auch etwas über den Autor.')),
+      sek('Spielregeln kurz erklärt',
+        liste(spielregeln())),
+      sek('Hörbuch und Buch',
+        p('Jede Geschichte kannst du spielen, hören und lesen:'),
+        liste([
+          'Hörbuch zum Spiel: Über 🎧 hörst du jederzeit die Texte aus dem Spiel, so weit, wie du gespielt hast.',
+          'Original-Hörbuch: Hast du eine Geschichte ganz durchgespielt, bekommst du den vollständigen Buchtext als Hörbuch, gesprochen von einer KI-Stimme.',
+          'Das ganze Buch lesen: Nach dem Durchspielen kannst du den vollständigen Buchtext auch direkt im Spiel lesen, mit Bildern. Die Schriftgröße stellst du selbst ein, und das Spiel merkt sich, wo du aufgehört hast.',
+          'Buch herunterladen: Das freigespielte Buch gibt es auch als PDF oder ePub, zum Beispiel für deinen E-Book-Reader. Du findest es auf der Buchseite unter „Mehr“. Du darfst es weitergeben, aber kein Geld damit verdienen.'
+        ]),
+        p('Der vollständige Buchtext ist nicht für das Spiel gekürzt oder nacherzählt. Er folgt der Ausgabe, die unter „Geschichten und Quellen“ steht. Bei manchen Büchern sind die alte Schreibung angeglichen, Lesefehler berichtigt oder das N-Wort ersetzt. Einige Bücher hat eine KI neu übersetzt; welche das sind, steht unter „Mit KI gemacht“.'),
+        p('Das Tempo der KI-Stimme stellst du unter ⚙ Einstellungen → Vorlesen ein oder direkt im Hörbuch. Unter ⚙ Einstellungen → Speicherplatz kannst du Geschichten und Hörbücher für unterwegs laden.')),
+      sek('Mit KI gemacht',
+        p('Dieses Spiel ist mit künstlicher Intelligenz (KI) entstanden:'),
+        liste([
+          'Bilder: mit KI erzeugt (Google Gemini).',
+          'Spieltexte: die Kürzungen und Nacherzählungen, die Aufgaben, Tipps, Erklärungen und die Listen der Personen und Orte sind mit KI geschrieben (Claude von Anthropic).',
+          'Spiele und Programm: die Rätsel, die Spiele der Wunderstube, die Klänge und die Musik sind mit KI entworfen und programmiert (Claude). Klänge und Musik entstehen im Gerät, es werden keine Musikdateien geladen.',
+          'Stimmen: Hörbücher und Vorlesen sind von einer KI-Stimme gesprochen (Google Gemini).',
+          'Übersetzungen: Diese Bücher hat eine KI neu aus dem Englischen übersetzt (Claude): „Der Hund der Baskervilles“, „Dracula“, „Frankenstein“, „Sinn und Sinnlichkeit“, „Stolz und Vorurteil“, „Blindsicht“ und die Geschichten von H. P. Lovecraft. Bei „Blindsicht“ und bei Lovecraft hat eine zweite KI die Übersetzung geprüft (Google Gemini). In „Tom Sawyers Abenteuer“ sind zwei Kapitel, die in der alten deutschen Ausgabe fehlen, mit KI-Hilfe übersetzt.',
+          'Nicht von KI: die Buchtexte aller anderen Bücher und die Fabeln. Sie stammen von den Autoren und ihren Übersetzern; die KI liest sie nur vor.'
+        ])),
+      sek('Geschichten und Quellen',
+        p('Fast alle Geschichten sind gemeinfrei. „Blindsicht“ steht unter einer Creative-Commons-Lizenz. Die Buchtexte stammen von den hier genannten Seiten, viele der deutschen von Projekt Gutenberg-DE. Auch dort kannst du sie lesen. Ist nur ein englisches Original genannt, haben wir daraus übersetzt:'),
+        buecher.map(b => $('div', { class: 'quelle-buch' },
+          $('h3', { text: `${b.titel} – ${b.autor}` }),
+          b.quelleText ? p(b.quelleText + (b.ausgabe && /ersetzt/.test(b.ausgabe) ? ' Im Original-Hörbuch und im Buch zum Lesen ist das N-Wort ersetzt.' : '')) : null,
+          (b.quellen || []).length ? $('ul', { class: 'anleitung' }, b.quellen.map(q => $('li', {}, link(q.titel, q.url)))) : null)),
+        $('h3', { text: 'Fabelbuch der Wunderstube' }),
+        p('Im Originalwortlaut, gesprochen von einer KI-Stimme. Texte von Project Gutenberg und Wikisource:'),
+        $('ul', { class: 'anleitung' }, FABEL_QUELLEN.map(([t, u]) => $('li', {}, link(t, u))))),
       // Aufruf zum Mitmachen (von Florian freigegeben 23.12.2026)
-      $('h2', { text: 'Welches Buch fehlt dir?' }),
-      p('Mit der Wunderstube möchte ich alte Geschichten und kleine Spiele verbinden. Am schönsten fände ich es, wenn daraus ein Gemeinschaftsprojekt wird, für alle, die gern lesen.'),
-      p('Dir fehlt ein Buch? Schreib mir, welches du dir wünschst. Titel und Autor genügen.'),
-      p('Wenn du magst, kannst du auch selbst an einem Buch mitarbeiten. Ich bereite die Spieltexte und Rätsel vor und schicke dir eine Anleitung mit fertigen Anweisungen (Prompts). Damit lässt du Bilder und Tonaufnahmen von einer KI erstellen. Das kostet beim KI-Anbieter etwas, je nach Umfang des Buchs meist zwischen 10 und 25 Euro. Diese Kosten kann ich leider nicht übernehmen, denn die Wunderstube ist ein Hobby, an dem ich nichts verdiene. Ich prüfe deine Dateien, und wenn alles passt, kommt das Buch ins Spiel.'),
-      p('Wichtig ist, dass wir das Buch verwenden dürfen. Gemeinfrei ist es in Deutschland in der Regel, wenn der Autor seit mehr als 70 Jahren tot ist, bei Übersetzungen auch der Übersetzer. Neuere Bücher gehen nur, wenn ihre Lizenz die Nutzung im Spiel erlaubt. Du bist unsicher? Schreib mir trotzdem, ich schaue nach.'),
-      p('Jeden Wunsch kann ich nicht erfüllen, und manches wird dauern. Aber ich freue mich über jede Nachricht.'),
-      p('Florian'),
-      $('button', { class: 'haupt', 'data-stumm': '', text: '✉ Florian schreiben', onclick: buchwunsch }),
-      $('h2', { text: 'Danke' }),
-      p('Dieses Spiel gäbe es nicht ohne die Menschen, die alte Bücher abschreiben, prüfen und frei ins Netz stellen. Herzlichen Dank an:'),
-      $('ul', { class: 'anleitung' },
-        $('li', {}, link('Projekt Gutenberg-DE', 'https://projekt-gutenberg.org/'), ' – die Bücher der Geschichten'),
-        $('li', {}, link('Project Gutenberg', 'https://www.gutenberg.org/'), ' – Fabeln von Lessing und Gellert, Max und Moritz, drei Geschichten von Lovecraft'),
-        $('li', {}, link('Wikisource', 'https://de.wikisource.org/'), ' – Märchen der Brüder Grimm, Fabeln von Wilhelm Hey und eine Geschichte von Lovecraft')),
-      $('h2', { text: 'Hinweis zu den Geschichten' }),
-      HINWEIS.map(p), p(ALTER), buecher.filter(b => b.altersHinweis).map(b => p(`${b.titel}: ${b.altersHinweis}`)),
-      $('h2', { text: 'Impressum' }),
-      $('p', { style: 'white-space:pre-line', text: ANBIETER.join('\n') }),
-      p(`E-Mail: ${KONTAKT}`),
-      $('h2', { text: 'Datenschutz' }),
-      p('Der Spielstand bleibt auf diesem Gerät. Nur wenn du die Google-Synchronisation einschaltest, wird er zusätzlich in einem versteckten App-Ordner deines Google Drive gespeichert, auf den nur dieses Spiel zugreift. Es gibt keine Werbung und keine Auswertung deines Spielverhaltens.'),
-      link('Datenschutzerklärung', 'datenschutz.html'),
+      sek('Welches Buch fehlt dir?',
+        p('Mit der Wunderstube möchte ich alte Geschichten und kleine Spiele verbinden. Am schönsten fände ich es, wenn daraus ein Gemeinschaftsprojekt wird, für alle, die gern lesen.'),
+        p('Dir fehlt ein Buch? Schreib mir, welches du dir wünschst. Titel und Autor genügen.'),
+        p('Wenn du magst, kannst du auch selbst an einem Buch mitarbeiten. Ich bereite die Spieltexte und Rätsel vor und schicke dir eine Anleitung mit fertigen Anweisungen (Prompts). Damit lässt du Bilder und Tonaufnahmen von einer KI erstellen. Das kostet beim KI-Anbieter etwas, je nach Umfang des Buchs meist zwischen 10 und 25 Euro. Diese Kosten kann ich leider nicht übernehmen, denn die Wunderstube ist ein Hobby, an dem ich nichts verdiene. Ich prüfe deine Dateien, und wenn alles passt, kommt das Buch ins Spiel.'),
+        p('Wichtig ist, dass wir das Buch verwenden dürfen. Gemeinfrei ist es in Deutschland in der Regel, wenn der Autor seit mehr als 70 Jahren tot ist, bei Übersetzungen auch der Übersetzer. Neuere Bücher gehen nur, wenn ihre Lizenz die Nutzung im Spiel erlaubt. Du bist unsicher? Schreib mir trotzdem, ich schaue nach.'),
+        p('Jeden Wunsch kann ich nicht erfüllen, und manches wird dauern. Aber ich freue mich über jede Nachricht.'),
+        p('Florian'),
+        $('button', { class: 'haupt', 'data-stumm': '', text: '✉ Florian schreiben', onclick: buchwunsch })),
+      sek('Danke',
+        p('Dieses Spiel gäbe es nicht ohne die Menschen, die alte Bücher abschreiben, prüfen und frei ins Netz stellen. Herzlichen Dank an:'),
+        $('ul', { class: 'anleitung' },
+          $('li', {}, link('Projekt Gutenberg-DE', 'https://projekt-gutenberg.org/'), ' – viele der deutschen Buchtexte'),
+          $('li', {}, link('Project Gutenberg', 'https://www.gutenberg.org/'), ' – Fabeln von Lessing und Gellert, Max und Moritz, „Tom Sawyers Abenteuer“ und die meisten englischen Originale'),
+          $('li', {}, link('Wikisource', 'https://de.wikisource.org/'), ' – Märchen der Brüder Grimm, Fabeln von Wilhelm Hey und eine Geschichte von Lovecraft'),
+          $('li', {}, link('Deutsches Textarchiv', 'https://www.deutschestextarchiv.de/'), ' – „Auf zwei Planeten“'),
+          $('li', {}, 'Universitäts- und Landesbibliothek Münster – die eingescannte Ausgabe der „Zeitmaschine“'),
+          $('li', {}, 'Peter Watts – „Blindsight“, von ihm selbst frei ins Netz gestellt'))),
+      sek('Hinweis zu den Geschichten',
+        HINWEIS.map(p), p(ALTER), buecher.filter(b => b.altersHinweis).map(b => p(`${b.titel}: ${b.altersHinweis}`))),
+      sek('Impressum',
+        $('p', { style: 'white-space:pre-line', text: ANBIETER.join('\n') }),
+        p(`E-Mail: ${KONTAKT}`)),
+      sek('Datenschutz',
+        p('Der Spielstand bleibt auf diesem Gerät. Nur wenn du die Google-Synchronisation einschaltest, wird er zusätzlich in einem versteckten App-Ordner deines Google Drive gespeichert, auf den nur dieses Spiel zugreift. Es gibt keine Werbung und keine Auswertung deines Spielverhaltens.'),
+        link('Datenschutzerklärung', 'datenschutz.html')),
       versionZeile()
     );
     vorleseKnoepfe(schirm);
     Spiel.zeige(schirm);
   }
-  // Neben jede Überschrift ein 🔊: spielt die Aufnahme des Abschnitts (audio/spiel/, js/spieltexte-audio.js: Überschrift → Datei).
+  // Oben in jedem aufgeklappten Abschnitt „🔊 Vorlesen“: spielt die Aufnahme des Abschnitts (audio/spiel/, js/spieltexte-audio.js: Überschrift → Datei).
   // Texte hier geändert? Dann neu vertonen: tools/hoerfassung/vertonen.py (siehe LIESMICH.md).
   const spielAudio = titel => (window.WUNDERSTUBE_SPIELTEXTE || {})[titel];
   function vorleseKnoepfe(schirm) {
     let aktiv = null;
-    const zuruecksetzen = () => { if (aktiv) { aktiv.textContent = '🔊'; aktiv.setAttribute('aria-label', aktiv.dataset.label); aktiv = null; } };
-    schirm.querySelectorAll('h2').forEach(h => {
-      const titel = h.textContent, audio = spielAudio(titel);
+    const zuruecksetzen = () => { if (aktiv) { aktiv.textContent = '🔊 Vorlesen'; aktiv.setAttribute('aria-label', aktiv.dataset.label); aktiv = null; } };
+    schirm.querySelectorAll('details').forEach(d => {
+      const titel = d.querySelector('h2').textContent, audio = spielAudio(titel);
       if (!audio) return;
       const label = `Abschnitt „${titel}“ vorlesen`;
-      const k = $('button', { class: 'abschnitt-vorlesen', 'aria-label': label, 'data-label': label, text: '🔊', onclick: () => {
+      const k = $('button', { class: 'abschnitt-vorlesen', 'aria-label': label, 'data-label': label, 'data-stumm': '', text: '🔊 Vorlesen', onclick: () => {
         if (aktiv === k) { Spiel.vorlesen.stopp(); zuruecksetzen(); return; }
         zuruecksetzen();
-        aktiv = k; k.textContent = '⏹'; k.setAttribute('aria-label', 'Vorlesen stoppen');
+        aktiv = k; k.textContent = '⏹ Stopp'; k.setAttribute('aria-label', 'Vorlesen stoppen');
         Spiel.vorlesen.sprechen(audio, () => { if (aktiv === k) zuruecksetzen(); });
       } });
-      h.append(' ', k);
+      d.querySelector('.ueber-inhalt').prepend(k);
+      d.addEventListener('toggle', () => { if (!d.open && aktiv === k) k.click(); }); // zugeklappt: nicht unsichtbar weiterlesen
     });
   }
   // Versteckter Testmodus: 7× schnell auf die Versionszeile tippen schaltet ihn ein bzw. aus (Gerät, kein Spielstand).
