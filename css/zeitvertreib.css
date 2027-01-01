@@ -364,7 +364,10 @@
 .zw-hilfe { line-height: 1.3; }
 .zw-text { display: flex; flex-direction: column; gap: 4px; min-height: 0; overflow-y: auto; }
 .zw-text > * { flex: none; }
+/* Passt die Erklärung nicht ganz hin, zeigt ein Schatten unten, dass man weiterwischen kann */
+.zw-text { background: linear-gradient(var(--papier) 40%, transparent) bottom / 100% 36px no-repeat local, linear-gradient(transparent, rgba(60, 40, 15, .38)) bottom / 100% 10px no-repeat scroll; }
 .zw-jetzt, .zw-machen { flex: none; }
+@media (max-height: 700px) { .zw-kasten { min-height: 170px; } }
 @media (max-height: 760px) { .zw-ziel { order: 1; } .zw-hilfe { font-size: .86rem; gap: 3px; padding: 6px 10px; } .zw-ziel { font-size: .8rem; } }
 @media (max-width: 400px) { .zw-kasten ~ .fr-knoepfe { gap: 5px; } .zw-kasten ~ .fr-knoepfe button { padding: 6px 7px; font-size: .88rem; } }
 .zw-ziel { font-size: .84rem; color: #5b4a36; }
