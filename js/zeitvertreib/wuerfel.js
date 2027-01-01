@@ -7,6 +7,29 @@
   // je Fläche: [Farbe, Symbol mit Artikel im Dativ, Farbname]
   const FLAECHE = [['#e3b740', 'der Sonne', 'gelb'], ['#b23a34', 'dem Rubin', 'rot'], ['#4f8a3c', 'dem Kleeblatt', 'grün'], ['#f3ecdc', 'der Kompassrose', 'weiß'], ['#e08432', 'dem Steuerrad', 'orange'], ['#2f62a0', 'dem Schneestern', 'blau']];
   const SCHRITTE = ['Kreuz der Kompassrose', 'Ecken der Kompassrose', 'Kanten in der mittleren Reihe', 'Kreuz der Sonne', 'Kanten der Sonne', 'Ecken der Sonne an ihren Platz', 'Ecken der Sonne drehen'];
+  const NAME = f => FLAECHE[f][1].split(' ')[1], STEIN = f => f.map(NAME).join(' + ');
+  const ZIEL = ['Ziel: unten ein Kreuz aus Kompassrosen, und jede Kante passt auch zu ihrer Seite. Darauf baut alles Weitere auf.', 'Ziel: die vier Ecken unten einsetzen. Dann ist die unterste Reihe fertig.', 'Ziel: die vier Kanten der mittleren Reihe einsetzen. Dann fehlt nur noch oben.',
+    'Ziel: oben ein Kreuz aus Sonnen. Ob die Kanten zu ihren Seiten passen, ist noch egal.', 'Ziel: Die vier Kanten des Sonnenkreuzes sollen zu ihren Seiten passen.', 'Ziel: Jede obere Ecke kommt an ihren Platz. Verdreht darf sie noch sein.', 'Ziel: die oberen Ecken an Ort und Stelle drehen, bis überall die Sonne oben liegt.'];
+  // Je Teil des Lösungswegs: [Überschrift, warum gerade jetzt]. Die Aussagen prüft tools/wunderstube/wuerfel.mjs.
+  const KREUZ = { punkt: 'Oben liegt erst die Mitte richtig. Das Muster macht daraus einen Winkel, danach eine Linie, danach das Kreuz.', winkel: 'Die Sonnenkanten bilden einen Winkel, er muss hinten links liegen. Das Muster macht daraus eine Linie.', linie: 'Die Sonnenkanten bilden eine Linie, sie muss quer liegen. Das Muster macht daraus das Kreuz.' };
+  const SINN = {
+    kreuz: t => [`Kante holen: ${STEIN(t.f)}`, 'Hier gibt es kein festes Muster. Das ist ein kurzer Weg, der diese Kante an ihren Platz bringt und fertige Kanten am Ende heil lässt.'],
+    eckeRaus: t => [`Ecke herausholen: ${STEIN(t.f)}`, 'Sie steckt unten falsch. Das Muster hebt sie nach oben, von dort wird sie neu eingesetzt.'],
+    eckeHin: t => [`Oben drehen für die Ecke ${STEIN(t.f)}`, 'So kommt sie über ihren Platz. Dabei dreht sich nur die obere Reihe, unten bleibt alles heil.'],
+    eckeRein: t => [`Ecke einsetzen: ${STEIN(t.f)}`, 'Jede Runde holt die Ecke heraus, dreht sie ein Stück und setzt sie wieder ein. Nach jeder Runde ist das übrige Fertige unten wieder heil.'],
+    kanteRaus: t => [`Kante herausholen: ${STEIN(t.f)}`, 'Sie steckt in der mittleren Reihe falsch. Das Muster bringt sie nach oben, von dort wird sie neu eingesetzt.'],
+    kanteHin: t => [`Oben drehen für die Kante ${STEIN(t.f)}`, 'So steht ihr vorderes Symbol über der passenden Mitte. Erst dann passt das nächste Muster.'],
+    kanteRechts: t => [`Kante nach rechts einsetzen: ${STEIN(t.f)}`, 'Das Muster holt kurz die Ecke darunter heraus, verbindet sie mit der Kante und setzt beide zusammen ein. Unten ist danach alles wieder heil.'],
+    kanteLinks: t => [`Kante nach links einsetzen: ${STEIN(t.f)}`, 'Das Muster holt kurz die Ecke darunter heraus, verbindet sie mit der Kante und setzt beide zusammen ein. Unten ist danach alles wieder heil.'],
+    kreuzOben: t => ['Sonnenkreuz bauen', KREUZ[t.lage]],
+    sonneHin: () => ['Oben drehen', 'So liegen die Kanten richtig für das nächste Muster.'],
+    sonneKante: () => ['Drei Sonnenkanten tauschen', 'Das Muster lässt drei Kanten im Kreis die Plätze tauschen. Das Kreuz und die unteren Reihen bleiben heil.'],
+    sonneEnde: () => ['Oben drehen', 'Die Reihenfolge stimmt schon. Jetzt dreht sich das Kreuz nur noch passend zu den Seiten.'],
+    eckenTausch: () => ['Drei Ecken tauschen', 'Die Ecke vorne rechts oben bleibt stehen, die drei anderen tauschen im Kreis die Plätze.'],
+    eckeDrehen: t => [`Ecke drehen: ${STEIN(t.f)}`, 'Je zwei Runden drehen die Ecke vorne rechts oben um ein Drittel. Unten gerät dabei etwas durcheinander, das ordnet sich am Ende von selbst.'],
+    naechsteEcke: () => ['Oben drehen zur nächsten Ecke', 'Nur die obere Reihe dreht sich, bis die nächste verdrehte Ecke vorne rechts steht. Den ganzen Würfel dabei nicht drehen.'],
+    ende: () => ['Oben zurechtdrehen', 'Alle Ecken stimmen. Die obere Reihe muss nur noch zu den Seiten passen.']
+  };
   // Symbole in einem Feld 48 × 48 um die Mitte (0,0): [Pfad, Füllung, Linie, Linienstärke]
   const strahlen = (n, innen, aussen, ab = 0) => Array.from({ length: n }, (_, i) => { const a = (i / n) * Math.PI * 2 + ab, c = Math.cos(a), s = Math.sin(a); return `M${(c * innen).toFixed(1)} ${(s * innen).toFixed(1)}L${(c * aussen).toFixed(1)} ${(s * aussen).toFixed(1)}`; }).join('');
   const vier = f => [0, 1, 2, 3].map(f).join('');
@@ -28,7 +51,7 @@
     auf: (A, p) => [A[0] * p[0] + A[1] * p[1] + A[2] * p[2], A[3] * p[0] + A[4] * p[1] + A[5] * p[2], A[6] * p[0] + A[7] * p[1] + A[8] * p[2]],
     glatt(A) { const n = v => { const l = Math.hypot(...v); return v.map(q => q / l); }, a = n(A.slice(0, 3)); let b = A.slice(3, 6); const d = a[0] * b[0] + a[1] * b[1] + a[2] * b[2]; b = n(b.map((q, i) => q - d * a[i])); return [...a, ...b, a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a[0] * b[1] - a[1] * b[0]]; }
   };
-  const ANSICHT = () => M.mal(M.dreh(0, 0.52), M.dreh(1, -0.62));
+  const ANSICHT = (k = 0) => M.mal(M.mal(M.dreh(0, 0.52), M.dreh(1, -0.62)), M.dreh(1, -k * Math.PI / 2)); // k: welche Seite (F R B L) vorne liegt
   const umkehr = m => m[0] === 'm' ? 'm' + m[1] + (m[2] === '+' ? '-' : '+') : m[1] === '2' ? m : m[1] === "'" ? m[0] : m + "'";
   // Mittelscheibe = beide Außenschichten entgegen + ganzer Würfel
   function scheibe(m) {
@@ -46,7 +69,7 @@
     kurz: 'Sechs Seiten, sechs Symbole, viele Wege',
     regeln: 'Jede Seite gehört einem Symbol: Sonne, Rubin, Kleeblatt, Kompassrose, Steuerrad und Schneestern. Ordne den Würfel so, dass auf jeder Seite nur ein Symbol liegt.\n' +
       'Wisch über den Würfel, um eine Reihe oder Spalte zu drehen. Wisch daneben auf der freien Fläche, um ihn von allen Seiten anzusehen.\n' +
-      '„Hilfe“ zeigt dir Schritt für Schritt den nächsten Zug. „Anleitung“ erklärt, wie man einen Zauberwürfel löst.\n' +
+      '„Hilfe“ zeigt dir den aktuellen Schritt, das Muster der Züge und wozu es gut ist. „Ausrichten“ dreht den Würfel dazu so, wie das Muster ihn braucht. „Anleitung“ erklärt den ganzen Lösungsweg.\n' +
       'Du kannst jederzeit aufhören: Der Würfel bleibt, wie er ist.',
     stand(d) { return [d.spiel && d.spiel.gemischt ? 'angefangen' : '', d.geloest ? `${d.geloest}-mal gelöst` : ''].filter(Boolean).join(' · ') || 'noch nicht gelöst'; },
     starten(feld, ctx) {
@@ -60,14 +83,14 @@
 
       const cv = $('canvas', { class: 'zw-bild', role: 'img', 'aria-label': 'Zauberwürfel' }), x = cv.getContext('2d'), kasten = $('div', { class: 'zw-kasten' }, cv);
       const tafel = $('div', { class: 'zw-hilfe', hidden: true });
-      const knHilfe = $('button', { text: 'Hilfe', 'aria-pressed': 'false', onclick: () => { hilfeOffen = !hilfeOffen; hilfeZeigen(); } });
+      const knHilfe = $('button', { text: 'Hilfe', 'aria-pressed': 'false', onclick: () => { hilfeOffen = !hilfeOffen; hilfeZeigen(); kopf(); } });
       feld.append(kasten, tafel, $('div', { class: 'fr-knoepfe' },
         $('button', { class: 'haupt', text: 'Mischen', onclick: () => neu() }), knHilfe, $('button', { text: 'Anleitung', onclick: anleitung }),
-        $('button', { text: 'Gerade', 'aria-label': 'Ansicht gerade stellen', onclick: () => { if (!beschaeftigt()) { st.vm = ANSICHT(); sichern(); malen(); } } })));
+        $('button', { text: 'Ausrichten', onclick: () => { if (beschaeftigt() || mischt) return; if (!geloest(st.c)) hilfeOffen = true; hilfeZeigen(); kopf(); ausrichten(stelle ? stelle.t.k : 0); } })));
 
       // ---------- Anzeige ----------
-      let W = 0, H = 0, S0 = 1, aktiv = null, reihe = [], leucht = -1, leuchtT = 0, flaechen = [], bild = 0, letzte = 0, an = true, hilfeOffen = false, plan = null, mischt = false;
-      const beschaeftigt = () => !!aktiv || reihe.length > 0;
+      let W = 0, H = 0, S0 = 1, aktiv = null, reihe = [], leucht = -1, leuchtT = 0, flaechen = [], bild = 0, letzte = 0, an = true, hilfeOffen = false, plan = null, stelle = null, blick = null, mischt = false;
+      const beschaeftigt = () => !!aktiv || !!blick || reihe.length > 0;
       const plus = (a, b, k) => [a[0] + b[0] * k, a[1] + b[1] * k, a[2] + b[2] * k];
       const AUFKLEBER = CB.ST.map((s, a) => ({ a, c: s.c.map(Math.round), n: s.n })), STEINE = [];
       for (let i = -1; i <= 1; i++) for (let j = -1; j <= 1; j++) for (let k = -1; k <= 1; k++) if (i || j || k) STEINE.push({ c: [i, j, k], s: AUFKLEBER.filter(t => t.c[0] === i && t.c[1] === j && t.c[2] === k) });
@@ -105,10 +128,19 @@
         const f = CB.FACE[m[0]]; return { m, ax: f[0], l: f[1], s: f[2] * (m[1] === "'" ? -1 : 1), winkel: m[1] === '2' ? Math.PI : Math.PI / 2 };
       }
       function drehen(m, danach, dauer) { reihe.push({ m, danach, dauer: dauer || (m[1] === '2' ? 0.34 : 0.22) }); if (!bild) { letzte = 0; bild = requestAnimationFrame(takt); } }
+      // Ganzen Würfel weich drehen, bis Seite k vorne liegt (ist kein Zug)
+      function ausrichten(k) {
+        const ziel = ANSICHT(k), gleich = ziel.reduce((a, v, i) => a + v * st.vm[i], 0); if (gleich > 2.999) return; // 3 = schon richtig, −1 = genau umgedreht: dann über die Nachbarseite
+        blick = { von: st.vm, t: 0, ziele: gleich < 0 ? [ANSICHT(k + 1), ziel] : [ziel] }; if (!bild) { letzte = 0; bild = requestAnimationFrame(takt); }
+      }
       function takt(t) {
         bild = 0; if (!an) return; const dt = letzte ? Math.min(0.1, (t - letzte) / 1000) : 0.016; letzte = t;
         if (leuchtT > 0) { leuchtT -= dt; if (leuchtT <= 0) leucht = -1; }
-        if (!aktiv && reihe.length && leuchtT <= 0) { const z = reihe.shift(); aktiv = Object.assign(zerlegen(z.m), z, { t: 0 }); }
+        if (blick) {
+          blick.t += WsFx.ruhig ? 1 : dt / 0.3; const w = Math.min(1, blick.t), e = w * w * (3 - 2 * w), z = blick.ziele[0]; st.vm = M.glatt(blick.von.map((v, i) => v + (z[i] - v) * e));
+          if (w >= 1) { st.vm = z; blick.ziele.shift(); if (blick.ziele.length) { blick.von = z; blick.t = 0; } else { blick = null; sichern(); if (hilfeOffen) hilfeZeigen(); } }
+        }
+        if (!aktiv && !blick && reihe.length && leuchtT <= 0) { const z = reihe.shift(); aktiv = Object.assign(zerlegen(z.m), z, { t: 0 }); }
         if (aktiv) { aktiv.t += WsFx.ruhig ? 1 : dt / aktiv.dauer; if (aktiv.t >= 1) { const A = aktiv; aktiv = null; anwenden(st, A.m); if (A.danach) A.danach(A.m); } }
         malen();
         if (!bild && (beschaeftigt() || leuchtT > 0)) bild = requestAnimationFrame(takt);
@@ -117,7 +149,7 @@
       // ---------- Spiel ----------
       function kopf() {
         ctx.anzeige(st.gemischt || st.zuege ? `${st.zuege} ${st.zuege === 1 ? 'Zug' : 'Züge'}` : '');
-        ctx.aufgabe(mischt ? 'Der Würfel wird gemischt …' : geloest(st.c) ? 'Geordnet. Tippe auf „Mischen“.' : 'Auf dem Würfel wischen dreht eine Reihe, daneben den ganzen Würfel.' + (d.best && d.best.zuege ? ` Bestwert ${d.best.zuege} Züge.` : ''));
+        ctx.aufgabe(hilfeOffen ? '' : mischt ? 'Der Würfel wird gemischt …' : geloest(st.c) ? 'Geordnet. Tippe auf „Mischen“.' : 'Auf dem Würfel wischen dreht eine Reihe, daneben den ganzen Würfel.' + (d.best && d.best.zuege ? ` Bestwert ${d.best.zuege} Züge.` : ''));
         ctx.rueck(rueck, st.hist.length > 0 && !mischt);
       }
       function nachZug(m, zurueck) {
@@ -146,18 +178,41 @@
 
       // ---------- Hilfe ----------
       const zugText = m => { const f = SEITEN.indexOf(m[0]); return `Seite mit ${FLAECHE[f][1]} (${FLAECHE[f][2]}, ${lageVon(st.vm, f)}) ${m[1] === '2' ? 'halb herum' : m[1] === "'" ? 'gegen den Uhrzeigersinn' : 'im Uhrzeigersinn'}`; };
+      const VORN = ['F', 'R', 'B', 'L'].map(f => SEITEN.indexOf(f)), richtig = k => lageVon(st.vm, VORN[k]) === 'vorne' && lageVon(st.vm, VORN[(k + 1) % 4]) === 'rechts' && lageVon(st.vm, 0) === 'oben';
       function hilfeZeigen() {
         knHilfe.setAttribute('aria-pressed', String(hilfeOffen));
         if (!hilfeOffen || geloest(st.c)) { hilfeOffen = false; knHilfe.setAttribute('aria-pressed', 'false'); tafel.hidden = true; return; }
         const k = st.c.join('');
-        if (!plan || plan.k !== k) { try { plan = { k, z: CBS.solve(Int8Array.from(st.c)).flatMap(q => q.seq.map(m => ({ m, st: q.st }))) }; } catch (e) { plan = null; tafel.hidden = true; return; } }
-        const jetzt = plan.z[0], rest = plan.z.filter(q => q.st === jetzt.st).length;
+        // Der Weg bleibt stehen, solange der Würfel irgendwo auf ihm liegt: auch beim eigenen Wischen, nach halben Drehungen und nach ↺
+        // Kommt ein Stand zweimal vor (O, dann O’), gilt der weiter vorne liegende, sonst liefe die Hilfe im Kreis
+        const fern = o => (o.i > plan.i ? o.i - plan.i : plan.i - o.i + 1.01);
+        let da = plan && plan.orte.filter(o => o.k === k).sort((p, q) => fern(p) - fern(q))[0];
+        if (!da) { try { plan = wegPlanen(); da = plan.orte[0]; } catch (e) { plan = stelle = null; tafel.hidden = true; return; } }
+        plan.i = da.i; stelle = da; const { t, n, m } = da, L = t.muster.length, runde = Math.floor(n / L), [titel, warum] = SINN[t.art](t), fest = L > 3 && t.art !== 'kreuz', teile = plan.weg.filter(q => q.st === t.st);
+        const zeichen = t.muster.map((z, i) => $('span', { class: i < n % L ? 'war' : i === n % L ? 'jetzt' : '', text: CBS.buchstabe(i === n % L ? m : z, t.k) }));
         tafel.hidden = false;
-        tafel.replaceChildren(...[$('b', { text: `Schritt ${jetzt.st + 1} von 7: ${SCHRITTE[jetzt.st]}` }), $('span', { text: `${zugText(jetzt.m)}. ${rest > 1 ? `Noch ${rest} Züge in diesem Schritt.` : 'Letzter Zug in diesem Schritt.'}` }),
-          $('button', { class: 'haupt', text: 'Diesen Zug machen', onclick: () => { if (beschaeftigt() || mischt) return; st.hilfe = true; leucht = SEITEN.indexOf(jetzt.m[0]); leuchtT = WsFx.ruhig ? 0.1 : 0.8; drehen(jetzt.m, m => { if (plan && plan.z[0] === jetzt) { plan.z.shift(); plan.k = st.c.join(''); } nachZug(m); }); } })]);
+        tafel.replaceChildren(...[
+          $('div', { class: 'zw-text' }, [$('b', { text: `Schritt ${t.st + 1} von 7: ${SCHRITTE[t.st]}` }), $('span', { class: 'zw-ziel', text: ZIEL[t.st] }),
+          $('div', { class: 'zw-muster' }, [$('b', { text: titel }), $('small', { text: [`Teil ${teile.indexOf(t) + 1} von ${teile.length}`, t.mal > 1 ? `Runde ${runde + 1} von ${t.mal}` : ''].filter(Boolean).join(' · ') }), $('div', { class: 'zw-zuege', role: 'img', 'aria-label': 'Zugfolge ' + t.muster.map(z => CBS.buchstabe(z, t.k)).join(' ') }, zeichen)]),
+          $('span', { text: warum })]), $('span', { class: 'zw-jetzt', text: `Jetzt ${CBS.buchstabe(m, t.k)}: ${zugText(m)}.${richtig(t.k) ? '' : ' Damit die Buchstaben passen, tippe auf „Ausrichten“.'}` }),
+          $('div', { class: 'zw-machen' }, [$('button', { class: 'haupt', text: 'Diesen Zug machen', onclick: () => machen(1) }), L - n % L > 1 ? $('button', { text: fest ? (t.mal > 1 ? 'Ganze Runde' : 'Ganzes Muster') : 'Alle Züge', onclick: () => machen(L - n % L) }) : null].filter(Boolean))]);
+      }
+      // Weg mit allen Ständen dazwischen: orte = [{ k Stand, i laufende Nummer, t Teil, n Zug im Teil, m was jetzt zu drehen ist }]
+      function wegPlanen() {
+        const weg = CBS.weg(Int8Array.from(st.c)), orte = []; let c = Int8Array.from(st.c), i = 0;
+        for (const t of weg) t.m.forEach((m, n) => {
+          orte.push({ k: c.join(''), i, t, n, m }); if (m[1] === '2') for (const h of [m[0], m[0] + "'"]) orte.push({ k: CB.mv(c, h).join(''), i: i + 0.5, t, n, m: h }); c = CB.mv(c, m); i++;
+        });
+        return { weg, orte, i: 0 };
+      }
+      function machen(anzahl) {
+        if (beschaeftigt() || mischt || !stelle) return; const { t, n, m } = stelle; st.hilfe = true;
+        if (n === 0) ausrichten(t.k); // zu Beginn eines Teils so halten, dass die Buchstaben stimmen
+        leucht = SEITEN.indexOf(m[0]); leuchtT = WsFx.ruhig ? 0.1 : 0.8;
+        for (let i = 0; i < anzahl; i++) drehen(i ? t.m[n + i] : m, z => nachZug(z), anzahl > 1 ? 0.5 : 0);
       }
       function anleitung() {
-        const A = [['Vorbereitung', 'Halte den Würfel mit der Sonne oben und der Kompassrose unten. Die Mitten bewegen sich nie: Sie bestimmen, welches Symbol auf ihre Seite gehört.\nIn den Zugfolgen steht O für oben, U für unten, R für rechts, L für links, V für vorne. Der Buchstabe allein heißt: eine Vierteldrehung im Uhrzeigersinn, von außen auf die Seite gesehen. Ein Strich (R’) heißt gegen den Uhrzeigersinn, eine 2 (V2) eine halbe Drehung.'],
+        const A = [['Vorbereitung', 'Halte den Würfel mit der Sonne oben und der Kompassrose unten. Die Mitten bewegen sich nie: Sie bestimmen, welches Symbol auf ihre Seite gehört.\nIn den Zugfolgen steht O für oben, U für unten, R für rechts, L für links, V für vorne, H für hinten. Der Buchstabe allein heißt: eine Vierteldrehung im Uhrzeigersinn, von außen auf die Seite gesehen. Ein Strich (R’) heißt gegen den Uhrzeigersinn, eine 2 (V2) eine halbe Drehung.'],
           [SCHRITTE[0], 'Sammle die vier Kanten mit der Kompassrose zuerst oben rund um die Sonne. Dreh dann oben, bis das zweite Symbol einer Kante über seiner Mitte steht, und dreh diese Seite halb herum (V2). Die Kante landet unten richtig.'],
           [SCHRITTE[1], 'Such oben eine Ecke mit Kompassrose. Dreh oben, bis sie über ihrem Platz vorne rechts unten steht. Dann wiederhole R O R’ O’, bis sie richtig sitzt, höchstens sechsmal. Steckt eine Ecke falsch unten, holt dieselbe Folge sie heraus.'],
           [SCHRITTE[2], 'Such oben eine Kante ohne Sonne. Dreh oben, bis ihr vorderes Symbol zur vorderen Mitte passt. Muss sie nach rechts: O R O’ R’ O’ V’ O V. Muss sie nach links: O’ L’ O L O V O’ V’.'],
@@ -194,7 +249,7 @@
       return {
         neu,
         stopp() { if (!an) return; an = false; cancelAnimationFrame(bild); if (mischt) { [aktiv, ...reihe].filter(Boolean).forEach(z => anwenden(st, z.m)); mischt = false; sichern(); } if (waechter) waechter.disconnect(); else window.removeEventListener('resize', messen); },
-        _test: { st, drehen: m => drehen(m, z => nachZug(z)), beschaeftigt: () => beschaeftigt() || mischt, plan: () => { hilfeOffen = true; hilfeZeigen(); return tafel; }, setze(c) { st.c = Int8Array.from(c); st.gemischt = true; malen(); kopf(); }, wischZug, treffer }
+        _test: { st, stelle: () => stelle, drehen: m => drehen(m, z => nachZug(z)), beschaeftigt: () => beschaeftigt() || mischt, plan: () => { hilfeOffen = true; hilfeZeigen(); return tafel; }, setze(c) { st.c = Int8Array.from(c); st.gemischt = true; malen(); kopf(); }, wischZug, treffer }
       };
     }
   });
