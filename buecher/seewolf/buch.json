@@ -35,6 +35,10 @@
   "quelleText": "„Der Seewolf“ (The Sea-Wolf, 1904) von Jack London, aus dem Englischen von Erwin Magnus.",
   "quellen": [
     {
+      "titel": "Der Seewolf (Magnus 1937)",
+      "url": "https://projekt-gutenberg.org/authors/jack-london/books/der-seewolf"
+    },
+    {
       "titel": "The Sea-Wolf (1904)",
       "url": "https://www.gutenberg.org/ebooks/1074"
     }

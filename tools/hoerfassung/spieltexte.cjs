@@ -3,7 +3,7 @@
 // Sprechtext = angezeigter Text; nur Bildzeichen werden durch ihren Namen ersetzt. Zeilen mit data-stumm (Version) fallen weg.
 // Aufruf: node tools/hoerfassung/spieltexte.cjs (auch aus tools/bundle.mjs)
 const { chromium } = require('playwright'); const path = require('path'), fs = require('fs');
-const WORTE = [['mit 📜', 'mit dem Schriftrollen-Symbol'], ['Über 🎧', 'Über das Kopfhörer-Symbol'], ['⚙ Einstellungen → Vorlesen', 'Einstellungen, Vorlesen,']];
+const WORTE = [['Mit 📜', 'Mit dem Schriftrollen-Symbol'], ['Über 🎧', 'Über das Kopfhörer-Symbol'], ['⚙ Einstellungen → Vorlesen', 'Einstellungen, Vorlesen,'], ['⚙ Einstellungen → Speicherplatz', 'Einstellungen, Speicherplatz,']];
 const PROBE = 'So klingt die Stimme in dem Tempo, das du eingestellt hast.';
 (async () => {
   const b = await chromium.launch();
@@ -14,9 +14,10 @@ const PROBE = 'So klingt die Stimme in dem Tempo, das du eingestellt hast.';
     const roh = await p.evaluate(() => {
       Menue.ueber();
       const aus = {};
-      for (const h of document.querySelectorAll('.ueber h2')) {
-        const titel = h.firstChild.textContent, zeilen = [];
-        for (let n = h.nextElementSibling; n && n.tagName !== 'H2'; n = n.nextElementSibling) {
+      for (const d of document.querySelectorAll('.ueber details')) {
+        d.open = true; // zugeklappt liefert innerText keine Zeilen
+        const titel = d.querySelector('h2').textContent, zeilen = [];
+        for (const n of d.querySelector('.ueber-inhalt').children) {
           if ('stumm' in n.dataset) continue;
           zeilen.push(...n.innerText.split('\n').map(z => z.trim()).filter(Boolean));
         }

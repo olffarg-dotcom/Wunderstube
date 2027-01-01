@@ -35,6 +35,14 @@
   "quelleText": "„Späte Rache“ (A Study in Scarlet, 1887) und „Das Zeichen der Vier“ (The Sign of the Four, 1890) von Arthur Conan Doyle, aus dem Englischen von Margarethe Jacobi, Verlag Robert Lutz, Stuttgart.",
   "quellen": [
     {
+      "titel": "Späte Rache (Jacobi)",
+      "url": "https://projekt-gutenberg.org/authors/arthur-conan-doyle/books/spaete-rache"
+    },
+    {
+      "titel": "Das Zeichen der Vier (Jacobi 1906)",
+      "url": "https://projekt-gutenberg.org/authors/arthur-conan-doyle/books/das-zeichen-der-vier-2"
+    },
+    {
       "titel": "A Study in Scarlet (1887)",
       "url": "https://www.gutenberg.org/ebooks/244"
     },

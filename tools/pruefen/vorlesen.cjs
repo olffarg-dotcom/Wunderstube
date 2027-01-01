@@ -68,9 +68,10 @@ const ok = (n, w) => { if (!w) schlecht++; console.log((w ? '✓ ' : '✗ ') + n
   await kn.click(); await p.waitForTimeout(500); await bisEnde(); await p.waitForTimeout(1500); ok('Zugabe läuft nicht von selbst', await letzte() === `${nid}_szene.m4a` && await an() === '');
   await p.screenshot({ path: '/tmp/mehr.png' });
   // Über das Spiel
-  await p.evaluate(() => Menue.ueber()); const n = await p.locator('.ueber h2').count(), k = await p.locator('.abschnitt-vorlesen').count();
+  await p.evaluate(() => Menue.ueber()); const n = await p.locator('.ueber details').count(), k = await p.locator('.abschnitt-vorlesen').count();
   ok(`Über das Spiel: ${k} von ${n} Abschnitten mit Aufnahme`, n > 0 && k === n);
-  if (k) { await p.locator('.abschnitt-vorlesen').first().click(); await p.waitForTimeout(500); ok('… spielt', await letzte() === 'so-funktioniert-das-spiel.m4a' && (await p.locator('.abschnitt-vorlesen').first().textContent()) === '⏹'); }
+  if (k) { await p.locator('.ueber summary').first().click(); await p.locator('.abschnitt-vorlesen').first().click(); await p.waitForTimeout(500); ok('… spielt', await letzte() === 'so-funktioniert-das-spiel.m4a' && (await p.locator('.abschnitt-vorlesen').first().textContent()) === '⏹ Stopp');
+    await p.locator('.ueber summary').first().click(); await p.waitForTimeout(200); ok('… zuklappen hält an', (await p.locator('.abschnitt-vorlesen').first().textContent()) === '🔊 Vorlesen' && await p.evaluate(() => window.__ton.paused)); }
   // Einstellungen: nur noch Tempo
   await p.evaluate(() => { Einst.setzen('audioTempo', 1.25); Menue.einstellungen(); document.querySelectorAll('.einst-sek').forEach(d => d.open = /Vorlesen/.test(d.textContent.slice(0, 12))); });
   ok('Einstellungen ohne Gerätestimme', !/Gerätestimme|Langsam/.test(await p.textContent('.einstellungen')));

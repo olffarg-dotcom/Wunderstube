@@ -38,6 +38,10 @@
   "quelleText": "„Alice’s Abenteuer im Wunderland“ (Alice’s Adventures in Wonderland, 1865) von Lewis Carroll, aus dem Englischen von Antonie Zimmermann, 1869.",
   "quellen": [
     {
+      "titel": "Alice’s Abenteuer im Wunderland (Zimmermann 1869)",
+      "url": "https://projekt-gutenberg.org/authors/charles-lutwidge-dodgson/books/lewis-carroll-alices-abenteuer-im-wunderland"
+    },
+    {
       "titel": "Alice’s Adventures in Wonderland (1865)",
       "url": "https://www.gutenberg.org/ebooks/11"
     }

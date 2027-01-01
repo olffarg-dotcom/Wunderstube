@@ -20,7 +20,7 @@ STIMME = 'Charon'
 ZEICHEN_JE_BATCH = 60000
 GRENZE_TON, GRENZE_TEMPO, RUNDEN = 0.10, 0.10, 2  # Silbersee 15.12.: bei 7/8 % wären 45 % Ausreißer, bei 10/10 % etwa 25 %
 LAUTHEIT = -19
-PREIS = 4.5 / 1e6  # $ je Audio-Token im Batch bis 31.12.2026, danach 9 $ je Million
+PREIS = 9 / 1e6  # $ je Audio-Token im Batch seit 1.1.2027 (davor 4,5 $ je Million)
 GRENZE_DOLLAR = float(os.environ.get('GRENZE_DOLLAR', 0))  # freigegebene Höchstsumme, 0 = ohne Grenze
 
 
