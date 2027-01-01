@@ -15,7 +15,7 @@ window.KaterStrecken = function (E) {
     schritt(s, dt) {
       const G = E.G, v = s.ph === 'flug' ? Math.min(400, G.v * 1.15 + 50) : 140; s.t += dt; G.m += v * dt / 40;
       if (s.ph === 'ruf') { if (s.t > 1.15 && !s.da) { s.da = 1; E.ton('fertig'); E.funken(E.KX, E.GY - 105, '#a0e8f0', 16); } if (s.t > 2.1) { s.ph = 'flug'; s.t = 0; s.y = 70; s.vy = 150; G.y = 0; E.tafel('drache'); } return; }
-      const oben = E.GY - 50; s.vy += (E.halten ? 820 : -640) * dt; s.vy = Math.max(-250, Math.min(250, s.vy)); s.y += s.vy * dt; if (s.y < 38) { s.y = 38; s.vy = Math.max(0, s.vy); } if (s.y > oben) { s.y = oben; s.vy = Math.min(0, s.vy); }
+      const oben = Math.min(360, E.GY - 50); s.vy += (E.halten ? 820 : -640) * dt; s.vy = Math.max(-250, Math.min(250, s.vy)); s.y += s.vy * dt; if (s.y < 38) { s.y = 38; s.vy = Math.max(0, s.vy); } if (s.y > oben) { s.y = oben; s.vy = Math.min(0, s.vy); }
       s.n -= dt; if (s.n <= 0 && s.t < drache.dauer - 2.6) {
         const X = E.B + 60, art = Math.random(), luft = oben - 20; let mitte;
         if (art < 0.4) { const h = zuf(0.25, 0.52) * luft; s.ob.push({ art: 'zinne', x: X, h }); mitte = h + 75; if (luft - h > 190 && Math.random() < 0.5) s.ob.push({ art: 'wolke', x: X + 10, y: h + 175 }); }
