@@ -1,32 +1,27 @@
 {
 "so-funktioniert-das-spiel.m4a": {
-"hash": "325c46b8f0cd",
-"sek": 28.4,
+"hash": "eb9fa99e0279",
+"sek": 48.2,
 "gleichklang": true
 },
 "spielregeln-kurz-erklaert.m4a": {
-"hash": "e64d5fc7af1f",
-"sek": 65.4,
-"gleichklang": true
-},
-"hoerbuch.m4a": {
-"hash": "6fa275c78326",
-"sek": 24.8,
+"hash": "a2d1f3a45188",
+"sek": 86.0,
 "gleichklang": true
 },
 "mit-ki-gemacht.m4a": {
-"hash": "0ed6aaa4ea34",
-"sek": 67.9,
+"hash": "4a3c1146341a",
+"sek": 75.3,
 "gleichklang": true
 },
 "geschichten-und-quellen.m4a": {
-"hash": "40c75e220fae",
-"sek": 413.4,
+"hash": "6c2962d24bf7",
+"sek": 459.7,
 "gleichklang": true
 },
 "danke.m4a": {
-"hash": "62976d55886b",
-"sek": 28.5,
+"hash": "df5a15d57532",
+"sek": 39.8,
 "gleichklang": true
 },
 "hinweis-zu-den-geschichten.m4a": {
@@ -52,6 +47,11 @@
 "welches-buch-fehlt-dir.m4a": {
 "hash": "0d203f6d7a8c",
 "sek": 62.3,
+"gleichklang": true
+},
+"hoerbuch-und-buch.m4a": {
+"hash": "35c6cabc6628",
+"sek": 76.3,
 "gleichklang": true
 }
 }
