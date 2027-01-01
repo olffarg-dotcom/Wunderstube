@@ -28,7 +28,8 @@
     S(318, 199, 318, 335, { e: 0.35 }); // Tunnel rechts, oben geschlossen
     S(268, 207, 350, 193, { e: 0.35 }); S(268, 207, 268, 228, { e: 0.4 }); S(268, 228, 316, 228, { e: 0.45, ziel: 'truhe', i: 0 });
     for (let i = 0; i < 4; i++) S(57, 216 + i * 29, 57, 238 + i * 29, { e: 0.45, ziel: 'muschel', i });
-    S(48, 470, 48, 585); S(48, 585, 118, 629); S(322, 470, 322, 585); S(322, 585, 252, 629); // Rücklauf- und Außenbahnen
+    S(44, 462, 44, 582); S(44, 582, 118, 629); S(326, 462, 326, 582); S(326, 582, 252, 629); // Rücklauf- und Außenbahnen
+    S(18, 418, 31, 440, { e: 0.5 }); S(352, 418, 339, 440, { e: 0.5 }); // Abweiser: lenken Kugeln an der Wand von den Seitenschlitzen weg (Florian 1.1.2027: fielen zu oft hinein)
     S(18, 662, 104, 700, { e: 0.2 }); S(352, 662, 266, 700, { e: 0.2 });
     zug([[72, 505], [72, 566], [106, 588]], { e: 0.4 }); S(72, 505, 106, 588, { e: 0.4, stoss: 250 });
     zug([[298, 505], [298, 566], [264, 588]], { e: 0.4 }); S(298, 505, 264, 588, { e: 0.4, stoss: 250 });
@@ -36,7 +37,7 @@
       segs,
       quallen: [{ x: 146, y: 148, r: 18 }, { x: 216, y: 138, r: 18 }, { x: 186, y: 200, r: 17 }],
       krake: { x: 185, y: 292, r: 25 },
-      pfosten: [112, 146, 180, 214, 248].map(x => ({ x, y: 64, r: 4 })).concat([{ x: 52, y: 203, r: 3 }, { x: 52, y: 337, r: 3 }, { x: 318, y: 337, r: 3 }, { x: 48, y: 468, r: 3 }, { x: 322, y: 468, r: 3 }]),
+      pfosten: [112, 146, 180, 214, 248].map(x => ({ x, y: 64, r: 4 })).concat([{ x: 52, y: 203, r: 3 }, { x: 52, y: 337, r: 3 }, { x: 318, y: 337, r: 3 }, { x: 44, y: 460, r: 3 }, { x: 326, y: 460, r: 3 }]),
       flipper: [{ px: 122, py: 640, L: 56, s: 1, key: 'L' }, { px: 248, py: 640, L: 56, s: -1, key: 'R' }].map(f => ({ ...f, ruhe: 0.52, hoch: -0.45, r0: 9, r1: 5, a: 0.52, w: 0 })),
       buchstaben: [[129, 78], [163, 78], [197, 78], [231, 78]], strudel: [185, 392],
       delfin: [[33, 640], [337, 640]],
@@ -47,15 +48,15 @@
   // opt: { gemuetlich, ev(name, wert), zufall, stand }
   function neu(opt = {}) {
     const T = tisch(), ruhig = !!opt.gemuetlich, G = ruhig ? 430 : 620, VMAX = ruhig ? 860 : 1100, rnd = opt.zufall || Math.random, ev = opt.ev || (() => {});
-    const g = { T, ruhig, punkte: 0, kugeln: ruhig ? 5 : 3, kugel: null, lage: 'start', feder: 0, station: 0, zahl: 0, fahrt: 1, faktor: 1, nemo: [0, 0, 0, 0], muschel: [0, 0, 0, 0], muschelT: 0, truhe: 0, arme: 8, delfin: [1, 1], strudel: 0, schutz: 0, halt: null, ruettel: 0, kipp: false, stationen: 0, zeit: 0, vorbei: false, klemm: 0, zuletzt: {}, krakeT: 0 };
+    const g = { T, ruhig, punkte: 0, kugeln: ruhig ? 5 : 3, kugel: null, lage: 'start', feder: 0, station: 0, zahl: 0, fahrt: 1, faktor: 1, nemo: [0, 0, 0, 0], muschel: [0, 0, 0, 0], muschelT: 0, truhe: 0, arme: 8, delfin: [1, 1], delfinT: [0, 0], futter: 0, fehltZuerst: 0, strudel: 0, schutz: 0, halt: null, ruettel: 0, kipp: false, stationen: 0, zeit: 0, vorbei: false, klemm: 0, zuletzt: {}, krakeT: 0 };
     const plus = p => { g.punkte += p * g.faktor; }, sag = t => ev('text', t);
     const bereit = () => { g.kugel = { x: 367, y: 690, vx: 0, vy: 0 }; g.lage = 'start'; g.feder = 0; g.kipp = false; g.ruettel = 0; g.halt = null; g.klemm = 0; };
     // Stand zwischen zwei Kugeln (eine laufende Kugel liegt nach dem Laden wieder vor der Feder)
-    g.sichern = () => ({ r: ruhig ? 1 : 0, p: g.punkte, k: g.kugeln, s: g.station, z: g.zahl, f: g.fahrt, x: g.faktor, n: g.nemo.slice(), m: g.muschel.slice(), t: g.truhe, a: g.arme, d: g.delfin.slice(), st: g.stationen });
+    g.sichern = () => ({ r: ruhig ? 1 : 0, p: g.punkte, k: g.kugeln, s: g.station, z: g.zahl, f: g.fahrt, x: g.faktor, n: g.nemo.slice(), m: g.muschel.slice(), t: g.truhe, a: g.arme, d: g.delfin.slice(), fu: g.futter, st: g.stationen });
     const laden = s => {
       const ganz = (v, a, b) => Number.isInteger(v) && v >= a && v <= b, bits = (l, n) => Array.isArray(l) && l.length === n && l.every(v => v === 0 || v === 1);
       if (!s || !ganz(s.p, 0, 1e12) || !ganz(s.k, 1, 9) || !ganz(s.s, 0, 8) || !ganz(s.z, 0, STATIONEN[s.s].n - 1) || !ganz(s.f, 1, 999) || !ganz(s.x, 1, 5) || !bits(s.n, 4) || !bits(s.m, 4) || !ganz(s.t, 0, 2) || !ganz(s.a, 1, 8) || !bits(s.d, 2)) return false;
-      Object.assign(g, { punkte: s.p, kugeln: s.k, station: s.s, zahl: s.z, fahrt: s.f, faktor: s.x, nemo: s.n.slice(), muschel: s.m.slice(), truhe: s.t, arme: s.a, delfin: s.d.slice(), stationen: ganz(s.st, 0, 1e5) ? s.st : 0 }); if (STATIONEN[g.station].art === 'strudel') g.strudel = 1; return true;
+      Object.assign(g, { punkte: s.p, kugeln: s.k, station: s.s, zahl: s.z, fahrt: s.f, faktor: s.x, nemo: s.n.slice(), muschel: s.m.slice(), truhe: s.t, arme: s.a, delfin: s.d.slice(), futter: s.fu === 1 ? 1 : 0, fehltZuerst: s.d[0] ? 1 : 0, stationen: ganz(s.st, 0, 1e5) ? s.st : 0 }); if (STATIONEN[g.station].art === 'strudel') g.strudel = 1; return true;
     };
     g.geladen = laden(opt.stand); bereit();
 
@@ -65,10 +66,15 @@
       if (!g.station) { g.fahrt++; g.kugeln++; plus(200000); sag(`Die Reise ist geschafft! Extrakugel, jetzt beginnt Reise ${g.fahrt}`); ev('reise'); } else { sag(`${s.name} erreicht! Weiter: ${STATIONEN[g.station].name}`); ev('station'); }
       const a = STATIONEN[g.station].art; if (a === 'strudel') g.strudel = 1; if (a === 'muschel') g.muschel = [0, 0, 0, 0]; if (a === 'nemo') g.nemo = [0, 0, 0, 0]; if (a === 'krake') g.arme = 8;
     }
+    // Je zwei Muscheln locken einen verbrauchten Delfin zurück, zuerst den, der schon länger fehlt
+    function futter() {
+      g.delfinNeu = false; const fehlt = [0, 1].filter(i => !g.delfin[i]); if (!fehlt.length) { g.futter = 0; return; }
+      if (++g.futter < 2) return sag('Noch eine Muschel, dann ist ein Delfin zurück'); g.futter = 0; const i = fehlt.length === 2 ? g.fehltZuerst : fehlt[0]; g.delfin[i] = 1; g.fehltZuerst = 1 - i; g.delfinNeu = true; g.delfinT = [0, 0]; g.delfinT[i] = 2; sag(`Der Delfin ${i ? 'rechts' : 'links'} ist wieder da`); ev('zurueck', i);
+    }
     function ziel(t, i) {
       if (t === 'muschel') {
-        if (g.muschel[i]) return; g.muschel[i] = 1; plus(1500); ev('ziel', i); schritt('muschel');
-        if (g.muschel.every(Boolean)) { g.muschelT = 1.5; plus(6000); if (!g.delfin[0] || !g.delfin[1]) sag('Die Delfine sind wieder da'); else sag('Alle Perlen gefunden: +6 000'); g.delfin = [1, 1]; ev('gross'); }
+        if (g.muschel[i]) return; g.muschel[i] = 1; plus(1500); ev('ziel', i); schritt('muschel'); futter();
+        if (g.muschel.every(Boolean)) { g.muschelT = 1.5; plus(6000); if (!g.delfinNeu) sag('Alle Perlen gefunden: +6 000'); ev('gross'); }
       } else { g.truhe++; plus(2000); ev('ziel', 4); schritt('truhe'); if (g.truhe >= 3) { g.truhe = 0; plus(15000); sag('Die Schatztruhe springt auf: +15 000'); ev('schatz'); } }
     }
     function buchstabe(i) {
@@ -112,7 +118,7 @@
     // ein Zeitschritt (höchstens 1/60 s); ein: { L, R, feder, ruetteln }
     g.schritt = (dt, ein) => {
       if (g.vorbei) return; g.zeit += dt; for (const c of T.quallen.concat(T.krake)) if (c.blitz) c.blitz = Math.max(0, c.blitz - dt);
-      g.krakeT = Math.max(0, g.krakeT - dt); g.ruettel = Math.max(0, g.ruettel - dt * (ruhig ? 0.9 : 0.5)); if (g.muschelT > 0) { g.muschelT -= dt; if (g.muschelT <= 0) g.muschel = [0, 0, 0, 0]; }
+      g.delfinT = g.delfinT.map(t => Math.max(0, t - dt)); g.krakeT = Math.max(0, g.krakeT - dt); g.ruettel = Math.max(0, g.ruettel - dt * (ruhig ? 0.9 : 0.5)); if (g.muschelT > 0) { g.muschelT -= dt; if (g.muschelT <= 0) g.muschel = [0, 0, 0, 0]; }
       if (g.schutz > 0 && g.lage === 'spiel' && !g.halt) g.schutz = Math.max(0, g.schutz - dt);
       const b = g.kugel;
       if (ein.ruetteln && !g.kipp && g.lage === 'spiel' && !g.halt) { b.vx += (rnd() - 0.5) * 130; b.vy -= 70; g.ruettel++; ev('ruetteln'); if (g.ruettel > (ruhig ? 5 : 3.4)) { g.kipp = true; sag('Zu viel gerüttelt! Die Flipper ruhen bis zur nächsten Kugel'); ev('kipp'); } }
@@ -139,7 +145,7 @@
       if (hinauf(262, 18, 52)) { plus(3000); ev('bahn', 5); sag('Durch die Strömung: +3 000'); schritt('stroemung'); }
       if (hinauf(250, 318, 352)) { plus(4000); g.halt = { art: 'tunnel', t: 0 }; b.vx = b.vy = 0; ev('tunnel'); schritt('tunnel'); return; }
       if (g.strudel && nah(T.strudel, 12) && g.zeit - (g.zuletzt.strudel || -9) > 1.2) { g.strudel = 0; plus(25000); g.halt = { art: 'strudel', t: 0 }; [b.x, b.y] = T.strudel; b.vx = b.vy = 0; ev('strudel'); sag('Im Strudel: +25 000'); schritt('strudel'); return; }
-      T.delfin.forEach((p, i) => { if (g.delfin[i] && b.vy > 0 && nah(p, 14)) { g.delfin[i] = 0; b.vy = -800; b.vx = i ? -12 : 12; plus(1000); sag('Ein Delfin wirft die Kugel zurück'); ev('delfin', i); } });
+      T.delfin.forEach((p, i) => { if (g.delfin[i] && b.vy > 0 && nah(p, 14)) { g.delfin[i] = 0; if (g.delfin[1 - i]) g.fehltZuerst = i; b.vy = -800; b.vx = i ? -12 : 12; plus(1000); sag('Delfin verbraucht! Triff links zwei Muscheln, dann kommt er zurück'); ev('delfin', i); } });
       const amFlipper = T.flipper.some(f => f.an && Math.hypot(b.x - f.px - f.s * Math.cos(f.a) * f.L / 2, b.y - f.py - Math.sin(f.a) * f.L / 2) < f.L / 2 + 21);
       if (Math.hypot(b.vx, b.vy) < 12 && !amFlipper) { g.klemm += dt; if (g.klemm > 2) { b.vy = -260; b.vx = (rnd() - 0.5) * 220; g.klemm = 0; g.befreit = (g.befreit || 0) + 1; g.befreitBei = [Math.round(b.x), Math.round(b.y)]; } } else g.klemm = 0;
       if (b.x > 352 && b.y > 670 && b.vy >= 0) { bereit(); return; } // zu schwach abgeschossen
