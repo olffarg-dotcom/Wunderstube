@@ -10,10 +10,10 @@ window.KaterStrecken = function (E) {
   // ---------- Drachenflug ----------
   const drache = {
     titel: 'Drachenflug', text: 'Halten steigt, loslassen sinkt. Ein Treffer kostet kein Herz, dann fliegt der Drache heim.', geste: 'halten', dauer: 14,
-    start: () => ({ ph: 'ruf', t: 0, y: 70, vy: 0, ob: [], ta: [], n: 0.3 }),
+    start: () => ({ ph: 'ruf', t: 0, weg: 0, y: 70, vy: 0, ob: [], ta: [], n: 0.3 }),
     ort: s => [E.KX, E.GY - (s.ph === 'flug' ? s.y : 24)],
     schritt(s, dt) {
-      const G = E.G, v = s.ph === 'flug' ? Math.min(400, G.v * 1.15 + 50) : 140; s.t += dt; G.m += v * dt / 40;
+      const G = E.G, v = s.ph === 'flug' ? Math.min(400, G.v * 1.15 + 50) : 140; s.t += dt; s.weg += v * dt; G.extra += v * dt / 40;
       if (s.ph === 'ruf') { if (s.t > 1.15 && !s.da) { s.da = 1; E.ton('fertig'); E.funken(E.KX, E.GY - 105, '#a0e8f0', 16); } if (s.t > 2.1) { s.ph = 'flug'; s.t = 0; s.y = 70; s.vy = 150; G.y = 0; E.tafel('drache'); } return; }
       const oben = Math.min(360, E.GY - 50); s.vy += (E.halten ? 820 : -640) * dt; s.vy = Math.max(-250, Math.min(250, s.vy)); s.y += s.vy * dt; if (s.y < 38) { s.y = 38; s.vy = Math.max(0, s.vy); } if (s.y > oben) { s.y = oben; s.vy = Math.min(0, s.vy); }
       s.n -= dt; if (s.n <= 0 && s.t < drache.dauer - 2.6) {
@@ -28,9 +28,9 @@ window.KaterStrecken = function (E) {
       s.ob = s.ob.filter(o => o.x > -60); s.ta = s.ta.filter(c => c.x > -20 && !c.weg);
       if (s.t > drache.dauer) drache.absitzen(s, false);
     },
-    absitzen(s, treffer) { const G = E.G; G.abflug = { x: E.KX, y: s.y, t: 0 }; G.y = s.y; G.vy = 230; G.spruenge = 1; G.schweben = Math.max(G.schweben, 2.5); G.hit = 1; E.ruf(treffer ? 'Der Drache fliegt heim' : 'Danke, Drache!'); E.lauf(); },
+    absitzen(s, treffer) { const G = E.G; G.versatz += s.weg; G.abflug = { x: E.KX, y: s.y, t: 0 }; G.y = s.y; G.vy = 230; G.spruenge = 1; G.schweben = Math.max(G.schweben, 2.5); G.hit = 1; E.ruf(treffer ? 'Der Drache fliegt heim' : 'Danke, Drache!'); E.lauf(); },
     malen(s) {
-      const G = E.G; E.landschaft();
+      const G = E.G; E.landschaft(s.weg);
       for (const o of s.ob) M.an(o.x, E.GY - (o.art === 'zinne' ? 0 : o.y), () => o.art === 'zinne' ? M.zinne(o.h) : o.art === 'wolke' ? M.wolke(E.uhr) : M.DING.kraehe(o, E.uhr));
       for (const c of s.ta) M.an(c.x, E.GY - c.y, () => M.TAND.taler(E.uhr, c.x * 0.01, E.ruhig));
       if (s.ph === 'ruf') {
@@ -183,7 +183,7 @@ window.KaterStrecken = function (E) {
       const G = E.G; s.t += dt; s.kx += ((s.ph === 1 ? 52 : 0) - s.kx) * Math.min(1, dt * 4);
       if (s.puff) { const v = s.puff; s.puff += dt; if (v < 0.45 && s.puff >= 0.45) { s.ph++; s.gestalt = s.ph > 2 ? '' : TIERE[s.ph]; } E.physik(dt); if (s.puff >= 1) { s.puff = 0; if (s.ph > 2) zauberer.sieg(s); else zauberer.phase(s); } return; }
       if (s.ph < 0) { E.physik(dt); if (s.t > 0.5) zauberer.wandeln(s); return; }
-      if (s.ph > 2) { E.physik(dt); if (s.t > 2) E.weiter(); return; }
+      if (s.ph > 2) { E.physik(dt); if (s.t > 2) { E.sieg(); E.weiter(); } return; }
       const r = Math.min(3, G.runde);
       if (s.ph === 0) { // Elefant: stampft, Wellen laufen über den Boden
         const zahl = 6 + r; s.n -= dt; s.heb = s.stampf < zahl ? Math.max(0, Math.min(1, 1 - Math.abs(s.n - 0.22) / 0.34)) : 0;
@@ -206,7 +206,7 @@ window.KaterStrecken = function (E) {
     sieg(s) { const G = E.G; s.t = 0; E.ton('fertig'); if (G.herzen < 3) G.herzen++; for (let i = 0; i < 10; i++) E.taler(E.B * 0.3 + i * 16, E.GY - 70 - (i % 3) * 18); E.tafel('sieg'); },
     faengt: s => s.ph === 2 && !s.fang && !s.puff && s.dist < 78 && !E.G.ob.some(o => o.x > E.KX - 10 && o.x < E.KX + 78),
     malen(s) {
-      const G = E.G, B = E.B; E.saal(s.ph === 1 ? -s.weg : s.weg, s.ph === 1); const gx = s.ph === 1 ? E.KX + s.kx - 92 + Math.sin(E.uhr * 3) * 6 : s.ph >= 2 ? E.KX + s.dist : B - 92;
+      const G = E.G, B = E.B; E.saal(s.weg); const gx = s.ph === 1 ? E.KX + s.kx - 92 + Math.sin(E.uhr * 3) * 6 : s.ph >= 2 ? E.KX + s.dist : B - 92;
       x.save(); if (s.ph === 1) { x.translate(B, 0); x.scale(-1, 1); }
       E.dinge();
       const mensch = s.gestalt === 'mensch', hup = s.ph === 2 ? Math.sin((s.mh || 0) * Math.PI) * 52 : 0;
@@ -219,5 +219,5 @@ window.KaterStrecken = function (E) {
     },
     druck() { const s = E.G.s; if (zauberer.faengt(s)) { s.fang = 0.001; E.ton('schieben'); } else if (!s.puff) E.springen(); }
   };
-  return { drache, oben, turm, wirbel, zauberer };
+  E.krone = krone; return { drache, oben, turm, wirbel, zauberer };
 };

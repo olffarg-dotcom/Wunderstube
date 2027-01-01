@@ -2,6 +2,7 @@
    KaterBilder(x) bekommt den 2D-Zeichner und liefert Malfunktionen. Jede Figur steht mit dem Fuß auf (0, 0), y zeigt nach oben ins Negative. */
 window.KaterBilder = function (x) {
   'use strict';
+  const KLEID = { stiefel: ['#6e2f26', '#8c3b2f'], umhang: '#3d5f86', hut: ['#6b3f7a', '#7d4b8e'], feder: '#e3b740' }; // wird von der Kleiderkammer überschrieben
   const TINTE = '#2a2118', TAU = Math.PI * 2;
   const form = (farbe, f, dick = 2.2) => { x.beginPath(); f(); x.fillStyle = farbe; x.fill(); if (dick) { x.lineWidth = dick; x.stroke(); } };
   const vieleck = p => { p.forEach(([a, b], i) => (i ? x.lineTo(a, b) : x.moveTo(a, b))); x.closePath(); };
@@ -22,29 +23,32 @@ window.KaterBilder = function (x) {
     if (o.ducken) { x.translate(3, 0); x.scale(1.16, 0.55); } else if (o.stauch) x.scale(1 + 0.16 * o.stauch, 1 - 0.16 * o.stauch);
     if (luft) x.rotate(Math.max(-0.22, Math.min(0.22, -vy / 1900)));
     const wedel = Math.sin(uhr * 7) * 4; for (const [f, b] of [[TINTE, 8], ['#d98a3d', 4.4]]) strich(f, b, () => { x.moveTo(-9, -17); x.quadraticCurveTo(-24, -16, -23, -30 + wedel); });
-    const bein = (X, w, farbe) => { x.save(); x.translate(X, -13); x.rotate(w); form('#d98a3d', () => x.rect(-3, -2, 6, 7), 1.8); form(farbe, () => { x.moveTo(-5, 3); x.lineTo(5, 3); x.lineTo(5, 9); x.quadraticCurveTo(11, 9, 11, 13); x.lineTo(-5, 13); x.closePath(); }, 1.8); x.restore(); };
-    bein(-4, reitet ? -0.5 : sitz ? 0.7 : ruht ? 0 : s * 0.75, '#6e2f26');
-    const wind = luft ? -vy / 60 : Math.sin(uhr * 9) * 2; form('#3d5f86', () => { x.moveTo(2, -30); x.quadraticCurveTo(-14, -26, -21, -12 + wind); x.lineTo(-9, -9 + wind * 0.4); x.lineTo(1, -14); x.closePath(); }, 1.8); // Umhang
+    const bein = (X, w, farbe) => { x.save(); x.translate(X, -13); x.rotate(w); form('#d98a3d', () => x.rect(-3, -2, 6, 7), 1.8); form(farbe, () => { x.moveTo(-5, 3); x.lineTo(5, 3); x.lineTo(5, 9); x.quadraticCurveTo(11, 9, 11, 13); x.lineTo(-5, 13); x.closePath(); }, 1.8); if (KLEID.stulpe) form(KLEID.stulpe, () => x.rect(-6, 1.5, 12, 3.6), 1.3); if (KLEID.sporn) form('#ffd95e', () => kreis(-6.5, 10, 2.4), 1); x.restore(); };
+    bein(-4, reitet ? -0.5 : sitz ? 0.7 : ruht ? 0 : s * 0.75, KLEID.stiefel[0]);
+    const wind = luft ? -vy / 60 : Math.sin(uhr * 9) * 2; form(KLEID.umhang, () => { x.moveTo(2, -30); x.quadraticCurveTo(-14, -26, -21, -12 + wind); x.lineTo(-9, -9 + wind * 0.4); x.lineTo(1, -14); x.closePath(); }, 1.8); if (KLEID.muster) { x.fillStyle = KLEID.muster; for (const [a, b] of [[-5, -23], [-12, -17 + wind * 0.5], [-5, -15]]) { x.beginPath(); x.arc(a, b, 1.5, 0, TAU); x.fill(); } } // Umhang
     form('#e29a4a', () => oval(0, -21, 9.5, 11, 0.12), 2); form('#f3e2c0', () => oval(3.6, -19, 4.6, 7.4, 0.12), 0); strich('#6e2f26', 3, () => { x.moveTo(-8, -15); x.lineTo(8.6, -14); });
-    bein(4, reitet ? -0.9 : sitz ? -0.7 : ruht ? 0 : -s * 0.75, '#8c3b2f');
+    bein(4, reitet ? -0.9 : sitz ? -0.7 : ruht ? 0 : -s * 0.75, KLEID.stiefel[1]);
     x.save(); x.translate(5, -23); x.rotate(reitet ? -1.1 : luft ? -0.7 : ruht ? 0.5 : s * 0.6); form('#d98a3d', () => oval(0, 5, 3, 7), 1.8); x.restore();
     form('#e29a4a', () => oval(5, -38, 11.5, 9.6), 2); form('#f3e2c0', () => oval(10.5, -34.6, 5.6, 4.2), 0);
     form('#e29a4a', () => vieleck([[-5, -43], [-7, -53], [2, -47]]), 1.8);
     if (ende) strich(TINTE, 1.6, () => { for (const X of [5, 12]) { x.moveTo(X - 2, -39); x.lineTo(X + 2, -39); } }); else { form('#fff6d8', () => oval(5.6, -39.5, 2.7, 3.2), 1.3); form('#fff6d8', () => oval(12.4, -39.5, 2.3, 3), 1.3); x.fillStyle = TINTE; x.beginPath(); x.arc(6.6, -39, 1.4, 0, 7); x.arc(13, -39, 1.3, 0, 7); x.fill(); }
     form('#b8443a', () => vieleck([[13.6, -36], [17, -36], [15.3, -33.8]]), 1); strich(TINTE, 1, () => { x.moveTo(11, -33.5); x.lineTo(1, -32); x.moveTo(11, -32.4); x.lineTo(2, -29); });
-    form('#6b3f7a', () => oval(4.5, -46, 15, 3.6, 0.06), 2); form('#7d4b8e', () => { x.moveTo(-3.5, -47); x.quadraticCurveTo(-4, -57, 5, -56); x.quadraticCurveTo(13, -56, 12.5, -46); x.quadraticCurveTo(4, -44.4, -3.5, -47); }, 2); // Hut mit Feder
-    form('#e3b740', () => { x.moveTo(-1, -49); x.quadraticCurveTo(-15, -62, -21, -53 + wedel * 0.4); x.quadraticCurveTo(-13, -50, -1, -47); x.closePath(); }, 1.5);
+    if (KLEID.art === 'krone') { form(KLEID.hut[0], () => vieleck([[-5, -45], [-7, -58], [-1, -52], [4, -61], [9, -52], [15, -58], [13, -45]]), 2); for (const [a, b] of [[-7, -58], [4, -61], [15, -58]]) form(KLEID.feder, () => kreis(a, b, 2), 1); return; }
+    if (KLEID.art === 'dreispitz') { form(KLEID.hut[1], () => { x.moveTo(-4, -47); x.quadraticCurveTo(4, -60, 13, -47); x.closePath(); }, 2); form(KLEID.hut[0], () => { x.moveTo(-14, -50); x.quadraticCurveTo(3, -41, 23, -51); x.quadraticCurveTo(12, -57, 5, -50); x.quadraticCurveTo(-4, -57, -14, -50); x.closePath(); }, 2); }
+    else if (KLEID.art === 'muetze') { form(KLEID.hut[1], () => { x.moveTo(-5, -45); x.quadraticCurveTo(-4, -60, 7, -57); x.quadraticCurveTo(-12, -72, -22, -50 + wedel * 0.4); x.quadraticCurveTo(-12, -57, -3, -45); x.lineTo(13, -45); x.quadraticCurveTo(13, -57, 5, -57); x.lineTo(-3, -50); x.closePath(); }, 2); form('#fdf8ea', () => x.rect(-6, -48, 20, 5), 1.8); form('#fdf8ea', () => kreis(-22, -48 + wedel * 0.4, 4), 1.6); return; }
+    else { form(KLEID.hut[0], () => oval(4.5, -46, 15, 3.6, 0.06), 2); form(KLEID.hut[1], () => { x.moveTo(-3.5, -47); x.quadraticCurveTo(-4, -57, 5, -56); x.quadraticCurveTo(13, -56, 12.5, -46); x.quadraticCurveTo(4, -44.4, -3.5, -47); }, 2); } // Hut mit Feder
+    form(KLEID.feder, () => { x.moveTo(-1, -49); x.quadraticCurveTo(-15, -62, -21, -53 + wedel * 0.4); x.quadraticCurveTo(-13, -50, -1, -47); x.closePath(); }, 1.5);
   }
   // Von oben gesehen, läuft nach oben (−y); Mitte auf (0, 0)
   function katerOben(lauf, uhr) {
     const s = Math.sin(lauf); x.strokeStyle = TINTE;
     x.fillStyle = 'rgba(30,24,16,.22)'; x.beginPath(); oval(2, 4, 17, 21); x.fill();
-    for (const [X, v, f] of [[-6, s, '#6e2f26'], [6, -s, '#8c3b2f']]) form(f, () => oval(X, -4 + v * 11, 4.4, 7.5), 1.6);
+    for (const [X, v, f] of [[-6, s, KLEID.stiefel[0]], [6, -s, KLEID.stiefel[1]]]) form(f, () => oval(X, -4 + v * 11, 4.4, 7.5), 1.6);
     const w = Math.sin(uhr * 7) * 6; for (const [f, b] of [[TINTE, 7.4], ['#d98a3d', 4]]) strich(f, b, () => { x.moveTo(0, 12); x.quadraticCurveTo(w, 22, w * 1.6, 32); });
-    form('#3d5f86', () => { x.moveTo(-8, -4); x.quadraticCurveTo(-15, 12, -11 + w * 0.3, 20); x.quadraticCurveTo(0, 16, 11 + w * 0.3, 20); x.quadraticCurveTo(15, 12, 8, -4); x.closePath(); }, 1.8);
+    form(KLEID.umhang, () => { x.moveTo(-8, -4); x.quadraticCurveTo(-15, 12, -11 + w * 0.3, 20); x.quadraticCurveTo(0, 16, 11 + w * 0.3, 20); x.quadraticCurveTo(15, 12, 8, -4); x.closePath(); }, 1.8);
     for (const X of [-10, 10]) form('#e29a4a', () => oval(X, -6 + (X > 0 ? s : -s) * 5, 3.4, 6), 1.6);
     form('#e29a4a', () => oval(0, -13, 10, 8), 1.8); form('#e29a4a', () => vieleck([[-9, -15], [-10, -24], [-3, -19]]), 1.6); form('#e29a4a', () => vieleck([[9, -15], [10, -24], [3, -19]]), 1.6);
-    form('#6b3f7a', () => oval(0, -8, 14, 11.5), 2); form('#7d4b8e', () => oval(0, -8, 7.6, 7), 1.8); form('#e3b740', () => { x.moveTo(5, -8); x.quadraticCurveTo(16, -4, 15, 9); x.quadraticCurveTo(8, 4, 4, -5); x.closePath(); }, 1.4);
+    form(KLEID.hut[0], () => oval(0, -8, 14, 11.5), 2); form(KLEID.hut[1], () => oval(0, -8, 7.6, 7), 1.8); form(KLEID.feder, () => { x.moveTo(5, -8); x.quadraticCurveTo(16, -4, 15, 9); x.quadraticCurveTo(8, 4, 4, -5); x.closePath(); }, 1.4);
   }
 
   // ---------- Hindernisse im Lauf ----------
@@ -58,10 +62,15 @@ window.KaterBilder = function (x) {
     stamm(o, uhr) { an(0, -14, () => { form('#7a4d2a', () => kreis(0, 0, 14)); form('#dcb87e', () => kreis(0, 0, 10), 1.4); x.lineWidth = 1.2; x.beginPath(); kreis(0, 0, 6); kreis(1, 0, 2.6); x.stroke(); x.beginPath(); x.moveTo(0, 0); x.lineTo(9, 3); x.stroke(); }, 1, -uhr * 9); },
     geroell(o, uhr) { an(0, -15, () => { form('#8d877d', () => vieleck([[-15, -3], [-8, -13], [4, -15], [14, -6], [13, 7], [3, 15], [-10, 12]])); strich(TINTE, 1.2, () => { x.moveTo(-6, -5); x.lineTo(2, 1); x.lineTo(-1, 8); }); }, 1, -uhr * 8); },
     fels() { form('#837c72', () => vieleck([[-18, 1], [-15, -22], [-5, -44], [6, -40], [15, -20], [18, 1]])); form('#a39c90', () => vieleck([[-5, -44], [6, -40], [3, -20], [-7, -14]]), 1.3); },
+    ballen(o, uhr) { an(0, -14, () => { form('#e2b94c', () => kreis(0, 0, 15)); strich('#a97c2c', 1.8, () => { for (let w = 0; w < 13; w += 0.3) x.lineTo(Math.cos(w) * (1 + w), Math.sin(w) * (1 + w)); }); }, 1, -uhr * 9); },
+    schneekugel(o, uhr) { an(0, -14, () => { form('#fbfdff', () => kreis(0, 0, 15)); strich('#b9cbdc', 2, () => { x.arc(0, 0, 9, 0.3, 1.8); x.moveTo(-6, -5); x.arc(0, 0, 8, 3.8, 4.8); }); }, 1, -uhr * 8); },
+    eisblock() { form('#9fcfe4', () => vieleck([[-14, 1], [-12, -22], [-2, -27], [13, -23], [14, 1]])); form('#dff3fa', () => vieleck([[-12, -22], [-2, -27], [13, -23], [3, -17]]), 1.3); strich('rgba(255,255,255,.9)', 2, () => { x.moveTo(-7, -13); x.lineTo(-3, -5); }); },
+    schneemann() { form('#fbfdff', () => kreis(0, -11, 13)); form('#fbfdff', () => kreis(0, -29, 9.5)); form('#3a3040', () => x.rect(-7, -46, 14, 9), 1.8); form('#3a3040', () => x.rect(-11, -38, 22, 3.4), 1.4); auge(-4, -30, 1.1); auge(2, -30, 1.1); form('#e8863a', () => vieleck([[-1, -27], [-13, -25], [-1, -24]]), 1.2); form('#c9473b', () => x.rect(-9, -23, 18, 4), 1.4); },
+    dornen() { strich(TINTE, 6, () => { x.moveTo(-15, 0); x.quadraticCurveTo(-10, -26, 2, -18); x.quadraticCurveTo(12, -10, 15, 0); x.moveTo(-5, 0); x.quadraticCurveTo(3, -30, 13, -15); }); strich('#6f4a66', 3, () => { x.moveTo(-15, 0); x.quadraticCurveTo(-10, -26, 2, -18); x.quadraticCurveTo(12, -10, 15, 0); x.moveTo(-5, 0); x.quadraticCurveTo(3, -30, 13, -15); }); for (const [a, b, w] of [[-13, -12, -1], [-6, -20, -0.4], [4, -22, 0.2], [11, -17, 0.8], [13, -7, 1.2]]) an(a, b, () => form('#d8c3d4', () => vieleck([[-3, 1], [0, -8], [3, 1]]), 1.2), 1, w); },
     tonne() { form('#9a6434', () => { x.moveTo(-11, 1); x.quadraticCurveTo(-16, -14, -11, -29); x.lineTo(11, -29); x.quadraticCurveTo(16, -14, 11, 1); x.closePath(); }); strich('#4a4654', 2.6, () => { x.moveTo(-13, -8); x.lineTo(13, -8); x.moveTo(-13, -21); x.lineTo(13, -21); }); },
     fass(o, uhr) { an(0, -14, () => { form('#9a6434', () => kreis(0, 0, 14)); form('#b98552', () => kreis(0, 0, 10.5), 1.4); strich(TINTE, 1.2, () => { x.moveTo(-9, -4); x.lineTo(9, -4); x.moveTo(-9, 4); x.lineTo(9, 4); }); }, 1, -uhr * 9); },
     ruestung() { form('#8b93a0', () => x.rect(-9, -12, 7, 13)); form('#8b93a0', () => x.rect(2, -12, 7, 13)); form('#a9b1bd', () => vieleck([[-12, -12], [-13, -32], [13, -32], [12, -12]])); form('#b9c1cc', () => x.arc(0, -36, 9, Math.PI, 0), 2); form('#b9c1cc', () => x.rect(-9, -37, 18, 7)); strich(TINTE, 2.2, () => { x.moveTo(-5, -36); x.lineTo(8, -36); }); form('#b8443a', () => { x.moveTo(0, -45); x.quadraticCurveTo(-12, -50, -14, -38); x.quadraticCurveTo(-7, -41, 0, -44); x.closePath(); }, 1.5); strich('#6b4a2a', 3, () => { x.moveTo(-16, 1); x.lineTo(-16, -44); }); },
-    pilz(o) { form('#f3e2c0', () => x.rect(-6, -12, 12, 13)); form('#b8443a', () => { x.ellipse(0, -10, 18, o.benutzt ? 7 : 11, 0, Math.PI, 0); x.closePath(); }); x.fillStyle = '#f7efdc'; for (const [a, b, r] of [[-9, -14, 2.4], [1, -17, 2.8], [10, -13, 2]]) { x.beginPath(); x.arc(a, b, r, 0, 7); x.fill(); } },
+    pilz(o) { const q = o.benutzt ? 0.62 : 1; form('#f3e2c0', () => { x.moveTo(-7, 1); x.quadraticCurveTo(-4, -8, -6, -15 * q); x.lineTo(6, -15 * q); x.quadraticCurveTo(4, -8, 7, 1); x.closePath(); }); form('#d63a2e', () => { x.ellipse(0, -12 * q, 23, 15 * q, 0, Math.PI, 0); x.quadraticCurveTo(0, -7 * q, -23, -12 * q); x.closePath(); }); x.fillStyle = '#fff6e4'; for (const [a, b, r] of [[-12, -17, 3], [1, -21, 3.6], [13, -16, 2.6]]) { x.beginPath(); x.arc(a, b * q, r, 0, 7); x.fill(); } },
     kraehe(o, uhr) { const f = Math.sin(uhr * 11) * 9; form('#4a4654', () => vieleck([[9, -2], [20, -6], [20, 3]])); form('#5a5566', () => oval(0, 0, 13, 7.6)); form('#5a5566', () => kreis(-11, -4, 6)); form('#e3a93f', () => vieleck([[-16, -5], [-24, -2], [-16, -1]]), 1.6); form('#3f3b48', () => vieleck([[-4, -3], [3, -13 - f], [9, -2]])); x.fillStyle = '#fff6d8'; x.beginPath(); x.arc(-12.5, -5, 1.7, 0, 7); x.fill(); },
     fledermaus(o, uhr) { const f = Math.sin(uhr * 15) * 8; for (const d of [-1, 1]) form('#4a3d5c', () => { x.moveTo(d * 4, -2); x.quadraticCurveTo(d * 13, -13 - f, d * 23, -5 - f); x.lineTo(d * 17, 1 - f * 0.4); x.lineTo(d * 12, -1); x.lineTo(d * 8, 5); x.closePath(); }, 1.8); form('#5d4d72', () => oval(0, 0, 6.5, 8)); form('#5d4d72', () => vieleck([[-5, -6], [-6, -14], [-1, -8]]), 1.4); form('#5d4d72', () => vieleck([[5, -6], [6, -14], [1, -8]]), 1.4); x.fillStyle = '#f3d36b'; x.beginPath(); x.arc(-2.6, -2, 1.5, 0, 7); x.arc(2.6, -2, 1.5, 0, 7); x.fill(); },
     ast() { // Ast eines großen Baums, der Stamm steht hinter dem Weg
@@ -149,5 +158,5 @@ window.KaterBilder = function (x) {
     topf() { form('#a8603c', () => { x.moveTo(-7, 1); x.quadraticCurveTo(-15, -10, -7, -20); x.lineTo(-8, -25); x.lineTo(8, -25); x.lineTo(7, -20); x.quadraticCurveTo(15, -10, 7, 1); x.closePath(); }); strich('#f3e2c0', 2, () => { x.moveTo(-10, -11); x.lineTo(10, -11); }); },
     leiter(h) { strich('#5b3a22', 4, () => { x.moveTo(-9, 0); x.lineTo(-9, -h); x.moveTo(9, 0); x.lineTo(9, -h); }); strich('#a9733f', 3.4, () => { for (let y = 9; y < h; y += 13) { x.moveTo(-9, -y); x.lineTo(9, -y); } }); }
   };
-  return { TINTE, form, vieleck, rund, kreis, oval, strich, an, kater, katerOben, DING, TAND, sack, spalte, drache, wolke, zinne, ZAUBER, puff, OBEN, TURM, zauberhut };
+  return { KLEID, auge, TINTE, form, vieleck, rund, kreis, oval, strich, an, kater, katerOben, DING, TAND, sack, spalte, drache, wolke, zinne, ZAUBER, puff, OBEN, TURM, zauberhut };
 };
